@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/831.31-123.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/831.31-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,8 +27,8 @@ beschliesst:
 Anerkannte Heime im Kanton Zürich im Sinne von Art. 25 a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971 (ELV)[^3] sind:[^4]
 
 - a. [^5] Einrichtungen, die auf der Spitalliste nach § 7 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^6] oder der Pflegeheimliste nach § 4 des Pflegegesetzes vom 27. September 2010[^7] aufgeführt sind,
-- b. Einrichtungen mit Betriebsbewilligung nach § 6 des Gesetzes über die Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 2007[^8],
-- c. Heim- und Familienpflegeangebote gemäss §§ 8 und 9 des Kinder- und Jugendheimgesetzes vom 27. November 2017[^9],
+- b. Einrichtungen mit Betriebsbewilligung nach § 6 des Gesetzes über die Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 2007,
+- c. Heim- und Familienpflegeangebote gemäss §§ 8 und 9 des Kinder- und Jugendheimgesetzes vom 27. November 2017[^8],
 - d. weitere vom Kantonalen Sozialamt als anerkannte Heime bezeichnete Einrichtungen.
 
 ###### § 2 Betrag für persönliche Auslagen
@@ -37,18 +37,18 @@ Der Betrag für persönliche Auslagen wird nach den persönlichen Bedürfnissen 
 
 # B. Krankheits- und Behinderungskosten
 
-###### § 3[^10] Allgemeines – a. Verhältnis zu Leistungen anderer Versicherungen
+###### § 3[^9] Allgemeines – a. Verhältnis zu Leistungen anderer Versicherungen
 
 <sup>1</sup> Anspruch auf Vergütung der Kosten besteht nur, soweit nicht Leistungen anderer Versicherungen die Kosten decken. Der Bezug folgender Leistungen wird nicht berücksichtigt:
 
 - a. Hilflosenentschädigung der AHV, der IV, der Unfall- oder Militärversicherung,
 - b. Assistenzbeitrag der IV.
 
-<sup>2</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Ergänzungsleistungsgesetzes vom 6. Oktober 2006 (ELG)[^11] oder nach Art. 19 b ELV[^3], werden die Hilflosenentschädigung der IV und der Unfallversicherung sowie der Assistenzbeitrag der IV von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen. Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG[^11] darf jedoch nicht unterschritten werden.
+<sup>2</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Ergänzungsleistungsgesetzes vom 6. Oktober 2006 (ELG)[^10] oder nach Art. 19 b ELV[^3], werden die Hilflosenentschädigung der IV und der Unfallversicherung sowie der Assistenzbeitrag der IV von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen. Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG[^10] darf jedoch nicht unterschritten werden.
 
 <sup>3</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung oder den Assistenzbeitrag der IV angerechnet, werden diese im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 
-<sup>4</sup> Bei Anwendung von Art. 14 Abs. 5 ELG[^11] gelten Abs. 2 und 3 sinngemäss.
+<sup>4</sup> Bei Anwendung von Art. 14 Abs. 5 ELG[^10] gelten Abs. 2 und 3 sinngemäss.
 
 ###### § 4 b. Im Ausland entstandene Kosten
 
@@ -66,15 +66,15 @@ Im Ausland entstandene Kosten werden vergütet, wenn
 - a. die jährliche Ergänzungsleistung für die berechtigte Person oder für einzelne Familienangehörige dahinfällt,
 - b. die berechtigte Person aus dem Kanton wegzieht oder in den Kanton zuzieht und der andere Kanton auf das Datum der Behandlung oder des Kaufs abstellt.
 
-###### § 6[^12]
+###### § 6[^11]
 
 ###### § 7 Kosten aus KVG
 
-<sup>1</sup> Die Beteiligung der Versicherten nach Art. 64 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^13] an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
+<sup>1</sup> Die Beteiligung der Versicherten nach Art. 64 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^12] an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
 
 <sup>2</sup> Bei einem vorübergehenden Aufenthalt in einem Spital wird von der Kostenbeteiligung nach Abs. 1 ein angemessener Betrag für den Lebensunterhalt abgezogen.
 
-<sup>3</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^14] gewählt, wird eine Kostenbeteiligung für Franchise und Selbstbehalt von gesamthaft höchstens Fr. 1000 pro Jahr vergütet.[^5]
+<sup>3</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^13] gewählt, wird eine Kostenbeteiligung für Franchise und Selbstbehalt von gesamthaft höchstens Fr. 1000 pro Jahr vergütet.[^5]
 
 ###### § 8 Zahnbehandlungen
 
@@ -101,52 +101,120 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>3</sup> Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG gilt sinngemäss.
 
-###### § 11 Zu Hause lebende Personen – a. Im Allgemeinen
+###### § 11[^14] Zu Hause lebende Personen – a. Im Allgemeinen
 
-<sup>1</sup> Bedarf eine zu Hause lebende Person wegen Alter, Invalidität, Unfall oder Krankheit der Hilfe, Pflege oder Betreuung, werden die Kosten vergütet. Dies gilt auch, wenn die Leistungen in einem Tagesheim, Tagesspital oder Ambulatorium erbracht werden.
+<sup>1</sup> Bedarf eine zu Hause lebende Person wegen Alter, Invalidität, Unfall oder Krankheit der Hilfe, Pflege oder Betreuung, werden die Kosten nach Massgabe von §§ 11 a–13 a vergütet.
 
-<sup>2</sup> Werden die Leistungen durch private Träger erbracht, werden die Kosten insoweit vergütet, als sie den Kosten für die Leistungserbringung durch öffentliche oder gemeinnützige Träger entsprechen.
+<sup>2</sup> Sind die Tarife der Leistungserbringenden nach den Einkommens- oder Vermögensverhältnissen abgestuft, wird nur der tiefste Tarif angerechnet.
 
-<sup>3</sup> Sind die Tarife der Leistungserbringenden nach den Einkommens- oder Vermögensverhältnissen abgestuft, wird nur der tiefste Tarif angerechnet.
+###### § 11a[^14] b. Bedarfsbescheinigung
 
-<sup>4</sup> Werden die Leistungen durch Personen erbracht, die weder im gleichen Haushalt leben noch von einer anerkannten Spitex-Organisation eingesetzt sind, so werden höchstens Fr. 25 pro Stunde, insgesamt aber nicht mehr als Fr. 4800 pro Kalenderjahr, vergütet.
+<sup>1</sup> Die Bescheinigung des Bedarfs an pflegerischen und nichtpflegerischen Leistungen bestimmt sich nach §§ 4 Abs. 1 lit. a bzw. 7 Abs. 2 der Verordnung über die Pflegeversorgung vom 22. November 2010[^15].
 
-###### § 11a[^15] b. Verhältnis zum Selbstbestimmungsgesetz
+<sup>2</sup> Hilfe und Betreuung nach §§ 11 d Abs. 4 und 11 e sowie Mehrkosten für Mittagstische und Mahlzeitendienste nach § 11 f setzen eine individuelle Bedarfsbescheinigung durch eine von der Gemeinde bezeichnete Stelle voraus.
 
-<sup>1</sup> Personen, die Leistungen nach dem Gesetz über den selbstbestimmten Leistungsbezug durch Menschen mit Behinderung vom 28. Februar 2022 (Selbstbestimmungsgesetz, SLBG)[^16] beziehen, haben keinen Anspruch auf Leistungen nach §§ 11 und 12–13
+<sup>3</sup> Die Bedarfsbescheinigung nach Abs. 2 umfasst Art und Umfang der Leistungen. Der bescheinigte Bedarf bemisst sich nach deren Wirtschaftlichkeit und Zweckmässigkeit.
 
-- a. Ausgenommen sind Kosten für Aufenthalte in einem Tagesheim, Tagesspital oder Ambulatorium sowie für vorübergehende Heimaufenthalte.
+<sup>4</sup> Die Durchführungsorgane nach § 3 Abs. 1 ZLG können die Bescheinigung im Einzelfall durch weitere Fachstellen überprüfen lassen, insbesondere bei Bezug verschiedener Leistungen von mehreren Leistungserbringenden.
+
+###### § 11b[^16] c. Verhältnis zum Selbstbestimmungsgesetz
+
+<sup>1</sup> Für Personen, die Leistungen nach dem Gesetz über den selbstbestimmten Leistungsbezug durch Menschen mit Behinderung vom 28. Februar 2022 (Selbstbestimmungsgesetz, SLBG)[^17] beziehen, beschränkt sich der Anspruch auf Vergütung von Kosten für Hilfe, Pflege und Betreuung auf §§ 11 c, 11 d Abs. 1–3, 11 g und 13 a.
 
 <sup>2</sup> Für Leistungen zugunsten von Bezügerinnen und Bezügern von Leistungen der IV, die nicht durch eine Spitex-Organisation oder eine Einzelperson mit einer kantonalen Spitex-Bewilligung erbracht werden, werden höchstens die Normtarife gemäss § 34 SLBG, insgesamt nicht mehr als Fr. 4800 pro Kalenderjahr, vergütet.
 
-###### § 12 c. Leistungen durch Familienangehörige
+###### § 11c[^16] d. Ambulante Pflege
 
-<sup>1</sup> Werden die Leistungen durch Familienangehörige erbracht, werden höchstens die Kosten ihres Erwerbsausfalls vergütet.
+<sup>1</sup> Als ambulante Pflege gelten alle Leistungen nach Art. 7 Abs. 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung[^18].
+
+<sup>2</sup> An die Kosten für Pflegeleistungen wird nur die Kostenbeteiligung nach Art. 25 a Abs. 5 KVG[^12] vergütet, soweit diese nach § 9 Abs. 2 des Pflegegesetzes von der Bezügerin oder dem Bezüger zu tragen ist.
+
+###### § 11d[^16] e. Nichtpflegerische Spitex-Leistungen
+
+<sup>1</sup> Als Hilfe und Betreuung gelten nichtpflegerische Spitex-Leistungen nach § 5 Abs. 2 lit. d des Pflegegesetzes[^7] und § 7 der Verordnung über die Pflegeversorgung.
+
+<sup>2</sup> Erbringt eine gemeindeeigene oder eine durch die Gemeinde beauftragte Spitex-Organisation die Leistungen, werden die in Rechnung gestellten Kosten vergütet.
+
+<sup>3</sup> Erbringt eine private Spitex-Organisation oder eine Privatperson mit einer kantonalen Spitex-Bewilligung die Leistungen, werden höchstens Fr. 50 brutto pro Stunde vergütet.
+
+<sup>4</sup> Werden Leistungen für Personen mit Anspruch auf Ergänzungsleistungen nach Art. 4 Abs. 1 Bst. a, a<sup>ter</sup> oder b Ziff. 1 ELG erbracht, werden zusätzlich folgende Beträge vergütet:
+
+- a. höchstens Fr. 50 brutto pro Stunde, wenn die Leistungen erbracht werden durch
+  - 1. eine von der Gemeinde bezeichnete Organisation,
+  - 2. eine gemeinnützige Organisation, die im Bereich der Altershilfe tätig ist,
+  - 3. einen gemeinnützigen Entlastungsdienst,
+- b. höchstens Fr. 34 brutto pro Stunde, insgesamt aber nicht mehr als Fr. 7400 pro Kalenderjahr, wenn die Leistungen erbracht werden durch
+  - 1. eine andere juristische Person,
+  - 2. eine Privatperson, die nicht im selben Haushalt lebt und nicht mit der Bezügerin oder dem Bezüger verwandt ist.
+
+###### § 11e[^16] f. Weitere Hilfe- und Betreuungsleistungen für Personen mit Leistungen der AHV
+
+<sup>1</sup> Als weitere Hilfe und Betreuung für Personen mit Anspruch auf Ergänzungsleistungen nach Art. 4 Abs. 1 Bst. a, a<sup>ter</sup> oder b Ziff. 1 ELG[^10] gelten:
+
+- a. Unterstützung bei der Haushaltsführung,
+- b. psychosoziale Betreuung und Begleitung, namentlich zur Wahrnehmung von Terminen, zum Kontakt mit der Aussenwelt und zur Prävention von sozialer Isolation und psychischen Krisen,
+- c. Entlastungsdienste,
+- d. Beratung sowie Leistungsabklärung und -koordination.
+
+<sup>2</sup> Vergütet werden:
+
+- a. höchstens Fr. 50 brutto pro Stunde, wenn die Leistungen erbracht werden durch
+  - 1. eine gemeindeeigene oder private Spitex-Organisation,
+  - 2. eine Privatperson mit einer kantonalen Spitex-Bewilligung,
+  - 3. eine von der Gemeinde bezeichnete Organisation,
+  - 4. eine gemeinnützige Organisation, die im Bereich der Altershilfe tätig ist,
+  - 5. einen gemeinnützigen Entlastungsdienst,
+- b. höchstens Fr. 34 brutto pro Stunde, insgesamt aber nicht mehr als Fr. 7400 pro Kalenderjahr, wenn die Leistungen erbracht werden durch
+  - 1. eine andere juristische Person,
+  - 2. eine Privatperson, die nicht im selben Haushalt lebt und nicht mit der Bezügerin oder dem Bezüger verwandt ist.
+
+###### § 11f[^16] g. Mittagstische und Mahlzeitendienste für Personen mit Leistungen der AHV
+
+<sup>1</sup> Für Mehrkosten für Leistungen von Mittagstischen und Mahlzeitendiensten, die durch eine von der Gemeinde bezeichnete Organisation oder eine gemeinnützige Organisation, die im Bereich der Altershilfe tätig ist, erbracht werden, werden Personen mit Anspruch auf Ergänzungsleistungen nach Art. 4 Abs. 1 Bst. a, a<sup>ter</sup> oder b Ziff. 1 ELG folgende Beträge vergütet:
+
+- a. höchstens Fr. 300 pro Monat für Mittagstische,
+- b. höchstens Fr. 360 pro Monat für Mahlzeitendienste.
+
+<sup>2</sup> Nimmt eine Bezügerin oder ein Bezüger Leistungen sowohl von Mittagstischen als auch Mahlzeitendiensten in Anspruch, gilt der höhere Betrag gemäss Abs. 1.
+
+<sup>3</sup> Die Beträge können nicht kumuliert werden.
+
+###### § 11g[^16] h. Leistungen durch Tages- oder Nachtheime, Tagesspitäler und Ambulatorien
+
+<sup>1</sup> Die Kosten für Hilfe, Pflege und Betreuung in einem Tages- oder Nachtheim, einem Tagesspital oder einem Ambulatorium werden vergütet.
+
+<sup>2</sup> Die Kostenbegrenzung nach § 11 Abs. 1 ZLG gilt sinngemäss.
+
+<sup>3</sup> Vorbehalten sind die Bestimmungen über die Vergütung der Kosten für Aufenthalte von Menschen mit Behinderungen in Tagesstrukturen nach § 14.
+
+###### § 12 i. Leistungen durch Familienangehörige
+
+<sup>1</sup> Werden die Leistungen nach §§ 11 c Abs. 1 und 11 d Abs. 1 durch Familienangehörige erbracht, werden höchstens die Kosten ihres Erwerbsausfalls vergütet.[^14]
 
 <sup>2</sup> Die Kosten werden nur vergütet, wenn die betreffenden Familienangehörigen
 
 - a. nicht in der Berechnung der Ergänzungsleistungen der bedürftigen Person eingeschlossen sind und
 - b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
-<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^17]
+<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^19]
 
-###### § 13 d. Bei direkt angestelltem Pflegepersonal
+###### § 13 j. Bei direkt angestelltem Pflegepersonal
 
-<sup>1</sup> Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^14] erbracht werden kann.
+<sup>1</sup> Werden Leistungen nach §§ 11 c Abs. 1 und 11 d Abs. 1 durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^13] erbracht werden kann.[^14]
 
 <sup>2</sup> Das Kantonale Sozialamt legt gegenüber den Durchführungsorganen im Einzelfall den Bedarf an Pflege und Betreuung und das Anforderungsprofil der anzustellenden Personen fest. Es wird dabei von einem Fachgremium beraten. Wird das Kantonale Sozialamt nicht beigezogen oder werden seine Vorgaben nicht eingehalten, werden keine Kosten vergütet.
 
-<sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^14] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
+<sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^13] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
 
-<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^17]
+<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^19]
 
-###### § 13a[^18] e. Vorübergehende Heimaufenthalte
+###### § 13a[^20] k. Vorübergehende Heimaufenthalte
 
 <sup>1</sup> Die Kosten für vorübergehende Heim- und Spitalaufenthalte werden den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung für die Dauer von längstens drei Monaten vergütet.
 
 <sup>2</sup> Von den Kosten wird ein angemessener Betrag für den Lebensunterhalt abgezogen.
 
-<sup>3</sup> Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG[^2] gilt sinngemäss.
+<sup>3</sup> Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG gilt sinngemäss.
 
 ###### § 14 Behinderte in Tagesstrukturen
 
@@ -156,17 +224,24 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 - b. die Tagesstruktur von einem öffentlichen oder gemeinnützigen Träger betrieben wird und
 - c. die Entlöhnung für eine Beschäftigung der behinderten Person in Geld höchstens Fr. 100 pro Monat beträgt.
 
-<sup>2</sup> Bei einem Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 ELG[^11] werden keine Kosten vergütet.
+<sup>2</sup> Bei einem Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 ELG[^10] werden keine Kosten vergütet.
 
-###### § 15 Transporte
+###### § 15[^14] Transporte
 
 <sup>1</sup> Vergütet werden die Kosten für
 
 - a. Notfalltransporte und notwendige Verlegungen in der Schweiz,
 - b. Transporte zum nächstgelegenen geeigneten medizinischen Behandlungsort,
-- c. Transporte zu Einrichtungen, die Tagesstrukturen nach Art. 14 Abs. 1 lit. b ELG[^11] und § 14 dieser Verordnung anbieten.
+- c. Transporte zu Einrichtungen, die Tagesstrukturen nach Art. 14 Abs. 1 lit. b ELG[^10] und § 14 dieser Verordnung anbieten.
 
-<sup>2</sup> In Fällen von Abs. 1 lit. b und c werden die Kosten vergütet, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
+<sup>2</sup> Für Personen mit Anspruch auf Ergänzungsleistungen nach Art. 4 Abs. 1 Bst. a, a<sup>ter</sup> oder b Ziff. 1 ELG werden zusätzlich Kosten vergütet für Transporte zu:
+
+- a. Mittagstischen in Einrichtungen nach § 11 f,
+- b. Einrichtungen, die Hilfe, Pflege und Betreuung in einem Tages- oder Nachtheim, Tagesspital oder Ambulatorium nach § 11 g anbieten.
+
+<sup>3</sup> In Fällen von Abs. 1 lit. b und c werden die Kosten vergütet, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
+
+<sup>4</sup> In Fällen von Abs. 2 werden die Auslagen für einen gemeinnützigen, auf Seniorinnen und Senioren ausgerichteten Transportdienst vergütet. Ist kein gemeinnütziger Transportdienst verfügbar, werden die tatsächlichen Transportkosten übernommen, soweit sie den ortsüblichen Tarifen entsprechen.
 
 ###### § 16 Hilfsmittel – a. Im Allgemeinen
 
@@ -176,7 +251,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>3</sup> Vergütet werden:
 
-- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^19],
+- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^21],
 - b. die Kosten für weitere, vom Kantonalen Sozialamt bezeichnete Hilfsmittel, Pflegehilfs- und Behandlungsgeräte,
 - c. die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 
@@ -198,7 +273,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>1</sup> Die Berechnung der Beihilfe für Ehepaare und Paare in eingetragener Partnerschaft richtet sich nach §§ 13 ff. ZLG.
 
-<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
+<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1 a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
 
 ###### § 19 Haushalte mit mehreren Personen
 
@@ -208,17 +283,17 @@ Bei Mehrpersonenhaushalten wird der rechnerische Anspruch auf Beihilfe um denjen
 
 ###### § 20 Anspruch
 
-<sup>1</sup> Zuschüsse nach § 19 a ZLG werden an Personen ausgerichtet, welche die Anspruchsvoraussetzungen von Art. 4, 5 und 32 ELG[^11] sowie von § 13 ZLG erfüllen und deren tatsächlicher Aufenthalt und zivilrechtlicher Wohnsitz sich im Kanton Zürich befinden.
+<sup>1</sup> Zuschüsse nach § 19 a ZLG werden an Personen ausgerichtet, welche die Anspruchsvoraussetzungen von Art. 4, 5 und 32 ELG[^10] sowie von § 13 ZLG erfüllen und deren tatsächlicher Aufenthalt und zivilrechtlicher Wohnsitz sich im Kanton Zürich befinden.
 
 <sup>2</sup> Das Kantonale Sozialamt kann Weisungen über Ausnahmen und zur Anrechenbarkeit von Kosten erlassen.
 
 <sup>3</sup> Bei Zuschüssen an in anerkannten Pflegeheimen oder Spitälern lebende Personen sind die Karenzfrist von § 13 ZLG betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.[^5]
 
-<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^20] sind die Karenzfristen von Art. 5 ELG[^11] und § 13 ZLG betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
+<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^22] sind die Karenzfristen von Art. 5 ELG[^10] und § 13 ZLG betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 ###### § 21 Verzicht auf Einkommen und Vermögen
 
-Auf Einkommens- und Vermögensverzichte sind Art. 11 Abs. 1 lit. g ELG[^11] und Art. 17 a ELV[^3] anwendbar.
+Auf Einkommens- und Vermögensverzichte sind Art. 11 Abs. 1 lit. g ELG[^10] und Art. 17 a ELV[^3] anwendbar.
 
 ###### § 22 Rückerstattung
 
@@ -232,7 +307,7 @@ Die Rückerstattung von Zuschüssen richtet sich nach den Bestimmungen für die 
 
 <sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 ZLG fest und richtet sie aus.[^5]
 
-<sup>3</sup> Wird der Bundesbeitrag an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG[^11] gekürzt, stellt das Kantonale Sozialamt den Kürzungsbetrag nach Massgabe der Pflichtwidrigkeit denjenigen Gemeinden in Rechnung, welche die Kürzung verursacht haben.[^18]
+<sup>3</sup> Wird der Bundesbeitrag an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG[^10] gekürzt, stellt das Kantonale Sozialamt den Kürzungsbetrag nach Massgabe der Pflichtwidrigkeit denjenigen Gemeinden in Rechnung, welche die Kürzung verursacht haben.[^20]
 
 # F. Schlussbestimmung
 
@@ -246,6 +321,16 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 
 Personen, denen vor dem 1. Januar 2027 Leistungen gemäss §§ 12 und 13 zugesprochen wurden, können diese weiterhin beziehen, sofern die entsprechenden Voraussetzungen weiterhin erfüllt sind und ihnen keine Leistungen gemäss dem Selbstbestimmungsgesetz zugesprochen wurden. Die Leistungen können verlängert und einem veränderten Bedarf angepasst werden.
 
+# Übergangsbestimmungen zur Änderung vom 22. Mai 2024
+
+(OS 79, 296)
+
+<sup>1</sup> Die Kosten für Hilfe und Betreuung zu Hause nach §§ 11 d Abs. 4 und 11 e, für Mittagstische und Mahlzeitendienste nach § 11 f, für Hilfe, Pflege und Betreuung in einem Nachtheim nach § 11 g sowie die Transportkosten nach § 15 Abs. 2 werden nur vergütet, wenn diese Leistungen ab dem 1. Januar 2025 bezogen werden.
+
+<sup>2</sup> Die Stundensätze für Betreuungsleistungen nach §§ 11 d Abs. 4 und 11 e Abs. 2 gelten ausschliesslich für Hilfe- und Betreuungsleistungen, die ab dem 1. Januar 2025 bezogen werden.
+
+<sup>3</sup> Die Gemeinden bezeichnen bis zum 31. Dezember 2026 eine oder mehrere Stellen für die Bedarfsbescheinigung nach § 11 a Abs. 2. Bis zu dieser Bezeichnung kann die Notwendigkeit der Leistungen nach § 11 d Abs. 4 sowie §§ 11 e und 11 f stattdessen ärztlich bescheinigt sein.
+
 [^1]: OS 63, 108; Begründung siehe ABl 2008, 424.
 [^2]: LS 831.3.
 [^3]: SR 831.301.
@@ -253,21 +338,24 @@ Personen, denen vor dem 1. Januar 2027 Leistungen gemäss §§ 12 und 13 zugespr
 [^5]: Fassung gemäss RRB vom 11. September 2013 (OS 68, 491; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
 [^6]: LS 813.20.
 [^7]: LS 855.1.
-[^8]: LS 855.2.
-[^9]: LS 852.2.
-[^10]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
-[^11]: SR 831.30.
-[^12]: Aufgehoben durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
-[^13]: SR 832.10.
-[^14]: SR 832.102.
-[^15]: Eingefügt durch RRB vom 19. April 2023 (OS 78, 299; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
-[^16]: LS 831.5.
-[^17]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
-[^18]: Eingefügt durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
-[^19]: SR 831.135.1.
-[^20]: SR 831.26.
-[^21]: LS 412.100.
-[^22]: LS 852.21.
-[^23]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
-[^24]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
-[^25]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 299; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
+[^8]: LS 852.2.
+[^9]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
+[^10]: SR 831.30.
+[^11]: Aufgehoben durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
+[^12]: SR 832.10.
+[^13]: SR 832.102.
+[^14]: Fassung gemäss RRB vom 22. Mai 2024 (OS 79, 296; ABl 2024-05-31). In Kraft seit 1. Januar 2025.
+[^15]: LS 855.11.
+[^16]: Eingefügt durch RRB vom 22. Mai 2024 (OS 79, 296; ABl 2024-05-31). In Kraft seit 1. Januar 2025.
+[^17]: LS 831.5.
+[^18]: SR 832.112.31.
+[^19]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
+[^20]: Eingefügt durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
+[^21]: SR 831.135.1.
+[^22]: SR 831.26.
+[^23]: LS 412.100.
+[^24]: LS 852.21.
+[^25]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^26]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
+[^27]: Eingefügt durch RRB vom 19. April 2023 (OS 78, 299; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
+[^28]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 299; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
