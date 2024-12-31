@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232460/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ Verordnung
 (vom 3. September 2014)1
 Der Kirchenrat,
 gestützt auf die Kirchenordnung vom 17. März 2009 (KO)6, die Personalverordnung vom 11. Mai 2010 (PVO)8 und die Vollzugsverordnung
-zur Personalverordnung vom 6. Juli 2011 (VVO PVO)9 und das Entschädigungsreglement vom 20. März 2007 (EntschR)7,
+zur Personalverordnung vom 6. Juli 2011 (VVO PVO)9,25
 beschliesst:
 
 1. Abschnitt: Gegenstand und Geltungsbereich
-§ 1. Diese Verordnung regelt in Ergänzung zur Kirchenordnung, Gegenstand
-zur Personalverordnung, zur Vollzugsverordnung zur Personalverordnung und zum Entschädigungsreglement das Pfarramt in der Landeskirche.
+§ 1.25 Diese Verordnung regelt in Ergänzung zur Kirchenordnung, Gegenstand
+zur Personalverordnung und zur Vollzugsverordnung zur Personalverordnung das Pfarramt in der Landeskirche.
 § 2. 1 Dieser Verordnung unterstehen Pfarrerinnen und Pfarrer Geltungsbereich
 gemäss § 4 PVO.
 a. Pfarrerinnen
@@ -40,7 +40,7 @@ A. Grundlagen
 § 5. 1 Die Wahl von Pfarrerinnen und Pfarrern erfolgt auf die Amtsdauer
 Amtsdauer gemäss Art. 21 Abs. 1 KO oder für deren Rest.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 1
 
@@ -119,7 +119,7 @@ sofern eine Pfarrerin oder ein Pfarrer den Gemeindekonvent leitet.
 und Verfahren19
 nach den für die Kirchenpflege massgebenden Bestimmungen.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 3
 
@@ -198,7 +198,7 @@ Wahlzettel aufgeführte Personen und die Wiederholung des gleichen
 Namens sind ungültig. Die vorgeschlagene Person ist gewählt, wenn sie
 mehr Ja-Stimmen als Nein-Stimmen erhalten hat.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 5
 
@@ -286,7 +286,7 @@ Pfarrer zusammen mit der Aufteilung der Stellenprozente mindestens
 sechs Monate vor Ablauf der Amtsdauer als Wahlvorschlag. Sie weist
 auf das Verfahren gemäss § 13 Abs. 3 des Kirchengesetzes4 hin.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 7
 
@@ -381,7 +381,7 @@ Kirchgemeindeversammlung oder des Kirchgemeindeparlaments
 im Umfang der zugeteilten Stellenprozente,
 b. im Übrigen im Rahmen der Anstellungsverfügung.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 9
 
@@ -467,7 +467,7 @@ b. bezüglich der einzelnen Bewerberinnen und Bewerber Abgabe einer
 Empfehlung zuhanden des Kirchenrates hinsichtlich der zu erfüllenden Zulassungsvoraussetzungen gemäss §§ 33 und 34, der Inhalte des Kolloquiums und des Zeitpunkts der Anmeldung zum
 Kolloquium,
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 11
 
@@ -551,7 +551,7 @@ die der Evangelisch-reformierten Kirche Schweiz21, der Gemeinschaft Evangelische
 c. von Bewerberinnen und Bewerbern gemäss § 31 lit. a und b die
 Bestätigung des Studienabschlusses in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, die Bestätigung über die Zulassung zum Pfarramt in einer
 Kirche gemäss lit. b und die Ordinationsurkunde,
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 13
 
@@ -634,7 +634,7 @@ auf die persönlichen und beruflichen Verhältnisse der Bewerberinnen
 und Bewerber auf zwei Termine aufteilen. Zwischen diesen liegen in
 der Regel mindestens ein und nicht mehr als sechs Monate.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 15
 
@@ -718,7 +718,7 @@ in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen
 dination die Wahlfähigkeit gemäss Art. 128 lit. b KO und stellt das
 Wahlfähigkeitszeugnis aus.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 17
 
@@ -757,9 +757,13 @@ Anspruch.
 
 Anstellung
 
-§ 50. 1 Die Anstellung als Aushilfe erfolgt gemäss § 192 VVO PVO.
-2 Sie erfolgt auf bestimmte Dauer oder bis zum Wegfall des Grundes, welcher der Anstellung zugrunde liegt, längstens aber für ein Jahr.
-
+§ 50.25 1 Die Anstellung als Aushilfe für die pfarramtliche Tätigkeit
+erfolgt zulasten der einer Kirchgemeinde gemäss Art. 117 KO zugeteilten
+Stellenprozente oder einer gemeindeeigenen Pfarrstelle gemäss Art. 119
+Abs. 1 KO.
+2 Die Anstellung erfolgt auf bestimmte Dauer oder bis zum Wegfall
+des Grundes, welcher der Anstellung zugrunde liegt, längstens aber für
+ein Jahr. Sie kann jeweils längstens um dieselbe Dauer verlängert werden. § 23 Abs. 2 PVO findet keine Anwendung.
 18
 
 Verordnung über das Pfarramt in der Landeskirche
@@ -796,7 +800,7 @@ notwendig ist.
 2 Der Kirchenrat umschreibt die Voraussetzungen gemäss Abs. 1 in
 geeigneter Weise näher.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 19
 
@@ -891,7 +895,7 @@ b. die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO.
 a. die im Pfarramt über höchstens 100 Stellenprozent verfügen und
 b. in denen zwei Personen, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben, die der Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente übernehmen.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 21
 
@@ -976,7 +980,7 @@ pro Woche,
 b. bei einem Stellenpensum von weniger als 50% bis zu einem Halbtag
 pro zwei Wochen.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 23
 
@@ -1068,7 +1072,7 @@ Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr 
 2 Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in
 Anspruch nimmt, die Kosten dieser Einzelvertretung.15
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 25
 
@@ -1087,10 +1091,13 @@ Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO.
 Pfarrer im Einzelfall aufgrund der Lohnentwicklung gemäss § 93 erreichen kann.
 3 Soweit in einem Jahr keine individuelle Lohnerhöhung gemäss § 52
 VVO PVO9 gewährt wurde, wird für das betreffende Jahr keine nutzbare Erfahrung angerechnet.
-4 Zur Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO
+4 Wurde in einem Jahr eine individuelle Lohnerhöhung gewährt,
+bleibt für die Anrechnung der entsprechenden Stufen § 52 b VVO PVO
+vorbehalten.24
+5 Zur Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO
 PVO werden die Stufen hinzugezählt, die gemäss Abs. 2 anrechenbar
 sind.
-5 Anhand der Zahl der anrechenbaren Stufen gemäss Abs. 3 wird
+6 Anhand der Zahl der anrechenbaren Stufen gemäss Abs. 3 wird
 die Stufe innerhalb der massgebenden Lohnklasse gemäss Anhang 3
 VVO PVO bestimmt.
 
@@ -1149,7 +1156,7 @@ B. Stellvertreterinnen und Stellvertreter
 Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in die Lohnklasse 16 gemäss Anhang 3 VVO PVO eingereiht, soweit nicht gemäss
 § 90 die Voraussetzungen für die Einreihung in die Lohnklasse 17 erfüllt sind.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 27
 
@@ -1181,9 +1188,9 @@ einer Institution die Stellvertretung einer anderen Pfarrerin oder eines
 anderen Pfarrers dieser Kirchgemeinde oder Institution wahr, so wird
 diese Stellvertretung entsprechend der Einreihung der eigenen Tätigkeit entschädigt.
 3 Der Lohn von Pfarrerinnen und Pfarrern, die über die Beendigung
-des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2
-lit. b PVO hinaus in einem Pfarramt tätig sind, wird auf Stufe 15 der
-Lohnklasse 16 gemäss Anhang 3 VVO PVO festgesetzt.19
+des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b
+PVO hinaus in einem Pfarramt tätig sind, wird in der Lohnklasse 16
+gemäss Anhang 3 VVO PVO auf der bisherigen Stufe festgesetzt.25
 
 C. Aushilfen für die pfarramtliche Tätigkeit
 Lohn
@@ -1199,7 +1206,7 @@ Verordnung über das Pfarramt in der Landeskirche
 181.402
 
 D. Individuelle Lohnerhöhung
-§ 93.19 1 Die Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO Lohnentwicklung
+§ 93.25 1 Die Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO Lohnentwicklung
 umfassen je vier Lohnentwicklungsbereiche:
 a. Stufen 2–17, entsprechend 8 individuellen Lohnerhöhungen zu
 durchschnittlich 2 Stufen, insgesamt 16 Stufen,
@@ -1210,11 +1217,13 @@ durchschnittlich 1 Stufe, insgesamt 6 Stufen,
 d. Stufen 35–41, entsprechend 12 individuellen Lohnerhöhungen zu
 durchschnittlich einer ½ Stufe, insgesamt 6 Stufen.
 2 Ausgehend von der Ersteinstufung gemäss § 81, wird Pfarrerinnen
-und Pfarrern aufgrund ihrer jeweiligen Einstufung in einem Lohnentwicklungsbereich gemäss Abs. 1 die in diesen Lohnentwicklungsbereich
-vorgesehene individuelle Lohnerhöhung gewährt.
-3 Eine individuelle Lohnerhöhung umfasst mindestens eine Stufe
+und Pfarrern aufgrund ihrer jeweiligen Einstufung in einem Lohnentwicklungsbereich gemäss Abs. 1 die in diesem Lohnentwicklungsbereich
+vorgesehene individuelle Lohnerhöhung gewährt. Vorbehalten bleibt
+Abs. 3.
+3 Die letzte individuelle Lohnerhöhung innerhalb eines Lohnentwicklungsbereichs erfolgt in die höchste Stufe dieses Lohnentwicklungsbereichs.
+4 Eine individuelle Lohnerhöhung umfasst mindestens eine Stufe
 und höchstens drei Stufen.
-4 Ab dem Erreichen von Stufe 41 der Lohnklassen 16 und 17 gemäss
+5 Ab dem Erreichen von Stufe 41 der Lohnklassen 16 und 17 gemäss
 Anhang 3 VVO PVO werden keine individuellen Lohnerhöhungen mehr
 gewährt.
 
@@ -1227,18 +1236,19 @@ wohnt.
 nur auf Beginn einer Amtsdauer der Pfarrerinnen und Pfarrer zur Wohnsitznahme in der Kirchgemeinde gemäss Art. 122 Abs. 1 und 2 KO verpflichten.
 3 Sie hört die Pfarrerinnen und Pfarrer sowie den Pfarrkonvent vor
 ihrem Entscheid an.
-4 Die Kirchenpflege berücksichtigt bei ihrem Entscheid insbesondere
-die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO, die Interessen
-der Kirchgemeinde sowie die persönlichen und familiären Verhältnisse
-der Pfarrerinnen und Pfarrer.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 29
 
 181.402
 
 Verordnung über das Pfarramt in der Landeskirche
+
+4 Die Kirchenpflege berücksichtigt bei ihrem Entscheid insbesondere
+die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO, die Interessen
+der Kirchgemeinde sowie die persönlichen und familiären Verhältnisse
+der Pfarrerinnen und Pfarrer.
 
 14. Abschnitt: Pfarrhaus, Pfarrwohnung und Amtsräume19
 A. Anforderungen
@@ -1275,18 +1285,16 @@ des Pfarrers, bestehend aus Arbeitszimmer und Sprechzimmer einschliesslich Warte
 2 Nasszellen, Verkehrsflächen und Nebennutzflächen sind in den
 Flächen gemäss Abs. 1 lit. b und c nicht enthalten.
 
-Ausbaustandard
-
-§ 97. 1 Pfarrhäuser und Pfarrwohnungen weisen einen zeitgemässen und soliden Ausbau auf, der dem eines Einfamilienhauses mittlerer
-Preislage und Komfortstufe im allgemeinen Wohnungsbau entspricht.
-2 Ein Anspruch auf Neuwertigkeit besteht nicht.
-
 30
 
 Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
+§ 97. 1 Pfarrhäuser und Pfarrwohnungen weisen einen zeitgemäs- Ausbaustandard
+sen und soliden Ausbau auf, der dem eines Einfamilienhauses mittlerer
+Preislage und Komfortstufe im allgemeinen Wohnungsbau entspricht.
+2 Ein Anspruch auf Neuwertigkeit besteht nicht.
 § 98. §§ 94–97 gelten in gleicher Weise für:
 Mietliegena. Pfarrerinnen und Pfarrern von der Kirchgemeinde zur Verfügung schaften
 gestellte Pfarrhäuser und Pfarrwohnungen, die nicht im Eigentum
@@ -1309,15 +1317,11 @@ sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet
 sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in
 diesen Bestimmungen keine Regelung, so sind die Bestimmungen des
 Obligationenrechts12 über die Miete sinngemäss anwendbar.
-2 Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertag abgeschlossen, wenn
+2 Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertrag abgeschlossen, wenn
 a. gewählte Pfarrerinnen und Pfarrer ein Pfarrhaus oder eine Pfarrwohnung in der Kirchgemeinde bewohnen, in der sie tätig sind,
 b. die Voraussetzungen gemäss § 171 Abs. 2 VVO PVO erfüllt sind,
-c. eine Pfarrerin oder ein Pfarrer bis zum Stellenantritt im Wahlverhältnis oder nach Beendigung des Wahlverhältnisses im Pfarrhaus oder
-in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er
-als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a
-KO tätig ist.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 31
 
@@ -1325,10 +1329,13 @@ KO tätig ist.
 
 Verordnung über das Pfarramt in der Landeskirche
 
+c. eine Pfarrerin oder ein Pfarrer bis zum Stellenantritt im Wahlverhältnis oder nach Beendigung des Wahlverhältnisses im Pfarrhaus oder
+in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er
+als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a
+KO tätig ist.
 3 Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag
 nach den Bestimmungen des Obligationenrechts12. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen
 Eigenbedarfs an.
-
 Dauer
 
 § 101. 1 Der Anspruch von Pfarrerinnen und Pfarrern auf Nutzung
@@ -1362,18 +1369,16 @@ die Kirchenpflege.
 2 Die Kirchenpflege kann im Rahmen der Bewilligung gemäss Abs. 1
 eine angemessene Entschädigung für die gewerbliche Nutzung festsetzen.
 
-Übergabe
-
-§ 104. 1 Die Kirchenpflege übergibt das Pfarrhaus oder die Pfarrwohnung einschliesslich der Amtsräume und der Autoabstellplätze in
-einem zum vorausgesetzten Gebrauch tauglichen und gut gereinigten
-sowie Garten und Umgebung in gepflegtem Zustand.
-
 32
 
 Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
+§ 104. 1 Die Kirchenpflege übergibt das Pfarrhaus oder die Pfarr- Übergabe
+wohnung einschliesslich der Amtsräume und der Autoabstellplätze in
+einem zum vorausgesetzten Gebrauch tauglichen und gut gereinigten
+sowie Garten und Umgebung in gepflegtem Zustand.
 2 Die Kirchenpflege und die Pfarrerin oder der Pfarrer verständigen
 sich über den Zeitpunkt der Übergabe. Kommt eine Verständigung nicht
 zustande, so entscheidet die Kirchenpflege.
@@ -1385,7 +1390,6 @@ Pfarrwohnung einschliesslich Amtsräume, Autoabstellplätze, Garten und
 Umgebung als im protokollierten Zustand übergeben.
 5 Pfarrerinnen und Pfarrer tragen die Kosten für die Anfertigung von
 Namensschildern an Sonnerie, Briefkasten sowie Haus- und Wohnungstür.
-
 § 105. 1 Das Pfarrhaus oder die Pfarrwohnung einschliesslich der Rückgabe
 Amtsräume und der Autoabstellplätze sind vollständig geräumt, gut
 gereinigt und in gutem Zustand unter Berücksichtigung der aus der
@@ -1407,10 +1411,7 @@ zu lassen.
 Mängel, für die diese oder dieser einzustehen hat, unverzüglich und
 Mängel, die trotz übungsgemässer Prüfung bei der Rückgabe nicht
 erkennbar waren, spätestens ein Jahr nach der Rückgabe mit.
-§ 106. 1 Die Kirchenpflege erstellt bei der Übergabe des Pfarr- Schlüssel
-hauses oder der Pfarrwohnung ein Schlüsselverzeichnis.
-
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 33
 
@@ -1418,6 +1419,9 @@ hauses oder der Pfarrwohnung ein Schlüsselverzeichnis.
 
 Verordnung über das Pfarramt in der Landeskirche
 
+Schlüssel
+
+§ 106. 1 Die Kirchenpflege erstellt bei der Übergabe des Pfarrhauses oder der Pfarrwohnung ein Schlüsselverzeichnis.
 2 Die Pfarrerin oder der Pfarrer darf zusätzliche Schlüssel nur mit
 schriftlicher Einwilligung der Kirchenpflege anfertigen lassen. Sie oder
 er übergibt solche Schlüssel bei der Rückgabe des Pfarrhauses oder
@@ -1460,7 +1464,6 @@ b. das Arbeitszimmer sowie das Sprech- und Wartezimmer als Amtsräume, soweit di
 Pfarrwohnung eine Einheit bilden.
 2 Pfarrerinnen und Pfarrer nutzen nach Möglichkeit vorhandene
 IT-Mittel der Kirchgemeinde.
-
 34
 
 Verordnung über das Pfarramt in der Landeskirche
@@ -1512,7 +1515,7 @@ Kosten für elektrische Energie und Gas,
 Kabelempfangsgebühren,
 Kosten des Gemeinwesens für Schneeräumung sowie für die Reinigung privater Zugangsstrassen und -wege,
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 35
 
@@ -1598,7 +1601,7 @@ und Jalousien sowie Balkone und Terrassen.
 2 Pfarrerinnen und Pfarrer haben die zum Pfarrhaus oder zur Pfarrwohnung gehörenden Bepflanzungen auf Sitzplätzen, Balkonen und
 Terrassen so zu pflegen, dass ein übermässiger Pflanzenwuchs verhindert wird.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 37
 
@@ -1694,7 +1697,7 @@ c. im privaten Teil des Gartens und der Umgebung.
 3 Die Kirchenpflege kann mit den Pfarrerinnen und Pfarrern durch
 schriftliche Vereinbarung eine abweichende Regelung treffen.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 39
 
@@ -1785,7 +1788,7 @@ ben:
 Rechts
 a. Verordnung über die Neuwahl von Pfarrern vom 1. Dezember 1976,
 b. Satzungen für Kolloquien vom 18. August 1982,
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 41
 
@@ -1864,7 +1867,7 @@ festgesetzt wurde, können binnen sechs Monaten ab dem Inkrafttreten
 dieser Änderung der Verordnung über das Pfarramt in der Landeskirche die Überprüfung ihres Anfangslohns gemäss §§ 81–84 verlangen.
 Sie legen die hierfür nötigen Nachweise vor.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 43
 
@@ -1930,6 +1933,10 @@ seit 1. Januar 2022.
 seit 1. Januar 2022.
 23 Fassung gemäss B vom 7. Juni 2023 (OS 78, 313; ABl 2023-06-16). In Kraft seit
 1. Oktober 2023.
-1. 10. 23 - 122
+24 Eingefügt durch B vom 12. Juni 2024 (OS 79, 389; ABl 2024-06-28). In Kraft
+seit 1. Januar 2025.
+25 Fassung gemäss B vom 12. Juni 2024 (OS 79, 389; ABl 2024-06-28). In Kraft
+seit 1. Januar 2025.
+1. 1. 25 - 127
 
 45
