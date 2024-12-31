@@ -3,252 +3,112 @@ jurisdiction: "VS"
 number: "850.2"
 title: "Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/243971/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.2/versions/3350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18722"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.2
 
-Gesetz
-über die Harmonisierung der Finanzierung
-der Sozialsysteme sowie der Systeme für die
-soziale und berufliche Eingliederung
-vom 08.04.2004 (Stand 01.01.2015)
+Gesetz<br>über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung \*
+
+(HarmG)
+
+vom 08.04.2004 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 31 Absatz 1 und 42 Absatz 1 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
-Art. 1
-1
 
-Ziele
+###### Art. 1 Ziele
 
-Das vorliegende Gesetz hat folgende Zielsetzungen:
+<sup>1</sup> Das vorliegende Gesetz hat folgende Zielsetzungen:
 
-a)
+- a) die Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung, die gemeinsam zu Lasten des Kantons und der Gemeinden gehen, zu harmonisieren;
+- b) die Zusammenarbeit zwischen den Organen, die mit der Anwendung der Gesetze, welche die in Artikel 2 aufgeführten Bereiche betreffen, betraut sind, mithin zu fördern;
+- c) die Transparenz und die Planung der Kosten zu Lasten des Kantons und der Gemeinden zu verbessern.
 
-b)
+###### Art. 2 Geltungsbereich
 
-c)
+<sup>1</sup> Das vorliegende Gesetz gilt für die Sozialsysteme sowie die Systeme für die soziale und berufliche Eingliederung, die im Rahmen:
 
-die Finanzierung der Sozialsysteme sowie der Systeme für die soziale
-und berufliche Eingliederung, die gemeinsam zu Lasten des Kantons
-und der Gemeinden gehen, zu harmonisieren;
-die Zusammenarbeit zwischen den Organen, die mit der Anwendung
-der Gesetze, welche die in Artikel 2 aufgeführten Bereiche betreffen,
-betraut sind, mithin zu fördern;
-die Transparenz und die Planung der Kosten zu Lasten des Kantons
-und der Gemeinden zu verbessern.
+- a) der Eintreibung von Unterhaltsbeiträgen und der Entrichtung von Vorschüssen;
+- b) der Ergänzungsleistungen zur AHV/IV;
+- c) \* …
+- d) \* …
+- e) der Massnahmen zugunsten von Arbeitslosen;
+- f) der Eingliederung und der Sozialhilfe;
+- g) \* der Eingliederung von Menschen mit Behinderungen;
+- h) \* der finanziellen Unterstützung für Zahnbehandlungen
 
-Art. 2
-
-Geltungsbereich
-
-Das vorliegende Gesetz gilt für die Sozialsysteme sowie die Systeme für
-die soziale und berufliche Eingliederung, die im Rahmen:
-1
-
-a)
-
-der Eintreibung von Unterhaltsbeiträgen und der Entrichtung von Vorschüssen;
-b)
-der Ergänzungsleistungen zur AHV/IV;
-c) * …
-d) * …
-e)
-der Massnahmen zugunsten von Arbeitslosen;
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-850.2
-f)
-der Eingliederung und der Sozialhilfe;
-g) * der Eingliederung von Behinderten;
 festgelegt sind.
-Art. 3
 
-Grundsätze der Kostenaufteilung
+###### Art. 3 Grundsätze der Kostenaufteilung
 
-Die Finanzierung der in Artikel 2 vorgesehenen Systeme wird zu 70 Prozent vom Kanton und zu 30 Prozent von den Gemeinden getragen. *
-1
+<sup>1</sup> Die Finanzierung der in Artikel 2 vorgesehenen Systeme wird zu 70 Prozent vom Kanton und zu 30 Prozent von den Gemeinden getragen. \*
 
-2
+<sup>2</sup> Der Anteil der Gemeinden wird wie folgt festgelegt:
 
-Der Anteil der Gemeinden wird wie folgt festgelegt:
+- a) \* ein Sockelbetrag von 11 Prozent der Gesamtausgaben, aufgeteilt im Verhältnis zu den eingegangenen Verpflichtungen für die Personen, die in der jeweiligen Gemeinde Wohnsitz haben;
+- b) \* der Restbetrag von 19 Prozent wird unter allen Gemeinden im Verhältnis zu ihrer Bevölkerungszahl aufgeteilt.
 
-a) * ein Sockelbetrag von 11 Prozent der Gesamtausgaben, aufgeteilt im
-Verhältnis zu den eingegangenen Verpflichtungen für die Personen,
-die in der jeweiligen Gemeinde Wohnsitz haben;
-b) * der Restbetrag von 19 Prozent wird unter allen Gemeinden im Verhältnis zu ihrer Bevölkerungszahl aufgeteilt.
-Art. 4
-1
+###### Art. 4 Änderung von Erlassen
 
-Änderung von Erlassen
+<sup>1</sup> Änderung von Erlassen:
 
-Änderung von Erlassen:
+- a) Gesetz über die Eintreibung von Unterhaltsbeiträgen und die Entrichtung von Vorschüssen vom 17. November 1980;
+- b) Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV vom 29. September 1998;
+- c) Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 12. November 1998;
+- d) Gesetz über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen vom 13. November 1995;
+- e) Gesetz über die Eingliederung und die Sozialhilfe vom 29. März 1996.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 5 Schlussbestimmungen
 
-Gesetz über die Eintreibung von Unterhaltsbeiträgen und die Entrichtung von Vorschüssen vom 17. November 1980;
-Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen
-zur AHV/IV vom 29. September 1998;
-Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 12. November 1998;
-Gesetz über die Beschäftigung und die Massnahmen zugunsten von
-Arbeitslosen vom 13. November 1995;
-Gesetz über die Eingliederung und die Sozialhilfe vom 29. März 1996.
+<sup>1</sup> Der Staatsrat erlässt die für die Ausführung dieses Gesetzes notwendigen Bestimmungen.
 
-Art. 5
+<sup>2</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-Schlussbestimmungen
+<sup>3</sup> Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
 
-Der Staatsrat erlässt die für die Ausführung dieses Gesetzes notwendigen
-Bestimmungen.
-1
+CSW BO/Abl. 19/2004, 53/2004
 
-2
+# Änderungstabelle - Nach Beschluss
 
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 08.04.2004 | 01.01.2005 | Erlass | Erstfassung | BO/Abl. 19/2004, 53/2004 |
+| 16.06.2010 | 01.01.2011 | Art. 2 Abs. 1, c) | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 2 Abs. 1, d) | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 2 Abs. 1, g) | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 Abs. 2, a) | geändert | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 Abs. 2, b) | geändert | BO/Abl. 28/2010, 51/2010 |
+| 15.09.2011 | 01.01.2015 | Art. 3 Abs. 1 | geändert | BO/Abl. 38/2011, 43/2014 |
+| 15.09.2011 | 01.01.2015 | Art. 3 Abs. 2, a) | geändert | BO/Abl. 38/2011, 43/2014 |
+| 15.09.2011 | 01.01.2015 | Art. 3 Abs. 2, b) | geändert | BO/Abl. 38/2011, 43/2014 |
+| 14.03.2024 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 2 Abs. 1, h) | eingefügt | RO/AGS 2024-101 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
-
-2
-
-850.2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-08.04.2004
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-15.09.2011
-15.09.2011
-15.09.2011
-
-Inkrafttreten
-01.01.2005
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2015
-
-Element
-Erlass
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, g)
-Art. 3 Abs. 1
-Art. 3 Abs. 2, a)
-Art. 3 Abs. 2, b)
-Art. 3 Abs. 1
-Art. 3 Abs. 2, a)
-Art. 3 Abs. 2, b)
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 19/2004, 53/2004
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 38/2011, 43/2014
-
-3
-
-850.2
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, g)
-Art. 3 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 2, a)
-Art. 3 Abs. 2, a)
-Art. 3 Abs. 2, b)
-Art. 3 Abs. 2, b)
-
-4
-
-Beschluss
-08.04.2004
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-15.09.2011
-16.06.2010
-15.09.2011
-16.06.2010
-15.09.2011
-
-Inkrafttreten
-01.01.2005
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2011
-01.01.2015
-01.01.2011
-01.01.2015
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 19/2004, 53/2004
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 08.04.2004 | 01.01.2005 | Erstfassung | BO/Abl. 19/2004, 53/2004 |
+| Erlasstitel | 14.03.2024 | 01.01.2025 | geändert | RO/AGS 2024-101 |
+| Art. 2 Abs. 1, c) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 Abs. 1, d) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 Abs. 1, g) | 16.06.2010 | 01.01.2011 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 Abs. 1, g) | 14.03.2024 | 01.01.2025 | geändert | RO/AGS 2024-101 |
+| Art. 2 Abs. 1, h) | 14.03.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-101 |
+| Art. 3 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 3 Abs. 1 | 15.09.2011 | 01.01.2015 | geändert | BO/Abl. 38/2011, 43/2014 |
+| Art. 3 Abs. 2, a) | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 3 Abs. 2, a) | 15.09.2011 | 01.01.2015 | geändert | BO/Abl. 38/2011, 43/2014 |
+| Art. 3 Abs. 2, b) | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 3 Abs. 2, b) | 15.09.2011 | 01.01.2015 | geändert | BO/Abl. 38/2011, 43/2014 |

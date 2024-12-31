@@ -3,243 +3,110 @@ jurisdiction: "VS"
 number: "850.2"
 title: "Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/243971/fr"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.2/versions/3350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18722"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.2
 
-Loi
-sur l'harmonisation du financement des
-régimes sociaux et d'insertion socioprofessionnelle
-du 08.04.2004 (état 01.01.2015)
+Loi<br>sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle \*
+
+(LHarm)
+
+du 08.04.2004 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 31 alinéa 1 et 42 alinéa 1 de la Constitution cantonale;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
-Art. 1
-1
 
-Buts
+###### Art. 1 Buts
 
-La présente loi a pour buts:
+<sup>1</sup> La présente loi a pour buts:
 
-a)
-b)
-c)
+- a) d'harmoniser le financement des régimes sociaux et d'insertion socio-professionnelle mis à charge conjointe de l'Etat et des communes;
+- b) de favoriser ainsi la collaboration entre les organes chargés de l'application des lois régissant les domaines cités à l'article 2;
+- c) d'améliorer la transparence et la prévisibilité des coûts à charge du canton et des communes.
 
-d'harmoniser le financement des régimes sociaux et d'insertion socioprofessionnelle mis à charge conjointe de l'Etat et des communes;
-de favoriser ainsi la collaboration entre les organes chargés de l'application des lois régissant les domaines cités à l'article 2;
-d'améliorer la transparence et la prévisibilité des coûts à charge du
-canton et des communes.
+###### Art. 2 Champ d'application
 
-Art. 2
+<sup>1</sup> La présente loi s'applique aux régimes sociaux et d'insertion socio-professionnelle définis dans le cadre:
 
-Champ d'application
+- a) du recouvrement des pensions alimentaires et le versement d'avances;
+- b) des prestations complémentaires à l'AVS/AI;
+- c) \* …
+- d) \* …
+- e) des mesures en faveur des chômeurs;
+- f) de l'intégration et de l'aide sociale;
+- g) \* de l'intégration des personnes en situation de handicap;
+- h) \* de l'aide financière aux soins dentaires.
 
-La présente loi s'applique aux régimes sociaux et d'insertion socio-professionnelle définis dans le cadre:
-1
+###### Art. 3 Principes de répartition
 
-a)
+<sup>1</sup> Le financement des régimes prévus à l'article 2 est pris en charge à raison de 70 pour cent par le canton et de 30 pour cent par les communes. \*
 
-du recouvrement des pensions alimentaires et le versement
-d'avances;
-b)
-des prestations complémentaires à l'AVS/AI;
-c) * …
-d) * …
-e)
-des mesures en faveur des chômeurs;
-f)
-de l'intégration et de l'aide sociale;
-* Tableaux des modifications à la fin du document
+<sup>2</sup> La part à charge des communes est répartie comme suit:
 
-1
+- a) \* préciput de 11 pour cent des dépenses totales, réparti proportionnellement aux montants engagés pour les personnes domiciliées dans chacune d'entre elles;
+- b) \* solde de 19 pour cent, réparti sur l'ensemble des communes en fonction de leur population.
 
-850.2
-g) * de l'intégration des personnes handicapées.
-Art. 3
+###### Art. 4 Modification du droit
 
-Principes de répartition
+<sup>1</sup> Sont modifiées:
 
-Le financement des régimes prévus à l'article 2 est pris en charge à raison
-de 70 pour cent par le canton et de 30 pour cent par les communes. *
-1
+- a) loi sur le recouvrement des pensions alimentaires et le versement d’avances du 17 novembre 1980;
+- b) loi d'application de la loi fédérale sur les prestations complémentaires à l'AVS/AI du 29 septembre 1998;
+- c) loi d’application de la loi fédérale sur l’assurance-vieillesse et survivants du 12 novembre 1998;
+- d) loi sur l’emploi et les mesures en faveur des chômeurs du 13 novembre 1995;
+- e) loi sur l’intégration et l’aide sociale du 29 mars 1996.
 
-2
+###### Art. 5 Dispositions finales
 
-La part à charge des communes est répartie comme suit:
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires à l'exécution de la présente loi.
 
-a) * préciput de 11 pour cent des dépenses totales, réparti proportionnellement aux montants engagés pour les personnes domiciliées dans chacune d'entre elles;
-b) * solde de 19 pour cent, réparti sur l'ensemble des communes en fonction de leur population.
-Art. 4
-1
+<sup>2</sup> La présente loi est soumise au référendum facultatif.
 
-Modification du droit
+<sup>3</sup> Le Conseil d'Etat fixe la date de son entrée en vigueur.
 
-Sont modifiées:
+RCV BO/Abl. 19/2004, 53/2004
 
-a)
-b)
-c)
-d)
-e)
+# Tableau des modifications par date de décision
 
-loi sur le recouvrement des pensions alimentaires et le versement
-d’avances du 17 novembre 1980;
-loi d'application de la loi fédérale sur les prestations complémentaires
-à l'AVS/AI du 29 septembre 1998;
-loi d’application de la loi fédérale sur l’assurance-vieillesse et survivants du 12 novembre 1998;
-loi sur l’emploi et les mesures en faveur des chômeurs du 13 novembre 1995;
-loi sur l’intégration et l’aide sociale du 29 mars 1996.
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 08.04.2004 | 01.01.2005 | Acte législatif | première version | BO/Abl. 19/2004, 53/2004 |
+| 16.06.2010 | 01.01.2011 | Art. 2 al. 1, c) | abrogé | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 2 al. 1, d) | abrogé | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 2 al. 1, g) | introduit | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 al. 1 | modifié | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 al. 2, a) | modifié | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 3 al. 2, b) | modifié | BO/Abl. 28/2010, 51/2010 |
+| 15.09.2011 | 01.01.2015 | Art. 3 al. 1 | modifié | BO/Abl. 38/2011, 43/2014 |
+| 15.09.2011 | 01.01.2015 | Art. 3 al. 2, a) | modifié | BO/Abl. 38/2011, 43/2014 |
+| 15.09.2011 | 01.01.2015 | Art. 3 al. 2, b) | modifié | BO/Abl. 38/2011, 43/2014 |
+| 14.03.2024 | 01.01.2025 | Titre de l'acte législatif | modifié | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 2 al. 1, g) | modifié | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 2 al. 1, h) | introduit | RO/AGS 2024-101 |
 
-Art. 5
+# Tableau des modifications par disposition
 
-Dispositions finales
-
-Le Conseil d'Etat édicte les dispositions nécessaires à l'exécution de la
-présente loi.
-1
-
-2
-
-La présente loi est soumise au référendum facultatif.
-
-3
-
-Le Conseil d'Etat fixe la date de son entrée en vigueur.
-
-2
-
-850.2
-
-Tableau des modifications par date de décision
-Adoption
-08.04.2004
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-15.09.2011
-15.09.2011
-15.09.2011
-
-Entrée en vigueur
-01.01.2005
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2015
-
-Elément
-Acte législatif
-Art. 2 al. 1, c)
-Art. 2 al. 1, d)
-Art. 2 al. 1, g)
-Art. 3 al. 1
-Art. 3 al. 2, a)
-Art. 3 al. 2, b)
-Art. 3 al. 1
-Art. 3 al. 2, a)
-Art. 3 al. 2, b)
-
-Modification
-première version
-abrogé
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-BO/Abl. 19/2004, 53/2004
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 38/2011, 43/2014
-
-3
-
-850.2
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 2 al. 1, c)
-Art. 2 al. 1, d)
-Art. 2 al. 1, g)
-Art. 3 al. 1
-Art. 3 al. 1
-Art. 3 al. 2, a)
-Art. 3 al. 2, a)
-Art. 3 al. 2, b)
-Art. 3 al. 2, b)
-
-4
-
-Adoption
-08.04.2004
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-15.09.2011
-16.06.2010
-15.09.2011
-16.06.2010
-15.09.2011
-
-Entrée en vigueur
-01.01.2005
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2011
-01.01.2015
-01.01.2011
-01.01.2015
-
-Modification
-première version
-abrogé
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-BO/Abl. 19/2004, 53/2004
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
-BO/Abl. 28/2010, 51/2010
-BO/Abl. 38/2011, 43/2014
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 08.04.2004 | 01.01.2005 | première version | BO/Abl. 19/2004, 53/2004 |
+| Titre de l'acte législatif | 14.03.2024 | 01.01.2025 | modifié | RO/AGS 2024-101 |
+| Art. 2 al. 1, c) | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 al. 1, d) | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 al. 1, g) | 16.06.2010 | 01.01.2011 | introduit | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 al. 1, g) | 14.03.2024 | 01.01.2025 | modifié | RO/AGS 2024-101 |
+| Art. 2 al. 1, h) | 14.03.2024 | 01.01.2025 | introduit | RO/AGS 2024-101 |
+| Art. 3 al. 1 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 3 al. 1 | 15.09.2011 | 01.01.2015 | modifié | BO/Abl. 38/2011, 43/2014 |
+| Art. 3 al. 2, a) | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 3 al. 2, a) | 15.09.2011 | 01.01.2015 | modifié | BO/Abl. 38/2011, 43/2014 |
+| Art. 3 al. 2, b) | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 3 al. 2, b) | 15.09.2011 | 01.01.2015 | modifié | BO/Abl. 38/2011, 43/2014 |
