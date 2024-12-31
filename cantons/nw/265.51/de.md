@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51"
 title: "Verordnung zum Gesetz über die amtlichen Kosten"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236428/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13012"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die amtlichen Kosten
 (Gebührenverordnung, GebV)
-vom 20. Februar 2024 (Stand 1. März 2024)
+vom 20. Februar 2024 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -1076,6 +1076,59 @@ Arbeitsbewilligung für Schutzbedürftige (S)
 10
 
 265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
+1.4
+
+Publikationsgesetzgebung (NG
+141.1)
+
+1.4.1
+
+Amtsblatt
+
+1.4.1.1
+
+Jahresabonnement
+
+66.-
+
+1.4.1.2
+
+Publikation allgemein
+
+30.-
+
+1.4.1.3
+
+Publikation in den Rubriken Schuldbetreibungen, Konkurse, Nachlassverfahren
+
+15.-
+
+1.4.1.4
+
+Publikation von Handesregistereintragungen
+
+gebührenfrei
+
+1.4.2
+
+Einzelausgaben kantonaler Erlasse
+
+1.4.2.1
+
+je Seite
+
+0.20 (insgesamt mindestens 2.-)
+
+1.4.2.2
+
+je Zustellung
+
+5.-
+
 § A1-2
 
 Zivilrecht, Strafrecht, Rechtspflege, Vollzug
@@ -1118,6 +1171,17 @@ die Kindes- und Erwachsenenschutzbehörde
 2.1.2.1
 
 im Allgemeinen
+
+60.–
+
+150.– bis 2'000.–
+
+11
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 2.1.2.2
 
@@ -1179,17 +1243,6 @@ Amtshandlungen des Viehinspektorats
 
 70.– bis 200.–
 
-60.–
-
-150.– bis 2'000.–
-
-11
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 2.3
 
 Bewilligung gestützt auf die Grundstückerwerbsgesetzgebung (NG
@@ -1227,9 +1280,15 @@ Handänderung sowie Eintragung
 oder Übertragung eines selbständigen und dauernden Rechtes 1 ‰ der
 Vertragssumme bis Fr. 3‘000‘000.–
 im Minimum je Grundstück
+
+12
+
+265.51
+Tarif-Nr. Bezeichnung
 ½ ‰ vom Mehrbetrag über Fr.
 3‘000‘000.– im Maximum je Grundstück
 
+Betrag
 8’000.–
 
 Die Gebühr ist nach dem Wert der
@@ -1244,17 +1303,11 @@ Fällen gemäss Art. 103 FusG (SR
 nach dem Zeitaufwand.
 2.6.1.2
 
-12
-
 Teilung (Parzellierung) oder Vereini- 200.–
 gung von Grundstücken ½ ‰ der
 Güterschatzung im Minimum je neues Grundstück
-
-265.51
-Tarif-Nr. Bezeichnung
 im Maximum je neues Grundstück
 
-Betrag
 8’000.–
 
 Ist die Teilung (Parzellierung) oder
@@ -1284,6 +1337,13 @@ Güterschatzung im Minimum
 im Maximum
 
 8’000.–
+
+13
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 2.6.1.5
 
@@ -1322,15 +1382,7 @@ Grundlasten
 
 Eintragung, Ergänzung oder Abänderung einer Personal- oder Grunddienstbarkeit
 
-50.–
-
-13
-
-265.51
-Tarif-Nr. Bezeichnung
 2.6.2.2
-
-Betrag
 
 Eintragung, Ergänzung oder Abänderung einer Grundlast 2 ‰ des Realwertes
 im Minimum
@@ -1346,6 +1398,8 @@ Eintragung eines Grundpfandrechtes
 3‘000‘000.–
 im Minimum
 
+50.–
+
 200.–
 
 100.–
@@ -1355,13 +1409,20 @@ im Minimum
 im Maximum
 2.6.3.2
 
-8’000.–
-
 Änderung oder Umwandlung der
 Pfandart 1 ‰ der Pfandsumme
 im Minimum
 
+14
+
+8’000.–
+
 100.–
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 2.6.3.3
 
@@ -1402,19 +1463,13 @@ Pfandtitels
 Einschreibung im Gläubigerregister,
 je Pfandrecht
 
-14
-
-30.–
-
-265.51
-Tarif-Nr. Bezeichnung
 2.6.3.9
-
-Betrag
 
 Umwandlung innerhalb der gleichen 50.–
 Pfandart je Pfandrecht
 im Maximum je Grundstück
+
+30.–
 
 300.–
 
@@ -1444,6 +1499,13 @@ Alle übrigen Vormerkungen
 im Maximum je Anmeldung
 
 300.–
+
+15
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 2.6.5
 
@@ -1515,13 +1577,6 @@ Physisch
 
 30.–
 
-15
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 2.6.8
 
 Pauschalgebühr je Jahr für elektronische Auszüge mit unbeschränktem
@@ -1550,6 +1605,13 @@ Pensionskassen
 Fr. 1.- je aktivversicherte Person mit
 Wohnsitz im Kanton,
 im Minimum Fr. 2'000.-
+
+16
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 2.6.8.4
 
@@ -1607,13 +1669,6 @@ für das Disziplinarverfahren
 
 400.– bis 3‘000.–
 
-16
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 2.7.7
 
 bei der Wiederholung von Prüfungsteilen werden die gleichen Gebühren
@@ -1647,6 +1702,15 @@ für die schriftliche Prüfung
 für die mündliche Prüfung
 
 400.– bis 800.–
+
+100.– bis 3‘000.–
+
+17
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 2.8.4
 
@@ -1682,15 +1746,6 @@ des Strafvollzugskonkordates der
 Nordwest- und lnnerschweizer
 Kantone, wobei beim Kostenrahmen
 der Maximalansatz zu verwenden ist.
-
-100.– bis 3‘000.–
-
-17
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
 
 2.10
 
@@ -1728,13 +1783,15 @@ Durchsetzungshaft
 Substitutionsbehandlung
 
 § A1-3
+1
 
-23.– bis 40.–
+18
 
 Bildung, Kultur
 
-1
+23.– bis 40.–
 
+265.51
 Tarif-Nr. Bezeichnung
 
 Betrag
@@ -1792,18 +1849,6 @@ gebührenfrei
 
 3 Führer
 
-18
-
-5.– bis 10.–
-
-300.–
-400.–
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 3.2.2.7
 
 3 Führer für ausserkantonale Schule 220.–
@@ -1842,6 +1887,23 @@ Raumvermietung allgemein (zuzüglich Fr. 40.- je Stunde für erforderliches Pers
 Raumvermietung kulturell (zuzüglich 150.–
 Fr. 40.- je Stunde für erforderliches
 Personal)
+
+5.– bis 10.–
+
+300.–
+400.–
+500.–
+
+100.–
+
+300.–
+
+19
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 3.3
 
@@ -1886,24 +1948,6 @@ kationen
 Benutzung von Archivgut für gewerb- 500.– bis 5'000.–
 liche Zwecke gemäss Art. 28 ArchG
 
-500.–
-
-100.–
-
-300.–
-
-9.90
-
-gemäss Abrechnung
-ILZ
-
-19
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 3.3.5
 
 Transkription oder Bestätigung aus
@@ -1943,21 +1987,33 @@ Bewilligung gemäss Naturschutzgesetzgebung (NG 331.1)
 
 § A1-4
 
+9.90
+
+gemäss Abrechnung
+ILZ
+
 Militär, Zivilschutz
 
 1
 
 Tarif-Nr. Bezeichnung
+4.1
+20
+
+Militärgesetzgebung (NG 411.1)
 
 Betrag
 
-4.1
+265.51
+Tarif-Nr. Bezeichnung
 
-Militärgesetzgebung (NG 411.1)
+Betrag
 
 4.1.1
 
 Dienstbüchlein-Duplikat
+
+100.– bis 300.–
 
 4.1.2
 
@@ -1993,11 +2049,6 @@ Wäschesack
 
 2
 
-20
-
-100.– bis 300.–
-
-265.51
 Tarif-Nr. Bezeichnung
 
 Betrag
@@ -2072,6 +2123,13 @@ Befreiungsverfügung betreffend Schutzraumbaupflicht
 
 100.– bis 200.–
 
+21
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
 4.3.4
 
 Verfügung betreffend Leistung eines Ersatz- 150.–
@@ -2126,9 +2184,6 @@ Finanzen
 
 1
 
-21
-
-265.51
 Tarif-Nr. Bezeichnung
 
 Betrag
@@ -2184,13 +2239,20 @@ von Fr. 500‘000.– bis Fr. 1‘000‘000.–
 
 500.– bis 5‘000.–
 
-5.4
+22
 
-Zusatzgebühr für ausführlichen Schatzungsbericht
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
+5.4
 
 200.– bis 2’000.–
 
 § A1-6
+
+Zusatzgebühr für ausführlichen Schatzungsbericht
 
 Bau, Strassen, Wasser, Energie, Verkehr
 
@@ -2230,17 +2292,6 @@ bung (NG 631.1)
 
 Verfügung gemäss Energiegesetzgebung (NG 641.1)
 
-22
-
-100.– bis 20'000.–
-
-100.– bis 1'000.–
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 6.5
 
 Verfügung gemäss Verkehrsgesetzgebung (Personenbeförderung; NG 652.1)
@@ -2271,6 +2322,19 @@ jährliche Gebühr gemäss Konkordat
 6.6.3
 
 kantonaler Zuschlag von 5 % für allgemeine Kontrollkosten
+
+100.– bis 20'000.–
+
+100.– bis 1'000.–
+
+200.– bis 1'000.–
+
+23
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 6.6.4
 
@@ -2318,19 +2382,6 @@ willigungen
 polizeiliche Briefzustellung auf Anordnung der Zulassungs- oder
 Administrativbehörde
 
-200.– bis 1'000.–
-
-100.– bis 1'000.–
-
-100.– bis 300.–
-
-23
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 6.7.7
 
 Entzug von Kontrollschildern, Auswei100.– bis 300.–
@@ -2343,6 +2394,10 @@ Verfügungen gemäss Luftfahrtgesetzge- 200.– bis 2'000.–
 bung (NG 655.1)
 
 § A1-7
+
+100.– bis 1'000.–
+
+100.– bis 300.–
 
 Gesundheit, Umweltschutz
 
@@ -2368,6 +2423,13 @@ Bewilligung der Stellvertretungen von
 Gesundheitsfachpersonen
 
 350.– bis 1'200.–
+
+24
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 7.1.3
 
@@ -2414,13 +2476,6 @@ an nicht institutionelle Leistungserbringer
 
 gebührenfrei
 
-24
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 7.1.8
 
 Aushändigung oder Weiterleitung der
@@ -2454,7 +2509,13 @@ Heilmittelkontrolle durch Kantonsapothekerin / Kantonsapotheker
 7.1.10.4 Meldebestätigung für Arzneimittel nach 120.– / 80.–
 eigener Formel (Hausspezialitäten)
 erstmalig / Änderung
+25
+
+265.51
+Tarif-Nr. Bezeichnung
 7.1.11
+
+Betrag
 
 Betäubungsmittelgesetzgebung (NG
 716.1)
@@ -2485,13 +2546,6 @@ Block)
 Ausstellen eines Leichenpasses
 
 30.–
-
-25
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
 
 7.1.13
 
@@ -2550,16 +2604,21 @@ Wald-, Feld- oder Gartenabfällen
 
 50.– bis 100.–
 
+26
+
+50.– bis 20‘000.–
+
+265.51
+Tarif-Nr. Bezeichnung
 7.2.5
+
+§ A1-8
+
+Betrag
 
 Vermietung oder leihweise Abgabe von 1.– bis 400.–
 Geräten (Rohrabdruckgerät, Tensiometer, andere Messgeräte) je Tag und
 Stück, je nach Gerät
-
-§ A1-8
-
-50.– bis 20‘000.–
-
 Wirtschaft
 
 1
@@ -2584,13 +2643,6 @@ Betriebsbewilligung
 
 die Hälfte des für die
 Plangenehmigung erhobenen Betrages
-
-26
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
 
 8.1.3
 
@@ -2650,6 +2702,15 @@ Grundstückes
 
 250.– bis 750.–
 
+100.– bis 400.–
+
+27
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
 8.2.6
 
 Erlass einer Feststellungsverfügung 200.– bis 750.–
@@ -2679,15 +2740,6 @@ Direktion
 
 Bewilligung des Amtes für Wald und 50.– bis 1‘000.–
 Energie unter Vorbehalt der Holzschlagbewilligung
-
-100.– bis 400.–
-
-27
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
 
 8.2.11
 
@@ -2742,6 +2794,15 @@ Jagdprüfung
 
 300.–
 
+28
+
+150.– bis 600.–
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
 8.3.3
 
 Erteilung oder Entzug von Bewilligungen aller Art, insbesondere der
@@ -2776,17 +2837,6 @@ Spezialbewilligung
 Gastgewerbegesetzgebung (NG
 854.1)
 
-28
-
-150.– bis 600.–
-
-100.– bis 1‘000.–
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 8.4.1
 
 Plangenehmigung
@@ -2810,6 +2860,8 @@ Bewilligungserteilung
 100.– bis 500.–
 
 § A1-9
+
+100.– bis 1‘000.–
 
 Polizei
 
@@ -2854,6 +2906,19 @@ im Minimum
 
 40.–
 
+9.1.3.2
+
+100.– bis 300.–
+
+29
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
+9.1.3.3
+
 Motorrad, je Kilometer
 
 1.–
@@ -2865,12 +2930,6 @@ im Minimum
 Motorboot, je Minute
 
 5.–
-
-9.1.3.2
-9.1.3.3
-9.1.3.4
-
-100.– bis 300.–
 
 im Minimum
 
@@ -2903,15 +2962,12 @@ Fotobericht beschriftet, je Seite
 
 Erstellen eines Situationsplanes, je Stun- 100.–
 de
+
+9.1.3.4
+
 im Minimum
 
 150.–
-29
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
 
 9.1.5.4
 
@@ -2968,9 +3024,15 @@ Vornahme einer Pneukontrolle mit Profilabdruck
 ge
 9.1.5.11 Kopie einer Verkehrsüberwachungsaufnahme, je Stunde
 im Minimum
+30
 
 100.–
 150.–
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 9.1.5.12 Abgabe einer Verkehrsweste (leihweise)
 
@@ -3008,14 +3070,6 @@ Abstellplatz, je Tag
 
 9.1.5.17 Verwahrung eines Fahrzeuges in der Ein- 20.–
 stellhalle, je Tag
-
-30
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 9.1.5.18 Verwendung eines Metallsuchgerätes, je
 Tag
 
@@ -3059,6 +3113,13 @@ Erstellen eines Alarmdispositivs
 
 700.– bis 1’000.–
 
+31
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
+
 - Mutieren der Einsatzunterlagen, Neuer- nach Zeitaufwand
 stellung des polizeilichen Einsatzdispositivs infolge baulicher oder konzeptioneller
 Änderung
@@ -3075,13 +3136,6 @@ der Ursache des Fehlalarms erhoben)
 9.1.5.23 Gefahrenmeldeanlagen mit örtlicher Alar- nach Zeitaufwand
 mierung oder mit Anschluss bei einer
 andern Empfangsstelle: Einsatz der Polizei bei Fehlalarm,
-31
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
-
 im Minimum (die Gebühr wird ungeachtet 450.–
 der Ursache des Fehlalarms erhoben)
 9.1.5.24 Strassensignalisationen:
@@ -3116,6 +3170,13 @@ Anordnung des Verkehrssicherheitszentrums
 9.1.5.27 Bezug Hotelmeldeschein (Block)
 
 8.–
+
+32
+
+265.51
+Tarif-Nr. Bezeichnung
+
+Betrag
 
 9.1.5.28 Ausstellgebühr provisorische Bewilligung
 Kennzeichendiebstahl/-verlust
@@ -3163,13 +3224,6 @@ Einzelbetrieb
 Grosszentren oder Ladenvereinigungen
 
 500.–
-
-32
-
-265.51
-Tarif-Nr. Bezeichnung
-
-Betrag
 
 9.3.1.3
 
@@ -3241,6 +3295,16 @@ Erstfassung
 
 2024-005
 
+29.10.2024
+
+01.01.2025
+
+§ A1-1 Abs. 3
+
+eingefügt
+
+2024-035
+
 34
 
 265.51
@@ -3265,5 +3329,15 @@ Erlass
 Erstfassung
 
 2024-005
+
+§ A1-1 Abs. 3
+
+29.10.2024
+
+01.01.2025
+
+eingefügt
+
+2024-035
 
 35
