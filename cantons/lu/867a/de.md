@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4214/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Betreuungs- und Pflegegesetz \*
 
 (BPV)
 
-vom 30.11.2010 (Stand 01.07.2024)
+vom 30.11.2010 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -268,7 +268,7 @@ Die Leistungserbringer haben den entsprechenden Nachweis jährlich zu erbringen.
 
 <sup>2</sup> Bei einem positiven Saldo erhalten die Leistungserbringer von der Dienststelle Soziales und Gesellschaft einen Ausbildungsbeitrag in der Höhe des Positivsaldos. Reichen die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung aller Positivsaldi nicht aus, werden die verfügbaren Mittel anteilmässig im Verhältnis des Grades der Übererfüllung an die Leistungserbringer verteilt. \*
 
-<sup>3</sup> Nicht verteilte Beiträge sind auf das folgende Jahr zu übertragen. \*
+<sup>3</sup> Nicht verteilte Beiträge sind im Umfang von 20 Prozent auf das folgende Jahr zu übertragen. Der Restbetrag ist den Verbänden Curaviva Luzern, Spitex Kantonalverband Luzern (SKL) und Association Spitex privée Suisse anteilmässig im Verhältnis zu den Ausbildungsbeiträgen ihrer Mitglieder auszuzahlen und von ihnen zur Förderung der Ausbildung zu verwenden. Über die Verwendung der Mittel haben die Verbände jährlich zuhanden der Dienststelle Soziales und Gesellschaft Bericht zu erstatten. \*
 
 <sup>4</sup> Die Dienststelle Soziales und Gesellschaft kann einem Leistungserbringer die geschuldete Ausgleichszahlung nach Absatz 1 in begründeten Fällen ganz oder teilweise erlassen. \*
 
@@ -326,7 +326,7 @@ Die Leistungserbringer haben den entsprechenden Nachweis jährlich zu erbringen.
 
 ###### § 9 \* Übergangsbestimmung der Änderung vom 12. Dezember 2023
 
-<sup>1</sup> Für die Tertiärstufe ist im Erhebungsjahr 2025 ein Erfüllungsgrad von 75 Prozent des Soll-Wertes massgebend.
+<sup>1</sup> Im Erhebungsjahr 2025 ist für die Leistungserbringer der Krankenpflege im Pflegeheim für alle Ausbildungsniveaus und für die Leistungserbringer der ambulanten Krankenpflege für die Tertiärstufe ein Erfüllungsgrad von 75 Prozent der Soll-Werte massgebend. \*
 
 ###### § 10 \* Übergangsbestimmung der Änderung vom 4. Juni 2024
 
@@ -519,6 +519,7 @@ G 2010 308
 | § 5h Abs. 1 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5h Abs. 2 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
 | § 5h Abs. 3 | 04.06.2024 | 01.07.2024 | geändert | G 2024-027 |
+| § 5h Abs. 3 | 29.10.2024 | 01.01.2025 | geändert | G 2024-069 |
 | § 5h Abs. 4 | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | § 5i | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5i | 04.06.2024 | 01.07.2024 | aufgehoben | G 2024-027 |
@@ -534,6 +535,7 @@ G 2010 308
 | § 7 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 8 | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
 | § 9 | 12.12.2023 | 01.01.2024 | eingefügt | G 2023-100 |
+| § 9 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | G 2024-069 |
 | § 10 | 04.06.2024 | 01.07.2024 | eingefügt | G 2024-027 |
 | Titel A1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
 | Titel A1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
@@ -809,6 +811,8 @@ G 2010 308
 | 04.06.2024 | 01.07.2024 | § 5j Abs. 1 | geändert | G 2024-027 |
 | 04.06.2024 | 01.07.2024 | § 5j Abs. 2 | aufgehoben | G 2024-027 |
 | 04.06.2024 | 01.07.2024 | § 10 | eingefügt | G 2024-027 |
+| 29.10.2024 | 01.01.2025 | § 5h Abs. 3 | geändert | G 2024-069 |
+| 29.10.2024 | 01.01.2025 | § 9 Abs. 1 | geändert | G 2024-069 |
 
 [^1]: SRL Nr. 867
 [^2]: SR 832.112.31. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
