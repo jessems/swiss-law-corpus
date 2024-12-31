@@ -1,28 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2024"
+title: "Normes d’insaisissabilité pour l’année 2025"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234510/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2025 (NI-2025)
 
 Source SILGENEVE PUBLIC
 
 Refonte
 
 Normes d’insaisissabilité pour
-l’année 2024
-(NI-2024)
+l’année 2025
+(NI-2025)
 
 E 3 60.04
 
-du 20 novembre 2023
-(Entrée en vigueur : 1er janvier 2024)
+du 9 décembre 2024
+(Entrée en vigueur : 1er janvier 2025)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les articles 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, et 7,
@@ -31,7 +31,7 @@ alinéa 3, lettre b, de la loi d’application de la loi fédérale sur la pours
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon
 l’article 93 LP » établies le 1er juillet 2009 par la Conférence des préposés aux poursuites et faillites de Suisse,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2024 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1er janvier 2025 sont les suivantes :
 
 I.
 
@@ -84,7 +84,7 @@ Un loyer disproportionné par rapport à la situation économique et personnelle
 un niveau normal selon l'usage local après expiration du prochain délai de résiliation du contrat de bail; il faudra
 Source SILGENEVE PUBLIC, 1
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2025 (NI-2025)
 procéder de manière semblable pour un débiteur propriétaire d'un immeuble qui se trouve confronté à des
 charges d'intérêts hypothécaires disproportionnées (ATF 129 III 526 et ss avec références).
 Dans le cas d'une colocation (y compris enfants majeurs ayant leurs propres revenus professionnels), il convient
@@ -142,7 +142,7 @@ contractuellement de payer des acomptes et justifie des paiements. A une conditi
 réservé la propriété de l’objet et ladite réserve doit être inscrite au registre des pactes de réserves de propriété.
 Source SILGENEVE PUBLIC, 2
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2025 (NI-2025)
 La même règle est aussi applicable aux objets de stricte nécessité pour lesquels il existe un contrat de
 location / de leasing (ATF 82 III 26 et ss).
 8. Animaux domestiques
@@ -210,19 +210,19 @@ La saisie de gains (revenu de l’activité indépendante, pourboires dans la re
 normes sont aussi applicables par analogie.
 Source SILGENEVE PUBLIC, 3
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2025 (NI-2025)
 
-Genève, le 20 novembre 2023
+Genève, le 9 décembre 2024
 Chambre de surveillance des
 Offices des poursuites et des faillites
-Le président : Patrick CHENAUX
+La présidente : Verena PEDRAZZINI RIZZI
 
 RSG
 
 Intitulé
 
 E 3 60.04 Normes d'insaisissabilité pour
-l'année 2024
+l'année 2025
 Modification : néant
 
 Date
@@ -231,8 +231,8 @@ d'adoption
 Entrée en
 vigueur
 
-20.11.2023
+09.12.2024
 
-01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
