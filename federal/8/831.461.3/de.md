@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)"
 short: "BVV 3"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240301-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20250101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die steuerliche Abzugsberechtigung<br>für Beiträge an aner
 
 (BVV 3)
 
-vom 13. November 1985 (Stand am 1. März 2024)
+vom 13. November 1985 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 82 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^1] <br>über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) <br>und Artikel 99 des Versicherungsvertragsgesetzes vom 2. April 1908 (VVG)[^2],
+gestützt auf Artikel 82 Absätze 2 und 3 des Bundesgesetzes vom 25. Juni 1982[^1] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) <br>und Artikel 99 des Versicherungsvertragsgesetzes vom 2. April 1908[^2] (VVG),[^3]
 
 verordnet:
 
@@ -37,7 +37,7 @@ Als anerkannte Vorsorgeformen im Sinne von Artikel 82 BVG gelten:
 
 <sup>2</sup>
 
-Als gebundene Vorsorgeversicherungen gelten besondere Kapital- und Rentenversicherungen auf den Erlebens-, Invaliditäts- oder Todesfall, einschliesslich allfälliger Zusatzversicherungen für Unfalltod oder Invalidität, die:[^3]
+Als gebundene Vorsorgeversicherungen gelten besondere Kapital- und Rentenversicherungen auf den Erlebens-, Invaliditäts- oder Todesfall, einschliesslich allfälliger Zusatzversicherungen für Unfalltod oder Invalidität, die:[^4]
 
 - a. mit einer der Versicherungsaufsicht unterstellten oder mit einer öffentlichrechtlichen Versicherungseinrichtung gemäss Artikel 67 Absatz 1 BVG abgeschlossen werden, und
 - b. ausschliesslich und unwiderruflich der Vorsorge dienen.
@@ -53,19 +53,19 @@ Als gebundene Vorsorgeversicherungen gelten besondere Kapital- und Rentenversich
 Als Begünstigte sind folgende Personen zugelassen:
 
 - a. im Erlebensfall der Vorsorgenehmer;
-- b.[^4]
+- b.[^5]
   nach dessen Ableben die folgenden Personen in nachstehender Reihenfolge:
-  - 1.[^5] der überlebende Ehegatte oder die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner,
+  - 1.[^6] der überlebende Ehegatte oder die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner,
   - 2. die direkten Nachkommen sowie die natürlichen Personen, die von der verstorbenen Person in erheblichem Masse unterstützt worden sind, oder die Person, die mit dieser in den letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft geführt hat oder die für den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss,
   - 3. die Eltern,
   - 4. die Geschwister,
   - 5. die übrigen Erben.
 
-<sup>2</sup> Der Vorsorgenehmer kann eine oder mehrere begünstigte Personen unter den in Absatz 1 Buchstabe b Ziffer 2 genannten Begünstigten bestimmen und deren Ansprüche näher bezeichnen.[^6]
+<sup>2</sup> Der Vorsorgenehmer kann eine oder mehrere begünstigte Personen unter den in Absatz 1 Buchstabe b Ziffer 2 genannten Begünstigten bestimmen und deren Ansprüche näher bezeichnen.[^7]
 
-<sup>3</sup> Der Vorsorgenehmer hat das Recht, die Reihenfolge der Begünstigten nach Absatz l Buchstabe b Ziffern 3–5 zu ändern und deren Ansprüche näher zu bezeichnen.[^7]
+<sup>3</sup> Der Vorsorgenehmer hat das Recht, die Reihenfolge der Begünstigten nach Absatz l Buchstabe b Ziffern 3–5 zu ändern und deren Ansprüche näher zu bezeichnen.[^8]
 
-###### Art. 2a[^8] Kürzung der Leistungen bei vorsätzlicher Herbeiführung <br>des Todes der versicherten Person durch die begünstigte Person
+###### Art. 2a[^9] Kürzung der Leistungen bei vorsätzlicher Herbeiführung <br>des Todes der versicherten Person durch die begünstigte Person
 
 <sup>1</sup> Die Einrichtung der gebundenen Vorsorge kann in ihrem Reglement vorsehen, dass sie die Leistung an eine begünstigte Person kürzt oder verweigert, wenn sie Kenntnis davon erlangt, dass diese den Tod des Vorsorgenehmers vorsätzlich herbeigeführt hat.
 
@@ -73,16 +73,16 @@ Als Begünstigte sind folgende Personen zugelassen:
 
 ###### Art. 3 Ausrichtung der Leistungen
 
-<sup>1</sup> Die Altersleistungen dürfen frühestens fünf Jahre vor Erreichen des Referenzalters nach Artikel 13 Absatz 1 BVG ausgerichtet werden. Sie werden bei Erreichen des Referenzalters fällig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann er den Leistungsbezug höchstens fünf Jahre über das Erreichen des Referenzalters hinaus aufschieben.[^9]
+<sup>1</sup> Die Altersleistungen dürfen frühestens fünf Jahre vor Erreichen des Referenzalters nach Artikel 13 Absatz 1 BVG ausgerichtet werden. Sie werden bei Erreichen des Referenzalters fällig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann er den Leistungsbezug höchstens fünf Jahre über das Erreichen des Referenzalters hinaus aufschieben.[^10]
 
 <sup>2</sup>
 
 Eine vorzeitige Ausrichtung der Altersleistungen ist zulässig bei Auflösung des Vorsorgeverhältnisses aus einem der folgenden Gründe:
 
 - a. wenn der Vorsorgenehmer eine ganze Invalidenrente der eidgenössischen Invalidenversicherung bezieht und das Invaliditätsrisiko nicht versichert ist;
-- b.[^10] …
+- b.[^11] …
 - c. wenn der Vorsorgenehmer seine bisherige selbständige Erwerbstätigkeit aufgibt und eine andersartige selbständige Erwerbstätigkeit aufnimmt;
-- d.[^11] wenn die Vorsorgeeinrichtung nach Artikel 5 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^12] zur Barauszahlung verpflichtet ist.
+- d.[^12] wenn die Vorsorgeeinrichtung nach Artikel 5 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^13] zur Barauszahlung verpflichtet ist.
 
 <sup>3</sup>
 
@@ -90,15 +90,15 @@ Die Altersleistung kann ferner vorher ausgerichtet werden für:
 
 - a. Erwerb und Erstellung von Wohneigentum zum Eigenbedarf;
 - b. Beteiligungen am Wohneigentum zum Eigenbedarf;
-- c. Rückzahlung von Hypothekardarlehen.[^13]
+- c. Rückzahlung von Hypothekardarlehen.[^14]
 
-<sup>4</sup> Eine solche Ausrichtung kann alle fünf Jahre geltend gemacht werden.[^14]
+<sup>4</sup> Eine solche Ausrichtung kann alle fünf Jahre geltend gemacht werden.[^15]
 
-<sup>5</sup> Die Begriffe Wohneigentum, Beteiligungen und Eigenbedarf richten sich nach den Artikeln 2–4 der Verordnung vom 3. Oktober 1994[^15] über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge.[^16]
+<sup>5</sup> Die Begriffe Wohneigentum, Beteiligungen und Eigenbedarf richten sich nach den Artikeln 2–4 der Verordnung vom 3. Oktober 1994[^16] über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge.[^17]
 
-<sup>6</sup> Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht eingeholt werden oder wird sie verweigert, so kann die versicherte Person das Gericht anrufen.[^17]
+<sup>6</sup> Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht eingeholt werden oder wird sie verweigert, so kann die versicherte Person das Gericht anrufen.[^18]
 
-###### Art. 3a[^18] Übertragung von Vorsorgekapital in Vorsorgeeinrichtungen oder in andere anerkannte Vorsorgeformen
+###### Art. 3a[^19] Übertragung von Vorsorgekapital in Vorsorgeeinrichtungen oder in andere anerkannte Vorsorgeformen
 
 <sup>1</sup>
 
@@ -109,27 +109,27 @@ Der Vorsorgenehmer kann das Vorsorgeverhältnis auflösen, wenn er sein Vorsorge
 
 <sup>2</sup> Er kann sein Vorsorgekapital nur dann teilweise übertragen, wenn er es für den vollständigen Einkauf in eine steuerbefreite Vorsorgeeinrichtung verwendet.
 
-<sup>3</sup> Die Übertragung von Vorsorgekapital und der Einkauf sind bis zum Erreichen des Referenzalters zulässig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann er eine solche Übertragung oder einen solchen Einkauf bis höchstens fünf Jahre nach Erreichen des Referenzalters vornehmen.[^19]
+<sup>3</sup> Die Übertragung von Vorsorgekapital und der Einkauf sind bis zum Erreichen des Referenzalters zulässig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann er eine solche Übertragung oder einen solchen Einkauf bis höchstens fünf Jahre nach Erreichen des Referenzalters vornehmen.[^20]
 
-<sup>4</sup> Eine solche Übertragung oder ein solcher Einkauf ist allerdings nicht mehr möglich, sobald eine Versicherungspolice ab fünf Jahren vor Erreichen des Referenzalters fällig wird.[^20]
+<sup>4</sup> Eine solche Übertragung oder ein solcher Einkauf ist allerdings nicht mehr möglich, sobald eine Versicherungspolice ab fünf Jahren vor Erreichen des Referenzalters fällig wird.[^21]
 
 ###### Art. 4 Abtretung, Verpfändung und Verrechnung
 
-<sup>1</sup> Für die Abtretung, Verpfändung und Verrechnung von Leistungsansprüchen gilt Artikel 39 BVG sinngemäss.[^21]
+<sup>1</sup> Für die Abtretung, Verpfändung und Verrechnung von Leistungsansprüchen gilt Artikel 39 BVG sinngemäss.[^22]
 
-<sup>2</sup> Für die Verpfändung des Vorsorgekapitals oder des Anspruchs auf Vorsorgeleistungen für das Wohneigentum der versicherten Person gilt Artikel 30*b* BVG oder Artikel 331*d* des Obligationenrechts[^22] und die Artikel 8–10 der Verordnung vom 3. Oktober 1994[^23] über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge sinngemäss.[^24]
+<sup>2</sup> Für die Verpfändung des Vorsorgekapitals oder des Anspruchs auf Vorsorgeleistungen für das Wohneigentum der versicherten Person gilt Artikel 30*b* BVG oder Artikel 331*d* des Obligationenrechts[^23] und die Artikel 8–10 der Verordnung vom 3. Oktober 1994[^24] über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge sinngemäss.[^25]
 
-<sup>3</sup> Ansprüche auf Altersleistungen können dem Ehegatten ganz oder teilweise vom Vorsorgenehmer abgetreten oder vom Gericht zugesprochen werden, wenn der Güterstand anders als durch Tod aufgelöst wird. Die Einrichtung des Vorsorgenehmers hat den zu übertragenden Betrag an eine vom Ehegatten bezeichnete Einrichtung nach Artikel 1 Absatz 1 oder an eine Vorsorgeeinrichtung zu überweisen; vorbehalten bleibt Artikel 3.[^25]
+<sup>3</sup> Ansprüche auf Altersleistungen können dem Ehegatten ganz oder teilweise vom Vorsorgenehmer abgetreten oder vom Gericht zugesprochen werden, wenn der Güterstand anders als durch Tod aufgelöst wird. Die Einrichtung des Vorsorgenehmers hat den zu übertragenden Betrag an eine vom Ehegatten bezeichnete Einrichtung nach Artikel 1 Absatz 1 oder an eine Vorsorgeeinrichtung zu überweisen; vorbehalten bleibt Artikel 3.[^26]
 
-<sup>4</sup> Absatz 3 gilt sinngemäss bei der gerichtlichen Auflösung einer eingetragenen Partnerschaft, wenn die beiden Partnerinnen oder Partner vereinbart haben, dass das Vermögen gemäss den Bestimmungen über die Errungenschaftsbeteiligung geteilt wird (Art. 25 Abs. 1 zweiter Satz des Partnerschaftsgesetzes vom 18. Juni 2004[^26]).[^27]
+<sup>4</sup> Absatz 3 gilt sinngemäss bei der gerichtlichen Auflösung einer eingetragenen Partnerschaft, wenn die beiden Partnerinnen oder Partner vereinbart haben, dass das Vermögen gemäss den Bestimmungen über die Errungenschaftsbeteiligung geteilt wird (Art. 25 Abs. 1 zweiter Satz des Partnerschaftsgesetzes vom 18. Juni 2004[^27]).[^28]
 
-###### Art. 5[^28] Anlagevorschriften
+###### Art. 5[^29] Anlagevorschriften
 
-<sup>1</sup> Die Gelder der gebundenen Vorsorgevereinbarung sind als Spareinlagen (Kontolösung) bei einer dem Bankengesetz vom 8. November 1934[^29] unterstellten Bank anzulegen, bei Anlagen in der Form der anlagegebundenen Sparlösung (Wertschriftensparen) durch Vermittlung einer solchen Bank.
+<sup>1</sup> Die Gelder der gebundenen Vorsorgevereinbarung sind als Spareinlagen (Kontolösung) bei einer dem Bankengesetz vom 8. November 1934[^30] unterstellten Bank anzulegen, bei Anlagen in der Form der anlagegebundenen Sparlösung (Wertschriftensparen) durch Vermittlung einer solchen Bank.
 
 <sup>2</sup> Gelder, welche die Bankstiftung im eigenen Namen bei einer Bank anlegt, gelten als Spareinlagen jedes einzelnen Vorsorgenehmers im Sinne des Bankengesetzes vom 8. November 1934.
 
-<sup>3</sup> Für die Anlage der Gelder der gebundenen Vorsorgevereinbarung gelten beim Wert-schriftensparen die Artikel 49–58 der Verordnung vom 18. April 1984[^30] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) sinngemäss. Abweichend davon kann vollständig in ein kapitalerhaltendes Produkt oder eine Obligation guter Bonität investiert werden. Unzulässig sind Anlagen in Limited Qualified Investor Funds sowie in ausländische kollektive Kapitalanlagen, die keiner ausländischen Aufsicht unterstehen.[^31]
+<sup>3</sup> Für die Anlage der Gelder der gebundenen Vorsorgevereinbarung gelten beim Wert-schriftensparen die Artikel 49–58 der Verordnung vom 18. April 1984[^31] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) sinngemäss. Abweichend davon kann vollständig in ein kapitalerhaltendes Produkt oder eine Obligation guter Bonität investiert werden. Unzulässig sind Anlagen in Limited Qualified Investor Funds sowie in ausländische kollektive Kapitalanlagen, die keiner ausländischen Aufsicht unterstehen.[^32]
 
 # 2. Abschnitt: Steuerliche Behandlung
 
@@ -141,20 +141,82 @@ Bankstiftungen, deren Einkünfte und Vermögenswerte ausschliesslich der Vorsorg
 
 <sup>1</sup>
 
-Arbeitnehmer und Selbständigerwerbende können bei den direkten Steuern von Bund, Kantonen und Gemeinden ihre Beiträge an anerkannte Vorsorgeformen in folgendem Umfang von ihrem Einkommen abziehen:
+Arbeitnehmer und Selbständigerwerbende können in folgendem Umfang Beiträge an anerkannte Vorsorgeformen leisten und bei den direkten Steuern von Bund, Kantonen und Gemeinden von ihrem Einkommen abziehen:[^33]
 
 - a. jährlich bis 8 Prozent des oberen Grenzbetrages nach Artikel 8 Absatz 1 BVG, wenn sie einer Vorsorgeeinrichtung nach Artikel 80 BVG angehören;
 - b. jährlich bis 20 Prozent des Erwerbseinkommens, jedoch höchstens bis 40 Prozent des oberen Grenzbetrages nach Artikel 8 Absatz 1 BVG, wenn sie keiner Vorsorgeeinrichtung nach Artikel 80 BVG angehören.
 
-<sup>2</sup> Sind beide Ehegatten oder beide eingetragenen Partnerinnen oder Partner erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich beanspruchen.[^32]
+<sup>2</sup> Sind beide Ehegatten oder beide eingetragenen Partnerinnen oder Partner erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich beanspruchen.[^34]
 
-<sup>3</sup> Beiträge an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach Erreichen des Referenzalters geleistet werden.[^33]
+<sup>3</sup> Beiträge an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach Erreichen des Referenzalters geleistet werden.[^35]
 
-<sup>4</sup> Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet werden.[^34]
+<sup>4</sup> Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet werden.[^36]
+
+###### Art. 7a[^37] Abzugsberechtigung für als Einkauf geleistete Beiträge
+
+<sup>1</sup>
+
+Arbeitnehmer und Selbständigerwerbende können zusätzlich zu den Beiträgen nach Artikel 7 Absatz 1 Beiträge als Einkauf in die gebundene Selbstvorsorge leisten und diese von ihrem Einkommen abziehen, wenn sie:
+
+- a. in den zehn dem Einkauf vorangehenden Jahren nicht alle für sie maximal zulässigen Beiträge einbezahlt haben;
+- b. in den von den Einkäufen betroffenen Jahren jeweils zur Leistung von Beiträgen nach Artikel 7 Absatz 1 berechtigt waren; und
+- c. im Jahr, in dem der Einkauf erfolgt (Einkaufsjahr), den für sie zulässigen Beitrag nach Artikel 7 Absatz 1 vollständig einbezahlen.
+
+<sup>2</sup> Im Einkaufsjahr dürfen die als Einkauf geleisteten Beiträge nicht höher sein als die Differenz zwischen der Summe der zulässigen Beiträge und der Summe der effektiv geleisteten Beiträge der vergangenen zehn Jahre, auf keinen Fall jedoch höher als 8 Prozent des oberen Grenzbetrags nach Artikel 8 Absatz 1 BVG.
+
+<sup>3</sup> Für den Ausgleich einer Beitragslücke eines bestimmten Jahres (Jahresbeitragslücke) ist nicht mehr als ein Einkauf zulässig. Mit einem Einkauf können hingegen mehrere Jahresbeitragslücken ausgeglichen werden.
+
+<sup>4</sup> Tätigt der Vorsorgenehmer einen Bezug der Altersleistung nach Artikel 3 Absatz 1, sind Einkäufe nicht mehr zulässig.
+
+<sup>5<sup></sup></sup> Im Übrigen gelten die Bestimmungen von Artikel 7 Absätze 2 und 3.
+
+###### Art. 7b[^38] Gesuch um Annahme von als Einkauf geleisteten Beiträgen
+
+<sup>1</sup>
+
+Der Vorsorgenehmer muss den Einkauf bei der Einrichtung der gebundenen Selbstvorsorge unter folgenden Angaben schriftlich beantragen:
+
+- a. Höhe des beantragten Einkaufs;
+- b. Jahre, für die eine Beitragslücke ausgeglichen werden soll und in welcher Höhe diese ausgeglichen werden soll;
+- c. Höhe der Beiträge, die in den Jahren, für die eine Beitragslücke ausgeglichen werden soll, nach Artikel 7 Absatz 1 gegebenenfalls bereits geleistet wurden, unter Angabe des Zahlungsdatums.
+
+<sup>2</sup>
+
+Er muss im Antrag bestätigen, dass er:
+
+- a. im Einkaufsjahr den Beitrag nach Artikel 7 Absatz 1 vollständig entrichtet hat, unter Angabe der Beitragshöhe;
+- b. in den Jahren, für die eine Beitragslücke ausgeglichen werden soll, ein AHV‑pflichtiges Einkommen erwirtschaftet hat;
+- c. für die Jahre, für die eine Beitragslücke ausgeglichen werden soll, noch keinen Einkauf vorgenommen hat;
+- d. noch keine Altersleistungen nach Artikel 3 Absatz 1 bezogen hat.
+
+<sup>3</sup> Sind die Voraussetzungen nach Artikel 7*a* erfüllt, so genehmigt die Einrichtung der gebundenen Vorsorge die Annahme der als Einkauf geleisteten Beiträge.
 
 ###### Art. 8 Bescheinigungspflichten
 
-Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die erbrachten Beiträge und Leistungen bescheinigen.
+<sup>1</sup> Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die erbrachten Beiträge und Leistungen bescheinigen.
+
+<sup>2</sup> Im Falle eines Einkaufs muss die Bescheinigung auch die Angaben nach Artikel 7*b* Absatz 1 Buchstaben a–c sowie das Datum des Einkaufs enthalten.[^39]
+
+# 2a. Abschnitt:[^40] Aufbewahrung der Unterlagen und Mitteilung von Vorsorgeangaben
+
+###### Art. 8a Festhalten und Aufbewahrung von Vorsorgeangaben
+
+<sup>1</sup>
+
+Die Einrichtungen der gebundenen Selbstvorsorge müssen vorsorgerelevante Angaben in ihren Unterlagen festhalten, namentlich:
+
+- a. die Höhe der nach Artikel 7 Absatz 1 geleisteten Beiträge und das Datum ihres Zahlungseingangs;
+- b. die Höhe der als Einkauf geleisteten Beiträge und das Datum ihres Zahlungseingangs sowie die Höhe der Beitragslücken, die mit den Einkäufen ausgeglichen werden;
+- c. den Bezug einer Altersleistung nach Artikel 3 Absatz 1.
+
+<sup>2</sup> Sie müssen die Unterlagen noch während 10 Jahren ab Beendigung des Vorsorgeverhältnisses aufbewahren.
+
+###### Art. 8b Mitteilung der Vorsorgeangaben
+
+Im Falle einer Übertragung von Vorsorgekapital im Sinne von Artikel 3*a*Absatz 1 Buchstabe b muss die übertragende Einrichtung der neuen Einrichtung den Jahresbetrag mitteilen:
+
+- a. der in den vorangehenden zehn Jahren nach Artikel 7 Absatz 1 geleisteten Beiträge; und
+- b. der in den vorangehenden zehn Jahren als Einkauf geleisteten Beiträge unter Angabe der damit ausgeglichenen Beitragslücken.
 
 # 3. Abschnitt: Inkrafttreten
 
@@ -164,48 +226,59 @@ Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die er
 
 <sup>2</sup> Artikel 6 tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 
-# Schlussbestimmung der Änd. vom 21. Februar 2001[^35]
+# Schlussbestimmung der Änd. vom 21. Februar 2001[^41]
 
-Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^36]) ausgerichtet werden.
+Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^42]) ausgerichtet werden.
 
-# Schlussbestimmung der Änderung vom 19. September 2008[^37]
+# Schlussbestimmung der Änderung vom 19. September 2008[^43]
 
 Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar 2011 an die Bestimmungen dieser Änderung anzupassen.
 
+# Übergangsbestimmung zur Änderung vom 6. November 2024[^44]
+
+Beitragslücken nach Artikel 7*a* Absatz 1 Buchstabe a, die vor Inkrafttreten der Änderung vom 6. November 2024 entstanden sind, können nicht mit einem Einkauf ausgeglichen werden.
+
 [^1]: SR 831.40
 [^2]: SR 221.229.1
-[^3]: Berichtigung vom 3. Febr. 1986 (AS 1986 326).
-[^4]: Fassung gemäss Anhang Ziff. 4 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4643).
-[^5]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^6]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
-[^7]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
-[^8]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
-[^9]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^10]: Aufgehoben durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, mit Wirkung seit 1. Jan. 2021 (AS 2020 3755).
-[^11]: Fassung gemäss Art. 22 Ziff. 2 der Freizügigkeitsverordnung vom 3. Okt. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2399).
-[^12]: SR 831.42
-[^13]: Eingefügt durch Ziff. I der V vom 18. Sept. 1989 (AS 1989 1903). Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^14]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^15]: SR 831.411
-[^16]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^17]: Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^18]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Jan. 2021 (AS 2020 3755).
-[^19]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^3]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 622).
+[^4]: Berichtigung vom 3. Febr. 1986 (AS 1986 326).
+[^5]: Fassung gemäss Anhang Ziff. 4 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4643).
+[^6]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^7]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
+[^8]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
+[^9]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
+[^10]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^11]: Aufgehoben durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, mit Wirkung seit 1. Jan. 2021 (AS 2020 3755).
+[^12]: Fassung gemäss Art. 22 Ziff. 2 der Freizügigkeitsverordnung vom 3. Okt. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2399).
+[^13]: SR 831.42
+[^14]: Eingefügt durch Ziff. I der V vom 18. Sept. 1989 (AS 1989 1903). Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^15]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^16]: SR 831.411
+[^17]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^18]: Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^19]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Jan. 2021 (AS 2020 3755).
 [^20]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^21]: Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^22]: SR 220
-[^23]: SR 831.411
-[^24]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^25]: Eingefügt durch Ziff. I der V vom 9. Dez. 1996 (AS 1996 3455).
-[^26]: SR 211.231
-[^27]: Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^28]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4651).
-[^29]: SR 952.0
-[^30]: SR 831.441.1
-[^31]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^32]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^33]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^34]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
-[^35]: AS 2001 1068
-[^36]: SR 831.10
-[^37]: AS 2008 4651
+[^21]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^22]: Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^23]: SR 220
+[^24]: SR 831.411
+[^25]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^26]: Eingefügt durch Ziff. I der V vom 9. Dez. 1996 (AS 1996 3455).
+[^27]: SR 211.231
+[^28]: Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^29]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4651).
+[^30]: SR 952.0
+[^31]: SR 831.441.1
+[^32]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^33]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 622).
+[^34]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^35]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^36]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
+[^37]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 622).
+[^38]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 622).
+[^39]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 622).
+[^40]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 622).
+[^41]: AS 2001 1068
+[^42]: SR 831.10
+[^43]: AS 2008 4651
+[^44]: AS 2024 622
