@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.117"
-title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2024 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
+title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2025 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233477/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32152"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 742.117
 Regierungsratsbeschluss
 betreffend die Festlegung der Höhe der Pflegetaxen
-2024 für Pflegeleistungen von Organisationen der
+2025 für Pflegeleistungen von Organisationen der
 Krankenpflege und Hilfe zu Hause sowie
 Pflegefachpersonen
-vom 26. September 2023 (Stand 1. Januar 2024)
+vom 15. Oktober 2024 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 28i Abs. 2 des Einführungsgesetzes vom 25. Oktober
@@ -23,20 +23,20 @@ gestützt auf Art. 28i Abs. 2 des Einführungsgesetzes vom 25. Oktober
 beschliesst:
 Ziff. 1
 Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen
-der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG 2) betragen
+der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28i Abs. 2 Ziff. 1 kKVG2) betragen
 für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab
-1. Januar 2024 je Stunde:
+1. Januar 2025 je Stunde:
 a)
 für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a der Krankenpflege-Leistungsverordnung, KLV3)):
-Fr. 131.00
+Fr. 144.00
 b)
 für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
-Fr. 102.00
+Fr. 112.00
 c)
 für Massnahmen der Grundpflege (Art. 7 Abs. 2 lit. c
 KLV):
-Fr. 93.00
+Fr. 102.00
 1
 
 NG 742.1
@@ -53,20 +53,20 @@ SR 832.112.31
 742.117
 Ziff. 2
 Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die
-gemäss Art. 28f Abs. 3 Ziff. 3 kKVG 4) als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und
-Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je
+gemäss Art. 28i Abs. 2 Ziff. 2 kKVG4) als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und
+Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je
 Stunde:
 a)
 für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a KLV5)):
-Fr. 117.90
+Fr. 129.60
 b)
 für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
-Fr. 91.80
+Fr. 100.80
 c)
 für Massnahmen der Grundpflege (Art. 7 Abs. 2 lit. c
 KLV):
-Fr. 83.70
+Fr. 91.80
 1
 
 Ziff. 3
@@ -79,14 +79,14 @@ oder sterbenden Minderjährigen erfolgt zusätzlich zur ordentlichen Pflegetaxe 
 a)
 für Massnahmen der Abklärung und der Beratung
 (Art. 7 Abs. 2 lit. a der KLV6)):
-Fr. 25.35
+Fr. 18.35
 b)
 für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
-Fr. 54.35
+Fr. 50.35
 c)
 für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV) bei Minderjährigen, die
 Anspruch auf Leistungen gemäss IVG7) haben:
-Fr. 26.00
+Fr. 19.00
 1
 
 NG 742.1
@@ -101,6 +101,7 @@ SR 831.20
 2
 
 742.117
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -112,19 +113,20 @@ Element
 
 Fundstelle
 
-26.09.2023
+15.10.2024
 
-01.01.2024
+01.01.2025
 
 Erlass
 
 Erstfassung
 
-2023-039
+2024-038
 
 3
 
 742.117
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -138,12 +140,12 @@ Fundstelle
 
 Erlass
 
-26.09.2023
+15.10.2024
 
-01.01.2024
+01.01.2025
 
 Erstfassung
 
-2023-039
+2024-038
 
 4
