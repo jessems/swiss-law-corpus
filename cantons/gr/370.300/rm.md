@@ -3,275 +3,246 @@ jurisdiction: "GR"
 number: "370.300"
 title: "Einführungsgesetz zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht"
 lang: "rm"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/242165/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263091/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9683"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-370.300
+Lescha introductiva tar la procedura da mediaziun e tar la procedura davant la dretgira da cumpromiss tenor il dretg federal d'assicuranza sociala (LItPMC)
 
-Lescha introductiva tar la procedura da mediaziun e tar la
-procedura davant la dretgira da cumpromiss tenor il dretg
-federal d'assicuranza sociala (LItPMC)
-dals 31-08-2006 (versiun dals 01-04-2024)
+dals 31-08-2006 (versiun dals 01-01-2025)
 
-Il cussegl grond dal chantun Grischun1),
-sa basond sin ils art. 31 e 56 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 30 da matg 20063),
+Il cussegl grond dal chantun Grischun[^1],
+
+sa basond sin ils art. 31 e 56 da la constituziun chantunala[^2],
+
+suenter avair gì invista da la missiva da la regenza dals 30 da matg 2006[^3],
+
 concluda:
 
-1. Cumpetenza ed organisaziun
-Art. 1
-Cumpetenza
-1
-La dretgira da cumpromiss giuditgescha dispitas tranter assicuranzas ed
-instituziuns che furneschan prestaziuns, sch'il dretg federal d'assicuranza sociala
-prevesa ina procedura da mediaziun ed ina procedura davant la dretgira da
-cumpromiss per questas dispitas.
-2
-A la procedura davant la dretgira da cumpromiss sto preceder ina procedura da
-mediaziun, nun ch'ina instanza da mediaziun, ch'è vegnida engaschada tras in
-contract, saja gia stada en funcziun.
-Art. 2
-Organisaziun
-1
-Il post da mediaziun e la dretgira da cumpromiss èn suttamess organisatoricamain a
-la dretgira administrativa.
+# 1. Cumpetenza ed organisaziun
 
-1)
-2)
-3)
+###### Art. 1 Cumpetenza
 
-PCG 2006/2007, 205
-DG 110.100
-pagina 457
+<sup>1</sup> La Dretgira superiura giuditgescha dispitas tranter assicuranzas ed instituziuns che furneschan prestaziuns, sch'il dretg federal d'assicuranza sociala prevesa ina procedura davant la dretgira da cumpromiss per questas dispitas. \*
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> A la procedura davant la dretgira da cumpromiss sto preceder ina procedura da mediaziun davant l'Autoritad da mediaziun per dumondas da l'assicuranza sociala, nun ch'ina instanza da mediaziun, ch'è vegnida engaschada tras in contract, saja gia stada en funcziun. \*
 
-1
+###### Art. 2 \*…
 
-370.300
-Art. 3
-Cumposiziun
-1
-Il post da mediaziun consista d'ina mediatura u d'in mediatur e d'ina substituta u
-d'in substitut.
-2
-La dretgira da cumpromiss sa cumpona da la parsura u dal parsura e mintgamai
-d'ina persuna ch'è vegnida designada da las partidas.
-Art. 4
+###### Art. 3 Autoritad da mediaziun per dumondas da l'assicuranza sociala 1. cumposiziun e posiziun \*
 
-Elecziun
-1. post da mediaziun e presidi da la dretgira da cumpromiss
-1
-Il plenum da la dretgira administrativa elegia las commembras ed ils commembers
-dal post da mediaziun e designescha il presidi da la dretgira da cumpromiss e sia
-substituziun or da sias commembras ed or da ses commembers.
-2
-La perioda d'uffizi correspunda a quella da las commembras e dals commembers
-da la dretgira administrativa.
-3
-Sche las persunas elegidas èn impedidas, designescha la dretgira administrativa ina
-substituziun per il rest da la perioda d'uffizi u per il cas respectiv.
-Art. 5
-2. commembras e commembers da la dretgira da cumpromiss
-1
-Las persunas che las partidas han designà sco derschadras e sco derschaders da
-cumpromiss ston ademplir las premissas da l'independenza giudiziala.
-2
-Sch'ina partida n'ha betg designà sia represchentanza en la dretgira da cumpromiss
-entaifer il termin ch'è vegnì fixà da la parsura u dal parsura, fixescha la parsura u il
-parsura da la dretgira administrativa la represchentanza, e quai suenter avair tadlà la
-partida respectiva.
-Art. 6
-Recusaziun
-1
-La recusaziun sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun
-administrativa4). *
-2
-La parsura u il parsura da la dretgira administrativa giuditgescha sco suletta
-instanza chantunala objecziuns da recusaziun dispitaivlas.
-Art. 7
-Indemnisaziun
-1
-L'indemnisaziun da las commembras e dals commembers dal post da mediaziun sa
-drizza tenor ils custs effectivs ed importa 75 pertschient da la tariffa d'onurari che
-vegn recumandada da la federaziun grischuna d'advocatas e d'advocats.
-2
-Per sesidas e per il studi d'actas survegnan las commembras ed ils commembers da
-la dretgira da cumpromiss ina diaria che na dastga betg sutpassar la summa da 300
-francs e betg surpassar la summa da 500 francs.
-3
-La dretgira administrativa regla ils detagls en in'ordinaziun 5) ed adatta
-periodicamain la diaria a la chareschia.
-4)
-5)
+<sup>1</sup> L'Autoritad da mediaziun per dumondas da l'assicuranza sociala consista d'ina mediatura u d'in mediatur e d'ina substituta u d'in substitut. \*
 
-2
+<sup>2</sup> La Dretgira superiura elegia las commembras ed ils commembers da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala per ina durada da 4 onns. Elecziuns substitutivas durant la durada d'uffizi èn pussaivlas. \*
 
-DG 370.100
-DG 370.310
+<sup>3</sup> La mediatura u il mediatur fixescha la sedia da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala. La sedia sto esser situada en il chantun Grischun. \*
 
-370.300
-Art. 8
-Custs da procedura e giurisdicziun gratuita
-1
-Ils custs da la procedura da mediaziun e da la procedura davant la dretgira da
-cumpromiss ston vegnir surpigliads.
-2
-Ils custs, l'indemnisaziun da las partidas e la giurisdicziun gratuita sa drizzan tenor
-las disposiziuns da la lescha davart la giurisdicziun administrativa6).
-3
-Cunter decisiuns dal post da mediaziun e da la dretgira da cumpromiss concernent
-la giurisdicziun gratuita po vegnir fatg recurs entaifer 10 dis tar la dretgira
-administrativa.
-4
-Ils custs da l'assistenza giuridica vegnan surpigliads per entant dal chantun sur la
-dretgira administrativa.
+<sup>4</sup> La sedia e la cumposiziun da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala ston vegnir publitgadas uffizialmain. \*
 
-2. Procedura
-Art. 9
+###### Art. 3a \* 2. surveglianza
 
-Procedura da mediaziun
-1. dumonda da mediaziun
-1
-La procedura da mediaziun vegn introducida cun inoltrar ina dumonda da
-mediaziun en scrit al post da mediaziun.
-2
-La dumonda da mediaziun sto cuntegnair la denominaziun exacta da la partida e la
-pretensiun da dretg.
-3
-Tras l'inoltraziun da la dumonda da mediaziun daventa la chaussa en dispita
-pendenta.
-4
-Il traffic electronic sa drizza tenor las disposiziuns da la lescha davart la
-giurisdicziun administrativa7). *
-Art. 10
-2. cuntraplant
-1
-Sch'in cuntraplant na vegn betg inoltrà il pli tard durant la tractativa da mediaziun,
-scada el.
-Art. 11
-3. naufragi da la procedura da mediaziun
-1
-Il post da mediaziun infurmescha la parsura u il parsura da la dretgira da
-cumpromiss tras l'extract dal protocol che la procedura da mediaziun haja fatg
-naufragi.
-2
-L'extract dal protocol sto cuntegnair la designaziun da las partidas e lur pretensiuns
-da dretg.
+<sup>1</sup> La Dretgira superiura surveglia l'Autoritad da mediaziun per dumondas da l'assicuranza sociala.
 
-6)
-7)
+<sup>2</sup> L'Autoritad da mediaziun per dumondas da l'assicuranza sociala suttametta a la Dretgira superiura il preventiv ed il quint annual per l'approvaziun.
 
-DG 370.100
-DG 370.100
+<sup>3</sup> Envers l'Autoritad da mediaziun per dumondas da l'assicuranza sociala ed envers sias commembras e ses commembers dispona la Dretgira superiura dal rest dals medems instruments da surveglianza e dals medems meds auxiliars sco envers las autras autoritads giudizialas ed envers lur commembras e commembers ch'èn suttamess a sia surveglianza directa.
 
-3
+<sup>4</sup> Las disposiziuns da la Lescha davart l'organisaziun giudiziala concernent la surveglianza giudiziala vegnan applitgadas confurm al senn.
 
-370.300
-Art. 12
+###### Art. 4 Partiziun da cumpromiss da la Dretgira superiura 1. cumposiziun \*
 
-Dretgira da cumpromiss
-1. termin per purtar plant
-1
-Per la partida che ha appellà sco emprima il post da mediaziun fixescha la parsura
-u il parsura da la dretgira da cumpromiss in termin da 30 dis per inoltrar il plant.
-Quest termin po vegnir prolungà ina giada.
-2
-Sch'ina instanza da mediaziun, ch'è vegnida engaschada tras in contract, è stada en
-funcziun, sto il plant vegnir inoltrà en scrit a la dretgira da cumpromiss, e quai
-entaifer 30 dis dapi la communicaziun dal naufragi da la tractativa da mediaziun.
-Art. 13
-2. procedura
-1
-Uschenavant che questa lescha na cuntegna naginas prescripziuns, vegnan
-applitgadas las disposiziuns davart la procedura da plant davant la dretgira
-administrativa.
-Art. 14
-3. meds legals
-1
-Cunter la decisiun da la dretgira da cumpromiss n'èn admissibels nagins meds
-legals chantunals ordinaris.
+<sup>1</sup> La Dretgira superiura furma ina partiziun speziala per dispitas, per las qualas il dretg federal d'assicuranza sociala prevesa ina procedura davant la dretgira da cumpromiss. \*
 
-3. Disposiziuns finalas
-Art. 15
-Disposiziuns transitoricas
-1
-Per las dispitas ch'èn pendentas il mument che questa lescha entra en vigur vegnan
-applitgadas las disposiziuns da procedura da questa lescha.
-Art. 16
-Referendum ed entrada en vigur
-1
-Questa lescha è suttamessa al referendum facultativ8).
-2
-La regenza fixescha il termin da l'entrada en vigur9).
+<sup>2</sup> La partiziun da cumpromiss da la Dretgira superiura sa cumpona: \*
 
-8)
+- a) \* d'ina commembra u d'in commember da la Dretgira superiura (presidi);
+- b) \* da duas commembras u commembers, dals quals ina u in represchenta las assicuranzas e l'autra u l'auter las instituziuns che furneschan prestaziuns; ellas ed els vegnan designads da las partidas en il cas singul.
 
-9)
+<sup>3</sup> … \*
 
-4
+###### Art. 5 2. commembras e commembers designads \*
 
-Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums.
-messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
+<sup>1</sup> Las persunas che las partidas han designà sco derschadras e sco derschaders da cumpromiss ston ademplir las premissas da l'independenza giudiziala.
 
-370.300
+<sup>2</sup> Sch'ina partida n'ha betg designà sia represchentanza en la partiziun da cumpromiss entaifer il termin fixà, fixescha la parsura u il parsura da la partiziun da cumpromiss da la Dretgira superiura questa represchentanza, e quai suenter avair tadlà la partida respectiva. \*
+
+###### Art. 6 Recusaziun
+
+<sup>1</sup> La recusaziun sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun administrativa[^4]. \*
+
+<sup>2</sup> La parsura u il parsura da la partiziun da cumpromiss da la Dretgira superiura giuditgescha sco suletta instanza chantunala objecziuns da recusaziun dispitaivlas. \*
+
+###### Art. 7 Indemnisaziun
+
+<sup>1</sup> Las commembras ed ils commembers da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala vegnan indemnisads per lur custs giustifitgads tenor la tariffa d'onurari che vala per la represchentanza gratuita e per la defensiun uffiziala. \*
+
+<sup>2</sup> Las commembras ed ils commembers designads da la partiziun da cumpromiss da la Dretgira superiura vegnan indemnisads per l'activitad giudiziala en furma: \*
+
+- a) \* d'ina diaria;
+- b) \* d'ina indemnisaziun da cooperaziun, sch'ellas ed els èn participads ad ina decisiun circulara.
+
+<sup>2bis</sup> Il dretg d'indemnisaziun resulta tras l'attribuziun d'ina fatschenta. Sch'ina fatschenta croda davent u sch'ina commembra u in commember na po betg cooperar per motivs persunals, sto l'indemnisaziun vegnir reducida. \*
+
+<sup>3</sup> La Dretgira superiura fixescha l'autezza da la diaria e da l'indemnisaziun da cooperaziun sco er ils ulteriurs detagls en in'ordinaziun. \*
+
+###### Art. 8 \*…
+
+# 2. Procedura
+
+###### Art. 9 Procedura da mediaziun 1. dumonda da mediaziun
+
+<sup>1</sup> La procedura da mediaziun vegn introducida cun inoltrar ina dumonda da mediaziun en scrit a l'Autoritad da mediaziun per dumondas da l'assicuranza sociala. \*
+
+<sup>2</sup> La dumonda da mediaziun sto cuntegnair la denominaziun exacta da la partida e la pretensiun da dretg.
+
+<sup>3</sup> Tras l'inoltraziun da la dumonda da mediaziun daventa la chaussa en dispita pendenta.
+
+<sup>4</sup> Il traffic electronic sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun administrativa[^5]. \*
+
+###### Art. 10 2. cuntraplant
+
+<sup>1</sup> Sch'in cuntraplant na vegn betg inoltrà il pli tard durant la tractativa da mediaziun, scada el.
+
+###### Art. 11 3. naufragi da la procedura da mediaziun
+
+<sup>1</sup> L'Autoritad da mediaziun per dumondas da l'assicuranza sociala infurmescha la parsura u il parsura da la partiziun da cumpromiss da la Dretgira superiura tras in extract dal protocol che la procedura da mediaziun haja fatg naufragi. \*
+
+<sup>2</sup> L'extract dal protocol sto cuntegnair la designaziun da las partidas e lur pretensiuns da dretg.
+
+###### Art. 11a \* 4. custs da procedura e giurisdicziun gratuita
+
+<sup>1</sup> La procedura da mediaziun n'è betg gratuita.
+
+<sup>2</sup> Ils custs, l'indemnisaziun da las partidas e la giurisdicziun gratuita sa drizzan tenor las disposiziuns da la Lescha davart la giurisdicziun administrativa[^6].
+
+<sup>3</sup> Cumpetenta per conceder la giurisdicziun gratuita è la partiziun da cumpromiss da la Dretgira superiura. La giurisdicziun gratuita po vegnir dumandada il pli baud cun l'introducziun da la procedura da mediaziun.
+
+###### Art. 12 Procedura da cumpromiss 1. termin per purtar plant \*
+
+<sup>1</sup> Per la partida che ha appellà sco emprima l'Autoritad da mediaziun per dumondas da l'assicuranza sociala fixescha la parsura u il parsura da la partiziun da cumpromiss da la Dretgira superiura in termin da 30 dis per inoltrar il plant; quest termin po vegnir prolungà ina giada. \*
+
+<sup>2</sup> Sch'ina instanza da mediaziun, ch'è vegnida engaschada tras in contract, è stada en funcziun, sto il plant vegnir inoltrà en scrit a la Dretgira superiura, e quai entaifer 30 dis dapi la communicaziun dal naufragi da la tractativa da mediaziun. \*
+
+###### Art. 13 2. procedura
+
+<sup>1</sup> Uschenavant che questa lescha na cuntegna naginas prescripziuns, èn applitgabels l'artitgel 56 fin l'artitgel 61 da la Lescha federala davart la part generala dal dretg d'assicuranza sociala[^7]. \*
+
+<sup>2</sup> Cumplementarmain èn applitgablas las disposiziuns davart la procedura da plant giudizial administrativ davant la Dretgira superiura. \*
+
+###### Art. 14 \*…
+
+# 3. Disposiziuns finalas
+
+###### Art. 15 Disposiziuns transitoricas
+
+<sup>1</sup> Per las dispitas ch'èn pendentas il mument che questa lescha entra en vigur vegnan applitgadas las disposiziuns da procedura da questa lescha.
+
+<sup>2</sup> Las cumpetenzas, las valurs da facultad e las obligaziuns da la dretgira da cumpromiss vegnan transferidas – cun l'entrada en vigur da la midada da questa lescha – senza indemnisaziun a la Dretgira superiura. \*
+
+<sup>3</sup> Proceduras ch'èn pendentas davant la dretgira da cumpromiss il mument che la midada da questa lescha entra en vigur, vegnan surdadas a la Dretgira superiura, cura ch'il dretg nov entra en vigur. \*
+
+###### Art. 16 Referendum ed entrada en vigur
+
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ[^8].
+
+<sup>2</sup> La regenza fixescha il termin da l'entrada en vigur[^9].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-31-08-2006
-16-06-2010
-16-06-2010
 
-Entrada en vigur
-01-01-2007
-01-01-2011
-01-04-2024
-
-Element
-relasch
-Art. 6 al. 1
-Art. 9 al. 4
-
-Modificaziun
-emprima versiun
-midada
-integraziun
-
-Publicaziun en la CUL
-2010, 2553
-2024-006
-
-5
-
-370.300
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 31-08-2006 | 01-01-2007 | relasch | emprima versiun | - |
+| 16-06-2010 | 01-01-2011 | Art. 6 al. 1 | midada | 2010, 2553 |
+| 16-06-2010 | 01-04-2024 | Art. 9 al. 4 | integraziun | 2024-006 |
+| 14-06-2022 | 01-01-2025 | Art. 1 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 1 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 2 | aboliziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 3 | midada dal titel | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 3 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 3 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 3 al. 3 | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 3 al. 4 | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 3a | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 4 | midada dal titel | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 4 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 4 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 4 al. 2, a) | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 4 al. 2, b) | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 4 al. 3 | aboliziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 5 | midada dal titel | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 5 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 6 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 7 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 7 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 7 al. 2, a) | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 7 al. 2, b) | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 7 al. 2<sup>bis</sup> | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 7 al. 3 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 8 | aboliziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 9 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 11 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 11a | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 12 | midada dal titel | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 12 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 12 al. 2 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 13 al. 1 | midada | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 13 al. 2 | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 14 | aboliziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 15 al. 2 | integraziun | 2023-008 |
+| 14-06-2022 | 01-01-2025 | Art. 15 al. 3 | integraziun | 2023-008 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 6 al. 1
-Art. 9 al. 4
 
-6
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 31-08-2006 | 01-01-2007 | emprima versiun | - |
+| Art. 1 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 1 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 2 | 14-06-2022 | 01-01-2025 | aboliziun | 2023-008 |
+| Art. 3 | 14-06-2022 | 01-01-2025 | midada dal titel | 2023-008 |
+| Art. 3 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 3 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 3 al. 3 | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 3 al. 4 | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 3a | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 4 | 14-06-2022 | 01-01-2025 | midada dal titel | 2023-008 |
+| Art. 4 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 4 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 4 al. 2, a) | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 4 al. 2, b) | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 4 al. 3 | 14-06-2022 | 01-01-2025 | aboliziun | 2023-008 |
+| Art. 5 | 14-06-2022 | 01-01-2025 | midada dal titel | 2023-008 |
+| Art. 5 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 6 al. 1 | 16-06-2010 | 01-01-2011 | midada | 2010, 2553 |
+| Art. 6 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 7 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 7 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 7 al. 2, a) | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 7 al. 2, b) | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 7 al. 2<sup>bis</sup> | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 7 al. 3 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 8 | 14-06-2022 | 01-01-2025 | aboliziun | 2023-008 |
+| Art. 9 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 9 al. 4 | 16-06-2010 | 01-04-2024 | integraziun | 2024-006 |
+| Art. 11 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 11a | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 12 | 14-06-2022 | 01-01-2025 | midada dal titel | 2023-008 |
+| Art. 12 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 12 al. 2 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 13 al. 1 | 14-06-2022 | 01-01-2025 | midada | 2023-008 |
+| Art. 13 al. 2 | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 14 | 14-06-2022 | 01-01-2025 | aboliziun | 2023-008 |
+| Art. 15 al. 2 | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
+| Art. 15 al. 3 | 14-06-2022 | 01-01-2025 | integraziun | 2023-008 |
 
-Conclus
-31-08-2006
-16-06-2010
-16-06-2010
-
-Entrada en vigur
-01-01-2007
-01-01-2011
-01-04-2024
-
-Modificaziun
-emprima versiun
-midada
-integraziun
-
-Publicaziun en la CUL
-2010, 2553
-2024-006
+[^1]: PCG 2006/2007, 205
+[^2]: DG 110.100
+[^3]: pagina 457
+[^4]: DG 370.100
+[^5]: DG 370.100
+[^6]: DG 370.100
+[^7]: CS 830.1
+[^8]: Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids inoltrads nagins referendums.
+[^9]: messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
