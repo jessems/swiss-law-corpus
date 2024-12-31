@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/248753/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. August 2024)
+Vom 19. Dezember 2000 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
 § 41 Abs. 4 und § 42 Abs. 3 des Gesetzes vom 25. September 19971) über die
@@ -1184,12 +1184,13 @@ a.
 Gemeinderat:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
+*
 2.
-die Leiterin oder der Leiter der Stabsstelle Gemeinden,
+die Leiterin oder der Leiter des Fachbereichs Gemeinden der Finanz- und Kirchendirektion;
+*
 3.
-die Vorsteherin oder der Vorsteher des Amts für Daten und Statistik,
-4.
-die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
+…
+4. * …
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -1207,8 +1208,9 @@ die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und Spor
 Sozialhilfebehörde:
 1.
 die Vorsteherin oder der Vorsteher des Kantonalen Sozialamts,
+*
 2.
-die Leiterin oder der Leiter der Abteilung Unterstützungen;
+die Leiterin oder der Leiter der Abteilung Sozialhilfe und Asyl;
 Kindes- und Erwachsenenschutzbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion,
@@ -1222,17 +1224,13 @@ die Vorsteherin oder der Vorsteher des Bauinspektorats,
 3.
 die Leiterinnen und Leiter der Bauabteilungen;
 Rechnungsprüfungskommission:
-1.
-die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
-2.
-die Vorsteherin oder der Vorsteher des Amts für Daten und Statistik,
-3.
-die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
+1. * die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion;
+2. * …
+3. * …
 Geschäftsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
-2.
-die Leiterin oder der Leiter der Stabsstelle Gemeinden.
+2. * die Leiterin oder der Leiter des Fachbereichs Gemeinden der Finanz- und Kirchendirektion.
 
 c.
 
@@ -1373,8 +1371,8 @@ GS 33.1471
 
 28
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1771,7 +1769,7 @@ GS 33.1471
 150.11
 
 29
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2198,7 +2196,7 @@ GS 33.1471
 150.11
 
 30
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2625,7 +2623,7 @@ GS 33.1471
 150.11
 
 31
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3052,7 +3050,7 @@ GS 33.1471
 150.11
 
 32
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3479,7 +3477,7 @@ GS 33.1471
 150.11
 
 33
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3906,7 +3904,7 @@ GS 33.1471
 150.11
 
 34
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4016,6 +4014,86 @@ geändert
 
 GS 2024.004
 
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. a., 2.
+
+geändert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. a., 3.
+
+aufgehoben
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. a., 4.
+
+aufgehoben
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. c., 2.
+
+geändert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. f., 1.
+
+geändert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. f., 2.
+
+aufgehoben
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. f., 3.
+
+aufgehoben
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 55a Abs. 1, Bst. g., 2.
+
+geändert
+
+GS 2024.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -4024,10 +4102,10 @@ GS 33.1471
 
 35
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4424,7 +4502,7 @@ GS 33.1471
 36
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4851,7 +4929,7 @@ GS 33.1471
 37
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5278,7 +5356,7 @@ GS 33.1471
 38
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5705,7 +5783,7 @@ GS 33.1471
 39
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -6132,7 +6210,7 @@ GS 33.1471
 40
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -6480,6 +6558,36 @@ geändert
 
 GS 37.83
 
+§ 55a Abs. 1, Bst. a., 2.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
+§ 55a Abs. 1, Bst. a., 3.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
+
+§ 55a Abs. 1, Bst. a., 4.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
+
 § 55a Abs. 1, Bst. b.
 
 09.03.2004
@@ -6510,6 +6618,33 @@ geändert
 
 GS 2024.004
 
+§ 55a Abs. 1, Bst. c., 2.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+41
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 55a Abs. 1, Bst. d.
 
 04.12.2012
@@ -6519,6 +6654,46 @@ GS 2024.004
 geändert
 
 wg. GS 37.1145
+
+§ 55a Abs. 1, Bst. f., 1.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
+§ 55a Abs. 1, Bst. f., 2.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
+
+§ 55a Abs. 1, Bst. f., 3.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
+
+§ 55a Abs. 1, Bst. g., 2.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
 
 § 56
 
@@ -6549,23 +6724,6 @@ GS 37.1213
 eingefügt
 
 GS 2018.010
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-41
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 57b
 
@@ -6601,7 +6759,7 @@ Anhang I
 
 15.01.2019
 
-01.08.2019
+01.01.2019
 
 Inhalt geändert
 
@@ -6611,7 +6769,7 @@ Anhang I
 
 15.01.2019
 
-01.01.2019
+01.08.2019
 
 Inhalt geändert
 
