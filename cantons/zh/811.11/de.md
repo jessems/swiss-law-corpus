@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2023-02-01"
-source: "https://zh.odat.ch/cc/811.11-120.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/811.11-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -236,22 +236,14 @@ Für die Beschäftigung von Chiropraktorinnen und Chiropraktoren in Spitälern, 
 
 <sup>2</sup> Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der Wissenschaften auszuführen.
 
-<sup>3</sup> Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie befugt, ohne ärztliche Verschreibung folgende Impfungen mit Totimpfstoffen vorzunehmen:
+<sup>3</sup> Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie befugt, ohne ärztliche Verschreibung bei Personen ab 16 Jahren Impfungen gemäss nationalem Impfplan vorzunehmen. Sie sind nicht befugt, Impfungen mit Lebendimpfstoffen und, unter Vorbehalt anderslautender Weisungen der Gesundheitsdirektion, Off-Label-Use-Impfungen vorzunehmen.[^8]
 
-- a. Impfung gegen Grippe,
-- b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
-- c. Impfung gegen Hepatitis A und B,
-- d. Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis,
-- e. [^8] Impfung gegen Covid-19,
-- f. Impfung gegen Gürtelrose (Herpes Zoster), bei Personen ab 65 Jahren.
-
-<sup>4</sup> Impfungen durch Apothekerinnen und Apotheker sind unzulässig bei
+<sup>4</sup> Impfungen durch Apothekerinnen und Apotheker sind unzulässig bei11
 
 - a. Kontraindikation,
 - b. Schwangerschaft, ausser bei Impfungen aufgrund ärztlicher Verschreibung,
 - c. Immunschwäche,
-- d. Autoimmunkrankheit,
-- e. Personen unter 16 Jahren.
+- d. Autoimmunkrankheit.
 
 <sup>5</sup> Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
 
@@ -335,6 +327,7 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^5]: SR 832.102.
 [^6]: Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In Kraft seit 1. September 2015 (ABl 2015-09-18).
 [^7]: Fassung gemäss RRB vom 23. November 2022 (OS 78, 55; ABl 2022-12-02). In Kraft seit 1. Februar 2023.
-[^8]: Eingefügt durch RRB vom 3. Februar 2021 (OS 76, 30; ABl 2021-02-12). In Kraft seit 17. Februar 2021.
+[^8]: Fassung gemäss RRB vom 23. Oktober 2024 (OS 79, 464; ABl 2024-11-08). In Kraft seit 1. Januar 2025.
 [^9]: Fassung gemäss RRB vom 29. April 2020 (OS 75, 310; ABl 2020-05-08). In Kraft seit 1. Juli 2020.
-[^10]: Eingefügt durch RRB vom 27. Oktober 2021 (OS 76, 439; ABl 2021-10-29). In Kraft seit 5. November 2021.
+[^10]: Eingefügt durch RRB vom 3. Februar 2021 (OS 76, 30; ABl 2021-02-12). In Kraft seit 17. Februar 2021.
+[^11]: Eingefügt durch RRB vom 27. Oktober 2021 (OS 76, 439; ABl 2021-10-29). In Kraft seit 5. November 2021.
