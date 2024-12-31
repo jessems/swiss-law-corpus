@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2024-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20241209/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20241209-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 9 dicembre 2024)
+del 16 gennaio 2019 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -370,8 +370,8 @@ Allegato 1
 | 2. dei fari fendinebbia di coda | 40 |
 | 3. delle luci orientabili | 40 |
 | 4. delle luci di lavoro | 40 |
-| 326. 1. Far riscaldare inutilmente il motore di un veicolo fermo (art. 33 lett. a ONC) | 60 |
-| 2. Far girare inutilmente il motore di un veicolo fermo (art. 33 lett. a ONC) | 60 |
+| 326. 1. Far riscaldare inutilmente il motore di un veicolo fermo (art. 33 lett. a ONC) | 80 |
+| 2. Far girare inutilmente il motore di un veicolo fermo (art. 33 lett. a ONC) | 80 |
 | 327. 1. Circolare su un’autostrada o semiautostrada con un motoveicolo di cilindrata fino a 50 cm<sup>3</sup> o una potenza fino a 4 kW (art. 35 cpv. 2 ONC) | 100 |
 | 2. Circolare su un’autostrada o semiautostrada con un altro veicolo a motore non ammesso (art. 35 cpv. 1, 2 e 4 ONC) | 140 |
 | 3. Circolare su un’autostrada o semiautostrada con pneumatici chiodati (art. 35 cpv. 2 ONC) | 60 |
@@ -574,27 +574,30 @@ Allegato 2
 | 2001. Violazione dell’obbligo di informare rifiutando di fornire un’informazione (art. 116 lett. a LAsi) | [tab]200 |
 | III. Legge federale del 19 dicembre 1986[^17] contro la concorrenza sleale (LCSl) |  |
 | 3001. Violazione dell’obbligo d’indicare i prezzi o il prezzo unitario (art. 24 cpv. 1 lett. a e cpv. 2 LCSl) | [tab]200 |
-| IV. Legge federale del 1° luglio 1966[^18] sulla protezione della natura e del paesaggio (LPN) |  |
-| 4001. Raccogliere, dissotterrare, sradicare, trasportare, offrire in vendita, vendere, acquistare o distruggere, senza autorizzazione, non più di cinque esemplari di piante selvatiche delle specie designate nell’allegato 2 OPN[^19] (art. 24*a* cpv. 1 lett. b LPN, art. 20 cpv. 1 e 5 OPN) | [tab]100 |
-| V. Legge del 20 giugno 1997[^20] sulle armi (LArm) |  |
+| III<sup>bis</sup>. Legge federale del 29 settembre 2023[^18] sul divieto di dissimulare il viso (LDDV) |  |
+| 3001<sup>bis</sup>. Dissimulazione del viso nei luoghi pubblici o privati aperti alla collettività gratuitamente o a pagamento, a meno che sussista una delle eccezioni di cui all’articolo 2 capoverso 2 LDDV (art. 2 cpv. 1 e 2 nonché art. 3 cpv. 1 LDDV) | 100 |
+| 3002<sup>bis</sup>. Dissimulazione del viso senza autorizzazione in luoghi pubblici (art. 2 cpv. 1 e 3 nonché art. 3 cpv. 1 LDDV) | 100 |
+| IV. Legge federale del 1° luglio 1966[^19] sulla protezione della natura e del paesaggio (LPN) |  |
+| 4001. Raccogliere, dissotterrare, sradicare, trasportare, offrire in vendita, vendere, acquistare o distruggere, senza autorizzazione, non più di cinque esemplari di piante selvatiche delle specie designate nell’allegato 2 OPN[^20] (art. 24*a* cpv. 1 lett. b LPN, art. 20 cpv. 1 e 5 OPN) | [tab]100 |
+| V. Legge del 20 giugno 1997[^21] sulle armi (LArm) |  |
 | 5001. Omissione di recare con sé il permesso di porto di armi (art. 34 cpv. 1 lett. h LArm) | [tab]20 |
 | 5002. Trasporto di un’arma da fuoco senza tenere separate arma e munizioni (art. 34 cpv. 1 lett. n LArm) | [tab]300 |
-| VI. Legge del 19 marzo 2010[^21] sul contrassegno stradale (LUSN) |  |
+| VI. Legge del 19 marzo 2010[^22] sul contrassegno stradale (LUSN) |  |
 | 6001. Utilizzo di una strada nazionale di prima o di seconda classe senza il contrassegno necessario per il periodo di tassazione (art. 14 cpv. 1 in combinato disposto con art. 6*a*–7*a* e 8 LUSN). | 200 |
 | 6002. Utilizzo di una strada nazionale di prima o di seconda classe con il contrassegno adesivo necessario per il periodo di tassazione non incollato direttamente sul veicolo oppure non al posto prescritto o danneggiato (art. 14 cpv. 1 in combinato disposto con art. 6*a*, 7 e 8 LUSN). | 200 |
-| VII. Legge federale del 3 ottobre 1975[^22] sulla navigazione interna (LNI) |  |
+| VII. Legge federale del 3 ottobre 1975[^23] sulla navigazione interna (LNI) |  |
 | **1.****Disposizioni amministrative** | [tab] |
-| 7100. Omissione di tenere a bordo i documenti necessari (art. 45 e 46 LNI, art. 8 ONI[^23], art. 1.06 RNC[^24]) |  |
+| 7100. Omissione di tenere a bordo i documenti necessari (art. 45 e 46 LNI, art. 8 ONI[^24], art. 1.06 RNC[^25]) |  |
 | 1. Omissione di tenere a bordo la licenza di condurre necessaria (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
 | 2. Omissione di tenere a bordo la licenza di navigazione o il documento d’ammissione (art. 46 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
-| 3. Omissione di tenere a bordo il documento sulla manutenzione relativa ai gas di scarico (art. 48 LNI, art. 14 cpv. 3 DE‑OMBat[^25]) | 20 |
+| 3. Omissione di tenere a bordo il documento sulla manutenzione relativa ai gas di scarico (art. 48 LNI, art. 14 cpv. 3 DE‑OMBat[^26]) | 20 |
 | 7101. 1. Omissione dell’annuncio tempestivo di tutto ciò che richiede modifiche o aggiunte oppure la sostituzione o il nuovo rilascio della licenza di condurre o del documento d’ammissione (art. 48 LNI, art. 85 cpv. 2 e 98 cpv. 2 ONI, art. 14.07 RNC) | [tab]20 |
 | 2. Omissione di annunciare entro il termine il trasferimento di domicilio al nuovo Cantone di domicilio (art. 48 LNI, art. 84 cpv. 3 ONI, art. 12.07 RNC) | 20 |
 | 7102. Condotta o prestito senza licenza di navigazione o documento di ammissione, senza contrassegni o con contrassegni falsi di un battello soggetto all’obbligo di essere provvisto di un contrassegno e non soggetto all’obbligo d’assicurazione (art. 46 e 48 LNI, art. 16 cpv. 1, 92 e 157 ONI, art. 2.01 e 14.01 cpv. 1 e 4 RNC) | [tab]100 |
 | 7103. Omissione dell’applicazione oppure applicazione non conforme alle prescrizioni dei contrassegni (art. 48 LNI, art. 16 cpv. 1 e 17 ONI, art. 2.01 e 2.02 RNC) | [tab]40 |
 | 7104. Omissione dell’apposizione o apposizione non conforme del nome ai natanti la cui lunghezza è inferiore a 2,50 m, alle imbarcazioni da spiaggia e ad altri natanti simili, alle canoe, ai natanti da competizione per regate, alle tavole a vela e ai kite surf e altri natanti non soggetti all’obbligo di essere provvisti di un contrassegno (art. 48 LNI, art. 16 cpv. 3 e 163 cpv. 3 ONI; art. 2.01 cpv. 1 RNC) | [tab]40 |
 | 7105. Messa in servizio o stazionamento senza autorizzazione di natanti con luogo di stazionamento all’estero (art. 46 LNI, art. 105 ONI) | [tab]50 |
-| 7106. Superamento del termine per il controllo periodico dei gas di scarico o dei sistemi di filtri antiparticolato di più di tre mesi ma non più di sei mesi (art. 48 LNI, art. 17 lett. a n. 4 OMBat[^26], art. 8 cpv. 2 DE‑OMBat) | [tab]100 |
+| 7106. Superamento del termine per il controllo periodico dei gas di scarico o dei sistemi di filtri antiparticolato di più di tre mesi ma non più di sei mesi (art. 48 LNI, art. 17 lett. a n. 4 OMBat[^27], art. 8 cpv. 2 DE‑OMBat) | [tab]100 |
 | 2. Disposizioni sullo stazionamento |  |
 | 7200. Stazionamento |  |
 | 1. nelle zone di vegetazione acquatica (canneti, giunchi e ninfee) (art. 48 LNI, art. 59 cpv. 1 ONI) | 100 |
@@ -659,21 +662,21 @@ Allegato 2
 | 7504. Immersione in un canale di navigazione segnalato (art. 40 cpv. 1 LNI, art. 11.04 cpv. 2 RNC) | 100 |
 | 7505. Inosservanza del segnale di divieto A14 di cui all’allegato 4 ONI (art. 40 cpv. 1 LNI in combinato disposto con art. 36 cpv. 1 ONI) | 50 |
 | 7506. Impiego non autorizzato di scooter da immersione (art. 40 cpv. 1 LNI, art. 54*a* cpv. 1 e 2 ONI) | 100 |
-| VIII. Legge del 3 ottobre 1971[^27] sugli stupefacenti (LStup) |  |
+| VIII. Legge del 3 ottobre 1971[^28] sugli stupefacenti (LStup) |  |
 | 8001. Consumo non autorizzato e intenzionale di stupefacenti del tipo della canapa (art. 19*a* n. 1 LStup) | [tab]100 |
-| IX. Legge del 7 ottobre 1983[^28] sulla protezione dell’ambiente (LPAmb) |  |
+| IX. Legge del 7 ottobre 1983[^29] sulla protezione dell’ambiente (LPAmb) |  |
 | 9001. Utilizzo di un punto di raccolta dei materiali riciclabili al di fuori degli orari d’esercizio prescritti (art. 61 cpv. 1 lett. a, art. 12 cpv. 1 lett. C LPAmb) | [tab]50 |
-| 9002. Omissione di allegare il modulo di accompagnamento in occasione del trasporto di rifiuti (art. 61 cpv. 1 lett. k LPAmb, art. 31 cpv. 4<sup>bis</sup> e 6 OTRif[^29]) | [tab]100 |
-| X. Legge federale del 3 ottobre 2008[^30] concernente la protezione contro il fumo passivo |  |
+| 9002. Omissione di allegare il modulo di accompagnamento in occasione del trasporto di rifiuti (art. 61 cpv. 1 lett. k LPAmb, art. 31 cpv. 4<sup>bis</sup> e 6 OTRif[^30]) | [tab]100 |
+| X. Legge federale del 3 ottobre 2008[^31] concernente la protezione contro il fumo passivo |  |
 | 10001. Fumare in locali chiusi accessibili al pubblico (art. 2 cpv. 1 e 5 cpv. 1 lett. a della LF concernente la protezione contro il fumo passivo) | [tab]80 |
-| XI. Legge forestale del 4 ottobre 1991[^31] (LFo) |  |
+| XI. Legge forestale del 4 ottobre 1991[^32] (LFo) |  |
 | 11001. Inosservanza delle limitazioni d’accesso a determinate zone forestali (art. 14 cpv. 2 lett. a e 43 cpv. 1 lett. c LFo) | [tab]100 |
 | 11002. Circolazione non autorizzata con veicoli a motore in foresta o su strade forestali (art. 15 e 43 cpv. 1 lett. d LFo) | [tab]100 |
-| XII. Legge del 20 giugno 1986[^32] sulla caccia (LCP) |  |
+| XII. Legge del 20 giugno 1986[^33] sulla caccia (LCP) |  |
 | 12001. Entrare, senza un motivo sufficiente, in una zona di caccia muniti di un’arma da tiro (art. 18 cpv. 1 lett. b e cpv. 3 LCP) | [tab]200 |
 | 12002. Lasciare cacciare cani (art. 18 cpv. 1 lett. d e cpv. 3 LCP) | [tab]150 |
-| 12003. Accedere a o circolare in zone di tranquillità per la selvaggina al di fuori dei percorsi e sentieri utilizzabili (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 4<sup>ter</sup> OCP[^33]) | [tab]150 |
-| 12004. Inosservanza dell’obbligo di tenere i cani al guinzaglio in zone di tranquillità per la selvaggina, in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c OBAF[^34]) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c ORUAM[^35]) | [tab]150 |
+| 12003. Accedere a o circolare in zone di tranquillità per la selvaggina al di fuori dei percorsi e sentieri utilizzabili (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 4<sup>ter</sup> OCP[^34]) | [tab]150 |
+| 12004. Inosservanza dell’obbligo di tenere i cani al guinzaglio in zone di tranquillità per la selvaggina, in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c OBAF[^35]) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c ORUAM[^36]) | [tab]150 |
 | 12005. Piantare tende o campeggiare in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. e OBAF) | [tab]150 |
 | 12006. Circolazione di aeromobili civili senza occupanti in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. f<sup>bis</sup> OBAF) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. f<sup>bis</sup> ORUAM) | [tab]150 |
 | 12007. Attività sciatoria fuori delle strade, delle piste e degli itinerari segnalati in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. g OBAF) | [tab]150 |
@@ -681,17 +684,14 @@ Allegato 2
 | 12009. Pratica del kitesurf o impiego di attrezzature analoghe come pure pratica del modellismo navale in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. g ORUAM) | [tab]150 |
 | 12010. Foraggiamento di animali selvatici e posa di lecche saline in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. b<sup>bis</sup> OBAF) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. b<sup>bis</sup> ORUAM) | [tab]150 |
 | 12011. Omissione di recare seco i documenti prescritti durante la caccia (art. 18 cpv. 4 LCP) per documento mancante | [tab]20 |
-| XIII. Legge federale del 21 giugno 1991[^36] sulla pesca (LFSP) |  |
-| 13001. Pesca di pesci o gamberi durante il periodo protetto (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 1 cpv. 1–3 OLFP[^37], per pesce o gambero | [tab]100 |
+| XIII. Legge federale del 21 giugno 1991[^37] sulla pesca (LFSP) |  |
+| 13001. Pesca di pesci o gamberi durante il periodo protetto (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 1 cpv. 1–3 OLFP[^38], per pesce o gambero | [tab]100 |
 | 13002. Inosservanza della lunghezza minima del pescato (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 2 cpv. 1 e 4 OLFP), per pesce o gambero | [tab]100 |
 | 13003. Inosservanza dei divieti di pesca (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 2*a* OLFP), per pesce o gambero | [tab]150 |
-| XIV. Legge federale del 23 marzo 2001[^38] sul commercio ambulante |  |
+| XIV. Legge federale del 23 marzo 2001[^39] sul commercio ambulante |  |
 | 14001. Esercizio del commercio ambulante senza autorizzazione (art. 14 cpv. 1 lett. b e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14002. Offerta di merci o servizi la cui vendita nell’ambito del commercio ambulante infrange limitazioni o divieti (art. 14 cpv. 1 lett. e e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |
-| XV. ... |  |
-| XVI. ... | [tab] |
-| **XVII.****...** | [tab] |
 
 Allegato 3
 
@@ -701,7 +701,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^39]
+...[^40]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -720,25 +720,26 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^15]: RS 142.20
 [^16]: RS 142.31
 [^17]: RS 241
-[^18]: RS 451
-[^19]: O del 16 gen. 1991 sulla protezione della natura e del paesaggio (RS 451.1).
-[^20]: RS 514.54
-[^21]: RS 741.71
-[^22]: RS 747.201
-[^23]: O dell’8 nov. 1978 sulla navigazione interna (RS 747.201.1).
-[^24]: R del 17 mar. 1976 della navigazione sul lago di Costanza (RS 747.223.1).
-[^25]: Disposizioni esecutive del DATEC dell’O sui requisiti per i motori di battelli nelle acque svizzere (RS 747.201.31).
-[^26]: O del 14 ott. 2015 sui requisiti per i motori di battelli nelle acque svizzere (RS 747.201.3).
-[^27]: RS 812.121
-[^28]: RS 814.01
-[^29]: O del 22 giu. 2005 sul traffico di rifiuti (RS 814.610).
-[^30]: RS 818.31
-[^31]: RS 921.0
-[^32]: RS 922.0
-[^33]: O del 29 feb. 1988 sulla caccia (RS 922.01).
-[^34]: O del 30 set. 1991 sulle bandite federali (RS 922.31).
-[^35]: O del 21 gen. 1991 sulle riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori (RS 922.32).
-[^36]: RS 923.0
-[^37]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
-[^38]: RS 943.1
-[^39]: Le mod. possono essere consultate alla RU 2019 529.
+[^18]: RS 311.6
+[^19]: RS 451
+[^20]: O del 16 gen. 1991 sulla protezione della natura e del paesaggio (RS 451.1).
+[^21]: RS 514.54
+[^22]: RS 741.71
+[^23]: RS 747.201
+[^24]: O dell’8 nov. 1978 sulla navigazione interna (RS 747.201.1).
+[^25]: R del 17 mar. 1976 della navigazione sul lago di Costanza (RS 747.223.1).
+[^26]: Disposizioni esecutive del DATEC dell’O sui requisiti per i motori di battelli nelle acque svizzere (RS 747.201.31).
+[^27]: O del 14 ott. 2015 sui requisiti per i motori di battelli nelle acque svizzere (RS 747.201.3).
+[^28]: RS 812.121
+[^29]: RS 814.01
+[^30]: O del 22 giu. 2005 sul traffico di rifiuti (RS 814.610).
+[^31]: RS 818.31
+[^32]: RS 921.0
+[^33]: RS 922.0
+[^34]: O del 29 feb. 1988 sulla caccia (RS 922.01).
+[^35]: O del 30 set. 1991 sulle bandite federali (RS 922.31).
+[^36]: O del 21 gen. 1991 sulle riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori (RS 922.32).
+[^37]: RS 923.0
+[^38]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
+[^39]: RS 943.1
+[^40]: Le mod. possono essere consultate alla RU 2019 529.
