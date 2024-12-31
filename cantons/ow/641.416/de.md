@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.416"
 title: "Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei natürlichen Personen"
 lang: "de"
-version: "2001-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.416/versions/193/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.416/versions/1911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12752"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die zeitliche Bemessung der Steuer bei natürlichen Personen
 
-vom 20.03.2001 (Stand 01.01.2001)
+vom 20.03.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
 in Ausführung des Steuergesetzes (StG) vom 30. Oktober 1994[^1],
 
-gestützt auf Artikel 69 der Vollziehungsverordnung zum Steuergesetz (VVzumStG) vom 18. November 1994[^2],
+gestützt auf Artikel 69 der Vollziehungsverordnung zum Steuergesetz (StV) vom 18. November 1994[^2], \*
 
 beschliesst:
 
@@ -31,17 +31,19 @@ beschliesst:
 
 <sup>2</sup> Die Abzüge nach Art. 35 Abs. 1 Bst. g und Abs. 2 StG sowie die Sozialabzüge nach Art. 37 StG werden entsprechend der Dauer der Steuerpflicht gewährt.
 
-<sup>3</sup> Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und dem auf zwölf Monate umgerechneten Einkommen hinzugezählt. Die Art. 39 und 40 StG bleiben vorbehalten.
+<sup>3</sup> Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und dem auf zwölf Monate umgerechneten Einkommen hinzugezählt. Art. 40 StG bleibt vorbehalten. \*
 
 # 2. Wechsel des Wohnsitzes
 
 ###### Art. 2 Wohnsitzwechsel a. innerhalb der Schweiz
 
-<sup>1</sup> Bei Wechsel des Wohnsitzes innerhalb der Schweiz gelten die Regelungen im interkantonalen Verhältnis gemäss Art. 68 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^3].
+<sup>1</sup> Bei Wechsel des Wohnsitzes innerhalb der Schweiz gelten die Regelungen im interkantonalen Verhältnis gemäss Art. 4b des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^3]. \*
 
 ###### Art. 3 b. innerhalb des Kantons
 
-<sup>1</sup> Wechseln die Steuerpflichtigen den Wohnsitz zwischen Gemeinden des Kantons, so bleibt die primäre Steuerpflicht bis Ende der Steuerperiode bei derjenigen Gemeinde bestehen, in der die Steuerpflichtigen am 1. Januar der Steuerperiode Wohnsitz hatten. Im Übrigen gelten die Bestimmungen gemäss Art. 68 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden.
+<sup>1</sup> Wechseln die Steuerpflichtigen den Wohnsitz zwischen Gemeinden des Kantons, so bleibt die primäre Steuerpflicht bis Ende der Steuerperiode bei derjenigen Gemeinde bestehen, in der die Steuerpflichtigen am 1. Januar der Steuerperiode Wohnsitz hatten. Im Übrigen gelten die Bestimmungen gemäss Art. 4b des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden. \*
+
+<sup>2</sup> Kapitalleistungen nach Art. 40 StG sind jedoch in der Gemeinde steuerbar, in der die steuerpflichtige Person im Zeitpunkt der Fälligkeit der Leistung ihren Wohnsitz hat. \*
 
 ###### Art. 4 Zuzug aus dem Ausland
 
@@ -55,7 +57,7 @@ beschliesst:
 
 ###### Art. 6 Provisorischer Bezug
 
-<sup>1</sup> Im Steuerjahr werden die Steuern provisorisch bezogen (Art. 246 Abs. 1 StG). Bei nicht periodischen Steuern (Art. 247 Abs. 3 StG) können die Steuerpflichtigen eine provisorische Rechnungsstellung verlangen. Diese erfolgt auf Grund ihrer Angaben und unterliegt der Ausgleichszinspflicht.
+<sup>1</sup> Im Steuerjahr werden die Steuern provisorisch bezogen (Art. 246 Abs. 1 StG). Bei nicht periodischen Steuern (Art. 247 Abs. 3 StG) können die Steuerpflichtigen eine provisorische Rechnungsstellung verlangen. Diese erfolgt auf Grund ihrer Angaben. Nicht periodische Steuern unterliegen nicht der Ausgleichszinspflicht. \*
 
 ###### Art. 7 Einsprache
 
@@ -77,6 +79,14 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 2001 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2001, 29
+
+geändert durch
+
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
+
 OGS 2001, 29
 
 # Änderungstabelle - Nach Beschluss
@@ -84,12 +94,24 @@ OGS 2001, 29
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.03.2001 | 01.01.2001 | Erlass | Erstfassung | OGS 2001, 29 |
+| 26.11.2024 | 01.01.2025 | Ingress | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 1 Abs. 3 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 2 | eingefügt | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 6 Abs. 1 | geändert | OGS 2024, 38 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.03.2001 | 01.01.2001 | Erstfassung | OGS 2001, 29 |
+| Ingress | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 1 Abs. 3 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 2 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 3 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 3 Abs. 2 | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
+| Art. 6 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
 
 [^1]: GDB 641.4
 [^2]: GDB 641.41
