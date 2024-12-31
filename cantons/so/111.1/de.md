@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2022-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/5327/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/5579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 01.08.2022)
+Vom 08.06.1986 (Stand 01.01.2025)
 
 Das Volk des Kantons Solothurn,
 
@@ -833,6 +833,8 @@ gibt sich folgende Verfassung:
 
 <sup>3</sup> Die Versicherung der Gebäude gegen Feuer und Elementarschäden ist obligatorisch und Sache der Solothurnischen Gebäudeversicherung. Der Kanton kann weitere Sachversicherungen durch Gesetz obligatorisch erklären.
 
+<sup>4</sup> Die Solothurnische Gebäudeversicherung kann im Gesetz zum Erlass von rechtsetzenden Reglementen ermächtigt werden, sofern die Regelung technischen Charakter hat oder rasch wechselnden Verhältnissen unterworfen ist. Sie legt im Rahmen des Gesetzes die von ihr zu erhebenden Prämien und Beiträge fest. Artikel 79 Absatz 3 gilt sinngemäss.\*
+
 ## 6.3. Gesundheit
 
 ###### Art. 100 Gesundheitswesen
@@ -1226,7 +1228,9 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 
 8. März 2015 am 29. Februar 2016 (SR), 3. März 2016 (NR);
 
-15. Mai 2022 am 27. Februar 2023 (SR), 6. März 2023 (NR).
+15. Mai 2022 am 27. Februar 2023 (SR), 6. März 2023 (NR);
+
+22. September 2024 am 15. September 2025 (SR), 22. September 2025 (NR).
 
 GS 90, 453
 
@@ -1311,6 +1315,7 @@ GS 90, 453
 | 15.05.2022 | 01.08.2022 | Art. 105 Abs. 1 | geändert | GS 2022, 14 |
 | 15.05.2022 | 01.08.2022 | Art. 105 Abs. 2 | geändert | GS 2022, 14 |
 | 15.05.2022 | 01.08.2022 | Art. 105 Abs. 2<sup>bis</sup> | eingefügt | GS 2022, 14 |
+| 22.09.2024 | 01.01.2025 | Art. 99 Abs. 4 | eingefügt | GS 2024, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1378,6 +1383,7 @@ GS 90, 453
 | Art. 90 Abs. 3 | 26.09.2010 | 01.01.2011 | geändert | - |
 | Art. 91 Abs. 1, e) | 28.11.2004 | 01.08.2005 | aufgehoben | - |
 | Art. 91<sup>bis</sup> | 28.11.2004 | 01.08.2005 | eingefügt | - |
+| Art. 99 Abs. 4 | 22.09.2024 | 01.01.2025 | eingefügt | GS 2024, 33 |
 | Art. 105 Abs. 1 | 26.09.2010 | 01.08.2012 | geändert | GS 105, 196 |
 | Art. 105 Abs. 1 | 14.04.2013 | 01.01.2014 | geändert | GS 2013, 11 |
 | Art. 105 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022, 14 |
