@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2009-95-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2009-95-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale<br>contro il doping nello sport
 
 Conclusa a Parigi il 19 ottobre 2005<br>Approvata dall’Assemblea federale il 13 giugno 2008[^1]<br>Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008<br>Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 1° gennaio 2024)
+(Stato 1° gennaio 2025)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal 3 al 21 ottobre 2005 in occasione della 33° sessione,
 
@@ -637,5 +637,5 @@ Campo d’applicazione il 15 febbraio 2023
 [^1]: RU 2009 519
 [^2]: Le appendici 1 e 3 non sono pubblicate nella RU. Possono essere consultate al sito Internet dell’UNESCO: www.unesco.de > mediathek > dokumente > unesco > unesco-uebereinkommen
 [^3]: RS 0.120
-[^4]: La versione attuale dell’elenco dei divieti del Codice mondiale antidoping può essere consultata gratuitamente, in francese e in tedesco, sul sito Internet dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente all’art. 19 della L del 17 giu. 2011 (RS 415.0) sulla promozione dello sport, all’indirizzo www.sportintegrity.ch/fr/antidopage/droit/liste-des-interdictions
+[^4]: La versione attuale dell’elenco dei divieti del Codice mondiale antidoping può essere consultata gratuitamente, in francese e in tedesco, sul sito dell’Antidoping svizzero, www.sportintegrity.ch/fr/antidopage/droit/liste-des-interdictions, autorità competente per le misure antidoping conformemente all’art. 19 della L del 17 giu. 2011 sulla promozione dello sport (RS 415.0).
 [^5]: Conformemente all’art. 19 della L del 17 giu. 2011 sulla promozione dello sport (RS 415.0), la versione attuale dello standard può essere consultata gratuitamente nelle tre lingue ufficiali presso l’organo competente per le misure antidoping (Swiss Sport Integrity) all’indirizzo: www.sportintegrity.ch/sites/default/files/2023_istue_it.pdf
