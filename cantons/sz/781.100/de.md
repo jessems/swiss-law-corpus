@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "781.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/85536/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17391"
 format: "pdf-layout"
 ---
@@ -97,7 +97,7 @@ Der Regierungsrat ist zuständig für:
 - b) den Abschluss von Vereinbarungen über Investitionsbeiträge nach § 5 Abs. 2 und Investitionsbeiträge nach § 6;
 - c) den Entscheid über die Kostenbeteiligung des Kantons nach § 6 Abs. 1;
 - d) die Zusicherung von Betriebsbeiträgen nach § 8 und die Regelung der erforderlichen Bedingungen und Auflagen;
-- e) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die zu 20 Prozent nach dem Steuerertrag pro Kopf und Einheit und zu 80 Prozent nach dem Verkehrsangebot zu erfolgen hat und für die Belastung der Bezirke mit ihrem Anteil der Gemeindetreffnisse.
+- e) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die nach dem Verkehrsangebot zu erfolgen hat und für die Belastung der Bezirke mit ihrem Anteil der Gemeindetreffnisse.
 
 ###### § 12 Departement
 
@@ -117,7 +117,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des �
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 17-742 mit Änderungen vom 24. Juni 2009 (GS 22-76), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80w), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) vom 30. Juni 2016 (KRB über die Förderung des öffentlichen Verkehrs, GS 24-77a).
+[^1]: GS 17-742 mit Änderungen vom 24. Juni 2009 (GS 22-76), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80w), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 30. Juni 2016 (KRB über die Förderung des öffentlichen Verkehrs, GS 24-77a) und vom 25. Oktober 2023 (Gesetz über den Finanzausgleich, GS 27-19h).
 [^2]: Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein (Abl 1988 429). Die Änderung vom 24. Juni 2009 wurde in der Volksabstimmung vom 29. November 2009 mit 33 607 Ja gegen 10 535 Nein angenommen (Abl 2009 2727).
 [^3]: Abs. 2 in der Fassung vom 24. Juni 2009.
 [^4]: Überschrift, Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 30. Juni 2016.
@@ -126,7 +126,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des �
 [^7]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 30. Juni 2016.
 [^8]: Abs. 1 in der Fassung vom 30. Juni 2016.
 [^9]: Bst. c in der Fassung vom 25. September 2013; Bst. b in der Fassung vom 30. Juni 2016.
-[^10]: Bst. c neu eingefügt am 24. Juni 2009; bisherige Bst. c und d werden zu d und e; Bst. b in der Fassung vom 30. Juni 2016.
+[^10]: Bst. c neu eingefügt am 24. Juni 2009; bisherige Bst. c und d werden zu d und e; Bst. b in der Fassung vom 30. Juni 2016; Bst. e in der Fassung vom 25. Oktober 2023.
 [^11]: GS 16-774.
 [^12]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^13]: Am 1. September 1988 in Kraft getreten (Abl 1988 746); Änderungen vom 24. Juni 2009 am 1. Februar 2010 (Abl 2010 194), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 30. Juni 2016 am 1. Januar 2017 (Abl 2016 2674) in Kraft getreten.
+[^13]: Am 1. September 1988 in Kraft getreten (Abl 1988 746); Änderungen vom 24. Juni 2009 am 1. Februar 2010 (Abl 2010 194), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 30. Juni 2016 am 1. Januar 2017 (Abl 2016 2674) und vom 25. Oktober 2023 am 1. Januar 2025 (Abl 2024 1044) in Kraft getreten.
