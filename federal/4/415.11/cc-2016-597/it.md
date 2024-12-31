@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/597"
 title: "Ordinanza del 12 ottobre 2016 sui sistemi d'informazione della Confederazione nel campo dello sport (OSISpo)"
 short: "OSISpo"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2016-597-20230123-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-597-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui sistemi d’informazione della Confederazione<br>nel campo dell
 
 (OSISpo)
 
-del 12 ottobre 2016 (Stato 23 gennaio 2023)
+del 12 ottobre 2016 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -59,11 +59,15 @@ L’UFSPO è responsabile della sicurezza di esercizio dei sistemi d’informazi
 
 ###### Art. 4a[^3] Scambio automatico con altri sistemi d’informazione
 
+<sup>1</sup>
+
 Lo scambio automatico d’informazioni è ammesso:
 
 - a. fra i sistemi d’informazione di cui all’articolo 1 lettere a–e, i e j, da un lato, e la banca dati centrale degli indirizzi dell’UFSPO dall’altro, ai fini dell’invio della corrispondenza e dell’aggiornamento degli indirizzi;
 - b. fra i sistemi d’informazione di cui all’articolo 1 lettere a–e, i e j, da un lato, e il sistema di informazione finanziaria utilizzato dall’UFSPO dall’altro, ai fini della fatturazione;
 - c. fra i sistemi d’informazione di cui all’articolo 1 lettere a nonché e, da un lato, e il sistema d’informazione per l’esercizio degli edifici e degli impianti dell’UFSPO dall’altro, ai fini dell’organizzazione e dello svolgimento di corsi, allenamenti, formazioni e campi.
+
+<sup>2</sup> I dati del sistema d’informazione di cui all’articolo 1 lettera a necessari per l’esecuzione dell’ordinamento delle indennità di perdita di guadagno sono trasmessi al sistema d’informazione di cui all’articolo 21*a* LIPG.[^4]
 
 # Sezione 2: Durata del periodo di conservazione dei dati del sistema nazionale d’informazione per lo sport
 
@@ -77,7 +81,7 @@ Lo scambio automatico d’informazioni è ammesso:
 
 I seguenti dati sono conservati per le seguenti durate abbreviate:
 
-- a.[^4] dati penali, se necessari per motivare una decisione di rilascio, sospensione o revoca di un riconoscimento di quadro «G+S» e sempre che non figurino più nell’estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA: fino a quando la persona interessata ne richiede la distruzione;
+- a.[^5] dati penali, se necessari per motivare una decisione di rilascio, sospensione o revoca di un riconoscimento di quadro «G+S» e sempre che non figurino più nell’estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA: fino a quando la persona interessata ne richiede la distruzione;
 - b. indicazioni su inchieste e sulla pronuncia di misure in relazione a violazioni delle norme per la correttezza e sicurezza nello sport: fino al ritiro definitivo della licenza di competizione negli sport in cui essa costituisca il presupposto indispensabile per la partecipazione alle competizioni;
 - c. tutti gli altri dati che non sono stati modificati per dieci anni: fino a quando la persona interessata ne richiede la cancellazione.
 
@@ -195,7 +199,7 @@ Sono raccolti i seguenti dati personali:
 - f. lingua per la corrispondenza;
 - g. rimandi a documenti redatti e inviati.
 
-###### Art. 22[^5]
+###### Art. 22[^6]
 
 ###### Art. 23 Durata del periodo di conservazione
 
@@ -233,7 +237,7 @@ I sistemi d’informazione per gli edifici e gli impianti contengono tutti i dat
 
 Informazioni relative alla prenotazione e all’utilizzazione di edifici e impianti possono essere pubblicate, nel perimetro dell’UFSPO, su pannelli elettronici accessibili al pubblico.
 
-###### Art. 27[^6]
+###### Art. 27[^7]
 
 ###### Art. 28 Durata del periodo di conservazione
 
@@ -286,7 +290,7 @@ Oltre all’emolumento forfettario:
 - a. i Cantoni e il Principato del Liechtenstein versano 1 franco per ogni corso G+S o campo G+S svolto sotto il loro controllo;
 - b. i Cantoni, il Principato del Liechtenstein e le organizzazioni private versano 1 franco per ogni offerta di formazione dei quadri nell’ambito del programma G+S e di ESA svolta sotto il loro controllo.
 
-<sup>3</sup> Non sono riscossi emolumenti da federazioni sportive e associazioni giovanili sostenute ai sensi della legge federale del 17 giugno 2011[^7] sulla promozione dello sport.
+<sup>3</sup> Non sono riscossi emolumenti da federazioni sportive e associazioni giovanili sostenute ai sensi della legge federale del 17 giugno 2011[^8] sulla promozione dello sport.
 
 <sup>4</sup> Le autorità e le organizzazioni a cui vengono resi accessibili dati del sistema nazionale d’informazione per lo sport tramite procedura di richiamo assumono le spese per l’acquisto e l’esercizio delle infrastrutture informatiche (apparecchiature, reti e programmi) necessarie all’uso del sistema d’informazione.
 
@@ -294,7 +298,7 @@ Oltre all’emolumento forfettario:
 
 ###### Art. 33 Abrogazione di un altro atto normativo
 
-L’ordinanza del 5 settembre 2012[^8] sui sistemi d’informazione della Confederazione nel campo dello sport è abrogata.
+L’ordinanza del 5 settembre 2012[^9] sui sistemi d’informazione della Confederazione nel campo dello sport è abrogata.
 
 ###### Art. 34 Entrata in vigore
 
@@ -302,9 +306,10 @@ La presente ordinanza entra in vigore il 1° novembre 2016.
 
 [^1]: RS 172.010
 [^2]: RS 415.1
-[^3]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1545).
-[^4]: Nuovo testo giusta l’all. 10 n. II 16 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^5]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1545).
-[^6]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1545).
-[^7]: RS 415.0
-[^8]: [RU 2012 4645]
+[^3]: Introdotto dalla cifra I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1545).
+[^4]: Introdotto dall’all. n. 2 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^5]: Nuovo testo giusta l’all. 10 cifra II n. 16 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^6]: Abrogato dalla cifra I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1545).
+[^7]: Abrogato dalla cifra I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1545).
+[^8]: RS 415.0
+[^9]: [RU 2012 4645]

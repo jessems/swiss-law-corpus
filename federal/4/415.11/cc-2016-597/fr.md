@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/597"
 title: "Ordonnance du 12 octobre 2016 sur les systèmes d'information de la Confédération dans le domaine du sport (OSIS)"
 short: "OSIS"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2016-597-20230123-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-597-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information de la Confédération dans le do
 
 (OSIS)
 
-du 12 octobre 2016 (État le 23 janvier 2023)
+du 12 octobre 2016 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -59,11 +59,15 @@ L’OFSPO est responsable de la sécurité de l’exploitation des systèmes d�
 
 ###### Art. 4a[^3] Échange automatique avec d’autres systèmes d’information
 
+<sup>1</sup>
+
 L’échange automatique de données est autorisé:
 
 - a. entre, d’une part, les systèmes d’information visés à l’art. 1, let. a à e, i et j, et, d’autre part, la banque d’adresses centralisée de l’OFSPO, à des fins d’adressage et d’actualisation des adresses;
 - b. entre, d’une part, les systèmes d’information visés à l’art. 1, let. a à e, i et j, et, d’autre part, le système d’informations financières utilisé par l’OFSPO, à des fins de facturation;
 - c. entre, d’une part, les systèmes d’information visés à l’art. 1, let. a et e, et, d’autre part, le système d’information destiné à l’exploitation des bâtiments et des installations, à des fins d’organisation et de réalisation de cours, d’entraînements, de formations et de camps.
+
+<sup>2</sup> Les données du système d’information visé à l’art. 1, let. a, qui sont nécessaires à l’exécution du régime des allocations pour perte de gain sont transmises au système d’information prévu à l’art. 21*a* LAPG.[^4]
 
 # Section 2 Durée de conservation des données du système d’information national pour le sport
 
@@ -77,7 +81,7 @@ L’échange automatique de données est autorisé:
 
 Les données suivantes sont conservées pour une durée réduite:
 
-- a.[^4] données pénales, pour autant qu’elles soient nécessaires pour justifier une décision d’attribution, de suspension ou de retrait de reconnaissance de cadre J+S et qu’elles ne figurent plus dans l’extrait 2 du casier judiciaire destiné aux autorités: jusqu’à ce que la personne concernée demande leur destruction;
+- a.[^5] données pénales, pour autant qu’elles soient nécessaires pour justifier une décision d’attribution, de suspension ou de retrait de reconnaissance de cadre J+S et qu’elles ne figurent plus dans l’extrait 2 du casier judiciaire destiné aux autorités: jusqu’à ce que la personne concernée demande leur destruction;
 - b. données relatives à des enquêtes et au prononcé de mesures en cas de violation de dispositions relatives à l’éthique et à la sécurité dans le sport: jusqu’au retrait irrévocable de la licence de compétition dans les sports pour lesquels la participation aux compétitions n’est possible qu’avec une licence;
 - c. toutes les autres données n’ayant subi aucune modification pendant dix ans: jusqu’à ce que la personne concernée demande leur destruction.
 
@@ -195,7 +199,7 @@ Les données personnelles suivantes y sont saisies:
 - f. langue de correspondance;
 - g. indication des documents créés et des documents envoyés.
 
-###### Art. 22[^5]
+###### Art. 22[^6]
 
 ###### Art. 23 Durée de conservation des données
 
@@ -233,7 +237,7 @@ Les systèmes d’information pour les bâtiments et les installations contienne
 
 Des informations concernant les réservations et l’utilisation des bâtiments et des installations peuvent être publiées sur le site de l’OFSPO sur des panneaux d’information électroniques accessibles au public.
 
-###### Art. 27[^6]
+###### Art. 27[^7]
 
 ###### Art. 28 Durée de conservation des données
 
@@ -286,7 +290,7 @@ Les émoluments ci-après doivent être versés en plus de la taxe forfaitaire p
 - a. cantons et Principauté de Liechtenstein: 1 franc pour tout cours ou camp J+S réalisé sous leur surveillance;
 - b. cantons, Principauté de Liechtenstein et organisations privées: 1 franc pour toute offre de formation des cadres proposée dans le cadre de J+S et ESA et réalisée sous leur surveillance.
 
-<sup>3</sup> Aucun émolument n’est perçu auprès des fédérations sportives et des associations de jeunesse soutenues en vertu de la loi du 17 juin 2011 sur l’encouragement du sport[^7].
+<sup>3</sup> Aucun émolument n’est perçu auprès des fédérations sportives et des associations de jeunesse soutenues en vertu de la loi du 17 juin 2011 sur l’encouragement du sport[^8].
 
 <sup>4</sup> Les autorités et les organisations qui bénéficient d’un accès en ligne à certaines données du système d’information national pour le sport assument les frais d’acquisition et d’exploitation des infrastructures informatiques dont ils ont besoin pour utiliser le système d’information, telles que les appareils, les réseaux et les programmes.
 
@@ -294,7 +298,7 @@ Les émoluments ci-après doivent être versés en plus de la taxe forfaitaire p
 
 ###### Art. 33 Abrogation d’un autre acte
 
-L’ordonnance du 5 septembre 2012 sur les systèmes d’information de la Confédération dans le domaine du sport[^8] est abrogée.
+L’ordonnance du 5 septembre 2012 sur les systèmes d’information de la Confédération dans le domaine du sport[^9] est abrogée.
 
 ###### Art. 34 Entrée en vigueur
 
@@ -303,8 +307,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2016.
 [^1]: RS 172.010
 [^2]: RS 415.1
 [^3]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1545).
-[^4]: Nouvelle teneur selon l’annexe 10 ch. II 16 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
-[^5]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er juil. 2020 (RO 2020 1545).
+[^4]: Introduit par l’annexe ch. 2 de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^5]: Nouvelle teneur selon l’annexe 10 ch. II 16 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^6]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er juil. 2020 (RO 2020 1545).
-[^7]: RS 415.0
-[^8]: [RO 2012 4645]
+[^7]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er juil. 2020 (RO 2020 1545).
+[^8]: RS 415.0
+[^9]: [RO 2012 4645]
