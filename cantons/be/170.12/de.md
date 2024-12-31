@@ -3,452 +3,148 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/242298/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Gesetz zur Förderung von Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG)
 
-170.12
-
-Gesetz
-zur Förderung von Gemeindezusammenschlüssen
-(Gemeindefusionsgesetz, GFG)
-vom 25.11.2004 (Stand 01.11.2020)
+vom 04.06.2024 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Bern,
+
+gestützt auf Artikel 108 Absatz 5 der Kantonsverfassung[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-Zweck, Wirkungsziele
-1
-Dieses Gesetz bezweckt die Förderung von freiwilligen Zusammenschlüssen
-von Einwohnergemeinden und gemischten Gemeinden sowie von Kirchgemeinden durch Gewährung einer Finanzhilfe. *
-2
 
-Die Förderung von Gemeindezusammenschlüssen ist auf folgende Wirkungsziele ausgerichtet:
-a
-b
-c
+###### Art. 1 Zweck
 
-Steigerung der Leistungsfähigkeit der Gemeinden,
-Stärkung der Gemeindeautonomie,
-wirksame und kostengünstige Leistungserstellung der Gemeinden.
+<sup>1</sup> Dieses Gesetz bezweckt die Förderung von freiwilligen Gemeindezusammenschlüssen durch die Gewährung von Staatsbeiträgen an die Vorbereitung und die Umsetzung der Zusammenschlüsse.
 
-Art. 2
-Wirkungs- und Erfolgskontrolle
-1
-Der Regierungsrat wertet spätestens nach sechs Jahren die Auswirkungen
-dieses Gesetzes aus.
-2
+<sup>2</sup> Als Gemeinden im Sinne dieses Gesetzes gelten
 
-Er legt dem Grossen Rat anschliessend einen Bericht oder eine Vorlage zur
-Änderung dieses Gesetzes vor.
-Art. 3
+- a Einwohnergemeinden, gemischte Gemeinden, Kirchgemeinden und Gesamtkirchgemeinden der Landeskirchen,
+- b Burgergemeinden und burgerliche Korporationen in Bezug auf die Gewährung von Abklärungsbeiträgen (Art. 3).
 
-Gewährung der Finanzhilfe an Einwohnergemeinden und gemischte Gemeinden
-1. Voraussetzungen *
-1
-Die Finanzhilfe kann auf Gesuch hin gewährt werden, wenn
-a * der Gemeindezusammenschluss vollzogen ist
-b * die neue Gemeinde eine Wohnbevölkerung von mindestens 1000 Personen zählt,
-c
-die erforderlichen Finanzmittel (Art. 8) zur Verfügung stehen.
+<sup>3</sup> Staatsbeiträge nach diesem Gesetz werden gewährt in Form von
 
-* Änderungstabellen am Schluss des Erlasses
-05-28
+- a Abklärungsbeiträgen (Art. 3),
+- b Fusionsbeiträgen (Art. 4 und 5),
+- c Zentrumsboni (Art. 6 bis 8).
 
-170.12
+###### Art. 2 Wirkungsziele
 
-2
+<sup>1</sup> Die Förderung von freiwilligen Gemeindezusammenschlüssen ist auf folgende Wirkungsziele ausgerichtet:
 
-2
+- a Sicherstellung der Leistungsfähigkeit der Gemeinden,
+- b Unterstützung der wirksamen und kostengünstigen Aufgabenerfüllung der Gemeinden,
+- c Stärkung der Gemeindeautonomie.
 
-Auf begründetes Gesuch hin kann die Finanzhilfe ausnahmsweise gewährt
-werden, wenn die neue Gemeinde eine Wohnbevölkerung von weniger als
-1000 Personen zählt. *
-3
+###### Art. 3 Abklärungsbeitrag
 
-Die Gesuche werden in der Reihenfolge ihres Eingangs berücksichtigt.
+<sup>1</sup> Die zuständige Stelle der Direktion für Inneres und Justiz kann auf Gesuch der beteiligten Gemeinden hin einen erfolgsunabhängigen Abklärungsbeitrag von bis zu 70'000 Franken im Einzelfall an die Vorbereitung eines Zusammenschlusses ausrichten.
 
-Art. 4
-2. Berechnung der Finanzhilfe *
-1
-Die Finanzhilfe ergibt sich aus der Multiplikation der Wohnbevölkerung aller
-am Zusammenschluss beteiligten Gemeinden, dem Zusammenlegungsmultiplikator und einem Pro-Kopf-Beitrag von 400 Franken. *
-Art. 5
-3. Wohnbevölkerung *
-1
-Die Wohnbevölkerung wird nach Artikel 7 FILAG ermittelt. Massgebend sind
-die Zahlen für das dem Zusammenschluss vorausgegangene Jahr.
-2
+<sup>2</sup> Sind an den Abklärungen mehr als zwei Gemeinden beteiligt, so erhöht sich der Beitrag um höchstens 10'000 Franken pro zusätzliche Gemeinde, höchstens aber auf 120'000 Franken im Einzelfall.
 
-Pro beteiligte Gemeinde werden maximal 1000 Personen angerechnet.
+<sup>3</sup> Die Verfügung über die Gewährung des Abklärungsbeitrags kann mit Beschwerde bei der Direktion für Inneres und Justiz angefochten werden.
 
-Art. 6
-4. Zusammenlegungsmultiplikator *
-1
-Bei einem Zusammenschluss zweier Gemeinden beträgt der Zusammenlegungsmultiplikator 1. Für jede weitere beteiligte Gemeinde vergrössert er sich
-um 0.1.
-Art. 7 *
-5. Aufeinanderfolgende Zusammenschlüsse
-1
-Bei aufeinanderfolgenden Zusammenschlüssen wird die Wohnbevölkerung
-jener Gemeinden, die bei einem früheren Zusammenschluss bereits eine Finanzhilfe erhalten haben, bei der Berechnung der neuen Finanzhilfe nicht berücksichtigt, sofern der frühere Zusammenschluss weniger als drei Jahre zurück liegt.
-Art. 7a *
+###### Art. 4 Fusionsbeitrag
 
-Gewährung der Finanzhilfe und von projektbezogenen Zuschüssen an Kirchgemeinden
-1
-An den Zusammenschluss von Kirchgemeinden kann auf Gesuch hin eine Finanzhilfe von bis zu 200 000 Franken im Einzelfall gewährt werden, wenn
-a
-b
+<sup>1</sup> Die Direktion für Inneres und Justiz kann auf Gesuch der zusammengeschlossenen Gemeinde hin einen Fusionsbeitrag ausrichten, wenn
 
-der Zusammenschluss vollzogen ist und
-die erforderlichen Finanzmittel (Art. 8) zur Verfügung stehen.
-2
-Bei der Berechnung der Finanzhilfe nach Absatz 1 berücksichtigt die zuständige Stelle der Direktion für Inneres und Justiz die finanzielle Situation und die
-Anzahl Angehöriger der am Zusammenschluss beteiligten Kirchgemeinden.
-Das Verfahren richtet sich nach Artikel 9. *
+- a der Gemeindezusammenschluss vollzogen ist und
+- b die zusammengeschlossene Gemeinde eine Wohnbevölkerung von mindestens 1000 Personen aufweist.
 
-3
+<sup>2</sup> Liegen besondere Umstände vor, kann der Fusionsbeitrag ausnahmsweise an eine zusammengeschlossene Gemeinde mit einer Wohnbevölkerung von weniger als 1000 Personen ausgerichtet werden, wenn die Gemeinde ein entsprechend begründetes Gesuch stellt.
 
-170.12
+<sup>3</sup> Absatz 1 Buchstabe b gilt nicht bei Zusammenschlüssen von Kirchgemeinden.
 
-3
+<sup>4</sup> Die Verfügung über die Gewährung des Fusionsbeitrags kann mit Beschwerde beim Regierungsrat angefochten werden.
 
-Der Regierungsrat kann zusammenlegungswilligen Kirchgemeinden für die
-Vorbereitung und Umsetzung eines Zusammenschlusses projektbezogene Zuschüsse von bis zu 50 000 Franken im Einzelfall ausrichten. Die Zuschüsse an
-Kirchgemeinden werden dem Rahmenkredit nach Artikel 8 Absatz 2 entnommen.
-Art. 8
-Finanzierung
-1
-Der Regierungsrat legt alle vier Jahre den Betrag fest, der für Finanzhilfen zur
-Förderung von Gemeindezusammenschlüssen aus der Spezialfinanzierung
-Fonds für Sonderfälle gemäss Artikel 49 FILAG zur Verfügung gestellt wird.
-2
+###### Art. 5 Berechnung des Fusionsbeitrags
 
-Der Grosse Rat bewilligt in Ergänzung zu Absatz 1 einen Rahmenkredit zu
-Lasten der Erfolgsrechnung. *
-Art. 9
-Verfahren und Zuständigkeiten
-1
-Gemeinden, die sich zusammenschliessen wollen, unterbreiten der zuständigen Stelle der Direktion für Inneres und Justiz gemeinsam ein Gesuch um Finanzhilfe. *
-2
+<sup>1</sup> Der Fusionsbeitrag an den Zusammenschluss von Einwohnergemeinden oder gemischten Gemeinden beträgt pauschal 400'000 Franken.
 
-Die beteiligten Gemeinden werden über die Höhe der zu erwartenden Finanzhilfe informiert.
-3
+<sup>2</sup> Der Fusionsbeitrag an den Zusammenschluss von Kirchgemeinden wird unter Berücksichtigung der finanziellen Situation, der Anzahl Mitglieder der beteiligten Kirchgemeinden und der Anzahl beteiligter Kirchgemeinden festgelegt und beträgt höchstens 200'000 Franken.
 
-Die zuständige Stelle der Direktion für Inneres und Justiz bewilligt die Finanzhilfe an die neue Gemeinde im Rahmen der vom Regierungsrat und vom
-Grossen Rat bereitgestellten Mittel. *
-4
+###### Art. 6 Voraussetzungen für einen Zentrumsbonus
 
-Die Verfügung nach Absatz 3 kann mit Beschwerde bei der Direktion für Inneres und Justiz angefochten werden. Deren Entscheid ist kantonal letztinstanzlich. *
-Art. 10
-Übergangsbestimmungen
-1
-An Gemeinden, die sich vor dem Inkrafttreten dieses Gesetzes, aber nach
-dem 1. Januar 2003 zusammengeschlossen haben, kann rückwirkend eine Finanzhilfe nach diesem Gesetz ausgerichtet werden.
-2
+<sup>1</sup> An den Zusammenschluss von Einwohnergemeinden oder gemischten Gemeinden kann die Direktion für Inneres und Justiz auf Gesuch der zusammengeschlossenen Gemeinde hin zusätzlich zum Fusionsbeitrag einen Zentrumsbonus ausrichten, wenn
 
-Gemeinden, die eine Finanzhilfe nach diesem Gesetz erhalten haben, werden
-die bei der Berechnung der Finanzhilfe in Abzug gebrachten projektbezogenen
-Zuschüsse (Art. 34 Abs. 2 und 3 FILAG)1) rückwirkend erstattet. *
+- a am Zusammenschluss eine Zentrumsgemeinde der 1. bis 4. Stufe gemäss kantonalem Richtplan beteiligt ist oder
+- b die zusammengeschlossene Gemeinde nachweist, dass sie eine Zentrumsfunktion wahrnimmt.
 
-1)
+<sup>2</sup> Im Rahmen der Prüfung des Nachweises nach Absatz 1 Buchstabe b konsultiert die Direktion für Inneres und Justiz die zuständige Regionalkonferenz bzw. Planungsregion.
 
-BSG 631.1
+<sup>3</sup> Die Verfügung über die Gewährung des Zentrumsbonus kann mit Beschwerde beim Regierungsrat angefochten werden.
 
-170.12
+###### Art. 7 Berechnung des Zentrumsbonus
 
-4
+<sup>1</sup> Der Zentrumsbonus ergibt sich aus der Multiplikation des bevölkerungsabhängigen Grundbeitrags pro fusionierte Gemeinde nach Absatz 2 mit dem Zusammenlegungsfaktor nach Absatz 3.
 
-Art. 11
-Änderung eines Erlasses
-1
-Das Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich
-(FILAG) wird wie folgt geändert:
-Art. 12
-Inkrafttreten *
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>2</sup> Der Grundbeitrag beträgt:
 
-Bern, 25. November 2004
+|  | Wohnbevölkerung | Grundbeitrag CHF |
+|---|---|---|
+| a | bis 5000 Personen | 800'000 |
+| b | von 5001 bis 10'000 Personen | 1'200'000 |
+| c | von 10'001 bis 30'000 Personen | 1'500'000 |
+| d | ab 30'001 Personen | 1'800'000 |
 
-Im Namen des Grossen Rates
-Der Präsident: Dätwyler
-Der Staatsschreiber: Nuspliger
+<sup>3</sup> Der Zusammenlegungsfaktor beträgt bei einem Zusammenschluss von zwei Gemeinden 1 und erhöht sich für jede weitere Gemeinde um 0,2.
 
-RRB Nr. 1368 vom 27. April 2005:
-Inkraftsetzung auf den 1. Juni 2005
+###### Art. 8 Ausnahme und Obergrenze bei der Berechnung des Zentrumsbonus
 
-5
+<sup>1</sup> Eine Gemeinde, welche die nächsthöhere Schwelle der Wohnbevölkerung nach Artikel 7 Absatz 2 knapp nicht erreicht, kann dieser in begründeten Fällen zugeordnet werden.
 
-170.12
+<sup>2</sup> Der Zentrumsbonus beträgt höchstens 3,1 Millionen Franken.
+
+###### Art. 9 Wohnbevölkerung
+
+<sup>1</sup> Die Wohnbevölkerung wird nach Artikel 7 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)[^2] ermittelt.
+
+<sup>2</sup> Für die Ermittlung sind die Zahlen für das dem Zusammenschluss vorausgegangene Jahr massgebend.
+
+###### Art. 10 Finanzierung
+
+<sup>1</sup> Das zuständige Organ bewilligt alle vier Jahre einen Rahmenkredit für Staatsbeiträge zur Förderung von freiwilligen Gemeindezusammenschlüssen.
+
+###### Art. 11 Übergangsbestimmung
+
+<sup>1</sup> An einen vollzogenen Zusammenschluss, der vor Inkrafttreten dieses Gesetzes beschlossen wurde und an den gemäss bisherigem Recht ein höherer Staatsbeitrag gewährt würde, kann eine Finanzhilfe nach den Artikeln 3 bis 7 des Gesetzes vom 25. November 2004 zur Förderung von Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG)[^3] ausgerichtet werden, auch wenn das erforderliche Beitragsgesuch nach Inkrafttreten dieses Gesetzes eingereicht wird.
+
+###### Art. 12 Änderung eines Erlasses
+
+<sup>1</sup> Das Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)[^4] wird geändert.
+
+###### Art. 13 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Gesetz vom 25. November 2004 zur Förderung von Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG)[^5] wird aufgehoben.
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2025 in Kraft.
+
+Bern, 5. März 2024 Im Namen des Grossen Rates Der Präsident: Rappa Der Generalsekretär: Trees
 
 Änderungstabelle - nach Beschluss
-Beschluss
-25.11.2004
-10.04.2008
-29.10.2008
-24.03.2010
-24.03.2010
-24.03.2010
-24.03.2010
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-28.11.2013
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
 
-Inkrafttreten
-01.06.2005
-01.01.2009
-01.01.2009
-01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2017
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-
-Element
-Erlass
-Art. 9 Abs. 4
-Art. 9 Abs. 4
-Art. 3 Abs. 1, b
-Art. 3 Abs. 2
-Art. 4 Abs. 1
-Art. 10 Abs. 2
-Art. 1 Abs. 1
-Art. 3
-Art. 3 Abs. 1, a
-Art. 3 Abs. 1, b
-Art. 3 Abs. 2
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 7a
-Art. 9 Abs. 3
-Art. 12
-Art. 8 Abs. 2
-Art. 7a Abs. 2
-Art. 9 Abs. 1
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-05-28
-08-109
-08-123
-10-75
-10-75
-10-75
-10-75
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-12-83
-14-88
-20-091
-20-091
-20-091
-20-091
-
-170.12
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 04.06.2024 | 01.01.2025 | Erlass | Erstfassung | 24-054 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 3
-Art. 3 Abs. 1, a
-Art. 3 Abs. 1, b
-Art. 3 Abs. 1, b
-Art. 3 Abs. 2
-Art. 3 Abs. 2
-Art. 4
-Art. 4 Abs. 1
-Art. 5
-Art. 6
-Art. 7
-Art. 7a
-Art. 7a Abs. 2
-Art. 8 Abs. 2
-Art. 9 Abs. 1
-Art. 9 Abs. 3
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 9 Abs. 4
-Art. 9 Abs. 4
-Art. 10 Abs. 2
-Art. 12
 
-Beschluss
-25.11.2004
-23.09.2012
-23.09.2012
-23.09.2012
-24.03.2010
-23.09.2012
-24.03.2010
-23.09.2012
-23.09.2012
-24.03.2010
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-02.09.2020
-28.11.2013
-02.09.2020
-23.09.2012
-02.09.2020
-10.04.2008
-29.10.2008
-02.09.2020
-24.03.2010
-23.09.2012
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.06.2024 | 01.01.2025 | Erstfassung | 24-054 |
 
-Inkrafttreten
-01.06.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.11.2010
-01.01.2013
-01.11.2010
-01.01.2013
-01.01.2013
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.11.2020
-01.01.2017
-01.11.2020
-01.01.2013
-01.11.2020
-01.01.2009
-01.01.2009
-01.11.2020
-01.11.2010
-01.01.2013
-
-Änderung
-Erstfassung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-
-BAG-Fundstelle
-05-28
-12-83
-12-83
-12-83
-10-75
-12-83
-10-75
-12-83
-12-83
-10-75
-12-83
-12-83
-12-83
-12-83
-20-091
-14-88
-20-091
-12-83
-20-091
-08-109
-08-123
-20-091
-10-75
-12-83
+[^1]: BSG 101.1
+[^2]: BSG 631.1
+[^3]: BSG 170.12
+[^4]: BSG 631.1
+[^5]: BSG 170.12
