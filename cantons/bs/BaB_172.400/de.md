@@ -1,142 +1,103 @@
 ---
 jurisdiction: "BS"
 number: "BaB 172.400"
-title: "Vereinbarung zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde der Stadt Basel einerseits und der Bürgergemeinde der Stadt Basel anderseits über die Unterstützung der bürgerlichen Armenanstalten und die Verwendung des Ertrages der Chr. Merian'schen Stiftung"
+title: "Vereinbarung über die Genehmigungsanteile am Ertragsüberschuss des Stiftungsvermögens der Christoph Merian Stiftung"
 lang: "de"
-version: "1959-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.400/versions/3291/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.400/versions/6057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5137"
 format: "lexwork"
 ---
 
 BaB 172.400
 
-Vereinbarung zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde der Stadt Basel einerseits und der Bürgergemeinde der Stadt Basel anderseits über die Unterstützung der bürgerlichen Armenanstalten und die Verwendung des Ertrages der Chr. Merian'schen Stiftung[^1][^2][^3]
+Vereinbarung über die Genehmigungsanteile am Ertragsüberschuss des Stiftungsvermögens der Christoph Merian Stiftung
 
-Vom 24. November 1925 (Stand 1. Januar 1959)
+(Zusatzabkommen V)
 
-1. Der Kanton Basel-Stadt und die Einwohnergemeinde der Stadt Basel überlassen der Bürgergemeinde für die bürgerlichen Armenanstalten
+Vom 13. September 2023 (Stand 1. Januar 2025)
 
-a) den vollen Ertrag der Chr. Merian’schen Stiftung, unter Wahrung des grundsätzlichen Anspruchs der Einwohnergemeinde;
+Die Einwohnergemeinde der Stadt Basel (nachgenannt Einwohnergemeinde), vertreten durch den Regierungsrat des Kantons Basel-Stadt, die Bürgergemeinde der Stadt Basel (nachgenannt Bürgergemeinde), vertreten durch den Bürgerrat und die Christoph Merian Stiftung (nachgenannt CMS), vertreten durch den Präsidenten der Stiftungskommission und den Direktor schliessen nachstehende Vereinbarung ab:
 
-b) den Drittel des Ertrages der Hundesteuer;
+Gemäss § 4 Abs. 1 lit. b des Ausscheidungsvertrages vom 6. Juni 1876 [^1] erhalten die Einwohnergemeinde alljährlich zwei Drittel und die Bürgergemeinde alljährlich ein Drittel vom Ertrag des Stiftungsvermögens der CMS (zweckgebunden für soziale Zwecke und der Erfüllung und Erleichterung städtischer Aufgaben zur Verfügung gestellt).
 
-c) drei Zehntel des Ertrags der Musik- und Tanzbewilligungsgebühren;
+Die vorgenannte Verteilung des Ertrags des Stiftungsvermögens der CMS wurde letztmals mit dem Zusatzabkommen IV zur Vereinbarung vom 24. November/22. Dezember 1925, resp. 26. November/14. Dezember 1926 über die Unterstützung der bürgerlichen Fürsorgeinstitutionen und die Verwendung des Ertrages der Christoph Merian Stiftung vom 22. Dezember 1975 [^2] angepasst.
 
-d) den vollen Ertrag der Billetsteuer, nach Abzug der Bezugskosten.
+In den letzten Jahren erfolgten eine Vielzahl von Änderungen in Bezug auf die Aufsicht über die CMS, die Zusammenarbeit mit der CMS sowie deren Rolle, die Modalitäten der Verwendung der Erträge des Stiftungsvermögens und die Genehmigungsprozesse. Diese sind in der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 [^3], dem Reglement für die Christoph Merian Stiftung vom 27. Juni 2017 [^4], dem Bericht Nr. 2138 der Bürgergemeinde und dem zugehörigen Bericht Nr. 2139 der Aufsichtskommission betreffend Strategie der Bürgergemeinde sowie im Beschluss des Regierungsrates vom 19. Januar 2016 (RRB 16/02/31) festgehalten. Sie bilden integrierenden Bestandteil dieser Vereinbarung.
 
-2. Der Kanton Basel-Stadt zahlt an das Bürgerspital an ein allfälliges Betriebsdefizit einen jährlichen Beitrag von Fr. 500'000.–, unabhängig von den vertraglichen Leistungen an die Kliniken.
+Gestützt auf § 4 Abs. 1 lit. e des Ausscheidungsvertrages wird nachfolgend im Sinne einer Aktualisierung die Teilung der Erträge des Stiftungsvermögens der CMS vereinbart.
 
-3. Die Bürgergemeinde verpflichtet sich, die unter Ziff. 1 lit. a und d festgesetzten Beiträge wie folgt zu verwenden:
+# 1. Genehmigungsanteile
 
-a) Die Beiträge werden zu ⅔ der Waisenanstalt, zu ⅓ dem bürgerlichen Armenamt zugewiesen und in die Betriebsrechnung dieser Anstalten eingestellt.
+###### Ziff. 1.1
 
-b) Soweit die Einnahmen nicht für die laufenden Ausgaben notwendig sind, sind sie zur Wiederherstellung des gesetzlichen Vermögensbestandes zu verwenden. Der gesetzliche Vermögensbestand auf Ende 1924 wird festgesetzt:
+<sup>1</sup> Die Mittelverwendung des Ertragsüberschusses des Stiftungsvermögens der selbständigen, öffentlich-rechtlichen CMS unterliegt je hälftig der Genehmigung durch die Einwohnergemeinde (Regierungsrat) und die Bürgergemeinde (Bürgerrat und Bürgergemeinderat).
 
-für das bürgerliche Armenamt[^4] auf Fr. 1'107'414.44.
+# 2. Aufgaben und Zuständigkeiten
 
-für die bürgerliche Waisenanstalt auf Fr. 3'222'681.74.
+###### Ziff. 2.1 Christoph Merian Stiftung
 
-Sobald der gesetzliche Vermögensbestand bei der einen Anstalt erreicht ist, sind die Überschüsse für die andere Anstalt zu verwenden. Ist bei beiden Anstalten der gesetzliche Vermögensbestand erreicht, so ist diese Vereinbarung zu revidieren.
+<sup>1</sup> Die CMS erarbeitet für vier Jahre gültige Förderprogramme und legt diese der Bürgergemeinde und der Einwohnergemeinde zur Genehmigung vor.
 
-c) Für die Rechnungsführung der beiden genannten Anstalten sollen folgende Bestimmungen gelten:
+<sup>2</sup> Die CMS ist für den gemäss Förderprogramm zweckgebundenen und wirkungsvollen Einsatz der Fördermittel der beiden Genehmigungsanteile verantwortlich. Sie prüft die Wirksamkeit des Mitteleinsatzes und setzt die Einwohnergemeinde und die Bürgergemeinde mit Reportings und ihrem Jahresbericht über die Mittelverwendung in Kenntnis.
 
-I. Die Anteile an den Bürgerrechtsgebühren sind in der Betriebsrechnung aufzuführen.
+###### Ziff. 2.2 Einwohnergemeinde
 
-II. Bauausgaben von über Fr. 20'000.– dürfen nur mit Zustimmung des Regierungsrates in die Betriebsrechnung eingestellt werden.
+<sup>1</sup> Das auf vier Jahre angelegte Förderprogramm der CMS steht unter dem Vorbehalt der Genehmigung des Regierungsrates als Vertreter der Einwohnergemeinde.
 
-III. Vermögensverluste und Gewinne sind in die Vermögensrechnung einzustellen.
+###### Ziff. 2.3 Bürgergemeinde
 
-4.[^5]
+<sup>1</sup> Das auf vier Jahre angelegte Förderprogramm der CMS steht unter dem Vorbehalt der Genehmigung des Bürgerrates und des Bürgergemeinderates als Vertreter der Bürgergemeinde.
 
-5. Die Vereinbarung ist auf fünf Jahre[^6] fest abgeschlossen, nachher jeweilen auf sechs Monate auf Ende eines Jahres kündbar, erstmals am 30. Juni 1930 auf 31. Dezember 1930.
+# 3. Anpassungen
 
-Basel, den 24. November 1925/22. Dezember 1925
+###### Ziff. 3.1
 
-Im Namen der Bürgergemeinde der Stadt Basel
+<sup>1</sup> Sollten sich die im Ingress aufgeführten Grundlagen und regulatorischen Rahmenbedingungen ändern oder andere Erfordernisse es nötig machen, kann diese Vereinbarung unter Einhaltung einer Frist von 12 Monaten, erstmals frühestens auf den 31. Dezember 2028, danach jeweils auf das Ende einer Förderperiode angepasst werden.
 
-Der Bürgerrat:
+*Schlussbestimmung*
 
-Der Präsident: Ad. Burckhardt
+Diese Vereinbarung ist zu publizieren; sie tritt am 1. Januar 2025 in Kraft. Auf den gleichen Zeitpunkt werden die Vereinbarung zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde der Stadt Basel einerseits und der Bürgergemeinde der Stadt Basel anderseits über die Unterstützung der bürgerlichen Armenanstalten und die Verwendung des Ertrages der Chr. Merian’schen Stiftung vom 24. November 1925 sowie das Zusatzabkommen IV zur Vereinbarung vom 24. November/22. Dezember 1925, resp. 26. November/14. Dezember 1926 über die Unterstützung der bürgerlichen Fürsorgeinstitutionen und die Verwendung des Ertrages der Christoph Merian Stiftung vom 22. Dezember 1975 aufgehoben.
 
-Der Bürgerratsschreiber: Dr. H. Hübsch
+Basel, den 13. September 2023
 
-Im Namen des Kantons Basel-Stadt und
+Im Namen des Regierungsrates
 
-der Einwohnergemeinde der Stadt Basel
+Der Regierungspräsident: Beat Jans
 
-Der Regierungsrat:
+Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
 
-Der Vizepräsident: Dr. F. Aemmer
+Basel, den 4. September 2023
 
-Der Sekretär: Dr. H. Matzinger
+Im Namen des Bürgerrates
 
-Genehmigt vom Grossen Rat am 25. November 1926 unter dem Vorbehalt, dass der Bürgergemeinde für die Waisenanstalt und das Armenamt an Stelle des unter Ziff. 1 lit. d der Vereinbarung erwähnten Ertrages der Billetsteuer ein jährlicher Staatsbeitrag von Fr. 400'000.– gewährt, ferner, dass die Vereinbarung, statt auf fünf Jahre, auf drei Jahre fest abgeschlossen und somit erstmals am 30. Juni 1928 auf 31. Dezember 1928 kündbar wird.
+Der Präsident: Dr. Stefan Wehrle
 
-Namens des Grossen Rates
+Der Bürgerratsschreiberin: Gabi Mächler
 
-Der Präsident: Jacob Tschopp
+Basel, den 11. September 2023
 
-Der I. Sekretär: A. Glatz
+Im Namen der Christoph Merian Stiftung
 
-**Nachtrag**
+Der Präsident der Stiftungskommission: Dr. Lukas Faesch
 
-Entsprechend dem vom Grossen Rate in seinem Genehmigungsbeschluss vom 25. November 1926 gemachten Vorbehalt wird die vorstehende
+Der Direktor: Dr. Beat von Wartburg
 
-«Vereinbarung»
-
-wie folgt abgeändert:
-
-1.[^7] Statt der in Ziff. 1 lit. d vorgesehenen Überlassung des Ertrages der Billetsteuer wird ein fester jährlicher Staatsbeitrag von Fr. 400'000.– gewährt.
-
-2. Die Ziff. 5 wird durch folgende Fassung ersetzt: «Die Vereinbarung ist auf drei Jahre fest abgeschlossen, nachher jeweilen auf sechs Monate auf Ende eines Jahres kündbar, erstmals am 30. Juni 1928 auf 31. Dezember 1928.»
-
-Basel, den 26. November 1926
-
-Im Namen der Bürgergemeinde der Stadt Basel
-
-Der Bürgerrat:
-
-Der Präsident: Ad. Burckhardt
-
-Der Bürgerratsschreiber: Dr. H. Hübsch
-
-Im Namen des Kantons Basel-Stadt und
-
-der Einwohnergemeinde der Stadt Basel
-
-Der Regierungsrat:
-
-Der Präsident: Dr. F. Aemmer
-
-Der Sekretär: Dr. H. Matzinger
-
-Vereinbarung und Nachtrag genehmigt vom Weitern Bürgerrat
-
-am 14. Dezember 1926.
-
-Der Präsident: Ant. Portmann-Peter
-
-Der Bürgerratsschreiber: Dr. H. Hübsch
-
-KB 15.01.1927
+KB 16.09.2023
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 24.11.1925 | 14.12.1926 | Erlass | Erstfassung | KB 15.01.1927 |
+| 13.09.2023 | 01.01.2025 | Erlass | Erstfassung | KB 16.09.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 24.11.1925 | 14.12.1926 | Erstfassung | KB 15.01.1927 |
+| Erlass | 13.09.2023 | 01.01.2025 | Erstfassung | KB 16.09.2023 |
 
-[^1]: Dieser Erlass trägt ein Doppeldatum: 24. 11./22. 12. 1925. Aus technischen Gründen kann hier nur ein Datum genannt werden.
-[^2]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 27. 11. 1926.
-[^3]: Grosse Teile dieser Vereinbarung sind obsolet, so insbesondere Ziff. 1 lit. b–d, Ziff. 2, Ziff. 3 lit. a und Ziff. 3 lit. c I. Um den ursprünglichen Zusammenhang zu wahren, wird hier der Text, mit Ausnahme von Ziff. 4, in vollem Wortlaut abgedruckt. Als noch gültig sind folgende Bestimmungen zu bezeichnen: Ziff. 1 lit. a, Ziff. 3 lit. b, Ziff. 3 lit. c II, III sowie der Nachtrag vom 26. 11./14. 12. 1926. – Vgl. auch die ergänzende Vereinbarung vom 22. 8. 1941 und das Zusatzabkommen IV vom 22. 12. 1975/27. 1. 1976.
-[^4]: Jetzt: Sozialhilfe Basel-Stadt.
-[^5]: Ziff. 4 aufgehoben durch § 6 des Vertrages betreffend den Klinikenbeitrag und die Defizitgarantie des Bürgerspitals vom 16./24. 3. 1959. Dieser Vertrag wurde seinerseits aufgehoben durch den Vertrag betreffend Übergang der Universitätskliniken an den Kanton vom 13./14. 12. 1971.
-[^6]: Siehe hiezu Änderung laut Nachtrag am Schluss.
-[^7]: Nachtrag Ziff. 1: Der feste jährliche Staatsbeitrag ist inzwischen gestiegen; die entsprechende Vereinbarung ist indessen nur in einem Briefwechsel festgehalten.
+[^1]: SG 172.200 / BaB 172.200.
+[^2]: SG 172.600 / BaB 172.600.
+[^3]: BaB 111.100.
+[^4]: BaB 172.300.
