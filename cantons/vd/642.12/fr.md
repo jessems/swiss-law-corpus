@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.12"
 title: "LOI sur la réduction de l'impôt cantonal sur le revenu des personnes physiques"
 lang: "fr"
-version: "2024-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2186446/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/77e5659e-4ab5-4829-8946-4d5e3a6467b1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34517"
 format: "portal-html"
 ---
@@ -45,7 +45,7 @@ décrète
 
 ###### Art. 4 Réduction[^3]
 
-<sup>1</sup> L'impôt cantonal de base sur le revenu des personnes physiques est réduit de 3.5% à l'exception de l'impôt cantonal de base afférent aux revenus imposés selon les articles 48a et 49 LI[^2].
+<sup>1</sup> L'impôt cantonal de base sur le revenu des personnes physiques est réduit de 4% pour l'année fiscale 2025 à l'exception de l'impôt cantonal de base afférent aux revenus imposés selon les articles 48a et 49 LI.
 
 ###### Art. 5 Imposition à la source
 
@@ -63,4 +63,4 @@ décrète
 
 [^1]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
 [^2]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^3]: Historique: Modif. 1 du 17.12.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 2; entrée en vigueur au 01.01.2026; Introduction Al. 3; entrée en vigueur au 01.01.2027)
+[^3]: Historique: Modif. 1 du 17.12.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025) / Modif. 1 du 17.12.2024 (Introduction Al. 2; entrée en vigueur au 01.01.2026; Introduction Al. 3; entrée en vigueur au 01.01.2027)
