@@ -3,281 +3,174 @@ jurisdiction: "GR"
 number: "544.300"
 title: "Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/244999/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263162/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8316"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-544.300
+Legge concernente le prestazioni complementari cantonali all'assicurazione per la vecchiaia, i superstiti e l'invalidità (Legge cantonale sulle prestazioni complementari)
 
-Legge concernente le prestazioni complementari cantonali
-all'assicurazione per la vecchiaia, i superstiti e l'invalidità
-(Legge cantonale sulle prestazioni complementari)
-del 18 aprile 2007 (stato 1 gennaio 2012)
+del 18 aprile 2007 (stato 1 gennaio 2025)
 
-Il Gran Consiglio del Cantone dei Grigioni1),
-visto l'art. 31 cpv. 1 della Costituzione cantonale2);
-visto il messaggio del Governo del 9 gennaio 20073),
+Il Gran Consiglio del Cantone dei Grigioni[^1],
+
+visto l'art. 31 cpv. 1 della Costituzione cantonale[^2];
+
+visto il messaggio del Governo del 9 gennaio 2007[^3],
+
 decide:
 
-1. Prestazioni complementari
-Art. 1
-Principio
-1
-Le prestazioni complementari servono a coprire il fabbisogno vitale delle persone
-aventi diritto.
-2
-Il Cantone dei Grigioni concede prestazioni complementari nei limiti della legge
-federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)4).
-Art. 2
-Diritto a prestazioni
-1
-La cerchia delle persone aventi diritto e i requisiti per il diritto a prestazioni complementari si conformano alla LPC.5)
+# 1. Prestazioni complementari
 
-1)
-2)
-3)
-4)
-5)
+###### Art. 1 Principio
 
-PGC 2006/2007, 981
-CSC 110.100
-Pagina 1937
-RS 831.30
-RS 831.30
+<sup>1</sup> Le prestazioni complementari servono a coprire il fabbisogno vitale delle persone aventi diritto.
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>2</sup> Il Cantone dei Grigioni concede prestazioni complementari nei limiti della legge federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)[^4].
 
-1
+###### Art. 2 Diritto a prestazioni
 
-544.300
-Art. 3
-Diritto sussidiario
-1
-Per quanto la presente legge non stabilisca diversamente, vengono applicate per
-analogia le prescrizioni della LPC 6), della relativa ordinanza (OPC-AVS/AI)7) e della
-legge federale sull'assicurazione per la vecchiaia e per i superstiti (LAVS)8).
-Art. 4 *
-Spese in istituti
-1
-In caso di soggiorno in un istituto vengono computate al massimo la partecipazione
-alle spese massima degli ospiti stabilita dal Governo per le case per anziani e di cura
-e per le unità di cura che figurano nell'elenco delle case di cura (case per anziani e di
-cura), rispettivamente le tariffe per le strutture per persone andicappate stabilite nella
-legge sulla promozione delle persone andicappate9).
-Art. 5
-Spese personali
-1
-Per le spese personali di persone che vivono permanentemente o per un lungo pe riodo in un istituto o in un ospedale viene concessa una percentuale del 27 percento
-dell'importo per il fabbisogno vitale generale per persone sole.
-Art. 6
-Computo della sostanza
-1
-Per beneficiari di rendite di vecchiaia in istituti o ospedali, nel primo anno di bene ficio l'importo della sostanza deve essere computato quale reddito in ragione di un
-quinto.
-Art. 7
-Rimborso di spese dovute a malattia e invalidità
-1
-Ai beneficiari di prestazioni complementari annue vengono rimborsate nell'ambito
-della LPC10) le spese comprovate dovute a malattia e invalidità, insorte nell'anno in
-corso.
-2
-Il rimborso di spese dovute a malattia e invalidità comprende spese che sono insorte nel quadro di una fornitura delle prestazioni economica e adeguata e che non sono
-coperte da assicurazioni o terzi.
-Art. 8
-Limitazione del rimborso
-1
-Il rimborso di spese dovute a malattia e invalidità è limitato ad al massimo:
-a)
-25 000 franchi all'anno per le seguenti persone che vivono a casa:
-1.
-persone sole e vedove;
-2.
-coniugi o partner registrati di persone che vivono in un istituto o in un
-ospedale;
-6)
+<sup>1</sup> La cerchia delle persone aventi diritto e i requisiti per il diritto a prestazioni complementari si conformano alla LPC.[^5]
 
-RS 831.30
-RS 831.301
-8)
-RS 831.10
-9)
-ora legge per l'integrazione sociale e professionale di persone disabili (CSC 440.100)
-10)
-RS 831.30
-7)
+###### Art. 3 Diritto sussidiario
 
-2
+<sup>1</sup> Per quanto la presente legge non stabilisca diversamente, vengono applicate per analogia le prescrizioni della LPC[^6], della relativa ordinanza (OPC-AVS/AI)[^7] e della legge federale sull'assicurazione per la vecchiaia e per i superstiti (LAVS)[^8].
 
-544.300
-b)
-50 000 franchi all'anno per coniugi che vivono a casa;
-c)
-10 000 franchi all'anno per orfani di entrambi i genitori che vivono a casa;
-d)
-6000 franchi all'anno per persone che vivono in un istituto o in un ospedale.
-2
-Per le persone che vivono a casa e hanno diritto a un assegno per grandi invalidi
-dell'AI o dell'assicurazione contro gli infortuni, l'importo massimo secondo il capoverso 1 lettera a sale a 90 000 franchi in caso di grande invalidità di grado elevato,
-se le spese per le cure e l'assistenza non sono coperte dall'assegno per grandi invalidi.
-3
-L'importo massimo viene aumentato conformemente al capoverso 2 anche per beneficiari di un assegno per grandi invalidi dell'AVS che in precedenza hanno beneficiato di un assegno per grandi invalidi dell'AI.
-4
-Se la Confederazione modifica l'importo minimo delle spese dovute a malattia e invalidità, questi importi modificati valgono quali sussidi massimi per le spese dovute
-a malattia e invalidità.
-Art. 9
-Fornitura delle prestazioni economica e adeguata
-1
-Le prestazioni obbligatorie fornite nell'ambito di assicurazioni sociali obbligatorie
-sono considerate economiche e adeguate. Le spese per trattamenti che esulano da
-quelli previsti dal catalogo delle prestazioni di un'assicurazione sociale obbligatoria
-non vengono di regola rimborsate.
-2
-Le spese per prestazioni fornite al di fuori del campo d'applicazione di assicurazioni sociali vengono eccezionalmente rimborsate se è comprovata la necessità dal profilo medico, l'economicità e l'adeguatezza.
-Art. 10
-Pagamento
-1
-Le spese fatturate non ancora pagate possono essere rimborsate direttamente al creditore.
+###### Art. 4 \* Spese in istituti
 
-2. Organizzazione e procedura
-Art. 11
-Vigilanza
-1
-Il Governo vigila sull'attuazione della presente legge.
-Art. 12
-Ufficio esecutivo
-1
-L'Istituto delle assicurazioni sociali del Cantone dei Grigioni (IASG) attua la presente legge. All'interno dell'IASG l'esecuzione della presente legge compete alla
-Cassa di compensazione AVS.
-2
-Le spese amministrative risultanti dall'attuazione sono a carico della Confederazione e del Cantone.
+<sup>1</sup> In caso di soggiorno in un istituto vengono computate al massimo la partecipazione alle spese massima degli ospiti stabilita dal Governo per le case per anziani e di cura e per le unità di cura che figurano nell'elenco delle case di cura (case per anziani e di cura), rispettivamente le tariffe per le strutture per persone andicappate stabilite nella legge sulla promozione delle persone andicappate[^9].
 
-3
+###### Art. 5 Spese personali
 
-544.300
-Art. 13
-Partecipazione dei comuni
-1
-I comuni forniscono alla Cassa di compensazione AVS le informazioni necessarie
-all'attuazione della presente legge.
-2
-Le agenzie AVS adempiono ai compiti che si presentano nei comuni secondo le
-istruzioni della Cassa di compensazione AVS.
-3
-I comuni si assumono le relative spese amministrative.
-Art. 14
-Informazione
-1
-La Cassa di compensazione AVS informa adeguatamente le possibili persone aventi diritto sulle prestazioni complementari.
-Art. 15
-Procedura
-1
-Le domande di concessione di una prestazione complementare devono essere inoltrate all'agenzia comunale del luogo di domicilio del richiedente. Dopo la verifica
-della situazione personale e finanziaria, la domanda deve essere inoltrata alla Cassa
-di compensazione AVS, che decide in merito.
-Art. 16
-Obbligo di fornire informazioni
-1
-Le autorità amministrative e giudiziarie del Cantone e dei comuni, i datori di lavo ro e tutti i servizi che seguono il richiedente o il beneficiario della prestazione com plementare sono tenute a fornire gratuitamente alla Cassa di compensazione AVS le
-informazioni necessarie all'esecuzione della presente legge e ad inoltrare la documentazione necessaria.
-2
-Chi richiede una prestazione complementare per se stesso o per un'altra persona, ne
-beneficia o è autorizzato a inoltrare una domanda, deve fornire alla Cassa di compensazione AVS tutte le informazioni in modo veritiero e mettere a disposizione la
-documentazione necessaria per la verifica delle condizioni determinanti, nonché comunicare mutamenti avvenuti nella situazione personale ed economica.
-Art. 17
-Obbligo di segretezza
-1
-Gli organi incaricati dell'attuazione della legge devono mantenere il segreto nei
-confronti di terzi.
+<sup>1</sup> Per le spese personali di persone che vivono permanentemente o per un lungo periodo in un istituto o in un ospedale viene concessa una percentuale del 27 percento dell'importo per il fabbisogno vitale generale per persone sole.
 
-3. Rimedi giuridici
-Art. 18
-Opposizione
-1
-Contro decisioni della Cassa di compensazione AVS gli interessati possono sollevare opposizione entro 30 giorni dalla comunicazione della decisione all'autorità decidente in forma scritta o – se si presentano personalmente – in forma orale.
+###### Art. 6 Computo della sostanza
 
-4
+<sup>1</sup> Per beneficiari di rendite di vecchiaia in istituti o ospedali, nel primo anno di beneficio l'importo della sostanza deve essere computato quale reddito in ragione di un quinto.
 
-544.300
-Art. 19
-Ricorso
-1
-Contro le decisioni su opposizione della Cassa di compensazione AVS può essere
-presentato ricorso entro 30 giorni dalla comunicazione della decisione su opposizione al Tribunale amministrativo del Cantone dei Grigioni.
+###### Art. 7 Rimborso di spese dovute a malattia e invalidità
 
-4. Disposizioni finali
-Art. 20
-Disposizioni esecutive
-1
-Il Governo emana le necessarie disposizioni esecutive 11). Queste ultime stabiliscono in particolare quali spese dovute a malattia e invalidità possono essere rimborsate
-nell'ambito del catalogo delle prestazioni secondo la LPC12).
-Art. 21
-Abrogazione del diritto previgente
-1
-La legge concernente le prestazioni complementari cantonali all'assicurazione per
-la vecchiaia, i superstiti e l'invalidità del 27 marzo 196613) è abrogata.
-Art. 22
-Entrata in vigore
-1
-Il Governo stabilisce l'entrata in vigore della presente legge14).
+<sup>1</sup> Ai beneficiari di prestazioni complementari annue vengono rimborsate nell'ambito della LPC[^10] le spese comprovate dovute a malattia e invalidità, insorte nell'anno in corso.
 
-11)
+<sup>2</sup> Il rimborso di spese dovute a malattia e invalidità comprende spese che sono insorte nel quadro di una fornitura delle prestazioni economica e adeguata e che non sono coperte da assicurazioni o terzi.
 
-CSC 544.320
-RS 831.30
-13)
-AGS 1966, 147
-14)
-Posta in vigore il 1° gen. 2008 con DG del 27 nov. 2007
-12)
+###### Art. 8 Limitazione del rimborso
 
-5
+<sup>1</sup> Il rimborso di spese dovute a malattia e invalidità è limitato ad al massimo:
 
-544.300
+- a) 25 000 franchi all'anno per le seguenti persone che vivono a casa:
+  - 1. persone sole e vedove;
+  - 2. coniugi o partner registrati di persone che vivono in un istituto o in un ospedale;
+- b) 50 000 franchi all'anno per coniugi che vivono a casa;
+- c) 10 000 franchi all'anno per orfani di entrambi i genitori che vivono a casa;
+- d) 6000 franchi all'anno per persone che vivono in un istituto o in un ospedale.
+
+<sup>2</sup> Per le persone che vivono a casa e hanno diritto a un assegno per grandi invalidi dell'AI o dell'assicurazione contro gli infortuni, l'importo massimo secondo il capoverso 1 lettera a sale a 90 000 franchi in caso di grande invalidità di grado elevato, se le spese per le cure e l'assistenza non sono coperte dall'assegno per grandi invalidi.
+
+<sup>3</sup> L'importo massimo viene aumentato conformemente al capoverso 2 anche per beneficiari di un assegno per grandi invalidi dell'AVS che in precedenza hanno beneficiato di un assegno per grandi invalidi dell'AI.
+
+<sup>4</sup> Se la Confederazione modifica l'importo minimo delle spese dovute a malattia e invalidità, questi importi modificati valgono quali sussidi massimi per le spese dovute a malattia e invalidità.
+
+###### Art. 9 Fornitura delle prestazioni economica e adeguata
+
+<sup>1</sup> Le prestazioni obbligatorie fornite nell'ambito di assicurazioni sociali obbligatorie sono considerate economiche e adeguate. Le spese per trattamenti che esulano da quelli previsti dal catalogo delle prestazioni di un'assicurazione sociale obbligatoria non vengono di regola rimborsate.
+
+<sup>2</sup> Le spese per prestazioni fornite al di fuori del campo d'applicazione di assicurazioni sociali vengono eccezionalmente rimborsate se è comprovata la necessità dal profilo medico, l'economicità e l'adeguatezza.
+
+###### Art. 10 Pagamento
+
+<sup>1</sup> Le spese fatturate non ancora pagate possono essere rimborsate direttamente al creditore.
+
+# 2. Organizzazione e procedura
+
+###### Art. 11 Vigilanza
+
+<sup>1</sup> Il Governo vigila sull'attuazione della presente legge.
+
+###### Art. 12 Ufficio esecutivo
+
+<sup>1</sup> L'Istituto delle assicurazioni sociali del Cantone dei Grigioni (IASG) attua la presente legge. All'interno dell'IASG l'esecuzione della presente legge compete alla Cassa di compensazione AVS.
+
+<sup>2</sup> Le spese amministrative risultanti dall'attuazione sono a carico della Confederazione e del Cantone.
+
+###### Art. 13 Partecipazione dei comuni
+
+<sup>1</sup> I comuni forniscono alla Cassa di compensazione AVS le informazioni necessarie all'attuazione della presente legge.
+
+<sup>2</sup> Le agenzie AVS adempiono ai compiti che si presentano nei comuni secondo le istruzioni della Cassa di compensazione AVS.
+
+<sup>3</sup> I comuni si assumono le relative spese amministrative.
+
+###### Art. 14 Informazione
+
+<sup>1</sup> La Cassa di compensazione AVS informa adeguatamente le possibili persone aventi diritto sulle prestazioni complementari.
+
+###### Art. 15 Procedura
+
+<sup>1</sup> Le domande di concessione di una prestazione complementare devono essere inoltrate all'agenzia comunale del luogo di domicilio del richiedente. Dopo la verifica della situazione personale e finanziaria, la domanda deve essere inoltrata alla Cassa di compensazione AVS, che decide in merito.
+
+###### Art. 16 Obbligo di fornire informazioni
+
+<sup>1</sup> Le autorità amministrative e giudiziarie del Cantone e dei comuni, i datori di lavoro e tutti i servizi che seguono il richiedente o il beneficiario della prestazione complementare sono tenute a fornire gratuitamente alla Cassa di compensazione AVS le informazioni necessarie all'esecuzione della presente legge e ad inoltrare la documentazione necessaria.
+
+<sup>2</sup> Chi richiede una prestazione complementare per se stesso o per un'altra persona, ne beneficia o è autorizzato a inoltrare una domanda, deve fornire alla Cassa di compensazione AVS tutte le informazioni in modo veritiero e mettere a disposizione la documentazione necessaria per la verifica delle condizioni determinanti, nonché comunicare mutamenti avvenuti nella situazione personale ed economica.
+
+###### Art. 17 Obbligo di segretezza
+
+<sup>1</sup> Gli organi incaricati dell'attuazione della legge devono mantenere il segreto nei confronti di terzi.
+
+# 3. Rimedi giuridici
+
+###### Art. 18 Opposizione
+
+<sup>1</sup> Contro decisioni della Cassa di compensazione AVS gli interessati possono sollevare opposizione entro 30 giorni dalla comunicazione della decisione all'autorità decidente in forma scritta o – se si presentano personalmente – in forma orale.
+
+###### Art. 19 Ricorso
+
+<sup>1</sup> Contro le decisioni su opposizione della Cassa di compensazione AVS può essere presentato ricorso entro 30 giorni dalla comunicazione della decisione su opposizione al Tribunale d'appello. \*
+
+# 4. Disposizioni finali
+
+###### Art. 20 Disposizioni esecutive
+
+<sup>1</sup> Il Governo emana le necessarie disposizioni esecutive[^11]. Queste ultime stabiliscono in particolare quali spese dovute a malattia e invalidità possono essere rimborsate nell'ambito del catalogo delle prestazioni secondo la LPC[^12].
+
+###### Art. 21 Abrogazione del diritto previgente
+
+<sup>1</sup> La legge concernente le prestazioni complementari cantonali all'assicurazione per la vecchiaia, i superstiti e l'invalidità del 27 marzo 1966[^13] è abrogata.
+
+###### Art. 22 Entrata in vigore
+
+<sup>1</sup> Il Governo stabilisce l'entrata in vigore della presente legge[^14].
 
 Tabella modifiche - Secondo decisione
-Decisione
-18.04.2007
-26.08.2010
 
-6
-
-Entrata in vigore
-01.01.2008
-01.01.2012
-
-Elemento
-atto normativo
-Art. 4
-
-Cambiamento
-prima versione
-revisione totale
-
-Rimando AGS
--
-
-544.300
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 18.04.2007 | 01.01.2008 | atto normativo | prima versione | - |
+| 26.08.2010 | 01.01.2012 | Art. 4 | revisione totale | - |
+| 14.06.2022 | 01.01.2025 | Art. 19 cpv. 1 | modifica | 2023-008 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 4
 
-Decisione
-18.04.2007
-26.08.2010
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 18.04.2007 | 01.01.2008 | prima versione | - |
+| Art. 4 | 26.08.2010 | 01.01.2012 | revisione totale | - |
+| Art. 19 cpv. 1 | 14.06.2022 | 01.01.2025 | modifica | 2023-008 |
 
-Entrata in vigore
-01.01.2008
-01.01.2012
-
-Cambiamento
-prima versione
-revisione totale
-
-Rimando AGS
--
-
-7
+[^1]: PGC 2006/2007, 981
+[^2]: CSC 110.100
+[^3]: Pagina 1937
+[^4]: RS 831.30
+[^5]: RS 831.30
+[^6]: RS 831.30
+[^7]: RS 831.301
+[^8]: RS 831.10
+[^9]: ora legge per l'integrazione sociale e professionale di persone disabili (CSC 440.100)
+[^10]: RS 831.30
+[^11]: CSC 544.320
+[^12]: RS 831.30
+[^13]: AGS 1966, 147
+[^14]: Posta in vigore il 1° gen. 2008 con DG del 27 nov. 2007
