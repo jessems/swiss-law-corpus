@@ -1,445 +1,165 @@
 ---
 jurisdiction: "GL"
 number: "VII C/11/8"
-title: "Radroutengesetz"
+title: "Kantonales Veloweggesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/243126/de"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/8/versions/2488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7224"
-format: "pdf"
+format: "lexwork"
 ---
 
 VII C/11/8
-Radroutengesetz
-Vom 1. Mai 1983 (Stand 1. Juli 2011)
 
-(Erlassen von der Landsgemeinde am 1. Mai 1983)
-Art. 1
+Kantonales Veloweggesetz
 
-Radrouten
+(KVWG)
 
-Für die Radfahrer werden vorwiegend auf dem Netz der bestehenden
-Strassen und Wege gemäss Artikel 2 des Strassengesetzes1) sichere Radrouten signalisiert und während der schneefreien Zeit offengehalten. Die
-Radrouten stehen auch dem Fussgänger offen.
-2
-Die Radrouten bestehen aus einer durchgehenden, für Radfahrer geeigneten Verbindung von Linthal bis Bilten sowie aus Verbindungen innerhalb und
-zwischen den Gemeinden. Das Befahren der Radrouten mit Motorfahrrädern
-kann ganz oder auf bestimmten Teilstrecken verboten werden.
-1
+Vom 05.05.2024 (Stand 01.01.2025)
 
-Art. 2
+Die Landsgemeinde,
 
-Ausbau und Signalisation
+gestützt auf Artikel 24 Absatz 2 der Verfassung des Kantons Glarus[^1] und das Veloweggesetz[^2],
 
-Der zweckdienliche Ausbau und die Signalisation der durchgehenden Verbindung von Linthal bis Bilten sowie der Verbindungen zwischen den
-Gemeinden ist Sache des Kantons.
-2
-Der zweckdienliche Ausbau und die Signalisation von Verbindungen innerhalb der Gemeinden ist deren Aufgabe.
-1
+erlässt:
 
-Art. 3
+# 1. Zweck und Geltungsbereich
 
-Enteignung und Eigentum
+###### Art. 1 Zweck
 
-Der Regierungsrat kann zur Sicherstellung der Radrouten und zum Zwecke
-des Aus- und Neubaues von Strassen und Wegen für die Bedürfnisse der
-Radfahrer Dienstbarkeiten begründen oder nötigenfalls vom Enteignungsrecht Gebrauch machen.
-2
-Das Verfahren richtet sich nach den kantonalen Bestimmungen über die
-Enteignung sowie den entsprechenden Bestimmungen des Strassengesetzes.
-3
-Bei Neuanlagen geht, sofern nicht entsprechende Dienstbarkeiten errichtet
-werden, das Eigentum der Radroute an diejenige Ortsgemeinde, durch deren Gebiet sie führt.
-1
+<sup>1</sup> Das Gesetz bezweckt die Förderung des Veloverkehrs durch die Schaffung und Erhaltung eines zusammenhängenden und durchgehenden sowie sicheren und attraktiven Velowegnetzes mit direkten Verbindungen.
 
-Art. 4
+###### Art. 2 Gegenstand
 
-Unterhalt
+<sup>1</sup> Das Gesetz regelt die Zuständigkeiten, das Verfahren und die Finanzierung für die Planung, die Projektierung, den Bau und Unterhalt sowie die Signalisation der Velowege für den Alltags- und den Freizeitverkehr, die in den Velowegnetzplänen aufgeführt sind.
 
-Der Unterhalt der durchgehenden Radroute von Linthal bis Bilten sowie der
-Verbindungen zwischen den Gemeinden ist Sache des Kantons; der Unterhalt der Verbindungen innerhalb der Gemeinden ist deren Sache.
-1
+# 2. Velowegnetzplanung
 
-1)
+###### Art. 3 Kantonaler Velowegnetzplan
 
-GS VII C/11/1
+<sup>1</sup> Der Kanton ist für die Planung der Velowegnetze von kantonaler Bedeutung für den Alltags- und den Freizeitverkehr zuständig und erlässt hierfür einen kantonalen Velowegnetzplan.
 
-SBE II/5 260
+<sup>2</sup> Als Velowegnetze von kantonaler Bedeutung gelten sie, wenn sie:
 
-1
+- a. an wichtige Netze von Nachbarkantonen anknüpfen;
+- b. Ortschaften und Ortskerne grösserer Ortschaften erschliessen;
+- c. oder andere, regional wichtige Ziel- und Quellpunkte miteinander verbinden.
 
-VII C/11/8
-Art. 5
+###### Art. 4 Kommunale Velowegnetzpläne
 
-Radroutenkonzept
+<sup>1</sup> Die Gemeinden sind für die Planung der Velowegnetze von kommunaler Bedeutung für den Alltags- und den Freizeitverkehr zuständig und erlassen hierfür jeweils einen kommunalen Velowegnetzplan.
 
-Die Landsgemeinde stimmt dem Radroutenkonzept mit der im Anhang zum
-Gesetz enthaltenen generellen Linienführung zu.
-1
+<sup>2</sup> Als Velowegnetze von kommunaler Bedeutung gelten sie, wenn sie:
 
-Art. 6 *
+- a. an Netze von Nachbarorten anknüpfen und nicht von kantonaler Bedeutung sind;
+- b. oder wichtige Ziel- und Quellpunkte innerhalb der Gemeinde miteinander verbinden.
 
-Finanzierung
+###### Art. 5 Verfahren
 
-Zur Finanzierung der Ausbaukosten stehen die Nettoeinnahmen aus den
-Fahrradtaxen zur Verfügung. Reichen sie nicht aus, kann der Landrat weitere
-Mittel aus der Erfolgsrechnung beschliessen.
-2
-Die jährlichen Bauprogramme sind dem Landrat zur Genehmigung vorzulegen.
-1
+<sup>1</sup> Die Planungen der Gemeinden und des Kantons erfolgen koordiniert und in Abstimmung mit dem Bund, den Nachbarkantonen, den Trägern der Strassenbaulast und den betroffenen Grundeigentümern.
 
-Art. 7 *
+<sup>2</sup> Die zuständigen Verwaltungsstellen und interessierte Fachorganisationen sind im Rahmen des Mitwirkungsverfahrens anzuhören.
 
-Rechtsschutz
+<sup>3</sup> Der kantonale Velowegnetzplan und die kommunalen Velowegnetzpläne bedürfen der Genehmigung durch den Regierungsrat.
 
-Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz2) und bei Verfügungen, die in koordinierten Verfahren zu erlassen
-sind, nach dem Raumentwicklungs- und Baugesetz3).
-1
+###### Art. 6 Wirkung
 
-Art. 8
-1
+<sup>1</sup> Mit der Genehmigung der Velowegnetzpläne durch den Regierungsrat werden diese für die Behörden verbindlich.
 
-Inkrafttreten
+<sup>2</sup> Für Grundeigentümer begründen sie weder Rechte noch Pflichten.
 
-Dieses Gesetz tritt am 1. Januar 1984 in Kraft.
+###### Art. 7 Einsicht
 
-2)
-3)
+<sup>1</sup> Velowegnetzpläne nach diesem Gesetz sind öffentlich einsehbar.
 
-2
+###### Art. 8 Überprüfung und Änderung
 
-GS III G/1
-GS VII B/1/1
+<sup>1</sup> Haben sich die tatsächlichen oder rechtlichen Verhältnisse wesentlich geändert, stellen sich neue Aufgaben oder ist es aus wichtigen öffentlichen Interessen geboten, mindestens aber alle zehn Jahre, sind die Velowegnetzpläne zu überprüfen und nötigenfalls anzupassen.
 
-VII C/11/8
+<sup>2</sup> Für die Aufnahme neuer Velowegverbindungen in den kantonalen Velowegnetzplan oder in die kommunalen -pläne ist dasselbe Verfahren wie für den Erlass anwendbar.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>3</sup> Für die Aufhebung von Velowegverbindungen im kantonalen Velowegnetzplan oder in den kommunalen -plänen ist dasselbe Verfahren wie für den Erlass anwendbar.
 
-Inkrafttreten
+<sup>4</sup> Untergeordnete Änderungen, wie die Verlegung einer Velowegverbindung, bedürfen nur der Genehmigung des zuständigen Departements.
 
-Element
+<sup>5</sup> Müssen bestehende Velowegverbindungen aufgehoben werden, besteht für die zuständige Planungsbehörde eine angemessene Ersatzpflicht. In Härtefällen kann der Regierungsrat auf eine Ersatzpflicht verzichten.
 
-Änderung
+# 3. Zuständigkeiten
 
-SBE Fundstelle
+###### Art. 9 Projektierung, Bau und Signalisation
 
-03.05.1987
+<sup>1</sup> Der Kanton und die Gemeinden sind grundsätzlich für die Projektierung, den Bau und die Signalisation der Veloweginfrastrukturen beziehungsweise Velorouten gemäss ihren Netzplänen zuständig.
 
-01.01.1988
+<sup>2</sup> Für das Verfahren zur Projektgenehmigung gelangen die Bestimmungen von Artikel 58–60 des Strassengesetzes[^3] sinngemäss zur Anwendung.
 
-Art. 6
+###### Art. 10 Unterhalt
 
-totalrevidiert
+<sup>1</sup> Der Träger der Strassenbaulast gemäss den Bestimmungen des Strassengesetzes ist für den baulichen Unterhalt von Veloweginfrastrukturen zuständig, die Bestandteil der Strasse sind.
 
-SBE III/3 174
+<sup>2</sup> Für den baulichen Unterhalt der übrigen Veloweginfrastrukturen ist die jeweilige Behörde zuständig, in deren Zuständigkeit die Planungspflicht gemäss Artikel 3 Absatz 1 und Artikel 4 Absatz 1 liegt.
 
-03.05.1987
+<sup>3</sup> Für den betrieblichen Unterhalt kommen die entsprechenden Bestimmungen gemäss Artikel 54–57 Strassengesetz zur Anwendung.
 
-01.10.1987
+# 4. Finanzierung
 
-Art. 7
+###### Art. 11 Finanzierung
 
-totalrevidiert
+<sup>1</sup> Der Kanton und die Gemeinden tragen die Kosten für ihre Veloweginfrastrukturen beziehungsweise Velorouten gemäss ihren Netzplänen.
 
-SBE III/3 219
+# 5. Weitere Bestimmungen
 
-07.05.2006
+###### Art. 12 Rechtliche Sicherung
 
-07.05.2006
+<sup>1</sup> Die öffentliche Benutzung der Velowege ist rechtlich zu sichern.
 
-Art. 7
+<sup>2</sup> Der Kanton und die Gemeinden können zur rechtlichen Sicherung der Velorouten und zum Zwecke des Aus- und Neubaus von Strassen und Wegen für die Bedürfnisse der Velofahrerinnen und Velofahrer gemäss ihren Netzplänen nötigenfalls vom Enteignungsrecht Gebrauch machen.
 
-totalrevidiert
+<sup>3</sup> Für das Enteignungsverfahren gelangen die Bestimmungen von Artikel 68 und 69 Strassengesetz[^4] sowie die kantonalen Bestimmungen über die Enteignung sinngemäss zur Anwendung.
 
-SBE X/1 58
+###### Art. 13 Befahren von Fuss- und Wanderwegen
 
-02.05.2010
+<sup>1</sup> Das Befahren von Fuss- und Wanderwegen mit Velos ist gestattet, sofern dies nicht durch die Rechtsordnung untersagt ist.
 
-01.07.2011
+###### Art. 14 Kantonale Aufsicht
 
-Art. 7
+<sup>1</sup> Die kantonale Aufsicht über die in den Velowegnetzplänen enthaltenen Velowege für den Alltagsverkehr sowie den Freizeitverkehr obliegt dem zuständigen Departement.
 
-totalrevidiert
+###### Art. 15 Kantonale Fachstelle, Fachorganisationen
 
-SBE XI/5 380
+<sup>1</sup> Der Regierungsrat bezeichnet die kantonale Fachstelle für Velowege.
 
-3
+<sup>2</sup> Die Fachstelle kann einzelne Aufgaben geeigneten Fachorganisationen oder Dritten übertragen. Den Gemeinden steht dasselbe Recht zu.
 
-VII C/11/8
+# 6. Verfügungen und Rechtsschutz
 
-Änderungstabelle - Nach Artikel
-Element
+###### Art. 16 Verfügungen
 
-Beschluss
+<sup>1</sup> Das Verfahren für den Erlass von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^5].
 
-Inkrafttreten
+<sup>2</sup> Der Kanton eröffnet Verfügungen, soweit sie Velowege betreffen, auch den betroffenen Gemeinden.
 
-Änderung
+###### Art. 17 Rechtsschutz
 
-SBE Fundstelle
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
-Art. 6
+<sup>2</sup> Soweit gegen Verfügungen oder Erlasse von Behörden des Kantons oder der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch den kantonalen Organisationen zu, welche sich statutengemäss mit Velowegen befassen.
 
-03.05.1987
+SBE 2024 13
 
-01.01.1988
+# Änderungstabelle - Nach Beschluss
 
-totalrevidiert
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 05.05.2024 | 01.01.2025 | Erlass | Erstfassung | SBE 2024 13 |
 
-SBE III/3 174
+# Änderungstabelle - Nach Artikel
 
-Art. 7
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.05.2024 | 01.01.2025 | Erstfassung | SBE 2024 13 |
 
-03.05.1987
-
-01.10.1987
-
-totalrevidiert
-
-SBE III/3 219
-
-Art. 7
-
-07.05.2006
-
-07.05.2006
-
-totalrevidiert
-
-SBE X/1 58
-
-Art. 7
-
-02.05.2010
-
-01.07.2011
-
-totalrevidiert
-
-SBE XI/5 380
-
-4
-
-Anhang zum Radroutengesetz
-Radroute Linthal-Bilten (Radroutenkonzept)
-Generelle Linienführung
-
-Länge (km)
-
-Linthal SBB–Sändlibrücke
-Sändlibrücke–Seggenbrücke
-Seggenbrücke–Durnagelsammler
-Durnagelsammler–Fussballplatz Rüti–
-Firma Cotlan, Rüti
-Cotlan Rüti–Mädchenheim Betschwanden
-Mädchenheim–Legler & Co. AG,
-Diesbach
-Legler & Co. AG–Allmeind–Rufirunse
-Hätzingen
-Rufirunse–Konsum Hätzingen
-Konsum–SBB-Station Luchsingen–
-Hätzingen
-SBB-Station–Tschächli Luchsingen
-Tschächli–Leuggelbach
-Leuggelbach–Villa Sonnenhof
-
-0,2
-0,3
-0,3
-0,7
-
-Villa Sonnenhof–D. Jenny & Co., Haslen
-
-1,4
-
-D. Jenny & Co.–Zusingen– Migros
-Schwanden
-Migros–Freiberg–Plattenau–Thermastrasse–SBB-Linthbrücke
-SBB-Linthbrücke–Weidmann & Co. AG,
-Im Steg
-Weidmann & Co. AG–Ennetlinth Mitlödi
-Ennetlinth–Sändli Mitlödi
-
-1,4
-
-Sändli–Pfadiheim–Mühlefuhr Ennenda
-Mühlefuhr–Bleiche–Kapelle Ennenda
-Kapelle–Ob. Allmeind–Knobel AG,
-Ennenda
-Knobel AG–Eberle AG, Ennenda
-Eberle AG–Untere Allmeind–Kronenplatz–Linthbrücke, Ennetbühls
-Linthbrücke–Schwimmbad–Alpenbrückli
-
-1,8
-0,9
-0,4
-
-Bestehender Zustand
-
-0,9
-
-Gemeindestrasse
-Fussweg
-(evtl. Neuanlage)
-Fussweg und
-Güterstrasse
-Gemeinde- und
-Kantonsstrasse
-Güterstrasse
-
-1,1
-
-Fussweg
-
-0,6
-0,3
-
-1,4
-
-Güterstrasse
-Gemeinde- und
-Kantonsstrasse
-(evtl. Neuanlage)
-Fussweg
-Gemeinde- und
-Güterstrasse
-Fussweg, teilw.
-Güterstrasse
-Gemeinde- und
-Kantonsstrasse
-Gemeindestrasse
-
-0,5
-
-Fussweg
-
-0,4
-0,3
-
-Fussweg
-Gemeinde- und
-Kantonsstrasse
-Güterstrasse
-Gemeindestrasse
-teilw. Fussweg
-
-1,8
-
-0,3
-1,0
-0,2
-
-0,4
-0,8
-0,8
-
-Gemeindestrasse
-Fussweg und
-Gemeindestrasse
-Fussweg
-
-Generelle Linienführung
-
-Länge (km)
-
-Bestehender Zustand
-
-Alpenbrückli–Mühle Streiff
-Mühle Streiff–Kalkfabrik Netstal
-Kalkfabrik–Langgütli–Linthbrücke Netstal
-
-0,2
-0,7
-1,3
-
-private Güterstrasse1
-Fussweg1
-Privatstrasse1
-
-Variante A:
-Linthbrücke, Netstal–Stoffel AG
-Stoffel AG–Grosser Zaun, Netstal
-Grosser Zaun–Erlen, Näfels
-Erlen–Feld–Ennetgiessen, Näfels
-
-0,2
-0,9
-1,1
-2,0
-
-Ennetgiessen–SBB Näfels-Mollis–
-Schwärzistrasse–Tankgraben Näfels
-
-1,2
-
-Tankgraben–Schärhaufen, Näfels
-
-0,9
-
-Kantonsstrasse
-Güterstrasse
-Güterstrasse
-Güter- und
-Gemeindestrasse
-SBB-Areal,
-Gemeinde- und
-Kantonsstrasse
-Güterstrasse
-
-(0,3)
-(0,9)
-
-(evtl. Neuanlage)
-Fussweg
-
-(2,0)
-
-Güterstrasse
-
-(0,9)
-
-Fussweg
-
-(1,8)
-
-Gemeinde- und
-Güterstrasse
-
-Schärhaufen–Marteren–Untere Rietstrasse, Niederurnen
-Untere Rietstrasse–Espen–Ziegelbrückestrasse (Migros), Niederurnen
-Ziegelbrückestrasse–Wiesenstrasse–
-Bilten
-
-1,2
-
-Güterstrasse
-
-1,1
-
-Gemeindestrasse
-
-3,7
-
-Güterstrasse
-
-Gesamtstrecke
-
-32,7
-
-Variante B:
-Linthbrücke Netstal–Flugplatz Mollis/Süd
-Flugplatz/Süd–Linthwehr ehem.
-Jenny & Co.
-Linthwehr–Fabrikgebäude ehem.
-Jenny & Co.–Kanalstrasse
-Kanalstrasse–Linthdamm–Untere
-Linthbrücke, Mollis
-Untere Linthbrücke–Chlilinthli–Schärhaufen
-
-1
-
-Neue Linienführung: ab Alpenbrückli links der Linth bzw. rechtsseitig entlang der Bahnlinie
-und durchs Rollengut bis zur Linthbrücke in Netstal (LG 2. 5. 1999)
-
-2
+[^1]: GS I A/1/1
+[^2]: SR 705
+[^3]: GS VII C/11/1
+[^4]: Vgl. Art. 148–158 Einführungsgesetz zum Zivilgesetzbuch (GS III B/1/1)
+[^5]: GS III G/1
