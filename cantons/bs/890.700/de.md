@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/240730/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Harmonisierung von Sozialleistungen: Gesetz
 Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen
 Sozialleistungen
 (Harmonisierungsgesetz Sozialleistungen, SoHaG)
-Vom 25. Juni 2008 (Stand 1. Januar 2022)
+Vom 25. Juni 2008 (Stand 1. Januar 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 in Ausführung der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme
 in den Ratschlag des Regierungsrates Nr. 07.1592.01 vom 16. Oktober 2007 sowie in den Bericht der
@@ -157,20 +157,20 @@ das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
 cb)
 nach § 1 Abs. 1 lit. a dieses Gesetzes bezogene Leistungen.
 cc)
-Ausbildungsbeiträge nach dem Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 (nachfolgend Ausbildungsbeiträge).
-cd)
-Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 6. Oktober 2006 bezogene Ergänzungsleistungen
-(nachfolgend Ergänzungsleistungen) und gemäss dem Gesetz über die Einführung des
-Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen vom 11. November l987 bezogene Beihilfen (nachfolgend Beihilfen).
+Ausbildungsbeiträge nach dem Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 8) (nachfolgend Ausbildungsbeiträge).
 1
 
 7)
+8)
 
 § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
+SG 491.100
 
 2
 
 Harmonisierung von Sozialleistungen: Gesetz
+
+cd)
 
 ce)
 
@@ -191,9 +191,13 @@ ee)
 
 890.700
 
-Mietzinsbeiträge gemäss Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober
-1974 und dem Bundesgesetz über die Förderung von preisgünstigem Wohnraum vom
-21. März 2003 (nachfolgend Mietzinsbeiträge des Bundes).
+Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung (ELG) vom 6. Oktober 2006 9) bezogene Ergänzungsleistungen (nachfolgend Ergänzungsleistungen) und gemäss dem Gesetz über die Einführung des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/
+ELG) vom 11. November 1987 10) bezogene Beihilfen (nachfolgend Beihilfen).
+Mietzinsbeiträge gemäss Wohnbau- und Eigentumsförderungsgesetz (WEG) vom 4.
+Oktober 1974 11) und dem Bundesgesetz über die Förderung von preisgünstigem
+Wohnraum (Wohnraumförderungsgesetz, WFG) vom 21. März 2003 12) (nachfolgend
+Mietzinsbeiträge des Bundes).
 für die Anspruchsermittlung auf Prämienverbilligung gemäss § 1 Abs. 1 lit. d dieses Gesetzes
 das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
 nach § 1 Abs. 1 lit. a bis c dieses Gesetzes bezogene Leistungen;
@@ -233,22 +237,34 @@ a)
 Datenbank: Organisierte Datensammlung, die einem zentralen Zweck dient und die Organisation der Daten sowie deren Speicherung, Formatierung, Verwaltung, Zugriff, Manipulation und Darstellung in konsistenter Form umfasst.
 b)
 Datenbestand: Grössere Datenmenge aus einem bestimmten in einer Datenbank enthaltenen Datenbereich.
-c)
-Datenträger: Medium zur dauerhaften Speicherung von Daten und Informationen.
-d)
-Identifikator: Eine nicht sprechende und unveränderliche Nummer, die als funktionales
-Element in einem Datenbestand die eindeutige Identifikation einer Person oder Sache erlaubt.
-e)
-Merkmal: Eigenschaft einer Person oder Sache, die objektiv erfasst und beschrieben werden kann.
+
+9)
+10)
+11)
+12)
+
+SR 831.30
+SG 832.700
+SR 843
+SR 842
 
 3
 
 Harmonisierung von Sozialleistungen: Gesetz
 
+c)
+d)
+
+e)
+
 § 9
 
 890.700
 
+Datenträger: Medium zur dauerhaften Speicherung von Daten und Informationen.
+Identifikator: Eine nicht sprechende und unveränderliche Nummer, die als funktionales
+Element in einem Datenbestand die eindeutige Identifikation einer Person oder Sache erlaubt.
+Merkmal: Eigenschaft einer Person oder Sache, die objektiv erfasst und beschrieben werden kann.
 Zentrale Datenbank
 
 Die zur Erfüllung dieses Gesetzes erforderlichen Daten werden in einer zentralen Datenbank zusam mengefasst und verwaltet.
@@ -265,7 +281,7 @@ gemäss den §§ 6 und 7 dieses Gesetzes.
 2
 Sie enthält für die Haushaltseinheit in ihrer Gesamtheit sowie die einzelnen darunter fallenden Perso nen mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
 a)
-Versichertennummer gemäss Art. 92a 8) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946;
+Versichertennummer gemäss Art. 92a 13) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 14);
 b)
 Name und Vorname;
 c)
@@ -312,11 +328,24 @@ Die Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses 
 Die Durchführungsorgane von Verbilligungen gemäss § 1 Abs. 1 lit. f dieses Gesetzes haben Zugriff
 auf einzelne zur Erfüllung ihrer Aufgaben notwendigen Daten aus der zentralen Datenbank gemäss § 9
 dieses Gesetzes.
-3
+1
+
+13)
+14)
+
+§ 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
+SR 831.10
+
+4
+
+Harmonisierung von Sozialleistungen: Gesetz
+
+890.700
+
 Der Regierungsrat regelt die Einzelheiten und legt fest, welche weiteren Behörden oder Dienststellen
 gestützt auf ihren Aufgabenbereich Zugriff auf Daten aus der zentralen Datenbank gemäss § 9 dieses
 Gesetzes haben.
-1
+3
 
 § 12
 
@@ -325,17 +354,7 @@ Schweigepflicht
 Personen mit Zugriff auf Daten der zentralen Datenbank gemäss § 9 dieses Gesetzes beziehungsweise auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignisdaten, unterstehen bezüglich dieser Daten der Verschwiegenheit gegenüber Dritten.
 1
 
-8)
-
-§ 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
-
-4
-
-Harmonisierung von Sozialleistungen: Gesetz
-
 § 13
-
-890.700
 
 Zuständiges Organ
 
@@ -388,10 +407,17 @@ grosse Härte vorliegt.
 2
 Unrechtmässig bezogene Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes können mit offe nen Ansprüchen der berechtigten Person gegenüber der selben Leistung und/oder anderen Leistungen
 gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes verrechnet werden.
-3
+1
+
+5
+
+Harmonisierung von Sozialleistungen: Gesetz
+
+890.700
+
 Der Rückforderungsanspruch erlischt mit dem Ablauf eines Jahres, nachdem das Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung
 der einzelnen Leistungen. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergelei tet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
-1
+3
 
 § 18
 1
@@ -403,13 +429,8 @@ a) *
 der antragstellenden oder anspruchsberechtigten Person.
 b)
 Rechtsmittelinstanzen für die Beurteilung von Verfügungen und Entscheidungen im Zusammenhang mit Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes.
-5
-
-Harmonisierung von Sozialleistungen: Gesetz
 
 § 19
-
-890.700
 
 Rechtsmittelverfahren
 
@@ -445,7 +466,7 @@ Austausch von Datenbeständen in verschlüsselter Form zu erfolgen. Der Regierun
 
 Bekanntgabe von Personendaten
 
-Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enthaltenen Personendaten richtet sich nach dem Gesetz über die Information und den Datenschutz vom 9. Juni 2010 (nachfolgend IDG).
+Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enthaltenen Personendaten richtet sich nach dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010 15).
 1
 
 § 23
@@ -458,7 +479,17 @@ und der Schutz der eigenen Personendaten, richten sich nach dem IDG. *
 …*
 1
 
+15)
+
+SG 153.260
+
+6
+
+Harmonisierung von Sozialleistungen: Gesetz
+
 § 24
+
+890.700
 
 Datenschutzrechtliche Ausführungsbestimmungen zur zentralen Datenbank
 
@@ -478,24 +509,17 @@ VI. Kapitel: Bekanntgabe von Daten für nicht personenbezogene Zwecke *
 Bekanntgabe von Daten aus der zentralen Datenbank für statistische und weitere nicht
 personenbezogene Zwecke
 
-Die Bekanntgabe von Daten an die zentrale Statistikstelle des Kantons richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Statistik (StatG) vom 21. Mai 2014.
-1
-
-6
-
-Harmonisierung von Sozialleistungen: Gesetz
-
-890.700
-
-Die Bekanntgabe von Daten für einen nicht personenbezogenen Zweck, namentlich für Planung,
-Wissenschaft und Forschung, an andere öffentliche Organe im Kanton sowie an öffentliche Organe in
-anderen Kantonen oder des Bundes richtet sich nach § 22 IDG.
+Die Bekanntgabe von Daten an die zentrale Statistikstelle des Kantons richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Statistik (StatG) vom 21. Mai 2014 16).
+2
+Die Bekanntgabe von Daten für einen nicht personenbezogenen Zweck, namentlich für Planung und
+Forschung, an andere öffentliche Organe im Kanton sowie an öffentliche Organe in anderen Kantonen
+oder des Bundes richtet sich nach § 22 des Gesetzes über die Information und den Datenschutz (In formations- und Datenschutzgesetz, IDG) vom 9. Juni 2010 17). *
 3
-Die Bekanntgabe von Daten an Private kann zum Zweck der Wissenschaft und Forschung ausschliesslich in anonymisierter Form erfolgen.
+Die Bekanntgabe von Daten an Private kann zum Zweck der Forschung ausschliesslich in anonymisierter Form erfolgen. *
 4
 Anfragen für die Bekanntgabe von Daten sind an das für die zentrale Datenbank zuständige Organ
 gemäss § 13 dieses Gesetzes zu richten.
-2
+1
 
 § 26 *
 
@@ -525,45 +549,58 @@ Jahren nach Wirksamwerden dieses Gesetzes den Regelungen dieses Gesetzes anzupas
 
 Änderung anderer Erlasse
 
-Die nachfolgenden Erlasse werden wie folgt geändert: 9)
+Die nachfolgenden Erlasse werden wie folgt geändert: 18)
 1.
 Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie
-an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG) 10) wird wie folgt
+an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG) 19) wird wie folgt
 geändert:
 2.
-Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 11) wird wie folgt geändert:
-3.
-Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17.
-September 2003 12) wird wie folgt geändert:
-4.
-Das Gesetz zur Förderung des Baus und der Erneuerung von Wohnungen (Wohnförderungsgesetz, WFG) vom 21. November 1990 wird aufgehoben
+Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 20) wird wie folgt geändert:
 
-§ 30
+16)
+17)
+18)
+19)
+20)
 
-Referendum und Wirksamkeit
-
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 13) Er kann
-die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen. 14)
-1
-2
-
-9)
-10)
-11)
-12)
-13)
-14)
-
+SG 453.200
+SG 153.260
 § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
 SG 890.500.
 SG 834.400.
+
+7
+
+Harmonisierung von Sozialleistungen: Gesetz
+
+3.
+4.
+
+§ 30
+
+890.700
+
+Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom
+17. September 2003 21) wird wie folgt geändert:
+Das Gesetz zur Förderung des Baus und der Erneuerung von Wohnungen (Wohnförderungsgesetz, WFG) vom 21. November 1990 wird aufgehoben
+Referendum und Wirksamkeit
+
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 22) Er kann
+die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen. 23)
+1
+2
+
+21)
+22)
+23)
+
 SG 815.100.
 Wirksam seit 1. 1. 2009.
 § 30 Abs 2: Mit der Gesetzesänderung vom 26. 2. 2012 sind die Ausbildungsbeiträge definitiv von diesem Gesetz ausgenommen worden. § 30
 Abs. 2 ist damit inhaltlich hinfällig geworden.
 
-7
+8
 
 890.700
 
@@ -790,9 +827,29 @@ geändert
 
 KB 11.05.2019
 
+20.10.2022
+
+01.01.2025
+
+§ 25 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 25 Abs. 3
+
+geändert
+
+KB 26.10.2022
+
 bis
 
-8
+9
 
 890.700
 
@@ -1009,6 +1066,26 @@ totalrevidiert
 
 -
 
+§ 25 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 25 Abs. 3
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
 § 26
 
 21.05.2014
@@ -1021,4 +1098,4 @@ aufgehoben
 
 bis
 
-9
+10
