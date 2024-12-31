@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2022-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20221006/de/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20221006-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Basler Übereinkommen <br>über die Kontrolle der grenzüberschreitenden Verbrin
 
 Abgeschlossen in Basel am 22. März 1989 <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990 <br>In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 6. Oktober 2022)
+(Stand am 1. Januar 2025)
 
 *Präambel*
 
@@ -599,6 +599,12 @@ Anlage II
     - – Polyvinylfluorid (PVF)
     - – Polyvinylidenfluorid (PVDF)
 - – Gemische von Kunststoffabfällen, die aus Polyethylen (PE), Polypropylen (PP) und/oder Polyethylenterephthalat (PET) bestehen, sofern diese für eine umweltgerechte und getrennte Verwertung[^12] jedes Materials bestimmt sind und fast keine Verunreinigungen und andere Abfallarten[^13] enthalten.
+- Y49[^14]<sup>,</sup>[^15] Elektro- und Elektronik-Altgeräte:
+- – Elektro- und Elektronik-Altgeräte
+  - – die keine in Anlage I aufgeführten Bestandteile in solchen Mengen enthalten oder mit solchen verunreinigt sind, dass die Abfälle eine Eigenschaft der Anlage III aufweisen, und
+  - – bei denen keine der Komponenten (z. B. bestimmte Leiterplatten, bestimmte Anzeigegeräte) Bestandteile der Anlage I in solchen Mengen enthalten oder mit solchen verunreinigt ist, dass die Komponente eine Eigenschaft der Anlage III aufweist
+- – Abfallbestandteile von Elektro- und Elektronikgeräten (z. B. bestimmte Leiterplatten, bestimmte Anzeigegeräte), die keine in Anlage I aufgeführten Bestandteile in solchen Mengen enthalten oder mit solchen verunreinigt sind, dass die Abfallbestandteile eine Eigenschaft der Anlage III aufweisen, es sei denn, sie fallen unter einen anderen Eintrag in Anlage II oder Anlage IX
+- – Abfälle aus der Verarbeitung von Elektro- und Elektronik-Altgeräten oder Abfallbestandteile von Elektro- und Elektronikgeräten (z. B. Fraktionen, die beim Schreddern oder der Demontage anfallen), die keine in Anlage I aufgeführten Bestandteile in solchen Mengen enthalten oder mit solchen verunreinigt sind, dass die Abfälle eine Eigenschaft der Anlage III aufweisen, es sei denn, sie fallen unter einen anderen Eintrag in Anlage II oder Anlage IX
 
 Anlage III
 
@@ -837,11 +843,26 @@ In dieser Anlage aufgeführte Abfälle gelten nach Artikel 1 Absatz 1 Buchstabe 
 - A1120 Schlammförmiger Abfall, ausgenommen Anodenschlamm, aus der elektrolytischen Gewinnung oder Reinigung von Kupfer
 - A1130 Gelöstes Kupfer enthaltende, verbrauchte Ätzlösungen
 - A1140 Abfälle von Kupfer(II)-chlorid- und Kupfercyanidkatalysatoren
-- A1150 Edelmetallasche aus der Verbrennung von Leiterplatten, soweit sie nicht in Liste B[^14] aufgeführt sind
+- A1150 Edelmetallasche aus der Verbrennung von Leiterplatten, soweit sie nicht in Liste B[^16] aufgeführt sind
 - A1160 Abfälle von Bleiakkumulatoren, ganz oder zerkleinert
 - A1170 Abfälle von nicht sortierten Batterien, ausgenommen Gemische, die aus-schliesslich aus in Liste B aufgeführten Batterien bestehen. In Liste B nicht aufgeführte Batterien, die in Anlage I genannte Bestandteile in solchen Mengen enthalten, dass sie dadurch gefährlich werden
-- A1180 Abfälle oder Schrott von elektrischen und elektronischen Geräten[^15], die Komponenten enthalten wie etwa Akkumulatoren und andere in Liste A aufgeführte Batterien, Quecksilberschalter, Glas von Kathodenstrahlröhren und sonstige beschichtete Gläser und PCB-haltige Kondensatoren oder die mit in Anlage I genannten Bestandteilen (z.B. Cadmium, Quecksilber, Blei, polychlorierte Biphenyle) in einem solchen Ausmass verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in Liste B (B1110)[^16]]
-- A1190 Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind, welche Kohlenteer, PCB[^17], Blei, Cadmium, andere organische Halogenverbindun-gen oder in Anlage I genannte Bestandteile in solchen Mengen enthalten oder damit in einem solchen Ausmass verunreinigt sind, dass sie in Anlage III festgelegte Eigenschaften aufweisen
+- A1180[^17] Abfälle oder Schrott von elektrischen und elektronischen Geräten[^18], die Komponenten enthalten wie etwa Akkumulatoren und andere in Liste A aufgeführte Batterien, Quecksilberschalter, Glas von Kathodenstrahlröhren und sonstige beschichtete Gläser und PCB-haltige Kondensatoren oder die mit in Anlage I genannten Bestandteilen (z. B. Cadmium, Quecksilber, Blei, polychlorierte Biphenyle) in einem solchen Ausmass verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in Liste B (B1110)][^19]
+- A1181[^20] Elektro- und Elektronik-Altgeräte (siehe den diesbezüglichen Eintrag Y49 in Anlage II[^21]:
+- – Elektro- und Elektronik-Altgeräte
+  - – die Cadmium, Blei, Quecksilber, halogenorganische Verbindungen oder andere in Anlage I aufgeführte Bestandteile in solchen Mengen enthalten oder mit solchen verunreinigt sind, dass die Abfälle eine Eigenschaft der Anlage III aufweisen, oder
+  - –
+    die Komponenten enthalten, die in Anlage I genannte Bestandteile in solchen Mengen enthalten oder mit solchen verunreinigt sind, dass die Abfälle eine Eigenschaft der Anlage III aufweisen, einschließlich, aber nicht beschränkt auf die folgenden Komponenten:
+    - – Glas aus Kathodenstrahlröhren der Liste A
+    - – Akkumulatoren oder Batterien der Liste A
+    - – quecksilberhaltige Schalter, Lampen, Leuchtstoffröhren oder Hintergrundbeleuchtungen für Anzeigegeräte
+    - – PCB-haltige Kondensatoren
+    - – asbesthaltige Komponenten
+    - – bestimmte Leiterplatten
+    - – bestimmte Anzeigegeräte
+    - – bestimmte Kunststoffkomponenten, die bromierte Flammschutzmittel enthalten
+- – Abfallbestandteile von Elektro- und Elektronikgeräten, die in Anlage I aufgeführte Bestandteile in solchen Mengen enthalten oder damit verunreinigt sind, dass die Abfallbestandteile eine Eigenschaft der Anlage III aufweisen, es sei denn, sie fallen unter einen anderen Eintrag in Liste A
+- – Abfälle aus der Verarbeitung von Elektro- und Elektronik-Altgeräten oder Abfallbestandteile von Elektro- und Elektronikgeräten, die in Anlage I aufgeführte Bestandteile in solchen Mengen enthalten oder mit solchen verunreinigt sind, dass die Abfälle eine Eigenschaft der Anlage III aufweisen (z. B. Fraktionen, die beim Schreddern oder der Demontage anfallen), es sei denn, sie fallen unter einen anderen Eintrag in Liste A
+- A1190 Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind, welche Kohlenteer, PCB[^22], Blei, Cadmium, andere organische Halogenverbindun-gen oder in Anlage I genannte Bestandteile in solchen Mengen enthalten oder damit in einem solchen Ausmass verunreinigt sind, dass sie in Anlage III festgelegte Eigenschaften aufweisen
 
 ## A2Abfälle aus vorwiegend anorganischen Bestandteilen, die Metalle oder organische Stoffe enthalten können
 
@@ -871,17 +892,17 @@ In dieser Anlage aufgeführte Abfälle gelten nach Artikel 1 Absatz 1 Buchstabe 
 - A3150 Abfälle von halogenierten organischen Lösungsmitteln
 - A3160 Abfälle von halogenierten und nichthalogenierten nichtwässrigen Destillationsrückständen aus der Rückgewinnung von organischen Lösungsmitteln
 - A3170 Abfälle aus der Herstellung von halogenierten aliphatischen Kohlenwas-serstoffen (wie Chlormethan, Dichlorethan, Vinylchlorid, Vinylidenchlorid, Allylchlorid und Epichlorhydrin)
-- A3180 Abfälle, Stoffe und Zubereitungen, die polychlorierte Biphenyle (PCB), polychlorierte Terphenyle (PCT), polychlorierte Naphthaline (PCN), polybromierte Biphenyle (PBB) oder analoge polybromierte Verbindungen enthalten, aus solchen bestehen oder damit verunreinigt sind, und zwar in Konzentrationen von ≥ 50 mg/kg[^18]
+- A3180 Abfälle, Stoffe und Zubereitungen, die polychlorierte Biphenyle (PCB), polychlorierte Terphenyle (PCT), polychlorierte Naphthaline (PCN), polybromierte Biphenyle (PBB) oder analoge polybromierte Verbindungen enthalten, aus solchen bestehen oder damit verunreinigt sind, und zwar in Konzentrationen von ≥ 50 mg/kg[^23]
 - A3190 Bei Raffination, Destillation und pyrolytischer Behandlung von organischen Stoffen anfallende Teerabfälle (ausgenommen bituminöser Asphaltaufbruch)
 - A3200 Bituminöses teerhaltiges Material (Asphaltabfälle) aus Strassenbau und ‑instandhaltung [siehe den diesbezüglichen Eintrag in Liste B (B2130)]
-- A3210[^19] Kunststoffabfälle, einschliesslich Gemischen solcher Abfälle, die in Anlage I genannte Bestandteile in solchen Mengen enthalten oder damit in einem solchen Ausmass verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen (siehe die diesbezüglichen Einträge Y48 in Anlage II und in Liste B, B3011).
+- A3210[^24] Kunststoffabfälle, einschliesslich Gemischen solcher Abfälle, die in Anlage I genannte Bestandteile in solchen Mengen enthalten oder damit in einem solchen Ausmass verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen (siehe die diesbezüglichen Einträge Y48 in Anlage II und in Liste B, B3011).
 
 ## A4Abfälle, die sowohl anorganische als auch organische Bestandteile enthalten können
 
 - A4010 Abfälle aus der Herstellung, Zubereitung und Verwendung von Arzneimitteln, ausgenommen der in Liste B aufgeführten Abfälle
 - A4020 Klinischer Abfall und ähnliche Abfälle, d. h. Abfälle, die bei ärztlicher Behandlung, Krankenpflege, Zahnbehandlung, tierärztlicher und ähnlicher Behandlung oder in Krankenhäusern oder sonstigen Einrichtungen bei der Untersuchung oder Behandlung von Patienten oder im Rahmen von Forschungsvorhaben anfallen
-- A4030 Abfälle aus der Herstellung, Zubereitung und Verwendung von Bioziden und Pflanzenschutzmitteln, einschliesslich Abfälle von Pestiziden und Herbiziden, die den Spezifikationen nicht genügen, deren Verfallsdatum überschritten[^20] ist oder die für den ursprünglich vorgesehenen Zweck nicht geeignet sind
-- A4040 Abfälle aus der Herstellung, Zubereitung und Verwendung chemischer Holzschutzmittel[^21]
+- A4030 Abfälle aus der Herstellung, Zubereitung und Verwendung von Bioziden und Pflanzenschutzmitteln, einschliesslich Abfälle von Pestiziden und Herbiziden, die den Spezifikationen nicht genügen, deren Verfallsdatum überschritten[^25] ist oder die für den ursprünglich vorgesehenen Zweck nicht geeignet sind
+- A4040 Abfälle aus der Herstellung, Zubereitung und Verwendung chemischer Holzschutzmittel[^26]
 - A4050
   Abfälle, die aus folgenden Stoffen bestehen, solche enthalten oder damit verunreinigt sind:
   - – anorganische Cyanide mit Ausnahme von festen, Edelmetalle enthaltenden Rückständen mit Spuren anorganischer Cyanide
@@ -897,7 +918,7 @@ In dieser Anlage aufgeführte Abfälle gelten nach Artikel 1 Absatz 1 Buchstabe 
   - – alle Isomere von polychlorierten Dibenzo-p-dioxinen
 - A4120 Abfälle, die aus Peroxiden bestehen, solche enthalten oder damit verunreinigt sind
 - A4130 Verpackungsabfall und Behälter, die in Anlage I genannte Stoffe in solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Gefahreneigenschaften aufweisen
-- A4140 Abfälle, die aus Chemikalien bestehen, welche ihren Spezifikationen nicht entsprechen oder deren Verfallsdatum[^22] überschritten ist und welche den Gruppen in Anlage I entsprechen sowie eine der in Anlage III festgelegten Gefahreneigenschaften aufweisen, oder die mit solchen Chemikalien verunreinigt sind
+- A4140 Abfälle, die aus Chemikalien bestehen, welche ihren Spezifikationen nicht entsprechen oder deren Verfallsdatum[^27] überschritten ist und welche den Gruppen in Anlage I entsprechen sowie eine der in Anlage III festgelegten Gefahreneigenschaften aufweisen, oder die mit solchen Chemikalien verunreinigt sind
 - A4150 Chemikalienabfälle, die bei Forschungs‑, Entwicklungs‑ oder Lehrtätig-keiten anfallen und nicht identifiziert sind und/oder neu sind und deren Auswirkungen auf die menschliche Gesundheit und/oder Umwelt unbe-kannt sind
 - A4160 In Liste B nicht aufgeführte gebrauchte Aktivkohle [siehe den diesbezüg-lichen Eintrag in Liste B (B2060)]
 
@@ -944,10 +965,10 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
 - B1030 Refraktärmetallhaltige Rückstände (hochschmelzende Metalle)
 - B1031 Abfälle aus Molybdän-, Wolfram-, Tantal, Titan-, Niob- und Rhenium-metallen und ihren Legierungen in metallischer disperser Form (Metallpulver), ausgenommen die in Liste A in Eintrag A1050 aufgeführten Abfälle, Galvanik-Schlämme
 - B1040 Verschrottete Kraftwerkseinrichtungen, soweit sie nicht in einem solchen Ausmass mit Schmieröl, PCB oder PCT verunreinigt sind, dass sie dadurch gefährlich werden
-- B1050 Gemischte Nicht-Eisenmetalle, Schwerfraktion (Shredderschrott), die keine der in Anlage I genannten Stoffe in solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften[^23] aufweisen
+- B1050 Gemischte Nicht-Eisenmetalle, Schwerfraktion (Shredderschrott), die keine der in Anlage I genannten Stoffe in solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften[^28] aufweisen
 - B1060 Selen- und Tellurabfälle in elementarer metallischer Form einschliesslich Pulver
 - B1070 Disperse Kupfer- und Kupferlegierungsabfälle, die keine der in Anlage I genannten Bestandteile in solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen
-- B1080 Zinkaschen und -rückstände einschliesslich Rückstände von Zinklegierungen in disperser Form, sofern sie nicht in Anlage I genannte Bestandteile in solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen[^24]
+- B1080 Zinkaschen und -rückstände einschliesslich Rückstände von Zinklegierungen in disperser Form, sofern sie nicht in Anlage I genannte Bestandteile in solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen[^29]
 - B1090 Einer Spezifikation entsprechende Batterieabfälle, ausgenommen Blei‑, Cadmium‑ und Quecksilber-Batterien
 - B1100
   Beim Schmelzen und Raffinieren von Metallen anfallende metallhaltige Abfälle:
@@ -964,15 +985,10 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
   - – Abfälle von feuerfesten Auskleidungen einschliesslich Schmelztiegel aus der Verhüttung von Kupfer
   - – zur Raffination bestimmte Schlacken aus der Edelmetallproduktion
   - – tantalhaltige Zinnschlacken mit einem Zinngehalt von weniger als 0,5 %
-- B1110
-  Elektrische und elektronische Geräte:
-  - – nur aus Metallen oder Legierungen bestehende elektronische Geräte
-  - – Abfälle oder Schrott[^25] von elektrischen und elektronischen Geräten (einschliesslich Leiterplatten), soweit sie keine Komponenten wie etwa Akkumulatoren oder andere in Liste A enthaltene Batterien, Quecksilberschalter, Glas aus Kathodenstrahlröhren, sonstiges beschichtetes Glas oder PCB-haltige Kondensatoren enthalten oder die nicht durch in Anlage I genannte Bestandteile (z. B. Cadmium, Quecksilber, Blei, PCB) verunreinigt sind oder von solchen Bestandteilen oder Verunreinigungen soweit befreit wurden, dass sie keine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in Liste A (A1180)]
-  - – zur unmittelbaren Wiederverwendung[^26], jedoch nicht zur Verwertung oder Beseitigung[^27] bestimmte elektrische und elektronische Geräte (einschliesslich Leiterplatten)
 - B1115 Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind und nicht in Liste A (A1190) aufgeführt sind, unter Ausschluss solcher, die für Verfahren nach Anlage IV Abschnitt A oder andere Entsorgungsverfahren bestimmt sind, die in einem beliebigen Verfahrensschritt unkontrollierte thermische Prozesse wie offene Verbrennung einschliessen
 - B1120 Verbrauchte Katalysatoren, ausgenommen der als Katalysatoren verwen-deten Flüssigkeiten, und die Folgendes enthalten:
 
-| – Übergangsmetalle, ausgenommen Katalysatorabfälle (verbrauchte <br>Katalysatoren, gebrauchte flüssige <br>oder sonstige Katalysatoren) der <br>Liste A: | Scandium <br>Vanadium <br>Mangan <br>Cobalt <br>Kupfer | Titan <br>Chrom <br>Eisen <br>Nickel <br>Zink |
+| – Übergangsmetalle, ausgenommen <br>Katalysatorabfälle (verbrauchte <br>Katalysatoren, gebrauchte flüssige <br>oder sonstige Katalysatoren) der <br>Liste A: | Scandium <br>Vanadium <br>Mangan <br>Cobalt <br>Kupfer | Titan <br>Chrom <br>Eisen <br>Nickel <br>Zink |
 |---|---|---|
 |  | Yttrium | Zirconium |
 |  | Niob | Molybdän |
@@ -1037,15 +1053,15 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
 - B2100 Abfälle aus Aluminiumhydraten, Aluminiumoxid und Rückständen aus der Aluminiumoxidherstellung ausgenommen Stoffe, die zur Gasreinigung oder zu Flockungs- und Filtrierprozessen verwendet wurden
 - B2110 Bauxitrückstände (Rotschlamm) (nach Einstellung auf pH<11,5)
 - B2120 Nicht korrosive oder sonst wie gefährliche Säure- oder Laugenabfälle mit einem pH >2 und <11,5 [siehe den diesbezüglichen Eintrag in Liste A (A4090)]
-- B2130 Bituminöses teerfreies[^28] Material (Asphaltabfälle) aus Strassenbau und ‑instandhaltung [siehe den diesbezüglichen Eintrag in Liste A (A3200)]
+- B2130 Bituminöses teerfreies[^30] Material (Asphaltabfälle) aus Strassenbau und ‑instandhaltung [siehe den diesbezüglichen Eintrag in Liste A (A3200)]
 
 ## B3Abfälle aus vorwiegend organischen Bestandteilen, die Metalle oder anorganische Stoffe enthalten können
 
-- B3010[^29] Feste Kunststoffabfälle
+- B3010[^31] Feste Kunststoffabfälle
 -
   Folgende nach einer Spezifikation aufbereitete Kunststoffe und Mischkunststoffe, sofern sie nicht mit anderen Abfällen vermischt sind:
   - –
-    Kunststoffabfälle aus nichthalogenierten Polymeren und Copolymeren, einschliesslich, aber nicht begrenzt auf, folgende Stoffe[^30]:
+    Kunststoffabfälle aus nichthalogenierten Polymeren und Copolymeren, einschliesslich, aber nicht begrenzt auf, folgende Stoffe[^32]:
     - – Ethylen
     - – Styrol
     - – Polypropylen
@@ -1075,18 +1091,18 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
     - – Alkydharze
     - – Polyamide
   - –
-    Folgende fluorierte Polymerabfälle[^31]:
+    Folgende fluorierte Polymerabfälle[^33]:
     - – Perfluorethylen/-propylen (FEP)
     - – Perfluoralkoxyalkan
     - – Tetrafluorethylen/Perfluorvinylether (PFA)
     - – Tetrafluorethylen/Perfluormetylvinylether (MFA)
     - – Polyvinylfluorid (PVF)
     - – Polyvinylidenfluorid (PVDF)
-- B3011[^32] Kunststoffabfälle (siehe die diesbezüglichen Einträge Y48 in Anlage II und in Liste A, A3210):
+- B3011[^34] Kunststoffabfälle (siehe die diesbezüglichen Einträge Y48 in Anlage II und in Liste A, A3210):
 - –
-  Folgende Kunststoffabfälle, sofern sie für eine umweltgerechte Verwertung[^33] bestimmt sind und fast keine Verunreinigungen und andere Abfallarten[^34] enthalten:
+  Folgende Kunststoffabfälle, sofern sie für eine umweltgerechte Verwertung[^35] bestimmt sind und fast keine Verunreinigungen und andere Abfallarten[^36] enthalten:
   - –
-    Kunststoffabfälle, die fast ausschliesslich[^35] aus einem nichthalogenierten Polymer bestehen, einschliesslich, aber nicht begrenzt auf folgende Polymere:
+    Kunststoffabfälle, die fast ausschliesslich[^37] aus einem nichthalogenierten Polymer bestehen, einschliesslich, aber nicht begrenzt auf folgende Polymere:
     - – Polyethylen (PE)
     - – Polypropylen (PP)
     - – Polystyrol (PS)
@@ -1095,14 +1111,14 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
     - – Polycarbonate (PC)
     - – Polyether
   - –
-    Kunststoffabfälle, die fast ausschliesslich[^36] aus einem ausgehärteten Harz oder Kondensationsprodukt bestehen, einschliesslich, aber nicht begrenzt auf folgende Harze:
+    Kunststoffabfälle, die fast ausschliesslich[^38] aus einem ausgehärteten Harz oder Kondensationsprodukt bestehen, einschliesslich, aber nicht begrenzt auf folgende Harze:
     - – Harnstoff-Formaldehyd-Harze
     - – Phenol-Formaldehyd-Harze
     - – Melamin-Formaldehyd-Harze
     - – Epoxidharze
     - – Alkydharze
   - –
-    Kunststoffabfälle, die fast ausschliesslich[^37] aus einem der folgenden fluorierten Polymere[^38] bestehen:
+    Kunststoffabfälle, die fast ausschliesslich[^39] aus einem der folgenden fluorierten Polymere[^40] bestehen:
     - – Perfluorethylen/-propylen (FEP)
     - –
       Perfluoralkoxyalkane:
@@ -1110,7 +1126,7 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
       - – Tetrafluorethylen/Perfluormetylvinylether (MFA)
     - – Polyvinylfluorid (PVF)
     - – Polyvinylidenfluorid (PVDF)
-- – Gemische von Kunststoffabfällen, die aus Polyethylen (PE), Polypropylen (PP) und/oder Polyethylenterephthalat (PET) bestehen, sofern diese für eine umweltgerechte und getrennte Verwertung[^39] jedes Materials bestimmt sind und fast keine Verunreinigungen und andere Abfallarten[^40] enthalten.
+- – Gemische von Kunststoffabfällen, die aus Polyethylen (PE), Polypropylen (PP) und/oder Polyethylenterephthalat (PET) bestehen, sofern diese für eine umweltgerechte und getrennte Verwertung[^41] jedes Materials bestimmt sind und fast keine Verunreinigungen und andere Abfallarten[^42] enthalten.
 - B3020 Abfälle aus Papier, Pappe (Karton) und Papierwaren
 -
   Folgende Stoffe, sofern sie nicht mit gefährlichen Abfällen vermischt sind:
@@ -1198,7 +1214,6 @@ Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1 
 
 - B4010 Abfälle, die vorwiegend aus wasserverdünnbaren Dispersionsfarben, Tinten und ausgehärteten Lacken bestehen und die keine organischen Lösemittel, Schwermetalle oder Biozide in solchen Mengen enthalten, dass sie dadurch gefährlich werden [siehe den diesbezüglichen Eintrag in Liste A (A4070)]
 - B4020 Abfälle aus der Herstellung, Formulierung und Verwendung von Harzen, Latex, Weichmachern, Leimen/Klebstoffen, soweit sie nicht in Liste A aufgeführt sind und keine Lösungsmittel und andere Verunreinigungen in solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen, beispielsweise wasserlösliche Produkte oder Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste A (A3050)]
-- B4030 Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen Batterien
 
 Geltungsbereich am 6. Oktober 2022
 
@@ -1402,7 +1417,7 @@ Geltungsbereich am 6. Oktober 2022
 | Vietnam | 13. März | 1995 B | 11. Juni | 1995 |
 | Zentralafrikanische Republik | 24. Februar | 2006 B | 25. Mai | 2006 |
 | Zypern | 17. September | 1992 | 16. Dezember | 1992 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. aufgrund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Das Übereinkommen gilt für die Färöer und Grönland.<sup>d</sup> Das Übereink. gilt nicht für Tokelau.<sup>e</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. aufgrund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Das Übereinkommen gilt für die Färöer und Grönland.<sup>d</sup> Das Übereink. gilt nicht für Tokelau.<sup>e</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Eingefügt durch Beschluss III/1 der dritten der Konferenz der Vertragsparteien vom 22. Sept. 1995, in Kraft getreten für die Schweiz am 5. Dez. 2019 (AS 2020 4727).
 [^2]: Eingefügt durch Beschluss III/1 der dritten der Konferenz der Vertragsparteien vom 22. Sept. 1995, in Kraft getreten für die Schweiz am 5. Dez. 2019 (AS 2020 4727).
@@ -1417,30 +1432,32 @@ Geltungsbereich am 6. Oktober 2022
 [^11]: Beim Endverbraucher anfallende Abfälle sind ausgenommen.
 [^12]: Verwertung/Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (Verfahren R3 nach Abschnitt B von Anlage IV), mit vorheriger Sortierung und, falls nötig, befristeter Lagerung, die auf einen einzigen Vorgang beschränkt ist, sofern danach das Verfahren R3 durchgeführt wird und dies durch ein vertragliches oder relevantes offizielles Dokument belegt wird.
 [^13]: Als Bezugspunkte für «fast keine Verunreinigungen und andere Abfallarten» können internationale und nationale Spezifikationen dienen.
-[^14]: Es wird darauf hingewiesen, dass der Spiegeleintrag in Liste B (B1160) keine Ausnahme erwähnt.
-[^15]: Dieser Eintrag umfasst nicht Schrott von Kraftwerkseinrichtungen.
-[^16]: PCB mit einer Konzentration von ≥ 50 mg/kg.
-[^17]: PCB mit einer Konzentration von ≥ 50 mg/kg.
-[^18]: Der Grenzwert von 50 mg/kg wird als ein für alle Abfälle international anwendbarer Wert betrachtet. Viele Länder haben für bestimmte Abfallarten jedoch bereits einen niedrigeren Grenzwert eingeführt (z.B. 20 mg/kg).
-[^19]: Dieser Eintrag wird am 1. Januar 2021 wirksam.
-[^20]: «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen Frist nicht verwendet wurden.
-[^21]: Dieser Eintrag schliesst mit chemischen Holzschutzmitteln behandeltes Holz nicht ein.
-[^22]: «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen Frist nicht verwendet wurden.
-[^23]: Es wird darauf hingewiesen, dass selbst im Falle niedriger anfänglicher Verunreinigung mit in Anlage I genannten Stoffen spätere Prozesse einschliesslich der Verwertung solcher Abfälle dazu führen können, dass einzelne Fraktionen signifikant erhöhte Konzentrationen solcher Stoffe enthalten.
-[^24]: Der Status der Zinkasche wird zur Zeit überprüft; die Konferenz der Vereinten Nationen für Handel und Entwicklung (UNCTAD) empfiehlt, Zinkaschen nicht als gefährlich einzustufen.
-[^25]: Dieser Eintrag erstreckt sich nicht auf Kraftwerkschrott.
-[^26]: Die Wiederverwendung umfasst beispielsweise die Reparatur, Erneuerung oder Aufrüstung, jedoch nicht grösseren Zusammenbau.
-[^27]: In einigen Ländern werden die zur unmittelbaren Wiederverwendung bestimmten Gegenstände nicht als Abfall eingestuft.
-[^28]: Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
-[^29]: Dieser Eintrag bleibt bis zum 31. Dezember 2020 wirksam. Der Eintrag B3011 wird am 1. Januar 2021 wirksam.
-[^30]: Solche Kunststoffabfälle werden als vollständig polymerisiert betrachtet.
-[^31]: – Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag. – Die Abfälle dürfen nicht vermischt sein. – Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
-[^32]: Dieser Eintrag wird am 1. Januar 2021 wirksam. Der Eintrag B3010 bleibt bis zum 31. Dezember 2020 wirksam.
-[^33]: Verwertung/Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (Verfahren R3 nach Abschnitt B von Anlage IV) oder, falls nötig, befristete Lagerung, die auf einen Vorgang beschränkt ist, sofern danach das Verfahren R3 durchgeführt wird und dies durch ein vertragliches oder relevantes offizielles Dokument belegt wird.
-[^34]: Als Bezugspunkte für «fast keine Verunreinigungen und andere Abfallarten» können internationale und nationale Spezifikationen dienen.
-[^35]: Als Bezugspunkte für «fast ausschliesslich» können internationale und nationale Spezifikationen dienen.
-[^36]: Als Bezugspunkte für «fast ausschliesslich» können internationale und nationale Spezifikationen dienen.
+[^14]: Dieser Eintrag wird am 1. Januar 2025 wirksam.
+[^15]: Siehe den entsprechenden Eintrag A1181 in der Liste A in Anlage VIII.
+[^16]: Es wird darauf hingewiesen, dass der Spiegeleintrag in Liste B (B1160) keine Ausnahme erwähnt.
+[^17]: Der Eintrag A1180 gilt bis zum 31. Dezember 2024.
+[^18]: Dieser Eintrag umfasst nicht Schrott von Kraftwerkseinrichtungen.
+[^19]: PCB mit einer Konzentration von ≥ 50 mg/kg.
+[^20]: Dieser Eintrag wird am 1. Januar 2025 wirksam.
+[^21]: Vorhandensein von PCB oder PBB in einer Konzentration von 50 mg/kg oder mehr in einem Gerät, einem Bauteil oder in Abfällen, die bei der Verarbeitung von Elektro- und Elektronik-Altgeräten oder von Bestandteilen von Elektro- und Elektronik-Altgeräten anfallen.
+[^22]: PCB mit einer Konzentration von ≥ 50 mg/kg.
+[^23]: Der Grenzwert von 50 mg/kg wird als ein für alle Abfälle international anwendbarer Wert betrachtet. Viele Länder haben für bestimmte Abfallarten jedoch bereits einen niedrigeren Grenzwert eingeführt (z.B. 20 mg/kg).
+[^24]: Dieser Eintrag wird am 1. Januar 2021 wirksam.
+[^25]: «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen Frist nicht verwendet wurden.
+[^26]: Dieser Eintrag schliesst mit chemischen Holzschutzmitteln behandeltes Holz nicht ein.
+[^27]: «Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen Frist nicht verwendet wurden.
+[^28]: Es wird darauf hingewiesen, dass selbst im Falle niedriger anfänglicher Verunreinigung mit in Anlage I genannten Stoffen spätere Prozesse einschliesslich der Verwertung solcher Abfälle dazu führen können, dass einzelne Fraktionen signifikant erhöhte Konzentrationen solcher Stoffe enthalten.
+[^29]: Der Status der Zinkasche wird zur Zeit überprüft; die Konferenz der Vereinten Nationen für Handel und Entwicklung (UNCTAD) empfiehlt, Zinkaschen nicht als gefährlich einzustufen.
+[^30]: Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
+[^31]: Dieser Eintrag bleibt bis zum 31. Dezember 2020 wirksam. Der Eintrag B3011 wird am 1. Januar 2021 wirksam.
+[^32]: Solche Kunststoffabfälle werden als vollständig polymerisiert betrachtet.
+[^33]: – Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag. – Die Abfälle dürfen nicht vermischt sein. – Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
+[^34]: Dieser Eintrag wird am 1. Januar 2021 wirksam. Der Eintrag B3010 bleibt bis zum 31. Dezember 2020 wirksam.
+[^35]: Verwertung/Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (Verfahren R3 nach Abschnitt B von Anlage IV) oder, falls nötig, befristete Lagerung, die auf einen Vorgang beschränkt ist, sofern danach das Verfahren R3 durchgeführt wird und dies durch ein vertragliches oder relevantes offizielles Dokument belegt wird.
+[^36]: Als Bezugspunkte für «fast keine Verunreinigungen und andere Abfallarten» können internationale und nationale Spezifikationen dienen.
 [^37]: Als Bezugspunkte für «fast ausschliesslich» können internationale und nationale Spezifikationen dienen.
-[^38]: Beim Endverbraucher anfallende Abfälle sind ausgenommen.
-[^39]: Verwertung/Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (Verfahren R3 nach Abschnitt B von Anlage IV), mit vorheriger Sortierung und, falls nötig, befristeter Lagerung, die auf einen einzigen Vorgang beschränkt ist, sofern danach das Verfahren R3 durchgeführt wird und dies durch ein vertragliches oder relevantes offizielles Dokument belegt wird.
-[^40]: Als Bezugspunkte für «fast keine Verunreinigungen und andere Abfallarten» können internationale und nationale Spezifikationen dienen.
+[^38]: Als Bezugspunkte für «fast ausschliesslich» können internationale und nationale Spezifikationen dienen.
+[^39]: Als Bezugspunkte für «fast ausschliesslich» können internationale und nationale Spezifikationen dienen.
+[^40]: Beim Endverbraucher anfallende Abfälle sind ausgenommen.
+[^41]: Verwertung/Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (Verfahren R3 nach Abschnitt B von Anlage IV), mit vorheriger Sortierung und, falls nötig, befristeter Lagerung, die auf einen einzigen Vorgang beschränkt ist, sofern danach das Verfahren R3 durchgeführt wird und dies durch ein vertragliches oder relevantes offizielles Dokument belegt wird.
+[^42]: Als Bezugspunkte für «fast keine Verunreinigungen und andere Abfallarten» können internationale und nationale Spezifikationen dienen.

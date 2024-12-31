@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2022-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20221006/it/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20221006-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione di Basilea<br>sul controllo dei movimenti oltre frontiera di rifiuti
 
 Conchiusa a Basilea il 22 marzo 1989<br>Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990<br>Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 6 ottobre 2022)
+(Stato 1° gennaio 2025)
 
 *Preambolo*
 
@@ -618,6 +618,12 @@ Allegato II
     - – fluoruro di polivinile (PVF)
     - – polifluoruro di vinilidene (PVDF)
 - – Miscugli di rifiuti di plastica costituiti da polietilene (PE), polipropilene (PP) e/o polietilene tereftalato (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente[^12] e in modo ecologicamente razionale e sia quasi esente da contaminazione, e di altri tipi di rifiuti[^13].
+- Y49[^14]<sup>,</sup>[^15] Rifiuti di apparecchiature elettriche ed elettroniche:
+- – rifiuti di apparecchiature elettriche ed elettroniche
+  - – che non contengono né sono contaminati da costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III, e
+  - – in cui nessun componente (ad esempio determinate piastre di circuiti, determinati dispositivi di visualizzazione) contiene o è contaminato da costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III
+- – componenti di scarto di apparecchiature elettriche ed elettroniche (ad esempio determinate piastre di circuiti, determinati dispositivi di visualizzazione) che non contengono né sono contaminati da costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III, a meno che non rientrino in un’altra voce dell’allegato II o in una voce dell’allegato IX
+- – rifiuti risultanti dal trattamento di rifiuti di apparecchiature elettriche ed elettroniche o componenti di scarto di apparecchiature elettriche ed elettroniche (ad esempio frazioni derivanti dalla frantumazione o dallo smantellamento) che non contengono né sono contaminati da costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III, a meno che non rientrino in un’altra voce dell’allegato II o in una voce dell’allegato IX.
 
 Allegato III
 
@@ -856,11 +862,26 @@ I rifiuti che figurano nel presente allegato sono considerati rifiuti pericolosi
 - A1120 Fanghi, esclusi quelli anodici, prodotti dai sistemi di purificazione elettrolitica in processi di elettroraffinazione ed estrazione per via elettrolitica del rame
 - A1130 Reattivi d’attacco chimico esausti contenenti rame disciolto
 - A1140 Rifiuti di catalizzatori di cloruro di rame e cianuro di rame
-- A1150 Ceneri di metalli preziosi prodotte dall’incenerimento di circuiti stampati non inclusi nell’elenco B[^14]
+- A1150 Ceneri di metalli preziosi prodotte dall’incenerimento di circuiti stampati non inclusi nell’elenco B[^16]
 - A1160 Batterie piombo/acido in pezzi o rottami
 - A1170 Batterie non assortite, esclusi i miscugli di batterie inclusi soltanto nell’elenco B. Batterie non incluse nell’elenco B che contengono sostanze di cui all’allegato 1 in quantità tale da renderle pericolose
-- A1180 Rifiuti di dispositivi elettrici o elettronici o rottami[^15] che contengono elementi quali accumulatori e batterie incluse nell’elenco A, commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri rivestiti e condensatori di PCB, o contaminati da elementi riportati nell’allegato I (ad esempio cadmio, mercurio, piombo, difenile policlorato) in misura tale da acquisire una delle caratteristiche di cui all’allegato III (cfr. la voce corrispondente nell’elenco B [B1110])[^16]
-- A1190 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante materia plastica contenenti o contaminati con catrame, PCB[^17], piombo, cadmio, altri composti organoalogenati o altri costituenti dell’allegato I in una misura tale da presentare le caratteristiche dell’allegato III.
+- A1180[^17] Rifiuti di dispositivi elettrici o elettronici o rottami[^18] che contengono elementi quali accumulatori e batterie incluse nell’elenco A, commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri rivestiti e condensatori di PCB, o contaminati da elementi riportati nell’allegato I (ad esempio cadmio, mercurio, piombo, difenile policlorato) in proporzione tale da acquisire una delle caratteristiche di cui all’allegato III (cfr. la voce corrispondente nell’elenco B [B1110])[^19]
+- A1181[^20] Rifiuti di apparecchiature elettriche ed elettroniche (cfr. la voce corrispondente Y49 dell’allegato II)[^21]:
+- – rifiuti di apparecchiature elettriche ed elettroniche
+  - – contenenti o contaminati da cadmio, piombo, mercurio, composti organici alogenati o altri costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III, oppure
+  - –
+    con un componente che contiene o è contaminato da costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III, compresi, a titolo esemplificativo ma non esaustivo, i seguenti componenti:
+    - – vetri di tubi a raggi catodici inclusi nell’elenco A
+    - – accumulatori o batterie incluse nell’elenco A
+    - – interruttori, lampade, tubi fluorescenti o unità di retroilluminazione di un dispositivo di visualizzazione contenenti mercurio
+    - – condensatori contenenti PCB
+    - – componenti contenenti amianto
+    - – determinate piastre di circuiti
+    - – determinati dispositivi di visualizzazione
+    - – determinati componenti in plastica contenenti un ritardante di fiamma bromurato
+- – componenti di scarto di apparecchiature elettriche ed elettroniche contenenti o contaminati da costituenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III, a meno che non rientrino in un’altra voce dell’elenco A
+- – rifiuti risultanti dal trattamento di rifiuti di apparecchiature elettriche ed elettroniche o componenti di scarto di apparecchiature elettriche ed elettroniche contenenti o contaminati da componenti di cui all’allegato I in proporzione tale da presentare una caratteristica di pericolo di cui all’allegato III (ad esempio frazioni derivanti dalla frantumazione o dallo smantellamento), a meno che non rientrino in un’altra voce dell’elenco A
+- A1190 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante materia plastica contenenti o contaminati con catrame, PCB[^22], piombo, cadmio, altri composti organoalogenati o altri costituenti dell’allegato I in una misura tale da presentare le caratteristiche dell’allegato III.
 
 ## A2Rifiuti contenenti prevalentemente composti inorganici, che possono a loro volta contenere metalli e composti organici
 
@@ -890,17 +911,17 @@ I rifiuti che figurano nel presente allegato sono considerati rifiuti pericolosi
 - A3150 Rifiuti di solventi organici alogenati
 - A3160 Residui alogenati e non alogenati della distillazione non acquosa proveniente da operazioni di recupero di solventi organici
 - A3170 Rifiuti della produzione di idrocarburi alifatici alogenati (quali clorometani, dicloroetano, cloruro di vinile, cloruro di vinilidene, cloruro di allile e epicloridrina)
-- A3180 Rifiuti, sostanze e articoli contenenti, consistenti di o contaminati da: policlorodifenili (PCB), policlorotrifenili (PCT), policlorato naftalene PCN) o polibromodifenili (PBB), o qualsiasi altro polibrominato analogo a questi composti, con una concentrazione pari o superiore a 50 mg/kg[^18]
+- A3180 Rifiuti, sostanze e articoli contenenti, consistenti di o contaminati da: policlorodifenili (PCB), policlorotrifenili (PCT), policlorato naftalene PCN) o polibromodifenili (PBB), o qualsiasi altro polibrominato analogo a questi composti, con una concentrazione pari o superiore a 50 mg/kg[^23]
 - A3190 Rifiuti di residui catramosi (esclusi i cementi asfaltici) provenienti dai trattamenti di raffinazione, distillazione o pirolisi di materiali organici
 - A3200 Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e manutenzione di strade contenenti catrame (cfr. la voce corrispondente nell’elenco B [B2130])
-- A3210[^19] Rifiuti di plastica, compresi miscugli di tali rifiuti, che contengono o che sono contaminati da componenti che figurano nell’allegato I in proporzione tale che presentano una delle caratteristiche di pericolo di cui all’allegato III (cfr. le rubriche connesse Y48 di cui all’allegato II e B3011 dell’elenco B)
+- A3210[^24] Rifiuti di plastica, compresi miscugli di tali rifiuti, che contengono o che sono contaminati da componenti che figurano nell’allegato I in proporzione tale che presentano una delle caratteristiche di pericolo di cui all’allegato III (cfr. le rubriche connesse Y48 di cui all’allegato II e B3011 dell’elenco B)
 
 ## A4Rifiuti che possono contenere composti sia organici che inorganici
 
 - A4010 Rifiuti derivanti da produzione, preparazione e utilizzo di prodotti farmaceutici ad esclusione di quelli riportati nell’elenco B
 - A4020 Rifiuti clinici o analoghi; ovvero rifiuti che derivano da attività sanitarie, di assistenza, odontoiatriche, veterinarie o simili, e rifiuti prodotti negli ospedali o in altre strutture durante le visite o il trattamento di pazienti, o nell’ambito di progetti di ricerca
-- A4030 Rifiuti derivanti della produzione, formulazione e utilizzazione di biocidi e fitofarmaci, compresi i rifiuti di antiparassitari e diserbanti che non sono conformi alle specificazioni, scaduti[^20] o non più idonei alla loro funzione originaria
-- A4040 Rifiuti provenienti dalla manifattura, formulazione e uso di sostanze chimiche per la conservazione del legno[^21]
+- A4030 Rifiuti derivanti della produzione, formulazione e utilizzazione di biocidi e fitofarmaci, compresi i rifiuti di antiparassitari e diserbanti che non sono conformi alle specificazioni, scaduti[^25] o non più idonei alla loro funzione originaria
+- A4040 Rifiuti provenienti dalla manifattura, formulazione e uso di sostanze chimiche per la conservazione del legno[^26]
 - A4050
   Rifiuti che contengono, consistono di o sono contaminati da:
   - – cianuri inorganici, eccetto i residui di metalli preziosi in forma solida contenenti tracce di cianuri inorganici
@@ -916,7 +937,7 @@ I rifiuti che figurano nel presente allegato sono considerati rifiuti pericolosi
   - – qualsiasi prodotto della famiglia delle policlorodibenzo-p-diossine
 - A4120 Rifiuti che contengono, consistono o sono contaminati da perossidi
 - A4130 Rifiuti di contenitori e imballaggi contenenti sostanze di cui all’allegato I in concentrazioni sufficienti da presentare le caratteristiche di rischio di cui all’allegato III
-- A4140 Rifiuti che consistono di o che contengono sostanze chimiche che non corrispondono alle specificazioni o scadute[^22] corrispondenti alle categorie riportate nell’allegato I e aventi le caratteristiche di rischio di cui all’allegato III
+- A4140 Rifiuti che consistono di o che contengono sostanze chimiche che non corrispondono alle specificazioni o scadute[^27] corrispondenti alle categorie riportate nell’allegato I e aventi le caratteristiche di rischio di cui all’allegato III
 - A4150 Rifiuti di sostanze chimiche che risultano da attività di ricerca e di sviluppo o di insegnamento non identificate e/o nuove e di cui non sono noti gli effetti sulla salute dell’uomo e/o sull’ambiente
 - A4160 Carbone attivo esausto non riportato nell’elenco B (cfr. la voce corrispondente nell’elenco B [B2060])
 
@@ -963,10 +984,10 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
 - B1030 Residui contenenti metalli refratari
 - B1031 Rifiuti di molibdeno, tungsteno, titanio, tantalio, niobio e renio e delle loro leghe sotto forma metallica dispersibile (polvere metallica), esclusi quelli specificatamente inclusi nell'elenco A, alla voce A1050 Fanghi da galvanizzazione
 - B1040 Rottami provenienti da centrali elettriche non contaminati da oli lubrificanti, PCB o PCT in misura tale da renderli pericolosi
-- B1050 Miscele di metalli non ferrosi, rottami in frazioni pesanti, non contenenti materiali di cui all’allegato I in concentrazioni sufficienti da acquisire le caratteristiche di cui all’allegato III[^23]
+- B1050 Miscele di metalli non ferrosi, rottami in frazioni pesanti, non contenenti materiali di cui all’allegato I in concentrazioni sufficienti da acquisire le caratteristiche di cui all’allegato III[^28]
 - B1060 Rifiuti di selenio e tellurio in forma elementare metallica, polvere compresa
 - B1070 Rifiuti di rame e leghe di rame in forma dispersibile, a meno che non contengano componenti di cui all’allegato I in misura tale da presentare le caratteristiche di cui all’allegato III
-- B1080 Ceneri e residui di zinco compresi i residui di leghe di zinco in forma dispersibile, a meno che non contengano componenti di cui all’allegato I in concentrazione tale da acquisire le caratteristiche di cui all’allegato III[^24]
+- B1080 Ceneri e residui di zinco compresi i residui di leghe di zinco in forma dispersibile, a meno che non contengano componenti di cui all’allegato I in concentrazione tale da acquisire le caratteristiche di cui all’allegato III[^29]
 - B1090 Rifiuti di batterie conformi a determinate specificazioni, escluse quelle contenenti piombo, cadmio o mercurio
 - B1100
   Rifiuti contenenti metalli derivati dalla fonderia, fusione e raffinazione di metalli:
@@ -983,10 +1004,6 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
   - – Rifiuti di rivestimenti refrattari, compresi i crogioli, derivanti dalla fusione del rame
   - – Scorie della lavorazione dei metalli preziosi per ulteriori raffinazioni
   - – Tantalio contenente scorie di stagno con un tenore di stagno inferiore allo 0,5 %
-- B1110 Assemblaggi elettrici ed elettronici
-  - – Rifiuti provenienti da assemblaggi elettrici costituiti unicamente da metalli o leghe
-  - – Rifiuti o rottami[^25] di assemblaggi elettrici o elettronici (comprese le lastre di circuiti stampati) che non contengono componenti quali accumulatori e altre batterie riportate nell’elenco A, commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi e condensatori di PCB, o non contaminati da sostanze di cui all’allegato I (ad esempio cadmio, mercurio, piombo, difenile policlorato) o da cui tali sostanze sono state eliminate in misura tale che essi non presentano alcuna delle caratteristiche di cui all’allegato III (cfr. la voce corrispondente nell’elenco A [A1180])
-  - – Assemblaggi elettrici ed elettronici (compresi i circuiti stampati, i componenti elettronici ed i cavi) destinati al riutilizzo diretto[^26] e non al riciclaggio o all’eliminazione definitiva[^27]
 - B1115 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante materia plastica non figuranti nella voce A[A1190], esclusi quelli destinati alle operazioni di cui all’allegato IV A o a qualsiasi altra operazione di smaltimento comportante, in una qualsiasi sua fase, un processo termico non controllato, come l’incinerazione all’aria aperta.
 - B1120 Catalizzatori esausti, esclusi i liquidi utilizzati come catalizzatori, contenenti uno dei seguenti elementi:
 
@@ -1052,15 +1069,15 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
 - B2100 Rifiuti di idrossido di alluminio, rifiuti di allumina e residui della produzione di allumina, tranne quando questi materiali sono utilizzati per processi di depurazione del gas, flocculazione o filtrazione
 - B2110 Residui di bauxite («fango rosso») (pH moderato inferiore a 11,5)
 - B2120 Soluzioni acide o basiche con pH superiore a 2 e inferiore a 11,5, non corrosive o altrimenti pericolose (cfr. la voce corrispondente nell’elenco A [A4090])
-- B2130 Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e la manutenzione delle strade che non contengono catrame[^28] (cfr. la voce corrispondente nell’elenco A [A3200])
+- B2130 Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e la manutenzione delle strade che non contengono catrame[^30] (cfr. la voce corrispondente nell’elenco A [A3200])
 
 ## B3Rifiuti contenenti principalmente costituenti organici che possono a loro volta contenere metalli o composti inorganici
 
-- [tab] B3010[^29] Rifiuti solidi in plastica
+- [tab] B3010[^31] Rifiuti solidi in plastica
 -
   I seguenti materiali di plastica o misto plastica, purché non siano mescolati con altri rifiuti e preparati conformemente a determinate specificazioni:
   - –
-    Rottami di plastica composti di polimeri e di copolimeri non alogenati, comprendenti (ma non limitati a)[^30]:
+    Rottami di plastica composti di polimeri e di copolimeri non alogenati, comprendenti (ma non limitati a)[^32]:
     - – etilene
     - – stirolo
     - – polipropilene
@@ -1090,18 +1107,18 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
     - – resine alchilidiche
     - – poliammidi
   - –
-    I seguenti rifiuti contenenti polimeri fluorurati[^31]:
+    I seguenti rifiuti contenenti polimeri fluorurati[^33]:
     - – perfluoroetilene/propilene (FEP)
     - – perfluoroalcossi alcano
     - – tetrafluoroetilene/perfluorviniletere (PFA)
     - – tetrafluoroetilene/perfluormetilviniletere (MFA)
     - – fluoruro di polivinile (PVF)
     - – polifluoruro di vinilidene (PVDF)
-- B3011[^32] Rifiuti di plastica (cfr. le rubriche connesse Y48 dell’allegato II e A3210 dell’elenco A):
+- B3011[^34] Rifiuti di plastica (cfr. le rubriche connesse Y48 dell’allegato II e A3210 dell’elenco A):
 - –
-  I rifiuti di plastica di seguito elencati, a condizione che siano destinati a essere riciclati[^33] in modo ecologicamente razionale e siano quasi incontaminati e da altri tipi di rifiuti[^34]:
+  I rifiuti di plastica di seguito elencati, a condizione che siano destinati a essere riciclati[^35] in modo ecologicamente razionale e siano quasi incontaminati e da altri tipi di rifiuti[^36]:
   - –
-    Rifiuti di plastica costituiti quasi esclusivamente[^35] da un polimero non alogenato, comprendenti (ma non limitati a) i polimeri seguenti:
+    Rifiuti di plastica costituiti quasi esclusivamente[^37] da un polimero non alogenato, comprendenti (ma non limitati a) i polimeri seguenti:
     - – polietilene (PE)
     - – polipropilene (PP)
     - – polistirene (PS)
@@ -1110,14 +1127,14 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
     - – policarbonati (PC)
     - – polieteri
   - –
-    Rifiuti di plastica costituiti quasi esclusivamente[^36] da una resina o da un prodotto di condensazione induriti, comprendenti (ma non limitati a) le resine seguenti:
+    Rifiuti di plastica costituiti quasi esclusivamente[^38] da una resina o da un prodotto di condensazione induriti, comprendenti (ma non limitati a) le resine seguenti:
     - – resine ureiche di formaldeide
     - – resine fenoliche di formaldeide
     - – resine melaminiche di formaldeide
     - – resine epossidiche
     - – resine alchidiche
   - –
-    Rifiuti di plastica costituiti quasi esclusivamente[^37] da uno dei polimeri fluorati seguenti[^38]:
+    Rifiuti di plastica costituiti quasi esclusivamente[^39] da uno dei polimeri fluorati seguenti[^40]:
     - – perfluoroetilene/propilene (FEP)
     - –
       perfluoroalcossi alcani:
@@ -1125,7 +1142,7 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
       - – tetrafluoroetilene/perfluormetilviniletere (MFA)
     - – fluoruro di polivinile (PVF)
     - – polifluoruro di vinilidene (PVDF)
-- – Miscugli di rifiuti di plastica costituiti da polietilene (PE), polipropilene (PP) e/o tereftalato di polietilene (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente[^39] e in modo ecologicamente razionale e sia quasi esente da contaminazione e da altri tipi di rifiuti[^40].
+- – Miscugli di rifiuti di plastica costituiti da polietilene (PE), polipropilene (PP) e/o tereftalato di polietilene (PET), a condizione che ciascuno dei loro componenti sia destinato a essere riciclato separatamente[^41] e in modo ecologicamente razionale e sia quasi esente da contaminazione e da altri tipi di rifiuti[^42].
 - B3020 Rifiuti di carta, cartone e prodotti di carta
 -
   I seguenti materiali purché non mescolati con rifiuti pericolosi:
@@ -1207,7 +1224,6 @@ I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso 
 
 - B4010 Rifiuti che consistono principalmente di idropitture e pitture a base di lattice, inchiostri e vernici indurite non contenenti solventi organici, metalli pesanti o biocidi in misura tale da renderli pericolosi (cfr. la voce corrispondente nell’elenco A [A4070])
 - B4020 Rifiuti derivanti dalla produzione, preparazione e uso di resine, latex, plastificanti, colle/adesivi non inclusi nell’elenco A, liberi da solventi e altri agenti inquinanti in misura tale da non presentare le caratteristiche di cui all’allegato III, ad esempio prodotti a base di acqua o colle a base di amido di caseina, destrina, eteri di cellulosa, alcool polivinilici (cfr. la voce corrispondente nell’elenco A [A3050])
-- B4030 Macchine fotografiche monouso, con batterie non incluse nell’elenco A
 
 Campo d’applicazione il 6 ottobre 2022
 
@@ -1431,30 +1447,32 @@ Campo d’applicazione il 6 ottobre 2022
 [^11]: Esclusi i rifiuti prodotti dopo la fase di consumo.
 [^12]: Riciclaggio/recupero di sostanze organiche non utilizzate come solventi (operazione R3 della parte B dell’all. IV) con preselezione e, se necessario, stoccaggio temporaneo limitato a un solo caso, a condizione che sia seguito dall’operazione R3 e attestato da una documentazione contrattuale o ufficiale adeguata.
 [^13]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esente da contaminazione e da altri tipi di rifiuti».
-[^14]: Si noti che la voce corrispondente nell’elenco B (1160) non specifica eccezioni.
-[^15]: Questa voce non include rottami di assemblaggi provenienti dalle centrali elettriche.
-[^16]: I PCB presentano un livello di concentrazione pari o superiore a 50 mg/kg.
-[^17]: Concentrazioni di PCB uguali o superiori a 50 mg/kg.
-[^18]: Il livello di 50 mg/kg è considerato, a livello internazionale, come un indicatore pratico per tutti i rifiuti. Tuttavia, molti Paesi hanno fissato livelli normativi inferiori per determinati tipi di rifiuti (ad esempio 20 mg/kg).
-[^19]: Questa rubrica ha effetto dal 1° gen. 2021.
-[^20]: «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
-[^21]: Questa voce non include il legno trattato con prodotti chimici di conservazione.
-[^22]: «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
-[^23]: Si noti che anche laddove si registri inizialmente un basso livello di contaminazione con i materiali inclusi nell’allegato I, i trattamenti successivi, incluso il riciclaggio, possono determinare la separazione di frazioni che presentano concentrazioni significativamente superiori a quelle dei materiali citati.
-[^24]: La classificazione delle ceneri di zinco è attualmente allo studio ed esiste una raccomandazione della Conferenza delle Nazioni Unite per il commercio e lo sviluppo (UNCTAD) secondo cui le ceneri di zinco non dovrebbero essere considerate pericolose.
-[^25]: Questa voce non include rottami provenienti dalle centrali elettriche.
-[^26]: «Riutilizzo» può indicare la riparazione, la ristrutturazione o il miglioramento, ma non un riassemblaggio di grande portata.
-[^27]: In alcuni Paesi, tali materiali destinati al riutilizzo diretto non sono considerati rifiuti.
-[^28]: La concentrazione di benzo[a]pirene non dovrebbe essere uguale o superiore a 50 mg/kg.
-[^29]: La rubrica B3010 é applicabile fino al 31 dic. 2020. La rubrica B3011 entra in vigore il 1° gen. 2021.
-[^30]: È inteso che tali residui sono completamente polimerizzati.
-[^31]: – I rifiuti di consumo sono esclusi da questa voce – I rifiuti non devono essere mescolati – Devono essere tenuti in considerazione i problemi che risultano dalle pratiche di incinerazione all’aperto.
-[^32]: Questa rubrica entra in vigore il 1° gen. 2021. La rubrica B3010 é applicabile fino al 31 dic. 2020.
-[^33]: Riciclaggio/recupero di sostanze organiche non utilizzate come solventi (operazione R3 della parte B dell’all. IV) o, se necessario, stoccaggio temporaneo limitato a un solo caso, a condizione che sia seguito dall’operazione R3 e attestato da una documentazione contrattuale o ufficiale adeguata.
-[^34]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esente da contaminazione e da altri tipi di rifiuti».
-[^35]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esclusivamente».
-[^36]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esclusivamente».
+[^14]: Questa voce ha effetto dal 1° gen. 2025.
+[^15]: Cfr. la voce correlata A1181 dell’elenco A dell’all. VIII.
+[^16]: Si noti che la voce corrispondente nell’elenco B (1160) non specifica eccezioni.
+[^17]: La voce A1180 è applicabile fino al 31 dicembre 2024.
+[^18]: Questa voce non include rottami di assemblaggi provenienti dalle centrali elettriche.
+[^19]: I PCB presentano un livello di concentrazione pari o superiore a 50 mg/kg.
+[^20]: Questa voce ha effetto dal 1° gen. 2025.
+[^21]: Presenza di PCB o PBB in una concentrazione pari o superiore a 50 mg/kg in un’apparecchiatura, in un componente o in rifiuti derivanti dalla lavorazione di rifiuti di apparecchiature elettriche ed elettroniche o di componenti di rifiuti di apparecchiature elettriche ed elettroniche.
+[^22]: Concentrazioni di PCB uguali o superiori a 50 mg/kg.
+[^23]: Il livello di 50 mg/kg è considerato, a livello internazionale, come un indicatore pratico per tutti i rifiuti. Tuttavia, molti Paesi hanno fissato livelli normativi inferiori per determinati tipi di rifiuti (ad esempio 20 mg/kg).
+[^24]: Questa rubrica ha effetto dal 1° gen. 2021.
+[^25]: «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
+[^26]: Questa voce non include il legno trattato con prodotti chimici di conservazione.
+[^27]: «Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
+[^28]: Si noti che anche laddove si registri inizialmente un basso livello di contaminazione con i materiali inclusi nell’allegato I, i trattamenti successivi, incluso il riciclaggio, possono determinare la separazione di frazioni che presentano concentrazioni significativamente superiori a quelle dei materiali citati.
+[^29]: La classificazione delle ceneri di zinco è attualmente allo studio ed esiste una raccomandazione della Conferenza delle Nazioni Unite per il commercio e lo sviluppo (UNCTAD) secondo cui le ceneri di zinco non dovrebbero essere considerate pericolose.
+[^30]: La concentrazione di benzo[a]pirene non dovrebbe essere uguale o superiore a 50 mg/kg.
+[^31]: La rubrica B3010 é applicabile fino al 31 dic. 2020. La rubrica B3011 entra in vigore il 1° gen. 2021.
+[^32]: È inteso che tali residui sono completamente polimerizzati.
+[^33]: – I rifiuti di consumo sono esclusi da questa voce – I rifiuti non devono essere mescolati – Devono essere tenuti in considerazione i problemi che risultano dalle pratiche di incinerazione all’aperto.
+[^34]: Questa rubrica entra in vigore il 1° gen. 2021. La rubrica B3010 é applicabile fino al 31 dic. 2020.
+[^35]: Riciclaggio/recupero di sostanze organiche non utilizzate come solventi (operazione R3 della parte B dell’all. IV) o, se necessario, stoccaggio temporaneo limitato a un solo caso, a condizione che sia seguito dall’operazione R3 e attestato da una documentazione contrattuale o ufficiale adeguata.
+[^36]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esente da contaminazione e da altri tipi di rifiuti».
 [^37]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esclusivamente».
-[^38]: Esclusi i rifiuti prodotti dopo la fase di consumo.
-[^39]: Riciclaggio/recupero di sostanze organiche non utilizzate come solventi (operazione R3 della parte B dell’all. IV) con preselezione e, se necessario, stoccaggio temporaneo limitato a un solo caso, a condizione che sia seguito dall’operazione R3 e attestato da una documentazione contrattuale o ufficiale adeguata.
-[^40]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esente da contaminazione e da altri tipi di rifiuti».
+[^38]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esclusivamente».
+[^39]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esclusivamente».
+[^40]: Esclusi i rifiuti prodotti dopo la fase di consumo.
+[^41]: Riciclaggio/recupero di sostanze organiche non utilizzate come solventi (operazione R3 della parte B dell’all. IV) con preselezione e, se necessario, stoccaggio temporaneo limitato a un solo caso, a condizione che sia seguito dall’operazione R3 e attestato da una documentazione contrattuale o ufficiale adeguata.
+[^42]: Le specificazioni internazionali e nazionali possono offrire un punto di riferimento per l’interpretazione dell’espressione «quasi esente da contaminazione e da altri tipi di rifiuti».

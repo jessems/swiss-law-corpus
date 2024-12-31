@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2022-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20221006/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20221006-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 31 janvier 1990
 
 Entrée en vigueur pour la Suisse le 5 mai 1992
 
-(État le 6 octobre 2022)
+(État le 1<sup>er</sup> janvier 2025)
 
 *Préambule*
 
@@ -604,6 +604,12 @@ Annexe II
     - – Fluorure de polyvinyle (PVF)
     - – Fluorure de polyvinylidène (PVDF)
 - – Mélanges de déchets plastiques constitués de polyéthylène (PE), polypropylène (PP) et/ou téréphtalate de polyéthylène (PET), à condition que chacun de leurs constituants soit destiné à être recyclé séparément[^14] et d’une manière écologiquement rationnelle et soit presque exempt de contamination et d’autres types de déchets[^15].
+- Y49[^16]<sup>,</sup>[^17] Déchets d’équipements électriques et électroniques:
+- – Déchets d’équipements électriques et électroniques
+  - – Ne contenant pas d’éléments inscrits à l’Annexe I ni contaminés par de tels éléments dans des proportions telles que le déchet présente une des caractéristiques de danger énumérées dans l’Annexe III, et
+  - – Dont aucun des composants (par exemple, certains circuits imprimés, certains dispositifs d’affichage) ne contient des éléments inscrits à l’Annexe I ni n’est contaminé par de tels éléments, dans des proportions telles que le composant présente une des caractéristiques de danger énumérées dans l’Annexe III
+- – Constituants de déchets d’équipements électriques et électroniques (par exemple, certains circuits imprimés, certains dispositifs d’affichage) ne contenant pas d’éléments inscrits à l’Annexe I ni contaminés par de tels éléments dans des proportions telles qu’ils présentent une des caractéristiques de danger énumérées dans l’Annexe III, sauf s’ils sont couverts par une autre rubrique de l’Annexe II ou par une rubrique de l’Annexe IX
+- – Déchets provenant du traitement de déchets d’équipements électriques et électroniques ou de constituants de déchets d’équipements électriques et électroniques (par exemple, fractions provenant du déchiquetage ou du démontage) et ne contenant pas d’éléments inscrits à l’Annexe I ni contaminés par de tels éléments dans des proportions telles qu’ils présentent une des caractéristiques de danger énumérées dans l’Annexe III, sauf s’ils sont couverts par une autre rubrique de l’Annexe II ou par une rubrique de l’Annexe IX.
 
 Annexe III
 
@@ -629,7 +635,7 @@ Annexe III
 
 # Épreuves
 
-Les dangers que certains types de déchets sont susceptibles de présenter ne sont pas encore bien connus; il n’existe pas d’épreuves d’appréciation quantitative de ces dangers. Des recherches plus approfondies sont nécessaires afin d’élaborer les moyens de caractériser les dangers que ces types de déchets peuvent présenter pour l’homme ou l’environnement. Des épreuves normalisées ont été mises au point pour des substances et matières pures. De nombreux pays membres ont élaboré des tests nationaux que l’on peut appliquer aux matières destinées à être éliminées par les opérations figurant à l’annexe I[^16] à la Convention en vue de décider si ces matières présentent une quelconque des caractéristiques énumérées dans la présente Annexe.
+Les dangers que certains types de déchets sont susceptibles de présenter ne sont pas encore bien connus; il n’existe pas d’épreuves d’appréciation quantitative de ces dangers. Des recherches plus approfondies sont nécessaires afin d’élaborer les moyens de caractériser les dangers que ces types de déchets peuvent présenter pour l’homme ou l’environnement. Des épreuves normalisées ont été mises au point pour des substances et matières pures. De nombreux pays membres ont élaboré des tests nationaux que l’on peut appliquer aux matières destinées à être éliminées par les opérations figurant à l’annexe I[^18] à la Convention en vue de décider si ces matières présentent une quelconque des caractéristiques énumérées dans la présente Annexe.
 
 Annexe IV
 
@@ -845,11 +851,26 @@ Les déchets qui figurent dans la présente annexe sont considérés comme des d
 - A1120 Boues résiduaires, à l’exception des boues anodiques, provenant des systèmes de purification de l’électrolyte dans les opérations d’affinage électrolytique et d’électrorécupération du cuivre
 - A1130 Solutions de décapage contenant du cuivre dissout
 - A1140 Catalyseurs usagés à base de chlorure de cuivre et de cyanure de cuivre
-- A1150 Cendres de métaux précieux provenant de l’incinération de circuits imprimés ne figurant pas sur la liste B[^17]
+- A1150 Cendres de métaux précieux provenant de l’incinération de circuits imprimés ne figurant pas sur la liste B[^19]
 - A1160 Déchets d’accumulateurs électriques au plomb et à l’acide, entiers ou concassés
 - A1170 Accumulateurs électriques et piles usagés non triés, à l’exception des mélanges ne contenant que des accumulateurs électriques et piles usagés figurant sur la liste B. Accumulateurs électriques et piles usagés ne figurant pas sur la liste B et contenant des constituants mentionnés à l’annexe I dans une proportion qui les rend dangereux
-- A1180 Assemblages électriques et électroniques usagés ou sous forme de débris[^18] contenant des éléments tels que les accumulateurs et autres piles figurant sur la liste A, les interrupteurs à mercure, les verres provenant de tubes cathodiques, les autres verres activés, les condensateurs à PCB, ou contaminés par les constituants figurant à l’annexe I (comme le cadmium, le mercure, le plomb, les diphényles polychlorés, etc.) dans une proportion telle qu’ils présentent l’une des caractéristiques de danger énumérées à l’annexe III [voir rubrique correspondante de la liste B (B1110)][^19]
-- A1190 Déchets de câbles métalliques revêtus de matières plastiques ou isolés par des matières plastiques, ou contaminés par du goudron, des PCB[^20], du plomb, du cadmium, d’autres composés organohalogénés ou d’autres constituants de l’Annexe I au point de présenter les caractéristiques de l’Annexe III
+- A1180[^20] Assemblages électriques et électroniques usagés ou sous forme de débris[^21] contenant des éléments tels que les accumulateurs et autres piles figurant sur la liste A, les interrupteurs à mercure, les verres provenant de tubes cathodiques, les autres verres activés, les condensateurs à PCB, ou contaminés par les constituants figurant à l’annexe I (comme le cadmium, le mercure, le plomb, les diphényles polychlorés, etc.) dans une proportion telle qu’ils présentent l’une des caractéristiques de danger énumérées à l’annexe III [voir rubrique correspondante de la liste B (B1110)][^22]
+- A1181[^23] Déchets d’équipements électriques et électroniques (voir la rubrique correspondante Y49 dans l’Annexe II)[^24]:
+- – Déchets d’équipements électriques et électroniques
+  - – Contenant du cadmium, du plomb, du mercure, des composés organohalogénés ou d’autres éléments inscrits à l’Annexe I, ou contaminés par de tels éléments dans des proportions telles que le déchet présente une des caractéristiques de danger énumérées dans l’Annexe III, ou
+  - –
+    Dotés d’un composant contenant des éléments inscrits à l’Annexe I ou contaminé par de tels éléments dans des proportions telles que le composant présente une des caractéristiques de danger énumérées dans l’Annexe III, notamment les composants ci-après:
+    - – Verre de tube cathodique figurant sur la liste A
+    - – Accumulateur ou pile figurant sur la liste A
+    - – Interrupteur, lampe, tube fluorescent ou dispositif d’affichage à rétro-éclairage contenant du mercure
+    - – Condensateur contenant des PCB
+    - – Composant contenant de l’amiante
+    - – Certains circuits imprimés
+    - – Certains dispositifs d’affichage
+    - – Certains composants plastiques contenant un retardateur de flamme bromé
+- – Constituants de déchets d’équipements électriques et électroniques contenant des éléments inscrits à l’Annexe I ou contaminés par de tels éléments dans des proportions telles qu’ils présentent une des caractéristiques de danger énumérées dans l’Annexe III, sauf s’ils sont couverts par une autre rubrique figurant sur la liste A
+- – Déchets provenant du traitement de déchets d’équipements électriques et électroniques ou de constituants de déchets d’équipements électriques et électroniques et contenant des éléments inscrits à l’Annexe I ou contaminés par de tels éléments dans des proportions telles qu’ils présentent une des caractéristiques de danger énumérées dans l’Annexe III (par exemple, fractions provenant du déchiquetage ou du démontage), sauf s’ils sont couverts par une autre rubrique figurant sur la liste A
+- A1190 Déchets de câbles métalliques revêtus de matières plastiques ou isolés par des matières plastiques, ou contaminés par du goudron, des PCB[^25], du plomb, du cadmium, d’autres composés organohalogénés ou d’autres constituants de l’Annexe I au point de présenter les caractéristiques de l’Annexe III
 
 ## A2Déchets ayant principalement des constituants inorganiques qui pourraient contenir des métaux et des matières organiques
 
@@ -879,17 +900,17 @@ Les déchets qui figurent dans la présente annexe sont considérés comme des d
 - A3150 Déchets de solvants organiques halogénés
 - A3160 Résidus de distillation non-aqueux, halogénés ou non-halogénés, issus d’opérations de récupération de solvants organiques
 - A3170 Déchets provenant de la production d’hydrocarbures aliphatiques halogénés (tels que le chlorométhane, le dichloréthane, le chlorure de vinyle, le chlorure de vinylidène, le chlorure d’allyle et l’épichlorhydrine)
-- A3180 Déchets, substances et articles contenant, consistant en, ou contaminés par des biphényles polychlorés (PCB), des terphényles polychlorés (PCT), du naphtalène polychloré (PCN) ou des biphényles polybromés (PBB), y compris tout composé polybromé analogue ayant une concentration égale ou supérieure à 50 mg/kg[^21]
+- A3180 Déchets, substances et articles contenant, consistant en, ou contaminés par des biphényles polychlorés (PCB), des terphényles polychlorés (PCT), du naphtalène polychloré (PCN) ou des biphényles polybromés (PBB), y compris tout composé polybromé analogue ayant une concentration égale ou supérieure à 50 mg/kg[^26]
 - A3190 Déchets bitumineux (à l’exclusion des ciments asphaltiques) provenant du raffinage, de la distillation et de tout traitement pyrolitique de matières organiques
 - A3200 Enrobés contenant du goudron et provenant de la construction et de l’entretien des routes (voir rubrique correspondante de la liste B - B2130)
-- A3210[^22] Déchets plastiques, y compris les mélanges de tels déchets, contenant, ou contaminés par, des constituants figurant à l’annexe I dans une proportion telle qu’ils présentent l’une des caractéristiques de danger énumérées à l’annexe III (voir les rubriques connexes Y48 de l’annexe II et B3011 de la liste B).
+- A3210[^27] Déchets plastiques, y compris les mélanges de tels déchets, contenant, ou contaminés par, des constituants figurant à l’annexe I dans une proportion telle qu’ils présentent l’une des caractéristiques de danger énumérées à l’annexe III (voir les rubriques connexes Y48 de l’annexe II et B3011 de la liste B).
 
 ## A4Déchets pouvant contenir des constituants inorganiques ou organiques
 
 - A4010 Déchets issus de la production, de la préparation et de l’utilisation de produits pharmaceutiques, à l’exception de ceux figurant sur la liste B
 - A4020 Déchets hospitaliers et apparentés, c’est-à-dire déchets provenant des soins médicaux, infirmiers, dentaires, vétérinaires ou autres pratiques analogues, et déchets produits dans les hôpitaux ou autres établissements apparentés lors de l’examen ou du traitement des patients ou lors des travaux de recherche
-- A4030 Déchets issus de la production, de la préparation et de l’utilisation de biocides et de produits phytopharmaceutiques, y compris les déchets de pesticides et d’herbicides non conformes aux spécifications, périmés[^23] ou impropres à l’usage initialement prévu
-- A4040 Déchets issus de la fabrication, de la préparation et de l’utilisation de produits chimiques destinés à la préservation du bois[^24]
+- A4030 Déchets issus de la production, de la préparation et de l’utilisation de biocides et de produits phytopharmaceutiques, y compris les déchets de pesticides et d’herbicides non conformes aux spécifications, périmés[^28] ou impropres à l’usage initialement prévu
+- A4040 Déchets issus de la fabrication, de la préparation et de l’utilisation de produits chimiques destinés à la préservation du bois[^29]
 - A4050
   Déchets contenant, consistant en ou contaminés par l’une des substances suivantes:
   - – cyanures inorganiques, excepté les résidus des métaux précieux sous forme solide et présentant des traces de cyanures inorganiques
@@ -905,7 +926,7 @@ Les déchets qui figurent dans la présente annexe sont considérés comme des d
   - – tout produit de la famille des polychlorodibenzo-p-dioxines
 - A4120 Déchets contenant, consistant en, ou contaminés par des peroxydes
 - A4130 Déchets d’emballages et de récipients contenant des substances de l’annexe I à des concentrations suffisantes pour qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe III
-- A4140 Déchets consistant en, ou contenant des produits chimiques non conformes aux spécifications ou périmés[^25], appartenant aux catégories de l’annexe I et ayant les caractéristiques de danger figurant à l’annexe III
+- A4140 Déchets consistant en, ou contenant des produits chimiques non conformes aux spécifications ou périmés[^30], appartenant aux catégories de l’annexe I et ayant les caractéristiques de danger figurant à l’annexe III
 - A4150 Déchets de substances chimiques provenant d’activités de recherche-développement ou d’enseignement, non identifiés et/ou nouveaux et dont les effets sur l’homme et/ou sur l’environnement ne sont pas connus
 - A4160 Charbon actif usagé ne figurant pas sur la liste B [voir rubrique correspondante de la liste B (B2060)]
 
@@ -952,10 +973,10 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
 - B1030 Résidus contenant des métaux réfractaires
 - B1031 Déchets de métaux et d’alliages constitués d’un ou plusieurs des métaux suivants: molybdène, tungstène, titane, tantale, niobium et rhénium sous forme métallique dispersible (poudre métallique), à l’exception de déchets tels que ceux spécifiés dans la liste A, à la rubrique A1050 – boues de galvanisation
 - B1040 Débris d’assemblages provenant de générateurs électriques, non contaminés par des huiles lubrifiantes, des PCB ou des PCT au point de devenir dangereux
-- B1050 Débris de métaux non-ferreux mélangés (fractions lourdes) dépourvus de constituants figurant à l’annexe I à des concentrations telles qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe III[^26]
+- B1050 Débris de métaux non-ferreux mélangés (fractions lourdes) dépourvus de constituants figurant à l’annexe I à des concentrations telles qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe III[^31]
 - B1060 Déchets de sélénium et de tellure sous forme de métal élémentaire, y compris les poudres
 - B1070 Déchets de cuivre et d’alliages de cuivre sous forme dispersible, sauf s’ils possèdent des constituants figurant à l’annexe I à des concentrations telles qu’ils présentent l’une des caractéristiques de danger figurant à l’annexe III
-- B1080 Cendres et résidus de zinc, y compris résidus d’alliages de zinc sous forme dispersible, sauf s’ils contiennent des constituants de l’annexe I à des concentrations telles qu’ils puissent avoir l’une des caractéristiques de danger figurant à l’annexe III[^27]
+- B1080 Cendres et résidus de zinc, y compris résidus d’alliages de zinc sous forme dispersible, sauf s’ils contiennent des constituants de l’annexe I à des concentrations telles qu’ils puissent avoir l’une des caractéristiques de danger figurant à l’annexe III[^32]
 - B1090 Accumulateurs électriques et piles usagés conformes à certaines spécifications, à l’exception de ceux contenant du plomb, du cadmium ou du mercure
 - B1100
   Déchets contenant des métaux et provenant de la fonte, de la fusion et de l’affinage des métaux:
@@ -971,11 +992,7 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
   - – Déchets de revêtements réfractaires, y compris les creusets, issus de la fusion du cuivre
   - – Scories provenant du traitement des métaux précieux et destinées à un affinage ultérieur
   - – Scories d’étain contenant du tantale, contenant moins de 0,5 % d’étain
-- B1110
-  Assemblages électriques et électroniques:
-  - – Assemblages électroniques constitués uniquement de métaux ou d’alliages
-  - – Déchets et débris d’assemblages électriques et électroniques[^28] (y compris les circuits imprimés) ne contenant pas d’éléments tels que les accumulateurs et autres piles mentionnés sur la liste A, les interrupteurs au mercure, les verres de tubes cathodiques, les autres verres activés, et les condensateurs au PCB, ou non contaminés par les constituants figurant à l’annexe I (tels que cadmium, mercure, plomb, polychlorobiphényles, etc.) ou purifiés de ces constituants, au point de ne présenter aucune des caractéristiques figurant à l’annexe III [voir rubrique correspondante de la liste A (A1180)]
-  - – Assemblages électriques et électroniques (y compris circuits imprimés, composants et fils électriques) destinés à une réutilisation directe[^29] et non au recyclage ou à l’élimination définitive[^30]
+- B1110 …
 - B1115 Déchets de câbles métalliques revêtus de matières plastiques ou isolés par des matières plastiques, non inscrits à la rubrique A - A1190, à l’exclusion de ceux qui sont destinés à des opérations visées à l’Annexe IV A ou à toute autre opération d’élimination impliquant, à un stade quelconque, un procédé thermique non contrôlé, tel que le brûlage à l’air libre
 
 - B1120 Catalyseurs usagés, à l’exception des liquides utilisés comme catalyseurs, possédant l’une des substances suivantes:
@@ -1049,15 +1066,15 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
 - B2100 Déchets d’hydrates d’aluminium, déchets d’alumine et résidus provenant de la production d’alumine, à l’exception des matières utilisées dans les procédés d’épuration de fumées, de floculation et de filtration
 - B2110 Résidus de bauxite («boues rouges») (pH moyen inférieur à 11,5)
 - B2120 Déchets de solutions acides ou basiques ayant un pH supérieur à 2 et inférieur à 11,5, qui ne sont pas corrosives ou autrement dangereuses (voir rubrique correspondante de la liste A – A4090)
-- B2130 Matières bitumineuses (déchets d’asphalte) provenant de la construction et de l’entretien des routes ne contenant pas de goudron[^31] (voir la rubrique correspondante de la liste A A3200)
+- B2130 Matières bitumineuses (déchets d’asphalte) provenant de la construction et de l’entretien des routes ne contenant pas de goudron[^33] (voir la rubrique correspondante de la liste A A3200)
 
 ## B3Déchets ayant principalement des constituants organiques pouvant contenir des métaux et des matières inorganiques
 
-- B3010[^32] Déchets de matières plastiques sous forme solide
+- B3010[^34] Déchets de matières plastiques sous forme solide
 -
   Matières plastiques ou matières plastiques composées ci-après, à condition qu’elles ne soient pas mélangées avec d’autres déchets et qu’elles soient préparées selon certaines spécifications:
   - –
-    Déchets plastiques de polymères et copolymères non halogénés comprenant, mais non limités à[^33]:
+    Déchets plastiques de polymères et copolymères non halogénés comprenant, mais non limités à[^35]:
     - – éthylène
     - – styrène
     - – polypropylène
@@ -1087,18 +1104,18 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
     - – résines alkydes
     - – polyamides
   - –
-    Déchets de polymères fluorés[^34]:
+    Déchets de polymères fluorés[^36]:
     - – perfluoroéthylène/propylène (FEP)
     - – alcane alcoxyle perfluoré
     - – tétrafluoroéthylène/éther de vinyle perfluoré (PFA)
     - – tétrafluoroéthylène/éther de méthylvinyl perfluoré (MFA)
     - – fluorure de polyvinyle (PVF)
     - – fluorure de polyvinylidène (PVDF)
-- B3011[^35] Déchets plastiques (voir les rubriques connexes Y48 de l’annexe II et A3210 de la liste A):
+- B3011[^37] Déchets plastiques (voir les rubriques connexes Y48 de l’annexe II et A3210 de la liste A):
 - –
-  Les déchets plastiques énumérés ci-dessous, à condition qu’ils soient destinés à être recyclés[^36] d’une manière écologiquement rationnelle et soient presque exempts de contamination et d’autres types de déchets[^37]:
+  Les déchets plastiques énumérés ci-dessous, à condition qu’ils soient destinés à être recyclés[^38] d’une manière écologiquement rationnelle et soient presque exempts de contamination et d’autres types de déchets[^39]:
   - –
-    Déchets plastiques constitués presque exclusivement[^38] d’un polymère non-halogéné, comprenant, mais non limités aux polymères suivants:
+    Déchets plastiques constitués presque exclusivement[^40] d’un polymère non-halogéné, comprenant, mais non limités aux polymères suivants:
     - – Polyéthylène (PE)
     - – Polypropylène (PP)
     - – Polystyrène (PS)
@@ -1107,14 +1124,14 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
     - – Polycarbonates (PC)
     - – Polyéthers
   - –
-    Déchets plastiques constitués presque exclusivement[^39] d’une résine ou d’un produit de condensation dans leur forme durcie, comprenant, mais non limités aux résines suivantes:
+    Déchets plastiques constitués presque exclusivement[^41] d’une résine ou d’un produit de condensation dans leur forme durcie, comprenant, mais non limités aux résines suivantes:
     - – Résines uréiques de formaldéhyde
     - – Résines phénoliques de formaldéhyde
     - – Résines mélaminiques de formaldéhyde
     - – Résines époxydes
     - – Résines alkydes
   - –
-    Déchets plastiques constitués presque exclusivement[^40] d’un des polymères fluorés suivants[^41]:
+    Déchets plastiques constitués presque exclusivement[^42] d’un des polymères fluorés suivants[^43]:
     - – Perfluoroéthylène/propylène (FEP)
     - –
       Alcanes alcoxyles perfluorés:
@@ -1122,7 +1139,7 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
       - – Tétrafluoroéthylène/éther de méthylvinyle perfluoré (MFA)
     - – Fluorure de polyvinyle (PVF)
     - – Fluorure de polyvinylidène (PVDF)
-- – Mélanges de déchets plastiques constitués de polyéthylène (PE), polypropylène (PP) et/ou téréphtalate de polyéthylène (PET), à condition que chacun de leurs constituants soit destiné à être recyclé séparément[^42] et d’une manière écologiquement rationnelle et soit presque exempt de contamination et d’autres types de déchets[^43].
+- – Mélanges de déchets plastiques constitués de polyéthylène (PE), polypropylène (PP) et/ou téréphtalate de polyéthylène (PET), à condition que chacun de leurs constituants soit destiné à être recyclé séparément[^44] et d’une manière écologiquement rationnelle et soit presque exempt de contamination et d’autres types de déchets[^45].
 - B3020 Déchets de papier, de carton et de produits de papier
 -
   Matières ci-après, à condition qu’elles ne soient pas mélangées avec des déchets dangereux:
@@ -1204,11 +1221,11 @@ Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’
 
 - B4010 Déchets constitués principalement de peintures à l’eau/au latex, d’encres et de vernis durcis, ne contenant pas de solvants organiques, de métaux lourds ni de biocides à des concentrations pouvant les rendre dangereux [voir rubrique correspondante de la liste A (A4070)]
 - B4020 Déchets issus de la production, de la préparation et de l’utilisation de résines, de latex, de plastifiants ou de colles et adhésifs, ne figurant pas sur la liste A et dépourvus de solvants et d’autres contaminants de sorte qu’ils ne possèdent pas les caractéristiques de danger mentionnées à l’annexe III, par exemple lorsqu’ils sont à base d’eau ou de colles à base de caséine, d’amidon, dextrine, éthers cellulosiques et alcools polyvinyliques [voir rubrique correspondante de la liste A (A3050)]
-- B4030 Appareils photographiques jetables hors d’usage, ne contenant pas de piles figurant sur la liste A
+- B4030 …
 
 Champ d’application le 6 octobre 2022
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 25 mars | 2013 | 23 juin | 2013 |
 | Afrique du Sud | 5 mai | 1994 A | 3 août | 1994 |
@@ -1408,7 +1425,7 @@ Champ d’application le 6 octobre 2022
 | Yémen | 21 février | 1996 A | 21 mai | 1996 |
 | Zambie | 15 novembre | 1994 A | 13 février | 1995 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 A | 30 mai | 2012 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> La Convention s’applique aux Îles Féroé et au Groenland.<sup>d</sup> La Convention ne s’applique pas aux Tokélaou.<sup>e</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 oct. 1995 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> La Convention s’applique aux Îles Féroé et au Groenland.<sup>d</sup> La Convention ne s’applique pas aux Tokélaou.<sup>e</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Introduit par la D III/1 de la 3e réunion de la Conférence des Parties du 22 sept. 1995, en vigueur pour la Suisse depuis le 5 déc. 2019 (RO 2020 4727).
 [^2]: Introduit par la D III/1 de la 3e réunion de la Conférence des Parties du 22 sept. 1995, en vigueur pour la Suisse depuis le 5 déc. 2019 (RO 2020 4727).
@@ -1425,31 +1442,33 @@ Champ d’application le 6 octobre 2022
 [^13]: À l’exclusion des déchets produits après l’étape de la consommation.
 [^14]: Recyclage/récupération de substances organiques qui ne sont pas utilisées comme solvants (opération R3 de la partie B de l’annexe IV) avec tri préalable et, si nécessaire, stockage temporaire limité à un seul cas, à condition qu’il soit suivi de l’opération R3 et attesté par une documentation contractuelle ou officielle appropriée.
 [^15]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exempts de contamination et d’autres types de déchets».
-[^16]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^17]: Il est à noter que la rubrique correspondante de la liste B (B1160) ne prévoit pas d’exceptions.
-[^18]: Cette rubrique n’inclut pas les déchets agglomérés provenant de la production d’énergie électrique.
-[^19]: Concentration de PCB égale ou supérieure à 50 mg/kg.
-[^20]: Les concentrations de PCB sont de 50 mg/kg ou plus.
-[^21]: Le taux de 50 mg/kg est considéré comme un niveau pratique sur le plan international pour tous les déchets. Cependant, plusieurs pays ont individuellement fixé des niveaux réglementaires plus bas (par exemple 20 mg/kg) pour certains déchets.
-[^22]: Cette rubrique prend effet le 1er janvier 2021.
-[^23]: Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le fabricant.
-[^24]: Cette rubrique n’inclut pas le bois traité avec des produits chimiques en vue de sa préservation.
-[^25]: Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le fabricant.
-[^26]: Il est à noter que même en cas de faible niveau de contamination initiale par des constituants figurant à l’annexe I, les traitements ultérieurs, y compris le recyclage, peuvent aboutir à des fractions séparées ayant des concentrations nettement plus élevées de ces constituants figurant à l’annexe I.
-[^27]: Le statut à accorder aux cendres de zinc est actuellement à l’étude, et il est recommandé par la Conférence des Nations Unies sur le commerce et le développement (CNUCED) que ces cendres ne soient pas classées comme matières dangereuses.
-[^28]: Cette rubrique n’inclut pas les débris provenant de la production des générateurs électriques.
-[^29]: La réutilisation peut inclure la réparation, la remise en état ou l’amélioration, mais pas un réassemblage majeur.
-[^30]: Dans certains pays, ces matières destinées à être réutilisées directement ne sont pas considérées comme des déchets.
-[^31]: La concentration de benzo[a]pyrène ne devrait pas être égale ou supérieure à 50 mg/kg.
-[^32]: La rubrique B3010 est applicable jusqu’au 31 décembre 2020. La rubrique B3011 prend effet le 1er janvier 2021.
-[^33]: Il est entendu que ces déchets sont entièrement polymérisés.
-[^34]: – Cette rubrique ne couvre pas les déchets produits après l’étape de la consommation – Les déchets doivent être homogènes. – Les problèmes découlant des pratiques de brûlage à l’air libre doivent être prises en considération.
-[^35]: Cette rubrique prend effet le 1er janvier 2021. La rubrique B3010 est applicable jusqu’au 31 décembre 2020.
-[^36]: Recyclage/récupération de substances organiques qui ne sont pas utilisés comme solvants (opération R3 de la partie B de l’annexe IV) ou, si nécessaire, stockage temporaire limité à un seul cas, à condition qu’il soit suivi de l’opération R3 et attesté par une documentation contractuelle ou officielle appropriée.
-[^37]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exempts de contamination et d’autres types de déchets».
-[^38]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exclusivement».
-[^39]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exclusivement».
+[^16]: Cette rubrique prend effet le 1er janvier 2025.
+[^17]: Voir la rubrique A1181 correspondante de la liste A figurant dans l’Annexe VIII.
+[^18]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^19]: Il est à noter que la rubrique correspondante de la liste B (B1160) ne prévoit pas d’exceptions.
+[^20]: La rubrique A1180 est applicable jusqu’au 31 décembre 2024.
+[^21]: Cette rubrique n’inclut pas les déchets agglomérés provenant de la production d’énergie électrique.
+[^22]: Concentration de PCB égale ou supérieure à 50 mg/kg.
+[^23]: Cette rubrique prend effet le 1er janvier 2025.
+[^24]: Présence de PCB ou PBB à une concentration égale ou supérieure à 50 mg/kg dans un équipement, dans un composant ou dans des déchets provenant du traitement de déchets d’équipements électriques et électroniques ou de constituants de déchets d’équipements électriques et électroniques.
+[^25]: Les concentrations de PCB sont de 50 mg/kg ou plus.
+[^26]: Le taux de 50 mg/kg est considéré comme un niveau pratique sur le plan international pour tous les déchets. Cependant, plusieurs pays ont individuellement fixé des niveaux réglementaires plus bas (par exemple 20 mg/kg) pour certains déchets.
+[^27]: Cette rubrique prend effet le 1er janvier 2021.
+[^28]: Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le fabricant.
+[^29]: Cette rubrique n’inclut pas le bois traité avec des produits chimiques en vue de sa préservation.
+[^30]: Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le fabricant.
+[^31]: Il est à noter que même en cas de faible niveau de contamination initiale par des constituants figurant à l’annexe I, les traitements ultérieurs, y compris le recyclage, peuvent aboutir à des fractions séparées ayant des concentrations nettement plus élevées de ces constituants figurant à l’annexe I.
+[^32]: Le statut à accorder aux cendres de zinc est actuellement à l’étude, et il est recommandé par la Conférence des Nations Unies sur le commerce et le développement (CNUCED) que ces cendres ne soient pas classées comme matières dangereuses.
+[^33]: La concentration de benzo[a]pyrène ne devrait pas être égale ou supérieure à 50 mg/kg.
+[^34]: La rubrique B3010 est applicable jusqu’au 31 décembre 2020. La rubrique B3011 prend effet le 1er janvier 2021.
+[^35]: Il est entendu que ces déchets sont entièrement polymérisés.
+[^36]: – Cette rubrique ne couvre pas les déchets produits après l’étape de la consommation – Les déchets doivent être homogènes. – Les problèmes découlant des pratiques de brûlage à l’air libre doivent être prises en considération.
+[^37]: Cette rubrique prend effet le 1er janvier 2021. La rubrique B3010 est applicable jusqu’au 31 décembre 2020.
+[^38]: Recyclage/récupération de substances organiques qui ne sont pas utilisés comme solvants (opération R3 de la partie B de l’annexe IV) ou, si nécessaire, stockage temporaire limité à un seul cas, à condition qu’il soit suivi de l’opération R3 et attesté par une documentation contractuelle ou officielle appropriée.
+[^39]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exempts de contamination et d’autres types de déchets».
 [^40]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exclusivement».
-[^41]: À l’exclusion des déchets produits après l’étape de la consommation.
-[^42]: Recyclage/récupération de substances organiques qui ne sont pas utilisées comme solvants (opération R3 de la partie B de l’annexe IV) avec tri préalable et, si nécessaire, stockage temporaire limité à un seul cas, à condition qu’il soit suivi de l’opération R3 et attesté par une documentation contractuelle ou officielle appropriée.
-[^43]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exempts de contamination et d’autres types de déchets».
+[^41]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exclusivement».
+[^42]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exclusivement».
+[^43]: À l’exclusion des déchets produits après l’étape de la consommation.
+[^44]: Recyclage/récupération de substances organiques qui ne sont pas utilisées comme solvants (opération R3 de la partie B de l’annexe IV) avec tri préalable et, si nécessaire, stockage temporaire limité à un seul cas, à condition qu’il soit suivi de l’opération R3 et attesté par une documentation contractuelle ou officielle appropriée.
+[^45]: Les spécifications internationales et nationales peuvent offrir un point de référence pour l’interprétation de l’expression «presque exempts de contamination et d’autres types de déchets».
