@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-fr-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-887-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection de la population <br>et sur la protection ci
 
 (LPPCi)
 
-du 20 décembre 2019 (État le 1<sup>er</sup> septembre 2023)
+du 20 décembre 2019 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1132,11 +1132,13 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>1</sup> Les cantons continuent de mettre les sirènes à disposition conformément aux directives de la Confédération (art. 9, al. 2) pendant quatre ans au plus à compter de l’entrée en vigueur de la présente loi. Ils veillent pendant cette période à l’entretien et à la disponibilité opérationnelle permanente des sirènes. La Confédération les indemnise à hauteur de 400 francs au plus par an et par sirène.
 
+<sup>1bis</sup> Les cantons continuent de mettre les sirènes à disposition conformément aux directives de la Confédération (art. 9, al. 2), au plus tard jusqu’au 31 décembre 2028. Ils veillent pendant cette période à l’entretien et à la disponibilité opérationnelle permanente des sirènes. La Confédération les indemnise à hauteur de 600 francs au plus par an et par sirène.[^19]
+
 <sup>2</sup> La Confédération peut préfinancer l’équipement technique supplémentaire des émetteurs du système radio mobile de sécurité de type station de base T-BS400e (art. 18 et 23) au moyen de prêts sans intérêt, pour autant que cette solution permette de raccourcir la durée de l’exploitation en parallèle et qu’elle soit globalement plus économique. Les cantons remboursent le préfinancement en 2028 au plus tard.
 
 <sup>3</sup> Les cantons peuvent prévoir que, pour les personnes qui ont déjà été astreintes au service obligatoire pendant 12 ans ou qui ont déjà accompli 245 jours de service à l’entrée en vigueur de la présente loi, l’obligation de servir soit prolongée jusqu’à la fin de l’année au cours de laquelle ces personnes atteignent l’âge de 40 ans. Cette prolongation ne peut être prévue que si elle est indispensable au maintien des effectifs nécessaires et que le sous-effectif résulte de la réduction de la durée du service prévue par la présente loi. Elle est possible pendant cinq ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>4</sup> Les cantons envoient à l’OFPP la planification des besoins en matière de constructions protégées visée à l’art. 68 cinq ans au plus tard à compter de l’entrée en vigueur de la présente loi. La Confédération verse le montant forfaitaire annuel au sens de l’art. 71, al. 3, de l’ancien droit[^19] pendant six ans au plus à compter de l’entrée en vigueur de la présente loi. Aucune approbation n’est accordée pour la désaffectation des constructions protégées au sens de l’art. 71 durant cette période.
+<sup>4</sup> Les cantons envoient à l’OFPP la planification des besoins en matière de constructions protégées visée à l’art. 68 cinq ans au plus tard à compter de l’entrée en vigueur de la présente loi. La Confédération verse le montant forfaitaire annuel au sens de l’art. 71, al. 3, de l’ancien droit[^20] pendant six ans au plus à compter de l’entrée en vigueur de la présente loi. Aucune approbation n’est accordée pour la désaffectation des constructions protégées au sens de l’art. 71 durant cette période.
 
 ###### Art. 100 Référendum et entrée en vigueur
 
@@ -1144,7 +1146,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2021[^20]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2021[^21]
 
 Annexe
 
@@ -1154,13 +1156,13 @@ Annexe
 
 I
 
-La loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^21] est abrogée.
+La loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^22] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-…[^22]
+…[^23]
 
 [^1]: RS 101
 [^2]: FF 2019 515
@@ -1180,7 +1182,8 @@ Les actes ci-après sont modifiés comme suit:
 [^16]: Nouvelle teneur selon l’annexe 2 ch. 3 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^17]: Abrogé par l’annexe ch. 17 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^18]: RS 833.1
-[^19]: RO 2003 4187
-[^20]: ACF du 11 nov. 2020
-[^21]: [RO 2003 4187 4327, 2005 2881 ch. II al. 1 let. c, 2006 2197 annexe ch. 47, 2009 6617 annexe ch. 3, 2010 6015 annexe ch. 4, 2011 5891, 2012 335, 2014 3545 art. 23, 2015 187, 2016 4277 annexe ch. 7, 2018 5343 annexe ch. 7]
-[^22]: Les mod. peuvent être consultées au RO 2020 4995.
+[^19]: Introduit par le ch. I de la LF du 20 déc. 2024, en vigueur du 1er janv. 2025 au 31 déc. 2028 (RO 2024 786; FF 2024 1650).
+[^20]: RO 2003 4187
+[^21]: ACF du 11 nov. 2020
+[^22]: [RO 2003 4187 4327, 2005 2881 ch. II al. 1 let. c, 2006 2197 annexe ch. 47, 2009 6617 annexe ch. 3, 2010 6015 annexe ch. 4, 2011 5891, 2012 335, 2014 3545 art. 23, 2015 187, 2016 4277 annexe ch. 7, 2018 5343 annexe ch. 7]
+[^23]: Les mod. peuvent être consultées au RO 2020 4995.
