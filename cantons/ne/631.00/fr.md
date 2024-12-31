@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.00"
 title: "Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt communal direct dus par les personnes physiques"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/226146/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11380"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les coefficients de l'impôt cantonal direct et de
 l'impôt communal direct dus par les personnes physiques
 
 Etat au
-1er janvier 2020
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 3 de la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -29,26 +29,29 @@ décrète:
 Impôt cantonal
 direct
 
-Article premier2) 1Pour les années 2014, 2015 et 2016, le coefficient de
-l'impôt cantonal direct dû par les personnes physiques est fixé à 123% de
-l'impôt de base selon les articles 3, 40a et 53 LCdir.
+Article premier2) 1Pour les années 2014, 2015 et 2016, le coefficient de l'impôt
+cantonal direct dû par les personnes physiques est fixé à 123% de l'impôt de
+base selon les articles 3, 40a et 53 LCdir.
 2
 
 Abrogé.
 
+Pour l’année 2017, le coefficient de l'impôt cantonal direct dû par les personnes
+physiques est fixé à 124% de l'impôt de base selon les articles 3 et 53 LCdir.
 3
 
-Pour l’année 2017, le coefficient de l'impôt cantonal direct dû par les
-personnes physiques est fixé à 124% de l'impôt de base selon les articles 3 et
-53 LCdir.
+Pour les années 2018 à 2024, et dès 2026, le coefficient de l’impôt cantonal
+direct dû par les personnes physiques est fixé à 125% de l’impôt de base selon
+les articles 3 et 53 LCdir.
 4
 
-Pour les années 2018 et suivantes, le coefficient de l'impôt cantonal direct dû
-par les personnes physiques est fixé à 125% de l'impôt de base selon les
-articles 3 et 53 LCdir.
 5
 
 Abrogé.
+
+Pour l’année 2025, le coefficient de l’impôt cantonal direct dû par les personnes
+physiques est fixé à 124% de l’impôt de base selon les articles 3 et 53 LCdir.
+6
 
 Impôt communal
 direct
@@ -61,11 +64,10 @@ pour 2014, augmentés de 7% de l'impôt de base.
 
 Abrogé.
 
-Pour les années 2017 et suivantes jusqu’à l’entrée en vigueur de la
-modification de la loi sur la péréquation financière intercommunale relative au
-volet des charges, ces coefficients sont fixés en 2017 au niveau des
-coefficients fixés par les Conseils généraux pour 2017, diminués de 1% de
-l'impôt de base.
+Pour les années 2017 et suivantes jusqu’à l’entrée en vigueur de la modification
+de la loi sur la péréquation financière intercommunale relative au volet des
+charges, ces coefficients sont fixés en 2017 au niveau des coefficients fixés par
+les Conseils généraux pour 2017, diminués de 1% de l'impôt de base.
 3
 
 3bis
@@ -75,12 +77,11 @@ années 2018 et suivantes au niveau des coefficients fixés par les Conseils
 généraux pour 2018, diminués de 1% de l’impôt de base.
 FO 2013 No 51
 1) RSN 631.0
-2) Teneur selon D accepté en votation populaire du 24 septembre 2017; promulgué le 11
-novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2017, D du 5 décembre 2017 (FO
-2017 N° 51) avec effet rétroactif au 1 er janvier 2018 et L du 27 mars 2019 (FO 2019 N° 15)
-avec effet au 1er janvier 2020
+2) Teneur selon D du 5 décembre 2017 (FO 2017 N° 51) avec effet rétroactif au 1er janvier 2018,
+L du 27 mars 2019 (FO 2019 N° 15) avec effet au 1 er janvier 2020 et D du 3 décembre 2024
+(FO 2024 N° 51) avec effet au 1er janvier 2025
 3) Teneur selon D accepté en votation populaire du 24 septembre 2017; promulgué le 11
-novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2017, D du 5 décembre 2017 (FO
+novembre 2017 (FO 2017 N° 46) avec effet au 1er janvier 2017, D du 5 décembre 2017 (FO
 2017 N° 52) avec effet au 1er janvier 2018 et L du 27 mars 2019 (FO 2019 N° 15) avec effet
 au 1er janvier 2020
 
@@ -97,13 +98,13 @@ Abrogé.
 
 5
 
-L'article 58, alinéa 3 de la loi sur les communes (LCo), du 21 décembre
-19644), est réservé.
+L'article 58, alinéa 3 de la loi sur les communes (LCo), du 21 décembre 19644),
+est réservé.
 Abrogation du droit Art. 3 Le décret fixant les coefficients de l'impôt cantonal direct et de l'impôt
 en vigueur
-communal direct dus par les personnes physiques, du 1er septembre 20045),
+communal direct dus par les personnes physiques, du 1er septembre 20045), est
 
-est abrogé.
+abrogé.
 
 Disposition transitoire à la modification du 5 décembre 20176)
 L’Etat alloue dès 2018 aux communes bénéficiaires du volet ressources de la
