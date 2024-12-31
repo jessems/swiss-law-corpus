@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/240384/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. Mai 2024)
+Vom 22. Mai 2012 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März
 2012 1),
@@ -559,8 +559,8 @@ Finanzordnung
 Abweichungen vom Regelwerk
 
 Die Abweichungen vom Regelwerk sind:
-a)
-die Verbuchung der Fiskaleinnahmen nach Fälligkeiten,
+a) *
+die Verbuchung der periodischen Fiskaleinnahmen und der Transfererträge aus der eidgenössischen Ergänzungssteuer im dem Steuerjahr folgenden Jahr,
 b)
 die Anwendung von Swiss GAAP FER 16 für Vorsorgeverpflichtungen,
 c)
@@ -626,6 +626,12 @@ um die nicht geldwirksamen Transaktionen bereinigt und um die Zu- und Abgänge v
 Finanzvermögen ergänzt.
 1
 
+8
+
+610.110
+
+Finanzordnung
+
 § 37
 
 Aktivierungsgrenzen
@@ -633,21 +639,13 @@ Aktivierungsgrenzen
 In der Regel werden Anlagen aktiviert, wenn die jeweiligen Bedingungen für eine Aktivierung gegeben sind und folgende Aktivierungsgrenzen überschritten werden:
 a)
 Mobilien 50'000 Franken,
-1
-
-8
-
-610.110
-
-Finanzordnung
-
 b) *
-c)
-d)
-
 Hoch- und Tiefbauten 50'000 Franken,
+c)
 Immaterielle Anlagen 50'000 Franken,
+d)
 Investitionsbeiträge 50'000 Franken.
+1
 
 In besonderen Fällen können tiefere Aktivierungsgrenzen festgelegt werden.
 Im Handbuch für Rechnungslegung wird festgelegt, wie der für die Aktivierung massgebende Betrag
@@ -725,6 +723,12 @@ Sie melden dem Finanzdepartement ihre Eventualforderungen und -verbindlichkeiten
 Erstellung des Jahresberichts.
 1
 
+9
+
+610.110
+
+Finanzordnung
+
 § 43
 1
 
@@ -733,32 +737,27 @@ Anhang der Jahresrechnung
 Zusätzliche Angaben gemäss § 41 lit. f des Finanzhaushaltgesetzes sind insbesondere:
 a)
 Änderungen von Bilanzierungs- und Bewertungsgrundsätzen und deren Auswirkungen,
-9
-
-610.110
-
-Finanzordnung
-
 b)
+wesentliche Annahmen und Schätzungen,
 c)
+Angaben über das finanzielle Risikomanagement,
 d)
+Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
 e)
+Anlage- und Beteiligungsspiegel,
 f)
+Eventualforderungen und Eventualverbindlichkeiten,
 g)
+finanzielle Zusicherungen,
 h)
+wesentliche Ereignisse nach dem Bilanzstichtag,
 i)
+Informationen zu Nahestehenden und
 j)
+Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
+
 § 44
 
-wesentliche Annahmen und Schätzungen,
-Angaben über das finanzielle Risikomanagement,
-Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
-Anlage- und Beteiligungsspiegel,
-Eventualforderungen und Eventualverbindlichkeiten,
-finanzielle Zusicherungen,
-wesentliche Ereignisse nach dem Bilanzstichtag,
-Informationen zu Nahestehenden und
-Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
 Treuhänderisch verwaltete Fonds
 
 Treuhänderisch verwaltete Fonds, die 25'000 Franken nicht überschreiten und maximal acht Jahre bestehen, werden nicht bilanziert.
@@ -812,21 +811,21 @@ Die übrigen Beteiligungen werden zu Anschaffungskosten bewertet.
 1
 2
 
-(IV.) 4. Abschnitt: Rechnungsführung
-§ 49
-
-Buchführungsgrundsätze
-
-Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung enthalten alle erfassungspflichtigen Sachverhalte.
-1
-
 10
 
 610.110
 
 Finanzordnung
 
+(IV.) 4. Abschnitt: Rechnungsführung
+§ 49
+
+Buchführungsgrundsätze
+
+Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung enthalten alle erfassungspflichtigen Sachverhalte.
+2
 In der Buchhaltung werden die Vorgänge und Sachverhalte willkürfrei und unverfälscht erfasst.
+3
 Die Buchhaltung ist aktuell zu halten.
 4
 Die Vorgänge werden chronologisch verbucht.
@@ -834,8 +833,7 @@ Die Vorgänge werden chronologisch verbucht.
 Die Sachverhalte werden in der Buchhaltung klar und verständlich erfasst. Korrekturen werden gekennzeichnet.
 6
 Jede Buchung erfordert einen gültigen Beleg, aus dem der wirtschaftliche Sachverhalt hervorgeht.
-2
-3
+1
 
 § 50
 
@@ -894,12 +892,6 @@ a)
 Vertretung der Eigentümerschaft im Immobilienbereich und insbesondere bei Bauprojekten sowie Betreuung von immobilien- und bodenpolitischen Fragen,
 b)
 Erarbeitung und regelmässige Überarbeitung der strategischen Portfolioplanung,
-c)
-Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
-Parzellen,
-d)
-Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
-Verkäufen),
 2
 
 11
@@ -908,6 +900,8 @@ Verkäufen),
 
 Finanzordnung
 
+c)
+d)
 e)
 
 f)
@@ -915,6 +909,10 @@ g)
 h)
 i)
 
+Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
+Parzellen,
+Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
+Verkäufen),
 Raumbewirtschaftung und Vermietung der Immobilien des Verwaltungsvermögens sowie
 Zumiete und Vermietung der für den Verwaltungsgebrauch eigengenutzten Räume und
 Flächen (Fremdmieten),
@@ -1167,6 +1165,26 @@ aufgehoben
 
 KB 23.03.2024
 
+17.06.2025
+
+01.01.2025
+
+§ 32 Abs. 1, lit. a)
+
+geändert
+
+KB 21.06.2025
+
+17.06.2025
+
+01.01.2025
+
+Anhang 610.110
+
+Inhalt geändert
+
+KB 21.06.2025
+
 14
 
 610.110
@@ -1213,6 +1231,16 @@ KB 23.09.2023
 eingefügt
 
 KB 23.09.2023
+
+§ 32 Abs. 1, lit. a)
+
+17.06.2025
+
+01.01.2025
+
+geändert
+
+KB 21.06.2025
 
 § 32 Abs. 1, lit. f)
 
@@ -1294,18 +1322,24 @@ Inhalt geändert
 
 KB 28.01.2023
 
+Anhang 610.110
+
+17.06.2025
+
+01.01.2025
+
+Inhalt geändert
+
+KB 21.06.2025
+
 15
 
 Anhang 610.110
 
 Finanzhaushaltverordnung
 
-Liste der massgeblichen Standards und Abweichungen1
+Liste der massgeblichen Standards und Abweichungen 1)
 Standard
-
-1)
-2)
-3)
 
 Bezeichnung 2)
 
@@ -1374,10 +1408,16 @@ IPSAS 6 wurde ersetzt durch IPSAS 34,
 IPSAS 35 und IPSAS 38. IPSAS 6 ist nicht mehr
 anwendbar und wurde entfernt.
 
-Fassung vom 24. Januar 2023, rückwirkend in Kraft seit 1. Januar 2023 (KB 28.01.2023)
+1)
+
+Fassung vom 17. Juni 2025, rückwirkend in Kraft seit 1. Januar 2025 (KB 21.06.2025)
+
+2)
 
 Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ipsasb.org eingesehen werden.
 Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum („Effective Date“).
+
+3)
 
 1
 
@@ -1599,6 +1639,11 @@ about the General Government Sector (Ausweis von Finanzinformationen über den a
 
 Keine Anwendung vorgesehen. Anwendung nicht bindend
 
+Abweichung
+
+Abweichung zu IPSAS 23.22: Der Steuerertrag wird nicht gemäss dem Eintritt
+des steuerbaren Ereignisses verbucht.
+
 IPSAS 23
 
 Revenue
@@ -1610,28 +1655,14 @@ Transferzahlungen])
 
 2017
 
-Die periodischen Steuererträge werden nach Fälligkeit verbucht, d.h. erst im dem Steuerjahr folgenden Jahr. Bei Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr nach Eintritt
-des steuerbaren Ereignisses (Steuerperiode). Aus
-Abweichung zu IPSAS 23.22: Der Steudiesem Grund werden die Steuererträge erst im
-erertrag wird nicht gemäss dem Eintritt
-dem Steuerjahr folgenden Jahr fällig. Diese Medes steuerbaren Ereignisses verbucht.
-thode wird konsequent auf alle periodischen
-Steuern angewandt. Die im Rahmen der Abgrenzungen geschätzten Beträge basieren auf objektiven Faktoren. Der Schätzungsalgorithmus ist
-dokumentiert.
-
-IPSAS 24
-
-Presentation of Budget Information
-in Financial Statements (Darstellung
-von Budget Informationen in Jahresabschlüssen)
-
-2016
-
-keine
-
-Abweichung
-
 Erklärung
+
+Die periodischen Steuererträge werden erst im
+dem Steuerjahr folgenden Jahr verbucht. Bei
+Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr nach Eintritt des steuerbaren
+Ereignisses (Steuerperiode). Aus diesem Grund
+werden die Steuererträge erst im dem Steuerjahr
+folgenden Jahr fällig. Diese Methode wird konsequent auf alle periodischen Steuern angewandt. Die im Rahmen der Abgrenzungen geschätzten Beträge basieren auf objektiven Faktoren. Der Schätzungsalgorithmus ist dokumentiert.
 
 4
 
@@ -1643,26 +1674,36 @@ Standard
 
 Bezeichnung 2)
 
-IPSAS 25
-
-Employee Benefits (Leistungen an
-Arbeitnehmer)
-
-IPSAS 26
-
 Stand 3)
 
 Abweichung
 
 Erklärung
 
+Abweichung zu IPSAS 23.61: Die Transfererträge aus der eidgenössischen Ergänzungssteuer werden nicht nach dem
+Kassaprinzip verbucht.
+
+Die eidgenössische Ergänzungssteuer ist eine
+Bundessteuer, die erst 15 Monate (bei Erstanwendung 18 Monate) nach dem steuerbaren Ereignis fällig wird. Bei Basel-Stadt werden die
+Transfererträge aus der eidgenössischen Ergänzungssteuer im Jahr nach Eintritt des steuerbaren Ereignisses (Steuerperiode) verbucht. Damit
+wird die gleiche Praxis wie bei den periodischen kantonalen Steuereinnahmen angewendet.
+
+IPSAS 24
+
+Presentation of Budget Information
+in Financial Statements (Darstellung
+von Budget Informationen in Jahresabschlüssen)
+
+IPSAS 25
+
+Employee Benefits (Leistungen an
+Arbeitnehmer)
+
 2010
 
 keine
 
-IPSAS 25 wurde ersetzt durch IPSAS 39.
-IPSAS 25 ist nicht mehr anwendbar und wurde
-entfernt.
+IPSAS 26
 
 Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte)
 
@@ -1701,18 +1742,42 @@ keine
 IPSAS 28 bis 30 haben IPSAS 15 ersetzt.
 IPSAS 29 wurde ersetzt durch IPSAS 41.
 
+2016
+
+keine
+
+IPSAS 25 wurde ersetzt durch IPSAS 39.
+IPSAS 25 ist nicht mehr anwendbar und wurde
+entfernt.
+
+5
+
+Anhang 610.110
+
+Finanzhaushaltverordnung
+
+Standard
+
+Bezeichnung 2)
+
 IPSAS 30
 
 Financial Instruments: Disclosures
 (Finanzinstrumente: Offenlegung)
+
+IPSAS 31
+
+Stand 3)
+
+Abweichung
+
+Erklärung
 
 2016
 
 keine
 
 IPSAS 28 bis 30 haben IPSAS 15 ersetzt.
-
-IPSAS 31
 
 Intangible Assets (immaterielle Vermögenswerte)
 
@@ -1749,22 +1814,6 @@ Separate Financial Statements (Einzelabschlüsse)
 keine
 
 IPSAS 34 hat IPSAS 6 teilweise ersetzt.
-
-5
-
-Anhang 610.110
-
-Finanzhaushaltverordnung
-
-Standard
-
-Bezeichnung 2)
-
-Stand 3)
-
-Abweichung
-
-Erklärung
 IPSAS 35 hat IPSAS 6 teilweise ersetzt.
 Ein Ausschluss von der Konsolidierung kann
 beispielsweise angezeigt sein, wenn der Einbezug infolge immenser Grössenunterschiede die
@@ -1809,12 +1858,27 @@ keine
 
 IPSAS 37 hat IPSAS 8 teilweise ersetzt.
 
+6
+
+Anhang 610.110
+
+Finanzhaushaltverordnung
+
+Standard
+
+Bezeichnung 2)
+
 IPSAS 38
 
 Disclosure of Interests in Other Entities (Angaben zu Beteiligungen an
 anderen Unternehmungen)
 
+Stand 3)
 2016
+
+Abweichung
+
+Erklärung
 
 keine
 
@@ -1846,30 +1910,7 @@ Public Sector Combinations (Zusammenschlüsse im öffentlichen Sektor)
 2017
 
 keine
-
-6
-
-Anhang 610.110
-
-Finanzhaushaltverordnung
-
-Standard
-
-Bezeichnung 2)
-
-Stand 3)
-
-Abweichung
-
-Erklärung
 IPSAS 41 hat IPSAS 29 ersetzt.
-
-Die unter IPSAS 41 fallenden Bilanzpositionen
-des Finanzvermögens werden zum VerkehrsAbweichung zu IPSAS 41: Die Bewer- wert, diejenigen des Verwaltungsvermögens
-tungsgrundsätze richten sich nach dem Fi- zum Anschaffungswert abzüglich Abschreibunnanzhaushaltgesetz.
-gen oder – wenn tiefer liegend – zum Verkehrswert bewertet. Bei einigen Bilanzpositionen gibt
-IPSAS 41 eine andere Bewertungsmethode vor,
-was zu Abweichungen zum Finanzhaushaltgesetz führen würde.
 
 IPSAS 41
 
@@ -1883,7 +1924,23 @@ Social Benefits (Sozialleistungen)
 
 2022
 
+Die unter IPSAS 41 fallenden Bilanzpositionen
+des Finanzvermögens werden zum VerkehrsAbweichung zu IPSAS 41: Die Bewer- wert, diejenigen des Verwaltungsvermögens
+tungsgrundsätze richten sich nach dem Fi- zum Anschaffungswert abzüglich Abschreibunnanzhaushaltgesetz.
+gen oder – wenn tiefer liegend – zum Verkehrswert bewertet. Bei einigen Bilanzpositionen gibt
+IPSAS 41 eine andere Bewertungsmethode vor,
+was zu Abweichungen zum Finanzhaushaltgesetz führen würde.
 keine
+
+7
+
+Anhang 610.110
+
+Finanzhaushaltverordnung
+
+Standard
+
+Bezeichnung 2)
 
 Swiss
 GAAP FER
@@ -1891,8 +1948,13 @@ GAAP FER
 
 Vorsorgeverpflichtungen
 
+Stand 3)
 2010
+
+Abweichung
+
+Erklärung
 
 keine
 
-7
+8
