@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.16"
 title: "Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234554/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249919/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31767"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des e
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -94,31 +94,31 @@ d'un CFC ou d'un titre
 équivalent (durée de
 formation équivalente)
 
-4 316,00
+4 343,73
 
-3 984,00
+4 009,60
 
-24,90
+25,06
 
 Personnel avec 4 ans
 d’expérience professionnelle
 
-4 265,73
+4 293,47
 
-3 937,60
+3 963,20
 
-24,61
+24,77
 
 Personnel sans qualification
 ou avec une expérience
 professionnelle inférieure à
 4 ans
 
-4 215,47
+4 243,20
 
-3 891,20
+3 916,80
 
-24,32(6)
+24,48(7)
 
 2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l’article 360a CO; les salaires
 
@@ -277,6 +277,7 @@ a. : annexe (paragraphe 2)
 5. n.t. : 3/1, 6/1, 6/2, 11/1 phr. 1, 11/1b,
 11/3, 11/4
 6. n.t. : 6/1, 6/4
+7. n.t. : 6/1
 
 Date
 d'adoption
@@ -309,7 +310,9 @@ vigueur
 01.01.2023
 
 14.11.2023
+18.11.2024
 
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
