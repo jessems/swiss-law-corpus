@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Federal Act of 19 December 1986 on Unfair Competition (Unfair Competition Act, UCA)"
 short: "UCA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20230901-en-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20250101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Unfair Competition
 
 (Unfair Competition Act, UCA)
 
-of 19 December 1986 (Status as of 1 September 2023)
+of 19 December 1986 (Status as of 1 January 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -79,11 +79,12 @@ A person acts unfairly if they:
 - t.[^14] promise a prize as part of a competition or a prize draw the redemption of which is conditional on the use of a chargeable value-added service number, the payment of compensation for expenses, the purchase of a good or service or participation in a sales event, promotional trip or a further prize draw
 - u.[^15] fail to observe a note in the telephone directory that a customer does not wish to receive advertising from persons with whom they have no business relationship and that their data may not be passed on for the purposes of direct advertising; customers without a directory entry shall be treated in the same way as customers with a directory entry and note;
 - v.[^16] make advertising calls without displaying a telephone number which is entered in the telephone directory and which they are entitled to use;
-- w.[^17] make use of information that has come to their knowledge as a result of an infringement of letter u or v.
+- w.[^17] make use of information that has come to their knowledge as a result of an infringement of letter u or v;
+- x.[^18] make claims about themselves, their goods, works or services relating to the climate impact that they cause that cannot be substantiated on the basis of objective and verifiable criteria.
 
-<sup>2</sup> Paragraph 1 letter s does not apply to voice telephony and to contracts concluded exclusively by the exchange of electronic mail or by comparable individual communication.[^18]
+<sup>2</sup> Paragraph 1 letter s does not apply to voice telephony and to contracts concluded exclusively by the exchange of electronic mail or by comparable individual communication.[^19]
 
-###### Art. 3a[^19] Discrimination in long-distance trading
+###### Art. 3a[^20] Discrimination in long-distance trading
 
 <sup>1</sup>
 
@@ -100,18 +101,18 @@ A person acts unfairly towards a customer in Switzerland in particular if, in lo
 A person acts unfairly in particular if they:
 
 - a. induce a customer to breach a contract in order to enter into a contract with that customer;
-- b.[^20] …
+- b.[^21] …
 - c. induce employees, agents or other auxiliary personnel to betray or find out manufacturing or trade secrets belonging to their employer or client;
-- d.[^21] induce a consumer who has entered into a consumer credit agreement to cancel the agreement in order to enter into an agreement with that consumer.
+- d.[^22] induce a consumer who has entered into a consumer credit agreement to cancel the agreement in order to enter into an agreement with that consumer.
 
-###### Art. 4a[^22] Bribery and accepting bribes
+###### Art. 4a[^23] Bribery and accepting bribes
 
 <sup>1</sup>
 
 A person acts unfairly if they:
 
 - a. offer, promise or grant an undue advantage to an employee, a company member, an agent or another auxiliary person of a third party in the private sector in connection with the latter's official or business activity in return for an act or omission in breach of the latter's duty or subject to their discretion for the former's benefit or for the benefit of a third party;
-- b.[^23] as an employee, a company member, an agent or another auxiliary person of a third party in the private sector solicit the offer or promise of or accept an undue advantage in connection with their official or business activity in return for an act or omission in breach of their duty or subject to their discretion for their own benefit or for the benefit of a third party.
+- b.[^24] as an employee, a company member, an agent or another auxiliary person of a third party in the private sector solicit the offer or promise of or accept an undue advantage in connection with their official or business activity in return for an act or omission in breach of their duty or subject to their discretion for their own benefit or for the benefit of a third party.
 
 <sup>2</sup> Advantages contractually approved by the third party and minor, socially customary advantages are not undue advantages.
 
@@ -131,17 +132,17 @@ A person acts unfairly in particular if they exploit or disclose to others manuf
 
 A person acts unfairly in particular if they do not comply with conditions of employment that also apply to competitors by legal rule or agreement, or which are customary in the profession or location concerned.
 
-###### Art. 8[^24] Use of improper terms and conditions of business
+###### Art. 8[^25] Use of improper terms and conditions of business
 
 A person acts unfairly in particular if they use general terms and conditions of business that provide for a considerable and unjustified imbalance between contractual rights and contractual obligations to the prejudice of consumers in a manner that is in breach of good faith.
 
-###### Art. 8a[^25] Use of parity clauses in dealings with accommodation businesses
+###### Art. 8a[^26] Use of parity clauses in dealings with accommodation businesses
 
 A person acts unfairly in particular if, as the operator of an online platform for booking accommodation services, they apply general terms and conditions of business that restrict, directly or indirectly, the ability of accommodation businesses to fix prices and make offers by means of parity clauses, in particular in relation to prices, availability or conditions.
 
-## Section 2 Procedural Law Provisions[^26]
+## Section 2 Procedural Law Provisions[^27]
 
-###### Art. 9 Right to take legal action[^27]
+###### Art. 9 Right to take legal action[^28]
 
 <sup>1</sup>
 
@@ -153,9 +154,9 @@ Any person who is threatened with or sustains damage to their customer base, the
 
 <sup>2</sup> They may in particular request that notice of any correction or the judgment be given to third parties or be published.
 
-<sup>3</sup> They may also bring an action pursuant to the Code of Obligations[^28] for damages and satisfaction and for delivery of profits in accordance with the provisions on agency without authority.
+<sup>3</sup> They may also bring an action pursuant to the Code of Obligations[^29] for damages and satisfaction and for delivery of profits in accordance with the provisions on agency without authority.
 
-###### Art. 10 Right of customers, organisations and the Confederation to take legal action[^29]
+###### Art. 10 Right of customers, organisations and the Confederation to take legal action[^30]
 
 <sup>1</sup> The actions under Article 9 are also available to customers whose economic interests are threatened or damaged by unfair competition.
 
@@ -165,34 +166,34 @@ In addition, the following entities may bring actions under Article 9 paragraphs
 
 - a. professional and trade associations which are authorised under their articles to safeguard the economic interests of their members;
 - b. organisations of national or regional importance which, in accordance with their articles, are dedicated to consumer protection;
-- c.[^30] ...
+- c.[^31] ...
 
 <sup>3</sup>
 
 The Confederation may also bring actions under Article 9 paragraphs 1 and 2 if it regards it as necessary in order to protect the public interest, and in particular if:
 
 - a. Switzerland's reputation abroad is threatened or damaged and the persons whose economic interests are affected are based abroad; or
-- b. the interests of several persons or of a group of members of an industry or other collective interests are threatened or damaged.[^31]
+- b. the interests of several persons or of a group of members of an industry or other collective interests are threatened or damaged.[^32]
 
-<sup>4</sup> Where required in order to protect the public interest, the Federal Council shall inform the public about unfair practices, and name the businesses concerned. Where there is no longer a public interest, the publications concerned shall be deleted.[^32]
+<sup>4</sup> Where required in order to protect the public interest, the Federal Council shall inform the public about unfair practices, and name the businesses concerned. Where there is no longer a public interest, the publications concerned shall be deleted.[^33]
 
-<sup>5</sup> In the case of actions by the Confederation, the application of this Act is mandatory in accordance with Article 18 of the Federal Act of 18 December 1987[^33] on Private International Law.[^34]
+<sup>5</sup> In the case of actions by the Confederation, the application of this Act is mandatory in accordance with Article 18 of the Federal Act of 18 December 1987[^34] on Private International Law.[^35]
 
 ###### Art. 11 Actions against the employers
 
 If employees or other auxiliary persons compete unfairly in the course of their official or business activities, an action under Article 9 paragraphs 1 and 2 may also be brought against their employers.
 
-###### Art. 12 and 13[^35]
+###### Art. 12 and 13[^36]
 
-###### Art. 13a[^36] Reverse onus
+###### Art. 13a[^37] Reverse onus
 
 <sup>1</sup> The court may require an advertiser to prove that claims in their advertising are accurate if this appears appropriate having taken account of the legitimate interests of the advertiser and of the other parties to the proceedings.
 
-<sup>2</sup> ...[^37]
+<sup>2</sup> ...[^38]
 
-###### Art. 14 and 15[^38]
+###### Art. 14 and 15[^39]
 
-# Chapter 3 Administrative Law Provisions[^39]
+# Chapter 3 Administrative Law Provisions[^40]
 
 ###### Art. 16 Duty to indicate prices
 
@@ -200,9 +201,9 @@ If employees or other auxiliary persons compete unfairly in the course of their 
 
 <sup>2</sup> The Federal Council shall regulate the indication of prices and tips.
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^41]
 
-###### Art. 16a[^41] Indication of the basic price for measurable goods and services
+###### Art. 16a[^42] Indication of the basic price for measurable goods and services
 
 <sup>1</sup> The quantities and prices of measurable goods and services that are offered for sale to consumers must be indicated and their comparability guaranteed by indicating the basic price.
 
@@ -233,9 +234,9 @@ The obligation to provide information applies to:
 - c. private sector organisations;
 - d. organisations of national or regional importance which, in accordance with their articles, are dedicated to consumer protection.
 
-<sup>3</sup> The obligation to provide information ceases to apply if the right to refuse to testify under Article 42 of the Federal Act of 4 December 1947[^42] on Federal Civil Procedure applies.
+<sup>3</sup> The obligation to provide information ceases to apply if the right to refuse to testify under Article 42 of the Federal Act of 4 December 1947[^43] on Federal Civil Procedure applies.
 
-<sup>4</sup> The provisions of the Criminal Procedure Code of 5 October 2007[^43] and the cantonal provisions on administrative procedure are reserved.[^44]
+<sup>4</sup> The provisions of the Criminal Procedure Code of 5 October 2007[^44] and the cantonal provisions on administrative procedure are reserved.[^45]
 
 ###### Art. 20 Implementation
 
@@ -243,7 +244,7 @@ The obligation to provide information applies to:
 
 <sup>2</sup> The Federal Council shall issue the implementing provisions.
 
-# Chapter 3a[^45] Cooperation with Foreign Supervisory Authorities
+# Chapter 3a[^46] Cooperation with Foreign Supervisory Authorities
 
 ###### Art. 21 Cooperation
 
@@ -267,19 +268,19 @@ The federal authorities responsible for implementing this Act may in the context
 - c. the financial modalities of the transaction;
 - d. the closure of post office boxes.
 
-<sup>2</sup> They may disclose the data if the data recipients provide an assurance that they will grant reciprocal rights and only process data for the purpose of combating unfair business practices. Articles 16 and 17 of the Data Protection Act of 25 September 2020[^46] otherwise apply.[^47]
+<sup>2</sup> They may disclose the data if the data recipients provide an assurance that they will grant reciprocal rights and only process data for the purpose of combating unfair business practices. Articles 16 and 17 of the Data Protection Act of 25 September 2020[^47] otherwise apply.[^48]
 
 <sup>3</sup> If the data recipient is an international organisation or an international body, they may disclose the data without being granted reciprocal rights.
 
 # Chapter 4 Criminal Provisions
 
-###### Art. 23[^48] Unfair competition
+###### Art. 23[^49] Unfair competition
 
-<sup>1</sup> Any person who wilfully competes unfairly in terms of Articles 3, 4, 5 or 6 shall on complaint be liable to a custodial sentence not exceeding three years or a monetary penalty.[^49]
+<sup>1</sup> Any person who wilfully competes unfairly in terms of Articles 3, 4, 5 or 6 shall on complaint be liable to a custodial sentence not exceeding three years or a monetary penalty.[^50]
 
 <sup>2</sup> Any person who has the right under Articles 9 or 10 to bring civil proceedings may file a criminal complaint.
 
-<sup>3</sup> The Confederation has the rights of a private claimant in the proceedings.[^50]
+<sup>3</sup> The Confederation has the rights of a private claimant in the proceedings.[^51]
 
 ###### Art. 24 Violation of the duty to indicate prices to consumers
 
@@ -287,23 +288,23 @@ The federal authorities responsible for implementing this Act may in the context
 
 Any person who wilfully:
 
-- a.[^51] breaches the duty to indicate prices (Art. 16) or to indicate the basic price (Art. 16*a*);
+- a.[^52] breaches the duty to indicate prices (Art. 16) or to indicate the basic price (Art. 16*a*);
 - b. breaches the regulations on indicating prices in advertising (Art. 17);
 - c. indicates prices in a misleading way (Art. 18);
 - d. breaches the obligation to provide information in connection with indicating prices (Art. 19);
-- e.[^52] breaches the Federal Council implementing regulations on indicating prices or indicating the basic price (Art. 16, 16*a* and 20),
+- e.[^53] breaches the Federal Council implementing regulations on indicating prices or indicating the basic price (Art. 16, 16*a* and 20),
 
-shall be liable to a fine not exceeding 20 000 francs.[^53]
+shall be liable to a fine not exceeding 20 000 francs.[^54]
 
 <sup>2</sup> If the offender acts through negligence, the penalty is a fine.
 
-###### Art. 25[^54]
+###### Art. 25[^55]
 
 ###### Art. 26 Offences in businesses
 
-Offences in businesses, by agents and suchlike are governed by Articles 6 and 7 of the Federal Act on Administrative Criminal Law of 22 March 1974[^55].
+Offences in businesses, by agents and suchlike are governed by Articles 6 and 7 of the Federal Act on Administrative Criminal Law of 22 March 1974[^56].
 
-###### Art. 26a[^56] Revocation and blocking of domain names and telephone numbers
+###### Art. 26a[^57] Revocation and blocking of domain names and telephone numbers
 
 <sup>1</sup>
 
@@ -318,13 +319,13 @@ If domain names or telephone numbers have been used in order to commit a crimina
 
 <sup>1</sup> Prosecution is the responsibility of the cantons.
 
-<sup>2</sup> The cantonal authorities shall provide the Office of the Attorney General of Switzerland and the Federal Department of Economic Affairs, Education and Research[^57] with full details of all judgments, summary penalty orders and decisions to dismiss proceedings without delay and free of charge.[^58]
+<sup>2</sup> The cantonal authorities shall provide the Office of the Attorney General of Switzerland and the Federal Department of Economic Affairs, Education and Research[^58] with full details of all judgments, summary penalty orders and decisions to dismiss proceedings without delay and free of charge.[^59]
 
 # Chapter 5 Final Provisions
 
 ###### Art. 28 Repeal of current legislation
 
-The Federal Act of 30 September 1943[^59] on Unfair Competition is repealed.
+The Federal Act of 30 September 1943[^60] on Unfair Competition is repealed.
 
 ###### Art. 29 Referendum and commencement
 
@@ -332,7 +333,7 @@ The Federal Act of 30 September 1943[^59] on Unfair Competition is repealed.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 March 1988[^60]
+Commencement date: 1 March 1988[^61]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
@@ -351,46 +352,47 @@ Commencement date: 1 March 1988[^60]
 [^15]: Inserted by No I of the FA of 17 June 2011 (AS 2011 4909; BBl 2009 6151). Amended by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^16]: Inserted by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^17]: Inserted by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^18]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^19]: Inserted by No II of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
-[^20]: Repealed by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, with effect from 1 July 2006 (AS 2006 2371; BBl 2004 6983).
-[^21]: Amended by No II of the FA of 13 Dec. 2013 (Repeal of Provisions on Pre-Payment Agreements), in force since 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
-[^22]: Inserted by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, in force since 1 July 2006 (AS 2006 2371; BBl 2004 6983).
-[^23]: The correction by the FA Drafting Committee of 10 Dec. 2015, published on 31 Dec. 2015, relates to the Italian text only (AS 2015 5999).
-[^24]: Amended by No I of the FA of 17 June 2011, in force since 1 July 2012 (AS 2011 4909; BBl 2009 6151).
-[^25]: Inserted by No I of the FA of 17 June 2022, in force since 1 Dec. 2022 (AS 2022 690; BBl 2021 2858).
-[^26]: Amended by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^18]: Inserted by Annex No I of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 376; BBl 2022 2651).
+[^19]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^20]: Inserted by No II of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
+[^21]: Repealed by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, with effect from 1 July 2006 (AS 2006 2371; BBl 2004 6983).
+[^22]: Amended by No II of the FA of 13 Dec. 2013 (Repeal of Provisions on Pre-Payment Agreements), in force since 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
+[^23]: Inserted by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, in force since 1 July 2006 (AS 2006 2371; BBl 2004 6983).
+[^24]: The correction by the FA Drafting Committee of 10 Dec. 2015, published on 31 Dec. 2015, relates to the Italian text only (AS 2015 5999).
+[^25]: Amended by No I of the FA of 17 June 2011, in force since 1 July 2012 (AS 2011 4909; BBl 2009 6151).
+[^26]: Inserted by No I of the FA of 17 June 2022, in force since 1 Dec. 2022 (AS 2022 690; BBl 2021 2858).
 [^27]: Amended by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^28]: SR 220
-[^29]: Amended by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^30]: Inserted by No I of the FA of 20 March 1992 (AS 1992 1514; BBl 1992 I 355). Repealed by No I of the FA of 17 June 2011, with effect from 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^31]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^28]: Amended by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^29]: SR 220
+[^30]: Amended by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^31]: Inserted by No I of the FA of 20 March 1992 (AS 1992 1514; BBl 1992 I 355). Repealed by No I of the FA of 17 June 2011, with effect from 1 April 2012 (AS 2011 4909; BBl 2009 6151).
 [^32]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^33]: SR 291
-[^34]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^35]: Repealed by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^36]: Inserted by No I of the FA of 18 June 1993, in force since 1 April 1994 (AS 1994 375; BBl 1993 I 805).
-[^37]: Repealed by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^33]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^34]: SR 291
+[^35]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^36]: Repealed by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^37]: Inserted by No I of the FA of 18 June 1993, in force since 1 April 1994 (AS 1994 375; BBl 1993 I 805).
 [^38]: Repealed by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^39]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^40]: Repealed by Art. 26 of the Metrology Act of 17 June 2011, with effect from 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^41]: Inserted by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^42]: SR 273
-[^43]: SR 312.0
-[^44]: Amended by Annex 1 No II 7 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^45]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^46]: SR 235.1
-[^47]: Second sentence amended by Annex 1 No II 23 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^48]: Amended by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, in force since 1 July 2006 (AS 2006 2371; BBl 2004 6983).
-[^49]: Amended by No II 1 of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^50]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^51]: Amended by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^39]: Repealed by Annex 1 No II 15 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^40]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^41]: Repealed by Art. 26 of the Metrology Act of 17 June 2011, with effect from 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^42]: Inserted by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^43]: SR 273
+[^44]: SR 312.0
+[^45]: Amended by Annex 1 No II 7 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^46]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^47]: SR 235.1
+[^48]: Second sentence amended by Annex 1 No II 23 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^49]: Amended by Art. 2 No 1 of the FD of 7 Oct. 2005 on the Adoption and Implementation of the Council of Europe Criminal Law Convention on Corruption and its Additional Protocol, in force since 1 July 2006 (AS 2006 2371; BBl 2004 6983).
+[^50]: Amended by No II 1 of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
+[^51]: Inserted by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
 [^52]: Amended by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^53]: Amended by Art. 333 of the Swiss Criminal Code in its version in the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^54]: Repealed by No I of the FA of 24 March 1995, with effect from 1 Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
-[^55]: SR 313.0
-[^56]: Inserted by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^57]: Name in accordance with No I 5 of the O of 15 June 2012 (Restructuring the Departments), in force since 1 Jan. 2013 (AS 2012 3655).
-[^58]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
-[^59]: [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
-[^60]: FCD of 14 Dec. 1987.
+[^53]: Amended by Art. 26 of the Metrology Act of 17 June 2011, in force since 1 Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^54]: Amended by Art. 333 of the Swiss Criminal Code in its version in the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^55]: Repealed by No I of the FA of 24 March 1995, with effect from 1 Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
+[^56]: SR 313.0
+[^57]: Inserted by Annex No 2 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^58]: Name in accordance with No I 5 of the O of 15 June 2012 (Restructuring the Departments), in force since 1 Jan. 2013 (AS 2012 3655).
+[^59]: Amended by No I of the FA of 17 June 2011, in force since 1 April 2012 (AS 2011 4909; BBl 2009 6151).
+[^60]: [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
+[^61]: FCD of 14 Dec. 1987.
