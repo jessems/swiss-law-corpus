@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "913.1"
 title: "Loi sur les améliorations structurelles"
 lang: "fr"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/239262/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8567"
 format: "pdf"
 ---
@@ -783,7 +783,7 @@ b) Comité
 1. Composition
 
 Art. 56 1 Selon l'importance de l'entreprise, le comité est formé de trois à
-neuf membres dont la majorité doivent être membres du syndicat.
+dix-neuf membres dont la majorité doivent être membres du syndicat.25)
 2 Le président ne doit pas nécessairement être membre du syndicat. Il a le
 
 droit de vote dans tous les cas.
@@ -1659,6 +1659,8 @@ depuis le 1er juin 2012
 (LGEaux), en vigueur depuis le 1er février 2016 (RSJU 814.20)
 24) Nouvelle teneur selon l'article 25 de la loi du 6 septembre 2023 concernant les
 marchés publics (LPM-JU), en vigueur depuis le 1er mai 2024 (RSJU 174.1)
+25) Nouvelle teneur selon le ch. I de la loi du 25 septembre 2024, en vigueur depuis le
+1er janvier 2025
 2)
 
 29
