@@ -3,308 +3,231 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/242116/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263046/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.050
-
 Legge sulla responsabilità dello Stato (LRS)
-del 5 dicembre 2006 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni1),
-visti gli art. 26 e 31 della Costituzione cantonale2);
-visto il messaggio del Governo del 22 agosto 20063),
+del 5 dicembre 2006 (stato 1 gennaio 2025)
+
+Il Gran Consiglio del Cantone dei Grigioni[^1],
+
+visti gli art. 26 e 31 della Costituzione cantonale[^2];
+
+visto il messaggio del Governo del 22 agosto 2006[^3],
+
 decide:
 
-1. Disposizioni generali
-Art. 1
-Campo d'applicazione
-1
-Sono soggetti alla presente legge:
-a) * il Cantone, le regioni e i comuni, nonché gli altri enti di diritto pubblico e i loro istituti autonomi (enti pubblici);
-b)
-gli organi di questi enti pubblici;
-c)
-le persone al servizio di questi enti pubblici nell'esercizio delle attività di servizio.
-2
-Sono fatte salve le disposizioni in materia di responsabilità civile del Codice delle
-obbligazioni per attività professionali, nonché le disposizioni speciali in materia di
-responsabilità civile di altre leggi.
-3
-In caso di istanze d'indennizzo di procedura penale nei confronti del Cantone, le disposizioni sulla responsabilità dello Stato si applicano unicamente se l'istanza non è
-stata giudicata nella procedura penale. *
-4
-Per quanto la presente legge non contenga alcuna norma, si applicano le disposizioni della sezione del Codice delle obbligazioni sulle obbligazioni derivanti da atti illeciti (art. 41 e segg.)4). *
+# 1. Disposizioni generali
 
-1)
-2)
-3)
-4)
+###### Art. 1 Campo d'applicazione
 
-PGC 2006/2007, 665
-CSC 110.100
-Pagina 1347
-RS 220
+<sup>1</sup> Sono soggetti alla presente legge:
 
-* Tabelle con le modifiche in fondo all'atto normativo
+- a) \* il Cantone, le regioni e i comuni, nonché gli altri enti di diritto pubblico e i loro istituti autonomi (enti pubblici);
+- b) gli organi di questi enti pubblici;
+- c) le persone al servizio di questi enti pubblici nell'esercizio delle attività di servizio.
 
-1
+<sup>2</sup> Sono fatte salve le disposizioni in materia di responsabilità civile del Codice delle obbligazioni per attività professionali, nonché le disposizioni speciali in materia di responsabilità civile di altre leggi.
 
-170.050
-Art. 2
-Concetti
-1
-Sono considerati organi (art. 1 cpv. 1 lett. b) le autorità di questi enti pubblici e i
-tribunali.
-2
-Sono considerate persone al servizio di questi enti pubblici (art. 1 cpv. 1 lett. c):
-a)
-tutte le persone che si trovano in un rapporto di lavoro con essi;
-b)
-le persone alle quali questi hanno delegato l'adempimento di compiti.
+<sup>3</sup> In caso di istanze d'indennizzo di procedura penale nei confronti del Cantone, le disposizioni sulla responsabilità dello Stato si applicano unicamente se l'istanza non è stata giudicata nella procedura penale. \*
 
-2. Responsabilità dell'ente pubblico
-Art. 3
-Danni illeciti
-1
-Gli enti pubblici rispondono per danni causati illecitamente a terzi da parte dei loro
-organi e delle persone al loro servizio nell'esercizio delle attività di servizio.
-Art. 4
-Danni leciti
-1
-Gli enti pubblici rispondono per danni causati lecitamente, se a singole o poche
-persone viene causato un danno eccessivamente grave e non si può pretendere che il
-danneggiato si assuma il danno.
-2
-La responsabilità degli enti pubblici per atti leciti viene meno segnatamente se:
-a)
-gli enti pubblici hanno agito a fini professionali;
-b)
-il danneggiato ha provocato il danno con il proprio agire.
-3
-Laddove esistono regolamentazioni di leggi speciali, queste hanno la precedenza.
-Art. 5
-Riparazione morale
-1
-Gli enti pubblici sono tenuti ad assumersi anche prestazioni a titolo di riparazione
-morale, se sono soddisfatti i relativi presupposti (art. 49 CO)5).
-Art. 6
-Competenza e procedura
-1
-Il Tribunale amministrativo giudica nella procedura d'azione i diritti risultanti dalla
-presente legge.
-2
-Le parti sono tenute ad esporre al Tribunale la fattispecie della vertenza. Il Tribunale pone alla base della sua procedura soltanto dati di fatto fatti valere tempestivamente.
-Art. 7
-Riduzione ed esclusione del diritto
-1
-Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di altri ausili giuridici che avrebbero potuto evitare, ridurre o riparare il danno, il Tribunale decide secondo il suo libero apprezzamento se si debba proteggere l'azione e in quale
-misura.
-5)
+<sup>4</sup> Per quanto la presente legge non contenga alcuna norma, si applicano le disposizioni della sezione del Codice delle obbligazioni sulle obbligazioni derivanti da atti illeciti (art. 41 e segg.)[^4]. \*
 
-2
+###### Art. 2 Concetti
 
-RS 220
+<sup>1</sup> Sono considerati organi (art. 1 cpv. 1 lett. b) le autorità di questi enti pubblici e i tribunali.
 
-170.050
-2
+<sup>2</sup> Sono considerate persone al servizio di questi enti pubblici (art. 1 cpv. 1 lett. c):
 
-Se una disposizione, una decisione o una sentenza vengono modificate nella procedura d'impugnazione o nella procedura di vigilanza, l'ente pubblico risponde soltanto
-in caso d'intenzionalità o di negligenza grave dell'istanza inferiore.
-3
-Per danni sorti in seguito ad un'informazione sbagliata gli enti pubblici rispondono
-soltanto in caso d'intenzionalità e di negligenza grave.
-4
-Lo Stato non risponde per danni sorti dalla procedura legislativa.
-Art. 8
-Prescrizione
-1
-Il diritto al risarcimento del danno si prescrive entro un anno dal giorno in cui il
-danneggiato è venuto a conoscenza del danno e della persona tenuta al risarcimento,
-in ogni caso una volta trascorsi dieci anni dal giorno dell'atto che ha causato il danno.
-2
-Se l'azione deriva da un atto punibile per il quale il diritto penale prevede una prescrizione più lunga, questa si applica anche all'azione civile.
-Art. 9
-Diversi enti pubblici
-1
-Qualora diversi enti pubblici abbiano causato in comune e illecitamente un danno
-ad un terzo, essi rispondono solidalmente.
+- a) tutte le persone che si trovano in un rapporto di lavoro con essi;
+- b) le persone alle quali questi hanno delegato l'adempimento di compiti.
 
-3. Responsabilità degli organi e delle persone al loro servizio
-Art. 10
-Esclusione del diritto d'azione diretta
-1
-È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi e le per sone colpevoli.
-Art. 11
-Danno causato all'ente pubblico
-1
-Gli organi e le persone al servizio degli enti pubblici rispondono nei confronti di
-questi ultimi per il danno causato illecitamente, violando intenzionalmente o per negligenza grave il loro obbligo di servizio nell'esercizio delle attività di servizio.
-2
-La responsabilità vale parimenti per indennizzi dell'imputato secondo le disposizioni di procedura penale. *
-Art. 12
-Danno causato in comune
-1
-Per un danno causato in comune gli organi degli enti pubblici e le persone al loro
-servizio rispondono in comune.
-2
-Le pretese vengono fatte valere in base alla colpa.
+# 2. Responsabilità dell'ente pubblico
 
-3
+###### Art. 3 Danni illeciti
 
-170.050
-Art. 13
-Riduzione della pretesa di risarcimento, rinuncia
-1
-La pretesa di risarcimento può essere ridotta o vi si può rinunciare completamente,
-se con il risarcimento dell'intero danno il responsabile verrebbe a trovarsi in una si tuazione di bisogno.
-Art. 14
-Competenza e procedura
-1
-Il Tribunale amministrativo giudica nella procedura d'azione le pretese risultanti
-dalla presente legge nei confronti degli organi di enti pubblici e di persone al loro
-servizio.
-2
-È ammessa l'azione in via adesiva per fare valere pretese di diritto civile conformemente al Codice di procedura penale6). *
-Art. 15
-Prescrizione
-1
-Il diritto di regresso si prescrive entro un anno dall'accertamento della responsabilità mediante sentenza giudiziaria o transazione giudiziale, in ogni caso una volta trascorsi cinque anni dall'accertamento o dal riconoscimento della responsabilità.
+<sup>1</sup> Gli enti pubblici rispondono per danni causati illecitamente a terzi da parte dei loro organi e delle persone al loro servizio nell'esercizio delle attività di servizio.
 
-4. Disposizioni finali
-Art. 16
-Abrogazione di atti normativi
-1
-Con l'entrata in vigore della presente legge è abrogata la legge sulla responsabilità
-delle autorità, dei funzionari e delle corporazioni di diritto pubblico del 29 ottobre
-19447).
-Art. 17
+###### Art. 4 Danni leciti
 
-Modifica del diritto previgente8)
+<sup>1</sup> Gli enti pubblici rispondono per danni causati lecitamente, se a singole o poche persone viene causato un danno eccessivamente grave e non si può pretendere che il danneggiato si assuma il danno.
 
-Art. 18
-Diritto transitorio
-1
-Per le procedure pendenti al momento dell'entrata in vigore della presente legge fa
-stato la procedura secondo il diritto previgente.
-Art. 19
-Referendum ed entrata in vigore
-1
-La presente legge è soggetta a referendum facoltativo9).
-2
-Il Governo stabilisce la data dell'entrata in vigore10).
+<sup>2</sup> La responsabilità degli enti pubblici per atti leciti viene meno segnatamente se:
 
-6)
+- a) gli enti pubblici hanno agito a fini professionali;
+- b) il danneggiato ha provocato il danno con il proprio agire.
 
-RS 312.0
-aRB 57 e AGS 1994, 3001
-8)
-Le modifiche del diritto previgente non vengono indicate.
-9)
-Il termine di referendum è scaduto inutilizzato il 14 mar. 2007
-10)
-Posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
-7)
+<sup>3</sup> Laddove esistono regolamentazioni di leggi speciali, queste hanno la precedenza.
 
-4
+###### Art. 5 Riparazione morale
 
-170.050
+<sup>1</sup> Gli enti pubblici sono tenuti ad assumersi anche prestazioni a titolo di riparazione morale, se sono soddisfatti i relativi presupposti (art. 49 CO)[^5].
+
+###### Art. 6 Competenza e procedura 1. Tribunali civili \*
+
+<sup>1</sup> Le pretese derivanti dalla presente legge che non si fondano sulla condotta del Tribunale d'appello o di persone che agiscono per esso vengono giudicate dal tribunale civile presso la sede dell'ente pubblico convenuto. \*
+
+<sup>2</sup> Con la propria istanza all'autorità di conciliazione, l'attore determina la lingua ufficiale cantonale nella quale vengono condotti procedimenti contro il Cantone, contro suoi enti di diritto pubblico o contro suoi istituti autonomi. Se la lingua del procedimento diverge dalla lingua ufficiale della regione, la giudicatura di pace competente può essere completata da un membro di un'altra giudicatura di pace designato dal tribunale regionale competente per territorio e il tribunale regionale competente può essere completato da un giudice a titolo principale di un altro tribunale regionale designato dal Tribunale d'appello. I membri cui si fa ricorso dispongono delle capacità linguistiche necessarie. \*
+
+<sup>3</sup> Per il resto la procedura dinanzi all'autorità di conciliazione e dinanzi al tribunale regionale nonché l'impugnazione dinanzi al Tribunale d'appello si conformano al Codice di diritto processuale civile svizzero[^6]. \*
+
+###### Art. 6a \* 2. Tribunale della magistratura
+
+<sup>1</sup> Le pretese derivanti dalla presente legge che si fondano sul comportamento del Tribunale d'appello o di persone che agiscono per esso vengono giudicate dal Tribunale della magistratura.
+
+<sup>2</sup> Le parti devono esporre al Tribunale i fatti sui quali fondano le proprie richieste nelle memorie e indicare i mezzi di prova. Successivamente i fatti possono essere tenuti in considerazione soltanto alle condizioni previste dall'articolo 229 capoverso 1 e capoverso 2 del Codice di diritto processuale civile svizzero[^7].
+
+<sup>3</sup> Per il resto la procedura si conforma alla legge sulla giustizia amministrativa[^8].
+
+###### Art. 7 Riduzione ed esclusione del diritto
+
+<sup>1</sup> Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di altri ausili giuridici che avrebbero potuto evitare, ridurre o riparare il danno, il Tribunale decide secondo il suo libero apprezzamento se si debba proteggere l'azione e in quale misura.
+
+<sup>2</sup> Se una disposizione, una decisione o una sentenza vengono modificate nella procedura d'impugnazione o nella procedura di vigilanza, l'ente pubblico risponde soltanto in caso d'intenzionalità o di negligenza grave dell'istanza inferiore.
+
+<sup>3</sup> Per danni sorti in seguito ad un'informazione sbagliata gli enti pubblici rispondono soltanto in caso d'intenzionalità e di negligenza grave.
+
+<sup>4</sup> Lo Stato non risponde per danni sorti dalla procedura legislativa.
+
+###### Art. 8 Prescrizione
+
+<sup>1</sup> Il diritto al risarcimento del danno si prescrive entro un anno dal giorno in cui il danneggiato è venuto a conoscenza del danno e della persona tenuta al risarcimento, in ogni caso una volta trascorsi dieci anni dal giorno dell'atto che ha causato il danno.
+
+<sup>2</sup> Se l'azione deriva da un atto punibile per il quale il diritto penale prevede una prescrizione più lunga, questa si applica anche all'azione civile.
+
+###### Art. 9 Diversi enti pubblici
+
+<sup>1</sup> Qualora diversi enti pubblici abbiano causato in comune e illecitamente un danno ad un terzo, essi rispondono solidalmente.
+
+###### Art. 9a \* Competenza e procedura in altri casi di responsabilità dello Stato
+
+<sup>1</sup> La competenza e la procedura per far valere pretese di diritto sulla responsabilità dello Stato non disciplinate dalla presente legge si conformano all'articolo 6, se il diritto speciale non prevede nulla di diverso.
+
+# 3. Responsabilità degli organi e delle persone al loro servizio
+
+###### Art. 10 Esclusione del diritto d'azione diretta
+
+<sup>1</sup> È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi e le persone colpevoli.
+
+###### Art. 11 Danno causato all'ente pubblico
+
+<sup>1</sup> Gli organi e le persone al servizio degli enti pubblici rispondono nei confronti di questi ultimi per il danno causato violando intenzionalmente o per negligenza grave il loro obbligo di servizio nell'esercizio delle attività di servizio. \*
+
+<sup>2</sup> … \*
+
+###### Art. 12 Danno causato in comune
+
+<sup>1</sup> Per un danno causato in comune gli organi degli enti pubblici e le persone al loro servizio rispondono in comune.
+
+<sup>2</sup> Le pretese vengono fatte valere in base alla colpa.
+
+###### Art. 13 Riduzione della pretesa di risarcimento, rinuncia
+
+<sup>1</sup> La pretesa di risarcimento può essere ridotta o vi si può rinunciare completamente, se con il risarcimento dell'intero danno il responsabile verrebbe a trovarsi in una situazione di bisogno.
+
+###### Art. 14 Competenza e procedura
+
+<sup>1</sup> Le pretese derivanti dalla presente legge nei confronti di persone al servizio del Tribunale d'appello vengono giudicate dal Tribunale della magistratura quale unica istanza cantonale in procedura d'azione amministrativa. \*
+
+<sup>1bis</sup> Le pretese derivanti dalla presente legge nei confronti di organi degli enti pubblici e di persone al loro servizio vengono giudicate dal Tribunale d'appello quale unica istanza cantonale nella procedura d'azione amministrativa, nella misura in cui non sia competente il Tribunale della magistratura. \*
+
+<sup>2</sup> … \*
+
+###### Art. 15 Prescrizione
+
+<sup>1</sup> Il diritto di regresso si prescrive entro un anno dall'accertamento della responsabilità mediante sentenza giudiziaria o transazione giudiziale, in ogni caso una volta trascorsi cinque anni dall'accertamento o dal riconoscimento della responsabilità.
+
+###### Art. 15a \* Competenza e procedura in altri casi di responsabilità dello Stato
+
+<sup>1</sup> La competenza e la procedura per far valere pretese di diritto sulla responsabilità dello Stato nei confronti di organi degli enti pubblici e di persone al loro servizio non disciplinate dalla presente legge si conformano all'articolo 14 capoverso 1<sup>bis</sup>, se il diritto speciale non prevede nulla di diverso.
+
+# 4. Disposizioni finali
+
+###### Art. 16 Abrogazione di atti normativi
+
+<sup>1</sup> Con l'entrata in vigore della presente legge è abrogata la legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico del 29 ottobre 1944[^9].
+
+###### Art. 17 Modifica del diritto previgente[^10]
+
+###### Art. 18 Diritto transitorio
+
+<sup>1</sup> Per le procedure pendenti al momento dell'entrata in vigore della presente legge fa stato la procedura secondo il diritto previgente.
+
+<sup>2</sup> I procedimenti pendenti al momento dell'entrata in vigore della modifica della presente legge e per la cui evasione il nuovo diritto prevede una diversa competenza vengono portati avanti dai tribunali competenti secondo il nuovo diritto sulla base del nuovo diritto procedurale. \*
+
+<sup>3</sup> Dopo l'entrata in vigore della modifica della presente legge, le pretese derivanti dalla presente legge che si fondano sul comportamento del Tribunale cantonale o del Tribunale amministrativo o di persone che agiscono per essi vengono giudicate dal Tribunale della magistratura sulla base del nuovo diritto procedurale. \*
+
+###### Art. 19 Referendum ed entrata in vigore
+
+<sup>1</sup> La presente legge è soggetta a referendum facoltativo[^11].
+
+<sup>2</sup> Il Governo stabilisce la data dell'entrata in vigore[^12].
 
 Tabella modifiche - Secondo decisione
-Decisione
-05.12.2006
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-13.01.2015
-02.02.2016
 
-Entrata in vigore
-01.05.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2017
-
-Elemento
-atto normativo
-Art. 1 cpv. 3
-Art. 1 cpv. 4
-Art. 11 cpv. 2
-Art. 14 cpv. 2
-Art. 1 cpv. 1, a)
-Art. 1 cpv. 1, a)
-
-Cambiamento
-prima versione
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-
-Rimando AGS
-2010, 2402
-2010, 2402
-2010, 2402
-2010, 2402
-2015-005
-2016-001
-
-5
-
-170.050
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 05.12.2006 | 01.05.2007 | atto normativo | prima versione | - |
+| 16.06.2010 | 01.01.2011 | Art. 1 cpv. 3 | modifica | 2010, 2402 |
+| 16.06.2010 | 01.01.2011 | Art. 1 cpv. 4 | introduzione | 2010, 2402 |
+| 16.06.2010 | 01.01.2011 | Art. 11 cpv. 2 | introduzione | 2010, 2402 |
+| 16.06.2010 | 01.01.2011 | Art. 14 cpv. 2 | modifica | 2010, 2402 |
+| 13.01.2015 | 01.01.2016 | Art. 1 cpv. 1, a) | modifica | 2015-005 |
+| 02.02.2016 | 01.01.2017 | Art. 1 cpv. 1, a) | modifica | 2016-001 |
+| 14.06.2022 | 01.01.2025 | Art. 6 | modifica titolo | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 6 cpv. 1 | modifica | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 6 cpv. 2 | modifica | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 6 cpv. 3 | introduzione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 6a | introduzione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 9a | introduzione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 11 cpv. 1 | modifica | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 11 cpv. 2 | abrogazione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 14 cpv. 1 | modifica | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 14 cpv. 1<sup>bis</sup> | introduzione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 14 cpv. 2 | abrogazione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 15a | introduzione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 18 cpv. 2 | introduzione | 2023-008 |
+| 14.06.2022 | 01.01.2025 | Art. 18 cpv. 3 | introduzione | 2023-008 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1 cpv. 1, a)
-Art. 1 cpv. 1, a)
-Art. 1 cpv. 3
-Art. 1 cpv. 4
-Art. 11 cpv. 2
-Art. 14 cpv. 2
 
-6
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 05.12.2006 | 01.05.2007 | prima versione | - |
+| Art. 1 cpv. 1, a) | 13.01.2015 | 01.01.2016 | modifica | 2015-005 |
+| Art. 1 cpv. 1, a) | 02.02.2016 | 01.01.2017 | modifica | 2016-001 |
+| Art. 1 cpv. 3 | 16.06.2010 | 01.01.2011 | modifica | 2010, 2402 |
+| Art. 1 cpv. 4 | 16.06.2010 | 01.01.2011 | introduzione | 2010, 2402 |
+| Art. 6 | 14.06.2022 | 01.01.2025 | modifica titolo | 2023-008 |
+| Art. 6 cpv. 1 | 14.06.2022 | 01.01.2025 | modifica | 2023-008 |
+| Art. 6 cpv. 2 | 14.06.2022 | 01.01.2025 | modifica | 2023-008 |
+| Art. 6 cpv. 3 | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
+| Art. 6a | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
+| Art. 9a | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
+| Art. 11 cpv. 1 | 14.06.2022 | 01.01.2025 | modifica | 2023-008 |
+| Art. 11 cpv. 2 | 16.06.2010 | 01.01.2011 | introduzione | 2010, 2402 |
+| Art. 11 cpv. 2 | 14.06.2022 | 01.01.2025 | abrogazione | 2023-008 |
+| Art. 14 cpv. 1 | 14.06.2022 | 01.01.2025 | modifica | 2023-008 |
+| Art. 14 cpv. 1<sup>bis</sup> | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
+| Art. 14 cpv. 2 | 16.06.2010 | 01.01.2011 | modifica | 2010, 2402 |
+| Art. 14 cpv. 2 | 14.06.2022 | 01.01.2025 | abrogazione | 2023-008 |
+| Art. 15a | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
+| Art. 18 cpv. 2 | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
+| Art. 18 cpv. 3 | 14.06.2022 | 01.01.2025 | introduzione | 2023-008 |
 
-Decisione
-05.12.2006
-13.01.2015
-02.02.2016
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-
-Entrata in vigore
-01.05.2007
-01.01.2016
-01.01.2017
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Cambiamento
-prima versione
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica
-
-Rimando AGS
-2015-005
-2016-001
-2010, 2402
-2010, 2402
-2010, 2402
-2010, 2402
+[^1]: PGC 2006/2007, 665
+[^2]: CSC 110.100
+[^3]: Pagina 1347
+[^4]: RS 220
+[^5]: RS 220
+[^6]: RS 272
+[^7]: RS 272
+[^8]: CSC 370.100
+[^9]: aRB 57 e AGS 1994, 3001
+[^10]: Le modifiche del diritto previgente non vengono indicate.
+[^11]: Il termine di referendum è scaduto inutilizzato il 14 mar. 2007
+[^12]: Posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
