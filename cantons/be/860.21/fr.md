@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.21"
 title: "Verordnung über die sozialen Leistungsangebote"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242830/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les programmes d’action sociale (OPASoc)
-du 24.11.2021 (état au 01.01.2024)
+du 24.11.2021 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 8, alinéa 3, l’article 16, alinéa 2, l’article 19, alinéa 3, l’article 20, alinéa 3, l’article 29, alinéa 2, l’article 80, alinéa 3, l’article 83, alinéa 4, l’article 84, alinéa 4, l’article 85, alinéa 5, l’article 89, alinéa 2, l’article 92, alinéa 2,
@@ -26,8 +26,7 @@ sur proposition de la Direction de la santé, des affaires sociales et de l’in
 arrête:
 
 1 Dispositions générales
-Art. 1
-But
+Art. 1 But
 1
 La présente ordonnance vise à assurer
 a
@@ -55,8 +54,7 @@ RSB 860.2
 
 2
 
-Art. 2
-Champ d’application
+Art. 2 Champ d’application
 1
 La présente ordonnance règle
 a
@@ -74,16 +72,14 @@ les mesures concernant la formation et le perfectionnement dans les professions 
 
 2 Financement
 2.1 Généralités
-Art. 3
-Octroi de contributions
+Art. 3 Octroi de contributions
 1
 Les programmes d’action sociale réalisés par les fournisseurs de prestations
 sont rétribués par le canton ou par les communes sous forme de contributions.
 2
 
 Les contributions peuvent être octroyées par contrat de prestations ou par décision.
-Art. 4
-Subsidiarité
+Art. 4 Subsidiarité
 1
 Les coûts d’exploitation et les coûts d’investissement peuvent être pris en
 charge par le canton et par les communes uniquement dans la mesure où il
@@ -101,8 +97,7 @@ les contributions des bénéficiaires et les émoluments à leur charge ainsi
 que
 les fonds propres des fournisseurs de prestations.
 
-Art. 5
-Prise en compte des fonds propres
+Art. 5 Prise en compte des fonds propres
 1
 La prise en compte appropriée des fonds propres doit être réglée dans le
 contrat de prestations ou dans la décision de subventionnement.
@@ -128,8 +123,7 @@ les éventuelles réserves issues d’excédents de couverture et
 les réserves latentes dissoutes suite au changement du système de présentation des comptes.
 
 2.2 Subventions d’exploitation
-Art. 6
-Montant des contributions
+Art. 6 Montant des contributions
 1
 Les contributions versées aux fournisseurs sont axées sur les prestations et
 fixées, si possible, de manière prospective et, si cela est judicieux, sur la base
@@ -144,13 +138,11 @@ La Direction de la santé, des affaires sociales et de l’intégration (DSSI) e
 habilitée à limiter uniformément les coûts imputables pour fixer le montant des
 contributions et à définir des coûts plafonds, pour autant que les contributions
 ne soient pas établies par le Conseil-exécutif en vertu de la présente ordonnance.
-Art. 7
-Aides financières
+Art. 7 Aides financières
 1
 Des aides financières peuvent être accordées pour des tâches ou des projets
 spécifiques et être fixées sous forme de forfaits.
-Art. 8
-Tarif des prestations
+Art. 8 Tarif des prestations
 1
 Les modalités d’application des tarifs doivent être réglées dans les contrats
 de prestations ou dans les décisions de subventionnement.
@@ -158,8 +150,7 @@ de prestations ou dans les décisions de subventionnement.
 
 La DSSI peut édicter des prescriptions tarifaires.
 
-Art. 9
-Comptabilité
+Art. 9 Comptabilité
 1
 Les fournisseurs de prestations tiennent leur comptabilité selon des
 consignes uniformes.
@@ -206,8 +197,7 @@ la durée effective d’utilisation du bien et la durée d’affectation prévue
 lors de l’octroi de la subvention.
 
 2.3.2 Dispositions particulières concernant les prêts
-Art. 11
-Taux d’intérêt
+Art. 11 Taux d’intérêt
 1
 Le taux d’intérêt de base du prêt correspond au taux de référence établi par
 l’Office fédéral du logement au moment du prêt.
@@ -224,8 +214,7 @@ en règle générale de 0,25 pour cent par an pendant ladite durée.
 
 Il est réduit de manière appropriée en particulier si le prêt est garanti par un
 gage immobilier.
-Art. 12
-Durée
+Art. 12 Durée
 1
 La DSSI octroie en règle générale des prêts pour une durée de dix ans au
 maximum.
@@ -233,8 +222,7 @@ maximum.
 
 Elle peut fixer une durée plus longue, en particulier pour les projets de
 construction.
-Art. 13
-Remboursement
+Art. 13 Remboursement
 1
 La DSSI détermine au préalable le taux annuel de remboursement pour toute
 la durée du prêt.
@@ -272,8 +260,7 @@ en fin de vie.
 6
 
 2.4.2 Coûts des soins en mode résidentiel
-Art. 15
-Contribution du canton
+Art. 15 Contribution du canton
 1
 L’Office de la santé rémunère les fournisseurs de prestations pour les coûts
 des soins résidentiels prodigués à des personnes domiciliées dans le canton
@@ -290,31 +277,39 @@ CHF 0.00 par jour
 b
 Degré de soins 2
 CHF 0.00 par jour
-c * Degré de soins 3
-CHF 5.95 par jour
-d * Degré de soins 4
-CHF 19.45 par jour
-e * Degré de soins 5
-CHF 32.95 par jour
-f * Degré de soins 6
-CHF 46.45 par jour
-g * Degré de soins 7
-CHF 59.95 par jour
-h * Degré de soins 8
-CHF 73.45 par jour
-j * Degré de soins 9
-CHF 86.95 par jour
-k * Degré de soins 10
-CHF 100.45 par jour
-l * Degré de soins 11
-CHF 113.95 par jour
-m * Degré de soins 12
-CHF 127.45 par jour
+c
+Degré de soins 3
+CHF 6.95 par jour
+d
+Degré de soins 4
+CHF 20.85 par jour
+e
+Degré de soins 5
+CHF 34.75 par jour
+f
+Degré de soins 6
+CHF 48.65 par jour
+g
+Degré de soins 7
+CHF 62.55 par jour
+h
+Degré de soins 8
+CHF 76.45 par jour
+i
+Degré de soins 9
+CHF 90.35 par jour
+k
+Degré de soins 10
+CHF 104.25 par jour
+l
+Degré de soins 11
+CHF 118.15 par jour
+m Degré de soins 12
+CHF 132.05 par jour
 3
 En cas de recours à des soins résidentiels dans un autre canton, l’Office de la
 santé rémunère les coûts conformément à l’article 25a, alinéa 5 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)2).
-Art. 16
-Remise des données
+Art. 16 Remise des données
 1
 Les fournisseurs de prestations de soins résidentiels remettent périodiquement à l’Office de la santé les données et indications requises pour
 a
@@ -347,13 +342,11 @@ parts des recettes générées respectivement par les soins, la prise en
 charge, l’infrastructure et l’hôtellerie.
 3
 L’Office de la santé fixe la périodicité de chaque remise de données.
-Art. 17
-Participation des bénéficiaires aux frais des prestations
+Art. 17 Participation des bénéficiaires aux frais des prestations
 1
 Les bénéficiaires participent aux coûts des soins résidentiels à hauteur du
 pourcentage maximal admis selon l’article 25a, alinéa 5 LAMal.
-Art. 18
-Planification des soins
+Art. 18 Planification des soins
 1
 L’Office de la santé planifie les prestations de soins résidentiels à fournir à la
 population du canton selon l’article 26, alinéa 1, lettre e LPASoc et selon les
@@ -384,8 +377,7 @@ les résultats de la recherche en soins.
 4
 Elle prend en considération les secteurs de la chaîne des soins situés en
 amont et en aval dans la réalisation des tâches définies à l’alinéa 2.
-Art. 19
-Coordination et critères
+Art. 19 Coordination et critères
 1
 L’Office de la santé coordonne le type et le volume des prestations assurées
 par les fournisseurs dans le canton et, si cela est adéquat ou si la législation fédérale l’exige, par des fournisseurs hors canton.
@@ -401,8 +393,7 @@ la législation sur l’assurance-maladie pour évaluer et choisir les établiss
 
 8
 
-Art. 20
-Liste des EMS
+Art. 20 Liste des EMS
 1
 L’Office de la santé publie dans un média accessible à tous la liste des EMS
 au sens de l’article 39, alinéa 3 LAMal.
@@ -412,16 +403,14 @@ Internet est en particulier considéré comme média accessible à tous.
 
 2.4.3 Coûts des soins en mode ambulatoire
 2.4.3.1 Garantie de la couverture des besoins
-Art. 21
-Périmètres
+Art. 21 Périmètres
 1
 Afin d’assurer la couverture des besoins de la population en soins ambulatoires, l’Office de la santé divise le canton en périmètres appropriés.
 2
 
 Il tient compte pour ce faire des spécificités régionales.
 
-Art. 22
-Evaluation de la situation par périmètre
+Art. 22 Evaluation de la situation par périmètre
 1
 L’Office de la santé évalue la situation en matière de soins dans chaque périmètre en se fondant en règle générale sur la densité de l’offre et sur celle des
 services.
@@ -432,8 +421,7 @@ La densité de l’offre correspond au nombre de bénéficiaires couverts par fo
 
 La densité des services correspond au nombre d’équivalents plein temps
 dans les soins ambulatoires par 100 bénéficiaires.
-Art. 23
-Couverture en soins suffisante
+Art. 23 Couverture en soins suffisante
 1
 La couverture en soins ambulatoires est considérée comme assurée dans un
 périmètre lorsque
@@ -452,8 +440,7 @@ l’exige, l’Office de la santé décide si la couverture en soins peut être 
 
 2.4.3.2 Fournisseurs de prestations et conclusion de contrats avec des
 partenaires déterminants
-Art. 24
-Principe
+Art. 24 Principe
 1
 Sont admises à pratiquer à la charge de l’assurance obligatoire des soins selon l’article 35, alinéa 2, lettre e LAMal les personnes prodiguant des soins sur
 prescription médicale ou sur mandat médical ainsi que les organisations qui les
@@ -463,8 +450,7 @@ emploient.
 L’admission présuppose une autorisation d’exercer pour les infirmiers indépendants et les infirmières indépendantes et une autorisation d’exploiter pour
 les services de maintien à domicile, conformément à l’article 89, alinéa 1, lettre
 b LPASoc.
-Art. 25
-Contrats de prestations avec des partenaires déterminants
+Art. 25 Contrats de prestations avec des partenaires déterminants
 1
 L’Office de la santé
 a
@@ -495,8 +481,7 @@ sa contribution à la formation et au perfectionnement dans les professions
 de la santé non universitaires ainsi qu’à l’insertion professionnelle,
 sa participation active à un réseau de soins intégrés.
 
-Art. 26
-Durée du contrat et surcapacité
+Art. 26 Durée du contrat et surcapacité
 1
 Les contrats de prestations peuvent en règle générale être conclus pour une
 période de quatre ans.
@@ -509,8 +494,7 @@ période de quatre ans.
 
 Si l’Office de la santé constate l’apparition d’une surcapacité dans un périmètre pendant une période contractuelle, il réduit le nombre de partenaires
 contractuels pour la période suivante.
-Art. 27
-Tâches et obligations des partenaires contractuels
+Art. 27 Tâches et obligations des partenaires contractuels
 1
 Les partenaires contractuels doivent proposer dans leur périmètre toutes les
 prestations définies à l’article 7 de l’ordonnance du DFI du 29 septembre 1995
@@ -525,8 +509,7 @@ Ils ne sont pas autorisés à refuser des personnes de leur périmètre ayant be
 D’autres tâches et obligations peuvent découler des besoins spécifiques
 constatés dans un périmètre ou des objectifs de développement du service de
 maintien à domicile.
-Art. 28
-Information de la population
+Art. 28 Information de la population
 1
 L’Office de la santé publie dans un média accessible à tous une liste des partenaires contractuels qui assurent la garantie de la couverture des besoins en
 soins ambulatoires dans chaque périmètre.
@@ -539,8 +522,7 @@ violation de l’obligation de fournir les prestations visées à l’article 27
 Internet est en particulier considéré comme média accessible à tous.
 
 2.4.3.3 Financement
-Art. 29
-Contribution du canton
+Art. 29 Contribution du canton
 1
 L’Office de la santé rémunère les fournisseurs de prestations pour les coûts
 des soins ambulatoires prodigués à des personnes domiciliées dans le canton
@@ -580,18 +562,17 @@ Prestataires proposant des appartements protégés
 2. * Examens et traitements:
 3. * Soins de base:
 
-CHF 37.00 par heure
-CHF 37.40 par heure
-CHF 39.80 par heure
-CHF 30.30 par heure
-CHF 31.50 par heure
-CHF 34.40 par heure
-CHF 24.80 par heure
-CHF 25.10 par heure
-CHF 27.60 par heure
+CHF 37.90 par heure
+CHF 38.10 par heure
+CHF 40.50 par heure
+CHF 31.10 par heure
+CHF 32.20 par heure
+CHF 35.00 par heure
+CHF 25.60 par heure
+CHF 25.90 par heure
+CHF 28.20 par heure
 
-Art. 30
-Autres rétributions
+Art. 30 Autres rétributions
 1
 En complément au financement des coûts résiduels selon l’article 29, les partenaires contractuels mandatés par le canton pour garantir la couverture des
 besoins sont rétribués, sur la base de coûts normatifs fixés annuellement,
@@ -607,18 +588,18 @@ soins avant déduction de la participation de la patientèle:
 1. * Évaluation, conseils et coordination:
 CHF 5.80 par heure
 2. * Examens et traitements:
-CHF 3.30 par heure
+CHF 3.50 par heure
 3. * Soins de base:
 CHF 2.00 par heure
 3
 Les services de maintien à domicile bénéficiant d’un contrat de prestations se
 voient donc allouer au total l’indemnisation suivante pour les soins:
 1. * Évaluation, conseils et coordination:
-CHF 42.80 par heure
+CHF 43.70 par heure
 2. * Examens et traitements:
-CHF 40.70 par heure
+CHF 41.60 par heure
 3. * Soins de base:
-CHF 41.80 par heure
+CHF 42.50 par heure
 4
 Les coûts normatifs pour l’indemnité de déplacement accordée aux partenaires contractuels s’élèvent aux montants suivants:
 a
@@ -646,8 +627,7 @@ périmètre) visant à prendre en compte la situation géographique.
 6
 Si un périmètre est couvert par plusieurs partenaires contractuels, l’indemnisation prévue à l’alinéa 5 est répartie proportionnellement aux heures de soins
 selon l’OPAS décomptées par ces derniers qui sont reconnues. *
-Art. 31
-Participation des bénéficiaires aux frais des prestations
+Art. 31 Participation des bénéficiaires aux frais des prestations
 1
 Les bénéficiaires ayant atteint l’âge de 65 ans participent aux coûts des soins
 ambulatoires à hauteur du pourcentage maximal admis selon l’article 25a, alinéa 5 LAMal.
@@ -685,14 +665,12 @@ L’Office de la santé fixe la périodicité de chaque remise de données.
 
 3 Autorisation et surveillance
 3.1 Généralités
-Art. 33
-Protection des personnes ayant besoin de soutien
+Art. 33 Protection des personnes ayant besoin de soutien
 1
 Les fournisseurs de prestations qui proposent des prestations soumises à autorisation selon la présente ordonnance sont tenus de protéger dans ce cadre
 la personnalité, la santé physique et psychique, l’intégrité et la dignité des personnes ayant besoin d’un soutien sous la forme de l’offre en question en raison
 de leur âge, de leur état de santé, d’un handicap ou d’une addiction.
-Art. 34
-Définitions
+Art. 34 Définitions
 1
 Est réputé foyer toute institution résidentielle sise dans un bâtiment, un ensemble de bâtiments ou des appartements
 a
@@ -753,8 +731,7 @@ une personne externe.
 Doivent disposer d’une autorisation d’exploiter un service de maintien à domicile les organisations qui dispensent des prestations de soins et d’aide à domicile à des personnes ayant besoin de soins, d’une prise en charge ou de traitements.
 
 3.3 Autorités compétentes
-Art. 36
-Office de l’intégration et de l’action sociale
+Art. 36 Office de l’intégration et de l’action sociale
 1
 L’Office de l’intégration et de l’action sociale est compétent pour l’octroi et le
 retrait d’autorisations
@@ -765,8 +742,7 @@ aux foyers pour personnes ayant besoin de soutien en raison d’un handicap ou d
 aux ménages privés accueillant des personnes ayant besoin de soutien
 en raison d’une addiction.
 
-Art. 37
-Office de la santé
+Art. 37 Office de la santé
 1
 L’Office de la santé est compétent pour l’octroi et le retrait d’autorisations
 a
@@ -776,8 +752,7 @@ aux foyers pour personnes ayant besoin de soutien en raison de leur âge
 ou de leur état de santé,
 aux services de maintien à domicile.
 
-Art. 38
-Communes
+Art. 38 Communes
 1
 Les communes sont compétentes pour l’octroi et le retrait d’autorisations aux
 ménages privés selon l’article 35, alinéa 1, à l’exception de ceux accueillant
@@ -790,8 +765,7 @@ des personnes ayant besoin de soutien en raison d’une addiction.
 3.4 Conditions d’autorisation applicables aux foyers, aux ménages
 privés et aux services de maintien à domicile
 3.4.1 Garantie d’un soutien dans les règles de l’art
-Art. 39
-Stratégie de soutien
+Art. 39 Stratégie de soutien
 1
 Les foyers disposent d’une stratégie de soutien présentant au minimum les
 éléments suivants:
@@ -824,8 +798,7 @@ comporter les éléments visés à l’alinéa 1, lettres a à c et f, sous une 
 
 La DSSI édicte des prescriptions sur l’étendue et le contenu des différents
 éléments de la stratégie de soutien.
-Art. 40
-Prise en charge médicale
+Art. 40 Prise en charge médicale
 1
 Les pensionnaires des foyers disposent du libre choix du médecin.
 2
@@ -833,8 +806,7 @@ Les pensionnaires des foyers disposent du libre choix du médecin.
 Les foyers assurent la prise en charge médicale de leurs pensionnaires. Ils
 collaborent à cet effet avec un ou une médecin titulaire d’une autorisation
 d’exercer, en réglant les modalités par contrat.
-Art. 41
-Approvisionnement pharmaceutique
+Art. 41 Approvisionnement pharmaceutique
 1
 Dans les foyers, l’approvisionnement pharmaceutique peut être assuré par
 une pharmacie privée interne.
@@ -851,8 +823,7 @@ La procédure d’autorisation concernant la tenue d’une pharmacie privée doi
 
 La compétence en matière d’autorisation ainsi que l’exécution sont régies par
 les dispositions de la législation sur la santé publique.
-Art. 42
-Gestion des médicaments destinés aux pensionnaires
+Art. 42 Gestion des médicaments destinés aux pensionnaires
 1
 Les titulaires d’une autorisation d’exploiter qui, pour des raisons opérationnelles, ne tiennent pas de pharmacie privée mais gèrent des médicaments
 pour des pensionnaires spécifiques désignent une personne responsable en la
@@ -866,8 +837,7 @@ avec un ou une médecin, pharmacien ou pharmacienne titulaire d’une autorisati
 La DSSI peut régler par voie d’ordonnance les exigences à remplir concernant l’approvisionnement pharmaceutique dans les foyers.
 
 3.4.2 Infrastructure répondant aux besoins
-Art. 43
-Généralités
+Art. 43 Généralités
 1
 L’emplacement des foyers, leurs locaux, affectation incluse, ainsi que leurs
 installations offrent un cadre de vie sûr aux pensionnaires et répondent à leurs
@@ -888,9 +858,8 @@ Lorsqu’un service de maintien à domicile fournit des prestations soumises à
 autorisation dans ses locaux, l’emplacement, les pièces dédiées à cette activité, les installations et les instruments de travail doivent permettre de dispenser
 les prestations dans les règles de l’art, en garantissant le respect de la sphère
 privée et la sécurité des bénéficiaires.
-Art. 44
-
-Espace personnel et locaux collectifs dans les foyers et les ménages privés
+Art. 44 Espace personnel et locaux collectifs dans les foyers et les ménages
+privés
 1
 Chaque pensionnaire de foyer ou de ménage privé doit disposer d’un espace
 personnel et de locaux collectifs d’une surface appropriée.
@@ -899,14 +868,12 @@ personnel et de locaux collectifs d’une surface appropriée.
 
 860.21
 
-Art. 45
-Programme des locaux applicable aux foyers
+Art. 45 Programme des locaux applicable aux foyers
 1
 La DSSI édicte des prescriptions sur le programme des locaux applicable aux
 foyers et en particulier sur la surface minimale de l’espace personnel visé à
 l’article 44.
-Art. 46
-Exigences en matière de sécurité
+Art. 46 Exigences en matière de sécurité
 1
 Lors de l’installation dans de nouveaux bâtiments ou nouvelles parties de bâtiment, l’autorité compétente demande un rapport technique à l’Assurance immobilière ou à l’inspecteur ou inspectrice du feu de la commune avant de délivrer une autorisation.
 2
@@ -914,8 +881,7 @@ Lors de l’installation dans de nouveaux bâtiments ou nouvelles parties de bâ
 L’alinéa 1 ne s’applique pas aux services de maintien à domicile.
 
 3.4.3 Exigences relatives à la direction et aux ressources en personnel
-Art. 47
-Direction de l'institution
+Art. 47 Direction de l'institution
 1
 La personne responsable de la direction d’un foyer ou d’un service de maintien à domicile possède
 a
@@ -929,15 +895,12 @@ domaines.
 2
 La DSSI peut édicter des prescriptions sur les formations et formations complémentaires requises ainsi que sur l’étendue de l’expérience professionnelle
 et de l’expérience de gestion nécessaires.
-Art. 48
-Direction spécialisée
+Art. 48 Direction spécialisée
 1
 La personne responsable de la direction de la prise en charge ou des soins
 dispose d’une formation de degré tertiaire dans le secteur spécifique ainsi que
 d’une expérience professionnelle suffisante.
-Art. 49
-
-Exigences spécifiques aux EMS et aux services de maintien à domicile
+Art. 49 Exigences spécifiques aux EMS et aux services de maintien à domicile
 1
 La personne responsable de la direction des soins dans un EMS ou dans un
 service de maintien à domicile possède
@@ -955,14 +918,12 @@ une formation ou une formation complémentaire en gestion et en organisation ou 
 2
 La DSSI peut édicter des prescriptions sur les formations et formations complémentaires requises ainsi que sur l’étendue de l’expérience professionnelle
 et de l’expérience de gestion nécessaires.
-Art. 50
-Personnel
+Art. 50 Personnel
 1
 Les foyers et les services de maintien à domicile doivent disposer de suffisamment d’effectifs et de personnel qualifié doté des compétences professionnelles requises pour répondre aux besoins de soutien des pensionnaires ou
 des bénéficiaires.
-Art. 51
-
-Directives concernant le plan des postes des foyers et des services de maintien à domicile
+Art. 51 Directives concernant le plan des postes des foyers et des services
+de maintien à domicile
 1
 La DSSI peut édicter des directives sur la dotation minimale en personnel et
 sur les compétences professionnelles requises.
@@ -978,8 +939,7 @@ qui ont conclu une convention de formation dans le but d’obtenir un certificat
 qui disposent au 1er janvier 2022 d’un contrat de travail de durée indéterminée avec le foyer et assument dans ce cadre des tâches de prise en
 charge.
 
-Art. 52
-Personnel digne de confiance
+Art. 52 Personnel digne de confiance
 1
 Les foyers, les ménages privés et les services de maintien à domicile doivent
 vérifier et documenter l’honorabilité de toutes les personnes qu’ils souhaitent
@@ -1010,8 +970,7 @@ ménage privé ou à la direction du service de maintien à domicile pour les
 membres du personnel en contact avec des pensionnaires ou des bénéficiaires dans le cadre de leur activité.
 
 3.4.4 Programme d’exploitation
-Art. 53
-Généralités
+Art. 53 Généralités
 1
 Les foyers disposent d’un programme d’exploitation présentant au minimum
 les éléments suivants:
@@ -1064,8 +1023,7 @@ forme analogue.
 4
 
 Le service compétent de la DSSI peut préciser l’étendue et le contenu des différents éléments du programme d’exploitation.
-Art. 54
-Contrat de prise en charge
+Art. 54 Contrat de prise en charge
 1
 Les foyers concluent avec chaque pensionnaire, sa représentante légale ou
 son représentant légal un contrat écrit contenant au minimum les éléments suivants: *
@@ -1114,8 +1072,7 @@ Les risques d’exploitation spécifiques doivent être couverts de manière suf
 860.21
 
 3.5 Procédure d’autorisation
-Art. 56
-Demande
+Art. 56 Demande
 1
 La demande d’octroi d’une autorisation d’exploiter doit être déposée au
 moyen du formulaire officiel mis à disposition par l’autorité compétente.
@@ -1123,8 +1080,7 @@ moyen du formulaire officiel mis à disposition par l’autorité compétente.
 
 Elle doit être adressée par voie électronique si l’autorisation relève de l’Office
 de la santé ou de l’Office de l’intégration et de l’action sociale.
-Art. 57
-Documents requis
+Art. 57 Documents requis
 1
 Sont à joindre à la demande l’ensemble des documents et informations nécessaires à son examen, en particulier
 a
@@ -1155,14 +1111,12 @@ des informations relatives à la personne responsable,
 un extrait du casier judiciaire destiné à des particuliers et un extrait spécial du casier judiciaire destiné à des particuliers, tous deux récents, et
 un certificat médical récent attestant la pleine capacité civile.
 
-Art. 58
-Vérification sur les lieux
+Art. 58 Vérification sur les lieux
 1
 Avant l’octroi de la première autorisation, l’autorité compétente procède à une
 visite des lieux pour vérifier que les exigences en matière d’infrastructure sont
 remplies.
-Art. 59
-Recours à des tiers
+Art. 59 Recours à des tiers
 1
 L’autorité compétente peut au besoin charger des tiers de contrôler le respect
 des conditions d’autorisation, et en particulier d’effectuer la vérification sur les
@@ -1172,8 +1126,7 @@ lieux.
 
 22
 
-Art. 60
-Octroi de l’autorisation
+Art. 60 Octroi de l’autorisation
 1
 L’activité envisagée peut être autorisée
 a
@@ -1193,8 +1146,7 @@ En ce qui concerne les ménages privés, l’autorisation peut également être 
 
 3.6 Obligations liées à l’exploitation
 3.6.1 Foyers
-Art. 61
-Tâches des titulaires d’une autorisation d’exploiter
+Art. 61 Tâches des titulaires d’une autorisation d’exploiter
 1
 Les titulaires d’une autorisation d’exploiter ont en particulier la responsabilité
 de veiller à ce que
@@ -1230,8 +1182,7 @@ la gestion financière des EMS et des foyers pour personnes présentant
 une addiction satisfasse aux directives de la DSSI et
 les fondements stratégiques nécessaires à l’exploitation soient à jour.
 
-Art. 62
-Tâches de la direction du foyer
+Art. 62 Tâches de la direction du foyer
 1
 La direction gère le foyer conformément aux prescriptions et veille à ce que
 l’ensemble du personnel dispose de la formation et de la formation complémentaire requises pour sa fonction.
@@ -1246,8 +1197,7 @@ de l’organisation, des processus et de la qualité des résultats des prestati
 de l'organisation de la prise en charge des urgences en dehors de l’horaire usuel, la nuit, le week-end et les jours fériés ainsi que
 de l’affectation du personnel conformément à ses compétences.
 
-Art. 63
-Tâches de la direction de la prise en charge ou des soins
+Art. 63 Tâches de la direction de la prise en charge ou des soins
 1
 La direction spécialisée veille à ce que les prestations de soutien soient fournies conformément aux besoins.
 2
@@ -1299,8 +1249,7 @@ et
 les fondements stratégiques nécessaires à l’exploitation soient à jour.
 
 3.6.3 Services de maintien à domicile
-Art. 65
-Tâches des titulaires d’une autorisation d’exploiter
+Art. 65 Tâches des titulaires d’une autorisation d’exploiter
 1
 Les titulaires d’une autorisation d’exploiter ont en particulier la responsabilité
 de veiller à ce que
@@ -1332,8 +1281,7 @@ les fondements stratégiques nécessaires à l’exploitation soient à jour.
 
 860.21
 
-Art. 66
-Tâches de la direction du service
+Art. 66 Tâches de la direction du service
 1
 La direction gère le service de maintien à domicile conformément aux prescriptions et veille à ce que l’ensemble du personnel dispose de la formation et
 de la formation complémentaire requises pour sa fonction.
@@ -1350,8 +1298,7 @@ week-end et les jours fériés, si le service est mandaté pour la garantie de
 la couverture des besoins, ainsi que
 de l’affectation du personnel conformément à ses compétences.
 
-Art. 67
-Tâches de la direction des soins
+Art. 67 Tâches de la direction des soins
 1
 La direction spécialisée veille à ce que les prestations de soutien soient fournies conformément aux besoins.
 2
@@ -1375,8 +1322,7 @@ conformes aux règles de l’art ainsi que de vérifier leur adéquation et leur
 effectivité.
 
 3.6.4 Obligations liées à la comptabilité
-Art. 68
-Foyers
+Art. 68 Foyers
 1
 Les foyers, en particulier ceux pour personnes ayant besoin de soutien en raison de leur état de santé, d’un handicap ou d’une addiction, présentent leurs
 comptes selon les normes de la Fondation pour les recommandations relatives
@@ -1409,8 +1355,7 @@ instructions en la matière de CURAVIVA Suisse.
 4
 Les foyers pour personnes présentant un handicap ou une addiction qui proposent plusieurs offres ou comptent plusieurs sites tiennent leur comptabilité
 analytique selon les directives de CURAVIVA Suisse.
-Art. 69
-Services de maintien à domicile
+Art. 69 Services de maintien à domicile
 1
 Les services de maintien à domicile présentent leurs comptes selon les
 normes Swiss GAAP RPC, à moins que le contrat de prestations n’en dispose
@@ -1425,8 +1370,7 @@ comptabilité en vigueur de l’association faîtière Aide et soins à domicile
 Pour les services de maintien à domicile gérés par un EMS proposant des appartements protégés, il convient de tenir la comptabilité analytique conformément aux prescriptions de l’article 68, alinéa 3, en constituant une unité d’imputation séparée pour cette exploitation annexe.
 
 3.6.5 Obligation d’informer
-Art. 70
-Changements à annoncer au préalable
+Art. 70 Changements à annoncer au préalable
 1
 Les titulaires d’une autorisation d’exploiter annoncent en temps voulu, par
 écrit, à l’autorité de surveillance compétente les changements suivants:
@@ -1450,8 +1394,7 @@ c
 renouvellement de la présidence de l’organisme responsable, de la direction du foyer ou du service de maintien à domicile ou de la direction spécialisée.
 2
 L’autorité de surveillance prend les mesures requises.
-Art. 71
-Autres changements et événements à communiquer
+Art. 71 Autres changements et événements à communiquer
 1
 Les titulaires d’une autorisation d’exploiter informent immédiatement, par
 écrit, l’autorité de surveillance compétente des circonstances suivantes:
@@ -1478,8 +1421,7 @@ décès extraordinaire d’un ou d’une pensionnaire.
 L’autorité de surveillance prend les mesures requises.
 
 3.7 Surveillance
-Art. 72
-Autorités de surveillance
+Art. 72 Autorités de surveillance
 1
 L’autorité compétente pour l’octroi et le retrait des autorisations selon les articles 36 à 38 constitue également l’autorité compétente selon l’article 100, alinéas 1 et 2 LPASoc pour la surveillance respective des foyers, des ménages
 privés et des services de maintien à domicile.
@@ -1492,10 +1434,8 @@ que les éventuelles charges et conditions sont remplies et elle prend les mesur
 
 28
 
-Art. 73
-
-Contrôle, en fonction des risques, du respect des obligations liées
-à l’exploitation
+Art. 73 Contrôle, en fonction des risques, du respect des obligations liées à
+l’exploitation
 1
 Des contrôles fondés sur les risques peuvent en particulier être effectués sur
 la base de l’un des critères suivants:
@@ -1528,8 +1468,7 @@ de la vulnérabilité des pensionnaires ou des bénéficiaires,
 des ressources disponibles et
 des critères de vérification.
 
-Art. 74
-Information
+Art. 74 Information
 1
 Si l’autorité de surveillance compétente de la DSSI retire l’autorisation d’exploiter un foyer, un ménage privé accueillant des personnes ayant besoin de
 soutien en raison d’une addiction ou un service de maintien à domicile, elle
@@ -1556,8 +1495,7 @@ ou accueillait des personnes ayant besoin de soutien en raison d’un handicap.
 860.21
 
 4 Formation et perfectionnement
-Art. 75
-Professions de la santé non universitaires
+Art. 75 Professions de la santé non universitaires
 1
 Les EMS et les services de maintien à domicile participent à la formation et
 au perfectionnement dans les professions de la santé non universitaires.
@@ -1565,8 +1503,7 @@ au perfectionnement dans les professions de la santé non universitaires.
 
 La DSSI règle par voie d’ordonnance les professions de la santé non universitaires pour lesquelles les fournisseurs de prestations participent à la formation
 et au perfectionnement selon l’alinéa 1.
-Art. 76
-Potentiel de formation
+Art. 76 Potentiel de formation
 1
 Le potentiel de formation est fixé séparément pour chaque formation et
 chaque perfectionnement sous forme de norme selon les alinéas 2 et 3.
@@ -1583,15 +1520,13 @@ pour 1000 heures de prestations selon l’article 7 OPAS.
 
 La DSSI règle par voie d’ordonnance les normes applicables aux différentes
 professions de la santé.
-Art. 77
-Pondération
+Art. 77 Pondération
 1
 La pondération de la formation et du perfectionnement tient compte en particulier des besoins en la matière recensés par la planification des soins.
 2
 
 La DSSI règle par voie d’ordonnance la pondération de la formation et du perfectionnement.
-Art. 78
-Indemnisation
+Art. 78 Indemnisation
 1
 Les fournisseurs de prestations sont indemnisés sous forme de forfaits pour
 chaque place de formation et de perfectionnement.
@@ -1607,13 +1542,11 @@ La DSSI règle par voie d’ordonnance les indemnités applicables à chaque for
 
 30
 
-Art. 79
-Prestation de formation et de perfectionnement
+Art. 79 Prestation de formation et de perfectionnement
 1
 L’Office de la santé fixe la prestation de formation et de perfectionnement exigée du fournisseur de prestations sous forme de points de formation ou de
 montant en francs.
-Art. 80
-Points de formation et de perfectionnement
+Art. 80 Points de formation et de perfectionnement
 1
 La prestation de formation ou de perfectionnement sous forme de points correspond au total des points de formation et de perfectionnement prévus à l’alinéa 2 ou à l’alinéa 3.
 2
@@ -1640,8 +1573,7 @@ par 1000 par
 la pondération prévue à l’article 77, alinéa 2, et par
 la norme prévue à l’article 76, alinéa 3.
 
-Art. 81
-Montant en francs
+Art. 81 Montant en francs
 1
 La prestation de formation ou de perfectionnement sous forme de montant en
 francs correspond au total des montants prévus à l’alinéa 2 ou à l’alinéa 3.
@@ -1673,8 +1605,7 @@ la norme prévue à l’article 76, alinéa 3.
 
 860.21
 
-Art. 82
-Versement des indemnités
+Art. 82 Versement des indemnités
 1
 L’Office de la santé verse les indemnités prévues à l’article 78, alinéa 3 pour
 la prestation de formation ou de perfectionnement réalisée par le fournisseur
@@ -1691,8 +1622,7 @@ Si l’indemnisation due pour la prestation de formation ou de perfectionnement
 effective est supérieure à la somme reçue sur la base de l’article 81, alinéa 1
 pendant l’exercice, l’Office de la santé verse la différence au fournisseur de
 prestations.
-Art. 83
-Versement compensatoire
+Art. 83 Versement compensatoire
 1
 Le fournisseur de prestations verse une compensation à la DSSI si la prestation de formation ou de perfectionnement réalisée en points est inférieure de
 plus de dix pour cent à celle prévue à l’article 80, alinéa 1.
@@ -1711,8 +1641,7 @@ perfectionnement convenue et celle effectivement fournie durant l’exercice.
 L’Office de la santé fixe la compensation par voie de décision.
 
 5 Compensation des charges
-Art. 84
-Charges du canton
+Art. 84 Charges du canton
 1
 Les contributions allouées par le canton aux fournisseurs de prestations pour
 des programmes d’action sociale sont admises à la compensation des charges
@@ -1728,8 +1657,7 @@ Sont considérées comme dépenses admises à la compensation des charges
 pour d’autres mesures les dépenses engagées pour les organes de médiation
 au sens de l’article 5, alinéa 2 LPASoc, pour des mesures particulières au sens
 de l’article 77 LPASoc et pour des essais pilotes au sens de l’article 78 LPASoc.
-Art. 85
-Charges des communes
+Art. 85 Charges des communes
 1
 Les contributions versées par les communes aux fournisseurs de prestations
 pour des programmes d’action sociale sont admises à la compensation des
@@ -1745,8 +1673,7 @@ celle-ci soit réalisée sur mandat de la DSSI ou avec son consentement.
 Lors de l’admission de programmes d’action sociale, il convient de prendre en
 compte les frais de traitement des personnes accomplissant un stage dans
 l’institution dans le cadre d’une formation spécialisée.
-Art. 86
-Décompte avec le service compétent
+Art. 86 Décompte avec le service compétent
 1
 Chaque commune procède à un décompte de compensation des charges séparé avec le service compétent de la DSSI.
 2
@@ -1801,8 +1728,7 @@ Le service compétent de la DSSI peut relever d’autres données si celles-ci
 sont nécessaires à l’accomplissement des tâches prévues à l’article 114, alinéa 1 LPASoc.
 
 7 Dispositions finales
-Art. 88
-Modification d’actes législatifs
+Art. 88 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
@@ -1815,14 +1741,12 @@ ordonnance du 16 septembre 2009 portant introduction de la loi fédérale
 sur les prestations complémentaires à l’AVS et à l’AI (Oi LPC)8)
 ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)9)
 
-Art. 89
-Abrogation d’un acte législatif
+Art. 89 Abrogation d’un acte législatif
 1
 L’ordonnance du 18 septembre 1996 sur les foyers et les ménages privés
 prenant en charge des personnes tributaires de soins (ordonnance sur les
 foyers, OFoy)10) est abrogée.
-Art. 90
-Entrée en vigueur
+Art. 90 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2022.
 
@@ -1868,16 +1792,6 @@ Décision
 19.10.2022
 19.10.2022
 19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
-19.10.2022
 11.01.2023
 25.10.2023
 25.10.2023
@@ -1893,19 +1807,19 @@ Décision
 25.10.2023
 25.10.2023
 25.10.2023
+25.10.2023
+25.10.2023
+25.10.2023
+25.10.2023
+25.10.2023
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
 
 Entrée en vigueur
 01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -1936,6 +1850,16 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -1944,16 +1868,6 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 15 al. 2, c
-Art. 15 al. 2, d
-Art. 15 al. 2, e
-Art. 15 al. 2, f
-Art. 15 al. 2, g
-Art. 15 al. 2, h
-Art. 15 al. 2, j
-Art. 15 al. 2, k
-Art. 15 al. 2, l
-Art. 15 al. 2, m
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 2.
 Art. 29 al. 3, a, 3.
@@ -1970,20 +1884,30 @@ Art. 30 al. 3, 1.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 3.
 Art. 87 al. 3
-Art. 15 al. 2, c
-Art. 15 al. 2, d
-Art. 15 al. 2, e
-Art. 15 al. 2, f
-Art. 15 al. 2, g
-Art. 15 al. 2, h
-Art. 15 al. 2, j
-Art. 15 al. 2, k
-Art. 15 al. 2, l
-Art. 15 al. 2, m
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 2.
 Art. 29 al. 3, a, 3.
 Art. 29 al. 3, b
+Art. 29 al. 3, b, 1.
+Art. 29 al. 3, b, 2.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, c, 1.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 3.
+Art. 30 al. 2, 1.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 3.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 2.
+Art. 30 al. 3, 3.
+Art. 30 al. 6
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 15 al. 2
+Art. 29 al. 3, a, 1.
+Art. 29 al. 3, a, 2.
+Art. 29 al. 3, a, 3.
+Art. 29 al. 3, b, 1.
 
 première version
 modifié
@@ -2021,23 +1945,13 @@ modifié
 modifié
 modifié
 modifié
-modifié
+révisé totalement
 modifié
 modifié
 modifié
 modifié
 
 21-122
-22-087
-22-087
-22-087
-22-087
-22-087
-22-087
-22-087
-22-087
-22-087
-22-087
 22-087
 22-087
 22-087
@@ -2068,42 +1982,40 @@ modifié
 23-067
 23-067
 23-067
+23-067
+23-067
+23-067
+23-067
+23-067
+24-046
+24-046
+24-046
+24-046
+24-046
 
 860.21
 Décision
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
-25.10.2023
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
+16.10.2024
 
 36
 Entrée en vigueur
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -2111,21 +2023,15 @@ Modification
 
 Référence ROB
 
-Art. 29 al. 3, b, 1.
 Art. 29 al. 3, b, 2.
 Art. 29 al. 3, b, 3.
 Art. 29 al. 3, c, 1.
 Art. 29 al. 3, c, 2.
 Art. 29 al. 3, c, 3.
-Art. 30 al. 2, 1.
 Art. 30 al. 2, 2.
-Art. 30 al. 2, 3.
 Art. 30 al. 3, 1.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 3.
-Art. 30 al. 6
-Art. 54 al. 1
-Art. 54 al. 2
 
 modifié
 modifié
@@ -2136,28 +2042,16 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
-23-067
+24-046
+24-046
+24-046
+24-046
+24-046
+24-046
+24-046
+24-046
+24-046
 
 37
 
@@ -2169,130 +2063,130 @@ Elément
 Décision
 
 Texte législatif
-Art. 15 al. 2, c
-Art. 15 al. 2, c
-Art. 15 al. 2, d
-Art. 15 al. 2, d
-Art. 15 al. 2, e
-Art. 15 al. 2, e
-Art. 15 al. 2, f
-Art. 15 al. 2, f
-Art. 15 al. 2, g
-Art. 15 al. 2, g
-Art. 15 al. 2, h
-Art. 15 al. 2, h
-Art. 15 al. 2, j
-Art. 15 al. 2, j
-Art. 15 al. 2, k
-Art. 15 al. 2, k
-Art. 15 al. 2, l
-Art. 15 al. 2, l
-Art. 15 al. 2, m
-Art. 15 al. 2, m
+Art. 15 al. 2
+Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 2.
 Art. 29 al. 3, a, 2.
+Art. 29 al. 3, a, 2.
+Art. 29 al. 3, a, 3.
 Art. 29 al. 3, a, 3.
 Art. 29 al. 3, a, 3.
 Art. 29 al. 3, b
 Art. 29 al. 3, b, 1.
 Art. 29 al. 3, b, 1.
+Art. 29 al. 3, b, 1.
+Art. 29 al. 3, b, 2.
 Art. 29 al. 3, b, 2.
 Art. 29 al. 3, b, 2.
 Art. 29 al. 3, b, 3.
 Art. 29 al. 3, b, 3.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, c, 1.
 Art. 29 al. 3, c, 1.
 Art. 29 al. 3, c, 1.
 Art. 29 al. 3, c, 2.
 Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 3.
 Art. 29 al. 3, c, 3.
 Art. 29 al. 3, c, 3.
 Art. 30 al. 2, 1.
+Art. 30 al. 2, 1.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 3.
+Art. 30 al. 2, 3.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 2.
 
 24.11.2021
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+25.10.2023
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
+19.10.2022
+25.10.2023
+16.10.2024
 19.10.2022
 25.10.2023
 19.10.2022
 25.10.2023
+16.10.2024
 19.10.2022
 25.10.2023
 19.10.2022
 25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
+16.10.2024
 19.10.2022
 
 Entrée en vigueur
 01.01.2022
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2023
+01.01.2024
+01.01.2025
 01.01.2023
 01.01.2024
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2023
 01.01.2024
 01.01.2023
 01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
+01.01.2025
 01.01.2023
 
 Modification
@@ -2300,7 +2194,7 @@ Modification
 Référence ROB
 
 première version
-modifié
+révisé totalement
 modifié
 modifié
 modifié
@@ -2342,45 +2236,45 @@ modifié
 modifié
 
 21-122
+24-046
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
+23-067
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
+22-087
+23-067
+24-046
 22-087
 23-067
 22-087
 23-067
+24-046
 22-087
 23-067
 22-087
 23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
+24-046
 22-087
 
 860.21
@@ -2391,15 +2285,9 @@ Elément
 
 Décision
 
-Art. 30 al. 2, 1.
-Art. 30 al. 2, 2.
-Art. 30 al. 2, 2.
-Art. 30 al. 2, 3.
-Art. 30 al. 2, 3.
-Art. 30 al. 3, 1.
-Art. 30 al. 3, 1.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 2.
+Art. 30 al. 3, 3.
 Art. 30 al. 3, 3.
 Art. 30 al. 3, 3.
 Art. 30 al. 6
@@ -2408,16 +2296,10 @@ Art. 54 al. 2
 Art. 87 al. 3
 
 25.10.2023
+16.10.2024
 19.10.2022
 25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
+16.10.2024
 25.10.2023
 25.10.2023
 25.10.2023
@@ -2425,16 +2307,10 @@ Art. 87 al. 3
 
 Entrée en vigueur
 01.01.2024
+01.01.2025
 01.01.2023
 01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
+01.01.2025
 01.01.2024
 01.01.2024
 01.01.2024
@@ -2453,24 +2329,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 23-067
+24-046
 22-087
 23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
-22-087
-23-067
+24-046
 23-067
 23-067
 23-067
