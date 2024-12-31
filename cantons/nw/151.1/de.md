@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2024-02-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1252/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrates \*
 
 (Landratsgesetz, LRG)
 
-vom 04.02.1998 (Stand 01.02.2024)
+vom 04.02.1998 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
@@ -133,6 +133,7 @@ beschliesst:
 - 10. Ausübung der Oberaufsicht über die kantonalen Gewalten;
 - 11. \* Kenntnisnahme des Legislaturprogramms und der Jahreszielplanung;
 - 11a. \* Genehmigung beziehungsweise Kenntnisnahme des Finanzplanes;
+- 11b. \* Stellungnahme zu Planungsberichten des Regierungsrates;
 - 12. Festlegung des Kantonswappens;
 - 13. Genehmigung von Grenzbereinigungen mit Nachbarkantonen unter Vorbehalt der Zustimmung der betroffenen Gemeinde.
 
@@ -489,7 +490,7 @@ beschliesst:
 
 <sup>1</sup> Die Parlamentarische Initiative beantragt in der Form des ausgearbeiteten Entwurfes oder der allgemeinen Anregung den Erlass, die Änderung, die Ergänzung oder die Aufhebung von Bestimmungen der Gesetzgebung; wird die Initiative von mindestens einem Drittel der Ratsmitglieder vorläufig unterstützt, überweist sie der Rat zur Berichterstattung und Antragstellung an eine Kommission.
 
-<sup>2</sup> Die Motion beantragt die Einleitung einer Verfassungs- oder Gesetzesänderung oder den Erlass einer in die Zuständigkeit des Landrates fallenden Verfügung oder eines Beschlusses.
+<sup>2</sup> Die Motion beantragt die Einleitung einer Verfassungs- oder Gesetzesänderung oder den Erlass eines in die Zuständigkeit des Landrates fallenden Beschlusses oder einen Planungsbericht des Regierungsrates über wichtige Planungen der Staatstätigkeit. \*
 
 <sup>3</sup> Das Postulat beauftragt den Regierungsrat, einen Gegenstand oder eine Massnahme aus dem Geschäftsbereich des Landrates, des Regierungsrates oder der Verwaltung zu prüfen; es kann auch einen Bericht über einen anderen Gegenstand oder die Einsetzung einer Sachverständigenkommission verlangen.
 
@@ -499,7 +500,7 @@ beschliesst:
 
 <sup>6</sup> Das Einfache Auskunftsbegehren verlangt vom Regierungsrat Antwort auf eine Frage von aktuellem kantonalem Interesse; die Frage wird an der nächstfolgenden Landratssitzung mündlich beantwortet.
 
-<sup>7</sup> Die Anmerkung ist eine kurze Feststellung oder eine Anregung zum Legislaturprogramm, zur Jahreszielplanung, zum Finanzplan oder zum Rechenschaftsbericht des Regierungsrates beziehungsweise einer selbstständigen kantonalen Anstalt. \*
+<sup>7</sup> Die Anmerkung ist eine kurze Feststellung oder eine Anregung zum Legislaturprogramm, zur Jahreszielplanung, zum Finanzplan, zu Planungsberichten oder zum Rechenschaftsbericht des Regierungsrates beziehungsweise einer selbstständigen kantonalen Anstalt. \*
 
 # 5 Übergangs- und Schlussbestimmungen
 
@@ -594,6 +595,9 @@ A 1998, 197, 699
 | 27.09.2023 | 01.02.2024 | Art. 3 Abs. 1 | geändert | 2024-001 |
 | 27.09.2023 | 01.02.2024 | Art. 3 Abs. 2 | eingefügt | 2024-001 |
 | 27.09.2023 | 01.02.2024 | Art. 3 Abs. 3 | eingefügt | 2024-001 |
+| 25.09.2024 | 01.01.2025 | Art. 14 Abs. 2, 11b. | eingefügt | 2024-049 |
+| 25.09.2024 | 01.01.2025 | Art. 53 Abs. 2 | geändert | 2024-049 |
+| 25.09.2024 | 01.01.2025 | Art. 53 Abs. 7 | geändert | 2024-049 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -608,6 +612,7 @@ A 1998, 197, 699
 | Art. 14 Abs. 2, 4. | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 14 Abs. 2, 11. | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 14 Abs. 2, 11a. | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1461, A 2004, 56 |
+| Art. 14 Abs. 2, 11b. | 25.09.2024 | 01.01.2025 | eingefügt | 2024-049 |
 | Art. 15 | 28.03.2012 | 01.07.2012 | totalrevidiert | A 2012, 525, 996 |
 | Art. 16 Abs. 1, 3a. | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1461, A 2004, 56 |
 | Art. 16 Abs. 1, 4. | 21.11.2012 | 01.03.2013 | geändert | A 2012, 1789; A 2013, 322 |
@@ -634,7 +639,9 @@ A 1998, 197, 699
 | Art. 45 Abs. 1 | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 48 | 23.01.2008 | 01.05.2008 | totalrevidiert | A 2008, 179, 694 |
 | Art. 50 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1461, A 2004, 56 |
+| Art. 53 Abs. 2 | 25.09.2024 | 01.01.2025 | geändert | 2024-049 |
 | Art. 53 Abs. 7 | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
+| Art. 53 Abs. 7 | 25.09.2024 | 01.01.2025 | geändert | 2024-049 |
 | Art. 60a | 28.03.2012 | 01.07.2012 | eingefügt | A 2012, 525, 996 |
 
 [^1]: NG 111
