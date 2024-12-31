@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2024-05-07"
-source: "https://www.lexfind.ch/tolv/239387/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 7 mai 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement d'exécution de la loi
 sur la restauration, le débit de
@@ -118,7 +118,7 @@ d) 1 représentant du Groupement professionnel des restaurateurs et hôteliers (
 e) 1 représentant de la Société des Hôteliers de Genève (SHG) et son suppléant;
 f) 1 représentant du syndicat UNIA et son suppléant;
 g) 1 représentant du syndicat interprofessionnel de travailleuses et travailleurs (SIT) et son suppléant;
-h) 1 représentant du syndicat SYNA et son suppléant.(1)
+h) 1 représentant du syndicat SYNA et son suppléant. (1)
 3 Le régime de la commission est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son
 règlement d'application, du 10 mars 2010. Pour le surplus, la commission s'organise librement; les membres et
 leurs suppléants sont rémunérés.(1)
@@ -153,7 +153,7 @@ c) catégorie attribuée à l’établissement;
 d) nom de l'entreprise et de l'enseigne.
 4 Les renseignements délivrés aux tiers sont soumis aux dispositions de la loi sur l’information du public, l’accès
 aux documents et la protection des données personnelles, du 5 octobre 2001, relatives aux informations.
-5 Ils sont fournis sur la base des données enregistrées auprès de la direction (13); ils n’impliquent aucune
+5 Ils sont fournis sur la base des données enregistrées auprès de la direction(13); ils n’impliquent aucune
 responsabilité de l’Etat, notamment dans le cas où ils ne seraient pas conformes à la réalité.
 1 Le
 
@@ -440,7 +440,7 @@ librement; les membres sont rémunérés.(1)
 Art. 22
 Plan d’étude et cours
 1 Le plan d'étude élaboré par la commission d’examens renseigne le candidat quant aux connaissances exigées
-pour l’obtention du diplôme, respectivement du diplôme partiel. Il est publié sur le site Internet de la direction(13).
+pour l’obtention du diplôme, respectivement du diplôme partiel. Il est publié sur le site Internet de la direction (13).
 2 Le site Internet de la direction(13) renseigne également le candidat sur les groupements professionnels et entités
 auxquels la direction(13) a confié l’organisation des cours permettant d’atteindre les objectifs fixés dans le plan
 d’étude (art. 18 de la loi). Ces cours sont facultatifs. L’article 70, alinéa 10, de la loi est réservé.
@@ -513,7 +513,7 @@ et le divertissement, du 19 mars 2015, et son règlement d’exécution, du 28 o
 n° 1.
 5 Les titulaires d'un certificat fédéral de capacité (ci-après : CFC) délivré dans les métiers de bouche (cuisinier,
 boucher-charcutier, boulanger-pâtissier-confiseur) sont dispensés pour les épreuves concernant la sécurité et
-l’hygiène alimentaires. Ils doivent se présenter à toutes les autres épreuves. (10)
+l’hygiène alimentaires. Ils doivent se présenter à toutes les autres épreuves.(10)
 6 Les titulaires d'un autre CFC ou d'un diplôme de fin d'études délivré par une école suisse sont dispensés de
 tout ou partie des examens, pour autant qu'une dispense leur soit reconnue. (10)
 7 Les titulaires d'un diplôme de fin d'études délivré par une école étrangère sont dispensés de tout ou partie des
@@ -625,14 +625,14 @@ d) service de l'air, du bruit et des rayonnements non ionisants, pour les aspect
 e) direction de l’inspection du travail(13), pour les aspects liés à la santé et à la sécurité des travailleurs, ainsi
 que des conditions de travail;
 f) office des autorisations de construire, pour les aspects liés à la sécurité des constructions;
-g) office de l'enfance et de la jeunesse, pour les aspects liés à la protection des mineurs.
+g) office cantonal de l'enfance et de la jeunesse, pour les aspects liés à la protection des mineurs.(14)
 8 La transmission de la requête et des éventuelles pièces en lien avec le préavis peut avoir lieu par courrier
 électronique ou postal.
 9 Les autorités et, le cas échéant, la commune consultées formulent leur préavis, dans un délai d'un mois à
 compter de la réception de la demande de préavis. L'absence de préavis dans ce délai équivaut à une
 approbation sans réserve.
 10 Le préavis défavorable doit être motivé.
-11 Le préavis des autorités et de la commune consultée ne lie pas la direction(13) (art. 20, al. 4, de la loi).
+11 Le préavis des autorités et de la commune consultée ne lie pas la direction (13) (art. 20, al. 4, de la loi).
 Décisions relatives aux autorisations
 12 La direction(13) statue dans les 2 mois au plus, à compter de la date de dépôt de la demande complète au sens
 de l’article 19, alinéa 1, lettre c, du présent règlement.
@@ -641,7 +641,7 @@ ou si des intérêts publics prépondérants l’exigent.
 14 Lorsque la direction(13) accorde l’autorisation sollicitée, elle peut assortir sa décision de conditions et charges,
 afin de garantir le respect des intérêts publics poursuivis par la loi.
 15 La décision est notifiée par écrit à l’exploitant.
-16 Dans les cas exceptionnels, et sur demande dûment motivée, la direction (13) peut rendre une décision à
+16 Dans les cas exceptionnels, et sur demande dûment motivée, la direction(13) peut rendre une décision à
 caractère provisoire notifiée par courrier postal ou par courriel. L’autorisation provisoire cesse de déployer ses
 effets à l’échéance du délai fixé par la direction(13) si elle n’est pas confirmée avant son échéance.
 17 L’autorisation d’exploiter n’est en principe pas limitée dans la durée.
@@ -687,7 +687,7 @@ b) produise, à l'appui de sa requête, la preuve que des mesures adéquates ont
 empêcher la réalisation du risque identifié, telles que l'installation d'un limiteur-enregistreur ou enregistreur,
 l'engagement d'un service d'ordre adéquat ou de chuchoteurs.
 6 La direction(13) peut en outre requérir le préavis des autorités, soit notamment du service de l'air, du bruit et des
-rayonnements non ionisants, des autorités de police, ainsi que de la direction de l'inspection du travail(13). Elle
+rayonnements non ionisants, des autorités de police, ainsi que de la direction de l'inspection du travail (13). Elle
 peut également consulter la commune du lieu de situation de l'établissement concerné.
 7 Les autorités et, le cas échéant, la commune consultées doivent formuler leur préavis dans un délai de 15
 jours. Passé ce délai, la direction(13) peut statuer, considérant que le défaut de réponse équivaut à une
@@ -763,7 +763,7 @@ b) le déplacement à l’étranger pour une durée d’au moins 3 mois continus
 11 La requête doit être déposée à la direction (13) au plus tard dans les 15 jours suivant la connaissance du motif
 de l’empêchement. Dans des circonstances exceptionnelles, et moyennant une demande dûment motivée, la
 direction(13) peut prolonger de 15 jours le délai précité.
-12 L’autorisation d’exploiter à titre précaire est délivrée par la direction (13) pour une durée maximale d’une année.
+12 L’autorisation d’exploiter à titre précaire est délivrée par la direction(13) pour une durée maximale d’une année.
 Elle est renouvelable pour justes motifs.
 Effets des décisions d’octroi, respectivement de rejet de la demande
 13 Si l’autorisation d’exploiter à titre précaire est délivrée, les autorisations accessoires dont bénéficie
@@ -809,9 +809,9 @@ pas être permanentes.
 9 La direction(13) tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête.
 L’animation pour laquelle l’autorisation est sollicitée doit en outre être compatible avec les intérêts publics
 poursuivis par la loi.
-10 La direction(13) peut en outre requérir le préavis du service de l'air, du bruit et des rayonnements non ionisants,
-de l’office de l’enfance et de la jeunesse et des autorités de police. Elle peut également consulter la commune
-du lieu de situation de l'établissement concerné.
+10 La direction peut en outre requérir le préavis du service de l'air, du bruit et des rayonnements non ionisants,
+de l’office cantonal de l’enfance et de la jeunesse et des autorités de police. Elle peut également consulter la
+commune du lieu de situation de l'établissement concerné.(14)
 11 Les autorités et, le cas échéant, la commune consultées doivent formuler leur préavis dans un délai de 15
 jours. Passé ce délai, la direction(13) peut statuer, considérant que le défaut de réponse équivaut à une
 approbation sans réserve.
@@ -904,7 +904,7 @@ notamment en raison d’un changement de catégorie (locaux exploités de maniè
 ou qui ne sont pas équipés conformément à leur catégorie).
 2 En cas de non-paiement de la taxe annuelle, la direction(13) procède à la révocation de l’autorisation d’exploiter
 après avoir sommé en vain l’exploitant propriétaire ou, lorsque l’exploitant n’est pas le propriétaire de
-l’entreprise, l’exploitant et le propriétaire de s’acquitter de la taxe dans un ultime délai fixé par la direction (13).
+l’entreprise, l’exploitant et le propriétaire de s’acquitter de la taxe dans un ultime délai fixé par la direction(13).
 Source SILGENEVE PUBLIC, 14
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
@@ -1063,7 +1063,7 @@ discrétion en matière d’enseigne. Un contrôle de l'identité des clients do
 4 L'enseigne ne doit pas induire en erreur le public sur la catégorie de l'établissement, respectivement sur le fait
 que l’accès est réservé à un cercle exclusif de personnes au sens de l'article 27 de la loi. Les dispositions
 fédérales sur les enseignes sont réservées.
-5 Tout changement de nom ou d’enseigne doit être annoncé à la direction (13) par écrit dans les 15 jours au plus
+5 Tout changement de nom ou d’enseigne doit être annoncé à la direction(13) par écrit dans les 15 jours au plus
 tard qui suivent le changement d'enseigne.
 Obligations en matière d’affichage (art. 35, lettre b, de la loi)
 6 Le nom de l'établissement, la catégorie à laquelle il appartient ainsi que le nom du propriétaire et celui de
@@ -1095,7 +1095,7 @@ les conditions d’exploitation, sont respectées par les exploitants.
 3 Pour vérifier le respect des prescriptions en matière de débit de boissons alcooliques, la direction (13) peut
 notamment procéder par achats-tests (art. 31, al. 10, de la loi). Ceux-ci sont organisés conformément à l’article
 9 du règlement d’exécution de la loi sur la remise à titre gratuit et la vente à l’emporter des boissons alcooliques,
-de produits du tabac et de produits assimilés au tabac, du 3 février 2021. (11)
+de produits du tabac et de produits assimilés au tabac, du 3 février 2021.(11)
 4 La direction(13) peut en outre vérifier, en tout temps, si l’autorisation délivrée doit faire l’objet d’une actualisation
 au sens de l’article 18, alinéa 1, lettre a, deuxième phrase, du présent règlement.
 Contrôles effectués par les agents de police et autres autorités
@@ -1142,7 +1142,7 @@ l'organisateur de l'événement de divertissement public au sens de l’article 
 tenancier de la buvette d'événement, au sens de l’article 3, lettre q, de la loi après examen des conditions
 légales et, le cas échéant, consultation des autorités de préavis concernées, soit notamment les autorités
 cantonales et/ou communales de police, le service de l’air, du bruit et des rayonnements non ionisants, le
-service du médecin cantonal et/ou l’office de l’enfance et de la jeunesse.
+service du médecin cantonal et/ou l’office cantonal de l’enfance et de la jeunesse. (14)
 3 La décision de l'autorité compétente fixe les conditions d’exploitation.
 4 La projection de tout film ou diapositive publicitaire en faveur de l’alcool et du tabac est interdite dans les
 entreprises de divertissement public accessibles aux mineurs de moins de 16 ans (art. 46 de la loi).
@@ -1183,7 +1183,7 @@ rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit
 9 Les
 
 enfants ayant jusqu’à 2 ans de moins que l’âge de restriction peuvent accéder aux jeux, s’ils sont
-accompagnés d’une personne adulte ayant autorité sur eux. (1)
+accompagnés d’une personne adulte ayant autorité sur eux.(1)
 Art. 50
 
 Autorisations
@@ -1219,10 +1219,10 @@ Définition (art. 3, lettre e, de la loi)
 1 Sont notamment considérés comme événements de divertissement public d’importance cantonale au sens de
 l’article 3, lettre e, de la loi, les événements suivants : la Fête de l’Espoir, la Fête de la Musique, la Lake Parade,
 les Pré-Fêtes et Fêtes de Genève, la Coupe du monde de football, Eurofoot, les festivités du 31 décembre.
-Restriction d’âge (art. 45 de la loi)
-2 L’office de l’enfance et de la jeunesse peut fixer une limite d’âge ou d’autres conditions d’admission de mineurs
-lorsqu’un événement de divertissement public est susceptible de porter atteinte à leur développement physique
-ou psychique.
+Restriction d'âge (art. 45 de la loi)
+2 L’office cantonal de l’enfance et de la jeunesse peut fixer une limite d’âge ou d’autres conditions d’admission
+de mineurs lorsqu’un événement de divertissement public est susceptible de porter atteinte à leur
+développement physique ou psychique.(14)
 Art. 53
 Autorisation d’exploiter
 1 Tout événement de divertissement public d’importance cantonale quel que soit son genre doit au préalable
@@ -1232,7 +1232,7 @@ l’article 54, alinéa 3, de la loi, doit être déposée à la direction (13) 
 l’événement.(8)
 3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public
 d’importance cantonale ainsi que les buvettes d’événements qui sont exploitées durant cet événement, dont
-les critères correspondent au cahier des charges imposé par la direction (13) visé à l’article 54 du présent
+les critères correspondent au cahier des charges imposé par la direction(13) visé à l’article 54 du présent
 règlement.(1)
 4 La décision de la direction(13) fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes,
 conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge. (1)
@@ -1272,7 +1272,7 @@ c) une animation musicale est programmée;
 d) des débits de boissons alcooliques sont prévus lors de l’événement.
 2 Pour que l’autorisation d’exploiter puisse être délivrée par la direction (13), l’organisateur doit produire dans le
 délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
-service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée. (1)
+service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
 3 La demande de validation doit parvenir au service du médecin cantonal 60 jours au moins avant la date prévue
 de l’événement.
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition
@@ -1289,7 +1289,7 @@ l’événement sous peine de sanctions fondées sur la loi.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la
 collaboration des autres autorités. Lorsque le service du médecin cantonal doit suppléer aux défaillances de
 l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2,
-du règlement fixant les émoluments perçus par le département chargé de la santé(9), du 22 août 2006. Les frais
+du règlement fixant les émoluments perçus par le département chargé de la santé (9), du 22 août 2006. Les frais
 résultant de l’exécution forcée ou du recours à des tiers sont réservés.
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes
@@ -1298,27 +1298,27 @@ a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’h
 fixé au-delà de 24 h 00;
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus
 de 2 jours.
-10 Pour que l’autorisation d’exploiter puisse être délivrée par la direction(13), l’organisateur doit produire dans le
+10 Pour que l’autorisation d’exploiter puisse être délivrée par la direction (13), l’organisateur doit produire dans le
 délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
 service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi
 de l’autorisation sollicitée.(1)
 11 Pour le surplus, les alinéas 3 à 7 du présent article sont applicables par analogie.
 
 Titre IV
+Art. 57
 
 Emoluments et taxes
-
-Art. 57
 Disposition générale
-1 La direction(13) perçoit des émoluments pour le traitement des demandes prévues par la loi et le présent
-règlement, ainsi que des taxes annuelles d’exploitation, conformément aux montants fixés aux articles 58 et 59
-du présent règlement.
+
 Source SILGENEVE PUBLIC, 20
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
-2 Pour la reproduction de documents, les montants applicables sont ceux prévus par
+1 La direction(13) perçoit
 
-le règlement sur les
+des émoluments pour le traitement des demandes prévues par la loi et le présent
+règlement, ainsi que des taxes annuelles d’exploitation, conformément aux montants fixés aux articles 58 et 59
+du présent règlement.
+2 Pour la reproduction de documents, les montants applicables sont ceux prévus par le règlement sur les
 émoluments de l'administration cantonale, du 15 septembre 1975, les dispositions spéciales étant réservées.
 3 Les émoluments font l'objet d'une facture exigible à 30 jours. La facture est mise à la charge de l'exploitant
 propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent
@@ -1329,7 +1329,7 @@ l'obtention du diplôme.
 5 Les émoluments visés à l’article 58, alinéa 2, lettres c et d, du présent règlement (dispense d’examens,
 réclamation en rapport avec les examens) doivent être versés avant le dépôt de la demande, respectivement
 de la réclamation. La facture est mise à la charge du demandeur.
-6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1er janvier de l’année civile
+6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1 er janvier de l’année civile
 en cours, sous réserve de l’article 59C, alinéa 2, de la loi. La facture est mise à la charge de l'exploitant
 propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent
 solidairement du paiement (art. 59B de la loi).
@@ -1352,8 +1352,8 @@ visée à l'article 3, lettre a, de la loi, en cas de création 400 fr.
 b) requête en autorisation d'exploiter toute entreprise
 visée à l'article 3, lettre a, de la loi, en cas de
 changement de propriétaire du fonds de commerce,
-280 fr.
 d'exploitant ou de catégorie
+280 fr.
 c) requête en autorisation d'exploiter à titre précaire
 toute entreprise visée à l'article 3, lettre a, de la loi
 240 fr.
@@ -1363,8 +1363,8 @@ la loi, en cas d'événement exceptionnel
 30 fr.
 e) requête en dérogation trimestrielle à l'horaire normal
 d'exploitation de toute entreprise visée à l'article 5 de
-la loi
 60 fr.
+la loi
 f) requête en dérogation annuelle à l'horaire normal
 d'exploitation de toute entreprise visée à l'article 5 de
 200 fr.
@@ -1375,38 +1375,35 @@ musicale, de danse et de présentation de spectacle
 dans toute entreprise visée à l'article 5 de la loi
 h) requête en autorisation trimestrielle d'animation
 musicale, de danse et de présentation de spectacle
-80 fr.
 dans toute entreprise visée à l'article 5 de la loi
+80 fr.
 i) requête en autorisation annuelle d'animation
 musicale, de danse et de présentation de spectacle
 dans toute entreprise visée à l'article 5 de la loi
 150 fr.
 Diplôme, dispense et réclamation en rapport avec les examens
+Source SILGENEVE PUBLIC, 21
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 2 Les émoluments prévus en matière de diplôme, de dispense d’examens ou de réclamation en rapport avec
+
 les examens sont les suivants (art. 58, al. 1, lettres c et d, de la loi) :(10)
 a) examens de diplôme
 500 fr.(10)
 b) examens de diplôme partiel
 400 fr.(10)
-Source SILGENEVE PUBLIC, 21
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
-c)
-
-demande de dispense de tout ou partie des
+c) demande de dispense de tout ou partie des
 examens
+80 fr.
 d) contestation, par voie de réclamation, des décisions
+200 fr.
 de la commission d’examen
-Autres émoluments perçus par la direction(13)
+(13)
+Autres émoluments perçus par la direction
 3 L’émolument forfaitaire perçu pour renseignements
 délivrés aux tiers (art. 7, al. 3, du présent règlement) s’élève
 à:
-
-80 fr.
-200 fr.
-
 30 fr.
-
 Art. 59
 Taxes annuelles d’exploitation (art. 59D de la loi)
 1 Les taxes annuelles d’exploitation sont calculées de la manière suivante :
@@ -1422,18 +1419,18 @@ supérieure supérieure supérieure
 à 100 m2
 à 200 m2
 1 cafés
+restaurants et
 1 050 fr.
 1 300 fr.
 1 700 fr.
 2 700 fr.
-restaurants et
 bars
 2 dancings et
-cabarets1 700 fr.
+1 700 fr.
 2 300 fr.
 3 100 fr.
 4 300 fr.
-dancings
+cabaretsdancings
 3 buvettes
 550 fr.
 700 fr.
@@ -1477,36 +1474,33 @@ règlement).
 3 Les buvettes associatives au sens de l’article 3, lettre k, de la loi ne sont pas soumises à la taxe d'exploitation.
 4 Les établissements autorisés en qualité de buvettes associatives qui font l’objet, dans l’année en cours, d’une
 décision de l’administration fédérale des contributions constatant leur assujettissement à la taxe sur la valeur
-ajoutée sont tenus de s’acquitter de la taxe annuelle d’exploitation avec effet rétroactif au 1er janvier de ladite
+ajoutée sont tenus de s’acquitter de la taxe annuelle d’exploitation avec effet rétroactif au 1 er janvier de ladite
 année.
 5 Les établissements voués au divertissement public ainsi que les buvettes d'événements au sens du titre III de
 la loi et du présent règlement ne sont pas soumis à la taxe annuelle d’exploitation.
 6 Pour bénéficier de la taxe préférentielle, les solutions d'hébergement visées à l'alinéa 1, lettre b, chiffre 6, ne
 peuvent comporter plus de 50 chambres. A défaut, l'alinéa 1, lettre b, chiffre 5, s'applique. (4)
-7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés. (4)
+7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés.(4)
 
 Titre V
+Art. 60
 
 Mesures et sanctions administratives
-
-Art. 60
 Procédure
+Source SILGENEVE PUBLIC, 22
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 En cas de constat d’infraction, la direction(13) prononce les mesures et sanctions administratives visées aux
 articles 61 et suivants de la loi après avoir entendu l’administré. L’article 43 de la loi sur la procédure
 administrative, du 12 septembre 1985, est réservé.
 Art. 61
-
 Obligation de suivre une formation complémentaire
-Source SILGENEVE PUBLIC, 22
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 1 La mesure prévue à l’article 63, alinéa 1, lettre a, de la loi est une sanction éducative, elle vise à éviter une
-
 éventuelle réitération de l’infraction.
 2 La direction(13) détermine la formation complémentaire qui doit être suivie par l’exploitant, en lien avec le
 domaine dans lequel l’infraction a été commise, parmi les sujets des épreuves mentionnées à l’article 24 du
 présent règlement.
-3 L’exploitant dispose d’une année pour faire parvenir à la direction (13) la preuve que la formation a été suivie
+3 L’exploitant dispose d’une année pour faire parvenir à la direction(13) la preuve que la formation a été suivie
 avec succès, sous peine de faire l’objet des mesures prévues à l’article 63, alinéa 1, lettres b et c, de la loi.
 
 Titre VI
@@ -1527,7 +1521,7 @@ Décisions de la commission d’examens (art. 26, al. 4, du présent règlement)
 4 Les décisions de la commission d’examens peuvent faire l’objet d’une réclamation dans les 30 jours à compter
 de leur notification.
 5 Sur demande écrite, dans le même délai, le candidat est autorisé à consulter les épreuves corrigées. La
-consultation ne peut s’effectuer qu’à titre personnel, dans les locaux de la direction(13). Elle n'est possible que
+consultation ne peut s’effectuer qu’à titre personnel, dans les locaux de la direction (13). Elle n'est possible que
 sur rendez-vous.
 6 La réclamation doit indiquer le motif de contestation et, s’il y a lieu, être assortie des pièces justificatives :
 a) pour les contestations relatives aux notes et/ou sanction pour fraude, la réclamation doit préciser quelles
@@ -1562,16 +1556,16 @@ Art. 65
 
 Dispositions transitoires
 Continuation de l’exploitation (art. 70, al. 3, de la loi)
+Source SILGENEVE PUBLIC, 23
+
+rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 1 Les personnes au bénéfice d’une autorisation d’exploiter délivrée sur la base de l’ancienne législation (loi sur
+
 la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987) doivent requérir auprès de la
 direction(13), au plus tard dans les 6 mois à compter de l’entrée en vigueur de la loi, les autorisations de
 remplacement nécessaires pour pouvoir poursuivre l’exploitation de leur établissement conformément à la loi
 et au présent règlement.
-Source SILGENEVE PUBLIC, 23
-
-rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 2 La direction(13) dispose d'un délai de 4 mois pour rendre la décision relative à la requête en autorisation visée
-
 à l'alinéa 1 du présent article.
 3 La direction(13) publie sur son site Internet les informations pertinentes pour la mise en conformité des
 établissements autorisés sous l'ancienne législation.
@@ -1625,12 +1619,6 @@ phr. 1, 58/2a, 58/2b;
 a. : 25/13
 11. n.t. : 45/9, 46/3
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1)
-13. n.t. : rectification selon 7C/1, B 2 05 (3/2,
-4/1, 4/3, 5/2a, 5/2b, 6/2, 7/1, 7/3 phr. 1,
-7/5, 11/5, 12/4, 18/3, 19/1a, 19/3, 20/2c,
-20/2k, 20/2m, 20/3b, 20/3c, 20/3e, 20/5,
-21/2, 22/1, 22/2, 23/1, 23/2, 23/3, 23/6,
-25/1, 25/8, 25/9, 25/12, 29/1, 31/1, 31/3,
 
 Date
 d'adoption
@@ -1678,15 +1666,18 @@ vigueur
 
 03.02.2021
 31.08.2021
-07.05.2024
 
 10.02.2021
 31.08.2021
-07.05.2024
-
 Source SILGENEVE PUBLIC, 24
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
+13. n.t. : rectification selon 7C/1, B 2 05 (3/2, 07.05.2024
+4/1, 4/3, 5/2a, 5/2b, 6/2, 7/1, 7/3 phr. 1,
+7/5, 11/5, 12/4, 18/3, 19/1a, 19/3, 20/2c,
+20/2k, 20/2m, 20/3b, 20/3c, 20/3e, 20/5,
+21/2, 22/1, 22/2, 23/1, 23/2, 23/3, 23/6,
+25/1, 25/8, 25/9, 25/12, 29/1, 31/1, 31/3,
 31/5, 31/6, 31/7 phr. 1, 31/7e, 31/11,
 31/12, 31/13, 31/14, 31/16, 32/1a, 32/2b,
 32/3, 32/4, 33/1, 33/2, 33/3, 33/4, 33/5
@@ -1703,5 +1694,11 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 58/1 phr. 1, 58/3 (sous-note), 59/1a, 60,
 61/2, 61/3, 62/1 (sous-note), 62/1, 62/2,
 62/5, 65/1, 65/2, 65/3, 65/4)
+14. n.t. : 31/7g, 35/10, 48/2, 52/2
+18.12.2024
+
+07.05.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 25
