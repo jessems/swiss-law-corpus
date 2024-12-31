@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV)"
 short: "IVV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20240101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20250101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Invalidenversicherung
 
 (IVV)<sup>[^1]</sup>
 
-vom 17. Januar 1961 (Stand am 1. Januar 2024)
+vom 17. Januar 1961 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -34,28 +34,28 @@ Die Bestimmungen des ersten Abschnittes sowie die Artikel 34–43 der Verordnung
 
 <sup>1</sup> Im Bereich der sinkenden Skala nach den Artikeln 16 und 21 AHVV[^8] berechnen sich die Beiträge wie folgt:
 
-| Jährliches Erwerbseinkommen in Franken |  | Beitragssatz in Prozent des Erwerbseinkommens |
+| Jährliches Erwerbseinkommen in Franken |  | Beitragssatz in Prozent <br>des Erwerbseinkommens |
 |---|---|---|
 | von mindestens | aber weniger als |  |
-| 9 800 | 17 500 | 0,752 |
-| 17 500 | 21 300 | 0,769 |
-| 21 300 | 23 800 | 0,786 |
-| 23 800 | 26 300 | 0,804 |
-| 26 300 | 28 800 | 0,821 |
-| 28 800 | 31 300 | 0,838 |
-| 31 300 | 33 800 | 0,873 |
-| 33 800 | 36 300 | 0,907 |
-| 36 300 | 38 800 | 0,942 |
-| 38 800 | 41 300 | 0,977 |
-| 41 300 | 43 800 | 1,011 |
-| 43 800 | 46 300 | 1,046 |
-| 46 300 | 48 800 | 1,098 |
-| 48 800 | 51 300 | 1,149 |
-| 51 300 | 53 800 | 1,201 |
-| 53 800 | 56 300 | 1,253 |
-| 56 300 | 58 800 | 1,305 |
+| 10 100 | 17 600 | 0,752 |
+| 17 600 | 23 000 | 0,769 |
+| 23 000 | 25 500 | 0,786 |
+| 25 500 | 28 000 | 0,804 |
+| 28 000 | 30 500 | 0,821 |
+| 30 500 | 33 000 | 0,838 |
+| 33 000 | 35 500 | 0,873 |
+| 35 500 | 38 000 | 0,907 |
+| 38 000 | 40 500 | 0,942 |
+| 40 500 | 43 000 | 0,977 |
+| 43 000 | 45 500 | 1,011 |
+| 45 500 | 48 000 | 1,046 |
+| 48 000 | 50 500 | 1,098 |
+| 50 500 | 53 000 | 1,149 |
+| 53 000 | 55 500 | 1,201 |
+| 55 500 | 58 000 | 1,253 |
+| 58 000 | 60 500 | 1,305 |
 
-<sup>2</sup> Nichterwerbstätige entrichten einen Beitrag von 68–3400 Franken im Jahr. Die Artikel 28–30 AHVV gelten sinngemäss.
+<sup>2</sup> Nichterwerbstätige entrichten einen Beitrag von 70–3500 Franken im Jahr. Die Artikel 28–30 AHVV gelten sinngemäss.
 
 # Erster Abschnitt a:[^9] Früherfassung
 
@@ -1148,11 +1148,11 @@ Für folgende Personengruppen wird die nach Absatz 2 Buchstabe a zu berücksicht
 
 ###### Art. 39f[^224] Höhe des Assistenzbeitrages
 
-<sup>1</sup> Der Assistenzbeitrag beträgt 34.30 Franken pro Stunde.
+<sup>1</sup> Der Assistenzbeitrag beträgt 35.30 Franken pro Stunde.
 
-<sup>2</sup> Muss die Assistenzperson für die benötigten Hilfeleistungen in den Bereichen nach Artikel 39*c* Buchstaben e–g über besondere Qualifikationen verfügen, so beträgt der Assistenzbeitrag 51.50 Franken pro Stunde.
+<sup>2</sup> Muss die Assistenzperson für die benötigten Hilfeleistungen in den Bereichen nach Artikel 39*c* Buchstaben e–g über besondere Qualifikationen verfügen, so beträgt der Assistenzbeitrag 52.95 Franken pro Stunde.
 
-<sup>3</sup> Die IV-Stelle legt den Assistenzbeitrag für den Nachtdienst nach Intensität der zu erbringenden Hilfeleistung pauschal fest. Er beträgt höchstens 164.35 Franken pro Nacht.
+<sup>3</sup> Die IV-Stelle legt den Assistenzbeitrag für den Nachtdienst nach Intensität der zu erbringenden Hilfeleistung pauschal fest. Er beträgt höchstens 169.10 Franken pro Nacht.
 
 <sup>4</sup> Für die Anpassung der Beträge nach den Absätzen 1–3 an die Lohn- und Preisentwicklung ist Artikel 33<sup>ter</sup> AHVG[^225] sinngemäss anwendbar.
 
@@ -1249,7 +1249,7 @@ Die IV-Stelle hat über die im Gesetz und in dieser Verordnung genannten Aufgabe
 - b.[^248] die Entgegennahme der mit dem Leistungsanspruch in Zusammenhang stehenden Meldungen nach Artikel 77;
 - c.[^249] die unverzügliche Weiterleitung von Meldungen über Ansprüche auf laufende Taggelder, Renten und Hilflosenentschädigungen für Volljährige an die zuständige Ausgleichskasse;
 - d.[^250] den Erlass der Mitteilungen, Vorbescheide und Verfügungen sowie die damit zusammenhängende Korrespondenz;
-- [tab] e. und f.[^251]…
+- e. und f.[^251] …
 - f<sup>bis</sup> und f<sup>ter</sup>.[^252] …
 - g.[^253] die Auskunftserteilung nach Artikel 27 ATSG;
 - h. die Aufbewahrung der IV-Akten;
@@ -1534,9 +1534,9 @@ Sind die Anspruchsvoraussetzungen offensichtlich erfüllt und wird den Begehren 
 
 Die Verfügung ist insbesondere zuzustellen:[^326]
 
-- [tab] a.[^327] den Personen, den Einrichtungen und den Versicherern, denen ein Vorbescheid zugestellt wurde;
-- [tab] b.−c.[^328] …
-- [tab] d.[^329] der Zentralen Ausgleichsstelle, soweit es sich nicht um Verfügungen über Renten oder Hilflosenentschädigungen für Volljährige handelt;
+- a.[^327] den Personen, den Einrichtungen und den Versicherern, denen ein Vorbescheid zugestellt wurde;
+- b.−c.[^328] …
+- d.[^329] der Zentralen Ausgleichsstelle, soweit es sich nicht um Verfügungen über Renten oder Hilflosenentschädigungen für Volljährige handelt;
 - e.[^330] …
 - f. den Durchführungsstellen;
 - g.[^331] dem Arzt oder der medizinischen Abklärungsstelle, die, ohne Durchführungsstelle zu sein, im Auftrag der Versicherung ein Gutachten erstellt haben;
@@ -1654,41 +1654,41 @@ Während der erstmaligen beruflichen Ausbildung werden die Taggelder, vorbehaltl
 
 ###### Art. 81<sup>bis</sup>[^364] Beitragsabrechnung
 
-<sup>1</sup> Für die Erfassung der Taggelder als Erwerbseinkommen im Sinne der AHV und ihre Eintragung in das individuelle Konto der versicherten Person gelten die Artikel 37 und 38 der Verordnung vom 24. November 2004[^365] zum Erwerbsersatzgesetz (EOV) sinngemäss. Artikel 37 Absätze 1 und 2 EOV ist auch sinngemäss anwendbar auf Eingliederungsstätten, die mit der Auszahlung von Taggeldern betraut werden (Art. 80 Abs. 1).
+<sup>1</sup> Für die Erfassung der Taggelder als Erwerbseinkommen im Sinne der AHV und ihre Eintragung in das individuelle Konto der versicherten Person gelten die Artikel 37 und 38 der Erwerbsersatzverordnung vom 24. November 2004[^365] (EOV) sinngemäss. Artikel 37 Absätze 1 und 2 EOV ist auch sinngemäss anwendbar auf Eingliederungsstätten, die mit der Auszahlung von Taggeldern betraut werden (Art. 80 Abs. 1).[^366]
 
-<sup>2</sup> Auf der Entschädigung für Betreuungskosten werden keine Beiträge erhoben.[^366]
+<sup>2</sup> Auf der Entschädigung für Betreuungskosten werden keine Beiträge erhoben.[^367]
 
-### III. Renten, Hilflosenentschädigung und Assistenzbeitrag[^367]
+### III. Renten, Hilflosenentschädigung und Assistenzbeitrag[^368]
 
-###### Art. 82[^368] Auszahlung
+###### Art. 82[^369] Auszahlung
 
-<sup>1</sup> Für die Auszahlung der Renten und der Hilflosenentschädigungen für Volljährige gelten die Artikel 71, 71<sup>ter</sup>, 72, 73 und 75 AHVV[^369] sinngemäss.
+<sup>1</sup> Für die Auszahlung der Renten und der Hilflosenentschädigungen für Volljährige gelten die Artikel 71, 71<sup>ter</sup>, 72, 73 und 75 AHVV[^370] sinngemäss.
 
 <sup>2</sup> Ändert sich bei volljährigen Versicherten der für den Ansatz der Hilflosenentschädigung massgebende Aufenthaltsort, so wird der neue Ansatz ab dem Folgemonat berücksichtigt.
 
-<sup>3</sup> Für die Auszahlung der Hilflosenentschädigung für Minderjährige und des Assistenzbeitrages gelten die Artikel 78 und 79 sinngemäss. Die Rechnungsstellung erfolgt für die Hilflosenentschädigung für Minderjährige quartalsweise und für den Assistenzbeitrag monatlich.[^370]
+<sup>3</sup> Für die Auszahlung der Hilflosenentschädigung für Minderjährige und des Assistenzbeitrages gelten die Artikel 78 und 79 sinngemäss. Die Rechnungsstellung erfolgt für die Hilflosenentschädigung für Minderjährige quartalsweise und für den Assistenzbeitrag monatlich.[^371]
 
 ###### Art. 83 Sichernde Massnahmen
 
-<sup>1</sup> Artikel 74 AHVV[^371] ist für Renten und Hilflosenentschädigungen für Volljährige sinngemäss anwendbar.[^372]
+<sup>1</sup> Artikel 74 AHVV[^372] ist für Renten und Hilflosenentschädigungen für Volljährige sinngemäss anwendbar.[^373]
 
-<sup>2</sup> …[^373]
+<sup>2</sup> …[^374]
 
 ### IV. Gemeinsame Bestimmungen
 
-###### Art. 84[^374]
+###### Art. 84[^375]
 
 ###### Art. 85 Nachzahlung und Rückerstattung
 
-<sup>1</sup> …[^375]
+<sup>1</sup> …[^376]
 
-<sup>2</sup> Ergibt eine Überprüfung der invaliditätsmässigen Anspruchsvoraussetzungen, dass eine Leistung herabgesetzt oder aufgehoben werden muss, so ist die Änderung auf den der neuen Verfügung folgenden Monat hin vorzunehmen. Für Renten, Hilflosenentschädigung und Assistenzbeitrag gilt Artikel 88<sup>bis</sup> Absatz 2.[^376]
+<sup>2</sup> Ergibt eine Überprüfung der invaliditätsmässigen Anspruchsvoraussetzungen, dass eine Leistung herabgesetzt oder aufgehoben werden muss, so ist die Änderung auf den der neuen Verfügung folgenden Monat hin vorzunehmen. Für Renten, Hilflosenentschädigung und Assistenzbeitrag gilt Artikel 88<sup>bis</sup> Absatz 2.[^377]
 
-<sup>3</sup> Für nicht erlassene und uneinbringliche Rückerstattungen gilt Artikel 79<sup>bis</sup> AHVV sinngemäss.[^377]
+<sup>3</sup> Für nicht erlassene und uneinbringliche Rückerstattungen gilt Artikel 79<sup>bis</sup> AHVV sinngemäss.[^378]
 
-###### Art. 85<sup>bis</sup>[^378] Nachzahlungen an bevorschussende Dritte
+###### Art. 85<sup>bis</sup>[^379] Nachzahlungen an bevorschussende Dritte
 
-<sup>1</sup> Arbeitgeber, Einrichtungen der beruflichen Vorsorge, Krankenversicherungen, öffentliche und private Fürsorgestellen oder Haftpflichtversicherungen mit Sitz in der Schweiz, welche im Hinblick auf eine Rente der Invalidenversicherung Vorschussleistungen erbracht haben, können verlangen, dass die Nachzahlung dieser Rente bis zur Höhe ihrer Vorschussleistung verrechnet und an sie ausbezahlt wird. Vorbehalten bleibt die Verrechnung nach Artikel 20 AHVG[^379]. Die bevorschussenden Stellen haben ihren Anspruch mit besonderem Formular frühestens bei der Rentenanmeldung und spätestens im Zeitpunkt der Verfügung der IV-Stelle geltend zu machen.[^380]
+<sup>1</sup> Arbeitgeber, Einrichtungen der beruflichen Vorsorge, Krankenversicherungen, öffentliche und private Fürsorgestellen oder Haftpflichtversicherungen mit Sitz in der Schweiz, welche im Hinblick auf eine Rente der Invalidenversicherung Vorschussleistungen erbracht haben, können verlangen, dass die Nachzahlung dieser Rente bis zur Höhe ihrer Vorschussleistung verrechnet und an sie ausbezahlt wird. Vorbehalten bleibt die Verrechnung nach Artikel 20 AHVG[^380]. Die bevorschussenden Stellen haben ihren Anspruch mit besonderem Formular frühestens bei der Rentenanmeldung und spätestens im Zeitpunkt der Verfügung der IV-Stelle geltend zu machen.[^381]
 
 <sup>2</sup>
 
@@ -1699,19 +1699,19 @@ Als Vorschussleistungen gelten:
 
 <sup>3</sup> Die Nachzahlung darf der bevorschussenden Stelle höchstens im Betrag der Vorschussleistung und für den Zeitraum, in welchem diese erbracht worden ist, ausbezahlt werden.
 
-## D<sup>bis</sup>. …[^381]
+## D<sup>bis</sup>. …[^382]
 
-###### Art. 86[^382]
+###### Art. 86[^383]
 
-###### Art. 86<sup>bis</sup>[^383]
+###### Art. 86<sup>bis</sup>[^384]
 
-## E. Die Revision der Renten, der Hilflosenentschädigung und <br>des Assistenzbeitrages[^384]
+## E. Die Revision der Renten, der Hilflosenentschädigung und <br>des Assistenzbeitrages[^385]
 
-###### Art. 86<sup>ter</sup>[^385] Grundsatz
+###### Art. 86<sup>ter</sup>[^386] Grundsatz
 
 Bei einer Revision ist nur diejenige Einkommensverbesserung zu berücksichtigen, die nicht teuerungsbedingt ist.
 
-###### Art. 87[^386] Revisionsgründe
+###### Art. 87[^387] Revisionsgründe
 
 <sup>1</sup>
 
@@ -1726,86 +1726,86 @@ Eine Revision wird von Amtes wegen durchgeführt, wenn:
 
 ###### Art. 88 Verfahren
 
-<sup>1</sup> Die Revisionsverfahren werden von jener IV-Stelle durchgeführt, die bei Eingang des Revisionsgesuches oder bei der Wiederaufnahme des Verfahrens von Amtes wegen nach Artikel 40 für den Fall zuständig ist.[^387]
+<sup>1</sup> Die Revisionsverfahren werden von jener IV-Stelle durchgeführt, die bei Eingang des Revisionsgesuches oder bei der Wiederaufnahme des Verfahrens von Amtes wegen nach Artikel 40 für den Fall zuständig ist.[^388]
 
-<sup>2</sup> …[^388]
+<sup>2</sup> …[^389]
 
-<sup>3</sup> Die IV-Stelle gibt das Ergebnis der Überprüfung von Renten oder Hilflosenentschädigungen für Volljährige der zuständigen Ausgleichskasse bekannt. Bei Hilflosenentschädigungen für Minderjährige und bei Assistenzbeiträgen gibt sie das Ergebnis der Zentralen Ausgleichsstelle bekannt. Sie erlässt eine entsprechende Verfügung, wenn die Versicherungsleistung eine Änderung erfährt oder wenn vom Versicherten eine Änderung beantragt wurde.[^389]
+<sup>3</sup> Die IV-Stelle gibt das Ergebnis der Überprüfung von Renten oder Hilflosenentschädigungen für Volljährige der zuständigen Ausgleichskasse bekannt. Bei Hilflosenentschädigungen für Minderjährige und bei Assistenzbeiträgen gibt sie das Ergebnis der Zentralen Ausgleichsstelle bekannt. Sie erlässt eine entsprechende Verfügung, wenn die Versicherungsleistung eine Änderung erfährt oder wenn vom Versicherten eine Änderung beantragt wurde.[^390]
 
 <sup>4</sup> Die Artikel 66 und 69–76 sind sinngemäss anwendbar.
 
-###### Art. 88a[^390] Änderung des Anspruchs
+###### Art. 88a[^391] Änderung des Anspruchs
 
 <sup>1</sup> Eine Verbesserung der Erwerbsfähigkeit oder der Fähigkeit, sich im Aufgabenbereich zu betätigen, oder eine Verminderung der Hilflosigkeit, des invaliditätsbedingten Betreuungsaufwandes oder Hilfebedarfs ist für die Herabsetzung oder Aufhebung der Leistung von dem Zeitpunkt an zu berücksichtigen, in dem angenommen werden kann, dass sie voraussichtlich längere Zeit dauern wird. Sie ist in jedem Fall zu berücksichtigen, nachdem sie ohne wesentliche Unterbrechung drei Monate gedauert hat und voraussichtlich weiterhin andauern wird.
 
 <sup>2</sup> Eine Verschlechterung der Erwerbsfähigkeit oder der Fähigkeit, sich im Aufgabenbereich zu betätigen, oder eine Zunahme der Hilflosigkeit oder Erhöhung des invaliditätsbedingten Betreuungsaufwandes oder Hilfebedarfs ist zu berücksichtigen, sobald sie ohne wesentliche Unterbrechung drei Monate gedauert hat. Artikel 29<sup>bis</sup> ist sinngemäss anwendbar.
 
-###### Art. 88<sup>bis</sup>[^391] Wirkung
+###### Art. 88<sup>bis</sup>[^392] Wirkung
 
 <sup>1</sup>
 
-Die Erhöhung der Renten, der Hilflosenentschädigungen und der Assistenzbeiträge erfolgt frühestens:[^392]
+Die Erhöhung der Renten, der Hilflosenentschädigungen und der Assistenzbeiträge erfolgt frühestens:[^393]
 
 - a. sofern der Versicherte die Revision verlangt, von dem Monat an, in dem das Revisionsbegehren gestellt wurde;
 - b. bei einer Revision von Amtes wegen von dem für diese vorgesehenen Monat an;
-- c. falls festgestellt wird, dass der Beschluss der IV-Stelle zum Nachteil des Versicherten zweifellos unrichtig war, von dem Monat an, in dem der Mangel entdeckt wurde.[^393]
+- c. falls festgestellt wird, dass der Beschluss der IV-Stelle zum Nachteil des Versicherten zweifellos unrichtig war, von dem Monat an, in dem der Mangel entdeckt wurde.[^394]
 
 <sup>2</sup>
 
-Die Herabsetzung oder Aufhebung der Renten, der Hilflosenentschädigungen und der Assistenzbeiträge erfolgt:[^394]
+Die Herabsetzung oder Aufhebung der Renten, der Hilflosenentschädigungen und der Assistenzbeiträge erfolgt:[^395]
 
-- a.[^395] frühestens vom ersten Tag des zweiten der Zustellung der Verfügung folgenden Monats an;
-- b.[^396] rückwirkend ab Eintritt der für den Anspruch erheblichen Änderung, wenn der Bezüger die Leistung zu Unrecht erwirkt hat oder der ihm nach Artikel 77 zumutbaren Meldepflicht nicht nachgekommen ist, unabhängig davon, ob die Verletzung der Meldepflicht oder die unrechtmässige Erwirkung ein Grund für die Weiterausrichtung der Leistung war.
+- a.[^396] frühestens vom ersten Tag des zweiten der Zustellung der Verfügung folgenden Monats an;
+- b.[^397] rückwirkend ab Eintritt der für den Anspruch erheblichen Änderung, wenn der Bezüger die Leistung zu Unrecht erwirkt hat oder der ihm nach Artikel 77 zumutbaren Meldepflicht nicht nachgekommen ist, unabhängig davon, ob die Verletzung der Meldepflicht oder die unrechtmässige Erwirkung ein Grund für die Weiterausrichtung der Leistung war.
 
-# Sechster Abschnitt:[^397] Das Verhältnis zur Krankenversicherung
+# Sechster Abschnitt:[^398] Das Verhältnis zur Krankenversicherung
 
-###### Art. 88<sup>ter</sup>[^398] Meldungen an die Krankenversicherer nach dem KVAG
+###### Art. 88<sup>ter</sup>[^399] Meldungen an die Krankenversicherer nach dem KVAG
 
 Die zuständigen IV-Stellen haben Personen, die bei einem Krankenversicherer nach dem KVAG versichert sind und Anspruch auf medizinische Massnahmen der Invalidenversicherung erheben, den betreffenden Krankenversicherern nach dem KVAG zu melden.
 
-###### Art. 88<sup>quater</sup>[^399] Zustellung von Verfügungen der IV-Stellen und Beschwerderecht der Krankenversicherer nach dem KVAG
+###### Art. 88<sup>quater</sup>[^400] Zustellung von Verfügungen der IV-Stellen und Beschwerderecht der Krankenversicherer nach dem KVAG
 
 Hat ein Krankenversicherer nach dem KVAG der zuständigen IV-Stelle oder Ausgleichskasse mitgeteilt, dass er für eine ihr gemeldete versicherte Person Kostengutsprache oder Zahlung geleistet hat, so ist dem Krankenversicherer nach dem KVAG die Verfügung über die Zusprechung oder Ablehnung der Leistungen zuzustellen.
 
-###### Art. 88<sup>quinquies</sup>[^400]
+###### Art. 88<sup>quinquies</sup>[^401]
 
-# Sechster Abschnitt a:[^401] Das Verhältnis zur Unfallversicherung in Bezug auf Personen nach Artikel 1a Absatz 1 Buchstabe c UVG
+# Sechster Abschnitt a:[^402] Das Verhältnis zur Unfallversicherung in Bezug auf Personen nach Artikel 1a Absatz 1 Buchstabe c UVG
 
 ###### Art. 88<sup>sexies</sup> Grundsatz der Unfallversicherung von Personen nach Artikel 1a Absatz 1 Buchstabe c UVG
 
-Für die Einzelheiten und das Verfahren der Unfallversicherung von Personen nach Artikel 1*a* Absatz 1 Buchstabe c UVG[^402] gilt die Gesetzgebung über die Unfallversicherung.
+Für die Einzelheiten und das Verfahren der Unfallversicherung von Personen nach Artikel 1*a* Absatz 1 Buchstabe c UVG[^403] gilt die Gesetzgebung über die Unfallversicherung.
 
 ###### Art. 88<sup>septies</sup> Lohnsumme
 
-<sup>1</sup> Die Zentrale Ausgleichsstelle meldet der Schweizerischen Unfallversicherungsanstalt (Suva) die provisorische und die definitive Lohnsumme als Grundlage, auf der die Prämienberechnung der Unfallversicherung von Personen nach Artikel 1*a* Absatz 1 Buchstabe c UVG[^403] beruht.
+<sup>1</sup> Die Zentrale Ausgleichsstelle meldet der Schweizerischen Unfallversicherungsanstalt (Suva) die provisorische und die definitive Lohnsumme als Grundlage, auf der die Prämienberechnung der Unfallversicherung von Personen nach Artikel 1*a* Absatz 1 Buchstabe c UVG[^404] beruht.
 
 <sup>2</sup> Die Zentrale Ausgleichsstelle weist die Lohnsumme pro IV-Stelle einzeln aus.
 
 ###### Art. 88<sup>octies</sup> Vergütung der Prämie
 
-<sup>1</sup> Die Suva unterbreitet ihre Rechnung nach Artikel 132*c* der Verordnung vom 20. Dezember 1982[^404] über die Unfallversicherung dem BSV zur Genehmigung.
+<sup>1</sup> Die Suva unterbreitet ihre Rechnung nach Artikel 132*c* der Verordnung vom 20. Dezember 1982[^405] über die Unfallversicherung dem BSV zur Genehmigung.
 
 <sup>2</sup> Nach deren Genehmigung vergütet die Zentrale Ausgleichsstelle die Prämie der Suva.
 
-# Siebenter Abschnitt:[^405] Verschiedene Bestimmungen
+# Siebenter Abschnitt:[^406] Verschiedene Bestimmungen
 
-###### Art. 89[^406] Anwendbare Bestimmungen der AHVV
+###### Art. 89[^407] Anwendbare Bestimmungen der AHVV
 
-Soweit im IVG und in dieser Verordnung nichts Abweichendes bestimmt wird, sind die Vorschriften des vierten und des sechsten Abschnittes sowie die Artikel 205–214 AHVV[^407] sinngemäss anwendbar.
+Soweit im IVG und in dieser Verordnung nichts Abweichendes bestimmt wird, sind die Vorschriften des vierten und des sechsten Abschnittes sowie die Artikel 205–214 AHVV[^408] sinngemäss anwendbar.
 
-###### Art. 89<sup>bis</sup>[^408]
+###### Art. 89<sup>bis</sup>[^409]
 
-###### Art. 89<sup>ter</sup>[^409] Legitimation des BSV zur Beschwerde gegen Entscheide der kantonalen Schiedsgerichte[^410]
+###### Art. 89<sup>ter</sup>[^410] Legitimation des BSV zur Beschwerde gegen Entscheide der kantonalen Schiedsgerichte[^411]
 
-<sup>1</sup> Die Entscheide der kantonalen Schiedsgerichte (Art. 27<sup>quinquies</sup> IVG) sind dem BSV zu eröffnen.[^411]
+<sup>1</sup> Die Entscheide der kantonalen Schiedsgerichte (Art. 27<sup>quinquies</sup> IVG) sind dem BSV zu eröffnen.[^412]
 
-<sup>2</sup> Das BSV ist berechtigt, gegen diese Entscheide beim Bundesgericht Beschwerde zu erheben.[^412]
+<sup>2</sup> Das BSV ist berechtigt, gegen diese Entscheide beim Bundesgericht Beschwerde zu erheben.[^413]
 
-###### Art. 90[^413] Reisekosten im Inland
+###### Art. 90[^414] Reisekosten im Inland
 
 <sup>1</sup> Als notwendige Reisekosten im Inland gelten im Rahmen von Artikel 51 IVG die Kosten von Fahrten zur nächstgelegenen geeigneten Durchführungsstelle. Wählt der Versicherte eine entferntere Durchführungsstelle, so hat er die dadurch entstehenden Mehrkosten selbst zu tragen.
 
-<sup>2</sup> Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen Invalidität auf die Benützung eines anderen Transportmittels angewiesen, so werden ihr die daraus entstehenden Kosten ersetzt.[^414]
+<sup>2</sup> Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen Invalidität auf die Benützung eines anderen Transportmittels angewiesen, so werden ihr die daraus entstehenden Kosten ersetzt.[^415]
 
 <sup>2bis</sup>
 
@@ -1813,26 +1813,26 @@ Die Reisekosten werden nicht vergütet, wenn die versicherte Person mit einer de
 
 - a. Personalverleih (Art. 18*a*<sup>bis</sup> IVG);
 - b. Einarbeitungszuschuss (Art. 18*b* IVG);
-- c. Kapitalhilfe (Art. 18*d* IVG).[^415]
+- c. Kapitalhilfe (Art. 18*d* IVG).[^416]
 
-<sup>3</sup> Ausser den Fahrauslagen werden ein Zehrgeld und die notwendigen Nebenkosten, insbesondere die Fahrauslagen und das Zehrgeld für eine unerlässliche Begleitperson, vergütet. Bei Urlaubs- oder Besuchsfahrten wird kein Zehrgeld ausgerichtet.[^416]
+<sup>3</sup> Ausser den Fahrauslagen werden ein Zehrgeld und die notwendigen Nebenkosten, insbesondere die Fahrauslagen und das Zehrgeld für eine unerlässliche Begleitperson, vergütet. Bei Urlaubs- oder Besuchsfahrten wird kein Zehrgeld ausgerichtet.[^417]
 
 <sup>4</sup> Das Zehrgeld beträgt:
 
 | a. bei einer Abwesenheit vom Wohnort von fünf bis acht Stunden | 11.50 je Tag; |
 |---|---|
 | b. bei einer Abwesenheit vom Wohnort von mehr als acht Stunden | 19.— je Tag; |
-| c. für auswärtiges Übernachten | 37.50 je Nacht.[^417] |
+| c. für auswärtiges Übernachten | 37.50 je Nacht.[^418] |
 
 <sup>5</sup> Für Reisen mit öffentlichen Transportmitteln werden Gutscheine abgegeben. Das BSV bezeichnet die zur Abgabe der Gutscheine berechtigten Stellen. Im übrigen sind die Artikel 78 und 79 anwendbar.
 
-###### Art. 90<sup>bis</sup>[^418] Reisekosten im Ausland
+###### Art. 90<sup>bis</sup>[^419] Reisekosten im Ausland
 
 Die Beiträge an die Aufwendungen für Fahrten vom Inland nach dem Ausland, vom Ausland nach dem Inland und im Ausland setzt das BSV im Einzelfall fest.
 
-###### Art. 91[^419] Erwerbsausfall infolge einer Abklärung
+###### Art. 91[^420] Erwerbsausfall infolge einer Abklärung
 
-<sup>1</sup> Erleidet eine versicherte Person infolge einer Abklärung der Leistungspflicht einen Erwerbsausfall an Tagen, an welchen sie keinen Anspruch auf Taggelder der Invalidenversicherung hat, so richtet die Invalidenversicherung bei nachgewiesenem Erwerbsausfall ein Taggeld in der Höhe von 30 Prozent des Höchstbetrags des versicherten Tagesverdienstes nach dem UVG[^420] aus.[^421]
+<sup>1</sup> Erleidet eine versicherte Person infolge einer Abklärung der Leistungspflicht einen Erwerbsausfall an Tagen, an welchen sie keinen Anspruch auf Taggelder der Invalidenversicherung hat, so richtet die Invalidenversicherung bei nachgewiesenem Erwerbsausfall ein Taggeld in der Höhe von 30 Prozent des Höchstbetrags des versicherten Tagesverdienstes nach dem UVG[^421] aus.[^422]
 
 <sup>2</sup> Erleiden Auskunftspersonen infolge einer Abklärung der Leistungspflicht einen Erwerbsausfall, so entschädigt die Versicherung den nachgewiesenen Erwerbsausfall in gleicher Weise wie nach Absatz 1. Für die Entschädigung von Reisekosten im Inland gelten die Ansätze von Artikel 90. Die Beiträge an Reisekosten im Ausland setzt das BSV im Einzelfall fest.
 
@@ -1845,29 +1845,29 @@ Auf den Entschädigungen nach den Absätzen 1 und 2 müssen keine Beiträge beza
 - c. Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz;
 - d. Arbeitslosenversicherung.
 
-###### Art. 92[^422]
+###### Art. 92[^423]
 
-###### Art. 92<sup>bis</sup>[^423]
+###### Art. 92<sup>bis</sup>[^424]
 
-###### Art. 93[^424]
+###### Art. 93[^425]
 
-###### Art. 93<sup>bis</sup>und 93<sup>ter</sup>[^425]
+###### Art. 93<sup>bis</sup>und 93<sup>ter</sup>[^426]
 
-###### Art. 94 und 95[^426]
+###### Art. 94 und 95[^427]
 
-###### Art. 96[^427] Wissenschaftliche Auswertungen
+###### Art. 96[^428] Wissenschaftliche Auswertungen
 
 <sup>1</sup> Das EDI erstellt nach Anhörung der Eidgenössischen Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung ein mehrjähriges Programm für wissenschaftliche Auswertungen betreffend die Umsetzung des Gesetzes. Es überprüft das Programm laufend und legt dessen Budget fest.
 
 <sup>2</sup> Das BSV ist mit dem Vollzug des Programms beauftragt. Es kann dessen Umsetzung ganz oder teilweise Dritten übertragen.
 
-###### Art. 96<sup>bis</sup>[^428] Mindestanforderungen an Vereinbarungen mit den kantonalen Instanzen
+###### Art. 96<sup>bis</sup>[^429] Mindestanforderungen an Vereinbarungen mit den kantonalen Instanzen
 
 <sup>1</sup> Die IV-Stellen und die kantonalen Durchführungsstellen nach Artikel 68<sup>bis</sup> Absatz 1 Buchstabe d IVG legen in den Vereinbarungen nach Artikel 68<sup>bis</sup> Absätze 1<sup>bis</sup> und 1<sup>ter</sup> IVG mindestens die Leistungen, die Zielgruppe, die Zuständigkeiten und die Überprüfung der Vereinbarungsinhalte fest. Sie überprüfen die Einhaltung der Vereinbarung.
 
 <sup>2</sup> Das BSV präzisiert die Mindestanforderungen und evaluiert die Umsetzung von Artikel 68<sup>bis</sup> Absätze 1<sup>bis</sup> und 1<sup>ter</sup> IVG. Die IV-Stellen sind verpflichtet, dem BSV und den Revisionsstellen jederzeit über die Verwendung der Beiträge Auskunft zu erteilen und Einsicht in die massgebenden Geschäftsunterlagen zu gewähren.
 
-###### Art. 96<sup>ter</sup>[^429] Beitrag an die kantonale Koordinationsstelle
+###### Art. 96<sup>ter</sup>[^430] Beitrag an die kantonale Koordinationsstelle
 
 <sup>1</sup>
 
@@ -1885,15 +1885,15 @@ Die IV-Stellen können für die Mitfinanzierung nach Artikel 68<sup>bis</sup> Ab
 - a. der betroffene Kanton weist den Anteil 13–25-Jähriger an der ständigen Wohnbevölkerung auf, der für den gewählten Beitrag erforderlich ist; und
 - b. der finanzielle Beitrag der IV beträgt nicht mehr als ein Drittel der Personalausgaben der kantonalen Instanz.
 
-###### Art. 96<sup>quater</sup>[^430] Kantonale Brückenangebote
+###### Art. 96<sup>quater</sup>[^431] Kantonale Brückenangebote
 
-<sup>1</sup> Als Massnahmen zur Vorbereitung auf eine erstmalige berufliche Ausbildung nach Artikel 68<sup>bis</sup> Absatz 1<sup>ter</sup> IVG gelten kantonale Brückenangebote, die im Rahmen von Artikel 12 BBG[^431] durchgeführt werden und eine zusätzliche Leistung für eine bei der IV angemeldete, gesundheitlich beeinträchtigte Person vor vollendetem 25. Altersjahr anbieten.
+<sup>1</sup> Als Massnahmen zur Vorbereitung auf eine erstmalige berufliche Ausbildung nach Artikel 68<sup>bis</sup> Absatz 1<sup>ter</sup> IVG gelten kantonale Brückenangebote, die im Rahmen von Artikel 12 BBG[^432] durchgeführt werden und eine zusätzliche Leistung für eine bei der IV angemeldete, gesundheitlich beeinträchtigte Person vor vollendetem 25. Altersjahr anbieten.
 
 <sup>2</sup> Sofern eine Vereinbarung nach Artikel 96<sup>bis</sup> vorliegt, kann sich die IV-Stelle zu höchstens einem Drittel an den Kosten der kantonalen Vorbereitungsmassnahme nach Absatz 1 beteiligen.
 
-<sup>3</sup> Die Massnahmen zur Vorbereitung auf eine erstmalige berufliche Ausbildung nach Artikel 68<sup>bis</sup> Absatz 1<sup>ter</sup> IVG finden nach der obligatorischen Schulzeit und primär in den Regelstrukturen der Berufsbildung statt. Sie dauern in Anlehnung an Artikel 7 Absatz 2 der Verordnung vom 19. November 2003[^432] über die Berufsbildung maximal ein Jahr.
+<sup>3</sup> Die Massnahmen zur Vorbereitung auf eine erstmalige berufliche Ausbildung nach Artikel 68<sup>bis</sup> Absatz 1<sup>ter</sup> IVG finden nach der obligatorischen Schulzeit und primär in den Regelstrukturen der Berufsbildung statt. Sie dauern in Anlehnung an Artikel 7 Absatz 2 der Verordnung vom 19. November 2003[^433] über die Berufsbildung maximal ein Jahr.
 
-###### Art. 97[^433] Information über die Leistungen und das Verfahren
+###### Art. 97[^434] Information über die Leistungen und das Verfahren
 
 <sup>1</sup> Das EDI erstellt nach Anhörung der Eidgenössischen Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung ein mehrjähriges Programm für eine allgemeine, gesamtschweizerische Information über die Leistungen der Versicherung. Es überprüft das Programm laufend und legt dessen Budget fest.
 
@@ -1906,7 +1906,7 @@ Die Informationen sollen insbesondere:
 
 <sup>3</sup> Das BSV ist mit dem Vollzug des Programms beauftragt und sorgt dabei für die Koordination mit der Öffentlichkeitsarbeit der IV-Stellen. Es kann die Umsetzung des Programms ganz oder teilweise Dritten übertragen.
 
-###### Art. 98[^434] Pilotversuche
+###### Art. 98[^435] Pilotversuche
 
 <sup>1</sup>
 
@@ -1914,16 +1914,16 @@ Das BSV hat im Rahmen der Durchführung von Pilotversuchen nach Artikel 68<sup>q
 
 - a. Es regelt auf dem Verordnungsweg die Kriterien für die Eingaben sowie für die Umsetzung der Pilotversuche.
 - b. Es entscheidet über die Durchführung von Pilotversuchen.
-- c. Es sorgt für die Koordination zwischen den Pilotversuchen nach dem IVG sowie zwischen diesen und den Pilotversuchen nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^435] und dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^436].
+- c. Es sorgt für die Koordination zwischen den Pilotversuchen nach dem IVG sowie zwischen diesen und den Pilotversuchen nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^436] und dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^437].
 - d. Es überwacht die Evaluation der Pilotversuche.
 
 <sup>2</sup> Die Pilotversuche dürfen die gesetzlichen Ansprüche der Leistungsempfänger nicht beeinträchtigen.
 
-###### Art. 98<sup>bis</sup>[^437] Einsatzbetriebe nach Artikel 68<sup>quinquies</sup> IVG
+###### Art. 98<sup>bis</sup>[^438] Einsatzbetriebe nach Artikel 68<sup>quinquies</sup> IVG
 
 Als Einsatzbetriebe nach Artikel 68<sup>quinquies</sup> IVG gelten einzig Betriebe des ersten Arbeitsmarktes. Anstalten oder Werkstätten nach Artikel 27 IVG sind ausgeschlossen.
 
-###### Art. 98<sup>ter</sup>[^438] Zusammenarbeitsvereinbarung: Zuständigkeit und Verfahren
+###### Art. 98<sup>ter</sup>[^439] Zusammenarbeitsvereinbarung: Zuständigkeit und Verfahren
 
 <sup>1</sup> Das EDI ist zuständig für den Abschluss von Zusammenarbeitsvereinbarungen mit den Dachverbänden der Arbeitswelt im Sinne von Artikel 68<sup>sexies</sup> IVG.
 
@@ -1933,7 +1933,7 @@ Als Einsatzbetriebe nach Artikel 68<sup>quinquies</sup> IVG gelten einzig Betrie
 
 <sup>4</sup> Bevor das EDI eine Zusammenarbeitsvereinbarung abschliesst, hört es die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung an.
 
-###### Art. 98<sup>quater</sup>[^439] Zusammenarbeitsvereinbarung: Inhalt
+###### Art. 98<sup>quater</sup>[^440] Zusammenarbeitsvereinbarung: Inhalt
 
 <sup>1</sup>
 
@@ -1946,25 +1946,25 @@ Die Zusammenarbeitsvereinbarungen enthalten mindestens Bestimmungen über:
 
 <sup>2</sup> Die in den Zusammenarbeitsvereinbarungen vorgesehenen Massnahmen dürfen nicht von den Bestimmungen des IVG abweichen und müssen auf gesamtschweizerischer oder sprachregionaler Ebene umgesetzt werden.
 
-<sup>3</sup> Sieht eine Zusammenarbeitsvereinbarung eine Beteiligung der Invalidenversicherung an der Finanzierung der Massnahmen vor, so müssen die Voraussetzungen des Subventionsgesetzes vom 5. Oktober 1990[^440] erfüllt sein.
+<sup>3</sup> Sieht eine Zusammenarbeitsvereinbarung eine Beteiligung der Invalidenversicherung an der Finanzierung der Massnahmen vor, so müssen die Voraussetzungen des Subventionsgesetzes vom 5. Oktober 1990[^441] erfüllt sein.
 
-# Achter Abschnitt: Die Beiträge zur Förderung der Invalidenhilfe[^441]
+# Achter Abschnitt: Die Beiträge zur Förderung der Invalidenhilfe[^442]
 
-###### Art. 99–104[^442]
+###### Art. 99–104[^443]
 
-###### Art. 104<sup>bis</sup>[^443]
+###### Art. 104<sup>bis</sup>[^444]
 
-###### Art. 104<sup>ter</sup>[^444]
+###### Art. 104<sup>ter</sup>[^445]
 
-###### Art. 105 und 106[^445]
+###### Art. 105 und 106[^446]
 
-###### Art. 106<sup>bis</sup>[^446]
+###### Art. 106<sup>bis</sup>[^447]
 
-###### Art. 107[^447]
+###### Art. 107[^448]
 
-###### Art. 107<sup>bis</sup>[^448]
+###### Art. 107<sup>bis</sup>[^449]
 
-###### Art. 108[^449] Beitragsberechtigung
+###### Art. 108[^450] Beitragsberechtigung
 
 <sup>1</sup> Beitragsberechtigt sind gemeinnützige Organisationen der privaten Invalidenfach- oder -selbsthilfe für Leistungen, die sie auf gesamtschweizerischer oder sprachregionaler Ebene im Interesse der Invaliden erbringen. Die Organisationen müssen sich ganz oder in einem wesentlichen Umfang der Invalidenhilfe widmen und können einen Teil der Leistungserbringung an Dritte übertragen. Bei ähnlichen Leistungen sind sie verpflichtet, gegenseitige Vereinbarungen zu treffen, um ihre Angebote aufeinander abzustimmen.
 
@@ -1976,9 +1976,9 @@ Eine Organisation widmet sich in einem wesentlichen Umfang der Invalidenhilfe, w
 - b. mindestens 1000 invalide Personen und deren Angehörige ihre Leistungen nutzen; oder
 - c. ihre Vollkosten für die Leistungen nach Artikel 74 IVG mindestens eine Million Franken im Jahr betragen.
 
-<sup>2</sup> Für die Ausrichtung von Finanzhilfen schliesst das BSV in Anwendung des Subventionsgesetzes vom 5. Oktober 1990[^450] mit den Organisationen nach Absatz 1 Verträge über die anrechenbaren Leistungen ab; die Verträge gelten höchstens 4 Jahre. Kommt keine vertragliche Einigung zustande, so erlässt das BSV eine beschwerdefähige Verfügung über die Beitragsberechtigung.
+<sup>2</sup> Für die Ausrichtung von Finanzhilfen schliesst das BSV in Anwendung des Subventionsgesetzes vom 5. Oktober 1990[^451] mit den Organisationen nach Absatz 1 Verträge über die anrechenbaren Leistungen ab; die Verträge gelten höchstens 4 Jahre. Kommt keine vertragliche Einigung zustande, so erlässt das BSV eine beschwerdefähige Verfügung über die Beitragsberechtigung.
 
-###### Art. 108<sup>bis</sup>[^451] Anrechenbare Leistungen
+###### Art. 108<sup>bis</sup>[^452] Anrechenbare Leistungen
 
 <sup>1</sup>
 
@@ -1986,105 +1986,105 @@ Beiträge werden an folgende in der Schweiz zweckmässig und wirtschaftlich erbr
 
 - a. Beratung und Betreuung von Invaliden oder deren Angehörigen;
 - b. Kurse für Invalide oder deren Angehörige;
-- c.[^452] …
+- c.[^453] …
 - d. Leistungen zur Unterstützung und Förderung der Eingliederung Invalider;
-- [tab] e.[^453] begleitetes Wohnen für Invalide.
+- e.[^454] begleitetes Wohnen für Invalide.
 
 <sup>2</sup> Das BSV umschreibt die Leistungen im Einzelnen. Die Tätigkeit des Vorstandes und von Vereins- und Delegiertenversammlungen sowie Sammelaktionen für die Beschaffung finanzieller Mittel gelten nicht als anrechenbare Leistungen.
 
-<sup>3</sup> Im Rahmen des begleiteten Wohnens sind höchstens vier Betreuungsstunden pro behinderte Person und Woche anrechenbar.[^454]
+<sup>3</sup> Im Rahmen des begleiteten Wohnens sind höchstens vier Betreuungsstunden pro behinderte Person und Woche anrechenbar.[^455]
 
-###### Art. 108<sup>ter</sup>[^455] Voraussetzungen
+###### Art. 108<sup>ter</sup>[^456] Voraussetzungen
 
 <sup>1</sup> Beiträge werden nur ausgerichtet, sofern der Bedarf für die Leistungen nach Artikel 108<sup>bis</sup> nachgewiesen ist. Das BSV erlässt hiezu Richtlinien.
 
 <sup>2</sup> Die Organisationen sorgen für die statistische Erfassung der Leistungen und deren Empfängerinnen und Empfänger. Sie erfüllen die Anforderungen des Rechnungswesens und stellen die Qualität der Leistungserbringung sicher. Das BSV erlässt hiezu Richtlinien.
 
-###### Art. 108<sup>quater</sup>[^456] Berechnung und Höhe der Beiträge
+###### Art. 108<sup>quater</sup>[^457] Berechnung und Höhe der Beiträge
 
-<sup>1</sup> Der Beitrag an eine Vertragspartei für eine Vertragsperiode entspricht höchstens dem für die vorangehende Vertragsperiode ausgerichteten Beitrag; das BSV kann den Beitrag an die Teuerung gemäss dem Landesindex der Konsumentenpreise anpassen. Vorbehalten bleibt die Ausrichtung von Beiträgen für neue oder erweiterte Leistungen, für die nach Artikel 108<sup>ter</sup> ein Bedarf nachgewiesen ist.[^457]
+<sup>1</sup> Der Beitrag an eine Vertragspartei für eine Vertragsperiode entspricht höchstens dem für die vorangehende Vertragsperiode ausgerichteten Beitrag; das BSV kann den Beitrag an die Teuerung gemäss dem Landesindex der Konsumentenpreise anpassen. Vorbehalten bleibt die Ausrichtung von Beiträgen für neue oder erweiterte Leistungen, für die nach Artikel 108<sup>ter</sup> ein Bedarf nachgewiesen ist.[^458]
 
 <sup>2</sup> Das BSV kann für jede neue Vertragsperiode für neue oder erweiterte Leistungen, die nach Artikel 108<sup>bis</sup> anrechenbar sind, einen Zuschlag gewähren. Hierzu werden die für das letzte Jahr der vorangehenden Vertragsperiode gesamthaft ausgerichteten Beiträge mit einer Zuschlagsrate multipliziert. Die Zuschlagsrate entspricht der durchschnittlichen Wachstumsrate der Bezügerinnen und Bezüger individueller Leistungen der Invalidenversicherung in den drei dem Verhandlungsjahr vorausgehenden Jahren. Das Verhandlungsjahr ist das Jahr vor Beginn einer Vertragsperiode.
 
 <sup>3</sup> Die Zuschlagsrate gilt für jedes Jahr der Vertragsperiode und darf das Potentialwachstum des realen Bruttoinlandproduktes nicht übersteigen.
 
-<sup>4</sup> …[^458]
+<sup>4</sup> …[^459]
 
-###### Art. 109[^459]
+###### Art. 109[^460]
 
-###### Art. 109<sup>bis</sup>[^460]
+###### Art. 109<sup>bis</sup>[^461]
 
-###### Art. 110[^461] Verfahren
+###### Art. 110[^462] Verfahren
 
 <sup>1</sup> Organisationen nach Artikel 108 Absatz 1, welche Beiträge erhalten wollen, haben dem BSV ein Gesuch einzureichen. Das BSV bestimmt, welche Unterlagen im Hinblick auf den Abschluss eines Leistungsvertrages einzureichen sind.
 
-<sup>2</sup> Das BSV bestimmt, welche Unterlagen während der Vertragsdauer bis spätestens sechs Monate nach Ablauf des Rechnungsjahres einzureichen sind. Bei Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf schriftliches Gesuch hin erstreckt werden. Wird die ordentliche oder die erstreckte Frist ohne triftigen Grund nicht eingehalten, so wird der auszurichtende Beitrag bei einer Verspätung bis zu einem Monat um einen Fünftel und für jeden weiteren Monat um einen weiteren Fünftel gekürzt.[^462]
+<sup>2</sup> Das BSV bestimmt, welche Unterlagen während der Vertragsdauer bis spätestens sechs Monate nach Ablauf des Rechnungsjahres einzureichen sind. Bei Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf schriftliches Gesuch hin erstreckt werden. Wird die ordentliche oder die erstreckte Frist ohne triftigen Grund nicht eingehalten, so wird der auszurichtende Beitrag bei einer Verspätung bis zu einem Monat um einen Fünftel und für jeden weiteren Monat um einen weiteren Fünftel gekürzt.[^463]
 
-<sup>3</sup> Die Beitragszahlungen erfolgen jährlich durch zwei Akontozahlungen. Nach Abschluss der Vertragsperiode erfolgt ein Saldoausgleich.[^463]
+<sup>3</sup> Die Beitragszahlungen erfolgen jährlich durch zwei Akontozahlungen. Nach Abschluss der Vertragsperiode erfolgt ein Saldoausgleich.[^464]
 
 <sup>4</sup> Ein höherer Beitrag infolge über den Vertrag hinausgehender, erweiterter Leistungen ist während der Vertragsdauer nur in Ausnahmefällen möglich und setzt eine entsprechende Änderung des Leistungsvertrages voraus.
 
-<sup>5</sup> Die Organisation ist verpflichtet, dem BSV und den Revisionsstellen jederzeit über die Verwendung der Beiträge Auskunft zu erteilen sowie Einsicht in die massgebenden Geschäftsunterlagen und Zutritt zu den Betriebsstätten zu gewähren. Das BSV und die Kontrollorgane können unangekündigte Kontrollen durchführen.[^464]
+<sup>5</sup> Die Organisation ist verpflichtet, dem BSV und den Revisionsstellen jederzeit über die Verwendung der Beiträge Auskunft zu erteilen sowie Einsicht in die massgebenden Geschäftsunterlagen und Zutritt zu den Betriebsstätten zu gewähren. Das BSV und die Kontrollorgane können unangekündigte Kontrollen durchführen.[^465]
 
-###### Art. 111–114[^465]
+###### Art. 111–114[^466]
 
-# Neunter Abschnitt[^466]: Schluss- und Übergangsbestimmungen
+# Neunter Abschnitt[^467]: Schluss- und Übergangsbestimmungen
 
-###### Art. 115[^467]
+###### Art. 115[^468]
 
-###### Art. 116[^468]
+###### Art. 116[^469]
 
 ###### Art. 117 Inkrafttreten und Vollzug
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 1961 in Kraft. Sie findet auch auf die bei ihrem Inkrafttreten nicht erledigten Leistungsbegehren für das Jahr 1960 Anwendung.
 
-<sup>2</sup> …[^469]
+<sup>2</sup> …[^470]
 
 <sup>3</sup> Das EDI ist mit dem Vollzug beauftragt.
 
-<sup>4</sup> Das BSV erlässt die nötigen Vollzugsbestimmungen zu den Artikeln 108–110.[^470]
+<sup>4</sup> Das BSV erlässt die nötigen Vollzugsbestimmungen zu den Artikeln 108–110.[^471]
 
-# Schlussbestimmungen der Änderung vom 21. Januar 1987[^471]
+# Schlussbestimmungen der Änderung vom 21. Januar 1987[^472]
 
-# Schlussbestimmungen der Änderung vom 1. Juli 1987[^472]
+# Schlussbestimmungen der Änderung vom 1. Juli 1987[^473]
 
-# Schlussbestimmung der Änderung vom 15. Juni 1992[^473]
+# Schlussbestimmung der Änderung vom 15. Juni 1992[^474]
 
 Diese Änderung gilt, soweit sie die einzelnen IV-Stellen und die Ausgleichskassen betrifft, ab Inkrafttreten des kantonalen Einführungsgesetzes bzw. ab Einsetzung der IV-Stelle für Versicherte im Ausland.
 
-# Schlussbestimmung der Änderung vom 27. September 1993[^474]
+# Schlussbestimmung der Änderung vom 27. September 1993[^475]
 
-Die neuen Bestimmungen von Artikel 21<sup>bis</sup> Absätze 1[^475] und 4 Buchstabe a sind anwendbar auf die Festsetzung von Taggeldern, auf welche der Anspruch nach dem Inkrafttreten dieser Änderung beginnt.
+Die neuen Bestimmungen von Artikel 21<sup>bis</sup> Absätze 1[^476] und 4 Buchstabe a sind anwendbar auf die Festsetzung von Taggeldern, auf welche der Anspruch nach dem Inkrafttreten dieser Änderung beginnt.
 
-# Schlussbestimmung der Änderung vom 29. November 1995[^476]
+# Schlussbestimmung der Änderung vom 29. November 1995[^477]
 
-# Schlussbestimmungen der Änderung vom 28. Februar 1996[^477]
+# Schlussbestimmungen der Änderung vom 28. Februar 1996[^478]
 
-# Schlussbestimmungen der Änderung vom 30. Oktober 1996[^478]
+# Schlussbestimmungen der Änderung vom 30. Oktober 1996[^479]
 
-<sup>1</sup> Der Bedarfsnachweis nach Artikel 108[^479] muss für neue Dienstleistungsangebote ab Inkrafttreten erbracht werden.
+<sup>1</sup> Der Bedarfsnachweis nach Artikel 108[^480] muss für neue Dienstleistungsangebote ab Inkrafttreten erbracht werden.
 
-<sup>2</sup> Ab 1. Januar 2000 ist der Bedarfsnachweis nach Artikel 108[^480] für sämtliche Dienstleistungsangebote zu erbringen.
+<sup>2</sup> Ab 1. Januar 2000 ist der Bedarfsnachweis nach Artikel 108[^481] für sämtliche Dienstleistungsangebote zu erbringen.
 
-# Schlussbestimmung der Änderung vom 25. November 1996[^481]
+# Schlussbestimmung der Änderung vom 25. November 1996[^482]
 
-# Schlussbestimmungen der Änderung vom 2. Februar 2000[^482]
+# Schlussbestimmungen der Änderung vom 2. Februar 2000[^483]
 
-# Schlussbestimmungen der Änderung vom 4. Dezember 2000[^483]
+# Schlussbestimmungen der Änderung vom 4. Dezember 2000[^484]
 
-<sup>1</sup> Für Eingliederungsmassnahmen, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits laufen, gelten weiterhin die bisherigen Bestimmungen dieser Verordnung und der Verordnung vom 26. Mai 1961[^484] über die freiwillige Alters‑, Hinterlassenen- und Invalidenversicherung für Auslandschweizer in der bis zum 31. Dezember 2000 gültigen Fassung, sofern dies für die Betroffenen vorteilhafter ist.
+<sup>1</sup> Für Eingliederungsmassnahmen, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits laufen, gelten weiterhin die bisherigen Bestimmungen dieser Verordnung und der Verordnung vom 26. Mai 1961[^485] über die freiwillige Alters‑, Hinterlassenen- und Invalidenversicherung für Auslandschweizer in der bis zum 31. Dezember 2000 gültigen Fassung, sofern dies für die Betroffenen vorteilhafter ist.
 
 <sup>2</sup> Die neuen Bestimmungen über die Eingliederungsmassnahmen gelten auch für Versicherungsfälle, die vor deren Inkrafttreten entstanden sind, sofern dies für die Betroffenen vorteilhafter ist. Ein Anspruch auf Leistungen entsteht aber frühestens vom Zeitpunkt des Inkrafttretens dieser Änderung an.
 
 <sup>3</sup> Die Geltungsdauer von Artikel 69 Absatz 4 zweiter Satz ist auf drei Jahre befristet.
 
-# Schlussbestimmungen der Änderung vom 12. Februar 2003[^485]
+# Schlussbestimmungen der Änderung vom 12. Februar 2003[^486]
 
-# Schlussbestimmungen der Änderung vom 2. Juli 2003[^486]
+# Schlussbestimmungen der Änderung vom 2. Juli 2003[^487]
 
-# Schlussbestimmungen der Änderung vom 21. Mai 2003[^487]
+# Schlussbestimmungen der Änderung vom 21. Mai 2003[^488]
 
-<sup>1</sup> Entfällt eine nach der bisherigen Fassung von Artikel 28 IVG zugesprochene Härtefallrente mit dem Inkrafttreten der Änderung des IVG vom 21. März 2003[^488] (4. IV-Revision), so überprüft die zuständige kantonale Behörde die Höhe der bisher ausgerichteten Ergänzungsleistung und erhöht diese gegebenenfalls auf den Zeitpunkt des Inkrafttretens der Gesetzesänderung.
+<sup>1</sup> Entfällt eine nach der bisherigen Fassung von Artikel 28 IVG zugesprochene Härtefallrente mit dem Inkrafttreten der Änderung des IVG vom 21. März 2003[^489] (4. IV-Revision), so überprüft die zuständige kantonale Behörde die Höhe der bisher ausgerichteten Ergänzungsleistung und erhöht diese gegebenenfalls auf den Zeitpunkt des Inkrafttretens der Gesetzesänderung.
 
 <sup>2</sup> Die Ausgleichskasse des Wohnsitzkantons der rentenberechtigten Person ist ab dem Inkrafttreten der Änderung des IVG vom 21. März 2003 (4. IV-Revision) zur Auszahlung der Renten nach Buchstabe d Absatz 2 und 3 der Schlussbestimmungen zum Gesetz zuständig.
 
@@ -2096,13 +2096,13 @@ Die neuen Bestimmungen von Artikel 21<sup>bis</sup> Absätze 1[^475] und 4 Buchs
 
 <sup>6</sup> Der Übergang von der periodischen zur jährlichen Überprüfung der IV-Stellen durch das BSV nach Artikel 92 Absatz 3 erfolgt spätestens zwei Jahre nach Inkrafttreten dieser Änderung.
 
-# Schlussbestimmungen zur Änderung vom 28. Januar 2004[^489]
+# Schlussbestimmungen zur Änderung vom 28. Januar 2004[^490]
 
-# Übergangsbestimmungen zur Änderung vom 6. Oktober 2006 <br>(5. IV-Revision)[^490]
+# Übergangsbestimmungen zur Änderung vom 6. Oktober 2006 <br>(5. IV-Revision)[^491]
 
 Höhe der Familienzulagen
 
-Bis zum Inkrafttreten des Bundesgesetzes vom 24. März 2006[^491] über die Familienzulagen gelten in Bezug auf Artikel 21<sup>septies</sup> Absatz 4 folgende monatliche Ansätze:
+Bis zum Inkrafttreten des Bundesgesetzes vom 24. März 2006[^492] über die Familienzulagen gelten in Bezug auf Artikel 21<sup>septies</sup> Absatz 4 folgende monatliche Ansätze:
 
 - a. Kinderzulagen: 200 Franken;
 - b. Ausbildungszulagen: 250 Franken.
@@ -2111,23 +2111,23 @@ Abzug für Verpflegung und Unterkunft
 
 Für Personen, die ein Taggeld nach Ziffer II der Übergangsbestimmungen der 5. IV-Revision beanspruchen können, beträgt der Abzug für Verpflegung und Unterkunft gemäss Artikel 21<sup>octies</sup> Absatz 1 und Artikel 22 Absatz 5 Buchstabe b 18 Franken.
 
-# Übergangsbestimmungen zur Änderung vom 16. November 2011[^492]
+# Übergangsbestimmungen zur Änderung vom 16. November 2011[^493]
 
-<sup>1</sup> Minderjährige Versicherte, die aufgrund der Verordnung vom 10. Juni 2005[^493] über den Pilotversuch «Assistenzbudget» zur Teilnahme am Pilotversuch zugelassen wurden und die bei Inkrafttreten der Änderung vom 16. November 2011[^494] dieser Verordnung die Voraussetzungen nach Artikel 39*a* nicht erfüllen, sie jedoch bis zum 31. Dezember 2012 erfüllen werden, haben ebenfalls Anspruch auf den Assistenzbeitrag.
+<sup>1</sup> Minderjährige Versicherte, die aufgrund der Verordnung vom 10. Juni 2005[^494] über den Pilotversuch «Assistenzbudget» zur Teilnahme am Pilotversuch zugelassen wurden und die bei Inkrafttreten der Änderung vom 16. November 2011[^495] dieser Verordnung die Voraussetzungen nach Artikel 39*a* nicht erfüllen, sie jedoch bis zum 31. Dezember 2012 erfüllen werden, haben ebenfalls Anspruch auf den Assistenzbeitrag.
 
 <sup>2</sup> Volljährige Versicherte mit eingeschränkter Handlungsfähigkeit, die aufgrund der Verordnung vom 10. Juni 2005 über den Pilotversuch «Assistenzbudget» zur Teilnahme am Pilotversuch zugelassen wurden, können bei Nichterfüllen der Voraussetzungen nach Artikel 39*b* nicht vor dem 1. Januar 2013 vom Anspruch ausgeschlossen werden.
 
 <sup>3</sup> Artikel 48 IVG ist auch auf Ansprüche auf Hilflosenentschädigungen, medizinische Massnahmen und Hilfsmittel anwendbar, die vor Inkrafttreten der Änderung vom 16. November 2011 dieser Verordnung entstanden sind, sofern der Anspruch nicht vor diesem Zeitpunkt geltend gemacht worden ist.
 
-<sup>4</sup> Müssen Versicherte die Massnahmen zur Wiedereingliederung nach der Schlussbestimmung Buchstabe a Absatz 2 der Änderung vom 18. März 2011[^495] des IVG wegen Krankheit, Unfall oder Mutterschaft unterbrechen, wird ihnen die Rente weiter ausgerichtet.
+<sup>4</sup> Müssen Versicherte die Massnahmen zur Wiedereingliederung nach der Schlussbestimmung Buchstabe a Absatz 2 der Änderung vom 18. März 2011[^496] des IVG wegen Krankheit, Unfall oder Mutterschaft unterbrechen, wird ihnen die Rente weiter ausgerichtet.
 
-# Übergangsbestimmungen zur Änderung vom 1. Dezember 2017[^496]
+# Übergangsbestimmungen zur Änderung vom 1. Dezember 2017[^497]
 
 <sup>1</sup> Für zum Zeitpunkt des Inkrafttretens der Änderung vom 1. Dezember 2017 laufende Dreiviertelsrenten, halbe Renten und Viertelsrenten, die in Anwendung der gemischten Methode zugesprochen wurden, ist innerhalb eines Jahres nach Inkrafttreten dieser Änderung eine Revision einzuleiten. Eine allfällige Erhöhung der Rente erfolgt auf den Zeitpunkt des Inkrafttretens dieser Änderung.
 
 <sup>2</sup> Wurde eine Rente vor dem Inkrafttreten der Änderung vom 1. Dezember 2017 wegen eines zu geringen Invaliditätsgrads einer teilerwerbstätigen versicherten Person, die sich zusätzlich im Aufgabenbereich nach Artikel 7 Absatz 2 IVG betätigte, verweigert, so wird eine neue Anmeldung geprüft, wenn die Berechnung des Invaliditätsgrads nach Artikel 27<sup>bis</sup> Absätze 2–4 voraussichtlich zu einem Rentenanspruch führt.
 
-# Übergangsbestimmungen zur Änderung vom 3. November 2021[^497]
+# Übergangsbestimmungen zur Änderung vom 3. November 2021[^498]
 
 a. Taggelder
 
@@ -2139,7 +2139,7 @@ Wurde einer versicherten Person, die wegen der Invalidität keine zureichenden b
 
 c. Rentensystem
 
-Sind für einen Ehegatten die Buchstaben b und c der Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^498] des IVG anwendbar, so richtet sich die Kürzung der beiden IV-Renten des Ehepaars nach Artikel 37 Absatz 1<sup>bis</sup> IVG in Abweichung von Artikel 32 Absatz 2 nach dem Anspruch des Ehegatten, der die IV-Rente mit dem höheren prozentualen Anteil einer ganzen IV-Rente aufweist.
+Sind für einen Ehegatten die Buchstaben b und c der Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^499] des IVG anwendbar, so richtet sich die Kürzung der beiden IV-Renten des Ehepaars nach Artikel 37 Absatz 1<sup>bis</sup> IVG in Abweichung von Artikel 32 Absatz 2 nach dem Anspruch des Ehegatten, der die IV-Rente mit dem höheren prozentualen Anteil einer ganzen IV-Rente aufweist.
 
 d. Revision der Höhe des Assistenzbeitrags für den Nachtdienst
 
@@ -2149,7 +2149,7 @@ e. Bestehende Vereinbarungen zur Vergütung von Arzneimitteln <br>durch die Inva
 
 Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor dem Inkrafttreten der Änderung vom 3. November 2021 abgeschlossen wurden, bleiben bis zur Aufnahme des Arzneimittels in die Geburtsgebrechen-Spezialitätenliste oder in die Spezialitätenliste anwendbar.
 
-# Übergangsbestimmung zur Änderung vom 18. Oktober 2023[^499]
+# Übergangsbestimmung zur Änderung vom 18. Oktober 2023[^500]
 
 <sup>1</sup> Für zum Zeitpunkt des Inkrafttretens der Änderung vom 18. Oktober 2023 laufende Renten mit einem Invaliditätsgrad unter 70 Prozent, bei denen das Einkommen mit Invalidität aufgrund statistischer Werte festgelegt wurde und bei denen vom Einkommen mit Invalidität nicht bereits 20 Prozent abgezogen wurden, ist innerhalb von drei Jahren nach Inkrafttreten dieser Änderung eine Revision einzuleiten. Würde diese Revision zu einer Herabsetzung oder Aufhebung der Rente führen, so wird auf die Revision verzichtet. Eine Erhöhung der Rente erfolgt auf den Zeitpunkt des Inkrafttretens dieser Änderung.
 
@@ -2161,7 +2161,7 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^4]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
 [^5]: SR 831.101
 [^6]: Abkürzung gemäss Ziff. II 1 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-[^7]: Eingefügt durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 606).
+[^7]: Eingefügt durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 466).
 [^8]: SR 831.101
 [^9]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^10]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
@@ -2353,7 +2353,7 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^196]: SR 831.101
 [^197]: Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 691).
 [^198]: SR 831.101
-[^199]: Aufgehoben durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
+[^199]: Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
 [^200]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 [^201]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 [^202]: Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 3859).
@@ -2365,20 +2365,20 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^208]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
 [^209]: Eingefügt durch Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
 [^210]: SR 831.26
-[^211]: Aufgehoben durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^211]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 [^212]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
 [^213]: Zweiter Satz eingefügt durch Ziff. I 1 der V vom 7. Okt. 2020 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021 (AS 2020 4545).
 [^214]: Aufgehoben durch Ziff. I der V vom 18. April 2012, mit Wirkung seit 1. Juni 2012 (AS 2012 2403).
-[^215]: Aufgehoben durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^216]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^215]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^216]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 [^217]: Fassung gemäss Anhang Ziff. 4 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^218]: SR 210
 [^219]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^220]: Aufgehoben durch Ziff. I der V vom 4. Dez. 2000 (AS 2001 89). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^221]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^220]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^221]: Eingefügt durch Fasung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^222]: Ausdruck gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^223]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^224]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 606).
+[^224]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 466).
 [^225]: SR 831.10
 [^226]: SR 220
 [^227]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
@@ -2421,26 +2421,26 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^264]: SR 831.101
 [^265]: Aufgehoben durch Anhang Ziff. 4 der V vom 30. Aug. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 506).
 [^266]: Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^267]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^267]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 [^268]: Zweiter Satz aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^269]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^270]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^269]: Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^270]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^271]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^272]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-[^273]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-[^274]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-[^275]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^273]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^274]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^275]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^276]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^277]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^277]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^278]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^279]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^280]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^280]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^281]: SR 831.101
 [^282]: Fassung gemäss Anhang Ziff. 3 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
-[^283]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^283]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^284]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^285]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^286]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^286]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^287]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992, mit Wirkung seit 1. Juli 1992 (AS 1992 1251).
 [^288]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^289]: Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
@@ -2520,137 +2520,138 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^363]: Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 [^364]: Eingefügt durch Ziff. III der V vom 27. Okt. 1987 (AS 1987 1397). Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5635).
 [^365]: SR 834.11
-[^366]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-[^367]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^368]: Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 743).
-[^369]: SR 831.101
-[^370]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^371]: SR 831.101
-[^372]: Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 743).
-[^373]: Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 3859).
-[^374]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3721).
-[^375]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
-[^376]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^377]: Eingefügt durch Ziff. I der V vom 29. Nov. 1976 (AS 1976 2650). Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
-[^378]: Eingefügt durch Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994 (AS 1993 2925).
-[^379]: SR 831.10
-[^380]: Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2581).
-[^381]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007 (AS 2007 5155). Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^382]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^383]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007 (AS 2007 5155). Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^384]: Ursprünglich vor Art. 86. Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^385]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-[^386]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^387]: Fassung gemäss Ziff. I der V vom 15. Juni 1992, in Kraft seit 1. Juli 1992 (AS 1992 1251).
-[^388]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992, mit Wirkung seit 1. Juli 1992 (AS 1992 1251).
-[^389]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^390]: Eingefügt durch Ziff. I der V vom 29. Nov. 1976 (AS 1976 2650). Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^391]: Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
-[^392]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^393]: Fassung gemäss Ziff. I der V vom 15. Juni 1992, in Kraft seit 1. Juli 1992 (AS 1992 1251).
-[^394]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
-[^395]: Fassung gemäss Ziff. I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1284).
-[^396]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^397]: Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
-[^398]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^366]: Fassung gemäss Anhang Ziff. 5 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^367]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^368]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^369]: Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 743).
+[^370]: SR 831.101
+[^371]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^372]: SR 831.101
+[^373]: Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 743).
+[^374]: Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 3859).
+[^375]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3721).
+[^376]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
+[^377]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^378]: Eingefügt durch Ziff. I der V vom 29. Nov. 1976 (AS 1976 2650). Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
+[^379]: Eingefügt durch Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994 (AS 1993 2925).
+[^380]: SR 831.10
+[^381]: Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2581).
+[^382]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007 (AS 2007 5155). Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
+[^383]: Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
+[^384]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007 (AS 2007 5155). Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
+[^385]: Ursprünglich vor Art. 86. Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^386]: Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^387]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^388]: Fassung gemäss Ziff. I der V vom 15. Juni 1992, in Kraft seit 1. Juli 1992 (AS 1992 1251).
+[^389]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992, mit Wirkung seit 1. Juli 1992 (AS 1992 1251).
+[^390]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^391]: Eingefügt durch Ziff. I der V vom 29. Nov. 1976 (AS 1976 2650). Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^392]: Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
+[^393]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^394]: Fassung gemäss Ziff. I der V vom 15. Juni 1992, in Kraft seit 1. Juli 1992 (AS 1992 1251).
+[^395]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5679).
+[^396]: Fassung gemäss Ziff. I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1284).
+[^397]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^398]: Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
 [^399]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^400]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3721).
-[^401]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^402]: SR 832.20
+[^400]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^401]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3721).
+[^402]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^403]: SR 832.20
-[^404]: SR 832.202
-[^405]: Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
-[^406]: Fassung gemäss Ziff. 1 der V vom 15. Juni 1992 (AS 1992 1251).
-[^407]: SR 831.101
-[^408]: Eingefügt durch Ziff. I der V vom 26. Nov. 1997 (AS 1997 3038). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3721).
-[^409]: Ursprünglich Art. 89bis. Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2907). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^410]: Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^411]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^412]: Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^413]: Fassung gemäss Ziff. I des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
-[^414]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^415]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^416]: Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
-[^417]: Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2116).
-[^418]: Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
-[^419]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
-[^420]: SR 832.20
-[^421]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^422]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
-[^423]: Eingefügt durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
-[^424]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
-[^425]: Eingefügt durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
-[^426]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
-[^427]: Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^428]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^404]: SR 832.20
+[^405]: SR 832.202
+[^406]: Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
+[^407]: Fassung gemäss Ziff. 1 der V vom 15. Juni 1992 (AS 1992 1251).
+[^408]: SR 831.101
+[^409]: Eingefügt durch Ziff. I der V vom 26. Nov. 1997 (AS 1997 3038). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3721).
+[^410]: Ursprünglich Art. 89bis. Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2907). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^411]: Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^412]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^413]: Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^414]: Fassung gemäss Ziff. I des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
+[^415]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^416]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^417]: Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
+[^418]: Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2116).
+[^419]: Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
+[^420]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
+[^421]: SR 832.20
+[^422]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^423]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
+[^424]: Eingefügt durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
+[^425]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
+[^426]: Eingefügt durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
+[^427]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5155).
+[^428]: Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 [^429]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^430]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^431]: SR 412.10
-[^432]: SR 412.101
-[^433]: Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-[^434]: Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-[^435]: SR 151.3
-[^436]: SR 837.0
-[^437]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^431]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^432]: SR 412.10
+[^433]: SR 412.101
+[^434]: Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+[^435]: Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+[^436]: SR 151.3
+[^437]: SR 837.0
 [^438]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^439]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^440]: SR 616.1
-[^441]: Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. Jan. 2011 (AS 2011 561).
-[^442]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^443]: Eingefügt durch Ziff. 2 der V vom 18. Okt. 1974 (AS 1974 1594). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^444]: Eingefügt durch Ziff. I der V vom 24. April 2002 (AS 2002 1374). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^445]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^446]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2181). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^447]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^448]: Eingefügt durch Ziff. I der V vom 24. April 2002 (AS 2002 1374). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^449]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^450]: SR 616.1
-[^451]: Eingefügt durch Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1199). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^452]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^453]: Eingefügt durch Ziff. I der V vom 26. Jan. 2011 (AS 2011 561). Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^454]: Eingefügt durch Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. Jan. 2011 (AS 2011 561).
-[^455]: Eingefügt durch Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1199). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^456]: Eingefügt durch Ziff. I der V vom 2. Febr. 2000 (AS 2000 1199). Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 383). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^457]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^458]: Aufgehoben durch Ziff. I der V vom 19. Sept. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3177).
-[^459]: Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. Jan. 2011 (AS 2011 561).
-[^460]: Eingefügt durch Ziff. I der V vom 29. Juni 1983 (AS 1983 912). Aufgehoben durch Ziff. I der V vom 4. Dez. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2001 89).
-[^461]: Fassung gemäss Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1199).
-[^462]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1374).
-[^463]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^440]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^441]: SR 616.1
+[^442]: Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. Jan. 2011 (AS 2011 561).
+[^443]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^444]: Eingefügt durch Ziff. 2 der V vom 18. Okt. 1974 (AS 1974 1594). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^445]: Eingefügt durch Ziff. I der V vom 24. April 2002 (AS 2002 1374). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^446]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^447]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2181). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^448]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^449]: Eingefügt durch Ziff. I der V vom 24. April 2002 (AS 2002 1374). Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^450]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^451]: SR 616.1
+[^452]: Eingefügt durch Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1199). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^453]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^454]: Eingefügt durch Ziff. I der V vom 26. Jan. 2011 (AS 2011 561). Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^455]: Eingefügt durch Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. Jan. 2011 (AS 2011 561).
+[^456]: Eingefügt durch Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1199). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^457]: Eingefügt durch Ziff. I der V vom 2. Febr. 2000 (AS 2000 1199). Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 383). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^458]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^459]: Aufgehoben durch Ziff. I der V vom 19. Sept. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3177).
+[^460]: Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. Jan. 2011 (AS 2011 561).
+[^461]: Eingefügt durch Ziff. I der V vom 29. Juni 1983 (AS 1983 912). Aufgehoben durch Ziff. I der V vom 4. Dez. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2001 89).
+[^462]: Fassung gemäss Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1199).
+[^463]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1374).
 [^464]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^465]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^466]: Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
-[^467]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992, mit Wirkung seit 1. Juli 1992 (AS 1992 1251).
-[^468]: Aufgehoben durch Ziff. I des BRB vom 15. Jan. 1968, mit Wirkung seit 1. Jan. 1968 (AS 1968 43).
+[^465]: Fassung gemäss Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^466]: Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^467]: Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968, in Kraft seit 1. Jan. 1968 (AS 1968 43).
+[^468]: Aufgehoben durch Ziff. I der V vom 15. Juni 1992, mit Wirkung seit 1. Juli 1992 (AS 1992 1251).
 [^469]: Aufgehoben durch Ziff. I des BRB vom 15. Jan. 1968, mit Wirkung seit 1. Jan. 1968 (AS 1968 43).
-[^470]: Eingefügt durch Ziff. I der V vom 28. Jan. 2004 (AS 2004 743). Fassung gemäss Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^471]: AS 1987 456. Aufgehoben durch Ziff. IV 45 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
-[^472]: AS 1987 1088. Aufgehoben durch Ziff. IV 45 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
-[^473]: AS 1992 1251
-[^474]: AS 1993 2925
-[^475]: Diese Bestimmung hat heute eine neue Fassung.
-[^476]: AS 1995 5518. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^477]: AS 1996 1005. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^478]: AS 1996 2927
-[^479]: Diese Bestimmung hat heute eine neue Fassung.
+[^470]: Aufgehoben durch Ziff. I des BRB vom 15. Jan. 1968, mit Wirkung seit 1. Jan. 1968 (AS 1968 43).
+[^471]: Eingefügt durch Ziff. I der V vom 28. Jan. 2004 (AS 2004 743). Fassung gemäss Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^472]: AS 1987 456. Aufgehoben durch Ziff. IV 45 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
+[^473]: AS 1987 1088. Aufgehoben durch Ziff. IV 45 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
+[^474]: AS 1992 1251
+[^475]: AS 1993 2925
+[^476]: Diese Bestimmung hat heute eine neue Fassung.
+[^477]: AS 1995 5518. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^478]: AS 1996 1005. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^479]: AS 1996 2927
 [^480]: Diese Bestimmung hat heute eine neue Fassung.
-[^481]: AS 1996 3133. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^482]: AS 2000 1199. Aufgehoben durch Ziff. II der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^483]: AS 2001 89
-[^484]: SR 831.111. Heute: V über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)
-[^485]: AS 2003 383. Aufgehoben durch Ziff. II der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^486]: AS 2003 2181. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-[^487]: AS 2003 3859
-[^488]: AS 2003 3837
-[^489]: AS 2004 743. Aufgehoben durch Ziff. II der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
-[^490]: AS 2007 5155
-[^491]: SR 836.2
-[^492]: AS 2011 5679
-[^493]: [AS 2005 3529, 2008 129, 2009 3171]
-[^494]: 1. Januar 2012 (AS 2011 5679)
-[^495]: AS 2011 5659
-[^496]: AS 2017 7581
-[^497]: AS 2021 706
-[^498]: AS 2021 338
-[^499]: AS 2023 635
+[^481]: Diese Bestimmung hat heute eine neue Fassung.
+[^482]: AS 1996 3133. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^483]: AS 2000 1199. Aufgehoben durch Ziff. II der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
+[^484]: AS 2001 89
+[^485]: SR 831.111. Heute: V über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)
+[^486]: AS 2003 383. Aufgehoben durch Ziff. II der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
+[^487]: AS 2003 2181. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^488]: AS 2003 3859
+[^489]: AS 2003 3837
+[^490]: AS 2004 743. Aufgehoben durch Ziff. II der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5679).
+[^491]: AS 2007 5155
+[^492]: SR 836.2
+[^493]: AS 2011 5679
+[^494]: [AS 2005 3529, 2008 129, 2009 3171]
+[^495]: 1. Januar 2012 (AS 2011 5679)
+[^496]: AS 2011 5659
+[^497]: AS 2017 7581
+[^498]: AS 2021 706
+[^499]: AS 2021 338
+[^500]: AS 2023 635
