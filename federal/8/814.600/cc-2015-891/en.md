@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinance of 4 December 2015 on the Avoidance and the Disposal of Waste (Waste Ordinance, ADWO)"
 short: "ADWO"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20240101-en-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Avoidance and the Disposal of Waste
 
 (Waste Ordinance, ADWO)
 
-of 4 December 2015 (Status as of 1 January 2024)
+of 4 December 2015 (Status as of 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -780,8 +780,14 @@ Annex 2
 
 - 1.1.1 Landfills may not be constructed in groundwater protection zones and groundwater protection areas.
 - 1.1.2 Landfills may not be located in an area at high risk of flooding, rockfalls, landslides or erosion.
-- 1.1.3. Landfills and compartments of Types B, C, D and E may not be located above exploitable underground waters or in adjoining zones required for the protection of such waters. The foregoing does not apply to the construction of a Type B landfill or compartment in the zone adjoining exploitable underground waters.
-- 1.1.4 Landfills and compartments of Types A and B that are located above exploitable underground waters or in adjoining zones required for the protection of such waters must lie at least 2 m above the highest maximum natural ten-year groundwater level. In the case of a recharge installation, the actual level of the water table applies if it is higher than the maximum ten-year high.
+- 1.1.3
+  Landfills and compartments of Types B, C, D and E may not be located above exploitable underground waters or in adjoining zones required for the protection of such waters. The foregoing does not apply to the construction of a Type B landfill or compartment in the zone adjoining exploitable underground waters. The authority may grant exemptions in accordance with Annex 4 Number 211 paragraph 1 of the Waters Protection Ordinance of 28 October 1998[^57] (WPO) for the vertical or horizontal expansion of existing landfills of Types C, D and E that were constructed before 1 July 2007 if proof is provided that:
+  - a. despite a comprehensive site evaluation in the intercantonal planning region (Art. 4 para. 2 ADWO), no additional landfill volume can be created outside the exploitable underground waters zone or in adjoining zones required for the protection of such waters within a reasonable period of time;
+  - b. the site is not located within the catchment area of a groundwater well or recharge installation serving the public interest in accordance with Article 20 of the Waters Protection Act of 24 January 1991[^58] (WPA) or a groundwater protection area in accordance with Article 21 WPA; and
+  - c. the requirements for the protection of waters have been met and can be confirmed by providing the necessary documentation (Art. 32 para. 3 WPO).
+- 1.1.4 Landfills and compartments of Types A and B and an expansion of existing landfills of Types C, D and E in accordance with the exemption described in Number 1.1.3 that are located above exploitable underground waters or in adjoining zones required for the protection of such waters must lie at least 2 m above the highest maximum natural ten-year groundwater level. In the case of a recharge installation, the actual level of the water table applies if it is higher than the maximum ten-year high.
+- 1.1.5 In the case of exemptions under Number 1.1.3, the additional landfill volume must in the first instance be created by the vertical expansion of the existing landfill body. In the second instance, the authority may approve a horizontal expansion if proof is provided that the additional need for landfill volume cannot be met by vertical enlargement.
+- 1.1.6 The cantonal authority shall inform the FOEN of any exemption permits granted in accordance with Number 1.1.3.
 
 ### 1.2 Subsoil
 
@@ -967,7 +973,7 @@ Annex 4
 | **** ∑6BTEX: benzene, toluene, ethyl benzene, *o*-xylene, *m*-xylene, *p*-xylene |  |
 | ***** ∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benz[*a*]anthracene, chrysene, benzo[*a*]pyrene, benzo[*b*]fluoranthene, benzo[*k]*fluoranthene, dibenz[*a,h*]anthracene, benzo[*g,h,i*]perylene, and indeno[1,2,3-*c,d*]pyrene |  |
 
-- 1.2 The authority may permit higher levels of organic substances in specific cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December 1985[^57] (APCO) relating to limiting emissions of the substances concerned.
+- 1.2 The authority may permit higher levels of organic substances in specific cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December 1985[^59] (APCO) relating to limiting emissions of the substances concerned.
 - 1.3
   Waste that consists primarily of calcium, aluminium, iron or silicon may be used as raw meal corrective substances if it:
   - a. contains no more than 10 mg cadmium per kg;
@@ -1085,7 +1091,7 @@ Annex 5
   The following waste may be deposited in Type A landfills and compartments, provided it is not contaminated with other waste:
   - a. excavated material that satisfies the requirements of Annex 3 number 1, provided recoverable material is removed beforehand;
   - b. gravel-wash sludge from the treatment of excavated material in accordance with letter a;
-  - c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO[^58];
+  - c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO[^60];
   - d. bedload from sediment retention basins.
 
 ## 2 Type B acceptable waste
@@ -1239,7 +1245,7 @@ Test 2
   - c. vitrified residues in accordance with number 2.2;
   - d. slag containing no more than 20 000 mg TOC per kg from facilities in which special waste is incinerated;
   - e. filter ash that has undergone acid scrubbing;
-  - f. bed and grate ash as well as filter ash and dust from the thermal use of wood fuel in accordance with Annex 5 number 31 paragraph 1 of the Air Pollution Control Ordinance of 16 December 1985[^59] (OAPC);
+  - f. bed and grate ash as well as filter ash and dust from the thermal use of wood fuel in accordance with Annex 5 number 31 paragraph 1 of the Air Pollution Control Ordinance of 16 December 1985[^61] (OAPC);
   - g. bed and grate ash from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 OAPC containing no more than 20 000 mg TOC per kg;
   - h. non-combustible mineral shot butt material.
 - 4.2 Residues from the incineration of waste shall have as low a content of dioxins (PCDD) and furans (PCDF) as the state of the art permits, and no more than 1 μg toxic equivalents (TEQ) per kg. The calculation of the content is carried out on the basis of the toxic equivalence factors (TEF) according to the state of the art.
@@ -1333,7 +1339,7 @@ Annex 6
 
 The following enactments are amended as follows:
 
-...[^60]<br>
+...[^62]<br>
 
 Annex 7
 
@@ -1423,7 +1429,7 @@ Wood waste may be thermally recycled in waste wood furnaces provided the followi
 [^39]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
 [^40]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
 [^41]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^42]: [AS 2001 522; 2003 940 annex No 3, 4793 No I 7, 4923; 2005 2695 No II 18; 2007 6295; 2008 4377 annex No 12; 2010 2631 annex No 3; 2011 2403, 2699 annex 8 No II 3; 2013 3971; 2015 1903 annex 6 No 7; 2016 277 annex No 8; 2018 4205; 2020 5125 annex 4; 2021 686; 2022 265 annex No 2. AS 2023 711 annex 5 No I]. See the O of 1 Nov. 2023 (SR 916.171).
+[^42]: [AS 2001 522; 2003 940 Annex No 3, 4793 No I 7, 4923; 2005 2695 No II 18; 2007 6295; 2008 4377 Annex No 12; 2010 2631 Annex No 3; 2011 2403, 2699 Annex 8 No II 3; 2013 3971; 2015 1903 Annex 6 No 7; 2016 277 Annex No 8; 2018 4205; 2020 5125 Annex 4; 2021 686; 2022 265 Annex No 2. AS 2023 711 Annex 5 No I]. See the O of 1 Nov. 2023 (SR 916.171).
 [^43]: SR 814.81
 [^44]: SR 510.620
 [^45]: [AS 1991 169, 628; 1993 3022 No IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 No II 15; 2004 3079 Art. 43 para. 2 No 2; 2005 2695 No II 11, 4199 Annex 3 No II 6; 2007 2929, 4477 No IV 32; 2008 2809 Annex 2 No 10, 4771 Annex No II 1; 2009 6259 No II III; 2011 2699 Annex 8 No II 1]
@@ -1438,7 +1444,9 @@ Wood waste may be thermally recycled in waste wood furnaces provided the followi
 [^54]: Excavation material that does not meet the requirements of Annex 3 number 2.
 [^55]: Excavation material that meets the requirements of Annex 3 number 1.
 [^56]: Excavation material that meets the requirements of Annex 3 number 2.
-[^57]: SR 814.318.142.1
-[^58]: SR 814.12
+[^57]: SR 814.201
+[^58]: SR 814.20
 [^59]: SR 814.318.142.1
-[^60]: The amendments may be consulted under AS 2015 5699.
+[^60]: SR 814.12
+[^61]: SR 814.318.142.1
+[^62]: The amendments may be consulted under AS 2015 5699.

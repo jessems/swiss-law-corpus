@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20240101-fr-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la limitation et l’élimination des déchets
 
 (Ordonnance sur les déchets, OLED)
 
-du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2024)
+du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -346,7 +346,7 @@ Les détenteurs d’installations d’élimination des déchets doivent:
 
 <sup>2</sup> Si l’autorité constate des défauts, elle ordonne au détenteur de l’installation d’y remédier dans le délai raisonnable imparti.
 
-## Section 2 Dépôts provisoires
+## Section 2 Dépôts procisoires
 
 ###### Art. 29[^29] Aménagement
 
@@ -358,12 +358,13 @@ Les détenteurs d’installations d’élimination des déchets doivent:
 
 ###### Art. 30 Exploitation et garantie financière[^30]
 
-- [tab] <sup>1</sup> Les déchets peuvent être stockés provisoirement pendant une durée maximale de cinq ans. À l’expiration du délai, l’autorité peut prolonger une fois cette durée de cinq ans au plus, si une élimination judicieuse est prouvée avoir été impossible pendant la durée d’entreposage.
+<sup>1</sup> Les déchets peuvent être stockés provisoirement pendant une durée maximale de cinq ans. À l’expiration du délai, l’autorité peut prolonger une fois cette durée de cinq ans au plus, si une élimination judicieuse est prouvée avoir été impossible pendant la durée d’entreposage.
 
 <sup>2</sup> Dans les décharges des types C à E et les installations de traitement thermique, il est permis de stocker provisoirement des déchets fermentescibles ou putrescibles pressés en balles.[^31]
 
-- [tab] <sup>3</sup> L’autorité cantonale peut exiger des détenteurs d’un dépôt provisoire une garantie financière, sous forme d’une garantie bancaire ou d’une assurance, afin de couvrir les coûts en cas de dommage.[^32]
-- [tab] <sup>4</sup> …[^33]
+<sup>3</sup> L’autorité cantonale peut exiger des détenteurs d’un dépôt provisoire une garantie financière, sous forme d’une garantie bancaire ou d’une assurance, afin de couvrir les coûts en cas de dommage.[^32]
+
+<sup>4</sup> …[^33]
 
 ## Section 3 Installations pour le traitement thermique des déchets
 
@@ -777,8 +778,14 @@ Annexe 2
 
 - 1.1.1 Il est interdit d’aménager une décharge dans une zone ou un périmètre de protection des eaux souterraines.
 - 1.1.2 Il est interdit d’aménager une décharge dans une zone exposée à des risques d’inondation, de chutes de pierres, de glissements de terrain ou à des risques d’érosion particulièrement importants.
-- 1.1.3 Il est interdit d’aménager des décharges et des compartiments des types B, C, D et E au-dessus d’eaux souterraines exploitables et dans les zones attenantes nécessaires à leur protection. Est réservée la possibilité d’aménager une décharge ou un compartiment du type B dans la zone attenante des eaux souterraines exploitables.
-- 1.1.4 Les décharges et les compartiments des types A et B qui se situent au-dessus d’eaux souterraines exploitables ou dans les zones attenantes nécessaires à leur protection doivent se trouver au moins 2 m au-dessus du niveau naturel maximal décennal de la nappe souterraine. Dans le cas d’une installation d’alimentation artificielle, le niveau effectif de la nappe est déterminant s’il est situé plus haut que le niveau maximal décennal.
+- 1.1.3
+  Il est interdit d’aménager des décharges et des compartiments des types B, C, D et E au-dessus d’eaux souterraines exploitables et dans les zones attenantes nécessaires à leur protection. Est réservée la possibilité d’aménager une décharge ou un compartiment du type B dans la zone attenante des eaux souterraines exploitables. L’autorité peut, pour l’agrandissement vertical ou horizontal de décharges des types C, D et E en service et aménagées avant le 1<sup>er</sup> juillet 2007, accorder des dérogations au sens de l’annexe 4, ch. 211, al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)[^55] s’il est prouvé que:
+  - a. malgré une évaluation exhaustive des sites dans la région de planification supracantonale (art. 4, al. 2, OLED), aucun volume supplémentaire de stockage définitif ne peut être créé dans un délai raisonnable en dehors du secteur d’eaux souterraines exploitables et des zones attenantes nécessaires à leur protection;
+  - b. le site ne se trouve pas dans le bassin d’alimentation d’un captage ou d’une installation d’alimentation artificielle des eaux souterraines d’intérêt public visés à l’art. 20 de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)[^56] ou dans le périmètre de protection des eaux souterraines au sens de l’art. 21 LEaux, et
+  - c. les exigences de protection des eaux sont respectées, documents nécessaires à l’appui (art. 32, al. 3, OEaux).
+- 1.1.4 Les décharges et les compartiments des types A et B ainsi que les agrandissements de décharges des types C, D et E au sens de la dérogation visée au ch. 1.1.3 qui se situent au-dessus d’eaux souterraines exploitables ou dans les zones attenantes nécessaires à leur protection doivent se trouver au moins 2 m au-dessus du niveau naturel maximal décennal de la nappe souterraine. Dans le cas d’une installation d’alimentation artificielle, le niveau effectif de la nappe est déterminant s’il est situé plus haut que le niveau maximal décennal.
+- 1.1.5 Si une dérogation a été accordée en vertu du ch. 1.1.3, le volume supplémentaire de stockage définitif doit être créé dans un premier temps par un agrandissement vertical du corps de décharge existant. Dans un deuxième temps, l’autorité peut autoriser un agrandissement horizontal s’il est prouvé qu’un agrandissement vertical ne suffit pas à combler le besoin en volume supplémentaire.
+- 1.1.6 L’autorité cantonale communique à l’OFEV les dérogations accordées en vertu du ch. 1.1.3.
 
 ### 1.2 Sous-sol
 
@@ -964,7 +971,7 @@ Annexe 4
 | **** ∑6BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène |  |
 | ***** ∑16 HAP selon EPA: naphtalène, acénaphthylène, 1,2-dihydroacénaphtylène, fluorène, phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène |  |
 
-- 1.2 L’autorité peut, au cas par cas, autoriser des teneurs supérieures en composés organiques, s’il est prouvé que des mesures appropriées sont prises pour respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^55] en matière de limitation des émissions des substances concernées.
+- 1.2 L’autorité peut, au cas par cas, autoriser des teneurs supérieures en composés organiques, s’il est prouvé que des mesures appropriées sont prises pour respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^57] en matière de limitation des émissions des substances concernées.
 - 1.3
   Il est permis d’utiliser comme agents de correction du cru les déchets constitués essentiellement de calcium, d’aluminium, de fer ou de silicium:
   - a. si leur teneur en cadmium est de 10 mg par kg au plus;
@@ -1082,7 +1089,7 @@ Annexe 5
   Dans les décharges et les compartiments de type A, il est permis de stocker définitivement les déchets suivants, à condition qu’ils ne soient pas pollués par d’autres déchets:
   - a. les matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 1, pour autant que les fractions valorisables aient été retirées au préalable;
   - b. les boues provenant du lavage du gravier issu du traitement des matériaux d’excavation et de percement selon la let. a;
-  - c. les matériaux terreux issus du décapage de la couche supérieure et de la couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol[^56];
+  - c. les matériaux terreux issus du décapage de la couche supérieure et de la couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol[^58];
   - d. le gravier retenu par les bassins de rétention de matériaux charriés.
 
 ## 2 Déchets admis dans les décharges de type B
@@ -1235,7 +1242,7 @@ Test 2
   - c. les résidus vitrifiés au sens du ch. 2.2;
   - d. les mâchefers dont la teneur en COT ne dépasse pas 20 000 mg par kg et provenant d’installations servant au traitement thermique de déchets spéciaux;
   - e. les cendres volantes traitées par lavage acide;
-  - f. les cendres de grille et de foyer ainsi que les cendres volantes et les poussières de filtres issues de l’utilisation thermique de bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^57];
+  - f. les cendres de grille et de foyer ainsi que les cendres volantes et les poussières de filtres issues de l’utilisation thermique de bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^59];
   - g. les cendres de grille et de foyer issues du traitement thermique de bois qui n’est pas réputé bois de chauffage au sens de l’annexe 5, ch. 31, al. 2, OPair et dont la teneur en COT ne dépasse pas 20 000 mg par kg;
   - h. les matériaux minéraux non combustibles provenant des buttes pare-balles.
 - 4.2 Les résidus du traitement thermique des déchets doivent contenir aussi peu de dioxines (PCDD) et de furanes (PCDF) que l’état de la technique le permet, mais au maximum 1 µg TEQ par kg. La teneur est calculée à partir de facteurs d’équivalence toxique (FET), conformément à l’état de la technique.
@@ -1329,7 +1336,7 @@ Annexe 6
 
 Les actes mentionnés ci-après sont modifiés comme suit.
 
-…[^58]
+…[^60]
 
 Annexe 7
 
@@ -1360,7 +1367,7 @@ Les déchets de bois peuvent faire l’objet d’une valorisation matière sous 
 
 ## 2 Valorisation thermique des déchets de bois
 
-- [tab] Les déchets de bois peuvent faire l’objet d’une valorisation thermique dans des installations de combustion alimentées avec du bois usagé s’ils ne dépassent pas les valeurs limites suivantes (teneurs totales):
+Les déchets de bois peuvent faire l’objet d’une valorisation thermique dans des installations de combustion alimentées avec du bois usagé s’ils ne dépassent pas les valeurs limites suivantes (teneurs totales):
 
 | Substance | Valeur limite en mg/kg de matière sèche |
 |---|---|
@@ -1432,7 +1439,9 @@ Les déchets de bois peuvent faire l’objet d’une valorisation matière sous 
 [^52]: Matériaux d’excavation et de percement qui ne satisfont pas aux exigences de l’annexe 3, ch. 2
 [^53]: Matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 1
 [^54]: Matériaux d’excavation et de percement qui satisfont aux exigences de l’annexe 3, ch. 2
-[^55]: RS 814.318.142.1
-[^56]: RS 814.12
+[^55]: RS 814.201
+[^56]: RS 814.20
 [^57]: RS 814.318.142.1
-[^58]: Les mod. peuvent être consultées au RO 2015 5699.
+[^58]: RS 814.12
+[^59]: RS 814.318.142.1
+[^60]: Les mod. peuvent être consultées au RO 2015 5699.
