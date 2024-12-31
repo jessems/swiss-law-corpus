@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Loi du 18 mars 2016 sur les amendes d'ordre (LAO)"
 short: "LAO"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20240101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur les amendes d’ordre[^1]*
 
 (LAO)
 
-du 18 mars 2016 (État le 1<sup>er</sup> janvier 2024)
+du 18 mars 2016 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -49,12 +49,13 @@ Est sanctionné par une amende d’ordre dans une procédure simplifiée (procé
   - 14. loi du 4 octobre 1991 sur les forêts[^18],
   - 15. loi du 20 juin 1986 sur la chasse[^19],
   - 16. loi fédérale du 21 juin 1991 sur la pêche[^20],
-  - 17. loi fédérale du 23 mars 2001 sur le commerce itinérant[^21], ou
-- b. prévue dans une ordonnance d’exécution des lois citées à la let. a, ch. 1 à 9 et 11 à 17. …[^22]
+  - 17. loi fédérale du 23 mars 2001 sur le commerce itinérant[^21],
+  - 18.[^22] loi fédérale du 29 septembre 2023 sur l’interdiction de se dissimuler le visage[^23], ou
+- b. prévue dans une ordonnance d’exécution des lois citées à la let. a, ch. 1 à 9 et 11 à 17. …[^24]
 
 <sup>2</sup> La procédure de l’amende d’ordre n’est applicable qu’aux contraventions figurant dans les listes établies en vertu de l’art. 15.
 
-<sup>3</sup> Elle n’est pas applicable aux contraventions qui sont poursuivies et jugées en vertu de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^23].
+<sup>3</sup> Elle n’est pas applicable aux contraventions qui sont poursuivies et jugées en vertu de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^25].
 
 <sup>4</sup> Le montant maximal de l’amende d’ordre est de 300 francs.
 
@@ -64,7 +65,7 @@ Est sanctionné par une amende d’ordre dans une procédure simplifiée (procé
 
 <sup>1</sup> L’amende d’ordre est perçue par les organes de police et les autorités chargés de l’application des lois visées à l’art. 1, al. 1, let. a, et des ordonnances d’exécution de ces lois. Les cantons désignent les organes compétents pour la percevoir.
 
-<sup>2</sup> Dans les cas où le droit fédéral lui attribue des compétences de contrôle dans les domaines visés à l’art. 1, al. 1, let. a, l’Office fédéral de la douane et de la sécurité des frontières est autorisé à percevoir des amendes d’ordre en cas d’infraction. Il transmet le dossier à l’autorité de poursuite pénale compétente lorsque l’amende d’ordre n’est pas payée immédiatement.[^24]
+<sup>2</sup> Dans les cas où le droit fédéral lui attribue des compétences de contrôle dans les domaines visés à l’art. 1, al. 1, let. a, l’Office fédéral de la douane et de la sécurité des frontières est autorisé à percevoir des amendes d’ordre en cas d’infraction. Il transmet le dossier à l’autorité de poursuite pénale compétente lorsque l’amende d’ordre n’est pas payée immédiatement.[^26]
 
 <sup>3</sup> Le représentant de l’organe compétent doit justifier de sa qualité envers le prévenu.
 
@@ -72,13 +73,13 @@ Est sanctionné par une amende d’ordre dans une procédure simplifiée (procé
 
 <sup>1</sup> La procédure de l’amende d’ordre s’applique aux infractions constatées directement par le représentant de l’organe compétent.
 
-<sup>2</sup> Elle s’applique également aux infractions à la LCR[^25] et à ses ordonnances d’exécution constatées au moyen d’une installation automatique de surveillance répondant aux exigences de la loi fédérale du 17 juin 2011 sur la métrologie[^26].
+<sup>2</sup> Elle s’applique également aux infractions à la LCR[^27] et à ses ordonnances d’exécution constatées au moyen d’une installation automatique de surveillance répondant aux exigences de la loi fédérale du 17 juin 2011 sur la métrologie[^28].
 
 ###### Art. 4 Exceptions
 
 <sup>1</sup> La présente loi ne s’applique pas aux infractions commises par une personne âgée de moins de 15 ans au moment des faits; l’al. 2 est réservé.
 
-<sup>2</sup> Les infractions à la LStup[^27] ne sont pas sanctionnées dans la procédure de l’amende d’ordre lorsqu’elles sont commises par une personne âgée de moins de 18 ans au moment des faits.
+<sup>2</sup> Les infractions à la LStup[^29] ne sont pas sanctionnées dans la procédure de l’amende d’ordre lorsqu’elles sont commises par une personne âgée de moins de 18 ans au moment des faits.
 
 <sup>3</sup>
 
@@ -87,7 +88,7 @@ Les infractions ne sont pas non plus sanctionnées dans la procédure de l’ame
 - a. le prévenu a mis en danger ou blessé une personne ou causé un dommage en commettant l’infraction;
 - b. le prévenu se voit simultanément reprocher d’avoir commis une infraction qui ne figure pas dans une des listes établies en vertu de l’art. 15;
 - c. le prévenu s’oppose à la procédure de l’amende d’ordre pour une ou plusieurs des infractions qui lui sont reprochées;
-- d. le code de procédure pénale[^28] exige des actes de procédure qui ne sont pas mentionnés dans la présente loi.
+- d. le code de procédure pénale[^30] exige des actes de procédure qui ne sont pas mentionnés dans la présente loi.
 
 ###### Art. 5 Concours d’infractions
 
@@ -111,7 +112,7 @@ Les infractions ne sont pas non plus sanctionnées dans la procédure de l’ame
 
 ###### Art. 7 Responsabilité du détenteur du véhicule
 
-<sup>1</sup> Si le conducteur d’un véhicule n’a pas été intercepté ou appréhendé lors de l’infraction à la LCR[^29], à l’une de ses ordonnances d’exécution ou à la LVA[^30], l’amende est établie au nom de la personne physique ou morale inscrite comme détenteur du véhicule dans le permis de circulation.[^31]
+<sup>1</sup> Si le conducteur d’un véhicule n’a pas été intercepté ou appréhendé lors de l’infraction à la LCR[^31], à l’une de ses ordonnances d’exécution ou à la LVA[^32], l’amende est établie au nom de la personne physique ou morale inscrite comme détenteur du véhicule dans le permis de circulation.[^33]
 
 <sup>2</sup> L’amende est notifiée par écrit au détenteur du véhicule figurant dans le permis de circulation. Le détenteur du véhicule dispose d’un délai de 30 jours pour la payer.
 
@@ -123,7 +124,7 @@ Les infractions ne sont pas non plus sanctionnées dans la procédure de l’ame
 
 ###### Art. 8 Saisie et confiscation
 
-<sup>1</sup> Lors de la perception de l’amende d’ordre, les objets et valeurs patrimoniales qui doivent être confisqués en vertu des art. 69 et 70 du code pénal[^32] sont saisis.
+<sup>1</sup> Lors de la perception de l’amende d’ordre, les objets et valeurs patrimoniales qui doivent être confisqués en vertu des art. 69 et 70 du code pénal[^34] sont saisis.
 
 <sup>2</sup> Les objets et valeurs patrimoniales saisis sont réputés confisqués une fois l’amende payée.
 
@@ -139,7 +140,7 @@ La quittance de l’amende d’ordre contient les indications suivantes:
 - d. le montant de l’amende;
 - e. le cas échéant, la description des objets et valeurs patrimoniales confisqués;
 - f. le lieu et la date de l’établissement de la quittance;
-- g.[^33] l’information indiquant qui a établi la quittance.
+- g.[^35] l’information indiquant qui a établi la quittance.
 
 <sup>2</sup>
 
@@ -155,7 +156,7 @@ Le formulaire prévoyant un délai de réflexion contient les indications suivan
 - h. le montant de l’amende;
 - i. le cas échéant, la description des objets et valeurs patrimoniales confisqués;
 - j. le lieu et la date de l’établissement du formulaire;
-- k.[^34] l’information indiquant qui a établi le formulaire.
+- k.[^36] l’information indiquant qui a établi le formulaire.
 
 <sup>3</sup> Dans les cas visés à l’art. 7, le formulaire prévoyant un délai de réflexion peut être placé directement sur le véhicule à l’intention du conducteur. Il contient l’immatriculation du véhicule au lieu des indications prévues à l’al. 2, let. a.
 
@@ -177,7 +178,7 @@ Il n’est pas perçu de frais dans la procédure de l’amende d’ordre.
 
 <sup>1</sup> Le représentant de l’organe compétent est tenu d’informer le prévenu qu’il peut s’opposer à la procédure de l’amende d’ordre.
 
-<sup>2</sup> Si le prévenu s’oppose à la procédure de l’amende d’ordre, une procédure pénale ordinaire est engagée; l’art. 15, al. 3, LVA[^35] est réservé.
+<sup>2</sup> Si le prévenu s’oppose à la procédure de l’amende d’ordre, une procédure pénale ordinaire est engagée; l’art. 15, al. 3, LVA[^37] est réservé.
 
 ###### Art. 14 Amende d’ordre infligée dans la procédure pénale ordinaire
 
@@ -193,11 +194,11 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 ###### Art. 17 Coordination
 
-À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[^36], la disposition ci-après aura la teneur suivante:
+À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[^38], la disposition ci-après aura la teneur suivante:
 
 Art. 1, al. 1, let. a, ch. 12
 
-…[^37]
+…[^39]
 
 ###### Art. 18 Référendum et entrée en vigueur
 
@@ -205,7 +206,7 @@ Art. 1, al. 1, let. a, ch. 12
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^38]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^40]
 
 Annexe
 
@@ -215,13 +216,13 @@ Annexe
 
 I
 
-La loi du 24 juin 1970 sur les amendes d’ordre[^39] est abrogée.
+La loi du 24 juin 1970 sur les amendes d’ordre[^41] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^40]
+…[^42]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -244,22 +245,24 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^19]: RS 922.0
 [^20]: RS 923.0
 [^21]: RS 943.1
-[^22]: Phrase introduite par le ch. II 1 de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^23]: RS 313.0
-[^24]: Nouvelle teneur selon le ch. I 7 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^25]: RS 741.01
-[^26]: RS 941.20
-[^27]: RS 812.121
-[^28]: RS 312.0
-[^29]: RS 741.01
-[^30]: RS 741.71
-[^31]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
-[^32]: RS 311.0
-[^33]: Nouvelle teneur selon l’annexe 1 ch. 8 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
-[^34]: Nouvelle teneur selon l’annexe 1 ch. 8 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
-[^35]: RS 741.71
-[^36]: RS 817.0
-[^37]: Texte inséré.
-[^38]: O du 16 janv. 2019 (RO 2019 527)
-[^39]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669]
-[^40]: Les mod. peuvent être consultées au RO 2017 6559.
+[^22]: Introduit par l’art. 4 de la LF du 29 sept. 2023 sur l’interdiction de se dissimuler le visage, en vigueur depuis le 1er janv. 2025 (RO 2024 620; FF 2022 2668).
+[^23]: RS 311.6
+[^24]: Phrase introduite par le ch. II 1 de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^25]: RS 313.0
+[^26]: Nouvelle teneur selon le ch. I 7 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^27]: RS 741.01
+[^28]: RS 941.20
+[^29]: RS 812.121
+[^30]: RS 312.0
+[^31]: RS 741.01
+[^32]: RS 741.71
+[^33]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
+[^34]: RS 311.0
+[^35]: Nouvelle teneur selon l’annexe 1 ch. 8 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^36]: Nouvelle teneur selon l’annexe 1 ch. 8 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^37]: RS 741.71
+[^38]: RS 817.0
+[^39]: Texte inséré.
+[^40]: O du 16 janv. 2019 (RO 2019 527)
+[^41]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669]
+[^42]: Les mod. peuvent être consultées au RO 2017 6559.
