@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "930.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/236957/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13942"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Einführungsgesetz
 zum Bundesgesetz über den Wald
 (kantonales Waldgesetz, kWaG)
-vom 10. März 2016 (Stand 1. Juni 2016)
+vom 10. März 2016 (Stand 1. Januar 2025)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über den Wald (Waldgesetz, WaG)
 vom 4. Oktober 19911) sowie der Verordnung über den Wald (Waldverordnung, WaV) vom 30. November 19922),
@@ -825,6 +825,11 @@ Waldungen vom 22. September 1880 (OGS 1900, 51),
 - Regierungsratsbeschluss über den Eid der Forstbeamten und Forstangestellten vom 23. April 1878 (OGS 1899, 7),
 - Regierungsratsbeschluss über die Bekämpfung der Borkenkäfergefahr
 in den Waldungen vom 26. Februar 1948 (OGS 1950, 71)
+Geändert durch:
+- Nachtrag vom 23. Mai 2024 (OGS 2024, 7), Botschaft und Vorlage des
+Regierungsrats vom 23. Januar 2024, Kantonsratssitzungen vom 14.
+März und 23. Mai 2024 (22.24.02), in Kraft seit 1. Januar 2025 (OGS
+2024, 18)
 
 15
 
@@ -842,14 +847,19 @@ Element
 Fundstelle
 
 10.03.2016
+23.05.2024
 
 01.06.2016
+01.01.2025
 
 Erlass
+Anhang 1
 
 Erstfassung
+Inhalt geändert
 
 OGS 2016, 16
+OGS 2024, 7
 
 16
 
@@ -867,63 +877,45 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Anhang 1
 
 10.03.2016
+23.05.2024
 
 01.06.2016
+01.01.2025
 
 Erstfassung
+Inhalt geändert
 
 OGS 2016, 16
+OGS 2024, 7
 
 17
 
-ANHANG
-Beiträge gemäss Art. 28 Abs. 2 KWaG
-1. Beiträge im Rahmen von Programmvereinbarungen
-
-Programmvereinbarung
-
-Beiträge in %
-
-Massnahme
+ANHANG1
+Beiträge gemäss Art. 28 Abs. 2 KWaG 1. Beiträge im Rahmen von Programmvereinbarungen
+Beiträge in Prozent
+Teilprogramm
 Bund
 
 Kanton
 
-Gemeinde
-
-Schutzbauten Wald
-
-Gefahrengrundlagen
+Schutzbauten Wald (Gefahrengrundlagen)
 
 50
 
 50
 
-Schutzbauten Wald
-
-Projekte Grundangebot
+Schutzbauten Wald (Grundangebot)
 
 35
 
-50
+35
 
-15
-
-Schutzwald
-
-Schutzwaldpflege
-
-40
-
-54
-
-6
+30
 
 Schutzwald
-
-Waldschäden
 
 40
 
@@ -931,10 +923,7 @@ Waldschäden
 
 15
 
-Schutzwald
-
-Erschliessungsanlagen im Schutzwald /
-Werkhöfe
+Schutzwald (Sicherstellung Infrastruktur)
 
 40
 
@@ -942,19 +931,7 @@ Werkhöfe
 
 10
 
-Biodiversität im Wald
-
-Aufwertung Lebensräume
-
-40
-
-54
-
-6
-
-Biodiversität im Wald
-
-Waldreservate / Aufwertung Waldränder
+Waldbiodiversität
 
 40
 
@@ -962,9 +939,7 @@ Waldreservate / Aufwertung Waldränder
 
 15
 
-Waldwirtschaft
-
-Jungwaldpflege
+Waldbewirtschaftung
 
 40
 
@@ -972,7 +947,13 @@ Jungwaldpflege
 
 15
 
-* Beteiligung gemäss Art. 28 Abs. 5 und 6 bleiben vorbehalten.
+*Beteiligung gemäss Art. 28 Abs. 5 und 6 bleiben vorbehalten
+
+1
+
+Fassung gemäss Nachtrag vom 23. Mai 2024 (OGS 2024, 7)
+
+Gemeinde
 
 Restkosten*
 
