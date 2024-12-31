@@ -5,45 +5,45 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
 title: "Ordonnance du 10 mars 2006 sur les émoluments du Secrétariat d'Etat à l'économie dans le domaine de l'accréditation (Oem-Acc)"
 short: "Oem-Acc"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-177-20120101-fr-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-177-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
 946.513.7
 
-Ordonnance <br>sur les émoluments du Secrétariat d’Etat à l’économie dans le domaine de l’accréditation
+Ordonnance <br>sur les émoluments du Service d’accréditation suisse
 
-(Oem-Acc)
+(OEmol-Acc)[^1]
 
-du 10 mars 2006 (État le 1<sup>er</sup> janvier 2012)
+du 10 mars 2006 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^1],
+vu l’art. 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^2],
 
 arrête:
 
 ###### Art. 1 Objet et champ d’application
 
-<sup>1</sup> La présente ordonnance régit les émoluments à verser lorsque le Secrétariat d’Etat à l’économie (SECO), ou le Service d’accréditation suisse (SAS), prend une décision ou fournit des prestations de services qui relèvent du domaine de l’accréditation.[^2]
+<sup>1</sup> La présente ordonnance régit les émoluments pour les décisions et les prestations du Service d’accréditation suisse (SAS).[^3]
 
-<sup>2</sup> Pour autant que la présente ordonnance n’en dispose pas autrement, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^3] sont ap-plicables.
+<sup>2</sup> Pour autant que la présente ordonnance n’en dispose pas autrement, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^4] sont ap-plicables.
 
-###### Art. 1a[^4] Régime des émoluments
+###### Art. 1a[^5] Régime des émoluments
 
-<sup>1</sup> Quiconque occasionne une décision administrative ou a recours aux prestations doit payer un émolument.[^5]
+<sup>1</sup> Quiconque occasionne une décision administrative ou a recours aux prestations doit payer un émolument.[^6]
 
 <sup>2</sup> Le régime des émoluments vaut également pour les cantons et les communes.
 
 ###### Art. 2 Supplément sur les émoluments
 
-Le SECO peut percevoir les suppléments suivants sur les émoluments:
+Le SAS[^7] peut percevoir les suppléments suivants sur les émoluments:
 
-- a. jusqu’à 50 % pour des travaux qui sont fournis sur demande d’urgence ou en dehors des heures normales de travail; et
+- a. jusqu’à 50 % pour des travaux qui sont fournis sur demande d’urgence ou en dehors des heures normales de travail, et
 - b. jusqu’à 100 % lorsqu’il s’agit de travaux qui sont effectués sut la base d’ex-périences acquises, et ce pour éviter que l’assujetti ne profite d’avantages indus par rapport aux assujettis précédents.
 
-###### Art. 3[^6] Débours
+###### Art. 3[^8] Débours
 
 <sup>1</sup> Les débours font partie intégrante d’un émolument et sont calculés séparément.
 
@@ -53,77 +53,92 @@ Le SECO peut percevoir les suppléments suivants sur les émoluments:
 
 ###### Art. 4 Devis
 
-Le SECO informe préalablement l’assujetti du montant des coûts à prévoir.
+Le SAS informe préalablement l’assujetti du montant des coûts à prévoir.
 
 ###### Art. 5 Factures partielles
 
-<sup>1</sup> Le SECO peut facturer des prestations partielles si les travaux s’étendent sur une durée assez longue.
+<sup>1</sup> Le SAS peut facturer des prestations partielles si les travaux s’étendent sur une durée assez longue.
 
 <sup>2</sup> Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée par la faute de l’assujetti, les émoluments déjà dus seront facturés.
 
 <sup>3</sup> Un retard dans le paiement peut interrompre l’activité donnant lieu au paiement d’un émolument.
 
-###### Art. 6[^7] Emoluments facturés à l’heure
+###### Art. 6[^9] Émoluments facturés à l’heure
 
 Le tarif horaire se monte à:
 
-|  |  | Francs |
-|---|---|---|
-| a. | pour le personnel du secteur administratif | 130.– |
-| b. | pour les responsables d’évaluation du secteur accréditation | 220.– |
+|  | Francs |
+|---|---|
+| a. pour le personnel du secteur administratif | 140.– |
+| b. pour les responsables d’évaluation du secteur accréditation | 235.– |
 
 ###### Art. 7 Finance d’inscription
 
-<sup>1</sup> Avec la demande d’accréditation, une finance d’inscription de 1500 francs pour les travaux y relatifs (ouverture du dossier, informations, documentation, entretiens) doit être payée par le requérant.[^8]
+<sup>1</sup> Avec la demande d’accréditation, une finance d’inscription de 1500 francs pour les travaux y relatifs (ouverture du dossier, informations, documentation, entretiens) doit être payée par le requérant.[^10]
 
 <sup>2</sup> Le montant de la finance d’inscription est facturé immédiatement après le dépôt de la demande d’accréditation.
 
 <sup>3</sup> En cas d’arrêt de la procédure d’accréditation, la totalité de la finance d’inscription reste due.
 
-###### Art. 8[^9] Primes annuelles
+###### Art. 8[^11] Primes annuelles
 
 <sup>1</sup>
 
-Pour les travaux administratifs effectués chaque année en faveur des organismes accrédités, le SECO perçoit une prime annuelle notamment pour:
+Pour les travaux administratifs effectués chaque année en faveur des organismes accrédités, le SAS perçoit une prime annuelle notamment pour:
 
 - a. la mise à jour des dossiers des organismes accrédités;
 - b. la représentation et la défense des intérêts des organismes accrédités, en Suisse et à l’étranger;
 - c. le soutien et l’information des organismes accrédités.
 
-<sup>2</sup> La prime annuelle est de:
+<sup>2</sup> La prime annuelle est de, pour:
 
-|  |  | Francs |
-|---|---|---|
-| a. | pour les organismes d’inspection et les organismes de certification des produits ainsi que les producteurs de matériaux de référence | 3850.– |
-| b. | pour les laboratoires d’étalonnage et laboratoires d’essais de type A | 2000.– |
-| c. | pour les laboratoires d’essais de type B | 2450.– |
-| d. | pour les laboratoires d’essais de type C, les organisateurs d’essais | 3100.– |
-| e. | pour les organismes de certification des systèmes de management | 2000.– |
-| f. | pour chaque certificat valide supplémentaire | 25.– |
+|  | Francs |
+|---|---|
+| a. les laboratoires d’essais de type A | 2400.– |
+| b. les laboratoires d’essais de type B | 3100.– |
+| c. les laboratoires d’essais de type C | 3800.– |
+| d. les laboratoires d’étalonnage | 2400.– |
+| e. les laboratoires de biologie médicale de type A | 2400.– |
+| f. les laboratoires de biologie médicale de type B | 3100.– |
+| g. les laboratoires de biologie médicale de type C | 3800.– |
+| h. les producteurs de matériaux de référence | 3800.– |
+| i. les organisateurs d’essais d’aptitude de type A | 3100.– |
+| j. les organisateurs d’essais d’aptitude de type B | 3800.– |
+| k. les organismes d’inspection | 3800.– |
+| l. les organismes de certification des systèmes de management: | 3800.– |
+| pour chaque certificat valide supplémentaire de l’organisme de certification des systèmes de management | 10.– |
+| m. les organismes de certification de personnes | 3800.– |
+| n. les organismes de certification de produits, de procédés et de services | 3800.– |
+| o. le biobanking | 3800.– |
+| p. les organismes de validation et de vérification | 3800.– |
 
-<sup>3</sup> Les laboratoires d’étalonnage et d’essai, les organismes d’inspection et de certification de produit et de personnes payent pour chaque site une prime annuelle additionnelle de 500 francs.
+<sup>3</sup> Si un organisme accrédité dispose de plusieurs sites, une prime annuelle de 500 francs est perçue pour chaque site supplémentaire.
 
-<sup>4</sup>
+<sup>4</sup> Si l’accréditation est suspendue sur la base de l’’art. 21 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)[^12], les primes annuelles sont facturées dans leur intégralité.
 
-Les organisations ayant plusieurs des organismes visés à l’al. 2, let. a à d, bénéficient des rabais suivants:
+<sup>5</sup> En cas de renonciation d’un organisme à son accréditation ou en cas de retrait de l’accréditation, les primes pour l’année courante sont perçues *pro rata temporis*. Les primes doivent être payées dans les 60 jours suivant la renonciation respectivement après le retrait exécutoire de l’accréditation.
 
-- a. 20 % des primes annuelles si elles possèdent deux sites;
-- b. 30 % des primes annuelles si elles possèdent trois sites ou plus.
+###### Art. 8a[^13] Adaptation des émoluments, primes et des types d’accréditation
 
-<sup>5</sup> Les primes annuelles d’une même organisation sont plafonnées à 35 000 francs.
+<sup>1</sup> Le Département fédéral de l’économie, de la formation et de la recherche peut adapter, pour le début de l’année suivante, les émoluments et primes visés aux art. 6, 7 et 8 à l’indice suisse des prix à la consommation, pour autant que celui-ci ait subi un renchérissement d’au moins 5 % depuis la dernière adaptation.
 
-<sup>6</sup> En cas de renonciation d’un organisme à son accréditation ou en cas de retrait de l’accréditation, les primes pour l’année courante doivent être acquittées, *pro rata temporis* dans les 60 jours après la renonciation ou après le retrait exécutoire de l’accréditation.
+<sup>2</sup> Il peut adapter les types d’accréditation visés à l’art. 8, al. 2, aux types d’accréditation figurant à l’annexe 2 OAccD[^14] et fixer les primes annuelles pour les nouveaux types d’accréditation.
 
 ###### Art. 9 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2006.
 
-[^1]: RS 946.51
-[^2]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
-[^3]: RS 172.041.1
-[^4]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5757).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^1]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 649).
+[^2]: RS 946.51
+[^3]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 649).
+[^4]: RS 172.041.1
+[^5]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5757).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^7]: Nouvelle expression selon le ch. I de l’O du 23 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 649). Il a été tenu compte de cette mod. dans tout le texte.
 [^8]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 649).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 649).
+[^12]: RS 946.512
+[^13]: Introduit par le ch. I de l’O du 23 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 649).
+[^14]: RS 946.512
