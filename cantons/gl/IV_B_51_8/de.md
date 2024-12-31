@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2137/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2521/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ IV B/51/8
 
 Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.01.2020)
+Vom 09.03.2015 (Stand 01.01.2025)
 
 Die Berufsbildungskommission,
 
-gestützt auf Artikel 15 Absatz 2 der Verordnung über die Berufsfachschulen und den Vollzug in der Berufsbildung[^1] sowie Artikel 14 der eidgenössischen Berufsmaturitätsverordnung,
+gestützt auf Artikel 21 der Bildungsangebotsverordnung[^1] sowie Artikel 14 der Berufsmaturitätsverordnung[^2], \*
 
 verordnet:
 
@@ -37,16 +37,18 @@ verordnet:
 
 <sup>1</sup> Prüfungsfrei in alle Ausrichtungen der BM1 eintreten kann, wer am Ende des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die Bedingungen für eine definitive Promotion erfüllt hat.
 
-<sup>2</sup> Prüfungsfrei in alle Ausrichtungen der BM1 an der Gewerblich-Industriellen Berufsfachschule in Ziegelbrücke eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern gemäss Artikel 4 und mit der entsprechenden Gewichtung einen Durchschnitt von mindestens 5,0 erreicht hat. \*
+<sup>2</sup> Prüfungsfrei in alle Ausrichtungen der BM1 an der Gewerblich-Industriellen Berufsfachschule in Ziegelbrücke und an der Kaufmännischen Berufsfachschule Glarus eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern gemäss Artikel 4 in der höchsten Leistungsstufe und mit der entsprechenden Gewichtung einen Durchschnitt von mindestens 5,0 erreicht hat. \*
 
-<sup>3</sup> Prüfungsfrei in die BM2 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) in einer einschlägigen beruflichen Grundbildung verfügt und diese abgeschlossen hat mit einer Gesamtnote von: \*
+<sup>3</sup> Prüfungsfrei in die BM2 Ausrichtungen gemäss der Tabelle in Artikel 4 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) verfügt und dieses abgeschlossen hat mit einer Gesamtnote von: \*
 
 - a. \* 5,3 bei weniger als 1600 Lektionen schulische Grundbildung gemäss Bildungsverordnung;
 - b. \* 5,0 bei mindestens 1600 Lektionen schulische Grundbildung gemäss Bildungsverordnung.
 
-<sup>4</sup> Ein prüfungsfreier Eintritt ist in den gleichen Fällen zulässig, wenn im zweitletzten Semesterzeugnis der Berufsfachschule (ohne Sport) ein entsprechender Durchschnitt erreicht wurde. \*
+<sup>4</sup> Ein prüfungsfreier Eintritt ist in den Fällen gemäss Absatz 3 im Falle eines direkten Übertritts in die BM2 nach Abschluss der beruflichen Grundbildung auch zulässig, wenn im zweitletzten Semesterzeugnis der Berufsfachschule (ohne Sport) ein entsprechender Durchschnitt erreicht wurde. \*
 
-<sup>5</sup> Die Berufsbildungskommission erlässt eine Liste der einschlägigen beruflichen Grundbildungen. \*
+<sup>4a</sup> Bei einem prüfungsfreien Eintritt in die Ausrichtung Wirtschaft und Dienstleistungen aufgrund eines anderen EFZ als Kaufmann oder Kauffrau, kann die Schulleitung einen Vorbereitungskurs verbindlich vorschreiben. \*
+
+<sup>5</sup> … \*
 
 <sup>6</sup> Bei Übertritten aus anderen solchen Bildungsgängen kann die Schulleitung eine im Umfang und Fächerkatalog angepasste Einzelprüfung durchführen. \*
 
@@ -70,13 +72,13 @@ verordnet:
 
 <sup>3</sup> Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den Berufsmaturitätsunterricht des kommenden oder des darauf folgenden Schuljahres.
 
-###### Art. 6 Anrechnung bereits erbrachter Lernleistungen
+###### Art. 6 Berufsmaturitätsprüfung Teildispensationen \*
 
-<sup>1</sup> Die Fachstelle Berufsbildung entscheidet auf Antrag der Schulleitung über Dispensationsgesuche gemäss Artikel 15 Absatz 2 der eidgenössischen Berufsmaturitätsverordnung. \*
+<sup>1</sup> Die Fachstelle Berufsbildung entscheidet auf Antrag der Schulleitung über Dispensationsgesuche gemäss Artikel 15 Absatz 2 der Berufsmaturitätsverordnung. \*
 
-###### Art. 7 Berufsmaturitätsprüfung
+###### Art. 7 Berufsmaturitätsprüfung Fachexpertinnen und Fachexperten \*
 
-<sup>1</sup> Als Fachexperten für die Berufsmaturitätsprüfungen amten auf Vorschlag der Schulleitung von der Berufsbildungskommission gewählte Lehrpersonen der Sekundarstufe II, von höheren Fachschulen oder von Hochschulen.
+<sup>1</sup> Als Fachexpertinnen und Fachexperten für die Berufsmaturitätsprüfungen amten auf Vorschlag der Schulleitung von der Berufsbildungskommission gewählte Lehrpersonen der Sekundarstufe II, von höheren Fachschulen oder von Hochschulen. \*
 
 <sup>2</sup> Sie überwachen die Prüfung und wirken bei der Beurteilung mit.
 
@@ -102,9 +104,13 @@ verordnet:
 
 ###### Art. 11 Unregelmässigkeiten in der Projektarbeit
 
-<sup>1</sup> Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, so befindet die Schulleitung nach Anhörung der Kandidatin oder des Kandidaten über die Konsequenzen.
+<sup>1</sup> Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben, so wird dies als «schlechte Leistung» mit der Note 1,0 bewertet. \*
 
-<sup>2</sup> Sie kann einen angemessenen Notenabzug nach allfälliger Nachbesserung der Arbeit vorsehen oder das Nichtbestehen der Berufsmaturitätsprüfung feststellen.
+<sup>2</sup> Die Schulleitung kann im Ausnahmefall eine Fristverlängerung ohne Notenabzug vorsehen. \*
+
+<sup>3</sup> Projektarbeiten mit einem Anteil nicht selbst erbrachter und nicht entsprechend deklarierter Leistung über 20 Prozent werden als «schlechte Leistung» mit der Note 1,0 bewertet. Bei einem Anteil unterhalb von 20 Prozent erfolgt ein entsprechender anteilsmässiger Notenabzug. \*
+
+<sup>4</sup> Erfolgt die Präsentation nicht termingemäss, so befindet die Schulleitung nach Anhörung der Kandidatin oder des Kandidaten über eine Nachfrist und über einen Notenabzug. \*
 
 ###### Art. 12 Andere Unregelmässigkeiten
 
@@ -139,19 +145,39 @@ SBE 2015 05
 | 11.11.2019 | 01.01.2020 | Art. 5 Abs. 2 | aufgehoben | SBE 2019 41 |
 | 11.11.2019 | 01.01.2020 | Art. 6 Abs. 1 | geändert | SBE 2019 41 |
 | 11.11.2019 | 01.01.2020 | Art. 8 | aufgehoben | SBE 2019 41 |
+| 29.10.2024 | 01.01.2025 | Ingress | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 3 Abs. 2 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 3 Abs. 3 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 3 Abs. 4 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 3 Abs. 4a | eingefügt | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 3 Abs. 5 | aufgehoben | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 6 | Sachüberschrift geänd. | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 6 Abs. 1 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 7 | Sachüberschrift geänd. | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 7 Abs. 1 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 11 Abs. 3 | eingefügt | SBE 2024 41 |
+| 29.10.2024 | 01.01.2025 | Art. 11 Abs. 4 | eingefügt | SBE 2024 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.03.2015 | 01.09.2015 | Erstfassung | SBE 2015 05 |
+| Ingress | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
 | Art. 1 Abs. 2 | 11.11.2019 | 01.01.2020 | eingefügt | SBE 2019 41 |
 | Art. 3 Abs. 2 | 18.12.2018 | 01.04.2019 | geändert | SBE 2019 08 |
+| Art. 3 Abs. 2 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
 | Art. 3 Abs. 3 | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
+| Art. 3 Abs. 3 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
 | Art. 3 Abs. 3, a. | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 3, b. | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 4 | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
+| Art. 3 Abs. 4 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
+| Art. 3 Abs. 4a | 29.10.2024 | 01.01.2025 | eingefügt | SBE 2024 41 |
 | Art. 3 Abs. 5 | 07.03.2017 | 01.09.2017 | eingefügt | SBE 2017 05 |
+| Art. 3 Abs. 5 | 29.10.2024 | 01.01.2025 | aufgehoben | SBE 2024 41 |
 | Art. 3 Abs. 6 | 11.11.2019 | 01.01.2020 | eingefügt | SBE 2019 41 |
 | Art. 4 Abs. 1, Tabelle, "Natur, Landschaft und Lebensmittel" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
@@ -163,7 +189,16 @@ SBE 2015 05
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | 07.03.2017 | 01.09.2017 | umbenannt | SBE 2017 05 |
 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 5 Abs. 2 | 11.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 41 |
+| Art. 6 | 29.10.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 41 |
 | Art. 6 Abs. 1 | 11.11.2019 | 01.01.2020 | geändert | SBE 2019 41 |
+| Art. 6 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
+| Art. 7 | 29.10.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 41 |
+| Art. 7 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
 | Art. 8 | 11.11.2019 | 01.01.2020 | aufgehoben | SBE 2019 41 |
+| Art. 11 Abs. 1 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
+| Art. 11 Abs. 2 | 29.10.2024 | 01.01.2025 | geändert | SBE 2024 41 |
+| Art. 11 Abs. 3 | 29.10.2024 | 01.01.2025 | eingefügt | SBE 2024 41 |
+| Art. 11 Abs. 4 | 29.10.2024 | 01.01.2025 | eingefügt | SBE 2024 41 |
 
-[^1]: GS IV B/51/3
+[^1]: GS IV B/1/5
+[^2]: SR 412.103.1
