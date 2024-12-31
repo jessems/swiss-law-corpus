@@ -3,29 +3,25 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/5738/show_as_json"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-832.710
+Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung [^1](VELG)
 
-Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1]
-
-(VELG)
-
-Vom 12. Dezember 1989 (Stand 1. Januar 2023)
+Vom 12. Dezember 1989 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf das Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987[^2],
+gestützt auf das Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 [^2],
 
 beschliesst:
 
 # I. Berechnungsgrundlagen
 
-## (I.) I. Anerkannte Ausgaben und anrechenbare Einnahmen[^3] \*
+## (I.) I. Anerkannte Ausgaben und anrechenbare Einnahmen [^3] \*
 
 ###### § 1 \*
 
@@ -33,11 +29,11 @@ beschliesst:
 
 ## (I.)II. Beträge für den allgemeinen Lebensbedarf \*
 
-###### § 2 \* …
+###### § 2 \*…
 
 ## (I.)III. Mietzins/Nebenkosten
 
-###### § 3 \* …
+###### § 3 \*…
 
 ## (I.)IV. Spitaltaxen
 
@@ -59,6 +55,11 @@ beschliesst:
 
 <sup>2</sup> In den Vertragsheimen mit Alterspflege ist für die Berücksichtigung der Taxen ein Pflegebedürftigkeitsnachweis erforderlich. In den anerkannten Heimen ist eine Bewilligung des Leistungsbezugs gemäss § 14 BHG erforderlich. \*
 
+<sup>2bis</sup> Die Berücksichtigung der Taxen in den anerkannten Heimen nach BHG wird durch die Abteilung Langzeitpflege des Gesundheitsdepartements bewilligt, falls die betroffene Person: \*
+
+- a) das Referenzalter gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 erreicht hat und
+- b) auf Veranlassung der Abteilung Langzeitpflege des Gesundheitsdepartements einen mittels des Instruments des Individuellen Hilfeplans (IHP) gemäss § 5 der Verordnung über die Behindertenhilfe (BHV) vom 29. November 2016 festgestellten behinderungsbedingten Bedarf nachweist.
+
 <sup>3</sup> Versicherungsleistungen für Pflege, Unterkunft und Verpflegung werden als Einkünfte angerechnet, Hilflosenentschädigungen nur, wenn in der Taxe auch die Kosten für die Pflege einer hilflosen Person enthalten sind.
 
 <sup>4</sup> Solange bei vorübergehendem Aufenthalt im Heim der Betrag für den allgemeinen Lebensbedarf anerkannt wird, wird die berücksichtigte Heimtaxe wie beim vorübergehenden Spitalaufenthalt gemäss § 10 der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (KBV) vom 18. Dezember 2007 gekürzt.
@@ -79,7 +80,7 @@ beschliesst:
 
 <sup>2</sup> Für die Berücksichtigung der Taxen gemäss Abs. 1 ist ein Pflegebedürftigkeitsnachweis erforderlich. \*
 
-###### § 9 \* …
+###### § 9 \*…
 
 ## (I.)VI. Persönliche Auslagen
 
@@ -89,7 +90,7 @@ beschliesst:
 
 ## (I.)VII. Taxe für ambulante Pflege
 
-###### § 11 \* …
+###### § 11 \*…
 
 ## (I.)VIII. Beträge für den allgemeinen Lebensbedarf für kantonale Beihilfe an zu Hause Wohnende \*
 
@@ -98,32 +99,32 @@ beschliesst:
 <sup>1</sup> Die Beträge für den allgemeinen Lebensbedarf für die kantonale Beihilfe an zu Hause Wohnende gemäss § 18 EG/ELG belaufen sich auf:
 
 - a) Alleinstehende
-  -  ohne Kinder
-  -  1. und 2. Kind nach dem 11. Altersjahr je
-  -  3. und 4. Kind nach dem 11. Altersjahr je
-  -  5. und weitere Kinder nach dem 11. Altersjahr je
-  -  1. Kind vor dem 11. Altersjahr
-  -  2. Kind vor dem 11. Altersjahr
-  -  3. Kind vor dem 11. Altersjahr
-  -  4. Kind vor dem 11. Altersjahr
-  -  5. und weitere Kinder vor dem 11. Altersjahr je
+  - aa) \* ohne Kinder Fr. 21'670
+  - ab) \* 1. und 2. Kind nach dem 11. Altersjahr je Fr. 10'815
+  - ac) \* 3. und 4. Kind nach dem 11. Altersjahr je Fr. 7'210
+  - ad) \* 5. und weitere Kinder nach dem 11. Altersjahr je Fr. 3'605
+  - ae) \* 1. Kind vor dem 11. Altersjahr Fr. 7'590
+  - af) \* 2. Kind vor dem 11. Altersjahr Fr. 6'325
+  - ag) \* 3. Kind vor dem 11. Altersjahr Fr. 5'270
+  - ah) \* 4. Kind vor dem 11. Altersjahr Fr. 4'390
+  - ai) \* 5. und weitere Kinder vor dem 11. Altersjahr je Fr. 3'660
 - b) Ehepaare und eingetragene Partnerschaften
-  -  ohne Kinder
-  -  1. und 2. Kind nach dem 11. Altersjahr je
-  -  3. und 4. Kind nach dem 11. Altersjahr je
-  -  5. und weitere Kinder nach dem 11. Altersjahr je
-  -  1. Kind vor dem 11. Altersjahr
-  -  2. Kind vor dem 11. Altersjahr
-  -  3. Kind vor dem 11. Altersjahr
-  -  4. Kind vor dem 11. Altersjahr
-  -  5. und weitere Kinder vor dem 11. Altersjahr je
+  - ba) \* ohne Kinder Fr. 32'505
+  - bb) \* 1. und 2. Kind nach dem 11. Altersjahr je Fr. 10'815
+  - bc) \* 3. und 4. Kind nach dem 11. Altersjahr je Fr. 7'210
+  - bd) \* 5. und weitere Kinder nach dem 11. Altersjahr je Fr. 3'605
+  - be) \* 1. Kind vor dem 11. Altersjahr Fr. 7'590
+  - bf) \* 2. Kind vor dem 11. Altersjahr Fr. 6'325
+  - bg) \* 3. Kind vor dem 11. Altersjahr Fr. 5'270
+  - bh) \* 4. Kind vor dem 11. Altersjahr Fr. 4'390
+  - bi) \* 5. und weitere Kinder vor dem 11. Altersjahr je Fr. 3'660
 - c) \* Waisen
-  -  nach dem 11. Altersjahr
-  -  vor dem 11. Altersjahr
+  - ca) \* nach dem 11. Altersjahr Fr. 11'315
+  - cb) \* vor dem 11. Altersjahr Fr. 8'090
 
 ## (I.)IX. Pflegebeihilfe
 
-###### § 13 \* …
+###### § 13 \*…
 
 ## (I.)X. Mietzinsbeihilfe
 
@@ -173,13 +174,13 @@ beschliesst:
 
 ###### § 18 Anmeldung
 
-<sup>1</sup> Wer Anspruch auf Ergänzungsleistungen/Beihilfe erhebt, hat sich beim zuständigen Amt anzumelden und das Anmeldeformular zu unterzeichnen. Zur Anmeldung sind auch die in Art. 67 Abs. 1 AHVV[^4] genannten Personen und Stellen befugt.
+<sup>1</sup> Wer Anspruch auf Ergänzungsleistungen/Beihilfe erhebt, hat sich beim zuständigen Amt anzumelden und das Anmeldeformular zu unterzeichnen. Zur Anmeldung sind auch die in Art. 67 Abs. 1 AHVV [^4] genannten Personen und Stellen befugt.
 
 <sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
-###### § 19 \* …
+###### § 19 \*…
 
 ###### § 20 Akten
 
@@ -207,9 +208,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1990 wirksam.
 
-KB 30.12.1989
-
-# Änderungstabelle - Nach Beschluss
+Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
@@ -300,8 +299,29 @@ KB 30.12.1989
 | 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. b), bi) | geändert | KB 02.12.2022 |
 | 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. c), ca) | geändert | KB 02.12.2022 |
 | 29.11.2022 | 01.01.2023 | § 12 Abs. 1, lit. c), cb) | geändert | KB 02.12.2022 |
+| 05.11.2024 | 01.01.2025 | § 5 Abs. 2<sup>bis</sup> | eingefügt | KB 11.12.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), aa) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ab) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ac) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ad) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ae) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), af) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ag) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ah) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. a), ai) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), ba) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bb) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bc) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bd) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), be) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bf) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bg) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bh) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. b), bi) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. c), ca) | geändert | KB 09.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 12 Abs. 1, lit. c), cb) | geändert | KB 09.11.2024 |
 
-# Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
@@ -322,6 +342,7 @@ KB 30.12.1989
 | § 5 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 5 Abs. 2 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 5 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
+| § 5 Abs. 2<sup>bis</sup> | 05.11.2024 | 01.01.2025 | eingefügt | KB 11.12.2024 |
 | § 6 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 7 Abs. 2 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 8 | 18.12.2007 | 01.01.2008 | Titel geändert | - |
@@ -335,45 +356,65 @@ KB 30.12.1989
 | Titel (I.)VIII. | 20.12.2011 | 01.01.2012 | eingefügt | - |
 | § 12 Abs. 1, lit. a), aa) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), aa) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), aa) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ab) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ab) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ab) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ac) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ac) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ac) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ad) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ad) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ad) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ae) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ae) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ae) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), af) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), af) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), af) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ag) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ag) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ag) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ah) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ah) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ah) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. a), ai) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. a), ai) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. a), ai) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), ba) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), ba) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), ba) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bb) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bb) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bb) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bc) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bc) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bc) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bd) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bd) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bd) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), be) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), be) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), be) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bf) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bf) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bf) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bg) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bg) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bg) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bh) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bh) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bh) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. b), bi) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. b), bi) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. b), bi) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. c) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
 | § 12 Abs. 1, lit. c), ca) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. c), ca) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. c), ca) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 12 Abs. 1, lit. c), cb) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 12 Abs. 1, lit. c), cb) | 29.11.2022 | 01.01.2023 | geändert | KB 02.12.2022 |
+| § 12 Abs. 1, lit. c), cb) | 05.11.2024 | 01.01.2025 | geändert | KB 09.11.2024 |
 | § 13 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 14 Abs. 2, lit. b) | 04.05.1993 | 01.01.1993 | aufgehoben | - |
 | § 14 Abs. 2, lit. c) | 11.07.2006 | 10.12.2006 | geändert | - |
