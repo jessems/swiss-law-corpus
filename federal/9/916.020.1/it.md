@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Ordinanza del DEFR del 23 novembre 2005 concernente l'igiene nella produzione primaria (OIPPrim)"
 short: "OIPPrim"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-821-20230101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2005-821-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DEFR<br>concernente l’igiene nella produzione primaria
 
 (OIPPrim)
 
-del 23 novembre 2005 (Stato 1° gennaio 2023)
+del 23 novembre 2005 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
 
@@ -56,21 +56,21 @@ ordina:
 
 <sup>7</sup> Vanno adottate tutte le misure necessarie concernenti la salute degli animali, in particolare quelle che incidono sulle zoonosi.
 
-<sup>8</sup> Gli alimenti per animali e l’acqua di abbeveramento non devono alterare la salute degli animali né la qualità delle derrate alimentari da essi derivate. Possono essere utilizzati soltanto alimenti per animali puliti, ineccepibili dal profilo igienico e non guasti.
+<sup>8</sup> Gli alimenti per animali e l’acqua di abbeveramento non devono alterare la salute degli animali né la qualità delle derrate alimentari da essi derivate. Possono essere utilizzati soltanto alimenti per animali puliti, ineccepibili dal profilo igienico, non guasti e conformi alle disposizioni dell’articolo 8 e del capitolo 4 dell’ordinanza del 26 ottobre 2011 sugli alimenti per animali.[^9]
 
 ###### Art. 3 Produzione lattiera
 
-Per la produzione lattiera si applicano le prescrizioni dell’ordinanza del DFI*[^9]* del 23 novembre 2005[^10] concernente l’igiene nella produzione lattiera.
+Per la produzione lattiera si applicano le prescrizioni dell’ordinanza del DFI*[^10]* del 23 novembre 2005[^11] concernente l’igiene nella produzione lattiera.
 
 ###### Art. 4 Produzione di uova
 
 Le uova devono essere conservate nell’azienda di produzione, in un luogo pulito, asciutto e in assenza di odori estranei; devono essere protette efficacemente contro gli urti e l’irraggiamento solare.
 
-###### Art. 5 Tracciabilità e registro nella produzione vegetale[^11]
+###### Art. 5 Tracciabilità e registro nella produzione vegetale[^12]
 
 <sup>1</sup>
 
-Le aziende dedite alla produzione vegetale devono tenere a disposizione della competente autorità un registro riguardante:[^12]
+Le aziende dedite alla produzione vegetale devono tenere a disposizione della competente autorità un registro riguardante:[^13]
 
 - a. l’utilizzazione di prodotti fitosanitari e biocidi;
 - b. l’utilizzazione di sementi geneticamente modificate;
@@ -79,11 +79,11 @@ Le aziende dedite alla produzione vegetale devono tenere a disposizione della co
 
 <sup>3</sup> Esse conservano i risultati delle analisi effettuate su campioni vegetali che abbiano rilevanza per la salute umana e che le aziende ricevono nel quadro di altre disposizioni.
 
-###### Art. 6 Tracciabilità e registro nella produzione animale[^13]
+###### Art. 6 Tracciabilità e registro nella produzione animale[^14]
 
 <sup>1</sup> Le aziende dedite alla produzione animale devono essere in grado di indicare, in qualsiasi momento e sulla scorta di documenti scritti, il tipo e l’origine degli alimenti somministrati agli animali.
 
-<sup>2</sup> In caso di utilizzazione di medicamenti per uso veterinario, si applicano le disposizioni dell’ordinanza del 18 agosto 2004[^14] sui medicamenti per uso veterinario.
+<sup>2</sup> In caso di utilizzazione di medicamenti per uso veterinario, si applicano le disposizioni dell’ordinanza del 18 agosto 2004[^15] sui medicamenti per uso veterinario.
 
 <sup>3</sup> Le aziende tengono a disposizione della competente autorità i risultati di analisi effettuate su campioni e i rapporti pertinenti alle analisi effettuate su animali o prodotti di origine animale che abbiano rilevanza per la salute umana e che le aziende ricevono nel quadro di altre disposizioni.
 
@@ -94,14 +94,15 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 [^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^2]: RS 916.020
 [^3]: RS 916.307
-[^4]: Nuovo testo giusta il n. III dell’O del DEFR del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1793).
+[^4]: Nuovo testo giusta la cifra III dell’O del DEFR del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1793).
 [^5]: RS 817.022.16
-[^6]: Introdotto dal n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^6]: Introdotto dalla cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
 [^7]: RS 817.022.16
-[^8]: Introdotto dal n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
-[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^10]: RS 916.351.021.1
-[^11]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
-[^12]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
-[^13]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
-[^14]: RS 812.212.27
+[^8]: Introdotto dalla cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^9]: Nuovo testo giusta la cifra I dell’O del DEFR del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 627).
+[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^11]: RS 916.351.021.1
+[^12]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^13]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^14]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 744).
+[^15]: RS 812.212.27

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Verordnung des WBF vom 23. November 2005 über die Hygiene bei der Primärproduktion (VHyPrP)"
 short: "VHyPrP"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-821-20230101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2005-821-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des WBF<br>über die Hygiene bei der Primärproduktion
 
 (VHyPrP)
 
-vom 23. November 2005 (Stand am 1. Januar 2023)
+vom 23. November 2005 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
 
@@ -56,21 +56,21 @@ verordnet:
 
 <sup>7</sup> Es sind alle erforderlichen Massnahmen zur Tiergesundheit zu treffen, insbesondere hinsichtlich vom Tier auf den Mensch übertragbare Krankheiten.
 
-<sup>8</sup> Futtermittel und Tränkewasser dürfen weder die Gesundheit der Tiere noch die Qualität der von ihnen stammenden Lebensmittel beeinträchtigen. Es dürfen nur saubere, hygienisch einwandfreie und unverdorbene Futtermittel verfüttert werden.
+<sup>8</sup> Futtermittel und Tränkewasser dürfen weder die Gesundheit der Tiere noch die Qualität der von ihnen stammenden Lebensmittel beeinträchtigen. Es dürfen nur Futtermittel verfüttert werden, die sauber, hygienisch einwandfrei und unverdorben sind und die Vorgaben nach Artikel 8 und dem 4. Kapitel der Futtermittel-Verordnung vom 26. Oktober 2011 erfüllen.[^10]
 
 ###### Art. 3 Milchproduktion
 
-Für die Milchproduktion gelten die Vorschriften der Verordnung des EDI*[^10]* vom 23. November 2005[^11] über die Hygiene in der Milchproduktion.
+Für die Milchproduktion gelten die Vorschriften der Verordnung des EDI*[^11]* vom 23. November 2005[^12] über die Hygiene in der Milchproduktion.
 
 ###### Art. 4 Eierproduktion
 
 Eier müssen im Betrieb sauber, trocken und frei von Fremdgeruch aufbewahrt und wirksam vor Stössen und Sonnenstrahlung geschützt werden.
 
-###### Art. 5 Rückverfolgbarkeit und Register in der Pflanzenproduktion[^12]
+###### Art. 5 Rückverfolgbarkeit und Register in der Pflanzenproduktion[^13]
 
 <sup>1</sup>
 
-Die in der Pflanzenproduktion tätigen Betriebe müssen zuhanden der zuständigen Behörde Buch führen über:[^13]
+Die in der Pflanzenproduktion tätigen Betriebe müssen zuhanden der zuständigen Behörde Buch führen über:[^14]
 
 - a. die Verwendung von Pflanzenschutzmitteln und Bioziden;
 - b. die Verwendung von gentechnisch verändertem Saatgut.
@@ -79,11 +79,11 @@ Die in der Pflanzenproduktion tätigen Betriebe müssen zuhanden der zuständige
 
 <sup>3</sup> Sie müssen die Ergebnisse von Analysen von Pflanzenmaterialproben aufbewahren, die für die menschliche Gesundheit von Belang sind und die die Betriebe im Rahmen anderer Bestimmungen erhalten.
 
-###### Art. 6 Rückverfolgbarkeit und Register in der Tierproduktion[^14]
+###### Art. 6 Rückverfolgbarkeit und Register in der Tierproduktion[^15]
 
 <sup>1</sup> Die in der Tierproduktion tätigen Betriebe müssen jederzeit in der Lage sein, anhand von schriftlichen Dokumenten die Art und Herkunft der an die Tiere verfütterten Futtermittel darlegen zu können.
 
-<sup>2</sup> Für die Anwendung von Tierarzneimitteln gelten die Bestimmungen der Verordnung vom 18. August 2004[^15] über die Tierarzneimittel.
+<sup>2</sup> Für die Anwendung von Tierarzneimitteln gelten die Bestimmungen der Verordnung vom 18. August 2004[^16] über die Tierarzneimittel.
 
 <sup>3</sup> Die Betriebe müssen der zuständigen Behörde die Ergebnisse der Analyse von Tiermaterialproben oder Berichte über Untersuchungen an Tieren oder Erzeugnissen tierischen Ursprungs zur Verfügung halten, die für die menschliche Gesundheit von Belang sind und die die Betriebe im Rahmen anderer Bestimmungen erhalten*.*
 
@@ -100,9 +100,10 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 [^7]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
 [^8]: SR 817.022.16
 [^9]: Eingefügt durch Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^11]: SR 916.351.021.1
-[^12]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^10]: Fassung gemäss Ziff. I der V des WBF vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 627).
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^12]: SR 916.351.021.1
 [^13]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
 [^14]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
-[^15]: SR 812.212.27
+[^15]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 744).
+[^16]: SR 812.212.27
