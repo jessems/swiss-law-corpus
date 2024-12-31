@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/889"
 title: "Verordnung vom 11. November 2020 über den Bevölkerungsschutz (Bevölkerungsschutzverordnung, BevSV)"
 short: "BevSV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/889/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-889-20210101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/889/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-889-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Bevölkerungsschutz
 
 (Bevölkerungsschutzverordnung, BevSV)
 
-vom 11. November 2020 (Stand am 1. Januar 2021)
+vom 11. November 2020 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -747,6 +747,12 @@ Die Aufhebung und die Änderung anderer Erlasse sind in Anhang 3 geregelt.
 
 <sup>4</sup> Die Kantone und Gemeinden sind zuständig für die fristgerechte Auflösung der Wartungsverträge für ihre Sirenen.
 
+###### Art. 63a[^10] Übergangsbestimmung zur Änderung vom 13. Dezember 2024
+
+<sup>1</sup> Das BABS vergütet den Kantonen im Rahmen von Artikel 99 Absatz 1<sup>bis</sup> BZG die Aufwendungen für Betrieb und Unterhalt der stationären Sirenen. Es kann technische Vorgaben erlassen.
+
+<sup>2</sup> Die Übertragung des Eigentums an den Sirenen auf das BABS erfolgt spätestens am 31. Dezember 2028. Die Übertragung ist mit dem BABS mindestens 18 Monate vorher abzusprechen.
+
 ###### Art. 64 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2021 in Kraft.
@@ -791,7 +797,7 @@ Anhang 2
 # Dosis-Massnahmenkonzept
 
 - 1. Das Dosis-Massnahmenkonzept (DMK) bildet für die NAZ die Grundlage für die Anordnung von Sofortmassnahmen bei einer unmittelbaren Gefährdung der Bevölkerung durch ein Ereignis mit erhöhter Radioaktivität. Das Ziel der Sofortmassnahmen ist es, das gesundheitliche Risiko der Bevölkerung zu minimieren.
-- 2. Sofortmassnahmen sind zu treffen, wenn es bei einem Ereignis mit erhöhter Radioaktivität wahrscheinlich ist, dass die Referenzwerte für Notfall-Expositionssituationen für die Bevölkerung (Art. 133 der Strahlenschutzverordnung vom 26. April 2017[^10]) überschritten werden. Werden die Referenzwerte nicht überschritten, so ist die Strahlenexposition der Bevölkerung so weit als möglich und sinnvoll zu reduzieren (Art. 4 der Strahlenschutzverordnung).
+- 2. Sofortmassnahmen sind zu treffen, wenn es bei einem Ereignis mit erhöhter Radioaktivität wahrscheinlich ist, dass die Referenzwerte für Notfall-Expositionssituationen für die Bevölkerung (Art. 133 der Strahlenschutzverordnung vom 26. April 2017[^11]) überschritten werden. Werden die Referenzwerte nicht überschritten, so ist die Strahlenexposition der Bevölkerung so weit als möglich und sinnvoll zu reduzieren (Art. 4 der Strahlenschutzverordnung).
 - 3. Nach Eintritt des Ereignisses werden Sofortmassnahmen nach Tabelle 1 oder 2 angeordnet. Es werden zuerst einschneidende Massnahmen angeordnet; anschliessend können sie je nach Lage wieder gelockert werden. Die angeordneten Sofortmassnahmen werden im Sinne einer Erfolgskontrolle überprüft, mit den jeweils neusten Dosisbilanzen, Prognosen und Ereignisdaten im Rahmen des DMK korreliert und nötigenfalls den neuen Gegebenheiten angepasst.
 - 4. Überschreitet die ohne Anordnung von Schutzmassnahmen erwartete Dosis der am meisten exponierten Personen der Bevölkerung (effektive Individualdosis bzw. Schilddrüsendosis) die Schwellenwerte nach Tabelle 1, so werden die entsprechenden Sofortmassnahmen angeordnet.
 - 5. Die Bevölkerung wird informiert, wenn die Dosis von 1 mSv überschritten wird. Die Information wird mit Verhaltensempfehlungen verbunden, insbesondere zum Schutz der vulnerablen Bevölkerungsgruppen.
@@ -827,7 +833,7 @@ Tabelle 2: Sofortmassnahmen ohne Dosisschwellen
 | Ereignis Kernanlage | Schneller Störfall | Zone 1: Geschützter Aufenthalt |
 |  | Vermutete <br>Kernschmelze** | Zone 1: Vorsorgliche Evakuierung bzw. geschützter Aufenthalt und Einnahme von Jodtabletten Zone 2: Geschützter Aufenthalt und Einnahme von Jodtabletten |
 | A-Waffen-Explosion | Explosion grenznah oder in der Schweiz | Geschützter Aufenthalt in Abwindrichtung (ganze Schweiz) |
-| * Neben den hier aufgeführten Kriterien sind auch alle weiteren verfügbaren Informationen zu berücksichtigen, insbesondere Meteorologie und erste Messwerte. Sobald bessere Grundlagen vorliegen, werden die Sofortmassnahmen überprüft und bei Bedarf angepasst.** Die Zuständigkeiten für die Beurteilung richten sich nach der Notfallschutzverordnung vom 14. November 2018[^11]. |  |  |
+| * Neben den hier aufgeführten Kriterien sind auch alle weiteren verfügbaren Informationen zu berücksichtigen, insbesondere Meteorologie und erste Messwerte. Sobald bessere Grundlagen vorliegen, werden die Sofortmassnahmen überprüft und bei Bedarf angepasst.** Die Zuständigkeiten für die Beurteilung richten sich nach der Notfallschutzverordnung vom 14. November 2018[^12]. |  |  |
 
 Anhang 3
 
@@ -839,17 +845,17 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 2010[^12];
-- 2. Verordnung des VBS vom 27. Januar 2017[^13] über die Durchführung von Tests der Systeme zur Alarmierung der Bevölkerung;
-- 3. Verordnung vom 17. Oktober 2007[^14] über die Nationale Alarmzentrale;
-- 4. Verordnung vom 9. November 2011[^15] über die Koordination der Telematik der Behörden und Organisationen für Rettung und Sicherheit;
-- 5. Verordnung vom 14. Dezember 1995[^16] über den Einsatz militärischer Mittel im Rahmen des koordinierten AC Schutzes und zugunsten der Nationalen Alarmzentrale.
+- 1. Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 2010[^13];
+- 2. Verordnung des VBS vom 27. Januar 2017[^14] über die Durchführung von Tests der Systeme zur Alarmierung der Bevölkerung;
+- 3. Verordnung vom 17. Oktober 2007[^15] über die Nationale Alarmzentrale;
+- 4. Verordnung vom 9. November 2011[^16] über die Koordination der Telematik der Behörden und Organisationen für Rettung und Sicherheit;
+- 5. Verordnung vom 14. Dezember 1995[^17] über den Einsatz militärischer Mittel im Rahmen des koordinierten AC Schutzes und zugunsten der Nationalen Alarmzentrale.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^17]
+…[^18]
 
 [^1]: SR 520.1
 [^2]: SR 814.50
@@ -860,11 +866,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 732.33
 [^8]: SR 721.101
 [^9]: SR 784.10
-[^10]: SR 814.501
-[^11]: SR 732.33
-[^12]: [AS 2010 5179 5191 Art. 20 Ziff. 2, 2013 4475, 2017 605, 2018 4953 Anhang 5 Ziff. II 1]
-[^13]: [AS 2017 609]
-[^14]: [AS 2007 4953, 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2]
-[^15]: [AS 2011 5247]
-[^16]: [AS 1996 440]
-[^17]: Die Änderungen können unter AS 2020 5087 konsultiert werden.
+[^10]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 775).
+[^11]: SR 814.501
+[^12]: SR 732.33
+[^13]: [AS 2010 5179, 5191 Art. 20 Ziff. 2; 2013 4475; 2017 605; 2018 4953 Anhang 5 Ziff. II 1]
+[^14]: [AS 2017 609]
+[^15]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2; 2018 1093 Anhang 2 Ziff. II 2, 4953 Anhang 5 Ziff. II 2]
+[^16]: [AS 2011 5247]
+[^17]: [AS 1996 440]
+[^18]: Die Änderungen können unter AS 2020 5087 konsultiert werden.
