@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Federal Act of 21 June 2019 on Public Procurement (PPA)"
 short: "PPA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2020-126-20240101-en-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Public Procurement
 
 (PPA)
 
-of 21 June 2019 (Status as of 1 January 2024)
+of 21 June 2019 (Status as of 1 January 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -461,7 +461,7 @@ The following information must be published on the internet platform of the Conf
 
 <sup>3</sup> Certain companies or trademarks, patents, copyrights, designs or types, and references to a specific origin or to specific producers are not permitted as technical specifications, unless there is no other sufficiently precise or comprehensible way of describing the goods, work or services and the contracting authority includes the words "or equivalent" in the tender documentation. Equivalence has to be proven by the tenderer.
 
-<sup>4</sup> The contracting authority may stipulate technical specifications for the conservation of natural resources or the protection of the environment.
+<sup>4</sup> Where appropriate, the contracting authority shall stipulate technical specifications for the conservation of natural resources or the protection of the environment.[^12]
 
 ###### Art. 31 Bidding consortia and subcontractors
 
@@ -502,7 +502,7 @@ The following information must be published on the internet platform of the Conf
 The publication of an invitation to tender contains at least the following information:
 
 - a. name and address of the contracting authority;
-- b. type of contract and procedure and the relevant CPV[^12] classification, as well as the relevant CPC[^13] classification in the case of services;
+- b. type of contract and procedure and the relevant CPV[^13] classification, as well as the relevant CPC[^14] classification in the case of services;
 - c. description of the goods, work or services, including the type and quantity, or, if the quantity is unknown, an estimate thereof, and any options;
 - d. place and time of performance;
 - e. if applicable, a division into lots, restriction on the number of lots and admission of partial tenders;
@@ -633,8 +633,8 @@ The contracting authority may also take measures in accordance with paragraph 1 
 - d. infringed recognised professional rules or compromised their professional honour or integrity through its acts or omissions;
 - e. is insolvent;
 - f. disregard workplace health and safety regulations, terms and conditions of employment, the provisions on the equal treatment of men and women in terms of equal pay, the provisions on confidentiality and the provisions of Swiss environmental law or the international conventions for the protection of the environment designated by the Federal Council;
-- g. violated reporting or authorisation obligations under the IEA[^14];
-- h. violated the Federal Act of 19 December 1986[^15] on Unfair Competition.
+- g. violated reporting or authorisation obligations under the IEA[^15];
+- h. violated the Federal Act of 19 December 1986[^16] on Unfair Competition.
 
 ###### Art. 45 Sanctions
 
@@ -834,13 +834,13 @@ Solely the following may be contested by appeal:
 
 ###### Art. 55 Applicable law
 
-Unless otherwise provided for in this Act, the decision-making and appeals procedure is governed by the provisions of the Federal Act of 20 December 1968[^16] on Administrative Procedure (APA).
+Unless otherwise provided for in this Act, the decision-making and appeals procedure is governed by the provisions of the Federal Act of 20 December 1968[^17] on Administrative Procedure (APA).
 
 ###### Art. 56 Appeal timeframe, grounds for appeal and entitlement to appeal
 
 <sup>1</sup> Appeals must be submitted in writing with a statement of the grounds within 20 days of the decision being notified.
 
-<sup>2</sup> The provisions of the APA[^17] and the Federal Act of 17 June 2005[^18] on the Federal Supreme Court on legal holidays do not apply to the award procedures under this Act.
+<sup>2</sup> The provisions of the APA[^18] and the Federal Act of 17 June 2005[^19] on the Federal Supreme Court on legal holidays do not apply to the award procedures under this Act.
 
 <sup>3</sup> The appropriateness of a decision cannot be reviewed in appeal proceedings.
 
@@ -907,7 +907,7 @@ Award procedures initiated before this Act comes into force shall be completed i
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2021[^19]
+Commencement date: 1 January 2021[^20]
 
 Annex 1
 
@@ -949,7 +949,7 @@ The following are deemed to be goods within the scope of international treaties:
 
 ### 1.2 List of civil materials for defence, security and safety
 
-|  | Harmonized System (HS) nomenclature[^20] |
+|  | Harmonized System (HS) nomenclature[^21] |
 |---|---|
 | 1 Salt; sulphur; earths, stone; plastering materials, lime and cement | Chapter 25 |
 | 2. Ores, slag and ash | Chapter 26 |
@@ -1057,7 +1057,7 @@ The services listed below are deemed to be services within the scope of internat
 | 15. Accounting, auditing and bookkeeping services | 862 |
 | 16. Taxation services | 863 |
 | 17. Market research and public opinion polling services | 864 |
-| 18. Management consulting services and related services | 865, 866[^21] |
+| 18. Management consulting services and related services | 865, 866[^22] |
 | 19. Architectural services; engineering services and integrated engineering services, urban planning and landscape architectural services; related scientific and technical consulting services; technical testing and analysis services | 867 |
 | 20. Advertising services | 871 |
 | 21. Building-cleaning services and property management services | 874, 82201–82206 |
@@ -1074,7 +1074,7 @@ Annex 4
 
 (Art. 8 para. 4, 16 and 20 para. 1)
 
-# Threshold values[^22]
+# Threshold values[^23]
 
 ## 1 Thresholds for procurements within the scope of international treaties
 
@@ -1136,14 +1136,14 @@ Annex 6
 
 The following conventions are deemed to be ILO core conventions for the purposes of Article 12 paragraph 2:
 
-- 1. Convention No. 29 of 28 June 1930[^23] concerning Forced or Compulsory Labour
-- 2. Convention No. 87 of 9 July 1948[^24] concerning Freedom of Association and Protection of the Right to Organise
-- 3. Right to Organise and Collective Bargaining Convention No. 98 of 1 July 1949[^25]
-- 4. Convention No. 100 of 29 June 1951[^26] concerning Equal Remuneration for Men and Women Workers for Work of Equal Value
-- 5. Convention No. 105 of 25 June 1957[^27] concerning the Abolition of Forced Labour
-- 6. Convention No. 111 of 25 June 1958[^28] concerning Discrimination in Respect of Employment and Occupation
-- 7. Convention No. 138 of 26 June 1973[^29] concerning the Minimum Age for Admission to Employment
-- 8. Convention No. 182 of 17 June 1999[^30] concerning the Prohibition and Immediate Action for the Elimination of the Worst Forms of Child Labour
+- 1. Convention No. 29 of 28 June 1930[^24] concerning Forced or Compulsory Labour
+- 2. Convention No. 87 of 9 July 1948[^25] concerning Freedom of Association and Protection of the Right to Organise
+- 3. Right to Organise and Collective Bargaining Convention No. 98 of 1 July 1949[^26]
+- 4. Convention No. 100 of 29 June 1951[^27] concerning Equal Remuneration for Men and Women Workers for Work of Equal Value
+- 5. Convention No. 105 of 25 June 1957[^28] concerning the Abolition of Forced Labour
+- 6. Convention No. 111 of 25 June 1958[^29] concerning Discrimination in Respect of Employment and Occupation
+- 7. Convention No. 138 of 26 June 1973[^30] concerning the Minimum Age for Admission to Employment
+- 8. Convention No. 182 of 17 June 1999[^31] concerning the Prohibition and Immediate Action for the Elimination of the Worst Forms of Child Labour
 
 Annex 7
 
@@ -1153,13 +1153,13 @@ Annex 7
 
 I
 
-The Federal Act of 16 December 1994[^31] on Public Procurement is repealed.
+The Federal Act of 16 December 1994[^32] on Public Procurement is repealed.
 
 II
 
 The legislative instruments below are amended as follows:
 
-...[^32]
+...[^33]
 
 [^1]: SR 101
 [^2]: BBl 2017 2175
@@ -1172,24 +1172,25 @@ The legislative instruments below are amended as follows:
 [^9]: SR 783.0
 [^10]: SR 616.1
 [^11]: SR 822.41
-[^12]: CPV = Common procurement vocabulary of the European Union
-[^13]: CPC = Central product classification of the United Nations
-[^14]: SR 822.41
-[^15]: SR 241
-[^16]: SR 172.021
+[^12]: Amended by No II 1 of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^13]: CPV = Common procurement vocabulary of the European Union
+[^14]: CPC = Central product classification of the United Nations
+[^15]: SR 822.41
+[^16]: SR 241
 [^17]: SR 172.021
-[^18]: SR 173.110
-[^19]: FCD of 12 Feb. 2020.
-[^20]: International Conv. of 14 June 1983 on the Harmonized Commodity Description and Coding System (SR 0.632.11).
-[^21]: Except arbitration and conciliation services.
-[^22]: The threshold values in Swiss francs apply for the years 2024 and 2025.
-[^23]: SR 0.822.713.9
-[^24]: SR 0.822.719.7
-[^25]: SR 0.822.719.9
-[^26]: SR 0.822.720.0
-[^27]: SR 0.822.720.5
-[^28]: SR 0.822.721.1
-[^29]: SR 0.822.723.8
-[^30]: SR 0.822.728.2
-[^31]: [AS 1996 508; 1997 2465 Annex No 3; 2006 2197 Annex No 11; 2007 5635 Art. 25 No 1; 2011 5659 Annex No 1, 6515 Art. 26 No 1; 2012 3655 No I 2; 2015 773; 2017 7563 Annex No II 1; 2019 4101 Art. 1]
-[^32]: The amendments may be consulted under AS 2020 641.
+[^18]: SR 172.021
+[^19]: SR 173.110
+[^20]: FCD of 12 Feb. 2020.
+[^21]: International Conv. of 14 June 1983 on the Harmonized Commodity Description and Coding System (SR 0.632.11).
+[^22]: Except arbitration and conciliation services.
+[^23]: The threshold values in Swiss francs apply for the years 2024 and 2025.
+[^24]: SR 0.822.713.9
+[^25]: SR 0.822.719.7
+[^26]: SR 0.822.719.9
+[^27]: SR 0.822.720.0
+[^28]: SR 0.822.720.5
+[^29]: SR 0.822.721.1
+[^30]: SR 0.822.723.8
+[^31]: SR 0.822.728.2
+[^32]: [AS 1996 508; 1997 2465 Annex No 3; 2006 2197 Annex No 11; 2007 5635 Art. 25 No 1; 2011 5659 Annex No 1, 6515 Art. 26 No 1; 2012 3655 No I 2; 2015 773; 2017 7563 Annex No II 1; 2019 4101 Art. 1]
+[^33]: The amendments may be consulted under AS 2020 641.
