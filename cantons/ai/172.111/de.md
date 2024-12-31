@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/243884/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 1. August 2023)
+vom 3. April 2001 (Stand 1. Januar 2025)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -437,13 +437,13 @@ Weitere Aufgaben:
 a)
 b)
 c) *
-d)
+d) *
 e)
 
 Landwasserversorgung
 Wildkirchli-Stiftung
 …
-Bieneninspektorat
+…
 Sanierung der Wohnverhältnisse im Berggebiet
 
 Art. 8 *
@@ -465,7 +465,7 @@ b)
 c)
 d)
 e)
-f)
+f) *
 g) *
 
 6
@@ -492,12 +492,31 @@ Einigungsstelle
 Grenzkommission
 Schlichtungsstelle Gleichstellung von Frau und Mann
 Tripartite Kommission
-Erbschaftsbehörden
+…
 Lenkungsgruppe Neue Regionalpolitik
 
 Kanton Appenzell Innerrhoden
+
+172.111
+
+Für das Grundbuchwesen ist das Grundbuch- und Erbschaftsamt, Abteilung Grundbuch, zuständig, für das Erbschaftswesen das Grundbuch- und
+Erbschaftsamt, Abteilung Erbschaft, für das Betreibungs- und Konkurswesen
+das Betreibungs- und Konkursamt. *
+3
+
 Art. 9 *
 1
+
+Amtsstellen: *
+
+a)
+b)
+c) *
+d)
+e)
+f)
+g) *
+2
 
 Sekretariat
 Rechtsdienst
@@ -515,19 +534,6 @@ c) *
 3
 
 Ratskanzlei
-
-Amtsstellen: *
-
-a)
-b)
-c) *
-d)
-e)
-f)
-g) *
-2
-
-172.111
 
 Schlichtungsstelle für Mietverhältnisse
 ...
@@ -1464,6 +1470,36 @@ geändert
 
 2023-13
 
+26.09.2023
+
+01.06.2024
+
+Art. 8 Abs. 2, f)
+
+aufgehoben
+
+2025-16
+
+26.09.2023
+
+01.06.2024
+
+Art. 8 Abs. 3
+
+eingefügt
+
+2025-16
+
+04.02.2025
+
+01.01.2025
+
+Art. 7 Abs. 3, d)
+
+aufgehoben
+
+2025-7
+
 10
 
 172.111
@@ -2222,6 +2258,16 @@ aufgehoben
 
 2020-17
 
+Art. 7 Abs. 3, d)
+
+04.02.2025
+
+01.01.2025
+
+aufgehoben
+
+2025-7
+
 Art. 8
 
 03.05.2011
@@ -2252,6 +2298,16 @@ geändert
 
 2021-7
 
+Art. 8 Abs. 2, f)
+
+26.09.2023
+
+01.06.2024
+
+aufgehoben
+
+2025-16
+
 Art. 8 Abs. 2, g)
 
 23.06.2020
@@ -2261,6 +2317,16 @@ Art. 8 Abs. 2, g)
 eingefügt
 
 2020-17
+
+Art. 8 Abs. 3
+
+26.09.2023
+
+01.06.2024
+
+eingefügt
+
+2025-16
 
 Art. 9
 
