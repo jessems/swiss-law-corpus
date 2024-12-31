@@ -3,683 +3,342 @@ jurisdiction: "VS"
 number: "221.608"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/244937/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.608/versions/3468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34652"
-format: "pdf"
+format: "lexwork"
 ---
 
 221.608
 
-Beschluss
-über den Erlass eines Normalarbeitsvertrags
-für die Landwirtschaft
-vom 24.04.2024 (Stand 01.03.2024)
+Beschluss<br>über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft
+
+vom 24.04.2024 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 359 bis 360 des Obligationenrechts vom 30. März
-1911 (OR);
-eingesehen Artikel 31 des Kantonalen Arbeitsgesetzes vom 12. Mai 2016
-(kArG);
+
+eingesehen die Artikel 359 bis 360 des Obligationenrechts vom 30. März 1911 (OR);
+
+eingesehen Artikel 31 des Kantonalen Arbeitsgesetzes vom 12. Mai 2016 (kArG);
+
 eingesehen die Anhörung der Sozialpartner;
-eingesehen die Veröffentlichung des Beschlussentwurfs über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft im Amtsblatt des Kantons
-Wallis Nummer RE-VS15-0000000592 vom 2. April 2024;
+
+eingesehen die Veröffentlichung des Beschlussentwurfs über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft im Amtsblatt des Kantons Wallis Nummer RE-VS15-0000000592 vom 2. April 2024;
+
 auf Antrag des für das Sozialwesen zuständigen Departements,
+
 beschliesst:
 
-1 Geltungsbereich und Wirkungen
-Art. 1
-
-Geltungsbereich
+# 1 Geltungsbereich und Wirkungen
 
-Der vorliegende Normalarbeitsvertrag regelt die Arbeitsverhältnisse zwischen Arbeitgebern und Arbeitnehmenden in landwirtschaftlichen Betrieben
-des Kantons Wallis.
-1
+###### Art. 1 Geltungsbereich
 
-Als landwirtschaftliche Betriebe gelten Unternehmen jeglicher Rechtsnatur,
-in denen haupt- oder nebenberuflich Wiesen- und Ackerbau, Obst-, Wein-,
-Gemüse- und Beerenbau sowie Zucht- und Nutztierhaltung, Geflügel- und
-Bienenzucht betrieben werden.
-2
+<sup>1</sup> Der vorliegende Normalarbeitsvertrag regelt die Arbeitsverhältnisse zwischen Arbeitgebern und Arbeitnehmenden in landwirtschaftlichen Betrieben des Kantons Wallis.
 
-Als Arbeitnehmende gelten alle Personen, die ständig oder vorübergehend
-gegen Entgelt landwirtschaftliche Arbeiten in einem landwirtschaftlichen
-Betrieb im Sinne von Absatz 2 verrichten.
-3
+<sup>2</sup> Als landwirtschaftliche Betriebe gelten Unternehmen jeglicher Rechtsnatur, in denen haupt- oder nebenberuflich Wiesen- und Ackerbau, Obst-, Wein-, Gemüse- und Beerenbau sowie Zucht- und Nutztierhaltung, Geflügel- und Bienenzucht betrieben werden.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Als Arbeitnehmende gelten alle Personen, die ständig oder vorübergehend gegen Entgelt landwirtschaftliche Arbeiten in einem landwirtschaftlichen Betrieb im Sinne von Absatz 2 verrichten.
 
-1
+<sup>4</sup> Vom Geltungsbereich dieses Normalarbeitsvertrages ausgenommen sind:
 
-221.608
-4
+- a) Käser;
+- b) Kellereiangestellte;
+- c) Alparbeiter;
+- d) Lehrlinge, die an einen Vertrag nach dem Bundesgesetz über die Berufsbildung gebunden sind;
+- e) Arbeitnehmende, die im Rahmen ihrer Ausbildung ein Praktikum absolvieren müssen;
+- f) Arbeitnehmende, die ein auf höchstens 2 Wochen begrenztes Praktikum absolvieren, um einen Beruf kennenzulernen;
+- g) Arbeitnehmende, die eine von der Arbeitslosenversicherung (AVIG) oder vom Kanton Wallis finanzierte Massnahme zur Erleichterung der beruflichen Wiedereingliederung in den Arbeitsmarkt erhalten (z. B. GETAC-Praktikum), mit Ausnahme derjenigen, die Einarbeitungszuschüsse (EAZ) erhalten.
 
-Vom Geltungsbereich dieses Normalarbeitsvertrages ausgenommen sind:
+###### Art. 2 Wirkungen
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Der vorliegende Normalarbeitsvertrag entspricht dem Willen der Vertragsparteien, es sei denn, sie weichen durch eine schriftliche Vereinbarung im Rahmen der Bestimmungen der Artikel 361 und 362 des Obligationenrechts (OR) davon ab.
 
-Käser;
-Kellereiangestellte;
-Alparbeiter;
-Lehrlinge, die an einen Vertrag nach dem Bundesgesetz über die
-Berufsbildung gebunden sind;
-Arbeitnehmende, die im Rahmen ihrer Ausbildung ein Praktikum absolvieren müssen;
-Arbeitnehmende, die ein auf höchstens 2 Wochen begrenztes Praktikum absolvieren, um einen Beruf kennenzulernen;
-Arbeitnehmende, die eine von der Arbeitslosenversicherung (AVIG)
-oder vom Kanton Wallis finanzierte Massnahme zur Erleichterung der
-beruflichen Wiedereingliederung in den Arbeitsmarkt erhalten (z. B.
-GETAC-Praktikum), mit Ausnahme derjenigen, die Einarbeitungszuschüsse (EAZ) erhalten.
+# 2 Allgemeine Bestimmungen
 
-Art. 2
+###### Art. 3 Allgemeine Pflichten des Arbeitnehmenden
 
-Wirkungen
+<sup>1</sup> Der Arbeitnehmende hat die ihm übertragene Arbeit sorgfältig auszuführen und die berechtigten Interessen des Arbeitgebers in guten Treuen zu wahren (Art. 321a Abs. 1 OR).
 
-Der vorliegende Normalarbeitsvertrag entspricht dem Willen der Vertragsparteien, es sei denn, sie weichen durch eine schriftliche Vereinbarung im
-Rahmen der Bestimmungen der Artikel 361 und 362 des Obligationenrechts
-(OR) davon ab.
-1
+<sup>2</sup> Er hat Maschinen, Arbeitsgeräte, technische Einrichtungen und Anlagen sowie Fahrzeuge des Arbeitgebers fachgerecht zu bedienen und diese sowie das Material, das ihm zur Ausführung der Arbeit zur Verfügung gestellt wird, sorgfältig zu behandeln (Art. 321a Abs. 2 OR).
 
-2 Allgemeine Bestimmungen
-Art. 3
+<sup>3</sup> Der Arbeitnehmende hat die allgemeinen Anordnungen des Arbeitgebers und die ihm erteilten besonderen Weisungen nach Treu und Glauben zu befolgen (Art. 321d Abs. 2 OR).
 
-Allgemeine Pflichten des Arbeitnehmenden
+<sup>4</sup> Der Arbeitnehmende ist für den Schaden verantwortlich, den er absichtlich oder fahrlässig dem Arbeitgeber zufügt. Das Mass der Sorgfalt für die der Arbeitnehmende einzustehen hat, bestimmt sich nach dem einzelnen Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrades oder der Fachkenntnisse, die zu der Arbeit verlangt werden, sowie der Fähigkeiten und Eigenschaften des Arbeitnehmenden, die der Arbeitgeber gekannt hat oder hätte kennen sollen (Art. 321e OR).
 
-Der Arbeitnehmende hat die ihm übertragene Arbeit sorgfältig auszuführen
-und die berechtigten Interessen des Arbeitgebers in guten Treuen zu wahren (Art. 321a Abs. 1 OR).
-1
+<sup>5</sup> Der Ersatz des verursachten Schadens muss unverzüglich nach Feststellung des Schadens verlangt werden.
 
-Er hat Maschinen, Arbeitsgeräte, technische Einrichtungen und Anlagen
-sowie Fahrzeuge des Arbeitgebers fachgerecht zu bedienen und diese sowie das Material, das ihm zur Ausführung der Arbeit zur Verfügung gestellt
-wird, sorgfältig zu behandeln (Art. 321a Abs. 2 OR).
-2
+###### Art. 4 Allgemeine Pflichten des Arbeitgebers
 
-Der Arbeitnehmende hat die allgemeinen Anordnungen des Arbeitgebers
-und die ihm erteilten besonderen Weisungen nach Treu und Glauben zu befolgen (Art. 321d Abs. 2 OR).
-3
+<sup>1</sup> Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmenden zu achten und zu schützen, auf dessen Gesundheit gebührend Rücksicht zu nehmen und für die Wahrung der Sittlichkeit zu sorgen. Insbesondere hat er dafür zu sorgen, dass die Arbeitnehmenden nicht sexuell belästigt und gegebenenfalls wegen solcher Handlungen benachteiligt werden (Art. 328 Abs. 1 OR).
 
-2
+<sup>2</sup> Er hat zum Schutz von Leben und Gesundheit der Arbeitnehmenden die Massnahmen zu treffen, die nach der Erfahrung geboten, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes oder Haushaltes angemessen sind, soweit es mit Rücksicht auf das einzelne Arbeitsverhältnis und die Natur der Arbeitsleistung billigerweise zugemutet werden kann (Art. 328 Abs. 2 OR).
 
-221.608
-Der Arbeitnehmende ist für den Schaden verantwortlich, den er absichtlich
-oder fahrlässig dem Arbeitgeber zufügt. Das Mass der Sorgfalt für die der
-Arbeitnehmende einzustehen hat, bestimmt sich nach dem einzelnen
-Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrades oder der Fachkenntnisse, die zu der Arbeit verlangt werden, sowie
-der Fähigkeiten und Eigenschaften des Arbeitnehmenden, die der Arbeitgeber gekannt hat oder hätte kennen sollen (Art. 321e OR).
-4
+###### Art. 5 Verhütung von Unfällen
 
-Der Ersatz des verursachten Schadens muss unverzüglich nach Feststellung des Schadens verlangt werden.
-5
+<sup>1</sup> Die Unternehmen haben die zweckdienlichen Massnahmen zur Gewährleistung der Sicherheit der Arbeitnehmenden gemäss dem Bundesgesetz über die Unfallversicherung (UVG) und seiner Verordnung über die Unfallverhütung (VUV) sowie den Richtlinien der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS) zu treffen.
 
-Art. 4
+<sup>2</sup> Alle vorgeschriebenen Präventionsmassnahmen sind anzuwenden. Die Arbeitnehmenden sind verpflichtet, den Vorgesetzten festgestellte Mängel an Material und Einrichtungen zu melden.
 
-Allgemeine Pflichten des Arbeitgebers
+# 3 Beginn und Ende des Arbeitsvertrages
 
-Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmenden zu achten und zu schützen, auf dessen Gesundheit gebührend
-Rücksicht zu nehmen und für die Wahrung der Sittlichkeit zu sorgen. Insbesondere hat er dafür zu sorgen, dass die Arbeitnehmenden nicht sexuell belästigt und gegebenenfalls wegen solcher Handlungen benachteiligt werden
-(Art. 328 Abs. 1 OR).
-1
+###### Art. 6 Probezeit
 
-Er hat zum Schutz von Leben und Gesundheit der Arbeitnehmenden die
-Massnahmen zu treffen, die nach der Erfahrung geboten, nach dem Stand
-der Technik anwendbar und den Verhältnissen des Betriebes oder Haushaltes angemessen sind, soweit es mit Rücksicht auf das einzelne Arbeitsverhältnis und die Natur der Arbeitsleistung billigerweise zugemutet werden
-kann (Art. 328 Abs. 2 OR).
-2
+<sup>1</sup> Der 1. Monat des Arbeitsverhältnisses gilt als Probezeit.
 
-Art. 5
+<sup>2</sup> Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht, erfolgt eine entsprechende Verlängerung der Probezeit.
 
-Verhütung von Unfällen
+###### Art. 7 Kündigungsfristen
 
-Die Unternehmen haben die zweckdienlichen Massnahmen zur Gewährleistung der Sicherheit der Arbeitnehmenden gemäss dem Bundesgesetz
-über die Unfallversicherung (UVG) und seiner Verordnung über die Unfallverhütung (VUV) sowie den Richtlinien der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS) zu treffen.
-1
+<sup>1</sup> Jede Partei kann das Arbeitsverhältnis kündigen:
 
-Alle vorgeschriebenen Präventionsmassnahmen sind anzuwenden. Die
-Arbeitnehmenden sind verpflichtet, den Vorgesetzten festgestellte Mängel
-an Material und Einrichtungen zu melden.
-2
+- a) während der Probezeit jederzeit mit einer Frist von 7 Tagen;
+- b) nach Ablauf der Probezeit und bis zum Ende des 1. Dienstjahres mit einer Frist von einem Monat auf das Ende eines Monats;
+- c) ab dem 2. Dienstjahr mit einer Frist von 2 Monaten auf das Ende eines Monats;
+- d) ab dem 10. Dienstjahr mit einer Frist von 3 Monaten auf das Ende eines Monats.
 
-3
+<sup>2</sup> Die oben erwähnten Kündigungsfristen gelten auch für befristete Verträge mit Maximaldauer.
 
-221.608
-3 Beginn und Ende des Arbeitsvertrages
-Art. 6
-1
+<sup>3</sup> Nach erfolgter Kündigung ist dem Arbeitnehmenden die für das Aufsuchen einer anderen Arbeitsstelle und gegebenenfalls anderen Unterkunft erforderliche freie Zeit zu gewähren.
 
-Probezeit
+<sup>4</sup> Vorbehalten bleibt die fristlose Kündigung aus wichtigen Gründen im Sinne von Art. 337 bis 337d OR.
 
-Der 1. Monat des Arbeitsverhältnisses gilt als Probezeit.
+<sup>5</sup> Wenn mit dem Arbeitsverhältnis eine Wohnung zur Verfügung gestellt wird, endet das Recht, diese zu nutzen, gleichzeitig mit dem Arbeitsverhältnis. Das Arbeitsrecht hat Vorrang vor dem Mietrecht. Wurde das Arbeitsverhältnis auf unbestimmte Zeit vereinbart, müssen die Kündigungsfristen nach Artikel 266a fortfolgende OR eingehalten werden.
 
-Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder
-Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht, erfolgt eine entsprechende Verlängerung der Probezeit.
-2
+###### Art. 8 Kündigung zur Unzeit
 
-Art. 7
-1
+<sup>1</sup> Während eines Militär- oder Zivilschutzdienstes, einer Arbeitsunfähigkeit infolge von Krankheit, Unfall, Schwangerschaft oder Niederkunft kann der Arbeitgeber den Arbeitsvertrag nur im Rahmen von Artikel 336c OR kündigen.
 
-Kündigungsfristen
+<sup>2</sup> Wenn der Arbeitnehmende während der Kündigungsfrist erkrankt, wird die Kündigungsfrist im Sinne von Artikel 336c Absatz 2 OR im 1. Dienstjahr während höchstens 30 Tagen, ab dem 2. bis und mit 5. Dienstjahr während 90 Tagen und ab dem 6. Dienstjahr während 180 Tagen ausgesetzt. Fällt der Termin, an dem das Arbeitsverhältnis beendet werden soll, nicht mit dem Ende der Kündigungsfrist zusammen, die wieder zu laufen begonnen hat, wird diese Frist bis zum Ende des Monats verlängert (Art. 336c Abs. 3 OR).
 
-Jede Partei kann das Arbeitsverhältnis kündigen:
+<sup>3</sup> Soweit dieser Normalarbeitsvertrag nichts anderes vorsieht, gelten die gesetzlichen Vorschriften über den Kündigungsschutz, insbesondere:
 
-a)
-b)
-c)
-d)
+- a) Artikel 336 fortfolgende OR über die missbräuchliche Kündigung;
+- b) Artikel 336d OR über die Kündigung zur Unzeit durch den Arbeitnehmenden;
+- c) Artikel 337c und 337d OR über die Folgen einer ungerechtfertigten Kündigung, eines ungerechtfertigten Nichtantritts oder Verlassen der Arbeitsstelle.
 
-während der Probezeit jederzeit mit einer Frist von 7 Tagen;
-nach Ablauf der Probezeit und bis zum Ende des 1. Dienstjahres mit
-einer Frist von einem Monat auf das Ende eines Monats;
-ab dem 2. Dienstjahr mit einer Frist von 2 Monaten auf das Ende eines
-Monats;
-ab dem 10. Dienstjahr mit einer Frist von 3 Monaten auf das Ende eines Monats.
+# 4 Arbeits- und Ruhezeiten
 
-Die oben erwähnten Kündigungsfristen gelten auch für befristete Verträge
-mit Maximaldauer.
-2
+###### Art. 9 Arbeitszeiten
 
-Nach erfolgter Kündigung ist dem Arbeitnehmenden die für das Aufsuchen
-einer anderen Arbeitsstelle und gegebenenfalls anderen Unterkunft erforderliche freie Zeit zu gewähren.
-3
+<sup>1</sup> Die wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 48 Stunden. Sie beträgt 53 Stunden und 45 Minuten für Arbeitnehmende, die hauptsächlich mit der Aufsicht des Viehs beschäftigt sind, und 55 Stunden für Arbeitsverträge die nicht länger als 4 Monate pro Jahr dauern.
 
-Vorbehalten bleibt die fristlose Kündigung aus wichtigen Gründen im Sinne
-von Art. 337 bis 337d OR.
-4
+<sup>2</sup> Die Arbeitsstunden auf der Alp werden für den Jahresdurchschnitt nicht berücksichtigt.
 
-Wenn mit dem Arbeitsverhältnis eine Wohnung zur Verfügung gestellt wird,
-endet das Recht, diese zu nutzen, gleichzeitig mit dem Arbeitsverhältnis.
-Das Arbeitsrecht hat Vorrang vor dem Mietrecht. Wurde das Arbeitsverhältnis auf unbestimmte Zeit vereinbart, müssen die Kündigungsfristen nach Artikel 266a fortfolgende OR eingehalten werden.
-5
+<sup>3</sup> Die tägliche Arbeitszeit beträgt vom 1. Mai bis 30. September 10 Stunden, in den übrigen Monaten 9 Stunden, einschliesslich der üblichen Pausen am Morgen und am Nachmittag von je 15 Minuten.
 
-Art. 8
+<sup>4</sup> Es ist eine Mittagspause von einer Stunde, die nicht als Arbeitszeit gilt, zu gewähren.
 
-Kündigung zur Unzeit
+<sup>5</sup> Die tägliche Ruhezeit beträgt für Jugendliche unter 18 Jahren mindestens 10 Stunden und für die übrigen Arbeitnehmenden mindestens 9 Stunden.
 
-Während eines Militär- oder Zivilschutzdienstes, einer Arbeitsunfähigkeit infolge von Krankheit, Unfall, Schwangerschaft oder Niederkunft kann der
-Arbeitgeber den Arbeitsvertrag nur im Rahmen von Artikel 336c OR kündigen.
-1
+<sup>6</sup> In der Arbeitszeit nicht inbegriffen ist der Weg vom Wohnsitz zum Sitz des Betriebes oder zum landwirtschaftlichen Betrieb. Dagegen ist der Weg zwischen dem letzteren und dem Arbeitsort in die Arbeitszeit einzubeziehen.
 
-4
+<sup>7</sup> Der Arbeitgeber führt eine schriftliche Aufzeichnung der geleisteten Stunden (einschliesslich der Überstunden) und lässt diese monatlich vom Arbeitnehmenden unterschreiben. Andernfalls dient die vom Arbeitnehmenden erstellte Stundenaufzeichnung im Streitfall als Beweismittel.
 
-221.608
-Wenn der Arbeitnehmende während der Kündigungsfrist erkrankt, wird die
-Kündigungsfrist im Sinne von Artikel 336c Absatz 2 OR im 1. Dienstjahr
-während höchstens 30 Tagen, ab dem 2. bis und mit 5. Dienstjahr während
-90 Tagen und ab dem 6. Dienstjahr während 180 Tagen ausgesetzt. Fällt
-der Termin, an dem das Arbeitsverhältnis beendet werden soll, nicht mit
-dem Ende der Kündigungsfrist zusammen, die wieder zu laufen begonnen
-hat, wird diese Frist bis zum Ende des Monats verlängert (Art. 336c Abs. 3
-OR).
-2
+###### Art. 10 Überstunden
 
-Soweit dieser Normalarbeitsvertrag nichts anderes vorsieht, gelten die gesetzlichen Vorschriften über den Kündigungsschutz, insbesondere:
-3
+<sup>1</sup> Auf Verlangen des Arbeitgebers hat der Arbeitnehmende Überstunden zu leisten, sofern er sie zu leisten vermag und sie nach Treu und Glauben zumutbar sind.
 
-a)
-b)
-c)
+<sup>2</sup> Der Arbeitgeber kann mit Zustimmung des Arbeitnehmenden die Überstunden, die den Jahresdurchschnitt überschreiten, durch Freizeit von mindestens gleicher Dauer ausgleichen. Überstunden, die nicht bis zum 31. März des folgenden Jahres ausgeglichen werden, sind mit einem Zuschlag von 25 Prozent zu entlohnen.
 
-Artikel 336 fortfolgende OR über die missbräuchliche Kündigung;
-Artikel 336d OR über die Kündigung zur Unzeit durch den Arbeitnehmenden;
-Artikel 337c und 337d OR über die Folgen einer ungerechtfertigten
-Kündigung, eines ungerechtfertigten Nichtantritts oder Verlassen der
-Arbeitsstelle.
+<sup>3</sup> Für Arbeitnehmende mit einem Arbeitsvertrag bis zu 4 Monaten im Jahr ist der Zuschlag von 25 Prozent erst ab der 56. Wochenstunde geschuldet, dies ohne Berücksichtigung des Jahresdurchschnitts.
 
-4 Arbeits- und Ruhezeiten
-Art. 9
+###### Art. 11 Schwangere
 
-Arbeitszeiten
+<sup>1</sup> Schwangere können sich jederzeit auf einfache Anzeige hin von der Arbeit freistellen lassen.
 
-Die wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 48 Stunden. Sie
-beträgt 53 Stunden und 45 Minuten für Arbeitnehmende, die hauptsächlich
-mit der Aufsicht des Viehs beschäftigt sind, und 55 Stunden für Arbeitsverträge die nicht länger als 4 Monate pro Jahr dauern.
-1
+<sup>2</sup> Sie dürfen ihre Arbeit erst 8 Wochen nach der Niederkunft wiederaufnehmen. Nach Ablauf von 8 Wochen nach der Niederkunft dürfen stillende Mütter nur mit deren Einverständnis beschäftigt werden. Der Arbeitgeber hat ihnen die zum Stillen erforderliche Zeit zu gewähren.
 
-Die Arbeitsstunden auf der Alp werden für den Jahresdurchschnitt nicht berücksichtigt.
-2
+###### Art. 12 Wöchentliche Ruhezeiten
 
-Die tägliche Arbeitszeit beträgt vom 1. Mai bis 30. September 10 Stunden,
-in den übrigen Monaten 9 Stunden, einschliesslich der üblichen Pausen am
-Morgen und am Nachmittag von je 15 Minuten.
-3
+<sup>1</sup> Die Arbeitnehmenden haben Anspruch auf eineinhalb freie Tage pro Woche, mit Ausnahme derer, die ausschliesslich mit Erntearbeiten beschäftigt sind.
 
-Es ist eine Mittagspause von einer Stunde, die nicht als Arbeitszeit gilt, zu
-gewähren.
-4
+<sup>2</sup> Arbeitnehmende, die nicht gewöhnlich mit der Pflege oder dem Hüten von Vieh beschäftigt sind, haben in der Regel an allen Sonn- und Feiertagen frei.
 
-Die tägliche Ruhezeit beträgt für Jugendliche unter 18 Jahren mindestens
-10 Stunden und für die übrigen Arbeitnehmenden mindestens 9 Stunden.
-5
+<sup>3</sup> An einem zugesprochenen freien Halbtag darf die Arbeitszeit von 5 Stunden nicht überschritten werden.
 
-In der Arbeitszeit nicht inbegriffen ist der Weg vom Wohnsitz zum Sitz des
-Betriebes oder zum landwirtschaftlichen Betrieb. Dagegen ist der Weg zwischen dem letzteren und dem Arbeitsort in die Arbeitszeit einzubeziehen.
-6
+<sup>4</sup> Arbeitnehmende, die an Sonn- und Feiertagen Vieh hüten, müssen an diesen Tagen über eine Freizeit von mindestens 7 aufeinanderfolgenden Stunden zwischen 9.00 Uhr und 16.00 Uhr verfügen. Für diese Arbeitnehmenden entspricht diese Freizeit einem halben freien Tag. Die Arbeitszeit darf an diesen halben Ruhetagen 6 Stunden nicht überschreiten.
 
-5
+<sup>5</sup> Bei Arbeitnehmenden die Vieh hüten, muss einmal pro Monat die wöchentliche Ruhezeit von 24 aufeinanderfolgenden Stunden auf einen Sonn- oder Feiertag fallen.
 
-221.608
-Der Arbeitgeber führt eine schriftliche Aufzeichnung der geleisteten Stunden (einschliesslich der Überstunden) und lässt diese monatlich vom Arbeitnehmenden unterschreiben. Andernfalls dient die vom Arbeitnehmenden erstellte Stundenaufzeichnung im Streitfall als Beweismittel.
-7
+# 5 Verpflegung und Unterkunft
 
-Art. 10
+###### Art. 13
 
-Überstunden
+<sup>1</sup> Der Anspruch auf Unterkunft und/oder Verpflegung wird zwischen Arbeitgebern und Arbeitnehmenden zu Beginn des Arbeitsverhältnisses frei vereinbart.
 
-Auf Verlangen des Arbeitgebers hat der Arbeitnehmende Überstunden zu
-leisten, sofern er sie zu leisten vermag und sie nach Treu und Glauben zumutbar sind.
-1
+<sup>2</sup> Alle Arbeitgeber, die ihren Arbeitnehmenden Unterkunft mit oder ohne Verpflegung gewähren, sind verpflichtet, diesen angemessene und saubere Räumlichkeiten sowie gegebenenfalls eine in quantitativer sowie qualitativer Hinsicht adäquate Verpflegung anzubieten.
 
-Der Arbeitgeber kann mit Zustimmung des Arbeitnehmenden die Überstunden, die den Jahresdurchschnitt überschreiten, durch Freizeit von mindestens gleicher Dauer ausgleichen. Überstunden, die nicht bis zum 31. März
-des folgenden Jahres ausgeglichen werden, sind mit einem Zuschlag von 25
-Prozent zu entlohnen.
-2
+# 6 Ferien und bezahlte freie Tage
 
-Für Arbeitnehmende mit einem Arbeitsvertrag bis zu 4 Monaten im Jahr ist
-der Zuschlag von 25 Prozent erst ab der 56. Wochenstunde geschuldet, dies
-ohne Berücksichtigung des Jahresdurchschnitts.
-3
+###### Art. 14
 
-Art. 11
+<sup>1</sup> Der Anspruch auf Ferien beträgt 4 Wochen pro Jahr.
 
-Schwangere
+<sup>2</sup> Jugendliche Arbeitnehmende bis zum vollendeten 20. Altersjahr sowie Arbeitnehmende ab dem vollendeten 50. Altersjahr haben Anspruch auf 5 Wochen Ferien pro Jahr.
 
-Schwangere können sich jederzeit auf einfache Anzeige hin von der Arbeit
-freistellen lassen.
-1
+<sup>3</sup> Die Ferienentschädigung beträgt 8,33 Prozent des Bruttolohnes bei einem Ferienanspruch von 4 Wochen und 10,64 Prozent bei einem Ferienanspruch von 5 Wochen.
 
-Sie dürfen ihre Arbeit erst 8 Wochen nach der Niederkunft wiederaufnehmen. Nach Ablauf von 8 Wochen nach der Niederkunft dürfen stillende Mütter nur mit deren Einverständnis beschäftigt werden. Der Arbeitgeber hat ihnen die zum Stillen erforderliche Zeit zu gewähren.
-2
+<sup>4</sup> Freie Tage, die der Arbeitgeber gemäss Artikel 16 dieses Normalarbeitsvertrages zu bezahlen hat, zählen nicht als Ferien.
 
-Art. 12
+<sup>5</sup> Bei einer Beschäftigungsdauer von weniger als einem Jahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses gewährt.
 
-Wöchentliche Ruhezeiten
+<sup>6</sup> Der Lohn während der Ferien muss dem vollen Lohn während der Arbeitszeit entsprechen. Er umfasst den Naturallohn und eine den AHV-Normen entsprechende Unterhaltsentschädigung, sofern der Arbeitgeber diese Entschädigung leistet.
 
-Die Arbeitnehmenden haben Anspruch auf eineinhalb freie Tage pro Woche, mit Ausnahme derer, die ausschliesslich mit Erntearbeiten beschäftigt
-sind.
-1
+<sup>7</sup> Ist der Arbeitnehmende durch sein Verschulden während eines Dienstjahres insgesamt um mehr als einen Monat an der Arbeitsleistung verhindert, so kann der Arbeitgeber die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel kürzen (Art. 329b Abs. 1 OR).
 
-Arbeitnehmende, die nicht gewöhnlich mit der Pflege oder dem Hüten von
-Vieh beschäftigt sind, haben in der Regel an allen Sonn- und Feiertagen frei.
-2
+<sup>8</sup> Beträgt die Verhinderung insgesamt nicht mehr als einen Monat im Dienstjahr und ist sie durch Gründe, die in der Person des Arbeitnehmenden liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, Ausübung eines öffentlichen Amtes oder Jugendurlaub, ohne Verschulden des Arbeitnehmenden verursacht, so dürfen die Ferien vom Arbeitgeber nicht gekürzt werden (Art. 329b Abs. 2 OR). Ab dem 2. vollen Monat der Arbeitsunfähigkeit kann der Ferienanspruch hingegen für jeden vollen Monat der Abwesenheit um einen Zwölftel gekürzt werden.
 
-An einem zugesprochenen freien Halbtag darf die Arbeitszeit von 5 Stunden nicht überschritten werden.
-3
+<sup>9</sup> Der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die Wünsche des Arbeitnehmenden soweit Rücksicht als dies mit den Interessen des Betriebes oder des Haushaltes vereinbar ist (Art. 329c Abs. 2 OR).
 
-6
+###### Art. 15 Feiertage
 
-221.608
-Arbeitnehmende, die an Sonn- und Feiertagen Vieh hüten, müssen an diesen Tagen über eine Freizeit von mindestens 7 aufeinanderfolgenden Stunden zwischen 9.00 Uhr und 16.00 Uhr verfügen. Für diese Arbeitnehmenden
-entspricht diese Freizeit einem halben freien Tag. Die Arbeitszeit darf an diesen halben Ruhetagen 6 Stunden nicht überschreiten.
-4
+<sup>1</sup> Folgende gesetzliche Feiertage werden im monatlichen Stundendurchschnitt bezahlt (ausser wenn sie auf einen Sonntag fallen): Neujahr (1. Januar), Josefstag (19. März), Auffahrt, Fronleichnam, Nationalfeiertag (1. August), Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember) und Weihnachten (25. Dezember).
 
-Bei Arbeitnehmenden die Vieh hüten, muss einmal pro Monat die wöchentliche Ruhezeit von 24 aufeinanderfolgenden Stunden auf einen Sonn- oder
-Feiertag fallen.
-5
+###### Art. 16 Freie Tage
 
-5 Verpflegung und Unterkunft
-Art. 13
-Der Anspruch auf Unterkunft und/oder Verpflegung wird zwischen Arbeitgebern und Arbeitnehmenden zu Beginn des Arbeitsverhältnisses frei vereinbart.
-1
+<sup>1</sup> Der Arbeitnehmende hat Anspruch auf folgende bezahlte freie Tage:
 
-Alle Arbeitgeber, die ihren Arbeitnehmenden Unterkunft mit oder ohne Verpflegung gewähren, sind verpflichtet, diesen angemessene und saubere
-Räumlichkeiten sowie gegebenenfalls eine in quantitativer sowie qualitativer
-Hinsicht adäquate Verpflegung anzubieten.
-2
+- a) Heirat des Arbeitnehmenden
+- b) Heirat eines Kindes
+- c) Todesfall des Partners oder eines Kindes
+- d) Todesfall des Vaters, der Mutter, eines Bruders, einer Schwester oder Schwiegereltern
+- e) Todesfalls eines Grosselternteils, eines Schwagers, einer Schwägerin
+- f) Wohnungsumzug (1x pro Jahr)
+- g) Rekrutierung, Entlassung aus der Armee, Inspektion
 
-6 Ferien und bezahlte freie Tage
-Art. 14
-1
+<sup>2</sup> Der Lohnausfall, der durch berechtigte Abwesenheit entsteht, wird gemäss dem monatlichen Stundendurchschnitt zu 100 Prozent kompensiert.
 
-Der Anspruch auf Ferien beträgt 4 Wochen pro Jahr.
+<sup>3</sup> Im Falle von Mutterschaft hat die Arbeitnehmerin nach der Niederkunft Anspruch auf einen Urlaub von mindestens 14 Wochen gemäss Artikel 329f OR. Der andere Elternteil hat Anspruch auf einen Urlaub von 2 Wochen gemäss Artikel 329g OR.
 
-Jugendliche Arbeitnehmende bis zum vollendeten 20. Altersjahr sowie
-Arbeitnehmende ab dem vollendeten 50. Altersjahr haben Anspruch auf 5
-Wochen Ferien pro Jahr.
-2
+# 7 Lohn
 
-Die Ferienentschädigung beträgt 8,33 Prozent des Bruttolohnes bei einem
-Ferienanspruch von 4 Wochen und 10,64 Prozent bei einem Ferienanspruch
-von 5 Wochen.
-3
+###### Art. 17 Lohn
 
-Freie Tage, die der Arbeitgeber gemäss Artikel 16 dieses Normalarbeitsvertrages zu bezahlen hat, zählen nicht als Ferien.
-4
+<sup>1</sup> Der Lohn muss der Ausbildung, der Berufserfahrung und den Fähigkeiten des Arbeitnehmenden entsprechen.
 
-Bei einer Beschäftigungsdauer von weniger als einem Jahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses gewährt.
-5
+<sup>2</sup> Der Lohn wird monatlich bis spätestens am 5. Tag des folgenden Monats ausbezahlt. Auf Verlangen ist dem Arbeitnehmenden eine schriftliche Abrechnung auszustellen. Die Abrechnung beinhaltet die Anzahl der geleisteten Arbeitsstunden sowie den Ferienanspruch. Der Ferienanspruch wird pro rata temporis berechnet.
 
-7
+<sup>3</sup> Der Naturallohn wird nach den Normen der Gesetzgebung über die Alters- und Hinterlassenenversicherung (AHV) berechnet.
 
-221.608
-Der Lohn während der Ferien muss dem vollen Lohn während der Arbeitszeit entsprechen. Er umfasst den Naturallohn und eine den AHV-Normen
-entsprechende Unterhaltsentschädigung, sofern der Arbeitgeber diese Entschädigung leistet.
-6
+<sup>4</sup> Die minimalen Bruttostundenlöhne, ohne Zuschläge, werden wie folgt festgelegt:
 
-Ist der Arbeitnehmende durch sein Verschulden während eines Dienstjahres insgesamt um mehr als einen Monat an der Arbeitsleistung verhindert,
-so kann der Arbeitgeber die Ferien für jeden vollen Monat der Verhinderung
-um einen Zwölftel kürzen (Art. 329b Abs. 1 OR).
-7
+- a) \* Betriebsverantwortlicher mit höherer Ausbildung oder gleichwertiger Ausbildung, der regelmässig Mitarbeiter beschäftigt (Verantwortlicher für die Anstellung von Personal und die Lohnabrechnungen) gemäss Vereinbarung, jedoch mindestens
+- b) Vorarbeiter mit eidgenössischem Fähigkeitszeugnis EFZ oder mit mindestens 4 Jahren Erfahrung in der Landwirtschaft, dem mindestens 3 Mitarbeiter unterstellt sind
+  -  ab dem 1. Jahr
+  -  ab dem 2. Jahr
+  -  ab dem 3. Jahr
+- c) Qualifizierte Arbeitnehmende mit eidgenössischem Fähigkeitszeugnis EFZ oder Diplom der landwirtschaftlichen Schule und Arbeitnehmende mit gleichwertigen Qualifikationen in der Landwirtschaft
+  -  ab dem 1. Jahr
+  -  ab dem 2. Jahr
+  -  ab dem 3. Jahr
+- d) Qualifizierte Arbeitnehmende mit eidgenössischem Berufsattest
+  -  ab dem 1. Jahr
+  -  ab dem 2. Jahr
+  -  ab dem 3. Jahr
+- e) Nicht qualifizierte Arbeitnehmende
+  -  bis zum Ende des 4. Tätigkeitsmonats im gleichen Landwirtschaftsbetrieb
+  -  ab dem 5. Tätigkeitsmonats im gleichen Landwirtschaftsbetrieb
+  -  nach 18 Monaten Tätigkeit im gleichen Landwirtschaftsbetrieb
 
-Beträgt die Verhinderung insgesamt nicht mehr als einen Monat im Dienstjahr und ist sie durch Gründe, die in der Person des Arbeitnehmenden liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, Ausübung eines
-öffentlichen Amtes oder Jugendurlaub, ohne Verschulden des Arbeitnehmenden verursacht, so dürfen die Ferien vom Arbeitgeber nicht gekürzt werden (Art. 329b Abs. 2 OR). Ab dem 2. vollen Monat der Arbeitsunfähigkeit
-kann der Ferienanspruch hingegen für jeden vollen Monat der Abwesenheit
-um einen Zwölftel gekürzt werden.
-8
+<sup>5</sup> Der Monatslohn wird berechnet, indem die in diesem Normalarbeitsvertrag vorgesehenen Anzahl Stunden mit den Mindeststundenlöhnen gemäss Absatz 4 multipliziert werden. Vorbehalten bleiben allfällige Überstunden.
 
-Der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf
-die Wünsche des Arbeitnehmenden soweit Rücksicht als dies mit den Interessen des Betriebes oder des Haushaltes vereinbar ist (Art. 329c Abs. 2
-OR).
-9
+# 8 Versicherungen
 
-Art. 15
+###### Art. 18 Krankenversicherung
 
-Feiertage
+<sup>1</sup> Der Arbeitnehmende muss von seinem Arbeitgeber bei einer Krankenkasse versichert werden, ausser der Arbeitnehmende erbringt durch einen Versicherungsausweis den Beweis, dass er für folgende Leistungen versichert ist:
 
-Folgende gesetzliche Feiertage werden im monatlichen Stundendurchschnitt bezahlt (ausser wenn sie auf einen Sonntag fallen): Neujahr (1. Januar), Josefstag (19. März), Auffahrt, Fronleichnam, Nationalfeiertag (1. August), Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria
-Empfängnis (8. Dezember) und Weihnachten (25. Dezember).
-1
+- a) Arzt- und Arzneikosten;
+- b) Spitalkosten in einer allgemeinen Abteilung eines öffentlichen Spitals sowie alle übrigen Mindestleistungen, die in der Bundesgesetzgebung über die Krankenversicherung vorgesehen sind.
 
-Art. 16
-1
+<sup>2</sup> Wenn der Arbeitgeber über eine kollektive Krankenversicherung für Arzt- und Arzneikosten verfügt, wird die entsprechende Prämie für die in Absatz 1 vorgesehenen Leistungen vom Lohn des Arbeitnehmenden abgezogen.
 
-Der Arbeitnehmende hat Anspruch auf folgende bezahlte freie Tage:
+###### Art. 19 Erwerbsausfallversicherung bei Krankheit - Arbeitsvertrag von mehr als 4 Monaten
 
-a)
-b)
-c)
-d)
-e)
-f)
-8
+<sup>1</sup> Der Arbeitgeber ist verpflichtet, die Arbeitnehmenden in einer Versicherung seiner Wahl, welche die Freizügigkeit in der Einzelversicherung gewährleistet, für ein Taggeld nach dem Bundesgesetz über die Krankenversicherung (KVG) zu versichern, das mindestens 80 Prozent des Lohnes während mindestens 720 Tagen innerhalb von 900 aufeinanderfolgenden Tagen beträgt.
 
-Freie Tage
+<sup>2</sup> Während der Wartefrist garantiert der Arbeitgeber die Lohnfortzahlung in der Höhe von 80 Prozent des AHV-Bruttolohnes.
 
-Heirat des Arbeitnehmenden
-Heirat eines Kindes
-Todesfall des Partners oder eines Kindes
-Todesfall des Vaters, der Mutter, eines Bruders,
-einer Schwester oder Schwiegereltern
-Todesfalls eines Grosselternteils, eines Schwagers, einer Schwägerin
-Wohnungsumzug (1x pro Jahr)
-
-3 Tage
-1 Tag
-3 Tage
-2 Tage
-1 Tag
-1 Tag
-
-221.608
-g)
-
-Rekrutierung, Entlassung aus der Armee, Inspektion
-
-1 Tag
-
-Der Lohnausfall, der durch berechtigte Abwesenheit entsteht, wird gemäss
-dem monatlichen Stundendurchschnitt zu 100 Prozent kompensiert.
-2
-
-Im Falle von Mutterschaft hat die Arbeitnehmerin nach der Niederkunft Anspruch auf einen Urlaub von mindestens 14 Wochen gemäss Artikel 329f
-OR. Der andere Elternteil hat Anspruch auf einen Urlaub von 2 Wochen gemäss Artikel 329g OR.
-3
-
-7 Lohn
-Art. 17
-
-Lohn
-
-Der Lohn muss der Ausbildung, der Berufserfahrung und den Fähigkeiten
-des Arbeitnehmenden entsprechen.
-1
-
-Der Lohn wird monatlich bis spätestens am 5. Tag des folgenden Monats
-ausbezahlt. Auf Verlangen ist dem Arbeitnehmenden eine schriftliche Abrechnung auszustellen. Die Abrechnung beinhaltet die Anzahl der geleisteten Arbeitsstunden sowie den Ferienanspruch. Der Ferienanspruch wird pro
-rata temporis berechnet.
-2
-
-Der Naturallohn wird nach den Normen der Gesetzgebung über die Altersund Hinterlassenenversicherung (AHV) berechnet.
-3
-
-Die minimalen Bruttostundenlöhne, ohne Zuschläge, werden wie folgt festgelegt:
-4
+<sup>3</sup> Die Versicherungsprämie wird vom Arbeitgeber und vom Arbeitnehmenden je zur Hälfte getragen.
 
-a)
-
-b)
-
-Betriebsverantwortlicher mit höherer Ausbildung
-oder gleichwertiger Ausbildung, der regelmässig
-Mitarbeiter beschäftigt (Verantwortlicher für die
-Anstellung von Personal und die Lohnabrechnungen) gemäss Vereinbarung, jedoch mindestens
-Fr. 27,95
-Vorarbeiter mit eidgenössischem Fähigkeitszeugnis EFZ oder mit mindestens 4 Jahren Erfahrung in der Landwirtschaft, dem mindestens 3
-Mitarbeiter unterstellt sind
-1.
-ab dem 1. Jahr
-Fr. 23,90
-2.
-ab dem 2. Jahr
-Fr. 25,60
-3.
-ab dem 3. Jahr
-Fr. 26,75
+###### Art. 20 Erwerbsausfallversicherung bei Krankheit – Arbeitsvertrag mit einer Dauer bis zu 4 Monaten
 
-9
+<sup>1</sup> Der Arbeitgeber ist verpflichtet, den Arbeitnehmenden in einer Versicherung seiner Wahl für ein Taggeld nach KVG zu versichern, das mindestens 80 Prozent des Lohnes beträgt. Die Leistungsdauer ist auf die Vertragsdauer beschränkt.
 
-221.608
-c)
+<sup>2</sup> Der Arbeitgeber bezahlt 80 Prozent des Lohnes während der Wartefrist.
 
-d)
+<sup>3</sup> Die Prämie für das Taggeld wird vom Arbeitgeber und vom Arbeitnehmenden je zur Hälfte getragen.
 
-e)
+###### Art. 21 Unfallversicherung
 
-Qualifizierte Arbeitnehmende mit eidgenössischem Fähigkeitszeugnis
-EFZ oder Diplom der landwirtschaftlichen Schule und Arbeitnehmende
-mit gleichwertigen Qualifikationen in der Landwirtschaft
-1.
-ab dem 1. Jahr
-Fr. 19,95
-2.
-ab dem 2. Jahr
-Fr. 21,10
-3.
-ab dem 3. Jahr
-Fr. 23,25
-Qualifizierte Arbeitnehmende mit eidgenössischem Berufsattest
-1.
-ab dem 1. Jahr
-Fr. 16,95
-2.
-ab dem 2. Jahr
-Fr. 17,45
-3.
-ab dem 3. Jahr
-Fr. 17,95
-Nicht qualifizierte Arbeitnehmende
-1.
-bis zum Ende des 4. Tätigkeitsmonats im
-gleichen Landwirtschaftsbetrieb
-Fr. 14,70
-2.
-ab dem 5. Tätigkeitsmonats im gleichen
-Landwirtschaftsbetrieb
-Fr. 14,70
-3.
-nach 18 Monaten Tätigkeit im gleichen
-Landwirtschaftsbetrieb
-Fr. 16,55
+<sup>1</sup> Die Arbeitnehmenden sind gemäss dem Bundesgesetz über die Unfallversicherung (UVG) versichert. Teilzeitbeschäftigte Arbeitnehmende, die weniger als 8 Stunden pro Woche beschäftigt sind, sind gegen Nichtberufsunfälle nicht versichert.
 
-Der Monatslohn wird berechnet, indem die in diesem Normalarbeitsvertrag
-vorgesehenen Anzahl Stunden mit den Mindeststundenlöhnen gemäss Absatz 4 multipliziert werden. Vorbehalten bleiben allfällige Überstunden.
-5
+<sup>2</sup> Die Prämien für die obligatorische Versicherung gegen Berufsunfälle und Berufskrankheiten gehen zu Lasten des Arbeitgebers, diejenigen für die obligatorische Versicherung gegen Nichtberufsunfälle zu Lasten des Arbeitnehmenden (Art. 91 UVG).
 
-8 Versicherungen
-Art. 18
+<sup>3</sup> Die Wartetage gehen zu 80 Prozent des Lohnes zu Lasten des Arbeitgebers.
 
-Krankenversicherung
+<sup>4</sup> Jeder Unfall ist unverzüglich dem Betriebsleiter oder seinem Stellvertreter zu melden, falls dieser vor Ort ist, ansonsten im Büro des Betriebs.
 
-Der Arbeitnehmende muss von seinem Arbeitgeber bei einer Krankenkasse versichert werden, ausser der Arbeitnehmende erbringt durch einen Versicherungsausweis den Beweis, dass er für folgende Leistungen versichert
-ist:
-1
+###### Art. 22 Berufliche Vorsorge
 
-a)
-b)
+<sup>1</sup> Das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) ist anwendbar.
 
-Arzt- und Arzneikosten;
-Spitalkosten in einer allgemeinen Abteilung eines öffentlichen Spitals
-sowie alle übrigen Mindestleistungen, die in der Bundesgesetzgebung
-über die Krankenversicherung vorgesehen sind.
+# 9 Verschiedenes
 
-Wenn der Arbeitgeber über eine kollektive Krankenversicherung für Arztund Arzneikosten verfügt, wird die entsprechende Prämie für die in Absatz 1
-vorgesehenen Leistungen vom Lohn des Arbeitnehmenden abgezogen.
-2
+###### Art. 23 Arbeitszeugnis
 
-10
+<sup>1</sup> Der Arbeitnehmende kann vom Arbeitgeber jederzeit ein Zeugnis verlangen, das sich auf die Art und Dauer des Arbeitsverhältnisses sowie auf die Qualität seiner Arbeit und sein Verhalten bezieht (Art. 330a Abs. 1 OR).
 
-221.608
-Art. 19
+<sup>2</sup> Auf ausdrückliches Verlangen des Arbeitnehmenden wird das Zeugnis nur über die Art und Dauer des Arbeitsverhältnisses ausgestellt (Art. 330a Abs. 2 OR).
 
-Erwerbsausfallversicherung bei Krankheit - Arbeitsvertrag von
-mehr als 4 Monaten
+###### Art. 24 Individuelle Arbeitsstreitigkeiten
 
-Der Arbeitgeber ist verpflichtet, die Arbeitnehmenden in einer Versicherung
-seiner Wahl, welche die Freizügigkeit in der Einzelversicherung gewährleistet, für ein Taggeld nach dem Bundesgesetz über die Krankenversicherung
-(KVG) zu versichern, das mindestens 80 Prozent des Lohnes während mindestens 720 Tagen innerhalb von 900 aufeinanderfolgenden Tagen beträgt.
-1
+<sup>1</sup> Das Verfahren zur Beilegung von Streitigkeiten aus dem Arbeitsvertrag ist in Artikel 34 fortfolgende des kantonalen Arbeitsgesetzes (kArG) festgelegt.
 
-Während der Wartefrist garantiert der Arbeitgeber die Lohnfortzahlung in
-der Höhe von 80 Prozent des AHV-Bruttolohnes.
-2
+###### Art. 25 Aushändigung des Normalarbeitsvertrages
 
-Die Versicherungsprämie wird vom Arbeitgeber und vom Arbeitnehmenden
-je zur Hälfte getragen.
-3
+<sup>1</sup> Bei Vertragsabschluss übergibt der Arbeitgeber dem Arbeitnehmenden ein Exemplar des Normalarbeitsvertrags.
 
-Art. 20
+###### Art. 26 Vorbehalt
 
-Erwerbsausfallversicherung bei Krankheit – Arbeitsvertrag mit
-einer Dauer bis zu 4 Monaten
+<sup>1</sup> Vorbehalten bleiben bei Inkrafttreten dieses Normalarbeitsvertrages für die Arbeitnehmenden günstigere Bedingungen.
 
-Der Arbeitgeber ist verpflichtet, den Arbeitnehmenden in einer Versicherung seiner Wahl für ein Taggeld nach KVG zu versichern, das mindestens 80 Prozent des Lohnes beträgt. Die Leistungsdauer ist auf die Vertragsdauer beschränkt.
-1
+CSW RO/AGS 2024-050
 
-2
+# Änderungstabelle - Nach Beschluss
 
-Der Arbeitgeber bezahlt 80 Prozent des Lohnes während der Wartefrist.
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 24.04.2024 | 01.03.2024 | Erlass | Erstfassung | RO/AGS 2024-050 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, a) | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, b), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, b), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, b), 3. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, c), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, c), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, c), 3. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, d), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, d), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, d), 3. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, e), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, e), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, e), 3. | geändert | RO/AGS 2025-026 |
 
-Die Prämie für das Taggeld wird vom Arbeitgeber und vom Arbeitnehmenden je zur Hälfte getragen.
-3
+# Änderungstabelle - Nach Artikel
 
-Art. 21
-
-Unfallversicherung
-
-Die Arbeitnehmenden sind gemäss dem Bundesgesetz über die Unfallversicherung (UVG) versichert. Teilzeitbeschäftigte Arbeitnehmende, die weniger als 8 Stunden pro Woche beschäftigt sind, sind gegen Nichtberufsunfälle
-nicht versichert.
-1
-
-Die Prämien für die obligatorische Versicherung gegen Berufsunfälle und
-Berufskrankheiten gehen zu Lasten des Arbeitgebers, diejenigen für die obligatorische Versicherung gegen Nichtberufsunfälle zu Lasten des Arbeitnehmenden (Art. 91 UVG).
-2
-
-Die Wartetage gehen zu 80 Prozent des Lohnes zu Lasten des Arbeitgebers.
-3
-
-Jeder Unfall ist unverzüglich dem Betriebsleiter oder seinem Stellvertreter
-zu melden, falls dieser vor Ort ist, ansonsten im Büro des Betriebs.
-4
-
-11
-
-221.608
-Art. 22
-
-Berufliche Vorsorge
-
-Das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) ist anwendbar.
-1
-
-9 Verschiedenes
-Art. 23
-
-Arbeitszeugnis
-
-Der Arbeitnehmende kann vom Arbeitgeber jederzeit ein Zeugnis verlangen, das sich auf die Art und Dauer des Arbeitsverhältnisses sowie auf die
-Qualität seiner Arbeit und sein Verhalten bezieht (Art. 330a Abs. 1 OR).
-1
-
-Auf ausdrückliches Verlangen des Arbeitnehmenden wird das Zeugnis nur
-über die Art und Dauer des Arbeitsverhältnisses ausgestellt (Art. 330a Abs.
-2 OR).
-2
-
-Art. 24
-
-Individuelle Arbeitsstreitigkeiten
-
-Das Verfahren zur Beilegung von Streitigkeiten aus dem Arbeitsvertrag ist
-in Artikel 34 fortfolgende des kantonalen Arbeitsgesetzes (kArG) festgelegt.
-1
-
-Art. 25
-
-Aushändigung des Normalarbeitsvertrages
-
-Bei Vertragsabschluss übergibt der Arbeitgeber dem Arbeitnehmenden ein
-Exemplar des Normalarbeitsvertrags.
-1
-
-Art. 26
-
-Vorbehalt
-
-Vorbehalten bleiben bei Inkrafttreten dieses Normalarbeitsvertrages für die
-Arbeitnehmenden günstigere Bedingungen.
-1
-
-12
-
-221.608
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-24.04.2024
-
-Inkrafttreten
-01.03.2024
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2024-050
-
-13
-
-221.608
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-14
-
-Beschluss
-24.04.2024
-
-Inkrafttreten
-01.03.2024
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2024-050
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 24.04.2024 | 01.03.2024 | Erstfassung | RO/AGS 2024-050 |
+| Art. 17 Abs. 4, a) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, b), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, b), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, b), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, c), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, c), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, c), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, d), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, d), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, d), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, e), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, e), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, e), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
