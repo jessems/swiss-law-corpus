@@ -3,367 +3,267 @@ jurisdiction: "SG"
 number: "451.19"
 title: "Vereinbarung über die interkantonalen Polizeieinsätze"
 lang: "de"
-version: "2006-11-09"
-source: "https://www.lexfind.ch/tolv/85345/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.19/versions/3810/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17332"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 451.19
 
-Vereinbarung
-über die interkantonalen Polizeieinsätze (IKAPOL)
-vom 6. April 2006 (Stand 9. November 2006)
+Vereinbarung<br>über die interkantonalen Polizeieinsätze (IKAPOL)
+
+vom 06.04.2006 (Stand 01.01.2025)
 
 Die Regierungen der Kantone schliessen,
-in Ausführung von Art. 57 der Bundesverfassung1, folgende
-Verwaltungsvereinbarung ab:2
 
-I. Allgemeine Bestimmungen, Grundsätze
-Art. 1
+in Ausführung von Art. 57 der Bundesverfassung[^1], folgende
 
-(1.)
+Verwaltungsvereinbarung ab:[^2]
 
-Gegenstand
+# (1.) I. Allgemeine Bestimmungen, Grundsätze
 
-Diese Vereinbarung regelt die Zuständigkeiten, Organisation und Abgeltungen
-bei IKAPOL-Einsätzen.
-1
+###### Art. 1 Gegenstand
 
-Art. 2
+<sup>1</sup> Diese Vereinbarung regelt die Zuständigkeiten, Organisation und Abgeltungen bei IKAPOL-Einsätzen.
 
-Zweck
+###### Art. 2 Zweck
 
-Diese Vereinbarung bezweckt gestraffte, rationelle Verfahren, die Vermeidung
-von Doppelspurigkeiten und eine einheitliche, angemessene und vom Solidaritätsgedanken geprägte Entschädigung für IKAPOL-Einsätze sowie eine einfache, einheitliche Berichts-, Budget- und Rechnungsstellungsstruktur.
-1
+<sup>1</sup> Diese Vereinbarung bezweckt gestraffte, rationelle Verfahren, die Vermeidung von Doppelspurigkeiten und eine einheitliche, angemessene und vom Solidaritätsgedanken geprägte Entschädigung für IKAPOL-Einsätze sowie eine einfache, einheitliche Berichts-, Budget- und Rechnungsstellungsstruktur.
 
-Art. 3
+###### Art. 3 Definition
 
-Definition
+<sup>1</sup> Ein IKAPOL-Einsatz im Sinne dieser Vereinbarung liegt vor, wenn ein Kanton ein Ereignis oder einen Anlass polizeilich trotz Unterstützung durch Nachbarkantone, durch Konkordatspartner oder bilateral durch einzelne andere Polizeikorps nicht bewältigen kann und deshalb auf zusätzliche Polizeikräfte angewiesen ist.
 
-Ein IKAPOL-Einsatz im Sinne dieser Vereinbarung liegt vor, wenn ein Kanton
-ein Ereignis oder einen Anlass polizeilich trotz Unterstützung durch Nachbarkantone, durch Konkordatspartner oder bilateral durch einzelne andere Polizeikorps
-nicht bewältigen kann und deshalb auf zusätzliche Polizeikräfte angewiesen ist.
-1
+###### Art. 4 Grundsätze
 
-Art. 4
+<sup>1</sup> Bei der Organisation, Durchführung und Abgeltung von IKAPOL-Einsätzen gelten folgende Grundsätze:
 
-Grundsätze
+- a) Die Ablauforganisation und Entscheidprozesse tragen der Polizeihoheit der Kantone Rechnung.
+- b) Die IKAPOL-Einsätze werden nach einheitlichen Verfahren und Rechtsgrundlagen abgewickelt und nach Dringlichkeit differenziert.
+- c)\* Bei jedem IKAPOL-Einsatz bestimmt die Arbeitsgruppe Gesamtschweizerische interkantonale Polizeizusammenarbeit (AG GIP), welches Organ über die Zuweisung und den Einsatzort der für dieses Ereignis bereitgestellten Kräfte und Einsatzmittel (Polizei, Armee, Bundesamt für Zoll und Grenzsicherheit [BAZG]) entscheidet, sofern diese nicht der Kommandantin oder dem Kommandanten des Einsatzkantons unterstellt sind.
+- d)\* Die Arbeitsgruppe Operationen der Konferenz der kantonalen Polizeikommandantinnen und -kommandanten der Schweiz (AG OP) teilt die benötigten Polizeimittel prozentual auf die Konkordate und die Kantone Zürich (inklusive Stadt Zürich) und Tessin auf. Die Konkordate entscheiden intern über die Aufteilung der benötigten Kräfte auf ihre Mitglieder.
+- e) IKAPOL-Einsätze sind zeitlich zu begrenzen.
+- f) Personal- und versicherungsrechtlich bleiben die Einsatzkräfte ihrem Stammkorps unterstellt.
+- g) Der Einsatzkanton ist dafür besorgt, dass die einzelnen Polizeikräfte ungefähr gleich lang im Einsatz stehen.
+- h)\* Bevor ein IKAPOL-Einsatz beantragt wird, hat der Einsatzkanton bei planbaren Ereignissen mit dem/der Auftraggeber/in bzw. dem/der Veranstalter/in die finanzielle Abgeltung verbindlich über ein Kostendach, eine Pauschale oder gemäss den effektiven Aufwendungen zu regeln.
+- i) Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet, ausser der Bund erklärt den Anlass zu einem ausserordentlichen Ereignis.
+- j)\* Bei Einsätzen zugunsten des Bundes, die mit Kräften innerhalb des Konkordats bewältigt werden können, stellt der Einsatzkanton dem Bund die Ansätze in Rechnung, die innerhalb des Konkordats gelten. Wo eine Vereinbarung zwischen dem Bund und einem Kanton oder einer Stadt besteht, kann die Verrechnung gestützt auf diese erfolgen.
+- k)\* Der Einsatzkanton stellt seine Polizeikräfte nicht in Rechnung. Vorbehalten bleibt die Abgeltung des Bundes bei ausserordentlichen Ereignissen gestützt auf Art. 48–50 der Verordnung über den Schutz von Personen und Gebäuden in Bundesverantwortung (VSB)[^3].
 
-Bei der Organisation, Durchführung und Abgeltung von IKAPOL-Einsätzen gelten folgende Grundsätze:
-a) Die Ablauforganisation und Entscheidprozesse tragen der Polizeihoheit der
-Kantone Rechnung.
-1
+# (2.) II. Organisation, Zuständigkeiten, Ablauf
 
-1
-2
+###### Art. 5 Gremien
 
-SR 101.
-Abgekürzt IKAPOL. In Vollzug ab 9. November 2006.
+<sup>1</sup> Für die Organisation und Durchführung von IKAPOL-Einsätzen sind folgende Gremien massgebend:
+
+- a)\* Arbeitsgruppe Gesamtschweizerische interkantonale Polizeizusammenarbeit bei besonderen Ereignissen der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) [AG GIP];
+- b) Arbeitsgruppe Operationen der KKPKS (AG OP);
+- c)\* Führungsstab Polizei (FSTP).
+
+###### Art. 6 AG GIP
+
+<sup>1</sup> Die AG GIP koordiniert bei der Bewältigung von Grossereignissen die notwendigen interkantonalen politischen Schritte unter Berücksichtigung der gegebenen Zuständigkeiten. Sie hat insbesondere die folgenden Aufgaben:\*
+
+- a) politische Lagebeurteilung auf der Basis der Beurteilung der AG OP;
+- b) Beschlussfassung zu den Anträgen der AG OP;
+- c) Festlegung des organisatorischen Zeitplans;
+- d) Erlass von Richtlinien für die Informationsführung;
+- e) Klärung von Finanzierungsfragen für den Einsatz;
+- f) Veranlassung der Auswertung des Einsatzes;
+- g) Entscheid aufgrund der Anträge der AG OP, ob die Voraussetzungen für einen IKAPOL-Einsatz erfüllt sind und ob es sich um einen privaten Anlass oder einen Anlass im öffentlichen Interesse handelt; Auslösen des IKAPOL-Einsatzes;
+- h) Antragstellung an den Bund um materielle und/oder personelle Unterstützung aufgrund der eigenen Lageanalyse;
+- i) Einladung an die Kantone, Unterstützung zu leisten;
+- j) Kenntnisnahme des Einsatzberichts, welchen sie spätestens sechs Monate nach Abschluss eines Einsatzes erhält.
+
+<sup>2</sup> Unter dem Vorsitz der Präsidentin oder des Präsidenten der KKJPD gehören der AG GIP folgende Personen an:\*
+
+- a) die Vorsitzenden der vier schweizerischen Polizeikonkordate;
+- b)\* zwei Vertretungen des Bundes;
+- c)\* Regierungsmitglied(er) des/der vom Ereigniskantons/e;
+- d)\* kantonale Polizeikommandantin/nen und Polizeikommandant/en des/der Ereigniskantons/e;
+- e)\* zuständige Regierungsmitglieder der Kantone Zürich und Tessin sowie der Stadt Zürich;
+- f)\* Präsident/in der KKPKS.
+
+Je nach Lage können weitere Vertreter/innen und Expertinnen bzw. Experten beigezogen werden.
+
+###### Art. 7 AG OP
+
+<sup>1</sup> Die AG OP ist beratendes, antragstellendes, koordinierendes und unterstützendes Organ für die Bewältigung von Grossereignissen. Sie hat (mit Ausnahme operativ-taktischer Weisungen an den FSTP; vgl. nachfolgend j) weder Weisungsrecht noch operative Führungsverantwortung. Sie hat insbesondere die folgenden ereignisbezogenen Aufgaben:\*
+
+- a) Lagebeurteilung aus operativer Sicht;
+- b) Definition der erforderlichen personellen und materiellen Mittel;
+- c) Koordination der Bereitstellung dieser Mittel;
+- d) Erarbeitung der Grundlagen für die zu beantragenden politischen Entscheide;
+- e) Prüfung der Gesuche der Konkordate und der Kantone Zürich und Tessin um IKAPOL-Einsätze;
+- f) Bereitstellung der Entscheidgrundlagen;
+- g) allfällige Rückweisung der Gesuche zur Ergänzung;
+- h) Antragstellung an die AG GIP bezüglich benötigter Kräfte und Vorgehen;
+- i) Unterstützung des einsatzführenden Korps beim Erstellen des Operationsplans;
+- j)\* Definition der Zusammensetzung und Führung des FSTP;
+- k) Sicherstellung des dauernden Informationsaustausches mit dem Einsatzkanton oder den Einsatzkantonen;
+- l)\* Orientierung der Mitglieder der KKPKS sowie im Bedarfsfall der Präsidentin oder des Präsidenten KKJPD über die Ergebnisse ihrer Aktivitäten.
+
+<sup>2</sup> Unter dem Vorsitz der Präsidentin oder des Präsidenten der KKPKS gehören der AG OP die folgenden Personen an:\*
+
+- a)\* die polizeilichen Konkordatspräsidentinnen und -präsidenten der vier Konkordate;
+- b)\* die Direktorin oder der Direktor des Bundesamtes für Polizei (fedpol);
+- b<sup>bis</sup>)\* die Direktorin oder der Direktor des Nachrichtendiensts des Bundes (NDB);
+- c)\* die Kommandantin bzw. der Kommandant der Polizei des Einsatzkantons;
+- d)\* die Kommandantin bzw. der Kommandant der Kantone Zürich und Tessin sowie der Stadt Zürich.
+
+Je nach Lage kann die AG OP mit Vertreterinnen und Vertretern weiterer Organisationen wie BAZG, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) etc. sowie mit Kommandantinnen bzw. Kommandanten weiterer kantonaler und städtischer Polizeikorps ergänzt werden.
+
+###### Art. 8 FSTP\*
+
+<sup>1</sup> Der FSTP ist als ständiges Organ der AG OP unterstellt. Diese kann den FSTP bei Bedarf auch einem einsatzführenden Kanton unterstellen. Der FSTP führt im Auftrag der AG OP insbesondere die nationale Polizeilage, koordiniert IKAPOL-Einsätze und disponiert die nicht in das IKAPOL-Dispositiv eingebundenen Mittel.\*
+
+<sup>2</sup> Der FSTP, als ständiges Organ der AG OP, konstituiert sich im Rahmen seiner Handlungsrichtlinien selbst.\*
+
+<sup>3</sup> …\*
+
+<sup>4</sup> Die Chefin/der Chef FSTP wird durch den Vorstand der KKPKS bestimmt.\*
+
+###### Art. 9 Abläufe
+
+<sup>1</sup> Sobald ein planbares oder unvorhergesehenes Grossereignis bekannt wird, orientiert der in erster Linie betroffene Kanton die/den Präsident/in der KKPKS, unter deren/dessen Leitung die AG OP zusammentritt. Die Konkordate regeln selber, wer und wann mit dem Antrag für einen IKAPOL-Einsatz an die/den Konkordatspräsident/in gelangt.\*
+
+<sup>2</sup> Das Konkordat prüft den Antrag und beurteilt den beantragten Kräfteeinsatz. Kommt es dabei zum Schluss, dass die Kräfte innerhalb des Konkordats selber und trotz bilateraler Unterstützung durch andere Korps nicht ausreichen, stellt es Antrag an die AG OP.
+
+<sup>2<sup>bis</sup></sup> Die/der Präsident/in KKPKS erteilt die Aufträge zur Aufarbeitung der Lage und legt den Termin zur Durchführung der Sitzung der AG OP fest. Die/der Präsident/in KKPKS informiert die/den Generalsekretär/in (GS) KKJPD über den anstehenden IKAPOL-Einsatz. Die/der Präsident/in KKPKS führt die Sitzung der AG OP durch und übermittelt den Beschluss der/dem GS KKJPD.\*
+
+<sup>3</sup> Bei nicht vorhersehbaren Grossereignissen wie beispielsweise Katastrophen grossen Ausmasses, die mehrere Kantone betreffen, bildet sich aus der AG GIP und der AG OP der polizeiliche Krisenstab, der sich zu einer sofortigen Lagebeurteilung und Beschlussfassung trifft. Dieser polizeiliche Krisenstab bildet den Ansprechpartner für die kantonale und die nationale Katastrophenorganisation.
+
+# (3.) III. Finanzielles
+
+###### Art. 10 Entschädigungen für IKAPOL-Einsätze
+
+<sup>1</sup> IKAPOL-Einsätze werden den Kantonen, die Polizeikräfte zur Verfügung stellen, mit Fr. 750.– pro Einsatzkraft und 24 Stunden, beginnend ab Abreise im Stammkorps und endend bei Ankunft im Stammkorps, entschädigt. Die Art des Dienstes – Einsatz, Bereitschaft, Ruhe – spielt keine Rolle. Es gilt der angebrochene Tag.\*
+
+<sup>2</sup> Zugunsten des IKAPOL-Einsatzkantons auf Pikett gesetzte Einsatzkräfte im Stammkorps, die innerhalb von 24 Stunden im Einsatzraum eintreffen müssen, werden pro angebrochenen Tag mit Fr. 200.– pro Einsatzkraft entschädigt. Vorbereitungen inklusive die einsatzorientierte Ausbildung vor einem Einsatz werden nicht verrechnet.
+
+<sup>3</sup> Hilfeleistungen von Konkordaten unter sich und bilaterale Unterstützung für Ereignisse, die direkt oder indirekt mit dem IKAPOL-Einsatz-Ereignis zusammenhängen, sind von diesen Konkordaten bzw. Kantonen zu tragen.
+
+###### Art. 11 Private Anlässe
+
+<sup>1</sup> Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet.
+
+<sup>2</sup> Für die vom Bund als ausserordentliches Ereignis gestützt auf Art. 52 Abs. 2 VSB deklarierten Anlässe gelten die IKAPOL-Ansätze.\*
+
+###### Art. 12 Territorialprinzip
+
+<sup>1</sup> Für die IKAPOL-Einsätze ist derjenige Kanton kostenpflichtig, auf dessen Territorium die IKAPOL-Kräfte eingesetzt oder zu seinen Gunsten auf Reserve gestellt werden.
+
+<sup>2</sup> Beginnt ein IKAPOL-Einsatz im einen Kanton und endet in einem andern, so trägt derjenige Kanton die Kosten, in dem der Einsatz begonnen hat.
+
+###### Art. 13 Übrige Aufwendungen, Spesen
+
+<sup>1</sup> Transport- und Fahrzeugkosten werden nach den Ansätzen des zu unterstützenden Kantons verrechnet, welcher auch Unterkunft und Verpflegung übernimmt. Materialkosten können verrechnet werden.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt in Kraft, sobald alle Kantone ihren Beitritt erklärt haben. Der Beitritt ist der KKJPD mitzuteilen. Diese teilt das Inkrafttreten dem Bund mit.
+
+###### Art. 15 Änderungen
+
+<sup>1</sup> Auf Antrag eines Kantons leitet die KKJPD umgehend eine Teil- oder Totalrevision der Vereinbarung ein.
+
+<sup>2</sup> Die Änderung tritt in Kraft, sobald ihr alle Kantone zugestimmt haben.
+
+###### Art. 16 Geltungsdauer, Kündigung
+
+<sup>1</sup> Die Vereinbarung gilt unbefristet.
+
+<sup>2</sup> Sie kann mit einer Frist von zwei Jahren auf das Ende jeden Jahres durch Mitteilung an die KKJPD gekündigt werden, frühestens auf das Ende des 10. Jahres seit Inkrafttreten.
+
+<sup>3</sup> Die Kündigung eines Kantons beendet die Vereinbarung.
+
+###### Art. 17 Aufhebung der geltenden Verwaltungsvereinbarung
+
+<sup>1</sup> Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Art. 16 der Bundesverfassung aufgehoben.\*
 
 nGS -
 
-451.19
-b) Die IKAPOL-Einsätze werden nach einheitlichen Verfahren und Rechtsgrundlagen abgewickelt und nach Dringlichkeit differenziert.
-c) Bei jedem IKAPOL-Einsatz bestimmt die Arbeitsgruppe Gesamtschweizerische interkantonale Polizeizusammenarbeit (AG GIP), welches Organ über
-die Zuweisung und den Einsatzort der für dieses Ereignis bereitgestellten, aber
-nicht dem Kommandanten des Einsatzkantons unterstellten Kräfte (Polizei,
-Armee, Grenzwachtkorps) entscheidet.
-d) Die Arbeitsgruppe Operationen der Konferenz der kantonalen Polizeikommandanten der Schweiz (AG OP) teilt die benötigten Polizeimittel prozentual
-auf die Konkordate und die Kantone Zürich (inklusive Stadt Zürich) und Tessin auf. Die Konkordate entscheiden intern über die Aufteilung der benötigten Kräfte auf ihre Mitglieder.
-e) IKAPOL-Einsätze sind zeitlich zu begrenzen.
-f) Personal- und versicherungsrechtlich bleiben die Einsatzkräfte ihrem Stammkorps unterstellt.
-g) Der Einsatzkanton ist dafür besorgt, dass die einzelnen Polizeikräfte ungefähr
-gleich lang im Einsatz stehen.
-h) Bevor ein IKAPOL-Einsatz beantragt wird, hat der Standortkanton bei planbaren Ereignissen mit dem Auftraggeber bzw. dem Veranstalter die finanzielle
-Abgeltung verbindlich über ein Kostendach, eine Pauschale oder gemäss den
-effektiven Aufwendungen zu regeln.
-i) Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet, ausser der Bund erklärt den Anlass zu einem ausserordentlichen Ereignis.
-j) Bei Einsätzen zugunsten des Bundes, die mit Kräften innerhalb des Konkordats bewältigt werden können, stellt der Standortkanton dem Bund die Ansätze in Rechnung, die innerhalb des Konkordats gelten.
-k) Der Standortkanton stellt seine Polizeikräfte nicht in Rechnung. Vorbehalten
-bleibt die Abgeltung des Bundes bei ausserordentlichen Ereignissen gestützt
-auf Art. 4 der BWIS-Abgeltungsverordnung.
-
-II. Organisation, Zuständigkeiten, Ablauf
-Art. 5
-
-(2.)
-
-Gremien
-
-Für die Organisation und Durchführung von IKAPOL-Einsätzen sind folgende
-Gremien massgebend:
-a) Arbeitsgruppe Gesamtschweizerische interkantonale Polizeizusammenarbeit
-bei besonderen Ereignissen (AG GIP);
-b) Arbeitsgruppe Operationen der KKPKS (AG OP);
-c) Interkantonaler Koordinationsstab (IKKS).
-1
-
-2
-
-451.19
-Art. 6
-
-AG GIP
-
-Die AG GIP koordiniert bei der Bewältigung besonderer Ereignisse die notwendigen interkantonalen politischen Schritte unter Berücksichtigung der gegebenen
-Zuständigkeiten. Sie hat insbesondere die folgenden Aufgaben:
-a) politische Lagebeurteilung auf der Basis der Beurteilung der AG OP;
-b) Beschlussfassung zu den Anträgen der AG OP;
-c) Festlegung des organisatorischen Zeitplans;
-d) Erlass von Richtlinien für die Informationsführung;
-e) Klärung von Finanzierungsfragen für den Einsatz;
-f) Veranlassung der Auswertung des Einsatzes;
-g) Entscheid aufgrund der Anträge der AG OP, ob die Voraussetzungen für
-einen IKAPOL-Einsatz erfüllt sind und ob es sich um einen privaten Anlass
-oder einen Anlass im öffentlichen Interesse handelt; Auslösen des IKAPOLEinsatzes;
-h) Antragstellung an den Bund um materielle und/oder personelle Unterstützung aufgrund der eigenen Lageanalyse;
-i) Einladung an die Kantone, Unterstützung zu leisten;
-j) Kenntnisnahme des Einsatzberichts, welchen sie spätestens sechs Monate
-nach Abschluss eines Einsatzes erhält.
-1
-
-Unter dem Vorsitz des Präsidenten der Konferenz der kantonalen Justiz- und
-Polizeidirektoren (KKJPD) gehören der AG GIP die folgenden Funktionen und
-Organe an:
-a) die Vorsitzenden der vier schweizerischen Polizeikonkordate;
-b) ein bis zwei Vertreter des Bundes;
-c) Regierungsmitglied(er) der vom Ereignis betroffenen Kantone;
-d) Polizeikommandant(en) der betroffenen kantonalen Polizeikorps;
-e) zuständige Regierungsmitglieder der Kantone Zürich und Tessin und der
-Stadt Zürich;
-f) Präsident der KKPKS.
-Je nach Lage können weitere Vertreter und Experten beigezogen werden.
-2
-
-Art. 7
-
-AG OP
-
-Die AG OP ist beratendes, antragstellendes, koordinierendes und unterstützendes Organ für die Bewältigung von Grossereignissen. Sie hat weder Weisungsrecht
-noch operative Führungsverantwortung.
-1
-
-Sie hat insbesondere die folgenden ereignisbezogenen Aufgaben:
-a) Lagebeurteilung aus operativer Sicht;
-b) Definition der erforderlichen personellen und materiellen Mittel;
-c) Koordination der Bereitstellung dieser Mittel;
-d) Erarbeitung der Grundlagen für die zu beantragenden politischen Entscheide;
-
-3
-
-451.19
-e)
-
-Prüfung der Gesuche der Konkordate und der Kantone Zürich und Tessin um
-IKAPOL-Einsätze;
-f) Bereitstellung der Entscheidgrundlagen;
-g) allfällige Rückweisung der Gesuche zur Ergänzung;
-h) Antragstellung an die AG GIP bezüglich benötigter Kräfte und Vorgehen;
-i) Unterstützung des einsatzführenden Korps beim Erstellen des Operationsplans;
-j) Definition der Zusammensetzung und Führung des IKKS;
-k) Sicherstellung des dauernden Informationsaustausches mit dem Einsatzkanton oder den Einsatzkantonen;
-l) Orientierung der Mitglieder der KKPKS sowie im Bedarfsfall des Präsidenten
-KKJPD über die Ergebnisse ihrer Aktivitäten.
-Unter dem Vorsitz des Präsidenten der KKPKS gehören der AG OP die folgenden Funktionen und Organe an:
-a) die polizeilichen Konkordatspräsidenten der vier Konkordate;
-b) Vertreter des Bundesamtes für Polizei (fedpol);
-c) Kommandant/en des/der betroffenen Polizeikorps;
-d) Polizeikommandanten der Kantone Zürich und Tessin sowie der Stadt Zürich.
-Je nach Lage kann die AG OP mit Vertretern weiterer Organisationen wie
-Grenzwachtkorps, VBS etc. sowie mit Kommandanten weiterer städtischer Polizeikorps ergänzt werden.
-2
-
-Art. 8
-
-IKKS
-
-Der IKKS entscheidet über den Einsatz derjenigen Kräfte des Bundes, der
-Kantone und der Städte, die nicht dem jeweiligen Einsatzkanton angehören oder
-von diesem freigestellt werden können. Grundsätzlich ist der IKKS dem Kommandanten des einsatzführenden Kantons zu unterstellen. Sind mehrere Kantone vom
-Einsatz betroffen, so wird seine Unterstellung im Einzelfall auf Antrag der AG OP
-durch die AG GIP bestimmt. Die AG GIP unterstellt den IKKS entweder einem
-der einsatzführenden Kantone oder aber der AG OP, wobei diesfalls die AG OP
-während des Einsatzes tatsächlich verfügbar sein muss, um die entsprechenden
-Entscheide fällen zu können.
-1
-
-2
-
-Die KKPKS erlässt für den IKKS eine Musterstabsordnung.
-
-Der Standardstabsorganisation gehören im Normalfall an:
-a) der Stabschef;
-b) ein bis zwei Führungsgehilfen;
-c) je ein Vertreter der Polizeikonkordate;
-d) je ein Vertreter der Korps der Kantone Zürich und Tessin sowie der Stadt Zürich;
-3
-
-4
-
-451.19
-e) ein Vertreter des Bundes.
-Nach Bedarf wird der Stab mit Vertretern weiterer Organisationen wie Armee,
-Grenzwachtkorps, SBB etc. ergänzt.
-Der Stabschef IKKS wird auf Antrag der Einsatzleitung durch die AG OP bestimmt. Die weiteren Stabsangehörigen werden durch ihre Korps bzw. Organisationen bestimmt.
-4
-
-Art. 9
-
-Abläufe
-
-Sobald ein planbares oder unvorhergesehenes Grossereignis bekannt wird, orientiert der in erster Linie betroffene Kanton den Präsidenten der KKPKS, unter dessen Leitung die AG OP zusammentritt. Die Kantone regeln selber, wer innerhalb
-des Kantons und wann mit dem Antrag für einen IKAPOL-Einsatz an das Konkordat gelangt.
-1
-
-Das Konkordat prüft den Antrag und beurteilt den beantragten Kräfteeinsatz.
-Kommt es dabei zum Schluss, dass die Kräfte innerhalb des Konkordats selber und
-trotz bilateraler Unterstützung durch andere Korps nicht ausreichen, stellt es Antrag an die AG OP.
-2
-
-Bei nicht vorhersehbaren Grossereignissen wie beispielsweise Katastrophen
-grossen Ausmasses, die mehrere Kantone betreffen, bildet sich aus der AG GIP
-und der AG OP der polizeiliche Krisenstab, der sich zu einer sofortigen Lagebeurteilung und Beschlussfassung trifft. Dieser polizeiliche Krisenstab bildet den Ansprechpartner für die kantonale und die nationale Katastrophenorganisation.
-3
-
-III. Finanzielles
-Art. 10
-
-(3.)
-
-Entschädigungen für IKAPOL-Einsätze
-
-IKAPOL-Einsätze werden den Kantonen, die Polizeikräfte zur Verfügung stellen,
-mit Fr. 600.– pro Einsatzkraft und 24 Stunden, beginnend ab Abreise im Stammkorps und endend bei Ankunft im Stammkorps, entschädigt. Die Art des Dienstes
-– Einsatz, Bereitschaft, Ruhe – spielt keine Rolle. Es gilt der angebrochene Tag.
-1
-
-Zugunsten des IKAPOL-Einsatzkantons auf Pikett gesetzte Einsatzkräfte im
-Stammkorps, die innerhalb von 24 Stunden im Einsatzraum eintreffen müssen,
-werden pro angebrochenen Tag mit Fr. 200.– pro Einsatzkraft entschädigt. Vorbereitungen inklusive die einsatzorientierte Ausbildung vor einem Einsatz werden
-nicht verrechnet.
-2
-
-Hilfeleistungen von Konkordaten unter sich und bilaterale Unterstützung für Ereignisse, die direkt oder indirekt mit dem IKAPOL-Einsatz-Ereignis zusammenhängen, sind von diesen Konkordaten bzw. Kantonen zu tragen.
-3
-
-5
-
-451.19
-Art. 11
-
-Private Anlässe
-
-Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss
-dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet.
-1
-
-Für die vom Bund als ausserordentliches Ereignis gestützt auf Art. 4 der BWISAbgeltungsverordnung deklarierten Anlässe gelten die IKAPOL-Ansätze.
-2
-
-Art. 12
-
-Territorialprinzip
-
-Für die IKAPOL-Einsätze ist derjenige Kanton kostenpflichtig, auf dessen Territorium die IKAPOL-Kräfte eingesetzt oder zu seinen Gunsten auf Reserve gestellt
-werden.
-1
-
-Beginnt ein IKAPOL-Einsatz im einen Kanton und endet in einem andern, so
-trägt derjenige Kanton die Kosten, in dem der Einsatz begonnen hat.
-2
-
-Art. 13
-
-Übrige Aufwendungen, Spesen
-
-Transport- und Fahrzeugkosten werden nach den Ansätzen des zu unterstützenden Kantons verrechnet, welcher auch Unterkunft und Verpflegung übernimmt.
-Materialkosten können verrechnet werden.
-1
-
-IV. Schlussbestimmungen
-Art. 14
-
-(4.)
-
-Inkrafttreten
-
-Diese Vereinbarung tritt in Kraft, sobald alle Kantone ihren Beitritt erklärt haben. Der Beitritt ist der KKJPD mitzuteilen. Diese teilt das Inkrafttreten dem Bund
-mit.
-1
-
-Art. 15
-
-Änderungen
-
-Auf Antrag eines Kantons leitet die KKJPD umgehend eine Teil- oder Totalrevision der Vereinbarung ein.
-1
-
-2
-
-Die Änderung tritt in Kraft, sobald ihr alle Kantone zugestimmt haben.
-
-Art. 16
-1
-
-Geltungsdauer, Kündigung
-
-Die Vereinbarung gilt unbefristet.
-
-Sie kann mit einer Frist von zwei Jahren auf das Ende jeden Jahres durch Mitteilung an die KKJPD gekündigt werden, frühestens auf das Ende des 10. Jahres seit
-Inkrafttreten.
-2
-
-3
-
-6
-
-Die Kündigung eines Kantons beendet die Vereinbarung.
-
-451.19
-Art. 17
-
-Aufhebung der geltenden Verwaltungsvereinbarung
-
-Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss
-Art. 16 der Bundesverfassung3 aufgehoben.
-1
-
-3
-
-SR 101.
-
-7
-
-451.19
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
--
-
-Erlassdatum Vollzugsbeginn
-06.04.2006
-09.11.2006
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-06.04.2006
-09.11.2006
-Erlass
-
-8
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
--
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | - | 06.04.2006 | 09.11.2006 |
+| Art. 4, Abs. 1, c) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 4, Abs. 1, d) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 4, Abs. 1, h) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 4, Abs. 1, j) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 4, Abs. 1, k) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 5, Abs. 1, a) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 5, Abs. 1, c) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 1 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 2 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, b) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, c) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, d) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, e) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 6, Abs. 2, f) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 1 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 1, j) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 1, l) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 2 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 2, a) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 2, b) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 2, b<sup>bis</sup>) | eingefügt | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 2, c) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 7, Abs. 2, d) | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 8 | Artikeltitel geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 8, Abs. 1 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 8, Abs. 2 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 8, Abs. 3 | aufgehoben | --- | 12.04.2024 | 01.01.2025 |
+| Art. 8, Abs. 4 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 9, Abs. 1 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 9, Abs. 2<sup>bis</sup> | eingefügt | --- | 12.04.2024 | 01.01.2025 |
+| Art. 10, Abs. 1 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 11, Abs. 2 | geändert | --- | 12.04.2024 | 01.01.2025 |
+| Art. 17, Abs. 1 | geändert | --- | 12.04.2024 | 01.01.2025 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 06.04.2006 | 09.11.2006 | Erlass | Grunderlass | - |
+| 12.04.2024 | 01.01.2025 | Art. 4, Abs. 1, c) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 4, Abs. 1, d) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 4, Abs. 1, h) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 4, Abs. 1, j) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 4, Abs. 1, k) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 5, Abs. 1, a) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 5, Abs. 1, c) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 1 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 2 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 2, b) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 2, c) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 2, d) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 2, e) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 6, Abs. 2, f) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 1 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 1, j) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 1, l) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 2 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 2, a) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 2, b) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 2, b<sup>bis</sup>) | eingefügt | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 2, c) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 7, Abs. 2, d) | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 8 | Artikeltitel geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 8, Abs. 1 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 8, Abs. 2 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 8, Abs. 3 | aufgehoben | --- |
+| 12.04.2024 | 01.01.2025 | Art. 8, Abs. 4 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 9, Abs. 1 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 9, Abs. 2<sup>bis</sup> | eingefügt | --- |
+| 12.04.2024 | 01.01.2025 | Art. 10, Abs. 1 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 11, Abs. 2 | geändert | --- |
+| 12.04.2024 | 01.01.2025 | Art. 17, Abs. 1 | geändert | --- |
+
+[^1]: SR 101.
+[^2]: Abgekürzt IKAPOL. In Vollzug ab 9. November 2006.
+[^3]: SR 120.72.
