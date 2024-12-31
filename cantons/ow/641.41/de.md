@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1888/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Steuergesetz
 
 (StV)
 
-vom 18.11.1994 (Stand 01.01.2021)
+vom 18.11.1994 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -90,13 +90,27 @@ als Verordnung:
 
 ###### Art. 10 Mietwert selbstbenutzter Grundstücke (Eigenmietwert) (Art. 23 StG) a. ordentliche Bemessung
 
-<sup>1</sup> Der Mietwert selbstbenutzter nichtlandwirtschaftlicher Grundstücke, selbstbenutzter landwirtschaftlicher Grundstücke gemäss Art. 47 Abs. 3 StG oder selbstbenutzter Anteile an solchen Grundstücken beträgt 3,8 Prozent des Netto-Steuerwerts. \*
+<sup>1</sup> Grundlage für die Berechnung des Mietwerts selbstbenutzter nichtlandwirtschaftlicher Grundstücke, selbstbenutzter landwirtschaftlicher Grundstücke gemäss Art. 47 Abs. 3 StG oder selbstbenutzter Anteile an solchen Grundstücken ist der Steuerwert unter Berücksichtigung der für den Mietwert nicht relevanten Faktoren. Der Mietwert (100 Prozent) für überbaute Grundstücke wird vom Steuerwert für die Mietwertberechnung, unter Berücksichtigung der für den Mietwert nicht relevanten Faktoren gemäss nachfolgender Tabelle berechnet (Steuerwert für die Mietwertberechnung in Fr./Mietwertansatz pro Stufe in Prozent): \*
+
+- a. \* von 1 bis 250 000
+- b. \* von 250 001 bis 500 000
+- c. \* von 500 001 bis 750 000
+- d. \* von 750 001 bis 1 000 000
+- e. \* von 1 000 001 bis 1 250 000
+- f. \* von 1 250 001 bis 1 500 000
+- g. \* ab 1 500 001
+
+Führt die Berechnung zu unrealistischen Ergebnissen, erfolgt die Berechnung aufgrund anderer anerkannter Bewertungsmethoden.
+
+<sup>1a</sup> Der Eigenmietwert beträgt 60 Prozent des Mietwerts (100 Prozent). \*
 
 <sup>2</sup> Der Mietwert selbstbenutzter landwirtschaftlicher Grundstücke wird in Prozenten des Ertragswerts berechnet, wobei der Regierungsrat zu Beginn jeder Steuerperiode den Prozentsatz festlegt. \*
 
 <sup>3</sup> Bei Liegenschaften, die nicht vollständig selbstbenutzt werden, wird der Steuerwert der selbstbenutzten Räume anteilsmässig ermittelt. \*
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Der Regierungsrat legt die für den Mietwert nicht relevanten Faktoren und die weiteren Einzelheiten in Ausführungsbestimmungen fest. \*
 
 ###### Art. 11 b. ausserordentliche Bemessung
 
@@ -191,7 +205,7 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 <sup>1</sup> Die Schätzungswerte (Ertragswert, Realwert, Verkehrswert, Steuerwert) werden nach den Bestimmungen des Schätzungs- und Grundpfandgesetzes[^2] und der zugehörigen Verordnung[^3] festgelegt. \*
 
-<sup>2</sup> Der Netto-Steuerwert für die nichtlandwirtschaftlichen Grundstücke beträgt 65 Prozent des Steuerwerts. \*
+<sup>2</sup> Der Netto-Steuerwert für die nichtlandwirtschaftlichen Grundstücke beträgt 60 Prozent des Steuerwerts. \*
 
 ###### Art. 24 Hausrat (Art. 43 Abs. 4 StG)
 
@@ -554,7 +568,8 @@ geändert durch
 - Nachtrag zum Steuergesetz vom 14. April 2016 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 27. November 2016, OGS 2016, 68), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratsprotokolle vom 10. März und 14. April 2016 (22.15.09), Abstimmungsergebnis der Volksabstimmung vom 27. November 2016 (OGS 2016, 70 und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und 76),
 - Nachtrag zum Steuergesetz vom 5. Dezember 2018 (OGS 2018, 42), Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 2),
 - Nachtrag zum Steuergesetz vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS 2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019, Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis der Volksabstimmung vom 22. September 2019 (OGS 2019, 44 und 47), in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47),
-- Nachtrag zum Steuergesetz vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6)
+- Nachtrag zum Steuergesetz vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6),
+- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37)
 
 OGS 1995, 42
 
@@ -686,6 +701,17 @@ OGS 1995, 42
 | 28.06.2019 | 01.01.2020 | Art. 49a Abs. 1 | geändert | OGS 2019, 43 |
 | 03.12.2020 | 01.01.2021 | Titel 3. | aufgehoben | OGS 2020, 51 |
 | 03.12.2020 | 01.01.2021 | Art. 33 | aufgehoben | OGS 2020, 51 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1 | geändert | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, a. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, b. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, c. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, d. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, e. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, f. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1, g. | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1a | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 10 Abs. 5 | eingefügt | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 23 Abs. 2 | geändert | OGS 2024, 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -706,10 +732,20 @@ OGS 1995, 42
 | Art. 9 | 14.10.2005 | 01.01.2006 | aufgehoben | OGS 2005, 92 |
 | Art. 10 Abs. 1 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
 | Art. 10 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 10 Abs. 1 | 23.05.2024 | 01.01.2025 | geändert | OGS 2024, 36 |
+| Art. 10 Abs. 1, a. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1, b. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1, c. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1, d. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1, e. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1, f. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1, g. | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
+| Art. 10 Abs. 1a | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
 | Art. 10 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 10 Abs. 3 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 10 Abs. 4 | 26.10.2006 | 01.01.2007 | geändert | OGS 2006, 69 |
 | Art. 10 Abs. 4 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
+| Art. 10 Abs. 5 | 23.05.2024 | 01.01.2025 | eingefügt | OGS 2024, 36 |
 | Art. 13 | 28.10.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 65 |
 | Art. 13 Abs. 2 | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
 | Art. 15 Abs. 4 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
@@ -725,6 +761,7 @@ OGS 1995, 42
 | Art. 23 Abs. 1 | 26.10.2006 | 01.01.2007 | geändert | OGS 2006, 69 |
 | Art. 23 Abs. 2 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
 | Art. 23 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 23 Abs. 2 | 23.05.2024 | 01.01.2025 | geändert | OGS 2024, 36 |
 | Titel 1.4. | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 25 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
 | Art. 28 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
