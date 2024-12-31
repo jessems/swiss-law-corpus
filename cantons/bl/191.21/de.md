@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "191.21"
 title: "Verordnung über die Rechnungslegung der Stiftung Kirchengut"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/191.21/versions/2454/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/191.21/versions/4092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4168"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Rechnungslegung der Stiftung Kirchengut
 
-Vom 23.01.2018 (Stand 01.01.2019)
+Vom 23.01.2018 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -57,9 +57,15 @@ beschliesst:
 
 <sup>1</sup> Der Stiftungsrat beschliesst die Jahresrechnung innert 6 Monaten nach der vergangenen Jahresperiode.
 
-<sup>2</sup> Die kantonale Finanzkontrolle revidiert die Jahresrechnung gemäss dem Standard der eingeschränkten Revision.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Jahresrechnungen sind während 11 Jahren aufzubewahren.
+
+###### § 6 \* Revisionsstelle
+
+<sup>1</sup> Der Regierungsrat ernennt eine Revisionsstelle.
+
+<sup>2</sup> Die Revisionsstelle prüft jährlich die Jahresrechnung gemäss dem Standard der eingeschränkten Revision.
 
 GS 2018.003
 
@@ -70,6 +76,8 @@ GS 2018.003
 | 23.01.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.003 |
 | 25.06.2019 | 01.01.2019 | § 4 Abs. 2 | geändert | GS 2019.039 |
 | 25.06.2019 | 01.01.2019 | § 4 Abs. 3 | geändert | GS 2019.039 |
+| 10.12.2024 | 01.01.2025 | § 5 Abs. 2 | aufgehoben | GS 2024.068 |
+| 10.12.2024 | 01.01.2025 | § 6 | eingefügt | GS 2024.068 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -78,6 +86,8 @@ GS 2018.003
 | Erlass | 23.01.2018 | 01.01.2018 | Erstfassung | GS 2018.003 |
 | § 4 Abs. 2 | 25.06.2019 | 01.01.2019 | geändert | GS 2019.039 |
 | § 4 Abs. 3 | 25.06.2019 | 01.01.2019 | geändert | GS 2019.039 |
+| § 5 Abs. 2 | 10.12.2024 | 01.01.2025 | aufgehoben | GS 2024.068 |
+| § 6 | 10.12.2024 | 01.01.2025 | eingefügt | GS 2024.068 |
 
 [^1]: SGS 191.2
 [^2]: SGS 310
