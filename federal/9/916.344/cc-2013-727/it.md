@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/727"
 title: "Ordinanza del 23 ottobre 2013 concernente gli effettivi massimi per la produzione di carne e di uova (Ordinanza sugli effettivi massimi, OEMas)"
 short: "OEMas"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2013-727-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2013-727-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente gli effettivi massimi per la produzione<br>di carne e d
 
 (Ordinanza sugli effettivi massimi, OEMas)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2024)
+del 23 ottobre 2013 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -98,41 +98,42 @@ Il gestore deve notificare all’UFAG entro un mese qualsiasi modifica delle con
 
 La revoca dell’autorizzazione è possibile in ogni momento se le prescrizioni sulla protezione degli animali o sulla protezione delle acque non sono state osservate e non è stato posto rimedio alle irregolarità entro il termine impartito dall’UFAG.
 
-# Sezione 4: Aziende di allevamento di suini che valorizzano i sottoprodotti<br>di aziende di trasformazione del latte o di derrate alimentari nonché aziende con attività sperimentale e di ricerca
+# Sezione 4: Aziende di allevamento di suini che valorizzano sottoprodotti di aziende di trasformazione del latte e di derrate alimentari o rifiuti alimentari nonché aziende con attività sperimentale e di ricerca[^6]
 
-###### Art. 10 Effettivi consentiti per aziende di allevamento di suini che<br>valorizzano sottoprodotti di aziende di trasformazione del latte<br>e di derrate alimentari
+###### Art. 10[^7] Effettivi consentiti per aziende di allevamento di suini che valorizzano sottoprodotti di aziende di trasformazione del latte e di derrate alimentari o rifiuti alimentari
 
 <sup>1</sup>
 
-L’UFAG, su domanda, autorizza effettivi superiori a quelli di cui all’articolo 2 ad aziende di allevamento di suini che valorizzano i sottoprodotti di aziende di trasformazione del latte o di derrate alimentari, se queste in media in un anno:
+L’UFAG, su domanda, autorizza effettivi superiori a quelli di cui all’articolo 2 ad aziende di allevamento di suini che valorizzano i sottoprodotti provenienti dalla trasformazione del latte e di derrate alimentari o i rifiuti alimentari menzionati nell’allegato, se è adempiuta una delle seguenti condizioni:
 
-- a. coprono almeno il 25 per cento del fabbisogno energetico dei suini con sottoprodotti provenienti dalla trasformazione del latte;
-- b. coprono almeno il 40 per cento del fabbisogno energetico dei suini con sottoprodotti di derrate alimentari non provenienti dalla trasformazione del latte; o
-- c. coprono almeno il 40 per cento del fabbisogno energetico dei suini con sottoprodotti provenienti dalla trasformazione del latte e con sottoprodotti di derrate alimentari non provenienti dalla trasformazione del latte.
+- a. nella media di un anno almeno il 25 per cento del fabbisogno energetico dei suini è coperto con sottoprodotti provenienti dalla trasformazione del latte;
+- b. se meno del 25 per cento del fabbisogno energetico è coperto con sottoprodotti provenienti dalla trasformazione del latte, almeno il 40 per cento del fabbisogno energetico è coperto con sottoprodotti o rifiuti alimentari.
 
 <sup>2</sup>
 
 L’autorizzazione è concessa soltanto se:
 
-- a. il Cantone nel cui territorio risultano i sottoprodotti conferma per scritto che lo smaltimento è un compito d’interesse pubblico e d’importanza regionale;
-- b. l’azienda di trasformazione del latte o di derrate alimentari dalla quale provengono i sottoprodotti è ubicata a una distanza di percorso di al massimo 75 km;
-- c. i sottoprodotti finora non sono stati ritirati da altre aziende o queste non sono disposte a continuare a ritirarli;
-- d. il ritiro dei sottoprodotti è stabilito in un contratto scritto tra il richiedente e l’azienda di trasformazione del latte o di derrate alimentari da cui provengono i sottoprodotti; il contratto deve contenere dati sul contenuto dei sottoprodotti e sulla quantità valorizzata nell’arco di un anno;
+- a. il Cantone nel cui territorio risultano i sottoprodotti o i rifiuti alimentari conferma per scritto che lo smaltimento è un compito d’interesse pubblico e d’importanza regionale;
+- b. l’azienda dalla quale provengono i sottoprodotti o i rifiuti alimentari è ubicata a una distanza di percorso di al massimo 100 km;
+- c. i sottoprodotti o i rifiuti alimentari non sono ancora stati ritirati o non sono più ritirati da altre aziende;
+- d. il ritiro dei sottoprodotti o dei rifiuti alimentari è stabilito in un contratto scritto tra il richiedente e l’azienda dalla quale provengono i sottoprodotti o i rifiuti alimentari destinati al foraggiamento; il contratto deve contenere dati sul contenuto dei sottoprodotti o dei rifiuti alimentari e sulla quantità di sottoprodotti o rifiuti alimentari valorizzata nell’arco di un anno;
 - e. il richiedente, oltre ai suini, non detiene altri animali per i quali si applica la presente ordinanza, a meno che gli animali siano detenuti come animali da reddito esclusivamente per uso personale o come animali da compagnia;
 - f.
   il Cantone in cui si trovano le unità di produzione conferma per scritto che:
   - 1. con gli effettivi esistenti sono adempiute le prescrizioni sulla protezione degli animali, e
   - 2. gli effettivi richiesti consentono di osservare le prescrizioni sulle acque.
 
-<sup>3</sup> L’UFAG rilascia l’autorizzazione in funzione della quantità di sottoprodotti valorizzati.
+<sup>3</sup> L’UFAG rilascia l’autorizzazione in funzione della quantità di sottoprodotti e di rifiuti alimentari il cui ritiro è stabilito in un contratto.
 
-###### Art. 11 Elenco dei sottoprodotti
+###### Art. 11 Elenco dei sottoprodotti e dei rifiuti alimentari nonché tenore energetico computabile[^8]
 
-<sup>1</sup> I sottoprodotti di aziende di trasformazione del latte o di derrate alimentari presi in considerazione per il rilascio di un’autorizzazione secondo l’articolo 10 sono elencati nell’allegato.
+<sup>1</sup> I sottoprodotti e i rifiuti alimentari presi in considerazione per il rilascio di un’autorizzazione secondo l’articolo 10 sono elencati nell’allegato.[^9]
+
+<sup>1bis</sup> Nel calcolo per stabilire in che misura i sottoprodotti e i rifiuti alimentari coprono il fabbisogno energetico dei suini va preso in considerazione al massimo il tenore energetico indicato nell’allegato.[^10]
 
 <sup>2</sup>
 
-L’UFAG può modificare l’allegato. I sottoprodotti sono inseriti nell’allegato se adempiono le seguenti condizioni:
+L’UFAG inserisce nell’allegato i sottoprodotti e i rifiuti alimentari che adempiono le seguenti condizioni:[^11]
 
 - a. non sono espressamente prodotti per il foraggiamento di suini;
 - b. contengono molta acqua e si deteriorano, senza aggiunta di conservanti, al massimo entro 30 giorni;
@@ -142,7 +143,14 @@ L’UFAG può modificare l’allegato. I sottoprodotti sono inseriti nell’alle
 
 ###### Art. 12 Effettivi consentiti per aziende con attività sperimentale e di ricerca
 
-<sup>1</sup> L’UFAG, su domanda, autorizza effettivi superiori a quelli di cui all’articolo 2 alle aziende sperimentali della Confederazione e alle stazioni di ricerca agronomica della Confederazione, all’Aviforum di Zollikofen e al Centro degli esami funzionali d’ingrasso e di macellazione di Sempach a condizione che sia necessario per l’esecuzione di esperimenti e prove.
+<sup>1</sup> L’UFAG, su domanda, autorizza effettivi superiori a quelli di cui all’articolo 2 alla stazione di ricerca agronomica della Confederazione e alle aziende sperimentali a condizione che ciò sia necessario per l’esecuzione di esperimenti.[^12]
+
+<sup>1bis</sup>
+
+Alle aziende sperimentali è concessa l’autorizzazione se dimostrano che:
+
+- a. la loro attività sperimentale si fonda su una base scientifica; e
+- b. impiegano i risultati della sperimentazione per sostenere la produzione animale svizzera.[^13]
 
 <sup>2</sup>
 
@@ -177,7 +185,7 @@ La revoca dell’autorizzazione è possibile in ogni momento se le prescrizioni 
 
 ###### Art. 18
 
-<sup>1</sup> Le aziende che nel 1994 hanno ricevuto contributi in virtù dell’ordinanza del 13 gennaio 1993[^6] concernente i contributi per la cessazione dell’esercizio aziendale, possono, durante i 20 anni successivi alla riduzione degli effettivi o alla cessazione della produzione, aumentare gli effettivi o riprendere la produzione soltanto se l’UFAG lo ha autorizzato.
+<sup>1</sup> Le aziende che nel 1994 hanno ricevuto contributi in virtù dell’ordinanza del 13 gennaio 1993[^14] concernente i contributi per la cessazione dell’esercizio aziendale, possono, durante i 20 anni successivi alla riduzione degli effettivi o alla cessazione della produzione, aumentare gli effettivi o riprendere la produzione soltanto se l’UFAG lo ha autorizzato.
 
 <sup>2</sup> L’UFAG può autorizzare un’azienda ad aumentare gli effettivi o a riprendere la produzione non appena il contributo versato all’atto della cessazione dell’esercizio per la costruzione dell’edificio è rimborsato proporzionalmente. In tal caso è accordato un condono del 5 per cento per ogni anno trascorso dal versamento.
 
@@ -219,7 +227,7 @@ Le tasse per animale tenuto in sovrannumero all’anno ammontano:
 
 # Sezione 7: Autorizzazione per nuovi edifici e lavori di trasformazione
 
-###### Art. 21[^7]
+###### Art. 21[^15]
 
 Le competenti autorità cantonali possono autorizzare la costruzione o la trasformazione di edifici per effettivi che superano quelli di cui agli articoli 2 e 3 o, nel caso di una comunità aziendale o di una comunità aziendale settoriale, che superano quelli di cui all’articolo 4 soltanto se l’UFAG ha precedentemente autorizzato effettivi più elevati in conformità dell’articolo 5, 10 o 12.
 
@@ -233,11 +241,11 @@ Le competenti autorità cantonali possono autorizzare la costruzione o la trasfo
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza del 26 novembre 2003[^8] sugli effettivi massimi è abrogata.
+L’ordinanza del 26 novembre 2003[^16] sugli effettivi massimi è abrogata.
 
 ###### Art. 24 Disposizioni transitorie
 
-<sup>1</sup> Le autorizzazioni eccezionali rilasciate alle aziende che possono tenere un effettivo superiore a quello di cui all’articolo 2, poiché usano sottoprodotti della macellazione o di macellerie e resti alimentari a scopo foraggero, conformemente all’ordinanza del 26 novembre 2003[^9] sugli effettivi massimi, restano valide fino alla loro scadenza.
+<sup>1</sup> Le autorizzazioni eccezionali rilasciate alle aziende che possono tenere un effettivo superiore a quello di cui all’articolo 2, poiché usano sottoprodotti della macellazione o di macellerie e resti alimentari a scopo foraggero, conformemente all’ordinanza del 26 novembre 2003[^17] sugli effettivi massimi, restano valide fino alla loro scadenza.
 
 <sup>2</sup> Le aziende che, a causa del divieto di usare sottoprodotti della macellazione o di macellerie e resti alimentari a scopo foraggero, non possono procurarsi sottoprodotti di derrate alimentari di cui all’allegato in quantità sufficiente per ottenere una nuova autorizzazione, devono riportare gli effettivi entro il 31 dicembre 2015 a quelli di cui agli articoli 2 e 3 o ai limiti stabiliti nella nuova autorizzazione.
 
@@ -249,46 +257,54 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 Allegato
 
-(art. 11 e 24 cpv. 2)
+(art. 11)
 
-# Elenco dei sottoprodotti di derrate alimentari<br>secondo l’articolo 11
+# Elenco dei sottoprodotti e dei rifiuti alimentari <br>secondo l’articolo 11
 
-| Denominazione |  | Sottoprodotto della … | SS <br>(g/kg) | EDS<br>(MJ/kg) |
+| Denominazione | Sottoprodotto della … | Sostanza secca (g/kg) | Tenore energetico max. considerato<br>(MJ EDS/kg) |  |
 |---|---|---|---|---|
 | 1. Sottoprodotti provenienti dalla trasformazione del latte: |  |  |  |  |
 | 1.1 | Latticello | Fabbricazione del burro | 65 | 1,1 |
 | 1.2 | Latticello 20 % | Fabbricazione del burro | 200 | 3,4 |
 | 1.3 | Latticello 30 % | Fabbricazione del burro | 300 | 5,1 |
 | 1.4 | Scarti di formaggio | Fabbricazione del formaggio | 700 | 17,5 |
-| 1.5 | Siero di latte (=siero) | Fabbricazione del formaggio |  |  |
+| 1.5 | Siero di latte (=siero): | Fabbricazione del formaggio |  |  |
 | [tab]1.5.1 | [tab]Formaggio a pasta dura |  | 60 | 0,9 |
 | [tab]1.5.2 | [tab]Formaggio a pasta molle |  | 53 | 0,8 |
 | [tab]1.5.3 | [tab]Ricotta |  | 60 | 0,9 |
-| [tab]1.5.4 | [tab]Concentrato di siero di latte |  |  |  |
+| [tab]1.5.4 | [tab]Concentrato di siero di latte: |  |  |  |
 |  | – 12 % |  | 120 | 1,8 |
 |  | – 18 % |  | 180 | 2,6 |
 |  | – 25 % |  | 250 | 3,7 |
 | 1.6 | Permeato | Estrazione di proteine a partire da latte scremato o siero di latte | 40 | 0,6 |
-| 1.7 | Miscele ottenute dal risciacquo di prodotti lattieri | Trasformazione del latte | 80 | 1,6 |
-| 2. Sottoprodotti di derrate alimentari non provenienti dalla trasformazione del latte: |  |  |  |  |
-| 2.1 | Amido di frumento liquido | Fabbricazione dell’amido | 170 | 2,7 |
-| 2.2 | Sottoprodotto della <br>fabbricazione del tofu | Fabbricazione del tofu | 200 | 2,6 |
-| 2.3 | Trebbie di birra fresche | Fabbricazione della birra | 220 | 2.2 |
-| 2.4 | Scarti di verdura / <br>zuppa di scarti di verdura | Trasformazione della verdura | 120 | 1,7 |
-| 2.5 | Paste | Fabbricazione di paste | 675 | 11.3 |
-| 2.6 | Resti di pane | Fabbricazione di prodotti<br>da forno | 770 | 13.4 |
-| 2.7 | Resti di pan di spagna e sottoprodotti della panetteria | Fabbricazione di prodotti<br>da forno | 940 | 17.8 |
-| 2.8 | Scarti di patate | Trasformazione delle patate | 150 | 1,9 |
-| 2.9 | Lieviti | Fabbricazione della<br>birra/panetteria | 100 | 1,4 |
-| 2.10 | Resti di bevande con <br>permeato di latte | Fabbricazione di bevande<br>con permeato di latte | 100 | 1,7 |
-| SS = sostanza secca EDS = energia digeribile suini |  |  |  |  |
+| 1.7 | Miscele ottenute dal <br>risciacquo di prodotti <br>lattieri | Trasformazione del latte | 80 | 1,6 |
+| 2. Sottoprodotti non provenienti dalla trasformazione del latte e rifiuti alimentari: |  |  |  |  |
+| 2.1 | Amido di frumento liquido |  | 170 | 2,7 |
+| 2.2 | Sottoprodotto della<br>fabbricazione del tofu |  | 200 | 2,6 |
+| 2.3 | Trebbie di birra fresche |  | 220 | 2.2 |
+| 2.4 | Scarti di verdura o<br>zuppa di scarti di verdura |  | 120 | 1,7 |
+| 2.5 | Paste |  | 675 | 11.3 |
+| 2.6 | Resti di pane |  | 770 | 13.4 |
+| 2.7 | Resti di biscotti e <br>sottoprodotti della <br>panetteria |  | 940 | 17.8 |
+| 2.8 | Scarti di patate |  | 150 | 1,9 |
+| 2.9 | Lieviti |  | 100 | 1,4 |
+| 2.10 | Resti di bevande con <br>permeato di latte |  | 100 | 1,7 |
+| EDS = energia digeribile suini |  |  |  |  |
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4571).
-[^3]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
-[^4]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
+[^2]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4571).
+[^3]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
+[^4]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
 [^5]: RS 910.13
-[^6]: [RU 1993 865, 1598 all. 2 n. 5; 1994 784. RU 1995 217]
-[^7]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
-[^8]: [RU 2003 4933, 2010 5881, 2011 2407, 2013 679]
-[^9]: RU 2003 4933
+[^6]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^7]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^8]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^9]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^10]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^11]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^12]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^13]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 688).
+[^14]: [RU 1993 865, 1598 all. 2 n. 5; 1994 784. RU 1995 217]
+[^15]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
+[^16]: [RU 2003 4933, 2010 5881, 2011 2407, 2013 679]
+[^17]: RU 2003 4933
