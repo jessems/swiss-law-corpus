@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.800"
 title: "Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.800/versions/2122/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.800/versions/3442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18904"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant l'exécution de la loi sur l'utilisation des forces hyd
 
 (RELcFH)
 
-du 04.07.1990 (état 01.01.2018)
+du 04.07.1990 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -273,7 +273,7 @@ f = facteur de correction tenant compte des hauteurs de chute et des débits dis
 
 ###### Art. 36 Fonds de préfinancement des FMV (art. 71 al. 2 LcFH)
 
-<sup>1</sup> Le fonds créé par l'article 71 alinéa 2 LcFH est un fonds spécial géré par le Département des finances, à qui il incombe de placer les sommes déposées aux meilleures conditions de rendement et de sécurité. \*
+<sup>1</sup> Le fonds créé par l'article 71 alinéa 2 LcFH est un fonds spécial géré par le Département des finances. \*
 
 <sup>2</sup> Lorsque le capital social des Forces motrices valaisannes SA est augmenté, l'administration de la société demandera au Conseil d'Etat de mettre des montants du fonds spécial à disposition pour libérer les actions nouvellement émises.
 
@@ -336,6 +336,7 @@ RCV RO/AGS 1990 f 211 | d 211
 | 25.09.2013 | 20.12.2013 | Art. 34 al. 1 | modifié | BO/Abl. 51/2013 |
 | 18.12.2013 | 01.01.2015 | Art. 36 al. 1 | modifié | BO/Abl. 15/2014 |
 | 10.11.2016 | 01.01.2018 | Art. 36 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
+| 21.08.2024 | 01.01.2025 | Art. 36 al. 1 | modifié | RO/AGS 2025-005 |
 
 # Tableau des modifications par disposition
 
@@ -350,3 +351,4 @@ RCV RO/AGS 1990 f 211 | d 211
 | Art. 34 al. 1 | 25.09.2013 | 20.12.2013 | modifié | BO/Abl. 51/2013 |
 | Art. 36 al. 1 | 18.12.2013 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
 | Art. 36 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 36 al. 1 | 21.08.2024 | 01.01.2025 | modifié | RO/AGS 2025-005 |

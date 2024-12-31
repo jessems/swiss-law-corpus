@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.800"
 title: "Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.800/versions/2122/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.800/versions/3442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18904"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend die Ausführung des Gesetzes über die Nutzbarmachung de
 
 (RAkWRG)
 
-vom 04.07.1990 (Stand 01.01.2018)
+vom 04.07.1990 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -273,7 +273,7 @@ f = Korrekturfaktor für ungenützte Wassermengen und Gefälle
 
 ###### Art. 36 Vorausfinanzierungsfonds WEG (Art. 71 Abs. 2 kWRG)
 
-<sup>1</sup> Beim nach Artikel 71 Absatz 2 kWRG gebildeten Fonds handeltes sich um einen Spezialfonds, der vom Finanzdepartement verwaltet wird. Diesem obliegt die sichere Anlage der hinterlegten Summen zu den bestmöglichen Ertragsbedingungen. \*
+<sup>1</sup> Beim nach Artikel 71 Absatz 2 kWRG gebildeten Fonds handeltes sich um einen Spezialfonds, der vom Finanzdepartement verwaltet wird. \*
 
 <sup>2</sup> Sobald das Aktienkapital der Walliser Elektrizitätsgesellschaft AG erhöht wird, verlangt die Verwaltung der Gesellschaft beim Staatsrat, dass Beträge von diesem Spezialfonds zur Liberierung der neu herausgegebenen Aktien zur Verfügung gestellt werden.
 
@@ -336,6 +336,7 @@ CSW RO/AGS 1990 f 211 | d 211
 | 25.09.2013 | 20.12.2013 | Art. 34 Abs. 1 | geändert | BO/Abl. 51/2013 |
 | 18.12.2013 | 01.01.2015 | Art. 36 Abs. 1 | geändert | BO/Abl. 15/2014 |
 | 10.11.2016 | 01.01.2018 | Art. 36 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
+| 21.08.2024 | 01.01.2025 | Art. 36 Abs. 1 | geändert | RO/AGS 2025-005 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -350,3 +351,4 @@ CSW RO/AGS 1990 f 211 | d 211
 | Art. 34 Abs. 1 | 25.09.2013 | 20.12.2013 | geändert | BO/Abl. 51/2013 |
 | Art. 36 Abs. 1 | 18.12.2013 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
 | Art. 36 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 36 Abs. 1 | 21.08.2024 | 01.01.2025 | geändert | RO/AGS 2025-005 |
