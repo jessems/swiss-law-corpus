@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.42"
 title: "Pensionskassenreglement"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/247711/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18123"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 177.42
 
 Pensionskassenreglement (R PKTG)
-vom 12. Juni 2019 (Stand 1. Juli 2024)
+vom 12. Juni 2019 (Stand 1. Januar 2025)
 
 Erlassen von der Pensionskassenkommission der Pensionskasse Thurgau.
 
@@ -914,8 +914,8 @@ der Gesuchstellung eine Bearbeitungspauschale in der von der Pensionskassenkommi
 Koordination der Leistungen
 1 Invaliden- und Hinterlassenenleistungen werden gekürzt, sofern sie zusammen mit
 anderen anrechenbaren Einkünften gemäss Abs. 2 90 % des letzten der Versicherung
-zugrunde liegenden Jahreslohns zuzüglich zwischenzeitlicher Rentenanpassung
-übersteigen.
+zugrunde liegenden Jahreslohns unter Berücksichtigung der generellen Lohnentwicklung der vom Kanton besoldeten Personen übersteigen. Vorbehalten bleibt
+§ 81. *
 2 Als anrechenbare Einkünfte im Sinne von Abs. 1 gelten:
 1.
 Renten der AHV/IV (und/oder in- und ausländischer Sozialversicherungen),
@@ -1471,6 +1471,18 @@ dem 1. Januar 2022 entstanden ist, gelten in Bezug auf die Invalidenrente gemäs
 
 R PKTG
 
+§ 81 *
+Massgebender Jahreslohn für Koordination der Leistungen
+1 Für Invaliden- und Hinterlassenenrenten gilt für die Koordination der Leistungen
+nach § 51 bis 31. Dezember 2024 der letzte der Versicherung zugrunde liegende
+Jahreslohn zuzüglich zwischenzeitlicher Rentenanpassung.
+
+34
+
+177.42
+
+R PKTG
+
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
@@ -1517,8 +1529,6 @@ Erlass
 § 24 Abs. 1
 § 24 Abs. 1
 § 24 Abs. 2
-
-34
 
 Beschluss
 12.06.2019
@@ -1704,6 +1714,8 @@ Amtsblatt
 52/2023
 45/2022
 
+35
+
 177.42
 
 R PKTG
@@ -1734,6 +1746,7 @@ Element
 § 50 Abs. 3
 § 50 Abs. 3bis
 § 50 Abs. 3bis
+§ 51 Abs. 1
 § 63 Abs. 3
 § 65 Abs. 1
 § 65 Abs. 1bis
@@ -1744,12 +1757,13 @@ Element
 § 69 Abs. 2
 § 79 Abs. 1
 § 80
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
+§ 81
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 02
+Anhang 02
+Anhang 02
 
 Beschluss
 06.12.2023
@@ -1777,6 +1791,7 @@ Beschluss
 09.12.2020
 09.12.2020
 06.12.2023
+04.12.2024
 09.12.2020
 18.09.2024
 18.09.2024
@@ -1787,6 +1802,7 @@ Beschluss
 06.12.2023
 18.09.2024
 09.06.2021
+04.12.2024
 12.06.2019
 07.11.2022
 06.12.2023
@@ -1820,6 +1836,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2024
+01.01.2025
 01.01.2021
 01.07.2024
 01.07.2024
@@ -1830,6 +1847,7 @@ Inkrafttreten
 01.01.2024
 01.07.2024
 01.01.2022
+01.01.2025
 01.01.2020
 01.01.2023
 01.01.2024
@@ -1837,20 +1855,16 @@ Inkrafttreten
 01.01.2021
 01.01.2023
 
-Anhang 2
-Anhang 3
-Anhang 3
-Anhang 4
+Anhang 02
+Anhang 02
 
 06.12.2023
-12.06.2019
-12.06.2019
-12.06.2019
+04.12.2024
 
 01.01.2024
-01.01.2020
-01.01.2020
-01.01.2020
+01.01.2025
+
+36
 
 Änderung
 aufgehoben
@@ -1878,15 +1892,17 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
@@ -1896,9 +1912,7 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
-eingefügt
 Inhalt geändert
-eingefügt
 
 Amtsblatt
 52/2023
@@ -1926,6 +1940,7 @@ Amtsblatt
 53/2020
 53/2020
 52/2023
+3/2025
 53/2020
 48/2024
 48/2024
@@ -1936,6 +1951,7 @@ Amtsblatt
 52/2023
 48/2024
 50/2021
+3/2025
 41/2019
 45/2022
 52/2023
@@ -1943,35 +1959,40 @@ Amtsblatt
 53/2020
 45/2022
 52/2023
-41/2019
-51/2019
-41/2019
-
-35
+3/2025
 
 177.42
 
 R PKTG
 
 Element
-Anhang 5
-Anhang 5
+Anhang 03
+Anhang 03
+Anhang 04
+Anhang 05
+Anhang 05
 
 Beschluss
+12.06.2019
+12.06.2019
+12.06.2019
 12.06.2019
 06.12.2023
 
 Inkrafttreten
 01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2024
 
-Anhang 6
-Anhang 6
-Anhang 7
-Anhang 7
-Anhang 8
-Anhang 9
-Anhang 9
+Anhang 06
+Anhang 06
+Anhang 07
+Anhang 07
+Anhang 08
+Anhang 09
+Anhang 09
 
 12.06.2019
 06.12.2023
@@ -1989,9 +2010,10 @@ Anhang 9
 01.01.2022
 01.01.2024
 
-36
-
 Änderung
+eingefügt
+Inhalt geändert
+eingefügt
 eingefügt
 Name und Inhalt
 geändert
@@ -2005,6 +2027,9 @@ Inhalt geändert
 
 Amtsblatt
 41/2019
+51/2019
+41/2019
+41/2019
 52/2023
 41/2019
 52/2023
@@ -2013,6 +2038,8 @@ Amtsblatt
 41/2019
 50/2021
 52/2023
+
+37
 
 177.42
 
@@ -2076,35 +2103,35 @@ Verordnung über die Wohneigentumsförderung
 R PKTG
 
 Anhang 2: Massgebende Beträge
-(Stand 01.01.2024)
+(Stand 01.01.2025)
 Maximale AHV-Altersrente
 
-Fr. 29'400
+Fr. 30'240
 
 Minimale AHV-Altersrente
 
-Fr. 14'700
+Fr. 15'120
 
 Mindestlohn (Eintrittsschwelle) gemäss BVG (3/4 der max. AHVAltersrente)
 
-Fr. 22'050
+Fr. 22'680
 
 Freiwillige Eintrittsschwelle
 
-Fr. 14'700
+Fr. 15'120
 
 Maximum des Koordinationsabzugs (3/4 der max. AHV-Altersrente)
 
-Fr. 22'050
+Fr. 22'680
 
 Maximum des versicherten Jahreslohns
 (BVG-Obergrenze abzüglich Koordinationsabzug)
 
-Fr. 859'950
+Fr. 884'520
 
 Zinssatz zur Verzinsung der Sparguthaben
 
-2.50 %
+3.50 %
 
 Mindestzinssatz gemäss BVG
 
