@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.100"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/242156/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EGzZPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2022)
+Vom 16. Juni 2010 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -79,110 +79,106 @@ der Schlichtungsbehörde für Gleichstellungssachen bei Streitigkeiten nach
 dem bundesrechtlichen Gleichstellungsgesetz10).
 2
 Die örtliche Zuständigkeit der Schlichtungsbehörde richtet sich nach den Bestimmungen der Zivilprozessordnung über den Gerichtsstand.
-Art. 4
+Art. 4 *
+Art. 5
+
+…
 
 Erstinstanzliches Gericht
-1. Einzelrichterin, Einzelrichter
+1. Regionalgericht *
 1
-Soweit das Bundesrecht oder das kantonale Recht nichts anderes bestimmt, entscheidet ein Mitglied des Regionalgerichts in einzelrichterlicher Kompetenz: *
-a)
-in Angelegenheiten, für die das summarische Verfahren gilt;
-b)
-bei vermögensrechtlichen Streitigkeiten im Betrag bis 5000 Franken;
-c)
-über die Ehescheidung, Ehetrennung oder die Auflösung der eingetragenen
-Partnerschaft auf gemeinsames Begehren bei umfassender Einigung;
-d)
-über die Vollstreckung;
-e)
-über Widerhandlungen gegen gerichtliche Verbote im Sinn der Zivilprozessordnung11).
+Soweit das Bundesrecht oder das kantonale Recht nichts anderes bestimmt, amtet
+das Regionalgericht als erstinstanzliches Zivilgericht. *
 2
-Sie oder er erledigt Rechtshilfegesuche, soweit nicht das Kantonsgericht dafür zuständig ist.
-Art. 5
-2. Kollegialgericht
-1
-Das Regionalgericht amtet als erstinstanzliches Zivilgericht, soweit nicht die Einzelrichterin oder der Einzelrichter zuständig ist. *
-2
-Es entscheidet in Fünferbesetzung:
-a)
-in Angelegenheiten, für die das ordentliche Verfahren gilt;
+Es entscheidet in einzelrichterlicher Kompetenz: *
+a) * über Angelegenheiten, für die das summarische Verfahren gilt;
+b) * über Angelegenheiten, für die das vereinfachte Verfahren gilt;
+c) * über besondere familienrechtliche Verfahren, Kinderbelange in familienrechtlichen Angelegenheiten und Verfahren bei eingetragener Partnerschaft;
+d) * über Widerhandlungen gegen gerichtliche Verbote im Sinne der Zivilprozessordnung;
+e) * über Rechtshilfegesuche, soweit nicht das Obergericht zuständig ist;
+f) * wenn eine Eingabe offensichtlich unzulässig oder offensichtlich unbegründet
+ist.
+3
+Über Streitigkeiten gemäss Absatz 2 Litera b und Litera c entscheidet das Regionalgericht in Dreierbesetzung, wenn dies von einer Partei in der ersten Rechtsschrift
+beantragt wird, der Streitwert 10 000 Franken übersteigt und die Eingabe nicht offensichtlich unzulässig oder offensichtlich unbegründet ist. *
 8)
 
 BR 492.100
 SR 272
 10)
 SR 151.1
-11)
-SR 272
 9)
 
 2
 
 320.100
-b)
+4
 
-wenn der Streitwert für die Beschwerde in Zivilsachen an das Bundesgericht
-erreicht ist;
-c)
-über Rechtsfragen von grundsätzlicher Bedeutung;
-d)
-auf Anordnung der oder des Vorsitzenden.
-3
-In den anderen Fällen entscheidet das Regionalgericht in Dreierbesetzung. *
+In den anderen Fällen entscheidet das Regionalgericht in der im Gerichtsorganisationsgesetz11) vorgesehenen Besetzung. *
 Art. 6
-3. Kantonsgericht
+2. Obergericht *
 1
-Das Kantonsgericht beurteilt als erstinstanzliches Gericht die Fälle, in denen das
-Bundesrecht eine einzige kantonale Instanz vorsieht, soweit nicht das Verwaltungsgericht zuständig ist.
+Das Obergericht beurteilt als erstinstanzliches Zivilgericht die Fälle, in denen das
+Bundesrecht eine einzige kantonale Instanz vorsieht. *
 2
-Es entscheidet in einzelrichterlicher Kompetenz über:
-a)
-den Rechtsschutz in klaren Fällen bei Streitigkeiten, für die das Bundesrecht
-eine einzige kantonale Instanz vorsieht;
-b)
-Schiedsgerichtssachen mit Ausnahme der Beurteilung von Beschwerden und
-Revisionsgesuchen.
+Es entscheidet in einzelrichterlicher Kompetenz: *
+a) * über Streitigkeiten bis zu einem Streitwert von 10 000 Franken;
+abis) * über Angelegenheiten, für die das summarische Verfahren gilt;
+b) * über Schiedsgerichtssachen mit Ausnahme der Beurteilung von Beschwerden
+und Revisionsgesuchen.
+3
+In den anderen Fällen entscheidet das Obergericht in der im Gerichtsorganisationsgesetz12) vorgesehenen Besetzung. *
 Art. 7
 Rechtsmittelinstanz
 1
-Das Kantonsgericht beurteilt als Rechtsmittelinstanz zivilrechtliche Berufungen
-und Beschwerden.
+Das Obergericht beurteilt als Rechtsmittelinstanz Berufungen und Beschwerden. *
 2
-Es entscheidet in einzelrichterlicher Kompetenz, wenn:
-a)
-der Streitwert 5000 Franken nicht überschreitet;
-b)
-ein Rechtsmittel offensichtlich unzulässig oder offensichtlich begründet oder
-unbegründet ist.
+Es entscheidet in einzelrichterlicher Kompetenz: *
+a) * über Beschwerden;
+abis) * über Berufungen gegen Entscheide im summarischen Verfahren;
+b) * wenn ein Rechtsmittel offensichtlich unzulässig oder offensichtlich begründet
+oder unbegründet ist.
+3
+Über Streitigkeiten gemäss Absatz 2 Litera a und Litera abis entscheidet das Obergericht in Dreierbesetzung, wenn dies von einer Partei in der ersten Rechtsschrift beantragt wird, der Streitwert 10 000 Franken übersteigt und das Rechtsmittel nicht offensichtlich unzulässig oder offensichtlich begründet oder unbegründet ist. *
+4
+In den anderen Fällen entscheidet das Obergericht in der im Gerichtsorganisationsgesetz13) vorgesehenen Besetzung. *
 
 3. Ergänzende Bestimmungen
 3.1. RECHTSHILFE UND MITWIRKUNG VON BEHÖRDEN
 Art. 8
 Rechtshilfe
 1
-Das Kantonsgericht ist die kantonale Zentralbehörde für Rechtshilfegesuche aus
-dem Ausland im Sinne der Staatsverträge.
-2
-Die Zustellung ins Ausland erfolgt direkt von Behörde zu Behörde. Wenn der direkte Verkehr durch Bundesrecht oder Staatsvertragsrecht ausgeschlossen ist, erfolgt
-die Zustellung über das Kantonsgericht.
-Art. 9
-Mitwirkung von Behörden
-1
-Das für die Vollstreckung zuständige Gericht kann für Zwangsmassnahmen im
-Rahmen des Bundesrechts die Kantons- oder die Gemeindepolizei beiziehen.
+Das Obergericht ist die kantonale Zentralbehörde für Rechtshilfegesuche aus dem
+Ausland im Sinne der Staatsverträge. *
+
+11)
+
+BR 173.000
+BR 173.000
+13)
+BR 173.000
+12)
 
 3
 
 320.100
 2
 
+Die Zustellung ins Ausland erfolgt direkt von Behörde zu Behörde. Wenn der direkte Verkehr durch Bundesrecht oder Staatsvertragsrecht ausgeschlossen ist, erfolgt
+die Zustellung über das Obergericht. *
+Art. 9
+Mitwirkung von Behörden
+1
+Das für die Vollstreckung zuständige Gericht kann für Zwangsmassnahmen im
+Rahmen des Bundesrechts die Kantons- oder die Gemeindepolizei beiziehen.
+2
 Geht es um Kinderbelange, kann das Gericht die Kindesschutzbehörde am Aufenthaltsort der Kinder mit dem Vollzug beauftragen. *
 3
 Mitwirkungspflichten in anderen kantonalen Erlassen bleiben vorbehalten.
 Art. 9a *
 Elektronische Überwachung
 1
-Das Amt für Justizvollzug vollstreckt elektronische Überwachungen gemäss Artikel 28c ZGB12).
+Das Amt für Justizvollzug vollstreckt elektronische Überwachungen gemäss Artikel 28c ZGB14).
 2
 Es wertet die erhobenen Daten periodisch oder auf Antrag des anordnenden Gerichts hin aus. Erhält das Amt für Justizvollzug Kenntnis von einer Verletzung des
 zu überwachenden Verbots, informiert es das anordnende Gericht. Es ist berechtigt,
@@ -204,28 +200,29 @@ Art. 10
 Schlichtungsverfahren
 1
 Mit der Einladung zur Vermittlung weist die Schlichtungsbehörde auf die Möglichkeit einer Mediation hin. Sie kann eine solche auch empfehlen.
-2
-Die Schlichtungsverhandlung findet in einem Amtslokal am Wohnsitz, Sitz oder
-Aufenthaltsort der beklagten Partei statt, sofern dieser im Gerichtssprengel liegt. In
-den übrigen Fällen oder mit Zustimmung der Parteien findet die Verhandlung am
-Sitz des Vermittleramts statt.
 
-12)
+14)
 
 4
 
 SR 210
 
 320.100
+2
+
+Die Schlichtungsverhandlung findet in einem Amtslokal am Wohnsitz, Sitz oder
+Aufenthaltsort der beklagten Partei statt, sofern dieser im Gerichtssprengel liegt. In
+den übrigen Fällen oder mit Zustimmung der Parteien findet die Verhandlung am
+Sitz des Vermittleramts statt.
 Art. 11
 Ausnahmen vom Anwaltszwang
 1
 Die Vertretung durch eine handlungsfähige, nicht im Anwaltsregister eingetragene
-oder Freizügigkeit nach dem BGFA13) geniessende Person ist auf begründetes Gesuch im Einzelfall mit Genehmigung der oder des Vorsitzenden möglich:
+oder Freizügigkeit nach dem BGFA15) geniessende Person ist auf begründetes Gesuch im Einzelfall mit Genehmigung der oder des Vorsitzenden möglich:
 a)
 zur nichtberufsmässigen Vertretung;
 b)
-in Schuldbetreibungs- und Konkurssachen nach Massgabe der Zivilprozessordnung14);
+in Schuldbetreibungs- und Konkurssachen nach Massgabe der Zivilprozessordnung16);
 c)
 in miet- und arbeitsrechtlichen Streitigkeiten durch beruflich qualifizierte Personen.
 Art. 12
@@ -238,12 +235,12 @@ Der Kanton ist in der Regel anzuhören. Die Steuerverwaltung teilt dem für die
 Stellungnahme zuständigen Amt oder dem Gericht die notwendigen Daten mit. Es
 kann die Daten mittels Abrufverfahren zugänglich machen.
 3
-Die Kosten der unentgeltlichen Rechtspflege werden auf die Gerichtskasse genommen, soweit sie gemäss Zivilprozessordnung15) zu Lasten des Kantons gehen.
+Die Kosten der unentgeltlichen Rechtspflege werden auf die Gerichtskasse genommen, soweit sie gemäss Zivilprozessordnung17) zu Lasten des Kantons gehen.
 4
-Die Zuständigkeit und das Verfahren zur Nachzahlung richten sich nach dem Verwaltungsrechtpflegegesetz16).
+Die Zuständigkeit und das Verfahren zur Nachzahlung richten sich nach dem Verwaltungsrechtpflegegesetz18).
 5
 Die Bestimmungen über die unentgeltliche Rechtspflege gelten für die Mediation
-im Sinn der Zivilprozessordnung17), wenn:
+im Sinn der Zivilprozessordnung19), wenn:
 a)
 die Parteien nicht über die erforderlichen Mittel verfügen;
 b)
@@ -253,32 +250,28 @@ sie durch eine anerkannte Mediatorin oder einen anerkannten Mediator durchgefüh
 Art. 13
 Entscheid über bestrittene Ausstandsbegehren
 1
-Ist der Ausstand streitig, entscheidet in Abwesenheit der betroffenen Person:
-a)
-das in der Hauptsache zuständige Gericht;
-b)
-das Gericht in Ausstandsfällen bei einzelrichterlichen Zuständigkeiten;
-c) * das Regionalgericht in Ausstandsfällen bei Schlichtungsbehörden.
-2
-Die Beschlussfähigkeit richtet sich nach dem Gerichtsorganisationsgesetz18).
-
-13)
+Ist der Ausstand streitig, entscheidet: *
+a) * die oder der Vorsitzende des in der Hauptsache zuständigen Gerichts in Ausstandsfällen von weiteren Gerichtspersonen;
+15)
 
 SR 935.61
 SR 272
-15)
-SR 272
-16)
-BR 370.100
 17)
 SR 272
 18)
-BR 173.000
-14)
+BR 370.100
+19)
+SR 272
+16)
 
 5
 
 320.100
+b) * die Stellvertreterin oder der Stellvertreter der oder des Vorsitzenden in Ausstandsfällen der oder des Vorsitzenden;
+c) * die oder der Vorsitzende der Zivilkammer des in der Hauptsache zuständigen
+Regionalgerichts in Ausstandsfällen bei Schlichtungsbehörden.
+2
+…*
 Art. 14
 Aktenaufbewahrung und Akteneinsicht
 1
@@ -296,7 +289,7 @@ Entscheide über die Akteneinsicht können schriftlich innert 30 Tagen mit Besch
 Art. 15
 Verfahrenskosten
 1
-Die Tragung der Prozesskosten richtet sich nach der Zivilprozessordnung19).
+Die Tragung der Prozesskosten richtet sich nach der Zivilprozessordnung20).
 2
 Die Pauschalen für das Schlichtungsverfahren und die Entscheidgebühr bemessen
 sich nach dem Aufwand, dem Interesse und den wirtschaftlichen Verhältnissen der
@@ -307,47 +300,46 @@ grossen Aufwand verursachen, erhöht sich der Gebührenrahmen auf 100 000 Franke
 Pauschale für das Schlichtungsverfahren beziehungsweise die Entscheidgebühr
 angemessen reduziert.
 4
-Das Kantonsgericht regelt die Höhe der Pauschalen in einer Verordnung20).
+Das Obergericht regelt die Höhe der Pauschalen in einer Verordnung21). *
 Art. 16
 Entschädigungen
 1
 Die Entschädigung der Parteivertretung sowie der unentgeltlichen Rechtspflege
-richten sich nach der Zivilprozessordnung21)und der Anwaltsgesetzgebung22).
-2
-Die Entschädigung von Zeuginnen und Zeugen für den Erwerbsausfall beträgt
-höchstens 500 Franken pro Tag. Die Entschädigung der Spesen erfolgt höchstens zu
-den für die Angestellten des Kantons geltenden Ansätzen. Das Kantonsgericht regelt
-die Einzelheiten in einer Verordnung23).
-Art. 17
-Rechnungswesen und Inkasso
-1
-Die Schlichtungsbehörden und Zivilgerichte führen für jeden Fall eine eigene
-Rechnung.
-19)
+richten sich nach der Zivilprozessordnung22)und der Anwaltsgesetzgebung23).
+
+20)
 
 SR 272
 BR 320.210
-21)
-SR 272
 22)
-BR 310.100 und BR 310.250
+SR 272
 23)
-BR 310.210
-20)
+BR 310.100 und BR 310.250
+21)
 
 6
 
 320.100
 2
 
-Im Übrigen richten sich das Rechnungswesen und das Inkasso nach den Bestimmungen über die Gerichtsorganisation24).
+Die Entschädigung von Zeuginnen und Zeugen für den Erwerbsausfall beträgt
+höchstens 500 Franken pro Tag. Die Entschädigung der Spesen erfolgt höchstens zu
+den für das Personal des Kantons geltenden Ansätzen. Das Obergericht regelt die
+Einzelheiten in einer Verordnung24). *
+Art. 17
+Rechnungswesen und Inkasso
+1
+Die Schlichtungsbehörden und Zivilgerichte führen für jeden Fall eine eigene
+Rechnung.
+2
+Im Übrigen richten sich das Rechnungswesen und das Inkasso nach den Bestimmungen über die Gerichtsorganisation25).
 
 4. Zivilverfahren vor Verwaltungsbehörden
 Art. 18
 Grundsatz
 1
 Die Zuständigkeit von Verwaltungsbehörden auf dem Gebiet des Zivilrechts sowie
-das Verfahren richten sich insbesondere nach den Einführungsgesetzen zum Zivilgesetzbuch25) und zum Obligationenrecht26).
+das Verfahren richten sich insbesondere nach den Einführungsgesetzen zum Zivilgesetzbuch26) und zum Obligationenrecht27).
 
 5. Schlussbestimmungen
 Art. 19
@@ -355,57 +347,55 @@ Aufhebung von Erlassen
 1
 Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
 a)
-Zivilprozessordnung des Kantons Graubünden vom 1. Dezember 198527);
+Zivilprozessordnung des Kantons Graubünden vom 1. Dezember 198528);
 b)
 Beitritt vom 2. März 1975 zum Konkordat vom 28. Oktober 1971 über die
 Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher
-Ansprüche28);
+Ansprüche29);
 c)
-Beitritt vom 14. Juni 1987 zum Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 197729);
+Beitritt vom 14. Juni 1987 zum Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 197730);
 d)
 Beitritt vom 2. März 1975 zum Konkordat vom 27. März 1969 über die
-Schiedsgerichtsbarkeit30);
+Schiedsgerichtsbarkeit31);
 e)
 Beitritt vom 28. Mai 1978 zum Konkordat über die Gewährung gegenseitiger
-Rechtshilfe in Zivilsachen vom 26. April 1974 und 8./9. November 197431);
-f)
-Beitritt vom 28. Februar 1904 zum Konkordat betreffend Befreiung von der
-Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 5./20. November 190332).
-2
-Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen der Schweizerischen Zivilprozessordnung33)sowie dieses Gesetzes Anwendung.
-
+Rechtshilfe in Zivilsachen vom 26. April 1974 und 8./9. November 197432);
 24)
 
+BR 320.210
 BR 173.000
-BR 210.100
 26)
-BR 210.200
+BR 210.100
 27)
-AGS 1985, 1516; BR 320.000
+BR 210.200
 28)
-AGS 1975, 871; BR 220.300
+AGS 1985, 1516; BR 320.000
 29)
-AGS 1987, 1974; BR 320.030
+AGS 1975, 871; BR 220.300
 30)
-AGS 1975, 747; BR 320.050
+AGS 1987, 1974; BR 320.030
 31)
-AGS 1978, 333; BR 320.065
+AGS 1975, 747; BR 320.050
 32)
-aRB 574; BR 320.400
-33)
-SR 272
+AGS 1978, 333; BR 320.065
 25)
 
 7
 
 320.100
+f)
+
+Beitritt vom 28. Februar 1904 zum Konkordat betreffend Befreiung von der
+Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 5./20. November 190333).
+2
+Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen der Schweizerischen Zivilprozessordnung34)sowie dieses Gesetzes Anwendung.
 Art. 20
 Änderung bisherigen Rechts
 1
-Die Änderung von Gesetzen wird im Anhang34) geregelt.
+Die Änderung von Gesetzen wird im Anhang35) geregelt.
 2
 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1
-Kantonsverfassung35) nicht entsprechen, den Bestimmungen der Schweizerischen Zivilprozessordnung36) oder deren Umsetzung in diesem Gesetz widersprechen, kann
+Kantonsverfassung36) nicht entsprechen, den Bestimmungen der Schweizerischen Zivilprozessordnung37) oder deren Umsetzung in diesem Gesetz widersprechen, kann
 der Grosse Rat sie durch Verordnung an diese Erlasse anpassen.
 Art. 21
 Übergangsrecht
@@ -423,21 +413,25 @@ Verfahren nach dem neuen Recht.
 Art. 22
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum37).
+Dieses Gesetz untersteht dem fakultativen Referendum38).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens38).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens39).
 
-34)
+33)
 
-Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 2483 ff.
-BR 110.100
-36)
+aRB 574; BR 320.400
 SR 272
-37)
-Die Referendumsfrist ist am 29. September 2009 ungenutzt abgelaufen.
-38)
-Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 35)
+Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 2483 ff.
+36)
+BR 110.100
+37)
+SR 272
+38)
+Die Referendumsfrist ist am 29. September 2009 ungenutzt abgelaufen.
+39)
+Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetzt.
+34)
 
 8
 
@@ -452,6 +446,41 @@ Beschluss
 02.02.2016
 02.02.2016
 27.08.2021
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.01.2011
@@ -461,6 +490,41 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -470,6 +534,41 @@ Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 13 Abs. 1, c)
 Art. 9a
+Art. 4
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 2, a)
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 2, c)
+Art. 5 Abs. 2, d)
+Art. 5 Abs. 2, e)
+Art. 5 Abs. 2, f)
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a)
+Art. 6 Abs. 2, abis)
+Art. 6 Abs. 2, b)
+Art. 6 Abs. 3
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2, a)
+Art. 7 Abs. 2, abis)
+Art. 7 Abs. 2, b)
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1, c)
+Art. 13 Abs. 2
+Art. 15 Abs. 4
+Art. 16 Abs. 2
 
 Änderung
 Erstfassung
@@ -479,6 +578,41 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 2016-001
@@ -486,6 +620,41 @@ AGS Fundstelle
 2016-001
 2016-001
 2021-049
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 9
 
@@ -494,45 +663,220 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4
 Art. 4 Abs. 1
+Art. 5
 Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 2, a)
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 2, c)
+Art. 5 Abs. 2, d)
+Art. 5 Abs. 2, e)
+Art. 5 Abs. 2, f)
 Art. 5 Abs. 3
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a)
+Art. 6 Abs. 2, abis)
+Art. 6 Abs. 2, b)
+Art. 6 Abs. 3
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2, a)
+Art. 7 Abs. 2, abis)
+Art. 7 Abs. 2, b)
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 Art. 9 Abs. 2
 Art. 9a
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 1, b)
 Art. 13 Abs. 1, c)
+Art. 13 Abs. 1, c)
+Art. 13 Abs. 2
+Art. 15 Abs. 4
+Art. 16 Abs. 2
 
 10
 
 Beschluss
 16.06.2010
+14.06.2022
 02.02.2016
+14.06.2022
 02.02.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 02.02.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 11.12.2012
 27.08.2021
+14.06.2022
+14.06.2022
+14.06.2022
 02.02.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.01.2011
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2013
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 
 AGS Fundstelle
+2023-008
 2016-001
+2023-008
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2021-049
+2023-008
+2023-008
+2023-008
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
