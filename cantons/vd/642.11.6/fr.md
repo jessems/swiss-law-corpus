@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2024-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/19b6509e-0ea2-4cad-9b9c-db835743ab11/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a38d58bd-6b0c-4cfc-b71b-5204cf46db42/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "portal-html"
 ---
@@ -47,9 +47,10 @@ arrête
 - 1 % l'an dès le 1er janvier 2010 ;
 - 0,5 % l'an dès le 1er janvier 2013 ;
 - 0,25 % l'an dès le 1er janvier 2016 ;
-- 0,125 % l'an dès le 1er janvier 2017.
-- 0 % l'an dès le 1er janvier 2020.
-- 0,325% l'an dès le 1er janvier 2024.
+- 0,125 % l'an dès le 1er janvier 2017 <br>;
+- 0 % l'an dès le 1er janvier 2020 ;
+- 0,325% l'an dès le 1er janvier 2024 ;
+- 0,3% l'an dès le 1er janvier 2025.
 
 <sup>2</sup> L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220, al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
 
@@ -60,26 +61,26 @@ arrête
 - 4% l'an dès le 1er janvier 2008 ;
 - 3,5% l'an dès le 1er janvier 2010 ;
 - 3% l'an dès le 1er janvier 2012 ;
-- 3,5 % l'an dès le 1er janvier 2017.
-- 4 % l'an dès le 1er janvier 2022.
-- 4,75 % l'an dès le 1er janvier 2024.
+- 3,5 % l'an dès le 1er janvier 2017 ;
+- 4 % l'an dès le 1er janvier 2022 ;
+- 4,75 % l'an dès le 1er janvier 2024 ;
+- 4,5 % l'an dès le 1er janvier 2025.
 
 <sup>2bis</sup> En dérogation à l'article 2, alinéa 2, du 1er mars 2020 au 31 décembre 2020, l'intérêt moratoire sur les tranches au sens de l'art. 220 al. 1 LI, qui n'ont pas été acquittées à temps (art. 220, al. 4 et art. 221, al. 2 LI) est calculé au taux de 0%.
 
 <sup>3</sup> L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou de la collectivité créancière est calculé aux taux de :
 
-| - | 1,5 % l'an dès le 1er janvier 2001 ; |
-|---|---|
-| - | 2 % l'an dès le 1er mars 2001 ; |
-| - | 1,5 % l'an dès le 1er mars 2002 ; |
-| - | 1 % l'an dès le 1er janvier 2004 ; |
-| - | 1,5 % l'an dès le 1er janvier 2008 ; |
-| - | 1 % l'an dès le 1er janvier 2010 ; |
-| - | 0,5 % l'an dès le 1er janvier 2013 ; |
-| - | 0,25 % l'an dès le 1er janvier 2016, |
-| - | 0,125 % l'an dès le 1er janvier 2017. |
-
-- 0,325 % l'an dès le 1er janvier 2024.
+- 1,5 % l'an dès le 1er janvier 2001 ;
+- 2 % l'an dès le 1er mars 2001 ;
+- 1,5 % l'an dès le 1er mars 2002 ;
+- 1 % l'an dès le 1er janvier 2004 ;
+- 1,5 % l'an dès le 1er janvier 2008 ;
+- 1 % l'an dès le 1er janvier 2010 ;
+- 0,5 % l'an dès le 1er janvier 2013 ;
+- 0,25 % l'an dès le 1er janvier 2016 ;
+- 0,125 % l'an dès le 1er janvier 2017 ;
+- 0,325 % l'an dès le 1er janvier 2024 ;
+- 0,3 % l'an dès le 1er janvier 2025.
 
 ###### Art. 3[^5]
 
@@ -90,8 +91,9 @@ arrête
 - 1 % l'an dès le 1er janvier 2010 ;
 - 0,5 % l'an dès le 1er janvier 2013 ;
 - 0,25 % l'an dès le 1er janvier 2016 ;
-- 0,125 % l'an dès le 1er janvier 2017.
-- 0,325 % l'an dès le 1er janvier 2024.
+- 0,125 % l'an dès le 1er janvier 2017 ;
+- 0,325 % l'an dès le 1er janvier 2024 ;
+- 0,3 % l'an dès le 1er janvier 2025.
 
 <sup>2</sup> Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par la loi annuelle d'impôt.
 
@@ -106,8 +108,9 @@ arrête
 - 1 % l'an dès le 1er janvier 2010 ;
 - 0,5 % l'an dès le 1er janvier 2013 ;
 - 0,25 % l'an dès le 1er janvier 2016 ;
-- 0,125 % l'an dès le 1er janvier 2017.
-- 0,325 % l'an dès le 1er janvier 2024.
+- 0,125 % l'an dès le 1er janvier 2017 ;
+- 0,325 % l'an dès le 1er janvier 2024 ;
+- 0,3 % l'an dès le 1er janvier 2025.
 
 <sup>1bis</sup> L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221, al. 3 LI).
 
@@ -122,8 +125,9 @@ arrête
 - 1 % l'an dès le 1er janvier 2010 ;
 - 0,5 % l'an dès le 1er janvier 2013 ;
 - 0,25 % l'an dès le 1er janvier 2016 ;
-- 0,125 % l'an dès le 1er janvier 2017.
-- 0,325 % l'an dès le 1er janvier 2024.
+- 0,125 % l'an dès le 1er janvier 2017 ;
+- 0,325 % l'an dès le 1er janvier 2024 ;
+- 0,3 % l'an dès le 1er janvier 2025.
 
 <sup>2</sup> Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 
@@ -191,6 +195,8 @@ arrête
 
 <sup>22</sup> Pour le calcul des tranches 2024, il n'y a pas d'indexation pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
 
+<sup>23</sup> Pour le calcul des tranches 2025, l'indexation se rapportant à la période fiscale 2025 est de 1% pour l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
+
 ###### Art. 11 …[^9]
 
 ###### Art. 12
@@ -239,11 +245,11 @@ arrête
 [^1]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^2]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
 [^3]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-[^4]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 5 du 16.12.2009 (Modification Al. 1-2; entrée en vigueur au 01.01.2010) / Modif. 7 du 19.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017) / Modif. 15 du 27.11.2019 (Introduction Al. 1, Tiret 10; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2020) / Modif. 16 du 08.04.2020 (Introduction Al. 2bis; entrée en vigueur au 08.04.2020) / Modif. 18 du 08.12.2021 (Introduction Al. 2, Tiret 9; entrée en vigueur au 01.01.2022) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 11; entrée en vigueur au 01.01.2024; Introduction Al. 2, Tiret 10; entrée en vigueur au 01.01.2024; Introduction Al. 3, Tiret 10; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Al. 1, Tiret 12; entrée en vigueur au 01.01.2025; Introduction Al. 2, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Al. 3, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 3, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 4, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 5, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 10, Al. 23; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
-[^5]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 7; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Art. 2, Al. 1, Tiret 12; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 2, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 3, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 4, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 5, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 10, Al. 23; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
-[^6]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 6 du 19.01.2011 (Introduction Al. 1bis; entrée en vigueur au 01.01.2011) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 7; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Art. 2, Al. 1, Tiret 12; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 2, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 3, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 3, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 5, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 10, Al. 23; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
-[^7]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 7; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Art. 2, Al. 1, Tiret 12; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 2, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 3, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 3, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 4, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 10, Al. 23; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
-[^8]: Historique: Modif. 1 du 22.03.2006 (Modification Art. 10; entrée en vigueur au 01.01.2006) / Modif. 2 du 22.11.2006 (Modification Al. 3-4; entrée en vigueur au 01.01.2007; Introduction Al. 5; entrée en vigueur au 01.01.2007) / Modif. 3 du 28.11.2007 (Introduction Al. 6; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Introduction Al. 7; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Introduction Al. 8; entrée en vigueur au 01.01.2010) / Modif. 6 du 19.01.2011 (Introduction Al. 9; entrée en vigueur au 01.01.2011) / Modif. 7 du 19.12.2011 (Introduction Al. 10; entrée en vigueur au 01.01.2012) / Modif. 8 du 05.12.2012 (Introduction Al. 11; entrée en vigueur au 01.01.2013) / Modif. 9 du 04.12.2013 (Introduction Al. 12; entrée en vigueur au 01.01.2014) / Modif. 10 du 26.11.2014 (Introduction Al. 13; entrée en vigueur au 01.01.2015) / Modif. 11 du 16.12.2015 (Introduction Al. 14; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Introduction Al. 15; entrée en vigueur au 01.01.2017) / Modif. 13 du 06.12.2017 (Introduction Al. 16; entrée en vigueur au 01.01.2018) / Modif. 14 du 28.11.2018 (Introduction Al. 17; entrée en vigueur au 01.01.2019) / Modif. 15 du 27.11.2019 (Introduction Al. 18; entrée en vigueur au 01.01.2020) / Modif. 17 du 02.12.2020 (Introduction Al. 19; entrée en vigueur au 01.01.2021) / Modif. 18 du 08.12.2021 (Introduction Al. 20; entrée en vigueur au 01.01.2022) / Modif. 19 du 07.12.2022 (Introduction Al. 21; entrée en vigueur au 01.01.2023) / Modif. 20 du 15.11.2023 (Introduction Al. 22; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Art. 2, Al. 1, Tiret 12; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 2, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 2, Al. 3, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Art. 3, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 4, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Art. 5, Al. 1, Tiret 8; entrée en vigueur au 01.01.2025; Introduction Al. 23; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Al. 24; entrée en vigueur au 01.01.2026) / Modif. 23 du 04.11.2026 (Introduction Al. 25; entrée en vigueur au 01.01.2027)
+[^4]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 5 du 16.12.2009 (Modification Al. 1-2; entrée en vigueur au 01.01.2010) / Modif. 7 du 19.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017) / Modif. 15 du 27.11.2019 (Introduction Al. 1, Tiret 10; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2020) / Modif. 16 du 08.04.2020 (Introduction Al. 2bis; entrée en vigueur au 08.04.2020) / Modif. 18 du 08.12.2021 (Introduction Al. 2, Tiret 9; entrée en vigueur au 01.01.2022) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 11; entrée en vigueur au 01.01.2024; Introduction Al. 2, Tiret 10; entrée en vigueur au 01.01.2024; Introduction Al. 3, Tiret 10; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Al. 1, Tiret 12; entrée en vigueur au 01.01.2025; Introduction Al. 2, Tiret 11; entrée en vigueur au 01.01.2025; Introduction Al. 3, Tiret 11; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
+[^5]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 7; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Al. 1, Tiret 8; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
+[^6]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 6 du 19.01.2011 (Introduction Al. 1bis; entrée en vigueur au 01.01.2011) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 7; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Al. 1, Tiret 8; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
+[^7]: Historique: Modif. 3 du 28.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010) / Modif. 8 du 05.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 11 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017) / Modif. 20 du 15.11.2023 (Introduction Al. 1, Tiret 7; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Al. 1, Tiret 8; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 10, Al. 24; entrée en vigueur au 01.01.2026)
+[^8]: Historique: Modif. 1 du 22.03.2006 (Modification Art. 10; entrée en vigueur au 01.01.2006) / Modif. 2 du 22.11.2006 (Modification Al. 3-4; entrée en vigueur au 01.01.2007; Introduction Al. 5; entrée en vigueur au 01.01.2007) / Modif. 3 du 28.11.2007 (Introduction Al. 6; entrée en vigueur au 01.01.2008) / Modif. 4 du 25.02.2009 (Introduction Al. 7; entrée en vigueur au 01.01.2009) / Modif. 5 du 16.12.2009 (Introduction Al. 8; entrée en vigueur au 01.01.2010) / Modif. 6 du 19.01.2011 (Introduction Al. 9; entrée en vigueur au 01.01.2011) / Modif. 7 du 19.12.2011 (Introduction Al. 10; entrée en vigueur au 01.01.2012) / Modif. 8 du 05.12.2012 (Introduction Al. 11; entrée en vigueur au 01.01.2013) / Modif. 9 du 04.12.2013 (Introduction Al. 12; entrée en vigueur au 01.01.2014) / Modif. 10 du 26.11.2014 (Introduction Al. 13; entrée en vigueur au 01.01.2015) / Modif. 11 du 16.12.2015 (Introduction Al. 14; entrée en vigueur au 01.01.2016) / Modif. 12 du 14.12.2016 (Introduction Al. 15; entrée en vigueur au 01.01.2017) / Modif. 13 du 06.12.2017 (Introduction Al. 16; entrée en vigueur au 01.01.2018) / Modif. 14 du 28.11.2018 (Introduction Al. 17; entrée en vigueur au 01.01.2019) / Modif. 15 du 27.11.2019 (Introduction Al. 18; entrée en vigueur au 01.01.2020) / Modif. 17 du 02.12.2020 (Introduction Al. 19; entrée en vigueur au 01.01.2021) / Modif. 18 du 08.12.2021 (Introduction Al. 20; entrée en vigueur au 01.01.2022) / Modif. 19 du 07.12.2022 (Introduction Al. 21; entrée en vigueur au 01.01.2023) / Modif. 20 du 15.11.2023 (Introduction Al. 22; entrée en vigueur au 01.01.2024) / Modif. 21 du 30.10.2024 (Introduction Al. 23; entrée en vigueur au 01.01.2025) / Modif. 22 du 12.11.2025 (Introduction Art. 2, Al. 1, Tiret 13; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 2, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 2, Al. 3, Tiret 12; entrée en vigueur au 01.01.2026; Introduction Art. 3, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 4, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Art. 5, Al. 1, Tiret 9; entrée en vigueur au 01.01.2026; Introduction Al. 24; entrée en vigueur au 01.01.2026) / Modif. 23 du 04.11.2026 (Introduction Al. 25; entrée en vigueur au 01.01.2027)
 [^9]: Historique: Modif. 1 du 22.03.2006 (Abrogation Art. 11; entrée en vigueur au 01.01.2006)
 [^10]: Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 [^11]: Règlement du 12.03.2003 relatif à la perception échelonnée des impôts des personnes morales (BLV 642.11.8)
