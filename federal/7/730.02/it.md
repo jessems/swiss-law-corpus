@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordinanza del 1° novembre 2017 concernente le esigenze per l'efficienza energetica di impianti, veicoli e apparecchi prodotti in serie (Ordinanza sull'efficienza energetica, OEEne)"
 short: "OEEne"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20240101-it-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze per l’efficienza energetica di impianti, 
 
 (Ordinanza sull’efficienza energetica, OEEne)
 
-del 1° novembre 2017 (Stato 1° gennaio 2024)
+del 1° novembre 2017 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1307,8 +1307,6 @@ Allegato 3.2
 
 [Bild]
 
-- [tab]
-
 Allegato 4.1
 
 (art. 10, 11 e 12)
@@ -1332,7 +1330,7 @@ Allegato 4.1
 - 3.1 Le automobili sono classificate nelle categorie di efficienza energetica A–G sulla base del loro consumo di energia assoluto.
 - 3.2 È considerato consumo di energia assoluto l’equivalente benzina per l’energia primaria arrotondato alla seconda posizione decimale.
 - 3.3 Limiti delle categorie
-- 3.3.1 Il limite tra le categorie B e C è stabilito sulla base dell’equivalente benzina per l’energia primaria (EB-EP) che corrisponde all’obiettivo di cui all’articolo 17*b* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^136] sul CO<sub>2</sub>.
+- 3.3.1 Il limite tra le categorie B e C è stabilito sulla base dell’equivalente benzina per l’energia primaria (EB-EP) che corrisponde all’obiettivo di cui all’articolo 10 capoverso 1 lettera a della legge del 23 dicembre 2011[^136] sul CO2.
 - 3.3.2 I restanti limiti delle categorie sono stabiliti in modo che la differenza tra il limite di una categoria e il successivo limite di categoria superiore o inferiore sia pari di volta in volta al 20 per cento dell’EB-EP corrispondente all’obiettivo
 
 ## 4 Etichettatura nei punti vendita e alle esposizioni
@@ -1357,7 +1355,7 @@ Allegato 4.1
   - f. tipo di vettore energetico necessario;
   - g. consumo di energia secondo il numero 1.1;
   - h. emissioni di CO<sub>2</sub> secondo il numero 2.1 o 2.2;
-  - i. il valore target delle emissioni di CO<sub>2</sub> ai sensi dell’articolo 17*f* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^138] sul CO<sub>2</sub>;
+  - i. il valore target delle emissioni di CO<sub>2</sub> ai sensi dell’articolo 10 capoverso 1 lettera a della legge sul CO<sub>2</sub>;
   - j. categoria di efficienza energetica con rappresentazione dell’intera scala;
   - k. codice QR con link all’indirizzo Internet www.catalogodeiconsumi.ch.
 - 4.7.5 In forma stampata l’etichettaEnergia deve avere il formato 297 mm × 210 mm (DIN-A4 formato verticale).
@@ -1382,7 +1380,7 @@ Allegato 4.1
 
 ## 7 Etichettatura nei listini prezzi e nei configuratori online
 
-- 7.1 Chi per nuove automobili, autofurgoni o trattori a sella leggeri mette a disposizione listini prezzi o un configuratore online deve specificare al loro interno, per ogni singolo veicolo, i valori di consumo energetico ai sensi dei numeri 1.1 e 1.2 e delle emissioni di CO<sub>2</sub> ai sensi del numero 2. Nel caso delle automobili vanno altresì indicati la classe di efficienza energetica, il valore target delle emissioni di CO<sub>2</sub> di cui all’articolo 17*f* capoverso 2 lettera a dell’ordinanza sul CO<sub>2</sub> e la media delle emissioni di CO<sub>2</sub> ai sensi dell’articolo 12 capoverso 1 lettera b.
+- 7.1 Chi per nuove automobili, autofurgoni o trattori a sella leggeri mette a disposizione listini prezzi o un configuratore online deve specificare al loro interno, per ogni singolo veicolo, i valori di consumo energetico ai sensi dei numeri 1.1 e 1.2 e delle emissioni di CO<sub>2</sub> ai sensi del numero 2. Nel caso delle automobili vanno altresì indicati la classe di efficienza energetica, il valore target delle emissioni di CO<sub>2</sub> di cui all’articolo 10 capoverso 1 lettera a della legge sul CO<sub>2</sub> e la media delle emissioni di CO<sub>2</sub> ai sensi dell’articolo 12 capoverso 1 lettera b.
 - 7.2 Le indicazioni devono essere riportate in modo ben leggibile e avere perlomeno una grandezza di carattere equivalente a quella di eventuali informazioni tecniche e indicazioni relative all’equipaggiamento.
 - 7.3 Se i prezzi o altre indicazioni valgono per versioni diverse di un veicolo, le indicazioni possono essere fornite sotto forma di fascia di variazione per tutte le versioni.
 - 7.4 Per i configuratori online la categoria di efficienza energetica deve inoltre essere rappresentata in un grafico secondo il numero 5.3. La grandezza deve essere scelta in modo tale che la scala sia ben visibile e leggibile anche in caso di rapida occhiata. Tutti i dati devono essere disponibili al più tardi al completamento della configurazione del veicolo.
@@ -1412,9 +1410,9 @@ Allegato 4.2
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica agli pneumatici di classe C1, C2 e C3 di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2020/740[^139].
+- 1.1 Il presente allegato si applica agli pneumatici di classe C1, C2 e C3 di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2020/740[^138].
 - 1.2 Non si applica agli pneumatici di cui all’articolo 2 paragrafo 2 del regolamento (UE) 2020/740.
-- 1.3 Si applicano le definizioni di cui all’articolo 3 numero 1 del regolamento (UE) 2020/740 e all’articolo 8 del regolamento (CE) n. 661/2009[^140].
+- 1.3 Si applicano le definizioni di cui all’articolo 3 numero 1 del regolamento (UE) 2020/740 e all’articolo 8 del regolamento (CE) n. 661/2009[^139].
 
 ## 2 Indicazioni ed etichettatura
 
@@ -1425,7 +1423,7 @@ Allegato 4.2
 
 ## 3 Procedura di valutazione della conformità
 
-- Le informazioni da fornire sui parametri dell’etichettatura degli pneumatici di cui al numero 1 sono determinate conformemente ai metodi di prova e di misurazione di cui all’articolo 9 del regolamento (UE) 2020/740[^141].
+- Le informazioni da fornire sui parametri dell’etichettatura degli pneumatici di cui al numero 1 sono determinate conformemente ai metodi di prova e di misurazione di cui all’articolo 9 del regolamento (UE) 2020/740[^140].
 
 Allegato 5
 
@@ -1433,43 +1431,43 @@ Allegato 5
 
 # Modifica di altri atti normativi
 
-...[^142]
+...[^141]
 
 [^1]: RS 730.0
 [^2]: RS 813.1
 [^3]: RS 814.01
 [^4]: RS 946.51
-[^5]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 329).
-[^6]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° gen. 2023 (RU 2022 356).
-[^7]: Introdotta dal n. I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
-[^8]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 776).
-[^9]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
+[^5]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 329).
+[^6]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° gen. 2023 (RU 2022 356).
+[^7]: Introdotta dalla cifra I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
+[^8]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 776).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
 [^10]: Direttiva 2009/125/CE del Parlamento europeo e del Consiglio, del 21 ottobre 2009, relativa all’istituzione di un quadro per l’elaborazione di specifiche per la progettazione ecocompatibile dei prodotti connessi all’energia, GU L 285 del 31.10.2009, pag. 10; modificata dalla direttiva 2012/27/UE, GU L 315 del 14.11.2012, pag. 1.
 [^11]: L’all. 1.21 entra in vigore il 1° mar. 2021, l’all. 1.22 il 1° set. 2021 (RU 2020 1438 1441).
 [^12]: L’all. 3.1 è abrogato il 1° set. 2021.
-[^13]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
+[^13]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
 [^14]: RS 946.512
-[^15]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
-[^16]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^15]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^16]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
 [^17]: RS 741.41
 [^18]: Direttiva 1999/94/CE del Parlamento europeo e del Consiglio, del 13 dicembre 1999, relativa alla disponibilità di informazioni sul risparmio di carburante e sulle emissioni di CO2 da fornire ai consumatori per quanto riguarda la commercializzazione di autovetture nuove, GU L 12 del 18.1.2000, pag. 16; modificata da ultimo dal regolamento (CE) n. 1137/2008, GU L 311 del 21.11.2008, pag. 1.
-[^19]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
-[^20]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
-[^21]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
-[^22]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
-[^23]: Abrogata dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3469).
+[^19]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^20]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^21]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^22]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^23]: Abrogata dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3469).
 [^24]: RS 741.41
-[^25]: Introdotto dal n. I dell’O del 23 ott. 2019 (RU 2019 3469). Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 776).
-[^26]: Introdotto dal n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
-[^27]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° mag. 2021 (RU 2020 6125).
+[^25]: Introdotto dalla cifra I dell’O del 23 ott. 2019 (RU 2019 3469). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 776).
+[^26]: Introdotto dalla cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^27]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° mag. 2021 (RU 2020 6125).
 [^28]: Regolamento (UE) 2020/740 del Parlamento europeo e del Consiglio, del 25 maggio 2020, sull’etichettatura dei pneumatici in relazione al consumo di carburante e ad altri parametri, che modifica il regolamento (UE) 2017/1369 e che abroga il regolamento (CE) n. 1222/2009, versione secondo GU L 177 del 5.6.2020, pag. 1, modificata con rettifica GU L 382 del 28.10.2021, pag. 52.
-[^29]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 819).
-[^30]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
-[^31]: Introdotta dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 329).
-[^32]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 329).
-[^33]: Abrogato dal n. I dell’O del 4 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 329).
-[^34]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
-[^35]: Introdotto dal n. I dell’O del 27 giu. 2018 (RU 2018 2671). Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^29]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 819).
+[^30]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
+[^31]: Introdotta dalla cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 329).
+[^32]: Introdotto dalla cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 329).
+[^33]: Abrogato dalla cifra I dell’O del 4 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 329).
+[^34]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 15 mag. 2020 (RU 2020 1415).
+[^35]: Introdotto dalla cifra I dell’O del 27 giu. 2018 (RU 2018 2671). Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
 [^36]: RS 741.41
 [^37]: Regolamento (UE) 2019/2019 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile degli apparecchi di refrigerazione a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 643/2009 della Commissione, GU L 315 del 5.12.2019, pag. 187; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
 [^38]: Regolamento delegato (UE) 2019/2016 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica dei frigoriferi e abroga il regolamento delegato (UE) n. 1060/2010 della Commissione, GU L 315 del 5.12.2019, pag. 102; modificato da ultimo dal regolamento (UE) 2023/2048, GU L 236 del 26.9.2023, pag. 1.
@@ -1570,10 +1568,9 @@ Allegato 5
 [^133]: La norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^134]: La norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^135]: RS 741.41
-[^136]: RS 641.711
+[^136]: RS 641.71
 [^137]: Regolamento (UE) 2018/858 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo all’omologazione e alla vigilanza del mercato dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, dei componenti e delle entità tecniche indipendenti destinati a tali veicoli, che modifica i regolamenti (CE) n. 715/2007 e (CE) n. 595/2009 e abroga la direttiva 2007/46/CE, GU L 151 del 14.6.2018, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1445 della Commissione, del 23 giugno 2021, GU L 313 del 6.9.2021, pag. 4–8.
-[^138]: RS 641.711
-[^139]: Cfr. nota a piè pagina relativa all’art.13.
-[^140]: Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/543 della Commissione del 3 aprile 2019, GU L 95 del 4.4.2019, pag. 1.
-[^141]: Cfr. nota a piè pagina relativa all’art. 13.
-[^142]: Le mod. possono essere consultate alla RU 2017 6951.
+[^138]: Cfr. nota a piè pagina relativa all’art.13.
+[^139]: Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/543 della Commissione del 3 aprile 2019, GU L 95 del 4.4.2019, pag. 1.
+[^140]: Cfr. nota a piè pagina relativa all’art. 13.
+[^141]: Le mod. possono essere consultate alla RU 2017 6951.

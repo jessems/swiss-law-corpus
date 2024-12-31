@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l'efficacité énergétique d'installations, de véhicules et d'appareils fabriqués en série (Ordonnance sur les exigences relatives à l'efficacité énergétique, OEEE)"
 short: "OEEE"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-765-20240101-fr-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-765-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les exigences relatives à l’efficacité énergétique d’i
 
 (Ordonnance sur les exigences relatives à l’efficacité énergétique, OEEE)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2024)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -798,7 +798,7 @@ Annexe 1.22
 
 - 4.1 À l’exception des emblèmes de l’UE et du code QR, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à IV et VI du règlement délégué (UE) 2019/2015. Si des emblèmes de l’UE et des codes QR ont été apposés conformément aux prescriptions de l’UE, ils peuvent être conservés.
 - 4.2 Les prescriptions relatives aux informations devant être mentionnées dans les publicités visuelles, le matériel promotionnel technique utilisé dans la vente à distance et le télémarketing doivent être conformes à l’annexe VII du règlement délégué (UE) 2019/2015.
-- 4.2 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VIII du règlement délégué (UE) 2019/2015.
+- 4.3 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VIII du règlement délégué (UE) 2019/2015.
 
 ## 5 Dispositions transitoires
 
@@ -987,7 +987,7 @@ Annexe 2.7
 
 - 2.1 Les moteurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 4 et à l’annexe I, ch. 1, let. a, du règlement (UE) 2019/1781.
 - 2.2 Les convertisseurs de fréquence visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 4 et à l’annexe I, ch. 3 du règlement (UE) 2019/1781.
-- 2.2 À compter du 1<sup>er</sup> juillet 2023, les moteurs doivent en sus satisfaire aux exigences fixées à l’annexe I, ch. 1, let. b, du règlement (UE) 2019/1781.
+- 2.3 À compter du 1<sup>er</sup> juillet 2023, les moteurs doivent en sus satisfaire aux exigences fixées à l’annexe I, ch. 1, let. b, du règlement (UE) 2019/1781.
 
 ## 3 Procédure d’évaluation de la conformité
 
@@ -1329,7 +1329,7 @@ Annexe 4.1
 - 3.1 Les voitures de tourisme sont classées dans les catégories d’efficacité énergétiques A à G, en fonction de leur consommation d’énergie absolue.
 - 3.2 Est considéré comme consommation d’énergie absolue l’équivalent essence d’énergie primaire, arrondi à la deuxième décimale.
 - 3.3 Limites entre les catégories
-- 3.3.1 La limite entre les catégories B et C est définie sur la base de l’équivalent essence d’énergie primaire correspondant à la valeur cible fixée à l’art. 17*b*, al. 2, let. a, de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^136].
+- 3.3.1 La limite entre les catégories B et C est définie sur la base de l’équivalent essence d’énergie primaire correspondant à la valeur cible fixée à l’art. 10, al. 1, let. a, de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^136].
 - 3.3.2 Les limites restantes entre les catégories sont définies de manière à ce que l’écart entre une limite de catégorie et la limite de catégorie qui la précède ou la suit représente 20 % de l’équivalent essence d’énergie primaire correspondant à la valeur cible.
 
 ## 4 Marquage dans les points de vente et les expositions
@@ -1354,7 +1354,7 @@ Annexe 4.1
   - f. le type d’agent énergétique utilisé;
   - g. la consommation d’énergie selon le ch. 1.1;
   - h. les émissions de CO<sub>2</sub> selon le ch. 2.1 ou le ch. 2.2;
-  - i. la valeur cible des émissions de CO<sub>2</sub> fixée à l’art. 17*f*, al. 2, let. a, de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^138];
+  - i. la valeur cible des émissions de CO<sub>2</sub> fixée à l’art. 10, al. 1, let. a, de la loi sur le CO<sub>2</sub>;
   - j. la catégorie d’efficacité énergétique avec représentation de l’échelle globale;
   - k. le QR code avec un lien vers l’adresse Internet www.catalogueconsommation.ch.
 - 4.7.5 Sous sa forme imprimée, l’étiquette-énergie doit être présentée dans le format 297 mm × 210 mm (format DIN-A4 portrait).
@@ -1379,7 +1379,7 @@ Annexe 4.1
 
 ## 7 Marquage dans des listes de prix et outils de configuration en ligne
 
-- 7.1 Quiconque met à disposition des listes de prix ou un outil de configuration en ligne pour des voitures de tourisme neuves, des voitures de livraison neuves ou des tracteurs à sellette légers neufs doit marquer les différents véhicules qui y figurent en indiquant la consommation d’énergie visée aux ch. 1.1 et 1.2 et les émissions de CO<sub>2</sub> visées au ch. 2. Pour les voitures de tourisme, il convient également d’indiquer la catégorie d’efficacité énergétique, la valeur cible des émissions de CO<sub>2</sub> fixée à l’art. 17*f,*al. 2, let. a, de l’ordonnance sur le CO<sub>2</sub> et la moyenne des émissions de CO<sub>2</sub> visée à l’art. 12, al. 1, let. b.
+- 7.1 Quiconque met à disposition des listes de prix ou un outil de configuration en ligne pour des voitures de tourisme neuves, des voitures de livraison neuves ou des tracteurs à sellette légers neufs doit marquer les différents véhicules qui y figurent en indiquant la consommation d’énergie visée aux ch. 1.1 et 1.2 et les émissions de CO<sub>2</sub> visées au ch. 2. Pour les voitures de tourisme, la catégorie d’efficacité énergétique, la valeur cible des émissions de CO<sub>2</sub> fixée à l’art. 10, al. 1, let. a, de la loi sur le CO<sub>2</sub> et la moyenne des émissions de CO<sub>2</sub> visée à l’art. 12, al. 1, let. b, doivent en outre être indiquées.
 - 7.2 Les indications doivent être bien lisibles et la taille de la police utilisée doit être au moins aussi grande que celle utilisée pour les éventuelles informations techniques et données relatives à l’équipement.
 - 7.3 Si des prix ou d’autres indications s’appliquent à des versions différentes d’un modèle de véhicule, les indications peuvent être données sous forme de fourchette pour toutes les versions.
 - 7.4 Pour les outils de configuration en ligne, il convient en outre d’indiquer la catégorie d’efficacité énergétique sous forme de graphique, conformément au ch. 5.3. La taille doit être choisie de façon à ce que l’échelle soit bien visible et lisible au premier coup d’œil. L’ensemble des indications doivent être fournies au plus tard lors de la configuration finale du véhicule.
@@ -1409,20 +1409,20 @@ Annexe 4.2
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique, conformément à l’art. 2, al. 1, du règlement (UE)<sup></sup>2020/740[^139], aux pneumatiques des classes C1, C2 et C3.
+- 1.1 La présente annexe s’applique, conformément à l’art. 2, al. 1, du règlement (UE)<sup></sup>2020/740[^138], aux pneumatiques des classes C1, C2 et C3.
 - 1.2 Elle ne s’applique pas aux pneumatiques visés à l’art. 2, al. 2, du règlement (UE) 2020/740.
-- 1.3 Les définitions figurant à l’art. 3, ch. 1, du règlement (UE) 2020/740 et à l’art. 8 du règlement (CE) n<sup>o</sup> 661/2009[^140] sont applicables.
+- 1.3 Les définitions figurant à l’art. 3, ch. 1, du règlement (UE) 2020/740 et à l’art. 8 du règlement (CE) n<sup>o</sup> 661/2009[^139] sont applicables.
 
 ## 2 Indications et marquage
 
-- 2.1 Quiconque importe en Suisse les pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 4, al. 1 à 4, 6, 9 et 10, du règlement (UE) 2020/740[^141].
+- 2.1 Quiconque importe en Suisse les pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 4, al. 1 à 4, 6, 9 et 10, du règlement (UE) 2020/740[^140].
 - 2.2 Quiconque met en circulation ou fournit en Suisse les pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 6 du règlement (UE) 2020/740.
 - 2.3 Quiconque propose, pour une voiture de tourisme neuve, le choix entre les divers pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 7 du règlement (UE) 2020/740.
 - 2.4 L’indication des paramètres des pneumatiques énoncés à l’annexe I du règlement (UE) 2020/740 et le marquage doivent, à l’exception des emblèmes de l’UE, être conformes à l’annexe II du règlement (UE) 2020/740. Si des emblèmes de l’UE ont été apposés conformément aux prescriptions de l’UE, ils peuvent être conservés.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- Les informations à fournir sur les paramètres du marquage des pneumatiques visés au ch. 1 sont déterminées selon les méthodes d’essai et de mesure visées à l’art. 9 du règlement (UE) 2020/740[^142].
+- Les informations à fournir sur les paramètres du marquage des pneumatiques visés au ch. 1 sont déterminées selon les méthodes d’essai et de mesure visées à l’art. 9 du règlement (UE) 2020/740[^141].
 
 Annexe 5
 
@@ -1432,7 +1432,7 @@ Annexe 5
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^143]
+…[^142]
 
 [^1]: RS 730.0
 [^2]: RS 813.1
@@ -1569,11 +1569,10 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^133]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
 [^134]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
 [^135]: RS 741.41
-[^136]: RS 641.711
+[^136]: RS 641.71
 [^137]: Règlement (UE) 2018/858 du Parlement européen et du Conseil du 30 mai 2018 relatif à la réception et à la surveillance du marché des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, modifiant les règlements (CE) no 715/2007 et (CE) no 595/2009 et abrogeant la directive 2007/46/CE, JO L 151 du 14.6.2018, p. 1; modifié par le règlement délégué (UE) 2021/1445 de la Commission du 23 juin 2021, JO L 313 du 6.9.2021, p. 4 à 8.
-[^138]: RS 641.711
-[^139]: Cf. note de bas de page relative à l’art. 13.
-[^140]: Règlement (CE) no 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés, JO L 200 du 31.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/543 de la Commission du 3 avril 2019, JO L 95 du 4.4.2019, p. 1.
+[^138]: Cf. note de bas de page relative à l’art. 13.
+[^139]: Règlement (CE) no 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés, JO L 200 du 31.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/543 de la Commission du 3 avril 2019, JO L 95 du 4.4.2019, p. 1.
+[^140]: Cf. note de bas de page relative à l’art. 13.
 [^141]: Cf. note de bas de page relative à l’art. 13.
-[^142]: Cf. note de bas de page relative à l’art. 13.
-[^143]: Les mod. peuvent être consultées au RO 2017 6951.
+[^142]: Les mod. peuvent être consultées au RO 2017 6951.
