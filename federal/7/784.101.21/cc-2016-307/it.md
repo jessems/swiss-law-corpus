@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2024-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240815/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240815-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 15 agosto 2024)
+del 26 maggio 2016 (Stato 1° gennaio 2025)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -49,11 +49,12 @@ Per un impianto di radiocomunicazione recante il marchio svizzero di conformità
 - a. pittogramma di cui all’allegato 6;
 - b. dicitura «restrizioni d’esercizio in CH».
 
-<sup>3</sup> Per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 OIT, l’informazione deve essere riportata in una delle due forme seguenti:
+<sup>3</sup>
 
-a. pittogramma di cui all’allegato 6;
+Per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 OIT, l’informazione deve essere riportata in una delle due forme seguenti:
 
-b. dicitura «restrizioni o requisiti in» in una lingua facilmente compresa dagli utilizzatori finali e determinata dai Paesi interessati, seguita dalle abbreviazioni di cui all’allegato 6 dei Paesi in cui esistono tali restrizioni o requisiti.
+- a. pittogramma di cui all’allegato 6;
+- b. dicitura «restrizioni o requisiti in» in una lingua facilmente compresa dagli utilizzatori finali e determinata dai Paesi interessati, seguita dalle abbreviazioni di cui all’allegato 6 dei Paesi in cui esistono tali restrizioni o requisiti.
 
 <sup>4</sup> Per un impianto di radiocomunicazione recante i due marchi di conformità, l’informazione deve essere riportata in una delle forme previste al capoverso 3.
 
@@ -96,10 +97,10 @@ Le prescrizioni tecniche e amministrative concernenti l’installazione e l’es
 
 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono essere ceduti unicamente:
 
-- a.[^10] ai titolari di un indicativo di chiamata ai sensi dell’articolo 47*f* dell'ordinanza del 6 ottobre 1997[^11] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni, dietro ricevuta e presentazione della fattura dell'anno in corso in merito alla tassa riscossa per la gestione dell'indicativo di chiamata (art. 46 cpv. 8 dell’ordinanza del 18 novembre 2020[^12] sulle tasse nel settore delle telecomunicazioni);
+- a.[^10] ai titolari di un indicativo di chiamata ai sensi dell’articolo 47*f* dell’ordinanza del 6 ottobre 1997[^11] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni, dietro ricevuta e presentazione della fattura dell’anno in corso in merito alla tassa riscossa per la gestione dell’indicativo di chiamata (art. 46 cpv. 8 dell’ordinanza del 18 novembre 2020[^12] sulle tasse nel settore delle telecomunicazioni);
 - b. agli operatori economici, dietro ricevuta.
 
-<sup>3</sup> La ricevuta deve recare il numero, il marchio e il tipo degli impianti di radiocomunicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché, eventualmente, l'indicativo di chiamata riportato sulla fattura presentata. La ricevuta non dev’essere firmata se la consegna degli impianti avviene per posta.[^13]
+<sup>3</sup> La ricevuta deve recare il numero, il marchio e il tipo degli impianti di radiocomunicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché, eventualmente, l’indicativo di chiamata riportato sulla fattura presentata. La ricevuta non dev’essere firmata se la consegna degli impianti avviene per posta.[^13]
 
 <sup>4</sup> Chiunque cede un impianto di radiocomunicazione conformemente al capoverso 2 lettera a deve conservare la ricevuta per due anni.
 
@@ -172,7 +173,7 @@ Allegato 2
 | RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 23 |
 | RIR0301 | Ponti radio punto a multipunto | 12 |
 | RIR0302 | Ponti radio punto a punto | 31 |
-| RIR0501 | Telefonia digitale cellulare | 19 |
+| RIR0501 | Telefonia digitale cellulare | 20 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
 | RIR0506 | Impianti di ricerca di persona (pager) | 9 |
@@ -184,25 +185,25 @@ Allegato 2
 | RIR0702 | Sonde meteorologiche | 7 |
 | RIR0703 | Radar meteorologici | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0805 | Collegamenti di alimentazione (Feeder Links) | 1 |
+| RIR0805 | Collegamenti di alimentazione (Feeder Links) | 2 |
 | RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 18 |
 | RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 19 |
 | RIR0809 | Sistemi di navigazione satellitare (RNSS) | 4 |
 | RIR1001 | Sistemi d’allarme | 12 |
-| RIR1002 | Applicazioni ferroviarie | 11 |
-| RIR1003 | Ricerca, seguito ed acquisizione di dati | 17 |
-| RIR1004 | Radiodeterminazione | 17 |
+| RIR1002 | Applicazioni ferroviarie | 12 |
+| RIR1003 | Ricerca, seguito ed acquisizione di dati | 18 |
+| RIR1004 | Radiodeterminazione | 18 |
 | RIR1005 | Applicazioni induttive | 13 |
 | RIR1006 | Applicazioni senza filo nel settore sanitario | 19 |
 | RIR1007 | Telecomandi di modelli ridotti | 9 |
-| RIR1008 | Applicazioni non specifiche a corta portata | 22 |
+| RIR1008 | Applicazioni non specifiche a corta portata | 23 |
 | RIR1009 | Microfoni senza filo | 26 |
 | RIR1010 | Sistemi di trasmissione dati a banda larga | 19 |
 | RIR1011 | Identificazione tramite radiofrequenza (RFID) | 12 |
 | RIR1012 | Telematica dei trasporti e del traffico (TTT) | 16 |
 | RIR1013 | Applicazioni audio senza filo | 17 |
 | RIR1021 | Telecomando, trasmissione di dati e telemetria a potenza elevata | 12 |
-| RIR1023 | Applicazioni a banda ultra larga (UWB) | 11 |
+| RIR1023 | Applicazioni a banda ultra larga (UWB) | 12 |
 | RIR1101 | Impianti per radioamatori | 14 |
 | RIR1102 | Impianti di radiocomunicazione CB | 9 |
 | RIR1108 | Radiolocalizzazione (civile) | 9 |
@@ -226,7 +227,7 @@ Allegato 4
 ## 1 Domanda di omologazione
 
 - 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^45], corredato dei documenti e informazioni necessari all’omologazione.
-- 1.2 Le relazioni sulle prove effettuate (art. 14 cpv. 4 lett. h OIT) circa i requisiti in materia di compatibilità elettromagnetica e di utilizzazione dello spettro delle frequenze (art. 26 cpv. 3 OIT) devono essere allestite da un laboratorio di prova riconosciuto conformemente all’articolo 17 OIT.
+- 1.2 Le relazioni sulle prove effettuate (art. 14 cpv. 4 lett. h OIT) circa i requisiti in materia di compatibilità elettromagnetica e di utilizzazione dello spettro delle frequenze (art. 26 cpv. 3 OIT) devono essere allestite da un laboratorio di prova riconosciuto conformemente all’articolo 17 OIT. Possono anche essere elaborate dal fabbricante purché disponga delle conoscenze richieste e degli strumenti di misurazione necessari.
 - 1.3 Se il richiedente vuole basarsi su una relazione sulle prove effettuate o un certificato d’omologazione allestiti da terzi, deve provare che il suo impianto di telecomunicazione corrisponde in tutti i punti all’impianto originariamente sottoposto a prova o omologato.
 
 ## 2 Omologazione
@@ -274,9 +275,9 @@ Allegato 5
 | N. | Titolo del documento | Edizione |
 |---|---|---|
 | PTA 5.1 (art. 6) | Prescrizioni tecniche e amministrative concernenti gli impianti terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL) | 5 |
-| PTA 5.2 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti fissi che provocano interferenze | 4 |
-| PTA 5.3 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti mobili che provocano interferenze | 4 |
-| PTA 5.4 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti di localizzazione, di sorveglianza e di comunicazione | 3 |
+| PTA 5.2<br>(art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti fissi che provocano interferenze | 5 |
+| PTA 5.3<br>(art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti mobili che provocano interferenze | 5 |
+| PTA 5.4<br>(art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti di localizzazione, di sorveglianza e di comunicazione | 4 |
 
 Allegato 6
 
@@ -341,8 +342,8 @@ Allegato 7
 
 | N. | Categoria | Specifiche tecniche applicabili |
 |---|---|---|
-| 1. | Impianti di radiocomunicazione ricaricabili mediante cavo: | Gli impianti di radiocomunicazione devono: – essere dotati di una presa USB tipo C, come descritto nella norma EN IEC 62680-1-2: 2021, Interfacce del Bus Seriale Universale per dati e alimentazione – parti 1–3: Componenti comuni – Specifica del cavo e del connettore USB tipo C®, e la presa deve rimanere accessibile e operativa in ogni momento;– devono poter essere ricaricati con cavi conformi alla norma EN IEC 62680-1-3:2021 Interfacce del Bus Seriale Universale (Universal Serial Bus) per dati e alimentazione – parti 1–3: Componenti comuni – Specifica del cavo e del connettore USB tipo C®. |
-| 2. | Impianti di radiocomunicazione che possono essere ricaricati mediante cavo e con tensione superiore a 5 volt, corrente superiore a 3 ampère o potenza superiore a 15 watt: | Gli impianti di radiocomunicazione devono: – integrare il protocollo USB Power Delivery, come descritto nella norma EN IEC 62680-1-2:2021, Interfacce per bus universali seriali per dati e alimentazione elettrica – parti 1–2: Componenti comuni – Specifiche di alimentazione tramite USB;– garantire che qualsiasi protocollo di ricarica supplementare consenta la piena funzionalità del protocollo USB Power Delivery a prescindere dal dispositivo di ricarica utilizzato. |
+| 1. | Impianti di radiocomunicazione ricaricabili mediante cavo: | Gli impianti di radiocomunicazione devono: – essere dotati di una presa USB tipo C, come descritto nella norma EN IEC 62680‑1‑3:2022, Interfacce del Bus Seriale Universale per dati e alimentazione elettrica – parti 1–3: Componenti comuni – Specifica del cavo e del connettore USB tipo C®, e tale presa deve rimanere accessibile e operativa in ogni momento;– poter essere ricaricati con cavi conformi alla norma EN IEC 62680‑1‑3:2022, Interfacce del Bus Seriale Universale per dati e alimentazione elettrica – parti 1–3: Componenti comuni – Specifica del cavo e del connettore USB tipo C®. |
+| 2. | Impianti di radiocomunicazione ricaricabili mediante cavo e con tensione superiore a 5 volt, corrente superiore a 3 ampère o potenza superiore a 15 watt: | Gli impianti di radiocomunicazione devono:– integrare il protocollo USB Power Delivery, come descritto nella norma EN IEC 62680‑1‑2:2022, Interfacce del Bus Seriale Universale per dati e alimentazione elettrica – parti 1–2: Componenti comuni – Specifica di alimentazione tramite USB;– essere concepiti in modo da garantire che qualsiasi protocollo di ricarica supplementare consenta la piena funzionalità del protocollo USB Power Delivery a prescindere dal dispositivo di ricarica utilizzato. |
 
 ## 3 Indicazioni in merito alle capacità di ricarica e ai dispositivi di ricarica compatibili ai sensi dell’art. 19 cpv. 2 lett. d OIT
 
@@ -377,21 +378,21 @@ Allegato 7
 
 [^1]: RS 784.10
 [^2]: RS 784.101.2
-[^3]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7137).
-[^4]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^3]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7137).
+[^4]: Introdotto dalla cifra I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
 [^5]: RS 784.101.113
-[^6]: Introdotto dal n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018 (RU 2017 7137).
-[^7]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
-[^8]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5277).
+[^6]: Introdotto dalla cifra I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018 (RU 2017 7137).
+[^7]: Introdotto dalla cifra I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^8]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5277).
 [^9]: RS 784.102.1
-[^10]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
 [^11]: RS 784.104
 [^12]: RS 784.106
-[^13]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
 [^14]: [RU 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
-[^15]: Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
-[^16]: Introdotto dal n. I dell’O dell’UFCOM del 21 lug. 2022 (RU 2022 437). Nuovo testo giusta il n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
-[^17]: Introdotto dal n. I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721). Correzione del 15 ago. 2024 (RU 2024 416).
+[^15]: Introdotto dalla cifra I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta la cifra I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
+[^16]: Introdotto dalla cifra I dell’O dell’UFCOM del 21 lug. 2022 (RU 2022 437). Nuovo testo giusta la cifra I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721).
+[^17]: Introdotto dalla cifra I dell’O dell’UFCOM del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 721). Correzione del 15 ago. 2024 (RU 2024 416).
 [^18]: Il testo dell’accordo può essere ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet seguente: www.rainwat.bipt.be
 [^19]: 2000/637/CE: Decisione della Commissione, del 22 settembre 2000, relativa all’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE alle apparecchiature radio contemplate dall’accordo regionale concernente il servizio di radiotelefono nelle vie di navigazione interna, versione della GU L 269 del 21.10.2000, pag. 50.
 [^20]: RS 0.747.363.33

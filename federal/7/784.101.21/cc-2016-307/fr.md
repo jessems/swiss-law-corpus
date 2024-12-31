@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2024-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20240815/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20240815-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (État le 15 août 2024)
+du 26 mai 2016 (État le 1<sup>er</sup> janvier 2025)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -171,7 +171,7 @@ Annexe 2
 | RIR0203 | Services pour la réalisation de programmes et d’événements spéciaux (PMSE) | 23 |
 | RIR0301 | Faisceaux hertziens point à multipoint | 12 |
 | RIR0302 | Faisceaux hertziens point à point | 31 |
-| RIR0501 | Téléphonie digitale cellulaire | 19 |
+| RIR0501 | Téléphonie digitale cellulaire | 20 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
 | RIR0506 | Installations de recherche de personnes (pager) | 9 |
@@ -183,25 +183,25 @@ Annexe 2
 | RIR0702 | Sondes météorologiques | 7 |
 | RIR0703 | Radars météorologiques | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0805 | Liaisons d’alimentation (Feeder Links) | 1 |
+| RIR0805 | Liaisons d’alimentation (Feeder Links) | 2 |
 | RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 18 |
 | RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 19 |
 | RIR0809 | Systèmes de radionavigation par satellite (RNSS) | 4 |
 | RIR1001 | Systèmes d’alarme | 12 |
-| RIR1002 | Applications ferroviaires | 11 |
-| RIR1003 | Recherche, suivi et acquisition de données | 17 |
-| RIR1004 | Radiorepérage | 17 |
+| RIR1002 | Applications ferroviaires | 12 |
+| RIR1003 | Recherche, suivi et acquisition de données | 18 |
+| RIR1004 | Radiorepérage | 18 |
 | RIR1005 | Applications inductives | 13 |
 | RIR1006 | Applications sans fil dans le domaine de la santé | 19 |
 | RIR1007 | Télécommandes de modèles réduits | 9 |
-| RIR1008 | Applications à courte portée non spécifiques | 22 |
+| RIR1008 | Application à courte portée non spécifiques | 23 |
 | RIR1009 | Microphones sans fil | 26 |
 | RIR1010 | Systèmes de transmission de données à large bande | 19 |
 | RIR1011 | Identification par fréquence radio (RFID) | 12 |
 | RIR1012 | Télématique des transports et du trafic (TTT) | 16 |
 | RIR1013 | Applications audio sans fil | 17 |
 | RIR1021 | Télécommande, transmission de données et télémétrie à puissance élevée | 12 |
-| RIR1023 | Applications à bande ultra large (UWB) | 11 |
+| RIR1023 | Applications à bande ultra large (UWB) | 12 |
 | RIR1101 | Équipements radioamateurs | 14 |
 | RIR1102 | Équipements radio CB | 9 |
 | RIR1108 | Radiolocalisation (civil) | 9 |
@@ -225,7 +225,7 @@ Annexe 4
 ## 1 Demande d’homologation
 
 - 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^45], accompagnée des documents et informations nécessaires à l’homologation.
-- 1.2 Les rapports d’essais (art. 14, al. 4, let. h, OIT) concernant les exigences en matière de compatibilité électromagnétique et d’utilisation du spectre des fréquences (art. 26, al. 3, OIT) doivent être établis par un laboratoire d’essai reconnu conformément à l’art. 17 OIT.
+- 1.2 Les rapports d’essais (art. 14, al. 4, let. h, OIT) concernant les exigences en matière de compatibilité électromagnétique et d’utilisation du spectre des fréquences (art. 26, al. 3, OIT) doivent être établis par un laboratoire d’essai reconnu conformément à l’art. 17 OIT. Ils peuvent également être établis par le fabricant, si celui-ci dispose des connaissances et des moyens de mesure nécessaires.
 - 1.3 Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de radiocommunication est en tous points identique à celle qui a été essayée ou homologuée initialement.
 
 ## 2 Homologation
@@ -274,9 +274,9 @@ Annexe 5
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
 | PTA 5.1 (art. 6) | Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des courants porteurs en ligne (CPL) | 5 |
-| PTA 5.2 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices fixes | 4 |
-| PTA 5.3 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices mobiles | 4 |
-| PTA 5.4 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations de localisation, de surveillance et de communication | 3 |
+| PTA 5.2 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices fixes | 5 |
+| PTA 5.3 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices mobiles | 5 |
+| PTA 5.4 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations de localisation, de surveillance et de communication | 4 |
 
 Annexe 6
 
@@ -341,8 +341,8 @@ Annexe 7
 
 | Ch. | Catégorie | Spécifications techniques applicables |
 |---|---|---|
-| 1. | Installations de radiocommunication qui peuvent être chargées au moyen d’un câble: | Les installations de radiocommunication doivent: – être équipées du connecteur USB Type-C, tel qu’il est décrit dans la norme EN IEC 62680-1-2: 2021, Interfaces de bus universel en série pour les données et l’alimentation électrique — Parties 1-3: Composants communs — Spécification des câbles et connecteurs USB Type-C®, qui doit rester accessible et opérationnel à tout moment;– pouvoir être chargées au moyen d’un câble conforme à la norme EN IEC 62680-1-3: 2021, Interfaces de bus universel en série pour les données et l’alimentation électrique – Parties 1–3: Composants communs – Spécification des câbles et connecteurs USB-Type-C®. |
-| 2. | Installations de radiocommunication qui peuvent être chargées au moyen d’un câble à des tensions supérieures à 5 volts, à des courants supérieurs à 3 ampères ou à une puissance supérieure à 15 watts: | Les installations de radiocommunication doivent: – intégrer la technologie d’alimentation électrique par port USB «USB Power Delivery», telle qu’elle est décrite dans la norme EN IEC 62680 1 2: 2021, Interfaces de bus universel en série pour les données et l’alimentation électrique – Parties 1-2: Composants communs – Spécification de l’alimentation électrique par port USB;– être conçues de telle sorte que tout protocole de charge supplémentaire permet la pleine fonctionnalité de l’alimentation électrique par port USB «USB Power Delivery», quel que soit le dispositif de charge utilisé. |
+| 1. | Installations de radiocommunication qui peuvent être chargées au moyen d’un câble: | Les installations de radiocommunication doivent: – être équipées du connecteur USB Type-C, tel qu’il est décrit dans la norme EN IEC 62680-1-3: 2022, Interfaces de bus universel en série pour les données et l’alimentation électrique – Parties 1–3: Composants communs – Spécification des câbles et connecteurs USB Type-C®, qui doit rester accessible et opérationnel à tout moment;– pouvoir être chargées au moyen d’un câble conforme à la norme EN IEC 62680-1-3: 2022 Interfaces de bus universel en série pour les données et l’alimentation électrique – Parties 1–3: Composants communs – Spécification des câbles et connecteurs USB-Type-C®. |
+| 2. | Installations de radiocommunication qui peuvent être chargées au moyen d’un câble à des tensions supérieures à 5 volts, à des courants supérieurs à 3 ampères ou à une puissance supérieure à 15 watts: | Les installations de radiocommunication doivent: – intégrer la technologie d’alimentation électrique par port USB «USB Power Delivery», telle qu’elle est décrite dans la norme EN IEC 62680-1-2: 2022, Interfaces de bus universel en série pour les données et l’alimentation électrique – Parties 1-2: Composants communs – Spécification de l’alimentation électrique par port USB;– être conçues de telle sorte que tout protocole de charge supplémentaire permet la pleine fonctionnalité de l’alimentation électrique par port USB «USB Power Delivery», quel que soit le dispositif de charge utilisé. |
 
 ## 3 Informations relatives aux capacités de chargement et aux dispositifs de charge compatibles visés à l’art. 19, al. 2, let. d, OIT
 
