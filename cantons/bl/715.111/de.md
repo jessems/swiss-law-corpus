@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "715.111"
 title: "Verwaltungsvereinbarung zwischen dem Kanton Basel-Landschaft und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Basel-Landschaft und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung"
 lang: "de"
-version: "2009-10-13"
-source: "https://www.lexfind.ch/tolv/237756/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4214"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ vertreten durch das Finanzdepartement, über die
 Zusammenarbeit zwischen der Polizei Basel-Landschaft
 und dem Grenzwachtkorps bzw. der Eidgenössischen
 Zollverwaltung
-Vom 13. Oktober 2009 (Stand 13. Oktober 2009)
+Vom 13. Oktober 2009 (Stand 1. Januar 2025)
 Der Kanton Basel-Landschaft und die Schweizerische Eidgenossenschaft, vertreten durch das Finanzdepartement,
 beschliessen:
 
@@ -360,10 +360,7 @@ Art. 25 Zuführung an die Polizei
 1
 Die Zuführung von Personen und/oder die Übergabe von Waren an die Pol
 BL erfolgt in gegenseitiger Absprache.
-Art. 26 Wegweisungsverfahren Absprache Amt für Migration BL
-1
-Das GWK eröffnet und vollzieht, soweit möglich, Wegweisungen aus dem
-Kanton BL selbständig.
+
 13) SR 812.121
 
 * Änderungstabellen am Schluss des Erlasses
@@ -374,6 +371,12 @@ GS 2019.036
 
 715.111
 
+Art. 26
+
+Wegweisungsverfahren, Absprache Amt für Migration, Integration und Bürgerrecht BL *
+1
+Das GWK eröffnet und vollzieht, soweit möglich, Wegweisungen aus dem
+Kanton BL selbständig.
 Art. 27 Rapportierung
 1
 Das GWK bzw. die EZV rapportieren rechtsgenügend nach ihrem System.
@@ -387,8 +390,8 @@ GS 2019.036
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -407,6 +410,16 @@ Erlass
 Erstfassung
 
 GS 2019.036
+
+17.12.2024
+
+01.01.2025
+
+Art. 26
+
+Titel geändert
+
+GS 2024.076
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -416,10 +429,10 @@ GS 2019.036
 
 9
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -436,6 +449,16 @@ Erlass
 Erstfassung
 
 GS 2019.036
+
+Art. 26
+
+17.12.2024
+
+01.01.2025
+
+Titel geändert
+
+GS 2024.076
 
 * Änderungstabellen am Schluss des Erlasses
 
