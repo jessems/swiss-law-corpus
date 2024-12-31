@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20240601-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° giugno 2024)
+del 18 novembre 2020 (Stato 1° gennaio 2025)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -142,7 +142,7 @@ Allegato 1
 
 # Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS<sup>[^9]</sup>
 
-Versione 6 del 6 novembre 2023
+Versione 7 del 12 novembre 2024
 
 Allegato 2
 
@@ -152,18 +152,18 @@ Allegato 2
 
 | Destinazione d’uso | Gamma di frequenze | RIR |
 |---|---|---|
-| HF-COM | 2 – 30 MHz | RIR0101-05 |
-| VHF-COM | 118 – 137 MHz | RIR0101-01/02/03/04 |
-| VHF-NAV VOR ILS LOC GP MARKER | 108 – 118 MHz 108 – 112 MHz 329 – 335 MHz 74,8 – 75,2 MHz | RIR0102-02/04 RIR0102-06 |
+| HF-COM | 2 – 30 MHz | RIR0101‑05 |
+| VHF-COM | 118 – 137 MHz | RIR0101‑01/02/03/04 |
+| VHF-NAV VOR ILS LOC GP MARKER GBAS | 108 – 118 MHz 108 – 112 MHz 329 – 335 MHz 74,8 – 75,2 MHz 108 – 118 MHz | RIR0102‑02 RIR0102‑04 RIR0102‑04 RIR0102‑06 RIR0102‑07 |
 | SAT NAV (GPS) | According to provider |  |
-| ADF | 300 – 527 kHz | RIR0102-01 |
-| DME Interrogator | 960 – 1215 MHz | RIR0102-03 |
-| ATC Transponder | 1030 – 1090 MHz | RIR0103-05 |
-| Weather Radar | 9300 – 9500 MHz | RIR0102-08 |
-| Radio Altimeter | 4200 – 4400 MHz | RIR0102-09 |
-| Emergency Locator Transmitter | 406 / 121.5 / 243.0 MHz | RIR0104-01 |
+| ADF | 300 – 527 kHz | RIR0102‑01 |
+| DME Interrogator | 960 – 1215 MHz | RIR0102‑03 |
+| ATC Transponder | 1030 / 1090 MHz | RIR0103‑05 |
+| Weather Radar | 9300 – 9500 MHz | RIR0102‑08 |
+| Radio Altimeter | 4200 – 4400 MHz | RIR0102‑09 |
+| Emergency Locator Transmitter | 406 / 121,5 / 243,0 MHz | RIR0104‑01 |
 | Satcom | According to provider | Various |
-| TCAS | 1030 / 1090 MHz | RIR0103-05 |
+| TCAS | 1030 / 1090 MHz | RIR0103‑05 |
 
 Allegato 3
 
@@ -272,9 +272,9 @@ Allegato 5
 [^2]: RS 784.106
 [^3]: RS 784.10
 [^4]: RS 784.104
-[^5]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
-[^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
-[^7]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’UFCOM del 18 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 179).
 [^8]: [RU 2007 1023, 7087; 2009 1089, 4231; 2011 5267: 2012 6573: 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su https://fedlex.data.admin.ch/eli/oc/2023/666 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
+[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. È possibile consultarlo su: https://fedlex.data.admin.ch/eli/oc/2024/695 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Una copia stampata è ottenibile a pagamento presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (www.bundespublikationen.admin.ch).
 [^10]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
