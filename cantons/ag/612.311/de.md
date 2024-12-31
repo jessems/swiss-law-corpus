@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/244073/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/248985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Juli 2024)
+Vom 5. Dezember 2012 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -944,6 +944,8 @@ Beschluss
 13.03.2024
 13.03.2024
 27.03.2024
+11.09.2024
+06.11.2024
 
 Inkrafttreten
 01.01.2021
@@ -984,6 +986,8 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.05.2024
+01.01.2025
+01.01.2025
 
 Element
 Anhang 03
@@ -1024,6 +1028,8 @@ Anhang 04
 § 32 Abs. 2, lit. e)
 § 32 Abs. 2, lit. f)
 Anhang 01
+Anhang 03
+Anhang 03
 
 Änderung
 Inhalt geändert
@@ -1063,6 +1069,8 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -1104,6 +1112,8 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/03-12
+2024/08-08
+2024/10-15
 
 15
 
@@ -1486,6 +1496,8 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
+Anhang 03
 Anhang 04
 Anhang 04
 Anhang 04
@@ -1514,6 +1526,8 @@ Anhang 04
 10.11.2021
 16.11.2022
 08.11.2023
+11.09.2024
+06.11.2024
 04.11.2020
 10.11.2021
 02.03.2022
@@ -1542,6 +1556,8 @@ Anhang 04
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
+01.01.2025
 01.12.2020
 01.01.2022
 01.05.2022
@@ -1559,6 +1575,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1620,6 +1638,8 @@ AGS Fundstelle
 2021/18-19
 2022/18-16
 2023/10-17
+2024/08-08
+2024/10-15
 2020/15-18
 2021/18-19
 2022/10-08
@@ -2204,7 +2224,7 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2024)
+Anhang 3 1 (Stand 1. Januar 2025)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
 Leistungsbezüger
 
@@ -2230,7 +2250,7 @@ SK;
 Regierungsrat
 
 DFR;
-Informatik Aargau
+Informatik
 
 Projektstellen SmartAargau
 
@@ -2252,7 +2272,8 @@ Tiefbau
 
 Bezug von Treibstoff an der
 Tankstelle der Werkstatt
-Lenzhard
+Lenzhard und
+Polizeikommando Aarau
 
 DVI;
 DVI;
@@ -2272,21 +2293,11 @@ und Integration
 DVI;
 Fachspezifische Begleitung
 AWA Vollzug
-von Flüchtlingen und vorläufig
-ArbeitslosenAufgenommenen zur
-versicherungsgesetz Arbeitsmarktintegration
+von Flüchtlingen, vorläufig
+ArbeitslosenAufgenommenen und
+versicherungsgesetz Schutzsuchenden zur
 (AVIG)
-
-DVI;
-Amt für Migration
-und Integration
-
-DGS;
-Gesundheit
-
-Programme
-Gesundheitsförderung und
-Prävention
+Arbeitsmarktintegration
 
 DVI;
 Amt für Migration
@@ -2297,31 +2308,6 @@ Sozialdienst
 
 Folgemassnahmen und
 Elternberatung
-
-Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
-Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
-
-1
-
-612.311
-
-2
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
-
-DVI;
-Amt für Migration
-und Integration
-
-BKS;
-Berufsbildung und
-Mittelschulen
-
-Integrationskurse KSB
-Grundkompetenzförderung
-und Brückenangebote
 
 DVI;
 AWA
@@ -2338,6 +2324,19 @@ DFR;
 Informatik Aargau
 
 Netzwerk KOMKA, Telefoninfrastruktur, Fernzugriffe
+
+Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
+Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
+
+1
+
+612.311
+
+2
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DVI;
 AWA
@@ -2377,13 +2376,14 @@ Grundbildung Landwirtschaft,
 Landwirtschaftliches Hauswirtschaft und Ernährung
 Zentrum Liebegg
 
-BKA;
+BKS;
 Sport
 
 BKS;
 Sport
 
-Gesuchbearbeitung SwisslosSportfonds
+Gesuchbearbeitung
+Swisslos-Sportfonds
 
 DFR;
 Immobilien Aargau
@@ -2421,7 +2421,8 @@ Finanzen
 DFR;
 Finanzen
 
-Verrechnung Zinsaufwand an
+Verzinsung
+Spezialfinanzierung
 Sonderlasten
 
 DFR;
@@ -2435,6 +2436,24 @@ Spezialfinanzierung
 Sonderlasten in
 Erfolgsrechnung
 
+DFR;
+Finanzen
+
+BKS;
+Kultur
+
+Gesuchsbearbeitung
+Swisslos-Fonds
+
+DFR;
+Finanzen
+
+DGS;
+Verzinsung
+Militär und
+Spezialfinanzierung
+Bevölkerungsschutz Ersatzbeiträge ZivilschutzSchutzraumbauten
+
 612.311
 
 Leistungsbezüger
@@ -2444,11 +2463,11 @@ Leistungserbringer Leistung
 DFR;
 Finanzen
 
-BKS;
-Kultur
+BVU;
+Verkehr
 
-Gesuchsbearbeitung
-Swisslos-Fonds
+Verzinsung
+Spezialfinanzierung ÖVInfrastruktur
 
 DFR;
 Steueramt
@@ -2570,15 +2589,6 @@ Generalsekretariat
 Stabs- und
 Querschnittsleistungen
 
-BVU;
-Tiefbau
-
-BVU;
-Verkehr
-
-Dienstleistungen Verkehrsplanung, externe Studien und
-projektbezogene Planungsaufwendungen
-
 3
 
 612.311
@@ -2588,6 +2598,15 @@ projektbezogene Planungsaufwendungen
 Leistungsbezüger
 
 Leistungserbringer Leistung
+
+BVU;
+Tiefbau
+
+BVU;
+Verkehr
+
+Dienstleistungen Verkehrsplanung, externe Studien und
+projektbezogene Planungsaufwendungen
 
 BVU;
 Tiefbau
@@ -2634,7 +2653,7 @@ Verkehr
 DFR;
 Finanzen
 
-Zinsaufwand Verschuldung
+Verzinsung
 Spezialfinanzierung öVInfrastruktur
 
 GKA;
