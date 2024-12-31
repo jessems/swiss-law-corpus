@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordonnance du 22 novembre 2006 sur les émoluments et les taxes de surveillance dans le domaine de l'énergie (Oémol-En)"
 short: "Oémol-En"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-762-20230101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-762-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments et les taxes de surveillance dans le domaine d
 
 (Oémol-En)<sup>[^1]</sup>
 
-du 22 novembre 2006 (État le 1<sup>er</sup> janvier 2023)
+du 22 novembre 2006 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -333,7 +333,7 @@ Annexe 3
 
 (art. 14*b*)
 
-# Barème des émoluments dans le domaine de la garantie d’origine
+# Barème des émoluments dans le domaine de la garantie d’origine pour l’électricité
 
 |  | Émoluments en francs | Unité |
 |---|---|---|
@@ -348,6 +348,26 @@ Annexe 3
 | Établissement d’ordres permanents | max. 200 | par affaire |
 | 3. Annulation |  |  |
 | Annulation des garanties d’origine | max. 0.03 | par MWh |
+| Établissement des confirmations d’annulation des garanties d’origine | max. 100 | par affaire |
+
+Annexe 4
+
+(art. 14*b*)
+
+# Barème des émoluments dans le domaine de la garantie d’origine pour les combustibles et les carburants
+
+|  | Émoluments <br>en francs | Unité |
+|---|---|---|
+| 1. Enregistrement et saisie |  |  |
+| Émolument de base pour une installation de production (selon le type d’installation) | max. 200 | par an |
+| Émolument de base pour un compte utilisateur (selon le type de compte) | max. 200 | par an |
+| 2. Transactions |  |  |
+| Établissement des garanties d’origine (selon le type d’installation) | max. 0,2 | par MWh |
+| Transmission de garanties d’origine en Suisse | max. 0,2 | par MWh |
+| Importation et exportation de garanties d’origine | max. 0,2 | par MWh |
+| Établissement d’ordres permanents | max. 200 | par affaire |
+| 3. Annulation |  |  |
+| Annulation des garanties d’origine | max. 0,20 | par MWh |
 | Établissement des confirmations d’annulation des garanties d’origine | max. 100 | par affaire |
 
 [^1]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 mars 2008 sur l’approvisionnement en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
