@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.200"
 title: "Finanz- und Verwaltungskontrollgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/4782/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/6466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32089"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Verwaltungskontrollgesetz \*
 
 (FVKG)
 
-Vom 17. September 2003 (Stand 1. Juli 2016)
+Vom 17. September 2003 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -194,7 +194,7 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Beschlüsse und Verfügungen des Grossen Rats, der Regierung, der Gerichte, der Departemente und der Dienststellen sowie der selbständigen öffentlich-rechtlichen und privatrechtlichen Anstalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle zugänglich zu machen.
 
-<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Personendaten aus den Datensammlungen der Departemente und Dienststellen, der Gerichte sowie der selbständigen öffentlich-rechtlichen und privatrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle unterliegt dabei der gleichen Geheimhaltungspflicht wie die geprüfte Stelle. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert sein.
+<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Personendaten aus den Datensammlungen der Departemente und Dienststellen, der Gerichte sowie der selbständigen öffentlich-rechtlichen und privatrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten. Die Finanzkontrolle unterliegt dabei der gleichen Geheimhaltungspflicht wie die geprüfte Stelle. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert sein. \*
 
 ###### § 23 Mitwirkungspflicht
 
@@ -252,6 +252,7 @@ KB 20.09.2003
 | 03.06.2015 | 01.07.2016 | § 16 Abs. 1 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 18 Abs. 1 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 19 Abs. 1 | geändert | KB 06.06.2015 |
+| 20.10.2022 | 01.01.2025 | § 22 Abs. 2 | geändert | KB 26.10.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -285,6 +286,7 @@ KB 20.09.2003
 | § 16 Abs. 5 | 13.03.2013 | 28.04.2013 | eingefügt | - |
 | § 18 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 19 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 22 Abs. 2 | 20.10.2022 | 01.01.2025 | geändert | KB 26.10.2022 |
 
 [^1]: § 5 Abs. 4: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
 [^2]: § 15 Abs. 1<sup>bis</sup>: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Finanzhaushaltgesetz vom 14. 3. 2012, insbesondere § 7 (SG 610.100).
