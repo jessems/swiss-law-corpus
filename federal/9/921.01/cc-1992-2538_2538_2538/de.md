@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 short: "WaV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20210701-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Wald
 
 (Waldverordnung, WaV)
 
-vom 30. November 1992 (Stand am 1. Juli 2021)
+vom 30. November 1992 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -428,11 +428,11 @@ Die Kantone sorgen:
 
 ###### Art. 35 Koordination und Dokumentation (Art. 29 Abs. 1 WaG)
 
-<sup>1</sup> ...[^54]
+<sup>1</sup> …[^54]
 
 <sup>2</sup> Das BAFU führt für Massnahmen der forstlichen Ausbildung eine zentrale Koordinations- und Dokumentationsstelle.
 
-## 2. Abschnitt: ...
+## 2. Abschnitt: …
 
 ###### Art. 36 und 37[^55]
 
@@ -576,7 +576,7 @@ Die Höhe der globalen Abgeltungen an Massnahmen zur Verhütung und Behebung von
 Die Höhe der globalen Finanzhilfen an Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt des Waldes beitragen, richtet sich nach:
 
 - a. der Anzahl Hektaren der auszuscheidenden und zu pflegenden Waldreservate;
-- b.[^68] ...
+- b.[^68] …
 - c. der Anzahl Hektaren der zu pflegenden Lebensräume, insbesondere der Waldränder, die der Vernetzung dienen;
 - d. dem Umfang und der Qualität der Massnahmen zur Förderung von Tier- und Pflanzenarten, die für die biologische Vielfalt prioritär zu erhalten sind;
 - e.[^69] der Anzahl Hektaren der ausserhalb von Waldreservaten auszuscheidenden Fläche mit hohen Anteilen an Alt- und Totholz oder mit genügend Bäumen, die für die biologische Vielfalt des Waldes besonders wertvolle Eigenschaften aufweisen (Biotopbäume);
@@ -587,7 +587,7 @@ Die Höhe der globalen Finanzhilfen an Massnahmen, die zur Erhaltung und Verbess
 
 <sup>3</sup> Die Finanzhilfen dürfen nur gewährt werden, wenn der Schutz der ökologischen Flächen nach Absatz 1 Buchstaben a und c–f vertraglich oder auf andere geeignete Weise gesichert ist.
 
-<sup>4</sup> ...[^70]
+<sup>4</sup> …[^70]
 
 ###### Art. 42[^71]
 
@@ -624,13 +624,13 @@ Globale Finanzhilfen für die Verbesserung der Bewirtschaftungsbedingungen der B
 
 ###### Art. 44 Förderung der Ausbildung (Art. 39 WaG)
 
-<sup>1</sup> ...[^83]
+<sup>1</sup> …[^83]
 
 <sup>2</sup> Als Ausgleich für die berufsspezifischen Kosten der ortsgebundenen praktischen Ausbildung des Forstpersonals gewährt der Bund Finanzhilfen im Einzelfall in Form einer Pauschale von 10 Prozent der Ausbildungskosten der Försterschulen und der Kurse.
 
 <sup>3</sup> An die Schaffung von Lehrmitteln für das Forstpersonal gewährt der Bund Finanzhilfen im Einzelfall bis zu 50 Prozent der anerkannten Kosten.
 
-<sup>4</sup> ...[^84]
+<sup>4</sup> …[^84]
 
 ###### Art. 45 Forschung und Entwicklung (Art. 31 WaG)
 
@@ -701,7 +701,7 @@ Das BAFU hält die Tranchenzahlungen während der Programmdauer ganz oder teilwe
 
 <sup>4</sup> Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^85] (SuG).
 
-## 4. Abschnitt: Verfahren bei der Gewährung von Abgeltungen oder Finanzhilfen<br>im Einzelfall
+## 4. Abschnitt: Verfahren bei der Gewährung von Abgeltungen oder Finanzhilfen <br>im Einzelfall
 
 ###### Art. 51 Gesuche
 
@@ -754,7 +754,7 @@ Investitionskredite werden gewährt, wenn:
 
 <sup>5</sup> Für ihre eigenen Investitionen erhalten die Kantone keine Kredite.
 
-<sup>6</sup> ...[^89]
+<sup>6</sup> …[^89]
 
 ###### Art. 61 Bundeskredite
 
@@ -808,7 +808,7 @@ Die Rückzahlung beginnt:
 
 <sup>4</sup> Die Kreditnehmerin oder der Kreditnehmer kann den Kredit ohne Kündigung jederzeit ganz oder teilweise zurückzahlen.
 
-<sup>5</sup> ...[^92]
+<sup>5</sup> …[^92]
 
 <sup>6</sup> Zur Rückzahlung fällige Kredite oder Rückzahlungsraten, die ausstehen, sind zu 5 Prozent zu verzinsen.
 
@@ -847,7 +847,7 @@ Es werden aufgehoben:
 
 ###### Art. 68 Änderung bisherigen Rechts
 
-...[^103]
+…[^103]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -863,9 +863,9 @@ Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 h�
 
 # Übergangsbestimmung zur Änderung vom 17. August 2016[^105]
 
-<sup>1</sup> Anstelle des Kriteriums nach Artikel 40*a* Absatz 1 kann sich die Höhe der Abgeltungen an Massnahmen gegen Waldschäden ausserhalb des Schutzwaldes, die vor dem 31. Dezember 2019 durchgeführt werden, nach dem Umfang und der Qualität der Massnahmen richten.
+<sup>1</sup> Anstelle der Kriterien nach Artikel 40*a* Absatz 1 kann sich die Höhe der Abgeltungen an Massnahmen gegen Waldschäden ausserhalb des Schutzwaldes, die vor dem 31. Dezember 2028 durchgeführt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^106]
 
-<sup>2</sup> Anstelle der Kriterien nach Artikel 43 Absatz 1 Buchstabe j kann sich die Höhe der Finanzhilfen für Erschliessungsanlagen, die vor dem 31. Dezember 2024 angepasst oder wiederinstandgestellt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^106]
+<sup>2</sup> Anstelle der Kriterien nach Artikel 43 Absatz 1 Buchstabe j kann sich die Höhe der Finanzhilfen für Erschliessungsanlagen, die vor dem 31. Dezember 2024 angepasst oder wiederinstandgestellt werden, nach dem Umfang und der Qualität der Massnahmen richten.[^107]
 
 Anhang
 
@@ -965,13 +965,14 @@ Anhang
 [^94]: Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^95]: Eingefügt durch Anhang 2 Ziff. 13 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
 [^96]: SR 510.620
-[^97]: [AS 1965 861, 1971 1192, 1977 2273 Ziff. I 18.1, 1985 670Ziff. I 3 685 Ziff. I 6 2022]
-[^98]: [AS 1973 964, 1987 608Art. 16 Abs. 1 Bst. e]
-[^99]: [AS 1988 2057, 1990 874]
-[^100]: [AS 1956 1220, 1959 1626, 1977 2325 Ziff. I 19, 1986 1254 Art. 70 Ziff. 3, 1987 2529, 1989 1124 Art. 2 Ziff. 2, 1992 1749 Ziff. II 4. AS 1993 104 Art. 42 Bst. a]
-[^101]: [AS 1956 1227, 1959 1628, 1975 402 Ziff. I 15, 1987 2531]
-[^102]: [AS 1970 765, 1978 1819]
+[^97]: [AS 1965 861; 1971 1192; 1977 2273 Ziff. I 18.1; 1985 670Ziff. I 3, 685 Ziff. I 6, 2022]
+[^98]: [AS 1973 964; 1987 608Art. 16 Abs. 1 Bst. e]
+[^99]: [AS 1988 2057; 1990 874]
+[^100]: [AS 1956 1220; 1959 1626; 1977 2325 Ziff. I 19; 1986 1254 Art. 70 Ziff. 3; 1987 2529; 1989 1124 Art. 2 Ziff. 2; 1992 1749 Ziff. II 4. AS 1993 104 Art. 42 Bst. a]
+[^101]: [AS 1956 1227; 1959 1628; 1975 402 Ziff. I 15; 1987 2531]
+[^102]: [AS 1970 765; 1978 1819]
 [^103]: Die Änd. können unter AS 1992 2538 konsultiert werden.
 [^104]: AS 2000 703
 [^105]: AS 2016 3215
-[^106]: Fassung gemäss Ziff. I 2 der V vom 17. April 2019 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2020–2024, in Kraft seit 1. Jan. 2020 (AS 2019 1487).
+[^106]: Fassung gemäss Ziff. I 2 der V vom 31. Mai 2024 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2025–2028, in Kraft seit 1. Jan. 2025 (AS 2024 252).
+[^107]: Fassung gemäss Ziff. I 2 der V vom 17. April 2019 über Anpassungen des Verordnungsrechts an die Weiterentwicklung der Programmvereinbarungen im Umweltbereich für die Programmperiode 2020–2024, in Kraft seit 1. Jan. 2020 (AS 2019 1487).

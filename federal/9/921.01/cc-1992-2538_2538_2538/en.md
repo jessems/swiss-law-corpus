@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordinance of 30 November 1992 on Forest (Forest Ordinance, ForO)"
 short: "ForO"
 lang: "en"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20210701/en/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20210701-en-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Forest
 
 (Forest Ordinance, ForO)
 
-of 30 November 1992 (Status as of 1 July 2021)
+of 30 November 1992 (Status as of 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -620,7 +620,7 @@ Global financial assistance for the improvement of the management conditions in 
 - b. an economically significant volume of wood is harvested or marketed jointly; and
 - c. business accounts are kept.
 
-<sup>4</sup> Global financial assistance for young forest maintenance and for adapting forest stands specifically to changing climatic conditions shall only be awarded if the measures are in accordance with near-natural silviculture methods.[^81]
+<sup>4</sup> Global financial assistance for young forest maintenance and for adapting forest stands specifically to changing climatic conditions shall only be awarded if the measures are in accordance with close-to-nature silviculture methods.[^81]
 
 <sup>5</sup> Global financial assistance for obtaining forest reproductive material shall only be afforded if a construction project or operating concept including cost proposals and proof of funding has been approved by the canton.[^82]
 
@@ -630,15 +630,15 @@ Global financial assistance for the improvement of the management conditions in 
 
 <sup>2</sup> The Confederation shall award financial assistance in compensation for the occupation-specific costs arising from the on-site practical training of forestry personnel in the form of a flat-rate payment of 10 per cent of the training costs of the schools for forest wardens and of the courses.
 
-<sup>3</sup> The Confederation shall award financial assistance for the creation of teaching material for forestry personnel, on a case by case basis and amounting to a maximum of 50 per cent of the recognised costs.
+<sup>3</sup> The Confederation shall award financial assistance for the creation of teaching material for forestry personnel, on a case-by-case basis and amounting to a maximum of 50 per cent of the recognised costs.
 
 <sup>4</sup> ...[^84]
 
 ###### Art. 45 Research and development (Art. 31 ForA)
 
-<sup>1</sup> The Confederation may award financial assistance to research and development projects that it has not commissioned itself, on a case by case basis and amounting to a maximum of 50 per cent of the project costs.
+<sup>1</sup> The Confederation may award financial assistance to research and development projects that it has not commissioned itself, on a case-by-case basis and amounting to a maximum of 50 per cent of the project costs.
 
-<sup>2</sup> It may award financial assistance to organisations for the promotion and coordination of research and development, on a case by case basis and equal to at most the funding provided by third parties, provided it receives an adequate right of co-decision in these organisations.
+<sup>2</sup> It may award financial assistance to organisations for the promotion and coordination of research and development, on a case-by-case basis and equal to at most the funding provided by third parties, provided it receives an adequate right of co-decision in these organisations.
 
 ## Section 3 Procedure for Granting Global Compensatory Payments or Financial Assistance
 
@@ -849,7 +849,7 @@ The following are repealed:
 
 ###### Art. 68 Amendment of Current Legislation
 
-...[^103]
+…[^103]
 
 ## Section 3 Commencement
 
@@ -865,9 +865,9 @@ Deforestation applications for works that are the responsibility of the cantons 
 
 # Transitional Provision on the Amendment of 17 August 2016[^105]
 
-<sup>1</sup> Instead of the criterion stated in Article 40*a* paragraph 1, the amount of financial assistance awarded for measures to deal with forest damage outside the protective forest carried out before 31 December 2019 may be assessed according to the scope and quality of the measures.
+<sup>1</sup> Instead of the criteria stated in Article 40*a* paragraph 1, the amount of financial assistance awarded for measures to deal with forest damage outside the protective forest carried out before 31 December 2028 may be assessed according to the scope and quality of the measures.[^106]
 
-<sup>2</sup> Instead of the criteria stated in Article 43 paragraph 1 letter j, the amount of financial assistance awarded for public infrastructure facilities adapted or reconstituted before 31 December 2024 may be assessed according to the scope and quality of the measures.[^106]
+<sup>2</sup> Instead of the criteria stated in Article 43 paragraph 1 letter j, the amount of financial assistance awarded for public infrastructure facilities adapted or reconstituted before 31 December 2024 may be assessed according to the scope and quality of the measures.[^107]
 
 Annex
 
@@ -967,13 +967,14 @@ Annex
 [^94]: Inserted by No II 17 of the O of 2 Feb. 2000 (Coordination and Simplification of Decision-Making Procedures), in force since 1 March 2000 (AS 2000 703).
 [^95]: Inserted by Annex 2 No 13 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
 [^96]: SR 510.620
-[^97]: [AS 1965 861, 1971 1192, 1977 2273 No I 18.1, 1985 670No I 3 685 No I 6 2022]
-[^98]: [AS 1973 964, 1987 608Art. 16 para. 1 let. e]
-[^99]: [AS 1988 2057, 1990 874 No I, II]
-[^100]: [AS 1956 1220, 1959 1626, 1977 2325 No I 19, 1986 1254 Art. 70 No 3, 1987 2538, 1989 1124 Art. 2 No 2, 1992 1749 No II 4. AS 1993 104 Art. 42 let. a]
-[^101]: [AS 1956 1227, 1959 1628, 1975 402 No I 15, 1987 2540]
-[^102]: [AS 1970 765, 1978 1819]
+[^97]: [AS 1965 861; 1971 1192; 1977 2273 No I 18.1; 1985 670No I 3, 685 No I 6, 2022]
+[^98]: [AS 1973 964; 1987 608Art. 16 para. 1 let. e]
+[^99]: [AS 1988 2057; 1990 874]
+[^100]: [AS 1956 1220; 1959 1626; 1977 2325 No I 19; 1986 1254 Art. 70 No 3; 1987 2529; 1989 1124 Art. 2 No 2; 1992 1749 No II 4. AS 1993 104 Art. 42 let. a]
+[^101]: [AS 1956 1227; 1959 1628; 1975 402 No I 15; 1987 2531]
+[^102]: [AS 1970 765; 1978 1819]
 [^103]: The amendments can be consulted under AS 1992 2538.
 [^104]: AS 2000 703
 [^105]: AS 2016 3215
-[^106]: Amended by No I 2 of the O of 17 April 2019 on Amendments to Ordinances to take account of Changes to Programme Agreements in the Environment Field for the Programme Period 2020–2024, in force since 1 Jan. 2020 (AS 2019 1487).
+[^106]: Amended by No I 2 of the O of 31 May 2024 on Amendments to Ordinances to take account of Changes to Programme Agreements in the Environment Field for the Programme Period 2020–2024, in force since 1 Jan. 2025 (AS 2024 252).
+[^107]: Amended by No I 2 of the O of 17 April 2019 on Amendments to Ordinances to take account of Changes to Programme Agreements in the Environment Field for the Programme Period 2020–2024, in force since 1 Jan. 2020 (AS 2019 1487).
