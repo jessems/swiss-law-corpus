@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20240101-it-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla prevenzione e lo smaltimento dei rifiuti
 
 (Ordinanza sui rifiuti, OPSR)
 
-del 4 dicembre 2015 (Stato 1° gennaio 2024)
+del 4 dicembre 2015 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -354,7 +354,7 @@ I detentori di impianti per i rifiuti devono:
 
 <sup>2</sup> Presso le discariche i materiali che si trovano nel deposito intermedio devono soddisfare i requisiti del rispettivo tipo di discarica.
 
-- [tab] <sup>3</sup> Il deposito intermedio di rifiuti deve essere effettuato separatamente dai rifiuti depositati.
+<sup>3</sup> Il deposito intermedio di rifiuti deve essere effettuato separatamente dai rifiuti depositati.
 
 ###### Art. 30 Esercizio e garanzia finanziaria[^32]
 
@@ -364,7 +364,7 @@ I detentori di impianti per i rifiuti devono:
 
 <sup>3</sup> L’autorità cantonale può esigere dai detentori di un deposito intermedio una garanzia finanziaria sotto forma di garanzia bancaria o assicurativa a garanzia delle spese in caso di danni.[^34]
 
-<sup>4</sup> *...*[^35]
+<sup>4</sup> ...[^35]
 
 ## Sezione 3: Impianti per il trattamento termico dei rifiuti
 
@@ -778,8 +778,14 @@ Allegato 2
 
 - 1.1.1 Le discariche non possono essere sistemate né nelle zone di protezione delle acque sotterranee né nelle aree di protezione delle acque sotterranee.
 - 1.1.2 Le discariche non possono trovarsi in una regione esposta a rischi di inondazione, di caduta di pietre, di smottamenti o d’erosione particolarmente gravi.
-- 1.1.3 Le discariche e i compartimenti di tipo B, C, D ed E non possono trovarsi sopra acque sotterranee utilizzabili né nelle zone limitrofe finalizzate alla loro protezione. È fatta salva la realizzazione di una discarica o di un compartimento di tipo B nella zona limitrofa di acque sotterranee utilizzabili.
-- 1.1.4 Le discariche e i compartimenti di tipo A e B ubicati sopra acque sotterranee utilizzabili o nella zona limitrofa necessaria alla loro protezione devono trovarsi ad almeno 2 m sopra il livello naturale massimo delle acque sotterranee calcolato su un periodo di dieci anni. Se nel caso di un impianto di ravvenamento il livello delle acque sotterranee è più alto, è determinante quest’ultimo livello.
+- 1.1.3
+  Le discariche e i compartimenti di tipo B, C, D ed E non possono trovarsi sopra acque sotterranee utilizzabili né nelle zone limitrofe finalizzate alla loro protezione. È fatta salva la realizzazione di una discarica o di un compartimento di tipo B nella zona limitrofa di acque sotterranee utilizzabili. Per l’ampliamento verticale od orizzontale delle discariche di tipo C, D ed E in esercizio e costruite prima del 1° luglio 2007, l’autorità può concedere deroghe secondo l’allegato 4 numero 211 capoverso 1 dell’ordinanza del 28 ottobre 1998[^57] sulla protezione delle acque (OPAc), se è fornita la prova che:
+  - a. nonostante una valutazione integrale delle ubicazioni nella regione di pianificazione che si estende al di là dei confini territoriali dei Cantoni (art. 4 cpv. 2 OPSR), non è possibile, entro un congruo termine, adibire a discarica ulteriore volume al di fuori dell’area delle acque sotterranee utilizzabili e delle zone limitrofe finalizzate alla loro protezione;
+  - b. l’ubicazione non si trova nel bacino imbrifero di una captazione di interesse pubblico d’acqua sotterranea o di un impianto d’interesse pubblico e d’alimentazione delle falde secondo l’articolo 20 della legge del 24 gennaio 1991[^58] sulla protezione delle acque (LPAc) oppure in un’area di protezione delle acque sotterranee secondo l’articolo 21 LPAc; e
+  - c. i requisiti relativi alla protezione delle acque sono soddisfatti e possono essere comprovati con la necessaria documentazione (art. 32 cpv. 3 OPAc).
+- 1.1.4 Le discariche e i compartimenti di tipo A e B nonché un ampliamento di discariche esistenti di tipo C, D ed E secondo la deroga di cui al numero 1.1.3 che si trovano al di sopra di acque sotterranee utilizzabili o nelle zone limitrofe finalizzate alla loro protezione devono trovarsi ad almeno 2 m sopra il livello naturale massimo delle acque sotterranee calcolato su un periodo di dieci anni. Se nel caso di un impianto di ravvenamento il livello delle acque sotterranee è più alto, è determinante quest’ultimo livello.
+- 1.1.5 In caso di deroghe secondo il numero 1.1.3, l’ulteriore volume da adibire a discarica deve essere realizzato in primo luogo tramite un ampliamento verticale del corpo della discarica esistente. L’autorità può in secondo luogo autorizzare un ampliamento orizzontale se è fornita la prova che un innalzamento non è in grado di soddisfare l’ulteriore fabbisogno in termini di volume da adibire a discarica.
+- 1.1.6 L’autorità cantonale comunica all’UFAM le deroghe concesse secondo il numero 1.1.3.
 
 ### 1.2 Sottosuolo
 
@@ -787,7 +793,7 @@ Allegato 2
 - 1.2.2
   Nel caso di discariche e compartimenti di tipo B sistemati nella zona limitrofa di acque sotterranee utilizzabili e di discariche e compartimenti di tipo C, D ed E, lo spessore, l’omogeneità e la capacità di ritenzione di sostanze nocive del sottosuolo e dell’area circostante, se necessario attraverso l’adozione di misure tecniche atte a migliorarli, devono garantire che le acque sotterranee non siano pregiudicate nemmeno a lungo termine. A tal fine, valgono i requisiti minimi seguenti:
   - a. nel caso di discariche e compartimenti di tipo B dev’essere presente una barriera geologica naturale spessa almeno 2 m e in larga parte omogenea, avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-7</sup> m/s oppure il sottosuolo dev’essere integrato secondo le regole del genio civile con tre strati di materiale minerale omogeneo avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-8</sup>m/s e uno spessore complessivo di 60 cm. Per l’integrazione del sottosuolo può essere utilizzato soltanto materiale conforme ai requisiti di cui all’allegato 3 numero 1;
-- b. nel caso di discariche di tipo C, D ed E, dev’essere presente una barriera geologica naturale spessa almeno 7 m e in larga parte omogenea, avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-7</sup> m/s oppure una barriera geologica naturale spessa almeno 2 m e in larga parte omogenea, avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-7</sup> m/s, integrata secondo le regole del genio civile con tre strati di materiale minerale omogeneo avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-9</sup>m/s e uno spessore complessivo di 60 cm. Per l’integrazione del sottosuolo può essere utilizzato soltanto materiale conforme ai requisiti di cui all’allegato 3 numero 1.
+  - b. nel caso di discariche di tipo C, D ed E, dev’essere presente una barriera geologica naturale spessa almeno 7 m e in larga parte omogenea, avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-7</sup> m/s oppure una barriera geologica naturale spessa almeno 2 m e in larga parte omogenea, avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-7</sup> m/s, integrata secondo le regole del genio civile con tre strati di materiale minerale omogeneo avente un coefficiente di permeabilità medio k di 1,0 × 10<sup>-9</sup>m/s e uno spessore complessivo di 60 cm. Per l’integrazione del sottosuolo può essere utilizzato soltanto materiale conforme ai requisiti di cui all’allegato 3 numero 1.
 - 1.2.3
   Nel caso di discariche e compartimenti di tipo C e D è possibile derogare ai requisiti di cui al numero 1.2.2 lettera b se:
   - a. le discariche o i compartimenti non possono essere sistemati in ubicazioni che soddisfano i requisiti di cui al numero 1.2.2 lettera b;
@@ -814,7 +820,7 @@ Allegato 2
 - 2.2.3 Per impermeabilizzazioni minerali può essere utilizzato soltanto materiale minerale conforme ai requisiti di cui all’allegato 3 numero 1.
 - 2.2.4 L’efficienza dell’impermeabilizzazione dev’essere controllata e documentata durante la sua messa in opera e prima dell’inizio dell’esercizio.
 
-## 2.3 Separazione dei compartimenti
+### 2.3 Separazione dei compartimenti
 
 - 2.3.1 La separazione dei compartimenti di tipo A e B deve garantire che non vi sia alcuna infiltrazione d’acqua dal compartimento di tipo B a quello di tipo A.
 - 2.3.2
@@ -895,11 +901,11 @@ Allegato 3
 | **** ∑6BTEX: benzene, toluolo, etilbenzene, *o*-xilolo, *m*-xilolo, *p*-xilolo |  |
 | ***** ∑16 PAH EPA: naftalina, acenaftilene, 1,2-diidroacenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo[*a*]antracene, crisene, benzo[a]pirene, benzo[*b*]fluorantene, benzo[*k*]fluorantene, dibenz[*a*,*h*]antracene, ben-zo[*g*,*h*,*i*]perilene, indeno[1,2,3-*c*,*d*]pirene |  |
 
-2 Il materiale di scavo e di sgombero dev’essere riciclato conformemente all’articolo 19 capoverso 2 se:
-
-- a. è composto per almeno il 95 per cento in peso da materiale sciolto o roccia frantumata e, per il resto, da altri rifiuti edili minerali;
-- b. sono state rimosse il più possibile le sostanze estranee come rifiuti urbani, rifiuti biogeni o altri rifiuti edili non minerali; e
-- c. le sostanze in esso contenute non superano i valori limite seguenti (tenori totali) o un superamento non è riconducibile ad attività antropiche:
+- 2
+  Il materiale di scavo e di sgombero dev’essere riciclato conformemente all’articolo 19 capoverso 2 se:
+  - a. è composto per almeno il 95 per cento in peso da materiale sciolto o roccia frantumata e, per il resto, da altri rifiuti edili minerali;
+  - b. sono state rimosse il più possibile le sostanze estranee come rifiuti urbani, rifiuti biogeni o altri rifiuti edili non minerali; e
+  - c. le sostanze in esso contenute non superano i valori limite seguenti (tenori totali) o un superamento non è riconducibile ad attività antropiche:
 
 | Sostanza | Valore limite in mg/kg di sostanza secca |
 |---|---|
@@ -966,7 +972,7 @@ Allegato 4
 | **** ∑6BTEX: benzene, toluolo, etilbenzene, *o*-xilolo, *m*-xilolo, *p*-xilolo |  |
 | ***** ∑16 PAH EPA: naftalina, acenaftilene, 1,2-diidroacenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo[*a*]antracene, crisene, benzo[*a*]pirene, benzo[*b*]fluorantene, benzo[*k*]fluorantene, dibenz[*a*,*h*]antracene, ben-zo[*g*,*h*,*i*]perilene, indeno[1,2,3-*c*,*d*]pirene |  |
 
-- 1.2 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 1985[^57] contro l’inquinamento atmosferico (OIAt).
+- 1.2 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 1985[^59] contro l’inquinamento atmosferico (OIAt).
 - 1.3
   I rifiuti composti prevalentemente da calcio, alluminio, ferro o silicio possono essere utilizzati come sostanza di correzione della farina cruda se:
   - a. contengono al massimo 10 mg di cadmio per kg;
@@ -1084,7 +1090,7 @@ Allegato 5
   Nelle discariche e nei compartimenti di tipo A è ammesso depositare i rifiuti seguenti, a condizione che non siano inquinati da altri rifiuti:
   - a. il materiale di scavo e di sgombero che soddisfa i requisiti di cui all’allegato 3 numero 1, se sono state precedentemente rimosse le frazioni riciclabili;
   - b. i fanghi di lavaggio della ghiaia provenienti dal trattamento di materiale di scavo e di sgombero secondo la lettera a;
-  - c. il materiale asportato dallo strato superiore e da quello inferiore del suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo[^58];
+  - c. il materiale asportato dallo strato superiore e da quello inferiore del suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo[^60];
   - d. i materiali detritici provenienti da bacini di ritenuta.
 
 ## 2 Rifiuti depositabili in discariche e compartimenti di tipo B
@@ -1237,7 +1243,7 @@ Test 2
   - c. i residui vetrificati secondo il numero 2.2;
   - d. le scorie con un tenore massimo di 20 000 mg COT al kg provenienti da impianti nei quali sono sottoposti a trattamento termico i rifiuti speciali;
   - e. le ceneri dei filtri lavate con acidi;
-  - f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri dei filtri derivanti dal trattamento termico di legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 1985[^59] contro l’inquinamento atmosferico (OIAt);
+  - f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri dei filtri derivanti dal trattamento termico di legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 1985[^61] contro l’inquinamento atmosferico (OIAt);
   - g. le ceneri di griglia e le ceneri residue derivanti dal trattamento termico di legna che secondo l’allegato 5 cifra 31 capoverso 2 OIAt non è considerata legna da ardere, con un tenore massimo di 20 000 mg COT al kg;
   - h. il materiale minerale non combustibile proveniente da parapalle.
 - 4.2 Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattamento *termico* dei rifiuti deve essere il minimo possibile secondo lo stato della tecnica e in ogni caso non può superare 1 μg di equivalenti di tossicità (TEQ) al kg. Il tenore è calcolato, secondo metodi conformi allo stato della tecnica, sulla base di fattori di tossicità equivalente (FTE).
@@ -1331,7 +1337,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^60]
+...[^62]
 
 Allegato 7
 
@@ -1382,61 +1388,63 @@ I rifiuti di legno possono essere valorizzati termicamente negli impianti a comb
 
 [^1]: RS 814.01
 [^2]: RS 814.20
-[^3]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^3]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^4]: RS 814.610
-[^5]: Introdotta dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^5]: Introdotta aalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
 [^6]: RS 814.81
-[^7]: Abrogata dal n. I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
+[^7]: Abrogata dalla cifra I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
 [^8]: Correzione del 19 lug. 2016 (RU 2016 2629).
-[^9]: Introdotta dal n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^10]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^11]: Nuova espr. giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^12]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^13]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
-[^14]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^15]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^16]: Introdotto dal n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 778).
-[^17]: Nuovo testo giusta l’all. 5 n. II 2 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
+[^9]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^10]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^11]: Nuova espr. giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^12]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^13]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
+[^14]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^15]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^16]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 778).
+[^17]: Nuovo testo giusta l’all. 5 cifra II n. 2 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
 [^18]: Correzione del 19 lug. 2016 (RU 2016 2629).
 [^19]: RS 814.12
-[^20]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^21]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^22]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^20]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^21]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^22]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^23]: RS 814.680
-[^24]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^24]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^25]: Correzione del 19 lug. 2016 (RU 2016 2629).
 [^26]: La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
 [^27]: La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
-[^28]: Introdotta dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-[^29]: Introdotto dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-[^30]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^31]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^32]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^33]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^34]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^35]: Abrogato dal n. I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
-[^36]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^37]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^38]: Introdotta dal n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^39]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^40]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^41]: Nuovo testo giusta il n. I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^28]: Introdotta dalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^29]: Introdotto dalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^30]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^31]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^32]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^33]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^34]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^35]: Abrogato dalla cifra I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
+[^36]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^37]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^38]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^39]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^40]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^41]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^42]: [RU 2001 522; 2003 940 all. n. 3, 4793 I 7, 4923; 2005 2695 II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all.n. 4; 2021 686; 2022 265 all.n. 2. RU 2023 711]. Vedi ora l’O 1° nov. 2023 (RS 916.171).
 [^43]: RS 814.81
 [^44]: RS 510.620
-[^45]: [RU 1991 169, 628, 1370; 1993 3022 n. IV 4; 1996 905; 1998 2261 art. 26; 2000 703 n. II 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 n. II 11, 4199 all. 3 n. II 6; 2007 2929, 4477 n. IV 32; 2008 2809 all. 2 n. 10, 4771 all. n. II 1; 2009 6259 II III; 2011 2699 all. 8 n. II 1]
-[^46]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
-[^47]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^48]: Introdotto dal n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^49]: Introdotto dal n. I dell’O del 21 set. 2018 (RU 2018 3515). Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^45]: [RU 1991 169, 628, 1370; 1993 3022 n. IV 4; 1996 905; 1998 2261 art. 26; 2000 703 cifra II n. 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 cifra II n. 11, 4199 all. 3 cifra II n. 6; 2007 2929, 4477 cifra IV n. 32; 2008 2809 all. 2 n. 10, 4771 all. cifra II n. 1; 2009 6259 cifra II, III; 2011 2699 all. 8 cifra II n. 1]
+[^46]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
+[^47]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^48]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^49]: Introdotto dalla cifra I dell’O del 21 set. 2018 (RU 2018 3515). Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^50]: RS 814.318.142.1
-[^51]: Introdotto dal n. I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^51]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^52]: RS 814.680
-[^53]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6283).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6283).
 [^54]: Materiale di scavo e di sgombero che non soddisfa i requisiti di cui all’all. 3 n. 2.
 [^55]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 1.
 [^56]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 2.
-[^57]: RS 814.318.142.1
-[^58]: RS 814.12
+[^57]: RS 814.201
+[^58]: RS 814.20
 [^59]: RS 814.318.142.1
-[^60]: Le mod. possono essere consultate alla RU 2015 5699.
+[^60]: RS 814.12
+[^61]: RS 814.318.142.1
+[^62]: Le mod. possono essere consultate alla RU 2015 5699.

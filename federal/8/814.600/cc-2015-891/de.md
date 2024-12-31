@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20240101-de-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Vermeidung und die Entsorgung von Abfällen
 
 (Abfallverordnung, VVEA)
 
-vom 4. Dezember 2015 (Stand am 1. Januar 2024)
+vom 4. Dezember 2015 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -362,8 +362,9 @@ Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
 <sup>2</sup> Auf Deponien der Typen C-E und bei Anlagen zur thermischen Behandlung dürfen zu Ballen gepresste gär- und fäulnisfähige Abfälle zwischengelagert werden.[^33]
 
-- [tab] <sup>3</sup> Die kantonale Behörde kann von den Inhaberinnen und Inhabern eines Zwischenlagers zum Zweck der Sicherstellung der Kosten im Schadensfall eine Sicherheitsleistung in Form einer Bankgarantie oder einer Versicherung einfordern.[^34]
-- [tab] <sup>4</sup> …[^35]
+<sup>3</sup> Die kantonale Behörde kann von den Inhaberinnen und Inhabern eines Zwischenlagers zum Zweck der Sicherstellung der Kosten im Schadensfall eine Sicherheitsleistung in Form einer Bankgarantie oder einer Versicherung einfordern.[^34]
+
+<sup>4</sup> …[^35]
 
 ## 3. Abschnitt: Anlagen zur thermischen Behandlung von Abfällen
 
@@ -777,8 +778,14 @@ Anhang 2
 
 - 1.1.1 Deponien dürfen nicht in Grundwasserschutzzonen und Grundwasserschutzarealen errichtet werden.
 - 1.1.2 Der Deponiestandort darf nicht in einem überschwemmungs-, steinschlag-, rutschungs- oder besonders erosionsgefährdeten Gebiet liegen.
-- 1.1.3. Deponien und Kompartimente der Typen B, C, D und E dürfen nicht über nutzbaren unterirdischen Gewässern und in den zu ihrem Schutz notwendigen Randgebieten liegen. Vorbehalten bleibt die Errichtung einer Deponie oder eines Kompartiments des Typs B im Randgebiet von nutzbaren unterirdischen Gewässern.
-- 1.1.4 Deponien und Kompartimente der Typen A und B, die über nutzbaren unterirdischen Gewässern oder in den zu ihrem Schutz notwendigen Randgebieten liegen, müssen mindestens 2 m über dem natürlichen, zehnjährigen Grundwasserhöchstspiegel liegen. Liegt bei einer Grundwasseranreicherung der Grundwasserspiegel höher, so ist dieser massgebend.
+- 1.1.3
+  Deponien und Kompartimente der Typen B, C, D und E dürfen nicht über nutzbaren unterirdischen Gewässern und in den zu ihrem Schutz notwendigen Randgebieten liegen. Vorbehalten bleibt die Errichtung einer Deponie oder eines Kompartiments des Typs B im Randgebiet von nutzbaren unterirdischen Gewässern. Die Behörde kann für die vertikale oder horizontale Erweiterung in Betrieb stehender Deponien der Typen C, D und E, die vor dem 1. Juli 2007 errichtet worden sind, Ausnahmen nach Anhang 4 Ziffer 211 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 1998[^57] (GSchV) gewähren, wenn der Nachweis erbracht wird, dass:
+  - a. trotz umfassender Standortevaluation in der kantonsübergreifenden Planungsregion (Art. 4 Abs. 2 VVEA) kein zusätzliches Deponievolumen ausserhalb des Bereichs von nutzbaren unterirdischen Gewässern sowie der zu ihrem Schutz notwendigen Randgebiete innerhalb angemessener Frist realisiert werden kann;
+  - b. der Standort nicht im Einzugsgebiet einer im öffentlichen Interesse liegenden Grundwasserfassung oder -anreicherungsanlage nach Artikel 20 des Gewässerschutzgesetzes vom 24. Januar 1991[^58] (GSchG) oder eines Grundwasserschutzareals nach Artikel 21 GSchG liegt; und
+  - c. die Anforderungen zum Schutze der Gewässer erfüllt sind und mit den dafür notwendigen Unterlagen bestätigt werden können (Art. 32 Abs. 3 GSchV).
+- 1.1.4 Deponien und Kompartimente der Typen A und B sowie eine Erweiterung bestehender Deponien der Typen C, D und E gemäss der Ausnahme nach Ziffer 1.1.3, die über nutzbaren unterirdischen Gewässern oder in den zu ihrem Schutz notwendigen Randgebieten liegen, müssen mindestens 2 m über dem natürlichen, zehnjährigen Grundwasserhöchstspiegel liegen. Liegt bei einer Grundwasseranreicherung der Grundwasserspiegel höher, so ist dieser massgebend.
+- 1.1.5 Bei Ausnahmen nach Ziffer 1.1.3 ist das zusätzliche Deponievolumen in erster Linie mit einer vertikalen Erweiterung des bestehenden Deponiekörpers zu realisieren. Die Behörde kann in zweiter Linie eine horizontale Erweiterung genehmigen, wenn der Nachweis erbracht wird, dass der zusätzliche Bedarf an Deponievolumen nicht mit einer Erhöhung gedeckt werden kann.
+- 1.1.6 Die kantonale Behörde teilt dem BAFU die gewährten Ausnahmebewilligungen gemäss Ziffer 1.1.3 mit.
 
 ### 1.2 Untergrund
 
@@ -964,7 +971,7 @@ Anhang 4
 | **** Σ6BTEX: Benzol, Toluol, Ethylbenzol, *o*-Xylol, *m*-Xylol, *p*-Xylol |  |
 | ***** Σ16 EPA-PAK: Naphthalin, Acenaphthylen, 1,2-Dihydroacenaphthylen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[*a*]anthracen, Chrysen, <br>Benzo[*a*]pyren, Benzo[*b*]fluoranthen, Benzo[*k*]fluoranthen, Dibenz[*a,h*]anthracen, Benzo[*g,h,i*]perylen, Indeno[1,2,3-*c,d*]pyren |  |
 
-- 1.2 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^57] (LRV) an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
+- 1.2 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^59] (LRV) an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
 - 1.3
   Abfälle, die überwiegend aus Calcium, Aluminium, Eisen oder Silizium bestehen, dürfen als Rohmehlkorrekturstoffe verwendet werden, wenn sie:
   - a. höchstens 10 mg Cadmium pro kg enthalten;
@@ -1082,7 +1089,7 @@ Anhang 5
   Auf Deponien und Kompartimenten des Typs A dürfen folgende Abfälle abgelagert werden, soweit sie nicht durch andere Abfälle verschmutzt sind:
   - a. Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 erfüllt, sofern verwertbare Anteile vorgängig entfernt wurden;
   - b. Kieswaschschlamm aus der Behandlung von Aushub- und Ausbruchmaterial nach Buchstabe a;
-  - c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den Anhängen 1 und 2 VBBo[^58] einhält;
+  - c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den Anhängen 1 und 2 VBBo[^60] einhält;
   - d. Geschiebe aus Geschiebesammlern.
 
 ## 2 Auf Typ B zugelassene Abfälle
@@ -1235,7 +1242,7 @@ Test 2
   - c. verglaste Rückstände nach Ziffer 2.2;
   - d. Schlacke mit einem Gehalt von höchstens 20 000 mg TOC pro kg aus Anlagen, in denen Sonderabfälle thermisch behandelt werden;
   - e. sauer gewaschene Filterasche;
-  - f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 Luftreinhalte-Verordnung vom 16. Dezember 1985[^59] (LRV);
+  - f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 Luftreinhalte-Verordnung vom 16. Dezember 1985[^61] (LRV);
   - g. Bett- und Rostaschen aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 LRV nicht als Holzbrennstoff gilt, mit einem Gehalt von höchstens 20 000 mg TOC pro kg;
   - h. nicht brennbares, mineralisches Kugelfangmaterial.
 - 4.2 Rückstände aus der thermischen Behandlung von Abfällen sollen so wenig an Dioxinen (PCDD) und Furanen (PCDF) enthalten, als nach dem Stand der Technik möglich ist, höchstens aber 1µg Toxizitätsäquivalente (TEQ) pro kg. Die Berechnung des Gehalts erfolgt aufgrund von Toxizitätsäquivalenzfaktoren (TEF) nach dem Stand der Technik.
@@ -1329,7 +1336,7 @@ Anhang 6
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^60]
+…[^62]
 
 Anhang 7
 
@@ -1415,11 +1422,11 @@ Holzabfälle dürfen in Altholzfeuerungen thermisch verwertet werden, wenn sie d
 [^35]: Aufgehoben durch Ziff. I der V vom 12. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 801).
 [^36]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^37]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^38]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
+[^38]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^39]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 161).
 [^40]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
 [^41]: Fassung gemäss Ziff. I der V vom 12. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 801).
-[^42]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903 Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. As 2023 711 Anhang 5 Ziff. I]. siehe V vom 1. Nov. 2023 (SR 916.171).
+[^42]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903 Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711 Anhang 5 Ziff. I]. siehe V vom 1. Nov. 2023 (SR 916.171).
 [^43]: SR 814.81
 [^44]: SR 510.620
 [^45]: [AS 1991 169, 628; 1993 3022 Ziff. IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 Ziff. II 15; 2004 3079 Art. 43 Abs. 2 Ziff. 2; 2005 2695 Ziff. II 11, 4199 Anhang 3 Ziff. II 6; 2007 2929, 4477 Ziff. IV 32; 2008 2809 Anhang 2 Ziff. 10, 4771 Anhang Ziff. II 1; 2009 6259 Ziff. II und III; 2011 2699 Anhang 8 Ziff. II 1]
@@ -1434,7 +1441,9 @@ Holzabfälle dürfen in Altholzfeuerungen thermisch verwertet werden, wenn sie d
 [^54]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht einhält.
 [^55]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 1 einhält.
 [^56]: Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 einhält.
-[^57]: SR 814.318.142.1
-[^58]: SR 814.12
+[^57]: SR 814.201
+[^58]: SR 814.20
 [^59]: SR 814.318.142.1
-[^60]: Die Änderungen können unter AS 2015 5699 konsultiert werden.
+[^60]: SR 814.12
+[^61]: SR 814.318.142.1
+[^62]: Die Änderungen können unter AS 2015 5699 konsultiert werden.
