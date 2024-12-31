@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20240701-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren des Bundesamtes <br>für Lebensmittelsicherhei
 
 (Gebührenverordnung BLV)<sup>[^1]</sup>
 
-vom 30. Oktober 1985 (Stand am 1. Juli 2024)
+vom 30. Oktober 1985 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -209,8 +209,6 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 | b. für leitende amtliche Tierärztinnen und Tierärzte | 2500.– |
 | c. für amtliche Fachexpertinnen und Fachexperten | 2500.– |
 | d.[^70] für amtliche Fachassistentinnen und Fachassistente Schlachttier- und Fleischuntersuchung | 1000.– |
-| [tab] |  |
-| [tab] |  |
 | e.[^71] für amtliche Fachassistentinnen und Fachassistenten <br>für weitere Aufgaben | 1000.– |
 
 <sup>2</sup> Es erhebt für die Prüfung folgende Gebühren:
@@ -224,11 +222,11 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 
 <sup>3</sup> Es erhebt für das Ausstellen des Fähigkeitszeugnisses nach bestandener Prüfung eine Gebühr von 50 Franken.
 
-## 9. Abschnitt:[^74] Benutzung des Informationssystems Animex-ch[^75]
+## 9. Abschnitt:[^74] Benutzung der Informationssysteme Animex ch und E Cert[^75]
 
-###### Art. 24b
+###### Art. 24b Benutzung des Informationssystems Animex-ch[^76]
 
-<sup>1</sup> Das BLV erhebt für die Benutzung des Informationssystems Animex-ch von den Kantonen folgende Gebühren:
+<sup>1</sup> Das BLV erhebt für die Benutzung des Informationssystems Animex-ch[^77] von den Kantonen folgende Gebühren:
 
 |  | Fr. |
 |---|---|
@@ -240,11 +238,15 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 
 <sup>2</sup> Übernimmt das BLV die Aufgaben eines Kantons, der selbst nicht mit dem Informationssystem Animex-ch arbeitet, so beträgt die Gebühr das Zweifache des Betrages nach Absatz 1.
 
-## 10. Abschnitt:[^76] Zulassung von Pflanzenschutzmitteln
+###### Art. 24b<sup>bis</sup>[^78] Benutzung des Informationssystems E-Cert
+
+Das BLV erhebt für die Benutzung des Informationssystems E-Cert von den Exporteuren eine Gebühr von 30 Franken pro Gesundheitsbescheinigung.
+
+## 10. Abschnitt:[^79] Zulassung von Pflanzenschutzmitteln
 
 ###### Art. 24c
 
-Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^77]</sup> (PSMV) folgende Gebühren:
+Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^80]</sup> (PSMV) folgende Gebühren:
 
 |  | Fr. |
 |---|---|
@@ -265,12 +267,12 @@ Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmit
 
 Es werden aufgehoben:
 
-- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^78];
-- 2. der Gebührentarif vom 1. April 1972[^79] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^81];
+- 2. der Gebührentarif vom 1. April 1972[^82] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 ###### Art. 26 Übergangsbestimmung
 
-Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^80].
+Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^83].
 
 ###### Art. 27 Inkrafttreten
 
@@ -352,9 +354,12 @@ Anhang
 [^72]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
 [^73]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
 [^74]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012 (AS 2010 3953).
-[^75]: Ausdruck gemäss Ziff. III 2 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^76]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^77]: SR 916.161
-[^78]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
-[^79]: [AS 1972 783]
-[^80]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^75]: Fassung gemäss Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Jan. 2025 (AS 2024 267).
+[^76]: Eingefügt durch Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Jan. 2025 (AS 2024 267).
+[^77]: Ausdruck gemäss Ziff. III 2 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^78]: Eingefügt durch Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Jan. 2025 (AS 2024 267).
+[^79]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^80]: SR 916.161
+[^81]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^82]: [AS 1972 783]
+[^83]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
