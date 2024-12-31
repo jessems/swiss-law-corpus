@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6099/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 1. Januar 2024)
+Vom 16. Juli 2002 (Stand 1. Januar 2025)
 
 Der Gemeinderat Riehen
 
@@ -127,13 +127,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Die Sonderprivatauszüge werden regelmässig überprüft. \*
 
-###### § 10 Wohnsitzpflicht
-
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind in der Regel frei in der Wahl ihres Wohnsitzes.
-
-<sup>2</sup> Sie können zur Wohnsitznahme in der Gemeinde oder in der näheren Umgebung oder zum Bezug einer Dienstwohnung verpflichtet werden, wenn sie Bereitschafts- oder Abwartsdienst leisten oder ihren Arbeitsort aus anderen Gründen rasch erreichen müssen.
-
-<sup>3</sup> Aus den gleichen Gründen kann die Pflicht zur Wohnsitznahme in der Gemeinde oder in der näheren Umgebung oder zum Bezug einer Dienstwohnung bei einem Funktionswechsel gemäss § 12 und § 13 Abs. 1 dieses Reglements nachträglich angeordnet werden.
+###### § 10 \* …
 
 ###### § 11 Probezeit
 
@@ -149,15 +143,15 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 13 \* …
 
-###### § 14 Beschäftigung von Mitarbeiterinnen und Mitarbeitern im Pensionierungsalter
+###### § 14 Beschäftigung von Mitarbeitenden nach Erreichen der ordentlichen Altersgrenze \*
 
-<sup>1</sup> Aus betrieblichen Gründen kann gemäss § 39 Abs. 2 der Personalordnung im Ausnahmefall eine Weiterbeschäftigung über die ordentliche Altersgrenze hinaus vereinbart werden. Der Vertrag wird befristet auf ein Jahr abgeschlossen. Er kann im Bedarfsfall zweimal um höchstens je ein weiteres Jahr verlängert werden. \*
+<sup>1</sup> Mitarbeitende, welche die ordentliche Altersgrenze erreicht haben, können aus betrieblichen Gründen gemäss § 39 Abs. 2 der Personalordnung[^2] befristet weiter beschäftigt werden. Dies gilt auch für ehemalige oder neue Mitarbeitende, die nach dem Erreichen ihrer ordentlichen Altersgrenze eingesetzt werden sollen. \*
 
-<sup>2</sup> In der Regel ist vor Abschluss einer Vereinbarung eine vertrauensärztliche Untersuchung durchzuführen.
+<sup>2</sup> Die Anstellung erfolgt mit einem befristeten privatrechtlichen Arbeitsvertrag. Er kann zweimal verlängert werden, maximal bis zum Erreichen des 70. Altersjahres. \*
 
-<sup>3</sup> Die Gemeindepräsidentin oder der Gemeindepräsident bewilligt auf Antrag der Anstellungsinstanz und nach Rücksprache mit dem zuständigen Mitglied des Gemeinderats und der Leitung des Fachbereichs Personal die Weiterbeschäftigung. \*
+<sup>3</sup> Abweichend von Abs. 2 kann das Arbeitsverhältnis von Mitarbeitenden der Gemeindeschulen, die während eines Schulsemesters die ordentliche Altersgrenze erreicht haben, bis zum Semesterende mit einem befristeten öffentlich-rechtlichen Arbeitsvertrag verlängert werden. Erfolgt im Anschluss eine Weiterbeschäftigung, gilt Abs. 2. \*
 
-<sup>4</sup> Unter den Bedingungen von Abs. 1 bis 3 können auch neue oder ehemalige Mitarbeiterinnen und Mitarbeiter, welche die ordentliche Altersgrenze erreicht haben, angestellt werden. \*
+<sup>4</sup> … \*
 
 # III. Arbeitszeit
 
@@ -231,7 +225,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 19d \* Vertrauensarbeitszeit
 
-<sup>1</sup> Für die Verwaltungsleiterin oder den Verwaltungsleiter sowie für die Generalsekretärin oder den Generalsekretär gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit.
+<sup>1</sup> Für die Verwaltungsleiterin oder den Verwaltungsleiter, für die Generalsekretärin oder den Generalsekretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, die Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. \*
 
 <sup>2</sup> Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis von 41.5 Stunden pro Woche.
 
@@ -239,9 +233,17 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>4</sup> Die §§ 18 Abs. 1 und 2, 19 bis 19b sowie 21 bis 23a kommen nicht zur Anwendung.
 
-<sup>5</sup> Abwesenheiten in Folge von Ferien, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind zu dokumentieren.
+<sup>5</sup> Abwesenheiten in Folge von Ferien, Weiterbildungen, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind zu dokumentieren. \*
 
-<sup>6</sup> Die Arbeitsbelastung wird regelmässig mit der Gemeindepräsidentin oder dem Gemeindepräsidenten besprochen und schriftlich festgehalten. Bei einer länger dauernden Überbeanspruchung trifft der Gemeinderat entsprechende Massnahmen.
+<sup>6</sup> Die Arbeitsbelastung wird regelmässig mit der oder dem Vorgesetzten sowie dem zuständigen Gemeinderatsmitglied besprochen. Bei einer länger dauernden Überbeanspruchung trifft der Gemeinderat entsprechende Massnahmen. \*
+
+###### § 19e \* Ausgleich Vertrauensarbeitszeit
+
+<sup>1</sup> Als Ausgleich für allfällige Mehrleistungen werden den Mitarbeitenden mit Vertrauensarbeitszeit fünf Ferientage pro Kalenderjahr gutgeschrieben.
+
+<sup>2</sup> Der Bezug dieser Ferientage richtet sich nach den personalrechtlichen Bestimmungen zum Ferienbezug.
+
+<sup>3</sup> Wird das Arbeitsverhältnis unterjährig aufgelöst, reduziert sich der Anspruch auf zusätzliche Ferientage gemäss Abs. 1 anteilmässig.
 
 ###### § 20 Zeiteinteilung
 
@@ -426,7 +428,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 32 Gesuch
 
-<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37[^2] dieses Reglements (Weiterbildung) bewilligt.
+<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37[^3] dieses Reglements (Weiterbildung) bewilligt.
 
 <sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personal. \*
 
@@ -437,7 +439,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - a) die Arbeit als Mitglied eidgenössischer, kantonaler und kommunaler Behörden und Kommissionen sowie kirchlicher Behörden;
 - b) die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannten Prüfungen.
 
-<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^3]
+<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^4]
 
 ###### § 34 Sitzung der Personalverbände und Personalausschüsse
 
@@ -912,6 +914,14 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 73 \* …
 
+###### § 73a \* Fakultative Vertrauensarbeitszeit[^5]
+
+<sup>1</sup> Für Abteilungsleitungen und Leitungen der Stabsstellen, die am 31. Dezember 2024 Mitglieder der Erweiterten Geschäftsleitung sind, ist die Vertrauensarbeitszeit gemäss § 19d fakultativ und wird individuell vereinbart.
+
+<sup>2</sup> Im Rahmen der Vereinbarung zur Vertrauensarbeitszeit regeln die Vertragsparteien die Modalitäten für den Umgang eines allfälligen bestehenden Guthabens von Mehrleistungen im Zeitpunkt des Beginns der Vertrauensarbeitszeit.
+
+<sup>3</sup> Wird die Vereinbarung betreffend Vertrauensarbeitszeit unterjährig oder mit Beendigung des Arbeitsverhältnisses aufgehoben, reduziert sich der Anspruch auf zusätzliche Ferientage gemäss § 19e anteilmässig.
+
 ###### § 74 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
@@ -925,7 +935,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 75 Publikation und Wirksamkeit
 
-<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^4]
+<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^6]
 
 KB 24.07.2002
 
@@ -1138,6 +1148,17 @@ KB 24.07.2002
 | 19.12.2023 | 01.01.2024 | § 60 Abs. 1 | geändert | KB 23.12.2023 |
 | 19.12.2023 | 01.01.2024 | § 60 Abs. 2 | geändert | KB 23.12.2023 |
 | 19.12.2023 | 01.01.2024 | § 66 Abs. 1 | geändert | KB 23.12.2023 |
+| 05.11.2024 | 01.01.2025 | § 19d Abs. 1 | geändert | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 19d Abs. 5 | geändert | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 19d Abs. 6 | geändert | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 19e | eingefügt | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 73a | eingefügt | KB 16.11.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 | Titel geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 1 | geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 2 | geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 3 | geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 4 | aufgehoben | KB 07.12.2024 |
+| 17.12.2024 | 01.01.2025 | § 10 | aufgehoben | KB 21.12.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1171,13 +1192,19 @@ KB 24.07.2002
 | § 9 Abs. 1<sup>bis</sup> | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
 | § 9 Abs. 2 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
 | § 9 Abs. 3 | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 10 | 17.12.2024 | 01.01.2025 | aufgehoben | KB 21.12.2024 |
 | § 11 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 12 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
 | § 12 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 13 | 23.12.2014 | 01.01.2015 | aufgehoben | - |
+| § 14 | 03.12.2024 | 01.01.2025 | Titel geändert | KB 07.12.2024 |
 | § 14 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | KB 07.12.2024 |
+| § 14 Abs. 2 | 03.12.2024 | 01.01.2025 | geändert | KB 07.12.2024 |
 | § 14 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 3 | 03.12.2024 | 01.01.2025 | geändert | KB 07.12.2024 |
 | § 14 Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 4 | 03.12.2024 | 01.01.2025 | aufgehoben | KB 07.12.2024 |
 | § 15 Abs. 3 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 15 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 15 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
@@ -1194,6 +1221,10 @@ KB 24.07.2002
 | § 19c | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 19c Abs. 5 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 19d | 19.04.2016 | 01.07.2016 | eingefügt | KB 30.04.2016 |
+| § 19d Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19d Abs. 5 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19d Abs. 6 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19e | 05.11.2024 | 01.01.2025 | eingefügt | KB 16.11.2024 |
 | § 20 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 21 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 21 Abs. 1, lit. c) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
@@ -1348,8 +1379,11 @@ KB 24.07.2002
 | § 71 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 72 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 73 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 73a | 05.11.2024 | 01.01.2025 | eingefügt | KB 16.11.2024 |
 
 [^1]: RiE 162.100.
-[^2]: § 32 Abs. 1: Verweis redaktionell berichtigt.
-[^3]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-[^4]: Publiziert am 24. 7. 2002.
+[^2]: SG RiE 162.100
+[^3]: § 32 Abs. 1: Verweis redaktionell berichtigt.
+[^4]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+[^5]: befristet bis 31. Dezember 2026 (KB 18.11.2024)
+[^6]: Publiziert am 24. 7. 2002.
