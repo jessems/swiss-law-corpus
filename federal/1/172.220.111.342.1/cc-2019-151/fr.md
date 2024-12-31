@@ -4,8 +4,8 @@ sr: "172.220.111.342.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/151"
 title: "Ordonnance du DDPS du 15 février 2019 sur les allocations dans le service de vol du DDPS (Ordonnance sur les allocations de vol du DDPS)"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/151/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2019-151-20220701-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/151/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-151-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DDPS<br>sur les allocations dans le service de vol du DDPS
 
 (Ordonnance sur les allocations de vol du DDPS)
 
-du 15 février 2019 (État le 1<sup>er</sup> juillet 2022)
+du 15 février 2019 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS), <br>en accord avec le Département fédéral des finances,
 
@@ -27,36 +27,30 @@ arrête:
 
 ###### Art. 1
 
-La présente ordonnance règle les allocations pour les catégories de personnel suivantes du DDPS:
+La présente ordonnance règle les allocations pour les catégories de personnel suivantes du DDPS, à l’exception des officiers généraux (art. 2, al. 1, let. c, OPers):[^2]
 
 - a. pilotes militaires de carrière;
 - b. opérateurs de bord de carrière;
 - c. opérateurs FLIR de carrière;
-- d.[^2] photographes de bord de carrière;
-- e.[^3] éclaireurs parachutistes de carrière;
-- e<sup>bis</sup>.[^4] membres du détachement de reconnaissance de l’armée 10 (DRA 10) avec instruction militaire de saut en chute libre;
-- e<sup>ter</sup>.[^5] enseignants spécialisés avec licence d’instructeur de saut en parachute du service spécialisé de saut en parachute;
+- d.[^3] photographes de bord de carrière;
+- e.[^4] éclaireurs parachutistes de carrière;
+- e<sup>bis</sup>.[^5] membres du détachement de reconnaissance de l’armée 10 (DRA 10) avec instruction militaire de saut en chute libre;
+- e<sup>ter</sup>.[^6] enseignants spécialisés avec licence d’instructeur de saut en parachute du service spécialisé de saut en parachute;
 - f. membres d’équipage qui, à bord d’un aéronef, contribuent à l’exécution de la mission de vol;
 - g. pilotes civils du Service de transport aérien de la Confédération (STAC);
 - h. pilotes d’essai;
 - i. ingénieurs pour les essais en vol;
-- j.[^6] ingénieurs du service de vol de l’Office fédéral de topographie (swisstopo).
+- j.[^7] ingénieurs du service de vol de l’Office fédéral de topographie (swisstopo).
 
 # Section 2 Membres du service de vol militaire
 
 ###### Art. 2 Allocations
 
-<sup>1</sup> Les pilotes militaires de carrière, les pilotes civils du STAC, les opérateurs de bord de carrière, les opérateurs FLIR de carrière, les photographes de bord de carrière, les éclaireurs parachutistes de carrière, les membres du DRA 10 avec instruction militaire de saut en chute libre et les enseignants spécialisés avec licence d’instructeur de saut en parachute du service spécialisé reçoivent une allocation, conformément à l’annexe 1, pour les exigences particulières imposées par le service de vol, l’engagement accru dans ce cadre et le risque élevé qu’ils courent.[^7]
+<sup>1</sup> Les pilotes militaires de carrière, les pilotes civils du STAC, les opérateurs de bord de carrière, les opérateurs FLIR de carrière, les photographes de bord de carrière, les éclaireurs parachutistes de carrière, les membres du DRA 10 avec instruction militaire de saut en chute libre et les enseignants spécialisés avec licence d’instructeur de saut en parachute du service spécialisé reçoivent une allocation, conformément à l’annexe 1, pour les exigences particulières imposées par le service de vol, l’engagement accru dans ce cadre et le risque élevé qu’ils courent.[^8]
 
-<sup>2</sup>
+<sup>2</sup> L’allocation des pilotes militaires de carrière conformément à l’annexe 1 est réduite de 10 % pour les classes de traitement 30 et 31.[^9]
 
-L’allocation des pilotes militaires de carrière selon l’annexe 1 est réduite comme suit:
-
-- a. 10 % pour les classes de traitement 30 et 31;
-- b. 20 % pour les classes de traitement 32 et 33;
-- c. 30 % pour la classe de traitement 34.
-
-<sup>3</sup> Les pilotes militaires de carrière qui sont rangés dans la classe de traitement 35 ou au‑delà ou qui exercent une fonction en dehors des Forces aériennes n’ont pas droit à l’allocation prévue à l’al. 1.
+<sup>3</sup> Les pilotes militaires de carrière qui exercent une fonction en dehors du DDPS n’ont pas droit à l’allocation prévue à l’al. 1.[^10]
 
 <sup>4</sup> Les membres d’équipage qui, à bord d’un aéronef, contribuent à l’exécution de la mission de vol, reçoivent une allocation par minute de vol, conformément à l’annexe 3.
 
@@ -70,11 +64,11 @@ Ont droit à une allocation conformément à l’annexe 1:
 - b. les pilotes civils du STAC dès le début de l’emploi correspondant;
 - c. les éclaireurs parachutistes de carrière au terme de leur période d’essai;
 - d. les membres du DRA 10 avec instruction militaire de saut en chute libre et les enseignants spécialisés avec licence d’instructeur de saut en parachute du service spécialisé, à partir du mois où ils sont soumis aux services de saut obligatoires;
-- e. les autres ayants droits après l’obtention de leur brevet.[^8]
+- e. les autres ayants droits après l’obtention de leur brevet.[^11]
 
 <sup>2</sup> L’allocation reste partie intégrante du traitement versé durant la période de retraite anticipée au sens de l’art. 34*a* OPers.
 
-# Section 3 Personnel de l’Office fédéral de l’armement (armasuisse) <br>et de swisstopo[^9]
+# Section 3 Personnel de l’Office fédéral de l’armement (armasuisse) <br>et de swisstopo[^12]
 
 ###### Art. 4 Allocations pour les pilotes d’essai
 
@@ -84,7 +78,7 @@ Les pilotes d’essai reçoivent une allocation conformément à l’annexe 2 po
 
 Les ingénieurs effectuant des essais en vol et les autres membres d’équipage cités à l’art. 1, let. f et i, reçoivent une allocation par minute de vol échelonnée en fonction des exigences conformément à l’annexe 3.
 
-###### Art. 6[^10] Allocations pour les ingénieurs du service de vol de swisstopo
+###### Art. 6[^13] Allocations pour les ingénieurs du service de vol de swisstopo
 
 Les ingénieurs du service de vol de swisstopo reçoivent une allocation pour les exigences particulières imposées par le service de vol, conformément à l’annexe 1.
 
@@ -94,9 +88,9 @@ Les ingénieurs du service de vol de swisstopo reçoivent une allocation pour le
 
 Les allocations sont assurées conformément à l’art. 88*a*, al. 1, OPers.
 
-###### Art. 8[^11] Interruption du service de vol
+###### Art. 8[^14] Interruption du service de vol
 
-<sup>1</sup> Les personnes qui sont suspendues provisoirement du service de vol pour des raisons médicales, qui interrompent le service pour cause de maladie, d’accident ou de congé maternité, ou qui sont suspendues définitivement du service de vol pour des raisons médicales ou en raison d’une baisse des performances physiques ou mentales, mais qui continuent à travailler dans l’administration fédérale ont droit à l’allocation prévue à l’art. 1, al. 1, et aux art. 4 et 6, pour la même durée que celle pendant laquelle elles ont aussi droit aux prestations dues par l’employeur à l’employé si ce dernier est empêché de travailler conformément à l’art. 29, al. 1, de la loi du 24 mars 2000 sur le pesonnel de la Confédération[^12].
+<sup>1</sup> Les personnes qui sont suspendues provisoirement du service de vol pour des raisons médicales, qui interrompent le service pour cause de maladie, d’accident ou de congé maternité, ou qui sont suspendues définitivement du service de vol pour des raisons médicales ou en raison d’une baisse des performances physiques ou mentales, mais qui continuent à travailler dans l’administration fédérale ont droit à l’allocation prévue à l’art. 1, al. 1, et aux art. 4 et 6, pour la même durée que celle pendant laquelle elles ont aussi droit aux prestations dues par l’employeur à l’employé si ce dernier est empêché de travailler conformément à l’art. 29, al. 1, de la loi du 24 mars 2000 sur le pesonnel de la Confédération[^15].
 
 <sup>2</sup> Les employés visés à l’art. 1, let. a à g, i et j, âgés d’au moins 55 ans et suspendus définitivement du service de vol pour des raisons médicales ont droit à 60 % de l’allocation prévue par l’annexe 1 au terme du délai fixé à l’al. 1, pour autant qu’ils continuent de travailler dans l’administration fédérale. L’allocation est cependant exclue de la compensation du renchérissement et des augmentations du salaire réel.
 
@@ -104,7 +98,7 @@ Les allocations sont assurées conformément à l’art. 88*a*, al. 1, OPers.
 
 <sup>4</sup> Les allocations au sens des al. 2 et 3 sont réduites du montant équivalent à d’éventuelles prestations versées par l’assurance militaire, par la Caisse nationale suisse d’assurance en cas d’accident, par l’assurance invalidité ou par une autre assurance obligatoire contre les accidents. Lorsqu’ils ont droit à de telles prestations, les employés l’annoncent immédiatement par écrit à leur employeur et au Groupement Défense, à armasuisse ou à swisstopo.
 
-###### Art. 8a[^13] Prise en charge des coûts
+###### Art. 8a[^16] Prise en charge des coûts
 
 Le Groupement Défense, armasuisse et swisstopo supportent les coûts des allocations qu’ils versent.
 
@@ -112,17 +106,25 @@ Le Groupement Défense, armasuisse et swisstopo supportent les coûts des alloca
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du 15 mai 2003 sur les allocations dans le service de vol du DDPS[^14] est abrogée.
+L’ordonnance du 15 mai 2003 sur les allocations dans le service de vol du DDPS[^17] est abrogée.
 
 ###### Art. 10 Dispositions transitoires
 
-<sup>1</sup> En cas de réduction du salaire global, allocations comprises, le salaire nominal acquis est garanti durant deux ans. Les indemnités prévues à l’art. 22 de l’ordonnance du 5 décembre 1994 sur le service de vol militaire[^15] ne sont pas considérées comme des allocations.
+<sup>1</sup> En cas de réduction du salaire global, allocations comprises, le salaire nominal acquis est garanti durant deux ans. Les indemnités prévues à l’art. 22 de l’ordonnance du 5 décembre 1994 sur le service de vol militaire[^18] ne sont pas considérées comme des allocations.
 
 <sup>2</sup> Les employés qui, au terme de la période durant laquelle leur salaire est garanti selon l’al. 1, ont atteint l’âge de 57 ans, ne subissent pas de réduction du salaire global, allocations comprises.
 
-###### Art. 10a[^16] Dispositions transitoires relatives à la modification du 21 mars 2022
+###### Art. 10a[^19] Dispositions transitoires relatives à la modification du 21 mars 2022
 
 L’art. 8, al. 2 et 3, de la modification du 21 mars 2022 s’applique également aux employés visés par l’art. 1, let. a à e et f à j, qui ont été définitivement suspendus du service de vol entre le 1<sup>er</sup> janvier 2020 et l’entrée en vigueur de la modification.
+
+###### Art. 10b[^20] Dispositions transitoires relatives à la modification du 16 août 2024
+
+Les catégories de personnel mentionnées ci-après reçoivent l’allocation prévue à l’art. 2, al. 1, au maximum pendant cinq ans après l’entrée en vigueur de la modification du 16 août 2024:
+
+- a. les officiers généraux qui percevaient une allocation prévue à l’art. 2, al. 1, avant l’entrée en vigueur de cette modification, jusqu’à ce qu’une fonction ou un commandement leur soit attribué conformément à l’art. 26, al. 5, OPers;
+- b. les pilotes militaires de carrière à qui l’attribution d’une fonction à un grade d’officier général a été communiquée par écrit avant l’entrée en vigueur de cette modification;
+- c. les pilotes militaires de carrière qui exerçaient une fonction à un grade d’officier général avant l’entrée en vigueur de cette modification et dont la promotion ne sera effective qu’après son entrée en vigueur.
 
 ###### Art. 11 Entrée en vigueur
 
@@ -185,18 +187,22 @@ L’allocation par minute de vol pour les ingénieurs effectuant des essais en v
 | 2. | 0.75 | pour les vols avec des aéronefs qui sont régulièrement admis à circuler:a. dans le cadre d’essais ou de tâches de vol d’armasuisse, notamment les survols à des fins de préparation et d’exploitation d’aéronefs sur des places extérieures,b. dans le cadre de l’exploitation de vol des Forces aériennes, par exemple en qualité de membre d’équipage exerçant les fonctions de mécanicien d’accompagnement. |
 
 [^1]: RS 172.220.111.3
-[^2]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^2]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 442).
 [^3]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
-[^4]: Introduite par l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^4]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
 [^5]: Introduite par l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
-[^6]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^6]: Introduite par l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
 [^7]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
 [^8]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
-[^9]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
-[^10]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 442).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DDPS du 16 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 442).
 [^11]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
-[^12]: RS 172.220.1
-[^13]: Introduit par l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
-[^14]: [RO 2003 1271, 2004 5009, 2008 2741]
-[^15]: RO 1995 98, 2002 1
+[^12]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^13]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^14]: Nouvelle teneur selon l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^15]: RS 172.220.1
 [^16]: Introduit par l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^17]: [RO 2003 1271, 2004 5009, 2008 2741]
+[^18]: RO 1995 98, 2002 1
+[^19]: Introduit par l’annexe ch. I de l’O du DDPS du 21 mars 2022 sur les membres du service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 214).
+[^20]: Introduit par le ch. I de l’O du DDPS du 16 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 442).
