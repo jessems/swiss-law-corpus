@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2024-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5461/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.08.2024)
+Vom 29.10.2007 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -304,15 +304,9 @@ beschliesst:
 
 <sup>2</sup> Die Vertretung der öffentlichen Arbeitslosenkasse wird durch das Amt für Wirtschaft und Arbeit bestimmt.
 
-###### § 33 Gemeindearbeitsamt, § 44 SG
+###### § 33\* …
 
-<sup>1</sup> Die Gemeindearbeitsämter nehmen nach Art. 17 Abs. 2 AVIG von den in der Gemeinde wohnhaften Versicherten die Anmeldung zur Arbeitsvermittlung entgegen und orientieren sie über ihre wesentlichsten Rechte und Pflichten gegenüber der Arbeitslosenversicherung. Sie weisen die Versicherten innerhalb von 5 Arbeitstagen an das zuständige RAV weiter.
-
-<sup>2</sup> Gemeindestellen, die Aufgaben der Arbeitslosenversicherung erfüllen, unterstehen in diesem Bereich der Aufsicht und den Weisungen des Amtes für Wirtschaft und Arbeit. Dieses stellt den Gemeinden die zur Erfüllung ihrer Aufgaben erforderlichen Informationen zur Verfügung.
-
-<sup>3</sup> Das Amt für Wirtschaft und Arbeit kann den Gemeindearbeitsämtern weitere mit der Anmeldung zur Arbeitsvermittlung und zum Bezug von Leistungen der Arbeitslosenversicherung zusammenhängende Aufgaben übertragen.
-
-###### § 34 Regionale Arbeitsvermittlungszentren (RAV), § 44 SG
+###### § 34 Regionale Arbeitsvermittlungszentren (RAV), § 43 SG\*
 
 <sup>1</sup> Die Regionalen Arbeitsvermittlungszentren:
 
@@ -333,6 +327,50 @@ beschliesst:
 <sup>1</sup> Das Departement ist Verbindungsstelle für die interkantonale Vereinbarung soziale Institutionen (IVSE).\*
 
 <sup>2</sup> Das Departement für Bildung und Kultur erteilt die Bewilligung und führt die Aufsicht und das Controlling im Bereich der Sonderschulung.
+
+###### § 35<sup>bis</sup>\* Interinstitutionelle Zusammenarbeit (IIZ), § 48 Abs. 3 SG 1. Ziel und Zweck
+
+<sup>1</sup> Die Interinstitutionelle Zusammenarbeit (IIZ) umfasst die Zusammenarbeit in den Bereichen soziale Sicherheit, Bildung sowie berufliche und soziale Integration mit dem übergeordneten Ziel, insbesondere die:
+
+- a) Eingliederungschancen von Personen in den ersten Arbeitsmarkt zu verbessern;
+- b) Regelstrukturen in ihren Aufgaben zu stärken und zu unterstützen sowie subsidiär spezifische Angebote zu schaffen;
+- c) verschiedenen Systeme optimal aufeinander abzustimmen und zu koordinieren;
+- d) verbindliche Zusammenarbeit zwischen den zuständigen Stellen zu fördern.
+
+<sup>2</sup> Die Integrationsförderung erfolgt primär durch die zuständigen Stellen im Rahmen der Regelstrukturen und nach Massgabe ihrer gesetzlichen Aufträge.
+
+###### § 35<sup>ter</sup>\* 2. Organisation
+
+<sup>1</sup> Die IIZ umfasst:
+
+- a) die IIZ-Leitung, bestehend aus:
+  -  dem Regierungsrat,
+  -  Vertretungen des Verbands Solothurner Einwohnergemeinden,
+  -  Vertretungen der Arbeitgeberverbände;
+- b) das IIZ-Entwicklungs- und Koordinationsgremium (IIZ-EKG) mit ständigen Vertretungen folgender Behörden, Organisationen und Verbänden:
+  -  Amt für Gesellschaft und Soziales,
+  -  Amt für Berufsbildung, Mittel- und Hochschulen,
+  -  Amt für Wirtschaft und Arbeit,
+  -  IV-Stelle Kanton Solothurn,
+  -  Verband Solothurner Einwohnergemeinden,
+  -  Sozialregionen,
+  -  Arbeitgeberverbände.
+
+<sup>2</sup> Der Regierungsrat bestimmt nach Anhörung der weiteren Mitglieder der IIZ-Leitung den Vorsitz des IIZ-EKG. Im Übrigen konstituiert und organisiert sich das IIZ-EKG selbst.
+
+<sup>3</sup> Bei Bedarf kann das IIZ-EKG weitere Vertretungen von Behörden, Organisationen und Verbänden als assoziierte Mitglieder bezeichnen oder als Fachreferenten und Fachreferentinnen oder Gäste einladen. Assoziierte Mitglieder haben die gleiche Stellung wie die ständigen Vertretungen gemäss Absatz 1 Buchstabe b.
+
+<sup>4</sup> Das IIZ-EKG beantragt bei der IIZ-Leitung die Einsetzung von kantonalen Fachgruppen, wenn diese für mehr als ein Jahr eingesetzt werden sollen. Für die Steuerung der einzelnen Fachgruppen kann das IIZ-EKG Ausschüsse bestellen.
+
+<sup>5</sup> Die Geschäftsstelle IIZ wird von jenem Departement geführt, welches den Vorsitz des IIZ-EKG innehat.
+
+###### § 35<sup>quater</sup>\* 3. Finanzkompetenz
+
+<sup>1</sup> Die Finanzierung der Aufgaben und Massnahmen, die im Rahmen der IIZ-Struktur koordiniert werden, erfolgt durch die jeweils zuständigen Stellen.
+
+<sup>2</sup> Die Verwendung von allfälligen vom Bund zur Verfügung gestellten Mitteln wird über die IIZ koordiniert, sofern diese nicht bereits gesetzlich oder vertraglich festgelegt ist.
+
+<sup>3</sup> Das IIZ-EKG beantragt bei der IIZ-Leitung die Verwendung der Bundesmittel unter Berücksichtigung der gesetzlichen und vertraglichen Vorgaben und Rahmenbedingungen.
 
 ###### § 36 Fachkommissionen, § 50 SG
 
@@ -380,7 +418,9 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>3</sup> Die Trägerschaften der Sozialregionen reichen dem Departement für das Folgejahr bis spätestens Ende September den Stellenplan auf der Basis der Dossierzahlen per Stichtag 31. Dezember des Vorjahres ein. Der Stellenplan hat die für die Bedarfsbeurteilung notwendigen Angaben zu enthalten.
 
-<sup>4</sup> Das Departement genehmigt, in Absprache mit den Einwohnergemeinden, jeweils auf Beginn jedes Kalenderjahres, aber per Stichtag 31. Dezember des Vorjahres, den Stellenplan. 5 Das Department kann ausnahmsweise spezifische regionale Verhältnisse berücksichtigen.
+<sup>4</sup> Das Departement genehmigt, in Absprache mit den Einwohnergemeinden, jeweils auf Beginn jedes Kalenderjahres, aber per Stichtag 31. Dezember des Vorjahres, den Stellenplan.\*
+
+<sup>5</sup> Das Departement kann ausnahmsweise spezifische regionale Verhältnisse berücksichtigen.\*
 
 # 2. Prävention
 
@@ -765,55 +805,21 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ## 4.2. Wohnen und Miete
 
-###### § 81 Schlichtungsstelle, § 126 SG
+###### § 81\* …
 
-<sup>1</sup> In jeder Amtei wird eine Schlichtungsstelle für Miet- und Pachtverhältnisse gebildet.
+###### § 82\* …
 
-###### § 82 Zusammensetzung, § 126 SG
+###### § 83\* …
 
-<sup>1</sup> Die Schlichtungsstellen bestehen aus 3 Mitgliedern:
+###### § 84\* …
 
-- a) dem Vorsteher oder der Vorsteherin des Oberamtes als Präsident oder Präsidentin;
-- b) einer Vertretung der Vermieter;
-- c) einer Vertretung der Mieter.
+###### § 85\* …
 
-<sup>2</sup> Für jedes Mitglied wird eine Stellvertretung bestimmt.
+###### § 86\* …
 
-<sup>3</sup> Das Oberamt besorgt das Sekretariat und die Protokollführung.
+###### § 87\* …
 
-<sup>4</sup> Die in Absatz 1 Buchstaben b und c genannten Mitglieder und ihre Stellvertretung wählt der Regierungsrat auf Amtsdauer.
-
-###### § 83 Aufgaben, § 126 SG
-
-<sup>1</sup> Die Schlichtungsstelle für Miet- und Pachtverhältnisse ist Schlichtungsbehörde im Sinne des Bundesrechts.
-
-<sup>2</sup> Die Schlichtungsstelle stellt den Sachverhalt von Amtes wegen fest und würdigt die Beweise nach freiem Ermessen; die Parteien müssen ihr alle für die Beurteilung des Streitfalls notwendigen Unterlagen vorlegen (Art. 274 d Abs. 3 OR)[^20] .
-
-###### § 84 Verfahren, § 126 SG
-
-<sup>1</sup> Begehren an die Schlichtungsstelle können beim Oberamt mündlich zu Protokoll erklärt oder schriftlich eingereicht werden.
-
-<sup>2</sup> An den Verhandlungen haben die Parteien persönlich teilzunehmen; sie können eine Vertretung beiziehen.
-
-<sup>3</sup> Über das Verfahren wird ein summarisches Protokoll geführt.
-
-<sup>4</sup> Fällt die Schlichtungsstelle einen Entscheid, so muss sie ihn kurz begründen.
-
-###### § 85 Unentgeltlichkeit, § 126 SG
-
-<sup>1</sup> Alle Verrichtungen der Schlichtungsstellen sind kosten- und gebührenfrei; Parteientschädigungen werden nicht zugesprochen.
-
-<sup>2</sup> Bei mutwilliger Prozessführung kann die fehlbare Partei zur gänzlichen oder teilweisen Übernahme der Verfahrenskosten und zur Leistung einer Entschädigung an die andere Partei verpflichtet werden (Art. 274 d Abs. 2 OR).
-
-###### § 86 Anrufung des Richters, § 126 SG
-
-<sup>1</sup> Gegen einen Entscheid der Schlichtungsstelle kann der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin angerufen werden. Er/Sie entscheidet im summarischen Verfahren. § 83 Absatz 2 dieser Verordnung ist anwendbar.
-
-###### § 87 Mitteilung der Urteile, § 126 SG
-
-<sup>1</sup> Die Gerichtspräsidenten/-innen und das Obergericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieterschaft dem Eidgenössischen Volkswirtschaftsdepartement zu (Art. 23 Abs. 2 VMWG)[^21] .
-
-###### § 88 Zuständigkeiten; Formulare, § 126 SG
+###### § 88 Zuständigkeiten; Formulare\*
 
 <sup>1</sup> Hinterlegungsstelle für künftig fällige Mietzinse (Art. 259 g OR) ist das Oberamt.
 
@@ -879,7 +885,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 - a<sup>ter</sup>)\* Geschlecht;
 - b) Adresse am zivilrechtlichen Wohnsitz;
 - c) AHV-Nummer;
-- d)\* die Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^22] bei ambulanten Pflegeleistungen und die Anzahl Pflegetage unter Angabe der Pflegebedarfsstufe gemäss KLV bei stationären Pflegeleistungen.
+- d)\* die Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^20] bei ambulanten Pflegeleistungen und die Anzahl Pflegetage unter Angabe der Pflegebedarfsstufe gemäss KLV bei stationären Pflegeleistungen.
 
 <sup>2</sup> Wurden für verrechnete Leistungen gemäss KLV vonseiten der Krankenversicherer keine Beiträge ausgerichtet, sind diese spätestens in der nächstmöglichen Abrechnung gegenüber dem Departement zu deklarieren, damit dieses die bereits bezahlten Beiträge zurückverlangen oder mit künftigen Beiträgen verrechnen kann. Das Departement kann entsprechende Kontrollen durchführen.\*
 
@@ -959,24 +965,24 @@ Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die gena
 
 <sup>1</sup> Alle dieser Verordnung widersprechenden Bestimmungen sind aufgehoben, insbesondere:
 
-- a) die Verordnung über die Ehe- und Familienberatung vom 24. September 1991[^23];
-- b) die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 1999[^24];
-- c) die Verordnung über die Verwendung des Alkoholzehntels vom 27. Juni 1939[^25];
-- d) die Pflegekinderverordnung vom 2. Juni 1987[^26];
-- e) die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht vom 29. Mai 1990[^27];
-- f) die Verordnung über das Bestattungswesen vom 13. Juni 1969[^28];
-- g) die Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997[^29];
-- h) die Verordnung über das Schiedsgericht in der Invalidenversicherung vom 29. September 1987[^30];
-- i) die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966[^31];
-- j) die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997[^32];
-- k) die Verordnung zum Bundesgesetz über die Unfallversicherung vom 6. Dezember 1983[^33];
-- l) die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni 1979[^34];
-- m) die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember 2004[^35];
-- n) die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe vom 23. Oktober 1995[^36];
-- o) die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971[^37];
-- p) die Verordnung über die Jugendförderung vom 24. März 1992[^38];
-- q) die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 1997[^39];
-- r) die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom 23. September 2002[^40].
+- a) die Verordnung über die Ehe- und Familienberatung vom 24. September 1991[^21];
+- b) die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 1999[^22];
+- c) die Verordnung über die Verwendung des Alkoholzehntels vom 27. Juni 1939[^23];
+- d) die Pflegekinderverordnung vom 2. Juni 1987[^24];
+- e) die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht vom 29. Mai 1990[^25];
+- f) die Verordnung über das Bestattungswesen vom 13. Juni 1969[^26];
+- g) die Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997[^27];
+- h) die Verordnung über das Schiedsgericht in der Invalidenversicherung vom 29. September 1987[^28];
+- i) die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966[^29];
+- j) die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997[^30];
+- k) die Verordnung zum Bundesgesetz über die Unfallversicherung vom 6. Dezember 1983[^31];
+- l) die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni 1979[^32];
+- m) die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember 2004[^33];
+- n) die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe vom 23. Oktober 1995[^34];
+- o) die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971[^35];
+- p) die Verordnung über die Jugendförderung vom 24. März 1992[^36];
+- q) die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 1997[^37];
+- r) die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom 23. September 2002[^38].
 
 ###### § 98 Übergangsbestimmungen 1. Private Familienausgleichskassen (§ 20)
 
@@ -1162,6 +1168,21 @@ GS 102, 237
 | 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 3 | geändert | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 3, b) | geändert | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 3<sup>quater</sup> Abs. 3, c) | geändert | GS 2024, 15 |
+| 24.09.2024 | 01.01.2025 | § 33 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 34 | Sachüberschrift geändert | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 35<sup>bis</sup> | eingefügt | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 35<sup>ter</sup> | eingefügt | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 35<sup>quater</sup> | eingefügt | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 39 Abs. 4 | geändert | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 39 Abs. 5 | eingefügt | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 81 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 82 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 83 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 84 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 85 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 86 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 87 | aufgehoben | GS 2024, 31 |
+| 24.09.2024 | 01.01.2025 | § 88 | Sachüberschrift geändert | GS 2024, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1204,7 +1225,12 @@ GS 102, 237
 | § 22 | 25.11.2008 | 01.01.2009 | totalrevidiert | - |
 | § 23 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 28 Abs. 2 | 25.11.2008 | 01.01.2009 | eingefügt | - |
+| § 33 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 34 | 24.09.2024 | 01.01.2025 | Sachüberschrift geändert | GS 2024, 31 |
 | § 35 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 35<sup>bis</sup> | 24.09.2024 | 01.01.2025 | eingefügt | GS 2024, 31 |
+| § 35<sup>ter</sup> | 24.09.2024 | 01.01.2025 | eingefügt | GS 2024, 31 |
+| § 35<sup>quater</sup> | 24.09.2024 | 01.01.2025 | eingefügt | GS 2024, 31 |
 | § 36 Abs. 1, a) | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
 | § 36 Abs. 1, b) | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
 | § 36 Abs. 1, c) | 23.08.2022 | 01.10.2022 | geändert | GS 2022, 27 |
@@ -1218,6 +1244,8 @@ GS 102, 237
 | § 38 Abs. 2, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 39 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | § 39 Abs. 1 | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
+| § 39 Abs. 4 | 24.09.2024 | 01.01.2025 | geändert | GS 2024, 31 |
+| § 39 Abs. 5 | 24.09.2024 | 01.01.2025 | eingefügt | GS 2024, 31 |
 | Titel 3.2. | 25.11.2008 | 01.01.2009 | geändert | - |
 | Titel 3.2.1. | 25.11.2008 | 01.01.2009 | geändert | - |
 | § 46 | 25.11.2008 | 01.01.2009 | Sachüberschrift geändert | - |
@@ -1268,6 +1296,14 @@ GS 102, 237
 | § 79<sup>ter</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
 | § 79<sup>quater</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
 | § 79<sup>quinquies</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
+| § 81 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 82 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 83 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 84 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 85 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 86 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 87 | 24.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 31 |
+| § 88 | 24.09.2024 | 01.01.2025 | Sachüberschrift geändert | GS 2024, 31 |
 | § 88 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | Titel 4.5. | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
@@ -1334,24 +1370,22 @@ GS 102, 237
 [^17]: Ursprüngliche Befristung Kapitel 3.3.2. (GS 2014, 43) aufgehoben mit RRB Nr. 2017/2157 vom 19. Dezember 2017.
 [^18]: BGS 831.1.
 [^19]: BGS 831.1.
-[^20]: SR 220.
-[^21]: SR 221.213.11.
-[^22]: SR 832.112.31.
-[^23]: GS 92, 223 (BGS 212.217).
-[^24]: GS 94, 960 (BGS 212.222.1).
-[^25]: GS 74, 545 (BGS 212.233.12).
-[^26]: GS 90, 875 (BGS 121.239).
-[^27]: GS 91, 657 (BGS 212.575).
-[^28]: GS 84, 304 (BGS 512.61).
-[^29]: GS 94, 154 (BGS 831.12).
-[^30]: GS 90, 988 (BGS 831.25).
-[^31]: GS 83, 265 (BGS 831.32).
-[^32]: GS 94, 222 (BGS 832.213).
-[^33]: GS 89, 387 (BGS 832.32).
-[^34]: GS 88, 130 (BGS 833.12).
-[^35]: GS 99, 235 (BGS 834.13).
-[^36]: GS 93, 808 (BGS 835.222).
-[^37]: GS 85, 626 (BGS 837.12).
-[^38]: GS 92, 436 (BGS 837.23).
-[^39]: GS 94, 8 (BGS 837.41).
-[^40]: GS 97, 244 (BGS 838.12).
+[^20]: SR 832.112.31.
+[^21]: GS 92, 223 (BGS 212.217).
+[^22]: GS 94, 960 (BGS 212.222.1).
+[^23]: GS 74, 545 (BGS 212.233.12).
+[^24]: GS 90, 875 (BGS 121.239).
+[^25]: GS 91, 657 (BGS 212.575).
+[^26]: GS 84, 304 (BGS 512.61).
+[^27]: GS 94, 154 (BGS 831.12).
+[^28]: GS 90, 988 (BGS 831.25).
+[^29]: GS 83, 265 (BGS 831.32).
+[^30]: GS 94, 222 (BGS 832.213).
+[^31]: GS 89, 387 (BGS 832.32).
+[^32]: GS 88, 130 (BGS 833.12).
+[^33]: GS 99, 235 (BGS 834.13).
+[^34]: GS 93, 808 (BGS 835.222).
+[^35]: GS 85, 626 (BGS 837.12).
+[^36]: GS 92, 436 (BGS 837.23).
+[^37]: GS 94, 8 (BGS 837.41).
+[^38]: GS 97, 244 (BGS 838.12).
