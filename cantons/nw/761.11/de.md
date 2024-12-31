@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2023-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/1176/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/1343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Sozialhilfe
 
 (Sozialhilfeverordnung, SHV)
 
-vom 16.12.2014 (Stand 01.09.2023)
+vom 16.12.2014 (Stand 01.01.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -219,13 +219,13 @@ beschliesst:
 
 ###### § A1-1
 
-<sup>1</sup> Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG[^23] bis auf das bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel A.8.2 der SKOS-Richtlinien[^24]).
+<sup>1</sup> Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG[^23] bis auf das bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel F.2 der SKOS-Richtlinien[^24]). \*
 
 # A2 Anhang 2: Verbindliche Richtlinien der kantonalen Sozialkommission (§ 8 SHV)
 
 ###### § A1-2
 
-<sup>1</sup> Die Richtwerte zu den anrechenbaren Wohnkosten vom 29. Juni 2006[^25] im Handbuch Sozialhilfe (Kapitel B.3) sind verbindlich.
+<sup>1</sup> Die Mietzinsrichtlinien gemäss Kapitel C.4 der "Richtlinien des Kantons Nidwalden zur Bemessung und Ausrichtung von wirtschaftlicher Sozialhilfe" vom 14. November 2024 der kantonalen Sozialkommission[^25] sind verbindlich. \*
 
 A 2014, 2355
 
@@ -268,6 +268,8 @@ A 2014, 2355
 | 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 4. | geändert | 2023-030 |
 | 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 5. | geändert | 2023-030 |
 | 22.08.2023 | 01.09.2023 | § 18 Abs. 2 | geändert | 2023-030 |
+| 21.01.2025 | 01.01.2025 | § A1-1 Abs. 1 | geändert | 2025-005 |
+| 21.01.2025 | 01.01.2025 | § A1-2 Abs. 1 | geändert | 2025-005 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -308,6 +310,8 @@ A 2014, 2355
 | § 17 Abs. 1, 4. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
 | § 17 Abs. 1, 5. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
 | § 18 Abs. 2 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § A1-1 Abs. 1 | 21.01.2025 | 01.01.2025 | geändert | 2025-005 |
+| § A1-2 Abs. 1 | 21.01.2025 | 01.01.2025 | geändert | 2025-005 |
 
 [^1]: NG 711.1
 [^2]: NG 761.1
@@ -333,4 +337,4 @@ A 2014, 2355
 [^22]: NG 521.1
 [^23]: NG 761.1
 [^24]: www.skos.ch
-[^25]: Das Handbuch mit den Richtwerten ist bei der Gesundheits- und Sozialdirektion einsehbar.
+[^25]: Die Richtlinien sind bei der Gesundheits- und Sozialdirektion einsehbar.
