@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordonnance du 17 juin 1996 sur le système suisse d'accréditation et la désignation de laboratoires d'essais et d'organismes d'évaluation de la conformité, d'enregistrement et d'homologation (Ordonnance sur l'accréditation et la désignation, OAccD)"
 short: "OAccD"
 lang: "fr"
-version: "2023-07-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20230727/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20230727-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20250101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système suisse d’accréditation et la désignation de la
 
 (Ordonnance sur l’accréditation et la désignation, OAccD)
 
-du 17 juin 1996 (État le 27 juillet 2023)
+du 17 juin 1996 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -97,7 +97,7 @@ Peuvent également être accrédités, compte tenu des intérêts de l’économ
 
 ###### Art. 8
 
-<sup>1</sup> Les demandes d’accréditation sont à adresser au SAS avec la documentation nécessaire.
+Les demandes d’accréditation sont à adresser au SAS avec la documentation nécessaire.
 
 ## Section 6 Évaluation de la demande d’accréditation
 
@@ -422,14 +422,16 @@ Annexe 2
 
 # Critères internationaux applicables aux organismes d’évaluation de la conformité<sup>[^52]</sup>
 
-- a. SN EN ISO/CEI 17025, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais;
+- a. SN EN ISO/IEC 17025, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais;
 - b. SN EN ISO 15189, Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence;
-- c. ISO Guide 34, Exigences générales pour la compétence des producteurs de matériaux de référence;
-- d. SN EN ISO/CEI 17043, Évaluation de la conformité – Exigences générales concernant les essais d’aptitude;
-- e. SN EN ISO/CEI 17020, Évaluation de la conformité – Exigences pour le fonctionnement de différents types d’organismes procédant à l’inspection;
-- f. SN EN ISO/CEI 17021, Évaluation de la conformité – Exigences pour les organismes procédant à l’audit et à la certification des systèmes de management;
-- g. SN EN ISO/CEI 17024, Évaluation de la conformité – Exigences générales pour les organismes de certification procédant à la certification de personnes;
-- h. SN EN ISO/CEI 17065, Évaluation de la conformité – Exigences pour les organismes certifiant les produits, les procédés et les services.
+- c. SN EN ISO 17034, Exigences générales pour la compétence des producteurs de matériaux de référence;
+- d. SN EN ISO/IEC 17043, Évaluation de la conformité – Exigences générales concernant la compétence des organisateurs d’essais d’aptitude;
+- e. SN EN ISO/IEC 17020, Évaluation de la conformité – Exigences pour le fonctionnement de différents types d’organismes procédant à l’inspection;
+- f. SN EN ISO/IEC 17021-1, Évaluation de la conformité – Exigences pour les organismes procédant à l’audit et à la certification des systèmes de management;
+- g. SN EN ISO/IEC 17024, Évaluation de la conformité – Exigences générales pour les organismes de certification procédant à la certification de personnes;
+- h. SN EN ISO/IEC 17065, Évaluation de la conformité – Exigences pour les organismes certifiant les produits, les procédés et les services;
+- i. SN EN ISO 20387, Biotechnologie – «Biobanking» – Exigences générales relatives au «biobanking»;
+- j. SN EN ISO/IEC 17029 Évaluation de la conformité – Principes généraux et exigences pour les organismes de validation et de vérification.
 
 Annexe 3
 
@@ -439,7 +441,7 @@ Annexe 4
 
 # Sigles d’accréditation
 
-Les sigles d’accréditation suivants peuvent être utilisés dans leur version rouge ou noire.
+Les sigles d’accréditation suivants peuvent être utilisés dans leur version rouge ou noire:
 
 - a. Sigle des laboratoires d’essais accrédités («Swiss Testing Service» [STS])
 
@@ -449,27 +451,39 @@ Les sigles d’accréditation suivants peuvent être utilisés dans leur version
 
 [Bild] [Bild]
 
-- c. Sigle des producteurs de matériaux de référence accrédités («Swiss Reference Material Service» [SRMS])
+- c. Sigle des laboratoires de biologie médicale accrédités («Swiss Medical Testing Service» [SMTS])
 
 [Bild] [Bild]
 
-- d. Sigle des organisateurs d’essais d’aptitude accrédités («Swiss Proficiency Testing Service» [SPTS])
+- d. Sigle des producteurs de matériaux de référence accrédités («Swiss Reference Material Service» [SRMS])
 
 [Bild] [Bild]
 
-- e. Sigle des organismes d’inspection accrédités («Swiss Inspection Service» [SIS])
+- e. Sigle des organisateurs d’essais d’aptitude accrédités («Swiss Proficiency Testing Service» [SPTS])
 
 [Bild] [Bild]
 
-- f. Sigle des organismes accrédités de certification de systèmes de management («Swiss Certification Service for Managementsystems» [SCESm])
+- f. Sigle des organismes d’inspection accrédités («Swiss Inspection Service» [SIS])
 
 [Bild] [Bild]
 
-- g. Sigle des organismes accrédités de certification de personnes («Swiss Certification Service for Persons» [SCESe])
+- g. Sigle des organismes accrédités de certification de systèmes de management («Swiss Certification Service for Managementsystems» [SCESm])
 
 [Bild] [Bild]
 
-- h. Sigle des organismes accrédités de certification de produits, procédés et services («Swiss Certification Service for Products, Processes and Services» [SCESp])
+- h. Sigle des organismes accrédités de certification de personnes («Swiss Certification Service for Persons» [SCESe])
+
+[Bild] [Bild]
+
+- i. Sigle des organismes accrédités de certification de produits, procédés et services («Swiss Certification Service for Products, Processes and Services» [SCESp])
+
+[Bild] [Bild]
+
+- j. Sigle des biobanques accréditées («Swiss Biobanking Service» [SBBS])
+
+[Bild] [Bild]
+
+- k. Sigle des organismes de validation et de vérification accrédités («Swiss Validation and Verification Service» [SVVS])
 
 [Bild] [Bild]
 

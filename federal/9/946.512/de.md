@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)"
 short: "AkkBV"
 lang: "de"
-version: "2023-07-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20230727/de/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20230727-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20250101-de-xml-7.xml"
 format: "akn"
 ---
 
 946.512
 
-Verordnung <br>über das schweizerische Akkreditierungssystem <br>und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde‑ und Zulassungsstellen
+Verordnung <br>über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde‑ und Zulassungsstellen
 
 (Akkreditierungs‑ und Bezeichnungsverordnung, AkkBV)
 
-vom 17. Juni 1996 (Stand am 27. Juli 2023)
+vom 17. Juni 1996 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -424,12 +424,14 @@ Anhang 2
 
 - a. SN EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien;
 - b. SN EN ISO 15189, Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz;
-- c. ISO Guide 34, Allgemeine Anforderungen an die Kompetenz von Referenzmaterial-Herstellern;
-- d. SN EN ISO/IEC 17043, Konformitätsbewertung – Allgemeine Anforderungen an Eignungsprüfungen;
+- c. SN EN ISO 17034, Allgemeine Anforderungen an die Kompetenz von Referenzmaterialherstellern;
+- d. SN EN ISO/IEC 17043, Konformitätsbewertung – Allgemeine Anforderungen an die Kompetenz von Anbietern von Eignungsprüfungen;
 - e. SN EN ISO/IEC 17020, Konformitätsbewertung – Anforderungen an den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen;
-- f. SN EN ISO/IEC 17021, Konformitätsbewertung – Anforderungen an Stellen, die Managementsysteme auditieren und zertifizieren;
+- f. SN EN ISO/IEC 17021-1, Konformitätsbewertung – Anforderungen an Stellen, die Managementsysteme auditieren und zertifizieren;
 - g. SN EN ISO/IEC 17024, Konformitätsbewertung – Allgemeine Anforderungen an Stellen, die Personen zertifizieren;
-- h. SN EN ISO/IEC 17065, Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren.
+- h. SN EN ISO/IEC 17065, Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren;
+- i. SN EN ISO 20387, Biotechnologie – Biobanking – Allgemeine Anforderungen an Biobanking;
+- j. SN EN ISO/IEC 17029, Konformitätsbewertung – Allgemeine Grundsätze und Anforderungen an Stellen, die Validierungs- und Verifizierungstätigkeiten durchführen.
 
 Anhang 3
 
@@ -449,27 +451,39 @@ Folgende Akkreditierungszeichen können in roter oder in schwarzer Ausführung v
 
 [Bild] [Bild]
 
-- c. Zeichen der akkreditierten Hersteller von Referenzmaterialien («Swiss Reference Material Service» [SRMS])
+- c. Zeichen der akkreditierten medizinischen Laboratorien («Swiss Medical Testing Service» [SMTS])
 
 [Bild] [Bild]
 
-- d. Zeichen der akkreditierten Anbieter von Eignungsprüfungen («Swiss Proficiency Testing Service» [SPTS])
+- d. Zeichen der akkreditierten Hersteller von Referenzmaterialien («Swiss Reference Material Service» [SRMS])
 
 [Bild] [Bild]
 
-- e. Zeichen der akkreditierten Inspektionsstellen («Swiss Inspection Service» [SIS])
+- e. Zeichen der akkreditierten Anbieter von Eignungsprüfungen («Swiss Proficiency Testing Service» [SPTS])
 
 [Bild] [Bild]
 
-- f. Zeichen der akkreditierten Zertifizierungsstellen für Managementsysteme («Swiss Certification Service for Managementsystems» [SCESm])
+- f. Zeichen der akkreditierten Inspektionsstellen («Swiss Inspection Service» [SIS])
 
 [Bild] [Bild]
 
-- g. Zeichen der akkreditierten Zertifizierungsstellen für Personen («Swiss Certification Service for Persons» [SCESe])
+- g. Zeichen der akkreditierten Zertifizierungsstellen für Managementsysteme («Swiss Certification Service for Managementsystems» [SCESm])
 
 [Bild] [Bild]
 
-- h. Zeichen der akkreditierten Zertifizierungsstellen für Produkte, Prozesse und Dienstleistungen («Swiss Certification Service for Products, Processes and Services» [SCESp])
+- h. Zeichen der akkreditierten Zertifizierungsstellen für Personen («Swiss Certification Service for Persons» [SCESe])
+
+[Bild] [Bild]
+
+- i. Zeichen der akkreditierten Zertifizierungsstellen für Produkte, Prozesse und Dienstleistungen («Swiss Certification Service for Products, Processes and Services» [SCESp])
+
+[Bild] [Bild]
+
+- j. Zeichen der akkreditierten Biobanken («Swiss Biobanking Service» [SBBS])
+
+[Bild] [Bild]
+
+- k. Zeichen der akkreditierten Validierungs- und Verifizierungsstellen («Swiss Validation and Verification Service» [SVVS])
 
 [Bild] [Bild]
 
