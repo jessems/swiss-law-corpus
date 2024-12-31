@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2019-01-26"
-source: "https://www.lexfind.ch/tolv/246964/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 35: Loi sur l’organisation des Services industriels de Genève (LSIG)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 janvier 2019
+Dernières modifications au 1er janvier 2025
 
 Loi sur l’organisation des
 Services industriels de Genève
@@ -61,7 +61,7 @@ de télécommunications, et passer toute convention destinée à faciliter et ga
 et en énergie et proposer au Conseil d’Etat tout contrat concernant le traitement des déchets ou des eaux
 polluées provenant de l’extérieur du canton de Genève ou devant être traitées à l’extérieur de celui-ci.(9)
 Zone de desserte
-7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève. (16)
+7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève.(16)
 Art. 1A(16) Rétribution de l'électricité provenant d'énergies renouvelables
 1 Les installations nouvelles et existantes, au sens de la législation fédérale sur l'énergie, situées dans la zone
 de desserte des Services industriels et utilisant l'énergie solaire, l'énergie géothermique, l'énergie éolienne,
@@ -266,7 +266,7 @@ Budgets
 1 Les budgets annuels d’exploitation et d’investissement des Services industriels doivent être établis et transmis
 par le conseil d’administration avant le 15 septembre au Conseil d’Etat. Ils sont accompagnés d’un rapport
 explicatif.
-2 La présentation de ces budgets au Grand Conseil fait l’objet d’un projet de la loi proposé par le Conseil d’Etat. (24)
+2 La présentation de ces budgets au Grand Conseil fait l’objet d’un projet de la loi proposé par le Conseil d’Etat.(24)
 3 Le Grand Conseil doit se prononcer sur ces budgets le 30 novembre au plus tard. (24)
 Art. 27
 Opérations hors budget
@@ -370,7 +370,7 @@ Art. 37
 Grand Conseil
 Sont soumis à l’approbation du Grand Conseil :
 a) les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y
-relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses rubriques; (24)
+relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses rubriques;(24)
 b) les états financiers et le rapport annuel de gestion, conformément à la procédure prévue par l'article 66, lettre
 b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du
 13 septembre 1985;(24)
@@ -379,9 +379,9 @@ Art. 38
 Conseil d’Etat
 Sont soumis à l’approbation du Conseil d’Etat :
 a) les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz
-naturel et de l’eau potable, les tarifs des taxes d’élimination des déchets, selon la loi sur la gestion des
-déchets, du 20 mai 1999, ainsi que les tarifs de la taxe annuelle d’épuration des eaux selon la loi sur les
-eaux, du 5 juillet 1961;(23)
+naturel, de l’énergie thermique sur les réseaux thermiques structurants et de l’eau potable, les tarifs des
+taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs
+de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961; (25)
 b) (5)
 c) les dépenses d’investissement hors budget ou les engagements ayant de tels effets prévus à l’article 27;
 d) les emprunts excédant en montant ou en durée les normes fixées à l’article 29, alinéa 2;
@@ -548,6 +548,7 @@ chap. VI du titre II), 34, 35, 36, 37/a
 (d. : 37/b-c >> 37/a-b)
 24. n. : 26/2, 26/3, (d. : 37/a-b >> 37/b-c)
 37/a
+25. n.t. : 38/a
 
 01.01.2011
 
@@ -570,5 +571,9 @@ chap. VI du titre II), 34, 35, 36, 37/a
 23.11.2018
 
 26.01.2019
+
+03.09.2021
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 8
