@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.51"
 title: "Hundeverordnung"
 lang: "de"
-version: "2013-11-01"
-source: "https://zh.odat.ch/cc/554.51-083.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/554.51-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22888"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -61,7 +61,8 @@ Das Veterinäramt trifft Abklärungen und Massnahmen nach §§ 17–19 HuG
 - a. American Staffordshire Terrier,
 - b. Bull Terrier und American Bull Terrier,
 - c. Staffordshire Bull Terrier,
-- d. American Pit Bull Terrier, Pit Bull Terrier, Bandog und Basicdog.
+- d. American Pit Bull Terrier, Pit Bull Terrier, Bandog und Basicdog,
+- e. [^3] Rottweiler.
 
 <sup>2</sup> Verfügt die Halterin oder der Halter über Abstammungsnachweise, hat sie oder er diese vorzuweisen.
 
@@ -71,7 +72,7 @@ Das Veterinäramt trifft Abklärungen und Massnahmen nach §§ 17–19 HuG
 
 <sup>1</sup> Als Erwerb von oder Zuzug mit Hunden im Sinne von § 8 Abs. 1 HuG gilt die Haltung eines Hundes der Rassetypenliste II im Kanton Zürich.
 
-<sup>2</sup> Als Zucht im Sinne von § 8 Abs. 1 HuG gelten die unter dem Begriff Züchten gefassten Handlungen nach Art. 2 Abs. 3 lit. i der Tierschutzverordnung vom 23. April 2008 (TSchV)[^3], sofern die Hündin oder der Rüde der Rassetypenliste II angehört.
+<sup>2</sup> Als Zucht im Sinne von § 8 Abs. 1 HuG gelten die unter dem Begriff Züchten gefassten Handlungen nach Art. 2 Abs. 3 lit. i der Tierschutzverordnung vom 23. April 2008 (TSchV)[^4], sofern die Hündin oder der Rüde der Rassetypenliste II angehört.
 
 <sup>3</sup> Die Haltung und die Zucht von Hunden der Rassetypenliste II sind verboten. Ausgenommen sind
 
@@ -241,7 +242,7 @@ Die jährliche Abgabe nach § 23 Abs. 1 HuG ist bis spätestens Ende März zu en
 
 ###### § 21 c. Befreiung
 
-Die Halterinnen und Halter von Hunden nach § 25 HuG reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies[^4]
+Die Halterinnen und Halter von Hunden nach § 25 HuG reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies[^5]
 
 - a. für Dienst- und Militärhunde: Bescheinigung der vorgesetzten Amtsstelle,
 - b. für Sanitäts-, Lawinen- und Katastrophenhunde: Leistungsheft der Schweizerischen Kynologischen Gesellschaft sowie Nachweis der Einsatzverpflichtung,
@@ -274,9 +275,9 @@ Halterinnen oder Halter, deren Hunde einer Wesensbeurteilung nach §§ 17 und 30
 - i. die Abgabe nach § 23 Abs. 1 HuG nicht leistet, wird mit Busse bis Fr. 1000 bestraft,
 - j. die Meldepflicht nach § 28 dieser Verordnung missachtet, wird mit Busse bis Fr. 1000 bestraft.
 
-<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zur Hälfte der für die vorsätzliche Tatbegehung vorgesehenen maximalen Bussenhöhen bestraft.[^5]
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zur Hälfte der für die vorsätzliche Tatbegehung vorgesehenen maximalen Bussenhöhen bestraft.[^6]
 
-<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.[^5]
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.[^6]
 
 # H. Übergangsbestimmungen
 
@@ -337,27 +338,41 @@ Die Inhaberin oder der Inhaber einer Haltebewilligung muss dem Veterinäramt die
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
+# Übergangsbestimmungen zur Änderung vom 18. Dezember 2024
+
+(OS 79, 477)
+
+<sup>1</sup> Wer bereits vor dem Inkrafttreten dieser Änderung einen Hund des Rassetyps Rottweiler gehalten hat, hat innerhalb von sechs Monaten nach dem Inkrafttreten der Änderung eine Haltebewilligung gemäss § 30 HuG zu beantragen.
+
+<sup>2</sup> Das Veterinäramt kann bei diesen Hunden im Einzelfall von der Wesensbeurteilung gemäss § 25 Abs. 2 dieser Verordnung absehen, insbesondere unter Berücksichtigung des Alters des Hundes und der Dauer seiner Haltung.
+
 # Anhang
 
 Liste der kleinwüchsigen Hunderassen (§ 4)
 
 | Typ | Rasse | Typ | Rasse |
 |---|---|---|---|
-| Terrier | Yorkshire Terrier West Highland White Terrier Welsh Terrier | Stöber- und Wasser-hunde | English Cocker Spaniel American Cocker Spaniel Kooikerhondje |
-|  | Cairn Terrier Australian Terrier Bedlington Terrier Border Terrier Foxterrier, Glatthaar Foxterrier, Drahthaar | Nordische Hunde | Schwedischer Vallhund; Västgötaspets Norwegischer Buhund Norwegischer Lundehund Islandhund Norrbottenspets |
-|  | Dandie Dinmont Terrier English Toy Terrier Lakeland Terrier Manchester Terrier Norwich Terrier Scottish Terrier Sealyham Terrier Skye Terrier Australian Silky Terrier Cesky Terrier Deutscher Jagdterrier Parson Russell Terrier | Lauf- und Schweisshunde | Berner Niederlaufhund Jura Niederlaufhund Luzerner Niederlaufhund Schwyzer Niederlaufhund Schwedische Dachsbracke Alpenländische Dachsbracke Westfälische Dachsbracke Basset artésien normand Basset bleu de Gascogne Basset fauve de Bretagne Basset griffon vendéen petit Beagle |
-|  | Brasilianischer Terrier Jack Russell Terrier Japanischer Terrier Norfolk Terrier Irish Glen of Imaal Terrier Westfalenterrier | Schäfer-hunde | Sheltie Welsh Corgi Cardigan Welsh Corgi Pembroke Puli Schipperke Mudi |
-| Patterdale Terrier Biewer Yorkshire Terrier Rat Terrier Ratonero Bodeguero Andaluz Ratier | Urtyp-Hunde | Mexikanischer Nackthund, klein Peruanischer Nackthund, klein Basenji Podengo Português Pequeno – pelo cerdoso (Rauhhaar) |  |
-| Bullartige Terrier | Miniature Bull Terrier |  | Podengo Português pequeno – pelo liso (Kurzhaar) |
+| Terrier | Yorkshire Terrier West Highland White Terrier Welsh Terrier Cairn Terrier Australian Terrier Bedlington Terrier Border Terrier Foxterrier, Glatthaar Foxterrier, Drahthaar Dandie Dinmont Terrier English Toy Terrier Lakeland Terrier Manchester Terrier Norwich Terrier Scottish Terrier Sealyham Terrier Skye Terrier Australian Silky Terrier Cesky Terrier Deutscher Jagdterrier Parson Russell Terrier Brasilianischer Terrier Jack Russell Terrier Japanischer Terrier Norfolk Terrier Irish Glen of Imaal Terrier Westfalenterrier Patterdale Terrier Biewer Yorkshire Terrier Rat Terrier Ratonero Bodeguero Andaluz Ratier Bullartige Miniature Bull Terrier | Stöber- und Wasser-hunde | English Cocker Spaniel American Cocker Spaniel Kooikerhondje |
+| Nordische Hunde | Schwedischer Vallhund; Västgötaspets Norwegischer Buhund Norwegischer Lundehund Islandhund Norrbottenspets |  |  |
+| Lauf- und Schweisshunde | Berner Niederlaufhund Jura Niederlaufhund Luzerner Niederlaufhund Schwyzer Niederlaufhund Schwedische Dachsbracke Alpenländische Dachsbracke Westfälische Dachsbracke Basset artésien normand Basset bleu de Gascogne Basset fauve de Bretagne Basset griffon vendéen petit Beagle |  |  |
+| Schäfer-hunde | Sheltie Welsh Corgi Cardigan Welsh Corgi Pembroke Puli Schipperke Mudi |  |  |
+| Urtyp-Hunde | Mexikanischer Nackthund, klein Peruanischer Nackthund, klein Basenji Podengo Português Pequeno – pelo cerdoso (Rauhhaar) Podengo Português pequeno – pelo liso (Kurzhaar) |  |  |
+| Terrier |  |  |  |
 
 Liste der kleinwüchsigen Hunderassen (§ 4)
 
-| Typ | Rasse | Typ | Rasse |
-|---|---|---|---|
-| Gesell-schafts-hunde | Papillon, Epagneul nain continental Phalène, Epagneul nain continental Zwerggriffon, Griffon bruxellois Zwerggriffon, Griffon belge Zwerggriffon, Petit Brabançon Malteser Französische Bulldogge King Charles Spaniel Cavalier King Charles Spaniel Boston Terrier Bologneser Kleinpudel Toypudel Zwergpudel Japanischer Spaniel Pekingese Shih Tzu Tibetan Terrier Bichon frisé Chihuahua Lhasa Apso Tibetan Spaniel Löwchen Chinese Crested Dog Coton de Tuléar Havaneser Mops Svensk-Gardhund Dansk-Gardhund Prager Rattler Lancashire Heeler Bolonka Zwetna Kyi Leo Russkiy Toy | Spitze Dachshunde Pinscher und Schnauzer Windhunde | Mittelspitz Kleinspitz Zwergspitz Volpino Italiano Shiba Inu Japanischer Spitz Elo, klein Dachshund Kaninchen-Dachshund Zwerg-Dachshund Zwergpinscher Zwergschnauzer Affenpinscher Hollandse Smoushond Italienisches Windspiel |
+| Typ | Rasse |
+|---|---|
+| Gesell-schafts-hunde | Papillon, Epagneul nain continental Phalène, Epagneul nain continental Zwerggriffon, Griffon bruxellois Zwerggriffon, Griffon belge Zwerggriffon, Petit Brabançon Malteser Französische Bulldogge King Charles Spaniel Cavalier King Charles Spaniel Boston Terrier Bologneser Kleinpudel Toypudel Zwergpudel Japanischer Spaniel |
+| Pekingese Shih Tzu Tibetan Terrier Bichon frisé Chihuahua Lhasa Apso Tibetan Spaniel Löwchen Chinese Crested Dog Coton de Tuléar Havaneser Mops Svensk-Gardhund Dansk-Gardhund Prager Rattler Lancashire Heeler Bolonka Zwetna Kyi Leo Russkiy Toy |  |
+| Spitze | Mittelspitz Kleinspitz Zwergspitz Volpino Italiano Shiba Inu Japanischer Spitz Elo, klein |
+| Dachshunde | Dachshund Kaninchen-Dachshund Zwerg-Dachshund |
+| Pinscher und Schnauzer | Zwergpinscher Zwergschnauzer Affenpinscher Hollandse Smoushond |
+| Windhunde | Italienisches Windspiel |
 
 [^1]: OS 64, 675; Begründung siehe ABl 2009, 2339.
 [^2]: LS 554.5.
-[^3]: SR 455.1.
-[^4]: Fassung gemäss RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
-[^5]: Eingefügt durch RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
+[^3]: Eingefügt durch RRB vom 18. Dezember 2024 (OS 79, 477; ABl 2024-12-20). In Kraft seit 1. Januar 2025.
+[^4]: SR 455.1.
+[^5]: Fassung gemäss RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
+[^6]: Eingefügt durch RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
