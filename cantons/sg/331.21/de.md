@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3438/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3732/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Pflegefinanzierung
 
-vom 14.12.2010 (Stand 01.01.2023)
+vom 14.12.2010 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -92,14 +92,14 @@ als Verordnung:[^2]
 
 ###### Art. 7 c) Zahlungsverkehr
 
-<sup>1</sup> Das Departement des Innern leistet der Sozialversicherungsanstalt monatlich vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^14].
+<sup>1</sup> Das Gesundheitsdepartement leistet der Sozialversicherungsanstalt monatlich vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^14].\*
 
-<sup>2</sup> Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die erstatteten Pflegekostenbeiträge:\*
+<sup>2</sup> Die Sozialversicherungsanstalt reicht dem Gesundheitsdepartement bis 31. Januar des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die erstatteten Pflegekostenbeiträge:\*
 
 - a)\* Summe je politische Gemeinde, die für die Kostentragung im Zeitpunkt der Abrechnung als zuständig gilt;
 - b)\* Übersicht je versicherte Person mit Angabe der Beträge und Rückerstattungsperiode.
 
-<sup>3</sup> Das Departement des Innern stellt der politischen Gemeinde die erstatteten Pflegekostenbeiträge nach Abs. 2 Bst. a dieser Bestimmung in Rechnung. Bestreitet die politische Gemeinde die Kostentragungspflicht zum Zeitpunkt der Abrechnung, erfolgt die Rechnungstellung im Folgejahr des rechtskräftigen Entscheids über die Zuständigkeit zur Kostentragung.\*
+<sup>3</sup> Das Gesundheitsdepartement stellt der politischen Gemeinde die erstatteten Pflegekostenbeiträge nach Abs. 2 Bst. a dieser Bestimmung in Rechnung. Bestreitet die politische Gemeinde die Kostentragungspflicht zum Zeitpunkt der Abrechnung, erfolgt die Rechnungstellung im Folgejahr des rechtskräftigen Entscheids über die Zuständigkeit zur Kostentragung.\*
 
 ###### Art. 8 d) Entschädigung Verwaltungsaufwand\*
 
@@ -107,16 +107,16 @@ als Verordnung:[^2]
 
 <sup>1<sup>bis</sup></sup> Der Beitrag je politische Gemeinde je Jahr an die Kosten für den Verwaltungsaufwand der Sozialversicherungsanstalt bemisst sich nach der Zahl der versicherten Personen, für die eine politische Gemeinde zur Kostentragung zuständig ist.\*
 
-<sup>2</sup> Das Departement des Innern:\*
+<sup>2</sup> Das Gesundheitsdepartement:\*
 
 - a)\* leistet der Sozialversicherungsanstalt quartalsweise Akontozahlungen;
 - b)\* stellt den politischen Gemeinden ihren Kostenanteil am Verwaltungsaufwand in Rechnung.
 
-<sup>3</sup> Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands ein.\*
+<sup>3</sup> Die Sozialversicherungsanstalt reicht dem Gesundheitsdepartement bis 31. Januar des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands ein.\*
 
 ###### Art. 8a\* e) Revisionsstelle
 
-<sup>1</sup> Die Revisionsstelle der Sozialversicherungsanstalt prüft die Durchführung der Abrechnung der Pflegefinanzierung. Sie erstattet dem Departement des Innern jährlich Bericht.
+<sup>1</sup> Die Revisionsstelle der Sozialversicherungsanstalt prüft die Durchführung der Abrechnung der Pflegefinanzierung. Sie erstattet dem Gesundheitsdepartement jährlich Bericht.\*
 
 ###### Art. 9 Kostenrechnung a) Gestaltung
 
@@ -128,7 +128,7 @@ als Verordnung:[^2]
 
 ###### Art. 10 b) Unterlagen
 
-<sup>1</sup> Die Leistungserbringer reichen dem Amt für Soziales bis 30. April des Folgejahres folgende Unterlagen ein:
+<sup>1</sup> Die Leistungserbringer reichen dem Dienst für Pflege und Entwicklung bis 30. April des Folgejahres folgende Unterlagen ein:\*
 
 - a) Umlageschlüssel;
 - b) Umlagen in Franken;
@@ -143,7 +143,7 @@ als Verordnung:[^2]
 - k)\* einen Bericht der zuständigen Kontrollstelle;
 - l)\* Anlagebuchhaltung.
 
-<sup>2</sup> Das Amt für Soziales kann weitere Unterlagen verlangen.\*
+<sup>2</sup> Der Dienst für Pflege und Entwicklung kann weitere Unterlagen verlangen.\*
 
 ###### Art. 10a\* c) besondere Bestimmungen für Leistungserbringer nach Art. 14 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung
 
@@ -161,9 +161,9 @@ als Verordnung:[^2]
 
 | Massnahmen | Franken je Pflegestunde |
 |---|---|
-| Abklärung und Beratung | 107.00\* |
-| Untersuchung und Behandlung | 90.00\* |
-| Grundpflege | 76.00\* |
+| Abklärung und Beratung | 112.35\* |
+| Untersuchung und Behandlung | 94.50\* |
+| Grundpflege | 79.80\* |
 
 ###### Art. 12 b) Bedarfsermittlungssystem
 
@@ -252,20 +252,27 @@ nGS 46–8
 | Art. 5a | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 5b | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 6, Abs. 2 | aufgehoben | 2021-010 | 09.02.2021 | 01.01.2021 |
+| Art. 7, Abs. 1 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 7, Abs. 2 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 7, Abs. 2 | geändert | 2021-010 | 09.02.2021 | 01.01.2021 |
+| Art. 7, Abs. 2 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 7, Abs. 2, a) | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 7, Abs. 2, b) | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 7, Abs. 3 | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 7, Abs. 3 | geändert | 2021-010 | 09.02.2021 | 01.01.2021 |
+| Art. 7, Abs. 3 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 8 | Artikeltitel geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 8, Abs. 1<sup>bis</sup> | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 8, Abs. 1<sup>bis</sup> | geändert | 2021-010 | 09.02.2021 | 01.01.2021 |
 | Art. 8, Abs. 2 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 8, Abs. 2 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 8, Abs. 2, a) | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 8, Abs. 2, b) | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 8, Abs. 3 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 8, Abs. 3 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 8a | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 8a, Abs. 1 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
+| Art. 10, Abs. 1 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 10, Abs. 1, e) | geändert | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10, Abs. 1, h) | geändert | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10, Abs. 1, i) | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
@@ -273,10 +280,14 @@ nGS 46–8
 | Art. 10, Abs. 1, k) | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10, Abs. 1, l) | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10, Abs. 2 | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
+| Art. 10, Abs. 2 | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 | Art. 10a | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
+| Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2024-070 | 17.12.2024 | 01.01.2025 |
 | Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
+| Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2024-070 | 17.12.2024 | 01.01.2025 |
 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2022-082 | 20.12.2022 | 01.01.2023 |
+| Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2024-070 | 17.12.2024 | 01.01.2025 |
 | Art. 15a | eingefügt | 2021-078 | 28.09.2021 | 01.01.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -362,6 +373,17 @@ nGS 46–8
 | 20.12.2022 | 01.01.2023 | Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2022-082 |
 | 20.12.2022 | 01.01.2023 | Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2022-082 |
 | 20.12.2022 | 01.01.2023 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2022-082 |
+| 10.12.2024 | 01.01.2025 | Art. 7, Abs. 1 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 7, Abs. 2 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 7, Abs. 3 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 8, Abs. 2 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 8, Abs. 3 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 8a, Abs. 1 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 10, Abs. 1 | geändert | 2024-068 |
+| 10.12.2024 | 01.01.2025 | Art. 10, Abs. 2 | geändert | 2024-068 |
+| 17.12.2024 | 01.01.2025 | Art. 11, Abs. 1, Tabelle, "Abklärung und Beratung" / "Franken je Pflegestunde" | geändert | 2024-070 |
+| 17.12.2024 | 01.01.2025 | Art. 11, Abs. 1, Tabelle, "Untersuchung und Behandlung" / "Franken je Pflegestunde" | geändert | 2024-070 |
+| 17.12.2024 | 01.01.2025 | Art. 11, Abs. 1, Tabelle, "Grundpflege" / "Franken je Pflegestunde" | geändert | 2024-070 |
 
 [^1]: sGS 331.2.
 [^2]: Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
