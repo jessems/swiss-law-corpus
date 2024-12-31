@@ -3,25 +3,27 @@ jurisdiction: "VS"
 number: "801.100"
 title: "Verordnung über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/801.100/versions/2060/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/801.100/versions/3393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19421"
 format: "lexwork"
 ---
 
 801.100
 
-Ordonnance<br>sur la promotion de la santé et la prévention des maladies et des accidents
+Ordonnance<br>sur la promotion de la santé et la prévention des maladies et des accidents \*
 
-du 04.03.2009 (état 01.01.2012)
+(OPPS)
+
+du 04.03.2009 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les dispositions de la loi sur la santé du 14 février 2008, en particulier les articles 93 à 108;
+vu les dispositions de la loi sur la santé du 12 mars 2020 (LS), en particulier les articles 110 à 139;
 
-vu les dispositions de la loi du 12 octobre 2006 sur les établissements et institutions sanitaires, en particulier les articles 1, 3 à 9, 43 et 44;
+vu les dispositions de la loi sur les établissements et institutions sanitaires du 13 mars 2014 (LEIS), en particulier les articles 1, 3 à 9, 43 et 44;
 
-sur la proposition du Département de la santé, des affaires sociales et de l'énergie,
+sur la proposition du département en charge de la santé, \*
 
 ordonne:
 
@@ -29,7 +31,7 @@ ordonne:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente ordonnance précise et complète les dispositions de la loi sur la santé du 14 février 2008 (ci-après: LS) et de la loi sur les établissements et institutions sanitaires du 12 octobre 2006 (ci-après: LEIS), concernant la promotion de la santé et la prévention des maladies et des accidents.
+<sup>1</sup> La présente ordonnance précise et complète les dispositions de la loi sur la santé (LS) et de la loi sur les établissements et institutions sanitaires (LEIS), concernant la promotion de la santé et la prévention des maladies et des accidents. \*
 
 <sup>2</sup> Elle a notamment pour objet:
 
@@ -200,7 +202,7 @@ ordonne:
 
 <sup>2</sup> Les parents qui choisissent de faire traiter leurs enfants dans le cadre de la médecine dentaire scolaire, conformément au mode d’organisation des soins dans la région, prennent en charge le 60 pour cent des frais engendrés par les soins courants et les traitement orthodontiques, franchises et plafonds éventuels en sus. Le solde est pris en charge par les communes. Celles-ci restent libres d’augmenter leur participation. \*
 
-<sup>3</sup> Les subventions sont versées pour les traitements effectués dès la naissance et jusqu’à la fin de la scolarité obligatoire. Les modalités de paiement et les conditions de subventionnement sont fixées par convention entre les communes et l’Association. \*
+<sup>3</sup> Les subventions relatives aux soins conservateurs sont versées pour les traitements effectués dès la naissance et jusqu’au 31 décembre des 18 ans de l'enfant. Les subventions relatives aux soins orthodontiques sont versées dès le début du traitement et jusqu'à la fin de la scolarité obligatoire. Les modalités de paiement et les conditions de subventionnement sont fixées par convention entre les communes et l’Association. \*
 
 <sup>4</sup> … \*
 
@@ -252,12 +254,19 @@ RCV RO/AGS 2009 f 190, 347 | d 200, 363
 | 21.12.2011 | 01.01.2012 | Art. 18 al. 3 | modifié | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 18 al. 4 | abrogé | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 19 | abrogé | BO/Abl. 52/2011 |
+| 06.11.2024 | 01.01.2025 | Titre de l'acte législatif | modifié | RO/AGS 2024-121 |
+| 06.11.2024 | 01.01.2025 | Préambule | modifié | RO/AGS 2024-121 |
+| 06.11.2024 | 01.01.2025 | Art. 1 al. 1 | modifié | RO/AGS 2024-121 |
+| 06.11.2024 | 01.01.2025 | Art. 18 al. 3 | modifié | RO/AGS 2024-121 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 04.03.2009 | 01.07.2009 | première version | RO/AGS 2009 f 190, 347 \| d 200, 363 |
+| Titre de l'acte législatif | 06.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-121 |
+| Préambule | 06.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-121 |
+| Art. 1 al. 1 | 06.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-121 |
 | Art. 7 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 9 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 17 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
@@ -265,5 +274,6 @@ RCV RO/AGS 2009 f 190, 347 | d 200, 363
 | Art. 18 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 18 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 18 al. 3 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 18 al. 3 | 06.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-121 |
 | Art. 18 al. 4 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 52/2011 |
 | Art. 19 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 52/2011 |
