@@ -3,440 +3,318 @@ jurisdiction: "ZG"
 number: "163.2"
 title: "Verordnung über die Fähigkeitsprüfung für den Anwaltsberuf und die Beurkundungsprüfung für Rechtsanwältinnen und Rechtsanwälte"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/243640/de"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/163.2/versions/2659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19882"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 163.2
 
-Verordnung
-über die Fähigkeitsprüfung für den Anwaltsberuf und die
-Beurkundungsprüfung für Rechtsanwältinnen und
-Rechtsanwälte
+Verordnung<br>über die Fähigkeitsprüfung für den Anwaltsberuf und die Beurkundungsprüfung für Rechtsanwältinnen und Rechtsanwälte
+
 (Anwaltsprüfungsverordnung)
-Vom 12. November 2021 (Stand 1. Januar 2022)
+
+Vom 12. November 2021 (Stand 1. Januar 2025)
 
 Das Obergericht des Kantons Zug,
-gestützt auf § 8 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die
-Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April
-20021) und § 33 Abs. 3 des Gesetzes über die öffentliche Beurkundung und
-die Beglaubigung in Zivilsachen vom 3. Juni 19462),
+
+gestützt auf § 8 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April 2002[^1] und § 33 Abs. 3 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^2],
+
 beschliesst:
 
-1. Anwaltsprüfung
-§ 1
-Zulassung zur Prüfung
-1
-Wer die zugerische Anwaltsprüfung ablegen will, hat sich spätestens vier
-Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch
-an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission
-des Kantons Zug zu wenden.
-2
-Dem Gesuch sind beizulegen:
-a) ein Lebenslauf;
-b) ein Ausweis über den Abschluss des juristischen Studiums gemäss
-Art. 7 Abs. 1 lit. a BGFA3);
-c) Bestätigungen über das absolvierte Praktikum mit Angaben zur Beschäftigungsdauer, zum Arbeitspensum und zur Art der Tätigkeit;
-d) ein Handlungsfähigkeitszeugnis;
-e) ein Auszug aus dem Strafregister;
-1)
-2)
-3)
+# 1. Anwaltsprüfung
 
-BGS 163.1
-BGS 223.1
-SR 935.61
+###### § 1 Zulassung zur Prüfung
+
+<sup>1</sup> Wer die zugerische Anwaltsprüfung ablegen will, hat sich spätestens vier Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden.
+
+<sup>2</sup> Dem Gesuch sind beizulegen:
+
+- a) ein Lebenslauf;
+- b) ein Ausweis über den Abschluss des juristischen Studiums gemäss Art. 7 Abs. 1 lit. a BGFA[^3];
+- c) Bestätigungen über das absolvierte Praktikum mit Angaben zur Beschäftigungsdauer, zum Arbeitspensum und zur Art der Tätigkeit;
+- d) ein Handlungsfähigkeitszeugnis;
+- e) ein Auszug aus dem Strafregister;
+- f) ein Auszug aus dem Betreibungsregister;
+- g) der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
+- h) eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch ausserkantonal nicht endgültig abgewiesen wurde.
+
+<sup>3</sup> Die Präsidentin bzw. der Präsident der Kommission entscheidet über die Zulassung.
+
+###### § 2 Form der Prüfung
+
+<sup>1</sup> Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil.
+
+<sup>2</sup> Sie ist nicht öffentlich.
+
+###### § 3 Schriftliche Prüfung; Inhalt und Ablauf \*
+
+<sup>1</sup> Die schriftliche Prüfung umfasst die folgenden drei Gebiete: \*
+
+- a) \* Fallbearbeitung im Zivilrecht und Zivilprozessrecht inkl. Gerichtsorganisation, wobei dieser Teil auch Fragen zum Schuldbetreibungs- und Konkursrecht enthalten kann;
+- b) \* Fallbearbeitung im Strafrecht und Strafprozessrecht inkl. Gerichtsorganisation oder im Staats- und Verwaltungsrecht inkl. Verwaltungsrechtspflege;
+- c) \* Erstellung öffentlicher Urkunden samt Beantwortung von Ergänzungsfragen (Beurkundungsprüfung).
+
+Das Gebiet gemäss Bst. b wird spätestens drei Wochen vor dem Prüfungstermin bekannt gegeben.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Für die Prüfung in den drei Gebieten stehen je fünf Stunden zur Verfügung. \*
+
+<sup>4</sup> Die schriftliche Prüfung ist unter Aufsicht im Zeitraum einer Woche abzulegen. \*
+
+<sup>5</sup> Wird die Prüfung in mindestens einem Gebiet aus entschuldbarem Grund nicht angetreten oder abgebrochen, gilt die Kandidatin bzw. der Kandidat für die ganze Prüfung als entschuldigt. Beim nachfolgenden Termin ist die Prüfung wiederum in sämtlichen Gebieten abzulegen. \*
+
+###### § 4 Schriftliche Prüfung; Bewertung und Wiederholung
+
+<sup>1</sup> Die Arbeiten in den einzelnen Gebieten werden als gut, genügend oder ungenügend bewertet. \*
+
+<sup>2</sup> Die schriftliche Prüfung ist bestanden, wenn die Kommission die Arbeiten in allen drei Gebieten mindestens als genügend bewertet. \*
+
+<sup>3</sup> Wird eine Arbeit als ungenügend bewertet, ist die Prüfung im betreffenden Gebiet zu wiederholen. Die Wiederholungsprüfung ist in der Regel innert sechs Monaten abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt der Wiederholung. In begründeten Fällen kann sie bzw. er diese Frist erstrecken. \*
+
+<sup>3a</sup> Die Wiederholungsprüfung ist unter Aufsicht im Zeitraum einer Woche abzulegen. Wird sie in mindestens einem Gebiet aus entschuldbarem Grund nicht angetreten oder abgebrochen, gilt die Kandidatin bzw. der Kandidat für die ganze Prüfung als entschuldigt. Beim nachfolgenden Termin ist die Wiederholungsprüfung in allen vor Antritt der Wiederholungsprüfung noch nicht bestandenen Gebieten abzulegen. \*
+
+<sup>4</sup> Wird auch eine Arbeit der Wiederholungsprüfung als ungenügend bewertet, so wird die Kandidatin bzw. der Kandidat abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist nach Ablauf von zwei Jahren zulässig. \*
+
+###### § 5 Mündliche Prüfung; Zulassung und Inhalt
+
+<sup>1</sup> Wer die schriftliche Prüfung bestanden hat, wird zur mündlichen Prüfung zugelassen. Die mündliche Prüfung ist in der Regel innert sechs Monaten nach der schriftlichen Prüfung abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt. In begründeten Fällen kann sie bzw. er diese Frist erstrecken.
+
+<sup>2</sup> Die mündliche Prüfung umfasst folgende Gebiete des Bundesrechts und des zugerischen Rechts, jeweils inkl. Gerichtsorganisation bzw. Verwaltungsrechtspflege:
+
+- a) Zivilrecht und Zivilprozessrecht;
+- b) Strafrecht und Strafprozessrecht;
+- c) Schuldbetreibungs- und Konkursrecht;
+- d) Staats- und Verwaltungsrecht;
+- e) Beurkundungsrecht;
+- f) Anwaltsrecht.
+
+<sup>3</sup> Sie dauert mindestens zwei Stunden. Die Kandidatinnen und Kandidaten werden einzeln geprüft.
+
+###### § 6 Mündliche Prüfung: Bewertung und Wiederholung
+
+<sup>1</sup> Die Prüfungsergebnisse der einzelnen Gebiete werden als gut, genügend oder ungenügend bewertet.
+
+<sup>2</sup> Die mündliche Prüfung ist bestanden, wenn das Ergebnis der Prüfung in allen Gebieten mindestens als genügend bewertet wird.
+
+<sup>3</sup> Wird das Prüfungsergebnis in einem Gebiet als ungenügend bewertet, ist die Prüfung im betreffenden Rechtsgebiet zu wiederholen. Die Wiederholungsprüfung ist in der Regel innert sechs Monaten abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt der Wiederholung. In begründeten Fällen kann sie bzw. er diese Frist erstrecken.
+
+<sup>4</sup> Wird auch bei der Wiederholung das Prüfungsergebnis in einem Gebiet als ungenügend bewertet, so wird die Kandidatin bzw. der Kandidat abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist nach Ablauf von zwei Jahren zulässig.
+
+###### § 7 Prüfungen nach Abweisung und erneuter Zulassung
+
+<sup>1</sup> Erfolgte die Abweisung bereits nach der schriftlichen Prüfung (§ 4 Abs. 4), so wird die Kandidatin bzw. der Kandidat endgültig abgewiesen, wenn eine schriftliche Arbeit erneut als ungenügend bewertet wird; eine Wiederholung ist ausgeschlossen. Wer die schriftliche Prüfung bestanden hat, wird zur mündlichen Prüfung zugelassen, die einmal wiederholt werden kann. Eine erneute Abweisung bei der mündlichen Prüfung ist ebenfalls endgültig.
+
+<sup>2</sup> Erfolgte die Abweisung nach der mündlichen Prüfung (§ 6 Abs. 4), können die schriftliche und die mündliche Prüfung je einmal wiederholt werden. Eine erneute Abweisung bei der schriftlichen oder mündlichen Prüfung ist endgültig.
+
+###### § 8 Nichtantreten oder Abbruch der Prüfung
+
+<sup>1</sup> Wird ein festgelegter Prüfungstermin ohne entschuldbaren Grund nicht wahrgenommen oder eine Prüfung abgebrochen, gilt die betreffende Prüfung als nicht bestanden.
+
+###### § 9 Organisation und Zuteilung der Prüfungsfächer
+
+<sup>1</sup> Die Kommission entscheidet grundsätzlich mit fünf Mitgliedern; in Ausnahmefällen ist sie mit vier Mitgliedern beschlussfähig.
+
+<sup>2</sup> Sie legt jeweils spätestens bis Ende September die Prüfungstermine für das nächste Kalenderjahr fest und publiziert diese im Internet.
+
+<sup>3</sup> Die Präsidentin bzw. der Präsident teilt die Prüfungsfächer den einzelnen Mitgliedern zu. Sie bzw. er bestimmt auch die Referentin bzw. den Referenten der schriftlichen Prüfung, die bzw. der die Prüfungsaufgabe zu erstellen, die Arbeit zu begutachten und der Kommission mit einem begründeten Antrag zur Beurteilung zu unterbreiten hat.
+
+###### § 10 Verwendung unerlaubter Hilfsmittel
+
+<sup>1</sup> Wer ein Prüfungsergebnis verfälscht, namentlich durch Verwendung nicht erlaubter Hilfsmittel beeinflusst oder zu beeinflussen versucht, hat die ganze Anwaltsprüfung nicht bestanden und wird abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist nach Ablauf von drei Jahren zulässig. Im Übrigen ist § 7 Abs. 1 sinngemäss anwendbar.
+
+###### § 11 Anwaltspatent
+
+<sup>1</sup> Hat die Kandidatin bzw. der Kandidat die Prüfung bestanden, erteilt die Kommission ihr bzw. ihm das Anwaltspatent.
+
+<sup>2</sup> Für die Erteilung des Anwaltspatentes wird eine Gebühr erhoben.
+
+###### § 12 Urkunde
+
+<sup>1</sup> Auf Gesuch der Rechtsanwältin bzw. des Rechtsanwalts stellt die Kommission über die Erteilung des Patentes eine Urkunde aus.
+
+# 2. Beurkundungsprüfung für Rechtsanwältinnen und Rechtsanwälte mit ausserkantonalem Patent
+
+###### § 13 Zulassung zur Prüfung
+
+<sup>1</sup> Personen mit ausserkantonalem Anwaltspatent, welche die zugerische Beurkundungsprüfung ablegen wollen, haben sich spätestens vier Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden.
+
+<sup>2</sup> Dem Gesuch sind beizulegen:
+
+- a) ein Lebenslauf;
+- b) eine Bestätigung betreffend Besitz eines ausserkantonalen Anwaltspatentes;
+- c) ein Handlungsfähigkeitszeugnis;
+- d) ein Auszug aus dem Strafregister;
+- e) ein Auszug aus dem Betreibungsregister;
+- f) eine Bestätigung über das Gegenrecht des Patentkantons im Sinne von § 2 Abs. 3 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^4];
+- g) der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
+- h) \* eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch ausserkantonal nicht endgültig abgewiesen wurde.
+
+<sup>3</sup> Personen, welche in einem kantonalen Anwaltsregister eingetragen sind, können anstelle der Beilagen gemäss Abs. 2 Bst. b–e einen Registerauszug beilegen.
+
+<sup>4</sup> Die Präsidentin bzw. der Präsident der Kommission entscheidet über die Zulassung.
+
+###### § 14 Inhalt der Prüfung
+
+<sup>1</sup> Die schriftliche Prüfung besteht aus der Erstellung öffentlicher Urkunden samt Beantwortung von Ergänzungsfragen. Der Kandidatin bzw. dem Kandidaten stehen dafür fünf Stunden zur Verfügung. Die Prüfung ist unter Aufsicht abzulegen.
+
+<sup>2</sup> Die mündliche Prüfung umfasst Beurkundungsrecht, Zivilrecht (Bundesrecht und zugerisches Recht) sowie die Grundzüge des Schuldbetreibungs- und Konkursrechts, der kantonalen Behördenorganisation und des Verwaltungsrechts.
+
+###### § 15 Durchführung der Prüfung
+
+<sup>1</sup> Die Bestimmungen über die Anwaltsprüfung (§ 2 sowie §§ 4–10) sind auf die Beurkundungsprüfung sinngemäss anzuwenden.
+
+###### § 16 Fähigkeitsausweis
+
+<sup>1</sup> Hat die Kandidatin bzw. der Kandidat die Prüfung bestanden, erteilt die Kommission ihr bzw. ihm den Fähigkeitsausweis zur öffentlichen Beurkundung.
+
+<sup>2</sup> Für die Erteilung des Fähigkeitsausweises wird eine Gebühr erhoben.
+
+# 3. Eignungsprüfung
+
+###### § 17 Zulassung zur Prüfung
+
+<sup>1</sup> Die Voraussetzungen für die Zulassung zur Eignungsprüfung richten sich nach Art. 31 BGFA[^5].
+
+<sup>2</sup> Wer die Eignungsprüfung ablegen will, hat sich spätestens vier Monate vor dem Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden.
+
+<sup>3</sup> Dem Gesuch sind beizulegen:
+
+- a) ein Lebenslauf mit genauer Angabe der bisherigen juristischen Betätigungen;
+- b) die Diplome bzw. Prüfungs- und Ausbildungsbescheinigungen;
+- c) Zeugnisse über die bisherige berufliche oder wissenschaftliche juristische Tätigkeit.
+
+<sup>4</sup> Die Präsidentin bzw. der Präsident entscheidet über die Zulassung zur Eignungsprüfung und legt mit dem Zulassungsentscheid im Rahmen des Bundesrechts den Gegenstand der Eignungsprüfung fest.
+
+###### § 18 Inhalt und Durchführung
+
+<sup>1</sup> Die Eignungsprüfung besteht aus einem schriftlichen und einem mündlichen Teil.
+
+<sup>2</sup> Im schriftlichen Teil werden in der Regel Zivilrecht und Zivilprozessrecht inkl. Gerichtsorganisation sowie öffentliches Recht (Strafrecht und Strafprozessrecht inkl. Gerichtsorganisation oder Staats- und Verwaltungsrecht inkl. Verwaltungsrechtspflege) geprüft.
+
+<sup>3</sup> Die mündliche Prüfung umfasst in der Regel folgende Gebiete des Bundesrechts und des zugerischen Rechts, jeweils inkl. Gerichtsorganisation bzw. Verwaltungsrechtspflege:
+
+- a) Zivilrecht und Zivilprozessrecht;
+- b) Strafrecht und Strafprozessrecht;
+- c) Schuldbetreibungs- und Konkursrecht;
+- d) Staats- und Verwaltungsrecht;
+- e) Anwaltsrecht.
+
+<sup>4</sup> Sowohl bei der schriftlichen wie auch bei der mündlichen Prüfung sind zwei Wiederholungen möglich (Art. 31 Abs. 4 BGFA[^6]).
+
+<sup>5</sup> Im Übrigen gelten sinngemäss die Bestimmungen über die Anwaltsprüfung (§§ 2–10).
+
+###### § 19 Fähigkeitsausweis
+
+<sup>1</sup> Hat die Kandidatin bzw. der Kandidat die Eignungsprüfung bestanden, erteilt die Kommission ihr bzw. ihm den entsprechenden Fähigkeitsausweis.
+
+<sup>2</sup> Für die Erteilung des Fähigkeitsausweises wird eine Gebühr erhoben.
+
+# 4. Gespräch zur Prüfung der beruflichen Fähigkeiten
+
+###### § 20 Zulassung zum Gespräch
+
+<sup>1</sup> Die Voraussetzungen für die Zulassung zum Prüfungsgespräch richten sich nach Art. 30 Abs. 1 lit. b Ziff. 2 BGFA[^7].
+
+<sup>2</sup> Wer sich dem Prüfungsgespräch unterziehen will, hat sich spätestens vier Monate vor dem Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden.
+
+<sup>3</sup> Dem Gesuch sind beizulegen:
+
+- a) die Bescheinigung über die Eintragung in der öffentlichen Liste nach Art. 28 BGFA[^8];
+- b) ein Lebenslauf mit genauer Angabe der bisherigen juristischen Betätigungen;
+- c) eine detaillierte Übersicht über die in der Schweiz ausgeübte praktische juristische Tätigkeit im schweizerischen Recht.
+
+<sup>4</sup> Die Präsidentin bzw. der Präsident entscheidet über die Zulassung zum Gespräch und legt mit dem Zulassungsentscheid im Rahmen des Bundesrechts den Gegenstand des Prüfungsgesprächs fest.
+
+###### § 21 Inhalt und Durchführung
+
+<sup>1</sup> Das Prüfungsgespräch umfasst in der Regel folgende Gebiete des Bundesrechts und des zugerischen Rechts, jeweils inkl. Gerichtsorganisation bzw. Verwaltungsrechtspflege:
+
+- a) Zivilrecht und Zivilprozessrecht;
+- b) Strafrecht und Strafprozessrecht;
+- c) Schuldbetreibungs- und Konkursrecht;
+- d) Staats- und Verwaltungsrecht;
+- e) Anwaltsrecht.
+
+<sup>2</sup> Zeigt das Prüfungsgespräch, dass die beruflichen Fähigkeiten in allen oder einzelnen Rechtsgebieten ungenügend sind, ordnet die Kommission die einmalige vollständige oder teilweise Wiederholung an.
+
+<sup>3</sup> Im Übrigen gelten sinngemäss die Bestimmungen von § 6 Abs. 3.
+
+###### § 22 Fähigkeitsausweis
+
+<sup>1</sup> Hat die Kandidatin bzw. der Kandidat das Prüfungsgespräch bestanden, erteilt die Kommission ihr bzw. ihm den entsprechenden Fähigkeitsausweis.
+
+<sup>2</sup> Für die Erteilung des Fähigkeitsausweises wird eine Gebühr erhoben.
+
+# 5. Kosten und Entschädigung
+
+###### § 23 Kosten
+
+<sup>1</sup> Die Kandidatin bzw. der Kandidat hat die Kosten der Prüfung zu bezahlen. Unbemittelten Bewerberinnen bzw. Bewerbern können sie von der Präsidentin bzw. vom Präsidenten der Kommission ganz oder teilweise erlassen werden. Ein entsprechendes Gesuch ist mit dem Zulassungsgesuch einzureichen.
+
+<sup>2</sup> Die Höhe der Prüfungsgebühr sowie der Gebühr für die Erteilung des Anwaltspatentes bzw. der Fähigkeitsausweise wird vom Obergericht festgesetzt. Die Kosten der Ausstellung der Urkunde bestimmt die Kommission. Sie richtet sich nach den Gestehungskosten der Urkunde.
+
+###### § 24 Entschädigung der Kommission
+
+<sup>1</sup> Das Obergericht legt die Entschädigung fest.
+
+# 6. Berichterstattung
+
+###### § 25 Bericht
+
+<sup>1</sup> Über ihre Tätigkeit erstattet die Kommission dem Obergericht jährlich einen schriftlichen Bericht.
 
 GS 2021/059
 
-1
+# Änderungstabelle - Nach Beschluss
 
-163.2
-f)
-g)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 12.11.2021 | 01.01.2022 | Erlass | Erstfassung | GS 2021/059 |
+| 23.10.2024 | 01.01.2025 | § 3 | Titel geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1, a) | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1, b) | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1, c) | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 2 | aufgehoben | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 3 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 4 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 5 | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 1 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 2 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 3 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 3a | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 4 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 13 Abs. 2, h) | geändert | GS 2024/084 |
 
-ein Auszug aus dem Betreibungsregister;
-der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
-h) eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch
-ausserkantonal nicht endgültig abgewiesen wurde.
-3
-Die Präsidentin bzw. der Präsident der Kommission entscheidet über die
-Zulassung.
-§ 2
-Form der Prüfung
-1
-Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil.
-2
-Sie ist nicht öffentlich.
-§ 3
-Schriftliche Prüfung; Inhalt
-1
-Die schriftliche Prüfung besteht aus der Fallbearbeitung in zwei Rechtsgebieten und aus der Erstellung öffentlicher Urkunden samt Beantwortung
-von Ergänzungsfragen (Beurkundungsprüfung).
-2
-Bei der Fallbearbeitung werden folgende Rechtsgebiete geprüft:
-a) Zivilrecht und Zivilprozessrecht inkl. Gerichtsorganisation;
-b) Strafrecht und Strafprozessrecht inkl. Gerichtsorganisation oder
-Staats- und Verwaltungsrecht inkl. Verwaltungsrechtspflege.
-Die Prüfung gemäss Bst. a kann auch Fragen zum Schuldbetreibungs- und
-Konkursrecht enthalten. Das zu prüfende Rechtsgebiet gemäss Bst. b wird
-jeweils drei Wochen vor dem Prüfungstermin bekannt gegeben.
-3
-Für die Bearbeitung der Fälle und die Beurkundungsprüfung stehen der
-Kandidatin bzw. dem Kandidaten je fünf Stunden zur Verfügung.
-4
-Die schriftliche Prüfung ist unter Aufsicht in der Regel im Zeitraum einer
-Woche abzulegen.
-§ 4
-Schriftliche Prüfung; Bewertung und Wiederholung
-1
-Die einzelnen Arbeiten werden als gut, genügend oder ungenügend bewertet.
-2
-Die schriftliche Prüfung ist bestanden, wenn die Kommission alle drei
-Arbeiten mindestens als genügend bewertet.
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.11.2021 | 01.01.2022 | Erstfassung | GS 2021/059 |
+| § 3 | 23.10.2024 | 01.01.2025 | Titel geändert | GS 2024/084 |
+| § 3 Abs. 1 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 3 Abs. 1, a) | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 3 Abs. 1, b) | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 3 Abs. 1, c) | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 3 Abs. 2 | 23.10.2024 | 01.01.2025 | aufgehoben | GS 2024/084 |
+| § 3 Abs. 3 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 3 Abs. 4 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 3 Abs. 5 | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 4 Abs. 1 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 4 Abs. 2 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 4 Abs. 3 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 4 Abs. 3a | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 4 Abs. 4 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 13 Abs. 2, h) | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
 
-163.2
-3
-
-Wird eine Arbeit als ungenügend bewertet, ist die Prüfung im betreffenden
-Rechtsgebiet zu wiederholen. Die Wiederholungsprüfung ist in der Regel
-innert sechs Monaten abzulegen. Die Präsidentin bzw. der Präsident der
-Kommission bestimmt den Zeitpunkt der Wiederholung. In begründeten
-Fällen kann sie bzw. er diese Frist erstrecken.
-4
-Wird auch bei der Wiederholung eine Arbeit als ungenügend bewertet, so
-wird die Kandidatin bzw. der Kandidat abgewiesen, womit die Zulassung
-zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist nach
-Ablauf von zwei Jahren zulässig.
-§ 5
-Mündliche Prüfung; Zulassung und Inhalt
-1
-Wer die schriftliche Prüfung bestanden hat, wird zur mündlichen Prüfung
-zugelassen. Die mündliche Prüfung ist in der Regel innert sechs Monaten
-nach der schriftlichen Prüfung abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt. In begründeten Fällen kann
-sie bzw. er diese Frist erstrecken.
-2
-Die mündliche Prüfung umfasst folgende Gebiete des Bundesrechts und
-des zugerischen Rechts, jeweils inkl. Gerichtsorganisation bzw. Verwaltungsrechtspflege:
-a) Zivilrecht und Zivilprozessrecht;
-b) Strafrecht und Strafprozessrecht;
-c) Schuldbetreibungs- und Konkursrecht;
-d) Staats- und Verwaltungsrecht;
-e) Beurkundungsrecht;
-f)
-Anwaltsrecht.
-3
-Sie dauert mindestens zwei Stunden. Die Kandidatinnen und Kandidaten
-werden einzeln geprüft.
-§ 6
-Mündliche Prüfung: Bewertung und Wiederholung
-1
-Die Prüfungsergebnisse der einzelnen Gebiete werden als gut, genügend
-oder ungenügend bewertet.
-2
-Die mündliche Prüfung ist bestanden, wenn das Ergebnis der Prüfung in
-allen Gebieten mindestens als genügend bewertet wird.
-3
-Wird das Prüfungsergebnis in einem Gebiet als ungenügend bewertet, ist
-die Prüfung im betreffenden Rechtsgebiet zu wiederholen. Die Wiederholungsprüfung ist in der Regel innert sechs Monaten abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt der
-Wiederholung. In begründeten Fällen kann sie bzw. er diese Frist erstrecken.
-3
-
-163.2
-4
-
-Wird auch bei der Wiederholung das Prüfungsergebnis in einem Gebiet als
-ungenügend bewertet, so wird die Kandidatin bzw. der Kandidat abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch
-um Zulassung ist nach Ablauf von zwei Jahren zulässig.
-§ 7
-Prüfungen nach Abweisung und erneuter Zulassung
-1
-Erfolgte die Abweisung bereits nach der schriftlichen Prüfung (§ 4 Abs.
-4), so wird die Kandidatin bzw. der Kandidat endgültig abgewiesen, wenn
-eine schriftliche Arbeit erneut als ungenügend bewertet wird; eine Wiederholung ist ausgeschlossen. Wer die schriftliche Prüfung bestanden hat, wird
-zur mündlichen Prüfung zugelassen, die einmal wiederholt werden kann.
-Eine erneute Abweisung bei der mündlichen Prüfung ist ebenfalls endgültig.
-2
-Erfolgte die Abweisung nach der mündlichen Prüfung (§ 6 Abs. 4), können die schriftliche und die mündliche Prüfung je einmal wiederholt werden. Eine erneute Abweisung bei der schriftlichen oder mündlichen Prüfung
-ist endgültig.
-§ 8
-Nichtantreten oder Abbruch der Prüfung
-1
-Wird ein festgelegter Prüfungstermin ohne entschuldbaren Grund nicht
-wahrgenommen oder eine Prüfung abgebrochen, gilt die betreffende Prüfung als nicht bestanden.
-§ 9
-Organisation und Zuteilung der Prüfungsfächer
-1
-Die Kommission entscheidet grundsätzlich mit fünf Mitgliedern; in Ausnahmefällen ist sie mit vier Mitgliedern beschlussfähig.
-2
-Sie legt jeweils spätestens bis Ende September die Prüfungstermine für das
-nächste Kalenderjahr fest und publiziert diese im Internet.
-3
-Die Präsidentin bzw. der Präsident teilt die Prüfungsfächer den einzelnen
-Mitgliedern zu. Sie bzw. er bestimmt auch die Referentin bzw. den Referenten der schriftlichen Prüfung, die bzw. der die Prüfungsaufgabe zu erstellen,
-die Arbeit zu begutachten und der Kommission mit einem begründeten Antrag zur Beurteilung zu unterbreiten hat.
-
-4
-
-163.2
-§ 10
-Verwendung unerlaubter Hilfsmittel
-1
-Wer ein Prüfungsergebnis verfälscht, namentlich durch Verwendung nicht
-erlaubter Hilfsmittel beeinflusst oder zu beeinflussen versucht, hat die ganze
-Anwaltsprüfung nicht bestanden und wird abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist
-nach Ablauf von drei Jahren zulässig. Im Übrigen ist § 7 Abs. 1 sinngemäss
-anwendbar.
-§ 11
-Anwaltspatent
-1
-Hat die Kandidatin bzw. der Kandidat die Prüfung bestanden, erteilt die
-Kommission ihr bzw. ihm das Anwaltspatent.
-2
-Für die Erteilung des Anwaltspatentes wird eine Gebühr erhoben.
-§ 12
-Urkunde
-1
-Auf Gesuch der Rechtsanwältin bzw. des Rechtsanwalts stellt die Kommission über die Erteilung des Patentes eine Urkunde aus.
-
-2. Beurkundungsprüfung für Rechtsanwältinnen und
-Rechtsanwälte mit ausserkantonalem Patent
-§ 13
-Zulassung zur Prüfung
-1
-Personen mit ausserkantonalem Anwaltspatent, welche die zugerische Beurkundungsprüfung ablegen wollen, haben sich spätestens vier Monate vor
-dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons
-Zug zu wenden.
-2
-Dem Gesuch sind beizulegen:
-a) ein Lebenslauf;
-b) eine Bestätigung betreffend Besitz eines ausserkantonalen Anwaltspatentes;
-c) ein Handlungsfähigkeitszeugnis;
-d) ein Auszug aus dem Strafregister;
-e) ein Auszug aus dem Betreibungsregister;
-f)
-eine Bestätigung über das Gegenrecht des Patentkantons im Sinne von
-§ 2 Abs. 3 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 19464);
-4)
-
-BGS 223.1
-
-5
-
-163.2
-g)
-
-der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
-h) eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch
-ausserkantonal nicht definitiv abgewiesen wurde.
-3
-Personen, welche in einem kantonalen Anwaltsregister eingetragen sind,
-können anstelle der Beilagen gemäss Abs. 2 Bst. b–e einen Registerauszug
-beilegen.
-4
-Die Präsidentin bzw. der Präsident der Kommission entscheidet über die
-Zulassung.
-§ 14
-Inhalt der Prüfung
-1
-Die schriftliche Prüfung besteht aus der Erstellung öffentlicher Urkunden
-samt Beantwortung von Ergänzungsfragen. Der Kandidatin bzw. dem Kandidaten stehen dafür fünf Stunden zur Verfügung. Die Prüfung ist unter
-Aufsicht abzulegen.
-2
-Die mündliche Prüfung umfasst Beurkundungsrecht, Zivilrecht (Bundesrecht und zugerisches Recht) sowie die Grundzüge des Schuldbetreibungsund Konkursrechts, der kantonalen Behördenorganisation und des Verwaltungsrechts.
-§ 15
-Durchführung der Prüfung
-1
-Die Bestimmungen über die Anwaltsprüfung (§ 2 sowie §§ 4–10) sind auf
-die Beurkundungsprüfung sinngemäss anzuwenden.
-§ 16
-Fähigkeitsausweis
-1
-Hat die Kandidatin bzw. der Kandidat die Prüfung bestanden, erteilt die
-Kommission ihr bzw. ihm den Fähigkeitsausweis zur öffentlichen Beurkundung.
-2
-Für die Erteilung des Fähigkeitsausweises wird eine Gebühr erhoben.
-
-3. Eignungsprüfung
-§ 17
-Zulassung zur Prüfung
-1
-Die Voraussetzungen für die Zulassung zur Eignungsprüfung richten sich
-nach Art. 31 BGFA5).
-
-5)
-
-6
-
-SR 935.61
-
-163.2
-2
-
-Wer die Eignungsprüfung ablegen will, hat sich spätestens vier Monate
-vor dem Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin
-bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu
-wenden.
-3
-Dem Gesuch sind beizulegen:
-a) ein Lebenslauf mit genauer Angabe der bisherigen juristischen Betätigungen;
-b) die Diplome bzw. Prüfungs- und Ausbildungsbescheinigungen;
-c) Zeugnisse über die bisherige berufliche oder wissenschaftliche juristische Tätigkeit.
-4
-Die Präsidentin bzw. der Präsident entscheidet über die Zulassung zur Eignungsprüfung und legt mit dem Zulassungsentscheid im Rahmen des Bundesrechts den Gegenstand der Eignungsprüfung fest.
-§ 18
-Inhalt und Durchführung
-1
-Die Eignungsprüfung besteht aus einem schriftlichen und einem mündlichen Teil.
-2
-Im schriftlichen Teil werden in der Regel Zivilrecht und Zivilprozessrecht
-inkl. Gerichtsorganisation sowie öffentliches Recht (Strafrecht und Strafprozessrecht inkl. Gerichtsorganisation oder Staats- und Verwaltungsrecht
-inkl. Verwaltungsrechtspflege) geprüft.
-3
-Die mündliche Prüfung umfasst in der Regel folgende Gebiete des Bundesrechts und des zugerischen Rechts, jeweils inkl. Gerichtsorganisation
-bzw. Verwaltungsrechtspflege:
-a) Zivilrecht und Zivilprozessrecht;
-b) Strafrecht und Strafprozessrecht;
-c) Schuldbetreibungs- und Konkursrecht;
-d) Staats- und Verwaltungsrecht;
-e) Anwaltsrecht.
-4
-Sowohl bei der schriftlichen wie auch bei der mündlichen Prüfung sind
-zwei Wiederholungen möglich (Art. 31 Abs. 4 BGFA6)).
-5
-Im Übrigen gelten sinngemäss die Bestimmungen über die Anwaltsprüfung (§§ 2–10).
-§ 19
-Fähigkeitsausweis
-1
-Hat die Kandidatin bzw. der Kandidat die Eignungsprüfung bestanden, erteilt die Kommission ihr bzw. ihm den entsprechenden Fähigkeitsausweis.
-6)
-
-SR 935.61
-
-7
-
-163.2
-2
-
-Für die Erteilung des Fähigkeitsausweises wird eine Gebühr erhoben.
-
-4. Gespräch zur Prüfung der beruflichen Fähigkeiten
-§ 20
-Zulassung zum Gespräch
-1
-Die Voraussetzungen für die Zulassung zum Prüfungsgespräch richten
-sich nach Art. 30 Abs. 1 lit. b Ziff. 2 BGFA7).
-2
-Wer sich dem Prüfungsgespräch unterziehen will, hat sich spätestens vier
-Monate vor dem Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des
-Kantons Zug zu wenden.
-3
-Dem Gesuch sind beizulegen:
-a) die Bescheinigung über die Eintragung in der öffentlichen Liste nach
-Art. 28 BGFA8);
-b) ein Lebenslauf mit genauer Angabe der bisherigen juristischen Betätigungen;
-c) eine detaillierte Übersicht über die in der Schweiz ausgeübte praktische juristische Tätigkeit im schweizerischen Recht.
-4
-Die Präsidentin bzw. der Präsident entscheidet über die Zulassung zum
-Gespräch und legt mit dem Zulassungsentscheid im Rahmen des Bundesrechts den Gegenstand des Prüfungsgesprächs fest.
-§ 21
-Inhalt und Durchführung
-1
-Das Prüfungsgespräch umfasst in der Regel folgende Gebiete des Bundesrechts und des zugerischen Rechts, jeweils inkl. Gerichtsorganisation bzw.
-Verwaltungsrechtspflege:
-a) Zivilrecht und Zivilprozessrecht;
-b) Strafrecht und Strafprozessrecht;
-c) Schuldbetreibungs- und Konkursrecht;
-d) Staats- und Verwaltungsrecht;
-e) Anwaltsrecht.
-2
-Zeigt das Prüfungsgespräch, dass die beruflichen Fähigkeiten in allen oder
-einzelnen Rechtsgebieten ungenügend sind, ordnet die Kommission die einmalige vollständige oder teilweise Wiederholung an.
-3
-Im Übrigen gelten sinngemäss die Bestimmungen von § 6 Abs. 3.
-7)
-8)
-
-8
-
-SR 935.61
-SR 935.61
-
-163.2
-§ 22
-Fähigkeitsausweis
-1
-Hat die Kandidatin bzw. der Kandidat das Prüfungsgespräch bestanden,
-erteilt die Kommission ihr bzw. ihm den entsprechenden Fähigkeitsausweis.
-2
-Für die Erteilung des Fähigkeitsausweises wird eine Gebühr erhoben.
-
-5. Kosten und Entschädigung
-§ 23
-Kosten
-1
-Die Kandidatin bzw. der Kandidat hat die Kosten der Prüfung zu bezahlen.
-Unbemittelten Bewerberinnen bzw. Bewerbern können sie von der Präsidentin bzw. vom Präsidenten der Kommission ganz oder teilweise erlassen
-werden. Ein entsprechendes Gesuch ist mit dem Zulassungsgesuch einzureichen.
-2
-Die Höhe der Prüfungsgebühr sowie der Gebühr für die Erteilung des Anwaltspatentes bzw. der Fähigkeitsausweise wird vom Obergericht festgesetzt. Die Kosten der Ausstellung der Urkunde bestimmt die Kommission.
-Sie richtet sich nach den Gestehungskosten der Urkunde.
-§ 24
-Entschädigung der Kommission
-1
-Das Obergericht legt die Entschädigung fest.
-
-6. Berichterstattung
-§ 25
-Bericht
-1
-Über ihre Tätigkeit erstattet die Kommission dem Obergericht jährlich
-einen schriftlichen Bericht.
-
-9
-
-163.2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-12.11.2021
-
-10
-
-Inkrafttreten
-01.01.2022
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2021/059
-
-163.2
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-12.11.2021
-
-Inkrafttreten
-01.01.2022
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2021/059
-
-11
+[^1]: BGS 163.1
+[^2]: BGS 223.1
+[^3]: SR 935.61
+[^4]: BGS 223.1
+[^5]: SR 935.61
+[^6]: SR 935.61
+[^7]: SR 935.61
+[^8]: SR 935.61
