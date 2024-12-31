@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "415.1"
 title: "Gesetz über den Sport"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/415.1/versions/2434/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/415.1/versions/3432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Sport
 
-vom 14.09.2012 (Stand 01.01.2018)
+vom 14.09.2012 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -194,7 +194,7 @@ verordnet:[^1]
 
 ###### Art. 17 Bildung und Zweck
 
-<sup>1</sup> Der Sportfonds wird durch den jährlichen Gewinnanteil gebildet, den die Loterie Romande dem Kanton Wallis zuweist, durch Schenkungen und allfällige Vermächtnisse, durch Zinsen sowie alle weiteren Zuwendungen.
+<sup>1</sup> Der Sport-Fonds wird durch den jährlichen Gewinnanteil gebildet, den die Loterie Romande dem Kanton Wallis zuweist, durch Schenkungen und allfällige Vermächtnisse sowie alle weiteren Zuwendungen. \*
 
 <sup>2</sup> Er soll die Entwicklung von Sport und Bewegung unterstützen.
 
@@ -339,11 +339,13 @@ CSW BO/Abl. 41/2012, 17/2018
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 14.09.2012 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 41/2012, 17/2018 |
+| 14.11.2024 | 01.01.2025 | Art. 17 Abs. 1 | geändert | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.09.2012 | 01.01.2018 | Erstfassung | BO/Abl. 41/2012, 17/2018 |
+| Art. 17 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann und Frau sowie für gesunde Personen oder Menschen mit einer Behinderung.
