@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
 title: "Ordinanza del 19 ottobre 2022 sul casellario giudiziale informatizzato VOSTRA (Ordinanza sul casellario giudiziale, OCaGi)"
 short: "OCaGi"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-698-20240101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-698-20250101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul casellario giudiziale informatizzato VOSTRA
 
 (Ordinanza sul casellario giudiziale, OCaGi)
 
-del 19 ottobre 2022 (Stato 1° gennaio 2024)
+del 19 ottobre 2022 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -427,7 +427,7 @@ I dati e i relativi campi di dati dei procedimenti penali pendenti soggetti all�
 
 <sup>2</sup> L’autorità che rimette il procedimento informa la nuova autorità competente della rimessione. Quest’ultima aggiorna immediatamente le altre informazioni relative al procedimento penale pendente.
 
-### Sezione 2: Dati iscritti al di fuori del sistema di gestione dei dati penali
+## Sezione 2: Dati iscritti al di fuori del sistema di gestione dei dati penali
 
 ###### Art. 28 Dati verbalizzati automaticamente all’atto delle consultazioni effettuate delle autorità (art. 25 cpv. 3 LCaGi)
 
@@ -515,7 +515,7 @@ I seguenti dati relativi alle richieste in linea di estratti di un casellario gi
 
 I dati relativi alle richieste di estratti per privati e di estratti specifici per privati sono iscritti nella banca dati ausiliaria o in VOSTRA immediatamente al termine della rispettiva fase di trattamento.
 
-### Sezione 4: Eliminazione dei dati da VOSTRA e termini alla cui scadenza cessano di figurare sull’estratto
+## Sezione 4: Eliminazione dei dati da VOSTRA e termini alla cui scadenza cessano di figurare sull’estratto
 
 ###### Art. 38 Eliminazione delle sentenze originarie recanti «nessuna pena complementare» come unica conseguenza giuridica (art. 30 LCaGi)
 
@@ -772,7 +772,8 @@ Sulla base di questo elenco, VOSTRA comunica quotidianamente a PISA, in forma st
 - a. per le sentenze originarie, i dati che figurano in linea nell’estratto 2 per autorità secondo l’allegato 2, ad eccezione dei dati salvati nella sezione «Informazioni complementari» (allegato 2 n. 1.9) e delle copie elettroniche dei moduli di comunicazione esteri (allegato 2 n. 4.2);
 - b. per le decisioni successive, i dati che figurano in linea nell’estratto 2 per autorità secondo l’allegato 3, ad eccezione dei dati salvati nella sezione «Informazioni complementari» (allegato 3 n. 1.6) e delle copie elettroniche dei moduli di comunicazione esteri (allegato 3 n. 1.7.2);
 - c. per i procedimenti penali pendenti, i dati che figurano in linea nell’estratto 2 per autorità secondo l’allegato 4, ad eccezione dei dati salvati nella sezione «Informazioni complementari» (allegato 4 n. 1.4) e delle note per la direzione del procedimento (allegato 4 n. 3).
-- [tab] <sup>3</sup> La persona interessata è identificata nella comunicazione a PISA soltanto con il suo numero AVS.
+
+<sup>3</sup> La persona interessata è identificata nella comunicazione a PISA soltanto con il suo numero AVS.
 
 ###### Art. 56 Comunicazione alle autorità competenti in materia di circolazione stradale (art. 60 LCaGi)
 
@@ -871,6 +872,37 @@ La comunicazione comprende i seguenti dati:
 <sup>4</sup> L’autorità competente dello Stato d’origine può indicare se la comunicazione deve essere redatta in tedesco, francese o italiano.
 
 <sup>5</sup> Il Servizio del casellario giudiziale trasmette manualmente la comunicazione all’autorità competente dello Stato d’origine almeno una volta al mese.
+
+###### Art. 61a[^36] Comunicazione all’autorità federale di alta vigilanza sul registro di commercio (art. 64a LCaGi)
+
+<sup>1</sup> La banca dati centrale delle persone di cui all’articolo 928*b* del Codice delle obbligazioni[^37] comunica trimestralmente a VOSTRA, mediante un’interfaccia elettronica, un elenco aggiornato dei numeri AVS delle persone ivi registrate con il loro numero AVS.
+
+<sup>2</sup>
+
+Sulla base di tale elenco, il giorno successivo VOSTRA comunica all’autorità federale di alta vigilanza sul registro di commercio, mediante la stessa interfaccia, i dati seguenti in forma strutturata:
+
+- a.
+  indicazioni generali concernenti la comunicazione:
+  - 1. il titolo dell’avviso (all. 5 n. 1.2),
+  - 2. la descrizione del mandato (all. 5 n. 1.3),
+  - 3. la data di creazione dell’avviso (all. 5 n. 1.4),
+  - 4. il destinatario dell’avviso (all. 5 n. 1.5.1);
+- b.
+  indicazioni concernenti una vigente interdizione di esercitare un’attività disposta nei confronti delle persone interessate:
+  - 1.
+    indicazioni personali:
+    - – il numero AVS (all. 1 n. 1.1.1),
+    - – l’ID incarto (all. 1 n. 1.4.1),
+  - 2.
+    indicazioni concernenti la sentenza originaria o la decisione successiva, in cui è stata disposta l’interdizione:
+    - – la data della sentenza (all. 2 n. 1.1) e il numero dell’incarto (all. 2 n. 1.3), oppure
+    - – la data della decisione (all. 3 n. 1.1) e il numero dell’incarto (all. 3 n. 1.3),
+  - 3.
+    indicazioni concernenti l’interdizione di esercitare un’attività:
+    - – la designazione dell’interdizione (all. 2 n. 3.1 o all. 3 n. 9.1),
+    - – il contenuto attualmente in vigore dell’interdizione come da dispositivo della decisione (all. 2 n. 3.4.4.1.2 o all. 3 n. 9.2, 24.2 e 25.2),
+    - – la data prevista per la fine dell’interdizione (all. 2 n. 3.4.4.2.5 o all. 3 n. 9.2),
+    - – data e ora dell’iscrizione dell’interdizione (all. 2 n. 1.9.1.1 o all. 3 n. 1.6.1.1).
 
 # Capitolo 7: Comunicazione di decesso a VOSTRA (art. 66 LCaGi)
 
@@ -1136,10 +1168,10 @@ Allegato 2
 | 3.3.4.2 Disposizioni aggiuntive durante il periodo di prova<br>con indicazione se assistenza riabilitativa, accompagnatore, norma di condotta o trattamento ambulatoriale | — | A1–A4 | Tutti |
 | 3.3.5 Inoltre, soltanto in caso di pena con condizionale parziale:<br>durata della parte della pena con la condizionale (analogamente alla durata complessiva secondo i n. 3.3.1 e 3.3.2); | — | A1–A4 | Tutti |
 | 3.3.6 Inoltre, soltanto per le multe:<br>pena detentiva sostitutiva ordinata nella SO con durata complessiva secondo n. 3.3.1 | — | A1–A4 | Tutti |
-| 3.3.7 Inoltre, soltanto in caso di ammonizione qualificata ai sensi dell’art. 22 cpv. 1 DPMin[^36]:<br>informazioni sul periodo di prova secondo il n. 3.3.4.1 e<br>indicazione se accompagnatore o norma di condotta | — | A1–A4 | Tutti |
-| 3.3.8 Inoltre, per l’interdizione dell’esercizio di una professione secondo l’art. 54 cpv. 1 CP nella versione del 5 ott. 1950[^37]:<br>indicazioni secondo n. 3.4.4 | — | A1–A4 | Tutti |
+| 3.3.7 Inoltre, soltanto in caso di ammonizione qualificata ai sensi dell’art. 22 cpv. 1 DPMin[^38]:<br>informazioni sul periodo di prova secondo il n. 3.3.4.1 e<br>indicazione se accompagnatore o norma di condotta | — | A1–A4 | Tutti |
+| 3.3.8 Inoltre, per l’interdizione dell’esercizio di una professione secondo l’art. 54 cpv. 1 CP nella versione del 5 ott. 1950[^39]:<br>indicazioni secondo n. 3.4.4 | — | A1–A4 | Tutti |
 | 3.4 Indicazioni complementari in caso di misure<br>(oltre alle informazioni secondo n. 3.1) |  |  |  |
-| 3.4.1 Per tutte le misure terapeutiche per adulti, per l’internamento secondo l’art. 43 n. 1 cpv. 2 CP nella versione del 18 marzo 1971[^38] nonché per le misure ai sensi degli art. 12‒15 DPMin:<br>indicazione se «sospensione dell’esecuzione della pena in favore della misura» | — | A1–A4 | Tutti |
+| 3.4.1 Per tutte le misure terapeutiche per adulti, per l’internamento secondo l’art. 43 n. 1 cpv. 2 CP nella versione del 18 marzo 1971[^40] nonché per le misure ai sensi degli art. 12‒15 DPMin:<br>indicazione se «sospensione dell’esecuzione della pena in favore della misura» | — | A1–A4 | Tutti |
 | 3.4.2 Per il trattamento ambulatoriale:<br>indicazione se assistenza riabilitativa, accompagnatore, norma di condotta | — | A1–A4 | Tutti |
 | 3.4.3 Per il divieto di condurre:<br>durata del divieto in anni, mesi, giorni | — | A1–A4 | Tutti |
 | 3.4.4 Per l’interdizione di esercitare un’attività o il divieto di avere contatti e di accedere ad aree determinate: |  |  |  |
@@ -1149,7 +1181,7 @@ Allegato 2
 | 3.4.4.2 Informazioni sulla durata dell’interdizione di esercitare un’attività e del divieto di avere contatti e di accedere ad aree determinate: |  |  |  |
 | 3.4.4.2.1 Durata di riferimento come da dispositivo della sentenza con numero di anni, mesi, settimane, giorni, ore o a vita o durata indefinita | — | A1–A4 | Tutti |
 | 3.4.4.2.2 Informazioni sull’effetto dell’interdizione/del divieto<br>con la data di inizio validità (data del passaggio in giudicato)<br>con la data di fine validità, come da dispositivo della sentenza | — | A1–A4 | Tutti |
-| 3.4.4.2.3 Eventuali indicazioni sui periodi di sospensione dell’interdizione/del divieto secondo l’art. 67*c* cpv. 2 CP risp. art. 50*c* cpv. 2 CPM[^39] con data di inizio, data di fine dell’esecuzione, autorità che iscrive i dati | — | A1<br>(i periodi di sospensione rilevanti sono visibili anche nella sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.2) | No |
+| 3.4.4.2.3 Eventuali indicazioni sui periodi di sospensione dell’interdizione/del divieto secondo l’art. 67*c* cpv. 2 CP risp. art. 50*c* cpv. 2 CPM[^41] con data di inizio, data di fine dell’esecuzione, autorità che iscrive i dati | — | A1<br>(i periodi di sospensione rilevanti sono visibili anche nella sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.2) | No |
 | 3.4.4.2.4 Eventuale nuovo inizio dell’interdizione/del divieto rilevante per il computo dei termini secondo l’art. 67*c* cpv. 3 CP risp. art. 50*c* cpv. 3 CPM con data | X | —<br>(visibile tramite la sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.1) | No |
 | 3.4.4.2.5 Data prevista per la fine dell’interdizione/del divieto<br>con la data alla quale, tenendo conto di tutte le indicazioni esistenti, l’interdizione/il divieto non vale più <br>o indicazione che la data di fine non può essere calcolata | X | —<br>(visibile tramite la sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.3) | Tutti |
 | 3.4.4.3 Disposizioni aggiuntive (durante l’interdizione/il divieto)<br>con indicazione se assistenza riabilitativa, accompagnatore, norma di condotta | — | A1–A4 | Tutti |
@@ -1233,7 +1265,7 @@ Allegato 3
 | 2.1 Se nella DS è indicata la pena residua:<br>durata della pena residua<br>con indicazione di anni, mesi, settimane, giorni | — | A1–A4 | Tutti |
 | 2.2 Se nella DS non è indicata la pena residua:<br>nota secondo cui «non sono state trovate informazioni» | — | A1–A4 | No |
 | 3.**Per DS «Amnistia»:** |  |  |  |
-| 3.1 Indicazione «L’amnistia comporta il rilascio immediato»<br>(per calcolare la nuova decorrenza del termine secondo l’art. 67*c* cpv. 3 CP[^40]) | — | A1–A4 | Tutti |
+| 3.1 Indicazione «L’amnistia comporta il rilascio immediato»<br>(per calcolare la nuova decorrenza del termine secondo l’art. 67*c* cpv. 3 CP[^42]) | — | A1–A4 | Tutti |
 | 4. **Per DS «Modifica della misura»:****<br>**(per la revoca e la disposizione contemporanee di misure; non adatta a un’interdizione di esercitare un’attività o a un divieto di avere contatti e di accedere ad aree determinate) |  |  |  |
 | 4.1 Designazione della misura revocata | — | A1–A4 | Tutti |
 | 4.2 Designazione della nuova misura disposta | — | A1–A4 | Tutti |
@@ -1335,7 +1367,7 @@ Allegato 3
 | 27.1 Designazione della nuova misura pronunciata | — | A1–A4 | Tutti |
 | 27.2 Effetti sull’esecuzione della pena residua<br>con indicazione se sospensione dell’esecuzione in favore della misura, rinuncia all’esecuzione della pena residua, esecuzione della pena residua o se non sono state trovate informazioni | — | A1–A4 | Tutti<br>(tranne se: «Non sono state trovate informazioni») |
 | 27.3 Disposizioni aggiuntive<br>indicazione se assistenza riabilitativa, accompagnatore, norma di condotta | — | A1–A4 | Tutti |
-| 28. **Per DS «Pena successiva secondo l’art. 100****<sup>ter</sup>****n. 4 vCP»:**<br>(DS secondo il diritto previgente; **CP nella versione del 18 marzo 1971**[^41]) |  |  |  |
+| 28. **Per DS «Pena successiva secondo l’art. 100****<sup>ter</sup>****n. 4 vCP»:**<br>(DS secondo il diritto previgente; **CP nella versione del 18 marzo 1971**[^43]) |  |  |  |
 | 28.1 Durata della pena detentiva secondo il diritto previgente senza condizionale <br>con indicazione di anni, mesi, settimane, giorni | — | A1–A4 | Tutti |
 | 29. **Per DS «Nessuna revoca»:****<br>**(si riferisce alla rinuncia alla revoca dell’esecuzione di una pena o di una misura con sospensione condizionale totale o parziale nonostante l’insuccesso del periodo di prova) |  |  |  |
 | 29.1 Designazione della sanzione a cui si fa riferimento | — | A1–A4 | Tutti |
@@ -1746,13 +1778,13 @@ Allegato 10
 
 I
 
-L’ordinanza del 29 settembre 2006[^42] sul casellario giudiziale è abrogata.
+L’ordinanza del 29 settembre 2006[^44] sul casellario giudiziale è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^43]
+…[^45]
 
 [^1]: RS 330
 [^2]: RS 311.0
@@ -1789,11 +1821,13 @@ Le ordinanze qui appresso sono modificate come segue:
 [^33]: RS 311.0
 [^34]: RS 321.0
 [^35]: RS 514.54
-[^36]: RS 311.1
-[^37]: RU 1951 1
-[^38]: RU 1971 777
-[^39]: RS 321.0
-[^40]: RS 311.0
-[^41]: RU 1971 777
-[^42]: [RU 2006 4503; 2008 51, 6305 all. n. 13; 2009 6937 all. 4 n. II 13; 2010 5971 n. I 2; 2011 1031 all. 3 n. 3, 3637 all. n. II 2; 2012 6071 II; 2014 4461; 2017 563 n. I 10, 4151 all. 4 n. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 all. n 15]
-[^43]: Le mod. possono essere consultate alla RU 2022 698.
+[^36]: Introdotto dall’all. dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^37]: RS 220
+[^38]: RS 311.1
+[^39]: RU 1951 1
+[^40]: RU 1971 777
+[^41]: RS 321.0
+[^42]: RS 311.0
+[^43]: RU 1971 777
+[^44]: [RU 2006 4503; 2008 51, 6305 all. n. 13; 2009 6937 all. 4 n. II 13; 2010 5971 n. I 2; 2011 1031 all. 3 n. 3, 3637 all. n. II 2; 2012 6071 II; 2014 4461; 2017 563 n. I 10, 4151 all. 4 n. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 all. n 15]
+[^45]: Le mod. possono essere consultate alla RU 2022 698.

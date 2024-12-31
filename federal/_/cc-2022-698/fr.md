@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
 title: "Ordonnance du 19 octobre 2022 sur le casier judiciaire informatique VOSTRA (Ordonnance sur le casier judiciaire, OCJ)"
 short: "OCJ"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-698-20240101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-698-20250101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le casier judiciaire informatique VOSTRA
 
 (Ordonnance sur le casier judiciaire, OCJ)
 
-du 19 octobre 2022 (État le 1<sup>er</sup> janvier 2024)
+du 19 octobre 2022 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -772,7 +772,8 @@ Sur la base de cette liste, VOSTRA signale chaque jour au SIPA via l’interface
 - a. pour les jugements: les données qui peuvent être consultées en ligne sur l’extrait 2 destiné aux autorités selon l’annexe 2, à l’exception des données enregistrées dans la rubrique «informations complémentaires» (annexe 2, ch. 1.9) et des copies électroniques des formulaires de communication étrangers (annexe 2, ch. 4.2);
 - b. pour les décisions ultérieures: les données qui peuvent être consultées en ligne sur l’extrait 2 destiné aux autorités selon l’annexe 3, à l’exception des données enregistrées dans la rubrique «informations complémentaires» (annexe 3, ch. 1.6) et des copies électroniques des formulaires de communication étrangers (annexe 3, ch. 1.7.2);
 - c. pour les procédures pénales en cours: les données qui peuvent être consultées en ligne sur l’extrait 2 destiné aux autorités selon l’annexe 4, à l’exception des données enregistrées dans la rubrique «informations complémentaires» (annexe 4, ch. 1.4) et des notes à la direction de la procédure (annexe 4, ch. 3).
-- [tab] <sup>3</sup> La personne concernée est identifiée uniquement par son numéro AVS dans les communications au SIPA.
+
+<sup>3</sup> La personne concernée est identifiée uniquement par son numéro AVS dans les communications au SIPA.
 
 ###### Art. 56 Communication aux autorités compétentes en matière de circulation routière (art. 60 LCJ)
 
@@ -871,6 +872,37 @@ La communication comprend les données suivantes:
 <sup>4</sup> L’autorité compétente de l’État d’origine peut indiquer si elle doit recevoir les communications en allemand, français ou italien.
 
 <sup>5</sup> Le Service du casier judiciaire transmet manuellement, chaque mois au moins, les communications à l’autorité compétente de l’État d’origine.
+
+###### Art. 61a[^36] Communication à l’autorité fédérale de haute surveillance du registre du commerce (Art. 64a LCJ)
+
+<sup>1</sup> La base de données centrale des personnes visée à l’art. 928*b* du code des obligations[^37] communique tous les trois mois à VOSTRA, par l’intermédiaire d’une interface électronique, une liste actualisée des numéros AVS des personnes qui y sont enregistrées.
+
+<sup>2</sup>
+
+Sur la base de cette liste, VOSTRA communique le jour suivant, via la même interface, à l’autorité fédérale de haute surveillance du registre du commerce, les données suivantes, sous forme structurée:
+
+- a.
+  les indications générales relatives à la communication:
+  - 1. titre de la communication (annexe 5, ch. 1.2),
+  - 2. tâche (annexe 5, ch. 1.3),
+  - 3. date et heure d’établissement de la communication (annexe 5, ch. 1.4),
+  - 4. destinataire de la communication (annexe 5, ch. 1.5.1);
+- b.
+  les indications relatives à une interdiction d’exercer une activité en vigueur pour les personnes concernées:
+  - 1.
+    indications personnelles:
+    - – n<sup>o</sup> AVS (annexe 1, ch. 1.1.1)
+    - – ID du dossier (annexe 1, ch. 1.4.1),
+  - 2.
+    indications relatives au jugement ou à la décision ultérieure, dans le cadre desquels l’interdiction a été ordonnée:
+    - – date du jugement (annexe 2, ch. 1.1) et numéro de dossier (annexe 2, ch. 1.3), ou
+    - – date de la décision (annexe 3, ch. 1.1) et numéro de dossier (annexe 3, ch. 1.3),
+  - 3.
+    indications relatives à l’interdiction d’exercer une activité:
+    - – désignation de l’interdiction (annexe 2, ch. 3.1, ou annexe 3, ch. 9.1)
+    - – contenu en vigueur de l’interdiction selon le dispositif de la décision (annexe 2, ch. 3.4.4.1.2, ou annexe 3, ch. 9.2, 24.2 et 25.2)
+    - – date à laquelle l’interdiction devrait cesser d’avoir effet (annexe 2, ch. 3.4.4.2.5, ou annexe 3, ch. 9.2)
+    - – date et heure de la première saisie de l’interdiction (annexe 2, ch. 1.9.1.1, ou annexe 3, ch. 1.6.1.1).
 
 # Chapitre 7 Communication des décès à VOSTRA (art. 66 LCJ)
 
@@ -1136,10 +1168,10 @@ Annexe 2
 | 3.3.4.2 Autres mesures accessoires au sursis<br>soit assistance de probation, personne d’accompagnement, règles de conduite ou traitement ambulatoire | — | Extraits 1 à 4 | Tous les extraits |
 | 3.3.5 En cas de sursis partiel:<br>quotité de la partie de la peine avec sursis (comme aux ch. 3.3.1 et 3.3.2) | — | Extraits 1 à 4 | Tous les extraits |
 | 3.3.6 En cas d’amende:<br>peine privative de liberté de substitution prononcée dans le jugement et sa durée totale au sens du ch. 3.3.1 | — | Extraits 1 à 4 | Tous les extraits |
-| 3.3.7 En cas de réprimande qualifiée au sens de l’art. 22, al. 1, DPMin[^36]:<br>données relatives au délai d’épreuve au sens du ch. 3.3.4.1 <br>et indication de la désignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
-| 3.3.7 En cas d’interdiction d’exercer une profession ordonnée en application de l’art. 54, al. 1, CP dans la version du 5 octobre 1950[^37]:<br>données visées au ch. 3.4.4 | — | Extraits 1 à 4 | Tous les extraits |
+| 3.3.7 En cas de réprimande qualifiée au sens de l’art. 22, al. 1, DPMin[^38]:<br>données relatives au délai d’épreuve au sens du ch. 3.3.4.1 <br>et indication de la désignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
+| 3.3.7 En cas d’interdiction d’exercer une profession ordonnée en application de l’art. 54, al. 1, CP dans la version du 5 octobre 1950[^39]:<br>données visées au ch. 3.4.4 | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4 Données complémentaires relatives à des mesures<br>(en plus des indications visées au ch. 3.1): |  |  |  |
-| 3.4.1 En cas de mesure thérapeutique ordonnée à l’encontre d’un adulte, d’internement au sens de l’art. 43, ch. 1, par. 2, CP dans la version du 18 mars 1971[^38] ou de mesure ordonnée en application des art. 12 à 15 DPMin:<br>indication selon laquelle l’exécution de la peine est ou non suspendue au profit de la mesure | — | Extraits 1 à 4 | Tous les extraits |
+| 3.4.1 En cas de mesure thérapeutique ordonnée à l’encontre d’un adulte, d’internement au sens de l’art. 43, ch. 1, par. 2, CP dans la version du 18 mars 1971[^40] ou de mesure ordonnée en application des art. 12 à 15 DPMin:<br>indication selon laquelle l’exécution de la peine est ou non suspendue au profit de la mesure | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.2 En cas de traitement ambulatoire:<br>indication de l’imposition d’une assistance de probation, de l’assignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.3 En cas d’interdiction de conduire:<br>durée de l’interdiction (en jours, mois et années) | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.4 En cas d’interdiction d’exercer une activité, d’interdiction de contact et d’interdiction géographique: |  |  |  |
@@ -1149,7 +1181,7 @@ Annexe 2
 | 3.4.4.2 Données relatives à la durée de l’interdiction: |  |  |  |
 | 3.4.4.2.1 Durée initiale selon le dispositif du jugement<br>soit le nombre d’années, de mois, de semaines, de jours et d’heures, ou «à vie», ou «durée indéterminée» | — | Extraits 1 à 4 | Tous les extraits |
 | 3.4.4.2.2 Données relatives à la période de validité de l’interdiction<br>soit la date à laquelle l’interdiction entre en force<br>et la date jusqu’à laquelle elle aura effet selon le dispositif du jugement | — | Extraits 1 à 4 | Tous les extraits |
-| 3.4.4.2.3 Le cas échéant, données relatives au temps pendant lequel l’interdiction ne court pas selon l’art. 67*c,* al. 2, CP ou l’art. 50*c,* al. 2, CPM[^39]<br>soit la date de début de l’exécution, la date de fin de l’exécution et l’autorité qui saisit les données | — | Extrait 1<br>(les dates pertinentes peuvent aussi être consultées dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.2) | Aucun extrait |
+| 3.4.4.2.3 Le cas échéant, données relatives au temps pendant lequel l’interdiction ne court pas selon l’art. 67*c,* al. 2, CP ou l’art. 50*c,* al. 2, CPM[^41]<br>soit la date de début de l’exécution, la date de fin de l’exécution et l’autorité qui saisit les données | — | Extrait 1<br>(les dates pertinentes peuvent aussi être consultées dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.2) | Aucun extrait |
 | 3.4.4.2.4 Le cas échéant, nouvelle date fixée pour le début de l’interdiction selon l’art. 67*c*, al. 3, CP ou l’art. 50*c*, al. 3, CPM, si elle influe sur le calcul des délais | X | —<br>(peut être consultée dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.1) | Aucun extrait |
 | 3.4.4.2.5 Date à laquelle l’interdiction devrait cesser d’avoir effet<br>soit la date à laquelle l’interdiction n’aura plus effet selon les indications disponibles <br>ou l’indication selon laquelle la date de fin de l’interdiction ne peut pas être calculée | X | —<br>(peut être consultée dans la rubrique «Informations complémentaires» de l’identité principale selon l’annexe 1, ch. 1.4.7.3.3) | Tous les extraits |
 | 3.4.4.3 Autres mesures ordonnées (pendant la durée de l’interdiction)<br>soit l’indication de l’imposition d’une assistance de probation, de l’assignation d’une personne d’accompagnement ou de l’imposition de règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
@@ -1233,7 +1265,7 @@ Annexe 3
 | 2.1 Si la décision ultérieure la mentionne:<br>durée du solde de la peine<br>en années, mois, semaines et jours | — | Extraits 1 à 4 | Tous les extraits |
 | 2.2 Si la décision ultérieure ne la mentionne pas:<br>indication selon laquelle la durée du solde de la peine est inconnue | — | Extraits 1 à 4 | Aucun extrait |
 | 3. Pour les décisions ultérieures «**Amnistie**»: |  |  |  |
-| 3.1 Indication selon laquelle l’amnistie entraîne ou non la libération immédiate<br>(en vue du calcul de la nouvelle date à laquelle commence à courir l’interdiction selon l’art. 67*c*, al. 3, CP[^40]) | — | Extraits 1 à 4 | Tous les extraits |
+| 3.1 Indication selon laquelle l’amnistie entraîne ou non la libération immédiate<br>(en vue du calcul de la nouvelle date à laquelle commence à courir l’interdiction selon l’art. 67*c*, al. 3, CP[^42]) | — | Extraits 1 à 4 | Tous les extraits |
 | 4. Pour les décisions ultérieures «**Modification de la mesure**»:<br>(nouvelle mesure prononcée en même temps que la levée de l’ancienne mesure; ne s’applique pas aux interdictions d’exercer une activité, interdictions de contact et interdictions géographiques) |  |  |  |
 | 4.1 Désignation de la mesure levée | — | Extraits 1 à 4 | Tous les extraits |
 | 4.2 Désignation de la nouvelle mesure | — | Extraits 1 à 4 | Tous les extraits |
@@ -1335,7 +1367,7 @@ Annexe 3
 | 27.1 Désignation de la mesure ordonnée a posteriori | — | Extraits 1 à 4 | Tous les extraits |
 | 27.2 Conséquences sur l’exécution du solde de la peine<br>soit la suspension de l’exécution du solde de la peine au profit de cette mesure ultérieure, l’exemption de l’exécution du solde de la peine, l’exécution du solde de la peine ou la mention de l’absence de toute donnée à ce sujet | — | Extraits 1 à 4 | Tous les extraits<br>(sauf si «pas de données») |
 | 27.3 Autres mesures accessoires à la mesure ultérieure<br>soit assistance de probation, personne d’accompagnement ou règles de conduite | — | Extraits 1 à 4 | Tous les extraits |
-| 28. Pour les décisions ultérieures «**Infliction ultérieure d’une peine au sens de l’art. 100****<sup>ter</sup>****, ch. 4, CP dans la version du 18 mars 1971**[^41]»:<br>(décision ultérieure relevant de l’ancien droit) |  |  |  |
+| 28. Pour les décisions ultérieures «**Infliction ultérieure d’une peine au sens de l’art. 100****<sup>ter</sup>****, ch. 4, CP dans la version du 18 mars 1971**[^43]»:<br>(décision ultérieure relevant de l’ancien droit) |  |  |  |
 | 28.1 Durée de la peine privative de liberté ferme relevant de l’ancien droit<br>en années, mois, semaines et jours | — | Extraits 1 à 4 | Tous les extraits |
 | 29. Pour les décisions ultérieures «**Non-révocation**»:<br>(se réfère à la décision de ne pas révoquer le sursis ou le sursis partiel à l’exécution d’une peine ou d’une mesure malgré l’échec de la mise à l’épreuve) |  |  |  |
 | 29.1 Désignation de la sanction que l’on renonce à révoquer | — | Extraits 1 à 4 | Tous les extraits |
@@ -1744,13 +1776,13 @@ Annexe 10
 
 I
 
-L’ordonnance du 29 septembre 2006 sur le casier judiciaire[^42] est abrogée.
+L’ordonnance du 29 septembre 2006 sur le casier judiciaire[^44] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^43]
+…[^45]
 
 [^1]: RS 330
 [^2]: RS 311.0
@@ -1787,11 +1819,13 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^33]: RS 311.0
 [^34]: RS 321.0
 [^35]: RS 514.54
-[^36]: RS 311.1
-[^37]: RO 1951 1
-[^38]: RO 1971 777
-[^39]: RS 321.0
-[^40]: RS 311.0
-[^41]: RO 1971 777
-[^42]: [RO 2006 4503; 2008 51, 6305 annexe ch. 13; 2009 6937 annexe 4 ch. II 13; 2010 5971 ch. I 2; 2011 3637 annexe ch. II 2; 2012 6071 ch. II; 2014 4461; 2017 563 ch. I 10, 4151 annexe 4 ch. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 annexe ch. 15]
-[^43]: Les mod. peuvent être consultées au RO 2022 698.
+[^36]: Introduit par l’annexe de l’O du 25 oct. 2023, en vigueur depuis le 1er janv. 2025 (RO 2023 634).
+[^37]: RS 220
+[^38]: RS 311.1
+[^39]: RO 1951 1
+[^40]: RO 1971 777
+[^41]: RS 321.0
+[^42]: RS 311.0
+[^43]: RO 1971 777
+[^44]: [RO 2006 4503; 2008 51, 6305 annexe ch. 13; 2009 6937 annexe 4 ch. II 13; 2010 5971 ch. I 2; 2011 3637 annexe ch. II 2; 2012 6071 ch. II; 2014 4461; 2017 563 ch. I 10, 4151 annexe 4 ch. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 annexe ch. 15]
+[^45]: Les mod. peuvent être consultées au RO 2022 698.
