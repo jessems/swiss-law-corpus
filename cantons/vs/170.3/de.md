@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.3"
 title: "Gesetz über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen"
 lang: "de"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/170.3/versions/2890/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.3/versions/3388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Beteiligung des Staates an juristischen Personen und anderen
 
 (GBetSt)
 
-vom 17.03.2011 (Stand 01.05.2021)
+vom 17.03.2011 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -47,7 +47,7 @@ verordnet: [^1]
 
 ###### Art. 2a \* Definitionen
 
-<sup>1</sup> Der Staatsrat legt die wichtigen Beteiligungen fest.
+<sup>1</sup> Der Staatsrat erstellt die Liste der wichtigen Beteiligungen und veröffentlicht die damit verbundenen Entschädigungen. \*
 
 <sup>2</sup> Als wichtige Beteiligungen gelten jene:
 
@@ -138,6 +138,8 @@ verordnet: [^1]
 <sup>2</sup> Werden die betroffenen juristischen Personen vom Staat bedeutend subventioniert, müssen dessen Vertreter von der oder dem für die Subventionsgewährung zuständigen Behörde oder Organ unabhängig sein.
 
 <sup>3</sup> Der Staatsrat kann, gegebenenfalls in Zusammenarbeit mit der betroffenen juristischen Person, eine Liste mit zusätzlichen spezifischen Kriterien für die betreffende Funktion erstellen. \*
+
+<sup>4</sup> Für wichtige Beteiligungen legt der Staatsrat ein Kompetenzprofil und ein Pflichtenheft fest. Die Posten werden systematisch ausgeschrieben mit Ausnahme jener, deren Besetzung durch ein Spezialgesetz geregelt ist oder bei denen der Staatsrat entscheidet, sich durch eines seiner Mitglieder vertreten zu lassen. \*
 
 ###### Art. 11 \* …
 
@@ -356,6 +358,8 @@ CSW BO/Abl. 15/2011, 52/2011
 | 14.11.2019 | 01.05.2021 | Art. 25 Abs. 1 | geändert | RO/AGS 2021-054, 2021-055 |
 | 14.11.2019 | 01.05.2021 | Art. 26 | aufgehoben | RO/AGS 2021-054, 2021-055 |
 | 14.11.2019 | 01.05.2021 | Art. 27 Abs. 2 | geändert | RO/AGS 2021-054, 2021-055 |
+| 16.05.2024 | 01.01.2025 | Art. 2a Abs. 1 | geändert | RO/AGS 2024-115 |
+| 16.05.2024 | 01.01.2025 | Art. 10 Abs. 4 | eingefügt | RO/AGS 2024-115 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -365,6 +369,7 @@ CSW BO/Abl. 15/2011, 52/2011
 | Art. 1 Abs. 3 | 14.11.2019 | 01.05.2021 | eingefügt | RO/AGS 2021-054, 2021-055 |
 | Art. 2 Abs. 3 | 14.11.2019 | 01.05.2021 | geändert | RO/AGS 2021-054, 2021-055 |
 | Art. 2a | 14.11.2019 | 01.05.2021 | eingefügt | RO/AGS 2021-054, 2021-055 |
+| Art. 2a Abs. 1 | 16.05.2024 | 01.01.2025 | geändert | RO/AGS 2024-115 |
 | Art. 3 Abs. 2 | 14.11.2019 | 01.05.2021 | geändert | RO/AGS 2021-054, 2021-055 |
 | Art. 3 Abs. 2, a) | 14.11.2019 | 01.05.2021 | eingefügt | RO/AGS 2021-054, 2021-055 |
 | Art. 3 Abs. 2, b) | 14.11.2019 | 01.05.2021 | eingefügt | RO/AGS 2021-054, 2021-055 |
@@ -376,6 +381,7 @@ CSW BO/Abl. 15/2011, 52/2011
 | Art. 10 | 14.11.2019 | 01.05.2021 | Titel geändert | RO/AGS 2021-054, 2021-055 |
 | Art. 10 Abs. 1 | 14.11.2019 | 01.05.2021 | geändert | RO/AGS 2021-054, 2021-055 |
 | Art. 10 Abs. 3 | 14.11.2019 | 01.05.2021 | eingefügt | RO/AGS 2021-054, 2021-055 |
+| Art. 10 Abs. 4 | 16.05.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-115 |
 | Art. 11 | 14.11.2019 | 01.05.2021 | aufgehoben | RO/AGS 2021-054, 2021-055 |
 | Art. 12 Abs. 1 | 14.11.2019 | 01.05.2021 | geändert | RO/AGS 2021-054, 2021-055 |
 | Art. 12 Abs. 1 <sup>bis</sup> | 14.11.2019 | 01.05.2021 | eingefügt | RO/AGS 2021-054, 2021-055 |

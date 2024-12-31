@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.3"
 title: "Gesetz über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen"
 lang: "fr"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/170.3/versions/2890/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.3/versions/3388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les participations de l'Etat à des personnes morales et autres entit
 
 (LPartEt)
 
-du 17.03.2011 (état 01.05.2021)
+du 17.03.2011 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -47,7 +47,7 @@ ordonne:[^1]
 
 ###### Art. 2a \* Définitions
 
-<sup>1</sup> Le Conseil d'Etat arrête les participations importantes.
+<sup>1</sup> Le Conseil d'Etat dresse la liste des participations importantes et publie les rémunérations qui y sont liées. \*
 
 <sup>2</sup> Sont considérées comme participations importantes celles:
 
@@ -138,6 +138,8 @@ ordonne:[^1]
 <sup>2</sup> Lorsque les personnes morales concernées reçoivent des subventions importantes de l’Etat, les représentants de celui-ci doivent être indépendants de l’autorité ou de l’organe compétent pour l’attribution des subventions.
 
 <sup>3</sup> Le Conseil d'Etat, cas échéant en collaboration avec la personne morale concernée, peut établir une liste de critères complémentaires spécifiques à la fonction concernée. \*
+
+<sup>4</sup> Pour les participations importantes, le Conseil d'État définit un profil de compétences et un cahier des charges. Il met systématiquement les postes au concours, à l’exception de ceux dont l’occupation est fixée par une loi spéciale ainsi que lorsque le Conseil d'Etat décide de nommer l'un de ses membres comme représentant. \*
 
 ###### Art. 11 \* …
 
@@ -356,6 +358,8 @@ RCV BO/Abl. 15/2011, 52/2011
 | 14.11.2019 | 01.05.2021 | Art. 25 al. 1 | modifié | RO/AGS 2021-054, 2021-055 |
 | 14.11.2019 | 01.05.2021 | Art. 26 | abrogé | RO/AGS 2021-054, 2021-055 |
 | 14.11.2019 | 01.05.2021 | Art. 27 al. 2 | modifié | RO/AGS 2021-054, 2021-055 |
+| 16.05.2024 | 01.01.2025 | Art. 2a al. 1 | modifié | RO/AGS 2024-115 |
+| 16.05.2024 | 01.01.2025 | Art. 10 al. 4 | introduit | RO/AGS 2024-115 |
 
 # Tableau des modifications par disposition
 
@@ -365,6 +369,7 @@ RCV BO/Abl. 15/2011, 52/2011
 | Art. 1 al. 3 | 14.11.2019 | 01.05.2021 | introduit | RO/AGS 2021-054, 2021-055 |
 | Art. 2 al. 3 | 14.11.2019 | 01.05.2021 | modifié | RO/AGS 2021-054, 2021-055 |
 | Art. 2a | 14.11.2019 | 01.05.2021 | introduit | RO/AGS 2021-054, 2021-055 |
+| Art. 2a al. 1 | 16.05.2024 | 01.01.2025 | modifié | RO/AGS 2024-115 |
 | Art. 3 al. 2 | 14.11.2019 | 01.05.2021 | modifié | RO/AGS 2021-054, 2021-055 |
 | Art. 3 al. 2, a) | 14.11.2019 | 01.05.2021 | introduit | RO/AGS 2021-054, 2021-055 |
 | Art. 3 al. 2, b) | 14.11.2019 | 01.05.2021 | introduit | RO/AGS 2021-054, 2021-055 |
@@ -376,6 +381,7 @@ RCV BO/Abl. 15/2011, 52/2011
 | Art. 10 | 14.11.2019 | 01.05.2021 | titre modifié | RO/AGS 2021-054, 2021-055 |
 | Art. 10 al. 1 | 14.11.2019 | 01.05.2021 | modifié | RO/AGS 2021-054, 2021-055 |
 | Art. 10 al. 3 | 14.11.2019 | 01.05.2021 | introduit | RO/AGS 2021-054, 2021-055 |
+| Art. 10 al. 4 | 16.05.2024 | 01.01.2025 | introduit | RO/AGS 2024-115 |
 | Art. 11 | 14.11.2019 | 01.05.2021 | abrogé | RO/AGS 2021-054, 2021-055 |
 | Art. 12 al. 1 | 14.11.2019 | 01.05.2021 | modifié | RO/AGS 2021-054, 2021-055 |
 | Art. 12 al. 1 <sup>bis</sup> | 14.11.2019 | 01.05.2021 | introduit | RO/AGS 2021-054, 2021-055 |
