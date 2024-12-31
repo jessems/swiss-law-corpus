@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241502/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 867a
 Verordnung
 zum Betreuungs- und Pflegegesetz *
 (BPV)
-vom 30. November 2010 (Stand 1. Juli 2024)
+vom 30. November 2010 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7
@@ -503,8 +503,9 @@ die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung alle
 der Übererfüllung an die Leistungserbringer verteilt. *
 3
 
-Nicht verteilte Beiträge sind auf das folgende Jahr zu übertragen. *
-
+Nicht verteilte Beiträge sind im Umfang von 20 Prozent auf das folgende Jahr zu übertragen. Der Restbetrag ist den Verbänden Curaviva Luzern, Spitex Kantonalverband Luzern (SKL) und Association Spitex privée Suisse anteilmässig im Verhältnis zu den
+Ausbildungsbeiträgen ihrer Mitglieder auszuzahlen und von ihnen zur Förderung der
+Ausbildung zu verwenden. Über die Verwendung der Mittel haben die Verbände jährlich zuhanden der Dienststelle Soziales und Gesellschaft Bericht zu erstatten. *
 4
 
 Die Dienststelle Soziales und Gesellschaft kann einem Leistungserbringer die geschuldete Ausgleichszahlung nach Absatz 1 in begründeten Fällen ganz oder teilweise erlassen. *
@@ -607,8 +608,7 @@ Recht.
 § 9*
 
 Übergangsbestimmung der Änderung vom 12. Dezember 2023
-Für die Tertiärstufe ist im Erhebungsjahr 2025 ein Erfüllungsgrad von 75 Prozent des
-Soll-Wertes massgebend.
+Im Erhebungsjahr 2025 ist für die Leistungserbringer der Krankenpflege im Pflegeheim für alle Ausbildungsniveaus und für die Leistungserbringer der ambulanten Krankenpflege für die Tertiärstufe ein Erfüllungsgrad von 75 Prozent der Soll-Werte massgebend. *
 1
 
 § 10 *
@@ -1398,6 +1398,7 @@ Element
 § 5h Abs. 1
 § 5h Abs. 2
 § 5h Abs. 3
+§ 5h Abs. 3
 § 5h Abs. 4
 § 5i
 § 5i
@@ -1413,6 +1414,7 @@ Titel 2c
 §7
 §8
 §9
+§ 9 Abs. 1
 § 10
 Titel A1
 Titel A1
@@ -1454,8 +1456,6 @@ Bedarf Abschlüsse"
 "Tertiärstufe" / "kantonaler Bedarf"
 § A3-1 Abs. 1, Tabelle,
 "Tertiärstufe" / "kantonaler Bedarf"
-§ A3-1 Abs. 1, Tabelle,
-"Sekundarstufe II EFZ"
 
 17
 Beschlussdatum
@@ -1463,6 +1463,7 @@ Beschlussdatum
 04.06.2024
 04.06.2024
 04.06.2024
+29.10.2024
 04.06.2024
 03.12.2013
 04.06.2024
@@ -1478,6 +1479,7 @@ Beschlussdatum
 27.11.2020
 20.12.2022
 12.12.2023
+29.10.2024
 04.06.2024
 01.02.2011
 17.01.2017
@@ -1512,6 +1514,7 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2025
 01.07.2024
 01.01.2014
 01.07.2024
@@ -1527,6 +1530,7 @@ Inkrafttreten
 01.01.2021
 01.01.2023
 01.01.2024
+01.01.2025
 01.07.2024
 01.01.2011
 01.02.2017
@@ -1561,6 +1565,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1576,6 +1581,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1610,6 +1616,7 @@ G 2013 630
 G 2024-027
 G 2024-027
 G 2024-027
+G 2024-069
 G 2024-027
 G 2013 630
 G 2024-027
@@ -1625,6 +1632,7 @@ G 2023-086
 G 2020-094
 G 2022-085
 G 2023-100
+G 2024-069
 G 2024-027
 G 2011 76
 G 2017-009
@@ -1693,17 +1701,11 @@ G 2020-094
 geändert
 
 G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-umbenannt
-
-G 2020-094
 
 18
 Element
+§ A3-1 Abs. 1, Tabelle,
+"Sekundarstufe II EFZ"
 § A3-1 Abs. 1, Tabelle,
 "Sekundarstufe II EFZ" /
 "jährlicher Bedarf
@@ -1760,10 +1762,6 @@ Bedarf Abschlüsse"
 "Sekundarstufe II EFZ" /
 "jährlicher Bedarf
 Abschlüsse"
-§ A3-1 Abs. 2, Tabelle,
-"Sekundarstufe II EFZ" /
-"jährlicher Bedarf
-Abschlüsse"
 
 Nr. 867a
 Beschlussdatum
@@ -1773,51 +1771,11 @@ Inkrafttreten
 01.01.2021
 
 Änderung
-geändert
+umbenannt
 
 Fundstelle G
 G 2020-094
 
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-geändert
-
-G 2020-094
-
-12.12.2023
-
-01.01.2024
-
-geändert
-
-G 2023-100
-
-27.11.2020
-
-01.01.2021
-
-umbenannt
-
-G 2020-094
-
 27.11.2020
 
 01.01.2021
@@ -1929,9 +1887,53 @@ G 2020-094
 geändert
 
 G 2023-100
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+G 2023-100
+
+27.11.2020
+
+01.01.2021
+
+umbenannt
+
+G 2020-094
+
+27.11.2020
+
+01.01.2021
+
+geändert
+
+G 2020-094
 
 Nr. 867a
 Element
+§ A3-1 Abs. 2, Tabelle,
+"Sekundarstufe II EFZ" /
+"jährlicher Bedarf
+Abschlüsse"
 § A3-1 Abs. 2, Tabelle,
 "Sekundarstufe II EFZ" /
 "Ausbildungsjahre bis
@@ -1972,6 +1974,14 @@ Inkrafttreten
 geändert
 
 Fundstelle G
+G 2023-100
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
 G 2023-100
 
 27.11.2020
@@ -3216,6 +3226,8 @@ Beschlussdatum
 04.06.2024
 04.06.2024
 04.06.2024
+29.10.2024
+29.10.2024
 
 Nr. 867a
 Inkrafttreten
@@ -3250,6 +3262,8 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2025
+01.01.2025
 
 Element
 § 5b
@@ -3283,6 +3297,8 @@ Element
 § 5j Abs. 1
 § 5j Abs. 2
 § 10
+§ 5h Abs. 3
+§ 9 Abs. 1
 
 Änderung
 Titel geändert
@@ -3316,6 +3332,8 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2024-027
@@ -3349,3 +3367,5 @@ G 2024-027
 G 2024-027
 G 2024-027
 G 2024-027
+G 2024-069
+G 2024-069
