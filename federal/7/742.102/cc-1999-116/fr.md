@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordonnance du 25 novembre 1998 sur les émoluments pour les transports publics (OEmol-TP)"
 short: "OEmol-TP"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-116-20200701-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-116-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance <br>sur les émoluments pour les transports publics
 
-(OEmol-TP)**[^1]**
+(OEmol-TP)[^1]
 
-du 25 novembre 1998 (Etat le 1<sup>er</sup> juillet 2020)
+du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -49,9 +49,9 @@ Est tenu d’acquitter un émolument celui qui sollicite une prestation au sens 
 
 <sup>2</sup> Les autorités des cantons et des communes sont exonérées d’émolument lorsqu’elles sollicitent une prestation en leur faveur. Elles sont néanmoins soumises à émolument lorsqu’elles requièrent une concession ou une autorisation fédérale ou lorsqu’elles donnent lieu à une prestation en qualité de titulaires d’une telle concession ou autorisation.
 
-<sup>3</sup> ...[^15]
+<sup>3</sup> …[^15]
 
-<sup>4</sup> ...[^16]
+<sup>4</sup> …[^16]
 
 ###### Art. 4 Émoluments[^17] et taxes[^18]
 
@@ -62,10 +62,10 @@ Aux termes de la présente ordonnance sont considérés comme:
   émoluments de surveillance:
   - 1. l’émolument d’approbation de plans: l’émolument pour l’examen et l’approbation de plans et de modifications de plans de constructions et d’installations, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires, de même que pour l’homologation d’éléments de construction, d’installations, de véhicules ou de parties de ceux-ci,
   - 2. l’émolument d’autorisation d’exploiter: l’émolument pour l’essai, la réception, l’octroi et la modification de l’autorisation d’exploiter des constructions, des installations et des véhicules, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires; de même que pour l’autorisation d’exploiter des véhicules transformés ou repris d’autres entreprises,
-  - 3.[^20] ...
+  - 3.[^20] …
   - 4.[^21] l’émolument pour les contrôles des véhicules: l’émolument pour les contrôles, contrôles subséquents et inspections, effectués régulièrement, de nature technique ou portant sur l’exploitation des véhicules des entreprises concessionnaires d’automobiles et de trolleybus;
 - c.[^22] émoluments administratifs particuliers: les autres émoluments pour les procédures administratives ainsi que pour les autres prestations de services et décisions dans le domaine des concessions, de l’approbation, de la surveillance ou d’autres activités administratives, notamment les réclamations écrites faisant suite aux anomalies constatées lors d’audits, les examens, les expertises, les enquêtes sur les accidents, les conseils d’une certaine envergure et la consultation des dossiers;
-- d.[^23] ...
+- d.[^23] …
 - e.[^24] taxe de régale: la taxe pour le droit, octroyé ou renouvelé par une concession ou une autorisation, de transporter des personnes régulièrement et à titre professionnel.
 
 ###### Art. 5[^25]
@@ -181,7 +181,9 @@ La taxe est échue:[^41]
 
 ###### Art. 19[^47] Taxes de régale
 
-<sup>1</sup> La taxe de régale est perçue pour l’octroi et le renouvellement d’une concession ou d’une autorisation. Elle s’élève, par année de validité de la concession ou de l’autorisation,
+<sup>1</sup>
+
+La taxe de régale est perçue pour l’octroi et le renouvellement d’une concession ou d’une autorisation. Elle s’élève, par année de validité de la concession ou de l’autorisation:
 
 - a. pour les transports à câbles, à 20 francs pour une capacité de transport de 100 personnes par heure et par direction;
 - b. à un forfait de 500 francs pour le trafic international routier des voyageurs sur de longues distances;
@@ -232,13 +234,13 @@ Aucune taxe de régale n’est perçue pour l’octroi ni pour le renouvellement
 
 |  | Francs |
 |---|---|
-| a.[^58] ... |  |
+| a.[^58] … |  |
 | b.[^59] première délivrance du permis | 150 |
 | c. modification ou renouvellement du permis | 100 |
 
 <sup>1bis</sup> Un émolument fixé en fonction du temps consacré est perçu pour l’admission d’une catégorie spéciale.[^60]
 
-<sup>2</sup> ...[^61]
+<sup>2</sup> …[^61]
 
 <sup>3</sup> Une participation équitable aux frais est demandée pour la formation d’experts d’examen organisée par l’OFT ou à sa demande.
 
@@ -260,7 +262,7 @@ L’émolument d’autorisation d’exploiter est fixé en fonction du temps con
 
 <sup>1</sup> L’émolument d’examen et d’approbation des cahiers des charges, des croquis de véhicules ou des plans des installations de sécurité visés à l’art. 18*w*, al. 2, LCdF est calculé en fonction du temps investi, mais s’élève à 400 francs au moins.[^70]
 
-<sup>2</sup> ...[^71]
+<sup>2</sup> …[^71]
 
 <sup>3</sup> L’émolument pour l’homologation de série visée à l’art. 7 OCF[^72] est calculé en fonction du temps consacré.[^73]
 
@@ -453,23 +455,21 @@ Si une prestation spéciale relative à des nuisances à l’environnement caus�
 
 L’émolument pour la consultation de l’OFT avant l’autorisation d’une installation annexe, conformément à l’art. 18*m*, al. 2, LCdF[^107], est calculé en fonction du temps consacré. Il s’élève à 500 francs au moins et à 10 000 francs au plus.
 
-###### Art. 42[^108] Contrôle des comptes
+###### Art. 42[^108]
 
-Pour le contrôle et l’approbation des comptes et des bilans selon l’art. 37 LTV[^109], les émoluments se calculent en fonction du temps consacré.
+###### Art. 43[^109] Litiges selon l’art. 40 LCdF
 
-###### Art. 43[^110] Litiges selon l’art. 40 LCdF
+Dans les litiges visés à l’art. 40 LCdF, les frais et l’obligation de verser des indemnités sont régis par l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^110].
 
-Dans les litiges visés à l’art. 40 LCdF, les frais et l’obligation de verser des indemnités sont régis par l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^111].
-
-###### Art. 44[^112] Voies de raccordement
+###### Art. 44[^111] Voies de raccordement
 
 <sup>1</sup> L’émolument dû par le requérant pour l’évaluation du point de vue de la technique ferroviaire dans le cadre de l’autorisation de construire des voies de raccordement est fixé en fonction du temps consacré. Il s’élève à 500 francs au moins et à 10 000 francs au plus.
 
 <sup>2</sup> L’émolument pour la délivrance de l’autorisation d’exploiter et l’émolument pour l’approbation des prescriptions d’exploitation sont tous deux compris entre 300 et 5000 francs.
 
-###### Art. 45[^113] Prise en charge des frais administratifs par le bénéficiaire du cautionnement de la Confédération, prime de risque[^114]
+###### Art. 45[^112] Prise en charge des frais administratifs par le bénéficiaire du cautionnement de la Confédération, prime de risque[^113]
 
-<sup>1</sup> Les coûts liés à la vérification des risques et à la surveillance de la solvabilité du bénéficiaire du cautionnement de la Confédération visé à l’art. 31, al. 1, LTV ainsi que le risque de perte encouru par la Confédération sont couverts par un émolument.[^115]
+<sup>1</sup> Les coûts liés à la vérification des risques et à la surveillance de la solvabilité du bénéficiaire du cautionnement de la Confédération visé à l’art. 31, al. 1, LTV ainsi que le risque de perte encouru par la Confédération sont couverts par un émolument.[^114]
 
 <sup>2</sup> L’émolument est perçu lors de la conclusion du contrat apportant une garantie fédérale et pour toute la durée de la dette.
 
@@ -485,7 +485,7 @@ Dans les litiges visés à l’art. 40 LCdF, les frais et l’obligation de vers
 
 <sup>4</sup> Pour des extraits du registre des gages, des légalisations et des prestations analogues, il est perçu un émolument compris entre 100 et 300 francs.
 
-###### Art. 47[^116] Réclamations, expertises et conseils d’une certaine envergure
+###### Art. 47[^115] Réclamations, expertises et conseils d’une certaine envergure
 
 <sup>1</sup> Pour les réclamations écrites faisant suite aux anomalies constatées lors d’audits, d’inspections ou de contrôles d’exploitation, ainsi que pour les expertises, les examens, les enquêtes et les conseils d’une certaine envergure, des émoluments sont perçus en fonction du temps consacré. L’ampleur et l’importance de la prestation, les connaissances nécessaires, ainsi que l’intérêt et les avantages de l’assujetti sont aussi pris en considération.
 
@@ -516,11 +516,11 @@ Annexe
 
 # Abrogation et modification du droit en vigueur
 
-## 1. L’ordonnance du 1<sup>er</sup> juillet 1987 sur les émoluments de l’OFT[^117] est abrogée.
+## 1. L’ordonnance du 1<sup>er</sup> juillet 1987 sur les émoluments de l’OFT[^116] est abrogée.
 
 ## 2. à 7.
 
-...[^118]
+…[^117]
 
 [^1]: Nouvelle teneur selon le ch. I 2 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
 [^2]: RS 742.101
@@ -629,14 +629,13 @@ Annexe
 [^105]: Abrogé par le ch. I de l’O du 28 fév. 2007, avec effet au 15 mars 2007 (RO 2007 617).
 [^106]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5197).
 [^107]: RS 742.101
-[^108]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011 (RO 2011 4509).
-[^109]: RS 745.1
-[^110]: Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001 (RO 2001 1081).
-[^111]: RS 172.041.0
-[^112]: Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
-[^113]: Nouvelle teneur selon ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011 (RO 2011 4509).
+[^108]: Abrogé par l’annexe 4 ch. II 1 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, avec effet au 1er janv. 2025 (RO 2024 609).
+[^109]: Nouvelle teneur selon le ch. I de l’O du 16 mars 2001, en vigueur depuis le 1er avr. 2001 (RO 2001 1081).
+[^110]: RS 172.041.0
+[^111]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^112]: Nouvelle teneur selon ch. I de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011 (RO 2011 4509).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5197).
 [^114]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5197).
 [^115]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5197).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5197).
-[^117]: [RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art. 55 al. 3]
-[^118]: Les mod. peuvent être consultées au RO 1999 754.
+[^116]: [RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art. 55 al. 3]
+[^117]: Les mod. peuvent être consultées au RO 1999 754.

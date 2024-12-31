@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordinanza del 25 novembre 1998 sugli emolumenti per i trasporti pubblici (OEm-TP)"
 short: "OEm-TP"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20200701/it/xml/fedlex-data-admin-ch-eli-cc-1999-116-20200701-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-116-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sugli emolumenti per i trasporti pubblici
 
 (OEm-TP)[^1]
 
-del 25 novembre 1998 (Stato 1° luglio 2020)
+del 25 novembre 1998 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -407,6 +407,8 @@ L’emolumento per il riconoscimento di periti nel settore della navigazione è 
 
 ###### Art. 35[^100]
 
+<sup>1</sup>
+
 L’UFT riscuote emolumenti calcolati in funzione del tempo impiegato nel settore degli impianti di trasporto a fune per:
 
 - a. le decisioni;
@@ -453,9 +455,7 @@ Se una prestazione speciale in relazione con l’inquinamento prodotto dalla cos
 
 L’emolumento per l’audizione dell’UFT prima dell’autorizzazione di un impianto accessorio di cui all’articolo 18*m* capoverso 2 Lferr[^108] è calcolato in funzione del tempo impiegato. Esso ammonta almeno a 500 e al massimo a 10 000 franchi.
 
-###### Art. 42[^109] Verifica dei conti
-
-Per la verifica e l’approvazione dei conti e dei bilanci secondo l’articolo 37 LTV sono riscossi emolumenti in funzione del tempo impiegato.
+###### Art. 42[^109]
 
 ###### Art. 43[^110] Controversie secondo l’articolo 40 LFerr
 
@@ -628,7 +628,7 @@ Allegato
 [^106]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1643).
 [^107]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5197).
 [^108]: RS 742.101
-[^109]: Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4509).
+[^109]: Abrogato dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
 [^110]: Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° apr. 2001 (RU 2001 1081).
 [^111]: RS 172.041.0
 [^112]: Nuovo testo giusta l’all. n. II 4 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
