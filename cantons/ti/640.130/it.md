@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.130"
 title: "Regolamento sulle procedure elettroniche in ambito fiscale"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233591/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249444/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34480"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulle procedure elettroniche in ambito fiscale
 (RPEAF)
-del 29 novembre 2023 (stato 1° gennaio 2024)
+del 29 novembre 2023 (stato 1° gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l’articolo 185a della legge tributaria del 21 giugno 1994 (LT),
@@ -41,6 +41,11 @@ dell’ordinanza sulla comunicazione per via elettronica nell’ambito di proced
 nonché di procedure d’esecuzione e fallimento del 18 giugno 2010 (OCE-PCPE).
 Capitolo secondo
 Comunicazione elettronica di dati con l’autorità fiscale
+Proroga per l’inoltro della dichiarazione fiscale
+(art. 192 cpv. 1 in relazione con l’art. 198 cpv. 2 e 2bis LT)
+Art. 2a1 La prima richiesta di proroga del termine per l’inoltro della dichiarazione fiscale è da
+inoltrare in formato elettronico. Eventuali successive proroghe sono concesse solo in casi
+eccezionali, se motivate e debitamente comprovate, previa richiesta in forma cartacea.
 Trasmissione elettronica tramite appositi applicativi
 1Per la trasmissione elettronica dei dati ai sensi dell’articolo 120 capoverso 1 lettera d,
 Art. 3
@@ -58,28 +63,26 @@ firma elettronica del 18 marzo 2016 (FiEle). Restano riservate le procedure indi
 2Se manca la firma elettronica, l’autorità concede alla parte un termine per la correzione. La parte
 può ritrasmettere gli atti scritti muniti della firma elettronica qualificata oppure inviarli per posta firmati
 a mano.
+1
+
+Art. introdotto dal R 6.11.2024; in vigore dal 1.1.2025 - BU 2024, 261.
+1
+
+640.130
 3I metodi ammessi per la trasmissione elettronica di dati e documenti all’autorità sono pubblicati nel
 sito internet della Divisione delle contribuzioni.
+
 Ammissibilità della comunicazione per via elettronica
 Art. 5
 La Divisione delle contribuzioni pubblica nel suo sito internet:
 a) gli indirizzi elettronici;
 b) gli indirizzi ammessi per la trasmissione di dati e documenti per via elettronica all’autorità e
 viceversa; resta riservato l’articolo 9;
-1
-
-640.130
-c)
-d)
-e)
-f)
-
-i canali di comunicazione autorizzati;
-i formati di dati autorizzati per la comunicazione;
-i singoli tipi di atti da trasmettere, oltre che per via elettronica, anche su carta;
-l’indirizzo al quale figurano i certificati muniti di chiavi crittografiche pubbliche che devono
+c) i canali di comunicazione autorizzati;
+d) i formati di dati autorizzati per la comunicazione;
+e) i singoli tipi di atti da trasmettere, oltre che per via elettronica, anche su carta;
+f) l’indirizzo al quale figurano i certificati muniti di chiavi crittografiche pubbliche che devono
 essere utilizzati per la verifica della firma elettronica dell’autorità.
-
 Formato
 1I contribuenti e/o i terzi legittimati trasmettono i loro atti scritti e gli allegati nel formato
 Art. 6
@@ -126,6 +129,10 @@ Art. 11
 Se l’autorità trasmette la decisione o la comunicazione a una casella di posta elettronica
 del destinatario, installata previa identificazione del titolare su una piattaforma di trasmissione
 riconosciuta, il momento determinante per la notificazione è quello in cui la piattaforma di
+
+2
+
+640.130
 trasmissione rilascia la ricevuta che attesta il ricevimento dell’atto scritto da parte dell’autorità
 (ricevuta di consegna).
 Entrata in vigore
@@ -133,4 +140,4 @@ Art. 12
 Il presente regolamento entra in vigore il 1° gennaio 2024.
 Pubblicato nel BU 2023, 322.
 
-2
+3
