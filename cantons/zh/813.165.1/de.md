@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur"
 lang: "de"
-version: "2023-11-01"
-source: "https://www.lexfind.ch/tolv/232682/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -16,21 +16,23 @@ VVO TO KSW
 Vollzugsverordnung
 zur Taxordnung des Kantonsspitals Winterthur
 (VVO TO KSW)
-(vom 7. Juli 2023)1, 2
+(vom 22. August 2024)1, 2
 Die Geschäftsleitung des Kantonsspitals Winterthur,
-gestützt auf § 11 Ziff. 6 der Taxordnung über Leistungen und Gebühren
-des Kantonsspital Winterthur vom 7. Juli 2023 (TO KSW)3,
+gestützt auf § 11 Abs. 6 der Taxordnung über Leistungen und Gebühren
+des Kantonsspitals Winterthur vom 7. Juli 2023 (TO KSW)3,
 beschliesst:
 § 1. Für ambulante Selbstzahlerinnen und Selbstzahler gemäss § 14 Tarife und Preise
 für ambulante
 TO KSW gelten die folgenden Taxpunktwerte:
 Leistungen
 
-ArzneiStillErgo- Logo- Ernährung-/ Stoma- NeuroÄrztliche Spital- Labor PhysioZahntherapie therapie pädie
-Diabetes- beratung psycho- beratung/ mittelliste arztleisleisLeistungen
-logie Hebammen mit Tarif tungen
+Ärztliche Spital- Labor PhysioErgo- Logo- Ernährung-/ Stoma- Psychologi- NeuroStill- Arznei- ZahnLeisleistherapie therapie pädie
+Diabetes- beratung sche Psycho- psycho- beratung/ mittelliste arztleistungen tungen
 beratung
-(TARMED) tungen
+therapie
+logie Hebammen mit Tarif tungen
+
+1.50 1.50 1.50
 
 1.50
 
@@ -38,18 +40,15 @@ beratung
 
 1.50
 
-1.50 1.50
+1.50
+
+3.87
 
 1.50
 
 1.50
 
-1.50
-
-1.50
-
-1.50
-
+1.50 4.67/
 1.50
 
 § 2. Für akutsomatische stationäre Selbstzahlerinnen und Selbst- Tarife und Preise
@@ -72,7 +71,7 @@ Patientinnen und Patienten
 auf der privaten Abteilung
 
 Schweizerische Patientinnen und Patienten
-sowie Patientinnen und Patienten mit Wohnsitz im Ausland
+(gemäss § 5 Abs. 1 lit. a und b TO KSW)
 SwissDRG-Pauschale
 (Baserate für Kostengewicht 1.0) für
 Erwachsene und Kinder1
@@ -117,47 +116,47 @@ Basis ist die bei Austritt geltende SwissDRG-Version. Zusätzlich sind weitere K
 2
 Beim Übertritt in die halbprivate oder private Abteilung wird der höhere Preis vom Übertrittstag an verrechnet.
 
-1. 1. 24 - 123
+1. 1. 25 - 127
 
 1
 
 813.165.1
-Tarife und Preise
-für nicht somatische stationäre
-Leistungen
-
-VVO TO KSW
-
-§ 3. Für nicht somatische stationäre Selbstzahlerinnen und Selbstzahler gemäss § 14 TO KSW gelten die folgenden Preise:
-
 Spitalleistungen
 allgemeine Abteilung,
 halbprivate und private Abteilung
 
-Schweizerische Patientinnen und Patienten
-sowie Patientinnen und Patienten mit Wohnsitz im Ausland
-TARPSY-Pauschale
-Zusatzpreise halbprivate/private Abteilung
-(Baserate für Kosten- Nachtpauschale Nachtpauschale Pauschale für ärztliche
-gewicht 1.0) für
-Klinische
-Mehrleistungen
-Hotellerie &
+VVO TO KSW
+Patientinnen und Patienten mit Wohnsitz im Ausland
+(gemäss § 5 Abs. 1 lit. b und c TO KSW)
+
+SwissDRG-Pauschale
+(Baserate für Kostengewicht 1.0) für
 Erwachsene und Kinder1
-Leistungen2
-(Basispreis für
+
+Akutsomatik
+Patientinnen und Patienten
+auf allen akutsomatischen
+Abteilungen
+Patientinnen und Patienten
+auf der halbprivaten Abteilung
+Patientinnen und Patienten
+auf der privaten Abteilung
+
+Zusatzpreise halbprivate/private Abteilung
+Nachtpauschale
+Hotellerie &
 Komfort 2
+
+Nachtpauschale
+Klinische
+Leistungen2
+
+Pauschale für ärztliche
+Mehrleistungen
+(Basispreis für
 Kostengewicht 1.0)
 
-Psychiatrie
-Psychiatrische Abteilung Kinderklinik (TARPSY-Pauschale)
-Patientinnen und Patienten auf
-der halbprivaten Abteilung
-Patientinnen und Patienten auf
-der privaten Abteilung
-
-840
-840
+14 500
 
 445
 
@@ -165,13 +164,60 @@ der privaten Abteilung
 
 6 080
 
-840
+14 500
 
 529
 
 560
 
 7 305
+
+14 500
+
+Die Preise sind in Franken.
+1
+SwissDRG ist die Abkürzung für «Swiss Diagnosis Related Group» bzw. «diagnosebezogene (Fall-)Gruppe». Bei einer
+DRG-Vergütung wird jeder Aufenthalt in einem Spital einer diagnosebezogenen Fallgruppe zugeteilt. Jede DRG-Fallgruppe hat ein Kostengewicht, das mit dem erwähnten Basispreis multipliziert den Rechnungsbetrag ergibt.
+Basis ist die bei Austritt geltende SwissDRG-Version. Zusätzlich sind weitere Kosten für bestimmte hochteure Medikamente, Blutprodukte, Implantate und kostenintensive Behandlungen wie Hämo- und Peritonealdialysen möglich.
+2
+Beim Übertritt in die halbprivate oder private Abteilung wird der höhere Preis vom Übertrittstag an verrechnet.
+
+Tarife und Preise
+für nicht somatische stationäre
+Leistungen
+
+§ 3. Für nicht somatische stationäre Selbstzahlerinnen und Selbstzahler gemäss § 14 TO KSW gelten die folgenden Preise:
+
+Spitalleistungen
+allgemeine Abteilung,
+halbprivate und private Abteilung
+
+Psychiatrie
+Psychiatrische Abteilung Kinderklinik
+(TARPSY-Pauschale)
+Patientinnen und Patienten
+auf der halbprivaten Abteilung
+Patientinnen und Patienten
+auf der privaten Abteilung
+
+Schweizerische Patientinnen und Patienten
+sowie Patientinnen und Patienten mit Wohnsitz im Ausland
+TARPSY-Pauschale (Baserate
+für Kostengewicht 1.0)
+für Erwachsene und Kinder1
+
+Zusatzpreise halbprivate/
+private Abteilung,
+Tagespauschale für Mehrleistungen
+
+840
+840
+
+295
+
+840
+
+295
 
 Die Preise sind in Franken.
 1
@@ -180,13 +226,18 @@ SwissDRG (Kostengewicht der psychiatrischen Kostengruppe [PCG] multipliziert mit
 2
 Beim Übertritt in die halbprivate oder private Abteilung wird der höhere Preis vom Übertrittstag an verrechnet.
 
+2
+
+813.165.1
+
+VVO TO KSW
 Wartepatientinnen und -patienten
 allgemeine Abteilung,
 halbprivate und private Abteilung
 
-Nachsorge indiziert (Hotellerie /
+Nachsorge indiziert (Hotellerie/
 Betreuung)1
-Nachsorge nicht indiziert (Hotellerie / Betreuung und Pflege)2
+Nachsorge nicht indiziert (Hotellerie/Betreuung und Pflege)2
 
 Schweizerische Patientinnen und Patienten
 sowie Patientinnen und Patienten mit Wohnsitz im Ausland
@@ -218,9 +269,6 @@ Sozial indizierte
 Kindesschutzhospitalisation
 
 Aufenthalt aus Schutzbedürftigkeit
-Die Preise sind in Franken pro Tag.
-
-2
 
 Patientinnen und Patienten mit
 Wohnsitz in der Stadt Winterthur
@@ -232,13 +280,20 @@ und Patienten
 
 635
 
+Die Preise sind in Franken pro Tag.
+
+1. 1. 25 - 127
+
+3
+
 813.165.1
+Preise für weitere Leistungen
 
 VVO TO KSW
 
-§ 4. Für weitere Leistungen gemäss § 15 TO KSW gelten die fol- Preise für weitere Leistungen
-genden Preise:
+§ 4. Für weitere Leistungen gemäss § 15 TO KSW gelten die folgenden Preise:
 Spitalleistungen
+
 Thema
 
 Beschreibung
@@ -251,15 +306,15 @@ Fachbereiche
 Leistungen für
 Begleitpersonen
 
-Prothesen
-
-1. 1. 24 - 123
+4
 
 Preis
 
 Preise zu individuellen Kurs-,
-Beratungs- und Therapieangeboten der Kliniken und
-Fachbereiche gemäss Webseite des KSW oder Offerte
+Beratungs-, Behandlungs- und
+Therapieangeboten der Kliniken
+und Fachbereiche gemäss
+Webseite des KSW oder Offerte
 Betreuung eines Begleitkindes durch KSW-Personal (inkl. Übernachtung mit Bettbenützung)
 
 Fr. 310 pro Tag
@@ -284,11 +339,11 @@ Betreuung einer dementen Begleitperson
 Fr. 310 pro Tag
 (inkl. Nacht)
 
-Familiensuite
+Familienzimmer
 (1 Begleitperson und 1 Geschwisterkind):
-– allgemein versichert
-– halbprivat versichert
-– privat versichert
+– allgemeine Liegeklasse
+– halbprivate Liegeklasse
+– private Liegeklasse
 – Aufpreis für 2. Geschwisterkind
 
 Fr. 300 pro Nacht
@@ -296,32 +351,60 @@ Fr. 150 pro Nacht
 Fr. 50 pro Nacht
 Fr. 50 pro Nacht
 
+Suiten Zuschlag (inkl. 1 erwachsene Begleitperson und 1 Kind bis 12 Jahre)
+– halbprivate Liegeklasse
+– private Liegeklasse
+– weitere Begleitpersonen
+– zusätzlich bei kompletter Nutzung Stationsbereich Ost
+– Sicherheitspersonal
+
+Fr. 3094 pro Nacht
+Fr. 3011 pro Nacht
+Fr. 150 pro Nacht
+Fr. 3000 pro Nacht
+
 Frühstück
 Frühstück Kinderklinik
 Frühstück koscher
 
-Fr. 10 pro Essen
-Fr. 7.50 pro Essen
-Fr. 8.50 pro Essen
+Fr. 10.50 pro Essen
+Fr. 8 pro Essen
+Fr. 9 pro Essen
 
 Mittagessen
 Mittagessen Kinderklinik
 
-Fr. 20 pro Essen
-Fr. 15 pro Essen
+Fr. 21 pro Essen
+Fr. 16 pro Essen
 
 Abendessen
 Abendessen Kinderklinik
 
-Fr. 15 pro Essen
-Fr. 12.50 pro Essen
+Fr. 17 pro Essen
+Fr. 14.50 pro Essen
 
 Warme Mahlzeit koscher
 
 Preis gemäss Bestellzettel
 
-Prothesen, soweit es sich nicht um Implantate
-handelt, Materialien und andere Instrumente
+Fr. 50 pro Stunde
+
+813.165.1
+
+VVO TO KSW
+3
+
+Spitalleistungen
+Thema
+
+Beschreibung
+
+Preis
+
+Materialien
+
+Materialien, Prothesen, soweit es sich nicht
+um Implantate handelt, und andere Instrumente
 oder Gegenstände, die der Patientin oder dem
 Patienten mitgegeben werden
 
@@ -331,19 +414,6 @@ von bis zu 20%, soweit nicht
 bereits durch die Pauschale
 bzw. die Entschädigung für
 die Basisleistung abgegolten
-
-3
-
-813.165.1
-
-VVO TO KSW
-
-Spitalleistungen
-Thema
-
-Beschreibung
-
-Preis
 
 Arzneimittel
 
@@ -362,6 +432,14 @@ Transporte zum KSW und weg vom KSW durch
 Dritte, wie Rettungsdienst, Taxi, Schweizerisches Rotes Kreuz usw.
 
 Rechnungsbetrag des Dritten
+
+Transportbegleitung
+
+Begleitung eines Transports durch Fachpersonen
+
+gemäss Stundenansatz
+pro Berufsgruppe Stunde
+und Person
 
 Klinikschule
 
@@ -384,7 +462,8 @@ und Gutachten
 soweit nicht in den Versicherungsleistungen
 enthalten
 
-nach TARMED oder den vereinbarten oder empfohlenen
+nach der jeweils gültigen
+Tarifstruktur oder den vereinbarten oder empfohlenen
 marktüblichen Ansätzen
 
 Todesfallkosten
@@ -393,6 +472,18 @@ Kosten im Zusammenhang mit einem Todesfall
 
 nach Aufwand
 
+1. 1. 25 - 127
+
+Fr. 120
+Fr. 240
+
+5
+
+813.165.1
+
+VVO TO KSW
+
+Administrations-/Verwaltungsleistungen
 Thema
 
 Beschreibung
@@ -401,13 +492,39 @@ Preis
 
 versäumte,
 unentschuldigte
-Konsultationen
+Termine
 
-nicht wahrgenommene Termine, die nicht mindestens 24 Stunden im Voraus abgesagt wurden
+nicht wahrgenommene Termine, die nicht
+mindestens 24 Stunden im Voraus abgesagt
+werden
 
 Fr. 30 bis Fr. 150, zuzüglich
 Kosten von Substanzen,
 die nicht wiederverwendet
+werden können
+
+Abmeldung von
+Behandlungen/
+Operationen unter
+24 Stunden
+
+Behandlungs- bzw. Operationstermine, die nicht
+mindestens 24 Stunden im Voraus abgesagt
+werden
+
+Fr. 350, zuzüglich Kosten von
+Substanzen, die nicht wieder
+verwendet werden können
+
+Nichterscheinen zu
+geplanten Behandlungen/Operationen
+
+nicht wahrgenommene Behandlungs- bzw.
+Operationstermine
+
+Fr. 500 bis Fr. 2000, zuzüglich
+Kosten von Substanzen,
+die nicht wieder verwendet
 werden können
 
 Mahnungen und
@@ -432,18 +549,6 @@ Patientinnen und Patienten hinzugezogen werden
 Fr. 60 bis Fr. 120 pro Stunde,
 zuzüglich Sachkosten
 
-Fr. 120
-Fr. 240
-
-Administrations-/Verwaltungsleistungen
-
-4
-
-813.165.1
-
-VVO TO KSW
-
-Weitere Leistungen
 Thema
 
 Beschreibung
@@ -465,12 +570,13 @@ die Patientin oder der Patient beschädigt hat
 Fr. 60 bis Fr. 500 pro Stunde,
 zuzüglich Sachkosten
 
+Weitere Leistungen
+
 1
 
-OS 78, 406; Begründung siehe ABl 2023-09-01. Vom Spitalrat genehmigt am
-7. Juli 2023.
-2 Inkrafttreten: 1. November 2023.
+OS 79, 432; Begründung siehe ABl 2024-10-11. Vom Spitalrat genehmigt am
+22. August 2024.
+2 Inkrafttreten: 1. Januar 2025.
 3 LS 813.165.
-1. 1. 24 - 123
 
-5
+6
