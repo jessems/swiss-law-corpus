@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238211/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Januar 2024)
+vom 7. Dezember 1951 (Stand 1. Januar 2025)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -180,7 +180,7 @@ f) Begräbniswesen;
 g) Bürgerrecht und Zivilstand;
 gbis) Pflegekinderwesen;
 gter) Einrichtungen für Menschen mit Behinderung (ohne Sonderschulen);
-gquater)Betagten- und Pflegeheime;
+gquater)* …
 1
 
 2
@@ -196,10 +196,13 @@ SR 221.214.1; sGS 556.11.
 141.3
 gquinquies) gemischte Einrichtungen nach dem Sozialhilfegesetz;
 gsexies)* Adoption und Herkunftssuche;
-h) Sozialhilfe, soweit nicht andere Departemente zuständig sind;
+h)* Sozialhilfe, soweit nicht andere Departemente zuständig sind, sowie die
+soziale Sicherung der Bevölkerung, namentlich von Familien, Kindern, Jugendlichen, Alleinstehenden, Betagten und Behinderten;
 i) Sozialversicherungen, soweit nicht andere Departemente zuständig sind;
 ibis) Gleichstellung von Mann und Frau;
 iter) Integrationsförderung;
+j)* Verhütung und Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt
+sowie Menschenhandel;
 k) Staats- und Stiftsarchiv sowie Bibliotheken;
 l)* Kulturförderung und Kulturerbe einschliesslich Denkmalpflege und Archäologie;
 lbis) Lotteriefonds-Beitragswesen;
@@ -230,8 +233,11 @@ h) Förderung von Turnen, Sport und Vorunterricht.
 
 Art. 23bis*
 
+4
+
 …
 
+141.3
 Art. 24*
 
 Finanzdepartement
@@ -240,11 +246,6 @@ In den Geschäftskreis des Finanzdepartementes fallen:
 a) Leitung und Beaufsichtigung des Kassen- und Rechnungswesens der allgemeinen Staatsverwaltung und der Spezialverwaltungen;
 b) Erhebung der Staatseinkünfte, soweit sie nicht andern Departementen übertragen ist;
 c) Steuern;
-1
-
-4
-
-141.3
 d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde und der Spezialverwaltungen sowie der Staatsschulden;
 e) Salzverwaltung, Stempelverwaltung;
 f)* Durchführung der Grundstückschätzung;
@@ -259,6 +260,8 @@ n)* öffentliches Beschaffungswesen;
 o)* Versicherungs- und Riskmanagement;
 p)* Dienst für Informatikplanung;
 q)* Public Corporate Governance.
+1
+
 Im Bereich des Versicherungs- und Riskmanagements trifft das Finanzdepartement Entscheide im Zusammenhang mit der Risikobewirtschaftung von versicherbaren Sach-, Personen- und Vermögensschäden, welche die Staatsverwaltung
 betreffen. Vorbehalten bleiben die Zuständigkeiten nach der Finanzhaushaltsverordnung vom 17. Dezember 19965.*
 2
@@ -277,12 +280,6 @@ c) Wasserpolizei, Flusskorrektionen und Wildbachverbauungen;
 d) Wasserrecht;
 dbis) Umweltschutz, einschliesslich Gewässerschutz;
 dter)* Energierecht;
-e)* Immobilienmanagement;
-f)* Eisenbahnen, Seilbahnen und Skilifte, Gewässernutzungsanlagen (Konzessionen, Bauvorlagen usw.);
-g) Verwaltung des Strandbodens an den Seeufern;
-h) Bau und Unterhalt von Schifffahrtsanlagen;
-i) Badanstalten in Bad Ragaz und Pfäfers;
-k) Bergbau;
 1
 
 5
@@ -292,6 +289,12 @@ sGS 831.1.
 5
 
 141.3
+e)* Immobilienmanagement;
+f)* Eisenbahnen, Seilbahnen und Skilifte, Gewässernutzungsanlagen (Konzessionen, Bauvorlagen usw.);
+g) Verwaltung des Strandbodens an den Seeufern;
+h) Bau und Unterhalt von Schifffahrtsanlagen;
+i) Badanstalten in Bad Ragaz und Pfäfers;
+k) Bergbau;
 l)* …
 m)* Enteignungen zugunsten des Kantons;
 n)* Energieversorgung und -nutzung;
@@ -326,21 +329,24 @@ g) Schifffahrt und Hafenverwaltung;
 h) …
 hbis) Entschädigungen und Genugtuung nach Opferhilfegesetz;
 hter) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
-i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
-Gefängnisse, Bewährungshilfe);
-k) …
-l)* kantonale Gebäudeversicherung und Feuerschutz.
 1
 
 6
 
 141.3
+i)
+
+Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
+Gefängnisse, Bewährungshilfe);
+k) …
+l)* kantonale Gebäudeversicherung und Feuerschutz.
 Art. 26bis*
 
 Gesundheitsdepartement
 
 In den Geschäftskreis des Gesundheitsdepartementes fallen:
 a) Spitäler, psychiatrische Kliniken und stationäre Einrichtungen der Suchthilfe;
+abis)* Einrichtungen der stationären Pflege, soweit sie nicht ausdrücklich dem Departement des Innern zugewiesen sind;
 b) Kantonsapotheke, Zentrum für Labormedizin;
 c) medizinische Berufe und andere Berufe der Gesundheitspflege;
 d) …
@@ -382,6 +388,9 @@ Art. 29*
 
 …
 
+7
+
+141.3
 Art. 30*
 
 …
@@ -394,9 +403,6 @@ Art. 32*
 
 …
 
-7
-
-141.3
 Art. 33*
 
 …
@@ -438,23 +444,19 @@ eter1)*die fachliche Verantwortung betreffend Rechtsetzung in den Bereichen:
 3. politische Rechte;
 4. Datenschutz auf eidgenössischer und kantonaler Ebene;
 equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
-equinquies)* die Wahrnehmung der Aufgaben im Bereich politische Planung und
-Controlling7;
-esexies)* die Geschäftsführung der Generalsekretäre-Konferenz8;
 1
 
 6
-7
-8
 
 8
 
 Insbesondere Art. 7d sowie Art. 32 ff. und 40 des Staatsverwaltungsgesetzes vom 16. Juni
 1994, sGS 140.1.
-Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
-Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
 
 141.3
+equinquies)* die Wahrnehmung der Aufgaben im Bereich politische Planung und
+Controlling7;
+esexies)* die Geschäftsführung der Generalsekretäre-Konferenz8;
 esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
 und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
 und internationalen Zusammenarbeit des Kantons;
@@ -499,7 +501,17 @@ Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewie
 
 Art. 37*
 
+7
+8
+
 …
+
+Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+
+9
+
+141.3
 
 IVbis. Gebühren der Regierung*
 Art. 37bis*
@@ -511,10 +523,6 @@ Gebühreneinzug
 Die Departemente und die Staatskanzlei ziehen die Gebühren der Regierung in
 ihrem jeweiligen Zuständigkeitsbereich ein.
 1
-
-9
-
-141.3
 
 V. Schlussbestimmungen*
 Art. 37ter*
@@ -578,13 +586,13 @@ Art. 22
 Art. 22
 Art. 22
 Art. 22, Abs. 1, a)
+Art. 22, Abs. 1, gquater)
 Art. 22, Abs. 1, gsexies)
+Art. 22, Abs. 1, h)
+Art. 22, Abs. 1, j)
 Art. 22, Abs. 1, l)
 Art. 23
 Art. 23bis
-Art. 23bis
-Art. 24
-Art. 24, Abs. 1, f)
 
 Änderungstyp
 Grunderlass
@@ -620,13 +628,13 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
 aufgehoben
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 GS 20, 74
@@ -662,13 +670,13 @@ GS 20, 74
 48–47
 48–38
 2014-045
+2024-009
 2018-017
+2024-009
+2025-003
 2019-048
 42–101
 7, 57
-33–1
-42–101
-2016-055
 
 Erlassdatum
 07.12.1951
@@ -704,13 +712,13 @@ Erlassdatum
 11.12.2012
 11.12.2012
 29.04.2014
+26.03.2024
 05.12.2017
+26.03.2024
+21.01.2025
 18.06.2019
 30.10.2007
 01.04.1970
-16.12.1997
-30.10.2007
-17.05.2016
 
 Vollzugsbeginn
 01.01.1952
@@ -746,18 +754,21 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.10.2014
+01.01.2025
 01.01.2018
+01.01.2025
+01.01.2025
 01.08.2019
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
 
 11
 
 141.3
 Bestimmung
+Art. 23bis
+Art. 24
+Art. 24, Abs. 1, f)
 Art. 24, Abs. 1, l)
 Art. 24, Abs. 1, n)
 Art. 24, Abs. 1, n)
@@ -785,6 +796,7 @@ Art. 26, Abs. 1, d)
 Art. 26, Abs. 1, l)
 Art. 26, Abs. 1, l)
 Art. 26bis
+Art. 26bis, Abs. 1, abis)
 Art. 27
 Art. 28
 Art. 29
@@ -797,14 +809,13 @@ Art. 34, Abs. 1
 Art. 35
 Art. 35, Abs. 1, ebis)
 Art. 35, Abs. 1, ebis)
-Art. 35, Abs. 1, eter1)
-Art. 35, Abs. 1, equinquies)
-Art. 35, Abs. 1, esexies)
-Art. 35, Abs. 1, esepties)
 
 12
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -832,24 +843,24 @@ geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+33–1
+42–101
+2016-055
 2017-023
 2021-009
 2021-068
@@ -861,6 +872,9 @@ nGS-Fundstelle
 2021-066
 
 Erlassdatum
+16.12.1997
+30.10.2007
+17.05.2016
 14.03.2017
 26.01.2021
 06.07.2021
@@ -872,6 +886,9 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.06.2016
 01.04.2017
 01.02.2021
 01.08.2021
@@ -900,6 +917,7 @@ keine Angabe
 2016-055
 2021-037
 46–95
+2024-009
 9, 881
 42–101
 32–38
@@ -912,10 +930,6 @@ keine Angabe
 44–100
 2020-099
 2023-069
-2023-069
-2020-099
-2020-099
-2020-099
 
 29.06.2021
 29.06.2021
@@ -935,6 +949,7 @@ keine Angabe
 17.05.2016
 27.04.2021
 21.06.2011
+26.03.2024
 17.12.1974
 30.10.2007
 05.05.1997
@@ -947,10 +962,6 @@ keine Angabe
 25.08.2009
 08.12.2020
 21.11.2023
-21.11.2023
-08.12.2020
-08.12.2020
-08.12.2020
 
 01.10.2021
 01.10.2021
@@ -970,6 +981,7 @@ keine Angabe
 01.06.2016
 01.01.2021
 keine Angabe
+01.01.2025
 keine Angabe
 keine Angabe
 keine Angabe
@@ -982,13 +994,13 @@ keine Angabe
 01.09.2009
 01.01.2021
 01.01.2024
-01.01.2024
-01.01.2021
-01.01.2021
-01.01.2021
 
 141.3
 Bestimmung
+Art. 35, Abs. 1, eter1)
+Art. 35, Abs. 1, equinquies)
+Art. 35, Abs. 1, esexies)
+Art. 35, Abs. 1, esepties)
 Art. 35, Abs. 1, f)
 Art. 35, Abs. 1, fbis)
 Art. 35, Abs. 1, fter)
@@ -1006,6 +1018,10 @@ Gliederungstitel 5.
 Art. 37ter
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -1023,6 +1039,10 @@ geändert
 eingefügt
 
 nGS-Fundstelle
+2023-069
+2020-099
+2020-099
+2020-099
 2020-099
 2017-054
 2020-099
@@ -1031,6 +1051,10 @@ nGS-Fundstelle
 2020-099
 
 Erlassdatum
+21.11.2023
+08.12.2020
+08.12.2020
+08.12.2020
 08.12.2020
 04.04.2017
 08.12.2020
@@ -1039,6 +1063,10 @@ Erlassdatum
 08.12.2020
 
 Vollzugsbeginn
+01.01.2024
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2018
 01.01.2021
@@ -1096,19 +1124,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
 7, 57
 9, 881
-32–38
-32–38
-32–38
-32–38
 32–38
 32–38
 32–38
@@ -1147,17 +1167,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1197,15 +1209,15 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
-Art. 17
-Art. 18
-Art. 19
-Art. 29
 
 13
 
 141.3
 Erlassdatum
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -1245,14 +1257,14 @@ Erlassdatum
 18.06.2019
 25.08.2020
 08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
 
 14
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1292,12 +1304,12 @@ keine Angabe
 01.08.2019
 01.11.2020
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 
 Bestimmung
+Art. 17
+Art. 18
+Art. 19
+Art. 29
 Art. 30
 Art. 31
 Art. 32
@@ -1337,10 +1349,6 @@ Art. 22, Abs. 1, gsexies)
 Art. 22, Abs. 1, l)
 Art. 21, Abs. 1, n)
 Art. 34, Abs. 1
-Art. 35, Abs. 1, ebis)
-Art. 35, Abs. 1, equinquies)
-Art. 35, Abs. 1, esexies)
-Art. 35, Abs. 1, esepties)
 
 Änderungstyp
 aufgehoben
@@ -1348,6 +1356,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1382,12 +1394,12 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+32–38
+32–38
+32–38
+32–38
 32–38
 32–38
 32–38
@@ -1409,8 +1421,8 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–47
 48–38
+48–47
 2014-045
 2014-045
 2016-033
@@ -1427,13 +1439,13 @@ nGS-Fundstelle
 2019-048
 2020-067
 2020-099
-2020-099
-2020-099
-2020-099
-2020-099
 
 141.3
 Erlassdatum
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
@@ -1442,8 +1454,16 @@ Vollzugsbeginn
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Bestimmung
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, equinquies)
+Art. 35, Abs. 1, esexies)
+Art. 35, Abs. 1, esepties)
 Art. 35, Abs. 1, f)
 Art. 35, Abs. 1, fter)
 Art. 36
@@ -1498,6 +1518,10 @@ Art. 25
 21.11.2023
 21.11.2023
 21.11.2023
+26.03.2024
+26.03.2024
+26.03.2024
+21.01.2025
 
 01.10.2021
 01.10.2021
@@ -1519,6 +1543,10 @@ Art. 25
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Art. 25, Abs. 1
 Art. 25, Abs. 1, a)
@@ -1540,8 +1568,16 @@ Gliederungstitel 4.1
 Art. 37bis
 Gliederungstitel 5.
 Art. 37ter
+Art. 22, Abs. 1, gquater)
+Art. 22, Abs. 1, h)
+Art. 26bis, Abs. 1, abis)
+Art. 22, Abs. 1, j)
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 Artikeltitel geändert
@@ -1573,9 +1609,17 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
+2020-099
+2020-099
+2020-099
+2020-099
 2020-099
 2020-099
 2020-099
@@ -1608,5 +1652,9 @@ nGS-Fundstelle
 2023-069
 2023-069
 2023-069
+2024-009
+2024-009
+2024-009
+2025-003
 
 15
