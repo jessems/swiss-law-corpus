@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/630/versions/3498/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/630/versions/4342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend die Erbschaftssteuern
 
 (EStG)
 
-vom 27.05.1908 (Stand 01.01.2020)
+vom 27.05.1908 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -120,7 +120,9 @@ beschliesst:
 
 <sup>1</sup> Die Erbschaftssteuern, einschliesslich der Bussen, fallen zu 70 Prozent an den Kanton und zu 30 Prozent an die Einwohnergemeinde, welche die Erbschaftssteuern veranlagt (§ 15 Abs. 1). \*
 
-<sup>2</sup> Es ist den Gemeinden freigestellt, von dem ihnen zufallenden Anteile einen Teil dem Schulfonds zuzuwenden.
+<sup>2</sup> Der am Monatsende bestehende Saldo der Steuerbeträge ist innert 15 Tagen an den Kanton zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festgelegter Zins erhoben. \*
+
+<sup>3</sup> Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Bezugsprovision. \*
 
 ###### § 13 \* …
 
@@ -184,6 +186,8 @@ G IX 50
 | § 11 Abs. 2 | 09.03.2009 | 01.01.2011 | aufgehoben | G 2009 321 |
 | § 12 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 12 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
+| § 12 Abs. 2 | 18.03.2024 | 01.01.2025 | geändert | G 2024-074 |
+| § 12 Abs. 3 | 18.03.2024 | 01.01.2025 | eingefügt | G 2024-074 |
 | § 13 | 15.05.1945 | 01.07.1945 | aufgehoben | G XIII 154 |
 | § 15 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 15 Abs. 1, a. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
@@ -219,6 +223,8 @@ G IX 50
 | 12.12.2016 | 01.01.2018 | § 15 Abs. 1, b. | geändert | G 2017-035 |
 | 12.12.2016 | 01.01.2018 | § 15 Abs. 1, c. | geändert | G 2017-035 |
 | 18.02.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-017 |
+| 18.03.2024 | 01.01.2025 | § 12 Abs. 2 | geändert | G 2024-074 |
+| 18.03.2024 | 01.01.2025 | § 12 Abs. 3 | eingefügt | G 2024-074 |
 
 [^1]: G III 231 und Z II 341
 [^2]: G VII 102
