@@ -4,8 +4,8 @@ sr: "912.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/46"
 title: "Ordinanza del 7 dicembre 1998 concernente il catasto della produzione agricola e la delimitazione di zone (Ordinanza sulle zone agricole)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1999-46-20180101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-46-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il catasto della produzione agricola<br>e la delimitazi
 
 (Ordinanza sulle zone agricole)
 
-del 7 dicembre 1998 (Stato 1° gennaio 2018)
+del 7 dicembre 1998 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -73,15 +73,28 @@ Per la delimitazione e la suddivisione della regione di montagna occorre tenere 
 
 <sup>2</sup> I limiti della regione d’estivazione sono determinati in base al modo di sfruttamento prima del 1999 e tenendo conto del modo di sfruttamento tradizionale.
 
+###### Art. 3a[^8] Scambio di superfici nel quadro di migliorie integrali
+
+<sup>1</sup> Nel quadro di migliorie integrali ai sensi dell’articolo 14 capoverso 1 lettera a dell’ordinanza del 2 novembre 2022[^9] sui miglioramenti strutturali (OMSt), i limiti di cui all’articolo 3 capoverso 2 possono essere rideterminati in seguito a uno scambio di superfici.
+
+<sup>2</sup>
+
+Le superfici nella regione d’estivazione possono essere scambiate con superfici nella regione di montagna o di pianura se:
+
+- a. la dimensione della superficie utilizzata a scopo agricolo rimane pressoché la stessa sia nella regione d’estivazione sia in quella di montagna o di pianura, anche se in casi eccezionali è consentito uno scarto di 4 are al massimo per miglioria integrale;
+- b. le superfici oggetto dello scambio sono idonee al nuovo utilizzo agricolo;
+- c. si tratta di provvedimenti collettivi di ampia portata ai sensi dell’articolo 14 capoverso 5 lettera a OMSt; e
+- d. il Cantone esercita la sorveglianza sulle migliorie integrali.
+
 ###### Art. 4 Determinazione dei limiti
 
-<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) determina i limiti. Il Cantone sul cui territorio passa il limite in questione dev’essere consultato.[^8]
+<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) determina i limiti. Il Cantone sul cui territorio passa il limite in questione dev’essere consultato.[^10]
 
-<sup>2</sup> L’UFAG[^9] traccia i limiti in modo da semplificare il più possibile l’applicazione della legislazione.
+<sup>2</sup> L’UFAG[^11] traccia i limiti in modo da semplificare il più possibile l’applicazione della legislazione.
 
 <sup>3</sup> Per la delimitazione della regione d’estivazione in base all’articolo 3, l’Ufficio federale si avvale del catasto alpestre e della delimitazione stabilita dai Cantoni.
 
-###### Art. 5[^10] Rappresentazione e applicazione delle zone e regioni agricole
+###### Art. 5[^12] Rappresentazione e applicazione delle zone e regioni agricole
 
 <sup>1</sup> L’UFAG riporta le zone e regioni agricole su carte topografiche digitali e rappresenta le carte delle zone e regioni agricole nel geoportale della Confederazione map.geo.admin.ch. Tali carte costituiscono il catasto della produzione agricola.
 
@@ -91,9 +104,11 @@ Per la delimitazione e la suddivisione della regione di montagna occorre tenere 
 
 <sup>1</sup> Autonomamente o su domanda del gestore, l’UFAG può modificare le zone della regione di montagna e di quella di pianura tenendo conto dei criteri enunciati nell’articolo 2. Il Cantone sul cui territorio passa il limite in questione dev’essere consultato.
 
-<sup>2</sup> Autonomamente o su domanda del gestore, l’UFAG può modificare i limiti della regione d’estivazione tenendo conto dei criteri enunciati negli articoli 3 e 4. L’UFAG entra in materia su una domanda di esclusione dalla regione di estivazione soltanto se la superficie in questione non è stata utilizzata come pascolo d’estivazione né come pascolo comunitario nel periodo 1990–1998. Le domande dei gestori devono essere inoltrate presso il Cantone; questo le trasmette all’UFAG con un parere motivato.[^11]
+<sup>2</sup> Autonomamente o su domanda del gestore, l’UFAG può modificare i limiti della regione d’estivazione tenendo conto dei criteri enunciati negli articoli 3 e 4. L’UFAG entra in materia su una domanda di esclusione dalla regione di estivazione soltanto se la superficie in questione non è stata utilizzata come pascolo d’estivazione né come pascolo comunitario nel periodo 1990–1998. Le domande dei gestori devono essere inoltrate presso il Cantone; questo le trasmette all’UFAG con un parere motivato.[^13]
 
-<sup>3</sup> L’UFAG pubblica la decisione relativa a una modifica dei limiti delle zone e delle regioni su un Foglio ufficiale del Cantone sul cui territorio passa il limite in questione.[^12]
+<sup>2bis</sup> Per uno scambio di superfici secondo l’articolo 3*a* il Cantone sul cui territorio passa il limite in questione inoltra la domanda all’UFAG prima della pubblicazione del progetto di nuovo riparto.[^14]
+
+<sup>3</sup> L’UFAG pubblica la decisione relativa a una modifica dei limiti delle zone e delle regioni su un Foglio ufficiale del Cantone sul cui territorio passa il limite in questione. Decide e pubblica la modifica dei limiti della regione d’estivazione in seguito a uno scambio di superfici secondo l’articolo 3*a* non appena le nuove condizioni di proprietà disposte dal Cantone sono cresciute in giudicato.[^15]
 
 <sup>4</sup>
 
@@ -102,22 +117,25 @@ Queste decisioni sono conservate:
 - a. dall’UFAG per tutta la Svizzera;
 - b. dai servizi designati dai Cantoni per il territorio cantonale.
 
-###### Art. 7[^13]
+###### Art. 7[^16]
 
 ###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
-[^3]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
-[^4]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
-[^5]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
-[^6]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
-[^7]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1379).
-[^8]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095).
-[^9]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095). Di detta mod. é tenuto conto in tutto il presente testo.
-[^10]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095).
-[^11]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
-[^12]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1379).
-[^13]: Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
+[^2]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^3]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^4]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^5]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^6]: Introdotto dalla cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
+[^7]: Nuovo testo giusta la cifra I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1379).
+[^8]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 637).
+[^9]: RS 913.1
+[^10]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095).
+[^11]: Nuova espr. giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095). Di detta mod. é tenuto conto in tutto il presente testo.
+[^12]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095).
+[^13]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^14]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 637).
+[^15]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 637).
+[^16]: Abrogato dalla cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
