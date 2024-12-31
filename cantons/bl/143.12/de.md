@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2023-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/3614/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/4318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dienstordnung<br>der Volkswirtschafts- und Gesundheitsdirektion
 
-Vom 26.06.2018 (Stand 01.07.2023)
+Vom 26.06.2018 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 20 Abs. 4, § 21 Abs. 1 und § 24 Abs. 1 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) sowie § 4 Abs. 1 der Verordnung vom 19. Dezember 2017[^2] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL),
+gestützt auf § 20 Abs. 4, § 21 Abs. 1 und § 24 Abs. 1 des Gesetzes über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 2017[^1] sowie § 4 Abs. 1 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL) vom 19. Dezember 2017[^2],
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Gliederung
 
-<sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 11 der Verordnung vom 19. Dezember 2017[^3] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft.
+<sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 11 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft vom 19. Dezember 2017[^3].
 
 ###### § 3 Führung
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>1</sup> Die Befugnis zur Vergabe von Aufträgen richtet sich nach dem Reglement über die Zuständigkeit für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion[^4].
 
-<sup>2</sup> Die Befugnis zur Vergabe von Aufträgen für Beratungsdienstleistungen von über CHF 50'000 obliegt der Direktionsvorsteherin oder dem Direktionsvorsteher.
+<sup>2</sup> Die Befugnis zur Vergabe von Aufträgen für Beratungsdienstleistungen von über CHF 50'000.– obliegt der Direktionsvorsteherin oder dem Direktionsvorsteher.
 
 <sup>3</sup> Leistungsvereinbarungen und sonstige Verträge sind dem Generalsekretariat vor der Unterzeichnung zur rechtlichen Prüfung vorzulegen.
 
@@ -159,15 +159,15 @@ beschliesst:
 
 <sup>1</sup> Das AGI vollzieht sämtliche Aufgaben in den Fachbereichen Vermessung und Geoinformation, die dem Kanton durch eidgenössisches oder kantonales Recht sowie durch Regierungsratsbeschluss übertragen sind.
 
-## 2.6 Amt für Wald beider Basel (AfW beider Basel)
+## 2.6 Amt für Wald und Wild beider Basel (AfWW beider Basel) \*
 
 ###### § 17 Organisation
 
-<sup>1</sup> Das AfW beider Basel gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen:
+<sup>1</sup> Das AfWW beider Basel gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen: \*
 
-- a. Fachbereiche;
-- b. Kreisforstingenieure;
-- c. Fachstelle Jagd und Fischerei.
+- a. \* Fachdienste Wald;
+- b. \* Kreisdienste;
+- c. \* Wildtiere, Jagd und Fischerei.
 
 ###### § 18 Aufgaben
 
@@ -191,7 +191,7 @@ beschliesst:
 
 <sup>2</sup> Der Ebenrain ist in Zusammenarbeit mit dem Hochbauamt verantwortlich für die Verwaltung des Schlosses Ebenrain und die Pflege des Parks.
 
-<sup>3</sup> Der Ebenrain ist zuständige Registrierungsstelle gemäss Art. 7 der Tierseuchenverordnung (TSV) vom 27. Juni 1995[^5].
+<sup>3</sup> Der Ebenrain ist die zuständige Registrierungsstelle gemäss Art. 7 der Tierseuchenverordnung (TSV) vom 27. Juni 1995[^5].
 
 ## 2.8 Amt für Lebensmittelsicherheit und Veterinärwesen (ALV)
 
@@ -231,16 +231,26 @@ GS 2018.048
 |---|---|---|---|---|
 | 26.06.2018 | 01.07.2018 | Erlass | Erstfassung | GS 2018.048 |
 | 30.05.2023 | 01.07.2023 | § 19 Abs. 1, Bst. b. | geändert | GS 2023.039 |
+| 17.12.2024 | 01.01.2025 | Titel 2.6 | geändert | GS 2024.074 |
+| 17.12.2024 | 01.01.2025 | § 17 Abs. 1 | geändert | GS 2024.074 |
+| 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. a. | geändert | GS 2024.074 |
+| 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. b. | geändert | GS 2024.074 |
+| 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. c. | geändert | GS 2024.074 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.06.2018 | 01.07.2018 | Erstfassung | GS 2018.048 |
+| Titel 2.6 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
+| § 17 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
+| § 17 Abs. 1, Bst. a. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
+| § 17 Abs. 1, Bst. b. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
+| § 17 Abs. 1, Bst. c. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
 | § 19 Abs. 1, Bst. b. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.039 |
 
-[^1]: GS 2017.083, SGS 140
-[^2]: GS 2017.086, SGS 140.11
-[^3]: GS 2017.086, SGS 140.11
-[^4]: GS 2018.015, SGS 143.121
+[^1]: SGS 140
+[^2]: SGS 140.11
+[^3]: SGS 140.11
+[^4]: SGS 143.121
 [^5]: SR 916.401
