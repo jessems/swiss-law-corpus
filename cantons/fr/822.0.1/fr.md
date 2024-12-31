@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.1"
 title: "Gesetz über das freiburger spital"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/6790/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/8042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'hôpital fribourgeois
 
 (LHFR)
 
-du 27.06.2006 (version entrée en vigueur le 01.01.2019)
+du 27.06.2006 (version entrée en vigueur le 01.01.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -58,8 +58,8 @@ Décrète:
 <sup>1</sup> L'HFR fournit des prestations dans les domaines suivants:
 
 - a) les soins stationnaires;
-- b) les soins ambulatoires;
-- c) les soins urgents;
+- b) les soins ambulatoires; à cet effet, l'HFR contribue notamment à l'exploitation de centres de santé régionaux en collaboration avec les partenaires locaux, en particulier par la mise en place de consultations spécialisées;
+- c) les soins urgents; à cet effet, l'HFR exploite un service central d'urgences hospitalier et, au sein des centres de santé, des permanences médicales régionales pour les urgences non vitales;
 - d) la prévention;
 - e) l'aide à la personne malade sur le plan social;
 - f) l'enseignement et la recherche;
@@ -254,7 +254,7 @@ Décrète:
 
 <sup>2</sup> Les sites ne disposent pas de la personnalité juridique. Ils peuvent être organisés en unités d'exploitation.
 
-<sup>3</sup> Le caractère bilingue du canton doit être pris en compte, en particulier pour l'organisation des services auxquels la planification confère une mission cantonale.
+<sup>3</sup> Le caractère bilingue du canton doit être pris en compte, en particulier pour l'organisation des services auxquels la planification confère une mission cantonale, ainsi que pour l'organisation des centres de santé et des permanences médicales régionales pour les urgences non vitales.
 
 ###### Art. 26 Organisation et gestion des unités d'exploitation
 
@@ -533,6 +533,9 @@ Décrète:
 | 09.11.2018 | Art. 14 | titre modifié | 01.01.2019 | 2018_105 |
 | 09.11.2018 | Art. 14 al. 2, b) | modifié | 01.01.2019 | 2018_105 |
 | 09.11.2018 | Art. 14 al. 2, c) | modifié | 01.01.2019 | 2018_105 |
+| 07.02.2024 | Art. 5 al. 1, b) | modifié | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 5 al. 1, c) | modifié | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 25 al. 3 | modifié | 01.01.2025 | 2024_055 |
 
 # Tableau des modifications – Par article
 
@@ -545,6 +548,8 @@ Décrète:
 | Art. 2 | modifié | 10.10.2013 | 01.01.2014 | 2013_093 |
 | Art. 5 | modifié | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 5 | modifié | 10.10.2013 | 01.01.2014 | 2013_093 |
+| Art. 5 al. 1, b) | modifié | 07.02.2024 | 01.01.2025 | 2024_055 |
+| Art. 5 al. 1, c) | modifié | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Art. 10 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 10 | modifié | 09.10.2013 | 01.03.2014 | 2013_106 |
 | Art. 10 al. 1 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
@@ -560,6 +565,7 @@ Décrète:
 | Art. 14 al. 2, b) | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 14 al. 2, c) | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 25 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Art. 25 al. 3 | modifié | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Art. 26 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 27-33 | abrogé | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 35 | abrogé | 04.11.2011 | 01.01.2012 | 2011_122 |
