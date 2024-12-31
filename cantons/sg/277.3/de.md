@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "277.3"
 title: "Vereinbarung über den Schutz und die Pflege des Weltkulturerbes Stiftsbezirk St.Gallen"
 lang: "de"
-version: "2015-01-15"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.3/versions/2740/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/277.3/versions/3695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17329"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung<br>über den Schutz und die Pflege des Weltkulturerbes Stiftsbezirk St.Gallen
 
-vom 10.11.2014 (Stand 15.01.2015)
+vom 10.11.2014 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen, der Administrationsrat des Katholischen Konfessionsteils des Kantons St.Gallen und der Stadtrat der Stadt St.Gallen
 
@@ -95,13 +95,13 @@ folgende Vereinbarung ab:[^1]
 
 - a) welche Aufgaben und Massnahmen von den beteiligten Körperschaften gemeinsam umgesetzt werden;
 - b) welche Stelle die Federführung bei der Umsetzung einer gemeinsamen Aufgabe oder Massnahme übernimmt;
-- c) die Grundsätze der Finanzierung gemeinsamer Aufgaben und Massnahmen;
+- c)\* die Einzelheiten der Finanzierung gemeinsamer Aufgaben und Massnahmen sowie der jeweils vorgesehene Kostenteiler. Art. 12 Abs. 2 dieser Vereinbarung bleibt vorbehalten;
 - d) welche beteiligte Körperschaft eine nicht gemeinsame Aufgabe oder Massnahme umsetzt;
 - e) der Einbezug Dritter in die weitere Planung und Umsetzung.
 
 ###### Art. 10 Umsetzung a) gemeinsame Aufgaben und Massnahmen
 
-<sup>1</sup> Die federführende Stelle plant und koordiniert die Umsetzung gemeinsamer Aufgaben und Massnahmen. Sie bereitet die notwendigen Vorlagen für die Beschlussfassung durch die zuständigen Organe der beteiligten Körperschaften vor.
+<sup>1</sup> Die federführende Stelle plant und koordiniert die Umsetzung gemeinsamer Aufgaben und Massnahmen.\*
 
 ###### Art. 11 b) nicht gemeinsame Aufgaben und Massnahmen
 
@@ -140,7 +140,11 @@ folgende Vereinbarung ab:[^1]
 <sup>1</sup> Die Vertragsparteien delegieren an den Verein Weltkulturerbe Stiftsbezirk St.Gallen:
 
 - a) die Ausarbeitung des Managementplans;
-- b) die Koordination für die Ausarbeitung und Umsetzung der vierjährigen Aufgaben- und Massnahmenplanung.
+- b)\* die Koordination für die Ausarbeitung und Umsetzung der vierjährigen Aufgaben- und Massnahmenplanung;
+- c)\* die Verwaltung und Freigabe der finanziellen Mittel, welche die zuständigen Organe der beteiligten Körperschaften nach Art. 9 Abs. 2 Bst. a und c in Verbindung mit Art. 12 Abs. 2 dieser Vereinbarung für die Umsetzung der gemeinsamen Aufgaben und Massnahmen bereitstellen;
+- d)\* den Umgang mit Mehr- oder Minderkosten bei den gemeinsamen Aufgaben und Massnahmen während der vierjährigen Aufgaben- und Massnahmenplanung. Es gelten folgende Rahmenbedingungen:
+  -  Die finanziellen Mittel können im Einvernehmen der mitfinanzierenden Körperschaften zwischen den gemeinsamen Aufgaben und Massnahmen umgelagert werden, soweit dies zweckmässig ist und die Umsetzung der einzelnen gemeinsamen Aufgaben und Massnahmen nicht beeinträchtigt.
+  -  Am Ende der vierjährigen Aufgaben- und Massnahmenplanung nicht ausgeschöpfte finanzielle Mittel werden den Vertragsparteien anteilmässig zurückerstattet.
 
 # (5.) V. Schlussbestimmungen
 
@@ -171,12 +175,22 @@ nGS -
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | - | 10.11.2014 | 15.01.2015 |
+| Art. 9, Abs. 2, c) | geändert | 2024-040 | 01.12.2024 | 01.01.2025 |
+| Art. 10, Abs. 1 | geändert | 2024-040 | 01.12.2024 | 01.01.2025 |
+| Art. 17, Abs. 1, b) | geändert | 2024-040 | 01.12.2024 | 01.01.2025 |
+| Art. 17, Abs. 1, c) | eingefügt | 2024-040 | 01.12.2024 | 01.01.2025 |
+| Art. 17, Abs. 1, d) | eingefügt | 2024-040 | 01.12.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 10.11.2014 | 15.01.2015 | Erlass | Grunderlass | - |
+| 01.12.2024 | 01.01.2025 | Art. 9, Abs. 2, c) | geändert | 2024-040 |
+| 01.12.2024 | 01.01.2025 | Art. 10, Abs. 1 | geändert | 2024-040 |
+| 01.12.2024 | 01.01.2025 | Art. 17, Abs. 1, b) | geändert | 2024-040 |
+| 01.12.2024 | 01.01.2025 | Art. 17, Abs. 1, c) | eingefügt | 2024-040 |
+| 01.12.2024 | 01.01.2025 | Art. 17, Abs. 1, d) | eingefügt | 2024-040 |
 
 [^1]: Von der Regierung des Kantons St.Gallen und vom Administrationsrat des Katholischen Konfessionsteils des Kantons St.Gallen genehmigt am 2. Dezember 2014, vom Stadtrat der Stadt St.Gallen genehmigt am 16. Dezember 2014; in Vollzug ab 15. Januar 2015.
 [^2]: Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt vom 23. November 1972 (SR 0.451.41).
