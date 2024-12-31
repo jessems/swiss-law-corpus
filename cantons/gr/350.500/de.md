@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245127/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den Justizvollzug im Kanton Graubünden
 (Justizvollzugsgesetz, JVG)
-Vom 27. August 2009 (Stand 1. Januar 2022)
+Vom 27. August 2009 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -936,9 +936,9 @@ Tagen seit der Mitteilung an das vorgesetzte Departement weiterziehen. *
 3
 Das Amt und das Departement teilen der Staatsanwaltschaft ihre Entscheide mit. *
 Art. 48
-Beschwerde ans Kantonsgericht von Graubünden *
+Beschwerde ans Obergericht *
 1
-Gegen Entscheide des Departements können die Betroffenen und die Staatsanwaltschaft innert 30 Tagen seit der Mitteilung strafrechtliche Beschwerde beim Kantonsgericht einlegen. *
+Gegen Entscheide des Departements können die Betroffenen und die Staatsanwaltschaft innert 30 Tagen seit der Mitteilung strafrechtliche Beschwerde beim Obergericht einlegen. *
 2
 Für das Beschwerdeverfahren gelten die Bestimmungen der Strafprozessordnung 22)
 sinngemäss. *
@@ -1708,6 +1708,8 @@ Beschluss
 27.08.2021
 27.08.2021
 27.08.2021
+14.06.2022
+14.06.2022
 
 24
 
@@ -1724,6 +1726,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
 
 Element
 Art. 46 Abs. 3
@@ -1738,6 +1742,8 @@ Art. 48 Abs. 2
 Titel 6a.
 Art. 48a
 Art. 51a
+Art. 48
+Art. 48 Abs. 1
 
 Änderung
 geändert
@@ -1752,6 +1758,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
 
 AGS Fundstelle
 2021-049
@@ -1766,6 +1774,8 @@ AGS Fundstelle
 2021-049
 2021-049
 2021-049
+2023-008
+2023-008
 
 350.500
 
@@ -2435,6 +2445,8 @@ Art. 47 Abs. 1
 Art. 47 Abs. 2
 Art. 47 Abs. 3
 Art. 48
+Art. 48
+Art. 48 Abs. 1
 Art. 48 Abs. 1
 Art. 48 Abs. 2
 Titel 6a.
@@ -2449,7 +2461,9 @@ Beschluss
 27.08.2021
 27.08.2021
 27.08.2021
+14.06.2022
 27.08.2021
+14.06.2022
 27.08.2021
 27.08.2021
 27.08.2021
@@ -2463,7 +2477,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2477,6 +2493,8 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2491,7 +2509,9 @@ AGS Fundstelle
 2021-049
 2021-049
 2021-049
+2023-008
 2021-049
+2023-008
 2021-049
 2021-049
 2021-049
