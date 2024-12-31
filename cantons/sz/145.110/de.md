@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245258/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf"
 ---
@@ -15,9 +15,8 @@ Personal- und Besoldungsgesetz (Personalgesetz, PG) 1
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 beschliesst:
-
 I. Allgemeine Bestimmungen
-§12
+§ 12
 
 Geltungsbereich
 
@@ -25,7 +24,7 @@ Geltungsbereich
 
 waltung, Anstalten und Gerichten. Vorbehalten bleiben abweichende Bestimmungen der Spezialgesetzgebung für einzelne Gruppen von Mitarbeitern.
 2 Die Schwyzer Kantonalbank ist mit ihren Mitarbeitern diesem Gesetz nicht unterstellt.
-§23
+§ 23
 
 Mitarbeiter
 
@@ -36,13 +35,13 @@ c) nebenamtliche Mitarbeiter, die ohne Begründung eines Arbeitsverhältnisses
 ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsorganisation tätig
 sind.
 §34
-§45
+§ 45
 
 Stellenplan
 
 Der Regierungsrat erlässt einen verbindlichen Stellenplan. Miteinbezogen werden
 die durch die Gesetzgebung vorgesehenen und die von den Gerichten beanspruchten Stellen.
-§56
+§ 56
 
 Besetzung offener Stellen
 
@@ -51,14 +50,14 @@ Besetzung offener Stellen
 
 Anstellungsbehörde kann in begründeten Fällen auf die öffentliche Ausschreibung verzichten.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 1
 
 145.110
 II. Arbeitsverhältnis der Beamten und Angestellten 7
 A. Rechtsnatur 8
-§69
+§ 69
 
 Grundsätze
 
@@ -172,7 +171,7 @@ Eignung für die Stelle voraus.
 2 Die Gesetzgebung und die Anstellungsbehörde können weitere Voraussetzungen
 
 für die Anstellung verlangen, die in die Ausschreibung aufzunehmen sind.
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 3
 
@@ -289,7 +288,7 @@ im Fall unverschuldeter ganzer oder teilweiser Arbeitsunfähigkeit wegen
 Krankheit oder Unfall, ausser bei einem laufenden Kündigungsverfahren aufgrund von § 21a Abs. 2 Bst. b bis d;
 d) während der Schwangerschaft einer Mitarbeiterin und in den 16 Wochen nach
 der Niederkunft;
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 5
 
@@ -337,13 +336,13 @@ kann keine AHV-Ersatzrente gewährt werden.
 Folgen einer unzulässigen Kündigung oder Auflösung
 
 1 Eine Kündigung, die während einer Sperrfrist nach § 21b ausgesprochen wird,
+
 ist nichtig und entfaltet keine Rechtswirkung.
 2 Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 21a Abs. 2
 oder in Missachtung der Verfahrensvorschriften nach § 21 ausgesprochen worden
 oder ist eine fristlose Entlassung nach § 21c ohne wichtigen Grund erfolgt, entstehen finanzielle Ansprüche nach § 21g, sofern der betroffene Mitarbeiter nicht
 wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die
 Fortführung des Arbeitsverhältnisses abgeleitet werden.
-
 6
 
 145.110
@@ -362,8 +361,7 @@ sowie der Grund, der zur Beendigung des Arbeitsverhältnisses geführt hat.
 3 Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 21a Abs. 2
 oder in Missachtung der Verfahrensvorschriften nach § 21 ausgesprochen worden
 oder ist eine fristlose Entlassung nach § 21c ohne wichtigen Grund erfolgt, hat der
-betroffene Mitarbeiter Anspruch auf eine Abfindung nach Abs. 2 und auf eine
-zusätzliche Entschädigung, die höchstens dem letzten halben Jahreslohn entspricht.
+betroffene Mitarbeiter Anspruch auf eine Abfindung nach Abs. 2 und auf eine zusätzliche Entschädigung, die höchstens dem letzten halben Jahreslohn entspricht.
 § 21h 36
 
 Ausnahmen
@@ -389,7 +387,7 @@ des Obligationenrechts und setzt einen sachlich zureichenden Grund gemäss
 g) Ist eine Nichtwiederwahl in Missachtung der Anhörungsfrist gemäss Bst. e
 erfolgt, hat die auf Amtsdauer gewählte Person Anspruch auf eine anteilsmässige Abfindung in der Höhe der geltenden Kündigungsfrist gemäss § 20.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 7
 
@@ -407,7 +405,6 @@ c) Auszubildende
 
 gen getroffen werden.
 2 Für Lernende wird ein Lehrvertrag nach Obligationenrecht abgeschlossen.
-
 III. Rechte und Pflichten der Beamten und Angestellten 40
 § 22
 
@@ -447,6 +444,7 @@ sonalorganisationen gründen und ihnen angehören.
 des Schutzes der Gesundheit, der Versorgung mit lebensnotwendigen Gütern oder
 der Erbringung wichtiger öffentlicher Dienstleistungen kann der Regierungsrat das
 Streikrecht für bestimmte Gruppen von Mitarbeitern beschränken oder aufheben.
+
 8
 
 145.110
@@ -506,7 +504,7 @@ ressen des Kantons zu wahren und seine Aufgaben rechtmässig, loyal, wirtschaftl
 3 Der Mitarbeiter untersteht im Rahmen der Gesetzgebung dem dienstlichen und
 fachlichen Weisungsrecht seiner Vorgesetzten.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 9
 
@@ -526,10 +524,10 @@ protokollieren.
 
 Zusammenarbeit
 
-1 Die Mitarbeiter haben sich bei der Aufgabenerfüllung gegenseitig zu unterstüt-
+1 Die Mitarbeiter haben sich bei der Aufgabenerfüllung gegenseitig zu unterstützen.
+2 Sie sind verpflichtet, Stellvertretungen zu übernehmen oder vorübergehend Ar-
 
-zen.
-2 Sie sind verpflichtet, Stellvertretungen zu übernehmen oder vorübergehend Arbeiten auszuführen, die nicht zu ihrem eigentlichen Aufgabenbereich gehören.
+beiten auszuführen, die nicht zu ihrem eigentlichen Aufgabenbereich gehören.
 § 32 47
 
 Arbeitszeit
@@ -575,11 +573,10 @@ Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder
 die gemäss besonderer Vorschrift geheim zu halten sind. Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses.
 2 Nach den gleichen Grundsätzen dürfen dienstliche Akten und Daten Dritten
 nicht zugänglich gemacht werden.
+3 Die Geheimhaltungspflicht gilt nicht:
 10
 
 145.110
-3 Die Geheimhaltungspflicht gilt nicht:
-
 a) wenn die Gesetzgebung zur Anzeige oder zur Auskunft verpflichtet;
 b) im Rahmen der Zeugnispflicht, wenn die vorgesetzte Behörde zur Aussage
 ermächtigt.
@@ -623,7 +620,6 @@ Aus- und Weiterbildung
 2 In den Vollzugserlassen wird die Beanspruchung von Arbeitszeit und die Über-
 
 nahme der Kosten geregelt.
-
 IV. Besoldung
 § 41 55
 
@@ -631,22 +627,22 @@ Bestandteile
 
 Die Besoldung setzt sich aus dem Jahreslohn gemäss §§ 44 f. sowie allfälligen
 Zulagen gemäss §§ 52 und 53 zusammen.
-
-SRSZ 1.2.2024
-
-11
-
-145.110
 § 42 56
 
 Lohnsystem
 
 1 Das Lohnsystem umfasst 20 Lohnbänder.
 2 Die Lohnminima und -maxima richten sich nach der Lohntabelle im Anhang.
+
+SRSZ 1.2.2025
+
+11
+
+145.110
 3 Die
 
 Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von
-166.5 Punkten (Basisindex Dezember 1982 = 100).
+167.7 Punkten (Basisindex Dezember 1982 = 100).
 § 43 57
 
 § 44 58
@@ -690,9 +686,6 @@ Die individuelle Lohnentwicklung erfolgt anhand folgender Kriterien:
 a) die Leistung und das Verhalten;
 b) die Lage im Lohnband;
 c) das Lebensalter und die Erfahrung.
-12
-
-145.110
 § 47a 63
 
 b) Verfahren und Zuständigkeit
@@ -700,8 +693,13 @@ b) Verfahren und Zuständigkeit
 1 Der Regierungsrat legt einmal pro Jahr fest, welche Gesamtsumme für die indi-
 
 viduelle Lohnentwicklung zur Verfügung steht. Er berücksichtigt dabei das wirtschaftliche Umfeld und den Finanzhaushalt.
+12
+
+145.110
 2 Er teilt den Departementen, Anstalten und Gerichten ihren Anteil zu.
-3 Er regelt die Zuständigkeit für die Festlegung der individuellen Lohnentwicklung.
+3 Er regelt die Zuständigkeit für die Festlegung der individuellen Lohnentwick-
+
+lung.
 § 47b 64
 § 48 65
 
@@ -737,16 +735,15 @@ Dienstaltersgeschenk
 1 Wenn ein Mitarbeiter sein zehntes Dienstjahr erfüllt, wird ihm ein Dienstalters-
 
 geschenk von 3% der Jahresbesoldung ausgerichtet. Nach je fünf weiteren Dienstjahren wird ihm ein jeweils um 1% höheres Dienstaltersgeschenk ausgerichtet.
+2 Endet das Arbeitsverhältnis eines anspruchsberechtigten Mitarbeiters während
+einer Fünfjahresperiode nach Abs. 1 zufolge Erreichens der Altersgrenze, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihm das nächstfällige Dienstaltersgeschenk anteilmässig ausgerichtet.
+3 Wenn es der Dienstbetrieb zulässt, kann der Mitarbeiter das Dienstaltersgeschenk ganz oder teilweise in Form eines bezahlten Urlaubes beziehen.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 13
 
 145.110
-2 Endet das Arbeitsverhältnis eines anspruchsberechtigten Mitarbeiters während
-
-einer Fünfjahresperiode nach Abs. 1 zufolge Erreichens der Altersgrenze, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihm das nächstfällige Dienstaltersgeschenk anteilmässig ausgerichtet.
-3 Wenn es der Dienstbetrieb zulässt, kann der Mitarbeiter das Dienstaltersgeschenk ganz oder teilweise in Form eines bezahlten Urlaubes beziehen.
 § 52 68
 
 Arbeitsmarktzulage
@@ -763,8 +760,8 @@ Funktionszulage
 
 1 Übernimmt ein Mitarbeiter vorübergehend, aber für länger als zwei Monate eine
 
-zusätzliche Funktion oder erheblich erweiterte Aufgaben, können ihm der Regierungsrat und die Gerichte für die Dauer der Mehrbelastung eine Funktionszulage
-gewähren.
+zusätzliche Funktion oder erheblich erweiterte Aufgaben, können ihm der
+Regierungsrat und die Gerichte für die Dauer der Mehrbelastung eine Funktionszulage gewähren.
 2 Die Funktionszulage beträgt höchstens 20% des Jahreslohnes. Sie bemisst sich
 nach der Art, dem Umfang und den Anforderungen der übernommenen Funktion
 oder Aufgaben.
@@ -794,9 +791,6 @@ b) Anteilmässige Besoldung
 Ein anteilmässiger Besoldungsanspruch auf die Leistungen nach §§ 44 f., 49 und
 51 bis 53 besteht, wenn:
 a) eine Teilzeitarbeit geleistet wird;
-14
-
-145.110
 b) das Arbeitsverhältnis nicht während eines ganzen Kalenderjahres besteht;
 c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 § 55a 74
@@ -805,17 +799,26 @@ c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 Lohnzahlung bei Arbeitsverhinderung
 
 In den Vollzugserlassen wird die Lohnzahlung geregelt während:
-a) Militär- und Zivilschutzdienst;
-b) Krankheit und Unfall sowie im Todesfall;
-c) Schwangerschaft und nach der Niederkunft;
-d) Urlaub bei Geburt oder Adoption eines Kindes;
-e) Betreuungsurlaub.
+14
+
+145.110
+a)
+b)
+c)
+d)
+e)
+
+Militär- und Zivilschutzdienst;
+Krankheit und Unfall sowie im Todesfall;
+Schwangerschaft und nach der Niederkunft;
+Urlaub bei Geburt oder Adoption eines Kindes;
+Betreuungsurlaub.
+
 § 57
 
 Leistungen im Todesfall
 
 In den Vollzugserlassen werden die Leistungen im Todesfall geregelt.
-
 V. Vergütungen
 § 58
 
@@ -846,12 +849,6 @@ a) der Ersatz der Kosten für die öffentlichen Verkehrsmittel als Regelfall;
 b) der Ersatz der Kosten für ein Privatfahrzeug als Ausnahmefall;
 c) der Ersatz der Mehrkosten für auswärtige Verpflegung;
 d) der Ersatz der Kosten für auswärtige Übernachtung;
-
-SRSZ 1.2.2024
-
-15
-
-145.110
 e) der Ersatz der Telefon- und Postgebühren;
 f) der Ersatz der Kosten für einen angeordneten Umzug.
 § 61
@@ -861,6 +858,11 @@ Naturalleistungen
 Der Regierungsrat regelt die Anrechnung von Naturalleistungen an den Lohn.
 § 61a 78
 
+SRSZ 1.2.2025
+
+15
+
+145.110
 VI. Rechtsschutz
 § 62 79
 
@@ -882,12 +884,12 @@ keine Kosten auferlegt.
 Verjährung
 
 Forderungen aus dem Arbeitsverhältnis zwischen dem Kanton und den Mitarbeitern verjähren mit Ablauf von fünf Jahren.
-
 VII. Übergangs- und Schlussbestimmungen
 § 64 81
-1 Die
 
 Anpassung der Arbeitsverhältnisse
+
+1 Die
 
 öffentlich-rechtlichen Arbeitsverhältnisse der Mitarbeiter werden auf den
 1. Januar 1992 dem neuen Recht angepasst.
@@ -896,10 +898,6 @@ Anpassung der Arbeitsverhältnisse
 2000 als unbefristet angestellt, ohne dass ein schriftlicher Vertrag abgeschlossen
 werden muss. Vorbehalten bleibt die Auflösung des Dienstverhältnisses vor oder
 auf diesen Zeitpunkt nach bisherigem Recht.
-
-16
-
-145.110
 § 65 82
 
 Übergangsbestimmungen zur Änderung vom 25. Mai 2022
@@ -913,6 +911,10 @@ Mitarbeiters zugeordneten Lohnbandes, so wird der Lohn auf das Minimum angehoben
 3 Ist der bisherige Jahreslohn grösser als der Maximallohn des der Funktion des
 Mitarbeiters zugeordneten Lohnbandes, so wird der Jahreslohn beibehalten bis er
 innerhalb des Lohnbandes liegt.
+
+16
+
+145.110
 § 65a 83
 
 b) Überbrückungsrente
@@ -947,12 +949,6 @@ und den Finanzhaushalt abweichen.
 
 §§ 19 bis 22
 werden aufgehoben.
-
-SRSZ 1.2.2024
-
-17
-
-145.110
 § 67 88
 
 Referendum, Publikation, Inkrafttreten
@@ -965,78 +961,140 @@ verfassung.
 des Inkrafttretens. 89
 § 68 90
 
+SRSZ 1.2.2025
+
+17
+
+145.110
 Anhang: Lohntabelle 91
-Lohntabelle (Index 166.5)
+Lohntabelle (Index 167.7)
 Lohnband
-01
-02
-03
-04
-05
-06
 
 Minimum
-51 708
-54 329
-57 122
-60 098
-63 271
-66 657
 
 Maximum
-74 977
-81 495
-88 539
-94 956
-99 969
-105 317
+
+01
+
+52 081
+
+75 517
+
+02
+
+54 721
+
+82 082
+
+03
+
+57 534
+
+89 177
+
+04
+
+60 531
+
+95 640
+
+05
+
+63 727
+
+100 689
+
+06
+
+67 137
+
+106 076
 
 07
+
+70 776
+
+111 826
+
 08
+
+74 661
+
+117 965
+
 09
+
+78 813
+
+124 524
+
 10
+
+83 249
+
+131 534
+
 11
+
+87 994
+
+139 032
+
 12
+
+93 072
+
+147 054
+
 13
+
+98 508
+
+155 642
+
 14
+
+104 329
+
+164 840
+
 15
+
+110 569
+
+174 698
+
 16
+
+117 257
+
+185 267
+
 17
+
+124 434
+
+196 605
+
 18
+
+132 136
+
+208 775
+
 19
+
+140 725
+
+222 345
+
 20
 
-70 270
-74 127
-78 249
-82 654
-87 365
-92 406
-97 803
-103 583
-109 777
-116 418
-123 544
-131 190
-139 718
-149 498
+150 576
 
-111 026
-117 121
-123 633
-130 593
-138 037
-146 002
-154 529
-163 661
-173 448
-183 941
-195 198
-207 281
-220 754
-236 208
+237 910
 
-1 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+﻿1 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 
 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533),
 vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999
@@ -1044,126 +1102,122 @@ vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember
 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157), vom 10. Dezember
 2008 (GS 22-48), vom 14. Dezember 2010 (GS 22-132), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 247a), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10a), vom 25. Mai 2022
-(GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c), vom 6. Dezember 2022 (GS 26-93) und vom
-5. Dezember 2023 (GS 27-25).
+(GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c), vom 6. Dezember 2022 (GS 26-93), vom
+5. Dezember 2023 (GS 27-25) und vom 3. Dezember 2024 (GS 27-51).
+﻿2 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
+﻿3 Abs. 1 in der Fassung vom 22. März 2000; Überschrift in der Fassung vom 25. Mai 2022.
 18
 
 145.110
-2 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
-3 Abs. 1 in der Fassung vom 22. März 2000; Überschrift in der Fassung vom 25. Mai 2022.
-4 Aufgehoben am 25. Mai 2022.
-5 Abs. 2 aufgehoben am 25. Mai 2022.
-6 Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. Mai 2022.
-7 Fassung vom 22. März 2000.
-8 Gliederungstitel in der Fassung vom 25. Mai 2022.
-9 Überschrift und Abs. 1 in der Fassung vom 22. März 2000.
-10 Gliederungstitel in der Fassung vom 25. Mai 2022.
-11 Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
-12 Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-13 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 25. Mai 2022.
-14 Neu eingefügt am 25. Mai 2022.
-15 Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
-16 Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
-17 Gliederungstitel in der Fassung vom 25. Mai 2022.
-18 Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-19 Abs. 1 in der Fassung vom 25. April 2007; Abs. 2 in der Fassung vom 25. Mai 2022.
-20 Fassung vom 22. März 2000 (Abs. 2 neu).
-21 Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben); Gliederungstitel in der Fassung vom
+﻿4 Aufgehoben am 25. Mai 2022.
+﻿5 Abs. 2 aufgehoben am 25. Mai 2022.
+﻿6 Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. Mai 2022.
+﻿7 Fassung vom 22. März 2000.
+﻿8 Gliederungstitel in der Fassung vom 25. Mai 2022.
+﻿9 Überschrift und Abs. 1 in der Fassung vom 22. März 2000.
+﻿10 Gliederungstitel in der Fassung vom 25. Mai 2022.
+﻿11 Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
+﻿12 Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+﻿13 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 25. Mai 2022.
+﻿14 Neu eingefügt am 25. Mai 2022.
+﻿15 Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
+﻿16 Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
+﻿17 Gliederungstitel in der Fassung vom 25. Mai 2022.
+﻿18 Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+﻿19 Abs. 1 in der Fassung vom 25. April 2007; Abs. 2 in der Fassung vom 25. Mai 2022.
+﻿20 Fassung vom 22. März 2000 (Abs. 2 neu).
+﻿21 Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben); Gliederungstitel in der Fassung vom
 
 25. Mai 2022.
-22 Aufgehoben am 25. Mai 2022.
-23 Abs. 1 und 2 in der Fassung vom 25. April 2007 (Abs. 2 und 3 neu); Überschrift und Abs. 3 in
+﻿22 Aufgehoben am 25. Mai 2022.
+﻿23 Abs. 1 und 2 in der Fassung vom 25. April 2007 (Abs. 2 und 3 neu); Überschrift und Abs. 3 in
 
 der Fassung vom 25. Mai 2022.
-24 Abs. 1 bis 3 in der Fassung vom 22. März 2000 (Abs. 3 neu); Abs. 4 neu eingefügt am 25. Mai
-
+﻿24 Abs. 1 bis 3 in der Fassung vom 22. März 2000 (Abs. 3 neu); Abs. 4 neu eingefügt am 25. Mai
 2022.
-25 Fassung vom 22. März 2000.
-26 Abs. 2 in der Fassung vom 25. April 2007 und Abs. 3 neu eingefügt am 22. März 2000.
-27 Abs. 1 und 2 in der Fassung vom 22. März 2000 (Abs. 3 neu); Abs. 3 in der Fassung vom
-
+﻿25 Fassung vom 22. März 2000.
+﻿26 Abs. 2 in der Fassung vom 25. April 2007 und Abs. 3 neu eingefügt am 22. März 2000.
+﻿27 Abs. 1 und 2 in der Fassung vom 22. März 2000 (Abs. 3 neu); Abs. 3 in der Fassung vom
 25. Mai 2022.
-28 Neu eingefügt am 22. März 2000.
-29 Neu eingefügt am 22. März 2000; Abs.1 Bst. c in der Fassung vom und Bst. e neu eingefügt am
-
+﻿28 Neu eingefügt am 22. März 2000.
+﻿29 Neu eingefügt am 22. März 2000; Abs.1 Bst. c in der Fassung vom und Bst. e neu eingefügt am
 25. Mai 2022.
-30 Neu eingefügt am 22. März 2000.
-31 Abs. 1 in der Fassung vom 19. Mai 2004; Überschrift in der Fassung vom 25. Mai 2022.
-32 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 25. Mai 2022.
-33 SRSZ 145.210.
-34 Neu eingefügt am 22. März 2000.
-35 Neu eingefügt am 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
-36 Neu eingefügt am 22. März 2000; Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 25. Mai 2022.
-37 SRSZ 144.210.
-38 Neu eingefügt am 22. März 2000; Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 25. Mai 2022.
-39 Neu eingefügt am 25. Mai 2022.
-40 Fassung vom 22. März 2000.
-41 Abs. 3 in der Fassung vom 22. März 2000; Abs. 1 Bst. a und b in der Fassung vom und Bst. c
+﻿30 Neu eingefügt am 22. März 2000.
+﻿31 Abs. 1 in der Fassung vom 19. Mai 2004; Überschrift in der Fassung vom 25. Mai 2022.
+﻿32 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 25. Mai 2022.
+﻿33 SRSZ 145.210.
+﻿34 Neu eingefügt am 22. März 2000.
+﻿35 Neu eingefügt am 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
+﻿36 Neu eingefügt am 22. März 2000; Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 25. Mai 2022.
+﻿37 SRSZ 144.210.
+﻿38 Neu eingefügt am 22. März 2000; Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 25. Mai 2022.
+﻿39 Neu eingefügt am 25. Mai 2022.
+﻿40 Fassung vom 22. März 2000.
+﻿41 Abs. 3 in der Fassung vom 22. März 2000; Abs. 1 Bst. a und b in der Fassung vom und Bst. c
 aufgehoben am 25. Mai 2022.
-42 Abs. 2 und 3 in der Fassung vom 25. Mai 2022.
-43 Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2022.
-44 Fassung vom 22. März 2000 (Begriff «Dienstverhältnis» durch «Arbeitsverhältnis» ersetzt).
-45 Neu eingefügt am 25. Mai 2022.
-46 Neu eingefügt am 22. März 2000; Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am
+﻿42 Abs. 2 und 3 in der Fassung vom 25. Mai 2022.
+﻿43 Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2022.
+﻿4 4 Fassung vom 22. März 2000 (Begriff «Dienstverhältnis» durch «Arbeitsverhältnis» ersetzt).
+﻿45 Neu eingefügt am 25. Mai 2022.
+﻿46 Neu eingefügt am 22. März 2000; Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am
 25. Mai 2022.
-47 Abs. 2 Bst. a in der Fassung vom 25. Mai 2022.
-48 Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde» ersetzt).
-49 Fassung vom 22. März 2000.
-50 Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2022, Abs. 2 in der Fassung des gleichentags erlassenen MaG (GS 26-80c).
+﻿47 Abs. 2 Bst. a in der Fassung vom 25. Mai 2022.
+﻿4 8 Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde» ersetzt).
+﻿49 Fassung vom 22. März 2000.
+﻿50 Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2022, Abs. 2 in der Fassung des gleichentags erlassenen MaG (GS 26-80c).
+﻿51 Aufgehoben am 22. März 2000.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2025
 
 19
 
 145.110
-51 Aufgehoben am 22. März 2000.
-52 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
+﻿52 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
 
 ersetzt).
-53 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
+﻿53 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
 
 ersetzt).
-54 Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
-55 Fassung vom 25. Mai 2022.
-56 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 4 und 5 aufgehoben am 25. Mai 2022;
-
-Abs. 3 in der Fassung vom 5. Dezember 2023.
-57 Aufgehoben am 25. Mai 2022.
-58 Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
-59 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
-60 Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
-61 Aufgehoben am 25. Mai 2022.
-62 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 4 aufgehoben am 25. Mai 2022.
-63 Neu eingefügt am 25. April 2007; Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu
+﻿5 4 Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
+﻿55 Fassung vom 25. Mai 2022.
+﻿56 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 4 und 5 aufgehoben am 25. Mai 2022;
+Abs. 3 in der Fassung vom 3. Dezember 2024.
+﻿57 Aufgehoben am 25. Mai 2022.
+﻿58 Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
+﻿59 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
+﻿60 Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
+﻿61 Aufgehoben am 25. Mai 2022.
+﻿62 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 4 aufgehoben am 25. Mai 2022.
+﻿63 Neu eingefügt am 25. April 2007; Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu
 eingefügt am 25. Mai 2022.
-64 Aufgehoben am 25. Mai 2022.
-65 Abs. 2 (neu) in der Fassung vom 25. April 2007; Abs. 1 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
-66 Abs. 1 bis 3 in der Fassung vom 25. Mai 2022.
-67 Abs. 1 bis 3 in der Fassung vom 25. Mai 2022.
-68 Abs. 2 in der Fassung vom 25. April 2007 (Abs. 2 neu); Abs. 1 in der Fassung vom 25. Mai
+﻿64 Aufgehoben am 25. Mai 2022.
+﻿65 Abs. 2 (neu) in der Fassung vom 25. April 2007; Abs. 1 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
+﻿66 Abs. 1 bis 3 in der Fassung vom 25. Mai 2022.
+﻿67 Abs. 1 bis 3 in der Fassung vom 25. Mai 2022.
+﻿68 Abs. 2 in der Fassung vom 25. April 2007 (Abs. 2 neu); Abs. 1 in der Fassung vom 25. Mai
 2022.
-69 Neu eingefügt am 25. April 2007; Abs. 2 bis 4 in der Fassung vom 25. Mai 2022.
-70 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
-71 SRSZ 370.100.
-72 Überschrift und Abs. 1 in der Fassung vom 2. Mai 2022.
-73 Fassung vom 25. April 2007; Einleitungssatz in der Fassung vom 25. Mai 2022.
-74 Aufgehoben am 22. März 2000.
-75 Abs. 1 in der Fassung vom 25. Mai 2022.
-76 Fassung vom 22. März 2000; Bst. g und h neu eingefügt am 25. Mai 2022.
-77 Bst. g und h aufgehoben am 25. Mai 2022.
-78 Aufgehoben am 22. März 2000.
-79 Fassung vom 22. März 2000 (Abs. 3 neu).
-80 Fassung vom 22. März 2000.
-81 Überschrift und Abs. 3 in der Fassung vom 22. März 2000.
-82 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
-83 Neu eingefügt am 25. April 2007; Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
-84 Neu eingefügt am 21. Mai 2014; Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
-85 GS 15-549; SRSZ 140.510.
-86 Neu eingefügt am 25. April 2007.
-87 SRSZ 143.210; GS 19-384.
-88 Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-89 In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderungen vom 22. März 2000 am
-1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom
+﻿69 Neu eingefügt am 25. April 2007; Abs. 2 bis 4 in der Fassung vom 25. Mai 2022.
+﻿70 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
+﻿71 SRSZ 370.100.
+﻿72 Überschrift und Abs. 1 in der Fassung vom 2. Mai 2022.
+﻿73 Fassung vom 25. April 2007; Einleitungssatz in der Fassung vom 25. Mai 2022.
+﻿74 Aufgehoben am 22. März 2000.
+﻿75 Abs. 1 in der Fassung vom 25. Mai 2022.
+﻿76 Fassung vom 22. März 2000; Bst. g und h neu eingefügt am 25. Mai 2022.
+﻿77 Bst. g und h aufgehoben am 25. Mai 2022.
+﻿78 Aufgehoben am 22. März 2000.
+﻿79 Fassung vom 22. März 2000 (Abs. 3 neu).
+﻿80 Fassung vom 22. März 2000.
+﻿81 Überschrift und Abs. 3 in der Fassung vom 22. März 2000.
+﻿82 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
+﻿8 3 Neu eingefügt am 25. April 2007; Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
+﻿8 4 Neu eingefügt am 21. Mai 2014; Überschrift und Abs. 1 in der Fassung vom 25. Mai 2022.
+﻿85 GS 15-549; SRSZ 140.510.
+﻿86 Neu eingefügt am 25. April 2007.
+﻿87 SRSZ 143.210; GS 19-384.
+﻿8 8 Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+﻿89 In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderungen vom 22. März 2000 am 1. Juli
+2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom
 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember
 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am
 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174),
@@ -1172,8 +1226,10 @@ vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 23
 2011 (Abl 2010 2771), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom
 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906, 2178), vom 25. Mai 2022 am 1. Januar 2023
 (Abl 2022 3081), vom 25. Mai 2022 (GS 26-80c) am 1. Januar 2023 (Abl 2022 3159), vom
-6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082) und vom 5. Dezember 2023 am 1. Januar 2024 (Abl 2023 2885) in Kraft getreten.
-90 Aufgehoben am 17. Dezember 2013.
-91 Fassung vom 5. Dezember 2023.
+6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082), vom 5. Dezember 2023 am 1. Januar
+2024 (Abl 2023 2885) und vom 3. Dezember 2024 am 1. Januar 2025 (Abl 2024 2948) in Kraft
+getreten.
+﻿90 Aufgehoben am 17. Dezember 2013.
+﻿91 Fassung vom 3. Dezember 2024.
 
 20
