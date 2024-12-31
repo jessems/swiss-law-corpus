@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245258/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf-layout"
 ---
@@ -118,7 +118,7 @@ Das Arbeitsverhältnis der Angestellten wird durch schriftlichen Vertrag begrün
 
 ###### § 13[^19] b) Anstellungsbehörde
 
-1 Anstellungsbehörde sind der Regierungsrat und die Gerichte.
+<sup>1</sup> Anstellungsbehörde sind der Regierungsrat und die Gerichte.
 
 <sup>2</sup> Sie können ihre Kompetenzen als Anstellungsbehörde an die Vorsteher der Departemente und Anstalten, die Amtsvorsteher, die Präsidenten der Gerichte sowie an das Personalamt delegieren. Davon ausgenommen ist die Anstellung von Führungskräften I gemäss Einreihungsplan.
 
@@ -423,7 +423,7 @@ Die Besoldung setzt sich aus dem Jahreslohn gemäss §§ 44 f. sowie allfällige
 
 <sup>2</sup> Die Lohnminima und -maxima richten sich nach der Lohntabelle im Anhang.
 
-<sup>3</sup> Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 166.5 Punkten (Basisindex Dezember 1982 = 100).
+<sup>3</sup> Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 167.7 Punkten (Basisindex Dezember 1982 = 100).
 
 ###### § 43[^57]
 
@@ -650,32 +650,32 @@ Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. M
 
 # Anhang: Lohntabelle[^91]
 
-## Lohntabelle (Index 166.5)
+## Lohntabelle (Index 167.7)
 
 | Lohnband | Minimum | Maximum |
 |---|---|---|
-| 01 | 51 708 | 74 977 |
-| 02 | 54 329 | 81 495 |
-| 03 | 57 122 | 88 539 |
-| 04 | 60 098 | 94 956 |
-| 05 | 63 271 | 99 969 |
-| 06 | 66 657 | 105 317 |
-| 07 | 70 270 | 111 026 |
-| 08 | 74 127 | 117 121 |
-| 09 | 78 249 | 123 633 |
-| 10 | 82 654 | 130 593 |
-| 11 | 87 365 | 138 037 |
-| 12 | 92 406 | 146 002 |
-| 13 | 97 803 | 154 529 |
-| 14 | 103 583 | 163 661 |
-| 15 | 109 777 | 173 448 |
-| 16 | 116 418 | 183 941 |
-| 17 | 123 544 | 195 198 |
-| 18 | 131 190 | 207 281 |
-| 19 | 139 718 | 220 754 |
-| 20 | 149 498 | 236 208 |
+| 01 | 52 081 | 75 517 |
+| 02 | 54 721 | 82082 |
+| 03 | 57 534 | 89177 |
+| 04 | 60531 | 95 640 |
+| 05 | 63 727 | 100 689 |
+| 06 | 67 137 | 106076 |
+| 07 | 70 776 | 111826 |
+| 08 | 74661 | 117965 |
+| 09 | 78 813 | 124524 |
+| 10 | 83 249 | 131 534 |
+| 11 | 87 994 | 139032 |
+| 12 | 93072 | 147 054 |
+| 13 | 98 508 | 155642 |
+| 14 | 104329 | 164 840 |
+| 15 | 110569 | 174698 |
+| 16 | 117257 | 185 267 |
+| 17 | 124 434 | 196605 |
+| 18 | 132136 | 208775 |
+| 19 | 140 725 | 222 345 |
+| 20 | 150 576 | 237 910 |
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21-102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157), vom 10. Dezember 2008 (GS 22-48), vom 14. Dezember 2010 (GS 22-132), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7a), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10a), vom 25. Mai 2022 (GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c), vom 6. Dezember 2022 (GS 26-93) und vom 5. Dezember 2023 (GS 27-25).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21-102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157), vom 10. Dezember 2008 (GS 22-48), vom 14. Dezember 2010 (GS 22-132), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7a), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10a), vom 25. Mai 2022 (GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c), vom 6. Dezember 2022 (GS 26-93), vom 5. Dezember 2023 (GS 27-25) und vom 3. Dezember 2024 (GS 27-51).
 [^2]: Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
 [^3]: Abs. 1 in der Fassung vom 22. März 2000; Überschrift in der Fassung vom 25. Mai 2022.
 [^4]: Aufgehoben am 25. Mai 2022.
@@ -730,7 +730,7 @@ Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. M
 [^53]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde» ersetzt).
 [^54]: Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
 [^55]: Fassung vom 25. Mai 2022.
-[^56]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 4 und 5 aufgehoben am 25. Mai 2022; Abs. 3 in der Fassung vom 5. Dezember 2023.
+[^56]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 4 und 5 aufgehoben am 25. Mai 2022; Abs. 3 in der Fassung vom 3. Dezember 2024.
 [^57]: Aufgehoben am 25. Mai 2022.
 [^58]: Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
 [^59]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
@@ -763,6 +763,6 @@ Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. M
 [^86]: Neu eingefügt am 25. April 2007.
 [^87]: SRSZ 143.210; GS 19-384.
 [^88]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^89]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderungen vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174), vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 2300), vom 10. Dezember 2008 am 1. Januar 2009 (Abl 2008 2628), vom 14. Dezember 2010 am 1. Januar 2011 (Abl 2010 2771), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906, 2178), vom 25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081), vom 25. Mai 2022 (GS 26-80c) am 1. Januar 2023 (Abl 2022 3159), vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082) und vom 5. Dezember 2023 am 1. Januar 2024 (Abl 2023 2885) in Kraft getreten.
+[^89]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderungen vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174), vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 2300), vom 10. Dezember 2008 am 1. Januar 2009 (Abl 2008 2628), vom 14. Dezember 2010 am 1. Januar 2011 (Abl 2010 2771), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906, 2178), vom 25. Mai 2022 am 1. Januar 2023 (Abl 2022 3081), vom 25. Mai 2022 (GS 26-80c) am 1. Januar 2023 (Abl 2022 3159), vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082), vom 5. Dezember 2023 am 1. Januar 2024 (Abl 2023 2885) und vom 3. Dezember 2024 am 1. Januar 2025 (Abl 2024 2948) in Kraft getreten.
 [^90]: Aufgehoben am 17. Dezember 2013.
-[^91]: Fassung vom 5. Dezember 2023.
+[^91]: Fassung vom 3. Dezember 2024.
