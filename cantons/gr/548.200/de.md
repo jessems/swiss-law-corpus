@@ -3,224 +3,128 @@ jurisdiction: "GR"
 number: "548.200"
 title: "Gesetz über Mutterschaftsbeiträge"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/245014/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8218"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-548.200
-
 Gesetz über Mutterschaftsbeiträge
-Vom 8. Dezember 1991 (Stand 1. August 2009)
 
-Vom Volke angenommen am 8. Dezember 19911)
-Art. 1
-Grundsatz
-1
-Der Kanton gewährt der Mutter oder dem Vater (im folgenden Elternteile genannt)
-nach der Geburt eines Kindes während einer bestimmten Zeit Beiträge, sofern sie
-oder er zur persönlichen Pflege und Betreuung des Kindes einer finanziellen Unterstützung bedarf.
-2
-Anerkannte Flüchtlinge, die in die Unterstützungszuständigkeit des Bundes fallen,
-vorläufig aufgenommene Personen sowie Asylsuchende sind von diesem Gesetz
-ausgenommen. *
-Art. 2
-Anspruchsberechtigung
-1
-Der Anspruch auf Beiträge ist gegeben, wenn:
-a)
-b)
-c)
-d)
-e)
+Vom 8. Dezember 1991 (Stand 1. Januar 2025)
 
-der Lebensbedarf durch das anrechenbare Einkommen nicht gedeckt ist;
-das Reinvermögen nach kantonalem Steuergesetz den zweifachen Betrag der
-Vermögensfreigrenzen, die bei den Ergänzungsleistungen zur AHV und IV
-(EL) für Alleinstehende und Ehepaare massgebend sind, nicht übersteigt;
-der betreuende Elternteil mit dem Kind im gleichen Haushalt lebt;
-der betreuende Elternteil den zivilrechtlichen Wohnsitz im Kanton hat und
-sich hier auch tatsächlich aufhält; und
-die Erwerbstätigkeit beim betreuenden Elternteil ein halbes Arbeitspensum
-nicht übersteigt.
+Vom Volke angenommen am 8. Dezember 1991[^1]
 
-Art. 3
-Höhe der Beiträge
-1
-Die Beiträge entsprechen dem Differenzbetrag zwischen dem Lebensbedarf und
-dem anrechenbaren Einkommen.
-2
-Verändern sich die Verhältnisse während der Bezugszeit, sind die Beiträge entsprechend anzupassen.
-1)
+###### Art. 1 Grundsatz
 
-B vom 10. September 1990, 318; GRP 1990/91, 646 (1. Lesung), GRP 1991/92, 165 (2. Lesung)
+<sup>1</sup> Der Kanton gewährt der Mutter oder dem Vater (im folgenden Elternteile genannt) nach der Geburt eines Kindes während einer bestimmten Zeit Beiträge, sofern sie oder er zur persönlichen Pflege und Betreuung des Kindes einer finanziellen Unterstützung bedarf.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Anerkannte Flüchtlinge, die in die Unterstützungszuständigkeit des Bundes fallen, vorläufig aufgenommene Personen sowie Asylsuchende sind von diesem Gesetz ausgenommen. \*
 
-1
+###### Art. 2 Anspruchsberechtigung
 
-548.200
-Art. 4
-Lebensbedarf
-1
-Als Lebensbedarf gelten die Einkommensgrenzen für Alleinstehende und Ehepaare
-nach den im Kanton massgebenden Bestimmungen über die EL. Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von 20 Prozent der Einkommensgrenze alleinstehender Elternteile angerechnet.
-2
-Zusätzlich werden folgende Ausgaben anerkannt:
-a)
+<sup>1</sup> Der Anspruch auf Beiträge ist gegeben, wenn:
 
-die Mietkosten nach den Bestimmungen über die EL ohne Anrechnung eines
-Selbstbehaltes. Bei alleinstehenden Elternteilen in Wohn- und Wirtschaftsgemeinschaften werden die Kosten anteilmässig angerechnet;
-b)
-Hypothekarzinsen höchstens bis zur Höhe des Liegenschaftsertrages.
-c) * …
-Art. 5
-Anrechenbares Einkommen
-1
-Als anrechenbares Einkommen gelten sämtliche während der Beitragszeit anfallenden Einkünfte des betreuenden Elternteils respektive der verheirateten oder zusammenlebenden Eltern.
-2
-Verzichtet der nicht das Kind betreuende Elternteil ohne zwingenden Grund auf ein
-zumutbares Erwerbseinkommen, wird dieses in die Berechnung einbezogen.
-3
-Bei alleinstehenden Elternteilen in Wohn- und Wirtschaftsgemeinschaften ist für
-deren Haushaltsführung ein angemessener Betrag als Einkommen anzurechnen.
-4
-1/20 des Reinvermögens wird als monatliches Einkommen angerechnet, soweit
-dieses die bei den EL für Alleinstehende und Ehepaare massgeblichen Vermögensfreigrenzen übersteigt.
-Art. 6
-Bemessungsperiode
-1
-Die Bemessungsperiode für die Ermittlung des massgebenden Lebensbedarfs und
-Einkommens entspricht der Beitragsdauer.
-Art. 7
-Beitragsdauer und -modus
-1
-Die Beiträge werden für zehn Monate nach der Geburt ausgerichtet.
-2
-In Härtefällen können die Beiträge für längstens 15 Monate ausgerichtet werden.
-3
-Die Auszahlung der Beiträge erfolgt in der Regel monatlich.
-Art. 8
-Anmeldung und Meldepflicht
-1
-Die Beiträge sind bis spätestens drei Monate nach der Entstehung des Anspruchs
-geltend zu machen.
-2
-Der ansprucherhebende Elternteil hat die zur Ermittlung der Beitragsberechtigung
-und -höhe erforderlichen Auskünfte über die persönlichen und finanziellen Verhältnisse zu erteilen. Er hat auf Verlangen die erforderlichen Unterlagen einzureichen.
+- a) der Lebensbedarf durch das anrechenbare Einkommen nicht gedeckt ist;
+- b) das Reinvermögen nach kantonalem Steuergesetz den zweifachen Betrag der Vermögensfreigrenzen, die bei den Ergänzungsleistungen zur AHV und IV (EL) für Alleinstehende und Ehepaare massgebend sind, nicht übersteigt;
+- c) der betreuende Elternteil mit dem Kind im gleichen Haushalt lebt;
+- d) der betreuende Elternteil den zivilrechtlichen Wohnsitz im Kanton hat und sich hier auch tatsächlich aufhält; und
+- e) die Erwerbstätigkeit beim betreuenden Elternteil ein halbes Arbeitspensum nicht übersteigt.
 
-2
+###### Art. 3 Höhe der Beiträge
 
-548.200
-3
+<sup>1</sup> Die Beiträge entsprechen dem Differenzbetrag zwischen dem Lebensbedarf und dem anrechenbaren Einkommen.
 
-Änderungen der persönlichen oder finanziellen Verhältnisse während der Beitragsdauer sind unverzüglich zu melden.
-Art. 9
-Sicherung der Beiträge
-1
-Beiträge im Sinne dieses Gesetzes sind nicht abtretbar. Jede Abtretung von Beitragsansprüchen ist nichtig.
-Art. 10
-Festlegung und Auszahlung
-1
-Die Festlegung und Auszahlung der Beiträge obliegt dem kantonalen Sozialdienst.
-Dieser befindet in einer Verfügung über Anspruchsberechtigung, Höhe und Dauer
-der Beiträge.
-Art. 11
-Rückerstattung
-1
-Wer durch unwahre oder unvollständige Angaben Beiträge erwirkt oder entscheidende Änderungen der Verhältnisse nicht meldet, hat die zu Unrecht bezogenen Beiträge zurückzuerstatten. Die Rückerstattungspflicht verjährt nach fünf Jahren.
-Art. 12
-Auskunfts- und Schweigepflicht
-1
-Die Behörden des Kantons und der Gemeinden, die Arbeitgeber und die mit dem
-ansprucherhebenden Elternteil in Verbindung stehenden sozialen Institutionen sind
-verpflichtet, kostenlos die zum Vollzug dieses Gesetzes erforderlichen Auskünfte zu
-erteilen und die notwendigen Unterlagen einzureichen. Die mit dem Vollzug dieses
-Gesetzes betrauten Personen unterliegen bezüglich ihren Wahrnehmungen der
-Schweigepflicht.
-Art. 13 *
-Rechtsmittel
-1
-Gegen die gestützt auf dieses Gesetz ergangenen Verfügungen kann innert 30 Tagen seit Zustellung Beschwerde beim Verwaltungsgericht eingereicht werden.
-Art. 14
-Vollzug
-1
-Die Regierung ist für den Vollzug zuständig und erlässt die erforderlichen Ausführungsbestimmungen2).
-Art. 15
-Inkrafttreten
-1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens3) dieses Gesetzes.
+<sup>2</sup> Verändern sich die Verhältnisse während der Bezugszeit, sind die Beiträge entsprechend anzupassen.
 
-2)
-3)
+###### Art. 4 Lebensbedarf
 
-BR 548.210
-Mit RB vom 17. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
+<sup>1</sup> Als Lebensbedarf gelten die Einkommensgrenzen für Alleinstehende und Ehepaare nach den im Kanton massgebenden Bestimmungen über die EL. Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von 20 Prozent der Einkommensgrenze alleinstehender Elternteile angerechnet.
 
-3
+<sup>2</sup> Zusätzlich werden folgende Ausgaben anerkannt:
 
-548.200
+- a) die Mietkosten nach den Bestimmungen über die EL ohne Anrechnung eines Selbstbehaltes. Bei alleinstehenden Elternteilen in Wohn- und Wirtschaftsgemeinschaften werden die Kosten anteilmässig angerechnet;
+- b) Hypothekarzinsen höchstens bis zur Höhe des Liegenschaftsertrages.
+- c) \*…
+
+###### Art. 5 Anrechenbares Einkommen
+
+<sup>1</sup> Als anrechenbares Einkommen gelten sämtliche während der Beitragszeit anfallenden Einkünfte des betreuenden Elternteils respektive der verheirateten oder zusammenlebenden Eltern.
+
+<sup>2</sup> Verzichtet der nicht das Kind betreuende Elternteil ohne zwingenden Grund auf ein zumutbares Erwerbseinkommen, wird dieses in die Berechnung einbezogen.
+
+<sup>3</sup> Bei alleinstehenden Elternteilen in Wohn- und Wirtschaftsgemeinschaften ist für deren Haushaltsführung ein angemessener Betrag als Einkommen anzurechnen.
+
+<sup>4</sup> 1/20 des Reinvermögens wird als monatliches Einkommen angerechnet, soweit dieses die bei den EL für Alleinstehende und Ehepaare massgeblichen Vermögensfreigrenzen übersteigt.
+
+###### Art. 6 Bemessungsperiode
+
+<sup>1</sup> Die Bemessungsperiode für die Ermittlung des massgebenden Lebensbedarfs und Einkommens entspricht der Beitragsdauer.
+
+###### Art. 7 Beitragsdauer und -modus
+
+<sup>1</sup> Die Beiträge werden für zehn Monate nach der Geburt ausgerichtet.
+
+<sup>2</sup> In Härtefällen können die Beiträge für längstens 15 Monate ausgerichtet werden.
+
+<sup>3</sup> Die Auszahlung der Beiträge erfolgt in der Regel monatlich.
+
+###### Art. 8 Anmeldung und Meldepflicht
+
+<sup>1</sup> Die Beiträge sind bis spätestens drei Monate nach der Entstehung des Anspruchs geltend zu machen.
+
+<sup>2</sup> Der ansprucherhebende Elternteil hat die zur Ermittlung der Beitragsberechtigung und -höhe erforderlichen Auskünfte über die persönlichen und finanziellen Verhältnisse zu erteilen. Er hat auf Verlangen die erforderlichen Unterlagen einzureichen.
+
+<sup>3</sup> Änderungen der persönlichen oder finanziellen Verhältnisse während der Beitragsdauer sind unverzüglich zu melden.
+
+###### Art. 9 Sicherung der Beiträge
+
+<sup>1</sup> Beiträge im Sinne dieses Gesetzes sind nicht abtretbar. Jede Abtretung von Beitragsansprüchen ist nichtig.
+
+###### Art. 10 Festlegung und Auszahlung
+
+<sup>1</sup> Die Festlegung und Auszahlung der Beiträge obliegt dem kantonalen Sozialdienst. Dieser befindet in einer Verfügung über Anspruchsberechtigung, Höhe und Dauer der Beiträge.
+
+###### Art. 11 Rückerstattung
+
+<sup>1</sup> Wer durch unwahre oder unvollständige Angaben Beiträge erwirkt oder entscheidende Änderungen der Verhältnisse nicht meldet, hat die zu Unrecht bezogenen Beiträge zurückzuerstatten. Die Rückerstattungspflicht verjährt nach fünf Jahren.
+
+###### Art. 12 Auskunfts- und Schweigepflicht
+
+<sup>1</sup> Die Behörden des Kantons und der Gemeinden, die Arbeitgeber und die mit dem ansprucherhebenden Elternteil in Verbindung stehenden sozialen Institutionen sind verpflichtet, kostenlos die zum Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen einzureichen. Die mit dem Vollzug dieses Gesetzes betrauten Personen unterliegen bezüglich ihren Wahrnehmungen der Schweigepflicht.
+
+###### Art. 13 \* Rechtsmittel
+
+<sup>1</sup> Gegen die gestützt auf dieses Gesetz ergangenen Verfügungen kann innert 30 Tagen seit Zustellung Beschwerde beim Obergericht eingereicht werden. \*
+
+###### Art. 14 Vollzug
+
+<sup>1</sup> Die Regierung ist für den Vollzug zuständig und erlässt die erforderlichen Ausführungsbestimmungen[^2].
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Die Regierung bestimmt den Zeitpunkt des Inkrafttretens[^3] dieses Gesetzes.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-08.12.1991
-03.03.2002
-31.08.2006
-10.12.2008
 
-4
-
-Inkrafttreten
-01.01.1992
-01.06.2002
-01.01.2007
-01.08.2009
-
-Element
-Erlass
-Art. 4 Abs. 2, c)
-Art. 13
-Art. 1 Abs. 2
-
-Änderung
-Erstfassung
-aufgehoben
-totalrevidiert
-eingefügt
-
-AGS Fundstelle
-2006, 3318
--
-
-548.200
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 08.12.1991 | 01.01.1992 | Erlass | Erstfassung | - |
+| 03.03.2002 | 01.06.2002 | Art. 4 Abs. 2, c) | aufgehoben | - |
+| 31.08.2006 | 01.01.2007 | Art. 13 | totalrevidiert | 2006, 3318 |
+| 10.12.2008 | 01.08.2009 | Art. 1 Abs. 2 | eingefügt | - |
+| 14.06.2022 | 01.01.2025 | Art. 13 Abs. 1 | geändert | 2023-008 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1 Abs. 2
-Art. 4 Abs. 2, c)
-Art. 13
 
-Beschluss
-08.12.1991
-10.12.2008
-03.03.2002
-31.08.2006
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.12.1991 | 01.01.1992 | Erstfassung | - |
+| Art. 1 Abs. 2 | 10.12.2008 | 01.08.2009 | eingefügt | - |
+| Art. 4 Abs. 2, c) | 03.03.2002 | 01.06.2002 | aufgehoben | - |
+| Art. 13 | 31.08.2006 | 01.01.2007 | totalrevidiert | 2006, 3318 |
+| Art. 13 Abs. 1 | 14.06.2022 | 01.01.2025 | geändert | 2023-008 |
 
-Inkrafttreten
-01.01.1992
-01.08.2009
-01.06.2002
-01.01.2007
-
-Änderung
-Erstfassung
-eingefügt
-aufgehoben
-totalrevidiert
-
-AGS Fundstelle
-2006, 3318
-
-5
+[^1]: B vom 10. September 1990, 318; GRP 1990/91, 646 (1. Lesung), GRP 1991/92, 165 (2. Lesung)
+[^2]: BR 548.210
+[^3]: Mit RB vom 17. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
