@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.162"
 title: "Personalreglement des Kantonsspitals Winterthur"
 lang: "de"
-version: "2023-08-01"
-source: "https://zh.odat.ch/cc/813.162-122.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/813.162-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23780"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -93,7 +93,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Befristete Arbeitsverhältnisse sind zulässig:
 
-- a. im Rahmen von § 13 Abs. 2 PG,
+- a. im Rahmen von § 13 Abs. 2 PG[^3],
 - b. [^8] für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 - c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert wird,
 - d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung von befristeten Projekten oder anderen besonderen Aufgaben, die eine Anstellung auf Zeit erfordern.
@@ -110,7 +110,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 ###### § 7[^4] Sachlich zureichende Kündigungsgründe – a. allgemein
 
-<sup>1</sup> Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG sind insbesondere:
+<sup>1</sup> Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG[^3] sind insbesondere:
 
 - a. die Auflösung der Vereinbarung über eine Drittmittelfinanzierung und der Abbruch des finanzierten Projekts,
 - b. das Auslaufen der Drittmittel, mit denen die Stelle finanziert wird.
@@ -169,7 +169,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Die Gesamtvergütung eines Mitglieds des ärztlichen Kaders beträgt höchstens 1 Mio. Franken pro Jahr. Sie umfasst insbesondere allfällige Entschädigungen Dritter und Einnahmen, die mit Gutachten, Zeugnissen und Berichten für Patientinnen und Patienten oder Dritte erzielt werden.
 
-<sup>4</sup> Der Grundlohn wird in der Regel bei der BVK Personalvorsorge des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach § 14 Abs. 2 KSWG.
+<sup>4</sup> Der Grundlohn wird in der Regel bei der BVK Personalvorsorge des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach § 14 Abs. 2 KSWG[^2].
 
 <sup>5</sup> Der Spitalrat erlässt ein Vergütungsreglement.
 
@@ -179,7 +179,11 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
-###### § 13[^10]
+###### § 13[^10][^11] Sollarbeitszeit
+
+<sup>1</sup> Die Wochenarbeitszeit der Assistenzärztinnen und -ärzte sowie der stellvertretenden Oberärztinnen und -ärzte ohne Facharzttitel beträgt 46 Stunden.
+
+<sup>2</sup> Davon können durchschnittlich mindestens vier Stunden für Weiterbildung genutzt werden.
 
 ###### § 14[^4] Versicherungen
 
@@ -250,7 +254,7 @@ Das Kantonsspital Winterthur unterstützt die Entwicklung und Verwertung von Erf
 
 <sup>1</sup> Die Verwertungsrechte an einem urheberrechtlich geschützten Werk, das in Ausübung der dienstlichen Tätigkeit geschaffen wurde, stehen dem Kantonsspital Winterthur zu, soweit keine anders lautenden Vereinbarungen getroffen wurden.
 
-<sup>2</sup> Die Spitaldirektion kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich geschützten Werkes von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht[^11] gilt sinngemäss.
+<sup>2</sup> Die Spitaldirektion kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich geschützten Werkes von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht[^12] gilt sinngemäss.
 
 ###### § 22a[^5] Weitere Arbeitsergebnisse
 
@@ -266,34 +270,52 @@ Die Spitaldirektion passt Bewilligungen, Auflagen und andere im Zeitpunkt des In
 
 ###### § 24 Inkrafttreten
 
-Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^12] in Kraft[^13].
+Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^13] in Kraft[^14].
+
+# Übergangsbestimmungen zur Änderung vom 31. Oktober 2024
+
+(OS 79, 468)
+
+<sup>1</sup> Die Wochenarbeitszeit gemäss § 13 wird schrittweise wie folgt eingeführt:
+
+- a. vom 1. Januar bis 31. Dezember 2025: 49 Stunden pro Woche,
+- b. vom 1. Januar bis 31. Dezember 2026: 48 Stunden pro Woche,
+- c. vom 1. Januar bis 31. Dezember 2027: 47 Stunden pro Woche.
+
+<sup>2</sup> Die Spitaldirektion kann den Kliniken eine frühere Verkürzung der Wochenarbeitszeit erlauben.
+
+<sup>3</sup> Die Assistenzärztinnen und -ärzte sowie die stellvertretenden Oberärztinnen und -ärzte ohne Facharzttitel unterstützen das Kantonsspital Winterthur während der Einführung bei der Feststellung und Umsetzung von Projekten zur Effizienzsteigerung.
 
 # und Abweichungen zu kantonalen Bestimmungen Sonntags-, Schicht- und Pikettdienst (§ 12) Assistenz-/Oberärztinnen und Assistenz-/Oberärzte
 
 *Dienstart a. Verlängerung Tagesarbeitszeit (20.00–06.00 Uhr)*
 
-|  | Entschädigung Schichtzulage gemäss § 132 VVO |
-|---|---|
-| Tagesarbeitszeit | Fr. 5.75/Std. (4 Ferienwochen/Jahr) Fr. 5.85/Std. (5 Ferienwochen/Jahr) |
-| (20.00–06.00 Uhr) | Fr. 6.00/Std. (6 Ferienwochen/Jahr) |
-| Uhr) | b. Nachtdienst (23.00–06.00 Uhr) Finanzielle Zusätzliche Entschädigung Entschädigung als Arbeitszeit gemäss Arbeitsgesetz Fr. 120.00 10%, max. 0,80 Std. |
-| c. Pikett- oder Hintergrunddienst mit Pikettdienst Pikett- oder HintergrundPikettdienst | Zusätzliche Anrechnung von Wegzeit als Arbeitszeit bei einer vorgegebenen Interventionszeit von höchstens 30 Minuten 30 Min. |
+|  |  | Entschädigung Schichtzulage gemäss § 132 VVO |
+|---|---|---|
+| Tagesarbeitszeit (20.00–06.00 Uhr) |  | Fr. 5.75/Std. (4 Ferienwochen/Jahr) |
+| Fr. 5.85/Std. (5 Ferienwochen/Jahr) |  |  |
+| Fr. 6.00/Std. (6 Ferienwochen/Jahr) |  |  |
+| Uhr) | b. Nachtdienst (23.00–06.00 Uhr) Finanzielle | Zusätzliche Entschädigung |
+| Entschädigung | als Arbeitszeit gemäss Arbeitsgesetz |  |
+| Fr. 120.00 | 10%, max. 0,80 Std. |  |
+| c. Pikett- oder Hintergrunddienst mit Pikettdienst Pikett- oder HintergrundPikettdienst | Zusätzliche Anrechnung von Wegzeit als Arbeitszeit bei einer vorgegebenen Interventionszeit von höchstens 30 Minuten 30 Min. |  |
 
 # Angestellte
 
 *Pikett-/Hintergrunddienst*
 
-| Pikett-/Hintergrunddienst | Finanzielle Entschädigung | Zusätzliche Anrechnung als Arbeitszeit bei einer vorgegebenen von höchstens 30 Pikettdienstzeit | Interventionszeit Minuten Wegzeit |
+| Pikett-/Hintergrunddienst | Finanzielle Entschädigung | Zusätzliche Anrechnung als Arbeitszeit bei einer vorgegebenen Interventionszeit von höchstens 30 Minuten |  |
 |---|---|---|---|
+| Pikettdienstzeit | Wegzeit |  |  |
 | a. Pikettdienst im Allgemeinen Pikettdienst im Allgemeinen | Fr. 1.60/Std. | 10% der Pikettdienstzeit | 30 Min. |
 | b. Pikettdienst Pflegebereich Pikettdienst Pflegebereich ungeplant |  | 20% der Pikettdienstzeit\* | 30 Min. |
 | c. Pikettdienst Nacht Hebammen Pikettdienst Nacht Hebammen | Fr. 50.00 | 10% der Pikettdienstzeit | 30 Min. |
 | d. Pikettdienst Nacht Interdisziplinäre Fachbereiche OPS/Anästhesie Pikettdienst Nacht Interdisziplinäre OPS/Anästhesie | Fr. 100.00 | 2 Std. |  |
-| e. Pikettdienst für Transporte Neonatologie in andere Pikettdienst für Transporte der Neonatologie in andere Spitäler Pikettdienst Medizinaltechnik und Elektrowerkstatt | Fr. 50.00/Einsatz | 10% der Pikettdienstzeit | 30 Min. |
-| f. Pikettdienst Medizinaltechnik und Elektrowerkstatt Sa./So./Feiertage, 07.00–17.00 Uhr Sa./So./Feiertage, 07.00–17.00 Uhr Pikettdienst Informatik | Fr. 50.00/Einsatz |  |  |
-| g. Pikettdienst Informatik Mo.–Fr. 17.00–07.00 Sa./So. 24 Std. 17.00–07.00 Uhr | Fr. 50.00/Einsatz Fr. 50.00/Einsatz |  |  |
-| h. Pikettdienst Kardiologie Mo.–Fr. 17.00–08.00 Sa./So. Feiertage 24 Std. Pikettdienst Kardiologie 17.00–08.00 Uhr | Fr. 50.00/Einsatz |  |  |
-| Sa./So. Feiertage 24 Std. | Fr. 75.00/Einsatz |  |  |
+| e. Pikettdienst für Transporte Neonatologie in andere Pikettdienst für Transporte der Neonatologie in andere Spitäler | Fr. 50.00/Einsatz | 10% der Pikettdienstzeit | 30 Min. |
+| f. Pikettdienst Medizinaltechnik und Elektrowerkstatt Sa./So./Feiertage, 07.00–17.00 Uhr Pikettdienst Medizinaltechnik und Elektrowerkstatt Sa./So./Feiertage, 07.00–17.00 Uhr | Fr. 50.00/Einsatz |  |  |
+| g. Pikettdienst Informatik Mo.–Fr. 17.00–07.00 Sa./So. 24 Std. Pikettdienst Informatik 17.00–07.00 Uhr | Fr. 50.00/Einsatz Fr. 50.00/Einsatz |  |  |
+| h. Pikettdienst Kardiologie Mo.–Fr. 17.00–08.00 Sa./So. Feiertage 24 Std. Pikettdienst Kardiologie 17.00–08.00 Uhr Sa./So. Feiertage 24 Std. | Fr. 50.00/Einsatz |  |  |
+| Fr. 75.00/Einsatz |  |  |  |
 
 *\ Die zusätzliche Anrechnung tionszeit von mehr*
 
@@ -303,13 +325,14 @@ Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Gene
 [^4]: Fassung gemäss B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-07-22).
 [^5]: Eingefügt durch B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-07-22).
 [^6]: Eingefügt durch B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2023 (OS 78, 286).
-[^7]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00005). Anrechnung der Pikettdienstzeit als Arbeitszeit erfolgt auch bei einer vorgegebenen Interventionszeit von mehr als 30 Minuten.
+[^7]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00005).
 [^8]: Fassung gemäss B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2023 (OS 78, 286).
 [^9]: LS 177.111.
 [^10]: Aufgehoben durch B vom 14. März 2022 (OS 77, 350; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-07-22).
-[^11]: SR 220.
-[^12]: Vom Regierungsrat genehmigt am 14. Juli 2010.
-[^13]: Inkrafttreten: 1. September 2010.
-[^14]: Eingefügt durch B vom 20. Dezember 2012 (OS 68, 227; ABl 2013-03-08). In Kraft seit 1. September 2010.
-[^15]: Fassung gemäss B vom 20. Dezember 2012 (OS 68, 227; ABl 2013-03-08). In Kraft seit 1. September 2010.
-[^16]: Heute: BVK Personalvorsorge des Kantons Zürich.
+[^11]: Eingefügt durch B vom 31. Oktober 2024 (OS 79, 468; ABl 2024-11-29). In Kraft seit 1. Januar 2025. Anrechnung der Pikettdienstzeit als Arbeitszeit erfolgt auch bei einer vorgegebenen Interventionszeit von mehr als 30 Minuten.
+[^12]: SR 220.
+[^13]: Vom Regierungsrat genehmigt am 14. Juli 2010.
+[^14]: Inkrafttreten: 1. September 2010.
+[^15]: Eingefügt durch B vom 20. Dezember 2012 (OS 68, 227; ABl 2013-03-08). In Kraft seit 1. September 2010.
+[^16]: Fassung gemäss B vom 20. Dezember 2012 (OS 68, 227; ABl 2013-03-08). In Kraft seit 1. September 2010.
+[^17]: Heute: BVK Personalvorsorge des Kantons Zürich.
