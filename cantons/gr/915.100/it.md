@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/245089/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249244/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.100
 
 Legge sulle bonifiche fondiarie del Cantone dei Grigioni
-del 5 aprile 1981 (stato 1 gennaio 2016)
+del 5 aprile 1981 (stato 1 gennaio 2025)
 
 accettata dal Popolo il 5 aprile 19811)
 
@@ -80,7 +80,8 @@ dell'interno e dell'economia pubblica.
 Bisogna procedere analogamente nel caso di mutamenti del comprensorio. Trattandosi di bonifiche eseguite da un consorzio, al posto del municipio (della sovrastanza)
 subentra in questo caso la sovrastanza del consorzio.
 3
-La decisione del Dipartimento può essere impugnata con ricorso al Tribunale amministrativo. *
+La decisione del Dipartimento può essere impugnata con ricorso al Tribunale
+d'appello. *
 Art. 7
 Ente responsabile
 1
@@ -207,8 +208,8 @@ Se la procedura viene eseguita da un'autorità, quest'ultima si assume i diritti
 Art. 18 *
 Impugnazione della decisione e dell'ordine
 1
-Il decreto d'esecuzione e l'ordine d'ufficio possono essere impugnati mediante ricorso direttamente presso il Tribunale amministrativo. Il ricorso deve rivolgersi contro il comune responsabile dell'esecuzione o, nel caso di un ordine dato dal Governo,
-contro il Cantone.
+Il decreto d'esecuzione e l'ordine d'ufficio possono essere impugnati mediante ricorso direttamente presso il Tribunale d'appello. Il ricorso deve rivolgersi contro il
+comune responsabile dell'esecuzione o, nel caso di un ordine dato dal Governo, contro il Cantone. *
 Art. 19
 Spese di preparazione
 1
@@ -376,17 +377,16 @@ Si può disporre dei nuovi fondi assegnati solo dopo l'acquisto della proprietà
 Art. 37
 Autorità d'impugnazione
 1
-La commissione di stima e il Tribunale amministrativo cantonale sono le autorità
-d'impugnazione.
+Le commissioni di stima e il Tribunale d'appello sono le autorità d'impugnazione. *
 Art. 38
 Pubblica esposizione
 1
 Le disposizioni nonché i relativi piani ed elenchi devono rimanere esposti pubblicamente per 30 giorni, e in modo particolare: *
 a) * il comprensorio e l'elenco dei proprietari fondiari partecipanti,
+b) * il progetto d'esposizione,
 8
 
 915.100
-b) * il progetto d'esposizione,
 c)
 i piani, gli elenchi e la stima del vecchio possesso,
 d)
@@ -444,8 +444,7 @@ Art. 43 *
 Ricorso
 1
 Sia i proprietari fondiari interessati sia l'ente responsabile dell'operazione possono
-presentare ricorso al Tribunale amministrativo entro 30 giorni dal recapito contro le
-decisioni della commissione di stima.
+presentare ricorso al Tribunale d'appello entro 30 giorni dal recapito contro le decisioni della commissione di stima. *
 Art. 44 *
 Esclusione della procedura d'opposizione e di ricorso *
 1
@@ -454,7 +453,8 @@ d'esposizione. *
 2
 Le opposizioni contro l'elenco dei proprietari fondiari sono giudicate dal dipartimento competente.
 3
-Contro la decisione d'opposizione è possibile inoltrare ricorso al Tribunale amministrativo. *
+Contro la decisione su opposizione è possibile inoltrare ricorso al Tribunale
+d'appello. *
 4
 Le opposizioni contro il progetto d'esposizione si conformano all'articolo 44bis
 segg.
@@ -473,8 +473,7 @@ chi è coinvolto dal progetto esposto e può addurre un interesse legittimo per 
 suo annullamento o la sua modifica;
 b)
 il comune interessato;
-c)
-le organizzazioni svizzere per la protezione dell'ambiente, per e in quanto fruiscano anche del ricorso di diritto amministrativo al Tribunale federale.
+c) * le organizzazioni svizzere per la protezione dell'ambiente, per e in quanto possano presentare ricorso in materia di diritto pubblico al Tribunale federale.
 
 10
 
@@ -674,6 +673,12 @@ Decisione
 18.04.2007
 18.04.2007
 18.11.2014
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 14
 
@@ -704,6 +709,12 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2016
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
@@ -732,6 +743,12 @@ Art. 44quater cpv. 3
 Art. 49 cpv. 1
 Art. 50bis
 Art. 49 cpv. 2
+Art. 6 cpv. 3
+Art. 18 cpv. 1
+Art. 37 cpv. 1
+Art. 43 cpv. 1
+Art. 44 cpv. 3
+Art. 44ter cpv. 1, c)
 
 Cambiamento
 prima versione
@@ -759,6 +776,12 @@ modifica
 abrogazione
 modifica
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 
 Rimando AGS
@@ -777,6 +800,12 @@ Rimando AGS
 2006, 3330
 2006, 3330
 2014-031
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 915.100
 
@@ -785,22 +814,28 @@ Elemento
 atto normativo
 Art. 6
 Art. 6 cpv. 3
+Art. 6 cpv. 3
 Art. 8 cpv. 2
 Art. 9 cpv. 3
 Art. 11
 Art. 18
+Art. 18 cpv. 1
 Art. 36 cpv. 1
+Art. 37 cpv. 1
 Art. 38 cpv. 1
 Art. 38 cpv. 1, a)
 Art. 38 cpv. 1, b)
 Art. 39 cpv. 1
 Art. 43
+Art. 43 cpv. 1
 Art. 44
 Art. 44
 Art. 44 cpv. 1
 Art. 44 cpv. 3
+Art. 44 cpv. 3
 Art. 44bis
 Art. 44ter
+Art. 44ter cpv. 1, c)
 Art. 44quater
 Art. 44quater cpv. 3
 Art. 44quinquies
@@ -813,22 +848,28 @@ Decisione
 05.04.1981
 15.08.1995
 31.08.2006
+14.06.2022
 31.08.2006
 31.08.2006
 31.08.2006
 31.08.2006
+14.06.2022
 31.08.2006
-31.08.2006
-06.06.1993
-06.06.1993
-31.08.2006
-31.08.2006
-06.06.1993
-31.08.2006
-31.08.2006
+14.06.2022
 31.08.2006
 06.06.1993
 06.06.1993
+31.08.2006
+31.08.2006
+14.06.2022
+06.06.1993
+31.08.2006
+31.08.2006
+31.08.2006
+14.06.2022
+06.06.1993
+06.06.1993
+14.06.2022
 06.06.1993
 31.08.2006
 06.06.1993
@@ -841,22 +882,28 @@ Entrata in vigore
 01.07.1981
 01.01.1996
 01.01.2007
+01.01.2025
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2025
 01.01.2007
-01.01.2007
-01.07.1993
-01.07.1993
-01.01.2007
-01.01.2007
-01.07.1993
-01.01.2007
-01.01.2007
+01.01.2025
 01.01.2007
 01.07.1993
 01.07.1993
+01.01.2007
+01.01.2007
+01.01.2025
+01.07.1993
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2025
+01.07.1993
+01.07.1993
+01.01.2025
 01.07.1993
 01.01.2007
 01.07.1993
@@ -870,6 +917,7 @@ prima versione
 revisione totale
 modifica
 modifica
+modifica
 introduzione
 revisione totale
 revisione totale
@@ -878,13 +926,18 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 revisione totale
+modifica
 revisione totale
 modifica titolo
 modifica
 modifica
+modifica
 introduzione
 introduzione
+modifica
 introduzione
 abrogazione
 introduzione
@@ -896,17 +949,23 @@ abrogazione
 Rimando AGS
 1995, 3412
 2006, 3328
+2023-008
 2006, 3328
 2006, 3329
 2006, 3329
 2006, 3329
+2023-008
+2006, 3329
+2023-008
 2006, 3329
 2006, 3329
-2006, 3329
+2006, 3330
+2023-008
 2006, 3330
 2006, 3330
 2006, 3330
-2006, 3330
+2023-008
+2023-008
 2006, 3330
 2014-031
 -
