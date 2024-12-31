@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233486/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Anstellungsverhältnis der Lehrpersonen
 (Lehrpersonenverordnung, LPV)
-vom 25. April 2008 (Stand 1. Januar 2024)
+vom 25. April 2008 (Stand 1. Januar 2025)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 36 und 120 des Bildungsgesetzes vom 16. März
 20061),
@@ -23,18 +23,19 @@ Art. 1
 
 Geltungsbereich
 
-Diese Verordnung regelt das Anstellungsverhältnis der Lehrpersonen
-der kantonalen Schulen und der Schulen der Einwohnergemeinden (ausgenommen Musikschulen).
 1
 
+Diese Verordnung regelt das Anstellungsverhältnis der Lehrpersonen
+der kantonalen Schulen und der Schulen der Einwohnergemeinden (ausgenommen Musikschulen).
 Art. 2
 
 Anwendbare Vorschriften
 
-Soweit diese Verordnung keine abweichenden Bestimmungen enthält,
-richtet sich das Anstellungsverhältnis nach Artikel 32 ff. des Staatsverwaltungsgesetzes2), nach Artikel 26 bis 35 sowie 92 des Bildungsgesetzes 3)
-und nach der Personalverordnung4).
 1
+
+Soweit diese Verordnung keine abweichenden Bestimmungen enthält,
+richtet sich das Anstellungsverhältnis nach Artikel 32 ff. des Staatsverwaltungsgesetzes2), nach Artikel 26 bis 35 sowie 92 des Bildungsgesetzes3)
+und nach der Personalverordnung4).
 
 1)
 2)
@@ -54,27 +55,29 @@ Art. 3
 
 Lehrbewilligung
 
+1
+
 Die Lehrbewilligung wird vom Bildungs- und Kulturdepartement zuhanden der Anstellungsinstanz in allgemeiner Form für jene Fälle erteilt, in
 welchen die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes5) erfüllt sind.
-1
+2
 
 Werden die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes nicht erfüllt, so hat die Lehrperson unter Mitwirkung der Anstellungsinstanz an das Bildungs- und Kulturdepartement unaufgefordert ein
 Gesuch um Erteilung der befristeten Lehrbewilligung zu stellen.
-2
+3
 
 Mit der Erteilung der befristeten Lehrbewilligung ist die Auflage zu verbinden, innert angemessener Frist die Anforderungen gemäss Art. 27
 Abs. 1 und 2 des Bildungsgesetzes zu erfüllen.
-3
+4
 
 Ausnahmsweise kann die Lehrbewilligung erteilt werden, auch wenn die
 Anforderungen gemäss Art. 27 Abs. 2 des Bildungsgesetzes nicht erfüllt
 sind, jedoch der Nachweis einer gleichwertigen Ausbildung oder einer
 langjährigen, erfolgreichen Lehrerfahrung mit entsprechender Weiterbildung erbracht wird.
-4
-
 Art. 3a *
 
 Besoldetes Pensum der Lehrpersonen
+
+1
 
 Das besoldete Pensum der Lehrpersonen umfasst vier Bereiche:
 a.
@@ -85,18 +88,17 @@ c.
 die Ressourcen für besondere Aufgaben (Schulbetriebs- und Schulentwicklungspool);
 d.
 die Altersentlastung, Kompensation.
-1
-
 Art. 4
 
 Beruflicher Auftrag der Lehrpersonen
 
-Der berufliche Auftrag der Lehrpersonen umfasst die Auftragsfelder Unterricht, Schülerinnen und Schüler bzw. Studierende, Schule und Lehrperson.
 1
+
+Der berufliche Auftrag der Lehrpersonen umfasst die Auftragsfelder Unterricht, Schülerinnen und Schüler bzw. Studierende, Schule und Lehrperson.
+2
 
 Die Lehrpersonen arbeiten mit den Erziehungsberechtigten und weiteren
 an der Schule Beteiligten zusammen.
-2
 
 5)
 
@@ -105,42 +107,44 @@ an der Schule Beteiligten zusammen.
 GDB 410.1
 
 410.12
+3
+
 Die prozentuale Verteilung der Jahresarbeitszeit gemäss Art. 10 dieser
 Verordnung auf die Auftragsfelder der Volksschullehrpersonen gilt wie
-folgt: Unterricht ca. 87,5% (ca. 1670 Stunden), Schülerinnen und Schüler
-bzw. Studierende ca. 5% (ca. 95 Stunden), Schule ca. 5% (ca. 95 Stunden), Lehrperson ca. 2,5% (ca. 48 Stunden). *
-3
+folgt: Unterricht ca. 87,5% (ca. 1632 Stunden), Schülerinnen und Schüler
+bzw. Studierende ca. 5% (ca. 93 Stunden), Schule ca. 5% (ca. 93 Stunden), Lehrperson ca. 2,5% (ca. 47 Stunden). *
+4
 
 Der berufliche Auftrag gilt im Grundsatz für Vollzeit und Teilzeit arbeitende Lehrpersonen. Teilzeit arbeitende Lehrpersonen erfüllen die einzelnen
 Auftragsfelder anteilmässig und/oder im Rahmen von Sonderregelungen,
 die mit der Anstellungsinstanz getroffen werden.
-4
+5
 
-Der berufliche Auftrag gilt im Grundsatz für die Lehrpersonen aller Stu fen. Er kann vom Bildungs- und Kulturdepartement in einem Reglement
+Der berufliche Auftrag gilt im Grundsatz für die Lehrpersonen aller Stufen. Er kann vom Bildungs- und Kulturdepartement in einem Reglement
 stufenspezifisch in den einzelnen Auftragsfeldern ergänzt werden. Für die
 Lehrpersonen der kantonalen Schulen gilt die Verteilung gemäss Absatz
 3 sinngemäss.
-5
-
-Die Lehrpersonen sind hinsichtlich der korrekten Umsetzung des beruflichen Auftrags dem Rektorat bzw. der Schulleitung gegenüber zur Rechenschaftslegung verpflichtet.
 6
 
-Das Rektorat bzw. die Schulleitung überprüft die Erfüllung des beruflichen Auftrags.
+Die Lehrpersonen sind hinsichtlich der korrekten Umsetzung des beruflichen Auftrags dem Rektorat bzw. der Schulleitung gegenüber zur Rechenschaftslegung verpflichtet.
 7
+
+Das Rektorat bzw. die Schulleitung überprüft die Erfüllung des beruflichen Auftrags.
+8
 
 Aufgaben, insbesondere im Rahmen des Schulbetriebs- und Schulentwicklungspools gemäss Art. 31 dieser Verordnung, die über den beruflichen Auftrag mit den vier Auftragsfeldern im Sinne von Art. 5 bis 8 dieser
 Verordnung hinausgehen, vereinbart das Rektorat bzw. die Schulleitung
 mit der Lehrperson im gegenseitigen Einverständnis. *
-8
+9
 
 Lehrpersonen sind verpflichtet, den Unterricht nach anerkannten methodischen und didaktischen Grundsätzen durchzuführen und die ihnen anvertrauten Schülerinnen und Schüler bzw. Studierenden ihren Fähigkeiten
 entsprechend zu fördern und zu fordern und ihnen mit Wertschätzung zu
 begegnen.
-9
-
 Art. 5
 
 Auftragsfeld Unterricht
+
+1
 
 Das Auftragsfeld Unterricht umfasst:
 a.
@@ -151,8 +155,6 @@ c.
 Schülerinnen und Schüler bzw. Studierende regelmässig lernzielund förderorientiert beurteilen;
 d.
 unterrichtsbezogen mit andern Lehrpersonen zusammenarbeiten;
-1
-
 3
 
 410.12
@@ -163,6 +165,8 @@ vor und nach dem Unterricht sowie in den Unterrichtspausen präsent sein.
 Art. 6
 
 Auftragsfeld Schülerinnen und Schüler bzw. Studierende
+
+1
 
 Das Auftragsfeld Schülerinnen und Schüler bzw. Studierende umfasst:
 a.
@@ -178,9 +182,8 @@ das Umfeld der Schülerinnen und Schüler bzw. Studierenden über
 Elternabende bzw. Elternanlässe fördern;
 e.
 für die nötige Information und Kommunikation sorgen.
-1
-
 Art. 7
+1
 
 Auftragsfeld Schule
 
@@ -203,7 +206,6 @@ g.
 an Vernehmlassungen mit bildungspolitischem Inhalt teilnehmen;
 h.
 allenfalls die Verantwortung für und die Betreuung von Arbeitsräumen, Geräten usw. übernehmen.
-1
 
 4
 
@@ -212,6 +214,8 @@ Art. 8
 
 Auftragsfeld Lehrperson
 
+1
+
 Das Auftragsfeld Lehrperson umfasst:
 a.
 die eigene Tätigkeit als steter Beitrag zur Sicherung und Entwicklung der Schulqualität evaluieren, reflektieren und weiterentwickeln;
@@ -219,37 +223,36 @@ b.
 sich fachlich und pädagogisch weiterbilden;
 c.
 institutionalisierte und nicht institutionalisierte Angebote (schulinterne, kantonale und interkantonale) zur Weiterbildung nutzen.
-1
-
 3. Arbeitszeit, Ferien, Urlaub
 Art. 9
 
 Grundsatz
 
-Die Zahl der Unterrichtslektionen, die wöchentlich innerhalb der ordentlichen Arbeitszeit zu leisten sind, ist in Anhang 1 für jede Kategorie von
-Lehrpersonen festgelegt.
 1
 
-Im Anstellungsvertrag setzt die Anstellungsinstanz die tatsächliche Lektionenzahl der Lehrperson fest. Bei variablen Pensen ist die Lektionenzahl innerhalb einer Bandbreite von vier Lektionen festzulegen.
+Die Zahl der Unterrichtslektionen, die wöchentlich innerhalb der ordentlichen Arbeitszeit zu leisten sind, ist in Anhang 1 für jede Kategorie von
+Lehrpersonen festgelegt.
 2
+
+Im Anstellungsvertrag setzt die Anstellungsinstanz die tatsächliche Lektionenzahl der Lehrperson fest. Bei variablen Pensen ist die Lektionenzahl innerhalb einer Bandbreite von vier Lektionen festzulegen.
+3
 
 Befristete Anstellungsverträge können höchstens zweimal verlängert
 werden. Sie sind bei einer anschliessenden Weiterbeschäftigung der
 Lehrperson in einen unbefristeten Anstellungsvertrag umzuwandeln.
-3
-
 Art. 10
 
 Arbeitszeit
 
-Die Arbeitszeit beträgt bei einem Vollpensum 1907 effektive Arbeitstunden pro Jahr und umfasst den gesamten beruflichen Auftrag der Lehrperson gemäss Art. 4 bis 8 dieser Verordnung. Sie wird im Rahmen eines
-Jahresarbeitszeitmodells und aufgeteilt auf die vier Auftragsfelder geleistet.
 1
+
+Die Arbeitszeit beträgt bei einem Vollpensum 1865 effektive Arbeitsstunden pro Jahr und umfasst den gesamten beruflichen Auftrag der Lehrperson gemäss Art. 4 bis 8 dieser Verordnung. Sie wird im Rahmen eines
+Jahresarbeitszeitmodells und aufgeteilt auf die vier Auftragsfelder geleistet. *
+2
 
 Das Rektorat beziehungsweise die Schulleitung kann verlangen, dass
 die Lehrpersonen während der unterrichtsfreien Zeit im Umfang von 10%
 der Nettoarbeitszeit (ca. 190 Stunden bei einem Vollpensum) im Schulhaus anwesend sind. Dabei dürfen maximal 10 Arbeitstage in den Schulferien angesetzt werden (ca. 80 Stunden bei einem Vollpensum). *
-2
 
 5
 
@@ -258,53 +261,53 @@ Art. 11
 
 Mehrlektionen
 
+1
+
 Als Mehrlektionen gelten jene Lektionen, die nach Stundenplan regelmässig über die vertraglich vereinbarte Unterrichtsverpflichtung hinaus
 geleistet werden. Die Anstellungsinstanz kann eine Lehrperson mit einem
 Vollpensum zu höchstens einer Mehrlektion verpflichten. Mehrlektionen
 sind innerhalb von drei Schuljahren auszugleichen.
-1
+2
 
 Weitere Mehrlektionen sind im gegenseitigen Einvernehmen für eine befristete Zeit möglich, sofern das gesamte Pensum nicht bereits 100 Prozent beträgt.
-2
+3
 
 Eine Vergütung von Mehrlektionen erfolgt nur, wenn als Folge der Auflösung des Arbeitsverhältnisses kein Ausgleich möglich ist. In begründeten
 Fällen kann die Anstellungsinstanz die Vergütung von Mehrlektionen beschliessen.
-3
-
 Art. 12
 
 Umlagerungen der Arbeitszeit zwischen den Auftragsfeldern
 
+1
+
 Lehrpersonen, die innerhalb des beruflichen Auftrags Aufgaben im Sinne von Art. 30 und 31 dieser Verordnung übernehmen, erhalten hierfür
 von der Anstellungsinstanz eine Pensenreduktion im Auftragsfeld Unterricht.
-1
+2
 
 In Ausnahmefällen können Aufgaben im Sinne von Art. 30 und 31 dieser
 Verordnung ganz oder teilweise zu Lasten eines unterrichtsfreien Auftragsfeldes geleistet werden.
-2
+3
 
 Grundsätzlich sollen beruflicher Auftrag und Aufgaben im Sinne von Art.
 30 und 31 dieser Verordnung zusammen ein 100 Prozent-Pensum nicht
 übersteigen.
-3
-
 Art. 13
 
 Herabsetzung der Unterrichtsverpflichtung
+
+1
 
 Für Lehrpersonen, die im Verlauf des Schuljahrs das 50. Altersjahr
 vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung rückwirkend ab Beginn des Schuljahrs ohne Herabsetzung der Besoldung um
 eine Lektion. Die Unterrichtsverpflichtung wird für Lehrpersonen ab dem
 60. Altersjahr um drei Lektionen herabgesetzt. *
-1
-
 2
+3
 
 Bei Teilpensen erfolgt die Herabsetzung anteilmässig.
 
 Eine nicht beanspruchte Herabsetzung der Unterrichtsverpflichtung wird
 nicht finanziell vergütet.
-3
 
 6
 
@@ -313,51 +316,51 @@ Art. 14
 
 Erteilung von Unterricht an einer anderen Klasse oder Stufe
 
+1
+
 Die Anstellungsinstanz kann eine Lehrperson verpflichten, im Rahmen
 des vertraglich vereinbarten Pensums vorübergehend eine andere Klasse
 oder an einer anderen Stufe ihrer Schule zu unterrichten, wenn in der
 eigenen Klasse nicht das volle Pensum erfüllt werden kann.
-1
-
 Art. 15
 
 Schulausfälle
 
-Für voraussehbare Schulausfälle ist bei der Schulleitung bzw. beim Rektorat eine Bewilligung einzuholen. Die Schulleitung bzw. das Rektorat entscheidet über die Berechtigung des Schulausfalls sowie über ein allfälliges Nachholen der ausgefallenen Unterrichtszeit.
 1
+
+Für voraussehbare Schulausfälle ist bei der Schulleitung bzw. beim Rektorat eine Bewilligung einzuholen. Die Schulleitung bzw. das Rektorat entscheidet über die Berechtigung des Schulausfalls sowie über ein allfälliges Nachholen der ausgefallenen Unterrichtszeit.
+2
 
 Nicht voraussehbare Schulausfälle sind sofort der Schulleitung oder
 dem Rektorat zu melden. Dauert der Schulausfall länger als drei Tage, so
 ist er mit entsprechenden Beweismitteln wie Arztzeugnis usw. zu begründen.
-2
-
 Art. 16
 
 Ferien
 
-Die gemäss dem beruflichen Auftrag berechneten Ferien sind während
-der Schulferien zu beziehen.
 1
 
-Die Schulleitung kann während der Schulferien Präsenzzeiten zur Erledigung von schulinternen Aufgaben und für Weiterbildungen anordnen.
+Die gemäss dem beruflichen Auftrag berechneten Ferien sind während
+der Schulferien zu beziehen.
 2
 
+Die Schulleitung kann während der Schulferien Präsenzzeiten zur Erledigung von schulinternen Aufgaben und für Weiterbildungen anordnen.
 Art. 17
 
 Bezahlter und unbezahlter Urlaub
 a. Allgemeines
 
+1
+
 Bei Urlaub werden Lehrpersonen ohne Veränderung ihres Anstellungsverhältnisses für beschränkte Zeit ganz oder teilweise von der Pflicht zur
 Arbeitsleistung befreit.
-1
+2
 
 Bezahlter oder unbezahlter Urlaub kann bewilligt werden, wenn besondere Umstände vorliegen, insbesondere gesundheitliche oder private
 Gründe sowie freiwillige gemeinnützige Dienstleistungen.
-2
-
-Urlaubsgesuche sind schriftlich zu begründen. Bei Entscheiden über Urlaubsgesuche ist neben den Leistungen und dem Verhalten zu berücksichtigen, ob der Unterricht weiterhin sichergestellt ist.
 3
 
+Urlaubsgesuche sind schriftlich zu begründen. Bei Entscheiden über Urlaubsgesuche ist neben den Leistungen und dem Verhalten zu berücksichtigen, ob der Unterricht weiterhin sichergestellt ist.
 4
 
 Intensivweiterbildungen richten sich nach Art. 35 dieser Verordnung.
@@ -369,9 +372,11 @@ Art. 18
 
 b. bezahlter Urlaub
 
+1
+
 Ein bezahlter Urlaub kann zusammenhängend, in Teilen oder in Form
 einer Lektionsentlastung gewährt werden.
-1
+2
 
 Wenn folgende private Ereignisse und Verpflichtungen in die Unterrichtszeit fallen, haben Lehrpersonen Anspruch auf bezahlten Urlaub:
 a.
@@ -380,7 +385,7 @@ Kindes, die Trauung eines eigenen Kindes oder für den Umzug des
 eigenen Haushalts;
 b.
 bis drei Tage bei Todesfällen in der eigenen Familie (Ehe- oder Lebenspartner, Kinder, Eltern oder Schwiegereltern).
-2
+3
 
 Für die Bewilligung von zusätzlichem bezahltem Urlaub sind zuständig:
 a.
@@ -391,35 +396,33 @@ zu zehn Arbeitstagen pro Jahr;
 c.
 der Regierungsrat bzw. der Einwohnergemeinderat bei mehr als
 zehn Arbeitstagen.
-3
-
 Art. 19
 
 c. unbezahlter Urlaub
 
+1
+
 Bei unbezahltem Urlaub von mehr als einer Woche pro Jahr tritt anstelle
 der Ferienkürzung eine entsprechende Lohnkürzung.
-1
+2
 
 Für die Bewilligung von unbezahltem Urlaub ist das Rektorat bzw. die
 Schulleitung zuständig.
-2
-
 Art. 20
 
 Mutterschaftsurlaub
 
-Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
 1
 
+Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
 4. Beurteilung
 Art. 21
+1
 
 Grundsatz
 
 Die Beurteilung hat zum Ziel, die Lehrpersonen zu fördern und damit zur
 Unterrichts- und Schulentwicklung beizutragen.
-1
 
 8
 
@@ -428,13 +431,15 @@ Art. 22
 
 Beurteilungssystem
 
-Grundlage der Lehrpersonenbeurteilung bildet für die kantonalen Schulen und die Schulen der Einwohnergemeinden ein Beurteilungssystem
-nach den Vorgaben des Bildungs- und Kulturdepartements.
 1
 
+Grundlage der Lehrpersonenbeurteilung bildet für die kantonalen Schulen und die Schulen der Einwohnergemeinden ein Beurteilungssystem
+nach den Vorgaben des Bildungs- und Kulturdepartements.
 Art. 23
 
 Eckwerte des Beurteilungssystems
+
+1
 
 Das Beurteilungssystem berücksichtigt folgende Eckwerte:
 a.
@@ -453,24 +458,23 @@ die umfassende Beurteilung durch das Rektorat bzw. die Schulleitung stützt sich
 die Selbstevaluation durch die Lehrperson sowie auf die Rückmeldung der Schülerinnen und Schüler bzw. der Studierenden, der Erziehungsberechtigten und allfälliger weiterer Partner der Schule;
 d.
 die Lehrpersonen werden anhand von mindestens drei Beurteilungsstufen beurteilt.
-1
-
 5. Entlöhnung, Sozialleistungen, Versicherungen
 Art. 24
 
 Einreihung
 a. Grundsatz
 
-Jede Lehrperson wird grundsätzlich aufgrund ihrer Funktion gemäss Anhang 1 einer Funktionsstufe zugeordnet.
 1
+
+Jede Lehrperson wird grundsätzlich aufgrund ihrer Funktion gemäss Anhang 1 einer Funktionsstufe zugeordnet.
+2
 
 Der individuelle Lohn wird nach den Funktionsstufen gemäss Anhang 2
 festgelegt.
-2
+3
 
 Die jährliche Anpassung des individuellen Lohnes wird aufgrund der
 zwei Kriterien Lage im Lohnband und Erfahrungs-/Altersanstieg berechnet. *
-3
 
 9
 
@@ -479,51 +483,51 @@ Art. 25
 
 b. Ausnahmen
 
-Lehrpersonen mit einer Lehrbewilligung, welche nicht für die unterrichtete Stufe gilt, werden ein Lohnband tiefer eingereiht.
 1
 
-Personen ohne Lehrdiplom werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
+Lehrpersonen mit einer Lehrbewilligung, welche nicht für die unterrichtete Stufe gilt, werden ein Lohnband tiefer eingereiht.
 2
 
+Personen ohne Lehrdiplom werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
 Art. 26
 
 Lohnvergleiche und Lagebeurteilung
+
+1
 
 Vor der Erarbeitung des neuen Voranschlags orientiert das Bildungsund Kulturdepartement in Verbindung mit dem Personalamt aufgrund der
 jährlichen Lohnvergleiche und einer Lagebeurteilung die Einwohnergemeinden und die Lehrpersonenverbände über die für das kommende Jahr
 geplanten Massnahmen bezüglich genereller und individueller Lohnerhöhungen sowie allfälliger weiterer Vorkehrungen bezüglich Erhaltung des
 Lohnsystems.
-1
-
 Art. 27
 
 Lohnentwicklung
 
+1
+
 Nach Anhörung der Einwohnergemeinden und Lehrpersonenverbände
 legt der Regierungsrat die Funktionsstufen (Anhang 2) und die Gewichtung der Kriterien für die Lohnentwicklung fest. *
-1
+2
 
 Nachdem der Kantonsrat mit dem Voranschlag über die Entwicklung der
 individuellen Löhne entschieden hat, berechnet das Personalamt des
 Kantons die Lohnvorschläge für das folgende Jahr aufgrund der für die
 generelle und individuelle Lohnentwicklung zur Verfügung stehenden Mittel.
-2
-
-Die vom Personalamt berechneten Lohnvorschläge werden den Rektoraten bzw. Schulbehörden schriftlich mitgeteilt. Sie können diese Lohnvorschläge anpassen, sind dabei jedoch an die ihnen zur Verfügung stehende Lohnsumme gebunden.
 3
 
+Die vom Personalamt berechneten Lohnvorschläge werden den Rektoraten bzw. Schulbehörden schriftlich mitgeteilt. Sie können diese Lohnvorschläge anpassen, sind dabei jedoch an die ihnen zur Verfügung stehende Lohnsumme gebunden.
 Art. 28
 
 Entlöhnung von Stellvertretungen
 
+1
+
 Stellvertretungen, die höchstens drei Wochen im Einsatz stehen, werden
 in der Regel im untersten Teil des zutreffenden Lohnbandes eingereiht.
-1
+2
 
 Stellvertretungen, die mehr als drei Wochen im Einsatz stehen, erhalten
 in der Regel einen Lohn, der höchstens jenem der Lohnleitlinie des zutreffenden Lohnbandes entspricht.
-2
-
 3
 
 Die Entlöhnung je Lektion wird wie folgt berechnet:
@@ -532,105 +536,107 @@ Die Entlöhnung je Lektion wird wie folgt berechnet:
 
 410.12
 Jahreslohn einschliesslich 13. Monatslohn / Schulwochen x volle Unterrichtsverpflichtung
+4
+
 Mit diesem Lohn sind die Entschädigungen für Ferien und der Anteil des
 13. Monatslohns abgegolten.
-4
+5
 
 Stellvertretungen, deren Einsatz mehr als drei Monate dauert, werden
 mit einem öffentlich-rechtlichen Anstellungsvertrag ordentlich angestellt.
-5
+6
 
 Festangestellte Lehrpersonen, die eine Stellvertretung übernehmen, erhalten für die Zeitdauer der Stellvertretung eine Pensenerweiterung zu
 den Anstellungsbedingungen der festen Anstellung.
-6
-
 Art. 29
 
 Steuerung des Lohnaufwandes
 
-Der Lohnaufwand für die Lehrpersonen wird gestützt auf die Pflichtstundenzahl der Lehrpersonen gemäss Stundentafel sowie den Schulbetriebsund Schulentwicklungspool festgelegt.
 1
+
+Der Lohnaufwand für die Lehrpersonen wird gestützt auf die Pflichtstundenzahl der Lehrpersonen gemäss Stundentafel sowie den Schulbetriebsund Schulentwicklungspool festgelegt.
+2
 
 Der Kanton und die Einwohnergemeinden können aufgrund schul- bzw.
 ortsspezifischer Besonderheiten den Schulleitungspool sowie den Schulbetriebs- und Schulentwicklungspool angemessen erhöhen.
-2
-
 Art. 30
 
 Schulleitungspool
 
+1
+
 Die Einwohnergemeinde stellt für die Schulleitungsaufgaben (ausgenommen Sekretariatspensen) einen Schulleitungspool zur Verfügung, der
 mindestens 1¼ Lektionen bzw. 4.31 Stellenprozente pro Klasse beträgt. *
-1
+2
 
 Der Kanton stellt für die Schulleitungsaufgaben der Kantonsschule und
 der Berufsfachschule die notwendigen Stellenprozente zur Verfügung.
-2
+3
 
 Als Schulleitungsaufgaben gelten im Volksschulbereich die Aufgaben
 gemäss Art. 127 des Bildungsgesetzes. Für die Rektorate der kantonalen
 Schulen gelten sie sinngemäss.
-3
-
 Art. 31
 
 Betriebs- und Schulentwicklungspool
 
+1
+
 Die Einwohnergemeinde stellt für Schulbetriebs- und Schulentwicklungsaufgaben ihrer Schulen, die im Sinne von Zusatzaufgaben ausserhalb der
 Auftragsfelder der Lehrperson im Sinne von Art. 5 bis 8 dieser Verordnung liegen, einen Schulbetriebs- und Schulentwicklungspool zur Verfügung, der mindestens eine halbe Lektion bzw. 1.72 Stellenprozente pro
 Vollpensum beträgt.
-1
 
 11
 
 410.12
+2
+
 Der Kanton stellt für Schulbetriebs- und Schulentwicklungsaufgaben an
 der Kantonsschule und der Berufsfachschule, die im Sinne von Zusatzaufgaben ausserhalb der Auftragsfelder der Lehrperson im Sinne von Art.
 5 bis 8 dieser Verordnung liegen, die notwendigen Stellenprozente zur
 Verfügung.
-2
+3
 
 Die Schulbetriebs- und Schulentwicklungsaufgaben umfassen im Wesentlichen kantonale Zusammenarbeits- und Vernetzungsaufgaben sowie
 gemeindespezifische und schulhausspezifische Aufgaben.
-3
-
 Art. 31a *
 
 Klassenpool
 
+1
+
 Die Einwohnergemeinde stellt für anspruchsvolle Klassensituationen
 einen Klassenpool zur Verfügung, der mindestens 3/4 Lektionen bzw.
 2.59 Stellenprozente pro Klasse beträgt.
-1
+2
 
 Der Klassenpool wird nur für die Schulen der Volksschulstufen geschaffen.
-2
+3
 
 Der Klassenpool stellt den Lehrpersonen Ressourcen für die Bewältigung anspruchsvoller Aufgaben bei der Klassenführung zur Verfügung.
 Die Schulleitung weist die Ressourcen des Pools bedarfsgerecht einzelnen Lehrpersonen zu.
-3
-
 Art. 32
 
 Unfallversicherung
 
-Lehrpersonen sind gegen Berufsunfall versichert. Beträgt das Unterrichtspensum pro Woche mehr als 240 Minuten Nettounterrichtsdauer, so
-sind sie zusätzlich gegen Nichtberufsunfall versichert.
 1
 
+Lehrpersonen sind gegen Berufsunfall versichert. Beträgt das Unterrichtspensum pro Woche mehr als 240 Minuten Nettounterrichtsdauer, so
+sind sie zusätzlich gegen Nichtberufsunfall versichert.
 6. Weiterbildung
 Art. 33
 
 Grundsätze
 
+1
+
 Die Lehrerinnen- und Lehrerweiterbildung hat zum Ziel, sowohl die
 berufsbezogene persönliche und fachliche Weiterentwicklung der Lehrpersonen wie auch die Qualitätssicherung und Qualitätsentwicklung des
 Unterrichts und der ganzen Schule nachhaltig zu fördern und zu unterstützen.
-1
+2
 
 Die Mitglieder der Rektorate bzw. der Schulleitungen können an den
 Veranstaltungen der Weiterbildung teilnehmen.
-2
 
 12
 
@@ -638,6 +644,8 @@ Veranstaltungen der Weiterbildung teilnehmen.
 Art. 34
 
 Formen der Weiterbildung
+
+1
 
 Die Weiterbildung umfasst folgende Formen:
 a.
@@ -656,13 +664,11 @@ g.
 Berufseinführungen;
 h.
 Intensivweiterbildungen.
-1
+2
 
 Nachqualifikationen für die Erlangung der Lehrbewilligung in einzelnen
 Unterrichtsfächern gelten als Ausbildungen und sind nicht Gegenstand
 dieser Verordnung.
-2
-
 3
 
 Die Weiterbildungsangebote sind regelmässig zu evaluieren.
@@ -671,15 +677,15 @@ Art. 35
 
 Intensivweiterbildung
 
-Intensivweiterbildungen dauern in der Regel drei Monate. Während dieser Zeit sind die Lehrpersonen von der Unterrichtstätigkeit befreit und beziehen den ordentlichen Lohn.
 1
+
+Intensivweiterbildungen dauern in der Regel drei Monate. Während dieser Zeit sind die Lehrpersonen von der Unterrichtstätigkeit befreit und beziehen den ordentlichen Lohn.
+2
 
 Intensivweiterbildungen können die Rektorate bzw. Schulleitungen in
 Absprache mit dem Bildungs- und Kulturdepartement im Rahmen der zur
 Verfügung stehenden Voranschlagskredite jenen Lehrpersonen gewähren, die mindestens zehn Jahre unterrichtet haben. Eine wiederholte
 Gewährung von Intensivweiterbildung ist möglich.
-2
-
 3
 
 Es besteht kein Anrecht auf Intensivweiterbildung.
@@ -687,6 +693,8 @@ Es besteht kein Anrecht auf Intensivweiterbildung.
 Art. 36
 
 Zuständigkeiten bei der Bereitstellung der Weiterbildungsangebote
+
+1
 
 Für die Bereitstellung der Weiterbildungsangebote sind zuständig:
 a.
@@ -696,56 +704,56 @@ das zuständige Amt für die kantonalen Bildungstage;
 c.
 das zuständige Amt bzw. die Rektorate und Schulleitungen für die
 thematisch verpflichtenden Weiterbildungen.
-1
 
 13
 
 410.12
-Die thematisch frei wählbaren Weiterbildungskurse, die Berufseinführungen und die Intensivweiterbildungen werden in der Regel von den anerkannten Aus- und Weiterbildungsinstitutionen, allenfalls auf Bestellung
-des zuständigen Amts, angeboten.
 2
 
+Die thematisch frei wählbaren Weiterbildungskurse, die Berufseinführungen und die Intensivweiterbildungen werden in der Regel von den anerkannten Aus- und Weiterbildungsinstitutionen, allenfalls auf Bestellung
+des zuständigen Amts, angeboten.
 Art. 37
 
 Kostentragung, Teilnehmendenbeiträge, Weiterbildungsvertrag
 
+1
+
 Die Kurskosten werden, nach Abzug der Teilnehmendenbeiträge im
 Volksschulbereich von der Einwohnergemeinde, in welcher die betreffende Lehrperson unterrichtet, im Gymnasial- und Berufsbildungsbereich
 vom Kanton getragen. *
-1
-
 2
 
 …*
 
-Für die thematisch frei wählbaren Weiterbildungskurse werden Teilnehmendenbeiträge erhoben, die vom Bildungs- und Kulturdepartement festgelegt werden.
 3
 
+Für die thematisch frei wählbaren Weiterbildungskurse werden Teilnehmendenbeiträge erhoben, die vom Bildungs- und Kulturdepartement festgelegt werden.
 4
 
 …*
 
-Bei Zusatzausbildungen und Intensivweiterbildungen ist ein Weiterbildungsvertrag abzuschliessen.
 5
 
+Bei Zusatzausbildungen und Intensivweiterbildungen ist ein Weiterbildungsvertrag abzuschliessen.
 Art. 38
 
 Verfahren
 
+1
+
 Die Rektorate bzw. Schulleitungen ermitteln im Rahmen der Personalführung zusammen mit den Lehrpersonen den Weiterbildungsbedarf. Sie
 bewilligen den Besuch von Weiterbildungsangeboten gemäss Art. 34 Abs.
 1 Bst. c, d und g dieser Verordnung.
-1
-
 7. Stellenausschreibung und Anstellungsbefugnisse
 Art. 39
 
 Stellenausschreibung
 
+1
+
 Offene Stellen werden grundsätzlich durch das Personalamt (für die
 kantonalen Schulen) oder die Schulleitung (für die Schulen der
-Einwohnergemeinden) gemäss Art. 8 der Personalverordnung 6) ausgeschrieben.
-1
+Einwohnergemeinden) gemäss Art. 8 der Personalverordnung6) ausgeschrieben.
 
 6)
 
@@ -758,52 +766,53 @@ Art. 40
 
 Anstellungsinstanz
 
+1
+
 Der Rektor oder die Rektorin der kantonalen Schulen wird in Zusammenarbeit mit dem Personalamt vom Bildungs- und Kulturdepartement
 angestellt, die Schulleiterin bzw. der Schulleiter und die stellvertretende
 Schulleiterin bzw. der stellvertretende Schulleiter der Schulen der
 Einwohnergemeinden vom Einwohnergemeinderat.
-1
+2
 
 Der Prorektor oder die Prorektorin der kantonalen Schulen werden vom
 zuständigen Amt angestellt.
-2
+3
 
 Die Lehrpersonen der kantonalen Schulen werden in Zusammenarbeit
 mit dem Personalamt von der Rektorin oder vom Rektor, jene der Schulen
 der Einwohnergemeinden vom Einwohnergemeinderat angestellt, sofern
 diese Befugnis nach erfolgter Änderung von Art. 94 Ziff. 9 der Kantonsverfassung nicht einer andern Instanz übertragen ist.
-3
-
 8. Übergangs- und Schlussbestimmungen
 Art. 41
 
 Vollzug
 
+1
+
 Das Bildungs- und Kulturdepartement überwacht den einheitlichen
 Vollzug dieser Verordnung. Es kann Weisungen oder Vollzugsrichtlinien
 erlassen.
-1
-
 Art. 42
 
 Übergangsbestimmungen
 
+1
+
 Die im Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden Anstellungsverträge endigen spätestens auf den 31. Juli 2009. Im Verlaufe
 des Schuljahres 2008/2009 sind neue Anstellungsverträge nach dieser
 Verordnung abzuschliessen.
-1
-
-Die Beurteilung der Lehrpersonen gemäss Art. 21 bis 23 dieser Verordnung wird auf den 1. Januar 2010 eingeführt.
 2
 
+Die Beurteilung der Lehrpersonen gemäss Art. 21 bis 23 dieser Verordnung wird auf den 1. Januar 2010 eingeführt.
 Art. 43
 
 Aufhebung bisherigen Rechts
 
+1
+
 Es werden aufgehoben:
 a.
 die Verordnung über den Kindergarten und die Volksschule (Schulverordnung) vom 30. Juni 19787);
-1
 
 7)
 
@@ -819,7 +828,7 @@ e.
 
 ...8)
 die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der Kantonsschule vom 14. Mai 19859);
-die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der kantonalen Berufsschule vom 10. Januar 1989 10);
+die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der kantonalen Berufsschule vom 10. Januar 198910);
 der Erziehungsratsbeschluss betreffend die Lehrerpflichtstunden
 und Lektionsdauer vom 30. November 198811).
 
@@ -828,7 +837,7 @@ Art. 44
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 12).
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt12).
 
 8)
 
@@ -887,11 +896,13 @@ Botschaft und Vorlage des Regierungsrats vom 22. März 2021, Kantonsratssitzunge
 - Nachtrag vom 20. September 2022, in Kraft seit 1. Januar 2023 (OGS
 2022, 31 und 35),*
 - Nachtrag vom 17. Oktober 2023, in Kraft seit 1. Janaur 2024 (OGS
-2023, 32) *
+2023, 32), *
 17
 
 410.12
-
+- Nachtrag zum Staatsverwaltungsgesetz vom 31. Oktober 2024 (OGS
+2024, 27), Botschaft und Vorlage des Regierungsrats vom 25. Juni 2024,
+Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39)
 * Änderung des Anhangs 2 durch den Regierungsrat
 ** Änderung des Anhangs 3 durch den Regierungsrat
 
@@ -998,7 +1009,18 @@ Inhalt geändert
 
 Anhang 1
 
+31.10.2024
+31.10.2024
+
+01.01.2025
+01.01.2025
+
+Art. 4 Abs. 3
+Art. 10 Abs. 1
+
 Name und Inhalt geändert
+geändert
+geändert
 
 OGS 2018, 24
 OGS 2018, 24
@@ -1018,6 +1040,8 @@ OGS 2021, 20
 OGS 2022, 31
 und 35
 OGS 2023, 32
+OGS 2024, 27
+OGS 2024, 27
 
 19
 
@@ -1038,7 +1062,9 @@ Erlass
 Titel 2.
 Art. 3a
 Art. 4 Abs. 3
+Art. 4 Abs. 3
 Art. 4 Abs. 8
+Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 13 Abs. 1
 Art. 24 Abs. 3
@@ -1054,7 +1080,9 @@ Anhang 1
 29.06.2018
 29.06.2018
 29.06.2018
+31.10.2024
 29.06.2018
+31.10.2024
 29.06.2018
 10.09.2020
 27.05.2021
@@ -1070,7 +1098,9 @@ Anhang 1
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2025
 01.08.2019
+01.01.2025
 01.08.2019
 01.08.2021
 01.08.2021
@@ -1086,7 +1116,9 @@ OGS 2008, 39
 OGS 2018, 24
 OGS 2018, 24
 OGS 2018, 24
+OGS 2024, 27
 OGS 2018, 24
+OGS 2024, 27
 OGS 2018, 24
 OGS 2020, 38
 OGS 2021, 20
@@ -1113,6 +1145,8 @@ Anhang 1
 Erstfassung
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
