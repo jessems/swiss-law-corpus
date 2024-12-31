@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (mit Anlagen)"
 lang: "de"
-version: "2024-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241212/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241212-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Strassburg am 9. September 1996 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 1998 <br>In Kraft getreten für die Schweiz am 1. November 2009
 
-(Stand am 12. Dezember 2024)
+(Stand am 1. Januar 2025)
 
 Die Bundesrepublik Deutschland, <br>Das Königreich Belgien, <br>Die Französische Republik, <br>Das Grossherzogtum Luxemburg, <br>Das Königreich der Niederlande, <br>Die Schweizerische Eidgenossenschaft,
 
@@ -829,7 +829,9 @@ Dieses Verbot gilt nicht für Fahrgastschiffe, die:
 
 in Übereinstimmung mit den geltenden Bestimmungen der Rheinschiffsuntersuchungsordnung oder der Richtlinie (EU) 2016/1629[^25].
 
-<sup>(5)</sup> Das Verbot nach Absatz 3 gilt nicht für Seeschiffe in Seehäfen an Seeschifffahrtsstrassen, die den Bestimmungen des Internationalen Übereinkommens zur Verhütung der Meeresverschmutzung durch Schiffe (Marpol) unterliegen.
+<sup>(5)</sup> Das Verbot nach Absatz 3 gilt zudem nicht für Fahrgastschiffe, die über zugelassene Bordkläranlagen verfügen, welche die Grenz- und Überwachungswerte nach Anhang V einhalten.
+
+<sup>(6)</sup> Das Verbot nach Absatz 3 gilt nicht für Seeschiffe in Seehäfen an Seeschifffahrtsstrassen, die den Bestimmungen des Internationalen Übereinkommens zur Verhütung der Meeresverschmutzung durch Schiffe (Marpol) unterliegen.
 
 ###### Art. 9.02[^26] Abweichungen vom Einleiteverbot für häusliches Abwasser
 
@@ -854,7 +856,7 @@ abzugeben.
 
 <sup>(3)</sup> Die Betreiber von Fahrgastschiffen, die über Bordkläranlagen nach Anhang V verfügen, haben für die ordnungsgemässe Abgabe des Klärschlamms gegen Nachweis gemäss den innerstaatlichen Vorschriften in geeigneter Weise selbst zu sorgen.
 
-<sup>(4)</sup> Der Schiffsführer eines unter Artikel 9.01 Absatz 3 vom Verbot der Einleitung häuslicher Abwässer betroffenen Fahrgastschiffes hat sicherzustellen, dass die häuslichen Abwässer an Bord des Fahrzeugs in geeigneter Weise gesammelt und bei einer Annahmestelle oder -anlage nach Artikel 8.02 Absatz 3 abgegeben werden, sofern das Fahrgastschiff nicht über eine Bordkläranlage nach Artikel 9.01 Absatz 4 verfügt.
+<sup>(4)</sup> Der Schiffsführer eines unter Artikel 9.01 Absatz 3 vom Verbot der Einleitung häuslicher Abwässer betroffenen Fahrgastschiffes hat sicherzustellen, dass die häuslichen Abwässer in geeigneter Weise an Bord gesammelt und bei einer Annahmestelle oder -anlage nach Artikel 8.02 Absatz 3 abgegeben werden, sofern das Fahrgastschiff nicht über eine Bordkläranlage nach Artikel 9.01 Absatz 5 verfügt.
 
 <sup>(5)</sup> Die in Absatz 1 genannten gesammelten Abfälle sind an Bord in geeigneten Sammelbehältern zu lagern, die mit entsprechenden Piktogrammen gekennzeichnet sind.
 
