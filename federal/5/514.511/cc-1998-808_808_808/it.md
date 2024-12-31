@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20220501/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20220501-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il materiale bellico
 
 (Ordinanza sul materiale bellico, OMB)
 
-del 25 febbraio 1998 (Stato 1° maggio 2022)
+del 25 febbraio 1998 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -199,35 +199,35 @@ Su richiesta scritta dell’importatore, la Segreteria di Stato dell’economia 
 
 ###### Art. 13 Autorità di rilascio
 
-<sup>1</sup> Fatto salvo il capoverso 3, la SECO è l’autorità preposta al rilascio delle autorizzazioni.[^39]
+<sup>1</sup> Fatti salvi i capoversi 2 e 3, la SECO è l’autorità preposta al rilascio delle autorizzazioni.[^39]
 
-<sup>2</sup> ...[^40]
+<sup>2</sup> La competenza per il trasporto per via terrestre di materiale bellico da parte di truppe militari straniere e dei loro membri è retta dall’ordinanza del 13 novembre 2024[^40] sulla cooperazione militare internazionale.[^41]
 
-<sup>2bis</sup> ...[^41]
+<sup>2bis</sup> ...[^42]
 
-<sup>3</sup> La competenza per il transito con aeromobili militari esteri e altri aeromobili di Stato è retta dall’ordinanza del 23 marzo 2005[^42] concernente la salvaguardia della sovranità sullo spazio aereo.[^43]
+<sup>3</sup> La competenza per il transito con aeromobili militari esteri e altri aeromobili di Stato è retta dall’ordinanza del 23 marzo 2005[^43] concernente la salvaguardia della sovranità sullo spazio aereo.[^44]
 
 ###### Art. 14 Procedura (art. 29 LMB)
 
-<sup>1</sup> La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il Servizio delle attività informative della Confederazione (SIC).[^44]
+<sup>1</sup> La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il Servizio delle attività informative della Confederazione (SIC).[^45]
 
 <sup>2</sup>
 
-Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la conclusione di contratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE). La SECO decide inoltre d’intesa con:[^45]
+Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la conclusione di contratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE). La SECO decide inoltre d’intesa con:[^46]
 
 - a. i servizi competenti del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) se sono in gioco interessi di politica di sicurezza o di armamento;
 - b. l’Ufficio federale dell’energia se sono in gioco interessi in materia nucleare;
-- c.[^46] l’Ufficio federale dell’aviazione civile e i servizi competenti del DDPS per i transiti con aeromobili civili.
+- c.[^47] l’Ufficio federale dell’aviazione civile e i servizi competenti del DDPS per i transiti con aeromobili civili.
 
-<sup>2bis</sup> In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.[^47]
+<sup>2bis</sup> In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.[^48]
 
-<sup>3</sup> I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto essere sottoposte per decisione al Consiglio federale.[^48]
+<sup>3</sup> I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto essere sottoposte per decisione al Consiglio federale.[^49]
 
 <sup>4</sup> Se i servizi interessati non possono accordarsi sulla trattazione di una domanda ai sensi dei capoversi 2 e 3, la domanda è sottoposta alla decisione del Consiglio federale.
 
 <sup>5</sup> In casi di importanza minore o qualora vi siano dei precedenti, i servizi interessati possono rinunciare a una trattazione comune e autorizzare la SECO a decidere autonomamente.
 
-###### Art. 15[^49] Divieto di trasferire l’autorizzazione e durata della validità
+###### Art. 15[^50] Divieto di trasferire l’autorizzazione e durata della validità
 
 <sup>1</sup> Le autorizzazioni di principio, quelle generali e quelle specifiche non sono trasferibili.
 
@@ -235,11 +235,11 @@ Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la 
 
 <sup>3</sup> Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito sono valide due anni. Se sono state rilasciate sulla base di un’autorizzazione di principio, esse perdono la loro validità alla scadenza dell’autorizzazione di principio.
 
-###### Art. 16[^50] Imposizione doganale
+###### Art. 16[^51] Imposizione doganale
 
 <sup>1</sup> L’imposizione doganale al momento dell’importazione, dell’esportazione e del transito è retta dalle disposizioni previste dalla normativa doganale.
 
-<sup>2</sup> Chiunque importa, esporta o fa transitare merci con un’autorizzazione deve indicare nella dichiarazione doganale il tipo di autorizzazione, l’autorità preposta all’autorizzazione e il numero dell’autorizzazione.[^51]
+<sup>2</sup> Chiunque importa, esporta o fa transitare merci con un’autorizzazione deve indicare nella dichiarazione doganale il tipo di autorizzazione, l’autorità preposta all’autorizzazione e il numero dell’autorizzazione.[^52]
 
 # Sezione 6: Controllo e disposizioni amministrative
 
@@ -260,7 +260,7 @@ I documenti seguenti devono poter essere prodotti per dieci anni quali giustific
 - a. le fatture dei fornitori;
 - b. le copie delle fatture inviate ai clienti e ai contraenti; in caso di pagamento in contanti, una dichiarazione firmata dal cliente con la quale certifica di aver ricevuto la merce;
 - c. i contratti inerenti alle transazioni di beni immateriali, «know-how» compreso, concernenti materiale bellico;
-- d.[^52] i documenti di trasporto con indicazione dei Paesi di transito.
+- d.[^53] i documenti di trasporto con indicazione dei Paesi di transito.
 
 ###### Art. 18 Obbligo di diligenza
 
@@ -270,13 +270,13 @@ Chi ha l’obbligo di tenere la contabilità deve accertarsi, prima di consegnar
 
 <sup>1</sup> La SECO esegue i controlli.
 
-<sup>2</sup> Il controllo al confine incombe all’Ufficio federale della dogana e dell’UDSC.[^53]
+<sup>2</sup> Il controllo al confine incombe all’Ufficio federale della dogana e dell’UDSC.[^54]
 
-###### Art. 20[^54] Esame da parte dell’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico
+###### Art. 20[^55] Esame da parte dell’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico
 
 L’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico ha il compito, in particolare, di verificare se le forniture di materiale bellico sono arrivate nel luogo di destinazione previsto e autorizzato.
 
-###### Art. 21[^55] Misure amministrative
+###### Art. 21[^56] Misure amministrative
 
 <sup>1</sup> Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito possono essere revocate se circostanze straordinarie lo esigono. Sono revocate se, dopo la loro concessione, le condizioni sono mutate a tal punto da adempiere le premesse per il rifiuto ai sensi dell’articolo 9*e* capoverso 4.
 
@@ -293,23 +293,23 @@ Gli emolumenti per le autorizzazioni ammontano a:
 - a. 500 franchi per un’autorizzazione di principio;
 - b. 250 franchi per la successiva revisione, l’adeguamento o il rilascio di una nuova autorizzazione di principio;
 - c. 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a 5000 franchi per le autorizzazioni di importazione o di esportazione;
-- d.[^56] 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
-- e.[^57] ...
-- f.[^58] 100 franchi per le autorizzazioni specifiche di transito.
+- d.[^57] 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
+- e.[^58] ...
+- f.[^59] 100 franchi per le autorizzazioni specifiche di transito.
 
-<sup>2</sup> Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della metà.[^59]
+<sup>2</sup> Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della metà.[^60]
 
 <sup>3</sup> Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli emolumenti riscossi in eccedenza possono essere rimborsati su domanda e dopo aver dedotto le spese amministrative. La domanda deve essere presentata entro tre anni dal rilascio dell’autorizzazione.
 
-<sup>4</sup> Non è riscosso alcun emolumento per le autorizzazioni di importazione e di esportazione di materiale bellico destinato all’esercito svizzero, all’UDSC, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.[^60]
+<sup>4</sup> Non è riscosso alcun emolumento per le autorizzazioni di importazione e di esportazione di materiale bellico destinato all’esercito svizzero, all’UDSC, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.[^61]
 
 <sup>5</sup>
 
 Non è riscosso alcun emolumento per le autorizzazioni di transito di:
 
-- a.[^61] armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
+- a.[^62] armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
 - b. materiale bellico che deve essere fatto transitare dalla Svizzera nel quadro di procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;
-- c.[^62] ... [^63]
+- c.[^63] ... [^64]
 
 <sup>6</sup>
 
@@ -318,9 +318,9 @@ Non è riscosso alcun emolumento per:
 - a. il rifiuto di una domanda d’autorizzazione, la sospensione e la revoca dell’autorizzazione;
 - b. la proroga di un’autorizzazione;
 - c. i controlli di cui all’articolo 19;
-- d. le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento, le ispezioni in aziende e le manifestazioni informative.[^64]
+- d. le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento, le ispezioni in aziende e le manifestazioni informative.[^65]
 
-<sup>7</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^65] sugli emolumenti.[^66]
+<sup>7</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^66] sugli emolumenti.[^67]
 
 # Sezione 8: Disposizioni finali
 
@@ -332,13 +332,13 @@ Non è riscosso alcun emolumento per:
 
 ###### Art. 24 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 1973[^67] sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 1973[^68] sul materiale bellico è abrogata.
 
-###### Art 24a[^68] Disposizione transitoria della modifica del 19 settembre 2014
+###### Art 24a[^69] Disposizione transitoria della modifica del 19 settembre 2014
 
 Le domande pendenti al momento dell’entrata in vigore della modifica del 19 settembre 2014 sono trattate conformemente al nuovo diritto.
 
-###### Art. 24b[^69] Disposizioni transitorie della modifica del 30 marzo 2022
+###### Art. 24b[^70] Disposizioni transitorie della modifica del 30 marzo 2022
 
 <sup>1</sup> Le domande pendenti al momento dell’entrata in vigore delle modifiche del 30 marzo 2022 sono trattate conformemente al diritto anteriore.
 
@@ -348,9 +348,9 @@ Le domande pendenti al momento dell’entrata in vigore della modifica del 19 se
 
 ###### Art. 25 ...
 
-<sup>1</sup> e <sup>2</sup> ...[^70]
+<sup>1</sup> e <sup>2</sup> ...[^71]
 
-<sup>3</sup> ...[^71]
+<sup>3</sup> ...[^72]
 
 ###### Art. 26 Entrata in vigore
 
@@ -392,12 +392,12 @@ I beni elencati nel presente elenco quale allegato all’ordinanza sul materiale
 | KM 20 | Apparecchiature criogeniche (a bassa temperatura) e superconduttori |
 | KM 21 | Software |
 | KM 22 | (Non contiene nessun KM; figura solo per mantenere il parallelismo con la numerazione della ML) |
-| KM 1 | Armi da fuoco portatili di ogni calibro e loro accessori nonché loro componenti appositamente progettati, ad eccezione tuttavia:a. delle armi da caccia e delle armi da sport, indubbiamente riconoscibili come tali (p. es. secondo le norme ISSF), che nella stessa esecuzione non possono essere usate come armi da combattimento;b. delle armi a colpo singolo e delle armi ad avancarica;c. delle armi da fuoco portatili e di fucili a ripetizione a munizione a percussione periferica;d. delle vecchie armi, per le quali non sono più fabbricate o non sono più in commercio munizioni utilizzabili. *Nota:<br>*Il punto KM 1.d. sottopone a autorizzazione anche le armi seguenti:1. moschetti, fucili e carabine anteriori al 1890 e loro riproduzioni;2. rivoltelle, pistole e mitragliatrici anteriori al 1890 e loro riproduzioni. *Nota:<br>*I punti KM 1.a. – KM 1.d. sottopongono a autorizzazione anche armi appositamente progettate per munizioni a salve, non in grado di sparare alcuna munizione di cui al punto KM 3. |
+| KM 1 | Armi da fuoco portatili di ogni calibro e loro accessori nonché loro componenti appositamente progettati, ad eccezione tuttavia:a. delle armi da caccia e delle armi da sport, indubbiamente riconoscibili come tali (p. es. secondo le norme ISSF), che nella stessa esecuzione non possono essere usate come armi da combattimento;b. delle armi a colpo singolo e delle armi ad avancarica;c. delle armi da fuoco portatili e di fucili a ripetizione a munizione a percussione periferica;d. delle vecchie armi, per le quali non sono più fabbricate o non sono più in commercio munizioni utilizzabili. *Nota:**<br>*Il punto KM 1.d. sottopone a autorizzazione anche le armi seguenti:1. moschetti, fucili e carabine anteriori al 1890 e loro riproduzioni;2. rivoltelle, pistole e mitragliatrici anteriori al 1890 e loro riproduzioni. *Nota:**<br>*I punti KM 1.a. – KM 1.d. sottopongono a autorizzazione anche armi appositamente progettate per munizioni a salve, non in grado di sparare alcuna munizione di cui al punto KM 3. |
 | KM 2 | Armamento o armi di ogni calibro (ad eccezione tuttavia delle armi da fuoco portatili di cui al punto KM 1), lanciatori e loro accessori nonché loro componenti appositamente progettati:a. cannoni, obici, mortai, artiglierie, armi anticarro, lanciaproiettili, lanciafiamme militari e cannoni senza rinculo; *Nota*:<br>Il punto KM 2.a. comprende iniettori, dispositivi di misura, serbatoi di stoccaggio e loro componenti appositamente progettati per essere utilizzati con cariche propulsive liquide per uno di materiali contemplati nel punto KM 2.a. b. lanciatori o generatori militari di fumo, gas e materiale pirotecnico. *Nota*:<br>Il punto KM 2.b. non sottopone ad autorizzazione le pistole da<br>segnalazione. |
 | KM 3 | Munizioni e loro componenti appositamente progettati destinati alle armi sottoposte ad autorizzazione secondo i punti KM 1, KM 2 o KM 12 Note:1. I componenti appositamente progettati comprendono:a. pezzi in metallo o plastica quali inneschi a percussione, rivestimenti per proiettili, nastri per cartucce, corone di forzamento e pezzi metallici per munizioni;b. dispositivi di sicurezza e di armamento, spolette, sensori e dispositivi di accensione;c. dispositivi di alimentazione ad elevata potenza di uscita funzionanti una volta sola;d. contenitori di combustibile per cariche;e. sottomunizioni compresi le bombe, le mine di ridotte dimensioni e i proiettili a guida terminale.2. Il punto KM 3 non sottopone ad autorizzazione le munizioni orlate senza proiettile e le munizioni a salve con camera a polvere forata. |
 | KM 4 | Bombe, siluri, razzi, missili nonché apparecchiature e accessori connessi, appositamente progettati a fini di combattimento e loro componenti appositamente progettati: Bombe, siluri, granate, candelotti fumogeni, razzi, mine, missili, cariche di profondità, bombe incendiarie e cariche militari da demolizione,<br>prodotti pirotecnici militari, cartucce e simulatori (ossia apparecchiature che simulano le caratteristiche di uno dei beni contemplati nel punto KM 4). *Nota*:<br>Il punto KM 4 comprende:1. granate fumogene, bombe incendiarie e dispositivi esplosivi;2. ugelli detonatori di missili e ogive di vettori di rientro. |
 | KM 5 | Materiali per la direzione del tiro, appositamente progettati a fini di combattimento nonché loro componenti e accessori appositamente progettati a. traguardi di puntamento, calcolatori di bombardamento, apparati di puntamento e sistemi destinati al controllo degli armamenti;b. sistemi per l’acquisizione, l’attribuzione o la misurazione della distanza dei bersagli e sistemi d’inseguimento dei bersagli; dispositivi di localizzazione, dispositivi di fusione dei dati (data fusion) e equipaggiamenti per l’integrazione di sensori (sensor integration equipment). |
-| KM 6 | Veicoli corazzati e altri veicoli terrestri e loro componenti <br>appositamente progettati o modificati a fini di combattimento *Nota tecnica*:*<br>*Ai sensi del punto KM 6 il termine «veicoli terrestri» comprende anche i rimorchi. [tab]*Note*:1. Il punto KM 6 comprende:a. i veicoli corazzati con o senza armamento appositamente progettati o modificati a fini di combattimento (inclusi anche i carri armati di soccorso o di ricupero);b. altri veicoli di qualsiasi tipo, appositamente progettati o modificati per l’impiego di armi (per es. veicoli da combattimento con o senza armamento, muniti di supporti per armi, di attrezzature per il collocamento di mine o il lancio di munizioni di cui al punto KM 4);c. veicoli cingolati appositamente progettati o modificati a fini di combattimento.2. Per progettazione o modifica appositamente a fini di combattimento di uno dei veicoli terrestri summenzionati si intende la modifica strutturale, elettrica o meccanica che concerne uno o più componenti appositamente progettati. Tali componenti comprendono:a. i copertoni a prova di proiettile o in grado di essere impiegati anche sgonfi;b. i sistemi di controllo della pressione di gonfiaggio dei pneumatici azionati dall’interno del veicolo in moto;c. la protezione blindata di parti importanti (per es. serbatoi per il carburante o cabine);d. speciali rinforzi strutturali per il montaggio di supporti di armi.3. Il punto KM 6 non sottopone ad autorizzazione i veicoli civili o i furgoni blindati per il trasporto di valori. |
+| KM 6 | Veicoli corazzati e altri veicoli terrestri e loro componenti <br>appositamente progettati o modificati a fini di combattimento *Nota tecnica*: *<br>*Ai sensi del punto KM 6 il termine «veicoli terrestri» comprende anche i rimorchi. [tab]*Note*:1. Il punto KM 6 comprende:a. i veicoli corazzati con o senza armamento appositamente progettati o modificati a fini di combattimento (inclusi anche i carri armati di soccorso o di ricupero);b. altri veicoli di qualsiasi tipo, appositamente progettati o modificati per l’impiego di armi (per es. veicoli da combattimento con o senza armamento, muniti di supporti per armi, di attrezzature per il collocamento di mine o il lancio di munizioni di cui al punto KM 4);c. veicoli cingolati appositamente progettati o modificati a fini di combattimento.2. Per progettazione o modifica appositamente a fini di combattimento di uno dei veicoli terrestri summenzionati si intende la modifica strutturale, elettrica o meccanica che concerne uno o più componenti appositamente progettati. Tali componenti comprendono:a. i copertoni a prova di proiettile o in grado di essere impiegati anche sgonfi;b. i sistemi di controllo della pressione di gonfiaggio dei pneumatici azionati dall’interno del veicolo in moto;c. la protezione blindata di parti importanti (per es. serbatoi per il carburante o cabine);d. speciali rinforzi strutturali per il montaggio di supporti di armi.3. Il punto KM 6 non sottopone ad autorizzazione i veicoli civili o i furgoni blindati per il trasporto di valori. |
 | KM 7 | Gas lacrimogeni e agenti antisommossa:1. CA: cianuro di bromobenzile (CAS 5798-79-8);2. CS: o-clorobenzilidenmalononitrile (CAS 2698-41-1);3. CN: fenil-acil cloruro (cloroacetofenone) (CAS 532-27-4);4. CR: dibenzo (b,f)-1,4-oxazepina (CAS 257-07-8). Note:1. Non sono sottoposti ad autorizzazione:a. bromoacetato di etile;b. bromuro di xilile;c. bromuro di benzile;d. ioduro di benzile;e. bromo acetone;f. bromuro di cianogeno;g. bromo-metiletilchetone;h. cloro-acetone;i. iodacetato di etile;j. iodacetone.2. Non sono sottoposti a autorizzazione i gas lacrimogeni o altri agenti antisommossa imballati singolarmente e utilizzati per autodifesa. |
 | KM 8 | Esplosivi militari e combustibili militari, inclusi i propellenti:a. esplosivi e propellenti che rispondono ai parametri seguenti:1. qualsiasi esplosivo con velocità di detonazione superiore a 8700 m/s o pressione di detonazione superiore a 34 Gpa (340 kbar);2. esplosivi organici in grado di produrre pressioni di detonazione di 25 Gpa (250 kbar) o più, stabili a temperature di 250 °C (523 K) o più per un periodo uguale o superiore a 5 minuti;3. propellenti solidi (UN Class 1.1) con impulso teorico specifico (in condizioni normali maggiore di 250 secondi per composti non metallizzati o maggiore di 270 secondi per composti di alluminio;4. propellenti solidi (UN Class 1.3) con impulso teorico specifico di 230 secondi per composti non alogenati, maggiore di 250 secondi per composti non metallizzati e maggiore di 266 secondi per composti metallizzati;5. propellenti per bocche da fuoco dotati di forza costante maggiore di 1200 kjoule/kg;6. esplosivi, propellenti o materiali pirotecnici che possono mantenere un tasso di combustione costante maggiore di 38 mm al secondo nelle condizioni di pressione normale di 6,89 Mpa (68,9 bar) alla temperatura di 21 °C (294 K); oppure7. propellenti basati su elastomeri modificati su doppia fusione (EMCDB) con allungamento al massimo sforzo maggiore del 5 % a -40 °C (233 K);b. prodotti pirotecnici militari;c. altre sostanze come segue:1. combustibili per aeromobili appositamente progettati a fini militari;2. materiali militari contenenti agenti gelificanti per combustibili idrocarbonati appositamente concepiti per i lanciafiamme o le munizioni incendiarie, quali stearati metallici o palmitati (chiamati anche Octol) (CAS 637-12-7) e gelificanti M1, M2, M3;3. ossidanti liquidi costituiti da acido nitrico fumante inibito (IRFNA) o da difluoruro di ossigeno o che ne contengono. *Nota*:<br>I combustibili per aeromobili sottoposti a autorizzazione del punto KM 8.c.1. sono prodotti finiti e non loro componenti. |
 | KM 9 | Navi da guerra e accessori come segue nonché loro componenti <br>appositamente progettati a fini di combattimento:a. navi da combattimento o navi appositamente progettate o modificate per l’attacco o per la difesa (di superficie o sottomarine), trasformate o meno in vista della loro utilizzazione commerciale, indipendentemente dal loro stato di manutenzione e di servizio e dalla presenza o meno di sistemi di lancio di armi o di una corazzatura e loro carene o parti di carene;b. motori come segue:1. motori diesel appositamente progettati per sottomarini aventi le due caratteristiche seguenti:a. potenza di uscita di 1,12 MW (1500 CV) o più;b. velocità di rotazione di 700 giri/min o più;2. motori elettrici appositamente progettati per sottomarini aventi le caratteristiche seguenti:a. potenza di uscita superiore a 0,75 MW (1000 CV);b. immersione rapida;c. raffreddati a liquido; ed. ermetici;3. motori diesel amagnetici con potenza di uscita di 37,3 KW (50 CV) o più e amagnetici per oltre il 75 % della massa. |
@@ -479,11 +479,11 @@ Allegato 3
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^72] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. l’Accordo del 26 ottobre 2004[^73] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. l’Accordo del 17 dicembre 2004[^74] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. l’Accordo del 28 aprile 2005[^75] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. il Protocollo del 28 febbraio 2008[^76] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
+- a. l’Accordo del 26 ottobre 2004[^73] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. l’Accordo del 26 ottobre 2004[^74] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. l’Accordo del 17 dicembre 2004[^75] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. l’Accordo del 28 aprile 2005[^76] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. il Protocollo del 28 febbraio 2008[^77] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
 
 [^1]: RS 514.51
 [^2]: RS 510.10
@@ -523,41 +523,42 @@ Gli accordi di associazione alla normativa di Schengen comprendono:
 [^36]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
 [^37]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
 [^38]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^39]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^40]: Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^41]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^42]: RS 748.111.1
-[^43]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^44]: Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^45]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^46]: Introdotta dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^47]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^48]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^39]: Nuovo testo giusta l’art. 17 n. 2 dell’O del 13 nov. 2024 sulla cooperazione militare internazionale, in vigore dal 1° gen. 2024 (RU 2024 685).
+[^40]: RS 580.81
+[^41]: Nuovo testo giusta l’art. 17 n. 2 dell’O del 13 nov. 2024 sulla cooperazione militare internazionale, in vigore dal 1° gen. 2024 (RU 2024 685).
+[^42]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^43]: RS 748.111.1
+[^44]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^45]: Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^46]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^47]: Introdotta dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^48]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^49]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^50]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^51]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^52]: Introdotta dall’appendice 2 n. 2 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^53]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^54]: Nuovo testo giusta l’all. n. 19 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
-[^55]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^50]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^51]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^52]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^53]: Introdotta dall’appendice 2 n. 2 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^54]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^55]: Nuovo testo giusta l’all. n. 19 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
 [^56]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^57]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^58]: Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^59]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^57]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^58]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^59]: Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^60]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^61]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^62]: Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-[^63]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^64]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-[^65]: RS 172.041.1
-[^66]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-[^67]: [RU 1973 120, 256; 1978 199; 1980 536 art. 91; 1987 791; 1992 2497; 1996 1035 n. II; 1997 17 art. 38 n. 2]
-[^68]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^69]: Introdotto dal n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
-[^70]: Abrogati dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^71]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^72]: RS 0.362.31
-[^73]: RS 0.362.1
-[^74]: RS 0.362.32
-[^75]: RS 0.362.33
-[^76]: RS 0.362.311
+[^61]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^62]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^63]: Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+[^64]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^65]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+[^66]: RS 172.041.1
+[^67]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+[^68]: [RU 1973 120, 256; 1978 199; 1980 536 art. 91; 1987 791; 1992 2497; 1996 1035 n. II; 1997 17 art. 38 n. 2]
+[^69]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
+[^70]: Introdotto dal n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^71]: Abrogati dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^72]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^73]: RS 0.362.31
+[^74]: RS 0.362.1
+[^75]: RS 0.362.32
+[^76]: RS 0.362.33
+[^77]: RS 0.362.311
