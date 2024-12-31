@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordonnance du 20 octobre 2010 sur le contrôle du lait (OCL)"
 short: "OCL"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-713-20240201-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-713-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le contrôle du lait
 
 (OCL)
 
-du 20 octobre 2010 (État le 1<sup>er</sup> février 2024)
+du 20 octobre 2010 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
-vu les art. 10, al. 3, let. a, et 44 de la loi du 20 juin 2014 sur les denrées alimentaires[^1],<br>vu les art. 10 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture[^2],[^3]
+vu les art. 10, al. 3, let. a, et 44 de la loi du 20 juin 2014 sur les denrées alimentaires[^1],<br>vu les art. 10, 41 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture[^2],[^3]
 
 arrête:
 
@@ -193,7 +193,7 @@ La désignation des laboratoires d’essais qui effectueront le contrôle du lai
 
 [^1]: RS 817.0
 [^2]: RS 910.1
-[^3]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 831).
+[^3]: Nouvelle teneur selon le ch. II de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
 [^4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^5]: Nouvelle teneur selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
 [^6]: RS 916.401
@@ -215,5 +215,5 @@ La désignation des laboratoires d’essais qui effectueront le contrôle du lai
 [^22]: RS 817.032
 [^23]: Nouvelle teneur selon l’annexe 4 ch. 7 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
 [^24]: Introduit par l’annexe 3 ch. 4 de l’O du 23 oct. 2013 sur la coordination des contrôles dans les exploitations agricoles (RO 2013 3867). Abrogé par l’annexe 4 ch. 7 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
-[^25]: [RO 2005 5567, 2006 4863 5217 annexe ch. 5, 2007 6167 annexe ch. 2, 2008 565, 2009 559]
+[^25]: [RO 2005 5567; 2006 4863, 5217 annexe ch. 5; 2007 6167 annexe ch. 2; 2008 565; 2009 559]
 [^26]: Les mod. peuvent être consultées au RO 2010 5019.
