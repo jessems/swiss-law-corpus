@@ -4,8 +4,8 @@ sr: "747.312.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/29"
 title: "Verordnung vom 14. Dezember 2007 über die Seeschifffahrtsgebühren"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/29/20090701/de/xml/fedlex-data-admin-ch-eli-cc-2008-29-20090701-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/29/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-29-20250101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>über die Seeschifffahrtsgebühren
 
-vom 14. Dezember 2007 (Stand am 1. Juli 2009)
+vom 14. Dezember 2007 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 11 des Seeschifffahrtsgesetzes vom 23. September 1953[^1] (SSG),
+gestützt auf Artikel 11 des Seeschifffahrtsgesetzes vom 23. September 1953[^1],[^2]
 
 verordnet:
 
@@ -29,7 +29,7 @@ Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des
 
 ###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^2] (AllgGebV).
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3] (AllgGebV).
 
 ###### Art. 3 Gebührenpflicht
 
@@ -39,13 +39,13 @@ Eine Gebühr muss bezahlen, wer eine Verfügung oder eine Dienstleistung nach Ar
 
 <sup>1</sup> Die Gebühren für Verfügungen und Dienstleistungen werden nach Gebührenansätzen bemessen.
 
-<sup>2</sup> Besteht kein Gebührenansatz oder entsteht der Behörde ein ausserordentlicher Arbeitsaufwand, so beträgt die Gebühr für jede angefangene halbe Stunde Arbeitsaufwand 75 Franken.[^3]
+<sup>2</sup> Besteht kein Gebührenansatz oder entsteht der Behörde ein ausserordentlicher Arbeitsaufwand, so beträgt die Gebühr für jede angefangene halbe Stunde Arbeitsaufwand 75 Franken.[^4]
 
 <sup>3</sup> Für Verfügungen und Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit verrichtet werden müssen, können die Ämter und Vertretungen Zuschläge bis zu 30 Prozent der Gebühr erheben.
 
 ###### Art. 5 Auslagen
 
-Als Auslagen gelten neben den Kosten nach Artikel 6 AllgGebV[^4] auch die Kosten für Veröffentlichungen.
+Als Auslagen gelten neben den Kosten nach Artikel 6 AllgGebV[^5] auch die Kosten für Veröffentlichungen.
 
 ###### Art. 6 Herabsetzung oder Erlass von Gebühren
 
@@ -53,51 +53,49 @@ Die Ämter und Vertretungen können auf Gesuch hin schweizerischen Vereinen und 
 
 # 2. Abschnitt: Gebühren des Schweizerischen Seeschifffahrtsamtes
 
-###### Art. 7 Schiffsregistrierung
+###### Art. 7[^6] Flaggengebühr für Schweizerische Seeschiffe
 
-| 1. | Ausstellung von Übereinstimmungsbescheinigungen im Sinne von Artikel 25 (Eigentümer), 27 Absatz 3 (Versteigerung von Schiffen) oder 37 Absatz 2 (Erwerber bei Handänderungen) SSG: | Fr. |
+<sup>1</sup> Die Schweizerischen Seeschiffe zahlen dem Schweizerischen Seeschifffahrtsamt einmal jährlich eine Flaggenpauschalgebühr, die sämtliche ordentlichen Leistungen des Schweizerischen Seeschifffahrtsamtes für Schweizerische Seeschiffe vergütet.
+
+<sup>2</sup>
+
+Die jährliche Pauschalgebühr wird zum ersten Mal bei der Registrierung *pro rata temporis* und anschliessend zu Beginn jedes Kalenderjahres erhoben. Die Gebühr richtet sich nach dem Alter der Seeschiffe. Für die Bestimmung des Alters ist das Datum der Kiellegung massgebend. Die jährliche Pauschalgebühr beträgt:
+
+- a.
+  für Seeschiffe, ausschliesslich der Passagierschiffe:
+  - 1. mit einem Alter von weniger als fünf Jahren: 10 000 Franken,
+  - 2. ab dem fünften Altersjahr: 12 000 Franken;
+- b.
+  für Passagierschiffe:
+  - 1. mit einem Alter von weniger als fünf Jahren: 13 000 Franken,
+  - 2. ab dem fünften Altersjahr: 15 000 Franken.
+
+<sup>3</sup> Wird ein Seeschiff in einer Dreijahresperiode mehr als einmal festgehalten, so erhöht sich die Jahrespauschalgebühr aufgrund des ausserordentlichen Arbeitsaufwands in den nachfolgenden zwei Jahren um 2000 Franken.
+
+<sup>4</sup> Weiterer ausserordentlicher Arbeitsaufwand namentlich bei Festhaltungen, die eine ausserordentliche Inspektion durch den Flaggenstaat nach sich ziehen, und bei Fällen von Piraterie oder Havarie wird nach Artikel 4 Absatz 2 verrechnet.
+
+<sup>5</sup> Bei einer natürlichen Person, einer Handelsgesellschaft oder einer juristischen Person, die ein Seeschiff für einen Zweck nach Artikel 35 Absatz 1 des Seeschifffahrtsgesetzes einträgt, können die Jahrespauschalgebühren auf Gesuch hin herabgesetzt oder erlassen werden.
+
+###### Art. 8[^7] Gebührenansätze für andere Dienstleistungen
+
+Ausstellung von Seemannsbüchern (Art. 66 Seeschifffahrtsgesetz):
+
+| 1. | Ausstellung an Inhaber, die nicht auf einem schweizerischen Seeschiff arbeiten | 150 |
 |---|---|---|
-| [tab] | a. für die erste Bescheinigungb. für jede weitere Bescheinigung für den gleichen <br>Eigentümer oder Erwerber | 900 ⅔ der obigen Gebühr |
-| 2. | Erteilung einer Zulassungsbewilligung (Art. 30 Abs. 1 SSG) | 250 |
-| 3. | Genehmigung eines Schiffsnamens (Art. 32 Abs. 2 SSG) | 50 |
-| 4. | Namensänderung eines Schiffes (Art. 32 Abs. 2 SSG) | 150 |
-| 5. | Prüfung der Voraussetzungen für Reeder-Nichteigentümer <br>(Art. 46 Abs. 1 SSG): |  |
-|  | a. für die erste Prüfungb. für jede weitere Prüfung des gleichen Reeders | 750 ⅔ der obigen Gebühr |
-| 6. | Ausstellung einer Bescheinigung im Sinne von Artikel 29 Absatz 2 SSG: |  |
-|  | a. natürliche Personenb. juristische Personen | 250 450 |
-| 7. | Ausstellung von Bescheinigungen im Sinne von Artikel 37 Absatz 3 (Hypothekargläubiger) oder Absatz 4 (Nutzniesser) SSG: |  |
-|  | a. für die erste Bescheinigungb. für jede weitere Bescheinigung für den gleichen <br>Gläubiger oder Nutzniesser | 450 ⅔ der obigen Gebühr |
-| 8. | Ausstellung eines Seebriefes, einschliesslich einer Kopie für den Reeder (Art. 42 Abs. 1 SSG): | Fr. |
-|  | a. Grundgebührb. Zuschlag für jedes Jahr der Gültigkeitsdauer oder Bruchteil davon | 500 <br>200 |
-| 9. | Ungültigkeitserklärung eines Seebriefes (Art. 43 Abs. 3 SSG) | 200 |
-| 10. | Ersatz eines Seebriefes (Art. 43 Abs. 4 SSG) | 500 |
+| 2. | Ersatz | 50 |
 
-###### Art. 8 Gebührenansätze für andere Dienstleistungen
+###### Art. 8a[^8] Gebühren für Dienstleistungen nach der Jachtenverordnung <br>vom 15. März 1971[^9]
 
-| 1. | Beschaffung von Auszügen aus Schiffstagebüchern, <br>Protokollen, Berichten und sonstigen vom Kapitän oder dessen Schiffsbesatzung ausgefertigten Urkunden (Art. 58 Abs. 3 SSG): | Fr. |
-|---|---|---|
-|  | a. beträgt der Zeitaufwand für die Beschaffung bis zu einer halben Stunde | <br>50 |
-|  | b. beträgt der Zeitaufwand mehr als eine halbe Stunde | nach Zeitaufwand |
-| 2. | Ausstellung von Fähigkeitsausweisen (Art. 62 Abs. 2 SSG): |  |
-|  | a. für jeden endgültigen Ausweis | 50 |
-|  | b. für jeden provisorischen Ausweis | 50 |
-| 3. | Ausstellung von Seemannsbüchern (Art. 66 SSG): |  |
-|  | a. erstmalige Ausstellung an Inhaber, die auf einem <br>schweizerischen Seeschiff arbeiten | <br>gebührenfrei |
-|  | b. Ausstellung an Inhaber, die nicht auf einem <br>schweizerischen Seeschiff arbeiten | <br>50 |
-|  | c. Ersatz | 50 |
-
-###### Art. 8a[^5] Gebühren für Dienstleistungen nach der Jachtenverordnung <br>vom 15. März 1971[^6]
-
-|  |  | Fr |
+|  | Fr |  |
 |---|---|---|
 | 1. | Prüfung der Voraussetzungen für die Eintragung einer Jacht | 500 |
 | 2. | Eintragung einer Jacht im Register | 300 |
-| 3. | Ausstellung oder Duplikat eines Flaggenscheins für 3 Jahre | 450 |
+| 3.[^10] | Ausstellung eines Flaggenscheins für 5 Jahre | 750 |
 | 4. | Verlängerung eines Flaggenscheins für jedes Jahr der Gültigkeitsdauer | <br>150 |
 | 5. | Prüfung der Voraussetzungen für die Zulassung eines Schiffes | 300 |
-| 6. | Ausstellung oder Duplikat einer Flaggenbestätigung <br>für 3 Jahre | <br>300 |
+| 6.[^11] | Ausstellung einer Flaggenbestätigung für 5 Jahre | 500 |
 | 7. | Verlängerung einer Flaggenbestätigung für jedes Jahr <br>der Gültigkeitsdauer | <br>100 |
-| 8. | Änderung eines Flaggenscheines oder einer Flaggenbestätigung | <br>100 |
+| 8.[^12] | Änderung oder Duplikat eines Flaggenscheines oder einer Flaggenbestätigung | 100 |
 | 9. | Ausstellung einer Streichungsbescheinigung oder einer<br>Bescheinigung anderer Art | <br>100 |
 | 10. | Anerkennung einer Prüfungsstelle nach Artikel 19 Absatz 2 | 3000 |
 
@@ -112,19 +110,20 @@ Die Ämter und Vertretungen können auf Gesuch hin schweizerischen Vereinen und 
 
 ###### Art. 10 Streichung im Register
 
-| 1. | Streichung eines Schiffes im Hauptbuch im Sinne von <br>Artikel 36 SSG oder von Artikel 20 des Bundesgesetzes <br>vom 28. September 1923[^7] über das Schiffsregister | Fr. <br>200 |
+|  | Fr. |  |
 |---|---|---|
-| 2. | Mitteilungen nach Artikel 39 SSG und den Artikeln 19 <br>Absatz 2 und 20 Absätze 2 und 3 des Bundesgesetzes vom 28. September 1923 über das Schiffsregister, pro Mitteilung | <br><br>20 |
+| 1. | Streichung eines Schiffes im Hauptbuch im Sinne von <br>Artikel 36 Seeschifffahrtsgesetz[^13] oder von Artikel 20 des <br>Bundesgesetzes vom 28. September 1923[^14] über das Schiffsregister | 200 |
+| 2. | Mitteilungen nach Artikel 39 Seeschifffahrtsgesetz und den Artikeln 19 Absatz 2 und 20 Absätze 2 und 3 des Bundesgesetzes vom 28. September 1923 über das Schiffsregister, pro Mitteilung | <br><br>20 |
 
 ###### Art. 11 Eintragung und Erhöhung von Pfandrechten
 
 | 1. | Pfandrechte bis zu 1 Million Franken | 1 ‰ der Pfandsumme |
 |---|---|---|
-| 2. | Pfandrechte über 1 Million Franken | 1 ‰ auf 1 Mio. Fr. zuzüglich<br>½ ‰ auf der restlichen Pfandsumme, höchstens 5000 Franken |
+| 2. | Pfandrechte über 1 Million Franken | 1 ‰ auf 1 Mio. Fr. zuzüglich <br>½ ‰ auf der restlichen Pfandsumme, höchstens 5000 Franken |
 
 ###### Art. 12 Andere Eintragungen, Registerauszüge und Anzeigen
 
-|  |  | Fr. |
+|  | Fr. |  |
 |---|---|---|
 | 1. | Für jede der im Folgenden genannten Einschreibungen: | 50 |
 |  | a. Vormerkung persönlicher Rechte, Verfügungsbeschränkungen und vorläufige Eintragungen;b. Anmerkung;c. Nutzniessung;d. Änderung am Unterpfand, am Rang oder an der Pfandforderung sowie Änderung an der Beschreibung des Schiffes, Löschung oder Änderung von Einträgen und Einschreibungen nach den Buchstaben a–c;e. Namenswechsel des Schiffes oder des Eigentümers (ohne Eigentumsübertragung);f. Begründung, Änderung oder Löschung des Pfandrechts, der Nutzniessung an einer Schiffspfandforderung oder einer leeren Pfandstelle. |  |
@@ -136,56 +135,59 @@ Die Ämter und Vertretungen können auf Gesuch hin schweizerischen Vereinen und 
 
 Die folgenden Einschreibungen sind gebührenfrei:
 
-- a. Löschung von Anmerkungen (Art. 19 und 20 des BG vom 28. Sept. 1923[^8] über das Schiffsregister);
+- a. Löschung von Anmerkungen (Art. 19 und 20 des BG vom 28. Sept. 1923[^15] über das Schiffsregister);
 - b. Streichung eines Schiffes auf Verfügung des Bundesrates;
 - c. Sperrung des Registers auf Verfügung des Bundesrates;
-- d. alle von Amtes wegen erfolgten Einschreibungen, Änderungen und Löschungen mit Ausnahme der Fälle nach Artikel 36 SSG und Artikel 20 des Bundesgesetzes vom 28. September 1923 über das Schiffsregister.
+- d. alle von Amtes wegen erfolgten Einschreibungen, Änderungen und Löschungen mit Ausnahme der Fälle nach Artikel 36 Seeschifffahrtsgesetz und Artikel 20 des Bundesgesetzes vom 28. September 1923 über das Schiffsregister.
 
 # 4. Abschnitt: Gebühren der diplomatischen und konsularischen Vertretungen <br>der Schweiz
 
 ###### Art. 14 Schiffe
 
-| 1. | Verlängerung der Gültigkeitsdauer von Seebriefen <br>(Art. 43 Abs. 2 SSG): | Fr. |
+|  | Fr. |  |
 |---|---|---|
-|  | für jedes Jahr der Gültigkeitsdauer oder Bruchteil davon | 200 |
-| 2. | Änderungen im Seebrief (Art. 43 Abs. 2 SSG) | 100 |
+| 1. | Verlängerung der Gültigkeitsdauer von Seebriefen <br>(Art. 43 Abs. 2 Seeschifffahrtsgesetz):<br>für jedes Jahr der Gültigkeitsdauer oder Bruchteil davon | 200 |
+| 2. | Änderungen im Seebrief (Art. 43 Abs. 2 Seeschifffahrtsgesetz) | 100 |
 | 3. | Bescheinigung eines vom Kapitän verfertigten Berichtes <br>oder eines Auszuges aus einem der Schiffstagebücher, <br>pro bescheinigtes Exemplar | <br><br>30 |
-| 4. | Abfassung des Protokolls bei Seeprotest (Art. 120 SSG) |  |
-|  | a. Original:– Beträgt der Zeitaufwand bis zu einer Stunde– Beträgt der Zeitaufwand mehr als eine Stunde b. Beglaubigte Kopien, pro Kopie | <br>60 nach Zeitaufwand 30 |
+| 4. | Abfassung des Protokolls bei Seeprotest (Art. 120 Seeschifffahrtsgesetz) a. Original: |  |
+|  | – Beträgt der Zeitaufwand bis zu einer Stunde | 60 |
+|  | – Beträgt der Zeitaufwand mehr als eine Stunde | nach Zeitaufwand |
+|  | b. Beglaubigte Kopien, pro Kopie | 30 |
 | 5. | Stempelung (Paginierung) neuer Schiffstagebücher, pro Buch | 20 |
 
 ###### Art. 15 Schiffsbesatzung
 
-| 1. | Eintragung eines Kapitäns oder eines Kapitänswechsels in die <br>Musterrolle | Fr. 30 |
+|  | Fr. |  |
 |---|---|---|
-| 2. | Anmusterungen, Abmusterungen und Ummusterungen <br>(Art. 65 SSG), je Person | <br>10 |
+| 1. | Eintragung eines Kapitäns oder eines Kapitänswechsels in die <br>Musterrolle | 30 |
+| 2. | Anmusterungen, Abmusterungen und Ummusterungen <br>(Art. 65 Seeschifffahrtsgesetz), je Person | <br>10 |
 | 3. | Erfolgt die Musterung nach Ziffer 2 auf Wunsch der Schiffsleitung an Bord, so ist zusätzlich zur Musterungsgebühr eine Gebühr für die benötigte Zeit für die Fahrt zum Schiff und zurück nach Zeitaufwand zu erheben. |  |
 
 ###### Art. 16 Gebührenfreie Dienstleistungen
 
 Die folgenden Dienstleistungen sind gebührenfrei:
 
-- a. Entgegennahme der Meldung über die Ankunft und die Abfahrt des Schiffes und Einsichtnahme in die Schiffspapiere (Art. 59 SSG);
+- a. Entgegennahme der Meldung über die Ankunft und die Abfahrt des Schiffes und Einsichtnahme in die Schiffspapiere (Art. 59 Seeschifffahrtsgesetz);
 - b. Visierung der Schiffstagebücher nach Einsichtnahme;
 - c. Visierung der Heuerverträge, wenn sie anlässlich der Anmusterungsformalitäten erfolgt;
-- d. Schlichtung von Streitigkeiten aus dem Heuervertrag (Art. 81 SSG);
+- d. Schlichtung von Streitigkeiten aus dem Heuervertrag (Art. 81 Seeschifffahrtsgesetz);
 - e. Entgegennahme von Beschwerden von Seeleuten und Weiterleitung an das Schweizerische Seeschifffahrtsamt;
 - f. Intervention bei strafbaren Handlungen an Bord;
-- g. Gesuche an Lokalbehörden um Inhaftsetzung eines Seemannes oder um Inanspruchnahme der Rechtshilfe eines fremden Staates (Art. 59 SSG);
+- g. Gesuche an Lokalbehörden um Inhaftsetzung eines Seemannes oder um Inanspruchnahme der Rechtshilfe eines fremden Staates (Art. 59 Seeschifffahrtsgesetz);
 - h. Entgegennahme und Verwaltung von Geldern und Gegenständen eines in eine Krankenanstalt überführten Seemannes;
 - i. Bescheinigung von Dienstzeugnissen;
 - j. Prüfung von Unterlagen zur Ausstellung eines Seemannsbuches und Weiterleitung an das Schweizerische Seeschifffahrtsamt;
 - k. Übertragung von Seeleuten in eine neue Musterrolle;
 - l. Ausstellung oder Beglaubigung einer Nationalitäts- oder Eintragungsbescheinigung;
 - m. Ausstellung einer Bescheinigung für die Ausfahrt des Schiffes;
-- n. Heimschaffung von Seeleuten (Art. 82 Abs. 3 SSG), wenn sie durch Krankheit, Unfall oder Haft bedingt ist, bis zu einem Zeitaufwand von vier Stunden;
+- n. Heimschaffung von Seeleuten (Art. 82 Abs. 3 Seeschifffahrtsgesetz), wenn sie durch Krankheit, Unfall oder Haft bedingt ist, bis zu einem Zeitaufwand von vier Stunden;
 - o. Bescheinigungen und Meldungen an Bundesämter.
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Oktober 1985[^9] über die Seeschifffahrtsgebühren wird aufgehoben.
+Die Verordnung vom 30. Oktober 1985[^16] über die Seeschifffahrtsgebühren wird aufgehoben.
 
 ###### Art. 18 Übergangsbestimmung
 
@@ -196,11 +198,18 @@ Für Verfügungen und Dienstleistungen, die vor dem Inkrafttreten dieser Verordn
 Diese Verordnung tritt am 1. Februar 2008 in Kraft.
 
 [^1]: SR 747.30
-[^2]: SR 172.041.1
-[^3]: Fassung gemäss Ziff. II der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^4]: SR 172.041.1
-[^5]: Eingefügt durch Ziff. II der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^6]: SR 747.321.7
-[^7]: SR 747.11
-[^8]: SR 747.11
-[^9]: [AS 1985 1897, 1993 1890, 2006 4705 Ziff. II 74]
+[^2]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566).
+[^3]: SR 172.041.1
+[^4]: Fassung gemäss Ziff. II der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^5]: SR 172.041.1
+[^6]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566).
+[^7]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566).
+[^8]: Eingefügt durch Ziff. II der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
+[^9]: SR 747.321.7
+[^10]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566).
+[^11]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566).
+[^12]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566).
+[^13]: Ausdruck gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 566). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^14]: SR 747.11
+[^15]: SR 747.11
+[^16]: [AS 1985 1897; 1993 1890; 2006 4705 Ziff. II 74]
