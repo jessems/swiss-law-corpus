@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200628/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
 format: "pdf"
 ---
@@ -276,9 +276,8 @@ Art. 24 1 Une commission du fonds de péréquation financière est créée.
 
 651
 
-2 Elle donne son préavis sur les propositions du
+2 Elle donne son préavis sur les propositions du Service des communes à
 
-Service des communes à
 l'intention du Gouvernement relatives aux paramètres et aux montants de la
 péréquation financière directe et indirecte.
 3 Elle se détermine sur les propositions émises par le Service des communes
@@ -518,9 +517,9 @@ Art. 39 1 Après trois ans d'exercice du nouveau système de péréquation
 financière, le Gouvernement procède à une évaluation en se basant sur les
 travaux d’un comité de suivi composé de représentants de l’Etat et des
 communes.
-2 Il fait
+2 Il
 
-part, dans l’année qui suit, de ses conclusions au Parlement et lui
+fait part, dans l’année qui suit, de ses conclusions au Parlement et lui
 propose, le cas échéant, les adaptations nécessaires.
 
 9
@@ -750,19 +749,21 @@ communes (art.
 LIFD)
 
 Art. 42d30) 1 Dès l'entrée en vigueur de la loi fédérale du 28 septembre 2018
-relative à la réforme fiscale et au financement de l'AVS (RFFA) 31), l'Etat alloue
+relative à la réforme fiscale et au financement de l'AVS (RFFA)31), l'Etat alloue
 aux communes une compensation appropriée au sens de l'article 196, alinéa
-1bis, de la loi fédérale sur l'impôt fédéral direct 32) durant une période de cinq
-ans.
+1bis, de la loi fédérale sur l'impôt fédéral direct 32).Cette compensation est
+allouée jusqu'au terme de l'année 2032.35)
 2 La compensation correspond aux 40 % du montant résultant de la diminution
 
 de 83 % à 78,8 % du taux fixé à l'article 196, alinéa 1, de la loi fédérale sur
 l'impôt fédéral direct32).
-3 Sur proposition du délégué aux affaires communales, le Gouvernement fixe
+3 Sur proposition du délégué aux affaires communales, le département auquel
 
-annuellement, par voie d'arrêté, la répartition du montant de la compensation
-entre les communes proportionnellement aux pertes fiscales subies par
-celles-ci dans le cadre de l'imposition des personnes morales.
+celui-ci est rattaché fixe annuellement, par voie d'arrêté, la répartition du
+montant de la compensation entre les communes proportionnellement aux
+pertes fiscales attendues par ces dernières dans le cadre de l'imposition des
+personnes morales, sur la base des acomptes facturés aux personnes
+morales pour l'année considérée.35)
 Modification du
 droit en vigueur
 
@@ -772,15 +773,16 @@ Article 153, alinéa 2
 …6)
 Article 154, alinéas 1 et 3
 …6)
+
+12
+
+651
+
 2 Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires 7)
 
 entre les communes est modifié comme il suit :
 Article 2
 … 8)
-
-12
-
-651
 Articles 3, 4, 8 et 9
 Abrogés.
 3 Le décret du 6 décembre 1978 concernant le service dentaire scolaire 9) est
@@ -809,14 +811,13 @@ Article 68
 
 Article 67, note marginale et alinéa 2
 …6)
+13
+
+651
 Article 68
 Abrogé
 Article 99
 …6)
-
-13
-
-651
 7 L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la
 
 République et Canton du Jura13) est modifié comme il suit :
@@ -843,6 +844,11 @@ Article 7, alinéa 1
 …6)
 Article 7, alinéa 2
 Abrogé.
+
+14
+
+651
+
 11 La
 
 loi du 9 décembre 1998 portant introduction à la loi fédérale sur les
@@ -850,11 +856,6 @@ prestations complémentaires à l'assurance vieillesse, survivants et invalidit�
 est modifiée comme il suit :
 Article 11, alinéa 1
 …6)
-
-14
-
-651
-
 12 La
 
 loi du 6 décembre 2000 portant introduction de la loi fédérale sur le
@@ -882,21 +883,22 @@ Article 10, alinéa 1
 …6)
 Article 10, alinéa 2
 Abrogé.
+
+15
+
+651
+
 Abrogation
 
 Art. 44 Sont abrogés :
- la loi du 26 octobre 1978 concernant la compensation financière en faveur
+− la loi du 26 octobre 1978 concernant la compensation financière en faveur
 des communes;
- le décret du 6 décembre 1978 concernant le fonds de secours aux
+− le décret du 6 décembre 1978 concernant le fonds de secours aux
 communes.
 
 Référendum
 
 Art. 45 La présente loi est soumise au référendum facultatif.
-
-15
-
-651
 
 Entrée en
 vigueur
@@ -908,6 +910,7 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre-André Comte
 Le vice-chancelier : Jean-Claude Montavon
+
 1)
 
 RSJU 101
@@ -930,10 +933,17 @@ RSJU 410.11
 18) RSJU 831.30
 19) RSJU 837.0
 20) RSJU 850.1
+2)
+
+16
+
+651
 21) RSJU 857.1
 22) RSJU 917.14
 23) 1er janvier 2005
-24) Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
+24) Nouvelle
+
+teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
 1er février 2007
 25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1 er mars
 2007
@@ -944,13 +954,18 @@ RSJU 410.11
 6 décembre 2011
 29) Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre
 2011
-30) Introduit par le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1er janvier 2020
-31) RO 2019 2395. Cette loi est entrée en vigueur le 1er janvier 2020 (RO 2019 2413)
+30) Introduit par le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1 er janvier 2020
+31) RO 2019 2395. Cette loi est entrée en vigueur le 1 er janvier 2020 (RO 2019 2413)
 32) RS 642.11
 33) Nouvelle teneur du titre selon le ch. l de la loi du 4 septembre 2019, en vigueur depuis le
 1er janvier 2020
 34) Nouvelle teneur selon le ch. l de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars
 2021
-2)
+35) Nouvelle teneur selon le ch. l de la loi du 18 juin 2025, en vigueur depuis le 1 er janvier
+2025
 
-16
+17
+
+651
+
+18
