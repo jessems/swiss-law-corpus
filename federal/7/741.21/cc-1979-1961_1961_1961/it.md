@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Ordinanza del 5 settembre 1979 sulla segnaletica stradale (OSStr)"
 short: "OSStr"
 lang: "it"
-version: "2024-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20240408/it/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20240408-it-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla segnaletica stradale
 
 (OSStr)
 
-del 5 settembre 1979[^1] (Stato 8 aprile 2024)
+del 5 settembre 1979[^1] (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -982,7 +982,7 @@ Il segnale «Svolta a destra consentita ai ciclisti» (5.18) può essere colloca
 La luce gialla lampeggiante d’avvertimento per gli utenti della strada (art. 68 cpv. 6) è autorizzata solo nei casi seguenti:
 
 - a. in relazione con una freccia verde (art. 68 cpv. 3);
-- [tab] b.[^198] nelle installazioni di segnali luminosi spente;
+- b.[^198] nelle installazioni di segnali luminosi spente;
 - c.[^199] presso cantieri;
 - d. davanti a ostacoli pericolosi sulla carreggiata;
 - e. nei pressi dei passaggi pedonali (art. 77), alle colonnette delle banchine, ecc.;
@@ -1728,7 +1728,7 @@ I divieti di circolare ordinati sulla base della legislazione concernente la pol
 
 ###### Art. 115a[^360] Norme applicabili a tempo determinato
 
-Le seguenti norme[^361] sono applicabili fino al 31 dicembre 2024:
+Le seguenti norme[^361] sono applicabili fino al 31 dicembre 2026:[^362]
 
 - a. disposizione delle corsie: SN (norma svizzera) 640 814b, versione maggio 1998;
 - b. segnaletica su autostrade e semiautostrade, indicatori di direzione, presentazione: SN 640 820a, versione giugno 2004;
@@ -1742,9 +1742,9 @@ Le seguenti norme[^361] sono applicabili fino al 31 dicembre 2024:
 
 ###### Art. 116 Abrogazione e modifica del diritto precedente
 
-<sup>1.</sup> L’ordinanza del 31 maggio 1963[^362] sulla segnaletica stradale è abrogata.
+<sup>1.</sup> L’ordinanza del 31 maggio 1963[^363] sulla segnaletica stradale è abrogata.
 
-<sup>2.</sup> e 3. ...[^363]
+<sup>2.</sup> e 3. ...[^364]
 
 ###### Art. 117 Disposizioni transitorie
 
@@ -1756,19 +1756,19 @@ Le seguenti norme[^361] sono applicabili fino al 31 dicembre 2024:
 
 <sup>4</sup> I vecchi dischi di parcheggio che non rispondono alle esigenze della presente ordinanza possono essere adoperati fino al 1° gennaio 1982.
 
-###### Art. 117a[^364] Disposizione transitoria della modifica del 19 giugno 1995[^365]
+###### Art. 117a[^365] Disposizione transitoria della modifica del 19 giugno 1995[^366]
 
 I segnali che non corrispondono alle esigenze della presente modificazione saranno sostituiti, non appena possibile, ma al più tardi entro il 31 dicembre 1998.
 
-###### Art. 117b[^366] Disposizione transitoria della modifica del 3 luglio 2002
+###### Art. 117b[^367] Disposizione transitoria della modifica del 3 luglio 2002
 
 La procedura di ricorso contro una decisione cantonale di ultima istanza sui provvedimenti della regolamentazione locale del traffico si fonda sul diritto previgente, se la decisione impugnata è stata presa prima del 1° gennaio 2003.
 
-###### Art. 117c[^367] Disposizione transitoria della modifica del 7 novembre 2007
+###### Art. 117c[^368] Disposizione transitoria della modifica del 7 novembre 2007
 
 Ai ricorsi relativi a provvedimenti di regolamentazione del traffico a livello locale sulle strade nazionali di terza classe, pendenti al momento dell’entrata in vigore della presente modifica, si applica il diritto previgente.
 
-###### Art. 117d[^368] Disposizione transitoria della modifica del 24 giugno 2015
+###### Art. 117d[^369] Disposizione transitoria della modifica del 24 giugno 2015
 
 I segnali e le demarcazioni non conformi alla presente modifica devono essere eliminati o sostituiti entro il 31 dicembre 2020.
 
@@ -1776,7 +1776,7 @@ I segnali e le demarcazioni non conformi alla presente modifica devono essere el
 
 La presente ordinanza entra in vigore il 1° gennaio 1980.
 
-# Disposizioni finali della modifica del 25 gennaio 1989[^369]
+# Disposizioni finali della modifica del 25 gennaio 1989[^370]
 
 <sup>1</sup> Segnali e demarcazioni non conformi alla presente modificazione devono essere sostituiti il più presto possibile, ma al massimo entro il 31 dicembre 1993. Sono salvi i capoversi 2–4.
 
@@ -1786,23 +1786,23 @@ La presente ordinanza entra in vigore il 1° gennaio 1980.
 
 <sup>4</sup> Le croci vietanti il parcheggio (6.24) devono essere soppresse. entro il 30 giugno 1989 (art. 79 cpv. 5).
 
-# Disposizione finale della modifica del 20 dicembre 1989[^370]
+# Disposizione finale della modifica del 20 dicembre 1989[^371]
 
 I segnali di velocità massima a 120 km/h sulle autostrade e a 80 km/h e oltre sulle strade fuori delle località (eccettuate le semiautostrade), coperti dal 1° gennaio 1985 fino all’entrata in vigore della presente ordinanza, sono tolti entro il 1° giugno 1990.
 
-# Disposizioni finali della modifica del 7 marzo 1994[^371]
+# Disposizioni finali della modifica del 7 marzo 1994[^372]
 
 <sup>1</sup> Segnali e demarcazioni che non corrispondono alla presente modificazione devono essere sostituiti il più presto possibile, salvo il capoverso 2, il più tardi però entro il 31 dicembre 1998.
 
 <sup>2</sup> Le «Tavolette numerate per le strade europee» (4.56) nonché le «Tavolette numerate per le autostrade e le semiautostrade» (4.58) devono essere collocate il più tardi entro il 31 dicembre 1996.
 
-# Disposizioni finali della modifica del 1 aprile 1998[^372]
+# Disposizioni finali della modifica del 1 aprile 1998[^373]
 
 <sup>1</sup> Segnali e demarcazioni che non corrispondono alla presente modifica devono essere sostituiti entro il 31 dicembre 2002.
 
 <sup>2</sup> Il disco di parcheggio che risponde al diritto vigente può essere utilizzato nelle zone blu e rosse fino al 31 dicembre 2002.
 
-# Disposizioni finali della modifica del 28 settembre 2001[^373]
+# Disposizioni finali della modifica del 28 settembre 2001[^374]
 
 <sup>1</sup> La «Tavoletta numerata per raccordi» (4.59) e la «Tavoletta numerata per ramificazioni» (4.59.1) devono essere collocate entro il 31 dicembre 2003.
 
@@ -1810,7 +1810,7 @@ I segnali di velocità massima a 120 km/h sulle autostrade e a 80 km/h e oltre s
 
 <sup>3</sup> Per le strade residenziali segnalate secondo il diritto previgente i segnali «Zona d’incontro» (2.59.5) e «Fine della zona d’incontro» (2.59.6) devono essere collocati al più tardi entro il 31 dicembre 2003.
 
-# Disposizioni finali relative alla modifica del 17 agosto 2005[^374]
+# Disposizioni finali relative alla modifica del 17 agosto 2005[^375]
 
 <sup>1</sup> Gli elementi costruttivi non autorizzati di cui all’articolo 72 capoverso 1<sup>bis</sup> devono essere rimossi entro la fine del 2010.
 
@@ -1828,7 +1828,7 @@ I segnali di velocità massima a 120 km/h sulle autostrade e a 80 km/h e oltre s
 
 <sup>8</sup> I contrassegni di parcheggio per persone disabili rilasciati secondo il diritto previgente possono essere utilizzati fino alla loro scadenza, ma non oltre la fine del 2007.
 
-<sup>9</sup> Il termine per la sostituzione dei segnali di cui al capoverso 2 è prorogata al 31 dicembre 2015.[^375]
+<sup>9</sup> Il termine per la sostituzione dei segnali di cui al capoverso 2 è prorogata al 31 dicembre 2015.[^376]
 
 Allegato 1
 
@@ -1855,8 +1855,8 @@ Le norme svizzere (SN) menzionate nel presente allegato possono essere richieste
 | 5. Sistema di segnali luminosi per la chiusura temporanea delle corsie (2.65) | Per quanto concerne l’aspetto e le dimensioni si applica la norma SN 640 802 (versione novembre 1999). |  |  |  |
 | 6. Segnali 2.30.1 e 2.53.1:<br>Altezza dei caratteri «Limite generale» 7 cm (formato normale) |  | [tab] | [tab] | [tab] |
 | 7. Segnali per zone, in particolare 2.59.1, 2.59.3 e 2.59.5 |  | [tab] | [tab] | [tab] |
-| – Larghezza |  |  | 50 cm risp. 70 cm[^376] |  |
-| – Altezza |  |  | 70 cm risp. 50 cm[^377] |  |
+| – Larghezza |  |  | 50 cm risp. 70 cm[^377] |  |
+| – Altezza |  |  | 70 cm risp. 50 cm[^378] |  |
 | III. Segnali di precedenza |  |  |  |  |
 | 1. Segnali triangolari (3.02, 3.05 à 3.08) |  |  |  |  |
 | – Lunghezza del lato | 150 cm | 120 cm | 90 cm | 60 cm |
@@ -1905,7 +1905,7 @@ Le norme svizzere (SN) menzionate nel presente allegato possono essere richieste
 | – Lunghezza del braccio o del campo | A seconda delle iscrizioni, ma al minimo 1 m. Se più indicatori di direzione a forma di freccia sono collocati sul medesimo montante gli uni sopra gli altri, tali indicatori hanno la stessa lunghezza; il nome di località più lungo determina la lunghezza degli altri indicatori del gruppo. Ciò vale per analogia anche per gli indicatori di direzione a forma di tabella. |  |  |  |
 | – Altezza del campo o del braccio avente una sola iscrizione | min. <br>45 cm | min. <br>45 cm | 35 cm | 25 cm |
 | 3. Indicatori di direzione avanzati<br>(4.36–4.40, 4.53, 4.54) | La parte più lunga non deve superare 160 cm per il formato normale e 120 cm per il formato piccolo; la parte più corta corrisponde di regola a ¾ della parte più lunga. L’altezza dei caratteri è di 21 cm per il formato normale e di 14 cm per il formato piccolo. |  |  |  |
-| 4. Cartello di preselezione collocato al di sopra delle corsie su strada principale (4.41, 4.42) | <br>– | <br>– | La dimensione varia a seconda dell’iscrizione; l’altezza dei caratteri è di 17,5 cm, 21 cm o 28 cm[^378] |  |
+| 4. Cartello di preselezione collocato al di sopra delle corsie su strada principale (4.41, 4.42) | <br>– | <br>– | La dimensione varia a seconda dell’iscrizione; l’altezza dei caratteri è di 17,5 cm, 21 cm o 28 cm[^379] |  |
 | 5. Casi speciali |  |  |  |  |
 | a. «Indicatore di direzione per aziende» (4.49) | – | – | L’altezza è di 25 cm sulle strade principali, di 20 cm sulle strade secondarie e strade all’interno delle località. La lunghezza varia a seconda dell’iscrizione. |  |
 | b. Indicatori di direzione per velocipedi, mountain-bike e mezzi simili a veicoli (4.50.1, 4.50.3–4.50.6, 4.51.1–4.51.4) | Per quanto concerne l’aspetto e le dimensioni si applicano le istruzioni del DATEC. |  |  |  |
@@ -1918,7 +1918,7 @@ Le norme svizzere (SN) menzionate nel presente allegato possono essere richieste
 | – Larghezza | – | – | 120 cm | 80 cm |
 | – Altezza | – | – | 90 cm | 60 cm |
 | 6. Tavolette numerate |  |  |  |  |
-| a. Tavolette numerate per le strade principali (4.57)[^379] |  |  |  |  |
+| a. Tavolette numerate per le strade principali (4.57)[^380] |  |  |  |  |
 | – Altezza | 29 cm | 29 cm | 21 cm, su segnali sopra la corsia 29 cm |  |
 | – Altezza dei caratteri | 21 cm | 21 cm | 14 cm, su segnali sopra la corsia 21 cm |  |
 | – Larghezza |  |  |  |  |
@@ -1926,7 +1926,7 @@ Le norme svizzere (SN) menzionate nel presente allegato possono essere richieste
 | – con due cifre |  |  | 25 cm, su segnali collocati al di sopra della carreggiata 35 cm |  |
 | b. Tavolette numerate per le strade europee (4.56), Tavolette numerate per le autostrade e le semiautostrade (4.58), Tavoletta numerata per raccordi (4.59), Tavoletta numerata per ramificazioni (4.59.1) | Per quanto concerne l’aspetto e le dimensioni si applica la norma SN 640 821a (versione marzo 2003). |  |  |  |
 | *C.* *Indicazione della direzione sulle auto**strade e sulle semiautostrade* |  |  |  |  |
-| 1. In generale | La dimensione varia secondo l’iscrizione; l’altezza dei caratteri è di 28 cm, 35 cm o 42 cm sulle autostrade e semiautostrade[^380] |  |  |  |
+| 1. In generale | La dimensione varia secondo l’iscrizione; l’altezza dei caratteri è di 28 cm, 35 cm o 42 cm sulle autostrade e semiautostrade[^381] |  |  |  |
 | 2. Casi speciali |  |  |  |  |
 | a. Cartello Indicatore d’uscita (4.63) |  |  |  |  |
 | – Larghezza | 200 cm | 200 cm | – | – |
@@ -2102,7 +2102,7 @@ Allegato 2
 | [Bild] **4.75** Stato delle strade<br>(art. 58) | [Bild] **4.76** Preavviso sullo stato delle strade<br>(art. 58) |  |
 |---|---|---|
 | [Bild] **4.77** Disposizione delle corsie di circolazione (esempi)<br>(art. 59) |  |  |
-| [Bild] **4.77.1** Disposizione delle corsie con restrizioni (esempio)<br>(art. 59)[^381] |  |  |
+| [Bild] **4.77.1** Disposizione delle corsie con restrizioni (esempio)<br>(art. 59)[^382] |  |  |
 | [Bild] **4.77.2** Apertura della corsia <br>di emergenza (esempi) (art. 59) | [Bild] | [Bild] |
 | **4.78** ... | [Bild] |  |
 |  | **4.79** Campeggio<br>(art. 62) |  |
@@ -2158,7 +2158,7 @@ Allegato 3
 
 # Disco per il parcheggio e contrassegno di parcheggio per persone disabili
 
-# 1 Disco per il parcheggio (art. 48a)
+## 1 Disco per il parcheggio (art. 48a)
 
 Larghezza minima 11 cm, altezza minima 15 cm
 
@@ -2181,7 +2181,7 @@ Verso: sullo spazio rimanente accanto al testo menzionato sotto sono ammesse ind
 |  | Fra le ore 19.00 e le 07.59 non è necessario collocare il disco, purché il veicolo sia rimesso in circolazione prima delle ore 08.00. |  |  |  |  |  |
 | (Recto) | (Verso) |  |  |  |  |  |
 
-# 2. C Contrassegno di parcheggio per persone disabili (art. 65 cpv. 5 OSStr, art. 20a ONC)
+## 2. C Contrassegno di parcheggio per persone disabili (art. 65 cpv. 5 OSStr, art. 20a ONC)
 
 Il contrassegno di parcheggio è largo 14,8 cm e alto 10,6 cm. Lo sfondo del contrassegno è azzurro, il simbolo della persona disabile è bianco su sfondo blu. Per il resto, il contrassegno corrisponde a quanto illustrato nelle figure sottostanti.
 
@@ -2549,24 +2549,25 @@ Il contrassegno di parcheggio è largo 14,8 cm e alto 10,6 cm. Lo sfondo del con
 [^358]: Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4495).
 [^359]: Nuovo testo giusta l’all. n. 8 dell’O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, in vigore dal 1° gen. 2012 (RU 2000 243).
 [^360]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2145).
-[^361]: Le norme possono essere richieste, a pagamento, presso l’Associazione svizzera dei professionisti della strada e dei trasporti (VSS), Sihlquai 255, 8005 Zurigo, www.vss.ch.
-[^362]: [RU 1963 537, 1967 267 art. 23 cpv. 2 lett. c, 1969 811 art. 36 n. 3, 1971 1882, 1975 1216]
-[^363]: Le mod. possono essere consultate alla RU 1979 1961.
-[^364]: Introdotto dall’all. n. II 5 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425)
-[^365]: RU 1995 4425
-[^366]: Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003 (RU 2002 3213).
-[^367]: Introdotto dall’all. 4 n. II 6 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1° gen. 2008 (RU 2007 5957).
-[^368]: Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2459).
-[^369]: RU 1989 438
-[^370]: RU 1990 66
-[^371]: RU 1994 1103
-[^372]: RU 1998 1440
-[^373]: RU 2001 2719
-[^374]: RU 2005 4495
-[^375]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012 (RU 2012 1823).
-[^376]: In casi speciali, può essere collocato il segnale formato 70/100 cm risp. 100/70 cm.
+[^361]: Le norme possono essere richieste, a pagamento, presso l’Associazione svizzera dei professionisti della strada e dei trasporti (VSS), Sihlquai 255, 8005 Zurigo, www.vss.ch
+[^362]: Nuovo testo giusta il n. I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 481).
+[^363]: [RU 1963 537; 1967 267 art. 23 cpv. 2 lett. c; 1969 811 art. 36 n. 3; 1971 1882; 1975 1216]
+[^364]: Le mod. possono essere consultate alla RU 1979 1961.
+[^365]: Introdotto dall’all. n. II 5 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425)
+[^366]: RU 1995 4425
+[^367]: Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° gen. 2003 (RU 2002 3213).
+[^368]: Introdotto dall’all. 4 n. II 6 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1° gen. 2008 (RU 2007 5957).
+[^369]: Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2459).
+[^370]: RU 1989 438
+[^371]: RU 1990 66
+[^372]: RU 1994 1103
+[^373]: RU 1998 1440
+[^374]: RU 2001 2719
+[^375]: RU 2005 4495
+[^376]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012 (RU 2012 1823).
 [^377]: In casi speciali, può essere collocato il segnale formato 70/100 cm risp. 100/70 cm.
-[^378]: Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
-[^379]: Per gli indicatori di direzione e gli indicatori di direzione avanzati, non si utilizza per la numerazione delle strade caratteri più grandi di quelli in uso sugli altri dati; eventualmente la bordatura del numero è ridotta di conseguenza.
-[^380]: Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
-[^381]: RU 1980 447
+[^378]: In casi speciali, può essere collocato il segnale formato 70/100 cm risp. 100/70 cm.
+[^379]: Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
+[^380]: Per gli indicatori di direzione e gli indicatori di direzione avanzati, non si utilizza per la numerazione delle strade caratteri più grandi di quelli in uso sugli altri dati; eventualmente la bordatura del numero è ridotta di conseguenza.
+[^381]: Come altezza dei caratteri è da intendere l’altezza delle lettere maiuscole.
+[^382]: RU 1980 447

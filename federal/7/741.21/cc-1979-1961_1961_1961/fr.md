@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Ordonnance du 5 septembre 1979 sur la signalisation routière (OSR)"
 short: "OSR"
 lang: "fr"
-version: "2024-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20240408/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20240408-fr-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20250101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance sur la signalisation routière
 
 (OSR)
 
-du 5 septembre 1979 (État le 8 avril 2024)
+du 5 septembre 1979 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -333,7 +333,8 @@ Le signal «Zone 30» (2.59.1) désigne des routes, situées dans des quartiers 
 
 Pour indiquer aux conducteurs le sens à suivre obligatoirement, on emploiera les signaux suivants:
 
-- a. «Sens obligatoire à droite» (2.32), «Sens obligatoire à gauche» (2.33): le conducteur doit obliquer, avant le signal, vers la droite ou vers la gauche;
+- a. «Sens obligatoire à droite» (2.32), «Sens obligatoire à gauche» (2.33):
+- le conducteur doit obliquer, avant le signal, vers la droite ou vers la gauche;
 - b. «Obstacle à contourner par la droite» (2.34), «Obstacle à contourner par la gauche» (2.35):
 - le conducteur doit contourner par la droite ou par la gauche l’obstacle devant lequel est placé le signal;
 - c. «Circuler tout droit» (2.36):
@@ -490,7 +491,9 @@ Lorsqu’une voie déterminée porte des marques indiquant qu’elle est réserv
 
 <sup>1</sup> Le signal «Intersection comportant la priorité de droite» (3.06) annonce, sur les routes secondaires, une intersection où s’applique la priorité de droite prévue par la loi (art. 36, al. 2, LCR).
 
-<sup>2</sup> Le signal «Intersection comportant la priorité de droite» ne sera placé que
+<sup>2</sup>
+
+Le signal «Intersection comportant la priorité de droite» ne sera placé que:
 
 - a. si le conducteur n’a pas la possibilité d’apercevoir à temps la route qui débouche de droite;
 - b. si une intersection où s’applique la priorité de droite prévue par la loi succède à plusieurs intersections munies du signal «Intersection avec une route sans priorité» (3.05).
@@ -902,7 +905,7 @@ Les usagers de la route sont tenus de se conformer aux signes et instructions do
 - e.[^180] par les douaniers près des bureaux de douane et, pour des contrôles douaniers, dans la zone proche de la frontière, ainsi que par le personnel de vente et de contrôle dûment identifié engagé auprès des bureaux de douane dans le cadre de l’exécution de la loi du 19 mars 2010 sur la vignette autoroutière[^181];
 - f. par le personnel d’exploitation près des voies ferrées;
 - g. par les conducteurs des véhicules publics en trafic de ligne sur les routes postales de montagne (art. 38, al. 3, OCR[^182]);
-- [tab] h.[^183] par les membres de services de circulation privés munis de signes distinctifs;
+- h.[^183] par les membres de services de circulation privés munis de signes distinctifs;
 - i.[^184] par le personnel des véhicules convoyeurs signalés de véhicules spéciaux et de transports spéciaux.
 
 <sup>2</sup> Les signes et instructions donnés par d’autres personnes doivent être observés lorsqu’ils sont destinés à prévenir un danger ou à régler la circulation dans une situation difficile.
@@ -972,7 +975,7 @@ Le signal «Autorisation d’obliquer à droite pour les cyclistes» (5.18) ne s
 Le feu jaune clignotant servant d’avertissement aux usagers de la route (art. 68, al. 6) n’est autorisé que dans les cas suivants:
 
 - a. en relation avec une flèche verte (art. 68, al. 3);
-- [tab] b.[^197]lorsque les installations de signaux lumineux sont débranchées;
+- b.[^197] lorsque les installations de signaux lumineux sont débranchées;
 - c.[^198] à proximité des chantiers;
 - d. avant des obstacles dangereux se trouvant sur la chaussée;
 - e. aux abords des passages pour piétons (art. 77), aux bornes des îlots, etc.;
@@ -1289,7 +1292,9 @@ Il faut placer aux abords des jonctions:
 
 ###### Art. 87 Indication de la direction aux abords des ramifications
 
-<sup>1</sup> Il faut placer aux abords des ramifications d’autoroutes et de semi-autoroutes;
+<sup>1</sup>
+
+Il faut placer aux abords des ramifications d’autoroutes et de semi-autoroutes:
 
 - a. un «Panneau de ramification» (4.66), 1500 m avant l’endroit où le nombre des voies augmente;
 - b. un panneau «Premier indicateur de direction avancé, destiné aux ramifications» (4.67), 1000 m avant l’endroit où le nombre des voies augmente;
@@ -1330,7 +1335,9 @@ Le signal «Disposition des voies de circulation» (4.77), assorti des flèches 
 - b. là où la circulation est dirigée, par delà la berme centrale, sur la chaussée servant au trafic en sens inverse;
 - c. pour confirmer, au besoin, le nombre des voies de circulation.
 
-<sup>3</sup> Sur les autoroutes et semi-autoroutes, le signal «Bulletin routier radiophonique» (4.90) sera placé seulement,
+<sup>3</sup>
+
+Sur les autoroutes et semi-autoroutes, le signal «Bulletin routier radiophonique» (4.90) sera placé seulement:
 
 - a. aux endroits où la gamme de fréquence change;
 - b. après des voies d’accès importantes et avant des tunnels relativement longs;
@@ -1541,10 +1548,8 @@ Les informations complémentaires (p. ex. une inscription, une flèche, un symbo
 
 En outre, les personnes suivantes ont le droit de placer, conformément aux directives de l’autorité, les signaux indiqués ci-après:
 
-- a.[^303] les propriétaires d’une place de stationnement privée:
-- le signal «Parcage autorisé» (4.17), qui peut porter le nom de l’entreprise;
-- b. les propriétaires de routes, chemins ou places privés:
-- les signaux indiquant une interdiction ou une restriction de circuler destinée à protéger leurs biens-fonds (art. 113, al. 3);
+- a.[^303] les propriétaires d’une place de stationnement privée: le signal «Parcage autorisé» (4.17), qui peut porter le nom de l’entreprise;
+- b. les propriétaires de routes, chemins ou places privés: les signaux indiquant une interdiction ou une restriction de circuler destinée à protéger leurs biens-fonds (art. 113, al. 3);
 - c. les entrepreneurs: les signaux nécessaires aux abords des chantiers (art. 80 et 81).
 
 <sup>6</sup> Avant de faire placer ou enlever des marques routières près des passages à niveau ainsi que des signaux routiers annonçant des passages à niveau et des véhicules ferroviaires empruntant la route, l’autorité entendra l’autorité de surveillance des chemins de fer ainsi que l’administration des chemins de fer.[^304]
@@ -1589,9 +1594,9 @@ Il incombe à l’autorité ou à l’OFROU d’arrêter et de publier, en indiq
 
 Aucune décision formelle ou publication n’est nécessaire pour:
 
-- [tab] a. la mise en place des marques, à l’exception des marques de cases de stationnement visées à l’al. 1, let. b;
-- [tab]
-  b. la mise en place des signaux suivants:
+- a. la mise en place des marques, à l’exception des marques de cases de stationnement visées à l’al. 1, let. b;
+- b.
+  la mise en place des signaux suivants:
   - 1. signaux lumineux,
   - 2. signaux non mentionnés à l’al. 1,
   - 3. «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1),
@@ -1716,7 +1721,7 @@ Sera puni de l’amende[^347]:
 
 ###### Art. 115a[^350] Normes applicables pour une durée déterminée
 
-Les normes ci-après[^351] sont applicables jusqu’au 31 décembre 2024:
+Les normes ci-après[^351] sont applicables jusqu’au 31 décembre 2026:[^352]
 
 - a. disposition des voies de circulation: norme suisse (SN) 640 814b, édition de mai 1998;
 - b. signalisation des autoroutes et semi-autoroutes, indicateurs de direction, présentation: SN 640 820a, édition de juin 2004;
@@ -1730,9 +1735,9 @@ Les normes ci-après[^351] sont applicables jusqu’au 31 décembre 2024:
 
 ###### Art. 116 Abrogation et modification du droit antérieur
 
-<sup>1.</sup> L’ordonnance du 31 mai 1963 sur la signalisation routière[^352] est abrogée.
+<sup>1.</sup> L’ordonnance du 31 mai 1963 sur la signalisation routière[^353] est abrogée.
 
-<sup>2.</sup> et 3. …[^353]
+<sup>2.</sup> et 3. …[^354]
 
 ###### Art. 117 Dispositions transitoires
 
@@ -1740,23 +1745,23 @@ Les normes ci-après[^351] sont applicables jusqu’au 31 décembre 2024:
 
 <sup>2</sup> Les anciennes marques qui ne répondent pas aux exigences de la présente ordonnance seront supprimées ou adaptées dès que possible, mais au plus tard jusqu’au 1<sup>er</sup> janvier 1983. Les lignes de balisage tracées selon l’ancien droit en tant que marques durables, qui délimitent la chaussée des aires contiguës de circulation, seront remplacées jusqu’au 1<sup>er</sup> janvier 1985 au plus tard par des lignes de guidage selon l’art. 76, al. 2, let. c.
 
-<sup>3</sup> Les anciennes réclames routières qui ne répondent pas aux exigences de la présente ordonnance seront supprimées ou adaptées dès que possible; les réclames pour des tiers le seront jusqu’au 1<sup>er</sup> janvier 1983 au plus tard, les réclames pour compte propre et les enseignes d’entreprise jusqu’au 1<sup>er</sup> janvier 1985 au plus tard. Les réclames fixées au support des indicateurs lumineux de direction selon le droit antérieur seront enlevées jusqu’au 1<sup>er</sup> janvier 1993[^354] au plus tard.
+<sup>3</sup> Les anciennes réclames routières qui ne répondent pas aux exigences de la présente ordonnance seront supprimées ou adaptées dès que possible; les réclames pour des tiers le seront jusqu’au 1<sup>er</sup> janvier 1983 au plus tard, les réclames pour compte propre et les enseignes d’entreprise jusqu’au 1<sup>er</sup> janvier 1985 au plus tard. Les réclames fixées au support des indicateurs lumineux de direction selon le droit antérieur seront enlevées jusqu’au 1<sup>er</sup> janvier 1993[^355] au plus tard.
 
 <sup>4</sup> Les anciens disques de stationnement qui ne répondent pas aux exigences de la présente ordonnance peuvent encore être utilisés jusqu’au 1<sup>er</sup> janvier 1982.
 
-###### Art. 117a[^355] Disposition transitoire de la modification du 19 juin 1995
+###### Art. 117a[^356] Disposition transitoire de la modification du 19 juin 1995
 
 Les signaux qui ne répondent pas aux exigences de la présente modification doivent être remplacés dès que possible, mais d’ici au 31 décembre 1998 au plus tard.
 
-###### Art. 117b[^356] Disposition transitoire de la modification du 3 juillet 2003
+###### Art. 117b[^357] Disposition transitoire de la modification du 3 juillet 2003
 
 Les procédures de recours engagées contre des décisions cantonales de dernière instance portant sur des réglementations locales du trafic sont régies par l’ancien droit lorsque lesdites décisions ont été rendues avant le 1<sup>er</sup> janvier 2003.
 
-###### Art. 117c[^357] Disposition transitoire de la modification du 7 novembre 2007
+###### Art. 117c[^358] Disposition transitoire de la modification du 7 novembre 2007
 
 L’ancien droit est applicable aux procédures de recours concernant les mesures relatives à la réglementation locale du trafic sur les routes nationales de 3<sup>e</sup> classe et pendantes au moment de l’entrée en vigueur de la présente modification.
 
-###### Art. 117d[^358] Disposition transitoire de la modification du 24 juin 2015
+###### Art. 117d[^359] Disposition transitoire de la modification du 24 juin 2015
 
 Les signaux et marques qui ne répondent pas aux exigences de la présente modification doivent être enlevés ou remplacés d’ici au 31 décembre 2020 au plus tard.
 
@@ -1764,33 +1769,33 @@ Les signaux et marques qui ne répondent pas aux exigences de la présente modif
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1980.
 
-# Dispositions finales de la modification du 25 janvier 1989[^359]
+# Dispositions finales de la modification du 25 janvier 1989[^360]
 
 <sup>1</sup> Sous réserve des al. 2 à 4, les signaux et marques non conformes à la présente modification doivent être remplacés dès que possible, mais au plus tard d’ici au 31 décembre 1993.
 
-<sup>2</sup> La signalisation actuelle destinée aux cyclistes doit être remplacée d’ici au 31 décembre 1998 au plus tard par des indicateurs de direction conformes à l’art. 54, al. 5[^360].
+<sup>2</sup> La signalisation actuelle destinée aux cyclistes doit être remplacée d’ici au 31 décembre 1998 au plus tard par des indicateurs de direction conformes à l’art. 54, al. 5[^361].
 
 <sup>3</sup> Les marques destinées aux conducteurs de deux-roues, qui ne sont pas conformes à la présente modification, doivent être remplacées d’ici au 31 décembre 1990 au plus tard par les marques prévues à l’art. 74, al. 5 à 7.
 
-<sup>4</sup> Les croix interdisant le parcage (6.24) doivent être enlevées d’ici au 30 juin 1989 au plus tard (art. 79, al. 5[^361]).
+<sup>4</sup> Les croix interdisant le parcage (6.24) doivent être enlevées d’ici au 30 juin 1989 au plus tard (art. 79, al. 5[^362]).
 
-# Disposition finale de la modification du 20 décembre 1989[^362]
+# Disposition finale de la modification du 20 décembre 1989[^363]
 
 Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et plus sur les routes hors des localités (à l’exception des semi-autoroutes), qui avaient été masqués du 1<sup>er</sup> janv. 1985 jusqu’à l’entrée en vigueur de la présente ordonnance, seront enlevés d’ici au 1<sup>er</sup> juin 1990.
 
-# Disposition finale de la modification du 7 mars 1994[^363]
+# Disposition finale de la modification du 7 mars 1994[^364]
 
 <sup>1</sup> Les signaux et marques qui ne correspondent pas à la présente modification doivent être remplacés le plus tôt possible, sous réserve de l’al. 2, mais au plus tard jusqu’au 31 décembre 1998.
 
 <sup>2</sup> Les «Plaques numérotées pour routes européennes» (4.56) ainsi que les «Plaques numérotées pour autoroutes et semi-autoroutes» (4.58) doivent être mises en place au plus tard jusqu’au 31 décembre 1996.
 
-# Dispositions finales de la modification du 1<sup>er</sup> avril 1998[^364]
+# Dispositions finales de la modification du 1<sup>er</sup> avril 1998[^365]
 
 <sup>1</sup> Les signaux et marques qui ne correspondent pas à la présente modification seront remplacés jusqu’au 31 décembre 2002.
 
 <sup>2</sup> Les disques de stationnement qui correspondent au droit actuel peuvent encore être utilisés dans les zones bleues et rouges jusqu’au 31 décembre 2002.
 
-# Dispositions finales de la modification du 28 septembre 2001[^365]
+# Dispositions finales de la modification du 28 septembre 2001[^366]
 
 <sup>1</sup> La «Plaque numérotée pour jonctions» (4.59) et la «Plaque numérotée pour ramifications» (4.59.1) doivent être mises en place au plus tard jusqu’au 31 décembre 2003.
 
@@ -1798,7 +1803,7 @@ Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et 
 
 <sup>3</sup> S’agissant des rues résidentielles signalées selon le droit antérieur, les signaux «Zone de rencontre» (2.59.5) et «Fin de la zone de rencontre» (2.59.6) doivent être mis en place jusqu’au 31 décembre 2003 au plus tard.
 
-# Dispositions finales de la modification du 17 août 2005[^366]
+# Dispositions finales de la modification du 17 août 2005[^367]
 
 <sup>1</sup> Les éléments de construction non autorisés selon l’art. 72, al. 1<sup>bis</sup> doivent être enlevés d’ici fin 2010.
 
@@ -1816,7 +1821,7 @@ Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et 
 
 <sup>8</sup> Les cartes d’autorisation pour personnes handicapées délivrées selon l’ancien droit peuvent être utilisées jusqu’à l’échéance de leur validité, mais jusqu’à fin 2007 au plus tard.
 
-<sup>9</sup> Le délai de remplacement des signaux prévu à l’al. 2 est prolongé jusqu’au 31 décembre 2015.[^367]
+<sup>9</sup> Le délai de remplacement des signaux prévu à l’al. 2 est prolongé jusqu’au 31 décembre 2015.[^368]
 
 Annexe 1
 
@@ -1843,8 +1848,8 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | 5. Système de signaux lumineux pour la fermeture temporaire des voies de circulation (2.65) | La norme SN 640 802 (édition de novembre 1999) s’applique en ce qui concerne l’aspect et les dimensions. |  |  |  |
 | 6. Signaux 2.30.1 et 2.53.1: Hauteur des caractères «Limite générale» 7 cm (format normal) | [tab] | [tab] | [tab] | [tab] |
 | 7. Signaux de zone, notamment 2.59.1, 2.59.3 et 2.59.5 | [tab] | [tab] | [tab] | [tab] |
-| – Largeur |  |  | 50 cm ou 70 cm[^368] |  |
-| – Hauteur |  |  | 70 cm ou 50 cm[^369] |  |
+| – Largeur |  |  | 50 cm ou 70 cm[^369] |  |
+| – Hauteur |  |  | 70 cm ou 50 cm[^370] |  |
 | III. Signaux de priorité |  |  |  |  |
 | 1. Signaux triangulaires (3.02, 3.05 à 3.08) | [tab] | [tab] | [tab] | [tab] |
 | – Longueur du côté | 150 cm | 120 cm | 90 cm | 60 cm |
@@ -1893,7 +1898,7 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | – Longueur du bras ou du champ | Selon l’inscription, mais au minimum <br>1 m. Si plusieurs indicateurs de direction en forme de flèche sont placés les uns au-dessus des autres sur le même support, tous ces indicateurs auront la même longueur; le nom de localité le plus long détermine la longueur des autres indicateurs du groupe. Cela vaut aussi par analogie pour les indicateurs de direction en forme de <br>tableau. |  |  |  |
 | – Hauteur du champ ou du bras ayant une<br>seule inscription | min. <br>45 cm | min. <br>45 cm | <br>35 cm | <br>25 cm |
 | 3. Indicateur de direction avancé <br>(4.36 à 4.40, 4.53,4.54) | Le côté le plus long ne doit pas dépasser 160 cm pour le<br>format normal et<br>120 cm pour le petit format; le côté le plus court correspond en général aux ¾ du côté le plus long. La hauteur des caractères sera de 21 cm pour le format normal et de 14 cm pour le petit format |  |  |  |
-| 4. Panneaux de présélection placés <br>au-dessus des voies de circulation <br>(4.41, 4.42) | [tab]– | [tab]– | La dimension varie suivant l’inscription; la hauteur des caractères est de 17,5 cm, 21 cm ou 28 cm<sup>[^370]</sup> |  |
+| 4. Panneaux de présélection placés <br>au-dessus des voies de circulation <br>(4.41, 4.42) | [tab]– | [tab]– | La dimension varie suivant l’inscription; la hauteur des caractères est de 17,5 cm, 21 cm ou 28 cm<sup>[^371]</sup> |  |
 | 5. Cas spéciaux | [tab] | [tab] |  |  |
 | a. Indicateur de direction <br>«Entreprise» (4.49) | – | – | La hauteur sera de 25 cm sur les routes principales, de 20 cm sur les routes secondaires et les routes à l’intérieur des localités.<br>La longueur varie suivant l’inscription |  |
 | b. Indicateurs de direction pour cycles, vélos tout terrain et engins assimilés à des<br>véhicules (4.50.1, 4.50.3 à 4.50.6, 4.51.1 à 4.51.4) | Les instructions du DETEC s’appliquent en ce qui concerne l’aspect et les dimensions. |  |  |  |
@@ -1906,7 +1911,7 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | – Largeur | – | – | 120 cm | 80 cm |
 | – Hauteur | – | – | 90 cm | 60 cm |
 | 6. Plaques numérotées |  |  |  |  |
-| a. Plaques numérotées pour routes <br>principales (4.57)[^371] |  |  |  |  |
+| a. Plaques numérotées pour routes <br>principales (4.57)[^372] |  |  |  |  |
 | – Hauteur | 29 cm | 29 cm | 21 cm, sur les <br>signaux placés <br>au-dessus de la chaussée 29 cm |  |
 | – Hauteur des caractères | 21 cm | 21 cm | 14 cm, sur les <br>signaux placés <br>au-dessus de la chaussée 21 cm |  |
 | – Largeur |  |  |  |  |
@@ -1914,7 +1919,7 @@ Les normes suisses (SN) mentionnées dans la présente annexe peuvent être obte
 | – à deux chiffres |  |  | 25 cm, sur les<br>signaux placés <br>au-dessus de la chaussée 35 cm |  |
 | b. Plaques numérotées pour routes européennes (4.56), plaques numérotées pour autoroutes et semi-autoroutes (4.58), plaques numérotées pour jonctions (4.59), plaques numérotées pour ramifications (4.59.1) | La norme SN 640 821a (édition de mars 2003) s’applique en ce qui concerne l’aspect et les dimensions. |  |  |  |
 | [tab]*C. Indication de la direction sur les autoroutes et les semi-autoroutes* |  |  |  |  |
-| 1. En général | La dimension varie suivant l’inscription; la hauteur des caractères est de 28, 35 ou 42 cm sur les autoroutes et les semi-autoroutes<sup>[^372]</sup> |  |  |  |
+| 1. En général | La dimension varie suivant l’inscription; la hauteur des caractères est de 28, 35 ou 42 cm sur les autoroutes et les semi-autoroutes<sup>[^373]</sup> |  |  |  |
 | 2. Cas spéciaux | [tab] |  |  |  |
 | a. Panneau indicateur de sortie (4.63) | [tab] |  |  |  |
 | – Largeur | 200 cm | 200 cm | – | – |
@@ -2089,7 +2094,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **4.75** État de la route<br>(art. 58) | [Bild] [tab][tab][tab]**4.76** Préavis sur l’état de la route<br>(art. 58) |  |
 |---|---|---|
 | [Bild] **4.77** Disposition des voies de circulation (exemples) <br>(art. 59) |  |  |
-| [Bild] **4.77.1** Disposition des voies<br>de circulation annonçant<br>des restrictions<br>(exemple)<br>(art. 59)<sup>[^373]</sup> | [tab] |  |
+| [Bild] **4.77.1** Disposition des voies<br>de circulation annonçant<br>des restrictions<br>(exemple)<br>(art. 59)<sup>[^374]</sup> | [tab] |  |
 | [Bild] | [Bild] | [Bild] |
 | **4.77.2**Ouverture de la bande d’arrêt d’urgence (exemples) (art 59) |  |  |
 | [tab][tab][tab][tab][tab][tab][tab]**4.78**… | [Bild] **4.79**Place de camping<br>(art. 62) | [Bild] **4.80** Terrain pour caravanes<br>(art. 62) |
@@ -2130,7 +2135,7 @@ Système de signaux pour la fermeture temporaire des voies de circulation (art. 
 | [Bild] **6.08** Voie réservée aux bus (art. 74*b*) | [Bild] **6.09** Bande cyclable (art. 74*a*) |
 | [Bild] **6.10** Ligne d’arrêt**6.11** Stop**6.12** Ligne longitudinale continue<br>(art. 75) | [Bild] **6.12** Ligne longitudinale continue**6.13** Ligne d’attente**6.14** Présignalisation de la ligne d’attente<br>(art. 75) |
 | [Bild] **6.15** Ligne de bordure**6.16** Ligne de guidage<br>(art. 76) | [Bild] [tab]**6.16.1** Ligne de guidage prolongeant<br>une ligne d’attente<br>(art. 76) |
-| [Bild] [tab]**6.16.2**Ligne de guidage sur route principale <br>changeant de direction<br>(art. 76) | [Bild] **6.16.3**[^374] Ligne de guidage sur routeprincipale changeant de direction<br>(art. 76) |
+| [Bild] [tab]**6.16.2**Ligne de guidage sur route principale <br>changeant de direction<br>(art. 76) | [Bild] **6.16.3**[^375] Ligne de guidage sur routeprincipale changeant de direction<br>(art. 76) |
 | [Bild] **6.17** Passage pour piétons**6.18** Ligne interdisant l’arrêt<br>(art. 77) | [Bild] **6.19** Bande longitudinale pour piétons<br>(art. 77) |
 | [Bild] **6.20** Surfaces interdites au trafic<br>(art. 78) | [Bild] **6.21** Ligne en zigzag<br>(art. 79) |
 | [Bild] **6.22** Ligne interdisant le parcage<br>(art. 79) | [Bild] **6.23** Case interdite au parcage<br>(art. 79) |
@@ -2528,26 +2533,27 @@ La carte de stationnement mesure 14,8 cm de large et 10,6 cm de haut. Le fond de
 [^349]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 6 déc. 1999 sur l’organisation du DETEC, en vigueur depuis le 1er janv. 2000 (RO 2000 243).
 [^350]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2145).
 [^351]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse des professionnels de la route et des transports (VSS), Sihlquai 255, 8005 Zurich, www.vss.ch.
-[^352]: [RO 1963 537, 1967 263 art. 23 al. 2 let. c, 1969 813 art. 36 ch. 3, 1971 1882, 1975 1216]
-[^353]: Les mod. peuvent être consultées au RO 1979 1961.
-[^354]: RO 1980 316
-[^355]: Introduit par l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
-[^356]: Introduit par le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
-[^357]: Introduit par l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-[^358]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
-[^359]: RO 1989 438
-[^360]: Cet al. est abrogé.
-[^361]: Cet al. a est abrogé.
-[^362]: RO 1990 66
-[^363]: RO 1994 1103
-[^364]: RO 1998 1440
-[^365]: RO 2001 2719
-[^366]: RO 2005 4495
-[^367]: Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
-[^368]: Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou 100/70.
+[^352]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 481).
+[^353]: [RO 1963 537, 1967 263 art. 23 al. 2 let. c, 1969 813 art. 36 ch. 3, 1971 1882, 1975 1216]
+[^354]: Les mod. peuvent être consultées au RO 1979 1961.
+[^355]: RO 1980 316
+[^356]: Introduit par l’annexe 1 ch. II 5 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995 (RO 1995 4425).
+[^357]: Introduit par le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3213).
+[^358]: Introduit par l’annexe 4 ch. II 6 de l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+[^359]: Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2459).
+[^360]: RO 1989 438
+[^361]: Cet al. est abrogé.
+[^362]: Cet al. a est abrogé.
+[^363]: RO 1990 66
+[^364]: RO 1994 1103
+[^365]: RO 1998 1440
+[^366]: RO 2001 2719
+[^367]: RO 2005 4495
+[^368]: Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 1823).
 [^369]: Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou 100/70.
-[^370]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
-[^371]: Pour les indicateurs de direction et les indicateurs de direction avancés, on n’utilisera pas pour le numérotage des routes des caractères plus grands que ceux en usage sur les autres indicateurs; le cas échéant, l’encadrement du numéro sera réduit en conséquence.
-[^372]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
-[^373]: RO 1980 449
+[^370]: Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou 100/70.
+[^371]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
+[^372]: Pour les indicateurs de direction et les indicateurs de direction avancés, on n’utilisera pas pour le numérotage des routes des caractères plus grands que ceux en usage sur les autres indicateurs; le cas échéant, l’encadrement du numéro sera réduit en conséquence.
+[^373]: Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
 [^374]: RO 1980 449
+[^375]: RO 1980 449

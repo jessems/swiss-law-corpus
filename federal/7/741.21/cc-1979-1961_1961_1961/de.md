@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Signalisationsverordnung vom 5. September 1979 (SSV)"
 short: "SSV"
 lang: "de"
-version: "2024-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20240408/de/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20240408-de-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20250101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Signalisationsverordnung
 
 (SSV)<sup>[^1]</sup>
 
-vom 5. September 1979 (Stand am 8. April 2024)
+vom 5. September 1979 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -333,9 +333,12 @@ Das Signal «Tempo-30-Zone» (2.59.1) kennzeichnet Strassen in Quartieren oder S
 
 Um dem Führer die vorgeschriebene Fahrtrichtung anzuzeigen, werden folgende Signale verwendet:
 
-- a. «Fahrtrichtung rechts» (2.32), «Fahrtrichtung links» (2.33): Der Führer muss vor dem Signal nach rechts bzw. links abbiegen;
-- b. «Hindernis rechts umfahren» (2.34), «Hindernis links umfahren» (2.35): Der Führer muss das Hindernis, bei dem das Signal steht, rechts bzw. links umfahren;
-- c. «Geradeausfahren» (2.36): Der Führer darf weder nach rechts noch nach links abbiegen.
+- a. «Fahrtrichtung rechts» (2.32), «Fahrtrichtung links» (2.33):
+- Der Führer muss vor dem Signal nach rechts bzw. links abbiegen;
+- b. «Hindernis rechts umfahren» (2.34), «Hindernis links umfahren» (2.35):
+- Der Führer muss das Hindernis, bei dem das Signal steht, rechts bzw. links umfahren;
+- c. «Geradeausfahren» (2.36):
+- Der Führer darf weder nach rechts noch nach links abbiegen.
 
 <sup>2</sup> Die Signale «Rechtsabbiegen» (2.37) und «Linksabbiegen» (2.38) verpflichten den Führer, an der betreffenden Stelle rechts bzw. links abzubiegen, auf Autobahnen in der angezeigten Richtung auf die Gegenfahrbahn zu wechseln.[^79]
 
@@ -1712,7 +1715,7 @@ Mit Busse[^338] wird bestraft, wer:
 
 ###### Art. 115a[^341] Befristet anwendbare Normen
 
-Folgende Normen[^342] sind bis zum 31. Dezember 2024 anwendbar:
+Folgende Normen[^342] sind bis zum 31. Dezember 2026 anwendbar:[^343]
 
 - a. Anzeige der Fahrstreifen: Schweizer Norm (SN) 640 814b in der Fassung vom Mai 1998;
 - b. Signalisation der Autobahnen und Autostrassen, Wegweiser, Darstellung: SN 640 820a in der Fassung vom Juni 2004;
@@ -1726,9 +1729,9 @@ Folgende Normen[^342] sind bis zum 31. Dezember 2024 anwendbar:
 
 ###### Art. 116 Aufhebung und Änderung bisherigen Rechts
 
-### Die Verordnung vom 31. Mai 1963[^343] über die Strassensignalisation wird aufgehoben.
+<sup>1.</sup> Die Verordnung vom 31. Mai 1963[^344] über die Strassensignalisation wird aufgehoben.
 
-### und 3. …[^344]
+<sup>2.</sup> und 3. …[^345]
 
 ###### Art. 117 Übergangsbestimmungen
 
@@ -1740,19 +1743,19 @@ Folgende Normen[^342] sind bis zum 31. Dezember 2024 anwendbar:
 
 <sup>4</sup> Parkscheiben des bisherigen Rechts, die dieser Verordnung nicht entsprechen, dürfen noch bis 1. Januar 1982 verwendet werden.
 
-###### Art. 117a[^345] Übergangsbestimmung zur Änderung vom 19. Juni 1995
+###### Art. 117a[^346] Übergangsbestimmung zur Änderung vom 19. Juni 1995
 
 Signale, die dieser Änderung nicht entsprechen, sind möglichst bald, spätestens aber bis zum 31. Dezember 1998, zu ersetzen.
 
-###### Art. 117b[^346] Übergangsbestimmung zur Änderung vom 3. Juli 2002
+###### Art. 117b[^347] Übergangsbestimmung zur Änderung vom 3. Juli 2002
 
 Das Beschwerdeverfahren gegen einen letztinstanzlichen kantonalen Entscheid über Massnahmen der örtlichen Verkehrsregelung richtet sich nach dem bisherigen Recht, wenn der angefochtene Entscheid vor dem 1. Januar 2003 ergangen ist.
 
-###### Art. 117c[^347] Übergangsbestimmung zur Änderung vom 7. November 2007
+###### Art. 117c[^348] Übergangsbestimmung zur Änderung vom 7. November 2007
 
 Auf Beschwerdeverfahren betreffend Massnahmen der örtlichen Verkehrsregelung auf Nationalstrassen 3. Klasse, die beim Inkrafttreten dieser Änderung hängig sind, findet das bisherige Recht Anwendung.
 
-###### Art. 117d[^348] Übergangsbestimmung zur Änderung vom 24. Juni 2015
+###### Art. 117d[^349] Übergangsbestimmung zur Änderung vom 24. Juni 2015
 
 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind spätestens bis zum 31. Dezember 2020 zu entfernen oder zu ersetzen.
 
@@ -1760,33 +1763,33 @@ Signale und Markierungen, die dieser Änderung nicht entsprechen, sind späteste
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 25. Januar 1989[^349]
+# Schlussbestimmungen der Änderung vom 25. Januar 1989[^350]
 
 <sup>1</sup> Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst bald, unter Vorbehalt der Absätze 2–4, spätestens aber bis zum 31. Dezember 1993 zu ersetzen.
 
-<sup>2</sup> Die bisherige Wegweisung für Radfahrer ist spätestens bis zum 31. Dezember 1998 durch Wegweiser nach Artikel 54 Absatz 5[^350] zu ersetzen.
+<sup>2</sup> Die bisherige Wegweisung für Radfahrer ist spätestens bis zum 31. Dezember 1998 durch Wegweiser nach Artikel 54 Absatz 5[^351] zu ersetzen.
 
 <sup>3</sup> Die Markierungen für Zweiradfahrer, die dieser Änderung nicht entsprechen, sind spätestens bis zum 31. Dezember 1990 durch Markierungen nach Artikel 74 Absätze 5–7 zu ersetzen.
 
-<sup>4</sup> Die Parkverbotskreuze (6.24) sind spätestens bis zum 30. Juni 1989 zu entfernen (Art. 79 Abs. 5[^351]).
+<sup>4</sup> Die Parkverbotskreuze (6.24) sind spätestens bis zum 30. Juni 1989 zu entfernen (Art. 79 Abs. 5[^352]).
 
-# Schlussbestimmungen der Änderung vom 20. Dezember 1989[^352]
+# Schlussbestimmungen der Änderung vom 20. Dezember 1989[^353]
 
 Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und mehr auf Strassen ausserorts (ausgenommen Autostrassen), die vom 1. Januar 1985 bis zum Inkrafttreten dieser Verordnung abgedeckt wurden, sind bis zum 1. Juni 1990 zu entfernen.
 
-# Schlussbestimmungen der Änderung vom 7. März 1994[^353]
+# Schlussbestimmungen der Änderung vom 7. März 1994[^354]
 
 <sup>1</sup> Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst bald, unter Vorbehalt von Absatz 2, spätestens aber bis zum 31. Dezember 1998 zu ersetzen.
 
 <sup>2</sup> Die «Nummerntafeln für Europastrassen» (4.56) sowie die «Nummerntafeln für Autobahnen und Autostrassen» (4.58) sind spätestens bis zum 31. Dezember 1996 anzubringen.
 
-# Schlussbestimmungen der Änderung vom 1. April 1998[^354]
+# Schlussbestimmungen der Änderung vom 1. April 1998[^355]
 
 <sup>1</sup> Signale und Markierungen, die dieser Änderung nicht entsprechen, sind bis zum 31. Dezember 2002 zu ersetzen.
 
 <sup>2</sup> Parkscheiben nach bisherigem Recht dürfen noch bis 31. Dezember 2002 in blauen und roten Zonen verwendet werden.
 
-# Schlussbestimmungen der Änderung vom 28. September 2001[^355]
+# Schlussbestimmungen der Änderung vom 28. September 2001[^356]
 
 <sup>1</sup> Die «Nummerntafel für Anschlüsse» (4.59) und die «Nummerntafel für Verzweigungen» (4.59.1) sind spätestens bis zum 31. Dezember 2003 anzubringen.
 
@@ -1794,7 +1797,7 @@ Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und m
 
 <sup>3</sup> Bei den nach bisherigem Recht signalisierten Wohnstrassen sind spätestens bis zum 31. Dezember 2003 die Signale «Begegnungszone» (2.59.5) und «Ende der Begegnungszone» (2.59.6) aufzustellen.
 
-# Schlussbestimmung der Änderung vom 17. August 2005[^356]
+# Schlussbestimmung der Änderung vom 17. August 2005[^357]
 
 <sup>1</sup> Nach Artikel 72 Absatz 1<sup>bis</sup> unzulässige bauliche Elemente sind bis Ende 2010 zu entfernen.
 
@@ -1812,7 +1815,7 @@ Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und m
 
 <sup>8</sup> Nach bisherigem Recht ausgestellte Bewilligungskarten für gehbehinderte Personen dürfen bis zum Ablauf ihrer Gültigkeit, höchstens aber bis Ende 2007 verwendet werden.
 
-<sup>9</sup> Die Frist zum Ersetzen der Signale nach Absatz 2 wird bis zum 31. Dezember 2015 verlängert.[^357]
+<sup>9</sup> Die Frist zum Ersetzen der Signale nach Absatz 2 wird bis zum 31. Dezember 2015 verlängert.[^358]
 
 Anhang 1
 
@@ -1839,8 +1842,8 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | 5. Lichtsignal-System für die zeitweilige Sperrung von Fahrstreifen (2.65) | Für Masse und Ausgestaltung gilt die SN 640 802 (Fassung vom November 1999). |  |  |  |
 | 6. Signale 2.30.1 und 2.53.1: Höhe der Schrift «GENERELL» im Rand 7 cm (Normalformat) | [tab] | [tab] | [tab] | [tab] |
 | 7. Zonensignale, insbesondere 2.59.1, 2.59.3 und 2.59.5 | [tab] | [tab] | [tab] | [tab] |
-| – Breite |  |  | 50 cm bzw. 70 cm[^358] |  |
-| – Höhe |  |  | 70 cm bzw. 50 cm[^359] |  |
+| – Breite |  |  | 50 cm bzw. 70 cm[^359] |  |
+| – Höhe |  |  | 70 cm bzw. 50 cm[^360] |  |
 | III. Vortrittssignale |  |  |  |  |
 | 1. Dreieckige Signale(3.02, 3.05–3.08) | [tab] | [tab] | [tab] | [tab] |
 | – Seitenlänge | 150 cm | 120 cm | 90 cm | 60 cm |
@@ -1889,7 +1892,7 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | – Länge des Armes oder Feldes | Je nach der Beschriftung, jedoch mindestens 1 m. Bei mehreren Wegweisern in Pfeilform, die am gleichen Ständer übereinander angebracht sind, sind alle Wegweiser gleich lang; der längste Ortschaftsname bestimmt die Länge der Wegweisergruppe. Dies gilt sinngemäss auch für Wegweiser in Tabellenform. |  |  |  |
 | – Höhe des einzeiligen Armes oder Feldes | min. 45 cm | min. 45 cm | 35 cm | 25 cm |
 | 3. Vorwegweiser(4.36-4.40, 4.53, 4.54) | Die längere Seite soll im Normalformat 160 cm, im Kleinformat 120 cm nicht übersteigen; die kürzere Seite misst in der Regel ¾ der längeren. Die Schrifthöhe soll beim Normalformat 21 cm, beim Kleinformat 14 cm betragen. |  |  |  |
-| 4. Einspurtafeln über Fahrstreifen(4.41, 4.42) | – | – | Die Grösse richtet sich nach der Schrift; die Schrifthöhe beträgt 17,5 cm, 21 cm oder 28 cm.[^360] |  |
+| 4. Einspurtafeln über Fahrstreifen(4.41, 4.42) | – | – | Die Grösse richtet sich nach der Schrift; die Schrifthöhe beträgt 17,5 cm, 21 cm oder 28 cm.[^361] |  |
 | 5. Besondere Fälle |  |  |  |  |
 | a. Betriebswegweiser (4.49) | – | – | Die Höhe beträgt auf Hauptstrassen 25 cm, auf Nebenstrassen und innerorts 20 cm. Die Länge richtet sich nach der Schrift. |  |
 | b. Wegweiser für Fahrräder, Mountainbikes <br>und fahrzeugähnliche Geräte(4.50.1, <br>4.50.3–4.50.6, 4.51.1–4.51.4) | Für Masse und Ausgestaltung gelten die Weisungen des UVEK. |  |  |  |
@@ -1902,7 +1905,7 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | – Länge | – | – | 120 cm | 80 cm |
 | – Höhe | – | – | 90 cm | 60 cm |
 | 6. Nummerntafeln |  |  |  |  |
-| a. Nummerntafeln für Hauptstrassen (4.57)[^361] |  |  |  |  |
+| a. Nummerntafeln für Hauptstrassen (4.57)[^362] |  |  |  |  |
 | – Höhe | 29 cm | 29 cm | 21 cm, auf Signalen über der Fahrbahn 29 cm |  |
 | – Schrifthöhe | 21 cm | 21 cm | 14 cm, auf Signalen über der Fahrbahn 21 cm |  |
 | – Breite |  |  |  |  |
@@ -1910,7 +1913,7 @@ Die in diesem Anhang erwähnten Schweizer Normen (SN) können gegen Bezahlung be
 | – bei zweistelliger Zahl |  |  | 25 cm, auf Signalen über der Fahrbahn 35 cm |  |
 | b. Nummerntafeln für Europastrassen (4.56), Nummerntafeln für Autobahnen und Autostrassen (4.58), Nummerntafeln für<br>Anschlüsse (4.59), Nummerntafeln für<br>Verzweigungen (4.59.1) | Für Masse und Ausgestaltung gilt die SN 640 821a (Fassung vom März 2003). |  |  |  |
 | [tab]*C. Wegweisung auf Autobahnen und Autostrassen* |  |  |  |  |
-| 1. Allgemeines | Die Grösse der Tafel richtet sich nach der Schrift; die Schrifthöhe beträgt auf Autobahnen und Autostrassen 28 cm, 35 cm oder 42 cm.[^362] |  |  |  |
+| 1. Allgemeines | Die Grösse der Tafel richtet sich nach der Schrift; die Schrifthöhe beträgt auf Autobahnen und Autostrassen 28 cm, 35 cm oder 42 cm.[^363] |  |  |  |
 | 2. Besondere Fälle |  |  |  |  |
 | a. Ausfahrtstafel (4.63) |  |  |  |  |
 | – Breite | 200 cm | 200 cm | – | – |
@@ -2086,8 +2089,8 @@ Anhang 2
 | [Bild] **4.75** Strassenzustand <br>(Art. 58) | [Bild] **4.76** Vororientierung über den <br>Strassenzustand <br>(Art. 58) |  |
 |---|---|---|
 | [Bild] **4.77** Anzeige der Fahrstreifen (Beispiele) <br>(Art. 59) |  |  |
-| [Bild]**4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^363][Bild]**4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59)[Bild] |  |  |
-| [Bild] **4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^364] | [Bild] **4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59) | [Bild] |
+| [Bild]**4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^364][Bild]**4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59)[Bild] |  |  |
+| [Bild] **4.77.1** Anzeige von Fahrstreifen mit Beschränkungen (Beispiel) (Art. 59)[^365] | [Bild] **4.77.2** Freigabe des Pannenstreifens (Beispiele) (Art. 59) | [Bild] |
 | [Bild] | **4.78** … | [Bild] **4.79** Zeltplatz <br>(Art. 62) |
 | [Bild] **4.80** Wohnwagenplatz <br>(Art. 62) | [Bild] **4.81** Telefon <br>(Art. 62) | [Bild] **4.82** Erste Hilfe <br>(Art. 62) |
 | [Bild] **4.83** Pannenhilfe <br>(Art. 62) | [Bild] **4.84** Tankstelle <br>(Art. 62) | [Bild] **4.85** Hotel-Motel <br>(Art. 62) |
@@ -2428,7 +2431,7 @@ Die Parkkarte ist 14,8 cm breit und 10,6 cm hoch. Der Grund der Karte ist hellbl
 [^254]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
 [^255]: Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998 (AS 1998 1440).
 [^256]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^257]: Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
+[^257]: Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 438).
 [^258]: Aufgehoben durch Ziff. I der V vom 1. April 1998, mit Wirkung seit 1. Juni 1998 (AS 1998 1440).
 [^259]: Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003 (AS 2003 4289).
 [^260]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2459).
@@ -2514,25 +2517,26 @@ Die Parkkarte ist 14,8 cm breit und 10,6 cm hoch. Der Grund der Karte ist hellbl
 [^340]: Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation , in Kraft seit 1. Jan. 2000 (AS 2000 243).
 [^341]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2145).
 [^342]: Die Normen können gegen Bezahlung bezogen werden beim Schweizerischen Verband der Strassen- und Verkehrsfachleute (VSS), Sihlquai 255, 8005 Zürich, www.vss.ch.
-[^343]: [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876, 1975 1216]
-[^344]: Die Änderungen können unter AS 1979 1961 konsultiert werden.
-[^345]: Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
-[^346]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
-[^347]: Eingefügt durch Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
-[^348]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
-[^349]: AS 1989 438
-[^350]: Dieser Absatz ist aufgehoben.
+[^343]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 481).
+[^344]: [AS 1963 541; 1967 261 Art. 23 Abs. 2 Bst. c; 1969 793 Art. 36 Ziff. 3; 1971 1876; 1975 1216]
+[^345]: Die Änderungen können unter AS 1979 1961 konsultiert werden.
+[^346]: Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
+[^347]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+[^348]: Eingefügt durch Anhang 4 Ziff. II 6 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+[^349]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2459).
+[^350]: AS 1989 438
 [^351]: Dieser Absatz ist aufgehoben.
-[^352]: AS 1990 66
-[^353]: AS 1994 1103
-[^354]: AS 1998 1440
-[^355]: AS 2001 2719
-[^356]: AS 2005 4495
-[^357]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Juli 2012 (AS 2012 1823).
-[^358]: In besonderen Fällen kann das Signal im Format 70/100 cm bzw. 100/70 cm aufgestellt werden.
+[^352]: Dieser Absatz ist aufgehoben.
+[^353]: AS 1990 66
+[^354]: AS 1994 1103
+[^355]: AS 1998 1440
+[^356]: AS 2001 2719
+[^357]: AS 2005 4495
+[^358]: Eingefügt durch Ziff. I der V vom 2. März 2012, in Kraft seit 1. Juli 2012 (AS 2012 1823).
 [^359]: In besonderen Fällen kann das Signal im Format 70/100 cm bzw. 100/70 cm aufgestellt werden.
-[^360]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
-[^361]: Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls entsprechend zu verkleinern.
-[^362]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
-[^363]: AS 1980 449
+[^360]: In besonderen Fällen kann das Signal im Format 70/100 cm bzw. 100/70 cm aufgestellt werden.
+[^361]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
+[^362]: Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls entsprechend zu verkleinern.
+[^363]: Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
 [^364]: AS 1980 449
+[^365]: AS 1980 449
