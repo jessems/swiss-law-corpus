@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2023-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3429/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Sozial- und die Jugendhilfe \*
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.04.2023)
+Vom 21.06.2001 (Stand 01.01.2025)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -232,11 +232,19 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 
 <sup>2</sup> Das unterstützende Gemeinwesen kann die Leistungen Dritter direkt bei diesen einfordern und mit der zurückzuerstattenden Unterstützung verrechnen.
 
+<sup>3</sup> Die Rückerstattungsforderung verjährt 10 Jahre nach Ende des Unterstützungszeitraums. \*
+
+<sup>4</sup> Die Verjährung wird unterbrochen und beginnt neu mit den in Art. 135 OR[^7] genannten Handlungen und jeder auf Feststellung oder Geltendmachung der Forderung gerichteten Amtshandlung, mit der die Forderung gegenüber dem Schuldner in geeigneter Weise geltend gemacht wird. \*
+
 ###### § 13 \* Rückerstattung aufgrund wirtschaftlicher Verhältnisse
 
-<sup>1</sup> Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuerstatten, wenn sich ihre wirtschaftlichen Verhältnisse so weit gebessert haben, dass eine Rückerstattung ganz oder teilweise zumutbar ist. \*
+<sup>1</sup> Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuerstatten, wenn sie zu erheblichem Vermögen gelangt (Vermögensanfall). \*
 
 <sup>2</sup> Die Rückerstattung erstreckt sich auf die materielle Unterstützung, welche die unterstützte Person für sich und für die mit ihr gemeinsam unterstützten Personen erhalten hat. \*
+
+<sup>3</sup> Die Rückerstattungsforderung verjährt innert 1 Jahr seit Bekanntwerden des Vermögensanfalls, spätestens jedoch 10 Jahre nach Ende des Unterstützungszeitraums. \*
+
+<sup>4</sup> Der Regierungsrat legt Freibeträge bei einem Vermögensanfall fest und regelt weitere Einzelheiten. \*
 
 ###### § 13a \* Rückerstattung aufgrund unrechtmässig bezogener Leistungen
 
@@ -254,9 +262,9 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 
 <sup>2</sup> Die Rückerstattungsschuld ist unverzinslich. Sie ist in dem Umfang vererblich, soweit sie die Erbschaft nicht überschuldet.
 
-<sup>3</sup> Die Rückerstattungsforderungen gemäss den §§ 12 und 13 verjähren nach 10 Jahren seit Ende des Unterstützungszeitraums. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Die durch ein Grundpfand gesicherte Rückerstattung unterliegt keiner Verjährung. \*
+<sup>4</sup> Die durch ein Grundpfand gesicherte Rückerstattung unterliegt weder der Verjährung noch der Verwirkung. \*
 
 ###### § 14a \* Befreiung von der Rückerstattungspflicht
 
@@ -476,7 +484,7 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 
 <sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33.
 
-<sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes[^7]. \*
+<sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes[^8]. \*
 
 <sup>3</sup> Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen: \*
 
@@ -500,13 +508,13 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 
 ###### § 33 \* Im Bereich der Rückerstattung \*
 
-<sup>1</sup> Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, klärt periodisch die Voraussetzungen der Rückerstattung ab und vollzieht bei Vorliegen der Voraussetzungen die Rückerstattung. \*
+<sup>1</sup> Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, vollzieht die Bestimmungen über die Rückerstattung. \*
 
-<sup>2</sup> Die Gemeinden streben die Zusammenarbeit an. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Kanton übernimmt auf Gesuch einer Gemeinde die Prüfung und Geltendmachung von Rückerstattungsforderungen gemäss § 13. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Gemeinde entschädigt den Kanton für den Aufwand. Der Regierungsrat legt die Ansätze fest. \*
+<sup>4</sup> … \*
 
 ###### § 34 \* Im Bereich der Eingliederung bedürftiger Personen
 
@@ -595,7 +603,7 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 
 <sup>1</sup> Das Einspracheverfahren ist kostenlos.
 
-<sup>2</sup> Das dem Einspracheverfahren nachfolgende Beschwerdeverfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^8] kostenlos. \*
+<sup>2</sup> Das dem Einspracheverfahren nachfolgende Beschwerdeverfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^9] kostenlos. \*
 
 <sup>3</sup> Die Kosten der unentgeltlichen Rechtspflege gehen:
 
@@ -638,7 +646,7 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 - c. der Arbeitsfähigkeit und
 - d. der Einkommens- und Vermögensverhältnisse.
 
-<sup>5</sup> Im Rahmen von Leistungsabklärungen werden Beweismittel gemäss § 9 Abs. 3 des Verwaltungsverfahrensgesetzes Basel-Landschaft[^9] erhoben.
+<sup>5</sup> Im Rahmen von Leistungsabklärungen werden Beweismittel gemäss § 9 Abs. 3 des Verwaltungsverfahrensgesetzes Basel-Landschaft[^10] erhoben.
 
 <sup>6</sup> Soweit erforderlich, können insbesondere auch folgende Beweismittel herangezogen werden:
 
@@ -655,50 +663,54 @@ Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahm
 
 ###### § 43a \* Übergangsbestimmung zur Änderung vom 4. November 2021
 
-<sup>1</sup> Zuschüsse gemäss § 6<sup>bis</sup> und Minderungen gemäss § 6<sup>ter</sup> werden per Inkrafttreten der Änderung vom 4. November 2021[^10] auch auf laufende Unterstützungsfälle angewendet.
+<sup>1</sup> Zuschüsse gemäss § 6<sup>bis</sup> und Minderungen gemäss § 6<sup>ter</sup> werden per Inkrafttreten der Änderung vom 4. November 2021[^11] auch auf laufende Unterstützungsfälle angewendet.
+
+###### § 43b \* Übergangsbestimmung zur Änderung vom 11. April 2024
+
+<sup>1</sup> Auf laufende Rückerstattungsfälle wird das neue Recht angewendet.
 
 ###### § 44 Änderung des Einführungsgesetzes zur AHV und IV
 
-<sup>1</sup> Das Einführungsgesetz vom 22. September 1994[^11] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^12]
+<sup>1</sup> Das Einführungsgesetz vom 22. September 1994[^12] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^13]
 
 ###### § 45 Änderung des Einführungsgesetzes zur Krankenversicherung
 
-<sup>1</sup> Das Einführungsgesetz vom 25. März 1996[^13] zum Bundesgesetz über die Krankenversicherung wird wie folgt geändert: ...[^14]
+<sup>1</sup> Das Einführungsgesetz vom 25. März 1996[^14] zum Bundesgesetz über die Krankenversicherung wird wie folgt geändert: ...[^15]
 
 ###### § 46 Änderung des Gesundheitsgesetzes
 
-<sup>1</sup> Das Gesundheitsgesetz vom 10. Dezember 1973[^15] wird wie folgt geändert: ...[^16]
+<sup>1</sup> Das Gesundheitsgesetz vom 10. Dezember 1973[^16] wird wie folgt geändert: ...[^17]
 
 ###### § 47 Änderung des Jugendstrafrechtspflegegesetzes
 
-<sup>1</sup> Das Gesetz vom 1. Dezember 1980[^17] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^18]
+<sup>1</sup> Das Gesetz vom 1. Dezember 1980[^18] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^19]
 
 ###### § 48 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz vom 28. Mai 1970[^19] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^20]
+<sup>1</sup> Das Gesetz vom 28. Mai 1970[^20] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^21]
 
 ###### § 49 Änderung des Steuer- und Finanzgesetzes
 
-<sup>1</sup> Das Gesetz vom 7. Februar 1974[^21] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^22]
+<sup>1</sup> Das Gesetz vom 7. Februar 1974[^22] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^23]
 
 ###### § 50 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Gesetz vom 24. September 1951[^23] über die Kinder- und Erziehungsheime;
-- b. das Gesetz vom 29. April 1965[^24] betreffend das Fürsorgewesen für Alkoholgefährdete;
-- c. das Dekret vom 27. September 1965[^25] über das Fürsorgewesen für Alkoholgefährdete;
-- d. das Fürsorgegesetz vom 6. Mai 1974[^26];
-- e. das Fürsorgedekret vom 17. April 1975[^27];
-- f. die Verordnung von 17. Oktober 1983[^28] über die Bevorschussung von Alimenten;
-- g. die Verordnung vom 27. Mai 1997[^29] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
-- h. § 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^30] zur AHV und IV,
-- i. § 16a Abs. 4 des Spitalgesetzes vom 24. Juni 1976[^31];
-- k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^32] über die Erbschafts- und die Schenkungssteuer.
+- a. das Gesetz vom 24. September 1951[^24] über die Kinder- und Erziehungsheime;
+- b. das Gesetz vom 29. April 1965[^25] betreffend das Fürsorgewesen für Alkoholgefährdete;
+- c. das Dekret vom 27. September 1965[^26] über das Fürsorgewesen für Alkoholgefährdete;
+- d. das Fürsorgegesetz vom 6. Mai 1974[^27];
+- e. das Fürsorgedekret vom 17. April 1975[^28];
+- f. die Verordnung von 17. Oktober 1983[^29] über die Bevorschussung von Alimenten;
+- g. die Verordnung vom 27. Mai 1997[^30] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+- h. § 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^31] zur AHV und IV,
+- i. § 16a Abs. 4 des Spitalgesetzes vom 24. Juni 1976[^32];
+- k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^33] über die Erbschafts- und die Schenkungssteuer.
 
 ###### § 51 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^33]. Er kann ein gestaffeltes Inkrafttreten vorsehen.
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^34]. Er kann ein gestaffeltes Inkrafttreten vorsehen.
 
 ###### § 52 \* …
 
@@ -706,7 +718,7 @@ GS 34.0143
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14363)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22412)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -917,6 +929,19 @@ GS 34.0143
 | 04.11.2021 | 01.01.2023 | § 43a | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
 | 04.11.2021 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
+| 11.04.2024 | 01.01.2025 | § 12 Abs. 3 | eingefügt | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 12 Abs. 4 | eingefügt | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 13 Abs. 1 | geändert | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 13 Abs. 3 | eingefügt | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 13 Abs. 4 | eingefügt | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 14 Abs. 3 | aufgehoben | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 14 Abs. 4 | geändert | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 33 Abs. 1 | geändert | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 33 Abs. 2 | aufgehoben | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 33 Abs. 3 | aufgehoben | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 33 Abs. 4 | aufgehoben | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | § 43b | eingefügt | GS 2024.047 |
+| 11.04.2024 | 01.01.2025 | Anhang 1 | Inhalt geändert | GS 2024.047 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -977,12 +1002,19 @@ GS 34.0143
 | § 11 Abs. 2, Bst. g. | 10.09.2015 | 01.01.2016 | aufgehoben | GS 2015.071 |
 | § 11 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 11 Abs. 4 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 12 Abs. 3 | 11.04.2024 | 01.01.2025 | eingefügt | GS 2024.047 |
+| § 12 Abs. 4 | 11.04.2024 | 01.01.2025 | eingefügt | GS 2024.047 |
 | § 13 | 01.12.1999 | 01.01.2000 | totalrevidiert | GS 2015.$$$ |
 | § 13 Abs. 1 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 13 Abs. 1 | 11.04.2024 | 01.01.2025 | geändert | GS 2024.047 |
 | § 13 Abs. 2 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 13 Abs. 3 | 11.04.2024 | 01.01.2025 | eingefügt | GS 2024.047 |
+| § 13 Abs. 4 | 11.04.2024 | 01.01.2025 | eingefügt | GS 2024.047 |
 | § 13a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 14 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 14 Abs. 3 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024.047 |
 | § 14 Abs. 4 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 14 Abs. 4 | 11.04.2024 | 01.01.2025 | geändert | GS 2024.047 |
 | § 14a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 14a Abs. 2 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | Titel 3 | 25.04.2013 | 01.01.2014 | geändert | GS 38.0204 |
@@ -1078,13 +1110,17 @@ GS 34.0143
 | § 33 | 30.05.2013 | 01.01.2014 | Titel geändert | GS 38.0229 |
 | § 33 Abs. 1 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 33 Abs. 1 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 33 Abs. 1 | 11.04.2024 | 01.01.2025 | geändert | GS 2024.047 |
 | § 33 Abs. 2 | 30.05.2013 | 01.01.2014 | geändert | GS 38.0229 |
 | § 33 Abs. 2 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 33 Abs. 2 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024.047 |
 | § 33 Abs. 3 | 23.06.2005 | 01.01.2006 | geändert | GS 35.0688 |
 | § 33 Abs. 3 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 33 Abs. 3 | 30.05.2013 | 01.01.2014 | geändert | GS 38.0229 |
 | § 33 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 33 Abs. 3 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024.047 |
 | § 33 Abs. 4 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 33 Abs. 4 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024.047 |
 | § 34 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.0205 |
 | § 34 Abs. 1 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 34 Abs. 2 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
@@ -1118,6 +1154,7 @@ GS 34.0143
 | § 43 | 21.02.2008 | 01.09.2008 | aufgehoben | GS 36.0690 |
 | Titel 10 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 43a | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 43b | 11.04.2024 | 01.01.2025 | eingefügt | GS 2024.047 |
 | § 52 | 22.06.2006 | 01.01.2007 | totalrevidiert | GS 35.0970 |
 | § 52 | 25.04.2013 | 01.01.2014 | aufgehoben | GS 38.0204 |
 | Anhang 1 | 31.10.2013 | 01.08.2015 | Inhalt geändert | GS 2015.045 |
@@ -1127,6 +1164,7 @@ GS 34.0143
 | Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
 | Anhang 1 | 04.11.2021 | 01.01.2023 | Inhalt geändert | GS 2022.079 |
 | Anhang 1 | 04.11.2021 | 01.04.2023 | Inhalt geändert | GS 2022.079 |
+| Anhang 1 | 11.04.2024 | 01.01.2025 | Inhalt geändert | GS 2024.047 |
 
 [^1]: SGS 100
 [^2]: SGS 180
@@ -1134,30 +1172,31 @@ GS 34.0143
 [^4]: SR 101
 [^5]: SGS 850.11
 [^6]: SR 101
-[^7]: SR 851.1
-[^8]: SGS 175
+[^7]: SR 220
+[^8]: SR 851.1
 [^9]: SGS 175
-[^10]: Vom Regierungsrat am 25. Oktober 2022 mit RRB Nr. 2022-1556 gestaffelt in Kraft gesetzt per 1. Januar 2023, ausgenommen die §§ 6<sup>bis</sup>, 6<sup>ter</sup> und 7 SHG: Diese treten per 1. April 2023 in Kraft.
-[^11]: SGS 831
-[^12]: GS 34.154
-[^13]: SGS 362
-[^14]: GS 34.154
-[^15]: GS 25.379
-[^16]: GS 34.154
-[^17]: GS 27.672
-[^18]: GS 34.155
-[^19]: SGS 180
-[^20]: GS 34.155
-[^21]: SGS 331
-[^22]: GS 34.156
-[^23]: GS 20.352, SGS 855
-[^24]: GS 23.164
-[^25]: GS 23.183, SGS 852.1
-[^26]: GS 25.568, SGS 851
-[^27]: GS 25.829, SGS 851.1
-[^28]: GS 28.514, SGS 851.2
-[^29]: GS 32.822, SGS 837.11
-[^30]: GS 25.130, SGS 833
-[^31]: GS 26.187
-[^32]: GS 27.476, SGS 334
-[^33]: Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+[^10]: SGS 175
+[^11]: Vom Regierungsrat am 25. Oktober 2022 mit RRB Nr. 2022-1556 gestaffelt in Kraft gesetzt per 1. Januar 2023, ausgenommen die §§ 6<sup>bis</sup>, 6<sup>ter</sup> und 7 SHG: Diese treten per 1. April 2023 in Kraft.
+[^12]: SGS 831
+[^13]: GS 34.154
+[^14]: SGS 362
+[^15]: GS 34.154
+[^16]: GS 25.379
+[^17]: GS 34.154
+[^18]: GS 27.672
+[^19]: GS 34.155
+[^20]: SGS 180
+[^21]: GS 34.155
+[^22]: SGS 331
+[^23]: GS 34.156
+[^24]: GS 20.352, SGS 855
+[^25]: GS 23.164
+[^26]: GS 23.183, SGS 852.1
+[^27]: GS 25.568, SGS 851
+[^28]: GS 25.829, SGS 851.1
+[^29]: GS 28.514, SGS 851.2
+[^30]: GS 32.822, SGS 837.11
+[^31]: GS 25.130, SGS 833
+[^32]: GS 26.187
+[^33]: GS 27.476, SGS 334
+[^34]: Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
