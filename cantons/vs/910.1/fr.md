@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "2024-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/3307/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/3450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "lexwork"
 ---
@@ -15,19 +15,19 @@ Loi<br>sur l'agriculture et le développement rural
 
 (Loi sur l'agriculture, LcAgr)
 
-du 08.02.2007 (état 01.04.2024)
+du 08.02.2007 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
 vu l'article 104 de la Constitution fédérale;
 
-vu l'article 178 de la loi fédérale sur l'agriculture du 29 avril 1998;
+vu l'article 178 de la loi fédérale sur l'agriculture du 29 avril 1998 (Loi sur l’agriculture, LAgr);
 
-vu les articles 702 et 703 du code civil suisse du 10 décembre 1907;
+vu les articles 702 et 703 du code civil suisse du 10 décembre 1907 (CC);
 
-vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
+vu les articles 15 alinéa 1 lettre a, 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
 
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, \*
 
 ordonne:
 
@@ -533,6 +533,20 @@ ordonne:
 
 <sup>3</sup> Seules les communes dont les secteurs d'encépagement existants ont été revus, affinés et homologués peuvent bénéficier de l'appellation Grand Cru.
 
+## 4.6 Modernisation, adaptation et valorisation du vignoble \*
+
+###### Art. 44a \* Principes et financement
+
+<sup>1</sup> Le Conseil d’Etat met en œuvre un projet de réalisation, par étape, des mesures utiles à la modernisation, à l'adaptation et à la valorisation du vignoble valaisan.
+
+<sup>1<sup>bis</sup></sup> La présence d'une unité de production d'au moins 3'000 mètres carrés est la condition préalable à l'obtention des aides à fonds perdus à l'unité de production.
+
+<sup>1<sup>ter</sup></sup> Si les conditions topographiques et structurelles ne permettent objectivement pas la création d'unités de production d'au moins 3'000 mètres carrés, des mesures peuvent être exceptionnellement autorisées pour des unités de production de moins de 3'000 mètres carrés, mais d'au moins 1'000 mètres carrés, sur requête motivée du demandeur.
+
+<sup>1<sup>quater</sup></sup> Le conseil d'Etat peut fixer d'autres exceptions par voie d'ordonnance.
+
+<sup>2</sup> Le Conseil d'Etat fixe, par voie d'ordonnance, les modalités et les conditions d’octroi, ainsi que les règles de droit particulières.
+
 # 5 Surveillance, entretien des cultures et zones de protection
 
 ###### Art. 45 Organismes nuisibles \*
@@ -576,6 +590,20 @@ ordonne:
 ###### Art. 50 Mise à ban
 
 <sup>1</sup> Les communes peuvent, par décision publiée dans le Bulletin Officiel, prononcer la mise à ban de certaines parties de leur territoire pour une période donnée.
+
+###### Art. 50a \* Alignements
+
+<sup>1</sup> Afin de limiter les conflits d'usage entre la zone constructible et la zone agricole affectée aux cultures viticoles, arboricoles, maraîchères ou aux grandes cultures, des alignements sur chacune de ces zones sont définis lorsque la zone constructible jouxte immédiatement la zone agricole précitée.
+
+<sup>2</sup> Dans la mesure du possible, ces alignements sont définis de façon paritaire sur chacune des zones.
+
+<sup>3</sup> En cas de conditions topographiques particulières (forte pente, mur, etc.) une dérogation à ces alignements est possible.
+
+<sup>4</sup> Les communes reportent ces alignements lors de tout nouveau plan d'affectation ou de toute révision de plan d'affectation, même partielle.
+
+<sup>5</sup> Les constructions et aménagements fixes existants à l'intérieur de ces alignements bénéficient du droit acquis.
+
+<sup>6</sup> Un règlement du Conseil d'Etat fixe la largeur de ces alignements ainsi que les restrictions d'aménagement et de culture agricole.
 
 # 6 Amélioration de structures
 
@@ -1149,12 +1177,17 @@ RCV BO/Abl. 10/2007, 26/2007
 | 16.11.2023 | 01.04.2024 | Art. 20e | introduit | RO/AGS 2024-048 |
 | 16.11.2023 | 01.04.2024 | Art. 20f | introduit | RO/AGS 2024-048 |
 | 16.11.2023 | 01.04.2024 | Art. 20g | introduit | RO/AGS 2024-048 |
+| 15.05.2024 | 01.01.2025 | Préambule | modifié | RO/AGS 2025-008 |
+| 15.05.2024 | 01.01.2025 | Titre 4.6 | introduit | RO/AGS 2025-008 |
+| 15.05.2024 | 01.01.2025 | Art. 44a | introduit | RO/AGS 2025-008 |
+| 15.05.2024 | 01.01.2025 | Art. 50a | introduit | RO/AGS 2025-008 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 08.02.2007 | 01.07.2007 | première version | BO/Abl. 10/2007, 26/2007 |
+| Préambule | 15.05.2024 | 01.01.2025 | modifié | RO/AGS 2025-008 |
 | Titre 3.1 | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
 | Titre 3.2 | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
 | Art. 15 al. 5 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
@@ -1169,6 +1202,8 @@ RCV BO/Abl. 10/2007, 26/2007
 | Art. 20g | 16.11.2023 | 01.04.2024 | introduit | RO/AGS 2024-048 |
 | Art. 25 al. 2 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 31 al. 4 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
+| Titre 4.6 | 15.05.2024 | 01.01.2025 | introduit | RO/AGS 2025-008 |
+| Art. 44a | 15.05.2024 | 01.01.2025 | introduit | RO/AGS 2025-008 |
 | Art. 45 | 08.06.2017 | 01.11.2017 | titre modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 45 al. 1 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 45 al. 2 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
@@ -1178,6 +1213,7 @@ RCV BO/Abl. 10/2007, 26/2007
 | Art. 45 al. 6 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
 | Art. 46 | 08.06.2017 | 01.11.2017 | abrogé | BO/Abl. 26/2017, 43/2017 |
 | Art. 48 al. 1<sup>bis</sup> | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 50a | 15.05.2024 | 01.01.2025 | introduit | RO/AGS 2025-008 |
 | Art. 55 al. 1 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 66 al. 1, b) | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 72 | 08.06.2017 | 01.11.2017 | titre modifié | BO/Abl. 26/2017, 43/2017 |
