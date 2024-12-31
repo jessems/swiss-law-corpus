@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246270/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Gesetz
 über die direkten Steuern
-Vom 20. März 2000 (Stand 1. Januar 2024)
+Vom 20. März 2000 (Stand 1. Januar 2025)
 Der Kantonsrat Schaffhausen,
 in Ausführung von Art. 59 der Kantonsverfassung vom 24. März 1876, *
 beschliesst:
@@ -793,9 +793,44 @@ Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus V
 Freizügigkeitspolicen.
 2
 
+Leibrentenversicherungen sowie Leibrenten- und Verpfründungsverträge
+sind im Umfang ihres Ertragsanteils steuerbar. Dieser bestimmt sich wie
+folgt: *
 3
 
-Leibrenten sowie Einkünfte aus Verpfründung sind zu 40% steuerbar.
+a) *
+
+b) *
+c) *
+
+Bei garantierten Leistungen aus Leibrentenversicherungen, die dem
+Versicherungsvertragsgesetz vom 2. April 1908 (VVG) unterstehen,
+ist der im Zeitpunkt des Vertragsabschlusses auf der Grundlage von
+Art. 36 Abs. 1 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 bestimmte maximale technische Zinssatz (m) während der
+gesamten Vertragsdauer massgebend:
+1.
+Ist dieser Zinssatz grösser als null, so berechnet sich der Ertragsanteil, auf den nächstliegenden ganzen Prozentwert aufoder abgerundet, wie folgt: Ertragsanteil =
+[1 - ((1 + m)^22 - 1) / (22 × m × (1 + m)^23)] × 100%
+2.
+Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent.
+Bei Überschussleistungen aus Leibrentenversicherungen, die dem
+VVG unterstehen, entspricht der Ertragsanteil 70 Prozent dieser Leistungen.
+Bei Leistungen aus ausländischen Leibrentenversicherungen, aus
+Leibrenten- und aus Verpfründungsverträgen ist die Höhe der um 0.5
+Prozentpunkte erhöhten annualisierten Rendite zehnjähriger Bundesobligationen (r) während des betreffenden Steuerjahres und der
+neun vorangegangenen Jahre massgebend:
+1.
+Ist diese Rendite grösser als null, so berechnet sich der Ertragsanteil, auf den nächstliegenden ganzen Prozentwert aufoder abgerundet, wie folgt: Ertragsanteil =
+[1 - ((1 + r)^22 - 1) / (22 × r × (1 + r)^23)] × 100%
+2.
+Ist diese Rendite negativ oder null, so beträgt der Ertragsanteil
+null Prozent.
+
+17
+
+641.100
+
+Kanton Schaffhausen
 
 1.2.2.1.7 Übrige Einkünfte
 Art. 25
@@ -826,11 +861,6 @@ Art. 26
 Steuerfrei sind:
 
 a)
-
-Erlöse aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören
-17
-
-641.100
 b)
 c)
 
@@ -839,22 +869,10 @@ e) *
 f)
 
 g)
-h)
-i)
-k)
-l) *
 
-m) *
-
-n) *
-
-o) *
-
-p) *
 18
 
-Kanton Schaffhausen
-
+Erlöse aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören
 Kapitalgewinne auf beweglichem Privatvermögen
 Vermögenszuwachs infolge Erbschaft, Vermächtnis, Schenkung oder
 güterrechtlicher Auseinandersetzung; vorbehalten sind in all diesen
@@ -867,6 +885,24 @@ der Arbeitgeberin oder von Einrichtungen der beruflichen Vorsorge
 ausgerichtet werden, wenn sie der Empfänger bzw. die Empfängerin
 innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge oder zum Erwerb einer Freizügigkeitspolice verwendet
 Unterstützung aus öffentlichen oder privaten Mitteln, Ergänzungsleistungen zur AHV/IV und Hilflosenentschädigungen der AHV/IV
+
+Kanton Schaffhausen
+h)
+i)
+k)
+l) *
+
+m) *
+
+n) *
+
+o) *
+
+p) *
+q) *
+
+641.100
+
 Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die periodischen Unterhaltsbeiträge gemäss Art. 25 lit. f
 Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst
 Zahlungen von Genugtuungssummen
@@ -884,12 +920,6 @@ Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und
 aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS
 zugelassen sind
 die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind
-
-Kanton Schaffhausen
-q) *
-
-641.100
-
 Einkünfte aufgrund des Bundesgesetzes vom 19. Juni 2020 über
 Überbrückungsleistungen für ältere Arbeitslose
 
@@ -899,6 +929,12 @@ Abzüge
 Art. 27
 Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünften die zu ihrer Erzielung notwendigen Aufwendungen und allgemeinen Abzüge nach den Art. 28–35 abgezogen.
 1
+
+19
+
+641.100
+
+Kanton Schaffhausen
 
 1.2.2.3.2 Unselbständige Erwerbstätigkeit
 Art. 28
@@ -928,9 +964,6 @@ Allgemeines
 Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
 1
 
-19
-
-641.100
 2
 
 Dazu gehören insbesondere:
@@ -943,7 +976,12 @@ e) *
 f) *
 3
 
-Kanton Schaffhausen
+Nicht abziehbar sind insbesondere: *
+
+a)
+b)
+
+20
 
 die Abschreibungen und Rückstellungen nach den Art. 30 und 31
 die eingetretenen und verbuchten Verluste auf Geschäftsvermögen
@@ -953,17 +991,16 @@ Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen
 nach Art. 19 Abs. 2 entfallen
 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals
 gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben
-
-Nicht abziehbar sind insbesondere: *
-
-a)
-b)
-c)
-d)
-
 Zahlungen von Bestechungsgeldern im Sinne des schweizerischen
 Strafrechts
 Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten
+
+Kanton Schaffhausen
+c)
+d)
+
+641.100
+
 Bussen und Geldstrafen
 finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben
 
@@ -994,13 +1031,8 @@ wurden, können nur vorgenommen werden, wenn die Aufwertungen handelsrechtlich z
 nach Art. 33 Abs. 1 verrechenbar gewesen wären.
 3
 
-20
-
-Kanton Schaffhausen
 Art. 31
 1
-
-641.100
 
 Rückstellungen
 
@@ -1020,6 +1052,16 @@ Fr. 1'000'000.00
 
 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet sind.
 2
+
+21
+
+641.100
+
+Kanton Schaffhausen
+
+Art. 31a * Forschungs- und Entwicklungsaufwand
+Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit ist Art. 66a sinngemäss anwendbar.
+1
 
 Art. 32
 
@@ -1051,12 +1093,6 @@ aus sieben vorangegangenen Geschäftsjahren abgezogen werden, soweit
 sie bei der Berechnung des steuerbaren Einkommens der Vorjahre nicht berücksichtigt werden konnten.
 1
 
-21
-
-641.100
-
-Kanton Schaffhausen
-
 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden,
 die in früheren Geschäftsjahren entstanden und noch nicht mit Einkommen
 verrechnet werden konnten.
@@ -1068,6 +1104,12 @@ Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch
 Dritte und die weder rückforderbaren noch anrechenbaren ausländischen
 Quellensteuern abgezogen werden.
 1
+
+22
+
+Kanton Schaffhausen
+
+641.100
 
 Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die
 Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen
@@ -1089,12 +1131,6 @@ soweit diese Arbeiten nicht subventioniert sind.
 Die Steuerpflichtigen können für Grundstücke des Privatvermögens anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Regierungsrat regelt diesen Pauschalabzug.
 4
 
-22
-
-Kanton Schaffhausen
-
-641.100
-
 1.2.2.3.5 Allgemeine Abzüge
 Art. 35
 1
@@ -1103,22 +1139,36 @@ Von den Einkünften werden abgezogen:
 
 a) *
 
-b)
+b) *
 c)
-
-d) *
-e)
-f)
-g) *
 
 die privaten Schuldzinsen im Umfang des nach den Art. 22, 22a und
 23 steuerbaren Vermögensertrages und weiterer Fr. 50'000.00. Nicht
 abzugsfähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die
 erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen
-die dauernden Lasten sowie 40% der bezahlten Leibrenten
+die dauernden Lasten sowie der Ertragsanteil nach Art. 24 Abs. 3
+lit. c der Leistungen aus Leibrenten- und aus Verpfründungsverträgen
 die periodischen Unterhaltsbeiträge an Geschiedene, gerichtlich oder
 tatsächlich Getrenntlebende sowie die periodischen Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge stehenden Kinder, nicht jedoch andere Leistungen in Erfüllung familienrechtlicher Unterhalts- oder Unterstützungspflichten, wie beispielsweise
 Kapitalabfindungen, selbst wenn diese in Raten bezahlt werden
+23
+
+641.100
+d) *
+e)
+f)
+g) *
+
+h) *
+
+i) *
+
+k) *
+
+24
+
+Kanton Schaffhausen
+
 die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge
 Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge
 (Art. 82 BVG)
@@ -1135,28 +1185,6 @@ Fr. 3'750.00 für die übrigen Steuerpflichtigen
 Diese Abzüge erhöhen sich um Fr. 1'000.00 für jedes Kind
 oder jede unterstützungsbedürftige Person, für die die steuerpflichtige Person einen Abzug nach Art. 37 Abs. 1 lit. b oder c
 geltend machen kann
-
-23
-
-641.100
-h) *
-
-i) *
-
-k) *
-
-l) *
-
-m) *
-
-n) *
-
-o)
-
-24
-
-Kanton Schaffhausen
-
 sofern Verheiratete in rechtlich und tatsächlich ungetrennter Ehe
 leben und unabhängig vom Beruf, Geschäft oder Gewerbe des
 andern erwerbstätig sind, bis zu Fr. 800.00 vom geringeren der beiden Erwerbseinkommen; der gleiche Abzug ist zulässig bei wesentlicher Mitarbeit des einen im Beruf, Geschäft oder Gewerbe des Ehegatten oder der Ehegattin. Beide Abzüge können nicht gleichzeitig
@@ -1169,6 +1197,20 @@ die behinderungsbedingten Kosten der steuerpflichtigen Person oder
 der von ihr unterhaltenen Personen mit Behinderungen im Sinne des
 Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit
 die steuerpflichtige Person die Kosten selber trägt
+
+Kanton Schaffhausen
+l) *
+
+m) *
+
+n) *
+
+o)
+
+p) *
+
+641.100
+
 die freiwilligen Leistungen von Geld und übrigen Vermögenswerten
 an Bund, Kantone, Gemeinden und deren Anstalten und an andere
 juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder gemeinnützige Zwecke von der Steuerpflicht befreit
@@ -1192,15 +1234,7 @@ als Einsatzkosten:
 1.
 von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Art. 26 lit. l, n, o und p steuerfrei sind,
 5 Prozent, jedoch höchstens Fr. 5'000.00
-
-Kanton Schaffhausen
-
-641.100
-
 2. *
-
-p) *
-
 von den einzelnen Gewinnen aus der Online-Teilnahme an
 Spielbankenspielen, welche nicht nach Art. 26 lit. o steuerfrei
 sind, die vom Online-Spielerkonto abgebuchten Spieleinsätze
@@ -1214,6 +1248,12 @@ das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis 
 
 Der nach Vornahme dieser Abzüge verbleibende Betrag ist das Reineinkommen.
 2
+
+25
+
+641.100
+
+Kanton Schaffhausen
 
 1.2.2.3.6 Nicht abziehbare Kosten und Aufwendungen
 Art. 36
@@ -1243,24 +1283,15 @@ Art. 37
 Vom Reineinkommen werden als steuerfreie Beträge abgezogen:
 
 a) *
-
-Fr. 3'000.00 für jedes Kind, das am Ende der Steuerperiode das
-5. Altersjahr noch nicht vollendet hat und für das ein Abzug gemäss
-lit. b geltend gemacht werden kann
-
-25
-
-641.100
 b) *
 
 c) *
 
-d) *
+26
 
-e) *
-
-Kanton Schaffhausen
-
+Fr. 3'000.00 für jedes Kind, das am Ende der Steuerperiode das
+5. Altersjahr noch nicht vollendet hat und für das ein Abzug gemäss
+lit. b geltend gemacht werden kann
 Fr. 8'400.00 für jedes minderjährige oder in der beruflichen oder
 schulischen Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt; werden die Eltern getrennt besteuert, so
 wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach
@@ -1270,6 +1301,14 @@ Person, an deren Unterhalt die steuerpflichtige Person mindestens in
 der Höhe des Abzuges beiträgt; der Abzug kann nicht beansprucht
 werden für den Ehepartner oder die Ehepartnerin und für Kinder, für
 die ein Abzug nach lit. b gewährt wird
+
+Kanton Schaffhausen
+d) *
+
+e) *
+
+641.100
+
 als Entlastungsabzug:
 1.
 für Personen, die eine AHV-Rente beziehen oder die altershalber zum Bezug einer AHV-Rente berechtigt wären, zum
@@ -1294,12 +1333,6 @@ Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden die
 Der nach der Vornahme dieser Abzüge verbleibende Betrag ist das steuerpflichtige Einkommen.
 4
 
-26
-
-Kanton Schaffhausen
-
-641.100
-
 1.2.2.5 Steuerberechnung
 1.2.2.5.1 Tarif *
 Art. 38
@@ -1315,12 +1348,6 @@ e)
 f)
 g)
 h)
-i)
-j)
-k)
-l)
-m)
-n)
 
 0 Prozent für die ersten Fr. 6'300.00
 1 Prozent für die weiteren Fr. 300.00
@@ -1330,6 +1357,18 @@ n)
 5 Prozent für die weiteren Fr. 7'900.00
 6 Prozent für die weiteren Fr. 7'900.00
 7 Prozent für die weiteren Fr. 7'900.00
+27
+
+641.100
+i)
+j)
+k)
+l)
+m)
+n)
+
+Kanton Schaffhausen
+
 8 Prozent für die weiteren Fr. 7'900.00
 9 Prozent für die weiteren Fr. 12'600.00
 10 Prozent für die weiteren Fr. 12'600.00
@@ -1353,12 +1392,6 @@ Das steuerpflichtige Einkommen wird für die Steuerberechnung auf die
 nächsten hundert Franken abgerundet.
 4
 
-27
-
-641.100
-
-Kanton Schaffhausen
-
 Massgebend für die Bestimmung des Steuersatzes ist das Gesamteinkommen, auch wenn nur ein Teil des Einkommens im Kanton steuerpflichtig ist.
 Für Steuerpflichtige mit Wohnsitz im Ausland bleibt Art. 8 Abs. 2 vorbehalten.
 5
@@ -1370,6 +1403,12 @@ Kapitalabfindungen für wiederkehrende Leistungen
 
 Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, die nicht nach Art. 40 zu besteuern sind, so wird die Einkommenssteuer unter Berücksichtigung der übrigen Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
 1
+
+28
+
+Kanton Schaffhausen
+
+641.100
 
 Art. 39a * Liquidationsgewinne
 Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr
@@ -1386,12 +1425,6 @@ Abs. 1 gilt auch für den überlebenden Ehegatten, die anderen Erbberechtigten u
 das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahres des
 Erblassers.
 2
-
-28
-
-Kanton Schaffhausen
-
-641.100
 
 Art. 39b *
 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die
@@ -1414,6 +1447,12 @@ Art. 94a Abs. 1 lit. a gilt sinngemäss.
 
 Der Schuldner oder die Schuldnerin der steuerbaren Leistung ist verpflichtet, die Steuern periodisch der AHV-Ausgleichskasse abzuliefern.
 5
+
+29
+
+641.100
+
+Kanton Schaffhausen
 
 Die AHV-Ausgleichskasse stellt der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie rechnet die
 einkassierten Steuerzahlungen jährlich mit der kantonalen Steuerverwaltung
@@ -1441,12 +1480,6 @@ Die Steuer wird zu einem Fünftel des Tarifs nach Art. 38 berechnet. *
 
 Die Sozialabzüge nach Art. 37 werden nicht gewährt.
 
-29
-
-641.100
-
-Kanton Schaffhausen
-
 1.2.2.6 Ausgleich der Folgen der kalten Progression
 Art. 41
 Verändert sich nach dem 31. Dezember 2000 oder nach einer Anpassung
@@ -1464,6 +1497,12 @@ letzten Tarifanpassung zugrunde lag.
 
 Der Kantonsrat behandelt und verabschiedet die Gesetzesvorlage bis Ende März der nächsten Steuerperiode. *
 4
+
+30
+
+Kanton Schaffhausen
+
+641.100
 
 1.2.3 Vermögenssteuer
 1.2.3.1 Steuerobjekt
@@ -1483,12 +1522,6 @@ und deren direktem Grundbesitz steuerbar. *
 Vermögen, das auf Rechte nach Art. 19 Abs. 5 entfällt, ist im Umfang von
 10 Prozent steuerbar. *
 4
-
-30
-
-Kanton Schaffhausen
-
-641.100
 
 1.2.3.2 Bewertung
 Art. 43
@@ -1511,11 +1544,6 @@ c)
 
 d)
 
-e) *
-f)
-
-g)
-
 Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen der steuerpflichtigen Person gehören, werden zu dem für
 die Einkommenssteuer massgeblichen Wert bewertet
 Als Verkehrswert der Forderungen gilt in der Regel der Nennwert
@@ -1524,6 +1552,16 @@ Steuerperiode, für Wertpapiere und derivative Finanzprodukte ohne
 regelmässige Kursnotierung der innere Wert massgebend
 Bei der Bewertung bestrittener oder unsicherer Rechte und Forderungen ist dem Grade der Verlustwahrscheinlichkeit, wie sie am Stichtag
 für die Feststellung des steuerpflichtigen Vermögens besteht, Rechnung zu tragen
+31
+
+641.100
+e) *
+f)
+
+g)
+
+Kanton Schaffhausen
+
 Kapital- und Rentenversicherungen unterliegen der Vermögenssteuer
 mit ihrem Rückkaufswert
 Bei Waren, einschliesslich Rohmaterialien, ist der Betrag der Anschaffungs- oder Herstellungskosten oder, wenn der Marktwert geringer ist, der Marktwert unter billiger Berücksichtigung der darin enthaltenen Risiken massgebend
@@ -1539,12 +1577,6 @@ Art. 44a * Mitarbeiterbeteiligungen
 Mitarbeiterbeteiligungen nach Art. 18b Abs. 1 sind zum Verkehrswert einzusetzen; der Verkehrswert von gesperrten Mitarbeiteraktien bestimmt sich
 nach Art. 18b Abs. 2.
 1
-
-31
-
-641.100
-
-Kanton Schaffhausen
 
 Mitarbeiterbeteiligungen nach den Art. 18b Abs. 3 und Art. 18c sind bei Zuteilung ohne Steuerwert zu deklarieren.
 2
@@ -1573,6 +1605,12 @@ Eine forstwirtschaftliche Nutzung liegt vor, wenn das Grundstück dem Geltungsbe
 unterliegt und tatsächlich überwiegend forstwirtschaftlich genutzt wird.
 4
 
+32
+
+Kanton Schaffhausen
+
+641.100
+
 1.2.3.3 Ergänzende Vermögenssteuer
 Art. 46 *
 
@@ -1582,12 +1620,6 @@ Art. 46 *
 Art. 47
 Die nachgewiesenen Schulden, für welche die steuerpflichtige Person allein haftet, werden voll abgezogen. Solidar- und Bürgschaftsschulden werden nur insoweit abgezogen, als sie von der steuerpflichtigen Person getragen werden müssen.
 1
-
-32
-
-Kanton Schaffhausen
-
-641.100
 
 Der volle Abzug von Schulden wird nur dann gewährt, wenn das ganze
 Vermögen der steuerpflichtigen Person der Besteuerung im Kanton unterliegt. Unterliegt bloss ein Teil des Vermögens der Besteuerung, so ist der
@@ -1627,11 +1659,17 @@ nächsten durch Fr. 1'000.00 teilbaren Betrag abgerundet.
 Die jährliche einfache Kantonssteuer (100%) vom Vermögen beträgt: *
 
 a)
+
+0.9‰ für die ersten Fr. 350'000.00
+33
+
+641.100
 b)
 c)
 2b
 
-0.9‰ für die ersten Fr. 350'000.00
+Kanton Schaffhausen
+
 1.9‰ für die weiteren Fr. 400'000.00
 2.95‰ für die weiteren Fr. 1'000'000.00
 …*
@@ -1639,12 +1677,6 @@ c)
 Für Vermögen über Fr. 1'750'000.00 beträgt der Steuersatz einheitlich
 2.3‰. *
 3
-
-33
-
-641.100
-
-Kanton Schaffhausen
 
 1.2.4 Personalsteuer
 Art. 50
@@ -1683,16 +1715,16 @@ Für die Abzüge gilt Abs. 3 sinngemäss.
 
 Anwendbar sind die in der Steuerperiode geltenden Steuerfüsse.
 
-1.2.5.2 Bemessung des Einkommens
-Art. 52
-Das steuerbare Einkommen bemisst sich nach den Einkünften in der Steuerperiode.
-1
-
 34
 
 Kanton Schaffhausen
 
 641.100
+
+1.2.5.2 Bemessung des Einkommens
+Art. 52
+Das steuerbare Einkommen bemisst sich nach den Einkünften in der Steuerperiode.
+1
 
 Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist
 das Ergebnis der in die Steuerperiode fallenden Geschäftsabschlüsse
@@ -1722,6 +1754,12 @@ Erbt die steuerpflichtige Person während der Steuerperiode Vermögen
 oder entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton während der Steuerperiode, gilt Abs. 3 sinngemäss.
 4
 
+35
+
+641.100
+
+Kanton Schaffhausen
+
 1.2.5.4 Besondere Verhältnisse: Volljährigkeit; Begründung und
 Auflösung der Ehe *
 Art. 54
@@ -1735,12 +1773,6 @@ besteuert.
 
 Bei Scheidung und bei rechtlicher oder tatsächlicher Trennung werden beide Personen für die ganze Steuerperiode getrennt besteuert.
 3
-
-35
-
-641.100
-
-Kanton Schaffhausen
 
 Bei Tod des Ehegatten oder der Ehegattin werden beide bis zum Todestag
 gemeinsam besteuert. Der Tod gilt als Beendigung der gemeinsamen Steuerpflicht und als Beginn der Steuerpflicht des bzw. der Überlebenden.
@@ -1763,6 +1795,12 @@ die Vereine, Stiftungen und die übrigen juristischen Personen
 Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 KAG. Die Investementgesellschaften mit festem Kapital nach Art. 110 KAG werden wie Kapitalgesellschaften besteuert. *
 2
 
+36
+
+Kanton Schaffhausen
+
+641.100
+
 Ausländische juristische Personen sowie die gemäss Art. 12 steuerpflichtigen ausländischen Handelsgesellschaften und Personengesamtheiten werden jenen inländischen juristischen Personen gleichgestellt, denen sie nach
 ihrer rechtlichen Natur und tatsächlichen Gestalt am ähnlichsten sind.
 3
@@ -1779,12 +1817,7 @@ Persönliche Zugehörigkeit
 Juristische Personen sind aufgrund persönlicher Zugehörigkeit steuerpflichtig, wenn sich ihr Sitz oder ihre tatsächliche Verwaltung im Kanton befindet.
 1
 
-36
-
-Kanton Schaffhausen
 Art. 57
-
-641.100
 
 Wirtschaftliche Zugehörigkeit
 
@@ -1820,6 +1853,12 @@ Umfang der Steuerpflicht
 Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb des Kantons.
 1
 
+37
+
+641.100
+
+Kanton Schaffhausen
+
 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die
 Teile des Gewinns und Kapitals, für die nach Art. 57 eine Steuerpflicht im
 Kanton besteht.
@@ -1833,20 +1872,12 @@ werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten
 wird. Vorbehalten bleiben Abs. 4–7.
 3
 
-Wenn ein schweizerisches Unternehmen Verluste aus einer ausländischen
-Betriebsstätte mit inländischen Gewinnen verrechnet hat, innert der folgenden sieben Jahre aber aus dieser Betriebsstätte Gewinne zu verzeichnen
-sind, so ist im Ausmass dieser Gewinne eine Revision der ursprünglichen
-Veranlagung vorzunehmen; die Verluste aus dieser Betriebsstätte werden in
-der Folge in der Schweiz nachträglich nur satzbestimmend berücksichtigt.
-Die Revision unterbleibt, soweit der Steuerpflichtige nachweist, dass er die
-Verluste im Betriebsstättestaat nicht mit den Gewinnen verrechnen konnte.
+Ein schweizerisches Unternehmen kann Verluste aus einer ausländischen
+Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste
+im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, so
+erfolgt in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat
+verrechneten Verlustvorträge eine Besteuerung. *
 4
-
-37
-
-641.100
-
-Kanton Schaffhausen
 
 Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten
 wird. In allen übrigen Fällen sind Auslandsverluste ausschliesslich satzbestimmend zu berücksichtigen.
@@ -1876,6 +1907,12 @@ der dem im Kanton erzielten Gewinn und dem im Kanton gelegenen Kapital
 entspricht.
 2
 
+38
+
+Kanton Schaffhausen
+
+641.100
+
 1.3.1.3 Beginn und Ende der Steuerpflicht
 Art. 60
 Die Steuerpflicht beginnt mit der Gründung der juristischen Person, mit der
@@ -1889,12 +1926,6 @@ mit dem Wegfall der im Kanton steuerbaren Werte.
 
 Überträgt eine juristische Person Aktiven und Passiven auf eine andere juristische Person, so sind die von ihr geschuldeten Steuern von der übernehmenden juristischen Person zu entrichten.
 3
-
-38
-
-Kanton Schaffhausen
-
-641.100
 
 Bei Umwandlung eines Einzelunternehmens oder einer Personengesellschaft in eine Kapitalgesellschaft oder Genossenschaft kann der Beginn der
 Steuerpflicht durch die Inhaber bzw. Inhaberinnen der Unternehmung rückwirkend auf einen Zeitpunkt bis maximal 183 Tage vor der Gründung durch
@@ -1917,6 +1948,12 @@ Person. Die Haftung entfällt, wenn die haftende Person nachweist, dass sie
 alle nach den Umständen gebotene Sorgfalt angewendet hat.
 1
 
+39
+
+641.100
+
+Kanton Schaffhausen
+
 Für die Steuern einer aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtigen juristischen Person haften solidarisch bis zum Betrag des Reinerlöses
 Personen, die:
 2
@@ -1938,12 +1975,6 @@ Für die Steuern ausländischer Handelsgesellschaften und anderer ausländischer
 Teilhaber bzw. Teilhaberinnen solidarisch.
 4
 
-39
-
-641.100
-
-Kanton Schaffhausen
-
 1.3.1.5 Ausnahmen von der Steuerpflicht
 Art. 62
 1
@@ -1958,12 +1989,6 @@ d)
 e)
 
 f)
-
-g)
-h)
-i) *
-
-j) *
 
 40
 
@@ -1983,6 +2008,18 @@ Zwecke sind grundsätzlich nicht gemeinnützig. Der Erwerb und die
 Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen
 gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine
 geschäftsleitenden Tätigkeiten ausgeübt werden
+
+Kanton Schaffhausen
+g)
+h)
+i) *
+
+j) *
+
+k) *
+
+641.100
+
 die juristischen Personen, die kantonal oder gesamtschweizerisch
 Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind
 im Kanton vertretene politische Parteien
@@ -1994,12 +2031,6 @@ Dienststellen benützt werden
 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren
 Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen
 Vorsorge nach lit. d oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach lit. e sind
-
-Kanton Schaffhausen
-k) *
-
-641.100
-
 die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer
 Konzession einen ganzjährigen Betrieb von nationaler Bedeutung
 aufrecht erhalten müssen; die Steuerbefreiung erstreckt sich auch auf
@@ -2024,12 +2055,18 @@ Steuererleichterungen gewähren, sofern:
 
 a)
 b)
-c)
-d)
 
 das Vorhaben von volkswirtschaftlicher Bedeutung für den Kanton ist
 dadurch bestehende Arbeitsplätze erhalten oder neue geschaffen
 werden
+41
+
+641.100
+c)
+d)
+
+Kanton Schaffhausen
+
 ein klares Konzept zugrunde liegt und
 die Unternehmenstätigkeit ganz oder überwiegend auf einen überregionalen Markt ausgerichtet ist
 
@@ -2039,12 +2076,6 @@ gewähren, in welcher sich das Unternehmen zu bestimmt umschriebenen
 Leistungen verpflichtet. Werden die mit der Leistungsvereinbarung eingegangenen Verpflichtungen nicht oder nicht vollständig eingehalten, entfällt
 die Steuerbefreiung rückwirkend und die Steuern werden nachgefordert.
 2
-
-41
-
-641.100
-
-Kanton Schaffhausen
 
 1.3.2 Gewinnsteuer
 1.3.2.1 Steuerobjekt
@@ -2058,14 +2089,14 @@ Gegenstand der Gewinnsteuer ist der Reingewinn.
 Art. 65
 1
 
-Allgemeines
-
 Der steuerbare Reingewinn setzt sich zusammen aus:
 
 a)
 b)
 
-c) *
+42
+
+Allgemeines
 
 dem Saldo der Erfolgsrechnung unter Berücksichtigung des Saldovortrages des Vorjahres
 allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere:
@@ -2076,7 +2107,15 @@ von Gegenständen des Anlagevermögens
 geschäftsmässig nicht begründete Abschreibungen und Rückstellungen
 3.
 Einlagen in die Reserven
+
+Kanton Schaffhausen
+
+641.100
+
 4.
+
+c) *
+
 Einzahlungen auf das Eigenkapital aus Mitteln der juristischen
 Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen
 5.
@@ -2085,12 +2124,6 @@ den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kap
 
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1.
 2
-
-42
-
-Kanton Schaffhausen
-
-641.100
 
 Art. 65a * Erfolg aus Patenten und vergleichbaren Rechten
 Der Reingewinn aus Patenten und vergleichbaren Rechten im Sinne von
@@ -2107,19 +2140,24 @@ um das Markenentgelt vermindert wird.
 
 Die ermässigte Besteuerung der Reingewinne aus Patenten und vergleichbaren Rechten erfolgt, soweit diese Reingewinne den gesamten für diese
 Rechte bis zur Einbringung entstandenen und steuerwirksam abgezogenen
-Forschungs- und Entwicklungsaufwand übersteigen. Am Ende des fünften
-Jahres seit der Einbringung ist der noch nicht verrechnete Forschungs- und
-Entwicklungsaufwand zum steuerbaren Gewinn hinzuzurechnen. Die steuerpflichtige Person hat jederzeit das Recht, den noch nicht verrechneten Forschungs- und Entwicklungsaufwand sofort zum steuerbaren Reingewinn hinzuzurechnen. Im Umfang des hinzugerechneten Betrags ist eine versteuerte
-stille Reserve zu bilden.
+Forschungs- und Entwicklungsaufwand sowie die nach Art. 66a vorgenommenen Abzüge übersteigen. Am Ende des fünften Jahres seit der Einbringung sind der noch nicht verrechnete Forschungs- und Entwicklungsaufwand und die noch nicht verrechneten Abzüge nach Art. 66a zum steuerbaren Gewinn hinzuzurechnen. Die steuerpflichtige Person hat jederzeit das
+Recht, den noch nicht verrechneten Forschungs- und Entwicklungsaufwand
+und die nach Art. 66a vorgenommenen Abzüge sofort zum steuerbaren
+Reingewinn hinzuzurechnen. Im Umfang des hinzugerechneten Betrags ist
+eine versteuerte stille Reserve zu bilden. *
 3
 
 Im Übrigen gelten die vom Bundesrat gestützt auf Art. 24b Abs. 4 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und
 Gemeinden erlassenen Bestimmungen.
 4
 
+43
+
+641.100
 Art. 66
 1
 
+Kanton Schaffhausen
 Geschäftsmässig begründeter Aufwand
 
 Zum geschäftsmässig begründeten Aufwand gehören auch:
@@ -2127,6 +2165,11 @@ Zum geschäftsmässig begründeten Aufwand gehören auch:
 a) *
 b)
 c) *
+
+d)
+
+e) *
+f) *
 
 die eidgenössischen, kantonalen und kommunalen Steuern
 die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen
@@ -2136,17 +2179,6 @@ bis zu 20% des Reingewinnes an Bund, Kantone, Gemeinden und
 deren Anstalten und an andere juristische Personen mit Sitz in der
 Schweiz, die im Hinblick auf öffentliche oder gemeinnützige Zwecke
 von der Steuerpflicht befreit sind
-
-43
-
-641.100
-d)
-
-e) *
-f) *
-
-Kanton Schaffhausen
-
 die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf
 dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an
 die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften
@@ -2173,11 +2205,42 @@ Sind Sanktionen nach Abs. 2 lit. c und d von einer ausländischen Strafoder Verw
 a)
 b)
 
+44
+
 die Sanktion gegen den schweizerischen ordre public verstösst oder
 die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten
 
+Kanton Schaffhausen
+
+641.100
+
+Art. 66a * Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+Der Aufwand für Forschung und Entwicklung im Sinne von Art. 25a Abs. 2
+des Bundesgesetzes über die Harmonisierung der direkten Steuern der
+Kantone und Gemeinden, welcher der steuerpflichtigen Person direkt oder
+durch Dritte im Inland indirekt entstanden ist, wird auf Antrag um 25 Prozent
+über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zum Abzug zugelassen.
+1
+
+2
+
+Ein erhöhter Abzug ist zulässig auf:
+
+a)
+
+b)
+
+dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 Prozent dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen Person
+80 Prozent des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung
+
+Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so
+steht dem Auftragnehmer dafür kein Abzug zu.
+3
+
 Art. 67
 1
+
+Erfolgsneutrale Vorgänge
 
 Kein steuerbarer Gewinn entsteht durch:
 
@@ -2185,20 +2248,13 @@ a)
 b)
 c)
 
-44
-
-Erfolgsneutrale Vorgänge
-
 Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds
 perdu
 Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder
 einer Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässigen Aufwertungen vorgenommen werden
 Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung
 
-Kanton Schaffhausen
 Art. 68 *
-
-641.100
 
 Umstrukturierungen
 
@@ -2208,13 +2264,20 @@ Gewinnsteuer massgeblichen Werte übernommen werden:
 1
 
 a)
+
+bei der Umwandlung in eine Personenunternehmung oder in eine
+andere juristische Person
+
+45
+
+641.100
 b)
 
 c)
 d)
 
-bei der Umwandlung in eine Personenunternehmung oder in eine
-andere juristische Person
+Kanton Schaffhausen
+
 bei der Auf- oder Abspaltung einer juristischen Person, sofern ein
 oder mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach der Spaltung bestehenden juristischen Personen einen
 Betrieb oder Teilbetrieb weiterführen
@@ -2233,12 +2296,6 @@ Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft,
 Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleibt die Übertragung auf eine inländische Tochtergesellschaft nach Abs. 1 lit. d. *
 3
 
-45
-
-641.100
-
-Kanton Schaffhausen
-
 Werden im Fall einer Übertragung nach Abs. 3 während der nachfolgenden
 fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während
 dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen
@@ -2247,6 +2304,12 @@ begünstigte juristische Person kann in diesem Fall entsprechende, als
 Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der
 Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 4
+
+46
+
+Kanton Schaffhausen
+
+641.100
 
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden;
 ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
@@ -2279,19 +2342,17 @@ nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen
 Mehrwerts besteuert.
 1
 
-46
-
-Kanton Schaffhausen
-
-641.100
-
 Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten,
 Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach Art. 62 sowie die Verlegung des Sitzes
 oder der tatsächlichen Verwaltung ins Ausland. *
 2
 
+47
+
+641.100
 Art. 69
 
+Kanton Schaffhausen
 Abschreibungen
 
 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig,
@@ -2334,12 +2395,8 @@ Bisherige Rückstellungen werden dem steuerbaren Gewinn zugerechnet,
 soweit sie nicht mehr begründet sind.
 2
 
-47
-
-641.100
 Art. 71
 
-Kanton Schaffhausen
 Ersatzbeschaffungen
 
 Werden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt,
@@ -2348,6 +2405,12 @@ so können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter
 der Schweiz befinden. Vorbehalten bleibt die Besteuerung beim Ersatz von
 Liegenschaften durch Gegenstände des beweglichen Vermögens. *
 1
+
+48
+
+Kanton Schaffhausen
+
+641.100
 
 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue
 Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals oder mindestens 10 Prozent des Gewinns und der Reserven der anderen Gesellschaft ausmacht
@@ -2385,19 +2448,17 @@ Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der
 Gewinnsteuer für den Ertrag aus direktem Grundbesitz. *
 3
 
-48
-
-Kanton Schaffhausen
-
-641.100
-
 Art. 73a *
 Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens Fr. 20'000.00 betragen und ausschliesslich und
 unwiderruflich diesen Zwecken gewidmet sind.
 1
 
+49
+
+641.100
 Art. 74
 
+Kanton Schaffhausen
 Verluste
 
 Vom Reingewinn der Steuerperiode können Verluste aus sieben der Steuerperiode vorangegangenen Geschäftsjahren abgezogen werden, soweit sie
@@ -2410,20 +2471,24 @@ nicht mit Gewinnen verrechnet werden konnten.
 2
 
 Art. 74a * Entlastungsbegrenzung
-Die gesamte steuerliche Ermässigung nach Art. 65a Abs. 1 und 2 darf nicht
-höher sein als 70 Prozent des steuerbaren Gewinns vor Verlustverrechnung,
-wobei der Nettobeteiligungsertrag nach Art. 76 und 77 ausgeklammert wird,
-und vor Abzug der vorgenommenen Ermässigungen; es dürfen weder aus
-den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren. *
+Die gesamte steuerliche Ermässigung nach Art. 65a Abs. 1 und 2 und
+Art. 66a darf nicht höher sein als 70 Prozent des steuerbaren Gewinns vor
+Verlustverrechnung, wobei der Nettobeteiligungsertrag nach Art. 76 und 77
+ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen;
+es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten
+steuerlichen Ermässigung Verlustvorträge resultieren. *
 1
 
 Allfällige Abzugsüberschüsse gemäss Abs. 1 sind in folgender Reihenfolge
 zu kürzen:
 2
 
-1.
-2.
+1. *
+2. *
+3. *
 
+Zusätzlicher Abzug für Forschungs- und Entwicklungsaufwand
+(Art. 66a)
 Abschreibungen auf aufgedeckten stillen Reserven (Art. 238 Abs. 4)
 Ermässigung des Reingewinns aus Patenten und vergleichbaren
 Rechten (Art. 65a)
@@ -2435,18 +2500,18 @@ Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt: *
 1
 
 a)
-
-2.7 Prozent auf den ersten Fr. 5'000'000.00 des Reingewinns
-49
-
-641.100
 b)
 c)
 
-Kanton Schaffhausen
+50
 
+2.7 Prozent auf den ersten Fr. 5'000'000.00 des Reingewinns
 5.925 Prozent auf den weiteren Fr. 10'000'000.00 des Reingewinns
 Für Reingewinne über Fr. 15'000'000.00 beträgt der Steuersatz einheitlich 4.85 Prozent
+
+Kanton Schaffhausen
+
+641.100
 
 Der Steuersatz kann in besonderen Fällen auf Antrag im Zusammenhang
 mit ausländischen Beziehungen erhöht werden. *
@@ -2491,20 +2556,20 @@ a)
 b)
 c)
 
-50
-
 Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft geschäftsmässig begründeten Aufwand darstellen
 Aufwertungsgewinne auf Beteiligungen
 Gewinne aus Verkäufen von beherrschenden Beteiligungen an Immobiliengesellschaften mit Grundeigentum im Kanton
-
-Kanton Schaffhausen
-
-641.100
 
 Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung
 nur berücksichtigt, soweit auf der gleichen Beteiligung zu Lasten des steuerbaren Reingewinns (Art. 65 ff.) keine Abschreibung vorgenommen wird, die
 mit diesem Ertrag im Zusammenhang steht.
 3
+
+51
+
+641.100
+
+Kanton Schaffhausen
 
 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
 4
@@ -2516,7 +2581,7 @@ soweit der Veräusserungserlös die Gestehungskosten übersteigt
 wenn die veräusserte Beteiligung mindestens 10 Prozent des Grundoder Stammkapitals einer anderen Gesellschaft betrug oder einen
 Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven
 einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die Ermässigung für jeden folgenden
-Veräusserungsgewinn nur beansprucht werden, wenn die Beteiligungsrechte am Endes des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens Fr. 1'000'000.00 hatten
+Veräusserungsgewinn nur beansprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens Fr. 1'000'000.00 hatten
 
 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinnes oder zu
 einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt
@@ -2539,13 +2604,6 @@ Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im
 Sinne der Art. 28–32 BankG
 
 Art. 78–80a * …
-
-51
-
-641.100
-
-Kanton Schaffhausen
-
 1.3.2.2.3 Vereine, Stiftungen und übrige juristische Personen;
 kollektive Kapitalanlagen *
 Art. 81 *
@@ -2553,9 +2611,15 @@ Die Gewinnsteuer der Vereine, Stiftungen und übrigen juristischen Personen betr
 1
 
 a)
-b)
+52
 
 0% für die ersten Fr. 20'000.00
+
+Kanton Schaffhausen
+b)
+
+641.100
+
 2% für den Anteil des Reingewinns, der Fr. 20'000.00 übersteigt
 
 Die Gewinnsteuer der kollektiven Kapitalanlagen mit direktem Grundbesitz
@@ -2579,24 +2643,25 @@ a) *
 b) *
 c) *
 
-52
-
 bei Kapitalgesellschaften und Genossenschaften aus dem einbezahlten Aktien-, Grund- oder Stammkapital, dem Partizipationskapital,
 den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven. Steuerbar ist mindestens das einbezahlte Aktien-, Grundoder Stammkapital, einschliesslich des einbezahlten Partizipationskapitals
 bei Vereinen, Stiftungen und den übrigen juristischen Personen aus
 dem Reinvermögen, wie es nach den Bestimmungen für die natürlichen Personen berechnet wird
 bei den kollektiven Kapitalanlagen aus dem auf den direkten Grundbesitz entfallenden Anteil am Reinvermögen
 
-Kanton Schaffhausen
 Art. 83
-
-641.100
 
 Verdecktes Eigenkapital
 
 Zum steuerbaren Eigenkapital von Kapitalgesellschaften oder Genossenschaften gehört zusätzlich jener Teil des Fremdkapitals, der von ihren Gesellschaftern oder Genossenschaftern oder diesen nahestehenden Personen zur Verfügung gestellt worden ist, dem wirtschaftlich die Bedeutung von
 Eigenkapital zukommt. Das Fremdkapital darf höchstens 85% des Verkehrswertes der Aktiven ausmachen.
 1
+
+53
+
+641.100
+
+Kanton Schaffhausen
 
 1.3.3.1.2 Steuerberechnung
 Art. 84 *
@@ -2628,14 +2693,8 @@ durch Verluste um die Hälfte aufgezehrt ist, so ist statt der Minimalsteuer die
 ordentliche Steuer für juristische Personen zu erheben. *
 4
 
-53
-
-641.100
 Art. 86
 1
-
-Kanton Schaffhausen
-Ausnahmen
 
 Von der Minimalsteuer auf Grundstücken sind ausgenommen:
 
@@ -2644,6 +2703,10 @@ b) *
 c)
 d)
 
+54
+
+Ausnahmen
+
 neugegründete juristische Personen im Gründungsjahr und in den folgenden drei Steuerjahren, wenn sie nicht aus Umwandlungen hervorgegangen sind
 Juristische Personen, welche die Voraussetzungen für die Bundeshilfe gemäss Art. 33 des Wohnraumförderungsgesetzes oder Art. 51
 und 52 des Wohnbau- und Eigentumsförderungsgesetzes erfüllen
@@ -2651,6 +2714,10 @@ Vereine, Stiftungen und die übrigen juristischen Personen, die kein
 nach kaufmännischer Art geführtes Gewerbe betreiben
 juristische Personen für Grundstücke, auf denen sie zur Hauptsache
 ihren Betrieb führen
+
+Kanton Schaffhausen
+
+641.100
 
 1.3.3.3 Mindeststeuer
 Art. 87
@@ -2687,14 +2754,9 @@ sowie bei Abschluss der Liquidation.
 
 4
 
-54
-
 Anwendbar sind die am Ende der Steuerperiode geltenden Steuerfüsse.
 
-Kanton Schaffhausen
 Art. 89
-
-641.100
 
 Bemessung des Reingewinns
 
@@ -2708,6 +2770,12 @@ durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. *
 
 Bei einem unter- oder überjährigen Geschäftsabschluss werden für die Bestimmung des Gewinnsteuersatzes nur die ordentlichen Gewinne auf 12 Monate umgerechnet.
 2
+
+55
+
+641.100
+
+Kanton Schaffhausen
 
 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, so
 werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven zusammen mit dem Reingewinn des letzten Geschäftsjahres besteuert.
@@ -2740,32 +2808,24 @@ im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen f
 vereinfachten Abrechnungsverfahren nach Art. 39b unterstehen.
 1
 
-55
-
-641.100
-
-Kanton Schaffhausen
-
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 2
 
 Art. 92
+1
+
+56
 
 Steuerbare Leistungen
 
-1
-
 Die Quellensteuer wird von den Bruttoeinkünften berechnet.
 
+Kanton Schaffhausen
 2
 
 Steuerbar sind: *
 
 a)
-
-b)
-c)
-3
 
 die Einkommen aus unselbständiger Erwerbstätigkeit nach Art. 91
 Abs. 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber
@@ -2773,6 +2833,12 @@ getragenen Kosten der berufsorientierten Aus- und Weiterbildung
 nach Art. 18 Abs. 2
 die Ersatzeinkünfte und
 die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung
+
+b)
+c)
+3
+
+641.100
 
 …*
 
@@ -2803,12 +2869,6 @@ Bei der Berechnung des Abzugs werden Pauschalen für Berufskosten
 Abzüge für Familienlasten (Art. 37) berücksichtigt. Die kantonale Steuerverwaltung veröffentlicht die einzelnen Pauschalen. *
 1
 
-56
-
-Kanton Schaffhausen
-
-641.100
-
 Der Abzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden
 Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihr Gesamteinkommen (Art. 10 Abs. 1), die Pauschalen und Abzüge nach Abs. 1
 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten (Art. 35 Abs. 1 lit. h)
@@ -2818,6 +2878,12 @@ berücksichtigen. *
 3–4
 
 …*
+
+57
+
+641.100
+
+Kanton Schaffhausen
 
 Art. 94a * Pflichten des Schuldners oder der Schuldnerin der steuerbaren
 Leistung
@@ -2862,12 +2928,6 @@ b)
 ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten, im Bundesrecht festgelegten Betrag erreicht oder übersteigt oder
 sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen
 
-57
-
-641.100
-
-Kanton Schaffhausen
-
 Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer
 Person nach Abs. 1 in rechtlich und tatsächlich ungetrennter Ehe lebt.
 2
@@ -2878,7 +2938,12 @@ Personen mit Vermögen und Einkünften nach Abs. 1 lit. b müssen das Formular f
 Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.
 4
 
+58
+
+Kanton Schaffhausen
 5
+
+641.100
 
 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 
@@ -2905,13 +2970,7 @@ Nachträglich werden keine zusätzlichen Abzüge gewährt.
 
 5
 
-58
-
 Art. 95 Abs. 4 und 5 sind anwendbar.
-
-Kanton Schaffhausen
-
-641.100
 
 1.4.2 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder
 Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder
@@ -2924,6 +2983,12 @@ Im Ausland wohnhafte Grenzgänger und Grenzgängerinnen, Wochenaufenthalter und 
 unselbständiger Erwerbstätigkeit der Quellensteuer nach den Art. 92 und 93.
 Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Art. 39b unterstehen.
 1
+
+59
+
+641.100
+
+Kanton Schaffhausen
 
 Ebenfalls der Quellensteuer nach den Art. 92 und 93 unterliegen im Ausland wohnhafte Arbeitnehmer und Arbeitnehmerinnen, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder
 bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber oder einer Arbeitgeberin mit Sitz oder Betriebsstätte in der
@@ -2958,12 +3023,6 @@ bei Tageseinkünften von Fr. 201.00 bis Fr. 1'000.00: 12.4%
 bei Tageseinkünften von Fr. 1'001.00 bis Fr. 3'000.00: 15.0%
 bei Tageseinkünften über Fr. 3'000.00: 17.0%
 
-59
-
-641.100
-
-Kanton Schaffhausen
-
 Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen
 und Nebenbezüge, nach Abzug der Gewinnungskosten. Diese betragen:
 3
@@ -2977,7 +3036,12 @@ b)
 Die mit der Organisation der Darbietung im Kanton beauftragten Veranstalterinnen und Veranstalter sind für die Steuer solidarisch haftbar.
 4
 
+60
+
+Kanton Schaffhausen
 Art. 99
+
+641.100
 
 Verwaltungsräte und Verwaltungsrätinnen *
 
@@ -3017,12 +3081,6 @@ Arbeitgeberin oder einer Vorsorgeeinrichtung mit Sitz im Kanton erhalten,
 sind für diese Leistungen steuerpflichtig.
 1
 
-60
-
-Kanton Schaffhausen
-
-641.100
-
 Die Steuer beträgt bei Renten 10% und bei Kapitalleistungen 7% der Bruttoeinkünfte.
 2
 
@@ -3031,6 +3089,12 @@ Im Ausland wohnhafte Empfänger und Empfängerinnen von Leistungen
 aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder
 Betriebsstätte im Kanton sind hierfür steuerpflichtig.
 1
+
+61
+
+641.100
+
+Kanton Schaffhausen
 
 Die Steuer beträgt bei Renten 10% und bei Kapitalleistungen 7% der Bruttoeinkünfte.
 2
@@ -3057,12 +3121,8 @@ Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlage
 Bei Zweiverdienerehepaaren kann auf Antrag eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Ehegatten gewährt werden.
 2
 
-61
-
-641.100
 Art. 106–106a *
 
-Kanton Schaffhausen
 …
 
 Art. 106b * Nachträgliche ordentliche Veranlagung auf Antrag
@@ -3071,12 +3131,19 @@ Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nach
 1
 
 a)
+
+62
+
+der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der
+Einkünfte des Ehegatten, in der Schweiz steuerbar ist
+
+Kanton Schaffhausen
 b)
 c)
 2
 
-der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der
-Einkünfte des Ehegatten, in der Schweiz steuerbar ist
+641.100
+
 ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist oder
 eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind
 
@@ -3097,8 +3164,6 @@ b)
 c)
 d)
 
-62
-
 bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen
 und Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen
 Person einzufordern
@@ -3108,10 +3173,6 @@ die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern,
 mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren
 die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; der Arbeitgeber oder die Arbeitgeberin schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil
 von einer ausländischen Konzerngesellschaft ausgerichtet wird
-
-Kanton Schaffhausen
-
-641.100
 
 Der Schuldner oder die Schuldnerin der steuerbaren Leistung haftet für die
 Entrichtung der Quellensteuer.
@@ -3124,6 +3185,12 @@ fest.
 Für Kapitalleistungen beträgt die Bezugsprovision 1% des gesamten Quellensteuerbetrags, jedoch höchstens Fr. 50.00 pro Kapitalleistung für die
 Quellensteuer von Bund, Kanton und Einwohner- und Kirchgemeinde.
 4
+
+63
+
+641.100
+
+Kanton Schaffhausen
 
 Art. 107–109 * …
 1.4.3 Örtliche Zuständigkeit und interkantonales Verhältnis *
@@ -3156,12 +3223,7 @@ Der Schuldner oder die Schuldnerin der steuerbaren Leistung überweist
 die Quellensteuer an den nach Abs. 1 zuständigen Kanton.
 3
 
-63
-
-641.100
 4
-
-Kanton Schaffhausen
 
 Für die nachträgliche ordentliche Veranlagung ist zuständig:
 
@@ -3170,12 +3232,18 @@ a)
 b)
 c)
 
+64
+
 für Arbeitnehmer und Arbeitnehmerinnen nach Abs. 1 lit. a: der
 Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht ihren steuerrechtlichen Wohnsitz oder Aufenthalt hatte
 für Personen nach Abs. 1 lit. b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war
 für Arbeitnehmer und Arbeitnehmerinnen nach Abs. 2: der Kanton, in
 dem die steuerpflichtige Person am Ende der Steuerperiode oder der
 Steuerpflicht Wochenaufenthalt hatte
+
+Kanton Schaffhausen
+
+641.100
 
 Der nach Abs. 4 zuständige Kanton hat Anspruch auf allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel bezogene Steuern werden dem Arbeitnehmer oder der Arbeitnehmerin zurückerstattet, zu wenig bezogene Steuern nachgefordert.
 5
@@ -3212,9 +3280,6 @@ Steuerpflicht befreit sind
 Die Besteuerung durch die Grundstückgewinnsteuer schliesst die Besteuerung der gleichen Gewinne mit der Einkommens- oder Gewinnsteuer aus.
 3
 
-64
-
-Kanton Schaffhausen
 Art. 111
 1
 
@@ -3224,12 +3289,17 @@ Handänderungen an Grundstücken sind gleichgestellt:
 
 a)
 b)
+
+Überführungen von Privatvermögen in das Geschäftsvermögen
+Rechtsgeschäfte, die bezüglich der Verfügungsgewalt über Grundstücke tatsächlich und wirtschaftlich wie Handänderungen wirken
+
+65
+
+641.100
 c)
 
 d) *
 
-Überführungen von Privatvermögen in das Geschäftsvermögen
-Rechtsgeschäfte, die bezüglich der Verfügungsgewalt über Grundstücke tatsächlich und wirtschaftlich wie Handänderungen wirken
 Belastungen von Grundstücken mit privatrechtlichen Dienstbarkeiten
 oder öffentlich-rechtlichen Eigentumsbeschränkungen, sofern diese
 die unbeschränkte Bewirtschaftung oder Veräusserung der Grundstücke dauernd und wesentlich beeinträchtigen und die Belastung gegen Entgelt erfolgt; wird jedoch die Belastung nur für beschränkte
@@ -3240,17 +3310,13 @@ Empfängerin der Einkommens- oder Gewinnsteuer
 Art. 112
 1
 
-641.100
+Kanton Schaffhausen
 
 Veräusserung mit Steueraufschub
 
 Die Besteuerung wird aufgeschoben bei Eigentumswechsel zufolge:
 
 a)
-b)
-c)
-
-d)
 
 Rechtsgeschäften unter Verheirateten, auch wenn sie der gegenseitigen Abfindung im Ehescheidungs- oder Ehetrennungsprozess dienen
 Schenkung, Erbgang (Erbfolge, Erbteilung, Vermächtnis) oder Erbvorbezug
@@ -3258,6 +3324,11 @@ Landumlegungen zwecks Güterzusammenlegung, Quartierplanung,
 Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie
 bei Landumlegungen im Enteignungsverfahren oder drohender Enteignung
 Fusionen und Teilungen von Vorsorgeeinrichtungen
+
+b)
+c)
+
+d)
 
 Art. 113
 
@@ -3269,24 +3340,23 @@ oder nach der Veräusserung zur Beschaffung einer gleichgenutzten Ersatzliegensc
 
 a) *
 b) *
+c) *
+
+1a
+
+66
+
+…*
 
 Rechtsgeschäften zur Verbesserung der landwirtschaftlichen
 Betriebsgrundlagen (Landgut)
 Veräusserung einer dauernd und ausschliesslich selbstgenutzten
 Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung)
-
-65
-
-641.100
-c) *
-
-1a
+Veräusserung eines betriebsnotwendigen Grundstücks durch eine juristische Person, die gemäss Art. 62 Abs. 1 lit. d–g von der Steuerpflicht befreit ist
 
 Kanton Schaffhausen
 
-Veräusserung eines betriebsnotwendigen Grundstücks durch eine juristische Person, die gemäss Art. 62 Abs. 1 lit. d–g von der Steuerpflicht befreit ist
-
-…*
+641.100
 
 Bei Veräusserung eines Grundstückes, bei dessen Erwerb oder für dessen
 Verbesserung ein Steueraufschub gemäss Abs. 1 oder einer entsprechenden Bestimmung eines anderen Kantons gewährt wurde, ist der wiederangelegte Gewinn von den Anlagekosten abzurechnen. *
@@ -3326,12 +3396,7 @@ Grundstückgewinn ist der Betrag, um welchen der Erlös die Anlagekosten
 (Erwerbspreis und Aufwendungen) übersteigt.
 1
 
-66
-
-Kanton Schaffhausen
 Art. 116
-
-641.100
 
 Erlös
 
@@ -3343,6 +3408,12 @@ als Erbvorbezug, ohne dass die Voraussetzungen für einen Steueraufschub
 nach Art. 112 gegeben sind, mindert dies den Erlös nicht. Wird kein Kaufpreis festgelegt oder liegt ein Tausch vor, gilt der Verkehrswert im Zeitpunkt
 der Veräusserung als Erlös.
 1
+
+67
+
+641.100
+
+Kanton Schaffhausen
 
 Für Grundstücke, welche vom Privatvermögen ins eigene Geschäftsvermögen überführt werden, gilt als Erlös der Wert, zu dem sie im Unternehmen
 aktiviert werden, jedoch höchstens der Verkehrswert.
@@ -3378,25 +3449,27 @@ Wertverhältnis im Zeitpunkt des Erwerbes anteilsmässig anzurechnen.
 Erwerbspreise, die anlässlich von Steueraufschub begründenden Tatbeständen im Sinne von Art. 112 bezahlt worden sind, sind unbeachtlich.
 5
 
-67
-
-641.100
 Art. 118
 1
-
-Kanton Schaffhausen
-Aufwendungen
 
 Als Aufwendungen sind anrechenbar: *
 
 a)
 b)
 
-c)
+68
+
+Aufwendungen
 
 die mit dem Erwerb und der Veräusserung unmittelbar zusammenhängenden Kosten, wie Grundbuchgebühren und Auslagen für Provisionen und Vermittlungsgebühren in üblicher Höhe
 nachgewiesene Ausgaben, die zur Wertvermehrung beigetragen haben, insbesondere für Neu- und Umbauten, Meliorationen und andere dauernde Verbesserungen des Grundstückes, nach Abzug allfälliger Versicherungsleistungen und Beiträge von Bund, Kanton oder
 Gemeinde
+
+Kanton Schaffhausen
+c)
+
+641.100
+
 Der geleistete Mehrwertausgleich für Planungsvorteile und Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Kanalisations- oder Perimeterbeiträge
 
 Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen. Wird als Erwerbspreis der vor zehn Jahren geltende Steuerwert
@@ -3432,12 +3505,6 @@ Das Datum des Erwerbs eines Grundstückes, welches im Rahmen eines
 steueraufschubbegründenden Sachverhaltes im Sinne von Art. 112 erworben worden ist, ist unbeachtlich.
 3
 
-68
-
-Kanton Schaffhausen
-
-641.100
-
 Ist das Grundstück unter Inanspruchnahme des Ersatzbeschaffungsprivilegs (Art. 113 oder nach ausserkantonalem Recht) erworben worden, wird
 die Besitzesdauer um die in der Verfügung festgehaltene Besitzesdauer verlängert.
 4
@@ -3451,6 +3518,12 @@ Die einfache Grundstückgewinnsteuer (100%) beträgt:
 
 a)
 b)
+
+2%: von den ersten Fr. 2'000.00
+4%: von den weiteren Fr. 2'000.00
+69
+
+641.100
 c)
 d)
 e)
@@ -3461,8 +3534,8 @@ i)
 j)
 k)
 
-2%: von den ersten Fr. 2'000.00
-4%: von den weiteren Fr. 2'000.00
+Kanton Schaffhausen
+
 6%: von den weiteren Fr. 2'000.00
 8%: von den weiteren Fr. 2'000.00
 10%: von den weiteren Fr. 7'000.00
@@ -3507,14 +3580,6 @@ a)
 b)
 c)
 d)
-
-6 Jahren um 5%
-7 Jahren um 10%
-8 Jahren um 15%
-9 Jahren um 20%
-69
-
-641.100
 e)
 f)
 g)
@@ -3524,8 +3589,12 @@ j)
 k)
 l)
 
-Kanton Schaffhausen
+70
 
+6 Jahren um 5%
+7 Jahren um 10%
+8 Jahren um 15%
+9 Jahren um 20%
 10 Jahren um 25%
 11 Jahren um 30%
 12 Jahren um 35%
@@ -3534,6 +3603,10 @@ Kanton Schaffhausen
 15 Jahren um 50%
 16 Jahren um 55%
 17 Jahren um 60%
+
+Kanton Schaffhausen
+
+641.100
 
 Für die Grundstückgewinne, die auf formeller oder materieller Enteignung
 oder freiwilliger Veräusserung wegen offensichtlich drohender Enteignung
@@ -3575,12 +3648,6 @@ Allgemeines
 Die Durchführung dieses Gesetzes obliegt, soweit nicht besondere Behörden bezeichnet sind, der kantonalen Steuerverwaltung.
 1
 
-70
-
-Kanton Schaffhausen
-
-641.100
-
 Der Kantonsrat regelt die Organisation des Steuerwesens auf dem Dekretsweg und er bezeichnet die besonderen Behörden gemäss Abs. 1. *
 2
 
@@ -3591,8 +3658,12 @@ Aufsichtsbehörden
 Die kantonale Steuerverwaltung steht unter der Aufsicht des Finanzdepartements.
 1
 
+71
+
+641.100
 Art. 124
 
+Kanton Schaffhausen
 Aufsichtsbeschwerde
 
 Gegen pflichtwidrige Amtsführung, Rechtsverweigerung oder Rechtsverzögerung kann innert 30 Tagen nach Entdeckung des Grundes Beschwerde
@@ -3637,12 +3708,6 @@ Der Ausstandsgrund kann von allen am Verfahren Beteiligten angerufen
 werden.
 2
 
-71
-
-641.100
-
-Kanton Schaffhausen
-
 Über ein streitiges Ausstandsbegehren entscheidet bei Beamteten oder
 Angestellten deren vorgesetzte Behörde, bei Mitgliedern einer Kollegialbehörde diese Behörde.
 3
@@ -3651,7 +3716,12 @@ Die in Abs. 1 umschriebene Ausstandsverpflichtung gilt sinngemäss auch
 für Sachverständige.
 4
 
+72
+
+Kanton Schaffhausen
 Art. 127
+
+641.100
 
 Geheimhaltungspflicht
 
@@ -3667,6 +3737,18 @@ kantonale Steuerverwaltung dazu zu ermächtigen, soweit ein öffentliches Intere
 Abs. 1, soweit die Verwendung von Steuerfaktoren zur Begründung rechtsmittelfähiger Entscheide nicht unabdingbar ist.
 2
 
+Art. 127a * Meldung an Sozialhilfebehörden und Auskunftserteilung an Stipendienbehörden
+Die kantonale Steuerverwaltung kann den zuständigen Sozialhilfebehörden
+Fälle melden, bei denen Verdacht auf einen ungerechtfertigten Bezug von
+Sozialhilfeleistungen besteht.
+1
+
+Sie kann den Stipendienbehörden von Kantonen, die der Interkantonalen
+Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen vom 18. Juni
+2009 beigetreten sind, auf deren Gesuch Auskunft über das steuerpflichtige
+Einkommen und das steuerpflichtige Vermögen (einschliesslich deren Zusammensetzung) jedes Elternteils erteilen, der sich im Verfahren zur Festsetzung des Stipendienanspruchs seines Kindes weigert, diese Angaben offenzulegen.
+2
+
 Art. 128
 
 Amtshilfe unter Steuerbehörden
@@ -3679,8 +3761,12 @@ Wohnsitz oder Sitz im Kanton aufgrund der Steuererklärung auch in einem
 andern Kanton steuerpflichtig, gibt die Steuerbehörde des Kantons Schaffhausen der Steuerbehörde des andern Kantons Kenntnis von der Veranlagung durch Zustellung der Steuerausscheidung. *
 1
 
+73
+
+641.100
 Art. 129
 
+Kanton Schaffhausen
 Amtshilfe anderer Behörden
 
 Die Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte erteilen den Steuerbehörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Verlangen aus ihren Akten kostenlos Auskunft und geben ihnen
@@ -3688,12 +3774,6 @@ die Daten weiter, die für die Durchführung dieses Gesetzes erforderlich sind.
 Sie können die Steuerbehörden von sich aus darauf aufmerksam machen,
 wenn sie vermuten, dass eine Veranlagung unvollständig ist. *
 1
-
-72
-
-Kanton Schaffhausen
-
-641.100
 
 Der Regierungsrat kann Verwaltungsbehörden des Kantons und der
 Gemeinden verpflichten, den Steuerbehörden von sich aus bestimmte, von
@@ -3723,10 +3803,16 @@ b)
 c)
 d)
 
+74
+
 die Personalien
 Angaben über den Zivilstand, den Wohn- und Aufenthaltsort, die Aufenthaltsbewilligung und die Erwerbstätigkeit
 Rechtsgeschäfte
 Leistungen eines Gemeinwesens
+
+Kanton Schaffhausen
+
+641.100
 
 1.6.2.2 Verfahrensrechtliche Stellung der Verheirateten
 Art. 131
@@ -3737,12 +3823,6 @@ die nach diesem Gesetz dem steuerpflichtigen Teil zukommenden Verfahrensrechte u
 Verheiratete unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von einem der beiden unterzeichnet, so wird dem Nichtunterzeichnenden eine Frist eingeräumt. Nach deren unbenutztem Ablauf wird
 die vertragliche Vertretung unter Verheirateten angenommen.
 2
-
-73
-
-641.100
-
-Kanton Schaffhausen
 
 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn
 eine der beiden Personen innert Frist handelt.
@@ -3776,8 +3856,12 @@ Beweisabnahme
 Die von der steuerpflichtigen Person angebotenen Beweise müssen abgenommen werden, soweit sie geeignet sind, die für die Veranlagung erheblichen Tatsachen festzustellen.
 1
 
+75
+
+641.100
 Art. 134
 
+Kanton Schaffhausen
 Eröffnung
 
 Verfügungen und Entscheide werden den Steuerpflichtigen schriftlich eröffnet und müssen eine Rechtsmittelbelehrung enthalten.
@@ -3789,12 +3873,7 @@ Verfügung oder ein Entscheid rechtswirksam durch Publikation im Amtsblatt
 für den Kanton Schaffhausen eröffnet werden.
 2
 
-74
-
-Kanton Schaffhausen
 Art. 135
-
-641.100
 
 Vertragliche Vertretung
 
@@ -3827,7 +3906,13 @@ Gründe vorliegen und das Erstreckungsgesuch innert der Frist gestellt worden is
 
 3
 
+76
+
 Bezüglich Gerichtsferien gilt Art. 39 Abs. 2 VRG. *
+
+Kanton Schaffhausen
+
+641.100
 
 1.6.2.5 Verjährung
 Art. 138
@@ -3845,18 +3930,12 @@ Die Verjährung beginnt nicht oder steht still:
 a)
 b)
 c)
+3
 
 während eines Einsprache-, Rekurs- oder Revisionsverfahrens
 solange die Steuerforderung sichergestellt oder gestundet ist
 solange weder die steuerpflichtige noch die mithaftende Person in
 der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt haben
-
-75
-
-641.100
-3
-
-Kanton Schaffhausen
 
 Die Verjährung beginnt neu mit:
 
@@ -3897,6 +3976,12 @@ Eingaben der Steuerpflichtigen an die Steuerbehörden können elektronisch
 erfolgen.
 1
 
+77
+
+641.100
+
+Kanton Schaffhausen
+
 Bei elektronischen Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, kann die steuerpflichtige Person anstelle der Unterzeichnung
 ihre Angaben elektronisch bestätigen.
 2
@@ -3909,12 +3994,6 @@ Die kantonale Steuerverwaltung speichert elektronische Eingaben auf einem vom Ka
 
 Der Regierungsrat erlässt die erforderlichen Bestimmungen, um die Authentizität und Integrität der übermittelten Daten sicherzustellen.
 5
-
-76
-
-Kanton Schaffhausen
-
-641.100
 
 1.6.3 Veranlagung im ordentlichen Verfahren
 1.6.3.1 Vorbereitung der Veranlagung
@@ -3938,17 +4017,17 @@ für eine vollständige und richtige Besteuerung massgebenden tatsächlichen
 und rechtlichen Verhältnisse fest.
 2
 
+78
+
+Kanton Schaffhausen
+
+641.100
+
 Sie können insbesondere Sachverständige beiziehen, Augenscheine
 durchführen und Geschäftsbücher und Belege an Ort und Stelle einsehen.
 Die sich daraus ergebenden Kosten können ganz oder teilweise den Steuerpflichtigen oder jeder andern zur Auskunft verpflichteten Person auferlegt
 werden, die diese durch eine schuldhafte Verletzung von Verfahrenspflichten verursacht haben.
 3
-
-77
-
-641.100
-
-Kanton Schaffhausen
 
 1.6.3.2.2 Pflichten der Steuerpflichtigen
 Art. 142
@@ -3989,21 +4068,20 @@ Lohnausweise über alle Einkünfte aus unselbständiger Erwerbstätigkeit
 Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen Organs einer juristischen Person
 Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden
 
+79
+
+641.100
+
+Kanton Schaffhausen
+
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit
 und juristische Personen müssen der Steuererklärung beilegen: *
 2
 
 a)
-
-78
-
-die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
-
-Kanton Schaffhausen
 b)
 
-641.100
-
+die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
 bei vereinfachter Buchführung nach Art. 957 Abs. 2 des Obligationenrechts: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode
 
 Zudem haben die Kapitalgesellschaften und Genossenschaften das ihrer
@@ -4035,6 +4113,12 @@ Art. 144a * Notwendige Vertretung
 Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter oder eine Vertreterin in der Schweiz bezeichnet.
 1
 
+80
+
+Kanton Schaffhausen
+
+641.100
+
 1.6.3.2.3 Bescheinigungspflicht Dritter
 Art. 145
 Gegenüber der steuerpflichtigen Person sind zur Ausstellung schriftlicher
@@ -4042,22 +4126,19 @@ Bescheinigungen verpflichtet:
 1
 
 a)
-
-Arbeitgeber bzw. Arbeitgeberinnen über ihre Leistungen an Arbeitnehmer bzw. Arbeitnehmerinnen
-79
-
-641.100
 b)
-c)
+c) *
+
 d)
 e)
 
-Kanton Schaffhausen
-
+Arbeitgeber bzw. Arbeitgeberinnen über ihre Leistungen an Arbeitnehmer bzw. Arbeitnehmerinnen
 Gläubiger bzw. Gläubigerinnen und Schuldner bzw. Schuldnerinnen
 über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen
-Versicherungsinstitute über den Rückkaufswert von Versicherungen
-und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen
+Versicherer über den Rückkaufswert von Versicherungen und über
+die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen; bei Leibrentenversicherungen, die dem VVG unterstehen, müssen sie zusätzlich das Abschlussjahr, die Höhe der garantierten Leibrente, den gesamten steuerbaren Ertragsanteil nach
+Art. 24 Abs. 3 sowie die Überschussleistungen und den Ertragsanteil
+aus diesen Leistungen nach Art. 24 Abs. 3 lit. b ausweisen
 Personen, die Vermögen des Steuerpflichtigen in Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und dessen Erträgnisse
 Personen, die mit der steuerpflichtigen Person Geschäfte tätigen
 oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen
@@ -4073,17 +4154,17 @@ steuerpflichtigen Person Auskunft erteilen, insbesondere über deren Anteile,
 Ansprüche und Bezüge.
 1
 
+81
+
+641.100
+
+Kanton Schaffhausen
+
 Die Erbberechtigten, die Willensvollstrecker bzw. Willensvollstreckerinnen
 und die gesetzlichen Vertreter bzw. Vertreterinnen der Erbberechtigten sowie Dritte, die Vermögen des Erblassers bzw. der Erblasserin verwalten
 oder verwahren oder gegen die sich zum Nachlass gehörige Rechte und Ansprüche richten, sind in gleicher Weise wie die Steuerpflichtigen verpflichtet,
 über alle ihnen bekannten Verhältnisse, die für die Feststellung des Einkommens und des Vermögens des Erblassers bzw. der Erblasserin von Bedeutung sind, wahrheitsgemäss Auskunft zu erteilen.
 2
-
-80
-
-Kanton Schaffhausen
-
-641.100
 
 1.6.3.2.5 Meldepflicht Dritter
 Art. 147
@@ -4126,17 +4207,19 @@ Die Steuerbehörde prüft die Steuererklärung und nimmt die erforderlichen
 Untersuchungen vor.
 1
 
+82
+
+Kanton Schaffhausen
+
+641.100
+
 Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten
 nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die Steuerbehörde die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen
 Person berücksichtigen.
 2
 
-81
-
-641.100
 Art. 149
 
-Kanton Schaffhausen
 Eröffnung
 
 Die Steuerbehörde setzt die Steuerfaktoren und den Steuertarif fest. Steuerfaktoren sind das steuerbare Einkommen und Vermögen, der steuerbare
@@ -4169,8 +4252,12 @@ die steuerpflichtige Person nur wegen offensichtlicher Unrichtigkeit anfechten. 
 
 …*
 
+83
+
+641.100
 Art. 151
 
+Kanton Schaffhausen
 Fristen
 
 Die Frist beginnt mit dem auf die Eröffnung der Schlussrechnung folgenden
@@ -4184,12 +4271,6 @@ ohne Verzug der zuständigen Steuerbehörde. Die Frist zur Einreichung der
 Einsprache gilt als eingehalten, wenn diese am letzten Tag der Frist bei der
 unzuständigen Amtsstelle oder der Post übergeben wurde.
 2
-
-82
-
-Kanton Schaffhausen
-
-641.100
 
 Auf verspätete Einsprachen wird nur eingetreten, wenn die steuerpflichtige
 Person nachweist, dass sie durch Militär- oder Zivildienst, Krankheit,
@@ -4228,7 +4309,12 @@ Kommt keine Einigung zustande, wird die Einsprache durch die kantonale
 Steuerkommission entschieden. *
 3
 
+84
+
+Kanton Schaffhausen
 Art. 155
+
+641.100
 
 Kantonale Steuerkommission
 
@@ -4240,12 +4326,6 @@ Steuerkommission zieht einen Sekretär oder eine Sekretärin zur Protokollführu
 
 Die kantonale Steuerkommission entscheidet über die Einsprachen der natürlichen und juristischen Personen.
 2
-
-83
-
-641.100
-
-Kanton Schaffhausen
 
 Art. 156 * Kosten
 1
@@ -4274,6 +4354,12 @@ beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladr
 Stelle der im ordentlichen Verfahren zu veranlagenden Steuer auf dem Erwerbseinkommen. Art. 151 Abs. 3 gilt sinngemäss.
 2
 
+85
+
+641.100
+
+Kanton Schaffhausen
+
 Art. 158 * Verfügung
 Die steuerpflichtige Person kann von der kantonalen Steuerverwaltung bis
 am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine
@@ -4292,12 +4378,6 @@ Der Schuldner oder die Schuldnerin der steuerbaren Leistung kann von der
 kantonalen Steuerverwaltung bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der
 Steuerpflicht verlangen.
 2
-
-84
-
-Kanton Schaffhausen
-
-641.100
 
 Er oder sie bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben.
 3
@@ -4326,6 +4406,12 @@ Gegen eine Verfügung über die Quellensteuer kann die betroffene Person
 Einsprache nach Art. 150 erheben.
 1
 
+86
+
+Kanton Schaffhausen
+
+641.100
+
 1.6.5 Rekursverfahren
 Art. 161
 
@@ -4348,12 +4434,9 @@ des vorangegangenen Verfahrens gerügt werden.
 4
 
 Für die Fristenregelung gilt Art. 151 sinngemäss.
-85
 
-641.100
 Art. 162
 
-Kanton Schaffhausen
 Entscheid
 
 Das Obergericht entscheidet gestützt auf das Ergebnis seiner Untersuchungen. Es kann die Veranlagung auch zum Nachteil der steuerpflichtigen
@@ -4383,17 +4466,16 @@ Die Kosten können dem obsiegenden Rekurrenten auferlegt werden, wenn
 dieser die ihm nach den Vorschriften über das Veranlagungsverfahren obliegenden Pflichten nicht erfüllt oder durch trölerisches Verhalten zu Weitläufigkeiten Anlass gegeben hat.
 4
 
+87
+
+641.100
+
+Kanton Schaffhausen
+
 Wenn die Steuerbehörde die Kosten zu tragen hat, so wird keine Staatsgebühr verrechnet.
 5
 
 Art. 164 * …
-
-86
-
-Kanton Schaffhausen
-
-641.100
-
 1.6.6 Änderung rechtskräftiger Verfügungen und Entscheide
 1.6.6.1 Revision
 Art. 165
@@ -4431,19 +4513,18 @@ Frist
 Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes, spätestens aber innert zehn Jahren nach Eröffnung der Verfügung oder des Entscheides eingereicht werden.
 1
 
+88
+
+Kanton Schaffhausen
 Art. 167
+
+641.100
 
 Verfahren und Entscheid
 
 Für die Behandlung des Revisionsbegehrens ist die Behörde zuständig,
 welche die frühere Verfügung oder den früheren Entscheid erlassen hat.
 1
-
-87
-
-641.100
-
-Kanton Schaffhausen
 
 Ist ein Revisionsgrund gegeben, so hebt die Behörde ihre frühere Verfügung oder ihren früheren Entscheid auf und verfügt oder entscheidet von
 neuem.
@@ -4482,13 +4563,12 @@ genau angegeben und haben die Steuerbehörden die Bewertung anerkannt,
 so kann keine Nachsteuer erhoben werden, selbst wenn die Bewertung ungenügend war.
 2
 
-88
-
-Kanton Schaffhausen
-Art. 170
+89
 
 641.100
+Art. 170
 
+Kanton Schaffhausen
 Verwirkung
 
 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach
@@ -4532,15 +4612,15 @@ a)
 b)
 c)
 
+90
+
 die Hinterziehung keiner Steuerbehörde bekannt ist
 sie die Verwaltung bei der Feststellung der hinterzogenen Vermögens- und Einkommenselemente vorbehaltlos unterstützen und
 sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemühen
 
-89
+Kanton Schaffhausen
 
 641.100
-
-Kanton Schaffhausen
 
 Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen
 Steuerperioden nach den Vorschriften über die ordentliche Veranlagung berechnet und samt Verzugszins nachgefordert.
@@ -4591,9 +4671,9 @@ Schlussrechnung
 Der steuerpflichtigen Person wird die Schlussrechnung in Form der endgültigen Veranlagung zugestellt.
 1
 
-90
+91
 
-Kanton Schaffhausen
+641.100
 2
 
 Gegen die Schlussrechnung kann Einsprache erhoben werden.
@@ -4601,7 +4681,7 @@ Gegen die Schlussrechnung kann Einsprache erhoben werden.
 Art. 175
 1
 
-641.100
+Kanton Schaffhausen
 
 Ausgleichszinsen
 
@@ -4650,17 +4730,17 @@ In jedem Falle wird die Steuer fällig:
 a)
 b)
 
+92
+
 am Tag, an dem die steuerpflichtige Person, welche die Schweiz
 dauernd verlassen will, Anstalten zur Ausreise trifft
 mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen
 Person im Handelsregister
 
-91
-
-641.100
+Kanton Schaffhausen
 c)
 
-Kanton Schaffhausen
+641.100
 
 im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren
 Geschäftsbetrieb oder ihre Beteiligung an einem inländischen Geschäftsbetrieb, ihre inländische Betriebsstätte, ihren inländischen
@@ -4714,11 +4794,11 @@ sind ihr gehörende Vermögenswerte mit Arrest belegt, so kann die Betreibung oh
 Im Betreibungsverfahren haben die rechtskräftigen Verfügungen und Entscheide über Steuern, Bussen und Kosten der mit dem Vollzug dieses Gesetzes betrauten Behörden die gleiche Wirkung wie ein vollstreckbares Gerichtsurteil im Sinne des Schuldbetreibungs- und Konkursgesetzes (SchKG).
 3
 
-92
-
-Kanton Schaffhausen
+93
 
 641.100
+
+Kanton Schaffhausen
 
 Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 4
@@ -4771,16 +4851,17 @@ Steuerrückerstattungen können verrechnet werden:
 a)
 b)
 
+94
+
 entweder mit vorläufigen Steuerrechnungen oder mit Schlussrechnungen für beide Verheiratete
 oder je zur Hälfte mit vorläufigen Steuerrechnungen oder mit
 Schlussrechnungen für jeden einzelnen
 
-93
-
-641.100
+Kanton Schaffhausen
 Art. 184
 
-Kanton Schaffhausen
+641.100
+
 Rückforderung bezahlter Steuern
 
 Die steuerpflichtige Person kann einen von ihr bezahlten Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine ganz oder teilweise nicht geschuldete Steuer bezahlt hat.
@@ -4831,15 +4912,13 @@ im gleichen Verhältnis. *
 
 5
 
-94
-
 Art. 139a ist auf das Erlassverfahren sinngemäss anwendbar. *
-
-Kanton Schaffhausen
-Art. 188
+95
 
 641.100
+Art. 188
 
+Kanton Schaffhausen
 Beschwerde
 
 Gegen den Entscheid des Finanzdepartementes kann innert 20 Tagen
@@ -4891,12 +4970,13 @@ Die Einsprache gegen den Arrestbefehl nach Art. 278 des SchKG ist nicht
 zulässig.
 2
 
-95
-
-641.100
-Art. 191
+96
 
 Kanton Schaffhausen
+Art. 191
+
+641.100
+
 Gesetzliches Pfandrecht
 
 Die auf Grundstücke verlegten Einkommens-, Grundstückgewinn-, Vermögens-, Gewinn-, Kapital-, Minimal- und Mindeststeuern sind ohne Eintrag im
@@ -4935,11 +5015,11 @@ Für die Gemeindesteuern finden die Bestimmungen über die Kantonssteuern sinnge
 ausdrücklich etwas anderes bestimmt ist.
 1
 
-96
-
-Kanton Schaffhausen
+97
 
 641.100
+
+Kanton Schaffhausen
 
 Art. 194 * Veranlagung *
 Die Veranlagung für die Kantonssteuer gilt auch als Veranlagung für die
@@ -4979,11 +5059,11 @@ Gegen diesen Entscheid kann Einsprache erhoben werden. Die Bestimmungen über da
 Steuerpflichtigen auch die betroffenen Gemeinden legitimiert.
 2
 
-97
-
-641.100
+98
 
 Kanton Schaffhausen
+
+641.100
 
 Art. 198 * Einfache Gemeindesteuer, Gemeindesteuerfuss
 Die nach den gesetzlichen Steuersätzen berechnete Steuer vom Einkommen, Grundstückgewinn, Vermögen, Gewinn und Kapital sowie die Minimalund Mindeststeuer ist die einfache Gemeindesteuer zu 100%.
@@ -5028,11 +5108,11 @@ Die Busse beträgt bis zu Fr. 1'000.00, in schweren Fällen oder bei Rückfall
 bis zu Fr. 10'000.00.
 2
 
-98
-
-Kanton Schaffhausen
+99
 
 641.100
+
+Kanton Schaffhausen
 
 3.1.2 Steuerhinterziehung
 Art. 200
@@ -5085,11 +5165,11 @@ Vertreter bzw. Vertreterin der steuerpflichtigen Person eine Steuerhinterziehung
 Strafbarkeit der steuerpflichtigen Person mit Busse bestraft und haftet überdies solidarisch für die hinterzogene Steuer.
 1
 
-99
-
-641.100
+100
 
 Kanton Schaffhausen
+
+641.100
 
 Die Busse beträgt bis zu Fr. 10'000.00, in schweren Fällen oder bei Rückfall bis zu Fr. 50'000.00.
 2
@@ -5130,11 +5210,11 @@ Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter
 Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt Art. 202. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach Art. 202 dar.
 1
 
-100
-
-Kanton Schaffhausen
+101
 
 641.100
+
+Kanton Schaffhausen
 
 3.1.3 Juristische Personen
 Art. 206
@@ -5165,17 +5245,18 @@ b)
 c)
 2
 
-die Hinterziehung keiner Steuerbehörde bekannt ist
-sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos
-unterstützt und
-sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht
-
 Die straflose Selbstanzeige kann auch eingereicht werden:
 
 a)
 b)
 c)
 
+102
+
+die Hinterziehung keiner Steuerbehörde bekannt ist
+sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos
+unterstützt und
+sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht
 nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz
 nach einer Umwandlung nach den Art. 53–68 des Fusionsgesetzes
 vom 3. Oktober 2003 (FusG) durch die neue juristische Person für die
@@ -5184,11 +5265,9 @@ nach einer Absorption (Art. 3 Abs. 1 lit. a FusG) oder Abspaltung
 (Art. 29 lit. b FusG) durch die weiterbestehende juristische Person für
 die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen
 
-101
+Kanton Schaffhausen
 
 641.100
-
-Kanton Schaffhausen
 
 Die straflose Selbstanzeige muss von den Organen oder Personen mit
 Vertretungsbefugnis der juristischen Person eingereicht werden. Von einer
@@ -5233,11 +5312,11 @@ Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen
 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden. *
 1a
 
-102
-
-Kanton Schaffhausen
+103
 
 641.100
+
+Kanton Schaffhausen
 
 Nach Abschluss der Untersuchung trifft die kantonale Steuerverwaltung eine Straf- oder Einstellungsverfügung, die sie den betroffenen Personen
 schriftlich eröffnet.
@@ -5284,11 +5363,11 @@ den Art. 172–191 bezogen.
 Bussen- und Kostenforderungen verjähren fünf Jahre, nachdem die Veranlagung rechtskräftig geworden ist. *
 2
 
-103
-
-641.100
+104
 
 Kanton Schaffhausen
+
+641.100
 
 Stillstand und Unterbrechung der Verjährung richten sich nach Art. 138
 Abs. 2 und 3. *
@@ -5344,11 +5423,11 @@ Art. 211 und 212 begangen worden, so erstattet sie der für die Verfolgung
 von Vergehen zuständigen Behörde Anzeige.
 1
 
-104
-
-Kanton Schaffhausen
+105
 
 641.100
+
+Kanton Schaffhausen
 
 Das Verfahren richtet sich nach den Vorschriften der Schweizerischen
 Strafprozessordnung vom 5. Oktober 2007. *
@@ -5388,14 +5467,14 @@ Verwaltungsrechtspflegegesetz2)
 1)
 2)
 
+106
+
 Gegenstandslos
 Gegenstandslos
-
-105
-
-641.100
 
 Kanton Schaffhausen
+
+641.100
 
 4.3 Übergangsbestimmungen
 4.3.1 Aufhebung des bisherigen Rechts
@@ -5422,21 +5501,20 @@ a)
 
 b)
 
-106
-
 Bei Kapitalversicherungen nach Art. 22 Abs. 1 lit. a, die vor dem
 1. Januar 1994 abgeschlossen wurden, bleiben die Erträge steuerfrei,
 sofern bei Auszahlung das Vertragsverhältnis mindestens fünf Jahre
-gedauert oder der Versicherte das 60. Altersjahr vollendet hat
-1.
-Bei Kapitalversicherungen nach Art. 22 Abs. 1 lit. a, die in der
-Zeit vom 1. Januar 1994 bis und mit 31. Dezember 2000 abgeschlossen wurden, bleiben die Erträge steuerfrei, sofern bei
-Auszahlung das Vertragsverhältnis mindestens fünf Jahre gedauert und der Versicherte das 60. Altersjahr vollendet hat
+gedauert oder der Versicherte das 60. Altersjahr vollendet hat, bei
+Kapitalversicherungen nach Art. 22 Abs. 1 lit. a, die in der Zeit vom
+1. Januar 1994 bis und mit 31. Dezember 2000 abgeschlossen wurden, bleiben die Erträge steuerfrei, sofern bei Auszahlung das Vertragsverhältnis mindestens fünf Jahre gedauert und der Versicherte
+das 60. Altersjahr vollendet hat
 Die für den Wiedereinstieg in das Berufsleben notwendigen Weiterbildungskosten können erstmals für das Jahr 2001 in der Steuererklärung pro 2001 geltend gemacht werden
 
-Kanton Schaffhausen
+107
 
 641.100
+
+Kanton Schaffhausen
 
 4.3.4 Wechsel der zeitlichen Bemessung für die Einkommens- und
 Vermögenssteuern
@@ -5479,12 +5557,13 @@ sowie Gewinne, die auf die Unterlassung geschäftsmässig begründeter
 Abschreibungen und Rückstellungen zurückzuführen sind.
 2
 
-107
-
-641.100
-Art. 224
+108
 
 Kanton Schaffhausen
+Art. 224
+
+641.100
+
 Ausserordentliche Aufwendungen
 
 Von den der ordentlichen Veranlagung und allfälligen Zwischenveranlagungen für die Steuerperiode 1999-2000 zugrunde gelegten steuerbaren Einkommen werden zusätzlich abgezogen, die im Durchschnitt der Jahre 1999
@@ -5527,14 +5606,14 @@ vor dem 1. Januar 2001 im Besitze der Kapitalgesellschaft oder Genossenschaft wa
 werden.
 1
 
-108
-
-Kanton Schaffhausen
+109
 
 641.100
 
-Für Beteiligungen, die vor dem 1. Januar 2001 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 2000 endet, als Gestehungskosten (Art. 69 Abs. 4 und Art. 77 Abs. 4 lit. a. Die Gestehungskosten dieser
-Beteiligungen erhöhen sich um die in der Zeit vom 1. Januar 1997 bis 1. Januar 2001 erfolgten Abschreibungen oder verdeckten Kapitaleinlagen.
+Kanton Schaffhausen
+
+Für Beteiligungen, die vor dem 1. Januar 2001 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 2000 endet, als Gestehungskosten (Art. 69 Abs. 4 und Art. 77 Abs. 4 lit. a). Die Gestehungskosten dieser Beteiligungen erhöhen sich um die in der Zeit vom 1. Januar 1997 bis
+1. Januar 2001 erfolgten Abschreibungen oder verdeckten Kapitaleinlagen.
 2
 
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung
@@ -5560,11 +5639,11 @@ Die in Art. 19 altStG vorgesehene Sperrfrist von zehn Jahren endet in allen
 Fällen am 1. Januar 2006.
 2
 
-109
-
-641.100
+110
 
 Kanton Schaffhausen
+
+641.100
 
 4.3.7 Grundstückgewinnsteuer
 Art. 228
@@ -5597,11 +5676,11 @@ Gesetzes erfüllt wurden, erfolgt nach altem Recht, sofern dieses das mildere
 ist.
 1
 
-110
-
-Kanton Schaffhausen
+111
 
 641.100
+
+Kanton Schaffhausen
 
 4.4 Inkrafttreten des neuen Gesetzes
 Art. 231
@@ -5629,13 +5708,13 @@ Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, sind die Bestimmunge
 
 3)
 
+112
+
 Amtsblatt 2000, S. 1243.
 
-111
+Kanton Schaffhausen
 
 641.100
-
-Kanton Schaffhausen
 
 4.7 Änderung vom 1. Juli 2019 *
 Art. 234 * Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
@@ -5670,11 +5749,11 @@ Juristische Personen, die bis zum Inkrafttreten der Änderung vom 1. Juli
 1
 
 Art. 236 * …
-112
-
-Kanton Schaffhausen
+113
 
 641.100
+
+Kanton Schaffhausen
 
 Art. 237 * Gewinnsteuersatz gemäss Art. 75
 In den ersten fünf Jahren nach Inkrafttreten der Änderung vom 1. Juli 2019
@@ -5703,8 +5782,8 @@ Abschreibungen auf stillen Reserven einschliesslich des selbstgeschaffenen Mehrw
 4
 
 Art. 239 * Lastenausgleich für Gemeinden
-Die Gemeinden erhalten während 10 Jahren seit dem Inkrafttreten der Änderung vom 1. Juli 2019 45 Prozent des Kantonsanteils an der direkten Bundessteuer der juristischen Personen, der sich aus dessen Erhöhung von 17
-auf 21.2 Prozent ergibt.
+Die Gemeinden erhalten ab dem Inkrafttreten der Änderung vom 1. Juli
+2019 bis und mit 2024 45 Prozent und in den Jahren 2025 bis 2029 52 Prozent des Kantonsanteils an der direkten Bundessteuer der juristischen Personen, der sich aus dessen Erhöhung von 17 auf 21.2 Prozent ergibt. *
 1
 
 Die Beteiligung nach Abs. 1 wird den Gemeinden entsprechend ihrem Anteil an den Mindereinnahmen zugeteilt. Massgebend für die Berechnung des
@@ -5713,14 +5792,17 @@ während der letzten fünf Jahre vor dem Inkrafttreten der Änderung vom
 1. Juli 2019 im Vergleich zum jeweiligen Steuerjahr nach deren Inkrafttreten. *
 2
 
-113
-
-641.100
+114
 
 Kanton Schaffhausen
 
+641.100
+
 Sind die Mindereinnahmen der Gemeinden nach Abs. 2 ausgeglichen, wird
-ein allfälliger Überschuss nach Abs. 1 im Verhältnis der Gemeindesteuereinnahmen der juristischen Personen des jeweiligen Jahres unter den Gemeinden aufgeteilt.
+ein allfälliger Überschuss nach Abs. 1 ab Inkrafttreten der Änderung vom 1.
+Juli 2019 bis und mit 2024 im Verhältnis der Gemeindesteuereinnahmen der
+juristischen Personen des jeweiligen Jahres und in den Jahren 2025 bis
+2029 52 Prozent im Verhältnis der Einwohnerzahl unter den Gemeinden aufgeteilt. Für die Einwohnerzahl ist die Statistik des zuständingen Departementes masgebend. *
 3
 
 Der Regierungsrat unterbreitet dem Kantonsrat vor Ablauf der Frist nach
@@ -5758,15 +5840,14 @@ a)
 b)
 c)
 
-114
-
 3.95 Prozent auf den ersten Fr. 5'000'000.00 des Reingewinns
 5.30 Prozent auf den weiteren Fr. 10'000'000.00 des Reingewinns
 Für Reingewinne über Fr. 15'000'000.00 beträgt der Steuersatz einheitlich 4.85 Prozent
-
-Kanton Schaffhausen
+115
 
 641.100
+
+Kanton Schaffhausen
 
 Art. 242 *
 45 Prozent der Einnahmen aus der Ergänzungssteuer des Bundes
@@ -5774,7 +5855,7 @@ Art. 242 *
 Art. 239 verwendet.
 1
 
-115
+116
 
 641.100
 
@@ -6043,11 +6124,12 @@ geändert
 
 Abl. 2005, S. 1157, S. 1710
 
-116
+117
 
 641.100
 
 Kanton Schaffhausen
+
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -6332,12 +6414,11 @@ geändert
 
 Abl. 2007, S. 1383, 2008, S. 33
 
-117
+118
 
 641.100
 
 Kanton Schaffhausen
-
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -6614,11 +6695,12 @@ geändert
 Abl. 2011, S. 1591, 2012, S.
 320
 
-118
+119
 
 641.100
 
 Kanton Schaffhausen
+
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -6814,12 +6896,11 @@ eingefügt
 Abl. 2011, S. 1669, 2012, S.
 382
 
-119
+120
 
 641.100
 
 Kanton Schaffhausen
-
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -7013,11 +7094,12 @@ geändert
 Abl. 2011, S. 1669, 2012, S.
 382
 
-120
+121
 
 641.100
 
 Kanton Schaffhausen
+
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -7210,12 +7292,11 @@ geändert
 Abl. 2015, S. 1505, 2016, S.
 210
 
-121
+122
 
 641.100
 
 Kanton Schaffhausen
-
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -7411,11 +7492,12 @@ totalrevidiert
 Abl. 2015, S. 1505, 2016, S.
 210
 
-122
+123
 
 641.100
 
 Kanton Schaffhausen
+
 Beschluss Inkrafttreten Element
 
 Änderung
@@ -7535,6 +7617,14 @@ geändert
 
 Abl. 2019, S. 1135, S. 1734
 
+01.07.2019 01.01.2025
+
+Art. 31a
+
+eingefügt
+
+Abl. 2019, S. 1135, S. 1734
+
 01.07.2019 01.01.2020
 
 Art. 38 Abs. 3a
@@ -7562,6 +7652,14 @@ Abl. 2019, S. 1135, S. 1734
 01.07.2019 01.01.2020
 
 Art. 65a
+
+eingefügt
+
+Abl. 2019, S. 1135, S. 1734
+
+01.07.2019 01.01.2025
+
+Art. 66a
 
 eingefügt
 
@@ -7679,6 +7777,17 @@ geändert
 
 Abl. 2019, S. 1135, S. 1734
 
+124
+
+641.100
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
 01.07.2019 01.01.2020
 
 Titel 1.6.7.6
@@ -7694,18 +7803,6 @@ Art. 192a
 eingefügt
 
 Abl. 2019, S. 1135, S. 1734
-
-123
-
-641.100
-
-Kanton Schaffhausen
-
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
 
 01.07.2019 01.01.2020
 
@@ -7969,6 +8066,18 @@ eingefügt
 
 Abl. 2020, S. 1531, S. 2242
 
+125
+
+641.100
+
+Kanton Schaffhausen
+
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
 07.09.2020 01.01.2021
 
 Art. 77 Abs. 6
@@ -7984,17 +8093,6 @@ Art. 91
 totalrevidiert
 
 Abl. 2020, S. 1531, S. 2242
-
-124
-
-641.100
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
 
 07.09.2020 01.01.2021
 
@@ -8254,6 +8352,17 @@ aufgehoben
 
 Abl. 2020, S. 1531, S. 2242
 
+126
+
+641.100
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
 07.09.2020 01.01.2021
 
 Titel 1.4.3
@@ -8269,18 +8378,6 @@ Art. 109a
 eingefügt
 
 Abl. 2020, S. 1531, S. 2242
-
-125
-
-641.100
-
-Kanton Schaffhausen
-
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
 
 07.09.2020 01.01.2021
 
@@ -8504,6 +8601,18 @@ geändert
 Abl. 2021, S. 1704, Abl. 2022,
 S. 350
 
+127
+
+641.100
+
+Kanton Schaffhausen
+
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
 13.09.2021 01.01.2022
 
 Art. 49 Abs. 3
@@ -8519,19 +8628,8 @@ Art. 37 Abs. 1, d)
 
 geändert
 
-Abl. 2021, S. 2025, Abl. 2022,
-S. 349
-
-126
-
-641.100
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
+Abl. 2021, S. 2025, 2022, S.
+349
 
 08.11.2021 01.01.2022
 
@@ -8539,8 +8637,8 @@ Titel 4.8
 
 eingefügt
 
-Abl. 2021, S. 2025, Abl. 2022,
-S. 349
+Abl. 2021, S. 2025, 2022, S.
+349
 
 08.11.2021 01.01.2022
 
@@ -8548,8 +8646,8 @@ Art. 240
 
 eingefügt
 
-Abl. 2021, S. 2025, Abl. 2022,
-S. 349
+Abl. 2021, S. 2025, 2022, S.
+349
 
 11.09.2023 01.01.2024
 
@@ -8694,7 +8792,148 @@ eingefügt
 Abl. 2023, S. 2123, 15.03.2024,
 S. 11
 
-127
+12.03.2024 01.01.2025
+
+Art. 24 Abs. 3
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+12.03.2024 01.01.2025
+
+Art. 24 Abs. 3, a)
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+12.03.2024 01.01.2025
+
+Art. 24 Abs. 3, b)
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+12.03.2024 01.01.2025
+
+Art. 24 Abs. 3, c)
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+128
+
+641.100
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.03.2024 01.01.2025
+
+Art. 35 Abs. 1, b)
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+12.03.2024 01.01.2025
+
+Art. 58 Abs. 4
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+12.03.2024 01.01.2025
+
+Art. 127a
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+12.03.2024 01.01.2025
+
+Art. 145 Abs. 1, c)
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+14.05.2024 01.01.2025
+
+Art. 65a Abs. 3
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+14.05.2024 01.01.2025
+
+Art. 74a Abs. 1
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+14.05.2024 01.01.2025
+
+Art. 74a Abs. 2, 1.
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+14.05.2024 01.01.2025
+
+Art. 74a Abs. 2, 2.
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+14.05.2024 01.01.2025
+
+Art. 74a Abs. 2, 3.
+
+eingefügt
+
+Abl. 17.5.2024, S. 9
+
+05.05.2025 01.01.2025
+
+Art. 239 Abs. 1
+
+geändert
+
+Abl. 9.5.2025, S. 10, Abl.
+3.10.2025, S. 10
+
+05.05.2025 01.01.2025
+
+Art. 239 Abs. 3
+
+geändert
+
+Abl. 9.5.2025, S. 10, Abl.
+3.10.2025, S. 10
+
+129
 
 641.100
 
@@ -8921,7 +9160,7 @@ eingefügt
 Abl. 2011, S. 1669, 2012, S.
 382
 
-128
+130
 
 641.100
 
@@ -9096,6 +9335,42 @@ eingefügt
 Abl. 2015, S. 1505, 2016, S.
 210
 
+Art. 24 Abs. 3
+
+12.03.2024 01.01.2025
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+Art. 24 Abs. 3, a)
+
+12.03.2024 01.01.2025
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+Art. 24 Abs. 3, b)
+
+12.03.2024 01.01.2025
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
+Art. 24 Abs. 3, c)
+
+12.03.2024 01.01.2025
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
 Art. 25 Abs. 1, e)
 
 19.08.2019 01.01.2020
@@ -9137,6 +9412,18 @@ geändert
 Abl. 2015, S. 1505, 2016, S.
 210
 
+131
+
+641.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 26 Abs. 1, n)
 
 19.08.2019 01.01.2020
@@ -9177,18 +9464,6 @@ Art. 28 Abs. 1, a)
 geändert
 
 Abl. 2016, S. 59, S. 60, S. 1318
-
-129
-
-641.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 28 Abs. 1, c)
 
@@ -9267,6 +9542,14 @@ geändert
 Abl. 2021, S. 1296, S. 2246,
 2022, S. 309
 
+Art. 31a
+
+01.07.2019 01.01.2025
+
+eingefügt
+
+Abl. 2019, S. 1135, S. 1734
+
 Art. 32 Abs. 1
 
 05.12.2011 01.01.2012
@@ -9319,6 +9602,15 @@ geändert
 Abl. 2011, S. 1669, 2012, S.
 382
 
+Art. 35 Abs. 1, b)
+
+12.03.2024 01.01.2025
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
 Art. 35 Abs. 1, d)
 
 05.09.2005 01.01.2006
@@ -9361,6 +9653,17 @@ geändert
 
 Abl. 2005, S. 1157, S. 1710
 
+132
+
+641.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 35 Abs. 1, l)
 
 26.10.2015 01.01.2016
@@ -9396,23 +9699,12 @@ Abl. 2019, S. 1405, 1993
 
 Art. 35 Abs. 1, p)
 
+26.10.2015 01.01.2016
+
 eingefügt
 
 Abl. 2015, S. 1505, 2016, S.
 210
-
-130
-
-26.10.2015 01.01.2016
-
-641.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 36 Abs. 1, b)
 
@@ -9472,8 +9764,8 @@ Art. 37 Abs. 1, d)
 
 geändert
 
-Abl. 2021, S. 2025, Abl. 2022,
-S. 349
+Abl. 2021, S. 2025, 2022, S.
+349
 
 Art. 37 Abs. 1, e)
 
@@ -9592,6 +9884,18 @@ geändert
 
 Abl. 2003, S. 1821, S. 1820
 
+133
+
+641.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 42 Abs. 3
 
 17.09.2007 01.01.2008
@@ -9641,18 +9945,6 @@ Art. 45
 totalrevidiert
 
 Abl. 2005, S. 1157, S. 1710
-
-131
-
-641.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 46
 
@@ -9764,6 +10056,15 @@ geändert
 
 Abl. 2019, S. 1405, 1993
 
+Art. 58 Abs. 4
+
+12.03.2024 01.01.2025
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
 Art. 60 Abs. 4
 
 27.10.2008 01.01.2009
@@ -9830,6 +10131,25 @@ eingefügt
 
 Abl. 2019, S. 1135, S. 1734
 
+134
+
+641.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+Art. 65a Abs. 3
+
+14.05.2024 01.01.2025
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
 Art. 66 Abs. 1, a)
 
 05.07.2021 01.01.2022
@@ -9879,6 +10199,14 @@ eingefügt
 
 Abl. 2021, S. 1296, S. 2246
 
+Art. 66a
+
+01.07.2019 01.01.2025
+
+eingefügt
+
+Abl. 2019, S. 1135, S. 1734
+
 Art. 68
 
 05.09.2005 01.01.2006
@@ -9894,17 +10222,6 @@ Art. 68 Abs. 3
 geändert
 
 Abl. 2019, S. 1135, S. 1734
-
-132
-
-641.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 68a
 
@@ -10003,6 +10320,38 @@ geändert
 
 Abl. 2023, S. 1599, S. 2118
 
+Art. 74a Abs. 1
+
+14.05.2024 01.01.2025
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+Art. 74a Abs. 2, 1.
+
+14.05.2024 01.01.2025
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+Art. 74a Abs. 2, 2.
+
+14.05.2024 01.01.2025
+
+geändert
+
+Abl. 17.5.2024, S. 9
+
+Art. 74a Abs. 2, 3.
+
+14.05.2024 01.01.2025
+
+eingefügt
+
+Abl. 17.5.2024, S. 9
+
 Art. 75
 
 01.07.2019 01.01.2020
@@ -10044,6 +10393,18 @@ geändert
 
 Abl. 2011, S. 1669, 2012, S.
 382
+
+135
+
+641.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. 77 Abs. 6
 
@@ -10164,18 +10525,6 @@ Art. 87 Abs. 1
 geändert
 
 Abl. 2019, S. 1135, S. 1734
-
-133
-
-641.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 89 Abs. 1a
 
@@ -10329,6 +10678,17 @@ aufgehoben
 
 Abl. 2007, S. 1383, 2008, S. 33
 
+136
+
+641.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 98
 
 07.09.2020 01.01.2021
@@ -10430,18 +10790,7 @@ Art. 104
 
 aufgehoben
 
-134
-
 Abl. 2020, S. 1531, S. 2242
-
-641.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 104a
 
@@ -10597,6 +10946,18 @@ geändert
 
 Abl. 2009, S. 282, S. 283
 
+137
+
+641.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 113 Abs. 1, c)
 
 05.09.2005 01.01.2006
@@ -10677,6 +11038,15 @@ geändert
 
 Abl. 2006, S. 929, S. 1547
 
+Art. 127a
+
+12.03.2024 01.01.2025
+
+eingefügt
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
 Art. 128 Abs. 1
 
 17.09.2007 01.01.2008
@@ -10709,18 +11079,6 @@ Art. 130
 aufgehoben
 
 Abl. 2005, S. 1157, S. 1710
-
-135
-
-641.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 130
 
@@ -10816,6 +11174,15 @@ eingefügt
 
 Abl. 2020, S. 1531, S. 2242
 
+Art. 145 Abs. 1, c)
+
+12.03.2024 01.01.2025
+
+geändert
+
+Abl. 2023, S. 2123, 15.03.2024,
+S. 11
+
 Art. 147 Abs. 1, d)
 
 05.12.2011 01.01.2013
@@ -10832,6 +11199,17 @@ Art. 147 Abs. 3
 geändert
 
 Abl. 2007, S. 1383, 2008, S. 33
+
+138
+
+641.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. 149 Abs. 2
 
@@ -10962,17 +11340,6 @@ Art. 169
 Titel geändert Abl. 2011, S. 1669, 2012, S.
 382
 
-136
-
-641.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
 Art. 171 Abs. 1a
 
 27.10.2008 01.01.2009
@@ -11073,6 +11440,18 @@ geändert
 
 Abl. 2015, S. 1505, 2016, S.
 210
+
+139
+
+641.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. 187 Abs. 3
 
@@ -11204,18 +11583,6 @@ geändert
 Abl. 2011, S. 1669, 2012, S.
 382
 
-137
-
-641.100
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
 Art. 200 Abs. 4
 
 05.12.2011 01.01.2012
@@ -11308,6 +11675,17 @@ Art. 208 Abs. 1a
 eingefügt
 
 Abl. 2009, S. 282, S. 283
+
+140
+
+641.100
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. 209
 
@@ -11423,17 +11801,6 @@ eingefügt
 
 Abl. 2005, S. 1157, S. 1710
 
-138
-
-641.100
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
 Art. 232
 
 05.09.2005 01.01.2006
@@ -11532,6 +11899,15 @@ eingefügt
 
 Abl. 2019, S. 1135, S. 1734
 
+Art. 239 Abs. 1
+
+05.05.2025 01.01.2025
+
+geändert
+
+Abl. 9.5.2025, S. 10, Abl.
+3.10.2025, S. 10
+
 Art. 239 Abs. 2
 
 01.07.2019 01.01.2020
@@ -11539,6 +11915,18 @@ Art. 239 Abs. 2
 geändert
 
 Abl. 2019, S. 1135, S. 1734
+
+141
+
+641.100
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. 239 Abs. 2
 
@@ -11548,14 +11936,23 @@ geändert
 
 Abl. 2020, S. 383
 
+Art. 239 Abs. 3
+
+05.05.2025 01.01.2025
+
+geändert
+
+Abl. 9.5.2025, S. 10, Abl.
+3.10.2025, S. 10
+
 Titel 4.8
 
 08.11.2021 01.01.2022
 
 eingefügt
 
-Abl. 2021, S. 2025, Abl. 2022,
-S. 349
+Abl. 2021, S. 2025, 2022, S.
+349
 
 Art. 240
 
@@ -11563,8 +11960,8 @@ Art. 240
 
 eingefügt
 
-Abl. 2021, S. 2025, Abl. 2022,
-S. 349
+Abl. 2021, S. 2025, 2022, S.
+349
 
 Art. 240 Abs. 2
 
@@ -11614,4 +12011,4 @@ eingefügt
 
 Abl. 2023, S. 1599, S. 2118
 
-139
+142
