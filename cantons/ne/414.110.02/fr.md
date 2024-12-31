@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.02"
 title: "Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238560/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10906"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif au subventionnement des cours interentreprises
 dans le canton et hors du canton
 
 État au
-1er mars 2024
+1er janvier 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 22 février 20051) ;
@@ -59,7 +59,7 @@ suisse
 Exception au coût
 moyen suisse
 
-Art. 2 1Ce subventionnement est déterminé sur la base du règlement sur le
+Art. 25) 1Ce subventionnement est déterminé sur la base du règlement sur le
 subventionnement des cours interentreprises de la Conférence suisse des
 offices de la formation professionnelle (ci-après : CSFP). Il équivaut pour les
 apprenti-e-s sous contrat neuchâtelois au double du forfait fixé et publié selon le
@@ -74,26 +74,40 @@ FO 2021 No 7
 2) RSN 414.110
 3) RSN 414.111
 4) RSN 414.111.0
+5) Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1 er janvier 2025
 
 1
 
 414.110.02
+La participation du fonds pour l’apprentissage et le perfectionnement
+professionnel (ci-après : le fonds) se réfère au coût moyen suisse, sous réserve
+de l’alinéa 4 de l’article 2.
 3
 
-La participation du fonds pour la formation et le perfectionnement
-professionnels (ci-après : FFPP) se réfère au coût moyen suisse. Sous réserve
-de l’alinéa 4 de l’article 2.
 4
 
 Le service en charge de la formation professionnelle (ci-après : le service) peut
 conclure avec un centre professionnel, de manière exceptionnelle, des accordscadres fixant un coût des cours interentreprises différent de celui de l’article 2,
 alinéa 2, sur une période déterminée.
+Taux de
+couverture du
+fonds
+
+Art. 2a6) 1Le pourcentage de la partie non-couverte par le canton pour les
+apprenti-e-s sous contrat neuchâtelois, mais au maximum jusqu’à concurrence
+du coût moyen suisse, selon l’article 2, alinéa 2, est proposé, pour chaque année
+scolaire, par le fonds, en fonction de ses ressources et validé par voie d’arrêté
+par le Département de la formation, des finances et de la digitalisation.
+2
+
+Le taux de couverture est le même pour tous les types de prestataires
+concernés dans le présent arrêté.
 A. Cours
 organisés par
 les centres
 professionnels
 
-Art. 35) 1Les centres professionnels adressent une demande de subvention,
+Art. 37) 1Les centres professionnels adressent une demande de subvention,
 pour les apprenti-e-s sous contrat neuchâtelois, au service en utilisant la
 plateforme dédiée à cet effet.
 2
@@ -103,14 +117,12 @@ interentreprises des apprenti-e-s sous contrat neuchâtelois conformément à
 l’article 2, alinéa 1.
 3
 
-Le FFPP verse une contribution pour la partie non-couverte par le canton pour
-les apprenti-e-s sous contrat neuchâtelois, mais au maximum du coût moyen
-suisse de l’article 2, alinéa 2. Le pourcentage de cette couverture est défini pour
-chaque année scolaire par le FFPP et validé par voie d’arrêté par le
-Département de la formation, des finances et de la digitalisation (DFFD).
+Le fonds complète cette subvention pour la partie non-couverte par le canton,
+mais au maximum jusqu’à concurrence du coût moyen suisse selon l’article 2,
+alinéa 2.
 4
 
-Le montant non couvert par le canton et le FFPP est à charge des centres
+La partie non couverte par le canton et le fonds est à charge des centres
 professionnels.
 Apprenti-e-s avec
 contrat hors
@@ -122,7 +134,7 @@ une facture annuelle, calculée conformément au règlement relatif au
 subventionnement des cours interentreprises de la CSFP.
 
 B. Cours
-Art. 5 1Les associations professionnelles mandatées au plan cantonal (ciorganisés par
+Art. 58) 1Les associations professionnelles mandatées au plan cantonal (ciorganisés par
 après : associations) adressent une demande de subvention, pour les apprentiles associations
 e-s sous contrat neuchâtelois, au service en utilisant la plateforme dédiée à cet
 mandatées
@@ -134,12 +146,24 @@ interentreprises des apprenti-e-s sous contrat neuchâtelois conformément à
 l’article 2, alinéa 1.
 3
 
-Le FFPP complète cette subvention pour la partie non-couverte par le canton,
-mais au maximum jusqu’au coût moyen suisse.
+Le fonds complète cette subvention pour la partie non-couverte par le canton,
+mais au maximum jusqu’à concurrence du coût moyen suisse selon l’article 2,
+alinéa 2.
+La partie non couverte par le canton et le fonds est à charge de l’association
+ou facturée par l’association aux entreprises et institutions formatrices.
 4
 
-La partie qui dépasse le coût moyen suisse est à charge des associations ou
-facturée par les associations aux entreprises et institutions formatrices.
+6)
+7)
+8)
+
+2
+
+Introduit par A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1 er janvier 2025
+Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1er janvier 2025
+Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1 er janvier 2025
+
+414.110.02
 5
 
 Pour les apprenti-e-s sous contrat hors canton, les associations adressent aux
@@ -148,23 +172,12 @@ conformément au règlement relatif au subventionnement des cours
 interentreprises de la CSFP.
 Après préavis favorable d’une association professionnelle, le service peut
 autoriser un centre de formation dans une entreprise ou un groupement
-6
-
-5)
-
-2
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 6 mars 2024 (FO 2024 N° 10), avec effet au 1er
-mars 2024
-
-414.110.02
 d’entreprises à dispenser des cours interentreprises. Le subventionnement est
 celui applicable à l’association professionnelle.
+6
+
 C. Cours
-Art. 6 1Les prestataires hors canton adressent une demande de subvention,
+Art. 69) 1Les prestataires hors canton adressent une demande de subvention,
 organisés hors pour les apprenti-e-s sous contrat neuchâtelois, au service en utilisant la
 canton pour des
 plateforme dédiée à cet effet.
@@ -178,26 +191,27 @@ interentreprises des apprenti-e-s sous contrat neuchâtelois conformément à
 l’article 2, alinéa 1.
 3
 
-Le FFPP complète cette subvention pour la partie non-couverte par le canton,
-mais au maximum jusqu’au coût moyen suisse.
+Le fonds complète cette subvention pour la partie non-couverte par le canton,
+mais au maximum jusqu’à concurrence du coût moyen suisse selon l’article 2,
+alinéa 2.
 4
 
-La partie qui dépasse le coût moyen suisse est à charge du prestataire ou
+La partie non couverte par le canton et le fonds est à charge du prestataire ou
 facturée par le prestataire hors canton aux entreprises et institutions formatrices.
 Délais
 
-Art. 7 1Les demandes de subventions doivent être déposées au plus tard le 30
-juin de l’année scolaire en cours. À défaut, il n’est pas entré en matière sur la
-demande.
+Art. 710) 1Les demandes de subventions doivent être déposées, au plus tard,
+le 30 septembre suivant la fin de l’année scolaire concernée. À défaut, le fonds
+n’entre pas en matière sur la demande.
 2
 
 Un délai supplémentaire peut être accordé par le service, sur demande, mais
-celui-ci ne peut pas dépasser le 31 décembre qui suit l’année scolaire
+celui-ci ne peut pas dépasser le 30 novembre qui suit l’année scolaire
 concernée.
 Abrogation
 
 Art. 8 Le présent arrêté abroge l’arrêté relatif au subventionnement des cours
-interentreprises dans le canton et hors du canton, du 28 janvier 20086).
+interentreprises dans le canton et hors du canton, du 28 janvier 200811).
 
 Droit transitoire
 
@@ -221,8 +235,11 @@ scolaire 2020-2021.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-6)
+9)
 
-FO 2008 N° 9
+Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1 er janvier 2025
+Teneur selon A du 4 novembre 2024 (FO 2024 N° 45) avec effet au 1 er janvier 2025
+11) FO 2008 N° 9
+10)
 
 3
