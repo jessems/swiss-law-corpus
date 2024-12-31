@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234720/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 1
 
@@ -123,7 +123,7 @@ Verkehr mit dem Kanton, den politischen Gemeinden und Schulgemeinden.
 Art. 7 a35 1 Der Synodalrat kann für die Körperschaft und die Kirch- Mitgliedergemeinden ein Mitgliederregister einrichten und betreiben oder sich an register
 einem solchen beteiligen.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 3
 
@@ -213,7 +213,7 @@ der Synode den Stimmberechtigten zur Abstimmung vorgelegt.
 3 Die Synode kann den Stimmberechtigten gleichzeitig mit dem
 Initiativbegehren einen Gegenvorschlag unterbreiten.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 5
 
@@ -302,7 +302,7 @@ befangen sein könnten.
 oder, wenn es sich um den Ausstand eines Mitglieds einer Kollegialbehörde handelt, diese Behörde unter Ausschluss des betreffenden Mitglieds.
 Art. 19 g35 Für die Mitglieder von Behörden und Organen der Kör- Amtszwang
 perschaft besteht kein Amtszwang.
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 7
 
@@ -396,7 +396,7 @@ d. Wahl der Ombudspersonen der Personalombudsstelle,
 e. Wahl ihrer Vertretung in Organisationen,
 f.24 Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 9
 
@@ -486,7 +486,7 @@ Art. 3236 1 Die Finanzkommission umfasst sieben Mitglieder. Sie Finanzkommission
 prüft das Budget und die Jahresrechnung der Körperschaft.
 2 Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung der Synode geregelt.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 11
 
@@ -590,7 +590,7 @@ Wahlleitung bei körperschaftlichen Wahlen und Abstimmungen
 an der Urne, sofern diese nicht den staatlichen Organen übertragen
 wird.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 13
 
@@ -675,7 +675,7 @@ Anordnungen der Kirchgemeinden und Zweckverbände,
 b. Anordnungen und Erlasse der Kirchgemeinden und Zweckverbände
 sowie ihrer Organe,
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 15
 
@@ -762,7 +762,7 @@ Art. 56 1 Die Kirchgemeinden schaffen auf ihrem Gebiet Voraus- Aufgaben
 setzungen für die Entfaltung des kirchlichen Lebens im Sinne von Art. 4
 Abs. 1.36
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 17
 
@@ -857,7 +857,7 @@ der KirchBeiträge an die Körperschaft.36
 gemeinden
 2 Die Beitragsberechnung erfolgt aufgrund der von der Synode festgesetzten Beitragssätze und der eingegangenen Kirchensteuern.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 19
 
@@ -940,7 +940,7 @@ Stimmberechtigten und Genehmigung durch den Regierungsrat2 zusammen mit dem neue
 Art. 7536 Mitglieder von Behörden und Organen bleiben bis zum Übergangsbestimmung
 Ablauf der Amtsdauer nach bisherigem Recht im Amt.
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 21
 
@@ -1024,7 +1024,9 @@ Kraft seit 1. Januar 2024.
 Kraft seit 1. Januar 2024.
 37 Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In
 Kraft seit 1. Januar 2024.
-1. 1. 24 - 123
+38 Fassung gemäss B vom 25. November 2024 (ABl 2024-12-06). In Kraft seit
+1. Januar 2025.
+1. 7. 25 - 129
 
 23
 
@@ -1132,10 +1134,10 @@ Horgen27, 32
 
 Horgen
 
-Illnau-Effretikon22
+Illnau-Effretikon22, 38
 
-Brütten, Illnau-Effretikon (ohne
-Gemeindeteil Kyburg), Lindau
+Brütten, Illnau-Effretikon, Lindau,
+Weisslingen
 
 Kilchberg
 
@@ -1234,7 +1236,7 @@ Turbenthal
 
 Turbenthal, Wila, Wildberg
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 25
 
@@ -1271,12 +1273,11 @@ Winterthur
 
 Winterthur
 
-Zell22
+Zell22, 38
+Zollikon-Zumikon
 
-Illnau-Effretikon (Gemeindeteil
-Kyburg), Schlatt, Weisslingen, Zell
-
-Zollikon-Zumikon16
+Schlatt, Zell
+16
 
 Zollikon, Zumikon
 
@@ -1391,6 +1392,6 @@ Zürich-St. Theresia
 
 Zürich (Friesenbergquartier)
 
-1. 1. 24 - 123
+1. 7. 25 - 129
 
 27
