@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239926/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz (StGV)
-Vom 11. September 2000 (Stand 1. Juli 2024)
+Vom 11. September 2000 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG)
-vom 15. Dezember 1998 1) sowie § 10 Abs. 2 des Allgemeinen Gebührengesetzes
-(GebührG) vom 19. September 2023 2), *
+gestützt auf § 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998 1) sowie
+§ 10 Abs. 2 des Allgemeinen Gebührengesetzes (GebührG) vom 19. September
+2023 2), *
 beschliesst:
 
 1. Einkommens- und Vermögenssteuern der natürlichen
@@ -41,7 +41,6 @@ SAR 651.100
 SAR 662.100
 
 * Änderungstabellen am Schluss des Erlasses
-2000 S. 162
 
 1
 
@@ -65,7 +64,7 @@ wenn im Zeitpunkt der Gewährung des Steueraufschubs diese Voraussetzungen vorla
 § 5
 Besteuerung nach dem Aufwand (§ 24 StG)
 1 Bei der Festlegung des dem Aufwand entsprechenden Einkommens findet die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer vom
-20. Februar 2013 1) sinngemäss Anwendung. *
+20. Februar 2013 3) sinngemäss Anwendung. *
 
 1.2. Einkommenssteuer
 § 6
@@ -75,10 +74,9 @@ Betriebsinhaber werden zum Marktwert bewertet.
 § 7
 
 Gemischt genutzte Vermögenswerte: Zuteilung, Überführung ins Privatvermögen, Bilanzierung (§ 27 StG) *
-1 Für die Zuteilung von Vermögenswerten, die sowohl privaten als auch geschäftlichen Zwecken dienen, sind in der Regel die Ertrags- oder Nutzungsverhältnisse
-massgebend.
+1 Für die Zuteilung von Vermögenswerten, die sowohl privaten als auch geschäftlichen Zwecken dienen, sind in der Regel die Ertrags- oder Nutzungsverhältnisse massgebend.
 2 Die steuerpflichtige Person ist verpflichtet, der Steuerbehörde eine dauerhafte Nutzungsänderung bekannt zu geben. *
-1)
+3)
 
 2
 
@@ -112,9 +110,9 @@ Unterhaltsbeiträge (§§ 32 lit. f und 40 lit. c StG)
 1 Als steuerwirksame Unterhaltsbeiträge gelten nur periodisch in Rentenform fliessende Zahlungen. Einmalig oder in Raten ausbezahlte Kapitalabfindungen sowie güterrechtliche Abfindungen sind nicht steuerwirksam.
 § 11a * Steueraufschubtatbestände (§ 32a StG)
 1 Im Verhältnis zu § 45 Abs. 1 lit. f des Gesetzes ist die bundesrätliche Verordnung
-über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV) vom 17. Februar 2010 1) sinngemäss anwendbar.
+über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV) vom 17. Februar 2010 4) sinngemäss anwendbar.
 
-1)
+4)
 
 SR 642.114
 
@@ -126,7 +124,7 @@ SR 642.114
 Berufskosten
 1. Allgemeines (§ 35 Abs. 1 StG)
 1 Soweit diese Verordnung keine abweichenden Bestimmungen enthält, gelten für die
-Kantons- und Gemeindesteuern der unselbstständig Erwerbenden dieselben Pauschalabzüge wie bei der direkten Bundessteuer 1).
+Kantons- und Gemeindesteuern der unselbstständig Erwerbenden dieselben Pauschalabzüge wie bei der direkten Bundessteuer 5).
 § 13
 2. Fahrkosten (§ 35 Abs. 1 lit. a StG)
 1 Für die ersten 15'000 Kilometer wird für die notwendigen Fahrkosten zwischen
@@ -154,7 +152,7 @@ abgezogen werden als Einkünfte erzielt werden.
 1 Die einbezahlten Mitgliederbeiträge werden, auch bei Mitgliedschaft in mehreren
 Organisationen, höchstens im Umfang von Fr. 300.– zum Abzug zugelassen.
 
-1)
+5)
 
 4
 
@@ -220,14 +218,14 @@ Steuererklärung betragsmässig geltend zu machen.
 begründet sind, werden zum steuerbaren Einkommen aufgerechnet.
 § 22
 
-Nachweis für Forschungs- und Entwicklungsprojekte
-(§ 36 Abs. 2 lit. b Ziff. 3 bzw. § 69 lit. f StG)
+Nachweis für Forschungs- und Entwicklungsprojekte (§ 36 Abs. 2 lit. b
+Ziff. 3 bzw. § 69 lit. f StG)
 1 Als Mindestanforderung für den Nachweis eigener Forschungs- und Entwicklungsprojekte ist den Steuerbehörden ein schriftliches Forschungs- respektive Entwicklungskonzept mit Projektbeschrieb, Zeit- und Kostenrahmen einzureichen.
 2 Als liquides Umlaufvermögen gilt die Differenz zwischen dem gesamten Umlaufvermögen inklusive Debitoren und Warenlager und dem kurzfristigen Fremdkapital.
 § 23
 
-Beitragsreserven der beruflichen Vorsorge
-(§ 36 Abs. 2 lit. d bzw. § 69 lit. b StG)
+Beitragsreserven der beruflichen Vorsorge (§ 36 Abs. 2 lit. d bzw. § 69
+lit. b StG)
 1 Die Beitragsreserven dürfen den fünffachen Betrag der nach dem Reglement der
 Vorsorgeeinrichtung jährlich zu erbringenden Beiträge der Arbeitgeberin oder des Arbeitgebers nicht übersteigen.
 § 24
@@ -238,9 +236,9 @@ Aufwendungen.
 3…*
 4 Die bundesrätliche Verordnung über den Abzug der Kosten von Liegenschaften des
 Privatvermögens bei der direkten Bundessteuer (Liegenschaftskostenverordnung)
-vom 9. März 2018 1) ist mit Ausnahme von deren Art. 5 Abs. 3 sinngemäss anwendbar. *
+vom 9. März 2018 6) ist mit Ausnahme von deren Art. 5 Abs. 3 sinngemäss anwendbar. *
 
-1)
+6)
 
 6
 
@@ -257,7 +255,7 @@ Haushaltlehrlingsabzug (§ 40 lit. m StG)
 abzugsfähig. Derselbe Abzug wird auch bei der Anlehre zur Haushaltmitarbeiterin
 oder zum Haushaltmitarbeiter gewährt.
 § 26a * Kinderbetreuungskosten (§ 40 lit. n StG)
-1 Lebenshaltungskosten gelten nicht als Kinderbetreuungskosten. Sie werden pauschal mit 10 % der nachgewiesenen Kosten berücksichtigt. *
+1…*
 2 Kinderbetreuungskosten sind nur abzugsfähig bei einer tatsächlichen Verhinderung,
 die Kinder selbst zu betreuen. Bei Ehepaaren liegt eine solche vor, wenn beide Elternteile gleichzeitig einer Erwerbstätigkeit nachgehen beziehungsweise in Ausbildung
 stehen oder erwerbsunfähig sind. Dies gilt sinngemäss auch für unverheiratete Personen, die mit Kindern zusammen in einem Haushalt leben (Konkubinat).
@@ -283,10 +281,10 @@ nächsten Franken abzurunden.
 enthalten, gilt wie bei der direkten Bundessteuer die LGBV. *
 1bis … *
 1ter … *
+2…*
 7
 
 651.111
-2…*
 3…*
 4…*
 
@@ -391,15 +389,16 @@ nicht gewährten beruflichen Vorsorge.
 …
 
 3. Grundstückgewinnsteuern
-§ 43
-Grundstückgewinnsteuer im Konkurs (§ 95 ff. StG)
-1 Auf die Veranlagung und Erhebung einer Grundstückgewinnsteuer wird im Konkurs- und Nachlassverfahren mit Vermögensabtretung insoweit verzichtet, als die
-Gläubigerinnen oder Gläubiger nicht volle Deckung erhalten.
+§ 43 *
+
+…
+
 § 44
 Ersatzbeschaffung von Wohneigentum (§ 98 StG)
 1 Bei Miteigentum wird die Ersatzbeschaffung auf dem Erlösanteil gewährt, der dem
 im Grundbuch eingetragenen Miteigentumsanteil entspricht; bei Gesamteigentum auf
 dem Erlösanteil, welcher der Quote des Innenverhältnisses entspricht.
+
 10
 
 651.111
@@ -410,9 +409,8 @@ Ersatzliegenschaft durch den anderen Eheteil, so gelten die veräussernde und di
 § 45
 Anrechenbare Aufwendungen (§ 104 Abs. 1 lit. c StG)
 1 Lediglich die unmittelbar durch den Erwerb und die Veräusserung des Grundstückes
-bedingten ausgewiesenen Kosten wie Auslagen für die Beurkundung und den Grundbucheintrag, die üblichen Mäklerprovisionen und Inserate sowie bei unentgeltlich erworbenen Liegenschaften die darauf bezahlten Erbschafts- und Schenkungssteuern
-zählen zu den anrechenbaren Aufwendungen. Nicht anrechenbar sind die eigenen
-Kaufs- bzw. Verkaufsbemühungen und die dabei anfallenden Unkosten der steuerpflichtigen Person.
+bedingten ausgewiesenen Kosten wie Auslagen für die Beurkundung und den Grundbucheintrag sowie die üblichen Mäklerprovisionen und Inserate zählen zu den anrechenbaren Aufwendungen. Nicht anrechenbar sind die eigenen Kaufs- beziehungsweise Verkaufsbemühungen und die dabei anfallenden Unkosten der steuerpflichtigen
+Person. *
 § 46
 Begriff des überbauten Grundstückes (§ 105 Abs. 1 StG)
 1 Als überbaut gelten Grundstücke, auf denen im Zeitpunkt der Veräusserung feste,
@@ -467,7 +465,7 @@ gilt sinngemäss für eingetragene Partnerschaften. *
 Gelegenheitsgeschenke (§ 142 Abs. 4 StG)
 1 Als kleinere Gelegenheitsgeschenke gelten die üblichen Geschenke zu besonderen
 Anlässen und Ereignissen (Taufe, Heirat, Geburtstag usw.), sofern sie den Wert von
-Fr. 2'000.– nicht übersteigen.
+Fr. 5'000.– nicht übersteigen. *
 § 53
 Vermögensstichtag bei Erbschaften und Schenkungen (§ 145 StG)
 1 Werden Vermögensobjekte, denen eine steuerliche Schätzung zu Grunde liegt, unentgeltlich übertragen, so ist unter Vorbehalt von § 145 Abs. 2 des Gesetzes die Schätzung am letzten Vermögensstichtag vor dem Vermögensanfall massgebend.
@@ -488,8 +486,8 @@ noch nicht bekannt, sind sie zu schätzen.
 Haushalt an gleicher Adresse am gleichen steuerlichen Wohnsitz.
 § 55
 
-Mitwirkungspflichten der Gemeinderäte und Gerichte
-(§§ 150 Abs. 1 und 171 Abs. 4 StG)
+Mitwirkungspflichten der Gemeinderäte und Gerichte (§§ 150 Abs. 1 und
+171 Abs. 4 StG)
 1 Zuständig zur Behandlung der Erbschafts- und Schenkungssteuerfälle ist zunächst
 der Gemeinderat am Wohnsitz der Person, von welcher eine unter das Gesetz fallende
 Zuwendung ausgeht.
@@ -575,8 +573,8 @@ Die Absätze 1, 2 und 3 sind sinngemäss anwendbar bei der gemeinsamen Steuerkom
 
 § 63
 
-Auskunfts- und Meldepflichten
-(§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3 StG) *
+Auskunfts- und Meldepflichten (§§ 150 Abs. 1, 171 Abs. 4 und
+185 Abs. 3 StG) *
 
 1…*
 2 Die für die Ausrichtung von Förderbeiträgen für energetische Modernisierung von
@@ -629,7 +627,7 @@ Behördlich angesetzte Fristen (§§ 180 und 186 StG)
 651.111
 § 66a * Meldepflicht Dritter (§ 185 Abs. 1 lit. e StG)
 1 Die Bescheinigungspflicht der Arbeitgeberinnen und Arbeitgeber richtet sich nach
-der bundesrätlichen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung, MBV) vom 27. Juni 2012 1) bei der
+der bundesrätlichen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung, MBV) vom 27. Juni 2012 7) bei der
 direkten Bundessteuer.
 § 67
 Einspracherecht (§ 192 StG)
@@ -668,7 +666,7 @@ das Setzen falscher Codes (z.B. definitiv statt provisorisch),
 f)
 die fehlerhafte Übertragung von Beschlüssen der Steuerkommission in die entsprechenden Veranlagungsverfügungen und Einspracheentscheide.
 3 Das Verfahren richtet sich sinngemäss nach den §§ 203 und 204 des Gesetzes.
-1)
+7)
 
 SR 642.115.325.1
 
@@ -741,13 +739,13 @@ erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Gebühr f�
 Umtriebe bei der Betreibung von Steuern, Gebühren und/oder Verzugszinsen beträgt
 Fr. 100.–. *
 3 Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes
-über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889 1) den Rechtsvorschlag für provisorische Steuern beseitigen. In gleicher Weise können die Bezugsorgane den Rechtsvorschlag für Gebühren beseitigen. *
+über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889 8) den Rechtsvorschlag für provisorische Steuern beseitigen. In gleicher Weise können die Bezugsorgane den Rechtsvorschlag für Gebühren beseitigen. *
 § 77b * Vorauszahlungen, zu viel bezahlte Steuern und Zahlungsdatum
 (§§ 223a und 224a StG)
 1 Vorauszahlungen sind Zahlungen, die bis zur Fälligkeit geleistet werden und den
 Betrag der definitiven Rechnung nicht übersteigen.
 
-1)
+8)
 
 SR 281.1
 
@@ -787,8 +785,8 @@ neuen Wohnort erfolgt ist.
 § 45 des Gesetzes. *
 § 79
 
-2. Verfügung über die provisorische Rechnung
-(§§ 223b Abs. 3 und 224b Abs. 3 StG) *
+2. Verfügung über die provisorische Rechnung (§§ 223b Abs. 3 und
+224b Abs. 3 StG) *
 1 Bei der Festlegung der Höhe der provisorischen Rechnung ist die Steuerbehörde
 nicht an eine frühere provisorische Rechnung gebunden.
 
@@ -856,7 +854,7 @@ erfüllt haben, raschmöglichst dem Kantonalen Steueramt zu melden.
 § 89
 Verfahrenskosten (§ 246 Abs. 1 lit. f StG)
 1 Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 21
-Abs. 4 des Gebührendekrets (GebührD) vom 19. September 2023 1). *
+Abs. 4 des Gebührendekrets (GebührD) vom 19. September 2023 9). *
 § 90
 Steuerbetrugsverfahren (§ 255 Abs. 1 StG)
 1 Besteht nach den Feststellungen einer Steuerbehörde der begründete Verdacht, dass
@@ -868,8 +866,8 @@ die geschädigten Gemeinwesen im Strafverfahren.
 9. Schluss- und Übergangsbestimmungen
 § 91
 
-Revers betreffend Beibehaltung von Geschäftsvermögen
-(§§ 23 und 266 Abs. 1 lit. b StG)
+Revers betreffend Beibehaltung von Geschäftsvermögen (§§ 23 und
+266 Abs. 1 lit. b StG)
 1 Unter dem alten Recht unterzeichnete Reverse über die Beibehaltung von Geschäftsvermögen gelten weiterhin, soweit sie nicht überwiegend privat genutzte Grundstücke
 betreffen. Auf überwiegend privat genutzten Grundstücken ist über die wiedereingebrachten Abschreibungen im Sinne von § 266 Abs. 1 lit. b des Gesetzes per 1. Januar
 2001 abzurechnen.
@@ -877,7 +875,7 @@ betreffen. Auf überwiegend privat genutzten Grundstücken ist über die wiedere
 Steuerbefreiungen (§ 217 StG)
 1 Steuerbefreiungen, die gestützt auf das bisherige Gesetz ausdrücklich oder stillschweigend gewährt wurden, gelten auch nach Inkrafttreten des neuen Gesetzes weiter, solange keine Aberkennung erfolgt.
 
-1)
+9)
 
 22
 
@@ -893,7 +891,7 @@ ausschliesslich wegen des Systemwechsels in die Bemessungslücke fallen. Ausserd
 2 Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den
 Jahren 1999 und 2000 keine Jahressteuer gemäss § 34 des Steuergesetzes (Gesetz über
 die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und
-Schenkungen) vom 13. Dezember 1983 1) vorgenommen wurde.
+Schenkungen) vom 13. Dezember 1983 10) vorgenommen wurde.
 3 Im Rahmen von ausserordentlichen geschäftlichen Einkünften können, nebst den mit
 der Erzielung dieser Einkünfte unmittelbar zusammenhängenden Aufwendungen,
 auch geschäftliche Aufwendungen desselben Geschäftsjahres in Abzug gebracht werden, die ihrer Natur nach aussergewöhnlich sind.
@@ -918,7 +916,7 @@ bildet dieses auf ein Kalenderjahr umgerechnete Ergebnis Grundlage für die Vera
 werden im Steuerjahr 2000 berücksichtigt. Die Veranlagung für das Geschäftsjahr
 2001 erfolgt auf Grundlage des Durchschnitts der Geschäftsjahre 1999 bis 2001.
 
-1)
+10)
 
 AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
 
@@ -944,20 +942,20 @@ nachfolgenden Geschäftsjahr 2001 erfolgt Gegenwartsbemessung.
 651.111
 § 98
 
-Publikation und Inkrafttreten; Aufhebung bisherigen Rechts
-(§§ 259 Abs. 1 und 276 StG)
+Publikation und Inkrafttreten; Aufhebung bisherigen Rechts (§§ 259 Abs. 1
+und 276 StG)
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
 2001 in Kraft.
 2 Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
 a)
-die Verordnung zum Steuergesetz (StGV) vom 13. Juli 1984 1);
+die Verordnung zum Steuergesetz (StGV) vom 13. Juli 1984 11);
 b)
-die Verordnung über die steuerrechtliche Behandlung von Beiträgen an die berufliche Vorsorge (VBVSt) vom 10. September 1984 2);
+die Verordnung über die steuerrechtliche Behandlung von Beiträgen an die berufliche Vorsorge (VBVSt) vom 10. September 1984 12);
 c)
 die Verordnung über die Pauschalierung der Berufskosten bei unselbstständiger
-Erwerbstätigkeit vom 17. August 1994 3);
+Erwerbstätigkeit vom 17. August 1994 13);
 d)
-die Verordnung zum Aktiensteuergesetz (VAStG) vom 27. März 1972 4).
+die Verordnung zum Aktiensteuergesetz (VAStG) vom 27. März 1972 14).
 
 Aarau, 11. September 2000
 
@@ -967,21 +965,22 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
-1)
-2)
-3)
-4)
+11)
 
 AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
 AGS Bd. 11 S. 373, 608
+13)
 AGS Bd. 14 S. 653; 1998 S. 359
+14)
 AGS Bd. 8 S. 108, 709, 737; Bd. 10 S. 6, 712; Bd. 11 S. 333; Bd. 12 S. 705; Bd. 13 S. 413
+12)
 
 25
 
 651.111
 Änderungstabelle - Nach Beschluss
 Beschluss
+11.09.2000
 10.08.2005
 20.12.2006
 20.12.2006
@@ -1002,7 +1001,6 @@ Beschluss
 30.05.2012
 30.05.2012
 30.05.2012
-21.11.2012
 21.11.2012
 21.11.2012
 21.11.2012
@@ -1050,6 +1048,7 @@ Beschluss
 26
 
 Inkrafttreten
+01.01.2001
 01.09.2005
 01.01.2007
 01.01.2007
@@ -1113,9 +1112,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
 
 Element
+Erlass
 § 62
 § 1 Abs. 2
 § 27
@@ -1179,9 +1178,9 @@ Element
 § 78
 § 78 Abs. 1
 § 78 Abs. 5
-§ 79
 
 Änderung
+Erstfassung
 totalrevidiert
 geändert
 totalrevidiert
@@ -1245,9 +1244,9 @@ eingefügt
 Titel geändert
 aufgehoben
 geändert
-Titel geändert
 
 AGS Fundstelle
+2000 S. 162
 2005 S. 423
 2007 S. 5
 2007 S. 5
@@ -1311,10 +1310,10 @@ AGS Fundstelle
 2012/7-37
 2012/7-37
 2012/7-37
-2012/7-37
 
 651.111
 Beschluss
+21.11.2012
 21.11.2012
 21.11.2012
 21.11.2012
@@ -1356,8 +1355,14 @@ Beschluss
 13.03.2024
 13.03.2024
 13.03.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 Inkrafttreten
+01.01.2014
 01.01.2014
 01.01.2013
 01.01.2013
@@ -1399,8 +1404,14 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
+§ 79
 § 80
 § 84
 § 84 Abs. 1
@@ -1442,8 +1453,14 @@ Ingress
 Ingress
 § 65a
 § 89 Abs. 1
+Ingress
+§ 26a Abs. 1
+§ 43
+§ 45 Abs. 1
+§ 52 Abs. 1
 
 Änderung
+Titel geändert
 aufgehoben
 Titel geändert
 aufgehoben
@@ -1484,9 +1501,15 @@ eingefügt
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 
 AGS Fundstelle
+2012/7-37
 2012/7-37
 2012/7-37
 2012/7-37
@@ -1528,12 +1551,19 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/04-03
+2024/10-21
+2024/10-21
+2024/10-21
+2024/10-21
+2024/10-21
 
 27
 
 651.111
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 Ingress
 Ingress
 § 1 Abs. 2
@@ -1554,6 +1584,7 @@ Ingress
 § 24 Abs. 4
 § 24 Abs. 4
 § 26a
+§ 26a Abs. 1
 § 26a Abs. 1
 § 27
 § 29 Abs. 2
@@ -1577,13 +1608,16 @@ Ingress
 § 39
 § 41
 § 42
+§ 43
 § 44a
 § 44a
+§ 45 Abs. 1
 § 50 Abs. 2
 § 50 Abs. 3
 § 51
 § 51 Abs. 1
 § 51 Abs. 1
+§ 52 Abs. 1
 § 54a
 § 58 Abs. 1
 § 58 Abs. 2
@@ -1592,18 +1626,14 @@ Ingress
 § 61 Abs. 4
 § 62
 § 62
-§ 63
-§ 63 Abs. 1
-§ 63 Abs. 2
-§ 63 Abs. 3
-§ 63 Abs. 4
-§ 65 Abs. 4
 
 28
 
 Beschluss
+11.09.2000
 17.10.2018
 13.03.2024
+20.11.2024
 20.12.2006
 21.11.2012
 21.11.2012
@@ -1623,6 +1653,7 @@ Beschluss
 06.11.2019
 21.11.2012
 25.08.2021
+20.11.2024
 20.12.2006
 21.11.2012
 20.12.2006
@@ -1645,13 +1676,16 @@ Beschluss
 20.12.2006
 06.11.2019
 20.12.2006
+20.11.2024
 21.11.2012
 06.11.2019
+20.11.2024
 21.11.2012
 21.11.2012
 20.12.2006
 21.11.2012
 11.11.2015
+20.11.2024
 21.11.2012
 11.11.2015
 11.11.2015
@@ -1660,16 +1694,12 @@ Beschluss
 20.12.2006
 10.08.2005
 06.11.2019
-11.11.2015
-11.11.2015
-11.11.2015
-11.11.2015
-06.11.2019
-17.10.2018
 
 Inkrafttreten
+01.01.2001
 01.01.2019
 01.07.2024
+01.01.2025
 01.01.2007
 01.01.2013
 01.01.2013
@@ -1689,6 +1719,7 @@ Inkrafttreten
 01.01.2020
 01.01.2014
 01.01.2022
+01.01.2025
 01.01.2007
 01.01.2014
 01.01.2007
@@ -1711,13 +1742,16 @@ Inkrafttreten
 01.01.2007
 01.01.2020
 01.01.2007
+01.01.2025
 01.01.2014
 01.01.2020
+01.01.2025
 01.01.2013
 01.01.2014
 01.01.2007
 01.01.2014
 01.01.2016
+01.01.2025
 01.01.2014
 01.01.2016
 01.01.2016
@@ -1726,14 +1760,10 @@ Inkrafttreten
 01.01.2007
 01.09.2005
 01.01.2020
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2020
-01.01.2019
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1755,6 +1785,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+aufgehoben
 totalrevidiert
 aufgehoben
 Titel geändert
@@ -1777,11 +1808,14 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 geändert
+geändert
 aufgehoben
 totalrevidiert
+geändert
 geändert
 geändert
 eingefügt
@@ -1792,16 +1826,12 @@ eingefügt
 eingefügt
 totalrevidiert
 aufgehoben
-Titel geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 AGS Fundstelle
+2000 S. 162
 2018/7-10
 2024/04-03
+2024/10-21
 2007 S. 5
 2012/7-37
 2012/7-37
@@ -1821,6 +1851,7 @@ AGS Fundstelle
 2019/7-14
 2012/7-37
 2021/12-24
+2024/10-21
 2007 S. 5
 2012/7-37
 2007 S. 5
@@ -1843,13 +1874,16 @@ AGS Fundstelle
 2007 S. 5
 2019/7-14
 2007 S. 5
+2024/10-21
 2012/7-37
 2019/7-14
+2024/10-21
 2012/7-37
 2012/7-37
 2007 S. 5
 2012/7-37
 2015/6-24
+2024/10-21
 2012/7-37
 2015/6-24
 2015/6-24
@@ -1858,15 +1892,15 @@ AGS Fundstelle
 2007 S. 5
 2005 S. 423
 2019/7-14
-2015/6-24
-2015/6-24
-2015/6-24
-2015/6-24
-2019/7-14
-2018/7-10
 
 651.111
 Element
+§ 63
+§ 63 Abs. 1
+§ 63 Abs. 2
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 65 Abs. 4
 § 65a
 § 65a
 § 65b
@@ -1910,6 +1944,12 @@ Element
 § 89 Abs. 1
 
 Beschluss
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+06.11.2019
+17.10.2018
 17.10.2018
 13.03.2024
 25.08.2021
@@ -1953,6 +1993,12 @@ Beschluss
 13.03.2024
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2020
+01.01.2019
 01.01.2019
 01.07.2024
 01.01.2022
@@ -1996,6 +2042,12 @@ Inkrafttreten
 01.07.2024
 
 Änderung
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 Titel geändert
 eingefügt
@@ -2039,6 +2091,12 @@ aufgehoben
 geändert
 
 AGS Fundstelle
+2015/6-24
+2015/6-24
+2015/6-24
+2015/6-24
+2019/7-14
+2018/7-10
 2018/7-10
 2024/04-03
 2021/12-24
