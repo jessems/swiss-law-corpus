@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "902.1"
 title: "Gesetz zur Förderung der Bergbahnen"
 lang: "fr"
-version: "2019-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/902.1/versions/2624/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/902.1/versions/3423/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19723"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'encouragement des remontées mécaniques
 
 (LERM)
 
-du 17.05.2018 (état 01.03.2019)
+du 17.05.2018 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -67,7 +67,7 @@ ordonne:
 
 <sup>3</sup> L'Etat peut octroyer aux sociétés de remontées mécaniques dont la marge EBITDA se situe entre 20 et 25 pour cent, des aides financières maximales de 20 pour cent de prêts ou cautionnements pour un même projet.
 
-<sup>4</sup> Pour la réalisation d'infrastructures exceptionnelles d'importance régionale ou cantonale qui permettraient notamment une liaison plaine-montagne ou la liaison de domaines skiables, l'Etat peut octroyer des subventions, d'un montant maximal de 4 millions de francs par projet. La société souhaitant bénéficier de cette subvention devra, au moyen d'un business plan détaillé, démontrer que les nouvelles infrastructures projetées répondent aux exigences ci-dessus et assurent sa pérennité à moyen terme. Par ailleurs, en cas de versement de dividende, la société bénéficiaire rétribuera le fonds cantonal pour les remontées mécaniques du même pourcentage calculé sur la base de la subvention obtenue, et ce durant les dix exercices qui suivent l'année de son octroi.
+<sup>4</sup> Pour la réalisation d'infrastructures exceptionnelles d'importance régionale ou cantonale qui permettraient notamment une liaison plaine-montagne ou la liaison de domaines skiables, l'Etat peut octroyer des subventions, d'un montant maximal de 4 millions de francs par projet. La société souhaitant bénéficier de cette subvention devra, au moyen d'un business plan détaillé, démontrer que les nouvelles infrastructures projetées répondent aux exigences ci-dessus et assurent sa pérennité à moyen terme. Par ailleurs, en cas de versement de dividende, la société bénéficiaire rétribuera le fonds cantonal pour les remontées mécaniques du même pourcentage calculé sur la base de la subvention obtenue, et ce durant l’exercice au cours duquel cette aide lui a été octroyée, ainsi que pour les quatre exercices suivants. \*
 
 ###### Art. 6 Contributions de soutien
 
@@ -177,6 +177,12 @@ ordonne:
 
 <sup>4</sup> Au cas où les dispositions légales de la présente loi ne sont pas respectées, le Conseil d'Etat peut exiger du bénéficiaire des aides financières leur remboursement immédiat, intégral ou partiel.
 
+# T1 Disposition transitoire de la modification du 15 mai 2024 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> L'article 5 alinéa 4 modifié relatif aux modalités de distribution des dividendes s'applique aux subventions déjà octroyées ainsi qu'aux demandes pendantes au moment de l'entrée en vigueur de la disposition.
+
 RCV RO/AGS 2019-020, 2019-021
 
 # Tableau des modifications par date de décision
@@ -184,9 +190,15 @@ RCV RO/AGS 2019-020, 2019-021
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 17.05.2018 | 01.03.2019 | Acte législatif | première version | RO/AGS 2019-020, 2019-021 |
+| 15.05.2024 | 01.01.2025 | Art. 5 al. 4 | modifié | RO/AGS 2024-141 |
+| 15.05.2024 | 01.01.2025 | Titre T1 | introduit | RO/AGS 2024-141 |
+| 15.05.2024 | 01.01.2025 | Art. T1-1 | introduit | RO/AGS 2024-141 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.05.2018 | 01.03.2019 | première version | RO/AGS 2019-020, 2019-021 |
+| Art. 5 al. 4 | 15.05.2024 | 01.01.2025 | modifié | RO/AGS 2024-141 |
+| Titre T1 | 15.05.2024 | 01.01.2025 | introduit | RO/AGS 2024-141 |
+| Art. T1-1 | 15.05.2024 | 01.01.2025 | introduit | RO/AGS 2024-141 |
