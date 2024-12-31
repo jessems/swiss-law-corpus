@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Ordinanza del 4 ottobre 1999 concernente il servizio di volo presso il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Ordinanza sul servizio di volo, OSVo)"
 short: "OSVo"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20080701/it/xml/fedlex-data-admin-ch-eli-cc-1999-461-20080701-it-xml-11.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-461-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il servizio di volo<br>presso il Dipartimento federale 
 
 (Ordinanza sul servizio di volo, OSVo)
 
-del 4 ottobre 1999 (Stato 1° luglio 2008)
+del 4 ottobre 1999 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -24,15 +24,15 @@ visto l’articolo 37 capoverso 1 della legge del 24 marzo 2000[^1]<br>sul perso
 
 ordina:
 
-###### Art. 1 Oggetto
+###### Art. 1[^3] Oggetto
 
-La presente ordinanza disciplina il servizio di volo presso l’Ufficio federale dell’aviazione civile (UFAC) e presso l’Ufficio d’inchiesta sugli infortuni aeronautici (UIIA).
+La presente ordinanza disciplina il servizio di volo presso l’Ufficio federale dell’aviazione civile (UFAC) e presso il Servizio d’inchiesta svizzero sulla sicurezza (SISI).
 
 ###### Art. 2 Assegnazione al servizio di volo
 
 <sup>1</sup>
 
-I collaboratori dell’UFAC e dell’UIIA sono assegnati al servizio di volo al fine di eseguire voli di servizio se:
+I collaboratori dell’UFAC e del SISI[^4] sono assegnati al servizio di volo al fine di eseguire voli di servizio se:
 
 - a. per adempiere i loro compiti devono esercitare un’attività aeronautica o disporre di esperienza recente in questo campo, e
 - b. hanno assolto una formazione aeronautica di base.
@@ -55,7 +55,7 @@ Sono considerati voli di servizio i voli:
 
 ###### Art. 4 Formazione e perfezionamento professionali
 
-<sup>1</sup> L’UFAC è autorizzato a conferire ai propri istruttori di volo il compito di formare e perfezionare il proprio personale e quello dell’UIIA.
+<sup>1</sup> L’UFAC è autorizzato a conferire ai propri istruttori di volo il compito di formare e perfezionare il proprio personale e quello del SISI.
 
 <sup>2</sup> La formazione e il perfezionamento dei collaboratori avvengono in funzione delle esigenze richieste per adempiere i compiti.
 
@@ -63,9 +63,9 @@ Sono considerati voli di servizio i voli:
 
 I collaboratori che sciolgono il rapporto di servizio di propria iniziativa o che sono licenziati per loro colpa sono tenuti a rimborsare le spese di formazione, conformemente alle norme vigenti nell’Amministrazione generale della Confederazione.
 
-###### Art. 6[^3] Scioglimento del rapporto di servizio
+###### Art. 6[^5] Scioglimento del rapporto di servizio
 
-Se piloti la cui principale attività aeronautica consiste nell’effettuare voli di servizio giusta l’articolo 3 lettere a e b devono abbandonare il servizio di volo per motivi medico-aeronautici e non è possibile affidare loro un altro compito ragionevolmente esigibile, si applicano gli articoli 51–59, 62, 63 e 65–79 del regolamento previdenziale del 15 giugno 2007[^4] per gli impiegati e gli aventi diritto alle rendite della cassa di previdenza della Confederazione.
+Se piloti la cui principale attività aeronautica consiste nell’effettuare voli di servizio giusta l’articolo 3 lettere a e b devono abbandonare il servizio di volo per motivi medico-aeronautici e non è possibile affidare loro un altro compito ragionevolmente esigibile, si applicano gli articoli 51–59, 62, 63 e 65–79 del regolamento previdenziale del 15 giugno 2007[^6] per gli impiegati e gli aventi diritto alle rendite della cassa di previdenza della Confederazione.
 
 ###### Art. 7 Indennità e assunzione dei costi
 
@@ -75,23 +75,23 @@ Se piloti la cui principale attività aeronautica consiste nell’effettuare vol
 
 ###### Art. 8 Materiale aeronautico
 
-<sup>1</sup> La Confederazione fornisce il materiale aeronautico necessario per i voli di servizio. La responsabilità dell’esercente incombe all’UFAC; per taluni aeromobili, essa può essere conferita all’UIIA.
+<sup>1</sup> La Confederazione fornisce il materiale aeronautico necessario per i voli di servizio. La responsabilità dell’esercente incombe all’UFAC; per taluni aeromobili, essa può essere conferita al SISI.
 
-<sup>2</sup> L’UFAC e l’UIIA allestiscono un piano pluriennale affinché la flotta degli aeromobili resti moderna e conforme alle necessità.
+<sup>2</sup> L’UFAC e il SISI allestiscono un piano pluriennale affinché la flotta degli aeromobili resti moderna e conforme alle necessità.
 
-<sup>3</sup> L’UFAC e l’UIIA possono locare presso terzi il materiale aeronautico di cui non dispongono al momento.
+<sup>3</sup> L’UFAC e il SISI possono locare presso terzi il materiale aeronautico di cui non dispongono al momento.
 
 ###### Art. 9 Regolamento relativo al servizio di volo
 
-L’UFAC e l’UIIA emanano un regolamento comune relativo al servizio di volo. Tale regolamento disciplina l’organizzazione del servizio, le operazioni di volo, l’impiego dei mezzi, le condizioni per prendere a bordo passeggeri, l’assegnazione di crediti destinati alla formazione e al perfezionamento, nonché i controlli del servizio di volo.
+L’UFAC e il SISI emanano un regolamento comune relativo al servizio di volo. Tale regolamento disciplina l’organizzazione del servizio, le operazioni di volo, l’impiego dei mezzi, le condizioni per prendere a bordo passeggeri, l’assegnazione di crediti destinati alla formazione e al perfezionamento, nonché i controlli del servizio di volo.
 
 ###### Art. 10 Diritto previgente: abrogazione
 
-Il decreto del Consiglio federale del 19 maggio 1971[^5] sul servizio di volo presso il Dipartimento federale dei trasporti, delle comunicazioni e dell’energia è abrogato.
+Il decreto del Consiglio federale del 19 maggio 1971[^7] sul servizio di volo presso il Dipartimento federale dei trasporti, delle comunicazioni e dell’energia è abrogato.
 
 ###### Art. 11 Modifica del diritto vigente
 
-...[^6]
+...[^8]
 
 ###### Art. 12 Entrata in vigore
 
@@ -99,7 +99,9 @@ La presente ordinanza entra in vigore retroattivamente il 1° ottobre 1999.
 
 [^1]: RS 172.220.1
 [^2]: Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore il 1° dic. 2006 (RU 2006 4653).
-[^3]: Nuovo testo giusta il n. II 2 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
-[^4]: RS 172.220.141.1
-[^5]: Non pubblicato nella RU.
-[^6]: La mod. può essere consultata alla RU 1999 3016.
+[^3]: Nuovo testo giusta l’all. n. 1 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^4]: Nuova espr. giusta l’all. n. 1 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511). Di detta mod. é tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. II 2 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
+[^6]: RS 172.220.141.1
+[^7]: Non pubblicato nella RU.
+[^8]: La mod. può essere consultata alla RU 1999 3016.
