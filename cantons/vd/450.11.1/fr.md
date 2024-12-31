@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "450.11.1"
 title: "RÈGLEMENT d'application de la loi du 30 août 2022 sur la protection du patrimoine naturel et paysager"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/248931/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21132"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2024 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 24.12.2024
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 12.04.2025
 
 RÈGLEMENT
 450.11.1
@@ -148,8 +148,7 @@ RS 922.01
 
 Art. 8
 
-Espèces animales et végétales protégées au niveau cantonal (art. 12 al. 1 let. a et
-b LPrPNP)
+Espèces protégées au niveau cantonal (art. 12 al. 1 let. a et b LPrPNP) 1
 
 1 Les espèces animales et végétales qui font l'objet d'une protection au niveau cantonal sont définies
 
@@ -183,13 +182,23 @@ d'apporter son concours à de tels actes.
 
 l'annexe 2 n'est admise, dans une quantité qui peut tenir dans la main, qu'en dehors des objets
 protégés au sens des articles 24 à 27 de la loi[A]. Le prélèvement à des fins lucratives est prohibé.
+
+1
+
+Modifié par le règlement du 11.12.2024 entré en vigueur le 01.01.2025
+
+3
+
 4 Le ramassage des escargots de Bourgogne (Helix pomatia) est interdit dans les objets protégés au
 
 sens des articles 24 à 27 de la loi[A]. Ailleurs, il peut être autorisé par le service, pour autant que la taille
 de la coquille soit supérieure ou égale à 35 mm. L'autorisation précise le périmètre et les modalités de
 ramassage, ainsi que sa durée de validité.
-3
+5 Les habitats des espèces, en particulier des champignons, qui sont tributaires de vieux arbres et de
 
+bois mort, inventoriés comme objets dignes de protection selon l'article 20 alinéa 1 lettre e de la loi,
+sont, dans la mesure du possible et dans le respect des principes de la planification forestière, pris en
+compte dans la création de réserves forestières au sens de l'article 52 de la loi forestière cantonale.
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 [J] Règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
 [K] Règlement du 15.08.2007 d'application de la loi du 29 novembre 1978 sur la pêche (BLV
@@ -240,6 +249,8 @@ let. d LPrPNP)
 
 une conception.
 
+4
+
 Art. 11
 
 Prélèvement d'espèces animales et végétales non protégées, hormis les
@@ -254,9 +265,6 @@ spécifiques à des objets protégés au sens des articles 24 à 27 de la loi[A]
 2 La récolte de petits fruits sauvages est limitée à la quantité correspondant à la consommation
 
 familiale. L'usage d'instruments permettant un prélèvement de masse, tels que les peignes, est interdit.
-
-4
-
 3 La récolte ou le prélèvement à des fins lucratives d'espèces végétales et animales non protégées est
 
 soumise à une autorisation du service conformément à l'article 19 LPN[B], excepté pour les produits
@@ -275,17 +283,14 @@ restrictions accrues afin de favoriser la conservation d'espèces végétales no
 
 Art. 12
 
-Récolte des champignons non protégés (art. 12 al. 1 let. e LPrPNP)
+Récolte des champignons non protégés (art. 12 al. 1 let. e LPrPNP) 1
 
 1 La récolte de champignons non protégés à des fins domestiques, hors des jardins et des vergers
 
 privés, est :
 a.
 
-interdite du premier au sept de chaque mois, sauf si la récolte a lieu dans le cadre d'événements
-organisés par l'Association Suisse Romande de la Truffe, l'Association Première région truffière de
-Suisse ou par l'Association pour le développement du nord vaudois, ou des Marchés aux Truffes
-annuels de la Côte ou de Bonvillars.
+...
 
 b.
 
@@ -295,16 +300,36 @@ c.
 
 admise de sept à vingt heures ;
 
-2 La récolte de champignons non protégés à des fins lucratives, hors des jardins et vergers privés, est
+2 La récolte de champignons non protégés à des fins lucratives, hors des jardins et vergers privés, est :
 
-soumise à une autorisation du service. L'autorisation mentionne les espèces dont la récolte et la vente
-sont autorisées, ainsi que les modalités de prélèvement. Elle ne peut être délivrée qu'à une personne
-attestant du suivi d'un cours dispensé par l'Association suisse des organes officiels de contrôle des
-champignons ou reconnue comme équivalente.
+a.
+
+limitée à une quantité de six kg par personne et par jour, toutes espèces confondues ;
+
+b.
+
+admise de sept à vingt heures ;
+
+c.
+
+soumise à une autorisation du service.
+
+2bis L'autorisation ne peut être délivrée qu'à une personne attestant du suivi d'un cours dispensé par
+
+l'Association suisse des organes officiels de contrôle des champignons ou reconnue comme
+équivalente. Elle mentionne les espèces dont la récolte et la vente sont autorisées, ainsi que les
+modalités de prélèvement.
+
 3 La récolte par grattage, râtelage du sol ou tout autre moyen permettant un prélèvement de masse est
 
 interdite.
+1
 
+Modifié par le règlement du 11.12.2024 entré en vigueur le 01.01.2025
+
+5
+
+3bis La destruction des champignons réalisée sans but de récolte est interdite.
 4 L'article 11 alinéa 4 est applicable aux champignons non protégés.
 
 Art. 13
@@ -328,8 +353,6 @@ a.
 
 d'atteintes d'ordre technique qui s'imposent à l'endroit prévu et qui correspondent à un intérêt
 prépondérant. Les conditions de l'article 20 alinéa 3 lettre b seconde phrase OPN[E] s'appliquent ;
-
-5
 
 b.
 
@@ -373,6 +396,8 @@ Conservation du patrimoine arboré (art. 14 al. 1 LPrPNP)
 
 l'ensemble cohérent qu'ils forment.
 
+6
+
 2 Le patrimoine arboré est conservé dans son état actuel, y compris les éléments issus de mesures de
 
 remplacement (art. 39 de la loi[A]), de réparation (art. 41 de la loi[A]) ou de la remise en état (art. 42 de
@@ -392,8 +417,6 @@ correspondre à l'ampleur de la couronne de l'arbre.
 de l'état antérieur, conforme au droit. Passé le délai imparti, elle peut procéder à son exécution par
 substitution. Les frais sont mis à la charge de l'auteur de l'atteinte. L'article 45 est réservé.
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
-
-6
 
 Art. 16
 
@@ -437,6 +460,8 @@ arboré.
 
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 
+7
+
 Art. 18
 
 Entretien du patrimoine arboré (art. 14 al. 3 et 4 LPrPNP)
@@ -456,8 +481,6 @@ objets protégés en vertu des articles 24 à 27 de la loi[A].
 4 L'entretien du patrimoine arboré comprend le traitement des arbres malades ou dépérissants.
 
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
-
-7
 
 Art. 19
 
@@ -503,6 +526,8 @@ avis officiels du Canton de Vaud.
 s'appliquent en outre au patrimoine arboré, en particulier s'agissant des plantations mitoyennes.
 [M] Code rural et foncier du 08.12.1987 (BLV 211.41)
 
+8
+
 Art. 20
 
 Événements naturels
@@ -530,8 +555,6 @@ selon le principe d'un pour un. Les mesures sont définies en fonction de l'esse
 valeur biologique et paysagère des éléments supprimés. Les espèces doivent être adaptées à la station
 et choisies dans la mesure du possible en vertu des recommandations de l'observatoire cantonal de
 l'écosystème forestier.
-8
-
 3 Les communes peuvent prévoir des dérogations au principe de remplacement un pour un dans leur
 
 règlement pour la protection du patrimoine arboré, lorsque l'autorisation dérogatoire de l'article 15 de la
@@ -566,6 +589,9 @@ exigées sur les surfaces agricoles.
 10 La taxe de l'article 16 alinéa 2 de la loi[A] se base au minimum sur les valeurs de l'annexe 4 du présent
 
 règlement. Les communes peuvent prévoir des montants plus élevés dans leur règlement.
+
+9
+
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 
 Section III
@@ -594,8 +620,6 @@ c.
 
 les mesures de protection de la végétation riveraine dans les secteurs soumis à une forte pression
 des activités anthropiques ;
-
-9
 
 d.
 
@@ -636,6 +660,8 @@ l'utilisation des forces hydrauliques[O] (LFH).
 [N] Loi fédérale du 24.01.1991 sur la protection des eaux, RS 814.20
 [O] Loi fédérale du 22.12.1916 sur l'utilisation des forces hydrauliques, RS 721.80
 
+10
+
 Chapitre V
 Art. 24
 
@@ -659,9 +685,6 @@ protégés (art. 7 al. 1, 8 al. 1 let. i et 29 al. 2 LPrPNP)
 
 s'assurer qu'elles soient effectuées par un tiers exploitant. Les frais lui incombent à moins qu'il ne
 bénéficie de subventions.
-
-10
-
 2 Les communes effectuent la surveillance des objets d'importance locale et des arbres remarquables
 
 et s'assurent que les mesures d'entretien nécessaires soient entreprises à temps par les propriétaires
@@ -709,6 +732,8 @@ d.
 les mesures de conservation, d'entretien et de restauration des milieux naturels et les éventuelles
 mesures spécifiques aux espèces ;
 
+11
+
 e.
 
 les modalités et responsabilités d'exécution des mesures ;
@@ -726,8 +751,6 @@ la surveillance de l'objet.
 propriétaires concernés, ainsi que des organisations visées à l'article 66 alinéa 2 de la loi.
 
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
-
-11
 
 Chapitre VI
 
@@ -792,6 +815,8 @@ de vol, à l'altitude, à la période ou à la fréquence, de sorte à assurer l
 objets.
 4 Le survol nécessaire à des opérations de sauvetage est admis sans autorisation.
 
+12
+
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 [P] Ordonnance du 14.11.1973 sur l'aviation, RS 748.01
 
@@ -803,8 +828,6 @@ Art. 29
 
 conditions d'exploitation, afin de limiter les impacts sur la faune et favoriser un paysage nocturne
 naturel.
-
-12
 
 2 Les communes prescrivent les mesures nécessaires dans le cadre du programme d'action communal
 
@@ -856,6 +879,9 @@ cantonal (art. 37 al. 1 LPrPNP)
 1 Sont considérés comme des organismes exotiques envahissant nécessitant des mesures de lutte au
 
 niveau cantonal, conformément à l'article 52 ODE, les organismes :
+
+13
+
 a.
 
 dont il est prouvé qu'ils causent des dommages à l'être humain, aux animaux ou à l'environnement
@@ -867,8 +893,6 @@ b.
 dont il faut supposer qu'ils causent ou causeront des dommages à l'être humain, aux animaux ou à
 l'environnement ou qu'ils portent ou porteront atteinte à la diversité biologique et à l'utilisation
 durable de ses éléments (annexe 6).
-
-13
 
 Art. 33
 
@@ -936,6 +960,8 @@ c.
 
 inscrites et précisées dans les autorisations ou autres décisions délivrées.
 
+14
+
 2 Elle peut en outre soumettre l'exécution des mesures de remplacement ou de reconstitution à une
 
 garantie financière ou exiger que les mesures de remplacement fassent l'objet d'une mention au
@@ -945,7 +971,6 @@ registre foncier.
 
 impartis, l'autorité compétente procède à leur exécution par substitution. Les frais sont mis à la charge
 de l'auteur de l'atteinte.
-14
 
 Art. 35
 
@@ -997,13 +1022,13 @@ des prescriptions propres à concrétiser ces buts.
 ainsi que leur patrimoine administratif respectif. Ils encouragent les personnes morales dans
 lesquelles ils détiennent une participation financière à en faire de même sur les biens-fonds dont elles
 ont la maîtrise.
+15
+
 4 Le canton participe prioritairement aux coûts d'investissement dans la mesure où la compensation
 
 écologique contribue à la mise en œuvre des plans sectoriels ou des conceptions cantonaux.
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 [B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage, RS 451
-
-15
 
 Art. 37
 
@@ -1065,13 +1090,13 @@ du patrimoine naturel et paysager.
 
 défini à l'avance.
 
+16
+
 3 Le service planifie et finance un programme de monitorage et de suivi. Il identifie :
 
 a.
 
 les questions et les domaines pour lesquels la collecte de données est nécessaire ;
-
-16
 
 b.
 
@@ -1140,6 +1165,8 @@ leur mise en réseau, ne peuvent bénéficier de subventions que si elles se con
 sectoriels et aux conceptions ou aux exigences des plans de gestion, des conventions de
 subventionnement ou d'exploitation, ou des contrats de prestations les concernant.
 
+17
+
 Art. 42
 
 Modalités et bases de calcul (art. 57 LPrPNP)
@@ -1147,8 +1174,6 @@ Modalités et bases de calcul (art. 57 LPrPNP)
 1 Les subventions sont octroyées par un forfait ou au moyen d'un pourcentage précisant le montant
 
 maximal des coûts effectifs pris en considération.
-
-17
 
 2 Sous réserve de subventions forfaitaires, le pourcentage des subventions s'élève au maximum à :
 
@@ -1209,6 +1234,8 @@ au département si le montant dépasse Fr. 200'000.-.
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 [R] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
+18
+
 Chapitre X
 Art. 45
 
@@ -1220,8 +1247,6 @@ Contraventions (art. 62 al. 1 LPrPNP)
 
 23c, 23d et 25a LPN[B] est punissable. Elle est sanctionnée par l'amende prescrite à l'article 24a alinéa 1
 LPN[B].
-18
-
 [B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage, RS 451
 
 Art. 46
@@ -1279,6 +1304,8 @@ ainsi que d'autres décisions négatives.
 
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 
+19
+
 Art. 48
 
 Dispositions transitoires
@@ -1292,9 +1319,6 @@ de l'arrêté concernant la protection des escargots du 11 juin 1976[S] restent 
 
 s'appliquent dans la mesure où ils se conforment à la loi et au présent règlement. Est réservé l'article
 71 alinéa 5 de la loi[A] qui concerne exclusivement les arbres remarquables.
-
-19
-
 [A] Loi du 30.08.2022 sur la protection du patrimoine naturel et paysager (BLV 450.11)
 [S] Arrêté du 11.06.1976 concernant la protection des escargots (BLV 922.03.2)
 
@@ -1312,7 +1336,7 @@ Entrée en vigueur
 
 1 Le présent règlement entre en vigueur le 1er juillet 2024.
 
-Annexes
+Annexes 1
 1. Liste des espèces végétales et animales protégées au niveau cantonal - interdiction d'atteinte
 2. Liste des espèces végétales protégées au niveau cantonal - restrictions de récolte
 3. Interventions sans préjudice pour la conservation du patrimoine arboré
@@ -1326,6 +1350,10 @@ aux animaux ou à l'environnement ou qu'ils portent ou porteront atteinte à la 
 l'utilisation durable de ses éléments
 7. Modalités de calcul des subventions
 8. Liste et montants des amendes d'ordre
+
+1
+
+Modifié par le règlement du 11.12.2024 entré en vigueur le 01.01.2025
 
 20
 
@@ -1416,29 +1444,12 @@ niveau cantonal restrictions de récolte
 Annexe 2
 Liste des espèces végétales protégées au niveau cantonal – restrictions de récolte
 (Art. 8 al. 3 RLPrPNP)
-
 Groupe
 
 Nom français
 
 Nom Latin
 
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Champignons
-Plantes vasculaires & macroalgues
-Plantes vasculaires & macroalgues
-Plantes vasculaires & macroalgues
-Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
@@ -1457,32 +1468,16 @@ Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 
-Amanite des césars
-Cèpe bronzé
-Clavaire chou-fleur
-Chanterelle jaune et violette
-Chanterelle noircissante
-Hydne blanc
-Hygrophore russule
-Chaga
-Pleurote corne d'abondance
-Pleurote de panicaut
-Polypore pied-de-chèvre
-Verpe de Bohême
 Anthéric faux-lis
+Anthéric rameux
 Grémil pourpre bleu
 Buphtalme à feuilles de saule
-Souci des champs
 Campanule à larges feuilles
-Laîche souchet
-Céphalaire des Alpes
 Baguenaudier
 Cyclamen de Naples
 Cyclamen d'Europe
-Souchet long
 Bois-gentil
 Oeillet des chartreux
-Filipendule à six pétales
 Gentiane acaule
 Gentiane à feuilles d'asclépiade
 Gentiane de Clusius
@@ -1494,32 +1489,16 @@ Narcisses (toutes les espèces
 indigènes)
 Ornithogale des Pyrénées
 
-Amanita caesarea
-Boletus aereus
-Ramaria botrytis
-Craterellus ianthinoxanthus
-Craterellus melanoxeros
-Hydnum albidum sensu lato (y.c. Hydnum reginae)
-Hygrophorus russula
-Inonotus obliquus
-Pleurotus cornucopiae
-Pleurotus eryngii
-Scutiger pes-caprae (= Albatrellus pes-caprae)
-Verpa bohemica
 Anthericum liliago
+Anthericum ramosum
 Buglossoides purpurocaerulea
 Buphthalmum salicifolium
-Calendula arvensis
 Campanula latifolia
-Carex pseudocyperus
-Cephalaria alpina
 Colutea arborescens subsp. arborescens
 Cyclamen hederifolium
 Cyclamen purpurascens
-Cyperus longus
 Daphne mezereum
 Dianthus carthusianorum subsp. carthusianorum
-Filipendula vulgaris
 Gentiana acaulis
 Gentiana asclepiadea
 Gentiana clusii
@@ -1528,7 +1507,20 @@ Leucojum vernum
 Lunaria rediviva
 Muscari comosum
 
-Plantes vasculaires & macroalgues
+Grassettes (espèces non menacées)
+Pulsatille d'Autriche
+Renoncule thora
+Rhododendron ferrugineux (dans le
+Jura)
+Fragon
+Rubaniers (espèces non menacées,
+non prioritaires)
+Tanaisie en corymbe
+
+Pinguicula sp. (espèces non menacées)
+Pulsatilla alpina
+Ranunculus thora
+
 Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
@@ -1539,27 +1531,16 @@ Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 Plantes vasculaires & macroalgues
 
-Mai 2024
+Novembre 2024
 
 Narcissus sp.
 Ornithogalum pyrenaicum
 
-Grassettes (espèces non menacées) Pinguicula sp.
-Pulsatille d'Autriche
-Pulsatilla alpina
-Renoncule thora
-Ranunculus thora
-Rhododendron ferrugineux (dans le
-Jura)
 Rhododendron ferrugineum
-Fragon
 Ruscus aculeatus
-Rubaniers (toutes les espèces)
-Sparganium sp.
-Tanaisie en corymbe
+Sparganium sp. (espèces non menacées, non
+prioritaires)
 Tanacetum corymbosum
-Anthéric rameux
-Anthericum ramosum
 
 Page 1 de 1
 
@@ -5012,31 +4993,30 @@ aux espèces animales et végétales (et à leur
 espace vital), inscrites à l’annexe 1 du
 RLPrPNP
 Violer, hors des objets protégés au sens des
-art. 24 à 27 de la LPrPNP, l’interdiction de
-cueillir, dans une quantité qui excède ce qui
-peut être tenu dans la main, les espèces
+art. 24 à 27 LPrPNP, l’interdiction de cueillir,
+dans une quantité qui excède ce qui peut
+être tenu dans la main, les espèces
 végétales mentionnés dans l’annexe 2 du
 RLPrPNP
 Ne pas respecter l’interdiction de ramasser
 des escargots de bourgogne dans les objets
-protégés au sens des art. 24 à 27 de la
-LPrPNP
+protégés au sens des art. 24 à 27 LPrPNP
 Violer l’interdiction de ramasser les
 escargots de Bourgogne dont la coquille à
 un diamètre inférieur à 35 mm
 Violer l’interdiction de récolter des petits
-fruits avec in instrument de masse, tels que
-des peignes
+fruits avec un instrument de masse, tels
+que des peignes
 Violer l’obligation de disposer d’une
 autorisation pour la récolte à des fins
 lucratives d’espèces végétales indigènes
 non protégées
 Violer l’interdiction de récolter des
-champignons à des fins domestiques hors
-des jardins et vergers privés du premier au
-sept de chaque mois ou dans des quantités
-excédant deux kg par jour et par personne,
-ou entre vingt et sept heures
+champignons non protégés à des fins
+domestiques hors des jardins et vergers
+privés dans des quantités excédant deux kg
+par jour et par personne ou entre vingt et
+sept heures
 
 2
 
@@ -5058,7 +5038,7 @@ ou entre vingt et sept heures
 
 11
 
-Mai 2024
+Novembre 2024
 
 Montant de l’amende
 
@@ -5125,11 +5105,15 @@ Infraction
 12
 
 Violer l’obligation de disposer d’une
-autorisation pour le ramassage des
-escargots non protégées à des fins lucratives
+autorisation pour la récolte des
+champignons non protégés à des fins
+lucratives
 Violer l’interdiction de récolter des
-champignons par grattage, râtelage du sol
-ou tout autre moyen
+champignons non protégés par grattage,
+râtelage du sol ou tout autre moyen
+permettant un prélèvement de masse
+Détruire des champignons sans but de
+récolte
 Violer l’obligation de disposer d’une
 autorisation pour la récolte à des fins
 lucratives d’espèces minérales et fossiles
@@ -5138,7 +5122,7 @@ minérales et fossiles à des fins domestiques
 dans des quantités excédant, matrice
 comprise, 20 kg par jour et par personne
 Violer l’interdiction d’effectuer les travaux
-d’entretien des haies et bosquets du 16er
+d’entretien des haies et bosquets du 16
 mars au 30 août
 Violer l’interdiction de planter des espèces
 exotiques envahissantes mentionnées à
@@ -5151,8 +5135,8 @@ autorisation, un objet porté aux inventaires
 ou bénéficiant d’une mesure spéciale de
 protection avec un aéronef civil sans
 occupant de moins de 30 kg
-Violer l’interdiction d’éclairer le ciel dans les
-zones qui font partie ou bordent
+Violer l’interdiction d’éclairer le ciel dans
+les zones qui font partie ou bordent
 l’infrastructure écologique, ainsi que dans
 les objets portés aux inventaires ou
 protégés
@@ -5160,7 +5144,6 @@ protégés
 13
 
 14
-
 15
 
 16
@@ -5173,7 +5156,9 @@ protégés
 
 20
 
-Mai 2024
+21
+
+Novembre 2024
 
 Montant de l’amende
 
@@ -5187,17 +5172,21 @@ CHF 150.-
 
 Art. 12 al. 3 RLPrPNP
 
-CHF 150.-
+CHF 100.-
 
-Art.14 al. 1 RLPrPNP
-
-CHF 150.-
-
-Art.14 al. 1 RLPrPNP
+Art. 12 al. 3bis RLPrPNP
 
 CHF 150.-
 
-Art. 18 al.1 RLPrPNP
+Art. 14 al. 1 RLPrPNP
+
+CHF 150.-
+
+Art. 14 al. 1 RLPrPNP
+
+CHF 150.-
+
+Art. 18 al. 1 RLPrPNP
 
 CHF 150.-
 
@@ -5214,6 +5203,6 @@ Art. 28 al. 1 RLPrPNP
 
 CHF 150.-
 
-Art 30 al. 2. RLPrPNP
+Art. 30 al. 2 RLPrPNP
 
 Page 2 sur 2
