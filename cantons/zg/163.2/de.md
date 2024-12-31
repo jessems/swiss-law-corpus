@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "163.2"
 title: "Verordnung über die Fähigkeitsprüfung für den Anwaltsberuf und die Beurkundungsprüfung für Rechtsanwältinnen und Rechtsanwälte"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/163.2/versions/2276/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/163.2/versions/2659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fähigkeitsprüfung für den Anwaltsberuf und die Beurku
 
 (Anwaltsprüfungsverordnung)
 
-Vom 12. November 2021 (Stand 1. Januar 2022)
+Vom 12. November 2021 (Stand 1. Januar 2025)
 
 Das Obergericht des Kantons Zug,
 
@@ -48,30 +48,35 @@ beschliesst:
 
 <sup>2</sup> Sie ist nicht öffentlich.
 
-###### § 3 Schriftliche Prüfung; Inhalt
+###### § 3 Schriftliche Prüfung; Inhalt und Ablauf \*
 
-<sup>1</sup> Die schriftliche Prüfung besteht aus der Fallbearbeitung in zwei Rechtsgebieten und aus der Erstellung öffentlicher Urkunden samt Beantwortung von Ergänzungsfragen (Beurkundungsprüfung).
+<sup>1</sup> Die schriftliche Prüfung umfasst die folgenden drei Gebiete: \*
 
-<sup>2</sup> Bei der Fallbearbeitung werden folgende Rechtsgebiete geprüft:
+- a) \* Fallbearbeitung im Zivilrecht und Zivilprozessrecht inkl. Gerichtsorganisation, wobei dieser Teil auch Fragen zum Schuldbetreibungs- und Konkursrecht enthalten kann;
+- b) \* Fallbearbeitung im Strafrecht und Strafprozessrecht inkl. Gerichtsorganisation oder im Staats- und Verwaltungsrecht inkl. Verwaltungsrechtspflege;
+- c) \* Erstellung öffentlicher Urkunden samt Beantwortung von Ergänzungsfragen (Beurkundungsprüfung).
 
-- a) Zivilrecht und Zivilprozessrecht inkl. Gerichtsorganisation;
-- b) Strafrecht und Strafprozessrecht inkl. Gerichtsorganisation oder Staats- und Verwaltungsrecht inkl. Verwaltungsrechtspflege.
+Das Gebiet gemäss Bst. b wird spätestens drei Wochen vor dem Prüfungstermin bekannt gegeben.
 
-Die Prüfung gemäss Bst. a kann auch Fragen zum Schuldbetreibungs- und Konkursrecht enthalten. Das zu prüfende Rechtsgebiet gemäss Bst. b wird jeweils drei Wochen vor dem Prüfungstermin bekannt gegeben.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für die Bearbeitung der Fälle und die Beurkundungsprüfung stehen der Kandidatin bzw. dem Kandidaten je fünf Stunden zur Verfügung.
+<sup>3</sup> Für die Prüfung in den drei Gebieten stehen je fünf Stunden zur Verfügung. \*
 
-<sup>4</sup> Die schriftliche Prüfung ist unter Aufsicht in der Regel im Zeitraum einer Woche abzulegen.
+<sup>4</sup> Die schriftliche Prüfung ist unter Aufsicht im Zeitraum einer Woche abzulegen. \*
+
+<sup>5</sup> Wird die Prüfung in mindestens einem Gebiet aus entschuldbarem Grund nicht angetreten oder abgebrochen, gilt die Kandidatin bzw. der Kandidat für die ganze Prüfung als entschuldigt. Beim nachfolgenden Termin ist die Prüfung wiederum in sämtlichen Gebieten abzulegen. \*
 
 ###### § 4 Schriftliche Prüfung; Bewertung und Wiederholung
 
-<sup>1</sup> Die einzelnen Arbeiten werden als gut, genügend oder ungenügend bewertet.
+<sup>1</sup> Die Arbeiten in den einzelnen Gebieten werden als gut, genügend oder ungenügend bewertet. \*
 
-<sup>2</sup> Die schriftliche Prüfung ist bestanden, wenn die Kommission alle drei Arbeiten mindestens als genügend bewertet.
+<sup>2</sup> Die schriftliche Prüfung ist bestanden, wenn die Kommission die Arbeiten in allen drei Gebieten mindestens als genügend bewertet. \*
 
-<sup>3</sup> Wird eine Arbeit als ungenügend bewertet, ist die Prüfung im betreffenden Rechtsgebiet zu wiederholen. Die Wiederholungsprüfung ist in der Regel innert sechs Monaten abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt der Wiederholung. In begründeten Fällen kann sie bzw. er diese Frist erstrecken.
+<sup>3</sup> Wird eine Arbeit als ungenügend bewertet, ist die Prüfung im betreffenden Gebiet zu wiederholen. Die Wiederholungsprüfung ist in der Regel innert sechs Monaten abzulegen. Die Präsidentin bzw. der Präsident der Kommission bestimmt den Zeitpunkt der Wiederholung. In begründeten Fällen kann sie bzw. er diese Frist erstrecken. \*
 
-<sup>4</sup> Wird auch bei der Wiederholung eine Arbeit als ungenügend bewertet, so wird die Kandidatin bzw. der Kandidat abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist nach Ablauf von zwei Jahren zulässig.
+<sup>3a</sup> Die Wiederholungsprüfung ist unter Aufsicht im Zeitraum einer Woche abzulegen. Wird sie in mindestens einem Gebiet aus entschuldbarem Grund nicht angetreten oder abgebrochen, gilt die Kandidatin bzw. der Kandidat für die ganze Prüfung als entschuldigt. Beim nachfolgenden Termin ist die Wiederholungsprüfung in allen vor Antritt der Wiederholungsprüfung noch nicht bestandenen Gebieten abzulegen. \*
+
+<sup>4</sup> Wird auch eine Arbeit der Wiederholungsprüfung als ungenügend bewertet, so wird die Kandidatin bzw. der Kandidat abgewiesen, womit die Zulassung zur Anwaltsprüfung erlischt. Ein erneutes Gesuch um Zulassung ist nach Ablauf von zwei Jahren zulässig. \*
 
 ###### § 5 Mündliche Prüfung; Zulassung und Inhalt
 
@@ -145,7 +150,7 @@ Die Prüfung gemäss Bst. a kann auch Fragen zum Schuldbetreibungs- und Konkursr
 - e) ein Auszug aus dem Betreibungsregister;
 - f) eine Bestätigung über das Gegenrecht des Patentkantons im Sinne von § 2 Abs. 3 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^4];
 - g) der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
-- h) eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch ausserkantonal nicht definitiv abgewiesen wurde.
+- h) \* eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch ausserkantonal nicht endgültig abgewiesen wurde.
 
 <sup>3</sup> Personen, welche in einem kantonalen Anwaltsregister eingetragen sind, können anstelle der Beilagen gemäss Abs. 2 Bst. b–e einen Registerauszug beilegen.
 
@@ -268,12 +273,42 @@ GS 2021/059
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 12.11.2021 | 01.01.2022 | Erlass | Erstfassung | GS 2021/059 |
+| 23.10.2024 | 01.01.2025 | § 3 | Titel geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1, a) | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1, b) | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 1, c) | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 2 | aufgehoben | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 3 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 4 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 3 Abs. 5 | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 1 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 2 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 3 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 3a | eingefügt | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 4 Abs. 4 | geändert | GS 2024/084 |
+| 23.10.2024 | 01.01.2025 | § 13 Abs. 2, h) | geändert | GS 2024/084 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.11.2021 | 01.01.2022 | Erstfassung | GS 2021/059 |
+| § 3 | 23.10.2024 | 01.01.2025 | Titel geändert | GS 2024/084 |
+| § 3 Abs. 1 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 3 Abs. 1, a) | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 3 Abs. 1, b) | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 3 Abs. 1, c) | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 3 Abs. 2 | 23.10.2024 | 01.01.2025 | aufgehoben | GS 2024/084 |
+| § 3 Abs. 3 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 3 Abs. 4 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 3 Abs. 5 | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 4 Abs. 1 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 4 Abs. 2 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 4 Abs. 3 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 4 Abs. 3a | 23.10.2024 | 01.01.2025 | eingefügt | GS 2024/084 |
+| § 4 Abs. 4 | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
+| § 13 Abs. 2, h) | 23.10.2024 | 01.01.2025 | geändert | GS 2024/084 |
 
 [^1]: BGS 163.1
 [^2]: BGS 223.1
