@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/235102/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ Gesetz
 über die Organisation und die Geschäftsführung des
 Landrates *
 (Landratsgesetz, LRG)
-vom 4. Februar 1998 (Stand 1. Februar 2024)
+vom 4. Februar 1998 (Stand 1. Januar 2025)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung,
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -259,14 +260,15 @@ Genehmigung von interkantonalen Verträgen;
 Ausübung der dem Kanton zustehenden Rechte der Initiative und
 des Referendums in eidgenössischen Angelegenheiten;
 8.
-Beschlussfassung über alle Ausgaben, die durch das Bundesrecht dem Kanton verbindlich vorgeschrieben sind, sowie über
-alle Ausgaben, für die dem Landrat durch die Kantonsverfassung9) oder durch besondere Gesetze Vollmacht erteilt ist;
+Beschlussfassung über alle Ausgaben, die durch das Bundesrecht dem Kanton verbindlich vorgeschrieben sind, sowie über alle Ausgaben, für die dem Landrat durch die Kantonsverfassung9)
+oder durch besondere Gesetze Vollmacht erteilt ist;
 9.
 Festsetzung des jährlichen Voranschlags und Genehmigung der
 Staatsrechnung;
 10. Ausübung der Oberaufsicht über die kantonalen Gewalten;
 11. * Kenntnisnahme des Legislaturprogramms und der Jahreszielplanung;
 11a. * Genehmigung beziehungsweise Kenntnisnahme des Finanzplanes;
+11b. * Stellungnahme zu Planungsberichten des Regierungsrates;
 12. Festlegung des Kantonswappens;
 13. Genehmigung von Grenzbereinigungen mit Nachbarkantonen unter Vorbehalt der Zustimmung der betroffenen Gemeinde.
 2.2 Landratsbüro und Landratspräsidium
@@ -288,8 +290,6 @@ Das Landratsbüro hat folgende Aufgaben und Befugnisse:
 formelle Vorberatung der Landratsgeschäfte;
 2.
 Aufstellung der Tagesordnung für die Sitzungen des Landrates;
-3.
-Ausarbeitung der Wahlvorschläge für die vom Landrat vorzunehmenden Wahlen;
 1
 
 9)
@@ -299,6 +299,9 @@ NG 111
 5
 
 151.1
+3.
+
+Ausarbeitung der Wahlvorschläge für die vom Landrat vorzunehmenden Wahlen;
 3a. * Zuweisung von Vorlagen an parlamentarische Kommissionen und
 Koordination der Arbeiten der parlamentarischen Kommissionen;
 4. * Vorbereitung der Wahlen von Mitarbeiterinnen und Mitarbeitern
@@ -341,13 +344,6 @@ Eingaben, deren Behandlung nicht in die Zuständigkeit des Landrates
 fallen, überweist es an die zuständige Behörde.
 4
 
-Art. 17
-
-Landratspräsidium
-
-Die Landratspräsidentin oder der Landratspräsident vertritt den Landrat nach aussen.
-1
-
 10)
 
 6
@@ -355,6 +351,13 @@ Die Landratspräsidentin oder der Landratspräsident vertritt den Landrat nach a
 NG 165
 
 151.1
+Art. 17
+
+Landratspräsidium
+
+Die Landratspräsidentin oder der Landratspräsident vertritt den Landrat nach aussen.
+1
+
 Sie beziehungsweise er leitet die Sitzungen des Landrates und des
 Landratsbüros.
 2
@@ -407,14 +410,16 @@ Der Aufsichtskommission können nicht angehören:
 Mitglieder von Organen der selbstständigen kantonalen Anstalten;
 2.
 Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung;
-3.
-Mitarbeiterinnen und Mitarbeiter der von der Aufsichtskommission
-beaufsichtigten selbstständigen kantonalen Anstalten.
 1
 
 7
 
 151.1
+3.
+
+Mitarbeiterinnen und Mitarbeiter der von der Aufsichtskommission
+beaufsichtigten selbstständigen kantonalen Anstalten.
+
 Der Justizkommission können nicht angehören:
 1.
 im kantonalen Anwaltsregister eingetragene Rechtsanwältinnen
@@ -463,8 +468,6 @@ die Geschäftsführung des Regierungsrates und der ihm unterstellten Verwaltung;
 2.
 die Geschäftsführung und die Jahresrechnung der kantonalen
 selbstständigen Anstalten mit Ausnahme der Nidwaldner Kantonalbank;
-3.
-die Erfüllung der Aufträge, die der Landrat dem Regierungsrat erteilt hat.
 1
 
 11)
@@ -476,6 +479,10 @@ NG 511.1
 NG 165.1
 
 151.1
+3.
+
+die Erfüllung der Aufträge, die der Landrat dem Regierungsrat erteilt hat.
+
 Sie kann über den Inhalt und die Gestaltung der Rechenschaftsberichte verbindliche Weisungen erteilen.
 2
 
@@ -870,10 +877,8 @@ Art. 43
 
 Auskunftspflicht
 
-Personen aus der Verwaltung sind verpflichtet, der Untersuchungskommission über Wahrnehmungen bezüglich des Untersuchungsgegenstandes, die sie in Ausübung ihres Dienstes gemacht haben und die
-ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft
-zu erteilen sowie allfällige Akten zu nennen, die den Gegenstand der
-Untersuchung betreffen.
+Personen aus der Verwaltung sind verpflichtet, der Untersuchungskommission über Wahrnehmungen bezüglich des Untersuchungsgegenstandes, die sie in Ausübung ihres Dienstes gemacht haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu
+erteilen sowie allfällige Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
 1
 
 15
@@ -997,11 +1002,11 @@ Die Parlamentarische Initiative beantragt in der Form des ausgearbeiteten Entwur
 und Antragstellung an eine Kommission.
 1
 
-Die Motion beantragt die Einleitung einer Verfassungs- oder Gesetzesänderung oder den Erlass einer in die Zuständigkeit des Landrates fallenden Verfügung oder eines Beschlusses.
+Die Motion beantragt die Einleitung einer Verfassungs- oder Gesetzesänderung oder den Erlass eines in die Zuständigkeit des Landrates fallenden Beschlusses oder einen Planungsbericht des Regierungsrates
+über wichtige Planungen der Staatstätigkeit. *
 2
 
-Das Postulat beauftragt den Regierungsrat, einen Gegenstand oder
-eine Massnahme aus dem Geschäftsbereich des Landrates, des Regierungsrates oder der Verwaltung zu prüfen; es kann auch einen Bericht
+Das Postulat beauftragt den Regierungsrat, einen Gegenstand oder eine Massnahme aus dem Geschäftsbereich des Landrates, des Regierungsrates oder der Verwaltung zu prüfen; es kann auch einen Bericht
 über einen anderen Gegenstand oder die Einsetzung einer Sachverständigenkommission verlangen.
 3
 
@@ -1018,9 +1023,8 @@ der nächstfolgenden Landratssitzung mündlich beantwortet.
 6
 
 Die Anmerkung ist eine kurze Feststellung oder eine Anregung zum
-Legislaturprogramm, zur Jahreszielplanung, zum Finanzplan oder zum
-Rechenschaftsbericht des Regierungsrates beziehungsweise einer
-selbstständigen kantonalen Anstalt. *
+Legislaturprogramm, zur Jahreszielplanung, zum Finanzplan, zu Planungsberichten oder zum Rechenschaftsbericht des Regierungsrates
+beziehungsweise einer selbstständigen kantonalen Anstalt. *
 7
 
 5 Übergangs- und Schlussbestimmungen
@@ -1051,7 +1055,7 @@ Art. 56
 
 3. Gesetz über das Veterinärwesen
 
-Das Gesetz vom 27. April 1969 über das Veterinärwesen 18) lautet neu:
+Das Gesetz vom 27. April 1969 über das Veterinärwesen18) lautet neu:
 …
 1
 
@@ -1135,7 +1139,7 @@ Es tritt auf den 1. Juli 1998 in Kraft und ist in die Gesetzessammlung
 aufzunehmen.
 2
 
-Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 24. Juni 1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung) 21).
+Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 24. Juni 1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung)21).
 3
 
 21)
@@ -1145,6 +1149,7 @@ A 1992, 1093, usw.
 20
 
 151.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1539,9 +1544,40 @@ eingefügt
 
 2024-001
 
+25.09.2024
+
+01.01.2025
+
+Art. 14 Abs. 2, 11b.
+
+eingefügt
+
+2024-049
+
+25.09.2024
+
+01.01.2025
+
+Art. 53 Abs. 2
+
+geändert
+
+2024-049
+
+25.09.2024
+
+01.01.2025
+
+Art. 53 Abs. 7
+
+geändert
+
+2024-049
+
 22
 
 151.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1642,6 +1678,16 @@ Art. 14 Abs. 2, 11a.
 eingefügt
 
 A 2003, 1461, A 2004, 56
+
+Art. 14 Abs. 2, 11b.
+
+25.09.2024
+
+01.01.2025
+
+eingefügt
+
+2024-049
 
 Art. 15
 
@@ -1893,16 +1939,6 @@ totalrevidiert
 
 A 2008, 179, 694
 
-Art. 50
-
-22.10.2003
-
-01.07.2004
-
-totalrevidiert
-
-A 2003, 1461, A 2004, 56
-
 23
 
 151.1
@@ -1916,6 +1952,26 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 50
+
+22.10.2003
+
+01.07.2004
+
+totalrevidiert
+
+A 2003, 1461, A 2004, 56
+
+Art. 53 Abs. 2
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-049
+
 Art. 53 Abs. 7
 
 22.10.2003
@@ -1925,6 +1981,16 @@ Art. 53 Abs. 7
 geändert
 
 A 2003, 1461, A 2004, 56
+
+Art. 53 Abs. 7
+
+25.09.2024
+
+01.01.2025
+
+geändert
+
+2024-049
 
 Art. 60a
 
