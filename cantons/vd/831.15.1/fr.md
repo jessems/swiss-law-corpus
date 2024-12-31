@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.15.1"
 title: "RÈGLEMENT sur les agences d'assurances sociales"
 lang: "fr"
-version: "2004-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2e671c58-b7f5-4211-b36b-05def5b5f3e9/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.15.1?id=6187ed88-a6cd-4ead-a5dc-c1e1adbd7784"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18748"
 format: "portal-html"
 ---
@@ -171,7 +171,9 @@ arrête
 
 ###### Art. 22 Financement des frais de fonctionnement[^10]
 
-<sup>1</sup> L'association RAS finance les frais de fonctionnement de ses agences et de l'agent régional, selon une clé de répartition financière établie par les communes membres.
+<sup>1</sup> Pour l'ensemble des missions communales, l'association RAS finance les frais de fonctionnement de ses agences et de l'agent régional, selon une clé de répartition financière établie par les communes membres.
+
+<sup>2</sup> Pour l'ensemble des missions sociales cantonales, les frais de fonctionnement reconnus des agences et des agents régionaux sont, le cas échéant par l'intermédiaire du département, à la charge de l'Etat.
 
 ###### Art. 23 Contribution de la Caisse cantonale de compensation
 
@@ -224,6 +226,10 @@ arrête
 
 # Chapitre IX Dispositions finales
 
+###### Art. 29a Disposition transitoire du règlement du 15 janvier 2025[^11]
+
+<sup>1</sup> La modification du 15 janvier 2025 de l'article 22 prend effet au 1er janvier 2025.
+
 ###### Art. 30 Abrogation
 
 <sup>1</sup> L'arrêté du 4 juillet 1973 sur les agences communales d'assurances sociales est abrogé.
@@ -241,4 +247,5 @@ arrête
 [^7]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
 [^8]: Loi du 14.09.1993 instituant l'office de l'assurance-invalidité pour le Canton de Vaud (BLV 831.01)
 [^9]: Voir l'organigramme de l'Etat de Vaud
-[^10]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 2; entrée en vigueur au 01.01.2025; Introduction Art. 29a; entrée en vigueur au 01.01.2025)
+[^10]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 2; entrée en vigueur au 01.01.2025)
+[^11]: Historique: Modif. 1 du 15.01.2025 (Introduction Art. 29a; entrée en vigueur au 01.01.2025)
