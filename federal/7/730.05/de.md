@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-762-20230101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2006-762-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren und Aufsichtsabgaben im Energiebereich
 
 (GebV-En)<sup>[^1]</sup>
 
-vom 22. November 2006 (Stand am 1. Januar 2023)
+vom 22. November 2006 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -333,7 +333,7 @@ Anhang 3
 
 (Art. 14*b*)
 
-# Gebührenrahmen im Bereich des Herkunftsnachweiswesens
+# Gebührenrahmen im Bereich des Herkunftsnachweises für Elektrizität
 
 |  | Gebühr in Franken | Einheit |
 |---|---|---|
@@ -348,6 +348,26 @@ Anhang 3
 | Erstellung von Daueraufträgen | max. 200 | pro Geschäftsfall |
 | 3. Entwertung |  |  |
 | Entwertung von Herkunftsnachweisen | max. 0.03 | pro MWh |
+| Erstellung einer Entwertungsbestätigung | max. 100 | pro Geschäftsfall |
+
+Anhang 4
+
+(Art. 14*b*)
+
+# Gebührenrahmen im Bereich des Herkunftsnachweises für Brenn- und Treibstoffe
+
+|  | Gebühr <br>in Franken | Einheit |
+|---|---|---|
+| 1. Registrierung und Erfassung |  |  |
+| Grundgebühr für eine Produktionsanlage, nach Anlagetyp | max. 200 | pro Jahr |
+| Grundgebühr für ein Benutzerkonto, nach Kontotyp | max. 200 | pro Jahr |
+| 2. Transaktionen |  |  |
+| Ausstellung von Herkunftsnachweisen, nach Anlagentyp | max. 0,2 | pro MWh |
+| Weitergabe von Herkunftsnachweisen im Inland | max. 0,2 | pro MWh |
+| Import und Export von Herkunftsnachweisen | max. 0,2 | pro MWh |
+| Erstellung von Daueraufträgen | max. 200 | pro Geschäftsfall |
+| 3. Entwertung |  |  |
+| Entwertung von Herkunftsnachweisen | max. 0,20 | pro MWh |
 | Erstellung einer Entwertungsbestätigung | max. 100 | pro Geschäftsfall |
 
 [^1]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008 (SR 734.71).

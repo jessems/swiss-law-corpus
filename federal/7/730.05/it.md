@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordinanza del 22 novembre 2006 sugli emolumenti e sulle tasse di vigilanza nel settore dell'energia (OE-En)"
 short: "OE-En"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-762-20230101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2006-762-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordinanza<br>sugli emolumenti e sulle tasse di vigilanza nel settore dell’energia (OE-En)<sup>[^1]</sup>
 
-del 22 novembre 2006 (Stato 1° gennaio 2023)
+del 22 novembre 2006 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -330,7 +330,7 @@ Allegato 3
 
 (art. 14*b*)
 
-# Emolumenti riscossi nell’ambito delle garanzie di origine
+# Emolumenti riscossi nell’ambito delle garanzie di origine per l’elettricità
 
 |  | Emolumento in franchi | Unità |
 |---|---|---|
@@ -347,6 +347,26 @@ Allegato 3
 | Annullamento di garanzie di origine | max. 0.03 | per MWh |
 | Elaborazione di una conferma di annullamento | max. 100 | per operazione |
 
+Allegato 4
+
+(art. 14*b*)
+
+# Emolumenti riscossi nell’ambito delle garanzie di origine per combustibili e carburanti
+
+|  | Emolumento <br>in franchi | Unità |
+|---|---|---|
+| 1. Registrazione e rilevamento |  |  |
+| Emolumento di base per un impianto di produzione, a seconda del tipo di impianto | max. 200 | all’anno |
+| Emolumento di base per un conto utente, a seconda del tipo di conto | max. 200 | all’anno |
+| 2. Transazioni |  |  |
+| Rilascio di garanzie di origine, a seconda del tipo di impianto | max. 0,2 | per MWh |
+| Trasmissione di garanzie di origine a livello nazionale | max. 0,2 | per MWh |
+| Importazione ed esportazione di garanzie di origine | max. 0,2 | per MWh |
+| Registrazione di un ordine permanente | max. 200 | per operazione |
+| 3. Annullamento |  |  |
+| Annullamento di garanzie di origine | max. 0,20 | per MWh |
+| Elaborazione di una conferma di annullamento | max. 100 | per operazione |
+
 [^1]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
 [^2]: RS 641.71
 [^3]: RS 721.101
@@ -359,39 +379,39 @@ Allegato 3
 [^10]: RS 814.20
 [^11]: RS 814.50
 [^12]: RS 172.010
-[^13]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
-[^14]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
+[^13]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^14]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
 [^15]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
 [^16]: RS 172.041.1
-[^17]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7101).
-[^18]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^19]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
-[^20]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
-[^21]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^22]: Nuova espressione giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101). Di detta mod. è tenuto conto in tutto il testo.
+[^17]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Abrogato dalla cifra I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7101).
+[^18]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^19]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^20]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
+[^21]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^22]: Nuova espressione giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101). Di detta mod. è tenuto conto in tutto il testo.
 [^23]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
 [^24]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^25]: Introdotto dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^25]: Introdotto dalla cifra I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
 [^26]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
 [^27]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^28]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^29]: Introdotta dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
-[^30]: Nuovo testo giusta il n. I dell’O del 2 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
-[^31]: Introdotto dal n. II dell’all. all’O del 17 ott. 2012 sugli impianti di accumulazione, in vigore dal 1° gen. 2013 (RU 2012 5995).
-[^32]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^28]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^29]: Introdotta dalla cifra I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^30]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^31]: Introdotto dalla cifra II dell’all. all’O del 17 ott. 2012 sugli impianti di accumulazione, in vigore dal 1° gen. 2013 (RU 2012 5995).
+[^32]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
 [^33]: RS 730.03
-[^34]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
-[^35]: Introdotta dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1427).
-[^36]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
-[^37]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
-[^38]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5739).
-[^39]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^34]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
+[^35]: Introdotta dalla cifra I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1427).
+[^36]: Nuovo testo giusta la cifra I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
+[^37]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
+[^38]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Nuovo testo giusta la cifra I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5739).
+[^39]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
 [^40]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^41]: Introdotto dal n. III 1 dell’O del 7 mar. 2014 (RU 2014 611). Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^41]: Introdotto dalla cifra III n. 1 dell’O del 7 mar. 2014 (RU 2014 611). Nuovo testo giusta la cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
 [^42]: RS 730.01
-[^43]: Introdotta dal n. I dell’O del 1° giu. 2015, in vigore dal 13 mag. 2015 (RU 2015 1427).
+[^43]: Introdotta dalla cifra I dell’O del 1° giu. 2015, in vigore dal 13 mag. 2015 (RU 2015 1427).
 [^44]: [RU 2000 746; 2006 4889 all. 2 n. 4; 2008 2745 all. n. 4; 2013 749 III; 2015 4791 all. n. 1. RU 2019 2205 art. 35]. Vedi ora l'O del 26 giu. 2019 (RS 746.11).
-[^45]: Introdotto dal n. I dell’O del 1° nov. 2017 /RU 2017 7101). Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
-[^46]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^45]: Introdotto dalla cifra I dell’O del 1° nov. 2017 /RU 2017 7101). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^46]: Introdotto dalla cifra I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
 [^47]: [RU 1985 1477; 1993 2598; 1995 4959; 1997 2128, 2779 II 43; 1999 15]
 [^48]: Le mod. possono essere consultate alla RU 2006 4889.
