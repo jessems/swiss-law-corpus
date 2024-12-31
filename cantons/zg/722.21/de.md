@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.21"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.21/versions/2399/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.21/versions/2641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20578"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über den Feuerschutz \*
 
 (Feuerschutzgesetz, FSG)
 
-Vom 15. Dezember 1994 (Stand 1. Januar 2023)
+Vom 15. Dezember 1994 (Stand 1. Januar 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -98,7 +98,7 @@ beschliesst:
 <sup>2</sup> Die Gebäudeversicherung Zug \*
 
 - a) erlässt Weisungen und überwacht den Vollzug der Vorschriften im Bereich des vorbeugenden Brandschutzes und des Feuerwehrwesens und übt die Aufsicht über die Löschwasserversorgung aus;
-- b) \* entscheidet bei erhöhter Brandgefahr infolge Trockenheit oder Wasserknappheit über vorsorgliche Feuerschutzmassnahmen, insbesondere über ein Feuerverbot im Freien und ein Verbot zum Abbrennen von Feuerwerk;
+- b) \* entscheidet bei erhöhter Brandgefahr infolge Trockenheit oder Wasserknappheit zusammen mit dem Amt für Wald und Wild über vorsorgliche Feuerschutzmassnahmen, insbesondere über ein Feuerverbot im Freien und ein Verbot zum Abbrennen von Feuerwerk;
 - c) entscheidet, welche Betriebe eine eigene Feuerwehr aufzustellen, auszurüsten und zu unterhalten haben;
 - d) koordiniert und überwacht die Ausbildung der Gemeinde- und Betriebsfeuerwehren sowie der Stützpunktfeuerwehr, legt deren Grundausrüstung fest und berät sie bei Materialanschaffungen;
 - e) \* führt die Bau- und Schlusskontrollen durch;
@@ -709,6 +709,8 @@ GS 25, 39
 | 02.06.2022 | 01.01.2023 | § 59 | aufgehoben | GS 2022/071 |
 | 02.06.2022 | 01.01.2023 | § 65 Abs. 2 | aufgehoben | GS 2022/071 |
 | 02.06.2022 | 01.01.2023 | § 65 Abs. 5 | eingefügt | GS 2022/071 |
+| 25.01.2024 | 01.01.2025 | Ingress | geändert | GS 2024/066 |
+| 25.01.2024 | 01.01.2025 | § 9 Abs. 2, b) | geändert | GS 2024/066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -719,6 +721,7 @@ GS 25, 39
 | Ingress | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
 | Ingress | 31.08.2017 | 01.01.2015 | geändert | GS 2017/059 |
 | Ingress | 02.06.2022 | 01.01.2023 | geändert | GS 2022/071 |
+| Ingress | 25.01.2024 | 01.01.2025 | geändert | GS 2024/066 |
 | § 2 Abs. 1 | 02.06.2022 | 01.01.2023 | geändert | GS 2022/071 |
 | § 2 Abs. 2 | 02.06.2022 | 01.01.2023 | eingefügt | GS 2022/071 |
 | § 2 Abs. 3 | 02.06.2022 | 01.01.2023 | eingefügt | GS 2022/071 |
@@ -750,6 +753,7 @@ GS 25, 39
 | § 9 Abs. 1 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
 | § 9 Abs. 2 | 25.08.2016 | 01.01.2018 | geändert | GS 2017/070 |
 | § 9 Abs. 2, b) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
+| § 9 Abs. 2, b) | 25.01.2024 | 01.01.2025 | geändert | GS 2024/066 |
 | § 9 Abs. 2, e) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
 | § 9 Abs. 2, e) | 02.06.2022 | 01.01.2023 | geändert | GS 2022/071 |
 | § 9 Abs. 2, g) | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
