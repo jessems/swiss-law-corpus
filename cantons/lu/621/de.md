@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4139/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2024)
+vom 12.12.2000 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^3],
+gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 72f Absatz 1, 125 Absatz 2, 145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^3],
 
 auf Antrag des Finanzdepartementes, \*
 
@@ -162,7 +162,7 @@ beschliesst:
 
 ###### § 14b \* Kosten für die Drittbetreuung von Kindern \*
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 550 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 3050 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 5000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
 
 ###### § 15 Geschäftsjahr
 
@@ -225,6 +225,10 @@ beschliesst:
 <sup>1</sup> Für die Bemessung des Eigenkapitals ist das Eigenkapital am Bilanzstichtag des Geschäftsabschlusses nach Gewinnverwendung massgebend.
 
 <sup>2</sup> ... \*
+
+###### § 24a \* Zusätzlicher Abzug für Forschung und Entwicklung
+
+<sup>1</sup> Der über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinausgehende Abzug beträgt 0,0 Prozent.
 
 ## 1.4 Verfahren
 
@@ -426,6 +430,31 @@ beschliesst:
 
 ###### § 51 \* …
 
+### 2a Gemeindeanteil am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen \*
+
+###### § 51a \* Zuständigkeit
+
+<sup>1</sup> Das Departementssekretariat des Finanzdepartementes ist als Dienststelle zuständig für die Verteilung des Gemeindeanteils gemäss § 259h StG.
+
+<sup>2</sup> Die Lustat Statistik Luzern berechnet unter Beizug von Daten der Dienststelle Steuern die Verteilung des Gemeindeanteils auf die Einwohnergemeinden zuhanden des Departementssekretariates des Finanzdepartementes.
+
+<sup>3</sup> Die Kosten der Lustat Statistik Luzern für ihre Leistungen nach Absatz 2 werden durch den Kanton getragen.
+
+###### § 51b \* Berechnung der Verteilung des Gemeindeanteils
+
+<sup>1</sup> Massgebend für die Berechnung der Ertragsausfälle nach § 259h Absatz 3 StG ist die Differenz der individuellen Steuerbeträge je Einheit, multipliziert mit dem Steuerfuss des Jahres vor dem Verteiljahr.
+
+<sup>2</sup> Änderungen des Steuergesetzes, die zwischen dem sechsten bis vierten Jahr vor dem Verteiljahr und der Änderung des Steuergesetzes vom 18. März 2024 erfolgt sind, werden bei der Berechnung der Ertragsausfälle mitberücksichtigt.
+
+<sup>3</sup> Die Verteilung des Gemeindeanteils wird aufgrund der neusten amtlichen statistischen Grundlagen und Steuerdaten berechnet, die am Stichtag bei der Lustat Statistik Luzern verfügbar sind. Dieser Stichtag fällt
+
+- a. auf den 30. Juni des Jahres vor dem Verteiljahr, soweit die Verteilung nach Ertragsausfällen und Einwohnerzahl erfolgt,
+- b. auf den 28. Februar des Jahres vor dem Verteiljahr, soweit die Verteilung nach Einwohnerzahl erfolgt.
+
+###### § 51c \* Verfahren
+
+<sup>1</sup> Der Regierungsrat beschliesst jährlich die errechneten Beträge an die Einwohnergemeinden. Die zuständige Behörde informiert die Einwohnergemeinden über diesen Beschluss mittels Gutschriftsanzeige.
+
 # 3 Schlussbestimmungen
 
 ## 3.1 Aufhebung und Änderung von Erlassen
@@ -475,6 +504,7 @@ G 2000 430
 | Erlass | 12.12.2000 | 01.01.2001 | Erstfassung | G 2000 430 |
 | Ingress | 18.11.2008 | 01.01.2009 | geändert | G 2008 409 |
 | Ingress | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
+| Ingress | 12.11.2024 | 01.01.2025 | geändert | G 2024-075 |
 | § 1 Abs. 1 | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
 | § 1 Abs. 2 | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
 | § 1 Abs. 3 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
@@ -503,6 +533,7 @@ G 2000 430
 | § 14b Abs. 1 | 14.03.2017 | 01.01.2018 | geändert | G 2017-051 |
 | § 14b Abs. 1 | 02.11.2022 | 01.01.2023 | geändert | G 2022-062 |
 | § 14b Abs. 1 | 05.09.2023 | 01.01.2024 | geändert | K 2023 2658 |
+| § 14b Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | G 2024-075 |
 | § 19 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 20 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | Titel 1.2.4 | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
@@ -515,6 +546,7 @@ G 2000 430
 | § 22 Abs. 2 | 27.10.2009 | 01.01.2011 | aufgehoben | G 2009 339 |
 | § 24 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
 | § 24 Abs. 2 | 18.11.2008 | 01.01.2009 | aufgehoben | G 2008 409 |
+| § 24a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
 | § 25 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | § 26 Abs. 1 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | § 26 Abs. 3 | 30.04.2013 | 01.07.2013 | aufgehoben | G 2013 169 |
@@ -535,6 +567,10 @@ G 2000 430
 | § 50 Abs. 1 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | Titel 2.2 | 06.05.2014 | 09.02.2014 | aufgehoben | G 2014 249 |
 | § 51 | 06.05.2014 | 09.02.2014 | aufgehoben | G 2014 249 |
+| Titel 2a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
+| § 51a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
+| § 51b | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
+| § 51c | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
 | Titel 3.2 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 54 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 
@@ -607,6 +643,13 @@ G 2000 430
 | 02.11.2022 | 01.01.2023 | § 33 Abs. 2 | geändert | G 2022-062 |
 | 02.11.2022 | 01.01.2023 | § 36 | aufgehoben | G 2022-062 |
 | 05.09.2023 | 01.01.2024 | § 14b Abs. 1 | geändert | K 2023 2658 |
+| 12.11.2024 | 01.01.2025 | Ingress | geändert | G 2024-075 |
+| 12.11.2024 | 01.01.2025 | § 14b Abs. 1 | geändert | G 2024-075 |
+| 12.11.2024 | 01.01.2025 | § 24a | eingefügt | G 2024-075 |
+| 12.11.2024 | 01.01.2025 | Titel 2a | eingefügt | G 2024-075 |
+| 12.11.2024 | 01.01.2025 | § 51a | eingefügt | G 2024-075 |
+| 12.11.2024 | 01.01.2025 | § 51b | eingefügt | G 2024-075 |
+| 12.11.2024 | 01.01.2025 | § 51c | eingefügt | G 2024-075 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
