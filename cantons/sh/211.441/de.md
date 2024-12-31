@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.441"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2014-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.441/versions/1859/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.441/versions/1921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14338"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die amtliche Vermessung
 
-Vom 30.03.1999 (Stand 01.01.2014)
+Vom 30.03.1999 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 7 Flurnamenkommission
 
-<sup>1</sup> Für die Erhebung, Schreibweise, Änderung und Festlegung des Geltungsbereiches der Ortsnamen (Flurnamen) wählt der Regierungsrat auf die ordentliche Amtsdauer eine kantonale Flurnamenkommission. Ihr gehören an:
+<sup>1</sup> Für die Erhebung, Schreibweise, Änderung und Festlegung des Geltungsbereiches der Ortsnamen (Flurnamen) wählt der Regierungsrat bei Bedarf eine kantonale Flurnamenkommission. Ihr gehören an: \*
 
 - a) der Kantonsgeometer oder die Kantonsgeometerin (Vorsitz)
 - b) zwei Mitglieder mit philologisch-historischen Kenntnissen
@@ -178,6 +178,7 @@ Abl. 1999, S. 529
 | 03.12.2013 | 01.01.2014 | § 15 Abs. 1 | geändert | Abl. 2013, S. 1801 |
 | 03.12.2013 | 01.01.2014 | § 16 Abs. 1 | geändert | Abl. 2013, S. 1801 |
 | 03.12.2013 | 01.01.2014 | § 18 | totalrevidiert | Abl. 2013, S. 1801 |
+| 26.11.2024 | 01.01.2025 | § 7 Abs. 1 | geändert | 2024-05 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -189,6 +190,7 @@ Abl. 1999, S. 529
 | § 2 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
 | § 5 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
 | § 6 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 7 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | 2024-05 |
 | § 8 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
 | § 9 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
 | § 9 Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
