@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Verordnung vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (VSZV)"
 short: "VSZV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2015-26-20240701-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-26-20250101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sicherheitsuntersuchung von Zwischenfällen <br>im Verke
 
 (VSZV)
 
-vom 17. Dezember 2014 (Stand am 1. Juli 2024)
+vom 17. Dezember 2014 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ verordnet:
 
 <sup>1</sup>
 
-Diese Verordnung regelt die Meldung und die Untersuchung von Zwischenfällen:
+Diese Verordnung regelt die Meldung und die Sicherheitsuntersuchung von Zwischenfällen:[^9]
 
 - a. bei Eisenbahnunternehmen, bei Seilbahn-, Automobil-, Trolleybus- und Schifffahrtsunternehmen mit Bundeskonzession sowie auf Anschlussgleisen (öffentlicher Verkehr);
 - b. in der Zivilluftfahrt im Inland und von schweizerischen Luftfahrzeugen im Ausland;
@@ -38,9 +38,9 @@ Diese Verordnung regelt die Meldung und die Untersuchung von Zwischenfällen:
 
 <sup>2</sup> Sie regelt die Organisation und die Aufgaben der Schweizerischen Sicherheitsuntersuchungsstelle (SUST).
 
-###### Art. 2 Zweck und Gegenstand der Untersuchung
+###### Art. 2 Zweck und Gegenstand der Sicherheitsuntersuchung[^10]
 
-<sup>1</sup> Die Untersuchung dient der Verhütung von weiteren Zwischenfällen.
+<sup>1</sup> Die Sicherheitsuntersuchung dient der Verhütung von weiteren Zwischenfällen.[^11]
 
 <sup>2</sup> Untersucht werden die technischen, betrieblichen, menschlichen, organisatorischen und systemischen Ursachen und Umstände, die zum Zwischenfall geführt haben.
 
@@ -49,39 +49,37 @@ Diese Verordnung regelt die Meldung und die Untersuchung von Zwischenfällen:
 Als Zwischenfälle gelten:
 
 - a. im öffentlichen Verkehr: Ereignisse nach den Artikeln 15 und 16;
-- b. in der Zivilluftfahrt: Unfälle und Störungen nach Artikel 2 der Verordnung (EU) Nr. 996/2010;
-- c. in der Seeschifffahrt: Ereignisse, die den Flaggenstaat nach Artikel 94 Ziffer 7 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982[^9] zu einer Untersuchung verpflichten.
+- b.[^12] in der Zivilluftfahrt: Unfälle und schwere Störungen nach Artikel 2 der Verordnung (EU) Nr. 996/2010;
+- c. in der Seeschifffahrt: Ereignisse, die den Flaggenstaat nach Artikel 94 Ziffer 7 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982[^13] zu einer Untersuchung verpflichten.
 
 ###### Art. 4 Öffentlicher Verkehr: Besondere Begriffe
 
 Im Bereich öffentlicher Verkehr bedeuten:
 
-- a. *Unfall:* Ereignis, das die tödliche oder schwere Verletzung einer Person, einen erheblichen Sachschaden oder einen Störfall im Sinne der Störfallverordnung vom 27. Februar 1991[^10] zur Folge hat;
+- a. *Unfall:* Ereignis, das die tödliche oder schwere Verletzung einer Person, einen erheblichen Sachschaden oder einen Störfall im Sinne der Störfallverordnung vom 27. Februar 1991[^14] zur Folge hat;
 - b. *schwerer Vorfall:* Ereignis, das beinahe zu einem Unfall geführt hätte, der nicht durch automatische Sicherheitsvorkehrungen verhindert worden wäre;
 - c. *tödliche Verletzung:* Verletzung, die eine Person aufgrund eines Unfalls erlitten hat und die innert 30 Tagen nach dem Unfall zum Tod führt;
 - d. *schwere Verletzung:* Verletzung, die eine Person aufgrund eines Unfalls erlitten hat und deren Behandlung einen Krankenhausaufenthalt von mehr als 24 Stunden erfordert;
 - e. *leichte Verletzung:* Verletzung einer Person, die eine ambulante ärztliche Behandlung erfordert;
-- f. *erheblicher Sachschaden:* Sachschaden, der die unmittelbare Folge eines Unfalls ist und den Betrag von 50 000 Franken bei Seilbahnen oder von 180 000 Franken bei allen übrigen Verkehrsmitteln übersteigt;
+- f.[^15] *erheblicher Sachschaden:* Sachschaden, der die unmittelbare Folge eines Unfalls ist und den Betrag von 50 000 Franken bei Seilbahnen oder von 150 000 Franken bei allen übrigen Verkehrsmitteln übersteigt;
 - g. *wesentliche Störung:* Störung, die den Betrieb einer Strecke für mindestens sechs Stunden unterbricht;
 - h. *aussergewöhnliches Ereignis:* Ereignis, das auf ein technisches Versagen von sicherheitsrelevanten Anlagen oder auf mangel- oder fehlerhafte Sicherheitsmassnahmen oder auf sicherheitsrelevante menschliche Fehlhandlungen zurückzuführen ist;
-- i. *Gefahrgutereignis:*Ereignis nach Abschnitt 1.8.5 der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)[^11], Anhang C zum Übereinkommen vom 9. Mai 1980[^12] über den internationalen Eisenbahnverkehr (COTIF) in der Fassung des Änderungsprotokolls vom 3. Juni 1999[^13];
+- i. *Gefahrgutereignis:*Ereignis nach Abschnitt 1.8.5 der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)[^16], Anhang C zum Übereinkommen vom 9. Mai 1980[^17] über den internationalen Eisenbahnverkehr (COTIF) in der Fassung des Änderungsprotokolls vom 3. Juni 1999[^18];
 - j. *Signalfall:* Ereignis, bei dem ein Teil eines Zuges oder einer Rangierbewegung über den zulässigen Endpunkt der Fahrt hinausfährt.
 
-###### Art. 5 Zivilluftfahrt: Entsprechung von Ausdrücken
+###### Art. 5[^19] Zivilluftfahrt und Eisenbahnverkehr: Entsprechung von Ausdrücken
 
-Für die korrekte Auslegung der Verordnung (EU) Nr. 996/2010, auf die diese Verordnung verweist, gelten die folgenden Entsprechungen von Ausdrücken:
+Für die korrekte Auslegung der Verordnung (EU) Nr. 996/2010 und der Richtlinie (EU) 2016/798, auf die diese Verordnung verweist, gelten die folgenden Entsprechungen von Ausdrücken:
 
-| Ausdruck in der Verordnung (EU) Nr. 996/2010 | Ausdruck in dieser Verordnung |
+| Ausdruck in der Verordnung (EU) Nr. 996/2010 <br>und der Richtlinie (EU) 2016/798 | Ausdruck in dieser Verordnung |
 |---|---|
-| Abschlussbericht | Schlussbericht |
-| Schwere Störung | Schwerer Vorfall |
 | Zeugen | Personen, die sachdienliche Auskünfte geben können |
 
 # 2. Abschnitt: Organisation und Aufgaben der SUST
 
 ###### Art. 6 Stellung
 
-Die SUST ist eine ausserparlamentarische Kommission nach den Artikeln 57*a*–57*g* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^14].
+Die SUST ist eine ausserparlamentarische Kommission nach den Artikeln 57*a*–57*g* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^20].
 
 ###### Art. 7 Zusammensetzung
 
@@ -106,10 +104,10 @@ Die SUST hat folgende Aufgaben:
 - c. Sie bestimmt die Ziele und die Schwerpunkte ihrer Tätigkeiten.
 - d. Sie stellt die Leitung des Untersuchungsdienstes und dessen übriges Personal an.
 - e. Sie bezeichnet die Meldestelle.
-- f. Sie sorgt dafür, dass die für die Untersuchungen erforderlichen Untersuchungsleiterinnen und -leiter sowie Fachspezialistinnen und -spezialisten zur Verfügung stehen.
+- f.[^21] Sie sorgt dafür, dass die für die Sicherheitsuntersuchung erforderlichen Untersuchungsleiterinnen und -leiter sowie Fachspezialistinnen und -spezialisten zur Verfügung stehen.
 - g. Sie überwacht den Untersuchungsdienst.
-- h. Sie genehmigt den Schlussbericht (Art. 47).
-- i. Sie entscheidet über Einsprachen gegen im Rahmen der Untersuchung erlassene Verfügungen (Art. 15*b* Abs. 4 EBG, Art. 26 Abs. 4 LFG).
+- h.[^22] Sie genehmigt den Zwischenbericht (Art. 44) und den Abschlussbericht (Art. 47), wenn diese Sicherheitsempfehlungen oder Sicherheitshinweise enthalten.
+- i.[^23] Sie entscheidet über Einsprachen gegen im Rahmen der Sicherheitsuntersuchung erlassene Verfügungen (Art. 15*b* Abs. ~~4~~ EBG, Art. 26 Abs. 4 LFG).
 - j. Sie sorgt für ein wirksames Qualitätssicherungssystem.
 - k. Sie erstellt für jedes Geschäftsjahr einen Jahresbericht über ihre Tätigkeit, insbesondere über die Zielerreichung, unterbreitet ihn dem Bundesrat zur Kenntnisnahme und veröffentlicht ihn anschliessend.
 
@@ -126,15 +124,19 @@ Die Leitung des Untersuchungsdienstes hat folgende Aufgaben:
 
 <sup>2</sup> Sie leitet die Meldungen sofort an den Untersuchungsdienst weiter.
 
-###### Art. 13 Personal des Untersuchungsdienstes
+###### Art. 13[^24] Personal des Untersuchungsdienstes
 
-Das Personal des Untersuchungsdienstes, einschliesslich der Leitung, untersteht dem Bundespersonalrecht.
+<sup>1</sup> Das Personal des Untersuchungsdienstes, einschliesslich der Leitung, untersteht dem Bundespersonalrecht.
+
+<sup>2</sup> Die Mitglieder der SUST und das Personal des Untersuchungsdienstes sind von ihrer Anzeigepflicht entbunden.
+
+<sup>3</sup> Sie können Anzeige bei den Strafverfolgungsbehörden erstatten, sofern dies aufgrund der Schwere der möglichen Straftat geboten erscheint.
 
 ###### Art. 14 Amtsgeheimnis
 
 <sup>1</sup> Die Mitglieder der SUST und das Personal des Untersuchungsdienstes sowie die externen Sachverständigen wahren das Amtsgeheimnis.
 
-<sup>2</sup> Für die Mitglieder der SUST gilt das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation als vorgesetzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320 Ziff. 2 des Strafgesetzbuches[^15]).
+<sup>2</sup> Für die Mitglieder der SUST gilt das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation als vorgesetzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320 Ziff. 2 des Strafgesetzbuches[^25]).
 
 # 3. Abschnitt: Meldepflichten
 
@@ -147,9 +149,9 @@ Die Unternehmen des öffentlichen Verkehrs melden der Meldestelle unverzüglich:
 - a. Unfälle;
 - b. schwere Vorfälle;
 - c. aussergewöhnliche Ereignisse;
-- d. vermutete oder ausgeführte Sabotage;
+- d.[^26] ...
 - e. Brände von Fahrzeugen;
-- f. Untergang, Kollisionen und Grundberührungen von Schiffen.
+- f.[^27] ...
 
 <sup>2</sup> Nicht gemeldet werden müssen offensichtliche Selbsttötungen und Selbsttötungsversuche sowie Zwischenfälle auf öffentlichen Strassen, die auf eine Verletzung der Strassenverkehrsregeln zurückzuführen sind.
 
@@ -167,7 +169,8 @@ Die Unternehmen des öffentlichen Verkehrs melden dem Bundesamt für Verkehr (BA
 - d. wesentliche Störungen;
 - e. Gefahrgutereignisse;
 - f. grössere Explosionen und Brände von sicherheitsrelevanten Anlagen;
-- g. Selbsttötungen sowie Selbsttötungsversuche, sofern diese mindestens eine leichte Verletzung zur Folge haben.
+- g. Selbsttötungen sowie Selbsttötungsversuche, sofern diese mindestens eine leichte Verletzung zur Folge haben;
+- h.[^28] vermutete oder ausgeführte Sabotage.
 
 <sup>2</sup>
 
@@ -186,11 +189,12 @@ Die Unternehmen des öffentlichen Verkehrs melden dem Bundesamt für Verkehr (BA
   - 3. Zusammenstösse mit anderen Fahrzeugen, mit der Infrastruktur oder mit externen Hindernissen,
   - 4. Schäden aufgrund von Profilüberschreitungen,
   - 5. Versagen von Beschleunigungs- oder Verzögerungseinrichtungen beim Ein- und Ausfahren sowie von Bremsen und Klemmvorrichtungen,
-  - 6. Abstürze von Personen aus Fahrzeugen.
+  - 6. Abstürze von Personen aus Fahrzeugen;
+- c.[^29] von den Schifffahrtsunternehmen: Kollisionen mit Schaden zwischen Schiffen, zwischen Schiffen und Infrastrukturanlagen oder zwischen Schiffen und Personen.
 
 <sup>3</sup> Die Ereignisse müssen innerhalb von 30 Tagen gemeldet werden.
 
-###### Art. 17 Zivilluftfahrt: Meldepflicht
+###### Art. 17 Zivilluftfahrt: Meldungen an die Meldestelle[^30]
 
 <sup>1</sup>
 
@@ -206,49 +210,55 @@ Zwischenfälle in der Zivilluftfahrt sind der Meldestelle unverzüglich durch fo
 - h. die Zollorgane;
 - i. das Bundesamt für Zivilluftfahrt.
 
-<sup>2</sup> Zwischenfälle von Ultraleichtflugzeugen, Hängegleitern, Fallschirmen, Drachen, Drachenfallschirmen und Fesselballonen sind nicht zu melden.
+<sup>2</sup> Zwischenfälle von Ultraleichtluftfahrzeugen, nicht zertifizierten unbemannten Luftfahrzeugen, Hängegleitern, Fallschirmen, Drachen, Drachenfallschirmen und Fesselballonen sind nicht zu melden.[^31]
 
-###### Art. 18 Seeschifffahrt: Meldepflicht
+###### Art. 18 Seeschifffahrt: Meldungen an die Meldestelle[^32]
 
 Das Schweizerische Seeschifffahrtsamt, die Schiffsführung, die schweizerischen Seereedereien sowie die von der Schweiz anerkannten Klassifikationsgesellschaften melden Zwischenfälle nach Artikel 3 Buchstabe c unverzüglich der Meldestelle.
 
-###### Art. 19[^16] Meldung an ausländische Behörden
+###### Art. 19[^33] Meldung an ausländische Behörden
 
-<sup>1</sup> Die SUST meldet Zwischenfälle auf schweizerischem Hoheitsgebiet, an denen ausländische Unternehmen beteiligt sind, den zuständigen Behörden in den Sitzstaaten dieser Unternehmen.
+<sup>1</sup> Der Untersuchungsdienst meldet Zwischenfälle auf schweizerischem Hoheitsgebiet, an denen ausländische Unternehmen beteiligt sind, den zuständigen Behörden in den Sitzstaaten dieser Unternehmen.[^34]
 
-<sup>2</sup> Die Meldung darf keine besonders schützenswerten Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^17] enthalten.
+<sup>2</sup> Die Meldung darf keine besonders schützenswerten Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^35] enthalten.
 
 # 4. Abschnitt: Untersuchungsverfahren
 
 ###### Art. 20 Untersuchungsgegenstand
 
-<sup>1</sup> Die SUST untersucht die Zwischenfälle, für die eine Pflicht zur Meldung an die Meldestelle besteht, sofern die Untersuchung der Verhütung von weiteren Zwischenfällen dienen kann oder nach internationalen Abkommen eine diesbezügliche Pflicht besteht.[^18]
+<sup>1</sup> Die SUST untersucht die Zwischenfälle, für die eine Pflicht zur Meldung an die Meldestelle besteht, sofern die Untersuchung der Verhütung von weiteren Zwischenfällen dienen kann oder nach internationalen Abkommen eine diesbezügliche Pflicht besteht.[^36]
 
-<sup>1bis</sup> Sie entscheidet unverzüglich, spätestens aber zwei Monate nach Eingang der Meldung eines Zwischenfalls, über die Eröffnung einer Untersuchung, sofern die dafür notwendigen Informationen vorliegen.[^19]
+<sup>1bis</sup> Sie entscheidet unverzüglich, spätestens aber zwei Monate nach Eingang der Meldung eines Zwischenfalls, über die Eröffnung einer Untersuchung, sofern die dafür notwendigen Informationen vorliegen.[^37]
 
 <sup>2</sup>
 
 Sie untersucht Zwischenfälle im Ausland nur, wenn:
 
-- a. die Untersuchung über einen Zwischenfall eines schweizerischen Luftfahrzeuges oder eines in der Schweiz hergestellten Luftfahrzeuges in einem fremden Staat den schweizerischen Behörden überlassen wird;
+- a.[^38] die Untersuchung eines Zwischenfalls in einem fremden Staat den schweizerischen Behörden überlassen wird;
 - b. sich der Zwischenfall ausserhalb eines staatlichen Hoheitsgebietes ereignet hat; oder
 - c. sich keine ausländische Untersuchungsbehörde um die Untersuchung kümmert.
+
+<sup>2bis</sup> Sie untersucht Zwischenfälle mit Luftfahrzeugen gemäss Anhang 1 der Verordnung (EU) 2018/1139 nicht. Sie kann diese untersuchen, wenn zu vermuten ist, dass eine Untersuchung wichtige Erkenntnisse zur Verhütung von weiteren Zwischenfällen bringen kann oder ein grosses öffentliches Interesse besteht.[^39]
 
 <sup>3</sup> Sie untersucht Zwischenfälle mit Luftfahrzeugen, die einer zoll- oder polizeidienstlichen Verwendung dienten, nur, wenn zu vermuten ist, dass eine Untersuchung wichtige Erkenntnisse zur Verhütung von weiteren Zwischenfällen bringen kann.
 
 <sup>4</sup> Sie kann andere Zwischenfälle untersuchen, wenn zu vermuten ist, dass eine Untersuchung wichtige Erkenntnisse zur Verhütung von weiteren Zwischenfällen bringen kann.
 
-###### Art. 21 Einleitung der Untersuchung
+###### Art. 21[^40] Einleitung und Einstellung der Sicherheitsuntersuchung
 
-<sup>1</sup> Der Untersuchungsdienst leitet die Untersuchung ein.
+<sup>1</sup> Der Untersuchungsdienst leitet eine Voruntersuchung ein.
 
-<sup>2</sup> Er bestimmt die für die Untersuchungsleitung verantwortliche Person. Er kann dieser Person weitere Mitarbeiterinnen und Mitarbeiter beiordnen oder externe Sachverständige beiziehen.
+<sup>2</sup> Mit der Voruntersuchung wird abgeklärt, ob eine Untersuchung der Verhütung von weiteren Zwischenfällen dienen kann oder gemäss einem internationalen Abkommen eine Untersuchungspflicht besteht.
+
+<sup>3</sup> Wird eine Untersuchung eröffnet, bestimmt der Untersuchungsdienst die für die Untersuchungsleitung verantwortliche Person. Er kann dieser Person weitere Mitarbeiterinnen und Mitarbeiter beiordnen oder externe Sachverständige beiziehen.
+
+<sup>4</sup> Stellt der Untersuchungsdienst während der Untersuchung fest, dass mit dieser keine weiteren Zwischenfälle verhütet werden können und gemäss internationalen Abkommen keine Untersuchungspflicht besteht, stellt er sie ein. Er hält die Gründe dafür fest und publiziert diese.
 
 ###### Art. 22 Ausstand
 
 <sup>1</sup>
 
-Personen, deren Mitwirkung bei der Untersuchung vorgesehen ist, treten in den Ausstand, wenn sie:
+Personen, deren Mitwirkung bei der Sicherheitsuntersuchung vorgesehen ist, treten in den Ausstand, wenn sie:[^41]
 
 - a. in der Sache ein persönliches Interesse haben;
 - b. bei einem beteiligten Unternehmen angestellt, Mitglied von dessen Leitungsorganen oder mit dessen Rechnungsprüfung betraut sind;
@@ -266,7 +276,7 @@ Personen, deren Mitwirkung bei der Untersuchung vorgesehen ist, treten in den Au
 
 ###### Art. 23 Koordination mit Strafverfolgungs- und Administrativbehörden
 
-<sup>1</sup> Die Untersuchung erfolgt unabhängig von einem Straf- oder einem Administrativverfahren.
+<sup>1</sup> Die Sicherheitsuntersuchung erfolgt unabhängig von einem Straf- oder einem Administrativverfahren.[^42]
 
 <sup>2</sup> Die Strafverfolgungs- und die Administrativbehörden sowie die SUST koordinieren ihre Tätigkeiten.
 
@@ -302,7 +312,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>2</sup> Die für die Sicherungs- und Rettungsarbeiten zuständigen Personen und die Strafverfolgungsbehörden haben ohne Einschränkung Zutritt.
 
-<sup>3</sup> Den Vertreterinnen und Vertretern der zuständigen Bundesbehörden, den bevollmächtigten Personen eines fremden Staates sowie weiteren Personen, die ein rechtliches Interesse am Ausgang der Untersuchung glaubhaft machen können, ist der Zutritt zu gewähren, wenn dadurch der Gang der Untersuchung nicht gestört wird.
+<sup>3</sup> Den Vertreterinnen und Vertretern der zuständigen Bundesbehörden, den bevollmächtigten Personen eines fremden Staates sowie weiteren Personen, die ein rechtliches Interesse am Ausgang der Sicherheitsuntersuchung glaubhaft machen können, ist der Zutritt zu gewähren, wenn dadurch der Gang der Sicherheitsuntersuchung nicht gestört wird.[^43]
 
 ###### Art. 29 Untersuchungshandlungen
 
@@ -314,17 +324,17 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>4</sup> Die Originale der Aufzeichnungen sind aufzubewahren. Sie dürfen erst mit Bewilligung des Untersuchungsdienstes und der zuständigen Strafbehörde gelöscht werden.
 
-###### Art. 30 Öffentlicher Verkehr: Unterstützungspflichten der <br>Eisenbahnunternehmen
+###### Art. 30 Öffentlicher Verkehr: Unterstützungspflichten der Unternehmen[^44]
 
-<sup>1</sup> Die beteiligten Eisenbahnunternehmen haben, soweit notwendig und möglich, den Transport von Mitgliedern des Untersuchungsdienstes sowie weiteren an der Untersuchung mitwirkenden Personen von der nächsten erreichbaren Station bis zur Unfallstelle zu organisieren.
+<sup>1</sup> Die beteiligten Unternehmen haben, soweit notwendig und möglich, den Transport von Mitgliedern des Untersuchungsdienstes sowie weiteren an der Sicherheitsuntersuchung mitwirkenden Personen von der nächsten erreichbaren Station bis zur Unfallstelle zu organisieren.[^45]
 
 <sup>2</sup> Sie haben dem Untersuchungsdienst das für die Untersuchungshandlungen an der Unfallstelle unmittelbar notwendige Personal sowie die technischen Hilfsmittel unentgeltlich zur Verfügung zu stellen.
 
-<sup>3</sup> Für nachfolgende Untersuchungen sowie für Versuchsfahrten haben sie die Infrastruktur, das Personal, die technischen Hilfsmittel und die notwendigen Unterlagen unentgeltlich zur Verfügung zu stellen.
+<sup>3</sup> Für nachfolgende Untersuchungshandlungen sowie für Versuchsfahrten haben sie die Fahrzeuge, die Infrastruktur, das Personal, die technischen Hilfsmittel und die notwendigen Unterlagen unentgeltlich zur Verfügung zu stellen.[^46]
 
 ###### Art. 31 Vorladung
 
-<sup>1</sup> Der Untersuchungsdienst kann Personen vorladen, die sachdienliche Auskünfte geben können. Form und Inhalt der Vorladung richten sich nach Artikel 201 der Strafprozessordnung[^20] (StPO).
+<sup>1</sup> Der Untersuchungsdienst kann Personen vorladen, die sachdienliche Auskünfte geben können. Form und Inhalt der Vorladung richten sich nach Artikel 201 der Strafprozessordnung[^47] (StPO).
 
 <sup>2</sup> Die Vorladung wird mindestens drei Tage vor dem festgelegten Termin zugestellt. Bei der Festlegung des Zeitpunkts wird auf die Abkömmlichkeit der vorzuladenden Personen angemessen Rücksicht genommen.
 
@@ -338,7 +348,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>3</sup> Die Einwilligung der berechtigten Person ist nicht notwendig, wenn Anlass zur Vermutung besteht, dass dem Untersuchungsdienst wesentliche Informationen zur Aufklärung von Zwischenfällen vorenthalten werden.
 
-<sup>4</sup> Für die Durchsuchungen gelten die Artikel 245–247 sowie 248 Absätze 1, 2 und 4 StPO[^21].
+<sup>4</sup> Für die Durchsuchungen gelten die Artikel 245–247 sowie 248 Absätze 1, 2 und 4 StPO[^48].
 
 <sup>5</sup> Über ein Entsiegelungsgesuch des Untersuchungsdienstes entscheidet das Bundesverwaltungsgericht innerhalb eines Monats. Der Entscheid ist endgültig.
 
@@ -346,7 +356,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>1</sup> Der Untersuchungsdienst kann Unfallgegenstände, deren Bestandteile und weitere sachdienliche Gegenstände beschlagnahmen.
 
-<sup>2</sup> Für die Durchführung der Beschlagnahmungen gelten die Artikel 264 Absätze 1 und 3, 265 Absätze 1, 2 und 4, 266 Absätze 1 und 2 sowie 267 Absätze 5 und 6 StPO[^22].
+<sup>2</sup> Für die Durchführung der Beschlagnahmungen gelten die Artikel 264 Absätze 1 und 3, 265 Absätze 1, 2 und 4, 266 Absätze 1 und 2 sowie 267 Absätze 5 und 6 StPO[^49].
 
 ###### Art. 34 Medizinische Untersuchungen
 
@@ -354,7 +364,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>2</sup> Eingriffe in die körperliche Integrität können angeordnet werden, wenn sie weder besondere Schmerzen bereiten noch die Gesundheit gefährden.
 
-<sup>3</sup> Für die Durchführung der Untersuchungen gilt Artikel 252 StPO[^23].
+<sup>3</sup> Für die Durchführung der Untersuchungen gilt Artikel 252 StPO[^50].
 
 ###### Art. 35 Autopsien
 
@@ -368,11 +378,11 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>1</sup> Der Untersuchungsdienst kann Gutachten einholen.
 
-<sup>2</sup> Es gelten die Artikel 182, 183 Absatz 1, 184 mit Ausnahme von Absätzen 2 Buchstabe f und 7, 185 mit Ausnahme der polizeilichen Vorführung in Absatz 4, 187, 189 und 190 StPO[^24].
+<sup>2</sup> Es gelten die Artikel 182, 183 Absatz 1, 184 mit Ausnahme der Absätze 2 Buchstabe f, 3 und 7, 185 mit Ausnahme der polizeilichen Vorführung in Absatz 4, 187, 189 und 190 StPO[^51].[^52]
 
-###### Art. 37 Seeschifffahrt: Zwangsmassnahmen
+###### Art. 37[^53] Seeschifffahrt: Zwangsmassnahmen
 
-Die in dieser Verordnung vorgesehenen Zwangsmassnahmen (Art. 31–36) finden in der Seeschifffahrt nur insoweit Anwendung, als für sie eine Grundlage im Seeschifffahrtsgesetz vom 23. September 1953 besteht.
+Die in dieser Verordnung vorgesehenen Zwangsmassnahmen (Art. 31–35) finden in der Seeschifffahrt nur insoweit Anwendung, als für sie eine Grundlage im Seeschifffahrtsgesetz vom 23. September 1953[^54] besteht.
 
 ###### Art. 38 Freigabe von Unfallgegenständen
 
@@ -384,9 +394,7 @@ Die in dieser Verordnung vorgesehenen Zwangsmassnahmen (Art. 31–36) finden in 
 
 <sup>2</sup> Es besteht kein Anspruch auf bestimmte Untersuchungshandlungen.
 
-###### Art. 40 Recht auf Verweigerung der Aussage
-
-Der Untersuchungsdienst macht Personen, die sachdienliche Auskünfte geben können, auf ihr Recht auf Verweigerung der Aussage aufmerksam.
+###### Art. 40[^55]
 
 ###### Art. 41 Protokoll
 
@@ -402,84 +410,74 @@ Der Untersuchungsdienst macht Personen, die sachdienliche Auskünfte geben könn
 
 <sup>2</sup> Die Aktennotizen sind mit dem Datum ihrer Erstellung zu versehen und von der Untersuchungsleitung oder der beauftragten Person zu unterzeichnen.
 
-###### Art. 43 Vorbericht
+###### Art. 43[^56] Vorbericht
 
-<sup>1</sup> Sobald der Hergang eines Zwischenfalls in den wesentlichen Zügen erkennbar ist, erstattet der Untersuchungsdienst einen Vorbericht. Dieser enthält mindestens Angaben über die beteiligten Personen und Verkehrsmittel, den Hergang und die Untersuchungsleitung.
+<sup>1</sup> Wird eine Untersuchung eröffnet, erstattet der Untersuchungsdienst einen Vorbericht. Dieser enthält mindestens Angaben über die beteiligten Personen und Verkehrsmittel, den Hergang und die Untersuchungsleitung.
 
-<sup>2</sup> Der Vorbericht wird dem beteiligten Personal, den Halterinnen und Haltern, den Eigentümerinnen und Eigentümern sowie den Betreiberinnen und Betreibern der beteiligten Verkehrsmittel, dem zuständigen Departement, dem zuständigen Bundesamt und der zuständigen Strafverfolgungsbehörde zur Orientierung zugestellt. Für die Nennung von Namen gilt Artikel 54.
+<sup>2</sup> Der Vorbericht wird dem beteiligten Personal, den Halterinnen und Haltern, den Eigentümerinnen und Eigentümern sowie den Betreiberinnen und Betreibern der beteiligten Verkehrsmittel sowie der für die Aufsicht zuständigen Stelle zur Information zugestellt. Ist die Aufsichtsbehörde eine Bundesbehörde, wird er auch dem zuständigen Departement zugestellt. Für die Nennung von Namen gilt Artikel 54.
 
-<sup>3</sup> Die Orientierung der zuständigen ausländischen Behörden und Organisationen richtet sich nach dem internationalen Recht.
+<sup>3</sup> Die Information der zuständigen ausländischen Behörden und Organisationen richtet sich nach den internationalen Abkommen.
 
-###### Art. 44 Zwischenbericht
+###### Art. 44[^57] Zwischenbericht
 
-Der Untersuchungsdienst teilt wesentliche Untersuchungsergebnisse, die für die Verhütung von Zwischenfällen von Bedeutung sind und Sofortmassnahmen erfordern könnten, dem zuständigen Departement und dem zuständigen Bundesamt in einem Zwischenbericht mit den entsprechenden Empfehlungen unverzüglich mit.
+<sup>1</sup> Der Untersuchungsdienst fasst wesentliche Untersuchungsergebnisse, die für die Verhütung von Zwischenfällen von Bedeutung sind und Sofortmassnahmen erfordern könnten, mit den entsprechenden Sicherheitsdefiziten und Sicherheitsempfehlungen in einem Zwischenbericht zusammen.
 
-###### Art. 45 Summarische Untersuchung und summarischer Bericht: Allgemeines
+<sup>2</sup> Er stellt den Entwurf des Zwischenberichts den für die Aufsicht zuständigen Stellen sowie den von einer Umsetzung der Sicherheitsempfehlung direkt Betroffenen zur Stellungnahme zu. Ist die Aufsichtsbehörde eine Bundesbehörde, stellt er ihn auch dem zuständigen Departement zu.
 
-<sup>1</sup> Der Untersuchungsdienst kann eine Untersuchung abschliessen, wenn aufgrund der ersten Untersuchungshandlungen feststeht, dass weitere Untersuchungshandlungen keine zweckdienlichen Erkenntnisse erbringen.
+<sup>3</sup> Er stellt den Entwurf des Zwischenberichts den ausländischen Behörden und Stellen zur Stellungnahme zu, wenn dies nach den internationalen Abkommen vorgesehen ist.
 
-<sup>2</sup> Er kann sich bei der summarischen Untersuchung auf die Befragung der Beteiligten und von weiteren betroffenen Personen beschränken.
+<sup>4</sup> Er setzt für die Stellungnahme eine der Dringlichkeit der Sachlage angemessene Frist.
 
-<sup>3</sup> Er erstellt einen summarischen Bericht. Dieser gibt Auskunft über die beteiligten Personen, die beteiligten Verkehrsmittel und den Hergang des Zwischenfalls.
+<sup>5</sup> Er erstellt nach angemessener Würdigung der Stellungnahmen den Zwischenbericht.
 
-<sup>4</sup> Er veröffentlicht den Bericht im Internet.
+<sup>6</sup> Er stellt den Zwischenbericht unverzüglich den Personen und Stellen zu, die bereits dessen Entwurf erhalten haben.
 
-###### Art. 46 Summarische Untersuchung und summarischer Bericht: <br>Zivilluftfahrt
+###### Art. 45 und 46[^58]
 
-<sup>1</sup> Zwischenfälle von Luftfahrzeugen mit einer höchstzulässigen Abflugmasse von weniger als 2250 kg werden nur summarisch untersucht.
+###### Art. 47 Abschlussbericht[^59]
 
-<sup>2</sup>
-
-Sie werden jedoch vollständig untersucht, wenn:
-
-- a. jemand eine tödliche oder eine schwere Verletzung erlitten hat;
-- b. anzunehmen ist, dass mangelnde Lufttüchtigkeit, soweit sie sich nicht ausschliesslich auf das Fahrwerk bezieht, zum Zwischenfall geführt hat;
-- c. es sich um gewerbsmässige Flüge oder Schulungsflüge handelt und das Luftfahrzeug erheblich beschädigt worden ist;
-- d. die vollständige Untersuchung des Zwischenfalls nach Auffassung des Untersuchungsdienstes besonders nützlich ist;
-- e. bei Zwischenfällen ausländischer Luftfahrzeuge die ausländische Untersuchungsbehörde eine vollständige Untersuchung verlangt.
-
-<sup>3</sup> Zwischenfälle von Motorseglern, Segelflugzeugen, Freiballonen und Luftfahrzeugen der Sonderkategorie Eigenbau werden nur summarisch untersucht, ausser wenn jemand eine tödliche oder eine schwere Verletzung erlitten hat. Der Untersuchungsdienst kann die vollständige Untersuchung anordnen, wenn sie nach seiner Auffassung für die Unfallverhütung besonders nützlich ist.
-
-###### Art. 47 Schlussbericht
-
-<sup>1</sup> Der Untersuchungsdienst fasst die Ergebnisse der Untersuchung in einem Schlussbericht zusammen.
+<sup>1</sup> Der Untersuchungsdienst fasst die Ergebnisse der Untersuchung in einem Abschlussbericht zusammen.
 
 <sup>2</sup>
 
-Der Schlussbericht gibt Auskunft über:
+Der Abschlussbericht berücksichtigt inhaltlich und strukturell das massgebende internationale Recht und gibt mindestens Auskunft über:[^60]
 
 - a. die beteiligten und die betroffenen Personen, Unternehmen, Verkehrsmittel und Verkehrsinfrastrukturen;
 - b. den Hergang des Zwischenfalls sowie dessen Ursachen und Umstände;
 - c. das Ausmass der Personen- und der Sachschäden;
 - d. die Ergebnisse der Untersuchungshandlungen und der Gutachten.
 
-<sup>3</sup> Wurden Sicherheitsmängel festgestellt, so enthält der Schlussbericht entsprechende Sicherheitsempfehlungen.
+<sup>3</sup> Wurden Sicherheitsdefizite festgestellt, so enthält der Abschlussbericht entsprechende Sicherheitsempfehlungen. Die SUST kann in den Abschlussberichten Sicherheitshinweise an die Unternehmen und Organisationen des betroffenen Verkehrsträgers richten.[^61]
 
-<sup>4</sup> Der Untersuchungsdienst stellt den Entwurf des Schlussberichts den von der Untersuchung direkt Betroffenen und an ihr direkt Beteiligten, dem zuständigen Departement und dem zuständigen Bundesamt zur Stellungnahme zu.
+<sup>4</sup> Der Untersuchungsdienst stellt den Entwurf des Abschlussberichts den direkt Betroffenen und direkt Beteiligten sowie der für die Aufsicht zuständigen Stelle zur Stellungnahme zu. Ist die Aufsichtsbehörde eine Bundesbehörde, stellt er ihn auch dem zuständigen Departement zu.[^62]
 
-<sup>4bis</sup> Er stellt den Entwurf des Schlussberichts den zuständigen ausländischen Behörden und weiteren Personen und Organisationen zur Stellungnahme zu, wenn dies nach internationalen Abkommen vorgesehen ist.[^25]
+<sup>4bis</sup> Er stellt den Entwurf des Abschlussberichts den zuständigen ausländischen Behörden und weiteren Personen und Organisationen zur Stellungnahme zu, wenn dies nach internationalen Abkommen vorgesehen ist.[^63]
 
-<sup>5</sup> Stellungnahmen können innert 60 Tagen ab Zustellung des Entwurfs des Schlussberichts eingereicht werden
+<sup>5</sup> Stellungnahmen können innert 30 Tagen ab Zustellung des Entwurfs des Abschlussberichts eingereicht werden.[^64]
 
-<sup>6</sup> Er erstellt unter Berücksichtigung der Stellungnahmen den Schlussbericht und unterbreitet ihn der SUST zur Genehmigung.
+<sup>6</sup> Der Untersuchungsdienst erstellt nach angemessener Würdigung der Stellungnahmen den Abschlussbericht.[^65]
 
-<sup>7</sup> Er stellt den Schlussbericht den Personen und Stellen zu, die bereits den Entwurf des Schlussberichts erhalten haben.
+<sup>7</sup> Er stellt den Abschlussbericht den Personen und Stellen zu, die bereits den Entwurf des Abschlussberichts erhalten haben.
 
 ###### Art. 48 Sicherheitsempfehlungen
 
-<sup>1</sup> Die SUST richtet die Sicherheitsempfehlungen an das zuständige Bundesamt und setzt das zuständige Departement über die Empfehlungen in Kenntnis. Bei dringlichen Sicherheitsproblemen informiert sie umgehend das zuständige Departement. Sie kann zu den Umsetzungsberichten des Bundesamts zuhanden des zuständigen Departements Stellung nehmen.
+<sup>1</sup> Die SUST richtet die Sicherheitsempfehlungen an die für die Aufsicht zuständige Stelle. Ist die Aufsichtsbehörde eine Bundesbehörde, informiert sie auch das zuständige Departement. Bei dringlichen Sicherheitsproblemen informiert sie umgehend das zuständige Departement.[^66]
 
-<sup>1bis</sup> Sie richtet Sicherheitsempfehlungen an ausländische Behörden, wenn dies nach internationalen Abkommen vorgesehen ist.[^26]
+<sup>1bis</sup> Sie richtet Sicherheitsempfehlungen an ausländische Behörden, wenn dies nach internationalen Abkommen vorgesehen ist.[^67]
 
-<sup>2</sup> Die Bundesämter unterrichten die SUST und das zuständige Departement periodisch über die Umsetzung der Empfehlungen oder über die Gründe, weshalb sie auf Massnahmen verzichten.
+<sup>2</sup> Die Adressaten der Sicherheitsempfehlungen unterrichten die SUST periodisch über die Umsetzung der Empfehlungen oder über die Gründe, weshalb sie auf Massnahmen verzichten.[^68]
+
+<sup>2bis</sup> Ist der Adressat eine Bundesbehörde, unterrichtet diese auch das zuständige Departement.[^69]
+
+<sup>2ter</sup> Die SUST nimmt zu den Umsetzungsberichten der Bundesämter Stellung. Sie kann zu den Umsetzungsberichten der Bundesbehörde zuhanden des zuständigen Departements Stellung nehmen.[^70]
 
 <sup>3</sup> Das zuständige Departement kann Aufträge zur Umsetzung von Empfehlungen an das zuständige Bundesamt richten.
 
 ###### Art. 49 Wiederaufnahme der Untersuchung
 
-Werden innerhalb von zehn Jahren nach Genehmigung des Schlussberichts neue wesentliche Tatsachen bekannt, so nimmt der Untersuchungsdienst von sich aus oder auf Antrag die Untersuchung wieder auf.
+Werden innerhalb von zehn Jahren nach Genehmigung des Abschlussberichts neue wesentliche Tatsachen bekannt, so nimmt der Untersuchungsdienst von sich aus oder auf Antrag die Untersuchung wieder auf.
 
-###### Art. 50 Kosten der Untersuchung
+###### Art. 50 Kosten der Sicherheitsuntersuchung[^71]
 
 <sup>1</sup>
 
@@ -490,46 +488,48 @@ Die Untersuchungskosten können den verursachenden Personen auferlegt werden:
 
 <sup>2</sup> Die Kosten polizeilicher Aufgaben im Zusammenhang mit einem Zwischenfall gelten nicht als Untersuchungskosten, sofern der Untersuchungsdienst diese Aufgaben nicht ausdrücklich den Polizeiorganen aufgetragen hat.
 
+<sup>3</sup> Die Kosten für die Bergung und Entsorgung von Luftfahrzeugen trägt die Halterin oder der Halter, unabhängig davon, ob die Bergung zum Zweck der Sicherheitsuntersuchung angeordnet wird. Die Bergungskosten umfassen auch den Transport vom Ereignisort zum Lagerort der SUST sowie den Abtransport oder die Entsorgung nach Freigabe des Wracks.[^72]
+
 ###### Art. 51 Akteneinsicht
 
 <sup>1</sup>
 
-Akteneinsicht verlangen können:
+Wird eine Untersuchung durchgeführt, können Akteneinsicht verlangen:[^73]
 
 - a. die vom Untersuchungsverfahren direkt Betroffenen;
-- b. das zuständige Bundesamt;
-- c. die kantonalen Strafbehörden;
+- b.[^74] die zuständige Bundesbehörde oder die für die Aufsicht zuständigen Stellen;
+- c.[^75] die Strafbehörden;
 - d. die an der Untersuchung beteiligte Personen, die einen fremden Staat repräsentieren.
 
-<sup>2</sup> Die Akteneinsicht darf beschränkt, verweigert oder aufgeschoben werden, solange das Interesse der Untersuchung nach dieser Verordnung oder einer laufenden anderen Untersuchung es erfordert.
+<sup>2</sup> Unter Vorbehalt anderslautender gesetzlicher Bestimmungen darf die Akteneinsicht beschränkt, verweigert oder aufgeschoben werden, solange das Interesse der Untersuchung nach dieser Verordnung oder einer laufenden anderen Untersuchung es erfordert.[^76]
 
-<sup>3</sup> Ist die Untersuchung abgeschlossen, so stellt der Untersuchungsdienst die Akten auf Verlangen den zuständigen Untersuchungs-, Gerichts- und Verwaltungsbehörden für deren Verfahren zur Verfügung.
+<sup>3</sup> Ist die Untersuchung abgeschlossen, so stellt der Untersuchungsdienst die Akten unter Vorbehalt von Artikel 24 auf Verlangen den zuständigen Untersuchungs-, Gerichts- und Verwaltungsbehörden für deren Verfahren zur Verfügung.[^77]
 
 ###### Art. 52 Fristen
 
-<sup>1</sup> Untersuchungen von Zwischenfällen sind innerhalb von 12 Monaten abzuschliessen.
+<sup>1</sup> Sicherheitsuntersuchungen von Zwischenfällen sind innerhalb von 12 Monaten abzuschliessen.[^78]
 
 <sup>2</sup> Für Zwischenfälle mit Grossluftfahrzeugen oder Seeschiffen gilt eine Frist von 18 Monaten. Als Grossluftfahrzeug gilt ein Luftfahrzeug, das eine höchstzulässige Abflugmasse von mindestens 5700 kg aufweist, in der Lufttüchtigkeitskategorie Standard, Unterkategorie Transport eingeteilt ist oder über mehr als zehn Sitzplätze für Fluggäste und Besatzung verfügt.
 
 <sup>3</sup> Kann die Frist nicht eingehalten werden, so meldet die Untersuchungsleitung dies der Leitung des Untersuchungsdienstes und begründet die Verzögerung. Die Leitung des Untersuchungsdienstes setzt eine angemessene Nachfrist.
 
-<sup>4</sup> Wird eine Nachfrist gewährt, so entscheidet der Untersuchungsdienst, ob am Jahrestag des Zwischenfalls ein Bericht über den Stand und den Fortgang der Untersuchung und etwaige Sicherheitsprobleme veröffentlicht wird. Er berücksichtigt dabei die Vorschriften des internationalen Rechts sowie die Tragweite des Zwischenfalls.[^27]
+<sup>4</sup> Wird eine Nachfrist gewährt, so entscheidet der Untersuchungsdienst, ob am Jahrestag des Zwischenfalls ein Bericht über den Stand und den Fortgang der Untersuchung und etwaige Sicherheitsprobleme veröffentlicht wird. Er berücksichtigt dabei die Vorschriften des internationalen Rechts sowie die Tragweite des Zwischenfalls.[^79]
 
 # 5. Abschnitt: Veröffentlichungen
 
 ###### Art. 53 Berichte und Zusammenfassungen der SUST
 
-<sup>1</sup> Die SUST veröffentlicht die Vor-, Zwischen- und Schlussberichte.
+<sup>1</sup> Die SUST veröffentlicht die Vor-, Zwischen- und Abschlussberichte.
 
-<sup>2</sup> Sie veröffentlicht periodisch, jedoch mindestens einmal jährlich, eine Zusammenfassung der summarischen Berichte.
+<sup>2</sup> ... [^80]
 
-<sup>3</sup> Sie veröffentlicht mindestens einmal jährlich eine Zusammenfassung der Sicherheitsempfehlungen. Darin berichtet sie auch über den Stand der Umsetzung.
+<sup>3</sup> Sie veröffentlicht mindestens einmal jährlich eine Zusammenfassung der Sicherheitsempfehlungen und Sicherheitshinweise. Sie berichtet auch über den Stand der Umsetzung der Sicherheitsempfehlungen.[^81]
 
 <sup>4</sup> Sie veröffentlicht ihre Berichte und Zusammenfassungen im Internet.
 
 <sup>5</sup>
 
-Sie stellt ihre Berichte und Zusammenfassungen in den jeweiligen Bereichen von Amtes wegen folgenden Personen und Stellen zu:
+Sie stellt ihre Berichte und Zusammenfassungen in den jeweiligen Bereichen folgenden Personen und Stellen von Amtes wegen online zu, wenn sie sich vorgängig angemeldet haben:[^82]
 
 - a. den Unternehmen des öffentlichen Verkehrs sowie den entsprechenden Instandhaltungsbetrieben;
 - b.
@@ -540,7 +540,7 @@ Sie stellt ihre Berichte und Zusammenfassungen in den jeweiligen Bereichen von A
   - 4. den Fluglehrerinnen und Fluglehrern,
   - 5. den Organen der Flugsicherung,
   - 6. den Flugplatzleitungen;
-- c. im Bereich der Seeschifffahrt: den schweizerischen Seereedereien;
+- c.[^83] im Bereich der Seeschifffahrt: den Seereedereien, die Schiffe unter Schweizer Flagge betreiben;
 - d. weiteren Personen und Organisationen, die sich mit Fragen der Flug- oder Verkehrssicherheit befassen;
 - e. den zuständigen Behörden des Bundes und der Kantone.
 
@@ -550,20 +550,25 @@ Sie stellt ihre Berichte und Zusammenfassungen in den jeweiligen Bereichen von A
 
 <sup>2</sup> Davon ausgenommen sind die Namen der beteiligten Unternehmen, Flugschulen, Unterhalts- und Instandhaltungsbetriebe sowie der Herstellerinnen der beteiligten Verkehrsmittel und ihrer Bestandteile, der Sicherungsanlagen sowie der Infrastrukturen und ihrer Bestandteile
 
+###### Art. 54a[^84] Öffentlichkeitsgesetz
+
+Die SUST und der Untersuchungsdienst sind vom Geltungsbereich des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^85] ausgenommen, soweit sie Daten von natürlichen und juristischen Personen bearbeiten.
+
 ###### Art. 55 Statistik
 
-<sup>1</sup> Die SUST veröffentlicht jährlich Statistiken über Zwischenfälle.
+<sup>1</sup> Die SUST veröffentlicht jährlich Statistiken über die ihr gemeldeten Zwischenfälle.[^86]
 
 <sup>2</sup>
 
-Sie liefert die Informationen über Zwischenfälle:
+Sie liefert Informationen über die von ihr untersuchten Zwischenfälle:[^87]
 
 - a. im Bereich der Zivilluftfahrt an die Internationale Zivilluftfahrt-Organisation (*International Civil Aviation Organization*, ICAO), die Europäische Zivilluftfahrt-Konferenz (*European Civil Aviation Conference*, ECAC) und die Europäische Agentur für Flugsicherheit (*European Aviation Safety Agency*, EASA);
-- b. im Bereich der Seeschifffahrt an die Internationale Seeschifffahrts-Organisation (*International Maritime Organization*, IMO).
+- b. im Bereich der Seeschifffahrt an die Internationale Seeschifffahrts-Organisation (*International Maritime Organization*, IMO);
+- c.[^88] im Bereich der Eisenbahn an die Europäische Eisenbahnagentur (*European Union Agency for Railways*, ERA).
 
-###### Art. 56 Informationen zur Unfallverhütung
+###### Art. 56[^89] Informationen zur Verhütung von Zwischenfällen
 
-Die SUST kann allgemeine sachdienliche Informationen zur Unfallverhütung erstellen und veröffentlichen.
+Die SUST kann allgemeine sachdienliche Informationen zur Verhütung von Zwischenfällen zusammenstellen und veröffentlichen.
 
 ###### Art. 57 Ausländische Berichte
 
@@ -575,7 +580,7 @@ Die SUST kann allgemeine sachdienliche Informationen zur Unfallverhütung erstel
 
 ###### Art. 58
 
-<sup>1</sup> Wer die Meldepflicht nach Artikel 15 Absatz 1 oder 3 verletzt, wird nach Artikel 86*a* Absatz 1 Buchstabe e EBG bestraft.
+<sup>1</sup> Wer die Meldepflicht nach Artikel 15 Absatz 1 oder 3 verletzt, wird nach Artikel 86 Absatz 3 EBG bestraft.[^90]
 
 <sup>2</sup> Wer die Meldepflicht nach Artikel 17 Absatz 1 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i LFG bestraft.
 
@@ -585,13 +590,17 @@ Die SUST kann allgemeine sachdienliche Informationen zur Unfallverhütung erstel
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Organisationsverordnung SUST vom 23. März 2011[^28];
-- 2. Unfalluntersuchungsverordnung vom 28. Juni 2000[^29];
-- 3. Verordnung vom 23. November 1994[^30] über die Untersuchung von Flugunfällen und schweren Vorfällen.
+- 1. Organisationsverordnung SUST vom 23. März 2011[^91];
+- 2. Unfalluntersuchungsverordnung vom 28. Juni 2000[^92];
+- 3. Verordnung vom 23. November 1994[^93] über die Untersuchung von Flugunfällen und schweren Vorfällen.
 
 ###### Art. 60 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird im Anhang geregelt.
+
+###### Art. 60a[^94] Übergangsbestimmung zur Änderung vom 13. September 2024
+
+Ergebnisse von Untersuchungen zu Zwischenfällen, deren Ereignisdatum vor dem Inkrafttreten der Änderung vom 13. September 2024 liegt, können gemäss den zum Zeitpunkt des Ereignisses geltenden Formvorgaben zu Berichten zusammengefasst und publiziert werden.
 
 ###### Art. 61 Inkrafttreten
 
@@ -605,7 +614,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^31]
+…[^95]
 
 [^1]: SR 742.101
 [^2]: SR 742.41
@@ -615,26 +624,90 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^6]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr verbindlichen Fassung (SR 0.748.127.192.68).
 [^7]: Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über Eisenbahnsicherheit (Neufassung), in der für die Schweiz gemäss Anhang 1 zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse verbindlichen Fassung (SR 0.740.72).
 [^8]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
-[^9]: SR 0.747.305.15
-[^10]: SR 814.012
-[^11]: Das RID wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF), www.otif.org, bezogen werden.
-[^12]: SR 0.742.403.1
-[^13]: SR 0.742.403.12
-[^14]: SR 172.010
-[^15]: SR 311.0
-[^16]: Fassung gemäss Anhang 2 Ziff. II 81 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^17]: SR 235.1
-[^18]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
-[^19]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
-[^20]: SR 312.0
-[^21]: SR 312.0
-[^22]: SR 312.0
-[^23]: SR 312.0
-[^24]: SR 312.0
-[^25]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
-[^26]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
-[^27]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
-[^28]: [AS 2011 4589; 2011 4573 Art. 2 Bst. a]
-[^29]: [AS 2000 2103; 2006 4705 Ziff. II 68; 2011 4573 Art. 2 Bst. b, 4575]
-[^30]: [AS 1994 3037; 1999 2495; 2011 4573 Art. 2 Bst. c, 4579]
-[^31]: Die Änderungen können unter AS 2015 215 konsultiert werden.
+[^9]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^10]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^11]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^12]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^13]: SR 0.747.305.15
+[^14]: SR 814.012
+[^15]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^16]: Das RID wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF), www.otif.org , bezogen werden.
+[^17]: SR 0.742.403.1
+[^18]: SR 0.742.403.12
+[^19]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^20]: SR 172.010
+[^21]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^22]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^23]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^24]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^25]: SR 311.0
+[^26]: Aufgehoben durch Ziff. I der V vom 13. Sept. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 511).
+[^27]: Aufgehoben durch Ziff. I der V vom 13. Sept. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 511).
+[^28]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^29]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^30]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^31]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^32]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^33]: Fassung gemäss Anhang 2 Ziff. II 81 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^34]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^35]: SR 235.1
+[^36]: Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^37]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^38]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^39]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^40]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^41]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^42]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^43]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^44]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^45]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^46]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^47]: SR 312.0
+[^48]: SR 312.0
+[^49]: SR 312.0
+[^50]: SR 312.0
+[^51]: SR 312.0
+[^52]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^53]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^54]: SR 747.30
+[^55]: Aufgehoben durch Ziff. I der V vom 13. Sept. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 511).
+[^56]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^57]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^58]: Aufgehoben durch Ziff. I der V vom 13. Sept. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 511).
+[^59]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^60]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^61]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^62]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^63]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^64]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^65]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^66]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^67]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^68]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^69]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^70]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^71]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^72]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^73]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^74]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^75]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^76]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^77]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^78]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^79]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^80]: Aufgehoben durch Ziff. I der V vom 13. Sept. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 511).
+[^81]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^82]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^83]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^84]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^85]: SR 152.3
+[^86]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^87]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^88]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^89]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^90]: Fassung gemäss Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^91]: [AS 2011 4589; 2011 4573 Art. 2 Bst. a]
+[^92]: [AS 2000 2103; 2006 4705 Ziff. II 68; 2011 4573 Art. 2 Bst. b, 4575]
+[^93]: [AS 1994 3037; 1999 2495; 2011 4573 Art. 2 Bst. c, 4579]
+[^94]: Eingefügt durch Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 182).
+[^95]: Die Änderungen können unter AS 2015 215 konsultiert werden.
