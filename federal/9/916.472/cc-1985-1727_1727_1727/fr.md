@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20240701-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant les émoluments perçus <br>par l’Office fédéral de
 
 (Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)[^1]
 
-du 30 octobre 1985 (État le 1<sup>er</sup> juillet 2024)
+du 30 octobre 1985 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -223,11 +223,11 @@ Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révoc
 
 <sup>3</sup> Pour la délivrance du certificat de capacité aux candidats qui ont réussi l’examen, il prélève un émolument de 50 francs.
 
-## Section 9[^72] Utilisation du système informatique animex-ch[^73]
+## Section 9[^72] Utilisation des systèmes d’information animex.ch et eCert[^73]
 
-###### Art. 24b
+###### Art. 24b Utilisation du système d’information animex-ch[^74]
 
-<sup>1</sup> Pour l’utilisation du système informatique animex-ch, l’OSAV prélève les émoluments suivants:
+<sup>1</sup> Pour l’utilisation du système informatique animex-ch[^75], l’OSAV prélève les émoluments suivants:
 
 |  | Fr. |
 |---|---|
@@ -239,11 +239,15 @@ Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révoc
 
 <sup>2</sup> Si l’OSAV assume des tâches d’un canton qui ne travaille pas avec le système informatique animex-ch, l’émolument est deux fois supérieur au montant fixé à l’al. 1.
 
-## Section 10[^74] Homologation des produits phytosanitaires
+###### Art. 24b<sup>bis</sup>[^76] Utilisation du système d’information eCert
+
+Pour l’utilisation du système d’information eCert, l’OSAV prélève auprès des exportateurs un émolument de 30 francs par certificat sanitaire établi.
+
+## Section 10[^77] Homologation des produits phytosanitaires
 
 ###### Art. 24c
 
-L’OSAV prélève les émoluments suivants pour les examens et contrôles visés dans l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^75]:
+L’OSAV prélève les émoluments suivants pour les examens et contrôles visés dans l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^78]:
 
 |  | Fr. |
 |---|---|
@@ -264,12 +268,12 @@ L’OSAV prélève les émoluments suivants pour les examens et contrôles visé
 
 Sont abrogés:
 
-- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^76];
-- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^77].
+- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^79];
+- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^80].
 
 ###### Art. 26 Disposition transitoire
 
-L’ordonnance du 13 juin 1977[^78] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 1977[^81] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -349,9 +353,12 @@ Annexe
 [^70]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
 [^71]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
 [^72]: Introduite par l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012 (RO 2010 3953).
-[^73]: Nouvelle expression selon le ch. III 2 de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926). Il a été tenu compte de cette mod. dans tout le texte.
-[^74]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^75]: RS 916.161
-[^76]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
-[^77]: [RO 1972 791]
-[^78]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^73]: Nouvelle teneur selon le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 267).
+[^74]: Introduit par le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 267).
+[^75]: Nouvelle expression selon le ch. III 2 de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926). Il a été tenu compte de cette mod. dans tout le texte.
+[^76]: Introduit par le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 267).
+[^77]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^78]: RS 916.161
+[^79]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^80]: [RO 1972 791]
+[^81]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
