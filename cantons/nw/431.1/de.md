@@ -1,139 +1,80 @@
 ---
 jurisdiction: "NW"
 number: "431.1"
-title: "Einführungsgesetz zur Bundesgesetzgebung über die wirtschaftliche Landesversorgung"
+title: "Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/431.1/versions/594/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/431.1/versions/1310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12724"
 format: "lexwork"
 ---
 
 431.1
 
-Einführungsgesetz<br>zur Bundesgesetzgebung über die wirtschaftliche Landesversorgung \*
+Einführungsgesetz<br>zum Bundesgesetz über die wirtschaftliche Landesversorgung
 
 (Kantonales Landesversorgungsgesetz, kLVG)
 
-vom 17.03.2004 (Stand 01.01.2016)
+vom 26.06.2024 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 54 Abs. 1 des Bundesgesetzes vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)[^1],
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung von Art. 59 Abs. 1 des Bundesgesetzes vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)[^1],
 
 beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die wirtschaftliche Landesversorgung.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug gemäss dem Bundesgesetz über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)[^2].
 
-<sup>2</sup> Zu den kantonalen Aufgaben der wirtschaftlichen Landesversorgung gehören insbesondere:
+###### Art. 2 Organisation
 
-- 1. der Aufbau einer Einsatzorganisation, die Sicherstellung der personellen Mittel und die Grundausbildung;
-- 2. das Treffen der Vorbereitungen nach den Weisungen des Bundes;
-- 3. der Vollzug der vom Bund angeordneten Massnahmen;
-- 4. die Information der Öffentlichkeit;
-- 5. die Sicherstellung der Rechtspflege und der Strafverfolgung.
+<sup>1</sup> Der Kanton vollzieht die übertragenen Aufgaben unter Einbezug der Gemeinden.
 
-###### Art. 2 Organisation 1. Organe
+<sup>2</sup> Der Regierungsrat regelt die Organisation und die Aufgaben der kantonalen und kommunalen Behörden und Instanzen in einer Verordnung.
 
-<sup>1</sup> Organe der wirtschaftlichen Landesversorgung sind:
+###### Art. 3 Kosten, Mittel
 
-- 1. der Regierungsrat;
-- 2. die zuständige Direktion;
-- 3. die Kantonale Fachstelle für wirtschaftliche Landesversorgung (KFWL);
-- 4. die in der Sache zuständigen Direktionen und Amtsstellen der kantonalen Verwaltung;
-- 5. die Gemeindestellen für wirtschaftliche Landesversorgung (GWL).
+<sup>1</sup> Der Kanton und die Gemeinden haben die bei ihnen anfallenden Kosten des Vollzuges der eidgenössischen und kantonalen Gesetzgebung über die wirtschaftliche Landesversorgung zu tragen.
 
-<sup>2</sup> Die ständige Bereitschaft ist nach Art, Schwere und Umfang der Bedrohung so zu organisieren, dass die erforderlichen Tätigkeiten im Bedarfsfall unverzüglich aufgenommen werden können.
+<sup>2</sup> Der Regierungsrat stellt im Bedarfsfall die für den Kanton notwendigen finanziellen, personellen und infrastrukturellen Mittel zur Verfügung. Er ist dabei nicht an seine verfassungsmässigen Finanzkompetenzen gebunden.
 
-###### Art. 3 2. Aufgaben der KFWL
+###### Art. 4 Rechtsmittel
 
-<sup>1</sup> Die KFWL ist zuständig für:
+<sup>1</sup> Gegen Verfügungen gemäss Art. 31-33 LVG[^3] kann innert fünf Tagen Einsprache eingereicht werden.
 
-- 1. die Planung, Vorbereitung, Anordnung und Durchführung sämtlicher Massnahmen in allen Bereichen der wirtschaftlichen Landesversorgung, unter Vorbehalt der nachstehenden Aufgabenzuweisungen an andere Stellen;
-- 2. die Koordination der Tätigkeit der Organe der wirtschaftlichen Landesversorgung mit Weisungsrecht, unter Vorbehalt der sachlichen Zuständigkeit der Direktionen;
-- 3. die Ausbildung der Kader aller Stufen, allenfalls unter Beizug von aussenstehenden Ausbildnerinnen und Ausbildnern.
+<sup>2</sup> Gegen Einspracheentscheide kann innert fünf Tagen beim Regierungsrat Beschwerde eingereicht werden.
 
-###### Art. 4 3. Organisation und Aufgaben der GWL
+<sup>3</sup> Der Entscheid des Regierungsrates kann nach den Bestimmungen des Bundesrechts angefochten werden.
 
-<sup>1</sup> Die Gemeinden bezeichnen die Gemeindestellen für wirtschaftliche Landesversorgung und legen deren Organisation fest.
+<sup>4</sup> Einsprachen und Beschwerden haben keine aufschiebende Wirkung.
 
-<sup>2</sup> Zu den Aufgaben der GWL gehören insbesondere:
+<sup>5</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^4].
 
-- 1. der Aufbau einer Einsatzorganisation, die Sicherstellung der personellen Mittel und die Grundausbildung;
-- 2. das Treffen der Vorbereitungen nach den Weisungen des Bundes und der KFWL;
-- 3. der Vollzug der ihnen übertragenen Aufgaben.
+###### Art. 5 Strafanzeige
 
-<sup>3</sup> Die GWL erfüllen ihre Aufgaben grundsätzlich gemäss dem Rahmenpflichtenheft der KFWL.
+<sup>1</sup> Liegt eine Widerhandlung gegen Strafbestimmungen des Landesversorgungsgesetzes[^5] vor, sind die Vollzugsorgane zur Strafanzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist.
 
-###### Art. 5 Mittel
+###### Art. 6 Vollzug
 
-<sup>1</sup> Der Regierungsrat stellt im Bedarfsfall der KFWL auf Antrag der zuständigen Direktion das notwendige Personal, die geeigneten Räumlichkeiten und das erforderliche Material zur Verfügung. Er ist dabei nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-<sup>2</sup> Er kann die kantonalen Angestellten im Rahmen ihrer Anstellungsverhältnisse im Bedarfsfall zur Mitarbeit verpflichten.
-
-<sup>3</sup> Zur Sicherstellung der Aufgabenerfüllung durch die GWL stellt der Gemeinderat im Bedarfsfall diese ausserordentlichen Mittel zur Verfügung. Er ist dabei nicht an seine Finanzkompetenzen gebunden.
-
-###### Art. 6 Kosten
-
-<sup>1</sup> Der Kanton und die Gemeinden haben die Kosten des Vollzuges der eidgenössischen und kantonalen Gesetzgebung über die wirtschaftliche Landesversorgung zu tragen; die Kosten der Ausbildung der Vorsteherinnen und Vorsteher der Gemeindestellen für wirtschaftliche Landesversorgung werden vom Kanton getragen.
-
-###### Art. 7 \* Rechtsmittel
-
-<sup>1</sup> Gegen Entscheide gestützt auf Art. 23–28 LVG[^2] kann binnen 10 Tagen nach erfolgter Zustellung Beschwerde bei der Direktion erhoben werden. Beschwerden haben keine aufschiebende Wirkung.
-
-<sup>2</sup> Gegen Beschwerdeentscheide der Direktion kann gemäss Art. 38 Abs. 2 LVG Beschwerde beim Bundesverwaltungsgericht erhoben werden.
-
-<sup>3</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^3].
-
-###### Art. 8 Verfahren
-
-<sup>1</sup> Das Verfahren richtet sich unter dem Vorbehalt bundesrechtlicher Vorschriften nach der Verwaltungsrechtspflegegesetzgebung[^4].
-
-<sup>2</sup> Die mit dem Vollzug beauftragten Behörden und Amtsstellen sind verpflichtet, Verletzungen von Bestimmungen der Bundesgesetzgebung über die wirtschaftliche Landesversorgung den zuständigen Bundesbehörden zu melden.
-
-###### Art. 9 Strafrechtspflege
-
-<sup>1</sup> Die mit dem Vollzug beauftragten Behörden und Amtsstellen sind verpflichtet, Widerhandlungen gegen die Bestimmungen der Bundesgesetzgebung über die wirtschaftliche Landesversorgung den zuständigen Strafjustizorganen zu melden.
-
-###### Art. 10 Vollzug
-
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-
-<sup>2</sup> Er legt die Zuständigkeiten der Organe fest und regelt die Ausbildung, die Entschädigung und den Versicherungsschutz der mit den Aufgaben der wirtschaftlichen Landesversorgung betrauten Personen.
-
-###### Art. 11 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Einführungsgesetz vom 30. April 1989 zur Bundesgesetzgebung über die wirtschaftliche Landesversorgung (Kantonales Landesversorgungsgesetz)[^5].
-
-###### Art. 12 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
-
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^6] fest.
-
-A 2004, 521, 1111
+2024-031
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 17.03.2004 | 01.07.2004 | Erlass | Erstfassung | A 2004, 521, 1111 |
-| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 7 | totalrevidiert | A 2015, 881, 1338 |
+| 26.06.2024 | 01.01.2025 | Erlass | Erstfassung | 2024-031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 17.03.2004 | 01.07.2004 | Erstfassung | A 2004, 521, 1111 |
-| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
-| Art. 7 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Erlass | 26.06.2024 | 01.01.2025 | Erstfassung | 2024-031 |
 
 [^1]: SR 531
 [^2]: SR 531
-[^3]: NG 265.1
+[^3]: SR 531
 [^4]: NG 265.1
-[^5]: A 1989, 525
-[^6]: Datum des Inkrafttretens: 1. Juli 2004
+[^5]: SR 531
