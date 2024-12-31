@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.18"
 title: "Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234825/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22457"
 format: "pdf"
 ---
@@ -25,11 +25,11 @@ I. a. Der Jahreslohn der Mitglieder des Regierungsrates beträgt
 aus dem Amt. Vorbehalten bleiben die Bestimmungen des
 Personalrechts über den Lohnnachgenuss im Todesfall.
 b.5 Die Regierungspräsidentin oder der Regierungspräsident
-erhält eine Zulage von Fr. 25 134, die Vizepräsidentin oder
-der Vizepräsident eine solche von Fr. 12 567.
+erhält eine Zulage von Fr. 25 410, die Vizepräsidentin oder
+der Vizepräsident eine solche von Fr. 12 705.
 c.5 Für besondere mit dem Amt verbundene Auslagen wird
 den Mitgliedern des Regierungsrates eine feste jährliche
-Entschädigung von Fr. 12 936 ausgerichtet.
+Entschädigung von Fr. 13 078 ausgerichtet.
 d. Die Zulagen gemäss Ziff. I lit. b und die Spesenvergütungen gemäss Ziff. I lit. c werden im gleichen Masse der Teuerung angepasst wie die Löhne des Staatspersonals.
 II. Entschädigungen, namentlich Honorare, Sitzungsgelder und
 Pauschalspesen, die den Mitgliedern des Regierungsrates in ihrer Eigenschaft als Vertreterinnen und Vertreter des Kantons in Organisationen des öffentlichen und privaten Rechts zukommen, fallen in die
@@ -40,7 +40,7 @@ b. die Ausrichtung von Familienzulagen,
 c. die Rechte und Pflichten bei Elternschaft, Krankheit und Unfall,
 d. den Rechtsschutz.
 
-1. 4. 24 - 124
+1. 4. 25 - 128
 
 1
 
@@ -57,8 +57,8 @@ OS 70, 374.
 ABl 2015-09-18.
 3 LS 172.1.
 4 LS 177.111.
-5 Fassung gemäss RRB vom 27. September 2023 (OS 79, 1; ABl 2023-10-02).
-In Kraft seit 1. Januar 2024.
+5 Fassung gemäss RRB vom 25. September 2024 (OS 80, 1; ABl 2024-10-04). In
+Kraft seit 1. Januar 2025.
 2
 
 2
