@@ -3,315 +3,158 @@ jurisdiction: "OW"
 number: "643.111"
 title: "Ausführungsbestimmungen zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/227774/de"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/1895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12917"
-format: "pdf"
+format: "lexwork"
 ---
 
 643.111
-Ausführungsbestimmungen
-zum Allgemeinen Gebührengesetz
+
+Ausführungsbestimmungen<br>zum Allgemeinen Gebührengesetz
+
 (AB AGG)
-vom 7. Juni 2005 (Stand 1. Januar 2018)
+
+vom 07.06.2005 (Stand 01.01.2025)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 7 Absatz 3, Artikel 12 und 18 Absatz 3 des Allgemeinen Gebührengesetzes vom 21. April 2005 1) sowie Artikel 23h Absatz 4
-der Verwaltungsverfahrensverordnung vom 29. Januar 1998 2),
+
+gestützt auf Artikel 7 Absatz 3, Artikel 12 und 18 Absatz 3 des Allgemeinen Gebührengesetzes vom 21. April 2005[^1] sowie Artikel 23h Absatz 4 der Verwaltungsverfahrensverordnung vom 29. Januar 1998[^2],
+
 beschliesst:
-1. Gebührenerhebung
-Art. 1
 
-Festlegung im Einzelfall
+# 1. Gebührenerhebung
 
-Die Departemente und Amtsstellen legen im Einzelfall die Gebühren innerhalb des massgebenden Gebührenrahmens oder Gebührenansatzes
-fest.
-1
+###### Art. 1 Festlegung im Einzelfall
 
-2
+<sup>1</sup> Die Departemente und Amtsstellen legen im Einzelfall die Gebühren innerhalb des massgebenden Gebührenrahmens oder Gebührenansatzes fest.
 
-Sie berücksichtigen dabei die konkreten Umstände.
+<sup>2</sup> Sie berücksichtigen dabei die konkreten Umstände.
 
-Sind an der Amtshandlung mehrere Verwaltungseinheiten beteiligt, so
-legt jede für ihren Aufwand die Gebühr fest und teilt diese der federführenden Verwaltungseinheit mit, welche die Gesamtgebühr festlegt.
-3
+<sup>3</sup> Sind an der Amtshandlung mehrere Verwaltungseinheiten beteiligt, so legt jede für ihren Aufwand die Gebühr fest und teilt diese der federführenden Verwaltungseinheit mit, welche die Gesamtgebühr festlegt.
 
-Art. 2
+###### Art. 2 Inkassogebühren, Verzugszins
 
-Inkassogebühren, Verzugszins
+<sup>1</sup> Ab zweiter Mahnung werden als Mahnspesen pro Mahnung Fr. 40.– erhoben. \*
 
-Ab zweiter Mahnung werden als Mahnspesen pro Mahnung Fr. 40.– erhoben. *
-1
+<sup>2</sup> Der Verzugszins beträgt fünf Prozent. Auf die Erhebung eines Verzugszinses wird verzichtet, wenn dessen Betrag Fr. 20.– nicht übersteigt.
 
-Der Verzugszins beträgt fünf Prozent. Auf die Erhebung eines Verzugszinses wird verzichtet, wenn dessen Betrag Fr. 20.– nicht übersteigt.
-2
+<sup>3</sup> Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr. 80.– zu bezahlen. \*
 
-Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr.
-80.– zu bezahlen. *
-3
+<sup>4</sup> Für besonders umfangreiche oder aufwändige Verfahren kann die Betreibungsgebühr bis Fr. 150.– erhöht werden. \*
 
-1)
-2)
+# 2. Allgemeine Gebühren
 
-GDB 643.1
-GDB 133.21
+###### Art. 3 Schreibgebühren
 
-OGS 2005, 39
+<sup>1</sup> Für die Ausfertigung von besonderen Schriftstücken, wie Konzessionsurkunden, Verträgen und Bescheinigungen sowie für die Errichtung von Abschriften oder Auszügen betragen die Schreibgebühren (Beträge in Fr.):
 
-643.111
-Für besonders umfangreiche oder aufwändige Verfahren kann die Betreibungsgebühr bis Fr. 150.– erhöht werden. *
-4
+- a. für einzelne Seiten
+- b. für einzelne Kopien
+- c. für mehrere Kopien gilt der Drucksachentarif der Staatskanzlei
 
-2. Allgemeine Gebühren
-Art. 3
+<sup>2</sup> Für Originale, Durchschläge oder Kopien, welche die Amtsstelle im eigenen Interesse anfertigt, werden keine Schreibgebühren erhoben.
 
-Schreibgebühren
+# 3. Besondere Gebühren
 
-Für die Ausfertigung von besonderen Schriftstücken, wie Konzessionsurkunden, Verträgen und Bescheinigungen sowie für die Errichtung von
-Abschriften oder Auszügen betragen die Schreibgebühren (Beträge in
-Fr.):
-a.
-für einzelne Seiten
-20.–
-b.
-für einzelne Kopien
-2.–
-c.
-für mehrere Kopien gilt der Drucksachentarif der Staatskanzlei
-1
+###### Art. 4 Staatskanzlei
 
-Für Originale, Durchschläge oder Kopien, welche die Amtsstelle im eigenen Interesse anfertigt, werden keine Schreibgebühren erhoben.
-2
+<sup>1</sup> Für die einzelnen Verwaltungsgeschäfte der Staatskanzlei werden folgende Gebühren erhoben (Beträge in Fr.):
 
-3. Besondere Gebühren
-Art. 4
+- a. \* …
+- b \* Beglaubigung für das Ausland oder Ausstellung einer Apostille
+- c. Rechtskraftbescheinigung
 
-Staatskanzlei
+<sup>2</sup> Die Staatskanzlei kann auf Gebühren für die Legalisation ganz oder teilweise verzichten, wenn die entsprechenden Urkunden ausschliesslich gemeinnützigen Zwecken dienen.
 
-Für die einzelnen Verwaltungsgeschäfte der Staatskanzlei werden folgende Gebühren erhoben (Beträge in Fr.):
-a. * …
-b
-Beglaubigung für das Ausland oder Ausstellung einer Apostille 20.–
-c.
-Rechtskraftbescheinigung
-30.–
-1
+<sup>3</sup> Für den Verkauf von Drucksachen erlässt die Staatskanzlei auf der Grundlage der Herstellungskosten einen Drucksachentarif. Sie kann Drucksachen gratis abgeben, wenn diese dem Rechtsvollzug durch Behörden oder für die Öffentlichkeitsarbeit bestimmt sind. Beträge unter Fr. 10.– werden nicht in Rechnung gestellt.
 
-Die Staatskanzlei kann auf Gebühren für die Legalisation ganz oder teilweise verzichten, wenn die entsprechenden Urkunden ausschliesslich
-gemeinnützigen Zwecken dienen.
-2
+###### Art. 5 Staatsarchiv
 
-Für den Verkauf von Drucksachen erlässt die Staatskanzlei auf der
-Grundlage der Herstellungskosten einen Drucksachentarif. Sie kann
-Drucksachen gratis abgeben, wenn diese dem Rechtsvollzug durch Behörden oder für die Öffentlichkeitsarbeit bestimmt sind. Beträge unter
-Fr. 10.– werden nicht in Rechnung gestellt.
-3
+<sup>1</sup> Das Staatsarchiv bezieht folgende Gebühren (Beträge in Fr.):
 
-Art. 5
+- a. Führungen, nach Aufwand pro Stunde
+- b. Archivische Nachforschungen, pro Stunde
+- c. Erstellen einer Kopie, je Seite
+- d. Rückvergrösserung ab Mikrofilm, pro Kopie
+- e. Reprorecht, pro Aufnahme
 
-Staatsarchiv
+<sup>2</sup> Das Staatsarchiv kann auf den Bezug von Gebühren ganz oder teilweise verzichten, wenn die Benützung zu rein wissenschaftlichen oder schulischen Zwecken erfolgt.
 
-Das Staatsarchiv bezieht folgende Gebühren (Beträge in Fr.):
-a.
-Führungen, nach Aufwand pro Stunde
-1
+###### Art. 6 Weibelamtliche Zustellungen
 
-2
+<sup>1</sup> Für weibelamtliche Zustellungen wird für jeden Gang eine Gebühr von Fr. 50.– erhoben, zuzüglich die Kilometerentschädigung für die Verwendung von Privatfahrzeugen.
 
-100.–
+# 4. Parteientschädigung
 
-643.111
-b.
-c.
-d.
-e.
+###### Art. 7 Entschädigung für das Erscheinen vor Behörden
 
-Archivische Nachforschungen, pro Stunde
-Erstellen einer Kopie, je Seite
-Rückvergrösserung ab Mikrofilm, pro Kopie
-Reprorecht, pro Aufnahme
+<sup>1</sup> Wird einer Partei eine Entschädigung zugesprochen, so hat sie für jedes notwendige, besonders aufwändige Erscheinen vor Behörden, Amtsstellen und Sachverständigen Anspruch auf die für Zeugen in der Gebührenordnung für die Rechtspflege[^3] vorgesehene Entschädigung.
 
-100.–
-2.–
-2.–
-50.–
+<sup>2</sup> Als notwendig gilt das Erscheinen der Partei:
 
-Das Staatsarchiv kann auf den Bezug von Gebühren ganz oder teilweise
-verzichten, wenn die Benützung zu rein wissenschaftlichen oder schulischen Zwecken erfolgt.
-2
+- a. wenn sie die Sache selbst vertritt;
+- b. wenn sie zum persönlichen Erscheinen verpflichtet ist.
 
-Art. 6
+###### Art. 8 Parteientschädigung
 
-Weibelamtliche Zustellungen
+<sup>1</sup> Die Kosten der berufsmässigen Vertretung, für die gemäss Art. 23h der Verwaltungsverfahrensverordnung[^4] der obsiegenden Partei eine angemessene Entschädigung oder Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen.
 
-Für weibelamtliche Zustellungen wird für jeden Gang eine Gebühr von
-Fr. 50.– erhoben, zuzüglich die Kilometerentschädigung für die Verwendung von Privatfahrzeugen.
-1
+<sup>2</sup> Das Honorar entschädigt den Parteivertreter oder die Parteivertreterin für die Verrichtungen, die unmittelbar mit der Vertretung oder Verbeiständung der Partei im Verfahren vor der Behörde zusammenhängen, namentlich für die Instruktion, die Eingaben an die Behörde oder Amtsstelle, die Teilnahme an den Verhandlungen und die Abschriften von Eingaben oder Belegen für seinen bzw. ihren eigenen Bedarf. Für die Rechnungsstellung kann keine Vergütung verlangt werden.
 
-4. Parteientschädigung
-Art. 7
+<sup>3</sup> Der Parteivertreter oder die Parteivertreterin hat Anspruch auf Ersatz der Barauslagen. Reiseauslagen sind entsprechend der Spesenregelung für die kantonale Verwaltung zu vergüten.
 
-Entschädigung für das Erscheinen vor Behörden
+<sup>4</sup> Die Entschädigung im Rahmen der unentgeltlichen Rechtspflege richtet sich nach der Gebührenordnung für die Rechtspflege[^5].
 
-Wird einer Partei eine Entschädigung zugesprochen, so hat sie für jedes
-notwendige, besonders aufwändige Erscheinen vor Behörden, Amtsstellen und Sachverständigen Anspruch auf die für Zeugen in der Gebührenordnung für die Rechtspflege3) vorgesehene Entschädigung.
-1
+# 5. Schlussbestimmungen
 
-Als notwendig gilt das Erscheinen der Partei:
-a.
-wenn sie die Sache selbst vertritt;
-b.
-wenn sie zum persönlichen Erscheinen verpflichtet ist.
-2
+###### Art. 9 Aufhebung bisherigen Rechts
 
-Art. 8
+<sup>1</sup> Die Ausführungsbestimmungen über die Kostenbeteiligung bei landwirtschaftlichen Beratungen vom 1. Dezember 1998[^6] werden aufgehoben.
 
-Parteientschädigung
+###### Art. 10 Inkrafttreten
 
-Die Kosten der berufsmässigen Vertretung, für die gemäss Art. 23h der
-Verwaltungsverfahrensverordnung4) der obsiegenden Partei eine angemessene Entschädigung oder Vergütung zuzusprechen ist, umfassen das
-Honorar und die Auslagen.
-1
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juli 2005 in Kraft.
 
-3)
-4)
+**Informationen zum Erlass**
 
-GDB 134.15
-GDB 133.21
-3
-
-643.111
-Das Honorar entschädigt den Parteivertreter oder die Parteivertreterin
-für die Verrichtungen, die unmittelbar mit der Vertretung oder Verbeiständung der Partei im Verfahren vor der Behörde zusammenhängen, namentlich für die Instruktion, die Eingaben an die Behörde oder Amtsstelle,
-die Teilnahme an den Verhandlungen und die Abschriften von Eingaben
-oder Belegen für seinen bzw. ihren eigenen Bedarf. Für die Rechnungsstellung kann keine Vergütung verlangt werden.
-2
-
-Der Parteivertreter oder die Parteivertreterin hat Anspruch auf Ersatz der
-Barauslagen. Reiseauslagen sind entsprechend der Spesenregelung für
-die kantonale Verwaltung zu vergüten.
-3
-
-Die Entschädigung im Rahmen der unentgeltlichen Rechtspflege richtet
-sich nach der Gebührenordnung für die Rechtspflege 5).
-4
-
-5. Schlussbestimmungen
-Art. 9
-
-Aufhebung bisherigen Rechts
-
-Die Ausführungsbestimmungen über die Kostenbeteiligung bei landwirtschaftlichen Beratungen vom 1. Dezember 19986) werden aufgehoben.
-1
-
-Art. 10
-1
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Juli 2005 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2005, 39
+
 Ursprüngliches Inkrafttreten: 1. Juli 2005
+
 Geändert durch
+
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
-- AB zur Bürgerrechtsverordnung vom 19. Dezember 2017, in Kraft seit 1.
-Januar 2018 (OGS 2017, 69)
-
-5)
-6)
-
-4
-
-GDB 134.15
-OGS 1999, 51
-
-643.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-07.06.2005
-08.11.2016
-08.11.2016
-08.11.2016
-19.12.2017
-
-01.07.2005
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2018
-
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 2 Abs. 4
-Art. 4 Abs. 1, a.
-
-Erstfassung
-geändert
-eingefügt
-eingefügt
-aufgehoben
+- AB zur Bürgerrechtsverordnung vom 19. Dezember 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 69),
+- Nachtrag vom 22. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 26)
 
 OGS 2005, 39
-OGS 2016, 64
-OGS 2016, 64
-OGS 2016, 64
-OGS 2017, 69
 
-5
+# Änderungstabelle - Nach Beschluss
 
-643.111
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.06.2005 | 01.07.2005 | Erlass | Erstfassung | OGS 2005, 39 |
+| 08.11.2016 | 01.01.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 2 Abs. 3 | eingefügt | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 2 Abs. 4 | eingefügt | OGS 2016, 64 |
+| 19.12.2017 | 01.01.2018 | Art. 4 Abs. 1, a. | aufgehoben | OGS 2017, 69 |
+| 22.10.2024 | 01.01.2025 | Art. 4 Abs. 1, b | geändert | OGS 2024, 26 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.06.2005 | 01.07.2005 | Erstfassung | OGS 2005, 39 |
+| Art. 2 Abs. 1 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
+| Art. 2 Abs. 3 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
+| Art. 2 Abs. 4 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
+| Art. 4 Abs. 1, a. | 19.12.2017 | 01.01.2018 | aufgehoben | OGS 2017, 69 |
+| Art. 4 Abs. 1, b | 22.10.2024 | 01.01.2025 | geändert | OGS 2024, 26 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 2 Abs. 4
-Art. 4 Abs. 1, a.
-
-07.06.2005
-08.11.2016
-08.11.2016
-08.11.2016
-19.12.2017
-
-01.07.2005
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2018
-
-Erstfassung
-geändert
-eingefügt
-eingefügt
-aufgehoben
-
-OGS 2005, 39
-OGS 2016, 64
-OGS 2016, 64
-OGS 2016, 64
-OGS 2017, 69
-
-6
+[^1]: GDB 643.1
+[^2]: GDB 133.21
+[^3]: GDB 134.15
+[^4]: GDB 133.21
+[^5]: GDB 134.15
+[^6]: OGS 1999, 51
