@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244979/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
 Krankenpflegegesetz, VOzKPG)
-Vom 19. Dezember 2017 (Stand 1. Januar 2024)
+Vom 19. Dezember 2017 (Stand 1. Januar 2025)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 19. Dezember 2017
@@ -227,13 +227,10 @@ Eine Kürzung gemäss Artikel 25 Absatz 1 Litera a des Gesetzes7) kann vom Amt
 vorgenommen werden, wenn die Anforderungen gemäss Artikel 11 Absatz 1 sowie
 Artikel 12 bis 15 der Verordnung zum Gesundheitsgesetz8) nicht erfüllt werden.
 2
-Eine Kürzung gemäss Artikel 25 Absatz 1 Litera d und e des Gesetzes wird vom
-Amt vorgenommen, wenn:
-a)
-die Anforderung gemäss Artikel 11 Absatz 2 der Verordnung zum Gesundheitsgesetz nicht erfüllt wird; oder
-b)
-die jährlich in der Leistungsvereinbarung festgelegte Mindestzahl an Praktikumsplätzen zu Gunsten des Bildungszentrums Gesundheit und Soziales
-(BGS) nicht zur Verfügung gestellt wird.
+Eine Kürzung gemäss Artikel 25 Absatz 1 Litera d und Litera e des Gesetzes kann
+vom Amt vorgenommen werden, wenn: *
+a) * die Anforderung gemäss Artikel 11 Absatz 2 der Verordnung zum Gesundheitsgesetz nicht erfüllt wird.
+b) * …
 3
 Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 25 Absatz 1 Litera d und e des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
 
@@ -434,19 +431,19 @@ Eine Kürzung gemäss Artikel 37 Absatz 1 Litera a des Gesetzes12) kann vom Amt
 vorgenommen werden, wenn die Anforderungen gemäss den Artikeln 17 und 18 der
 Verordnung zum Gesundheitsgesetz13) nicht erfüllt werden.
 2
-Eine Kürzung gemäss Artikel 37 Absatz 1 Litera f und g des Gesetzes wird vom
-Amt vorgenommen, wenn die Anforderungen gemäss Artikel 19 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
+Eine Kürzung gemäss Artikel 37 Absatz 1 Litera f und Litera g des Gesetzes kann
+vom Amt vorgenommen werden, wenn die Anforderungen gemäss Artikel 19 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden. *
 3
-Auf eine Kürzung gemäss Artikel 37 Absatz 1 Litera f des Gesetzes kann verzichtet werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in
-den Ausbildungsfonds des Spital- und Heimverbands Graubünden entrichtet werden.
+…*
 4
-Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
+…*
 5
 Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 37 Absatz 1 Litera f und g des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
 Art. 19
 Betriebsbeiträge der Gemeinden
 1
 Bezüglich der Finanzierung des Gemeindeanteils an den Pflegekosten von Personen, die direkt aus dem Ausland in ein Alters- und Pflegeheim oder in eine Pflegegruppe eintreten, haben sich die Gemeinden der betreffenden Gesundheitsversorgungsregion untereinander zu verständigen. *
+
 12)
 13)
 
@@ -591,25 +588,14 @@ Eine Kürzung gemäss Artikel 44 Absatz 1 Litera a des Gesetzes16) kann vom Amt
 vorgenommen werden, wenn die Anforderungen gemäss den Artikeln 20 und 21 der
 Verordnung zum Gesundheitsgesetz17) nicht erfüllt werden.
 2
-Eine Kürzung gemäss Artikel 44 Absatz 1 Litera g und h des Gesetzes wird vom
-Amt vorgenommen, wenn die Anforderungen gemäss Artikel 22 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
+Eine Kürzung gemäss Artikel 44 Absatz 1 Litera g und Litera h des Gesetzes kann
+vom Amt vorgenommen werden, wenn die Anforderungen gemäss Artikel 22 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden. *
 3
-Auf eine Kürzung gemäss Artikel 44 Absatz 1 Litera g des Gesetzes kann verzichtet werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in
-den Ausbildungsfonds des Spitex Verbands Graubünden entrichtet werden.
+…*
 4
-Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung des Amtes. *
+…*
 5
 Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 44 Absatz 1 Litera g und h des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
-
-16)
-17)
-
-12
-
-BR 506.000
-BR 500.010
-
-506.060
 Art. 29
 Anstellung pflegender Angehöriger
 1
@@ -619,7 +605,48 @@ a) * sie einen vom Amt anerkannten Kurs in der Grundpflege und Betreuung für
 Bezugspersonen absolviert haben oder sich verpflichten, innerhalb eines
 Jahres ab Anstellung einen solchen zu absolvieren, oder über eine abgeschlossene Ausbildung in einem auf der Liste gemäss Artikel 10 Absatz 2 der Verordnung zum Gesundheitsgesetz18) aufgeführten Beruf verfügen;
 b) * der Einsatz einer Langzeitsituation entspricht und die Anstellung auf mindestens zwei Monate angelegt ist.
+16)
+
+BR 506.000
+BR 500.010
+18)
+BR 500.010
+17)
+
+12
+
+506.060
 c) * …
+
+7a. Beiträge an den Bereitschaftsdienst von Hebammen und
+Entbindungspflegern *
+Art. 29a *
+Grundsatz
+1
+Das Amt gewährt den Hebammen und Entbindungspflegern eine Entschädigung
+für den von ihnen geleisteten Bereitschaftsdienst bei einer Haus-, Beleg-, oder Geburtshausgeburt und bei der Wochenbettbetreuung.
+Art. 29b *
+Voraussetzungen
+1
+Die Entschädigung für den Bereitschaftsdienst wird gewährt, wenn:
+a)
+die Hebamme beziehungsweise der Entbindungspfleger über eine Bewilligung
+zur Berufsausübung in eigener fachlicher Verantwortung und eine Zulassung
+zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im
+Kanton verfügt;
+b)
+die gebärende Frau im Zeitpunkt der Leistungserbringung ihren Wohnsitz im
+Kanton hat.
+Art. 29c *
+Höhe
+1
+Die Höhe der Entschädigung für den Bereitschaftsdienst beträgt:
+a)
+500 Franken bei einer Haus-, Beleg-, oder Geburtshausgeburt;
+b)
+220 Franken bei der Wochenbettbetreuung nach ambulanter Geburt;
+c)
+150 Franken bei der Wochenbettbetreuung nach einer Spitalgeburt.
 
 8. Ausbildungsplätze für Schulen des Gesundheitswesens
 Art. 30
@@ -628,6 +655,27 @@ Abgeltung der Arbeitsleistung
 Die vom Kanton subventionierten Betriebe haben die Arbeitsleistung der Praktikantinnen und Praktikanten im Umfang der gemäss Artikel 45 Absatz 2 des Gesetzes19) festgelegten Anzahl Praktikumsplätze abzugelten.
 2
 Die Höhe der Abgeltung wird im Anhang 3 zur Verordnung festgelegt.
+
+19)
+
+BR 506.000
+
+13
+
+506.060
+8a. Ausbildungsverpflichtung der Spitäler, der Alters- und
+Pflegeheime und der Dienste der häuslichen Pflege und
+Betreuung *
+Art. 30a *
+Festlegung der zu erbringenden Ausbildungsleistungen
+1
+Die von den Spitälern, den Alters- und Pflegeheimen und den Diensten der häuslichen Pflege und Betreuung zu erbringenden Ausbildungsleistungen sind in der Verordnung zum Gesundheitsgesetz20) festgelegt.
+Art. 30b *
+Beiträge an die ungedeckten Ausbildungskosten
+1
+Das Amt gewährt Beiträge in der Höhe von 600 Franken pro Praktikumswoche für
+angehende Pflegefachpersonen HF oder FH und 1800 Franken pro Jahr für angehende Fachpersonen Gesundheit (FaGe) EFZ an die gemäss ihrer Ausbildungsverpflichtung ungedeckten Ausbildungskosten der Spitäler, der Alters- und Pflegeheime und
+der Dienste der häuslichen Pflege und Betreuung.
 
 9. Einrichtungen des betreuten Wohnens
 Art. 31
@@ -643,25 +691,23 @@ b)
 dem Merkblatt des Amts "Bauliche Anforderungen an Einrichtungen des
 betreuten Wohnens" entsprechen.
 2
-Die Grundbetreuung gemäss Artikel 48 Absatz 2 Litera c des Gesetzes20) umfasst
+Die Grundbetreuung gemäss Artikel 48 Absatz 2 Litera c des Gesetzes21) umfasst
 mindestens folgende Leistungen:
 a) * die Betreuungsperson muss an mindestens drei Werktagen während mindestens einer Stunde vor Ort in der Einrichtung anwesend sein;
 b) * die Betreuungsperson muss an Werktagen während mindestens fünf Stunden
 telefonisch erreichbar sein;
+c) * die Betreuungsperson koordiniert und organisiert bei Bedarf die Hilfsdienste
+sowie einen 24-Stunden-Notruf.
 
-18)
+20)
+21)
+
+14
 
 BR 500.010
 BR 506.000
-20)
-BR 506.000
-19)
-
-13
 
 506.060
-c) * die Betreuungsperson koordiniert und organisiert bei Bedarf die Hilfsdienste
-sowie einen 24-Stunden-Notruf.
 Art. 32
 2. Einzureichende Unterlagen
 1
@@ -695,16 +741,16 @@ Als aufgebotsspezifische Personendaten gelten die Daten, welche für den notwend
 3
 Zugriffsberechtigt zu den Personendaten gemäss Absatz 2 sind das Amt zur Wahrnehmung der Aufsicht und die Leitung der Koordinationsstelle zur Qualitätssicherung. Die Disponentin beziehungsweise der Disponent der Koordinationsstelle ist
 bis 24 Stunden nach Abschluss der Disposition zugriffsberechtigt.
-
-14
-
-506.060
 Art. 35
 Datenaufbewahrung und -löschung
 1
 Die zentrale Koordinationsstelle hat die Aufzeichnung der Alarmierungsgespräche
 sowie die aufgebotsspezifischen Daten während eines Jahres aufzubewahren.
+15
+
+506.060
 2
+
 Nach Ablauf der Aufbewahrungsdauer hat sie die Aufzeichnung der Alarmierungsgespräche zu löschen.
 Art. 36
 Grossereignis
@@ -740,18 +786,18 @@ Psychische Nothilfe
 Für Personen, die durch ein Notfallereignis derart akut betroffen sind, dass sie
 psychische Nothilfe benötigen, stellt der Kanton Fachpersonen aus dem Care Team
 Grischun zur ersten psychischen Nothilfe zur Verfügung.
-
-15
-
-506.060
 Art. 42
 Laienhilfe
 1
 Der Kanton kann Laienhelferinnen und Laienhelfer in die Organisation des Rettungswesens einbeziehen.
+
+16
+
+506.060
 Art. 43
 Veranstaltungen
 1
-Bei Veranstaltungen im Sinne von Artikel 6 Absatz 3 des Gesundheitsgesetzes21)
+Bei Veranstaltungen im Sinne von Artikel 6 Absatz 3 des Gesundheitsgesetzes22)
 sind die Kosten für die Erstellung des sanitätsdienstlichen Konzepts sowie die Bereitschaftskosten im Sanitätsbereich, insbesondere jene der zentralen Koordinationsstelle und der Rettungsdienste, von der Veranstalterin beziehungsweise vom Veranstalter zu tragen.
 
 10.3. BEITRÄGE
@@ -795,20 +841,19 @@ Bei Primäreinsätzen und bei nicht medizinisch indizierten Sekundärtransporten
 das für den Rettungsdienst beziehungsweise den Ambulanzstützpunkt zuständige
 Spital die Dispositionspauschale den transportierten Personen in Rechnung zu stellen. Dies gilt auch, falls der Transport nicht durch die spitaleigenen Dienste erfolgt
 ist. *
-
-21)
-
-16
-
-BR 500.000
-
-506.060
 3
-
 Bei medizinisch indizierten Sekundäreinsätzen hat das Spital, welches die Transportkosten zu übernehmen hat, die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
 4
 Die Spitäler haben die Gesamtsumme der in Rechnung gestellten Dispositionspauschalen bis Ende Januar des Folgejahres der zentralen Koordinationsstelle zu überweisen. *
+22)
+
+BR 500.000
+
+17
+
+506.060
 5
+
 In der der Koordinationsstelle des Kantons Tessin angeschlossenen Spitalregion
 Mesolcina Calanca hat der zuständige Rettungsdienst bei Primär- und Sekundäreinsätzen die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
 Art. 47
@@ -821,7 +866,7 @@ die Such-, Bergungs- oder Rettungsaktion von einer dazu berechtigten Organisatio
 und
 b) * bei dieser Aktion eine nicht identifizierbare Person gesucht und nicht gefunden wurde.
 
-17
+18
 
 506.060
 
@@ -889,8 +934,6 @@ Beschluss
 23.01.2024
 23.01.2024
 
-18
-
 Inkrafttreten
 01.01.2018
 01.01.2019
@@ -1143,6 +1186,8 @@ AGS Fundstelle
 2024-001
 2024-001
 
+19
+
 506.060
 Beschluss
 23.01.2024
@@ -1150,6 +1195,26 @@ Beschluss
 23.01.2024
 23.01.2024
 23.01.2024
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+
+20
 
 Inkrafttreten
 01.01.2024
@@ -1157,11 +1222,47 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Art. 29 Abs. 1, b)
 Art. 29 Abs. 1, c)
 Art. 45
+Anhang 1
+Anhang 2
+Art. 12 Abs. 2
+Art. 12 Abs. 2, a)
+Art. 12 Abs. 2, b)
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Titel 7a.
+Art. 29a
+Art. 29b
+Art. 29c
+Titel 8a.
+Art. 30a
+Art. 30b
 Anhang 1
 Anhang 2
 
@@ -1171,6 +1272,24 @@ aufgehoben
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2024-001
@@ -1178,8 +1297,24 @@ AGS Fundstelle
 2024-001
 2024-001
 2024-001
-
-19
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
 
 506.060
 
@@ -1204,6 +1339,9 @@ Art. 7 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 4
+Art. 12 Abs. 2
+Art. 12 Abs. 2, a)
+Art. 12 Abs. 2, b)
 Art. 12a
 Art. 12b
 Art. 12c
@@ -1218,36 +1356,31 @@ Art. 15 Abs. 3
 Art. 16 Abs. 4, d)
 Art. 16 Abs. 4, e)
 Art. 16 Abs. 5bis
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
 Art. 19 Abs. 1
 Art. 22 Abs. 1
 Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 27 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 4
 Art. 28 Abs. 4
 Art. 29 Abs. 1, a)
 Art. 29 Abs. 1, b)
 Art. 29 Abs. 1, c)
+Titel 7a.
+Art. 29a
+Art. 29b
+Art. 29c
+Titel 8a.
+Art. 30a
+Art. 30b
 Art. 31 Abs. 2, a)
 Art. 31 Abs. 2, b)
 Art. 31 Abs. 2, c)
-Art. 38
-Art. 45
-Art. 46 Abs. 1
-Art. 46 Abs. 1, a)
-Art. 46 Abs. 1, b)
-Art. 46 Abs. 2
-Art. 46 Abs. 4
-Art. 47 Abs. 1, b)
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-
-20
 
 Beschluss
 19.12.2017
@@ -1269,6 +1402,9 @@ Beschluss
 23.01.2024
 23.01.2024
 23.01.2024
+18.02.2025
+18.02.2025
+18.02.2025
 15.12.2020
 15.12.2020
 15.12.2020
@@ -1283,33 +1419,30 @@ Beschluss
 11.12.2018
 11.12.2018
 11.12.2018
+18.02.2025
+18.02.2025
+18.02.2025
 14.12.2021
 17.12.2019
 17.12.2019
 17.12.2019
 17.12.2019
+18.02.2025
+18.02.2025
 14.12.2021
+18.02.2025
 23.01.2024
 23.01.2024
 23.01.2024
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
 17.12.2019
 17.12.2019
-17.12.2019
-18.12.2018
-23.01.2024
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-17.12.2019
-15.12.2020
-14.12.2021
-31.01.2023
-23.01.2024
-11.12.2018
 17.12.2019
 
 Inkrafttreten
@@ -1332,6 +1465,9 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1346,33 +1482,30 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2022
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
 01.01.2022
+01.01.2025
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2019
-01.01.2024
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.01.2019
 01.01.2020
 
 Änderung
@@ -1395,6 +1528,9 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1410,7 +1546,8 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1418,25 +1555,21 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 AGS Fundstelle
 2017-051
@@ -1458,6 +1591,9 @@ AGS Fundstelle
 2024-001
 2024-001
 2024-001
+2025-023
+2025-023
+2025-023
 2020-061
 2020-061
 2020-061
@@ -1472,18 +1608,138 @@ AGS Fundstelle
 2018-020
 2018-020
 2018-020
+2025-023
+2025-023
+2025-023
 2021-044
 2019-034
 2019-034
 2019-034
 2019-034
+2025-023
+2025-023
 2021-044
+2025-023
 2024-001
 2024-001
 2024-001
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
 2019-034
 2019-034
 2019-034
+
+21
+
+506.060
+Element
+Art. 38
+Art. 45
+Art. 46 Abs. 1
+Art. 46 Abs. 1, a)
+Art. 46 Abs. 1, b)
+Art. 46 Abs. 2
+Art. 46 Abs. 4
+Art. 47 Abs. 1, b)
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+
+22
+
+Beschluss
+18.12.2018
+23.01.2024
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+17.12.2019
+15.12.2020
+14.12.2021
+31.01.2023
+23.01.2024
+18.02.2025
+11.12.2018
+17.12.2019
+15.12.2020
+14.12.2021
+31.01.2023
+23.01.2024
+18.02.2025
+11.12.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2019
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
 2018-022
 2024-001
 2018-020
@@ -1498,52 +1754,21 @@ AGS Fundstelle
 2021-044
 2023-003
 2024-001
+2025-023
 2018-020
 2019-034
-
-506.060
-Element
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 3
-
-Beschluss
-15.12.2020
-14.12.2021
-31.01.2023
-23.01.2024
-11.12.2018
-
-Inkrafttreten
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.01.2019
-
-Änderung
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-AGS Fundstelle
 2020-061
 2021-044
 2023-003
 2024-001
+2025-023
 2018-020
-
-21
 
 506.060-A1
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
 (Art. 16 Abs. 7)
-(Stand 1. Januar 2024)
+(Stand 1. Januar 2025)
 
 Pension
 
@@ -1590,19 +1815,19 @@ keine
 > 220
 
 Fr./Tag
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
 
 Fr./Tag
 42.–
@@ -1635,19 +1860,19 @@ Fr./Tag
 328.90
 
 Fr./Tag
-186.–
-200.30
-228.90
-257.50
-286.10
-314.70
-343.30
-371.90
-400.50
-429.10
-457.70
-486.30
-514.90
+187.–
+201.30
+229.90
+258.50
+287.10
+315.70
+344.30
+372.90
+401.50
+430.10
+458.70
+487.30
+515.90
 
 1
 
@@ -1705,19 +1930,19 @@ keine
 > 220
 
 Fr./Tag
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
 
 Fr./Tag
 42.–
@@ -1750,19 +1975,19 @@ Fr./Tag
 23.–
 
 Fr./Tag
-186.–
-190.70
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
+187.–
+191.70
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
 
 506.060-A1
 3. Zu- und Abschläge auf den anerkannten Kosten
@@ -1783,7 +2008,7 @@ Auf die anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 129.– pro Tag) in Rechnung gestellt werden.
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 130.– pro Tag) in Rechnung gestellt werden.
 
 4. Tages- und Nachtstrukturen der Alters- und Pflegeheime und
 Pflegegruppen
@@ -1808,7 +2033,7 @@ b) Betreuungskosten 100%.
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
 (Art. 20 Abs. 3)
-(Stand 1. Januar 2024)
+(Stand 1. Januar 2025)
 
 KLVc-Leistungen3
 (Fr. pro Stunde)
@@ -1817,21 +2042,21 @@ Durchschnitt der
 Pflegeleistungen
 (Fr. pro Stunde)
 
-124.–
+121.40
 
-112.50
+111.90
 
-97.90
+99.20
 
-(104.20)
+(104.80)
 
 Dienste der häuslichen Pflege und Betreuung ohne kommunalen Leistungsauftrag
 
-105.40
+103.20
 
-95.60
+95.10
 
-83.20
+84.30
 
 Anerkannte Pflegefachpersonen
 
@@ -1860,13 +2085,13 @@ Leistungen der Akut- und
 
 100.–
 
-85.70
+89.10
 
-22.80
+22.90
 
 85.–
 
-93.80
+94.30
 
 90.–
 
@@ -1908,7 +2133,7 @@ Dienste der häuslichen Pflege und Betreuung
 14.–
 
 3. Anerkannte Kosten des palliativen Brückendienstes Graubünden
-Die anerkannten Kosten für Pflegeleistungen betragen 375 Franken pro Stunde.
+Die anerkannten Kosten für Pflegeleistungen betragen 350 Franken pro Stunde.
 
 2
 
