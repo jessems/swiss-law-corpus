@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/3659/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/4056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsverordnung
 
 (FAV)
 
-Vom 15.03.2016 (Stand 01.01.2023)
+Vom 15.03.2016 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug des Finanzausgleichsgesetzes (FAG) vom 25. Juni 2009[^3].
 
-<sup>2</sup> Sie wird vom Amt für Daten und Statistik (kurz: Amt) vollzogen.
+<sup>2</sup> Sie wird vom Generalsekretariat der Finanz- und Kirchendirektion vollzogen. \*
 
 ###### § 2 Ausgleichsfonds
 
@@ -72,9 +72,9 @@ beschliesst:
 
 <sup>1</sup> Die Steuererträge der Einwohnergemeinden richten sich nach den Gemeinderechnungen des Kalenderjahres, das dem Finanzausgleichsjahr vorangegangen ist (kurz: Rechnungsjahr).
 
-<sup>2</sup> Die Gemeinde übermittelt dem Amt bis zum 30. April den gemeinderätlichen Entwurf der Jahresrechnung in elektronischer Form via Webplattform. Zudem reicht sie den unterzeichneten Auszug mit den Steuerwerten im PDF-Format ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die Steuererträge ein. \*
+<sup>2</sup> Die Gemeinde übermittelt dem Generalsekretariat der Finanz- und Kirchendirektion bis zum 30. April den gemeinderätlichen Entwurf der Jahresrechnung in elektronischer Form via Webplattform. Zudem reicht sie den unterzeichneten Auszug mit den Steuerwerten im PDF-Format ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Generalsekretariat der Finanz- und Kirchendirektion die Steuererträge ein. \*
 
-<sup>3</sup> Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der Gemeinderechnungsverordnung vom 14. Februar 2012[^9] nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
+<sup>3</sup> Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der Gemeinderechnungsverordnung vom 14. Februar 2012[^9] nicht korrekt vor, korrigiert das Generalsekretariat der Finanz- und Kirchendirektion nach Rücksprache mit der Gemeinde die Steuererträge entsprechend. \*
 
 <sup>4</sup> Besteht zwischen dem gemeinderätlichen Entwurf der Jahresrechnung und der Jahresrechnung eine erhebliche Differenz bei den für die Steuerkraft massgebenden Beträgen, wird die Differenz bei der Festlegung der Steuerkraft im Kalenderjahr berücksichtigt, das dem Finanzausgleichsjahr folgt.
 
@@ -126,11 +126,11 @@ gerechnet werden kann.
 - d. Art und Anteil der Eigenfinanzierung,
 - e. interkommunaler Belastungsvergleich insbesondere hinsichtlich Steuern und Gebühren.
 
-<sup>2</sup> Das Amt lädt die Gesuchstellerin zu einem Gespräch ein.
+<sup>2</sup> Das Generalsekretariat der Finanz- und Kirchendirektion lädt die Gesuchstellerin zu einem Gespräch ein. \*
 
 ###### § 10 Berichterstattung
 
-<sup>1</sup> Das Amt erstattet den Einwohnergemeinden und der Öffentlichkeit regelmässig Bericht über ausgerichtete Härtebeiträge.
+<sup>1</sup> Das Generalsekretariat der Finanz- und Kirchendirektion erstattet den Einwohnergemeinden und der Öffentlichkeit regelmässig Bericht über ausgerichtete Härtebeiträge. \*
 
 # 4 Lastenabgeltung
 
@@ -307,12 +307,18 @@ GS 2016.007
 | 27.09.2022 | 01.01.2023 | § 7 Abs. 1, Bst. e. | eingefügt | GS 2022.076 |
 | 27.09.2022 | 01.01.2023 | § 7 Abs. 2 | geändert | GS 2022.076 |
 | 27.09.2022 | 01.01.2023 | § 7b | eingefügt | GS 2022.076 |
+| 03.12.2024 | 01.01.2025 | § 1 Abs. 2 | geändert | GS 2024.060 |
+| 03.12.2024 | 01.01.2025 | § 6 Abs. 2 | geändert | GS 2024.060 |
+| 03.12.2024 | 01.01.2025 | § 6 Abs. 3 | geändert | GS 2024.060 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 2 | geändert | GS 2024.060 |
+| 03.12.2024 | 01.01.2025 | § 10 Abs. 1 | geändert | GS 2024.060 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.03.2016 | 01.01.2016 | Erstfassung | GS 2016.007 |
+| § 1 Abs. 2 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.060 |
 | § 2 Abs. 1 | 18.06.2019 | 01.01.2019 | aufgehoben | GS 2019.029 |
 | § 4 Abs. 1 | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
 | § 4 Abs. 1, Bst. b. | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
@@ -326,6 +332,8 @@ GS 2016.007
 | § 4 Abs. 1, Bst. j. | 31.03.2020 | 01.04.2020 | eingefügt | GS 2020.030 |
 | § 4 Abs. 1<sup>bis</sup> | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
 | § 6 Abs. 2 | 27.09.2022 | 01.01.2023 | geändert | GS 2022.076 |
+| § 6 Abs. 2 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.060 |
+| § 6 Abs. 3 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.060 |
 | § 6 Abs. 6 | 27.09.2022 | 01.01.2023 | aufgehoben | GS 2022.076 |
 | § 7 | 27.09.2022 | 01.01.2023 | Titel geändert | GS 2022.076 |
 | § 7 Abs. 1 | 24.10.2017 | 01.01.2016 | geändert | GS 2017.054 |
@@ -340,6 +348,8 @@ GS 2016.007
 | § 7 Abs. 2 | 24.10.2017 | 01.01.2016 | eingefügt | GS 2017.054 |
 | § 7 Abs. 2 | 27.09.2022 | 01.01.2023 | geändert | GS 2022.076 |
 | § 7b | 27.09.2022 | 01.01.2023 | eingefügt | GS 2022.076 |
+| § 9 Abs. 2 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.060 |
+| § 10 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.060 |
 | Titel 4a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
 | § 14a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
 | § 15 | 13.12.2016 | 01.12.2016 | Titel geändert | GS 2016.077 |
