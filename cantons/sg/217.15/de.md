@@ -3,3224 +3,1917 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2023-09-20"
-source: "https://www.lexfind.ch/tolv/241408/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/3719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 217.15
 
 Universitätsstatut
-vom 25. Oktober 2010 (Stand 20. September 2023)
+
+vom 30.08.2024 (Stand 01.01.2025)
 
 Der Universitätsrat der Universität St.Gallen
+
 erlässt
-gestützt auf Art. 5 und Art. 9 Abs. 1 Bst. a des Gesetzes über die Universität
-St.Gallen vom 26. Mai 19881
-als Statut:2
 
-I. Allgemeine Bestimmungen
-Art. 1
+in Ausführung von Art. 20 Abs. 2 Bst. j Ziff. 1 des Universitätsgesetzes vom 14. November 2023[^1]
 
-(1.)
+als Statut:[^2]
 
-Bezeichnung
+# (1.) I. Allgemeine Bestimmungen
 
-Die Bezeichnung der Universität in deutscher, französischer, italienischer, rätoromanischer und englischer Sprache lautet:
-1
+###### Art. 1 Bezeichnung
 
-«Universität St.Gallen – Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften, Internationale Beziehungen und Informatik (HSG);*
-2
+<sup>1</sup> Die Bezeichnung der Universität in deutscher, französischer, italienischer, rätoromanischer und englischer Sprache lautet:
 
-Université de Saint-Gall – Ecole des Hautes Etudes Economiques, Juridiques, Sociales, des Affaires Internationales et de l’Informatique;*
-3
+- a) Universität St.Gallen – Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften, Internationale Beziehungen und Informatik (HSG);
+- b) Université de Saint-Gall – Ecole des Hautes Etudes Economiques, Juridiques, Sociales, des Affaires Internationales et de l'Informatique;
+- c) Università di San Gallo – Scuola di Alti Studi Economici, Giuridici e Sociali, di Relazioni Internazionali e Informatica;
+- d) Universitad da Son Gagl – Scol'Aulta per Scienzas Economicas, Giuridicas, Socialas, Affers Internaziunels e Informatica;
+- e) University of St.Gallen – School of Management, Economics, Law, Social Sciences, International Affairs and Computer Science.
 
-Università di San Gallo – Scuola di Alti Studi Economici, Giuridici e Sociali, di
-Relazioni Internazionali e Informatica;*
-4
+###### Art. 2 Qualitätssicherung und -entwicklung
 
-Universitad da Son Gagl – Scol'Aulta per Scienzas Economicas, Giuridicas, Socialas, Affers Internaziunels e Informatica;*
-5
+<sup>1</sup> Zuständig für die Qualitätssicherung und -entwicklung nach Art. 8 UG ist die Rektorin oder der Rektor. Sie oder er kann eine von ihr oder ihm beauftragte Stelle einsetzen.
 
-University of St.Gallen – School of Management, Economics, Law, Social
-Sciences, International Affairs and Computer Science.»*
-6
+<sup>2</sup> Der Universitätsrat legt die Grundsätze und Prioritäten für Qualitätssicherung und -entwicklung fest. Der Senatsausschuss regelt insbesondere Vorgehen, Rechte, Pflichten und Wirkungen sowie das Verfahren zum Schutz der Persönlichkeit.
 
-Art. 2
+###### Art. 3 Bearbeitung von Personendaten
 
-Stellung
+<sup>1</sup> Die Bearbeitung von Daten von Bewerberinnen und Bewerbern für die Zulassung zur Universität nach Art. 12 Abs. 1 Bst. a UG kann insbesondere Daten zur Beurteilung ihrer Eignung umfassen.
 
-Die Universität St.Gallen ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht der Selbstverwaltung.
-1
+<sup>2</sup> Die Bearbeitung von Daten von immatrikulierten Studierenden sowie den im Rahmen von kooperativ geführten Studiengängen an anderen Hochschulen immatrikulierten Studierenden und von weiteren Teilnehmenden an Lehrveranstaltungen oder anderen Veranstaltungen nach Art. 12 Abs. 1 Bst. b und c UG kann insbesondere Daten zur Beurteilung ihrer Leistung, ihrer möglichen Leistungseinschränkungen und ihres Verhaltens umfassen.
 
-1
-2
+<sup>3</sup> Für die Bearbeitung von Daten von Personen im Auftragsverhältnis nach Art. 12 Abs. 1 Bst. d UG werden Art. 56–58 des Personalgesetzes vom 25. Januar 2011[^3] sachgemäss angewendet.
 
-sGS 217.11.
-Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
+<sup>4</sup> Die Bearbeitung von Daten von ehemaligen Studierenden und weiteren ehemaligen Teilnehmenden an Lehrveranstaltungen oder anderen Veranstaltungen nach Art. 12 Abs. 1 Bst. e UG kann insbesondere folgende Daten umfassen:
 
-nGS 46–4
+- a) Identifikationsdaten;
+- b) Kontaktdaten;
+- c) Informationen zu den absolvierten Studiengängen oder Lehrveranstaltungen.
 
-217.15
-Art. 3
+<sup>5</sup> Der Universitätsrat erlässt Vorschriften für den Umgang mit Personendaten an der Universität. Dabei regelt er insbesondere Verantwortlichkeiten, Verfahren sowie die Art und Weise der Datenbearbeitung.
 
-Organe
+###### Art. 4 Informationssicherheit
 
-Organe der Universität sind:
-a) Universitätsrat;
-b) Akademische Organe:
-1. Senat;
-2. Senatsausschuss;
-3. Rektorin oder Rektor;
-4. Organe der Abteilungen (Schools);
-5. Akademische Kommissionen;
-6. Rechtspflegeorgane.
-c) Mittelbau;
-d) Studentenschaft;
-e) Universitätsverwaltung;
-f) Kontrollstelle.
-1
+<sup>1</sup> Der Universitätsrat erlässt Vorschriften zur Gewährleistung:
 
-Die Amtsdauer der Akademischen Organe beträgt zwei Jahre. Sie beginnt am 1.
-Februar. Abweichende Regelungen sind vorbehalten.
-2
+- a) der sicheren Bearbeitung von Informationen, für welche die Universität zuständig ist;
+- b) des sicheren Einsatzes der Informatikmittel der Universität.
 
-Das Verfahren in den Organen der Universität richtet sich nach dem Gesetz über
-die Verwaltungsrechtspflege.3
-3
+<sup>2</sup> Er regelt dabei insbesondere:
 
-Art. 4
+- a) Organisation;
+- b) Verantwortlichkeiten;
+- c) Sicherheitsstufen, Sicherheitsverfahren und Sicherheitsmassnahmen;
+- d) Klassifizierung von Informationen;
+- e) Zusammenarbeit mit Dritten;
+- f) Überprüfung.
 
-Abteilungen
+###### Art. 5 Vision und Strategie
 
-Die Universität führt folgende Abteilungen (Schools):
-a) Betriebswirtschaftliche Abteilung (School of Management);
-b) Finanzwirtschaftliche Abteilung (School of Finance);
-c) Volkswirtschaftliche und Politikwissenschaftliche Abteilung (School of Economics and Political Science);
-d) Rechtswissenschaftliche Abteilung (Law School);
-e)* Kultur- und sozialwissenschaftliche Abteilung (School of Humanities and Social Sciences);
-f)* Abteilung für Informatik (School of Computer Science).
-1
+<sup>1</sup> Der Universitätsrat erlässt auf Antrag der Rektorin oder des Rektors und des Senats periodisch eine Vision und legt eine Strategie für die Universität fest.
 
-Art. 5
+###### Art. 6 Akademisches Jahr
 
-Institute, Forschungsstellen und Zentren
+<sup>1</sup> Das Herbstsemester beginnt am 1. August, das Frühjahrssemester am 1. Februar.
 
-Wissenschaftliche Institute, Forschungsstellen, Institute mit gesamtuniversitären
-Aufgaben oder besonderem Auftrag sowie Zentren sind gesondert geleitete und
-verwaltete Lehr- und Forschungsstätten der Universität. Sie haben keine eigene
-Rechtspersönlichkeit.*
-1
+<sup>2</sup> Das akademische Jahr startet mit dem Herbstsemester.
 
-Sie betätigen sich in Lehre, Forschung sowie Weiterbildung und erbringen
-Dienstleistungen.
-2
+# (2.) II. Auftrag und Aufgaben
 
-3
+## (2.1.) 1. Studium
 
-2
+###### Art. 7 Studienvorschriften
 
-sGS 951.1
+<sup>1</sup> Die Studienvorschriften konkretisieren die Vorgaben des Universitätsgesetzes und dieses Erlasses im Bereich des Studiums.
 
-217.15
-Art. 6
-1
+<sup>2</sup> Studienvorschriften sind insbesondere:
 
-Semesterbeginn
+- a) Vorschriften zur Zulassung und zum Studium;
+- b) Promotionsordnung;
+- c) Prüfungsordnungen;
+- d) Ausführungsbestimmungen zur Lehre;
+- e) Studienordnungen;
+- f) Studienpläne.
 
-Das Herbstsemester beginnt am 1. August, das Frühjahrssemester am 1. Februar.
+###### Art. 8 Ausbildungsstufen
 
-II. Ziele und Aufgaben – Leistungen und Zuständigkeiten
-1. Allgemein
-Art. 7
+<sup>1</sup> Ausbildungsstufen sind:
 
-(2.)
-(2.1.)
+- a) Bachelor-Stufe, bestehend aus:
+  -  Assessmentjahr;
+  -  Bachelor-Ausbildung;
+- b) Master-Stufe;
+- c) Doktorat-Stufe.
 
-Grundsatz
+<sup>2</sup> Die Verantwortung für das Assessmentjahr liegt bei der Rektorin oder dem Rektor.
 
-Die Universität lehrt und forscht in Wirtschafts-, Rechts-, Sozial-, Kultur- und
-Politikwissenschaften sowie Informatik.*
-1
+###### Art. 9 Studiengänge
 
-Die Universität kann in Kooperation mit anderen Hochschulen in Humanmedizin lehren und forschen.*
-1bis
+<sup>1</sup> Die Studiengänge der einzelnen Ausbildungsstufen werden als Programme angeboten.
 
-Sie fördert das persönliche und gesellschaftliche Verantwortungsbewusstsein der
-Universitätsangehörigen und bereitet die Studierenden darauf vor, in Beruf und
-Öffentlichkeit nach wissenschaftlichen Methoden und Erkenntnissen sowie nach
-ethischen Grundsätzen zu handeln.
-2
+###### Art. 10 Prüfungen
 
-Sie sorgt für die Gleichstellung von Mann und Frau in Studium, Lehre und Forschung. Sie unterstützt die Vereinbarkeit von Beruf und Familie.
-3
+<sup>1</sup> Prüfungen an der Universität kann absolvieren, wer immatrikuliert ist oder aufgrund einer Vereinbarung mit einer anderen Bildungsstätte zum Studium zugelassen ist.
 
-4
+<sup>2</sup> Die Prüfungsberechtigung oder deren Entzug kann abhängig gemacht werden von:
 
-Sie erbringt Dienstleistungen im Rahmen ihrer wissenschaftlichen Ausrichtung.
+- a) gültiger Semestereinschreibung;
+- b) gültiger Kurszuteilung;
+- c) der Dauer des Studiums;
+- d) der Teilnahme an Lehrveranstaltungen;
+- e) dem Nachweis von Vorqualifikationen;
+- f) der Belegung einer bestimmten Anzahl Semester an der Universität;
+- g) der Bezahlung sämtlicher geschuldeter Gebühren.
 
-5
+<sup>3</sup> Bei fehlender Prüfungsberechtigung kann nachträglich die Note aberkannt werden.
 
-Sie fördert die kulturelle und sportliche Betätigung an der Universität.
+<sup>4</sup> Prüfungsergebnisse werden von dem die Prüfung durchführenden Mitglied des Lehrkörpers festgesetzt.
 
-Art. 8
+<sup>5</sup> Einzelheiten zu den Prüfungen werden in den Prüfungsordnungen geregelt.
 
-Hochschulautonomie und Wissenschaftsfreiheit
+###### Art. 11 Anrechnung auswärtiger Studienleistungen
 
-Die Universität erfüllt ihre Aufgaben im Rahmen der gesetzlich gewährleisteten
-Autonomie und wahrt die Freiheit der wissenschaftlichen Lehre und Forschung.
-1
+<sup>1</sup> Bewerberinnen und Bewerber sowie Studierende können sich Studienleistungen anderer Hochschulen oder vergleichbarer Institutionen anrechnen lassen, wenn gleichwertige Voraussetzungen erfüllt sind und die Studienvorschriften die Anrechenbarkeit vorsehen.
 
-Art. 9
+<sup>2</sup> Einzelheiten zur Anrechnung auswärtiger Studienleistungen werden in den Studienvorschriften geregelt.
 
-Vision und Leitbild
+###### Art. 12 Unterrichtssprache
 
-Der Universitätsrat erlässt auf Antrag des Rektorats und des Senats periodisch
-eine Vision und ein Leitbild für die Universität.
-1
+<sup>1</sup> Die Unterrichtssprache ist grundsätzlich Deutsch.
 
-Art. 10
+<sup>2</sup> In einzelnen Lehrveranstaltungen, Studienschwerpunkten und Programmen sowie in Sprachlehrveranstaltungen kann der Unterricht in einer anderen Sprache durchgeführt werden.
 
-Aufgaben- und Finanzplanung
+<sup>3</sup> Die Studienvorschriften legen fest, in welcher Sprache die Lehrveranstaltungen und Programme durchgeführt werden.
 
-Der Universitätsrat erlässt auf Antrag des Rektorats und des Senatsausschusses
-eine mehrjährige Aufgaben- und Finanzplanung.
-1
+###### Art. 13 Akademische Grade
 
-3
+<sup>1</sup> Die Universität verleiht bei erfolgreichem Abschluss des Studiums folgende akademische Grade:
 
-217.15
-Art. 11
+- a) Bachelor;
+- b) Master;
+- c) Doktorin oder Doktor.
 
-Leistungsauftrag
+<sup>2</sup> Die akademischen Grade sind geschützt.
 
-Ein Leistungsauftrag der Regierung an die Universität legt die Schwerpunkte und
-Ziele der Universität während der Leistungsperiode fest.
-1
+<sup>3</sup> Einzelheiten regeln die Studienvorschriften.
 
-Der Leistungsauftrag legt fest, nach welchen Methoden und Kriterien die Erreichung der einzelnen Ziele überprüft wird.
-2
+###### Art. 14 Gaststudierende
 
-Art. 12
+<sup>1</sup> Der Senatsausschuss erlässt die vom Universitätsrat zu genehmigenden Vorschriften über die Zulassung und die Rechte und Pflichten von Gaststudierenden.
 
-Qualitätssicherung und Qualitätsentwicklung
+###### Art. 15 Gasthörende
 
-Die Tätigkeiten der Universität unterliegen der Qualitätssicherung und Qualitätsentwicklung.
-1
+<sup>1</sup> Der Senatsausschuss erlässt die vom Universitätsrat zu genehmigenden Vorschriften über die Stellung der Gasthörenden.
 
-Zuständig für die Qualitätssicherung und die kontinuierliche Qualitätsentwicklung ist die Rektorin oder der Rektor. Sie oder er kann eine Delegierte oder einen
-Delegierten einsetzen.
-2
+## (2.2.) 2. Forschung
 
-Der Universitätsrat legt die Prioritäten fest und regelt insbesondere Vorgehen,
-Rechte, Pflichten und Wirkungen sowie das Verfahren zum Schutz der Persönlichkeit.
-3
+### (2.2.1.) a) Allgemeine Bestimmungen
 
-Art. 13
+###### Art. 16 Grundsatz
 
-Zusammenarbeit mit anderen Institutionen
+<sup>1</sup> Die Universität betreibt Grundlagenforschung und anwendungsorientierte Forschung.
 
-Die Universität arbeitet in den gesamtschweizerischen Koordinationsorganen der
-Hochschulpolitik mit.
-1
+<sup>2</sup> Der Senat fällt auf Antrag der Rektorin oder des Rektors oder der Abteilungen den Grundsatzentscheid über die Schaffung von Forschungsschwerpunkten.
 
-Sie arbeitet mit anderen in- und ausländischen Universitäten, anderen Hochschulen und verwandten Institutionen zusammen.
-2
+<sup>3</sup> Die Rektorin oder der Rektor legt die Ausgestaltung der Forschungsschwerpunkte, insbesondere deren Art, das Verfahren, den Zeitpunkt und die finanzielle Ausstattung sowie weitere Rahmenbedingungen fest und bewilligt sie im Einzelfall.
 
-Art. 14
+### (2.2.2.) b) Habilitation
 
-Weitere Aufgaben
+###### Art. 17 Habilitation / Privatdozentur
 
-Die Universität führt für die Öffentlichkeit wissenschaftliche und kulturelle Veranstaltungen durch.
-1
+<sup>1</sup> Wer über ein Doktorat sowie über die erforderliche wissenschaftliche und didaktische Eignung verfügt, kann habilitiert werden.
 
-2. Lehre (Erstausbildung)
-Art. 15
+<sup>2</sup> Die Universität erteilt bei erfolgreichem Abschluss die Lehrbefugnis (venia legendi) und verleiht den Titel Privatdozentin oder Privatdozent.
 
-(2.2.)
+<sup>3</sup> Einzelheiten regelt die Habilitationsordnung.
 
-Grundsatz
+###### Art. 18 Antrittsvorlesung
 
-Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen, Humanmedizin und Informatik.*
-1
+<sup>1</sup> Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung bei Privatdozentinnen und Privatdozenten vorsehen.
 
-Art. 16
+### (2.2.3.) c) Ehrentitel
 
-Ausbildungsstufen
+###### Art. 19 Ehrendoktorin oder Ehrendoktor und Ehrensenatorin oder Ehrensenator
 
-Ausbildungsstufen sind:
-a) Bachelor-Stufe, bestehend aus:
-1. Assessmentjahr;
-1
+<sup>1</sup> Die Universität kann für ausgezeichnete Leistungen in Wissenschaft und Praxis die Würde einer Doktorin oder eines Doktors ehrenhalber verleihen.
 
-4
+<sup>2</sup> Die Universität kann Persönlichkeiten, die sich um die Universität, Gesellschaft oder Region besonders verdient gemacht haben, die Würde einer Ehrensenatorin oder eines Ehrensenators verleihen.
 
-217.15
-2. Bachelor-Ausbildung;
-b) Master-Stufe;
-c) Doktorats-Stufe.
-Art. 17
+<sup>3</sup> Der Senatsausschuss regelt die Einzelheiten.
 
-Studienschwerpunkte und Programme
+## (2.3.) 3. Weiterbildung
 
-Im Assessmentjahr wird eine allgemeine, die Kerndisziplinen abdeckende und
-mit ergänzenden kulturwissenschaftlichen Leistungen verbundene Grundausbildung angeboten, welche auf die anschliessenden Studienschwerpunkte und Programme vorbereitet. Diese Grundausbildung legt der Universitätsrat auf Antrag
-des Senats fest. Die Organisation des Assessmentjahres liegt in der Kompetenz der
-Rektorin oder des Rektors.
-1
+### (2.3.1.) a) Allgemeine Bestimmungen
 
-In der Bachelor-Ausbildung werden Studienschwerpunkte (Majors), auf der
-Master-Stufe und auf der Doktorats-Stufe Programme angeboten. Die einzelnen
-Schwerpunkte und Programme legt der Universitätsrat auf Antrag des Senats fest.
-2
+###### Art. 20 Weiterbildungsprogramme
 
-3
+<sup>1</sup> Weiterbildungsprogramme der Universität sind:
 
-Einzelheiten regeln die Studienvorschriften und Studienpläne.
+- a) Weiterbildungsstudiengänge;
+- b) Weitere Weiterbildungsangebote.
 
-Art. 18
+<sup>2</sup> Die Executive School bietet Weiterbildungsstudiengänge und weitere Weiterbildungsangebote an.
 
-Unterrichtssprache
+<sup>3</sup> Institute und Zentren können Weiterbildungsstudiengänge und weitere Weiterbildungsangebote anbieten.
 
-Die Unterrichtssprache ist deutsch. In einzelnen Lehrveranstaltungen, Studienschwerpunkten und Programmen kann der Unterricht gemäss Grundlehrplan ab
-dem fünften Semester in einer anderen Landessprache oder, soweit in einem Fachbereich in Lehre und Forschung üblich, in Englisch durchgeführt werden. Ein entsprechender Unterricht ist auch in einem früheren Semester möglich, wenn ein
-ebenbürtiges Lehrangebot in deutscher Sprache besteht. Im Studienschwerpunkt
-Informatik ist die Unterrichtssprache teilweise Englisch.*
-1
+<sup>4</sup> Die Abteilungen können weitere Weiterbildungsangebote anbieten.
 
-Im Wahl- und Pflichtwahlbereich kann der Unterricht in einer anderen Landessprache oder in Englisch durchgeführt werden, soweit dies in einem Fachbereich
-in Lehre und Forschung üblich ist.*
-2
+<sup>5</sup> Bieten mehrere Institute über ein Zentrum Weiterbildungsstudiengänge oder weitere Weiterbildungsangebote an, richten sich die Organisation und die Zusammenarbeit nach den Grundsätzen der Weiterbildung und den Vorschriften zu Zentren.
 
-Art. 19
+###### Art. 21 Vorschriften zur Weiterbildung
 
-Grade
+<sup>1</sup> Die Vorschriften zur Weiterbildung konkretisieren die Vorgaben des Universitätsgesetzes und dieses Erlasses im Bereich der Weiterbildung.
 
-Die Universität kann in den angebotenen Studienschwerpunkten und Programmen folgende Grade verleihen:
-a)* Bachelor;
-b)* Master;
-c)* Doktorin oder Doktor;
-d) Privatdozentin oder Privatdozent.
-1
+<sup>2</sup> Vorschriften zur Weiterbildung sind insbesondere:
 
-Wer über ein Doktorat sowie über die erforderliche wissenschaftliche und didaktische Eignung verfügt, kann habilitiert werden und den Grad einer Privatdozentin oder eines Privatdozenten erlangen.
-2
+- a) Grundsätze der Weiterbildung;
+- b) Weiterbildungsstudienordnungen.
 
-5
+###### Art. 22 Finanzierung
 
-217.15
-Einzelheiten regeln die Prüfungsordnungen sowie die Promotions- und Habilitationsordnung.
-3
+<sup>1</sup> Die Universität bietet Weiterbildung wenigstens kostendeckend an. Sie darf den Wettbewerb nicht beeinträchtigen.
 
-Art. 20
+### (2.3.2.) b) Weiterbildungsstudiengänge
 
-Ehrungen: Ehrendoktorin oder Ehrendoktor und Ehrensenatorin oder
-Ehrensenator
+###### Art. 23 Angebot
 
-Die Universität kann für ausgezeichnete Leistungen in Wissenschaft und Praxis
-den Doktorgrad ehrenhalber verleihen.
-1
+<sup>1</sup> Die Universität bietet Weiterbildungsstudiengänge an, die zu folgenden Abschlüssen führen:
 
-Persönlichkeiten, die sich um die Universität besonders verdient gemacht haben,
-können zum Ehrensenator ernannt werden.
-2
+- a) Certificate of Advanced Studies (CAS);
+- b) Diploma of Advanced Studies (DAS);
+- c) Master of Advanced Studies (MAS).
 
-3. Weiterbildung
-Art. 21
+<sup>2</sup> Im Bereich der Master of Advanced Studies bietet die Universität insbesondere folgende Abschlüsse an:
 
-(2.3.)
+- a) Master of Business Administration (MBA);
+- b) Executive Master of Business Administration (EMBA);
+- c) Executive Master (EM).
 
-Grundsatz
+<sup>3</sup> Die Master of Advanced Studies gelten als Titel.
 
-Mit ihrem Weiterbildungsangebot fördert die Universität St.Gallen das lebenslange Lernen.
-1
+<sup>4</sup> Gemeinsame Weiterbildungsstudiengänge mit anderen Hochschulen können zu einem gemeinsamen Abschluss führen.
 
-Die Weiterbildung wird durch die Executive School of Management, Technology
-and Law (ES-HSG) und die Institute angeboten. Die Abteilungen können Weiterbildungstätigkeiten betreiben.
-2
+<sup>5</sup> Einzelheiten zu den Weiterbildungsstudiengängen werden in den Vorschriften zur Weiterbildung geregelt.
 
-Art. 22
+###### Art. 24 Genehmigung
 
-Master-Programme
+<sup>1</sup> Neue Weiterbildungsstudiengänge können geschaffen werden, soweit sie sich ausreichend von bereits bestehenden Weiterbildungsstudiengängen unterscheiden.
 
-Die Weiterbildungs-Master-Programme sind Nachdiplomstudiengänge und setzen in der Regel einen anerkannten akademischen Erstabschluss voraus.
-1
+<sup>2</sup> Die Zuständigkeiten sowie weitere Einzelheiten werden in den Grundsätzen zur Weiterbildung geregelt.
 
-2
+###### Art. 25 Zulassung
 
-In diesen Programmen werden aufgrund von Prüfungen Mastergrade verliehen.
+<sup>1</sup> Für die Zulassung ist grundsätzlich ein abgeschlossenes Hochschulstudium einer Universität, einer Fachhochschule oder einer pädagogischen Hochschule und Praxiserfahrung erforderlich.
 
-Der Universitätsrat beschliesst auf Antrag der Weiterbildungskommission und
-des Senats über die Master-Programme. Er erlässt deren Satzung und wählt auf
-Antrag des Senats die Programmleitung.
-3
+<sup>2</sup> Der Universitätsrat kann für einzelne Weiterbildungsstudiengänge in den Vorschriften zur Weiterbildung restriktivere Zulassungsbedingungen festlegen oder die Zulassung für weitere geeignete Bewerberinnen und Bewerber öffnen.
 
-Art. 23
-1
+###### Art. 26 Immatrikulation
 
-Diplomprogramme
+<sup>1</sup> Weiterbildungsstudierende der Master of Advanced Studies werden nach der Zulassung immatrikuliert.
 
-In den Diplomprogrammen werden aufgrund von Prüfungen Diplome verliehen.
+<sup>2</sup> Die immatrikulierten Weiterbildungsstudierenden gehören der Gruppierung der Studierenden und Doktorierenden im Sinn von Art. 42 Abs. 1 Bst. d UG an, soweit die Universität nichts anderes regelt.
 
-Der Universitätsrat beschliesst auf Antrag der Weiterbildungskommission und
-des Senatsausschusses über die Diplomprogramme.
-2
+###### Art. 27 Unterrichtssprache
 
-Art. 24
+<sup>1</sup> Die Unterrichtssprache ist Deutsch oder Englisch.
 
-Zertifikatsprogramme, Seminare und Kurse
+<sup>2</sup> Der Unterricht kann ganz oder teilweise in anderen Sprachen durchgeführt werden.
 
-In den Zertifikatsprogrammen werden Zertifikate verliehen, in den übrigen Seminaren und Kursen Teilnahmebestätigungen ausgestellt.
-1
+<sup>3</sup> Die Vorschriften zur Weiterbildung legen fest, in welcher Sprache die Weiterbildungsstudiengänge durchgeführt werden.
 
-6
+###### Art. 28 Verfügungskompetenz
 
-217.15
-Die Veranstaltungsanbieter entscheiden im Rahmen der universitären Richtlinien selbständig über diese Angebote.
-2
+<sup>1</sup> Die akademische Direktorin oder der akademische Direktor der Executive School verfügt in Angelegenheiten betreffend Weiterbildungsstudiengänge. Sie oder er kann die Verfügungskompetenz an die zuständigen Direktorinnen oder Direktoren delegieren.
 
-Art. 25
+<sup>2</sup> Soweit die Zuständigkeit für Weiterbildungsstudiengänge bei den Instituten liegt, verfügt die zuständige Direktorin oder der zuständige Direktor.
 
-Weiterbildungskommission
+### (2.3.3.) c) Weitere Weiterbildungsangebote
 
-Der Universitätsrat setzt auf Antrag des Senats eine Weiterbildungskommission
-ein.
-1
+###### Art. 29 Allgemeines
 
-Sie kann in Weiterbildungsangelegenheiten Antrag an den Senat stellen und koordiniert nach den Richtlinien des Universitätsrats die Weiterbildungstätigkeit der
-Universität.
-2
+<sup>1</sup> Die Universität kann insbesondere im Rahmen von Seminaren, Tagungen und Kursen weitere Weiterbildungsangebote anbieten.
 
-Der Weiterbildungskommission gehören an:
-a) die Rektorin oder der Rektor oder eine von ihr oder ihm bestimmte Prorektorin oder Prorektor als Präsidentin oder Präsident;
-b) drei bis fünf Vertreterinnen oder Vertreter der wissenschaftlichen Institute
-und Forschungsstellen; davon eine Vertreterin oder ein Vertreter des Mittelbaus;
-c) drei bis fünf externe Vertreterinnen oder Vertreter aus Wissenschaft und/oder
-Praxis.
-3
+<sup>2</sup> Für weitere Weiterbildungsangebote können Teilnahmebestätigungen ausgestellt werden.
 
-Art. 26
-1
+<sup>3</sup> Einzelheiten zu den jeweiligen Weiterbildungsangeboten legen die Anbietenden der Weiterbildung nach Art. 20 dieses Erlasses im Rahmen der universitären Vorgaben selbständig fest.
 
-Finanzierung
+###### Art. 30 Zulassung
 
-Weiterbildungsangebote sind grundsätzlich selbsttragend zu gestalten.
+<sup>1</sup> Die Zulassung zu den weiteren Weiterbildungsangeboten richtet sich nach den jeweiligen Vorschriften der Anbietenden der weiteren Weiterbildungsangebote nach Art. 20 dieses Erlasses.
 
-Art. 27
+<sup>2</sup> Zulassungsbeschränkungen sind möglich.
 
-Richtlinien
+## (2.4.) 4. Dienstleistungen
 
-Einzelheiten regeln die Richtlinien der Weiterbildung, die der Universitätsrat auf
-Antrag der Weiterbildungskommission und des Senats erlässt.
-1
+###### Art. 31 Angebot
 
-4. Forschung
-Art. 28
-1
+<sup>1</sup> Die Universität erbringt Dienstleistungen, insbesondere durch Forschungs-, Expertise- und Gutachtertätigkeit.
 
-(2.4.)
+<sup>2</sup> Die angebotenen Dienstleistungen sind grundsätzlich entgeltlich.
 
-Grundsatz
+## (2.5.) 5. Öffentliche Vorlesungen
 
-Die Universität betreibt Grundlagenforschung und angewandte Forschung.
+###### Art. 32 Angebot und Organisation
 
-Der Senat fällt auf Antrag des Rektorats oder der Abteilungen den Grundsatzentscheid über die Schaffung von Forschungsschwerpunkten. Die Rektorin oder der
-Rektor legt die Ausgestaltung der Forschungsschwerpunkte, insbesondere deren
-Art, das Verfahren, den Zeitpunkt und die finanzielle Ausstattung sowie weitere
-Rahmenbedingungen fest und bewilligt sie im Einzelfall.
-2
+<sup>1</sup> Die Universität kann öffentliche Vorlesungen anbieten.
 
-3
+<sup>2</sup> Öffentliche Vorlesungen haben grundsätzlich keine Zulassungsbeschränkung. Vorbehalten bleibt eine Zulassungsbeschränkung aus organisatorischen Gründen.
 
-Er wahrt dabei die Forschungsfreiheit.
+<sup>3</sup> Der Senat beschliesst die grundsätzliche Ausgestaltung des öffentlichen Programms.
 
-7
+<sup>4</sup> Die erweiterte Universitätsleitung genehmigt den Plan der öffentlichen Vorlesungen, erteilt die zugehörigen Lehraufträge und nimmt die Hörendenzahlen zur Kenntnis.
 
-217.15
-Art. 29
+# (3.) III. Universitätsorgane
 
-Forschungskommission
-a) Zusammensetzung
+## (3.1.) 1. Allgemein
 
-Die Forschungskommission wird vom Senat eingesetzt. Ihr gehören an:
-a) die Rektorin oder der Rektor oder eine von ihr oder ihm bestimmte Prorektorin oder ein Prorektor;
-b) die Präsidentin oder der Präsident, die oder der aus dem Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren stammt;
-c)* eine Vertreterin oder ein Vertreter jeder Abteilung, die oder der aus dem
-Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren oder
-der Assoziierten Professorinnen und Professoren stammt;
-d) eine Angehörige oder ein Angehöriger des Mittelbaus;
-e) eine Studierende oder ein Studierender der Doktoratsstufe.
-1
+###### Art. 33 Akademische Organe
 
-2
+<sup>1</sup> Der Senat, der Senatsausschuss, die Rektorin oder der Rektor, die erweiterte Universitätsleitung und die Abteilungen werden als akademische Organe bezeichnet.
 
-Der Senat kann in besonderen Fällen weitere Personen als Mitglieder wählen.
+## (3.2.) 2. Universitätsrat
 
-Die Präsidentin oder der Präsident kann mit Zustimmung der Rektorin oder des
-Rektors weitere Personen mit beratender Stimme beiziehen.
-3
+###### Art. 34 Zusammensetzung und Geschäftsordnung
 
-Art. 30
+<sup>1</sup> Die Zusammensetzung des Universitätsrates richtet sich nach Art. 18 Abs. 1 UG.
 
-b) Aufgaben
+<sup>2</sup> Die Geschäfte werden in der Regel durch die Rektorin oder den Rektor vorbereitet.
 
-Die Forschungskommission nimmt Aufgaben im Forschungsbereich wahr. Sie
-berät insbesondere die übrigen Universitätsorgane in Fragen der Forschung.
-1
+<sup>3</sup> Die Geschäftsordnung des Universitätsrates kann vorsehen, dass neben der Rektorin oder dem Rektor weitere Personen mit beratender Stimme an den Sitzungen teilnehmen können.
 
-Die Forschungskommission beschliesst und überwacht die Verwendung der von
-ihr zu vergebenden Forschungsmittel der Universität.
-2
+<sup>4</sup> Die Geschäftsordnung des Universitätsrates kann vorsehen, dass der Universitätsrat bei der Erfüllung seiner Aufgaben durch eine Geschäftsstelle unterstützt wird.
 
-3
+###### Art. 35 Aufgaben und Delegation
 
-Einzelheiten regelt der Senat in einem Reglement.
+<sup>1</sup> Der Universitätsrat erfüllt die ihm durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-5. Dienstleistungen
-Art. 31
+<sup>2</sup> Durch diesen Erlass sind insbesondere folgende Aufgaben zugewiesen. Der Universitätsrat:
 
-(2.5.)
+- a) erlässt:
+  -  Vorschriften über die Evaluation von Lehre und Forschung;
+  -  Vorschriften zur wissenschaftlichen Integrität;
+- b) genehmigt:
+  -  die Habilitationsordnung;
+  -  die Promotionsordnung;
+  -  die Prüfungsordnungen;
+  -  die Vorschriften über die Master of Advanced Studies;
+  -  die Statuten der Teilkörperschaften;
+  -  die Satzung der Personalkommission.[^4]
 
-Angebot
+<sup>3</sup> Der Universitätsrat kann Aufgaben, die nicht durch Gesetz festgelegt sind, an andere Organe der Universität delegieren.
 
-Die Universität erbringt Dienstleistungen, insbesondere durch Forschungs-, Berater- und Gutachtertätigkeit.
-1
+## (3.3.) 3. Akademische Organe
 
-2
+### (3.3.1.) a) Senat
 
-Die angebotenen Dienstleistungen sind grundsätzlich entgeltlich.
+###### Art. 36 Zusammensetzung und Geschäftsordnung
 
-III. Angehörige der Universität
-A. Allgemein
-Art. 32
+<sup>1</sup> Die Zusammensetzung des Senats richtet sich nach Art. 21 UG.
 
-Gliederung
+<sup>2</sup> Der Senat legt die Anzahl der Sitze je Gruppierung im Turnus von zwei Jahren auf den Beginn des Frühjahrssemesters mit Amtsantritt auf das darauffolgende Herbstsemester fest.
 
-Angehörige der Universität sind:
-a) die Mitglieder des Universitätsrats;
-1
+<sup>3</sup> Die Geschäftsordnung legt die Amtsdauer der Vertretungen der Gruppierungen nach Abs. 2 dieser Bestimmung fest.
 
-8
+<sup>4</sup> Die Geschäftsordnung kann vorsehen, dass die Generalsekretärin oder der Generalsekretär, die Verwaltungsdirektorin oder der Verwaltungsdirektor sowie die Studiensekretärin oder der Studiensekretär mit beratender Stimme an den Sitzungen teilnehmen können. Weitere Personen können als Gäste eingeladen werden.
 
-(3.)
-(3.1.)
+<sup>5</sup> Die Geschäftsordnung des Senats gilt für andere Organe subsidiär.
 
-217.15
-b) die Mitglieder des Lehrkörpers;
-c) die weiteren Wissenschaftlichen Mitarbeitenden;
-d) die immatrikulierten Studierenden;
-dbis)* die an einer anderen Hochschule im Rahmen eines Joint Programms mit der
-Universität immatrikulierten Studierenden;
-e) die übrigen Teilnehmenden an Lehrveranstaltungen;
-f) die Mitarbeitenden der Universitätsverwaltung.
-Art. 33
+###### Art. 37 Abstimmungen
 
-Mitwirkungsrecht
+<sup>1</sup> Wenigstens sechs Senatsmitglieder können für bestimmte Geschäfte die Durchführung einer geheimen Abstimmung verlangen.
 
-Die Mitglieder des Lehrkörpers, die immatrikulierten Studierenden und die
-Wissenschaftlichen Mitarbeitenden haben ein Recht auf Mitwirkung, insbesondere bei der Gestaltung des Lehrbetriebs sowie bei der Berufung und Beförderung
-von Ordentlichen Professorinnen und Professoren sowie Assoziierten Professorinnen und Professoren.*
-1
+<sup>2</sup> Der Senat stimmt über den Antrag auf Wahl oder Amtsenthebung von Rektorin oder Rektor und Prorektorinnen und Prorektoren stets geheim ab.
 
-Sie nehmen im Rahmen der geltenden Vorschriften Einsitz in die akademischen
-Organe der Universität.
-2
+<sup>3</sup> Der Senat beschliesst den Antrag zur Wahl von Rektorin oder Rektor sowie Prorektorinnen und Prorektoren mit der absoluten Mehrheit der gültigen Stimmen. In einem allfälligen zweiten Durchgang kann nur noch für die drei, in einem allfälligen dritten Durchgang nur noch für die zwei kandidierenden Personen gestimmt werden, die im vorangegangenen Durchgang die meisten Stimmen erhalten haben. Im dritten Durchgang obsiegt die kandidierende Person mit den meisten Stimmen.
 
-Art. 34
+###### Art. 38 Aufgaben
 
-Informationsrecht
+<sup>1</sup> Der Senat erfüllt die ihm durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-Universitätsangehörige haben das Recht, über die Tätigkeit der Universität und
-ihrer Organe informiert zu werden.
-1
+### (3.3.2.) b) Senatsausschuss
 
-Die Rektorin oder der Rektor entscheidet über die Art der Information und die
-zu verwendenden Kommunikationsmittel.
-2
+###### Art. 39 Zusammensetzung und Geschäftsordnung
 
-Art. 35
+<sup>1</sup> Die Zusammensetzung des Senatsausschusses richtet sich nach Art. 23 UG.
 
-Benützungsrecht
+<sup>2</sup> Der Senat legt die Anzahl der Sitze je Abteilung für die Gruppierung der ordentlichen und assoziierten Professorinnen und Professoren im Senatsausschuss im Verhältnis zu der Anzahl von ordentlichen und assoziierten Professuren je Abteilung im Turnus von zwei Jahren auf den Beginn des Frühjahrssemesters mit Amtsantritt auf das darauffolgende Herbstsemester fest. Führt die mathematische Rundung bei der Verteilung der Anzahl Sitze je Abteilung insgesamt zu einer Anzahl bei dieser Vertretung, die nicht Art. 23 Abs. 1 Bst. a UG entspricht, entscheidet das Los.
 
-Universitätsangehörige haben im Rahmen der geltenden Vorschriften das Recht,
-zu Universitätszwecken die Räumlichkeiten, Einrichtungen und Grundstücke der
-Universität zu benützen und dort Versammlungen abzuhalten.
-1
+<sup>3</sup> Die Mitglieder des Senatsausschusses werden wie folgt gewählt:
 
-2
+- a) die Vertretungen der ordentlichen und assoziierten Professorinnen und Professoren durch die Abteilungen;
+- b) die weiteren Vertretungen durch die jeweilige Gruppierung.
 
-Der Senatsausschuss kann Benützungsvorschriften erlassen.
+<sup>4</sup> Die Geschäftsordnung legt die Amtsdauer der gewählten Vertretungen nach Abs. 3 dieser Bestimmung fest.
 
-Die Rektorin oder der Rektor kann ein zeitlich beschränktes Benützungsverbot
-erlassen, wenn jemand die Ordnung der Universität stört.
-3
+<sup>5</sup> Die Generalsekretärin oder der Generalsekretär, die Verwaltungsdirektorin oder der Verwaltungsdirektor und die Studiensekretärin oder der Studiensekretär nehmen an den Sitzungen des Senatsausschusses mit beratender Stimme teil. Die Geschäftsordnung kann festlegen, dass weitere Personen als Gäste an den Sitzungen teilnehmen.
 
-Art. 36
+###### Art. 40 Aufgaben
 
-Vereinigungsrecht
+<sup>1</sup> Der Senatsausschuss erfüllt die ihm durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-Vereinigungen von Universitätsangehörigen, welche mit Namen oder Zweck auf
-die Universität Bezug nehmen, bedürfen der Anerkennung des Senatsausschusses.
-Der Senatsausschuss erlässt Richtlinien über die Anerkennung.
-1
+<sup>2</sup> Durch diesen Erlass zugewiesen sind insbesondere folgende Aufgaben. Der Senatsausschuss:
 
-9
+- a) hat die Oberaufsicht über Lehre, Forschung und Weiterbildung an der Universität;
+- b) erlässt die Vorschriften über Lehre, soweit dafür kein anderes Organ zuständig ist. Insbesondere erlässt er:
+  -  die Habilitationsordnung;
+  -  die Promotionsordnung;
+  -  die Prüfungsordnungen;
+  -  die Studienordnungen;
+  -  die Studienpläne.
+- c) erlässt die Vorschriften über die Master of Advanced Studies und wählt deren akademische Direktorinnen und Direktoren;
+- d) erlässt auf Antrag der Weiterbildungskommission die Weiterbildungsstrategie;
+- e) erlässt die Vorschriften über die Kommissionen;
+- f) verleiht die akademischen Grade an die Studierenden und Doktorierenden;
+- g) beschliesst über die Habilitation;
+- h) beaufsichtigt die Kommissionen;
+- i) genehmigt die Geschäftsordnungen der Abteilungen auf Antrag der Abteilung;
+- j) beantragt dem Universitätsrat die Festsetzung der Gebühren nach Art. 61 Abs. 1 Bst. b UG;
+- k) beschliesst die übrigen Gebühren.
 
-217.15
-Art. 37
+### (3.3.3.) c) Rektorin oder Rektor
 
-Schweigepflicht
+###### Art. 41 Amtsdauer
 
-Wer in Ausübung eines Amtes beziehungsweise in einem Anstellungs- oder
-Auftragsverhältnis von Universitätsangelegenheiten Kenntnis nimmt, die nach
-Vorschrift oder nach den Umständen geheim zu halten sind, ist zur Verschwiegenheit verpflichtet.
-1
+<sup>1</sup> Die Rektorin oder der Rektor wird auf eine Amtsdauer von vier Jahren gewählt. Die Amtsdauer beginnt am 1. Februar.
 
-Die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt beziehungsweise nach Auflösung des Anstellungs- oder Auftragsverhältnisses.
-2
+<sup>2</sup> Die Wiederwahl ist zulässig.
 
-Die Schweigepflicht gilt entsprechend auch für auswärtige Mitglieder universitärer Gremien und Kommissionen.
-3
+###### Art. 42 Aufgaben und Delegation
 
-B. Lehrkörper
-1. Zusammensetzung
-Art. 38
+<sup>1</sup> Die Rektorin oder der Rektor erfüllt die ihr oder ihm durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-(3.2.)
-(3.2.1.)
+<sup>2</sup> Durch diesen Erlass zugewiesen sind insbesondere folgende Aufgaben. Die Rektorin oder der Rektor:
 
-Gliederung und Zugehörigkeit
+- a) vertritt den Senat und den Senatsausschuss sowie die übrigen akademischen Organe und Institutionen der Universität im Universitätsrat;
+- b) vollzieht die Beschlüsse des Universitätsrates, des Senats, des Senatsausschusses und der erweiterten Universitätsleitung, soweit diese Aufgabe nicht anderen Organen übertragen ist;
+- c) orientiert den Universitätsrat, den Senat, den Senatsausschuss und die erweiterte Universitätsleitung über wichtige Belange der Universität;
+- d) informiert die Angehörigen der Universität;
+- e) koordiniert das Auftreten der Universität in der Öffentlichkeit;
+- f) fördert die Zusammenarbeit mit anderen Universitäten im In- und Ausland;
+- g) verabschiedet die mittelfristige Aufgaben-, Personal- und Finanzplanung der Abteilungen und schliesst periodische Zielvereinbarungen mit den Abteilungen ab;
+- h) betreibt die mehrjährige Aufgaben-, Personal- und Finanzplanung gestützt auf die Vision und die Strategie;
+- i) bereitet den Voranschlag und den Rechenschaftsbericht zuhanden des Universitätsrates vor;
+- j) erlässt den Stellenplan der Universität vorbehältlich der Genehmigung durch den Universitätsrat und stellt in Personalgeschäften Anträge, soweit sie oder er nicht selbst abschliessend zuständig ist;
+- k) übt das Hausrecht aus;
+- l) nimmt Schenkungen und Legate nach vorgängiger Konsultation der erweiterten Universitätsleitung an, soweit damit Bedingungen und Auflagen von akademischer Bedeutung verbunden sind. Vorbehalten ist die Zustimmung des Universitätsrates, wenn die Schenkungen mit erheblichen Bedingungen und Auflagen verbunden sind;
+- m) verfügt in Angelegenheiten betreffend das Gesetz über die privaten Hochschulen und den Titelschutz vom 14. November 2023[^5] unter Vorbehalt der Zuständigkeit der erweiterten Universitätsleitung;
+- n) kann Delegierte einsetzen. Sie oder er legt deren Aufgaben und Kompetenzen fest.
 
-Mitglieder des Lehrkörpers sind die:
-a) Dozierenden, nämlich die:
-1. Ordentlichen Professorinnen und Ordentlichen Professoren;
-1bis.*Assoziierten Professorinnen und Assoziierten Professoren;
-2. Assistenzprofessorinnen und Assistenzprofessoren;
-3. Ständigen Dozierenden;
-b) Lehrbeauftragten.
-1
+<sup>3</sup> Die Rektorin oder der Rektor verantwortet die Wirksamkeit und Funktionsfähigkeit der Universität. Sie oder er kann zu diesem Zweck allgemein verbindliche Vorgaben für den Einsatz von Betriebsmitteln und die Organisation der Universität erlassen.
 
-Die Mitglieder des Lehrkörpers gehören an:*
-a)* vorbehältlich von Bst. c dieser Bestimmung einer Abteilung. Über die Zugehörigkeit zu mehreren Abteilungen sowie in Zweifelsfällen entscheidet der Senatsausschuss;
-b)* zusätzlich der School of Medicine, wenn sie auch in der Ausbildung in Humanmedizin tätig sind;
-c)* nur der School of Medicine, wenn sie ausschliesslich in der Ausbildung in
-Humanmedizin tätig sind.
-2
+<sup>4</sup> Die Rektorin oder der Rektor kann bestimmte Bereiche der ihr oder ihm in diesem Erlass zugewiesenen Aufgaben an Mitarbeiterinnen und Mitarbeiter der Universitätsverwaltung delegieren und Dozierende zur Erfüllung von Aufgaben beiziehen.
 
-Art. 39
+###### Art. 43 Rektorat
 
-Aufgaben
+<sup>1</sup> Die Zusammensetzung des Rektorates richtet sich nach Art. 27 Abs. 1 UG.
 
-Die Ordentlichen Professorinnen und Ordentlichen Professoren tragen die
-Hauptverantwortung in Lehre und Forschung in ihrem Fachgebiet.
-1
+<sup>2</sup> Die Rektorin oder der Rektor kann die Direktorinnen und Direktoren der Prorektorate sowie weitere Angehörige der Universität mit beratender Stimme zu den Rektoratssitzungen beiziehen.
 
-Die Mitglieder des Lehrkörpers erfüllen neben ihrer Tätigkeit in Lehre und Forschung weitere Aufgaben zugunsten der Universität. Sie wirken in der Selbstverwaltung mit.
-2
+###### Art. 44 Prorektorinnen und Prorektoren
 
-10
+<sup>1</sup> Die Amtsdauer der Prorektorinnen und Prorektoren beträgt vier Jahre. Die Amtsdauer beginnt am 1. Februar.
 
-217.15
-Art. 39a*
+<sup>2</sup> Die Wiederwahl ist zulässig.
 
-Besetzung von Dozierendenstellen
+<sup>3</sup> Im Falle einer Ersatzwahl innerhalb der Amtsdauer endet die Amtszeit mit der Amtsdauer der Rektorin oder des Rektors.
 
-Die Besetzung einer Dozierendenstelle nach Art. 38 Abs. 1 Bst. a dieses Erlasses
-erfolgt in der Regel in einem wettbewerblichen Verfahren.
-1
+###### Art. 45 Verwaltungsdirektorin oder Verwaltungsdirektor
 
-Für Dozierende, die durch Berufung auf eine Assoziierte Professur, eine
-Assistenzprofessur oder eine Ständige Dozentur gewählt wurden, ist eine spätere
-Wahl auf eine Ordentliche Professur oder eine Assoziierte Professur durch Beförderung möglich.
-2
+<sup>1</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor übernimmt unter Beachtung der von der Rektorin oder dem Rektor festgelegten Prozesse und Vorgaben die ihr oder ihm durch Gesetz und weitere Erlasse übertragenen Aufgaben und Verantwortlichkeiten.
 
-3
+<sup>2</sup> Insbesondere erfüllt sie oder er unter Beachtung der Zuständigkeit der Abteilungen und der Teilautonomie der Institute die finanziellen, infrastrukturellen und technischen Aufgaben der Universität.
 
-Einzelheiten regelt der Universitätsrat in einem Reglement.
+###### Art. 46 Generalsekretärin oder Generalsekretär
 
-Art. 40
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär übernimmt die ihr oder ihm durch die Rektorin oder den Rektor im Rahmen der Geschäftsordnung des Rektorates zugewiesenen Aufgaben, Kompetenzen und Verantwortlichkeiten.
 
-Berufungskommissionen
+<sup>2</sup> Der Generalsekretärin oder dem Generalsekretär obliegen insbesondere folgende Aufgaben:
 
-Die Berufungskommissionen bereiten im Rahmen der Vorschriften von Universitätsgesetz und Universitätsstatut die Wahl durch Berufung und Beförderung der
-Ordentlichen Professorinnen und Ordentlichen Professoren sowie der weiteren
-Dozierenden vor und stellen entsprechenden Antrag.*
-1
+- a) Leitung des Rechtsdienstes;
+- b) Geschäftsführung des Senats, des Senatsausschusses und der erweiterten Universitätsleitung;
+- c) Geschäftsführung des Rektorates und des Universitätsrates, sofern dies in der jeweiligen Geschäftsordnung vorgesehen ist.
 
-Die Zusammensetzung der Berufungskommissionen richtet sich nach dem Universitätsgesetz.
-2
+###### Art. 47 Studiensekretärin oder Studiensekretär
 
-3
+<sup>1</sup> Die Studiensekretärin oder der Studiensekretär erfüllt die Aufgaben, die ihr oder ihm nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen erteilt werden.
 
-…*
+<sup>2</sup> Die Studiensekretärin oder der Studiensekretär ist operativ für den Studien- und Lehrbetrieb zuständig.
 
-Art. 41
+<sup>3</sup> Sie oder er verfügt in Angelegenheiten der Studien- und Prüfungsadministration und kann im Rahmen der Vorgaben der Universität Weisungen erteilen.
 
-Wahl, Wiederwahl und sofortige Auflösung
+### (3.3.4.) d) Erweiterte Universitätsleitung
 
-Als Ordentliche Professorin oder Ordentlicher Professor ist wählbar, wer habilitiert oder wer gleichwertig ausgewiesen ist.
-1
+###### Art. 48 Zusammensetzung und Geschäftsordnung
 
-Die Wahl erfolgt auf eine Amtsdauer von acht Jahren. Die Wiederwahl einer Ordentlichen Professorin oder eines Ordentlichen Professors erfolgt nach Überprüfung ihrer oder seiner Eignung in Lehre und Forschung.
-2
+<sup>1</sup> Die Zusammensetzung der erweiterten Universitätsleitung richtet sich nach Art. 30 UG.
 
-Schadet eine Ordentliche Professorin oder ein Ordentlicher Professor in Erfüllung ihrer oder seiner Amtspflicht oder in ihrem oder seinem sonstigen Verhalten
-dem Ansehen der Universität in schwerwiegender Weise, kann sie oder er auch
-während der Amtsdauer entlassen werden. Im Übrigen werden die Bestimmungen
-des Staatsverwaltungsgesetzes4 in der Fassung vor der Änderung durch das Personalgesetz vom 25. Januar 20115 über die Auflösung des Beamtenverhältnisses sachgemäss angewendet.
-3
+<sup>2</sup> Die Geschäftsordnung legt die Amtsdauer der Vertretungen der Gruppierungen der Fortgeschrittenen Forschenden und Lehrenden, der Studierenden und Doktorierenden sowie des akademisch-wissenschaftlichen und des administrativ-technischen Personals fest.
 
-4
-5
+<sup>3</sup> Die erweiterte Universitätsleitung kann weitere Angehörige der Universität mit beratender Stimme beiziehen.
 
-Art. 77 ff. StVG, nGS 43–110 (sGS 140.1); aufgehoben durch Art. 92 PersG, sGS 143.1.
-sGS 143.1.
+###### Art. 49 Aufgaben und Delegation
 
-11
+<sup>1</sup> Die erweiterte Universitätsleitung erfüllt die ihr durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-217.15
-Art. 42
+<sup>2</sup> Nach diesem Erlass zugewiesen sind insbesondere folgende Aufgaben. Die erweiterte Universitätsleitung:
 
-Lehrstuhlvertretung
+- a) erlässt Vorschriften über die Akkreditierung der Vereinigungen mit Bezug zur Universität;
+- b) erlässt Vorschriften betreffend die Stellung der emeritierten Mitglieder der Dozierendenschaft;
+- c) erteilt oder entzieht die Akkreditierung als Vereinigungen mit Bezug zur Universität.
 
-Bei Vakanz einer Ordentlichen Professur kann eine Lehrstuhlvertretung und bei
-den übrigen Dozierenden eine Vertretung eingesetzt werden. Als Vakanzen gelten
-insbesondere die Rektoratsübernahme, die Emeritierung, die krankheitsbedingte
-Abwesenheit und der unbezahlte Urlaub.*
-1
+### (3.3.5.) e) Abteilungen
 
-Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und die Vertretungen. Er erteilt auf Antrag des Senats den Lehrauftrag. Die Lehrstuhlvertreterinnen und Lehrstuhlvertreter und die Vertreterinnen und Vertreter tragen ihren
-angestammten Titel.
-2
+###### Art. 50 Bestand
 
-Die Aufgaben der Lehrstuhlvertreterin oder des Lehrstuhlvertreters und der Vertreterin oder des Vertreters entsprechen grundsätzlich denjenigen der zu vertretenden Professur oder Dozentur.*
-3
+<sup>1</sup> Die Universität führt folgende Abteilungen (Schools):
 
-4
+- a) Betriebswirtschaftliche Abteilung (School of Management);
+- b) Finanzwirtschaftliche Abteilung (School of Finance);
+- c) Volkswirtschaftliche und Politikwissenschaftliche Abteilung (School of Economics and Political Science);
+- d) Rechtswissenschaftliche Abteilung (Law School);
+- e) Kultur- und sozialwissenschaftliche Abteilung (School of Humanities and Social Sciences);
+- f) Abteilung für Informatik (School of Computer Science).
 
-Der Universitätsrat regelt die Befristung und die Entschädigung.
+###### Art. 51 Zielvereinbarungen
 
-Art. 43*
+<sup>1</sup> Der vom Universitätsrat genehmigte Grundauftrag in Lehre und Forschung wird periodisch in einer Zielvereinbarung der Rektorin oder des Rektors mit der Abteilung konkretisiert. Die mittelfristige Aufgaben- und Finanzplanung der Abteilung wird dabei berücksichtigt. Die Zielvereinbarung sieht zur Erfüllung bestimmter Aufgaben ein Budget vor, über das die Abteilung verfügen kann.
 
-…
+<sup>2</sup> Der Universitätsrat nimmt die Zielvereinbarungen zur Kenntnis.
 
-Art. 44
+<sup>3</sup> Die Abteilungen erstatten der Rektorin oder dem Rektor periodisch Bericht über die Erfüllung der Zielvereinbarung und über die Verwendung des eigenen Budgets.
 
-Ständige Dozentinnen und Ständige Dozenten; Assistenzprofessorinnen und Assistenzprofessoren; Assoziierte Professorinnen und Assoziierte Professoren*
+###### Art. 52 Organe
 
-Ständige Dozentinnen und Ständige Dozenten, Assistenzprofessorinnen und
-Assistenzprofessoren sowie Assoziierte Professorinnen und Assoziierte Professoren wirken in Lehre und Forschung mit.*
-1
+<sup>1</sup> Organe der Abteilungen sind:
 
-Als Ständige Dozentin oder Ständiger Dozent ist wählbar, wer über eine durch
-Promotion abgeschlossene akademische Ausbildung verfügt und hauptsächlich in
-der Lehre tätig sein wird.
-2
+- a) die Abteilungsvorsteherin oder der Abteilungsvorsteher (Dean);
+- b) die Abteilungsversammlung.
 
-Als Assistenzprofessorin oder Assistenzprofessor ist wählbar, wer über eine
-durch Promotion abgeschlossene akademische Ausbildung verfügt und eine
-wissenschaftliche Laufbahn anstrebt.
-3
+<sup>2</sup> Die Amtsdauer der Abteilungsvorsteherin oder des Abteilungsvorstehers beträgt zwei Jahre. Sie beginnt am 1. Februar.
 
-Als Assoziierte Professorin oder Assoziierter Professor ist wählbar, wer habilitiert ist oder eine gleichwertige wissenschaftliche Leistung aufweist sowie über
-langjährige erfolgreiche Lehrerfahrung verfügt.*
-3bis
+<sup>3</sup> Die Abteilungen können in der Geschäftsordnung einen Ausschuss als Organ vorsehen.
 
-Die Wahl erfolgt durch den Universitätsrat auf Antrag des Senats. Die Abteilung
-macht den entsprechenden Wahlvorschlag.
-4
+###### Art. 53 Zusammensetzung der Abteilungsversammlung
 
-Das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren
-kann längstens zehn Jahre dauern.
-5
+<sup>1</sup> Der Abteilungsversammlung gehören an:
 
-12
+- a) die ordentlichen und assoziierten Professorinnen und Professoren der Abteilung;
+- b) eine angemessene Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden sowie der Gruppierung der Studierenden und Doktorierenden. Die Geschäftsordnung der Abteilung legt die Zahl der jeweiligen Vertretungen fest. Sie entspricht für die Fortgeschrittenen Forschenden und Lehrenden wenigstens 20 Prozent und für die Studierenden und Doktorierenden wenigstens 10 Prozent der Zahl der ordentlichen und assoziierten Professorinnen und Professoren der Abteilung;
+- c) weitere Mitglieder nach Geschäftsordnung der Abteilung.
 
-217.15
-Art. 45
+<sup>2</sup> Die Abteilungsversammlung kann weitere Angehörige der Universität mit beratender Stimme beiziehen.
 
-Altersgrenze
+###### Art. 54 Aufgaben und Kompetenzen der Abteilungsversammlung
 
-Dozierende sind an der Universität tätig bis längstens zum Schluss des Semesters,
-in dem sie das 65. Lebensjahr vollenden. Für den Eintritt in den vorzeitigen Ruhestand gilt das kantonale Recht. In besonderen Fällen können ihnen bis zum 70.
-Lebensjahr Lehraufträge erteilt werden.
-1
+<sup>1</sup> Die Abteilungsversammlung:
 
-Im Hinblick auf die Übernahme oder Weiterführung des Amtes als Rektorin
-oder Rektor oder als Prorektorin oder Prorektor können Ordentliche Professorinnen und Ordentliche Professoren auch für die Zeit nach dem vollendeten 65.
-Lebensjahr gewählt oder wiedergewählt werden. Die Amtsdauer endet spätestens
-mit der Vollendung des 70. Lebensjahrs.*
-2
+- a) beschliesst im Rahmen der Vorgaben der Universität die Aufgaben- und Finanzplanung, die Zielvereinbarung und die Leistungsvereinbarungen;
+- b) regelt die Verwendung der ihr zur Verfügung stehenden Mittel;
+- c) überweist dem Senatsausschuss die Wahl- und Beförderungsanträge;
+- d) behandelt die Personalgeschäfte der Abteilung;
+- e) führt das Habilitationsverfahren nach der Habilitationsordnung durch und stellt dem Senatsausschuss Antrag;
+- f) bestimmt die Lehrprogramme;
+- g) nimmt eine Gesamtevaluation der Forschungsleistung vor;
+- h) behandelt allgemeine Fragen der Abteilung.
 
-Art. 46
+###### Art. 55 Geschäftsordnung
 
-Kündigung
+<sup>1</sup> Die Abteilungen erlassen je eine Geschäftsordnung zur näheren Regelung der Organisation. Die Geschäftsordnung kann die Schaffung von Departementen vorsehen.
 
-Dozierende können unter Einhaltung einer Frist von sechs Monaten jeweils auf
-ein Semesterende zurücktreten. Der Rücktritt ist der Rektorin oder dem Rektor
-gegenüber schriftlich mitzuteilen.
-1
+<sup>2</sup> Die Geschäftsordnung legt die Amtsdauer der Vertretungen der Gruppierungen nach Art. 53 Abs. 1 Bst. b dieses Erlasses fest.
 
-Das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren, der Ständigen Dozentinnen und Ständigen Dozenten sowie der Assoziierten
-Professorinnen und Assoziierten Professoren kann durch die Universität unter
-Einhaltung einer Frist von sechs Monaten auf ein Semesterende aufgelöst werden.*
-2
+###### Art. 56 Aufgaben und Kompetenzen der Abteilungsvorsteherin oder des Abteilungsvorstehers
 
-Art. 47
-1
+<sup>1</sup> Die Abteilungsvorsteherin oder der Abteilungsvorsteher leitet die Abteilung.
 
-Lehrbeauftragte und Lehraufträge
+<sup>2</sup> Insbesondere:
 
-Lehrbeauftragte wirken in der Lehre mit.
+- a) verantwortet sie oder er die Erarbeitung, Umsetzung und Erfüllung der Zielvereinbarung und der Leistungsvereinbarungen sowie der mittelfristigen Aufgaben- und Finanzplanung der Abteilung;
+- b) verantwortet sie oder er die Erarbeitung und Umsetzung der mittelfristigen Lehrstuhl- und Personalplanung;
+- c) bestimmt sie oder er im Rahmen der Abteilungsbeschlüsse über die der Abteilung zur Verfügung stehenden Ressourcen und beaufsichtigt deren Verwendung;
+- d) trägt sie oder er die Verantwortung für die Personalentwicklung der Abteilung, einschliesslich der Nachwuchsförderung;
+- e) koordiniert sie oder er den Lehrbetrieb der Abteilung in sachlicher und personeller Hinsicht;
+- f) bespricht sie oder er das Vorgehen im Falle von offenkundig ungenügenden Leistungen von Dozierenden mit der Rektorin oder dem Rektor;
+- g) hat sie oder er den Vorsitz in der Abteilungsversammlung und in einem allfälligen Abteilungsausschuss;
+- h) vertritt sie oder er die Abteilung in den gesamtuniversitären Organen und nach aussen;
+- i) ist sie oder er zusammen mit den jeweiligen Programmleitungen verantwortlich für die Qualitätssicherung und -entwicklung der von der Abteilung verantworteten Programme.
 
-Der Universitätsrat erteilt die Lehraufträge auf Antrag des Senats semesterweise,
-an Ständige Gastprofessorinnen und Ständige Gastprofessoren für höchstens vier
-Jahre.
-2
+<sup>3</sup> Die Abteilungsvorsteherin oder der Abteilungsvorsteher ist für alle abteilungsinternen Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
-Lehraufträge können bis zur Vollendung des 65. Lebensjahres, in besonderen
-Fällen bis höchstens zur Vollendung des 70. Lebensjahres, wahrgenommen werden.
-3
+<sup>4</sup> Die Geschäftsordnung der Abteilung kann die Delegation einzelner Aufgaben der Abteilungsvorsteherin oder des Abteilungsvorstehers an weitere Personen vorsehen.
 
-4
+###### Art. 57 Programme
 
-Der Universitätsrat regelt die Entschädigung.
+<sup>1</sup> Die Programme sind einer Abteilung zugeordnet.
 
-Den Titel der Lehrbeauftragten oder des Lehrbeauftragten für Weiterbildung erteilt der Senatsausschuss auf Antrag der Weiterbildungskommission.
-5
+<sup>2</sup> Wahl und Kompetenzen der Programmverantwortlichen werden von der Abteilung in der Geschäftsordnung festgelegt. Es können Programmkommissionen vorgesehen werden.
 
-Die Auswahl und der Einsatz der Lehrkräfte in den Weiterbildungsprogrammen
-und -veranstaltungen obliegt dem jeweiligen Veranstalter.
-6
+<sup>3</sup> Ist in der Geschäftsordnung nichts festgelegt oder wird keine Programmverantwortliche oder kein Programmverantwortlicher gewählt, amtet der Abteilungsvorstand als Programmverantwortliche oder Programmverantwortlicher.
 
-13
+# (4.) IV. Angehörige der Universität
 
-217.15
-2. Anstellung
-Art. 48
+## (4.1.) 1. Allgemeine Bestimmungen
 
-(3.2.2.)
+###### Art. 58 Weitere Personen
 
-Anstellungsbedingungen und Besoldung
+<sup>1</sup> In Ergänzung zu den Angehörigen der Universität nach Art. 42 Abs. 1 Bst. a–f UG sind auch folgende Personen Angehörige der Universität:
 
-Die Anstellungsbedingungen der Dozierenden sind im jeweiligen Wahlbeschluss
-festgelegt. Sie richten sich nach den Regelungen in diesem Statut, sofern der Universitätsrat keine besonderen Vorschriften erlassen hat. Im Übrigen sind die Bestimmungen für das Staatspersonal des Kantons St.Gallen anwendbar.
-1
+- a) Lehrbeauftragte der Weiterbildung;
+- b) Sprachlehrpersonen;
+- c) weitere Mitwirkende in der Lehre;
+- d) die immatrikulierten Weiterbildungsstudierenden;
+- e) die an einer anderen Hochschule im Rahmen eines Joint Programms immatrikulierten Studierenden.
 
-Für die Besoldung gilt das Personalreglement der Universität St.Gallen (HSG)
-vom 5. Mai 2014.6*
-2
+###### Art. 59 Benutzungsrecht
 
-3
+<sup>1</sup> Angehörige der Universität haben im Rahmen der geltenden Vorschriften das Recht, zu Universitätszwecken die Räumlichkeiten, Einrichtungen und Grundstücke der Universität zu benutzen und dort Versammlungen abzuhalten.
 
-…*
+<sup>2</sup> Die erweiterte Universitätsleitung erlässt Benutzungsvorschriften.
 
-Art. 49
+<sup>3</sup> Die Rektorin oder der Rektor kann ein zeitlich beschränktes Benutzungsverbot erlassen, wenn jemand die Ordnung der Universität stört.
 
-Aufgaben
-a) Grundsatz
+###### Art. 60 Akkreditierung von Vereinigungen
 
-Die Ordentlichen Professorinnen und Ordentlichen Professoren entwickeln ihre
-Professur unter Berücksichtigung der Bedürfnisse der Universität, ihrer Abteilung
-und der Lehrgänge, in welchen sie unterrichten. Sie nehmen ihre Verantwortung
-als Vorgesetzte wahr, fördern den wissenschaftlichen Nachwuchs und ihre Mitarbeiterinnen und Mitarbeiter.
-1
+<sup>1</sup> Vereinigungen von Angehörigen der Universität, die mit Namen oder Zweck auf die Universität Bezug nehmen, bedürfen der Akkreditierung der erweiterten Universitätsleitung.
 
-2
+<sup>2</sup> Die erweiterte Universitätsleitung erlässt Vorschriften über die Akkreditierung.
 
-Diese Aufgaben gelten entsprechend für die übrigen Dozierenden.
+###### Art. 61 Geheimhaltung
 
-Art. 50
+<sup>1</sup> Mitglieder von Organen und Kommissionen der Universität halten Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 2014[^6].
 
-b) Lehre
+<sup>2</sup> Die Geheimhaltungspflicht dauert nach dem Ausscheiden aus dem Organ oder der Kommission fort.
 
-Die Dozierenden und die Lehrbeauftragten bilden die Studierenden aus. Sie bemühen sich um eine hohe Qualität der Lehre, die dem Stand der Forschung in
-dem Fachgebiet Rechnung trägt.*
-1
+<sup>3</sup> Die Geheimhaltungspflicht nach Abs. 1 und 2 dieser Bestimmung gilt auch im Rahmen von Anstellungs- oder Auftragsverhältnissen mit der Universität sowie für auswärtige Mitglieder universitärer Organe und Kommissionen.
 
-Sie führen persönlich die ihnen übertragenen Lehrveranstaltungen gemäss Lehrplan durch, nehmen die vorgeschriebenen Prüfungen ab und beurteilen die in ihrem Lehr- und Forschungsgebiet eingereichten wissenschaftlichen Arbeiten.
-2
+###### Art. 62 Urheberrechtlich geschützte Werke
 
-Ordentliche Professorinnen und Ordentliche Professoren, Assoziierte Professorinnen und Assoziierte Professoren und weitere zu bezeichnende Dozierende,
-betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.*
-3
+<sup>1</sup> Die Rechte der Angehörigen der Universität an urheberrechtlich geschützten Werken stehen der Urheberin oder dem Urheber zu, soweit darüber keine andere Ordnung getroffen ist oder soweit diese nicht vertraglich an die Universität übertragen worden sind.
 
-Die Ordentlichen Professorinnen und Ordentlichen Professoren sowie die Assoziierten Professorinnen und Assoziierten Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt
-statt.*
-4
+<sup>2</sup> In jedem Fall behalten die Angehörigen der Universität das Recht, als Urheberin oder Urheber genannt zu werden.
 
-6
+<sup>3</sup> Einkünfte aus der Verwertung der Urheberrechte stehen der Urheberin oder dem Urheber zu. Bei der Verwertung von Werken, deren Rechte der Universität zustehen, wird die Urheberin oder der Urheber angemessen beteiligt.
 
-14
+<sup>4</sup> Die Rektorin oder der Rektor legt die angemessene Abgeltung der Inanspruchnahme von Personal und Infrastruktur fest.
 
-sGS 217.32.
+<sup>5</sup> Der Senatsausschuss erlässt ausführende Bestimmungen.
 
-217.15
-Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung auch bei Privatdozentinnen und Privatdozenten vorsehen.
-5
+<sup>6</sup> Für im Rahmen des Anstellungsverhältnisses oder im Rahmen von wissenschaftlichen Arbeiten der Studierenden entwickelte Computerprogramme ist die Universität allein zur Ausübung der ausschliesslichen Verwendungsbefugnisse berechtigt. Die Universität kann solche Programme unter einer Open-Source-Lizenz veröffentlichen.
 
-Art. 51
+###### Art. 63 Diensterfindungen
 
-c) Forschung
+<sup>1</sup> Die Rechte an Erfindungen, die Angehörige der Universität im Rahmen des Anstellungsverhältnisses gemacht haben, stehen der Universität zu (Diensterfindungen). Die Universität kann diese im Rahmen von Forschungskooperationen an Dritte abtreten. In diesem Fall behält sie das Recht, die Diensterfindung bei Bedarf unentgeltlich für wissenschaftliche Zwecke zu verwenden.
 
-Die Dozierenden fördern ihr Fachgebiet durch eine hochstehende Forschung
-und beteiligen sich am wissenschaftlichen Dialog mit den führenden Vertreterinnen und Vertretern in ihrem Fachgebiet.
-1
+<sup>2</sup> Erfindungen, die Studierende und Doktorierende im Rahmen von studentischen Arbeiten gemacht haben, werden wie Diensterfindungen behandelt.
 
-Art. 52
-1
+<sup>3</sup> Die Universität beteiligt die Erfinderin oder den Erfinder angemessen am Gewinn. Die Rektorin oder der Rektor legt die Höhe der Gewinnbeteiligung im Einzelfall fest.
 
-d) Selbstverwaltung
+<sup>4</sup> Diensterfindungen werden möglichst rasch der von der Rektorin oder dem Rektor bestimmten Stelle gemeldet.
 
-Die Dozierenden beteiligen sich an der akademischen Selbstverwaltung.
+<sup>5</sup> Die Patentanmeldung erfolgt durch die Universität. Sofern die Universität auf eine Patentanmeldung verzichtet, kann die Rektorin oder der Rektor die Rechte der Universität an der Diensterfindung schriftlich und in der Regel unentgeltlich an die Erfinderin oder den Erfinder abtreten.
 
-Die Rektorin oder der Rektor und die Abteilungsvorstehende oder der Abteilungsvorstehende können Dozierende mit Gutachten über Fragen aus dem Fachbereich beauftragen.
-2
+<sup>6</sup> Der Universitätsrat kann auf Antrag des Senatsausschusses ausführende Bestimmungen erlassen.
 
-Art. 53
+## (4.2.) 2. Lehrkörper
 
-e) Lehrdeputat
+###### Art. 64 Zusammensetzung
 
-Den Umfang der Lehrverpflichtung (Deputat) regelt der Wahlbeschluss. Die
-Lehrverpflichtung kann durch Wahrnehmung von Aufgaben in der Selbstverwaltung erfüllt werden. Die Rektorin oder der Rektor entscheidet dabei über den Umfang der Deputatsanrechnung.
-1
+<sup>1</sup> Mitglieder des Lehrkörpers sind:
 
-Zur Förderung ausgezeichneter Forschungsleistungen oder zur Wahrnehmung
-ausserordentlicher Entwicklungsaufgaben kann die Rektorin oder der Rektor die
-Lehrverpflichtung teilweise reduzieren. Längerfristige Deputatsentlastungen regelt
-der Universitätsrat.
-2
+- a) Dozierende, nämlich:
+  -  ordentliche Professorinnen und Professoren;
+  -  assoziierte Professorinnen und Professoren;
+  -  Assistenzprofessorinnen und Assistenzprofessoren;
+  -  ständige Dozierende;
+- b) Lehrbeauftragte;
+- c) Sprachlehrpersonen;
+- d) weitere Mitwirkende in der Lehre.
 
-In besonderen Fällen kann die Rektorin oder der Rektor im Einvernehmen mit
-den Betroffenen das ordentliche Lehrdeputat erhöhen, wenn sich einzelne Dozierende vorwiegend in der Lehre engagieren.
-3
+###### Art. 65 Zugehörigkeit
 
-Art. 54
+<sup>1</sup> Die Dozierenden nach Art. 64 Abs. 1 Bst. a dieses Erlasses und die Lehrbeauftragten nach Art. 64 Abs. 1 Bst. b dieses Erlasses:
 
-f) Evaluation
+- a) gehören einer Abteilung an. Über die Zugehörigkeit zu mehreren Abteilungen sowie in Zweifelsfällen entscheidet die erweiterte Universitätsleitung;
+- b) gehören zusätzlich der School of Medicine an, wenn sie auch in der Ausbildung in Humanmedizin tätig sind;
+- c) gehören nur der School of Medicine an, wenn sie ausschliesslich in der Ausbildung in Humanmedizin tätig sind.
 
-Die Dozierenden und Lehrbeauftragten unterstützen die periodische Überprüfung ihrer Leistungen durch die Universität und tragen zur Qualitätssicherung
-und -verbesserung bei.
-1
+<sup>2</sup> Die Sprachlehrpersonen nach Art. 64 Abs. 1 Bst. c dieses Erlasses und die weiteren Mitwirkenden in der Lehre nach Art. 64 Abs. 1 Bst. d dieses Erlasses gehören keiner Abteilung an.
 
-Art. 55
+###### Art. 66 Entwicklung und Evaluation
 
-Urheberrechtlich geschützte Werke
+<sup>1</sup> Die Dozierenden und Lehrbeauftragten unterstützen im Rahmen der Personalentwicklung die periodische Überprüfung ihrer Leistungen durch die Universität.
 
-Die Rechte der Universitätsangehörigen an urheberrechtlich geschützten Werken
-stehen der Urheberin oder dem Urheber zu, soweit darüber keine andere Ordnung
-getroffen ist oder soweit diese nicht vertraglich an die Universität übertragen worden sind.
-1
+<sup>2</sup> Sie tragen zur kontinuierlichen Qualitätssicherung und -entwicklung bei.
 
-15
+###### Art. 67 Grundsätzliche Aufgaben und Kompetenzen in der Lehre
 
-217.15
-In jedem Fall behalten die Universitätsangehörigen das Recht, als Urheberin oder
-Urheber genannt zu werden.
-2
+<sup>1</sup> Die Mitglieder des Lehrkörpers bilden die Studierenden aus. Sie bemühen sich um eine hohe Qualität der Lehre, die dem Stand der Forschung in ihrem Fachgebiet Rechnung trägt.
 
-Einkünfte aus der Verwertung der Urheberrechte stehen der Urheberin oder dem
-Urheber zu. Bei der Verwertung von Werken, deren Rechte der Universität zustehen, ist die Urheberin oder der Urheber angemessen zu beteiligen.
-3
+<sup>2</sup> Sie führen persönlich die ihnen übertragenen Lehrveranstaltungen gemäss den Anforderungen der Lehrprogramme durch, nehmen die vorgeschriebenen Prüfungen ab und beurteilen die in ihrem Lehr- und Forschungsgebiet eingereichten wissenschaftlichen Arbeiten.
 
-Die Rektorin oder der Rektor legt die angemessene Abgeltung der Inanspruchnahme von Personal und Infrastruktur fest.
-4
+<sup>3</sup> Ordentliche und assoziierte Professorinnen und Professoren sowie weitere durch den Universitätsrat zu bezeichnende Dozierende betreuen überdies Studierende der Doktorat-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.
 
-5
+###### Art. 68 Titel a) Grundsatz
 
-Der Senat erlässt Ausführungsbestimmungen.
+<sup>1</sup> Mitglieder des Lehrkörpers können als Titel führen:
 
-Für im Rahmen des Dienstverhältnisses oder im Rahmen von wissenschaftlichen
-Arbeiten der Studierenden entwickelte Computerprogramme ist die Universität
-allein zur Ausübung der ausschliesslichen Verwendungsbefugnisse berechtigt. Der
-Arbeitgeber kann solche Programme unter einer Open-Source-Lizenz veröffentlichen.*
-6
+- a) ordentliche Professorin oder ordentlicher Professor (Full Professor);
+- b) assoziierte Professorin oder assoziierter Professor (Associate Professor);
+- c) Assistenzprofessorin oder Assistenzprofessor (Assistant Professor);
+- d) Titularprofessorin oder Titularprofessor (Affiliate Professor);
+- e) Ständige Dozentin oder Ständiger Dozent (Senior Lecturer);
+- f) Gastprofessorin oder Gastprofessor (Visiting Professor);
+- g) Honorarprofessorin oder Honorarprofessor (Honorary Professor);
+- h) Lehrbeauftragte oder Lehrbeauftragter für [Fachgebiet] an der Universität St.Gallen (Adjunct Lecturer for [field]).
 
-Art. 55bis*
+<sup>2</sup> Der Universitätsrat kann auf Antrag des Senats weitere Titel vorsehen.
 
-Diensterfindungen
+<sup>3</sup> Die erweiterte Universitätsleitung kann ausführende Bestimmungen betreffend die Titelführung erlassen.
 
-Die Rechte an Erfindungen, die Universitätsangehörige im Rahmen des Dienstverhältnisses gemacht haben, stehen der Universität zu (Diensterfindung). Sie
-kann diese im Rahmen von Forschungskooperationen an Dritte abtreten. In diesem Fall behält sie das Recht, die Diensterfindung bei Bedarf unentgeltlich für
-wissenschaftliche Zwecke zu verwenden.
-1
+<sup>4</sup> Der Titelschutz richtet sich nach dem Gesetz über die privaten Hochschulen und den Titelschutz vom 14. November 2023[^7].
 
-Erfindungen, die Studierende im Rahmen von wissenschaftlichen Arbeiten gemacht haben, werden wie Diensterfindungen behandelt.
-2
+###### Art. 69 b) Erwerb, Aberkennung und Wirkung
 
-Die Universität beteiligt die Erfinderin oder den Erfinder angemessen am
-Gewinn.
-3
+<sup>1</sup> Ordentliche und assoziierte Professorinnen und Professoren sowie Assistenzprofessorinnen und Assistenzprofessoren erhalten ihre Titel mit der Wahl.
 
-Diensterfindungen werden möglichst rasch der von der Rektorin oder dem Rektor bestimmten Stelle gemeldet.
-4
+<sup>2</sup> Lehrbeauftragte erhalten ihre Titel mit der Erteilung ihres Lehrauftrags.
 
-Die Patentanmeldung erfolgt durch die Universität. Sofern die Universität auf
-eine Patentanmeldung verzichtet, kann die Rektorin oder der Rektor die Rechte
-der Universität an der Diensterfindung schriftlich und in der Regel unentgeltlich
-an die Erfinderin oder den Erfinder abtreten.
-5
+<sup>3</sup> Die übrigen Titel verleiht der Senatsausschuss.
 
-Der Universitätsrat kann auf Antrag des Senats Ausführungsbestimmungen erlassen.
-6
+<sup>4</sup> Die Verleihung des Titels verändert die Anstellungsbedingungen nicht.
 
-16
+<sup>5</sup> Titel können insbesondere aberkannt werden, wenn die Voraussetzungen für den Titel nicht mehr erfüllt sind oder wenn die Inhaberin oder der Inhaber des Titels die Interessen oder das Ansehen der Universität in schwerwiegender Weise gefährdet.
 
-217.15
-Art. 56
+###### Art. 70 c) Dauer der Titelberechtigung
 
-Nebenbeschäftigungen und Verfügbarkeit
+<sup>1</sup> Titel werden für die Dauer der Zugehörigkeit zum Lehrkörper geführt, soweit dieser Erlass nichts anderes bestimmt.
 
-Die Dozierenden stellen gemäss ihrem Beschäftigungsgrad ihre Arbeitskraft der
-Lehre und Forschung sowie der akademischen Selbstverwaltung zur Verfügung.
-Sie dürfen keine Tätigkeiten ausüben, welche die Erfüllung ihrer Dienstpflicht
-oder die Unabhängigkeit von Lehre und Forschung beeinträchtigen.
-1
+###### Art. 71 d) Emeritierung
 
-2
+<sup>1</sup> Inhaberinnen und Inhaber eines Professorinnen- oder Professorentitels, die in den Ruhestand treten oder wegen Invalidität in den Ruhestand treten, führen den bisherigen Titel mit dem Zusatz «emeritiert» («em.»).
 
-Der Universitätsrat ernennt eine Kommission für Nebenbeschäftigungen.*
+###### Art. 72 e) Honorarprofessorinnen und Honorarprofessoren
 
-Der Universitätsrat erlässt Richtlinien für Nebenbeschäftigungen zur Regelung
-der Einzelheiten.*
-3
+<sup>1</sup> Professorinnen und Professoren, die vor Erreichen der Altersgrenze als Dozierende ausgeschieden sind, können mit Wirkung auf Lebenszeit zu Honorarprofessorinnen und Honorarprofessoren ernannt werden, wenn besondere Gründe die Belassung des Titels rechtfertigen.
 
-Die Dozierenden sorgen entsprechend ihrem Auftrag an der HSG für ihre Verfügbarkeit.
-4
+<sup>2</sup> Zu Honorarprofessorinnen und Honorarprofessoren können auch Persönlichkeiten ernannt werden, die einen langjährigen und erfolgreichen ausseruniversitären Leistungsausweis vorweisen können und:
 
-Art. 57
+- a) in ihrer Tätigkeit einen wissenschaftlichen Bezug aufweisen und an der Universität eine längerfristige Lehrtätigkeit übernehmen oder
+- b) in besonders verantwortlicher Stellung in der Praxis tätig waren oder sind und eine gesamtuniversitäre Aufgabe an der Universität wahrnehmen.
 
-Forschungssemester
-a) Grundsatz
+<sup>3</sup> Der Titel nach Abs. 2 dieser Bestimmung:
 
-Dozierende mit einem dauernden Beschäftigungsgrad von 50 Prozent und mehr
-sind grundsätzlich berechtigt, innerhalb von jeweils sieben Jahren besoldet während eines Semesters von Lehrveranstaltungen, Prüfungen sowie akademischer
-Selbstverwaltung befreit zu werden, um sich vermehrt wissenschaftlichen Aufgaben zu widmen.
-1
+- a) fällt dahin, wenn die Tätigkeit an der Universität für mehr als zwei Jahre unterbrochen wird;
+- b) kann mit Wirkung auf Lebenszeit verliehen werden, wenn die Tätigkeit ununterbrochen mehr als acht Jahre gedauert hat.
 
-Die Übernahme der Funktion als Rektorin oder Rektor, Prorektorin oder Prorektor oder Abteilungsvorstehende oder Abteilungsvorstehender berechtigt nach einer Amtsdauer von vier Jahren zum Bezug eines zusätzlichen Forschungssemesters, nach einer Amtsdauer von acht Jahren zum Bezug eines weiteren Forschungssmesters.
-2
+###### Art. 73 f) Titularprofessorinnen und Titularprofessoren
 
-Der Universitätsrat kann zur Förderung der Forschung die Gewährung ausserplanmässiger Forschungssemester vorsehen oder die Berechtigung zu einem Forschungssemester von den gezeigten Lehr- und Forschungsanstrengungen abhängig machen.
-3
+<sup>1</sup> Zur Titularprofessorin oder zum Titularprofessor kann ernannt werden:
 
-Bei der zeitlichen Festsetzung der Forschungssemester ist auf die Interessen der
-Universität Rücksicht zu nehmen.
-4
+- a) wer sich als Privatdozentin oder Privatdozent durch mehrjährige erfolgreiche Lehrtätigkeit an der Universität und durch wissenschaftliche Leistungen ausgezeichnet hat;
+- b) wer sich als nicht habilitiertes Mitglied des Lehrkörpers durch gleichwertige wissenschaftliche Leistungen oder durch langjährige erfolgreiche Lehrtätigkeit an der Universität ausgezeichnet hat.
 
-Art. 58
+<sup>2</sup> Erteilt die Universität einer Titularprofessorin oder einem Titularprofessor während fünf Jahren keinen Lehrauftrag, erlischt das Recht, den Titel zu führen.
 
-b) Handhabung
+<sup>3</sup> Bei Berufung auf eine Professur an einer anderen Hochschule erlischt das Recht, den Titel zu führen.
 
-Forschungssemester sind der Rektorin oder dem Rektor frühzeitig zu beantragen;
-sie werden vom Universitätsrat bewilligt.
-1
+###### Art. 74 g) Gastprofessorinnen und Gastprofessoren
 
-17
+<sup>1</sup> An einer anderen Hochschule als Dozierende tätige Lehrbeauftragte können für die Dauer der Lehrverpflichtung zu Gastprofessorinnen und Gastprofessoren ernannt werden.
 
-217.15
-Kann die Periode von sieben Jahren nicht mehr vollständig erfüllt werden, besteht in der Regel kein Anspruch mehr auf Gewährung eines Forschungssemesters.
-Wird das Anstellungsverhältnis vor Ablauf der Anspruchsperiode aufgelöst, ist das
-während des bereits bezogenen Forschungssemesters bezahlte Salär anteilsmässig
-zurückzuerstatten. Der Universitätsrat entscheidet im Einzelfall auf Antrag der
-Rektorin oder des Rektors.
-2
+<sup>2</sup> Gastprofessorinnen und Gastprofessoren sind berechtigt, ihren Titel auch jeweils für die Dauer künftiger, von der erweiterten Universitätsleitung genehmigter Lehraufträge zu führen, solange die Voraussetzungen für die Titelvergabe erfüllt sind und die betroffene Abteilung nichts anderes beantragt.
 
-Die Absolventin oder der Absolvent eines Forschungssemesters erstattet der Rektorin oder dem Rektor zuhanden des Universitätsrats Bericht über ihre oder seine
-Aktivitäten und die erzielten Ergebnisse.
-3
+## (4.3.) 3. Dozierende
 
-Art. 59
+### (4.3.1.) a) Allgemeine Bestimmungen
 
-Urlaub
+###### Art. 75 Allgemeine Wahlbestimmungen
 
-Dozierenden kann zusätzlicher bezahlter Urlaub gewährt werden für eine Tätigkeit, die im Interesse der Universität liegt.
-1
+<sup>1</sup> Die Besetzung von Dozierendenstellen erfolgt in der Regel in einem wettbewerblichen Verfahren.
 
-Werden weder die Interessen der Universität noch der Betrieb in Lehre und Forschung beeinträchtigt, können Dozierende auf begründeten Antrag hin ohne Bezahlung beurlaubt werden.
-2
+<sup>2</sup> Dozierendenstellen können durch Berufung oder Beförderung besetzt werden.
 
-Urlaub bewilligt:
-a) die Rektorin oder der Rektor bis 2 Monate;
-b) der Universitätsrat über 2 Monate.
-3
+<sup>3</sup> Ordentliche und assoziierte Professuren sowie ständige Dozenturen können in begründeten Ausnahmefällen durch Direktberufung besetzt werden. Der Universitätsrat erlässt Vorschriften über das Verfahren der Direktberufung.
 
-3. Titel
-Art. 60
+<sup>4</sup> Für jede zu besetzende Stelle erlässt die Abteilung ein von der Rektorin oder dem Rektor zu genehmigendes Stellenprofil.
 
-(3.2.3.)
+<sup>5</sup> Voraussetzung der Wählbarkeit als Dozierende sind unter Berücksichtigung der Anforderungen an die zu besetzende Stelle die von den Abteilungen vorgegebenen Eintrittskriterien gemäss Stellenprofil.
 
-Gliederung
+<sup>6</sup> Bei der Festlegung der Voraussetzungen sind folgende Minimalanforderungen zu berücksichtigen:
 
-Mitglieder des Lehrkörpers können als Titel führen:
-a) Ordentliche Professorin oder Ordentlicher Professor;
-abis)* Assoziierte Professorin oder Assoziierter Professor;
-b) Assistenzprofessorin oder Assistenzprofessor;
-c) Titularprofessorin oder Titularprofessor;
-d) (Ständige) Gastprofessorin oder (Ständiger) Gastprofessor;
-e) Honorarprofessorin oder Honorarprofessor;
-f) Lehrbeauftragte oder Lehrbeauftragter.
-1
+- a) als ordentliche Professorin oder Professor ist wählbar, wer habilitiert oder wer gleichwertig ausgewiesen ist sowie über langjährige erfolgreiche Lehrerfahrung verfügt;
+- b) als assoziierte Professorin oder Professor ist wählbar, wer habilitiert ist oder eine gleichwertige wissenschaftliche Leistung aufweist sowie über langjährige erfolgreiche Lehrerfahrung verfügt;
+- c) als Assistenzprofessorin oder Assistenzprofessor ist wählbar, wer über eine durch Promotion abgeschlossene akademische Ausbildung verfügt und eine wissenschaftliche Laufbahn anstrebt;
+- d) als ständige Dozentin oder Dozent ist wählbar, wer über eine durch Promotion abgeschlossene akademische Ausbildung sowie über erfolgreiche Lehrerfahrung verfügt und hauptsächlich in der Lehre tätig sein wird.
 
-Art. 61
+###### Art. 76 Grundsätzliche Aufgaben und Kompetenzen in der Forschung
 
-Erwerb, Aberkennung und Wirkung
+<sup>1</sup> Die Dozierenden fördern ihr Fachgebiet durch hochstehende Forschung und beteiligen sich am wissenschaftlichen Dialog mit den führenden Vertretungen in ihrem Fachgebiet.
 
-Ordentliche Professorinnen und Ordentliche Professoren, Assoziierte Professorinnen und Assoziierte Professoren sowie Assistenzprofessorinnen und Assistenzprofessoren erhalten ihren Titel mit der Wahl; Lehrbeauftragte mit der Erteilung
-ihres Lehrauftrags.*
-1
+<sup>2</sup> In besonderen Fällen kann die Rektorin oder der Rektor im Einvernehmen mit den Betroffenen die Forschungsverpflichtung aufgrund der Übernahme von Aufgaben in der Lehre oder Selbstverwaltung reduzieren.
 
-18
+###### Art. 77 Grundsätzliche Aufgaben und Kompetenzen in der Selbstverwaltung
 
-217.15
-Die übrigen Titel verleiht der Senat; die Aberkennung erfolgt durch den Senatsausschuss. Titel können aberkannt werden, wenn der Inhaber des Titels Interessen
-oder Ansehen der Universität in schwerwiegender Weise gefährdet.
-2
+<sup>1</sup> Die Dozierenden beteiligen sich aktiv an der akademischen Selbstverwaltung. Sie wirken an der strategischen Entwicklung der Universität, in Ausschüssen, Organen und Kommissionen mit.
 
-3
+<sup>2</sup> Die Rektorin oder der Rektor und die Abteilungsvorsteherin oder der Abteilungsvorsteher können Dozierende mit Gutachten über Fragen aus dem Fachbereich beauftragen.
 
-Die Verleihung des Titels verändert die Anstellungsbedingungen nicht.
+###### Art. 78 Umfang der Lehrverpflichtung (Deputat)
 
-Art. 62
+<sup>1</sup> Der Universitätsrat erlässt allgemeine Vorschriften zum Umfang der Lehrverpflichtung (Deputat). Diese sowie der Wahlbeschluss bestimmen den Umfang der Lehrverpflichtung im Einzelfall.
 
-Dauer der Titelberechtigung
+<sup>2</sup> Die Lehrverpflichtung kann auch durch Wahrnehmung von Aufgaben in der Selbstverwaltung erfüllt werden. Die Rektorin oder der Rektor entscheidet über den Umfang der Deputatsanrechnung.
 
-Titel werden für die Dauer der Zugehörigkeit zum Lehrkörper geführt, soweit
-dieses Statut nichts anderes bestimmt.
-1
+<sup>3</sup> Zur Förderung ausgezeichneter Forschungsleistungen oder zur Wahrnehmung ausserordentlicher Entwicklungsaufgaben kann die Rektorin oder der Rektor die Lehrverpflichtung teilweise reduzieren. Deputatsentlastungen für einen Zeitraum länger als vier Jahre von ordentlichen und assoziierten Professorinnen und Professoren regelt der Universitätsrat. Deputatsentlastungen für einen Zeitraum länger als vier Jahre der übrigen Dozierenden regelt die erweiterte Universitätsleitung.
 
-Art. 63
+<sup>4</sup> In besonderen Fällen kann die Rektorin oder der Rektor im Einvernehmen mit den Betroffenen die ordentliche Lehrverpflichtung erhöhen, wenn sich einzelne Dozierende vorwiegend in der Lehre engagieren.
 
-Emeritierung; Honorarprofessorin oder Honorarprofessor
+###### Art. 79 Lehrstuhlvertretung und Vertretung
 
-Inhaberinnen und Inhaber eines Professorinnen- oder Professorentitels, die nach
-Erreichen der Altersgrenze oder wegen Invalidität in den Ruhestand treten, führen
-den bisherigen Titel mit dem Zusatz «emeritiert» (em.).
-1
+<sup>1</sup> Bei Vakanz einer ordentlichen Professur kann eine Lehrstuhlvertretung und bei den übrigen Dozierenden eine Vertretung eingesetzt werden. Als Vakanzen gelten insbesondere die Rektoratsübernahme, die Emeritierung, die krankheitsbedingte längere Abwesenheit und der unbezahlte Urlaub.
 
-Ordentliche Professorinnen und Ordentliche Professoren, die vor Erreichen der
-Altersgrenze als Dozierende ausgeschieden sind, können mit Wirkung auf Lebenszeit zu Honorarprofessorinnen und Honorarprofessoren ernannt werden, wenn
-besondere Gründe die Belassung des Titels rechtfertigen.
-2
+<sup>2</sup> Der Senatsausschuss entscheidet über die Lehrstuhlvertretungen und die erweiterte Universitätsleitung über die Vertretungen. Der Senatsausschuss genehmigt auf Antrag der erweiterten Universitätsleitung den Lehrauftrag für die Lehrstuhlvertretungen und die Abteilungen beschliessen den Lehrauftrag für die Vertretungen. Die Lehrstuhlvertretungen und die Vertretungen tragen ihren angestammten Titel.
 
-Zu Honorarprofessorinnen und Honorarprofessoren können auch Persönlichkeiten ernannt werden, die einen langjährigen und erfolgreichen ausseruniversitären Leistungsausweis in Wirtschaft, Politik, Justiz, Verwaltung oder Kultur vorweisen können und
-a) in ihrer Tätigkeit einen wissenschaftlichen Bezug aufweisen und an der HSG
-eine längerfristige Lehrtätigkeit übernehmen, oder
-b) in besonders verantwortlicher Stellung in der Praxis tätig waren oder sind und
-eine gesamtuniversitäre Aufgabe an der HSG wahrnehmen.
-3
+<sup>3</sup> Die Aufgaben der Lehrstuhlvertretungen und der Vertretungen entsprechen grundsätzlich denjenigen der zu vertretenden Professur oder Dozentur. Sie werden für die Lehrstuhlvertretungen in einem vom Senatsausschuss zu beschliessenden Pflichtenheft und für die Vertretungen in einem durch die Abteilung zu beschliessenden Pflichtenheft festgehalten.
 
-Wird die Tätigkeit an der HSG für mehr als zwei Jahre unterbrochen, fällt der Titel dahin. Der Titel kann mit Wirkung auf Lebenszeit verliehen werden, wenn die
-Tätigkeit ununterbrochen mehr als acht Jahre gedauert hat.
-4
+###### Art. 80 Anspruch auf Forschungssemester
 
-Art. 64
+<sup>1</sup> Dozierende mit einem dauernden Beschäftigungsgrad von 50 Prozent und mehr sind grundsätzlich berechtigt, innerhalb von jeweils sieben Jahren besoldet während eines Semesters von Lehrveranstaltungen, Prüfungen sowie akademischer Selbstverwaltung befreit zu werden, um sich vermehrt wissenschaftlichen Aufgaben zu widmen.
 
-Titularprofessorin oder Titularprofessor
+<sup>2</sup> Die Übernahme der Funktion als Rektorin oder Rektor, Prorektorin oder Prorektor oder Abteilungsvorsteherin oder Abteilungsvorsteher berechtigt nach einer Amtsdauer von vier Jahren zum Bezug eines zusätzlichen Forschungssemesters, nach einer Amtsdauer von acht Jahren zum Bezug eines weiteren Forschungssemesters.
 
-Zur Titularprofessorin oder zum Titularprofessor kann ernannt werden:
-a) wer sich als Privatdozentin oder Privatdozent durch mehrjährige erfolgreiche
-Lehrtätigkeit an der Universität und durch wissenschaftliche Leistungen ausgezeichnet hat;
-b) wer sich als nicht habilitiertes Mitglied des Lehrkörpers durch gleichwertige
-wissenschaftliche Leistungen und durch langjährige erfolgreiche Lehrtätigkeit
-an der Universität ausgezeichnet hat.
-1
+<sup>3</sup> Der Universitätsrat kann zur Förderung der Forschung die Gewährung ausserplanmässiger Forschungssemester vorsehen oder die Berechtigung zu einem Forschungssemester von den gezeigten Lehr- und Forschungsanstrengungen abhängig machen.
 
-19
+<sup>4</sup> Er kann im Weiteren zusätzliche Forschungssemester für Institutsleiterinnen und Institutsleiter vorsehen. Die Finanzierung zusätzlicher Forschungssemester hat durch selbsterwirtschaftete Mittel der Institute zu erfolgen.[^8]
 
-217.15
-Erteilt die Universität einer Titularprofessorin oder einem Titularprofessor während fünf Jahren keinen Lehrauftrag, erlischt das Recht, den Titel zu führen.
-2
+<sup>5</sup> Bei der zeitlichen Festsetzung der Forschungssemester werden die Interessen der Universität berücksichtigt.
 
-Art. 65
+<sup>6</sup> Der Universitätsrat regelt Einzelheiten.
 
-Gastprofessorin oder Gastprofessor
+###### Art. 81 Bezug von Forschungssemestern
 
-An einer anderen Hochschule als Dozierende tätige Lehrbeauftragte können für
-die Dauer der Lehrverpflichtung zu Gastprofessorinnen und Gastprofessoren ernannt werden.
-1
+<sup>1</sup> Forschungssemester sind der Rektorin oder dem Rektor frühzeitig zu beantragen; sie werden vom Universitätsrat bewilligt.
 
-Wird eine Lehrverpflichtung für die Dauer von wenigstens zwei Jahren übernommen, kann der Titel mit dem Zusatz «Ständige» oder «Ständiger» versehen
-werden.
-2
+<sup>2</sup> Kann die Periode von sieben Jahren nicht mehr vollständig erfüllt werden, besteht in der Regel kein Anspruch mehr auf Gewährung eines Forschungssemesters. Wird das Anstellungsverhältnis vor Ablauf der Anspruchsperiode aufgelöst, wird das während des bereits bezogenen Forschungssemesters bezahlte Salär anteilsmässig zurückerstattet. Der Universitätsrat entscheidet im Einzelfall auf Antrag der Rektorin oder des Rektors.
 
-Art. 66
+<sup>3</sup> Die Absolventin oder der Absolvent eines Forschungssemesters erstattet der Rektorin oder dem Rektor zuhanden des Universitätsrates Bericht über ihre oder seine Aktivitäten und die erzielten Ergebnisse.
 
-Lehrbeauftragte
+<sup>4</sup> Der Universitätsrat regelt Einzelheiten.
 
-Vom Universitätsrat gewählte Lehrbeauftragte können den Titel «Lehrbeauftragte oder Lehrbeauftragter für ... (Fachgebiet) an der Universität St.Gallen» tragen.
-1
+### (4.3.2.) b) Ordentliche Professur
 
-Die von der Weiterbildungskommission eingesetzten Lehrbeauftragten können
-den Titel «Lehrbeauftragte oder Lehrbeauftragter Weiterbildung HSG» oder
-«Lehrbeauftragte oder Lehrbeauftragter ... (Programmname)» tragen.
-2
+###### Art. 82 Wahl
 
-C. Weiteres Personal (Institute und Verwaltung)
-Art. 67
+<sup>1</sup> Für die Wahl einer ordentlichen Professorin oder eines ordentlichen Professors durch den Universitätsrat auf Antrag des Senatsausschusses nach Art. 20 Abs. 2 Bst. g Ziff. 3 UG macht die Abteilung den entsprechenden Wahlvorschlag.
 
-(3.3.)
+###### Art. 83 Besondere Aufgaben und Kompetenzen
 
-Wissenschaftliche Mitarbeitende und Verwaltungspersonal
+<sup>1</sup> Die ordentlichen Professorinnen und Professoren tragen die Hauptverantwortung in Lehre und Forschung.
 
-Weitere Personen können als Mitarbeitende in den wissenschaftlichen Instituten
-und Forschungsstellen der Universität oder in der Universitätsverwaltung angestellt sein.
-1
+<sup>2</sup> Sie entwickeln ihre Professur unter Berücksichtigung der Bedürfnisse der Universität, ihrer Abteilung und der Lehrgänge, in denen sie unterrichten.
 
-Assistierende und Wissenschaftliche Mitarbeitende der Universität stehen den
-Mitgliedern des Lehrkörpers in Lehre und Forschung zur Seite und werden von
-diesen in ihrer Ausbildung gefördert.
-2
+<sup>3</sup> Sie nehmen ihre Führungsverantwortung in Forschung, Lehre und Selbstverwaltung wahr.
 
-Das Dienstverhältnis der Assistierenden, der Wissenschaftlichen Mitarbeitenden
-sowie des Verwaltungspersonals richtet sich nach den Bestimmungen für das
-Staatspersonal des Kantons St.Gallen, soweit dieses Statut nichts anderes bestimmt.
-3
+<sup>4</sup> Sie fördern den wissenschaftlichen Nachwuchs sowie ihre Mitarbeiterinnen und Mitarbeiter und entwickeln ihren Fachbereich.
 
-Der Universitätsrat erlässt ein Personalreglement, das von der Regierung genehmigt wird.
-4
+###### Art. 84 Antrittsvorlesung
 
-20
+<sup>1</sup> Die ordentlichen Professorinnen und Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt statt.
 
-217.15
-Art. 68
+<sup>2</sup> Bei Beförderungen kann auf die öffentliche Antrittsvorlesung verzichtet werden.
 
-Besondere Fälle
+### (4.3.3.) c) Assoziierte Professur
 
-Die wissenschaftlichen Institute und Forschungsstellen können in besonderen
-Fällen für ihr wissenschaftliches und administratives Personal eine von den Bestimmungen für das Staatspersonal des Kantons St.Gallen abweichende Regelung
-treffen.
-1
+###### Art. 85 Wahl
 
-Der Universitätsrat erlässt im Personalreglement generelle Bestimmungen für
-diese besonderen Fälle.
-2
+<sup>1</sup> Für die Wahl einer assoziierten Professorin oder eines assoziierten Professors durch den Universitätsrat auf Antrag des Senatsausschusses nach Art. 20 Abs. 2 Bst. g Ziff. 3 UG macht die Abteilung den entsprechenden Wahlvorschlag.
 
-D. Studierende
-Art. 69
+###### Art. 86 Besondere Aufgaben und Kompetenzen
 
-(3.4.)
+<sup>1</sup> Die assoziierten Professorinnen und Professoren entwickeln ihre Professur unter Berücksichtigung der Bedürfnisse der Universität, ihrer Abteilung und der Lehrgänge, in denen sie unterrichten.
 
-Immatrikulation
-a) Bachelor-Stufe
+<sup>2</sup> Sie nehmen ihre Führungsverantwortung in Forschung, Lehre und Selbstverwaltung wahr.
 
-Studierende oder Studierender an der Universität ist, wer immatrikuliert ist. Zur
-Immatrikulation werden auf der Bachelor-Stufe zugelassen:
-a) Inhaberinnen und Inhaber eines:
-1. durch den Bund oder durch einen Kanton anerkannten Maturitätszeugnisses;
-2. Diploms einer anerkannten schweizerischen Universität, Fachhochschule
-oder pädagogischen Hochschule;
-3. Primarlehrerdiploms des Kantons St.Gallen;
-4. vom Senatsausschuss als grundsätzlich gleichwertig anerkannten schweizerischen oder ausländischen Ausweises;
-b) im Einzelfall Bewerbende durch Entscheid der Rektorin oder des Rektors.
-1
+<sup>3</sup> Sie fördern den wissenschaftlichen Nachwuchs sowie ihre Mitarbeiterinnen und Mitarbeiter und entwickeln ihren Fachbereich.
 
-Für Bewerbende mit nur teilweise als gleichwertig im Sinn von
-Art. 69 Abs. 2 Bst. a Ziff. 1–3 anerkanntem schweizerischem oder ausländischem
-Ausweis kann die Zulassung vom Bestehen einer Aufnahmeprüfung (Vorbereitungskurse für das Hochschulstudium in der Schweiz) abhängig gemacht werden.
-Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
-2
+###### Art. 87 Antrittsvorlesung
 
-3
+<sup>1</sup> Die assoziierten Professorinnen und Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt statt.
 
-Der Senatsausschuss erlässt Vollzugsbestimmungen.
+### (4.3.4.) d) Assistenzprofessur
 
-Art. 70
+###### Art. 88 Wahl
 
-b) Master-Stufe
-1. Grundsatz*
+<sup>1</sup> Die Wahl durch den Senatsausschuss nach Art. 24 Abs. 1 Bst. f UG erfolgt auf Antrag der Abteilung.
 
-Die Zulassung zur Master-Stufe ist in der Prüfungs- und Studienordnung der
-Master-Stufe geregelt.
-1
+###### Art. 89 Besondere Aufgaben und Kompetenzen
 
-Art. 70a*
+<sup>1</sup> Die Assistenzprofessorinnen und Assistenzprofessoren entwickeln ihre Professur gemäss den Kriterien der Abteilung.
 
-2. Ausbildung in Humanmedizin
+### (4.3.5.) e) Ständige Dozentur
 
-Die Zulassung zur Ausbildung in Humanmedizin ist in der Prüfungs- und Studienordnung des Studiengangs Humanmedizin geregelt.
-1
+###### Art. 90 Wahl
 
-21
+<sup>1</sup> Die Wahl durch den Senatsausschuss nach Art. 24 Abs. 1 Bst. f UG erfolgt auf Antrag der Abteilung.
 
-217.15
-Die Anordnungen von Zulassungsbeschränkungen setzt voraus, dass:
-a) die Universität geeignete Massnahmen zur Vermeidung der Beschränkung ergriffen hat und
-b) die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit
-der Universität nicht zulassen und
-c) die Koordination mit anderen Hochschulen gewährleistet ist.
-2
+###### Art. 91 Besondere Aufgaben und Kompetenzen
 
-Art. 71
+<sup>1</sup> Die ständigen Dozierenden entwickeln ihre Dozentur gemäss den Kriterien der Abteilung.
 
-c) Doktorats-Stufe
+## (4.4.) 4. Lehrbeauftragte
 
-Die Zulassung zum Doktorat richtet sich nach der Promotionsordnung für das
-Doktorat.
-1
+###### Art. 92 Aufgaben und Kompetenzen
 
-Art. 72
+<sup>1</sup> Lehrbeauftragte wirken in der Lehre mit. Sie decken Lehrangebote gemäss den Vorgaben der Abteilung ab.
 
-d) Ausländerzahlbeschränkung
-1. Grundsatz*
+<sup>2</sup> Sie führen persönlich die ihnen übertragenen Lehrveranstaltungen gemäss den Anforderungen der Lehrprogramme durch.
 
-Die Zahl der neu zur Immatrikulation zugelassenen ausländischen Studierenden
-mit Wohnsitz im Ausland ist beschränkt.
-1
+###### Art. 93 Umfang der Lehrverpflichtung (Deputat)
 
-Zulassungen erfolgen im Rahmen des vom Universitätsrat festgesetzten Anteils
-im Verhältnis zur Zahl der immatrikulierten Studierenden. Der Universitätsrat
-legt das Auswahlverfahren fest.
-2
+<sup>1</sup> Die Lehraufträge werden durch die Abteilungen befristet für ein oder mehrere Semester erteilt und durch die erweiterte Universitätsleitung genehmigt.
 
-Die Prüfungen im Rahmen des Zulassungsverfahrens sind grundsätzlich durch
-Mitglieder des Lehrkörpers abzunehmen. Ausnahmsweise können auch Wissenschaftliche Mitarbeitende und qualifizierte Personen aus der Praxis mit dieser Aufgabe betraut werden.
-3
+<sup>2</sup> Der Umfang der Lehrverpflichtung wird durch den Wahlbeschluss oder in einem mehrjährigen Rahmenvertrag festgelegt.
 
-4
+###### Art. 94 Wählbarkeit sowie Rechte und Pflichten
 
-Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
+<sup>1</sup> Der Senatsausschuss erlässt Vorschriften über die Voraussetzungen für die Erteilung der Lehraufträge sowie die Rechte und Pflichten der Lehrbeauftragten.
 
-Art. 72a*
+## (4.5.) 5. Lehrbeauftragte der Weiterbildung
 
-2. Ausbildung in Humanmedizin
+###### Art. 95 Wählbarkeit
 
-Die Zahl der neu zur Immatrikulation zugelassenen ausländischen Studierenden
-mit Wohnsitz im Ausland zur Ausbildung in Humanmedizin ist beschränkt.
-1
+<sup>1</sup> Die erweiterte Universitätsleitung kann auf Antrag der Weiterbildungskommission den Titel Lehrbeauftragte oder Lehrbeauftragter der Weiterbildung verleihen.
 
-2
+<sup>2</sup> Die Grundsätze der Weiterbildung regeln die Voraussetzungen für die Vergabe des Titels.
 
-Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
+## (4.6.) 6. Sprachlehrpersonen und weitere Mitwirkende in der Lehre
 
-Art. 73
+###### Art. 96 Rechtsstellung
 
-Exmatrikulation
+<sup>1</sup> Die Universität setzt bei Sprachunterricht Sprachlehrpersonen ein.
 
-Exmatrikuliert werden Studierende, die:
-a) den Austritt aus der Universität erklären;
-b) die Universität nach den Prüfungsvorschriften verlassen müssen;
-c) disziplinarisch ausgeschlossen werden;
-d) die Studiengebühren nicht bezahlen;
-e) dem Studium nicht mehr nachgehen oder in angemessener Frist keinen Abschluss erwerben.
-1
+<sup>2</sup> Der Senatsausschuss kann für die Unterstützung der Lehre weitere Kategorien von Mitwirkenden in der Lehre vorsehen.
 
-22
+<sup>3</sup> Das Personalreglement regelt die Rechte und Pflichten der Sprachlehrpersonen und der weiteren Mitwirkenden in der Lehre.
 
-217.15
-Der Senatsausschuss erlässt Vollzugsbestimmungen. Die Rektorin oder der Rektor entscheidet im Einzelfall.
-2
+## (4.7.) 7. Studierende und Doktorierende
 
-Art. 74
+###### Art. 97 Akademischer Sportverband
 
-Studienbetrieb
+<sup>1</sup> Die immatrikulierten Studierenden und Doktorierenden sind Mitglieder des Akademischen Sportverbandes St.Gallen.
 
-Der Studienbetrieb wird durch die Studienvorschriften geregelt. Die Studienpläne legen die Lehrveranstaltungen fest, die in Lehrgängen und Programmen zu
-besuchen sind.
-1
+<sup>2</sup> Der Beitrag der Studierenden und Doktorierenden wird mit der Semestergebühr erhoben.
 
-Art. 75
+## (4.8.) 8. Weitere Teilnehmende an Lehrveranstaltungen
 
-Prüfungen
+###### Art. 98 Weitere Teilnehmende an Lehrveranstaltungen
 
-Prüfungen an der Universität kann absolvieren, wer immatrikuliert ist oder aufgrund einer Vereinbarung mit einer anderen Bildungsstätte zum Studium an der
-Universität St.Gallen zugelassen ist.*
-1
+<sup>1</sup> Weitere Teilnehmende an Lehrveranstaltungen sind:
 
-Die Zulassung zu Prüfungen kann abhängig gemacht werden von:
-a) der Dauer des Studiums;
-b) der Teilnahme an Übungen und Seminaren;
-c) dem Bestehen früherer Prüfungen;
-d) dem Besuch eines Praktikums;
-e) der Belegung einer bestimmten Anzahl Semester an der Universität St.Gallen;
-f) der Bezahlung der Prüfungsgebühren.
-2
+- a) immatrikulierte Gaststudierende;
+- b) Gasthörende;
+- c) immatrikulierte Weiterbildungsstudierende;
+- d) weitere Teilnehmende an Lehrveranstaltungen der Weiterbildung.
 
-3
+# (5.) V. Institute, Institute mit besonderem Auftrag oder gesamtuniversitären Aufgaben und Zentren
 
-Die Prüfungsvorschriften regeln die Einzelheiten.
+## (5.1.) 1. Institute
 
-Art. 76
+### (5.1.1.) a) Allgemeine Bestimmung
 
-Anrechnung auswärtiger Studien und Prüfungen
+###### Art. 99 Autonomie
 
-Der Besuch von Lehrveranstaltungen und die Absolvierung von Prüfungen anderer Hochschulen oder vergleichbarer Institutionen werden angerechnet, wenn
-gleichwertige Voraussetzungen erfüllt sind.
-1
+<sup>1</sup> Institute sind im Rahmen der Vorgaben der Universität in Lehre, Forschung, Weiterbildung, der Erbringung von Dienstleistungen und in der Mittelverwendung frei.
 
-Studienordnungen und Prüfungsordnungen regeln die Einzelheiten. Der Senatsausschuss erlässt Richtlinien.
-2
+###### Art. 100 Finanzen
 
-Art. 77
+<sup>1</sup> Institute werden nach kaufmännischen Grundsätzen langfristig selbsttragend geführt.
 
-Verfügungen in Studien- und Prüfungsangelegenheiten
+<sup>2</sup> Der Universitätsrat kann Beiträge sprechen und diese mit Auflagen verbinden.
 
-Die Studiensekretärin oder der Studiensekretär verfügt in Angelegenheiten der
-Studien- und Prüfungsadministration, die Rektorin oder der Rektor in den ihr
-oder ihm zugewiesenen Fällen.
-1
+###### Art. 101 Rechnungslegung
 
-Prüfungsergebnisse werden vom die Prüfung durchführenden Mitglied des Lehrkörpers festgesetzt und von der Studiensekretärin oder vom Studiensekretär eröffnet. Die formelle Eröffnung ist im Rekursfall Anfechtungsobjekt.
-2
+<sup>1</sup> Institute führen grundsätzlich als Teil der Jahresrechnung der Universität eigene Rechnungen nach den für die Universität geltenden Vorgaben.
 
-Disziplinarische Entscheidungen an schriftlichen Prüfungen trifft die Studiensekretärin oder der Studiensekretär, an mündlichen Prüfungen das die Prüfung
-durchführende Mitglied des Lehrkörpers.
-3
+<sup>2</sup> Rechnungsjahr ist das Kalenderjahr.
 
-23
+###### Art. 102 Zeichnungsbefugnis und Verträge von gesamtuniversitärer Bedeutung
 
-217.15
-E. Teilnehmende an Lehrveranstaltungen
-Art. 78
+<sup>1</sup> Institute geben sich im Rahmen der Vorgaben der Rektorin oder des Rektors eine Kompetenzordnung.
 
-(3.5.)
+<sup>2</sup> Verträge von gesamtuniversitärer Bedeutung der Institute bedürfen im Rahmen der Vorgaben der Universität der vorgängigen Prüfung und Freigabe durch die zuständigen Stellen.
 
-Hospitierende
+###### Art. 103 Aufsicht und Weisungsbefugnis
 
-Der Studiensekretär kann nicht immatrikulierte Teilnehmende an einzelne nichtöffentliche Lehrveranstaltungen als Hospitanten zulassen, soweit sie über die nötige Vorbildung verfügen.
-1
+<sup>1</sup> Institute unterstehen nach Art. 26 Abs. 2 Bst. f UG der Aufsicht der Rektorin oder des Rektors. Sie oder er:
 
-2
+- a) führt den regelmässigen Austausch mit den Instituten;
+- b) genehmigt:
+  -  die Jahresrechnung;
+  -  die Institutsleitendenzulagen;
+  -  die Kompetenzordnung der Institute;
+- c) nimmt das Budget zur Kenntnis;
+- d) kann den Instituten zur Wahrnehmung der Aufsicht einzeln oder gesamthaft in den Bereichen Organisation, Geschäftsführung und Betrieb Richtlinien oder Weisungen erteilen, soweit dies für die Zweckerfüllung und für die effiziente und effektive Gesamtführung der Universität erforderlich ist;
+- e) kontrolliert die Erfüllung zentraler Vorgaben der Universität;
+- f) stellt dem Universitätsrat Antrag im Falle einer Gründung, Auflösung oder Splittung von Instituten;
+- g) kann bei schwerwiegenden Verstössen eine Ersatzverwaltung einsetzen, die vom Universitätsrat zu genehmigen ist. Bei Dringlichkeit erfolgt eine nachträgliche Genehmigung des Universitätsrates;
+- h) trifft weitere im Rahmen der Aufsicht notwendige Massnahmen.
 
-Hospitanten können keine Prüfungen ablegen.
+<sup>2</sup> Die Rektorin oder der Rektor kann die Aufsicht oder das Weisungsrecht ganz oder teilweise an Mitglieder des Rektorates delegieren. Die Aufsicht kann auch den dafür vorgesehenen Stellen übertragen werden.
 
-Art. 79
+### (5.1.2.) b) Institutsleitung (Direktion)
 
-Teilnehmende an Lehrveranstaltungen der Weiterbildung
+###### Art. 104 Wahl und Zusammensetzung
 
-Weiterbildungsveranstaltungen kann besuchen, wer die vom Veranstalter festgesetzten Voraussetzungen erfüllt und das Zulassungsverfahren erfolgreich durchläuft.
-1
+<sup>1</sup> Die Wahl der Mitglieder der Direktion richtet sich nach Art. 20 Abs. 2 Bst. l Ziff. 4 und Art. 24 Abs. 1 Bst. e UG.
 
-2
+<sup>2</sup> Die Direktion besteht aus mehreren Direktorinnen oder Direktoren. Ihr gehören immer wenigstens zwei ordentliche oder assoziierte Professorinnen oder Professoren an. Die Rektorin oder der Rektor entscheidet über begründete Ausnahmen.
 
-Zulassungsbeschränkungen sind aus organisatorischen Gründen möglich.
+<sup>3</sup> Ständige Dozierende können in begründeten Fällen mit Zustimmung der Rektorin oder des Rektors Mitglied der Direktion sein.
 
-Art. 80
+<sup>4</sup> Die Direktion bestimmt aus ihrer Mitte eine geschäftsführende Direktorin oder einen geschäftsführenden Direktor, die oder der das Institut gegenüber der Universität und nach aussen vertritt.
 
-Besucherinnen und Besucher öffentlicher Lehrveranstaltungen
+###### Art. 105 Aufgaben und Kompetenzen
 
-Öffentliche Lehrveranstaltungen stehen jedermann offen, soweit die Zulassung
-nicht aus organisatorischen Gründen beschränkt ist.
-1
+<sup>1</sup> Die Direktion leitet das Institut. Sie:
 
-IV. Organisation
+- a) ist verantwortlich für die Strategie und das Arbeitsprogramm des Instituts;
+- b) führt die laufenden Geschäfte des Instituts;
+- c) erstellt und verantwortet das Budget und die Jahresrechnung des Instituts;
+- d) beantragt dem Senatsausschuss in Absprache mit der Rektorin oder dem Rektor die Wahl der Mitglieder der Direktion.
 
-(4.)
+<sup>2</sup> Weitere Aufgaben und Kompetenzen können in den Institutssatzungen definiert werden.
 
-A. Universitätsrat
+### (5.1.3.) c) Beirat
 
-(4.1.)
+###### Art. 106 Zusammensetzung
 
-Art. 81
+<sup>1</sup> Die Zusammensetzung des Beirates richtet sich nach den Institutssatzungen.
 
-Zusammensetzung und Geschäftsführung
+<sup>2</sup> Als Mitglieder des Beirates sind Persönlichkeiten aus Wirtschaft, Wissenschaft, Politik oder öffentlichen Institutionen wählbar.
 
-Die Zusammensetzung des Universitätsrats ergibt sich aus dem Universitätsgesetz.
-1
+<sup>3</sup> Die Rektorin oder der Rektor wählt auf Vorschlag der Direktion die Mitglieder des Beirates.
 
-2
+###### Art. 107 Aufgaben und Kompetenzen
 
-Der Universitätsrat konstituiert sich selbst.
+<sup>1</sup> Der Beirat dient als fachlich-beratendes Sounding Board der Institute.
 
-Die Geschäfte werden vom Rektorat vorbereitet. An den Sitzungen des Universitätsrats haben Rektorin oder Rektor, Prorektorinnen und Prorektoren, Verwaltungsdirektorin oder Verwaltungsdirektor und Generalsekretärin oder Generalsekretär beratende Stimme.
-3
+<sup>2</sup> Die Institutssatzungen legen den Aufgabenbereich des Beirates fest.
 
-Art. 82
+### (5.1.4.) d) Institutsleitendenkonferenz
 
-Aufgaben und Delegation
+###### Art. 108 Zusammensetzung
 
-Der Universitätsrat erfüllt die ihm durch Gesetz, Statut oder gestützt darauf ergangene Erlasse zugewiesenen Aufgaben.
-1
+<sup>1</sup> Der Institutsleitendenkonferenz gehören an:
 
-24
+- a) die Rektorin oder der Rektor oder ein oder mehrere von ihr oder ihm delegierte Mitglieder des Rektorates;
+- b) je ein Mitglied der Direktion der Institute.
 
-217.15
-Insbesondere:
-a) erlässt er ein Personalreglement, das die Regierung genehmigt, und entscheidet er die ihm zugewiesenen Personalgeschäfte;
-b) erlässt er in Lehre, Forschung und Universitätsbetrieb die grundlegenden
-Vorschriften;
-c) bestimmt er die strategische Ausrichtung der Universität und verabschiedet er
-das Budget und die Universitätsrechnung;
-d) regelt er ausgewählte Fragen allgemeinverbindlich oder im Einzelfall;
-e) erlässt er Vorschriften über die Evaluation von Lehre und Forschung.
-2
+<sup>2</sup> Weitere Mitglieder der Direktionen der Institute können mit beratender Stimme an den Sitzungen der Institutsleitendenkonferenz teilnehmen.
 
-Entscheidet der Universitätsrat in wichtigen Sachgeschäften ohne entsprechenden Antrag, holt er vorgängig die Stellungnahme des Senats oder der Rektorin
-oder des Rektors ein.
-3
+<sup>3</sup> Die Institutsleitendenkonferenz wählt ihre Präsidentin oder ihren Präsidenten für eine Amtsdauer von zwei Jahren.
 
-Der Universitätsrat kann Aufgaben, die nicht durch Gesetz festgelegt sind, an
-andere Organe der Universität delegieren.
-4
+###### Art. 109 Zweck
 
-Art. 83
+<sup>1</sup> Die Institutsleitendenkonferenz dient der Aussprache über gemeinsame Anliegen und insbesondere dem Zweck der Koordination.
 
-Aufsichtspflicht und Antragsrecht
+<sup>2</sup> Sie hat grundsätzlich den Charakter einer Vernehmlassungsinstanz.
 
-Der Universitätsrat hat die Aufsicht über die Universität. Seine Mitglieder nehmen ihre Aufsichtspflicht wahr, unter anderem durch Besuche von Instituten und
-Forschungsstellen, Veranstaltungen und Prüfungen.
-1
+## (5.2.) 2. Institute mit besonderem Auftrag oder gesamtuniversitären Aufgaben
 
-2
+### (5.2.1.) a) School of Medicine
 
-Der Universitätsrat stellt der Regierung Antrag in Universitätsangelegenheiten.
+###### Art. 110 Zuständigkeiten, Organisation und Aufgaben
 
-B. Akademische Organe
-Art. 84
+<sup>1</sup> Zuständigkeiten, Organisation und Aufgaben der School of Medicine richten sich im Rahmen des Universitätsgesetzes und nach diesem Erlass nach der Satzung der School of Medicine.
 
-(4.2.)
+<sup>2</sup> Zwischen der School of Medicine und der Rektorin oder dem Rektor wird jährlich eine Leistungsvereinbarung abgeschlossen. Sie wird dem Universitätsrat zur Kenntnis gebracht.
 
-Aufgaben
+###### Art. 111 Zusammenarbeit
 
-Die Akademischen Organe erfüllen die ihnen durch Gesetz, Statut oder gestützt
-darauf ergangenen Erlasse zugewiesenen Aufgaben.
-1
+<sup>1</sup> Die Zusammenarbeit der Universität mit anderen Hochschulen und dem Kantonsspital St.Gallen wird in Kooperationsvereinbarungen geregelt.
 
-Art. 85
+### (5.2.2.) b) Executive School
 
-Geschäftsreglement
+###### Art. 112 Organisation und Aufgaben
 
-Die Akademischen Organe geben sich ein Geschäftsreglement. Diese werden
-vom Senatsausschuss genehmigt; die Reglemente von Senat, Senatsausschuss und
-Abteilungen genehmigt der Universitätsrat.
-1
+<sup>1</sup> Organisation und Aufgaben der Executive School richten sich im Rahmen dieses Erlasses nach der Satzung der Executive School.
 
-2
+<sup>2</sup> Zwischen der Executive School und der Rektorin oder dem Rektor wird jährlich eine Leistungsvereinbarung abgeschlossen. Sie wird dem Universitätsrat zur Kenntnis gebracht.
 
-Das Geschäftsreglement des Senats gilt subsidiär.
+<sup>3</sup> Die Executive School erbringt Finanzierungsbeiträge an den Gesamthaushalt der Universität.
 
-Besondere Verfahrensbestimmungen dieses Statuts gehen den Vorschriften der
-Geschäftsreglemente vor.
-3
+### (5.2.3.) c) Weitere Institute mit besonderem Auftrag oder gesamtuniversitären Aufgaben
 
-25
+###### Art. 113 Gründung
 
-217.15
-Art. 86
+<sup>1</sup> Der Universitätsrat kann auf Antrag des Senats die Gründung weiterer Institute mit besonderem Auftrag oder gesamtuniversitären Aufgaben beschliessen.
 
-Ausschluss und Suspendierung
+## (5.3.) 3. Zentren
 
-Die Zugehörigkeit zu einem Akademischen Organ kann durch die wählende oder
-genehmigende Instanz verweigert oder widerrufen werden, wenn gegen den
-Betroffenen eine Disziplinarmassnahme verfügt wurde.
-1
+###### Art. 114 Grundsatz
 
-Die Rektorin oder der Rektor kann einen Angehörigen eines Akademischen Organs, gegen den ein Disziplinarverfahren läuft, für die Dauer dieses Verfahrens
-von der Amtsausübung suspendieren.
-2
+<sup>1</sup> Die Universität kann Zentren zur institutsübergreifenden Zusammenarbeit an bestimmten Themen einrichten.
 
-1. Senat
-Art. 87
+<sup>2</sup> Der Senatsausschuss erlässt Vorschriften zu Zentren.
 
-(4.2.1.)
+# (6.) VI. Kommissionen
 
-Zusammensetzung und Einberufung
+## (6.1.) 1. Allgemeine Bestimmungen
 
-Dem Senat gehören an:
-a) die Ordentlichen Professorinnen und Ordentlichen Professoren;
-b) jeweils die Präsidentin oder der Präsident und je sieben weitere Angehörige
-von Mittelbau und Studentenschaft. Erhöht sich die Zahl der Ordentlichen
-Professorinnen und Ordentlichen Professoren um jeweils 10 Prozent, so steht
-dem Mittelbau und der Studentenschaft je ein zusätzlicher Sitz zu.
-1
+###### Art. 115 Akademische Kommissionen
 
-Die Rektorin oder der Rektor oder bei Verhinderung eine von ihr oder ihm bezeichnete Prorektorin oder ein Prorektor führt den Vorsitz, die Generalsekretärin
-oder der Generalsekretär das Sekretariat. Verwaltungsdirektorin oder Verwaltungsdirektor und Generalsekretärin oder Generalsekretär haben beratende
-Stimme.
-2
+<sup>1</sup> Akademische Kommissionen der Universität sind insbesondere:
 
-Der Senat wird einberufen:
-a) von der Rektorin oder vom Rektor;
-b) auf Antrag von wenigstens sechs Mitgliedern.
-3
+- a) die Berufungskommissionen;
+- b) die Tenure & Promotion Kommission;
+- c) die Weiterbildungskommission;
+- d) die Forschungskommission;
+- e) die Ethikkommission;
+- f) die Kommission für den Darlehens- und Stipendienfonds.
 
-Art. 88
+<sup>2</sup> Die akademischen Kommissionen nehmen Aufgaben wahr, die ihnen nach Universitätsgesetz, nach diesem Erlass oder durch sie betreffende Erlasse zugewiesen werden.
 
-Aufgaben
+<sup>3</sup> Der Senatsausschuss kann weitere akademische Kommissionen von gesamtuniversitärer Bedeutung einsetzen. Er legt Organisation und Aufgaben dieser Kommissionen fest.
 
-Der Senat:
-a) beschliesst und stellt Anträge an den Universitätsrat in den in Gesetz oder Statut vorgesehenen Fällen. Er kann im Bereich Lehre und Forschung dem Universitätsrat weitere Angelegenheiten zum Entscheid vorlegen und nimmt Stellung zu dessen Geschäften, wenn er dazu aufgefordert ist;
-b) überweist dem Universitätsrat die Wahlvorschläge der Berufungskommission,
-die nicht mit mehr als zwei Dritteln der Stimmen abgelehnt worden sind;
-c) verleiht den Teilnehmenden an Lehrveranstaltungen die akademischen Grade
-sowie auf begründeten Antrag eines seiner Mitglieder oder der Abteilungsversammlung hin den Grad einer Ehrendoktorin oder eines Ehrendoktors und
-den Titel einer Ehrensenatorin oder eines Ehrensenators;
-d) beschliesst über die Habilitation;
-1
+###### Art. 116 Weitere Kommissionen
 
-26
+<sup>1</sup> Weitere Kommissionen der Universität sind insbesondere:
 
-217.15
-e)
+- a) die Personalkommission;[^9]
+- b) die Kommission für Gleichstellung, Diversität und Inklusion;
+- c) die Kommission für Nebenbeschäftigungen;
+- d) die Kommission für Qualitätsentwicklung;
+- e) die Kunstkommission.
 
-verleiht vorbehältlich der Zuständigkeit des Universitätsrates die Titel an die
-Mitglieder des Lehrkörpers;
-f) bestellt die Akademischen Kommissionen. Die Wahl der Vertreterinnen und
-Vertreter von Mittelbau und Studentenschaft durch die Körperschaft bleibt
-vorbehalten;
-g) kann Kommissionen von gesamtuniversitärer Bedeutung einsetzen;
-h) erlässt die Studienvorschriften und Studienpläne;
-i) kann Reglemente in den im Universitätsstatut vorgesehenen Fällen erlassen.
-Der Universitätsrat kann den Senat mit der Wahrnehmung weiterer Aufgaben
-beauftragen.
-2
+<sup>2</sup> Die weiteren Kommissionen von gesamtuniversitärer Bedeutung nehmen Aufgaben wahr, die ihnen nach Universitätsgesetz, nach diesem Erlass oder durch sie betreffende Erlasse zugewiesen werden.
 
-Art. 89
-1
+<sup>3</sup> Der Senatsausschuss kann weitere Kommissionen von gesamtuniversitärer Bedeutung einsetzen. Er legt Organisation und Aufgaben dieser Kommissionen fest.
 
-Aufsicht
+###### Art. 117 Amtsdauer
 
-Der Senat hat die Aufsicht über Lehre und Forschung an der Universität.
+<sup>1</sup> Die Amtsdauer der gewählten Mitglieder der akademischen und weiteren Kommissionen beträgt zwei Jahre. Sie beginnt am 1. August.
 
-Art. 90
+<sup>2</sup> Abweichende Regelungen zu Abs. 1 dieser Bestimmung sind vorbehalten.
 
-Abstimmungen
-a) Geheime Durchführung
+<sup>3</sup> Für die Mitglieder der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden, der Gruppierung der Studierenden und Doktorierenden sowie der Gruppierung des akademisch-wissenschaftlichen und des administrativ-technischen Personals kann in den Vorschriften der einzelnen Kommissionen eine verkürzte Amtsdauer vorgesehen werden.
 
-Wenigstens sechs Senatsmitglieder können für bestimmte Geschäfte die Durchführung einer geheimen Abstimmung verlangen.
-1
+<sup>4</sup> Die Wiederwahl ist zulässig.
 
-Der Senat stimmt über den Antrag auf Wahl von Rektorin oder Rektor und Prorektorinnen und Prorektoren sowie über die Verleihung des Doktorgrades ehrenhalber und die Ernennung zur Ehrensenatorin oder zum Ehrensenator in jedem
-Fall geheim ab.
-2
+## (6.2.) 2. Akademische Kommissionen
 
-Art. 91
+### (6.2.1.) a) Berufungskommissionen
 
-b) Besondere Vorschriften
+###### Art. 118 Zusammensetzung und Aufgaben
 
-Der Senat beschliesst den Antrag zur Wahl von Rektorin oder Rektor und Prorektorinnen und Prorektoren mit der Mehrheit der gültigen Stimmen. Im zweiten
-Durchgang kann nur noch für die drei, im dritten Durchgang nur noch für die
-zwei Kandidaten gestimmt werden, die im vorangegangenen am meisten Stimmen
-erhalten haben. Im dritten Durchgang obsiegt die Kandidatin oder der Kandidat
-mit den meisten Stimmen.
-1
+<sup>1</sup> Die Zusammensetzung der Berufungskommissionen richtet sich nach dem Personalreglement.
 
-2. Senatsausschuss
-Art. 92
+<sup>2</sup> Die Berufungskommissionen bereiten im Rahmen der Vorschriften nach diesem Erlass und dem Personalreglement die Wahl durch Berufung oder Beförderung der Dozierenden vor und stellen entsprechenden Antrag.
 
-(4.2.2.)
+### (6.2.2.) b) Tenure & Promotion Kommission
 
-Zusammensetzung und Einberufung
+###### Art. 119 Zusammensetzung, Aufgaben und Kompetenzen
 
-Dem Senatsausschuss gehören an:
-a) die Rektorin oder der Rektor als Vorsitzende oder Vorsitzender;
-b) die Prorektorinnen und die Prorektoren;
-c) die Abteilungsvorstehenden;
-cbis)* die Leiterin oder der Leiter der School of Medicine;
-1
+<sup>1</sup> Zusammensetzung, Aufgaben und Kompetenzen der Tenure & Promotion Kommission richten sich nach dem Personalreglement.
 
-27
+### (6.2.3.) c) Weiterbildungskommission
 
-217.15
-d) die Verwaltungsdirektorin oder der Verwaltungsdirektor;
-e) die Präsidentinnen oder Präsidenten des Mittelbaus und der Studentenschaft.
-Der Senatsausschuss kann weitere Angehörige der Universität mit beratender
-Stimme beiziehen.
-2
+###### Art. 120 Wahl und Zusammensetzung
 
-Ist die Präsidentin oder der Präsident von Mittelbau oder Studentenschaft oder
-eine Abteilungsvorstehende oder ein Abteilungsvorstehender verhindert, tritt die
-gewählte Vertreterin oder der gewählte Vertreter an dessen Stelle. Die Rektorin
-oder der Rektor ist rechtzeitig zu orientieren.
-3
+<sup>1</sup> Die Wahl der Mitglieder der Weiterbildungskommission richtet sich nach Art. 20 Abs. 2 Bst. g Ziff. 7 UG.
 
-Art. 93
+<sup>2</sup> Der Weiterbildungskommission gehören an:
 
-Aufgaben
+- a) die zuständige Prorektorin oder der zuständige Prorektor als Präsidentin oder Präsident;
+- b) die akademische Direktorin oder der akademische Direktor der Executive School;
+- c) ein weiteres Mitglied aus der Direktion der Executive School;
+- d) zwei Vertretungen aus dem Kreis der Direktorinnen und Direktoren als Vertretung der Institute;
+- e) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- f) eine externe Vertretung, die sich im Bereich der Weiterbildung engagiert;
+- g) zwei bis drei externe Vertretungen aus der Wirtschaft.
 
-Der Senatsausschuss:
-a) unterstützt die Rektorin oder den Rektor bei der Vorbereitung von Geschäften von gesamtuniversitärer Bedeutung;
-b) bereitet zuhanden des Senats oder des Universitätsrats allgemeinverbindliche
-Vorschriften, insbesondere die Lehre betreffend, vor;
-c) erlässt weitere den Studien- und Prüfungsbetrieb betreffende allgemeinverbindliche Regeln;
-d) erlässt Reglemente, soweit diese nicht nach Gesetz, Statut oder gestützt auf
-darauf ergangenen Erlasse in der Kompetenz eines anderen Organs liegen;
-e) beantragt dem Universitätsrat die Festsetzung von Gebühren;
-f) genehmigt den Plan der öffentlichen Lehrveranstaltungen und erteilt die
-Lehraufträge dazu;
-g) entscheidet über die Entziehung akademischer Grade und Titel der Mitglieder
-des Lehrkörpers, unter Vorbehalt der Zuständigkeit des Universitätsrates.
-1
+<sup>3</sup> Die Gruppierung nach Abs. 2 Bst. e dieser Bestimmung schlägt ihre Vertretung vor.
 
-Der Senatsausschuss erfüllt im Übrigen die Aufgaben, die nicht in den Verantwortungsbereich eines anderen Organs fallen.
-2
+<sup>4</sup> Die Präsidentin oder der Präsident kann mit Zustimmung der Rektorin oder des Rektors weitere Personen mit beratender Stimme beiziehen.
 
-3. Rektor
-Art. 94
-1
+###### Art. 121 Aufgaben und Kompetenzen
 
-(4.2.3.)
+<sup>1</sup> Die Weiterbildungskommission:
 
-Rektorin oder Rektor
-a) Aufgaben
+- a) unterbreitet dem Senatsausschuss den Vorschlag für die Grundsätze der Weiterbildung;
+- b) unterbreitet dem Senatsausschuss den Vorschlag für die Weiterbildungsstrategie;
+- c) stellt dem Senatsausschuss Antrag in Weiterbildungsangelegenheiten;
+- d) koordiniert gestützt auf die Grundsätze der Weiterbildung die Weiterbildungstätigkeit auf gesamtuniversitärer Ebene;
+- e) legt einen einheitlichen Qualitätsmanagementprozess (Qualitätssicherung und -entwicklung) für die Weiterbildung fest;
+- f) definiert die Zuständigkeitsbereiche der Executive School und der Institute im Bereich der Weiterbildung in ihren jeweiligen Kompetenzbereichen;
+- g) fördert und lanciert neue Initiativen;
+- h) löst Konflikte im Bereich der Weiterbildung.
 
-Die Rektorin oder der Rektor leitet die Universität.
+<sup>2</sup> Die Grundsätze der Weiterbildung regeln Einzelheiten.
 
-Insbesondere:
-a) hat sie oder er den Vorsitz in Senat und Senatsausschuss;
-b) vertritt sie oder er den Senat wie die übrigen Akademischen Organe und Institutionen der Universität im Universitätsrat;
-2
+### (6.2.4.) d) Forschungskommission
 
-28
+###### Art. 122 Wahl und Zusammensetzung
 
-217.15
-c)
+<sup>1</sup> Der Forschungskommission gehören an:
 
-bereitet sie oder er die Geschäfte des Universitätsrates vor und kann diesem
-unter Vorbehalt der Zuständigkeit des Senats Angelegenheiten zum Entscheid
-vorlegen. Sie oder er nimmt zu Geschäften des Universitätsrates auf entsprechende Aufforderung hin Stellung;
-d) wirkt sie oder er mit bei der Erstellung des Leistungsauftrags des Kantons an
-die Universität;
-e) vollzieht sie oder er Beschlüsse des Universitätsrates, des Senats und des Senatsausschusses, soweit diese Aufgabe nicht anderen Organen übertragen ist;
-f) orientiert sie oder er Universitätsrat, Senat und Senatsausschuss über wichtige
-Belange der Universität; er informiert die Angehörigen der Universität;
-g) erarbeitet und überprüft sie oder er periodisch, unter Einbezugnahme des Senats, die Vision und das Leitbild der Universität zuhanden des Universitätsrates, betreibt gestützt darauf die mehrjährige Aufgaben- und Finanzplanung,
-bereitet den Voranschlag vor und verfasst den Rechenschaftsbericht zuhanden
-des Universitätsrates;
-h) verabschiedet sie oder er die mittelfristige Aufgaben- und Finanzplanung der
-Abteilungen und schliesst mit diesen eine periodische Zielvereinbarung ab;
-i) vertritt sie oder er die Universität nach aussen und koordiniert das Auftreten
-in der Öffentlichkeit;
-j) fördert sie oder er die Zusammenarbeit mit anderen Universitäten im In- und
-Ausland;
-k) erlässt sie oder er vorbehältlich der Genehmigung durch den Universitätsrat
-den Stellenplan der Universität und stellt Antrag in Personalgeschäften, soweit sie oder er nicht selbst abschliessend zuständig ist;
-l) nimmt sie oder er Schenkungen an, soweit damit Bedingungen und Auflagen
-von akademischer Bedeutung verbunden sind, konsultiert sie oder er vorgängig den Senatsausschuss. Vorbehalten ist die Zustimmung des Universitätsrates, wenn die Schenkungen mit erheblichen Bedingungen und Auflagen verbunden sind;
-m) übt sie oder er das Hausrecht aus.
-Die Rektorin oder der Rektor kann bestimmte Bereiche der ihr oder ihm in diesem Statut zugewiesenen Aufgaben an Mitarbeitende der Universitätsverwaltung
-delegieren und Dozierende zur Erfüllung von Aufgaben beiziehen.
-3
+- a) eine ordentliche oder assoziierte Professorin oder ein ordentlicher oder assoziierter Professor als Präsidentin oder Präsident;
+- b) die zuständige Prorektorin oder der zuständige Prorektor;
+- c) eine ordentliche oder assoziierte Professorin oder ein ordentlicher oder assoziierter Professor je Abteilung;
+- d) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- e) eine Vertretung der Gruppierung der Studierenden und Doktorierenden, die auf Doktorat-Stufe immatrikuliert ist.
 
-Art. 95
+<sup>2</sup> Für die Mitglieder nach Abs. 1 Bst. c–e dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen gewählt.
 
-b) Aufsicht
+<sup>3</sup> Die Präsidentin oder der Präsident sowie die Mitglieder und deren Ersatzvertretungen nach Abs. 1 Bst. c dieser Bestimmung werden durch den Senatsausschuss gewählt.
 
-Die Rektorin oder der Rektor beaufsichtigt die übrigen Universitätsorgane, soweit der Universitätsrat oder der Senat nicht diese Aufgabe wahrnimmt.
-1
+<sup>4</sup> Die Gruppierungen nach Abs. 1 Bst. d und e dieser Bestimmung wählen ihre Vertretungen und Ersatzvertretungen selbst.
 
-29
+<sup>5</sup> Der Senatsausschuss kann in besonderen Fällen weitere Personen als Mitglieder wählen.
 
-217.15
-Art. 96
+<sup>6</sup> Die Präsidentin oder der Präsident kann mit Zustimmung der Rektorin oder des Rektors weitere Personen mit beratender Stimme beiziehen.
 
-Rektorat
-a) Zusammensetzung
+###### Art. 123 Aufgaben und Kompetenzen
 
-Dem Rektorat gehören an:
-a) die Rektorin oder der Rektor;
-b) die Prorektorinnen und die Prorektoren;
-c) die Verwaltungsdirektorin oder der Verwaltungsdirektor;
-d) die Generalsekretärin oder der Generalsekretär;
-e) die Studiensekretärin oder der Studiensekretär.
-1
+<sup>1</sup> Die Forschungskommission:
 
-Die Rektorin oder der Rektor kann weitere Angehörige der Universität zu den
-Rektoratssitzungen beiziehen.
-2
+- a) nimmt Aufgaben der Forschungsförderung wahr;
+- b) beschliesst und überwacht die Verwendung der von ihr zu vergebenden Forschungsmittel der Universität;
+- c) berät die Organe der Universität in Fragen der Forschung.
 
-Der Universitätsrat bestimmt die Zahl der Prorektorinnen und Prorektoren. Die
-Rektorin oder der Rektor bestimmt ihre oder seine Stellvertretung aus ihrem
-Kreis.
-3
+<sup>2</sup> Die Vorschriften zur Forschungskommission regeln Einzelheiten.
 
-Art. 97
+### (6.2.5.) e) Ethikkommission
 
-b) Aufgaben
+###### Art. 124 Wahl und Zusammensetzung
 
-Das Rektorat unterstützt und berät die Rektorin oder den Rektor bei der Erfüllung ihrer oder seiner Aufgaben.
-1
+<sup>1</sup> Der Ethikkommission gehören an:
 
-4. Abteilungen
-Art. 98
+- a) wenigstens fünf ordentliche oder assoziierte Professorinnen oder Professoren, davon eine oder einer als Präsidentin oder Präsident;
+- b) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- c) ein Mitglied, das weder an der Universität tätig noch immatrikuliert ist.
 
-(4.2.4.)
+<sup>2</sup> Für die Mitglieder nach Abs. 1 Bst. a und b dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen bestimmt.
 
-Stellung
+<sup>3</sup> Die Präsidentin oder der Präsident sowie die Mitglieder und deren Ersatzvertretungen nach Abs. 1 Bst. a und Abs. 2 dieser Bestimmung und das Mitglied nach Abs. 1 Bst. c dieser Bestimmung werden durch den Senatsausschuss gewählt.
 
-Abteilungen sind selbständige Einheiten der Universität ohne eigene Rechtspersönlichkeit.
-1
+<sup>4</sup> Die Gruppierung nach Abs. 1 Bst. b dieser Bestimmung wählt ihre Vertretung und Ersatzvertretung selbst.
 
-2
+<sup>5</sup> Bei der Zusammensetzung der Ethikkommission wird darauf geachtet, dass rechtswissenschaftliche und ethische Expertisen vorhanden sind.
 
-Sie wirken mit bei ihrer mittelfristigen Aufgaben- und Finanzplanung.
+<sup>6</sup> Die Präsidentin oder der Präsident kann mit Zustimmung der Rektorin oder des Rektors weitere Personen mit beratender Stimme beiziehen.
 
-Sie organisieren sich selbst im Rahmen der Bestimmungen von Gesetz und Statut
-und gestützt darauf ergangener Erlasse.
-3
+###### Art. 125 Aufgaben und Kompetenzen
 
-Art. 99
+<sup>1</sup> Die Ethikkommission berät Wissenschaftlerinnen und Wissenschaftler der Universität.
 
-Grundauftrag und Zielvereinbarung
+<sup>2</sup> Die Vorschriften zur Ethikkommission regeln Einzelheiten.
 
-Die Abteilungen erfüllen einen vom Universitätsrat genehmigten Grundauftrag
-in Lehre, Forschung und Weiterbildung in ihrem Fachgebiet.
-1
+### (6.2.6.) f) Kommission für den Darlehens- und Stipendienfonds
 
-Der Grundauftrag wird periodisch in einer Zielvereinbarung der Rektorin oder
-des Rektors mit der Abteilung konkretisiert. Die mittelfristige Aufgaben- und Finanzplanung der Abteilung ist dabei zu berücksichtigen. Die Zielvereinbarung
-kann zur Erfüllung bestimmter Aufgaben ein Budget vorsehen, über das die Abteilung verfügen kann. Im Übrigen findet Art. 11 Abs. 2 entsprechend Anwendung.
-2
+###### Art. 126 Wahl und Zusammensetzung
 
-3
+<sup>1</sup> Der Kommission für den Darlehens- und Stipendienfonds gehören an:
 
-Der Universitätsrat nimmt die Zielvereinbarungen zur Kenntnis.
+- a) zwei bis drei Mitglieder der Dozierenden nach Art. 64 Abs. 1 Bst. a dieses Erlasses;
+- b) ein bis zwei Mitglieder der Gruppierung der Studierenden und Doktorierenden;
+- c) die Studiensekretärin oder der Studiensekretär.
 
-30
+<sup>2</sup> Für die Mitglieder nach Abs. 1 Bst. a und b dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen bestimmt.
 
-217.15
-Die Abteilungen erstatten der Rektorin oder dem Rektor periodisch Bericht über
-die Erfüllung der Zielvereinbarung und über die Verwendung des eigenen Budgets.
-4
+<sup>3</sup> Die Präsidentin oder der Präsident sowie die Mitglieder nach Abs. 1 Bst. a dieser Bestimmung und deren Ersatzvertretungen werden durch den Senatsausschuss gewählt.
 
-Art. 100
+<sup>4</sup> Die Gruppierung nach Abs. 1 Bst. b dieser Bestimmung wählt ihre Vertretung und Ersatzvertretung selbst.
 
-Profilbereiche
+###### Art. 127 Aufgaben und Kompetenzen
 
-In der Leistungsvereinbarung der Abteilungen mit der Rektorin oder dem Rektor
-werden die Bereiche festgesetzt, die der besonderen Profilbildung der Abteilung
-dienen. Der Senatsausschuss genehmigt die Leistungsvereinbarungen.
-1
+<sup>1</sup> Die Kommission für den Darlehens- und Stipendienfonds entscheidet über:
 
-Die Leistungsvereinbarung wird auf bestimmte
-Art. 11 Abs. 2 findet sinngemässe Anwendung.
-2
+- a) Leistungen aus den Darlehens- und Stipendienfonds sowie weiteren zweckgebundenen Fonds;
+- b) Erstreckung der Rückzahlungsfristen;
+- c) Erlass von Zinsen;
+- d) Abschreibung von Darlehen.
 
-Dauer
+<sup>2</sup> Die Vorschriften zum Darlehens- und Stipendienfonds regeln Einzelheiten.
 
-abgeschlossen.
+## (6.3.) 3. Weitere Kommissionen
 
-Die Abteilungen erstatten der Rektorin oder dem Rektor jährlich Bericht über die
-Erfüllung der Leistungsvereinbarung und die Verwendung der Mittel.
-3
+### (6.3.1.) a) Personalkommission
 
-Art. 101
-1
+###### Art. 128 Zusammensetzung[^10]
 
-Zugehörigkeit
+<sup>1</sup> Die Zusammensetzung der Personalkommission richtet sich nach dem Personalreglement.
 
-Die Mitglieder des Lehrkörpers gehören einer Abteilung an.
+###### Art. 129 Aufgaben und Kompetenzen[^11]
 
-Sie können zur Wahrnehmung bestimmter Aufgaben auch einer weiteren Abteilung angehören.
-2
+<sup>1</sup> Die Personalkommission vertritt die Anliegen und Interessen der Gesamtheit der Mitarbeiterinnen und Mitarbeiter der Universität innerhalb der Universität.
 
-Art. 102
+<sup>2</sup> Sie wird bei Entscheidungen und Erlassen, die Anliegen und Interessen der Gesamtheit der Mitarbeiterinnen und Mitarbeiter betrifft, angehört. Sie kann dazu Anträge an die Rektorin oder den Rektor stellen.
 
-Gliederung
+<sup>3</sup> Das Personalreglement regelt Einzelheiten.
 
-Organe der Abteilungen sind:
-a) Abteilungsvorstehende oder Abteilungsvorstehender (Dean);
-b) Abteilungsversammlung.
-1
+### (6.3.2.) b) Kommission für Gleichstellung, Diversität und Inklusion
 
-2
+###### Art. 130 Wahl und Zusammensetzung
 
-Die Abteilungen können einen Ausschuss als Organ vorsehen.
+<sup>1</sup> Der Kommission für Gleichstellung, Diversität und Inklusion gehören an:
 
-Art. 103
-1
+- a) eine ordentliche oder assoziierte Professorin oder ein ordentlicher oder assoziierter Professor je Abteilung;
+- b) zwei Vertretungen der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- c) zwei Vertretungen der Gruppierung der Studierenden und Doktorierenden;
+- d) zwei Vertretungen der Gruppierung des akademisch-wissenschaftlichen und des administrativ-technischen Personals.
 
-Abteilungsvorstehende oder Abteilungsvorstehender
+<sup>2</sup> Für die Mitglieder nach Abs. 1 dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen bestimmt.
 
-Die Abteilungsvorstehende oder der Abteilungsvorstehende leitet die Abteilung.
+<sup>3</sup> Die Präsidentin oder der Präsident sowie die Mitglieder nach Abs. 1 Bst. a dieser Bestimmung und deren Ersatzvertretungen werden durch den Senatsausschuss gewählt.
 
-Insbesondere:
-a) verantwortet sie oder er die Erarbeitung, Umsetzung und Erfüllung der Zielvereinbarung und der Leistungsvereinbarungen sowie der mittelfristigen Aufgaben- und Finanzplanung der Abteilung;
-b) bestimmt sie oder er im Rahmen der Abteilungsbeschlüsse über die der Abteilung zur Verfügung stehenden Ressourcen und beaufsichtigt deren Verwendung;
-c) trägt sie oder er die Verantwortung für die Personalentwicklung der Abteilung, einschliesslich der Nachwuchsförderung;
-d) koordiniert sie oder er den Lehrbetrieb der Abteilung in sachlicher und personeller Hinsicht;
-e) hat sie oder er den Vorsitz in der Abteilungsversammlung und im Ausschuss;
-2
+<sup>4</sup> Die Gruppierungen nach Abs. 1 Bst. b–d dieser Bestimmung wählen ihre Vertretungen und Ersatzvertretungen selbst.
 
-31
+<sup>5</sup> Die Rektorin oder der Rektor kann aus dem Kreis der Mitglieder nach Abs. 1 Bst. a dieser Bestimmung eine Delegierte oder einen Delegierten für Gleichstellung, Diversität und Inklusion ernennen.
 
-217.15
-f)
+<sup>6</sup> Die Kommission für Gleichstellung, Diversität und Inklusion kann mit Zustimmung der Rektorin oder des Rektors weitere Personen mit beratender Stimme beiziehen.
 
-vertritt sie oder er die Abteilung in den gesamtuniversitären Gremien und
-nach aussen.
+###### Art. 131 Aufgaben und Kompetenzen
 
-Die Abteilungsvorstehende oder der Abteilungsvorstehende besorgt alle Geschäfte der Abteilung, die nicht anderen Organen zugewiesen sind.
-3
+<sup>1</sup> Die Kommission für Gleichstellung, Diversität und Inklusion:
 
-Art. 104
+- a) vertritt die Anliegen der Chancengleichheit innerhalb der Universität;
+- b) setzt sich für Chancengerechtigkeit und die Beseitigung von Diskriminierung ein.
 
-Abteilungsversammlung
-a) Zusammensetzung
+<sup>2</sup> Im Rahmen des universitären Betriebs:
 
-Der Abteilungsversammlung gehören an:
-a) die Ordentlichen Professorinnen und Ordentlichen Professoren der Abteilung;
-abis)* die Assoziierten Professorinnen und Assoziierten Professoren der Abteilung;
-b) eine angemessene Vertretung des Mittelbaus und der Studentenschaft. Die
-Geschäftsordnung der Abteilung legt die Zahl der jeweiligen Vertreterinnen
-und Vertreter fest. Sie entspricht mindestens 10 Prozent der Zahl der Ordentlichen Professorinnen und Ordentlichen Professoren der Abteilung;
-c) weitere Mitglieder, gemäss Geschäftsordnung der Abteilung.
-1
+- a) fördert sie die konkreten Massnahmen zur Chancengleichheit;
+- b) wird sie bei Entscheidungen und Erlassen, die Anliegen der Gleichstellung, Diversität und Inklusion betreffen, angehört;
+- c) kann sie im Rahmen von Abs. 2 Bst. b dieser Bestimmung Anträge an die Rektorin oder den Rektor stellen.
 
-Die Abteilungsversammlung kann weitere Angehörige der Universität mit beratender Stimme beiziehen.
-2
+<sup>3</sup> Die Vorschriften zur Kommission für Gleichstellung, Diversität und Inklusion regeln Einzelheiten.
 
-Art. 105
+### (6.3.3.) c) Kommission für Nebenbeschäftigungen
 
-b) Aufgaben
+###### Art. 132 Zusammensetzung, Aufgaben und Kompetenzen
 
-Die Abteilungsversammlung:
-a) beschliesst, im Rahmen der Vorgaben der Universität, die Aufgaben- und Finanzplanung und die Profilbereiche sowie die Zielvereinbarung und die Leistungsvereinbarungen;
-b) regelt die Verwendung der ihr zur Verfügung stehenden Mittel;
-c) wählt die Abteilungsvorstehende oder den Abteilungsvorstehenden und deren
-Stellvertreterin oder dessen Stellvertreter aus dem Kreis der Ordentlichen
-Professorinnen und Ordentlichen Professoren der Universität; der Senat genehmigt die Wahl;
-d) stellt für die Abteilung Anträge an den Senat;
-e) überweist dem Senat die Wahlvorschläge der Berufungskommissionen, die
-nicht mit mehr als zwei Dritteln der Stimmen abgelehnt worden sind;
-f) behandelt die Personalgeschäfte der Abteilung;
-g) führt das Habilitationsverfahren nach der Habilitationsordnung durch und
-stellt dem Senat Antrag;
-h) bestimmt die Lehrprogramme;
-i) nimmt eine Gesamtevaluation der Forschungsleistung vor;
-j) behandelt allgemeine Fragen der Abteilung.
-1
+<sup>1</sup> Der Universitätsrat ernennt eine Kommission für Nebenbeschäftigungen. Diese ist zuständig für die Bewilligung von Nebenbeschäftigungen von Dozierenden, soweit nicht der Universitätsrat zuständig ist.
 
-32
+<sup>2</sup> Zusammensetzung, Aufgaben und Kompetenzen der Kommission für Nebenbeschäftigungen richten sich nach dem Personalreglement.
 
-217.15
-Art. 106
+### (6.3.4.) d) Kommission für Qualitätsentwicklung
 
-Geschäftsordnung
+###### Art. 133 Wahl und Zusammensetzung
 
-Die Abteilung erlässt eine Geschäftsordnung zur näheren Regelung der Organisation. Die Geschäftsordnung kann die Schaffung von Departementen vorsehen.
-1
+<sup>1</sup> Der Kommission für Qualitätsentwicklung gehören an:
 
-2
+- a) die oder der Delegierte für Qualitätsentwicklung sowie weitere von der Rektorin oder dem Rektor bestimmte Delegierte;
+- b) die Leitung der Servicestelle Qualitätsentwicklung;
+- c) je eine Vertretung aus den Prorektoraten;
+- d) eine Abteilungsvorsteherin oder ein Abteilungsvorsteher als Vertretung der Abteilungen;
+- e) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- f) eine Vertretung der Gruppierung der Studierenden und Doktorierenden;
+- g) eine Vertretung der Gruppierung des akademisch-wissenschaftlichen und des administrativ-technischen Personals.
 
-Der Universitätsrat genehmigt die Geschäftsordnung auf Antrag des Senats.
+<sup>2</sup> Für die Mitglieder nach Abs. 1 Bst. c–g dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen bestimmt.
 
-Art. 107
-1
+<sup>3</sup> Die Mitglieder nach Abs. 1 Bst. c und d dieser Bestimmung und deren Ersatzvertretungen werden durch den Senatsausschuss gewählt.
 
-Programme
+<sup>4</sup> Die Gruppierungen nach Abs. 1 Bst. e–g dieser Bestimmung wählen ihre Vertretung und Ersatzvertretung selbst.
 
-Die Studienschwerpunkte und Programme sind einer Abteilung zugeordnet.
+<sup>5</sup> Die oder der Delegierte für Qualitätsentwicklung sowie die Leitung der Servicestelle für Qualitätsentwicklung haben den Vorsitz.
 
-Wahl und Kompetenzen der Programmverantwortlichen werden von der Abteilung in der Geschäftsordnung festgelegt. Es können Programmkommissionen vorgesehen werden.
-2
+<sup>6</sup> Die Kommission für Qualitätsentwicklung kann mit Zustimmung der Rektorin oder des Rektors weitere Personen mit beratender Stimme beiziehen.
 
-Ist in der Geschäftsordnung nichts festgelegt oder wird keine Programmverantwortliche oder kein Programmverantwortlicher gewählt, amtet der Abteilungsvorstand als Programmverantwortlicher.
-3
+###### Art. 134 Aufgaben und Kompetenzen
 
-5. Akademische Kommissionen
-Art. 108
+<sup>1</sup> Die Kommission für Qualitätsentwicklung:
 
-(4.2.5.)
+- a) berät die Delegierte oder den Delegierten für Qualitätsentwicklung sowie die Leitung der Servicestelle Qualitätsentwicklung in strategischen Fragen;
+- b) unterstützt und stellt aktiv den internen Dialog zum Umgang mit Rückmeldungen, insbesondere aus Akkreditierungsverfahren, Evaluationen, Reviews und Audits, sicher;
+- c) dient als Schnittstelle zur Sicherstellung der Vernetzung, des gemeinsamen Verständnisses und der Kommunikation von Qualitätssicherung und -entwicklung an der Universität;
+- d) richtet ihre Arbeit an der kontinuierlichen Verbesserung aus.
 
-Grundsatz
+<sup>2</sup> Die Vorschriften zur Kommission für Qualitätsentwicklung regeln Einzelheiten.
 
-Akademische Kommissionen wie Berufungskommissionen, Programmkommissionen, Weiterbildungskommission, Forschungskommission und Kommission für
-die Gleichstellung von Frauen und Männern nehmen Aufgaben wahr, die ihnen
-durch Gesetz, Statut oder ergangene Erlasse zugewiesen sind.
-1
+### (6.3.5.) e) Kunstkommission
 
-Art. 109
+###### Art. 135 Wahl und Zusammensetzung
 
-Kommission für Gleichstellung
-a) Aufgaben*
+<sup>1</sup> Der Kunstkommission gehören an:
 
-Die Kommission für die Gleichstellung von Frauen und Männern vertritt die
-Chancengleichheit an der Universität und nimmt zu Gleichstellungsanliegen Stellung.
-1
+- a) eine ordentliche oder assoziierte Professorin oder ein ordentlicher oder assoziierter Professor als Präsidentin oder Präsident;
+- b) zwei bis drei ordentliche oder assoziierte Professorinnen oder Professoren;
+- c) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- d) eine Vertretung der Gruppierung der Studierenden und Doktorierenden;
+- e) zwei Kunstsachverständige von ausserhalb der Universität;
+- f) die Kantonsbaumeisterin oder der Kantonsbaumeister oder eine von ihr oder von ihm hierzu mandatierte Person;
+- g) die Verwaltungsdirektorin oder der Verwaltungsdirektor.
 
-Im Rahmen des akademischen Betriebs:
-a) berät sie die Angehörigen der Universität in Gleichstellungsfragen und fördert
-konkrete Massnahmen zur Verringerung von Ungleichheit;
-b) ist sie bei Entscheidungen und Erlassen, welche Gleichstellungsanliegen
-betreffen, anzuhören und kann dazu einen Antrag stellen.
-2
+<sup>2</sup> Für die Mitglieder nach Abs. 1 Bst. b–d dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen bestimmt.
 
-Art. 110
+<sup>3</sup> Die Präsidentin oder der Präsident, die Mitglieder nach Abs. 1 Bst. b dieser Bestimmung sowie deren Ersatzvertretungen und die Mitglieder nach Abs. 1 Bst. e dieser Bestimmung werden durch den Senatsausschuss gewählt.
 
-b) Zusammensetzung*
+<sup>4</sup> Die Gruppierungen nach Abs. 1 Bst. c und d dieser Bestimmung wählen ihre Vertretung und Ersatzvertretung selbst.
 
-Der Kommission für Gleichstellung gehören an:
-a)* eine Ordentliche oder Assoziierte Professorin bzw. ein Ordentlicher oder Assoziierter Professor je Abteilung;
-1
+<sup>5</sup> Die Leiterin oder der Leiter des Ressorts Immobilien der Universität gehört der Kunstkommission mit beratender Stimme an.
 
-33
+<sup>6</sup> Die Kunstkommission kann mit Zustimmung der Rektorin oder des Rektors weitere Personen mit beratender Stimme beiziehen.
 
-217.15
-b) je zwei Angehörige von Mittelbau und Studentenschaft.
-2
+###### Art. 136 Aufgaben und Kompetenzen
 
-Den Vorsitz führt in der Regel ein Senatsmitglied.
+<sup>1</sup> Die Kunstkommission nimmt Aufgaben im Bereich des Erwerbs, der Kuration, des Unterhalts, des Schutzes der Kunstwerke und des Zugangs zu den Kunstwerken an der Universität wahr.
 
-Die Kommission für Gleichstellung kann weitere Persönlichkeiten mit beratender Stimme beiziehen.
-3
+<sup>2</sup> Die Vorschriften zur Kunstkommission regeln Einzelheiten.
 
-Art. 111
+# (7.) VII. Teilkörperschaften
 
-Weitere Kommissionen
+###### Art. 137 Mitwirkung in der Selbstverwaltung
 
-Der Senat kann weitere akademische Kommissionen von gesamtuniversitärer Bedeutung einsetzen. Der Senat legt die Zusammensetzung und die Aufgaben dieser
-Kommissionen fest.*
-1
+<sup>1</sup> Die Teilkörperschaften wählen ihre Vertretungen für die akademischen Organe und Kommissionen nach den Vorgaben des Universitätsgesetzes, nach diesem Erlass und nach gestützt darauf ergangenen Erlassen.
 
-Art. 112
+<sup>2</sup> Für die Vertretung in den akademischen Organen werden die entsprechenden Mitgliederkategorien der jeweiligen Gruppierungen angemessen berücksichtigt.
 
-Ombudsstelle
+###### Art. 138 Organisation
 
-1
+<sup>1</sup> Oberstes Organ der Teilkörperschaften ist jeweils die Gesamtheit der Mitglieder.
 
-Der Senat wählt eine Ombudsstelle.
+<sup>2</sup> Die Organisation der Teilkörperschaften richtet sich nach diesem Erlass und den Statuten, die sie sich selbst geben. Der Universitätsrat genehmigt diese auf Antrag der Rektorin oder des Rektors nach Prüfung ihrer Rechtmässigkeit.
 
-2
+<sup>3</sup> Die Teilkörperschaften können gestützt auf ihre Statuten weitere Vorschriften erlassen. Diese bedürfen der Genehmigung durch die Rektorin oder den Rektor.
 
-Er legt im Rahmen dieses Statuts deren Stellung und Aufgaben fest.
+###### Art. 139 Finanzen
 
-6. Rechtspflegeorgane
-Art. 113
+<sup>1</sup> Die Teilkörperschaften können Mitgliederbeiträge zur Erfüllung ihrer Aufgaben erheben. Für die Mitglieder bestehen keine weiteren finanziellen Verpflichtungen.
 
-(4.2.6.)
+<sup>2</sup> Die Höhe der Mitgliederbeiträge bedarf der Genehmigung durch die Rektorin oder den Rektor.
 
-Grundsatz
+###### Art. 140 Rechnungslegung
 
-Organe der Rechtspflege sind die:
-a) Disziplinarkommission;
-b) Rekurskommission.
-1
+<sup>1</sup> Erheben Teilkörperschaften Mitgliederbeiträge, führen sie eigene Rechnungen nach Vorgabe der Universität.
 
-2
+<sup>2</sup> Der Jahresbericht wird der internen Revision zur Prüfung vorgelegt und bedarf der Genehmigung durch die Rektorin oder den Rektor.
 
-Die Rechtspflegeorgane werden nach Gesetz oder Statut bestellt.
+###### Art. 141 Personal
 
-Das Verfahren vor den Rechtspflegeorganen richtet sich nach dem Gesetz über
-die Verwaltungsrechtspflege.7
-3
+<sup>1</sup> Die Statuten der Teilkörperschaften können vorsehen, dass diese Arbeitsverhältnisse abschliessen können.
 
-Art. 114
+<sup>2</sup> Arbeitsverhältnisse werden in Zusammenarbeit mit dem Ressort Personal abgeschlossen.
 
-Disziplinarkommission
-a) Zusammensetzung und Aufgaben
+<sup>3</sup> Diese Arbeitnehmenden sind Angehörige der Universität. Es gelten die Vorschriften für das Personal der Universität.
 
-Der Disziplinarkommission gehören an:
-a) eine Präsidentin oder ein Präsident, die oder der weder zur Universität in einem Dienstverhältnis steht noch immatrikuliert ist;
-b)* zwei Ordentliche Professorinnen oder Ordentliche Professoren und je eine
-Angehörige oder ein Angehöriger des Mittelbaus wie der Studentenschaft als
-Mitglieder;
-c)* wenigstens zwei Ersatzmitglieder, die vom Universitätsrat bestimmt werden.
-Zu den Ersatzmitgliedern gehören je eine Lehrbeauftragte oder ein Lehrbeauftragter und eine immatrikulierte Studentin oder ein immatrikulierter Student der Ausbildung in Humanmedizin.
-1
+###### Art. 142 Zeichnungsbefugnis und Verträge von gesamtuniversitärer Bedeutung
 
-7
+<sup>1</sup> Die Zeichnungsbefugnis der Teilkörperschaften richtet sich nach den Vorgaben der Rektorin oder des Rektors.
 
-34
+<sup>2</sup> Verträge von gesamtuniversitärer Bedeutung der Teilkörperschaften bedürfen im Rahmen der Vorgaben der Universität der vorgängigen Prüfung und Freigabe durch die zuständigen Stellen.
 
-sGS 951.1
+###### Art. 143 Verfahren
 
-217.15
-Die Disziplinarkommission wird vom Universitätsrat gewählt. Sie entscheidet
-stets in ordentlicher Besetzung.
-2
+<sup>1</sup> Die Teilkörperschaften können in ihren Statuten eine Rekursstelle vorsehen.
 
-Die Disziplinarkommission spricht Recht bei schuldhaften Verstössen gegen die
-Ordnung der Universität.
-3
+<sup>2</sup> Entscheide der Rekursstelle können an die verwaltungsrechtliche Kammer der Rekurskommission weitergezogen werden.
 
-Art. 115
+###### Art. 144 Aufsicht und Weisungsbefugnis
 
-b) Einstellung, Fortsetzung und Wiederaufnahme
+<sup>1</sup> Die Teilkörperschaften unterstehen der Aufsicht der Rektorin oder des Rektors.
 
-Das Disziplinarverfahren wird eingestellt, wenn die davon Betroffenen nicht
-mehr Teilnehmende an Lehrveranstaltungen sind oder sich nicht mehr um die Zulassung zur Universität bewerben.
-1
+<sup>2</sup> Die Rektorin oder der Rektor kann die Aufsicht an Mitglieder des Rektorates delegieren.
 
-Das Verfahren wird fortgesetzt und endet mit einem Feststellungsentscheid,
-wenn wichtige öffentliche oder private Interessen dies erfordern.
-2
+<sup>3</sup> Zur Wahrnehmung der Aufsicht kann die Rektorin oder der Rektor den Teilkörperschaften einzeln oder gesamthaft in den Bereichen Organisation und Geschäftsführung Weisungen erteilen, soweit es im Interesse der Universität erforderlich ist.
 
-Das Verfahren kann wieder aufgenommen werden, wenn die Betroffenen innerhalb von zwei Jahren mit der Universität wieder in Beziehung treten.
-3
+# (8.) VIII. Universitätsverwaltung
 
-Art. 116
+###### Art. 145 Grundsatz
 
-Rekurskommission
+<sup>1</sup> Die Universitätsverwaltung gewährleistet einen reibungslosen und qualitativ hochstehenden Betrieb zur Erfüllung des Auftrags und der Aufgaben der Universität.
 
-Der Rekurskommission gehören an:
-a) vier Ordentliche Professorinnen und Ordentliche Professoren als Mitglieder,
-davon eine oder einer als Präsidentin oder Präsident;
-b) je eine Vertreterin oder ein Vertreter des Mittelbaus und der Studentenschaft
-als Mitglieder.
-1
+<sup>2</sup> Sie wird regelmässig auf ihre Kosteneffizienz und Wirkungsorientierung überprüft.
 
-Für jede Mitgliederkategorie wird eine gleiche Anzahl Ersatzmitglieder bestimmt.
-Zu den Ersatzmitgliedern gehören je eine Lehrbeauftragte oder ein Lehrbeauftragter und eine immatrikulierte Studentin oder ein immatrikulierter Student der Ausbildung in Humanmedizin. Die Rekurskommission entscheidet in ordentlicher
-Besetzung. Die Präsidentin oder der Präsident hat den Stichentscheid.*
-2
+<sup>3</sup> Der Bezug von Dienstleistungen von Anbieterinnen und Anbietern ausserhalb der Universität erfolgt in Übereinstimmung mit den relevanten Vorschriften. Hierzu zählen insbesondere die beschaffungsrechtlichen, datenschutzspezifischen und informationssicherheitsrelevanten Vorgaben. Die Rektorin oder der Rektor kann in diesem Rahmen entsprechende weitere Vorschriften erlassen.
 
-Die Rekurskommission entscheidet in erster Instanz Rekurse gegen Verfügungen
-von Universitätsorganen, die sich auf Studien- oder Prüfungsvorschriften stützen.
-3
+###### Art. 146 Verfügungskompetenz
 
-C. Mittelbau und Studentenschaft
-Art. 117
+<sup>1</sup> Die Rektorin oder der Rektor verfügt in Verwaltungsangelegenheiten.
 
-(4.3.)
+<sup>2</sup> Die Rektorin oder der Rektor kann die Verfügungskompetenz an Mitglieder des Rektorates delegieren.
 
-Mittelbau
+###### Art. 147 Verwaltungssprache
 
-Dem Mittelbau gehören an:
-a) Assistenzprofessorinnen und Assistenzprofessoren, Ständige Dozierende und
-Lehrbeauftragte;
-b) Assistierende und Wissenschaftliche Mitarbeitende der Universität und der
-Institute, die über einen Master- oder einen akademischen Diplomabschluss
-verfügen. Sind diese Personen immatrikuliert, können sie erklären, dem Mittelbau nicht angehören zu wollen.
-1
+<sup>1</sup> Die Verwaltungssprache ist Deutsch.
 
-35
+<sup>2</sup> Offizielle schriftliche oder elektronische Verlautbarungen können zusätzlich in einer anderen Landessprache oder in Englisch erfolgen. Bei Erlassen und anderen Rechtsakten geht die deutsche Fassung vor.
 
-217.15
-Art. 118
-1
+###### Art. 148 Aufsicht und Weisungsbefugnis
 
-Studentenschaft
+<sup>1</sup> Die Universitätsverwaltung untersteht der Aufsicht der Rektorin oder des Rektors.
 
-Der Studentenschaft gehören die immatrikulierten Studierenden an.
+<sup>2</sup> Die Rektorin oder der Rektor kann die Aufsicht an Mitglieder des Rektorates delegieren.
 
-Art. 119
+<sup>3</sup> Im Rahmen der Aufsicht kann die Rektorin oder der Rektor der Universitätsverwaltung in den Bereichen Organisation und Betrieb Weisungen erteilen.
 
-Mitwirkung in der Selbstverwaltung
+# (9.) IX. Rechtspflege
 
-Mittelbau und Studentenschaft wirken als öffentlich-rechtliche Teilkörperschaften ohne eigene Rechtspersönlichkeit in der universitären Selbstverwaltung mit.
-1
+## (9.1.) 1. Allgemeine Bestimmungen
 
-In die Akademischen Organe der Universität nehmen die Vertreterinnen und
-Vertreter des Mittelbaus und der Studentenschaft gemäss Universitätsgesetz, Statut und weiteren Erlassen Einsitz. Die Amtsdauer der Studentenschaftsvertretung
-beträgt ein Jahr und beginnt am 1. Juni.
-2
+###### Art. 149 Unabhängigkeit in der Rechtsprechung
 
-Die Körperschaft wählt ihre Vertreterinnen und Vertreter selbst. Für die
-Disziplinarkommission macht sie dem Universitätsrat einen Wahlvorschlag.
-3
+<sup>1</sup> Die Rekurskommission und die Disziplinarkommission sind in ihrer rechtsprechenden Tätigkeit unabhängig.
 
-Ist in einem Akademischen Organ nur die Einsitznahme einer Vertreterin oder
-eines Vertreters von Mittelbau oder Studentenschaft vorgesehen, kann die Körperschaft, die keine Vertreterin oder keinen Vertreter stellt, eine Stellvertreterin oder
-einen Stellvertreter wählen.
-4
+###### Art. 150 Juristische Sekretariate
 
-Art. 120
+<sup>1</sup> Die Rekurskommission und die Disziplinarkommission verfügen je über ein juristisches Sekretariat. Diese können für die Rekurskommission und die Disziplinarkommission auch gemeinsam geführt werden.
 
-Organisation
+<sup>2</sup> Der Universitätsrat legt die Aufgaben und Kompetenzen der juristischen Sekretariate fest.
 
-Die Teilkörperschaften organisieren sich selbst durch Statuten. Der Universitätsrat genehmigt diese auf Antrag der Rektorin oder des Rektors nach Prüfung ihrer
-Rechtmässigkeit.
-1
+## (9.2.) 2. Rekurskommission
 
-2
+### (9.2.1.) a) Allgemeine Bestimmungen
 
-Oberstes Organ ist jeweils die Gesamtheit der Mitglieder.
+###### Art. 151 Aufgaben
 
-Art. 121
+<sup>1</sup> Die Rekurskommission erfüllt die ihr durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-Finanzen
+<sup>2</sup> Die Rekurskommission ist nicht zuständig zur Überprüfung von:
 
-Mittelbau und Studentenschaft können Mitgliederbeiträge erheben. Für die Mitglieder bestehen keine weiteren finanziellen Verpflichtungen.
-1
+- a) Entscheiden des Universitätsrates;
+- b) Entscheiden, für die nach Bundesrecht oder kantonalem Recht eine andere Rechtsmittelinstanz in erster Instanz zuständig ist.
 
-Über die Herkunft und Verwendung ihrer Mittel legt die Körperschaft der Rektorin oder dem Rektor jährlich Rechenschaft ab.
-2
+###### Art. 152 Wahl, Amtsdauer und Verfahren
 
-D. Universitätsverwaltung
-Art. 122
+<sup>1</sup> Die Wahl der Mitglieder der Rekurskommission richtet sich nach Art. 20 Abs. 2 Bst. g Ziff. 10 UG.
 
-(4.4.)
+<sup>2</sup> Die Mitglieder der Rekurskommission werden für eine Amtsdauer von vier Jahren gewählt. Die Amtsdauer beginnt am 1. August.
 
-Grundsatz
+<sup>3</sup> Für die Mitglieder der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden und der Gruppierung der Studierenden und Doktorierenden kann in den Vorschriften zur Rekurskommission eine verkürzte Amtsdauer vorgesehen werden.
 
-Die Universitätsverwaltung gewährleistet einen reibungslosen Lehr- und Forschungsbetrieb. Die Gesamtleitung untersteht der Rektorin oder dem Rektor.
-1
+<sup>4</sup> Der Universitätsrat kann das Verfahren der Rekurskommission unter Beachtung von Art. 71 UG näher regeln.
 
-2
+<sup>5</sup> Angefochtene Verfügungen betreffend die Bewertung von Prüfungsleistungen sowie Verfügungen der Ethikkommission und der Forschungskommission können nur auf Rechtswidrigkeit und fehlerhafte Feststellung des Sachverhalts geprüft werden.
 
-Die Verwaltungsdirektorin oder der Verwaltungsdirektor leitet die Verwaltung.
+### (9.2.2.) b) Bildungsrechtliche Kammer
 
-36
+###### Art. 153 Zusammensetzung
 
-217.15
-Insbesondere obliegen ihr oder ihm die finanziellen, personellen und technischen
-Belange der Universität.
-3
+<sup>1</sup> Der bildungsrechtlichen Kammer gehören an:
 
-Art. 123
+- a) vier ordentliche oder assoziierte Professorinnen oder Professoren, davon eine oder einer als Präsidentin oder Präsident;
+- b) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- c) eine Vertretung der Gruppierung der Studierenden und Doktorierenden.
 
-Verwaltungssprache
+<sup>2</sup> Für die Mitglieder nach Abs. 1 dieser Bestimmung sowie für die Präsidentin oder den Präsidenten wird eine gleiche Anzahl Ersatzvertretungen bestimmt. Zusätzlich zu den Ersatzvertretungen sind für die Gruppierung nach Abs. 1 Bst. b dieser Bestimmung eine Lehrbeauftragte oder ein Lehrbeauftragter und für die Gruppierung nach Abs. 1 Bst. c dieser Bestimmung eine immatrikulierte Studentin oder ein immatrikulierter Student der School of Medicine als Ersatzvertretungen für die School of Medicine betreffenden Rekurse gewählt.
 
-Die Verwaltungssprache ist deutsch. Offizielle schriftliche oder elektronische
-Veröffentlichungen können zusätzlich in einer anderen Landessprache oder in
-Englisch erfolgen.
-1
+###### Art. 154 Zuständigkeiten
 
-V. Wissenschaftliche Institute, Forschungsstellen, Institute mit
-gesamtuniversitären Aufgaben oder besonderem Auftrag sowie
-Zentren*
-1. Wissenschaftliche Institute und Forschungsstellen
-Art. 124
+<sup>1</sup> Die bildungsrechtliche Kammer entscheidet über:
 
-(5.)
-(5.1.)
+- a) Rekurse gegen Verfügungen betreffend Prüfungs-, Zulassungs- und übrige Studien- und Weiterbildungsangelegenheiten sowie Studiengebühren;
+- b) Rekurse gegen Verfügungen der Forschungskommission und der Ethikkommission.
 
-Grundsatz
+### (9.2.3.) c) Verwaltungsrechtliche Kammer
 
-Zweck und Aufgaben, Organisation sowie Herkunft und Verwendung der
-Betriebsmittel regelt für jedes Institut und jede Forschungsstelle eine vom Universitätsrat erlassene Satzung.
-1
+###### Art. 155 Zusammensetzung
 
-Die wissenschaftlichen Institute und Forschungsstellen sind langfristig selbsttragend zu führen. Der Universitätsrat kann Beiträge sprechen und diese mit Auflagen verbinden.
-2
+<sup>1</sup> Der verwaltungsrechtlichen Kammer gehören an:
 
-Art. 125
+- a) eine Präsidentin oder ein Präsident, die oder der weder an der Universität tätig noch immatrikuliert ist;
+- b) zwei weitere Mitglieder, die weder an der Universität tätig noch immatrikuliert sind.
 
-Leitung
+<sup>2</sup> Bei der Besetzung der verwaltungsrechtlichen Kammer wird auf das Vorhandensein der nötigen fachlichen Kenntnisse geachtet.
 
-Die Leitung der wissenschaftlichen Institute und Forschungsstellen obliegt in der
-Regel den Ordentlichen oder Assoziierten Professorinnen bzw. Ordentlichen oder
-Assoziierten Professoren.*
-1
+<sup>3</sup> Für die Präsidentin oder den Präsidenten nach Abs. 1 Bst. a dieser Bestimmung wird eine Vizepräsidentin oder ein Vizepräsident bestimmt, die oder der weder an der Universität tätig noch immatrikuliert ist.
 
-Der Universitätsrat wählt auf Antrag des Senats die Präsidentin oder den Präsidenten des Geschäftsleitenden Ausschusses und die Direktorinnen und Direktoren. Die übrigen leitenden und beratenden Organe werden durch die Satzung bestimmt.
-2
+###### Art. 156 Zuständigkeiten
 
-Art. 126
-1
+<sup>1</sup> Die verwaltungsrechtliche Kammer entscheidet über:
 
-Rechnungslegung
+- a) Rekurse gegen Verfügungen der Disziplinarkommission;
+- b) Rekurse gegen Verfügungen von Kommissionen, soweit nicht die Zuständigkeit der bildungsrechtlichen Kammer gegeben ist;
+- c) Rekurse gegen übrige Verfügungen der Rektorin oder des Rektors oder nachgeordneter Stellen;
+- d) personalrechtliche Klagen;
+- e) Rekurse gegen Entscheide der Rekursinstanzen der Teilkörperschaften nach Massgabe der Statuten der jeweiligen Teilkörperschaft;
+- f) Rekurse gegen Entscheide der Teilkörperschaften, wenn diese keine Rekursinstanzen vorsehen;
+- g) alle übrigen Angelegenheiten, die in die Zuständigkeit der Rekurskommission fallen.
 
-Wissenschaftliche Institute und Forschungsstellen führen eigene Rechnungen.
+## (9.3.) 3. Disziplinarkommission
 
-Rechnungsjahr ist das Kalenderjahr. Die Verwaltungsdirektorin oder der Verwaltungsdirektor erlässt Vorschriften über die Art der Rechnungslegung.
-2
+###### Art. 157 Wahl, Zusammensetzung und Amtsdauer
 
-Die Jahresrechnung wird der für die Rechnungskontrolle der Universität zuständigen Stelle zur Prüfung vorgelegt und vom Universitätsrat genehmigt.
-3
+<sup>1</sup> Die Wahl der Mitglieder der Disziplinarkommission richtet sich nach Art. 20 Abs. 2 Bst. g Ziff. 4 UG.
 
-37
+<sup>2</sup> Der Disziplinarkommission gehören an:
 
-217.15
-Art. 127
+- a) eine Präsidentin oder ein Präsident, die oder der weder an der Universität tätig noch immatrikuliert ist;
+- b) zwei ordentliche oder assoziierte Professorinnen oder Professoren;
+- c) eine Vertretung der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+- d) eine Vertretung der Gruppierung der Studierenden und Doktorierenden.
 
-Konferenz der Institutsleiterinnen und Institutsleiter
+<sup>3</sup> Für die Präsidentin oder den Präsidenten nach Abs. 1 Bst. a dieser Bestimmung wird eine Vizepräsidentin oder ein Vizepräsident bestimmt, die oder der weder an der Universität tätig noch immatrikuliert ist.
 
-Zur Aussprache über gemeinsame Probleme und insbesondere zum Zwecke der
-Koordination besteht eine Konferenz der Institutsleiterinnen und Institutsleiter.
-Ihr gehören die Rektorin oder der Rektor, die Prorektorinnen und Prorektoren,
-die Verwaltungsdirektorin oder der Verwaltungsdirektor sowie je eine Vertreterin
-oder ein Vertreter der Leitung der einzelnen Institute und der Forschungsstellen
-an.
-1
+<sup>4</sup> Für die Mitglieder nach Abs. 2 Bst. b–d dieser Bestimmung wird eine gleiche Anzahl Ersatzvertretungen bestimmt. Zusätzlich zu den Ersatzvertretungen sind für die Gruppierung nach Abs. 1 Bst. c dieser Bestimmung eine Lehrbeauftragte oder ein Lehrbeauftragter der School of Medicine und für die Gruppierung nach Abs. 1 Bst. d dieser Bestimmung eine immatrikulierte Studentin oder ein immatrikulierter Student der School of Medicine als Ersatzvertretungen für die School of Medicine betreffende Verfahren zu wählen.
 
-Die Konferenz wählt ihre Präsidentin oder ihren Präsidenten für eine Amtsdauer
-von zwei Jahren.
-2
+<sup>5</sup> Die Mitglieder der Disziplinarkommission werden für eine Amtsdauer von vier Jahren gewählt. Die Amtsdauer beginnt am 1. August.
 
-Sie kann im Rahmen der gesamtuniversitären Vorgaben Richtlinien für die Personaladministration erlassen.
-3
+<sup>6</sup> Für die Mitglieder der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden und der Gruppierung der Studierenden und Doktorierenden kann in den Vorschriften zur Disziplinarkommission eine verkürzte Amtsdauer vorgesehen werden.
 
-2. Institute mit gesamtuniversitären Aufgaben oder besonderem Auftrag* (5.2.)
-Art. 128
+###### Art. 158 Aufgaben
 
-Stellung und Aufgaben der Executive School
+<sup>1</sup> Die Disziplinarkommission erfüllt die ihr durch Gesetz, nach diesem Erlass oder nach gestützt darauf ergangenen Erlassen zugewiesenen Aufgaben.
 
-Die Universität führt eine Executive School of Management, Technology and
-Law (ES-HSG).
-1
+###### Art. 159 Schuldhafte Verstösse
 
-Die Executive School besteht als Institut mit besonderen gesamtuniversitären
-Aufgaben. Sie erbringt Finanzierungsbeiträge an den Gesamthaushalt der Universität.
-2
+<sup>1</sup> Eines Disziplinarverstosses macht sich schuldig, wer vorsätzlich oder fahrlässig gegen die Ordnung an der Universität verstösst.
 
-Die Stellung der Executive School richtet sich nach den Bestimmungen für die
-wissenschaftlichen Institute und Forschungsstellen. Die Satzung kann abweichende Bestimmungen enthalten. Vorbehalten bleiben besondere durch den Universitätsrat erlassene Vorschriften.
-3
+<sup>2</sup> Verstösse gegen die Ordnung der Universität sind insbesondere:
 
-Zweck, Aufgaben und Leitungsorganisation werden in der Satzung festgelegt und
-deren Umsetzung in einer jährlichen Leistungsvereinbarung mit der Rektorin oder
-dem Rektor konkretisiert. Art. 11 Abs. 2 findet sinngemässe Anwendung.
-4
+- a) Behinderung von Personen an der Erfüllung ihrer Aufgaben an der Universität;
+- b) Nichtfolgeleistung von Anordnungen;
+- c) Stören von Veranstaltungen und des Betriebs der Universität;
+- d) Verletzung der Studienvorschriften oder der Vorschriften der Weiterbildung;
+- e) Unehrlichkeit bei Prüfungen und schriftlichen Arbeiten sowie die Verwendung unerlaubter oder nicht deklarierter Hilfsmittel;
+- f) Verstösse gegen die Grundsätze der wissenschaftlichen Integrität;
+- g) Missbrauch des Studierendenstatus;
+- h) Vorbereiten oder Begehen einer Straftat, welche die Interessen der Universität oder ihrer Angehörigen beeinträchtigen oder gefährden;
+- i) Schädigung der Reputation der Universität in schwerwiegender Weise.
 
-Die Weiterbildungskommission der Universität erfüllt die Aufgabe als Geschäftsleitender Ausschuss der Executive School.
-5
+###### Art. 160 Eröffnung eines Disziplinarverfahrens
 
-Art. 128a* School of Medicine
-a) Stellung und Aufgabe
-1
+<sup>1</sup> Die Durchführung eines Disziplinarverfahrens setzt voraus, dass die Person, gegen die sich das Verfahren richtet, im Zeitpunkt der Begehung des Disziplinarfehlers immatrikuliert war, sich um Zulassung zur Universität oder für einen universitären Abschluss beworben oder an einer Lehrveranstaltung teilgenommen hat.
 
-Die Universität führt eine School of Medicine (Med-HSG).
+<sup>2</sup> Die Eröffnung eines Disziplinarverfahrens vor der Disziplinarkommission erfolgt auf Antrag der Rektorin oder des Rektors oder einer von ihr oder ihm beauftragten Stelle an der Universität.
 
-Die School of Medicine besteht als Institut mit besonderem Auftrag. Sie stellt in
-Zusammenarbeit mit den Kooperationspartnern Universität Zürich und Kantonsspital St.Gallen die Ausbildung in Humanmedizin sicher.
-2
+###### Art. 161 Disziplinarverfahren bei Bagatellsachen oder unbestrittenen Tatbeständen
 
-38
+<sup>1</sup> Im Bereich Studienrecht kann die Studiensekretärin oder der Studiensekretär bei Bagatellsachen oder unbestrittenen Tatbeständen ohne Durchführung eines Disziplinarverfahrens durch die Disziplinarkommission Disziplinarmassnahmen nach Art. 164 Abs. 1 Bst. a–e dieses Erlasses aussprechen.
 
-217.15
-Die Stellung der School of Medicine richtet sich nach den Bestimmungen für die
-wissenschaftlichen Institute und Forschungsstellen. Die Satzung kann abweichende Bestimmungen enthalten. Vorbehalten bleiben besondere durch den Universitätsrat erlassene Vorschriften.
-3
+<sup>2</sup> Bei den übrigen Bagatellsachen oder unbestrittenen Tatbeständen kann die Präsidentin oder der Präsident der Disziplinarkommission Disziplinarmassnahmen nach Art. 164 Abs. 1 Bst. a–e dieses Erlasses aussprechen, ohne dass ein Disziplinarverfahren vor der Disziplinarkommission durchgeführt werden muss.
 
-Zweck, Aufgaben und Leitungsorganisation werden in der Satzung festgelegt und
-deren Umsetzung in einer jährlichen Leistungsvereinbarung mit der Rektorin oder
-dem Rektor konkretisiert. Art. 11 Abs. 2 findet sinngemässe Anwendung.
-4
+<sup>3</sup> Gegen Entscheide in Bagatellsachen oder unbestrittenen Tatbeständen nach Abs. 1 dieser Bestimmung kann innert vierzehn Tagen Einsprache an die Disziplinarkommission erhoben werden.
 
-Art. 128b* b) Zusammenarbeit mit Kooperationspartnern
-Die Zusammenarbeit der Universität mit der Universität Zürich und dem Kantonsspital St.Gallen ist in Kooperationsvereinbarungen geregelt.
-1
+<sup>4</sup> Gegen Entscheide in Bagatellsachen oder unbestrittenen Tatbeständen nach Abs. 2 dieser Bestimmung kann Rekurs an die Rekurskommission erhoben werden.
 
-Die School of Medicine stellt die Koordination der Ausbildung in Humanmedizin mit der Universität Zürich und dem Kantonsspital St.Gallen über eine gemeinsame Koordinationskommission sicher.
-2
+###### Art. 162 Ordentliches Disziplinarverfahren
 
-Die Zusammensetzung und die Aufgaben der Koordinationskommission richten
-sich nach der Kooperationsvereinbarung zwischen der Universität und der Universität Zürich.
-3
+<sup>1</sup> Das Verfahren wird schriftlich und die Verhandlung wird mündlich und vor Ort durchgeführt. Bei der mündlichen Verhandlung besteht Anwesenheitspflicht der oder des Angeschuldigten.
 
-3. Zentren
-Art. 129
+<sup>2</sup> Bleibt die oder der Angeschuldigte der mündlichen Verhandlung fern, kann die mündliche Verhandlung in ihrer oder seiner Abwesenheit dennoch durchgeführt werden, sofern die oder der Angeschuldigte im bisherigen Verfahren ausreichend Gelegenheit hatte, sich zu den ihr oder ihm vorgeworfenen Verstössen zu äussern und die Aktenlage einen Entscheid ohne ihre oder seine Anwesenheit zulässt. Andernfalls wird ein neuer Verhandlungstermin festgesetzt und die oder der Angeschuldigte wird wiederum vorgeladen.
 
-(5.3.)
+<sup>3</sup> Erscheint die oder der Angeschuldigte zum neu festgesetzten Verhandlungstermin wiederum nicht, wird die Verhandlung in jedem Fall durchgeführt.
 
-Grundsatz
+<sup>4</sup> Die mündliche Verhandlung kann auf ausdrücklichen Wunsch oder Antrag der oder des Angeschuldigten hin in ihrer oder seiner Abwesenheit durchgeführt werden.
 
-Die Universität kann Zentren zur institutsübergreifenden Zusammenarbeit an
-bestimmten Themen einrichten.
-1
+<sup>5</sup> Der Universitätsrat kann das Verfahren der Disziplinarkommission unter Beachtung von Art. 71 UG näher regeln.
 
-2
+###### Art. 163 Einstellung, Fortsetzung und Wiederaufnahme eines Disziplinarverfahrens
 
-Einzelheiten regelt ein vom Senatsausschuss erlassenes Reglement.
+<sup>1</sup> Das Disziplinarverfahren kann sistiert oder eingestellt werden oder endet mit einem Feststellungsentscheid, wenn die oder der Angeschuldigte nicht mehr dem Disziplinarrecht der Universität untersteht oder eine gütliche Einigung stattgefunden hat.
 
-VI. Finanzhaushalt
-Art. 130
+<sup>2</sup> Das Disziplinarverfahren kann wieder aufgenommen werden, wenn die betroffene Person wieder mit der Universität in Beziehung tritt und keine Verjährung nach Art. 59 UG eingetreten ist.
 
-(6.)
+<sup>3</sup> Im Fall eines Strafverfahrens kann ein Disziplinarverfahren nach Eröffnung bis zum Abschluss des Strafverfahrens sistiert werden.
 
-Finanzierung
+###### Art. 164 Disziplinarmassnahmen
 
-Die Universität finanziert ihre Ausgaben über:8
-a) Gebühren;
-b) Vermögenserträge;
-c) besondere Einnahmen;
-d) Fonds;
-e) Bundes- und andere Beiträge;
-f) Kantonsbeitrag.
-1
+<sup>1</sup> Disziplinarmassnahmen sind:
 
-8
+- a) mündlicher Verweis;
+- b) schriftlicher Verweis;
+- c) Wegweisung aus Lehrveranstaltungen;
+- d) Wegweisung aus einer Prüfung oder einer Prüfungseinsicht;
+- e) Notenabzug bis hin zur Note 1;
+- f) Geldleistung bis höchstens Fr. 3'000.–;
+- g) Androhung des Ausschlusses von Lehrveranstaltungen oder von der Universität;
+- h) befristeter oder endgültiger Ausschluss von Lehrveranstaltungen oder von der Universität.
 
-vgl. Art. 47 Universitätsgesetz
+<sup>2</sup> Disziplinarmassnahmen können verbunden werden.
 
-39
+###### Art. 165 Ausschluss und Suspendierung
 
-217.15
+<sup>1</sup> Die Zugehörigkeit zu einem akademischen Organ oder einer Kommission kann durch die wählende oder genehmigende Instanz verweigert oder widerrufen werden, wenn gegen die betroffene Person eine Disziplinarmassnahme verfügt wurde.
 
-VII. Schlussbestimmungen
-Art. 131
-1
+<sup>2</sup> Die Rektorin oder der Rektor kann eine Angehörige oder einen Angehörigen eines akademischen Organs oder einer Kommission, gegen die oder den ein Disziplinarverfahren läuft, für die Dauer dieses Verfahrens von der Amtsausübung suspendieren.
 
-(7.)
+## (9.4.) 4. Schlichtungsstelle in Personalsachen
 
-Aufhebung bisherigen Rechts
+###### Art. 166 Zusammensetzung, Wahl und Amtsdauer
 
-Das Universitätsstatut vom 3. November 19979 wird aufgehoben.
+<sup>1</sup> Der Schlichtungsstelle in Personalsachen gehören an:
 
-Art. 132
+- a) die oder der vom Universitätsrat bezeichnete, nicht in einem Arbeitsverhältnis mit der Universität stehende Präsidentin oder Präsident und die oder der vom Universitätsrat bezeichnete, nicht in einem Arbeitsverhältnis mit der Universität stehende Vizepräsidentin oder Vizepräsident;
+- b) ein von der Rektorin oder dem Rektor bezeichnetes, in einem Arbeitsverhältnis mit der Universität stehendes ordentliches Mitglied und zwei Ersatzvertretungen als Arbeitgebervertretung;
+- c) je eine Vertretung und zwei Ersatzvertretungen aus:
+  -  der Gruppierung der ordentlichen und assoziierten Professorinnen und Professoren;
+  -  der Gruppierung der Fortgeschrittenen Forschenden und Lehrenden;
+  -  der Gruppierung der Studierenden und Doktorierenden auf Doktorat-Stufe mit einer Anstellung an der Universität;
+  -  der Gruppierung des akademisch-wissenschaftlichen und des administrativ-technischen Personals.
 
-SNF-Förderungsprofessuren
+<sup>2</sup> Der Universitätsrat wählt das Mitglied und die Ersatzvertretungen nach Abs. 1 Bst. b dieser Bestimmung auf Antrag der Rektorin oder des Rektors.
 
-Die SNF-Förderungsprofessorinnen und SNF-Förderungsprofessoren sind in
-Rechten und Pflichten den Assistenzprofessorinnen und Assistenzprofessoren
-gleichgestellt. Die Geschäftsordnung der Abteilung kann vorsehen, dass sie der
-Abteilungsversammlung angehören.
-1
+<sup>3</sup> Der Universitätsrat wählt die Mitglieder und die Ersatzvertretungen nach Abs. 1 Bst. c dieser Bestimmung auf Antrag der entsprechenden Gruppierung.
 
-Art. 133
+<sup>4</sup> Die Wahl der Mitglieder der Schlichtungsstelle erfolgt auf jeweils vier Jahre. Die Amtsdauer beginnt am 1. August.
 
-Ehemaligenorganisation
+<sup>5</sup> Für die Vertretungen und Ersatzvertretungen nach Abs. 1 Bst. c dieser Bestimmung kann eine verkürzte Amtsdauer vorgesehen werden.
 
-1
+###### Art. 167 Verfahren
 
-HSG Alumni ist die Ehemaligen-Organisation der Universität St.Gallen.
+<sup>1</sup> Das Verfahren richtet sich nach dem Personalreglement der Universität und ergänzend nach den Bestimmungen des Personalrechts des Kantons St.Gallen.
 
-2
+# (10.) X. Übergangsbestimmungen
 
-Sie hat eigene Rechtspersönlichkeit.*
+## (10.1.) 1. Allgemeines
 
-Sie fördert die Vernetzung unter den Ehemaligen und sorgt für die Bindung der
-Ehemaligen an die Universität.*
-3
+###### Art. 168 Vollzug nachgelagerter Erlasse
 
-Art. 133a* Datenweitergabe an HSG Alumni
-Zur Förderung der Bindung der Ehemaligen an die Universität kann HSG
-Alumni von der Universität diejenigen Daten der Studierenden, Absolventinnen
-und Absolventen erhalten, welche für die Kontaktaufnahme erforderlich sind.
-1
+<sup>1</sup> Soweit die in Ausführung des Gesetzes über die Universität St.Gallen vom 26. Mai 1988[^12] oder des Universitätsstatuts vom 25. Oktober 2010[^13] erlassenen Vorschriften nicht vom Universitätsgesetz oder von diesem Erlass abweichen, behalten sie bis zu ihrer Aufhebung durch das zuständige Organ Gültigkeit.
 
-Einzelheiten werden in einem Vertrag zwischen HSG Alumni und der Universität geregelt. Der Vertrag wird vom Senatsausschuss abgeschlossen.
-2
+###### Art. 169 Hängige Rekurs- und Disziplinarverfahren
 
-Art. 134
+<sup>1</sup> Die bildungsrechtliche Kammer der Rekurskommission nach Art. 153 f. dieses Erlasses übernimmt mit Amtsantritt die hängigen Verfahren der bisherigen Rekurskommission.
 
-Übergangsbestimmungen
+<sup>2</sup> Die verwaltungsrechtliche Kammer der Rekurskommission nach Art. 155 f. dieses Erlasses übernimmt mit Amtsantritt die hängigen Verfahren des Senatsausschusses und des Universitätsrates.
 
-Die nach dem bisherigen Universitätsstatut bestellten Vertreter der Organe der
-Universität gelten bis zum Ablauf der Amtsperiode als gewählt.
-1
+<sup>3</sup> Die Disziplinarkommission nach Art. 157 ff. dieses Erlasses übernimmt mit Amtsantritt die hängigen Verfahren der bisherigen Disziplinarkommission.
 
-Der Senat genehmigt die Wahl der Abteilungsvorstehenden, die nach bisheriger
-Ordnung gewählt worden sind und deren Amtsperiode nach dem Inkrafttreten
-dieses Statuts, spätestens aber vor dem 1. August 2011, beginnt.
-2
+<sup>4</sup> Verfahren und disziplinarische Verstösse werden nach dem Recht behandelt, das im Zeitpunkt der Begehung oder Ausstellung der Verfügung oder des Entscheids in Vollzug war.
 
-9
+## (10.2.) 2. Institute
 
-40
+###### Art. 170 Direktion
 
-sGS 217.15 (nGS 39-32).
+<sup>1</sup> Die nach den Bestimmungen des Gesetzes über die Universität St.Gallen vom 26. Mai 1988[^14] und des Universitätsstatuts vom 25. Oktober 2010[^15] gewählten Direktorinnen und Direktoren bleiben im Amt.
 
-217.15
-Art. 134bis* Übergangsbestimmungen des Nachtrags vom 13. März 2017
-Die Stellung und das Verfahren für Nachwuchskräfte, die nach Art. 43 des Universitätsstatuts vom 25. Oktober 201010 in der Fassung vor Vollzugsbeginn dieses
-Nachtrags gewählt worden sind, richten sich weiter nach jener Bestimmung sowie
-nach den vom Senat gestützt darauf erlassenen Richtlinien11.
-1
+## (10.3.) 3. Bis zum Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes
 
-Art. 135
+### (10.3.1.) a) Angehörige der Universität
 
-Vollzugsbeginn
+###### Art. 171 Anstellungsbedingungen der Dozierenden
 
-Dieses Statut wird nach Genehmigung durch die Regierung ab 1. Januar 2011
-angewendet.
-1
+<sup>1</sup> Die Anstellungsbedingungen der Dozierenden sind im jeweiligen Wahlbeschluss festgelegt. Die Wahlbehörde legt die Bedingungen im Rahmen des Universitätsgesetzes, nach diesem Erlass und der geltenden personalrechtlichen Bestimmungen fest.
 
-10
-11
+###### Art. 172 Nebenbeschäftigungen und Verfügbarkeit
 
-sGS 217.15.
-Richtlinien des Senates über das Tenure-Track-Verfahren an der Universität St.Gallen vom
-22. August 2007 (mit Nachtrag vom 6. Dezember 2010).
+<sup>1</sup> Die Dozierenden sind gegenüber der Kommission für Nebenbeschäftigungen zu Transparenz und Offenlegung verpflichtet.
 
-41
+<sup>2</sup> Die Richtlinie für Nebenbeschäftigungen und Interessenbindungen von Dozierenden vom 19. April 2024 regelt Einzelheiten.
 
-217.15
+###### Art. 173 Urlaub Dozierende
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 1, Abs. 2
-Art. 1, Abs. 3
-Art. 1, Abs. 4
-Art. 1, Abs. 5
-Art. 1, Abs. 6
-Art. 4, Abs. 1, e)
-Art. 4, Abs. 1, f)
-Art. 5, Abs. 1
-Art. 7, Abs. 1
-Art. 7, Abs. 1bis
-Art. 15, Abs. 1
-Art. 15, Abs. 1
-Art. 18, Abs. 1
-Art. 18, Abs. 2
-Art. 19, Abs. 1, a)
-Art. 19, Abs. 1, b)
-Art. 19, Abs. 1, c)
-Art. 29, Abs. 1, c)
-Art. 32, Abs. 1, dbis)
-Art. 33, Abs. 1
-Art. 38, Abs. 1, a), 1bis.
-Art. 38, Abs. 2
-Art. 38, Abs. 2, a)
-Art. 38, Abs. 2, b)
-Art. 38, Abs. 2, c)
-Art. 39a
-Art. 40, Abs. 1
-Art. 40, Abs. 3
-Art. 42, Abs. 1
-Art. 42, Abs. 3
-Art. 43
-Art. 44
-Art. 44, Abs. 1
-Art. 44, Abs. 3bis
-Art. 45, Abs. 2
-Art. 46, Abs. 2
-Art. 48, Abs. 2
-Art. 48, Abs. 3
+<sup>1</sup> Dozierenden kann zusätzlicher bezahlter Urlaub gewährt werden für eine Tätigkeit, die im Interesse der Universität liegt.
 
-42
+<sup>2</sup> Dozierende können auf begründeten Antrag hin ohne Bezahlung beurlaubt werden, wenn weder die Interessen der Universität noch der Betrieb in Lehre und Forschung beeinträchtigt werden.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
+<sup>3</sup> Urlaub bewilligt:
 
-nGS-Fundstelle
-46–4
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2019-033
-2020-023
-2019-033
-2019-033
-2020-023
-2020-023
-2022-021
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2017-035
-2017-035
-2019-033
-2019-033
-2019-033
-2019-033
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
+- a) die Rektorin oder der Rektor bis zwei Monate;
+- b) der Universitätsrat über zwei Monate.
 
-Erlassdatum
-25.10.2010
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-14.01.2019
-16.03.2020
-14.01.2019
-14.01.2019
-16.03.2020
-16.03.2020
-07.03.2022
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-13.03.2017
-13.03.2017
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
+###### Art. 174 Altersgrenze Dozierende
 
-Vollzugsbeginn
-01.01.2011
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.04.2019
-01.05.2020
-01.04.2019
-01.04.2019
-01.05.2020
-01.05.2020
-01.05.2022
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.06.2017
-01.06.2017
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
+<sup>1</sup> Dozierende sind an der Universität tätig bis längstens zum Ende des Semesters, in dem sie das 65. Lebensjahr vollenden. Für den Eintritt in den vorzeitigen Ruhestand gilt das kantonale Personalrecht. In besonderen Fällen können ihnen bis höchstens zur Vollendung des 70. Lebensjahrs Lehraufträge erteilt werden.
 
-2017-035
-2017-035
-2019-022
-2017-035
-2024-015
-2024-015
+<sup>2</sup> Im Hinblick auf die Übernahme oder Weiterführung des Amtes als Rektorin oder Rektor oder als Prorektorin oder Prorektor können ordentliche Professorinnen und Professoren auch für die Zeit nach dem vollendeten 65. Lebensjahr gewählt oder wiedergewählt werden. Die Amtsdauer endet spätestens mit der Vollendung des 70. Lebensjahrs.
 
-13.03.2017
-13.03.2017
-10.12.2018
-13.03.2017
-01.03.2024
-01.03.2024
+###### Art. 175 Befristung und Entschädigung der Lehrstuhlvertretungen und Vertretungen
 
-01.06.2017
-01.06.2017
-01.01.2019
-01.06.2017
-20.09.2023
-20.09.2023
+<sup>1</sup> Der Universitätsrat regelt die Befristung und die Entschädigung der Lehrstuhlvertretungen und der Vertretungen.
 
-217.15
-Bestimmung
-Art. 50, Abs. 1
-Art. 50, Abs. 3
-Art. 50, Abs. 3
-Art. 50, Abs. 4
-Art. 55, Abs. 6
-Art. 55bis
-Art. 56, Abs. 2
-Art. 56, Abs. 3
-Art. 60, Abs. 1, abis)
-Art. 61, Abs. 1
-Art. 70
-Art. 70a
-Art. 72
-Art. 72a
-Art. 75, Abs. 1
-Art. 92, Abs. 1, cbis)
-Art. 104, Abs. 1, abis)
-Art. 109
-Art. 110
-Art. 110, Abs. 1, a)
-Art. 111, Abs. 1
-Art. 114, Abs. 1, b)
-Art. 114, Abs. 1, c)
-Art. 116, Abs. 2
-Gliederungstitel 5.
-Art. 125, Abs. 1
-Gliederungstitel 5.2.
-Art. 128a
-Art. 128b
-Art. 133, Abs. 2
-Art. 133, Abs. 3
-Art. 133a
-Art. 134bis
+###### Art. 176 Kündigung durch Dozierende
 
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-eingefügt
-Artikeltitel geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
+<sup>1</sup> Dozierende können das Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von sechs Monaten jeweils auf ein Semesterende kündigen.
 
-nGS-Fundstelle
-2019-033
-2017-035
-2019-033
-2019-033
-2022-021
-2022-021
-2022-021
-2022-021
-2017-035
-2017-035
-2019-033
+<sup>2</sup> Die Kündigung wird der Rektorin oder dem Rektor schriftlich mitgeteilt.
 
-Erlassdatum
-14.01.2019
-13.03.2017
-14.01.2019
-14.01.2019
-07.03.2022
-07.03.2022
-07.03.2022
-07.03.2022
-13.03.2017
-13.03.2017
-14.01.2019
+###### Art. 177 Wahl einer ordentlichen Professorin oder eines ordentlichen Professors
 
-Vollzugsbeginn
-01.04.2019
-01.06.2017
-01.04.2019
-01.04.2019
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.06.2017
-01.06.2017
-01.04.2019
+<sup>1</sup> Die Wahl einer ordentlichen Professorin oder eines ordentlichen Professors erfolgt auf eine Amtsdauer von acht Jahren.
 
-2019-033
-2019-033
+###### Art. 178 Wiederwahl einer ordentlichen Professorin oder eines ordentlichen Professors
 
-14.01.2019
-14.01.2019
+<sup>1</sup> Die Wiederwahl einer ordentlichen Professorin oder eines ordentlichen Professors erfolgt nach Überprüfung ihrer oder seiner Leistungen hinsichtlich der von der Abteilung beschlossenen und von der Rektorin oder dem Rektor genehmigten Kriterien in den Bereichen Forschung, Lehre, Führung und Nachwuchsförderung, Drittmittel, Selbstverwaltung und Aussenwirkung.
 
-01.04.2019
-01.04.2019
+<sup>2</sup> Sofern die Leistungen der ordentlichen Professorin oder des ordentlichen Professors insgesamt ungenügend sind, verbindet der Universitätsrat die Wiederwahl mit Auflagen und Bedingungen oder beschliesst die Nichtwiederwahl.
 
-2019-033
-2022-021
-2019-033
-2017-035
-2019-033
+<sup>3</sup> Die Wiederwahl erfolgt auf eine Amtsdauer von acht Jahren. In Fällen von Auflagen und Bedingungen nach Abs. 2 dieser Bestimmung kann eine verkürzte Wiederwahl vorgesehen werden.
 
-14.01.2019
-07.03.2022
-14.01.2019
-13.03.2017
-14.01.2019
+###### Art. 179 Kündigung assoziierte Professur
 
-01.04.2019
-01.05.2022
-01.04.2019
-01.06.2017
-01.04.2019
+<sup>1</sup> Bei Vorliegen eines wichtigen Grundes, insbesondere bei schwerwiegender Pflichtverletzung oder dauerhafter Arbeitsunfähigkeit, kann das Anstellungsverhältnis der assoziierten Professorinnen und Professoren auf Antrag der Rektorin oder des Rektors durch den Universitätsrat unter Einhaltung einer Frist von sechs Monaten auf ein Semesterende gekündigt werden.
 
-2019-033
+###### Art. 180 Fristlose Kündigung assoziierte Professur
 
-14.01.2019
+<sup>1</sup> Schaden assoziierte Professorinnen und Professoren in Erfüllung ihrer Amtspflichten oder in ihrem sonstigen Verhalten dem Ansehen der Universität in schwerwiegender Weise, kann ihnen auf Antrag der Rektorin oder des Rektors durch den Universitätsrat fristlos gekündigt werden.
 
-01.04.2019
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Personalreglements der Universität St.Gallen vom 5. Mai 2014[^16] und es werden die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^17] über personalrechtliche Massnahmen sachgemäss angewendet.
 
-2019-033
-2022-021
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2017-035
+###### Art. 181 Anstellungsdauer von Assistenzprofessuren
 
-14.01.2019
-07.03.2022
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-13.03.2017
+<sup>1</sup> Das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren ist in der Regel auf sechs Jahre befristet. In begründeten Fällen kann die Anstellung durch die Rektorin oder den Rektor ausnahmsweise bis insgesamt höchstens zehn Jahre verlängert werden.
 
-01.04.2019
-01.05.2022
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.06.2017
+###### Art. 182 Kündigung Assistenzprofessur
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-25.10.2010
-13.03.2017
-13.03.2017
+<sup>1</sup> Bei Vorliegen eines wichtigen Grundes, insbesondere bei schwerwiegender Pflichtverletzung oder dauerhafter Arbeitsunfähigkeit, kann das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren auf Antrag der Abteilung durch die Rektorin oder den Rektor unter Einhaltung einer Frist von sechs Monaten auf ein Semesterende gekündigt werden.
 
-Vollzugsbeginn
-01.01.2011
-01.06.2017
-01.06.2017
+###### Art. 183 Fristlose Kündigung Assistenzprofessur
 
-Bestimmung
-Erlass
-Art. 33, Abs. 1
-Art. 38, Abs. 1, a), 1bis.
+<sup>1</sup> Schaden Assistenzprofessorinnen und Assistenzprofessoren in Erfüllung ihrer Amtspflichten oder in ihrem sonstigen Verhalten dem Ansehen der Universität in schwerwiegender Weise, kann ihnen auf Antrag der Abteilung durch die Rektorin oder den Rektor fristlos gekündigt werden.
 
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Personalreglements der Universität St.Gallen vom 5. Mai 2014[^18] und es werden die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^19] über personalrechtliche Massnahmen sachgemäss angewendet.
 
-nGS-Fundstelle
-46–4
-2017-035
-2017-035
+###### Art. 184 Kündigung ständige Dozentur
 
-43
+<sup>1</sup> Bei Vorliegen eines wichtigen Grundes, insbesondere bei schwerwiegender Pflichtverletzung oder dauerhafter Arbeitsunfähigkeit, kann das Anstellungsverhältnis der ständigen Dozierenden auf Antrag der Abteilung durch die Rektorin oder den Rektor unter Einhaltung einer Frist von sechs Monaten auf ein Semesterende gekündigt werden.
 
-217.15
-Erlassdatum
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
+###### Art. 185 Fristlose Kündigung ständige Dozentur
 
-Vollzugsbeginn
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
+<sup>1</sup> Schaden ständige Dozierende in Erfüllung ihrer Amtspflichten oder in ihrem sonstigen Verhalten dem Ansehen der Universität in schwerwiegender Weise, kann ihnen auf Antrag der Abteilung durch die Rektorin oder den Rektor fristlos gekündigt werden.
 
-Bestimmung
-Art. 39a
-Art. 40, Abs. 1
-Art. 40, Abs. 3
-Art. 42, Abs. 1
-Art. 42, Abs. 3
-Art. 43
-Art. 44
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Personalreglements der Universität St.Gallen vom 5. Mai 2014[^20] und es werden die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^21] über personalrechtliche Massnahmen sachgemäss angewendet.
 
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-10.12.2018
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
+###### Art. 186 Fristlose Kündigung Lehrbeauftragte
 
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.01.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
+<sup>1</sup> Schaden Lehrbeauftragte in Erfüllung ihrer Amtspflichten oder in ihrem sonstigen Verhalten dem Ansehen der Universität in schwerwiegender Weise, kann ihnen auf Antrag der Abteilung durch die Rektorin oder den Rektor fristlos gekündigt werden.
 
-Art. 44, Abs. 1
-Art. 44, Abs. 3bis
-Art. 46, Abs. 2
-Art. 50, Abs. 3
-Art. 60, Abs. 1, abis)
-Art. 61, Abs. 1
-Art. 104, Abs. 1, abis)
-Art. 134bis
-Art. 45, Abs. 2
-Art. 5, Abs. 1
-Art. 7, Abs. 1bis
-Art. 15, Abs. 1
-Art. 19, Abs. 1, a)
-Art. 19, Abs. 1, b)
-Art. 19, Abs. 1, c)
-Art. 29, Abs. 1, c)
-Art. 32, Abs. 1, dbis)
-Art. 38, Abs. 2
-Art. 38, Abs. 2, a)
-Art. 38, Abs. 2, b)
-Art. 38, Abs. 2, c)
-Art. 50, Abs. 1
-Art. 50, Abs. 3
-Art. 50, Abs. 4
-Art. 70
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Personalreglements der Universität St.Gallen vom 5. Mai 2014[^22] und es werden die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^23] über personalrechtliche Massnahmen sachgemäss angewendet.
 
-14.01.2019
-14.01.2019
+###### Art. 187 Sprachlehrpersonen und weitere Kategorien von Mitwirkenden in der Lehre
 
-01.04.2019
-01.04.2019
+<sup>1</sup> Für Sprachlehrpersonen und weitere Kategorien von Mitwirkenden in der Lehre gelten die bisherigen Rechte und Pflichten gemäss Wahlbeschluss oder Arbeitsvertrag.
 
-Art. 70a
-Art. 72
+###### Art. 188 Ombudsstelle
 
-14.01.2019
-14.01.2019
-14.01.2019
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Ombudsstelle richten sich nach dem Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 20. Mai 2019.
 
-01.04.2019
-01.04.2019
-01.04.2019
+###### Art. 189 Meldestelle für Missstände
 
-Art. 72a
-Art. 92, Abs. 1, cbis)
-Art. 109
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Meldestelle für Missstände richten sich nach der Richtlinie über die interne Meldestelle für Missstände (Whistleblowerstelle) vom 7. Dezember 2020.
 
-14.01.2019
+###### Art. 190 Meldung von Missständen
 
-01.04.2019
+<sup>1</sup> Missstände werden grundsätzlich den zuständigen universitären Stellen gemeldet.
 
-Art. 110
+<sup>2</sup> Mitarbeiterinnen und Mitarbeiter der Universität verstossen nicht gegen die Treuepflicht, wenn sie Missstände intern oder der externen Meldestelle für Missstände oder der Ombudsstelle melden.
 
-14.01.2019
-14.01.2019
+<sup>3</sup> Der Universitätsrat kann bestimmen, dass diese beiden Stellen zusammengelegt werden.
 
-01.04.2019
-01.04.2019
+###### Art. 191 Schlichtungsstelle in Personalsachen
 
-Art. 110, Abs. 1, a)
-Art. 114, Abs. 1, b)
+<sup>1</sup> Die Schlichtungsstelle schlichtet in Dreierzusammensetzung unter der Leitung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten. Diese oder dieser zieht für die Vertretung der Arbeitnehmerinnen und Arbeitnehmer je nach Schlichtungsgegenstand eine Person nach Art. 166 Abs. 1 Bst. c dieses Erlasses hinzu.
 
-44
+### (10.3.2.) b) Kommissionen
 
-Änderungstyp
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Artikeltitel geändert
-eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-Artikeltitel geändert
-geändert
-geändert
+###### Art. 192 Zusammensetzung, Aufgaben und Kompetenzen der Berufungskommissionen
 
-nGS-Fundstelle
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2019-022
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Berufungskommissionen für die Berufung von ordentlichen Professorinnen und Professoren richtet sich nach dem Reglement über die Wahl von Ordentlichen Professuren an der Universität St.Gallen vom 24. Juni 2024.
 
-217.15
-Erlassdatum
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-14.01.2019
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-16.03.2020
-07.03.2022
-07.03.2022
-07.03.2022
-07.03.2022
-07.03.2022
-07.03.2022
-07.03.2022
-01.03.2024
-01.03.2024
+<sup>2</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Berufungskommissionen für die Berufung von assoziierten Professorinnen und Professorinnen sowie Assistenzprofessorinnen und Assistenzprofessoren richtet sich nach dem Reglement über die Wahl von Assistenzprofessuren und Assoziierten Professuren an der Universität St.Gallen vom 7. Dezember 2020.
 
-Vollzugsbeginn
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-01.05.2022
-20.09.2023
-20.09.2023
+<sup>3</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Berufungskommissionen für die Berufung von ständigen Dozentinnen und ständigen Dozenten richtet sich nach dem Reglement Ständige Dozentur an der Universität St.Gallen vom 2. Mai 2022.
 
-Bestimmung
-Art. 114, Abs. 1, c)
-Art. 116, Abs. 2
-Gliederungstitel 5.
-Art. 125, Abs. 1
-Gliederungstitel 5.2.
-Art. 128a
-Art. 128b
-Art. 133, Abs. 2
-Art. 133, Abs. 3
-Art. 133a
-Art. 1, Abs. 2
-Art. 1, Abs. 3
-Art. 1, Abs. 4
-Art. 1, Abs. 5
-Art. 1, Abs. 6
-Art. 4, Abs. 1, e)
-Art. 4, Abs. 1, f)
-Art. 7, Abs. 1
-Art. 15, Abs. 1
-Art. 18, Abs. 1
-Art. 18, Abs. 2
-Art. 55, Abs. 6
-Art. 55bis
-Art. 56, Abs. 2
-Art. 56, Abs. 3
-Art. 75, Abs. 1
-Art. 111, Abs. 1
-Art. 48, Abs. 2
-Art. 48, Abs. 3
+###### Art. 193 Zusammensetzung, Aufgaben und Kompetenzen der Tenure & Promotion Kommission
 
-Änderungstyp
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Tenure & Promotion Kommission richten sich nach dem Reglement über die Wahl von Assistenzprofessuren und Assoziierten Professuren an der Universität St.Gallen vom 7. Dezember 2020 und dem Reglement für die Tenure & Promotion Kommission der Universität St.Gallen vom 25. April 2022.
 
-nGS-Fundstelle
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2020-023
-2022-021
-2022-021
-2022-021
-2022-021
-2022-021
-2022-021
-2022-021
-2024-015
-2024-015
+### (10.3.3.) c) Rechtspflege
 
-45
+###### Art. 194 Streiterledigungsverfahren
+
+<sup>1</sup> Bis zum Vollzugsbeginn des neuen Personalreglements findet das Streiterledigungsverfahren gemäss kantonalem Personalgesetz sinngemäss Anwendung.
+
+nGS 2024-041
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2024-041 | 30.08.2024 | 01.01.2025 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 30.08.2024 | 01.01.2025 | Erlass | Grunderlass | 2024-041 |
+
+[^1]: sGS 217.1; abgekürzt UG.
+[^2]: Abgekürzt US. Von der Regierung genehmigt am 12. November 2024; Art. 35 Abs. 2 Bst. b Ziff. 6, Art. 116 Abs. 1 Bst. a, Art. 128 und Art. 129 in Vollzug ab Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes vom 14. November 2023, übrige Bestimmungen in Vollzug ab 1. Januar 2025, Art. 80 Abs. 4 und Art. 171–194 in Vollzug bis Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes vom 14. November 2023.
+[^3]: sGS 143.1.
+[^4]: In Vollzug ab Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes vom 14. November 2023, sGS 217.1.
+[^5]: sGS 219.1.
+[^6]: sGS 140.2.
+[^7]: sGS 219.1.
+[^8]: Fassung gemäss Zirkulationsbeschluss des Universitätsrates vom 1. Oktober 2024, in der Gesetzessammlung nicht veröffentlicht.
+[^9]: In Vollzug ab Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes vom 14. November 2023, sGS 217.1.
+[^10]: In Vollzug ab Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes vom 14. November 2023, sGS 217.1.
+[^11]: In Vollzug ab Vollzugsbeginn des Personalreglements nach Art. 47 des Universitätsgesetzes vom 14. November 2023, sGS 217.1.
+[^12]: sGS 217.11.
+[^13]: sGS 217.15.
+[^14]: sGS 217.11.
+[^15]: sGS 217.15.
+[^16]: sGS 217.32.
+[^17]: sGS 143.1.
+[^18]: sGS 217.32.
+[^19]: sGS 143.1.
+[^20]: sGS 217.32.
+[^21]: sGS 143.1.
+[^22]: sGS 217.32.
+[^23]: sGS 143.1.
