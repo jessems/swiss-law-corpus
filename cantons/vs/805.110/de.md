@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern und die Hospize für Palliative Care"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.lexfind.ch/tolv/245463/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Kosten und der Restbeiträge der öffentlichen
 Hand für die Alters- und Pflegeheime, die
 Wartebetten in den Spitälern und die Hospize
 für Palliative Care
-vom 20.12.2023 (Stand 01.05.2024)
+vom 18.12.2024 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -65,14 +65,14 @@ Kanton finanzierte Tagespauschale für der im Wallis wohnhaften Versicherten, ge
 
 Art. 2
 
-Fakturierbare Kosten 2024
+Fakturierbare Kosten 2025
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 1
 
-a) *
-b) *
+a)
+b)
 c) *
 d) *
 e) *
@@ -101,18 +101,18 @@ Art. 3
 
 Fr. 17,00
 Fr. 33,00
-Fr. 52,00
-Fr. 72,00
-Fr. 94,50
-Fr. 112,00
-Fr. 132,50
-Fr. 152,50
-Fr. 174,50
-Fr. 195,00
-Fr. 214,00
-Fr. 248,00
+Fr. 52,50
+Fr. 72,50
+Fr. 95,00
+Fr. 113,00
+Fr. 133,50
+Fr. 154,00
+Fr. 176,00
+Fr. 197,00
+Fr. 216,50
+Fr. 250,50
 
-Restbeitrag 2024
+Restbeitrag 2025
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -129,16 +129,16 @@ BESA 1
 
 < Fr. 100'000
 
-5,20 *
+5,20
 
-2,20 *
+2,20
 
 BESA 1
 
-von Fr. 100'000 bis Fr. 1,15 *
+von Fr. 100'000 bis Fr. 1,15
 199'999
 
-0,50 *
+0,50
 
 2
 
@@ -169,23 +169,23 @@ BESA 2
 
 < Fr. 100'000
 
-9,65 *
+9,65
 
-4,15 *
+4,15
 
 BESA 2
 
-von Fr. 100'000 bis Fr. 5,65 *
+von Fr. 100'000 bis Fr. 5,65
 199'999
 
-2,40 *
+2,40
 
 BESA 2
 
-von Fr. 200'000 bis Fr. 1,60 *
+von Fr. 200'000 bis Fr. 1,60
 499'999
 
-0,70 *
+0,70
 
 BESA 2
 
@@ -199,106 +199,106 @@ BESA 3
 
 < Fr. 100'000
 
-16,25 *
+16,60 *
 
-6,95 *
+7,10 *
 
 BESA 3
 
-von Fr. 100'000 bis Fr. 12,20 *
+von Fr. 100'000 bis Fr. 12,55 *
 199'999
 
-5,25 *
+5,40 *
 
 BESA 3
 
-von Fr. 200'000 bis Fr. 8,20 *
+von Fr. 200'000 bis Fr. 8,55 *
 499'999
 
-3,50 *
+3,65 *
 
 BESA 3
 
 ≥ Fr. 500'000
 
-0,15 *
+0,50 *
 
-0,05 *
+0,20 *
 
 BESA 4
 
 < Fr. 100'000
 
-23,50 *
+23,85 *
 
-10,10 *
+10,25 *
 
 BESA 4
 
-von Fr. 100'000 bis Fr. 19,50 *
+von Fr. 100'000 bis Fr. 19,85 *
 199'999
 
-8,35 *
+8,50 *
 
 BESA 4
 
-von Fr. 200'000 bis Fr. 15,45 *
+von Fr. 200'000 bis Fr. 15,80 *
 499'999
 
-6,65 *
+6,80 *
 
 BESA 4
 
 ≥ Fr. 500'000
 
-7,40 *
+7,75 *
 
-3,20 *
+3,35 *
 
 BESA 5
 
 < Fr. 100'000
 
-32,55 *
+32,90 *
 
-13,95 *
+14,10 *
 
 BESA 5
 
-von Fr. 100'000 bis Fr. 28,55 *
+von Fr. 100'000 bis Fr. 28,90 *
 199'999
 
-12,20 *
+12,35 *
 
 BESA 5
 
-von Fr. 200'000 bis Fr. 24,50 *
+von Fr. 200'000 bis Fr. 24,85 *
 499'999
 
-10,50 *
+10,65 *
 
 BESA 5
 
 ≥ Fr. 500'000
 
-16,45 *
+16,80 *
 
-7,05 *
+7,20 *
 
 BESA 6
 
 < Fr. 100'000
 
-38,10 *
+38,80 *
 
-16,30 *
+16,60 *
 
 BESA 6
 
-von Fr. 100'000 bis Fr. 34,05 *
+von Fr. 100'000 bis Fr. 34,75 *
 199'999
 
-14,60 *
+14,90 *
 
 3
 
@@ -312,153 +312,153 @@ Anteil Gemeinde (Fr.)
 
 BESA 6
 
-von Fr. 200'000 bis Fr. 30,05 *
+von Fr. 200'000 bis Fr. 30,75 *
 499'999
 
-12,85 *
+13,15 *
 
 BESA 6
 
 ≥ Fr. 500'000
 
-22,00 *
-
-9,40 *
-
-BESA 7
-
-< Fr. 100'000
-
-45,70 *
-
-19,60 *
-
-BESA 7
-
-von Fr. 100'000 bis Fr. 41,70 *
-199'999
-
-17,85 *
-
-BESA 7
-
-von Fr. 200'000 bis Fr. 37,65 *
-499'999
-
-16,15 *
-
-BESA 7
-
-≥ Fr. 500'000
-
-29,60 *
-
-12,70 *
-
-BESA 8
-
-< Fr. 100'000
-
-53,00 *
-
 22,70 *
 
-BESA 8
+9,70 *
 
-von Fr. 100'000 bis Fr. 48,95 *
+BESA 7
+
+< Fr. 100'000
+
+46,40 *
+
+19,90 *
+
+BESA 7
+
+von Fr. 100'000 bis Fr. 42,40 *
 199'999
 
-21,00 *
+18,15 *
+
+BESA 7
+
+von Fr. 200'000 bis Fr. 38,35 *
+499'999
+
+16,45 *
+
+BESA 7
+
+≥ Fr. 500'000
+
+30,30 *
+
+13,00 *
 
 BESA 8
 
-von Fr. 200'000 bis Fr. 44,95 *
+< Fr. 100'000
+
+54,05 *
+
+23,15 *
+
+BESA 8
+
+von Fr. 100'000 bis Fr. 50,00 *
+199'999
+
+21,45 *
+
+BESA 8
+
+von Fr. 200'000 bis Fr. 46,00 *
 499'999
 
-19,25 *
+19,70 *
 
 BESA 8
 
 ≥ Fr. 500'000
 
-36,90 *
+37,95 *
 
-15,80 *
+16,25 *
 
 BESA 9
 
 < Fr. 100'000
 
-61,65 *
+62,70 *
 
-26,45 *
+26,90 *
 
 BESA 9
 
-von Fr. 100'000 bis Fr. 57,65 *
+von Fr. 100'000 bis Fr. 58,70 *
 199'999
 
-24,70 *
+25,15 *
 
 BESA 9
 
-von Fr. 200'000 bis Fr. 53,60 *
+von Fr. 200'000 bis Fr. 54,65 *
 499'999
 
-23,00 *
+23,45 *
 
 BESA 9
 
 ≥ Fr. 500'000
 
-45,55 *
+46,60 *
 
-19,55 *
+20,00 *
 
 BESA 10
 
 < Fr. 100'000
 
-69,30 *
+70,70 *
 
-29,70 *
+30,30 *
 
 BESA 10
 
-von Fr. 100'000 bis Fr. 65,30 *
+von Fr. 100'000 bis Fr. 66,70 *
 199'999
 
-27,95 *
+28,55 *
 
 BESA 10
 
-von Fr. 200'000 bis Fr. 61,25 *
+von Fr. 200'000 bis Fr. 62,65 *
 499'999
 
-26,25 *
+26,85 *
 
 BESA 10
 
 ≥ Fr. 500'000
 
-53,20 *
+54,60 *
 
-22,80 *
+23,40 *
 
 BESA 11
 
 < Fr. 100'000
 
-75,90 *
+77,65 *
 
-32,50 *
+33,25 *
 
 BESA 11
 
-von Fr. 100'000 bis Fr. 71,85 *
+von Fr. 100'000 bis Fr. 73,60 *
 199'999
 
-30,80 *
+31,55 *
 
 4
 
@@ -472,48 +472,48 @@ Anteil Gemeinde (Fr.)
 
 BESA 11
 
-von Fr. 200'000 bis Fr. 67,85 *
+von Fr. 200'000 bis Fr. 69,60 *
 499'999
 
-29,05 *
+29,80 *
 
 BESA 11
 
 ≥ Fr. 500'000
 
-59,80 *
+61,55 *
 
-25,60 *
+26,35 *
 
 BESA 12
 
 < Fr. 100'000
 
-92,95 *
+94,70 *
 
-39,85 *
+40,60 *
 
 BESA 12
 
-von Fr. 100'000 bis Fr. 88,95 *
+von Fr. 100'000 bis Fr. 90,70 *
 199'999
 
-38,10 *
+38,85 *
 
 BESA 12
 
-von Fr. 200'000 bis Fr. 84,90 *
+von Fr. 200'000 bis Fr. 86,65 *
 499'999
 
-36,40 *
+37,15 *
 
 BESA 12
 
 ≥ Fr. 500'000
 
-32,95 *
+33,70 *
 
-76,85 *
+78,60 *
 
 Diese Tarife werden nicht für Personen mit Behinderung in Alters- und
 Pflegeheimen angewendet.
@@ -521,11 +521,11 @@ Pflegeheimen angewendet.
 
 Art. 4
 
-Tagespauschale 2024 für Hospize für Palliative Care
+Tagespauschale 2025 für Hospize für Palliative Care
 
-Für die Hospize für Palliative Care belaufen sich die fakturierbaren Kosten
-auf 685 Franken pro Pflegetag. Dieser Betrag beinhaltet auch die Restfinanzierung der Pflege gemäss KVG sowie die spezifische Subventionierung der
-Pflegeheimen. *
+Für die Hospize für Palliative Care beläuft sich die Tagespauschale auf 690
+Franken pro Pflegetag. Dieser Betrag beinhaltet auch die Restfinanzierung
+der Pflege gemäss KVG sowie die spezifische Subventionierung der Pflegeheimen. *
 1
 
 Art. 5
@@ -542,96 +542,94 @@ dieses Beschlusses beauftragt.
 
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
-20.12.2023 01.01.2024
+18.12.2024 01.01.2025
 
 Erlass
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, a)
-
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, b)
-
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, c)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, d)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, e)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, f)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, g)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, h)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, i)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, j)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, k)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, l)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 3" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 3" /
 "Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Gemeinde (Fr.)"
 
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
 
 6
 
@@ -639,112 +637,92 @@ Art. 3 Abs. 1, Tabelle, "BESA 3" /
 
 Quelle
 Publikation
-Erstfassung RO/AGS 2023136
+Erstfassung RO/AGS 2024144
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 
 805.110
 Beschluss Inkrafttreten Element
 
 Änderung
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
 
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 4" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 4" /
@@ -778,6 +756,26 @@ Art. 3 Abs. 1, Tabelle, "BESA 6" /
 Art. 3 Abs. 1, Tabelle, "BESA 6" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 6" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 8" /
 "Anteil Kanton (Fr.)"
 
 geändert
@@ -809,33 +807,33 @@ geändert
 
 Quelle
 Publikation
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
 
 7
 
@@ -844,59 +842,39 @@ Beschluss Inkrafttreten Element
 
 Änderung
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
 
 8
 
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 8" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 8" /
@@ -930,6 +908,26 @@ Art. 3 Abs. 1, Tabelle, "BESA 9" /
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
 "Anteil Gemeinde (Fr.)"
 
 geändert
@@ -961,65 +959,56 @@ geändert
 
 Quelle
 Publikation
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
 
 805.110
 Beschluss Inkrafttreten Element
 
 Änderung
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
 
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 11" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 11" /
@@ -1046,62 +1035,6 @@ Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Gemeinde (Fr.)"
 Art. 4 Abs. 1
 
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, a)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, b)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, c)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, d)
-
-geändert
-
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-31.01.2024 01.01.2024
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1117,605 +1050,21 @@ geändert
 
 Quelle
 Publikation
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
 
 9
-
-805.110
-Beschluss Inkrafttreten Element
-
-Änderung
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, e)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, f)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, g)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, h)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, i)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, j)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, k)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, l)
-
-geändert
-
-12.06.2024 01.05.2024
-
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-
-geändert
-
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-
-10
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-
-805.110
-Beschluss Inkrafttreten Element
-
-Änderung
-
-12.06.2024 01.05.2024
-
-geändert
-
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-
-11
-
-805.110
-Beschluss Inkrafttreten Element
-
-Änderung
-
-12.06.2024 01.05.2024
-
-geändert
-
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-
-12
-
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-
-805.110
-Beschluss Inkrafttreten Element
-
-Änderung
-
-12.06.2024 01.05.2024
-
-geändert
-
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-12.06.2024 01.05.2024
-28.08.2024 01.05.2024
-
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
-Art. 4 Abs. 1
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024096
-
-13
 
 805.110
 
@@ -1726,957 +1075,346 @@ Beschluss Inkrafttreten Änderung
 
 Erlass
 
-20.12.2023 01.01.2024
-
-Art. 2 Abs. 1, a)
-
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, a)
-
-12.06.2024 01.05.2024
-
-Art. 2 Abs. 1, b)
-
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, b)
-
-12.06.2024 01.05.2024
+18.12.2024 01.01.2025
 
 Art. 2 Abs. 1, c)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, c)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, d)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, d)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, e)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, e)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, f)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, f)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, g)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, g)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, h)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, h)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, i)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, i)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, j)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, j)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, k)
 
-31.01.2024 01.01.2024
-
-Art. 2 Abs. 1, k)
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 Art. 2 Abs. 1, l)
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
-Art. 2 Abs. 1, l)
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 3" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
+"Anteil Gemeinde (Fr.)"
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
-14
+10
+
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
+26.02.2025 01.01.2025
 
 Quelle
 Publikation
-Erstfassung RO/AGS 2023136
+Erstfassung RO/AGS 2024144
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 geändert
-RO/AGS 2024014
+RO/AGS 2025024
 geändert
-RO/AGS 2024066
+RO/AGS 2025024
 
 805.110
 Element
 
 Beschluss Inkrafttreten Änderung
 
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
+Art. 3 Abs. 1, Tabelle, "BESA 4" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 1" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
+Art. 3 Abs. 1, Tabelle, "BESA 5" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 2" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
 "Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 6" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 7" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 8" /
+"Anteil Kanton (Fr.)"
 
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
 
 geändert
 
 Quelle
 Publikation
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-
-15
-
-805.110
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 3" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 4" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-16
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-
-805.110
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 5" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-Quelle
-Publikation
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-
-17
-
-805.110
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Art. 3 Abs. 1, Tabelle, "BESA 6" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 7" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-18
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+
+11
 
 805.110
 Element
@@ -2686,530 +1424,295 @@ Beschluss Inkrafttreten Änderung
 Art. 3 Abs. 1, Tabelle, "BESA 8" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 8" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 8" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 8" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 8" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 8" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 8" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 9" /
+"Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 9" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 10" /
 "Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 10" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Gemeinde (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Kanton (Fr.)"
+Art. 3 Abs. 1, Tabelle, "BESA 11" /
+"Anteil Gemeinde (Fr.)"
 
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+26.02.2025 01.01.2025
+
+geändert
+
+12
 
 Quelle
 Publikation
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-
-19
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
 
 805.110
 Element
 
 Beschluss Inkrafttreten Änderung
 
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 10" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 11" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 11" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 11" /
 "Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 11" /
-"Anteil Gemeinde (Fr.)"
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-20
-
-Quelle
-Publikation
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-
-805.110
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Kanton (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Kanton (Fr.)"
-Art. 3 Abs. 1, Tabelle, "BESA 12" /
-"Anteil Gemeinde (Fr.)"
 Art. 3 Abs. 1, Tabelle, "BESA 12" /
 "Anteil Gemeinde (Fr.)"
 Art. 4 Abs. 1
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
+26.02.2025 01.01.2025
 
 geändert
 
-12.06.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-12.06.2024 01.05.2024
-
-geändert
-
-31.01.2024 01.01.2024
-
-geändert
-
-Art. 4 Abs. 1
-
-28.08.2024 01.05.2024
+26.02.2025 01.01.2025
 
 geändert
 
 Quelle
 Publikation
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024066
-RO/AGS 2024014
-RO/AGS 2024096
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
+RO/AGS 2025024
 
-21
+13
