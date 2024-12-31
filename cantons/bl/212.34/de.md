@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "212.34"
 title: "Verordnung über den Normalarbeitsvertrag für Hauspersonal"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/212.34/versions/2246/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/212.34/versions/4119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2867"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Normalarbeitsvertrag für Hauspersonal
 
-Vom 15.12.1998 (Stand 01.01.2019)
+Vom 15.12.1998 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -341,7 +341,7 @@ beschliesst:
 
 <sup>1</sup> Arbeitgeberschaft und Hauspersonal haben die Vorschriften über die Einwohnerkontrolle (Schriftenabgabe), die Beitragspflicht an AHV, IV und BVG sowie die Erwerbsersatzordnung (EO) zu beachten.
 
-<sup>2</sup> Die Arbeitgeberschaft, die ausländisches Personal anstellen will, hat sich vor Vertragsabschluss beim Amt für Migration und Bürgerrecht und beim Kantonalen Amt für Industrie, Gewerbe und Arbeit über die erforderlichen Bewilligungen und Auflagen zu erkundigen. \*
+<sup>2</sup> Die Arbeitgeberschaft, die ausländisches Personal anstellen will, hat sich vor Vertragsabschluss beim Amt für Migration, Integration und Bürgerrecht und beim Kantonalen Amt für Industrie, Gewerbe und Arbeit über die erforderlichen Bewilligungen und Auflagen zu erkundigen. \*
 
 ###### § 35 Aufhebung bisherigen Rechts
 
@@ -368,6 +368,7 @@ GS 33.0455
 | 15.01.2013 | 01.03.2013 | § 34 Abs. 2 | geändert | wg. GS 38.12 |
 | 28.10.2014 | 01.01.2015 | § 33 Abs. 1 | geändert | GS 2014.107 |
 | 05.06.2018 | 01.01.2019 | § 34 Abs. 2 | geändert | GS 2018.040 |
+| 17.12.2024 | 01.01.2025 | § 34 Abs. 2 | geändert | GS 2024.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -381,6 +382,7 @@ GS 33.0455
 | § 33 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 34 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 34 Abs. 2 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 34 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 
 [^1]: GS 28.87, aufgehoben per 1. April 2003 und ersetzt durch die Fassung vom 17. Oktober 2002, GS 34.0809, SGS 212
 [^2]: SR 832.20
