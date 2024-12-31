@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.4"
 title: "Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.4/versions/1836/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.4/versions/1904/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13477"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 30.10.1994 (Stand 01.01.2024)
+vom 30.10.1994 (Stand 01.01.2025)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -734,7 +734,7 @@ als Gesetz:
 
 <sup>2</sup> Der Regierungsrat erlässt die für eine gleichmässige Bewertung von nichtlandwirtschaftlichen Grundstücken notwendigen Ausführungsbestimmungen. Es kann eine schematische, formelmässige Bewertung vorgesehen werden, wobei jedoch den Qualitätsmerkmalen der Grundstücke, die im Falle der Veräusserung auch den Kaufpreis massgeblich beeinflussen würden, angemessen Rechnung zu tragen ist. Die Formel ist so zu wählen, dass die am oberen Rand der Bandbreite liegenden Schätzungen nicht über 90 Prozent des effektiven Verkehrswerts liegen. \*
 
-<sup>3</sup> Führt in Einzelfällen die formelmässige Bewertung dennoch zu einem höheren Steuerwert, ist eine individuelle Schätzung vorzunehmen. \*
+<sup>3</sup> Entspricht der Steuerwert nicht den tatsächlichen Verhältnissen, kann er mittels individueller Schätzung nach anerkannten Grundsätzen der Liegenschaftenschätzung ermittelt werden. \*
 
 <sup>4–5</sup> … \*
 
@@ -745,7 +745,7 @@ als Gesetz:
 <sup>2</sup> Der Netto-Steuerwert dient der Berechnung der:
 
 - a. steuerbaren Vermögenswerte nichtlandwirtschaftlicher Grundstücke sowie landwirtschaftlicher Grundstücke gemäss Art. 47 Abs. 3 und 4 dieses Gesetzes;
-- b. Eigenmietwerte der Gebäude auf solchen Grundstücken;
+- b. \* …
 - c. \* Minimalsteuer auf nichtlandwirtschaftlichen Grundstücken und Grundstücken gemäss Art. 47 Abs. 3 dieses Gesetzes von natürlichen und juristischen Personen.
 
 ###### Art. 47 Landwirtschaftliche Grundstücke
@@ -3538,7 +3538,8 @@ geändert durch
 - Nachtrag vom 5. Dezember 2018 (OGS 2018, 42), Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 2),
 - Nachtrag vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS 2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019, Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis der Volksabstimmung vom 22. September 2019 (OGS 2019, 44 und 47), in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47),
 - Nachtrag vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6),
-- Nachtrag vom 26. Oktober 2023 (OGS 2023, 29), Botschaft und Vorlage des Regierungsrats vom 2. Mai 2023, Kantonsratssitzungen vom 14. September und 26. Oktober 2023 (22.23.03), in Kraft seit 1. Januar 2024 (OGS 2023, 35)
+- Nachtrag vom 26. Oktober 2023 (OGS 2023, 29), Botschaft und Vorlage des Regierungsrats vom 2. Mai 2023, Kantonsratssitzungen vom 14. September und 26. Oktober 2023 (22.23.03), in Kraft seit 1. Januar 2024 (OGS 2023, 35),
+- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37)
 
 OGS 1995, 41
 
@@ -4398,6 +4399,8 @@ OGS 1995, 41
 | 26.10.2023 | 01.01.2024 | Art. 190b | eingefügt | OGS 2023, 29 |
 | 26.10.2023 | 01.01.2024 | Art. 195 Abs. 1, e. | geändert | OGS 2023, 29 |
 | 26.10.2023 | 01.01.2024 | Art. 195 Abs. 1, f. | eingefügt | OGS 2023, 29 |
+| 23.05.2024 | 01.01.2025 | Art. 45 Abs. 3 | geändert | OGS 2024, 36 |
+| 23.05.2024 | 01.01.2025 | Art. 46 Abs. 2, b. | aufgehoben | OGS 2024, 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -4604,8 +4607,10 @@ OGS 1995, 41
 | Art. 45 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 45 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 45 Abs. 3 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 45 Abs. 3 | 23.05.2024 | 01.01.2025 | geändert | OGS 2024, 36 |
 | Art. 45 Abs. 4 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
 | Art. 45 Abs. 5 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
+| Art. 46 Abs. 2, b. | 23.05.2024 | 01.01.2025 | aufgehoben | OGS 2024, 36 |
 | Art. 46 Abs. 2, c. | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
 | Art. 47 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 47 Abs. 4 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
