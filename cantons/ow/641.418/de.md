@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.418"
 title: "Ausführungsbestimmungen über die Errichtung des steuerlichen Nachlassinventars"
 lang: "de"
-version: "2001-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.418/versions/729/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.418/versions/1912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12624"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Errichtung des steuerlichen Nachlassinventars
 
-vom 06.06.1995 (Stand 01.01.2001)
+vom 06.06.1995 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,9 +25,9 @@ beschliesst:
 
 ###### Art. 1 \* Inventarbehörde
 
-<sup>1</sup> Zuständige Behörde für die Inventaraufnahme und die Siegelung ist die kantonale Steuerverwaltung.
+<sup>1</sup> Zuständige Behörde für die Inventaraufnahme und die Siegelung ist die Steuerverwaltung. \*
 
-<sup>2</sup> Innerhalb der kantonalen Steuerverwaltung nimmt die Abteilung Sondersteuern die Aufgabe wahr.
+<sup>2</sup> … \*
 
 ###### Art. 2 Inventarpflicht
 
@@ -35,11 +35,11 @@ beschliesst:
 
 ###### Art. 3 \* Meldung von Zivilstandsamt und Gemeindekanzlei
 
-<sup>1</sup> Das Zivilstandsamt des letzten steuerrechtlichen Wohnsitzes oder Aufenthalts meldet jeden Todesfall, die Gemeindekanzlei jede Testamentseröffnung mit Abschrift des Testaments der kantonalen Steuerverwaltung innerhalb von acht Tagen.
+<sup>1</sup> Das Zivilstandsamt des letzten steuerrechtlichen Wohnsitzes oder Aufenthalts meldet jeden Todesfall, die Gemeindekanzlei jede Testamentseröffnung mit Abschrift des Testaments der Steuerverwaltung innerhalb von acht Tagen. \*
 
 ###### Art. 4 Anwendbares Recht
 
-<sup>1</sup> Die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^4] ist auch auf die Inventaraufnahme und die Siegelung nach kantonalem Steuerrecht sachgemäss anwendbar.
+<sup>1</sup> Die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^4] ist auch auf die Inventaraufnahme und die Siegelung nach kantonalem Steuerrecht sinngemäss anwendbar. \*
 
 ###### Art. 5 Aufhebung bisherigen Rechts
 
@@ -55,7 +55,8 @@ Ursprüngliche Fundstelle: OGS 1995, 83
 
 geändert durch
 
-- Nachtrag vom 20. März 2001, in Kraft rückwirkend seit 1. Januar 2001 (OGS 2001, 31)
+- Nachtrag vom 20. März 2001, in Kraft rückwirkend seit 1. Januar 2001 (OGS 2001, 31),
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
 
 OGS 1995, 83
 
@@ -66,6 +67,10 @@ OGS 1995, 83
 | 06.06.1995 | 01.07.1995 | Erlass | Erstfassung | OGS 1995, 83 |
 | 20.03.2001 | 01.01.2001 | Art. 1 | totalrevidiert | OGS 2001, 31 |
 | 20.03.2001 | 01.01.2001 | Art. 3 | totalrevidiert | OGS 2001, 31 |
+| 26.11.2024 | 01.01.2025 | Art. 1 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 1 Abs. 2 | aufgehoben | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 4 Abs. 1 | geändert | OGS 2024, 38 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -73,7 +78,11 @@ OGS 1995, 83
 |---|---|---|---|---|
 | Erlass | 06.06.1995 | 01.07.1995 | Erstfassung | OGS 1995, 83 |
 | Art. 1 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 31 |
+| Art. 1 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 1 Abs. 2 | 26.11.2024 | 01.01.2025 | aufgehoben | OGS 2024, 38 |
 | Art. 3 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 31 |
+| Art. 3 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 4 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
 
 [^1]: GDB 641.4
 [^2]: SR 642.11
