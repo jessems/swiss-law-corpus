@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "914.12"
 title: "Verordnung über die Berufe im Gesundheitswesen"
 lang: "de"
-version: "2018-11-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/914.12/versions/2334/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/914.12/versions/4001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3809"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Berufe im Gesundheitswesen
 
-Vom 17.03.2009 (Stand 01.11.2018)
+Vom 17.03.2009 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -198,15 +198,25 @@ beschliesst:
 - a. im Besitz eines eidgenössischen oder eidgenössisch anerkannten Apotheker-Diploms sind und
 - b. sich in einer anerkannten Weiterbildung gemäss dem Bundesgesetz über die Medizinalberufe befinden.
 
-<sup>2</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist berechtigt, die Stellvertretung von in fachlicher Eigenverantwortung tätigen Personen stundenweise, für maximal einen Tag pro Woche sowie maximal vier Wochen Ferien oder Krankheitsvertretung pro Jahr zu übernehmen, sofern in diesen Zeiträumen eine Person mit Bewilligung zur fachlich eigenverantwortlichen Berufsausübung für Rückfragen erreichbar ist.
+<sup>2</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist berechtigt, die Stellvertretung von in fachlicher Eigenverantwortung tätigen Personen stundenweise, für maximal 2 Tage pro Woche sowie maximal 6 Wochen Ferien oder Krankheitsvertretung pro Jahr, wovon maximal 4 Wochen am Stück, zu übernehmen, sofern in diesen Zeiträumen eine Person mit Bewilligung zur fachlich eigenverantwortlichen Berufsausübung für Rückfragen erreichbar ist. \*
 
-<sup>3</sup> Die Bewilligung zur Ausübung des Apothekerberufes mit eingeschränkter Stellvertreterfunktion ist auf die in der Bewilligung bezeichnete Apotheke beschränkt und auf 3 Jahre befristet. Eine Verlängerung ist in begründeten Fällen möglich, sofern die Fortbildungspflicht erfüllt ist.
+<sup>3</sup> Die Bewilligung zur Ausübung des Apothekerberufes mit eingeschränkter Stellvertreterfunktion ist auf maximal 2 Apotheken beschränkt und auf 3 Jahre befristet. Eine Verlängerung ist in begründeten Fällen möglich, sofern die Fortbildungspflicht erfüllt ist. \*
 
 ## 2.3 Drogistinnen und Drogisten
 
-###### § 20 Stellvertreterinnen und Stellvertreter
+###### § 20 \* …
 
-<sup>1</sup> Eine Bewilligung zur Tätigkeit als Stellvertreterin oder Stellvertreter wird an Personen erteilt, welche die höhere eidgenössische Fachprüfung für Drogistinnen und Drogisten bestanden haben. Die Bewilligung ist für alle Drogerien im Kanton gültig und unbefristet.
+###### § 20a \* Tätigkeit mit eingeschränkter Stellvertreterfunktion
+
+<sup>1</sup> Eine Bewilligung zur Ausübung des Drogistenberufs mit eingeschränkter Stellvertreterfunktion wird an Personen erteilt, welche:
+
+- a. über ein eidgenössisches Fähigkeitszeugnis als Drogistin oder Drogist verfügen;
+- b. eine 2-jährige praktische Tätigkeit als Drogistin oder Drogist nachweisen;
+- c. eine Zusatzausbildung absolviert haben, welche sie dazu befähigt, die fachtechnische Verantwortung in einer Drogerie eingeschränkt zu übernehmen.
+
+<sup>2</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist berechtigt, die Stellvertretung von in fachlicher Eigenverantwortung tätigen Personen stundenweise, für maximal 2 Tage pro Woche sowie maximal 6 Wochen Ferien oder Krankheitsvertretung pro Jahr, wovon maximal 4 Wochen am Stück, zu übernehmen, sofern in diesen Zeiträumen eine Person mit Bewilligung zur fachlich eigenverantwortlichen Berufsausübung für Rückfragen erreichbar ist.
+
+<sup>3</sup> Die Bewilligung zur Ausübung des Drogistenberufs mit eingeschränkter Stellvertreterfunktion ist auf die in der Bewilligung bezeichnete Drogerie beschränkt und auf 3 Jahre befristet. Eine Verlängerung ist möglich.
 
 ## 2.4 Weitere Leistungserbringer in der obligatorischen Krankenpflegeversicherung
 
@@ -318,6 +328,10 @@ beschliesst:
 
 <sup>1</sup> Stellvertreterbewilligungen für Apothekerinnen und Apotheker, welche vor dem 1. Januar 2018 erteilt wurden, behalten ihre Gültigkeit.
 
+###### § 36 \* Übergangsbestimmung zur Änderung vom 12. November 2024
+
+<sup>1</sup> Stellvertreterbewilligungen für Drogistinnen und Drogisten, welche vor dem 1. Januar 2025 erteilt worden sind, behalten ihre Gültigkeit.
+
 ###### § 37 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
@@ -346,6 +360,11 @@ GS 36.0988
 | 23.10.2018 | 01.11.2018 | § 19a | eingefügt | GS 2018.066 |
 | 23.10.2018 | 01.11.2018 | § 35 Abs. 1 | aufgehoben | GS 2018.066 |
 | 23.10.2018 | 01.11.2018 | § 35a | eingefügt | GS 2018.066 |
+| 12.11.2024 | 01.01.2025 | § 19a Abs. 2 | geändert | GS 2024.052 |
+| 12.11.2024 | 01.01.2025 | § 19a Abs. 3 | geändert | GS 2024.052 |
+| 12.11.2024 | 01.01.2025 | § 20 | aufgehoben | GS 2024.052 |
+| 12.11.2024 | 01.01.2025 | § 20a | eingefügt | GS 2024.052 |
+| 12.11.2024 | 01.01.2025 | § 36 | eingefügt | GS 2024.052 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -354,12 +373,17 @@ GS 36.0988
 | Erlass | 17.03.2009 | 01.04.2009 | Erstfassung | GS 36.0988 |
 | § 19 | 23.10.2018 | 01.11.2018 | aufgehoben | GS 2018.066 |
 | § 19a | 23.10.2018 | 01.11.2018 | eingefügt | GS 2018.066 |
+| § 19a Abs. 2 | 12.11.2024 | 01.01.2025 | geändert | GS 2024.052 |
+| § 19a Abs. 3 | 12.11.2024 | 01.01.2025 | geändert | GS 2024.052 |
+| § 20 | 12.11.2024 | 01.01.2025 | aufgehoben | GS 2024.052 |
+| § 20a | 12.11.2024 | 01.01.2025 | eingefügt | GS 2024.052 |
 | § 22 | 22.06.2010 | 01.07.2010 | totalrevidiert | GS 37.169 |
 | § 23 | 22.06.2010 | 01.07.2010 | totalrevidiert | GS 37.169 |
 | § 24 | 22.06.2010 | 01.07.2010 | aufgehoben | GS 37.169 |
 | § 25 | 22.06.2010 | 01.07.2010 | totalrevidiert | GS 37.169 |
 | § 35 Abs. 1 | 23.10.2018 | 01.11.2018 | aufgehoben | GS 2018.066 |
 | § 35a | 23.10.2018 | 01.11.2018 | eingefügt | GS 2018.066 |
+| § 36 | 12.11.2024 | 01.01.2025 | eingefügt | GS 2024.052 |
 
 [^1]: GS 36.0808, SGS 901
 [^2]: GS 36.0808, SGS 901
