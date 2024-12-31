@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/121_125_70"
 title: "Ordinanza del 23 gennaio 1931 sull'emissione di obbligazioni fondiarie (OAF)"
 short: "OOF"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20230101/it/xml/fedlex-data-admin-ch-eli-cc-47-121_125_70-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20250101/it/xml/fedlex-data-admin-ch-eli-cc-47-121_125_70-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
 211.423.41
 
-Ordinanza <br>sull’emissione di obbligazioni fondiarie (OOF)<sup>[^1]</sup>
+Ordinanza <br>sull’emissione di obbligazioni fondiarie
 
-del 23 gennaio 1931 (Stato 1° gennaio 2023)
+(OOF)<sup>[^1]</sup>
+
+del 23 gennaio 1931 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -95,9 +97,7 @@ Il registro dei pegni dei membri di una centrale (art. 21 della legge) si compon
   - 11. il valore di stima;
   - 12. il limite di prestito;
   - 13. osservazioni circa eventuali modificazioni del pegno.
-
-L’inventario può essere tenuto in forma di schedario o, conformemente al capoverso 5, in forma di lista EED.
-
+- L’inventario può essere tenuto in forma di schedario o, conformemente al capoverso 5, in forma di lista EED.
 - b.
   un giornale indicante:
   - 1. la data dell’iscrizione;
@@ -144,21 +144,27 @@ Il registro dei pegni delle centrali (art. 16 della legge) va disposto nello ste
 
 <sup>2</sup> Come copertura completiva ai sensi dell’articolo 25 della legge sono ammesse anche le ricognizioni di debito quotate in borsa per le quali la Confederazione ha accordato una garanzia o una fideiussione.
 
-###### Art. 15[^15]
+###### Art. 14b[^15] Copertura minima
+
+<sup>1</sup> Il valore nominale della copertura dei mutui dei membri deve ammontare in ogni momento almeno al 110 per cento del valore nominale dei mutui delle centrali. Se nell’aggregato di copertura sono contenuti crediti ipotecari che i membri hanno concesso derogando alle prescrizioni delle loro direttive interne relative alla sostenibilità di cui all’articolo 72*d* dell’ordinanza del 1° giugno 2012[^16] sui fondi propri, il valore applicabile è pari al 115 per cento.
+
+<sup>2</sup> Il valore della copertura dei mutui computabile tenendo conto dei limiti di prestito deve ammontare in ogni momento almeno al 108 per cento del valore nominale dei mutui delle centrali. L’Autorità federale di vigilanza sui mercati finanziari (FINMA) può stabilire un livello minimo di copertura più elevato, in particolare per tenere conto dei maggiori rischi nell’aggregato di copertura.
+
+###### Art. 15[^17]
 
 <sup>1</sup> Se un credito ipotecario di grado precedente (art. 34 della legge) è fornito come copertura, il credito di grado posteriore non entra in linea di conto se non con la deduzione del 15% del credito anteriore.
 
 <sup>2</sup> Se, oltre al credito dato in pegno, gravano altri crediti di ugual grado, la copertura del pegno totale deve parimenti esser ridotta del 15% dell’ammontare creditizio dei terzi.
 
-###### Art. 16[^16]
+###### Art. 16[^18]
 
 ###### Art. 17
 
 Per i crediti su pegni manuali a’ sensi dell’articolo 19 della legge si intendono dei mutui di somme fisse a scadenze fisse o disdicibili entro tre mesi almeno e garantiti da pegno manuale.
 
-# V. Bilancio, conto economico e rapporto di gestione[^17]
+# V. Bilancio, conto economico, rapporto di gestione e pubblicazione[^19]
 
-###### Art. 18[^18] Bilanci intermedi[^19]
+###### Art. 18[^20] Bilanci intermedi[^21]
 
 <sup>1</sup>
 
@@ -173,18 +179,16 @@ Le due centrali sono tenute ad allestire un bilancio intermedio alla fine di ogn
 - 1.1.5 Cartelle di rendita fondiaria
 - 1.2 Attivi disponibili:
 - 1.2.1 Investimenti ipotecari (altre cartelle di rendita fondiaria, cartelle ipotecarie e ipoteche)
-- 1.2.2[^20] Valori mobiliari che possono essere oggetto di repo nei confronti della BNS
-- 1.2.3[^21] Obbligazioni fondiarie emesse dalla centrale
-- 1.2.4[^22] Obbligazioni svizzere
-- 1.2.5[^23] Crediti a vista presso banche
-- 1.2.6[^24] Crediti a termine presso banche
-- 1.2.7[^25] Cassa, conti correnti
-- 1.2.8[^26] Immobili appartenenti alla centrale
-- 1.2.9[^27] Costi d’emissione da ammortizzare
-- [tab] 1.2.10[^28]Altri attivi
-- [tab] 1.2.11[^29]*...*
-- 1.2.10 Costi d’emissione da ammortizzare
-- 1.2.11 Altri attivi
+- 1.2.2[^22] Valori mobiliari che possono essere oggetto di repo nei confronti della BNS
+- 1.2.3[^23] Obbligazioni fondiarie emesse dalla centrale
+- 1.2.4[^24] Obbligazioni svizzere
+- 1.2.5[^25] Crediti a vista presso banche
+- 1.2.6[^26] Crediti a termine presso banche
+- 1.2.7[^27] Cassa, conti correnti
+- 1.2.8[^28] Immobili appartenenti alla centrale
+- 1.2.9[^29] Costi d’emissione da ammortizzare
+- 1.2.10[^30] Altri attivi
+- 1.2.11[^31] .*..*
 - 1.3 Capitale sociale non versato
 - 1.4 Perdita riportata
 - 1.5 *Totale del bilancio*
@@ -203,17 +207,17 @@ Le due centrali sono tenute ad allestire un bilancio intermedio alla fine di ogn
 
 <sup>2</sup> Fanno parte del capitale proprio, nel senso dell’articolo 10 della legge, oltre al capitale sociale versato, alle riserve portate in bilancio e al saldo attivo riportato dall’esercizio precedente, il 75 per cento del capitale sociale non versato per il quale la centrale è in possesso di un impegno scritto dei membri.
 
-<sup>2bis</sup> e<sup>2ter</sup> ...[^30]
+<sup>2bis</sup> e<sup>2ter</sup> ...[^32]
 
 <sup>3</sup> In ogni bilancio intermedio dovrà inoltre figurare la somma degli interessi annui versati sulle obbligazioni fondiarie e il prodotto degli interessi annui della loro copertura, come pure la proporzione tra i mezzi propri e la totalità dei fondi di terzi.
 
-###### Art. 19[^31]
+###### Art. 19[^33]
 
 Il bilancio annuale delle due centrali conterrà le medesime rubriche dei bilanci intermedi, più l’indicazione dell’utile o della perdita dell’esercizio.
 
-###### Art. 20[^32] Conto economico[^33]
+###### Art. 20[^34] Conto economico[^35]
 
-Il conto economico delle due centrali conterrà almeno le seguenti rubriche:[^34]
+Il conto economico delle due centrali conterrà almeno le seguenti rubriche:[^36]
 
 - 1. Entrate
 - 1.1 Interessi attivi su
@@ -222,7 +226,7 @@ Il conto economico delle due centrali conterrà almeno le seguenti rubriche:[^34
 - 1.1.1.2 Mutui a istituti che non fanno parte della centrale
 - 1.1.1.3 Rescrizioni della Confederazione, dei Cantoni e dei Comuni
 - 1.1.1.4 Cartelle di rendita fondiaria
-- 1.1.2[^35] Attivi disponibili
+- 1.1.2[^37] Attivi disponibili
 - 1.1.2.1 Investimenti ipotecari (altre cartelle di rendita fondiaria, cartelle ipotecarie e ipoteche)
 - 1.1.2.2 Valori mobiliari che possono essere oggetto di repo nei confronti della BNS
 - 1.1.2.3 Obbligazioni fondiarie emesse dalla centrale
@@ -249,7 +253,7 @@ Il conto economico delle due centrali conterrà almeno le seguenti rubriche:[^34
 - 2.8 Utile dell’esercizio
 - 2.9 *Totale*
 
-###### Art. 21[^36]
+###### Art. 21[^38]
 
 <sup>1</sup> Le centrali delle obbligazioni fondiarie allestiscono per ogni esercizio un rapporto di gestione. Quest’ultimo consta dei conti annuali e del rapporto annuale.
 
@@ -259,21 +263,38 @@ Il conto economico delle due centrali conterrà almeno le seguenti rubriche:[^34
 
 <sup>4</sup> L’attestato della società di audit deve essere riprodotto nel rapporto di gestione.
 
-# Va.[^37] Informazioni fornite dalla persona incaricata in caso di provvedimenti dell’Autorità federale di vigilanza sui mercati finanziari
+###### Art. 21a[^39] Pubblicazione
 
-**Art. 21**a
+Le centrali devono pubblicare almeno semestralmente ed entro due mesi dal giorno di riferimento del bilancio intermedio le seguenti informazioni:
 
-<sup>1</sup> Se l’Autorità federale di vigilanza sui mercati finanziari (FINMA) ordina nei confronti di un membro provvedimenti secondo gli articoli 40 e 40*a* della legge, la persona incaricata dalla FINMA può fornire alle centrali tutte le informazioni necessarie all’adempimento dei loro compiti.
+- a. il valore delle obbligazioni fondiarie e della copertura;
+- b. la ripartizione dell’aggregato di copertura per sede e tipologia dell’immobile e in base all’entità dei singoli crediti di copertura;
+- c. il prodotto degli interessi delle obbligazioni fondiarie e della copertura;
+- d. il rischio di cambio;
+- e. la struttura delle scadenze delle obbligazioni fondiarie e della copertura;
+- f. la quota dei crediti di copertura scaduti da più di 90 giorni.
+
+# Va.[^40] Informazioni fornite dalla persona incaricata in caso di provvedimenti dell’Autorità federale di vigilanza sui mercati finanziari
+
+###### Art. 21a<sup>bis</sup>[^41]
+
+<sup>1</sup> Se la FINMA ordina nei confronti di un membro provvedimenti secondo gli articoli 40 e 40*a* della legge, la persona incaricata dalla FINMA può fornire alle centrali tutte le informazioni necessarie all’adempimento dei loro compiti.[^42]
 
 <sup>2</sup> La persona incaricata informa periodicamente le centrali sull’applicazione dei provvedimenti, qualora ne sia interessata.
 
-# VI. Entrata in vigore[^38]
+# Vb.[^43] Disposizione transitoria della modifica del 29 novembre 2023
 
-###### Art. 22 a 24[^39]
+###### Art. 21b
+
+La pubblicazione secondo l’articolo 21*a* avviene per la prima volta alla data di riferimento del 31 dicembre 2025. Nel singolo caso la FINMA può ammettere una data di riferimento successiva nel 2026.
+
+# VI. Entrata in vigore[^44]
+
+###### Art. 22 a 24[^45]
 
 ###### Art. 25
 
-La presente ordinanza entra in vigore il 1° febbraio 1931, contemporaneamente alla legge federale del 25 giugno 1930[^40] sull’emissione di obbligazioni fondiarie.
+La presente ordinanza entra in vigore il 1° febbraio 1931, contemporaneamente alla legge federale del 25 giugno 1930[^46] sull’emissione di obbligazioni fondiarie.
 
 Moduli N. 1 a 3
 
@@ -291,13 +312,13 @@ Moduli N. 1 a 3
 [^12]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^13]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^14]: Introdotto dall’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^15]: Nuovo testo giusta il n. I del DCF del 31 gen. 1968, in vigore dal 15 feb. 1968 (RU 1968 214).
-[^16]: Abrogato dal n. I dell’O del 16 apr. 1986, con effetto dal 1° lug. 1986 (RU 1986 694).
-[^17]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^18]: Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989 (RU 1988 1708).
-[^19]: Introdotto dall’all. n. 1dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^20]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^21]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^15]: Introdotto dall’all. n. 1 dell’O del 29 nov. 2023 sui fondi propri, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^16]: RS 952.03
+[^17]: Nuovo testo giusta il n. I del DCF del 31 gen. 1968, in vigore dal 15 feb. 1968 (RU 1968 214).
+[^18]: Abrogato dal n. I dell’O del 16 apr. 1986, con effetto dal 1° lug. 1986 (RU 1986 694).
+[^19]: Nuovo testo giusta l’all. n. 1 dell’O del 29 nov. 2023 sui fondi propri, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^20]: Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989 (RU 1988 1708).
+[^21]: Introdotto dall’all. n. 1dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^22]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^23]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^24]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
@@ -305,15 +326,21 @@ Moduli N. 1 a 3
 [^26]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^27]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^28]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^29]: Abrogato dall’all. n. 1 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 804).
-[^30]: Introdotti dal n. I dell’O del 18 feb. 2009, in vigore dal 1° mar. 2009 al 31 dic. 2014 (RU 2009 823).
-[^31]: Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989 (RU 1988 1708).
-[^32]: Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989 (RU 1988 1708).
-[^33]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^34]: Nuovo testo giusta l’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^35]: Nuovo testo giusta l’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^36]: Nuovo testo giusta l’all. n. 4 all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^37]: Introdotta dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^38]: Nuovo testo giusta il n. I dell’O del 20 ott. 1982, in vigore dal 1° gen. 1983 (RU 1982 1879).
-[^39]: Abrogati dal n. I dell’O del 20 ott. 1982, con effetto dal 1° gen. 1983 (RU 1982 1879).
-[^40]: Ora: L sulle obbligazioni fondiarie.
+[^29]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^30]: Nuovo testo giusta l’all. n.1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^31]: Abrogato dall’all. n. 1 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 804).
+[^32]: Introdotti dal n. I dell’O del 18 feb. 2009, in vigore dal 1° mar. 2009 al 31 dic. 2014 (RU 2009 823).
+[^33]: Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989 (RU 1988 1708).
+[^34]: Nuovo testo giusta il n. I dell’O del 26 set. 1988, in vigore dal 1° gen. 1989 (RU 1988 1708).
+[^35]: Introdotto dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^36]: Nuovo testo giusta l’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^37]: Nuovo testo giusta l’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^38]: Nuovo testo giusta l’all. n. 4 all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+[^39]: Introdotto dall’all. n. 1 dell’O del 29 nov. 2023 sui fondi propri, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^40]: Introdotta dall’all. n. 1 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^41]: Originario art. 21a.
+[^42]: Nuovo testo giusta l’all. n. 1 dell’O del 29 nov. 2023 sui fondi propri, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^43]: Introdotto dall’all. n. 1 dell’O del 29 nov. 2023 sui fondi propri, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^44]: Nuovo testo giusta il n. I dell’O del 20 ott. 1982, in vigore dal 1° gen. 1983 (RU 1982 1879).
+[^45]: Abrogati dal n. I dell’O del 20 ott. 1982, con effetto dal 1° gen. 1983 (RU 1982 1879).
+[^46]: Ora: L sulle obbligazioni fondiarie.
