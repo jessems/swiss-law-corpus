@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249533/de"
+version: "2025-01-03"
+source: "https://www.lexfind.ch/tolv/249972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -16,18 +16,18 @@ Kanton Zug
 Gesetz
 über die Organisation der Zivil- und Strafrechtspflege
 (Gerichtsorganisationsgesetz, GOG)
-Vom 26. August 2010 (Stand 1. Januar 2025)
+Vom 26. August 2010 (Stand 3. Januar 2025)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf
-• Art. 14 und Art. 445 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 20071),
-•Art. 4, Art. 5, Art. 54 Abs. 2, Art. 68 Abs. 2 lit. d, Art. 129, Art. 142 Abs. 3
-und Art. 356 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 20082),
-• Art. 6 Abs. 2, Art. 7 Abs. 3 und Art. 8 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 20093),
-• Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 19374),
-• Art. 13 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung
-und Konkurs (SchKG)5)
-• § 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1 der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar
+gestützt auf Art. 14 und Art. 445 der Schweizerischen Strafprozessordnung
+(Strafprozessordnung, StPO) vom 5. Oktober 2007 1), auf Art. 4, Art. 5,
+Art. 54 Abs. 2, Art. 68 Abs. 2 lit. d, Art. 129, Art. 142 Abs. 3 und Art. 356
+der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom
+19. Dezember 20082), auf Art. 6 Abs. 2, Art. 7 Abs. 3 und Art. 8 der
+Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung,
+JStPO) vom 20. März 20093), auf Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 19374), auf Art. 13 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG) 5)
+sowie auf § 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1
+der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar
 18946), *
 beschliesst:
 
@@ -103,18 +103,32 @@ Zuständigkeit, Kompetenzkonflikte
 1
 Die Justizbehörden prüfen ihre Zuständigkeit von Amtes wegen.
 2
-Das Plenum des Obergerichts entscheidet endgültig über Kompetenzkonflikte zwischen seinen Abteilungen.
+Das Plenum des Obergerichts entscheidet endgültig über Kompetenzkonflikte zwischen seinen Abteilungen. Über alle übrigen Kompetenzkonflikte
+entscheidet endgültig die Justizverwaltungsabteilung des Obergerichts. *
 § 6
 Weiterleitung
 1
 Eingaben oder Zahlungen an eine unzuständige kantonale oder gemeindliche Behörde sind von Amtes wegen und unter Mitteilung an die Absenderin
 oder den Absender an die zuständige Justizbehörde weiterzuleiten.
 2
-Für die Einhaltung der Frist ist der Zeitpunkt der Einreichung an die unzuständige Behörde massgebend.
+…*
 § 7
 Verfahrenssprache
 1
 Die Verfahrenssprache ist Deutsch.
+2
+Zivilverfahren können mit dem Einverständnis des jeweiligen Spruchkörpers ganz oder teilweise in den in Art. 129 Abs. 2 und Art. 251a Abs. 2
+ZPO7) vorgesehenen Sprachen geführt werden. Ein Anspruch der Parteien,
+das Verfahren in einer anderen Sprache als Deutsch zu führen, besteht
+nicht. *
+
+7)
+
+SR 272
+
+3
+
+161.1
 § 8
 Änderung des Zustellungsdomizils
 1
@@ -124,10 +138,6 @@ Zeugen, haben während eines Verfahrens der Justizbehörde Änderungen ihres Woh
 2
 Unterbleibt die Mitteilung, so gilt der Versuch der Zustellung an die bisherige Adresse als rechtswirksame Zustellung. Vorbehalten bleiben besondere
 Vorschriften über die Zustellung in den Prozessordnungen.
-
-3
-
-161.1
 § 9
 Publikationsorgan
 1
@@ -148,34 +158,32 @@ Dezember), Weihnachten (25. Dezember) und Stephanstag (26. Dezember).
 Sitz, Ort der Verfahrenshandlungen
 1
 Der Sitz der Justizbehörden ist Zug. Die Friedensrichterämter haben ihren
-Sitz in ihrer oder der gemäss § 37 festgelegten Gemeinde.
+Sitz in ihrer oder der gemäss § 37b festgelegten Gemeinde. *
 2
 Die Justizbehörden nehmen die Verfahrenshandlungen grundsätzlich an
-ihrem Sitz vor und halten Sitzungen in den ihnen zugewiesenen Räumlichkeiten ab.
+ihrem Sitz vor und halten Sitzungen in den ihnen zugewiesenen Räumlichkeiten ab. Mit Einverständnis des jeweiligen Spruchkörpers ist bei Beratungen eine virtuelle Teilnahme mittels elektronischer Mittel zur Ton- und
+Bildübertragung, insbesondere mittels Videokonferenz, möglich. *
 3
 Die Verfahrens- oder Prozessleitung kann aus sachlichen Gründen einen
 andern Verhandlungsort festlegen.
+
+4
+
+161.1
 § 12
 Sitzungen
 1
 Die Mitglieder von Justizbehörden haben an allen Sitzungen des Plenums
-oder von Spruchkörpern teilzunehmen und ihre Stimme abzugeben. Die
-Protokollführerin bzw. der Protokollführer nimmt mit beratender Stimme
-teil.
+oder von Spruchkörpern teilzunehmen und ihre Stimme abzugeben. Bei Sitzungen des Plenums nimmt die Generalsekretärin oder der Generalsekretär
+bzw. die Kanzleivorsteherin oder der Kanzleivorsteher mit beratender Stimme teil. Bei Sitzungen des gerichtlichen Spruchkörpers nimmt eine Gerichtsschreiberin bzw. ein Gerichtsschreiber mit beratender Stimme teil. *
 2
 Ist eine Teilnahme ausnahmsweise aus zwingenden Gründen nicht möglich, so haben die Mitglieder dies der Verfahrensleitung bzw. Prozessleitung
 rechtzeitig mitzuteilen.
 3
 Die Leitung der Sitzung obliegt wie folgt einem Mitglied der Justizbehörde oder dessen ordentlicher Stellvertretung:
 a) der Verfahrensleitung bzw. Prozessleitung in den von den Prozessordnungen vorgeschriebenen Fällen;
-4
-
-161.1
-b)
-c)
-
-dem Präsidium bei Sitzungen des Plenums;
-dem zuständigen Mitglied der Justizbehörde, wenn ihm die Ausübung
+b) dem Präsidium bei Sitzungen des Plenums;
+c) dem zuständigen Mitglied der Justizbehörde, wenn ihm die Ausübung
 der Justizfunktion als Einzelperson übertragen wurde;
 d) dem Präsidium des Spruchkörpers in allen anderen Fällen.
 4
@@ -197,6 +205,9 @@ Fehlen gesetzliche Regelungen über die Protokollführung, regelt die Verfahrens
 3
 Die Protokollführung kann bei Sitzungen von Einzelrichterinnen und Einzelrichtern durch Mitarbeitende der Kanzlei, bei Sitzungen der Staatsanwaltschaft durch Mitarbeitende der Kanzlei oder der Polizei erfolgen.
 
+5
+
+161.1
 2. Justizbehörden
 2.1. Gerichte
 2.1.1. Wahl der Richterinnen und Richter
@@ -211,27 +222,31 @@ Kantonsgerichts und des Strafgerichts fest.
 3
 Der Kantonsrat legt für alle Gerichte die Zahl der Voll-, Teil- und Nebenämter sowie die Beschäftigungsgrade der Teilämter fest. Der Beschäftigungsgrad für die Präsidien beträgt mindestens 80 Prozent, für ein Teilamt
 mindestens 50 Prozent. *
-5
-
-161.1
 4
-
 Der Kantonsrat beschliesst die Festlegungen nach Abs. 2 und 3 jeweils vor
 der Wahl auf Antrag des Obergerichts. Das Kantonsgericht und das Strafgericht sind vorgängig durch das Obergericht anzuhören. *
 4a
 Bei Ergänzungswahlen während laufender Amtsperiode kann die erweiterte Justizprüfungskommission des Kantonsrats auf Antrag des Obergerichts vollamtliche Richterstellen mit Teilämtern zu je 50 Prozent zur Wahl
 ausschreiben lassen. Sie teilt dies dem Regierungsrat zwecks Festsetzung
-der Ergänzungswahl gemäss § 57 Abs. 1 WAG 7) mit. Die Ausschreibung erfolgt gemäss § 29 Abs. 1 WAG durch die Staatskanzlei. *
+der Ergänzungswahl gemäss § 57 Abs. 1 WAG 8) mit. Die Ausschreibung erfolgt gemäss § 29 Abs. 1 WAG durch die Staatskanzlei. *
 5
 Das Obergericht kann während der laufenden Amtsperiode im Rahmen der
 für ein Gericht gesamthaft festgelegten Stellenprozente und mit Zustimmung der betroffenen Richterinnen und Richter deren Beschäftigungsrade
 bis zu höchstens 50 Stellenprozenten verändern. *
 § 15
-Wahl - Ordentliche Mitglieder und Ersatzmitglieder
+Wahl der Mitglieder und Ersatzmitglieder *
 1
-Das Volk wählt die ordentlichen Mitglieder und Ersatzmitglieder der Gerichte.
+Das Volk wählt die Mitglieder und Ersatzmitglieder der Gerichte. *
 2
 Der Kantonsrat wählt die Präsidentin oder den Präsidenten aus den Mitgliedern des betreffenden Gerichts. *
+
+8)
+
+6
+
+BGS 131.1
+
+161.1
 § 16
 Ausserordentliche Ersatzmitglieder
 1
@@ -243,16 +258,8 @@ oder aus anderen Gründen voraussichtlich für mehrere Monate an der
 Ausübung des Amtes verhindert sein wird;
 c) für die Dauer von höchstens zwei Jahren, wenn ein Gericht wegen einer ausserordentlichen Zunahme der Arbeitslast nicht mehr in der Lage ist, seine Aufgaben innert angemessener Frist zu erfüllen.
 2
-Gerichtsschreiberinnen und Gerichtsschreiber sind in diesen Fällen als
-Ersatzmitglieder wählbar.
+Wählbar sind die in schweizerischen Angelegenheiten Stimmberechtigten. *
 
-7)
-
-6
-
-BGS 131.1
-
-161.1
 2.1.2. Obergericht
 § 17
 Organisation
@@ -263,8 +270,7 @@ b) Strafabteilung;
 c) Beschwerdeabteilung;
 d) Justizverwaltungsabteilung.
 2
-Es kann in der Geschäftsordnung weitere Zivil-, Straf- und Beschwerdeabteilungen sowie innerhalb der Abteilungen Kammern bilden, wenn die
-Arbeitslast es erfordert. In den Kammern führen die Präsidien der jeweiligen Abteilung den Vorsitz.
+Es kann in der Geschäftsordnung weitere Zivil-, Straf- und Beschwerdeabteilungen sowie innerhalb der Abteilungen Kammern bilden. In den Kammern führen die Präsidien der jeweiligen Abteilung den Vorsitz. *
 3
 Es wählt seine Vizepräsidentin bzw. seinen Vizepräsidenten (Vizepräsidium) und bestimmt die Präsidien und Mitglieder der Abteilungen.
 4
@@ -277,6 +283,10 @@ c) die Anstellung von auszubildenden Personen (Auditorinnen bzw. Auditoren) und 
 d) die Ablauforganisation;
 e) die Beschlussfassung, einschliesslich der Beschlussfassung auf dem
 Zirkulationsweg.
+
+7
+
+161.1
 § 18
 Organe
 1
@@ -292,11 +302,7 @@ g) die Obergerichtskanzlei.
 2
 Soweit das Gesetz oder die Geschäftsordnung nichts anderes bestimmen,
 handelt das Obergericht durch die zuständige Abteilung.
-7
-
-161.1
 3
-
 Das Plenum des Obergerichts kann für die Tätigkeit der Abteilungen und
 die Abteilungen können für die Tätigkeit der Einzelrichterinnen und Einzelrichter generelle Weisungen erlassen.
 § 19
@@ -308,10 +314,10 @@ b) die Rechtsmittelinstanz für Berufungen nach Art. 308 ff. ZPO;
 c) das obere Gericht in Schiedssachen gemäss Art. 356 Abs. 1 ZPO;
 d) das obere Gericht im Sinne von Art. 7 des Bundesgesetzes vom 21.
 Dezember 2007 über internationale Kindesentführung und die Haager
-Übereinkommen zum Schutz von Kindern und Erwachsenen8);
+Übereinkommen zum Schutz von Kindern und Erwachsenen9);
 e) die Rechtsbehelfsinstanz im Sinne von Art. 43 Abs. 2 des Übereinkommens über die gerichtliche Zuständigkeit und die Anerkennung
 und Vollstreckung von Entscheidungen in Zivil- und Handelssachen
-vom 30. Oktober 2007 (Lugano-Übereinkommen)9);
+vom 30. Oktober 2007 (Lugano-Übereinkommen)10);
 f)
 die zuständige Behörde für die Zustellungen im Bereich der internationalen Rechtshilfe in Zivilsachen.
 § 20
@@ -321,6 +327,15 @@ Die Strafabteilung ist
 a) das Berufungsgericht in Strafsachen nach Art. 13 lit. d StPO;
 b) die Berufungsinstanz in Jugendstrafsachen nach Art. 7 Abs. 1 lit. d
 JStPO.
+9)
+10)
+
+8
+
+SR 211.222.32
+SR 0.275.11
+
+161.1
 § 21
 Beschwerdeabteilung
 1
@@ -330,22 +345,11 @@ b) in Strafsachen nach Art. 13 lit. c StPO;
 c) in Jugendstrafsachen nach Art. 7 Abs. 1 lit. c JStPO;
 d) zur Beurteilung von Verwaltungsbeschwerden nach § 79;
 e) zur Beurteilung subsidiärer Aufsichtsbeschwerden nach §§ 74 ff.;
-
-8)
-9)
-
-8
-
-SR 211.222.32
-SR 0.275.11
-
-161.1
 f)
-
 für die in Anwendung des Bundesgesetzes über die Freizügigkeit der
-Anwältinnen und Anwälte (BGFA) vom 23. Juni 200010) sowie des
+Anwältinnen und Anwälte (BGFA) vom 23. Juni 200011) sowie des
 Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der
-Anwältinnen und Anwälte (EG BGFA)11) ergangenen Entscheide;
+Anwältinnen und Anwälte (EG BGFA)12) ergangenen Entscheide;
 g) für die im Rahmen der Aufsicht über die Urkundspersonen ergangenen Entscheide.
 2
 Sie ist die Aufsichtsbehörde über Schuldbetreibung und Konkurs.
@@ -358,28 +362,20 @@ Zivil- und Strafrechtspflege.
 § 23
 Einzelrichterinnen und Einzelrichter
 1
-Die Einzelrichterinnen und Einzelrichter sind in den vom Abteilungspräsidium zugewiesenen Fällen an dessen Stelle abschliessend zur Verfahrensleitung bzw. zur Prozessleitung zuständig. Ihnen stehen alle Befugnisse zu, die
-nach den Prozessordnungen der Präsidentin oder dem Präsidenten des Gerichts zustehen.
+Die Einzelrichterinnen und Einzelrichter sind in den ihnen vom Abteilungspräsidium zugewiesenen Fällen an dessen Stelle abschliessend für die
+Verfahrens- bzw. Prozessleitung zuständig. *
 2
-Sie entscheiden als Rechtsmittelinstanz
+Sie entscheiden zudem *
 a) in den Fällen, in welchen die Prozessordnungen dies ausdrücklich vorsehen;
 b) über Nichteintreten auf offensichtlich unzulässige Rechtsmittel;
 c) über Nichteintreten auf Rechtsmittel, die offensichtlich keine hinreichende Begründung enthalten;
-d) über Nichteintreten auf Rechtsmittel, die nach Ablauf der Rechtsmittelfrist eingereicht wurden;
-e) über Nichteintreten auf offensichtlich querulatorische oder rechtsmissbräuchliche Rechtsmittel;
-f)
-über die Erledigung des Verfahrens bei Rückzug des Rechtsmittels.
-3
-Sie entscheiden über die Anordnung vorsorglicher Massnahmen nach
-Art. 5 Abs. 2 ZPO.
-4
-Sie entscheiden für das Obergericht über die unentgeltliche Rechtspflege
-im Rechtsmittelverfahren.
-5
-Das Präsidium der Abteilung entscheidet endgültig über die aufschiebende
-Wirkung.
-10)
+d) * über Nichteintreten auf Rechtsmittel, die nach Ablauf der Rechtsmittelfrist eingereicht wurden, oder bei fehlender Berufungserklärung;
+e) * über Nichteintreten auf querulatorische oder rechtsmissbräuchliche
+Ausstandsgesuche und Rechtsmittel;
+f) * über die Erledigung des Verfahrens zufolge Rückzugs, Anerkennung,
+Vergleichs oder Gegenstandslosigkeit;
 11)
+12)
 
 SR 935.61
 BGS 163.1
@@ -387,6 +383,16 @@ BGS 163.1
 9
 
 161.1
+g) * über die Erledigung des Verfahrens wegen Nichtleistung von Kostenvorschüssen oder Sicherheiten für die Parteientschädigung;
+h) * über die Gewährung der unentgeltlichen Rechtspflege;
+i) * über die aufschiebende Wirkung und die vorzeitige Vollstreckung;
+j) * über die Anordnung vorsorglicher Massnahmen.
+3
+…*
+4
+…*
+5
+…*
 § 24
 Obergerichtskanzlei
 1
@@ -416,8 +422,15 @@ Es regelt die Einzelheiten seiner Organisation unter Vorbehalt der Genehmigung d
 a) die Aufgaben und Zuständigkeiten der Organe;
 b) die Stellvertretung und die Delegation von Unterschriften;
 c) die Ablauforganisation;
-d) die Beschlussfassung, einschliesslich der Beschlussfassung auf dem
+
+10
+
+161.1
+d)
+
+die Beschlussfassung, einschliesslich der Beschlussfassung auf dem
 Zirkulationsweg.
+
 § 26
 Organe
 1
@@ -427,11 +440,7 @@ b) das Präsidium;
 c) die Abteilungen als Spruchkörper mit drei Richterinnen oder Richtern;
 d) die Einzelrichterinnen oder Einzelrichter;
 e) die Gerichtsschreiberinnen und Gerichtsschreiber.
-10
-
-161.1
 2
-
 Soweit das Gesetz oder die Geschäftsordnung nichts anderes bestimmen,
 handelt das Kantonsgericht durch die zuständige Abteilung.
 3
@@ -455,40 +464,30 @@ Rechtshilfe in Zivilsachen.
 § 28
 Einzelrichterinnen und Einzelrichter
 1
-Die Prozessleitung einschliesslich der Anordnung von Schriftenwechsel
-und der Beweisabnahme von Amtes wegen, der Verfahrensvereinigung
-(Art. 73 Abs. 2 ZPO) sowie der Durchführung von Beweisverfahren und Instruktionsverhandlungen vor der Hauptverhandlung, der vorsorglichen Beweisführung (Art. 158 ZPO) und der Anordnung vorsorglicher Massnahmen
-(Art. 261 ff. ZPO), obliegt den Einzelrichterinnen und Einzelrichtern. Die
-Geschäftsordnung regelt die Zuweisung der Fälle.
-2
-Die Einzelrichterinnen und Einzelrichter beurteilen bzw. sind zuständig für
-a) Leistungsklagen, unbezifferte Forderungsklagen, Gestaltungsklagen
-und Feststellungsklagen im ordentlichen Verfahren mit einem Streitwert bis 30’000 Franken;
-b) vermögensrechtliche Streitigkeiten im vereinfachten Verfahren
-(Art. 243 ff. ZPO);
-c) Streitigkeiten im summarischen Verfahren;
-d) Scheidungen auf gemeinsames Begehren bei umfassender Einigung
-(Art. 285 ZPO, ohne die Fälle nach Art. 292 ZPO);
+Die Prozessleitung, die Beweisabnahme sowie die Durchführung von Einigungsverhandlungen und Instruktionsverhandlungen obliegen den Einzelrichterinnen und Einzelrichtern. Die Geschäftsordnung regelt die Zuweisung der Fälle. *
+
 11
 
 161.1
-e)
+2
 
-Änderungen rechtskräftig entschiedener Scheidungsfolgen (Art. 284
-ZPO);
-f)
-Vaterschaftsklagen (Art. 261 ZGB) sowie die Anfechtung der Vaterschaft (Art. 260a ff. ZGB);
-g) Unterhaltsklagen (Art. 279 ZGB);
-h) Entscheide nach Art. 303 und 304 ZPO;
-i)
-Auflösungen der eingetragenen Partnerschaft auf gemeinsames Begehren bei umfassender Einigung (Art. 307 i.V.m. Art. 285 ZPO, ohne
-die Fälle nach Art. 292 ZPO);
-j)
-die Unterstützung des Schiedsgerichts (Art. 356 Abs. 2 Bst. c ZPO);
-k) Verfügungen und Entscheide als Vollstreckungsgericht;
-l)
-Gesuche um unentgeltliche Rechtspflege, unabhängig von der Zuständigkeit in der Hauptsache;
-m) den bestrittenen Ausstand von Mitgliedern der Schlichtungsbehörden.
+Die Einzelrichterinnen und Einzelrichter entscheiden *
+a) * über Streitigkeiten im vereinfachten Verfahren;
+b) * über Streitigkeiten im summarischen Verfahren;
+c) * über die Erledigung ordentlicher Verfahren zufolge Rückzugs, Anerkennung, Vergleichs oder Gegenstandslosigkeit;
+d) * über die Erledigung ordentlicher Verfahren wegen Nichtleistung von
+Kostenvorschüssen oder Sicherheiten für die Parteientschädigung;
+e) * als Vollstreckungsgericht;
+f) * über Gesuche um unentgeltliche Rechtspflege betreffend Verfahren
+vor Schlichtungsbehörden und Kantonsgericht, unabhängig von der
+Zuständigkeit in der Hauptsache;
+g) * über den bestrittenen Ausstand von Mitgliedern der Schlichtungsbehörden.
+h) * …
+i) * …
+j) * …
+k) * …
+l) * …
+m) * …
 3
 Sie nehmen die Handlungen der interkantonalen und internationalen
 Rechtshilfe in Zivilsachen vor.
@@ -510,14 +509,18 @@ Es verfügt über eine Kanzlei.
 4
 Es regelt die Einzelheiten seiner Organisation unter Vorbehalt der Genehmigung durch den Kantonsrat in einer Geschäftsordnung, insbesondere
 a) die Aufgaben und Zuständigkeiten der Organe;
-b) die Stellvertretung und die Delegation von Unterschriften;
-c) die Ablauforganisation;
-d) die Beschlussfassung, einschliesslich der Beschlussfassung auf dem
-Zirkulationsweg.
-
 12
 
 161.1
+b)
+c)
+d)
+
+die Stellvertretung und die Delegation von Unterschriften;
+die Ablauforganisation;
+die Beschlussfassung, einschliesslich der Beschlussfassung auf dem
+Zirkulationsweg.
+
 § 31
 Organe
 1
@@ -526,14 +529,14 @@ a) das Plenum;
 b) das Präsidium;
 c) das Kollegialgericht als Spruchkörper mit drei Richterinnen oder
 Richtern;
-d) die Einzelrichterinnen oder Einzelrichter;
+d) * das Einzelgericht;
 e) die Gerichtsschreiberinnen und Gerichtsschreiber.
 2
 Soweit das Gesetz oder die Geschäftsordnung nichts anderes bestimmen,
 handelt das Strafgericht als Kollegialgericht.
 3
 Das Plenum des Strafgerichts kann für die Tätigkeit der Abteilungen sowie
-der Einzelrichterinnen und Einzelrichter generelle Weisungen erlassen.
+des Einzelgerichts generelle Weisungen erlassen. *
 § 32
 Zuständigkeit
 1
@@ -544,8 +547,9 @@ Die Verfahrensleitung obliegt den Einzelrichterinnen und Einzelrichtern.
 Ihnen stehen alle Befugnisse zu, die nach der Strafprozessordnung der Präsidentin oder dem Präsidenten des Gerichts zustehen (Art. 61 lit. c StPO).
 Die Zuweisung der Fälle wird durch die Geschäftsordnung geregelt.
 3
-Die Einzelrichterinnen und Einzelrichter beurteilen die Fälle nach
-Art. 19 Abs. 2 lit. a und b StPO.
+Das Einzelgericht beurteilt die Fälle nach Art. 19 Abs. 2 lit. a und b
+StPO13). Zudem entscheidet es über die Vollstreckbarkeit ausländischer
+Strafentscheide gemäss Art. 103 ff. IRSG14). *
 § 33 *
 
 …
@@ -556,16 +560,23 @@ Jugendgericht
 Das Strafgericht nimmt die Funktion des Jugendgerichts im Sinne von
 Art. 7 JStPO wahr. Es beurteilt erstinstanzlich alle Straftaten, die nicht in
 die Zuständigkeit anderer Behörden fallen.
+13)
+14)
+
+SR 312.0
+SR 351.1
+
+13
+
+161.1
 2
+
 Das Präsidium des Strafgerichts beurteilt Anklagen im Anschluss an Einsprachen gegen Strafbefehle, welche Übertretungen zum Gegenstand haben.
 § 35
 Kanzlei
 1
 Die Kanzlei wird von einer Gerichtsschreiberin oder einem Gerichtsschreiber als Kanzleivorsteherin oder Kanzleivorsteher geleitet.
 
-13
-
-161.1
 2.1.5. Zwangsmassnahmengericht *
 § 35a *
 Organisation
@@ -582,11 +593,11 @@ Verordnung.
 Zuständigkeit
 1
 Das Zwangsmassnahmengericht nimmt sämtliche Aufgaben gemäss
-Art. 18 StPO12) wahr. Es erfüllt zudem alle weiteren Aufgaben, die ihm vom
+Art. 18 StPO15) wahr. Es erfüllt zudem alle weiteren Aufgaben, die ihm vom
 Bundesrecht oder vom kantonalen Recht zugewiesen werden.
 2
 Es ist überdies zuständig für die Verlängerung der Löschungsfrist in Fällen
-erheblicher Wiederholungsgefahr gemäss Art. 13 Abs. 1 Bst. b ViCLASKonkordat13).
+erheblicher Wiederholungsgefahr gemäss Art. 13 Abs. 1 Bst. b ViCLASKonkordat16).
 
 2.2. Schlichtungsbehörden
 2.2.1. Allgemeine Bestimmungen
@@ -595,12 +606,8 @@ Ausstand
 1
 Für die Schlichtungsbehörden gelten die Ausstandsgründe gemäss Art. 47
 ZPO.
-2
-Über einen bestrittenen Ausstand entscheidet die Einzelrichterin bzw. der
-Einzelrichter des Kantonsgerichts.
-
-12)
-13)
+15)
+16)
 
 14
 
@@ -608,19 +615,24 @@ SR 312.0
 BGS 511.2
 
 161.1
+2
+
+Über einen bestrittenen Ausstand entscheidet die Einzelrichterin bzw. der
+Einzelrichter des Kantonsgerichts.
+
 2.2.2. Friedensrichteramt
 § 37
 Wahl, Organisation
 1
-Jede Einwohnergemeinde wählt für ihr Gebiet eine Friedensrichterin oder
-einen Friedensrichter und eine Stellvertreterin oder einen Stellvertreter.
-Wählbar sind alle in der Gemeinde wohnhaften und in kantonalen Angelegenheiten stimmberechtigten Schweizer Bürgerinnen und Bürger.
+Jede Gemeinde wählt für ihr Gebiet eine Friedensrichterin oder einen Friedensrichter sowie – falls nicht von der Möglichkeit gemäss § 37b Gebrauch
+gemacht wird – eine Stellvertreterin oder einen Stellvertreter. Wählbar sind
+alle in der Gemeinde wohnhaften und in kantonalen Angelegenheiten
+stimmberechtigten Schweizer Bürgerinnen und Bürger. *
 2
-Zwei oder mehrere Gemeinden können durch einen Vertrag, der vom
-Obergericht genehmigt werden muss, ein gemeinsames Friedensrichteramt
-mit Sitz in einer der Gemeinden einsetzen. In diesem Fall besteht für die
-Wahl nach Absatz 1 ein Wahlkreis über das Gebiet aller beteiligten
-Gemeinden.
+…*
+2a
+Die Friedensrichterinnen und Friedensrichter teilen die eingehenden Geschäfte mit ihren Stellvertreterinnen und Stellvertretern nach im Voraus
+festgelegten Kriterien auf. *
 3
 Die Gemeinde trägt die Kosten für das Friedensrichteramt und ist für die
 Ausstattung zuständig. Die Einnahmen des Friedensrichteramts fallen in die
@@ -631,38 +643,73 @@ Aufsicht des Obergerichts.
 5
 Das Obergericht regelt die Amtsführung, die Organisation und – nach Anhörung der Gemeinden und der Standesorganisation – die Entschädigung in
 einer Verordnung.
+§ 37a *
+Gemeindeübergreifende Stellvertretung
+1
+Zwei oder mehrere Gemeinden können einen Vertrag über die gemeindeübergreifende Stellvertretung für einzelne Geschäftsfälle oder für eine bestimmte Dauer abschliessen. Der Grundsatzentscheid zur Stellvertretung mit
+einer oder mehreren bestimmten Gemeinden fällt in die Kompetenz der
+Gemeindeversammlung oder des Grossen Gemeinderats. Der Abschluss des
+Vertrags fällt in die Kompetenz des Gemeinderats oder Stadtrats.
+2
+Die Stellvertretung setzt eine begründete Verhinderung an der Amtsführung oder eine Arbeitsüberlastung der Friedensrichterin oder des Friedensrichters sowie der Stellvertreterin oder des Stellvertreters der Einsatzgemeinde voraus.
+3
+Der Vertrag enthält den jeweiligen Grund der Stellvertretung.
+4
+Die Stellvertretung für eine bestimmte Dauer bedarf der Genehmigung
+durch das Obergericht.
+15
+
+161.1
+§ 37b *
+Zusammenschluss von Friedensrichterämtern
+1
+Zwei oder mehrere Gemeinden können einen Vertrag über den Zusammenschluss ihrer Friedensrichterämter abschliessen.
+2
+Nach dem Zusammenschluss wählt jede beteiligte Gemeinde nur je eine
+Friedenrichterin oder einen Friedensrichter. Die zum Zeitpunkt des Zusammenschlusses amtierenden Stellvertreterinnen und Stellvertreter verbleiben
+bis zum Ende der Amtsperiode im Amt. Sie werden bei einem vorzeitigen
+Rücktritt nicht ersetzt.
+3
+Alle Friedensrichterinnen und Friedensrichter können auf dem Gebiet der
+beteiligten Gemeinden tätig sein. Sie vertreten sich gegenseitig.
+4
+Im Vertrag ist festzulegen, ob die Gemeinden ein gemeinsames Friedensrichteramt mit Sitz in einer der Gemeinden oder ob mehrere oder alle beteiligten Gemeinden ein eigenes Friedensrichteramt betreiben.
+5
+Der Vertrag bedarf der Genehmigung durch das Obergericht.
 § 38
 Zuständigkeit
 1
 Das Friedensrichteramt ist die ordentliche Schlichtungsbehörde in Zivilsachen. Es ist zur Durchführung des Schlichtungsverfahrens zuständig, sofern
 nicht eine der besonderen Schlichtungsbehörden sachlich zuständig ist.
 2
-Die örtliche Zuständigkeit umfasst das Gemeindegebiet.
+Die örtliche Zuständigkeit umfasst das Gemeindegebiet oder das Gebiet
+der an einem Zusammenschluss beteiligten Gemeinden. *
 
 2.2.3. Schlichtungsbehörde Arbeitsrecht
 § 39
-Ernennung, Zuständigkeit, Organisation
+Wahl, Zuständigkeit, Organisation *
 1
-Für Streitigkeiten aus einem Arbeitsvertrag gemäss Schweizerischem Obligationenrecht (OR)14) besteht eine besondere Schlichtungsbehörde
+Für Streitigkeiten aus einem Arbeitsvertrag gemäss Schweizerischem Obligationenrecht (OR)17) besteht eine besondere Schlichtungsbehörde
 (Schlichtungsbehörde Arbeitsrecht) für das gesamte Kantonsgebiet. Die
-Mitglieder werden vom Obergericht gewählt.
+Mitglieder werden vom Obergericht gewählt. Wählbar sind die in kantonalen Angelegenheiten Stimmberechtigten. *
 2
 Die Schlichtungsbehörde Arbeitsrecht steht unter der Aufsicht des Obergerichts.
-14)
+3
+Das Obergericht regelt die Wahl, die Amtsführung und die Organisation in
+einer Verordnung. *
+
+17)
+
+16
 
 SR 220
 
-15
-
 161.1
-3
-
-Das Obergericht regelt die Ernennung, die Amtsführung und die Organisation in einer Verordnung.
 § 40
 Streitigkeiten nach dem Gleichstellungsgesetz
 1
 Für Streitigkeiten nach dem Gleichstellungsgesetz (GlG) vom 24. März
-199515) ernennt das Obergericht auf Vorschlag der Arbeitgeber- und Arbeitnehmerorganisationen je vier Vertreterinnen und Vertreter der Arbeitgeberund Arbeitnehmerseite.
+199518) ernennt das Obergericht auf Vorschlag der Arbeitgeber- und Arbeitnehmerorganisationen je vier Vertreterinnen und Vertreter der Arbeitgeberund Arbeitnehmerseite.
 2
 Die Schlichtungsbehörde handelt und beschliesst in diesen Fällen als
 Spruchkörper, bestehend aus einem Mitglied der Schlichtungsbehörde als
@@ -673,7 +720,7 @@ Die Schlichtungsbehörde ist ebenfalls für Streitigkeiten aus öffentlichrechtl
 
 2.2.4. Schlichtungsbehörde Miet- und Pachtrecht
 § 41
-Ernennung, Organisation
+Wahl, Organisation *
 1
 Die Schlichtungsbehörde Miet- und Pachtrecht besteht aus mindestens 13
 nebenamtlichen Mitgliedern:
@@ -681,9 +728,9 @@ a) drei Mitglieder als Vorsitzende, die Gewähr für eine unabhängige Behandlun
 b) mindestens je fünf Mitglieder als Vertreterinnen und Vertreter der Interessen der Mieter- und Vermieterschaft, die von den Mieter- bzw.
 Vermieterorganisationen vorgeschlagen werden.
 2
-Die Volkswirtschaftsdirektion ernennt die Vorsitzenden (eine Präsidentin
+Die Volkswirtschaftsdirektion wählt die Vorsitzenden (eine Präsidentin
 oder einen Präsidenten und zwei Vizepräsidentinnen oder Vizepräsidenten)
-und die übrigen Mitglieder. Wählbar sind die in schweizerischen Angelegenheiten Stimmberechtigten.
+und die übrigen Mitglieder. Wählbar sind die in kantonalen Angelegenheiten Stimmberechtigten. *
 3
 Die Schlichtungsbehörde Miet- und Pachtrecht handelt und beschliesst als
 Spruchkörper, bestehend aus einem oder einer Vorsitzenden und je einer
@@ -693,17 +740,16 @@ Bei Streitigkeiten der landwirtschaftlichen Pacht handelt und entscheidet
 eine von der Volkswirtschaftsdirektion gewählte Fachperson.
 5
 Die Schlichtungsbehörde steht unter der administrativen Aufsicht des Regierungsrats.
-15)
-
-16
+6
+Das Obergericht regelt in Absprache mit dem Regierungsrat die Amtsführung und die Organisation in einer Verordnung, soweit die Funktion als
+kantonale Schlichtungsbehörde im Sinne der ZPO betroffen ist.
+18)
 
 SR 151.1
 
-161.1
-6
+17
 
-Das Obergericht regelt in Absprache mit dem Regierungsrat die Amtsführung und die Organisation in einer Verordnung, soweit die Funktion als
-kantonale Schlichtungsbehörde im Sinne der ZPO betroffen ist.
+161.1
 § 42
 Zuständigkeit als Verwaltungsbehörde
 1
@@ -736,14 +782,15 @@ Bestimmungen der StPO. Soweit das Bundesrecht keine Regelungen enthält, finden 
 2
 Strafverfolgungsbehörde im Sinne von Art. 12 lit. a und 15 StPO ist die
 Zuger Polizei.
-17
-
-161.1
 3
-
 Oberste Polizeistelle des Kantons im Sinne der Gesetzgebung über die internationale Rechtshilfe ist die Kommandantin bzw. der Kommandant der
 Polizei.
+
+18
+
+161.1
 4
+
 Die Kommandantin bzw. der Kommandant der Polizei bestimmt, welche
 Mitarbeitenden der Polizei Handlungen im Sinne von Art. 198 Abs. 2 und
 219 Abs. 5 StPO vornehmen dürfen.
@@ -784,7 +831,7 @@ Leitenden Staatsanwälten sowie den Staatsanwältinnen und Staatsanwälten
 zu. Sie oder er kann jederzeit hängige Untersuchungen an sich ziehen oder
 Mitarbeitenden zur Bearbeitung zuweisen.
 
-18
+19
 
 161.1
 4
@@ -827,7 +874,7 @@ Staatsanwältinnen und Staatsanwälte
 1
 Die Staatsanwältinnen und Staatsanwälte nehmen die ihnen durch das
 Bundesrecht zugewiesenen Aufgaben in der Strafrechtspflege wahr.
-19
+20
 
 161.1
 § 50
@@ -868,7 +915,7 @@ Mitarbeitende der Polizei mit Untersuchungsbefugnissen
 1
 Das Obergericht kann ständige Mitarbeitende der Polizei, die über besondere Fachkenntnisse verfügen, generell oder im Einzelfall zur selbstständigen Vornahme bestimmter Untersuchungshandlungen, insbesondere zur
 Einvernahme von Beschuldigten sowie Zeuginnen und Zeugen, ermächtigen.
-20
+21
 
 161.1
 2
@@ -910,7 +957,7 @@ e) Erlass und Änderung von Verordnungen;
 f)
 Erlass genereller Weisungen für die Tätigkeit der Abteilungen;
 
-21
+22
 
 161.1
 g)
@@ -949,7 +996,7 @@ Projekte
 Das Obergericht kann im Rahmen seiner finanziellen Zuständigkeiten zum
 Zweck der Weiterentwicklung oder der Reorganisation der Zivil- und Strafrechtspflege Projektorganisationen einsetzen.
 
-22
+23
 
 161.1
 2
@@ -975,7 +1022,7 @@ Die Pflicht zur Geheimhaltung bleibt über das Ende des Mandats hinaus bestehen.
 Grundsatz
 1
 Das Finanz- und Rechnungswesen der Zivil- und Strafjustiz richtet sich
-grundsätzlich nach dem Finanzhaushaltgesetz (FHG)16).
+grundsätzlich nach dem Finanzhaushaltgesetz (FHG)19).
 § 61
 Zuständigkeit
 1
@@ -995,11 +1042,11 @@ Zivilsachen und der Verfahrenskosten in Strafsachen in einer Verordnung.
 Es berücksichtigt dabei den Arbeitsaufwand der Justizbehörden und das Interesse der Verfahrensbeteiligten.
 2
 Dem Kanton werden keine Gerichts- und Verfahrenskosten auferlegt.
-16)
+19)
+
+24
 
 BGS 611.1
-
-23
 
 161.1
 3
@@ -1033,9 +1080,30 @@ Für die Abgabe eines anonymisierten Entscheides beträgt die Gebühr pro
 Seite 5.00 Franken, jedoch maximal 100.00 Franken pro Entscheid. Für wissenschaftliche Zwecke oder bei besonders geringem Aufwand kann diese
 Gebühr angemessen herabgesetzt oder erlassen werden. Die Abgabe von anonymisierten Entscheiden an Amtsstellen erfolgt kostenlos. *
 
-24
+25
 
 161.1
+§ 63a *
+
+Nach- und Rückzahlungsverfahren bei unentgeltlicher
+Rechtspflege und amtlicher Verteidigung
+1
+Die Obergerichtskanzlei, vertreten durch die Gerichtskasse, prüft regelmässig, ob Parteien, denen die unentgeltliche Rechtspflege oder die amtliche Verteidigung bewilligt wurde, zur Rückzahlung im Sinne von Art. 123
+ZPO20) bzw. Art. 135 Abs. 4 Bst. a StPO21) in der Lage sind. Zu diesem
+Zweck fordert sie die Parteien auf, die offenen Beträge zu bezahlen oder
+nachzuweisen, dass eine Rückzahlung nicht möglich ist. Die Parteien sind
+zur Mitwirkung verpflichtet.
+2
+Reichen die Parteien trotz Mahnung die verlangten Belege nicht ein, wird
+angenommen, sie seien zur Rückzahlung in der Lage. In diesem Fall entscheidet die Obergerichtskanzlei über die Nach- oder Rückzahlung. Das
+Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz 22).
+3
+Im Streitfall entscheidet auf Antrag der Obergerichtskanzlei in Zivilsachen
+die Einzelrichterin bzw. der Einzelrichter des Kantonsgerichts und in
+Strafsachen die zuständige Behörde nach Art. 363 StPO darüber, ob und in
+welchem Umfang die wirtschaftlichen Verhältnisse einer Partei die Rückzahlung erlauben. Das Verfahren richtet sich in Zivilsachen sinngemäss
+nach Art. 119 ZPO und in Strafsachen nach Art. 363 ff. StPO.
+
 3.3. Richterinnen und Richter sowie Personal
 § 64
 Zuständigkeit
@@ -1047,6 +1115,18 @@ Das Kantonsgericht, das Strafgericht und die Staatsanwaltschaft haben bezüglich
 3
 Die Obergerichtskanzlei ist die Personalfachstelle für die Gerichte und die
 Staatsanwaltschaft.
+
+20)
+
+SR 272
+SR 312.0
+22)
+BGS 162.1
+21)
+
+26
+
+161.1
 § 65
 Vereidigung
 1
@@ -1062,73 +1142,73 @@ Obergericht.
 § 66
 Unvereinbarkeit
 1
-Mit dem Amt einer Richterin oder eines Richters in der Zivil- und Strafrechtspflege ist unvereinbar
-a) die Mitgliedschaft im Kantonsrat;
-b) die Mitgliedschaft im Regierungsrat;
-c) die Funktion als Landschreiberin oder Landschreiber, als Ombudsperson, als Datenschutzbeauftragte oder Datenschutzbeauftragter;
-d) die Mitgliedschaft im Verwaltungsgericht;
-e) die Funktionen mit staatsanwaltschaftlicher Befugnis;
-f)
-die Funktion als Gerichtsschreiberin oder Gerichtsschreiber;
-g) die Leitung der Ämter und Abteilungen gemäss dem Gesetz über die
-Organisation der Staatsverwaltung17);
-h) die Mitgliedschaft in einer Schlichtungsbehörde;
-
-17)
-
-BGS 153.1
-
-25
-
-161.1
-i)
-
-die Ausübung des Berufes einer Rechtsanwältin oder eines Rechtsanwalts im Sinne des BGFA;
-j)
-die Tätigkeit in einem Schiedsgericht, welches in die Zuständigkeit
-der Zivilgerichtsbarkeit des Kantons Zug fällt oder fallen könnte.
+Für die voll-, teil- und nebenamtlichen Mitglieder der Gerichte der Zivilund Strafrechtspflege bestehen folgende Unvereinbarkeiten: *
+a) * Tätigkeit als Kantonsrat;
+b) * Tätigkeit als Regierungsrat;
+c) * Funktion als Landschreiberin oder Landschreiber, als Ombudsperson,
+als Datenschutzbeauftragte oder Datenschutzbeauftragter;
+d) * Tätigkeit als voll-, teil- oder nebenamtliches Mitglied eines anderen
+Gerichts;
+e) * Funktionen mit staatsanwaltschaftlicher Befugnis;
+f) * Funktion als Gerichtsschreiberin oder Gerichtsschreiber;
+g) * Leitung der Ämter und Abteilungen gemäss dem Gesetz über die Organisation der Staatsverwaltung23);
+h) * Mitgliedschaft in einer Schlichtungsbehörde;
+i) * Ausübung des Berufs einer Rechtsanwältin oder eines Rechtsanwalts
+im Sinne des BGFA24);
+j) * Tätigkeit in einem Schiedsgericht, welches in die Zuständigkeit der
+Zivilgerichtsbarkeit des Kantons Zug fällt oder fallen könnte.
+1a
+Mit der Funktion eines Ersatzmitglieds der Gerichte der Zivil- und Strafrechtspflege unvereinbar sind die Funktionen gemäss Abs. 1 Bst. a bis j, soweit diese im Kanton Zug ausgeübt werden. *
 2
 Funktionen mit staatsanwaltschaftlicher Befugnis sind unvereinbar mit
-Funktionen gemäss Absatz 1 Bst. a bis d, f und i.
+Funktionen gemäss Abs. 1 Bst. a bis d sowie f und i, soweit diese im
+Kanton Zug ausgeübt werden. *
+
+23)
+24)
+
+BGS 153.1
+SR 935.61
+
+27
+
+161.1
 3
-Mit der Funktion einer Friedensrichterin oder eines Friedensrichters zusätzlich unvereinbar sind die Funktionen gemäss Absatz 1 Bst. a bis c, i und
-j.
+
+Mit der Funktion einer Friedensrichterin oder eines Friedensrichters unvereinbar sind die Funktionen gemäss Abs. 1 Bst. a bis c sowie i und j, soweit
+diese im Kanton Zug ausgeübt werden. *
 4
-Mit der Funktion einer Richterin oder eines Richters am Obergericht unvereinbar ist die Funktion einer Richterin oder eines Richters am Kantonsund Strafgericht.
+Mit der Funktion eines Ersatzmitglieds am Obergericht unvereinbar ist die
+Funktion eines Ersatzmitglieds am Kantons- oder Strafgericht. *
 5
-Die Vertretung anderer Personen vor Gericht ist den Richterinnen und
-Richtern, den Friedensrichterinnen und Friedensrichtern, den Gerichtsschreiberinnen und Gerichtsschreibern sowie dem Personal der Gerichtskanzleien untersagt.
+Die Vertretung anderer Personen vor Gericht ist den voll-, teil- und nebenamtlichen Mitgliedern der Gerichte gänzlich, den Ersatzmitgliedern, den
+Friedensrichterinnen und Friedensrichtern, den Gerichtsschreiberinnen und
+Gerichtsschreibern sowie dem Personal der Gerichtskanzleien innerhalb des
+Kantons Zug untersagt. *
 6
-Tritt eine Unvereinbarkeit ein, so meldet die betroffene Person dies der
-Justizverwaltungsabteilung des Obergerichts unter gleichzeitiger Mitteilung,
-welche der unvereinbaren Funktionen weitergeführt und auf welche verzichtet wird. Bis zur Beseitigung der Unvereinbarkeit tritt die Person in den
-Ausstand.
+Tritt eine Unvereinbarkeit ein, meldet die betroffene Person dies umgehend der Justizverwaltungsabteilung des Obergerichts unter gleichzeitiger
+Mitteilung, welche der unvereinbaren Funktionen weitergeführt und auf
+welche verzichtet wird. Bis zur Beseitigung der Unvereinbarkeit tritt die
+Person in den Ausstand. *
 § 67
 Wählbarkeitsvoraussetzung
 1
 Für die Wahl bzw. Anstellung sind folgende fachliche Voraussetzungen
 erforderlich:
-a) Voll- oder teilamtliche Mitglieder der Gerichte: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master) und Anwaltspatent oder gleichwertige Fachausbildung sowie mindestens fünf Jahre
-Berufserfahrung in der Rechtsprechung, Advokatur, Verwaltung oder
-im Rechtsdienst einer Unternehmung;
-b) Nebenamtliche Mitglieder und Ersatzmitglieder der Gerichte: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master)
-oder gleichwertige Fachausbildung sowie mindestens drei Jahre
-Berufserfahrung in der Rechtsprechung, Advokatur, Verwaltung oder
-im Rechtsdienst einer Unternehmung;
-
-26
-
-161.1
-c)
-
-d)
-
-Staatsanwältinnen und Staatsanwälte: abgeschlossenes juristisches
+a) * voll- oder teilamtliche Mitglieder der Gerichte: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master) und Anwaltspatent sowie danach mindestens fünf Jahre Berufserfahrung in der
+Rechtsprechung, Advokatur, Verwaltung oder im Rechtsdienst einer
+Unternehmung;
+b) * nebenamtliche Mitglieder und Ersatzmitglieder der Gerichte: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master)
+sowie danach mindestens drei Jahre Berufserfahrung in der Rechtsprechung, Advokatur, Verwaltung oder im Rechtsdienst einer Unternehmung;
+c) Staatsanwältinnen und Staatsanwälte: abgeschlossenes juristisches
 Universitätsstudium (Lizenziat oder Master) und Anwaltspatent; in
 Ausnahmefällen kann bei anderer gleichwertiger, fachbezogener Ausbildung oder langjähriger Tätigkeit in Advokatur oder Rechtspflege
 vom Erfordernis des Anwaltspatents abgesehen werden;
-Gerichtsschreiberinnen und Gerichtsschreiber: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master).
+d) Gerichtsschreiberinnen und Gerichtsschreiber: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master).
 
+28
+
+161.1
 § 67a *
 Offenlegung von Interessenbindungen
 1
@@ -1146,7 +1226,29 @@ Das Obergericht erstellt ein Register über die Angaben gemäss Abs. 1 und
 sorgt dafür, dass die entsprechenden Informationen in elektronischer Form
 öffentlich zugänglich gemacht werden. Es wacht über die Einhaltung der
 Offenlegungspflichten.
+§ 67b *
+Erlöschen des Amts
+1
+Das Amt eines vom Volk gewählten Mitglieds oder Ersatzmitglieds der
+Gerichte erlischt, wenn das Mitglied oder Ersatzmitglied das Stimmrecht in
+kantonalen Angelegenheiten oder die übrigen Wählbarkeitsvoraussetzungen
+verliert.
+2
+Das Amt einer Friedensrichterin oder eines Friedensrichters erlischt, wenn
+sie oder er das Stimmrecht in der betreffenden Gemeinde verliert.
+3
+Das Amt eines Mitglieds der Schlichtungsbehörde Arbeitsrecht oder der
+Schlichtungsbehörde Miet- und Pachtrecht erlischt, wenn das Mitglied das
+Stimmrecht in kantonalen Angelegenheiten verliert.
+4
+Die betroffene Person meldet den Verlust ihres Stimmrechts oder der übrigen Wählbarkeitsvoraussetzungen umgehend der Behörde, der sie angehört,
+sowie der Staatskanzlei und im Falle von Friedensrichterinnen oder Friedensrichtern zusätzlich der zuständigen Gemeinde.
+5
+Der betroffenen Person sind ab dem Zeitpunkt des Verlusts des Stimmrechts oder der übrigen Wählbarkeitsvoraussetzungen jegliche Amtshandlungen untersagt.
 
+29
+
+161.1
 3.4. Logistik
 § 68
 Räume
@@ -1156,12 +1258,7 @@ Der Regierungsrat stellt den Gerichten und der Staatsanwaltschaft die notwendige
 Er beachtet dabei die besonderen betrieblichen Bedürfnisse, insbesondere
 die erhöhten Anforderungen an die Sicherheit und an die Vertraulichkeit. Er
 hört das Obergericht vor Entscheiden an.
-
-27
-
-161.1
 3
-
 Das Obergericht ist für die generelle Raumbewirtschaftung zuständig. Es
 hört die betroffenen Gerichte sowie die Staatsanwaltschaft an und stellt dem
 Regierungsrat Antrag.
@@ -1188,7 +1285,12 @@ beschliesst selbst.
 § 70
 Transport
 1
-Die Zuger Polizei gewährleistet dienstliche Personentransporte der Gerichte und der Staatsanwaltschaft, soweit besondere Sicherheitsaspekte dies erfordern.
+Die Polizei gewährleistet dienstliche Personentransporte der Gerichte und
+der Staatsanwaltschaft, soweit besondere Sicherheitsaspekte dies erfordern. *
+
+30
+
+161.1
 § 71
 Dienstreisen
 1
@@ -1201,9 +1303,7 @@ Das Obergericht erlässt Weisungen für Dienstreisen ins Ausland.
 Zustellung
 1
 Die Polizei stellt im Auftrag von Justizbehörden Vorladungen, Verfügungen und Entscheide zu.
-28
 
-161.1
 3.5. Aufsicht
 3.5.1. Grundsatz
 § 73
@@ -1224,7 +1324,15 @@ Grundsatz
 Die subsidiäre Aufsichtsbeschwerde ist zulässig gegen Amtspflichtverletzungen und ungebührliches Verhalten der Justizbehörden mit Ausnahme der
 Polizei, soweit nicht ein anderes Rechtsmittel oder ein Rechtsbehelf zulässig ist.
 2
-Die Zuständigkeit des Kantonsrats zur Behandlung von Oberaufsichtsbeschwerden bleibt vorbehalten18).
+Die Zuständigkeit des Kantonsrats zur Behandlung von Oberaufsichtsbeschwerden bleibt vorbehalten25).
+25)
+
+Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den
+Kantonsrat vom 24. Februar 2005; BGS 141.3
+
+31
+
+161.1
 § 75
 Beschwerdebefugnis
 1
@@ -1237,16 +1345,7 @@ c) weitere Personen, soweit sie durch die Handlung in rechtlich geschützten Int
 Frist und Form
 1
 Die subsidiäre Aufsichtsbeschwerde ist innert 10 Tagen seit Kenntnisnahme des Beschwerdegrunds einzureichen.
-18)
-
-Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den
-Kantonsrat vom 24. Februar 2005; BGS 141.3
-
-29
-
-161.1
 2
-
 Sie ist schriftlich und begründet, in drei Exemplaren und unter Beilage aller verfügbaren Beweismittel einzureichen.
 § 77
 Entscheidungsbefugnisse
@@ -1258,29 +1357,32 @@ Bei festgestellter Amtspflichtverletzung oder bei ungebührlichem Verhalten teil
 § 78
 Ergänzendes Verfahrensrecht
 1
-Auf die subsidiäre Aufsichtsbeschwerde finden die Bestimmungen über
-die Beschwerde in Strafsachen (Art. 393 ff. StPO) sinngemäss Anwendung.
+Auf die subsidiäre Aufsichtsbeschwerde finden die Bestimmungen des
+Verwaltungsrechtspflegegesetzes26) sinngemäss Anwendung. *
 
 3.5.3. Verwaltungsbeschwerde
 § 79
 Zuständigkeit und Verfahren
 1
 Die Beschwerdeabteilung des Obergerichts entscheidet über Beschwerden
-gegen Justizverwaltungsakte, insbesondere betreffend
+gegen Justizverwaltungsakte, insbesondere hinsichtlich *
 a) Verfügungen im Zusammenhang mit der Durchsetzung des Hausrechts (§§ 83 ff.);
 b) Verfügungen betreffend die Akteneinsicht bei abgeschlossenen Verfahren;
-c) Vollzugsverfügungen der Jugendanwältinnen und Jugendanwälte sowie der Gerichtskasse;
-d) Verfügungen betreffend Kostenerlassgesuche.
-2
-Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes19).
+26)
 
-19)
-
-30
+32
 
 BGS 162.1
 
 161.1
+c)
+
+Vollzugsverfügungen der Jugendanwältinnen und Jugendanwälte sowie der Gerichtskasse;
+d) * Verfügungen betreffend Kostenerlassgesuche;
+e) * Verfügungen der Obergerichtskanzlei betreffend Nach- und Rückzahlungsverfahren bei unentgeltlicher Rechtspflege und amtlicher Verteidigung.
+2
+Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes27).
+
 3.5.4. Administrativuntersuchung
 § 80
 Grundsatz
@@ -1294,7 +1396,7 @@ Obergerichts bedarf der Zustimmung des Plenums.
 Eine Administrativuntersuchung ist nicht zulässig, wenn
 a) der Verdacht auf eine strafbare Handlung besteht; in diesem Fall
 reicht die Justizverwaltungsabteilung bei der Staatsanwaltschaft Strafanzeige ein oder beauftragt eine für diesen Fall als besondere Staatsanwältin oder besonderer Staatsanwalt ernannte Person mit der Durchführung einer Voruntersuchung;
-b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbeschwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz 20)
+b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbeschwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz 28)
 hängig ist.
 § 81
 Eröffnung, Durchführung
@@ -1304,7 +1406,18 @@ Die Justizverwaltungsabteilung hört vor Eröffnung der Administrativuntersuchun
 Sie eröffnet die Administrativuntersuchung mittels Beschluss, welcher
 mindestens Folgendes festhält:
 a) den Anlass für die Eröffnung der Administrativuntersuchung einschliesslich der Bezeichnung der vermuteten Amtspflichtverletzung;
-b) die Bezeichnung der Personen oder Organisationseinheiten, die Gegenstand der Untersuchung sind;
+27)
+28)
+
+BGS 162.1
+BGS 154.11
+
+33
+
+161.1
+b)
+
+die Bezeichnung der Personen oder Organisationseinheiten, die Gegenstand der Untersuchung sind;
 c) die Person, die mit der Untersuchung beauftragt wird;
 d) die Untersuchungsbefugnisse der beauftragten Person;
 e) die Berichterstattung.
@@ -1312,16 +1425,7 @@ e) die Berichterstattung.
 Der Beschluss wird den Betroffenen, dem Präsidium des Gerichts bzw. der
 Leitenden Oberstaatsanwältin oder dem Leitenden Oberstaatsanwalt sowie
 der beauftragten Person eröffnet.
-
-20)
-
-BGS 154.11
-
-31
-
-161.1
 4
-
 Mit der Durchführung der Administrativuntersuchung können beauftragt
 werden:
 a) ein Mitglied des Obergerichts;
@@ -1353,18 +1457,18 @@ Justizbehörden zugewiesen sind.
 Das Hausrecht wird namens des Obergerichts ausgeübt durch
 a) das Obergerichtspräsidium in allgemeiner Weise und für die Räumlichkeiten des Obergerichts im Besonderen;
 b) die Präsidien des Kantonsgerichts und des Strafgerichts für die Räumlichkeiten dieser Gerichte;
-c) die Leitende Oberstaatsanwältin bzw. den Leitenden Oberstaatsanwalt
+34
+
+161.1
+c)
+
+die Leitende Oberstaatsanwältin bzw. den Leitenden Oberstaatsanwalt
 für die Räumlichkeiten der Staatsanwaltschaft;
 d) die Sicherheitsfunktionäre der Gerichte und der Staatsanwaltschaft gemäss Sicherheitskonzept des Kantons.
 3
 Während Verhandlungen, Sitzungen und Einvernahmen übt die oder der
 Vorsitzende unmittelbar das Hausrecht aus.
-
-32
-
-161.1
 4
-
 Die Anwendung von polizeilichen Massnahmen und polizeilichem Zwang
 bleibt der Polizei vorbehalten. Diese unterstützt die Justizbehörden in der
 Wahrnehmung des Hausrechts.
@@ -1396,7 +1500,12 @@ b) die Person eine erfolgte Wegweisung missachtet hat.
 2
 Die Anordnung des Rayonverbots kann mit der Strafandrohung gemäss
 Art. 292 StGB verbunden werden.
+
+35
+
+161.1
 3
+
 Das Rayonverbot ist unmittelbar ab Eröffnung der Verfügung wirksam
 und vollsteckbar. Der Verwaltungsbeschwerde ist die aufschiebende Wirkung entzogen.
 § 86
@@ -1404,12 +1513,7 @@ Schutzmassnahmen
 1
 Das Obergerichtspräsidium kann generell für Gebäude und Räumlichkeiten oder für einzelne Verfahren Schutzmassnahmen anordnen, insbesondere
 a) die Personenkontrolle für das Betreten von Gebäuden und Räumen;
-33
-
-161.1
-b)
-
-die Kontrolle und Durchsuchung von Personen hinsichtlich Waffen
+b) die Kontrolle und Durchsuchung von Personen hinsichtlich Waffen
 oder anderen gefährlichen Gegenständen beim Betreten von Gebäuden
 oder Räumen;
 c) die Überwachung von Räumen und Vorplätzen mit Bildaufzeichnungsgeräten;
@@ -1438,7 +1542,11 @@ Aktenstücke.
 2
 Die Aktenstücke werden systematisch abgelegt und fortlaufend in einem
 Verzeichnis erfasst; in einfachen Fällen kann von einem Verzeichnis abgesehen werden.
+36
+
+161.1
 3
+
 Sind Akten abhanden gekommen, so werden die betreffenden Handlungen
 so weit nötig wiederholt. Die Kosten trägt, wer den Verlust verursacht hat.
 4
@@ -1446,10 +1554,6 @@ Die von den Parteien eingereichten Beilagen werden diesen in der Regel
 nach Abschluss des Verfahrens zurückgegeben.
 5
 Vorbehalten bleiben abweichende Vorschriften des Bundesrechts.
-
-34
-
-161.1
 § 88
 Akteneinsicht im hängigen Verfahren
 1
@@ -1457,10 +1561,37 @@ Die Parteien können vorbehältlich abweichender Regelungen in den Prozessordnun
 2
 Dritte können die Akten einsehen, wenn sie dafür ein wissenschaftliches
 oder ein anderes schützenswertes Interesse geltend machen und der Einsichtnahme keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+§ 88a *
+Akteneinsicht im abgeschlossenen Verfahren
+1
+Parteien können die Akten einsehen, sofern keine überwiegenden öffentlichen oder privaten Interessen an der Geheimhaltung entgegenstehen.
+2
+Dritte können Akten einsehen, wenn dafür ein wissenschaftliches oder ein
+anderes schützenswertes Interesse glaubhaft gemacht ist und der Einsichtnahme keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+3
+Im Übrigen richtet sich die Bearbeitung von Personendaten nach dem Datenschutzgesetz vom 28. September 200029).
+4
+Die Einsicht in archivierte Akten richtet sich nach dem Archivgesetz vom
+29. Januar 200430).
 § 89
 Verfahren der Akteneinsicht
 1
 Die Verfahrensleitung bzw. die instruierende Einzelrichterin oder der instruierende Einzelrichter entscheidet über die Akteneinsicht und trifft die erforderlichen Massnahmen, um Missbräuche und Verzögerungen zu verhindern und berechtigte Geheimhaltungsinteressen zu schützen.
+
+29)
+30)
+
+BGS 157.1
+BGS 152.4
+
+37
+
+161.1
+1a
+
+Bei abgeschlossenen Verfahren entscheidet das Präsidium des jeweiligen
+Gerichts bzw. die Leitende Oberstaatsanwältin oder der Leitende Oberstaatsanwalt über die Akteneinsicht und trifft die erforderlichen Massnahmen, um Missbräuche und Verzögerungen zu verhindern und berechtigte
+Geheimhaltungsinteressen zu schützen. Der Entscheid kann an die ursprüngliche Verfahrensleitung delegiert werden. *
 2
 Die Akten sind am Sitz der betreffenden Justizbehörde einzusehen. Bei anwaltlich vertretenen Parteien werden die Akten in der Regel den in der
 Schweiz domizilierten Anwältinnen und Anwälten zugestellt.
@@ -1468,16 +1599,13 @@ Schweiz domizilierten Anwältinnen und Anwälten zugestellt.
 Wer zur Einsicht berechtigt ist, kann gegen Entrichtung einer Gebühr die
 Anfertigung von Kopien der Akten verlangen, soweit die Behörde dadurch
 nicht übermässig beansprucht wird.
-§ 90
-Akteneinsicht im abgeschlossenen Verfahren
-1
-Nach Abschluss des Verfahrens richten sich die Auskunftserteilung und
-die Einsicht in die Akten nach der Datenschutzgesetzgebung. Die Einsicht
-in archivierte Akten richtet sich nach dem Archivgesetz vom 29. Januar
-200421).
+§ 90 *
+
+…
 
 5.2. Informationsaustausch unter Zuger Behörden
 § 91
+Aktenedition und Auskunftserteilung *
 1
 Die Behörden der Zivil- und Strafrechtspflege geben untereinander sowie
 anderen Behörden der Rechtspflege und der Verwaltung Akten heraus und
@@ -1485,23 +1613,88 @@ erteilen Auskünfte, wenn
 a) die ersuchende Behörde ein schutzwürdiges rechtliches Interesse
 glaubhaft macht, das sich aus ihrer amtlichen Funktion ergibt, und
 b) keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-21)
-
-BGS 152.4
-
-35
-
-161.1
 2
-
 Die Behörden der Zivil- und Strafrechtspflege haben unter den gleichen
 Voraussetzungen Anspruch auf die Herausgabe von Akten und die Erteilung von Auskünften seitens der übrigen Behörden des Kantons und der
 Gemeinden.
 3
-In Zweifelsfällen wird die Ermächtigung zur Aktenedition und zur Auskunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes22) bzw. gemäss
-§ 13 des Gemeindegesetzes23) erteilt.
+In Zweifelsfällen wird die Ermächtigung zur Aktenedition und zur Auskunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes31) bzw. gemäss
+§ 13 des Gemeindegesetzes32) erteilt.
 4
 Die Ermächtigung ist endgültig.
+
+31)
+32)
+
+38
+
+BGS 154.21
+BGS 171.1
+
+161.1
+§ 91a *
+Datenbezug aus dem kantonalen Personenregister
+1
+Das Sekretariatspersonal des Obergerichts, des Strafgerichts und der
+Staatsanwaltschaft ist berechtigt, zur Erfassung der betroffenen Person in
+der Geschäftskontrolle, zur Adressabklärung bei nicht zustellbarer Post in
+hängigen Verfahren sowie zur Mutation im Schweizerischen Strafregister
+über einen elektronischen Zugriff folgende Daten aus dem kantonalen Personenregister zu beziehen (Einzelabfrage):
+a) Name, Vorname, Aliasname;
+b) Geschlecht;
+c) Wohnadresse und Zustelladresse (Strasse, Nr., Postfach, PLZ, Ort,
+Land);
+d) Geburtsdatum, Geburtsort, Geburtsland;
+e) Heimatorte, Staatsangehörigkeit;
+f)
+AHV-Nummer;
+g) Vorname und Name des Vaters und der Mutter;
+h) Zivilstand;
+i)
+Datum und Herkunftsort bei Zuzug;
+j)
+Datum und Zielort bei Wegzug;
+k) Todesdatum.
+2
+Das Sekretariatspersonal des Kantonsgerichts ist berechtigt, zur Erfassung
+der betroffenen Person in der Geschäftskontrolle sowie zur Adressabklärung
+bei nicht zustellbarer Post in hängigen Verfahren folgende Daten (Einzelabfragen) über einen elektronischen Zugriff aus dem kantonalen Personenregister zu beziehen:
+a) Name und Vorname;
+a1) Geschlecht;
+b) Wohnadresse und Zustelladresse (Strasse, Nr., Postfach, PLZ, Ort,
+Land);
+c) Geburtsdatum;
+d) Heimatorte, Staatsangehörigkeit;
+e) Datum und Herkunftsort bei Zuzug;
+f)
+Datum und Zielort bei Wegzug.
+3
+Die Gerichtskasse des Obergerichts ist berechtigt, zur Adressabklärung bei
+nicht zustellbarer Post und für Inkassomassnahmen über einen elektronischen Zugriff folgende Daten aus dem kantonalen Personenregister zu beziehen (Einzelabfrage):
+a) Name, Vorname, Aliasname;
+b) Geschlecht;
+c) Wohnadresse und Zustelladresse (Strasse, Nr., Postfach, PLZ, Ort,
+Land);
+39
+
+161.1
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+Geburtsdatum, Geburtsort, Geburtsland;
+Heimatorte, Staatsangehörigkeit;
+AHV-Nummer;
+Vorname und Name des Vaters und der Mutter;
+Zivilstand;
+Datum und Herkunftsort bei Zuzug;
+Datum und Zielort bei Wegzug;
+Todesdatum.
 
 5.3. Informationsaustausch im Rahmen des Rahmenbeschlusses über
 die Vereinfachung des Austauschs von Informationen mit SchengenStaaten
@@ -1510,7 +1703,7 @@ die Vereinfachung des Austauschs von Informationen mit SchengenStaaten
 Der vereinfachte Informationsaustausch mit Schengen Staaten zum
 Zwecke der Verhütung und Verfolgung von strafbaren Handlungen richtet
 sich sinngemäss nach den Bestimmungen des Bundesgesetzes über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes
-und denjenigen der anderen Schengen-Staaten vom 12. Juni 2009 (Schengen Informationsaustausch-Gesetz, SlaG)24).
+und denjenigen der anderen Schengen-Staaten vom 12. Juni 2009 (Schengen Informationsaustausch-Gesetz, SlaG)33).
 2
 Die Polizei nimmt die Aufgaben der kantonalen Anlaufstelle wahr. Sie
 nimmt alle Anfragen entgegen und leitet sie an die zuständige Strafverfolgungsbehörde zur direkten Beantwortung weiter.
@@ -1519,15 +1712,11 @@ Sie kann in dringlichen Fällen oder mit entsprechendem Auftrag
 a) für andere Strafverfolgungsbehörden auftreten;
 b) stellvertretend für die ersuchende Behörde die erforderliche Zustimmung einer anderen kantonalen Justizbehörde einholen.
 
-22)
+33)
 
-BGS 154.21
-BGS 171.1
-24)
+40
+
 SR 362.2
-23)
-
-36
 
 161.1
 5.4. Anzeige- und Mitteilungspflicht
@@ -1558,15 +1747,15 @@ auf Grund der Strafverfolgung die pflichtgemässe Ausübung der staatlichen Funk
 Zudem teilt die Staatsanwaltschaft die Eröffnung der Strafverfolgung der
 zuständigen Einwohnergemeinde mit, wenn die strafbare Handlung folgende Erlasse betrifft: *
 a) Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten
-Wassern (Gastgewerbegesetz, GGG) vom 25. Januar 199625);
+Wassern (Gastgewerbegesetz, GGG) vom 25. Januar 199634);
 b) Geldspiel-, Ausländer- oder Betäubungsmittelgesetzgebung oder die
 Bestimmungen zum Jugendschutz der Alkohol- und Lebensmittelgesetzgebung, soweit ein Bezug zur Ausübung des Gastgewerbes oder
 des Kleinhandels mit gebrannten Wassern besteht.
-25)
+34)
 
 BGS 943.11
 
-37
+41
 
 161.1
 2
@@ -1608,7 +1797,7 @@ Schutzes der Persönlichkeit über die Termine öffentlicher Hauptverhandlungen.
 4
 Die Berichterstattung über Administrativverfahren regelt die Justizverwaltungsabteilung des Obergerichts im Beschluss über die Eröffnung des Verfahrens.
 
-38
+42
 
 161.1
 § 97
@@ -1650,7 +1839,7 @@ d) das Verfahren beim Entzug der Zulassung.
 1
 Die Archivierung von Akten der Behörden der Zivil- und Strafrechtspflege
 richtet sich nach den Bestimmungen des Archivgesetzes.
-39
+43
 
 161.1
 2
@@ -1679,20 +1868,20 @@ Die Polizei ist die zuständige Behörde im Sinne von Art. 343 Abs. 3 ZPO.
 7.1. Anwendbarkeit der Strafprozessordnung
 § 102
 1
-Die StPO26) und die JStPO27) finden auf die Verfolgung von Straftaten des
-Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art. 335 StGB28) erlassen haben, insbesondere auf das Übertretungsstrafgesetz29). Vorbehalten bleiben davon abweichende Bestimmungen, insbesondere das Ordnungsbussenverfahren. *
+Die StPO35) und die JStPO36) finden auf die Verfolgung von Straftaten des
+Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art. 335 StGB37) erlassen haben, insbesondere auf das Übertretungsstrafgesetz38). Vorbehalten bleiben davon abweichende Bestimmungen, insbesondere das Ordnungsbussenverfahren. *
 
-26)
+35)
 
 SR 312.0
 SR 311.1
-28)
+37)
 SR 311.0
-29)
+38)
 BGS 312.1
-27)
+36)
 
-40
+44
 
 161.1
 7.2. Ermächtigung zur Strafverfolgung
@@ -1716,31 +1905,31 @@ Diese Person muss die Wählbarkeitsvoraussetzungen (§ 67 Bst. c) erfüllen.
 Zuständigkeit
 1
 Die Zuständigkeit für das Erheben strafrechtlicher Ordnungsbussen richtet
-sich nach dem Ordnungsbussengesetz30), diesem Gesetz31), dem Polizeigesetz32) und dem Übertretungsstrafgesetz33). *
+sich nach dem Ordnungsbussengesetz39), diesem Gesetz40), dem Polizeigesetz41) und dem Übertretungsstrafgesetz42). *
 a) * …
 b) * …
 2
 Die Ordnungsbussen für disziplinwidriges Verhalten im Verfahren gemäss
-ZPO34), StPO35) und JStPO36) werden vom zuständigen Gericht oder von der
+ZPO43), StPO44) und JStPO45) werden vom zuständigen Gericht oder von der
 Staatsanwaltschaft erhoben. *
 
-30)
+39)
 
 SR 314.1
 BGS 161.1
-32)
+41)
 BGS 512.1
-33)
+42)
 BGS 312.1
-34)
+43)
 SR 272
-35)
+44)
 SR 312.0
-36)
+45)
 SR 312.1
-31)
+40)
 
-41
+45
 
 161.1
 § 105
@@ -1755,14 +1944,14 @@ erheben Ordnungsbussen. *
 3
 Försterinnen und Förster, Wildhüterinnen und Wildhüter sowie Fischereiaufseherinnen und Fischereiaufseher des kantonalen Amts für Wald und
 Wild sind zudem in den Bereichen Natur- und Heimatschutz, Wald, Jagd
-und Fischerei (IV, XI, XII, XIII gemäss Anhang 2 zur Ordnungsbussenverordnung [OBV]37)) auf dem ganzen Kantonsgebiet ermächtigt, Ordnungsbussen zu erheben. *
+und Fischerei (IV, XI, XII, XIII gemäss Anhang 2 zur Ordnungsbussenverordnung [OBV]46)) auf dem ganzen Kantonsgebiet ermächtigt, Ordnungsbussen zu erheben. *
 § 106
 Verfahren
 1
 Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet
-sich nach den Bestimmungen des Ordnungsbussengesetzes 38), dasjenige für
+sich nach den Bestimmungen des Ordnungsbussengesetzes 47), dasjenige für
 den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen
-des Übertretungsstrafgesetzes39). *
+des Übertretungsstrafgesetzes48). *
 2
 Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder bezahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorgane die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den
 Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist
@@ -1773,18 +1962,19 @@ Einnahmen
 Die Einnahmen aus Ordnungsbussen fallen in die Staatskasse.
 2
 Hat der Gemeinderat mit der Polizei eine Verwaltungsvereinbarung über
-den Beizug von Sicherheitsassistentinnen und -assistenten sowie von Mitarbeitenden des Verkehrskontrolldienstes abgeschlossen, fallen die von ihnen
-erhobenen Ordnungsbussen wegen Verletzung von Verkehrsregeln im ruhenden Verkehr auf öffentlichen Parkplätzen in die jeweilige Gemeindekasse. *
+den Beizug von Sicherheitsassistentinnen und -assistenten abgeschlossen,
+fallen die von ihnen erhobenen Ordnungsbussen wegen Verletzung von
+Verkehrsregeln im ruhenden Verkehr auf öffentlichen Parkplätzen in die jeweilige Gemeindekasse. *
 
-37)
+46)
 
 SR 314.11
 SR 314.1
-39)
+48)
 BGS 312.1
-38)
+47)
 
-42
+46
 
 161.1
 7.4. Begnadigung
@@ -1810,7 +2000,7 @@ Das Begnadigungsgesuch hat nur aufschiebende Wirkung, wenn der Regierungsrat die
 Verfahren vor dem Kantonsrat
 1
 Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung
-des Kantonsrats40).
+des Kantonsrats49).
 § 112
 Widerruf
 1
@@ -1825,11 +2015,11 @@ Für nachträgliche Entscheide im Sinne von Art. 363 Abs. 3 StPO, die nicht
 dem Gericht zustehen, ist die vom Regierungsrat bezeichnete Stelle der
 kantonalen Verwaltung zuständig.
 
-40)
+49)
 
 BGS 141.1
 
-43
+47
 
 161.1
 § 114
@@ -1856,9 +2046,8 @@ a) die Vollzugsanstalten einschliesslich der Anstaltsordnung sowie des
 medizinischen und psychiatrischen Dienstes;
 b) das Disziplinarrecht im Rahmen von Art. 91 StGB;
 c) die soziale Betreuung;
-d) die gemeinnützige Arbeit;
-e) die Bewährungshilfe und die Kontrolle der Erfüllung von Weisungen
-(Art. 44 Abs. 2 StGB);
+d) * …
+e) * die Bewährungshilfe und die Kontrolle der Erfüllung von Weisungen;
 f)
 die Kostenbeteiligung der Verurteilten im Vollzug.
 4
@@ -1866,16 +2055,18 @@ Er oder die von ihm bezeichnete Stelle ist insbesondere zuständig für den
 Vollzug
 a) der Freiheitsstrafen einschliesslich der Ersatzfreiheitsstrafen
 (Art. 74 ff. StGB);
-b) der gemeinnützigen Arbeit (Art. 38 StGB);
+b) * …
 c) der stationären therapeutischen Massnahmen (Art. 59 ff. StGB);
 d) der ambulanten Behandlung (Art. 63 ff. StGB);
 e) der Verwahrung (Art. 64 ff. StGB) einschliesslich der Massnahmen
 gemäss Art. 64c Abs. 1 und 2 StGB;
 f)
 der anderen Massnahmen nach Art. 67 bis 67b StGB;
-g) der Sicherungseinziehung (Art. 69 StGB) einschliesslich der angeordneten Unbrauchbarmachung oder Vernichtung.
-
-44
+g) * der Sicherungseinziehung (Art. 69 StGB) einschliesslich der angeordneten Unbrauchbarmachung oder Vernichtung;
+h) * der Lernprogramme (Art. 55a Abs. 2 StGB);
+i) * der Ersatzmassnahmen (Art. 237 StPO);
+j) * der zivilrechtlichen elektronischen Überwachung (Art. 28c ZGB).
+48
 
 161.1
 § 116
@@ -1891,7 +2082,7 @@ StGB) einschliesslich deren Verwertung.
 Es kann das Konkursamt oder geeignete Dritte mit der Verwertung gemäss
 Abs. 1 Bst. c beauftragen.
 3
-Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 200441).
+Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 200450).
 § 117
 Kostenteilung
 1
@@ -1914,11 +2105,11 @@ Vorzeitiger Massnahmenvollzug
 1
 Die Bewilligung des vorzeitigen Massnahmenvollzugs setzt die Zustimmung der Vollzugsbehörde voraus.
 
-41)
+50)
 
 SR 312.4
 
-45
+49
 
 161.1
 § 119a * ViCLAS-Konkordat: Meldung
@@ -1926,7 +2117,7 @@ SR 312.4
 Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle
 jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den
 ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung
-mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat42)).
+mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat51)).
 
 7.7. Straf- und Massnahmenvollzug bei Jugendlichen
 § 120
@@ -1958,9 +2149,9 @@ Mitteilung an die Polizei
 1
 Die Strafjustizbehörden teilen der Polizei die rechtskräftige Erledigung
 von Strafverfahren betreffend Vergehen und Verbrechen mit sowie betreffend Übertretungen gemäss ViCLAS-Konkordat. *
-42)
+51)
 
-46
+50
 
 BGS 511.2
 
@@ -1997,13 +2188,13 @@ Alle anderen Verfahren werden nach dem neuen Recht geführt.
 
 8.2. Änderung bisherigen Rechts
 § 128
-43)
+52)
 
-43)
+52)
 
 Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
 
-47
+51
 
 161.1
 8.3. Aufhebung bisherigen Rechts
@@ -2011,55 +2202,55 @@ Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier 
 1
 Die folgenden Erlasse werden aufgehoben:
 a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober
-194044);
-b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 194045);
-c) Strafprozessordung für den Kanton Zug vom 3. Oktober 194046);
+194053);
+b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 194054);
+c) Strafprozessordung für den Kanton Zug vom 3. Oktober 194055);
 d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe
-in Strafsachen vom 31. Januar 198547);
-e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 200148);
+in Strafsachen vom 31. Januar 198556);
+e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 200157);
 f)
-Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 190049).
+Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 190058).
 2
 Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw.
 gekündigt:
 a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in
-Strafsachen vom 5. November 199250);
+Strafsachen vom 5. November 199259);
 b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20.
-November 190351);
-c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 197452);
+November 190360);
+c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 197461);
 d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März
-197753);
-e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 197154);
+197762);
+e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 197163);
 f)
-Konkordat über die Schiedsgerichtsbarkeit vom 27. März 196955).
+Konkordat über die Schiedsgerichtsbarkeit vom 27. März 196964).
 
-44)
+53)
 
 GS 14, 187 (BGS 161.1)
 GS 14, 219 (BGS 222.1)
-46)
-GS 14, 297 (BGS 321.1)
-47)
-GS 22, 633 (BGS 332.61)
-48)
-GS 27, 81 (BGS 216.3)
-49)
-GS 8, 249 (BGS 215.21)
-50)
-GS 24, 359 (BGS 332.2)
-51)
-SH III S. 286
-52)
-GS 21, 439 (BGS 231.5)
-53)
-GS 21, 433 (BGS 231.4)
-54)
-GS 20, 307 (BGS 231.2)
 55)
+GS 14, 297 (BGS 321.1)
+56)
+GS 22, 633 (BGS 332.61)
+57)
+GS 27, 81 (BGS 216.3)
+58)
+GS 8, 249 (BGS 215.21)
+59)
+GS 24, 359 (BGS 332.2)
+60)
+SH III S. 286
+61)
+GS 21, 439 (BGS 231.5)
+62)
+GS 21, 433 (BGS 231.4)
+63)
+GS 20, 307 (BGS 231.2)
+64)
 GS 22, 73 (BGS 222.4)
-45)
+54)
 
-48
+52
 
 161.1
 8.4. Inkrafttreten
@@ -2067,13 +2258,13 @@ GS 22, 73 (BGS 222.4)
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 2
-Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft56).
+Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft65).
 
-56)
+65)
 
 In-Kraft-Treten am 1. Jan. 2011
 
-49
+53
 
 161.1
 
@@ -2116,7 +2307,7 @@ Beschluss
 25.08.2022
 25.08.2022
 
-50
+54
 
 Inkrafttreten
 01.01.2011
@@ -2250,8 +2441,8 @@ GS 2013/052
 GS 2014/062
 GS 2017/052
 GS 2017/052
-GS 2019/022
 GS 2019/021
+GS 2019/022
 GS 2019/021
 GS 2019/022
 GS 2020/046
@@ -2282,6 +2473,35 @@ Beschluss
 25.01.2024
 25.01.2024
 25.01.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
 
 Inkrafttreten
 01.01.2023
@@ -2294,6 +2514,35 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
 
 Element
 § 63 Abs. 2
@@ -2306,6 +2555,35 @@ Titel 2.1.5.
 § 35a
 § 35b
 § 127a
+Ingress
+Ingress
+§ 5 Abs. 2
+§ 6 Abs. 2
+§ 7 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 1
+§ 15
+§ 15 Abs. 1
+§ 16 Abs. 2
+§ 17 Abs. 2
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 23 Abs. 2, d)
+§ 23 Abs. 2, e)
+§ 23 Abs. 2, f)
+§ 23 Abs. 2, g)
+§ 23 Abs. 2, h)
+§ 23 Abs. 2, i)
+§ 23 Abs. 2, j)
+§ 23 Abs. 3
+§ 23 Abs. 4
+§ 23 Abs. 5
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, a)
+§ 28 Abs. 2, b)
+§ 28 Abs. 2, c)
 
 Änderung
 geändert
@@ -2318,6 +2596,35 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2022/059
@@ -2330,8 +2637,378 @@ GS 2024/023
 GS 2024/023
 GS 2024/023
 GS 2024/023
+GS 2025/002
+GS 2025/001
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/001
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
 
-51
+55
+
+161.1
+Beschluss
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+
+56
+
+Inkrafttreten
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+
+Element
+§ 28 Abs. 2, d)
+§ 28 Abs. 2, e)
+§ 28 Abs. 2, f)
+§ 28 Abs. 2, g)
+§ 28 Abs. 2, h)
+§ 28 Abs. 2, i)
+§ 28 Abs. 2, j)
+§ 28 Abs. 2, k)
+§ 28 Abs. 2, l)
+§ 28 Abs. 2, m)
+§ 31 Abs. 1, d)
+§ 31 Abs. 3
+§ 32 Abs. 3
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 2a
+§ 37a
+§ 37b
+§ 38 Abs. 2
+§ 39
+§ 39 Abs. 1
+§ 39 Abs. 3
+§ 41
+§ 41 Abs. 2
+§ 63a
+§ 66 Abs. 1
+§ 66 Abs. 1, a)
+§ 66 Abs. 1, b)
+§ 66 Abs. 1, c)
+§ 66 Abs. 1, d)
+§ 66 Abs. 1, e)
+§ 66 Abs. 1, f)
+§ 66 Abs. 1, g)
+§ 66 Abs. 1, h)
+§ 66 Abs. 1, i)
+§ 66 Abs. 1, j)
+§ 66 Abs. 1a
+§ 66 Abs. 2
+§ 66 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+
+161.1
+Beschluss
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+
+Inkrafttreten
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+
+Element
+§ 66 Abs. 4
+§ 66 Abs. 5
+§ 66 Abs. 6
+§ 67 Abs. 1, a)
+§ 67 Abs. 1, b)
+§ 67b
+§ 70 Abs. 1
+§ 78 Abs. 1
+§ 79 Abs. 1
+§ 79 Abs. 1, d)
+§ 79 Abs. 1, e)
+§ 88a
+§ 89 Abs. 1a
+§ 90
+§ 91
+§ 91a
+§ 107 Abs. 2
+§ 115 Abs. 3, d)
+§ 115 Abs. 3, e)
+§ 115 Abs. 4, b)
+§ 115 Abs. 4, g)
+§ 115 Abs. 4, h)
+§ 115 Abs. 4, i)
+§ 115 Abs. 4, j)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+
+57
 
 161.1
 
@@ -2344,37 +3021,37 @@ Ingress
 Ingress
 Ingress
 Ingress
+Ingress
+Ingress
+§ 5 Abs. 2
+§ 6 Abs. 2
+§ 7 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 1
 § 14 Abs. 1
 § 14 Abs. 3
 § 14 Abs. 4
 § 14 Abs. 4a
 § 14 Abs. 5
+§ 15
+§ 15 Abs. 1
 § 15 Abs. 2
-§ 33
-§ 33 Abs. 2
-Titel 2.1.5.
-§ 35a
-§ 35b
-§ 46 Abs. 8
-§ 53 Abs. 5
-§ 62a
-§ 63 Abs. 2
-§ 63 Abs. 3
-§ 63 Abs. 4
-§ 63 Abs. 5
-§ 67a
-§ 69 Abs. 2
-§ 94 Abs. 1a
-§ 102 Abs. 1
-§ 102 Abs. 1
-§ 104 Abs. 1
-§ 104 Abs. 1
-§ 104 Abs. 1, a)
-§ 104 Abs. 1, b)
-§ 104 Abs. 2
-§ 105
+§ 16 Abs. 2
+§ 17 Abs. 2
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 23 Abs. 2, d)
+§ 23 Abs. 2, e)
+§ 23 Abs. 2, f)
+§ 23 Abs. 2, g)
+§ 23 Abs. 2, h)
+§ 23 Abs. 2, i)
+§ 23 Abs. 2, j)
+§ 23 Abs. 3
+§ 23 Abs. 4
 
-52
+58
 
 Beschluss
 26.08.2010
@@ -2384,35 +3061,35 @@ Beschluss
 27.01.2022
 25.08.2022
 25.01.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
 25.08.2022
 25.08.2022
 25.08.2022
 25.08.2022
 25.08.2022
+29.08.2024
+29.08.2024
 25.08.2022
-25.01.2024
-24.02.2011
-25.01.2024
-25.01.2024
-25.01.2024
-31.01.2019
-23.05.2013
-31.08.2017
-25.08.2022
-25.08.2022
-25.08.2022
-25.08.2022
-31.01.2019
-30.04.2020
-27.01.2022
-23.09.2011
-23.05.2013
-23.05.2013
-27.01.2022
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
 
 Inkrafttreten
 01.01.2011
@@ -2422,35 +3099,35 @@ Inkrafttreten
 01.05.2022
 01.01.2023
 01.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
+03.01.2025
+03.01.2025
 01.01.2023
-01.01.2025
-01.06.2011
-01.01.2025
-01.01.2025
-01.01.2025
-13.04.2019
-01.10.2013
-01.01.2018
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-13.04.2019
-01.09.2020
-09.04.2022
-10.12.2011
-01.10.2013
-01.10.2013
-01.05.2022
-01.10.2013
-01.10.2013
-01.10.2013
-01.10.2013
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
 
 Änderung
 Erstfassung
@@ -2463,32 +3140,32 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
+geändert
+geändert
+eingefügt
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 30, 619
@@ -2498,38 +3175,460 @@ GS 2019/022
 GS 2022/024
 GS 2022/058
 GS 2024/023
+GS 2025/001
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/001
+GS 2025/002
+GS 2025/002
 GS 2022/058
 GS 2022/058
 GS 2022/058
 GS 2022/058
 GS 2022/058
+GS 2025/002
+GS 2025/002
 GS 2022/058
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+
+161.1
+Element
+§ 23 Abs. 5
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, a)
+§ 28 Abs. 2, b)
+§ 28 Abs. 2, c)
+§ 28 Abs. 2, d)
+§ 28 Abs. 2, e)
+§ 28 Abs. 2, f)
+§ 28 Abs. 2, g)
+§ 28 Abs. 2, h)
+§ 28 Abs. 2, i)
+§ 28 Abs. 2, j)
+§ 28 Abs. 2, k)
+§ 28 Abs. 2, l)
+§ 28 Abs. 2, m)
+§ 31 Abs. 1, d)
+§ 31 Abs. 3
+§ 32 Abs. 3
+§ 33
+§ 33 Abs. 2
+Titel 2.1.5.
+§ 35a
+§ 35b
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 2a
+§ 37a
+§ 37b
+§ 38 Abs. 2
+§ 39
+§ 39 Abs. 1
+§ 39 Abs. 3
+§ 41
+§ 41 Abs. 2
+§ 46 Abs. 8
+§ 53 Abs. 5
+§ 62a
+§ 63 Abs. 2
+
+Beschluss
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+25.01.2024
+24.02.2011
+25.01.2024
+25.01.2024
+25.01.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+31.01.2019
+23.05.2013
+31.08.2017
+25.08.2022
+
+Inkrafttreten
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+01.01.2025
+01.06.2011
+01.01.2025
+01.01.2025
+01.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+13.04.2019
+01.10.2013
+01.01.2018
+01.01.2023
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
 GS 2024/023
 GS 31, 131
 GS 2024/023
 GS 2024/023
 GS 2024/023
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/001
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
 GS 2019/021
 GS 2013/052
 GS 2017/052
 GS 2022/059
+
+59
+
+161.1
+Element
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 63 Abs. 5
+§ 63a
+§ 66 Abs. 1
+§ 66 Abs. 1, a)
+§ 66 Abs. 1, b)
+§ 66 Abs. 1, c)
+§ 66 Abs. 1, d)
+§ 66 Abs. 1, e)
+§ 66 Abs. 1, f)
+§ 66 Abs. 1, g)
+§ 66 Abs. 1, h)
+§ 66 Abs. 1, i)
+§ 66 Abs. 1, j)
+§ 66 Abs. 1a
+§ 66 Abs. 2
+§ 66 Abs. 3
+§ 66 Abs. 4
+§ 66 Abs. 5
+§ 66 Abs. 6
+§ 67 Abs. 1, a)
+§ 67 Abs. 1, b)
+§ 67a
+§ 67b
+§ 69 Abs. 2
+§ 70 Abs. 1
+§ 78 Abs. 1
+§ 79 Abs. 1
+§ 79 Abs. 1, d)
+§ 79 Abs. 1, e)
+§ 88a
+§ 89 Abs. 1a
+§ 90
+§ 91
+§ 91a
+§ 94 Abs. 1a
+§ 102 Abs. 1
+§ 102 Abs. 1
+
+60
+
+Beschluss
+25.08.2022
+25.08.2022
+25.08.2022
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+31.01.2019
+29.08.2024
+30.04.2020
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+27.01.2022
+23.09.2011
+23.05.2013
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+13.04.2019
+03.01.2025
+01.09.2020
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+09.04.2022
+10.12.2011
+01.10.2013
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
 GS 2022/059
 GS 2022/059
 GS 2022/059
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
 GS 2019/022
+GS 2025/002
 GS 2020/046
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
 GS 2022/021
 GS 31, 334
-GS 2013/052
-GS 2013/052
-GS 2022/024
-GS 2013/052
-GS 2013/052
-GS 2013/052
 GS 2013/052
 
 161.1
 Element
+§ 104 Abs. 1
+§ 104 Abs. 1
+§ 104 Abs. 1, a)
+§ 104 Abs. 1, b)
+§ 104 Abs. 2
+§ 105
 § 105 Abs. 1
 § 105 Abs. 2
 § 105 Abs. 3
@@ -2537,11 +3636,25 @@ Element
 § 106 Abs. 1
 § 106 Abs. 1
 § 107 Abs. 2
+§ 107 Abs. 2
+§ 115 Abs. 3, d)
+§ 115 Abs. 3, e)
+§ 115 Abs. 4, b)
+§ 115 Abs. 4, g)
+§ 115 Abs. 4, h)
+§ 115 Abs. 4, i)
+§ 115 Abs. 4, j)
 § 119a
 § 123 Abs. 1
 § 127a
 
 Beschluss
+23.05.2013
+27.01.2022
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 27.01.2022
 27.01.2022
 27.01.2022
@@ -2549,11 +3662,25 @@ Beschluss
 25.09.2014
 27.01.2022
 23.05.2013
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
+29.08.2024
 24.02.2011
 24.02.2011
 25.01.2024
 
 Inkrafttreten
+01.10.2013
+01.05.2022
+01.10.2013
+01.10.2013
+01.10.2013
+01.10.2013
 01.05.2022
 01.05.2022
 01.05.2022
@@ -2561,11 +3688,25 @@ Inkrafttreten
 06.12.2014
 01.05.2022
 01.10.2013
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
+03.01.2025
 01.06.2011
 01.06.2011
 01.01.2025
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
 geändert
 aufgehoben
 eingefügt
@@ -2573,11 +3714,25 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
 
 GS Fundstelle
+GS 2013/052
+GS 2022/024
+GS 2013/052
+GS 2013/052
+GS 2013/052
+GS 2013/052
 GS 2022/024
 GS 2022/024
 GS 2022/024
@@ -2585,8 +3740,16 @@ GS 2013/052
 GS 2014/062
 GS 2022/024
 GS 2013/052
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
+GS 2025/002
 GS 31, 131
 GS 31, 131
 GS 2024/023
 
-53
+61
