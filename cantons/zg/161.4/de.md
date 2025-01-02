@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.4"
 title: "Verordnung über die Schlichtungsbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.4/versions/566/show_as_json"
+version: "2025-01-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.4/versions/2668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21284"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schlichtungsbehörden
 
-Vom 18. Januar 2011 (Stand 1. Januar 2011)
+Vom 18. Januar 2011 (Stand 3. Januar 2025)
 
 Das Obergericht des Kantons Zug,
 
@@ -38,7 +38,7 @@ beschliesst:
 - c) die Anwesenheit der Parteien und ihrer Vertretungen;
 - d) die Rechtsbegehren, Anträge und Prozesserklärungen der Parteien;
 - e) das Datum der Einleitung des Schlichtungsverfahrens (Postaufgabe und Eingang bei der Schlichtungsbehörde);
-- f) den Hinweis auf die Art und den Zeitpunkt der Erledigung des Verfahrens (Klagerückzug, Klageanerkennung, Vergleich, Urteilsvorschlag, Entscheid, Mediation, Urteil);
+- f) \* den Hinweis auf die Art und den Zeitpunkt der Erledigung des Verfahrens (Klagerückzug, Klageanerkennung, Vergleich, Entscheidvorschlag, Entscheid, Mediation);
 - g) die Unterschrift der Schlichtungsbehörde;
 - h) im Falle der Erledigung durch Vergleich, Klageanerkennung oder Klagerückzug zusätzlich deren Wortlaut und die Unterschriften der Parteien.
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>2</sup> Die Urkunden der Friedensrichterämter tragen das Gemeindewappen.
 
-###### § 6 Bekanntgabe von Gerichtsurteilen
+###### § 6 Bekanntgabe von Gerichtsentscheiden \*
 
 <sup>1</sup> Die kantonalen Gerichte stellen der Schlichtungsbehörde Arbeitsrecht die arbeitsrechtlichen Urteile und Entscheide und der Schlichtungsbehörde Miet- und Pachtrecht die miet- und pachtrechtlichen Urteile und Entscheide regelmässig und in geeigneter Form zu.
 
@@ -71,6 +71,8 @@ beschliesst:
 <sup>1</sup> Das Friedensrichteramt wird durch die Friedensrichterin oder den Friedensrichter, bei Verhinderung durch die Stellvertreterin oder den Stellvertreter ausgeübt.
 
 <sup>2</sup> Die Friedensrichterin oder der Friedensrichter weist der Stellvertreterin oder dem Stellvertreter auch unabhängig vom Verhinderungsfalle Geschäfte zur Bearbeitung zu.
+
+<sup>3</sup> Bei einem Zusammenschluss von Friedensrichterämtern gilt § 37b GOG. \*
 
 ###### § 8 Logistik
 
@@ -88,6 +90,8 @@ beschliesst:
 
 <sup>4</sup> Die Gemeinde übernimmt die Kosten für die notwendige fachbezogene Weiterbildung der Friedensrichterin bzw. des Friedensrichters sowie der Stellvertreterin bzw. des Stellvertreters.
 
+<sup>5</sup> Bei einem Zusammenschluss von Friedensrichterämtern oder bei gemeindeübergreifender Stellvertretung regeln die Gemeinden die Logistik im Vertrag. \*
+
 ###### § 9 Entschädigung
 
 <sup>1</sup> Die Gemeinde entrichtet folgende Entschädigungen:
@@ -101,21 +105,23 @@ beschliesst:
   -  401 – 500 Falleingängen: Fr. 3’000.–
   -  Über 500 Falleingängen: Fr. 3’500.–
 - b) eine Fallpauschale pro erledigtem Fall:
-  -  bei Erledigung vor der Schlichtungsverhandlung: Fr. 150.–
-  -  bei Durchführung der Schlichtungsverhandlung: Fr. 300.–
-  -  bei durchgeführter Schlichtungsverhandlung mit anschliessendem Urteilsvorschlag: Fr. 400.–
-  -  bei durchgeführter Schlichtungsverhandlung mit anschliessendem Urteil: Fr. 600.–
-- c) eine Fallpauschale für Barauslagen pro erledigtem Fall von Fr. 40.–.
+  -  bei Erledigung vor der Schlichtungsverhandlung: Fr. 220.–
+  -  bei Durchführung der Schlichtungsverhandlung: Fr. 330.–
+  -  bei durchgeführter Schlichtungsverhandlung mit anschliessendem Entscheidvorschlag: Fr. 440.–
+  -  bei durchgeführter Schlichtungsverhandlung mit anschliessendem Entscheid: Fr. 660.–
+- c) \* eine Fallpauschale für Barauslagen pro erledigtem Fall von Fr. 50.–. Belaufen sich die Barauslagen im Einzelfall auf mehr als das Anderthalbfache der Fallpauschale, werden auf Antrag die effektiven Auslagen vergütet.
 
 <sup>2</sup> Stellt die Gemeinde den Amtsinhaberinnen bzw. Amtshinhabern ein Sekretariat zur Verfügung, reduzieren sich die Ansätze gemäss Abs. 1 Bst. b) wie folgt:
 
 - 1. bei Erledigung vor der Schlichtungsverhandlung um Fr. 50.–;
-- 2. bei Durchführung der Schlichtungsverhandlung inkl. allfälligem Urteilsvorschlag um Fr. 100.–;
-- 3. bei durchgeführter Schlichtungsverhandlung mit anschliessendem Urteil um Fr. 150.–.
+- 2. \* bei Durchführung der Schlichtungsverhandlung inkl. allfälligem Entscheidvorschlag um Fr. 100.–;
+- 3. \* bei durchgeführter Schlichtungsverhandlung mit anschliessendem Entscheid um Fr. 150.–.
 
 ###### § 10 Inkasso
 
 <sup>1</sup> Die Friedensrichterin bzw. der Friedensrichter und die Stellvertreterin bzw. der Stellvertreter besorgen das Inkasso der im Schlichtungsverfahren vor dem Friedensrichteramt auferlegten Verfahrenskosten. Die Einnahmen sind der Gemeinde abzuliefern.
+
+<sup>2</sup> Bei einem Zusammenschluss von Friedensrichterämtern oder bei gemeindeübergreifender Stellvertretung regeln die Gemeinden das Inkasso im Vertrag. \*
 
 # 3. Ergänzende Vorschriften für die Schlichtungsbehörde Arbeitsrecht
 
@@ -129,7 +135,7 @@ beschliesst:
 
 <sup>1</sup> Das Obergericht wählt die Schlichterinnen bzw. Schlichter sowie die Vertreterinnen und Vertreter der Arbeitgeber- und Arbeitnehmerseite für eine Amtsdauer von sechs Jahren.
 
-<sup>2</sup> Wählbar sind die in schweizerischen Angelegenheiten Stimmberechtigten. Die Schlichterinnen und Schlichter müssen Gewähr für eine unabhängige Behandlung der Verfahren bieten und über die erforderlichen Fachkenntnisse verfügen.
+<sup>2</sup> Wählbar als Schlichterinnen und Schlichter sind die in kantonalen Angelegenheiten Stimmberechtigten. Die Schlichterinnen und Schlichter müssen Gewähr für eine unabhängige Behandlung der Verfahren bieten und über die erforderlichen Fachkenntnisse verfügen. Wählbar als Vertreterinnen und Vertreter der Arbeitgeber- und Arbeitnehmerseite sind die in schweizerischen Angelegenheiten Stimmberechtigten. \*
 
 <sup>3</sup> Die Schlichterinnen bzw. Schlichter dürfen keine Parteien in arbeitsrechtlichen Prozessen vor den zugerischen Zivilgerichten vertreten.
 
@@ -159,13 +165,13 @@ beschliesst:
 
 # 5. Schluss- und Übergangsbestimmungen
 
-###### § 18 In-Kraft-Treten
+###### § 18 \* …
 
-<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft.
+###### § 19 \* …
 
-###### § 19 Aufhebung bisherigen Rechts
+###### § 20 \* Wählbarkeitsvoraussetzungen
 
-<sup>1</sup> Die Verordnung des Obergerichts über die Schlichtungsstelle für arbeitsrechtliche Streitigkeiten vom 20. November 2001[^5] wird aufgehoben.
+<sup>1</sup> Auf die Mitglieder der Schlichtungsbehörde Arbeitsrecht sowie der Schlichtungsbehörde Miet- und Pachtrecht, die am 1. Januar 2025 gewählt sind, sind die zum Zeitpunkt der Wahl geltenden Wählbarkeitsvoraussetzungen für die ganze Amtsperiode 2025 bis 2030 anwendbar. § 67b Abs. 3 GOG ist auf sie in dieser Amtsperiode nicht anwendbar.
 
 GS 31, 21
 
@@ -174,15 +180,46 @@ GS 31, 21
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 18.01.2011 | 01.01.2011 | Erlass | Erstfassung | GS 31, 21 |
+| 11.12.2024 | 03.01.2025 | § 2 Abs. 2, f) | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 6 | Titel geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 7 Abs. 3 | eingefügt | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 8 Abs. 5 | eingefügt | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 1, b), 1. | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 1, b), 2. | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 1, b), 3. | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 1, b), 4. | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 1, c) | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 2, 2. | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 9 Abs. 2, 3. | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 10 Abs. 2 | eingefügt | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 12 Abs. 2 | geändert | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 18 | aufgehoben | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 19 | aufgehoben | GS 2025/004 |
+| 11.12.2024 | 03.01.2025 | § 20 | eingefügt | GS 2025/004 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.01.2011 | 01.01.2011 | Erstfassung | GS 31, 21 |
+| § 2 Abs. 2, f) | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 6 | 11.12.2024 | 03.01.2025 | Titel geändert | GS 2025/004 |
+| § 7 Abs. 3 | 11.12.2024 | 03.01.2025 | eingefügt | GS 2025/004 |
+| § 8 Abs. 5 | 11.12.2024 | 03.01.2025 | eingefügt | GS 2025/004 |
+| § 9 Abs. 1, b), 1. | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 9 Abs. 1, b), 2. | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 9 Abs. 1, b), 3. | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 9 Abs. 1, b), 4. | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 9 Abs. 1, c) | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 9 Abs. 2, 2. | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 9 Abs. 2, 3. | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 10 Abs. 2 | 11.12.2024 | 03.01.2025 | eingefügt | GS 2025/004 |
+| § 12 Abs. 2 | 11.12.2024 | 03.01.2025 | geändert | GS 2025/004 |
+| § 18 | 11.12.2024 | 03.01.2025 | aufgehoben | GS 2025/004 |
+| § 19 | 11.12.2024 | 03.01.2025 | aufgehoben | GS 2025/004 |
+| § 20 | 11.12.2024 | 03.01.2025 | eingefügt | GS 2025/004 |
 
 [^1]: BGS 161.1
 [^2]: SR 272
 [^3]: BGS 154.25
 [^4]: BGS 154.25
-[^5]: GS 27, 243 (BGS 216.71)
