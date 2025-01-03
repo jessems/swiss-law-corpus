@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.3"
 title: "Konkordat über die Sicherheitsunternehmen"
 lang: "de"
-version: "2014-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.3/versions/1541/show_as_json"
+version: "2025-01-04"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.3/versions/3457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Konkordat über die Sicherheitsunternehmen[^1]
 
-vom 18.10.1996 (Stand 01.04.2014)
+vom 18.10.1996 (Stand 04.01.2025)
 
 Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura,
 
@@ -113,7 +113,7 @@ vereinbaren das vorliegende Konkordat über die Sicherheitsunternehmen (das Konk
 
 - a) \* Schweizer Bürger, Staatsangehöriger eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation oder, für Angehörige anderer ausländischer Staaten, seit mindestens zwei Jahren Inhaber einer Niederlassungs- oder Aufenthaltsbewilligung ist;
 - b) handlungsfähig ist;
-- c) \* zahlungsfähig ist oder gegen es beziehungsweise ihn keine definitiven Verlustscheine ausgestellt worden sind;
+- c) \* …
 - d) \* durch sein Vorleben, seinen Charakter und sein Verhalten vollständige Gewähr für seine Ehrenhaftigkeit in Bezug auf das geplante Tätigkeitsumfeld leistet. Die Konkordatskommission erlässt diesbezüglich eine Richtlinie (s. Art. 8 Abs. 1 Bst. d, 2. Satz).
 
 <sup>2</sup> Ausserdem muss der Leiter einer Zweigstelle die in Artikel 8 Absatz 1 Buchstabe f vorgesehene Prüfung mit Erfolg abgelegt haben. \*
@@ -508,6 +508,7 @@ CSW RO/AGS 1999 f 3, 374 | d 3, 380
 | 05.10.2012 | 01.04.2014 | Art. 10a Abs. 3 | geändert | BO/Abl. 4/2014; 34/2014 |
 | 05.10.2012 | 01.04.2014 | Art. 11a Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 4/2014; 34/2014 |
 | 05.10.2012 | 01.04.2014 | Titel T1 | eingefügt | BO/Abl. 4/2014; 34/2014 |
+| 30.03.2023 | 04.01.2025 | Art. 9 Abs. 1, c) | aufgehoben | RO/AGS 2025-019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -541,6 +542,7 @@ CSW RO/AGS 1999 f 3, 374 | d 3, 380
 | Art. 9 Abs. 1, a) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
 | Art. 9 Abs. 1, c) | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |
 | Art. 9 Abs. 1, c) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
+| Art. 9 Abs. 1, c) | 30.03.2023 | 04.01.2025 | aufgehoben | RO/AGS 2025-019 |
 | Art. 9 Abs. 1, d) | 03.07.2003 | 01.07.2004 | eingefügt | BO/Abl. 7/2004, 22/2004 |
 | Art. 9 Abs. 1, d) | 05.10.2012 | 01.04.2014 | geändert | BO/Abl. 4/2014, 34/2014 |
 | Art. 9 Abs. 2 | 03.07.2003 | 01.07.2004 | geändert | BO/Abl. 7/2004, 22/2004 |

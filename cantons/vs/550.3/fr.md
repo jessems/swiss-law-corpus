@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.3"
 title: "Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2014-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.3/versions/1541/show_as_json"
+version: "2025-01-04"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.3/versions/3457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Concordat sur les entreprises de sécurité[^1]
 
-du 18.10.1996 (état 01.04.2014)
+du 18.10.1996 (état 04.01.2025)
 
 Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura,
 
@@ -113,7 +113,7 @@ conviennent du présent concordat sur les entreprises de sécurité (ci-après l
 
 - a) \* est de nationalité suisse, ressortissant d’un Etat membre de l’Union européenne ou de l’Association européenne de libre-échange ou, pour les ressortissants d’autres Etats étrangers, titulaire d’un permis d’établissement ou d’un permis de séjour depuis deux ans au moins;
 - b) a l’exercice des droits civils;
-- c) \* est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs;
+- c) \* …
 - d) \* offre, par ses antécédents, par son caractère et son comportement, toute garantie d’honorabilité concernant la sphère d’activité envisagée. La Commission concordataire édicte une directive à cet égard (cf. art. 8 al. 1 let. d, 2<sup>e</sup> phr.).
 
 <sup>2</sup> En outre, le chef de succursale doit avoir subi avec succès l’examen prévu à l’article 8 al. 1 let. f. \*
@@ -508,6 +508,7 @@ RCV RO/AGS 1999 f 3, 374 | d 3, 380
 | 05.10.2012 | 01.04.2014 | Art. 10a al. 3 | modifié | BO/Abl. 4/2014; 34/2014 |
 | 05.10.2012 | 01.04.2014 | Art. 11a al. 2<sup>bis</sup> | introduit | BO/Abl. 4/2014; 34/2014 |
 | 05.10.2012 | 01.04.2014 | Titre T1 | introduit | BO/Abl. 4/2014; 34/2014 |
+| 30.03.2023 | 04.01.2025 | Art. 9 al. 1, c) | abrogé | RO/AGS 2025-019 |
 
 # Tableau des modifications par disposition
 
@@ -541,6 +542,7 @@ RCV RO/AGS 1999 f 3, 374 | d 3, 380
 | Art. 9 al. 1, a) | 03.07.2003 | 01.07.2004 | modifié | BO/Abl. 7/2004, 22/2004 |
 | Art. 9 al. 1, c) | 03.07.2003 | 01.07.2004 | modifié | BO/Abl. 7/2004, 22/2004 |
 | Art. 9 al. 1, c) | 05.10.2012 | 01.04.2014 | modifié | BO/Abl. 4/2014, 34/2014 |
+| Art. 9 al. 1, c) | 30.03.2023 | 04.01.2025 | abrogé | RO/AGS 2025-019 |
 | Art. 9 al. 1, d) | 03.07.2003 | 01.07.2004 | introduit | BO/Abl. 7/2004, 22/2004 |
 | Art. 9 al. 1, d) | 05.10.2012 | 01.04.2014 | modifié | BO/Abl. 4/2014, 34/2014 |
 | Art. 9 al. 2 | 03.07.2003 | 01.07.2004 | modifié | BO/Abl. 7/2004, 22/2004 |
