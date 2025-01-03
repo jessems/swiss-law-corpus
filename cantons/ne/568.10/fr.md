@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "568.10"
 title: "Concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/226136/fr"
+version: "2025-01-04"
+source: "https://www.lexfind.ch/tolv/260099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10868"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Concordat
 sur les entreprises de sécurité
 
 Etat au
-1er avril 2014
+4 janvier 2025
 
 Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura,
 considérant
@@ -41,8 +41,8 @@ Art. 21)
 
 Le présent concordat a pour buts:
 
-a) de fixer des règles communes régissant l'activité des entreprises de
-sécurité et de leurs agents;
+a) de fixer des règles communes régissant l'activité des entreprises de sécurité
+et de leurs agents;
 b) d'assurer la validité intercantonale des autorisations accordées par les
 cantons.
 L’article 5 est réservé.
@@ -54,10 +54,10 @@ législations
 fédérale et
 cantonale
 
-Art. 3 Sont réservées les dispositions fédérales ainsi que les prescriptions
-plus rigoureuses édictées par un canton concordataire pour les entreprises
-dont le siège ou la succursale est sis sur son territoire ou pour les agents de
-ces entreprises qui y pratiquent.
+Art. 3 Sont réservées les dispositions fédérales ainsi que les prescriptions plus
+rigoureuses édictées par un canton concordataire pour les entreprises dont le
+siège ou la succursale est sis sur son territoire ou pour les agents de ces
+entreprises qui y pratiquent.
 
 II. Champ d'application
 En général
@@ -75,7 +75,7 @@ Il ne régit que les activités pratiquées par des entreprises de sécurité po
 tiers, sous contrat de mandat.
 L’article 5 est réservé.
 FO 1998 No 12
-1) Teneur selon la convention modificatrice du 5 octobre 2012 avec effet au 1er avril 2014
+1) Teneur selon la convention modificatrice du 5 octobre 2012 avec effet au 1 er avril 2014
 2) Teneur selon la convention modificatrice du 5 octobre 2012 avec effet au 1er avril 2014
 
 1
@@ -84,16 +84,15 @@ FO 1998 No 12
 Extension
 
 Art. 53) 1Par extension, sont soumises au présent concordat les tâches de
-protection et de surveillance exercées, sous contrat de travail, par les
-employés engagés par un employeur (personne physique ou morale), dans les
-établissements publics et les commerces. La Commission concordataire
-précise les endroits concernés.
+protection et de surveillance exercées, sous contrat de travail, par les employés
+engagés par un employeur (personne physique ou morale), dans les
+établissements publics et les commerces. La Commission concordataire précise
+les endroits concernés.
 Les employeurs visés par l’alinéa 1 doivent obtenir une autorisation d’engager
 du personnel conformément aux articles 9 et 10a par le canton où l’activité
-s’exerce. Les dispositions des articles 10a; 10b; 11 alinéa 1; 11a; 12; 12a
-alinéas 1, 2 et 3; 13; 14; 14a; 15; 15a; 16 alinéas 1 et 2; 17; 18; 22; 23 et 24
-s’appliquent par analogie aux employeurs et aux employés visés par le présent
-article.
+s’exerce. Les dispositions des articles 10a; 10b; 11 alinéa 1; 11a; 12; 12a alinéas
+1, 2 et 3; 13; 14; 14a; 15; 15a; 16 alinéas 1 et 2; 17; 18; 22; 23 et 24 s’appliquent
+par analogie aux employeurs et aux employés visés par le présent article.
 2
 
 3
@@ -101,8 +100,8 @@ article.
 Les cantons sont en outre compétents pour soumettre au concordat:
 
 a) la protection et la surveillance exercée, sous contrat de travail, par les
-employés engagés par un employeur dans des stades ou des autres lieux
-où sont exercées des activités sportives;
+employés engagés par un employeur dans des stades ou des autres lieux où
+sont exercées des activités sportives;
 b) la recherche de renseignements effectuée sous contrat de mandat
 (recherche de renseignements commerciaux ou privés).
 Définitions
@@ -120,9 +119,9 @@ pouvoirs de représenter et d’engager l’entreprise auprès des agents de
 sécurité, des clients et des autorités. La Commission concordataire précise
 les exigences en la matière;
 b) agent de sécurité, toute personne physique chargée, à titre principal ou
-accessoire, d’une façon rémunérée ou non, employée comme membre
-d’une entreprise de sécurité, d’assurer des activités de surveillance, de
-protection ou des transports de sécurité;
+accessoire, d’une façon rémunérée ou non, employée comme membre d’une
+entreprise de sécurité, d’assurer des activités de surveillance, de protection
+ou des transports de sécurité;
 c) chef de succursale, la personne responsable d'un secteur d'activité
 géographiquement décentralisé de l'entreprise de sécurité, pour autant
 qu'elle dispose de compétences étendues dans la direction dudit secteur et
@@ -139,6 +138,7 @@ Une autorisation préalable est nécessaire pour:
 
 a) exploiter une entreprise de sécurité ou une succursale de celle-ci dans les
 cantons concordataires et engager du personnel à cet effet;
+
 3)
 
 4)
@@ -160,10 +160,10 @@ l'article 4 du présent concordat;
 c) utiliser un chien pour l'exécution d'activités régies par le présent concordat.
 2
 
-Elle est délivrée par l'autorité compétente du canton où l'entreprise a son
-siège ou, dans le cas de l'article 10, par l'autorité du canton où l'activité
-s'exerce ou, si plusieurs cantons sont concernés, par l'autorité compétente du
-canton qui assume le secrétariat de la Commission concordataire.
+Elle est délivrée par l'autorité compétente du canton où l'entreprise a son siège
+ou, dans le cas de l'article 10, par l'autorité du canton où l'activité s'exerce ou, si
+plusieurs cantons sont concernés, par l'autorité compétente du canton qui
+assume le secrétariat de la Commission concordataire.
 L’autorité compétente peut exiger en tout temps que l’entreprise de sécurité
 s’inscrive au Registre du commerce.
 2bis
@@ -222,14 +222,14 @@ b) autorisation
 d'engager du
 personnel
 
-Art. 97) 1L'autorisation d'engager du personnel n'est accordée que si l'agent
-de sécurité ou le chef de succursale:
+Art. 97) 1L'autorisation d'engager du personnel n'est accordée que si l'agent de
+sécurité ou le chef de succursale:
 a) est de nationalité suisse, ressortissant d'un Etat membre de l'Union
 européenne ou de l'Association européenne de libre-échange ou, pour les
 ressortissants d'autres Etats étrangers, titulaire d'un permis d'établissement
 ou d'un permis de séjour depuis deux ans au moins;
 b) a l'exercice des droits civils;
-c) est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs;
+c) abrogé;
 d) offre, par ses antécédents, par son caractère et son comportement, toute
 garantie d’honorabilité concernant la sphère d’activité envisagée. La
 Commission concordataire édicte une directive à cet égard (cf. art. 8, al. 1,
@@ -244,10 +244,10 @@ d'exercer
 Art. 108) 1Les agents des entreprises de sécurité qui n’ont ni siège, ni
 succursale dans l’un des cantons concordataires ne peuvent y exercer une
 activité qu’après autorisation délivrée aux conditions des articles 9 et 10a du
-présent concordat. Si l’entreprise pratique en tout ou en majeure partie dans
-les cantons concordataires, le chef de l’entreprise, ou un responsable désigné
-par celui-ci, doit en outre remplir les conditions prévues par l’article 8, alinéa 1
-du présent concordat.
+présent concordat. Si l’entreprise pratique en tout ou en majeure partie dans les
+cantons concordataires, le chef de l’entreprise, ou un responsable désigné par
+celui-ci, doit en outre remplir les conditions prévues par l’article 8, alinéa 1 du
+présent concordat.
 2
 
 La demande est présentée par l'entreprise de sécurité.
@@ -255,22 +255,22 @@ La demande est présentée par l'entreprise de sécurité.
 3
 
 L'autorité compétente examine l'équivalence des autorisations qui ne sont pas
-délivrées par les cantons concordataires. Elle détermine, au vu des
-attestations produites, si les requérants doivent à nouveau démontrer la
-réalisation des conditions personnelles des autorisations. Les modalités de la
-reconnaissance sont fixées par une directive de la Commission concordataire.
+délivrées par les cantons concordataires. Elle détermine, au vu des attestations
+produites, si les requérants doivent à nouveau démontrer la réalisation des
+conditions personnelles des autorisations. Les modalités de la reconnaissance
+sont fixées par une directive de la Commission concordataire.
 d) autorisation
 d'utiliser un
 chien
 
 Art. 10a9) 1Les agents de sécurité qui utilisent des chiens pour l'exécution des
 activités régies par le concordat doivent être au bénéfice d'une autorisation
-délivrée à cet effet. L’autorisation est valable deux ans, elle est renouvelable
-sur demande du titulaire.
+délivrée à cet effet. L’autorisation est valable deux ans, elle est renouvelable sur
+demande du titulaire.
 2
 
-L'autorisation n'est accordée que si, par un test d'aptitudes, il est démontré
-que:
+L'autorisation n'est accordée que si, par un test d'aptitudes, il est démontré que:
+
 a) le maître-chien est apte à conduire son chien;
 b) le chien utilisé est formé à exercer les activités régies par le concordat.
 3
@@ -291,8 +291,9 @@ d'aptitudes ou autorisations déjà délivrées au maître-chien. Elle détermin
 
 4
 
-Teneur selon convention du 3 juillet 2003 (FO 2004 N° 24) et la convention modificatrice du 5
-octobre 2012 avec effet au 1er avril 2014
+Teneur selon convention du 3 juillet 2003 (FO 2004 N° 24), la convention modificatrice du 5
+octobre 2012 avec effet au 1er avril 2014 et la convention modificatrice du 30 mars 2023 (FO
+2024 N° 43) avec effet au 4 janvier 2025
 Teneur selon convention du 3 juillet 2003 (FO 2004 N° 24) et la convention modificatrice du 5
 octobre 2012 avec effet au 1er avril 2014
 Introduit par convention du 3 juillet 2003 (FO 2004 N° 24) et modifié par la convention
@@ -303,8 +304,8 @@ vu des attestations produites, si les requérants doivent à nouveau passer, en
 tout ou en partie, le test d'aptitudes.
 Procédure
 
-Art. 10b10) 1Les entreprises de sécurité, les chefs de succursales et les
-agents de sécurité sont tenus de collaborer à l'établissement des faits.
+Art. 10b10) 1Les entreprises de sécurité, les chefs de succursales et les agents
+de sécurité sont tenus de collaborer à l'établissement des faits.
 2
 
 Les entreprises de sécurité produisent, à l'appui de leur requête d'engager du
@@ -316,8 +317,8 @@ l'autorité compétente n'entre pas en matière.
 
 Les documents produits à l'appui des requêtes ne doivent pas dater, lors de
 leur production, de plus de trois mois. Les requérants étrangers produisent les
-documents et les attestations nécessaires délivrées par l'autorité compétente
-du pays d'origine ou de provenance.
+documents et les attestations nécessaires délivrées par l'autorité compétente du
+pays d'origine ou de provenance.
 4
 
 L'autorité compétente peut suspendre la procédure si la décision dépend de
@@ -382,11 +383,11 @@ modificatrice du 5 octobre 2012 avec effet au 1er avril 2014
 568.10
 c) des tiers
 
-Art. 11b13) 1Les tiers doivent, sur requête des autorités compétentes, donner
-à celles-ci toutes les informations en leur possession, nécessaires pour
+Art. 11b13) 1Les tiers doivent, sur requête des autorités compétentes, donner à
+celles-ci toutes les informations en leur possession, nécessaires pour
 l’application du présent concordat.
-Ils ne peuvent refuser de donner des renseignements que s’ils sont
-légalement dispensés de témoigner.
+Ils ne peuvent refuser de donner des renseignements que s’ils sont légalement
+dispensés de témoigner.
 2
 
 Validité des
@@ -397,35 +398,34 @@ Art. 1214) 1L’autorisation accordée par une autorité compétente est valable
 dans l’ensemble des cantons concordataires.
 2
 
-Les décisions de refus ou de retrait ainsi que les autres mesures prises par
-les autorités compétentes des cantons concordataires ont force de chose
-décidée ou jugée dans tous les cantons concordataires.
-L’autorité compétente peut assortir sa décision de charges destinées à
-assurer le respect de la législation concernant les entreprises de sécurité.
+Les décisions de refus ou de retrait ainsi que les autres mesures prises par les
+autorités compétentes des cantons concordataires ont force de chose décidée
+ou jugée dans tous les cantons concordataires.
+L’autorité compétente peut assortir sa décision de charges destinées à assurer
+le respect de la législation concernant les entreprises de sécurité.
 3
 
 b) Durée et
 renouvellement
 
-Art. 12a15) 1L’autorisation est en principe valable quatre ans; l’article 10a
-alinéa 1, 2e phrase est réservé. L’autorité compétente peut prévoir une durée
-moins longue si les circonstances le justifient.
-L’autorisation est renouvelable sur requête; celle-ci doit être déposée au
-moins 2 mois avant la date d’échéance de l’autorisation. L’autorité compétente
-n’entre pas en matière si l’entreprise de sécurité a un arriéré d’émoluments.
+Art. 12a15) 1L’autorisation est en principe valable quatre ans; l’article 10a alinéa
+1, 2e phrase est réservé. L’autorité compétente peut prévoir une durée moins
+longue si les circonstances le justifient.
+L’autorisation est renouvelable sur requête; celle-ci doit être déposée au moins
+2 mois avant la date d’échéance de l’autorisation. L’autorité compétente n’entre
+pas en matière si l’entreprise de sécurité a un arriéré d’émoluments.
 2
 
-L’autorité compétente peut, s’il s’agit d’une manifestation déterminée,
-accorder pour les agents de sécurité une autorisation limitée dans le temps.
-Dans ce cas, aucune carte de légitimation n’est délivrée et un émolument
-réduit est perçu. La requête doit être déposée au plus tard 2 semaines avant la
-manifestation.
+L’autorité compétente peut, s’il s’agit d’une manifestation déterminée, accorder
+pour les agents de sécurité une autorisation limitée dans le temps. Dans ce cas,
+aucune carte de légitimation n’est délivrée et un émolument réduit est perçu. La
+requête doit être déposée au plus tard 2 semaines avant la manifestation.
 3
 
-En cas de renouvellement d’une autorisation d’exploiter, le chef d’entreprise
-n’a pas à repasser l’examen concordataire, sauf si les circonstances
-démontrent que la personne autorisée ne maîtrise plus les connaissances
-requises; une décision spéciale est prise à cet égard par l’autorité compétente.
+En cas de renouvellement d’une autorisation d’exploiter, le chef d’entreprise n’a
+pas à repasser l’examen concordataire, sauf si les circonstances démontrent
+que la personne autorisée ne maîtrise plus les connaissances requises; une
+décision spéciale est prise à cet égard par l’autorité compétente.
 4
 
 Mesures
@@ -495,8 +495,8 @@ communiquées, sous une forme appropriée, aux autorités compétentes des
 autres cantons concordataires.
 2
 
-Les dispositions cantonales relatives à la protection des données
-personnelles et à l'échange d'information s'appliquent pour le surplus.
+Les dispositions cantonales relatives à la protection des données personnelles
+et à l'échange d'information s'appliquent pour le surplus.
 Contrôles
 
 Art. 14a18) 1L’autorité compétente peut en tout temps faire procéder à des
@@ -507,8 +507,8 @@ Elle peut à cet égard collaborer avec d’autres autorités chargées du respe
 des prescriptions du droit fédéral applicables aux entreprises de sécurité.
 2
 
-Au besoin, les contrôles peuvent être effectués avec l’aide de la force
-publique.
+Au besoin, les contrôles peuvent être effectués avec l’aide de la force publique.
+
 3
 
 IV. Obligations des entreprises et des agents de sécurité
@@ -522,8 +522,8 @@ dispositions de la législation cantonale d’application, les dispositions de l
 législation fédérale et cantonale régissant les assurances sociales et les
 étrangers, ainsi que les dispositions de la convention collective de travail pour
 la branche de la sécurité.
-Le recours à la force doit être limité à la légitime défense et à l’état de
-nécessité.
+Le recours à la force doit être limité à la légitime défense et à l’état de nécessité.
+
 2
 
 17)
@@ -546,9 +546,9 @@ Formation
 continue
 
 Art. 15a20) 1Les entreprises de sécurité ont l’obligation de prodiguer à leur
-agent une formation initiale avant la prise d’emploi et une formation continue
-en cours d’emploi. Ces formations sont certifiées par des tests écrits passés
-sous la responsabilité des chefs d’entreprise.
+agent une formation initiale avant la prise d’emploi et une formation continue en
+cours d’emploi. Ces formations sont certifiées par des tests écrits passés sous
+la responsabilité des chefs d’entreprise.
 2
 
 Les entreprises de sécurité doivent confier des tâches de sécurité uniquement
@@ -556,8 +556,8 @@ aux agents de sécurité suffisamment formés conformément à l’alinéa 1.
 3
 
 La Commission concordataire édicte une directive fixant le contenu, les
-modalités et le contrôle de ces formations. Elle peut prendre l’avis
-d’organismes privés offrant des formations en la matière.
+modalités et le contrôle de ces formations. Elle peut prendre l’avis d’organismes
+privés offrant des formations en la matière.
 Sous-traitance
 
 Art. 15b21) 1Les entreprises de sécurité peuvent sous-traiter des tâches de
@@ -605,7 +605,7 @@ Légitimation et
 publicité
 
 Art. 1824) 1Les personnes exerçant leur activité en dehors des locaux de
-l'entreprise doivent être munies d'une carte de légitimation, délivrée par
+l'entreprise doivent être munies d'une carte de légitimation, délivrée par l'autorité
 
 20)
 
@@ -620,8 +620,8 @@ octobre 2012 avec effet au 1er avril 2014
 8
 
 568.10
-l'autorité compétente, exposant le dispositif de l'autorisation. L’article 12a,
-alinéa 3 est réservé.
+compétente, exposant le dispositif de l'autorisation. L’article 12a, alinéa 3 est
+réservé.
 2
 
 Les personnes concernées présentent ce document sur simple réquisition de
@@ -630,8 +630,8 @@ cadre de leurs tâches de sécurité.
 2bis
 
 Les entreprises de sécurité doivent restituer aux autorités compétentes les
-cartes de légitimation de leurs agents en cas de cessation définitive de
-l’activité de ceux-ci.
+cartes de légitimation de leurs agents en cas de cessation définitive de l’activité
+de ceux-ci.
 3
 
 Les cartes de visite, le matériel de correspondance et la publicité commerciale
@@ -679,14 +679,14 @@ Est passible de l’amende celui qui:
 1
 
 a) pratique, comme agent de sécurité, comme chef de succursale ou comme
-responsable d’entreprise, sans y être autorisé en application des articles 8,
-9 ou 10;
+responsable d’entreprise, sans y être autorisé en application des articles 8, 9
+ou 10;
 b) utilise un chien sans être au bénéfice d’une autorisation en application de
 l’article 10a;
 c) emploie, en sa qualité de responsable d’entreprise, des personnes ou des
 chiens non autorisés;
-d) contrevient aux dispositions des articles 11, 15, 15a, 15b, 15c, 16, 17, 18,
-19, 20 et 21, alinéa 2.
+d) contrevient aux dispositions des articles 11, 15, 15a, 15b, 15c, 16, 17, 18, 19,
+20 et 21, alinéa 2.
 L’amende pénale (cf. al. 1, let. d) ne peut être cumulée avec l’amende
 administrative prévue à l’article 13, alinéa 3, lettre c.
 2
@@ -746,8 +746,8 @@ canton concordataire et elle est présidée par un membre de la Conférence
 nommé par celle-ci à cet effet.
 2
 
-La Commission concordataire se réunit au moins une fois par année et fixe
-elle-même sa procédure. Elle peut notamment constituer des souscommissions chargées de tâches spéciales.
+La Commission concordataire se réunit au moins une fois par année et fixe ellemême sa procédure. Elle peut notamment constituer des sous-commissions
+chargées de tâches spéciales.
 3
 
 Le secrétariat est assuré par le canton dont provient le président.
@@ -755,14 +755,14 @@ Le secrétariat est assuré par le canton dont provient le président.
 b) tâches
 
 Art. 2828) 1La Commission concordataire veille à une application uniforme du
-concordat dans les cantons concordataires. A cet effet, elle prend les
-directives nécessaires et donne aux autorités compétentes, sur requête, des
-instructions dans des cas d'espèce. Le concordat et les directives sont publiés
-sur le site Internet de la Conférence.
+concordat dans les cantons concordataires. A cet effet, elle prend les directives
+nécessaires et donne aux autorités compétentes, sur requête, des instructions
+dans des cas d'espèce. Le concordat et les directives sont publiés sur le site
+Internet de la Conférence.
 2
 
-La Commission concordataire informe périodiquement la Conférence et peut
-lui proposer de nouvelles dispositions ou lui adresser des recommandations
+La Commission concordataire informe périodiquement la Conférence et peut lui
+proposer de nouvelles dispositions ou lui adresser des recommandations
 concernant les améliorations à apporter au concordat. Elle peut informer les
 administrés sur les questions liées à l'application du concordat.
 3
@@ -780,9 +780,9 @@ octobre 2012 avec effet au 1er avril 2014
 10
 
 568.10
-La Conférence peut, si le nombre ou l’étendue des cantons
-parties l’exige, adapter la composition, l’organisation et les tâches de la
-Commission concordataire.
+La Conférence peut, si le nombre ou l’étendue des cantons parties
+l’exige, adapter la composition, l’organisation et les tâches de la Commission
+concordataire.
 
 c) Droit
 Art. 28a29)
@@ -802,9 +802,9 @@ entre en vigueur lorsque trois cantons au moins y ont adhéré.
 
 Droit transitoire
 
-Art. 30 Les entreprises de sécurité existantes et leur personnel ont un délai
-de huit mois dès l'entrée en vigueur du présent concordat pour se conformer
-aux articles 8, 9, 10 et 20 du présent concordat.
+Art. 30 Les entreprises de sécurité existantes et leur personnel ont un délai de
+huit mois dès l'entrée en vigueur du présent concordat pour se conformer aux
+articles 8, 9, 10 et 20 du présent concordat.
 
 Adaptation au
 concordat de la
@@ -815,9 +815,9 @@ en vigueur du concordat du 12 novembre 2010 sur les prestations de sécurité
 effectuées par des personnes privées, émanant de la Conférence des
 Directrices et Directeurs des Départements cantonaux de justice et police (ciaprès: le concordat de la CCDJP), figurent dans un avenant annexé au présent
 concordat (Avenant no1).
-La Conférence décide de l’entrée en vigueur de tout ou partie des
-modifications prévues par cet Avenant, en fonction du nombre et de
-l’importance des cantons ayant adhéré au concordat de la CCDJP.
+La Conférence décide de l’entrée en vigueur de tout ou partie des modifications
+prévues par cet Avenant, en fonction du nombre et de l’importance des cantons
+ayant adhéré au concordat de la CCDJP.
 2
 
 Dénonciation
@@ -833,14 +833,14 @@ M. le conseiller d'Etat Raphaël Rimaz, chef du Département de la justice, de l
 police et des affaires militaires du canton de Fribourg
 M. le conseiller d'Etat Josef Zisyadis, chef du Département de la justice, de la
 police et des affaires militaires du canton de Vaud
-M. le conseiller d'Etat Richard Gertschen, chef du Département de la sécurité
-et des institutions du canton du Valais
+M. le conseiller d'Etat Richard Gertschen, chef du Département de la sécurité et
+des institutions du canton du Valais
 M. le conseiller d'Etat Maurice Jacot, chef du Département de la justice, de la
 santé et de la sécurité du canton de Neuchâtel
 M. le conseiller d'Etat Gérard Ramseyer, chef du Département de justice et
 police et des transports du canton de Genève
-M. le conseiller d'Etat Gérald Schaller, chef du Département de la justice et
-des finances du canton du Jura
+M. le conseiller d'Etat Gérald Schaller, chef du Département de la justice et des
+finances du canton du Jura
 29)
 30)
 
@@ -854,22 +854,23 @@ ANNEXE (cf. art. 30a al.1)
 
 Avenant no 1
 
-Le concordat du 18 octobre 1996 sur les entreprises de sécurité est modifié comme il suit :
+Le concordat du 18 octobre 1996 sur les entreprises de sécurité est modifié
+comme il suit :
 Art. 9 al. 1 let. e (nouvelle) et al. 3 (nouveau)
-[1 l’autorisation d’engager du personnel n’est accordée que si l’agent de sécurité ou le
-chef de succursale :]
+[1 l’autorisation d’engager du personnel n’est accordée que si l’agent de sécurité
+ou le chef de succursale :]
 e) a subi avec succès l’examen portant sur les connaissances théoriques de base
 applicables en la matière.
-L’examen d’agent de sécurité est organisé par le canton du siège de l’entreprise ou de
-la succursale. Son contenu et ses modalités sont fixés par une directive de la
-Commission concordataire, laquelle peut prendre l’avis d’organismes privés offrant des
-formations en la matière. L’article 26 al. 2 est réservé.
-3
+3 L’examen d’agent de sécurité est organisé par le canton du siège de l’entreprise
+
+ou de la succursale. Son contenu et ses modalités sont fixés par une directive de
+la Commission concordataire, laquelle peut prendre l’avis d’organismes privés
+offrant des formations en la matière. L’article 26 al. 2 est réservé.
 
 Art. 26 al. 2 (nouveau)
-2
+2 Elle peut déléguer à des tiers l’organisation des examens prévus à l’article 9 al.
 
-Elle peut déléguer à des tiers l’organisation des examens prévus à l’article 9 al. 1 let. e.
+1 let. e.
 _____________________________
 
 Sont parties au concordat les cantons suivants :
@@ -880,15 +881,7 @@ Depuis le
 
 _____________________________________________
 Fribourg
-
-12
-
-15 septembre 1997
-
 Neuchâtel
-
-1er janvier 1999
-
 Vaud
 
 1er janvier 1999
@@ -902,5 +895,10 @@ Valais
 1er octobre 1999
 
 Genève
+
+12
+
+15 septembre 1997
+1er janvier 1999
 
 1er mai 2000
