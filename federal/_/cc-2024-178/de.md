@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/178"
 title: "Verordnung des SBFI vom 3. April 2024 über die berufliche Grundbildung Geomatikerin EFZ / Geomatiker EFZ"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250101-de-xml-2.xml"
+version: "2025-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250108/de/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250108-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Geomatikerin EFZ / Geomatiker EFZ
 
-vom 3. April 2024 (Stand am 1. Januar 2025)
+vom 3. April 2024 (Stand am 8. Januar 2025)
 
 | 64105 | Geomatikerin EFZ/Geomatiker EFZ Géomaticienne CFC/Géomaticien CFC Geomatica AFC/Geomatico AFC |
 |---|---|
@@ -128,7 +128,7 @@ Die Handlungskompetenzen in den Handlungskompetenzbereichen nach Absatz 1 Buchst
 
 ###### Art. 6 Bildung in beruflicher Praxis
 
-Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
+Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt 3 ¾ Tage pro Woche.[^4]
 
 ###### Art. 7 Berufsfachschule
 
@@ -139,8 +139,9 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | a. Berufskenntnisse |  |  |  |  |  |
 | – Umsetzen von Aufträgen und Erbringen von Dienstleistungen | 40 | 80 | 0 | 40 | 160 |
 | – Beschaffen von Geoinformationen | 120 | 80 | 40 | 40 | 280 |
-| – Strukturieren, Organisieren und Verwalten von Geodaten | 80 | 80 | 80 | 40 | 280 |
+| –[^5] Strukturieren, Organisieren und Verwalten von Geodaten | 80 | 80 | 40 | 40 | 240 |
 | – Ableiten und Erstellen von Produkten auf der Grundlage von GeodatenWiedergabe von Geoinformationen | 80 | 80 | 80 | 40 | 280 |
+| –[^6] Schwerpunktspezifische Handlungskompetenz | 0 | 0 | 40 | 0 | 40 |
 | Total Berufskenntnisse | 320 | 320 | 200 | 160 | 1000 |
 | b. Allgemeinbildung | 120 | 120 | 120 | 120 | 480 |
 | c. Sport | 40 | 40 | 40 | 40 | 160 |
@@ -148,7 +149,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -202,7 +203,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -316,7 +317,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Ableiten und Erstellen von Produkten auf der Grundlage von Geodaten | 70 Min. |  | 25 % |
 | 4 | Beschaffen von Geoinformationen Strukturieren, Organisieren und Verwalten von Geodaten Ableiten und Erstellen von Produkten auf der Grundlage von Geodaten |  | 30 Min. | 25 % |
 
-- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -416,7 +417,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 7. Oktober 2009[^7] über die berufliche Grundbildung Geomatikerin/Geomatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 7. Oktober 2009[^10] über die berufliche Grundbildung Geomatikerin/Geomatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -435,7 +436,10 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 3. April 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^6]: SR 412.101.241
-[^7]: [AS 2009 6179; 2017 7331 Ziff. I 84 und II 84; 2024 156]
+[^4]: Berichtigung vom 8. Jan. 2025 (AS 2025 4).
+[^5]: Berichtigung vom 8. Jan. 2025 (AS 2025 4).
+[^6]: Berichtigung vom 8. Jan. 2025 (AS 2025 4).
+[^7]: SR 412.101.241
+[^8]: Der Bildungsplan vom 3. April 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: [AS 2009 6179; 2017 7331 Ziff. I 84 und II 84; 2024 156]
