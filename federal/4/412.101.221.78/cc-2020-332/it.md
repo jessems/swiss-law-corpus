@@ -4,8 +4,8 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/332"
 title: "Ordinanza della SEFRI del 15 aprile 2020 sulla formazione professionale di base Installatrice di sistemi di refrigerazione / Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-332-20240401-it-xml-5.xml"
+version: "2025-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20250108/it/xml/fedlex-data-admin-ch-eli-cc-2020-332-20250108-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base Installatrice di sistemi di refrigerazione / Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC)
 
-del 15 aprile 2020 (Stato 1° aprile 2024)
+del 15 aprile 2020 (Stato 8 gennaio 2025)
 
 | 47806 | Installatrice di sistemi di refrigerazione AFC /<br>Installatore di sistemi di refrigerazione AFC |
 |---|---|
@@ -200,7 +200,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 - b. attestato federale di capacità di montatore di impianti di refrigerazione qualificato e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’installatore di sistemi di refrigerazione AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - d. titolo della formazione professionale superiore in ambito pertinente;
-- e. diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
+- e.[^9] diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
@@ -285,7 +285,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Smontaggio e smaltimento dei sistemi di refrigerazione | 30 min. | 10 % |
 | .. |  |  |  |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -383,7 +383,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 4 novembre 2011[^10] sulla formazione professionale di base Installatrice di sistemi di refrigerazione/Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 4 novembre 2011[^11] sulla formazione professionale di base Installatrice di sistemi di refrigerazione/Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -405,5 +405,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^6]: RS 412.101.241
 [^7]: Il piano del 15 apr. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
 [^8]: RS 814.812.38
-[^9]: RS 412.101.241
-[^10]: [RU 2011 6121, 2017 7331 n. I 128 e II 128]
+[^9]: La correzione dell’8 gen. 2025 concerne soltanto il testo francese (RU 2025 5).
+[^10]: RS 412.101.241
+[^11]: [RU 2011 6121; 2017 7331 n. I 128, II 128]
