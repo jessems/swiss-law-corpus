@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/178"
 title: "Ordinanza della SEFRI del 3 aprile 2024 sulla formazione professionale di base Geomatica AFC / Geomatico AFC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250101-it-xml-2.xml"
+version: "2025-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250108/it/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250108-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Geomatica AFC / Geomatico AFC
 
-del 3 aprile 2024 (Stato 1° gennaio 2025)
+del 3 aprile 2024 (Stato 8 gennaio 2025)
 
 | 64105 | Geomatica AFC / Geomatico AFC Geomatikerin EFZ / Geomatiker EFZ Géomaticienne CFC / Géomaticien CFC |
 |---|---|
@@ -128,7 +128,7 @@ Nei campi di competenze operative di cui al capoverso 1 lettere c ed e le compet
 
 ###### Art. 6 Formazione professionale pratica
 
-La formazione professionale pratica in azienda comprende in media quattro giornate alla settimana per tutta la durata della formazione professionale di base.
+La formazione professionale pratica in azienda comprende in media 3,75 giornate alla settimana per tutta la durata della formazione professionale di base.[^4]
 
 ###### Art. 7 Scuola professionale
 
@@ -139,8 +139,9 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 | a. Conoscenze professionali |  |  |  |  |  |
 | – Esecuzione di mandati e fornitura di servizi | 40 | 80 | 0 | 40 | 160 |
 | – Ottenimento di geoinformazioni | 120 | 80 | 40 | 40 | 280 |
-| – Strutturazione, organizzazione e gestione di geodati | 80 | 80 | 80 | 40 | 280 |
+| – [^5] Strutturazione, organizzazione e gestione di geodati | 80 | 80 | 40 | 40 | 240 |
 | – Creazione e realizzazione di prodotti sulla base di geodatiRiproduzione di geoinformazioni | 80 | 80 | 80 | 40 | 280 |
+| – [^6] Competenza operativa specifica dell’orientamento | 0 | 0 | 40 | 0 | 40 |
 | Totale conoscenze professionali | 320 | 320 | 200 | 160 | 1000 |
 | b. Cultura generale | 120 | 120 | 120 | 120 | 480 |
 | c. Educazione fisica | 40 | 40 | 40 | 40 | 160 |
@@ -148,7 +149,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -202,7 +203,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -316,7 +317,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Creazione e realizzazione di prodotti sulla base di geodati | 70 min. |  | 25 % |
 | 4 | Ottenimento di informazioni spaziali Strutturazione, organizzazione e gestione di geodati Creazione e realizzazione di prodotti sulla base di geodati |  | 30 min. | 25 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -416,7 +417,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 7 ottobre 2009[^7] sulla formazione professionale di base Geomatica/Geomatico con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 7 ottobre 2009[^10] sulla formazione professionale di base Geomatica/Geomatico con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -435,7 +436,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Il piano del 3 aprile 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^6]: RS 412.101.241
-[^7]: [RU 2009 6179; 2017 7331 n. I 84, II 84; 2024 156]
+[^4]: Correzione dell’8 gen. 2025 (RU 2025 4).
+[^5]: Correzione dell’8 gen. 2025 (RU 2025 4).
+[^6]: Correzione dell’8 gen. 2025 (RU 2025 4).
+[^7]: RS 412.101.241
+[^8]: Il piano del 3 apr. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: [RU 2009 6179; 2017 7331 cifra I 84, II 84; 2024 156]
