@@ -4,8 +4,8 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/332"
 title: "Ordonnance du SEFRI du 15 avril 2020 sur la formation professionnelle initiale de monteuse frigoriste / monteur frigoriste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-332-20240401-fr-xml-5.xml"
+version: "2025-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20250108/fr/xml/fedlex-data-admin-ch-eli-cc-2020-332-20250108-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>monteuse frigoriste / monteur frigoriste<br>avec certificat fédéral de capacité (CFC)
 
-du 15 avril 2020 (État le 1<sup>er</sup> avril 2024)
+du 15 avril 2020 (État le 8 janvier 2025)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
@@ -195,7 +195,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 - b. les monteurs-frigoristes qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux monteurs frigoristes CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
-- e. les titulaires d’un titre correspondant de la formation professionnelle supérieure justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
+- e.[^9] les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
@@ -280,7 +280,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Démontage et élimination de systèmes frigorifiques | 30 min | 10 % |
 | .. |  |  |  |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -378,7 +378,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de monteur frigoriste avec certificat fédéral de capacité (CFC)[^10] est abrogée.
+L’ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de monteur frigoriste avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -400,5 +400,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^6]: RS 412.101.241
 [^7]: Le plan de formation du 15 avril 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
 [^8]: RS 814.812.38
-[^9]: RS 412.101.241
-[^10]: [RO 2011 6121, 2017 7331 ch. I 128 et II 128]
+[^9]: Erratum du 8 janv. 2025 (RO 2025 5).
+[^10]: RS 412.101.241
+[^11]: [RO 2011 6121, 2017 7331 ch. I 128 et II 128]
