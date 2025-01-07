@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/178"
 title: "Ordonnance du SEFRI du 3 avril 2024 sur la formation professionnelle initiale de géomaticienne CFC / géomaticien CFC"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250101-fr-xml-2.xml"
+version: "2025-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250108/fr/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250108-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de <br>géomaticienne CFC / géomaticien CFC
 
-du 3 avril 2024 (État le 1<sup>er</sup> janvier 2025)
+du 3 avril 2024 (État le 8 janvier 2025)
 
 | 64105 | Géomaticienne CFC / Géomaticien CFC Geomatikerin EFZ / Geomatiker EFZ Geomatica AFC / Geomatico AFC |
 |---|---|
@@ -128,7 +128,7 @@ Les compétences opérationnelles dans les domaines de compétences opérationne
 
 ###### Art. 6 Formation à la pratique professionnelle
 
-La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3,75 jours par semaine.[^4]
 
 ###### Art. 7 École professionnelle
 
@@ -139,8 +139,9 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | a. Connaissances professionnelles |  |  |  |  |  |
 | – Exécution de mandats et fourniture de prestations | 40 | 80 | 0 | 40 | 160 |
 | – Obtention de géoinformations | 120 | 80 | 40 | 40 | 280 |
-| – Structuration, organisation et gestion de géodonnées | 80 | 80 | 80 | 40 | 280 |
+| –[^5] Structuration, organisation et gestion de géodonnées | 80 | 80 | 40 | 40 | 240 |
 | – Conception et réalisation de produits à partir de géodonnéesMise en application des géoinformations | 80 | 80 | 80 | 40 | 280 |
+| –[^6] Compétence opérationnelle propre au domaine spécifique | 0 | 0 | 40 | 0 | 40 |
 | Total connaissances professionnelles | 320 | 320 | 200 | 160 | 1000 |
 | b. Culture générale | 120 | 120 | 120 | 120 | 480 |
 | c. Éducation physique | 40 | 40 | 40 | 40 | 160 |
@@ -148,7 +149,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale, dans sa forme standard, du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -202,7 +203,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -316,7 +317,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Conception et réalisation de produits à partir de géodonnées | 70 min |  | 25 % |
 | 4 | Obtention de géoinformations Structuration, organisation et gestion de géodonnées Conception et réalisation de produits à partir de géodonnées |  | 30 min | 25 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -416,7 +417,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 7 octobre 2009 sur la formation professionnelle initiale de géomaticienne/géomaticien avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+L’ordonnance du SEFRI du 7 octobre 2009 sur la formation professionnelle initiale de géomaticienne/géomaticien avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 24 Dispositions transitoires et première application de dispositions particulières
 
@@ -435,7 +436,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 3 avril 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^6]: RS 412.101.241
-[^7]: [RO 2009 6179; 2017 7331 ch. I 84 et II 84; 2024 156]
+[^4]: Erratum du 8 janv. 2025 (RO 2025 4).
+[^5]: Erratum du 8 janv. 2025 (RO 2025 4).
+[^6]: Erratum du 8 janv. 2025 (RO 2025 4).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 3 avril 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 412.101.241
+[^10]: [RO 2009 6179; 2017 7331 ch. I 84 et II 84; 2024 156]
