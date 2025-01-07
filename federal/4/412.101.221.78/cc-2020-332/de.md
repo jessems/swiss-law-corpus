@@ -4,8 +4,8 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/332"
 title: "Verordnung des SBFI vom 15. April 2020 über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2020-332-20240401-de-xml-5.xml"
+version: "2025-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20250108/de/xml/fedlex-data-admin-ch-eli-cc-2020-332-20250108-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kältesystem-Monteurin/Kältesystem-Monteur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. April 2020 (Stand am 1. April 2024)
+vom 15. April 2020 (Stand am 8. Januar 2025)
 
 | 47806 | Kältesystem-Monteurin EFZ / Kältesystem-Monteur EFZ |
 |---|---|
@@ -200,7 +200,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 - b. gelernte Kältemonteurin oder gelernter Kältemonteur mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Kältesystem-Monteurin EFZ und des Kältesystem-Monteurs EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss der höheren Berufsbildung;
-- e. einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
+- e.[^9] einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
@@ -285,7 +285,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Rückbauen und Entsorgen von Kältesystemen | 30 Min. | 10 % |
 | .. |  |  |  |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -383,7 +383,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 4. November 2011[^10] über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 4. November 2011[^11] über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -405,5 +405,6 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^6]: SR 412.101.241
 [^7]: Der Bildungsplan vom 15. April 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^8]: SR 814.812.38
-[^9]: SR 412.101.241
-[^10]: [AS 2011 6121, 2017 7331 Ziff. I 128 und II 128]
+[^9]: Die Berichtigung vom 8. Jan. 2025 betrifft nur den französischen Text (AS 2025 5).
+[^10]: SR 412.101.241
+[^11]: [AS 2011 6121; 2017 7331 Ziff. I 128 und II 128]
