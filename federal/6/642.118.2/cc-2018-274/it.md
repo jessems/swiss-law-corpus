@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordinanza del DFF dell' 11 aprile 2018 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250101-it-xml-4.xml"
+version: "2025-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250110/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250110-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sull’imposta alla fonte nel quadro dell’imposta federal
 
 (Ordinanza sull’imposta alla fonte, OIFo)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2025)
+dell’11 aprile 2018 (Stato 10 gennaio 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -37,7 +37,7 @@ Per la ritenuta d’imposta alla fonte, alle persone indicate di seguito sono at
 - c. *tariffario C:* coniugi non separati legalmente o di fatto che esercitano entrambi un’attività lucrativa;
 - d. *tariffario D:*persone che ricevono prestazioni ai sensi dell’articolo 18 capoverso 3 della legge federale del 20 dicembre 1946[^3] sull’assicurazione per la vecchiaia e per i superstiti;
 - e. *tariffario E:* persone con imposizione secondo la procedura di conteggio semplificata di cui agli articoli 21–24;
-- f. *...*[^4]
+- f.[^4] *...*
 - g. *tariffario G:* persone assoggettate all’imposta alla fonte che percepiscono proventi compensativi di cui all’articolo 3 che non sono versati tramite il datore di lavoro;
 - h. *tariffario H:* persone celibi o nubili, divorziate, separate legalmente o di fatto o vedove, che vivono in comunione domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale;
 - i. *tariffario L:* frontalieri secondo la Convenzione dell’11 agosto 1971[^5] tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza (CDI‑D) che adempiono le condizioni richieste per il tariffario A;
@@ -96,8 +96,8 @@ In caso di fine del rapporto di lavoro nel corso dell’anno di un lavoratore do
 - c. il tasso di occupazione medio, espresso in per cento, per il periodo di cui alla lettera b;
 - d. il numero di giorni di lavoro svolti sotto forma di impieghi temporanei nello Stato di residenza per il periodo di cui alla lettera b;
 - e. il numero di giorni di lavoro svolti sotto forma di impieghi temporanei in Stati terzi per il periodo di cui alla lettera b;
-- f. il numero di giorni di telelavoro o la quota di telelavoro espressa in per cento nello Stato di residenza per il periodo di cui alla lettera b, senza tenere conto degli impieghi temporanei di cui alle lettere d ed e;
-- g. il numero di pernottamenti in Svizzera per i lavoratori soggetti all’accordo dell’11 aprile 1983[^15] tra il Consiglio federale svizzero e il governo della Repubblica francese concernente l’imposizione delle rimunerazioni dei frontalieri.
+- f.[^15] il numero di giorni di telelavoro o la quota di telelavoro espressa in per cento nello Stato di residenza per il periodo di cui alla lettera b, senza tenere conto degli impieghi temporanei di cui alle lettere d ed e;
+- g. il numero di pernottamenti in Svizzera per i lavoratori soggetti all’accordo dell’11 aprile 1983[^16] tra il Consiglio federale svizzero e il governo della Repubblica francese concernente l’imposizione delle rimunerazioni dei frontalieri.
 
 ###### Art. 6 Provvigione di riscossione
 
@@ -166,7 +166,7 @@ Una persona precedentemente assoggettata all’imposta alla fonte è tassata sec
 
 <sup>2</sup> Nell’ambito della procedura di tassazione l’autorità fiscale verifica se la persona assoggettata all’imposta alla fonte nell’anno fiscale soddisfa le condizioni della quasi residenza. A tal fine, determina secondo gli articoli 16–18 e 20–23 LIFD dapprima i proventi lordi mondiali e in seguito la quota dei proventi lordi imponibili in Svizzera.
 
-<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH‑I non può essere effettuata una tassazione ordinaria ulteriore in caso di quasi residenza.[^16]
+<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH‑I non può essere effettuata una tassazione ordinaria ulteriore in caso di quasi residenza.[^17]
 
 ###### Art. 15 Tassazione ordinaria ulteriore d’ufficio
 
@@ -174,7 +174,7 @@ Una persona precedentemente assoggettata all’imposta alla fonte è tassata sec
 
 <sup>2</sup> Per l’avvio di una procedura di tassazione ordinaria ulteriore d’ufficio si applica l’articolo 120 LIFD sulla prescrizione del diritto di tassare.
 
-<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH-I non può essere effettuata una tassazione ordinaria ulteriore d’ufficio.[^17]
+<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH-I non può essere effettuata una tassazione ordinaria ulteriore d’ufficio.[^18]
 
 ###### Art. 16 Artisti, sportivi e conferenzieri
 
@@ -229,7 +229,7 @@ L’imposta è riscossa sulla base del salario lordo dichiarato dal datore di la
 
 ###### Art. 23 Versamento dell’imposta alla fonte da parte del datore di lavoro
 
-<sup>1</sup> Le disposizioni dell’ordinanza del 31 ottobre 1947[^18] sull’assicurazione per la vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
+<sup>1</sup> Le disposizioni dell’ordinanza del 31 ottobre 1947[^19] sull’assicurazione per la vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
 
 <sup>2</sup> Se l’imposta non è versata nonostante diffida della cassa di compensazione AVS, quest’ultima ne informa l’autorità fiscale del Cantone in cui ha sede o domicilio il datore di lavoro. L’autorità fiscale riscuote l’imposta conformemente alle prescrizioni della legislazione fiscale.
 
@@ -241,11 +241,11 @@ Dopo aver dedotto la provvigione cui ha diritto, la cassa di compensazione AVS v
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza del 19 ottobre 1993[^19] sull’imposta alla fonte è abrogata.
+L’ordinanza del 19 ottobre 1993[^20] sull’imposta alla fonte è abrogata.
 
 ###### Art. 26 Modifica di un altro atto normativo
 
-...[^20]
+...[^21]
 
 ###### Art. 27 Entrata in vigore
 
@@ -316,9 +316,10 @@ Allegato
 [^12]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
 [^13]: RS 823.11
 [^14]: Introdotto dalla cifra I dell’O del DFF del 16 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 586).
-[^15]: FF 1983 II 515
-[^16]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^15]: La correzione del 10 gen. 2025 concerne soltanto il testo francese (RU 2025 8).
+[^16]: FF 1983 II 515
 [^17]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
-[^18]: RS 831.101
-[^19]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
-[^20]: La mod. può essere consultata alla RU 2018 1829.
+[^18]: Introdotto dalla cifra I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^19]: RS 831.101
+[^20]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
+[^21]: La mod. può essere consultata alla RU 2018 1829.
