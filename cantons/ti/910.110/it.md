@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2024-05-03"
-source: "https://www.lexfind.ch/tolv/239476/it"
+version: "2025-01-10"
+source: "https://www.lexfind.ch/tolv/250100/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sull’agricoltura
 (RAgr)1
-del 23 dicembre 2003 (stato 3 maggio 2024)
+del 23 dicembre 2003 (stato 10 gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’agricoltura del 3 dicembre 2002 (LAgr),2
@@ -567,29 +567,29 @@ presentate dalle organizzazioni dei produttori e dalle organizzazioni di categor
 4Chiunque può inoltrare il proprio parere alla Sezione dell’agricoltura nei 15 giorni successivi alla
 pubblicazione.41
 Contributi versati dai non membri
-Art. 2342 1Nell’allegato 1 sono fissati:43
+Art. 2342 1Nelle Direttive della Sezione sono fissati:
 a) i contributi che i non membri interessati dalle misure di solidarietà sono tenuti a versare alle
 diverse organizzazioni di categoria e alle organizzazioni di produttori;
 b) l’utilizzazione dei contributi;
 c) la trasmissione dei dati;
 d) l’incasso dei contributi;
 e) la durata dell’obbligo contributivo dei non membri;
-f) le vie di ricorso.
+f) le vie di ricorso.43
 2Se un’organizzazione di categoria o un’organizzazione di produttori riduce l’importo dei contributi
 dei suoi membri durante la durata di validità dell’obbligo contributivo dei non membri, il contributo
 dei non membri è ridotto in modo corrispondente.
-3L’organizzazione informa la Sezione sulle modifiche dei contributi. L’allegato viene modificato di
-conseguenza.44
+3L’organizzazione informa la Sezione sulle modifiche dei contributi. Le Direttive della Sezione
+vengono modificate di conseguenza.44
 Obbligo di rendere conto
-
 Cpv. modificato dal R 30.4.2024; in vigore dal 1.5.2024 - BU 2024, 116.
 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
 40 Lett. modificata dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
 41 Cpv. introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
 42 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
-43 Frase modificata dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
-44 Cpv. modificato dal R 30.4.2024; in vigore dal 1.5.2024 - BU 2024, 116; precedente modifica: BU 2021,
+43 Cpv. modficato dal R 7.1.2025; in vigore dal 10.1.2025 - BU 2025, 2; precedente modifica: BU 2021,
 177.
+44 Cpv. modificato dal R 7.1.2025; in vigore dal 10.1.2025 - BU 2025, 2; precedenti modifiche: BU 2021,
+177; BU 2024, 116.
 38
 39
 
@@ -1591,69 +1591,17 @@ Art. 128 Il presente regolamento è pubblicato nel Bollettino ufficiale delle le
 ed entra immediatamente in vigore.155
 Pubblicato nel BU 2004, 3.
 Allegato 1156
-Contributi che i non membri interessati dalle misure di solidarietà sono tenuti a versare alle diverse
-organizzazioni di categoria e alle organizzazioni di produttori ai sensi dell’art. 23:
-1.
-Importo dei contributi
-1.1
-I produttori che non sono membri devono versare all’Interprofessione della vite e del vino
-ticinese (IVVT), quale organizzazione di categoria ai sensi dell’articolo 9 capoverso 3 della legge
-sull’agricoltura, riconosciuta con risoluzione n. 3174 del 13 luglio 2004 dal Consiglio di Stato quale
-«organizzazione di categoria» per il prodotto «vino», i seguenti contributi annuali massimi per quintale
-di uve trasformate in vino commerciale nel Cantone Ticino, per finanziare la propaganda dei prodotti
-vitivinicoli ticinesi:
-a) fr. 10.–/q per tutte le uve, fatta eccezione per le uve citate alle lett. b), c) e d);
-b) fr. 5.–/q per le uve di varietà non definite, destinate alla produzione di vini a indicazione geografica
-tipica o di vini da tavola ai sensi degli art. 22, 23 e 24 dell’ordinanza sulla viticoltura e
-l’importazione di vino del 14 novembre 2007 (ordinanza sul vino);
-c) fr. 5.–/q per le uve dei vitigni che figurano nell’elenco dei vitigni non ammessi per il taglio dei vini
-DOC;
-Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
-Allegato modificato dal R 4.5.2022; in vigore dal 1.7.2022 - BU 2022, 121; precedenti modifiche: BU
-2014, 391; BU 2015, 528; BU 2018, 298; BU 2021, 177.
+Allegato 2157
+Allegato 3158
 
+Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
+Allegato abrogato dal R 7.1.2025; in vigore dal 10.1.2025 - BU 2025, 2; precedenti modifiche: BU 2014,
+391; BU 2015, 528; BU 2018, 298; BU 2021, 177; BU 2022, 121.
+157 Allegato abrogato dal R 30.4.2024; in vigore dal 1.5.2024 - BU 2024, 116; precedente modifica: BU
+2015, 528.
+158 Allegato abrogato dal R 30.4.2024; in vigore dal 1.5.2024 - BU 2024, 116; precedenti modifiche: BU
+2015, 528; BU 2021, 177.
 155
 156
 
 23
-
-910.110
-d)
-
-fr. 5.–/q per le uve destinate alla produzione di vini da tavola ai sensi dell’art. 24 cpv. 1
-dell’ordinanza sul vino.
-1.2 L’uso proprio annunciato nell’ambito della dichiarazione della vendemmia, inteso come consumo
-in famiglia, è esentato da queste tasse fino al quantitativo massimo previsto dall’art. 39 cpv. 1 bis
-dell’ordinanza sul vino del 14 novembre 2007.
-2. Misure di solidarietà
-2.1 Il contributo da versare secondo il numero 1 può essere impiegato solo per:
-a) promozioni delle vendite mirate, con creazione di eventi e degustazioni;
-b) manifestazioni ed esposizioni (partecipazione coordinata con i produttori);
-c) pubblicità e sponsoring di manifestazioni legate al vino;
-d) misure di marketing e comunicazione.
-3. Trasmissione di dati
-3.1 La Sezione dell’agricoltura è autorizzata a trasmettere all’IVVT i dati relativi ai quantitativi di uve
-ufficialmente tassate e alla corrispondente classificazione.
-4. Incasso dei contributi
-4.1 L’Interprofessione della vite e del vino ticinese procede all’imposizione ed al prelevamento
-annuale in base ai quantitativi ufficialmente controllati.
-4.2 Le tasse sono dovute dai vinificatori; essi sono responsabili del versamento dell’intera tassa
-dovuta all’Interprofessione.
-5. Validità
-5.1 La misura è applicabile a decorrere dalla vendemmia 2013 e fino al 31 dicembre 2026 e
-sostituisce le risoluzioni del Consiglio di Stato n. 4009 del 7 settembre 2004 e n. 5565 del 5
-novembre 2008.
-6. Ricorsi
-6.1. Contro le singole decisioni di imposizione della tassa è dato ricorso al Dipartimento delle finanze
-e dell’economia secondo le norme della legge sulla procedura amministrativa del 24 settembre
-2013.
-Allegato 2157
-Allegato 3158
-
-Allegato abrogato dal R 30.4.2024; in vigore dal 1.5.2024 - BU 2024, 116; precedente modifica: BU
-2015, 528.
-158 Allegato abrogato dal R 30.4.2024; in vigore dal 1.5.2024 - BU 2024, 116; precedenti modifiche: BU
-2015, 528; BU 2021, 177.
-157
-
-24
