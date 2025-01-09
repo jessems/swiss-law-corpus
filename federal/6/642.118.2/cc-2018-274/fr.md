@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordonnance du DFF du 11 avril 2018 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250101-fr-xml-4.xml"
+version: "2025-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250110/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250110-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur l’imposition à la source dans le cadre<br>de l’imp
 
 (Ordonnance sur l’imposition à la source, OIS)
 
-du 11 avril 2018 (État le 1<sup>er</sup> janvier 2025)
+du 11 avril 2018 (État le 10 janvier 2025)
 
 Le Département fédéral des finances (DFF),
 
@@ -96,8 +96,8 @@ En cas de résiliation en cours d’année des rapports de travail d’un employ
 - c. taux d’occupation moyen, en pour cent, au cours de la période visée à la let. b;
 - d. nombre de jours de travail liés à des missions temporaires réalisées dans l’État du domicile au cours de la période visée à la let. b;
 - e. nombre de jours de travail liés à des missions temporaires réalisées dans des États tiers au cours de la période visée à la let. b;
-- f. nombre de jours de télétravail ou taux de télétravail, en pour cent, sans prise en compte des missions temporaires visées aux let. e et f, dans l’État du domicile au cours de la période visée à la let. b;
-- g. nombre de nuitées en Suisse pour les employés soumis à l’accord du 11 avril 1983 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l’imposition des rémunérations des travailleurs frontaliers[^15].
+- f.[^15] nombre de jours de télétravail ou taux de télétravail, en pour cent, sans prise en compte des missions temporaires visées aux let. d et e, dans l’État du domicile au cours de la période visée à la let. b;
+- g. nombre de nuitées en Suisse pour les employés soumis à l’accord du 11 avril 1983 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l’imposition des rémunérations des travailleurs frontaliers[^16].
 
 ###### Art. 6 Commission de perception
 
@@ -166,7 +166,7 @@ Une personne soumise jusqu’alors à l’impôt à la source est imposée selon
 
 <sup>2</sup> L’autorité fiscale vérifie, dans le cadre de la procédure de taxation, si la personne soumise à l’impôt à la source remplit les conditions de la quasi-résidence durant l’année fiscale. À cet effet, elle détermine tout d’abord les revenus bruts réalisés à l’échelle mondiale d’après les art. 16 à 18 et 20 à 23 LIFD et, ensuite, la part des revenus bruts imposables en Suisse.
 
-<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure en cas de quasi-résidence.[^16]
+<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure en cas de quasi-résidence.[^17]
 
 ###### Art. 15 Taxation ordinaire ultérieure d’office
 
@@ -174,7 +174,7 @@ Une personne soumise jusqu’alors à l’impôt à la source est imposée selon
 
 <sup>2</sup> Le lancement d’une procédure de taxation ordinaire ultérieure d’office est régi par l’art. 120 LIFD.
 
-<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure d’office.[^17]
+<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure d’office.[^18]
 
 ###### Art. 16 Artistes, sportifs et conférenciers
 
@@ -229,7 +229,7 @@ L’impôt est prélevé sur la base du salaire brut déclaré par l’employeur
 
 ###### Art. 23 Paiement de l’impôt à la source par l’employeur
 
-<sup>1</sup> Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^18] relatives à la procédure simplifiée s’appliquent par analogie au décompte et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
+<sup>1</sup> Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^19] relatives à la procédure simplifiée s’appliquent par analogie au décompte et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
 
 <sup>2</sup> Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas l’impôt, la caisse en informe l’autorité fiscale du canton dans lequel l’employeur a son siège ou son domicile. L’autorité fiscale recouvre alors l’impôt conformément à la législation sur les impôts.
 
@@ -241,11 +241,11 @@ Après déduction de la provision à laquelle elle a droit, la caisse de compens
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 19 octobre 1993 sur l’imposition à la source[^19] est abrogée.
+L’ordonnance du 19 octobre 1993 sur l’imposition à la source[^20] est abrogée.
 
 ###### Art. 26 Modification d’un autre acte
 
-…[^20]
+…[^21]
 
 ###### Art. 27 Entrée en vigueur
 
@@ -322,9 +322,10 @@ Annexe
 [^12]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
 [^13]: RS 823.11
 [^14]: Introduit par le ch. I de l’O du DFF du 16 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 586).
-[^15]: FF 1983 II 559
-[^16]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^15]: Erratum du 10 janv. 2025 (RO 2025 8).
+[^16]: FF 1983 II 559
 [^17]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
-[^18]: RS 831.101
-[^19]: [RO 1993 3324, 1994 1788, 2001 1055,2007 373 annexe ch. 1, 2010 4481, 2011 4329, 2013 783]
-[^20]: La mod. peut être consultée au RO 2018 1829.
+[^18]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^19]: RS 831.101
+[^20]: [RO 1993 3324, 1994 1788, 2001 1055,2007 373 annexe ch. 1, 2010 4481, 2011 4329, 2013 783]
+[^21]: La mod. peut être consultée au RO 2018 1829.
