@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2023-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230623/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230623-fr-xml-8.xml"
+version: "2025-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250111/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250111-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’O
 
 Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-(État le 23 juin 2023)
+(État le 11 janvier 2025)
 
 *Préambule*
 
@@ -1586,6 +1586,36 @@ Mis en application par la Suisse le 8 juin 2023
 Prescriptions uniformes relatives à l’homologation des véhicules à moteur en ce qui concerne la vision directe
 
 Mis en application par la Suisse le 8 juin 2023
+
+# Règlement n<sup>o</sup> 168 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des voitures particulières et des véhicules utilitaires légers en ce qui concerne les émissions en conditions réelles de conduite (RDE)
+
+Mis en application par la Suisse le 26 mars 2024
+
+# Règlement n<sup>o</sup> 169 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des enregistreurs de données de route pour véhicules utilitaires lourds
+
+Mis en application par la Suisse le 20 juin 2024
+
+# Règlement n<sup>o</sup> 170 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des systèmes de retenue pour enfants aux fins de la sécurité des enfants transportés par autobus et autocar
+
+Mis en application par la Suisse le 20 juin 2024
+
+# Règlement n<sup>o</sup> 171 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne les systèmes d’aide à la conduite
+
+Mis en application par la Suisse le 22 septembre 2024
+
+# Règlement n<sup>o</sup> 172 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des pneumatiques rechapés en ce qui concerne l’adhérence sur neige et le classement dans la catégorie des pneumatiques traction
+
+Mis en application par la Suisse le 11 janvier 2025
 
 [^1]: RO 1973 1465
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305
