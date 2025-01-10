@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2023-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230623/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230623-de-xml-8.xml"
+version: "2025-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250111/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250111-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2017**5085
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 23. Juni 2023)
+(Stand am 11. Januar 2025)
 
 *Präambel*
 
@@ -1590,6 +1590,36 @@ Angewendet durch die Schweiz seit dem 8. Juni 2023
 Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich der direkten Sicht
 
 Angewendet durch die Schweiz seit dem 8. Juni 2023
+
+# Reglement Nr. 168 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von leichten Personenwagen und Nutzfahrzeugen hinsichtlich der Emissionen im praktischen Fahrbetrieb (RDE)
+
+Angewendet durch die Schweiz seit dem 26. März 2024
+
+# Reglement Nr. 169 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Ereignisdatenspeichern (EDR) für schwere Nutzfahrzeuge
+
+Angewendet durch die Schweiz seit dem 20. Juni 2024
+
+# Reglement Nr. 170 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Kinderrückhaltesystemen für die sichere Beförderung von Kindern in Bussen
+
+Angewendet durch die Schweiz seit dem 20. Juni 2024
+
+# Reglement Nr. 171 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich der Fahrassistenzsysteme
+
+Angewendet durch die Schweiz seit dem 22. September 2024
+
+# Reglement Nr. 172 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von runderneuerten Reifen hinsichtlich ihrer Schneegriffigkeitsleistung und ihrer Einstufung als Traktionsreifen
+
+Angewendet durch die Schweiz seit dem 11. Januar 2025
 
 [^1]: AS 1973 1465
 [^2]: AS 1973 1468, 1978 518; BBl 1972 II 315
