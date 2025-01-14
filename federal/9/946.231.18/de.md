@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber Sudan"
 lang: "de"
-version: "2024-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20240709/de/xml/fedlex-data-admin-ch-eli-cc-2005-371-20240709-de-xml-3.xml"
+version: "2025-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20250115/de/xml/fedlex-data-admin-ch-eli-cc-2005-371-20250115-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Sudan
 
-vom 25. Mai 2005 (Stand am 9. Juli 2024)
+vom 25. Mai 2005 (Stand am 15. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -191,4 +191,4 @@ Anhang 2
 [^21]: Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [^22]: Die Liste ist auf Französisch abrufbar unter: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
 [^23]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/348 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/35 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
