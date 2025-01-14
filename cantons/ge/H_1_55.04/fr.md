@@ -3,252 +3,200 @@ jurisdiction: "GE"
 number: "H 1 55.04"
 title: "Cahier des charges relatif à l’utilisation du domaine public en vue de l’exploitation des Transports publics genevois"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/247052/fr"
+version: "2025-01-15"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_h1_55p04.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31006"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE H 1 55.04: Cahier des charges relatif à l’utilisation du domaine public en vue de ...
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Cahier des charges relatif à l’utilisation du domaine public en vue de l’exploitation des Transports publics genevois<br>(CCTPG)
 
-Dernières modifications au 3 juin 2013
+du 7 janvier 2025
 
-Cahier des charges relatif à
-l’utilisation du domaine public en
-vue de l’exploitation des
-Transports publics genevois
-(CCTPG)
-
-H 1 55.04
-
-du 14 décembre 1987(a)
-(Entrée en vigueur : 1er janvier 1989)
+(Entrée en vigueur : 15 janvier 2025)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 32 de la loi sur les Transports publics genevois, du 21 novembre 1975,
+
+vu l'article 32 de la loi sur les Transports publics genevois, du 21 novembre 1975,
+
 arrête :
 
-Chapitre I
+# Chapitre I Généralités
 
-Généralités
+###### Art. 1 Objet
 
-Art. 1
-Objet
-1 Conformément à l’article 32 de la loi sur les Transports publics genevois, du 21 novembre 1975 (ci-après : la
-loi), le présent cahier des charges fixe la répartition des tâches et règle les rapports entre les Transports publics
-genevois (ci-après : TPG), l’Etat de Genève (ci-après : l’Etat), la Ville de Genève (ci-après : la Ville) et les autres
-communes dont le territoire est emprunté par les véhicules des TPG, dans le cadre des concessions fédérales
-accordées à ceux-ci.
-2 Le présent cahier des charges a trait à la répartition de la dépense résultant de l’utilisation ou de la modification
-du domaine public, ou de ses ouvrages, à l’exclusion du domaine privé affecté aux TPG et en particulier des
-dépôts.
-3 L’Etat, la Ville et les autres communes dont le territoire est emprunté par les véhicules des TPG sont désignés
-par l’expression « pouvoirs publics » lorsqu’une disposition leur est applicable communément.
-Art. 2
-Responsabilité civile
-1 Les TPG s’engagent à relever et garantir les pouvoirs publics de tout jugement qui peut être prononcé contre
-eux en raison d’un dommage causé par un vice de construction ou un défaut d’entretien d’un ouvrage construit
-par eux ou dont l’entretien leur incombe, mais qui est devenu partie intégrante du domaine public.
-2 L’instance doit être dénoncée d’entrée de cause aux TPG.
-Art. 3
-Exonération
-Conformément à l’article 7 de la loi et en dérogation aux autres lois et règlements cantonaux, les TPG sont
-exonérés :
-a) de tous les impôts cantonaux ou communaux;
-b) de toutes les taxes de circulation sur leurs véhicules;
-c) des droits d’embranchement aux égouts, sauf ceux relatifs aux immeubles d’exploitation;
-d) des taxes et redevances pour l’usage accru du domaine public.
+<sup>1</sup> Conformément à l'article 32 de la loi sur les Transports publics genevois, du 21 novembre 1975 (ci-après : la loi), le présent cahier des charges fixe la répartition des tâches et règle les rapports entre les Transports publics genevois (ci-après : TPG), la République et canton de Genève (ci-après : canton) et les communes dont le territoire est emprunté par les véhicules des TPG, dans le cadre des concessions fédérales accordées à ceux-ci.
 
-Chapitre II
+<sup>2</sup> Le présent cahier des charges a trait à la répartition de la dépense résultant de l'utilisation ou de la modification du domaine public, ou des ouvrages, à l'exclusion du domaine privé affecté aux TPG et en particulier des dépôts.
 
-Réseau – Aménagements et installations
+###### Art. 2 Responsabilité civile
 
-Art. 4
-Réseau
-1 Le réseau est défini par des concessions fédérales, délivrées aux TPG pour le transport de voyageurs dans
-le canton de Genève, au moyen de tramways, de trolleybus, d’autobus ou d’autres moyens de transports
-collectifs.
-2 Conformément à l’article 37, lettre j(1), de la loi, toute extension, modification ou suppression de ligne ou de
-section de ligne doit être préalablement soumise d’une part au Conseil d’Etat et, d’autre part, dans la mesure
-où elles sont concernées et pour préavis, à la Ville et aux autres communes.
-Source SILGENEVE PUBLIC, 1
+<sup>1</sup> Les TPG et les collectivités publiques sont responsables, sur leur domaine public respectif, des infrastructures leur appartenant.
 
-rsGE H 1 55.04: Cahier des charges relatif à l’utilisation du domaine public en vue de ...
-Art. 5
-Frais de construction, installations et équipements
-Sauf prescription ou accord contraire, les frais de construction des divers aménagements et installations sont à
-la charge de celui qui entreprend les travaux.
-Art. 6
-A la charge des TPG
-Appartiennent aux TPG et sont financées par eux les installations suivantes :
-a) les distributeurs de billets;
-b) les potelets d’arrêts;
-c) le balisage des places d’arrêts et des cases de stationnement des véhicules des TPG;
-d) les sémaphores et feux d’exploitation de la voie.
-Art. 7
-A la charge des pouvoirs publics
-1 Appartiennent à l’Etat et sont financées par lui les installations suivantes :
-a) les voies ferrées et leur infrastructure;
-b) les supports des lignes aériennes;
-c) les lignes aériennes, y compris les dispositifs de contact 600 volts (par exemple les « luges » servant à
-l’enclenchement des feux de circulation et leurs raccordements);
-d) les câbles souterrains et aériens y compris leurs accessoires (génie civil);
-e) les sous-stations électriques.
-2 Les frais occasionnés par la construction de places d’arrêts, de chaussées, de parties de chaussées et de
-tout autre site propre réservé aux véhicules des TPG, de places de rebroussement et de stationnement et de
-refuges sont pris en charge à raison de :
-a) 50% par la Ville et 50% par l’Etat sur le territoire de la Ville;
-b) 100% par l’Etat sur les routes cantonales;
-c) 100% par les autres communes sur les routes communales.
-3 L’éclairage des places d’arrêts, pour autant qu’il existe un éclairage public, est à la charge des pouvoirs
-publics.
-4 Les abris et les corbeilles sur les places d’arrêts sont à la charge des communes concernées. Les barrières
-de sécurité sur les places d’arrêts et aux abords, en vue de la protection des piétons, sont à la charge des
-pouvoirs publics.
-5 Les signaux lumineux réglant la circulation sont à la charge de l’Etat.
-Art. 8
+<sup>2</sup> Les TPG sont par ailleurs responsables des infrastructures qui leur sont confiées par le canton, sur le domaine public cantonal, et par les communes, sur le domaine public communal, pour leur exploitation. Dans ces cas, les TPG s'engagent à répondre envers le canton, sur le domaine public cantonal, et envers les communes, sur le domaine public communal, de tout jugement qui peut être prononcé contre eux en raison d'un dommage causé par un vice de construction ou un défaut d'entretien.
 
-Entretien
-A la charge des TPG
-Les TPG doivent, à leurs frais, maintenir en bon état les installations et équipements énumérés à l’article 6.
-Art. 9
-A la charge des pouvoirs publics
-1 Les pouvoirs publics doivent, à leurs frais, maintenir en bon état les installations et équipements énumérés à
-l’article 7.
-2 Cet entretien est effectué par les TPG, pour le compte et aux frais de l’Etat, pour les installations et
-équipements énumérés à l’article 7, alinéa 1.
-Art. 10
+<sup>3</sup> L'instance doit être dénoncée d'entrée de cause aux TPG.
 
-Chaussées et voies ferrées
-Entretien
-1 L’entretien du revêtement de chaussées, de parties de chaussées et de tout autre site propre réservé aux
-TPG, se trouvant dans l’emprise des voies ferrées, incombe à l’Etat s’il s’agit de routes cantonales et aux
-communes s’il s’agit de routes communales.
-2 Il en est de même pour les frais d’entretien des places d’arrêts, de chaussées, de parties de chaussées et de
-tout autre site propre réservé aux véhicules des TPG, des places de rebroussement et de stationnement et des
-refuges, ainsi que ceux occasionnés par l’entretien des parties de chaussées se trouvant dans l’emprise des
-voies ferrées.
-Art. 11
-Réfection
-1 Lorsque la réfection de la chaussée et celle des voies ferrées sont nécessaires simultanément par suite
-d’usure, sur le territoire de la Ville, les frais se répartissent comme suit :
-a) à la charge de l’Etat pour chaque voie
-1° le terrassement nécessaire à la pose des voies,
-2° l’établissement de l’infrastructure de la voie (semelle de béton, ballast, notamment) largeur normale 180
-cm,
-3° la pose et le raccordement des sacs d’écoulement d’eau,
-Source SILGENEVE PUBLIC, 2
+###### Art. 3 Exemption fiscale
 
-rsGE H 1 55.04: Cahier des charges relatif à l’utilisation du domaine public en vue de ...
-4° la fourniture et la pose des rails,
-5° les dispositions pour le maintien du trafic des TPG et concernant exclusivement leurs propres
-installations;
-b) à la charge de la Ville
-1° la réfection du solde de la chaussée,
-2° la fourniture et la pose de revêtement sur toute la surface, y compris entre les rails.
-2 Lorsque seule la réfection de la voie ferrée est nécessaire, les frais de remise en état de la chaussée
-incombent à l’Etat.
-3 Lorsque seule la réfection de la chaussée est nécessaire et entraîne une réfection des voies ferrées, les frais
-inhérents à la fourniture et à la pose des rails, soit les chiffres 1°, 2°, 3°, 4° et 5°, de l’alinéa 1, lettre a, ci-dessus,
-sont à la charge de la Ville. Toutefois, l’Etat prend à sa charge la plus-value des rails et de l’infrastructure de la
-voie renouvelée, l’amortissement y relatif étant calculé à raison de 3% l’an.
-4 La coordination des travaux est en principe effectuée par les pouvoirs publics qui établissent les projets et
-déterminent les niveaux et profils.
-5 Les alinéas 1 à 4 s’appliquent par analogie pour la réfection de la chaussée et des voies ferrées relatives aux
-voies communales des autres communes.
-Art. 12
-Modifications et suppressions
-1 Les modifications ou suppressions des aménagements et des installations énumérés aux articles 6 et 7,
-alinéas 3 et 4, décidées ou proposées par les TPG, sont à leur charge.
-2 Toutefois, si ces modifications ou suppressions sont imposées par les pouvoirs publics ou rendues
-nécessaires par d’autres dispositions prises par les pouvoirs publics, ceux-ci en supportent les frais.
-3 En ce qui concerne l’enlèvement des voies ferrées et la remise en état du domaine public, ces travaux sont
-exécutés par les pouvoirs publics et à leurs frais.
-Art. 13
-Choses trouvées
-Les objets présentant un intérêt scientifique ou artistique qui viennent à être mis à jour en cours de travaux
-demeurent la propriété de l’Etat.
+Conformément à l'article 7 de la loi et en dérogation aux autres règlements cantonaux, les TPG sont exempts :
 
-Chapitre III
+- a) de tous les impôts cantonaux ou communaux;
+- b) de toutes les taxes de circulation sur leurs véhicules;
+- c) des droits d'embranchement aux égouts, sauf ceux relatifs aux immeubles d'exploitation;
+- d) des taxes et redevances pour l'usage accru du domaine public.
 
-Exploitation
+# Chapitre II Aménagements et installations du réseau
 
-Art. 14
-Travaux
-1 Sauf prescription ou accord contraire, sont à la charge de celui qui entreprend les travaux les frais résultant
-de perturbations d’exploitation telles que notamment :
-a) mise en service de véhicules supplémentaires;
-b) aménagements d’itinéraires de remplacement y compris leur équipement;
-c) mise en œuvre de personnel technique supplémentaire (déperchage, signalisation, sécurité).
-2 Les TPG sont consultés par les pouvoirs publics avant toute autorisation ou exécution de travaux susceptibles
-de causer des perturbations dans leur exploitation.
-3 Lorsque des travaux, au sens de l’article 11, alinéa 1, sont entrepris simultanément par les TPG et les pouvoirs
-publics, les TPG assument les frais résultant des perturbations d’exploitation.
-4 Lorsque les pouvoirs publics entreprennent seuls des travaux en vue de réaliser une modification définitive
-d’un itinéraire des TPG, les frais de perturbations d’exploitation momentanées sont à la charge des TPG.
-Art. 15
-Suspension temporaire d’exploitation
-L’Etat peut, sans indemnité, suspendre temporairement l’exploitation en cas de circonstances extraordinaires
-(cortèges, fêtes, cérémonies publiques, notamment) ou, si cela est possible, fixer un itinéraire de déviation des
-véhicules.
-Art. 16
-Nettoiement de la chaussée, enlèvement de la neige
-Le nettoiement, l’enlèvement de la neige, le sablage et le salage des chaussées et refuges sont exécutés par
-les soins et aux frais des pouvoirs publics.
-Art. 17
-Transport gratuit
-Les fonctionnaires, porteurs d’un titre de transport délivré par les TPG, désignés par l’Etat pour le contrôle des
-installations et des routes ou la police des lignes, sont transportés gratuitement.
-Art. 18
-Energie électrique
-Les Services industriels de Genève fournissent aux TPG l’énergie électrique à un tarif approuvé par le Conseil
-d’Etat.
-Source SILGENEVE PUBLIC, 3
+###### Art. 4 Réseau
 
-rsGE H 1 55.04: Cahier des charges relatif à l’utilisation du domaine public en vue de ...
+<sup>1</sup> Le réseau est défini par des concessions fédérales, délivrées aux TPG pour l'exploitation et le transport de voyageuses et voyageurs dans le canton de Genève.
 
-Art. 19
-Fournisseurs
-A qualité et conditions égales, les TPG s’approvisionnent auprès de l’industrie locale ou nationale, sous réserve
-des accords internationaux.
+<sup>2</sup> Conformément à l'article 37, lettre j, de la loi, toute extension, modification ou suppression de ligne ou de section de ligne doit être préalablement soumise, d'une part, au Conseil d'Etat et, d'autre part, dans la mesure où elles sont concernées et pour préavis, aux communes.
 
-Chapitre IV
+###### Art. 5 Propriété et financement des infrastructures et installations
 
-Dispositions finales et transitoires
+<sup>1</sup> Indépendamment de la propriété foncière, appartiennent aux TPG et sont financées par eux les installations suivantes :
 
-Art. 20
-Clause abrogatoire
-Le cahier des charges du 13 mai 1969 est abrogé.
-Art. 21
-Entrée en vigueur
-Le présent cahier des charges entre en vigueur le 1er janvier 1989.
+- a) les distributeurs de titres de transport;
+- b) les infrastructures et les éléments d'information pour les voyageuses et voyageurs déployés aux arrêts;
+- c) le balisage des places d'arrêt et des cases de stationnement des véhicules des TPG sur domaine privé;
+- d) la signalisation propre aux TPG;
+- e) les installations à l'usage des collaboratrices et collaborateurs de l'exploitation, notamment les locaux de pause et les toilettes.
 
-RSG
+<sup>2</sup> Indépendamment de la propriété foncière, appartiennent au canton et sont financées par lui les installations suivantes :
 
-Intitulé
+- a) les voies ferrées et leurs fondations, y compris les dispositifs de gestion des eaux et leurs branchements aux collecteurs;
+- b) les infrastructures de traction (lignes aériennes et leurs supports, câbles souterrains, sous-stations électriques et toute infrastructure de recharge), ainsi que les installations de sécurité ferroviaire;
+- c) la signalisation lumineuse aux carrefours, y compris celle qui est spécifique à la circulation des véhicules TPG.
 
-H 1 55.04 Cahier des charges relatif à
-l’utilisation du domaine public
-en vue de l’exploitation des
-Transports publics genevois
-a. annexe à l’ACE d’approbation
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+<sup>3</sup> Indépendamment de la propriété foncière, appartiennent aux communes et sont financés par elles les équipements suivants :
 
-Date
-d'adoption
+- a) les abris et les bancs, y compris leurs fondations;
+- b) les corbeilles et tout autre mobilier urbain, y compris leurs fondations.
 
-Entrée en
-vigueur
+<sup>4</sup> En outre, appartiennent aux collectivités publiques et sont financés par elles, sur leur domaine public respectif :
 
-14.12.1987
+- a) les quais et les places d'arrêt et de rebroussement;
+- b) les chaussées, les parties de chaussées ainsi que tout autre site propre réservé aux véhicules TPG, y compris les sites végétalisés;
+- c) l'éclairage des arrêts, pour autant qu'il existe un éclairage public;
+- d) les barrières de protection pour les piétonnes et piétons, aux arrêts et aux abords des sites propres.
 
-01.01.1989
+###### Art. 6 Entretien des infrastructures et installations
 
-03.06.2013
+<sup>1</sup> Les TPG, le canton et les communes doivent, à leurs frais, maintenir en bon état les infrastructures et installations qui leur appartiennent.
 
-03.06.2013
+<sup>2</sup> Les voies ferrées, les infrastructures de traction et les installations de sécurité ferroviaire sont entretenues et renouvelées par les TPG, pour le compte et aux frais du canton. Dans ce cas, les TPG peuvent faire appel à des tiers.
 
-Source SILGENEVE PUBLIC, 4
+###### Art. 7 Réfection
+
+<sup>1</sup> Lors de la réfection des chaussées, y compris lorsque la réfection des voies ferrées est nécessaire simultanément, le canton, sur le domaine public cantonal, et les communes, sur le domaine public communal, financent la démolition et la construction des infrastructures et installations qui leur appartiennent.
+
+<sup>2</sup> La coordination des travaux est effectuée par le canton, sur le domaine public cantonal, et par les communes, sur le domaine public communal.
+
+<sup>3</sup> Lorsque seule la réfection de la voie ferrée est nécessaire, les frais de remise en état de la chaussée incombent au canton, les travaux étant réalisés par les TPG pour le compte et aux frais du canton. Il en est de même lorsque seules des réfections de dégradations des chaussées à proximité des voies ferrées, et provoquées par celles-ci, sont effectuées.
+
+###### Art. 8 Modifications et suppressions
+
+<sup>1</sup> Les frais de modifications ou de suppressions des infrastructures et installations sont à la charge du propriétaire.
+
+<sup>2</sup> Toutefois, si ces modifications ou suppressions sont imposées ou rendues nécessaires par d'autres dispositions prises par le canton, les communes ou des entités publiques ou privées, ces derniers en supportent les frais. Des accords spécifiques portant sur le partage des frais peuvent être conclus, pour tenir compte de l'amortissement des installations ou lors de la suppression de voies désaffectées.
+
+# Chapitre III Exploitation
+
+###### Art. 9 Travaux
+
+<sup>1</sup> Sauf prescription ou accord contraire, sont à la charge de l’entité qui entreprend les travaux les frais résultant de perturbations d'exploitation telles que :
+
+- a) la mise en service de véhicules supplémentaires;
+- b) l’aménagement d'itinéraires de remplacement, y compris leur équipement;
+- c) la mise en œuvre de personnel technique supplémentaire (déperchage, signalisation, sécurité).
+
+<sup>2</sup> Les TPG sont consultés par le canton, respectivement par les communes, avant toute autorisation ou exécution de travaux susceptibles de causer des perturbations dans leur exploitation.
+
+<sup>3</sup> Les chantiers nécessitant des déviations de lignes TPG, ou impactant une ou des lignes structurantes des TPG, doivent être planifiés en tenant compte d'une pesée des intérêts, afin de minimiser les perturbations et les coûts. A cet effet, les mesures suivantes doivent, dans la mesure du possible, être prises :
+
+- a) annonce du chantier au minimum une année à l'avance aux TPG, afin que les mesures de substitution et/ou les adaptations temporaires d'infrastructures puissent être organisées, et confirmation du déroulement du chantier aux TPG au minimum 6 mois à l'avance;
+- b) assurer la qualité des travaux par de grandes zones de chantier, avec éventuellement des fermetures complètes de tronçons;
+- c) prise en compte des gênes aux riveraines et riverains en effectuant les travaux sur des horaires normaux en semaine. Des opérations ponctuelles et exceptionnelles sont toutefois possibles la nuit et le week-end;
+- d) optimisation du chantier afin d'éviter les phases d'inactivité;
+- e) priorisation des transports publics sur les autres modes de transport, en cherchant à minimiser les mesures de circulation temporaires trop complexes et onéreuses;
+- f) définition du concept de communication au public des perturbations au minimum 3 mois avant le début du chantier.
+
+<sup>4</sup> Lorsque des travaux sont entrepris simultanément par les TPG, le canton, sur le domaine public cantonal, et les communes, sur le domaine public communal, les TPG assument les frais résultant des perturbations d'exploitation induits par les travaux sur les voies ferrées, les infrastructures de traction et les installations de sécurité ferroviaire. Les perturbations d'exploitation liées à d'autres types de travaux peuvent faire l'objet d'une facturation des TPG au canton, respectivement aux communes.
+
+<sup>5</sup> Les frais de perturbations d'exploitation momentanées sont à la charge des TPG, lorsque le canton, respectivement les communes, entreprennent des travaux :
+
+- a) de réfection de la chaussée, notamment des sites propres, des places d'arrêt ou de rebroussement, à la suite de dégâts (ornières, fissures, etc.) causés manifestement par le trafic des véhicules TPG;
+- b) de modification définitive du parcours d'une ligne TPG ou de création d'un nouveau parcours pour une ligne TPG;
+- c) d'aménagement ou d'adaptation d'arrêts dans le cadre de modifications légales ou d'évolutions de l'offre.
+
+###### Art. 10 Nettoiement de la chaussée, enlèvement de la neige et élagage
+
+<sup>1</sup> Le nettoiement et l'enlèvement de la neige des chaussées, des arrêts et des sites propres, y compris végétalisés, sont exécutés par le canton, sur le domaine public cantonal, et par les communes, sur le domaine public communal. Par convention, ces dernières peuvent déléguer ces tâches aux TPG.
+
+<sup>2</sup> Il en est de même pour l'élagage et l'entretien de la végétation, dans la limite du gabarit des véhicules ou des gabarits légaux ou prévus par les normes professionnelles ou les directives techniques des TPG.
+
+###### Art. 11 Fournisseurs
+
+A qualité et conditions égales, les TPG s'approvisionnent auprès de l'industrie locale ou nationale, sous réserve du respect des règles relatives aux marchés publics.
+
+# Chapitre IV Subventions pour nouvelles lignes structurantes
+
+###### Art. 12 Subvention du canton aux communes pour les infrastructures
+
+Si une loi cantonale de financement le prévoit, le canton peut accorder une subvention aux communes lors de la réalisation de nouvelles lignes structurantes.
+
+###### Art. 13 Périmètre de la subvention
+
+<sup>1</sup> Le canton subventionne à hauteur de 50% au maximum :
+
+- a) la construction des quais et des places d'arrêt et de rebroussement;
+- b) les sites propres, ainsi que la chaussée routière destinée aux autres usagères et usagers dans l'axe routier du projet. La chaussée comprend les voies de circulation, les bandes ou pistes cyclables contiguës, les îlots, les bermes de séparation et les dispositifs de gestion des eaux nécessaires, y compris le raccordement aux collecteurs. Elle est délimitée latéralement par une bordure de trottoir ou le bord de son revêtement.
+
+<sup>2</sup> Les espaces latéraux tels que les trottoirs, y compris leurs bordures, les places annexes et les rues adjacentes ne sont pas subventionnés. Il en est de même pour les abris, les bancs, les barrières, l'éclairage public, les corbeilles et tout autre mobilier urbain, y compris leurs fondations.
+
+<sup>3</sup> Le canton subventionne entièrement les plantations de compensation, les modifications d'ouvrages d'art induites par la nouvelle ligne, à l’exception de l’entretien ou de la mise aux normes des ouvrages existants, et les acquisitions foncières nécessaires à l'insertion de la ligne, y compris les dispositions faisant partie de la négociation selon l'article 16.
+
+###### Art. 14 Honoraires et frais divers
+
+<sup>1</sup> Le canton finance entièrement les coûts des études jusqu'à la délivrance de l'autorisation des travaux.
+
+<sup>2</sup> Lors de la réalisation, chaque maître d'ouvrage finance les honoraires et les frais divers des objets le concernant. Les frais globaux sont répartis au prorata du montant des travaux.
+
+<sup>3</sup> La subvention cantonale s'applique également aux honoraires et frais divers.
+
+###### Art. 15 Méthode de calcul
+
+La subvention est définie lors de l'établissement du devis, au stade de l'autorisation des travaux, calculée commune par commune, sous forme forfaitaire et plafonnée. Le montant est hors taxes et indexation, lesquelles sont ajoutées lors des décomptes finaux. Il ne peut pas être supérieur à 50% des coûts de construction à charge de la commune, déduction faite d'éventuelles autres subventions ou recettes.
+
+###### Art. 16 Acquisitions foncières strictement nécessaires à l'infrastructure, en vue de leur incorporation au domaine public communal
+
+<sup>1</sup> Pour les projets soumis à une procédure fédérale d'approbation des plans, le canton, soit pour lui le service chargé des opérations foncières, mène en principe les négociations foncières nécessaires à la bonne réalisation du projet. Les communes assistent le canton à sa demande.
+
+<sup>2</sup> Pour les projets soumis à une procédure d'autorisation de construire cantonale, les communes mènent les négociations foncières nécessaires à la bonne réalisation du projet. Le canton, soit pour lui le service chargé des opérations foncières, accompagne les communes dans le cadre des négociations foncières liées à un projet d'envergure cantonale. En cas de besoins avérés, une commune peut, si elle est dans l'incapacité de réaliser directement cette prestation, faire une demande de délégation au canton, par voie de mandat, pour mener les négociations foncières pour son compte.
+
+<sup>3</sup> Les indemnités relatives auxdites acquisitions et les frais annexes qui en découlent, notamment les frais de notaire et de géomètre, sont pris en charge par le canton, à l’exception des frais de négociation et de ceux engagés pour des projets communaux connexes.
+
+<sup>4</sup> L'ensemble des dispositions faisant partie de la négociation, notamment les restitutions riveraines sur les emprises provisoires, sont également prises en charge par le canton, pour autant que celui-ci ait donné son accord dans les cas où la commune a mené les négociations.
+
+<sup>5</sup> Les acquisitions et cessions foncières doivent faire l'objet d'une délibération soumise au conseil municipal, conformément à l’article 30, alinéa 1, de la loi sur l’administration des communes, du 13 avril 1984. La délibération doit prévoir les autorisations nécessaires en faveur du conseil administratif, pour lui permettre de signer les actes notariés découlant des opérations foncières.
+
+# Chapitre V Dispositions finales et transitoires
+
+###### Art. 17 Clause abrogatoire
+
+Le cahier des charges relatif à l’utilisation du domaine public en vue de l’exploitation des Transports publics genevois, du 14 décembre 1987, est abrogé.
+
+###### Art. 18 Entrée en vigueur
+
+Le présent cahier des charges entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| H 1 55.04 Cahier des charges relatif à l’utilisation du domaine public en vue de l’exploitation des Transports publics genevois | 07.01.2025 | 15.01.2025 |
+| *Modification : néant* |  |  |
