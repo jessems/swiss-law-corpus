@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2024-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20241023/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20241023-it-xml-2.xml"
+version: "2025-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20250115/it/xml/fedlex-data-admin-ch-eli-cc-2005-442-20250115-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della <br>Repubblica democratica del Congo
 
-del 22 giugno 2005 (Stato 23 ottobre 2024)
+del 22 giugno 2005 (Stato 15 gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -169,4 +169,4 @@ Allegato 2
 [^20]: Introdotta dalla cifra I n. 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^21]: La lista è consultabile al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Democratic Republic of Congo Sanctions Committee > Sanctions List Materials.
 [^22]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/588> Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/34 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
