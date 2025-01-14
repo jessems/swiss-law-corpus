@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2024-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20240709/it/xml/fedlex-data-admin-ch-eli-cc-2005-371-20240709-it-xml-3.xml"
+version: "2025-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20250115/it/xml/fedlex-data-admin-ch-eli-cc-2005-371-20250115-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Sudan
 
-del 25 maggio 2005 (Stato 9 luglio 2024)
+del 25 maggio 2005 (Stato 15 gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -170,26 +170,26 @@ Allegato 2
 
 [^1]: RS 946.231
 [^2]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^3]: Nuovo testo giusta il n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^3]: Nuovo testo giusta la cifra I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: RS 946.202
 [^6]: RS 514.51
-[^7]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^8]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^9]: Nuovo testo giusta il n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^10]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^11]: Introdotto dal n. I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali (RU 2023 236). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^12]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^7]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^8]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^9]: Nuovo testo giusta la cifra I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^10]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^11]: Introdotto dalla cifra I 15 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali (RU 2023 236). Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^12]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
 [^13]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^14]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^14]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
 [^15]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^16]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^17]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^18]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^19]: Nuovo testo giusta il n. I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^20]: Introdotto dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^21]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
-[^22]: Introdotta dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^16]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^17]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^18]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^19]: Nuovo testo giusta la cifra I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^20]: Introdotto dalla cifra I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^21]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore il 10 apr. 2024 dalle ore 18.00 (RU 2024 149).
+[^22]: Introdotta dalla cifra I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^23]: La lista può essere consultata in francese su Internet all’indirizzo: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
 [^24]: La banca dati SESAM è liberamente accessibile su Internet all’indirizzo: www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/348 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/35 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
