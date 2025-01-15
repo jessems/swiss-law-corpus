@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2020-08-31"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/4999/show_as_json"
+version: "2025-01-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/6514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement des Strafgerichts
 
-Vom 16. Dezember 2016 (Stand 31. August 2020)
+Vom 16. Dezember 2016 (Stand 16. Januar 2025)
 
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
 
@@ -138,7 +138,7 @@ beschliesst:
 
 <sup>3</sup> Die Fallzuteilung in den Abteilungen Strafgericht A - E wird jeweils vom Präsidium der Abteilung Strafgericht A vorgenommen. Die Fallzuteilung in den Abteilungen Einsprachen H und J wird vom Präsidium der Abteilung Einsprachen H vorgenommen. Die Fallzuteilung bei den Abteilungen Zwangsmassnahmengericht F und G wird vom Präsidium der Abteilung Zwangsmassnahmengericht F vorgenommen.
 
-<sup>4</sup> Den Abteilungen des Zwangsmassnahmengerichts können zur Entlastung Fälle der Abteilungen Strafgericht A - E und der Abteilungen Einsprachen H und J zugewiesen werden.
+<sup>4</sup> Den Abteilungen des Zwangsmassnahmengerichts können Fälle der Abteilungen Strafgericht A - E und der Abteilungen Einsprachen H und I zugewiesen werden. Den Abteilungen Einsprachen H und I können Fälle der Abteilungen A - E zugewiesen werden. \*
 
 ###### § 12
 
@@ -198,6 +198,7 @@ KB 31.05.2017
 | 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. a) | geändert | KB 26.08.2020 |
 | 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. b) | geändert | KB 26.08.2020 |
 | 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. c) | aufgehoben | KB 26.08.2020 |
+| 08.11.2024 | 16.01.2025 | § 11 Abs. 4 | geändert | KB 11.01.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -208,6 +209,7 @@ KB 31.05.2017
 | § 8 Abs. 1, lit. a) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
 | § 8 Abs. 1, lit. b) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
 | § 8 Abs. 1, lit. c) | 26.06.2020 | 31.08.2020 | aufgehoben | KB 26.08.2020 |
+| § 11 Abs. 4 | 08.11.2024 | 16.01.2025 | geändert | KB 11.01.2025 |
 | § 12 Abs. 1 | 30.06.2018 | 18.10.2018 | geändert | KB 13.10.2018 |
 | § 12 Abs. 2 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
 | § 12 Abs. 3 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
