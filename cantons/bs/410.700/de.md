@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.700"
 title: "Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen"
 lang: "de"
-version: "2024-08-12"
-source: "https://www.lexfind.ch/tolv/248138/de"
+version: "2025-01-16"
+source: "https://www.lexfind.ch/tolv/250137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5172"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Beurteilung und die Schullaufbahnentscheide der
 Schülerinnen und Schüler der Volksschule und der weiterführenden
 Schulen *
 (Schullaufbahnverordnung, SLV)
-Vom 11. September 2012 (Stand 12. August 2024)
+Vom 11. September 2012 (Stand 16. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. a und b des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -946,7 +946,8 @@ Im Zeugnis wird «befördert» eingetragen.
 
 Aufnahme in eine Fachrichtung an der FMS nach der 1. Klasse
 
-Für die Aufnahme in eine Fachrichtung an der FMS nach der 1. Klasse gelten zusätzlich zur Beförderung nach § 46a Abs. 1 im Zwischenzeugnis am Ende des ersten Semesters der 1. Klasse die Zulas sungskriterien gemäss Anhang I § 2. *
+Für die Aufnahme in eine Fachrichtung an der FMS nach der 1. Klasse müssen im Zwischenzeugnis
+am Ende des ersten Semesters der 1. Klasse die Zulassungskriterien gemäss Anhang I § 2 erfüllt werden. *
 1
 
 § 48
@@ -4207,6 +4208,16 @@ Inhalt geändert
 
 KB 13.01.2024
 
+07.01.2025
+
+16.01.2025
+
+§ 47 Abs. 1
+
+geändert
+
+KB 11.01.2025
+
 bis
 
 bis
@@ -5418,6 +5429,16 @@ geändert
 
 KB 13.01.2024
 
+§ 47 Abs. 1
+
+07.01.2025
+
+16.01.2025
+
+geändert
+
+KB 11.01.2025
+
 § 48
 
 04.07.2017
@@ -5728,16 +5749,6 @@ geändert
 
 KB 22.06.2019
 
-§ 60 Abs. 3
-
-18.06.2019
-
-12.08.2019
-
-geändert
-
-KB 22.06.2019
-
 quater
 
 33
@@ -5754,6 +5765,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 60 Abs. 3
+
+18.06.2019
+
+12.08.2019
+
+geändert
+
+KB 22.06.2019
 
 § 60 Abs. 4
 
@@ -5885,7 +5906,7 @@ eingefügt
 
 KB 18.06.2016
 
-§ 63 Abs. 1bis
+§ 63 Abs. 1
 
 09.01.2024
 
@@ -6245,15 +6266,7 @@ geändert
 
 KB 14.07.2018
 
-§ 79 Abs. 2
-
-26.06.2018
-
-19.07.2018
-
-geändert
-
-KB 14.07.2018
+bis
 
 34
 
@@ -6269,6 +6282,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 79 Abs. 2
+
+26.06.2018
+
+19.07.2018
+
+geändert
+
+KB 14.07.2018
 
 § 80
 
