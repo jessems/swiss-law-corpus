@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/774"
 title: "Verordnung des BLV vom 13. Dezember 2024 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2024-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/774/20241214/de/xml/fedlex-data-admin-ch-eli-cc-2024-774-20241214-de-xml-1.xml"
+version: "2025-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/774/20250116/de/xml/fedlex-data-admin-ch-eli-cc-2024-774-20250116-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 13. Dezember 2024 (Stand am 14. Dezember 2024)
+vom 13. Dezember 2024 (Stand am 16. Januar 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -156,9 +156,29 @@ Anhang 2
 
 Als Beobachtungsgebiete gelten in einem drei Kilometer breiten Streifen die Ufer der folgenden Gewässer:
 
-- – Bodensee (Ober- und Untersee);
-- – von der Mündung des Alten Rheins in den Bodensee flussaufwärts bis und mit der Gemeinde St. Margrethen;
-- – Rhein-abwärts ab Bodensee bis zum Einfluss des Mühlebachs in den Rhein in der Gemeinde Dachsen, einschliesslich der deutschen Enklave Büsingen im Kanton Schaffhausen.
+- – Aare, ab Ausfluss aus dem Bielersee bis Klingnau, einschliesslich des Naturschutzgebietes Häftli;
+- – Allondon, einschliesslich Rhone, ab Ausfluss aus dem Genfersee;
+- – Alter Rhein, von der Gemeinde St. Margrethen bis zur Mündung in den Bodensee;
+- – Baldeggersee;
+- – Bielersee, einschliesslich Zihlkanal;
+- – Bodensee-Obersee;
+- – Bodensee-Untersee;
+- – Genfersee;
+- – Greifensee;
+- – Hallwilersee;
+- – Klingnauer Stausee;
+- – Limmat;
+- – Murtensee;
+- – Neuenburgersee, einschliesslich Broye-Kanal;
+- – Pfäffikersee;
+- – Reuss, ab Ausfluss aus dem Vierwaldstättersee;
+- – Rhein, ab Ausfluss aus dem Bodensee bis Basel, einschliesslich der deutschen Enklave Büsingen im Kanton Schaffhausen;
+- – Sempachersee;
+- – Stausee Niederried;
+- – Vierwaldstättersee;
+- – Wohlensee;
+- – Zugersee;
+- – Zürichsee.
 
 [^1]: SR 916.40
 [^2]: SR 916.401
