@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2020-08-31"
-source: "https://www.lexfind.ch/tolv/241063/de"
+version: "2025-01-16"
+source: "https://www.lexfind.ch/tolv/250138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Strafgericht: Organisationsreglement
 154.180
 
 Organisationsreglement des Strafgerichts
-Vom 16. Dezember 2016 (Stand 31. August 2020)
+Vom 16. Dezember 2016 (Stand 16. Januar 2025)
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
 gestützt auf §§ 10 ff. des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwalt schaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1),
 beschliesst:
@@ -217,8 +217,9 @@ Präsidium der Abteilung Einsprachen H vorgenommen. Die Fallzuteilung bei den Ab
 Zwangsmassnahmengericht F und G wird vom Präsidium der Abteilung Zwangsmassnahmengericht F
 vorgenommen.
 4
-Den Abteilungen des Zwangsmassnahmengerichts können zur Entlastung Fälle der Abteilungen
-Strafgericht A - E und der Abteilungen Einsprachen H und J zugewiesen werden.
+Den Abteilungen des Zwangsmassnahmengerichts können Fälle der Abteilungen Strafgericht A - E
+und der Abteilungen Einsprachen H und I zugewiesen werden. Den Abteilungen Einsprachen H und I
+können Fälle der Abteilungen A - E zugewiesen werden. *
 2
 
 § 12
@@ -395,6 +396,16 @@ aufgehoben
 
 KB 26.08.2020
 
+08.11.2024
+
+16.01.2025
+
+§ 11 Abs. 4
+
+geändert
+
+KB 11.01.2025
+
 6
 
 154.180
@@ -461,6 +472,16 @@ KB 26.08.2020
 aufgehoben
 
 KB 26.08.2020
+
+§ 11 Abs. 4
+
+08.11.2024
+
+16.01.2025
+
+geändert
+
+KB 11.01.2025
 
 § 12 Abs. 1
 
