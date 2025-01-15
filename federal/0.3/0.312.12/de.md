@@ -4,8 +4,8 @@ sr: "0.312.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/645"
 title: "Änderungen des Römer Statuts vom 10. Juni 2010 des Internationalen Strafgerichtshofs betreffend die Kriegsverbrechen"
 lang: "de"
-version: "2022-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20220216/de/xml/fedlex-data-admin-ch-eli-cc-2015-645-20220216-de-xml-2.xml"
+version: "2025-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20250116/de/xml/fedlex-data-admin-ch-eli-cc-2015-645-20250116-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde durch die Schweiz hinterlegt am 10. September 2015
 
 In Kraft getreten für die Schweiz am 10. September 2016
 
-(Stand am 16. Februar 2022)
+(Stand am 16. Januar 2025)
 
 Die Überprüfungskonferenz,
 
@@ -51,8 +51,74 @@ in der Erwägung, dass das in Artikel 8 Absatz 2 Buchstabe e Ziffer xv (Verwendu
 
 2. beschliesst, die in Anhang II dieser Resolution enthaltenen, den «Verbrechenselementen» anzufügenden relevanten Elemente anzunehmen.[^5]
 
-[^1]: Resolution RC/Res.5; siehe Verwahrernotifikation C.N.533.2010 Treaties-6 vom 29. November 2010, verfügbar unter http://treaties.un.org.
+Anhang I
+
+# Änderung des Artikels 8
+
+In Artikel 8 Absatz 2 Buchstabe e wird Folgendes angefügt:
+
+- «xiii) die Verwendung von Gift oder vergifteten Waffen;
+- xiv) die Verwendung erstickender, giftiger oder gleichartiger Gase sowie aller ähnlichen Flüssigkeiten, Stoffe oder Vorrichtungen;
+- xv) die Verwendung von Geschossen, die sich im Körper des Menschen leicht ausdehnen oder flachdrücken, beispielsweise Geschosse mit einem harten Mantel, der den Kern nicht ganz umschliesst oder mit Einschnitten versehen ist.»
+
+Geltungsbereich am 16. Januar 2025
+
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Andorra | 26. September | 2013 | 26. September | 2014 |
+| Argentinien | 28. April | 2017 | 28. April | 2018 |
+| Belgien | 26. November | 2013 | 26. November | 2014 |
+| Botsuana | 4. Juni | 2013 | 4. Juni | 2014 |
+| Chile | 23. September | 2016 | 23. September | 2017 |
+| Costa Rica | 5. Februar | 2015 | 5. Februar | 2016 |
+| Dänemark <sup>a</sup> | 1. Januar | 2025 | 1. Januar | 2026 |
+| Deutschland | 3. Juni | 2013 | 3. Juni | 2014 |
+| El Salvador | 3. März | 2016 | 3. März | 2017 |
+| Estland | 27. März | 2013 | 27. März | 2014 |
+| Finnland | 30. Dezember | 2015 | 30. Dezember | 2016 |
+| Georgien | 3. November | 2015 | 3. November | 2016 |
+| Guyana | 28. September | 2018 | 28. September | 2019 |
+| Italien | 26. Januar | 2022 | 26. Januar | 2023 |
+| Kroatien | 20. Dezember | 2013 | 20. Dezember | 2014 |
+| Lettland | 25. September | 2014 | 25. September | 2015 |
+| Liechtenstein | 8. Mai | 2012 | 8. Mai | 2013 |
+| Litauen | 7. Dezember | 2015 | 7. Dezember | 2016 |
+| Luxemburg | 15. Januar | 2013 | 15. Januar | 2014 |
+| Malta | 30. Januar | 2015 | 30. Januar | 2016 |
+| Mauritius | 5. September | 2013 | 5. September | 2014 |
+| Mexiko | 20. Januar | 2023 | 20. Januar | 2024 |
+| Mongolei | 18. Januar | 2021 | 18. Januar | 2022 |
+| Neuseeland* | 14. Oktober | 2020 | 14. Oktober | 2021 |
+| Niederlande | 23. September | 2016 | 23. September | 2017 |
+| Aruba | 21. Dezember | 2017 | 21. Dezember | 2017 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 23. September | 2016 | 23. September | 2017 |
+| Nordmazedonien | 1. März | 2016 | 1. März | 2017 |
+| Norwegen | 10. Juni | 2013 | 10. Juni | 2014 |
+| Österreich | 17. Juli | 2014 | 17. Juli | 2015 |
+| Palästina | 29. Dezember | 2017 | 29. Dezember | 2018 |
+| Panama | 6. Dezember | 2017 | 4. Dezember | 2018 |
+| Paraguay | 5. April | 2019 | 5. April | 2020 |
+| Peru | 14. Oktober | 2022 | 14. Oktober | 2023 |
+| Polen | 25. September | 2014 | 25. September | 2015 |
+| Portugal | 11. April | 2017 | 11. April | 2018 |
+| Rumänien | 14. Februar | 2022 | 14. Februar | 2023 |
+| Samoa | 25. September | 2012 | 25. September | 2013 |
+| San Marino | 26. September | 2011 | 26. September | 2012 |
+| Schweden | 26. Januar | 2022 | 26. Januar | 2023 |
+| Schweiz | 10. September | 2015 | 10. September | 2016 |
+| Slowakei | 28. April | 2014 | 28. April | 2015 |
+| Slowenien | 25. September | 2013 | 25. September | 2014 |
+| Spanien | 25. September | 2014 | 25. September | 2015 |
+| Trinidad und Tobago | 13. November | 2012 | 13. November | 2013 |
+| Tschechische Republik* | 12. März | 2015 | 12. März | 2016 |
+| Ukraine | 25. Oktober | 2024 | 25. Oktober | 2025 |
+| Uruguay | 26. September | 2013 | 26. September | 2014 |
+| Zypern | 25. September | 2013 | 25. September | 2014 |
+| <sup>*</sup> Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Die Änderungen gelten nicht für die Färöer und Grönland. |  |  |  |  |
+
+[^1]: Resolution RC/Res.5; siehe Verwahrernotifikation C.N.533.2010 Treaties-6 vom 29. November 2010, verfügbar unter: http://treaties.un.org.
 [^2]: Art. 1 Abs. 1 Bst. b des BB vom 20. März 2015 (AS 2015 3823).
 [^3]: SR 0.312.1
 [^4]: SR 0.111
-[^5]: Anhang II wird in der AS nicht publiziert. Der Text ist in seinen Originalsprachen zugänglich unter www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions > Conférence de révision > RC/Res.5.
+[^5]: Anhang II wird in der AS nicht publiziert. Der Text ist in seinen Originalsprachen zugänglich unter: www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions > Conférence de révision > RC/Res.5.
