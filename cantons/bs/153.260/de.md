@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/6464/show_as_json"
+version: "2025-01-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/6649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 9. Juni 2010 (Stand 1. Januar 2025)
+Vom 9. Juni 2010 (Stand 16. Januar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -538,7 +538,7 @@ beschliesst:
 
 ###### § 39 Leitung
 
-<sup>1</sup> Die Aufsichtsstelle wird von einer in Datenschutzfragen ausgewiesenen Fachperson (der oder dem Beauftragten) geleitet.
+<sup>1</sup> Die Aufsichtsstelle wird von einer in Datenschutzfragen ausgewiesenen Fachperson (der oder dem Beauftragten) geleitet. Die Besoldung erfolgt analog den Zivilgerichtspräsidentinnen und Zivilgerichtspräsidenten des Kantons Basel-Stadt. \*
 
 <sup>2</sup> Der Grosse Rat wählt die Beauftragte oder den Beauftragten auf Antrag seiner Wahlvorbereitungskommission auf eine feste Amtsdauer von sechs Jahren. Der Wahlvorschlag ist dem Regierungsrat zur Stellungnahme vorzulegen. Wiederwahl ist möglich.
 
@@ -795,6 +795,7 @@ KB 12.06.2010
 | 20.10.2022 | 01.01.2025 | § 51 Abs. 1 | geändert | KB 26.10.2022 |
 | 20.10.2022 | 01.01.2025 | § 51 Abs. 1, lit. a) | eingefügt | KB 26.10.2022 |
 | 20.10.2022 | 01.01.2025 | § 51 Abs. 1, lit. b) | eingefügt | KB 26.10.2022 |
+| 13.11.2024 | 16.01.2025 | § 39 Abs. 1 | geändert | KB 16.11.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -884,6 +885,7 @@ KB 12.06.2010
 | § 38 Abs. 3, lit. b) | 20.10.2022 | 01.01.2025 | geändert | KB 26.10.2022 |
 | § 38 Abs. 3, lit. c) | 20.10.2022 | 01.01.2025 | eingefügt | KB 26.10.2022 |
 | § 38 Abs. 3, lit. d) | 20.10.2022 | 01.01.2025 | eingefügt | KB 26.10.2022 |
+| § 39 Abs. 1 | 13.11.2024 | 16.01.2025 | geändert | KB 16.11.2024 |
 | § 41 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 42 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 44 Abs. 1, lit. b) | 20.10.2022 | 01.01.2025 | geändert | KB 26.10.2022 |
@@ -899,7 +901,7 @@ KB 12.06.2010
 | § 51 Abs. 1, lit. a) | 20.10.2022 | 01.01.2025 | eingefügt | KB 26.10.2022 |
 | § 51 Abs. 1, lit. b) | 20.10.2022 | 01.01.2025 | eingefügt | KB 26.10.2022 |
 
-[^1]: SR 235.1
+[^1]: SR 235.1, Totalrevision des Bundesgesetzes per 1. September 2023, neu: Bundesgesetz über den Datenschutz (Datenschutzgesetz, DSG) vom 25. September 2020
 [^2]: SR 935.61
 [^3]: § 28 Abs. 4: Verweis redaktionell berichtigt.
 [^4]: § 41 Abs. 3: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
