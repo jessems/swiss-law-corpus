@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni"
 lang: "it"
-version: "2023-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20230609/it/xml/fedlex-data-admin-ch-eli-cc-2013-14-20230609-it-xml-2.xml"
+version: "2025-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20250117/it/xml/fedlex-data-admin-ch-eli-cc-2013-14-20250117-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo addizionale<br>della Convenzione delle Nazioni Unite contro la crimin
 
 Concluso a New York il 31 maggio 2001<br>Approvato dall’Assemblea federale il 23 dicembre 2011[^1]<br>Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012<br>Entrato in vigore per la Svizzera il 27 dicembre 2012
 
-(Stato 9 giugno 2023)
+(Stato 17 gennaio 2025)
 
 *Preambolo*
 
@@ -250,7 +250,7 @@ Per prevenire e combattere la fabbricazione e il traffico illeciti di armi da fu
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 giugno 2023
+Campo d’applicazione il 17 gennaio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -279,6 +279,9 @@ Campo d’applicazione il 9 giugno 2023
 | Ceca, Repubblica | 24 settembre | 2013 A | 24 ottobre | 2013 |
 | Centrafricana, Repubblica | 6 ottobre | 2006 A | 5 novembre | 2006 |
 | Cile | 17 giugno | 2010 A | 17 luglio | 2010 |
+| Cina* | 19 dicembre | 2023 | 18 gennaio | 2024 |
+| Hong Kong* | 19 dicembre | 2023 | 18 gennaio | 2024 |
+| Macao* | 19 dicembre | 2023 | 18 gennaio | 2024 |
 | Cipro | 6 agosto | 2003 | 3 luglio | 2005 |
 | Comore | 4 giugno | 2021 A | 4 luglio | 2021 |
 | Congo (Kinshasa) | 28 ottobre | 2005 A | 27 novembre | 2005 |
@@ -322,7 +325,7 @@ Campo d’applicazione il 9 giugno 2023
 | Liberia | 22 settembre | 2004 A | 3 luglio | 2005 |
 | Libia | 18 giugno | 2004 | 3 luglio | 2005 |
 | Liechtenstein<sup>*</sup> | 10 dicembre | 2013 A | 9 gennaio | 2014 |
-| Lituania<sup>*</sup> | 24 febbraio | 2005 | 3 luglio | 2005 |
+| Lituania | 24 febbraio | 2005 | 3 luglio | 2005 |
 | Lussemburgo | 9 maggio | 2022 | 8 giugno | 2022 |
 | Macedonia del Nord | 14 settembre | 2007 A | 14 ottobre | 2007 |
 | Madagascar | 15 settembre | 2005 | 15 ottobre | 2005 |
@@ -342,6 +345,7 @@ Campo d’applicazione il 9 giugno 2023
 | Norvegia | 23 settembre | 2003 | 3 luglio | 2005 |
 | Oman | 13 maggio | 2005 A | 3 luglio | 2005 |
 | Paesi Bassi <sup>b</sup> | 8 febbraio | 2005 A | 3 luglio | 2005 |
+| Curaçao | 13 marzo | 2024 | 13 marzo | 2024 |
 | Palau | 27 maggio | 2019 A | 26 giugno | 2019 |
 | Panama | 18 agosto | 2004 | 3 luglio | 2005 |
 | Paraguay | 27 settembre | 2007 A | 27 ottobre | 2007 |
@@ -376,9 +380,8 @@ Campo d’applicazione il 9 giugno 2023
 | Uruguay | 3 aprile | 2008 A | 3 maggio | 2008 |
 | Venezuela<sup>*</sup> | 10 giugno | 2013 A | 10 luglio | 2013 |
 | Zambia | 24 aprile | 2005 A | 3 luglio | 2005 |
-| * Riserve e dichiarazioni. Le dichiarazioni degli Stati partecipanti sulle autorità centrali secondo l’art. 13 para. 2 del Prot. addizionale non sono elencate nel presente campo <br>d’applicazione.** ObbiezioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese ed in inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
-| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni. Le dichiarazioni degli Stati partecipanti sulle autorità centrali secondo l’art. 13 para. 2 del Prot. addizionale non sono elencate nel presente campo d’applicazione.** Obbiezioni.Le riserve, le dichiarazioni ed obbiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
