@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "445.42"
 title: "Arrêté établissant l’inventaire cantonal des sites archéologiques et paléontologiques"
 lang: "fr"
-version: "2024-08-23"
-source: "https://www.lexfind.ch/tolv/245462/fr"
+version: "2025-01-17"
+source: "https://www.lexfind.ch/tolv/250283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34753"
 format: "pdf"
 ---
@@ -2217,10 +2217,1159 @@ Soubey – Chercenay
 
 1
 
+3.3)
+
+District de Porrentruy
+
+3.01
+
+Commune d’Alle
+
+3.01.01
+
+Alle – Côte des Vais 1
+
+1
+
+3.01.02
+
+Alle – Côte des Vais 2
+
+2
+
+3.01.03
+
+Alle – Noir Bois
+
+1
+
+3.01.04
+
+Alle – Pré au Prince 1
+
+1
+
+3.01.05
+
+Alle – Pré au Prince 2
+
+2
+
+3.01.06
+
+Alle – Pré Monsieur
+
+1
+
+14
+
+445.42
+3.02
+
+Commune de La Baroche
+
+3.02.01
+
+Asuel – Château
+
+1
+
+3.02.02
+
+Asuel – La Caquerelle
+
+1
+
+3.02.03
+
+Asuel – La Combe
+
+1
+
+3.02.04
+
+Asuel – La Malcôte 1
+
+2
+
+3.02.05
+
+Asuel – Le Chételat 1
+
+1
+
+3.02.06
+
+Asuel – Le Chételat 2
+
+2
+
+3.02.07
+
+Asuel – Le Chételat / Malette 3
+
+1
+
+3.02.08
+
+Asuel – Les Rondins
+
+1
+
+3.02.09
+
+Asuel – Mont Repais / Caquerelle 1
+
+1
+
+3.02.10
+
+Charmoille – Miserez / La Finatte
+
+2
+
+3.02.11
+
+Charmoille – Miserez 1
+
+1
+
+3.02.12
+
+Charmoille – Miserez 2
+
+1
+
+3.02.13
+
+Charmoille – Miserez 3
+
+1
+
+3.02.14
+
+Charmoille – Miserez 4 (La Finatte sous le Mont)
+
+1
+
+3.02.15
+
+Charmoille – Pré de l’Epine
+
+2
+
+3.02.16
+
+Charmoille – Tuilerie 1
+
+2
+
+3.02.17
+
+Charmoille – Tuilerie 2
+
+2
+
+3.02.18
+
+Charmoille – Vieille-Tuilerie
+
+2
+
+3.02.19
+
+Frégiécourt – Sur la Côte
+
+2
+
+3.02.20
+
+Miécourt – Château
+
+1
+
+3.02.21
+
+Pleujouse – Château
+
+1
+
+3.03
+
+Commune de Basse-Allaine
+
+3.03.01
+
+Buix – Bâme de la Roche Tiilôô
+
+1
+
+3.03.02
+
+Buix – Bâme sous les Cantons 1
+
+1
+
+3.03.03
+
+Buix – Bâme sous les Cantons 2
+
+2
+
+3.03.04
+
+Buix – Combe Favergette
+
+2
+
+3.03.05
+
+Buix – Les Tourlats
+
+2
+
+3.03.06
+
+Buix – Prairie-Dessous
+
+1
+
+3.03.07
+
+Buix – Sur la Charrière
+
+1
+15
+
+445.42
+3.03.08
+
+Courtemaîche – La Bâme
+
+1
+
+3.03.09
+
+Montignez – Eglise
+
+1
+
+3.03.10
+
+Montignez – Grandgourt
+
+1
+
+3.04
+
+Commune de Basse-Vendline
+
+3.04.01
+
+Beurnevésin – Faira
+
+2
+
+3.04.02
+
+Beurnevésin – Les Crats
+
+1
+
+3.04.03
+
+Beurnevésin – Saint-Jacques
+
+1
+
+3.04.04
+
+Beurnevésin – Sur les Côtes
+
+1
+
+3.04.05
+
+Bonfol – Cras Chalet
+
+1
+
+3.04.06
+
+Bonfol – Etang 1
+
+2
+
+3.04.07
+
+Bonfol – Etang 2
+
+2
+
+3.04.08
+
+Bonfol – Le Largin
+
+1
+
+3.04.09
+
+Bonfol – Moncevi
+
+1
+
+3.04.10
+
+Bonfol – Rue de la Vendline
+
+1
+
+3.04.11
+
+Bonfol – Vieux Bonfol
+
+2
+
+3.05
+
+Commune de Boncourt
+
+3.05.01
+
+Boncourt – Les Champs Montants
+
+1
+
+3.05.02
+
+Boncourt – Les Clavières
+
+1
+
+3.05.03
+
+Boncourt – Milandre
+
+1
+
+3.05.04
+
+Boncourt – Sous les Cantons
+
+2
+
+3.06
+
+Commune de Bure
+
+3.06.01
+
+Bure – La Buratte
+
+1
+
+3.06.02
+
+Bure – Les Pertchattes
+
+1
+
+3.07
+
+Commune de Clos du Doubs
+
+3.07.01
+
+Epauvillers – Châtillon
+
+2
+
+3.07.02
+
+Epauvillers – Combe Foulat
+
+2
+
+3.07.03
+
+Epauvillers – La Fenatte
+
+2
+
+3.07.04
+
+Montmelon – Combe Chavat 1
+
+1
+16
+
+445.42
+3.07.05
+
+Montmelon – Combe Chavat 3
+
+1
+
+3.07.06
+
+Montmelon – La Caquerelle
+
+1
+
+3.07.07
+
+Montmelon – La Joux
+
+1
+
+3.07.08
+
+Montmelon – La Pâture Dessus
+
+1
+
+3.07.09
+
+Montmelon – La Saigne Dessous 1
+
+1
+
+3.07.10
+
+Montmelon – La Saigne Dessous 2
+
+1
+
+3.07.11
+
+Montmelon – La Saigne Dessus
+
+1
+
+3.07.12
+
+Montmelon – Le Chaudrion 1
+
+1
+
+3.07.13
+
+Montmelon – Le Chaudrion 2
+
+1
+
+3.07.14
+
+Montmelon – Le Maran
+
+1
+
+3.07.15
+
+Montmelon – Montmelon-Dessous
+
+1
+
+3.07.16
+
+Montmelon – Outremont
+
+1
+
+3.07.17
+
+Ocourt – La Motte
+
+1
+
+3.07.18
+
+Ocourt – Monturban
+
+2
+
+3.07.19
+
+Ocourt – Montvoie
+
+1
+
+3.07.20
+
+Ocourt – Route vers Montancy
+
+2
+
+3.07.21
+
+Seleute – La Venoge
+
+2
+
+3.07.22
+
+Saint-Ursanne – Bellefontaine
+
+1
+
+3.07.23
+
+Saint-Ursanne – Château 1
+
+1
+
+3.07.24
+
+Saint-Ursanne – Château 2
+
+1
+
+3.07.25
+
+Saint-Ursanne – Château 3
+
+1
+
+3.07.26
+
+Saint-Ursanne – Frère Colas
+
+2
+
+3.07.27
+
+Saint-Ursanne – Gare
+
+2
+
+3.07.28
+
+Saint-Ursanne – Haute Côte 1
+
+2
+
+3.07.29
+
+Saint-Ursanne – Haute Côte 2
+
+1
+
+3.07.30
+
+Saint-Ursanne – Sur la Croix
+
+1
+
+3.07.31
+
+Saint-Ursanne – Vieille Ville
+
+1
+
+3.08
+
+Commune de Coeuve
+
+3.08.01
+
+Coeuve – Château
+
+2
+
+3.08.02
+
+Coeuve – Dos Longeat
+
+2
+17
+
+445.42
+3.09
+
+Commune de Cornol
+
+3.09.01
+
+Cornol – Cras de Paplemont
+
+1
+
+3.09.02
+
+Cornol – Derrière Mont Terri 1
+
+1
+
+3.09.03
+
+Cornol – La Malcôte 1
+
+2
+
+3.09.04
+
+Cornol – La Malcôte 2
+
+2
+
+3.09.05
+
+Cornol – Lion d’Or 1
+
+1
+
+3.09.06
+
+Cornol – Lion d’Or 2
+
+2
+
+3.09.07
+
+Cornol – Mont Terri
+
+1
+
+3.09.08
+
+Cornol – Saint-Gilles
+
+1
+
+3.09.09
+
+Cornol – Sous les Roches
+
+1
+
+3.10
+
+Commune de Courchavon
+
+3.10.01
+
+Courchavon – Châtelvouhay
+
+3.11
+
+Commune de Courgenay
+
+3.11.01
+
+Courgenay – Alombre
+
+2
+
+3.11.02
+
+Courgenay – Ancienne Eglise
+
+2
+
+3.11.03
+
+Courgenay – Le Bottenier
+
+2
+
+3.11.04
+
+Courgenay – Les Condemennes
+
+2
+
+3.11.05
+
+Courgenay – Outremont
+
+1
+
+3.11.06
+
+Courgenay – Paplemont
+
+2
+
+3.11.07
+
+Courgenay – Pierre Percée
+
+1
+
+3.11.08
+
+Courgenay – Saint-Nicolas
+
+1
+
+3.12
+
+Commune de Courtedoux
+
+3.12.01
+
+Courtedoux – Bois de Montaigre
+
+1
+
+3.12.02
+
+Courtedoux – Champs Tannays
+
+1
+
+3.12.03
+
+Courtedoux – Dessus-Latchire
+
+1
+
+3.12.04
+
+Courtedoux – Dô les Dgenâvres
+
+1
+
+3.12.05
+
+Courtedoux – Le Plateau 1
+
+2
+
+3.12.06
+
+Courtedoux – Les Avies du Creugenat
+
+2
+
+1
+
+18
+
+445.42
+3.12.07
+
+Courtedoux – Les Tchaimps Tainais
+
+1
+
+3.12.08
+
+Courtedoux – Nova
+
+1
+
+3.12.09
+
+Courtedoux – Oratoire
+
+1
+
+3.12.10
+
+Courtedoux – Plage
+
+1
+
+3.12.11
+
+Courtedoux – Pommerat
+
+1
+
+3.12.12
+
+Courtedoux – Vâ Tché Tchâ
+
+1
+
+3.13
+
+Commune de Damphreux-Lugnez
+
+3.13.01
+
+Damphreux – La Chèvre Morte
+
+2
+
+3.13.02
+
+Damphreux – La Hade (Halden)
+
+2
+
+3.13.03
+
+Damphreux – Les Grandes Pesses
+
+1
+
+3.13.04
+
+Lugnez – Saint-Imier 1
+
+1
+
+3.13.05
+
+Lugnez – Saint-Imier 2
+
+2
+
+3.13.06
+
+Lugnez – En Bas les Près
+
+2
+
+3.14
+
+Commune de Fahy
+
+3.14.01
+
+Fahy – Eglise
+
+1
+
+3.14.02
+
+Fahy – Maleroissant
+
+2
+
+3.15
+
+Commune de Fontenais
+
+3.15.01
+
+Bressaucourt – Au Fond d’Echaux
+
+1
+
+3.15.02
+
+Bressaucourt – Bâme aux Pirotas
+
+1
+
+3.15.03
+
+Bressaucourt – Bois de Montaigre 1
+
+1
+
+3.15.04
+
+Bressaucourt – Bois de Montaigre 2
+
+2
+
+3.15.05
+
+Bressaucourt – Champ du Moulin 1
+
+1
+
+3.15.06
+
+Bressaucourt – Champ du Moulin 2 / L’Abbaye
+
+2
+
+3.15.07
+
+Bressaucourt – Vaberbin
+
+1
+
+3.15.08
+
+Fontenais – Champ sur le Bois
+
+2
+
+3.15.09
+
+Fontenais – Le Chételat
+
+1
+
+3.15.10
+
+Fontenais – Prescendaine
+
+1
+
+19
+
+445.42
+
+3.16
+
+Commune de Grandfontaine
+
+3.16.01
+
+Grandfontaine – Eglise 1
+
+1
+
+3.16.02
+
+Grandfontaine – Eglise 2
+
+2
+
+3.17
+
+Commune de Haute-Ajoie
+
+3.17.01
+
+Chevenez – Au Breuille
+
+1
+
+3.17.02
+
+Chevenez – Crât
+
+1
+
+3.17.03
+
+Chevenez – Genevrois
+
+1
+
+3.17.04
+
+Chevenez – Lai Coiratte
+
+2
+
+3.17.05
+
+Chevenez – La Combe
+
+2
+
+3.17.06
+
+Chevenez – Le Plateau 2
+
+2
+
+3.17.07
+
+Chevenez – Les Charbonnières
+
+2
+
+3.17.08
+
+Chevenez – Les Vignattes
+
+1
+
+3.17.09
+
+Chevenez – Sur Combe Ronde
+
+1
+
+3.17.10
+
+Chevenez – Sur Côte de l’Honne
+
+1
+
+3.17.11
+
+Chevenez – Sur Vannez
+
+1
+
+3.17.12
+
+Damvant – Eglise
+
+1
+
+3.17.13
+
+Damvant – Sous les Breuches 1
+
+1
+
+3.17.14
+
+Damvant – Sous les Breuches 2
+
+2
+
+3.17.15
+
+Roche d’Or – Château
+
+1
+
+3.17.16
+
+Roche d’Or – La Vaux
+
+2
+
+3.17.17
+
+Rocourt – Château
+
+1
+
+3.17.18
+
+Rocourt – La Courtine
+
+1
+
+3.17.19
+
+Rocourt – Les Gobes
+
+2
+
+3.18
+
+Commune de Porrentruy
+
+3.18.01
+
+Porrentruy – Banné
+
+2
+
+3.18.02
+
+Porrentruy – Centre professionnel
+
+2
+
+3.18.03
+
+Porrentruy – Château
+
+1
+
+3.18.04
+
+Porrentruy – Cour DIVTEC
+
+1
+
+20
+
+445.42
+3.18.05
+
+Porrentruy – Eglise St-Pierre
+
+1
+
+3.18.06
+
+Porrentruy – En Solier
+
+1
+
+3.18.07
+
+Porrentruy – Es Saussattes
+
+2
+
+3.18.08
+
+Porrentruy – La Perche
+
+1
+
+3.18.09
+
+Porrentruy – La Rasse
+
+1
+
+3.18.10
+
+Porrentruy – Les Vauches
+
+1
+
+3.18.11
+
+Porrentruy – Oiselier
+
+2
+
+3.18.12
+
+Porrentruy – Roche de Mars
+
+2
+
+3.18.13
+
+Porrentruy – Saint-Germain
+
+1
+
+3.18.14
+
+Porrentruy – Sous Roche de Mars
+
+1
+
+3.18.15
+
+Porrentruy – Sur les Cras rière le Château
+
+2
+
+3.18.16
+
+Porrentruy – Vieille Ville
+
+2
+
+3.19
+
+Commune de Vendlincourt
+
+3.19.01
+
+Vendlincourt – Vieux-Château
+
+2
+
+3.19.02
+
+Vendlincourt – Ecorchevez
+
+2
+
 1)
 2)
+3)
 
 RSJU 445.4
 23 août 2024
+Introduit par le ch. I de l'arrêté du 22 octobre 2024, en vigueur depuis le 17 janvier 2025
 
-14
+21
+
+445.42
+
+22
