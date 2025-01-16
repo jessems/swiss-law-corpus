@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions"
 lang: "fr"
-version: "2023-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20230609/fr/xml/fedlex-data-admin-ch-eli-cc-2013-14-20230609-fr-xml-2.xml"
+version: "2025-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20250117/fr/xml/fedlex-data-admin-ch-eli-cc-2013-14-20250117-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 27 novembre 2012
 
 Entré en vigueur pour la Suisse le 27 décembre 2012
 
-(État le 9 juin 2023)
+(État le 17 janvier 2025)
 
 *Préambule*
 
@@ -256,35 +256,38 @@ En vue de prévenir et de combattre la fabrication et le trafic illicites d’ar
 
 (Suivent les signatures)
 
-Champ d’application le 9 juin 2023
+Champ d’application le 17 janvier 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Afrique du Sud<sup>*</sup> | 20 février | 2004 | 3 juillet | 2005 |
+| Afrique du Sud* | 20 février | 2004 | 3 juillet | 2005 |
 | Albanie | 8 février | 2008 A | 9 mars | 2008 |
-| Algérie<sup>*</sup> | 25 août | 2004 A | 3 juillet | 2005 |
+| Algérie* | 25 août | 2004 A | 3 juillet | 2005 |
 | Allemagne | 14 octobre | 2021 | 13 novembre | 2021 |
 | Angola | 19 septembre | 2014 A | 19 octobre | 2014 |
 | Antigua-et-Barbuda | 27 avril | 2010 A | 27 mai | 2010 |
-| Arabie Saoudite<sup>*</sup> | 11 mars | 2008 A | 10 avril | 2008 |
-| Argentine<sup>*</sup> | 18 décembre | 2006 | 17 janvier | 2007 |
-| Arménie<sup>**</sup> | 26 janvier | 2012 A | 25 février | 2012 |
+| Arabie Saoudite* | 11 mars | 2008 A | 10 avril | 2008 |
+| Argentine* | 18 décembre | 2006 | 17 janvier | 2007 |
+| Arménie** | 26 janvier | 2012 A | 25 février | 2012 |
 | Autriche | 9 octobre | 2013 | 8 novembre | 2013 |
-| Azerbaïdjan<sup>*</sup> | 3 décembre | 2004 A | 3 juillet | 2005 |
-| Bahamas<sup>*</sup> | 26 septembre | 2008 | 26 octobre | 2008 |
+| Azerbaïdjan* | 3 décembre | 2004 A | 3 juillet | 2005 |
+| Bahamas* | 26 septembre | 2008 | 26 octobre | 2008 |
 | Barbade | 11 novembre | 2014 | 11 décembre | 2014 |
-| Belgique<sup>*</sup> | 24 septembre | 2004 | 3 juillet | 2005 |
-| Bolivie<sup>*</sup> | 1<sup>er</sup> septembre | 2020 A | 1<sup>er</sup> octobre | 2020 |
+| Bélarus | 6 octobre | 2004 A | 3 juillet | 2005 |
+| Belgique* | 24 septembre | 2004 | 3 juillet | 2005 |
+| Bénin | 30 août | 2004 | 3 juillet | 2005 |
+| Bolivie* | 1<sup>er</sup> septembre | 2020 A | 1<sup>er</sup> octobre | 2020 |
 | Bosnie et Herzégovine | 1<sup>er</sup> avril | 2008 A | 1<sup>er</sup> mai | 2008 |
 | Brésil | 31 mars | 2006 | 30 avril | 2006 |
 | Bulgarie | 6 août | 2002 | 3 juillet | 2005 |
 | Burkina Faso | 15 mai | 2002 | 3 juillet | 2005 |
 | Burundi | 24 mai | 2012 A | 23 juin | 2012 |
-| Bélarus | 6 octobre | 2004 A | 3 juillet | 2005 |
-| Bénin | 30 août | 2004 | 3 juillet | 2005 |
 | Cambodge | 12 décembre | 2005 A | 11 janvier | 2006 |
 | Cap-Vert | 15 juillet | 2004 A | 3 juillet | 2005 |
 | Chili | 17 juin | 2010 A | 17 juillet | 2010 |
+| Chine* | 19 décembre | 2023 | 18 janvier | 2024 |
+| Hong Kong* | 19 décembre | 2023 | 18 janvier | 2024 |
+| Macao* | 19 décembre | 2023 | 18 janvier | 2024 |
 | Chypre | 6 août | 2003 | 3 juillet | 2005 |
 | Comores | 4 juin | 2021 A | 4 juillet | 2021 |
 | Congo (Kinshasa) | 28 octobre | 2005 A | 27 novembre | 2005 |
@@ -292,23 +295,23 @@ Champ d’application le 9 juin 2023
 | Costa Rica | 9 septembre | 2003 | 3 juillet | 2005 |
 | Côte d’Ivoire | 25 octobre | 2012 A | 24 novembre | 2012 |
 | Croatie | 7 février | 2005 A | 3 juillet | 2005 |
-| Cuba<sup>*</sup> | 9 février | 2007 A | 11 mars | 2007 |
+| Cuba* | 9 février | 2007 A | 11 mars | 2007 |
 | Danemark <sup>a</sup> | 4 février | 2015 | 6 mars | 2015 |
 | Dominique | 17 mai | 2013 A | 16 juin | 2013 |
-| El Salvador<sup>*</sup> | 18 mars | 2004 | 3 juillet | 2005 |
+| El Salvador* | 18 mars | 2004 | 3 juillet | 2005 |
 | Équateur | 25 septembre | 2013 | 25 octobre | 2013 |
-| Espagne<sup>*</sup> | 9 février | 2007 A | 11 mars | 2007 |
+| Espagne* | 9 février | 2007 A | 11 mars | 2007 |
 | Estonie | 12 mai | 2004 | 3 juillet | 2005 |
 | Eswatini | 24 septembre | 2012 | 24 octobre | 2012 |
-| Éthiopie<sup>*</sup> | 22 juin | 2012 A | 22 juillet | 2012 |
-| Fidji<sup>*</sup> | 19 septembre | 2017 A | 19 octobre | 2017 |
-| Finlande<sup>*</sup> | 17 mai | 2011 | 16 juin | 2011 |
-| France<sup>*</sup> | 28 février | 2019 A | 30 mars | 2019 |
+| Éthiopie* | 22 juin | 2012 A | 22 juillet | 2012 |
+| Fidji* | 19 septembre | 2017 A | 19 octobre | 2017 |
+| Finlande* | 17 mai | 2011 | 16 juin | 2011 |
+| France* | 28 février | 2019 A | 30 mars | 2019 |
 | Gabon | 22 septembre | 2010 A | 22 octobre | 2010 |
 | Ghana | 14 janvier | 2014 A | 13 février | 2014 |
-| Grenade | 21 mai | 2004 A | 3 juillet | 2005 |
 | Grèce | 11 janvier | 2011 | 10 février | 2011 |
-| Guatemala<sup>*</sup> | 1<sup>er</sup> avril | 2004 A | 3 juillet | 2005 |
+| Grenade | 21 mai | 2004 A | 3 juillet | 2005 |
+| Guatemala* | 1<sup>er</sup> avril | 2004 A | 3 juillet | 2005 |
 | Guinée-Bissau | 24 septembre | 2013 A | 24 octobre | 2013 |
 | Guyana | 2 mai | 2008 A | 1<sup>er</sup> juin | 2008 |
 | Haïti | 19 avril | 2011 A | 19 mai | 2011 |
@@ -321,24 +324,24 @@ Champ d’application le 9 juin 2023
 | Kazakhstan | 31 juillet | 2008 A | 30 août | 2008 |
 | Kenya | 5 janvier | 2005 A | 3 juillet | 2005 |
 | Koweït | 30 juillet | 2007 A | 29 août | 2007 |
-| Laos<sup>*</sup> | 26 septembre | 2003 A | 3 juillet | 2005 |
+| Laos* | 26 septembre | 2003 A | 3 juillet | 2005 |
 | Lesotho | 24 septembre | 2003 A | 3 juillet | 2005 |
 | Lettonie | 28 juillet | 2004 A | 3 juillet | 2005 |
 | Liban | 13 novembre | 2006 | 13 décembre | 2006 |
 | Libye | 18 juin | 2004 | 3 juillet | 2005 |
 | Libéria | 22 septembre | 2004 A | 3 juillet | 2005 |
-| Liechtenstein<sup>*</sup> | 10 décembre | 2013 A | 9 janvier | 2014 |
-| Lituanie<sup>*</sup> | 24 février | 2005 | 3 juillet | 2005 |
+| Liechtenstein* | 10 décembre | 2013 A | 9 janvier | 2014 |
+| Lituanie | 24 février | 2005 | 3 juillet | 2005 |
 | Luxembourg | 9 mai | 2022 | 8 juin | 2022 |
 | Macédoine du Nord | 14 septembre | 2007 A | 14 octobre | 2007 |
 | Madagascar | 15 septembre | 2005 | 15 octobre | 2005 |
-| Malawi<sup>*</sup> | 17 mars | 2005 A | 3 juillet | 2005 |
+| Malawi* | 17 mars | 2005 A | 3 juillet | 2005 |
 | Mali | 3 mai | 2002 | 3 juillet | 2005 |
 | Maroc | 8 avril | 2009 A | 8 mai | 2009 |
 | Maurice | 24 septembre | 2003 A | 3 juillet | 2005 |
 | Mauritanie | 22 juillet | 2005 A | 21 août | 2005 |
 | Mexique | 10 avril | 2003 | 3 juillet | 2005 |
-| Moldova<sup>*</sup> | 28 février | 2006 A | 30 mars | 2006 |
+| Moldova* | 28 février | 2006 A | 30 mars | 2006 |
 | Mongolie | 27 juin | 2008 A | 27 juillet | 2008 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Mozambique | 20 septembre | 2006 A | 20 octobre | 2006 |
@@ -352,14 +355,15 @@ Champ d’application le 9 juin 2023
 | Panama | 18 août | 2004 | 3 juillet | 2005 |
 | Paraguay | 27 septembre | 2007 A | 27 octobre | 2007 |
 | Pays-Bas <sup>b</sup> | 8 février | 2005 A | 3 juillet | 2005 |
+| Curaçao | 13 mars | 2024 | 13 mars | 2024 |
+| Pérou | 23 septembre | 2003 A | 3 juillet | 2005 |
 | Pologne | 4 avril | 2005 | 3 juillet | 2005 |
 | Portugal | 3 juin | 2011 | 3 juillet | 2011 |
-| Pérou | 23 septembre | 2003 A | 3 juillet | 2005 |
+| République centrafricaine | 6 octobre | 2006 A | 5 novembre | 2006 |
+| République dominicaine | 7 avril | 2009 | 7 mai | 2009 |
 | République tchèque | 24 septembre | 2013 A | 24 octobre | 2013 |
 | Roumanie | 16 avril | 2004 A | 3 juillet | 2005 |
 | Rwanda | 4 octobre | 2006 A | 3 novembre | 2006 |
-| République centrafricaine | 6 octobre | 2006 A | 5 novembre | 2006 |
-| République dominicaine | 7 avril | 2009 | 7 mai | 2009 |
 | Saint-Kitts-et-Nevis | 21 mai | 2004 A | 3 juillet | 2005 |
 | Saint-Vincent-et-les Grenadines | 29 octobre | 2010 A | 28 novembre | 2010 |
 | Sao Tomé-et-Principe | 12 avril | 2006 A | 12 mai | 2006 |
@@ -369,20 +373,20 @@ Champ d’application le 9 juin 2023
 | Slovaquie | 21 septembre | 2004 | 3 juillet | 2005 |
 | Slovénie | 21 mai | 2004 | 3 juillet | 2005 |
 | Soudan | 4 octobre | 2018 A | 3 novembre | 2018 |
-| Suisse<sup>*</sup> | 27 novembre | 2012 A | 27 décembre | 2012 |
 | Suède | 28 juin | 2011 | 28 juillet | 2011 |
+| Suisse* | 27 novembre | 2012 A | 27 décembre | 2012 |
 | Tanzanie | 24 mai | 2006 A | 23 juin | 2006 |
 | Togo | 17 juillet | 2012 A | 16 août | 2012 |
 | Trinité-et-Tobago | 6 novembre | 2007 A | 6 décembre | 2007 |
-| Tunisie<sup>*</sup> | 10 avril | 2008 | 10 mai | 2008 |
+| Tunisie* | 10 avril | 2008 | 10 mai | 2008 |
 | Turkménistan | 28 mars | 2005 A | 3 juillet | 2005 |
 | Turquie | 4 mai | 2004 | 3 juillet | 2005 |
 | Ukraine | 4 juin | 2013 A | 4 juillet | 2013 |
-| Union européenne<sup>*</sup> | 21 mars | 2014 | 20 avril | 2014 |
+| Union européenne* | 21 mars | 2014 | 20 avril | 2014 |
 | Uruguay | 3 avril | 2008 A | 3 mai | 2008 |
-| Venezuela<sup>*</sup> | 10 juin | 2013 A | 10 juillet | 2013 |
+| Venezuela* | 10 juin | 2013 A | 10 juillet | 2013 |
 | Zambie | 24 avril | 2005 A | 3 juillet | 2005 |
-| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon l’art. 13, par. 2).[tab]** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse,. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Prot. ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon l’art. 13, par. 2).** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): <br>http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Prot. ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
