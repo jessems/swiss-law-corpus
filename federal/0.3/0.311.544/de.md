@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2023-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20230609/de/xml/fedlex-data-admin-ch-eli-cc-2013-14-20230609-de-xml-2.xml"
+version: "2025-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20250117/de/xml/fedlex-data-admin-ch-eli-cc-2013-14-20250117-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. November 2012
 
 In Kraft getreten für die Schweiz am 27. Dezember 2012
 
-(Stand am 9. Juni 2023)
+(Stand am 17. Januar 2025)
 
 *Präambel*
 
@@ -256,7 +256,7 @@ Mit dem Ziel, die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. Juni 2023
+Geltungsbereich am 17. Januar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -280,6 +280,9 @@ Geltungsbereich am 9. Juni 2023
 | Burkina Faso | 15. Mai | 2002 | 3. Juli | 2005 |
 | Burundi | 24. Mai | 2012 B | 23. Juni | 2012 |
 | Chile | 17. Juni | 2010 B | 17. Juli | 2010 |
+| China* | 19. Dezember | 2023 | 18. Januar | 2024 |
+| Hongkong* | 19. Dezember | 2023 | 18. Januar | 2024 |
+| Macau* | 19. Dezember | 2023 | 18. Januar | 2024 |
 | Costa Rica | 9. September | 2003 | 3. Juli | 2005 |
 | Côte d’Ivoire | 25. Oktober | 2012 B | 24. November | 2012 |
 | Dänemark <sup>a</sup> | 4. Februar | 2015 | 6. März | 2015 |
@@ -324,7 +327,7 @@ Geltungsbereich am 9. Juni 2023
 | Liberia | 22. September | 2004 B | 3. Juli | 2005 |
 | Libyen | 18. Juni | 2004 | 3. Juli | 2005 |
 | Liechtenstein<sup>*</sup> | 10. Dezember | 2013 B | 9. Januar | 2014 |
-| Litauen* | 24. Februar | 2005 | 3. Juli | 2005 |
+| Litauen | 24. Februar | 2005 | 3. Juli | 2005 |
 | Luxemburg | 9. Mai | 2022 | 8. Juni | 2022 |
 | Madagaskar | 15. September | 2005 | 15. Oktober | 2005 |
 | Malawi* | 17. März | 2005 B | 3. Juli | 2005 |
@@ -340,6 +343,7 @@ Geltungsbereich am 9. Juni 2023
 | Nauru | 12. Juli | 2012 | 11. August | 2012 |
 | Nicaragua | 2. Juli | 2007 B | 1. August | 2007 |
 | Niederlande <sup>b</sup> | 8. Februar | 2005 B | 3. Juli | 2005 |
+| Curaçao | 13. März | 2024 | 13. März | 2024 |
 | Nigeria | 3. März | 2006 | 2. April | 2006 |
 | Nordmazedonien | 14. September | 2007 B | 14. Oktober | 2007 |
 | Norwegen | 23. September | 2003 | 3. Juli | 2005 |
@@ -382,7 +386,7 @@ Geltungsbereich am 9. Juni 2023
 | Venezuela<sup>*</sup> | 10. Juni | 2013 B | 10. Juli | 2013 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 3. Juli | 2005 |
-| * Vorbehalte und Erklärungen. Die Erklärungen der Vertragsstaaten über die zentralen Behörden, gemäss Artikel 13 Absatz 2 des Zusatzprotokolls, sind im vorliegenden Geltungsbereich nicht aufgeführt.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen. Die Erklärungen der Vertragsstaaten über die zentralen Behörden, gemäss Artikel 13 Absatz 2 des Zusatzprotokolls, sind im vorliegenden Geltungsbereich nicht aufgeführt.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
