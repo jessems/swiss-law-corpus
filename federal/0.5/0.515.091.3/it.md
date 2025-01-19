@@ -4,28 +4,22 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20200415/it/xml/fedlex-data-admin-ch-eli-cc-2004-565-20200415-it-xml-2.xml"
+version: "2025-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20250120/it/xml/fedlex-data-admin-ch-eli-cc-2004-565-20250120-it-xml.xml"
 format: "akn"
 ---
 
 0.515.091.3
 
-RU **2004** 3953; FF **2003** 3045
+<sup></sup>RU **2004** 3953; FF **2003** 3045
 
 Traduzione
 
 Emendamento all’articolo 1 della Convenzione <br>del 10 ottobre 1980<br>sul divieto o la limitazione dell’impiego di talune armi classiche<br>che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato
 
-Concluso a Ginevra il 21 dicembre 2001
+Concluso a Ginevra il 21 dicembre 2001<br>Approvato dall’Assemblea federale il 15 dicembre 2003[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004<br>Entrato in vigore per la Svizzera il 19 luglio 2004
 
-Approvato dall’Assemblea federale il 15 dicembre 2003[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004
-
-Entrato in vigore per la Svizzera il 19 luglio 2004
-
-(Stato 15 aprile 2020)
+(Stato 20 gennaio 2025)
 
 Durante la loro seconda Conferenza d’esame, svoltasi dall’11 al 21 dicembre 2001, gli Stati Parte alla Convenzione hanno deciso di modificare come segue l’articolo 1 della Convenzione[^2], in modo da estenderne il campo d’applicazione ai conflitti armati che non hanno carattere internazionale. Questa decisione figura nella Dichiarazione finale della seconda Conferenza d’esame, quale appare nel documento CCW/CONF.II/2.
 
