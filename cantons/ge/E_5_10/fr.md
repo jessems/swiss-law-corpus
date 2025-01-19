@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/239755/fr"
+version: "2025-01-20"
+source: "https://www.lexfind.ch/tolv/250722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 20 janvier 2025
 
 Loi sur la procédure
 administrative
@@ -206,13 +206,14 @@ Source SILGENEVE PUBLIC, 3
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
 d) s’il existe des circonstances de nature à faire suspecter leur partialité.
-2 Les membres du Conseil d’Etat ou d’un exécutif communal n’ont pas à se récuser dans les affaires non
-
+communal n’ont pas à se récuser dans les affaires non
 contentieuses concernant des personnes morales, organes ou autorités à l’administration desquels ils
 appartiennent en qualité officielle.
 3 La demande de récusation doit être présentée sans délai à l’autorité.
 4 La décision sur la récusation d’un membre d’une autorité collégiale est prise par cette autorité, en l’absence
 de ce membre.
+2 Les membres du Conseil d’Etat ou d’un exécutif
+
 Art. 15A(19) Récusation des juges, des membres des juridictions et des membres du personnel des
 juridictions
 1 Les juges, les membres des juridictions et les membres du personnel des juridictions se récusent :
@@ -273,7 +274,9 @@ rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité
 incompétente.
-Art. 17A(25)
+6 Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le
+droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui
+suit.(33)
 
 Chapitre III
 
@@ -302,7 +305,7 @@ b) les modalités d'obtention de l'accord des parties ou des tiers pour adopter 
 5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de
 la signature manuscrite posées par le droit cantonal ne s’appliquent pas.
 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure
-devant la chambre des assurances sociales de la Cour de justice(21) (articles 89A à 89I).
+devant la chambre des assurances sociales de la Cour de justice (21) (articles 89A à 89I).
 Art. 19
 Maxime d’office
 L’autorité établit les faits d’office. Elle n’est pas limitée par les allégués et les offres de preuves des parties.
@@ -330,11 +333,14 @@ Art. 21
 Mesures provisionnelles
 1 L’autorité peut d’office ou sur requête ordonner des mesures provisionnelles en exigeant au besoin des
 sûretés.
-2 Ces mesures sont ordonnées par le président s’il s’agit d’une autorité collégiale ou d’une juridiction
-administrative.
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+2 Ces
+
+mesures sont ordonnées par le président s’il s’agit d’une autorité collégiale ou d’une juridiction
+administrative.
 
 Section 2
 
@@ -385,7 +391,7 @@ Comparution et témoignage des membres d’autorités et agents publics
 1 Les membres d’autorités administratives ainsi que les agents publics sont tenus de déposer devant les
 juridictions administratives lorsqu’ils en sont requis.
 2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier
-du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 4 (24), elle est en droit de refuser son
+du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 4(24), elle est en droit de refuser son
 assistance.
 
 Section 4
@@ -402,23 +408,22 @@ témoignage.
 des faits sur lesquels ils peuvent refuser de témoigner.
 
 Section 5
-Art. 28
-
-Témoignage
 
 Témoignage
 Source SILGENEVE PUBLIC, 6
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-1 Lorsque les faits ne peuvent être éclaircis autrement, les autorités suivantes peuvent au besoin procéder à
 
+Art. 28
+Témoignage
+1 Lorsque les faits ne peuvent être éclaircis autrement, les autorités suivantes peuvent au besoin procéder à
 l’audition de témoins :
 a) le Conseil d’Etat, les chefs de départements et le chancelier;
 b) les autorités administratives qui sont chargées d’instruire des procédures disciplinaires;
 c) les juridictions administratives.
 2 L’autorité cite les témoins par écrit.(6)
 3 La citation mentionne le droit du témoin à être indemnisé, les conséquences du défaut ainsi que, le cas
-échéant, les droits mentionnés à l’article 28A de la présente loi. (30)
+échéant, les droits mentionnés à l’article 28A de la présente loi.(30)
 Art. 28A(30) Droit d’être accompagné et autres droits
 1 Les personnes alléguant avoir été atteintes dans leur intégrité physique, psychique ou sexuelle et appelées à
 être entendues à titre de témoin ou à titre de renseignement peuvent être accompagnées d’une personne de
@@ -466,14 +471,12 @@ Art. 32(8) Personnes astreintes au secret
 1 Les personnes astreintes au secret de fonction ne peuvent être entendues, à quelque titre que ce soit, si elles
 ne sont pas déliées de leur secret de fonction par l’autorité supérieure compétente ou, à défaut d’autorité
 désignée à cette fin par la loi, par l’autorité dont elles dépendent ou à laquelle elles appartiennent. Si elles le
-sont, elles sont tenues de déposer, à moins qu’elles ne puissent ou ne doivent s’en abstenir au regard d’un
-autre secret protégé par la loi.
 Source SILGENEVE PUBLIC, 7
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-2 Les
-
-personnes soumises au secret professionnel institué par l’article 321 du code pénal suisse, du 21
+sont, elles sont tenues de déposer, à moins qu’elles ne puissent ou ne doivent s’en abstenir au regard d’un
+autre secret protégé par la loi.
+2 Les personnes soumises au secret professionnel institué par l’article 321 du code pénal suisse, du 21
 décembre 1937, ou dispensées de témoigner en vertu d’autres dispositions du droit fédéral ne sont pas tenues
 de déposer. Elles peuvent déposer si elles sont dûment déliées de leur secret. Elles sont dans l’obligation de
 témoigner sur les faits constatés par un acte authentique auquel elles ont été parties ou auquel elles ont
@@ -539,14 +542,15 @@ Droit d’être entendu
 Les parties ont le droit d’être entendues par l’autorité compétente avant que ne soit prise une décision. Elles ne
 peuvent prétendre à une audition verbale sauf dispositions légales contraires.
 Art. 42
+
 Participation des parties à l’administration des preuves
-1 Les parties ont le droit de participer à l’audition des témoins, à la comparution des personnes ordonnées par
-l’autorité ainsi qu’aux examens auxquels celle-ci procède.
 Source SILGENEVE PUBLIC, 8
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-2 Lors de l’audition des témoins, les parties présentes ne peuvent ni interrompre les témoins, ni les interroger
+1 Les parties ont le droit de participer à l’audition des témoins, à la comparution des personnes ordonnées par
 
+l’autorité ainsi qu’aux examens auxquels celle-ci procède.
+2 Lors de l’audition des témoins, les parties présentes ne peuvent ni interrompre les témoins, ni les interroger
 elles-mêmes. Elles peuvent proposer des questions sur l’admission desquelles statue l’autorité chargée de
 l’audition.
 3 Chaque partie peut exiger l’inscription au procès-verbal du refus de poser une question.
@@ -604,16 +608,16 @@ recours. En cas de communication électronique au sens de l’article 18A, une s
 exigée.(18)
 2 Les décisions sont notifiées aux parties, le cas échéant à leur domicile élu auprès de leur mandataire, par
 écrit. Elles peuvent être notifiées par voie électronique aux parties qui ont expressément accepté cette forme
-de communication. Le Conseil d’Etat règle les modalités de la notification électronique par voie réglementaire.(18)
+de communication. Le Conseil d’Etat règle les modalités de la notification électronique par voie réglementaire. (18)
 3 Si la nature de l’affaire l’exige, la décision est communiquée verbalement et confirmée par écrit si une partie
 le requiert dans les 5 jours. Le délai de recours ne court qu’à partir de cette confirmation.
-4 Lorsque l’adresse du destinataire est inconnue, la notification a lieu par publication; il en va de même lorsque
-l’affaire concerne un grand nombre de parties.
 Source SILGENEVE PUBLIC, 9
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-5 Si l’autorité le juge nécessaire, elle peut ordonner la publication totale ou partielle de la décision dans d’autres
+4 Lorsque l’adresse du destinataire est inconnue, la notification a lieu par publication; il en va de même lorsque
 
+l’affaire concerne un grand nombre de parties.
+5 Si l’autorité le juge nécessaire, elle peut ordonner la publication totale ou partielle de la décision dans d’autres
 cas.
 Art. 47
 Notification irrégulière
@@ -657,7 +661,7 @@ Procédure de réclamation et d'opposition
 Art. 50
 Définition
 1 La réclamation a pour effet d'obliger l'autorité qui a rendu la décision administrative attaquée à se prononcer
-à nouveau sur l'affaire. L'opposition est assimilée à la réclamation.(9)
+à nouveau sur l'affaire. L'opposition est assimilée à la réclamation. (9)
 2 L’autorité statue avec libre pouvoir d’examen sur la réclamation. Elle peut confirmer ou au contraire modifier
 la première décision.
 3 La loi définit les cas où une réclamation doit être présentée avant que les juridictions administratives ne
@@ -686,15 +690,13 @@ a) elle ne peut plus être attaquée par réclamation ou par recours;
 b) le recours ou la réclamation n’a pas d’effet suspensif;
 c) l’effet suspensif a été retiré.
 2 Nul ne peut user des prérogatives que lui confère une décision avant que celle-ci ne soit exécutoire.
-Art. 54
-Exécution des décisions de nature non pécuniaire
-1 Les autorités administratives exécutent ou font exécuter leurs propres décisions.
 Source SILGENEVE PUBLIC, 10
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-2 Les
-
-décisions prises par les juridictions administratives sont exécutées par l’autorité administrative
+Art. 54
+Exécution des décisions de nature non pécuniaire
+1 Les autorités administratives exécutent ou font exécuter leurs propres décisions.
+2 Les décisions prises par les juridictions administratives sont exécutées par l’autorité administrative
 compétente en première instance.
 3 En dehors des cas où l’exécution forcée a lieu en conformité de la loi fédérale sur la poursuite pour dettes et
 la faillite, du 11 avril 1889, les autorités d’exécution peuvent au besoin requérir les agents de la force publique.
@@ -757,14 +759,13 @@ une violation de l’autonomie que leur garantit la loi et la constitution;
 e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
 2 Lorsque la loi prévoit plus d’une instance cantonale de recours, l’autorité administrative a qualité pour recourir
 devant la juridiction administrative supérieure.(17)
-Art. 61
-
-Motifs du recours
 Source SILGENEVE PUBLIC, 11
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-1 Le recours peut être formé :
 
+Art. 61
+Motifs du recours
+1 Le recours peut être formé :
 a) pour violation du droit y compris l’excès et l’abus du pouvoir d’appréciation;
 b) pour constatation inexacte ou incomplète des faits pertinents.
 2 Les juridictions administratives n’ont pas compétence pour apprécier l’opportunité de la décision attaquée,
@@ -820,15 +821,15 @@ contient un exposé détaillé des griefs du recourant.(26)
 4 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 à 3, la juridiction
 saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet un délai supplémentaire
 convenable.(26)
+Source SILGENEVE PUBLIC, 12
+
+rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 Chapitre IA
 
 (32)
 
 Conciliation et médiation
-Source SILGENEVE PUBLIC, 12
-
-rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 Art. 65A(22) En général
 1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
@@ -885,11 +886,12 @@ Effet dévolutif du recours
 2 Toutefois, l’autorité de première instance peut, en cours de procédure, reconsidérer ou retirer sa décision. En
 pareil cas, elle notifie, sans délai, sa nouvelle décision aux parties et en donne connaissance à l’autorité de
 recours.
-3 L’autorité de recours continue à traiter le recours dans la mesure où la nouvelle décision ne l’a pas rendu sans
-objet.
 Source SILGENEVE PUBLIC, 13
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+3 L’autorité de recours continue à traiter le recours dans la mesure où la nouvelle décision ne l’a pas rendu sans
+
+objet.
 Art. 68
 Nouveaux moyens
 Sauf exception prévue par la loi, le recourant peut invoquer des motifs, des faits et des moyens de preuves
@@ -945,15 +947,16 @@ Art. 77
 Délai pour statuer
 1 Les juridictions administratives doivent statuer sur les recours dans l’année qui suit le dépôt du mémoire de
 recours.
+
+Source SILGENEVE PUBLIC, 14
+
+rsGE E 5 10: Loi sur la procédure administrative (LPA)
 2 Si les circonstances l’exigent, les juridictions administratives peuvent statuer dans un délai plus long, les
+
 parties doivent toutefois être informées par écrit de cet ajournement et de ses raisons avant l’expiration du
 premier délai.
 3 Lorsque le recourant se plaint d’un déni de justice ou d’un retard injustifié, la juridiction doit statuer dans le
 délai de deux mois dès le dépôt du recours.(10)
-Source SILGENEVE PUBLIC, 14
-
-rsGE E 5 10: Loi sur la procédure administrative (LPA)
-
 Art. 77A(19) Secret des délibérations
 Les juridictions administratives délibèrent en secret. Les juges opinent à leur tour en commençant par le dernier
 en rang et en finissant par le président. Dans les affaires où il a été nommé un rapporteur, celui-ci opine le
@@ -1014,14 +1017,16 @@ Décision
 nouvelle.
 3 Les dispositions des articles 72, 78 et 79 sont applicables par analogie.
 Art. 84
+
 Interprétation
-1 A la demande d’une partie, la juridiction qui a statué interprète sa décision, lorsqu’elle contient des obscurités
-ou des contradictions dans le dispositif ou entre le dispositif et les considérants.
-2 La demande d’interprétation doit être présentée dans les délais prévus à l’article 62 pour les recours. (22)
-3 Un nouveau délai de recours commence à courir dès l’interprétation.
 Source SILGENEVE PUBLIC, 15
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+1 A la demande d’une partie, la juridiction qui a statué interprète sa décision, lorsqu’elle contient des obscurités
+
+ou des contradictions dans le dispositif ou entre le dispositif et les considérants.
+2 La demande d’interprétation doit être présentée dans les délais prévus à l’article 62 pour les recours. (22)
+3 Un nouveau délai de recours commence à courir dès l’interprétation.
 Art. 85
 Rectification
 La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédaction et les erreurs de calcul.
@@ -1082,13 +1087,14 @@ c) des conclusions.
 3 Si la lettre ou le mémoire n'est pas conforme à ces règles, la chambre des assurances sociales de la Cour de
 justice(19) impartit un délai convenable à son auteur pour le compléter en indiquant qu'en cas d'inobservation la
 demande ou le recours est écarté.
-4 La chambre des assurances sociales de la Cour de justice (19) remet un double de la demande ou du recours à
-la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
-Art. 89C(9) Suspension des délais
-Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
 Source SILGENEVE PUBLIC, 16
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+4 La chambre des assurances sociales de la Cour de justice (19) remet un double de la demande ou du recours à
+
+la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
+Art. 89C(9) Suspension des délais
+Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
 a) du 7e jour avant Pâques au 7e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 2 janvier inclusivement.(15)
@@ -1141,19 +1147,18 @@ La loi instituant un code de procédure administrative, du 6 décembre 1968, est
 Art. 91
 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+Source SILGENEVE PUBLIC, 17
+
+rsGE E 5 10: Loi sur la procédure administrative (LPA)
 Art. 92
 Dispositions transitoires
 1 La présente loi n’est applicable ni aux procédures pendantes devant les autorités administratives au moment
 de son entrée en vigueur, ni aux recours, réclamations ou actions pendants devant les juridictions
 administratives au moment de son entrée en vigueur. Dans ces procédures, les anciennes règles sont
 applicables.
-Source SILGENEVE PUBLIC, 17
-
-rsGE E 5 10: Loi sur la procédure administrative (LPA)
 Modification du 23 février 2007
-droit s'applique aux recours pendants devant le Tribunal cantonal des assurances sociales au
+2 L'ancien droit s'applique aux recours pendants devant le Tribunal cantonal des assurances sociales au
 moment de l'entrée en vigueur de l'article 89H, alinéa 4.(12)
-2 L'ancien
 
 RSG
 E 5 10
@@ -1206,11 +1211,6 @@ Cour de justice » : 89B/1 phr. 1, 89B/3,
 22. n. : 10/4, 17A, chap. IA du titre IV, 65A,
 65B, 65C;
 n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2,
-89I/3;
-a. : 21A, 63, 89H/5
-23. n.t. : 78/c
-24. n.t. : rectification selon 7B/3, B 2 05
-(26/2, 78/c, 78/d)
 
 Date
 d'adoption
@@ -1282,14 +1282,14 @@ vigueur
 
 27.09.2011
 
-11.10.2012
-09.09.2013
-
-01.01.2013
-09.09.2013
 Source SILGENEVE PUBLIC, 18
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+89I/3;
+a. : 21A, 63, 89H/5
+23. n.t. : 78/c
+24. n.t. : rectification selon 7B/3, B 2 05
+(26/2, 78/c, 78/d)
 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A
 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d,
 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2;
@@ -1300,6 +1300,13 @@ n.t. : 60/1b, 62/3, 65/3
 30. n. : 20A, 28A; n.t. : 28/3
 31. n. : 63/2f
 32. n. : 65D; n.t. : chap. IA du titre IV
+33. n. : 17/6
+
+11.10.2012
+09.09.2013
+
+01.01.2013
+09.09.2013
 
 20.09.2013
 11.04.2014
@@ -1313,6 +1320,7 @@ n.t. : 60/1b, 62/3, 65/3
 06.06.2019
 28.01.2022
 27.01.2023
+01.11.2024
 
 03.07.2019
 01.01.2018
@@ -1320,5 +1328,6 @@ n.t. : 60/1b, 62/3, 65/3
 07.09.2019
 01.06.2023
 01.01.2024
+20.01.2025
 
 Source SILGENEVE PUBLIC, 19
