@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20200415/fr/xml/fedlex-data-admin-ch-eli-cc-2004-565-20200415-fr-xml-2.xml"
+version: "2025-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20250120/fr/xml/fedlex-data-admin-ch-eli-cc-2004-565-20250120-fr-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Amendement <br>de l’article 1 de la Convention du 10 octobre 1980 sur l’interdiction ou la limitation de l’emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination
 
-Conclu à Genève le 21 décembre 2001
+Conclu à Genève le 21 décembre 2001<br>Approuvé par l’Assemblée fédérale le 15 décembre 2003[^1]<br>Instrument de ratification déposé par la Suisse le 19 janvier 2004<br>Entré en vigueur pour la Suisse le 19 juillet 2004
 
-Approuvé par l’Assemblée fédérale le 15 décembre 2003[^1]
-
-Instrument de ratification déposé par la Suisse le 19 janvier 2004
-
-Entré en vigueur pour la Suisse le 19 juillet 2004
-
-(Etat le 15 avril 2020)
+(État le 20 janvier 2025)
 
 À leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les États parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention[^2], afin d’en étendre le champ d’application aux conflits armés ne revêtant pas un caractère international. Cette décision figure dans la Déclaration finale de la deuxième Conférence d’examen, telle que reproduite dans le document CCW/CONF.II/2.
 
