@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Änderung vom 21. Dezember 2001 von Artikel 1 des Übereinkommens vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20200415/de/xml/fedlex-data-admin-ch-eli-cc-2004-565-20200415-de-xml-2.xml"
+version: "2025-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20250120/de/xml/fedlex-data-admin-ch-eli-cc-2004-565-20250120-de-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 19. Januar 2004
 
 In Kraft getreten für die Schweiz am 19. Juli 2004
 
-(Stand am 15. April 2020)
+(Stand am 20. Januar 2025)
 
 Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfungskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1 des Übereinkommens[^2] wie folgt zu ändern, um seinen Anwendungsbereich auf nicht internationale bewaffnete Konflikte auszuweiten. Dieser Entscheid ist in der Schlusserklärung der zweiten Überprüfungskonferenz aufgeführt, so wie sie im Dokument CCW/CONF.II/2 wiedergegeben wurde.
 
