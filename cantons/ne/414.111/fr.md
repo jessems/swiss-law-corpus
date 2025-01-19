@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi instituant un fonds pour l'apprentissage et le perfectionnement professionnel"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250211/fr"
+version: "2025-01-20"
+source: "https://www.lexfind.ch/tolv/251404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ instituant un fonds pour l'apprentissage et le
 perfectionnement professionnel (LFAPP)
 
 État au
-1er janvier 2025
+20 janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -357,27 +357,32 @@ Les salaires déterminants sont ceux définis dans la loi fédérale sur l’ass
 Employeurs
 assujettis
 
-Art. 24 1La contribution est due par les employeuses et employeurs assujettie-s à la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20066).
+Art. 246) 1La contribution est due par les employeuses et employeurs assujettie-s à la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20067),
+ou à la loi fédérale sur les allocations familiales dans l’agriculture (LFA), du
+20 juin 19528).
 2
 
 Les collectivités publiques contribuent à titre d'employeuses assujetties.
 
-Organe de
-perception
-
-Art. 25 1La contribution est perçue par les caisses de compensation pour
-allocations familiales actives dans le canton au sens de la loi d’introduction de
-
 5)
 6)
+7)
+8)
 
 RS 831.10
+Teneur selon L du 3 décembre 2024 (FO 2024 N° 51) avec effet immédiat
+RS 836.1
 RS 836.2
 
 5
 
 414.111
-la loi fédérale sur les allocations familiales (LILAFam), du 3 septembre 20087)
+Organe de
+perception
+
+Art. 25 1La contribution est perçue par les caisses de compensation pour
+allocations familiales actives dans le canton au sens de la loi d’introduction de
+la loi fédérale sur les allocations familiales (LILAFam), du 3 septembre 20089)
 (ci-après : les caisses de compensation).
 Le Conseil d’État règle les modalités de la perception, du transfert au fonds des
 montants prélevés ainsi que de la rémunération, à charge du fonds, des caisses
@@ -410,7 +415,14 @@ Titre exécutoire
 Art. 28 Les décisions des caisses de compensation fixant le montant de la
 contribution due par les employeuses ou employeur, passées en force, valent
 titre exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour
-dettes et la faillite (LP), du 11 avril 18898).
+dettes et la faillite (LP), du 11 avril 188910).
+
+Responsabilité de
+l’employeur
+
+Art. 28a11) La responsabilité de l’employeur pour le dommage causé est régie
+par l’article 52 de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS),
+du 20 décembre 1946, qui s’applique par analogie.
 
 CHAPITRE 5
 Voies de droit, procédure et disposition pénale
@@ -426,13 +438,23 @@ Procédure
 
 Art. 30
 
+9)
+
 1
 
 Le délai de recours est de trente jours.
 
+RSN 822.10
+RS 281.1
+11) Introduit par L du 3 décembre 2024 (FO 2024 N° 51) avec effet immédiat
+10)
+
+6
+
+414.111
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19799),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197912),
 est applicable.
 Disposition pénale
 
@@ -440,18 +462,6 @@ Art. 31 Sera puni d’une amende jusqu’à 40'000 francs quiconque contrevient
 aux dispositions de la présente loi ou à ses dispositions d’exécution,
 notamment :
 a) quiconque élude ou tente d'éluder le paiement de la contribution ;
-
-7)
-8)
-9)
-
-6
-
-RSN 822.10
-RS 281.1
-RSN 152.130
-
-414.111
 b) quiconque s'oppose au contrôle prescrit pour assurer l'application de la
 présente loi ou l'empêche ;
 c) quiconque, étant astreint à donner des renseignements, en fournit sciemment
@@ -473,7 +483,7 @@ dissous par absorption. Sa fortune et ses réserves éventuelles sont intégrée
 au fonds et leur utilisation est soumise à la présente loi, sous réserve des
 engagements déjà pris par le FFPP, ainsi que par le décret instituant des aides
 à la création de nouvelles filières de formation professionnelle duale dans les
-domaines techniques, du 4 novembre 201510).
+domaines techniques, du 4 novembre 201513).
 2
 
 Le fonds reprend les ressources et poursuit les activités du fonds
@@ -512,8 +522,10 @@ Il pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d’État le 2 décembre 2024.
 L’entrée en vigueur est fixée avec effet au 1er janvier 2025.
 
-10)
+12)
+13)
 
+RSN 152.130
 RSN 414.111.2
 
 7
@@ -543,12 +555,12 @@ Pour la période visée à l'article premier, l’État verse, sous forme d'aide
 financière, une subvention d’un montant de 6'500'000 francs au Fonds.
 II. Les actes législatifs suivants sont abrogés :
 1. La loi sur le fonds pour la formation et le perfectionnement professionnels
-(LFFPP), du 17 août 199911).
+(LFFPP), du 17 août 199914).
 2. La loi instituant un fonds d’encouragement à la formation professionnelle
-initiale en mode dual (LFFD), du 27 mars 201912).
+initiale en mode dual (LFFD), du 27 mars 201915).
 
-11)
-12)
+14)
+15)
 
 8
 
