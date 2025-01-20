@@ -4,28 +4,22 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20200709/fr/xml/fedlex-data-admin-ch-eli-cc-2006-581-20200709-fr-xml-2.xml"
+version: "2025-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20250121/fr/xml/fedlex-data-admin-ch-eli-cc-2006-581-20250121-fr-xml.xml"
 format: "akn"
 ---
 
 0.515.091.4
 
-RO **2006** 3871; FF **2005** 5251
+<sup></sup>RO **2006** 3871; FF **2005** 5251
 
 Texte original
 
 Protocole<br>relatif aux restes explosifs de guerre<br>à la Convention du 10 octobre 1980 sur l’interdiction ou la limitation de l’emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V)
 
-Conclu à Genève le 28 novembre 2003
+Conclu à Genève le 28 novembre 2003<br>Approuvé par l’Assemblée fédérale le 9 mai 2006[^1]<br>Instrument de ratification déposé par la Suisse le 12 mai 2006<br>Entré en vigueur pour la Suisse le 12 novembre 2006
 
-Approuvé par l’Assemblée fédérale le 9 mai 2006[^1]
-
-Instrument de ratification déposé par la Suisse le 12 mai 2006
-
-Entré en vigueur pour la Suisse le 12 novembre 2006
-
-(Etat le 9 juillet 2020)
+(État le 21 janvier 2025)
 
 Les Hautes Parties contractantes,
 
@@ -72,7 +66,7 @@ Après la cessation des hostilités actives et dès que faisable, chaque Haute P
 - c) Elle marque et enlève, retire ou détruit ces restes;
 - d) Elle prend des dispositions pour mobiliser les ressources nécessaires à l’exécution de ces opérations.
 
-<sup>4.</sup> Lorsqu’elles mènent les activités visées ci-dessus, les Hautes Parties contractantes et les parties à un conflit armé tiennent compte des normes internationales, y compris les Normes internationales de l’action antimines *(Intern**a**tional Mine Action Standards).*
+<sup>4.</sup> Lorsqu’elles mènent les activités visées ci-dessus, les Hautes Parties contractantes et les parties à un conflit armé tiennent compte des normes internationales, y compris les Normes internationales de l’action antimines *(International Mine Action Standards).*
 
 <sup>5.</sup> Les Hautes Parties contractantes coopèrent, s’il y a lieu, tant entre elles qu’avec d’autres États, des organisations régionales et internationales compétentes et des organisations non gouvernementales, en vue de l’octroi, entre autres, d’une assistance technique, financière, matérielle et en personnel, y compris, si les circonstances s’y prêtent, l’organisation d’opérations conjointes nécessaires pour appliquer les dispositions du présent article.
 
@@ -103,7 +97,7 @@ Toute Haute Partie contractante, de même que toute partie à un conflit armé:
 
 <sup>1.</sup> Chaque Haute Partie contractante a le droit de solliciter et de recevoir une assistance, s’il y a lieu, d’autres Hautes Parties contractantes, d’États qui ne sont pas parties au présent Protocole, ainsi que d’institutions et organisations internationales compétentes pour le règlement des problèmes posés par les restes explosifs de guerre existants.
 
-<sup>2.</sup> Chaque Haute Partie contractante qui est en mesure de le faire fournit, en fonction de ce qui est nécessaire et de ce qui est faisable, une assistance afin de régler les problèmes posés par les restes explosifs de guerre existants. À cet égard, les Hautes Parties contractantes prennent également en considération les objectifs humanitaires du présent Protocole, de même que les normes internationales, notamment les Normes internationales de l’action antimines *(Inte**r**national Mine Action Standards)*.
+<sup>2.</sup> Chaque Haute Partie contractante qui est en mesure de le faire fournit, en fonction de ce qui est nécessaire et de ce qui est faisable, une assistance afin de régler les problèmes posés par les restes explosifs de guerre existants. À cet égard, les Hautes Parties contractantes prennent également en considération les objectifs humanitaires du présent Protocole, de même que les normes internationales, notamment les Normes internationales de l’action antimines *(International Mine Action Standards)*.
 
 ###### Art. 8 Coopération et assistance
 
@@ -237,7 +231,7 @@ Les États qui produisent ou acquièrent des munitions explosives devraient, dan
 - *e)* *Production future*
 - Un État devrait examiner les moyens d’améliorer la fiabilité des munitions explosives qu’il entend produire ou dont il entend se doter, afin d’atteindre la plus haute fiabilité possible.
 
-Champ d’application le 9 juillet 2020
+Champ d’application le 21 janvier 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -263,8 +257,8 @@ Champ d’application le 9 juillet 2020
 | Canada | 19 mai | 2009 | 19 novembre | 2009 |
 | Chili | 18 août | 2009 | 18 février | 2010 |
 | Chine | 10 juin | 2010 | 10 décembre | 2010 |
-| [tab] Hong Kong | 10 juin | 2010 | 10 décembre | 2010 |
-| [tab] Macao | 10 juin | 2010 | 10 décembre | 2010 |
+| Hong Kong | 10 juin | 2010 | 10 décembre | 2010 |
+| Macao | 10 juin | 2010 | 10 décembre | 2010 |
 | Chypre | 11 mars | 2010 | 11 septembre | 2010 |
 | Corée (Sud) | 23 janvier | 2008 | 23 juillet | 2008 |
 | Costa Rica | 27 avril | 2009 | 27 octobre | 2009 |
@@ -282,8 +276,8 @@ Champ d’application le 9 juillet 2020
 | France | 31 octobre | 2006 | 30 avril | 2007 |
 | Gabon | 22 septembre | 2010 | 22 mars | 2011 |
 | Géorgie | 22 décembre | 2008 | 22 juin | 2009 |
-| Grenade | 10 décembre | 2014 | 10 juin | 2015 |
 | Grèce | 21 octobre | 2014 | 21 avril | 2015 |
+| Grenade | 10 décembre | 2014 | 10 juin | 2015 |
 | Guatemala | 28 février | 2008 | 28 août | 2008 |
 | Guinée-Bissau | 6 août | 2008 | 6 février | 2009 |
 | Honduras | 16 août | 2010 | 16 février | 2011 |
@@ -312,7 +306,7 @@ Champ d’application le 9 juillet 2020
 | Nicaragua | 15 septembre | 2005 | 12 novembre | 2006 |
 | Norvège | 8 décembre | 2005 | 12 novembre | 2006 |
 | Nouvelle-Zélande | 2 octobre | 2007 | 2 avril | 2008 |
-| [tab] Tokelau | 2 octobre | 2007 | 2 avril | 2008 |
+| Tokelau | 2 octobre | 2007 | 2 avril | 2008 |
 | Pakistan | 3 février | 2009 | 3 août | 2009 |
 | Palestine | 29 décembre | 2017 | 29 juin | 2018 |
 | Panama | 29 novembre | 2010 | 29 mai | 2011 |
@@ -320,12 +314,14 @@ Champ d’application le 9 juillet 2020
 | Pays-Bas <sup>a</sup> | 18 juillet | 2005 | 12 novembre | 2006 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 28 avril | 2014 | 28 avril | 2014 |
 | Pérou | 29 mai | 2009 | 29 novembre | 2009 |
+| Philippines | 10 mai | 2022 | 10 novembre | 2022 |
 | Pologne | 26 septembre | 2011 | 26 mars | 2012 |
 | Portugal | 22 février | 2008 | 22 août | 2008 |
 | Qatar | 16 novembre | 2009 | 16 mai | 2010 |
 | République dominicaine | 21 juin | 2010 | 21 décembre | 2010 |
 | République tchèque | 6 juin | 2006 | 6 décembre | 2006 |
 | Roumanie | 29 janvier | 2008 | 29 juillet | 2008 |
+| Royaume-Uni | 13 mai | 2024 | 13 novembre | 2024 |
 | Russie | 21 juillet | 2008 | 21 janvier | 2009 |
 | Saint-Siège* | 13 décembre | 2005 | 12 novembre | 2006 |
 | Saint-Vincent-et-les Grenadines | 6 décembre | 2010 | 6 juin | 2011 |
@@ -336,12 +332,13 @@ Champ d’application le 9 juillet 2020
 | Suède | 2 juin | 2004 | 12 novembre | 2006 |
 | Suisse | 12 mai | 2006 | 12 novembre | 2006 |
 | Tadjikistan | 18 mai | 2006 | 18 novembre | 2006 |
+| Trinité-et-Tobago | 29 juillet | 2024 | 29 janvier | 2025 |
 | Tunisie | 7 mars | 2008 | 7 septembre | 2008 |
 | Turkménistan | 23 juillet | 2012 | 23 janvier | 2013 |
 | Ukraine | 17 mai | 2005 | 12 novembre | 2006 |
 | Uruguay | 7 août | 2007 | 7 février | 2008 |
 | Zambie | 25 septembre | 2013 | 25 mars | 2014 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2006 3869
 [^2]: RS 0.120
