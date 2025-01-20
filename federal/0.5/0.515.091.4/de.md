@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20200709/de/xml/fedlex-data-admin-ch-eli-cc-2006-581-20200709-de-xml-2.xml"
+version: "2025-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20250121/de/xml/fedlex-data-admin-ch-eli-cc-2006-581-20250121-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2006** 3871; BBl **2005** 5579
 
-Übersetzung*<sup>[^1]</sup>*
+Übersetzung<sup>[^1]</sup>
 
 Protokoll<br>über explosive Kriegsmunitionsrückstände <br>zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot <br>oder die Beschränkung des Einsatzes bestimmter konventioneller <br>Waffen, die übermässige Leiden verursachen oder unterschiedslos <br>wirken können (Protokoll V)
 
 Abgeschlossen in Genf am 28. November 2003 <br>Von der Bundesversammlung genehmigt am 9. Mai 2006[^2] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006 <br>In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 9. Juli 2020)
+(Stand am 21. Januar 2025)
 
 Die Hohen Vertragsparteien,
 
@@ -66,7 +66,7 @@ Nach Beendigung der aktiven Feindseligkeiten und so früh wie praktisch möglich
 - c) Kennzeichnung und Räumung, Beseitigung oder Zerstörung explosiver Kriegsmunitionsrückstände;
 - d) Ergreifung von Massnahmen zur Mobilisierung von Mitteln für die Durchführung dieser Tätigkeiten.
 
-<sup>4.</sup> Bei der Durchführung der oben genannten Tätigkeiten berücksichtigen die Hohen Vertragsparteien und die an einem bewaffneten Konflikt beteiligten Parteien internationale Normen einschliesslich der Internationalen Normen für Minenaktionen (*Inte**r**national Mine Action Standards*, IMAS).
+<sup>4.</sup> Bei der Durchführung der oben genannten Tätigkeiten berücksichtigen die Hohen Vertragsparteien und die an einem bewaffneten Konflikt beteiligten Parteien internationale Normen einschliesslich der Internationalen Normen für Minenaktionen (*International Mine Action Standards*, IMAS).
 
 <sup>5.</sup> Die Hohen Vertragsparteien arbeiten gegebenenfalls sowohl untereinander als auch mit anderen Staaten, einschlägigen regionalen und internationalen Organisationen sowie nichtstaatlichen Organisationen bei der Bereitstellung von Hilfe unter anderem technischer, finanzieller, materieller und personeller Art zusammen – einschliesslich, wenn die Umstände es zulassen, bei der Ergreifung gemeinsamer Massnahmen, die notwendig sind, um diesen Artikel umzusetzen.
 
@@ -97,7 +97,7 @@ Jede Hohe Vertragspartei und jede an einem bewaffneten Konflikt beteiligte Parte
 
 <sup>1.</sup> Jede Hohe Vertragspartei hat das Recht, von anderen Hohen Vertragsparteien, von Staaten, die nicht Vertragsparteien sind, und von einschlägigen internationalen Organisationen und Einrichtungen gegebenenfalls Hilfe bei der Behandlung der von bestehenden explosiven Kriegsmunitionsrückständen ausgehenden Probleme zu erbitten und zu erhalten.
 
-<sup>2.</sup> Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet, soweit notwendig und praktisch möglich, Hilfe bei der Behandlung der von bestehenden explosiven Kriegsmunitionsrückständen ausgehenden Probleme. Dabei berücksichtigen die Hohen Vertragsparteien auch die humanitären Ziele dieses Protokolls sowie internationale Normen einschliesslich der Internationalen Normen für Minenaktionen (*International Mine Action Sta**n**dards*, IMAS).
+<sup>2.</sup> Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet, soweit notwendig und praktisch möglich, Hilfe bei der Behandlung der von bestehenden explosiven Kriegsmunitionsrückständen ausgehenden Probleme. Dabei berücksichtigen die Hohen Vertragsparteien auch die humanitären Ziele dieses Protokolls sowie internationale Normen einschliesslich der Internationalen Normen für Minenaktionen (*International Mine Action Standards*, IMAS).
 
 ###### Art. 8 Zusammenarbeit und Hilfe
 
@@ -180,7 +180,7 @@ Dieser Technische Anhang enthält Vorschläge zu bewährten Gepflogenheiten zur 
     - (10) den Bereitschaftsgrad;
     - (11) die Lage und Art aller in einem Gebiet mit aufgegebener explosiver Munition bekanntermassen vorhandenen Sprengfallen.
   - ii) Empfänger: Die Informationen sollten der Partei oder den Parteien freigegeben werden, die die Kontrolle über das betroffene Gebiet ausüben, sowie den Personen oder Einrichtungen, von denen der freigebende Staat sich vergewissert hat, dass sie an der Räumung nicht zur Wirkung gelangter explosiver Munition oder aufgegebener explosiver Munition in dem betroffenen Gebiet sowie an der Aufklärung der Zivilbevölkerung über die Gefahren nicht zur Wirkung gelangter explosiver Munition oder aufgegebener explosiver Munition beteiligt sind oder beteiligt sein werden.
-  - iii) Mechanismus: Ein Staat sollte, soweit praktisch möglich, die international oder lokal eingerichteten Mechanismen für die Freigabe von Informationen nutzen, darunter den Minenaktionsdienst der Vereinten Nationen (*United Nations Mine Action Service*, UNMAS), das System für das Management von Informationen über Minenaktionen (*Inform**a**tion Management System for Mine Action*, IMSMA) und sonstige Expertenagenturen, die der freigebende Staat für geeignet hält.
+  - iii) Mechanismus: Ein Staat sollte, soweit praktisch möglich, die international oder lokal eingerichteten Mechanismen für die Freigabe von Informationen nutzen, darunter den Minenaktionsdienst der Vereinten Nationen (*United Nations Mine Action Service*, UNMAS), das System für das Management von Informationen über Minenaktionen (*Information Management System for Mine Action*, IMSMA) und sonstige Expertenagenturen, die der freigebende Staat für geeignet hält.
   - iv) Zeitrahmen: Die Informationen sollten so früh wie möglich freigegeben werden, wobei Probleme wie etwaige laufende militärische und humanitäre Massnahmen in den betroffenen Gebieten, die Verfügbarkeit und Zuverlässigkeit von Informationen und einschlägige Sicherheitsfragen zu berücksichtigen sind.
 
 # 2. Warnung, Aufklärung über Gefahren, Kennzeichnung, Absperrung <br>und Überwachung
@@ -231,9 +231,9 @@ Staaten, die explosive Munition herstellen oder beschaffen, sollten sich soweit 
 - *e)* *Künftige Herstellung*
 - Ein Staat sollte Mittel und Wege prüfen, die Verlässlichkeit von explosiver Munition, die er herzustellen oder zu beschaffen beabsichtigt, mit dem Ziel zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
-Geltungsbereich am 9. Juli 2020
+Geltungsbereich am 21. Januar 2025
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 9. August | 2017 | 9. Februar | 2018 |
 | Albanien | 12. Mai | 2006 | 12. November | 2006 |
@@ -310,6 +310,7 @@ Geltungsbereich am 9. Juli 2020
 | Panama | 29. November | 2010 | 29. Mai | 2011 |
 | Paraguay | 3. Dezember | 2008 | 3. Juni | 2009 |
 | Peru | 29. Mai | 2009 | 29. November | 2009 |
+| Philippinen | 10. Mai | 2022 | 10. November | 2022 |
 | Polen | 26. September | 2011 | 26. März | 2012 |
 | Portugal | 22. Februar | 2008 | 22. August | 2008 |
 | Rumänien | 29. Januar | 2008 | 29. Juli | 2008 |
@@ -326,6 +327,7 @@ Geltungsbereich am 9. Juli 2020
 | St. Vincent und die Grenadinen | 6. Dezember | 2010 | 6. Juni | 2011 |
 | Südafrika | 24. Januar | 2012 | 24. Juli | 2012 |
 | Tadschikistan | 18. Mai | 2006 | 18. November | 2006 |
+| Trinidad und Tobago | 29. Juli | 2024 | 29. Januar | 2025 |
 | Tschechische Republik | 6. Juni | 2006 | 6. Dezember | 2006 |
 | Tunesien | 7. März | 2008 | 7. September | 2008 |
 | Turkmenistan | 23. Juli | 2012 | 23. Januar | 2013 |
@@ -333,10 +335,11 @@ Geltungsbereich am 9. Juli 2020
 | Ungarn | 13. November | 2006 | 13. Mai | 2007 |
 | Uruguay | 7. August | 2007 | 7. Februar | 2008 |
 | Vereinigte Arabische Emirate | 26. Februar | 2009 | 26. August | 2009 |
+| Vereinigtes Königreich | 13. Mai | 2024 | 13. November | 2024 |
 | Vereinigte Staaten* | 21. Januar | 2009 | 21. Juli | 2009 |
 | Zypern | 11. März | 2010 | 11. September | 2010 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Die amtliche schweizerische Übersetzung ist mit den Aussenministerien Deutschlands, Österreichs und Liechtensteins abgestimmt. Deutschland und Österreich werden in ihren amtlichen deutschsprachigen Übersetzungen durchgehend die in der nachfolgenden Übersicht wiedergegebenen abweichenden Begriffe verwenden und die daraus folgenden notwendigen grammatischen Anpassungen vornehmen:
 [^2]: AS 2006 3869

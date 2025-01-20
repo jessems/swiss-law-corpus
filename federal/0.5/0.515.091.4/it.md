@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20200709/it/xml/fedlex-data-admin-ch-eli-cc-2006-581-20200709-it-xml-2.xml"
+version: "2025-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20250121/it/xml/fedlex-data-admin-ch-eli-cc-2006-581-20250121-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo<br>relativo ai residuati bellici esplosivi allegato alla<br>Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell’impiego di talune armi classiche che possono essere ritenute<br>capaci di causare effetti traumatici eccessivi o di colpire<br>in modo indiscriminato (Protocollo V)
 
-Concluso a Ginevra il 28 novembre 2003
+Concluso a Ginevra il 28 novembre 2003<br>Approvato dall’Assemblea federale il 9 maggio 2006[^1]<br>Ratificato con strumenti depositatidalla Svizzera il 12 maggio 2006<br>Entrato in vigore per la Svizzera il 12 novembre 2006
 
-Approvato dall’Assemblea federale il 9 maggio 2006[^1]
-
-Ratificato con strumenti depositatidalla Svizzera il 12 maggio 2006
-
-Entrato in vigore per la Svizzera il 12 novembre 2006
-
-(Stato 9 luglio 2020)
+(Stato 21 gennaio 2025)
 
 Le Alte Parti contraenti,
 
@@ -72,7 +66,7 @@ Una volta cessate le ostilità attive e non appena possibile, ciascuna Alta Part
 - c) demarca e bonifica, elimina o distrugge i residuati bellici esplosivi;
 - d) adotta provvedimenti per mobilizzare le risorse necessarie all’esecuzione di tali operazioni.
 
-<sup>4.</sup> Nell’eseguire le attività predette, le Alte Parti contraenti, come pure le Parti coinvolte in un conflitto armato, tengono conto delle norme internazionali, segnatamente delle Norme internazionali delle azioni di lotta contro le mine (*Internati**o**nal Mine Action Standards*)*.*
+<sup>4.</sup> Nell’eseguire le attività predette, le Alte Parti contraenti, come pure le Parti coinvolte in un conflitto armato, tengono conto delle norme internazionali, segnatamente delle Norme internazionali delle azioni di lotta contro le mine (*International Mine Action Standards*)*.*
 
 <sup>5.</sup> Se del caso, le Alte Parti contraenti cooperano sia tra di esse sia con altri Stati, organizzazioni regionali e internazionali competenti e organizzazioni non governative in particolare allo scopo di fornire un’assistenza tecnica, finanziaria, materiale e in termini di personale, compresa, se le circostanze lo permettono, l’organizzazione delle operazioni congiunte necessarie per applicare le disposizioni del presente articolo.
 
@@ -197,7 +191,7 @@ Termini o espressioni chiave
 
 Procedure ottimali per quanto riguarda gli avvertimenti e la sensibilizzazione ai rischi
 
-- c) In tutti i programmi concernenti gli avvertimenti e la sensibilizzazione occorrerebbe tenere conto, se possibile, delle norme nazionali e internazionali esistenti, segnatamente delle Norme internazionali delle azioni di lotta contro le mine (*Intern**a**tional Mine Action Standards*).
+- c) In tutti i programmi concernenti gli avvertimenti e la sensibilizzazione occorrerebbe tenere conto, se possibile, delle norme nazionali e internazionali esistenti, segnatamente delle Norme internazionali delle azioni di lotta contro le mine (*International Mine Action Standards*).
 - d) Gli avvertimenti e le attività di sensibilizzazione ai rischi dovrebbero essere rivolti alla popolazione civile interessata, tra cui i civili che vivono all’interno o in prossimità delle zone in cui si trovano residuati bellici esplosivi e quelli che attraversano tali zone.
 - e) Gli avvertimenti dovrebbero essere diffusi non appena possibile, in funzione del contesto e delle informazioni disponibili. Un programma di sensibilizzazione ai rischi dovrebbe sostituire quanto prima il programma relativo agli avvertimenti. L’avvertimento delle collettività interessate e la loro sensibilizzazione ai rischi dovrebbe sempre avvenire nei tempi più brevi possibili.
 - f) Le Parti coinvolte in un conflitto dovrebbero ricorrere a terzi, quali le organizzazioni internazionali e le organizzazioni non governative, qualora non dispongano delle risorse e delle competenze richieste per assicurare una sensibilizzazione efficace ai rischi.
@@ -236,13 +230,13 @@ Gli Stati che producono o acquisiscono munizioni esplosive dovrebbero vigilare, 
 - *e)* *Produzione futura*
 - [tab] Allo scopo di raggiungere la maggiore affidabilità possibile, lo Stato dovrebbe esaminare i mezzi atti a migliorare l’affidabilità delle munizioni esplosive che esso intende produrre o di cui intende dotarsi.
 
-Campo d’applicazione il 9 luglio 2020
+Campo d’applicazione il 21 gennaio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 9 agosto | 2017 | 9 febbraio | 2018 |
 | Albania | 12 maggio | 2006 | 12 novembre | 2006 |
-| Arabia Saudita | 8 gennaio | 2010 A | 8 luglio | 2010 |
+| Arabia Saudita | 8 gennaio | 2010 | 8 luglio | 2010 |
 | Argentina<sup>*</sup> | 7 ottobre | 2011 | 7 aprile | 2012 |
 | Australia | 4 gennaio | 2007 | 4 luglio | 2007 |
 | Austria | 1° ottobre | 2007 | 1° aprile | 2008 |
@@ -275,6 +269,7 @@ Campo d’applicazione il 9 luglio 2020
 | El Salvador | 23 marzo | 2006 | 12 novembre | 2006 |
 | Emirati Arabi Uniti | 26 febbraio | 2009 | 26 agosto | 2009 |
 | Estonia | 18 dicembre | 2006 | 18 giugno | 2007 |
+| Filippine | 10 maggio | 2022 | 10 novembre | 2022 |
 | Finlandia | 23 marzo | 2005 | 12 novembre | 2006 |
 | Francia | 31 ottobre | 2006 | 30 aprile | 2007 |
 | Gabon | 22 settembre | 2010 | 22 marzo | 2011 |
@@ -313,13 +308,14 @@ Campo d’applicazione il 9 luglio 2020
 | Paesi Bassi <sup>a</sup> | 18 luglio | 2005 | 12 novembre | 2006 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 28 aprile | 2014 | 28 aprile | 2014 |
 | Pakistan | 3 febbraio | 2009 | 3 agosto | 2009 |
-| Palestina | 29 dicembre | 2017 A | 29 giugno | 2018 |
+| Palestina | 29 dicembre | 2017 | 29 giugno | 2018 |
 | Panama | 29 novembre | 2010 | 29 maggio | 2011 |
 | Paraguay | 3 dicembre | 2008 | 3 giugno | 2009 |
 | Perù | 29 maggio | 2009 | 29 novembre | 2009 |
 | Polonia | 26 settembre | 2011 | 26 marzo | 2012 |
 | Portogallo | 22 febbraio | 2008 | 22 agosto | 2008 |
 | Qatar | 16 novembre | 2009 | 16 maggio | 2010 |
+| Regno Unito | 13 maggio | 2024 | 13 novembre | 2024 |
 | Romania | 29 gennaio | 2008 | 29 luglio | 2008 |
 | Russia | 21 luglio | 2008 | 21 gennaio | 2009 |
 | Saint Vincent e Grenadine | 6 dicembre | 2010 | 6 giugno | 2011 |
@@ -334,14 +330,15 @@ Campo d’applicazione il 9 luglio 2020
 | Svezia | 2 giugno | 2004 | 12 novembre | 2006 |
 | Svizzera | 12 maggio | 2006 | 12 novembre | 2006 |
 | Tagikistan | 18 maggio | 2006 | 18 novembre | 2006 |
+| Trinidad e Tobago | 29 luglio | 2024 | 29 gennaio | 2025 |
 | Tunisia | 7 marzo | 2008 | 7 settembre | 2008 |
 | Turkmenistan | 23 luglio | 2012 | 23 gennaio | 2013 |
 | Ucraina | 17 maggio | 2005 | 12 novembre | 2006 |
 | Ungheria | 13 novembre | 2006 | 13 maggio | 2007 |
 | Uruguay | 7 agosto | 2007 | 7 febbraio | 2008 |
 | Zambia | 25 settembre | 2013 | 25 marzo | 2014 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2006 3869
 [^2]: RS 0.120
