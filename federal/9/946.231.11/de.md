@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2022-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220119/de/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220119-de-xml-5.xml"
+version: "2025-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20250121/de/xml/fedlex-data-admin-ch-eli-cc-2002-710-20250121-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den internationalen Handel <br>mit Rohdiamanten
 
 (Diamantenverordnung)
 
-vom 29. November 2002 (Stand am 19. Januar 2022)
+vom 29. November 2002 (Stand am 21. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -152,13 +152,13 @@ Anhang
 | Kambodscha | Togo |
 | Kamerun | Türkei |
 | Kanada | Ukraine |
-| Kasachstan | Venezuela |
-| Katar | Vereinigte Arabische Emirate |
-| Kirgisistan | Vereinigtes Königreich |
-| Laos | Vereinigte Staaten von Amerika |
-| Lesotho | Vietnam |
-| Libanon | Zentralafrikanische Republik |
-| Liberia |  |
+| Kasachstan | Usbekistan |
+| Katar | Venezuela |
+| Kirgisistan | Vereinigte Arabische Emirate |
+| Laos | Vereinigtes Königreich |
+| Lesotho | Vereinigte Staaten von Amerika |
+| Libanon | Vietnam |
+| Liberia | Zentralafrikanische Republik |
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 

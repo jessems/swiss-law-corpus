@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2022-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220119/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220119-it-xml-5.xml"
+version: "2025-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20250121/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20250121-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sul commercio internazionale di diamanti grezzi
 
 (Ordinanza sui diamanti)
 
-del 29 novembre 2002 (Stato 19 gennaio 2022)
+del 29 novembre 2002 (Stato 21 gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -128,39 +128,39 @@ Allegato
 
 # Elenco dei partecipanti
 
-| Angola | Mali |
+| Angola | Mauritius |
 |---|---|
-| Armenia | Mauritius |
-| Australia | Messico |
-| Bangladesh | Mozambico |
-| Belarus | Namibia |
-| Botswana | Norvegia |
-| Brasile | Nuova Zelanda |
-| Cambogia | Panama |
-| Camerun | Qatar |
-| Canada | Regno Unito |
-| Cina | Repubblica Centrafricana |
-| Costa d’Avorio | Repubblica del Congo |
-| Emirati arabi uniti | Repubblica democratica del Congo |
-| Eswatini | Repubblica di Corea |
-| Gabon | Russia |
-| Ghana | Sierra Leone |
-| Giappone | Singapore |
-| Guinea | Sri Lanka |
-| Guyana | Stati Uniti d’America |
-| India | Sudafrica |
-| Indonesia | Svizzera |
-| Israele | Tailandia |
-| Kazakistan | Tanzania |
-| Kirghizistan | Togo |
-| Laos | Turchia |
-| Lesotho | Ucraina |
-| Libano | Unione europea |
+| Armenia | Messico |
+| Australia | Mozambico |
+| Bangladesh | Namibia |
+| Belarus | Norvegia |
+| Botswana | Nuova Zelanda |
+| Brasile | Panama |
+| Cambogia | Qatar |
+| Camerun | Regno Unito |
+| Canada | Repubblica Centrafricana |
+| Cina | Repubblica del Congo |
+| Costa d’Avorio | Repubblica democratica del Congo |
+| Emirati arabi uniti | Repubblica di Corea |
+| Eswatini | Russia |
+| Gabon | Sierra Leone |
+| Ghana | Singapore |
+| Giappone | Sri Lanka |
+| Guinea | Stati Uniti d’America |
+| Guyana | Sudafrica |
+| India | Svizzera |
+| Indonesia | Tailandia |
+| Israele | Tanzania |
+| Kazakistan | Togo |
+| Kirghizistan | Turchia |
+| Laos | Ucraina |
+| Lesotho | Unione europea |
+| Libano | Uzbekistan |
 | Liberia | Venezuela |
 | Malaysia | Vietnam |
-|  | Zimbabwe |
+| Mali | Zimbabwe |
 
-## Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
+Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
 [^1]: RS 946.231
 [^2]: FF 2003 3214
@@ -171,5 +171,5 @@ Allegato
 [^7]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
 [^8]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
 [^9]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
-[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ottobre 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gennaio 2022 (RU 2021 589).
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ottobre 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^11]: Le mod. possono essere consultate alla RU 2002 4357.
