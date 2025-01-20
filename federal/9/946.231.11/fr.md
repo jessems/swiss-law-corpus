@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2022-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220119/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220119-fr-xml-5.xml"
+version: "2025-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20250121/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20250121-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le commerce international des diamants bruts
 
 (Ordonnance sur les diamants)
 
-du 29 novembre 2002 (État le 19 janvier 2022)
+du 29 novembre 2002 (État le 21 janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -112,7 +112,7 @@ Tous les documents importants relatifs au commerce des diamants bruts doivent ê
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^10]
+…[^10]
 
 ###### Art. 13 Disposition transitoire
 
@@ -139,26 +139,26 @@ Annexe
 | Brésil | Namibie |
 | Canada | Norvège |
 | Cambodge | Nouvelle-Zélande |
-| Cameroun | Panama |
-| Chine | Qatar |
-| Congo | République centrafricaine |
-| Corée du Sud | République démocratique du Congo |
-| Côte d’Yvoire | Royaume-Uni |
-| Émirats arabes unis | Russie |
-| Eswatini | Sierra Leone |
-| États-Unis d’Amérique | Singapour |
-| Gabon | Sri Lanka |
-| Ghana | Suisse |
-| Guinée | Tanzanie |
-| Guyana | Thaïlande |
-| Inde | Togo |
-| Indonésie | Turquie |
-| Israël | Ukraine |
-| Japon | Union européenne |
-| Kazakhstan | Venezuela |
-| Kirghizistan | Vietnam |
-| Laos | Zimbabwe |
-| Lesotho |  |
+| Cameroun | Ouzbékistan |
+| Chine | Panama |
+| Congo | Qatar |
+| Corée du Sud | République centrafricaine |
+| Côte d’Yvoire | République démocratique du Congo |
+| Émirats arabes unis | Royaume-Uni |
+| Eswatini | Russie |
+| États-Unis d’Amérique | Sierra Leone |
+| Gabon | Singapour |
+| Ghana | Sri Lanka |
+| Guinée | Suisse |
+| Guyana | Tanzanie |
+| Inde | Thaïlande |
+| Indonésie | Togo |
+| Israël | Turquie |
+| Japon | Ukraine |
+| Kazakhstan | Union européenne |
+| Kirghizistan | Venezuela |
+| Laos | Vietnam |
+| Lesotho | Zimbabwe |
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
