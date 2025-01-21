@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249872/fr"
+version: "2025-01-22"
+source: "https://www.lexfind.ch/tolv/250272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 22 janvier 2025
 
 Règlement sur les commissions
 officielles
@@ -128,12 +128,15 @@ dd) la commission consultative de la diversité biologique;
 ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
 ff) la commission consultative instituée par le règlement sur la passation des marchés publics;(70)
 gg) la commission d’attribution de subventions en faveur du développement d'un plan hydrogène cantonal;(76)
-hh) la commission consultative sur les réseaux thermiques structurants.(77)
-Art. 6(70) Département de la santé et des mobilités
-Dépendent du département de la santé et des mobilités :
+hh) la commission consultative sur les réseaux thermiques structurants;(77)
+ii) la commission consultative de prévention des accidents.(78)
+Art. 6(70)
+
+Département de la santé et des mobilités
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Dépendent du département de la santé et des mobilités :
 a) la commission consultative en matière de planification hospitalière;
 b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
 c) la commission de coordination du réseau de soins;
@@ -732,6 +735,7 @@ n.t. : 25/4, 28/3
 75. n. : 19/3; n.t. : 19/2
 76. n. : 5/gg
 77. n. : 5/hh
+78. n. : 5/ii
 
 08.05.2019
 21.08.2019
@@ -794,11 +798,13 @@ n.t. : 25/4, 28/3
 06.11.2024
 06.11.2024
 11.12.2024
+15.01.2025
 
 01.01.2024
 29.05.2024
 13.11.2024
 13.11.2024
 01.01.2025
+22.01.2025
 
 Source SILGENEVE PUBLIC, 9
