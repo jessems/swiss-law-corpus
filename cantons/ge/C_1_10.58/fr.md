@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.58"
 title: "Règlement du centre de formation professionnelle commerce"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245441/fr"
+version: "2025-01-22"
+source: "https://www.lexfind.ch/tolv/250273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32033"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 22 janvier 2025
 
 Règlement du centre de
 formation professionnelle
@@ -53,9 +53,11 @@ Dispositions générales
 
 Art. 1
 Définition
-1 Le centre de formation professionnelle commerce (ci-après : centre) est composé de plusieurs établissements
+1
+Le centre de formation professionnelle commerce (ci-après : centre) est composé de plusieurs établissements
 de l'enseignement secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015.
-2 Il comprend :
+2
+Il comprend :
 a) une école professionnelle au sens de l'article 21 de la loi fédérale sur la formation professionnelle, du 13
 décembre 2002, qui dispense aux personnes en formation en entreprise, dans le cadre de l'enseignement
 obligatoire, une formation scolaire composée d'un enseignement professionnel et d'un enseignement de
@@ -68,7 +70,8 @@ c) une école supérieure au sens de l'article 29 de la loi fédérale sur la fo
 décembre 2002, qui transmet à ses étudiantes et étudiants les compétences dont elles et ils ont besoin
 pour assumer de manière autonome dans leur secteur d'activités des responsabilités techniques et des
 responsabilités en matière de gestion.
-3 Le centre est rattaché au pôle de formation professionnelle commerce.
+3
+Le centre est rattaché au pôle de formation professionnelle commerce.
 Art. 2
 
 Terminologie
@@ -79,8 +82,10 @@ Sont considérées comme parents les personnes qui détiennent l’autorité par
 ou le représentant légal.
 Art. 3
 Assistance pédagogique et cours facultatif
-1 Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui.
-2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
+1
+Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui.
+2
+Il peut organiser des cours facultatifs en complément au programme obligatoire.
 
 Chapitre II
 
@@ -101,27 +106,34 @@ Le centre dispense l'enseignement relatif à la maturité professionnelle, soit 
 initiale, soit après l'obtention du certificat fédéral de capacité.
 Art. 7
 Formation commerciale pour porteurs de maturité
-1 Le centre dispense une formation commerciale aux titulaires d'un certificat de maturité gymnasiale ou d'un
+1
+Le centre dispense une formation commerciale aux titulaires d'un certificat de maturité gymnasiale ou d'un
 titre jugé équivalent.
-2 Cette formation est régie par le règlement relatif à la formation commerciale pour porteurs de maturité menant
+2
+Cette formation est régie par le règlement relatif à la formation commerciale pour porteurs de maturité menant
 au diplôme cantonal d'assistant en gestion et en administration, du 29 juin 2016.
 Art. 8
 Formation pour adultes
-1 Le centre organise, à la demande de l'office pour l'orientation, la formation professionnelle et continue, des
+1
+Le centre organise, à la demande de l'office pour l'orientation, la formation professionnelle et continue, des
 cours pour adultes préparant à l'obtention d'une attestation fédérale de formation professionnelle ou d'un
 certificat fédéral de capacité.
-2 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
+2
+En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
 associations professionnelles à l'organisation des cours professionnels ou des cours préparatoires à un examen
 professionnel conduisant à un brevet ou une maîtrise.
-3 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
+3
+En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
 associations professionnelles à l'organisation de cours de formation continue à des fins professionnelles.
 Art. 9
 Formations complémentaires à un titre du degré secondaire II
-1 Conformément à l’ordonnance du Département fédéral de l’économie, de la formation et de la recherche
+1
+Conformément à l’ordonnance du Département fédéral de l’économie, de la formation et de la recherche
 concernant l’admission aux études dans les hautes écoles spécialisées dans les filières intégrant une partie
 pratique, du 1er décembre 2021, le centre organise des formations complémentaires à un titre du degré
 secondaire II.
-2 Ces formations offrent une année de pratique professionnelle en école pour les personnes au bénéfice d'un
+2
+Ces formations offrent une année de pratique professionnelle en école pour les personnes au bénéfice d'un
 certificat de maturité gymnasiale ou d'un titre jugé équivalent qui souhaitent être admises dans une des filières
 commerciales de la Haute école spécialisée de Suisse occidentale.
 Art. 10
@@ -177,9 +189,11 @@ o) les conférences latine et suisse des écoles professionnelles commerciales;
 p) les conférences latine et suisse des écoles de commerce.
 Art. 14
 Commission de formation professionnelle
-1 Le centre participe à la commission de formation professionnelle commerce, régie par le règlement
+1
+Le centre participe à la commission de formation professionnelle commerce, régie par le règlement
 d’application de la loi sur la formation professionnelle, du 17 mars 2008.
-2 Cette commission est composée, en plus de la représentante ou du représentant de l'office pour l'orientation,
+2
+Cette commission est composée, en plus de la représentante ou du représentant de l'office pour l'orientation,
 la formation professionnelle et continue, de représentantes et représentants de la direction du centre et de
 membres du corps enseignant.
 
@@ -205,36 +219,42 @@ temps
 
 Art. 16
 Pratique professionnelle
-1 Les apprenties et apprentis employés de commerce, en voie plein temps, effectuent la pratique professionnelle
+1
+Les apprenties et apprentis employés de commerce, en voie plein temps, effectuent la pratique professionnelle
 dans un lieu prévu à cet effet.
-2 Dans ce cadre, elles et ils peuvent être placés dans une administration externe sous la responsabilité d'une
+2
+Dans ce cadre, elles et ils peuvent être placés dans une administration externe sous la responsabilité d'une
 formatrice ou d'un formateur du lieu de pratique professionnelle concerné.
 Art. 17
-
 Stage en entreprise
-
+Les apprenties ou apprentis formés au centre à plein temps peuvent être tenus, durant la formation, d'effectuer
+un ou des stages en entreprise organisés par le centre conformément au plan d'études.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-Les apprenties ou apprentis formés au centre à plein temps peuvent être tenus, durant la formation, d'effectuer
-un ou des stages en entreprise organisés par le centre conformément au plan d'études.
+
 Art. 18
 
 Evaluation du travail en pratique professionnelle intégrée pour les apprenties et apprentis
 employés de commerce (attestation fédérale de formation professionnelle – AFP)
-1 Les apprenties et apprentis effectuent leur pratique professionnelle dans le lieu de pratique professionnelle
+1
+Les apprenties et apprentis effectuent leur pratique professionnelle dans le lieu de pratique professionnelle
 durant les 2 ans de leur formation (2 jours en 1re année et 3 jours en 2e année).
-2 Les formatrices et formateurs en pratique professionnelle effectuent une évaluation continue en faisant des
+2
+Les formatrices et formateurs en pratique professionnelle effectuent une évaluation continue en faisant des
 bilans réguliers avec l'apprentie ou l'apprenti.
-3 Au terme des 2 ans les apprenties et apprentis obtiennent un nombre de points qui sont comptabilisés pour
+3
+Au terme des 2 ans les apprenties et apprentis obtiennent un nombre de points qui sont comptabilisés pour
 l'établissement de la note de la partie « entreprise » de l'attestation fédérale de formation professionnelle.
 Art. 19
 
 Evaluation du travail en pratique professionnelle intégrée pour les apprenties et apprentis
 employés de commerce (certificat fédéral de capacité – CFC)
-1 Les apprenties et apprentis effectuent leur pratique professionnelle dans le lieu de pratique professionnelle
+1
+Les apprenties et apprentis effectuent leur pratique professionnelle dans le lieu de pratique professionnelle
 durant les 2e et 3e années de leur formation, à raison de 2 jours par semaine.
-2 La pratique professionnelle donne lieu à un contrôle de compétences par année composé de plusieurs
+2
+La pratique professionnelle donne lieu à un contrôle de compétences par année composé de plusieurs
 évaluations.
 
 Chapitre III
@@ -243,17 +263,21 @@ Spécialisation et conditions de promotion
 
 Art. 20
 Spécialisation
-1 L'apprentie ou l'apprenti choisit un domaine en fin de 1 re année et une option en fin de 2e année.
-2 Le choix de domaine peut limiter le choix d'options.
+1
+L'apprentie ou l'apprenti choisit un domaine en fin de 1re année et une option en fin de 2e année.
+2
+Le choix de domaine peut limiter le choix d'options.
 Art. 21
 Coefficients
 Pour le calcul de la moyenne générale, des coefficients peuvent être attribués aux moyennes des diverses
 disciplines ou domaines de compétences. Ces coefficients sont définis par les dispositions internes du centre.
 Art. 22
 Bulletin
-1 Au moins deux fois par année, un bulletin renseigne l'apprentie ou l'apprenti et ses parents sur la qualité de
+1
+Au moins deux fois par année, un bulletin renseigne l'apprentie ou l'apprenti et ses parents sur la qualité de
 son travail.
-2 Le bulletin doit être signé par les parents de l’apprentie ou de l'apprenti mineur ou par l’apprentie ou l'apprenti
+2
+Le bulletin doit être signé par les parents de l’apprentie ou de l'apprenti mineur ou par l’apprentie ou l'apprenti
 majeur, et en voie duale par l'entreprise formatrice.
 Art. 23
 Conditions de promotion en année préparatoire
@@ -280,22 +304,25 @@ Art. 26
 Conditions de promotion en formation professionnelle initiale de gestionnaire du commerce
 de détail (certificat fédéral de capacité – CFC)
 De 1re en 2e année
-1 Est promu l’apprentie ou l'apprenti qui obtient les résultats suivants :
+1
+Est promu l’apprentie ou l'apprenti qui obtient les résultats suivants :
 a) une moyenne générale d'école égale ou supérieure à 4,0;
 b) au maximum 2 disciplines inférieures à 4,0.
 De 2e en 3e année
+2
+Est promu l'apprentie ou l'apprenti qui obtient les résultats suivants :
+a) une moyenne générale d'école égale ou supérieure à 4,0;
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-2 Est promu l'apprentie ou l'apprenti qui obtient les résultats suivants :
-
-a) une moyenne générale d'école égale ou supérieure à 4,0;
 b) au maximum 2 disciplines inférieures à 4,0.
 Inscription aux options en 2e et 3e années
-3 Peut accéder aux options l'apprentie ou l'apprenti qui, au terme de la 1 re année, obtient les résultats suivants :
+3
+Peut accéder aux options l'apprentie ou l'apprenti qui, au terme de la 1re année, obtient les résultats suivants :
 a) une moyenne générale d'école égale ou supérieure à 4,8;
 b) l'accord de l'entreprise formatrice.
-4 La poursuite des options n'est possible que si l'apprentie ou l'apprenti obtient une moyenne égale ou
+4
+La poursuite des options n'est possible que si l'apprentie ou l'apprenti obtient une moyenne égale ou
 supérieure à 4,8 dans chaque option et à chaque semestre.
 Art. 27
 
@@ -317,12 +344,14 @@ Art. 29
 
 Conditions de promotion en formation professionnelle initiale d'employée ou employé de
 commerce (certificat fédéral de capacité – CFC), voie plein temps
-1 Est promu au terme de la 1re année l’apprentie ou l'apprenti qui satisfait cumulativement aux conditions
+1
+Est promu au terme de la 1re année l’apprentie ou l'apprenti qui satisfait cumulativement aux conditions
 suivantes :
 a) une moyenne générale annuelle, arrondie à la première décimale, égale ou supérieure à 4,0;
 b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 1,5 point;
 c) au maximum 2 domaines inférieurs à 4,0.
-2 Est promu au terme de la 2e année l’apprentie ou l'apprenti qui satisfait cumulativement aux conditions
+2
+Est promu au terme de la 2e année l’apprentie ou l'apprenti qui satisfait cumulativement aux conditions
 suivantes :
 Pour la partie scolaire
 a) une moyenne générale annuelle, arrondie à la première décimale, égale ou supérieure à 4,0;
@@ -334,7 +363,7 @@ Art. 30
 
 Obtention du certificat semestriel en formation professionnelle initiale d'employée ou
 employé de commerce
-Un certificat est décerné à l’apprentie ou l'apprenti promu sans dérogation au terme de la 1 re et de la 2e année,
+Un certificat est décerné à l’apprentie ou l'apprenti promu sans dérogation au terme de la 1re et de la 2e année,
 qui obtient une moyenne générale annuelle supérieure ou égale à 5,0.
 Art. 31
 Conditions de promotion en maturité professionnelle
@@ -357,10 +386,10 @@ Certificat fédéral de capacité et attestation fédérale de formation profess
 La procédure de qualification et les conditions de réussite sont régies conformément à la loi fédérale sur la
 formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de formation propres à chaque
 métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-
 Art. 34
 
 Echec au certificat fédéral de capacité ou à l'attestation fédérale de formation
@@ -378,7 +407,8 @@ Art. 36
 Attestation de formations complémentaires à un titre du degré secondaire II
 Formation complémentaire menant à la filière bachelor of science HES-SO en informatique
 de gestion
-1 L'obtention de l'attestation cantonale de formation complémentaire menant à la filière bachelor of science
+1
+L'obtention de l'attestation cantonale de formation complémentaire menant à la filière bachelor of science
 HES-SO en informatique de gestion est subordonnée aux conditions suivantes :
 a) la moyenne générale est égale ou supérieure à 4,0;
 b) la somme des écarts négatifs pondérés par rapport à la note 4,0 ne comporte pas plus de 2,0 points;
@@ -386,7 +416,8 @@ c) aucune moyenne ne doit être inférieure à 2,5;
 d) la note du projet final est égale ou supérieure à 4,0.
 Formation complémentaire menant à la filière bachelor of science HES-SO en économie
 d'entreprise
-2 La formation complémentaire menant à la filière bachelor of science HES-SO en économie d'entreprise est
+2
+La formation complémentaire menant à la filière bachelor of science HES-SO en économie d'entreprise est
 réussie aux conditions suivantes :
 a) la moyenne générale est égale ou supérieure à 4,0;
 b) la somme des écarts négatifs pondérés par rapport à la note 4,0 ne comporte pas plus de 2,0 points;
@@ -419,30 +450,35 @@ Modalités d'inscription
 L'école publie chaque année les modalités d'inscription à la procédure d'admission.
 Art. 40
 Conditions d’admission
-1 Sont admissibles les candidates et candidats en possession d'un titre du degré secondaire II défini par les
+1
+Sont admissibles les candidates et candidats en possession d'un titre du degré secondaire II défini par les
 plans d'études cadre fédéraux, dont la liste est publiée chaque année par l'école.
-2 Les personnes qui préparent un titre du degré secondaire II peuvent être admises « sous réserve de l'obtention
+2
+Les personnes qui préparent un titre du degré secondaire II peuvent être admises « sous réserve de l'obtention
 du titre ».
-3 Dans le cas où le nombre de candidates et candidats admissibles dépasse le nombre de places disponibles,
+3
+Dans le cas où le nombre de candidates et candidats admissibles dépasse le nombre de places disponibles,
 la sélection se fait sur dossier, en tenant compte notamment des résultats obtenus au certificat fédéral de
 capacité.
 
 Chapitre III
-Art. 41
 
 Contenu de la formation, évaluation et conditions de promotion
 
+Art. 41
 Contenu de la formation
-
+1
+Un module se compose d'une ou de plusieurs unités de cours décrites dans le plan de formation et le plan
+d'études cantonal.
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-1 Un module se compose d'une ou de plusieurs unités de cours décrites dans le plan de formation et le plan
+2
 
-d'études cantonal.
-2 Une unité de cours est une séquence pédagogique théorique ou pratique dont la note est pondérée en fonction
+Une unité de cours est une séquence pédagogique théorique ou pratique dont la note est pondérée en fonction
 de son importance dans la formation.
-3 Le projet informatique en équipe porte sur la modélisation et la réalisation d'une application informatique. En
+3
+Le projet informatique en équipe porte sur la modélisation et la réalisation d'une application informatique. En
 principe, il est réalisé en groupe de 3 étudiantes ou étudiants.
 Art. 42
 Principes généraux
@@ -463,14 +499,18 @@ Est promu de 1re en 2e année l’étudiante ou l’étudiant qui a validé tous
 à l'article 44.
 Art. 46
 Répétition d'un ou de plusieurs modules de la formation
-1 Le ou les modules non acquis peuvent être répétés une fois.
-2 Sur préavis du conseil de classe, la direction peut autoriser les étudiantes ou étudiants à répéter une deuxième
+1
+Le ou les modules non acquis peuvent être répétés une fois.
+2
+Sur préavis du conseil de classe, la direction peut autoriser les étudiantes ou étudiants à répéter une deuxième
 fois un module, pour de justes motifs.
 Art. 47
 Dispense
-1 En cas de non-validation d'un module, une dispense peut être accordée aux étudiantes ou étudiants qui ont
+1
+En cas de non-validation d'un module, une dispense peut être accordée aux étudiantes ou étudiants qui ont
 obtenu une moyenne égale ou supérieure à 5,0 dans une unité de cours.
-2 Aucune dispense n'est accordée dans le cadre de modules interdisciplinaires.
+2
+Aucune dispense n'est accordée dans le cadre de modules interdisciplinaires.
 
 Chapitre IV
 
@@ -480,53 +520,54 @@ Art. 48
 Admission à la procédure de qualification finale
 Pour être admis à la procédure de qualification finale, les étudiantes ou étudiants doivent avoir validé tous les
 modules de 2e année.
-Art. 49
+Art. 49(3)
 
 Déroulement de la procédure de qualification
 Examens finaux
-1 Les examens finaux portent sur tous les modules théoriques et pratiques de 2 e année et se déroulent avant
-le travail de diplôme.
-2 La moyenne finale de l'unité de cours est composée pour 50% de la moyenne annuelle et pour 50% de la
-moyenne de l'examen final.
+1
+Les examens finaux portent sur tous les modules théoriques et pratiques de 2e année et leur réussite est une
+condition préalable à la soutenance orale du travail de diplôme.
 Travail de diplôme
-3 Le travail de diplôme est composé :
-a) d’un stage, à plein temps, de 9 semaines, en entreprise permettant aux étudiantes ou étudiants de mettre
-en œuvre, dans un milieu professionnel, les connaissances acquises pendant leurs études;
-b) d’un travail de diplôme reflétant les recherches effectuées pour la réalisation du stage et la mise en
-perspective du stage;
-c) d’une soutenance orale.
-4 L'école définit les objectifs et les exigences du stage.
-5 Le travail de diplôme est évalué de la manière suivante :
-a) par la maîtresse ou le maître de stage, pour la partie stage, qui attribue une note dite « note de
-l'entreprise »;
-b) par une évaluation du rapport de stage, selon les directives énoncées dans le « Guide du travail de
-diplôme »;
+2
+Le travail de diplôme peut être un travail de recherche ou le développement d'une application qui doit être utile
+à sa mandante ou son mandant.
+3
+Le travail de diplôme fait l'objet :
+a) d'un document écrit complété, le cas échéant, par l'application développée;
+b) d'une soutenance orale.
+4
+Le travail de diplôme est évalué de la manière suivante :
+a) par une évaluation du document écrit, et de l’application le cas échéant, selon les directives énoncées
+dans le « Guide du travail de diplôme »;
+b) par un jury composé d'au moins une enseignante ou un enseignant de l'école et d'une professionnelle ou
+d'un professionnel, lors d'une soutenance orale. Un membre de la direction de l'école fait partie de droit de
+ce jury.
+5
+La note finale est la moyenne pondérée de :
+a) la note du travail écrit et, le cas échéant, de l'application développée (⅓);
+b) la note de la soutenance orale (⅔).
+6
+Le travail de diplôme est réussi si l'étudiante ou l'étudiant obtient une moyenne de travail de diplôme de 4,0
+et aucune note inférieure à 3,0.
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-c) par un jury, composé d'au moins une enseignante ou un enseignant de l'école et d'une professionnelle ou
-d'un professionnel, lors d'une soutenance orale. Un membre de la direction de l'école fait partie de droit de
-ce jury.
-6 La note finale est la moyenne pondérée de :
-a) la note de l'entreprise (25%);
-b) la note du rapport de stage (25%);
-c) la moyenne arithmétique simple des notes attribuées par chaque membre du jury lors de la soutenance
-orale (50%).
-7 Le travail de diplôme est réussi si les étudiantes ou étudiants obtiennent une moyenne de travail de diplôme
-de 4,0 et aucune note inférieure à 3,0.
 Art. 50
 Réussite de la procédure de qualification
-La procédure de qualification est réussie si les étudiantes ou étudiants ont :
+La procédure de qualification est réussie si l'étudiante ou l'étudiant a :(3)
 a) réussi les 2 années de formation;
-b) réussi le travail de diplôme, composé d'un stage, d'un rapport de stage et d'une soutenance orale,
-conformément à l'article 49;
+b) réussi le travail de diplôme, composé d'un travail écrit et, le cas échéant, du développement d'une
+application, conformément à l'article 49;(3)
 c) obtenu un niveau B1 certifié en anglais.
-Art. 51
-Echec à la procédure de qualification
-1 Les examens finaux peuvent être répétés une fois lors de la session d'examens suivante.
-2 En cas d'échec au travail de diplôme, il incombe aux étudiantes ou étudiants de trouver une entreprise qui
-leur permette de refaire le stage et le travail de diplôme.
-3 Dans tous les cas, l'obtention du diplôme doit intervenir dans un délai de 24 mois suivant l'échec.
+Art. 51(3) Echec à la procédure de qualification
+1
+Les examens finaux peuvent être répétés deux fois, au plus tôt lors de la session d'examens suivante.
+2
+En cas d'échec au travail de diplôme, le travail peut être répété deux fois, au plus tôt après la session
+d'examens suivante.
+3
+Dans tous les cas, l'obtention du diplôme doit intervenir dans un délai de 24 mois suivant l'échec aux examens
+finaux.
 
 Titre IV
 
@@ -544,9 +585,11 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 21 août 2023.
 Art. 55
 Dispositions transitoires
-1 Les personnes en formation ayant commencé leur formation avant la rentrée scolaire 2023 restent soumises
+1
+Les personnes en formation ayant commencé leur formation avant la rentrée scolaire 2023 restent soumises
 aux normes de promotion en vigueur lors de leur entrée en formation.
-2 Font exception à ce principe les personnes en formation redoublant la 1 re année durant l'année scolaire 20232024.
+2
+Font exception à ce principe les personnes en formation redoublant la 1re année durant l'année scolaire 20232024.
 
 RSG
 
@@ -558,6 +601,7 @@ Modifications :
 1. n.t. : 23/b
 2. n.t. : rectification selon 7C/1, B 2 05
 (13/m)
+3. n.t. : 49, 50 phr. 1, 50/b, 51
 
 Date
 d'adoption
@@ -574,5 +618,9 @@ vigueur
 
 29.05.2024
 27.08.2024
+
+15.01.2025
+
+22.01.2025
 
 Source SILGENEVE PUBLIC, 8
