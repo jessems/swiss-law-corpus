@@ -3,711 +3,605 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/247033/fr"
+version: "2025-01-22"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_m1_05p01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
+**Dernières modifications au 22 janvier 2025**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 18 février 2019
-
-Règlement d’application de la loi
-sur les améliorations foncières
-(RAmF)
-
-M 1 05.01
+Règlement d’application de la loi sur les améliorations foncières<br>(RAmF)
 
 du 31 mai 1989
+
 (Entrée en vigueur : 15 juin 1989)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
+
 arrête :
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 Autorités compétentes
 
-Art. 1
-Autorités compétentes
-1 Le département du territoire(14) (ci-après : département) est chargé de l’application de la loi sur les améliorations
-foncières (ci-après : la loi) et du présent règlement (ci-après : règlement).(2)
-Autorité de surveillance
-2 Il a qualité d’autorité de surveillance.
-Office cantonal de l’agriculture et de la nature(15)
-3 Il délègue cette autorité à l’office cantonal de l'agriculture et de la nature (15) (ci-après : l’office cantonal(15)).
-Directives
-4 L’office cantonal(15) édicte les directives et les normes nécessaires destinées à assurer le bon fonctionnement
-des opérations.
-Art. 2
-Contrôle
-1 L’office cantonal(15) contrôle tous les travaux d’améliorations foncières ainsi que leurs incidences financières.
-Coordination
-2 Il assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus
-particulièrement l'office du registre foncier(14) et la direction de l'information du territoire(14).
-3 Il coordonne, dans la mesure du possible, les travaux effectués par les administrations et les services publics
-qui sont en relation avec les travaux d’améliorations foncières.
-Art. 3
-Information
-1 L’office cantonal(15) doit être informé de tous les travaux d’améliorations foncières effectués en zone agricole,
-qu’ils soient ou non subventionnés.
-2 Il doit également être informé de tous les travaux d’assainissement effectués dans le canton qui ont un impact
-sur la zone agricole.
-Art. 4
-Nouvelle mensuration
-La nouvelle mensuration de tout ou partie d’une commune doit être soumise à la consultation de l’office
-cantonal(15).
-Art. 5
-Projets de morcellement
-Les projets de morcellement d’un terrain agricole sont soumis à l’office cantonal(15).
-Art. 6
+<sup>1</sup> Le département du territoire[^1] (ci-après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi) et du présent règlement (ci-après : règlement).[^2]
 
-Entreprise
-particulière
-1 Une entreprise d’améliorations foncières est réputée particulière lorsque le projet de travaux émane de
-personnes privées et ne sert que leur intérêt propre. Le projet ne doit pas nuire à la réalisation ultérieure d’un
-plan d’ensemble.
-collective
-Source SILGENEVE PUBLIC, 1
+*Autorité de surveillance*
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-2 Une
+<sup>2</sup> Il a qualité d’autorité de surveillance.
 
-entreprise d'améliorations foncières est réputée collective lorsque le projet de travaux émane d'un
-syndicat, d'une ou de plusieurs communes ou d'une autre entité servant des intérêts généraux. (11)
-Art. 7
-Exécution des travaux
-Les travaux doivent être exécutés conformément au projet qui a été approuvé par l’office cantonal (15).
-Art. 8
-Modifications
-1 Les plans et devis qui ont été approuvés ne peuvent être modifiés que si des circonstances exceptionnelles
-l’exigent.
-2 Les modifications de plans avec leurs incidences financières doivent être approuvées par l’office cantonal (15).
+*Office cantonal de l’agriculture et de la nature[^3]*
 
-Chapitre II
+<sup>3</sup> Il délègue cette autorité à l’office cantonal de l'agriculture et de la nature[^3] (ci-après : l’office cantonal[^3]).
 
-Subventions
+*Directives*
 
-Art. 9
-Taux des subventions cantonales
-1 Les taux maximums des subventions cantonales sont les suivants :
-a) 20% du coût total des travaux s’ils sont effectués par une entreprise particulière;
-b) 30% du coût total des travaux effectués par une commune;
-c) 35% du coût total des travaux effectués par un syndicat d’améliorations foncières;
-d) 40% du coût total des travaux effectués par un syndicat de remaniement parcellaire;
-e) 30% des frais d’entretien des ouvrages collectifs d’améliorations foncières;
-f) 40% du coût total des travaux effectués par une autre entité, telle que notamment la Fondation pour les
-zones agricoles spéciales.(11)
-2 Seuls les travaux approuvés par l’office cantonal(15) sont subventionnés.
-Art. 10
-Décision
-1 Le Conseil d’Etat décide du taux de subventionnement des syndicats.
-2 Dans les autres cas, l’office cantonal(15) décide du taux de subventionnement.
-Art. 11
-Travaux de génie civil
-1 Dans les projets de génie civil, l’office cantonal (15) détermine la part de ceux-ci qui constitue des améliorations
-foncières et qui peut être mise au bénéfice d’une subvention.
-2 Cette subvention peut être forfaitaire.
-Art. 12
-Suppression des subventions
+<sup>4</sup> L’office cantonal[^3] édicte les directives et les normes nécessaires destinées à assurer le bon fonctionnement des opérations.
+
+###### Art. 2 Contrôle
+
+<sup>1</sup> L’office cantonal[^3] contrôle tous les travaux d’améliorations foncières ainsi que leurs incidences financières.
+
+*Coordination*
+
+<sup>2</sup> Il assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement l'office du registre foncier[^1] et la direction de l'information du territoire[^1].
+
+<sup>3</sup> Il coordonne, dans la mesure du possible, les travaux effectués par les administrations et les services publics qui sont en relation avec les travaux d’améliorations foncières.
+
+###### Art. 3 Information
+
+<sup>1</sup> L’office cantonal[^3] doit être informé de tous les travaux d’améliorations foncières effectués en zone agricole, qu’ils soient ou non subventionnés.
+
+<sup>2</sup> Il doit également être informé de tous les travaux d’assainissement effectués dans le canton qui ont un impact sur la zone agricole.
+
+###### Art. 4 Nouvelle mensuration
+
+La nouvelle mensuration de tout ou partie d’une commune doit être soumise à la consultation de l’office cantonal[^3].
+
+###### Art. 5 Projets de morcellement
+
+Les projets de morcellement d’un terrain agricole sont soumis à l’office cantonal[^3].
+
+###### Art. 6 Entreprise
+
+*particulière*
+
+<sup>1</sup> Une entreprise d’améliorations foncières est réputée particulière lorsque le projet de travaux émane de personnes privées et ne sert que leur intérêt propre. Le projet ne doit pas nuire à la réalisation ultérieure d’un plan d’ensemble.
+
+*collective*
+
+<sup>2</sup> Une entreprise d'améliorations foncières est réputée collective lorsque le projet de travaux émane d'un syndicat, d'une ou de plusieurs communes ou d'une autre entité servant des intérêts généraux.[^4]
+
+###### Art. 7 Exécution des travaux
+
+Les travaux doivent être exécutés conformément au projet qui a été approuvé par l’office cantonal[^3].
+
+###### Art. 8 Modifications
+
+<sup>1</sup> Les plans et devis qui ont été approuvés ne peuvent être modifiés que si des circonstances exceptionnelles l’exigent.
+
+<sup>2</sup> Les modifications de plans avec leurs incidences financières doivent être approuvées par l’office cantonal[^3].
+
+# Chapitre II Subventions
+
+###### Art. 9 Taux des subventions cantonales
+
+<sup>1</sup> Les taux maximums des subventions cantonales sont les suivants :
+
+- a) 20% du coût total des travaux s’ils sont effectués par une entreprise particulière;
+- b) 30% du coût total des travaux effectués par une commune;
+- c) 35% du coût total des travaux effectués par un syndicat d’améliorations foncières;
+- d) 40% du coût total des travaux effectués par un syndicat de remaniement parcellaire;
+- e) 30% des frais d’entretien des ouvrages collectifs d’améliorations foncières;
+- f) 40% du coût total des travaux effectués par une autre entité, telle que notamment un groupement composé majoritairement d’agricultrices et agriculteurs et/ou de communes.[^5]
+
+<sup>2</sup> Seuls les travaux approuvés par l’office cantonal[^3] sont subventionnés.
+
+###### Art. 10 Décision
+
+<sup>1</sup> Le Conseil d’Etat décide du taux de subventionnement des syndicats.
+
+<sup>2</sup> Dans les autres cas, l’office cantonal[^3] décide du taux de subventionnement.
+
+###### Art. 11 Travaux de génie civil
+
+<sup>1</sup> Dans les projets de génie civil, l’office cantonal[^3] détermine la part de ceux-ci qui constitue des améliorations foncières et qui peut être mise au bénéfice d’une subvention.
+
+<sup>2</sup> Cette subvention peut être forfaitaire.
+
+###### Art. 12 Suppression des subventions
+
 Les travaux effectués sans autorisation préalable entraînent la suppression du droit aux subventions.
-Art. 13
-Pièces justificatives
-1 Les subventions sont versées sur présentation de pièces justificatives.
-2 Les factures concernant les travaux doivent être visées par le technicien et acquittées par le maître d’oeuvre.
-3 L’office cantonal(15) peut exiger en tout temps que les entreprises présentent des décomptes intermédiaires.
-Art. 14
-Limite budgétaire
-1 Les subventions sont payées selon les possibilités budgétaires.
-2 Les entreprises ne peuvent se prévaloir envers leurs créanciers d’éventuels retards apportés de ce fait dans
-les versements.
-Art. 15
-Remboursement
-Les modalités de remboursement des subventions cantonales et fédérales, prévues par la loi, sont fixées par
-le droit fédéral.
 
-Chapitre III
+###### Art. 13 Pièces justificatives
 
-Travaux
+<sup>1</sup> Les subventions sont versées sur présentation de pièces justificatives.
 
-Art. 16
+<sup>2</sup> Les factures concernant les travaux doivent être visées par le technicien et acquittées par le maître d’oeuvre.
 
-Surveillance
-de l’Etat
-1 L’office cantonal(15) s’assure que les travaux sont effectués conformément aux plans et aux devis sur la base
-desquels les subventions ont été allouées.
-du syndicat
-2 Le syndicat surveille les travaux en tant que maître de l’ouvrage.
-Source SILGENEVE PUBLIC, 2
+<sup>3</sup> L’office cantonal[^3] peut exiger en tout temps que les entreprises présentent des décomptes intermédiaires.
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-Art. 17
-Travaux sur des ouvrages
-Toutes fouilles ou autres travaux sur des ouvrages d’améliorations foncières effectués par un particulier ou une
-commune doivent être préalablement soumis à l’office cantonal(15).
-Art. 18
-Raccordement
-1 Tout propriétaire désirant raccorder des drains ou collecteurs à un drainage déjà existant doit en aviser
-préalablement l’office cantonal(15) qui décide, s’il y a lieu, des mesures à prendre.
-2 Le raccordement des eaux usées dans les collecteurs et canalisations de drainage est interdit.
+###### Art. 14 Limite budgétaire
 
-Chapitre IV
+<sup>1</sup> Les subventions sont payées selon les possibilités budgétaires.
 
-Etude préliminaire
+<sup>2</sup> Les entreprises ne peuvent se prévaloir envers leurs créanciers d’éventuels retards apportés de ce fait dans les versements.
 
-Art. 19
-Décision de l’office cantonal(15)
-L’office cantonal(15) décide de l’opportunité d’effectuer une étude préliminaire.
-Art. 20
-Consultation
-Dans le cadre de cette étude l’office cantonal(15) consulte, s’il l’estime opportun :
-a) les services publics qu’il considère comme ayant un intérêt au projet;
-b) les autorités exécutives des communes concernées par l’étude;
-c) l'Office fédéral de l'agriculture.(6)
-Art. 21
-Choix du technicien
-L’office cantonal(15) désigne comme technicien chargé de l’étude, un ingénieur en génie rural et géomètre ou
-tout autre ingénieur compétent en la matière.
-Art. 22
-Requête à l'office du registre foncier(14)
-L’office cantonal(15) est seul compétent pour demander à l'office du registre foncier (14) la mise à disposition, à titre
-gratuit, et en fonction du périmètre provisoire, des documents suivants :(10)
-a) la liste des parcelles et leur surface;
-b) la liste des propriétaires et leur adresse;
-c) les plans cadastraux.
+###### Art. 15 Remboursement
 
-Chapitre V
+Les modalités de remboursement des subventions cantonales et fédérales, prévues par la loi, sont fixées par le droit fédéral.
 
-Constitution du syndicat
+# Chapitre III Travaux
 
-Section 1
+###### Art. 16 Surveillance
 
-Dispositions générales
+*de l’Etat*
 
-Art. 23
+<sup>1</sup> L’office cantonal[^3] s’assure que les travaux sont effectués conformément aux plans et aux devis sur la base desquels les subventions ont été allouées.
 
-Assemblée constitutive
-Convocation des propriétaires
-1 Les propriétaires convoqués par lettre recommandée en vue de la constitution d’un syndicat sont :
-a) les propriétaires en nom;
-b) les copropriétaires;
-c) les propriétaires en main commune;
-d) les personnes morales.
-2 La convocation doit être expédiée au moins 30 jours à l’avance.
-3 L’ordre du jour est précisé.
-Art. 24
-Contrôle des pouvoirs
-1 L’office cantonal(15) assume le contrôle des pouvoirs pour la constitution du syndicat.
-2 Ces pouvoirs, sous réserve des mutations ultérieures de droits réels, valent pour les autres assemblées
-générales.
-Art. 25
+*du syndicat*
 
-Procès-verbal
-Présidence
-1 Tant que l’assemblée n’a pas constitué ses organes, la présidence de l’assemblée est confiée à un
-représentant de l’office cantonal(15).
-2 L’office cantonal(15) tient le procès-verbal.
-Art. 26
-Statuts
-L’office cantonal(15) met à la disposition du syndicat en constitution des statuts types.
-Art. 27
+<sup>2</sup> Le syndicat surveille les travaux en tant que maître de l’ouvrage.
 
-Mention « améliorations foncières »
-Source SILGENEVE PUBLIC, 3
+###### Art. 17 Travaux sur des ouvrages
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-1 Le
+Toutes fouilles ou autres travaux sur des ouvrages d’améliorations foncières effectués par un particulier ou une commune doivent être préalablement soumis à l’office cantonal[^3].
 
-comité, dès la constitution du syndicat, requiert, dans le plus bref délai, l’inscription d’une mention
-« améliorations foncières » au registre foncier. Il est chargé de requérir toutes les autres modifications en cours
-de procédure.
-2 Cette mention indique l’ensemble des restrictions du droit de propriété énumérées à l’article 35, alinéa 3, de
-la loi.
-3 L’office du registre foncier (15) confirme à l’office cantonal(15) l’inscription et les modifications des mentions
-requises.
+###### Art. 18 Raccordement
 
-Section 2
+<sup>1</sup> Tout propriétaire désirant raccorder des drains ou collecteurs à un drainage déjà existant doit en aviser préalablement l’office cantonal[^3] qui décide, s’il y a lieu, des mesures à prendre.
 
-Constitution obligatoire
+<sup>2</sup> Le raccordement des eaux usées dans les collecteurs et canalisations de drainage est interdit.
 
-Art. 28
-Rôle de l’office cantonal(15)
-1 Lors d’une constitution obligatoire, l’office cantonal (15) assume toutes les tâches nécessaires pour permettre la
-constitution d’un syndicat.
-2 Après sa constitution et en cas de défaillance de ses organes, il les supplée pour assurer le fonctionnement
-du syndicat conformément à ses buts.
+# Chapitre IV Etude préliminaire
 
-Chapitre VI
+###### Art. 19 Décision de l’office cantonal[^3]
 
-Organisation du syndicat
+L’office cantonal[^3] décide de l’opportunité d’effectuer une étude préliminaire.
 
-Section 1
+###### Art. 20 Consultation
 
-Assemblée générale
+Dans le cadre de cette étude l’office cantonal[^3] consulte, s’il l’estime opportun :
 
-Art. 29
-Convocation
-1 Le président du syndicat doit convoquer une assemblée générale une fois par année au moins.
-2 La convocation doit être expédiée au minimum 10 jours à l’avance.
-3 Si des circonstances exceptionnelles l’exigent, elle peut être convoquée, par écrit, par le président en
-assemblée générale extraordinaire dans un délai minimum de 5 jours à la demande :
-a) du comité;
-b) de l’autorité de surveillance;
-c) de 10 membres au moins, sur demande écrite motivée.
-4 La convocation indique l’ordre du jour.
-Art. 30
-Information
-1 Le président du syndicat doit adresser la convocation à l’office cantonal (15) et aux communes concernées.
-2 L’office cantonal(15) est représenté. Il a le droit d’intervenir et de faire des propositions. Il n’a pas le droit de
-vote.
-3 Le technicien du syndicat est également informé et assiste à la séance.
-Art. 31
-Délibération
-1 L’assemblée délibère et statue valablement quel que soit le nombre des propriétaires présents.
-2 Elle ne traite que les objets inscrits à l’ordre du jour.
-3 Lorsqu’un cinquième des membres présents le demande, le vote peut avoir lieu au bulletin secret.
-Art. 32
-Procès-verbal
-1 Un procès-verbal est rédigé par le secrétaire lors de chaque assemblée.
-2 Il est lu et approuvé à l’assemblée suivante.
+- a) les services publics qu’il considère comme ayant un intérêt au projet;
+- b) les autorités exécutives des communes concernées par l’étude;
+- c) l'Office fédéral de l'agriculture.[^6]
 
-Section 2
+###### Art. 21 Choix du technicien
 
-Comité
+L’office cantonal[^3] désigne comme technicien chargé de l’étude, un ingénieur en génie rural et géomètre ou tout autre ingénieur compétent en la matière.
 
-Art. 33
-Président
+###### Art. 22 Requête à l'office du registre foncier[^1]
+
+L’office cantonal[^3] est seul compétent pour demander à l'office du registre foncier[^1] la mise à disposition, à titre gratuit, et en fonction du périmètre provisoire, des documents suivants :[^7]
+
+- a) la liste des parcelles et leur surface;
+- b) la liste des propriétaires et leur adresse;
+- c) les plans cadastraux.
+
+# Chapitre V Constitution du syndicat
+
+## Section 1 Dispositions générales
+
+###### Art. 23 Assemblée constitutive
+
+*Convocation des propriétaires*
+
+<sup>1</sup> Les propriétaires convoqués par lettre recommandée en vue de la constitution d’un syndicat sont :
+
+- a) les propriétaires en nom;
+- b) les copropriétaires;
+- c) les propriétaires en main commune;
+- d) les personnes morales.
+
+<sup>2</sup> La convocation doit être expédiée au moins 30 jours à l’avance.
+
+<sup>3</sup> L’ordre du jour est précisé.
+
+###### Art. 24 Contrôle des pouvoirs
+
+<sup>1</sup> L’office cantonal[^3] assume le contrôle des pouvoirs pour la constitution du syndicat.
+
+<sup>2</sup> Ces pouvoirs, sous réserve des mutations ultérieures de droits réels, valent pour les autres assemblées générales.
+
+###### Art. 25 Procès-verbal
+
+*Présidence*
+
+<sup>1</sup> Tant que l’assemblée n’a pas constitué ses organes, la présidence de l’assemblée est confiée à un représentant de l’office cantonal[^3].
+
+<sup>2</sup> L’office cantonal[^3] tient le procès-verbal.
+
+###### Art. 26 Statuts
+
+L’office cantonal[^3] met à la disposition du syndicat en constitution des statuts types.
+
+###### Art. 27 Mention « améliorations foncières »
+
+<sup>1</sup> Le comité, dès la constitution du syndicat, requiert, dans le plus bref délai, l’inscription d’une mention « améliorations foncières » au registre foncier. Il est chargé de requérir toutes les autres modifications en cours de procédure.
+
+<sup>2</sup> Cette mention indique l’ensemble des restrictions du droit de propriété énumérées à l’article 35, alinéa 3, de la loi.
+
+<sup>3</sup> L’office du registre foncier[^3] confirme à l’office cantonal[^3] l’inscription et les modifications des mentions requises.
+
+## Section 2 Constitution obligatoire
+
+###### Art. 28 Rôle de l’office cantonal[^3]
+
+<sup>1</sup> Lors d’une constitution obligatoire, l’office cantonal[^3] assume toutes les tâches nécessaires pour permettre la constitution d’un syndicat.
+
+<sup>2</sup> Après sa constitution et en cas de défaillance de ses organes, il les supplée pour assurer le fonctionnement du syndicat conformément à ses buts.
+
+# Chapitre VI Organisation du syndicat
+
+## Section 1 Assemblée générale
+
+###### Art. 29 Convocation
+
+<sup>1</sup> Le président du syndicat doit convoquer une assemblée générale une fois par année au moins.
+
+<sup>2</sup> La convocation doit être expédiée au minimum 10 jours à l’avance.
+
+<sup>3</sup> Si des circonstances exceptionnelles l’exigent, elle peut être convoquée, par écrit, par le président en assemblée générale extraordinaire dans un délai minimum de 5 jours à la demande :
+
+- a) du comité;
+- b) de l’autorité de surveillance;
+- c) de 10 membres au moins, sur demande écrite motivée.
+
+<sup>4</sup> La convocation indique l’ordre du jour.
+
+###### Art. 30 Information
+
+<sup>1</sup> Le président du syndicat doit adresser la convocation à l’office cantonal[^3] et aux communes concernées.
+
+<sup>2</sup> L’office cantonal[^3] est représenté. Il a le droit d’intervenir et de faire des propositions. Il n’a pas le droit de vote.
+
+<sup>3</sup> Le technicien du syndicat est également informé et assiste à la séance.
+
+###### Art. 31 Délibération
+
+<sup>1</sup> L’assemblée délibère et statue valablement quel que soit le nombre des propriétaires présents.
+
+<sup>2</sup> Elle ne traite que les objets inscrits à l’ordre du jour.
+
+<sup>3</sup> Lorsqu’un cinquième des membres présents le demande, le vote peut avoir lieu au bulletin secret.
+
+###### Art. 32 Procès-verbal
+
+<sup>1</sup> Un procès-verbal est rédigé par le secrétaire lors de chaque assemblée.
+
+<sup>2</sup> Il est lu et approuvé à l’assemblée suivante.
+
+## Section 2 Comité
+
+###### Art. 33 Président
+
 Sauf disposition contraire des statuts, le président du syndicat préside également le comité.
-Art. 34
-Compétences
-1 Le comité assume toutes les tâches conformément au but du syndicat et propres à garantir son
-fonctionnement pour autant qu’elles ne soient pas expressément confiées à un autre organe.
-2 Il fixe les rétributions des membres des organes du syndicat.
-Art. 35
 
-Dispositions statutaires
-Comité
+###### Art. 34 Compétences
+
+<sup>1</sup> Le comité assume toutes les tâches conformément au but du syndicat et propres à garantir son fonctionnement pour autant qu’elles ne soient pas expressément confiées à un autre organe.
+
+<sup>2</sup> Il fixe les rétributions des membres des organes du syndicat.
+
+###### Art. 35 Dispositions statutaires
+
+*Comité*
+
 Les statuts fixent :
-a) le nombre des membres du comité;
-b) son organisation;
-Source SILGENEVE PUBLIC, 4
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-c) ses compétences;
-d) son mode de représentation.
+- a) le nombre des membres du comité;
+- b) son organisation;
+- c) ses compétences;
+- d) son mode de représentation.
 
-Section 3
+## Section 3 Commission de classification
 
-Commission de classification
+###### Art. 36 Election
 
-Art. 36
-Election
 La commission de classification est élue lors de l’assemblée générale constitutive.
-Art. 37
-Première convocation
-1 Le président du syndicat convoque les membres de la commission au plus tard dans les 15 jours qui suivent
-l’assemblée générale qui les a nommés.
-2 La commission nomme son président, lors de cette première séance.
-Art. 38
-Organisation
-1 La commission s’organise elle-même.
-2 Elle élit son domicile.
-3 Elle siège valablement lorsque la majorité des membres sont présents et prend ses décisions à la majorité
-simple.
-4 Elle est convoquée par son président qui fixe la date, l’heure et le lieu de la séance.
-Art. 39
-Récusation
-1 L’article 15A de la loi sur la procédure administrative, du 12 septembre 1985(7), est applicable en matière de
-récusation.
-2 La récusation se fait, par écrit ou oralement, auprès du président de la commission, dans les huit jours dès la
-date où la partie a eu connaissance d’un cas de récusation.
-Art. 40
-Nouvelle convocation(8)
-Si, en raison des récusations, d’autres empêchements ou de vacance, le quorum ne peut être atteint et que
-l’assemblée générale n’a pas nommé de membres suppléants, le président de la commission avise le président
-du syndicat pour qu’il convoque une assemblée générale aux fins de compléter le nombre des membres de la
-commission.
-Art. 41
-Compétences
+
+###### Art. 37 Première convocation
+
+<sup>1</sup> Le président du syndicat convoque les membres de la commission au plus tard dans les 15 jours qui suivent l’assemblée générale qui les a nommés.
+
+<sup>2</sup> La commission nomme son président, lors de cette première séance.
+
+###### Art. 38 Organisation
+
+<sup>1</sup> La commission s’organise elle-même.
+
+<sup>2</sup> Elle élit son domicile.
+
+<sup>3</sup> Elle siège valablement lorsque la majorité des membres sont présents et prend ses décisions à la majorité simple.
+
+<sup>4</sup> Elle est convoquée par son président qui fixe la date, l’heure et le lieu de la séance.
+
+###### Art. 39 Récusation
+
+<sup>1</sup> L’article 15A de la loi sur la procédure administrative, du 12 septembre 1985[^8], est applicable en matière de récusation.
+
+<sup>2</sup> La récusation se fait, par écrit ou oralement, auprès du président de la commission, dans les huit jours dès la date où la partie a eu connaissance d’un cas de récusation.
+
+###### Art. 40 Nouvelle convocation[^9]
+
+Si, en raison des récusations, d’autres empêchements ou de vacance, le quorum ne peut être atteint et que l’assemblée générale n’a pas nommé de membres suppléants, le président de la commission avise le président du syndicat pour qu’il convoque une assemblée générale aux fins de compléter le nombre des membres de la commission.
+
+###### Art. 41 Compétences
+
 La commission de classification exerce les compétences suivantes :
-a) elle fonctionne comme organe de réclamation conformément aux articles 94, 95 et 96 de la loi;
-b) elle statue sur les autorisations préalables de bâtir, de transformer, de démolir ou de modifier l’état des
-droits réels inscrits au registre foncier, au sens de l’article 52;
-c) elle estime tous les terrains compris dans le périmètre;
-d) après avoir entendu les vœux des propriétaires, elle établit à l’attention du comité, avec l’assistance du
-technicien, un projet du nouvel état de propriété;
-e) elle estime les valeurs passagères;
-f) elle fixe l'alignement des ceps, après consultation des organes prévus par la loi sur la viticulture, du 17
-mars 2000;(6)
-g) elle détermine une clé de répartition des frais selon les critères précisés dans le règlement et fixe la
-contribution de chaque propriétaire;
-h) elle assiste le comité, sur la demande de celui-ci, pour garantir le bon déroulement du syndicat;
-i) elle propose au comité la date de mise en culture.
-Art. 42
-Assistance juridique
-1 La commission de classification peut, si elle l’estime nécessaire, demander au département qu’il désigne un
-juriste pour l’assister dans son travail en tant qu’autorité compétente, lors de réclamations.
-2 Le juriste désigné peut rédiger les décisions prises par la commission. Celles-ci sont signées par le président.
 
-Section 4
+- a) elle fonctionne comme organe de réclamation conformément aux articles 94, 95 et 96 de la loi;
+- b) elle statue sur les autorisations préalables de bâtir, de transformer, de démolir ou de modifier l’état des droits réels inscrits au registre foncier, au sens de l’article 52;
+- c) elle estime tous les terrains compris dans le périmètre;
+- d) après avoir entendu les vœux des propriétaires, elle établit à l’attention du comité, avec l’assistance du technicien, un projet du nouvel état de propriété;
+- e) elle estime les valeurs passagères;
+- f) elle fixe l'alignement des ceps, après consultation des organes prévus par la loi sur la viticulture, du 17 mars 2000;[^6]
+- g) elle détermine une clé de répartition des frais selon les critères précisés dans le règlement et fixe la contribution de chaque propriétaire;
+- h) elle assiste le comité, sur la demande de celui-ci, pour garantir le bon déroulement du syndicat;
+- i) elle propose au comité la date de mise en culture.
 
-Technicien du syndicat
+###### Art. 42 Assistance juridique
 
-Art. 43
-Contrat
-Le ou les contrats signés entre le ou les techniciens et le syndicat ne sont valables qu’après avoir été approuvés
-par l’office cantonal(15).
-Art. 44
-Rapports périodiques
+<sup>1</sup> La commission de classification peut, si elle l’estime nécessaire, demander au département qu’il désigne un juriste pour l’assister dans son travail en tant qu’autorité compétente, lors de réclamations.
+
+<sup>2</sup> Le juriste désigné peut rédiger les décisions prises par la commission. Celles-ci sont signées par le président.
+
+## Section 4 Technicien du syndicat
+
+###### Art. 43 Contrat
+
+Le ou les contrats signés entre le ou les techniciens et le syndicat ne sont valables qu’après avoir été approuvés par l’office cantonal[^3].
+
+###### Art. 44 Rapports périodiques
+
 Le technicien rend périodiquement compte au comité du déroulement des travaux.
-Source SILGENEVE PUBLIC, 5
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
+###### Art. 45 Opérations géométriques
 
-Art. 45
-Opérations géométriques
-Les opérations géométriques, lors de remaniements parcellaires, doivent être effectuées par un ingénieurgéomètre conformément aux directives établies par la direction de l'information du territoire (14) de manière à
-pouvoir être utilisées pour la mensuration cadastrale.
+Les opérations géométriques, lors de remaniements parcellaires, doivent être effectuées par un ingénieur-géomètre conformément aux directives établies par la direction de l'information du territoire[^1] de manière à pouvoir être utilisées pour la mensuration cadastrale.
 
-Chapitre VII
+# Chapitre VII Remaniement parcellaire
 
-Remaniement parcellaire
+## Section 1 Enquêtes publiques
 
-Section 1
+###### Art. 46 Organisation
 
-Enquêtes publiques
+L’office cantonal[^3] coordonne la consultation des services de l’Etat.
 
-Art. 46
-Organisation
-L’office cantonal(15) coordonne la consultation des services de l’Etat.
-Art. 47
-Information aux communes
-1 Après l’adoption par le Conseil d’Etat d’un périmètre de remaniement parcellaire, les communes et les services
-concernés reçoivent le plan du périmètre définitif.
-2 L’autorité communale doit indiquer dans son préavis lors d’une requête en autorisation de construire que
-l’immeuble considéré est situé dans un périmètre de remaniement parcellaire et qu’il est, par conséquent,
-soumis aux restrictions du droit de disposer de l’article 52 de la loi.
-Art. 48
-Consultation
-Avant de soumettre le projet général des travaux (ci-après : projet) à l’approbation du Conseil d’Etat et
-préalablement à la mise à l’enquête publique, l’office cantonal(15) met en consultation le projet :
-a) auprès des services publics appelés à donner leur préavis ou à délivrer une autorisation, en vertu des
-dispositions fédérales ou cantonales;
-b) auprès des autorités exécutives des communes concernées par le projet.
-Art. 49
-Prise de position préalable
-1 Dans les 30 jours, les services publics informent l’office cantonal (15) du préavis qu’ils entendent donner ou de
-la décision qu’ils prévoient de prendre. Ils font les remarques qui motivent leur prise de position préalable.
-2 Dans le même délai, les autorités exécutives des communes consultées font part de leurs observations
-motivées à l’office cantonal(15).
-3 Les administrations communales ou les services publics qui n’ont pas fait d’observations dans les délais sont
-présumés favorables au projet.
-Art. 50
-Synthèse
-L’office cantonal(15) réunit l’ensemble des remarques et en fait la synthèse.
-Art. 51
+###### Art. 47 Information aux communes
 
-Prises de position favorables
-Procédure
-1 Aux services qui n’ont pas fait d’observations négatives, l’office cantonal (15) demande de prendre une position
-formelle si une disposition légale l’exige qui est jointe au dossier soumis à l’enquête publique.
-2 Si une décision doit être légalement publiée, la publication a lieu simultanément à l’enquête publique.
-Art. 52
-Décision communale
-1 Si les autorités exécutives des communes consultées expriment un avis favorable, l’office cantonal (15) prie
-l’autorité de soumettre le projet au conseil municipal, après qu’il ait obtenu l’approbation des services de l’Etat,
-dans la mesure du possible, avant la mise à l’enquête publique.
-Participation communale
-2 La délibération précise le coût total des travaux et le taux de la subvention communale.
-Art. 53
-Procédure en cas de divergences
-1 En cas d’observations négatives sur le projet ou divergentes entre les différents services consultés ou d’accord
-limité, l’office cantonal(15) transmet le dossier à la commission de classification qui tente une conciliation entre
-les parties.
-2 Si le projet peut être modifié en fonction des observations ou oppositions, celui-ci est revu.
-3 Si des divergences subsistent, la commission de classification les soumet à l’arbitrage des conseillers d’Etat,
-dont les services dépendent.
-4 A la suite de cet arbitrage, les services qui en ont l’obligation légale prennent une décision définitive qui est
-publiée dans la Feuille d’avis officielle avec indication des voies de recours.
-Source SILGENEVE PUBLIC, 6
+<sup>1</sup> Après l’adoption par le Conseil d’Etat d’un périmètre de remaniement parcellaire, les communes et les services concernés reçoivent le plan du périmètre définitif.
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
+<sup>2</sup> L’autorité communale doit indiquer dans son préavis lors d’une requête en autorisation de construire que l’immeuble considéré est situé dans un périmètre de remaniement parcellaire et qu’il est, par conséquent, soumis aux restrictions du droit de disposer de l’article 52 de la loi.
 
-Art. 54
-Mise à l’enquête
-La mise à l’enquête publique du projet, ainsi que des autres objets également soumis à ce stade de la
-procédure, fait l’objet des publications légales.
-Art. 55
-Contenu du dossier
-1 Les préavis et décisions de services compétents figurent dans le dossier soumis à l’enquête publique.
-2 Les décisions qui doivent être publiées, conformément à une disposition légale sont publiées en même temps
-que l’enquête publique.
-Art. 56
-Délai de recours
-Ces publications ouvrent les procédures de recours sur le projet général de travaux conformément à la loi, ainsi
-que contre les décisions des services prises en vertu d’autres dispositions légales.
-Art. 57
-Décision du Conseil d’Etat
-Si le projet général fait l’objet de modifications importantes à la suite des recours et après le règlement de ceuxci, le Conseil d’Etat décide s’il doit, avant de le rendre définitif, soumettre à nouveau le projet aux services
-concernés ou s’il peut clore définitivement la procédure.
+###### Art. 48 Consultation
 
-Section 2
+Avant de soumettre le projet général des travaux (ci-après : projet) à l’approbation du Conseil d’Etat et préalablement à la mise à l’enquête publique, l’office cantonal[^3] met en consultation le projet :
 
-Calcul des valeurs foncières
-Cadastre transitoire
+- a) auprès des services publics appelés à donner leur préavis ou à délivrer une autorisation, en vertu des dispositions fédérales ou cantonales;
+- b) auprès des autorités exécutives des communes concernées par le projet.
 
-Art. 58
-Estimation des terres
-1 L’estimation des terres est basée sur une carte des sols qui tient compte notamment des caractéristiques du
-sol suivantes :
-a) son régime des eaux;
-b) sa composition physique;
-c) sa structure;
-d) sa profondeur physiologique.
-2 Cette estimation peut être pondérée par des critères particuliers tels que les conditions topographiques et
-microclimatiques, les obstacles à l’exploitation, les ombrages.
-Art. 59
-Calcul des valeurs foncières de l’ancien état
-Le calcul des valeurs foncières de l’ancien état s’opère sur la base des surfaces cadastrales. A l’occasion de
-ce calcul, les surfaces cadastrales doivent être contrôlées; les surfaces inexactes font l’objet d’une rectification
-au registre foncier par l’intermédiaire de la direction de l'information du territoire (14).
-Art. 60
-Vœux des propriétaires
-Avant l’étude de la répartition des terres, la commission de classification demande aux propriétaires quels sont
-leurs vœux pour l’attribution des nouvelles parcelles.
-Art. 61
-Valeurs passagères
-Les valeurs passagères sont les éléments accessoires du sol. Les principales catégories de valeurs passagères
-sont :
-a) les arbres;
-b) les cultures spéciales;
-c) les constructions et les installations diverses;
-d) les poteaux et les pylônes;
-f) les droits et servitudes foncières.
-Art. 62
-Cadastre transitoire
-1 Le dossier relatif au cadastre transitoire qui est mis à l’enquête publique, est constitué selon les directives de
-l’office cantonal(15).
-2 Il contient :
-a) les plans datés du nouvel état, dressés à l’échelle et selon la répartition des feuilles du futur plan cadastral;
-b) les plans de servitudes;
-c) le registre de propriété de l’ancien état et du nouvel état;
-d) le registre des servitudes et autres droits de l’ancien état et du nouvel état de propriété;
-e) l’état des contenances de l’ancien état et du nouvel état de propriété.
-Art. 63
+###### Art. 49 Prise de position préalable
 
-Modifications des limites et des servitudes résultant de l’exécution des travaux
-Source SILGENEVE PUBLIC, 7
+<sup>1</sup> Dans les 30 jours, les services publics informent l’office cantonal[^3] du préavis qu’ils entendent donner ou de la décision qu’ils prévoient de prendre. Ils font les remarques qui motivent leur prise de position préalable.
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-Si l’exécution des travaux a entraîné des changements aux limites ou aux servitudes, la commission de
-classification établit un tableau des soultes complémentaires, calculées à la valeur d’estimation d’enquête, et
-l’envoie à chaque propriétaire concerné.
-Art. 64
-Répartition des frais
-1 Les frais à charge des propriétaires sont proportionnels aux avantages retirés de l’amélioration foncière et à
-la surface attribuée dans le nouvel état.
-2 Le bénéfice de l’amélioration foncière est quantifié par comparaison entre l’ancien état et le nouvel état, en
-considérant notamment les critères suivants :
-a) le regroupement des parcelles;
-b) la forme des parcelles;
-c) l’infrastructure des parcelles (chemins, canalisations).
-Art. 65
-Inscription de l’hypothèque légale
-1 L’hypothèque légale prend naissance avec la créance qu’elle garantit.
-2 Le comité dans un délai de 6 mois qui suit l’entrée en force du tableau de répartition des frais en requiert
-l’inscription au registre foncier.
+<sup>2</sup> Dans le même délai, les autorités exécutives des communes consultées font part de leurs observations motivées à l’office cantonal[^3].
 
-Section 3
+<sup>3</sup> Les administrations communales ou les services publics qui n’ont pas fait d’observations dans les délais sont présumés favorables au projet.
 
-Nouvel état – Immatriculation et mise en vigueur
+###### Art. 50 Synthèse
 
-Art. 66
-Inscription(8)
-Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans
-des directives, est adressé à l'office du registre foncier (14) et la direction de l'information du territoire(14) pour
-l’inscription du nouvel état.
+L’office cantonal[^3] réunit l’ensemble des remarques et en fait la synthèse.
 
-Section 4
+###### Art. 51 Prises de position favorables
 
-Dissolution du syndicat
+*Procédure*
 
-Art. 67
-Dissolution du syndicat
+<sup>1</sup> Aux services qui n’ont pas fait d’observations négatives, l’office cantonal[^3] demande de prendre une position formelle si une disposition légale l’exige qui est jointe au dossier soumis à l’enquête publique.
+
+<sup>2</sup> Si une décision doit être légalement publiée, la publication a lieu simultanément à l’enquête publique.
+
+###### Art. 52 Décision communale
+
+<sup>1</sup> Si les autorités exécutives des communes consultées expriment un avis favorable, l’office cantonal[^3] prie l’autorité de soumettre le projet au conseil municipal, après qu’il ait obtenu l’approbation des services de l’Etat, dans la mesure du possible, avant la mise à l’enquête publique.
+
+*Participation communale*
+
+<sup>2</sup> La délibération précise le coût total des travaux et le taux de la subvention communale.
+
+###### Art. 53 Procédure en cas de divergences
+
+<sup>1</sup> En cas d’observations négatives sur le projet ou divergentes entre les différents services consultés ou d’accord limité, l’office cantonal[^3] transmet le dossier à la commission de classification qui tente une conciliation entre les parties.
+
+<sup>2</sup> Si le projet peut être modifié en fonction des observations ou oppositions, celui-ci est revu.
+
+<sup>3</sup> Si des divergences subsistent, la commission de classification les soumet à l’arbitrage des conseillers d’Etat, dont les services dépendent.
+
+<sup>4</sup> A la suite de cet arbitrage, les services qui en ont l’obligation légale prennent une décision définitive qui est publiée dans la Feuille d’avis officielle avec indication des voies de recours.
+
+###### Art. 54 Mise à l’enquête
+
+La mise à l’enquête publique du projet, ainsi que des autres objets également soumis à ce stade de la procédure, fait l’objet des publications légales.
+
+###### Art. 55 Contenu du dossier
+
+<sup>1</sup> Les préavis et décisions de services compétents figurent dans le dossier soumis à l’enquête publique.
+
+<sup>2</sup> Les décisions qui doivent être publiées, conformément à une disposition légale sont publiées en même temps que l’enquête publique.
+
+###### Art. 56 Délai de recours
+
+Ces publications ouvrent les procédures de recours sur le projet général de travaux conformément à la loi, ainsi que contre les décisions des services prises en vertu d’autres dispositions légales.
+
+###### Art. 57 Décision du Conseil d’Etat
+
+Si le projet général fait l’objet de modifications importantes à la suite des recours et après le règlement de ceux-ci, le Conseil d’Etat décide s’il doit, avant de le rendre définitif, soumettre à nouveau le projet aux services concernés ou s’il peut clore définitivement la procédure.
+
+## Section 2 Calcul des valeurs foncières Cadastre transitoire
+
+###### Art. 58 Estimation des terres
+
+<sup>1</sup> L’estimation des terres est basée sur une carte des sols qui tient compte notamment des caractéristiques du sol suivantes :
+
+- a) son régime des eaux;
+- b) sa composition physique;
+- c) sa structure;
+- d) sa profondeur physiologique.
+
+<sup>2</sup> Cette estimation peut être pondérée par des critères particuliers tels que les conditions topographiques et microclimatiques, les obstacles à l’exploitation, les ombrages.
+
+###### Art. 59 Calcul des valeurs foncières de l’ancien état
+
+Le calcul des valeurs foncières de l’ancien état s’opère sur la base des surfaces cadastrales. A l’occasion de ce calcul, les surfaces cadastrales doivent être contrôlées; les surfaces inexactes font l’objet d’une rectification au registre foncier par l’intermédiaire de la direction de l'information du territoire[^1].
+
+###### Art. 60 Vœux des propriétaires
+
+Avant l’étude de la répartition des terres, la commission de classification demande aux propriétaires quels sont leurs vœux pour l’attribution des nouvelles parcelles.
+
+###### Art. 61 Valeurs passagères
+
+Les valeurs passagères sont les éléments accessoires du sol. Les principales catégories de valeurs passagères sont :
+
+- a) les arbres;
+- b) les cultures spéciales;
+- c) les constructions et les installations diverses;
+- d) les poteaux et les pylônes;
+- f) les droits et servitudes foncières.
+
+###### Art. 62 Cadastre transitoire
+
+<sup>1</sup> Le dossier relatif au cadastre transitoire qui est mis à l’enquête publique, est constitué selon les directives de l’office cantonal[^3].
+
+<sup>2</sup> Il contient :
+
+- a) les plans datés du nouvel état, dressés à l’échelle et selon la répartition des feuilles du futur plan cadastral;
+- b) les plans de servitudes;
+- c) le registre de propriété de l’ancien état et du nouvel état;
+- d) le registre des servitudes et autres droits de l’ancien état et du nouvel état de propriété;
+- e) l’état des contenances de l’ancien état et du nouvel état de propriété.
+
+###### Art. 63 Modifications des limites et des servitudes résultant de l’exécution des travaux
+
+Si l’exécution des travaux a entraîné des changements aux limites ou aux servitudes, la commission de classification établit un tableau des soultes complémentaires, calculées à la valeur d’estimation d’enquête, et l’envoie à chaque propriétaire concerné.
+
+###### Art. 64 Répartition des frais
+
+<sup>1</sup> Les frais à charge des propriétaires sont proportionnels aux avantages retirés de l’amélioration foncière et à la surface attribuée dans le nouvel état.
+
+<sup>2</sup> Le bénéfice de l’amélioration foncière est quantifié par comparaison entre l’ancien état et le nouvel état, en considérant notamment les critères suivants :
+
+- a) le regroupement des parcelles;
+- b) la forme des parcelles;
+- c) l’infrastructure des parcelles (chemins, canalisations).
+
+###### Art. 65 Inscription de l’hypothèque légale
+
+<sup>1</sup> L’hypothèque légale prend naissance avec la créance qu’elle garantit.
+
+<sup>2</sup> Le comité dans un délai de 6 mois qui suit l’entrée en force du tableau de répartition des frais en requiert l’inscription au registre foncier.
+
+## Section 3 Nouvel état – Immatriculation et mise en vigueur
+
+###### Art. 66 Inscription[^9]
+
+Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans des directives, est adressé à l'office du registre foncier[^1] et la direction de l'information du territoire[^1] pour l’inscription du nouvel état.
+
+## Section 4 Dissolution du syndicat
+
+###### Art. 67 Dissolution du syndicat
+
 Lors de l’assemblée générale convoquée pour procéder à la dissolution du syndicat, le comité présente :
-a) le rapport final sur l’exécution des travaux;
-b) le rapport final sur les comptes;
-c) l’attribution des soldes éventuels.
 
-Section 5(2)
+- a) le rapport final sur l’exécution des travaux;
+- b) le rapport final sur les comptes;
+- c) l’attribution des soldes éventuels.
 
-Emolument
+## Section 5[^2] Emolument
 
-Art. 67A(2) Emolument
-Le département est autorisé à percevoir un émolument de 220 francs, pour statuer sur un tableau de mutation
-relatif à un terrain qui a fait l’objet d’un remaniement parcellaire.
+###### Art. 67A[^2] Emolument
 
-Chapitre VIII
+Le département est autorisé à percevoir un émolument de 220 francs, pour statuer sur un tableau de mutation relatif à un terrain qui a fait l’objet d’un remaniement parcellaire.
 
-(6)
+# Chapitre VIII[^6] Procédure de réclamation auprès de la commission de classification
 
-Procédure de réclamation auprès de la commission de classification
+###### Art. 68 Contenu de la réclamation
 
-Art. 68
-Contenu de la réclamation
-1 Les réclamations sont formées par lettre recommandée et sont adressées au président de la commission.
-2 Elles contiennent un exposé succinct des faits, des motifs invoqués, ainsi que les conclusions. Les moyens
-de preuve sont, en règle générale, annexés ou mentionnés.
-3 Si la réclamation n’est pas conforme aux conditions posées par l’alinéa 1, la commission invite le réclamant à
-la corriger dans un délai qu’elle fixe, à défaut de quoi la réclamation est irrecevable.
-4 Si la réclamation est adressée à un organe incompétent de l’entreprise, aux techniciens ou au département,
-elle est transmise au président de la commission de réclamation.
-Art. 69
-Audition des parties
-L’auteur de la réclamation et toute autre partie directement intéressée à la réclamation, ainsi que le président
-du syndicat sont convoqués par lettre recommandée à la séance fixée pour l’examen de la réclamation.
-Art. 70
-Absence du recourant
-Si une partie, régulièrement convoquée, ne se présente pas ou n’est pas représentée, il est procédé en son
-absence.
-Art. 71
-Procédure orale
-1 En règle générale, la procédure est orale.
-Source SILGENEVE PUBLIC, 8
+<sup>1</sup> Les réclamations sont formées par lettre recommandée et sont adressées au président de la commission.
 
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-2 Si toutefois la commission le juge indispensable dans l’intérêt d’une bonne justice, elle peut autoriser un
+<sup>2</sup> Elles contiennent un exposé succinct des faits, des motifs invoqués, ainsi que les conclusions. Les moyens de preuve sont, en règle générale, annexés ou mentionnés.
 
-échange d’écritures et ordonner toutes les mesures nécessaires pour compléter la preuve, y compris la
-désignation d’experts et l’audition de témoins qui ne sont pas assermentés.
-3 Les experts peuvent être récusés dans les mêmes cas que les membres de la commission.
-Art. 72
-Instruction
-1 L’instruction des causes devant la commission se fait conformément à une procédure aussi simplifiée que
-possible.
-2 Il est dressé un procès-verbal succinct des séances de la commission.
-Art. 73
-Protocole d’accord
-1 Si un accord intervient entre les intéressés, un procès-verbal d’accord est rédigé séance tenante et signé par
-les parties.
-2 Cet accord vaut retrait du recours.
-Art. 74
-Décision
-1 Les décisions sont prises à la majorité des voix; en cas d’égalité, celle du président de la commission est
-prépondérante.
-2 Elles sont signées par le président de la commission et le secrétaire et notifiées par lettre recommandée aux
-intéressés.
-3 La décision comprend un exposé des faits, les motifs retenus et indique les voies de recours ainsi que le délai.
-[Art. 75, 76, 77, 78, 79](6)
+<sup>3</sup> Si la réclamation n’est pas conforme aux conditions posées par l’alinéa 1, la commission invite le réclamant à la corriger dans un délai qu’elle fixe, à défaut de quoi la réclamation est irrecevable.
 
-Chapitre IX
+<sup>4</sup> Si la réclamation est adressée à un organe incompétent de l’entreprise, aux techniciens ou au département, elle est transmise au président de la commission de réclamation.
 
-Dispositions finales et transitoires
+###### Art. 69 Audition des parties
 
-Art. 80
-Clause abrogatoire
+L’auteur de la réclamation et toute autre partie directement intéressée à la réclamation, ainsi que le président du syndicat sont convoqués par lettre recommandée à la séance fixée pour l’examen de la réclamation.
+
+###### Art. 70 Absence du recourant
+
+Si une partie, régulièrement convoquée, ne se présente pas ou n’est pas représentée, il est procédé en son absence.
+
+###### Art. 71 Procédure orale
+
+<sup>1</sup> En règle générale, la procédure est orale.
+
+<sup>2</sup> Si toutefois la commission le juge indispensable dans l’intérêt d’une bonne justice, elle peut autoriser un échange d’écritures et ordonner toutes les mesures nécessaires pour compléter la preuve, y compris la désignation d’experts et l’audition de témoins qui ne sont pas assermentés.
+
+<sup>3</sup> Les experts peuvent être récusés dans les mêmes cas que les membres de la commission.
+
+###### Art. 72 Instruction
+
+<sup>1</sup> L’instruction des causes devant la commission se fait conformément à une procédure aussi simplifiée que possible.
+
+<sup>2</sup> Il est dressé un procès-verbal succinct des séances de la commission.
+
+###### Art. 73 Protocole d’accord
+
+<sup>1</sup> Si un accord intervient entre les intéressés, un procès-verbal d’accord est rédigé séance tenante et signé par les parties.
+
+<sup>2</sup> Cet accord vaut retrait du recours.
+
+###### Art. 74 Décision
+
+<sup>1</sup> Les décisions sont prises à la majorité des voix; en cas d’égalité, celle du président de la commission est prépondérante.
+
+<sup>2</sup> Elles sont signées par le président de la commission et le secrétaire et notifiées par lettre recommandée aux intéressés.
+
+<sup>3</sup> La décision comprend un exposé des faits, les motifs retenus et indique les voies de recours ainsi que le délai.
+
+###### [Art. 75, 76, 77, 78, 79] [^6]
+
+# Chapitre IX Dispositions finales et transitoires
+
+###### Art. 80 Clause abrogatoire
+
 Les règlements suivants sont abrogés :
-a) le règlement d’application de la loi du 20 mars 1948 sur les améliorations foncières, du 24 décembre 1948;
-b) le règlement de procédure et d’organisation des autorités de réclamation et de recours instituées par la loi,
-du 20 mars 1948, sur les améliorations foncières, du 24 décembre 1948.
-RSG
 
-Intitulé
+- a) le règlement d’application de la loi du 20 mars 1948 sur les améliorations foncières, du 24 décembre 1948;
+- b) le règlement de procédure et d’organisation des autorités de réclamation et de recours instituées par la loi, du 20 mars 1948, sur les améliorations foncières, du 24 décembre 1948.
 
-M 1 05.01 R d’application de la loi sur les
-améliorations foncières
-Modifications :
-1. n.t. : dénomination du département (1/1)
-2. n. : section 5 du chap. VII, 67A; n.t. : 1/1
-3. n.t. : rectification selon 7C/1, B 2 05 (1)
-4. n.t. : rectification selon 7C/1, B 2 05 (1/3,
-1/4, 2/1, 2/2, 3/1, 4, 5, 7, 8/2, 9/2, 10/2,
-11/1, 13/3, 16/1, 17, 18/1, 19 (note), 19,
-20, 21, 22, 24/1, 25/1, 25/2, 26, 27/3,
-28 (note), 28/1, 30/1, 30/2, 43, 45, 46,
-48, 49/1, 49/2, 50, 51/1, 52/1, 53/1, 59,
-62/1, 66)
-5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-6. n.t. : 20/c, 41/f, chap. VIII;
-a. : section 1 du chap. VIII, section 2 du
-chap. VIII, 75, 76, 77, 78, 79
-7. n.t. : rectification selon 7C/1, B 2 05
-(39/1)
-8. n. : 40 (note), 66 (note)
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-10. n.t. : 2/2, 22 (note), 22 phr. 1
-11. n. : 9/1f; n.t. : 6/2
+# Tableau des modifications
 
-Date
-d'adoption
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| M 1 05.01 R d’application de la loi sur les améliorations foncières | 31.05.1989 | 15.06.1989 |
 
-Entrée en
-vigueur
-
-31.05.1989
-
-15.06.1989
-
-20.12.1989
-21.12.1994
-28.02.2006
-11.11.2008
-
-30.12.1989
-07.01.1995
-28.02.2006
-11.11.2008
-
-18.05.2010
-30.06.2010
-
-18.05.2010
-08.07.2010
-
-01.01.2011
-
-01.01.2011
-
-29.06.2011
-03.09.2012
-29.05.2013
-24.07.2013
-
-07.07.2011
-03.09.2012
-05.06.2013
-01.01.2014
-Source SILGENEVE PUBLIC, 9
-
-rsGE M 1 05.01: Règlement d’application de la loi sur les améliorations foncières (RAmF)
-12. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-2/2, 22 (note), 22 phr. 1, 45, 59, 66)
-13. n.t. : 1/3
-14. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-2/2, 22 (note), 22, 45, 59, 66)
-15. n.t. : rectification selon 7C/1, B 2 05 (1/3
-(sous-note), 1/3, 1/4, 2/1, 3/1, 4, 5, 7, 8/2,
-9/2, 10/2, 11/1, 13/3, 16/1, 17, 18/1, 19
-(note), 19, 20 phr. 1, 21, 22 phr. 1, 24/1,
-25/1, 25/2, 26, 27/3, 28 (note), 28/1,
-30/1, 30/2, 43, 46, 48 phr. 1, 49/1, 49/2,
-50, 51/1, 52/1, 53/1, 62/1)
-
-15.02.2014
-
-15.02.2014
-
-25.11.2015
-04.09.2018
-
-17.05.2016
-04.09.2018
-
-18.02.2019
-
-18.02.2019
-
-Source SILGENEVE PUBLIC, 10
+[^1]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 2/2, 22 (note), 22, 45, 59, 66) (adopté 04.09.2018, en vigueur 04.09.2018)
+[^2]: *n.* : section 5 du chap. VII, 67A; *n.t.* : 1/1 (adopté 21.12.1994, en vigueur 07.01.1995)
+[^3]: *n.t.* : rectification selon 7C/1, B 2 05 (1/3 (sous-note), 1/3, 1/4, 2/1, 3/1, 4, 5, 7, 8/2, 9/2, 10/2, 11/1, 13/3, 16/1, 17, 18/1, 19 (note), 19, 20 phr. 1, 21, 22 phr. 1, 24/1, 25/1, 25/2, 26, 27/3, 28 (note), 28/1, 30/1, 30/2, 43, 46, 48 phr. 1, 49/1, 49/2, 50, 51/1, 52/1, 53/1, 62/1) (adopté 18.02.2019, en vigueur 18.02.2019)
+[^4]: *n.* : 9/1f; *n.t.* : 6/2 (adopté 24.07.2013, en vigueur 01.01.2014)
+[^5]: *n.t.* : 9/1f (adopté 15.01.2025, en vigueur 22.01.2025)
+[^6]: *n.t.* : 20/c, 41/f, chap. VIII; *a.* : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79 (adopté 30.06.2010, en vigueur 08.07.2010)
+[^7]: *n.t.* : 2/2, 22 (note), 22 phr. 1 (adopté 29.05.2013, en vigueur 05.06.2013)
+[^8]: *n.t.* : rectification selon 7C/1, B 2 05 (39/1) (adopté 01.01.2011, en vigueur 01.01.2011)
+[^9]: *n.* : 40 (note), 66 (note) (adopté 29.06.2011, en vigueur 07.07.2011)
+[^10]: *n.t.* : dénomination du département (1/1) (adopté 20.12.1989, en vigueur 30.12.1989)
+[^11]: *n.t.* : rectification selon 7C/1, B 2 05 (1) (adopté 28.02.2006, en vigueur 28.02.2006)
+[^12]: *n.t.* : rectification selon 7C/1, B 2 05 (1/3, 1/4, 2/1, 2/2, 3/1, 4, 5, 7, 8/2, 9/2, 10/2, 11/1, 13/3, 16/1, 17, 18/1, 19 (note), 19, 20, 21, 22, 24/1, 25/1, 25/2, 26, 27/3, 28 (note), 28/1, 30/1, 30/2, 43, 45, 46, 48, 49/1, 49/2, 50, 51/1, 52/1, 53/1, 59, 62/1, 66) (adopté 11.11.2008, en vigueur 11.11.2008)
+[^13]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1) (adopté 18.05.2010, en vigueur 18.05.2010)
+[^14]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1) (adopté 03.09.2012, en vigueur 03.09.2012)
+[^15]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 2/2, 22 (note), 22 phr. 1, 45, 59, 66) (adopté 15.02.2014, en vigueur 15.02.2014)
+[^16]: *n.t.* : 1/3 (adopté 25.11.2015, en vigueur 17.05.2016)
