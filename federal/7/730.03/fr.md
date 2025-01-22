@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'encouragement de la production d'électricité issue d'énergies renouvelables (OEneR)"
 short: "OEneR"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250101-fr-xml-2.xml"
+version: "2025-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250123/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250123-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement de la production d’électricité issue d�
 
 (OEneR)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2025)
+du 1<sup>er</sup> novembre 2017 (État le 23 janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -2964,7 +2964,8 @@ Annexe 2.1
 - 2.7 Bonus
 - 2.7.1 Le bonus pour les installations intégrées présentant un angle d’inclinaison d’au moins 75 degrés est de 400 francs par kW.
 - 2.7.2 Le bonus pour les installations ajoutées ou isolées présentant un angle d’inclinaison d’au moins 75 degrés est de 200 francs par kW.
-- 2.7.3 Le bonus pour les places de stationnement est de 250 francs par kW.
+- 2.7.3 Le bonus pour les installations mises en place à une altitude d’au moins 1500 mètres est de 250 francs par kW. La preuve que l’installation n’a pas été ajoutée à un bâtiment ou intégrée dans un bâtiment doit être apportée au moyen de photographies.
+- 2.7.4 Le bonus pour les places de stationnement est de 250 francs par kW.
 - 2.8 Les taux suivants s’appliquent pour les installations intégrées mises en service à partir du 1<sup>er</sup> janvier 2023:
 
 |  | Classe de<br>puissance | 1.1.2023−<br>31.03.2024 | 1.4.2024−<br>31.03.2025 | À partir<br>du 1.4.2025 |
@@ -4150,7 +4151,7 @@ Annexe 6.3
   - h. production nette d’électricité et de chaleur ainsi qu’utilisation externe de la chaleur, par année civile avant et après l’investissement;
   - i. date prévue de mise en service.
 
-Table des matières
+# Table des matières
 
 [^1]: RS 730.0
 [^2]: RS 730.01
