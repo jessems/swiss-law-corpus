@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn)"
 short: "OPEn"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250101-it-xml-2.xml"
+version: "2025-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250123/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250123-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione della produzione di elettricità generata<br>a par
 
 (Ordinanza sulla promozione dell’energia, OPEn)
 
-del 1° novembre 2017 (Stato 1° gennaio 2025)
+del 1° novembre 2017 (Stato 23 gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -2965,7 +2965,8 @@ Allegato 2.1
 - 2.7 Bonus
 - 2.7.1 Il bonus per gli impianti integrati con un angolo d’inclinazione di almeno 75 gradi ammonta a 400 franchi per kW.
 - 2.7.2 Il bonus per gli impianti annessi o isolati con un angolo d’inclinazione di almeno 75 gradi ammonta a 200 franchi per kW.
-- 2.7.3 Il bonus per area di parcheggio ammonta a 250 franchi per kW.
+- 2.7.3 Il bonus per gli impianti installati a partire da un’altitudine di 1500 m sul livello del mare ammonta a 250 franchi per kW. La prova che l’impianto non sia annesso a un edificio né integrato al suo interno dev’essere documentata mediante foto.
+- 2.7.4 Il bonus per area di parcheggio ammonta a 250 franchi per kW.
 - 2.8 Per gli impianti integrati che sono stati messi in esercizio dopo il 1° gennaio 2023, valgono i seguenti importi:
 
 |  | Classe di <br>potenza | 1.1.2023−<br>31.03.2024 | 1.4.2024−<br>31.03.2025 | Dall’1.4.2025 |
@@ -4152,6 +4153,188 @@ Allegato 6.3
   - g. produzione lorda di elettricità e calore in kWh per anno civile prima e dopo l’investimento;
   - h. produzione netta di elettricità e calore nonché calore sfruttato esternamente per anno civile prima e dopo l’investimento;
   - i. data di messa in esercizio prevista.
+
+Indice
+
+Capitolo 1: Disposizioni generali
+
+Capitolo 2: Sistema di rimunerazione per l’immissione di elettricità
+
+Sezione 1: Disposizioni generali
+
+Sezione 2: Commercializzazione diretta e immissione in rete al prezzo di mercato di riferimento
+
+Sezione 3: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 4: Procedura di domanda
+
+Sezione 5: Esercizio in corso, esclusione e uscita
+
+Capitolo 2*a*: Premio di mercato fluttuante
+
+Sezione 1: Disposizioni generali
+
+Sezione 2: Premio di mercato fluttuante per gli impianti idroelettrici
+
+Sezione 3: Premio di mercato fluttuante per gli impianti fotovoltaici
+
+Sezione 4: Premio di mercato fluttuante per gli impianti eolici
+
+Sezione 5: Premio di mercato fluttuante per gli impianti a biomassa
+
+Capitolo 3: Disposizioni generali sui contributi di progettazione, sulla rimunerazione unica e sui contributi d’investimento
+
+Capitolo 3*a*: Contributi di progettazione
+
+Sezione 1: Disposizioni generali
+
+Sezione 2: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 3: Procedura di domanda
+
+Sezione 4: Costi di progettazione computabili
+
+Art. 35*m*
+
+Capitolo 4: Rimunerazione unica per impianti fotovoltaici
+
+Sezione 1: Disposizioni generali
+
+Sezione 2: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 3: Procedura di domanda per gli impianti fotovoltaici di piccole dimensioni
+
+Sezione 4: Procedura di domanda per gli impianti fotovoltaici di grandi dimensioni
+
+Sezione 5**: Aste per la rimunerazione unica**
+
+*Abrogato* Art. 46*b*
+
+Sezione 6: Procedura di domanda per gli impianti di cui all’articolo 71*a* LEne
+
+Sezione 7: Criteri di calcolo
+
+Capitolo 5**: Contributo d’investimento per gli impianti idroelettrici**
+
+Sezione 1**: Disposizioni generali**
+
+Sezione 2: Ordine di presa in considerazione degli impianti idroelettrici con una potenza massima di <br>10 MW e lista d’attesa
+
+Sezione 3: Ordine di presa in considerazione degli impianti idroelettrici con una potenza superiore ai <br>10 MW
+
+Sezione 4: Procedura di domanda
+
+Sezione 5: Criteri di calcolo
+
+Capitolo 6: Contributi d’investimento per gli impianti a biomassa
+
+Sezione 1: Requisiti per il diritto
+
+*Abrogato* Art. 67
+
+Sezione 2: Contributo d’investimento
+
+Sezione 3: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 4: Procedura di domanda per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica
+
+Sezione 4*a*: Procedura di domanda per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione
+
+Sezione 5: Criteri di calcolo per gli IIR nonché per i forni per l’incenerimento di fanghi e gli impianti a gas di discarica
+
+Sezione 5*a*: Criteri di calcolo per gli impianti di produzione di biogas, le centrali elettriche a legna e gli impianti a gas di depurazione
+
+*Abrogato* Art. 86
+
+*Abrogato* Art. 87
+
+Capitolo 6*a*: Contributo d’investimento per gli impianti eolici
+
+Sezione 1: Aliquota
+
+Art. 87*a*
+
+Sezione 2: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 3: Procedura di domanda
+
+Sezione 4: Calcolo del contributo d’investimento
+
+Capitolo 6*b*: Contributi d’investimento per la prospezione e lo sfruttamento di serbatoi geotermici e per nuovi impianti geotermici
+
+Sezione 1: Requisiti per il diritto e aliquote
+
+Sezione 2: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 3: Procedura di domanda
+
+Sezione 4: Criteri di calcolo
+
+Capitolo 7: Premio di mercato per l’elettricità proveniente dagli impianti idroelettrici di grandi dimensioni
+
+Sezione 1: Disposizioni generali
+
+Sezione 2: Premio di mercato e servizio universale
+
+Sezione 3: Procedura di domanda e restituzione
+
+Capitolo 7*a*: Contributi alle spese d’esercizio per gli impianti a biomassa
+
+Sezione 1: Motivo di esclusione e importi del contributo
+
+Sezione 2: Ordine di presa in considerazione e lista d’attesa
+
+Sezione 3: Procedura di domanda
+
+Sezione 4: Esercizio in corso, esclusione e rinuncia
+
+Capitolo 8: Valutazione, pubblicazione, informazioni, trasmissione di dati all’Ufficio federale della dogana e della sicurezza dei confini (UDSC), controllo e provvedimenti
+
+Capitolo 9: Disposizioni finali
+
+*Abrogato* Art. 108
+
+Allegati
+
+Allegato 1.1 <br>Impianti idroelettrici nel sistema di rimunerazione per l’immissione di elettricità
+
+Allegato 1.2 <br>Impianti fotovoltaici nel sistema di rimunerazione per l’immissione di elettricità
+
+Allegato 1.3 <br>Impianti a energia eolica nel sistema di rimunerazione per l’immissione di elettricità
+
+Allegato 1.4 <br>Impianti geotermici nel sistema di rimunerazione per l’immissione di elettricità
+
+Allegato 1.5 <br>Impianti a biomassa nel sistema di rimunerazione per l’immissione di elettricità
+
+Allegato 2.1 <br>Rimunerazione unica per gli impianti fotovoltaici
+
+Allegato 2.2 <br>Contributi di progettazione e contributi d’investimento per gli impianti idroelettrici
+
+Allegato 2.3 <br>Contributi d’investimento per gli impianti a biomassa
+
+Allegato 2.4 <br>Contributi di progettazione e contributi d’investimento per gli impianti eolici
+
+Allegato 2.5 <br>Contributi d’investimento per la prospezione e lo sfruttamento di serbatoi geotermici
+
+Allegato 2.6 <br>Contributi di progettazione e contributi d’investimento per gli impianti geotermici
+
+Allegato 3 <br>Determinazione del costo medio ponderato del capitale
+
+Allegato 4 <br>Calcolo dei costi scoperti
+
+Allegato 5 <br>Contributi alle spese d’esercizio per gli impianti a biomassa
+
+Allegato 6.1
+
+Premio di mercato fluttuante per gli impianti idroelettrici
+
+Allegato 6.2
+
+Premio di mercato fluttuante per gli impianti eolici
+
+Allegato 6.3
+
+Premio di mercato fluttuante per gli impianti a biomassa
 
 [^1]: RS 730.0
 [^2]: RS 730.01

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)"
 short: "EnFV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250101-de-xml-2.xml"
+version: "2025-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250123/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250123-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der Produktion von Elektrizität <br>aus erne
 
 (Energieförderungsverordnung, EnFV)
 
-vom 1. November 2017 (Stand am 1. Januar 2025)
+vom 1. November 2017 (Stand am 23. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -2964,7 +2964,8 @@ Anhang 2.1
 - 2.7 Boni
 - 2.7.1 Der Bonus für integrierte Anlagen mit einem Neigungswinkel von mindestens 75 Grad beträgt 400 Franken pro kW.
 - 2.7.2 Der Bonus für angebaute oder freistehende Anlagen mit einem Neigungswinkel von mindestens 75 Grad beträgt 200 Franken pro kW.
-- 2.7.3 Der Parkflächenbonus beträgt 250 Franken pro kW.
+- 2.7.3 Der Bonus für Anlagen, die ab einer Höhe von 1500 m ü. M installiert werden, beträgt 250 Franken pro kW. Der Nachweis, dass die Anlage nicht an ein Gebäude angebaut oder in ein Gebäude integriert wurde, ist mittels Fotos zu erbringen.
+- 2.7.4 Der Parkflächenbonus beträgt 250 Franken pro kW.
 - 2.8 Für integrierte Anlagen, die ab dem 1. Januar 2023 in Betrieb genommen wurden, gelten die folgenden Ansätze:
 
 |  | Leistungsklasse | 1.1.2023−<br>31.03.2024 | 1.4.2024−<br>31.03.2025 | Ab 1.4.2025 |
