@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/240042/it"
+version: "2025-01-24"
+source: "https://www.lexfind.ch/tolv/250307/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 1° luglio 2024)
+del 24 agosto 1994 (stato 24 gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -663,6 +663,9 @@ R
 
 47 cpv. 2
 
+Autorità competente per infliggere multe ai dipendenti
+delle Strutture carcerarie (SCC)
+
 CdS
 
 L
@@ -671,8 +674,6 @@ L
 
 27a
 
-Autorità competente per infliggere multe ai dipendenti
-delle Strutture carcerarie (SCC)
 dilazione, sospensione e condono di tasse e spese
 
 CdS
@@ -1252,6 +1253,31 @@ Divisione della giustizia
 
 no
 
+L
+
+216.200
+
+38 cpv. 2
+
+Divisione della giustizia
+
+no
+
+L
+
+216.200
+
+40 cpv. 1
+
+autorità che infligge la multa in caso di sottrazione per DI
+prezzo simulato
+autorità di ricorso contro decisioni su reclamo dell’Ufficio DI
+dei registri
+
+Divisione della giustizia
+
+no
+
 R
 
 222.110
@@ -1297,6 +1323,9 @@ giustizia
 
 no
 
+11
+
+172.220
 R
 
 341.100
@@ -1325,20 +1354,14 @@ UIPA
 
 no
 
-11
-
-172.220
 R
 
 342.110
 
 70 cpv. 2
 
-L
-
-520.100
-
-L
+ogni spesa concernente la ricezione di programmi
+televisivi e radiofonici
 
 CdS
 
@@ -1349,6 +1372,10 @@ giustizia
 
 no
 
+L
+
+520.100
+
 10 cpv. 1, 2 incorporazione dei militi
 e3
 
@@ -1357,6 +1384,8 @@ DI
 SMPP
 
 no
+
+L
 
 520.100
 
@@ -1536,6 +1565,9 @@ SMPP
 
 no
 
+12
+
+172.220
 L
 
 520.100
@@ -1577,12 +1609,6 @@ SMPP
 
 no
 
-12
-
-ogni spesa concernente la ricezione di programmi
-televisivi e radiofonici
-
-172.220
 L
 
 520.100
@@ -1740,6 +1766,9 @@ SMPP
 
 no
 
+13
+
+172.220
 R
 
 520.110
@@ -1760,18 +1789,15 @@ R
 
 6 cpv. 2
 
+definizione delle modalità di presentazione e dei
+contenuti del rapporto annuale
+
 DI
 
 SMPP
 
 no
 
-definizione delle modalità di presentazione e dei
-contenuti del rapporto annuale
-
-13
-
-172.220
 R
 
 520.110
@@ -1929,6 +1955,9 @@ R
 
 520.110
 
+35 cpv. 1 e 2 adozione dei provvedimenti a spese del privato
+inadempiente
+
 DI
 
 SMPP
@@ -1939,12 +1968,7 @@ L
 
 561.100
 
-35 cpv. 1 e 2 adozione dei provvedimenti a spese del privato
-inadempiente
 19
-spese per corsi di formazione, certificazioni,
-pubblicazioni, materiale scolastico e di consumo per la
-scuola aspiranti
 
 CdS
 
@@ -1952,6 +1976,13 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+14
+
+spese per corsi di formazione, certificazioni,
+pubblicazioni, materiale scolastico e di consumo per la
+scuola aspiranti
+
+172.220
 L
 
 561.100
@@ -1961,16 +1992,6 @@ L
 decisioni inerenti l’esclusione nella procedura di
 selezione, come pure di idoneità e di inidoneità, dei
 candidati alla Scuola di polizia del V circondario
-
-CdS
-
-R
-
-561.110
-
-36
-
-spese corsi di formazione, abbonamenti, pubblicazioni
 
 CdS
 
@@ -1984,9 +2005,16 @@ circondario
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
-14
+R
 
-172.220
+561.110
+
+36
+
+spese corsi di formazione, abbonamenti, pubblicazioni
+
+CdS
+
 R
 
 561.110
@@ -2068,58 +2096,12 @@ L
 
 25
 
-Sezione degli enti locali
-
-no
-
-DL
-
-DL che
-7a
-stabilisce la
-tariffa per le
-operazioni
-nel registro
-fondiario
-del
-9.9.1941
-(abrogato
-BU 2006,
-564)
-
 approvazione del regolamento organico speciale per i
-CdS
 consorzi di sistemazione delle acque ecc.
-autorità di ricorso contro decisioni su reclamo dell’Ufficio DI
-dei registri
 
-Divisione della giustizia
+CdS
 
-no
-
-15
-
-172.220
-DL
-
-DL che
-8 cpv. 2
-stabilisce la
-tariffa per le
-operazioni
-nel registro
-fondiario
-del
-9.9.1941
-(abrogato
-BU 2006,
-564)
-
-autorità che infligge la multa
-
-DI
-
-Divisione della giustizia
+Sezione degli enti locali
 
 no
 
@@ -2130,15 +2112,11 @@ Art.
 
 R
 
-173.170
-
 4
 
-R
-
 173.170
 
-L
+Oggetto
 
 Competenza
 originaria
@@ -2155,6 +2133,13 @@ Sezione delle risorse umane
 
 no
 
+15
+
+172.220
+R
+
+173.170
+
 4
 
 la responsabilità per l’assunzione, la gestione e la firma di SRU
@@ -2165,6 +2150,8 @@ Organizzazione sociopsichiatrica
 cantonale
 
 no
+
+L
 
 482.100
 
@@ -2253,11 +2240,6 @@ cantonale
 
 no
 
-16
-
-Oggetto
-
-172.220
 L
 
 801.100
@@ -2312,6 +2294,9 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+16
+
+172.220
 L
 
 801.100
@@ -2341,10 +2326,12 @@ L
 
 801.100
 
+L
+
+801.100
+
 13 cpv. 1
-contravvenzioni alla legge sulla medicina sulla
 legge
-procreazione
 sanitaria in
 combinazio
 ne con art.
@@ -2353,6 +2340,22 @@ medicina
 sulla
 procreazio
 ne
+23 cpv. 1,
+55 cpv. 1
+legge
+sanitaria in
+combinazio
+ne con 34
+LPMed
+
+L
+
+801.100
+
+contravvenzioni alla legge sulla medicina sulla
+procreazione
+
+CdS
 
 Ufficio di sanità coadiuvato dal
 no
@@ -2360,23 +2363,8 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-CdS
-
-17
-
-172.220
-L
-
-801.100
-
-23 cpv. 1, concessione autorizzazioni al libero esercizio di una
-55 cpv. 1
+concessione autorizzazioni al libero esercizio di una
 professione medica universitaria
-legge
-sanitaria in
-combinazio
-ne con 34
-LPMed
 
 DSS
 
@@ -2384,9 +2372,12 @@ Ufficio di sanità
 
 no
 
-L
+DSS
 
-801.100
+DSS, sentito il preavviso della
+Commissione di vigilanza sanitaria
+
+no
 
 23 cpv. 1
 revoca delle autorizzazioni al libero esercizio di una
@@ -2397,13 +2388,9 @@ combinazio
 ne con 38
 LPMed
 
-DSS
+17
 
-DSS, sentito il preavviso della
-Commissione di vigilanza sanitaria
-
-no
-
+172.220
 L
 
 801.100
@@ -2479,9 +2466,6 @@ Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-18
-
-172.220
 L
 
 801.100
@@ -2526,6 +2510,9 @@ competenza del Ministero pubblico
 
 no
 
+18
+
+172.220
 L
 
 801.100
@@ -2574,8 +2561,8 @@ L
 801.100
 
 23 cpv. 1, vigilanza sulle persone che esercitano una professione
-26 legge
 medica universitaria
+26 legge
 sanitaria in
 combinazio
 ne con 41
@@ -2587,9 +2574,6 @@ Medico cantonale e Ufficio di sanità
 
 no
 
-19
-
-172.220
 L
 
 801.100
@@ -2635,6 +2619,9 @@ Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+19
+
+172.220
 L
 
 801.100
@@ -2648,12 +2635,6 @@ combinazio
 ne con 22
 LPPsi
 
-DSS
-
-Ufficio di sanità
-
-no
-
 L
 
 801.100
@@ -2665,16 +2646,6 @@ sanitaria in
 combinazio
 ne con 23
 LPPsi
-
-nulla osta al libero esercizio della professione di
-DSS
-psicoterapeuta da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare liberamente per
-un periodo non superiore ai 90 giorni
-
-Ufficio di sanità
-
-no
 
 L
 
@@ -2689,18 +2660,37 @@ combinazio
 ne con 26
 LPPsi
 
-Ufficio di sanità
+L
 
-no
+801.100
+
+L
+
+801.100
 
 20
 
 DSS
 
-172.220
-L
+Ufficio di sanità
 
-801.100
+no
+
+nulla osta al libero esercizio della professione di
+DSS
+psicoterapeuta da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare liberamente per
+un periodo non superiore ai 90 giorni
+
+Ufficio di sanità
+
+no
+
+DSS
+
+Ufficio di sanità
+
+no
 
 23 cpv. 1, vigilanza sulle persone che esercitano la professione
 26 legge
@@ -2715,10 +2705,6 @@ DSS
 Medico cantonale e Ufficio di sanità
 
 no
-
-L
-
-801.100
 
 23 cpv. 1, misure disciplinari per violazione degli obblighi
 59 cpv. 2 e professionali da parte di un operatore esercitante
@@ -2742,6 +2728,7 @@ esercizio abusivo
 
 no
 
+172.220
 L
 
 801.100
@@ -2800,9 +2787,6 @@ Ufficio di sanità
 
 no
 
-21
-
-172.220
 L
 
 801.100
@@ -2882,6 +2866,9 @@ cantonale
 
 no
 
+21
+
+172.220
 L
 
 801.100
@@ -2890,17 +2877,27 @@ L
 
 promozione dell’informazione sugli effetti nocivi del fumo
 
-CdS
-
-Ufficio del medico cantonale
-
-no
-
 L
 
 801.100
 
 53 cpv. 3
+
+L
+
+801.100
+
+53a cpv. 2
+
+L
+
+801.100
+
+L
+
+Ufficio del medico cantonale
+
+no
 
 applicazione delle leggi federali concernenti le professioni CdS
 sanitarie
@@ -2909,21 +2906,11 @@ Ufficio di sanità
 
 no
 
-L
-
-801.100
-
-53a cpv. 2
-
 DSS
 
 Ufficio di sanità
 
 no
-
-L
-
-801.100
 
 53b
 
@@ -2937,8 +2924,6 @@ DSS
 Ufficio di sanità
 
 no
-
-L
 
 801.100
 
@@ -3007,9 +2992,6 @@ Ufficio di sanità
 
 no
 
-22
-
-172.220
 L
 
 801.100
@@ -3102,6 +3084,11 @@ Ufficio di sanità
 
 no
 
+22
+
+CdS
+
+172.220
 L
 
 801.100
@@ -3121,6 +3108,9 @@ L
 
 65 cpv. 3
 
+verifica e ordine di modifica contratti associativi e di
+lavoro
+
 DSS
 
 Ufficio di sanità
@@ -3133,8 +3123,6 @@ L
 
 68a cpv. 2
 
-verifica e ordine di modifica contratti associativi e di
-lavoro
 ricezione notifica Direzioni sanitarie e amministrative
 
 DSS
@@ -3216,9 +3204,6 @@ Ufficio di sanità
 
 no
 
-23
-
-172.220
 L
 
 801.100
@@ -3344,6 +3329,9 @@ DSS
 
 no
 
+23
+
+172.220
 L
 
 801.100
@@ -3381,9 +3369,6 @@ Ufficio di sanità
 
 no
 
-24
-
-172.220
 L
 
 801.100
@@ -3437,6 +3422,14 @@ Farmacista cantonale
 
 no
 
+24
+
+sorveglianza sulla legalità della fabbricazione, dello
+smercio, della dispensazione e della pubblicità di agenti
+terapeutici; diritto di ottenere prelievi gratuiti; notificazione
+all’Istituto
+
+172.220
 L
 
 801.100
@@ -3474,14 +3467,6 @@ Farmacista cantonale
 
 no
 
-sorveglianza sulla legalità della fabbricazione, dello
-smercio, della dispensazione e della pubblicità di agenti
-terapeutici; diritto di ottenere prelievi gratuiti; notificazione
-all’Istituto
-
-25
-
-172.220
 L
 
 801.100
@@ -3540,6 +3525,9 @@ Farmacista cantonale
 
 no
 
+25
+
+172.220
 L
 
 801.100
@@ -3551,11 +3539,6 @@ ne con 66
 cpv. 2 lett.
 e e cpv. 3
 LATer
-
-Farmacista cantonale /
-Ufficio di sanità
-
-no
 
 L
 
@@ -3569,15 +3552,6 @@ ne con 90
 cpv. 2, 3
 LATer
 
-26
-
-divieto della dispensazione di agenti terapeutici, la loro
-CdS
-importazione ed esportazione e ordine di ritiro immediato di
-agenti terapeutici dal mercato o la diffusione di
-raccomandazioni concernenti il comportamento da
-assumere al fine di prevenire danni
-
 CdS
 
 Ufficio di sanità coadiuvato dal
@@ -3586,7 +3560,6 @@ Farmacista cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-172.220
 L
 
 801.100
@@ -3667,6 +3640,25 @@ competenza del Ministero pubblico
 
 no
 
+26
+
+divieto della dispensazione di agenti terapeutici, la loro
+CdS
+importazione ed esportazione e ordine di ritiro immediato di
+agenti terapeutici dal mercato o la diffusione di
+raccomandazioni concernenti il comportamento da
+assumere al fine di prevenire danni
+
+multe
+
+designazione altri funzionari
+
+Farmacista cantonale /
+Ufficio di sanità
+
+no
+
+172.220
 L
 
 801.100
@@ -3699,21 +3691,14 @@ ne con 70
 legge sui
 trapianti
 
+DSS
+
 Ufficio di sanità coadiuvato dal
 no
 Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-multe
-
-designazione altri funzionari
-
-DSS
-
-27
-
-172.220
 DL
 
 811.200
@@ -3835,6 +3820,9 @@ Sezione istituti e aiuto domiciliare
 
 sì
 
+27
+
+172.220
 L
 
 873.100
@@ -3873,6 +3861,14 @@ Art.
 
 Oggetto
 
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
 L
 
 173.100
@@ -3883,6 +3879,10 @@ pubblicazione concorsi per la nomina o l’incarico di
 docenti sul FU, annullamento, sospensione della
 procedura assunzione
 
+DECS
+
+sì
+
 L
 
 173.100
@@ -3892,27 +3892,12 @@ L
 ammissione o esclusione dei concorrenti ai colloqui
 d’assunzione
 
-28
-
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
-DECS
-
-sì
-
 CdS
 
 DECS
 
 sì
 
-172.220
 L
 
 173.100
@@ -3981,6 +3966,15 @@ manutenzione
 
 no
 
+Ufficio della geomatica
+
+no
+
+- fino a fr. 30’000: SST
+- fino a fr. 100’000: DSTM
+
+no
+
 DIPARTIMENTO DEL TERRITORIO (DT)
 Atto
 
@@ -3989,10 +3983,6 @@ N.
 Art.
 
 Oggetto
-
-Competenza
-originaria
-CdS
 
 L
 
@@ -4009,10 +3999,6 @@ L
 
 18a
 
-Ufficio della geomatica
-
-no
-
 L
 
 445.100
@@ -4027,11 +4013,13 @@ CdS
 monumenti appartenenti ad enti di diritto pubblico o
 privato
 
-- fino a fr. 30’000: SST
-- fino a fr. 100’000: DSTM
+28
 
-no
+Competenza
+originaria
+CdS
 
+172.220
 L
 
 445.100
@@ -4091,9 +4079,6 @@ SST
 
 no
 
-29
-
-172.220
 L
 
 600.100
@@ -4215,6 +4200,9 @@ DT
 
 Ufficio delle domande di costruzione no
 
+29
+
+172.220
 L
 
 705.100
@@ -4293,9 +4281,6 @@ DT
 
 Ufficio delle domande di costruzione no
 
-30
-
-172.220
 L
 
 722.100
@@ -4441,6 +4426,9 @@ Ufficio della natura e del paesaggio
 
 sì
 
+30
+
+172.220
 L
 
 726.100
@@ -4501,9 +4489,6 @@ Sezione della mobilità
 
 no
 
-31
-
-172.220
 L
 
 726.100
@@ -4512,21 +4497,17 @@ L
 
 ordine di sostituzione del sentiero escursionistico
 
+DT
+
+Sezione della mobilità
+
+no
+
 L
 
 730.100
 
 43
-
-R
-
-730.110
-
-L
-
-Sezione della mobilità
-
-no
 
 singole assegnazioni di lavori a ditte titolari di contratti di CdS
 durata
@@ -4539,6 +4520,10 @@ costruzioni
 
 no
 
+R
+
+730.110
+
 13a cpv. 1
 
 autorizzazione a svolgere la commessa nella forma
@@ -4549,6 +4534,8 @@ CdS
 Divisione delle costruzioni
 
 no
+
+L
 
 752.100
 
@@ -4638,11 +4625,23 @@ dell’acqua e del suolo
 Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 
+no
+
+31
+
+172.220
 L
 
 833.100
 
 44 e segg.
+
+autorizzazione preventiva a costruire impianti di
+fognatura
+ordini di allacciamento alla rete delle canalizzazioni o
+per sistemi speciali di evacuazione e depurazione
+
+DT
 
 L
 
@@ -4650,29 +4649,6 @@ L
 
 45-50
 
-autorizzazione preventiva a costruire impianti di
-fognatura
-ordini di allacciamento alla rete delle canalizzazioni o
-per sistemi speciali di evacuazione e depurazione
-
-32
-
-DT
-
-DT
-Dipartimento
-
-no
-
-Sezione della protezione dell’aria
-no
-dell’acqua e del suolo
-Ufficio competente della Sezione
-no
-della protezione dell’aria dell’acqua
-e del suolo
-
-172.220
 L
 
 833.100
@@ -4683,18 +4659,6 @@ approvazione impianti comunali o consortili per
 l’evacuazione o depurazione delle acque
 
 DA
-
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per progetti
-generali consortili equiparabili ad un
-Piano generale di smaltimento
 
 L
 
@@ -4819,6 +4783,32 @@ e dell’approvigionamento idrico
 
 no
 
+32
+
+Dipartimento
+
+Sezione della protezione dell’aria
+no
+dell’acqua e del suolo
+Ufficio competente della Sezione
+no
+della protezione dell’aria dell’acqua
+e del suolo
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per progetti
+generali consortili equiparabili ad un
+Piano generale di smaltimento
+
+no
+
+172.220
 L
 
 833.100
@@ -4849,11 +4839,6 @@ fino a fr. 100’000: DA
 
 no
 
-no
-
-33
-
-172.220
 L
 
 833.100
@@ -5020,6 +5005,9 @@ DA
 
 no
 
+33
+
+172.220
 L
 
 922.100
@@ -5064,9 +5052,6 @@ Ufficio della caccia e della pesca
 
 no
 
-34
-
-172.220
 L
 
 922.100
@@ -5150,9 +5135,7 @@ N.
 
 Art.
 
-L
-
-173.100
+Oggetto
 
 L
 
@@ -5166,37 +5149,37 @@ L
 
 20 e 16
 
+autorizzazione alla supplenza (interna, con colleghi) e
+relative retribuzioni e alla sostituzione (esterna, con
+personale ausiliario) degli impiegati
+
 L
 
 173.100
 
+10
+
 L
 
-Oggetto
+173.100
+
+12 e 17
+
+34
 
 Competenza
 originaria
-prolungamento e anticipo scadenza dell’incarico di CdS
-apprendisti
-autorizzazione alla supplenza (interna, con colleghi) e CdS
-relative retribuzioni e alla sostituzione (esterna, con
-personale ausiliario) degli impiegati
+CdS
 
 Delega a
 
 Reclamo
-
-SRU e Direzione IAS
-
-no
 
 SRU,
 Direzione IAS e
 Direzione OSC
 
 no
-
-10
 
 riduzione del grado di occupazione su richiesta del
 dipendente e con l’accordo del funzionario dirigente
@@ -5208,10 +5191,6 @@ SRU e Direzione IAS
 
 no
 
-173.100
-
-12 e 17
-
 pubblicazione dei concorsi per la nomina o l’incarico di
 impiegati sul Foglio ufficiale, annullamento o
 sospensione della procedura di concorso
@@ -5222,6 +5201,7 @@ SRU e Direzione IAS
 
 sì
 
+172.220
 L
 
 173.100
@@ -5252,9 +5232,16 @@ SRU e Direzione IAS
 
 no
 
-35
+L
 
-172.220
+173.100
+
+CdS
+
+SRU e Direzione IAS
+
+no
+
 L
 
 173.100
@@ -5262,6 +5249,8 @@ L
 18 cpv. 2 e
 cpv. 3
 
+prolungamento e anticipo scadenza dell’incarico di
+apprendisti
 disdetta in periodo di prova e prolungo del periodo di
 prova
 
@@ -5369,6 +5358,9 @@ le acquiescenze e le desistenze
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
+35
+
+172.220
 L
 
 173.100
@@ -5379,15 +5371,21 @@ modificazione delle norme d’applicazione concernenti
 l’orario di lavoro degli impiegati (norme generali e
 assoggettamento individuale)
 
-SRU e Direzione IAS
-
-sì
-
 R
 
 173.170
 
 4
+
+L
+
+173.300
+
+L
+
+SRU e Direzione IAS
+
+sì
 
 la responsabilità per l’assunzione, la gestione e la firma SRU
 di tutti i rapporti contrattuali di lavoro con il personale di
@@ -5398,51 +5396,19 @@ Area di gestione
 
 no
 
-L
-
-173.300
-
-richieste modifica delle funzioni senza cambiamenti di
-classe di stipendio
-
-SRU e Direzione IAS
-
-no
-
-36
-
-CdS
-
-CdS
-
-172.220
-L
-
-173.300
-
 15
 
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
-L
-
-173.300
-
-22 cpv. 2
-
-L
-
-173.300
-
-L
-
-CdS
-
 SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
+
+173.300
+
+22 cpv. 2
 
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
@@ -5450,6 +5416,10 @@ mensilità
 DR
 
 no
+
+L
+
+173.300
 
 19 cpv. 2
 
@@ -5461,6 +5431,8 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
+
+L
 
 173.300
 
@@ -5494,22 +5466,6 @@ L
 
 173.300
 
-L
-
-173.600
-
-L
-
-174.100
-
-L
-
-600.100
-
-L
-
-L
-
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
 retribuzione a seguito di sentenze o errori
@@ -5519,6 +5475,23 @@ SRU
 
 no
 
+L
+
+173.300
+
+richieste modifica delle funzioni senza cambiamenti di
+classe di stipendio
+
+CdS
+
+SRU e Direzione IAS
+
+no
+
+L
+
+173.600
+
 2
 
 la responsabilità per l’assegnazione, la gestione, la
@@ -5526,27 +5499,48 @@ definizione delle condizioni d’uso e per la
 determinazione delle tasse di posteggio in seno
 all’amministrazione cantonale
 
+DFE
+
 Sezione della logistica
 Area di gestione
 
 no
 
+L
+
+174.100
+
 17
 
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità ai pensionati
-stipulazione, aggiornamento e modifica di contratti di
-CdS
-locazione
 
 DR
 
 no
 
+36
+
+CdS
+
+CdS
+
+172.220
+L
+
+600.100
+
+stipulazione, aggiornamento e modifica di contratti di
+locazione
+
+CdS
+
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
 no
+
+L
 
 600.100
 
@@ -5563,6 +5557,8 @@ CdS
 
 no
 
+L
+
 600.100
 
 alienazione di materiale tecnico, apparecchiature
@@ -5576,11 +5572,6 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
-DFE
-
-37
-
-172.220
 L
 
 600.100
@@ -5666,20 +5657,15 @@ DR
 
 no
 
+37
+
+172.220
 L
 
 600.100
 
 approvazione di liquidazioni e transazioni con
 compagnie di assicurazione per risarcimento danni
-
-CdS
-
-- fino a fr. 200’000: SRU / Ufficio
-degli stipendi e delle assicurazioni
-- oltre DR
-
-no
 
 L
 
@@ -5694,13 +5680,10 @@ attribuzione di mandati di consulenza tecnica per i
 Corpi pompieri, la lotta contro gli incendi e la polizia del
 fuoco
 
-38
-
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
-172.220
 L
 
 600.100
@@ -5773,8 +5756,6 @@ L
 
 600.100
 
-3
-
 concessione dello svincolo di cauzione per lavori di
 costruzione gestiti dalla Sezione della logistica
 
@@ -5784,11 +5765,30 @@ SL
 
 no
 
+38
+
+3
+
+CdS
+
+- fino a fr. 200’000: SRU / Ufficio
+degli stipendi e delle assicurazioni
+- oltre DR
+
+no
+
+172.220
 L
 
 600.100
 
 3
+
+L
+
+600.100
+
+L
 
 firma di contratti d’appalto e di mandato, di accordi e
 convenzioni in materia di costruzione, manutenzione,
@@ -5801,10 +5801,6 @@ SL
 
 no
 
-L
-
-600.100
-
 33 lett. c e 35 assunzione di impegni finanziari direttamente connessi CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
 (AACM)
@@ -5812,8 +5808,6 @@ con l’attività dell'Azienda Agraria Cantonale di Mezzana
 AACM
 
 no
-
-L
 
 600.100
 
@@ -5841,9 +5835,6 @@ SF
 
 no
 
-39
-
-172.220
 L
 
 721.100
@@ -5990,6 +5981,11 @@ Ufficio dell’ispettorato del lavoro
 
 no
 
+no
+
+39
+
+172.220
 L
 
 842.100
@@ -6068,12 +6064,6 @@ controlling
 
 no
 
-40
-
-no
-
-172.220
-
 Pubblicato nel BU 2000, 167.
 Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
@@ -6091,6 +6081,6 @@ BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 47
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18.
 
-41
+40
