@@ -3,1056 +3,172 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2024-12-10"
-source: "https://www.lexfind.ch/tolv/248127/de"
+version: "2025-01-24"
+source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 736a
-Beschluss
-über die gemeindeweise Inkraftsetzung von neuen
-Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 10. Dezember 2024)
+736a
+
+Beschluss<br>über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
+
+vom 04.07.2017 (Stand 24.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
-und auf § 69 Absatz 2 der Planungs- und Bauverordnung vom 29. Oktober 20132,
+
+gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013[^1] und auf § 69 Absatz 2 der Planungs- und Bauverordnung vom 29. Oktober 2013[^2],
+
 beschliesst:
 
-Ziff. 1
-1
+###### Ziff. 1
 
-In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a
-Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes3 gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung4 vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
-Gemeinde
+<sup>1</sup> In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes[^3] gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung[^4] vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
 
-Beschlussfassung Gemeinde
-
-Eich
-Menznau *
-
-18. Januar 2017
-21. Juni 2017
-
-1
-
-2
-3
-4
-5
-6
-
-*
-
-5
-
-Inkrafttreten
-
-6
-
-4. Juli 2017
-21. November 2017
-
-G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über
-die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das
-Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und
-Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des
-PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen
-der PBV, Stand 1. Oktober 2011.
-SRL Nr. 736
-SRL Nr. 735
-SRL Nr. 736
-gemäss § 63 PBG
-gemäss § 64 Abs. 4 PBG
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+| Gemeinde | Beschlussfassung Gemeinde[^5] | Inkrafttreten[^6] |
+|---|---|---|
+| Eich | 18. Januar 2017 | 4. Juli 2017 |
+| Menznau \* | 21. Juni 2017 | 21. November 2017 |
+| Schüpfheim \* | 4. März 2018 | 3. Juli 2018 |
+| Alberswil \* | 9. März 2018 | 19. März 2019 |
+| Wolhusen \* | 10. Februar 2019 | 2. Juli 2019 |
+| Willisau \* | 11. März 2019 | 17. September 2019 |
+| Ballwil \* | 24. Juni 2019 | 29. Oktober 2019 |
+| Root \* | 24. Juni 2019 | 19. November 2019 |
+| Sursee \* | 19. März 2019 | 26. November 2019 |
+| Escholzmatt-Marbach \* | 27. August 2019 | 11. Februar 2020 |
+| Inwil \* | 27. Mai 2019 | 24. März 2020 |
+| Hochdorf \* | 29. November 2020 | 15. Juni 2021 |
+| Nebikon \* | 24. August 2020 | 10. September 2021 |
+| Buchrain \* | 13. Juni 2021 | 14. Dezember 2021 |
+| Römerswil \* | 13. Juni 2021 | 14. Dezember 2021 |
+| Ettiswil \* | 12. Oktober 2021 | 8. Februar 2022 |
+| Buttisholz \* | 13. Juni 2021 | 31. Mai 2022 |
+| Dierikon \* | 13. Dezember 2021 | 17. Juni 2022 |
+| Roggliswil \* | 15. Februar 2022 | 20. September 2022 |
+| Dagmersellen \* | 17. Februar 2022 | 18. Oktober 2022 |
+| Schenkon \* | 26. September 2021 | 25. November 2022 |
+| Vitznau \* | 13. Februar 2022 | 28. Februar 2023 |
+| Pfaffnau \* | 5. Juli 2022 | 28. Februar 2023 |
+| Büron \* | 31. Mai 2022 | 14. März 2023 |
+| Romoos \* | 30. Mai 2022 | 28. März 2023 |
+| Hergiswil \* | 22. November 2022 | 6. Juni 2023 |
+| Doppleschwand \* | 7. November 2022 | 13. Juni 2023 |
+| Grossdietwil \* | 30. November 2022 | 27. Juni 2023 |
+| Ermensee \* | 5. September 2022 | 4. Juli 2023 |
+| Sempach \* | 5. April 2022 | 4. Juli 2023 |
+| Ufhusen \* | 1. Dezember 2022 | 8. September 2023 |
+| Schwarzenberg \* | 7. Juli 2022 | 31. Oktober 2023 |
+| Hildisrieden \* | 23. Mai 2023 | 28. November 2023 |
+| Schlierbach \* | 20. Juni 2023 | 28. November 2023 |
+| Schongau \* | 5. Juni 2023 | 12. Dezember 2023 |
+| Beromünster \* | 27. November 2022 | 9. Januar 2024 |
+| Mauensee \* | 20. Juni 2023 | 16. April 2024 |
+| Hohenrain \* | 5. Mai 2023 | 2. Juli 2024 |
+| Ebikon \* | 18. Juni 2023 | 24. September 2024 |
+| Altishofen \* | 23. Januar 2024 | 12. November 2024 |
+| Rickenbach \* | 26. Juni 2024 | 10. Dezember 2024 |
+| Werthenstein \* | 30. Oktober 2023 | 24. Januar 2025 |
 
 K 2017 1947 | G 2017-084
 
-2
-
-Nr. 736a
-
-Gemeinde
-
-Beschlussfassung Gemeinde
-
-Inkrafttreten
-
-Schüpfheim *
-Alberswil *
-Wolhusen *
-Willisau *
-Ballwil *
-Root *
-Sursee *
-Escholzmatt-Marbach *
-Inwil *
-Hochdorf *
-Nebikon *
-Buchrain *
-Römerswil *
-Ettiswil *
-Buttisholz *
-Dierikon *
-Roggliswil *
-Dagmersellen *
-Schenkon *
-Vitznau *
-Pfaffnau *
-Büron *
-Romoos *
-Hergiswil *
-Doppleschwand *
-Grossdietwil *
-Ermensee *
-Sempach *
-Ufhusen *
-Schwarzenberg *
-Hildisrieden *
-Schlierbach *
-Schongau *
-Beromünster *
-Mauensee *
-Hohenrain *
-Ebikon *
-Altishofen *
-Rickenbach *
-
-4. März 2018
-9. März 2018
-10. Februar 2019
-11. März 2019
-24. Juni 2019
-24. Juni 2019
-19. März 2019
-27. August 2019
-27. Mai 2019
-29. November 2020
-24. August 2020
-13. Juni 2021
-13. Juni 2021
-12. Oktober 2021
-13. Juni 2021
-13. Dezember 2021
-15. Februar 2022
-17. Februar 2022
-26. September 2021
-13. Februar 2022
-5. Juli 2022
-31. Mai 2022
-30. Mai 2022
-22. November 2022
-7. November 2022
-30. November 2022
-5. September 2022
-5. April 2022
-1. Dezember 2022
-7. Juli 2022
-23. Mai 2023
-20. Juni 2023
-5. Juni 2023
-27. November 2022
-20. Juni 2023
-5. Mai 2023
-18. Juni 2023
-23. Januar 2024
-26. Juni 2024
-
-3. Juli 2018
-19. März 2019
-2. Juli 2019
-17. September 2019
-29. Oktober 2019
-19. November 2019
-26. November 2019
-11. Februar 2020
-24. März 2020
-15. Juni 2021
-10. September 2021
-14. Dezember 2021
-14. Dezember 2021
-8. Februar 2022
-31. Mai 2022
-17. Juni 2022
-20. September 2022
-18. Oktober 2022
-25. November 2022
-28. Februar 2023
-28. Februar 2023
-14. März 2023
-28. März 2023
-6. Juni 2023
-13. Juni 2023
-27. Juni 2023
-4. Juli 2023
-4. Juli 2023
-8. September 2023
-31. Oktober 2023
-28. November 2023
-28. November 2023
-12. Dezember 2023
-9. Januar 2024
-16. April 2024
-2. Juli 2024
-24. September 2024
-12. November 2024
-10. Dezember 2024
-
-Nr. 736a
-
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-04.07.2017
-
-Inkrafttreten
-04.07.2017
-
-Änderung
-Erstfassung
-
-Ziff. 1 Abs. 1, Tabelle,
-"Menznau"
-Ziff. 1 Abs. 1, Tabelle,
-"Schüpfheim"
-Ziff. 1 Abs. 1, Tabelle,
-"Alberswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Wolhusen"
-Ziff. 1 Abs. 1, Tabelle,
-"Willisau"
-Ziff. 1 Abs. 1, Tabelle,
-"Ballwil"
-Ziff. 1 Abs. 1, Tabelle,
-"Root"
-Ziff. 1 Abs. 1, Tabelle,
-"Sursee"
-Ziff. 1 Abs. 1, Tabelle,
-"Escholzmatt-Marbach"
-Ziff. 1 Abs. 1, Tabelle,
-"Inwil"
-Ziff. 1 Abs. 1, Tabelle,
-"Hochdorf"
-Ziff. 1 Abs. 1, Tabelle,
-"Nebikon"
-Ziff. 1 Abs. 1, Tabelle,
-"Buchrain"
-Ziff. 1 Abs. 1, Tabelle,
-"Römerswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Ettiswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Buttisholz"
-Ziff. 1 Abs. 1, Tabelle,
-"Dierikon"
-Ziff. 1 Abs. 1, Tabelle,
-"Roggliswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Dagmersellen"
-Ziff. 1 Abs. 1, Tabelle,
-"Schenkon"
-Ziff. 1 Abs. 1, Tabelle,
-"Vitznau"
-Ziff. 1 Abs. 1, Tabelle,
-"Pfaffnau"
-Ziff. 1 Abs. 1, Tabelle,
-"Büron"
-Ziff. 1 Abs. 1, Tabelle,
-"Romoos"
-Ziff. 1 Abs. 1, Tabelle,
-"Hergiswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Doppleschwand"
-Ziff. 1 Abs. 1, Tabelle,
-"Grossdietwil"
-Ziff. 1 Abs. 1, Tabelle,
-"Ermensee"
-Ziff. 1 Abs. 1, Tabelle,
-"Sempach"
-Ziff. 1 Abs. 1, Tabelle,
-"Ufhusen"
-
-21.11.2017
-
-21.11.2017
-
-eingefügt
-
-Fundstelle G
-K 2017 1947 | G 2017084
-G 2017-103
-
-03.07.2018
-
-03.07.2018
-
-eingefügt
-
-G 2018-046
-
-19.03.2019
-
-19.03.2019
-
-eingefügt
-
-G 2019-010
-
-02.07.2019
-
-02.07.2019
-
-eingefügt
-
-G 2019-028
-
-17.09.2019
-
-17.09.2019
-
-eingefügt
-
-G 2019-040
-
-29.10.2019
-
-29.10.2019
-
-eingefügt
-
-G 2019-049
-
-19.11.2019
-
-19.11.2019
-
-eingefügt
-
-G 2019-058
-
-26.11.2019
-
-26.11.2019
-
-eingefügt
-
-G 2019-072
-
-11.02.2020
-
-11.02.2020
-
-eingefügt
-
-G 2020-014
-
-24.03.2020
-
-24.03.2020
-
-eingefügt
-
-G 2020-020
-
-15.06.2021
-
-15.06.2021
-
-eingefügt
-
-G 2021-043
-
-10.09.2021
-
-10.09.2021
-
-eingefügt
-
-G 2021-060
-
-14.12.2021
-
-14.12.2021
-
-eingefügt
-
-G 2021-091
-
-14.12.2021
-
-14.12.2021
-
-eingefügt
-
-G 2021-091
-
-08.02.2022
-
-08.02.2022
-
-eingefügt
-
-G 2022-010
-
-31.05.2022
-
-31.05.2022
-
-eingefügt
-
-G 2022-033
-
-17.06.2022
-
-17.06.2022
-
-eingefügt
-
-G 2022-036
-
-20.09.2022
-
-20.09.2022
-
-eingefügt
-
-G 2022-050
-
-18.10.2022
-
-18.10.2022
-
-eingefügt
-
-G 2022-059
-
-25.11.2022
-
-25.11.2022
-
-eingefügt
-
-G 2022-073
-
-28.02.2023
-
-28.02.2023
-
-eingefügt
-
-G 2023-023
-
-28.02.2023
-
-28.02.2023
-
-eingefügt
-
-G 2023-024
-
-14.03.2023
-
-14.03.2023
-
-eingefügt
-
-G 2023-029
-
-28.03.2023
-
-28.03.2023
-
-eingefügt
-
-G 2023-030
-
-06.06.2023
-
-06.06.2023
-
-eingefügt
-
-G 2023-054
-
-13.06.2023
-
-13.06.2023
-
-eingefügt
-
-G 2023-060
-
-27.06.2023
-
-27.06.2023
-
-eingefügt
-
-G 2023-062
-
-04.07.2023
-
-04.07.2023
-
-eingefügt
-
-G 2023-072
-
-04.07.2023
-
-04.07.2023
-
-eingefügt
-
-G 2023-073
-
-08.09.2023
-
-08.09.2023
-
-eingefügt
-
-G 2023-080
-
-4
-Element
-Ziff. 1 Abs. 1, Tabelle,
-"Schwarzenberg"
-Ziff. 1 Abs. 1, Tabelle,
-"Hildisrieden"
-Ziff. 1 Abs. 1, Tabelle,
-"Schlierbach"
-Ziff. 1 Abs. 1, Tabelle,
-"Schongau"
-Ziff. 1 Abs. 1, Tabelle,
-"Beromünster"
-Ziff. 1 Abs. 1, Tabelle,
-"Mauensee"
-Ziff. 1 Abs. 1, Tabelle,
-"Hohenrain"
-Ziff. 1 Abs. 1, Tabelle,
-"Ebikon"
-Ziff. 1 Abs. 1, Tabelle,
-"Altishofen"
-Ziff. 1 Abs. 1, Tabelle,
-"Rickenbach"
-
-Nr. 736a
-Beschlussdatum
-31.10.2023
-
-Inkrafttreten
-31.10.2023
-
-Änderung
-eingefügt
-
-Fundstelle G
-G 2023-087
-
-28.11.2023
-
-28.11.2023
-
-eingefügt
-
-G 2023-093
-
-28.11.2023
-
-28.11.2023
-
-eingefügt
-
-G 2023-093
-
-12.12.2023
-
-12.12.2023
-
-eingefügt
-
-G 2023-101
-
-09.01.2024
-
-09.01.2024
-
-eingefügt
-
-G 2024-001
-
-16.04.2024
-
-16.04.2024
-
-eingefügt
-
-G 2024-014
-
-02.07.2024
-
-02.07.2024
-
-eingefügt
-
-G 2024-046
-
-24.09.2024
-
-24.09.2024
-
-eingefügt
-
-G 2024-059
-
-12.11.2024
-
-12.11.2024
-
-eingefügt
-
-G 2024-073
-
-10.12.2024
-
-10.12.2024
-
-eingefügt
-
-G 2024-103
-
-Nr. 736a
-
-5
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-04.07.2017
-
-Inkrafttreten
-04.07.2017
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-21.11.2017
-
-21.11.2017
-
-eingefügt
-
-03.07.2018
-
-03.07.2018
-
-eingefügt
-
-G 2018-046
-
-19.03.2019
-
-19.03.2019
-
-eingefügt
-
-G 2019-010
-
-02.07.2019
-
-02.07.2019
-
-eingefügt
-
-G 2019-028
-
-17.09.2019
-
-17.09.2019
-
-eingefügt
-
-G 2019-040
-
-29.10.2019
-
-29.10.2019
-
-eingefügt
-
-G 2019-049
-
-19.11.2019
-
-19.11.2019
-
-eingefügt
-
-G 2019-058
-
-26.11.2019
-
-26.11.2019
-
-eingefügt
-
-G 2019-072
-
-11.02.2020
-
-11.02.2020
-
-eingefügt
-
-G 2020-014
-
-24.03.2020
-
-24.03.2020
-
-eingefügt
-
-G 2020-020
-
-15.06.2021
-
-15.06.2021
-
-eingefügt
-
-G 2021-043
-
-10.09.2021
-
-10.09.2021
-
-eingefügt
-
-G 2021-060
-
-14.12.2021
-
-14.12.2021
-
-eingefügt
-
-G 2021-091
-
-14.12.2021
-
-14.12.2021
-
-eingefügt
-
-G 2021-091
-
-08.02.2022
-
-08.02.2022
-
-eingefügt
-
-G 2022-010
-
-31.05.2022
-
-31.05.2022
-
-eingefügt
-
-G 2022-033
-
-17.06.2022
-
-17.06.2022
-
-eingefügt
-
-G 2022-036
-
-20.09.2022
-
-20.09.2022
-
-eingefügt
-
-G 2022-050
-
-18.10.2022
-
-18.10.2022
-
-eingefügt
-
-G 2022-059
-
-25.11.2022
-
-25.11.2022
-
-eingefügt
-
-G 2022-073
-
-28.02.2023
-
-28.02.2023
-
-eingefügt
-
-G 2023-023
-
-28.02.2023
-
-28.02.2023
-
-eingefügt
-
-G 2023-024
-
-14.03.2023
-
-14.03.2023
-
-eingefügt
-
-G 2023-029
-
-28.03.2023
-
-28.03.2023
-
-eingefügt
-
-G 2023-030
-
-06.06.2023
-
-06.06.2023
-
-eingefügt
-
-G 2023-054
-
-13.06.2023
-
-13.06.2023
-
-eingefügt
-
-G 2023-060
-
-27.06.2023
-
-27.06.2023
-
-eingefügt
-
-G 2023-062
-
-04.07.2023
-
-04.07.2023
-
-eingefügt
-
-G 2023-072
-
-04.07.2023
-
-04.07.2023
-
-eingefügt
-
-G 2023-073
-
-08.09.2023
-
-08.09.2023
-
-Ziff. 1 Abs. 1, Tabelle,
-"Menznau"
-Ziff. 1 Abs. 1, Tabelle,
-"Schüpfheim"
-Ziff. 1 Abs. 1, Tabelle,
-"Alberswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Wolhusen"
-Ziff. 1 Abs. 1, Tabelle,
-"Willisau"
-Ziff. 1 Abs. 1, Tabelle,
-"Ballwil"
-Ziff. 1 Abs. 1, Tabelle,
-"Root"
-Ziff. 1 Abs. 1, Tabelle,
-"Sursee"
-Ziff. 1 Abs. 1, Tabelle,
-"Escholzmatt-Marbach"
-Ziff. 1 Abs. 1, Tabelle,
-"Inwil"
-Ziff. 1 Abs. 1, Tabelle,
-"Hochdorf"
-Ziff. 1 Abs. 1, Tabelle,
-"Nebikon"
-Ziff. 1 Abs. 1, Tabelle,
-"Buchrain"
-Ziff. 1 Abs. 1, Tabelle,
-"Römerswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Ettiswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Buttisholz"
-Ziff. 1 Abs. 1, Tabelle,
-"Dierikon"
-Ziff. 1 Abs. 1, Tabelle,
-"Roggliswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Dagmersellen"
-Ziff. 1 Abs. 1, Tabelle,
-"Schenkon"
-Ziff. 1 Abs. 1, Tabelle,
-"Vitznau"
-Ziff. 1 Abs. 1, Tabelle,
-"Pfaffnau"
-Ziff. 1 Abs. 1, Tabelle,
-"Büron"
-Ziff. 1 Abs. 1, Tabelle,
-"Romoos"
-Ziff. 1 Abs. 1, Tabelle,
-"Hergiswil"
-Ziff. 1 Abs. 1, Tabelle,
-"Doppleschwand"
-Ziff. 1 Abs. 1, Tabelle,
-"Grossdietwil"
-Ziff. 1 Abs. 1, Tabelle,
-"Ermensee"
-Ziff. 1 Abs. 1, Tabelle,
-"Sempach"
-Ziff. 1 Abs. 1, Tabelle,
-"Ufhusen"
-
-Fundstelle G
-K 2017 1947 | G 2017084
-G 2017-103
-
-eingefügt
-
-G 2023-080
-
-6
-
-Nr. 736a
-
-Beschlussdatum
-31.10.2023
-
-Inkrafttreten
-31.10.2023
-
-28.11.2023
-
-28.11.2023
-
-28.11.2023
-
-28.11.2023
-
-12.12.2023
-
-12.12.2023
-
-09.01.2024
-
-09.01.2024
-
-16.04.2024
-
-16.04.2024
-
-02.07.2024
-
-02.07.2024
-
-24.09.2024
-
-24.09.2024
-
-12.11.2024
-
-12.11.2024
-
-10.12.2024
-
-10.12.2024
-
-Element
-Ziff. 1 Abs. 1, Tabelle,
-"Schwarzenberg"
-Ziff. 1 Abs. 1, Tabelle,
-"Hildisrieden"
-Ziff. 1 Abs. 1, Tabelle,
-"Schlierbach"
-Ziff. 1 Abs. 1, Tabelle,
-"Schongau"
-Ziff. 1 Abs. 1, Tabelle,
-"Beromünster"
-Ziff. 1 Abs. 1, Tabelle,
-"Mauensee"
-Ziff. 1 Abs. 1, Tabelle,
-"Hohenrain"
-Ziff. 1 Abs. 1, Tabelle,
-"Ebikon"
-Ziff. 1 Abs. 1, Tabelle,
-"Altishofen"
-Ziff. 1 Abs. 1, Tabelle,
-"Rickenbach"
-
-Änderung
-eingefügt
-
-Fundstelle G
-G 2023-087
-
-eingefügt
-
-G 2023-093
-
-eingefügt
-
-G 2023-093
-
-eingefügt
-
-G 2023-101
-
-eingefügt
-
-G 2024-001
-
-eingefügt
-
-G 2024-014
-
-eingefügt
-
-G 2024-046
-
-eingefügt
-
-G 2024-059
-
-eingefügt
-
-G 2024-073
-
-eingefügt
-
-G 2024-103
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 04.07.2017 | 04.07.2017 | Erstfassung | K 2017 1947 \| G 2017-084 |
+| Ziff. 1 Abs. 1, Tabelle, "Menznau" | 21.11.2017 | 21.11.2017 | eingefügt | G 2017-103 |
+| Ziff. 1 Abs. 1, Tabelle, "Schüpfheim" | 03.07.2018 | 03.07.2018 | eingefügt | G 2018-046 |
+| Ziff. 1 Abs. 1, Tabelle, "Alberswil" | 19.03.2019 | 19.03.2019 | eingefügt | G 2019-010 |
+| Ziff. 1 Abs. 1, Tabelle, "Wolhusen" | 02.07.2019 | 02.07.2019 | eingefügt | G 2019-028 |
+| Ziff. 1 Abs. 1, Tabelle, "Willisau" | 17.09.2019 | 17.09.2019 | eingefügt | G 2019-040 |
+| Ziff. 1 Abs. 1, Tabelle, "Ballwil" | 29.10.2019 | 29.10.2019 | eingefügt | G 2019-049 |
+| Ziff. 1 Abs. 1, Tabelle, "Root" | 19.11.2019 | 19.11.2019 | eingefügt | G 2019-058 |
+| Ziff. 1 Abs. 1, Tabelle, "Sursee" | 26.11.2019 | 26.11.2019 | eingefügt | G 2019-072 |
+| Ziff. 1 Abs. 1, Tabelle, "Escholzmatt-Marbach" | 11.02.2020 | 11.02.2020 | eingefügt | G 2020-014 |
+| Ziff. 1 Abs. 1, Tabelle, "Inwil" | 24.03.2020 | 24.03.2020 | eingefügt | G 2020-020 |
+| Ziff. 1 Abs. 1, Tabelle, "Hochdorf" | 15.06.2021 | 15.06.2021 | eingefügt | G 2021-043 |
+| Ziff. 1 Abs. 1, Tabelle, "Nebikon" | 10.09.2021 | 10.09.2021 | eingefügt | G 2021-060 |
+| Ziff. 1 Abs. 1, Tabelle, "Buchrain" | 14.12.2021 | 14.12.2021 | eingefügt | G 2021-091 |
+| Ziff. 1 Abs. 1, Tabelle, "Römerswil" | 14.12.2021 | 14.12.2021 | eingefügt | G 2021-091 |
+| Ziff. 1 Abs. 1, Tabelle, "Ettiswil" | 08.02.2022 | 08.02.2022 | eingefügt | G 2022-010 |
+| Ziff. 1 Abs. 1, Tabelle, "Buttisholz" | 31.05.2022 | 31.05.2022 | eingefügt | G 2022-033 |
+| Ziff. 1 Abs. 1, Tabelle, "Dierikon" | 17.06.2022 | 17.06.2022 | eingefügt | G 2022-036 |
+| Ziff. 1 Abs. 1, Tabelle, "Roggliswil" | 20.09.2022 | 20.09.2022 | eingefügt | G 2022-050 |
+| Ziff. 1 Abs. 1, Tabelle, "Dagmersellen" | 18.10.2022 | 18.10.2022 | eingefügt | G 2022-059 |
+| Ziff. 1 Abs. 1, Tabelle, "Schenkon" | 25.11.2022 | 25.11.2022 | eingefügt | G 2022-073 |
+| Ziff. 1 Abs. 1, Tabelle, "Vitznau" | 28.02.2023 | 28.02.2023 | eingefügt | G 2023-023 |
+| Ziff. 1 Abs. 1, Tabelle, "Pfaffnau" | 28.02.2023 | 28.02.2023 | eingefügt | G 2023-024 |
+| Ziff. 1 Abs. 1, Tabelle, "Büron" | 14.03.2023 | 14.03.2023 | eingefügt | G 2023-029 |
+| Ziff. 1 Abs. 1, Tabelle, "Romoos" | 28.03.2023 | 28.03.2023 | eingefügt | G 2023-030 |
+| Ziff. 1 Abs. 1, Tabelle, "Hergiswil" | 06.06.2023 | 06.06.2023 | eingefügt | G 2023-054 |
+| Ziff. 1 Abs. 1, Tabelle, "Doppleschwand" | 13.06.2023 | 13.06.2023 | eingefügt | G 2023-060 |
+| Ziff. 1 Abs. 1, Tabelle, "Grossdietwil" | 27.06.2023 | 27.06.2023 | eingefügt | G 2023-062 |
+| Ziff. 1 Abs. 1, Tabelle, "Ermensee" | 04.07.2023 | 04.07.2023 | eingefügt | G 2023-072 |
+| Ziff. 1 Abs. 1, Tabelle, "Sempach" | 04.07.2023 | 04.07.2023 | eingefügt | G 2023-073 |
+| Ziff. 1 Abs. 1, Tabelle, "Ufhusen" | 08.09.2023 | 08.09.2023 | eingefügt | G 2023-080 |
+| Ziff. 1 Abs. 1, Tabelle, "Schwarzenberg" | 31.10.2023 | 31.10.2023 | eingefügt | G 2023-087 |
+| Ziff. 1 Abs. 1, Tabelle, "Hildisrieden" | 28.11.2023 | 28.11.2023 | eingefügt | G 2023-093 |
+| Ziff. 1 Abs. 1, Tabelle, "Schlierbach" | 28.11.2023 | 28.11.2023 | eingefügt | G 2023-093 |
+| Ziff. 1 Abs. 1, Tabelle, "Schongau" | 12.12.2023 | 12.12.2023 | eingefügt | G 2023-101 |
+| Ziff. 1 Abs. 1, Tabelle, "Beromünster" | 09.01.2024 | 09.01.2024 | eingefügt | G 2024-001 |
+| Ziff. 1 Abs. 1, Tabelle, "Mauensee" | 16.04.2024 | 16.04.2024 | eingefügt | G 2024-014 |
+| Ziff. 1 Abs. 1, Tabelle, "Hohenrain" | 02.07.2024 | 02.07.2024 | eingefügt | G 2024-046 |
+| Ziff. 1 Abs. 1, Tabelle, "Ebikon" | 24.09.2024 | 24.09.2024 | eingefügt | G 2024-059 |
+| Ziff. 1 Abs. 1, Tabelle, "Altishofen" | 12.11.2024 | 12.11.2024 | eingefügt | G 2024-073 |
+| Ziff. 1 Abs. 1, Tabelle, "Rickenbach" | 10.12.2024 | 10.12.2024 | eingefügt | G 2024-103 |
+| Ziff. 1 Abs. 1, Tabelle, "Werthenstein" | 24.01.2025 | 24.01.2025 | eingefügt | G 2025-017 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.07.2017 | 04.07.2017 | Erlass | Erstfassung | K 2017 1947 \| G 2017-084 |
+| 21.11.2017 | 21.11.2017 | Ziff. 1 Abs. 1, Tabelle, "Menznau" | eingefügt | G 2017-103 |
+| 03.07.2018 | 03.07.2018 | Ziff. 1 Abs. 1, Tabelle, "Schüpfheim" | eingefügt | G 2018-046 |
+| 19.03.2019 | 19.03.2019 | Ziff. 1 Abs. 1, Tabelle, "Alberswil" | eingefügt | G 2019-010 |
+| 02.07.2019 | 02.07.2019 | Ziff. 1 Abs. 1, Tabelle, "Wolhusen" | eingefügt | G 2019-028 |
+| 17.09.2019 | 17.09.2019 | Ziff. 1 Abs. 1, Tabelle, "Willisau" | eingefügt | G 2019-040 |
+| 29.10.2019 | 29.10.2019 | Ziff. 1 Abs. 1, Tabelle, "Ballwil" | eingefügt | G 2019-049 |
+| 19.11.2019 | 19.11.2019 | Ziff. 1 Abs. 1, Tabelle, "Root" | eingefügt | G 2019-058 |
+| 26.11.2019 | 26.11.2019 | Ziff. 1 Abs. 1, Tabelle, "Sursee" | eingefügt | G 2019-072 |
+| 11.02.2020 | 11.02.2020 | Ziff. 1 Abs. 1, Tabelle, "Escholzmatt-Marbach" | eingefügt | G 2020-014 |
+| 24.03.2020 | 24.03.2020 | Ziff. 1 Abs. 1, Tabelle, "Inwil" | eingefügt | G 2020-020 |
+| 15.06.2021 | 15.06.2021 | Ziff. 1 Abs. 1, Tabelle, "Hochdorf" | eingefügt | G 2021-043 |
+| 10.09.2021 | 10.09.2021 | Ziff. 1 Abs. 1, Tabelle, "Nebikon" | eingefügt | G 2021-060 |
+| 14.12.2021 | 14.12.2021 | Ziff. 1 Abs. 1, Tabelle, "Buchrain" | eingefügt | G 2021-091 |
+| 14.12.2021 | 14.12.2021 | Ziff. 1 Abs. 1, Tabelle, "Römerswil" | eingefügt | G 2021-091 |
+| 08.02.2022 | 08.02.2022 | Ziff. 1 Abs. 1, Tabelle, "Ettiswil" | eingefügt | G 2022-010 |
+| 31.05.2022 | 31.05.2022 | Ziff. 1 Abs. 1, Tabelle, "Buttisholz" | eingefügt | G 2022-033 |
+| 17.06.2022 | 17.06.2022 | Ziff. 1 Abs. 1, Tabelle, "Dierikon" | eingefügt | G 2022-036 |
+| 20.09.2022 | 20.09.2022 | Ziff. 1 Abs. 1, Tabelle, "Roggliswil" | eingefügt | G 2022-050 |
+| 18.10.2022 | 18.10.2022 | Ziff. 1 Abs. 1, Tabelle, "Dagmersellen" | eingefügt | G 2022-059 |
+| 25.11.2022 | 25.11.2022 | Ziff. 1 Abs. 1, Tabelle, "Schenkon" | eingefügt | G 2022-073 |
+| 28.02.2023 | 28.02.2023 | Ziff. 1 Abs. 1, Tabelle, "Vitznau" | eingefügt | G 2023-023 |
+| 28.02.2023 | 28.02.2023 | Ziff. 1 Abs. 1, Tabelle, "Pfaffnau" | eingefügt | G 2023-024 |
+| 14.03.2023 | 14.03.2023 | Ziff. 1 Abs. 1, Tabelle, "Büron" | eingefügt | G 2023-029 |
+| 28.03.2023 | 28.03.2023 | Ziff. 1 Abs. 1, Tabelle, "Romoos" | eingefügt | G 2023-030 |
+| 06.06.2023 | 06.06.2023 | Ziff. 1 Abs. 1, Tabelle, "Hergiswil" | eingefügt | G 2023-054 |
+| 13.06.2023 | 13.06.2023 | Ziff. 1 Abs. 1, Tabelle, "Doppleschwand" | eingefügt | G 2023-060 |
+| 27.06.2023 | 27.06.2023 | Ziff. 1 Abs. 1, Tabelle, "Grossdietwil" | eingefügt | G 2023-062 |
+| 04.07.2023 | 04.07.2023 | Ziff. 1 Abs. 1, Tabelle, "Ermensee" | eingefügt | G 2023-072 |
+| 04.07.2023 | 04.07.2023 | Ziff. 1 Abs. 1, Tabelle, "Sempach" | eingefügt | G 2023-073 |
+| 08.09.2023 | 08.09.2023 | Ziff. 1 Abs. 1, Tabelle, "Ufhusen" | eingefügt | G 2023-080 |
+| 31.10.2023 | 31.10.2023 | Ziff. 1 Abs. 1, Tabelle, "Schwarzenberg" | eingefügt | G 2023-087 |
+| 28.11.2023 | 28.11.2023 | Ziff. 1 Abs. 1, Tabelle, "Hildisrieden" | eingefügt | G 2023-093 |
+| 28.11.2023 | 28.11.2023 | Ziff. 1 Abs. 1, Tabelle, "Schlierbach" | eingefügt | G 2023-093 |
+| 12.12.2023 | 12.12.2023 | Ziff. 1 Abs. 1, Tabelle, "Schongau" | eingefügt | G 2023-101 |
+| 09.01.2024 | 09.01.2024 | Ziff. 1 Abs. 1, Tabelle, "Beromünster" | eingefügt | G 2024-001 |
+| 16.04.2024 | 16.04.2024 | Ziff. 1 Abs. 1, Tabelle, "Mauensee" | eingefügt | G 2024-014 |
+| 02.07.2024 | 02.07.2024 | Ziff. 1 Abs. 1, Tabelle, "Hohenrain" | eingefügt | G 2024-046 |
+| 24.09.2024 | 24.09.2024 | Ziff. 1 Abs. 1, Tabelle, "Ebikon" | eingefügt | G 2024-059 |
+| 12.11.2024 | 12.11.2024 | Ziff. 1 Abs. 1, Tabelle, "Altishofen" | eingefügt | G 2024-073 |
+| 10.12.2024 | 10.12.2024 | Ziff. 1 Abs. 1, Tabelle, "Rickenbach" | eingefügt | G 2024-103 |
+| 24.01.2025 | 24.01.2025 | Ziff. 1 Abs. 1, Tabelle, "Werthenstein" | eingefügt | G 2025-017 |
+
+[^1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
+[^2]: SRL Nr. 736
+[^3]: SRL Nr. 735
+[^4]: SRL Nr. 736
+[^5]: gemäss § 63 PBG
+[^6]: gemäss § 64 Abs. 4 PBG
