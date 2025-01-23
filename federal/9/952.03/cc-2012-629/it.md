@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2012-629-20250101-it-xml-10.xml"
+version: "2025-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20250124/it/xml/fedlex-data-admin-ch-eli-cc-2012-629-20250124-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui fondi propri e sulla ripartizione dei rischi delle banche<br>e 
 
 (Ordinanza sui fondi propri, OFoP)
 
-del 1° giugno 2012 (Stato 1° gennaio 2025)
+del 1° giugno 2012 (Stato 24 gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1542,15 +1542,15 @@ Se le esigenze di cui ai capoversi 1–3 non sono adempiute, il fattore di ponde
   - 3. ogni altra controparte: al fattore di ponderazione del rischio della controparte;
 - b. per immobili d’abitazione o commerciali non a uso proprio: al 150 per cento.
 
-<sup>6</sup> Per i crediti di rango posteriore il fattore di ponderazione del rischio secondo l’allegato 3 numero 3 risultante dal tasso di anticipo va moltiplicato per 1,25, a meno che corrisponda al fattore più basso nel singolo caso secondo l’allegato 3 numeri 3.1–3.4. Il fattore di ponderazione del rischio che ne deriva corrisponde al massimo al fattore di cui al capoverso 5.
+<sup>6</sup> Per i crediti di rango posteriore il fattore di ponderazione del rischio secondo l’allegato 3 numero 3 risultante dal tasso di anticipo va moltiplicato per 1,25, a meno che corrisponda al fattore più basso nel singolo caso secondo l’allegato 3 numeri 3.1–3.4. Il fattore di ponderazione del rischio che ne deriva corrisponde al massimo al fattore di cui al capoverso 5.[^174]
 
-###### Art. 72d[^174] Posizioni garantite direttamente o indirettamente da pegno immobiliare: sostenibilità
+###### Art. 72d[^175] Posizioni garantite direttamente o indirettamente da pegno immobiliare: sostenibilità
 
 <sup>1</sup> Le banche devono assicurare mediante direttive interne che la sostenibilità dei crediti concessi sia garantita in modo durevole e sistematico. A tal fine devono basarsi su costi figurativi calcolati secondo criteri improntati alla cautela.
 
 <sup>2</sup> La FINMA disciplina in dettaglio le prescrizioni relative alle direttive interne, precisando in particolare cosa si intende per garanzia durevole e sistematica della sostenibilità e per calcolo dei costi figurativi improntato alla cautela.
 
-###### Art. 72e[^175] Posizioni garantite direttamente o indirettamente da pegno immobiliare: crediti di costruzione e crediti per terreni edificabili
+###### Art. 72e[^176] Posizioni garantite direttamente o indirettamente da pegno immobiliare: crediti di costruzione e crediti per terreni edificabili
 
 <sup>1</sup> I crediti di costruzione sono crediti per l’urbanizzazione e la costruzione di immobili. I crediti per terreni edificabili sono crediti per l’acquisto di fondi finalizzato all’urbanizzazione e alla costruzione.
 
@@ -1562,34 +1562,34 @@ Se le esigenze di cui ai capoversi 1–3 non sono adempiute, il fattore di ponde
 
 <sup>5</sup> I crediti di costruzione e i crediti per terreni edificabili relativi a immobili commerciali non a uso proprio sono ponderati al 150 per cento.
 
-###### Art. 72f[^176] Posizioni garantite direttamente o indirettamente da pegno immobiliare: considerazione di misure di riduzione dei rischi
+###### Art. 72f[^177] Posizioni garantite direttamente o indirettamente da pegno immobiliare: considerazione di misure di riduzione dei rischi
 
 <sup>1</sup> Le misure di riduzione dei rischi (art. 61) possono essere considerate nel calcolo delle posizioni garantite direttamente o indirettamente da pegno immobiliare da ponderare in funzione del rischio, sempreché non siano già state considerate nel calcolo del tasso di anticipo secondo l’articolo 72*a* capoverso 3.
 
 <sup>2</sup>
 
-I patrimoni di previdenza costituiti in pegno conformemente all’articolo 30*b*LPP[^177] e all’articolo 4 dell’ordinanza del 13 novembre 1985[^178] sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute possono essere considerati nel quadro della computabilità di cui all’articolo 61, sempreché:
+I patrimoni di previdenza costituiti in pegno conformemente all’articolo 30*b*LPP[^178] e all’articolo 4 dell’ordinanza del 13 novembre 1985[^179] sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute possono essere considerati nel quadro della computabilità di cui all’articolo 61, sempreché:
 
 - a. la costituzione in pegno sussista come copertura supplementare di un credito garantito da pegno immobiliare;
 - b. l’immobile sia un immobile d’abitazione a uso proprio; e
 - c. le esigenze minime di cui all’articolo 72*c* capoverso 3 siano adempiute.
 
-###### Art. 72g[^179] Posizioni garantite direttamente o indirettamente da pegno immobiliare: disposizioni di esecuzione tecniche
+###### Art. 72g[^180] Posizioni garantite direttamente o indirettamente da pegno immobiliare: disposizioni di esecuzione tecniche
 
-La FINMA emana disposizioni di esecuzione tecniche relative alle posizioni garantite direttamente o indirettamente da pegno immobiliare. A tale scopo si fonda sullo standard CRE[^180]. In deroga allo standard CRE, essa disciplina nel quadro dell’articolo 72*f* capoverso 2 la computabilità di patrimoni di previdenza costituiti in pegno.
+La FINMA emana disposizioni di esecuzione tecniche relative alle posizioni garantite direttamente o indirettamente da pegno immobiliare. A tale scopo si fonda sullo standard CRE[^181]. In deroga allo standard CRE, essa disciplina nel quadro dell’articolo 72*f* capoverso 2 la computabilità di patrimoni di previdenza costituiti in pegno.
 
-###### Art. 73 Strumenti partecipativi[^181]
+###### Art. 73 Strumenti partecipativi[^182]
 
-Le posizioni nette in strumenti partecipativi devono essere ponderate conformemente all’allegato 4. Sono escluse le quote di posizioni nette che:[^182]
+Le posizioni nette in strumenti partecipativi devono essere ponderate conformemente all’allegato 4. Sono escluse le quote di posizioni nette che:[^183]
 
 - a. devono essere dedotte dalle componenti dei fondi propri conformemente agli articoli 31–40; o
 - b. devono essere ponderate conformemente all’articolo 40 capoverso 2.
 
-###### Art. 74 a 76[^183]
+###### Art. 74 a 76[^184]
 
 ### Sezione 4: Approccio basato sui rating interni
 
-###### Art. 77[^184]
+###### Art. 77[^185]
 
 <sup>1</sup>
 
@@ -1604,15 +1604,15 @@ Le banche che applicano l’IRB per il calcolo dei fondi propri minimi relativi 
 
 <sup>4</sup> Per le posizioni in stato di default si applica un fattore di ponderazione del rischio pari al 100 per cento dopo aver dedotto le singole rettifiche di valore nonché gli storni parziali.
 
-<sup>5</sup> La FINMA emana disposizioni di esecuzione tecniche relative all’IRB. A tale scopo si fonda sullo standard CRE[^185], ma al fine di tenere conto della prassi delle banche svizzere può prevedere deroghe nell’assegnazione delle posizioni alle classi di posizione e nella definizione della perdita su crediti «lombard».
+<sup>5</sup> La FINMA emana disposizioni di esecuzione tecniche relative all’IRB. A tale scopo si fonda sullo standard CRE[^186], ma al fine di tenere conto della prassi delle banche svizzere può prevedere deroghe nell’assegnazione delle posizioni alle classi di posizione e nella definizione della perdita su crediti «lombard».
 
 <sup>6</sup> In assenza di regolamentazione in ambito di IRB, si applicano per analogia le disposizioni dell’AS-BRI.
 
-### Sezione 5:[^186] Disposizioni comuni per la ponderazione in funzione del rischio secondo l’AS-BRI e l’IRB
+### Sezione 5:[^187] Disposizioni comuni per la ponderazione in funzione del rischio secondo l’AS-BRI e l’IRB
 
 ###### Art. 77a Controparti centrali e membri compensatori
 
-<sup>1</sup> Gli articoli 77*a*–77*e* si applicano alle transazioni con controparti centrali di cui all’articolo 48 della legge del 19 giugno 2015[^187] sull’infrastruttura finanziaria.
+<sup>1</sup> Gli articoli 77*a*–77*e* si applicano alle transazioni con controparti centrali di cui all’articolo 48 della legge del 19 giugno 2015[^188] sull’infrastruttura finanziaria.
 
 <sup>2</sup>
 
@@ -1652,7 +1652,7 @@ Per attività di negoziazione si intendono:
 
 <sup>3</sup> Per le posizioni in relazione a operazioni di cassa si applica l’articolo 77*f*. Per i contributi al fondo di garanzia che coprono soltanto il rischio di regolamento delle operazioni di cassa si applica un fattore di ponderazione del rischio pari allo 0 per cento.
 
-<sup>4</sup> La FINMA emana disposizioni di esecuzione tecniche relative al calcolo dei fondi propri minimi di cui al capoverso 1 e alla gestione del rischio in relazione a posizioni nei confronti di controparti centrali, membri compensatori e clienti di membri compensatori. A tale scopo si fonda sullo standard CRE[^188].
+<sup>4</sup> La FINMA emana disposizioni di esecuzione tecniche relative al calcolo dei fondi propri minimi di cui al capoverso 1 e alla gestione del rischio in relazione a posizioni nei confronti di controparti centrali, membri compensatori e clienti di membri compensatori. A tale scopo si fonda sullo standard CRE[^189].
 
 ###### Art. 77c Fondi propri minimi: posizioni nei confronti di controparti centrali non qualificate
 
@@ -1710,7 +1710,7 @@ Le posizioni risultanti da transazioni non regolate in valuta, in valori mobilia
 
 ###### Art. 77g Rischio CVA: fondi propri minimi
 
-<sup>1</sup> Le banche devono coprire con fondi propri minimi il rischio CVA. La FINMA disciplina quali derivati e operazioni di finanziamento di titoli devono essere esclusi dalla copertura del rischio CVA. A tale scopo si fonda sul numero 50 dello standard minimo di Basilea per il calcolo delle posizioni ponderate in funzione dei rischi di mercato (MAR)[^189].
+<sup>1</sup> Le banche devono coprire con fondi propri minimi il rischio CVA. La FINMA disciplina quali derivati e operazioni di finanziamento di titoli devono essere esclusi dalla copertura del rischio CVA. A tale scopo si fonda sul numero 50 dello standard minimo di Basilea per il calcolo delle posizioni ponderate in funzione dei rischi di mercato (MAR)[^190].
 
 <sup>2</sup>
 
@@ -1731,7 +1731,7 @@ Le banche che applicano l’approccio base per calcolare i fondi propri minimi p
 - a. approccio base ridotto;
 - b. approccio base integrale.
 
-<sup>2</sup> La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sul numero 50 MAR[^190].
+<sup>2</sup> La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sul numero 50 MAR[^191].
 
 ###### Art. 77i Rischio CVA: approccio semplificato
 
@@ -1747,19 +1747,19 @@ Le banche che applicano l’approccio base per calcolare i fondi propri minimi p
 
 <sup>2</sup> L’approccio avanzato può essere combinato con l’approccio base. Per il calcolo dei fondi propri minimi relativi al rischio CVA su base consolidata è possibile anche una combinazione con l’approccio semplificato, sempreché questo venga applicato dalle società del gruppo da consolidare attive nel settore finanziario con un rischio CVA non rilevante su base consolidata.
 
-<sup>3</sup> La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sul numero 50 MAR[^191].
+<sup>3</sup> La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sul numero 50 MAR[^192].
 
 ## Capitolo 3: ...
 
-###### Art. 78 e 79[^192]
+###### Art. 78 e 79[^193]
 
 ## Capitolo 4: Rischi di mercato
 
 ### Sezione 1: In generale
 
-###### Art. 80[^193]
+###### Art. 80[^194]
 
-###### Art. 81[^194] Definizione
+###### Art. 81[^195] Definizione
 
 È definito rischio di mercato il pericolo di perdite su posizioni in bilancio o fuori bilancio consecutive a fluttuazioni dei prezzi di mercato, riguardanti in particolare:
 
@@ -1769,13 +1769,13 @@ Le banche che applicano l’approccio base per calcolare i fondi propri minimi p
 - d. oro (rischio di prezzo dell’oro);
 - e. materie prime, inclusi i metalli preziosi, ad eccezione dell’oro, ed elettricità (rischio delle materie prime).
 
-###### Art. 81a[^195] Fondi propri minimi da calcolare per i rischi di mercato
+###### Art. 81a[^196] Fondi propri minimi da calcolare per i rischi di mercato
 
 <sup>1</sup> Per le posizioni del portafoglio di negoziazione vanno calcolati i fondi propri minimi che sono necessari per la copertura di tutti i rischi di mercato.
 
 <sup>2</sup> Per le posizioni del portafoglio della banca vanno calcolati i fondi propri minimi che sono necessari per la copertura del rischio di cambio, del rischio di prezzo dell’oro e del rischio delle materie prime.
 
-###### Art. 81b[^196] Eccezioni per il rischio di cambio
+###### Art. 81b[^197] Eccezioni per il rischio di cambio
 
 <sup>1</sup> Le posizioni che devono essere dedotte dai fondi propri computabili conformemente agli articoli 32–40 possono essere escluse dal calcolo dei fondi propri minimi per la copertura del rischio di cambio.
 
@@ -1790,9 +1790,9 @@ Le posizioni assunte o mantenute per coprire interamente o parzialmente contro i
 - e. l’esclusione di posizioni e delle loro coperture deve essere coerente; le posizioni escluse restano escluse per tutta la loro durata;
 - f. la banca deve poter fornire alla FINMA in qualsiasi momento un inventario completo di tutte le posizioni escluse.
 
-<sup>3</sup> La FINMA disciplina le prescrizioni relative alle direttive interne di cui al capoverso 2 lettera d emanando disposizioni di esecuzione tecniche. A tale scopo si fonda sul numero 11.3 MAR[^197].
+<sup>3</sup> La FINMA disciplina le prescrizioni relative alle direttive interne di cui al capoverso 2 lettera d emanando disposizioni di esecuzione tecniche. A tale scopo si fonda sul numero 11.3 MAR[^198].
 
-###### Art. 81c[^198] Strumenti di capitale proprio di imprese attive nel settore finanziario
+###### Art. 81c[^199] Strumenti di capitale proprio di imprese attive nel settore finanziario
 
 <sup>1</sup> Le posizioni che devono essere dedotte dai fondi propri computabili conformemente agli articoli 32–40 o ponderate al 1250 per cento ai fini del calcolo dei fondi propri minimi non possono essere considerate anche nel calcolo dei fondi propri relativi ai rischi di mercato.
 
@@ -1803,7 +1803,7 @@ Previa approvazione della FINMA, la banca può considerare nel calcolo dei fondi
 - a. sia un «market maker» attivo su tali strumenti; e
 - b. disponga di sistemi e controlli adeguati per la negoziazione di tali posizioni.
 
-###### Art. 82[^199] Approcci di calcolo
+###### Art. 82[^200] Approcci di calcolo
 
 <sup>1</sup>
 
@@ -1822,7 +1822,7 @@ Per le posizioni seguenti i fondi propri minimi non possono essere calcolati sec
 - a. cartolarizzazioni;
 - b. quote di patrimoni collettivi gestiti che secondo l’articolo 5 capoverso 3 lettera c sono assegnati al portafoglio di negoziazione e delle quali non è possibile conoscere con precisione gli investimenti sottostanti.
 
-### Sezione 2:[^200] Approccio standard semplice dei rischi di mercato
+### Sezione 2:[^201] Approccio standard semplice dei rischi di mercato
 
 ###### Art. 83 Applicazione
 
@@ -1864,7 +1864,7 @@ Il fattore scalare ammonta a:
 - c. 1,2 per il rischio di cambio e il rischio di prezzo dell’oro;
 - d. 1,9 per il rischio delle materie prime.
 
-<sup>4</sup> La FINMA emana disposizioni di esecuzione tecniche relative al calcolo dei fondi propri minimi secondo l’approccio standard semplice dei rischi di mercato. A tale scopo si fonda sullo standard MAR[^201].
+<sup>4</sup> La FINMA emana disposizioni di esecuzione tecniche relative al calcolo dei fondi propri minimi secondo l’approccio standard semplice dei rischi di mercato. A tale scopo si fonda sullo standard MAR[^202].
 
 ###### Art. 84 Rischi di tasso d’interesse nel portafoglio di negoziazione
 
@@ -1878,7 +1878,7 @@ Il fattore scalare ammonta a:
 
 <sup>2</sup> I fondi propri minimi prima della moltiplicazione per il fattore scalare che sono necessari per la copertura del rischio azionario generico di tali posizioni ammontano all’8 per cento della somma dell’importo assoluto delle posizioni nette per mercato nazionale.
 
-<sup>3</sup> La FINMA disciplina i criteri degli indici azionari cui possono essere applicate aliquote percentuali derogatorie e fissa queste aliquote percentuali. A tale scopo si fonda sullo standard MAR[^202].
+<sup>3</sup> La FINMA disciplina i criteri degli indici azionari cui possono essere applicate aliquote percentuali derogatorie e fissa queste aliquote percentuali. A tale scopo si fonda sullo standard MAR[^203].
 
 ###### Art. 86 Rischi di cambio e rischi di prezzo dell’oro nel portafoglio della banca e nel portafoglio di negoziazione
 
@@ -1890,30 +1890,30 @@ Il fattore scalare ammonta a:
 
 I fondi propri minimi prima della moltiplicazione per il fattore scalare che sono necessari per la copertura del rischio delle materie prime delle posizioni assegnate al portafoglio della banca o al portafoglio di negoziazione corrispondono alla somma dei valori determinati per ogni materia prima applicando la procedura del segmento di scadenza o la procedura semplificata. Tutti i valori devono essere calcolati con lo stesso metodo.
 
-### Sezione 3:[^203] Approccio standard dei rischi di mercato
+### Sezione 3:[^204] Approccio standard dei rischi di mercato
 
 ###### Art. 87
 
 <sup>1</sup> Le banche che non applicano l’approccio standard semplice dei rischi di mercato e non dispongono di un’autorizzazione per l’applicazione dell’approccio modello dei rischi di mercato devono calcolare i fondi propri minimi secondo l’approccio standard dei rischi di mercato.
 
-<sup>2</sup> La FINMA emana disposizioni di esecuzione tecniche relative al calcolo dei fondi propri minimi secondo l’approccio standard dei rischi di mercato. A tale scopo si fonda sullo standard MAR[^204]. Essa definisce, per il calcolo dei fondi propri minimi relativi alle quote di patrimoni collettivi gestiti nel portafoglio di negoziazione, metodi alternativi che divergono solo in misura trascurabile dai metodi previsti dallo standard MAR e che riducono l’onere dell’implementazione.
+<sup>2</sup> La FINMA emana disposizioni di esecuzione tecniche relative al calcolo dei fondi propri minimi secondo l’approccio standard dei rischi di mercato. A tale scopo si fonda sullo standard MAR[^205]. Essa definisce, per il calcolo dei fondi propri minimi relativi alle quote di patrimoni collettivi gestiti nel portafoglio di negoziazione, metodi alternativi che divergono solo in misura trascurabile dai metodi previsti dallo standard MAR e che riducono l’onere dell’implementazione.
 
 ### Sezione 4: Approccio modello dei rischi di mercato
 
-###### Art. 88[^205]
+###### Art. 88[^206]
 
 <sup>1</sup> L’applicazione dell’approccio modello dei rischi di mercato esige l’autorizzazione della FINMA.
 
 <sup>2</sup>
 
-La FINMA disciplina le condizioni di autorizzazione e precisa le modalità di calcolo dei fondi propri minimi secondo l’approccio modello dei rischi di mercato. A tale scopo si fonda sullo standard MAR[^206]. Essa prevede tuttavia le seguenti deroghe allo standard MAR:
+La FINMA disciplina le condizioni di autorizzazione e precisa le modalità di calcolo dei fondi propri minimi secondo l’approccio modello dei rischi di mercato. A tale scopo si fonda sullo standard MAR[^207]. Essa prevede tuttavia le seguenti deroghe allo standard MAR:
 
 - a. esigenze supplementari relative all’infrastruttura e alla gestione del rischio, sempreché ciò sia necessario per la corretta applicazione dell’approccio modello dei rischi di mercato;
 - b. semplificazioni nella modellizzazione di quote di patrimoni collettivi gestiti nel portafoglio di negoziazione, sempreché i calcoli che ne derivano siano adeguati.
 
 <sup>3</sup> La FINMA stabilisce nel singolo caso il moltiplicatore previsto nell’approccio modello dei rischi di mercato. Il moltiplicatore ammonta almeno a 1,5. Per determinarlo, la FINMA tiene conto dell’adempimento delle condizioni di autorizzazione e dell’esattezza delle previsioni del modello di aggregazione del rischio specifico all’istituto.
 
-## Capitolo 5:[^207] Rischi operativi
+## Capitolo 5:[^208] Rischi operativi
 
 ###### Art. 89 Definizione
 
@@ -1932,7 +1932,7 @@ L’approccio standard si basa sugli indicatori seguenti:
 - c. moltiplicatore delle perdite interne («Internal Loss Multiplier», ILM);
 - d. componente di perdita («Loss Component», LC).
 
-<sup>3</sup> La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sullo standard minimo di Basilea per il calcolo delle posizioni ponderate in funzione dei rischi operativi (OPE)[^208].
+<sup>3</sup> La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sullo standard minimo di Basilea per il calcolo delle posizioni ponderate in funzione dei rischi operativi (OPE)[^209].
 
 ###### Art. 91 Calcolo dei fondi propri minimi
 
@@ -2065,13 +2065,13 @@ Nel calcolo della perdita lorda non possono essere considerati:
 
 ### Sezione 1: Oggetto
 
-###### Art. 95[^209] Grandi rischi e altri rischi di credito rilevanti
+###### Art. 95[^210] Grandi rischi e altri rischi di credito rilevanti
 
 <sup>1</sup> Sussiste un grande rischio se la posizione complessiva nei confronti di una controparte o di un gruppo di controparti associate raggiunge o supera il 10 per cento dei fondi propri di base computabili corretti conformemente agli articoli 31–40.
 
 <sup>2</sup> Le banche devono identificare i grandi rischi e gli altri rischi di credito rilevanti nei confronti di una singola controparte o di un gruppo di controparti associate, sorvegliarli e osservare i relativi obblighi di comunicazione.
 
-###### Art. 96[^210] Posizioni da considerare e posizione complessiva
+###### Art. 96[^211] Posizioni da considerare e posizione complessiva
 
 <sup>1</sup> Nell’identificazione e nella sorveglianza dei grandi rischi devono essere considerate tutte le posizioni in bilancio e fuori bilancio del portafoglio della banca e di quello di negoziazione, legate a rischi di credito o a rischi di credito della controparte, nei confronti di una singola controparte o di un gruppo di controparti associate.
 
@@ -2084,13 +2084,13 @@ Nel calcolo della posizione complessiva non devono essere considerate:
 - a. le posizioni dedotte dai fondi propri di base conformemente agli articoli 31–40 per l’importo dedotto;
 - b. le posizioni infragiornaliere nei confronti di banche.
 
-<sup>4</sup> Le posizioni che ai fini del calcolo dei fondi propri minimi sono ponderate al 1250 per cento devono essere incluse nella posizione complessiva.[^211]
+<sup>4</sup> Le posizioni che ai fini del calcolo dei fondi propri minimi sono ponderate al 1250 per cento devono essere incluse nella posizione complessiva.[^212]
 
 <sup>5</sup> La posizione complessiva nei confronti di un gruppo di controparti associate risulta dalla somma delle posizioni complessive nei confronti delle singole controparti.
 
 ### Sezione 2: Limiti massimi dei grandi rischi
 
-###### Art. 97[^212] Limite massimo dei singoli grandi rischi
+###### Art. 97[^213] Limite massimo dei singoli grandi rischi
 
 <sup>1</sup> Un grande rischio può ammontare al massimo al 25 per cento dei fondi propri di base computabili corretti conformemente agli articoli 31–40.
 
@@ -2098,18 +2098,18 @@ Nel calcolo della posizione complessiva non devono essere considerate:
 
 Questo limite massimo non si applica:
 
-- a.[^213] alle posizioni nei confronti di banche centrali, governi centrali e organizzazioni sovranazionali;
+- a.[^214] alle posizioni nei confronti di banche centrali, governi centrali e organizzazioni sovranazionali;
 - b. alle posizioni con una garanzia espressa di controparti ai sensi della lettera a;
 - c. alle posizioni coperte da garanzie finanziarie di controparti ai sensi della lettera a;
 - d. alle posizioni nei confronti di controparti centrali qualificate derivanti da prestazioni di servizi relative a compensazioni (prestazioni di servizi di compensazione).
 
 <sup>3</sup> La determinazione delle posizioni si basa sull’articolo 119 capoverso 3.
 
-###### Art. 98[^214] Limite massimo dei grandi rischi nei confronti di banche
+###### Art. 98[^215] Limite massimo dei grandi rischi nei confronti di banche
 
-Per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^215] il limite massimo di singoli grandi rischi nei confronti di banche che non hanno rilevanza sistemica e di società di intermediazione mobiliare assegnate alla classe di posizione «banche» secondo l’articolo 68 capoverso 1 ammonta al 100 per cento dei fondi propri di base computabili corretti conformemente agli articoli 31–40.
+Per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^216] il limite massimo di singoli grandi rischi nei confronti di banche che non hanno rilevanza sistemica e di società di intermediazione mobiliare assegnate alla classe di posizione «banche» secondo l’articolo 68 capoverso 1 ammonta al 100 per cento dei fondi propri di base computabili corretti conformemente agli articoli 31–40.
 
-###### Art. 99[^216] Superamento del limite massimo
+###### Art. 99[^217] Superamento del limite massimo
 
 <sup>1</sup> Il limite massimo di un grande rischio non può essere superato, salvo nei casi di cui ai capoversi 2 e 3.
 
@@ -2119,7 +2119,7 @@ Per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^215] il limite 
 
 <sup>4</sup> L’importo che supera il limite massimo a seguito di una riunione secondo il capoverso 3 non può essere ulteriormente aumentato in modo attivo. L’eccedenza deve essere eliminata entro due anni a decorrere dall’esecuzione legale della riunione.
 
-### Sezione 3:[^217] Obblighi di comunicazione in relazione ai grandi rischi e ad altri rischi di credito rilevanti
+### Sezione 3:[^218] Obblighi di comunicazione in relazione ai grandi rischi e ad altri rischi di credito rilevanti
 
 ###### Art. 100 Comunicazione dei grandi rischi e di altri rischi di credito rilevanti
 
@@ -2130,9 +2130,9 @@ La banca deve comunicare al suo organo competente per la direzione generale, la 
 - a. trimestralmente, su base individuale;
 - b. semestralmente, su base consolidata.
 
-<sup>1bis</sup> Per le comunicazioni, la banca si basa sulla chiusura allestita conformemente alle norme della FINMA per la presentazione dei conti. La FINMA disciplina le deroghe a tale principio, sempreché ciò sia necessario per una misurazione adeguata dei grandi rischi e di altri rischi di credito rilevanti nel quadro della ripartizione dei rischi.[^218]
+<sup>1bis</sup> Per le comunicazioni, la banca si basa sulla chiusura allestita conformemente alle norme della FINMA per la presentazione dei conti. La FINMA disciplina le deroghe a tale principio, sempreché ciò sia necessario per una misurazione adeguata dei grandi rischi e di altri rischi di credito rilevanti nel quadro della ripartizione dei rischi.[^219]
 
-<sup>2</sup> Le comunicazioni devono essere trasmesse entro sei settimane dalla fine del trimestre o del semestre alla società di audit ai sensi della legislazione sulle banche e alla FINMA mediante il modulo predisposto da quest’ultima.[^219]
+<sup>2</sup> Le comunicazioni devono essere trasmesse entro sei settimane dalla fine del trimestre o del semestre alla società di audit ai sensi della legislazione sulle banche e alla FINMA mediante il modulo predisposto da quest’ultima.[^220]
 
 <sup>3</sup>
 
@@ -2159,11 +2159,11 @@ Devono essere comunicati segnatamente:
 
 <sup>9</sup> La società di audit esamina i sistemi di controllo interno alla banca implementati per garantire la corretta identificazione e comunicazione dei rischi e valuta l’evoluzione di questi ultimi.
 
-###### Art. 101[^220] Comunicazione di superamenti non ammessi
+###### Art. 101[^221] Comunicazione di superamenti non ammessi
 
 Se constata che un grande rischio supera il limite massimo, senza che si tratti di un’eccezione ai sensi dell’articolo 99, la banca deve darne immediatamente comunicazione alla società di audit e alla FINMA e correggere l’eccedenza entro breve termine. Tale termine deve essere approvato dalla FINMA. Sono esclusi dall’obbligo di comunicazione immediata i superamenti del limite massimo dovuti all’osservanza del principio della contabilizzazione alla data di negoziazione e relativi a operazioni che, in base ai giorni di valuta, saranno regolate nei due giorni feriali bancari successivi o che a causa di giorni festivi all’estero saranno regolate nei tre giorni feriali bancari successivi.
 
-###### Art. 102[^221] Comunicazione di posizioni interne al gruppo
+###### Art. 102[^222] Comunicazione di posizioni interne al gruppo
 
 La banca deve redigere trimestralmente una comunicazione sulle posizioni interne al gruppo di cui all’articolo 111*a* e trasmetterla alla società di audit, alla FINMA nonché all’organo competente per la direzione generale, la vigilanza e il controllo, unitamente alla comunicazione dei grandi rischi esistenti secondo l’articolo 100. In questo contesto va operata una distinzione tra società del gruppo secondo l’articolo 111*a* capoverso 1 e società del gruppo secondo l’articolo 111*a*capoverso 3.
 
@@ -2183,15 +2183,15 @@ Le posizioni specifiche agli emittenti per impegni fissi di sottoscrizione di em
   - 5. 0,75 il quinto giorno feriale bancario dopo la liberazione dell’emissione,
   - 6. 1 dal e compreso il sesto giorno feriale bancario dopo la liberazione dell’emissione.
 
-###### Art. 104 e 105[^222]
+###### Art. 104 e 105[^223]
 
-###### Art. 106[^223] Posizioni da transazioni non regolate
+###### Art. 106[^224] Posizioni da transazioni non regolate
 
 Le transazioni non regolate dopo il quinto giorno feriale bancario (art. 77*f*) devono essere incluse nella posizione complessiva al loro valore d’esposizione.
 
-###### Art. 107 e 108[^224]
+###### Art. 107 e 108[^225]
 
-###### Art. 109[^225] Gruppo di controparti associate
+###### Art. 109[^226] Gruppo di controparti associate
 
 <sup>1</sup>
 
@@ -2224,7 +2224,7 @@ Le imprese dell’ente pubblico giuridicamente indipendenti non sono considerate
 
 Le società del gruppo costituiscono un gruppo di controparti associate nell’ottica di ogni banca del gruppo finanziario o del conglomerato finanziario.
 
-###### Art. 111a[^226] Posizioni interne al gruppo
+###### Art. 111a[^227] Posizioni interne al gruppo
 
 <sup>1</sup>
 
@@ -2239,9 +2239,9 @@ Se la banca fa parte di un gruppo finanziario o di un conglomerato finanziario s
 
 ### Sezione 5: Allentamenti e inasprimenti
 
-###### Art. 112[^227]
+###### Art. 112[^228]
 
-<sup>1</sup> La FINMA disciplina in quale misura possono essere previste agevolazioni nell’adempimento delle norme in materia di ripartizione dei rischi per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^228].
+<sup>1</sup> La FINMA disciplina in quale misura possono essere previste agevolazioni nell’adempimento delle norme in materia di ripartizione dei rischi per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^229].
 
 <sup>2</sup>
 
@@ -2258,7 +2258,7 @@ La FINMA può inoltre allentare o inasprire le norme in materia di ripartizione 
 - i. consentire, in circostanze particolari che la banca deve motivare, che le parti interessate non siano considerate un gruppo di controparti associate, anche se adempiono le condizioni previste all’articolo 109 capoverso 1;
 - j. consentire che le controparti non siano considerate un gruppo di controparti associate, a condizione che la banca dimostri che una controparte possa risolvere i problemi finanziari o l’inadempienza di una controparte strettamente legata a essa sotto il profilo economico e trovare un altro partner commerciale o un altro finanziatore entro un termine ragionevole.
 
-## Capitolo 2:[^229] Calcolo della posizione complessiva
+## Capitolo 2:[^230] Calcolo della posizione complessiva
 
 ### Sezione 1: Ponderazione
 
@@ -2270,8 +2270,8 @@ La FINMA può inoltre allentare o inasprire le norme in materia di ripartizione 
 
 Devono essere ponderate diversamente le posizioni:
 
-- a.[^230] nei confronti dei Cantoni delle classi di rating 1 e 2 secondo l’allegato 2: con l’aliquota del 20 per cento;
-- b. in obbligazioni fondiarie svizzere emesse secondo la legge del 25 giugno 1930[^231] sulle obbligazioni fondiarie: con l’aliquota del 10 per cento;
+- a.[^231] nei confronti dei Cantoni delle classi di rating 1 e 2 secondo l’allegato 2: con l’aliquota del 20 per cento;
+- b. in obbligazioni fondiarie svizzere emesse secondo la legge del 25 giugno 1930[^232] sulle obbligazioni fondiarie: con l’aliquota del 10 per cento;
 - c. in titoli di credito coperti di cui all’articolo 118 capoverso 1 lettera c: con l’aliquota del 20 per cento.
 
 ### Sezione 2: Somma
@@ -2282,21 +2282,21 @@ Per la determinazione della posizione complessiva nei confronti di una contropar
 
 ### Sezione 3: Calcolo delle posizioni in generale
 
-###### Art. 115[^232] Calcolo delle posizioni per le transazioni che presentano un rischio di credito della controparte
+###### Art. 115[^233] Calcolo delle posizioni per le transazioni che presentano un rischio di credito della controparte
 
 <sup>1</sup> I valori delle posizioni per i derivati e le operazioni con regolamento a lungo termine detenuti nel portafoglio della banca o nel portafoglio di negoziazione devono essere calcolati in relazione al rischio di credito della controparte secondo gli articoli 57 e 58.
 
 <sup>2</sup> Per i derivati non lineari detenuti nel portafoglio di negoziazione, nel valore delle posizioni devono inoltre essere calcolati i rischi di credito dei valori patrimoniali sottostanti («underlyings») ipotizzando una perdita di valore totale.
 
-<sup>3</sup> I valori delle posizioni per le operazioni di finanziamento di titoli detenute nel portafoglio della banca o nel portafoglio di negoziazione devono essere calcolati secondo l’approccio semplice o completo (art. 62); gli approcci modello non possono essere applicati. La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sullo standard minimo di Basilea per i grandi rischi (LEX)[^233].
+<sup>3</sup> I valori delle posizioni per le operazioni di finanziamento di titoli detenute nel portafoglio della banca o nel portafoglio di negoziazione devono essere calcolati secondo l’approccio semplice o completo (art. 62); gli approcci modello non possono essere applicati. La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sullo standard minimo di Basilea per i grandi rischi (LEX)[^234].
 
-###### Art. 116[^234] Altre posizioni in bilancio
+###### Art. 116[^235] Altre posizioni in bilancio
 
 Per le posizioni in bilancio detenute nel portafoglio della banca che non rientrano nel campo di applicazione dell’articolo 115, è determinante il valore contabile secondo la presentazione dei conti. Le singole rettifiche di valore possono essere dedotte. In alternativa la banca può utilizzare anche il valore lordo senza dedurre le singole rettifiche di valore e gli adeguamenti di valore.
 
 ###### Art. 117 Posizioni fuori bilancio
 
-<sup>1</sup> Le posizioni fuori bilancio detenute nel portafoglio della banca devono essere convertite nel loro equivalente di credito applicando il fattore di conversione del credito secondo l’allegato 1*a*, con un fattore pari ad almeno 0,1. Gli accantonamenti specifici possono essere dedotti.[^235]
+<sup>1</sup> Le posizioni fuori bilancio detenute nel portafoglio della banca devono essere convertite nel loro equivalente di credito applicando il fattore di conversione del credito secondo l’allegato 1*a*, con un fattore pari ad almeno 0,1. Gli accantonamenti specifici possono essere dedotti.[^236]
 
 <sup>2</sup>
 
@@ -2319,7 +2319,7 @@ La FINMA disciplina il calcolo:
 - d. delle posizioni in investimenti collettivi di capitale, cartolarizzazioni e altre strutture di investimento;
 - e. di ulteriori posizioni.
 
-<sup>2</sup> A tale scopo essa si fonda sullo standard LEX[^236]. Essa prevede agevolazioni per le banche delle categorie 3–5 secondo l’allegato 3 OBCR[^237].[^238]
+<sup>2</sup> A tale scopo essa si fonda sullo standard LEX[^237]. Essa prevede agevolazioni per le banche delle categorie 3–5 secondo l’allegato 3 OBCR[^238].[^239]
 
 ### Sezione 4: Riduzione dei rischi
 
@@ -2332,23 +2332,23 @@ Nel calcolo delle posizioni complessive è possibile considerare:
 - a. la compensazione di posizioni in bilancio («netting»);
 - b. le garanzie;
 - c. i derivati di credito;
-- d.[^239] le garanzie finanziarie riconosciute secondo l’AS-BRI.
+- d.[^240] le garanzie finanziarie riconosciute secondo l’AS-BRI.
 
 <sup>2</sup> Su richiesta, le banche devono comprovare alla società di audit o alla FINMA che questi strumenti di riduzione dei rischi sono legalmente eseguibili nel quadro dei relativi ordinamenti giuridici.
 
 <sup>3</sup>
 
-La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sullo standard LEX[^240]. Essa provvede affinché:
+La FINMA emana disposizioni di esecuzione tecniche. A tale scopo si fonda sullo standard LEX[^241]. Essa provvede affinché:
 
 - a. le garanzie finanziarie non vengano prese in considerazione due volte nel calcolo degli equivalenti di credito e nel quadro della riduzione dei rischi;
-- b. l’effetto di copertura degli «swap» contro il rischio di perdita del credito venga ridotto adeguatamente in funzione del loro grado di complessità.[^241]
+- b. l’effetto di copertura degli «swap» contro il rischio di perdita del credito venga ridotto adeguatamente in funzione del loro grado di complessità.[^242]
 
 <sup>4</sup>
 
 Inoltre, essa può prevedere agevolazioni:
 
 - a. se il limite massimo dei grandi rischi viene superato soltanto temporaneamente;
-- b. per la registrazione di posizioni indirette che presentano rischi di credito ridotti a seguito dell’esistenza di garanzie finanziarie.[^242]
+- b. per la registrazione di posizioni indirette che presentano rischi di credito ridotti a seguito dell’esistenza di garanzie finanziarie.[^243]
 
 ###### Art. 120 a 123
 
@@ -2358,7 +2358,7 @@ Abrogati
 
 ## Capitolo 1: Disposizioni generali
 
-###### Art. 124[^243] Principio
+###### Art. 124[^244] Principio
 
 <sup>1</sup> Oltre alle esigenze, applicabili a tutte le banche, relative ai fondi propri e alla ripartizione dei rischi giusta i titoli secondo, terzo e quarto, alle banche di rilevanza sistemica si applicano anche le esigenze particolari del presente titolo.
 
@@ -2366,16 +2366,16 @@ Abrogati
 
 <sup>3</sup>
 
-Le esigenze particolari devono essere adempiute a livello di gruppo finanziario, a livello di ogni singolo istituto autorizzato conformemente alla LBCR[^244] e a livello di ogni società di intermediazione mobiliare autorizzata conformemente alla LIsFi da:
+Le esigenze particolari devono essere adempiute a livello di gruppo finanziario, a livello di ogni singolo istituto autorizzato conformemente alla LBCR[^245] e a livello di ogni società di intermediazione mobiliare autorizzata conformemente alla LIsFi da:
 
 - a. le unità che esercitano funzioni di rilevanza sistemica;
 - b. l’unità superiore di un gruppo finanziario, se il perimetro di consolidamento di quest’ultimo comprende un’unità di cui alla lettera a;
 - c. le unità ai vertici di importanti gruppi finanziari subordinati, se il perimetro di consolidamento di questi ultimi comprende un’unità di cui alla lettera a; e
-- d. le unità che, in virtù della loro funzione centrale e della loro dimensione relativa, sono importanti per il gruppo finanziario.[^245]
+- d. le unità che, in virtù della loro funzione centrale e della loro dimensione relativa, sono importanti per il gruppo finanziario.[^246]
 
-<sup>4</sup> In singoli casi, la FINMA può escludere le unità che esercitano funzioni di rilevanza sistemica, ma la cui partecipazione diretta alle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario non supera globalmente la quota del 5 per cento o la cui importanza per il mantenimento delle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario è altrimenti esigua.[^246]
+<sup>4</sup> In singoli casi, la FINMA può escludere le unità che esercitano funzioni di rilevanza sistemica, ma la cui partecipazione diretta alle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario non supera globalmente la quota del 5 per cento o la cui importanza per il mantenimento delle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario è altrimenti esigua.[^247]
 
-###### Art. 124a[^247] Banche di rilevanza sistemica attive a livello internazionale e non attive a livello internazionale
+###### Art. 124a[^248] Banche di rilevanza sistemica attive a livello internazionale e non attive a livello internazionale
 
 <sup>1</sup> Si considerano attive a livello internazionale le banche di rilevanza sistemica che sono designate «Global Systemically Important Banks» dal «Financial Stability Board».
 
@@ -2383,13 +2383,13 @@ Le esigenze particolari devono essere adempiute a livello di gruppo finanziario,
 
 <sup>3</sup> Le altre banche di rilevanza sistemica non sono considerate attive a livello internazionale.
 
-###### Art. 125[^248]
+###### Art. 125[^249]
 
-###### Art. 125a[^249]
+###### Art. 125a[^250]
 
-## Capitolo 2: Capitale convertibile e strumenti di debito a copertura delle perdite nell’applicazione di misure in caso di insolvenza[^250]
+## Capitolo 2: Capitale convertibile e strumenti di debito a copertura delle perdite nell’applicazione di misure in caso di insolvenza[^251]
 
-###### Art. 126 Capitale convertibile[^251]
+###### Art. 126 Capitale convertibile[^252]
 
 <sup>1</sup> Sono considerati capitale convertibile il capitale di cui all’articolo 11 capoverso 1 lettera b LBCR in combinato disposto con l’articolo 13 LBCR, nonché il capitale derivante da prestiti con rinuncia al credito conformemente all’articolo 11 capoverso 2 LBCR, sempreché adempiano le condizioni di cui al presente capitolo.
 
@@ -2401,11 +2401,11 @@ Il capitale convertibile è emesso a destinazione di investitori esterni al grup
 - b. da una società del gruppo creata appositamente a tale scopo da gruppi finanziari e da conglomerati finanziari a predominanza bancaria; o
 - c. da un’altra società del gruppo, previa approvazione della FINMA.
 
-###### Art. 126a[^252] Strumenti di debito a copertura delle perdite nell’applicazione di misure in caso di insolvenza
+###### Art. 126a[^253] Strumenti di debito a copertura delle perdite nell’applicazione di misure in caso di insolvenza
 
 <sup>1</sup>
 
-Gli strumenti di debito a copertura delle perdite nell’applicazione di misure in caso di insolvenza («bail-in bond») possono essere computati nei fondi supplementari in grado di assorbire le perdite secondo il capitolo 4 soltanto se tali strumenti:[^253]
+Gli strumenti di debito a copertura delle perdite nell’applicazione di misure in caso di insolvenza («bail-in bond») possono essere computati nei fondi supplementari in grado di assorbire le perdite secondo il capitolo 4 soltanto se tali strumenti:[^254]
 
 - a. sono interamente versati;
 - b. sono emessi da un’unità svizzera;
@@ -2417,13 +2417,13 @@ Gli strumenti di debito a copertura delle perdite nell’applicazione di misure 
 - h. nelle loro condizioni contengono una clausola incondizionata e irrevocabile, secondo cui i creditori si dichiarano d’accordo su un’eventuale conversione o riduzione del credito ordinata dall’autorità di vigilanza nell’ambito di una procedura di risanamento;
 - i. non contengono operazioni in derivati né, fatte salve eventuali operazioni di copertura, sono collegati a operazioni in derivati;
 - j. non sono stati acquistati né direttamente né indirettamente mediante finanziamento dalla banca emittente o da una delle sue società del gruppo;
-- k.[^254] sono stati emessi con l’approvazione della FINMA o sono integrati in un quadro di riferimento annuale per le emissioni da essa approvato e possono essere rimborsati prima della loro scadenza soltanto con la sua approvazione, nel caso in cui non vengano osservate le esigenze quantitative relative ai fondi supplementari in grado di assorbire le perdite.
+- k.[^255] sono stati emessi con l’approvazione della FINMA o sono integrati in un quadro di riferimento annuale per le emissioni da essa approvato e possono essere rimborsati prima della loro scadenza soltanto con la sua approvazione, nel caso in cui non vengano osservate le esigenze quantitative relative ai fondi supplementari in grado di assorbire le perdite.
 
 <sup>2</sup> La FINMA può assimilare i prestiti che soddisfano i criteri di cui al capoverso 1 ai «bail-in bond».
 
-<sup>3</sup> La FINMA deve essere informata in merito al rimborso di «bail-in bond» o di prestiti di cui ai capoversi 1 e 2, emessi con la sua approvazione e da rimborsare prima della loro scadenza senza la sua approvazione.[^255]
+<sup>3</sup> La FINMA deve essere informata in merito al rimborso di «bail-in bond» o di prestiti di cui ai capoversi 1 e 2, emessi con la sua approvazione e da rimborsare prima della loro scadenza senza la sua approvazione.[^256]
 
-###### Art. 126b[^256] Strumenti di debito interni al gruppo a copertura delle perdite nell’applicazione di misure in caso di insolvenza
+###### Art. 126b[^257] Strumenti di debito interni al gruppo a copertura delle perdite nell’applicazione di misure in caso di insolvenza
 
 <sup>1</sup>
 
@@ -2437,7 +2437,7 @@ Le unità svizzere di banche di rilevanza sistemica subordinate alla società ma
 
 <sup>3</sup> Gli strumenti di debito di cui al capoverso 1 possono essere computati per l’ammontare del credito soltanto se la loro durata residua è di almeno un anno.
 
-###### Art. 127 Computabilità del capitale convertibile[^257]
+###### Art. 127 Computabilità del capitale convertibile[^258]
 
 <sup>1</sup>
 
@@ -2448,15 +2448,15 @@ Il capitale convertibile è computabile a titolo di componente dei fondi propri 
 
 <sup>2</sup> Ai sensi dell’articolo 11 capoverso 4 LBCR la FINMA approva il computo soltanto se la banca comprova che si realizzeranno gli effetti previsti dalla LBCR e dalle sue ordinanze di esecuzione e che sono adempiute le esigenze in materia di diritto societario e del mercato dei capitali.
 
-<sup>3</sup> ...[^258]
+<sup>3</sup> ...[^259]
 
-###### Art. 127a[^259] Computabilità dei «bail-in bond»
+###### Art. 127a[^260] Computabilità dei «bail-in bond»
 
-<sup>1</sup> I «bail-in bond» che soddisfano le condizioni di cui all’articolo 126*a* possono essere computati, per l’ammontare del credito, nei fondi supplementari in grado di assorbire le perdite secondo il capitolo 4, purché la loro durata residua sia di almeno un anno.[^260]
+<sup>1</sup> I «bail-in bond» che soddisfano le condizioni di cui all’articolo 126*a* possono essere computati, per l’ammontare del credito, nei fondi supplementari in grado di assorbire le perdite secondo il capitolo 4, purché la loro durata residua sia di almeno un anno.[^261]
 
-<sup>1bis</sup> Anche i «bail-in bond» emessi da banche cantonali che soddisfano le condizioni di cui all’articolo 40*a*possono essere computati conformemente al capoverso 1.[^261]
+<sup>1bis</sup> Anche i «bail-in bond» emessi da banche cantonali che soddisfano le condizioni di cui all’articolo 40*a*possono essere computati conformemente al capoverso 1.[^262]
 
-<sup>2</sup> I fondi supplementari in grado di assorbire le perdite devono avere scadenze scaglionate nel tempo che consentano di soddisfare le condizioni relative all’ammontare di questi fondi anche in caso di restrizioni temporanee nell’ambito dell’acquisizione di mezzi finanziari. Le esigenze relative ai fondi supplementari in grado di assorbire le perdite possono essere adempiute al massimo per il 25 per cento con fondi la cui durata residua è compresa tra uno e due anni.[^262]
+<sup>2</sup> I fondi supplementari in grado di assorbire le perdite devono avere scadenze scaglionate nel tempo che consentano di soddisfare le condizioni relative all’ammontare di questi fondi anche in caso di restrizioni temporanee nell’ambito dell’acquisizione di mezzi finanziari. Le esigenze relative ai fondi supplementari in grado di assorbire le perdite possono essere adempiute al massimo per il 25 per cento con fondi la cui durata residua è compresa tra uno e due anni.[^263]
 
 <sup>3</sup> Se in applicazione delle disposizioni dell’articolo 30 capoverso 2 sono esclusi dal computo come fondi propri prudenziali nel periodo compreso tra cinque anni e un anno prima della scadenza finale, i fondi propri complementari possono essere computati come «bail-in bond», tenendo conto degli standard internazionali e purché sia garantito che questi strumenti sono in grado di coprire le perdite prima dei «bail-in bond».
 
@@ -2465,9 +2465,9 @@ Il capitale convertibile è computabile a titolo di componente dei fondi propri 
 Le banche di rilevanza sistemica non possono detenere a proprio rischio né strumenti di capitale con conversione o riduzione del credito di altre banche né «bail-in bond» secondo il diritto svizzero o secondo normative corrispondenti di ordinamenti giuridici esteri di altre banche svizzere o estere di rilevanza sistemica. Sono escluse:
 
 - a. le posizioni in relazione alla definizione di corsi d’acquisto e di vendita nella funzione di «market maker» nonché le posizioni detenute a corto termine in relazione con operazioni d’emissione; e
-- b. la detenzione di «bail-in bond» nell’ambito degli articoli 37 e 38 nel portafoglio di negoziazione della banca, se questi «bail-in bond» sono rivenduti entro 30 giorni operativi dalla data di acquisto.[^263]
+- b. la detenzione di «bail-in bond» nell’ambito degli articoli 37 e 38 nel portafoglio di negoziazione della banca, se questi «bail-in bond» sono rivenduti entro 30 giorni operativi dalla data di acquisto.[^264]
 
-## Capitolo 3:[^264] Fondi propri necessari alla continuazione dell’attività ordinaria della banca
+## Capitolo 3:[^265] Fondi propri necessari alla continuazione dell’attività ordinaria della banca
 
 ###### Art. 128 Principio
 
@@ -2478,7 +2478,7 @@ Le banche di rilevanza sistemica non possono detenere a proprio rischio né stru
 I fondi propri necessari sono calcolati in base:
 
 - a. al «leverage ratio»; e
-- b.[^265] alla quota dell’insieme delle posizioni ponderate in funzione del rischio di cui all’articolo 42*b*(quota di RWA).
+- b.[^266] alla quota dell’insieme delle posizioni ponderate in funzione del rischio di cui all’articolo 42*b*(quota di RWA).
 
 ###### Art. 129 Esigenza complessiva
 
@@ -2495,7 +2495,7 @@ L’esigenza di base ammonta al:
 
 <sup>4</sup> La quota di mercato corrisponde alla più elevata delle quote di mercato medie detenute nell’ambito delle operazioni di credito e di deposito in Svizzera nel giorno di riferimento alla fine dell’anno civile precedente, conformemente alle rilevazioni statistiche della Banca nazionale svizzera.
 
-<sup>5</sup> Il DFF verifica regolarmente i valori e i supplementi definiti nell’allegato 9 in relazione con la stabilità del sistema e la competitività delle banche di rilevanza sistemica e propone al Consiglio federale eventuali adeguamenti.[^266]
+<sup>5</sup> Il DFF verifica regolarmente i valori e i supplementi definiti nell’allegato 9 in relazione con la stabilità del sistema e la competitività delle banche di rilevanza sistemica e propone al Consiglio federale eventuali adeguamenti.[^267]
 
 ###### Art. 130 Fondi propri minimi e cuscinetto di fondi propri
 
@@ -2533,11 +2533,11 @@ Le esigenze relative ai cuscinetti anticiclici secondo gli articoli 44 e 44*a* d
 
 In circostanze particolari la FINMA può esigere, nel singolo caso, fondi propri supplementari o definire esigenze qualitative più elevate, secondo i criteri enunciati nell’articolo 45.
 
-## Capitolo 4:[^267] Fondi supplementari in grado di assorbire le perdite
+## Capitolo 4:[^268] Fondi supplementari in grado di assorbire le perdite
 
-###### Art. 132[^268] Principio
+###### Art. 132[^269] Principio
 
-<sup>1</sup> Le banche di rilevanza sistemica devono detenere durevolmente fondi supplementari per garantire un eventuale risanamento o un’eventuale liquidazione secondo i capi undicesimo e dodicesimo LBCR[^269].[^270]
+<sup>1</sup> Le banche di rilevanza sistemica devono detenere durevolmente fondi supplementari per garantire un eventuale risanamento o un’eventuale liquidazione secondo i capi undicesimo e dodicesimo LBCR[^270].[^271]
 
 <sup>2</sup>
 
@@ -2552,34 +2552,34 @@ L’esigenza relativa a questi fondi supplementari è calcolata in base all’es
     - – degli importi nominali dei fondi supplementari in grado di assorbire le perdite ceduti a filiali,
     - – del 75 per cento dell’esigenza complessiva, ad eccezione delle partecipazioni da consolidare – compreso il capitale prudenziale considerato alla stessa stregua – e dei rischi derivanti da relazioni interne al gruppo, e
     - – del 30 per cento delle esigenze consolidate applicate a tale unità;
-- b. nel caso di una banca di rilevanza sistemica non attiva a livello internazionale: al 40 per cento dell’esigenza complessiva.[^271]
+- b. nel caso di una banca di rilevanza sistemica non attiva a livello internazionale: al 40 per cento dell’esigenza complessiva.[^272]
 
-<sup>3</sup> I fondi supplementari devono essere detenuti sotto forma di «bail-in bond» che soddisfano le esigenze di cui all’articolo 126*a*. Sono fatti salvi i capoversi 4–7 e l’articolo 132*b*.[^272]
+<sup>3</sup> I fondi supplementari devono essere detenuti sotto forma di «bail-in bond» che soddisfano le esigenze di cui all’articolo 126*a*. Sono fatti salvi i capoversi 4–7 e l’articolo 132*b*.[^273]
 
 <sup>4</sup> Se una banca di rilevanza sistemica detiene i fondi supplementari sotto forma di fondi propri di base di qualità primaria o sotto forma di capitale convertibile che soddisfa le esigenze relative ai fondi propri di base supplementari, le esigenze di cui al capoverso 2 sono ridotte del fattore 0,5 proporzionalmente ai fondi supplementari detenuti in questa forma. Le esigenze possono essere ridotte al massimo di un terzo.
 
-<sup>5</sup> ...[^273]
+<sup>5</sup> ...[^274]
 
 <sup>6</sup> I fondi propri che una banca detiene per adempiere le esigenze di cui al presente capitolo non possono essere impiegati contemporaneamente per adempiere le esigenze di cui agli articoli 128–131*b*.
 
 <sup>7</sup> Se in precedenza ha detenuto fondi propri per adempiere le esigenze di cui al presente capitolo, la banca può successivamente impiegare tali fondi per adempiere le esigenze di cui agli articoli 128–131*b*soltanto se le esigenze del presente articolo continuano a essere adempiute con i fondi residui.
 
-###### Art. 132a[^274] Disposizioni particolari per banche di rilevanza sistemica attive a livello internazionale
+###### Art. 132a[^275] Disposizioni particolari per banche di rilevanza sistemica attive a livello internazionale
 
 <sup>1</sup> Se una banca di rilevanza sistemica attiva a livello internazionale detiene i fondi supplementari sotto forma di fondi propri di base di qualità primaria o sotto forma di capitale convertibile che soddisfa le esigenze relative ai fondi propri di base supplementari, tale capitale le viene computato in maniera privilegiata ai sensi dell’articolo 132 capoverso 4 fino a un ammontare massimo del 2 per cento per il «leverage ratio» e del 5,8 per cento per la quota di RWA.
 
 <sup>2</sup> Per le unità di cui all’articolo 124 capoverso 3 lettere b–d, l’ammontare delle esigenze relative ai fondi supplementari, tenuto conto della riduzione delle esigenze di cui al capoverso 1, non può scendere sotto il 3,75 per cento per il «leverage ratio» e sotto il 10 per cento per la quota di RWA.
 
-###### Art. 132b[^275] Disposizioni particolari per banche con una garanzia dello Stato o un meccanismo analogo
+###### Art. 132b[^276] Disposizioni particolari per banche con una garanzia dello Stato o un meccanismo analogo
 
 Se una banca di rilevanza sistemica non attiva a livello internazionale dispone di un’esplicita garanzia dello Stato rilasciata da un Cantone o di un meccanismo analogo, l’esigenza di cui all’articolo 132 capoverso 2 lettera b è considerata:
 
 - a. adempiuta nella misura dell’importo garantito fino alla metà al massimo del 40 per cento richiesto;
 - b. adempiuta interamente nella misura dell’importo garantito se, in caso di crisi, i fondi corrispondenti non gravati sono messi a disposizione della FINMA in tempi brevi e in maniera irrevocabile; la FINMA decide nel singolo caso se queste condizioni sono soddisfatte.
 
-###### Art. 133[^276] Fondi supplementari integrativi in grado di assorbire le perdite per le banche di rilevanza sistemica attive a livello internazionale
+###### Art. 133[^277] Fondi supplementari integrativi in grado di assorbire le perdite per le banche di rilevanza sistemica attive a livello internazionale
 
-In caso di ostacoli alla capacità di risanamento e di liquidazione delle unità di cui all’articolo 124 capoverso 3 lettere b–d di banche di rilevanza sistemica attive a livello internazionale, in virtù dell’articolo 65*b* capoverso 1 OBCR[^277] la FINMA può esigere fondi supplementari integrativi in grado di assorbire le perdite. Il loro ammontare è limitato al 25 per cento dell’esigenza complessiva. L’articolo 132 capoverso 4 si applica per analogia.
+In caso di ostacoli alla capacità di risanamento e di liquidazione delle unità di cui all’articolo 124 capoverso 3 lettere b–d di banche di rilevanza sistemica attive a livello internazionale, in virtù dell’articolo 65*b* capoverso 1 OBCR[^278] la FINMA può esigere fondi supplementari integrativi in grado di assorbire le perdite. Il loro ammontare è limitato al 25 per cento dell’esigenza complessiva. L’articolo 132 capoverso 4 si applica per analogia.
 
 ###### Art. 134 e 135
 
@@ -2587,11 +2587,11 @@ In caso di ostacoli alla capacità di risanamento e di liquidazione delle unità
 
 ## Capitolo 5: Norme particolari in materia di ripartizione dei rischi
 
-###### Art. 136[^278] Grande rischio
+###### Art. 136[^279] Grande rischio
 
-<sup>1</sup> In deroga all’articolo 95 capoverso 1, un grande rischio sussiste se la posizione complessiva nei confronti di una controparte o di un gruppo di controparti associate raggiunge o supera il 10 per cento dei fondi propri di base della banca computabili corretti conformemente agli articoli 31–40 che non sono utilizzati per adempiere le esigenze relative ai fondi supplementari in grado di assorbire le perdite.[^279]
+<sup>1</sup> In deroga all’articolo 95 capoverso 1, un grande rischio sussiste se la posizione complessiva nei confronti di una controparte o di un gruppo di controparti associate raggiunge o supera il 10 per cento dei fondi propri di base della banca computabili corretti conformemente agli articoli 31–40 che non sono utilizzati per adempiere le esigenze relative ai fondi supplementari in grado di assorbire le perdite.[^280]
 
-<sup>1bis</sup> Un grande rischio può ammontare al massimo al 25 per cento dei fondi propri di base di cui al capoverso 1.[^280]
+<sup>1bis</sup> Un grande rischio può ammontare al massimo al 25 per cento dei fondi propri di base di cui al capoverso 1.[^281]
 
 <sup>2</sup>
 
@@ -2607,25 +2607,25 @@ Il limite massimo di cui al capoverso 2 deve essere rispettato entro 12 mesi dal
 - a. di una banca quale banca di rilevanza sistemica secondo l’articolo 8 capoverso 3 LBCR;
 - b. di una banca estera quale «Global Systemically Important Bank» secondo il capoverso 2 lettera b.
 
-<sup>4</sup> Per il resto si applicano le disposizioni sulla ripartizione dei rischi di cui al titolo quarto.[^281]
+<sup>4</sup> Per il resto si applicano le disposizioni sulla ripartizione dei rischi di cui al titolo quarto.[^282]
 
 # Titolo sesto: Disposizioni transitorie e finali
 
 ## Capitolo 1: Disposizioni transitorie
 
-### Sezione 1: Disposizioni transitorie del 1° giugno 2012[^282]
+### Sezione 1: Disposizioni transitorie del 1° giugno 2012[^283]
 
-###### Art. 137 e 138[^283]
+###### Art. 137 e 138[^284]
 
-###### Art. 139 a 142[^284]
+###### Art. 139 a 142[^285]
 
-###### Art. 143 a 147[^285]
+###### Art. 143 a 147[^286]
 
-###### Art. 148[^286]
+###### Art. 148[^287]
 
-###### Art. 148a[^287]
+###### Art. 148a[^288]
 
-### Sezione 2:[^288] Disposizioni transitorie della modifica dell’11 maggio 2016
+### Sezione 2:[^289] Disposizioni transitorie della modifica dell’11 maggio 2016
 
 ###### Art. 148b Qualità del capitale
 
@@ -2646,11 +2646,11 @@ Riguardo alla qualità del capitale richiesta secondo l’articolo 131, il capit
 - b. se è considerato come fondi propri di base supplementari: in qualità di capitale convertibile con un «trigger» elevato sotto forma di fondi propri di base supplementari, fino al momento della prima chiamata di capitale;
 - c. se non è più computabile secondo le lettere a e b: in qualità di fondi per adempiere le esigenze secondo agli articoli 132 e 133, fino a un anno prima della scadenza della durata.
 
-### Sezione 3:[^289] Disposizioni transitorie della modifica del 29 novembre 2023
+### Sezione 3:[^290] Disposizioni transitorie della modifica del 29 novembre 2023
 
 ###### Art. 148c Trattamento delle partecipazioni
 
-Le disposizioni transitorie relative al trattamento delle partecipazioni che sono state emanate nel singolo caso dalla FINMA prima dell’entrata in vigore della modifica del 21 novembre 2018[^290] prevalgono sulle disposizioni dell’articolo 32 capoverso 4 e dell’allegato 4.
+Le disposizioni transitorie relative al trattamento delle partecipazioni che sono state emanate nel singolo caso dalla FINMA prima dell’entrata in vigore della modifica del 21 novembre 2018[^291] prevalgono sulle disposizioni dell’articolo 32 capoverso 4 e dell’allegato 4.
 
 ###### Art. 148d Fondi supplementari per le banche di rilevanza sistemica non attive a livello internazionale
 
@@ -2698,7 +2698,7 @@ L’articolo 72*b* capoversi 1, 2 e 5 si applica a posizioni garantite direttame
 
 ###### Art. 148j Termine transitorio secondo il numero 90.1 MAR
 
-In deroga al numero 90.1 MAR[^291], la FINMA prevede un inizio posticipato del termine transitorio per il disciplinamento delle condizioni di autorizzazione e la precisazione delle modalità di calcolo dei fondi propri minimi secondo l’approccio modello dei rischi di mercato (art. 88 cpv. 2).
+In deroga al numero 90.1 MAR[^292], la FINMA prevede un inizio posticipato del termine transitorio per il disciplinamento delle condizioni di autorizzazione e la precisazione delle modalità di calcolo dei fondi propri minimi secondo l’approccio modello dei rischi di mercato (art. 88 cpv. 2).
 
 ###### Art. 148k a 148m
 
@@ -2708,7 +2708,7 @@ In deroga al numero 90.1 MAR[^291], la FINMA prevede un inizio posticipato del t
 
 ###### Art. 149 Diritto previgente: abrogazione
 
-L’ordinanza del 29 settembre 2006[^292] sui fondi propri è abrogata.
+L’ordinanza del 29 settembre 2006[^293] sui fondi propri è abrogata.
 
 ###### Art. 150 Modifica del diritto vigente
 
@@ -2720,7 +2720,7 @@ La modifica del diritto vigente è disciplinata nell’allegato 6.
 
 <sup>2</sup> L’articolo 43 entra in vigore il 1° gennaio 2016.
 
-<sup>3</sup> L’entrata in vigore delle disposizioni del titolo quinto, ad eccezione degli articoli 126 e 127, è subordinata all’approvazione da parte dell’Assemblea federale.[^293]
+<sup>3</sup> L’entrata in vigore delle disposizioni del titolo quinto, ad eccezione degli articoli 126 e 127, è subordinata all’approvazione da parte dell’Assemblea federale.[^294]
 
 Allegato 1
 
@@ -2728,7 +2728,7 @@ Allegato 1
 
 # Standard minimi di Basilea
 
-Consultabili su www.sif.admin.ch > Politica e strategia dei mercati finanziari > Regolamentazione dei mercati finanziari > Standard minimi di Basilea
+Consultabili su www.sif.admin.ch > Politica e strategia dei mercati finanziari > Regolamentazione dei mercati finanziari > Basilea III > Standard minimi di Basilea
 
 | Numero | Titolo | Data di riferimento |
 |---|---|---|
@@ -3001,7 +3001,7 @@ Legenda:
 
 ***DF****:*il contributo prefinanziato della banca al fondo di garanzia;
 
-***K******<sub>CCP</sub>***, ***DF******<sub>CCP</sub>*** e ***DF******<sub>CM</sub>****:* importi calcolati dalla controparte centrale o da un’autorità competente conformemente ai numeri 54.24–54.39 CRE[^294].
+***K******<sub>CCP</sub>***, ***DF******<sub>CCP</sub>*** e ***DF******<sub>CM</sub>****:* importi calcolati dalla controparte centrale o da un’autorità competente conformemente ai numeri 54.24–54.39 CRE[^295].
 
 Allegato 5
 
@@ -3059,7 +3059,7 @@ Allegato 6
 
 # Modifica del diritto vigente
 
-... [^295]
+... [^296]
 
 Allegato 7
 
@@ -3078,7 +3078,7 @@ Allegato 8
 
 in % dell’insieme delle posizioni ponderate in funzione del rischio secondo l’articolo 42*b*
 
-| Categoria secondo l’allegato 3 OBCR[^296] | 1 e 2 | 3 | 4 | 5 |
+| Categoria secondo l’allegato 3 OBCR[^297] | 1 e 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
 | **Fondi propri minimi** | 8,0 % |  |  |  |
 | – di cui fondi propri di base di qualità primaria | 4,5 % |  |  |  |
@@ -3126,299 +3126,300 @@ Per ogni maggiorazione di 5 punti percentuali per la quota di mercato, l’esige
 
 Per ogni maggiorazione di 215 miliardi di franchi per l’esposizione totale, l’esigenza per il «leverage ratio» aumenta di 0,125 punti percentuali e quella per la quota di RWA di 0,36 punti percentuali.
 
-[^1]: Nuovo testo giusta l’all. 1 n. II 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^1]: Nuovo testo giusta l’all. 1 cifra II n. 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^2]: RS 952.0
 [^3]: RS 954.1
-[^4]: Nuovo testo giusta l’all. 1 n. II 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^5]: Nuovo testo giusta l’all. 1 n. II 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^6]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^7]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^8]: Abrogato dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^9]: Nuova espr. giusta l’all. 1 n. II 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633). Di detta mod. é tenuto conto in tutto il testo.
-[^10]: Nuovo testo giusta l’all. 1 n. II 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^11]: Introdotta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^12]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^4]: Nuovo testo giusta l’all. 1 cifra II n. 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^5]: Nuovo testo giusta l’all. 1 cifra II n. 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^6]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^7]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^8]: Abrogato dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^9]: Nuova espr. giusta l’all. 1 cifra II n. 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633). Di detta mod. é tenuto conto in tutto il testo.
+[^10]: Nuovo testo giusta l’all. 1 cifra II n. 10 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^11]: Introdotta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^12]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^13]: Lo standard CAP è riportato nell’all. 1 n. 2.
-[^14]: Introdotta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^15]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^16]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^14]: Introdotta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^15]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^16]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^17]: RS 951.31
 [^18]: RS 950.1
-[^19]: Introdotta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^19]: Introdotta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^20]: Lo standard LEV è riportato nell’all. 1 n. 7.
-[^21]: Introdotta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^22]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^23]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^24]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^21]: Introdotta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^22]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^23]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^24]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^25]: Lo standard RBC è riportato nell’all. 1 n. 3.
-[^26]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^26]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^27]: Lo standard RBC è riportato nell’all. 1 n. 3.
 [^28]: RS 952.02
-[^29]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^29]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^30]: Lo standard CAP è riportato nell’all. 1 n. 2.
-[^31]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^31]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^32]: Lo standard CRE è riportato nell’all. 1 n. 4.
 [^33]: Il «Code of Conduct Fundamentals for Credit Rating Agencies» può essere consultato gratuitamente all’indirizzo: www.iosco.org > Publications > Public Reports.
 [^34]: RS 952.02
-[^35]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^35]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^36]: RS 952.02
 [^37]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
-[^38]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^39]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^40]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^41]: Nuovo testo del per. giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^38]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^39]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^40]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^41]: Nuovo testo del per. giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^42]: Lo standard DIS è riportato nell’all. 1 n. 11.
-[^43]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^43]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^44]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^45]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7625).
-[^46]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^47]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^45]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7625).
+[^46]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^47]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^48]: RS 952.02
 [^49]: Lo standard CAP è riportato nell’all. 1 n. 2.
-[^50]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^51]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^52]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^50]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^51]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^52]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^53]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
 [^54]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
 [^55]: Introdotta dall’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
 [^56]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
 [^57]: RS 952.02
-[^58]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^59]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^60]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^61]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^62]: Introdotto il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^63]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^64]: Per. introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^65]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^58]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^59]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^60]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^61]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^62]: Introdotto la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^63]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^64]: Per. Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^65]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^66]: Introdotto dall’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
-[^67]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^67]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^68]: Lo standard CAP è riportato nell’all. 1 n. 2.
-[^69]: Introdotto dal n. I dell’O del 21 nov. 2018 (RU 2018 5241). Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^70]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^69]: Introdotto dalla cifra I dell’O del 21 nov. 2018 (RU 2018 5241). Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^70]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^71]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
-[^72]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^72]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^73]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
-[^74]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^75]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^76]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^77]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^74]: Introdotto dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^75]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^76]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^77]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^78]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^79]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^80]: Introdotta dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^81]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^82]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^83]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^79]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^80]: Introdotta dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^81]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^82]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^83]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^84]: Lo standard LEV è riportato nell’all. 1 n. 7.
-[^85]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^86]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^87]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^88]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^89]: Nuovo testo del per. giusta il n. I dell’O del 26 gen. 2022, in vigore dal 30 set. 2022 (RU 2022 53).
-[^90]: Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^85]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^86]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^87]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^88]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^89]: Nuovo testo del per. giusta la cifra I dell’O del 26 gen. 2022, in vigore dal 30 set. 2022 (RU 2022 53).
+[^90]: Introdotto dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
 [^91]: L’elenco può essere consultato gratuitamente all’indirizzo: www.bis.org > Committees & Associations > Basel Committee on Banking Supervision > CCyB and G-SIB buffer > Countercyclical capital buffer (CCyB).
-[^92]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^93]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^94]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^95]: Abrogati dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^96]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^97]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^92]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^93]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^94]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^95]: Abrogati dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^96]: Introdotto dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^97]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^98]: RS 952.02
 [^99]: RS 952.06
 [^100]: RS 956.1
 [^101]: RS 950.1
 [^102]: RS 958.1
 [^103]: RS 955.0
-[^104]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^105]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^106]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^104]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^105]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^106]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^107]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^108]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^108]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^109]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^110]: Abrogato dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^110]: Abrogato dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
 [^111]: Nuovo testo giusta l’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
-[^112]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^113]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^114]: Abrogato dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^115]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^116]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^112]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^113]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^114]: Abrogato dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^115]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^116]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^117]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^118]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^118]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^119]: RS 952.02
-[^120]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^120]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^121]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^122]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^122]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^123]: RS 952.02
 [^124]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^125]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^125]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^126]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^127]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^128]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^127]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^128]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^129]: Lo standard CRE è riportato nell’all. 1 n. 4.
 [^130]: RS 843
 [^131]: RS 946.10
-[^132]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^133]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^134]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^132]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^133]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^134]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^135]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^136]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^137]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^136]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^137]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^138]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^139]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^139]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^140]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^141]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^141]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^142]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^143]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^143]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^144]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^145]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^146]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^147]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^145]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^146]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^147]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^148]: L’«Arrangement on Guidelines for Officially Supported Export Credits» può essere consultato gratuitamente all’indirizzo: www.oecd.org > Topics > Trade > Export credits > Arrangement and Sector Understandings.
 [^149]: La classificazione del rischio Paese può essere consultata gratuitamente all’indirizzo: www.oecd.org > Topics > Trade > Export credits > Arrangement and Sector Understandings > Country risk classification.
-[^150]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^151]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^150]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^151]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^152]: RS 952.02
-[^153]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^154]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^155]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^156]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^153]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^154]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^155]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^156]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^157]: RS 952.02
-[^158]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^158]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^159]: RS 952.02
-[^160]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^160]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^161]: RS 952.02
-[^162]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^162]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^163]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^164]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^165]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^164]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^165]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^166]: RS 211.423.4
-[^167]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^167]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^168]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^169]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^170]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^171]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^172]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^169]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^170]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^171]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^172]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^173]: RS 831.40
-[^174]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^175]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^176]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^177]: RS 831.40
-[^178]: RS 831.461.3
-[^179]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^180]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^181]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^182]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^183]: Abrogati dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^184]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^185]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^186]: Introdotta dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^187]: RS 958.1
-[^188]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^189]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^174]: La correzione del 24 gen. 2025 concerne soltanto il testo francese (RU 2025 61).
+[^175]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^176]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^177]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^178]: RS 831.40
+[^179]: RS 831.461.3
+[^180]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^181]: Lo standard CRE è riportato nell’all. 1 n. 4.
+[^182]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^183]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^184]: Abrogati dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^185]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^186]: Lo standard CRE è riportato nell’all. 1 n. 4.
+[^187]: Introdotta dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^188]: RS 958.1
+[^189]: Lo standard CRE è riportato nell’all. 1 n. 4.
 [^190]: Lo standard MAR è riportato nell’all. 1 n. 5.
 [^191]: Lo standard MAR è riportato nell’all. 1 n. 5.
-[^192]: Abrogati dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^193]: Abrogato dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^194]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^195]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^196]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^197]: Lo standard MAR è riportato nell’all. 1 n. 5.
-[^198]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^199]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^200]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^201]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^192]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^193]: Abrogati dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^194]: Abrogato dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^195]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^196]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^197]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^198]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^199]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^200]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^201]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
 [^202]: Lo standard MAR è riportato nell’all. 1 n. 5.
-[^203]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^204]: Lo standard MAR è riportato nell’all. 1 n. 5.
-[^205]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^206]: Lo standard MAR è riportato nell’all. 1 n. 5.
-[^207]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^208]: Lo standard OPE è riportato nell’all. 1 n. 6.
-[^209]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^210]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^211]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^212]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^213]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^214]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^215]: RS 952.02
-[^216]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^217]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^218]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^219]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^220]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^221]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^222]: Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
-[^223]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^224]: Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
-[^225]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^226]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^227]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^228]: RS 952.02
-[^229]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^230]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^231]: RS 211.423.4
-[^232]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^233]: Lo standard LEX è riportato nell’all. 1 n. 8.
-[^234]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^235]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^236]: Lo standard LEX è riportato nell’all. 1 n. 8.
-[^237]: RS 952.02
-[^238]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^239]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^240]: Lo standard LEX è riportato nell’all. 1 n. 8.
-[^241]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^242]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^243]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
-[^244]: RS 952.0
-[^245]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^246]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^247]: Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^248]: Abrogato dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5241).
-[^249]: Introdotto dal n. I dell’O dell’11 mag. 2016 (RU 2016 1725). Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7625).
-[^250]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^251]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^252]: Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^253]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^254]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^255]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
-[^256]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^257]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^258]: Abrogato dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^259]: Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^260]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^261]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^262]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^263]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^264]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^265]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^266]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
-[^267]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^268]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
-[^269]: RS 952.0
-[^270]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^203]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^204]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^205]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^206]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^207]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^208]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^209]: Lo standard OPE è riportato nell’all. 1 n. 6.
+[^210]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^211]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^212]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^213]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^214]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^215]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^216]: RS 952.02
+[^217]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^218]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^219]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^220]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^221]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^222]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^223]: Abrogati dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
+[^224]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^225]: Abrogati dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
+[^226]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^227]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^228]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^229]: RS 952.02
+[^230]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^231]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^232]: RS 211.423.4
+[^233]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^234]: Lo standard LEX è riportato nell’all. 1 n. 8.
+[^235]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^236]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^237]: Lo standard LEX è riportato nell’all. 1 n. 8.
+[^238]: RS 952.02
+[^239]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^240]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^241]: Lo standard LEX è riportato nell’all. 1 n. 8.
+[^242]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^243]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^244]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+[^245]: RS 952.0
+[^246]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^247]: Introdotto dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^248]: Introdotto dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^249]: Abrogato dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5241).
+[^250]: Introdotto dalla cifra I dell’O dell’11 mag. 2016 (RU 2016 1725). Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7625).
+[^251]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^252]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^253]: Introdotto dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^254]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^255]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^256]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+[^257]: Introdotto dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^258]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^259]: Abrogato dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^260]: Introdotto dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^261]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^262]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^263]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^264]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^265]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^266]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^267]: Introdotto dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
+[^268]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^269]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+[^270]: RS 952.0
 [^271]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
 [^272]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^273]: Abrogato dall’all. n. 2 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 804).
-[^274]: Introdotto dal n. I dell’O del 21 nov. 2018 (RU 2018 5241). Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^275]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^276]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
-[^277]: RS 952.02
-[^278]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
-[^279]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^280]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^281]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^282]: Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^283]: Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
-[^284]: Abrogati dal n. I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
-[^285]: Abrogati dal n. I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
-[^286]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
-[^287]: Introdotto dall’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014 (RU 2014 1269). Abrogato dal n. I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
-[^288]: Introdotta dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^289]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
-[^290]: RU 2018 5241
-[^291]: Lo standard MAR è riportato nell’all. 1 n. 5.
-[^292]: [RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
-[^293]: Approvata dall’AF il 18 set. 2012 (FF 2012 7425).
-[^294]: Lo standard CRE è riportato nell’all. 1 n. 4.
-[^295]: Le mod. possono essere consultate alla RU 2012 5441.
-[^296]: RS 952.02
+[^273]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^274]: Abrogato dall’all. n. 2 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 804).
+[^275]: Introdotto dalla cifra I dell’O del 21 nov. 2018 (RU 2018 5241). Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^276]: Introdotto dall’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^277]: Nuovo testo giusta l’all. n. 2 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 804).
+[^278]: RS 952.02
+[^279]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+[^280]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^281]: Introdotto dalla cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^282]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^283]: Introdotto dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^284]: Abrogati dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
+[^285]: Abrogati dalla cifra I dell’O del 29 nov. 2023, con effetto dal 1° gen. 2025 (RU 2024 13).
+[^286]: Abrogati dalla cifra I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
+[^287]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019 (RU 2017 7625).
+[^288]: Introdotto dall’all. 2 n. 4 dell’O sulle banche del 30 apr. 2014 (RU 2014 1269). Abrogato dalla cifra I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
+[^289]: Introdotta dalla cifra I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^290]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^291]: RU 2018 5241
+[^292]: Lo standard MAR è riportato nell’all. 1 n. 5.
+[^293]: [RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
+[^294]: Approvata dall’AF il 18 set. 2012 (FF 2012 7425).
+[^295]: Lo standard CRE è riportato nell’all. 1 n. 4.
+[^296]: Le mod. possono essere consultate alla RU 2012 5441.
+[^297]: RS 952.02
