@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Ordonnance du DFI du 16 décembre 2016 concernant l'information sur les denrées alimentaires (OIDAl)"
 short: "OIDAl"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-158-20240201-fr-xml-6.xml"
+version: "2025-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250124/fr/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250124-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>concernant l’information sur les denrées alimentaires
 
 (OIDAl)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
+du 16 décembre 2016 (État le 24 janvier 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1471,7 +1471,6 @@ Si une denrée alimentaire remplit naturellement les conditions visées dans la 
   - a. est réduite de moitié au moins par rapport au produit ordinaire correspondant, et
   - b. ne dépasse pas 1 g par 100 g de matière sèche.
 - 35.2 Les pâtes alimentaires pauvres en protéines peuvent, contrairement aux pâtes visées aux art. 70 à 72 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d’origine végétale, les champignons et le sel comestible[^70], contenir des champignons, du sel et des proportions variables d’amidon.
-- [tab]
 
 Annexe 14
 
@@ -1626,7 +1625,7 @@ Annexe 14
 | Niacine | La niacine contribue au maintien d’une peau normale. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de niacine selon l’annexe 13, ch. 28. |  |
 | Niacine | La niacine contribue à réduire la fatigue. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de niacine selon l’annexe 13, ch. 28. |  |
 | Noix | Les noix contribuent à améliorer l’élasticitédes vaisseaux sanguins. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui garantit une consommation journalière de 30 g de noix. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation journalière de 30 g de noix. |  |
-| Pectines | Les bêta-glucanes contribuent au maintien d’une cholestérolémie normale | L’allégation ne peut être utilisée que pour une denrée alimentaire qui garantit une consommation journalière de 6 g de pectines. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation journalière de 6 g de pectines. | Avertissement quant au risque de suffocation en cas de difficultés de déglutition ou en cas d’ingestion avec un fluide inadéquat. Consommation avec beaucoup d’eau conseillée pour garantir l’ingestion de pectines jusqu’à l’estomac. |
+| Pectines | Les pectines contribuent au maintien d’une cholestérolémie normale | L’allégation ne peut être utilisée que pour une denrée alimentaire qui garantit une consommation journalière de 6 g de pectines. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation journalière de 6 g de pectines. | Avertissement quant au risque de suffocation en cas de difficultés de déglutition ou en cas d’ingestion avec un fluide inadéquat. Consommation avec beaucoup d’eau conseillée pour garantir l’ingestion de pectines jusqu’à l’estomac. |
 | Pectines | La consommation de pectines à l’occasion d’un repas contribue à atténuer la hausse de la glycémie après ce repas. | L’allégation ne peut être utilisée que pour une denrée alimentaire contenant au moins 10 g de pectines par portion quantifiée. L’allégation peut être utilisée si le consommateur est informé que l’effet bénéfique est obtenu par la consommation de 10 g de pectines au cours du repas. | Avertissement quant au risque de suffocation en cas de difficultés de déglutition ou en cas d’ingestion avec un fluide inadéquat. Consommation avec beaucoup d’eau conseillée pour garantir l’ingestion de pectines jusqu’à l’estomac. |
 | Phosphore | Le phosphore contribue à un métabolisme énergétique normal. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de phosphore selon l’annexe 13, ch. 28. |  |
 | Phosphore | Le phosphore contribue au fonctionnement normal des membranes cellulaires. | L’allégation ne peut être utilisée que pour une denrée alimentaire qui est au moins une source de phosphore selon l’annexe 13, ch. 28. |  |
@@ -1749,8 +1748,6 @@ Annexe 14a
 # Exceptions définies par l’OSAV pour les dénominations génériques qui sont habituellement utilisées pour indiquer une propriété d’une catégorie de denrées alimentaires ou de boissons susceptible d’avoir un effet sur la santé humaine
 
 Aucune entrée à ce jour
-
-- [tab]
 
 Annexe 15
 
