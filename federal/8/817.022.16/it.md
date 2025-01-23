@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente le informazioni sulle derrate alimentari (OID)"
 short: "OID"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-158-20240201-it-xml-6.xml"
+version: "2025-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20250124/it/xml/fedlex-data-admin-ch-eli-cc-2017-158-20250124-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>concernente le informazioni sulle derrate alimentari
 
 (OID)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 24 gennaio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1655,7 +1655,7 @@ Allegato 14
 | Riboflavina o vitamina B2 | La riboflavina contribuisce al normale funzionamento del sistema nervoso. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Riboflavina o vitamina B2 | La riboflavina contribuisce al mantenimento di membrane mucose normali. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Riboflavina o vitamina B2 | La riboflavina contribuisce al mantenimento di globuli rossi normali. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
-| Riboflavina o vitamina B2 | La riboflavina contribuisce al normale metabolismo energetico. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
+| Riboflavina o vitamina B2 | La riboflavina contribuisce al mantenimento di una pelle normale. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Riboflavina o vitamina B2 | La riboflavina contribuisce al mantenimento della capacità visiva normale. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Riboflavina o vitamina B2 | La riboflavina contribuisce al normale metabolismo del ferro. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
 | Riboflavina o vitamina B2 | La riboflavina contribuisce alla protezione delle cellule dallo stress ossidativo. | Questa indicazione può essere impiegata solo per una derrata alimentare che è almeno una fonte di riboflavina secondo l’allegato 13 numero 28 della presente ordinanza. |  |
@@ -1795,63 +1795,63 @@ nome e indirizzo del mittente:
 nome e indirizzo del destinatario:
 
 [^1]: RS 817.02
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^3]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^5]: RS 817.022.51
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^6]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^7]: RS 916.51
-[^8]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^8]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^9]: RS 941.204
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^11]: RS 817.022.108
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^13]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^14]: Correzione del 19 nov. 2019 (RU 2019 3683).
-[^15]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020 (RU 2020 2337). Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^16]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^15]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020 (RU 2020 2337). Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^16]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^17]: RS 910.12
 [^18]: RS 232.112.2
 [^19]: RS 817.022.108
 [^20]: RS 916.140
 [^21]: RS 817.022.12
-[^22]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^22]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
 [^23]: RS 817.022.31
-[^24]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^26]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^27]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^28]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^29]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^24]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^25]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^26]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^27]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^28]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^29]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^30]: Regolamento (UE) n. 1379/2013 del Parlamento europeo e del Consiglio, dell’11 dicembre 2013, relativo all’organizzazione comune dei mercati nel settore dei prodotti della pesca e dell’acquacoltura, recante modifica ai regolamenti (CE) n. 1184/2006 e (CE) n. 1224/2009 del Consiglio e che abroga il regolamento (CE) n. 104/2000 del Consiglio, GU L 354 del 28.12.2013, pag. 1; modificato da ultimo dal regolamento (UE) 2020/560, GU L 130 del 20.4.2020, pag. 11.
-[^31]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^32]: La tariffa d’uso è consultabile o ottenibile gratuitamente presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
-[^33]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^34]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^34]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^35]: RS 817.022.108
-[^36]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^37]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^36]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^37]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^38]: RS 941.210
-[^39]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^40]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^39]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^40]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^41]: RS 817.022.104
-[^42]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^43]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^44]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^45]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
-[^46]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^42]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^43]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^44]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^45]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^46]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^47]: RS 817.190.1
 [^48]: Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007 del Consiglio, GU L 347 del 20.12.2013, pag. 671, modificato da ultimo dal regolamento (UE) n. 2016/1614, GU L 242 del 9.9.2016, pag. 15.
 [^49]: Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.04.2004, pag. 55, modificato da ultimo dal regolamento (UE) n. 2016/355, GU L 67 del 12.03.2016, pag. 22.
 [^50]: RS 817.022.31
-[^51]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^52]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^53]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^51]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^52]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^53]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^54]: RS 817.022.12
 [^55]: Regolamento (UE) n. 1924/2006 del Parlamento europeo e del Consiglio, del 20 dicembre 2006, relativo alle indicazioni nutrizionali e sulla salute fornite sui prodotti alimentari, GU L 404 del 30.12.2006, pag. 9; modificato da ultimo dal regolamento (UE) n. 1047/2012, GU L 310 del 9.11.2012, pag. 36.
 [^56]: [RU 2005 6159; 2006 733, 4981; 2008 1029, 6045; 2009 2025; 2010 975, 4649; 2011 6255; 2012 6811; 2013 5031]
-[^57]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
-[^58]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
+[^57]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2337).
+[^58]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 7).
 [^59]: Regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo agli additivi alimentari, GU L 354 del 31.12.2008, pag. 16; modificato da ultimo dal regolamento (UE) 2019/1676, GU L 257 dellʼ8.10.2019, pag. 11.
 [^60]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2017.
 [^61]: FAO = Food and Agriculture Organisation of the United Nations (Organizzazione per l’alimentazione e l’agricoltura delle Nazioni Unite)
