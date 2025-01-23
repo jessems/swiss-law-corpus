@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2024-12-10"
-source: "https://www.lexfind.ch/tolv/248127/de"
+version: "2025-01-24"
+source: "https://www.lexfind.ch/tolv/251099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 10. Dezember 2024)
+vom 4. Juli 2017 (Stand 24. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -202,6 +202,22 @@ Rickenbach *
 Nr. 736a
 
 3
+
+Gemeinde
+
+Beschlussfassung Gemeinde
+
+Inkrafttreten
+
+Werthenstein *
+
+30. Oktober 2023
+
+24. Januar 2025
+
+4
+
+Nr. 736a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -519,7 +535,7 @@ eingefügt
 
 G 2023-080
 
-4
+Nr. 736a
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -541,8 +557,10 @@ Ziff. 1 Abs. 1, Tabelle,
 "Altishofen"
 Ziff. 1 Abs. 1, Tabelle,
 "Rickenbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Werthenstein"
 
-Nr. 736a
+5
 Beschlussdatum
 31.10.2023
 
@@ -627,9 +645,17 @@ eingefügt
 
 G 2024-103
 
-Nr. 736a
+24.01.2025
 
-5
+24.01.2025
+
+eingefügt
+
+G 2025-017
+
+6
+
+Nr. 736a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -947,9 +973,9 @@ eingefügt
 
 G 2023-080
 
-6
-
 Nr. 736a
+
+7
 
 Beschlussdatum
 31.10.2023
@@ -993,6 +1019,10 @@ Inkrafttreten
 
 10.12.2024
 
+24.01.2025
+
+24.01.2025
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -1014,6 +1044,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Altishofen"
 Ziff. 1 Abs. 1, Tabelle,
 "Rickenbach"
+Ziff. 1 Abs. 1, Tabelle,
+"Werthenstein"
 
 Änderung
 eingefügt
@@ -1056,3 +1088,7 @@ G 2024-073
 eingefügt
 
 G 2024-103
+
+eingefügt
+
+G 2025-017
