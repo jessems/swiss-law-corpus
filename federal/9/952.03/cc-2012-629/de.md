@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-629-20250101-de-xml-10.xml"
+version: "2025-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20250124/de/xml/fedlex-data-admin-ch-eli-cc-2012-629-20250124-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Eigenmittel und Risikoverteilung der Banken <br>und Wer
 
 (Eigenmittelverordnung, ERV)
 
-vom 1. Juni 2012 (Stand am 1. Januar 2025)
+vom 1. Juni 2012 (Stand am 24. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1542,15 +1542,15 @@ Sind die Voraussetzungen nach den Absätzen 1–3 nicht erfüllt, so beträgt da
   - 3. alle anderen Gegenparteien: das Risikogewicht der Gegenpartei;
 - b. für nicht selbstgenutzte Wohnliegenschaften und nicht selbstgenutzte Gewerbeliegenschaften: 150 Prozent.
 
-<sup>6</sup> Bei nachrangigen Forderungen muss das gemäss Belehnungsgrad resultierende Risikogewicht nach Anhang 3 Ziffer 3 mit dem Faktor 1,25 multipliziert werden, ausser es entspricht dem nach Anhang 3 Ziffern 3.1–3.4 jeweils tiefsten Risikogewicht. Das resultierende Risikogewicht entspricht höchstens dem Risikogewicht nach Absatz 5.
+<sup>6</sup> Bei nachrangigen Forderungen muss das gemäss Belehnungsgrad resultierende Risikogewicht nach Anhang 3 Ziffer 3 mit dem Faktor 1,25 multipliziert werden, ausser es entspricht dem nach Anhang 3 Ziffern 3.1–3.4 jeweils tiefsten Risikogewicht. Das resultierende Risikogewicht entspricht höchstens dem Risikogewicht nach Absatz 5.[^167]
 
-###### Art. 72d[^167] Direkt und indirekt grundpfandgesicherte Positionen: Tragbarkeit
+###### Art. 72d[^168] Direkt und indirekt grundpfandgesicherte Positionen: Tragbarkeit
 
 <sup>1</sup> Banken müssen durch interne Weisungen sicherstellen, dass die Tragbarkeit der vergebenen Kredite nachhaltig und systematisch gewährleistet ist. Sie müssen sich dabei auf vorsichtig ermittelte kalkulatorische Kosten abstützen.
 
 <sup>2</sup> Die FINMA regelt die Vorgaben für die internen Weisungen näher; insbesondere präzisiert sie, was als nachhaltige und systematische Gewährleistung der Tragbarkeit und was als vorsichtige Ermittlung der kalkulatorischen Kosten gilt.
 
-###### Art. 72e[^168] Direkt und indirekt grundpfandgesicherte Positionen: Baukredite und Kredite für Bauland
+###### Art. 72e[^169] Direkt und indirekt grundpfandgesicherte Positionen: Baukredite und Kredite für Bauland
 
 <sup>1</sup> Als Baukredite gelten Kredite zur Erschliessung und zum Bau von Liegenschaften. Als Kredite für Bauland gelten Kredite zum Erwerb von Grundstücken für Erschliessungs- und Bauzwecke.
 
@@ -1562,34 +1562,34 @@ Sind die Voraussetzungen nach den Absätzen 1–3 nicht erfüllt, so beträgt da
 
 <sup>5</sup> Baukredite und Kredite für Bauland für Gewerbeliegenschaften, die nicht selbstgenutzt sind, sind mit 150 Prozent zu gewichten.
 
-###### Art. 72f[^169] Direkt und indirekt grundpfandgesicherte Positionen: Berücksichtigung risikomindernder Massnahmen
+###### Art. 72f[^170] Direkt und indirekt grundpfandgesicherte Positionen: Berücksichtigung risikomindernder Massnahmen
 
 <sup>1</sup> Risikomindernde Massnahmen (Art. 61) können bei der Berechnung der nach Risiko zu gewichtenden direkt und indirekt grundpfandgesicherten Positionen berücksichtigt werden, soweit sie nicht bereits bei der Berechnung des Belehnungsgrades nach Artikel 72*a* Absatz 3 berücksichtigt wurden.
 
 <sup>2</sup>
 
-Verpfändete Vorsorgevermögen nach Artikel 30*b* BVG[^170] und Artikel 4 der Verordnung vom 13. November 1985[^171] über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen können im Rahmen der Anrechenbarkeit nach Artikel 61 berücksichtigt werden, wenn:
+Verpfändete Vorsorgevermögen nach Artikel 30*b* BVG[^171] und Artikel 4 der Verordnung vom 13. November 1985[^172] über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen können im Rahmen der Anrechenbarkeit nach Artikel 61 berücksichtigt werden, wenn:
 
 - a. die Verpfändung als Zusatzdeckung zu einer grundpfandgesicherten Forderung besteht;
 - b. es sich bei der Liegenschaft um eine selbstgenutzte Wohnliegenschaft handelt; und
 - c. die Minimalanforderungen nach Artikel 72*c* Absatz 3 erfüllt sind.
 
-###### Art. 72g[^172] Direkt und indirekt grundpfandgesicherte Positionen: Technische Ausführungsbestimmungen
+###### Art. 72g[^173] Direkt und indirekt grundpfandgesicherte Positionen: Technische Ausführungsbestimmungen
 
-Die FINMA erlässt technische Ausführungsbestimmungen zu den direkt und indirekt grundpfandgesicherten Positionen. Sie richtet sich dabei nach dem CRE[^173]. In Abweichung vom CRE regelt sie im Rahmen von Artikel 72*f* Absatz 2 die Anrechenbarkeit verpfändeter Vorsorgevermögen.
+Die FINMA erlässt technische Ausführungsbestimmungen zu den direkt und indirekt grundpfandgesicherten Positionen. Sie richtet sich dabei nach dem CRE[^174]. In Abweichung vom CRE regelt sie im Rahmen von Artikel 72*f* Absatz 2 die Anrechenbarkeit verpfändeter Vorsorgevermögen.
 
-###### Art. 73 Instrumente mit Beteiligungscharakter[^174]
+###### Art. 73 Instrumente mit Beteiligungscharakter[^175]
 
-Nettopositionen in Instrumenten mit Beteiligungscharakter sind nach Anhang 4 zu gewichten. Ausgenommen sind Anteile von Nettopositionen, die:[^175]
+Nettopositionen in Instrumenten mit Beteiligungscharakter sind nach Anhang 4 zu gewichten. Ausgenommen sind Anteile von Nettopositionen, die:[^176]
 
 - a. nach den Artikeln 31–40 von den Kapitalbestandteilen abzuziehen sind; oder
 - b. nach Artikel 40 Absatz 2 zu gewichten sind.
 
-###### Art. 74–76[^176]
+###### Art. 74–76[^177]
 
 ### 4. Abschnitt: IRB
 
-###### Art. 77[^177]
+###### Art. 77[^178]
 
 <sup>1</sup>
 
@@ -1604,15 +1604,15 @@ Die Banken, die bei der Berechnung der Mindesteigenmittel für Kreditrisiken den
 
 <sup>4</sup> Für ausgefallene Positionen gilt, nach Abzug von Einzelwertberichtigungen sowie Teilausbuchungen, ein Risikogewicht von 100 Prozent.
 
-<sup>5</sup> Die FINMA erlässt technische Ausführungsbestimmungen zum IRB. Sie richtet sich dabei nach dem CRE[^178], kann jedoch zur Berücksichtigung der Praxis der Schweizer Banken Abweichungen vorsehen bei der Zuordnung der Positionen zu den Positionsklassen sowie bei der Definition des Ausfalls von Lombardkrediten.
+<sup>5</sup> Die FINMA erlässt technische Ausführungsbestimmungen zum IRB. Sie richtet sich dabei nach dem CRE[^179], kann jedoch zur Berücksichtigung der Praxis der Schweizer Banken Abweichungen vorsehen bei der Zuordnung der Positionen zu den Positionsklassen sowie bei der Definition des Ausfalls von Lombardkrediten.
 
 <sup>6</sup> Bei fehlender Regelung nach dem IRB gelten sinngemäss die Bestimmungen des SA-BIZ.
 
-### 5. Abschnitt:[^179] Gemeinsame Bestimmungen für die Risikogewichtung nach dem SA-BIZ und dem IRB
+### 5. Abschnitt:[^180] Gemeinsame Bestimmungen für die Risikogewichtung nach dem SA-BIZ und dem IRB
 
 ###### Art. 77a Zentrale Gegenparteien und Clearing-Mitglieder
 
-<sup>1</sup> Die Artikel 77*a*–77*e* gelten für Transaktionen mit zentralen Gegenparteien nach Artikel 48 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^180].
+<sup>1</sup> Die Artikel 77*a*–77*e* gelten für Transaktionen mit zentralen Gegenparteien nach Artikel 48 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^181].
 
 <sup>2</sup>
 
@@ -1652,7 +1652,7 @@ Als Handelsgeschäfte gelten:
 
 <sup>3</sup> Für Positionen im Zusammenhang mit Kassageschäften gilt Artikel 77*f*. Für Beiträge an Ausfallfonds, die nur das Abwicklungsrisiko von Kassageschäften abdecken, gilt ein Risikogewicht von 0 Prozent.
 
-<sup>4</sup> Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach Absatz 1 und für das Risikomanagement im Zusammenhang mit Positionen gegenüber zentralen Gegenparteien, Clearing-Mitgliedern und Clearing-Kunden. Sie richtet sich dabei nach dem CRE[^181].
+<sup>4</sup> Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach Absatz 1 und für das Risikomanagement im Zusammenhang mit Positionen gegenüber zentralen Gegenparteien, Clearing-Mitgliedern und Clearing-Kunden. Sie richtet sich dabei nach dem CRE[^182].
 
 ###### Art. 77c Mindesteigenmittel : Positionen gegenüber nicht qualifizierten zentralen Gegenparteien
 
@@ -1710,7 +1710,7 @@ Positionen aus nicht abgewickelten Währungs-, Effekten- und Warentransaktionen,
 
 ###### Art. 77g CVA-Risiko: Mindesteigenmittel
 
-<sup>1</sup> Banken müssen das CVA-Risiko mit Mindesteigenmitteln unterlegen. Die FINMA regelt, welche Derivate und Wertpapierfinanzierungsgeschäfte von der Unterlegung des CVA-Risikos ausgenommen sind. Sie richtet sich dabei nach Ziffer 50 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Marktrisiken (MAR)[^182].
+<sup>1</sup> Banken müssen das CVA-Risiko mit Mindesteigenmitteln unterlegen. Die FINMA regelt, welche Derivate und Wertpapierfinanzierungsgeschäfte von der Unterlegung des CVA-Risikos ausgenommen sind. Sie richtet sich dabei nach Ziffer 50 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Marktrisiken (MAR)[^183].
 
 <sup>2</sup>
 
@@ -1731,7 +1731,7 @@ Banken, die zur Berechnung der Mindesteigenmittel zur Unterlegung des CVA-Risiko
 - a. den reduzierten Basisansatz;
 - b. den vollständigen Basisansatz.
 
-<sup>2</sup> Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 50 MAR[^183].
+<sup>2</sup> Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 50 MAR[^184].
 
 ###### Art. 77i CVA-Risiko: vereinfachter Ansatz
 
@@ -1747,19 +1747,19 @@ Banken, die zur Berechnung der Mindesteigenmittel zur Unterlegung des CVA-Risiko
 
 <sup>2</sup> Der fortgeschrittene Ansatz darf mit dem Basisansatz kombiniert werden. Bei der Berechnung der Mindesteigenmittel für das CVA-Risiko auf konsolidierter Basis ist auch eine Kombination mit dem vereinfachten Ansatz möglich, sofern dieser von zu konsolidierenden Gruppengesellschaften des Finanzbereichs mit auf konsolidierter Basis unwesentlichem CVA-Risiko angewendet wird.
 
-<sup>3</sup> Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 50 MAR[^184].
+<sup>3</sup> Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 50 MAR[^185].
 
 ## 3. Kapitel: …
 
-###### Art. 78 und 79[^185]
+###### Art. 78 und 79[^186]
 
 ## 4. Kapitel: Marktrisiken
 
 ### 1. Abschnitt: Allgemeines
 
-###### Art. 80[^186]
+###### Art. 80[^187]
 
-###### Art. 81[^187] Begriff
+###### Art. 81[^188] Begriff
 
 Als Marktrisiko gilt die Gefahr eines Verlusts auf Bilanz- und Ausserbilanzpositionen infolge von Marktpreisschwankungen, insbesondere bei:
 
@@ -1769,13 +1769,13 @@ Als Marktrisiko gilt die Gefahr eines Verlusts auf Bilanz- und Ausserbilanzposit
 - d. Gold (Goldpreisrisiko);
 - e. Rohstoffen einschliesslich Edelmetallen, mit Ausnahme von Gold, und Elektrizität (Rohstoffrisiko).
 
-###### Art. 81a[^188] Zu berechnende Mindesteigenmittel für Marktrisiken
+###### Art. 81a[^189] Zu berechnende Mindesteigenmittel für Marktrisiken
 
 <sup>1</sup> Für Positionen des Handelsbuchs sind die Mindesteigenmittel zu berechnen, die zur Unterlegung aller Marktrisiken erforderlich sind.
 
 <sup>2</sup> Für Positionen des Bankenbuchs sind die Mindesteigenmittel zu berechnen, die zur Unterlegung des Währungs-, des Goldpreis- und des Rohstoffrisikos erforderlich sind.
 
-###### Art. 81b[^189] Ausnahmen beim Währungsrisiko
+###### Art. 81b[^190] Ausnahmen beim Währungsrisiko
 
 <sup>1</sup> Positionen, die nach den Artikeln 32–40 von den anrechenbaren Eigenmitteln abzuziehen sind, können von der Berechnung der Mindesteigenmittel zur Unterlegung des Währungsrisikos ausgenommen werden.
 
@@ -1790,9 +1790,9 @@ Unter folgenden Voraussetzungen können zudem Positionen von der Berechnung der 
 - e. Der Ausschluss von Positionen und deren Absicherungen muss konsistent erfolgen; einmal ausgeschlossene Positionen bleiben während ihrer gesamten Lebensdauer ausgeschlossen.
 - f. Die Bank muss der FINMA jederzeit ein vollständiges Inventar aller ausgeschlossenen Positionen liefern können.
 
-<sup>3</sup> Die FINMA regelt die Vorgaben für die internen Weisungen nach Absatz 2 Buchstabe d in technischen Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 11.3 MAR[^190].
+<sup>3</sup> Die FINMA regelt die Vorgaben für die internen Weisungen nach Absatz 2 Buchstabe d in technischen Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 11.3 MAR[^191].
 
-###### Art. 81c[^191] Eigenkapitalinstrumente von Unternehmen des Finanzbereichs
+###### Art. 81c[^192] Eigenkapitalinstrumente von Unternehmen des Finanzbereichs
 
 <sup>1</sup> Positionen, die nach den Artikeln 32–40 von den anrechenbaren Eigenmitteln abzuziehen oder zur Berechnung der Mindesteigenmittel mit 1250 Prozent zu gewichten sind, dürfen nicht zusätzlich in die Berechnung der Eigenmittel für Marktrisiken einfliessen.
 
@@ -1803,7 +1803,7 @@ Mit Zustimmung der FINMA kann eine Bank die im Handelsbuch gehaltenen Positionen
 - a. in diesen Instrumenten ein aktiver Market-Maker ist; und
 - b. über angemessene Systeme und Kontrollen für den Handel solcher Positionen verfügt.
 
-###### Art. 82[^192] Berechnungsansätze
+###### Art. 82[^193] Berechnungsansätze
 
 <sup>1</sup>
 
@@ -1822,7 +1822,7 @@ Für die folgenden Positionen dürfen die Mindesteigenmittel nicht nach dem Mark
 - a. Verbriefungen;
 - b. Anteile an verwalteten kollektiven Vermögen, die nach Artikel 5 Absatz 3 Buchstabe c dem Handelsbuch zugeordnet werden und bei denen keine genaue Kenntnis der zugrunde liegenden Anlagen möglich ist.
 
-### 2. Abschnitt:[^193] Einfacher Marktrisiko-Standardansatz
+### 2. Abschnitt:[^194] Einfacher Marktrisiko-Standardansatz
 
 ###### Art. 83 Anwendung
 
@@ -1864,7 +1864,7 @@ Der Skalierungsfaktor beträgt für:
 - c. das Währungs- und das Goldpreisrisiko: 1,2;
 - d. das Rohstoffrisiko: 1,9.
 
-<sup>4</sup> Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach dem einfachen Marktrisiko-Standardansatz. Sie richtet sich dabei nach dem MAR[^194].
+<sup>4</sup> Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach dem einfachen Marktrisiko-Standardansatz. Sie richtet sich dabei nach dem MAR[^195].
 
 ###### Art. 84 Zinsrisiken im Handelsbuch
 
@@ -1878,7 +1878,7 @@ Der Skalierungsfaktor beträgt für:
 
 <sup>2</sup> Die Mindesteigenmittel vor Skalierung zur Unterlegung des allgemeinen Aktienpreisrisikos dieser Positionen betragen 8 Prozent der Summe des absoluten Betrags der Nettopositionen pro nationalen Markt.
 
-<sup>3</sup> Die FINMA regelt Kriterien für Aktienindizes, für die abweichende Prozentsätze gelten können, und legt diese Prozentsätze fest. Sie richtet sich dabei nach dem MAR[^195].
+<sup>3</sup> Die FINMA regelt Kriterien für Aktienindizes, für die abweichende Prozentsätze gelten können, und legt diese Prozentsätze fest. Sie richtet sich dabei nach dem MAR[^196].
 
 ###### Art. 86 Währungs- und Goldpreisrisiken im Banken- und im Handelsbuch
 
@@ -1890,30 +1890,30 @@ Der Skalierungsfaktor beträgt für:
 
 Die Mindesteigenmittel vor Skalierung zur Unterlegung des Rohstoffrisikos der dem Banken- oder dem Handelsbuch zugeordneten Positionen entsprechen der Summe der pro Rohstoff mittels dem Laufzeitbandverfahren oder dem vereinfachten Verfahren ermittelten Werte. Alle Werte müssen mit demselben Verfahren berechnet werden.
 
-### 3. Abschnitt:[^196] Marktrisiko-Standardansatz
+### 3. Abschnitt:[^197] Marktrisiko-Standardansatz
 
 ###### Art. 87
 
 <sup>1</sup> Banken, die weder den einfachen Marktrisiko-Standardansatz anwenden noch eine Bewilligung zur Anwendung des Marktrisiko-Modellansatzes haben, müssen die Mindesteigenmittel nach dem Marktrisiko-Standardansatz berechnen.
 
-<sup>2</sup> Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach dem Marktrisiko-Standardansatz. Sie richtet sich dabei nach dem MAR[^197]. Sie legt für die Berechnung der Mindesteigenmittel für Anteile an verwalteten kollektiven Vermögen im Handelsbuch alternative Methoden fest, die nur unwesentlich von den im MAR vorgesehenen Methoden abweichen und den Implementationsaufwand verringern.
+<sup>2</sup> Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach dem Marktrisiko-Standardansatz. Sie richtet sich dabei nach dem MAR[^198]. Sie legt für die Berechnung der Mindesteigenmittel für Anteile an verwalteten kollektiven Vermögen im Handelsbuch alternative Methoden fest, die nur unwesentlich von den im MAR vorgesehenen Methoden abweichen und den Implementationsaufwand verringern.
 
 ### 4. Abschnitt: Marktrisiko-Modellansatz
 
-###### Art. 88[^198]
+###### Art. 88[^199]
 
 <sup>1</sup> Die Anwendung des Marktrisiko-Modellansatzes erfordert eine Bewilligung der FINMA.
 
 <sup>2</sup>
 
-Die FINMA regelt die Bewilligungsvoraussetzungen und präzisiert die Berechnung der Mindesteigenmittel nach dem Marktrisiko-Modellansatz. Sie richtet sich dabei nach dem MAR[^199]. Sie sieht jedoch folgende Abweichungen vom MAR vor:
+Die FINMA regelt die Bewilligungsvoraussetzungen und präzisiert die Berechnung der Mindesteigenmittel nach dem Marktrisiko-Modellansatz. Sie richtet sich dabei nach dem MAR[^200]. Sie sieht jedoch folgende Abweichungen vom MAR vor:
 
 - a. zusätzliche Anforderungen an die Infrastruktur und das Risikomanagement, soweit für die sachgerechte Anwendung des Marktrisiko-Modellansatzes nötig;
 - b. Vereinfachungen bei der Modellierung von Anteilen an verwalteten kollektiven Vermögen im Handelsbuch, soweit dadurch keine unangemessenen Berechnungen resultieren.
 
 <sup>3</sup> Die FINMA legt den im Marktrisiko-Modellansatz vorgesehenen Multiplikator im Einzelfall fest. Der Multiplikator beträgt mindestens 1,5. Bei dessen Festlegung trägt die FINMA der Erfüllung der Bewilligungsvoraussetzungen und der Prognosegenauigkeit des institutsspezifischen Risikoaggregationsmodells Rechnung.
 
-## 5. Kapitel:[^200] Operationelle Risiken
+## 5. Kapitel:[^201] Operationelle Risiken
 
 ###### Art. 89 Begriff
 
@@ -1932,7 +1932,7 @@ Der Standardansatz basiert auf folgenden Kennzahlen:
 - c. interner Verlustmultiplikator (*Internal Loss Multiplier*, ILM);
 - d. Verlustkomponente (*Loss Component,* LC).
 
-<sup>3</sup> Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zur Berechnung der nach Risiko gewichteten Positionen für operationelle Risiken (OPE)[^201].
+<sup>3</sup> Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zur Berechnung der nach Risiko gewichteten Positionen für operationelle Risiken (OPE)[^202].
 
 ###### Art. 91 Berechnung der Mindesteigenmittel
 
@@ -2065,13 +2065,13 @@ Bei der Berechnung des Bruttoverlusts nicht berücksichtigt werden dürfen:
 
 ### 1. Abschnitt: Gegenstand
 
-###### Art. 95[^202] Klumpenrisiken und andere grosse Kreditrisiken
+###### Art. 95[^203] Klumpenrisiken und andere grosse Kreditrisiken
 
 <sup>1</sup> Ein Klumpenrisiko liegt vor, wenn die Gesamtposition gegenüber einer Gegenpartei oder einer Gruppe verbundener Gegenparteien 10 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals der Bank erreicht oder überschreitet.
 
 <sup>2</sup> Banken müssen Klumpenrisiken und andere grosse Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe verbundener Gegenparteien identifizieren, überwachen und entsprechende Meldepflichten beachten.
 
-###### Art. 96[^203] Zu erfassende Positionen und Gesamtposition
+###### Art. 96[^204] Zu erfassende Positionen und Gesamtposition
 
 <sup>1</sup> Bei der Identifikation und Überwachung von Klumpenrisiken sind alle mit Kreditrisiken oder Gegenpartei-Kreditrisiken verbundenen bilanziellen und ausserbilanziellen Positionen des Bankenbuchs und des Handelsbuchs gegenüber einer einzelnen Gegenpartei oder einer Gruppe verbundener Gegenparteien zu erfassen.
 
@@ -2084,13 +2084,13 @@ Bei der Berechnung der Gesamtposition müssen nicht berücksichtigt werden:
 - a. Positionen, die nach den Artikeln 31–40 vom Kernkapital abgezogen werden: im Umfang des Abzugs;
 - b. untertägige Positionen gegenüber Banken.
 
-<sup>4</sup> Positionen, die bei der Berechnung der Mindesteigenmittel mit 1250 Prozent gewichtet werden, sind in die Gesamtposition einzubeziehen.[^204]
+<sup>4</sup> Positionen, die bei der Berechnung der Mindesteigenmittel mit 1250 Prozent gewichtet werden, sind in die Gesamtposition einzubeziehen.[^205]
 
 <sup>5</sup> Die Gesamtposition gegenüber einer Gruppe verbundener Gegenparteien ergibt sich aus der Summe der Gesamtpositionen gegenüber den einzelnen Gegenparteien.
 
 ### 2. Abschnitt: Obergrenzen der Klumpenrisiken
 
-###### Art. 97[^205] Obergrenze für einzelne Klumpenrisiken
+###### Art. 97[^206] Obergrenze für einzelne Klumpenrisiken
 
 <sup>1</sup> Ein Klumpenrisiko darf höchstens 25 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals ausmachen.
 
@@ -2098,18 +2098,18 @@ Bei der Berechnung der Gesamtposition müssen nicht berücksichtigt werden:
 
 Diese Obergrenze gilt nicht für:
 
-- a.[^206] Positionen gegenüber Zentralbanken, Zentralregierungen und supranationalen Organisationen;
+- a.[^207] Positionen gegenüber Zentralbanken, Zentralregierungen und supranationalen Organisationen;
 - b. Positionen mit einer ausdrücklichen Garantie von Gegenparteien nach Buchstabe a;
 - c. Positionen, die durch finanzielle Sicherheiten von Gegenparteien nach Buchstabe a gedeckt sind;
 - d. Positionen gegenüber qualifizierten zentralen Gegenparteien aus Dienstleistungen im Zusammenhang mit Abrechnungen (Clearing-Dienstleistungen).
 
 <sup>3</sup> Die Bestimmung der Positionen richtet sich nach Artikel 119 Absatz 3.
 
-###### Art. 98[^207] Obergrenze für Klumpenrisiken gegenüber Banken
+###### Art. 98[^208] Obergrenze für Klumpenrisiken gegenüber Banken
 
-Für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^208] beträgt die Obergrenze für einzelne Klumpenrisiken gegenüber nicht systemrelevanten Banken und gegenüber Wertpapierhäusern, die nach Artikel 68 Absatz 1 der Positionsklasse Banken zugeordnet sind, 100 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals.
+Für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^209] beträgt die Obergrenze für einzelne Klumpenrisiken gegenüber nicht systemrelevanten Banken und gegenüber Wertpapierhäusern, die nach Artikel 68 Absatz 1 der Positionsklasse Banken zugeordnet sind, 100 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals.
 
-###### Art. 99[^209] Überschreitung der Obergrenze
+###### Art. 99[^210] Überschreitung der Obergrenze
 
 <sup>1</sup> Die Obergrenze für ein Klumpenrisiko darf ausser in den Fällen nach den Absätzen 2 und 3 nicht überschritten werden.
 
@@ -2119,7 +2119,7 @@ Für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^208] beträgt die Obergr
 
 <sup>4</sup> Der Betrag, um den die Obergrenze aufgrund einer Verbindung nach Absatz 3 überschritten wird, darf aktiv nicht weiter erhöht werden. Die Überschreitung ist innerhalb von zwei Jahren nach dem rechtlichen Vollzug der Verbindung zu beseitigen.
 
-### 3. Abschnitt:[^210] Meldepflichten im Zusammenhang mit Klumpenrisiken und anderen grossen Kreditrisiken
+### 3. Abschnitt:[^211] Meldepflichten im Zusammenhang mit Klumpenrisiken und anderen grossen Kreditrisiken
 
 ###### Art. 100 Meldung von Klumpenrisiken und anderen grossen Kreditrisiken
 
@@ -2130,9 +2130,9 @@ Die Bank hat ihrem Organ für Oberleitung, Aufsicht und Kontrolle alle bestehend
 - a. pro Quartal auf Einzelbasis;
 - b. pro Halbjahr auf konsolidierter Basis.
 
-<sup>1bis</sup> Sie stützt sich für die Meldungen auf den gemäss den Rechnungslegungsvorschriften der FINMA erstellten Abschluss. Die FINMA regelt Ausnahmen, soweit dies für eine angemessene Bemessung der Klumpenrisiken und anderer grosser Kreditrisiken im Rahmen der Risikoverteilung erforderlich ist.[^211]
+<sup>1bis</sup> Sie stützt sich für die Meldungen auf den gemäss den Rechnungslegungsvorschriften der FINMA erstellten Abschluss. Die FINMA regelt Ausnahmen, soweit dies für eine angemessene Bemessung der Klumpenrisiken und anderer grosser Kreditrisiken im Rahmen der Risikoverteilung erforderlich ist.[^212]
 
-<sup>2</sup> Die Meldungen sind jeweils innert sechs Wochen nach Quartals- oder Halbjahresende auf dem von der FINMA festgelegten Formular der bankengesetzlichen Prüfgesellschaft und der FINMA zuzustellen.[^212]
+<sup>2</sup> Die Meldungen sind jeweils innert sechs Wochen nach Quartals- oder Halbjahresende auf dem von der FINMA festgelegten Formular der bankengesetzlichen Prüfgesellschaft und der FINMA zuzustellen.[^213]
 
 <sup>3</sup>
 
@@ -2159,11 +2159,11 @@ Zu melden sind namentlich:
 
 <sup>9</sup> Die Prüfgesellschaft beurteilt die zur Sicherstellung der korrekten Ermittlung und Meldung der Risiken implementierten bankinternen Kontrollen und würdigt die Entwicklung der Risiken.
 
-###### Art. 101[^213] Meldung unzulässiger Überschreitungen
+###### Art. 101[^214] Meldung unzulässiger Überschreitungen
 
 Stellt die Bank fest, dass ein Klumpenrisiko die Obergrenze überschreitet, ohne dass eine Ausnahme nach Artikel 99 vorliegt, so muss sie dies unverzüglich ihrer Prüfgesellschaft und der FINMA melden und die Überschreitung innert kurzer Frist bereinigen. Die Frist ist von der FINMA genehmigen zu lassen. Ausgenommen von der Pflicht zur unverzüglichen Meldung sind Überschreitungen der Obergrenze infolge des Abschlusstagprinzips, die sich aus Geschäftsvorfällen zusammensetzen, die valutamässig in den nächsten zwei Bankwerktagen oder infolge ausländischer Feiertage in den nächsten drei Bankwerktagen erfüllt werden.
 
-###### Art. 102[^214] Meldung gruppeninterner Positionen
+###### Art. 102[^215] Meldung gruppeninterner Positionen
 
 Die Bank hat vierteljährlich eine Meldung über die gruppeninternen Positionen nach Artikel 111*a* zu erstellen und der Prüfgesellschaft, der FINMA sowie dem Organ für Oberleitung, Aufsicht und Kontrolle zusammen mit der Meldung über die bestehenden Klumpenrisiken nach Artikel 100 zuzustellen. Dabei ist zwischen den Gruppengesellschaften nach Artikel 111*a* Absätze 1 und 3 zu unterscheiden.
 
@@ -2183,15 +2183,15 @@ Die emittentenspezifischen Positionen für feste Übernahmezusagen aus Emissione
   - 5. 0,75 am fünften Bankwerktag nach der Liberierung der Emission,
   - 6. 1 ab und mit dem sechsten Bankwerktag nach der Liberierung der Emission.
 
-###### Art. 104 und 105[^215]
+###### Art. 104 und 105[^216]
 
-###### Art. 106[^216] Positionen aus nicht abgewickelten Transaktionen
+###### Art. 106[^217] Positionen aus nicht abgewickelten Transaktionen
 
 Nach dem fünften Bankwerktag nicht abgewickelte Transaktionen (Art. 77*f*) sind zum Forderungswert in die Gesamtposition einzubeziehen.
 
-###### Art. 107 und 108[^217]
+###### Art. 107 und 108[^218]
 
-###### Art. 109[^218] Gruppe verbundener Gegenparteien
+###### Art. 109[^219] Gruppe verbundener Gegenparteien
 
 <sup>1</sup>
 
@@ -2224,7 +2224,7 @@ Rechtlich selbstständige Unternehmen der öffentlichen Hand gelten zusammen mit
 
 Die Gruppengesellschaften stellen aus Sicht jeder Bank der Finanzgruppe oder des Finanzkonglomerats eine Gruppe verbundener Gegenparteien dar.
 
-###### Art. 111a[^219] Gruppeninterne Positionen
+###### Art. 111a[^220] Gruppeninterne Positionen
 
 <sup>1</sup>
 
@@ -2239,9 +2239,9 @@ Ist eine Bank Teil einer Finanzgruppe oder eines Finanzkonglomerats, das einer a
 
 ### 5. Abschnitt: Erleichterungen und Verschärfungen
 
-###### Art. 112[^220]
+###### Art. 112[^221]
 
-<sup>1</sup> Die FINMA regelt, inwieweit für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^221] Erleichterungen bei der Erfüllung der Risikoverteilungsvorschriften vorgesehen werden können.
+<sup>1</sup> Die FINMA regelt, inwieweit für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^222] Erleichterungen bei der Erfüllung der Risikoverteilungsvorschriften vorgesehen werden können.
 
 <sup>2</sup>
 
@@ -2258,7 +2258,7 @@ Sie kann zudem die Risikoverteilungsvorschriften in besonderen Fällen erleichte
 - i. unter besonderen und von der Bank zu begründenden Umständen gestatten, die betreffenden Parteien nicht als eine Gruppe verbundener Gegenparteien zu betrachten, auch wenn diese die Voraussetzungen nach Artikel 109 Absatz 1 erfüllen;
 - j. gestatten, Gegenparteien nicht als eine Gruppe verbundener Gegenparteien zu betrachten, sofern die Bank nachweist, dass eine Gegenpartei die Finanzprobleme oder den Ausfall einer wirtschaftlich eng mit ihr verflochtenen Gegenpartei auffangen und innerhalb einer angemessenen Frist andere Geschäftspartner oder Mittelgeber finden kann.
 
-## 2. Kapitel:[^222] Berechnung der Gesamtposition
+## 2. Kapitel:[^223] Berechnung der Gesamtposition
 
 ### 1. Abschnitt: Gewichtung
 
@@ -2270,8 +2270,8 @@ Sie kann zudem die Risikoverteilungsvorschriften in besonderen Fällen erleichte
 
 Davon abweichend zu gewichten sind Positionen:
 
-- a.[^223] gegenüber Kantonen der Ratingklassen 1 und 2 nach Anhang 2: mit einem Satz von 20 Prozent;
-- b. in nach dem Pfandbriefgesetz vom 25. Juni 1930[^224] ausgegebenen inländischen Pfandbriefen: mit einem Satz von 10 Prozent;
+- a.[^224] gegenüber Kantonen der Ratingklassen 1 und 2 nach Anhang 2: mit einem Satz von 20 Prozent;
+- b. in nach dem Pfandbriefgesetz vom 25. Juni 1930[^225] ausgegebenen inländischen Pfandbriefen: mit einem Satz von 10 Prozent;
 - c. in gedeckten Schuldverschreibungen nach Artikel 118 Absatz 1 Buchstabe c: mit einem Satz von mindestens 20 Prozent.
 
 ### 2. Abschnitt: Zusammenrechnung
@@ -2282,21 +2282,21 @@ Zur Bestimmung der Gesamtposition gegenüber einer Gegenpartei sind die zugehör
 
 ### 3. Abschnitt: Positionsberechnung allgemein
 
-###### Art. 115[^225] Positionsberechnung bei Transaktionen mit Gegenpartei-Kreditrisiko
+###### Art. 115[^226] Positionsberechnung bei Transaktionen mit Gegenpartei-Kreditrisiko
 
 <sup>1</sup> Die Positionswerte für Derivate und Geschäfte mit langer Abwicklungsdauer, die im Banken- oder im Handelsbuch gehalten werden, sind bezüglich des Gegenpartei-Kreditrisikos nach den Artikeln 57 und 58 zu berechnen.
 
 <sup>2</sup> Für nichtlineare Derivate im Handelsbuch sind im Positionswert zusätzlich die Kreditrisiken der zugrunde liegenden Vermögenswerte (*Underlyings*) unter Annahme eines vollständigen Wertverlusts zu berechnen.
 
-<sup>3</sup> Die Positionswerte für Wertpapierfinanzierungsgeschäfte, die im Banken- oder im Handelsbuch gehalten werden, sind nach dem einfachen oder dem umfassenden Ansatz (Art. 62) zu berechnen; Modellansätze dürfen nicht verwendet werden. Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zu grossen Risiken (LEX)[^226].
+<sup>3</sup> Die Positionswerte für Wertpapierfinanzierungsgeschäfte, die im Banken- oder im Handelsbuch gehalten werden, sind nach dem einfachen oder dem umfassenden Ansatz (Art. 62) zu berechnen; Modellansätze dürfen nicht verwendet werden. Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zu grossen Risiken (LEX)[^227].
 
-###### Art. 116[^227] Weitere Bilanzpositionen
+###### Art. 116[^228] Weitere Bilanzpositionen
 
 Für Bilanzpositionen, die im Bankenbuch gehalten werden und nicht unter Artikel 115 fallen, ist der Buchwert nach Rechnungslegung massgebend. Einzelwertberichtigungen können abgezogen werden. Alternativ kann die Bank auch den Bruttowert ohne Abzug von Einzelwertberichtigungen und Wertanpassungen verwenden.
 
 ###### Art. 117 Ausserbilanzpositionen
 
-<sup>1</sup> Ausserbilanzpositionen, die im Bankenbuch gehalten werden, sind mit den Kreditumrechnungsfaktoren nach Anhang 1*a,*mindestens aber mit einem Faktor von 0,1, in ihr Kreditäquivalent umzurechnen. Einzelrückstellungen können abgezogen werden.[^228]
+<sup>1</sup> Ausserbilanzpositionen, die im Bankenbuch gehalten werden, sind mit den Kreditumrechnungsfaktoren nach Anhang 1*a,*mindestens aber mit einem Faktor von 0,1, in ihr Kreditäquivalent umzurechnen. Einzelrückstellungen können abgezogen werden.[^229]
 
 <sup>2</sup>
 
@@ -2319,7 +2319,7 @@ Die FINMA regelt die Berechnung:
 - d. der Positionen bei kollektiven Kapitalanlagen, Verbriefungen und anderen Investmentstrukturen;
 - e. sonstiger Positionen.
 
-<sup>2</sup> Sie richtet sich dabei nach dem LEX[^229]. Sie sieht für Banken der Kategorien 3–5 nach Anhang 3 BankV[^230] Erleichterungen vor.[^231]
+<sup>2</sup> Sie richtet sich dabei nach dem LEX[^230]. Sie sieht für Banken der Kategorien 3–5 nach Anhang 3 BankV[^231] Erleichterungen vor.[^232]
 
 ### 4. Abschnitt: Risikominderung
 
@@ -2332,23 +2332,23 @@ Bei der Berechnung der Gesamtpositionen können berücksichtigt werden:
 - a. bilanzielle Verrechnung (Netting);
 - b. Garantien;
 - c. Kreditderivate;
-- d.[^232] finanzielle Sicherheiten, die nach dem SA-BIZ anerkannt sind.
+- d.[^233] finanzielle Sicherheiten, die nach dem SA-BIZ anerkannt sind.
 
 <sup>2</sup> Auf Verlangen müssen die Banken der Prüfgesellschaft oder der FINMA nachweisen, dass diese risikomindernden Instrumente in den betroffenen Rechtsordnungen rechtlich durchsetzbar sind.
 
 <sup>3</sup>
 
-Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem LEX[^233]. Sie sorgt dabei dafür, dass:
+Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem LEX[^234]. Sie sorgt dabei dafür, dass:
 
 - a. eine doppelte Berücksichtigung der finanziellen Sicherheiten bei der Berechnung von Kreditäquivalenten und im Rahmen der Risikominderung vermieden wird;
-- b. die Absicherungswirkung von Kreditausfall-Swaps in Abhängigkeit von deren Komplexitätsgrad angemessen reduziert wird.[^234]
+- b. die Absicherungswirkung von Kreditausfall-Swaps in Abhängigkeit von deren Komplexitätsgrad angemessen reduziert wird.[^235]
 
 <sup>4</sup>
 
 Zudem kann sie Erleichterungen vorsehen:
 
 - a. wenn die Obergrenze für Klumpenrisiken nur temporär überschritten wird;
-- b. betreffend die Erfassung indirekter Positionen, bei denen die Kreditrisiken aufgrund finanzieller Sicherheiten vermindert sind.[^235]
+- b. betreffend die Erfassung indirekter Positionen, bei denen die Kreditrisiken aufgrund finanzieller Sicherheiten vermindert sind.[^236]
 
 ###### Art. 120–123
 
@@ -2358,7 +2358,7 @@ Aufgehoben
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
-###### Art. 124[^236] Grundsatz
+###### Art. 124[^237] Grundsatz
 
 <sup>1</sup> Neben den für alle Banken geltenden Anforderungen an die Eigenmittel und die Risikoverteilung nach dem 2.–4. Titel dieser Verordnung gelten für systemrelevante Banken zusätzlich die besonderen Anforderungen dieses Titels.
 
@@ -2366,16 +2366,16 @@ Aufgehoben
 
 <sup>3</sup>
 
-Die besonderen Anforderungen sind auf Stufe Finanzgruppe, auf Stufe jedes nach BankG[^237] bewilligten Einzelinstituts und auf Stufe jedes nach FINIG bewilligten Wertpapierhauses zu erfüllen von:
+Die besonderen Anforderungen sind auf Stufe Finanzgruppe, auf Stufe jedes nach BankG[^238] bewilligten Einzelinstituts und auf Stufe jedes nach FINIG bewilligten Wertpapierhauses zu erfüllen von:
 
 - a. Einheiten, die systemrelevante Funktionen ausüben;
 - b. der obersten Einheit einer Finanzgruppe, sofern in ihren Konsolidierungskreis eine Einheit nach Buchstabe a fällt;
 - c. Einheiten an der Spitze bedeutender untergeordneter Finanzgruppen, sofern in ihren Konsolidierungskreis eine Einheit nach Buchstabe a fällt; und
-- d. Einheiten, die aufgrund ihrer zentralen Funktion oder ihrer relativen Grösse für die Finanzgruppe bedeutend sind.[^238]
+- d. Einheiten, die aufgrund ihrer zentralen Funktion oder ihrer relativen Grösse für die Finanzgruppe bedeutend sind.[^239]
 
-<sup>4</sup> Die FINMA kann Einheiten, die zwar systemrelevante Funktionen ausüben, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent aber nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen.[^239]
+<sup>4</sup> Die FINMA kann Einheiten, die zwar systemrelevante Funktionen ausüben, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent aber nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen.[^240]
 
-###### Art. 124a[^240] International tätige und nicht international tätige systemrelevante Banken
+###### Art. 124a[^241] International tätige und nicht international tätige systemrelevante Banken
 
 <sup>1</sup> Als international tätig gelten systemrelevante Banken, die durch das «Financial Stability Board» als «Global Systemically Important Banks» bezeichnet werden.
 
@@ -2383,13 +2383,13 @@ Die besonderen Anforderungen sind auf Stufe Finanzgruppe, auf Stufe jedes nach B
 
 <sup>3</sup> Die übrigen systemrelevanten Banken gelten als nicht international tätig.
 
-###### Art. 125[^241]
+###### Art. 125[^242]
 
-###### Art. 125a[^242]
+###### Art. 125a[^243]
 
-## 2. Kapitel: Wandlungskapital und Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen[^243]
+## 2. Kapitel: Wandlungskapital und Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen[^244]
 
-###### Art. 126 Wandlungskapital[^244]
+###### Art. 126 Wandlungskapital[^245]
 
 <sup>1</sup> Als Wandlungskapital gilt Kapital im Sinne von Artikel 11 Absatz 1 Buchstabe b in Verbindung mit Artikel 13 BankG sowie Kapital aus Anleihen mit Forderungsverzicht gemäss Artikel 11 Absatz 2 BankG, das die Voraussetzungen nach diesem Kapitel erfüllt.
 
@@ -2401,11 +2401,11 @@ Wandlungskapital ist an Investoren ausserhalb der Finanzgruppe auszugeben durch:
 - b. eine Gruppengesellschaft, die speziell für diesen Zweck von Finanzgruppen und bankdominierten Finanzkonglomeraten errichtet wird; oder
 - c. eine andere Konzerngesellschaft mit Genehmigung der FINMA.
 
-###### Art. 126a[^245] Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen
+###### Art. 126a[^246] Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen
 
 <sup>1</sup>
 
-Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen (Bail-in-Bonds) können nur an die zusätzlichen verlustabsorbierenden Mittel nach dem 4. Kapitel angerechnet werden, wenn sie:[^246]
+Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen (Bail-in-Bonds) können nur an die zusätzlichen verlustabsorbierenden Mittel nach dem 4. Kapitel angerechnet werden, wenn sie:[^247]
 
 - a. in voller Höhe einbezahlt sind;
 - b. von einer Schweizer Einheit ausgegeben werden;
@@ -2417,13 +2417,13 @@ Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen (Bail-in-Bonds) kö
 - h. in ihren Bedingungen eine unbedingte und unwiderrufliche Klausel enthalten, wonach sich die Gläubiger mit einer allfälligen durch die Aufsichtsbehörde angeordneten Wandlung oder Forderungsreduktion in einem Sanierungsverfahren einverstanden erklären;
 - i. keine Derivattransaktionen enthalten und unter Vorbehalt von Absicherungsgeschäften nicht mit Derivattransaktionen verbunden sind;
 - j. weder direkt noch indirekt durch Finanzierung von der ausgebenden Bank oder einer ihrer Gruppengesellschaften erworben wurden;
-- k.[^247] mit Genehmigung der FINMA ausgegeben wurden oder Bestandteil eines von ihr genehmigten jährlichen Emissionsrahmens sind und vor Verfall nur mit ihrer Genehmigung zurückbezahlt werden können, wenn die quantitativen Anforderungen an die zusätzlichen verlustabsorbierenden Mittel unterschritten würden.
+- k.[^248] mit Genehmigung der FINMA ausgegeben wurden oder Bestandteil eines von ihr genehmigten jährlichen Emissionsrahmens sind und vor Verfall nur mit ihrer Genehmigung zurückbezahlt werden können, wenn die quantitativen Anforderungen an die zusätzlichen verlustabsorbierenden Mittel unterschritten würden.
 
 <sup>2</sup> Die FINMA kann Darlehen, welche die Kriterien gemäss Absatz 1 erfüllen, Bail-in-Bonds gleichstellen.
 
-<sup>3</sup> Die Rückzahlung von Bail-in-Bonds oder Darlehen nach den Absätzen 1 und 2, welche mit Genehmigung der FINMA ausgegeben wurden und vor Verfall ohne Genehmigung der FINMA zurückbezahlt werden sollen, ist der FINMA anzuzeigen.[^248]
+<sup>3</sup> Die Rückzahlung von Bail-in-Bonds oder Darlehen nach den Absätzen 1 und 2, welche mit Genehmigung der FINMA ausgegeben wurden und vor Verfall ohne Genehmigung der FINMA zurückbezahlt werden sollen, ist der FINMA anzuzeigen.[^249]
 
-###### Art. 126b[^249] Gruppeninterne Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen
+###### Art. 126b[^250] Gruppeninterne Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen
 
 <sup>1</sup>
 
@@ -2437,7 +2437,7 @@ Gruppeninterne Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen kön
 
 <sup>3</sup> Die Schuldinstrumente nach Absatz 1 können in der Höhe des Forderungsbetrags nur angerechnet werden, solange sie noch eine Restlaufzeit von mindestens einem Jahr aufweisen.
 
-###### Art. 127 Anrechenbarkeit von Wandlungskapital[^250]
+###### Art. 127 Anrechenbarkeit von Wandlungskapital[^251]
 
 <sup>1</sup>
 
@@ -2448,15 +2448,15 @@ Wandlungskapital kann in dem Umfang auf bestimmte Eigenmittelkomponenten angerec
 
 <sup>2</sup> Die FINMA genehmigt nach Artikel 11 Absatz 4 BankG die Anrechnung nur, wenn die Bank nachweist, dass die Wirkungen gemäss BankG und seinen Ausführungsverordnungen eintreten sowie die gesellschafts- und kapitalmarktrechtlichen Anforderungen erfüllt sind.
 
-<sup>3</sup> …[^251]
+<sup>3</sup> …[^252]
 
-###### Art. 127a[^252] Anrechenbarkeit von Bail-in-Bonds
+###### Art. 127a[^253] Anrechenbarkeit von Bail-in-Bonds
 
-<sup>1</sup> Bail-in-Bonds, welche die Voraussetzungen von Artikel 126*a* erfüllen, können an die zusätzlichen verlustabsorbierenden Mittel nach dem 4. Kapitel in der Höhe des Forderungsbetrags angerechnet werden, solange sie noch eine Restlaufzeit von mindestens einem Jahr aufweisen.[^253]
+<sup>1</sup> Bail-in-Bonds, welche die Voraussetzungen von Artikel 126*a* erfüllen, können an die zusätzlichen verlustabsorbierenden Mittel nach dem 4. Kapitel in der Höhe des Forderungsbetrags angerechnet werden, solange sie noch eine Restlaufzeit von mindestens einem Jahr aufweisen.[^254]
 
-<sup>1bis</sup> Ebenfalls nach Absatz 1 angerechnet werden können von Kantonalbanken ausgegebene Bail-in-Bonds, welche die Voraussetzungen nach Artikel 40*a* erfüllen.[^254]
+<sup>1bis</sup> Ebenfalls nach Absatz 1 angerechnet werden können von Kantonalbanken ausgegebene Bail-in-Bonds, welche die Voraussetzungen nach Artikel 40*a* erfüllen.[^255]
 
-<sup>2</sup> Die zusätzlichen verlustabsorbierenden Mittel sind zeitlich so zu staffeln, dass die Voraussetzungen an die Höhe dieser Mittel auch bei einer vorübergehenden Einschränkung der Mittelaufnahme erfüllt werden können. Die Anforderungen an zusätzliche verlustabsorbierende Mittel dürfen zu höchstens 25 Prozent mit Mitteln mit einer Restlaufzeit von zwischen einem und zwei Jahren erfüllt werden.[^255]
+<sup>2</sup> Die zusätzlichen verlustabsorbierenden Mittel sind zeitlich so zu staffeln, dass die Voraussetzungen an die Höhe dieser Mittel auch bei einer vorübergehenden Einschränkung der Mittelaufnahme erfüllt werden können. Die Anforderungen an zusätzliche verlustabsorbierende Mittel dürfen zu höchstens 25 Prozent mit Mitteln mit einer Restlaufzeit von zwischen einem und zwei Jahren erfüllt werden.[^256]
 
 <sup>3</sup> Soweit Ergänzungskapital in Anwendung der Bestimmungen von Artikel 30 Absatz 2 im Zeitraum von fünf bis einem Jahr vor der Endfälligkeit von der Anrechnung als regulatorische Eigenmittel ausgeschlossen ist, kann es im Rahmen internationaler Standards wie Bail-in-Bonds angerechnet werden, wenn sichergestellt ist, dass diese Instrumente vor Bail-in-Bonds verlusttragend sind.
 
@@ -2465,9 +2465,9 @@ Wandlungskapital kann in dem Umfang auf bestimmte Eigenmittelkomponenten angerec
 Systemrelevante Banken dürfen weder Kapitalinstrumente mit Wandlung oder Forderungsreduktion anderer Banken noch Bail-in-Bonds nach schweizerischem Recht oder nach entsprechenden Regelungen ausländischer Rechtsordnungen, anderer schweizerischer oder ausländischer systemrelevanter Banken auf eigenes Risiko halten. Ausgenommen sind:
 
 - a. Positionen im Zusammenhang mit dem Stellen von Geld- und Briefkursen als Market-Maker sowie kurzfristig gehaltene Positionen im Zusammenhang mit Emissionsgeschäften; und
-- b. das Halten von Bail-in-Bonds im Rahmen der Artikel 37 und 38 im Handelsbuch der Bank, soweit diese Bail-in-Bonds innerhalb von 30 Geschäftstagen nach Erwerb wieder veräussert werden.[^256]
+- b. das Halten von Bail-in-Bonds im Rahmen der Artikel 37 und 38 im Handelsbuch der Bank, soweit diese Bail-in-Bonds innerhalb von 30 Geschäftstagen nach Erwerb wieder veräussert werden.[^257]
 
-## 3. Kapitel:[^257] Eigenmittel zur ordentlichen Weiterführung der Bank
+## 3. Kapitel:[^258] Eigenmittel zur ordentlichen Weiterführung der Bank
 
 ###### Art. 128 Grundsatz
 
@@ -2478,7 +2478,7 @@ Systemrelevante Banken dürfen weder Kapitalinstrumente mit Wandlung oder Forder
 Die erforderlichen Eigenmittel bemessen sich nach:
 
 - a. der Leverage Ratio; und
-- b.[^258] dem Anteil an der Gesamtheit der nach Risiko gewichteten Positionen nach Artikel 42*b* (RWA-Quote).
+- b.[^259] dem Anteil an der Gesamtheit der nach Risiko gewichteten Positionen nach Artikel 42*b* (RWA-Quote).
 
 ###### Art. 129 Gesamtanforderung
 
@@ -2495,7 +2495,7 @@ Die Sockelanforderung beträgt:
 
 <sup>4</sup> Der Marktanteil bestimmt sich nach dem höheren der durchschnittlichen Marktanteile des inländischen Kreditgeschäfts und des inländischen Einlagengeschäfts auf der Grundlage der statistischen Erhebungen der Schweizerischen Nationalbank zum Stichtag per Ende des vorangegangenen Kalenderjahres.
 
-<sup>5</sup> Das EFD überprüft regelmässig die in Anhang 9 festgelegten Werte und Zuschläge im Zusammenhang mit der Systemstabilität und der Wettbewerbsfähigkeit der systemrelevanten Banken und beantragt dem Bundesrat allfällige Anpassungen.[^259]
+<sup>5</sup> Das EFD überprüft regelmässig die in Anhang 9 festgelegten Werte und Zuschläge im Zusammenhang mit der Systemstabilität und der Wettbewerbsfähigkeit der systemrelevanten Banken und beantragt dem Bundesrat allfällige Anpassungen.[^260]
 
 ###### Art. 130 Mindesteigenmittel und Eigenmittelpuffer
 
@@ -2525,7 +2525,7 @@ Die Eigenmittel zur Erfüllung der Anforderungen müssen mindestens folgende Qua
   - 1. Mindesteigenmittel: hartes Kernkapital; im Umfang von maximal 3,5 Prozent kann als zusätzliches Kernkapital in Form von Wandlungskapital mit hohem Trigger zur Erfüllung der Mindesteigenmittel verwendet werden,
   - 2. Eigenmittelpuffer: hartes Kernkapital; im Umfang von maximal 0,8 Prozent kann als zusätzliches Kernkapital in Form von Wandlungskapital mit hohem Trigger zur Erfüllung des Eigenmittelpuffers verwendet werden.
 
-###### Art. 131a[^260] Antizyklische Puffer
+###### Art. 131a[^261] Antizyklische Puffer
 
 Die antizyklischen Puffer nach den Artikeln 44 und 44*a* sind zusätzlich zu den Eigenmittelanforderungen gemessen an den nach Risiko gewichteten Positionen dieses Titels zu erfüllen.
 
@@ -2533,11 +2533,11 @@ Die antizyklischen Puffer nach den Artikeln 44 und 44*a* sind zusätzlich zu den
 
 Die FINMA kann unter besonderen Umständen im Einzelfall nach den Kriterien von Artikel 45 zusätzliche Eigenmittel verlangen oder höhere Qualitätsanforderungen stellen.
 
-## 4. Kapitel:[^261] Zusätzliche verlustabsorbierende Mittel
+## 4. Kapitel:[^262] Zusätzliche verlustabsorbierende Mittel
 
-###### Art. 132[^262] Grundsatz
+###### Art. 132[^263] Grundsatz
 
-<sup>1</sup> Systemrelevante Banken müssen dauernd zusätzliche Mittel halten, um eine allfällige Sanierung und Liquidation nach dem elften und zwölften Abschnitt BankG[^263] sicherzustellen.[^264]
+<sup>1</sup> Systemrelevante Banken müssen dauernd zusätzliche Mittel halten, um eine allfällige Sanierung und Liquidation nach dem elften und zwölften Abschnitt BankG[^264] sicherzustellen.[^265]
 
 <sup>2</sup>
 
@@ -2552,34 +2552,34 @@ Die Anforderung an diese zusätzlichen Mittel bemisst sich nach der Gesamtanford
     - – den Nominalbeträgen von zusätzlichen verlustabsorbierenden Mitteln, die an Tochtergesellschaften weitergegeben werden
     - – 75 Prozent der Gesamtanforderung, mit Ausnahme von zu konsolidierenden Beteiligungen, einschliesslich des in gleicher Weise erfassten regulatorischen Kapitals und von Risiken aus gruppeninternen Beziehungen und
     - – 30 Prozent der für diese Einheit konsolidiert geltenden Anforderungen;
-- b. nicht international tätigen systemrelevanten Bank: 40 Prozent der Gesamtanforderung.[^265]
+- b. nicht international tätigen systemrelevanten Bank: 40 Prozent der Gesamtanforderung.[^266]
 
-<sup>3</sup> Die zusätzlichen Mittel sind in Form von Bail-in-Bonds zu halten, welche die Anforderungen nach Artikel 126*a* erfüllen. Vorbehalten bleiben die Absätze 4–7 und Artikel 132*b*.[^266]
+<sup>3</sup> Die zusätzlichen Mittel sind in Form von Bail-in-Bonds zu halten, welche die Anforderungen nach Artikel 126*a* erfüllen. Vorbehalten bleiben die Absätze 4–7 und Artikel 132*b*.[^267]
 
 <sup>4</sup> Hält eine systemrelevante Bank die zusätzlichen Mittel in Form von hartem Kernkapital oder von Wandlungskapital, das die Anforderungen an zusätzliches Kernkapital erfüllt, so werden die Anforderungen nach Absatz 2 im Ausmass der so gehaltenen zusätzlichen Mittel um den Faktor 0.5 reduziert. Die maximale Reduktion der Anforderungen beträgt ein Drittel.
 
-<sup>5</sup> …[^267]
+<sup>5</sup> …[^268]
 
 <sup>6</sup> Eigenmittel, die eine Bank zur Erfüllung der Anforderungen nach diesem Kapitel hält, darf sie nicht gleichzeitig zur Erfüllung der Anforderungen nach den Artikeln 128–131*b* heranziehen.
 
 <sup>7</sup> Hat die Bank zu einem früheren Zeitpunkt Eigenmittel zur Erfüllung der Anforderungen nach diesem Kapitel gehalten, so darf sie diese neu zur Erfüllung der Anforderungen nach den Artikeln 128–131*b* nur insoweit heranziehen, als die Anforderungen dieses Artikels mit den verbleibenden Mitteln weiterhin erfüllt sind.
 
-###### Art. 132a[^268] Besondere Bestimmungen für international tätige systemrelevante Banken
+###### Art. 132a[^269] Besondere Bestimmungen für international tätige systemrelevante Banken
 
 <sup>1</sup> Hält eine international tätige systemrelevante Bank die zusätzlichen Mittel in Form von hartem Kernkapital oder von Wandlungskapital, das die Anforderungen an zusätzliches Kernkapital erfüllt, so wird ihr dieses Kapitel bis zu einer maximalen Höhe von 2 Prozent bei der Leverage Ratio und bis zu einer maximalen Höhe von 5,8 Prozent bei der RWA-Quote im Sinne von Artikel 132 Absatz 4 bevorzugt angerechnet.
 
 <sup>2</sup> Für Einheiten nach Artikel 124 Absatz 3 Buchstaben b–d darf die Höhe der Anforderungen an die zusätzlichen Mittel unter Berücksichtigung der Anforderungsreduktion nach Absatz 1 weder 3,75 Prozent bei der Leverage Ratio noch 10 Prozent bei der RWA-Quote unterschreiten.
 
-###### Art. 132b[^269] Besondere Bestimmungen für Banken mit Staatsgarantie oder ähnlichem Mechanismus
+###### Art. 132b[^270] Besondere Bestimmungen für Banken mit Staatsgarantie oder ähnlichem Mechanismus
 
 Verfügt eine nicht international tätige systemrelevante Bank über eine ausdrückliche kantonale Staatsgarantie oder über einen ähnlichen Mechanismus, so gilt die Anforderung nach Artikel 132 Absatz 2 Buchstabe b im Umfang des garantierten Betrags:
 
 - a. bis auf maximal die Hälfte der erforderlichen 40 Prozent als erfüllt;
 - b. als vollumfänglich erfüllt, wenn der FINMA im Krisenfall die entsprechenden Mittel unwiderruflich innert kurzer Frist unbelastet zur Verfügung stehen; die FINMA entscheidet im Einzelfall, ob diese Voraussetzungen erfüllt sind.
 
-###### Art. 133[^270] Ergänzende zusätzliche verlustabsorbierende Mittel für international tätige systemrelevante Banken
+###### Art. 133[^271] Ergänzende zusätzliche verlustabsorbierende Mittel für international tätige systemrelevante Banken
 
-Die FINMA kann nach Artikel 65*b* Absatz 1 BankV<sup>[^271]</sup> bei Hindernissen für die Sanier- und Liquidierbarkeit für Einheiten nach Artikel 124 Absatz 3 Buchstaben b–d von international tätigen systemrelevanten Banken ergänzende zusätzliche verlustabsorbierende Mittel verlangen. Deren Höhe ist auf 25 Prozent der Gesamtanforderung begrenzt. Artikel 132 Absatz 4 gilt sinngemäss.
+Die FINMA kann nach Artikel 65*b* Absatz 1 BankV<sup>[^272]</sup> bei Hindernissen für die Sanier- und Liquidierbarkeit für Einheiten nach Artikel 124 Absatz 3 Buchstaben b–d von international tätigen systemrelevanten Banken ergänzende zusätzliche verlustabsorbierende Mittel verlangen. Deren Höhe ist auf 25 Prozent der Gesamtanforderung begrenzt. Artikel 132 Absatz 4 gilt sinngemäss.
 
 ###### Art. 134 und 135
 
@@ -2587,11 +2587,11 @@ Aufgehoben
 
 ## 5. Kapitel: Besondere Risikoverteilungsvorschriften
 
-###### Art. 136[^272] Klumpenrisiko
+###### Art. 136[^273] Klumpenrisiko
 
-<sup>1</sup> In Abweichung von Artikel 95 Absatz 1 liegt ein Klumpenrisiko vor, wenn die Gesamtposition gegenüber einer Gegenpartei oder einer Gruppe verbundener Gegenparteien 10 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals der Bank, das nicht zur Erfüllung der Anforderungen an die zusätzlichen verlustabsorbierenden Mittel verwendet wird, erreicht oder überschreitet.[^273]
+<sup>1</sup> In Abweichung von Artikel 95 Absatz 1 liegt ein Klumpenrisiko vor, wenn die Gesamtposition gegenüber einer Gegenpartei oder einer Gruppe verbundener Gegenparteien 10 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals der Bank, das nicht zur Erfüllung der Anforderungen an die zusätzlichen verlustabsorbierenden Mittel verwendet wird, erreicht oder überschreitet.[^274]
 
-<sup>1bis</sup> Ein Klumpenrisiko darf höchstens 25 Prozent des Kernkapitals nach Absatz 1 betragen.[^274]
+<sup>1bis</sup> Ein Klumpenrisiko darf höchstens 25 Prozent des Kernkapitals nach Absatz 1 betragen.[^275]
 
 <sup>2</sup>
 
@@ -2607,25 +2607,25 @@ Die Obergrenze nach Absatz 2 ist spätestens einzuhalten zwölf Monate nach der 
 - a. einer Bank als systemrelevant nach Artikel 8 Absatz 3 BankG;
 - b. einer ausländischen Bank als «Global Systemically Important Bank» nach Absatz 2 Buchstabe b.
 
-<sup>4</sup> Im Übrigen gelten die Vorschriften zur Risikoverteilung nach dem 4. Titel.[^275]
+<sup>4</sup> Im Übrigen gelten die Vorschriften zur Risikoverteilung nach dem 4. Titel.[^276]
 
 # 6. Titel: Übergangs- und Schlussbestimmungen
 
 ## 1. Kapitel: Übergangsbestimmungen
 
-### 1. Abschnitt: …[^276]
+### 1. Abschnitt: …[^277]
 
-###### Art. 137 und 138[^277]
+###### Art. 137 und 138[^278]
 
-###### Art. 139–142[^278]
+###### Art. 139–142[^279]
 
-###### Art. 143–147[^279]
+###### Art. 143–147[^280]
 
-###### Art. 148[^280]
+###### Art. 148[^281]
 
-###### Art. 148a[^281]
+###### Art. 148a[^282]
 
-### 2. Abschnitt:[^282] Übergangsbestimmungen zur Änderung vom 11. Mai 2016
+### 2. Abschnitt:[^283] Übergangsbestimmungen zur Änderung vom 11. Mai 2016
 
 ###### Art. 148b Kapitalqualität
 
@@ -2646,11 +2646,11 @@ Hinsichtlich der geforderten Kapitalqualität nach Artikel 131 wird vor dem Inkr
 - b. sofern es als zusätzliches Kernkapital gilt: bis zum Zeitpunkt des ersten Kapitalabrufs wie Wandlungskapital mit hohem Trigger in Form von zusätzlichem Kernkapital;
 - c. sofern es nach den Buchstaben a und b nicht mehr anrechenbar ist: bis zu einem Jahr vor Ablauf der Laufzeit als Mittel zur Erfüllung der Anforderungen nach den Artikeln 132 und 133.
 
-### 3. Abschnitt:[^283] Übergangsbestimmungen zur Änderung vom 29. November 2023
+### 3. Abschnitt:[^284] Übergangsbestimmungen zur Änderung vom 29. November 2023
 
 ###### Art. 148c Behandlung von Beteiligungen
 
-Von der FINMA vor Inkrafttreten der Änderung vom 21. November 2018[^284] im Einzelfall verfügte Übergangsregelungen zur Behandlung von Beteiligungen gehen den Bestimmungen nach Artikel 32 Absatz 4 und Anhang 4 vor.
+Von der FINMA vor Inkrafttreten der Änderung vom 21. November 2018[^285] im Einzelfall verfügte Übergangsregelungen zur Behandlung von Beteiligungen gehen den Bestimmungen nach Artikel 32 Absatz 4 und Anhang 4 vor.
 
 ###### Art. 148d Zusätzliche Mittel für nicht international tätige systemrelevante Banken
 
@@ -2698,7 +2698,7 @@ Artikel 72*b* Absätze 1, 2 und 5 findet auf direkt und indirekt grundpfandgesic
 
 ###### Art. 148j Übergangsfrist nach Ziffer 90.1 MAR
 
-Bei der Regelung der Bewilligungsvoraussetzungen und Präzisierung der Berechnung der Mindesteigenmittel nach dem Marktrisiko-Modellansatz (Art. 88 Abs. 2) sieht die FINMA in Abweichung von Ziffer 90.1 MAR[^285] einen späteren Beginn der Übergangsfrist vor.
+Bei der Regelung der Bewilligungsvoraussetzungen und Präzisierung der Berechnung der Mindesteigenmittel nach dem Marktrisiko-Modellansatz (Art. 88 Abs. 2) sieht die FINMA in Abweichung von Ziffer 90.1 MAR[^286] einen späteren Beginn der Übergangsfrist vor.
 
 ###### Art. 148k–148m
 
@@ -2708,7 +2708,7 @@ Aufgehoben
 
 ###### Art. 149 Aufhebung bisherigen Rechts
 
-Die Eigenmittelverordnung vom 29. September 2006[^286] wird aufgehoben.
+Die Eigenmittelverordnung vom 29. September 2006[^287] wird aufgehoben.
 
 ###### Art. 150 Änderung bisherigen Rechts
 
@@ -2720,7 +2720,7 @@ Die Änderung bisherigen Rechts wird in Anhang 6 geregelt.
 
 <sup>2</sup> Artikel 43 tritt am 1. Januar 2016 in Kraft.
 
-<sup>3</sup> Das Inkrafttreten der Bestimmungen des 5. Titels steht mit Ausnahme der Artikel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.[^287]
+<sup>3</sup> Das Inkrafttreten der Bestimmungen des 5. Titels steht mit Ausnahme der Artikel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.[^288]
 
 Anhang 1
 
@@ -2728,7 +2728,7 @@ Anhang 1
 
 # Basler Mindeststandards
 
-Abrufbar unter www.sif.admin.ch > Finanzmarktpolitik und -strategie > Finanzmarktregulierung > Basler Mindeststandards
+Abrufbar unter www.sif.admin.ch > Finanzmarktpolitik und -strategie > Finanzmarktregulierung > Umsetzung Basel III > Basler Mindeststandards
 
 | Ziffer | Titel | Referenzdatum |
 |---|---|---|
@@ -3001,7 +3001,7 @@ Hierin bezeichnen:
 
 ***DF****:*den vorfinanzierten Beitrag der Bank an den Ausfallfonds;
 
-***K******<sub>CCP</sub>***, ***DF******<sub>CCP</sub>*** und ***DF******<sub>CM</sub>****:* nach den Ziffern 54.24–54.39 CRE[^288] durch die qualifizierte zentrale Gegenpartei oder eine zuständige Behörde berechnete Beträge.
+***K******<sub>CCP</sub>***, ***DF******<sub>CCP</sub>*** und ***DF******<sub>CM</sub>****:* nach den Ziffern 54.24–54.39 CRE[^289] durch die qualifizierte zentrale Gegenpartei oder eine zuständige Behörde berechnete Beträge.
 
 Anhang 5
 
@@ -3059,7 +3059,7 @@ Anhang 6
 
 # Änderung bisherigen Rechts
 
-…[^289]
+…[^290]
 
 Anhang 7
 
@@ -3078,7 +3078,7 @@ Anhang 8
 
 in % der Gesamtheit der nach Risiko gewichteten Positionen nach Artikel 42*b*
 
-| Kategorie nach Anhang 3 BankV[^290] | 1 und 2 | 3 | 4 | 5 |
+| Kategorie nach Anhang 3 BankV[^291] | 1 und 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
 | **Mindesteigenmittel** | 8,0 % |  |  |  |
 | – davon hartes Kernkapital | 4,5 % |  |  |  |
@@ -3292,127 +3292,128 @@ Je weitere 215 Milliarden Franken Gesamtengagement erhöht sich die Anforderung 
 [^164]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^165]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^166]: SR 831.40
-[^167]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^167]: Die Berichtigung vom 24. Jan. 2025 betrifft nur den französischen Text (AS 2025 61).
 [^168]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^169]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^170]: SR 831.40
-[^171]: SR 831.461.3
-[^172]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^173]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
-[^174]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^170]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^171]: SR 831.40
+[^172]: SR 831.461.3
+[^173]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^174]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
 [^175]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^176]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
-[^177]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^178]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
-[^179]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^180]: SR 958.1
-[^181]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
-[^182]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^176]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^177]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
+[^178]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^179]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
+[^180]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^181]: SR 958.1
+[^182]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
 [^183]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
 [^184]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
-[^185]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
+[^185]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
 [^186]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
-[^187]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^188]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^187]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
+[^188]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^189]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^190]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
-[^191]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^192]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^190]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^191]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^192]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^193]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^194]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^194]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^195]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
-[^196]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^197]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
-[^198]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^199]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
-[^200]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^201]: Der OPE ist in Anhang 1 Ziff. 6 aufgeführt.
-[^202]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^196]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^197]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^198]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^199]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^200]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^201]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^202]: Der OPE ist in Anhang 1 Ziff. 6 aufgeführt.
 [^203]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^204]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^205]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^206]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^204]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^205]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^206]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
 [^207]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^208]: SR 952.02
-[^209]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^208]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^209]: SR 952.02
 [^210]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^211]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^212]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^211]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^212]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^213]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
 [^214]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^215]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
-[^216]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^217]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
-[^218]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^219]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^220]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^221]: SR 952.02
-[^222]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^223]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^224]: SR 211.423.4
-[^225]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^226]: Der LEX ist in Anhang 1 Ziff. 8 aufgeführt.
-[^227]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^215]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^216]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
+[^217]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^218]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
+[^219]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^220]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^221]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^222]: SR 952.02
+[^223]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^224]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^225]: SR 211.423.4
+[^226]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^227]: Der LEX ist in Anhang 1 Ziff. 8 aufgeführt.
 [^228]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^229]: Der LEX ist in Anhang 1 Ziff. 8 aufgeführt.
-[^230]: SR 952.02
-[^231]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^229]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^230]: Der LEX ist in Anhang 1 Ziff. 8 aufgeführt.
+[^231]: SR 952.02
 [^232]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^233]: Der LEX ist in Anhang 1 Ziff. 8 aufgeführt.
-[^234]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^235]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^236]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
-[^237]: SR 952.0
-[^238]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^239]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^240]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^241]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5241).
-[^242]: Eingefügt durch Ziff. I der V vom 11. Mai 2016 (AS 2016 1725). Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7625).
-[^243]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^233]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^234]: Der LEX ist in Anhang 1 Ziff. 8 aufgeführt.
+[^235]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^236]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^237]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
+[^238]: SR 952.0
+[^239]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^240]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^241]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^242]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5241).
+[^243]: Eingefügt durch Ziff. I der V vom 11. Mai 2016 (AS 2016 1725). Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7625).
 [^244]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^245]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^246]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^245]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^246]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
 [^247]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^248]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
-[^249]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^250]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^251]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
-[^252]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^253]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^254]: Eingefügt durch Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^255]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^248]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^249]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
+[^250]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^251]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^252]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
+[^253]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^254]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^255]: Eingefügt durch Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^256]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^257]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^258]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^259]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^260]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^261]: Ursprünglich vor Art. 133. Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^262]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
-[^263]: SR 952.0
-[^264]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^257]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^258]: Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^259]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^260]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^261]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^262]: Ursprünglich vor Art. 133. Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^263]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
+[^264]: SR 952.0
 [^265]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
 [^266]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^267]: Aufgehoben durch Anhang Ziff. 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 804).
-[^268]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018 (AS 2018 5241). Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^269]: Eingefügt durch Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^270]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
-[^271]: SR 952.02
-[^272]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
-[^273]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^274]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^275]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^276]: Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^277]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
-[^278]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
-[^279]: Aufgehoben durch Ziff. I der V vom 11. Mai 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1725).
-[^280]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
-[^281]: Eingefügt durch Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014 (AS 2014 1269). Aufgehoben durch Ziff. I der V vom 11. Mai 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1725).
-[^282]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^283]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
-[^284]: AS 2018 5241
-[^285]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
-[^286]: [AS 2006 4307; 2008 5363 Anhang Ziff. 8; 2009 6101; 2010 5429; 2012 3539]
-[^287]: Von der Bundesversammlung genehmigt am 18. Sept. 2012 (BBl 2012 8395).
-[^288]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
-[^289]: Die Änderung kann unter AS 2012 5441 konsultiert werden.
-[^290]: SR 952.02
+[^267]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^268]: Aufgehoben durch Anhang Ziff. 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 804).
+[^269]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018 (AS 2018 5241). Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^270]: Eingefügt durch Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^271]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 804).
+[^272]: SR 952.02
+[^273]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7625).
+[^274]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^275]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^276]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^277]: Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^278]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
+[^279]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2025 (AS 2024 13).
+[^280]: Aufgehoben durch Ziff. I der V vom 11. Mai 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1725).
+[^281]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2019 (AS 2017 7625).
+[^282]: Eingefügt durch Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014 (AS 2014 1269). Aufgehoben durch Ziff. I der V vom 11. Mai 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1725).
+[^283]: Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^284]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2024 13).
+[^285]: AS 2018 5241
+[^286]: Der MAR ist in Anhang 1 Ziff. 5 aufgeführt.
+[^287]: [AS 2006 4307; 2008 5363 Anhang Ziff. 8; 2009 6101; 2010 5429; 2012 3539]
+[^288]: Von der Bundesversammlung genehmigt am 18. Sept. 2012 (BBl 2012 8395).
+[^289]: Der CRE ist in Anhang 1 Ziff. 4 aufgeführt.
+[^290]: Die Änderung kann unter AS 2012 5441 konsultiert werden.
+[^291]: SR 952.02
