@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "600.110"
 title: "Regolamento sulla gestione finanziaria dello Stato"
 lang: "it"
-version: "2024-08-30"
-source: "https://www.lexfind.ch/tolv/245461/it"
+version: "2025-01-24"
+source: "https://www.lexfind.ch/tolv/250306/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22044"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla gestione finanziaria dello Stato
 (RGF)1
-del 21 dicembre 2004 (stato 30 agosto 2024)
+del 21 dicembre 2004 (stato 24 gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla gestione e sul controllo finanziario dello Stato del 20 gennaio 1986 (LGF),
@@ -303,14 +303,12 @@ Art. 1427 1Il credito aggiuntivo è richiesto al più tardi nel momento in cui l
 deliberati superano del 10 per cento e di fr. 100’000.– l’importo del credito originario.
 2Il servizio competente per l’esecuzione della spesa è responsabile della tempestiva richiesta del
 credito suppletorio.
-3Il servizio competente per l’esecuzione della spesa può autorizzare, nei limiti di credito che gli sono
-assegnati, sorpassi di incarichi, delibere e contributi nella misura del 10 per cento, massimo fr.
-100'000.--.
-4Se vi sono più servizi incaricati la richiesta di credito aggiuntivo contempla l’insieme dei sorpassi.
+3Se vi sono più servizi incaricati la richiesta di credito aggiuntivo contempla l’insieme dei sorpassi.
 La responsabilità è del Dipartimento che ha proposto il messaggio con la richiesta di credito al
-Consiglio di Stato.
-5Nel messaggio che accompagna la richiesta di credito aggiuntivo sono inoltre motivate le ragioni
-dei sorpassi e indicate le procedure di controllo esperite.
+Consiglio di Stato.28
+4Nel messaggio che accompagna la richiesta di credito aggiuntivo sono inoltre motivate le ragioni
+dei sorpassi e indicate le procedure di controllo esperite.29
+5…30
 Spesa nuova di preventivo o di consuntivo
 1Le nuove spese da approvare con il preventivo devono essere giustificate
 Art. 15
@@ -323,28 +321,34 @@ Art. 16
 la base legale che lo autorizza.
 2I trasferimenti di crediti all’interno di un medesimo centro di costo e quelli da un centro di costo
 all’altro sono autorizzati dalla Sezione delle finanze unicamente per voci di spesa dello stesso
-gruppo contabile (gruppo del piano contabile a due cifre).28
-IV. Piano finanziario e preventivo
-
+gruppo contabile (gruppo del piano contabile a due cifre).31
+Sorpasso di incarichi, delibere e contributi
 Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 26 Cpv. abrogato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 27 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-28 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+28 Cpv. modificato dal R 22.1.2025; in vigore dal 24.1.2025 - BU 2025, 19.
+29 Cpv. modificato dal R 22.1.2025; in vigore dal 24.1.2025 - BU 2025, 19.
+30 Cpv. abrogato dal R 22.1.2025; in vigore dal 24.1.2025 - BU 2025, 19.
+31 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 24
 25
 
 5
 
 600.110
+Art. 16a32 Il servizio competente per l’esecuzione della spesa può autorizzare, nei limiti di credito
+che gli sono assegnati, sorpassi di incarichi, delibere e contributi nella misura del 10 per cento,
+massimo 100'000 franchi.
+IV. Piano finanziario e preventivo
 Piano finanziario
-Art. 1729 1Il piano finanziario comprende la proiezione dei dati riferiti al conto economico e al conto
+Art. 1733 1Il piano finanziario comprende la proiezione dei dati riferiti al conto economico e al conto
 degli investimenti.
 2…
 3Il piano finanziario degli investimenti è suddiviso in settori.
 4I dati di piano finanziario devono essere congruenti con quelli del progetto di preventivo.
 Progetto di preventivo
-Art. 1830 1Le richieste di credito da inserire nel progetto di preventivo sono motivate in forma
+Art. 1834 1Le richieste di credito da inserire nel progetto di preventivo sono motivate in forma
 scritta; in particolare sono evidenziate le variazioni significative per rapporto al preventivo e al
 consuntivo precedenti.
 2Per le voci di spesa e le entrate più importanti devono essere indicati i criteri e le ipotesi che
@@ -353,7 +357,7 @@ giustificano l’importo inserito a preventivo.
 dovuti unicamente al rincaro secondo l’art. 25 cpv. 3 LGF sono evidenziati e giustificati
 separatamente.
 Preventivo
-Art. 18a31 1Le eccezioni previste dall’art. 31 cpv. 4 LGF sono le seguenti:
+Art. 18a35 1Le eccezioni previste dall’art. 31 cpv. 4 LGF sono le seguenti:
 a) spese strettamente vincolate
 1. si tratta di spese per le quali non sussiste alcun margine di apprezzamento per il Consiglio di
 Stato in quanto la legge fissa esplicitamente i parametri di calcolo che le determinano;
@@ -385,6 +389,16 @@ secondo la pianificazione finanziaria prevista;
 2. gli investimenti per i quali il Consiglio di Stato detiene una delega decisionale definita per legge
 sono di principio bloccati al loro valore di preventivo dell’anno precedente.
 V. Controllo della gestione finanziaria
+Art. introdotto dal R 22.1.2025; in vigore dal 24.1.2025 - BU 2025, 19.
+Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+34 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+35 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+32
+33
+
+6
+
+600.110
 Sezione 1
 Definizioni e competenze
 Definizione
@@ -393,15 +407,6 @@ interna.
 
 Il controllo della gestione finanziaria è costituito dal controllo interno e dalla revisione
 
-Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-31 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-29
-30
-
-6
-
-600.110
 Controllo interno
 1Il controllo interno è costituito dall’insieme delle misure organizzative adottate
 Art. 20
@@ -412,7 +417,7 @@ amministrativi.
 3Il controllo interno presuppone il monitoraggio della realizzazione degli obiettivi e un approccio
 orientato ai rischi dei relativi processi.
 Revisione interna
-Art. 2132 1Il controllo interno dei processi amministrativi e finanziari è verificato, di regola a
+Art. 2136 1Il controllo interno dei processi amministrativi e finanziari è verificato, di regola a
 posteriori, dalla revisione interna.
 2…
 3La revisione interna è l’attività di verifica indipendente e obiettiva per valutare e migliorare la
@@ -433,7 +438,7 @@ controllo interno.
 processi finanziari dei singoli servizi.
 3Il Controllo cantonale delle finanze è responsabile dell’attività di revisione interna.
 Processi
-Art. 22a33 L’implementazione o la modifica di processi amministrativi, finanziari e informatici tiene
+Art. 22a37 L’implementazione o la modifica di processi amministrativi, finanziari e informatici tiene
 conto delle normative legali, nonché delle esigenze in materia di controllo interno e di revisione
 interna.
 Sezione 2
@@ -450,6 +455,15 @@ b) dell’ossequio della procedura stabilita dalle disposizioni applicabili ed i
 necessari;
 c) della concordanza formale fra i dati della proposta di atto amministrativo e i documenti
 giustificativi.
+
+36
+37
+
+Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+7
+
+600.110
 Controllo materiale
 Art. 25
 Il controllo materiale consiste nella verifica:
@@ -457,21 +471,6 @@ a) dell’esistenza di una base legale sufficiente;
 b) dell’applicazione dei principi della parsimonia, dell’economicità, della causalità e della
 compensazione dei vantaggi e segnatamente:
 1. per le entrate:
-
-32
-33
-
-Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-7
-
-600.110
--
-
-2.
-c)
-d)
-
 nell’accertamento dell’ammontare e in particolare se gli interessi dello Stato sono stati
 adeguatamente salvaguardati; se le aliquote di imposte, tasse e emolumenti sono stati
 correttamente applicati; se i costi per la fornitura di prestazioni particolari da parte dello Stato
@@ -479,22 +478,21 @@ sono stati integralmente considerati; se le pretese sono state integralmente e t
 notificate;
 nella verifica dell’incasso ed in particolare se sono stati incassati eventuali interessi di mora e,
 per gli abbandoni di credito, se sono fondati su una decisione giustificata;
-per le uscite:
+2. per le uscite:
 se la fornitura o prestazione fatturata corrisponde alle condizioni stabilite;
-del riscontro sostanziale dei documenti giustificativi;
-della presa in considerazione delle riduzioni, quali ad esempio la compensazione, i bonifici e
+c) del riscontro sostanziale dei documenti giustificativi;
+d) della presa in considerazione delle riduzioni, quali ad esempio la compensazione, i bonifici e
 gli sconti.
-
 Controllo contabile
 Art. 26
 Il controllo contabile consiste nella verifica:
 a) dell’esattezza dell’indicazione della voce contabile alla quale l’entrata rispettivamente l’uscita è
 attribuibile; dell’assenza di doppio pagamento e della presa in considerazione degli acconti;
-b) per le uscite: dell’effettiva disponibilità del credito a preventivo o a piano finanziario;34
+b) per le uscite: dell’effettiva disponibilità del credito a preventivo o a piano finanziario;38
 c) per le entrate: se l’incasso corrisponde ai termini e alle condizioni stabilite nella pretesa.
 VI. Competenze particolari
 Responsabilità fatturazione e incassi
-Art. 2735 1I Dipartimenti e i servizi loro subordinati sono responsabili della fatturazione e
+Art. 2739 1I Dipartimenti e i servizi loro subordinati sono responsabili della fatturazione e
 dell’incasso:
 a) degli importi risultanti dalle decisioni di loro competenza o dalle decisioni da loro proposte in
 prima istanza;
@@ -505,7 +503,7 @@ loro applicate.
 3La Sezione delle finanze è competente per emanare direttive ai servizi dello Stato per quanto
 attiene le modalità di fatturazione, incasso e restituzioni.
 Incasso elettronico
-Art. 27a36 1Per incasso elettronico si intende la ricezione di somme provenienti da pagamenti
+Art. 27a40 1Per incasso elettronico si intende la ricezione di somme provenienti da pagamenti
 eseguiti con mezzi elettronici attraverso Internet.
 2L’incasso elettronico è effettuato tramite l’apposita piattaforma gestita dalla Sezione delle finanze.
 3La piattaforma raccoglie dagli utenti nome, cognome, ragione sociale, indirizzo, numero di telefono,
@@ -521,21 +519,26 @@ Responsabilità dei pagamenti
 Art. 28
 I Dipartimenti e per delega i servizi loro subordinati sono responsabili dei pagamenti a
 terzi e in particolare:
-a) verificano l’ammontare e la giustificazione della richiesta di pagamento del terzo e, se del caso,
-rifiutano o riducono la pretesa;
-b) propongono, o per delega decidono, il pagamento attestando l’esistenza della base legale e
-del credito di preventivo indicandoli espressamente nella proposta o nella decisione;
-c) dispongono l’esecuzione tempestiva del pagamento tramite la Sezione delle finanze.
-Responsabilità degli inventari
 Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-36 Art. introdotto dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
-34
-35
+40 Art. introdotto dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
+38
+39
 
 8
 
 600.110
+a)
+b)
+c)
+
+verificano l’ammontare e la giustificazione della richiesta di pagamento del terzo e, se del caso,
+rifiutano o riducono la pretesa;
+propongono, o per delega decidono, il pagamento attestando l’esistenza della base legale e
+del credito di preventivo indicandoli espressamente nella proposta o nella decisione;
+dispongono l’esecuzione tempestiva del pagamento tramite la Sezione delle finanze.
+
+Responsabilità degli inventari
 1Gli inventari sono tenuti dai seguenti servizi:
 Art. 29
 a) i servizi generali del Dipartimento del territorio per tutti i beni immobili di proprietà dello Stato;
@@ -546,16 +549,15 @@ telecomunicazione per i quali la responsabilità non è delegata ad altri serviz
 d) l’Ufficio automezzi e macchine dello Stato per gli autoveicoli, ad eccezione di quelli del Corpo
 di Polizia;
 e) il Corpo di Polizia per il materiale ed i veicoli ad esso affidati;
-f) …;37
+f) …;41
 g) tutti gli altri servizi che non dipendono dai servizi centrali per gli acquisti di beni mobili.
 2Gli istituti, le aziende e gli altri servizi sono responsabili dei beni in loro possesso.
 3Ogni servizio competente è tenuto a definire delle specifiche direttive sulla tenuta degli inventari
 che dovranno essere approvate dalla Sezione delle finanze.
 4La Sezione delle finanze è competente per definire la soglia di materialità per l’attivazione a bilancio
-degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.38
-
-Conservazione dei documenti contabili39
-Art. 3040 1Le unità amministrative, previa digitalizzazione e relativo inserimento nel gestionale,
+degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.42
+Conservazione dei documenti contabili43
+Art. 3044 1Le unità amministrative, previa digitalizzazione e relativo inserimento nel gestionale,
 conservano i documenti contabili cartacei per almeno 12 mesi. Tali documenti devono essere
 originali e conservati per almeno 3 anni qualora l’originalità esplichi effetti giuridici a seguito di norme
 legislative o esecutive.
@@ -578,34 +580,35 @@ sproporzionate al loro valore economico, storico o culturale sono rifiutate.
 2Le proposte dei terzi devono essere verificate dall’istanza competente a preavvisare l’acquisto a
 titolo oneroso dell’oggetto della liberalità.
 Abbandono amministrativo dei crediti
-Art. 3241 1L’abbandono amministrativo di un credito, e la conseguente contabilizzazione
+Art. 3245 1L’abbandono amministrativo di un credito, e la conseguente contabilizzazione
 dell’importo a perdita, è di regola attestato dall’esito di una procedura esecutiva.
 2La Sezione delle finanze è competente per decidere l’abbandono amministrativo dei crediti sino ad
 un importo massimo di fr. 4’000.– per singolo caso.
 3La Divisione delle risorse è competente per:
-a) decidere l’abbandono amministrativo dei crediti oltre fr. 4’000.– e sino ad un importo massimo
+Lett. abrogata dal R 28.2.2018; in vigore dal 2.3.2018 - BU 2018, 85.
+Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+43 Nota marginale modificata dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
+44 Art. modificato dal R 28.8.2024; in vigore dal 30.8.2024 - BU 2024, 198; precedente modifica: BU 2015,
+306.
+45 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+41
+42
+
+9
+
+600.110
+a)
+
+decidere l’abbandono amministrativo dei crediti oltre fr. 4’000.– e sino ad un importo massimo
 di fr. 8’000.– per singolo caso;
 b) stabilire l’importo al disotto del quale si rinuncia all’avvio della procedura esecutiva.
 4Il Consiglio di Stato è competente per decidere l’abbandono amministrativo dei crediti oltre fr.
 8’000.– per singolo caso.
 5L’abbandono amministrativo dei crediti non preclude un’eventuale riavvio della procedura d’incasso
 qualora il debitore sia nuovamente reperibile o solvibile.
-Lett. abrogata dal R 28.2.2018; in vigore dal 2.3.2018 - BU 2018, 85.
-Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-39 Nota marginale modificata dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
-40 Art. modificato dal R 28.8.2024; in vigore dal 30.8.2024 - BU 2024, 198; precedente modifica: BU 2015,
-306.
-41 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-37
-38
-
-9
-
-600.110
 6Sono riservate le disposizioni di leggi o regolamenti speciali.
-
 Condono dei crediti
-Art. 32a42 1Al debitore caduto nel bisogno, per il quale il pagamento di quanto dovuto sarebbe
+Art. 32a46 1Al debitore caduto nel bisogno, per il quale il pagamento di quanto dovuto sarebbe
 oltremodo gravoso e al quale è stato concesso un condono per imposte da parte della Divisione
 delle contribuzioni, per il tramite dell’Ufficio esazione e condoni, può essere condonato il proprio
 debito nella medesima proporzione.
@@ -632,20 +635,20 @@ in modo ingiustificato.
 VII. Disposizioni abrogative e finali
 Art. 33
 
-…43
+…47
 
 Abrogazioni
 1È abrogato il regolamento di applicazione della legge sulla gestione finanziaria dello
 Art. 34
 Stato del 26 giugno 1990.
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra
-immediatamente in vigore.44
+immediatamente in vigore.48
 Pubblicato nel BU 2005, 1.
 
 Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. abrogato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-44 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
-42
-43
+48 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
+46
+47
 
 10
