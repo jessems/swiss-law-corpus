@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20250101-it-xml-6.xml"
+version: "2025-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20250128/it/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20250128-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle indennità di perdita di guadagno
 
 (Legge sulle indennità di perdita di guadagno, LIPG)[^1]
 
-del 25 settembre 1952 (Stato 1° gennaio 2025)
+del 25 settembre 1952 (Stato 28 gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -325,17 +325,17 @@ Il diritto all’indennità si estingue:
 
 ###### Art. 16l Importo e calcolo dell’indennità
 
-<sup>1</sup> L’indennità giornaliera ammonta all’80 per cento del reddito medio conseguito prima dell’inizio del diritto all’indennità di paternità.
+<sup>1</sup> L’indennità giornaliera ammonta all’80 per cento del reddito medio conseguito prima dell’inizio del diritto all’indennità.[^80]
 
 <sup>2</sup> All’accertamento del reddito di cui al capoverso 1 è applicabile per analogia l’articolo 11 capoverso 1.
 
 <sup>3</sup> All’importo massimo è applicabile per analogia l’articolo 16*f*.
 
-###### Art. 16m Priorità dell’indennità per l’altro genitore[^80]
+###### Art. 16m Priorità dell’indennità per l’altro genitore[^81]
 
 <sup>1</sup>
 
-L’indennità per l’altro genitore esclude il versamento delle seguenti altre indennità giornaliere:[^81]
+L’indennità per l’altro genitore esclude il versamento delle seguenti altre indennità giornaliere:[^82]
 
 - a. dell’assicurazione contro la disoccupazione;
 - b. dell’assicurazione per l’invalidità;
@@ -345,15 +345,15 @@ L’indennità per l’altro genitore esclude il versamento delle seguenti altre
 
 <sup>2</sup>
 
-Se fino all’inizio del diritto all’indennità per l’altro genitore vi era un diritto a un’indennità giornaliera in virtù di una delle leggi seguenti, l’indennità per l’altro genitore corrisponde almeno all’indennità giornaliera versata precedentemente:[^82]
+Se fino all’inizio del diritto all’indennità per l’altro genitore vi era un diritto a un’indennità giornaliera in virtù di una delle leggi seguenti, l’indennità per l’altro genitore corrisponde almeno all’indennità giornaliera versata precedentemente:[^83]
 
-- a. legge federale del 19 giugno 1959[^83] sull’assicurazione per l’invalidità;
-- b. legge federale del 18 marzo 1994[^84] sull’assicurazione malattie;
-- c. legge federale del 20 marzo 1981[^85] sull’assicurazione contro gli infortuni;
-- d. legge federale del 19 giugno 1992[^86] sull’assicurazione militare;
-- e. legge del 25 giugno 1982[^87] sull’assicurazione contro la disoccupazione.
+- a. legge federale del 19 giugno 1959[^84] sull’assicurazione per l’invalidità;
+- b. legge federale del 18 marzo 1994[^85] sull’assicurazione malattie;
+- c. legge federale del 20 marzo 1981[^86] sull’assicurazione contro gli infortuni;
+- d. legge federale del 19 giugno 1992[^87] sull’assicurazione militare;
+- e. legge del 25 giugno 1982[^88] sull’assicurazione contro la disoccupazione.
 
-## IIIc.[^88] Indennità per genitori che assistono un figlio con gravi problemi di salute dovuti a malattia o infortunio
+## IIIc.[^89] Indennità per genitori che assistono un figlio con gravi problemi di salute dovuti a malattia o infortunio
 
 ###### Art. 16n Aventi diritto
 
@@ -364,7 +364,7 @@ Hanno diritto all’indennità i genitori di un figlio minorenne con gravi probl
 - a. interrompono l’attività lucrativa per assistere il figlio; e
 - b.
   al momento dell’interruzione dell’attività lucrativa:
-  - 1. sono salariati ai sensi dell’articolo 10 LPGA[^89],
+  - 1. sono salariati ai sensi dell’articolo 10 LPGA[^90],
   - 2. sono indipendenti ai sensi dell’articolo 12 LPGA, o
   - 3. collaborano nell’azienda del coniuge percependo un salario in contanti.
 
@@ -436,13 +436,13 @@ Il versamento dell’indennità di assistenza è prioritario rispetto alle inden
 
 Se fino all’inizio del diritto all’indennità di assistenza vi era un diritto a un’indennità giornaliera in virtù dell’articolo 16*b* o di una delle leggi seguenti, l’indennità di assistenza corrisponde almeno all’indennità giornaliera versata precedentemente:
 
-- a. legge federale del 19 giugno 1959[^90] sull’assicurazione per l’invalidità;
-- b. legge federale del 18 marzo 1994[^91] sull’assicurazione malattie;
-- c. legge federale del 20 marzo 1981[^92] sull’assicurazione contro gli infortuni;<br>
-- d. legge federale del 19 giugno 1992[^93] sull’assicurazione militare;
-- e. legge del 25 giugno 1982[^94] sull’assicurazione contro la disoccupazione.
+- a. legge federale del 19 giugno 1959[^91] sull’assicurazione per l’invalidità;
+- b. legge federale del 18 marzo 1994[^92] sull’assicurazione malattie;
+- c. legge federale del 20 marzo 1981[^93] sull’assicurazione contro gli infortuni;<br>
+- d. legge federale del 19 giugno 1992[^94] sull’assicurazione militare;
+- e. legge del 25 giugno 1982[^95] sull’assicurazione contro la disoccupazione.
 
-## IIId.[^95] Indennità in caso di adozione
+## IIId.[^96] Indennità in caso di adozione
 
 ###### Art. 16t Aventi diritto
 
@@ -451,10 +451,10 @@ Se fino all’inizio del diritto all’indennità di assistenza vi era un diritt
 Hanno diritto all’indennità le persone che:
 
 - a. accolgono un adottando d’età inferiore ai quattro anni;
-- b. durante i nove mesi immediatamente precedenti l’accoglimento dell’adottando erano assicurate obbligatoriamente ai sensi della LAVS[^96] e hanno esercitato un’attività lucrativa per almeno cinque mesi; e
+- b. durante i nove mesi immediatamente precedenti l’accoglimento dell’adottando erano assicurate obbligatoriamente ai sensi della LAVS[^97] e hanno esercitato un’attività lucrativa per almeno cinque mesi; e
 - c.
   al momento dell’accoglimento dell’adottando:
-  - 1. sono salariati ai sensi dell’articolo 10 LPGA[^97],
+  - 1. sono salariati ai sensi dell’articolo 10 LPGA[^98],
   - 2. sono indipendenti ai sensi dell’articolo 12 LPGA, o
   - 3. collaborano nell’azienda del coniuge percependo un salario in contanti.
 
@@ -469,7 +469,7 @@ In caso di adozione congiunta:
 
 <sup>4</sup> In caso di accoglimento contemporaneo di più adottandi, sussiste il diritto a una sola indennità.
 
-<sup>5</sup> Non sussiste alcun diritto a un’indennità in caso di adozione del figliastro secondo l’articolo 264*c* capoverso 1 del Codice civile[^98].
+<sup>5</sup> Non sussiste alcun diritto a un’indennità in caso di adozione del figliastro secondo l’articolo 264*c* capoverso 1 del Codice civile[^99].
 
 ###### Art. 16u Termine quadro, inizio ed estinzione del diritto
 
@@ -519,32 +519,32 @@ A complemento del capo III*d* i Cantoni possono prevedere un’indennità di ado
 L’avente diritto fa valere l’indennità presso la cassa di compensazione competente. Se non esercita tale diritto, hanno veste per agire in sua vece:
 
 - a. i suoi congiunti, se egli trascura verso di loro gli obblighi di mantenimento o di assistenza;
-- b. il datore di lavoro che versa un salario all’avente diritto durante il periodo in cui esiste il diritto all’indennità.[^99]
+- b. il datore di lavoro che versa un salario all’avente diritto durante il periodo in cui esiste il diritto all’indennità.[^100]
 
-<sup>2</sup> Il Consiglio federale designa la cassa di compensazione competente e regola la procedura. Può emanare disposizioni concernenti il disciplinamento dei litigi relativi alla competenza territoriale e derogare all’articolo 35 LPGA[^100].[^101]
+<sup>2</sup> Il Consiglio federale designa la cassa di compensazione competente e regola la procedura. Può emanare disposizioni concernenti il disciplinamento dei litigi relativi alla competenza territoriale e derogare all’articolo 35 LPGA[^101].[^102]
 
-<sup>3</sup> Le persone prestanti servizio possono esercitare il loro diritto per il tramite del sistema d’informazione di cui all’articolo 21*a*.[^102]
+<sup>3</sup> Le persone prestanti servizio possono esercitare il loro diritto per il tramite del sistema d’informazione di cui all’articolo 21*a*.[^103]
 
 ###### Art. 18 Fissazione dell’indennità
 
 <sup>1</sup> L’indennità è fissata dalla cassa di compensazione alla quale dev’essere presentata la domanda. La cassa di compensazione può tuttavia incaricare i datori di lavoro ad essa affiliati, che danno affidamento per l’esatta esecuzione di tale compito, di fissare l’indennità dovuta ai loro salariati.
 
-<sup>2</sup> L’indennità è fissata mediante procedura semplificata ai sensi dell’articolo 51 LPGA[^103]. In deroga all’articolo 49 capoverso 1 LPGA, ciò vale anche per le indennità di notevole entità.[^104]
+<sup>2</sup> L’indennità è fissata mediante procedura semplificata ai sensi dell’articolo 51 LPGA[^104]. In deroga all’articolo 49 capoverso 1 LPGA, ciò vale anche per le indennità di notevole entità.[^105]
 
-###### Art. 19[^105] Pagamento delle indennità
+###### Art. 19[^106] Pagamento delle indennità
 
 <sup>1</sup>
 
 L’indennità è pagata all’avente diritto; sono eccettuati i seguenti casi:
 
 - a. su richiesta dell’avente diritto, l’indennità è pagata ai congiunti;
-- b. se l’avente diritto trascura i suoi obblighi di mantenimento, le indennità concesse per le persone aventi diritto al mantenimento sono, su domanda, pagate agli interessati stessi o ai loro rappresentanti legali; in deroga all’articolo 20 capoverso 1 LPGA[^106], ciò vale anche se gli interessati non dipendono dall’assistenza pubblica o privata.
+- b. se l’avente diritto trascura i suoi obblighi di mantenimento, le indennità concesse per le persone aventi diritto al mantenimento sono, su domanda, pagate agli interessati stessi o ai loro rappresentanti legali; in deroga all’articolo 20 capoverso 1 LPGA[^107], ciò vale anche se gli interessati non dipendono dall’assistenza pubblica o privata.
 
 <sup>2</sup> L’indennità è versata dalla cassa di compensazione alla quale deve essere presentata la domanda. Gli aventi diritto che prima dell’inizio del diritto esercitavano un’attività dipendente ricevono l’indennità dal datore di lavoro, sempreché motivi particolari non rendano necessario il pagamento ad opera della cassa di compensazione.
 
 <sup>3</sup> L’indennità è pagata soltanto se è fatta valere conformemente alle prescrizioni legali ed è addotta la prova che sono soddisfatte le relative condizioni.
 
-###### Art. 19a[^107] Contributi alle assicurazioni sociali
+###### Art. 19a[^108] Contributi alle assicurazioni sociali
 
 <sup>1</sup>
 
@@ -553,41 +553,41 @@ Sull’indennità devono essere pagati i contributi:
 - a. all’assicurazione per la vecchiaia e per i superstiti;
 - b. all’assicurazione per l’invalidità;
 - c. all’ordinamento delle indennità di perdita di guadagno;
-- d. se del caso, all’assicurazione contro la disoccupazione.[^108]
+- d. se del caso, all’assicurazione contro la disoccupazione.[^109]
 
-<sup>1bis</sup> I contributi sono a carico per metà dell’avente diritto e per metà del Fondo di compensazione delle indennità di perdita di guadagno. Il Fondo di compensazione rimborsa inoltre il contributo del datore di lavoro per il personale agricolo secondo l’articolo 18 capoverso 1 della legge federale del 20 giugno 1952[^109] sugli assegni familiari nell’agricoltura.[^110]
+<sup>1bis</sup> I contributi sono a carico per metà dell’avente diritto e per metà del Fondo di compensazione delle indennità di perdita di guadagno. Il Fondo di compensazione rimborsa inoltre il contributo del datore di lavoro per il personale agricolo secondo l’articolo 18 capoverso 1 della legge federale del 20 giugno 1952[^110] sugli assegni familiari nell’agricoltura.[^111]
 
 <sup>2</sup> Il Consiglio federale regola i particolari e la procedura. Ha la facoltà di esentare certi gruppi di persone dall’obbligo di pagare i contributi e di prevedere che non saranno riscossi contributi per prestazioni di servizio di breve durata.
 
-###### Art. 20[^111] Prescrizione e compensazione
+###### Art. 20[^112] Prescrizione e compensazione
 
 <sup>1</sup>
 
-In deroga all’articolo 24 LPGA[^112] il diritto alle indennità non ricevute si estingue:
+In deroga all’articolo 24 LPGA[^113] il diritto alle indennità non ricevute si estingue:
 
 - a. per chi presta servizio, cinque anni dopo la fine del servizio che fonda il diritto alle indennità;
 - b. in caso di maternità, cinque anni dopo l’estinzione del diritto all’indennità di cui all’articolo 16*d*;
-- c.[^113] se sono versate indennità per l’altro genitore, cinque anni dopo la scadenza del termine quadro di cui all’articolo 16*j*;
+- c.[^114] se sono versate indennità per l’altro genitore, cinque anni dopo la scadenza del termine quadro di cui all’articolo 16*j*;
 - d. per i genitori che assistono figli con gravi problemi di salute dovuti a malattia o infortunio, cinque anni dopo l’ultimo giorno del congedo di assistenza;
-- e.[^114] se la madre ha diritto a indennità giornaliere supplementari in caso di decesso dell’altro genitore, cinque anni dopo la scadenza del termine quadro secondo l’articolo 16*c*<sup>bis</sup> capoverso 1;
-- f.[^115] se l’altro genitore ha diritto a indennità giornaliere supplementari in caso di decesso della madre, cinque anni dopo l’estinzione del diritto all’indennità secondo l’articolo 16*k*<sup>bis</sup> capoverso 3;
-- g.[^116] in caso di adozione, cinque anni dopo la scadenza del diritto di cui all’articolo 16*u* capoverso 3.[^117]
+- e.[^115] se la madre ha diritto a indennità giornaliere supplementari in caso di decesso dell’altro genitore, cinque anni dopo la scadenza del termine quadro secondo l’articolo 16*c*<sup>bis</sup> capoverso 1;
+- f.[^116] se l’altro genitore ha diritto a indennità giornaliere supplementari in caso di decesso della madre, cinque anni dopo l’estinzione del diritto all’indennità secondo l’articolo 16*k*<sup>bis</sup> capoverso 3;
+- g.[^117] in caso di adozione, cinque anni dopo la scadenza del diritto di cui all’articolo 16*u* capoverso 3.[^118]
 
-<sup>2</sup> I crediti derivanti dalla presente legge, dalla LAVS[^118] e dalla legge federale del 20 giugno 1952[^119] sugli assegni familiari nell’agricoltura possono essere compensati con le indennità esigibili in virtù della presente legge.
+<sup>2</sup> I crediti derivanti dalla presente legge, dalla LAVS[^119] e dalla legge federale del 20 giugno 1952[^120] sugli assegni familiari nell’agricoltura possono essere compensati con le indennità esigibili in virtù della presente legge.
 
-###### Art. 20a[^120] Responsabilità
+###### Art. 20a[^121] Responsabilità
 
 <sup>1</sup>
 
 I Cantoni rispondono dei danni subiti dall’ordinamento delle indennità per perdita di guadagno:
 
-- a.[^121] per l’inosservanza di prescrizioni concernenti la chiamata per interventi della protezione civile ai sensi degli articoli 46 capoverso 2 e 49–53 LPPC[^122];
-- b.[^123] per l’inosservanza di prescrizioni concernenti l’autorizzazione di interventi di pubblica utilità ai sensi dell’articolo 53 capoverso 3 LPPC;
+- a.[^122] per l’inosservanza di prescrizioni concernenti la chiamata per interventi della protezione civile ai sensi degli articoli 46 capoverso 2 e 49–53 LPPC[^123];
+- b.[^124] per l’inosservanza di prescrizioni concernenti l’autorizzazione di interventi di pubblica utilità ai sensi dell’articolo 53 capoverso 3 LPPC;
 - c. per fatti illeciti dei contabili delle organizzazioni di protezione civile.
 
 <sup>2</sup> Il diritto al risarcimento si prescrive in un anno dal giorno in cui l’Ufficio federale delle assicurazioni sociali ha avuto conoscenza del danno, ma al più tardi in dieci anni dal giorno in cui si è verificato il danno. Se il diritto al risarcimento deriva da un reato per il quale il diritto penale prevede un termine di prescrizione più lungo, si applica tale termine.
 
-<sup>3</sup> L’Ufficio federale delle assicurazioni sociali fa valere il diritto al risarcimento mediante decisione formale. La procedura è retta dalla legge federale del 20 dicembre 1968[^124] sulla procedura amministrativa.
+<sup>3</sup> L’Ufficio federale delle assicurazioni sociali fa valere il diritto al risarcimento mediante decisione formale. La procedura è retta dalla legge federale del 20 dicembre 1968[^125] sulla procedura amministrativa.
 
 # Capo secondo: Organizzazione
 
@@ -601,30 +601,30 @@ L’esecuzione dell’ordinamento delle indennità di perdita di guadagno spetta
 - b. l’Ufficio federale del servizio civile (CIVI), per il servizio civile;
 - c. l’Ufficio federale della protezione della popolazione (UFPP) e i contabili delle organizzazioni di protezione civile, per la protezione civile;
 - d. l’Ufficio federale dello sport (UFSPO), per la formazione dei quadri di Gioventù e Sport;
-- e. l’Aggruppamento Difesa, per i corsi per monitori di giovani tiratori.[^125]
+- e. l’Aggruppamento Difesa, per i corsi per monitori di giovani tiratori.[^126]
 
 <sup>2</sup>
 
-Per quanto la presente legge non disponga altrimenti, si applicano per analogia le disposizioni della LAVS[^126] concernenti:
+Per quanto la presente legge non disponga altrimenti, si applicano per analogia le disposizioni della LAVS[^127] concernenti:
 
 - a. i sistemi d’informazione (art. 49*a*, 49*b* e 72*a* cpv. 2 lett. b LAVS);
 - b. il registro delle prestazioni in denaro correnti (art. 49*c*LAVS);
 - c. l’utilizzazione sistematica del numero AVS (art. 50*c* e 153*b*–153*i*LAVS);
 - d. i datori di lavoro (art. 51 e 52 LAVS);
 - e. le casse di compensazione (art. 53–70 LAVS);
-- f. l’Ufficio centrale di compensazione (art. 71 LAVS).[^127]
+- f. l’Ufficio centrale di compensazione (art. 71 LAVS).[^128]
 
-<sup>2bis</sup> La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 LAVS è retta dall’articolo 78 LPGA[^128] e, per analogia, dagli articoli 52, 70 e 71*a* LAVS.[^129]
+<sup>2bis</sup> La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 LAVS è retta dall’articolo 78 LPGA[^129] e, per analogia, dagli articoli 52, 70 e 71*a* LAVS.[^130]
 
 <sup>3</sup>
 
 In deroga all’articolo 78 LPGA, la responsabilità è disciplinata come segue:
 
-- a. la responsabilità dei contabili degli stati maggiori e delle unità militari sottostà alla legge militare del 3 febbraio 1995[^130];
-- b. la responsabilità del CIVI, dell’UFPP, dell’UFSPO e dell’Aggruppamento Difesa sottostà alla legge del 14 marzo 1958[^131] sulla responsabilità;
-- c. la responsabilità dei contabili delle organizzazioni di protezione civile sottostà alla LPPC[^132].[^133]
+- a. la responsabilità dei contabili degli stati maggiori e delle unità militari sottostà alla legge militare del 3 febbraio 1995[^131];
+- b. la responsabilità del CIVI, dell’UFPP, dell’UFSPO e dell’Aggruppamento Difesa sottostà alla legge del 14 marzo 1958[^132] sulla responsabilità;
+- c. la responsabilità dei contabili delle organizzazioni di protezione civile sottostà alla LPPC[^133].[^134]
 
-###### Art. 21a[^134] Sistema d’informazione
+###### Art. 21a[^135] Sistema d’informazione
 
 <sup>1</sup> Le persone prestanti servizio possono esercitare il loro diritto all’indennità per il tramite di un sistema d’informazione gestito dall’Ufficio centrale di compensazione.
 
@@ -632,13 +632,13 @@ In deroga all’articolo 78 LPGA, la responsabilità è disciplinata come segue:
 
 Nel sistema d’informazione sono trattati i dati personali e i dati concernenti persone giuridiche necessari per l’esercizio del diritto all’indennità. Essi sono forniti dalla persona prestante servizio o attinti da uno dei sistemi d’informazione o registri seguenti:
 
-- a. il registro dello stato civile di cui all’articolo 39 del Codice civile[^135];
-- b. il sistema nazionale d’informazione per lo sport di cui alla sezione 3 (art. 8–12) della legge federale del 19 giugno 2015[^136] sui sistemi d’informazione della Confederazione nel campo dello sport;
-- c. il registro d’identificazione delle imprese di cui all’articolo 6 della legge federale del 18 giugno 2010[^137] sul numero d’identificazione delle imprese;
-- d. il Sistema di gestione del personale dell’esercito e della protezione civile (PISA) e il sistema d’informazione per l’amministrazione dei servizi di cui al capitolo 2 sezione 1 (art. 12–17) rispettivamente al capitolo 3 sezione 3 (art. 84–89) della legge federale del 3 ottobre 2008[^138] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS;
-- e. il sistema d’informazione di cui all’articolo 80 della legge del 6 ottobre 1995[^139] sul servizio civile;
-- f. il registro degli assicurati di cui all’articolo 49*d* della legge federale del 20 dicembre 1946[^140] sull’assicurazione per la vecchiaia e per i superstiti;
-- g. il registro degli assegni familiari di cui al capitolo 3*a* (art. 21*a*–21*e*) della legge del 24 marzo 2006[^141] sugli assegni familiari.
+- a. il registro dello stato civile di cui all’articolo 39 del Codice civile[^136];
+- b. il sistema nazionale d’informazione per lo sport di cui alla sezione 3 (art. 8–12) della legge federale del 19 giugno 2015[^137] sui sistemi d’informazione della Confederazione nel campo dello sport;
+- c. il registro d’identificazione delle imprese di cui all’articolo 6 della legge federale del 18 giugno 2010[^138] sul numero d’identificazione delle imprese;
+- d. il Sistema di gestione del personale dell’esercito e della protezione civile (PISA) e il sistema d’informazione per l’amministrazione dei servizi di cui al capitolo 2 sezione 1 (art. 12–17) rispettivamente al capitolo 3 sezione 3 (art. 84–89) della legge federale del 3 ottobre 2008[^139] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS;
+- e. il sistema d’informazione di cui all’articolo 80 della legge del 6 ottobre 1995[^140] sul servizio civile;
+- f. il registro degli assicurati di cui all’articolo 49*d* della legge federale del 20 dicembre 1946[^141] sull’assicurazione per la vecchiaia e per i superstiti;
+- g. il registro degli assegni familiari di cui al capitolo 3*a* (art. 21*a*–21*e*) della legge del 24 marzo 2006[^142] sugli assegni familiari.
 
 <sup>3</sup> L’Ufficio centrale di compensazione comunica i dati registrati nel sistema d’informazione alle casse di compensazione AVS competenti.
 
@@ -653,69 +653,69 @@ Il Consiglio federale disciplina:
 - e. la collaborazione fra gli utenti;
 - f. la sicurezza dei dati.
 
-###### Art. 22[^142] Copertura delle spese di amministrazione
+###### Art. 22[^143] Copertura delle spese di amministrazione
 
-A copertura delle loro spese di amministrazione, le casse di compensazione prelevano speciali contributi dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente e dalle persone che non esercitano un’attività lucrativa ad esse affiliate. Per le loro spese di amministrazione, alle casse potranno, inoltre, essere concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno[^143]. È applicabile l’articolo 69 della LAVS[^144].
+A copertura delle loro spese di amministrazione, le casse di compensazione prelevano speciali contributi dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente e dalle persone che non esercitano un’attività lucrativa ad esse affiliate. Per le loro spese di amministrazione, alle casse potranno, inoltre, essere concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno[^144]. È applicabile l’articolo 69 della LAVS[^145].
 
-###### Art. 23 Vigilanza della Confederazione (art. 76 LPGA[^145])[^146]
+###### Art. 23 Vigilanza della Confederazione (art. 76 LPGA[^146])[^147]
 
-<sup>1</sup> Gli articoli 72, 72*a* e 72*b* LAVS[^147] si applicano per analogia.[^148]
+<sup>1</sup> Gli articoli 72, 72*a* e 72*b* LAVS[^148] si applicano per analogia.[^149]
 
-<sup>2</sup> La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^149] ...[^150] istituisce nel suo seno una sottocommissione incaricata di dare parere al Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
+<sup>2</sup> La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^150] ...[^151] istituisce nel suo seno una sottocommissione incaricata di dare parere al Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
 
 # Capo terzo: Contenzioso e disposizioni penali
 
-###### Art. 24[^151] Particolarità concernenti il contenzioso
+###### Art. 24[^152] Particolarità concernenti il contenzioso
 
-<sup>1</sup> In deroga all’articolo 58 capoverso 1 LPGA[^152], i ricorsi contro decisioni delle casse cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo della cassa di compensazione.
+<sup>1</sup> In deroga all’articolo 58 capoverso 1 LPGA[^153], i ricorsi contro decisioni delle casse cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo della cassa di compensazione.
 
-<sup>2</sup> In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85<sup>bis</sup> capoversi 2 e 3 LAVS[^153] è applicabile per analogia.[^154]
+<sup>2</sup> In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85<sup>bis</sup> capoversi 2 e 3 LAVS[^154] è applicabile per analogia.[^155]
 
 ###### Art. 25 Disposizioni penali
 
-Gli articoli 87 e 91 della LAVS[^155] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
+Gli articoli 87 e 91 della LAVS[^156] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
 # Capo quarto: Finanziamento
 
-###### Art. 26[^156] Regola
+###### Art. 26[^157] Regola
 
 I mezzi finanziari occorrenti per le prestazioni a norma della presente legge sono forniti:
 
-- a. dai supplementi ai contributi dovuti conformemente alla LAVS[^157];
+- a. dai supplementi ai contributi dovuti conformemente alla LAVS[^158];
 - b. dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno.
 
-###### Art. 27[^158] Supplementi ai contributi dell’assicurazione per la vecchiaia e per i superstiti
+###### Art. 27[^159] Supplementi ai contributi dell’assicurazione per la vecchiaia e per i superstiti
 
-<sup>1</sup> Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro di cui agli articoli 3 e 12 della LAVS[^159], eccettuate le persone assicurate secondo l’articolo 2 della LAVS.[^160]
+<sup>1</sup> Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro di cui agli articoli 3 e 12 della LAVS[^160], eccettuate le persone assicurate secondo l’articolo 2 della LAVS.[^161]
 
-<sup>2</sup> Per il calcolo dei contributi sono applicabili per analogia le disposizioni della LAVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo non può eccedere 25 franchi[^161] all’anno. Il contributo massimo corrisponde a 50 volte il contributo minimo. I contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono graduati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e per i superstiti. In tale ambito è mantenuto il rapporto tra la percentuale summenzionata e il tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della LAVS. L’articolo 9<sup>bis</sup> della LAVS è applicabile per analogia.[^162]
+<sup>2</sup> Per il calcolo dei contributi sono applicabili per analogia le disposizioni della LAVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo non può eccedere 25 franchi[^162] all’anno. Il contributo massimo corrisponde a 50 volte il contributo minimo. I contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono graduati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e per i superstiti. In tale ambito è mantenuto il rapporto tra la percentuale summenzionata e il tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della LAVS. L’articolo 9<sup>bis</sup> della LAVS è applicabile per analogia.[^163]
 
-<sup>3</sup> I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della LAVS sono applicabili per analogia, comprese le deroghe alla LPGA[^163] che vi figurano.[^164]
+<sup>3</sup> I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della LAVS sono applicabili per analogia, comprese le deroghe alla LPGA[^164] che vi figurano.[^165]
 
-###### Art. 28[^165] Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
+###### Art. 28[^166] Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
 
 <sup>1</sup> Sotto la designazione «Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno» (Fondo di compensazione IPG), è costituito un fondo al quale sono accreditate o addebitate tutte le entrate e prestazioni a norma della presente legge.
 
 <sup>2</sup> Le liquidità e gli investimenti del Fondo di compensazione IPG non devono, di regola, scendere sotto un importo pari al 50 per cento delle uscite di un anno.
 
-<sup>3</sup> L’amministrazione del Fondo di compensazione IPG è retta dalla legge del 16 giugno 2017[^166] sui fondi di compensazione.
+<sup>3</sup> L’amministrazione del Fondo di compensazione IPG è retta dalla legge del 16 giugno 2017[^167] sui fondi di compensazione.
 
-# Capo quinto:[^167] Rapporto con il diritto europeo
+# Capo quinto:[^168] Rapporto con il diritto europeo
 
-###### Art. 28a[^168]
+###### Art. 28a[^169]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^169] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^170] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^170];
-- b. regolamento (CE) n. 987/2009[^171];
-- c. regolamento (CEE) n. 1408/71[^172];
-- d. regolamento (CEE) n. 574/72[^173].
+- a. regolamento (CE) n. 883/2004[^171];
+- b. regolamento (CE) n. 987/2009[^172];
+- c. regolamento (CEE) n. 1408/71[^173];
+- d. regolamento (CEE) n. 574/72[^174].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^174] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^175] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -726,24 +726,24 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-# Capo sesto: Disposizioni finali e transitorie[^175]
+# Capo sesto: Disposizioni finali e transitorie[^176]
 
-###### Art. 29[^176] Disposizioni applicabili della LAVS
+###### Art. 29[^177] Disposizioni applicabili della LAVS
 
-Si applicano per analogia le disposizioni della LAVS[^177] concernenti:
+Si applicano per analogia le disposizioni della LAVS[^178] concernenti:
 
 - a. il trattamento di dati personali (art. 49*f* LAVS);
 - b. il rimborso e l’assunzione delle spese (art. 95 LAVS).
 
-###### Art. 29a[^178] Comunicazione di dati
+###### Art. 29a[^179] Comunicazione di dati
 
-Gli articoli 50*a* e 50*b* LAVS[^179] sono applicabili per analogia.
+Gli articoli 50*a* e 50*b* LAVS[^180] sono applicabili per analogia.
 
-###### Art. 30[^180]
+###### Art. 30[^181]
 
-###### Art. 31[^181]
+###### Art. 31[^182]
 
-###### Art. 32[^182]
+###### Art. 32[^183]
 
 ###### Art. 33 Adattamento dei decreti cantonali e dei regolamenti delle casse
 
@@ -753,13 +753,13 @@ I decreti cantonali concernenti l’istituzione delle casse cantonali di compens
 
 <sup>1</sup> La presente legge entra in vigore il 1° gennaio 1953.
 
-<sup>2</sup> ...[^183]
+<sup>2</sup> ...[^184]
 
 <sup>3</sup> Il Consiglio federale è incaricato di eseguire la presente legge ed emana le disposizioni necessarie.
 
-# Disposizione finale della modifica del 20 marzo 1981[^184]
+# Disposizioni transitorie secondo la legge federale del 20 marzo 1981 sull’assicurazione contro gli infortuni[^185]
 
-# Disposizioni finali della modifica del 3 ottobre 2003[^185]
+# Disposizioni transitorie della modifica del 3 ottobre 2003[^186]
 
 ## 1. Indennità per chi presta servizio
 
@@ -777,7 +777,7 @@ Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durant
 
 <sup>2</sup> Rimane salvo il diritto a indennità giornaliere inerenti a un parto avvenuto prima.
 
-# Disposizione finale della modifica del 17 marzo 2023[^186]
+# Disposizione finale della modifica del 17 marzo 2023[^187]
 
 Gli articoli 16*c*<sup>bis</sup> e 16*k*<sup>bis</sup> si applicano soltanto ai decessi sopravvenuti a partire dal giorno dell’entrata in vigore della modifica del 17 marzo 2023.
 
@@ -791,12 +791,12 @@ Gli articoli 16*c*<sup>bis</sup> e 16*k*<sup>bis</sup> si applicano soltanto ai 
 [^8]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 [^9]: Introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^10]: Abrogata dalla cifra I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^11]: Nuovo testo giusta la cifra II 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
+[^11]: Nuovo testo giusta la cifra II n. 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
 [^12]: Introdotto dall’all. n. 10 della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 [^13]: RS 824.0
 [^14]: Introdotto dalla cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 [^15]: RS 520.1
-[^16]: Nuovo testo giusta l’all. n. II n. 3 della LF del 20 dic. 2019 protezione della popolazione e sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 4995; FF 2019 477).
+[^16]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 20 dic. 2019 protezione della popolazionee sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 4995; FF 2019 477).
 [^17]: RS 415.0
 [^18]: RS 510.10
 [^19]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
@@ -860,110 +860,111 @@ Gli articoli 16*c*<sup>bis</sup> e 16*k*<sup>bis</sup> si applicano soltanto ai 
 [^77]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
 [^78]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
 [^79]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^80]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
+[^80]: Correzione del 28 gen. 2025 (RU 2025 72).
 [^81]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
 [^82]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
-[^83]: RS 831.20
-[^84]: RS 832.10
-[^85]: RS 832.20
-[^86]: RS 833.1
-[^87]: RS 837.0
-[^88]: Introdotto dalla cifra II n. 4 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 (RU 2020 4525; FF 2019 3381).
-[^89]: RS 830.1
-[^90]: RS 831.20
-[^91]: RS 832.10
-[^92]: RS 832.20
-[^93]: RS 833.1
-[^94]: RS 837.0
-[^95]: Introdotto dalla cifra I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 468; FF 2019 5841, 6005).
-[^96]: RS 831.10
-[^97]: RS 830.1
-[^98]: RS 210
-[^99]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^100]: RS 830.1
-[^101]: Per. introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^102]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^103]: RS 830.1
-[^104]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^105]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^106]: RS 830.1
-[^107]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393; FF 1985 I 653).
-[^108]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^109]: RS 836.1
-[^110]: Introdotto dalla cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^111]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^112]: RS 830.1
-[^113]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
-[^114]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
+[^83]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
+[^84]: RS 831.20
+[^85]: RS 832.10
+[^86]: RS 832.20
+[^87]: RS 833.1
+[^88]: RS 837.0
+[^89]: Introdotto dalla cifra II n. 4 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 (RU 2020 4525; FF 2019 3381).
+[^90]: RS 830.1
+[^91]: RS 831.20
+[^92]: RS 832.10
+[^93]: RS 832.20
+[^94]: RS 833.1
+[^95]: RS 837.0
+[^96]: Introdotto dalla cifra I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 468; FF 2019 5841, 6005).
+[^97]: RS 831.10
+[^98]: RS 830.1
+[^99]: RS 210
+[^100]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^101]: RS 830.1
+[^102]: Per. introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^103]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^104]: RS 830.1
+[^105]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^106]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^107]: RS 830.1
+[^108]: Introdotto dalla cifra I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393; FF 1985 I 653).
+[^109]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^110]: RS 836.1
+[^111]: Introdotto dalla cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^112]: Nuovo testo giusta la cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^113]: RS 830.1
+[^114]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
 [^115]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
-[^116]: Originaria lett. e. Introdotta dalla cifra I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 468; FF 2019 5841, 6005).
-[^117]: Nuovo testo giusta la cifra II n. 4 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 (RU 2020 4525; FF 2019 3381).
-[^118]: RS 831.10
-[^119]: RS 836.1
-[^120]: Introdotto dalla cifra II n. 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
-[^121]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^122]: RS 520.1
-[^123]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^124]: RS 172.021
-[^125]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^126]: RS 831.10
-[^127]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^128]: RS 830.1
-[^129]: Introdotto dall’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^130]: RS 510.10
-[^131]: RS 170.32
-[^132]: RS 520.1
-[^133]: Introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^134]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^135]: RS 210
-[^136]: RS 415.1
-[^137]: RS 431.03
-[^138]: RS 510.91
-[^139]: RS 824.0
-[^140]: RS 831.10
-[^141]: RS 836.2
-[^142]: Nuovo testo giusta la cifra I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
-[^143]: Nuova denominazione giusta la cifra II lett. a della LF del 18 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109). Di detta mod. è tenuto conto in tutto il presente testo.
-[^144]: RS 831.10
-[^145]: RS 830.1
-[^146]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^147]: RS 831.10
-[^148]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^149]: Nuova denominazione giusta la cifra I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393; FF 1985 I 653).
-[^150]: Parte di per. abrogata dalla cifra I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999 (RU 1999 1571; FF 1998 2695).
-[^151]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^152]: RS 830.1
-[^153]: RS 831.10
-[^154]: Nuovo testo giusta dall’all. n. 113 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^155]: RS 831.10
-[^156]: Nuovo testo giusta la cifra I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
-[^157]: RS 831.10
-[^158]: Nuovo testo giusta la cifra I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
-[^159]: RS 831.10
-[^160]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^161]: Contributo giusta l’art. 9 dell’O del 28 ago. 2024 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG dal 2025, in vigore dal 1° gen. 2025 (RU 2024 463).
-[^162]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^163]: RS 830.1
-[^164]: Introdotto dal n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120; FF 1968 I 671). Nuovo testo del per. giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^165]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
-[^166]: RS 830.2
-[^167]: Introdotto dalla cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^168]: Nuovo testo giusta l’all. n. 8 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^169]: RS 0.142.112.681
-[^170]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^171]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^172]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^173]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^174]: RS 0.632.31
-[^175]: Originario Capo quinto.
-[^176]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^177]: RS 831.10
-[^178]: Introdotto dalla cifra I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^179]: RS 831.10
-[^180]: Abrogato dalla cifra I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109).
-[^181]: Abrogato dalla cifra II n. 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^182]: Abrogato dalla cifra II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1967 II 249).
-[^183]: Abrogato dalla cifra I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 177).
-[^184]: RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dalla cifra II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^185]: RU 2005 1429; FF 2002 6998, 2003 1032 2595
-[^186]: RU 2023 680; FF 2022 2515, 2742
+[^116]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 (RU 2023 680; FF 2022 2515, 2742).
+[^117]: Originaria lett. e. Introdotta dalla cifra I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 468; FF 2019 5841, 6005).
+[^118]: Nuovo testo giusta la cifra II n. 4 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 (RU 2020 4525; FF 2019 3381).
+[^119]: RS 831.10
+[^120]: RS 836.1
+[^121]: Introdotto dalla cifra II n. 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
+[^122]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^123]: RS 520.1
+[^124]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^125]: RS 172.021
+[^126]: Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^127]: RS 831.10
+[^128]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^129]: RS 830.1
+[^130]: Introdotto dall’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^131]: RS 510.10
+[^132]: RS 170.32
+[^133]: RS 520.1
+[^134]: Introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Nuovo testo giusta la cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^135]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^136]: RS 210
+[^137]: RS 415.1
+[^138]: RS 431.03
+[^139]: RS 510.91
+[^140]: RS 824.0
+[^141]: RS 831.10
+[^142]: RS 836.2
+[^143]: Nuovo testo giusta la cifra I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
+[^144]: Nuova denominazione giusta la cifra II lett. a della LF del 18 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109). Di detta mod. è tenuto conto in tutto il presente testo.
+[^145]: RS 831.10
+[^146]: RS 830.1
+[^147]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^148]: RS 831.10
+[^149]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^150]: Nuova denominazione giusta la cifra I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393; FF 1985 I 653).
+[^151]: Parte di per. abrogata dalla cifra I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999 (RU 1999 1571; FF 1998 2695).
+[^152]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^153]: RS 830.1
+[^154]: RS 831.10
+[^155]: Nuovo testo giusta dall’all. n. 113 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^156]: RS 831.10
+[^157]: Nuovo testo giusta la cifra I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
+[^158]: RS 831.10
+[^159]: Nuovo testo giusta la cifra I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
+[^160]: RS 831.10
+[^161]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+[^162]: Contributo giusta l’art. 9 dell’O del 28 ago. 2024 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG dal 2025, in vigore dal 1° gen. 2025 (RU 2024 463).
+[^163]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+[^164]: RS 830.1
+[^165]: Introdotto dalla cifra VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120; FF 1968 I 671). Nuovo testo del per. giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^166]: Nuovo testo giusta l’all. cifra II n. 6 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^167]: RS 830.2
+[^168]: Introdotto dalla cifra I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^169]: Nuovo testo giusta l’all. n. 8 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^170]: RS 0.142.112.681
+[^171]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^172]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^173]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^174]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^175]: RS 0.632.31
+[^176]: Originario Capo quinto.
+[^177]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^178]: RS 831.10
+[^179]: Introdotto dalla cifra I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^180]: RS 831.10
+[^181]: Abrogato dalla cifra I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109).
+[^182]: Abrogato dalla cifra II n. 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^183]: Abrogato dalla cifra II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1967 II 249).
+[^184]: Abrogato dalla cifra I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 177).
+[^185]: RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dalla cifra II n. 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^186]: RU 2005 1429; FF 2002 6998, 2003 1032 2595
+[^187]: RU 2023 680; FF 2022 2515, 2742
