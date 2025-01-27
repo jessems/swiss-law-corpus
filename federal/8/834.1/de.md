@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20250101-de-xml-6.xml"
+version: "2025-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20250128/de/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20250128-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Erwerbsersatz
 
 (Erwerbsersatzgesetz, EOG)<sup>[^1]</sup>
 
-vom 25. September 1952 (Stand am 1. Januar 2025)
+vom 25. September 1952 (Stand am 28. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -325,17 +325,17 @@ Der Anspruch endet:
 
 ###### Art. 16l Höhe und Bemessung der Entschädigung
 
-<sup>1</sup> Das Taggeld beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens, das vor dem Beginn des Entschädigungsanspruchs erzielt wurde.
+<sup>1</sup> Das Taggeld beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens, das vor dem Beginn des Entschädigungsanspruchs erzielt wurde.[^82]
 
 <sup>2</sup> Für die Ermittlung des Einkommens nach Absatz 1 ist Artikel 11 Absatz 1 sinngemäss anwendbar.
 
 <sup>3</sup> Für den Höchstbetrag gilt Artikel 16*f*sinngemäss.
 
-###### Art. 16m Vorrang der Entschädigung des andern Elternteils[^82]
+###### Art. 16m Vorrang der Entschädigung des andern Elternteils[^83]
 
 <sup>1</sup>
 
-Die Entschädigung des andern Elternteils schliesst den Bezug der folgenden Taggelder aus:[^83]
+Die Entschädigung des andern Elternteils schliesst den Bezug der folgenden Taggelder aus:[^84]
 
 - a. der Arbeitslosenversicherung;
 - b. der Invalidenversicherung;
@@ -345,15 +345,15 @@ Die Entschädigung des andern Elternteils schliesst den Bezug der folgenden Tagg
 
 <sup>2</sup>
 
-Bestand bis zum Beginn des Anspruchs auf die Entschädigung des andern Elternteils Anspruch auf ein Taggeld nach einem der folgenden Gesetze, so entspricht die Entschädigung des andern Elternteils mindestens dem bisher bezogenen Taggeld:[^84]
+Bestand bis zum Beginn des Anspruchs auf die Entschädigung des andern Elternteils Anspruch auf ein Taggeld nach einem der folgenden Gesetze, so entspricht die Entschädigung des andern Elternteils mindestens dem bisher bezogenen Taggeld:[^85]
 
-- a. Bundesgesetz vom 19. Juni 1959[^85] über die Invalidenversicherung;
-- b. Bundesgesetz vom 18. März 1994[^86] über die Krankenversicherung;
-- c. Bundesgesetz vom 20. März 1981[^87] über die Unfallversicherung;
-- d. Bundesgesetz vom 19. Juni 1992[^88] über die Militärversicherung;
-- e. Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^89].
+- a. Bundesgesetz vom 19. Juni 1959[^86] über die Invalidenversicherung;
+- b. Bundesgesetz vom 18. März 1994[^87] über die Krankenversicherung;
+- c. Bundesgesetz vom 20. März 1981[^88] über die Unfallversicherung;
+- d. Bundesgesetz vom 19. Juni 1992[^89] über die Militärversicherung;
+- e. Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^90].
 
-## IIIc.[^90] Die Entschädigung für Eltern, die ein wegen Krankheit <br>oder Unfall gesundheitlich schwer beeinträchtigtes Kind betreuen
+## IIIc.[^91] Die Entschädigung für Eltern, die ein wegen Krankheit <br>oder Unfall gesundheitlich schwer beeinträchtigtes Kind betreuen
 
 ###### Art. 16n Anspruchsberechtigte
 
@@ -364,7 +364,7 @@ Anspruchsberechtigt sind Eltern eines minderjährigen Kindes, das wegen Krankhei
 - a. die Erwerbstätigkeit für die Betreuung des Kindes unterbrechen; und
 - b.
   im Zeitpunkt der Unterbrechung der Erwerbstätigkeit:
-  - 1. Arbeitnehmende im Sinne von Artikel 10 ATSG[^91] sind,
+  - 1. Arbeitnehmende im Sinne von Artikel 10 ATSG[^92] sind,
   - 2. Selbstständigerwerbende im Sinne von Artikel 12 ATSG sind, oder
   - 3. im Betrieb des Ehemanns oder der Ehefrau mitarbeiten und einen Barlohn beziehen.
 
@@ -436,13 +436,13 @@ Der Bezug der Betreuungsentschädigung geht folgenden Taggeldern oder Sozialvers
 
 Das Taggeld entspricht mindestens dem bisher bezogenen Taggeld, wenn bis zum Beginn des Anspruchs auf die Betreuungsentschädigung Anspruch auf ein Taggeld nach Artikel 16*b* oder nach einem der folgenden Gesetze bestand:
 
-- a. Bundesgesetz vom 19. Juni 1959[^92] über die Invalidenversicherung;
-- b. Bundesgesetz vom 18. März 1994[^93] über die Krankenversicherung;
-- c. Bundesgesetz vom 20. März 1981[^94] über die Unfallversicherung;
-- d. Bundesgesetz vom 19. Juni 1992[^95] über die Militärversicherung;
-- e. Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^96].
+- a. Bundesgesetz vom 19. Juni 1959[^93] über die Invalidenversicherung;
+- b. Bundesgesetz vom 18. März 1994[^94] über die Krankenversicherung;
+- c. Bundesgesetz vom 20. März 1981[^95] über die Unfallversicherung;
+- d. Bundesgesetz vom 19. Juni 1992[^96] über die Militärversicherung;
+- e. Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^97].
 
-## IIId.[^97] Die Adoptionsentschädigung
+## IIId.[^98] Die Adoptionsentschädigung
 
 ###### Art. 16t Anspruchsberechtigte
 
@@ -451,10 +451,10 @@ Das Taggeld entspricht mindestens dem bisher bezogenen Taggeld, wenn bis zum Beg
 Anspruchsberechtigt sind Personen, die:
 
 - a. ein weniger als vier Jahre altes Kind zur Adoption aufnehmen;
-- b. während der neun Monate unmittelbar vor der Aufnahme des Kindes im Sinne des AHVG[^98] obligatorisch versichert waren und mindestens fünf Monate lang eine Erwerbstätigkeit ausgeübt haben; und
+- b. während der neun Monate unmittelbar vor der Aufnahme des Kindes im Sinne des AHVG[^99] obligatorisch versichert waren und mindestens fünf Monate lang eine Erwerbstätigkeit ausgeübt haben; und
 - c.
   im Zeitpunkt der Aufnahme des Kindes:
-  - 1. Arbeitnehmende im Sinne von Artikel 10 ATSG[^99] sind,
+  - 1. Arbeitnehmende im Sinne von Artikel 10 ATSG[^100] sind,
   - 2. Selbstständigerwerbende im Sinne von Artikel 12 ATSG sind, oder
   - 3. im Betrieb des Ehemannes oder der Ehefrau mitarbeiten und einen Barlohn beziehen.
 
@@ -469,7 +469,7 @@ Bei einer gemeinschaftlichen Adoption:
 
 <sup>4</sup> Werden gleichzeitig mehrere Kinder aufgenommen, so entsteht nur ein Anspruch.
 
-<sup>5</sup> Kein Anspruch entsteht bei einer Stiefkindadoption nach Artikel 264*c* Absatz 1 des Zivilgesetzbuchs[^100].
+<sup>5</sup> Kein Anspruch entsteht bei einer Stiefkindadoption nach Artikel 264*c* Absatz 1 des Zivilgesetzbuchs[^101].
 
 ###### Art. 16u Rahmenfrist, Beginn und Ende des Anspruchs
 
@@ -519,32 +519,32 @@ In Ergänzung zu Kapitel III*d* können die Kantone eine höhere oder länger da
 Leistungsberechtigte machen ihren Anspruch bei der zuständigen Ausgleichskasse geltend. Unterlassen sie dies, so sind dazu befugt:
 
 - a. ihre Angehörigen, falls die Leistungsberechtigten ihren Unterhalts- oder Unterstützungspflichten ihnen gegenüber nicht nachkommen;
-- b. der Arbeitgeber, soweit er der leistungsberechtigten Person während der Dauer des Anspruchs einen Lohn ausrichtet.[^101]
+- b. der Arbeitgeber, soweit er der leistungsberechtigten Person während der Dauer des Anspruchs einen Lohn ausrichtet.[^102]
 
-<sup>2</sup> Der Bundesrat bestimmt, welche Ausgleichskasse zuständig ist, und regelt das Verfahren. Er kann Vorschriften über die Erledigung von Streitigkeiten bezüglich der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG[^102] abweichen.[^103]
+<sup>2</sup> Der Bundesrat bestimmt, welche Ausgleichskasse zuständig ist, und regelt das Verfahren. Er kann Vorschriften über die Erledigung von Streitigkeiten bezüglich der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG[^103] abweichen.[^104]
 
-<sup>3</sup> Dienstleistende können ihren Anspruch über das Informationssystem nach Artikel 21*a* geltend machen.[^104]
+<sup>3</sup> Dienstleistende können ihren Anspruch über das Informationssystem nach Artikel 21*a* geltend machen.[^105]
 
 ###### Art. 18 Festsetzung der Entschädigungen
 
 <sup>1</sup> Die Entschädigung wird von der Ausgleichskasse festgesetzt, bei welcher der Anspruch geltend zu machen ist. Die Ausgleichskasse kann jedoch die ihr angeschlossenen Arbeitgeber, welche Gewähr für die richtige Erfüllung dieser Aufgabe bieten, mit der Festsetzung der Entschädigung für ihre Arbeitnehmer betrauen.
 
-<sup>2</sup> Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG[^105] festgesetzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Entschädigungen.[^106]
+<sup>2</sup> Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG[^106] festgesetzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Entschädigungen.[^107]
 
-###### Art. 19[^107] Auszahlung der Entschädigungen
+###### Art. 19[^108] Auszahlung der Entschädigungen
 
 <sup>1</sup>
 
 Die Entschädigung wird den Leistungsberechtigten ausbezahlt; es gelten jedoch folgende Ausnahmen:
 
 - a. Auf Verlangen der leistungsberechtigten Person wird die Entschädigung den Angehörigen ausbezahlt.
-- b. Kommen Leistungsberechtigte ihren Unterhaltspflichten nicht nach, werden Entschädigungen, die für die Unterhaltsberechtigten bestimmt sind, auf Gesuch hin diesen selbst oder ihren gesetzlichen Vertretern ausgerichtet; dies gilt in Abweichung von Artikel 20 Absatz 1 ATSG[^108] auch wenn keine Abhängigkeit von der öffentlichen oder privaten Fürsorge besteht.
+- b. Kommen Leistungsberechtigte ihren Unterhaltspflichten nicht nach, werden Entschädigungen, die für die Unterhaltsberechtigten bestimmt sind, auf Gesuch hin diesen selbst oder ihren gesetzlichen Vertretern ausgerichtet; dies gilt in Abweichung von Artikel 20 Absatz 1 ATSG[^109] auch wenn keine Abhängigkeit von der öffentlichen oder privaten Fürsorge besteht.
 
 <sup>2</sup> Die Entschädigung wird von der Ausgleichskasse, bei welcher der Anspruch geltend zu machen ist, ausgerichtet. Haben Leistungsberechtigte vor dem Beginn des Anspruchs eine unselbständige Erwerbstätigkeit ausgeübt, so wird die Entschädigung durch den Arbeitgeber ausbezahlt, falls keine besonderen Gründe für eine Auszahlung durch die Ausgleichskasse vorliegen.
 
 <sup>3</sup> Die Entschädigung wird nur ausbezahlt, wenn sie vorschriftsgemäss geltend gemacht wird und der Nachweis erbracht wird, dass die Leistungsvoraussetzungen erfüllt sind.
 
-###### Art. 19a[^109] Beiträge an Sozialversicherungen
+###### Art. 19a[^110] Beiträge an Sozialversicherungen
 
 <sup>1</sup>
 
@@ -553,41 +553,41 @@ Auf der Entschädigung werden Beiträge bezahlt:
 - a. an die Alters- und Hinterlassenenversicherung;
 - b. an die Invalidenversicherung;
 - c. an die Erwerbsersatzordnung;
-- d. gegebenenfalls an die Arbeitslosenversicherung.[^110]
+- d. gegebenenfalls an die Arbeitslosenversicherung.[^111]
 
-<sup>1bis</sup> Die Beiträge sind je zur Hälfte von den Leistungsberechtigten und vom Ausgleichsfonds der Erwerbsersatzordnung zu tragen. Der Ausgleichsfonds vergütet überdies den Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18 Absatz 1 des Bundesgesetzes vom 20. Juni 1952[^111] über die Familienzulagen in der Landwirtschaft.[^112]
+<sup>1bis</sup> Die Beiträge sind je zur Hälfte von den Leistungsberechtigten und vom Ausgleichsfonds der Erwerbsersatzordnung zu tragen. Der Ausgleichsfonds vergütet überdies den Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18 Absatz 1 des Bundesgesetzes vom 20. Juni 1952[^112] über die Familienzulagen in der Landwirtschaft.[^113]
 
 <sup>2</sup> Der Bundesrat regelt die Einzelheiten und das Verfahren. Er kann bestimmte Personengruppen von der Beitragspflicht ausnehmen und vorsehen, dass für kurze Dienstleistungen keine Beiträge bezahlt werden müssen.
 
-###### Art. 20[^113] Verjährung und Verrechnung
+###### Art. 20[^114] Verjährung und Verrechnung
 
 <sup>1</sup>
 
-In Abweichung von Artikel 24 ATSG[^114] erlischt der Anspruch auf nicht bezogene Entschädigungen:
+In Abweichung von Artikel 24 ATSG[^115] erlischt der Anspruch auf nicht bezogene Entschädigungen:
 
 - a. für Dienstleistende fünf Jahre nach Ende des Dienstes, der den Leistungsanspruch ausgelöst hat;
 - b. bei Mutterschaft fünf Jahre nach Ablauf der Entschädigungsdauer nach Artikel 16*d*;
-- c.[^115] bei Entschädigung des andern Elternteils fünf Jahre nach Ablauf der Rahmenfrist nach Artikel 16*j*;
+- c.[^116] bei Entschädigung des andern Elternteils fünf Jahre nach Ablauf der Rahmenfrist nach Artikel 16*j*;
 - d. für Eltern, die ein wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigtes Kind betreuen, fünf Jahre nach dem letzten Tag des Betreuungsurlaubs;
-- e.[^116] bei Anspruch der Mutter auf zusätzliche Taggelder im Falle des Todes des andern Elternteils fünf Jahre nach Ablauf der Rahmenfrist nach Artikel 16*c*<sup>bis</sup> Absatz 1;
-- f.[^117] bei Anspruch des andern Elternteils auf zusätzliche Taggelder im Falle des Todes der Mutter fünf Jahre nach Ende des Entschädigungsanspruchs nach Artikel 16*k*<sup>bis</sup> Absatz 3;
-- g.[^118] bei Adoption fünf Jahre nach Ende des Anspruchs nach Artikel 16*u*Absatz 3.[^119]
+- e.[^117] bei Anspruch der Mutter auf zusätzliche Taggelder im Falle des Todes des andern Elternteils fünf Jahre nach Ablauf der Rahmenfrist nach Artikel 16*c*<sup>bis</sup> Absatz 1;
+- f.[^118] bei Anspruch des andern Elternteils auf zusätzliche Taggelder im Falle des Todes der Mutter fünf Jahre nach Ende des Entschädigungsanspruchs nach Artikel 16*k*<sup>bis</sup> Absatz 3;
+- g.[^119] bei Adoption fünf Jahre nach Ende des Anspruchs nach Artikel 16*u*Absatz 3.[^120]
 
-<sup>2</sup> Forderungen nach diesem Gesetz, dem AHVG[^120] und dem Bundesgesetz vom 20. Juni 1952[^121] über die Familienzulagen in der Landwirtschaft[^122] können mit fälligen Entschädigungen verrechnet werden.
+<sup>2</sup> Forderungen nach diesem Gesetz, dem AHVG[^121] und dem Bundesgesetz vom 20. Juni 1952[^122] über die Familienzulagen in der Landwirtschaft[^123] können mit fälligen Entschädigungen verrechnet werden.
 
-###### Art. 20a[^123] Haftung
+###### Art. 20a[^124] Haftung
 
 <sup>1</sup>
 
 Die Kantone haften für Schäden, die der Erwerbsersatzordnung entstanden sind oder zugefügt wurden:
 
-- a.[^124] durch die Missachtung von Vorschriften beim Aufgebot für Zivilschutzeinsätze nach den Artikeln 46 Absatz 2 und 49–53 BZG[^125];
-- b.[^126] durch die Missachtung von Vorschriften bei der Bewilligung von Einsätzen zugunsten der Gemeinschaft nach Artikel 53 Absatz 3 BZG;
+- a.[^125] durch die Missachtung von Vorschriften beim Aufgebot für Zivilschutzeinsätze nach den Artikeln 46 Absatz 2 und 49–53 BZG[^126];
+- b.[^127] durch die Missachtung von Vorschriften bei der Bewilligung von Einsätzen zugunsten der Gemeinschaft nach Artikel 53 Absatz 3 BZG;
 - c. widerrechtlich durch die Rechnungsführer der Zivilschutzorganisationen.
 
 <sup>2</sup> Der Schadenersatzanspruch verjährt ein Jahr, nachdem das Bundesamt für Sozialversicherungen vom Schaden Kenntnis erhalten hat, spätestens aber zehn Jahre nach Eintritt des Schadens. Wird der Schadenersatzanspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
 
-<sup>3</sup> Das Bundesamt für Sozialversicherungen macht den Schadenersatz durch Erlass einer Verfügung geltend. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^127].
+<sup>3</sup> Das Bundesamt für Sozialversicherungen macht den Schadenersatz durch Erlass einer Verfügung geltend. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^128].
 
 # Zweiter Abschnitt: Die Organisation
 
@@ -601,30 +601,30 @@ Die Durchführung der Erwerbsersatzordnung erfolgt durch die Organe der Alters- 
 - b. für den Zivildienst: unter Mitwirkung des Bundesamtes für Zivildienst (ZIVI);
 - c. für den Zivilschutz: unter Mitwirkung des Bundesamtes für Bevölkerungsschutz (BABS) und der Rechnungsführer der Zivilschutzorganisationen;
 - d. für die Kaderbildung von «Jugend und Sport»: unter Mitwirkung des Bundesamtes für Sport (BASPO);
-- e. für die Jungschützenleiterkurse: unter Mitwirkung der Gruppe Verteidigung.[^128]
+- e. für die Jungschützenleiterkurse: unter Mitwirkung der Gruppe Verteidigung.[^129]
 
 <sup>2</sup>
 
-Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten sinngemäss folgende Bestimmungen des AHVG[^129] über:
+Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten sinngemäss folgende Bestimmungen des AHVG[^130] über:
 
 - a. die Informationssysteme (Art. 49*a*, 49*b* und 72*a* Abs. 2 Bst. b AHVG);
 - b. das Register der laufenden Geldleistungen (Art. 49*c*AHVG);
 - c. die systematische Verwendung der AHV-Nummer (Art. 50*c* und 153*b* – 153*i* AHVG);
 - d. die Arbeitgeber (Art. 51 und 52 AHVG);
 - e. die Ausgleichskassen (Art. 53–70 AHVG); und
-- f. die Zentrale Ausgleichsstelle (Art. 71 AHVG).[^130]
+- f. die Zentrale Ausgleichsstelle (Art. 71 AHVG).[^131]
 
-<sup>2bis</sup> Die Haftung für Schäden der AHV-Organe nach Artikel 49 AHVG richtet sich nach Artikel 78 ATSG[^131] und sinngemäss nach den Artikeln 52, 70 und 71*a* AHVG.[^132]
+<sup>2bis</sup> Die Haftung für Schäden der AHV-Organe nach Artikel 49 AHVG richtet sich nach Artikel 78 ATSG[^132] und sinngemäss nach den Artikeln 52, 70 und 71*a* AHVG.[^133]
 
 <sup>3</sup>
 
 In Abweichung von Artikel 78 ATSG ist die Haftung wie folgt geregelt:
 
-- a. Die Haftung der Rechnungsführer der militärischen Stäbe und Einheiten untersteht dem Militärgesetz vom 3. Februar 1995[^133].
-- b. Die Haftung des ZIVI, des BABS, des BASPO und der Gruppe Verteidigung untersteht dem Verantwortlichkeitsgesetz vom 14. März 1958[^134].
-- c. Die Haftung der Rechnungsführer der Zivilschutzorganisationen untersteht dem BZG[^135].[^136]
+- a. Die Haftung der Rechnungsführer der militärischen Stäbe und Einheiten untersteht dem Militärgesetz vom 3. Februar 1995[^134].
+- b. Die Haftung des ZIVI, des BABS, des BASPO und der Gruppe Verteidigung untersteht dem Verantwortlichkeitsgesetz vom 14. März 1958[^135].
+- c. Die Haftung der Rechnungsführer der Zivilschutzorganisationen untersteht dem BZG[^136].[^137]
 
-###### Art. 21a[^137] Informationssystem
+###### Art. 21a[^138] Informationssystem
 
 <sup>1</sup> Die Zentrale Ausgleichsstelle führt ein Informationssystem, über das Dienstleistende ihren Entschädigungsanspruch geltend machen können.
 
@@ -632,13 +632,13 @@ In Abweichung von Artikel 78 ATSG ist die Haftung wie folgt geregelt:
 
 Die Personendaten und die Daten juristischer Personen, die für die Geltendmachung des Anspruchs auf Entschädigung erforderlich sind, werden im Informationssystem bearbeitet. Sie werden von der dienstleistenden Person zur Verfügung gestellt oder aus einem der folgenden Informationssysteme oder Register übernommen:
 
-- a. aus dem Personenstandsregister nach Artikel 39 des Zivilgesetzbuches[^138];
-- b. aus dem nationalen Informationssystem für Sport nach den Bestimmungen des 3. Abschnitts (Art. 8–12) des Bundesgesetzes vom 19. Juni 2015[^139] über die Informationssysteme des Bundes im Bereich Sport;
-- c. aus dem Unternehmensidentifikationsregister nach Artikel 6 des Bundesgesetzes vom 18. Juni 2010[^140] über die Unternehmens-Identifikationsnummer;
-- d. aus dem Personalinformationssystem der Armee und des Zivilschutzes sowie aus dem Informationssystem Administration für Dienstleistungen nach den Bestimmungen des 1. Abschnitts des 2. Kapitels (Art. 12–17) und des 3. Abschnitts des 3. Kapitels (Art. 84–89) des Bundesgesetzes vom 3. Oktober 2008[^141] über militärische und andere Informationssysteme im VBS;
-- e. aus dem Informationssystem nach Artikel 80 des Zivildienstgesetzes vom 6. Oktober 1995[^142];
-- f. aus dem Versichertenregister nach Artikel 49*d* des Bundesgesetzes vom 20. Dezember 1946[^143] über die Alters- und Hinterlassenenversicherung;
-- g. aus dem Familienzulagenregister nach den Bestimmungen des 3*a*. Kapitels (Art. 21*a*–21*e*) des Familienzulagengesetzes vom 24. März 2006[^144].
+- a. aus dem Personenstandsregister nach Artikel 39 des Zivilgesetzbuches[^139];
+- b. aus dem nationalen Informationssystem für Sport nach den Bestimmungen des 3. Abschnitts (Art. 8–12) des Bundesgesetzes vom 19. Juni 2015[^140] über die Informationssysteme des Bundes im Bereich Sport;
+- c. aus dem Unternehmensidentifikationsregister nach Artikel 6 des Bundesgesetzes vom 18. Juni 2010[^141] über die Unternehmens-Identifikationsnummer;
+- d. aus dem Personalinformationssystem der Armee und des Zivilschutzes sowie aus dem Informationssystem Administration für Dienstleistungen nach den Bestimmungen des 1. Abschnitts des 2. Kapitels (Art. 12–17) und des 3. Abschnitts des 3. Kapitels (Art. 84–89) des Bundesgesetzes vom 3. Oktober 2008[^142] über militärische und andere Informationssysteme im VBS;
+- e. aus dem Informationssystem nach Artikel 80 des Zivildienstgesetzes vom 6. Oktober 1995[^143];
+- f. aus dem Versichertenregister nach Artikel 49*d* des Bundesgesetzes vom 20. Dezember 1946[^144] über die Alters- und Hinterlassenenversicherung;
+- g. aus dem Familienzulagenregister nach den Bestimmungen des 3*a*. Kapitels (Art. 21*a*–21*e*) des Familienzulagengesetzes vom 24. März 2006[^145].
 
 <sup>3</sup> Die Zentrale Ausgleichsstelle gibt die Daten aus dem Informationssystem den jeweils zuständigen AHV-Ausgleichskassen bekannt.
 
@@ -653,69 +653,69 @@ Der Bundesrat regelt:
 - e. die Zusammenarbeit unter den Nutzerinnen und Nutzern;
 - f. die Datensicherheit.
 
-###### Art. 22[^145] Deckung der Verwaltungskosten
+###### Art. 22[^146] Deckung der Verwaltungskosten
 
-Zur Deckung ihrer Verwaltungskosten erheben die Ausgleichskassen von den ihnen angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen Verwaltungskostenbeiträge. Den Ausgleichskassen können ferner an ihre Verwaltungskosten Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung gewährt werden. Artikel 69 des AHVG[^146] findet Anwendung.
+Zur Deckung ihrer Verwaltungskosten erheben die Ausgleichskassen von den ihnen angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen Verwaltungskostenbeiträge. Den Ausgleichskassen können ferner an ihre Verwaltungskosten Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung gewährt werden. Artikel 69 des AHVG[^147] findet Anwendung.
 
-###### Art. 23 Aufsicht des Bundes (Art. 76 ATSG[^147])[^148]
+###### Art. 23 Aufsicht des Bundes (Art. 76 ATSG[^148])[^149]
 
-<sup>1</sup> Die Artikel 72, 72*a* und 72*b* AHVG[^149] sind sinngemäss anwendbar.[^150]
+<sup>1</sup> Die Artikel 72, 72*a* und 72*b* AHVG[^150] sind sinngemäss anwendbar.[^151]
 
-<sup>2</sup> Die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung[^151] bestellt aus ihrer Mitte einen Ausschuss für die Erwerbsersatzordnung. …[^152] Dem Ausschuss obliegt die Begutachtung von Fragen über die Durchführung und Weiterentwicklung der Erwerbsersatzordnung zuhanden des Bundesrates. Er hat das Recht, dem Bundesrat von sich aus Anregungen zu unterbreiten.
+<sup>2</sup> Die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung[^152] bestellt aus ihrer Mitte einen Ausschuss für die Erwerbsersatzordnung. …[^153] Dem Ausschuss obliegt die Begutachtung von Fragen über die Durchführung und Weiterentwicklung der Erwerbsersatzordnung zuhanden des Bundesrates. Er hat das Recht, dem Bundesrat von sich aus Anregungen zu unterbreiten.
 
 # Dritter Abschnitt: Rechtspflege und Strafbestimmungen
 
-###### Art. 24[^153] Besonderheiten der Rechtspflege
+###### Art. 24[^154] Besonderheiten der Rechtspflege
 
-<sup>1</sup> Über Beschwerden gegen Verfügungen und Einspracheentscheide kantonaler Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^154] das Versicherungsgericht am Ort der Ausgleichskasse.
+<sup>1</sup> Über Beschwerden gegen Verfügungen und Einspracheentscheide kantonaler Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^155] das Versicherungsgericht am Ort der Ausgleichskasse.
 
-<sup>2</sup> Über Beschwerden von Personen im Ausland entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz hat. Artikel 85<sup>bis</sup> Absätze 2 und 3 AHVG[^155] gilt sinngemäss.[^156]
+<sup>2</sup> Über Beschwerden von Personen im Ausland entscheidet in Abweichung von Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz hat. Artikel 85<sup>bis</sup> Absätze 2 und 3 AHVG[^156] gilt sinngemäss.[^157]
 
 ###### Art. 25 Strafbestimmungen
 
-Die Artikel 87–91 des AHVG[^157] finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften der Erwerbsersatzordnung verletzen.
+Die Artikel 87–91 des AHVG[^158] finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften der Erwerbsersatzordnung verletzen.
 
 # Vierter Abschnitt: Die Finanzierung
 
-###### Art. 26[^158] Grundsatz
+###### Art. 26[^159] Grundsatz
 
 Die auf Grund dieses Gesetzes zu erbringenden Leistungen werden finanziert durch:
 
-- a. Zuschläge zu den Beiträgen gemäss AHVG[^159];
+- a. Zuschläge zu den Beiträgen gemäss AHVG[^160];
 - b. Mittel des Ausgleichsfonds der Erwerbsersatzordnung.
 
-###### Art. 27[^160] Zuschläge zu den Beiträgen der Alters- und <br>Hinterlassenenversicherung
+###### Art. 27[^161] Zuschläge zu den Beiträgen der Alters- und <br>Hinterlassenenversicherung
 
-<sup>1</sup> Beitragspflichtig sind die in den Artikeln 3 und 12 AHVG[^161] genannten Versicherten und Arbeitgeber mit Ausnahme der nach Artikel 2 AHVG versicherten Personen.[^162]
+<sup>1</sup> Beitragspflichtig sind die in den Artikeln 3 und 12 AHVG[^162] genannten Versicherten und Arbeitgeber mit Ausnahme der nach Artikel 2 AHVG versicherten Personen.[^163]
 
-<sup>2</sup> Für die Bemessung der Beiträge sind die Bestimmungen des AHVG sinngemäss anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung von Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen jedoch 0,5 Prozent nicht übersteigen. Nichterwerbstätige entrichten je nach ihren sozialen Verhältnissen einen Beitrag. Der Mindestbeitrag beträgt höchstens 25 Franken[^163] im Jahr. Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in gleicher Weise abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das Verhältnis zu wahren zwischen dem vorstehend erwähnten Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8 Absatz 1 des AHVG. Dessen Artikel 9<sup>bis</sup> gilt sinngemäss.[^164]
+<sup>2</sup> Für die Bemessung der Beiträge sind die Bestimmungen des AHVG sinngemäss anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung von Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen jedoch 0,5 Prozent nicht übersteigen. Nichterwerbstätige entrichten je nach ihren sozialen Verhältnissen einen Beitrag. Der Mindestbeitrag beträgt höchstens 25 Franken[^164] im Jahr. Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in gleicher Weise abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das Verhältnis zu wahren zwischen dem vorstehend erwähnten Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8 Absatz 1 des AHVG. Dessen Artikel 9<sup>bis</sup> gilt sinngemäss.[^165]
 
-<sup>3</sup> Die Beiträge werden als Zuschläge zu den Beiträgen der Alters- und Hinterlassenenversicherung erhoben. Die Artikel 11 und 14–16 AHVG sind sinngemäss anwendbar mit ihren jeweiligen Abweichungen vom ATSG[^165].[^166] [^167]
+<sup>3</sup> Die Beiträge werden als Zuschläge zu den Beiträgen der Alters- und Hinterlassenenversicherung erhoben. Die Artikel 11 und 14–16 AHVG sind sinngemäss anwendbar mit ihren jeweiligen Abweichungen vom ATSG[^166].[^167] [^168]
 
-###### Art. 28[^168] Ausgleichsfonds der Erwerbsersatzordnung
+###### Art. 28[^169] Ausgleichsfonds der Erwerbsersatzordnung
 
 <sup>1</sup> Unter der Bezeichnung «Ausgleichsfonds der Erwerbsersatzordnung» (EO-Ausgleichsfonds) wird ein Fonds gebildet, dem alle auf diesem Gesetz beruhenden Einnahmen und Leistungen gutgeschrieben oder belastet werden.
 
 <sup>2</sup> Der Bestand der flüssigen Mittel und der Anlagen des Ausgleichsfonds darf in der Regel nicht unter 50 Prozent einer Jahresausgabe sinken.
 
-<sup>3</sup> Die Verwaltung des EO-Ausgleichsfonds richtet sich nach dem Ausgleichsfondsgesetz vom 16. Juni 2017[^169].
+<sup>3</sup> Die Verwaltung des EO-Ausgleichsfonds richtet sich nach dem Ausgleichsfondsgesetz vom 16. Juni 2017[^170].
 
-# Fünfter Abschnitt:[^170] Verhältnis zum europäischen Recht
+# Fünfter Abschnitt:[^171] Verhältnis zum europäischen Recht
 
-###### Art. 28a[^171]
+###### Art. 28a[^172]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^172] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^173] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^173];
-- b. Verordnung (EG) Nr. 987/2009[^174];
-- c. Verordnung (EWG) Nr. 1408/71[^175];
-- d. Verordnung (EWG) Nr. 574/72[^176].
+- a. Verordnung (EG) Nr. 883/2004[^174];
+- b. Verordnung (EG) Nr. 987/2009[^175];
+- c. Verordnung (EWG) Nr. 1408/71[^176];
+- d. Verordnung (EWG) Nr. 574/72[^177].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^177] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^178] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -726,24 +726,24 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 <sup>4</sup> Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die das Freizügigkeitsabkommen gilt.
 
-# Sechster Abschnitt:[^178] Schluss- und Übergangsbestimmungen
+# Sechster Abschnitt:[^179] Schluss- und Übergangsbestimmungen
 
-###### Art. 29[^179] Anwendbare Bestimmungen des AHVG
+###### Art. 29[^180] Anwendbare Bestimmungen des AHVG
 
-Es gelten sinngemäss die folgenden Bestimmungen des AHVG[^180] über:
+Es gelten sinngemäss die folgenden Bestimmungen des AHVG[^181] über:
 
 - a. das Bearbeiten von Personendaten (Art. 49*f* AHVG);
 - b. die Vergütung und die Übernahme der Kosten (Art. 95 AHVG).
 
-###### Art. 29a[^181] Datenbekanntgabe
+###### Art. 29a[^182] Datenbekanntgabe
 
-Die Artikel 50*a* und 50*b* AHVG[^182] sind sinngemäss anwendbar.
+Die Artikel 50*a* und 50*b* AHVG[^183] sind sinngemäss anwendbar.
 
-###### Art. 30[^183]
+###### Art. 30[^184]
 
-###### Art. 31[^184]
+###### Art. 31[^185]
 
-###### Art. 32[^185]
+###### Art. 32[^186]
 
 ###### Art. 33 Anpassung der kantonalen Erlasse und der Kassenreglemente
 
@@ -753,13 +753,13 @@ In die kantonalen Erlasse betreffend die Errichtung der kantonalen Ausgleichskas
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 1953 in Kraft.
 
-<sup>2</sup> …[^186]
+<sup>2</sup> …[^187]
 
 <sup>3</sup> Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen Vorschriften.
 
-# Schlussbestimmung der Änderung vom 20. März 1981[^187]
+# Übergangsbestimmungen gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung[^188]
 
-# Schlussbestimmungen der Änderung vom 3. Oktober 2003[^188]
+# Übergangsbestimmungen der Änderung vom 3. Oktober 2003[^189]
 
 ## 1. Entschädigung für Dienstleistende
 
@@ -777,7 +777,7 @@ Die neuen Bestimmungen gelten auch, wenn die Geburt höchstens 98 Tage vor dem I
 
 <sup>2</sup> Der Taggeldanspruch für eine Niederkunft, die vorher erfolgt ist, bleibt vorbehalten.
 
-# Schlussbestimmung der Änderung vom 17. März 2023[^189]
+# Schlussbestimmung der Änderung vom 17. März 2023[^190]
 
 Die Artikel 16*c*<sup>bis</sup> und 16*k*<sup>bis</sup> gelten nur für Todesfälle, die ab dem Tag des Inkrafttretens der Änderung vom 17. März 2023 eingetreten sind.
 
@@ -862,111 +862,112 @@ Die Artikel 16*c*<sup>bis</sup> und 16*k*<sup>bis</sup> gelten nur für Todesfä
 [^79]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
 [^80]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
 [^81]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742). Siehe auch die SchlB dieser Änd. am Schluss des Textes.
-[^82]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
+[^82]: Die Berichtigung vom 28. Jan. 2025 betrifft nur den italienischen Text (AS 2025 72).
 [^83]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
 [^84]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
-[^85]: SR 831.20
-[^86]: SR 832.10
-[^87]: SR 832.20
-[^88]: SR 833.1
-[^89]: SR 837.0
-[^90]: Eingefügt durch Ziff. II 4 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
-[^91]: SR 830.1
-[^92]: SR 831.20
-[^93]: SR 832.10
-[^94]: SR 832.20
-[^95]: SR 833.1
-[^96]: SR 837.0
-[^97]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
-[^98]: SR 831.10
-[^99]: SR 830.1
-[^100]: SR 210
-[^101]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-[^102]: SR 830.1
-[^103]: Zweiter Satz eingefügt durch Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^104]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^105]: SR 830.1
-[^106]: Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^107]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-[^108]: SR 830.1
-[^109]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1393; BBl 1985 I 797).
-[^110]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-[^111]: SR 836.1
-[^112]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-[^113]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-[^114]: SR 830.1
-[^115]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
-[^116]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
+[^85]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
+[^86]: SR 831.20
+[^87]: SR 832.10
+[^88]: SR 832.20
+[^89]: SR 833.1
+[^90]: SR 837.0
+[^91]: Eingefügt durch Ziff. II 4 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
+[^92]: SR 830.1
+[^93]: SR 831.20
+[^94]: SR 832.10
+[^95]: SR 832.20
+[^96]: SR 833.1
+[^97]: SR 837.0
+[^98]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
+[^99]: SR 831.10
+[^100]: SR 830.1
+[^101]: SR 210
+[^102]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+[^103]: SR 830.1
+[^104]: Zweiter Satz eingefügt durch Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^105]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^106]: SR 830.1
+[^107]: Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^108]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+[^109]: SR 830.1
+[^110]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1393; BBl 1985 I 797).
+[^111]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+[^112]: SR 836.1
+[^113]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+[^114]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+[^115]: SR 830.1
+[^116]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
 [^117]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
-[^118]: Ursprünglich: Bst. e. Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
-[^119]: Fassung gemäss Ziff. II 4 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
-[^120]: SR 831.10
-[^121]: SR 836.1
+[^118]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Taggelder für den hinterlassenen Elternteil), in Kraft seit 1. Jan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
+[^119]: Ursprünglich: Bst. e. Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
+[^120]: Fassung gemäss Ziff. II 4 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
+[^121]: SR 831.10
 [^122]: SR 836.1
-[^123]: Eingefügt durch Ziff. II 2 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015 (AS 2015 187; BBl 2013 2105).
-[^124]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^125]: SR 520.1
-[^126]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^127]: SR 172.021
-[^128]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^129]: SR 831.10
-[^130]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^131]: SR 830.1
-[^132]: Eingefügt durch Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^133]: SR 510.10
-[^134]: SR 170.32
-[^135]: SR 520.1
-[^136]: Eingefügt durch Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523). Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^137]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
-[^138]: SR 210
-[^139]: SR 415.1
-[^140]: SR 431.03
-[^141]: SR 510.91
-[^142]: SR 824.0
-[^143]: SR 831.10
-[^144]: SR 836.2
-[^145]: Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960 (AS 1959 567; BBl 1958 II 1323).
-[^146]: SR 831.10
-[^147]: SR 830.1
-[^148]: Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^149]: SR 831.10
-[^150]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^151]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1393; BBl 1985 I 797).
-[^152]: Satz aufgehoben durch Ziff. I des BG vom 18. Dez. 1998, mit Wirkung seit 1. Juli 1999 (AS 1999 1571; BBl 1998 3418).
-[^153]: Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^154]: SR 830.1
-[^155]: SR 831.10
-[^156]: Fassung gemäss Anhang Ziff. 113 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^157]: SR 831.10
-[^158]: Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960 (AS 1959 567; BBl 1958 II 1323).
-[^159]: SR 831.10
-[^160]: Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960 (AS 1959 567; BBl 1958 II 1323).
-[^161]: SR 831.10
-[^162]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-[^163]: Beitrag gemäss Art. 9 der V vom 28. Aug. 2024 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 463).
-[^164]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-[^165]: SR 830.1
-[^166]: Fassung des zweiten Satzes gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^167]: Eingefügt durch Ziff. VII des BG vom 4. Okt. 1968 betreffend Änderung des BG über die Alters- und Hinterlassenenversicherung (AS 1969 111; BBl 1968 I 602).
-[^168]: Fassung gemäss Ziff. II 6 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
-[^169]: SR 830.2
-[^170]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-[^171]: Fassung gemäss Anhang Ziff. 8 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^172]: SR 0.142.112.681
-[^173]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^174]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^175]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^176]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^177]: SR 0.632.31
-[^178]: Ursprünglich fünfter Abschn.
-[^179]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^180]: SR 831.10
-[^181]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2770; BBl 2000 255). Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^182]: SR 831.10
-[^183]: Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969 (AS 1969 310; BBl 1968 II 85).
-[^184]: Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^185]: Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^186]: Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969 (AS 1969 310; BBl 1968 II 85).
-[^187]: AS 1982 1676; BBl 1976 III 141. Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^188]: AS 2005 1429; BBl 2002 7522, 2003 1112 2923
-[^189]: AS 2023 680; BBl 2022 2515, 2742
+[^123]: SR 836.1
+[^124]: Eingefügt durch Ziff. II 2 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015 (AS 2015 187; BBl 2013 2105).
+[^125]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^126]: SR 520.1
+[^127]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^128]: SR 172.021
+[^129]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^130]: SR 831.10
+[^131]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^132]: SR 830.1
+[^133]: Eingefügt durch Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^134]: SR 510.10
+[^135]: SR 170.32
+[^136]: SR 520.1
+[^137]: Eingefügt durch Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523). Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^138]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^139]: SR 210
+[^140]: SR 415.1
+[^141]: SR 431.03
+[^142]: SR 510.91
+[^143]: SR 824.0
+[^144]: SR 831.10
+[^145]: SR 836.2
+[^146]: Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960 (AS 1959 567; BBl 1958 II 1323).
+[^147]: SR 831.10
+[^148]: SR 830.1
+[^149]: Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^150]: SR 831.10
+[^151]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^152]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1393; BBl 1985 I 797).
+[^153]: Satz aufgehoben durch Ziff. I des BG vom 18. Dez. 1998, mit Wirkung seit 1. Juli 1999 (AS 1999 1571; BBl 1998 3418).
+[^154]: Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^155]: SR 830.1
+[^156]: SR 831.10
+[^157]: Fassung gemäss Anhang Ziff. 113 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^158]: SR 831.10
+[^159]: Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960 (AS 1959 567; BBl 1958 II 1323).
+[^160]: SR 831.10
+[^161]: Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960 (AS 1959 567; BBl 1958 II 1323).
+[^162]: SR 831.10
+[^163]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+[^164]: Beitrag gemäss Art. 9 der V vom 28. Aug. 2024 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 463).
+[^165]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+[^166]: SR 830.1
+[^167]: Fassung des zweiten Satzes gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^168]: Eingefügt durch Ziff. VII des BG vom 4. Okt. 1968 betreffend Änderung des BG über die Alters- und Hinterlassenenversicherung (AS 1969 111; BBl 1968 I 602).
+[^169]: Fassung gemäss Ziff. II 6 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+[^170]: SR 830.2
+[^171]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+[^172]: Fassung gemäss Anhang Ziff. 8 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^173]: SR 0.142.112.681
+[^174]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^175]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^176]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^177]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^178]: SR 0.632.31
+[^179]: Ursprünglich fünfter Abschn.
+[^180]: Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^181]: SR 831.10
+[^182]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2770; BBl 2000 255). Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^183]: SR 831.10
+[^184]: Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969 (AS 1969 310; BBl 1968 II 85).
+[^185]: Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^186]: Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^187]: Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969 (AS 1969 310; BBl 1968 II 85).
+[^188]: AS 1982 1676; BBl 1976 III 141. Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^189]: AS 2005 1429; BBl 2002 7522, 2003 1112 2923
+[^190]: AS 2023 680; BBl 2022 2515, 2742
