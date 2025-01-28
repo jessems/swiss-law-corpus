@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/247584/fr"
+version: "2025-01-29"
+source: "https://www.lexfind.ch/tolv/250372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 29 janvier 2025
 
 Règlement d’application de la loi
 générale sur les zones de
@@ -293,6 +293,55 @@ La commission est présidée par un représentant de l'Etat.
 Les membres de la commission sont rémunérés conformément aux dispositions du règlement sur les
 commissions officielles, du 10 mars 2010.
 
+Chapitre VA
+
+(21)
+
+Logements destinés à la vente : conditions d'acquisition
+
+Art. 14C(21) Durée minimale de résidence et d'imposition sur le revenu à Genève
+Principe
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
+1
+
+En application de l'article 5, alinéa 1, lettre b, de la loi, l’acquéreuse ou l'acquéreur d'un logement destiné à la
+vente, ou d'une part de copropriété y relative, doit démontrer que, depuis 4 ans au moins, elle ou il réside à
+Genève et y est assujetti, de manière illimitée, à l'impôt sur le revenu.
+Attestation
+2
+Les notaires attestent, pour chaque acquéreuse ou acquéreur et sur la base de pièces probantes, une
+résidence et une imposition illimitée sur le revenu dans le canton de Genève durant les 4 années continues
+précédant l'acquisition du logement considéré. Une copie des pièces est conservée dans leur dossier.
+Décision
+3
+Si les pièces du dossier ne permettent pas à la ou au notaire de délivrer l'attestation de l'alinéa 2, l’acquéreuse
+ou l'acquéreur concerné peut interpeller l'office cantonal du logement et de la planification foncière, qui rend
+une décision.
+Art. 14D(21) Dérogations
+1
+Les situations qui ne remplissent pas les conditions fixées à l'article 14C peuvent faire l'objet d'une dérogation.
+2
+Si le bien est acquis par succession par une personne ne remplissant pas les conditions de résidence et de
+fiscalité prévues à l'article 5, alinéa 1, lettre b, de la loi, la ou le notaire atteste, sur la base d'un certificat
+d'héritiers, que l’acquéreuse ou l'acquéreur est bien l’héritière ou l'héritier ou la ou le légataire de la ou du
+propriétaire décédé. Cette attestation vaut dérogation.
+3
+Sur interpellation, l'office cantonal du logement et de la planification foncière instruit les cas et rend une
+décision. Il peut accorder une dérogation, notamment dans les cas suivants :
+a) en faveur d'un couple faisant ménage commun et dont un seul des membres répond à la condition décrite
+à l'article 14C, alinéa 1, et s'il est l’acquéreur d’une part de copropriété de 50% au moins;
+b) en faveur de la ou du propriétaire du bien-fonds qui reçoit le ou les appartements concernés en paiement
+du prix du terrain, pour permettre la construction de logements prévus sur son bien-fonds, ou dans une
+circonstance d’échange analogue conformément à l'article 5, alinéa 1, lettre b, chiffre 2, de la loi.
+Art. 14E(21) Registre foncier
+La conservatrice ou le conservateur du registre foncier écarte toute réquisition d’inscription d’une aliénation
+portant sur un logement destiné à la vente, ou sur une part de copropriété y relative, qui n’est pas assortie d’une
+attestation établie par la ou le notaire conformément aux articles 14C, alinéa 2, ou 14D, alinéa 2, ou d'une
+décision positive du département.
+
 Chapitre VI
 
 Mesures administratives – Sanctions –
@@ -305,9 +354,6 @@ Mesures et sanctions
 Art. 15(1)
 
 Dispositions applicables
-Source SILGENEVE PUBLIC, 4
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 Mesures
 Les articles 129 et 136 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont
 applicables, par analogie, en cas d’inobservation de la loi, du règlement ou des décisions prises en application
@@ -333,7 +379,11 @@ intercommunal d’équipement.
 2
 Les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un
 bordereau par le département.
+Source SILGENEVE PUBLIC, 5
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 3
+
 Les bordereaux visés aux alinéas 1 et 2 peuvent être frappés d’un recours, conformément aux dispositions de
 l’article 7 de la loi et de l’article 23 du présent règlement.
 4
@@ -383,11 +433,7 @@ conformément à la loi d'application du code civil suisse et d’autres lois f�
 2
 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du Fonds intercommunal
 d’équipement ou du département, accompagnée du bordereau ou de la décision.(15)
-Source SILGENEVE PUBLIC, 5
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 3
-
 L’hypothèque est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime
 tout autre gage immobilier; toutefois, le Fonds intercommunal d’équipement ou le département peuvent céder
 le rang de l’hypothèque en faveur de gages immobiliers conventionnels dont le montant ne doit cependant pas
@@ -420,7 +466,11 @@ Les chapitres I (Conditions relatives aux immeubles) et X (Procédure), ainsi qu
 règlement d’exécution de la loi générale sur le logement et la protection des locataires, du 24 août 1992, sont
 applicables par analogie.
 Modification du 24 mars 2004
+Source SILGENEVE PUBLIC, 6
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
 2
+
 Les dispositions du chapitre III, introduites par le règlement du 24 mars 2004, sont applicables dès leur entrée
 en vigueur, à toute demande d'autorisation de construire en cours de procédure, à moins que les conditions
 financières liées au projet visé par celle-ci, établies en application de l’ancien droit, n’aient déjà été
@@ -438,6 +488,17 @@ Modifications du 11 janvier 2017
 Les modifications du 11 janvier 2017 s'appliquent à toutes les autorisations de construire délivrées après leur
 entrée en vigueur, ainsi qu'aux autorisations déjà délivrées et dont la taxe demeure due, sous réserve du
 montant de ladite taxe.(15)
+Modifications du 22 janvier 2025
+6
+Les conditions fixées à l'article 5, alinéa 1, lettre b, de la loi dans sa teneur antérieure à la modification de la
+loi entrée en vigueur le 2 novembre 2024 s'appliquent aux transferts de propriété intervenant à la suite d'une
+promesse de vente et d'achat ou en exécution d'une vente à terme conclues avant cette date.(21)
+7
+Les conditions fixées à l'article 5, alinéa 1, lettre b, de la loi dans sa teneur antérieure à la modification de la
+loi entrée en vigueur le 2 novembre 2024 s'appliquent également aux transferts de propriété intervenant à la
+suite d'une convention de séquestre concernant les plus-values ou d'une convention de réservation conclues
+avant cette date et qui ont été suivies du paiement d'un acompte en mains de la ou du notaire ou d'un
+établissement bancaire, également effectué avant le 2 novembre 2024.(21)
 
 RSG
 
@@ -459,6 +520,20 @@ n.t. : 8, 9, 10, 11, chap. IX
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
 10. n. : 2/4g
 11. n. : 2°cons.; n.t. : 5
+12. n.t. : rectification selon 7C/1, B 2 05 (1,
+2/4 phr. 1)
+13. n.t. : rectification selon 7C/1, B 2 05 (1)
+14. n. : 14A, 14B, 25/4
+15. n. : 25/5;
+n.t. : 3, 10/1, 11, 11B, 11C, 11E, 18,
+19/2, 22/1, 22/2, 22/3;
+a. : 8, 9, 11A, 22/5
+16. n. : 11A
+17. n.t. : rectification selon 7C/1, B 2 05 (1,
+14B/1, 17)
+18. n. : 5/2
+19. n. : 2/6; n.t. : 2/4e
+20. n.t. : rectification selon 7C/1, B 2 05 (17)
 
 Date
 d'adoption
@@ -490,6 +565,7 @@ vigueur
 18.05.2010
 28.07.2010
 03.11.2010
+03.09.2012
 
 29.12.2007
 11.11.2008
@@ -497,26 +573,6 @@ vigueur
 18.05.2010
 05.08.2010
 11.11.2010
-Source SILGENEVE PUBLIC, 6
-
-rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
-12. n.t. : rectification selon 7C/1, B 2 05 (1,
-2/4 phr. 1)
-13. n.t. : rectification selon 7C/1, B 2 05 (1)
-14. n. : 14A, 14B, 25/4
-15. n. : 25/5;
-n.t. : 3, 10/1, 11, 11B, 11C, 11E, 18,
-19/2, 22/1, 22/2, 22/3;
-a. : 8, 9, 11A, 22/5
-16. n. : 11A
-17. n.t. : rectification selon 7C/1, B 2 05 (1,
-14B/1, 17)
-18. n. : 5/2
-19. n. : 2/6; n.t. : 2/4e
-20. n.t. : rectification selon 7C/1, B 2 05 (17)
-
-03.09.2012
-
 03.09.2012
 
 15.05.2014
@@ -540,5 +596,13 @@ a. : 8, 9, 11A, 22/5
 03.03.2021
 09.11.2022
 29.08.2023
-
 Source SILGENEVE PUBLIC, 7
+
+rsGE L 1 35.01: Règlement d’application de la loi générale sur les zones de développement (RGZD)
+21. n. : chap. VA, 14C, 14D, 14E, 25/6, 25/7
+
+22.01.2025
+
+29.01.2025
+
+Source SILGENEVE PUBLIC, 8
