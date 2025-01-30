@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "704.110"
 title: "Regolamento della legge cantonale sulla geoinformazione"
 lang: "it"
-version: "2024-11-08"
-source: "https://www.lexfind.ch/tolv/247531/it"
+version: "2025-01-31"
+source: "https://www.lexfind.ch/tolv/250460/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23325"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge cantonale sulla geoinformazione
 (RLCGI)
-dell’11 dicembre 2013 (stato 8 novembre 2024)
+dell’11 dicembre 2013 (stato 31 gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge cantonale sulla geoinformazione del 28 gennaio 2013 (LCGI),
@@ -391,8 +391,7 @@ Inventario delle vie
 di comunicazione
 storiche in
 Svizzera
-(regionale e
-locale)
+(regionale e locale)
 Altri biotopi
 RL 480.100
 d’importanza
@@ -413,9 +412,8 @@ Inventario
 RL 480.100
 cantonale delle
 art. 11
-torbiere alte e
-RL 480.110
-delle torbiere di
+torbiere alte e delle RL 480.110
+torbiere di
 art. 12
 transizione di
 importanza
@@ -475,8 +473,8 @@ X
 CH-27
 
 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
-Allegato modificato dal R 6.11.2024; in vigore dall’8.11.2024 - BU 2024, 249; precedenti modifiche: BU
-2014, 476; BU 2019, 14; BU 2021, 290; BU 2023, 382.
+Allegato modificato dal R 29.1.2025; in vigore dal 31.1.2025 - BU 2025, 22; precedenti modifiche: BU
+2014, 476; BU 2019, 14; BU 2021, 290; BU 2023, 382; BU 2024, 249.
 
 24
 25
@@ -514,8 +512,9 @@ nazionale,
 regionale e locale
 Inventario
 RL 480.100
-cantonale dei siti art. 11
-di riproduzione di RL 480.110
+cantonale dei siti di art. 11
+riproduzione di
+RL 480.110
 anfibi di
 art. 12
 importanza
@@ -527,23 +526,8 @@ registro fondiario art. 2 lett. c
 (misurazione
 RL 216.310
 ufficiale)
-Piano di base–
-RL 216.300
-MU–CH
-art. 2 lett. f
-(misurazione
-RL 216.310
-ufficiale)
-Punti fissi PFP2, RL 216.300
-PFA2, PFP3,
-art. 2 lett. a
-PFA3
-RL 216.310
-(misurazione
-ufficiale)
-Copertura del
-RL 216.300
-suolo (misurazione art. 2 lett. b
+Piano di base-MU– RL 216.300
+CH (misurazione art. 2 lett. f
 ufficiale)
 RL 216.310
 
@@ -562,10 +546,6 @@ A
 X
 
 CH-29
-
-Oggetti singoli
-(misurazione
-ufficiale)
 
 UCR
 
@@ -587,6 +567,18 @@ X
 
 CH-52
 
+Punti fissi PFP2,
+RL 216.300
+PFA2, PFP3,
+art. 2 lett. a
+PFA3 (misurazione RL 216.310
+ufficiale)
+Copertura del
+RL 216.300
+suolo (misurazione art. 2 lett. b
+ufficiale)
+RL 216.310
+
 UCR
 
 X
@@ -606,6 +598,10 @@ A
 X
 
 CH-55
+
+Oggetti singoli
+(misurazione
+ufficiale)
 
 RL 216.300
 art. 2 lett. b
@@ -785,8 +781,9 @@ Cantone
 Comune
 
 Inventario
-dell’approvvigionamento con
-acqua potabile in
+dell’approvvigiona
+mento con acqua
+potabile in
 situazioni di
 emergenza
 Rete delle piste
@@ -843,8 +840,8 @@ Protezione contro
 le catastrofi
 naturali (ulteriori
 rilevamenti)
-Limitazioni
-per la navigazione
+Limitazioni per la
+navigazione
 interna
 Catasto dei rischi RL 831.100
 (rilevamenti dei
@@ -883,6 +880,9 @@ RL 833.100
 protezione delle
 art. 34 segg.
 acque
+Zone di protezione RL 833.100
+delle acque
+art. 34 segg.
 
 UPL
 
@@ -948,7 +948,8 @@ X
 
 CH-79
 
-UCA UPIP
+UCA
+UPIP
 
 A
 
@@ -956,7 +957,7 @@ SN
 
 A
 
-UGRAS
+USAS
 
 B
 
@@ -974,7 +975,7 @@ X
 
 CH-116
 
-UACER
+USAS
 
 A
 
@@ -982,7 +983,7 @@ X
 
 CH-122
 
-UGRAS
+USAS
 
 A
 
@@ -1006,6 +1007,12 @@ X
 
 CH-130
 
+A
+
+X
+
+CH-131
+
 [UPL]
 
 Comunib
@@ -1022,13 +1029,16 @@ URSI
 
 [UPAAI]
 
-UPAAI
-
 X
 
 X
 
 Comuni
+
+UPAAI
+UPAAI
+
+X
 
 CH-81
 
@@ -1058,9 +1068,6 @@ Cantone
 Cantone
 Comune
 
-Zone di protezione RL 833.100
-delle acque
-art. 34 segg.
 sotterranee
 Aree di protezione RL 833.100
 delle acque
@@ -1110,8 +1117,8 @@ impianti di
 ravvenamento
 della falda freatica
 Catasto dei rumori RL 834.150
-– strade principali art. 4
-e altre strade
+- strade principali e art. 4
+altre strade
 Gradi di sensibilità RL 834.150
 al rumore (in zone art. 6
 d’utilizzazione)
@@ -1119,24 +1126,6 @@ Catasto viticolo
 RL 910.110
 
 UPAAI
-
-X
-
-A
-
-X
-
-CH-131
-
-UPAAI
-
-X
-
-A
-
-X
-
-CH-132
 
 Superfici agricole
 
@@ -1147,9 +1136,8 @@ RL 910.100
 Sorveglianza del
 territorio
 (organismi nocivi)
-Margini statici
-RL 921.100
-della foresta
+Margini statici della RL 921.100
+foresta
 art. 4
 RL 921.110
 art. 5
@@ -1170,6 +1158,15 @@ art. 20
 (condizioni delle
 RL 921.110
 ubicazioni, funzioni art. 41
+forestali)
+
+X
+
+A
+
+X
+
+CH-132
 
 UPAAI
 
@@ -1328,36 +1325,22 @@ Cantone
 Cantone
 Comune
 
-forestali)
 Carte dei pericoli
-
-UCA
-UPIP
-UCA
-UPIP
-
-Catasto dei
-RL 701.500
+Catasto dei pericoli RL 701.500
 RL 921.100
-pericoli (Catasto
-degli eventi)
+(Catasto degli
+eventi)
 RL 921.110
-Bandite di
-UCP
-caccia (cantonali)
-Riserve
-UCP
-d’uccelli (cantonali
-)
+Bandite di caccia
+(cantonali)
+Riserve d’uccelli
+(cantonali)
 Zone di protezione
-UCP
 ittica
 Banca dati sul
-US
 radon
 Sicurezza
 RL 742.100
-UEn
 dell’approvvigiona art. 4
 mento elettrico:
 RL 742.110
@@ -1365,28 +1348,22 @@ comprensori di
 art. 5
 rete
 Itinerari cantonali
-Emma
-UGM
 dei trasporti
 speciali
 Dissodamenti e
-UPSP
 rimboschimento
 compensativo
 Parchi
-UNP
 d’importanza
 nazionale
 Inventario
 RL 445.100
-UBC
 cantonale dei beni art. 42
 culturali
 d’importanza
 regionale e locale
 Inventario
 RL 480.100
-UNP
 cantonale dei prati art. 11
 e pascoli secchi
 RL 480.110
@@ -1396,43 +1373,43 @@ nazionale,
 regionale e locale
 Spazio riservato
 RL 701.100
-[UCA]
-[UPL]
 alle acque
 art. 41
 RL
-701.110 art. 50
+701.110 art.
+50
 Pianificazione
-UCA
 delle
 rivitalizzazioni
 delle acque
 Pianificazione del
-UCA
 risanamento
 nell’ambito della
 forza idrica e
 relativi rapporti
 Impianti di
-UCA
 accumulazione
 sottoposti a
-vigilanza
-cantonale
+vigilanza cantonale
 Zone di tranquillità
-UCP
 per la selvaggina
 (compresa la rete
 di percorsi)
 Restrizioni di
 RL 831.100
-UGRAS
 utilizzo in caso di
 suoli contaminati
 Posizione e settori
-UGRAS
+contigui ai sensi
+dell'ordinanza sulla
+protezione contro
 
 10
+
+UCA
+UPIP
+UCA
+UPIP
 
 A
 
@@ -1442,11 +1419,15 @@ A
 
 CH-167
 
+UCP
+
 A
 
 X
 
 CH-168
+
+UCP
 
 A
 
@@ -1454,19 +1435,19 @@ X
 
 CH-172
 
+UCP
+
 A
 
 X
 
 CH-174
 
+US
+
 B
 
-Comuni
-
-X
-
-CH-182
+UEn
 
 A
 
@@ -1474,23 +1455,34 @@ X
 
 CH-183
 
+Emma
+UGM
+
 A
 
 X
 
 CH-184
 
+UPSP
+
 A
 
 CH-185
+
+UNP
 
 A
 
 CH-187
 
+UBC
+
 A
 
 CH-188
+
+UNP
 
 A
 
@@ -1504,15 +1496,19 @@ X
 
 CH-190
 
+UCA
+
 A
 
 X
 
 CH-191
 
+UCA
+
 A
 
-CH-192
+UCA
 
 A
 
@@ -1520,11 +1516,15 @@ X
 
 CH-194
 
+UCP
+
 A
 
 X
 
 CH-195
+
+USAS
 
 A
 
@@ -1532,7 +1532,20 @@ X
 
 CH-199
 
+USAS
+
 A
+
+[UCA]
+[UPL]
+
+Comuni
+
+X
+
+CH-182
+
+CH-192
 
 CH-210
 
@@ -1555,27 +1568,29 @@ Cantone
 Cantone
 Comune
 
-contigui ai sensi
-dell'ordinanza
-sulla protezione
-contro gli incidenti
+gli incidenti
 rilevanti
 (rilevamenti dei
 Cantoni)
 Infrastrutture
-USA
-A
-X
-CH-227
 agricole
 Misurazione
+ufficiale
+
+USA
+
+A
+
+X
+
+CH-227
+
 RL 216.300
 UCR
 X
 A
 X
 CH-228
-ufficiale
 art. 2 lett. b
 RL 216.310
 a La base giuridica federale come pure il servizio specialistico della Confederazione sono definiti nell’allegato 1 dell’ordinanza sulla
@@ -1587,7 +1602,6 @@ EMma
 SF
 SN
 SV
-UACER
 UBC
 UCA
 UCP
@@ -1595,7 +1609,6 @@ UCR
 UEn
 UGDA
 UGM
-UGRAS
 UMLS
 UNP
 UPAAI
@@ -1608,12 +1621,12 @@ URF
 URSI
 US
 USA
+USAS
 
 Ufficio dei servizi di manutenzione stradale
 Servizio fitosanitario
 Servizio navigazione
 Servizio viticoltura
-Ufficio dell’aria, del clima e delle energie rinnovabili
 Ufficio dei beni culturali
 Ufficio dei corsi d’acqua
 Ufficio della caccia e della pesca
@@ -1621,7 +1634,6 @@ Ufficio del catasto e dei riordini fondiari
 Ufficio dell’energia
 Ufficio della gestione dei dati agricoli
 Ufficio della gestione dei manufatti
-Ufficio della gestione dei rischi ambientali e del suolo
 Ufficio della mobilità lenta e del supporto
 Ufficio della natura e del paesaggio
 Ufficio della protezione delle acque e dell'approvvigionamento idrico
@@ -1634,6 +1646,7 @@ Uffici del registro fondiario
 Ufficio dei rifiuti e dei siti inquinati
 Ufficio di sanità
 Ufficio dello sviluppo agricolo
+Ufficio della sicurezzza, dell’aria e del suolo
 
 Allegato 226
 Catalogo dei geodati di base di diritto cantonale
@@ -1657,6 +1670,16 @@ art. 42
 
 UBC
 
+Decreti di
+protezione
+
+RL 480.100
+art. 14
+RL 480.110
+art. 15
+
+UNP
+
 Geodati di Catasto
 riferimento delle
 restrizioni
@@ -1674,10 +1697,16 @@ all’accesso
 Comune
 
 A
+X
+
+A
 
 TI-1
+X
 
-Allegato modificato dal R 6.11.2024; in vigore dall’8.11.2024 - BU 2024, 249; precedenti modifiche: BU
+TI-2
+
+Allegato modificato dal R 6.11.2024; in vigore dal 8.11.2024 - BU 2024, 249; precedenti modifiche: BU
 2019, 14; BU 2021, 290; BU 2023, 382.
 
 26
@@ -1697,45 +1726,7 @@ Cantone]
 
 Cantone
 
-Decreti di
-protezione
 Incendi di bosco
-
-RL 480.100
-art. 14
-RL 480.110
-art. 15
-RL 921.100
-art. 27
-RL 821.110
-art. 24, 27
-RL 770.100
-art. 3
-RL 921.100
-art. 24
-RL 921.110
-art. 46
-
-UNP
-
-RL 921.100
-art. 16
-RL 921.110
-art. 24, 25
-RL 921.100
-art. 13
-RL 921.110
-art. 31, 37
-RL 921.100
-art. 2
-RL 921.110
-art. 2
-RL 921.100
-art. 20
-RL 921.110
-art. 41
-RL 725.100
-art. 5a
 
 Geodati di Catasto
 riferimento delle
@@ -1753,13 +1744,16 @@ all’accesso
 
 Comune
 
-X
-
-A
-
-X
-
-TI-2
+RL 921.100
+art. 27
+RL 821.110
+art. 24, 27
+RL 770.100
+art. 3
+RL 921.100
+art. 24
+RL 921.110
+art. 46
 
 UPIP
 
@@ -1784,6 +1778,25 @@ UPSP
 A
 
 TI-6
+
+RL 921.100
+art. 16
+RL 921.110
+art. 24, 25
+RL 921.100
+art. 13
+RL 921.110
+art. 31, 37
+RL 921.100
+art. 2
+RL 921.110
+art. 2
+RL 921.100
+art. 20
+RL 921.110
+art. 41
+RL 725.100
+art. 5a
 
 UPSP
 
@@ -1850,6 +1863,11 @@ emergenti di
 importanza
 cantonale e
 locale
+Inventario
+comunale delle
+zone golenali di
+importanza
+locale
 
 RL 701.100
 art. 95
@@ -1903,6 +1921,19 @@ X
 
 TI-16
 
+RL 480.100
+art. 11
+RL 480.110
+art. 12
+
+[UNP]
+
+A
+
+X
+
+TI-17
+
 Infrastrutture
 antincendio
 Impianti a fune
@@ -1928,14 +1959,11 @@ cantonali
 
 12
 
+Comuni
+
 704.110
 Denominazione
 
-Inventario
-comunale delle
-zone golenali di
-importanza
-locale
 Inventario
 comunale delle
 torbiere alte e
@@ -1996,6 +2024,8 @@ Piani di
 utilizzazione
 cantonali
 [modello
+cantonale]c
+Piani regolatori
 
 Base
 giuridica
@@ -2022,21 +2052,6 @@ all’accesso
 Cantone
 
 Comune
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-TI-17
 
 RL 480.100
 art. 11
@@ -2191,15 +2206,32 @@ art. 63
 
 UPL
 
+X
+
 A
 
 X
 
 TI-28A
 
-Comuni
+RL 701.100
+art. 18
+RL 701.110
+art. 25
+
+[UPL]
 
 X
+
+A
+
+X
+
+TI-28B
+
+Comuni
+
+Comunib
 
 13
 
@@ -2213,6 +2245,47 @@ Servizio competente
 (RS 510.62 art. 8 cpv. 1)
 [servizio specialistico del
 Cantone]
+
+Cantone
+
+Bosco con
+RL 921.100
+funzione di svago art. 20
+RL 921.110
+art. 41
+Accertamento
+RL 921.100
+art. 4
+forestale
+RL 921.110
+art. 4, 5 e 6
+Catasto delle
+RL 833.120
+art. 4
+canalizzazioni
+private
+Aree pianificate
+RL 725.100
+art. 10
+dai progetti
+stradali cantonali RL 725.110
+art. 8 e 9
+Piani cantonali
+RL 701.100
+art. 55a
+con
+autorizzazione a RL 701.110
+art. 79a
+costruire
+Carte dei pericoli RL 701.500
+art. 4
+[modello
+cantonale]c
+RL 701.510
+art. 3, 4 e 5
+Settori di pesca
+RL 923.110
+art. 8
 
 Geodati di Catasto
 riferimento delle
@@ -2228,43 +2301,31 @@ Identificatore
 autorizzazione telecaricamento
 all’accesso
 
-Cantone
-
 Comune
 
-RL 701.100
-art. 18
-RL 701.110
-art. 25
-RL 921.100
-art. 20
-RL 921.110
-art. 41
-RL 921.100
-art. 4
-RL 921.110
-art. 4, 5 e 6
-RL 833.120
-art. 4
+UPSP
 
-[UPL]
+A
 
-Comunib
+X
 
-RL 725.100
-art. 10
-RL 725.110
-art. 8 e 9
-RL 701.100
-art. 55a
-RL 701.110
-art. 79a
-RL 701.500
-art. 4
-RL 701.510
-art. 3, 4 e 5
-RL 923.110
-art. 8
+TI-29
+
+UPSP
+
+A
+
+X
+
+TI-30
+
+[UPAAI]
+
+Comuni
+
+B
+
+TI-31
 
 UPL
 [DC]
@@ -2304,62 +2365,7 @@ X
 
 TI-35
 
-cantonale]c
-Piani regolatori
-
-Bosco con
-funzione
-di svago
-Accertamento
-forestale
-Catasto delle
-canalizzazioni
-private
-Aree pianificate
-dai progetti
-stradali cantonali
-Piani cantonali
-con
-autorizzazione a
-costruire
-Carte dei pericoli
-[modello
-cantonale]c
-Settori di pesca
-
-A
-
-X
-
-TI-28B
-
-UPSP
-
-A
-
-X
-
-TI-29
-
-UPSP
-
-A
-
-X
-
-TI-30
-
-[UPAAI]
-
-X
-
-Comuni
-
-B
-
 Aule nel bosco
-
-TI-31
 
 RL 921.110
 UPSP
