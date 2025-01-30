@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 75.03"
 title: "Règlement instituant une commission consultative en matière d'addictions"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235868/fr"
+version: "2025-01-31"
+source: "https://www.lexfind.ch/tolv/250429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31080"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 75.03: Règlement instituant une commission consultative en matière d'
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 31 janvier 2025
 
 Règlement instituant une
 commission consultative en
@@ -54,9 +54,9 @@ b) 7 représentants de l'Etat, soit :
 1° 1 représentant du département auquel est rattaché l’office de l’action, de l’insertion et de l’intégration
 sociales(12),
 2° 1 représentant de l'Hospice général,
-3° 1 représentant du département auquel est rattaché l’office cantonal de la santé(13),
+3° 1 représentant du département auquel est rattaché l’office cantonal de la santé (13),
 4° 1 représentant des Hôpitaux universitaires de Genève,
-5° 1 représentant du service de probation et d'insertion,
+5° 1 représentant du service de la réinsertion et du suivi pénal,(14)
 6° 1 représentant de la police,
 7° 1 représentant du département de l'instruction publique, de la formation et de la jeunesse (11);
 c) 1 représentant du pouvoir judiciaire;
@@ -84,7 +84,7 @@ Art. 5
 Méthodes de travail
 1 En règle générale, les problèmes ou dossiers dont est saisie la commission sont envoyés à une souscommission ou groupe de travail permanent ou ad hoc.
 2 A la fin des travaux, la sous-commission ou le groupe de travail présente ses résultats à la commission réunie
-en séance plénière, qui émet un préavis à la suite de ses délibérations.(6)
+en séance plénière, qui émet un préavis à la suite de ses délibérations. (6)
 3 Entre les réunions en séances plénières, le bureau est habilité à régler les affaires courantes et à prendre les
 mesures d'urgence qui peuvent s'avérer nécessaires. Elles sont soumises à l'approbation de la commission à
 sa première séance utile.(6)
@@ -130,6 +130,7 @@ Modifications :
 (3/1b 1°)
 13. n.t. : rectification selon 7C/1, B 2 05
 (3/1b 3°)
+14. n.t. : 3/1b 5°
 
 Date
 d'adoption
@@ -177,4 +178,7 @@ vigueur
 
 27.02.2024
 
+29.01.2025
+
+31.01.2025
 Source SILGENEVE PUBLIC, 2
