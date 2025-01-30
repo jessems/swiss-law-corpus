@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.15"
 title: "Règlement de l'établissement de Curabilis"
 lang: "fr"
-version: "2022-03-30"
-source: "https://www.lexfind.ch/tolv/218526/fr"
+version: "2025-01-31"
+source: "https://www.lexfind.ch/tolv/250431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31950"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 mars 2022
+Dernières modifications au 31 janvier 2025
 
 Règlement de l'établissement de
 Curabilis
@@ -91,7 +91,7 @@ Organisation
 1 Pour atteindre les objectifs fixés par l'exécution de la sanction pénale, Curabilis dispose de personnel
 pénitentiaire, composé du directeur de l'établissement et de son suppléant, ainsi que des agents de détention.
 Il dispose également de personnel administratif, au sens de l'article 2, alinéas 2 et 3, de la loi sur l'organisation
-des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016.(3)
+des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016. (3)
 2 Curabilis bénéficie également de personnel médical, soignant, sociothérapeutique, social et administratif
 externe.
 3 La gestion pénitentiaire, dont font partie les aspects sécuritaires et le plan d'exécution de la sanction pénale,
@@ -162,7 +162,7 @@ Art. 11
 Autorité de placement et conditions d'admission
 1 Les autorités de placement sont désignées par les cantons auxquels incombe l'exécution du jugement ou de
 la décision.
-2 Le service de l'application des peines et mesures est l'autorité de placement du canton de Genève.
+2 Le service de la réinsertion et du suivi pénal est l'autorité de placement du canton de Genève. (5)
 3 Dans la mesure des places disponibles et sur proposition de l'autorité de placement, le directeur de Curabilis
 décide des admissions.(3) Il peut notamment s'appuyer sur l'appréciation interdisciplinaire des professionnels de
 l'établissement.
@@ -291,7 +291,7 @@ Autorités de placement et conditions particulières d'admission
 1 L’admission à l’unité de sociothérapie se fait sur la base d'une demande de la personne détenue.
 2 Les autorités de placement sont désignées par les cantons auxquels incombe l'exécution du jugement ou de
 la décision.
-3 Le service de l'application des peines et mesures est l'autorité de placement du canton de Genève.
+3 Le service de la réinsertion et du suivi pénal est l'autorité de placement du canton de Genève.(5)
 4 Le directeur de Curabilis décide des admissions. Il peut notamment s'appuyer sur l'appréciation
 interdisciplinaire des professionnels de l'établissement.
 5 L'admission et le maintien du placement sont subordonnés à l’adhésion de la personne détenue au
@@ -344,8 +344,8 @@ rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 2 Le médecin responsable désigné par les Hôpitaux universitaires de Genève répond des décisions de nature
 
 médicale et des soins dispensés dans les différentes unités.
-3 Pour le canton de Genève, le directeur du service de l’application des peines et mesures est l'autorité de
-décision ordinaire en matière d'exécution des peines et des mesures.
+3 Pour le canton de Genève, le directeur du service de la réinsertion et du suivi pénal est l'autorité de décision
+ordinaire en matière d'exécution des peines et des mesures.(5)
 4 Pour les autres cantons, les autorités de placement respectives informent le directeur de Curabilis au sujet
 des autorités compétentes pour l'exécution des peines et des mesures.
 5 Les compétences de la commission visée aux articles 62d, alinéa 2, 75a et 90, alinéa 4bis, du code pénal
@@ -638,13 +638,13 @@ Art. 65(3)
 Art. 66
 Contrôles et fouilles
 1 Le directeur de Curabilis peut en tout temps faire fouiller la personne détenue (fouille corporelle superficielle),
-ses effets personnels et sa cellule ou sa chambre, ainsi qu'ordonner une inspection des locaux. (2)
+ses effets personnels et sa cellule ou sa chambre, ainsi qu'ordonner une inspection des locaux.(2)
 2 Les fouilles corporelles superficielles sont effectuées par un membre du personnel pénitentiaire du même
 sexe que la personne fouillée, dans une pièce séparée, en l’absence d’autres personnes, à moins que la
 sécurité ne l'exige.(3)
 3 Le directeur de Curabilis, son suppléant et les membres du personnel pénitentiaire désignés à cet effet par
 une directive ou une procédure interne sont compétents pour ordonner à la personne détenue de se soumettre
-à des examens d'urine et à des tests éthylométriques, ainsi que pour effectuer ces mesures. (3)
+à des examens d'urine et à des tests éthylométriques, ainsi que pour effectuer ces mesures.(3)
 4 Ces mesures de contrôle peuvent être effectuées en cas de soupçon de consommation de produits stupéfiants
 ou d'alcool.(3)
 5 Elles peuvent également être effectuées en application du plan d’exécution de la sanction ou à la demande
@@ -652,10 +652,10 @@ de l’autorité de placement.(3)
 6 Des prises de sang ou des tests de salive peuvent être effectués par du personnel médical externe à
 l’établissement, à la demande du directeur de Curabilis, de son suppléant ou des membres du personnel
 pénitentiaire désignés à cet effet par une directive ou une procédure interne. Ces mesures de contrôle peuvent
-être effectuées dans les cas prévus aux alinéas 4 et 5. (3)
+être effectuées dans les cas prévus aux alinéas 4 et 5.(3)
 7 Dans le cadre de la législation applicable, le directeur de Curabilis peut contraindre une personne détenue à
 se soumettre à un contrôle médical, dans l'intérêt de celle-ci, des autres personnes détenues et du personnel.
-Ces contrôles sont effectués par un médecin expert externe aux Hôpitaux universitaires de Genève.(3)
+Ces contrôles sont effectués par un médecin expert externe aux Hôpitaux universitaires de Genève. (3)
 8 La personne détenue soupçonnée de dissimuler des objets interdits dans son corps peut être soumise à un
 examen corporel par un médecin (fouille corporelle intime). Ces contrôles sont effectués par un médecin expert
 externe aux Hôpitaux universitaires de Genève.(3)
@@ -725,7 +725,7 @@ motifs ou en opportunité.
 trouvent dans les unités, à l’exception de l'unité hospitalière de psychiatrie pénitentiaire.
 Art. 71
 Compétence
-1 Le directeur de Curabilis et son suppléant en son absence sont compétents pour prononcer les sanctions. (2)
+1 Le directeur de Curabilis et son suppléant en son absence sont compétents pour prononcer les sanctions.(2)
 2 Le directeur de Curabilis peut déléguer la compétence de prononcer les sanctions prévues à l'article 70, alinéa
 4, à d'autres membres du personnel gradé de l’établissement. Les modalités de la délégation sont prévues dans
 une directive interne. Le placement d'une personne détenue en cellule forte pour une durée supérieure à 5 jours
@@ -814,7 +814,7 @@ Source SILGENEVE PUBLIC, 12
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 2 Les directives du directeur de Curabilis sont adoptées conformément aux modalités de validation et d’émission
 
-fixées par la direction générale de l’office cantonal de la détention. (3)
+fixées par la direction générale de l’office cantonal de la détention.(3)
 3 Les directives de l'office cantonal de la détention sont communiquées aux Hôpitaux universitaires de Genève
 et réciproquement.
 Art. 77
@@ -829,6 +829,8 @@ b) le règlement du centre de sociothérapie « La Pâquerette », du 27 juillet
 Art. 79
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 80(1)
+
 Dispositions transitoires – Affectation temporaire d’une unité de mesures sous forme
 d’exécution de peine
 1 L'établissement de Curabilis peut accueillir dans l'une de ses unités de mesures des personnes détenues de
@@ -838,7 +840,7 @@ exécution anticipée de peine.
 forme originelle au sens de l'article 9 au plus tard le 31 mars 2016.
 Autorités de placement et condition d'admission
 3 Les autorités de placement sont désignées par les cantons auxquels incombe l'exécution du jugement.
-4 Le service de l’application des peines et mesures est l'autorité de placement du canton de Genève.
+4 Le service de la réinsertion et du suivi pénal est l'autorité de placement du canton de Genève. (5)
 5 Le directeur de Curabilis décide des admissions.
 Ordre de mise en détention
 6 La personne placée dans l'établissement de Curabilis doit faire l'objet d'un ordre de mise en détention pénale
@@ -858,7 +860,6 @@ de peine, sous réserve des dispositions spécifiques aux personnes détenues so
 qu'aux personnes détenues à l’unité hospitalière de psychiatrie pénitentiaire et à l'unité de sociothérapie.
 Droit concordataire
 11 Le droit concordataire est réservé.
-Art. 80(1)
 
 RSG
 
@@ -900,9 +901,12 @@ n.t. : 3/1, 4, 6, 8, 11/3 phr. 1, 35 phr. 1,
 74/1, 74/2, 76/2;
 a. : 3/3 (d. : 3/4 >> 3/3), 65
 4. n. : 56/4; n.t. : 56/2, 56/3
+5. n.t. : 11/2, 25/3, 30/3, 80/4
 
 23.03.2022
+29.01.2025
 
 30.03.2022
+31.01.2025
 
 Source SILGENEVE PUBLIC, 14
