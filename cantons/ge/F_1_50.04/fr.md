@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2022-03-30"
-source: "https://www.lexfind.ch/tolv/239359/fr"
+version: "2025-01-31"
+source: "https://www.lexfind.ch/tolv/250427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 mars 2022
+Dernières modifications au 31 janvier 2025
 
 Règlement sur le régime intérieur
 de la prison et le statut des
@@ -31,7 +31,6 @@ vu les articles 18, alinéa 1, 212, alinéa 3, 214, alinéa 1, 220 à 236, 439 e
 suisse, du 5 octobre 2007;
 vu les articles 5, alinéa 2, lettre i, 6 alinéa 1, lettre f, et 29 de la loi d’application du code pénal suisse et d’autres
 lois fédérales en matière pénale, du 27 août 2009;(12)
-vu les articles 2 à 4 du règlement sur le service de probation et d’insertion, du 7 janvier 2009,
 arrête :
 
 Titre I
@@ -81,7 +80,7 @@ Art. 6
 Personnes étrangères à l’établissement
 1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès de la prison est interdit
 aux personnes qui lui sont étrangères. Le directeur général de l'office cantonal de la détention ou le directeur
-de la prison peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter l'établissement.(8)
+de la prison peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter l'établissement. (8)
 2 Les visites ont lieu sous la conduite d’un membre du personnel pénitentiaire désigné par le directeur. (12) Aucun
 contact avec les détenus n’est permis.
 Art. 7
@@ -92,8 +91,8 @@ leur identité.
 quant au comportement à l’égard des détenus, et aux ordres de la direction.
 Art. 8
 Secret de fonction et secret professionnel
-1 Les aumôniers et leurs auxiliaires, les membres du service social, du service médical et le personnel de la
-bibliothèque respectent la règle énoncée à l’article 7, alinéa 2.(1)
+1 Les aumôniers et leurs auxiliaires, les membres du service de la réinsertion et du suivi pénal, du service
+médical et le personnel de la bibliothèque respectent la règle énoncée à l’article 7, alinéa 2.(15)
 2 Ils sont tenus au secret.
 Art. 9
 Horaires
@@ -102,11 +101,11 @@ exercices physiques sont fixés par la direction.
 Art. 10(12) Publicité des règles applicables
 Un exemplaire du présent règlement est affiché dans chaque secteur de la prison et remis à chaque personne
 détenue lors de son arrivée, dans une langue qu'elle comprend.
-Art. 10A(12) Rapport quotidien
+Art. 10A(15) Rapport quotidien
 Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département chargé
 de la sécurité (ci-après : département), au directeur général de l'office cantonal de la détention, au directeur du
-service de l'application des peines et mesures, au commandant de la police, au directeur général de l'office
-cantonal de la population et des migrations et au Ministère public.
+service de la réinsertion et du suivi pénal, au commandant de la police, au directeur général de l'office cantonal
+de la population et des migrations et au Ministère public.
 
 Titre II
 
@@ -218,11 +217,11 @@ Chapitre V
 
 Assistance sociale
 
-Art. 27(3) Service social et éducatif
-Le service social et éducatif de la prison est assuré par le service de probation et d'insertion.
-Art. 28(3) Aide et entretien
-1 Le détenu peut solliciter l'aide du service socio-éducatif.
-2 Il peut s'entretenir avec un membre du service socio-éducatif, librement et sans témoin.
+Art. 27(15) Service social et éducatif
+Le service social et éducatif de la prison est assuré par le service de la réinsertion et du suivi pénal.
+Art. 28(15) Aide et entretien
+1 Le détenu peut solliciter l'aide du service de la réinsertion et du suivi pénal.
+2 Il peut s'entretenir avec l'un de ses membres, librement et sans témoin.
 
 Chapitre VI
 
@@ -230,7 +229,7 @@ Service médical
 
 Art. 29
 Fonctionnement et responsabilité du service médical
-1 Le service médical est assuré par la division de médecine pénitentiaire. (3)
+1 Le service médical est assuré par la division de médecine pénitentiaire.(3)
 2 Il prodigue des soins en permanence.
 Art. 30
 Contrôle médical et hospitalisation
@@ -238,14 +237,14 @@ Contrôle médical et hospitalisation
 a) à sa demande;
 b) lorsque son état de santé est susceptible de présenter un danger pour lui-même ou pour autrui.
 2 En cas d’urgence ou de nécessité, le détenu peut être transféré au quartier cellulaire des Hôpitaux
-universitaires de Genève ou à l’unité hospitalière de psychiatrie pénitentiaire.(10)
+universitaires de Genève ou à l’unité hospitalière de psychiatrie pénitentiaire. (10)
 
 Chapitre VII
 
 Formation et loisirs
 
 Art. 31(3) Formation
-1 La formation des personnes détenues à la prison est assurée par le service de probation et d'insertion.
+1 La formation des personnes détenues à la prison est assurée par le service de la réinsertion et du suivi pénal. (15)
 2 Un enseignant est à la disposition des détenus et examine avec eux leurs demandes.
 Art. 32
 Bibliothèque
@@ -272,7 +271,7 @@ Avocats
 Art. 36
 Entretiens et visites
 1 Les avocats et les avocats-stagiaires inscrits au tableau officiel dressé par la commission du barreau sont
-autorisés à conférer librement et sans témoin avec les détenus pour lesquels ils sont constitués.(7)
+autorisés à conférer librement et sans témoin avec les détenus pour lesquels ils sont constitués. (7)
 2 Ils peuvent rendre visite à leurs clients du lundi au vendredi.
 
 Chapitre IX
@@ -290,13 +289,13 @@ maximum.(12)
 3 Sous réserve des représentants ou membres d'une autorité ou d'une entité de contrôle, ainsi que des
 aumôniers agréés, figurant dans une directive interne de la prison, les visiteurs doivent être munis d’une
 autorisation délivrée par l’autorité dont ils dépendent, soit, selon les cas, le Ministère public, le Tribunal des
-mineurs, le service de l’application des peines et mesures, l’autorité fédérale ou le directeur. (13)
+mineurs, le service de la réinsertion et du suivi pénal, l’autorité fédérale ou le directeur.(15)
 4 Dans les cas urgents ou exceptionnels, la direction peut autoriser des visites en dehors des jours et heures
 fixés, ainsi que des visites supplémentaires.
 Art. 38
 Parloirs
 Les visites ont lieu aux parloirs et sont interdites en tout autre endroit. Pendant leur durée, elles sont contrôlées
-par un membre du personnel pénitentiaire qui ne doit en aucun cas s’absenter.(12) Les autorisations sont
+par un membre du personnel pénitentiaire qui ne doit en aucun cas s’absenter. (12) Les autorisations sont
 conservées aux archives.
 Art. 39
 Visites interdites
@@ -312,7 +311,7 @@ détenus qui en font la demande.
 être contrôlé par le directeur de la prison. Le courrier partant doit être remis ouvert. Demeure réservé le droit
 du détenu de correspondre librement avec son avocat de même que de s'adresser au directeur de la prison, au
 directeur général de l'office cantonal de la détention, au service médical, au magistrat dont il dépend, au conseil
-supérieur de la magistrature, au département ou à la commission des visiteurs officiels du Grand Conseil. (8)
+supérieur de la magistrature, au département ou à la commission des visiteurs officiels du Grand Conseil.(8)
 4 Les lettres contenant des appréciations ou des indications inconvenantes sur l’établissement et le personnel
 ne sont ni expédiées, ni délivrées.
 5 En principe, la correspondance entre personnes détenues à Champ-Dollon n’est pas autorisée.
@@ -485,7 +484,7 @@ rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut d
 Art. 57
 Appel d’urgence
 1 En cas d’urgence, le détenu peut, de jour ou de nuit, appeler les membres du personnel pénitentiaire préposés
-à la surveillance, en utilisant l’appel électrique placé dans chaque cellule. (12)
+à la surveillance, en utilisant l’appel électrique placé dans chaque cellule.(12)
 2 Tout abus est sanctionné.
 Art. 58
 Requêtes
@@ -528,13 +527,13 @@ Grâce et libération conditionnelle
 
 Art. 61
 Recours en grâce
-1 Si le condamné veut recourir en grâce, il en informe la direction ou le service de l’application des peines et
-mesures qui lui donne tous les renseignements utiles.
+1 Si le condamné veut recourir en grâce, il en informe la direction ou le service de la réinsertion et du suivi pénal,
+qui lui donne tous les renseignements utiles.(15)
 2 Le directeur transmet sans retard le recours en grâce au président du Grand Conseil.
 Art. 62
 Libération conditionnelle
-1 Si le condamné veut solliciter sa libération conditionnelle, il en informe le service de l’application des peines
-et mesures.
+1 Si le condamné veut solliciter sa libération conditionnelle, il en informe le service de la réinsertion et du suivi
+pénal.(15)
 2 Le département veille à ce que tout condamné qui remplit les conditions légales présente sa demande à la
 commission compétente. A cet effet, un fonctionnaire du département s’entretient avec chaque condamné et
 prépare le dossier nécessaire à l’examen du cas.
@@ -589,6 +588,9 @@ n.t. : 3°cons., 2, 3, 4, 6/2 phr. 1, 10, 11,
 a. : 17, 63
 13. n.t. : 1/4, 37/3; a. : 25/2
 14. n. : 41A
+15. n.t. : 8/1, 10A, 27, 28, 31/1, 37/3, 61/1,
+62/1
+a. : 4°cons.
 
 Date
 d'adoption
@@ -638,8 +640,10 @@ vigueur
 
 13.12.2017
 23.03.2022
+29.01.2025
 
 01.01.2018
 30.03.2022
+31.01.2025
 
 Source SILGENEVE PUBLIC, 9
