@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Federal Act of 30 September 2016 on Compulsory Social Measures and Placements prior to 1981 (CSMPA)"
 short: "CSMPA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2017-145-20230901-en-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20250201/en/xml/fedlex-data-admin-ch-eli-cc-2017-145-20250201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Compulsory Social Measures and Placements <br>prior to 1981
 
 (CSMPA)
 
-of 30 September 2016 (Status as of 1 September 2023)
+of 30 September 2016 (Status as of 1 February 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -88,10 +88,15 @@ The following also applies to the solidarity contribution:
 - a. The contribution is treated under tax law as a satisfaction payment under Article 24 letter g of the Federal Act of 14 December 1990[^3] on Direct Federal Taxation and under Article 7 paragraph 4 letter i of the Federal Act of 14 December 1990[^4] on the Harmonisation of Direct Taxation at Cantonal and Communal Levels.
 - b. It is treated under debt enforcement law as a satisfaction payment under Article 92 paragraph 1 number 9 of the Federal Act of 11 April 1889[^5] on Debt Enforcement and Bankruptcy.
 - c.[^6] It does not lead to a reduction in social assistance benefits, in benefits under the Federal Act of 6 October 2006[^7] on Benefits supplementary to the Old Age, Survivors and Invalidity Insurance (SBA), or to benefits under the Federal Act of 19 June 2020[^8] on Bridging Payments for Older Unemployed Persons.
+- d.[^9] If the victim is subject to a deputyship or another adult protection measure, the victim’s representative must ensure that the victim is, as far as possible, free to decide how the solidarity contribution is spent.
+
+<sup>7</sup> The principles set out in paragraph 6 also apply to solidarity contributions from cantons and communes that are paid to victims as defined in Article 2 letter d and that fulfil the purpose of this Act. They apply up to an amount of 25,000 Swiss francs.[^10]
+
+<sup>8</sup> If the solidarity contribution paid to a victim becomes part of his or her estate on death, paragraphs 6 and 7 no longer apply.[^11]
 
 ###### Art. 5 Applications
 
-<sup>1</sup> Applications to be granted the solidarity contributions must be submitted to the competent authority.[^9]
+<sup>1</sup> Applications to be granted the solidarity contributions must be submitted to the competent authority.[^12]
 
 <sup>2</sup> Applicants must provide credible evidence that they are victims as defined in this Act. For this purpose, they shall enclose files and other documents or information with their application that provide other suitable proof of their victim status.
 
@@ -99,13 +104,13 @@ The following also applies to the solidarity contribution:
 
 <sup>1</sup> The competent authority shall examine the applications and decide whether to grant the solidarity contributions.
 
-<sup>2</sup> It may process sensitive personal data under Article 3 letter c of the Data Protection Act of 25 September 2020[^10] to the extent required to fulfil its task.[^11]
+<sup>2</sup> It may process sensitive personal data under Article 3 letter c of the Data Protection Act of 25 September 2020[^13] to the extent required to fulfil its task.[^14]
 
 <sup>3</sup> It shall consult the advisory committee (Art. 18 para. 2) before making its decision.
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> ...[^15]
 
-###### Art. 7[^13] Amount and payment
+###### Art. 7[^16] Amount and payment
 
 <sup>1</sup> The solidarity contribution amounts to 25,000 Swiss francs for each victim.
 
@@ -117,7 +122,7 @@ The following also applies to the solidarity contribution:
 
 <sup>2</sup> The general provisions on the administration of federal justice also apply.
 
-###### Art. 9 Financing[^14]
+###### Art. 9 Financing[^17]
 
 <sup>1</sup>
 
@@ -127,14 +132,14 @@ The solidarity contributions shall be financed by:
 - b. voluntary donations from the cantons;
 - c. other voluntary donations.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> ...[^18]
 
 <sup>3</sup>
 
 The following applies to donations under paragraph 1 letters b and c:
 
 - a. They are entered as revenue in the state financial statements.
-- b. They are earmarked in terms of Article 53 of the Financial Budget Act of 7 October 2005[^16].
+- b. They are earmarked in terms of Article 53 of the Financial Budget Act of 7 October 2005[^19].
 
 # Section 3 Archiving and Inspection of Files
 
@@ -182,7 +187,7 @@ While the protective period applies, access to the files shall be granted only i
 
 ###### Art. 14
 
-<sup>1</sup> The cantons shall operate contact points for the persons affected. These shall provide counselling to the persons affected and their family members and provide persons recognised by the competent authority as victims with emergency aid and long-term help in terms of Article 2 letters a and b Victim Support Act of 23 March 2007[^17] (Victim Support Act).
+<sup>1</sup> The cantons shall operate contact points for the persons affected. These shall provide counselling to the persons affected and their family members and provide persons recognised by the competent authority as victims with emergency aid and long-term help in terms of Article 2 letters a and b Victim Support Act of 23 March 2007[^20] (Victim Support Act).
 
 <sup>2</sup> The contact points shall assist the persons affected in preparing and submitting their applications for the solidarity contributions.
 
@@ -236,7 +241,7 @@ The competent authority may take further measures in the interests of the person
 The Federal Council shall issue the implementing provisions. In doing so, it shall in particular regulate the details of:
 
 - a. the procedure for applying for a solidarity contribution (Art. 5);
-- b.[^18] ...
+- b.[^21] ...
 - c. the financing and implementation of additional measures under Article 17.
 
 # Section 8 Final Provisions
@@ -247,33 +252,41 @@ Claims that have a direct legal basis in a compulsory social measure or placemen
 
 ###### Art. 21 Repeal and amendment of other legislation
 
-<sup>1</sup> The Federal Act of 21 March 2014[^19] on the Rehabilitation of Persons subject to Administrative Detention is repealed.
+<sup>1</sup> The Federal Act of 21 March 2014[^22] on the Rehabilitation of Persons subject to Administrative Detention is repealed.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^23]
 
-###### Art. 21a[^21] Transitional Provisions to the Amendment of 20 December 2019
+###### Art. 21a[^24] Transitional Provisions to the Amendment of 20 December 2019
 
 <sup>1</sup> Article 4 paragraph 6 letter c as in the Amendment of 20 December 2019 also applies to solidarity contributions that are paid out before this Amendment comes into force.
 
-<sup>2</sup> In derogation from Article 53 paragraph 2 of the Federal Act of 6 October 2000[^22] on General Aspects of Social Security Law (GSSLA), decisions on annual supplementary benefits in which a solidarity contribution has been taken into account in the calculation of income in accordance with Article 11 SBA[^23] shall be reconsidered at the request of the insured person if this change results in a higher amount of the annual supplementary benefit.
+<sup>2</sup> In derogation from Article 53 paragraph 2 of the Federal Act of 6 October 2000[^25] on General Aspects of Social Security Law (GSSLA), decisions on annual supplementary benefits in which a solidarity contribution has been taken into account in the calculation of income in accordance with Article 11 SBA[^26] shall be reconsidered at the request of the insured person if this change results in a higher amount of the annual supplementary benefit.
 
 <sup>3</sup> In derogation from Article 24 GSSLA, the right to subsequent payment of supplementary benefits is not lost as a result of this amendment.
 
-###### Art. 21b[^24] Transitional Provision to the Amendment of 19 June 2020
+###### Art. 21b[^27] Transitional Provision to the Amendment of 19 June 2020
 
-Applications submitted to the competent authority between 1 April 2018 and the date on which the Amendment of 19 June 2020 comes into force shall be deemed to have been submitted on the date that this Amendment comes into force. This also applies to applications submitted in the same period that were not considered because the requirements for reinstating the time limit in accordance with Article 24 of the Administrative Procedure Act of 20 December 1968[^25] were not met.
+Applications submitted to the competent authority between 1 April 2018 and the date on which the Amendment of 19 June 2020 comes into force shall be deemed to have been submitted on the date that this Amendment comes into force. This also applies to applications submitted in the same period that were not considered because the requirements for reinstating the time limit in accordance with Article 24 of the Administrative Procedure Act of 20 December 1968[^28] were not met.
+
+###### Art. 21c[^29] Transitional Provision to the Amendment of 27 September 2024
+
+Where the provisions affect the taxes, supplementary benefits and transition benefits for older unemployed persons and social assistance, Article 4 paragraphs 7 and 8 also apply to solidarity contributions paid out by cantons and communes before the Amendment of 27 September 2024 comes into force. The following applies to these solidarity contributions:
+
+- a. The tax assessments are revised ex officio.
+- b. Article 21*a* applies *mutatis mutandis* to rulings on annual supplementary benefits and ruling on transition benefits for older unemployed persons.
+- c. Rulings on social assistance shall be reassessed at the victim’s request.
 
 ###### Art. 22 Referendum and commencement
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> It shall be published in the Official Federal Gazette as soon as the popular initiative «Reparation for contract children and victims of compulsory social measures (Reparation Initiative)» has been withdrawn[^26] or rejected.
+<sup>2</sup> It shall be published in the Official Federal Gazette as soon as the popular initiative «Reparation for contract children and victims of compulsory social measures (Reparation Initiative)» has been withdrawn[^30] or rejected.
 
 <sup>3</sup> If it is established ten days after expiry of the deadline for requesting a referendum that no referendum against the Act has been successfully requested, this Act shall come into force on the first day of the third month following the expiry of the deadline for requesting a referendum.
 
 <sup>4</sup> If a referendum is successfully requested and the Act is accepted in the referendum, this Act shall come into force on the first day following validation of the referendum result.
 
-Commencement date: 1 April 2017[^27]
+Commencement date: 1 April 2017[^31]
 
 [^1]: SR 101
 [^2]: BBl 2016 101
@@ -283,22 +296,26 @@ Commencement date: 1 April 2017[^27]
 [^6]: Amended by Annex No 1 of the FA of 19 June 2020 on Bridging Payments for Older Unemployed Persons, in force since 1 July 2021 (AS 2021 373; BBl 2019 8251).
 [^7]: SR 831.30
 [^8]: SR 837.2
-[^9]: Amended by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^10]: SR 235.1
-[^11]: Amended by Annex 1 No II 17 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^12]: Repealed by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), with effect from 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^13]: Amended by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^14]: Amended by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^9]: Inserted by No I of the FA of 27 Sept. 2024 (Processing of Cantonal and Communal Solidarity Contributions), in force since 1 Feb. 2025 (AS 2025 51; BBl 2024 953, 1132).
+[^10]: Inserted by No I of the FA of 27 Sept. 2024 (Processing of Cantonal and Communal Solidarity Contributions), in force since 1 Feb. 2025 (AS 2025 51; BBl 2024 953, 1132).
+[^11]: Inserted by No I of the FA of 27 Sept. 2024 (Processing of Cantonal and Communal Solidarity Contributions), in force since 1 Feb. 2025 (AS 2025 51; BBl 2024 953, 1132).
+[^12]: Amended by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^13]: SR 235.1
+[^14]: Amended by Annex 1 No II 17 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^15]: Repealed by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), with effect from 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^16]: SR 611.0
-[^17]: SR 312.5
+[^16]: Amended by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^17]: Amended by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
 [^18]: Repealed by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), with effect from 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^19]: [AS 2014 2293]
-[^20]: The amendment may be consulted under AS 2017 753.
-[^21]: Inserted by No I of the FA of 20 Dec. 2019 (Guarantee of Supplementary Benefits to Victims), in force since 1 May 2020 (AS 2020 1267; BBl 2019 8081 8203).
-[^22]: SR 830.1
-[^23]: SR 831.30
-[^24]: Inserted by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^25]: SR 172.021
-[^26]: BBl 2016 7924, 2017 773
-[^27]: See Art. 22 para. 3
+[^19]: SR 611.0
+[^20]: SR 312.5
+[^21]: Repealed by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), with effect from 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^22]: [AS 2014 2293]
+[^23]: The amendment may be consulted under AS 2017 753.
+[^24]: Inserted by No I of the FA of 20 Dec. 2019 (Guarantee of Supplementary Benefits to Victims), in force since 1 May 2020 (AS 2020 1267; BBl 2019 8081 8203).
+[^25]: SR 830.1
+[^26]: SR 831.30
+[^27]: Inserted by No I of the FA of 19 June 2020 (Abolition of the Deadline for Submitting Applications for Solidarity Contributions), in force since 1 Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^28]: SR 172.021
+[^29]: Inserted by No I of the FA of 27 Sept. 2024 (Processing of Cantonal and Communal Solidarity Contributions), in force since 1 Feb. 2025 (AS 2025 51; BBl 2024 953, 1132).
+[^30]: BBl 2016 7924, 2017 773
+[^31]: See Art. 22 para. 3

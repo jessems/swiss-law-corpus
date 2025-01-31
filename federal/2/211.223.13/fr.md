@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Loi fédérale du 30 septembre 2016 sur les mesures de coercition à des fins d'assistance et les placements extrafamiliaux antérieurs à 1981 (LMCFA)"
 short: "LMCFA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-145-20230901-fr-xml-4.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-145-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les mesures de coercition à des fins d’assistance et le
 
 (LMCFA)
 
-du 30 septembre 2016 (État le 1<sup>er</sup> septembre 2023)
+du 30 septembre 2016 (État le 1<sup>er</sup> février 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -77,19 +77,24 @@ La Confédération reconnaît que les victimes ont subi une injustice qui a eu d
 
 <sup>4</sup> Toutes les victimes obtiennent le même montant. Les contributions versées sur une base volontaire à titre d’aide immédiate aux victimes se trouvant dans une situation financière précaire ne sont pas déduites de la contribution de solidarité.
 
-<sup>5</sup> Le droit à la contribution de solidarité est individuel; il ne peut être ni légué ni cédé. Lorsqu’une victime meurt après avoir déposé sa demande, le montant tombe dans la masse successorale.
+<sup>5</sup> Le droit à la contribution de solidarité est personnel; il ne peut être ni légué ni cédé.[^3] Lorsqu’une victime meurt après avoir déposé sa demande, le montant tombe dans la masse successorale.
 
 <sup>6</sup>
 
 Au surplus, sont applicables les règles suivantes:
 
-- a. en droit fiscal, la contribution de solidarité est assimilée aux versements à titre de réparation du tort moral au sens de l’art. 24, let. g, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^3] et de l’art. 7, al. 4, let. i, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^4];
-- b. en droit de la poursuite, elle est assimilée aux indemnités versées à titre de réparation morale au sens de l’art. 92, al. 1, ch. 9, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^5];
-- c.[^6] elle n’entraîne aucune réduction des prestations de l’aide sociale, des prestations au sens de la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)[^7] ni des prestations au sens de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^8].
+- a. en droit fiscal, la contribution de solidarité est assimilée aux versements à titre de réparation du tort moral au sens de l’art. 24, let. g, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^4] et de l’art. 7, al. 4, let. i, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^5];
+- b. en droit de la poursuite, elle est assimilée aux indemnités versées à titre de réparation morale au sens de l’art. 92, al. 1, ch. 9, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^6];
+- c.[^7] elle n’entraîne aucune réduction des prestations de l’aide sociale, des prestations au sens de la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)[^8] ni des prestations au sens de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^9];
+- d.[^10] si la victime fait l’objet d’une curatelle ou d’une autre mesure de protection de l’adulte, la personne chargée de la représenter veille à ce que la contribution de solidarité soit le plus possible à sa libre disposition.
+
+<sup>7</sup> Les principes fixés à l’al. 6 s’appliquent également aux contributions de solidarité cantonales et communales accordées à des victimes au sens de l’art. 2, let. d, si elles correspondent au but de la loi. Ils s’appliquent jusqu’à un montant de 25 000 francs.[^11]
+
+<sup>8</sup> Si la contribution de solidarité d’une victime tombe dans la masse successorale suite à son décès, les al. 6 et 7 ne s’appliquent pas.[^12]
 
 ###### Art. 5 Demandes
 
-<sup>1</sup> Les demandes d’octroi d’une contribution de solidarité doivent être déposées auprès de l’autorité compétente.[^9]
+<sup>1</sup> Les demandes d’octroi d’une contribution de solidarité doivent être déposées auprès de l’autorité compétente.[^13]
 
 <sup>2</sup> Le demandeur doit rendre vraisemblable qu’il est une victime au sens de la présente loi. Il joint à sa demande les dossiers et autres documents de nature à démontrer sa qualité de victime.
 
@@ -97,13 +102,13 @@ Au surplus, sont applicables les règles suivantes:
 
 <sup>1</sup> L’autorité compétente examine les demandes et décide de l’octroi de la contribution de solidarité.
 
-<sup>2</sup> Elle peut traiter des données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^10] si cela est nécessaire à l’exécution de ses tâches.[^11]
+<sup>2</sup> Elle peut traiter des données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^14] si cela est nécessaire à l’exécution de ses tâches.[^15]
 
 <sup>3</sup> Elle demande l’avis de la commission consultative (art. 18, al. 2) avant de prendre sa décision.
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> …[^16]
 
-###### Art. 7[^13] Montant et versement
+###### Art. 7[^17] Montant et versement
 
 <sup>1</sup> Le montant de la contribution de solidarité est de 25 000 francs par victime.
 
@@ -115,7 +120,7 @@ Au surplus, sont applicables les règles suivantes:
 
 <sup>2</sup> Au surplus, les dispositions générales de la procédure fédérale sont applicables.
 
-###### Art. 9 Financement[^14]
+###### Art. 9 Financement[^18]
 
 <sup>1</sup>
 
@@ -125,14 +130,14 @@ Les contributions de solidarité sont financées par:
 - b. des contributions volontaires des cantons;
 - c. des contributions volontaires provenant d’autres sources.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> …[^19]
 
 <sup>3</sup>
 
 Les apports au sens de l’al. 1, let. b et c, sont réglés comme suit:
 
 - a. ils sont inscrits comme revenus dans la comptabilité de la Confédération;
-- b. ils sont affectés obligatoirement à la réalisation de la tâche définie conformément à l’art. 53 de la loi du 7 octobre 2005 sur les finances[^16].
+- b. ils sont affectés obligatoirement à la réalisation de la tâche définie conformément à l’art. 53 de la loi du 7 octobre 2005 sur les finances[^20].
 
 # Section 3 Archivage et consultation des dossiers
 
@@ -180,7 +185,7 @@ Pendant le délai de protection, l’accès au dossier est autorisé seulement d
 
 ###### Art. 14
 
-<sup>1</sup> Les cantons gèrent des points de contact pour les personnes concernées. Les points de contact conseillent les personnes concernées et leurs proches; ils fournissent une aide immédiate et une aide à plus long terme au sens de l’art. 2, let. a et b, de la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)[^17] aux personnes reconnues comme victimes par l’autorité compétente.
+<sup>1</sup> Les cantons gèrent des points de contact pour les personnes concernées. Les points de contact conseillent les personnes concernées et leurs proches; ils fournissent une aide immédiate et une aide à plus long terme au sens de l’art. 2, let. a et b, de la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)[^21] aux personnes reconnues comme victimes par l’autorité compétente.
 
 <sup>2</sup> Les points de contact soutiennent les personnes concernées dans la préparation et le dépôt de leur demande d’octroi de la contribution de solidarité.
 
@@ -234,7 +239,7 @@ L’autorité compétente peut prendre d’autres mesures dans l’intérêt des
 Le Conseil fédéral arrête les dispositions d’exécution. Il y règle en particulier les modalités:
 
 - a. de la procédure de demande d’une contribution de solidarité (art. 5);
-- b.[^18] ...
+- b.[^22] …
 - c. du financement et de la mise en œuvre d’autres mesures au sens de l’art. 17.
 
 # Section 8 Dispositions finales
@@ -245,27 +250,35 @@ Les créances envers une victime ou ses proches dont le motif juridique réside 
 
 ###### Art. 21 Abrogation et modification d’autres actes
 
-<sup>1</sup> La loi fédérale du 21 mars 2014 sur la réhabilitation des personnes placées par décision administrative[^19] est abrogée.
+<sup>1</sup> La loi fédérale du 21 mars 2014 sur la réhabilitation des personnes placées par décision administrative[^23] est abrogée.
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^24]
 
-###### Art. 21a[^21] Dispositions transitoires de la modification du 20 décembre 2019
+###### Art. 21a[^25] Dispositions transitoires de la modification du 20 décembre 2019
 
 <sup>1</sup> L’art. 4, al. 6, let. c, dans sa version introduite par la modification du 20 décembre 2019, s’applique également aux contributions de solidarité versées avant l’entrée en vigueur de cette modification.
 
-<sup>2</sup> Les décisions portant sur des prestations complémentaires annuelles pour le calcul desquelles une contribution de solidarité est entrée en considération pour le calcul du revenu déterminant au sens de l’art. 11 LPC[^22] doivent, en dérogation à l’art. 53, al. 2, de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^23], être reconsidérées si l’assuré en fait la demande et si la présente modification a pour effet d’augmenter le montant de la prestation complémentaire annuelle.
+<sup>2</sup> Les décisions portant sur des prestations complémentaires annuelles pour le calcul desquelles une contribution de solidarité est entrée en considération pour le calcul du revenu déterminant au sens de l’art. 11 LPC[^26] doivent, en dérogation à l’art. 53, al. 2, de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^27], être reconsidérées si l’assuré en fait la demande et si la présente modification a pour effet d’augmenter le montant de la prestation complémentaire annuelle.
 
 <sup>3</sup> En dérogation à l’art. 24 LPGA, le droit à des prestations complémentaires accordées rétroactivement en raison de la présente modification ne s’éteint pas.
 
-###### Art. 21b[^24] Disposition transitoire relative à la modification du 19 juin 2020
+###### Art. 21b[^28] Disposition transitoire relative à la modification du 19 juin 2020
 
-Les demandes déposées auprès de l’autorité compétente entre le 1<sup>er</sup> avril 2018 et l’entrée en vigueur de la modification du 19 juin 2020 sont considérées comme déposées au moment de l’entrée en vigueur de cette modification. Il en est de même des demandes déposées durant la même période qui n’ont pas été prises en considération parce qu’elles ne remplissaient pas les conditions de restitution du délai énoncées à l’art. 24 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^25].
+Les demandes déposées auprès de l’autorité compétente entre le 1<sup>er</sup> avril 2018 et l’entrée en vigueur de la modification du 19 juin 2020 sont considérées comme déposées au moment de l’entrée en vigueur de cette modification. Il en est de même des demandes déposées durant la même période qui n’ont pas été prises en considération parce qu’elles ne remplissaient pas les conditions de restitution du délai énoncées à l’art. 24 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^29].
+
+###### Art. 21c[^30] Disposition transitoire de la modification du 27 septembre 2024
+
+Dans la mesure où il a des conséquences fiscales ou affecte les prestations complémentaires, les prestations transitoires pour les chômeurs âgés et les prestations de l’aide sociale, l’art. 4, al. 7 et 8 s’applique également aux contributions de solidarité cantonales et communales versées avant l’entrée en vigueur de la modification du 27 septembre 2024. Les règles suivantes sont applicables à ces contributions de solidarité:
+
+- a. les décisions de taxation sont révisées d’office;
+- b. l’art. 21*a* s’applique par analogie aux décisions portant sur des prestations complémentaires annuelles et sur des prestations transitoires pour les chômeurs âgés;
+- c. les décisions portant sur les prestations de l’aide sociale sont reconsidérées si l’assuré en fait la demande.
 
 ###### Art. 22 Référendum et entrée en vigueur
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Elle est publiée dans la Feuille fédérale dès que l’initiative populaire «Réparation de l’injustice faite aux enfants placés de force et aux victimes de mesures de coercition prises à des fins d’assistance (initiative sur la réparation)» est retirée[^26] ou rejetée.
+<sup>2</sup> Elle est publiée dans la Feuille fédérale dès que l’initiative populaire «Réparation de l’injustice faite aux enfants placés de force et aux victimes de mesures de coercition prises à des fins d’assistance (initiative sur la réparation)» est retirée[^31] ou rejetée.
 
 <sup>3</sup> S’il est établi dans les dix jours qui suivent l’échéance du délai référendaire qu’aucun référendum n’a abouti, elle entre en vigueur le premier jour du troisième mois suivant l’échéance du délai référendaire.
 
@@ -273,32 +286,37 @@ Les demandes déposées auprès de l’autorité compétente entre le 1<sup>er</
 
 <sup>5</sup> Si le référendum aboutit et que la loi est acceptée en votation populaire, elle entre en vigueur le jour suivant la validation des résultats de la votation.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 2017[^27]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 2017[^32]
 
 [^1]: RS 101
 [^2]: FF 2016 87
-[^3]: RS 642.11
-[^4]: RS 642.14
-[^5]: RS 281.1
-[^6]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 373; FF 2019 7797).
-[^7]: RS 831.30
-[^8]: RS 837.2
-[^9]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
-[^10]: RS 235.1
-[^11]: Nouvelle teneur selon l’annexe 1 ch. II 17 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^12]: Abrogé par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), avec effet au 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^3]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024 (Traitement des contributions de solidarité cantonales et communales), en vigueur depuis le 1er fév. 2025 (RO 2025 51; FF 2024 953, 1132).
+[^4]: RS 642.11
+[^5]: RS 642.14
+[^6]: RS 281.1
+[^7]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 373; FF 2019 7797).
+[^8]: RS 831.30
+[^9]: RS 837.2
+[^10]: Introduite par le ch. I de la LF du 27 sept. 2024 (Traitement des contributions de solidarité cantonales et communales), en vigueur depuis le 1er fév. 2025 (RO 2025 51; FF 2024 953, 1132).
+[^11]: Introduit par le ch. I de la LF du 27 sept. 2024 (Traitement des contributions de solidarité cantonales et communales), en vigueur depuis le 1er fév. 2025 (RO 2025 51; FF 2024 953, 1132).
+[^12]: Introduit par le ch. I de la LF du 27 sept. 2024 (Traitement des contributions de solidarité cantonales et communales), en vigueur depuis le 1er fév. 2025 (RO 2025 51; FF 2024 953, 1132).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
-[^14]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
-[^15]: Abrogé par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), avec effet au 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
-[^16]: RS 611.0
-[^17]: RS 312.5
-[^18]: Abrogée par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), avec effet au 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
-[^19]: [RO 2014 2293]
-[^20]: La mod. peut être consultée au RO 2017 753.
-[^21]: Introduit par le ch. I de la LF du 20 déc. 2019 (Octroi de prestations complémentaires aux victimes), en vigueur depuis le 1er mai 2020 (RO 2020 1267; FF 2019 7651 7761).
-[^22]: RS 831.30
-[^23]: RS 830.1
-[^24]: Introduit par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
-[^25]: RS 172.021
-[^26]: FF 2016 7710, 2017 707
-[^27]: Voir art. 22, al. 3
+[^14]: RS 235.1
+[^15]: Nouvelle teneur selon l’annexe 1 ch. II 17 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^16]: Abrogé par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), avec effet au 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^19]: Abrogé par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), avec effet au 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^20]: RS 611.0
+[^21]: RS 312.5
+[^22]: Abrogée par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), avec effet au 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^23]: [RO 2014 2293]
+[^24]: La mod. peut être consultée au RO 2017 753.
+[^25]: Introduit par le ch. I de la LF du 20 déc. 2019 (Octroi de prestations complémentaires aux victimes), en vigueur depuis le 1er mai 2020 (RO 2020 1267; FF 2019 7651 7761).
+[^26]: RS 831.30
+[^27]: RS 830.1
+[^28]: Introduit par le ch. I de la LF du 19 juin 2020 (Suppression du délai de dépôt des demandes d’octroi d’une contribution de solidarité), en vigueur depuis le 1er nov. 2020 (RO 2020 4175; FF 2020 1573 1587).
+[^29]: RS 172.021
+[^30]: Introduit par le ch. I de la LF du 27 sept. 2024 (Traitement des contributions de solidarité cantonales et communales), en vigueur depuis le 1er fév. 2025 (RO 2025 51; FF 2024 953, 1132).
+[^31]: FF 2016 7710, 2017 707
+[^32]: Voir art. 22, al. 3

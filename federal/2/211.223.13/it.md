@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Legge federale del 30 settembre 2016 sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 (LMCCE)"
 short: "LMCCE"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-145-20230901-it-xml-4.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2017-145-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulle misure coercitive a scopo assistenziale <br>e i colloca
 
 (LMCCE)
 
-del 30 settembre 2016 (Stato 1° settembre 2023)
+del 30 settembre 2016 (Stato 1° febbraio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -85,11 +85,16 @@ Per il contributo di solidarietà vale inoltre quanto segue:
 
 - a. è fiscalmente parificato ai versamenti a titolo di riparazione morale ai sensi dell’articolo 24 lettera g della legge federale del 14 dicembre 1990[^3] sull’imposta federale diretta e dell’articolo 7 capoverso 4 lettera i della legge federale del 14 dicembre 1990[^4] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni;
 - b. in termini di diritto in materia di esecuzione e fallimento è parificato alle indennità a titolo di riparazione morale ai sensi dell’articolo 92 capoverso 1 numero 9 della legge federale dell’11 aprile 1889[^5] sull’esecuzione e sul fallimento;
-- c.[^6] non comporta una riduzione né delle prestazioni dell’aiuto sociale né delle prestazioni ai sensi della legge federale del 6 ottobre 2006[^7] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC) né delle prestazioni ai sensi della legge federale del 19 giugno 2020[^8] sulle prestazioni transitorie per i disoccupati anziani.
+- c.[^6] non comporta una riduzione né delle prestazioni dell’aiuto sociale né delle prestazioni ai sensi della legge federale del 6 ottobre 2006[^7] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC) né delle prestazioni ai sensi della legge federale del 19 giugno 2020[^8] sulle prestazioni transitorie per i disoccupati anziani;
+- d.[^9] se la vittima è sotto curatela o è sottoposta a un’altra misura di protezione degli adulti, la persona incaricata della rappresentanza provvede affinché, nella misura del possibile, il contributo di solidarietà sia a libera disposizione dell’assistito.
+
+<sup>7</sup> I principi di cui al capoverso 6 si applicano anche ai contributi di solidarietà versati da Cantoni e Comuni alle vittime ai sensi dell’articolo 2 lettera d per lo scopo previsto dalla presente legge. Si applicano sino a concorrenza di un importo di 25 000 franchi.[^10]
+
+<sup>8</sup> I capoversi 6 e 7 non si applicano ai contributi di solidarietà confluiti nella massa ereditaria al decesso della vittima.[^11]
 
 ###### Art. 5 Domande
 
-<sup>1</sup> Le domande per la concessione del contributo di solidarietà vanno presentate all’autorità competente.[^9]
+<sup>1</sup> Le domande per la concessione del contributo di solidarietà vanno presentate all’autorità competente.[^12]
 
 <sup>2</sup> Il richiedente deve rendere verosimile di essere una vittima ai sensi della presente legge. A tal fine allega alla domanda gli atti e altri documenti che possono dimostrare la sua qualità di vittima.
 
@@ -97,13 +102,13 @@ Per il contributo di solidarietà vale inoltre quanto segue:
 
 <sup>1</sup> L’autorità competente esamina le domande e decide in merito alla concessione del contributo di solidarietà.
 
-<sup>2</sup> Se necessario all’adempimento dei suoi compiti, può trattare dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^10] sulla protezione dei dati.[^11]
+<sup>2</sup> Se necessario all’adempimento dei suoi compiti, può trattare dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^13] sulla protezione dei dati.[^14]
 
 <sup>3</sup> Prima di decidere sente la commissione consultiva (art. 18 cpv. 2).
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> ...[^15]
 
-###### Art. 7[^13] Importo, determinazione delle rate e versamento
+###### Art. 7[^16] Importo, determinazione delle rate e versamento
 
 <sup>1</sup> L’importo del contributo di solidarietà è di 25 000 franchi per ogni vittima.
 
@@ -115,7 +120,7 @@ Per il contributo di solidarietà vale inoltre quanto segue:
 
 <sup>2</sup> Per il resto si applicano le disposizioni generali sull’amministrazione della giustizia federale.
 
-###### Art. 9 Finanziamento[^14]
+###### Art. 9 Finanziamento[^17]
 
 <sup>1</sup>
 
@@ -125,14 +130,14 @@ I contributi di solidarietà sono finanziati:
 - b. dai Cantoni mediante liberalità volontarie;
 - c. da terzi mediante liberalità volontarie.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> ...[^18]
 
 <sup>3</sup>
 
 Per le liberalità di cui al capoverso 1 lettere b e c vale quanto segue:
 
 - a. sono iscritte a titolo di ricavi nel consuntivo della Confederazione;
-- b. sono vincolate ai sensi dell’articolo 53 della legge federale del 7 ottobre 2005[^16] sulle finanze della Confederazione.
+- b. sono vincolate ai sensi dell’articolo 53 della legge federale del 7 ottobre 2005[^19] sulle finanze della Confederazione.
 
 # Sezione 3: Archiviazione e consultazione degli atti
 
@@ -180,7 +185,7 @@ Durante il termine di protezione l’accesso agli atti è concesso soltanto se �
 
 ###### Art. 14
 
-<sup>1</sup> I Cantoni gestiscono servizi di contatto per le persone oggetto di misure. Detti servizi offrono consulenza alle persone oggetto di misure e ai loro congiunti e prestano un aiuto immediato nonché un aiuto a più lungo termine ai sensi dell’articolo 2 lettere a e b della legge federale del 23 marzo 2007[^17] concernente l’aiuto alle vittime di reati (LAV) alle persone che l’autorità competente riconosce come vittime.
+<sup>1</sup> I Cantoni gestiscono servizi di contatto per le persone oggetto di misure. Detti servizi offrono consulenza alle persone oggetto di misure e ai loro congiunti e prestano un aiuto immediato nonché un aiuto a più lungo termine ai sensi dell’articolo 2 lettere a e b della legge federale del 23 marzo 2007[^20] concernente l’aiuto alle vittime di reati (LAV) alle persone che l’autorità competente riconosce come vittime.
 
 <sup>2</sup> I servizi di contatto sostengono le persone oggetto di misure nel preparare e presentare le domande per la concessione del contributo di solidarietà.
 
@@ -234,7 +239,7 @@ L’autorità competente può adottare altri provvedimenti nell’interesse dell
 Il Consiglio federale emana le disposizioni di esecuzione. Disciplina in particolare i dettagli:
 
 - a. della procedura di domanda per la concessione del contributo di solidarietà (art. 5);
-- b.[^18] ...
+- b.[^21] ...
 - c. del finanziamento e dell’attuazione di altri provvedimenti secondo l’articolo 17.
 
 # Sezione 8: Disposizioni finali
@@ -245,27 +250,35 @@ I crediti verso le vittime o i loro familiari il cui titolo giuridico risiede di
 
 ###### Art. 21 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> La legge federale del 21 marzo 2014[^19] concernente la riabilitazione delle persone internate sulla base di una decisione amministrativa è abrogata.
+<sup>1</sup> La legge federale del 21 marzo 2014[^22] concernente la riabilitazione delle persone internate sulla base di una decisione amministrativa è abrogata.
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> ...[^23]
 
-###### Art. 21a[^21] Disposizioni transitorie della modifica del 20 dicembre 2019
+###### Art. 21a[^24] Disposizioni transitorie della modifica del 20 dicembre 2019
 
 <sup>1</sup> L’articolo 4 capoverso 6 lettera c nel tenore della modifica del 20 dicembre 2019 si applica anche ai contributi di solidarietà versati prima dell’entrata in vigore di tale modifica.
 
-<sup>2</sup> In deroga all’articolo 53 capoverso 2 della legge federale del 6 ottobre 2000[^22] sulla parte generale del diritto delle assicurazioni sociali (LPGA), le decisioni sulle prestazioni complementari annue in cui un contributo di solidarietà è stato preso in considerazione nel computo del reddito secondo l’articolo 11 LPC[^23] sono riconsiderate, su richiesta dell’assicurato, se la presente modifica comporta un aumento della prestazione complementare annua.
+<sup>2</sup> In deroga all’articolo 53 capoverso 2 della legge federale del 6 ottobre 2000[^25] sulla parte generale del diritto delle assicurazioni sociali (LPGA), le decisioni sulle prestazioni complementari annue in cui un contributo di solidarietà è stato preso in considerazione nel computo del reddito secondo l’articolo 11 LPC[^26] sono riconsiderate, su richiesta dell’assicurato, se la presente modifica comporta un aumento della prestazione complementare annua.
 
 <sup>3</sup> In deroga all’articolo 24 LPGA, il diritto al versamento retroattivo di prestazioni complementari derivante dalla presente modifica non si estingue.
 
-###### Art. 21b[^24] Disposizione transitoria della modifica del 19 giugno 2020
+###### Art. 21b[^27] Disposizione transitoria della modifica del 19 giugno 2020
 
-Le domande presentate all’autorità competente tra il 1° aprile 2018 e l’entrata in vigore della presente modifica sono considerate presentate al momento dell’entrata in vigore di quest’ultima. Questo vale anche per le domande presentate nel medesimo periodo e non prese in considerazione perché non adempivano le condizioni per la restituzione del termine di cui all’articolo 24 della legge federale del 20 dicembre 1968[^25] sulla procedura amministrativa.
+Le domande presentate all’autorità competente tra il 1° aprile 2018 e l’entrata in vigore della presente modifica sono considerate presentate al momento dell’entrata in vigore di quest’ultima. Questo vale anche per le domande presentate nel medesimo periodo e non prese in considerazione perché non adempivano le condizioni per la restituzione del termine di cui all’articolo 24 della legge federale del 20 dicembre 1968[^28] sulla procedura amministrativa.
+
+###### Art. 21c[^29] Disposizione transitoria della modifica del 27 settembre 2024
+
+Per quanto concerne la tassazione, le prestazioni complementari, le prestazioni transitorie per i disoccupati anziani o l’aiuto sociale, l’articolo 4 capoversi 7 e 8 si applica anche ai contributi di solidarietà versati da Cantoni e Comuni prima dell’entrata in vigore della presente modifica. Per tali contributi di solidarietà vale quanto segue:
+
+- a. le decisioni di tassazione sono riesaminate d’ufficio;
+- b. alle decisioni concernenti le prestazioni complementari annue e le prestazioni transitorie per i disoccupati anziani si applica per analogia l’articolo 21*a*;
+- c. le decisioni concernenti l’aiuto sociale sono riconsiderate su richiesta della vittima.
 
 ###### Art. 22 Referendum ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Essa sarà pubblicata nel Foglio federale non appena l’iniziativa popolare «Riparazione a favore dei bambini che hanno subito collocamenti coatti e delle vittime di misure coercitive a scopo assistenziale (Iniziativa per la riparazione)» sarà stata ritirata[^26] o respinta in votazione popolare.
+<sup>2</sup> Essa sarà pubblicata nel Foglio federale non appena l’iniziativa popolare «Riparazione a favore dei bambini che hanno subito collocamenti coatti e delle vittime di misure coercitive a scopo assistenziale (Iniziativa per la riparazione)» sarà stata ritirata[^30] o respinta in votazione popolare.
 
 <sup>3</sup> Qualora entro dieci giorni dalla scadenza del termine di referendum risulti che questo è decorso infruttuosamente, la presente legge entra in vigore il primo giorno del terzo mese successivo alla scadenza del termine di referendum.
 
@@ -273,7 +286,7 @@ Le domande presentate all’autorità competente tra il 1° aprile 2018 e l’en
 
 <sup>5</sup> In caso di referendum e di accettazione in votazione popolare, la presente legge entra in vigore il giorno successivo all’omologazione dei risultati della votazione.
 
-Data dell’entrata in vigore: 1° aprile 2017[^27]
+Data dell’entrata in vigore: 1° aprile 2017[^31]
 
 [^1]: RS 101
 [^2]: FF 2016 73
@@ -283,22 +296,26 @@ Data dell’entrata in vigore: 1° aprile 2017[^27]
 [^6]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 373; FF 2019 6861).
 [^7]: RS 831.30
 [^8]: RS 837.2
-[^9]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^10]: RS 235.1
-[^11]: Nuovo testo giusta l’all. 1 n. II 17 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^12]: Abrogato dal n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), con effetto dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^13]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^14]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^15]: Abrogato dal n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), con effetto dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^16]: RS 611.0
-[^17]: RS 312.5
-[^18]: Abrogata dal n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), con effetto dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^19]: [RU 2014 2293]
-[^20]: La mod. può essere consultata alla RU 2017 753.
-[^21]: Introdotto dal n. I della LF del 20 dic. 2019 (Concessione di prestazioni complementari alle vittime), in vigore dal 1° mag. 2020 (RU 2020 1267; FF 2019 6731 6827).
-[^22]: RS 830.1
-[^23]: RS 831.30
-[^24]: Introdotto dal n. I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
-[^25]: RS 172.021
-[^26]: FF 2016 7140, 2017 677
-[^27]: Vedi art. 22 cpv. 3.
+[^9]: Introdotta dalla cifra I della LF del 27 set. 2024 (Contributi di solidarietà cantonali o comunali), in vigore dal 1° feb. 2025 (RU 2025 51; FF 2024 953, 1132).
+[^10]: Introdotto dalla cifra I della LF del 27 set. 2024 (Contributi di solidarietà cantonali o comunali) (Contributi di solidarietà cantonali o comunali), in vigore dal 1° feb. 2025 (RU 2025 51; FF 2024 953, 1132).
+[^11]: Introdotto dalla cifra I della LF del 27 set. 2024 (Contributi di solidarietà cantonali o comunali), in vigore dal 1° feb. 2025 (RU 2025 51; FF 2024 953, 1132).
+[^12]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^13]: RS 235.1
+[^14]: Nuovo testo giusta l’all. 1 cifra II n. 17 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), con effetto dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^16]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^17]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^18]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), con effetto dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^19]: RS 611.0
+[^20]: RS 312.5
+[^21]: Abrogata dalla cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), con effetto dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^22]: [RU 2014 2293]
+[^23]: La mod. può essere consultata alla RU 2017 753.
+[^24]: Introdotto dalla cifra I della LF del 20 dic. 2019 (Concessione di prestazioni complementari alle vittime), in vigore dal 1° mag. 2020 (RU 2020 1267; FF 2019 6731 6827).
+[^25]: RS 830.1
+[^26]: RS 831.30
+[^27]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Soppressione del termine di presentazione delle domande per il contributo di solidarietà), in vigore dal 1° nov. 2020 (RU 2020 4175; FF 2020 1449 1463).
+[^28]: RS 172.021
+[^29]: Introdotto dalla cifra I della LF del 27 set. 2024 (Contributi di solidarietà cantonali o comunali), in vigore dal 1° feb. 2025 (RU 2025 51; FF 2024 953, 1132).
+[^30]: FF 2016 7140, 2017 677
+[^31]: Vedi art. 22 cpv. 3.
