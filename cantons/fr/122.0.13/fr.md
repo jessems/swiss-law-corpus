@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8075/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.12.2024)
+du 09.07.2002 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -102,7 +102,7 @@ Arrête:
 - d) le Service du registre du commerce (SRC);
 - e) le Service de la formation professionnelle (SFP);
 - f) le Service de l'énergie (SdE);
-- g) le Service de la statistique (SStat);
+- g) le Service de la statistique et de la donnée (SSD);
 - h) le Service du logement (SLog).
 
 <sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
@@ -185,7 +185,8 @@ Arrête:
 - d) le Service de l'informatique et des télécommunications;
 - e) le Service des bâtiments;
 - f) le Service d'achat du matériel et des imprimés;
-- g) les Archives de l'Etat.
+- g) les Archives de l'Etat;
+- h) le Service de la statistique et de la donnée.
 
 ###### Art. 10 Organigrammes
 
@@ -206,7 +207,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7059)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7237)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -311,6 +312,9 @@ Arrête:
 | 20.02.2024 | Art. 6 al. 1, g) | modifié | 01.03.2024 | 2024_016 |
 | 05.11.2024 | Art. 3 al. 1, b) | modifié | 01.12.2024 | 2024_087 |
 | 05.11.2024 | Annexe 1 | contenu modifié | 01.12.2024 | 2024_087 |
+| 07.01.2025 | Art. 4 al. 1, g) | modifié | 01.02.2025 | 2025_003 |
+| 07.01.2025 | Art. 9 al. 1, h) | introduit | 01.02.2025 | 2025_003 |
+| 07.01.2025 | Annexe 1 | contenu modifié | 01.02.2025 | 2025_003 |
 
 # Tableau des modifications – Par article
 
@@ -360,6 +364,7 @@ Arrête:
 | Art. 4 | titre modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 4 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 4 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 4 al. 1, g) | modifié | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 4 al. 2, c) | introduit | 31.08.2021 | 01.10.2020 | 2021_103 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 5 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
@@ -387,6 +392,7 @@ Arrête:
 | Art. 8 | modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
 | Art. 8 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 9 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 9 al. 1, h) | introduit | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 10 | modifié | 13.03.2012 | 15.03.2012 | 2012_023 |
 | Annexe 1 | contenu modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
 | Annexe 1 | contenu modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
@@ -415,3 +421,4 @@ Arrête:
 | Annexe 1 | contenu modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Annexe 1 | contenu modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Annexe 1 | contenu modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Annexe 1 | contenu modifié | 07.01.2025 | 01.02.2025 | 2025_003 |
