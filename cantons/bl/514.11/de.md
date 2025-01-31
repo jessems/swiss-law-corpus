@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "514.11"
 title: "Verordnung über die Investitionshilfen in der Landwirtschaft"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/248291/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/252236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2297"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Investitionshilfen in der Landwirtschaft
-Vom 26. Januar 1999 (Stand 1. Januar 2023)
+Vom 26. Januar 1999 (Stand 1. Februar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 46 des Landwirtschaftsgesetzes vom 8. Januar 19981),
 beschliesst:
@@ -34,10 +34,11 @@ c.
 Betriebshilfedarlehen;
 *
 d.
-Beiträge an Projekte zur Regionalentwicklung, Vermarktung und Verarbeitung;
+Beiträge an Projekte zur regionalen Entwicklung sowie an Verarbeitung,
+Lagerung und Vermarktung;
 *
 e.
-Beiträge an Bauten gewerblicher Kleinbetriebe im Berggebiet.
+Beiträge an Bauten gewerblicher Kleinbetriebe.
 § 2
 Zuständigkeit und Verfahren
 1
@@ -85,7 +86,7 @@ Zuständigkeit der Kommission
 1
 Die Kommission ist zuständig für die Gewährung von Kantonsbeiträgen sowie
 Investitionskrediten und Betriebshilfedarlehen, die zusammen und unter Berücksichtigung bestehender Kreditsalden sowie von Bundesbeiträgen
-CHF 50'000.– pro Fall übersteigen. *
+CHF 50'000.– pro Fall übersteigen. Bei Kantonsbeiträgen oder Investitionskrediten von weniger als CHF 20'000.– pro Fall kann auf die Berücksichtigung bestehender Kreditsalden verzichtet werden. *
 2
 Die Kommission entscheidet über Rückerstattungen in Zusammenhang mit
 der Zweckentfremdung landwirtschaftlicher Gebäude.
@@ -106,8 +107,7 @@ Bedürfnisse und der finanziellen Möglichkeiten des Kantons festgelegt. *
 2
 …*
 3
-Gebäude, welche die Bedingungen für besonders tierfreundliche Stallhaltungssysteme erfüllen, werden mit einem kantonalen Zusatzbeitrag in Höhe
-von 10 % des entsprechenden Investitionskredites gefördert. *
+…*
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -166,17 +166,19 @@ GS 33.0578
 
 514.11
 
-5 Projekte zur regionalen Entwicklung und gewerbliche Kleinbetriebe im
-Berggebiet *
+5 Projekte zur regionalen Entwicklung, gewerbliche Kleinbetriebe sowie
+Verarbeitung, Lagerung und Vermarktung *
 § 10b * Grundsatz
 1
-Beiträge an Projekte zur regionalen Entwicklung, Vermarktung und Verarbeitung werden gemäss eidgenössischem Recht gewährt.
+Der Einsatz der Mittel an Projekte zur regionalen Entwicklung, an gewerbliche
+Kleinbetriebe sowie an Verarbeitung, Lagerung und Vermarktung erfolgt gemäss eidgenössischem Recht. *
 § 10c * Kantonale Leistung
 1
 Der Kanton gewährt die für den Bundesbeitrag erforderliche kantonale Gegenleistung unter Berücksichtigung der vorhandenen Mittel.
 2
-An Bauten gewerblicher Kleinbetriebe im Berggebiet werden keine Beiträge
-gewährt.
+An Bauten gewerblicher Kleinbetriebe sowie an die Verarbeitung, Lagerung
+und Vermarktung werden ausserhalb von Projekten zur regionalen Entwicklung
+keine Beiträge gewährt. *
 3
 Liegt eine Programmvereinbarung vor, sind deren Bestimmungen massgebend.
 
@@ -203,8 +205,6 @@ Grundbucheintrag Rechtsgeschäfte wie Kauf, Tausch, Schenkung, Erbteilung
 Der Ebenrain erteilt die Bewilligung zum Grundbucheintrag des Rechtsgeschäfts. *
 4
 Nach Ablauf der Rückerstattungsfrist löscht das Grundbuchamt die Anmerkungen von Amtes wegen.
-5
-Investitionskredite und Betriebshilfedarlehen werden soweit möglich grundpfändlich sichergestellt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0578
@@ -212,6 +212,10 @@ GS 33.0578
 514.11
 
 5
+
+Investitionskredite und Betriebshilfedarlehen werden soweit möglich grundpfändlich sichergestellt.
+5
+
 § 13 *
 
 …
@@ -261,8 +265,8 @@ GS 33.0578
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -602,6 +606,56 @@ eingefügt
 
 GS 2022.100
 
+11.02.2025
+
+01.02.2025
+
+§ 1 Abs. 1, Bst. d.
+
+geändert
+
+GS 2025.007
+
+11.02.2025
+
+01.02.2025
+
+§ 1 Abs. 1, Bst. e.
+
+geändert
+
+GS 2025.007
+
+11.02.2025
+
+01.02.2025
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2025.007
+
+11.02.2025
+
+01.02.2025
+
+§ 6 Abs. 3
+
+aufgehoben
+
+GS 2025.007
+
+11.02.2025
+
+01.02.2025
+
+Titel 5
+
+geändert
+
+GS 2025.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0578
@@ -609,11 +663,48 @@ GS 33.0578
 514.11
 
 7
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+11.02.2025
+
+01.02.2025
+
+§ 10b Abs. 1
+
+geändert
+
+GS 2025.007
+
+11.02.2025
+
+01.02.2025
+
+§ 10c Abs. 2
+
+geändert
+
+GS 2025.007
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0578
+
+514.11
+
+8
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -641,6 +732,16 @@ geändert
 
 GS 37.162
 
+§ 1 Abs. 1, Bst. d.
+
+11.02.2025
+
+01.02.2025
+
+geändert
+
+GS 2025.007
+
 § 1 Abs. 1, Bst. e.
 
 15.06.2010
@@ -650,6 +751,16 @@ GS 37.162
 eingefügt
 
 GS 37.162
+
+§ 1 Abs. 1, Bst. e.
+
+11.02.2025
+
+01.02.2025
+
+geändert
+
+GS 2025.007
 
 § 2 Abs. 1
 
@@ -701,6 +812,16 @@ geändert
 
 GS 38.347
 
+§ 4 Abs. 1
+
+11.02.2025
+
+01.02.2025
+
+geändert
+
+GS 2025.007
+
 § 4 Abs. 3
 
 15.06.2010
@@ -740,6 +861,16 @@ GS 2021.031
 geändert
 
 GS 35.704
+
+§ 6 Abs. 3
+
+11.02.2025
+
+01.02.2025
+
+aufgehoben
+
+GS 2025.007
 
 § 6 Abs. 4
 
@@ -821,6 +952,16 @@ eingefügt
 
 GS 37.162
 
+Titel 5
+
+11.02.2025
+
+01.02.2025
+
+geändert
+
+GS 2025.007
+
 § 10b
 
 15.06.2010
@@ -831,6 +972,16 @@ eingefügt
 
 GS 37.162
 
+§ 10b Abs. 1
+
+11.02.2025
+
+01.02.2025
+
+geändert
+
+GS 2025.007
+
 § 10c
 
 15.06.2010
@@ -840,6 +991,16 @@ GS 37.162
 eingefügt
 
 GS 37.162
+
+§ 10c Abs. 2
+
+11.02.2025
+
+01.02.2025
+
+geändert
+
+GS 2025.007
 
 Titel 6
 
@@ -930,6 +1091,23 @@ GS 37.162
 aufgehoben
 
 GS 37.162
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0578
+
+514.11
+
+9
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 16
 
