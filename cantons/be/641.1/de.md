@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/242455/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -14,15 +14,14 @@ format: "pdf"
 641.1
 
 Staatsbeitragsgesetz (StBG)
-vom 16.09.1992 (Stand 01.03.2020)
+vom 16.09.1992 (Stand 01.02.2025)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Zweck, Geltungsbereich und Begriffe
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz will sicherstellen, dass Staatsbeiträge
 a
@@ -35,8 +34,7 @@ auf die finanziellen Möglichkeiten des Kantons abgestimmt werden.
 2
 Es stellt Grundsätze für die Rechtsetzung auf und enthält unmittelbar auf die
 einzelnen Staatsbeitragsverhältnisse anwendbare Vorschriften.
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Dieses Gesetz gilt für alle Staatsbeiträge, die der Kanton gewährt.
 2
@@ -51,8 +49,7 @@ nicht aus allgemeinen Staatsmitteln, sondern vollumfänglich durch Dritte finanz
 
 Beiträge, die individuell berechnet werden und direkt einzelnen natürlichen
 Personen zugutekommen, fallen nicht unter dieses Gesetz. *
-Art. 3
-Begriffe
+Art. 3 Begriffe
 1
 Als Staatsbeiträge im Sinne dieses Gesetzes gelten finanzielle Beiträge, die
 einer Empfängerin oder einem Empfänger ausserhalb der Kantonsverwaltung
@@ -75,12 +72,10 @@ Abgeltungen sind Leistungen, die an ausserhalb der Kantonsverwaltung stehende St
 die finanziellen Lasten, welche sich aus der Erfüllung öffentlich-rechtlich vorgeschriebener oder übertragener Aufgaben ergeben, zu mildern oder auszugleichen. *
 
 2 Grundsätze für die Rechtsetzung
-Art. 4
-Bedeutung für die Rechtsetzung
+Art. 4 Bedeutung für die Rechtsetzung
 1
 Der Grosse Rat, der Regierungsrat und die Verwaltung beachten bei der Vorbereitung, dem Erlass und der Änderung von Staatsbeitragsrecht die Grundsätze dieses Kapitels. *
-Art. 5
-Allgemeine Grundsätze
+Art. 5 Allgemeine Grundsätze
 1
 Zweck, Art und Rahmen von bedeutenden einmaligen Staatsbeiträgen sind in
 der Form des Gesetzes oder eines Beschlusses des Grossen Rates, welcher
@@ -128,8 +123,7 @@ die Aufgabe ohne die Finanzhilfe nicht hinreichend erfüllt werden kann
 und
 von der Gesuchstellerin oder dem Gesuchsteller die Erbringung zumutbarer Eigenleistungen sowie die Nutzung eigener Finanzierungsmöglichkeiten verlangt wird.
 
-Art. 6
-Besondere Grundsätze
+Art. 6 Besondere Grundsätze
 1
 Bestimmungen über Staatsbeiträge sind nach folgenden Grundsätzen auszugestalten:
 a
@@ -155,8 +149,7 @@ dass die interessierten Gemeinden ebenfalls eine Finanzhilfe leisten.
 
 3 Allgemeine Bestimmungen für die Gewährung von
 Staatsbeiträgen
-Art. 7
-Voraussetzungen
+Art. 7 Voraussetzungen
 1
 Die Gewährung von Staatsbeiträgen setzt voraus, dass
 a
@@ -182,8 +175,7 @@ und
 die Gesuchstellerin oder der Gesuchsteller nach Massgabe der Gesetzgebung die zumutbaren Eigenleistungen erbringt und die Nutzung eigener
 Finanzierungsmöglichkeiten nachweist.
 
-Art. 7a *
-Gewährleistung der Lohngleichheit
+Art. 7a * Gewährleistung der Lohngleichheit
 1
 Betriebe, die Staatsbeiträge empfangen, haben die Lohngleichheit zwischen
 Frau und Mann zu gewährleisten.
@@ -212,8 +204,7 @@ Die Finanzdirektion informiert den Grossen Rat spätestens zwei Jahre nach
 Inkrafttreten dieses Gesetzes detailliert über die Art und Weise des Vollzugs
 dieses Artikels, insbesondere über den Umfang des administrativen Aufwandes
 seitens der Verwaltung und der betroffenen Betriebe.
-Art. 8
-Mitwirkungs- und Auskunftspflicht
+Art. 8 Mitwirkungs- und Auskunftspflicht
 1
 Die Gesuchstellerin oder der Gesuchsteller hat der zuständigen Behörde alle
 erforderlichen Auskünfte zu erteilen, ihr Einsicht in die Akten sowie den Zutritt
@@ -233,7 +224,7 @@ der zuständigen Behörde bei der Durchführung von Erfolgskontrollen mitzuwirke
 4
 
 Betriebe, die zu mehr als 50 Prozent der Gesamtkosten durch den Kanton
-subventioniert werden oder die Staatsbeiträge von mehr als einer Million Franken jährlich erhalten, geben in einem Vergütungsbericht alle Vergütungen gemäss Artikel 663bbis Absätze 2 bis 4 des Obligationenrechts (OR) 2) an, die sie
+subventioniert werden oder die Staatsbeiträge von mehr als einer Million Franken jährlich erhalten, geben in einem Vergütungsbericht alle Vergütungen gemäss Artikel 663bbis Absätze 2 bis 42) des Obligationenrechts (OR)3) an, die sie
 an folgende Personen ausgerichtet haben: *
 a
 b
@@ -242,8 +233,7 @@ Mitglieder des strategischen Führungsorgans,
 Mitglieder der Geschäftsleitung.
 5
 Der Regierungsrat regelt allfällige Ausnahmen durch Verordnung. *
-Art. 9
-Rechtsformen *
+Art. 9 Rechtsformen *
 1
 Staatsbeiträge werden durch Verfügung oder durch öffentlich-rechtlichen Vertrag gewährt. Die Ablehnung des Gesuchs erfolgt in jedem Fall durch Verfügung. *
 2
@@ -253,8 +243,7 @@ wenn die Gesetzgebung dies zulässt. Unbefristete Verträge müssen eine Kündig
 3
 
 Bei Streitigkeiten aus einem öffentlich-rechtlichen Vertrag verfügt die zuständige Behörde. *
-Art. 10
-Massgebendes Recht
+Art. 10 Massgebendes Recht
 1
 Gesuche um Staatsbeiträge werden nach dem Recht beurteilt, das im Zeitpunkt der Beschlussfassung durch das finanzkompetente Organ gilt.
 2
@@ -268,31 +257,32 @@ erste Beitragsetappe gültigen Beitragssatz, sofern ein Grundsatzbeschluss
 Gesuche um Abgeltungen, die aufgrund von Artikel 17 Absatz 2 nur dem
 Grundsatz nach zugesprochen werden können, werden nach dem in diesem
 Zeitpunkt geltenden Recht beurteilt.
-Art. 11
-Beitragsarten *
-1
-Staatsbeiträge können als Investitionsbeiträge, als Betriebsbeiträge oder als
-andere geldwerte Vorteile wie Vergünstigungen, Vorzugsbedingungen bei Darlehen, Garantien und Bürgschaften geleistet werden. *
-2
 
-Investitionsbeiträge werden im Rahmen der Betriebsbeiträge oder separat abgegolten. *
 2)
 
+3)
+
+Aufgehoben. Die neuen Bestimmungen finden sich in Artikel 734a Absätze 2 und 3 sowie in Artikel 734b Absätze 1 und 2 OR.
 RS 220
 
 641.1
 
 6
 
+Art. 11 Beitragsarten *
+1
+Staatsbeiträge können als Investitionsbeiträge, als Betriebsbeiträge oder als
+andere geldwerte Vorteile wie Vergünstigungen, Vorzugsbedingungen bei Darlehen, Garantien und Bürgschaften geleistet werden. *
+2
+
+Investitionsbeiträge werden im Rahmen der Betriebsbeiträge oder separat abgegolten. *
 3
 
 Die besondere Gesetzgebung regelt das Nähere, namentlich die notwendigen
 Grundsätze zur Abgrenzung zwischen Betriebsbeiträgen und separaten Investitionsbeiträgen. *
-Art. 12 *
-
-…
-
-Art. n12 * Investitionsbeiträge
+Art. 12 * …
+Art. n12 *
+Investitionsbeiträge
 1
 Investitionsbeiträge sind geldwerte Leistungen, mit denen bei den Empfängerinnen und Empfängern von Staatsbeiträgen dauerhafte Vermögenswerte mit
 Investitionscharakter begründet werden.
@@ -307,8 +297,7 @@ der Höchstbetrag der kantonalen Leistung,
 der Höchstbetrag der anrechenbaren Kosten und
 der anwendbare Beitragssatz.
 
-Art. 13
-Betriebsbeiträge
+Art. 13 Betriebsbeiträge
 1
 Betriebsbeiträge können in folgender Form geleistet werden: *
 a * Beiträge, die aufgrund von Normkosten festgelegt werden,
@@ -324,18 +313,19 @@ Sind die Anstellungsbedingungen insgesamt besser als diejenigen für vergleichba
 
 …*
 
-Art. 13a * Normkosten
+7
+
+641.1
+
+Art. 13a *
+Normkosten
 1
 Die Normkosten entsprechen den Kosten, die einem Betrieb bei der
 wirtschaftlichen und sparsamen Erbringung von qualitativ guten Leistungen
 entstehen. Die besondere Gesetzgebung regelt das Nähere zur Festlegung
 von Beiträgen aufgrund von Normkosten.
-
-7
-
-641.1
-
-Art. 13b * Übernahme von Betriebsdefiziten
+Art. 13b *
+Übernahme von Betriebsdefiziten
 1
 Bei der ganzen oder teilweisen Übernahme von Betriebsdefiziten werden nur
 anrechenbare Kosten berücksichtigt, die für die zweckmässige Erfüllung der
@@ -348,7 +338,8 @@ Das Betriebsdefizit entspricht den anrechenbaren Betriebsaufwendungen abzüglich
 Subventionierte Organisationen, die einen Betriebsbeitrag in Form der ganzen oder teilweisen Übernahme von Betriebsdefiziten erhalten, haben von ihren Mitarbeiterinnen und Mitarbeitern, die betriebliche Einrichtungen für private
 Zwecke, insbesondere für die Erzielung eines Nebenerwerbseinkommens, in
 Anspruch nehmen, eine kostendeckende Entschädigung zu fordern. Andernfalls können die Staatsbeiträge gekürzt werden.
-Art. 13c * Leistungsverträge
+Art. 13c *
+Leistungsverträge
 1
 Ein Leistungsvertrag mit einer Staatsbeitragsempfängerin oder einem -empfänger hat mindestens Folgendes zu regeln:
 a
@@ -375,22 +366,21 @@ allfällige Auflagen und Bedingungen.
 Darüber hinaus kann er namentlich Folgendes regeln:
 a
 b
-c
 
 allfällige Eigenleistungen der Staatsbeitragsempfängerin oder des -empfängers,
 den anzustrebenden Kostendeckungsgrad,
-die Folgen einer Überdeckung gemäss Artikel 15a oder einer Unterdeckung.
-
-Art. 14
-Vorschuss- und Teilzahlungen
-1
-Vorschuss- und Teilzahlungen können im Rahmen des Voranschlagskredites
-nach dem jeweiligen Stand der Aufgabenerfüllung ausgerichtet werden.
 
 641.1
+c
 
 8
 
+die Folgen einer Überdeckung gemäss Artikel 15a oder einer Unterdeckung.
+
+Art. 14 Vorschuss- und Teilzahlungen
+1
+Vorschuss- und Teilzahlungen können im Rahmen des Voranschlagskredites
+nach dem jeweiligen Stand der Aufgabenerfüllung ausgerichtet werden.
 2
 
 Sofern der Bund ebenfalls Vorschuss- und Teilzahlungen ausrichtet, können
@@ -398,13 +388,13 @@ die Beiträge des Kantons mindestens in gleichem Umfange ausgerichtet werden.
 3
 
 Staatsbeiträge dürfen in jedem Fall nur ausbezahlt werden, soweit Aufwendungen unmittelbar bevorstehen.
-Art. 15
-Mehrkosten
+Art. 15 Mehrkosten
 1
 Der Staatsbeitrag darf von der zuständigen Behörde nur überschritten werden, wenn die Mehrkosten auf bewilligte Projektänderungen, ausgewiesene
 Teuerung oder andere nicht beeinflussbare Ursachen zurückzuführen sind.
 Massgebend sind die Vorschriften der Finanzhaushaltsgesetzgebung. *
-Art. 15a * Überdeckung
+Art. 15a *
+Überdeckung
 1
 Eine Überdeckung liegt vor, wenn der ausgerichtete Staatsbeitrag die anrechenbaren Betriebsaufwendungen abzüglich eines allfälligen anrechenbaren
 Betriebsertrags übersteigt. Amortisationen anerkannter Verluste können berücksichtigt werden. Die Steuergesetzgebung gilt sinngemäss.
@@ -419,14 +409,18 @@ Erfolgt keine Regelung nach Absatz 2, ist eine Überdeckung zurückzufordern
 oder mit zukünftigen Staatsbeiträgen zu verrechnen.
 
 4 Steuerung der Staatsbeiträge
-Art. 16
-Prioritätenordnung
+Art. 16 Prioritätenordnung
 1
 Staatsbeiträge, auf die kein Rechtsanspruch besteht, dürfen nur im Rahmen
 der bewilligten Kredite ausbezahlt werden. Dies gilt ebenfalls für Staatsbeiträge, die einem jährlichen Verpflichtungskreditplafonds unterstellt sind.
 2
 
 Reichen die vorhandenen Kredite nicht aus, so erstellen die Direktionen Prioritätenordnungen, nach denen die Gesuche beurteilt und die einzelnen Staatsbeiträge zugesichert und ausgerichtet werden.
+
+9
+
+641.1
+
 3
 
 Die Interessenverbände der Gemeinden sind vor der Festlegung der Prioritätenordnungen anzuhören, wenn es um Staatsbeiträge geht, die ausschliesslich
@@ -435,24 +429,18 @@ den Gemeinden gewährt oder von diesen ergänzt werden.
 
 Die Prioritätenordnungen sind auf geeignete Weise bekannt zu machen.
 
-9
-
-641.1
-
 5
 
 Der Regierungsrat kann anordnen, dass ihm bestimmte Prioritätenordnungen
 zur Genehmigung vorgelegt werden.
-Art. 17
-Verfahren
+Art. 17 Verfahren
 1
 Gesuche um Finanzhilfen, die aufgrund der Prioritätenordnung nicht innert einer angemessenen Frist berücksichtigt werden können, werden abgewiesen.
 2
 
 Gesuche um Abgeltungen, die nur aufgrund der Prioritätenordnung einstweilen nicht berücksichtigt werden können, werden von der zuständigen Behörde
 dem Grundsatz nach zugesprochen. Gleichzeitig legt sie fest, zu welchem Zeitpunkt sie die Abgeltung auszahlen will.
-Art. 18
-Kürzung von Staatsbeiträgen
+Art. 18 Kürzung von Staatsbeiträgen
 1
 Um mittelfristig den Ausgleich der Laufenden Rechnung und eine angemessene Selbstfinanzierung der Investitionen zu gewährleisten sowie eine Neuverschuldung zu verhindern, kann der Grosse Rat durch Dekret Staatsbeiträge
 nach den im Anhang aufgeführten Erlassen bis zu höchstens 20 Prozent kürzen. Die Vernehmlassungsvorschriften sind einzuhalten. *
@@ -468,29 +456,28 @@ Sachbereichen oder an einzelne Staatsbeitragsempfängerinnen und -empfänger von
 
 Das Dekret tritt zwei Jahre nach seinem Inkrafttreten ausser Kraft. Wenn es
 die in Absatz 1 genannten Kriterien erfordern, kann es um höchstens zwei Jahre verlängert werden.
-Art. n19 * Mehrfache Staatsbeiträge
+Art. n19 *
+Mehrfache Staatsbeiträge
 1
 Wer für dasselbe Vorhaben mehrfach um Staatsbeiträge ersucht, muss dies
 den zuständigen Behörden melden. Wird die Mitteilung unterlassen, können
 Staatsbeiträge verweigert oder zurückgefordert werden.
+
+641.1
+
+10
+
 2
 
 Sprechen mehrere Behörden Staatsbeiträge zu, koordiniert in der Regel jene
 Behörde das Vorgehen, die voraussichtlich den höchsten Staatsbeitrag
 zuspricht.
 
-641.1
-
-10
-
 5…*
-Art. 19 *
-
-…
+Art. 19 * …
 
 6 Sicherung des Beitragszwecks
-Art. 20
-Zweckbindung
+Art. 20 Zweckbindung
 1
 Die Staatsbeiträge müssen ihrem Zweck entsprechend und unter Einhaltung
 der Bedingungen und Auflagen verwendet werden.
@@ -499,11 +486,11 @@ der Bedingungen und Auflagen verwendet werden.
 Eine Befreiung von einzelnen Bedingungen oder Auflagen ist nur unter der
 Voraussetzung möglich, dass der mit dem Staatsbeitrag angestrebte Zweck
 nicht gefährdet wird.
-Art. 20a * Kontrolle und Überprüfung
+Art. 20a *
+Kontrolle und Überprüfung
 1
 Die zuständige Behörde kontrolliert die Erfüllung der Beitragsvoraussetzungen und überprüft, ob die mit den Staatsbeiträgen bezweckten Leistungen gesetzeskonform, zweckgebunden und verfügungs- bzw. vertragsgemäss erbracht werden.
-Art. 21
-Nichterfüllung oder mangelhafte Erfüllung *
+Art. 21 Nichterfüllung oder mangelhafte Erfüllung *
 1
 Erfüllt die Staatsbeitragsempfängerin oder der -empfänger trotz Mahnung die
 mit dem Staatsbeitrag verbundene Aufgabe nicht oder mangelhaft, so kürzt die
@@ -514,17 +501,16 @@ der Aufgabe mit allenfalls abgeänderten Bedingungen und Auflagen beharrt. *
 
 In Härtefällen kann auf eine Rückforderung ganz oder teilweise verzichtet
 werden.
-Art. 22
-Rückforderung bei Zweckentfremdung und Veräusserung
-1
-Wird ein Objekt (Grundstück, Baute, Werk, bewegliche Sache) seinem Zweck
-entfremdet oder veräussert, so fordert die zuständige Behörde den Staatsbeitrag samt Zins seit Entstehung des Rückforderungsanspruchs zurück. Die Höhe der Rückforderung bemisst sich nach dem Verhältnis zwischen der tatsächlichen und der festgelegten bestimmungsgemässen Verwendungsdauer. In
-Härtefällen kann auf eine Rückforderung ganz oder teilweise verzichtet werden. *
 
 11
 
 641.1
 
+Art. 22 Rückforderung bei Zweckentfremdung und Veräusserung
+1
+Wird ein Objekt (Grundstück, Baute, Werk, bewegliche Sache) seinem Zweck
+entfremdet oder veräussert, so fordert die zuständige Behörde den Staatsbeitrag samt Zins seit Entstehung des Rückforderungsanspruchs zurück. Die Höhe der Rückforderung bemisst sich nach dem Verhältnis zwischen der tatsächlichen und der festgelegten bestimmungsgemässen Verwendungsdauer. In
+Härtefällen kann auf eine Rückforderung ganz oder teilweise verzichtet werden. *
 2
 
 Die zuständige Behörde kann bei Veräusserungen ganz oder teilweise auf die
@@ -532,8 +518,7 @@ Rückforderung verzichten, wenn die Erwerberin oder der Erwerber die Voraussetzu
 3
 
 Zweckentfremdungen und Veräusserungen sind von der Staatsbeitragsempfängerin oder vom -empfänger unverzüglich der zuständigen Behörde schriftlich zu melden.
-Art. 23
-Widerruf
+Art. 23 Widerruf
 1
 Die zuständige Behörde widerruft eine Staatsbeitragsverfügung, wenn die
 Leistung in Verletzung von Rechtsvorschriften oder aufgrund eines unrichtigen
@@ -557,22 +542,20 @@ Bei Verträgen über Finanzhilfen und Abgeltungen erklärt die zuständige Behö
 
 Mit dem Widerruf oder dem Rücktritt fordert die Behörde die bereits ausgerichteten Staatsbeiträge zurück. Die Staatsbeitragsempfängerin oder der -empfänger hat zusätzlich einen Zins seit deren Auszahlung zu entrichten, wenn diese durch ihr oder sein schuldhaftes Verhalten ausgelöst wurde. In diesem Fall
 ist auch für allfälligen weiteren Schaden Ersatz zu leisten.
-Art. 24
-Zinssatz
-1
-Ist gestützt auf dieses Gesetz ein Zins geschuldet, so entspricht die Höhe des
-Zinssatzes dem jeweils gültigen Satz für Verzugs- und Vergütungszinse auf
-Steuerbeträgen.
-Art. 25
-Verjährung
-1
-Forderungen aus Staatsbeitragsverhältnissen verjähren nach Ablauf von fünf
-Jahren seit ihrer Entstehung.
 
 641.1
 
 12
 
+Art. 24 Zinssatz
+1
+Ist gestützt auf dieses Gesetz ein Zins geschuldet, so entspricht die Höhe des
+Zinssatzes dem jeweils gültigen Satz für Verzugs- und Vergütungszinse auf
+Steuerbeträgen.
+Art. 25 Verjährung
+1
+Forderungen aus Staatsbeitragsverhältnissen verjähren nach Ablauf von fünf
+Jahren seit ihrer Entstehung.
 2
 
 Der Anspruch auf Rückerstattung von Staatsbeiträgen verjährt ein Jahr, nachdem die verfügende oder den Vertrag schliessende Behörde vom Rechtsgrund
@@ -581,15 +564,13 @@ des Anspruchs Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach Entstehu
 
 Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das
 Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
-Art. 26
-Zuständige Behörde
+Art. 26 Zuständige Behörde
 1
 Über die Befreiung von Bedingungen und Auflagen, die Rückforderung sowie
 den Widerruf und den Rücktritt vom Vertrag entscheiden die Direktionen oder
 Ämter im Rahmen ihrer ordentlichen Zuständigkeiten, in den übrigen Fällen
 entscheidet der Regierungsrat.
-Art. 27
-Strafbestimmung
+Art. 27 Strafbestimmung
 1
 Mit Busse bis zu 20'000 Franken wird bestraft,
 a
@@ -608,36 +589,28 @@ Fahrlässiges Handeln ist nicht strafbar.
 
 Anstiftung und Gehilfenschaft sind strafbar.
 
+13
+
+641.1
+
 7 Rechtspflege
 Art. 28
 1
 Gegen Verfügungen einer Direktion oder der Staatskanzlei kann Einsprache
 erhoben werden. Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG3)). *
-
-3)
-
-BSG 155.21
-
-13
-
-641.1
+(VRPG4)). *
 
 8 Übergangs- und Schlussbestimmungen
-Art. 29
-
-Änderung von bestehenden Erlassen und Staatsbeitragsverhältnissen
+Art. 29 Änderung von bestehenden Erlassen und Staatsbeitragsverhältnissen
 1
 Bestehende Vorschriften über Staatsbeiträge sind innert fünf Jahren an dieses Gesetz anzupassen.
 2
 
 Verträge über Finanzhilfen und Abgeltungen sind anzupassen, soweit die vertraglichen Bestimmungen dem nicht entgegenstehen.
-Art. 30
-Vollziehungsvorschriften
+Art. 30 Vollziehungsvorschriften
 1
 Der Regierungsrat erlässt die Vollziehungsvorschriften zu diesem Gesetz.
-Art. 31
-Inkrafttreten
+Art. 31 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -652,8 +625,14 @@ Die vor dem Inkrafttreten dieser Änderung abgeschlossenen Staatsbeitragsverträ
 werden, soweit und sobald die vertraglichen bzw. die verfügten Bestimmungen
 dies erlauben.
 
+4)
+
+BSG 155.21
+
+641.1
 Bern, 16. September 1992
 
+14
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Vizestaatsschreiber: Krähenbühl
@@ -661,9 +640,9 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 746 vom 9. März 1994:
 Inkraftsetzung auf den 1. Juni 1994.
 
-641.1
+15
 
-14
+641.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -886,7 +865,7 @@ BAG-Fundstelle
 16-079
 16-079
 
-15
+641.1
 Beschluss
 09.09.2015
 09.09.2015
@@ -906,8 +885,9 @@ Beschluss
 24.01.2020
 24.01.2020
 24.01.2020
+03.06.2024
 
-641.1
+16
 Inkrafttreten
 01.01.2017
 01.01.2017
@@ -927,6 +907,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.02.2025
 
 Element
 Art. 15 Abs. 1
@@ -947,6 +928,7 @@ Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 3
+Anhang 1
 
 Änderung
 geändert
@@ -967,6 +949,7 @@ Titel geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 
 BAG-Fundstelle
 16-079
@@ -987,10 +970,11 @@ BAG-Fundstelle
 20-013
 20-013
 20-013
+25-001
+
+17
 
 641.1
-
-16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1213,7 +1197,7 @@ BAG-Fundstelle
 04-71
 16-079
 
-17
+641.1
 Element
 Art. 21
 Art. 21 Abs. 1
@@ -1233,8 +1217,9 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
-641.1
+18
 Beschluss
 09.09.2015
 09.09.2015
@@ -1254,6 +1239,7 @@ Beschluss
 12.06.2012
 09.09.2015
 21.03.2018
+03.06.2024
 
 Inkrafttreten
 01.01.2017
@@ -1274,6 +1260,7 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2020
+01.02.2025
 
 Änderung
 Titel geändert
@@ -1284,6 +1271,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1314,14 +1302,16 @@ BAG-Fundstelle
 12-91
 16-079
 18-062
+25-001
 
 1
 
 641.1-A1
 
 Anhang 1 zu Artikel 18 Absatz 1
-(Stand 01.01.2020)
+(Stand 01.02.2025)
 BSG Nummer
+108.1
 141.1
 151.211
 
@@ -1348,9 +1338,9 @@ BSG Nummer
 811.01
 823.1
 
-841.11
-
 Titel
+Archivierungsgesetz vom 31. März 2009 (ArchG)
+Art. 25a ff. (Staatsbeiträge)
 Gesetz vom 5. Juni 2012 über die politischen Rechte (PRG)
 Art. 49 (Beiträge an den Versand von Werbematerial für Wahlen)
 Geschäftsordnung des Grossen Rates vom 4. Juni 2013 (GO)
@@ -1390,10 +1380,13 @@ Art. 17 (Beiträge an die Erstellung und den Vollzug von Massnahmeplänen, Beitr
 Aus- und Weiterbildung der mit dem Vollzug des Lufthygienegesetzes betrauten Personen,
 Beiträge an Forschungsprojekte)
 Art. 19 (Bevorschussung der obgenannten Beiträge)
-Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung (EG AHVG)
 
 2
+
+641.1-A1
 BSG Nummer
+841.11
+
 854.1
 
 854.13
@@ -1414,8 +1407,8 @@ BSG Nummer
 
 935.211
 
-641.1-A1
 Titel
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung (EG AHVG)
 Art. 6 Abs. 3 (Defizitdeckung der Verwaltungskosten der Ausgleichskasse)
 Gesetz vom 7. Februar 1978 über die Verbesserung des Wohnungsangebotes
 Art. 4 (Massnahmen im Einzelfall)
