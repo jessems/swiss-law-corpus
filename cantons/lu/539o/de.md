@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539o"
 title: "Reglement über die Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen (Fundraising) an der Universität Luzern"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539o/versions/4120/show_as_json"
+version: "2025-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539o/versions/4381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34349"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Reglement<br>über die Einwerbung und Entgegennahme von Spenden und Sponsoringbe
 
 (Fundraising Policy UniLU)
 
-vom 12.05.2023 (Stand 01.08.2023)
+vom 12.05.2023 (Stand 01.02.2025)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 des Universitätsgesetzes vom 17. Januar 2000[^1],
+gestützt auf § 16 des Universitätsgesetzes vom 17. Januar 2000[^1] und § 12 Absatz 2f des Statuts der Universität Luzern (Universitätsstatut[^2]),
 
-auf Antrag des Senats,
+auf Antrag des Senats, \*
 
 beschliesst:
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 2 Zusammenarbeit mit der Stiftung Universität Luzern
 
-<sup>1</sup> Die Universität schliesst mit der Stiftung Universität Luzern (Universitätsstiftung), die für die Universität oder unter Verwendung des Namens der Universität Fundraising betreibt, eine Vereinbarung über die Zusammenarbeit ab und verpflichtet diese darin, die Grundsätze dieser Policy einzuhalten.
+<sup>1</sup> Die Universität kann mit der Stiftung Universität Luzern (Universitätsstiftung) eine Vereinbarung abschliessen und verpflichtet diese darin, die Grundsätze dieser Policy einzuhalten. \*
 
 ###### § 3 Begriffe
 
@@ -52,7 +52,7 @@ beschliesst:
 - a. «Fundraising»: die systematischen Bemühungen der Universität zur Einwerbung von Spenden und Sponsoringbeiträgen bei Unternehmen, Organisationen und natürlichen Personen sowie im Rahmen von Public-private-partnerships (PPP). Es kann sich um Geld-, Sach- oder Dienstleistungen handeln,
 - b. «Spenden»: Beiträge zur Unterstützung universitärer Aufgaben, für welche die Universität keine mehrwertsteuerpflichtige Gegenleistung gemäss § 7 Absatz 2 erbringt,
 - c. «Sponsoringbeiträge»: Beiträge zur Unterstützung universitärer Aufgaben, für welche die Universität eine mehrwertsteuerpflichtige Gegenleistung gemäss § 7 Absatz 2 erbringt,
-- d. «Brückenprofessur»: eine Professur im Sinne von § 4 Absatz 5bis des Berufungsreglements der Universität Luzern[^2],
+- d. «Brückenprofessur»: eine Professur im Sinne von § 4 Absatz 5bis des Berufungsreglements der Universität Luzern[^3],
 - e. «gestiftete Professur»: eine substanziell aus einer Spende finanzierte Professur.
 
 # 2 Grundsätze
@@ -75,17 +75,17 @@ beschliesst:
 
 <sup>1</sup> Die Organisationseinheiten der Universität sind unter Beachtung aller universitären und übergeordneten Vorgaben, einschliesslich ethischer und fachlicher Standards und unter Vorbehalt von Absatz 2 frei, Fundraising für die Erfüllung ihrer universitären Aufgaben zu betreiben.
 
-<sup>2</sup> Sie informieren die Universitätsstiftung frühzeitig über ihre entsprechenden Aktivitäten zwecks Gewährleistung einer zentralen Koordination von Fundraisingaktivitäten von überfakultärer und gesamtuniversitärer Bedeutung.
+<sup>2</sup> Sie informieren die Rektorin oder den Rektor frühzeitig über ihre entsprechenden Aktivitäten zwecks Gewährleistung einer zentralen Koordination von Fundraisingaktivitäten von überfakultärer und gesamtuniversitärer Bedeutung. \*
 
 ###### § 6 Entgegennahme von Spenden und Sponsoringbeiträgen
 
 <sup>1</sup> Spenden und Sponsoringbeiträge werden unter Vorbehalt von Absatz 2 von der Universität entgegengenommen.
 
-<sup>2</sup> Die Entgegennahme von Spenden erfolgt in der Regel durch die Universitätsstiftung, wenn sie:
+<sup>2</sup> Die Universität kann mit der Universitätsstiftung eine Vereinbarung betreffend die Entgegennahme von Spenden und deren Verwaltung für die Universität durch die Universitätsstiftung treffen. \*
 
-- a. für ein mehrjähriges Projekt ausgerichtet werden,
-- b. 100 000 Franken übersteigen oder
-- c. direkt der Universitätsstiftung angeboten werden.
+- a. \* …
+- b. \* …
+- c. \* …
 
 <sup>3</sup> Die Universitätsstiftung nimmt keine Sponsoringbeiträge zugunsten der Universität entgegen.
 
@@ -120,15 +120,15 @@ beschliesst:
 
 ###### § 9 Offenlegung
 
-<sup>1</sup> Donationen über 10 000 Franken werden im Geschäftsbericht (Jahresbericht) der Universität publiziert.
+<sup>1</sup> Donationen über 10 000 Franken werden im Geschäftsbericht (Jahresbericht) der Universität publiziert. Dies gilt auch dann, wenn Spenden von der Universitätsstiftung entgegengenommen und für die Universität verwaltet werden (§ 5 Abs. 2). \*
 
-<sup>2</sup> Im Übrigen richtet sich die Offenlegung der gestützt auf diese Policy eingeworbenen Drittmittel nach der Verordnung des Regierungsrates über die Offenlegung von Drittmitteln der Universität Luzern[^3]. Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten[^4].
+<sup>2</sup> Im Übrigen richtet sich die Offenlegung der gestützt auf diese Policy eingeworbenen Drittmittel nach der Verordnung des Regierungsrates über die Offenlegung von Drittmitteln der Universität Luzern[^4]. Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten[^5].
 
 # 6 Schlussbestimmungen
 
 ###### § 10 Übergangsrecht
 
-<sup>1</sup> Die Richtlinien der Universität Luzern für die Annahme von privaten Drittmitteln[^5] werden mit Inkrafttreten dieser Policy aufgehoben.
+<sup>1</sup> Die Richtlinien der Universität Luzern für die Annahme von privaten Drittmitteln[^6] werden mit Inkrafttreten dieser Policy aufgehoben.
 
 G 2023-048
 
@@ -137,15 +137,32 @@ G 2023-048
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 12.05.2023 | 01.08.2023 | Erstfassung | G 2023-048 |
+| Ingress | 18.12.2024 | 01.02.2025 | geändert | G 2025-004 |
+| § 2 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-004 |
+| § 5 Abs. 2 | 18.12.2024 | 01.02.2025 | geändert | G 2025-004 |
+| § 6 Abs. 2 | 18.12.2024 | 01.02.2025 | geändert | G 2025-004 |
+| § 6 Abs. 2, a. | 18.12.2024 | 01.02.2025 | aufgehoben | G 2025-004 |
+| § 6 Abs. 2, b. | 18.12.2024 | 01.02.2025 | aufgehoben | G 2025-004 |
+| § 6 Abs. 2, c. | 18.12.2024 | 01.02.2025 | aufgehoben | G 2025-004 |
+| § 9 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-004 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 12.05.2023 | 01.08.2023 | Erlass | Erstfassung | G 2023-048 |
+| 18.12.2024 | 01.02.2025 | Ingress | geändert | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 2 Abs. 1 | geändert | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 5 Abs. 2 | geändert | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 6 Abs. 2 | geändert | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 6 Abs. 2, a. | aufgehoben | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 6 Abs. 2, b. | aufgehoben | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 6 Abs. 2, c. | aufgehoben | G 2025-004 |
+| 18.12.2024 | 01.02.2025 | § 9 Abs. 1 | geändert | G 2025-004 |
 
 [^1]: SRL Nr. 539
-[^2]: SRL Nr. 539d
-[^3]: SRL Nr. 539l
-[^4]: SRL Nr. 38
-[^5]: Beschluss des Universitätsrates vom 24. Januar 2014
+[^2]: SRL Nr. 539c
+[^3]: SRL Nr. 539d
+[^4]: SRL Nr. 539l
+[^5]: SRL Nr. 38
+[^6]: Beschluss des Universitätsrates vom 24. Januar 2014
