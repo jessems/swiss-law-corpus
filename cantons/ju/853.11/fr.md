@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "853.11"
 title: "Ordonnance concernant le placement d'enfants"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45785/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8549"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ format: "pdf"
 
 Ordonnance
 concernant le placement d'enfants
-du 30 avril 2002
+du 12 novembre 2024
 
 Le Gouvernement de la République et Canton du Jura,
 vu l'article 316 du Code civil suisse1),
 vu l'ordonnance fédérale du 19 octobre 1977 réglant le placement
-d'enfants2),
-vu l'article 52 de la loi du 15 décembre 2000 sur l'action sociale 3),
-vu les articles 6, alinéa 2, et 7 du décret du 21 novembre 2001 concernant
-les institutions sociales4),
+d'enfants (OPE)2),
+vu l’article 6, alinéa 2, du décret du 21 novembre 2001 concernant les
+institutions sociales3),
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -29,33 +28,42 @@ But et champ
 d'application
 
 Article premier 1 La présente ordonnance vise à régler les modalités
-d'autorisation et de surveillance des mineurs placés hors du foyer familial.
+d'autorisation et de surveillance des placements de mineurs hors du foyer
+familial.
 2 Elle s'applique au placement auprès de parents nourriciers, au placement
 
 à la journée et au placement en institution de mineurs domiciliés ou
-séjournant dans le Canton.
-3 Les haltes-garderies et les colonies de vacances sont également soumises
+séjournant dans le canton.
+3
 
-à la présente ordonnance.
-4 Les dispositions du décret concernant les institutions sociales demeurent
+Les haltes-garderies et les colonies de vacances sont également
+soumises à la présente ordonnance.
+4
 
-réservées.
+Les dispositions du décret concernant les institutions sociales3)
+demeurent réservées.
 Terminologie
 
-Art. 2 Les termes de la présente ordonnance qui désignent des personnes
-s'appliquent indifféremment aux femmes et aux hommes.
+Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 
 Autorité centrale
 cantonale en
 matière
 d'adoption
 
-Art 3 Le Service de l'action sociale est l'autorité centrale cantonale en
+Art 3 1 Le Service de l'action sociale est l'autorité centrale cantonale en
 matière d'accueil des enfants en vue d'adoption.
+2 Il mène les enquêtes portant sur les placements en vue d’adoption.
 
 1
 
 853.11
+3 Il délivre les agréments et les autorisations d’accueillir un enfant défini et
+
+informe l’Autorité de protection de l’enfant et de l’adulte lorsqu’un enfant
+est placé en vue d’adoption.
+4 Il assume la surveillance des placements en vue d’adoption.
 
 Coordination,
 assistance et
@@ -63,338 +71,363 @@ conseil
 
 Art. 4 1 Le Service de l’action sociale assume, en collaboration avec
 l'Autorité de protection de l'enfant et de l'adulte, la coordination des tâches
-de surveillance des placements d'enfants.6)
+de surveillance des placements d'enfants.
 2 Il soutient et conseille les autorités, institutions et autres organisations en
 
-matière de placement d'enfant.
-3 Il établit des statistiques qui renseignent sur le nombre d'enfants placés
+matière de placement d'enfants.
+3 En collaboration avec l’Autorité de protection de l’enfant et de l’adulte et
 
-dans le canton du Jura.
-4 Il veille à ce que les enfants placés soient assurés de manière suffisante
+les prestataires au sens de l’article 20a OPE2), il établit des statistiques qui
+renseignent sur les enfants placés dans le canton du Jura.
+4 Il veille à ce que les enfants placés sous l’égide des autorités jurassiennes
 
-contre les conséquences d’un accident et en matière de responsabilité
-civile.
+soient assurés de manière suffisante contre les conséquences d’un
+accident et en matière de responsabilité civile.
 Devoir de
 discrétion
 
-Art. 5 Les personnes et autorités chargées de la surveillance des enfants
-placés sont tenues au secret à l'égard des tiers.
-
-Conditions
-générales
-d'accueil
-
-Art. 6 Une communauté domestique ne peut accueillir des enfants que
-lorsque :
-a) les qualités personnelles, les aptitudes éducatives et l'état de santé des
-personnes qui accueillent l'enfant dans leur ménage, ainsi que les
-conditions de logement offrent toute garantie que l'enfant placé
-bénéficiera de soins, d'une éducation et d'une formation adéquats;
-b) le bien-être des autres enfants vivant dans la communauté domestique
-est sauvegardé.
-
-Frais de
-placement
-
-Art. 7 1 Les frais de placement sont à la charge des parents conformément
-à leur obligation d’entretien et dans la mesure de leurs possibilités
-financières.
-2 S’il y a lieu, la commune dont relève l’autorité qui a ordonné le placement,
-
-ou à défaut celle tenue à fournir des prestations d’aide sociale, avance les
-frais de placement. Elle en exige le remboursement conformément à l’alinéa
-1 et porte le découvert éventuel à la répartition des dépenses.
+Art. 5 Les personnes et autorités chargées de la surveillance des
+placements d'enfants sont tenues au secret à l'égard des tiers.
 SECTION 2 : Placement auprès de parents nourriciers
-Principe de
-l'autorisation
 
-Art. 8 1 Le placement de mineurs auprès de parents nourriciers pendant
-plus de trois mois ou pour une durée indéterminée est soumis à
-autorisation, quel que soit l'auteur du placement.
+Notions et
+conditions
+
+Art. 6 1 On entend par parents nourriciers les personnes qui accueillent
+chez elles des mineurs, contre rémunération ou non.
+2
+
+Le placement auprès de parents nourriciers au sens de la présente
+section est subordonné aux conditions suivantes :
+a) les parents nourriciers peuvent accueillir simultanément trois mineurs
+au maximum;
+b) le foyer familial, y compris les propres enfants des parents nourriciers,
+peut comprendre au maximum six enfants âgés de moins de 15 ans.
+3 Les personnes qui accueillent des mineurs à difficultés particulières et
+
+qui bénéficient d'une formation spécifique dans le domaine de l’éducation
+spécialisée, reconnue par le Service de l’action sociale, ainsi que d’une
+expérience professionnelle de deux ans au moins peuvent être reconnus
+en qualité de parents nourriciers spécialisés.
 
 2
 
 853.11
+4 Le placement auprès de parents nourriciers qui peuvent accueillir plus de
 
-2 L'autorisation est également requise :
+trois enfants âgés de moins de 15 ans est considéré comme placement
+dans une institution sociale et est régi par l'article 21.
+Reconnaissance
+de l’aptitude
+générale au
+placement
 
-a) lorsque l'enfant ne passe pas les fins de semaine chez ses parents
-nourriciers;
-b) lorsque l'enfant est placé dans sa parenté.
-Autorités
-compétentes
+Art. 7 1 Le Service de l’action sociale atteste de l’aptitude générale des
+personnes souhaitant accueillir des enfants en tant que parents nourriciers
+sans formation spécialisée si les conditions prévues à l’article 10 sont
+remplies.
+2 Le département auquel est rattaché le Service de l'action sociale (ci-
 
-Art. 9 1 L'Autorité de protection de l'enfant et de l'adulte est compétente
-pour délivrer l'autorisation aux parents nourriciers.6)
-2 Le Département de la Santé et des Affaires sociales (dénommé ci-après :
+après : "le Département") atteste de l’aptitude générale des personnes
+souhaitant accueillir des enfants en tant que parents nourriciers
+spécialisés au sens de l’article 6, alinéa 3, si les conditions de l’article 10
+sont remplies. L’instruction du dossier est confiée au Service de l’action
+sociale.
+3 Une fois la reconnaissance obtenue, les parents nourriciers sont tenus
 
-"Département") délivre les autorisations aux familles spécialisées.
-Limites d'accueil
-a) par des
+de signaler au Service de l’action sociale toute modification significative
+susceptible de remettre en cause leur aptitude générale à accueillir des
+mineurs.
+4 Les
+
+parents nourriciers appartenant à la parenté du mineur doivent
+uniquement disposer d’une autorisation d’accueil au sens de l’article 8.
+5 Le Service de l’action sociale tient une liste des personnes ayant obtenu
+
+la reconnaissance de l’aptitude générale au placement. Celle-ci ne
+contient que les informations nécessaires à un placement. Elle ne contient
+pas de données sensibles et est mise à jour une fois par an.
+Autorisation
+d’accueil
+a) Principe
+
+Art. 8 1 Toute personne qui accueille chez elle des enfants pour en
+prendre soin et les éduquer doit être titulaire d’une autorisation d’accueil si
+l’enfant doit être placé pendant plus de trois mois ou pour une durée
+indéterminée.
+2 L’autorisation d’accueil est également requise lorsque l’enfant ne passe
+
+pas les fins de semaine chez ses parents nourriciers.
+b) Autorité
+compétente
+
+Art. 9 L’Autorité de protection de l’enfant et de l’adulte est compétente
+pour délivrer les autorisations d’accueil aux parents nourriciers que le
+placement soit ordonné ou volontaire.
+
+3
+
+853.11
+
+c) Conditions
+d’octroi de
+l’autorisation
+
+Art. 10 1 Une autorisation d’accueil au sens de l'article 8 ne peut être
+délivrée et l'aptitude générale des parents nourriciers au sens de l'article 7
+ne peut être attestée que si :
+a) les parents nourriciers et parents nourriciers spécialisés ainsi que les
+autres personnes vivant dans leur foyer familial remplissent les
+conditions suivantes :
+1. d’un point de vue de leur qualités personnelles, de leur état de
+santé, de leurs aptitudes éducatives et de leur disponibilité, mais
+aussi de leurs conditions de logement, ils offrent toute garantie que
+l’enfant placé bénéficiera de soins, d’une éducation et d’une
+formation adéquats;
+2. ils ne sont pas impliqués dans une procédure pénale en cours ou
+n’ont pas été condamnés en raison d’une infraction dont la gravité
+ou la nature n'est pas compatible avec l’aptitude à accueillir des
+enfants;
+3. ils bénéficient de conditions sociales et financières stables;
+b) le bien-être des autres enfants dans la famille n’est pas menacé.
+L’autorité compétente mène son enquête conformément à l’article
+7 OPE2). Elle peut confier un mandat d’enquête à un service social.
+2
+
+3 L’autorité compétente adapte l’autorisation aux modifications intervenues
+
+chez les parents nourriciers. Ces derniers sont tenus de lui signaler toute
+modification importante conformément à l’article 9 OPE2).
+d) Retrait de
+l’autorisation
+
+Art. 11 L’Autorité de protection de l’enfant et de l’adulte retire l'autorisation
+aux conditions fixées par l'article 11 OPE2).
+
+Contrat de
+placement
+
+Art. 12 1 Tout placement d’enfants auprès de parents nourriciers fait l’objet
+d’un contrat de placement.
+2
+
+Le contrat de placement règle en particulier
+organisationnelles et financières du placement.
+Rétribution des
+parents
+nourriciers et
+participation
+financière des
+personnes ayant
+une obligation
+d’entretien
+
+les
+
+modalités
+
+Art. 13 1 Le Département fixe, par voie d'arrêté, la rétribution des parents
+nourriciers ainsi que la participation financière à charge des personnes
+ayant une obligation d’entretien envers l'enfant placé ou à charge de
+l’enfant rentier orphelin des deux parents.
+
+4
+
+853.11
+2 La rétribution couvre la prise en charge, l’hébergement et la nourriture.
+
+Elle couvre également les frais liés aux besoins inhérents de l’enfant. Sont
+notamment exclus de la rétribution, les frais de maladie et dentaires, les
+primes de l'assurance maladie, ainsi que les dépenses liées à une scolarité
+particulière.
+3 En principe, la commune de domicile de l’enfant avance les frais de
+
+placement. Elle réclame aux personnes ayant une obligation d’entretien
+ou à l’enfant rentier orphelin des deux parents la participation financière
+mise à leur charge et porte le découvert à la répartition des dépenses de
+l’action sociale.
+Surveillance du
+placement
+
+Art. 14 1 L’Autorité de protection de l’enfant et de l’adulte est chargée de
+surveiller les placements d’enfants chez des parents nourriciers.
+2 Afin de veiller au respect des conditions d’accueil, elle désigne un référent
+
+de placement.
+3 Le référent de placement assume les tâches suivantes :
+
+a) il assure le suivi et l’accompagnement des enfants placés;
+b) il rend les visites nécessaires aux parents nourriciers mais au moins
+une fois par année; il les conseille et les aide à surmonter les difficultés
+qui se présentent;
+c) il assure le lien entre les parents nourriciers et les personnes qui
+détiennent l'autorité parentale si les circonstances l’exigent;
+d) il collabore étroitement avec le Service de l’action sociale et l’Autorité
+de protection de l’enfant et de l’adulte.
+L'Autorité de protection de l’enfant et de l’adulte peut renoncer à la
+désignation d'un référent de placement lorsque :
+4
+
+a) l’enfant est assisté ou représenté par un tuteur ou un curateur nommé
+en vertu de l'article 308 du Code civil suisse1);
+b) le représentant légal ou l’Autorité de protection de l’enfant et de l’adulte
+est à même de veiller au respect des conditions de placement;
+c) d'autres raisons permettent de conclure que toute atteinte aux intérêts
+de l'enfant paraît exclue.
+Surveillance des
 parents
 nourriciers
 
-Art. 10
-enfants.
-
-1
-
-Les parents nourriciers peuvent accueillir au maximum trois
-
-2 La communauté domestique ne saurait comprendre plus de six enfants
-
-âgés de moins de 15 ans.
-b) par des
-familles
-spécialisées
-
-Art. 11 1 L'accueil d'enfants à difficultés particulières peut être confié à une
-famille d'accueil spécialisée, dont la personne qui s'occupe prioritairement
-des enfants est au bénéfice d'une formation reconnue par le Service de
-l'action sociale et d'une expérience professionnelle de deux ans au moins.
-2 Elle peut accueillir trois enfants au maximum.
-3 La communauté domestique ne saurait comprendre plus de six enfants au
-
-maximum âgés de moins de 15 ans.
-Procédure
-d'autorisation
-a) But
-
-Art. 12 La procédure d'autorisation sert à vérifier si la communauté
-domestique appelée à accueillir l'enfant satisfait aux exigences légales
-fédérales et cantonales en la matière.
-
-b) Ouverture de
-l'enquête
-
-Art. 13 1 Dès qu'elle a connaissance d'un projet de placement, l'autorité
-compétente ouvre une procédure d'autorisation et en informe les futurs
-parents d'accueil.
-2 Elle vérifie si les conditions d'accueil sont remplies; elle peut confier un
-
-mandat d'enquête à un service social.
-
-3
-
-853.11
-
-3 Elle constitue un dossier qui indique l'identité de l'enfant et des parents
-
-nourriciers, les raisons et les objectifs du placement, le début et la fin de ce
-dernier, les constatations du référent de placement et, le cas échéant, les
-mesures prises.
-4
-
-Les enquêtes portant sur des placements en vue d'adoption sont
-conduites par le Service de l'action sociale.
-c) Autorisation,
-adaptation
-
-Art. 14 1 L'autorité compétente délivre l'autorisation si la communauté
-domestique d'accueil remplit toutes les conditions; l'autorisation indique le
-nom de l'enfant placé et fixe, au besoin, des conditions particulières.
-2 L'autorité adapte l'autorisation aux modifications intervenues au sein de la
-
-communauté domestique d'accueil; les parents nourriciers sont tenus de lui
-signaler toute modification importante.
-3
-
-Le Service de l'action sociale délivre les autorisations provisoires et
-définitives des placements en vue d'adoption sur préavis de l'Autorité de
-protection de l'enfant et de l'adulte.6)
-d) Contrat de
-placement,
-conseils, tarifs
-
-Art. 15 1 L'autorité compétente invite les parents d'accueil à conclure un
-contrat de placement; elle leur fournit les conseils nécessaires.
-2 Le Département arrête les tarifs pour la rémunération et
-
-l'indemnisation
-
-des parents d'accueil.
-3 Les tarifs ont valeur de recommandation pour les parties au contrat de
-
-placement; ils constituent le plafond maximal s'il y a lieu d'admettre les
-rémunérations et indemnisations à la répartition des charges de l'action
-sociale.
-e) Retrait
-
-Art. 16 L'autorité compétente retire l'autorisation aux conditions fixées par
-le droit fédéral (art. 20 de l'ordonnance fédérale réglant le placement
-d'enfants).
-
-Surveillance
-
-Art. 17 1 L'autorité désigne un référent de placement chargé de veiller au
-respect des conditions d'accueil de l'enfant placé; elle confie ce mandat à
-un professionnel si les circonstances le commandent (surveillance
-éducative)5).
-
-4
-
-853.11
-
-2
-
-Le référent de placement rend les visites nécessaires aux parents
-d'accueil, mais au moins une fois par année. Il les conseille et les aide à
-surmonter les difficultés qui se présentent; il collabore avec l'auteur du
-placement.
-3 L'autorité peut renoncer à la désignation d'un référent de placement :
-
-a) lorsque l'enfant est assisté ou représenté par un tuteur ou un curateur
-nommé en vertu de l'article 308 CC;
-b) lorsque le représentant légal ou l'auteur du placement est à même de
-veiller au respect des conditions de placement;
-c) lorsque d'autres raisons permettent de conclure que toute atteinte portée
-aux intérêts de l'enfant paraît exclue.
-4 Le Service de l'action sociale assume la surveillance des placements en
-
-vue d'adoption.
-Formation et
-conseil
-
-Art. 18 1 Le Service de l'action sociale veille à ce que les parents d'accueil
-puissent bénéficier d'une formation.
-2 Il organise, en collaboration avec d'autres organismes, la formation et les
-
-conseils en faveur de l'Autorité de protection de l'enfant et de l'adulte et des
-parents d'accueil.6)
-SECTION 3 : Placement à la journée
-
-Obligation
-d'annoncer
-
-Art. 196)
-Les personnes qui, publiquement s'offrent à accueillir
-régulièrement dans leur foyer, à la journée et contre rémunération, des
-enfants de moins de 12 ans, doivent l'annoncer à l'Autorité de protection de
-l'enfant et de l'adulte.
-
-Limites d'accueil
-
-Art. 20 1 La communauté domestique peut accueillir au maximum trois
-enfants âgés de moins de 15 ans placés à la journée.
-2 Elle ne saurait comprendre en tout plus de six enfants âgés de moins de
-
-15 ans.
-Surveillance
-
-Art. 21 1 L'Autorité de protection de l'enfant et de l'adulte veille à ce que les
-enfants placés à la journée soient accueillis dans de bonnes conditions. 6)
+Art. 15 1 Le Service de l’action sociale surveille les parents nourriciers
+conformément à l’article 10 OPE2).
+2 Il rend visite aux parents nourriciers au moins une fois par année.
 
 5
 
 853.11
 
-2
+Soutien aux
+parents
+nourriciers et aux
+services placeurs
 
-Elle prend les mesures de surveillance prévues à l'article 12 de
-l'ordonnance fédérale réglant le placement d'enfants.
+Art. 16 1 Le Service de l’action sociale assume l’accompagnement des
+parents nourriciers.
+2 Il les conseille et collabore avec l’Autorité de protection de l’enfant et de
+
+l’adulte, ainsi qu’avec le référent de placement. Il soutient et conseille les
+services placeurs pour trouver des solutions de placement adaptées, en
+leur communiquant, sur demande, la liste des personnes ayant obtenu une
+reconnaissance d’aptitude générale.
+Formation
+
+Art. 17 1 Le Service de l’action sociale s’assure que les parents nourriciers
+puissent bénéficier d’une formation.
+2 Il participe aux frais de formation.
+
+SECTION 3 : Placement à la journée
+Obligation
+d'annoncer
+
+Art. 18
+Les personnes qui, publiquement, s'offrent à accueillir
+régulièrement dans leur foyer familial, à la journée et contre rémunération,
+des enfants de moins de 12 ans, doivent l'annoncer à l'Autorité de
+protection de l'enfant et de l'adulte.
+
+Limites d'accueil
+
+Art. 19 1 Le foyer familial peut accueillir au maximum trois enfants âgés
+de moins de 15 ans placés à la journée.
+2 Il ne saurait comprendre en tout plus de six enfants âgés de moins de
+
+15 ans.
+Surveillance
+
+Art. 20 1 L'Autorité de protection de l'enfant et de l'adulte veille à ce que
+les enfants placés à la journée soient accueillis dans de bonnes conditions.
+2 Elle prend les mesures de surveillance prévues à l'article 12 OPE2).
 3
 
 L'Autorité de protection de l'enfant et de l'adulte tient des dossiers
 indiquant l'identité des enfants, le nombre de places, les résultats des
-visites et, le cas échéant, les mesures prises.6)
-SECTION 4 : Placement dans des institutions
-Institutions
-soumises à
-autorisation
-a) Parents
-nourriciers et
-familles
-spécialisées
-
-Art. 22 Les parents nourriciers et les familles spécialisées souhaitant
-accueillir plus de trois enfants âgés de moins de 15 ans sont soumis à
-l’autorisation préalable du Département conformément aux articles 6 et
-suivants du décret concernant les institutions sociales.
-
-b) Crèches,
-garderies, jardins
-d’enfants et
-unités d’accueil
-pour écoliers
-
-Art. 23 1 Les crèches, les garderies, les jardins d’enfants, les crèches à
-domicile et les unités d’accueil pour écoliers sont régis par le décret
-concernant les institutions sociales.
-Pour les crèches à domicile, l’autorisation est délivrée à l’organisation
-responsable.
-2
-
-SECTION 5 : Haltes-garderies et colonies de vacances
-Haltes-garderies
-
-Art. 24 1 Les haltes-garderies sont tenues de requérir une autorisation
-auprès de l'Autorité de protection de l'enfant et de l'adulte.6)
-2 Sont considérées comme telles les institutions qui accueillent à des fins de
-
-socialisation et d’occupation des enfants de trois à cinq ans, en principe par
-intermittence, au maximum à raison de trois heures par jour et de trois
-demi-journées par semaine.
-Colonies et
-camps de
-vacances
-
-Art. 256) 1 L'organisateur d’une colonie et/ou d’un camp de vacances est
-tenu d'annoncer ceux-ci à l'Autorité de protection de l'enfant et de l'adulte.
-2 L'Autorité de protection de l'enfant et de l'adulte exerce la surveillance des
-
-conditions d'accueil des enfants et ordonne les mesures de protection
-indispensables, en ce qui concerne notamment l'équipement et
-l'aménagement des bâtiments, ainsi que les conditions de sécurité et
-d'hygiène.
+visites et, le cas échéant, les mesures prises.
 
 6
 
 853.11
 
-SECTION 6 : Dispositions finales
-Exécution
+SECTION 4 : Placement dans des institutions
+Institutions
+soumises à
+autorisation
+a) Parents
+nourriciers
 
-Art. 26 Le Département édicte les directives nécessaires à l’exécution de la
-présente ordonnance.
+Art. 21 Les parents nourriciers souhaitant accueillir plus de trois enfants
+âgés de moins de 15 ans sont soumis à l’autorisation préalable du
+Département conformément aux articles 6 et suivants du décret
+concernant les institutions sociales3).
 
-Abrogation
+b) Structures
+d’accueil de
+l’enfance et
+foyers et
+établissements
+accueillant des
+mineurs
 
-Art. 27 Sont abrogées :
-1. l’ordonnance du 6 décembre 1978 concernant les foyers scolaires et
-homes d’enfants entretenus ou subventionnés par l’Etat;
-2. l'ordonnance du 6 décembre 1978 concernant l'installation et
-l'exploitation de homes privés pour enfants;
-3. l'ordonnance du 6 décembre 1978 concernant la surveillance des
-enfants placés en pension.
+Art. 22 1 Les structures d’accueil de l’enfance et les foyers et
+établissements accueillant des mineurs sont régis par le décret concernant
+les institutions sociales3).
+2 Pour les crèches à domicile, l’autorisation est délivrée à l’organisation
 
-Entrée en
-vigueur
+responsable.
+SECTION 5 : Prestations fournies dans le cadre d’un placement chez
+des parents nourriciers
+Annonce et
+surveillance
 
-Art. 28 La présente ordonnance prend effet le 1er janvier 2002.
-Delémont, le 30 avril 2002
+Art. 23 1 Toute personne qui fournit des prestations au sens de l’article
+20a OPE2) dans le cadre d’un placement chez des parents nourriciers est
+tenue de s’annoncer au Service de l’action sociale.
+2 Le Service de l’action sociale exerce la surveillance sur les prestataires
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Anita Rion
-Le chancelier : Sigismond Jacquod
+et prend les mesures prévues par le droit fédéral.
+SECTION 6 : Haltes-garderies et colonies de vacances
+Haltes-garderies
 
-1)
-2)
-3)
-4)
-5)
-6)
+Art. 24 1 Les haltes-garderies sont tenues de requérir une autorisation
+auprès de l'Autorité de protection de l'enfant et de l'adulte.
+2 Sont considérées comme telles les institutions qui accueillent à des fins
 
-RS 210
-RS 211.222.338
-RSJU 850.1
-RSJU 850.11
-Art. 307, al. 3, CC (RS 210)
-Nouvelle teneur selon l'article 35 de l'ordonnance du 11 décembre 2012 concernant la
-protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
+de socialisation et d’occupation des enfants de trois à cinq ans, en principe
+par intermittence, au maximum à raison de trois heures par jour et de trois
+demi-journées par semaine.
+Colonies et
+camps de
+vacances
+
+Art. 25 1 L'organisateur d’une colonie et/ou d’un camp de vacances est
+tenu d'annoncer ceux-ci à l'Autorité de protection de l'enfant et de l'adulte.
 
 7
 
 853.11
+2 L'Autorité de protection de l'enfant et de l'adulte exerce la surveillance
+
+des conditions d'accueil des enfants et ordonne les mesures de protection
+indispensables, en ce qui concerne notamment l'équipement et
+l'aménagement des bâtiments, ainsi que les conditions de sécurité et
+d'hygiène.
+SECTION 7 : Dispositions finales
+Exécution
+
+Art. 26 Le Département édicte les directives nécessaires à l’exécution de
+la présente ordonnance.
+
+Abrogation
+
+Art. 27 L’ordonnance du 30 avril 2002 concernant le placement d’enfants
+est abrogée.
+
+Entrée en
+vigueur
+
+Art. 28 La présente ordonnance entre en vigueur le 1er février 2025.
+Delémont, le 12 novembre 2024
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+La présidente : Rosalie Beuret Siess
+Le chancelier : Jean-Baptiste Maître
+
+1)
+2)
+3)
+
+RS 210
+RS 211.222.338
+RSJU 850.11
 
 8
