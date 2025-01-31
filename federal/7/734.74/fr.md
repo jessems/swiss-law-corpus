@@ -4,8 +4,8 @@ sr: "734.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/923"
 title: "Règlement interne du 12 septembre 2007 de la Commission de l'électricité"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-923-20120101-fr-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-923-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement interne<br>de la Commission de l’électricité
 
-du 12 septembre 2007 (Etat le 1<sup>er</sup> janvier 2012)
+du 12 septembre 2007 (État le 1<sup>er</sup> février 2025)
 
 Approuvé par le Conseil fédéral le 21 novembre 2007
 
@@ -134,7 +134,7 @@ La procédure de l’ElCom est régie par la loi fédérale du 20 décembre 1968
 
 <sup>2</sup> Les membres de l’ElCom ne peuvent se faire remplacer.
 
-<sup>3</sup> Les décisions sont prises à la majorité simple des membres présents. Le président participe au vote; en cas d’égalité des voix, il tranche.
+<sup>3</sup> Les décisions sont prises à la majorité simple des membres présents. Le président et le vice-président participent au vote; en cas d’égalité des voix, le président tranche.[^12]
 
 <sup>4</sup> L’ElCom peut prendre des décisions par voie de circulation si aucun de ses membres ne demande une séance. Ceux-ci doivent être informés sans délai du résultat de la procédure.
 
@@ -142,13 +142,13 @@ La procédure de l’ElCom est régie par la loi fédérale du 20 décembre 1968
 
 ###### Art. 16 Procès-verbal
 
-<sup>1</sup> Le Secrétariat technique établit un procès-verbal des délibérations de la commission et des sous-commissions. Une fois approuvé, celui-ci est signé par le président et par son rédacteur.[^12]
+<sup>1</sup> Le Secrétariat technique établit un procès-verbal des délibérations de la commission et des sous-commissions. Une fois approuvé, celui-ci est signé par le président et par son rédacteur.[^13]
 
 <sup>2</sup> Le procès-verbal contient au minimum le nom des membres présents, les propositions déposées, les décisions prises et un résumé des motifs. Les opinions divergentes y figurent sur demande.
 
 ###### Art. 17 Récusation
 
-<sup>1</sup> La récusation des membres de la commission et des experts consultés est régie par l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^13].
+<sup>1</sup> La récusation des membres de la commission et des experts consultés est régie par l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^14].
 
 <sup>2</sup> La qualité de membre d’une association spécialisée n’implique pas l’obligation de se récuser.
 
@@ -158,39 +158,45 @@ La procédure de l’ElCom est régie par la loi fédérale du 20 décembre 1968
 
 <sup>1</sup> Les délibérations, procès-verbaux et documents de travail de l’ElCom et de ses sous-commissions sont confidentiels.
 
-<sup>2</sup> Les membres de la commission, le personnel du Secrétariat technique et les experts consultés sont tenus au secret de fonction sur les faits confidentiels dont ils ont connaissance par leur activité pour l’ElCom.[^14]
+<sup>2</sup> Les membres de la commission, le personnel du Secrétariat technique et les experts consultés sont tenus au secret de fonction sur les faits confidentiels dont ils ont connaissance par leur activité pour l’ElCom.[^15]
 
 <sup>3</sup> Ils ne peuvent utiliser les informations confidentielles obtenues par leur activité pour l’ElCom que dans ce cadre.
 
-<sup>4</sup> L’ElCom et son Secrétariat technique sont habilités à transmettre au Secrétariat général du DETEC, à l’Office fédéral de l’énergie, au Contrôle fédéral des finances, aux autorités cantonales compétentes, à la Surveillance des prix, à la Commission de la concurrence et à l’Autorité fédérale de surveillance des marchés financiers les données dont ces autorités ont besoin pour accomplir leurs tâches.[^15]
+<sup>4</sup> L’ElCom et son Secrétariat technique sont habilités à transmettre au Secrétariat général du DETEC, à l’Office fédéral de l’énergie, à l’Office fédéral pour l’approvisionnement économique du pays, au Contrôle fédéral des finances, aux autorités cantonales compétentes, à la Surveillance des prix, à la Commission de la concurrence et à l’Autorité fédérale de surveillance des marchés financiers les données dont ces autorités ont besoin pour accomplir leurs tâches.[^16]
 
 <sup>5</sup> Les publications de l’ElCom ne doivent dévoiler aucun secret d’affaires.
 
-# Section 5 Entrée en vigueur[^16]
+###### Art. 18a[^17] Prise en charge des tâches du président en son absence
 
-###### Art. 18a[^17] Disposition transitoire
+En l’absence du président, le vice-président prend en charge les tâches et exerce les compétences visées aux art. 3, al. 2, 8, al. 3, 9, al. 1, 13, al. 1, 3 et 5, et 15, al. 3.
+
+# Section 5 Entrée en vigueur[^18]
+
+###### Art. 18a<sup>bis</sup>[^19] Disposition transitoire
 
 Les rapports de travail du personnel du Secrétariat de la commission et du Secrétariat technique conclus avec l’Office fédéral de l’énergie sont reconduits tels quels avec le Secrétariat général du DETEC à l’entrée en vigueur de la modification du 13 septembre 2011. Celui-ci devient le nouvel employeur.
 
-###### Art. 19 Entrée en vigueur[^18]
+###### Art. 19 Entrée en vigueur[^20]
 
 Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2008.
 
 [^1]: RS 734.7
-[^2]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^2]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
 [^3]: RS 942.20
-[^4]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^5]: Abrogé par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6227).
-[^6]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^7]: Abrogé par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6227).
-[^8]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^5]: Abrogé par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6227).
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^7]: Abrogé par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6227).
+[^8]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
 [^9]: RS 172.021
-[^10]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^11]: Abrogé par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6227).
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^13]: RS 172.021
-[^14]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^15]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^16]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^17]: Introduit par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
-[^18]: Introduit par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvé par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^10]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^11]: Abrogé par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6227).
+[^12]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 9 déc. 2024, approuvée par le CF le 20 déc. 2024 et en vigueur depuis le 1er fév. 2025 (RO 2025 2).
+[^13]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^14]: RS 172.021
+[^15]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^16]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 9 déc. 2024, approuvée par le CF le 20 déc. 2024 et en vigueur depuis le 1er fév. 2025 (RO 2025 2).
+[^17]: Introduit par le ch. I de l’O de l’ElCom du 9 déc. 2024, approuvée par le CF le 20 déc. 2024 et en vigueur depuis le 1er fév. 2025 (RO 2025 2).
+[^18]: Nouvelle teneur selon le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^19]: Anciennement art. 18a. Introduit par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).
+[^20]: Introduit par le ch. I de l’O de l’ElCom du 13 sept. 2011, approuvée par le CF le 9 déc. 2011 et en vigueur depuis le 1er janv. 2012 (RO 2011 6227).

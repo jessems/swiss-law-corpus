@@ -4,8 +4,8 @@ sr: "734.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/923"
 title: "Geschäftsreglement vom 12. September 2007 der Elektrizitätskommission"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2007-923-20120101-de-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2007-923-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Geschäftsreglement <br>der Elektrizitätskommission
 
-vom 12. September 2007 (Stand am 1. Januar 2012)
+vom 12. September 2007 (Stand am 1. Februar 2025)
 
 vom Bundesrat genehmigt am 21. November 2007
 
@@ -132,7 +132,7 @@ Das Verfahren der ElCom richtet sich nach dem Bundesgesetz vom 20. Dezember 1968
 
 <sup>2</sup> Für die ElCom ist Stellvertretung ausgeschlossen.
 
-<sup>3</sup> Die ElCom fasst ihre Beschlüsse mit einfachem Mehr der Stimmenden. Der Präsident oder die Präsidentin stimmt mit; bei Stimmengleichheit gibt er oder sie den Stichentscheid.
+<sup>3</sup> Die ElCom fasst ihre Beschlüsse mit einfachem Mehr der Stimmenden. Der Präsident oder die Präsidentin sowie der Vizepräsident oder die Vizepräsidentin stimmen mit; bei Stimmengleichheit fällt der Präsident oder die Präsidentin den Stichentscheid.[^12]
 
 <sup>4</sup> Die ElCom kann Beschlüsse auf dem Zirkulationsweg fällen, wenn kein Mitglied die Einberufung einer Sitzung verlangt. Die Mitglieder sind umgehend über den Ausgang des Zirkularbeschlusses zu informieren.
 
@@ -140,13 +140,13 @@ Das Verfahren der ElCom richtet sich nach dem Bundesgesetz vom 20. Dezember 1968
 
 ###### Art. 16 Protokoll
 
-<sup>1</sup> Das Fachsekretariat verfasst über die Verhandlungen der ElCom und ihrer Ausschüsse ein Protokoll. Dieses wird nach seiner Genehmigung vom Vorsitzenden oder von der Vorsitzenden und vom Protokollführer oder von der Protokollführerin unterzeichnet.[^12]
+<sup>1</sup> Das Fachsekretariat verfasst über die Verhandlungen der ElCom und ihrer Ausschüsse ein Protokoll. Dieses wird nach seiner Genehmigung vom Vorsitzenden oder von der Vorsitzenden und vom Protokollführer oder von der Protokollführerin unterzeichnet.[^13]
 
 <sup>2</sup> Im Protokoll sind mindestens die Namen der anwesenden Mitglieder, die gestellten Anträge, die gefassten Beschlüsse und eine Zusammenfassung der Begründung aufzuführen. Auf Verlangen werden auch die von den Mehrheitsbeschlüssen abweichenden Meinungen festgehalten.
 
 ###### Art. 17 Ausstand
 
-<sup>1</sup> Die Ausstandspflicht der Kommissionsmitglieder und der beigezogenen Fachleute richtet sich nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^13] über das Verwaltungsverfahren.
+<sup>1</sup> Die Ausstandspflicht der Kommissionsmitglieder und der beigezogenen Fachleute richtet sich nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^14] über das Verwaltungsverfahren.
 
 <sup>2</sup> Die Mitgliedschaft in einschlägigen Fachverbänden begründet noch keine Ausstandspflicht.
 
@@ -156,21 +156,25 @@ Das Verfahren der ElCom richtet sich nach dem Bundesgesetz vom 20. Dezember 1968
 
 <sup>1</sup> Die Beratungen, Protokolle und Arbeitspapiere der ElCom sowie ihrer Ausschüsse sind vertraulich.
 
-<sup>2</sup> Die Kommissionsmitglieder, das Personal des Fachsekretariates sowie beigezogene Fachleute sind verpflichtet, das Amtsgeheimnis über Tatsachen zu wahren, die ihnen in der Tätigkeit im Dienst der ElCom zur Kenntnis gelangen und die nach ihrer Natur vertraulich sind.[^14]
+<sup>2</sup> Die Kommissionsmitglieder, das Personal des Fachsekretariates sowie beigezogene Fachleute sind verpflichtet, das Amtsgeheimnis über Tatsachen zu wahren, die ihnen in der Tätigkeit im Dienst der ElCom zur Kenntnis gelangen und die nach ihrer Natur vertraulich sind.[^15]
 
 <sup>3</sup> Sie dürfen vertrauliche Informationen, die sie bei ihrer Tätigkeit im Dienst der ElCom erlangen, nur in diesem Zusammenhang verwenden.
 
-<sup>4</sup> Die ElCom und das Fachsekretariat dürfen dem Generalsekretariat des UVEK, dem Bundesamt für Energie, der Eidgenössischen Finanzkontrolle, den zuständigen kantonalen Behörden, der Preisüberwachung, der Wettbewerbskommission und der Finanzmarktaufsicht diejenigen Daten weitergeben, welche diese für die Erfüllung ihrer Aufgaben benötigen.[^15]
+<sup>4</sup> Die ElCom und das Fachsekretariat dürfen dem Generalsekretariat des UVEK, dem Bundesamt für Energie, dem Bundesamt für wirtschaftliche Landesversorgung, der Eidgenössischen Finanzkontrolle, den zuständigen kantonalen Behörden, der Preisüberwachung, der Wettbewerbskommission und der Finanzmarktaufsicht diejenigen Daten weitergeben, welche diese für die Erfüllung ihrer Aufgaben benötigen.[^16]
 
 <sup>5</sup> Die Veröffentlichungen der ElCom dürfen keine Geschäftsgeheimnisse preisgeben.
 
-# Fünfter Abschnitt: Schlussbestimmungen[^16]
+###### Art. 18a[^17] Übernahme der Aufgaben des Präsidenten oder der Präsidentin bei Abwesenheit
 
-###### Art. 18a[^17] Übergangsbestimmung
+Ist der Präsident oder die Präsidentin abwesend, so übernimmt der Vizepräsident oder die Vizepräsidentin die Aufgaben und die Befugnisse nach den Artikeln 3 Absatz 2, 8 Absatz 3, 9 Absatz 1, 13 Absätze 1, 3 und 5 sowie 15 Absatz 3.
+
+# Fünfter Abschnitt: Schlussbestimmungen[^18]
+
+###### Art. 18a<sup>bis</sup>[^19] Übergangsbestimmung
 
 Die bei Inkrafttreten der Änderung vom 13. September 2011 bestehenden Arbeitsverhältnisse des bisherigen Personals des Kommissions- und Fachsekretariats mit dem Bundesamt für Energie gehen inhaltlich unverändert auf das Generalsekretariat des UVEK über. Dieses wird der neue Arbeitgeber.
 
-###### Art. 19 Inkrafttreten[^18]
+###### Art. 19 Inkrafttreten[^20]
 
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
 
@@ -185,10 +189,12 @@ Dieses Reglement tritt am 1. Januar 2008 in Kraft.
 [^9]: SR 172.021
 [^10]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
 [^11]: Aufgehoben durch Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und mit Wirkung seit 1. Jan. 2012 (AS 2011 6227).
-[^12]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
-[^13]: SR 172.021
-[^14]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
+[^12]: Fassung gemäss Ziff. I der V der ElCom vom 9. Dez. 2024, vom Bundesrat genehmigt am 20. Dez. 2024 und in Kraft seit 1. Febr. 2025 (AS 2025 2).
+[^13]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
+[^14]: SR 172.021
 [^15]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
-[^16]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
-[^17]: Eingefügt durch Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
-[^18]: Eingefügt durch Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
+[^16]: Fassung gemäss Ziff. I der V der ElCom vom 9. Dez. 2024, vom Bundesrat genehmigt am 20. Dez. 2024 und in Kraft seit 1. Febr. 2025 (AS 2025 2).
+[^17]: Eingefügt durch Ziff. I der V der ElCom vom 9. Dez. 2024, vom Bundesrat genehmigt am 20. Dez. 2024 und in Kraft seit 1. Febr. 2025 (AS 2025 2).
+[^18]: Fassung gemäss Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
+[^19]: Ursprünglich: Art. 18a. Eingefügt durch Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
+[^20]: Eingefügt durch Ziff. I der V der ElCom vom 13. Sept. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6227).
