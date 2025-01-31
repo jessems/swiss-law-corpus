@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.11"
 title: "Kantonale Zivilschutzverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/242619/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20781"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 521.11
 
 Kantonale Zivilschutzverordnung * (KZSV)
-vom 03.12.2014 (Stand 01.01.2021)
+vom 03.12.2014 (Stand 01.02.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 47 Absatz 3, 62 Absatz 3, 82 Absatz 5 und 90 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)1),
@@ -27,8 +27,7 @@ Art. 1
 Diese Verordnung regelt die Organisation, Zuständigkeiten, Einsätze, Ausund Weiterbildung, Dienstgrade und Funktionsbezeichnungen sowie Finanzierung im Bereich Zivilschutz.
 
 2 Grundsätze und Organisation
-Art. 2
-Standardstruktur
+Art. 2 Standardstruktur
 1
 Eine Zivilschutzorganisation (ZSO) ist in der Regel als Bataillon organisiert
 (Standardstruktur) und umfasst *
@@ -55,8 +54,7 @@ BSG 521.1
 
 2
 
-Art. 3
-Freiwilliger Schutzdienst
+Art. 3 Freiwilliger Schutzdienst
 1
 Personen, die freiwillig Schutzdienst leisten wollen, richten ein schriftliches
 Gesuch an die zuständige ZSO für Dienstleistungen in regionalen Formationen
@@ -74,8 +72,7 @@ die über die Einteilung entschieden hat.
 
 Personen, die freiwillig Schutzdienst leisten wollen, müssen im Rekrutierungszentrum die Tauglichkeitsprüfung ablegen und ärztlich als schutzdiensttauglich
 erklärt werden.
-Art. 4
-Wohnsitzwechsel
+Art. 4 Wohnsitzwechsel
 1
 Bei einem Wechsel des Wohnsitzes wird die oder der Schutzdienstpflichtige
 in die zuständige ZSO des neuen Wohnsitzes eingeteilt.
@@ -88,8 +85,7 @@ ZSO ausserhalb des Wohnsitzes eingeteilt werden.
 Die ZSO der Wohnsitzgemeinde entscheidet über die Einteilung der Schutzdienstpflichtigen.
 
 3 Zuständigkeiten
-Art. 5
-Sicherheitsdirektion *
+Art. 5 Sicherheitsdirektion *
 1
 Die Sicherheitsdirektion, im Einvernehmen mit der Bildungs- und Kulturdirektion, *
 a
@@ -99,8 +95,7 @@ legt den Bedarf an kantonalen Kulturgüterschutzräumen zum Schutze der
 Sammlungen beweglicher Kulturgüter von öffentlichem Interesse fest,
 ordnet besondere Schutzmassnahmen für gefährdete Kulturgüter an.
 
-Art. 6
-BSM
+Art. 6 BSM
 1
 Das BSM ist die für den Zivilschutz zuständige Stelle der Sicherheitsdirektion. *
 
@@ -167,8 +162,7 @@ Es berät und unterstützt Vollzugsorgane und Private in Fragen des Kulturgüter
 Es sorgt für den Vollzug der Kulturgüterschutzmassnahmen des Zivilschutzes durch die zuständigen Stellen.
 Es erlässt Weisungen im Kulturgüterschutz.
 
-Art. 7
-Amt für Kultur
+Art. 7 Amt für Kultur
 1
 Das Amt für Kultur
 a
@@ -183,37 +177,32 @@ erstellt und verwaltet die entsprechenden Sicherstellungsdokumentationen,
 unterstützt die Gemeinden bei der Auswahl und Dokumentation der zu
 schützenden Kulturgüter von lokaler Bedeutung.
 
-Art. 8
-Staatsarchiv
+Art. 8 Staatsarchiv
 1
 Das Staatsarchiv ist die Fachstelle für die Betreuung der archivalischen Kulturgüter.
 2
 
-Die Aufgaben des Staatsarchivs im Kulturgüterschutz richten sich nach dem
-Gesetz vom 31. März 2009 über die Archivierung (ArchG)3).
-Art. 9
-Fachausschuss Zivilschutz (FAZS)
+Die Aufgaben des Staatsarchivs im Kulturgüterschutz richten sich der Archivierungsgesetzgebung. *
+Art. 9 Fachausschuss Zivilschutz (FAZS)
 1
 Der Fachausschuss Zivilschutz (FAZS) wird vom BSM zur Beratung von
 Grundsatzfragen des Zivilschutzes und von konkreten Projekten konsultiert.
 Dessen Mitglieder sind zudem für die Information der Zivilschutzkommandantinnen und Zivilschutzkommandanten in ihrer Verwaltungsregion zuständig.
-
-3)
-
-BSG 108.1
-
-5
 2
-
-521.11
-Der FAZS besteht aus
 
 a
 
+Der FAZS besteht aus
 je einer delegierten Zivilschutzkommandantin oder einem delegierten Zivilschutzkommandanten der fünf Verwaltungsregionen,
+
+5
+
+521.11
+
 b
-einer Vertreterin oder einem Vertreter der regionalen Ausbildungszentren,
 c
+
+einer Vertreterin oder einem Vertreter der regionalen Ausbildungszentren,
 einer Delegierten oder eines Delegierten des bernischen Zivilschutzverbandes sowie
 d
 Vertreterinnen und Vertretern des BSM.
@@ -222,9 +211,8 @@ Das BSM leitet den FAZS und führt dessen Sekretariat.
 4
 
 Die Mitglieder des FAZS sowie allfällig beigezogene Expertinnen und Experten werden gemäss der Verordnung vom 2. Juli 1980 über die Taggelder und
-Reiseentschädigungen der Mitglieder staatlicher Kommissionen4) entschädigt.
-Art. 10
-Gemeinden
+Reiseentschädigungen der Mitglieder staatlicher Kommissionen3) entschädigt.
+Art. 10 Gemeinden
 1
 Die Gemeinden sind namentlich verantwortlich für
 a
@@ -237,7 +225,7 @@ der erhöhten Bereitschaft durch den Kanton koordiniert überörtlich eingesetzt
 c * die Bereitstellung der personellen und materiellen Mittel, um gemäss Artikel 11 KBZG durch den Kanton koordiniert überörtlich eingesetzt werden
 zu können,
 d * die Ausbildung der Schutzdienstpflichtigen gemäss Kapitel 3.4 der Einführungsverordnung zum Bundesgesetz über den Bevölkerungsschutz und
-den Zivilschutz vom 25. November 2020 (EV BZG)5),
+den Zivilschutz vom 25. November 2020 (EV BZG)4),
 e
 die Bewilligung von freiwilligem Schutzdienst in den ZSO,
 f
@@ -248,8 +236,12 @@ h * die Wahl und die Ernennung der Kommandantin oder des Kommandanten
 der ZSO, der Leiterin oder des Leiters der Zivilschutzgeschäftsstelle sowie deren Stellvertreterinnen und Stellvertreter,
 i
 die Einhaltung der gesetzlich festgelegten Obergrenzen bezüglich zulässiger Diensttage der Schutzdienstpflichtigen,
+k
+die Erfassung der geleisteten Diensttage im Personalinformationssystem
+der Armee PISA gemäss den Vorgaben des Bundes und des BSM,
+
+3)
 4)
-5)
 
 BSG 152.256
 BSG 521.111
@@ -258,11 +250,9 @@ BSG 521.111
 
 6
 
-k
+l*
 
-die Erfassung der geleisteten Diensttage im Personalinformationssystem
-der Armee PISA gemäss den Vorgaben des Bundes und des BSM,
-l * den Entscheid über Schadenersatzansprüche und Rückgriffsforderungen
+den Entscheid über Schadenersatzansprüche und Rückgriffsforderungen
 betreffend Schäden, die bei Schutzdienstleistungen von Zivilschutzangehörigen in ihrem Zuständigkeitsbereich entstanden sind,
 m * die jährliche Meldung der in Artikel 6 Absatz 2 Buchstabe i erwähnten Organisationsstruktur der ZSO und deren Bestände ans BSM.
 2
@@ -273,8 +263,7 @@ b
 das Vorgehen bei der Zusammenlegung von ZSO mehrerer Gemeinden,
 die Bezeichnung der Kulturgüter von lokaler Bedeutung und die Genehmigung der entsprechenden Verzeichnisse.
 
-Art. 11
-Kantonale Formationen
+Art. 11 Kantonale Formationen
 1
 Die kantonalen Formationen erfüllen Aufgaben in folgenden Bereichen:
 a
@@ -303,19 +292,18 @@ in die kantonale Formation eingeteilt. *
 Schutzdienstleistende, die von Swiss Olympic definierten, dem Leistungsund Spitzensport zugehörigen Gruppierungen angehören, werden in die kantonale Formation eingeteilt. *
 
 4 Einsätze
-Art. 12
-Aufgebot
+Art. 12 Aufgebot
 1
 Die Gemeinden regeln mit der für den Zivilschutz zuständigen Stelle das Verfahren für Aufgebote von Schutzdienstpflichtigen gemäss Artikel 14 EV BZG. *
+2
+
+Das BSM kann eine ZSO zu überörtlichen Einsätzen verpflichten und die für
+den Zivilschutz zuständige Stelle der Gemeinde mit dem Aufgebot beauftragen.
 
 7
 
 521.11
 
-2
-
-Das BSM kann eine ZSO zu überörtlichen Einsätzen verpflichten und die für
-den Zivilschutz zuständige Stelle der Gemeinde mit dem Aufgebot beauftragen.
 3
 
 Es erstellt zur Sicherstellung der überörtlichen Hilfe bei Katastrophen oder in
@@ -325,8 +313,7 @@ Planung ist mehrjährig und wird mindestens ein Jahr im Voraus den ZSO bekannt g
 
 Die Aufgebotskompetenz für die kantonalen Formationen liegt beim BSM.
 
-Art. 13
-Aufgebotsform, Aufgebotsfrist
+Art. 13 Aufgebotsform, Aufgebotsfrist
 1
 Aufgebote zu Dienstleistungen des Zivilschutzes erfolgen in der Regel schriftlich und mindestens sechs Wochen vor dem Einsatz. In begründeten Ausnahmefällen sind kürzere Fristen zulässig. *
 2
@@ -336,12 +323,8 @@ verbindlich.
 3
 
 Ein mündliches oder technisch übermitteltes Aufgebot wird den Schutzdienstpflichtigen nachträglich in schriftlicher Form durch die aufbietende Stelle bestätigt.
-Art. 14 *
-
-…
-
-Art. 15
-Katastrophen, Notlagen und Grossereignisse
+Art. 14 * …
+Art. 15 Katastrophen, Notlagen und Grossereignisse
 1
 Einsätze bei Katastrophen, Notlagen und Grossereignissen gemäss Artikel 2
 KBZG umfassen *
@@ -355,21 +338,20 @@ g * die Unterstützung der Blaulichtorganisationen bei Grossereignissen,
 h * weitere Aufgaben im Auftrag der zivilen Führungsorgane.
 2
 Das zuständige zivile Führungsorgan entscheidet zusammen mit den zuständigen Organen der Gemeinden über das Einsatzende bei Katastrophen, Notlagen und Grossereignissen. *
-
-521.11
 Art. 16–17 *
 
-8
 …
 
+521.11
+
+8
+
 5 Ausbildung
-Art. 18
-Aufgebot
+Art. 18 Aufgebot
 1
 Aufgebote für Dienstleistungen nach Artikel 22 EV BZG erfolgen durch die gemäss Artikel 20 EV BZG zuständigen Stellen des Kantons oder der Gemeinden
 mindestens sechs Wochen vor Dienstbeginn. *
-Art. 19
-Wiederholungskurse
+Art. 19 Wiederholungskurse
 1
 Ziele der Wiederholungskurse sind *
 a
@@ -382,7 +364,8 @@ die Erhaltung und Vertiefung der Zusammenarbeit mit den Partnerorganisationen.
 2
 Die Gemeinden führen die Wiederholungskurse nach den Vorgaben des BSM
 durch.
-Art. 19a * Einsätze zugunsten der Gemeinschaft
+Art. 19a *
+Einsätze zugunsten der Gemeinschaft
 1
 Einsätze des Zivilschutzes zugunsten der Gemeinschaft haben die Vorgaben
 des Bundes zu erfüllen und sind beim BSM gemäss dessen Vorgaben spätestens 100 Tage vor Einsatzbeginn auf dem Dienstweg zu beantragen. In begründeten Ausnahmefällen beträgt die Frist 20 Tage vor Einsatzbeginn.
@@ -396,7 +379,7 @@ bewilligt die Einsätze zugunsten der Gemeinschaft auf lokaler, regionaler
 oder kantonaler Ebene durch Verfügung und
 b
 meldet die Daten zum Einsatz gemäss Artikel 56 der Verordnung vom
-11. November 2020 über den Zivilschutz (ZSV)6), dem BABS.
+11. November 2020 über den Zivilschutz (ZSV)5), dem BABS.
 3
 Bei grossen regionalen Einsätzen im Zusammenhang mit Grossanlässen
 muss das BSM zu deren Koordination beigezogen werden.
@@ -406,7 +389,7 @@ Einsätze, die durch mehrere ZSO unterstützt werden, werden durch das BSM
 koordiniert. Die Einsatzführung obliegt grundsätzlich der lokal zuständigen
 ZSO.
 
-6)
+5)
 
 SR 520.11
 
@@ -414,14 +397,12 @@ SR 520.11
 
 521.11
 
-Art. 20
-Empfehlung zur Weiterausbildung
+Art. 20 Empfehlung zur Weiterausbildung
 1
 Zu Weiterausbildungen werden nur Zivilschutzangehörige zugelassen, die im
 letzten Dienst entweder eine schriftliche Empfehlung der entsprechenden Ausbildungsinstitution oder des Zivilschutzkommandos erhalten haben, wobei der
 Entscheid beim Zivilschutzkommando liegt. *
-Art. 21
-Einreichung Jahresplanung und Ausbildungsprogramm
+Art. 21 Einreichung Jahresplanung und Ausbildungsprogramm
 1
 Die Jahresplanung für die Wiederholungskurse ist durch die Zivilschutzkommandos dem BSM jährlich bis zum 15. November gemäss Vorlage des
 Kantons schriftlich einzureichen. *
@@ -440,13 +421,11 @@ vorzulegen. *
 
 Das BSM prüft das Grobkonzept inhaltlich und genehmigt es.
 
-Art. 22
-Informationsveranstaltungen
+Art. 22 Informationsveranstaltungen
 1
 Das BSM führt Informationsveranstaltungen für die Kommandantinnen und
 Kommandanten der ZSO, für die Leiterinnen und Leiter der Zivilschutzgeschäftsstellen sowie für deren Stellvertreterinnen oder Stellvertreter durch.
-Art. 23
-Lehrpersonal
+Art. 23 Lehrpersonal
 1
 Das hauptamtliche Lehrpersonal der Zivilschutzausbildungszentren ist verpflichtet, die von Bund und Kanton angeordneten Vor- und Weiterbildungskurse
 zu besuchen.
@@ -461,8 +440,7 @@ das BSM bewilligt werden.
 10
 
 6 Dienstgrade und Funktionsbezeichnungen
-Art. 24
-Dienstgrade und Funktionsbezeichnungen
+Art. 24 Dienstgrade und Funktionsbezeichnungen
 1
 Die Dienstgrade und die Funktionsbezeichnungen sind im Anhang 1 geregelt. *
 2
@@ -477,21 +455,16 @@ Schutzdienstleistende im Grade eines Korporals und höher bilden das Kader.
 
 Wo vorhanden, werden Stellvertretungsfunktionen immer einen Dienstgrad
 tiefer eingereiht als die jeweilige Hauptfunktion.
-Art. 25
-
-Zivilschutzausbildungszentrumsleiterinnen und -leiter sowie
-hauptamtliche Instruktorinnen und Instruktoren
+Art. 25 Zivilschutzausbildungszentrumsleiterinnen und -leiter sowie hauptamtliche Instruktorinnen und Instruktoren
 1
 Die Leiterinnen und Leiter der Zivilschutzausbildungszentren bekleiden den
 Dienstgrad eines Majors, hauptamtliche Instruktorinnen und Instruktoren jenen
 eines Hauptmanns.
-Art. 26
-Beförderung des Kaders
+Art. 26 Beförderung des Kaders
 1
 Kadermitglieder können erst nach der erfolgreichen Absolvierung der entsprechenden Ausbildung, die für die Ausübung einer höheren Funktion notwendig
 ist, durch die zuständige Stelle befördert werden.
-Art. 27
-Beförderung ohne Zusatzausbildung
+Art. 27 Beförderung ohne Zusatzausbildung
 1
 Folgende Beförderungen können ohne Zusatzausbildung des Zivilschutzangehörigen durch die zuständige Stelle vollzogen werden:
 a
@@ -505,8 +478,7 @@ Leutnants zu Oberleutnants.
 Voraussetzung für eine Beförderung gemäss Absatz 1 ist eine überdurchschnittliche Qualifikation aus Ausbildungen und/oder Einsätzen, eine hohe
 Leistungsbereitschaft und die Absolvierung der jährlichen Ausbildungsdienste
 und der Einsätze.
-Art. 28
-Spezialistinnen und Spezialisten
+Art. 28 Spezialistinnen und Spezialisten
 1
 Die Spezialisten und Spezialistinnen sowie ihre Grade sind im Anhang 1 festgelegt. *
 2
@@ -523,9 +495,8 @@ Zur Erlangung einer Spezialistenfunktion ist eine vom BSM anerkannte Zusatzausbi
 Spezialisten wird ausschliesslich durch das BSM vorgenommen. *
 
 7 Finanzen
-Art. 29
-
-Kostentragung im überörtlichen Einsatz bei Katastrophen, Notlagen oder Grossereignissen
+Art. 29 Kostentragung im überörtlichen Einsatz bei Katastrophen, Notlagen
+oder Grossereignissen
 1
 Überörtliche Hilfe durch eine ZSO bei Katastrophen, in Notlagen oder bei
 Grossereignissen werden den Gesuchstellerinnen und Gesuchstellern mit einem Pauschalbetrag von 40 Franken pro Schutzdienstleistendem und Einsatztag verrechnet.
@@ -541,22 +512,19 @@ Spesen.
 
 Weitere Rechnungsstellungen erfolgen nach Aufwand und vorgängiger Absprache mit der Führungskoordinatorin oder dem Führungskoordinator des
 BSM.
-Art. 30
-Kostentragung für Instandstellungen
+Art. 30 Kostentragung für Instandstellungen
 1
 Überörtliche Hilfe durch eine ZSO für Instandstellungen wird den Gesuchstellerinnen und Gesuchstellern gemäss Offerte der dienstbringenden ZSO verrechnet.
-Art. 31
-Kostentragung für Einsätze zugunsten der Gemeinschaft
+Art. 31 Kostentragung für Einsätze zugunsten der Gemeinschaft
 1
 Bei einer überörtlichen Hilfe durch eine ZSO für Einsätze zugunsten der
 Gemeinschaft wird die Frage der Kostentragung in einer Leistungsvereinbarung mit den Gesuchstellerinnen und Gesuchstellern geregelt.
-Art. 32
-Kostentragung im Bereich der Ausbildung
+Art. 32 Kostentragung im Bereich der Ausbildung
 1
 Einsätze von Personal des BSM in der Ausbildung (Klassenlehrerinnen und
 Klassenlehrer usw.) werden den Leistungsbestellerinnen und Leistungsbestellern in Rechnung gestellt. Die Tarife richten sich nach der Verordnung vom 22.
-Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)7). *
-7)
+Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)6). *
+6)
 
 BSG 154.21
 
@@ -575,28 +543,25 @@ Kosten für Sold, Verpflegung, Transport, Unterkunft sowie weitere externe
 Kosten. Der Anspruch auf Erwerbsersatz ist gewährleistet. *
 
 8 Übergangs- und Schlussbestimmungen
-Art. 33
-Übergangsregelung
+Art. 33 Übergangsregelung
 1
 Solange eine ZSO nicht an die entsprechenden Systeme angeschlossen ist,
 entfällt die Verpflichtung zur Erfassung der geleisteten Diensttage im Personalinformationssystem der Armee PISA gemäss Artikel 10 Absatz 1 Buchstabe k.
-Art. 34
-Aufhebung eines Erlasses
+Art. 34 Aufhebung eines Erlasses
 1
 Die Kantonale Verordnung vom 27. Oktober 2004 über den Zivilschutz
 (Kantonale Zivilschutzverordnung, KZSV) (BSG 521.11) wird aufgehoben.
-Art. 35
-Inkrafttreten
+Art. 35 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 2
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
-Januar 19938) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Januar 19937) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 3. Dezember 2014
 
-8)
+7)
 
 BSG 103.1
 
@@ -866,6 +831,7 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+18.12.2024
 
 14
 Inkrafttreten
@@ -905,6 +871,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.02.2025
 
 Element
 Art. 10 Abs. 1, c
@@ -943,6 +910,7 @@ Art. 21 Abs. 4
 Art. 32 Abs. 1
 Art. 32 Abs. 3
 Anhang 1
+Art. 8 Abs. 2
 
 Änderung
 geändert
@@ -981,6 +949,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 20-130
@@ -1019,6 +988,7 @@ BAG-Fundstelle
 20-130
 20-130
 20-130
+25-002
 
 15
 
@@ -1053,6 +1023,7 @@ Art. 6 Abs. 2, l
 Art. 6 Abs. 2, m
 Art. 6 Abs. 2, o
 Art. 6 Abs. 2, p
+Art. 8 Abs. 2
 Art. 10 Abs. 1, c
 Art. 10 Abs. 1, d
 Art. 10 Abs. 1, g
@@ -1067,7 +1038,6 @@ Art. 12 Abs. 1
 Art. 13 Abs. 1
 Art. 14
 Art. 15 Abs. 1
-Art. 15 Abs. 1, a
 
 Beschluss
 03.12.2014
@@ -1097,7 +1067,7 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
-25.11.2020
+18.12.2024
 25.11.2020
 25.11.2020
 25.11.2020
@@ -1141,7 +1111,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
+01.02.2025
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1190,6 +1160,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -1199,7 +1170,6 @@ geändert
 geändert
 aufgehoben
 geändert
-eingefügt
 
 BAG-Fundstelle
 15-5
@@ -1229,7 +1199,7 @@ BAG-Fundstelle
 20-130
 20-130
 20-130
-20-130
+25-002
 20-130
 20-130
 20-130
@@ -1250,6 +1220,7 @@ BAG-Fundstelle
 16
 
 Element
+Art. 15 Abs. 1, a
 Art. 15 Abs. 1, b
 Art. 15 Abs. 1, c
 Art. 15 Abs. 1, d
@@ -1304,6 +1275,7 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+25.11.2020
 02.11.2016
 02.11.2016
 02.11.2016
@@ -1322,6 +1294,7 @@ Beschluss
 02.11.2016
 
 Inkrafttreten
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1371,6 +1344,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1402,6 +1376,7 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+20-130
 20-130
 20-130
 20-130

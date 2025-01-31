@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.11"
 title: "Kantonale Zivilschutzverordnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/242619/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20781"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la protection civile * (OCPCi)
-du 03.12.2014 (état au 01.01.2021)
+du 03.12.2014 (état au 01.02.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 47, alinéa 3, 62, alinéa 3, 82, alinéa 5 et 90 de la loi cantonale
@@ -31,8 +31,7 @@ Dans le domaine de la protection civile, la présente ordonnance règle l'organi
 les grades et les désignations des fonctions, ainsi que le financement.
 
 2 Principes et organisation
-Art. 2
-Structure standard
+Art. 2 Structure standard
 1
 Une organisation de protection civile (OPC) est généralement organisée en
 bataillon (structure standard) et comprend *
@@ -59,8 +58,7 @@ RSB 521.1
 
 2
 
-Art. 3
-Service volontaire
+Art. 3 Service volontaire
 1
 La personne qui désire s'engager volontairement dans la protection civile
 adresse une demande écrite à l'OPC compétente pour l'accomplissement de
@@ -80,8 +78,7 @@ l'OPC qui a statué sur l'incorporation.
 La personne qui désire s'engager volontairement dans la protection civile doit
 effectuer un test d'aptitude dans un centre de recrutement et être déclarée apte
 au service sur la base d'un avis médical.
-Art. 4
-Changement de domicile
+Art. 4 Changement de domicile
 1
 En cas de changement de domicile, la personne astreinte est incorporée dans
 l'OPC compétente pour sa nouvelle commune de domicile.
@@ -95,8 +92,7 @@ L'OPC de la commune de domicile décide de l'incorporation de la personne
 astreinte.
 
 3 Compétences
-Art. 5
-Direction de la sécurité *
+Art. 5 Direction de la sécurité *
 1
 D'entente avec la Direction de l'instruction publique et de la culture, la Direction de la sécurité *
 a
@@ -107,8 +103,7 @@ protection de collections de biens culturels meubles d'intérêt public;
 ordonne des mesures de protection particulières pour les biens culturels
 menacés.
 
-Art. 6
-OSSM
+Art. 6 OSSM
 1
 Au sein de la Direction de la sécurité, l'OSSM est l'unité en charge de la protection civile. *
 
@@ -181,8 +176,7 @@ veiller à l'exécution des mesures de protection, lorsqu'elles relèvent des
 services compétents de la protection civile;
 édicter des instructions en la matière.
 
-Art. 7
-Office de la culture
+Art. 7 Office de la culture
 1
 L'Office de la culture
 a
@@ -197,37 +191,33 @@ nationale et régionale;
 soutient les communes lors de la sélection et de la documentation des
 biens culturels d'importance locale à protéger.
 
-Art. 8
-Archives de l'État
+Art. 8 Archives de l'État
 1
 Les Archives de l'État constituent le service de prise en charge des biens
 culturels archivistiques.
 2
 
 Les tâches des Archives de l'État en matière de protection des biens culturels
-sont régies par la loi du 31 mars 2009 sur l'archivage (LArch)3).
-Art. 9
-Commission spéciale PCi
+sont régies par la législation sur l'archivage. *
+Art. 9 Commission spéciale PCi
 1
 La Commission spéciale PCi est consultée par l'OSSM sur des questions de
 principe relatives à la protection civile et dans le cadre de projets concrets. Ses
 membres sont chargés d'informer les commandants et commandantes de la
 protection civile de leur région administrative.
-
-3)
-
-RSB 108.1
-
-5
 2
-
-521.11
-La Commission spéciale PCi se compose
 
 a
 
+La Commission spéciale PCi se compose
 d'un commandant délégué ou d'une commandante déléguée de la protection civile pour chacune des cinq régions administratives,
+
+5
+
+521.11
+
 b
+
 d'un représentant ou d'une représentante des centres d'instruction régionaux,
 c
 d'un délégué ou d'une déléguée de l'Association bernoise pour la protection civile,
@@ -239,9 +229,8 @@ Elle est dirigée par l'OSSM qui en assure également le secrétariat.
 
 Les membres de la Commission spéciale PCi et les spécialistes éventuellement consultés sont indemnisés conformément à l'ordonnance du 2 juillet 1980
 concernant les indemnités journalières et de déplacement des membres des
-commissions cantonales4).
-Art. 10
-Communes
+commissions cantonales3).
+Art. 10 Communes
 1
 Les communes sont notamment responsables de
 a
@@ -256,16 +245,20 @@ c * fournir de tels moyens en vue d'intervenir à l'échelle supralocale sous la
 direction du canton, en application de l'article 11 LCPPCi;
 d * pourvoir à l'instruction des personnes astreintes, conformément au chapitre 3.4 de l'ordonnance du 25 novembre 2020 portant introduction de la
 loi fédérale sur la protection de la population et sur la protection civile (Oi
-LPPCi)5);
+LPPCi)4);
 e
 délivrer l'autorisation pour le service volontaire de protection civile dans
 les OPC;
 f
 régler les compétences de convocation et les compétences financières;
 g * régler les obligations et attributions du commandant ou de la commandante de l'OPC, de la personne responsable du secrétariat de la protection civile ainsi que de leurs suppléants et suppléantes;
-
+h * choisir et nommer le commandant ou la commandante de l'OPC, la personne responsable du secrétariat de la protection civile ainsi que leurs
+suppléants et suppléantes;
+i
+garantir le respect des limites légales concernant le nombre maximal de
+jours de service accomplis par les personnes astreintes;
+3)
 4)
-5)
 
 RSB 152.256
 RSB 521.111
@@ -274,12 +267,8 @@ RSB 521.111
 
 6
 
-h * choisir et nommer le commandant ou la commandante de l'OPC, la personne responsable du secrétariat de la protection civile ainsi que leurs
-suppléants et suppléantes;
-i
-garantir le respect des limites légales concernant le nombre maximal de
-jours de service accomplis par les personnes astreintes;
 k
+
 saisir les jours de service effectués dans le système d'information sur le
 personnel de l'armée (SIPA), selon les prescriptions de la Confédération
 et de l'OSSM;
@@ -295,8 +284,7 @@ régler la procédure de regroupement des OPC de plusieurs communes;
 désigner les biens culturels d'importance locale et d'approuver les listes
 correspondantes.
 
-Art. 11
-Formations cantonales
+Art. 11 Formations cantonales
 1
 Les formations cantonales accomplissent des tâches dans les domaines suivants:
 a
@@ -328,8 +316,7 @@ cantonale. *
 521.11
 
 4 Interventions
-Art. 12
-Convocation
+Art. 12 Convocation
 1
 Les communes règlent, d'entente avec le service en charge de la protection
 civile, la procédure applicable à la convocation des personnes astreintes,
@@ -348,8 +335,7 @@ leur est communiquée au moins un an à l'avance.
 
 Il est compétent pour les convocations adressées aux formations cantonales.
 
-Art. 13
-Forme de la convocation et délai
+Art. 13 Forme de la convocation et délai
 1
 Les convocations sont en règle générale effectuées par écrit, au moins six semaines avant le début de l'intervention. Des délais plus brefs sont admissibles
 dans des cas exceptionnels et dûment motivés. *
@@ -361,12 +347,8 @@ moyen technique ont force obligatoire.
 
 Le service chargé de la convocation confirme ultérieurement par écrit les
 convocations verbales ou transmises par un moyen technique.
-Art. 14 *
-
-…
-
-Art. 15
-Catastrophes, situations d'urgence et événements majeurs
+Art. 14 * …
+Art. 15 Catastrophes, situations d'urgence et événements majeurs
 1
 Les interventions prévues à l'article 2 LCPPCi en cas de catastrophes, de situations d'urgence ou d'événements majeurs comprennent *
 a*
@@ -398,13 +380,11 @@ Art. 16–17 *
 …
 
 5 Instruction
-Art. 18
-Convocation
+Art. 18 Convocation
 1
 Les convocations aux services prévus à l'article 22 Oi LPPCi sont effectuées
 par les services compétents du canton ou des communes en vertu de l'article 20 Oi LPPCi, au moins six semaines avant le début du service. *
-Art. 19
-Cours de répétition
+Art. 19 Cours de répétition
 1
 Les buts des cours de répétition sont les suivants: *
 a
@@ -418,7 +398,8 @@ partenaires.
 2
 Les communes assurent le déroulement des cours de répétition selon les
 prescriptions de l'OSSM.
-Art. 19a * Interventions en faveur de la collectivité
+Art. 19a *
+Interventions en faveur de la collectivité
 1
 Les interventions de la protection civile en faveur de la collectivité doivent être
 conformes aux exigences de la Confédération; elles font l'objet d'une demande
@@ -439,7 +420,7 @@ autorise les interventions en faveur de la collectivité au niveau local, régio
 b
 
 communique à l'OFPP les données relatives à l'intervention conformément à l'article 56 de l'ordonnance du 11 novembre 2020 sur la protection
-civile6).
+civile5).
 3
 Il doit être impliqué dans la coordination d'interventions d'envergure sur le
 plan régional, liées à des grandes manifestations.
@@ -447,16 +428,14 @@ plan régional, liées à des grandes manifestations.
 
 Il coordonne les interventions nécessitant le soutien de plusieurs OPC. La
 conduite incombe en principe à l'OPC compétente à raison du lieu.
-Art. 20
-Recommandation en vue de la poursuite de l'instruction
+Art. 20 Recommandation en vue de la poursuite de l'instruction
 1
 Seuls les membres de la protection civile ayant reçu, au cours de la dernière
 période de service, une recommandation écrite soit de l'organisme d'instruction
 correspondant soit du commandement de la protection civile sont admis en vue
 de la poursuite de l'instruction; la décision incombe au commandement de la
 protection civile. *
-Art. 21
-Remise de la planification annuelle et du programme d'instruction
+Art. 21 Remise de la planification annuelle et du programme d'instruction
 1
 La planification annuelle des cours de répétition doit être communiquée à
 l'OSSM au plus tard le 15 novembre de chaque année par les commandements de la protection civile sous forme écrite, au moyen du modèle cantonal. *
@@ -475,14 +454,13 @@ remise à ce dernier huit semaines avant le début du service. *
 
 L'OSSM approuve ce programme après examen de son contenu.
 
-Art. 22
-Séances d'information
+Art. 22 Séances d'information
 1
 L'OSSM met sur pied des séances d'information destinées aux commandants
 et commandantes des OPC, ainsi qu'aux responsables des secrétariats de la
 protection civile et à leurs suppléants et suppléantes.
 
-6)
+5)
 
 RS 520.11
 
@@ -490,8 +468,7 @@ RS 520.11
 
 10
 
-Art. 23
-Personnel d'instruction
+Art. 23 Personnel d'instruction
 1
 Le personnel d'instruction professionnel des centres d'instruction de la protection civile est tenu de se rendre aux cours de préparation et de perfectionnement ordonnés par la Confédération et le canton.
 2
@@ -500,8 +477,7 @@ Pour l'instruction relevant du Care Team et de la protection des biens culturels
 LCPPCi. L'OSSM peut accorder d'autres exceptions.
 
 6 Grades et désignations des fonctions
-Art. 24
-Grades et désignations des fonctions
+Art. 24 Grades et désignations des fonctions
 1
 Les grades et les désignations des fonctions sont réglés à l'annexe 1. *
 2
@@ -516,19 +492,16 @@ grade est égal ou supérieur à celui de caporal.
 
 Les personnes chargées d'une suppléance sont subordonnées d'un grade à
 celles exerçant les fonctions principales.
-Art. 25
-
-Responsables des centres d'instruction et instructeurs et instructrices professionnels
+Art. 25 Responsables des centres d'instruction et instructeurs et instructrices
+professionnels
 1
 Les responsables des centres d'instruction de protection civile ont le grade de
 major et les instructeurs et instructrices professionnels, celui de capitaine.
-Art. 26
-Promotion des cadres
+Art. 26 Promotion des cadres
 1
 Les cadres ne peuvent être promus par le service compétent qu'après avoir
 accompli l'instruction nécessaire à l'exercice de leur nouvelle fonction.
-Art. 27
-Promotion sans instruction complémentaire
+Art. 27 Promotion sans instruction complémentaire
 1
 Le service compétent peut accorder les grades suivants, même si les personnes promues n'ont pas suivi d'instruction complémentaire:
 a
@@ -549,8 +522,7 @@ Toute promotion prévue à l'alinéa 1 implique que la personne concernée ait
 fait la preuve de qualifications supérieures à la moyenne lors de formations et/
 ou d'interventions, d'un grand engagement, et qu'elle ait accompli les services
 annuels d'instruction et les interventions correspondantes.
-Art. 28
-Spécialistes
+Art. 28 Spécialistes
 1
 Les spécialistes et leurs grades sont réglés à l'annexe 1. *
 2
@@ -563,10 +535,7 @@ La nomination à une fonction de spécialiste est subordonnée à l'accomplissem
 compétence exclusive de ce dernier. *
 
 7 Financement
-Art. 29
-
-Prise en charge des frais d'interventions supralocales en cas de
-catastrophes, de situations d'urgence ou d'événements majeurs
+Art. 29 Prise en charge des frais d'interventions supralocales en cas de catastrophes, de situations d'urgence ou d'événements majeurs
 1
 L'aide supralocale apportée par des OPC en cas de catastrophes, de situations d'urgence ou d'événements majeurs est facturée, à raison d'un montant
 forfaitaire de 40 francs par personne astreinte et par jour, aux personnes et collectivités requérant l'intervention.
@@ -581,8 +550,7 @@ les repas de midi, le nettoyage des vêtements et les frais.
 
 D'autres montants peuvent être facturés en fonction des charges occasionnées, après discussion préalable avec le coordinateur ou la coordinatrice de
 conduite de l'OSSM.
-Art. 30
-Prise en charge des frais découlant de travaux de remise en état
+Art. 30 Prise en charge des frais découlant de travaux de remise en état
 1
 L'aide supralocale apportée par des OPC dans le cadre de travaux de remise
 en état est facturée aux personnes et collectivités requérant l'intervention de la
@@ -593,19 +561,17 @@ terrain.
 
 12
 
-Art. 31
-
-Prise en charge des frais consécutifs à des interventions en faveur de la collectivité
+Art. 31 Prise en charge des frais consécutifs à des interventions en faveur
+de la collectivité
 1
 Lors d'interventions en faveur de la collectivité menées par des OPC dans le
 cadre d'une aide supralocale, la répartition des frais est réglée par le biais
 d'une convention de prestations passée avec la personne ou collectivité requérante.
-Art. 32
-Prise en charge des frais d'instruction
+Art. 32 Prise en charge des frais d'instruction
 1
 Les interventions de membres du personnel de l'OSSM en matière d'instruction (maîtres et maîtresses de classe, etc.) sont facturées aux mandants; les
 tarifs sont régis par l'ordonnance du 22 février 1995 fixant les émoluments de
-l'administration cantonale (ordonnance sur les émoluments; OEmo)7). *
+l'administration cantonale (ordonnance sur les émoluments; OEmo)6). *
 2
 
 Le canton ne verse aucune indemnité pour les séances d'information visées à
@@ -618,28 +584,25 @@ supportent les frais relatifs à la solde, aux repas, au transport et à l'hébe
 gain est garanti. *
 
 8 Disposition transitoire et dispositions finales
-Art. 33
-Disposition transitoire
+Art. 33 Disposition transitoire
 1
 Tant qu'une OPC n'est pas raccordée aux systèmes correspondants, elle
 n'est pas soumise à l'obligation de saisir les jours de service effectués dans le
 système d'information sur le personnel de l'armée (SIPA), visée à l'article 10,
 alinéa 1, lettre k.
-Art. 34
-Abrogation d'un acte législatif
+Art. 34 Abrogation d'un acte législatif
 1
 L'ordonnance cantonale du 27 octobre 2004 sur la protection civile (OCPCi)
 (RSB 521.11) est abrogée.
-Art. 35
-Entrée en vigueur
+Art. 35 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2015.
 2
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)8) (publication extraordinaire).
+sur les publications officielles (LPO)7) (publication extraordinaire).
+6)
 7)
-8)
 
 RSB 154.21
 RSB 103.1
@@ -914,6 +877,7 @@ Décision
 25.11.2020
 25.11.2020
 25.11.2020
+18.12.2024
 
 521.11
 Entrée en vigueur
@@ -955,6 +919,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.02.2025
 
 Elément
 
@@ -1000,6 +965,7 @@ Art. 21 al. 4
 Art. 32 al. 1
 Art. 32 al. 3
 Annexe 1
+Art. 8 al. 2
 
 modifié
 introduit
@@ -1039,6 +1005,7 @@ modifié
 modifié
 modifié
 Contenu modifié
+modifié
 
 20-130
 20-130
@@ -1078,6 +1045,7 @@ Contenu modifié
 20-130
 20-130
 20-130
+25-002
 
 521.11
 
@@ -1126,6 +1094,7 @@ Art. 6 al. 2, l
 Art. 6 al. 2, m
 Art. 6 al. 2, o
 Art. 6 al. 2, p
+Art. 8 al. 2
 Art. 10 al. 1, c
 Art. 10 al. 1, d
 Art. 10 al. 1, g
@@ -1138,7 +1107,6 @@ Art. 11 al. 2a
 Art. 11 al. 3
 Art. 12 al. 1
 Art. 13 al. 1
-Art. 14
 
 première version
 modifié
@@ -1171,7 +1139,7 @@ modifié
 25.11.2020
 25.11.2020
 25.11.2020
-25.11.2020
+18.12.2024
 25.11.2020
 25.11.2020
 25.11.2020
@@ -1210,7 +1178,7 @@ modifié
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
+01.02.2025
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1254,6 +1222,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 abrogé
 introduit
@@ -1261,7 +1230,6 @@ introduit
 modifié
 modifié
 modifié
-abrogé
 
 20-130
 20-130
@@ -1288,7 +1256,7 @@ abrogé
 20-130
 20-130
 20-130
-20-130
+25-002
 20-130
 20-130
 20-130
@@ -1310,6 +1278,7 @@ Elément
 
 Décision
 
+Art. 14
 Art. 15 al. 1
 Art. 15 al. 1, a
 Art. 15 al. 1, b
@@ -1367,6 +1336,7 @@ Annexe 1
 25.11.2020
 25.11.2020
 25.11.2020
+25.11.2020
 02.11.2016
 02.11.2016
 02.11.2016
@@ -1385,6 +1355,7 @@ Annexe 1
 02.11.2016
 
 Entrée en vigueur
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1432,6 +1403,7 @@ Modification
 
 Référence ROB
 
+abrogé
 modifié
 introduit
 introduit
@@ -1471,6 +1443,7 @@ Titre et contenu
 modifiés
 Contenu modifié
 
+20-130
 20-130
 20-130
 20-130
