@@ -1,260 +1,169 @@
 ---
 jurisdiction: "ZH"
 number: "415.211"
-title: "Reglement über die Lehranstellungen von externen Lehrpersonen an der Universität Zürich"
+title: "Reglement über die Anstellung von externen Lehrpersonen an der Universität Zürich"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134317/de"
+version: "2025-02-01"
+source: "https://zh.odat.ch/cc/415.211-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24051"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-R über die Lehranstellungen von externen Lehrpersonen
+Reglement über die Anstellung von externen Lehrpersonen an der Universität Zürich (LPR-UZH)[^1]
 
-415.211
+(vom 29. August 2016)[^2]
 
-Reglement
-über die Lehranstellungen von externen
-Lehrpersonen an der Universität Zürich
-(vom 29. August 2016)1
 Der Universitätsrat,
-gestützt auf § 11 Abs. 2 des Universitätsgesetzes vom 15. März 1998
-(UniG)2, § 17 der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)3 und § 17 Abs. 2 der Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)4,
+
+gestützt auf § 11 Abs. 2 des Universitätsgesetzes vom 15. März 1998 (UniG)[^3], § 17 der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^4] und § 17 Abs. 2 der Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^5],
+
 beschliesst:
 
-A. Grundlagen
-§ 1. 1 Dieses Reglement gilt für die gemäss § 17 UniO und § 17 Geltungsbereich
-PVO-UZH privatrechtlich angestellten externen Lehrpersonen sowie
-sinngemäss für die in § 19 dieses Reglements genannten privatrechtlich Beauftragten.
-2 Soweit der Arbeitsvertrag gemäss § 5 oder dieses Reglement
-keine Regelungen enthalten, richtet sich das Arbeitsverhältnis nach
-dem Obligationenrecht (OR)5.
-3 Dieses Reglement gilt sinngemäss auch für Lehrtätigkeiten im
-Stundenlohn.
-4 Dieses Reglement gilt nicht für jene Privatdozierenden und Titularprofessorinnen und Titularprofessoren, die im Rahmen ihrer Venia
-Legendi Lehrveranstaltungen ausserhalb von Studienprogrammen anbieten.
-§ 2. Die Lehrveranstaltungen von Lehrangestellten nach diesem Lehrtätigkeit
-Reglement sind Bestandteil der von der jeweiligen Fakultät durch- im Rahmen
-von Studiengeführten Studienprogramme.
-programmen
-§ 3. Voraussetzungen für Lehranstellungen sind in der Regel ein Qualifikation
-akademischer Abschluss einer anerkannten Hochschule und eine Spe- der Lehrzialisierung in dem Themenbereich, dem die Lehrveranstaltung gewid- angestellten
-met ist. Die Lehrangestellten legen auf Verlangen die entsprechenden
-Zeugnisse vor.
+# A. Grundlagen
 
-1. 7. 17 - 97
+###### § 1[^1] Geltungsbereich und Gegenstand
 
-1
+<sup>1</sup> Dieses Reglement gilt für die privatrechtlich angestellten externen Lehrpersonen (§ 17 UniO[^3] und § 17 PVO-UZH[^4]). Es gilt sinngemäss für die privatrechtlich Beauftragten gemäss § 19.
 
-415.211
+<sup>2</sup> Die Anstellung erfolgt durch Arbeitsvertrag. Enthalten der Vertrag oder dieses Reglement keine Regelungen, richtet sich das Arbeitsverhältnis nach dem Obligationenrecht (OR)[^6].
 
-R über die Lehranstellungen von externen Lehrpersonen
+<sup>3</sup> Dieses Reglement gilt sinngemäss auch für Lehrtätigkeiten im Stundenlohn.
 
-B. Arbeitsverhältnis
-Zuständigkeit
+<sup>4</sup> Dieses Reglement gilt nicht für jene Privatdozierenden und Titularprofessorinnen und Titularprofessoren, die Lehrveranstaltungen ausserhalb von Studienprogrammen anbieten.
 
-§ 4. 1 Die Lehranstellungen werden zuhanden der Abteilung Personal von den verantwortlichen Organisationseinheiten vorbereitet.
-Diese stellen sicher, dass die vorgesehenen Lehrangestellten die Anforderungen gemäss § 3 erfüllen.
-2 Der Arbeitsvertrag sowie dessen allfällige Änderungen werden
-von der oder dem Lehrangestellten und von der zuständigen Person
-der Abteilung Personal unterzeichnet. Die Delegation dieser Anstellungs- und Änderungskompetenz von der Abteilung Personal an die
-Fakultäten ist möglich.
-3 Lehrangestellte sind organisatorisch einer oder einem Vorgesetzten unterstellt, die oder der von der zuständigen Fakultät bestimmt
-wird.
-4 Für die Kündigung seitens der Arbeitgeberin sowie für die Aufhebungsvereinbarung mit der oder dem Lehrangestellten ist die Unterzeichnung durch die zuständige Person der Abteilung Personal erforderlich.
+###### § 2 Lehrtätigkeit im Rahmen von Studienprogrammen
 
-Dauer
+Die Lehrveranstaltungen von Lehrpersonen[^1] nach diesem Reglement sind Bestandteil der von der jeweiligen Fakultät durchgeführten Studienprogramme.
 
-§ 5. 1 Mit externen Lehrpersonen wird ein unbefristeter privatrechtlicher Arbeitsvertrag mit variablem Lehrpensum abgeschlossen.
-Gemäss Arbeitsvertrag kann das Lehrpensum während der gesamten
-Vertragsdauer variieren oder allenfalls für ein oder mehrere Semester
-ganz entfallen.
-2 In begründeten Fällen, namentlich wenn von Anbeginn nur ein
-kurzfristiger Einsatz von einem oder zwei Semestern geplant ist, kann
-ein befristeter Arbeitsvertrag abgeschlossen werden. Danach kann nur
-noch einmal ein weiterer befristeter Arbeitsvertrag für ein oder zwei
-Semester abgeschlossen werden. Wird danach das Arbeitsverhältnis
-weitergeführt, wird ein unbefristeter Arbeitsvertrag gemäss Abs. 1 abgeschlossen.
+###### § 3[^1] Qualifikation der externen Lehrpersonen
 
-Lehrpensum
+Voraussetzungen für Lehranstellungen sind in der Regel ein akademischer Abschluss einer anerkannten Hochschule und eine Spezialisierung in dem Themenbereich, dem die Lehrveranstaltung gewidmet ist. Die Lehrpersonen legen auf Verlangen die entsprechenden Zeugnisse vor.
 
-§ 6. Inhalt und Umfang des Lehrpensums werden von den verantwortlichen Organisationseinheiten den Lehrangestellten frühzeitig
-im Rahmen der Lehrplanung schriftlich mitgeteilt, nach Möglichkeit
-spätestens drei Monate vor Semesterbeginn.
+# B. Arbeitsverhältnis
 
-C. Rechte und Pflichten der Lehrangestellten
-Aufgabenbereich
+###### § 4[^1] Zuständigkeit
 
-§ 7. Der Aufgabenbereich umfasst die Vorbereitung und die
-Durchführung der Lehrveranstaltung sowie die Durchführung von allfälligen Leistungskontrollen.
+<sup>1</sup> Die Lehranstellungen werden zuhanden der Abteilung Personal von den verantwortlichen Organisationseinheiten vorbereitet. Diese stellen sicher, dass die vorgesehenen Lehrpersonen die Anforderungen gemäss § 3 erfüllen.
 
-2
+<sup>2</sup> Der Arbeitsvertrag sowie dessen allfällige Änderungen werden von der Lehrperson und von der zuständigen Person der Abteilung Personal unterzeichnet.
 
-R über die Lehranstellungen von externen Lehrpersonen
+<sup>3</sup> Lehrpersonen sind organisatorisch einer Person unterstellt, die von der zuständigen Fakultät bestimmt wird.
 
-415.211
+<sup>4</sup> Für die Kündigung seitens der Arbeitgeberin sowie für die Aufhebungsvereinbarung mit der Lehrperson ist die Unterzeichnung durch die zuständige Person der Abteilung Personal erforderlich.
 
-§ 8. 1 Die Lehrangestellten führen Leistungskontrollen durch, so- Leistungsfern diese Bestandteil der Lehrveranstaltung sind, und melden deren kontrollen
-Ergebnisse in der vorgesehenen Frist an die von der verantwortlichen
-Organisationseinheit bezeichnete Stelle.
-2 Form, Durchführungsart und Zeitpunkt der Leistungskontrollen
-richten sich nach den Vorgaben der Fakultät bzw. der verantwortlichen
-Organisationseinheit.
-§ 9. 1 Die Lehrveranstaltungen unterliegen der regelmässigen stu- Qualitätssicherung
-dentischen Lehrveranstaltungsbeurteilung.
-2 Weitere Massnahmen zur Qualitätssicherung, namentlich bei der
-erstmaligen Durchführung einer Lehrveranstaltung, können von der
-verantwortlichen Organisationseinheit festgelegt werden.
-§ 10. Der Bruttolohn richtet sich nach den vom Universitätsrat Lohn
-festgelegten Ansätzen, die in den Einreihungsrichtlinien im Anhang
-dieses Reglements aufgeführt sind.
-§ 11. 1 Die Lehrangestellten führen die Lehrveranstaltungen, wie Arbeitszeit
-semesterweise mitgeteilt, im vereinbarten Umfang zu den vorgesehenen Zeiten durch.
-2 Durch Vorgabe seitens der verantwortlichen Organisationseinheit oder im Einverständnis mit dieser können die Lehrveranstaltungen in einem oder mehreren zeitlichen Blöcken stattfinden.
-§ 12. 1 Kommt eine Lehrveranstaltung nicht zustande, entfällt der Annullation und
-Lohnanspruch gemäss Arbeitsvertrag. Die verantwortliche Organisa- Kündigung
-tionseinheit legt den Umfang der Entschädigung für bereits erbrachte
-Leistungen fest.
-2 Führt die bzw. der Lehrangestellte die geplante Lehrveranstaltung
-nicht oder nur teilweise durch, hat sie bzw. er dies umgehend der verantwortlichen Organisationseinheit zu melden. Der Lohnanspruch entfällt ganz oder reduziert sich aufgrund der bereits geleisteten Arbeit.
-§ 13 dieses Reglements bleibt vorbehalten.
-3 Die verantwortliche Organisationseinheit überprüft regelmässig,
-ob das Arbeitsverhältnis noch weiter bestehen soll. Wenn das nicht der
-Fall ist, z.B. wenn durch Änderungen des Studienprogramms die Lehrveranstaltung entfällt oder wenn die Lehrleistung unzulänglich ist,
-beantragt die verantwortliche Organisationseinheit die Kündigung des
-unbefristeten Vertrags durch die Abteilung Personal.
-§ 13. Die Lohnfortzahlung der UZH bei Arbeitsverhinderung Lohnfortzahlung
-wie Mutterschaft, Krankheit oder Unfall richtet sich nach Art. 324 a bei Arbeitsund 324 b OR5. Eine weitergehende Krankentaggeldversicherung ist verhinderung
-Sache der oder des Lehrangestellten.
-1. 7. 17 - 97
+###### § 5[^1] Dauer und Lehrpensum
 
-3
+<sup>1</sup> Das Arbeitsverhältnis der Lehrpersonen ist unbefristet. Das Lehrpensum ist variabel. Es kann während der gesamten Vertragsdauer variieren oder für ein oder mehrere Semester entfallen.
 
-415.211
-Unfallversicherung
+<sup>2</sup> In besonderen Fällen, namentlich wenn von Anbeginn ein zeitlich begrenzter Einsatz geplant ist, kann das Arbeitsverhältnis bis zu einer Gesamtdauer von höchstens drei Jahren befristet werden. Das Lehrpensum kann während der gesamten Vertragsdauer variieren.
 
-R über die Lehranstellungen von externen Lehrpersonen
+<sup>3</sup> Das befristete Arbeitsverhältnis kann einmal verlängert werden, darf aber die Gesamtdauer gemäss Abs. 2 nicht überschreiten.
 
-§ 14. Die oder der Lehrangestellte ist gegen Berufsunfälle versichert. Bei äquivalenter wöchentlicher Arbeitszeit über 8 Stunden ist
-sie oder er auch gegen Nichtberufsunfälle versichert (Art. 1 a Abs. 1
-UVG6, Art. 13 Abs. 1 UVV7).
+###### § 6[^1] Mitteilung des Lehrpensums
 
-D. Übrige Bestimmungen
-Altersgrenze
+Inhalt und Umfang des Lehrpensums werden von den verantwortlichen Organisationseinheiten mit den Lehrpersonen frühzeitig im Rahmen der Lehrplanung vereinbart und von der Abteilung Personal schriftlich mitgeteilt, nach Möglichkeit spätestens zwei Monate vor Semesterbeginn.
 
-§ 15. Lehrangestellte können in der Regel bis zum Ende jenes
-Semesters lehren, in dem sie das ordentliche Pensionierungsalter erreichen. Ausnahmen regelt die zuständige Fakultät. Dabei richtet sie sich
-nach den gesamtuniversitären Vorgaben der Universitätsleitung.
+# C. Rechte und Pflichten der Lehrpersonen[^1]
 
-Spesenentschädigung
+###### § 7[^1] Aufgabenbereich
 
-§ 16. Auslagen für Anreise, Verpflegung und Unterkunft von Lehrangestellten werden in der Regel nicht ersetzt. In besonderen Fällen
-kann die Fakultät nach vorheriger Vereinbarung die Auslagen gemäss
-den Bedingungen und Ansätzen im Spesenreglement der UZH ersetzen.
+Der Aufgabenbereich umfasst die Vorbereitung und die Durchführung der Lehrveranstaltung sowie die Durchführung von Leistungskontrollen.
 
-Urheberrechte
+###### § 8 Leistungskontrollen
 
-§ 17. Das Urheberrecht an den von den Lehrangestellten erarbeiteten Unterlagen für den Unterricht verbleibt bei der Verfasserin oder
-dem Verfasser.
+<sup>1</sup> Die Lehrpersonen melden die Ergebnisse der Leistungskontrollen in der vorgesehenen Frist an die von der verantwortlichen Organisationseinheit bezeichnete Stelle.[^1]
 
-Sicherheitsund weitere
-Vorschriften
+<sup>2</sup> Form, Durchführungsart und Zeitpunkt der Leistungskontrollen richten sich nach den Vorgaben der Fakultät bzw. der verantwortlichen Organisationseinheit.
 
-§ 18. Die oder der Lehrangestellte verpflichtet sich, die an der
-UZH geltenden betrieblichen Vorschriften, insbesondere Sicherheitsund Zutrittsbestimmungen, die Allgemeine Hausordnung sowie die
-Bestimmungen über den Einsatz und die Nutzung von Informatikmitteln der UZH einzuhalten. Sie oder er beachtet die datenschutzrechtlichen Vorgaben der UZH im Rahmen des kantonalen Datenschutzrechts.
+###### § 9 Qualitätssicherung
 
-E. Ausnahmefälle
-Privatrechtliche
-Aufträge
+<sup>1</sup> Die Lehrveranstaltungen unterliegen der regelmässigen studentischen Lehrveranstaltungsbeurteilung.
 
-§ 19. Wenn aufgrund rechtlicher oder vertraglicher Bestimmungen eine Lehranstellung im Sinne dieses Reglements nachweislich nicht
-möglich ist, kann die Lehrveranstaltung in Ausnahmefällen auch im Rahmen eines privatrechtlichen Auftrags durchgeführt werden, namentlich wenn die Haupttätigkeit ausserhalb der UZH zusätzliche Anstellungen verbietet.
+<sup>2</sup> Weitere Massnahmen zur Qualitätssicherung, namentlich bei der erstmaligen Durchführung einer Lehrveranstaltung, können von der verantwortlichen Organisationseinheit festgelegt werden.
 
-4
+###### § 10[^1] Lohn
 
-R über die Lehranstellungen von externen Lehrpersonen
+<sup>1</sup> Bei der Festsetzung des Lohnes orientieren sich die Fakultäten an den Richtwerten, die im Anhang dieses Reglements aufgeführt sind.
 
-415.211
+<sup>2</sup> Die Fakultäten können von den Richtwerten aus sachlich vertretbaren Gründen angemessen nach oben oder unten abweichen. Sie berücksichtigen bei der Lohnfestsetzung insbesondere die folgenden Kriterien:
 
-F. Schlussbestimmung
-§ 20. Dieses Reglement tritt am 1. August 2017 in Kraft.
+- a. Aufwand für die Vorbereitung und Durchführung der Lehrveranstaltung sowie für die Leistungskontrollen,
+- b. Qualifikation und besondere Kompetenzen der Lehrperson,
+- c. Berufserfahrung der Lehrperson,
+- d. Einsatz als Stellvertretung,
+- e. besonderes fachliches Interesse der Fakultät an einer Lehrperson.
 
-1
+###### § 11 Arbeitszeit
 
-OS 72, 5; Begründung siehe ABl 2016-09-16.
-LS 415.11.
-3 LS 415.111.
-4 LS 415.21.
-5 SR 220.
-6 SR 832.20.
-7 SR 832.202.
-2
+<sup>1</sup> Die Lehrpersonen führen die Lehrveranstaltungen im vereinbarten Umfang zu den vorgesehenen Zeiten durch.[^1]
 
-1. 7. 17 - 97
+<sup>2</sup> Durch Vorgabe seitens der verantwortlichen Organisationseinheit oder im Einverständnis mit dieser können die Lehrveranstaltungen in einem oder mehreren zeitlichen Blöcken stattfinden.
 
-5
+###### § 12[^1] Annullation und Kündigung
 
-415.211
+<sup>1</sup> Kommt eine Lehrveranstaltung nicht zustande, entfällt der Lohnanspruch gemäss Arbeitsvertrag. Die verantwortliche Organisationseinheit legt den Umfang der Entschädigung für bereits erbrachte Leistungen fest.
 
-R über die Lehranstellungen von externen Lehrpersonen
+<sup>2</sup> Führt die Lehrperson die geplante Lehrveranstaltung nicht oder nur teilweise durch, hat sie dies umgehend der verantwortlichen Organisationseinheit zu melden. Der Lohnanspruch entfällt ganz oder reduziert sich aufgrund der bereits geleisteten Arbeit. § 13 bleibt vorbehalten.
 
-Anhang: Einreihungsrichtlinien gemäss § 10
-Entschädigung1 Monatlicher
-pro Semester- Betrag
-Einreihung wochenstunde pro SWS2
-Klasse
-(SWS)
+<sup>3</sup> Die verantwortliche Organisationseinheit überprüft regelmässig, ob das Arbeitsverhältnis noch weiter bestehen soll. Wenn das nicht der Fall ist, beantragt die verantwortliche Organisationseinheit die Kündigung des unbefristeten oder befristeten Arbeitsverhältnisses durch die Abteilung Personal.
 
-Gemäss URB vom 29. März 2004
+<sup>4</sup> Das Arbeitsverhältnis kann von beiden Parteien mit einer Kündigungsfrist von drei Monaten auf das Ende eines Semesters gekündigt werden.
 
-Funktion
+###### § 13 Lohnfortzahlung bei Arbeitsverhinderung
 
-Ordinarien anderer Universitäten
+Die Lohnfortzahlung der UZH bei Arbeitsverhinderung wie Mutterschaft, Krankheit oder Unfall richtet sich nach Art. 324 a und 324 b OR[^6]. Eine weitergehende Krankentaggeldversicherung ist Sache der Lehrperson[^1].
 
-Lehrangestellte/r A
+###### § 14 Unfallversicherung
 
-Fr. 5040
+Die Lehrperson[^1] ist gegen Berufsunfälle versichert. Bei äquivalenter wöchentlicher Arbeitszeit über 8 Stunden ist sie oder er auch gegen Nichtberufsunfälle versichert (Art. 1a Abs. 1 UVG[^7], Art. 13 Abs. 1 UVV[^8]).
 
-Fr. 840
+# D. Übrige Bestimmungen
 
-Extraordination anderer Universitäten, externe Lehrangestellte/r B
-Titularprofessorinnen und -professoren,
-Privatdozentinnen und -dozenten
-und Klinische Dozentinnen und Dozenten
+###### § 15[^1] Pensionierungsalter und Wiederanstellung
 
-Fr. 4200
+<sup>1</sup> Das Arbeitsverhältnis endet am Ende des Semesters, in dem das ordentliche Pensionierungsalter erreicht wird.
 
-Fr. 700
+<sup>2</sup> Die Lehrpersonen können nach Erreichen des ordentlichen Pensionierungsalters befristet wiederangestellt werden. Es besteht kein Anspruch auf Wiederanstellung. Die Wiederanstellung begründet ein neues Arbeitsverhältnis mit Verlängerungsmöglichkeit.
 
-Externe Oberärztinnen und -ärzte,
-Lehrangestellte/r C
-Chefärztinnen und -ärzte,
-Konsiliarärztinnen und -ärzte
-Externe Oberassistentinnen und -assistenten,
-Postdoktorandinnen und Postdoktoranden,
-Wissenschaftliche Mitarbeiterinnen und
-Mitarbeiter
-Externe Konservatorinnen und Konservatoren,
-Fachdidaktikerinnen und -didaktiker, Lehrangestellte für Oberstufe und Berufsschule
+###### § 16 Spesenentschädigung
 
-Fr. 3960
+Auslagen für Anreise, Verpflegung und Unterkunft von Lehrpersonen[^1] werden in der Regel nicht ersetzt. In besonderen Fällen kann die Fakultät nach vorheriger Vereinbarung die Auslagen gemäss den Bedingungen und Ansätzen im Spesenreglement der UZH ersetzen.
 
-Fr. 660
+###### § 17 Urheberrechte
 
-Externe Assistentinnen und Assistenten/
-Doktorandinnen und Doktoranden
+Das Urheberrecht an den von den Lehrpersonen[^1] erarbeiteten Unterlagen für den Unterricht verbleibt bei der Verfasserin oder dem Verfasser.
 
-Fr. 3360
+###### § 18 Sicherheits- und weitere Vorschriften
 
-Fr. 560
+Die Lehrperson[^1] verpflichtet sich, die an der UZH geltenden betrieblichen Vorschriften, insbesondere Sicherheits- und Zutrittsbestimmungen, die Allgemeine Hausordnung sowie die Bestimmungen über den Einsatz und die Nutzung von Informatikmitteln der UZH einzuhalten. Sie oder er beachtet die datenschutzrechtlichen Vorgaben der UZH im Rahmen des kantonalen Datenschutzrechts.
 
-1
-2
+# E. Ausnahmefälle
 
-Lehrangestellte/r D
+###### § 19 Privatrechtliche Aufträge
 
-Pauschalentschädigung jeweils am Ende des Semesters
-Monatlich ausbezahlter Betrag, wenn Gesamtbetrag das BVG-Minimum überschreitet
+Wenn aufgrund rechtlicher oder vertraglicher Bestimmungen eine Lehranstellung im Sinne dieses Reglements nachweislich nicht möglich ist, kann die Lehrveranstaltung in Ausnahmefällen auch im Rahmen eines privatrechtlichen Auftrags durchgeführt werden, namentlich wenn die Haupttätigkeit ausserhalb der UZH zusätzliche Anstellungen verbietet.
 
-6
+# F. Schlussbestimmung
+
+###### § 20[^1] Schlussbestimmung
+
+Die Änderungen vom 16. Mai 2024 gelten auch für die bereits bestehenden Arbeitsverhältnisse, § 10 unter Einhaltung der Kündigungsfrist gemäss § 12 Abs. 4.
+
+# Anhang: Richtwerte gemäss § 10[^1]
+
+| **Lehrpersonen gemäss § 17 der Universitätsordnung der Universität**<br>**Zürich (UniO)** | Funktion | Personengruppe | Richtwert pro Semesterwochenstunde (SWS) in Franken | Monatlicher Richtwert pro SWS in Franken |
+|---|---|---|---|---|
+| Professorinnen und Professoren anderer<br>Universitäten (einschliesslich Assistenzprofessorinnen und Assistenzprofessoren) | Lehrperson | A | 5340 | 890 |
+| Titularprofessorinnen und Titularprofessoren, Privatdozierende und Klinische<br>Dozierende, die nicht bereits an der Universität Zürich angestellt sind | Lehrperson | B | 4440 | 740 |
+| Externe Ärztinnen und Ärzte, externe<br>Oberassistierende, externe Postdoktorierende, externe wissenschaftliche Mitarbeitende, externe, an anderen Institutionen angestellte Lehrpersonen sowie<br>weitere externe Fachexpertinnen und<br>Fachexperten | Lehrperson | C | 4200 | 700 |
+| Externe Assistierende und Doktorierende | Lehrperson | D | 3540 | 590 |
+
+[^1]: Fassung gemäss URB vom 16. Mai 2024 (OS 79, 288; ABl 2024-05-31). In Kraft seit 1. Februar 2025.
+[^2]: OS 72, 5; Begründung siehe ABl 2016-09-16.
+[^3]: LS 415.11.
+[^4]: LS 415.111.
+[^5]: LS 415.21.
+[^6]: SR 220.
+[^7]: SR 832.20.
+[^8]: SR 832.202.
