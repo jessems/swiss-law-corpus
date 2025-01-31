@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8590/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über das Grundbuch
 
 (ARGBG)
 
-vom 09.12.1986 (Fassung in Kraft getreten am 01.03.2024)
+vom 09.12.1986 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,29 +29,29 @@ beschliesst:
 
 ## 1.1 Grundbuchkreise und Organisation der Grundbuchämter
 
-###### Art. 1 Belange der Grundbuchämter (Art. 2 GBG)
+###### Art. 1 Belange der Grundbuchämter (Art. 2 GBG[^1])
 
 <sup>1</sup> Die Finanzdirektion (die Direktion) und die Aufsichtsbehörde über das Grundbuch (die Aufsichtsbehörde) hören die Freiburger Vereinigung der Grundbuchverwalterinnen und Grundbuchverwalter in wichtigen Fragen der Grundbuchführung an. Sie können den Vorstand der Vereinigung mit Aufgaben betrauen, die alle Grundbuchämter des Kantons betreffen.
 
-###### Art. 2 Ausstand (Art. 3 GBG)
+###### Art. 2 Ausstand (Art. 3 GBG[^2])
 
 <sup>1</sup> Die Gesetzgebung über das Staatspersonal regelt den Ausstand der Grundbuchverwalterinnen und Grundbuchverwalter.
 
 ## 1.2 Aufsichtsbehörde über das Grundbuch
 
-###### Art. 3 Sitz (Art. 8 GBG)
+###### Art. 3 Sitz (Art. 8 GBG[^3])
 
 <sup>1</sup> Die Aufsichtsbehörde hat ihren Sitz bei der Direktion in Freiburg.
 
-###### Art. 4 Wählbarkeit (Art. 8 GBG)
+###### Art. 4 Wählbarkeit (Art. 8 GBG[^4])
 
-<sup>1</sup> Die allgemeinen Voraussetzungen für die Wählbarkeit der Mitglieder der Aufsichtsbehörde richten sich nach den Artikeln 9, 10 und 15 ff. des Justizgesetzes.
+<sup>1</sup> Die allgemeinen Voraussetzungen für die Wählbarkeit der Mitglieder der Aufsichtsbehörde richten sich nach den Artikeln 9, 10 und 15 ff. des Justizgesetzes[^5].
 
-###### Art. 5 Organisation (Art. 8 GBG) – Präsidium und Vizepräsidium
+###### Art. 5 Organisation (Art. 8 GBG[^6]) – Präsidium und Vizepräsidium
 
 <sup>1</sup> Die Aufsichtsbehörde bezeichnet ihre Präsidentin oder ihren Präsidenten und ihre Vizepräsidentin oder ihren Vizepräsidenten.
 
-###### Art. 6 Organisation (Art. 8 GBG) – Sekretärin oder Sekretär a) Bezeichnung
+###### Art. 6 Organisation (Art. 8 GBG[^7]) – Sekretärin oder Sekretär a) Bezeichnung
 
 <sup>1</sup> Die Aufsichtsbehörde bezeichnet eine Sekretärin oder einen Sekretär, die oder den sie unter ihren Mitgliedern bestimmen kann. Bei Verhinderung oder Ausstand dieser Person kann sie eine Sekretärin oder einen Sekretär ad hoc bestimmen.
 
@@ -59,15 +59,15 @@ beschliesst:
 
 <sup>3</sup> Die Bezeichnung der Sekretärin oder des Sekretärs wird der Direktion mitgeteilt.
 
-###### Art. 7 Organisation (Art. 8 GBG) – Sekretärin oder Sekretär b) Tätigkeit
+###### Art. 7 Organisation (Art. 8 GBG[^8]) – Sekretärin oder Sekretär b) Tätigkeit
 
 <sup>1</sup> Die Sekretärin oder der Sekretär führt die Protokolle der Sitzungen und Inspektionen, besorgt die Redaktion und den Versand der Entscheide und Akten der Aufsichtsbehörde und erledigt die übrigen Aufgaben, die ihr oder ihm von der Präsidentin oder vom Präsidenten der Aufsichtsbehörde anvertraut werden.
 
 ###### Art. 8 …
 
-###### Art. 9 Entschädigung (Art. 8 GBG)
+###### Art. 9 Entschädigung (Art. 8 GBG[^9])
 
-<sup>1</sup> Die Mitglieder und die Sekretärin oder der Sekretär der Aufsichtsbehörde werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates festgesetzt.
+<sup>1</sup> Die Mitglieder und die Sekretärin oder der Sekretär der Aufsichtsbehörde werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates[^10] festgesetzt.
 
 ###### Art. 10 …
 
@@ -77,30 +77,30 @@ beschliesst:
 
 ###### Art. 13 …
 
-###### Art. 14 Aufgaben (Art. 10 GBG) – Inspektionen
+###### Art. 14 Aufgaben (Art. 10 GBG[^11]) – Inspektionen
 
 <sup>1</sup> Bei der Inspektion der Grundbuchämter prüft die Aufsichtsbehörde insbesondere die Führung und die Aufbewahrung des Hauptbuches, der ergänzenden Dokumente und des Tagebuches. Sie weist die Grundbuchverwalterin oder den Grundbuchverwalter auf festgestellte Unregelmässigkeiten hin und sorgt dafür, dass diese behoben werden.
 
 <sup>2</sup> Über die Inspektion wird Protokoll geführt, das der Grundbuchverwalterin oder dem Grundbuchverwalter und der Direktion zugestellt wird.
 
-###### Art. 15 Aufgaben (Art. 10 GBG) – Weisungen
+###### Art. 15 Aufgaben (Art. 10 GBG[^12]) – Weisungen
 
 <sup>1</sup> Die Aufsichtsbehörde kann den Grundbuchverwalterinnen oder den Grundbuchverwaltern allgemeine Weisungen erteilen; die Grundbuchverwalter oder die Grundbuchverwalterinnen entscheiden jedoch in eigener Verantwortung über die Anmeldungen.
 
 <sup>2</sup> Die Aufsichtsbehörde teilt den Grundbuchverwalterinnen oder den Grundbuchverwaltern den Inhalt der grundsätzlichen Beschwerdeentscheide mit.
 
-###### Art. 16 Aufgaben (Art. 10 GBG) – Zustellung von Weisungen
+###### Art. 16 Aufgaben (Art. 10 GBG[^13]) – Zustellung von Weisungen
 
 <sup>1</sup> Die Weisungen der Aufsichtsbehörde werden der Direktion zugestellt und, soweit sie für die Ausübung ihres Berufes von Bedeutung sind:
 
 - a) mit Genehmigung der Sicherheits-, Justiz- und Sportdirektion den Notarinnen und Notaren über die Präsidentin oder den Präsidenten der Notariatskammer und
 - b) den patentierten Ingenieur-Geometerinnen und Ingenieur-Geometern über das Amt für Geoinformation.
 
-###### Art. 17 Aufgaben (Art. 10 GBG) – Ausarbeitung von Mustern und Formularen
+###### Art. 17 Aufgaben (Art. 10 GBG[^14]) – Ausarbeitung von Mustern und Formularen
 
 <sup>1</sup> Die Freiburger Vereinigung der Grundbuchverwalterinnen und Grundbuchverwalter erstellt in Zusammenarbeit mit der Aufsichtsbehörde offizielle Muster für Register und Formulare, soweit diese nicht bereits vom Bundesrat bestimmt wurden.
 
-###### Art. 18 Aufgaben (Art. 10 GBG) – Beziehungen zur Direktion
+###### Art. 18 Aufgaben (Art. 10 GBG[^15]) – Beziehungen zur Direktion
 
 <sup>1</sup> Die Aufsichtsbehörde trifft sich mindestens einmal pro Jahr mit der Direktionsvorsteherin oder dem Direktionsvorsteher, insbesondere im Hinblick auf die Budgeterarbeitung und die Planung im Zusammenhang mit der:
 
@@ -112,7 +112,7 @@ beschliesst:
 
 ## 2.1 Allgemeine Bestimmungen
 
-###### Art. 19 Beschluss betreffend Ausführung (Art. 14 GBG) – Veröffentlichung
+###### Art. 19 Beschluss betreffend Ausführung (Art. 14 GBG[^16]) – Veröffentlichung
 
 <sup>1</sup> Hinterlegt das Amt für Geoinformation beim Grundbuchamt den Übergangskataster, so teilt es dies der Direktion mit.
 
@@ -131,15 +131,15 @@ beschliesst:
 - c) die Inhaberinnen und Inhaber die Eintragung ihrer Rechte direkt von der Richterin oder vom Richter zu verlangen haben, wenn sie sich innert der vorgesehenen Frist nicht an die Grundbuchverwalterin oder den Grundbuchverwalter gewendet haben, und
 - d) diese Rechte aufgehoben sind, wenn innert der vorgeschriebenen Frist keine Eintragung oder keine vorläufige Eintragung erfolgt.
 
-<sup>5</sup> Artikel 29 Absatz 3 GBG ist sinngemäss anwendbar.
+<sup>5</sup> Artikel 29 Absatz 3 GBG[^17] ist sinngemäss anwendbar.
 
-###### Art. 20 Beschluss betreffend Ausführung (Art. 14 GBG) – Mitteilungen
+###### Art. 20 Beschluss betreffend Ausführung (Art. 14 GBG[^18]) – Mitteilungen
 
 <sup>1</sup> Der Beschluss wird zudem dem Eidgenössischen Amt für Grundbuch- und Bodenrecht und den betroffenen kantonalen Ämtern mitgeteilt.
 
 ###### Art. 21 …
 
-###### Art. 22 Mitwirkung der Eigentümerinnen und Eigentümer (Art. 16 GBG)
+###### Art. 22 Mitwirkung der Eigentümerinnen und Eigentümer (Art. 16 GBG[^19])
 
 <sup>1</sup> Die von den Arbeiten der Anlegung des eidgenössischen Grundbuches betroffenen Grundeigentümerinnen und Grundeigentümer können insbesondere verpflichtet werden:
 
@@ -147,17 +147,17 @@ beschliesst:
 - b) die Namen und Adressen der Inhaberinnen und Inhaber der beschränkten dinglichen Rechte auf ihren Grundstücken anzugeben, und
 - c) bei der Bezeichnung der Stelle, an der die Dienstbarkeiten ausgeübt werden, mitzuhelfen.
 
-<sup>2</sup> Eigentümerinnen und Eigentümer, die ihre Mitwirkung verweigern, können verpflichtet werden, die Kosten zu tragen, die durch ihre Weigerung zusätzlich entstanden sind. Artikel 292 des Schweizerischen Strafgesetzbuches bleibt vorbehalten.
+<sup>2</sup> Eigentümerinnen und Eigentümer, die ihre Mitwirkung verweigern, können verpflichtet werden, die Kosten zu tragen, die durch ihre Weigerung zusätzlich entstanden sind. Artikel 292 des Schweizerischen Strafgesetzbuches[^20] bleibt vorbehalten.
 
 ## 2.2 Anerkennungsverfahren
 
-###### Art. 23 Programm (Art. 23 GBG)
+###### Art. 23 Programm (Art. 23 GBG[^21])
 
 <sup>1</sup> Nach der Ergänzung des Übergangskatasters erstellt die Grundbuchverwalterin oder der Grundbuchverwalter das Programm für die durchzuführenden Anerkennungen.
 
 <sup>2</sup> Die Modifikationsverbale der an den Perimeter angrenzenden Liegenschaften müssen anerkannt werden.
 
-###### Art. 24 Vorladung (Art. 23 GBG)
+###### Art. 24 Vorladung (Art. 23 GBG[^22])
 
 <sup>1</sup> Das Formular der Vorladung wird von der Grundbuchverwalterin oder vom Grundbuchverwalter ausgearbeitet. Die Vorladung ist mindestens acht Tage vor der Anerkennungssitzung eingeschrieben zu verschicken.
 
@@ -170,24 +170,24 @@ beschliesst:
 
 ###### Art. 25 …
 
-###### Art. 26 Protokoll und Sitzungsort (Art. 24 GBG)
+###### Art. 26 Protokoll und Sitzungsort (Art. 24 GBG[^23])
 
 <sup>1</sup> Die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer führt das Sitzungsprotokoll.
 
 <sup>2</sup> Die Sitzungen werden in der Regel auf dem Grundbuchamt durchgeführt.
 
-###### Art. 27 Anerkennungssitzungen (Art. 25 GBG) – Nicht eingetragene Rechte
+###### Art. 27 Anerkennungssitzungen (Art. 25 GBG[^24]) – Nicht eingetragene Rechte
 
 <sup>1</sup> Werden Rechte, die vor dem Inkrafttreten des schweizerischen Zivilgesetzbuches begründet wurden, jetzt geltend gemacht, so kann die Grundbuchverwalterin oder der Grundbuchverwalter die Eintragung verweigern, wenn diese Rechte:
 
 - a) offensichtlich nicht bestehen, oder
 - b) wegen ihrer Natur nicht ins Grundbuch aufgenommen werden können.
 
-###### Art. 28 Anerkennungssitzungen (Art. 25 GBG) – Fehlende Zustimmungen
+###### Art. 28 Anerkennungssitzungen (Art. 25 GBG[^25]) – Fehlende Zustimmungen
 
-<sup>1</sup> Fehlt die Zustimmung für die Eintragung eines geltend gemachten Rechtes, das vor Inkrafttreten des schweizerischen Zivilgesetzbuches begründet wurde, so löscht die Grundbuchverwalterin oder der Grundbuchverwalter die provisorische Eintragung im Übergangskataster.
+<sup>1</sup> Fehlt die Zustimmung für die Eintragung eines geltend gemachten Rechtes, das vor Inkrafttreten des schweizerischen Zivilgesetzbuches[^26] begründet wurde, so löscht die Grundbuchverwalterin oder der Grundbuchverwalter die provisorische Eintragung im Übergangskataster.
 
-###### Art. 29 Anerkennungssitzungen (Art. 25 GBG) – Mitteilung an die Personen, die nicht eingetragene Rechte geltend gemacht haben
+###### Art. 29 Anerkennungssitzungen (Art. 25 GBG[^27]) – Mitteilung an die Personen, die nicht eingetragene Rechte geltend gemacht haben
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter orientiert die Personen, die nicht eingetragene Rechte geltend gemacht haben, über:
 
@@ -195,15 +195,15 @@ beschliesst:
 - b) das Verfahren, das zu befolgen ist, und
 - c) die Folgen der Nichteintragung.
 
-###### Art. 30 Schluss des Anerkennungsverfahrens (Art. 27 GBG) – Vermessungsdokumente
+###### Art. 30 Schluss des Anerkennungsverfahrens (Art. 27 GBG[^28]) – Vermessungsdokumente
 
 <sup>1</sup> Die beauftragte Ingenieur-Geometerin oder der beauftragte Ingenieur-Geometer erstellt für die Grundbuchverwalterin oder den Grundbuchverwalter eine Liste der vorgenommenen Änderungen, sobald die in den Anerkennungssitzungen vorgenommenen Änderungen nachgeführt sind. Die Grundbuchverwalterin oder der Grundbuchverwalter stellt dem Amt für Geoinformation eine Kopie dieser Liste zu.
 
-###### Art. 31 Schluss des Anerkennungsverfahrens (Art. 27 GBG) – Inhalt der Schlussverfügung
+###### Art. 31 Schluss des Anerkennungsverfahrens (Art. 27 GBG[^29]) – Inhalt der Schlussverfügung
 
 <sup>1</sup> Bevor die Schlussverfügung des Anerkennungsverfahrens erlassen wird, fordert die Grundbuchverwalterin oder der Grundbuchverwalter die Personen, die noch Vollmachten oder andere Belege einzureichen haben, auf, dies innert der festgesetzten Frist nachzuholen.
 
-<sup>2</sup> Neben dem in Artikel 27 GBG vorgeschriebenen Inhalt hat die Schlussverfügung zu enthalten:
+<sup>2</sup> Neben dem in Artikel 27 GBG[^30] vorgeschriebenen Inhalt hat die Schlussverfügung zu enthalten:
 
 - a) die Zusammensetzung der Anerkennungskommission;
 - b) das Datum der Einreichung des Übergangskatasters beim Grundbuchamt;
@@ -216,13 +216,13 @@ beschliesst:
 
 ## 2.3 Auflage des eidgenössischen Grundbuches
 
-###### Art. 32 Teilweise Auflagen (Art. 28 GBG)
+###### Art. 32 Teilweise Auflagen (Art. 28 GBG[^31])
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter kann in Ausnahmefällen und mit der Zustimmung des Amtes für Geoinformation die Blätter eines neu vermessenen Gebietes etappenweise auflegen, wenn keine Verbale notwendig sind, die den Perimeter der Teilauflagen zuerst bestimmen müssen.
 
 <sup>2</sup> Die Inkraftsetzung erfolgt etappenweise.
 
-###### Art. 33 Bekanntmachung (Art. 29 GBG) – Inhalt
+###### Art. 33 Bekanntmachung (Art. 29 GBG[^32]) – Inhalt
 
 <sup>1</sup> Die Bekanntmachung gibt den Gegenstand der Auflage an und weist darauf hin, dass die Einsprachen:
 
@@ -230,13 +230,13 @@ beschliesst:
 - b) eine Begründung und eine genaue Bezeichnung des Gegenstandes enthalten müssen, und
 - c) mündlich oder schriftlich abgegeben werden können.
 
-###### Art. 34 Bekanntmachung (Art. 29 GBG) – Bekanntmachung an die Stockwerkeigentümerinnen und Stockwerkeigentümer
+###### Art. 34 Bekanntmachung (Art. 29 GBG[^33]) – Bekanntmachung an die Stockwerkeigentümerinnen und Stockwerkeigentümer
 
 <sup>1</sup> Die Stockwerkeigentümerinnen und Stockwerkeigentümer werden über ihre Verwalterin oder ihren Verwalter benachrichtigt.
 
-###### Art. 35 Bekanntmachung (Art. 29 GBG) – Auflageakten (Art. 30 GBG)
+###### Art. 35 Bekanntmachung (Art. 29 GBG[^34]) – Auflageakten (Art. 30 GBG[^35])
 
-<sup>1</sup> Zusätzlich zu den in Artikel 30 GBG erwähnten Dokumenten müssen die folgenden Akten aufgelegt werden:
+<sup>1</sup> Zusätzlich zu den in Artikel 30 GBG[^36] erwähnten Dokumenten müssen die folgenden Akten aufgelegt werden:
 
 - a) die Modifikationsverbale der an den Perimeter angrenzenden Liegenschaften;
 - b) die während dem Anerkennungsverfahren errichteten Belege;
@@ -248,7 +248,7 @@ beschliesst:
 
 ###### Art. 36 …
 
-###### Art. 37 Beschluss (Art. 35 GBG) – Veröffentlichung
+###### Art. 37 Beschluss (Art. 35 GBG[^37]) – Veröffentlichung
 
 <sup>1</sup> Der Beschluss zur Inkraftsetzung des eidgenössischen Grundbuchs und die Inkraftsetzung der Vermessungsdokumente werden einmal veröffentlicht.
 
@@ -258,17 +258,17 @@ beschliesst:
 
 ###### Art. 39 …
 
-###### Art. 40 Aufbewahrung der Dokumente (Art. 35 GBG)
+###### Art. 40 Aufbewahrung der Dokumente (Art. 35 GBG[^38])
 
 <sup>1</sup> Die Dokumente, die als Grundlagen für die Anlegung des eidgenössischen Grundbuches gedient haben, werden nach den Weisungen der Aufsichtsbehörde aufbewahrt.
 
-###### Art. 41 Rechtskräftige Blätter und Auszüge (Art. 35 GBG)
+###### Art. 41 Rechtskräftige Blätter und Auszüge (Art. 35 GBG[^39])
 
 <sup>1</sup> Die in Kraft gesetzten Blätter enthalten das Datum der Inkraftsetzung.
 
 <sup>2</sup> Auf Auszügen von Blättern, die zur Zeit der Inkraftsetzung des eidgenössischen Grundbuches Gegenstand einer Beschwerde sind, muss auf diese Tatsache hingewiesen werden.
 
-###### Art. 42 Nachführung der Grundpfandtitel nach Güterzusammenlegung (Art. 42 GBG)
+###### Art. 42 Nachführung der Grundpfandtitel nach Güterzusammenlegung (Art. 42 GBG[^40])
 
 <sup>1</sup> Nach Inkraftsetzung des Übergangsregisters überträgt die Grundbuchverwalterin oder der Grundbuchverwalter die Bezeichnung aus dem Übergangsregister auf die vorgelegten Grundpfandurkunden und Titel.
 
@@ -282,7 +282,7 @@ beschliesst:
 
 ## 3.1 Dokumente des Grundbuches
 
-###### Art. 43 Sprache der Register (Art. 47 GBG) – Grundsatz
+###### Art. 43 Sprache der Register (Art. 47 GBG[^41]) – Grundsatz
 
 <sup>1</sup> Die Register werden in französischer Sprache geführt für
 
@@ -296,31 +296,31 @@ beschliesst:
 - b) die Gemeinde Jaun, und
 - c) die Gemeinden des Seebezirks mit Ausnahme der unter Absatz 1 aufgeführten Gemeinden und Gemeindesektoren.
 
-###### Art. 44 Sprache der Register (Art. 47 GBG) – Übersetzung a) Übersetzerin oder Übersetzer
+###### Art. 44 Sprache der Register (Art. 47 GBG[^42]) – Übersetzung a) Übersetzerin oder Übersetzer
 
 <sup>1</sup> Wird die Übersetzung der Register für eine Gemeinde angeordnet, so bestimmt die Direktion auf Antrag der Aufsichtsbehörde eine Übersetzerin oder einen Übersetzer.
 
-###### Art. 45 Sprache der Register (Art. 47 GBG) – Übersetzung b) Vorgehen
+###### Art. 45 Sprache der Register (Art. 47 GBG[^43]) – Übersetzung b) Vorgehen
 
-<sup>1</sup> Wird das Grundbuch bei der Anlegung des eidgenössischen Grundbuches übersetzt, so geschieht dies bei der Vorbereitung der Anerkennung (Art. 17 bis 22 und Art. 39 GBG). Die Übersetzung ist ebenfalls Gegenstand der Auflage des eidgenössischen Grundbuches (Art. 28 bis 34 GBG) oder des Übergangsregisters (Art. 41 GBG).
+<sup>1</sup> Wird das Grundbuch bei der Anlegung des eidgenössischen Grundbuches übersetzt, so geschieht dies bei der Vorbereitung der Anerkennung (Art. 17 bis 22 und Art. 39 GBG[^44]). Die Übersetzung ist ebenfalls Gegenstand der Auflage des eidgenössischen Grundbuches (Art. 28 bis 34 GBG[^45]) oder des Übergangsregisters (Art. 41 GBG[^46]).
 
 <sup>2</sup> In den anderen Fällen werden die übersetzten Blätter öffentlich aufgelegt. Die Auflage beschränkt sich auf die Übereinstimmung der übersetzten Blätter mit dem noch rechtskräftigen Register. Die Artikel 29, 30, 32 bis 35 GBG sind sinngemäss anwendbar auf die Veröffentlichung, die Dauer, die Auflageakten, die Einsprachen und die Beschwerden sowie auf die Inkraftsetzung der Blätter.
 
-###### Art. 46 Ergänzende Dokumente – Plan (Art. 50 GBG)
+###### Art. 46 Ergänzende Dokumente – Plan (Art. 50 GBG[^47])
 
 <sup>1</sup> Die Nummern der Grundstücke stimmen mit den Nummern auf dem Plan überein.
 
-###### Art. 47 Ergänzende Dokumente – Belege (Art. 51 GBG)
+###### Art. 47 Ergänzende Dokumente – Belege (Art. 51 GBG[^48])
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter bringt auf den Belegen das Datum der Anmeldung und die Tagebuchnummer an.
 
 ###### Art. 48 …
 
-###### Art. 49 Hilfsregister (GBG Art. 53) – Eigentümerinnen- und Eigentümerregister
+###### Art. 49 Hilfsregister (GBG Art. 53[^49]) – Eigentümerinnen- und Eigentümerregister
 
 <sup>1</sup> Das Eigentümerinnen- und Eigentümerregister wird nach den Weisungen der Aufsichtsbehörde geführt.
 
-###### Art. 50 Hilfsregister (GBG Art. 53) – Gläubigerinnen- und Gläubigerregister
+###### Art. 50 Hilfsregister (GBG Art. 53[^50]) – Gläubigerinnen- und Gläubigerregister
 
 <sup>1</sup> Das Gläubigerinnen- und Gläubigerregister wird auf losen Blättern oder in elektronischer Form geführt.
 
@@ -334,9 +334,9 @@ beschliesst:
 
 ###### Art. 53 …
 
-###### Art. 54 Hilfsregister (GBG Art. 53) – Register der vorläufigen Eintragungen
+###### Art. 54 Hilfsregister (GBG Art. 53[^51]) – Register der vorläufigen Eintragungen
 
-<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter versieht vorläufige Eintragungen nach Artikel 961 des schweizerischen Zivilgesetzbuches entweder im Hauptbuch mit der Angabe «V.E.» (Vorläufige Eintragung) und mit dem Verweis auf das Register der vorläufigen Eintragungen oder trägt die vollständige Vormerkung im Hauptbuch ein.
+<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter versieht vorläufige Eintragungen nach Artikel 961 des schweizerischen Zivilgesetzbuches[^52] entweder im Hauptbuch mit der Angabe «V.E.» (Vorläufige Eintragung) und mit dem Verweis auf das Register der vorläufigen Eintragungen oder trägt die vollständige Vormerkung im Hauptbuch ein.
 
 <sup>2</sup> Erfolgt die Eintragung im Register der vorläufigen Eintragungen, so müssen dort ebenfalls eingetragen werden:
 
@@ -345,11 +345,11 @@ beschliesst:
 - c) die Dauer der Eintragung, und
 - d) die Nummer des Beleges.
 
-###### Art. 54a Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Grundsatz
+###### Art. 54a Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^53]) – Grundsatz
 
 <sup>1</sup> Das EDV-Grundbuch wird nach und nach in allen Gemeinden eingeführt.
 
-###### Art. 54b Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Datenersterfassung
+###### Art. 54b Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^54]) – Datenersterfassung
 
 <sup>1</sup> Die Datenersterfassung des EDV-Grundbuchs erfolgt:
 
@@ -357,13 +357,13 @@ beschliesst:
 - b) bei der Grundbuchführung nach eidgenössischem System, nach Gemeinden oder Teilen von Gemeinden, nach Rubriken (Rechtstypen) oder bei Anmeldungen nach Grundstücken oder
 - c) bei der Grundbuchführung nach kantonalem System und wenn die Umstände dies erfordern, bei der Aufnahme von Grundstücken (bei Teilungen, Begründungen von StWE usw.).
 
-<sup>2</sup> Eintragungen, die wegen Ablaufs der Zeit jede rechtliche Bedeutung verloren haben, werden nicht ins EDV-Grundbuch übernommen (Art. 976 ZGB).
+<sup>2</sup> Eintragungen, die wegen Ablaufs der Zeit jede rechtliche Bedeutung verloren haben, werden nicht ins EDV-Grundbuch übernommen (Art. 976 ZGB[^55]).
 
 <sup>3</sup> Für die Fälle nach Absatz 1 Bst. b erstellt die Grundbuchverwalterin oder der Grundbuchverwalter eine Planung im Einvernehmen mit der Direktion.
 
-###### Art. 54c Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Inkraftsetzung
+###### Art. 54c Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^56]) – Inkraftsetzung
 
-<sup>1</sup> Für die Fälle nach Artikel 54b Abs. 1 Bst. a erfolgt die Inkraftsetzung nach Artikel 35 und 44 des Gesetzes über das Grundbuch.
+<sup>1</sup> Für die Fälle nach Artikel 54b Abs. 1 Bst. a erfolgt die Inkraftsetzung nach Artikel 35 und 44 des Gesetzes über das Grundbuch[^57].
 
 <sup>2</sup> Für die Fälle nach Artikel 54b Abs. 1 Bst. b und c erfolgt die Inkraftsetzung des EDV-Grundbuchs mit der Gültigerklärung durch die Grundbuchverwalterin oder den Grundbuchverwalter.
 
@@ -373,7 +373,7 @@ beschliesst:
 
 ###### Art. 54e …
 
-###### Art. 54f Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Persönliche Daten
+###### Art. 54f Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^58]) – Persönliche Daten
 
 <sup>1</sup> Es wird ein Personenregister (Eigentümerinnen und Eigentümer sowie andere Berechtigte) erstellt. Dieses kann die folgenden Daten enthalten:
 
@@ -385,19 +385,19 @@ beschliesst:
 - f) Vorname der Person, die mit der eingetragenen Person verheiratet ist oder in eingetragener Partnerschaft lebt;
 - g) Postadresse.
 
-###### Art. 54g Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Erweiterter Zugang zu den Daten
+###### Art. 54g Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^59]) – Erweiterter Zugang zu den Daten
 
 <sup>1</sup> Der direkte Datenzugriff erfolgt auf einer separaten Auskunftsdatenbank.
 
 <sup>2</sup> Einen erweiterten Zugriff auf der Grundlage besonderer Vereinbarungen haben:
 
 - a) im Kanton zugelassene Urkundspersonen, amtliche Ingenieur-Geometerinnen und -Geometer, Steuerbehörden sowie andere Behörden zu den Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen;
-- b) Banken, die Schweizerische Post, Pensionskassen, Versicherungen und vom Bund anerkannte Institutionen nach Artikel 76 Abs. 1 Bst. a des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB) zu den Daten, die sie zur Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen;
+- b) Banken, die Schweizerische Post, Pensionskassen, Versicherungen und vom Bund anerkannte Institutionen nach Artikel 76 Abs. 1 Bst. a des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)[^60] zu den Daten, die sie zur Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen;
 - c) bestimmte Personen zu den Daten der Grundstücke, die ihnen gehören, oder der Grundstücke, an denen ihnen Rechte zustehen, sofern sie die Daten zur Ausübung ihrer Geschäftstätigkeit oder der Wahrnehmung ihrer Rechte benötigen.
 
-<sup>3</sup> Für den indirekten Zugriff gilt Artikel 970 des Schweizerischen Zivilgesetzbuchs.
+<sup>3</sup> Für den indirekten Zugriff gilt Artikel 970 des Schweizerischen Zivilgesetzbuchs[^61].
 
-###### Art. 54h Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Art und Weise des Zugriffs
+###### Art. 54h Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^62]) – Art und Weise des Zugriffs
 
 <sup>1</sup> Der Datenzugriff erfolgt über elektronische Authentifizierung. Es kann sich dabei um ein Passwort, eine Magnetkarte oder um ein anderes technisches Hilfsmittel handeln, das den direkten Zugriff auf das Informatiksystem ermöglicht.
 
@@ -407,7 +407,7 @@ beschliesst:
 
 <sup>4</sup> Für den direkten Zugriff wird eine Pauschalgebühr oder eine pro Abfrage speziell berechnete Gebühr erhoben. Bei der Gebühr pro Abfrage erfolgt die Abrechnung automatisch anhand des Zugriffsprotokolls. Es gilt der Tarif der festen Grundbuchgebühren.
 
-###### Art. 54i Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Vereinbarung
+###### Art. 54i Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^63]) – Vereinbarung
 
 <sup>1</sup> Die Zugriffsbewilligung wird in einer Vereinbarung zwischen der Benutzerin oder dem Benutzer und der Grundbuchverwalterin oder dem Grundbuchverwalter geregelt.
 
@@ -420,7 +420,7 @@ beschliesst:
 
 <sup>4</sup> Gegen die Verweigerung, die Beschränkung und den Entzug der Zugriffsbewilligung kann innert dreissig Tagen nach Zustellung des Entscheids bei der Aufsichtsbehörde über das Grundbuch Beschwerde erhoben werden. Sie entscheidet unter Vorbehalt der Beschwerde an das Kantonsgericht.
 
-###### Art. 54j Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Freier Datenzugriff (Art. 53a GBG)
+###### Art. 54j Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG[^64]) – Freier Datenzugriff (Art. 53a GBG[^65])
 
 <sup>1</sup> Via Internet besteht für jede Person die Möglichkeit des freien Zugriffs auf die Grundstücksbeschreibung, den Namen und den (die) Vornamen der Eigentümerin oder des Eigentümers und die Eigentumsform.
 
@@ -432,7 +432,7 @@ beschliesst:
 
 ###### Art. 56 …
 
-###### Art. 57 Aufnahme (Art. 54 GBG) – Strassen und Gewässer
+###### Art. 57 Aufnahme (Art. 54 GBG[^66]) – Strassen und Gewässer
 
 <sup>1</sup> Kantons- und Gemeindestrassen in Gemeinden oder Teilen von Gemeinden, die bereits Gegenstand eines Verfahrens für die Anlegung des eidgenössischen Grundbuches waren, werden nur durch besonderen Entscheid des Staatsrates aufgenommen.
 
@@ -440,9 +440,9 @@ beschliesst:
 
 <sup>3</sup> Die Bäche von geringer Bedeutung werden nicht aufgenommen; die betreffenden Grundstücke werden aber mit der Anmerkung «öffentlicher Bach» versehen. Bäche sind von geringer Bedeutung, wenn ihre Katasteraufnahme als Liegenschaften nur mit übermässigen Kosten möglich ist. Die Entscheidung für die Nichteintragung eines Bachs wird in Absprache mit der Sektion Gewässer des Amts für Umwelt getroffen.
 
-<sup>4</sup> Artikel 944 des schweizerischen Zivilgesetzbuches bleibt vorbehalten.
+<sup>4</sup> Artikel 944 des schweizerischen Zivilgesetzbuches[^67] bleibt vorbehalten.
 
-###### Art. 58 Aufnahme (Art. 54 GBG) – Grundstücke im öffentlichen Eigentum
+###### Art. 58 Aufnahme (Art. 54 GBG[^68]) – Grundstücke im öffentlichen Eigentum
 
 <sup>1</sup> Grundstücke im öffentlichen Eigentum werden mit der Bezeichnung «Ö.E.» (Öffentliches Eigentum) aufgenommen.
 
@@ -457,18 +457,18 @@ beschliesst:
 
 ###### Art. 60 …
 
-###### Art. 61 Aufnahme (Art. 54 GBG) – Teilung oder Vereinigung von Grundstücken
+###### Art. 61 Aufnahme (Art. 54 GBG[^69]) – Teilung oder Vereinigung von Grundstücken
 
 <sup>1</sup> Werden mehrere Grundstücke geteilt oder vereinigt, so verweist die Grundbuchverwalterin oder der Grundbuchverwalter auf dem neuen Blatt auf die alten Nummern.
 
-###### Art. 62 Anzeigen (Art. 57 GBG)
+###### Art. 62 Anzeigen (Art. 57 GBG[^70])
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter teilt lediglich die Änderungen am Eigentum, an der Nutzniessung, an den Wohnrechten und an den selbständigen und dauernden Rechten mit.
 
 <sup>2</sup> Diese Änderungen werden mitgeteilt:
 
 - a) der Kantonalen Steuerverwaltung;
-- b) dem Amt für Statistik;
+- b) dem Amt für Statistik und Daten;
 - c) der Kantonalen Gebäudeversicherung;
 - d) …
 - e) den betreffenden Gemeinden.
@@ -485,21 +485,21 @@ beschliesst:
 
 ## 3.3 Voraussetzungen für grundbuchliche Verrichtungen
 
-###### Art. 65 Anmeldungen – Unterscheidungsmerkmal (Art. 60 GBG)
+###### Art. 65 Anmeldungen – Unterscheidungsmerkmal (Art. 60 GBG[^71])
 
 <sup>1</sup> Bei der Eintragung ins Tagebuch versieht die Grundbuchverwalterin oder der Grundbuchverwalter die Grundstückblätter mit einem Unterscheidungsmerkmal.
 
-###### Art. 66 Anmeldungen – Gesamtpfandrechte (Art. 61 GBG) a) Anmeldung
+###### Art. 66 Anmeldungen – Gesamtpfandrechte (Art. 61 GBG[^72]) a) Anmeldung
 
 <sup>1</sup> Soll ein Grundpfandrecht auf mehreren Grundstücken in verschiedenen Grundbuchkreisen des Kantons errichtet werden, so ist auf den der Grundbuchverwalterin oder dem Grundbuchverwalter übergebenen Urkunden auf diesen Umstand hinzuweisen.
 
 <sup>2</sup> Für jeden Grundbuchkreis ist eine Urkundenausfertigung einzureichen.
 
-###### Art. 67 Anmeldungen – Gesamtpfandrechte (Art. 61 GBG) b) Verfahren
+###### Art. 67 Anmeldungen – Gesamtpfandrechte (Art. 61 GBG[^73]) b) Verfahren
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder bei dem die Anmeldung eingereicht wurde, benachrichtigt sofort, beispielsweise telefonisch, die anderen betroffenen Grundbuchverwalterinnen und Grundbuchverwalter.
 
-###### Art. 68 Anmeldungen – Gesamtpfandrechte (Art. 61 GBG) c) Gebühren
+###### Art. 68 Anmeldungen – Gesamtpfandrechte (Art. 61 GBG[^74]) c) Gebühren
 
 <sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder dem die Anmeldung eingereicht wurde, fakturiert die verhältnismässigen Gebühren.
 
@@ -511,11 +511,11 @@ beschliesst:
 
 ## 3.4 Beschwerde an die Aufsichtsbehörde
 
-###### Art. 70 Mitteilung an den betreffenden Grundbuchverwalter (Art. 69 GBG)
+###### Art. 70 Mitteilung an den betreffenden Grundbuchverwalter (Art. 69 GBG[^75])
 
 <sup>1</sup> Wird gegen einen Abweisungsentscheid Beschwerde erhoben, so setzt die Aufsichtsbehörde die betreffende Grundbuchverwalterin oder den betreffenden Grundbuchverwalter davon sofort in Kenntnis.
 
-###### Art. 71 Inhalt des Entscheides (Art. 74 GBG)
+###### Art. 71 Inhalt des Entscheides (Art. 74 GBG[^76])
 
 <sup>1</sup> Der Entscheid der Aufsichtsbehörde enthält:
 
@@ -529,7 +529,7 @@ beschliesst:
 - h) das Datum des Entscheides und die Unterschriften der Präsidentin oder des Präsidenten und der Sekretärin oder des Sekretärs, und
 - i) die Rechtsmittelinstanz sowie die Rechtsmittelfrist.
 
-###### Art. 72 Kosten (Art. 75 GBG)
+###### Art. 72 Kosten (Art. 75 GBG[^77])
 
 <sup>1</sup> Die Verfahrenskosten bestehen aus:
 
@@ -544,13 +544,13 @@ beschliesst:
 
 <sup>1</sup> Die verhältnismässigen Gebühren betragen für alle Fälle, in denen sie erhoben werden, höchstens 5000 Franken pro Fall.
 
-<sup>2</sup> Bei Übertragungen, die gemäss Artikel 103 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung von den Handänderungssteuern befreit sind, betragen die verhältnismässigen Gebühren höchstens 1000 Franken pro Fall.
+<sup>2</sup> Bei Übertragungen, die gemäss Artikel 103 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung[^78] von den Handänderungssteuern befreit sind, betragen die verhältnismässigen Gebühren höchstens 1000 Franken pro Fall.
 
 # 4 Übergangs- und Schlussbestimmungen
 
 ## 4.1 Übergangsbestimmungen
 
-###### Art. 72b Übertragung kantonaler Kataster auf lose Blätter (Art. 97 GBG)
+###### Art. 72b Übertragung kantonaler Kataster auf lose Blätter (Art. 97 GBG[^79])
 
 <sup>1</sup> Die Direktion kann auf Antrag der Aufsichtsbehörde anordnen, dass kantonale Kataster auf lose Blätter übertragen werden.
 
@@ -757,6 +757,7 @@ BL/AGS 1986 f 531 / d 547
 | 20.02.2024 | Art. 31 Abs. 3 | geändert | 01.03.2024 | 2024_017 |
 | 20.02.2024 | Art. 32 Abs. 1 | geändert | 01.03.2024 | 2024_017 |
 | 20.02.2024 | Art. 62 Abs. 5 | geändert | 01.03.2024 | 2024_017 |
+| 07.01.2025 | Art. 62 Abs. 2, b) | geändert | 01.02.2025 | 2025_003 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -880,6 +881,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 61 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 62 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 62 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 62 Abs. 2, b) | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 62 Abs. 5 | geändert | 20.02.2024 | 01.03.2024 | 2024_017 |
 | Art. 63 | geändert | 07.11.1995 | 01.01.1996 | BL/AGS 1995 f 557 / d 556 |
 | Art. 63 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -905,3 +907,83 @@ BL/AGS 1986 f 531 / d 547
 | Art. 72b | eingefügt | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 792 / d 807 |
 | Art. 72b | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Abschnitt 4.2 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 792 / d 807 |
+
+[^1]: SGF 214.5.1
+[^2]: SGF 214.5.1
+[^3]: SGF 214.5.1
+[^4]: SGF 214.5.1
+[^5]: SGF 130.1
+[^6]: SGF 214.5.1
+[^7]: SGF 214.5.1
+[^8]: SGF 214.5.1
+[^9]: SGF 214.5.1
+[^10]: SGF 122.8.41
+[^11]: SGF 214.5.1
+[^12]: SGF 214.5.1
+[^13]: SGF 214.5.1
+[^14]: SGF 214.5.1
+[^15]: SGF 214.5.1
+[^16]: SGF 214.5.1
+[^17]: SGF 214.5.1
+[^18]: SGF 214.5.1
+[^19]: SGF 214.5.1
+[^20]: SR 311.0
+[^21]: SGF 214.5.1
+[^22]: SGF 214.5.1
+[^23]: SGF 214.5.1
+[^24]: SGF 214.5.1
+[^25]: SGF 214.5.1
+[^26]: SR 210
+[^27]: SGF 214.5.1
+[^28]: SGF 214.5.1
+[^29]: SGF 214.5.1
+[^30]: SGF 214.5.1
+[^31]: SGF 214.5.1
+[^32]: SGF 214.5.1
+[^33]: SGF 214.5.1
+[^34]: SGF 214.5.1
+[^35]: SGF 214.5.1
+[^36]: SGF 214.5.1
+[^37]: SGF 214.5.1
+[^38]: SGF 214.5.1
+[^39]: SGF 214.5.1
+[^40]: SGF 214.5.1
+[^41]: SGF 214.5.1
+[^42]: SGF 214.5.1
+[^43]: SGF 214.5.1
+[^44]: SGF 214.5.1
+[^45]: SGF 214.5.1
+[^46]: SGF 214.5.1
+[^47]: SGF 214.5.1
+[^48]: SGF 214.5.1
+[^49]: SGF 214.5.1
+[^50]: SGF 214.5.1
+[^51]: SGF 214.5.1
+[^52]: SR 210
+[^53]: SGF 214.5.1
+[^54]: SGF 214.5.1
+[^55]: SR 210
+[^56]: SGF 214.5.1
+[^57]: SGF 214.5.1
+[^58]: SGF 214.5.1
+[^59]: SGF 214.5.1
+[^60]: SR 211.412.11
+[^61]: SR 210
+[^62]: SGF 214.5.1
+[^63]: SGF 214.5.1
+[^64]: SGF 214.5.1
+[^65]: SGF 214.5.1
+[^66]: SGF 214.5.1
+[^67]: SR 210
+[^68]: SGF 214.5.1
+[^69]: SGF 214.5.1
+[^70]: SGF 214.5.1
+[^71]: SGF 214.5.1
+[^72]: SGF 214.5.1
+[^73]: SGF 214.5.1
+[^74]: SGF 214.5.1
+[^75]: SGF 214.5.1
+[^76]: SGF 214.5.1
+[^77]: SGF 214.5.1
+[^78]: SR 221.301
+[^79]: SGF 214.5.1
