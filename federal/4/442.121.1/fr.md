@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Ordonnance du DFI du 29 novembre 2016 instituant un régime d'encouragement des musées, des collections et des réseaux de tiers en vue de la sauvegarde du patrimoine culturel"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-780-20210101-fr-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-780-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>instituant un régime d’encouragement des musées, des collections et des réseaux de tiers en vue de la sauvegarde du patrimoine culturel
 
-du 29 novembre 2016 (État le 1<sup>er</sup> janvier 2021)
+du 29 novembre 2016 (État le 1<sup>er</sup> février 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -42,9 +42,15 @@ Le soutien des musées, collections et réseaux de tiers (institutions) vise à:
 - b. renforcer les institutions;
 - c. faciliter l’accès du grand public aux institutions et au patrimoine culturel.
 
-# Section 2 Domaines soutenus
+# Section 2 Principes et domaines soutenus[^3]
 
-###### Art. 3
+###### Art. 2a[^4] Principes
+
+<sup>1</sup> Il n’existe pas de droit à un soutien.
+
+<sup>2</sup> Les bénéficiaires des aides financières s’engagent en faveur du développement durable, de l’égalité des chances, de la diversité et d’une rémunération équitable des acteurs culturels professionnels.
+
+###### Art. 3 Domaines soutenus[^5]
 
 <sup>1</sup>
 
@@ -54,7 +60,7 @@ Les aides financières aux institutions peuvent prendre les formes suivantes:
 - b. aides financières à des projets de sauvegarde du patrimoine culturel, notamment d’inventorisation et de numérisation des œuvres d’art dans le cadre des travaux entrepris pour clarifier et publier les indications de provenance (contributions à des projets);
 - c. aides financières pour les primes d’assurance couvrant le prêt d’objets à des expositions temporaires en Suisse (contributions aux primes d’assurance).
 
-<sup>2</sup> Il n’existe pas de droit à un soutien.
+<sup>2</sup> …[^6]
 
 # Section 3 Conditions de soutien
 
@@ -68,11 +74,11 @@ Les musées et les collections doivent:
 - b. présenter un concept de collection et une stratégie d’exploitation;
 - c. exercer l’ensemble des activités visées à l’art. 1, let. a;
 - d. disposer d’un engagement ferme de financement public aux niveaux cantonal ou communal; cet engagement financier doit être au moins équivalent à la contribution d’exploitation de la Confédération, les prestations en biens et en services n’étant pas prises en compte;
-- e. reconnaître et mettre en œuvre le code de déontologie du Conseil international des Musées (ICOM) du 4 novembre 1986[^3] et les Principes de la Conférence de Washington du 3 décembre 1998 applicables aux œuvres d’art confisquées par les Nazis.[^4]
+- e. reconnaître et mettre en œuvre le code de déontologie du Conseil international des Musées (ICOM) du 4 novembre 1986[^7] et les Principes de la Conférence de Washington du 3 décembre 1998 applicables aux œuvres d’art confisquées par les Nazis.[^8]
 
 <sup>2</sup> Par Helvetica on entend des biens culturels présentant un lien étroit avec la Suisse.
 
-###### Art. 5[^5] Contributions d’exploitation aux réseaux de tiers
+###### Art. 5[^9] Contributions d’exploitation aux réseaux de tiers
 
 La contribution d’exploitation est versée:
 
@@ -81,7 +87,9 @@ La contribution d’exploitation est versée:
   - 1. l’Association des musées suisses,
   - 2. la Fondation Passeport Musées Suisses,
   - 3. la Fondation Musée Alpin Suisse,
-  - 4.[^6] l’association Bibliosuisse;
+  - 4.[^10] l’association Bibliosuisse,
+  - 5.[^11] le réseau sur l’histoire de l’égalité entre les femmes et les hommes,
+  - 6.[^12] le réseau sur la transmission de l’histoire des victimes du nazisme;
 - b.
   aux réseaux du patrimoine audiovisuel suivants:
   - 1. la Fondation suisse pour la photographie («Fotostiftung Schweiz»),
@@ -100,9 +108,9 @@ Les institutions qui reçoivent une contribution d’exploitation ne peuvent pas
 
 ###### Art. 8 Contributions d’exploitation aux musées et aux collections
 
-Les contributions d’exploitation sont allouées sur la base des critères suivants:[^7]
+Les contributions d’exploitation sont allouées sur la base des critères suivants:[^13]
 
-- a.[^8] rayonnement et qualité de l’institution, qui se mesurent notamment aux coopérations aux niveaux national et international, au nombre de visiteurs, à l’offre en ligne, aux publications scientifiques, et à l’intérêt des médias;
+- a.[^14] rayonnement et qualité de l’institution, qui se mesurent notamment aux coopérations aux niveaux national et international, au nombre de visiteurs, à l’offre en ligne, aux publications scientifiques, et à l’intérêt des médias;
 - b. importance de la collection, qui se mesure notamment à l’originalité de cette dernière, à son volume et à sa valeur culturelle pour la Suisse;
 - c. importance du travail de médiation, qui se mesure notamment à l’ampleur, à la qualité, à la diversité et à l’innovativité de l’offre de médiation.
 
@@ -132,7 +140,7 @@ Les contributions aux primes d’assurance sont allouées sur la base des critè
 
 Les aides financières se montent:
 
-- a.[^9] pour les contributions d’exploitation aux musées et aux collections: au maximum à 30 % des charges annuelles totales de l’institution et au minimum à 150 000 francs;
+- a.[^15] pour les contributions d’exploitation aux musées et aux collections: au maximum à 30 % des charges annuelles totales de l’institution et au minimum à 150 000 francs;
 - b. pour les contributions à des projets: au maximum à 50 % du coût total du projet mais au maximum à 100 000 francs et au minimum à 20 000 francs par projet;
 - c. pour les contributions aux primes d’assurance: au maximum à 50 % de l’ensemble des primes d’assurance d’une exposition, mais au maximum à 150 000 francs et au minimum à 20 000 francs par exposition.
 
@@ -146,23 +154,23 @@ Les aides financières se montent:
 
 ###### Art. 13 Contributions d’exploitation aux musées et aux collections
 
-<sup>1</sup> L’Office fédéral de la culture (OFC) décide tous les quatre ans de l’attribution des contributions d’exploitation.[^10]
+<sup>1</sup> L’Office fédéral de la culture (OFC) décide tous les quatre ans de l’attribution des contributions d’exploitation.[^16]
 
-<sup>2</sup> Le délai de dépôt des demandes est indiqué dans la mise au concours.[^11]
+<sup>2</sup> Le délai de dépôt des demandes est indiqué dans la mise au concours.[^17]
 
 <sup>3</sup> Les demandes doivent fournir la preuve que les conditions d’un soutien sont remplies et contenir toutes les informations nécessaires en rapport avec les critères de soutien.
 
 <sup>4</sup> L’OFC peut faire appel à des experts pour l’évaluation des demandes.
 
-<sup>5</sup> Il conclut des contrats de prestations avec les allocataires de contributions d’exploitation. Il y établit en particulier le montant de l’aide financière et les prestations à apporter par les allocataires.
+<sup>5</sup> Il conclut des contrats de prestations avec les bénéficiaires[^18] de contributions d’exploitation. Il y établit en particulier le montant de l’aide financière et les prestations à apporter par les bénéficiaires.
 
-<sup>6</sup> Les aides financières peuvent être versées en plusieurs tranches. Le montant définitif est versé au cours de l’année de subventionnement, sur la base du rapport de l’année précédente prévu par le contrat de prestations.[^12]
+<sup>6</sup> Les aides financières peuvent être versées en plusieurs tranches. Le montant définitif est versé au cours de l’année de subventionnement, sur la base du rapport de l’année précédente prévu par le contrat de prestations.[^19]
 
 ###### Art. 14 Contributions à des projets
 
 <sup>1</sup> L’OFC décide en règle générale tous les deux ans, sur la base d’une mise au concours, de l’attribution des contributions à des projets.
 
-<sup>2</sup> Le délai de dépôt des demandes est indiqué dans la mise au concours. Les demandes d’allocation de contributions à des projets pour les années 2018 à 2020 doivent parvenir à l’OFC le 31 octobre 2017 au plus tard.
+<sup>2</sup> Le délai de dépôt des demandes est indiqué dans la mise au concours.[^20]
 
 <sup>3</sup> Les demandes doivent fournir la preuve que les conditions de soutien sont remplies et contenir toutes les informations nécessaires en rapport avec les critères de soutien. Elles doivent comporter un descriptif du projet et de ses objectifs, un plan de mesures et un calendrier ainsi qu’un budget et un plan de financement.
 
@@ -174,7 +182,7 @@ Les aides financières se montent:
 
 <sup>3</sup> Les demandes doivent contenir toutes les informations nécessaires en rapport avec les critères de soutien.
 
-<sup>4</sup> Les institutions qui ont bénéficié de contributions aux primes d’assurance une année ne peuvent recevoir de soutien l’année suivante.
+<sup>4</sup> …[^21]
 
 ###### Art. 16 Règle de préférence
 
@@ -184,7 +192,7 @@ Avant de rendre ses décisions relatives aux contributions, l’OFC pondère les
 
 <sup>1</sup>
 
-Les allocataires sont tenus de:
+Les bénéficiaires des aides financières sont tenus de:[^22]
 
 - a. faire connaître le soutien apporté par l’OFC;
 - b. communiquer à l’OFC tous les renseignements nécessaires concernant l’aide financière allouée;
@@ -192,28 +200,13 @@ Les allocataires sont tenus de:
 
 <sup>2</sup> Les institutions qui reçoivent des contributions d’exploitation doivent proposer leurs informations de base destinées au public dans deux langues nationales au moins.
 
-<sup>3</sup> Les allocataires de contributions à des projets et de contributions aux primes d’assurance sont en outre tenus de remettre à l’OFC un rapport final et un décompte final dans un délai de trois mois après la fin du projet.
+<sup>3</sup> Les bénéficiaires de contributions à des projets et de contributions aux primes d’assurance sont en outre tenus de remettre à l’OFC un rapport final et un décompte final dans un délai de trois mois après la fin du projet.
 
 # Section 7 Dispositions finales
 
-###### Art. 18 Dispositions transitoires
+###### Art. 18[^23]
 
-<sup>1</sup> L’ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement des musées, des collections et des réseaux de tiers en vue de la sauvegarde du patrimoine culturel pour les années 2016 et 2017[^13] est applicable aux procédures qui ne sont pas achevées au moment de l’entrée en vigueur de la présente ordonnance.
-
-<sup>2</sup>
-
-Les musées et les collections qui ont reçu une contribution d’exploitation pour les années 2016 et 2017 et qui, à compter de 2018, ne seront plus soutenus ou verront leur soutien diminuer d’au moins 30 % par rapport à 2017 peuvent obtenir une contribution transitoire unique pour l’année 2018. L’OFC décide de l’allocation de cette contribution sur demande en tenant compte en particulier:
-
-- a. du montant de l’ancienne aide financière;
-- b. de la situation financière de l’institution;
-- c. des critères de soutien visés à l’art. 8;
-- d. de l’impact d’une contribution réduite sur les activités de l’institution en 2018.
-
-<sup>3</sup> Les demandes d’allocations de contributions transitoires doivent être déposées d’ici au 31 mars 2017. Elles doivent contenir toutes les données requises à l’art. 18, al. 2.
-
-###### Art. 18a[^14] Disposition transitoire relative à la modification du 13 mars 2020
-
-L’ancien droit est applicable aux procédures qui ne sont pas achevées au moment de l’entrée en vigueur de la modification du 13 mars 2020.
+###### Art. 18a[^24]
 
 ###### Art. 19 Entrée en vigueur
 
@@ -221,15 +214,25 @@ La présente ordonnance entre en vigueur le 1<sup>e</sup> janvier 2017.
 
 [^1]: RS 442.1
 [^2]: RS 442.11
-[^3]: Code de déontologie de l’ICOM pour les musées du 4 nov. 1986, révisé le 6 juil. 2001 et le 8 oct. 2004. Le code peut être consulté à l’adresse suivante: www.bak.admin.ch > Patrimoine culturel > L’art spolié > Déontologie des musées.
-[^4]: Les principes peuvent être consultés à l’adresse suivante: www.bak.admin.ch > Patrimoine culturel > L’art spolié > Bases internationales.
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
-[^6]: Introduite par le ch. I de l’O du DFI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5931).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^4]: Introduit par le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^5]: Introduit par le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^6]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2024, avec effet au 1er fév. 2025 (RO 2024 785).
+[^7]: Code de déontologie de l’ICOM pour les musées du 4 nov. 1986, révisé le 6 juil. 2001 et le 8 oct. 2004. Le code peut être consulté à l’adresse suivante: www.bak.admin.ch > Patrimoine culturel > L’art spolié > Déontologie des musées.
+[^8]: Les principes peuvent être consultés à l’adresse suivante: www.bak.admin.ch > Patrimoine culturel > L’art spolié > Bases internationales.
 [^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
-[^12]: Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
-[^13]: RO 2015 5591
-[^14]: Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^10]: Introduite par le ch. I de l’O du DFI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5931).
+[^11]: Introduit par le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^12]: Introduit par le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^18]: Nouvelle expression selon le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785). Il a été tenu compte de cette mod. dans tout le texte.
+[^19]: Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020 (RO 2020 1107).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^21]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2024, avec effet au 1er fév. 2025 (RO 2024 785).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 785).
+[^23]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2024, avec effet au 1er fév. 2025 (RO 2024 785).
+[^24]: Introduit par le ch. I de l’O du DFI du 13 mars 2020 (RO 2020 1107). Abrogé par le ch. I de l’O du DFI du 5 déc. 2024, avec effet au 1er fév. 2025 (RO 2024 785).

@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Ordinanza del DFI del 29 novembre 2016 concernente il regime di promozione in favore dei musei, delle collezioni e delle reti di terzi ai fini della salvaguardia del patrimonio culturale"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-780-20210101-it-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2016-780-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>concernente il regime di promozione <br>in favore dei musei, delle collezioni e delle reti di terzi<br>ai fini della salvaguardia del patrimonio culturale
 
-del 29 novembre 2016 (Stato 1° gennaio 2021)
+del 29 novembre 2016 (Stato 1° febbraio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -42,9 +42,15 @@ Il sostegno di musei, collezioni e reti di terzi (istituzioni) ha lo scopo di:
 - b. potenziare le istituzioni;
 - c. facilitare l’accesso del grande pubblico alle istituzioni e al patrimonio culturale.
 
-# Sezione 2: Ambiti di promozione
+# Sezione 2: Principi e ambiti di promozione[^3]
 
-###### Art. 3
+###### Art. 2a[^4] Principi
+
+<sup>1</sup> Non sussiste alcun diritto a un sostegno.
+
+<sup>2</sup> I beneficiari di aiuti finanziari devono impegnarsi a favore della sostenibilità, delle pari opportunità, della diversità e della retribuzione adeguata degli operatori culturali professionisti.
+
+###### Art. 3 Ambiti di promozione[^5]
 
 <sup>1</sup>
 
@@ -52,9 +58,9 @@ Le istituzioni possono essere sostenute mediante i seguenti tipi di aiuti finanz
 
 - a. aiuti finanziari per le spese d’esercizio (contributi d’esercizio);
 - b. aiuti finanziari per le spese di progetti di salvaguardia del patrimonio culturale, segnatamente misure di inventariazione e digitalizzazione di opere d’arte legate all’accertamento e alla pubblicazione delle provenienze (contributi a progetti);
-- c. aiuti finanziari per le spese di premi di assicurazione legati al prestito di opere per mostre temporanee in Svizzera (contributi assicurativi[^3]).
+- c. aiuti finanziari per le spese di premi di assicurazione legati al prestito di opere per mostre temporanee in Svizzera (contributi assicurativi[^6]).
 
-<sup>2</sup> Non sussiste alcun diritto a un sostegno.
+<sup>2</sup> ...[^7]
 
 # Sezione 3: Requisiti di promozione
 
@@ -68,11 +74,11 @@ Musei e collezioni devono:
 - b. disporre di una strategia collezionistica e gestionale;
 - c. svolgere tutte le attività di cui all’articolo 1 lettera a;
 - d. disporre di un impegno vincolante di finanziamento pubblico a livello cantonale o comunale, di importo almeno equivalente al contributo federale, non comprese le prestazioni in natura e le prestazioni in servizi;
-- e. riconoscere e applicare il Codice etico del 4 novembre 1986[^4] del Consiglio internazionale dei musei (ICOM) e i Principi della Conferenza di Washington del 3 dicembre 1998[^5] applicabili alle opere d’arte confiscate dai nazisti.
+- e. riconoscere e applicare il Codice etico del 4 novembre 1986[^8] del Consiglio internazionale dei musei (ICOM) e i Principi della Conferenza di Washington del 3 dicembre 1998[^9] applicabili alle opere d’arte confiscate dai nazisti.
 
 <sup>2</sup> Sono considerati Helvetica i beni culturali che hanno uno stretto legame con la Svizzera.
 
-###### Art. 5[^6] Contributi d’esercizio alle reti di terzi
+###### Art. 5[^10] Contributi d’esercizio alle reti di terzi
 
 Beneficiano di un contributo d’esercizio:
 
@@ -81,7 +87,9 @@ Beneficiano di un contributo d’esercizio:
   - 1. l’Associazione dei musei svizzeri,
   - 2. la fondazione Passaporto Musei Svizzeri,
   - 3. la Fondazione Museo Alpino Svizzero,
-  - 4.[^7] l’associazione Bibliosuisse;
+  - 4.[^11] l’associazione Bibliosuisse,
+  - 5.[^12] la rete sulla storia dell’uguaglianza tra uomini e donne,
+  - 6.[^13] la rete di divulgazione della storia delle vittime del nazionalsocialismo;
 - b.
   le seguenti reti del patrimonio audiovisivo:
   - 1. la Fondazione svizzera per la Fotografia (Fotostiftung Schweiz),
@@ -102,7 +110,7 @@ Le istituzioni beneficiarie di un contributo d’esercizio non possono essere so
 
 Per i contributi d’esercizio a musei e collezioni si applicano i seguenti criteri di promozione:
 
-- a.[^8] irradiamento e qualità dell’istituzione, segnatamente alla luce delle cooperazioni a livello nazionale e internazionale, del numero di ingressi, delle proposte online, delle pubblicazioni scientifiche e dell’interesse mediatico;
+- a.[^14] irradiamento e qualità dell’istituzione, segnatamente alla luce delle cooperazioni a livello nazionale e internazionale, del numero di ingressi, delle proposte online, delle pubblicazioni scientifiche e dell’interesse mediatico;
 - b. importanza della collezione, segnatamente alla luce dell’unicità della stessa, del suo volume e del suo valore culturale per la Svizzera;
 - c. importanza del lavoro di mediazione, segnatamente alla luce della portata, della qualità, della diversità e dell’innovatività dell’offerta di mediazione.
 
@@ -132,7 +140,7 @@ Per i contributi assicurativi si applicano i seguenti criteri di promozione:
 
 Gli aiuti finanziari ammontano:
 
-- a.[^9] nel caso dei contributi d’esercizio a musei e collezioni: al massimo al 30 per cento dell’onere complessivo annuo dell’istituzione e al minimo a 150 000 franchi;
+- a.[^15] nel caso dei contributi d’esercizio a musei e collezioni: al massimo al 30 per cento dell’onere complessivo annuo dell’istituzione e al minimo a 150 000 franchi;
 - b. nel caso dei contributi a progetti: al massimo al 50 per cento dei costi complessivi del progetto, ma al massimo a 100 000 franchi per progetto e al minimo a 20 000 franchi per progetto;
 - c. nel caso dei contributi assicurativi: al massimo al 50 per cento dei premi di assicurazione complessivi di una mostra, ma al massimo a 150 000 franchi per mostra e al minimo a 20 000 franchi per mostra.
 
@@ -146,9 +154,9 @@ Gli aiuti finanziari ammontano:
 
 ###### Art. 13 Procedura per i contributi d’esercizio a musei e collezioni
 
-<sup>1</sup> L’Ufficio federale della cultura (UFC) decide ogni quattro anni circa l’erogazione dei contributi d’esercizio.[^10]
+<sup>1</sup> L’Ufficio federale della cultura (UFC) decide ogni quattro anni circa l’erogazione dei contributi d’esercizio.[^16]
 
-<sup>2</sup> Il termine per l’inoltro delle richieste è fissato nel relativo bando.[^11]
+<sup>2</sup> Il termine per l’inoltro delle richieste è fissato nel relativo bando.[^17]
 
 <sup>3</sup> Le richieste devono documentare l’adempimento dei requisiti di promozione e contenere tutte le informazioni necessarie relative ai criteri di promozione.
 
@@ -156,13 +164,13 @@ Gli aiuti finanziari ammontano:
 
 <sup>5</sup> L’UFC conclude contratti di prestazioni con i beneficiari di contributi d’esercizio. Vi disciplina segnatamente l’ammontare dell’aiuto finanziario e le prestazioni che i beneficiari devono fornire.
 
-<sup>6</sup> Il versamento dell’aiuto finanziario può avvenire in più rate. L’importo definitivo è versato nell’anno di sussidio sulla base del rendiconto dell’anno precedente previsto dal contratto di prestazioni.[^12]
+<sup>6</sup> Il versamento dell’aiuto finanziario può avvenire in più rate. L’importo definitivo è versato nell’anno di sussidio sulla base del rendiconto dell’anno precedente previsto dal contratto di prestazioni.[^18]
 
 ###### Art. 14 Procedura per i contributi a progetti
 
 <sup>1</sup> L’UFC decide di norma ogni due anni, sulla base di un bando di concorso, circa l’erogazione di contributi a progetti.
 
-<sup>2</sup> Il termine per l’inoltro delle richieste è fissato nel relativo bando. Le richieste di contributi a progetti per gli anni 2018–2020 devono essere presentate all’UFC entro il 31 ottobre 2017.
+<sup>2</sup> Il termine per l’inoltro delle richieste è fissato nel relativo bando.[^19]
 
 <sup>3</sup> Le richieste devono documentare l’adempimento dei requisiti di promozione e contenere tutte le informazioni necessarie relative ai criteri di promozione. Devono contenere una descrizione del progetto con l’indicazione degli obiettivi, una lista delle misure e uno scadenzario nonché un preventivo e un piano finanziario.
 
@@ -174,7 +182,7 @@ Gli aiuti finanziari ammontano:
 
 <sup>3</sup> Le richieste devono contenere tutte le informazioni necessarie relative ai criteri di promozione.
 
-<sup>4</sup> Le istituzioni che hanno ricevuto un contributo a premi di assicurazione l’anno precedente non possono essere sostenute nuovamente l’anno successivo.
+<sup>4</sup> ...[^20]
 
 ###### Art. 16 Ordine di priorità
 
@@ -196,24 +204,9 @@ I beneficiari di aiuti finanziari sono tenuti a:
 
 # Sezione 7: Disposizioni finali
 
-###### Art. 18 Disposizioni transitorie
+###### Art. 18[^21]
 
-<sup>1</sup> Per le procedure ancora in corso al momento dell’entrata in vigore della presente ordinanza si applica l’ordinanza del DFI 25 novembre 2015[^13] concernente il regime di promozione 2016–2017 in favore dei musei, delle collezioni e delle reti di terzi ai fini della salvaguardia del patrimonio culturale.
-
-<sup>2</sup>
-
-I musei e le collezioni che hanno beneficiato di un contributo d’esercizio nel 2016 e nel 2017 e che dal 2018 non saranno più sostenuti o saranno sostenuti con un contributo inferiore di almeno il 30 per cento rispetto a quello del 2017, possono beneficiare di un contributo transitorio unico per il 2018. L’UFC decide su presentazione di una richiesta circa l’erogazione del contributo transitorio tenendo conto in particolare:
-
-- a. dell’ammontare attuale dell’aiuto finanziario;
-- b. della situazione finanziaria dell’istituzione;
-- c. dei criteri di promozione di cui all’articolo 8;
-- d. delle ripercussioni della riduzione del contributo sulle attività dell’istituzione nel 2018.
-
-<sup>3</sup> Le richieste per l’erogazione di un contributo transitorio devono essere presentate entro il 31 marzo 2017. Esse devono contenere tutte le indicazioni di cui al capoverso 2.
-
-###### Art. 18a[^14] Disposizione transitoria concernente la modifica del 13 marzo 2020
-
-Per le procedure ancora in corso al momento dell’entrata in vigore della presente modifica si applica il diritto previgente.
+###### Art. 18a[^22]
 
 ###### Art. 19 Entrata in vigore
 
@@ -221,15 +214,23 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 
 [^1]: RS 442.1
 [^2]: RS 442.11
-[^3]: Nuova espr. giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107). Di detta mod. é tenuto conto in tutto il presente testo.
-[^4]: Codice etico dell’ICOM del 4 nov. 1986, mod. il 6 lug. 2001 ed il 4 ott. 2004. Disponibile sul sito www.bak.admin.ch > Patrimonio culturale > Opere d’arte frutto di spoliazioni > Etica dei musei
-[^5]: I Principi di Washington sono disponibili sul sito www.bak.admin.ch > Patrimonio culturale > Opere d’arte frutto di spoliazioni > Basi internazionali
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
-[^7]: Introdotto dal n. I dell’O del DFI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5931).
-[^8]: Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
-[^12]: Introdotto dal n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
-[^13]: RU 2015 5591
-[^14]: Introdotto dal n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 5 dic. 2024, in vigore dal 1° feb. 2025 (RU 2024 785)
+[^4]: Introdotto dalla cifra I dell’O del DFI del 5 dic. 2024, in vigore dal 1° feb. 2025 (RU 2024 785)
+[^5]: Introdotta dalla cifra I dell’O del DFI del 5 dic. 2024, in vigore dal 1° feb. 2025 (RU 2024 785)
+[^6]: Nuova espr. giusta la cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Abrogato dalla cifra I dell’O del DFI del 5 dic. 2024, con effetto dal 1° feb. 2025 (RU 2024 785)
+[^8]: Codice etico dell’ICOM del 4 nov. 1986, mod. il 6 lug. 2001 ed il 4 ott. 2004. Disponibile sul sito www.bak.admin.ch > Patrimonio culturale > Opere d’arte frutto di spoliazioni > Etica dei musei
+[^9]: I Principi di Washington sono disponibili sul sito www.bak.admin.ch > Patrimonio culturale > Opere d’arte frutto di spoliazioni > Basi internazionali
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^11]: Introdotto dalla cifra I dell’O del DFI del 16 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5931).
+[^12]: Introdotto dalla cifra I dell’O del DFI del 5 dic. 2024, in vigore dal 1° feb. 2025 (RU 2024 785)
+[^13]: Introdotto dalla cifra I dell’O del DFI del 5 dic. 2024, in vigore dal 1° feb. 2025 (RU 2024 785)
+[^14]: Nuovo testo giusta dalla cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^17]: Nuovo testo giusta la cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^18]: Introdotto dalla cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFI del 5 dic. 2024, in vigore dal 1° feb. 2025 (RU 2024 785)
+[^20]: Abrogato dalla cifra I dell’O del DFI del 5 dic. 2024, con effetto dal 1° feb. 2025 (RU 2024 785)
+[^21]: Abrogato dalla cifra I dell’O del DFI del 5 dic. 2024, con effetto dal 1° feb. 2025 (RU 2024 785)
+[^22]: Introdotto dalla cifra I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020 (RU 2020 1107). Abrogato dalla cifra I dell’O del DFI del 5 dic. 2024, con effetto dal 1° feb. 2025 (RU 2024 785)
