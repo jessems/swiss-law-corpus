@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/29"
 title: "Ordinanza 1 del DFF del 4 dicembre 2019 sul computo di imposte alla fonte estere"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2020-29-20240201-it-xml-3.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2020-29-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza 1 del DFF<br>sul computo di imposte alla fonte estere
 
-del 4 dicembre 2019 (Stato 1° febbraio 2024)
+del 4 dicembre 2019 (Stato 1° febbraio 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -41,7 +41,7 @@ Allegato
 
 # Distinta degli Stati contraenti
 
-(valevole per i redditi maturati nel 2023)[^3]
+(valevole per i redditi maturati nel 2024)[^3]
 
 Il computo di imposte estere non recuperabili prelevate alla fonte deve essere operato attualmente in base alle convenzioni per evitare le doppie imposizioni (CDI) menzionate nella presente distinta[^4]<sup>,</sup>[^5].
 
@@ -67,8 +67,9 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 |  | Canoni | 15 [D6] |
 |  | Compensi per fornitura d’assistenza tecnica | 10 |
 | Armenia | Dividendi |  |
-| 12.6.2006 | – di filiali (dal 25 %) | 5 [B5] |
-|  | – altri | 5/10 [B43] |
+| 12.6.2006 | – di filiali (dal 50 %) | 0 [B38] |
+|  | – di filiali (dal 10 %) | 5 [B42] |
+|  | – altri | 5 [B43] |
 |  | Interessi | 10 [C29] |
 |  | Canoni | 5 |
 | Australia | Dividendi | 0 [B7] |
@@ -79,7 +80,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 |  | – altri | 15 |
 | Azerbaigian | Dividendi |  |
 | 23.2.2006 | – di filiali (dal 20 %) | 5 [B6] |
-|  | – altri | 10 [B1] |
+|  | – altri | 5 [B1] |
 |  | Interessi | 10 [C3] [C21] |
 |  | Canoni | 10 [D4] |
 | Bahrain | Dividendi |  |
@@ -142,7 +143,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 |  | Interessi | 10 [C26] |
 |  | Canoni | 10 |
 |  | Remunerazioni per prestazioni di servizi | 10 |
-| Corea del Sud | Dividendi |  |
+| Corea (Sud) | Dividendi |  |
 | 12.2.1980 | – di filiali (dal 10 %) | 5 |
 |  | – altri | 15 |
 |  | Interessi | 10 [C3] |
@@ -160,13 +161,20 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 | Ecuador | Dividendi | 10 [B10] |
 | 28.11.1994 | Interessi | 10 [C7] |
 |  | Canoni | 10 |
-| Egitto | Dividendi | 0 [B1] [B3] |
-| 20.5.1987 | Interessi | 15 [C2] |
+| Egitto | Dividendi |  |
+| 20.5.1987 | – di filiali (dal 25 %) | 5 [B3] |
+|  | – altri | 10 [B1] |
+|  | Interessi | 15 [C2] |
 |  | Canoni | 12,5 [D22] |
 | Emirati Arabi Uniti | Dividendi | 0 [B31] |
 | 6.10.2011 |  |  |
 | Estonia | Dividendi | 0 [B12] |
 | 11.6.2002 |  |  |
+| Etiopia [A4] | Dividendi |  |
+| 29.7.2021 | – di filiali (dal 25 %) | 5 |
+|  | – altri | 10 [B1] |
+|  | Interessi | 5 |
+|  | Canoni | 5 |
 | Filippine | Dividendi |  |
 | 24.6.1998 | – di filiali (dal 10 %) | 10 |
 |  | – altri | 15 |
@@ -224,7 +232,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 | 27.10.2002 | – di filiali (dal 15 %) | 0 [B3] |
 |  | – altri | 0 [B1] |
 |  | Interessi | 0 [C4] |
-|  | Canoni | 5–7.5 [D25] |
+|  | Canoni | 5–7,5 [D25] |
 | Islanda | Dividendi |  |
 | 10.7.2014 | – di filiali (dal 10 %) | 0 |
 |  | – altri | 15 |
@@ -286,7 +294,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 | 25.2.2011 |  |  |
 | Marocco | Dividendi |  |
 | 31.3.1993 | – di filiali (dal 25 %) | 7 |
-|  | – altri | 13,75 [B1] |
+|  | – altri | 12,5 [B1] |
 |  | Interessi | 10 [C2] |
 |  | Canoni | 10 |
 | Messico | Dividendi |  |
@@ -316,10 +324,10 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 | 6.6.1980 | Interessi | 10 [C16] |
 |  | Canoni | 10 |
 | Oman | Dividendi |  |
-| 22.5.2015 | – di filiali (dal 10 %) | 5 |
-|  | – altri | 10 [B1] |
-|  | Interessi | 0/5 [C31] |
-|  | Canoni | 8 |
+| 22.5.2015 | – di filiali (dal 10 %) | 0 |
+|  | – altri | 0 [B1] |
+|  | Interessi | 0 |
+|  | Canoni | 0/8 [D14] |
 | Paesi Bassi | Dividendi | [B19] |
 | 26.2.2010 | – di filiali (dal 10 %) | 0 |
 |  | – altri | 15 |
@@ -349,7 +357,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 | 8.12.1977 |  |  |
 | Romania | Dividendi |  |
 | 25.10.1993 | – di filiali (dal 25 %) | 0 |
-|  | – altri | 5 [B1] |
+|  | – altri | 8 [B1] |
 |  | Interessi | 5 [C6] |
 | Russia | Dividendi |  |
 | 15.11.1995 | – di filiali (dal 20 %) | 5 [B5] |
@@ -361,7 +369,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 | Singapore | Dividendi | 0 [B23] |
 | 24.2.2011 | Interessi | 5 [C14] |
 |  | Canoni | 5 |
-| Slovacchia | Dividendi | 7 [B1] [B24] |
+| Slovacchia | Dividendi | 10 [B1] [B24] |
 | 14.2.1997 | Interessi | 5 [C6] |
 |  | Canoni | 5 [D13] |
 | Slovenia | Dividendi |  |
@@ -391,7 +399,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 |  | – altri | 15 |
 | Tagikistan | Dividendi |  |
 | 23.6.2010 | – di filiali (dal 20 %) | 5 [B40] |
-|  | – altri | 12 [B1] [B40] |
+|  | – altri | 12/15 [B1] [B40] |
 |  | Interessi | 10 |
 |  | Canoni | 5 |
 | Thailandia | Dividendi |  |
@@ -399,9 +407,9 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 |  | – altri | 10 [B1] [B27] |
 |  | Interessi | 10 [C9] [C19] [C20] |
 |  | Canoni (leasing compreso) | 10 [D17] [D18] [D19] |
-| Taiwan (Taipei Cinese) | Dividendi |  |
-| 8.10.2007 [A3] | – di filiali (dal 20 %) | 10 |
-|  | – altri | 15 |
+| Taiwan | Dividendi |  |
+| (Taipei Cinese) | – di filiali (dal 20 %) | 10 |
+| 8.10.2007 [A3] | – altri | 15 |
 |  | Interessi | 10 |
 |  | Canoni | 10 |
 | Trinidad e Tobago | Dividendi | 10 [B28] |
@@ -424,7 +432,7 @@ Il computo di imposte estere non recuperabili prelevate alla fonte deve essere o
 |  | Canoni | 10 |
 | Ucraina | Dividendi |  |
 | 30.10.2000 | – di filiali (dal 10 %) | 5 |
-|  | – altri dividendi pagati | 15 |
+|  | – altri dividendi pagati | 15/5 [B44] |
 |  | Interessi | 5 |
 |  | Canoni | 5 |
 | Ungheria | Dividendi |  |
@@ -468,6 +476,8 @@ A. Generali
 
 [3] Tra la Svizzera e Taiwan non esiste nessuna convenzione per evitare le doppie imposizioni. Esiste unicamente una convenzione privata per evitare le doppie imposizioni che il Consiglio federale ha riconosciuto il 9 dicembre 2011. Le relative disposizioni sono applicabili a partire dal 1° gennaio 2011.
 
+[4] I pagamenti per la prestazione di servizi tecnici sono esclusi dall’ambito di applicazione della CDI e possono essere tassati in base alla legislazione nazionale degli Stati contraenti. L’imposta alla fonte estera viene contabilizzata come costo. Non vi è alcun computo.
+
 B. Dividendi
 
 [1] Secondo la CDI lo Stato della fonte è autorizzato a prelevare un’imposta alla fonte del 15 %.
@@ -496,7 +506,7 @@ B. Dividendi
 
 [13] Eventualmente del 15 % in caso di interesse straniero preponderante nella società svizzera da parte di persone non residenti nell’UE (art. 11 par. 2 lett. b n. iii).
 
-[14] Attualmente il Brasile non preleva l’imposta alla fonte sui dividendi. Secondo la CDI sarebbe autorizzato a prelevare un’imposta alla fonte del 15 % sui dividendi o del 10 % in caso di una partecipazione al capitale di almeno il 10 %.
+[14] Attualmente il Brasile non preleva l’imposta alla fonte sui dividendi. Secondo la CDI sarebbe autorizzato a prelevare un’imposta alla fonte del 15% sui dividendi o del 10 % in caso di una partecipazione al capitale di almeno il 10 %.
 
 [15] In Turchia è possibile prelevare un’imposta alla fonte («branch profits tax») del 5 % al massimo sugli utili di una stabile organizzazione (secondo il diritto interno turco: 10 %) trasferiti alla società svizzera, se questi utili sono esentati in Svizzera (Stato della sede dell’impresa). L’esenzione di una stabile organizzazione è sancita nell’art. 52 della legge federale del 14 dicembre 1990 sull’imposta federale diretta (RS *642.11*) e nelle pertinenti disposizioni cantonali.
 
@@ -516,7 +526,7 @@ B. Dividendi
 
 [23] Singapore non preleva alcuna imposta alla fonte sui dividendi, a eccezione dei dividendi REIT («Real Estate Investment Trusts»). Secondo la CDI sarebbe autorizzato a prelevare un’imposta alla fonte del 15 % o del 5 % in caso di una partecipazione al capitale di almeno il 10 %.
 
-[24] La Slovacchia preleva un’imposta alla fonte del 7 % sui dividendi distribuiti da utili realizzati dopo il 1° gennaio 2017.
+[24] La Slovacchia preleva un’imposta alla fonte del 10 % sui dividendi pagati alle persone fisiche. 0 % sui dividendi pagati alle persone giuridiche che provengono da utili realizzati dopo il 1° gennaio 2024.
 
 [25] Nessuna imposta residua se le condizioni dell’art. 10 par. 2 lett. b della CDI e dei n. 2 e 3 del Protocollo sono soddisfatte.
 
@@ -544,21 +554,21 @@ B. Dividendi
 
 [37] Il Perù applica un’imposta alla fonte del 5 % sui dividendi. Secondo la CDI sarebbe autorizzato a prelevare un’imposta alla fonte del 10 % (applicazione di una clausola della nazione più favorita).
 
-[38] …
+[38] A condizione che il capitale estero investito superi 2 000 000 CHF, o il suo controvalore in un’altra valuta, per un periodo di 365 giorni.
 
 [39] 5 % se i dividendi sono pagati da una società residente nell’Astana hub. 10 %, secondo il diritto kazako, se la partecipazione in relazione alla quale viene pagato il dividendo si riferisce a una società quotata alla borsa del Kazakistan oppure se le sue azioni sono detenute da più di tre anni, la società residente in Kazakistan non è considerata una società attiva nello sfruttamento del sottosuolo e, se del caso, la partecipazione di una società attiva nello sfruttamento del sottosuolo negli asset della società residente non supera il 50 %.
 
-[40] 15 % sui dividendi pagati a persone fisiche non-residenti.
+[40] Ai sensi del diritto interno 15 % sui dividendi pagati a persone fisiche non-residenti.
 
 [41] Nessuna imposta alla fonte prelevata sui pagamenti di dividendi distribuiti da utili realizzati dopo il 31 dicembre 2017.
 
-[42] …
+[42] A condizione che il capitale estero investito superi 200 000 CHF, o il suo controvalore in un’altra valuta, per un periodo di 365 giorni.
 
-[43] Ai sensi del diritto interno 5 % sui dividendi versati a persone fisiche non residenti.
+[43] Ai sensi del diritto interno 5 %.
 
-[44] …
+[44] 5% sui dividendi pagati alle persone fisiche da contribuenti societari ucraini.
 
-[45] A seguito della clausola evolutiva della nazione più favorita tra la Svizzera e l’India, l’adesione della Lituania e della Colombia all’OCSE ha quale conseguenza, per quanto attiene alle relazioni tra Svizzera e India, che il computo dell’imposta alla fonte estera per i dividendi dovuti dal 1° gennaio 2021 è limitato al 5 %.
+[45] A seguito della clausola evolutiva della nazione più favorita tra la Svizzera e l’India, l’adesione della Lituania e della Colombia all’Organizzazione per la cooperazione e lo sviluppo economico ha quale conseguenza, per quanto attiene alle relazioni tra Svizzera e India, che il computo dell’imposta alla fonte estera per i dividendi dovuti dal 1° gennaio 2021 è limitato al 5 %.
 
 C. Interessi
 
@@ -618,11 +628,11 @@ C. Interessi
 
 [28] Israele prevede numerosi esoneri. In particolare, non sono imponibili gli interessi sulle obbligazioni di Stato e i depositi bancari in valuta estera.
 
-[29] 0 % secondo il diritto interno sugli interessi di alcune obbligazioni di Stato in valuta estera. Secondo la CDI lo 0 % si applica alla vendita a credito di un equipaggiamento industriale, commerciale o scientifico e su un mutuo di qualunque natura concesso da un istituto bancario.
+[29] 0 % secondo il diritto interno sugli interessi di alcune obbligazioni di Stato in valuta estera. Secondo la CDI lo 0 % si applica alla vendita a credito di un equipaggiamento industriale, commerciale o scientifico, su un mutuo di qualunque natura concesso da un istituto bancario e sugli interessi pagati al Governo dell’altro Stato, alle sue suddivisioni politiche o ai suoi enti locali o alla sua banca centrale.
 
 [30] L’aliquota d’imposizione alla fonte italiana può essere in alcuni casi, come ad esempio per gli interessi di certe obbligazioni, inferiore a 12,5 %.
 
-[31] Gli interessi sono soggetti ai sensi della legge omanita a un’imposta alla fonte del 10 %., che è limitata a un massimo del 5 % dalla CDI. In alcuni casi l’imposta alla fonte non può essere applicata (ad esempio, prestiti tra società, interessi su vendite a credito o prestiti bancari).
+[31] …
 
 [32] 0 % per gli interessi sui titoli di Stato.
 
@@ -662,7 +672,7 @@ D. Canoni
 
 [13] 0 % tra imprese associate.
 
-[14] …
+[14] 0 % per i compensi per l’uso di navi, aerei e motori di aerei.
 
 [15] 5 % sui canoni per l’uso o la concessione in uso di equipaggiamenti industriali, commerciali o scientifici e 7 % per gli altri canoni.
 
@@ -693,7 +703,7 @@ E. Prestazioni di servizi
 [2] Senza tenere conto dell’imposta effettivamente dedotta, poiché la CDI prevede un computo fittizio d’imposta.
 
 [^1]: RS 672.201
-[^2]: [RS 1967 1711, 1981 1999 n. I, 1988 604, 2001 1065, 2012 5983, 2019 167]
-[^3]: Per i redditi maturati nel 2022, cfr. RU 2022 848.
-[^4]: Le note si trovano alla fine della distinta.
-[^5]: Questa distinta illustra le imposte alla fonte estere non recuperabili sulla base delle convenzioni contro le doppie imposizioni concluse dalla Svizzera. A determinate condizioni, l’art. 9 dell’Accordo del 26 ott. 2004 tra la Confederazione Svizzera e l’Unione europea sullo scambio automatico di informazioni finanziarie per migliorare l’adempimento fiscale internazionale (RS 0.641.926.81) prevede l’imposizione esclusiva nello Stato di residenza delle persone che ricevono dividendi, interessi o canoni di licenza pagati tra imprese associate. Una società svizzera che riceve dividendi, interessi o canoni di licenza esenti dall’imposta alla fonte estera sulla base dell’art. 9 di detto Accordo non può fare valere il computo dell’imposta alla fonte per questi redditi.
+[^2]: [RS 1967 1711; 1981 1999 cifra I; 1988 604; 2001 1065; 2012 5983; 2019 167]
+[^3]: Per i redditi maturati nel 2023, cfr. RU 2023 812.
+[^4]: Questa distinta illustra le imposte alla fonte estere non recuperabili sulla base delle convenzioni contro le doppie imposizioni concluse dalla Svizzera. A determinate condizioni, l’art. 9 dell’Accordo del 26 ott. 2004 tra la Confederazione Svizzera e l’Unione europea sullo scambio automatico di informazioni finanziarie per migliorare l’adempimento fiscale internazionale (RS 0.641.926.81) prevede l’imposizione esclusiva nello Stato di residenza delle persone che ricevono dividendi, interessi o canoni di licenza pagati tra imprese associate. Una società svizzera che riceve dividendi, interessi o canoni di licenza esenti dall’imposta alla fonte estera sulla base dell’art. 9 di detto Accordo non può fare valere il computo dell’imposta alla fonte per questi redditi.
+[^5]: Le note si trovano alla fine della distinta.
