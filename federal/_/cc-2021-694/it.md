@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Ordinanza dell’USAV dell'8 novembre 2021 concernente la protezione degli animali nella macellazione (OPAnMac)"
 short: "OPAnMac"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2021-694-20240201-it-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2021-694-20250201-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’USAV<br>concernente la protezione degli animali nella macellazi
 
 (OPAnMac)
 
-dell’8 novembre 2021 (Stato 1° febbraio 2024)
+dell’8 novembre 2021 (Stato 1° febbraio 2025)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -501,7 +501,7 @@ Allegato 4
 
 (art. 4, 6 cpv. 2 e art. 9)
 
-# Elettronarcosi di singoli animali per bovini, suini, ovini, caprini, volatili da cortile, conigli domestici e ratiti
+# Elettronarcosi di singoli animali per bovini, suini, ovini, caprini, volatili da cortile e ratiti
 
 ## 1 Requisiti degli impianti e degli apparecchi
 
@@ -542,9 +542,9 @@ Applicazione della pinza alla testa, esempio: suino
 
 Applicazione della pinza alla testa e al cuore, esempio: suino
 
-## 3 Parametri dell’applicazione di corrente alla testa dei bovini, dei suini, degli ovini, dei caprini e dei conigli domestici
+## 3 Parametri dell’applicazione di corrente alla testa dei bovini, dei suini, degli ovini e dei caprini
 
-- 3.1 Per l’applicazione di corrente alla testa dei bovini, dei suini, degli ovini, dei caprini e dei conigli domestici, l’intensità elettrica deve raggiungere i seguenti valori minimi entro il primo secondo:
+- 3.1 Per l’applicazione di corrente alla testa dei bovini, dei suini, degli ovini e dei caprini, l’intensità elettrica deve raggiungere i seguenti valori minimi entro il primo secondo:
 
 | Categoria animale | Intensità elettrica in ampere |
 |---|---|
@@ -555,7 +555,6 @@ Applicazione della pinza alla testa e al cuore, esempio: suino
 | Suini fino a 110 kg di peso vivo | 1,3 A |
 | Suini da oltre 110 a 160 kg di peso vivo | 1,5 A |
 | Suini di oltre 160 kg di peso vivo | 2,0 A |
-| Conigli domestici | 0,4 A |
 
 - 3.2
   Il tempo minimo di applicazione della corrente elettrica deve essere di:
@@ -592,7 +591,7 @@ Applicazione della pinza alla testa e al cuore, esempio: suino
 ## 6 Sintomi principali per verificare l’efficacia dell’elettronarcosi
 
 - 6.1
-  Nei bovini, suini, ovini, caprini e conigli domestici, l’efficacia dello stordimento deve essere verificata controllando la presenza dei seguenti sintomi principali:
+  Nei bovini, suini, ovini e caprini, l’efficacia dello stordimento deve essere verificata controllando la presenza dei seguenti sintomi principali:
   - a.
     per ogni animale:
     - – irrigidimento immediato e accasciamento,
@@ -622,7 +621,7 @@ Applicazione della pinza alla testa e al cuore, esempio: suino
 
 ## 7 Durata fino al dissanguamento
 
-- 7.1 Per i bovini, i suini, i volatili da cortile, i conigli domestici e i ratiti se l’applicazione di corrente alla testa non è seguita da un’applicazione di corrente al cuore, la iugulazione deve essere effettuata entro 10 secondi dall’applicazione di corrente alla testa, per gli ovini e i caprini entro 5 secondi.
+- 7.1 Per i bovini, i suini, i volatili da cortile e i ratiti, se l’applicazione di corrente alla testa non è seguita da un’applicazione di corrente al cuore, la iugulazione deve essere effettuata entro 10 secondi dall’applicazione di corrente alla testa, per gli ovini e i caprini entro 5 secondi.
 - 7.2 Dopo l’applicazione di corrente al cuore occorre eseguire la iugulazione al più tardi entro 30 secondi.
 
 Allegato 5
@@ -908,7 +907,7 @@ Gli impianti di stordimento con gas di polli e tacchini devono soddisfare i requ
 
 [^1]: RS 455.1
 [^2]: RS 817.190
-[^3]: Nuovo testo giusta il n. I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 824).
-[^4]: [RU 2010 4245, 4957; 2011 4489; 2018 637 n. II]
+[^3]: Nuovo testo giusta la cifra I dell’O dell’USAV dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 824).
+[^4]: [RU 2010 4245, 4957; 2011 4489; 2018 637 cifra II]
 [^5]: RS 817.190
 [^6]: RS 817.190
