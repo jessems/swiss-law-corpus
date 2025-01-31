@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX E/2/3"
 title: "Dienstinstruktion für die Revierförster"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/2/3/versions/1814/show_as_json"
+version: "2025-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/2/3/versions/2525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6834"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX E/2/3
 
 Dienstinstruktion für die Revierförster
 
-Vom 30.11.2010 (Stand 01.01.2016)
+Vom 30.11.2010 (Stand 01.02.2025)
 
 Der Regierungsrat,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 6 Abgeltung
 
-<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Dienstpflichten und hoheitlichen Aufgaben gemäss einer vom Departement Bau und Umwelt zu erlassenden Weisung zur Förderung der Waldbewirtschaftung. \*
+<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Dienstpflichten und hoheitlichen Aufgaben gemäss den vom Departement Bau und Umwelt zu erlassenden Weisungen zur Förderung der naturnahen Waldbewirtschaftung und zum Schutz vor Naturgefahren. \*
 
 ###### Art. 7 \* …
 
@@ -122,7 +122,7 @@ beschliesst:
 <sup>1</sup>
 
 - a. \* Beizug und Mitarbeit bei der Projektierung, Projektleitung, Ausführung und Kontrolle von Subventionsprojekten
-- b. \* Kontrolle des Zustands und Unterhalts von forstlichen Bauwerken und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald und Naturgefahren
+- b. \* Periodische Beobachtung des Zustands der Schutzbauten gemäss Schutzbautenkataster sowie Kontrolle der übrigen forstlichen Bauwerke und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald und Naturgefahren
 - c. \* Mitwirken bei der Erstellung und Nachführung des Schutzbautenkatasters
 - d. \* Meldung von Verstössen gegen die Waldgesetzgebung oder gegen einschlägige amtliche Verfügungen an die Abteilung Wald und Naturgefahren und den Waldeigentümer
 
@@ -184,6 +184,8 @@ SBE XI/8 493
 | 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, b. | geändert | SBE 2015 41 |
 | 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, c. | geändert | SBE 2015 41 |
 | 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, d. | geändert | SBE 2015 41 |
+| 17.12.2024 | 01.02.2025 | Art. 6 Abs. 1 | geändert | SBE 2024 45 |
+| 17.12.2024 | 01.02.2025 | Art. A1-6 Abs. 1, b. | geändert | SBE 2024 45 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -196,6 +198,7 @@ SBE XI/8 493
 | Art. 5 | 23.06.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 26 |
 | Art. 5 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | SBE 2015 26 |
 | Art. 6 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | SBE 2015 26 |
+| Art. 6 Abs. 1 | 17.12.2024 | 01.02.2025 | geändert | SBE 2024 45 |
 | Art. 7 | 23.06.2015 | 01.01.2016 | aufgehoben | SBE 2015 26 |
 | Titel A1. | 23.06.2015 | 01.01.2016 | geändert | SBE 2015 26 |
 | Art. A1-1 Abs. 1, a. | 23.06.2015 | 01.01.2016 | geändert | SBE 2015 26 |
@@ -228,6 +231,7 @@ SBE XI/8 493
 | Art. A1-5 Abs. 1, e. | 23.06.2015 | 01.01.2016 | geändert | SBE 2015 26 |
 | Art. A1-6 Abs. 1, a. | 22.09.2015 | 01.01.2016 | geändert | SBE 2015 41 |
 | Art. A1-6 Abs. 1, b. | 22.09.2015 | 01.01.2016 | geändert | SBE 2015 41 |
+| Art. A1-6 Abs. 1, b. | 17.12.2024 | 01.02.2025 | geändert | SBE 2024 45 |
 | Art. A1-6 Abs. 1, c. | 22.09.2015 | 01.01.2016 | geändert | SBE 2015 41 |
 | Art. A1-6 Abs. 1, d. | 22.09.2015 | 01.01.2016 | geändert | SBE 2015 41 |
 | Art. A1-7 Abs. 1, a. | 23.06.2015 | 01.01.2016 | geändert | SBE 2015 26 |
