@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2024-12-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6476/show_as_json"
+version: "2025-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/6479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 16. Dezember 2024)
+Vom 29. Juni 2006 (Stand 1. Februar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -269,6 +269,32 @@ erlässt folgendes Gesetz:
 <sup>3</sup> Beschlüsse können, sofern die Schlussabstimmung noch nicht stattgefunden hat, mit einer Mehrheit von zwei Dritteln der Stimmen in Wiedererwägung gezogen werden.
 
 <sup>4</sup> Die Präsidentin oder der Präsident stimmt nicht mit, gibt jedoch bei Stimmengleichheit den Stichentscheid. In diesem Falle hat sie oder er das Recht, den Stichentscheid zu begründen.
+
+###### § 28a \* Abstimmungen in Abwesenheit in Krisensituationen
+
+<sup>1</sup> Werden wegen einer Krisensituation voraussichtlich mehrere Ratsmitglieder an der Anwesenheit bei einer oder mehreren Sitzungen des Grossen Rates verhindert, kann das Ratsbüro den Krisenmodus beschliessen. Der Beschluss bedarf der Zustimmung von zwei Drittel der Mitglieder und ist zu begründen. Er tritt sofort in Kraft.
+
+<sup>2</sup> Der Krisenmodus berechtigt Ratsmitglieder, die wegen der Krisensituation nicht an einer Sitzung teilnehmen können, in Abwesenheit abzustimmen und an offenen Wahlen teilzunehmen.
+
+<sup>3</sup> Das Ratsbüro kann den Krisenmodus für höchstens zwei Monate beschliessen. Verlängerungen beschliesst der Grosse Rat.
+
+<sup>4</sup> Ratsmitglieder, die zur Abstimmung in Abwesenheit berechtigt sind, gelten nicht als anwesend. Die Ausübung der übrigen Rechte der Ratsmitglieder setzt die Anwesenheit voraus.
+
+<sup>5</sup> Das Ratsbüro erlässt ausführende Bestimmungen.
+
+###### § 28b \* Abstimmungen in Abwesenheit aus persönlichen Gründen
+
+<sup>1</sup> Ratsmitglieder dürfen in folgenden Fällen in Abwesenheit abstimmen und an offenen Wahlen teilnehmen:
+
+- a) ab der 8. Woche vor dem errechneten Geburtstermin bis zum Ende des gesetzlichen Mutterschaftsurlaubs;
+- b) während der Dauer des gesetzlichen Vaterschaftsurlaubs;
+- c) während der Dauer des gesetzlichen Adoptionsurlaubs;
+- d) wer wegen Krankheit oder Unfalls während mindestens zwei Monaten oder wegen Schwangerschaftsbeschwerden nicht an den Sitzungen teilnehmen kann, nach Vorlage eines Arztzeugnisses, das die Teilnahmeunfähigkeit bescheinigt. Dauert die Abwesenheit länger als sechs Monate, ist eine Genehmigung des Ratsbüros erforderlich;
+- e) aus anderen Gründen an höchstens vier ganzen Sitzungstagen pro Amtsperiode.
+
+<sup>2</sup> Ratsmitglieder, die zur Abstimmung in Abwesenheit berechtigt sind, gelten nicht als anwesend. Die Ausübung der übrigen Rechte der Ratsmitglieder setzt die Anwesenheit voraus.
+
+<sup>3</sup> Das Ratsbüro erlässt ausführende Bestimmungen.
 
 ###### § 29 Mehr \*
 
@@ -849,6 +875,8 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 21 Abs. 5 | eingefügt | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 21 Abs. 6 | eingefügt | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 24 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.02.2025 | § 28a | eingefügt | 11.02.2023 |
+| 08.02.2023 | 01.02.2025 | § 28b | eingefügt | 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 37 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 43 Abs. 4<sup>bis</sup> | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 46 Abs. 1 | geändert | KB 11.02.2023 |
@@ -904,6 +932,8 @@ KB 05.07.2006
 | § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 24 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 27a | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 28a | 08.02.2023 | 01.02.2025 | eingefügt | 11.02.2023 |
+| § 28b | 08.02.2023 | 01.02.2025 | eingefügt | 11.02.2023 |
 | § 29 | 09.09.2015 | 25.10.2015 | Titel geändert | KB 12.09.2015 |
 | § 29 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
 | § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
