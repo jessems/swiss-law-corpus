@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249333/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. Januar 2025)
+vom 4. Januar 2011 (Stand 1. Februar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -412,6 +412,7 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
@@ -429,11 +430,11 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
-Anhang 8
 Anhang 8
 Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -476,7 +477,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 2019-047
@@ -502,6 +502,7 @@ nGS-Fundstelle
 2020-020
 2021-068
 2023-072
+2025-001
 2017-033
 2017-046
 2018-001
@@ -533,6 +534,7 @@ Erlassdatum
 04.04.2020
 06.07.2021
 21.11.2023
+07.01.2025
 16.05.2017
 27.06.2017
 05.12.2017
@@ -564,6 +566,7 @@ Vollzugsbeginn
 08.04.2020
 01.08.2021
 01.01.2024
+01.02.2025
 01.07.2017
 01.10.2017
 01.01.2018
@@ -584,7 +587,6 @@ Vollzugsbeginn
 2023-072
 2017-017
 2018-001
-2019-089
 
 09.11.2021
 21.11.2023
@@ -599,7 +601,6 @@ Vollzugsbeginn
 21.11.2023
 13.12.2016
 05.12.2017
-03.12.2019
 
 01.01.2022
 01.01.2024
@@ -614,12 +615,12 @@ Vollzugsbeginn
 01.01.2024
 01.06.2017
 01.01.2018
-01.01.2020
 
 5
 
 141.41
 Bestimmung
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -638,8 +639,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-089
 2020-042
 2021-042
 2021-046
@@ -650,6 +653,7 @@ nGS-Fundstelle
 2024-068
 
 Erlassdatum
+03.12.2019
 19.05.2020
 11.05.2021
 01.06.2021
@@ -660,6 +664,7 @@ Erlassdatum
 10.12.2024
 
 Vollzugsbeginn
+01.01.2020
 01.06.2020
 01.06.2021
 02.06.2021
@@ -698,15 +703,14 @@ Artikeltitel geändert
 geändert
 eingefügt
 Artikeltitel geändert
-geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-041
 2015-042
+2015-041
 2015-019
 2015-020
 2016-001
@@ -821,21 +825,15 @@ Art. 5, Abs. 1, b)
 Art. 5a
 Art. 6
 
-05.12.2017
-
-01.01.2018
-
-Art. 6, Abs. 1
-
 6
 
-2018-001
 2018-001
 2018-001
 2018-001
 
 141.41
 Erlassdatum
+05.12.2017
 05.12.2017
 05.12.2017
 05.12.2017
@@ -885,6 +883,7 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
 01.07.2018
 01.01.2019
 01.01.2019
@@ -916,6 +915,7 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Art. 6, Abs. 1
 Art. 6a
 Anhang 2
 Anhang 3
@@ -959,21 +959,19 @@ Anhang 6
 28.09.2021
 09.11.2021
 16.11.2021
-18.01.2022
 
 01.08.2021
 01.10.2021
 01.01.2022
 01.12.2021
-20.01.2022
 
 Anhang 5
 Anhang 8
 Anhang 6
 Anhang 3
-Anhang 8
 
 Änderungstyp
+geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -1016,9 +1014,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
+2018-001
 2018-001
 2018-001
 2018-017
@@ -1033,8 +1031,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-048
 2019-047
+2019-048
 2019-089
 2019-102
 2020-004
@@ -1061,12 +1059,12 @@ nGS-Fundstelle
 2021-077
 2021-084
 2021-085
-2022-005
 
 7
 
 141.41
 Erlassdatum
+18.01.2022
 28.06.2022
 22.11.2022
 13.12.2022
@@ -1084,10 +1082,12 @@ Erlassdatum
 19.11.2024
 10.12.2024
 10.12.2024
+07.01.2025
 
 8
 
 Vollzugsbeginn
+20.01.2022
 01.09.2022
 01.12.2022
 01.03.2023
@@ -1105,8 +1105,10 @@ Vollzugsbeginn
 01.07.2024
 01.01.2025
 01.01.2025
+01.02.2025
 
 Bestimmung
+Anhang 8
 Anhang 2
 Anhang 3
 Anhang 3
@@ -1124,15 +1126,18 @@ Anhang 7
 Anhang 8
 Anhang 3
 Anhang 8
+Anhang 5
 
 Änderungstyp
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1145,6 +1150,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2022-005
 2022-041
 2022-059
 2022-075
@@ -1162,6 +1168,7 @@ nGS-Fundstelle
 2024-048
 2024-068
 2024-068
+2025-001
 
 141.41
 Anhang
@@ -6302,7 +6309,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.0812 Steueramt
+FD.B.02.0813 Steueramt
 
 Bussenverfügungen
 wegen Verletzung
@@ -6316,10 +6323,12 @@ Bundesgesetzes
 Bundessteuer
 
 Steuerkommissärin
-oder Steuerkommissär,
-Mitarbeiterin oder
-Mitarbeiter der
-Rechtsabteilung
+oder Steuerkommissär, Mitarbeiterin
+oder Mitarbeiter
+der Rechtsabteilung,
+Fachfrau oder
+Fachmann für
+Quellensteuern
 
 FD.B.02.09
 
@@ -6370,8 +6379,10 @@ Rechtsabteilung
 FD.B.02.1112 Steueramt
 
 12
+13
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch XXV. Nachtrag vom 7. Januar 2025, nGS 2025-001.
 
 141.41
 
@@ -6383,7 +6394,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-FD.B.02.1213 Steueramt
+FD.B.02.1214 Steueramt
 
 Berichtigungen
 
@@ -6400,7 +6411,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1313 Steueramt
+FD.B.02.1314 Steueramt
 
 Verfügungen über
 die Feststellung
@@ -6419,7 +6430,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1413 Steueramt
+FD.B.02.1414 Steueramt
 
 Verfügungen über
 die Verweigerung
@@ -6438,7 +6449,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1513 Steueramt
+FD.B.02.1514 Steueramt
 
 Verfügungen
 über Nachsteuern
@@ -6458,7 +6469,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1614 Steueramt
+FD.B.02.1615 Steueramt
 
 Verfügungen
 über Stundung
@@ -6475,7 +6486,7 @@ Mitarbeiterin
 oder Mitarbeiter
 Inkasso
 
-FD.B.02.1713 Steueramt
+FD.B.02.1714 Steueramt
 
 Verfügungen über
 Sicherstellungen
@@ -6502,8 +6513,8 @@ Dienststelle
 
 Angelegenheit
 
-13	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-14 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+14	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+15 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 
 141.41
 
@@ -6515,7 +6526,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-FD.B.02.1815 Steueramt
+FD.B.02.1816 Steueramt
 
 Eröffnung und
 Durchführung der
@@ -6536,7 +6547,7 @@ der Rechtsabteilung und Fachfrau
 oder Fachmann für
 Steuerstrafen
 
-FD.B.02.1915 Steueramt
+FD.B.02.1916 Steueramt
 
 Verfügungen über
 die Quellensteuerpflicht und die
@@ -6557,7 +6568,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.2015 Steueramt
+FD.B.02.2016 Steueramt
 
 Einspracheentscheide in
 Quellensteuersachen
@@ -6578,7 +6589,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.2115 Steueramt
+FD.B.02.2116 Steueramt
 
 Verfügungen über
 den Steueraufschub
@@ -6591,7 +6602,7 @@ Fachfrau oder
 Fachmann für
 Grundstückgewinnsteuern
 
-FD.B.02.2215 Steueramt
+FD.B.02.2216 Steueramt
 
 Aufnahme
 von amtlichen
@@ -6608,7 +6619,7 @@ Fachfrau oder
 Fachmann für
 Inventarisationen
 
-FD.B.02.2315 Steueramt
+FD.B.02.2316 Steueramt
 
 Siegelung
 
@@ -6630,7 +6641,7 @@ Dienststelle
 
 Angelegenheit
 
-15	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+16	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 
@@ -6649,7 +6660,7 @@ Umschreibung
 
 Grundlage
 
-FD.B.02.2416 Steueramt
+FD.B.02.2417 Steueramt
 
 Fristwiederherstellung
 
@@ -6665,7 +6676,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2516 Steueramt
+FD.B.02.2517 Steueramt
 
 Erhebung von
 Strafanzeigen
@@ -6683,7 +6694,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2616 Steueramt
+FD.B.02.2617 Steueramt
 
 Revision der
 Registerführung
@@ -6704,7 +6715,7 @@ oder Mitarbeiter
 der Abteilung
 Revision
 
-FD.B.03.0117 …
+FD.B.03.0118 …
 
 …
 
@@ -6712,7 +6723,7 @@ FD.B.03.0117 …
 
 …
 
-FD.B.03.0217 …
+FD.B.03.0218 …
 
 …
 
@@ -6720,7 +6731,7 @@ FD.B.03.0217 …
 
 …
 
-FD.B.04.0118
+FD.B.04.0119
 
 Verfügungen über
 Familienzulagen
@@ -6735,9 +6746,9 @@ oder Sachbearbeiter Personalamt
 
 Personalamt
 
-16 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-17	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
-18	Eingefügt durch Abschnitt II Ziff. 1 des XVI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 6. Juli 2021, nGS 2021-068.
+17 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+18	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+19	Eingefügt durch Abschnitt II Ziff. 1 des XVI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 6. Juli 2021, nGS 2021-068.
 
 141.41
 Anhang
