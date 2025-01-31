@@ -4,16 +4,18 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Ordonnance de l'OSAV du 27 août 2008 sur la détention des animaux de rente et des animaux domestiques (Ordonnance sur les animaux de rente et les animaux domestiques)"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20180301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-610-20180301-fr-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-610-20250201-fr-xml.xml"
 format: "akn"
 ---
 
 455.110.1
 
-Ordonnance de l’OSAV<br>sur la détention des animaux de rente et des animaux domestiques[^1]
+Ordonnance de l’OSAV<br>sur la détention des animaux de rente et des animaux domestiques
 
-du 27 août 2008 (État le 1<sup>er</sup> mars 2018)
+(Ordonnance sur les animaux de rente et les animaux domestiques)[^1]
+
+du 27 août 2008 (État le 1<sup>er</sup> février 2025)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -94,9 +96,7 @@ Sur les aires de repos destinées aux porcs, la perforation des sols ne doit pas
 
 ## Section 3[^5] Sorties[^6]
 
-###### Art. 7a[^7] Période d’affouragement d’hiver
-
-La période d’affouragement d’hiver s’étend du 1<sup>er</sup> novembre au 30 avril.
+###### Art. 7a[^7]
 
 ###### Art. 8 Journal des sorties[^8]
 
@@ -179,11 +179,11 @@ Les éléments perforés recouvrant les canaux d’évacuation, munis de barreau
 
 <sup>3</sup> Le rebord garde-litière et l’arrêtoir d’épaule doivent être arrondis ou biseautés du côté animal. Le rebord garde-litière et l’arrêtoir d’épaule, tout comme le niveau du sol de l’espace de tête, ne doivent pas dépasser la couche de plus de 10 cm.
 
-<sup>4</sup> En cas d’utilisation d’une barre de nuque rigide, les logettes opposées doivent être séparées par une barre frontale ou par un dispositif semblable. Cette séparation doit se situer au milieu de l’espace séparant les logettes opposées.
+<sup>4</sup> Dans les logettes équipées d’une barre de nuque rigide, un dispositif approprié doit être prévu pour empêcher les animaux d’avancer dans l’espace réservé à la tête.[^12]
 
 <sup>5</sup> Les piliers situés dans l’aire des logettes ne doivent pas gêner les animaux ni lorsqu’ils sont couchés ni lorsqu’ils se couchent ou se lèvent.
 
-<sup>6</sup> Si les logettes sont adossées à la paroi, le point d’appui antérieur des bat-flanc doit se trouver à même la paroi ou être à une distance d’au moins 45 cm de celle-ci.
+<sup>6</sup> …[^13]
 
 ###### Art. 17 Couloirs de circulation
 
@@ -204,7 +204,7 @@ Les couloirs transversaux dans les étables à stabulation libre doivent présen
 
 <sup>2</sup> Les cornadis permettant de fixer les animaux ne peuvent être utilisés à cette fin que lorsque chaque animal dispose d’au moins une place à la mangeoire; la fixation individuelle d’animaux sous surveillance est réservée.
 
-###### Art. 19[^12] Abreuvoirs à sucette
+###### Art. 19[^14] Abreuvoirs à sucette
 
 L’emploi d’abreuvoirs à sucette ou d’abreuvoirs à pipette pour l’abreuvement en eau n’est pas admis.
 
@@ -245,7 +245,7 @@ En cas d’alimentation à discrétion, le nombre de places à la mangeoire doit
 
 ###### Art. 24 Occupation
 
-<sup>1</sup> Sont appropriées pour l’occupation des porcs, les matières non toxiques qui peuvent être mâchées, rongées, mangées, comme la paille, les roseaux de Chine, la litière, les copeaux de bois dépoussiérés et le fourrage grossier tel que le foin, l’herbe, l’ensilage de plantes entières ainsi que les cubes de paille ou de foin. Le bois tendre est admis seulement s’il est suspendu de manière à rester flexible, s’il est renouvelé régulièrement et si les porcs reçoivent au moins trois fois par jour une ration enrichie de fourrage grossier ou si du fourrage est librement à leur disposition.[^13]
+<sup>1</sup> Sont appropriées pour l’occupation des porcs, les matières non toxiques qui peuvent être mâchées, rongées, mangées, comme la paille, les roseaux de Chine, la litière, les copeaux de bois dépoussiérés et le fourrage grossier tel que le foin, l’herbe, l’ensilage de plantes entières ainsi que les cubes de paille ou de foin. Le bois tendre est admis seulement s’il est suspendu de manière à rester flexible, s’il est renouvelé régulièrement et si les porcs reçoivent au moins trois fois par jour une ration enrichie de fourrage grossier ou si du fourrage est librement à leur disposition.[^15]
 
 <sup>2</sup> Le matériel servant à l’occupation des porcs peut être mis à disposition dans des dispositifs appropriés tels que des râteliers, des auges ou des automates spéciaux. Ces dispositifs doivent contenir en permanence du matériel d’occupation utilisable.
 
@@ -314,7 +314,7 @@ Poncer la pointe des dents de porcelets à la mamelle n’est admis qu’avec le
 
 <sup>2</sup> Un traitement antiparasitaire conforme aux règles doit être administré aux lamas et aux alpagas.
 
-<sup>3</sup> Les lamas et les alpagas doivent être tondus en tenant compte de la croissance et de l’état de leur toison.[^14]
+<sup>3</sup> Les lamas et les alpagas doivent être tondus en tenant compte de la croissance et de l’état de leur toison.[^16]
 
 # Chapitre 7 Équidés
 
@@ -341,13 +341,17 @@ L’obscurcissement de certaines zones peut être obtenu de différentes manièr
 
 Les enclos sans litière ne sont admis que dans les locaux où la température de l’air ne tombe pas au-dessous de 10 °C et où il n’y a pas de courants d’air dans les zones où séjournent les animaux.
 
-# Chapitre 8a[^15] Poules domestiques
+# Chapitre 8a[^17] Poules domestiques
 
-###### Art. 34a
+###### Art. 34a[^18] Perchoirs et possibilités de se percher pour les poussins
 
-<sup>1</sup> Au-dessus des perchoirs des poules domestiques, il faut une hauteur libre de tout obstacle d’au moins 50 cm. Le perchoir du bas doit être fixé à au moins 50 cm du sol.
+<sup>1</sup> Les perchoirs doivent être fixés à au moins 50 cm du sol. Cette hauteur peut être réduite à 40 cm pour les races naines.
 
-<sup>2</sup> Les dimensions visées à l’al. 1 peuvent être réduites à 40 cm pour les races naines.
+<sup>2</sup> S’agissant des poules domestiques, les poussins des lignées de ponte et des lignées parentales doivent avoir accès à des possibilités de se percher pendant leurs deux premières semaines de vie.
+
+###### Art. 34b[^19] Étages perchoirs-mangeoires
+
+S’agissant des poules domestiques, les étages perchoirs-mangeoires installés au-dessus de surfaces grillagées peuvent être comptabilisés au titre de surface sur laquelle les animaux peuvent se déplacer conformément à l’annexe 1, tableau 9‑1, ch. 2, OPAn s’ils comprennent une mangeoire et deux perchoirs parallèles espacés d’au moins 30 cm. Une surface grillagée au-dessus de laquelle se trouve au moins un étage perchoirs-mangeoires est comptabilisée à raison de 1,5 fois au titre de surface sur laquelle les animaux peuvent se déplacer.
 
 # Chapitre 9 Entrée en vigueur
 
@@ -361,7 +365,7 @@ Annexe 1
 
 # Largeur des fentes et diamètre des trous des sols perforés
 
-## 1 Bovins[^16]
+## 1 Bovins[^20]
 
 | Sols perforés | Catégorie de poids | Largeur maximale des fentes ou diamètre maximal des trous, en mm |
 |---|---|---|
@@ -449,19 +453,23 @@ Annexe 3
 | 23 Poids entre 300 et 400 kg | 210 | 200 | 160 |
 | 24 Poids supérieur à 400 kg | 240 | 220 | 180 |
 
-[^1]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
+[^1]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 23).
 [^2]: RS 455.1
 [^3]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
 [^4]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
 [^5]: Anciennement avant l’art. 8.
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
-[^7]: Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
+[^7]: Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2013 (RO 2013 3787). Abrogé par le ch. I de l’O de l’OSAV du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 23).
 [^8]: Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
 [^9]: Nouvelle expression selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635). Il a été tenu compte de cette mod. dans tout le texte.
 [^10]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
 [^11]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
-[^13]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
-[^14]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
-[^15]: Introduit par le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
-[^16]: RO 2009 5389
+[^12]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 23).
+[^13]: Abrogé par le ch. I de l’O de l’OSAV du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 23).
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3787).
+[^15]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
+[^16]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
+[^17]: Introduit par le ch. I de l’O de l’OSAV du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 635).
+[^18]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 23).
+[^19]: Introduit par le ch. I de l’O de l’OSAV du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 23).
+[^20]: RO 2009 5389
