@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247933/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.12.2024)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -122,7 +122,7 @@ d) das Handelsregisteramt (HRA);
 e) das Amt für Berufsbildung (BBA);
 f)
 das Amt für Energie (AfE);
-g) das Amt für Statistik (StatA);
+g) das Amt für Statistik und Daten (SDA);
 h) das Wohnungsamt (WA).
 2
 Folgende Einheiten sind ihr administrativ zugewiesen:
@@ -231,28 +231,25 @@ e) das Hochbauamt;
 f)
 das Amt für Drucksachen und Material;
 g) das Staatsarchiv.
+h) das Amt für Statistik und Daten.
 Art. 10
 Organigramme
 1
 Die offiziellen Organigramme der Direktionen und der Staatskanzlei werden im Anhang 1 zu dieser Verordnung aufgeführt.
-2
-Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
-a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
 
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-b)
-c)
-d)
-
 122.0.13
 
-Darstellung der Organigramme der Verwaltungseinheiten nach den Regeln des Corporate Design des Staates;
-Erstellungs- und Nachführungsprozess der Organigramme;
-Grundsätze der Veröffentlichung der Organigramme auf den Websites
+Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
+a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
+b) Darstellung der Organigramme der Verwaltungseinheiten nach den Regeln des Corporate Design des Staates;
+c) Erstellungs- und Nachführungsprozess der Organigramme;
+d) Grundsätze der Veröffentlichung der Organigramme auf den Websites
 des Staates und in anderen Publikationen.
+2
 
 Art. 11
 Vollzug und Inkrafttreten
@@ -612,6 +609,8 @@ Anhang 1
 20.02.2024
 05.11.2024
 05.11.2024
+07.01.2025
+07.01.2025
 
 Art. 4 Abs. 2, c)
 Anhang 1
@@ -640,6 +639,8 @@ Anhang 1
 Art. 6 Abs. 1, g)
 Art. 3 Abs. 1, b)
 Anhang 1
+Art. 4 Abs. 1, g)
+Art. 9 Abs. 1, h)
 
 Änderungstyp
 Inhalt geändert
@@ -691,6 +692,8 @@ Inhalt geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+eingefügt
 
 8
 
@@ -769,6 +772,8 @@ Quelle (ASF seit 2002)
 01.03.2024
 01.12.2024
 01.12.2024
+01.02.2025
+01.02.2025
 
 2021_103
 2021_103
@@ -797,10 +802,24 @@ Quelle (ASF seit 2002)
 2024_016
 2024_087
 2024_087
+2025_003
+2025_003
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+Beschluss
+07.01.2025
+
+Berührtes Element
+Anhang 1
+
+Änderungstyp
+Inhalt geändert
 
 122.0.13
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.02.2025
+2025_003
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -848,12 +867,6 @@ Art. 4
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
-Art. 4 Abs. 2, c)
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
 
 Änderungstyp
 Grunderlass
@@ -898,12 +911,6 @@ geändert
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -952,12 +959,6 @@ Beschluss
 18.02.2022
 31.01.2022
 18.02.2022
-31.08.2021
-03.12.2002
-21.12.2004
-10.12.2007
-11.02.2008
-19.05.2009
 
 9
 
@@ -1006,12 +1007,6 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
-01.10.2020
-01.01.2003
-01.01.2005
-01.01.2008
-01.01.2008
-01.06.2009
 
 Quelle (ASF seit 2002)
 2002_078
@@ -1058,17 +1053,16 @@ Quelle (ASF seit 2002)
 2022_018
 2022_009
 2022_018
-2021_103
-2002_131
-2004_166
-2007_126
-2008_016
-2009_057
-
-122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 4 Abs. 1, g)
+Art. 4 Abs. 2, c)
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
 Art. 5
 Art. 5
 Art. 5
@@ -1090,13 +1084,8 @@ Art. 8
 Art. 8
 Art. 8 Abs. 2
 Art. 9
+Art. 9 Abs. 1, h)
 Art. 10
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -1121,6 +1110,13 @@ Anhang 1
 
 Änderungstyp
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1141,6 +1137,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 Inhalt geändert
 Inhalt geändert
@@ -1163,14 +1160,15 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Titel und Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Beschluss
+07.01.2025
+31.08.2021
+03.12.2002
+21.12.2004
+10.12.2007
+11.02.2008
+19.05.2009
 15.09.2009
 28.02.2012
 04.11.2014
@@ -1192,6 +1190,7 @@ Beschluss
 08.11.2016
 31.01.2022
 07.12.2015
+07.01.2025
 13.03.2012
 12.12.2006
 27.03.2007
@@ -1214,9 +1213,17 @@ Beschluss
 14.12.2015
 08.11.2016
 05.12.2017
-02.04.2019
+
+10
 
 Inkrafttreten
+01.02.2025
+01.10.2020
+01.01.2003
+01.01.2005
+01.01.2008
+01.01.2008
+01.06.2009
 01.01.2010
 01.01.2012
 01.01.2015
@@ -1238,6 +1245,7 @@ Inkrafttreten
 01.01.2017
 01.01.2022
 01.01.2016
+01.02.2025
 15.03.2012
 01.01.2007
 01.03.2007
@@ -1260,9 +1268,16 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2018
-01.04.2019
 
+122.0.13
 Quelle (ASF seit 2002)
+2025_003
+2021_103
+2002_131
+2004_166
+2007_126
+2008_016
+2009_057
 2009_102
 2012_017
 2014_080
@@ -1284,6 +1299,7 @@ Quelle (ASF seit 2002)
 2016_149
 2022_010
 2015_134
+2025_003
 2012_023
 2006_161
 2007_044
@@ -1306,6 +1322,33 @@ Quelle (ASF seit 2002)
 2015_137
 2016_149
 2017_107
+
+122.0.13
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+Berührtes Element
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+Titel und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Beschluss
+02.04.2019
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.04.2019
 2019_023
 
 31.08.2021
@@ -1313,20 +1356,23 @@ Quelle (ASF seit 2002)
 31.01.2022
 08.11.2022
 05.11.2024
+07.01.2025
 
 01.10.2020
 01.01.2022
 01.01.2022
 01.12.2022
 01.12.2024
+01.02.2025
+
+11
 
 2021_103
 2021_186
 2022_010
 2022_113
 2024_087
-
-10
+2025_003
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 

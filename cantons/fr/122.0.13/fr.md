@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247933/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.12.2024)
+du 09.07.2002 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -124,7 +124,7 @@ d) le Service du registre du commerce (SRC);
 e) le Service de la formation professionnelle (SFP);
 f)
 le Service de l'énergie (SdE);
-g) le Service de la statistique (SStat);
+g) le Service de la statistique et de la donnée (SSD);
 h) le Service du logement (SLog).
 2
 Lui sont rattachées administrativement les unités suivantes:
@@ -227,7 +227,8 @@ d) le Service de l'informatique et des télécommunications;
 e) le Service des bâtiments;
 f)
 le Service d'achat du matériel et des imprimés;
-g) les Archives de l'Etat.
+g) les Archives de l'Etat;
+h) le Service de la statistique et de la donnée.
 
 5
 
@@ -803,6 +804,81 @@ Source (ROF depuis 2002)
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
+Adoption
+
+Elément touché
+
+07.01.2025
+07.01.2025
+07.01.2025
+
+Art. 4 al. 1, g)
+Art. 9 al. 1, h)
+Annexe 1
+
+Type de
+modification
+modifié
+introduit
+contenu modifié
+
+Entrée en
+vigueur
+01.02.2025
+01.02.2025
+01.02.2025
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2008
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2003
+01.01.2003
+01.01.2005
+01.07.2005
+01.01.2007
+01.07.2007
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2018
+01.02.2022
+01.02.2022
+01.02.2022
+01.12.2022
+01.02.2022
+01.01.2003
+01.03.2007
+01.01.2008
+01.01.2010
+01.01.2013
+01.04.2015
+01.12.2024
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2003
+01.01.2012
+01.01.2015
+
+Source (ROF depuis 2002)
+
+2025_003
+2025_003
+2025_003
+
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -845,15 +921,6 @@ Art. 3 al. 2, c)
 Art. 4
 Art. 4
 Art. 4
-Art. 4
-Art. 4
-Art. 4 al. 1
-Art. 4 al. 1, a)
-Art. 4 al. 2, c)
-Art. 5
-Art. 5
-Art. 5
-Art. 5
 
 Type de
 modification
@@ -893,15 +960,6 @@ modifié
 modifié
 abrogé
 modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
@@ -948,71 +1006,9 @@ Adoption
 03.12.2002
 06.12.2011
 14.12.2015
-31.01.2022
-18.02.2022
-31.01.2022
-18.02.2022
-31.08.2021
-03.12.2002
-21.12.2004
-10.12.2007
-11.02.2008
 
 9
 
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2015
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.01.2003
-01.01.2003
-01.01.2005
-01.07.2005
-01.01.2007
-01.07.2007
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2018
-01.02.2022
-01.02.2022
-01.02.2022
-01.12.2022
-01.02.2022
-01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
-01.04.2015
-01.12.2024
-01.01.2022
-01.04.2019
-01.01.2022
-01.01.2003
-01.01.2012
-01.01.2015
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.10.2020
-01.01.2003
-01.01.2005
-01.01.2008
-01.01.2008
-
-Source (ROF depuis 2002)
 2002_078
 2002_132
 2002_131
@@ -1053,20 +1049,21 @@ Source (ROF depuis 2002)
 2002_131
 2011_135
 2015_137
-2022_009
-2022_018
-2022_009
-2022_018
-2021_103
-2002_131
-2004_166
-2007_126
-2008_016
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
+Art. 4
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 1, g)
+Art. 4 al. 2, c)
+Art. 5
+Art. 5
+Art. 5
+Art. 5
 Art. 5
 Art. 5
 Art. 5
@@ -1089,17 +1086,8 @@ Art. 8
 Art. 8
 Art. 8 al. 2
 Art. 9
+Art. 9 al. 1, h)
 Art. 10
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -1120,6 +1108,16 @@ Annexe 1
 
 Type de
 modification
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1142,6 +1140,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 contenu modifié
 contenu modifié
@@ -1160,21 +1159,18 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-titre et contenu modifiés
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
 
 Adoption
-
-Source (ROF depuis 2002)
-
+31.01.2022
+18.02.2022
+31.01.2022
+18.02.2022
+07.01.2025
+31.08.2021
+03.12.2002
+21.12.2004
+10.12.2007
+11.02.2008
 19.05.2009
 15.09.2009
 28.02.2012
@@ -1197,6 +1193,7 @@ Source (ROF depuis 2002)
 08.11.2016
 31.01.2022
 07.12.2015
+07.01.2025
 13.03.2012
 12.12.2006
 27.03.2007
@@ -1215,14 +1212,21 @@ Source (ROF depuis 2002)
 27.05.2014
 16.03.2015
 16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
-05.12.2017
-02.04.2019
+
+10
 
 Entrée en
 vigueur
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2025
+01.10.2020
+01.01.2003
+01.01.2005
+01.01.2008
+01.01.2008
 01.06.2009
 01.01.2010
 01.01.2012
@@ -1245,6 +1249,7 @@ vigueur
 01.01.2017
 01.01.2022
 01.01.2016
+01.02.2025
 15.03.2012
 01.01.2007
 01.03.2007
@@ -1263,32 +1268,18 @@ vigueur
 01.07.2014
 01.04.2015
 01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
-01.01.2018
-01.04.2019
 
-31.08.2021
-14.12.2021
-31.01.2022
-08.11.2022
-05.11.2024
-
-01.10.2020
-01.01.2022
-01.01.2022
-01.12.2022
-01.12.2024
-
+Source (ROF depuis 2002)
+2022_009
+2022_018
+2022_009
+2022_018
+2025_003
 2021_103
-2021_186
-2022_010
-2022_113
-2024_087
-
-10
-
+2002_131
+2004_166
+2007_126
+2008_016
 2009_057
 2009_102
 2012_017
@@ -1311,6 +1302,7 @@ vigueur
 2016_149
 2022_010
 2015_134
+2025_003
 2012_023
 2006_161
 2007_044
@@ -1329,17 +1321,83 @@ vigueur
 2014_052
 2015_025
 2015_054
+
+122.0.13
+
+Unités administratives des Directions et de la Chancellerie – O
+Elément touché
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+titre et contenu modifiés
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+07.12.2015
+14.12.2015
+08.11.2016
+05.12.2017
+02.04.2019
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2015
+01.01.2017
+01.01.2018
+01.04.2019
+
+31.08.2021
+14.12.2021
+31.01.2022
+08.11.2022
+05.11.2024
+07.01.2025
+
+01.10.2020
+01.01.2022
+01.01.2022
+01.12.2022
+01.12.2024
+01.02.2025
+
+2021_103
+2021_186
+2022_010
+2022_113
+2024_087
+2025_003
+
+11
+
 2015_134
 2015_137
 2016_149
 2017_107
 2019_023
-
-Unités administratives des Directions et de la Chancellerie – O
-
-11
-
-122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 
