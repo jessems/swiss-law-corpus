@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20240601-it-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo dei beni utilizzabili a fini civili e militari, <br>d
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
 
-del 3 giugno 2016 (Stato 1° giugno 2024)
+del 3 giugno 2016 (Stato 1° febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -491,16 +491,16 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: RS 632.14
 [^5]: RS 946.202.21
 [^6]: RS 514.51
-[^7]: Introdotta dal n. III 2 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^7]: Introdotta dalla cifra III n. 2 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
 [^8]: RS 941.41
 [^9]: RS 732.1
 [^10]: RS 946.201
-[^11]: Nuovo testo giusta il n. III 2 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^11]: Nuovo testo giusta la cifra III n. 2 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
 [^12]: L del 9 ott. 1986 sulla tariffa delle dogane (RS 632.10), all. 1 e 2. È possibile consultare gratuitamente la tariffa doganale su www.ezv.admin.ch > Tariffa doganale – Tares.
 [^13]: Nuovo testo giusta l’all. 3 n. 16 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
 [^14]: Correzione del 23 ago. 2016 (RU 2016 2969).
 [^15]: RS 311.0
-[^16]: [RU 1997 1704; 1999 2471; 2000 187 art. 21 n. 11; 2002 349 n. II; 2005 601 all. 7 n. 4337; 2007 1469 all. 4 n. 63; 2008 5525 all. 4 n. II 3; 2009 6937 all. 4 n. II 22; 2011 3981; 2012 1703 all. 6 n. II 1, 1773, 6781 appendice 2 n. 4; 2014 2507, 4553; 2016 493]
+[^16]: [RU 1997 1704; 1999 2471; 2000 187 art. 21 n. 11; 2002 349 cifra II; 2005 601 all. 7 n. 4337; 2007 1469 all. 4 n. 63; 2008 5525 all. 4 cifra II n. 3; 2009 6937 all. 4 cifra II n. 22; 2011 3981; 2012 1703 all. 6 cifra II n. 1, 1773, 6781 appendice 2 n. 4; 2014 2507, 4553; 2016 493]
 [^17]: Il contenuto dei presenti all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/184 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^18]: RS 514.541
 [^19]: RS 941.41
