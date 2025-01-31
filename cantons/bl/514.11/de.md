@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "514.11"
 title: "Verordnung über die Investitionshilfen in der Landwirtschaft"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/514.11/versions/3470/show_as_json"
+version: "2025-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/514.11/versions/4239/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2297"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Investitionshilfen in der Landwirtschaft
 
-Vom 26.01.1999 (Stand 01.01.2023)
+Vom 26.01.1999 (Stand 01.02.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -30,8 +30,8 @@ beschliesst:
 - a. Beiträge an landwirtschaftliche Gebäude;
 - b. Investitionskredite;
 - c. Betriebshilfedarlehen;
-- d. \* Beiträge an Projekte zur Regionalentwicklung, Vermarktung und Verarbeitung;
-- e. \* Beiträge an Bauten gewerblicher Kleinbetriebe im Berggebiet.
+- d. \* Beiträge an Projekte zur regionalen Entwicklung sowie an Verarbeitung, Lagerung und Vermarktung;
+- e. \* Beiträge an Bauten gewerblicher Kleinbetriebe.
 
 ###### § 2 Zuständigkeit und Verfahren
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### § 4 Zuständigkeit der Kommission
 
-<sup>1</sup> Die Kommission ist zuständig für die Gewährung von Kantonsbeiträgen sowie Investitionskrediten und Betriebshilfedarlehen, die zusammen und unter Berücksichtigung bestehender Kreditsalden sowie von Bundesbeiträgen CHF 50'000.– pro Fall übersteigen. \*
+<sup>1</sup> Die Kommission ist zuständig für die Gewährung von Kantonsbeiträgen sowie Investitionskrediten und Betriebshilfedarlehen, die zusammen und unter Berücksichtigung bestehender Kreditsalden sowie von Bundesbeiträgen CHF 50'000.– pro Fall übersteigen. Bei Kantonsbeiträgen oder Investitionskrediten von weniger als CHF 20'000.– pro Fall kann auf die Berücksichtigung bestehender Kreditsalden verzichtet werden. \*
 
 <sup>2</sup> Die Kommission entscheidet über Rückerstattungen in Zusammenhang mit der Zweckentfremdung landwirtschaftlicher Gebäude.
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Gebäude, welche die Bedingungen für besonders tierfreundliche Stallhaltungssysteme erfüllen, werden mit einem kantonalen Zusatzbeitrag in Höhe von 10 % des entsprechenden Investitionskredites gefördert. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele im Bereich der Minderung von Ammoniakemissionen werden mit einem kantonalen Zusatzbeitrag in Höhe von 25 % des entsprechenden Bundesbeitrags gefördert. \*
 
@@ -111,17 +111,17 @@ beschliesst:
 
 <sup>1</sup> Der Einsatz der Mittel erfolgt gemäss Verordnung vom 15. Juni 2010[^3] über die Durchführung von Bodenverbesserungen.
 
-# 5 Projekte zur regionalen Entwicklung und gewerbliche Kleinbetriebe im Berggebiet \*
+# 5 Projekte zur regionalen Entwicklung, gewerbliche Kleinbetriebe sowie Verarbeitung, Lagerung und Vermarktung \*
 
 ###### § 10b \* Grundsatz
 
-<sup>1</sup> Beiträge an Projekte zur regionalen Entwicklung, Vermarktung und Verarbeitung werden gemäss eidgenössischem Recht gewährt.
+<sup>1</sup> Der Einsatz der Mittel an Projekte zur regionalen Entwicklung, an gewerbliche Kleinbetriebe sowie an Verarbeitung, Lagerung und Vermarktung erfolgt gemäss eidgenössischem Recht. \*
 
 ###### § 10c \* Kantonale Leistung
 
 <sup>1</sup> Der Kanton gewährt die für den Bundesbeitrag erforderliche kantonale Gegenleistung unter Berücksichtigung der vorhandenen Mittel.
 
-<sup>2</sup> An Bauten gewerblicher Kleinbetriebe im Berggebiet werden keine Beiträge gewährt.
+<sup>2</sup> An Bauten gewerblicher Kleinbetriebe sowie an die Verarbeitung, Lagerung und Vermarktung werden ausserhalb von Projekten zur regionalen Entwicklung keine Beiträge gewährt. \*
 
 <sup>3</sup> Liegt eine Programmvereinbarung vor, sind deren Bestimmungen massgebend.
 
@@ -212,6 +212,13 @@ GS 33.0578
 | 16.03.2021 | 01.05.2021 | § 12 Abs. 2 | geändert | GS 2021.031 |
 | 16.03.2021 | 01.05.2021 | § 12 Abs. 3 | geändert | GS 2021.031 |
 | 06.12.2022 | 01.01.2023 | § 2 Abs. 4 | eingefügt | GS 2022.100 |
+| 11.02.2025 | 01.02.2025 | § 1 Abs. 1, Bst. d. | geändert | GS 2025.007 |
+| 11.02.2025 | 01.02.2025 | § 1 Abs. 1, Bst. e. | geändert | GS 2025.007 |
+| 11.02.2025 | 01.02.2025 | § 4 Abs. 1 | geändert | GS 2025.007 |
+| 11.02.2025 | 01.02.2025 | § 6 Abs. 3 | aufgehoben | GS 2025.007 |
+| 11.02.2025 | 01.02.2025 | Titel 5 | geändert | GS 2025.007 |
+| 11.02.2025 | 01.02.2025 | § 10b Abs. 1 | geändert | GS 2025.007 |
+| 11.02.2025 | 01.02.2025 | § 10c Abs. 2 | geändert | GS 2025.007 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -219,16 +226,20 @@ GS 33.0578
 |---|---|---|---|---|
 | Erlass | 26.01.1999 | 01.02.1999 | Erstfassung | GS 33.0578 |
 | § 1 Abs. 1, Bst. d. | 15.06.2010 | 01.08.2010 | geändert | GS 37.162 |
+| § 1 Abs. 1, Bst. d. | 11.02.2025 | 01.02.2025 | geändert | GS 2025.007 |
 | § 1 Abs. 1, Bst. e. | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
+| § 1 Abs. 1, Bst. e. | 11.02.2025 | 01.02.2025 | geändert | GS 2025.007 |
 | § 2 Abs. 1 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 2 Abs. 2 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 2 Abs. 3 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 2 Abs. 4 | 06.12.2022 | 01.01.2023 | eingefügt | GS 2022.100 |
 | § 4 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | GS 38.347 |
+| § 4 Abs. 1 | 11.02.2025 | 01.02.2025 | geändert | GS 2025.007 |
 | § 4 Abs. 3 | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
 | § 6 Abs. 1 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 6 Abs. 2 | 16.03.2021 | 01.05.2021 | aufgehoben | GS 2021.031 |
 | § 6 Abs. 3 | 18.10.2005 | 01.01.2006 | geändert | GS 35.704 |
+| § 6 Abs. 3 | 11.02.2025 | 01.02.2025 | aufgehoben | GS 2025.007 |
 | § 6 Abs. 4 | 16.03.2021 | 01.05.2021 | eingefügt | GS 2021.031 |
 | § 7 Abs. 2 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 8 Abs. 1 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
@@ -237,8 +248,11 @@ GS 33.0578
 | Titel 4 | 15.06.2010 | 01.08.2010 | geändert | GS 37.162 |
 | § 10a | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
 | Titel 5 | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
+| Titel 5 | 11.02.2025 | 01.02.2025 | geändert | GS 2025.007 |
 | § 10b | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
+| § 10b Abs. 1 | 11.02.2025 | 01.02.2025 | geändert | GS 2025.007 |
 | § 10c | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
+| § 10c Abs. 2 | 11.02.2025 | 01.02.2025 | geändert | GS 2025.007 |
 | Titel 6 | 15.06.2010 | 01.08.2010 | geändert | GS 37.162 |
 | § 11 Abs. 1 | 15.06.2010 | 01.08.2010 | geändert | GS 37.162 |
 | § 11 Abs. 2 | 15.06.2010 | 01.08.2010 | geändert | GS 37.162 |
