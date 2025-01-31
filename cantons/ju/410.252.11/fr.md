@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.11"
 title: "Ordonnance réglant de manière provisoire l’allégement pour raison d’âge du personnel de la scolarité obligatoire et des enseignants du Centre jurassien d’enseignement et de formation"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/235184/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34546"
 format: "pdf"
 ---
@@ -86,8 +86,8 @@ vigueur et
 validité
 
 Art. 6 1 La présente ordonnance entre en vigueur le 1er février 2024.
-Elle a effet jusqu’au 31 janvier 2025; dès le jour suivant, toutes les
-modifications qu’elle contient sont caduques.
+Elle a effet jusqu’au 31 juillet 2026; dès le jour suivant, toutes les
+modifications qu’elle contient sont caduques.4)
 2
 
 Delémont, le 9 janvier 2024
@@ -100,9 +100,12 @@ Le chancelier : Jean-Baptiste Maître
 1)
 2)
 3)
+4)
 
 RSJU 173.11
 RSJU 410.252.1
 RSJU 413.254
+Nouvelle teneur selon le ch. I de l'ordonnance du 21 janvier 2025, en vigueur depuis le
+1er février 2025
 
 2
