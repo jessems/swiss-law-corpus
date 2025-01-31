@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Verordnung des BLV vom 8. November 2021 über den Tierschutz beim Schlachten (VTSchS)"
 short: "VTSchS"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2021-694-20240201-de-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2021-694-20250201-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLV<br>über den Tierschutz beim Schlachten
 
 (VTSchS)
 
-vom 8. November 2021 (Stand am 1. Februar 2024)
+vom 8. November 2021 (Stand am 1. Februar 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -501,7 +501,7 @@ Anhang 4
 
 (Art. 4, 6 Abs. 2 und 9)
 
-# Elektrobetäubung einzelner Tiere bei Rindern, Schweinen, Schafen, Ziegen, Hausgeflügel, Hauskaninchen und Laufvögeln
+# Elektrobetäubung einzelner Tiere bei Rindern, Schweinen, Schafen, Ziegen, Hausgeflügel und Laufvögeln
 
 ## 1 Anforderungen an Anlagen und Geräte
 
@@ -542,9 +542,9 @@ Zangenansatz Kopf am Beispiel Schwein
 
 Zangenansatz Kopf–Herz am Beispiel Schwein
 
-## 3 Parameter für die Kopfdurchströmung bei Rindern, Schweinen, Schafen, Ziegen und Hauskaninchen
+## 3 Parameter für die Kopfdurchströmung bei Rindern, Schweinen, Schafen und Ziegen
 
-- 3.1 Bei Rindern, Schweinen, Schafen, Ziegen und Hauskaninchen müssen bei der Kopfdurchströmung innerhalb der ersten Sekunde folgende minimale Stromstärken erreicht werden:
+- 3.1 Bei Rindern, Schweinen, Schafen und Ziegen müssen bei der Kopfdurchströmung innerhalb der ersten Sekunde folgende minimale Stromstärken erreicht werden:
 
 | Tierkategorie | Stromstärke in Ampère |
 |---|---|
@@ -555,7 +555,6 @@ Zangenansatz Kopf–Herz am Beispiel Schwein
 | Schweine bis 110 kg Lebendgewicht | 1,3 A |
 | Schweine über 110 bis 160 kg Lebendgewicht | 1,5 A |
 | Schweine über 160 kg Lebendgewicht | 2,0 A |
-| Hauskaninchen | 0,4 A |
 
 - 3.2
   Es gelten folgende Mindestzeiten für den Stromfluss:
@@ -592,7 +591,7 @@ Zangenansatz Kopf–Herz am Beispiel Schwein
 ## 6 Leitsymptome zur Überprüfung einer erfolgreichen Elektrobetäubung
 
 - 6.1
-  Bei Rindern, Schweinen, Schafen, Ziegen und Hauskaninchen ist der Betäubungserfolg anhand folgender Leitsymptome zu überprüfen:
+  Bei Rindern, Schweinen, Schafen und Ziegen ist der Betäubungserfolg anhand folgender Leitsymptome zu überprüfen:
   - a.
     bei jedem Tier:
     - – sofortiges Erstarren und Niederstürzen,
@@ -622,7 +621,7 @@ Zangenansatz Kopf–Herz am Beispiel Schwein
 
 ## 7 Zeitdauer bis zur Entblutung
 
-- 7.1 Folgt auf die Kopfdurchströmung keine Herzdurchströmung, so muss der Entblutungsschnitt bei Rindern, Schweinen, Hausgeflügel, Hauskaninchen und Laufvögeln innerhalb von 10 Sekunden nach der Kopfdurchströmung erfolgen, bei Schafen und Ziegen innerhalb von 5 Sekunden.
+- 7.1 Folgt auf die Kopfdurchströmung keine Herzdurchströmung, so muss der Entblutungsschnitt bei Rindern, Schweinen, Hausgeflügel und Laufvögeln innerhalb von 10 Sekunden nach der Kopfdurchströmung erfolgen, bei Schafen und Ziegen innerhalb von 5 Sekunden.
 - 7.2 Nach der Herzdurchströmung muss der Entblutungsschnitt spätestens innerhalb von 30 Sekunden erfolgen.
 
 Anhang 5

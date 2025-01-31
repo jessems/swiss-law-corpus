@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Ordonnance de l’OSAV du 8 novembre 2021 sur la protection des animaux lors de leur abattage (OPAnAb)"
 short: "OPAnAb"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-694-20240201-fr-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-694-20250201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OSAV<br>sur la protection des animaux lors de leur abattage
 
 (OPAnAb)
 
-du 8 novembre 2021 (État le 1<sup>er</sup> février 2024)
+du 8 novembre 2021 (État le 1<sup>er</sup> février 2025)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -501,7 +501,7 @@ Annexe 4
 
 (art. 4, 6, al. 2, et 9)
 
-# Étourdissement électrique d’animaux individuels des espèces suivantes: bovins, porcs, moutons, chèvres, volaille domestique, lapins domestiques et oiseaux coureurs
+# Étourdissement électrique d’animaux individuels des espèces suivantes: bovins, porcs, moutons, chèvres, volaille domestique et oiseaux coureurs
 
 ## 1 Prescriptions concernant les installations et les appareils
 
@@ -539,20 +539,19 @@ Application de la pince à la tête, à l’exemple du porc
 
 Application de la pince à la tête et au cœur, à l’exemple du porc
 
-## 3 Paramètres du passage du courant par la tête chez les bovins, les porcs, les moutons, les chèvres et les lapins domestiques
+## 3 Paramètres du passage du courant par la tête chez les bovins, les porcs, les moutons et les chèvres
 
-- 3.1 En cas de passage du courant par la tête chez les bovins, les porcs, les moutons, les chèvres et les lapins domestiques, les intensités minimales à atteindre dans la première seconde sont les suivantes:
+- 3.1 En cas de passage du courant par la tête chez les bovins, les porcs, les moutons et les chèvres, les intensités minimales à atteindre dans la première seconde sont les suivantes:
 
-| Catégorie d’animaux | Intensité du courant en ampères |
+| Catégorie d’animaux | Intensité du courant <br>en ampères |
 |---|---|
 | Bovins jusqu’à 200 kg de poids vif | 1,3 A |
 | Bovins de plus de 200 kg et jusqu’à 600 kg de poids vif | 1,5 A |
 | Bovins de plus de 600 kg de poids vif | 2,0 A |
-| Moutons / chèvres | 1,0 A |
+| Moutons, chèvres | 1,0 A |
 | Porcs jusqu’à 110 kg de poids vif | 1,3 A |
 | Porcs de plus de 110 kg et jusqu’à 160 kg de poids vif | 1,5 A |
 | Porcs de plus de 160 kg de poids vif | 2,0 A |
-| Lapins domestiques | 0,4 A |
 
 - 3.2
   Les durées minimales d’application du courant sont les suivantes:
@@ -589,7 +588,7 @@ Application de la pince à la tête et au cœur, à l’exemple du porc
 ## 6 Principaux symptômes permettant de vérifier l’efficacité de l’étourdissement électrique
 
 - 6.1
-  Chez les bovins, les porcs, les moutons, les chèvres et les lapins domestiques, l’efficacité de l’étourdissement doit être vérifiée principalement en fonction des principaux symptômes suivants:
+  Chez les bovins, les porcs, les moutons et les chèvres, l’efficacité de l’étourdissement doit être vérifiée en fonction des principaux symptômes suivants:
   - a.
     chez chaque animal:
     - – raidissement et effondrement instantanés,
@@ -604,7 +603,7 @@ Application de la pince à la tête et au cœur, à l’exemple du porc
     par sondage et au besoin:
     - – pas de réflexe palpébral ni de réflexe cornéen lorsque cesse progressivement la crampe tonico-clonique.
 - 6.2
-  Chez la volaille domestique et les oiseaux coureurs, l’efficacité de l’étourdissement doit être vérifiée principalement en fonction des principaux symptômes suivants:
+  Chez la volaille domestique et les oiseaux coureurs, l’efficacité de l’étourdissement doit être vérifiée en fonction des principaux symptômes suivants:
   - a.
     chez chaque animal:
     - – raidissement instantané lors du passage du courant,
@@ -619,7 +618,7 @@ Application de la pince à la tête et au cœur, à l’exemple du porc
 
 ## 7 Durée jusqu’à la saignée
 
-- 7.1 Si le passage du courant par la tête n’est pas suivi d’un passage du courant par le cœur, l’incision de saignée doit être effectuée chez les bovins, les porcs, la volaille domestique, les lapins domestiques et les oiseaux coureurs dans les 10 secondes suivant le passage du courant par la tête, dans les 5 secondes chez les chèvres et les moutons.
+- 7.1 Si le passage du courant par la tête n’est pas suivi d’un passage du courant par le cœur, l’incision de saignée doit être effectuée: chez les bovins, les porcs, la volaille domestique et les oiseaux coureurs, dans les 10 secondes suivant le passage du courant par la tête; chez les chèvres et les moutons, dans les 5 secondes.
 - 7.2 Après le passage du courant par le cœur, l’incision de saignée doit être effectuée au plus tard dans les 30 secondes.
 
 Annexe 5
