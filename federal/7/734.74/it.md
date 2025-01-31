@@ -4,8 +4,8 @@ sr: "734.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/923"
 title: "Regolamento interno del 12 settembre 2007 della Commissione dell'energia elettrica"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2007-923-20120101-it-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2007-923-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento interno <br>della Commissione dell’energia elettrica
 
-del 12 settembre 2007 (Stato 1° gennaio 2012)
+del 12 settembre 2007 (Stato 1° febbraio 2025)
 
 Approvato dal Consiglio federale il 21 novembre 2007
 
@@ -132,7 +132,7 @@ La procedura della ElCom si basa sulla legge federale del 20 dicembre 1968[^9] s
 
 <sup>2</sup> Per la ElCom è esclusa la rappresentanza.
 
-<sup>3</sup> La ElCom prende le sue decisioni a maggioranza semplice dei membri presenti; il presidente partecipa alla votazione. Egli decide in caso di parità.
+<sup>3</sup> La ElCom prende le sue decisioni a maggioranza semplice dei membri presenti. Il presidente e il vicepresidente partecipano alla votazione; il presidente decide in caso di parità.[^12]
 
 <sup>4</sup> Se nessun membro chiede la convocazione di una seduta, la ElCom può prendere decisioni mediante circolazione degli atti. I membri devono essere immediatamente informati sull’esito della circolazione degli atti.
 
@@ -140,13 +140,13 @@ La procedura della ElCom si basa sulla legge federale del 20 dicembre 1968[^9] s
 
 ###### Art. 16 Verbale
 
-<sup>1</sup> La segreteria tecnica stende un verbale delle deliberazioni della ElCom e dei relativi comitati. Dopo l’approvazione, il verbale è firmato dal presidente e dal verbalizzante.[^12]
+<sup>1</sup> La segreteria tecnica stende un verbale delle deliberazioni della ElCom e dei relativi comitati. Dopo l’approvazione, il verbale è firmato dal presidente e dal verbalizzante.[^13]
 
 <sup>2</sup> Il verbale deve contenere almeno i nomi dei membri presenti, le proposte presentate, le decisioni prese e un riassunto delle motivazioni. Su richiesta, sono verbalizzati anche i pareri contrari alle decisioni di maggioranza.
 
 ###### Art. 17 Ricusazione
 
-<sup>1</sup> L’obbligo di ricusazione dei membri della Commissione e degli specialisti interpellati è retto dall’articolo 10 della legge federale del 20 dicembre 1968[^13] sulla procedura amministrativa.
+<sup>1</sup> L’obbligo di ricusazione dei membri della Commissione e degli specialisti interpellati è retto dall’articolo 10 della legge federale del 20 dicembre 1968[^14] sulla procedura amministrativa.
 
 <sup>2</sup> La qualità di membro di un’associazione specialistica non comporta l’obbligo di ricusazione.
 
@@ -156,39 +156,45 @@ La procedura della ElCom si basa sulla legge federale del 20 dicembre 1968[^9] s
 
 <sup>1</sup> Le deliberazioni, i verbali e i documenti di lavoro della ElCom e dei suoi comitati sono confidenziali.
 
-<sup>2</sup> I membri della Commissione, il personale della segreteria tecnica nonché gli specialisti interpellati sono obbligati ad osservare il segreto d’ufficio su fatti di natura confidenziale di cui sono venuti a conoscenza durante le attività al servizio della ElCom.[^14]
+<sup>2</sup> I membri della Commissione, il personale della segreteria tecnica nonché gli specialisti interpellati sono obbligati ad osservare il segreto d’ufficio su fatti di natura confidenziale di cui sono venuti a conoscenza durante le attività al servizio della ElCom.[^15]
 
 <sup>3</sup> Essi possono utilizzare informazioni confidenziali acquisite durante l’attività lavorativa presso la ElCom soltanto in tale ambito.
 
-<sup>4</sup> La ElCom e la segreteria tecnica possono fornire alla Segreteria generale del DATEC, all’Ufficio federale dell’energia (UFE), al Controllo federale delle finanze, alle autorità cantonali competenti, al sorvegliante dei prezzi, alla Commissione della concorrenza e all’Autorità federale di vigilanza sui mercati finanziari soltanto i dati di cui hanno bisogno per l’adempimento dei propri compiti.[^15]
+<sup>4</sup> La ElCom e la segreteria tecnica possono fornire alla Segreteria generale del DATEC, all’Ufficio federale dell’energia, all’Ufficio federale per l’approvvigionamento economico del Paese, al Controllo federale delle finanze, alle autorità cantonali competenti, al sorvegliante dei prezzi, alla Commissione della concorrenza e all’Autorità federale di vigilanza sui mercati finanziari soltanto i dati di cui hanno bisogno per l’adempimento dei propri compiti.[^16]
 
 <sup>5</sup> Le pubblicazioni della ElCom non devono svelare segreti d’affari.
 
-# Sezione 5: Disposizioni finali[^16]
+###### Art. 18a[^17] Assunzione dei compiti del presidente in caso di assenza
 
-###### Art. 18a[^17] Disposizione transitoria
+In caso di assenza del presidente, il vicepresidente assume i compiti e le competenze di cui agli articoli 3 capoverso 2, 8 capoverso 3, 9 capoverso 1, 13 capoversi 1, 3 e 5 nonché 15 capoverso 3.
+
+# Sezione 5: Disposizioni finali[^18]
+
+###### Art. 18a<sup>bis</sup>[^19] Disposizione transitoria
 
 I rapporti di lavoro del personale della segreteria della Commissione e della segreteria tecnica, stipulati con l’UFE, all’entrata in vigore della modifica del 13 settembre 2011 sono ripresi senza modifiche dalla Segreteria generale del DATEC. Quest’ultima diventa il nuovo datore di lavoro.
 
-###### Art. 19 Entrata in vigore[^18]
+###### Art. 19 Entrata in vigore[^20]
 
 Il presente regolamento entra in vigore il 1° gennaio 2008.
 
 [^1]: RS 734.7
-[^2]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^2]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
 [^3]: RS 942.20
-[^4]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^5]: Abrogato dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
-[^6]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^7]: Abrogato dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
-[^8]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^5]: Abrogato dalla cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^7]: Abrogato dalla cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
+[^8]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
 [^9]: RS 172.021
-[^10]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^11]: Abrogato dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
-[^12]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^13]: RS 172.021
-[^14]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^15]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^16]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^17]: Introdotto dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
-[^18]: Introdotta dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^11]: Abrogato dalla cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
+[^12]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 9 dic. 2024, approvata da Consiglio federale il 20 dic. 2024 e in vigore dal 1° feb. 2025 (RU 2025 2).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^14]: RS 172.021
+[^15]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 9 dic. 2024, approvata da Consiglio federale il 20 dic. 2024 e in vigore dal 1° feb. 2025 (RU 2025 2).
+[^17]: Introdotto dalla cifra I dell’O dell’ElCom del 9 dic. 2024, approvata da Consiglio federale il 20 dic. 2024 e in vigore dal 1° feb. 2025 (RU 2025 2).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^19]: Originario art. 18a. Introdotto dalla cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^20]: Introdotta dalla cifra I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
