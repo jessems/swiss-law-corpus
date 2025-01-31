@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/522/versions/4032/show_as_json"
+version: "2025-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/522/versions/4392/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9938"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung<br>für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 04.09.2013 (Stand 01.09.2021)
+vom 04.09.2013 (Stand 01.02.2025)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -36,7 +36,7 @@ beschliesst:
 - a. Master of Advanced Studies (MAS)-Programme,
 - b. Diploma of Advanced Studies (DAS)-Programme,
 - c. Certificate of Advanced Studies (CAS)-Programme und
-- d. Weiterbildungskurse.
+- d. \* Kurzprogramme (Short Advanced Studies [SAS]-Programme und andere Formate [Weiterbildungskurse, Fachkurse, Seminare usw.]).
 
 <sup>2</sup> Die Weiterbildungsangebote sind in der Regel berufsbegleitende Bildungsangebote.
 
@@ -48,7 +48,7 @@ beschliesst:
 
 <sup>1</sup> Das «European Credit Transfer and Accumulation System» (ECTS) dient der Leistungsbewertung, der Erfassung und der Akkumulierung des an der Hochschule Luzern erbrachten Studienaufwands sowie dem Transfer und der Anerkennung von an anderen Hochschulen erbrachten Studienleistungen im Rahmen der Mobilität der Teilnehmenden.
 
-<sup>2</sup> Das ECTS muss bei den Weiterbildungskursen nicht angewendet werden. \*
+<sup>2</sup> Das ECTS wird bei den MAS-, DAS-, CAS- und SAS-Programmen angewendet. \*
 
 ###### Art. 5 Leistungsbewertungen
 
@@ -83,6 +83,7 @@ beschliesst:
 
 - a. \* beurteilt die Konzepte für neue MAS-Programme zuhanden der Hochschulleitung,
 - a<sup>bis</sup>. \* nimmt Stellung zu Konzepten neuer DAS- und CAS-Programme zuhanden der zuständigen Direktorin oder des zuständigen Direktors,
+- a<sup>ter</sup>. \* informiert sich gegenseitig über neue SAS-Programme,
 - b. kann departementsübergreifende Weiterbildungsangebote initiieren,
 - c. setzt Qualitätsstandards fest und unterstützt deren Umsetzung.
 
@@ -91,7 +92,7 @@ beschliesst:
 <sup>1</sup> Die Direktorin oder der Direktor eines Departementes trägt unter Vorbehalt anderer im Fachhochschulrecht geregelter Zuständigkeiten die abschliessende Verantwortung für die an ihrem oder seinem Departement angebotenen Weiterbildungen. Insbesondere hat sie oder er folgende Aufgaben:
 
 - a. Verabschiedung der Studienreglemente für die Weiterbildung,
-- b. Entscheid CAS- und DAS-Programme sowie Abschluss von Kooperationsvereinbarungen,
+- b. \* Entscheid SAS-, CAS- und DAS-Programme sowie Abschluss von Kooperationsvereinbarungen,
 - c. Entscheid über die Erteilung der Diplome,
 - d. Sicherstellung einer hochstehenden Qualität der Weiterbildung.
 
@@ -173,17 +174,17 @@ beschliesst:
 
 <sup>1</sup> Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die Studienreglemente der Departemente.
 
-## 3.2 Programme und Weiterbildungskurse
+## 3.2 Programme \*
 
-###### Art. 18 \* Struktur der Weiterbildungsangebote
+###### Art. 18 \* Struktur der Weiterbildung \*
 
 <sup>1</sup> MAS-, DAS- und CAS-Programme sind in Module gegliedert. Für jedes dieser Weiterbildungsangebote besteht eine Programmbeschreibung.
 
-<sup>2</sup> Weiterbildungskurse bestehen aus einzelnen Kurstagen. Sie sind in Form, Umfang und Ausgestaltung in Bezug auf die Zulassungsvoraussetzungen unterschiedlich. Das ECTS kann hierfür angewendet werden. Eine Teilnahmebestätigung kann ausgestellt werden.
+<sup>2</sup> Kurzprogramme gliedern sich in Short Advanced Studies (SAS) sowie in weitere Formate. SAS sind mit ECTS-Credits verbunden. Weitere Formate (Weiterbildungskurse, Fachkurse, Seminare usw.) können in Form, Umfang und Ausgestaltung unterschiedlich sein. \*
 
-###### Art. 19 \* Zulassungsvoraussetzungen für CAS-, DAS- und MAS-Programme
+###### Art. 19 \* Zulassungsvoraussetzungen für SAS-, CAS-, DAS- und MAS-Programme \*
 
-<sup>1</sup> Die Aufnahme in ein CAS-, DAS- oder MAS-Programm setzt einen Tertiärabschluss (Abschluss einer Hochschule oder der Höheren Berufsbildung) voraus.
+<sup>1</sup> Die Aufnahme in ein SAS-, CAS-, DAS- oder MAS-Programm setzt einen Tertiärabschluss (Abschluss einer Hochschule oder der Höheren Berufsbildung) voraus. \*
 
 <sup>2</sup> Personen mit einem Abschluss einer Hochschule müssen über Berufserfahrung verfügen. Die Departemente regeln die Einzelheiten in ihren Studienreglementen.
 
@@ -193,7 +194,7 @@ beschliesst:
 
 <sup>5</sup> Die Departemente können generell oder für einzelne Angebote zusätzliche Zulassungsvoraussetzungen festlegen.
 
-<sup>6</sup> Bei modular aufgebauten MAS-Programmen, welche aus mehreren CAS oder DAS bestehen, können die Kriterien für die Zulassung zum MAS-Programm restriktiver sein als jene für die Zulassung zu den CAS oder DAS.
+<sup>6</sup> Bei modular aufgebauten MAS-Programmen, welche aus mehreren SAS, CAS oder DAS bestehen, können die Kriterien für die Zulassung zum MAS-Programm restriktiver sein als jene für die Zulassung zu den SAS, CAS oder DAS. \*
 
 <sup>7</sup> Teilnehmende, deren Muttersprache nicht mit der vorherrschenden Unterrichtssprache identisch ist, müssen Kenntnisse der Unterrichtssprache auf Niveau B2 belegen.
 
@@ -213,20 +214,24 @@ beschliesst:
 
 <sup>1</sup> Während eines CAS-Programms sind mindestens 10 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
 
+###### Art. 22a \* SAS-Programm
+
+<sup>1</sup> Während eines SAS-Programms ist mindestens 1 ECTS-Credit zu erwerben. Eine Anrechnung von Berufstätigkeit und/oder informell erworbenen Kompetenzen ist nicht möglich.
+
 ###### Art. 23 Abschluss
 
-<sup>1</sup> Ein MAS-, DAS- oder CAS-Programm ist abgeschlossen, wenn die hierfür erforderlichen ECTS-Credits erworben worden sind.
+<sup>1</sup> Ein MAS-, DAS-, CAS- oder SAS-Programm ist abgeschlossen, wenn die hierfür erforderlichen ECTS-Credits erworben worden sind. \*
 
 <sup>2</sup> … \*
 
 ###### Art. 24 Urkunde und Urkundenzusatz
 
-<sup>1</sup> Die Absolventinnen und Absolventen eines MAS-, DAS- oder CAS-Programms erhalten:
+<sup>1</sup> Die Absolventinnen und Absolventen eines MAS-, DAS-, CAS- oder SAS-Programms erhalten: \*
 
 - a. eine Urkunde sowie
 - b. einen Urkundenzusatz.
 
-<sup>2</sup> Die Absolventinnen und Absolventen der übrigen Weiterbildungsangebote erhalten eine Kursbestätigung mit oder ohne Auflistung von Leistungsnachweisen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Urkunde gilt als Ausweis über den bestandenen Programmabschluss. \*
 
@@ -234,9 +239,11 @@ beschliesst:
 
 <sup>5</sup> Die MAS-Urkunden werden von der Rektorin oder dem Rektor der Hochschule Luzern, von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls von weiteren in den Studienreglementen bezeichneten Personen unterzeichnet. \*
 
-<sup>6</sup> Die DAS- und CAS-Urkunden werden von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls von weiteren in den Studienreglementen bezeichneten Personen unterzeichnet. \*
+<sup>6</sup> Die DAS-, CAS- und SAS-Urkunden werden von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls von weiteren in den Studienreglementen bezeichneten Personen unterzeichnet. \*
 
 <sup>7</sup> Bei MAS-, DAS- und CAS-Kooperationsprogrammen unterschreiben zudem innerhalb der Hochschule Luzern die Direktorinnen und Direktoren der an der Kooperation beteiligten Departemente die MAS-Urkunden. \*
+
+<sup>8</sup> Die Absolventinnen und Absolventen der übrigen Weiterbildungsangebote erhalten eine Teilnahmebestätigung mit oder ohne Auflistung von Leistungsnachweisen. Diese wird von den jeweiligen Angebotsverantwortlichen unterzeichnet. \*
 
 ###### Art. 25 Titel und Titelschutz \*
 
@@ -247,7 +254,8 @@ beschliesst:
   -  «Master of Business Administration Hochschule Luzern/FHZ» (Abkürzung: MBA Hochschule Luzern/FHZ) oder
   -  «Executive Master of Business Administration Hochschule Luzern/FHZ» (Abkürzung: EMBA Hochschule Luzern/FHZ),
 - b. für ein DAS-Programm «Diploma of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: DAS Hochschule Luzern/FHZ),
-- c. für ein CAS-Programm «Certificate of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: CAS Hochschule Luzern/FHZ).
+- c. \* für ein CAS-Programm «Certificate of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: CAS Hochschule Luzern/FHZ),
+- d. \* für ein SAS-Programm «Short Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: SAS Hochschule Luzern/FHZ).
 
 <sup>2</sup> Wer einen dieser geschützten Titel führt, ohne dazu berechtigt zu sein, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe eine entsprechende Weiterbildung abgeschlossen, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen. \*
 
@@ -265,7 +273,7 @@ beschliesst:
 
 ###### Art. 27 Rückzug der Anmeldung und Abbruch der Weiterbildung
 
-<sup>1</sup> Der Rückzug der Anmeldung zu einem Weiterbildungsangebot und dessen vorzeitige Beendigung sind der zuständigen Leitung des Weiterbildungsprogrammes oder des Weiterbildungskurses schriftlich und eingeschrieben mitzuteilen.
+<sup>1</sup> Der Rückzug der Anmeldung zu einem Weiterbildungsangebot und dessen vorzeitige Beendigung sind der zuständigen Leitung der Weiterbildung schriftlich und eingeschrieben mitzuteilen. \*
 
 <sup>2</sup> … \*
 
@@ -277,7 +285,7 @@ beschliesst:
 
 <sup>2</sup> Die Einsprache im Sinne dieser Ordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
-<sup>3</sup> Das Einspracheverfahren findet auf Weiterbildungskurse keine Anwendung. \*
+<sup>3</sup> Das Einspracheverfahren findet nur Anwendung auf MAS-, DAS-, CAS- und SAS-Programme. \*
 
 ###### Art. 29 Einspracheinstanz
 
@@ -335,9 +343,11 @@ G 2013 416
 |---|---|---|---|---|
 | Erlass | 04.09.2013 | 01.09.2013 | Erstfassung | G 2013 416 |
 | Art. 1 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 2 Abs. 1, d. | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 3 | 12.06.2017 | 01.08.2017 | geändert | G 2017 237 |
 | Art. 3 | 27.08.2021 | 01.09.2021 | Titel geändert | G 2021-062 |
 | Art. 4 Abs. 2 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 4 Abs. 2 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 5 Abs. 1, a. | 27.08.2021 | 01.09.2021 | aufgehoben | G 2021-062 |
 | Art. 6 Abs. 1, b. | 12.06.2017 | 01.08.2017 | geändert | G 2017 237 |
 | Art. 6 Abs. 1, c. | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
@@ -345,7 +355,9 @@ G 2013 416
 | Art. 7a | 12.06.2017 | 01.08.2017 | eingefügt | G 2017 237 |
 | Art. 8 Abs. 1, a. | 12.06.2017 | 01.08.2017 | geändert | G 2017 237 |
 | Art. 8 Abs. 1, a<sup>bis</sup>. | 12.06.2017 | 01.08.2017 | eingefügt | G 2017 237 |
+| Art. 8 Abs. 1, a<sup>ter</sup>. | 17.01.2025 | 01.02.2025 | eingefügt | G 2025-016 |
 | Art. 9 | 12.06.2017 | 01.08.2017 | geändert | G 2017 237 |
+| Art. 9 Abs. 1, b. | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 9 Abs. 2 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 11 Abs. 2 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 11 Abs. 3, b. | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
@@ -359,21 +371,37 @@ G 2013 416
 | Art. 15 Abs. 4 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 16 Abs. 2 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 16a | 12.06.2017 | 01.08.2017 | eingefügt | G 2017 237 |
+| Titel 3.2 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 18 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 18 | 17.01.2025 | 01.02.2025 | Titel geändert | G 2025-016 |
+| Art. 18 Abs. 2 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 19 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 19 | 17.01.2025 | 01.02.2025 | Titel geändert | G 2025-016 |
+| Art. 19 Abs. 1 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
+| Art. 19 Abs. 6 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 20 Abs. 2 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 22a | 17.01.2025 | 01.02.2025 | eingefügt | G 2025-016 |
+| Art. 23 Abs. 1 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 23 Abs. 2 | 27.08.2021 | 01.09.2021 | aufgehoben | G 2021-062 |
+| Art. 24 Abs. 1 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
+| Art. 24 Abs. 2 | 17.01.2025 | 01.02.2025 | aufgehoben | G 2025-016 |
 | Art. 24 Abs. 3 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 24 Abs. 4 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 24 Abs. 5 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 24 Abs. 6 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 24 Abs. 6 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 24 Abs. 7 | 12.06.2017 | 01.08.2017 | eingefügt | G 2017 237 |
+| Art. 24 Abs. 8 | 17.01.2025 | 01.02.2025 | eingefügt | G 2025-016 |
 | Art. 25 | 12.06.2017 | 01.08.2017 | Titel geändert | G 2017 237 |
 | Art. 25 Abs. 1, a. | 12.06.2017 | 01.08.2017 | geändert | G 2017 237 |
+| Art. 25 Abs. 1, c. | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
+| Art. 25 Abs. 1, d. | 17.01.2025 | 01.02.2025 | eingefügt | G 2025-016 |
 | Art. 25 Abs. 2 | 12.06.2017 | 01.08.2017 | eingefügt | G 2017 237 |
 | Titel 4 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
+| Art. 27 Abs. 1 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 27 Abs. 2 | 12.06.2017 | 01.08.2017 | aufgehoben | G 2017 237 |
 | Art. 28 Abs. 3 | 04.04.2014 | 01.09.2014 | eingefügt | G 2014 285 |
+| Art. 28 Abs. 3 | 17.01.2025 | 01.02.2025 | geändert | G 2025-016 |
 | Art. 31 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 35 Abs. 1 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
 | Art. 35 Abs. 2 | 27.08.2021 | 01.09.2021 | geändert | G 2021-062 |
@@ -428,5 +456,25 @@ G 2013 416
 | 27.08.2021 | 01.09.2021 | Art. 31 | geändert | G 2021-062 |
 | 27.08.2021 | 01.09.2021 | Art. 35 Abs. 1 | geändert | G 2021-062 |
 | 27.08.2021 | 01.09.2021 | Art. 35 Abs. 2 | geändert | G 2021-062 |
+| 17.01.2025 | 01.02.2025 | Art. 2 Abs. 1, d. | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 4 Abs. 2 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 8 Abs. 1, a<sup>ter</sup>. | eingefügt | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 9 Abs. 1, b. | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Titel 3.2 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 18 | Titel geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 18 Abs. 2 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 19 | Titel geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 19 Abs. 1 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 19 Abs. 6 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 22a | eingefügt | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 23 Abs. 1 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 24 Abs. 1 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 24 Abs. 2 | aufgehoben | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 24 Abs. 6 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 24 Abs. 8 | eingefügt | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 25 Abs. 1, c. | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 25 Abs. 1, d. | eingefügt | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 27 Abs. 1 | geändert | G 2025-016 |
+| 17.01.2025 | 01.02.2025 | Art. 28 Abs. 3 | geändert | G 2025-016 |
 
 [^1]: SRL Nr. 520
