@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20230701-fr-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20250201-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les districts francs fédéraux
 
 (ODF)
 
-du 30 septembre 1991 (État le 1<sup>er</sup> juillet 2023)
+du 30 septembre 1991 (État le 1<sup>er</sup> février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -72,20 +72,26 @@ Les dispositions ci-après s’appliquent d’une manière générale aux distri
 - d. il est interdit de porter, de conserver ou d’utiliser des armes et des pièges. Les cantons peuvent accorder des dérogations aux personnes habitant à l’intérieur du district franc et pour les zones partiellement protégées. Les personnes autorisées à chasser et celles qui sont astreintes au service militaire ont le droit de traverser le district franc munies d’armes non chargées en empruntant des chemins et des routes, pendant la chasse ou pour remplir leurs obligations militaires (service, tir et inspection obligatoire). L’utilisation d’armes et de pièges est autorisée pour le personnel de surveillance de la faune;
 - e. il est interdit de camper librement. L’utilisation de places de camping officielles est réservée. Les cantons peuvent accorder des dérogations;
 - f.[^10] le décollage et l’atterrissage d’aéronefs civils avec occupants sont interdits sauf dans le cadre de l’exploitation des aérodromes déjà existants ainsi que sous réserve des dispositions figurant aux art. 19, al. 3, let. a, et 28, al. 1, de l’ordonnance du 14 mai 2014 sur les atterrissages en campagne[^11];
-- f<sup>bis</sup>.[^12] la circulation d’aéronefs civils sans occupants est interdite;
+- f<sup>bis</sup>.[^12]
+  la circulation d’aéronefs civils sans occupants est interdite; les opérations policières et les opérations de sauvetage de personnes sont réservées; les cantons peuvent autoriser d’autres exceptions pour:
+  - 1. la recherche scientifique,
+  - 2. les programmes de surveillance des populations animales et des biotopes,
+  - 3. les inspections d’infrastructures,
+  - 4. la prise de photographies et le tournage de films dans le cadre de manifestions autorisées en vertu de l’al. 2, ainsi que la prise de photographies et le tournage de films d’intérêt public,
+  - 5. le sauvetage de faons;
 - g. le ski pratiqué en dehors de pistes et d’itinéraires balisés est interdit;
 - h. il est interdit de circuler sur des routes d’alpage et des routes forestières et d’utiliser des véhicules en dehors des routes, des chemins forestiers et de ceux de campagne, excepté à des fins agricoles et sylvicoles ainsi que pour la surveillance de la faune. Les cantons peuvent prévoir des exceptions;
-- i. les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières, selon des dispositions contractuelles, est réservée. Le service de garde de la troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont autorisés.
+- i.[^13] les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits; l’utilisation de places de tir et d’installations militaires particulières, selon des dispositions contractuelles, est réservée; le service de garde de la troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle de l’Office fédéral de la douane et de la sécurité des frontières sont autorisés.
 
 <sup>2</sup> L’organisation de réunions sportives et d’autres manifestations collectives n’est admise que si celle-ci ne peut compromettre le but visé par la protection. Les organisateurs ont besoin d’une autorisation cantonale.
 
-<sup>3</sup> Sont réservées les dispositions particulières prévues par l’art. 2, al, 2, ainsi que les mesures prévues par les art. 8 à 10 et 12.[^13]
+<sup>3</sup> Sont réservées les dispositions particulières prévues par l’art. 2, al, 2, ainsi que les mesures prévues par les art. 8 à 10 et 12.[^14]
 
 ###### Art. 6 Protection des biotopes
 
 <sup>1</sup> Dans l’accomplissement de leurs tâches, la Confédération et les cantons veillent à ce que les buts visés par la protection des districts francs ne soient pas compromis par d’autres exploitations. S’il y a d’autres intérêts en présence, une pondération des intérêts permettra de trancher.
 
-<sup>1bis</sup> Lorsque des autorités fédérales autres que l’OFEV[^14], sont compétentes pour l’exécution, la collaboration de ce dernier est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^15].[^16]
+<sup>1bis</sup> Lorsque des autorités fédérales autres que l’OFEV[^15], sont compétentes pour l’exécution, la collaboration de ce dernier est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^16].[^17]
 
 <sup>2</sup> Les districts francs doivent être pris en considération lors de l’élaboration de plans directeurs et de plans d’affectation.
 
@@ -109,7 +115,7 @@ Dans les districts francs, une attention particulière sera accordée à la cons
 
 <sup>3</sup> Aux entrées principales des districts francs ainsi que, dans le cas de biotopes dont la protection est particulièrement importante, à l’intérieur de ces zones, il y a lieu de placer des panneaux comportant des indications sur la zone protégée, sur le but visé par la protection et sur les principales mesures de protection.
 
-<sup>4</sup> L’Office fédéral de topographie indique les districts francs fédéraux ainsi que les itinéraires autorisés sur les cartes nationales avec activités sportives de neige.[^17]
+<sup>4</sup> L’Office fédéral de topographie représente, sur les cartes nationales avec activités sportives de neige, les districts francs fédéraux ainsi que les itinéraires autorisés.[^18]
 
 # Section 3 Prévention des dommages causés par la faune sauvage
 
@@ -119,7 +125,7 @@ Dans les districts francs, une attention particulière sera accordée à la cons
 
 <sup>2</sup> Les gardes-chasse des districts francs peuvent, à la requête du service cantonal compétent, prendre en tout temps des mesures contre certains animaux pouvant être chassés, lorsqu’ils causent des dégâts importants.
 
-<sup>3</sup> …[^18]
+<sup>3</sup> …[^19]
 
 <sup>4</sup> Pour le reste, les dispositions cantonales concernant la prévention des dommages causés par la faune sauvage sont applicables.
 
@@ -144,15 +150,15 @@ A cette fin, on délimite:
 
 <sup>6</sup> Pour l’exécution des plans de tir, les cantons peuvent, en plus du personnel affecté à la surveillance des districts francs, faire appel à des titulaires d’une autorisation de chasser.
 
-###### Art. 10[^19] Tirs sélectifs et mesures contre les animaux non indigènes
+###### Art. 10[^20] Tirs sélectifs et mesures contre les animaux non indigènes
 
 <sup>1</sup> Le personnel affecté à la surveillance des districts francs peut à tout moment abattre des animaux sauvages malades ou blessés, si une telle mesure est nécessaire pour empêcher la propagation de maladies ou si elle est dictée par des motifs relevant de la protection des animaux.
 
-<sup>1bis</sup> Il prend les mesures contre les animaux non indigènes prévues à l’art. 8<sup>bis</sup>, al. 5, de l’ordonnance du 29 février 1988 sur la chasse[^20].
+<sup>1bis</sup> Il prend les mesures contre les animaux non indigènes prévues à l’art. 8<sup>bis</sup>, al. 5, de l’ordonnance du 29 février 1988 sur la chasse[^21].
 
 <sup>2</sup> Il annonce immédiatement ces tirs et ces mesures au service cantonal compétent.
 
-###### Art. 10a[^21] Compte rendu
+###### Art. 10a[^22] Compte rendu
 
 Les cantons rendent compte chaque année à l’OFEV des mesures prises en vertu des art. 8 à 10.
 
@@ -162,13 +168,13 @@ Les cantons rendent compte chaque année à l’OFEV des mesures prises en vertu
 
 <sup>1</sup> Les cantons désignent un ou plusieurs gardes-chasse pour chaque district franc. Ils leur confèrent les droits de la police judiciaire selon l’art. 26 de la loi sur la chasse.
 
-<sup>2</sup> Les gardes-chasse des districts francs font partie du personnel cantonal.[^22]
+<sup>2</sup> Les gardes-chasse des districts francs font partie du personnel cantonal.[^23]
 
 <sup>3</sup> Ils sont subordonnés au service cantonal compétent.
 
-<sup>4</sup> Ils sont engagés par le canton. L’OFEV est consulté au préalable.[^23]
+<sup>4</sup> Ils sont engagés par le canton. L’OFEV est consulté au préalable.[^24]
 
-<sup>5</sup> Lorsque les districts francs sont proches de frontières nationales, les gardes frontières remplissent également des tâches relevant de la police de la chasse.
+<sup>5</sup> …[^25]
 
 ###### Art. 12 Tâches
 
@@ -180,16 +186,16 @@ Le service cantonal compétent charge les gardes-chasse de l’accomplissement d
 - b. recensement et surveillance des populations d’animaux sauvages dans les districts francs;
 - c. participation à la planification de biotopes particuliers, aux soins à leur donner ainsi qu’à leur entretien;
 - d. marquage et signalisation des districts francs sur le terrain;
-- e.[^24] information, canalisation et surveillance des visiteurs des districts francs;
+- e.[^26] information, canalisation et surveillance des visiteurs des districts francs;
 - f. participation à la planification de mesures de prévention des dommages causés par la faune sauvage et à la régulation des populations d’ongulés ainsi, qu’à l’exécution de ces mesures;
-- f<sup>bis</sup>.[^25] coordination et surveillance des mesures spéciales visant à réguler les populations d’ongulés pouvant être chassés (art. 9);
+- f<sup>bis</sup>.[^27] coordination et surveillance des mesures spéciales visant à réguler les populations d’ongulés pouvant être chassés (art. 9);
 - g. organisation de la recherche et recherche effective d’animaux blessés dans les districts francs;
 - h. entretien de contacts, échange d’informations et collaboration avec les représentants des communes ainsi que des milieux de l’agriculture et de la sylviculture, de la protection de la nature et du paysage et de la chasse;
 - i. représentation des intérêts liés à la protection des espèces lors de l’élaboration, à l’échelon communal et régional, de plans directeurs et de plans d’affectation qui concernent un district franc;
 - k. prise de contact avec les services régionaux de coordination et les commandements de places de tir pour l’occupation des places d’armes et de tir, dans la mesure où des districts francs sont concernés, et conseils aux commandants d’unités sur le terrain;
 - l. soutien et collaboration lors de recherches scientifiques effectuées de concert avec le service cantonal compétent.
 
-<sup>2</sup> Le service cantonal compétent peut attribuer d’autres tâches aux gardes-chasse, de son propre chef ou à la demande de l’OFEV. Il peut faire appel à d’autres spécialistes pour la surveillance des districts francs.[^26]
+<sup>2</sup> Le service cantonal compétent peut attribuer d’autres tâches aux gardes-chasse, de son propre chef ou à la demande de l’OFEV. Il peut faire appel à d’autres spécialistes pour la surveillance des districts francs.[^28]
 
 <sup>3</sup> Les gardes-chasse tiennent un journal des travaux exécutés.
 
@@ -201,9 +207,9 @@ Le service cantonal compétent charge les gardes-chasse de l’accomplissement d
 
 <sup>2</sup> L’OFEV organise des cours de perfectionnement sur les problèmes relatifs aux districts francs.
 
-# Section 6[^27] Indemnités
+# Section 6[^29] Indemnités et aides financières[^30]
 
-###### Art. 14 Surveillance
+###### Art. 14 Indemnités pour la surveillance[^31]
 
 <sup>1</sup>
 
@@ -221,7 +227,7 @@ Les contributions de base annuelles s’élèvent à:
 - a. 21 000 francs pour tous les districts francs de moins de 20 km<sup>2</sup>;
 - b. 21 000 francs en sus au maximum pour les districts francs de 20 à 100 km<sup>2</sup>, proportionnellement à la superficie excédant 20 km<sup>2</sup>.
 
-###### Art. 15 Dégâts causés par la faune sauvage
+###### Art. 15 Indemnités pour les dommages causés par la faune sauvage[^32]
 
 <sup>1</sup>
 
@@ -234,7 +240,11 @@ Des indemnités globales sont allouées pour:
 
 <sup>3</sup> Il est négocié entre l’OFEV et le canton concerné.
 
-<sup>4</sup> Si les mesures prévues aux art. 8 et 9 ne sont pas prises alors qu’elles sont nécessaires et pertinentes, les indemnités peuvent être refusées ou leur restitution peut être exigée.[^28]
+<sup>4</sup> Si les mesures prévues aux art. 8 et 9 ne sont pas prises alors qu’elles sont nécessaires et pertinentes, les indemnités peuvent être refusées ou leur restitution peut être exigée.[^33]
+
+###### Art. 15a[^34] Aides financières pour des mesures de conservation des espèces et des biotopes
+
+Le montant des aides financières globales allouées pour les coûts de planification et de mise en œuvre des mesures de conservation des espèces et des biotopes dans les districts francs fédéraux énumérés à l’annexe 1 ainsi que dans les districts francs visés à l’art. 11, al. 4, de la loi sur la chasse est convenu entre la Confédération et les cantons concernés; il est fixé en fonction de l’ampleur, de la qualité, de la complexité et de l’efficacité des mesures.
 
 ###### Art. 16
 
@@ -246,13 +256,13 @@ Abrogé
 
 <sup>2</sup> Il édicte des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
 
-<sup>3</sup> Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage[^29] s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de présenter un compte rendu et de fournir une prestation.
+<sup>3</sup> Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage[^35] s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de présenter un compte rendu et de fournir une prestation.
 
 # Section 7 Dispositions finales
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 1981 concernant les districts francs fédéraux[^30] est abrogée.
+L’ordonnance du 19 août 1981 concernant les districts francs fédéraux[^36] est abrogée.
 
 ###### Art. 19 Entrée en vigueur
 
@@ -363,22 +373,28 @@ Annexe 2
 [^9]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^10]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^11]: RS 748.132.3
-[^12]: Introduite par le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^13]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^14]: Nouvelle expression selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4537). Il a été tenu compte de cette mod. dans tout le texte.
-[^15]: RS 172.010
-[^16]: Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^17]: Introduit par le ch. II 1 de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^18]: Abrogé par le ch. IV de l’O du 1er juil. 2015, avec effet au 15 juil. 2015 (RO 2015 2209).
-[^19]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^20]: RS 922.01
-[^21]: Introduit par le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^22]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
+[^12]: Introduite par le ch. IV de l’O du 1er juil. 2015 (RO 2015 2209). Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^13]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^14]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
+[^15]: Nouvelle expression selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4537). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: RS 172.010
+[^17]: Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^18]: Introduit par le ch. II 1 de l’O du 27 juin 2012 (RO 2012 3683). Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^19]: Abrogé par le ch. IV de l’O du 1er juil. 2015, avec effet au 15 juil. 2015 (RO 2015 2209).
+[^20]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
+[^21]: RS 922.01
+[^22]: Introduit par le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^23]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^24]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^25]: Introduite par le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
+[^25]: Abrogé par l’annexe ch. 1 de l’O du 13 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 12).
 [^26]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^27]: Nouvelle teneur selon le ch. I 22 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^27]: Introduite par le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
 [^28]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
-[^29]: RS 451.1
-[^30]: [RO 1981 1452, 1986 1440, 1988 517 art. 20 ch. 3]
+[^29]: Nouvelle teneur selon le ch. I 22 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^30]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^31]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^32]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^33]: Nouvelle teneur selon le ch. IV de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2209).
+[^34]: Introduit par l’annexe ch. 1 de l’O du 13 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 12).
+[^35]: RS 451.1
+[^36]: [RO 1981 1452, 1986 1440, 1988 517 art. 20 ch. 3]
