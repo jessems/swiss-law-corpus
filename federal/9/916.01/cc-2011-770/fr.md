@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20250101-fr-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20250201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> janvier 2025)
+du 26 octobre 2011 (État le 1<sup>er</sup> février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1506,7 +1506,7 @@ Les importations des voyageurs sont réglées à l’art. 47.
 
 Les dispositions spécifiques au marché sont réglées dans l’OIELFP (RS *916.121.10*). Les numéros tarifaires non soumis au régime du PGI ne sont pas concernés par les dispositions de l’OIELFP [12-3].
 
-- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de douane applicables. En période d’auto-approvisionnement, les taux hors contingent réduits peuvent être appliqués.**
+- **[1]** **Seuls les droits de douanes qui dérogent au tarif général sont indiqués. Le tarif d’usage publié sur www.tares.ch contient d’autres droits de****douane applicables. En période d’auto-approvisionnement, les taux hors contingent réduits peuvent être appliqués.**
 - [12-1] Les fruits broyés ou les fruits qui se sont écrasés durant le transport ne requièrent pas de PGI.
 - [12-2] Le contingent tarifaire n<sup>o</sup> 19 ne s’applique pas aux produits destinés à une transformation industrielle.
 
@@ -2513,7 +2513,7 @@ Annexe 2
 
 (art. 4 et 28)
 
-# Droits de douane applicables aux marchés des semences <br>des céréales, des aliments pour animaux, des oléagineux, des marchandises dont les sous-produits de transformation servent à l’alimentation des animaux et des céréales secondaires pour l’alimentation humaine
+# Droits de douane applicables aux marchés des semences des céréales, des aliments pour animaux, des oléagineux, des marchandises dont les sous-produits de transformation servent à l’alimentation des animaux et des céréales secondaires pour l’alimentation humaine
 
 | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2541,9 +2541,9 @@ Annexe 2
 | 1003.9041 | 2.30 |  | 1003.9051 | 14.00 |  | 1003.9059 | 10.00 |  | 1003.9060 | 1.50 |  |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 14.00 |  | 1004.9039 | 0.00 |  |
 | 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.75 |  | 1005.9031 | 14.00 |  |
-| 1005.9039 | 11.00 |  | 1005.9040 | 1.10 |  | 1006.1021 | 14.00 |  | 1006.1029 | 2.00 | * |
-| 1006.2021 | 14.00 |  | 1006.2029 | 2.00 | * | 1006.3021 | 14.00 |  | 1006.3029 | 2.00 | * |
-| 1006.4021 | 14.00 |  | 1006.4029 | 2.00 | * | 1007.9031 | 14.00 |  | 1007.9039 | 0.00 |  |
+| 1005.9039 | 11.00 |  | 1005.9040 | 1.10 |  | 1006.1021 | 14.00 |  | 1006.1029 | 2.00 |  |
+| 1006.2021 | 14.00 |  | 1006.2029 | 2.00 |  | 1006.3021 | 14.00 |  | 1006.3029 | 2.00 |  |
+| 1006.4021 | 14.00 |  | 1006.4029 | 2.00 |  | 1007.9031 | 14.00 |  | 1007.9039 | 0.00 |  |
 | 1007.9040 | 0.00 |  | 1008.1031 | 14.00 |  | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
 | 1008.2931 | 14.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 14.00 |  |
 | 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 14.00 |  | 1008.4039 | 10.00 |  |
@@ -2551,9 +2551,9 @@ Annexe 2
 | 1008.6010 | 57.00 |  | 1008.6041 | 14.00 |  | 1008.6049 | 14.00 |  | 1008.6050 | 1.40 |  |
 | 1008.9035 | 14.00 |  | 1008.9037 | 10.00 |  | 1008.9040 | 0.30 |  | 1101.0051 | 17.00 |  |
 | 1101.0059 | 21.00 |  | 1102.2010 | 23.95 |  | 1102.2020 | 13.00 |  | 1102.9013 | 25.00 |  |
-| 1102.9045 | 18.00 |  | 1102.9046 | 16.00 |  | 1102.9052 | 5.00 | * | 1102.9062 | 21.00 |  |
+| 1102.9045 | 18.00 |  | 1102.9046 | 16.00 |  | 1102.9052 | 5.00 |  | 1102.9062 | 21.00 |  |
 | 1103.1112 | 20.00 |  | 1103.1192 | 18.00 |  | 1103.1320 | 18.00 |  | 1103.1390 | 25.50 |  |
-| 1103.1912 | 21.00 |  | 1103.1922 | 16.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 6.00 | * |
+| 1103.1912 | 21.00 |  | 1103.1922 | 16.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 6.00 |  |
 | 1103.1993 | 18.00 |  | 1103.2012 | 17.00 |  | 1103.2022 | 18.00 |  | 1103.2092 | 17.00 |  |
 | 1104.1220 | 17.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 18.00 |  | 1104.1922 | 19.00 |  |
 | 1104.1929 | 23.30 |  | 1104.1993 | 18.00 |  | 1104.2220 | 20.00 |  | 1104.2230 | 16.00 |  |
@@ -2619,17 +2619,17 @@ Annexe 2
 | 1516.2010 | 0.00 |  | 1516.3010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  |
 | 1518.0011 | 0.00 |  | 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  |
 | 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
-| 1703.9091 | 6.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 9.00 | * | 2102.1091 | 0.00 |  |
+| 1703.9091 | 6.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 12.00 | * | 2102.1091 | 0.00 |  |
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
-| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 21.00 |  | 2302.3020 | 10.00 |  |
-| 2302.4030 | 11.00 |  | 2302.4091 | 11.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 5.00 | * | 2303.1018 | 0.00 |  | 2303.2010 | 4.00 |  | 2303.3010 | 1.00 |  |
+| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 23.00 | * | 2302.3020 | 12.00 | * |
+| 2302.4030 | 13.00 | * | 2302.4091 | 13.00 | * | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
+| 2303.1012 | 5.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 4.00 |  | 2303.3010 | 1.00 |  |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
 | 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
 | 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 3.00 |  | 2308.0060 | 0.00 |  |
-| 2309.9011 | 6.75 | * | 2309.9041 | 0.00 |  | 2309.9081 | 162.20 |  | 2309.9082 | 6.75 | * |
-| 2309.9089 | 6.75 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2309.9011 | 6.75 |  | 2309.9041 | 0.00 |  | 2309.9081 | 162.20 |  | 2309.9082 | 6.75 |  |
+| 2309.9089 | 6.75 |  | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
 | **[1]**Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |  |
 
