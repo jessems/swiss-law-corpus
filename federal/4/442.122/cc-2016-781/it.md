@@ -4,8 +4,8 @@ sr: "442.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/781"
 title: "Ordinanza del DFI del 29 novembre 2016 concernente il regime di promozione in favore della formazione musicale"
 lang: "it"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20200715/it/xml/fedlex-data-admin-ch-eli-cc-2016-781-20200715-it-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2016-781-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>concernente il regime di promozione in favore <br>della formazione musicale
 
-del 29 novembre 2016 (Stato 15 luglio 2020)
+del 29 novembre 2016 (Stato 1° febbraio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -31,13 +31,15 @@ La promozione della formazione musicale ha lo scopo di sostenere i bambini e i g
 
 ###### Art. 2 Principi
 
-<sup>1</sup> Per i progetti sostenuti in virtù dell’articolo 12 capoverso 2 LPCu non possono essere richiesti contributi aggiuntivi ai sensi della presente ordinanza.[^3]
+<sup>1</sup> Per i progetti sostenuti in virtù dell’articolo 12 capoverso 2 LPCu non possono essere richiesti aiuti finanziari aggiuntivi ai sensi della presente ordinanza.[^3]
 
 <sup>2</sup> Non sussiste alcun diritto a un sostegno.
 
-###### Art. 3 Ambiti di promozione
+<sup>3</sup> I beneficiari di aiuti finanziari devono impegnarsi a favore della sostenibilità, delle pari opportunità, della diversità e di una retribuzione adeguata degli operatori culturali professionisti.[^4]
 
-Sono erogati contributi a progetti volti a promuovere la formazione musicale dei bambini e dei giovani attraverso la pratica musicale individuale attiva, segnatamente a festival e concorsi nonché a progetti lanciati da formazioni musicali.
+###### Art. 3[^5] Ambiti di promozione
+
+Sono erogati aiuti finanziari a progetti volti a promuovere la formazione musicale dei bambini e dei giovani attraverso la pratica musicale individuale attiva, segnatamente a festival e concorsi nonché a progetti lanciati da formazioni musicali.
 
 # Sezione 3: Requisiti di promozione
 
@@ -46,12 +48,12 @@ Sono erogati contributi a progetti volti a promuovere la formazione musicale dei
 I progetti devono soddisfare i seguenti requisiti:
 
 - a. sono d’interesse nazionale secondo l’articolo 5;
-- b.[^4] ...
+- b.[^6] ...
 - c. riguardano l’ambito extrascolastico secondo l’articolo 6;
 - d. si rivolgono a partecipanti in maggioranza di età inferiore ai 26 anni;
 - e. sono tecnicamente fondati;
 - f. sono adeguatamente organizzati e finanziati;
-- f<sup>bis</sup>.[^5] dispongono di un numero minimo di partecipanti adeguato al formato;
+- f<sup>bis</sup>.[^7] dispongono di un numero minimo di partecipanti adeguato al formato;
 - g. si svolgono in Svizzera.
 
 ###### Art. 5 Interesse nazionale
@@ -60,7 +62,7 @@ I progetti devono soddisfare i seguenti requisiti:
 
 Sono d’interesse nazionale i progetti che soddisfano almeno uno dei requisiti seguenti:
 
-- a.[^6] riuniscono un numero adeguato di partecipanti di diverse regioni linguistiche della Svizzera e permettono l’incontro tra le comunità linguistiche e culturali;
+- a.[^8] riuniscono un numero adeguato di partecipanti di diverse regioni linguistiche della Svizzera e permettono l’incontro tra le comunità linguistiche e culturali;
 - b. si svolgono in più regioni linguistiche della Svizzera.
 
 <sup>2</sup>
@@ -76,7 +78,7 @@ Se soddisfa solo uno dei requisiti di cui al capoverso 1, il progetto deve inolt
 
 <sup>2</sup> Fa parte dell’insegnamento scolastico regolare anche l’insegnamento di materie facoltative, nella misura in cui esso rientra nell’ambito di competenza dei Cantoni, delle città e dei Comuni.
 
-# Sezione 4: Criteri di promozione e calcolo dei contributi
+# Sezione 4: Criteri di promozione e calcolo degli aiuti finanziari[^9]
 
 ###### Art. 7 Criteri di promozione
 
@@ -92,34 +94,36 @@ I progetti vengono valutati secondo i criteri seguenti:
 
 <sup>2</sup> L’Ufficio federale della cultura (UFC) provvede a una ripartizione adeguata dei contributi tra i diversi generi musicali.
 
-###### Art. 8 Calcolo e natura dei contributi
+###### Art. 8 Calcolo e natura degli aiuti finanziari[^10]
 
-<sup>1</sup> I contributi ammontano al massimo al 30 per cento dei costi e a 250 000 franchi per progetto.[^7]
+<sup>1</sup> Gli aiuti finanziari ammontano al massimo al 30 per cento dei costi e a 250 000 franchi per progetto.[^11]
 
 <sup>2</sup>
 
 Non sono computabili segnatamente i costi di:
 
-- a.[^8] partecipanti dai 26 anni;
-- b.[^9] partecipanti senza domicilio in Svizzera;
+- a.[^12] partecipanti dai 26 anni;
+- b.[^13] partecipanti senza domicilio in Svizzera;
 - c. incarichi di composizione;
 - d. produzione di supporti sonori.
 
 <sup>3</sup> L’attività volontaria può essere presa in considerazione come prestazione propria per il 10 per cento al massimo dei costi complessivi.
 
-<sup>4</sup> I contributi possono essere concessi in forma di garanzie di deficit.
+<sup>4</sup> Gli aiuti finanziari possono essere concessi in forma di garanzie di deficit.[^14]
 
 # Sezione 5: Procedura e ulteriori disposizioni
 
 ###### Art. 9 Procedura
 
-<sup>1</sup> L’UFC decide circa l’erogazione dei contributi. Per la valutazione specialistica delle richieste può farsi coadiuvare da esperti.
+<sup>1</sup> L’UFC decide circa l’erogazione degli aiuti finanziari. Per la valutazione specialistica delle richieste può farsi coadiuvare da esperti.[^15]
 
-<sup>2</sup> Le richieste di contributi devono essere inoltrate all’UFC entro il 1° settembre.[^10]
+<sup>2</sup> Le richieste di aiuti finanziari vanno inoltrate all’UFC.[^16]
+
+<sup>2bis</sup> Per l’assegnazione degli aiuti finanziari l’UFC ha la facoltà di indire dei bandi di concorso. I termini per la presentazione delle richieste sono indicati nel bando.[^17]
 
 <sup>3</sup> Le richieste devono documentare l’adempimento dei requisiti di promozione e contenere tutte le informazioni necessarie relative ai criteri di promozione.
 
-<sup>4</sup> Se un progetto esiste da almeno 10 anni ed è già stato svolto almeno 5 volte, l’UFC può concludere un contratto di prestazioni con i beneficiari dei contributi. Vi fissa in particolare l’ammontare dell’aiuto finanziario e le prestazioni che i beneficiari devono fornire.[^11]
+<sup>4</sup> L’UFC può concludere un contratto di prestazioni con i beneficiari di aiuti finanziari. Il contratto stabilisce in particolare l’ammontare dell’aiuto finanziario e le prestazioni che i beneficiari devono fornire.[^18]
 
 ###### Art. 10 Regola di priorità
 
@@ -127,33 +131,41 @@ Non sono computabili segnatamente i costi di:
 
 ###### Art. 11 Oneri
 
-I beneficiari di contributi sono tenuti a:
+I beneficiari di aiuti finanziari sono tenuti a:[^19]
 
 - a. rendere noto il sostegno concesso dall’UFC;
 - b. fornire all’UFC tutte le informazioni necessarie concernenti il progetto sostenuto;
 - c. comunicare senza indugio all’UFC modifiche sostanziali del progetto sostenuto.
 
-# Sezione 6: Disposizioni finali[^12]
+# Sezione 6: Disposizioni finali[^20]
 
-###### Art. 11a[^13] Disposizione transitoria relativa alla modifica del 12 giugno 2020
+###### Art. 11a[^21] Disposizione transitoria relativa alla modifica del 23 dicembre 2024
 
-Per le procedure ancora in corso al momento dell’entrata in vigore della modifica del 12 giugno 2020 si applica il diritto previgente.
+Per le procedure ancora in corso al momento dell’entrata in vigore della modifica del 23 dicembre 2024 si applica il diritto previgente.
 
-###### Art. 12 Entrata in vigore[^14]
+###### Art. 12 Entrata in vigore[^22]
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
 
 [^1]: RS 442.1
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^4]: Abrogata dal n. I dell’O del DFI del 12 giu. 2020, con effetto dal 15 lug. 2020 (RU 2020 2593).
-[^5]: Introdotta dal n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^8]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^13]: Introdotto dal n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
-[^14]: Introdotto dal n. I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^4]: Introdotto dalla cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^6]: Abrogata dalla cifra I dell’O del DFI del 12 giu. 2020, con effetto dal 15 lug. 2020 (RU 2020 2593).
+[^7]: Introdotta dalla cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^17]: Introdotto dalla cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^18]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).
+[^21]: Introdotto dalla cifra I dell’O del DFI del 12 giu. 2020 (RU 2020 2593). Nuovo testo giusta la cifra I dell’O del DFI del 23 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 13).
+[^22]: Introdotto dalla cifra I dell’O del DFI del 12 giu. 2020, in vigore dal 15 lug. 2020 (RU 2020 2593).

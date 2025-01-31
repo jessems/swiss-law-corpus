@@ -4,8 +4,8 @@ sr: "442.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/781"
 title: "Ordonnance du DFI du 29 novembre 2016 instituant un régime d'encouragement de la formation musicale"
 lang: "fr"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20200715/fr/xml/fedlex-data-admin-ch-eli-cc-2016-781-20200715-fr-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-781-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>instituant un régime d’encouragement de la formation musicale
 
-du 29 novembre 2016 (État le 15 juillet 2020)
+du 29 novembre 2016 (État le 1<sup>er</sup> février 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -31,9 +31,11 @@ La promotion de la formation musicale vise à favoriser l’acquisition et le d�
 
 ###### Art. 2 Principes
 
-<sup>1</sup> Des contributions au sens de la présente ordonnance ne peuvent être demandées en sus pour des projets soutenus en vertu de l’art. 12, al. 2, LEC.[^3]
+<sup>1</sup> Des aides financières au sens de la présente ordonnance ne peuvent être demandées en sus pour des projets soutenus en vertu de l’art. 12, al. 2, LEC.[^3]
 
 <sup>2</sup> Il n’existe pas de droit à un soutien.
+
+<sup>3</sup> Les bénéficiaires des aides financières s’engagent en faveur du développement durable, de l’égalité des chances, de la diversité et d’une rémunération équitable des acteurs culturels professionnels.[^4]
 
 ###### Art. 3 Domaines encouragés
 
@@ -46,12 +48,12 @@ Des aides financières sont allouées à des projets visant à encourager la for
 Les projets doivent remplir les conditions suivantes:
 
 - a. présenter un intérêt national au sens de l’art. 5;
-- b.[^4] ...
+- b.[^5] …
 - c. se dérouler dans le domaine extrascolaire au sens de l’art. 6;
 - d. s’adresser à des participants majoritairement âgés de moins de 26 ans;
 - e. être scientifiquement fondés;
 - f. avoir une organisation et un financement appropriés;
-- f<sup>bis</sup>.[^5] réunir un nombre minimum de participants adapté à leur format spécifique;
+- f<sup>bis</sup>.[^6] réunir un nombre minimum de participants adapté à leur format spécifique;
 - g. se dérouler en Suisse.
 
 ###### Art. 5 Intérêt national
@@ -60,7 +62,7 @@ Les projets doivent remplir les conditions suivantes:
 
 Sont dits d’intérêt national les projets remplissant une au moins des conditions suivantes:
 
-- a.[^6] ils rassemblent des parts appropriées de participants de différentes régions linguistiques du pays et facilitent les rencontres entre les communautés culturelles et linguistiques;
+- a.[^7] ils rassemblent des parts appropriées de participants de différentes régions linguistiques du pays et facilitent les rencontres entre les communautés culturelles et linguistiques;
 - b. ils se déroulent dans plusieurs régions linguistiques suisses.
 
 <sup>2</sup>
@@ -94,14 +96,14 @@ Les projets sont évalués en fonction des critères suivants:
 
 ###### Art. 8 Calcul et nature des aides financières
 
-<sup>1</sup> Les contributions n’excèdent pas 30 % des coûts et 250 000 francs par projet.[^7]
+<sup>1</sup> Les aides financières n’excèdent pas 30 % des coûts et 250 000 francs par projet.[^8]
 
 <sup>2</sup>
 
 Ne sont pas imputables les coûts occasionnés par:
 
-- a.[^8] les participants âgés de 26 ans ou plus;
-- b.[^9] les participants non domiciliés en Suisse;
+- a.[^9] les participants âgés de 26 ans ou plus;
+- b.[^10] les participants non domiciliés en Suisse;
 - c. les œuvres de commande;
 - d. la production de supports audio.
 
@@ -113,13 +115,15 @@ Ne sont pas imputables les coûts occasionnés par:
 
 ###### Art. 9 Procédure
 
-<sup>1</sup> L’OFC décide de l’allocation des aides. Il peut faire appel à des experts pour l’évaluation des demandes.
+<sup>1</sup> L’OFC décide de l’allocation des aides financières. Il peut faire appel à des experts pour l’évaluation des demandes.[^11]
 
-<sup>2</sup> Les demandes de contributions sont à adresser à l’OFC jusqu’au 1<sup>er</sup> septembre.[^10]
+<sup>2</sup> Les demandes d’aides financières doivent être adressées à l’OFC.[^12]
+
+<sup>2bis</sup> L’OFC peut mettre au concours les aides financières. Il précise dans la mise au concours le délai de dépôt des demandes.[^13]
 
 <sup>3</sup> Les demandes doivent apporter la preuve que les conditions d’un encouragement sont réunies et contenir toutes les indications nécessaires en rapport avec les critères d’encouragement.
 
-<sup>4</sup> Lorsque le projet existe depuis dix ans au moins et qu’il a été organisé à cinq reprises au moins, l’OFC peut conclure des contrats de prestations avec les allocataires des aides financières. Il y établit notamment le montant de l’aide financière et les prestations à apporter par les allocataires.[^11]
+<sup>4</sup> L’OFC peut conclure des conventions de prestations avec les bénéficiaires des aides financières. Il y fixe notamment le montant des aides financières et les prestations que les bénéficiaires doivent fournir.[^14]
 
 ###### Art. 10 Règle de préférence
 
@@ -127,33 +131,37 @@ La préférence va aux demandes qui remplissent le mieux les critères dans leur
 
 ###### Art. 11 Charges
 
-Les allocataires sont tenus de:
+Les bénéficiaires des aides financières sont tenus de:[^15]
 
 - a. faire connaître le soutien apporté par l’OFC;
 - b. communiquer à l’OFC tous les renseignements nécessaires concernant le projet soutenu;
 - c. communiquer sans délai à l’OFC toute modification importante du projet soutenu.
 
-# Section 6 Dispositions finales[^12]
+# Section 6 Dispositions finales[^16]
 
-###### Art. 11a[^13] Disposition transitoire relative à la modification du 12 juin 2020
+###### Art. 11a[^17] Disposition transitoire relative à la modification du 23 décembre 2024
 
-Les procédures non closes au moment de l’entrée en vigueur de la modification du 12 juin 2020 sont régies par l’ancien droit.
+Les procédures non closes au moment de l’entrée en vigueur de la modification du 23 décembre 2024 sont régies par l’ancien droit.
 
-###### Art. 12 Entrée en vigueur[^14]
+###### Art. 12 Entrée en vigueur[^18]
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 
 [^1]: RS 442.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^4]: Abrogée par le ch. I de l’O du DFI du 12 juin 2020, avec effet au 15 juil. 2020 (RO 2020 2593).
-[^5]: Introduite par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^4]: Introduit par le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^5]: Abrogée par le ch. I de l’O du DFI du 12 juin 2020, avec effet au 15 juil. 2020 (RO 2020 2593).
+[^6]: Introduite par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^13]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
-[^14]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^13]: Introduit par le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^17]: Introduit par le ch. I de l’O du DFI du 12 juin 2020 (RO 2020 2593). Nouvelle teneur selon le ch. I de l’O du DFI du 23 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 13).
+[^18]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
