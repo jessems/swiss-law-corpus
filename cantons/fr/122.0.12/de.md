@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7973/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/8121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.03.2024)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -132,6 +132,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - m) das Wohnungswesen;
 - n) den Tourismus;
 - o) die politischen und wirtschaftlichen Beziehungen zu den Post- und Telekommunikationsunternehmen,
+- p) die Datenverwaltung und die Daten-Governance,
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
@@ -313,6 +314,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 20.12.2022 | Art. 8 Abs. 1, h) | geändert | 01.01.2023 | 2022_147 |
 | 06.07.2023 | Art. 3 Abs. 1, r) | eingefügt | 01.08.2023 | 2023_062 |
 | 20.02.2024 | Art. 7 Abs. 1, k) | geändert | 01.03.2024 | 2024_016 |
+| 07.01.2025 | Art. 5 Abs. 1, p) | eingefügt | 01.02.2025 | 2025_003 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -353,6 +355,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 5 | geändert | 14.12.2015 | 01.01.2015 | 2015_136 |
 | Art. 5 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 5 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 5 Abs. 1, p) | eingefügt | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 6 | geändert | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 6 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 6 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7973/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/8121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Cha
 
 (OADir)
 
-du 12.03.2002 (version entrée en vigueur le 01.03.2024)
+du 12.03.2002 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -132,6 +132,7 @@ et les autres tâches placées dans sa compétence.
 - m) le logement;
 - n) le tourisme;
 - o) les relations politiques et économiques avec les entreprises de transport du courrier et de télécommunications,
+- p) la gestion et la gouvernance des données,
 
 et les autres tâches placées dans sa compétence.
 
@@ -313,6 +314,7 @@ et les autres tâches placées dans sa compétence.
 | 20.12.2022 | Art. 8 al. 1, h) | modifié | 01.01.2023 | 2022_147 |
 | 06.07.2023 | Art. 3 al. 1, r) | introduit | 01.08.2023 | 2023_062 |
 | 20.02.2024 | Art. 7 al. 1, k) | modifié | 01.03.2024 | 2024_016 |
+| 07.01.2025 | Art. 5 al. 1, p) | introduit | 01.02.2025 | 2025_003 |
 
 # Tableau des modifications – Par article
 
@@ -353,6 +355,7 @@ et les autres tâches placées dans sa compétence.
 | Art. 5 | modifié | 14.12.2015 | 01.01.2015 | 2015_136 |
 | Art. 5 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 5 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 5 al. 1, p) | introduit | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 6 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 6 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 6 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
