@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236414/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Ordonnance fixant les attributions des Directions du Conseil
 d'Etat et de la Chancellerie d'Etat (OADir)
-du 12.03.2002 (version entrée en vigueur le 01.03.2024)
+du 12.03.2002 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45, 46 et 48 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration;
@@ -184,6 +184,7 @@ m) le logement;
 n) le tourisme;
 o) les relations politiques et économiques avec les entreprises de transport
 du courrier et de télécommunications,
+p) la gestion et la gouvernance des données,
 et les autres tâches placées dans sa compétence.
 Art. 6
 Direction de la santé et des affaires sociales
@@ -192,13 +193,13 @@ La Direction de la santé et des affaires sociales a dans ses attributions:
 a) la promotion de la santé et la prévention;
 b) la planification sanitaire;
 c) les institutions de santé;
-d) les professions de la santé;
 4
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+d)
 e)
 f)
 g)
@@ -213,6 +214,7 @@ o)
 p)
 q)
 
+les professions de la santé;
 la police sanitaire;
 les soins dentaires scolaires;
 la consultation en matière de grossesse et l'information sexuelle;
@@ -248,17 +250,18 @@ k) la géoinformation;
 l)
 le registre foncier;
 m) la digitalisation et les systèmes d'information de l'Etat;
-n) le contentieux relatif aux encaissements;
 5
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+n)
 o)
 p)
 q)
 
+le contentieux relatif aux encaissements;
 les règles d'organisation et de gestion de l'administration;
 les relations avec la Société de la Loterie de la Suisse romande;
 les relations de client avec les entreprises de transport du courrier et de
@@ -296,20 +299,19 @@ les marchés publics;
 m) la police des constructions;
 n) les relations d'actionnariat avec les compagnies de transports publics,
 et les autres tâches placées dans sa compétence.
-Art. 9
-Chancellerie d'Etat
-1
-La Chancellerie d'Etat a dans ses attributions:
-a) le secrétariat du Conseil d'Etat;
+
 6
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
-b)
-
-les relations entre le Conseil d'Etat et le Grand Conseil, en collaboration
+Art. 9
+Chancellerie d'Etat
+1
+La Chancellerie d'Etat a dans ses attributions:
+a) le secrétariat du Conseil d'Etat;
+b) les relations entre le Conseil d'Etat et le Grand Conseil, en collaboration
 avec le Secrétariat du Grand Conseil;
 c) l'information et le droit d'accès aux documents;
 cbis) la protection des données;
@@ -348,12 +350,18 @@ Art. 11
 Exécution
 1
 La Direction des finances, en collaboration avec la Conférence des secrétaires généraux, est chargée de l'exécution de la présente ordonnance.
+7
+
+Attributions des Directions et de la Chancellerie – O
+
 Art. 12
 Entrée en vigueur
 1
 Cette ordonnance entre en vigueur le 1er janvier 2003.
 
-7
+8
+
+122.0.12
 
 122.0.12
 
@@ -515,7 +523,7 @@ modifié
 titre modifié
 modifié
 
-8
+9
 
 Entrée en
 vigueur
@@ -635,6 +643,7 @@ Elément touché
 20.12.2022
 06.07.2023
 20.02.2024
+07.01.2025
 
 Art. 3 al. 1, q)
 Art. 5
@@ -644,6 +653,7 @@ Art. 8 al. 1
 Art. 8 al. 1, h)
 Art. 3 al. 1, r)
 Art. 7 al. 1, k)
+Art. 5 al. 1, p)
 
 Type de
 modification
@@ -655,6 +665,7 @@ modifié
 modifié
 introduit
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -666,6 +677,7 @@ vigueur
 01.01.2023
 01.08.2023
 01.03.2024
+01.02.2025
 
 Source (ROF depuis 2002)
 
@@ -705,7 +717,6 @@ vigueur
 01.01.2012
 01.01.2015
 01.02.2022
-01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -717,6 +728,7 @@ Source (ROF depuis 2002)
 2022_147
 2023_062
 2024_016
+2025_003
 
 Tableau des modifications – Par article
 Elément touché
@@ -754,7 +766,6 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5
-Art. 5 al. 1
 
 Type de
 modification
@@ -792,7 +803,6 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
 
 Adoption
 12.03.2002
@@ -829,9 +839,8 @@ Adoption
 06.12.2011
 14.12.2015
 31.01.2022
-31.01.2022
 
-9
+10
 
 2002_034
 2016_032
@@ -867,12 +876,13 @@ Adoption
 2011_135
 2015_136
 2022_009
-2022_009
 
 122.0.12
 
 Attributions des Directions et de la Chancellerie – O
 Elément touché
+Art. 5 al. 1
+Art. 5 al. 1, p)
 Art. 6
 Art. 6
 Art. 6
@@ -899,6 +909,8 @@ Art. 9a
 Type de
 modification
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -922,6 +934,8 @@ modifié
 introduit
 
 Adoption
+31.01.2022
+07.01.2025
 21.12.2004
 10.12.2007
 15.09.2009
@@ -945,10 +959,12 @@ Adoption
 15.05.2017
 29.02.2016
 
-10
+11
 
 Entrée en
 vigueur
+01.02.2022
+01.02.2025
 01.01.2005
 01.01.2008
 01.01.2010
@@ -973,6 +989,8 @@ vigueur
 01.03.2016
 
 Source (ROF depuis 2002)
+2022_009
+2025_003
 2004_166
 2007_126
 2009_102
