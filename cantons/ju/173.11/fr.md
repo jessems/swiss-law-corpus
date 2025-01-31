@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.11"
 title: "Loi sur le personnel de l'Etat"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231459/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9343"
 format: "pdf"
 ---
@@ -1896,6 +1896,219 @@ Art. 98 Les procédures pendantes au moment de l'entrée en vigueur de la
 présente loi, notamment les résiliations, les enquêtes disciplinaires et les
 suspensions, restent soumises à l'ancien droit. Il ne peut plus être prononcé
 de sanction disciplinaire dès l'entrée en vigueur de la présente loi.
+Garanties liées
+au transfert de la
+commune de
+Moutier
+I. Reprise du
+personnel
+domicilié et
+employé à
+Moutier
+a) Champ
+d’application
+
+Art. 98a23) 1 Les employés du canton de Berne au sens de la législation
+bernoise sur le personnel, au bénéfice d’un engagement de durée
+indéterminée, ont le droit d’être engagés, sans mise au concours publique, au
+sein de l’Etat jurassien à la date du transfert de la commune de Moutier s’ils
+remplissent les conditions cumulatives suivantes :
+a) ils ont été domiciliés à Moutier de manière ininterrompue entre le
+28 mars 2021 et la veille de la date du transfert de la commune;
+b) ils ont été employés de manière ininterrompue par le canton de Berne
+entre le 28 mars 2021 et la veille de la date du transfert de la commune,
+soit dans une unité sise à Moutier, soit dans une unité qui y était sise le
+28 mars 2021 mais qui a été réorganisée ou déplacée ultérieurement par
+le canton de Berne en raison du transfert de la commune;
+c) ils en expriment le souhait dans les délais et formes prévus.
+2 Cette garantie de reprise n’est pas applicable :
+
+a) aux procureurs;
+b) aux enseignants;
+c) aux employés dont le poste est transféré au sens de l’article 98f.
+3 Le taux d’activité garanti au sein de l’Etat jurassien est celui existant avec le
+
+canton de Berne la veille de la date du transfert de la commune.
+4 Le maintien dans un poste, une fonction ou une activité identique au sein de
+
+l’Etat jurassien n’est pas garanti. Il est tenu compte, dans la mesure des
+postes existants, des souhaits et du profil de la personne concernée ainsi que
+du poste occupé dans le canton de Berne. Il n’y a pas de garantie quant au
+lieu d’affectation.
+
+35
+
+173.11
+5 Les employés au bénéfice d’un engagement de durée déterminée peuvent,
+
+s’ils remplissent les conditions mentionnées à l’alinéa premier, bénéficier des
+mêmes garanties jusqu’à la date d’échéance de leur engagement au sein du
+canton de Berne.
+b) Statut
+
+Art. 98b23) 1 Dès son entrée en fonction, l’employé au bénéfice de la reprise
+est soumis au statut découlant de la législation jurassienne sur le personnel
+de l’Etat. L’autorité d’engagement est définie en application de l’article 16.
+2 La période probatoire au sens de l’article 20 n’est pas applicable.
+3 Il n’existe aucune garantie particulière contre une cessation ultérieure des
+
+rapports de service ou une mutation décidée aux conditions de la présente loi.
+années pendant lesquelles l’employé a été au service du canton de
+Berne de manière ininterrompue avant son engagement sont réputées
+années de service.
+4 Les
+
+c) Traitement
+
+Art. 98c23) 1 L’autorité d’engagement décide de la fonction attribuée à
+l’employé au bénéfice de la reprise et arrête son traitement initial
+conformément à la législation jurassienne.
+2 L’employé a droit au maintien du traitement nominal précédemment perçu
+
+pour un même taux d’occupation.
+3 On entend par traitement nominal précédemment perçu le traitement brut du
+
+mois précédant le transfert de la commune, y compris la part mensuelle du
+treizième salaire, en particulier le traitement de base, la composante
+individuelle, la progression individuelle et la progression générale. Il ne
+comprend en particulier pas :
+a) les indemnités spéciales ou supplémentaires;
+b) les allocations, telles que les allocations familiales, d’entretien, de fonction
+ou liées au marché de l’emploi;
+c) les primes;
+d) les contributions à la formation;
+e) les autres avantages.
+Si le traitement initial fixé par l’autorité d’engagement est inférieur au
+traitement nominal précédemment perçu, une indemnité destinée à
+compenser la différence est versée. Son montant est arrêté par l’autorité
+d’engagement.
+4
+
+36
+
+173.11
+
+5 L'indemnité est réduite à mesure que le traitement de l’employé augmente
+
+en application de la législation jurassienne, en particulier en cas de
+progression dans les annuités ou en cas d’adaptation à la hausse du
+traitement au coût de la vie.
+d) Modalités
+
+Art. 98d23) 1 Le Gouvernement est habilité à fixer un délai durant lequel les
+employés qui souhaitent bénéficier de la garantie de reprise mentionnée à
+l’article 98a doivent s’annoncer. Ce délai est publié dans le Journal officiel.
+Faute d’annonce dans le délai, la garantie de reprise n’est plus donnée.
+2 Les employés concernés donnent leur démission en temps utile auprès du
+
+canton de Berne.
+Le Gouvernement règle, par voie d’ordonnance ou dans un accord
+d’exécution conclu avec le Conseil-exécutif du canton de Berne en application
+du concordat entre le canton de Berne et la République et Canton du Jura
+concernant le transfert de la commune municipale de Moutier dans le canton
+du Jura24) (ci-après : "accord d’exécution"), les modalités d’application de la
+reprise, en particulier pour les employés en incapacité de travail ou en
+formation.
+3
+
+e) Reprise
+anticipée
+
+Art. 98e23) 1 Les employés du canton de Berne au sens de la législation
+bernoise sur le personnel, au bénéfice d’un engagement de durée
+indéterminée, qui sont engagés par l’Etat jurassien avec une entrée en
+fonction convenue avant la date du transfert de la commune de Moutier,
+bénéficient des garanties offertes par les articles 98a à 98c s’ils remplissent
+les conditions cumulatives suivantes :
+a) ils ont été domiciliés à Moutier de manière ininterrompue entre le
+28 mars 2021 et leur engagement par l’Etat jurassien;
+b) ils ont été employés de manière ininterrompue par le canton de Berne
+entre le 28 mars 2021 et leur engagement par l’Etat jurassien, soit dans
+une unité sise à Moutier, soit dans une unité qui y était sise le 28 mars
+2021 mais qui a été réorganisée ou déplacée ultérieurement par le canton
+de Berne en raison du transfert de la commune;
+c) ils en expriment le souhait dans le cadre d’une procédure de recrutement.
+2 L’article 98a, alinéa 2, s’applique.
+3 La fonction, l’activité, le lieu d’affectation et le taux d’activité sont ceux du
+
+poste mis au concours.
+4 L’article 98d, alinéas 2 et 3, s’applique.
+
+37
+
+173.11
+
+II. Transfert de
+postes
+a) Champ
+d’application
+
+Art. 98f23) 1 Les employés du canton de Berne au sens de la législation
+bernoise sur le personnel, au bénéfice d’un engagement de durée
+indéterminée, ont le droit d’être engagés, sans mise au concours publique, au
+sein de l’Etat jurassien à la date du transfert de la commune de Moutier s’ils
+remplissent les conditions cumulatives suivantes :
+a) ils ont été employés jusqu’à la veille de la date du transfert de la
+commune, soit dans une unité sise à Moutier, soit dans une unité qui y
+était sise le 28 mars 2021 mais qui a été réorganisée ou déplacée
+ultérieurement par le canton de Berne en raison du transfert de la
+commune;
+b) leur poste de travail est transféré à l’Etat jurassien selon un accord
+d’exécution ou selon une liste définie par voie d’arrêté par le
+Gouvernement;
+c) ils en expriment le souhait dans les délais et formes prévus.
+2 Le taux d’activité garanti au sein de l’Etat jurassien est celui existant avec le
+
+canton de Berne la veille de la date du transfert de la commune.
+3 L’affectation à un poste en grande partie identique au sein de l’Etat jurassien
+
+est garantie. Le maintien de la fonction, des attributions et des tâches
+précédemment exercées ainsi que du lieu d’affectation n’est toutefois pas
+garanti.
+4 Les employés au bénéfice d’un engagement de durée déterminée ainsi que
+
+les apprentis et les stagiaires peuvent, s’ils remplissent les conditions
+mentionnées à l’alinéa premier, bénéficier des mêmes garanties jusqu’à la
+date d’échéance de leur engagement.
+b) Statut et
+traitement
+
+Art. 98g23) Les articles 98b et 98c s’appliquent.
+
+c) Modalités
+
+Art. 98h23) 1 Le Gouvernement est habilité à fixer, dans le cadre d’un accord
+d’exécution, une date de transfert des postes à l’Etat jurassien qui diffère de
+celle du transfert de la commune de Moutier. Le cas échéant, cette date est
+déterminante en lieu et place de la date du transfert de la commune de
+Moutier.
+2 Il règle, par voie d’ordonnance ou dans le cadre d’un accord d’exécution, les
+
+modalités d’application du transfert de poste, en particulier pour les employés
+en incapacité de travail ou en formation, ainsi que les modalités de transfert
+des données relatives aux employés.
+
+38
+
+173.11
+
+d) Dispositions
+particulières pour
+le personnel
+communal
+
+Art. 98i23) 1 Les employés de la commune de Moutier, au bénéfice d’un
+engagement de durée indéterminée, ont le droit d’être engagés, sans mise au
+concours publique, au sein de l’Etat jurassien à la date du transfert de la
+commune de Moutier s’ils remplissent les conditions cumulatives suivantes :
+a) ils ont été employés jusqu’à la veille de la date du transfert de la commune
+par la commune de Moutier;
+b) leur poste de travail est transféré à l’Etat jurassien selon un accord
+d’exécution, un accord entre la commune de Moutier et le Gouvernement
+ou une liste définie par voie d’arrêté par le Gouvernement;
+c) ils en expriment le souhait dans les délais et formes prévus.
+2 Les articles 98f, alinéas 2 à 4, 98g et 98h s’appliquent par analogie.
+
 SECTION 12 : Dispositions finales
 Dispositions
 d’exécution
@@ -1928,7 +2141,7 @@ service;
 l'arrêté du 25 octobre 1990 dressant la liste des emplois dont les titulaires
 ont qualité de fonctionnaire.
 
-35
+39
 
 173.11
 
@@ -1967,16 +2180,18 @@ magistrat accordé aux préposés des Offices des poursuites et faillites, en vi
 8 décembre 2015
 14) Nouvelle teneur du titre selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le
 1er mars 2021
-15) Nouvelle teneur selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars
+15) Nouvelle teneur selon ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er mars
 2021
 16) Introduit(e) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars 2021
-17) Abrogé(s) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er mars 2021
+17) Abrogé(s) par le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars 2021
 18) RS 151.1
 19) Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1 er janvier
 2023
 20) RS 311.0
 21) Nouvelle teneur selon le ch. I de la loi du 29 mars 2023, en vigueur depuis le 1 er août 2023
 22) Abrogé par le ch. I de la loi du 29 mars 2023, en vigueur depuis le 1 er août 2023
+23) Introduit par le ch. I de la loi du 20 novembre 2024, en vigueur depuis le 1 er février 2025
+24) RSJU 102
 2)
 
-36
+40
