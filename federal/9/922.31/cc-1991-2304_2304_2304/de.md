@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20230701-de-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20250201-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die eidgenössischen Jagdbanngebiete
 
 (VEJ)
 
-vom 30. September 1991 (Stand am 1. Juli 2023)
+vom 30. September 1991 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -72,20 +72,26 @@ In den Banngebieten gelten folgende allgemeine Bestimmungen:
 - d. Das Tragen, Aufbewahren und die Verwendung von Waffen und Fallen ist verboten. Die Kantone können für Personen, die innerhalb des Banngebiets wohnen und für Gebiete mit partiellem Schutz, Ausnahmen gestatten. Auf Wegen und Strassen dürfen Jagdberechtigte während der Jagd und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiess- und Inspektionspflicht) das Banngebiet mit ungeladenen Waffen durchqueren. Die Verwendung von Fallen und Waffen durch Organe der Wildhut ist gestattet.
 - e. Das freie Zelten und Campieren ist verboten. Vorbehalten bleibt die Benutzung offizieller Zeltplätze. Die Kantone können Ausnahmen bewilligen.
 - f.[^10] Das Abfliegen und Landen mit zivilen, bemannten Luftfahrzeugen ist verboten, ausser im Rahmen des Betriebs von bestehenden Flugplätzen sowie nach den Bestimmungen der Artikel 19 Absatz 3 Buchstabe a und 28 Absatz 1 der Aussenlandeverordnung vom 14. Mai 2014[^11].
-- f<sup>bis</sup>.[^12] Der Betrieb von zivilen, unbemannten Luftfahrzeugen ist verboten.
+- f<sup>bis</sup>.[^12]
+  Der Betrieb von zivilen, unbemannten Luftfahrzeugen ist verboten; vorbehalten sind polizeiliche Einsätze sowie Einsätze zur Rettung von Menschen; zusätzlich können die Kantone Ausnahmen bewilligen für:
+  - 1. die wissenschaftliche Forschung;
+  - 2. Programme zur Überwachung der Bestände von Tieren und der Lebensräume;
+  - 3. Inspektionen an Infrastrukturen;
+  - 4. Foto- oder Filmaufnahmen im Rahmen einer bewilligten Veranstaltung gemäss Absatz 2 sowie Foto- oder Filmaufnahmen im öffentlichen Interesse;
+  - 5. die Rehkitzrettung.
 - g. Das Skifahren ausserhalb von markierten Pisten, Routen und Loipen ist verboten.
 - h. Mit Ausnahme der Verwendung für land- und forstwirtschaftliche Zwecke sowie durch Organe der Wildhut ist es verboten, Alp- und Forststrassen zu befahren sowie Fahrzeuge jeglicher Art ausserhalb von Strassen, Wald- und Feldwegen zu benützen. Die Kantone können Ausnahmen vorsehen.
-- i. Militärische Übungen mit scharfer oder Übungsmunition sind verboten. Vorbehalten ist die vertraglich geregelte Benützung besonderer Schiessplätze und militärischer Anlagen. Der Wachtdienst der Truppe mit geladener Waffe sowie das Mitführen von Waffen bei Kontrollaufgaben des Festungswachtkorps und des Grenzwachtkorps sind zulässig.
+- i.[^13] Militärische Übungen mit scharfer oder Übungsmunition sind verboten; vorbehalten ist die vertraglich geregelte Benützung besonderer Schiessplätze und militärischer Anlagen; der Wachtdienst der Truppe mit geladener Waffe sowie das Mitführen von Waffen bei Kontrollaufgaben des Bundesamtes für Zoll und Grenzsicherheit sind zulässig.
 
 <sup>2</sup> Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen Veranstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt werden kann. Die Veranstalter bedürfen einer kantonalen Bewilligung.
 
-<sup>3</sup> Besondere Bestimmungen nach Artikel 2 Absatz 2 sowie Massnahmen nach den Artikeln 8−10 und 12 bleiben vorbehalten.[^13]
+<sup>3</sup> Besondere Bestimmungen nach Artikel 2 Absatz 2 sowie Massnahmen nach den Artikeln 8−10 und 12 bleiben vorbehalten.[^14]
 
 ###### Art. 6 Schutz der Lebensräume
 
 <sup>1</sup> Bund und Kantone sorgen bei der Erfüllung ihrer Aufgaben dafür, dass die Schutzziele der Banngebiete nicht durch andere Nutzungen beeinträchtigt werden. Liegen im Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
 
-<sup>1bis</sup> Sind beim Vollzug durch den Bund andere Bundesbehörden als das BAFU[^14] zuständig, so wirkt dieses nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^15] mit.[^16]
+<sup>1bis</sup> Sind beim Vollzug durch den Bund andere Bundesbehörden als das BAFU[^15] zuständig, so wirkt dieses nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^16] mit.[^17]
 
 <sup>2</sup> Die Banngebiete sind bei der Richt- und Nutzungsplanung zu berücksichtigen.
 
@@ -109,7 +115,7 @@ In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Absat
 
 <sup>3</sup> An den wichtigsten Eingängen in die Banngebiete sowie bei besonders schutzwürdigen Lebensräumen innerhalb der Gebiete sind Hinweistafeln mit Angaben zum Schutzgebiet, zum Schutzziel und zu den wichtigsten Schutzmassnahmen anzubringen.
 
-<sup>4</sup> Das Bundesamt für Landestopografie bezeichnet in den Landeskarten mit Schneesportthematik die eidgenössischen Jagdbanngebiete sowie die darin zur Benutzung erlaubten Routen.[^17]
+<sup>4</sup> Das Bundesamt für Landestopografie bildet in den Landeskarten mit Schneesportthematik die eidgenössischen Jagdbanngebiete sowie die darin zur Benutzung erlaubten Routen ab.[^18]
 
 # 3. Abschnitt: Verhütung von Wildschaden
 
@@ -119,7 +125,7 @@ In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Absat
 
 <sup>2</sup> Die Wildhüter der Banngebiete können auf Anordnung der kantonalen Fachstelle jederzeit Massnahmen gegen einzelne jagdbare Tiere ergreifen, welche erheblichen Schaden anrichten.
 
-<sup>3</sup> …[^18]
+<sup>3</sup> …[^19]
 
 <sup>4</sup> Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wildschäden.
 
@@ -144,15 +150,15 @@ Zu diesem Zweck werden ausgeschieden:
 
 <sup>6</sup> Die Kantone können zur Erfüllung dieser Pläne neben den Wildschutzorganen auch Jagdberechtigte beiziehen.
 
-###### Art. 10[^19] Hegeabschüsse und Massnahmen gegen nicht einheimische Tiere
+###### Art. 10[^20] Hegeabschüsse und Massnahmen gegen nicht einheimische Tiere
 
 <sup>1</sup> Die Wildschutzorgane der Banngebiete können kranke oder verletzte Tiere jederzeit erlegen, wenn dies zur Verhinderung der Ausbreitung von Krankheiten oder aus Tierschutzgründen notwendig ist.
 
-<sup>1bis</sup> Sie treffen die Massnahmen nach Artikel 8<sup>bis</sup> Absatz 5 der Jagdverordnung vom 29. Februar 1988[^20] gegen nicht einheimische Tiere.
+<sup>1bis</sup> Sie treffen die Massnahmen nach Artikel 8<sup>bis</sup> Absatz 5 der Jagdverordnung vom 29. Februar 1988[^21] gegen nicht einheimische Tiere.
 
 <sup>2</sup> Sie melden solche Abschüsse und Massnahmen umgehend der kantonalen Fachstelle.
 
-###### Art. 10a[^21] Berichterstattung
+###### Art. 10a[^22] Berichterstattung
 
 Die Kantone erstatten dem BAFU jährlich über die nach den Artikeln 8–10 getroffenen Massnahmen Bericht.
 
@@ -162,34 +168,34 @@ Die Kantone erstatten dem BAFU jährlich über die nach den Artikeln 8–10 getr
 
 <sup>1</sup> Die Kantone bezeichnen für jedes Banngebiet einen oder mehrere Wildhüter. Sie statten diese mit den Rechten der gerichtlichen Polizei nach Artikel 26 des Jagdgesetzes aus.
 
-<sup>2</sup> Die Wildhüter der Banngebiete gehören zum kantonalen Personal.[^22]
+<sup>2</sup> Die Wildhüter der Banngebiete gehören zum kantonalen Personal.[^23]
 
 <sup>3</sup> Sie unterstehen der kantonalen Fachstelle.
 
-<sup>4</sup> Die Anstellung erfolgt durch den Kanton. Das BAFU ist vorher anzuhören.[^23]
+<sup>4</sup> Die Anstellung erfolgt durch den Kanton. Das BAFU ist vorher anzuhören.[^24]
 
-<sup>5</sup> Liegen Banngebiete in der Nähe der Landesgrenzen, sind auch die Grenzwächter mit den Aufgaben der Jagdpolizei zu betrauen.
+<sup>5</sup> …[^25]
 
 ###### Art. 12 Aufgaben
 
 <sup>1</sup>
 
-Die kantonale Fachstelle weist den Wildhütern folgende Aufgaben zu:[^24]
+Die kantonale Fachstelle weist den Wildhütern folgende Aufgaben zu:[^26]
 
 - a. Vollzug der jagdpolizeilichen Aufgaben gemäss Jagdgesetz;
 - b. Erhebung und Überwachung der Bestände wildlebender Tiere in den Banngebieten;
 - c. Mitarbeit bei der Planung, der Pflege und dem Unterhalt besonderer Lebensräume;
 - d. Kennzeichnung und Markierung der Banngebiete im Gelände;
-- e.[^25] Information, Lenkung und Beaufsichtigung von Besucherinnen und Besuchern der Banngebiete;
+- e.[^27] Information, Lenkung und Beaufsichtigung von Besucherinnen und Besuchern der Banngebiete;
 - f. Mitarbeit bei der Planung von Massnahmen zur Verhütung von Wildschäden und der Regulierung von Huftierbeständen sowie Durchführung dieser Massnahmen;
-- f<sup>bis</sup>.[^26] Koordination und Überwachung der Massnahmen zur Regulierung jagdbarer Huftierarten (Art. 9);
+- f<sup>bis</sup>.[^28] Koordination und Überwachung der Massnahmen zur Regulierung jagdbarer Huftierarten (Art. 9);
 - g. Organisation und Durchführung von Nachsuchen verletzter Tiere in den Banngebieten;
 - h. Kontaktpflege, Information und Zusammenarbeit mit Vertretern der Gemeinden, der Land- und Forstwirtschaft, des Natur- und Landschaftsschutzes und der Jagd;
 - i. Vertretung der Interessen des Artenschutzes bei kommunalen und regionalen Richt- und Nutzungsplanungen, soweit sie Banngebiete betreffen;
 - k. Kontaktnahme mit den regionalen Koordinationsstellen und Schiessplatzkommandos für die Belegung von Waffen- und Schiessplätzen, soweit Banngebiete betroffen sind, sowie Beratung von Truppenkommandanten vor Ort;
 - l. Unterstützung von und Mitarbeit bei wissenschaftlichen Untersuchungen im Einvernehmen mit der kantonalen Fachstelle.
 
-<sup>2</sup> Die kantonale Fachstelle kann den Wildhütern von sich aus oder auf Antrag des BAFU weitere Aufgaben zuweisen. Sie kann für die Aufsicht der Banngebiete weitere Fachpersonen beiziehen.[^27]
+<sup>2</sup> Die kantonale Fachstelle kann den Wildhütern von sich aus oder auf Antrag des BAFU weitere Aufgaben zuweisen. Sie kann für die Aufsicht der Banngebiete weitere Fachpersonen beiziehen.[^29]
 
 <sup>3</sup> Die Wildhüter führen Diensttagebücher über die geleisteten Arbeiten.
 
@@ -201,9 +207,9 @@ Die kantonale Fachstelle weist den Wildhütern folgende Aufgaben zu:[^24]
 
 <sup>2</sup> Das BAFU führt für die besonderen Belange der Banngebiete Weiterbildungskurse durch.
 
-# 6. Abschnitt:[^28] Abgeltungen
+# 6. Abschnitt:[^30] Abgeltungen und Finanzhilfen[^31]
 
-###### Art. 14 Aufsicht
+###### Art. 14 Abgeltung für die Aufsicht[^32]
 
 <sup>1</sup>
 
@@ -221,7 +227,7 @@ Der Grundbeitrag beträgt pro Jahr:
 - a. für alle Banngebiete bis 20 km<sup>2</sup> Fläche: 21 000 Franken;
 - b. für Banngebiete ab 20–100 km<sup>2</sup>: proportional zu der 20 km<sup>2</sup> übersteigenden Fläche zusätzlich bis zu 21 000 Franken.
 
-###### Art. 15 Wildschäden
+###### Art. 15 Abgeltung für Wildschäden[^33]
 
 <sup>1</sup>
 
@@ -234,7 +240,11 @@ Globale Abgeltungen werden gewährt an die Kosten für:
 
 <sup>3</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 
-<sup>4</sup> Werden trotz ihrer Erforderlichkeit und Zweckmässigkeit keine Massnahmen nach Artikel 8 oder 9 getroffen, so können die Abgeltungen verweigert oder zurückgefordert werden.[^29]
+<sup>4</sup> Werden trotz ihrer Erforderlichkeit und Zweckmässigkeit keine Massnahmen nach Artikel 8 oder 9 getroffen, so können die Abgeltungen verweigert oder zurückgefordert werden.[^34]
+
+###### Art. 15a[^35] Finanzhilfen für Massnahmen zur Arten- und Lebensraumförderung
+
+Die Höhe der globalen Finanzhilfen an die Kosten der Planung und die Umsetzung von Massnahmen zur Arten- und Lebensraumförderung in den Gebieten nach Anhang 1 sowie in Gebieten nach Artikel 11 Absatz 4 des Jagdgesetzes wird zwischen dem Bund und den betroffenen Kantonen vereinbart; sie richtet sich nach dem Umfang, der Qualität, der Komplexität und der Wirksamkeit der Massnahmen.
 
 ###### Art. 16
 
@@ -246,13 +256,13 @@ Globale Abgeltungen werden gewährt an die Kosten für:
 
 <sup>2</sup> Es erlässt Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 
-<sup>3</sup> Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die Artikel 10–11 der Verordnung vom 16. Januar 1991[^30] über den Natur- und Heimatschutz sinngemäss.
+<sup>3</sup> Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die Artikel 10–11 der Verordnung vom 16. Januar 1991[^36] über den Natur- und Heimatschutz sinngemäss.
 
 # 7. Abschnitt: Schlussbestimmungen
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. August 1981[^31] über die eidgenössischen Banngebiete wird aufgehoben.
+Die Verordnung vom 19. August 1981[^37] über die eidgenössischen Banngebiete wird aufgehoben.
 
 ###### Art. 19 Inkrafttreten
 
@@ -264,50 +274,91 @@ Anhang 1
 
 # Eidgenössische Jagdbanngebiete
 
-- 1. Augstmatthorn Kanton BE
-- 2. Combe-Grède Kanton BE
-- 3. Kiental Kanton BE
-- 4. Schwarzhorn Kanton BE
-- 5. Tannhorn Kanton LU
-- 6. Urirotstock Kanton UR
-- 7. Fellital Kanton UR
-- 8. Mythen Kanton SZ
-- 9. Silbern-Jägern-Bödmerenwald Kanton SZ
-- 10. Hahnen Kanton OW
-- 11. Hutstock Kantone OW/NW
-- 12. Kärpf Kanton GL
-- 13. Schilt Kanton GL
-- 14. Rauti-Tros Kanton GL
-- 15. Graue Hörner Kanton SG
-- 16. Säntis Kantone AI/AR
-- 17. Bernina-Albris Kanton GR
-- 18. Beverin Kanton GR
-- 19. Campasc Kanton GR
-- 20. Piz Ela Kanton GR
-- 21. Trescolmen Kanton GR
-- 22. Pez Vial/Greina Kanton GR
-- 23. Campo Tencia Kanton TI
-- 24. Greina Kanton TI
-- 25. Dent de Lys Kanton FR
-- 26. Hochmatt-Motélon Kanton FR
-- 27. Creux-du-Van Kanton NE
-- 28. Grand Muveran Kanton VD
-- 29. Les Bimis-Ciernes Picat Kanton VD
-- 30. Le Noirmont Kanton VD
-- 31. Pierreuse-Gummfluh Kanton VD
-- 32. Aletschwald Kanton VS
-- 33. Alpjuhorn Kanton VS
-- 34. Wilerhorn Kanton VS
-- 35. Bietschhorn Kanton VS
-- 36. Mauvoisin Kanton VS
-- 37. Val Ferret/Combe de l’A Kanton VS
-- 38. Haut de Cry/Derborence Kanton VS
-- 39. Leukerbad Kanton VS
-- 40. Turtmanntal Kanton VS
-- 41. Dixence Kanton VS
-- 42. Bannalp-Walenstöcke Kantone OW/NW
-- 43. Chrauchtal Kanton GL
-- [tab]
+1. Augstmatthorn Kanton BE
+
+2. Combe-Grède Kanton BE
+
+3. Kiental Kanton BE
+
+4. Schwarzhorn Kanton BE
+
+5. Tannhorn Kanton LU
+
+6. Urirotstock Kanton UR
+
+7. Fellital Kanton UR
+
+8. Mythen Kanton SZ
+
+9. Silbern-Jägern-Bödmerenwald Kanton SZ
+
+10. Hahnen Kanton OW
+
+11. Hutstock Kantone OW/NW
+
+12. Kärpf Kanton GL
+
+13. Schilt Kanton GL
+
+14. Rauti-Tros Kanton GL
+
+15. Graue Hörner Kanton SG
+
+16. Säntis Kantone AI/AR
+
+17. Bernina-Albris Kanton GR
+
+18. Beverin Kanton GR
+
+19. Campasc Kanton GR
+
+20. Piz Ela Kanton GR
+
+21. Trescolmen Kanton GR
+
+22. Pez Vial/Greina Kanton GR
+
+23. Campo Tencia Kanton TI
+
+24. Greina Kanton TI
+
+25. Dent de Lys Kanton FR
+
+26. Hochmatt-Motélon Kanton FR
+
+27. Creux-du-Van Kanton NE
+
+28. Grand Muveran Kanton VD
+
+29. Les Bimis-Ciernes Picat Kanton VD
+
+30. Le Noirmont Kanton VD
+
+31. Pierreuse-Gummfluh Kanton VD
+
+32. Aletschwald Kanton VS
+
+33. Alpjuhorn Kanton VS
+
+34. Wilerhorn Kanton VS
+
+35. Bietschhorn Kanton VS
+
+36. Mauvoisin Kanton VS
+
+37. Val Ferret/Combe de l’A Kanton VS
+
+38. Haut de Cry/Derborence Kanton VS
+
+39. Leukerbad Kanton VS
+
+40. Turtmanntal Kanton VS
+
+41. Dixence Kanton VS
+
+42. Bannalp-Walenstöcke Kantone OW/NW
+
+43. Chrauchtal Kanton GL
 
 Anhang 2
 
@@ -322,23 +373,29 @@ Anhang 2
 [^9]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^10]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^11]: SR 748.132.3
-[^12]: Eingefügt durch Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^13]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^14]: Ausdruck gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4537). Die Änd. wurde im ganzen Erlass vorgenommen.
-[^15]: SR 172.010
-[^16]: Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^17]: Fassung gemäss Ziff. II 1 der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
-[^18]: Aufgehoben durch Ziff. IV der V vom 1. Juli 2015, mit Wirkung seit 15. Juli 2015 (AS 2015 2209).
-[^19]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^20]: SR 922.01
-[^21]: Eingefügt durch Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^22]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^12]: Eingefügt durch Ziff. IV der V vom 1. Juli 2015 (AS 2015 2209). Fassung gemäss Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^13]: Fassung gemäss Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^14]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^15]: Ausdruck gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4537). Die Änd. wurde im ganzen Erlass vorgenommen.
+[^16]: SR 172.010
+[^17]: Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^18]: Eingefügt durch Ziff. II 1 der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683). Fassung gemäss Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^19]: Aufgehoben durch Ziff. IV der V vom 1. Juli 2015, mit Wirkung seit 15. Juli 2015 (AS 2015 2209).
+[^20]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^21]: SR 922.01
+[^22]: Eingefügt durch Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^23]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^24]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^25]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^26]: Eingefügt durch Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^25]: Aufgehoben durch Anhang Ziff. 1 der V vom 13. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 12).
+[^26]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^27]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^28]: Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^28]: Eingefügt durch Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^29]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^30]: SR 451.1
-[^31]: [AS 1981 1452; 1986 1440; 1988 517 Art. 20 Ziff. 3]
+[^30]: Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^31]: Fassung gemäss Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^32]: Fassung gemäss Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^33]: Fassung gemäss Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^34]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^35]: Eingefügt durch Anhang Ziff. 1 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^36]: SR 451.1
+[^37]: [AS 1981 1452; 1986 1440; 1988 517 Art. 20 Ziff. 3]
