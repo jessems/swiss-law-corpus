@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "723.101"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/244501/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2671"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Kantonale Geoinformationsverordnung
 (kGeoIV)
-vom 23. Oktober 2012 (Stand 1. Januar 2021)
+vom 23. Oktober 2012 (Stand 1. Februar 2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das kantonale Geoinformationsgesetz vom 26. März 20121),
@@ -76,14 +76,14 @@ GIS-Ausschuss
 Der GIS-Ausschuss ist das Koordinationsorgan des Kantons und der
 Gemeinden im Bereich der Geoinformation. Er hat insbesondere folgende
 Aufgaben:
-a)
-b)
+a) *
+b) *
 c)
 
 Planung und Koordination der Tätigkeiten des Kantons und der
-Gemeinden im Bereich der GDI und des GIS;
+Gemeinden im Bereich der GDI und der Geoinformationen;
 Entwicklung von gemeinsamen Strategien des Kantons und der
-Gemeinden im Bereich der GDI und des GIS;
+Gemeinden im Bereich der GDI und der Geoinformationen;
 Mitwirkung bei der Entwicklung von technischen Normen.
 
 2
@@ -486,6 +486,26 @@ Nachträgliche Einwilligung
 
 Werden Geobasisdaten widerrechtlich genutzt, so wird das Verfahren zur
 Erteilung der Einwilligung nachträglich von Amtes wegen durchgeführt.
+Art. 21a * Nutzung offener Verwaltungsdaten
+1
+
+Bei Geobasisdaten der Zugangsberechtigungsstufe A gilt die Einwilligung
+zur Nutzung als erteilt.
+2
+
+Bei übermässiger, unangemessener oder missbräuchlicher Nutzung kann
+der Zugang eingeschränkt oder verweigert werden.
+
+8
+
+Ausserrhodische Gesetzessammlung
+
+723.101
+
+3
+
+Zur Verhinderung von übermässiger, unangemessener und missbräuchlicher Nutzung kann die GIS-Fachstelle den freien Zugang durch geeignete
+Instrumente, einschliesslich der Erfassung von IP-Adressen, überwachen.
 Art. 22
 
 Nutzungsvorschriften
@@ -496,21 +516,11 @@ Für die Nutzung zum Eigengebrauch gelten die entsprechenden Bestimmungen des Ur
 2
 
 Die Nutzerinnen und Nutzer sind für die Einhaltung der Vorschriften über
-den Datenschutz verantwortlich. Die Nutzerinnen und Nutzer werden darauf
-hingewiesen.
-5)
-
-8
-
-URG (SR 231.1)
-
-Ausserrhodische Gesetzessammlung
-
-723.101
-
+den Datenschutz verantwortlich. *
 3
 
-Geobasisdaten dürfen nur mit der Angabe der Quelle wiedergegeben werden.
+…*
+
 Art. 23
 
 Weitergabe an Dritte
@@ -545,6 +555,16 @@ des Gesetzes die Vernichtung der Daten oder die Einziehung der Datenträger bei 
 
 Sie verfügt die Vernichtung oder Einziehung unabhängig von einer allfälligen strafrechtlichen Verfolgung.
 
+5)
+
+URG (SR 231.1)
+
+9
+
+723.101
+
+Ausserrhodische Gesetzessammlung
+
 7. Abschnitt: Geodienste
 Art. 26
 
@@ -565,12 +585,6 @@ durch Download-Dienste: die im Anhang 2 entsprechend bezeichneten Geobasisdaten.
 2
 
 Die Geometadaten der Geobasisdaten werden durch Suchdienste zugänglich gemacht.
-9
-
-723.101
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Die GIS-Fachstelle kann für diese Geodienste Vorschriften über die qualitativen und technischen Anforderungen im Hinblick auf eine optimale Vernetzung erlassen. Sie berücksichtigt dabei den Stand der Technik und die Normierung auf internationaler und nationaler Ebene.
@@ -585,14 +599,14 @@ a)
 b)
 c)
 d)
-e)
+e) *
 2
 
 vernetzter Suchdienst für die Geometadaten aller Geobasisdaten;
 vernetzter Suchdienst für Geodienste nach Art. 26;
 vernetzter Zugang zu den Geobasisdaten;
 vernetzter Download-Dienst für die im Anhang 2 entsprechend bezeichneten Geobasisdaten;
-Dienst für die Transformation.
+…
 
 Weitere Geodienste können vom Kanton nach Bedarf angeboten werden.
 
@@ -608,7 +622,13 @@ des Grundbuchs eingehalten werden.
 
 Die Geodienste des Kantons dürfen mit Zustimmung der GIS-Fachstelle
 mit Geoportalen und Geodiensten anderer staatlicher und privater Institutionen vernetzt werden.
+10
+
+Ausserrhodische Gesetzessammlung
+
 Art. 29
+
+723.101
 
 Rechtswirkungen des GIS
 
@@ -621,14 +641,9 @@ Stellen beglaubigten Dokumente.
 
 Abweichende spezialgesetzliche Vorschriften bleiben vorbehalten.
 
-10
-
-Ausserrhodische Gesetzessammlung
-
 8. Abschnitt: Datenaustausch unter Behörden
 Art. 30
 
-723.101
 (8.)
 
 Gewährung des Zugangs
@@ -672,11 +687,18 @@ Eine Behörde kann für Geobasisdaten, zu denen sie nach dem 6. Abschnitt
 Zugang hat, unabhängig davon, ob diese bearbeitet werden, Dritten Zugang
 gewähren und die Nutzung erlauben, wenn sie:
 a)
-b)
-c)
 
 für die Regelung von Zugang und Nutzung die gleichen Vorschriften
 anwendet, wie die nach Art. 8 des Gesetzes zuständige Stelle;
+
+11
+
+723.101
+b)
+c)
+
+Ausserrhodische Gesetzessammlung
+
 auf den Stand der Aktualität hinweist;
 die vorgeschriebenen Gebühren erhebt und an die zuständige Stelle
 weiterleitet.
@@ -684,13 +706,7 @@ weiterleitet.
 2
 
 Gibt sie die Geobasisdaten kostenlos weiter, so trägt sie die vorgeschriebenen Gebühren selber.
-
-11
-
-723.101
 Art. 34
-
-Ausserrhodische Gesetzessammlung
 
 Pauschale Abgeltung
 
@@ -735,23 +751,7 @@ Sie transferieren die aktualisierten Werkleitungsdaten in bestimmter Qualität a
 
 Der Datentransfer erfolgt mindestens einmal pro Quartal.
 
-Art. 37
-1
-
-Der Leitungskataster umfasst folgende Medien:
-
-a)
-b)
-c)
-d)
 6)
-
-Inhalt und Anforderungen
-
-Abwasser;
-Wasser;
-Gas;
-Elekritzität;
 
 GeoIG (SR 510.62)
 
@@ -759,13 +759,28 @@ GeoIG (SR 510.62)
 
 Ausserrhodische Gesetzessammlung
 
+Art. 37
+1
+
+723.101
+
+Inhalt und Anforderungen
+
+Der Leitungskataster umfasst folgende Medien:
+
+a)
+b)
+c)
+d)
 e)
 f)
 g)
 h)
 
-723.101
-
+Abwasser;
+Wasser;
+Gas;
+Elekritzität;
 Beleuchtung;
 Kommunikation;
 Fernwärme;
@@ -778,11 +793,105 @@ Bereits erfasste und neue Hausanschlüsse sind Bestandteil des Leitungskatasters
 
 Die GIS-Fachstelle bestimmt die qualitativen und technischen Anforderungen.
 
+10. Abschnitt: Gebühren *
+Art. 38 *
+
+(10.)
+
+Gebühren nach Zeitaufwand
+
+1
+
+Die zuständigen Stellen7) erheben für ihre Leistungen und Amtshandlungen
+nach Zeitaufwand bemessene Gebühren. Vorbehalten bleiben Art. 39 und
+40.
+2
+
+Die Gebühr nach Zeitaufwand beträgt 160 Franken pro Stunde, höchstens
+aber 800 Franken pro Fall.
+3
+
+Allfällige Material- und Transportkosten werden zusätzlich in Rechnung gestellt.
+4
+
+Das Inkasso der Gebühren kann an Dritte übertragen werden.
+
+Art. 39 *
+1
+
+Keine Gebühren werden erhoben für:
+
+a)
+b)
+7)
+
+Gebührenbefreite Leistungen
+
+den Zugang zu offenen Verwaltungsdaten nach Art. 21a;
+den Zugang zu den Geodiensten nach Art. 27 und deren Nutzung;
+
+Art. 8 kGeoIG (bGS 723.1)
+
 13
 
 723.101
+c)
+
+die Nutzung von Geobasisdaten, unabhängig von der Art des Zugangs und der Art der Nutzung.
+
+Art. 40 *
+1
 
 Ausserrhodische Gesetzessammlung
+
+Pauschalgebühren
+
+Datenlieferung in Kopie oder im Format PDF:
+
+a)
+b)
+c)
+
+Katasterplan amtliche Vermessung bis DIN A3 (exkl. Beglaubigung)
+20 Franken
+Planauszug Leitungskataster bis DIN A3
+50 Franken
+Plot bis DIN A0
+80 Franken
+
+2
+
+Beglaubigung von analogen oder digitalen Datenauszügen der amtlichen
+Vermessung:
+a)
+b)
+3
+
+bei Erstellung des Datenauszugs
+nachträglich
+
+50 Franken
+80 Franken
+
+Weitere Exemplare desselben Ausschnitts, sofern gleichzeitig bezogen:
+
+a)
+b)
+4
+
+bis DIN A3
+bis DIN A0
+
+5 Franken
+20 Franken
+
+Allfällige Material- und Transportkosten werden zusätzlich in Rechnung gestellt.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+723.101
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -794,8 +903,17 @@ Beschluss
 27.09.2016
 15.12.2020
 15.12.2020
-
-14
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
 
 Inkrafttreten
 01.01.2016
@@ -806,6 +924,17 @@ Inkrafttreten
 01.07.2017
 01.01.2021
 01.01.2021
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 
 Element
 Art. 34 Abs. 1
@@ -816,6 +945,17 @@ Anhang 1
 Anhang 2
 Anhang 1
 Anhang 2
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 21a
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 27 Abs. 1, e)
+Titel 10.
+Art. 38
+Art. 39
+Art. 40
+Anhang 1
 
 Änderung
 geändert
@@ -825,6 +965,17 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Inhalt geändert
 
 Lf. Nr. / Abl.
@@ -836,69 +987,138 @@ Lf. Nr. / Abl.
 1341 / 2017, S. 812
 1417 / 20.12.2020
 1417 / 20.12.2020
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
 
-Ausserrhodische Gesetzessammlung
+15
 
 723.101
 
+Ausserrhodische Gesetzessammlung
+
 Änderungstabelle - Nach Artikel
 Element
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
 Art. 3 Abs. 3
 Art. 3 Abs. 4
 Art. 4 Abs. 1
+Art. 21a
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 27 Abs. 1, e)
 Art. 34 Abs. 1
+Titel 10.
+Art. 38
+Art. 39
+Art. 40
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
 
+16
+
 Beschluss
+21.01.2025
+21.01.2025
 27.09.2016
 27.09.2016
 27.09.2016
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
 11.05.2015
+21.01.2025
+21.01.2025
+21.01.2025
+21.01.2025
 27.09.2016
 15.12.2020
+21.01.2025
 27.09.2016
 15.12.2020
 
 Inkrafttreten
+01.02.2025
+01.02.2025
 30.09.2016
 30.09.2016
 30.09.2016
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 01.01.2016
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 01.07.2017
 01.01.2021
+01.02.2025
 01.07.2017
 01.01.2021
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 geändert
+eingefügt
 geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 Lf. Nr. / Abl.
+1516 / 24.01.2025
+1516 / 24.01.2025
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
 1287 / 2015, S. 588
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
+1516 / 24.01.2025
 1341 / 2017, S. 812
 1417 / 20.12.2020
+1516 / 24.01.2025
 1341 / 2017, S. 812
 1417 / 20.12.2020
-
-15
 
 kGeoIV
 
 Anhang 1
 
 Katalog der Geobasisdaten des Bundesrechts in der Zuständigkeit des Kantons
+
 ID
 
 Bezeichnung
@@ -914,215 +1134,167 @@ Zuständige Stellen
 [1] Bund
 [2] Kanton
 
-7 Grundbuch: Grundstücksbezeichnung,
+7
+
+8
+
+Grundbuch: Grundstücksbezeichnung,
 Grundstücksbeschreibung, Eigentümer, Eigentumsform,
 Erwerbsdatum
-8 Grundbuch: Übrige Daten gemäss eGRISDM
+Grundbuch: Übrige Daten gemäss eGRISDM
 
-14 Strassenverkehrszählung regionales und lokales Netz
-17 Inventar der historischen Verkehrswege der Schweiz
-regional und lokal
-23A Übrige Biotope von regionaler und lokaler Bedeutung
-(ausserhalb der Bauzone)
+bGS 213.311 Art. 3
 
-[1]
-SR 210 Art. 949a Abs. 3, Art. 970 Abs. 2
 SR 211.432.1 Art. 26 Abs. 1 lit. a, Art. 27
-SR 210 Art. 949a Abs. 3, Art. 970
+
+bGS 213.310
+
+SR 210 Art. 949a Abs. 3; Art. 970
 SR 211.432.1 Art. 26 Abs. 1 lit. b, c,
 Art. 98, 101 ff.
 SR 431.012.1 Anhang
-SR 451 Art. 5
+
+Strassenverkehrszählung regionales und lokales Netz
+
+17
+
+Inventar der historischen Verkehrswege der Schweiz regional SR 451 Art. 5
+und lokal
 SR 451.1 Art. 23 Abs. 1 lit. c
 SR 172.217.1 Art. 10 Abs. 3 lit. a
+Übrige Biotope von regionaler und lokaler Bedeutung
 SR 451 Art. 18b
+(kantonal)
+
+23A
+
+23B
+
+26
+27
+28
+29
+51
+66
+
+Übrige Biotope regionaler und lokaler Bedeutung
+(kommunal)
+
+SR 451 Art. 18b
+
+Kantonales Inventar der Auengebiete von nationaler,
+regionaler und lokaler Bedeutung
+
+SR 451 Art. 18a, 18b
+
+Kantonales Inventar der Hoch- und Übergangsmoore von
+nationaler, regionaler und lokaler Bedeutung
+
+SR 451 Art. 18a, 18b
+
+Kantonales Inventar der Flachmoore von nationaler,
+regionaler und lokaler Bedeutung
+
+SR 451 Art. 18a, 18b
+
+Kantonales Inventar der Amphibienlaichgebiete von
+nationaler, regionaler und lokaler Bedeutung
+
+SR 451 Art. 18a, 18b
+
+Plan für das Grundbuch (Auszug amtliche Vermessung)
+
+SR 510.62 Art. 29 ff.
+
+Inventar Trinkwasserversorgung in Notlagen
 
 [2]
 
-bGS 213.310
+67B
+68
+
+Velowegnetze (kantonal)
+
+Velowegnetze (kommunal)
+Fruchtfolgeflächen
+Richtpläne der Kantone
+
+A
+
 bGS 213.311 Art. 3
 bGS 213.310
+
+BJ
+
+GBI
+
+Gemeinden
+
+B
+
 bGS 731.11 Art. 4 Abs. 3
 
-SR 451.31 Art. 3
-SR 451 Art. 18a, 18b
+ASTRA
 
-bGS 721.12 Art. 39
+TBA
 
-SR 451.32 Art. 3
-SR 451 Art. 18a, 18b
+A
 
-bGS 721.12 Art. 39
+ASTRA
 
-SR 451.33 Art. 3
-SR 451 Art. 18a, 18b
+TBA
 
-bGS 721.12 Art. 39
-
-51 Plan für das Grundbuch (amtliche Vermessung)
-
-SR 451.34 Art. 5
-SR 510.62 Art. 29 ff.
-
-bGS 723.1 Art. 26
-
-52 Basisplan-AV-CH (amtliche Vermessung)
-
-SR 211.432.2 Art. 5
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-SR 211.432.2 Art. 5
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-55 Bodenbedeckung (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-56 Einzelobjekte (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-57 Höhen (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-58 Nomenklatur (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-59 Liegenschaften (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-60 Gebäudeadressen (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-61 Dauernde Bodenverschiebungen (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-62 Hoheitsgrenzen (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-63 Administrative Einteilungen (amtliche Vermessung)
-
-SR 211.432.2 Art. 6
-SR 510.62 Art. 29 ff.
-
-bGS 723.105 Art. 9
-bGS 723.1 Art. 26
-
-SR 211.432.2 Art. 6
-
-bGS 723.105 Art. 9
-
-27 Kantonales Inventar der Hoch- und Übergangsmoore von
-nationaler, regionaler und lokaler Bedeutung
-28 Kantonales Inventar der Flachmoore von nationaler,
-regionaler und lokaler Bedeutung
-29 Kantonales Inventar der Amphibienlaichgebiete von
-nationaler, regionaler und lokaler Bedeutung
-
-54 Fixpunkte LFP2, HFP2, LFP3, HFP3 (amtliche
-Vermessung)
-
-[4]
-
-[3]
-
-OEREBKataster
-
-OEREB- Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
-
-[5]
-
-bGS 213.311 Art. 3
-
-SR 451 Art. 18a, 18b
-
-26 Kantonales Inventar der Auengebiete von nationaler,
-regionaler und lokaler Bedeutung
-
-Georeferenzdaten
-
-[3] Bund
-[4] Kanton
-[5] Gemeinde
+A
 
 bGS 721.1 Art. 79, 80 Abs. 1, Art. 83,
 88 Abs. 1, 4
 bGS 721.11 Art. 35, 37 Abs. 1
-bGS 721.1 Art. 79, 80 Abs. 3, Art. 83,
-88 Abs. 2, 4
-bGS 721.11 Art. 35, 37 Abs. 1
-bGS 721.12 Art. 39
 
-23B Übrige Biotope regionaler und lokaler Bedeutung (innerhalb SR 451 Art. 18b
-der Bauzone)
+BAFU
 
-Klasse
-
-BJ
-
-GBI
-
-Gemeinden
-
-III
+ARW
 
 A
 
-BJ
+bGS 721.1 Art. 79, 80 Abs. 3, Art. 83,
+88 Abs. 2, 4
+bGS 721.11 Art. 35, 37 Abs. 1
 
-GBI
+BAFU
 
-Gemeinden
+ARW
 
-III
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+ARW
+
+A
+
+V+D
+
+ARW
+
+BAFU
+
+AfU
 
 B
 
@@ -1130,171 +1302,161 @@ ASTRA
 
 TBA
 
-II
-
 A
 
 ASTRA
 
 TBA
 
-II
+ARE
+
+ARW
 
 A
 
-BAFU
+ARE
 
 ARW
-
-II
 
 A
 
-BAFU
+ARE
 
 ARW
 
-III
-
-A
-
-BAFU
+ARE
 
 ARW
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
-
-A
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
-
-V+D
-
-ARW
-
-II
 
 Gemeinden
 
+ARE
+
+ARW
+
+Gemeinden
+
+bGS 721.12 Art. 39
+bGS 721.12 Art. 39
+
+SR 451.32 Art. 3
+bGS 721.12 Art. 39
+
+SR 451.33 Art. 3
+bGS 721.12 Art. 39
+
+SR 451.34 Art. 5
+SR 211.432.2 Art. 7
+
+bGS 723.1 Art. 26
+bGS 723.105 Art. 9 Abs. 1 lit. d
+
+SR 531.32 Art. 8
+
+bGS 814.0 Art. 7 Abs. 3
+
+SR 700 Art. 3 Abs. 3 lit. c, Art. 6 Abs. 3
+
+bGS 731.11 Art. 26 Abs. 1
+bGS 731.111 Art. 15
+bGS 721.1 Art. 8 Abs. 1 lit. d
+bGS 731.11 Art. 25 Abs. 3, Art. 26 Abs. 1
+
+SR 172.217.1 Art. 10 Abs. 3 lit. a
+
+bGS 721.1 Art. 17 Abs. 2 lit. b
+
+SR 700 Art. 6 Abs. 2 lit. a
+
+bGS 721.1 Art. 8 Abs. 1 lit. b, Art. 12
+
+SR 700 Art. 6 ff.
+
+bGS 721.1 Art. 7-10, 12, 13
+
+SR 700.1 Art. 4 ff.
+73A
+
+Nutzungsplanung (kantonal)
+
+SR 700 Art. 14, 26
+
+bGS 721.1 Art. 11, 14
+
+73B
+
+Nutzungsplanung (kommunal)
+
+SR 700 Art. 14, 26
+
+bGS 721.1 Art. 18-36
+
+74
+
+Stand der Erschliessung
+
+SR 700 Art. 19
+
+bGS 721.1 Art. 57, 58
+
+SR 700.1 Art. 31f
+
+[5]
+Gemeinden
+
+SR 700.1 Art. 26 ff., 28 Abs. 2
+69
+
+[4]
+
+[3]
+GBI
+
+SR 451.31 Art. 3
+
+SR 700 Art. 3 Abs. 3 lit. c, Art. 6 Abs. 3
+SR 172.217.1 Art. 10 Abs. 3 lit. a
+
+Zugangs- Downberechti- loadgung
+dienst
+
+BJ
+
+bGS 814.01 Art. 36
+67A
+
+OEREB
+
+[3] Bund
+[4] Kanton
+[5] Gemeinde
+
+[1]
+SR 210 Art. 949a Abs. 3; Art. 970 Abs. 2
+
+14
+
+Georeferenzdaten
+
+Gemeinden
+
+A
+
 •
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+A
+
+Gemeinden
+
+A
+
 •
 •
 
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
-•
-•
-•
-•
-•
 •
 •
 •
@@ -1321,91 +1483,72 @@ Bezeichnung
 Rechtsgrundlagen
 (GeoIG Art. 3)
 
+[1] Bund
+[2] Kanton
+
+76B
+
+Planungszonen (kantonal)
+
+Planungszonen (kommunal)
+
 Zuständige Stellen
 [Fachstelle Bund/Kanton]
 (GeoIG Art. 8 Abs. 1)
 
-[1] Bund
-[2] Kanton
+Georeferenzdaten
 
-66 Inventar Trinkwasserversorgung in Notlagen
+OEREB
 
-67A Velowegnetze überregional und regional
+Zugangs- Downberechti- loadgung
+dienst
 
-SR 510.62 Art. 29 ff.
-SR 211.432.2 Art. 6
-SR 746.1 Art. 1
-SR 531.32 Art. 8
+[3] Bund
+[4] Kanton
+[5] Gemeinde
+[1]
 
-SR 700 Art. 3 Abs. 3 lit. c, Art. 6 Abs. 3
-SR 172.217.1 Art. 10 Abs. 3 lit. a
+76A
+
+Anhang 1
+
+SR 700 Art. 27
+
+SR 700 Art. 27
 
 [2]
+bGS 721.1 Art. 54, 55
 
-bGS 814.0 Art. 7 Abs. 3
-bGS 814.01 Art. 36
+bGS 721.1 Art. 54, 55
+bGS 721.11 Art. 22 Abs. 1
 
-BAFU
+79
 
-AfU
+Fuss- und Wanderwegnetze
 
-II
+SR 704 Art. 4, 16
 
-B
+bGS 731.31 Art. 3, 4, 5, 12
 
-ASTRA
+81
 
-TBA
+Schutz vor Naturereignissen (weitere Erhebungen)
 
-II
+SR 721.100 Art. 14
+SR 721.100.1 Art. 24, 27 Abs. 1 lit. a, d, f
 
-A
+bGS 741.1 Art. 7, 8
 
-ASTRA
+SR 921.0 Art. 36
 
-TBA
+[4]
 
-III
+[3]
 
-A
+[5]
 
-ARE
-
-ARW
-
-II
-
-A
-
-ARE
-
-ARW
-
-II
-
-A
-
-ARE
-
-ARW
-
-II
-
-ARE
-
-ARW
-
-Gemeinden
-
-III
-
-ARE
-
-ARW
-
-Gemeinden
-
-III
+•
+•
 
 ARE
 
@@ -1416,24 +1559,16 @@ ARE
 ARW
 
 Gemeinden
-
-III
 
 ASTRA
 
 TBA
 
 Gemeinden
-
-III
-
-A
 
 BAFU
 
 TBA
-
-II
 
 A
 
@@ -1441,15 +1576,11 @@ BAV
 
 TBA
 
-II
-
 A
 
 BAFU
 
 AfU
-
-II
 
 B
 
@@ -1457,619 +1588,265 @@ BAFU
 
 AfU
 
-II
+A
 
+BAFU
+
+AfU
+
+BAFU
+
+AfU
+
+A
+
+BAFU
+
+AfU
+
+A
+
+BAFU
+
+AfU
+
+A
+
+BAFU
+
+AfU
+
+BAFU
+
+AfU
+
+BAFU
+
+AfU
+
+BAFU
+
+AfU
+
+BAFU
+
+AfU
+
+B
+
+BAFU
+
+TBA
+
+A
+
+BAFU
+
+AfU
+
+B
+
+BAFU
+
+AfU
+
+A
+
+BAFU
+
+AfU
+
+BAFU
+
+AfU
+
+A
+A
 A
 
 •
-
-BAFU
-
-AfU
-
-II
-
-A
-
+•
 •
 
-BAFU
+SR 921.01 Art. 15 Abs. 1 lit. a, Art. 16 Abs. 1
+100
 
-AfU
+Einschränkungen für die Binnenschifffahrt
 
-II
-
-A
-
-•
-
-BAFU
-
-AfU
-
-II
-
-A
-
-BAFU
-
-AfU
-
-II
-
-A
-
-68 Fruchtfolgeflächen
-
-bGS 721.1 Art. 17 Abs. 2 lit. b
-bGS 721.1 Art. 8 Abs. 1 lit. b, Art. 12
-
-73A Nutzungsplanung kantonal
-
-SR 700.1 Art. 26 ff., 28 Abs. 2
-SR 700 Art. 6 ff.
-SR 700.1 Art. 4 ff.
-SR 700 Art. 14, 26
-
-73B Nutzungsplanung kommunal
-
-SR 700 Art. 14, 26
-
-bGS 721.1 Art. 18-36
-
-74 Stand der Erschliessung
-
-SR 700 Art. 19
-
-bGS 721.1 Art. 57, 58
-
-76A Planungszonen kantonal
-
-SR 700.1 Art. 31f
-SR 700 Art. 27
-
-bGS 721.1 Art. 54, 55
-
-76B Planungszonen kommunal
-
-SR 700 Art. 27
-
-bGS 721.1 Art. 54, 55
-
-bGS 721.1 Art. 7-10, 12, 13
-bGS 721.1 Art. 11, 14
-
-bGS 721.11 Art. 22 Abs. 1
-79 Fuss- und Wanderwegnetze
-
-SR 704 Art. 4, 16
-
-81 Schutz vor Naturereignissen (weitere Erhebungen)
-
-SR 721.100 Art. 14
-bGS 741.1 Art. 7, 8
-SR 721.100.1 Art. 24, 27 Abs. 1 lit. a, d und
-f
-SR 921.0 Art. 36
-SR 921.01 Art. 15 Abs. 1 lit. a,
-Art. 16 Abs. 1
 SR 747.201 Art. 3
 
-113 Risikokataster (Erhebungen der Kantone)
-114 Abfallanlagen
+113
+
+Risikokataster (Erhebungen der Kantone)
 
 SR 814.01 Art. 10
-SR 814.012 Art. 13, 16, 17
+
+114
+
+Abfallanlagen
+
+116
+
+Kataster der belasteten Standorte
+
+122
+
+Kantonale Erhebungen der Luftbelastung (Messnetze)
+
+125
+
+Ergebnisse Kantonale Überwachung Bodenbelastung
+
+128
+
+Regionale Entwässerungsplanung REP
+
+129
+
+Kommunale Entwässerungsplanung GEP
+
+130
+
+Gewässerschutzbereiche
+
+131
+
+Grundwasserschutzzonen
+
+bGS 814.0 Art. 7 Abs. 3
+
+SR 814.012 Art. 16
 SR 814.01 Art. 31
 
-116 Kataster der belasteten Standorte
+bGS 814.0 Art. 46, 49
 
 SR 814.600 Art. 4, 6
 SR 814.01 Art. 32c
-
-bGS 731.31 Art. 3, 4, 5, 12
-
-bGS 814.0 Art. 7 Abs. 3
-bGS 814.0 Art. 46, 49
-
-128 Regionale Entwässerungsplanung REP
-
-SR 814.318.142.1 Art. 27
-SR 814.12 Art. 4
-SR 814.01 Art. 44
-SR 814.20 Art. 7
-SR 814.201 Art. 4
-
-Gemeinden
-
-II
 
 bGS 814.0 Art. 50, 51
 
 SR 814.680 Art. 5
 SR 814.01 Art. 44
 
-[5]
-II
-
-SR 172.217.1 Art. 10 Abs. 3 lit. a
-SR 700 Art. 6 Abs. 2 lit. a
-
-100 Einschränkungen für die Binnenschifffahrt
-
-[4]
-
-[3]
-
-OEREB- Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
-
-ARW
-
-SR 700 Art. 3 Abs. 3 lit. c, Art. 6 Abs. 3
-
-125 Ergebnisse Kantonale Überwachung Bodenbelastung
-
-OEREBKataster
-
-V+D
-
-67B Velowegnetze lokal
-
-122 Kantonale Erhebungen der Luftbelastung (Messnetze)
-
-Georeferenzdaten
-
-bGS 723.1 Art. 26
-bGS 723.105 Art. 9
-
-bGS 731.11 Art. 26 Abs. 1
-bGS 731.111 Art. 15
-bGS 721.1 Art. 8 Abs. 1 lit. d
-bGS 731.11 Art. 25 Abs. 3, Art. 26 Abs. 1
-
-69 Richtpläne der Kantone
-
-Klasse
-
-[3] Bund
-[4] Kanton
-[5] Gemeinde
-[1]
-
-64 Rohrleitungen (amtliche Vermessung)
-
-Anhang 1
-
 bGS 814.01 Art. 15
+
+SR 814.318.142.1 Art. 27
+SR 814.12 Art. 4
+
 bGS 814.0 Art. 53
-bGS 814.0 Art. 58 Abs. 2
 
-•
-
-A
-
-•
-•
-
-•
-•
-
-A
-A
-A
-
-•
-•
-
-•
-
-A
-
-A
-
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-
-•
-
-•
-
-kGeoIV
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-[1] Bund
-[2] Kanton
-
+SR 814.01 Art. 44
 SR 814.20 Art. 7
 
-[1]
+bGS 814.0 Art. 58 Abs. 2
 
-[2]
+SR 814.201 Art. 4
+SR 814.20 Art. 7
+
 bGS 814.0 Art. 58 Abs. 1
-
-130 Gewässerschutzbereiche
 
 SR 814.201 Art. 5
 SR 814.20 Art. 19
 
 bGS 814.0 Art. 69-70
 
-131 Grundwasserschutzzonen
-
 SR 814.201 Art. 29, 30, Anhang 4
 SR 814.20 Art. 20
 
 bGS 814.0 Art. 71, 75
 
-132 Grundwasserschutzareale
-
 SR 814.201 Art. 29, 30, Anhang 4
+132
+
+Grundwasserschutzareale
+
 SR 814.20 Art. 21
 
 bGS 814.0 Art. 71
 
-134 Wasserqualität (weitere Erhebungen)
-
 SR 814.201 Art. 29, 30, Anhang 4
-SR 814.20 Art. 58
+134
 
-138 Trinkwasserversorgung (weitere Erhebungen)
-139A Inventar über Grundwasservorkommen und
-Wasserversorgungsanlagen (kantonale Zuständigkeit)
-139B Inventar über Grundwasservorkommen und
-Wasserversorgungsanlagen (kommunale Zuständigkeit)
-140 Inventar der bestehenden Wasserentnahmen
+Wasserqualität (weitere Erhebungen)
 
-141 Grundwasseraustritte, -fassungen und anreicherungsanlagen
-144A Lärmbelastungskataster für Kantonsstrassen
-
-SR 814.20 Art. 58
-SR 721.100 Art. 14
 SR 814.20 Art. 58
 
 bGS 814.0 Art. 7 Abs. 3
 bGS 814.01 Art. 36
+
+136
+
+Hydrologische Verhältnisse (weitere Erhebungen)
+
+SR 814.20 Art. 58
+
 bGS 741.1 Art. 5 Abs. 2
 
+SR 721.100 Art. 14
+138
+
+Trinkwasserversorgung (weitere Erhebungen)
+
 SR 814.20 Art. 58
 
 bGS 814.0 Art. 7 Abs. 3
 bGS 814.01 Art. 36
-bGS 814.0 Art. 7 Abs. 3
+
+139A Grundwasservorkommen (kantonal)
 
 SR 814.20 Art. 58
 
-bGS 814.01 Art. 36
 bGS 814.0 Art. 7 Abs. 3
+bGS 814.01 Art. 36
+
+139B Grundwasservorkommen (kommunal)
+
+SR 814.20 Art. 58
+
+bGS 814.0 Art. 7 Abs. 3
+bGS 814.01 Art. 36
+
+140
+
+Inventar der bestehenden Wasserentnahmen
 
 SR 721.80 Art. 29a
 SR 814.20 Art. 82
 SR 814.201 Art. 36, 40
-SR 814.201 Art. 30
 
-bGS 814.0 Art. 71, 73
-bGS 814.0 Art. 32
-
-144B Lärmbelastungskataster für Gemeindestrassen und übrige
-Strassen
-145 Lärmempfindlichkeitsstufen (in Nutzungszonen)
-151 Rebbaukataster
-
-SR 910.1 Art. 61, Art. 178 Abs. 5
-
-bGS 920.1 Art. 5
-
-154 Gebietsüberwachung besonders gefährlicher
-Schadorganismen
-157 Statische Waldgrenzen
-159 Waldabstandslinien
-160 Waldreservate
-
-bGS 814.0 Art. 31 Abs. 4
-bGS 814.01 Art. 20 Abs. 3
-bGS 814.0 Art. 29
-
-SR 916.140 Art. 4
-SR 910.1 Art. 178 Abs. 5
-bGS 920.15 Art. 1 ff.
-SR 910.13 Art. 38, 45, 55, 56, 58-60, 63, 64, bGS 920.1 Art. 5
-113, Anhang 1-4
-SR 910.91 Art. 6, 9, 13, 14, 16, 24
-SR 916.20 Art. 18
-SR 921.0 Art. 10 Abs. 2, 13
-SR 921.01 Art. 12a
-SR 921.0 Art. 17
-SR 921.0 Art. 20 Abs. 4
-
-bGS 920.1 Art. 17
-bGS 920.11 Art. 1 ff.
-bGS 931.11 Art. 7 Abs. 4
-bGS 721.1 Art. 38, 113 Abs. 4
-bGS 931.1 Art. 15
-bGS 931.11 Art. 25, 26 Abs. 1 lit. e
-
-SR 921.01 Art. 41
-161 Forstliche Planung (Standortverhältnisse, Waldfunktionen)
-
-Klasse
-
-Georeferenzdaten
-
-OEREBKataster
-
-[4]
-
-[3]
-BAFU
-
-AfU
-
-BAFU
-
-OEREB- Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
-
-[5]
-Gemeinden
-
-III
-
-A
-
-AfU
-
-II
-
-A
-
-BAFU
-
-AfU
-
-II
-
-BAFU
-
-AfU
-
-II
-
-BAFU
-
-AfU
-
-II
-
-B
-
-BAFU
-
-TBA
-
-II
-
-A
-
-BAFU
-
-AfU
-
-II
-
-B
-
-BAFU
-
-AfU
-
-II
-
-A
-
-BAFU
-
-AfU
-
-III
-
-A
-
-BAFU
-
-AfU
-
-II
-
-A
-
-BAFU
-
-AfU
-
-II
-
-A
-
-BAFU
-
-TBA
-
-II
-
-A
-
-BAFU
-
-AfU
+•
 
 Gemeinden
 
-III
-
 A
 
-BAFU
-
-ARW
-
-Gemeinden
-
-III
-
-BLW
-
-LWA
-
-II
-
 A
-
-BLW
-
-LWA
-
-II
-
 A
-
-BLW
-
-LWA
-
-II
-
-A
-
-BAFU
-
-ARW
-
-Gemeinden
-
-III
-
-BAFU
-
-ARW
-
-Gemeinden
-
-III
-
-BAFU
-
-ARW
-
-II
-
-BAFU
-
-ARW
-
-II
-
-Gemeinden
 
 •
 •
 
-•
-•
+Gemeinden
 
 A
 A
 
-bGS 814.01 Art. 36
+A
+
 bGS 814.0 Art. 63
-
-SR 814.41 Art. 37, 45
-SR 814.01 Art. 44
-SR 814.41 Art. 37, 45
-SR 814.01 Art. 44
-SR 814.41 Art. 43
-
-153 Landwirtschaftliche Kulturflächen
-
-Zuständige Stellen
-[Fachstelle Bund/Kanton]
-(GeoIG Art. 8 Abs. 1)
-[3] Bund
-[4] Kanton
-[5] Gemeinde
-
-129 Kommunale Entwässerungsplanung GEP
-
-136 Hydrologische Verhältnisse (weitere Erhebungen)
-
-Anhang 1
-
-SR 921.0 Art. 20
-
-bGS 931.1 Art. 18 Abs. 1
-
-SR 921.01 Art. 18 Abs. 2
-
-bGS 931.11 Art. 26
-
-•
-
-•
-•
-•
-
-•
-
-•
-•
-
-A
-
-A
 A
 
 •
 •
 •
 •
-
-•
-•
-•
-•
 •
 •
 •
 •
 •
 
-A
-
 •
-
-A
-
 •
 
 kGeoIV
@@ -2085,165 +1862,194 @@ Rechtsgrundlagen
 [1] Bund
 [2] Kanton
 
+Grundwasseraustritte, -fassungen und anreicherungsanlagen
+
+SR 814.201 Art. 30
+
 [2]
+bGS 814.0 Art. 71, 73
+
+144A Lärmbelastungskataster für Haupt- und übrige Strassen
+(kantonal)
+
+SR 814.41 Art. 37, 45
+SR 814.01 Art. 44
+
+bGS 814.0 Art. 32
+
+144B Lärmbelastungskataster für Haupt- und übrige Strassen
+(kommunal)
+
+SR 814.41 Art. 37, 45
+SR 814.01 Art. 44
+
+bGS 814.0 Art. 31 Abs. 4
+bGS 814.01 Art. 20 Abs. 3
+
+145
+
+Lärmempfindlichkeitsstufen (in Nutzungszonen)
+
+SR 814.41 Art. 43
+
+bGS 814.0 Art. 29
+
+151
+
+Rebbaukataster
+
+SR 910.1 Art. 61, Art. 178 Abs. 5
+
+bGS 920.1 Art. 5
+
+SR 916.140 Art. 4
+153
+
+Landwirtschaftliche Kulturflächen
+
+SR 910.1 Art. 178 Abs. 5
+SR 910.13 Art. 38, 45, 55, 56, 58-60, 63, 64,
+113, Anhang 1-4
+SR 910.91 Art. 6, 9, 13, 14, 16, 24
+
+bGS 920.15 Art. 1 ff.
+bGS 920.1 Art. 5
+
+157
+
+Statische Waldgrenzen
+
+SR 921.0 Art. 13
+
+bGS 931.11 Art. 7 Abs. 4
+
+159
+
+Waldabstandslinien
+
+SR 921.0 Art. 17
+
+160
+
+Waldreservate
+
+SR 921.0 Art. 20 Abs. 4
+SR 921.01 Art. 41
+
+bGS 721.1 Art. 38, 113 Abs. 4
+bGS 931.1 Art. 15
+bGS 931.11 Art. 25, 26 Abs. 1 lit. e
+
+161
+
+Forstliche Planung (Standortverhältnisse, Waldfunktionen)
+
+SR 921.0 Art. 20
+SR 921.01 Art. 18 Abs. 2
+
+bGS 931.1 Art. 18 Abs. 1
+bGS 931.11 Art. 26
+
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01 Art. 15 Abs. 1 lit. c
+SR 721.100.1 Art. 21, 27 Abs. 1 lit. c
+
 bGS 511.1 Art. 4 Abs. 4
 bGS 741.1 Art. 8, 9, 12
 
-168 Jagdbanngebiete kantonal
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01 Art. 15 Abs. 1 lit. c
+SR 721.100.1 Art. 21, 27 Abs. 1 lit. C
+
+bGS 511.1 Art. 4 Abs. 4
+
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01 Art. 15 Abs. 1 lit. c
+SR 721.100.1 Art. 21, 27 Abs. 1 lit. c
+
+bGS 511.1 Art. 4 Abs. 4
+
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01 Art. 15 Abs. 1 lit. b
+SR 721.100.1 Art. 21, 27 Abs. 1 lit. B
+
+bGS 511.1 Art. 4 Abs. 4
+bGS 741.1 Art. 8
+
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01 Art. 15 Abs. 1 lit. b
+SR 721.100.1 Art. 21, 27 Abs. 1 lit. b
+
+bGS 511.1 Art. 4 Abs. 4
+
+166A Gefahrenkarten (Prozess Hochwasser)
+
+166B Gefahrenkarten (übrige Prozesse)
+
+166C Gefahrenkarten (synoptische Karten)
+
+167A Gefahrenkataster (Ereigniskataster), (Prozess Hochwasser)
+
+167B Gefahrenkataster (Ereigniskataster), (übrige Prozesse)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangs- Downberechti- loadgung
+dienst
+
+[3] Bund
+[4] Kanton
+[5] Gemeinde
+[1]
+
+141
+
+Anhang 1
+
+168
+
+Jagdbanngebiete kantonal
 
 SR 922.0 Art. 3, 11
 
 bGS 526.2 Art. 3, 4
+bGS 526.21 Art. 13 Abs. 1, 2, Art. 31
+
+172
+
+Vogelreservate kantonal
 
 SR 922.0 Art. 11 Abs. 4
 
-bGS 526.21 Art. 13 Abs. 1, 2, Art. 31
 bGS 526.2 Art. 3, 4
-
-174 Fischschongebiete
-
-SR 923.0 Art. 4 Abs. 3
-
 bGS 526.21 Art. 31
-bGS 527.2 Art. 3 Abs. 2
-
-182 Radondatenbank
-
-SR 814.501 Art.162
-
-bGS 814.0 Art. 7 Abs.3
-
-183 Stromversorgungssicherheit: Netzgebiete
-
-SR 734.7 Art. 5 Abs. 1
-
-bGS 751.3 Art. 2, 3, 4
-
-184 Kantonale Ausnahmetransportrouten
-
-SR 741.11 Art. 78 ff.
-
-185 Rodungen und Rodungsersatz
-
-SR 921.0 Art. 5, 7
-SR 921.01 Art. 7, 8
-SR 451 Art. 23e-23h
-
-bGS 931.1 Art. 6, 7, 8
-bGS 931.11 Art. 4, 5
-
-SR 520.31 Art. 2
-
-bGS 511.2 Art. 14
-
-SR 451 Art. 18a, 18b
-
-bGS 721.12 Art. 39
-
-190 Gewässerraum
-
-SR 451.37 Art. 4
-SR 814.20 Art. 36a
-
-bGS 721.131
-
-191 Planung der Revitalisierungen von Gewässern
-
-SR 814.201 Art. 41a, 41b
-SR 814.20 Art. 38a
-
-bGS 741.1 Art. 7 Abs. 3
-
-187 Pärke von nationaler Bedeutung
-188 Kantonales Inventar der Kulturgüter von regionaler und
-lokaler Bedeutung
-189 Kantonales Inventar der Trockenwiesen und -weiden von
-nationaler, regionaler und lokaler Bedeutung
-
-194 Stauanlagen unter kantonaler Aufsicht
-
-SR 814.201 Art. 41d
-SR 814.20 Art. 83b
-SR 814.201 Art. 41f, 42b
-SR 923.01 Art. 9b
-SR 721.101 Art. 2, 23, 24
-
-195 Ruhezonen für Wildtiere (inkl. Routennetz)
-
-SR 922.01 Art. 4bis
-
-192 Planung und Berichterstattung der Sanierung Wasserkraft
-
-199
-
-Nutzungseinschränkungen bei belasteten Böden
-
-210 Lage und angrenzende Bereiche gemäss
-Störfallverordnung (Erhebungen der Kantone)
-
-Klasse
-
-Georeferenzdaten
-
-OEREBKataster
 
 [4]
 
 [3]
 
-OEREB- Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
-
 [5]
 
 BAFU
 
-TBA
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
+AfU
 
 A
 
 BAFU
 
 TBA
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
-
-A
-
-BAFU
-
-ARW
-
-II
 
 A
 
@@ -2251,15 +2057,175 @@ BAFU
 
 AfU
 
-II
+Gemeinden
+
+BAFU
+
+ARW
+
+Gemeinden
+
+BLW
+
+ALW
 
 A
+
+BLW
+
+ALW
+
+A
+
+BAFU
+
+ARW
+
+BAFU
+
+ARW
+
+BAFU
+
+ARW
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+TBA
+
+A
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+TBA
+
+A
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+ARW
+
+A
+
+BAFU
+
+ARW
+
+A
+
+Gemeinden
+
+•
+
+A
+
+•
+
+•
+•
+•
+
+A
+
+A
+A
+A
+
+•
+•
+•
+•
+•
+•
+•
+
+•
+•
+
+kGeoIV
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[1] Bund
+[2] Kanton
+
+[1]
+SR 923.0 Art. 4 Abs. 3
+
+[2]
+bGS 527.2 Art. 3 Abs. 2
+
+Fischschongebiete
+
+182
+
+Radondatenbank
+
+SR 814.501 Art. 162
+
+183
+
+Stromversorgungssicherheit: Netzgebiete
+
+SR 734.7 Art. 5 Abs. 1
+
+184
+
+Kantonale Ausnahmetransportrouten
+
+SR 741.11 Art. 78 ff.
+
+185
+
+Rodungen und Rodungsersatz
+
+SR 921.0 Art. 5, 7
+
+bGS 931.1 Art. 6, 7, 8
+
+SR 921.01 Art. 7, 8
+
+Georeferenzdaten
+
+bGS 931.11 Art. 4, 5
+
+34
+
+[5]
 
 BAG
 
 AfU
-
-II
 
 B
 
@@ -2267,31 +2233,23 @@ ElCom
 
 AfU
 
-II
-
 A
 
 ASTRA
 
 TBA
 
-II
-
 A
 
 BAFU
 
 ARW
 
-II
-
 A
 
 BAFU
 
 ARW
-
-II
 
 A
 
@@ -2299,37 +2257,33 @@ BABS
 
 AMB
 
-II
-
 A
 
 BAFU
 
 ARW
 
-II
-
 A
+
+bGS 721.131
 
 BAFU
 
 TBA
 
-II
+bGS 741.1 Art. 7 Abs. 3
 
 BAFU
 
 TBA
 
-II
-
 A
+
+bGS 741.1 Art. 5
 
 BAFU
 
 AfU
-
-II
 
 A
 
@@ -2337,54 +2291,62 @@ BFE
 
 TBA
 
-II
+A
+
+bGS 751.3 Art. 2, 3, 4
+
+188
+
+Kantonales Inventar der Kulturgüter von regionaler und
+lokaler Bedeutung
+
+SR 520.31 Art. 2
+
+bGS 511.2 Art. 14
+
+189
+
+Kantonales Inventar der Trockenwiesen und -weiden von
+nationaler, regionaler und lokaler Bedeutung
+
+SR 451 Art. 18a, 18b
+SR 451.37 Art. 4
+
+bGS 721.12 Art. 39
+
+SR 814.20 Art. 36a
+
+[4]
+
+[3]
 
 A
 
-II
+bGS 814.0 Art. 7 Abs.3
 
-A
-
-bGS 511.1 Art. 4 Abs. 4
-
-bGS 511.1 Art. 4 Abs. 4
-bGS 741.1 Art. 8
-
-bGS 511.1 Art. 4 Abs. 4
+SR 451 Art. 23e-23h
 
 •
 
-•
+SR 814.201 Art. 41a, 41b
+Planung der Revitalisierungen von Gewässern
 
-A
+Zugangs- Downberechti- loadgung
+dienst
 
-•
-•
-•
-•
-•
+AfU
 
-•
-•
-•
+Pärke von nationaler Bedeutung
 
-bGS 741.1 Art. 5
+191
 
-bGS 741.1 Art. 5
-bGS 721.1 Art. 83
-bGS 526.2. Art. 19
-bGS 526.21 Art. 37
+OEREB
 
-SR 814.01 Art. 34 Abs. 2
+BAFU
 
-bGS 814.0 Art. 7 Abs. 2, 3, Art. 53
+187
 
-SR 814.12 Art. 9 Abs. 2, Art. 10 Abs. 1
-SR 814.01 Art. 10
-
-bGS 814.0 Art. 7 Abs. 3
-
-SR 814.012 Art. 13
+Gewässerraum
 
 Zuständige Stellen
 [Fachstelle Bund/Kanton]
@@ -2393,30 +2355,73 @@ Zuständige Stellen
 [4] Kanton
 [5] Gemeinde
 
-[1]
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01 Art. 15 Abs.1 lit. c
-SR 721.100.1 Art. 21, 27 Abs. 1 lit. c
-166B Gefahrenkarten (übrige Prozesse)
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01 Art. 15 Abs.1 lit. c
-SR 721.100.1 Art. 21, 27 Abs. 1 lit. c
-167A Gefahrenkataster (Ereigniskataster) (Prozess Hochwasser) SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01 Art. 15 Abs. 1 lit. b
-SR 721.100.1 Art. 21, 27 Abs. 1 lit. b
-167B Gefahrenkataster (Ereigniskataster) (übrige Prozesse)
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01 Art. 15 Abs. 1 lit. b
-SR 721.100.1 Art. 21, 27 Abs. 1 lit. b
-166A Gefahrenkarten (Prozess Hochwasser)
+174
 
-172 Vogelreservate kantonal
+190
 
 Anhang 1
+
+SR 814.20 Art. 38a
+
+A
+
+SR 814.201 Art. 41d
+192
+
+Planung und Berichterstattung der Sanierung Wasserkraft
+
+SR 814.20 Art. 83b
+
+•
+•
+•
+
+•
+•
+•
+
+SR 814.201 Art. 41f, 42b
+SR 923.01 Art. 9b
+194
+
+Stauanlagen unter kantonaler Aufsicht
+
+SR 721.101 Art. 2, 23, 24
+
+bGS 741.1 Art. 5
+
+195
+
+Ruhezonen für Wildtiere (inkl. Routennetz)
+
+SR 922.01 Art. 4bis
+
+bGS 721.1 Art. 83
+bGS 526.2. Art. 19
+bGS 526.21 Art. C15437
+
+199
+
+Nutzungseinschränkungen bei belasteten Böden
+
+SR 814.01 Art. 34 Abs. 2
+
+Lage und angrenzende Bereiche gemäss Störfallverordnung SR 814.01 Art. 10
+(Erhebungen der Kantone)
+SR 814.12 Art. 13
+
+227
+
+Landwirtschaftliche Infrastrukturanlagen
+
+228
+
+Amtliche Vermessung
+
+bGS 814.0 Art. 23
+
+SR 913.1 Art. 59
+SR 211.432.2 Art. 6
 
 BAFU
 
@@ -2426,19 +2431,42 @@ BAFU
 
 AfU
 
-II
+bGS 814.0 Art. 52, 53
+
+SR 814.12 Art. 9 Abs. 2, Art. 10 Abs. 1
+
+210
 
 A
+
+bGS 723.1 Art. 26
+bGS 723.105 Art. 9
 
 BAFU
 
+A
+
 AfU
 
-II
+BLW
 
+ALW
+
+V+D
+
+ARW
+
+•
+•
+•
+
+A
 A
 
 •
+
+A
+
 •
 •
 
@@ -2455,14 +2483,17 @@ Bezeichnung
 Rechtsgrundlagen
 (GeoIG Art. 3)
 
-Zuständige Stellen Klasse
-Geo[Fachstelle Kanton]
-referenz(GeoIG Art. 8 Abs. 1)
-daten
+Zuständige Stellen
+[Fachstelle Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+GeoOEREB Zugangs- Downreferenzberechti- loaddaten
+gung
+dienst
+
 [1] Kanton
 [2] Gemeinde
 [1]
-
 1-AR Zivilstandskreise
 
 bGS 211.1 Art. 18
@@ -2493,15 +2524,14 @@ bGS 723.1 Art. 26
 
 bGS 723.105 Art. 11
 bGS 723.1 Art. 20
-
 bGS 723.101 Art. 35 ff
-8-AR Plan für das Grundbuch (amtliche Vermessung),
 bGS 723.1 Art. 26
+
+8-AR Plan für das Grundbuch (amtliche Vermessung),
 Erweiterungen und Mehranforderungen gemäss DM.01AV-AR-AI
 bGS 723.105 Art. 9
 9-AR Fixpunkte LFP2, HFP2, LFP3, HFP3 (amtliche
-bGS 723.1 Art. 26
-Vermessung), Erweiterungen und Mehranforderungen
+Vermessung), Erweiterungen und Mehranforderungen bGS 723.1 Art. 26
 gemäss DM.01-AV-AR-AI
 bGS 723.105 Art. 9
 10-AR Bodenbedeckung (amtliche Vermessung),
@@ -2512,122 +2542,72 @@ bGS 723.105 Art. 9
 bGS 723.1 Art. 26
 und Mehranforderungen gemäss DM.01-AV-AR-AI
 bGS 723.105 Art. 9
-12-AR Höhen (amtliche Vermessung), Erweiterungen und
-Mehranforderungen gemäss DM.01-AV-AR-AI
+
+AfI
+TBA
+
+Gemeinden
+
+A
+
+•
+
+A
+
+ARW
+
+A
+
+ARW
+
+A
+
+TBA
+ARW
+
+ARW
+
+ARW
+ARW
+ARW
+
 13-AR Nomenklatur (amtliche Vermessung), Erweiterungen
 und Mehranforderungen gemäss DM.01-AV-AR-AI
 
 bGS 723.1 Art. 26
 bGS 723.105 Art. 9
-bGS 723.1 Art. 26
 
-bGS 723.105 Art. 9
-14-AR Liegenschaften (amtliche Vermessung), Erweiterungen bGS 723.1 Art. 26
-und Mehranforderungen gemäss DM.01-AV-AR-AI
-bGS 723.105 Art. 9
-15-AR Gebäudeadressen (amtliche Vermessung),
-bGS 723.1 Art. 26
-Erweiterungen und Mehranforderungen gemäss DM.01AV-AR-AI
-bGS 723.105 Art. 9
-16-AR Hoheitsgrenzen (amtliche Vermessung), Erweiterungen bGS 723.1 Art. 26
-und Mehranforderungen gemäss DM.01-AV-AR-AI
-bGS 723.105 Art. 9
+ARW
 
-OEREB
-Kataster
+ARW
 
-OEREB Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
-
-[2]
-
-AfI
-
-IV
+•
 
 A
 
-V
+ARW
+
+bGS 723.1 Art. 26
+bGS 723.105 Art. 9
+
+bGS 723.105 Art. 9
 
 A
 
 GBI
 
-IV
+12-AR Höhen (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-AR-AI
 
-A
+14-AR Liegenschaften (amtliche Vermessung), Erweiterungen bGS 723.1 Art. 26
+und Mehranforderungen gemäss DM.01-AV-AR-AI
 
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-TBA
-
-TBA
+[2]
 
 Gemeinden
 
-Gemeinden
-
-•
-
-A
-A
 A
 
-V
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-A
-
-•
-•
 •
 •
 •
@@ -2644,14 +2624,9 @@ A
 A
 A
 A
-A
-A
 
 A
 
-•
-•
-•
 •
 •
 •
@@ -2676,14 +2651,24 @@ Rechtsgrundlagen
 
 Anhang 2
 
-Zuständige Stellen Klasse
-Geo[Fachstelle Kanton]
-referenz(GeoIG Art. 8 Abs. 1)
-daten
+Zuständige Stellen
+[Fachstelle Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+GeoOEREB Zugangs- Downreferenzberechti- loaddaten
+gung
+dienst
+
 [1] Kanton
 [2] Gemeinde
 [1]
-
+15-AR Gebäudeadressen (amtliche Vermessung),
+bGS 723.1 Art. 26
+Erweiterungen und Mehranforderungen gemäss DM.01AV-AR-AI
+bGS 723.105 Art. 9
+16-AR Hoheitsgrenzen (amtliche Vermessung), Erweiterungen bGS 723.1 Art. 26
+und Mehranforderungen gemäss DM.01-AV-AR-AI
+bGS 723.105 Art. 9
 17-AR Administrative Einteilungen (amtliche Vermessung),
 bGS 723.1 Art. 26
 Erweiterungen und Mehranforderungen gemäss DM.01AV-AR-AI
@@ -2740,6 +2725,107 @@ bGS 721.1 Art. 17, 43-44
 
 bGS 721.1 Art. 37, 38, 42
 
+[2]
+
+•
+•
+•
+•
+•
+•
+•
+
+ARW
+
+ARW
+
+ARW
+ARW
+ARW
+ARW
+ARW
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+AMB
+
+B
+
+AMB
+
+B
+
+ARW
+
+A
+
+ARW
+
+A
+
+AfU
+
+A
+
+AfIm
+
+B
+
+ARW
+
+Gemeinden
+
+A
+
+ARW
+
+Gemeinden
+
+A
+
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+kGeoIV
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Anhang 2
+
+Zuständige Stellen
+[Fachstelle Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+GeoOEREB Zugangs- Downreferenzberechti- loaddaten
+gung
+dienst
+
+[1] Kanton
+[2] Gemeinde
+[1]
 30-AR Quartierplan (Sondernutzungsplan)
 
 bGS 721.1 Art. 37, 39, 42
@@ -2757,85 +2843,47 @@ bGS 721.1 Art. 63
 
 bGS 721.11 Art. 31, 33
 bGS 721.1 Art. 80 Abs. 2 lit. b, c, Art. 83, 88
+
+35-AR Ortsbildschutzzonen (Kantonaler Schutzzonenplan)
+
 bGS 721.11 Art. 31, 33
+bGS 721.1 Art. 80 Abs. 2 lit. b, c, Art. 84, 88
 
-OEREB
-Kataster
+36-AR Häusergruppen und Weiler (kantonaler
+Schutzzonenplan)
 
-OEREB Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
+bGS 721.11 Art. 31, 33
+bGS 721.1 Art. 80 Abs. 1, Art. 85, 88
+
+37-AR Naturobjekte kantonal
+
+bGS 721.1 Art. 80 Abs. 2 lit. b-e, Art. 86 Abs. 1, Art. 88
+
+38-AR Naturobjekte kommunal
+
+bGS 721.11 Art. 31, 33-34
+bGS 721.1 Art. 80 Abs. 4 lit. d, Art. 86 Abs. 1, Art. 88
+
+39-AR Kulturobjekte kantonal
+
+bGS 721.11 Art. 32-34
+bGS 721.1 Art. 80 Abs. 2 lit. b-e, Art. 86 Abs. 2, Art. 88
+
+40-AR Kulturobjekte kommunal
+
+bGS 721.11 Art. 31, 33-34
+bGS 721.1 Art. 80 Abs. 4 lit. d, Art. 86 Abs. 2, Art. 88
+
+41-AR Kantonsstrassennetz (Strassenverzeichnis)
+
+bGS 721.11 Art. 32-34
+bGS 731.11 Art. 6, 8 Abs. 3
 
 [2]
 
-•
-•
-•
-•
-•
-
-A
-
 ARW
 
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-AMB
-
-IV
-
-B
-
-AMB
-
-IV
-
-B
-
-ARW
-
-IV
-
-A
-
-ARW
-
-IV
-
-AfU
-
-IV
-
-A
-
-AfIm
-
-IV
-
-B
-
-A
-A
-A
-A
+Gemeinden
 
 A
 
@@ -2843,7 +2891,31 @@ ARW
 
 Gemeinden
 
-V
+A
+
+ARW
+
+Gemeinden
+
+A
+
+ARW
+
+A
+
+ARW
+
+A
+
+ARW
+
+A
+
+ARW
+
+A
+
+ARW
 
 A
 
@@ -2851,46 +2923,52 @@ ARW
 
 Gemeinden
 
-V
-
 A
 
 ARW
+
+ARW
+
+42-AR Strassen- und Wegenetz der Gemeinden
+(Strassenverzeichnis)
+
+bGS 731.111 Art. 6
+bGS 731.11 Art. 7, 8 Abs. 3
+
+43-AR Strassenrechtliche Planungszone (kantonal)
+
+bGS 731.111 Art. 6
+bGS 731.11 Art. 29, 34
+
+44-AR Strassenrechtliche Planungszone (kommunal)
+
+bGS 731.11 Art. 29, 35
+
+A
 
 Gemeinden
 
-V
-
-A
-
-ARW
+TBA
+TBA
 
 Gemeinden
 
-V
+TBA
+TBA
 
-A
-
-ARW
-
-Gemeinden
-
-V
-
-A
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-A
 A
 
 •
+•
+
+A
+A
+A
+
+Gemeinden
+
+A
+
 •
 •
 •
@@ -2916,58 +2994,17 @@ Rechtsgrundlagen
 
 Anhang 2
 
-Zuständige Stellen Klasse
-Geo[Fachstelle Kanton]
-referenz(GeoIG Art. 8 Abs. 1)
-daten
+Zuständige Stellen
+[Fachstelle Kanton]
+(GeoIG Art. 8 Abs. 1)
 
-OEREB
-Kataster
+GeoOEREB Zugangs- Downreferenzberechti- loaddaten
+gung
+dienst
 
 [1] Kanton
 [2] Gemeinde
 [1]
-35-AR Ortsbildschutzzonen (Kantonaler Schutzzonenplan)
-36-AR Häusergruppen und Weiler (kantonaler
-Schutzzonenplan)
-37-AR Naturobjekte kantonal
-
-38-AR Naturobjekte kommunal
-
-bGS 721.1 Art. 80 Abs. 2 lit. b, c, Art. 84, 88
-bGS 721.11 Art. 31, 33
-bGS 721.1 Art. 80 Abs. 1, Art. 85, 88
-
-[2]
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-ARW
-
-IV
-
-42-AR Strassen- und Wegenetz der Gemeinden
-(Strassenverzeichnis)
-
-Gemeinden
-
-bGS 721.11 Art. 32-34
-bGS 731.11 Art. 6, 8 Abs. 3
-bGS 731.111 Art. 6
-bGS 731.11 Art. 7, 8 Abs. 3
-bGS 731.111 Art. 6
-bGS 731.11 Art. 29, 34
-
-44-AR Strassenrechtliche Planungszone (kommunal)
-
-bGS 731.11 Art. 29, 35
-
 45-AR Baulinienplan Kantonsstrassen
 
 bGS 731.11 Art. 32 lit.c, Art. 63 Abs. 1, 3
@@ -2996,180 +3033,16 @@ bGS 741.1 Art. 15
 bGS 742.1 Art. 1, 4 ff.
 bGS 741.1 Art. 15
 
-52-AR Feuerungsanlagenregister kantonal
-
-A
-
-V
-
-A
-
-IV
-
-bGS 721.11 Art. 31, 33-34
-bGS 721.1 Art. 80 Abs. 4 lit. d, Art. 86 Abs. 2, Art. 88
-
-43-AR Strassenrechtliche Planungszone (kantonal)
-
 51-AR Nicht eidgenössisch konzessionierte Seilbahnen und
 Skilifte
-
-A
-
-bGS 721.11 Art. 32-34
-bGS 721.1 Art. 80 Abs. 2 lit. b-e, Art. 86 Abs. 2, Art. 88
-
-ARW
-41-AR Kantonsstrassennetz (Strassenverzeichnis)
-
-A
-
-bGS 721.11 Art. 31, 33-34
-bGS 721.1 Art. 80 Abs. 4 lit. d, Art. 86 Abs. 1, Art. 88
-
-ARW
-40-AR Kulturobjekte kommunal
-
-A
-
-bGS 721.1 Art. 80 Abs. 2 lit. b-e, Art. 86 Abs. 1, Art. 88
-
-ARW
-39-AR Kulturobjekte kantonal
-
-OEREB Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
+52-AR Feuerungsanlagenregister kantonal
+53-AR Feuerungsanlagenregister kommunal
+54-AR Tankkataster
 
 bGS 742.1 Art. 1, 25 ff.
 bGS 763.11
 bGS 814.0 Art. 26 Abs. 1
 bGS 814.01 Art. 17 Abs. 1
-
-Gemeinden
-
-TBA
-TBA
-
-IV
-Gemeinden
-
-TBA
-TBA
-
-Gemeinden
-
-TBA
-
-A
-
-V
-
-V
-
-•
-•
-
-A
-A
-
-IV
-
-A
-
-V
-
-A
-
-IV
-
-TBA
-
-Gemeinden
-
-V
-
-TBA
-
-Gemeinden
-
-V
-
-TBA
-
-IV
-
-TBA
-
-IV
-
-TBA
-
-IV
-
-TBA
-
-IV
-
-AfU
-
-IV
-
-•
-
-•
-
-A
-A
-A
-A
-A
-A
-
-A
-B
-
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-
-kGeoIV
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-Anhang 2
-
-Zuständige Stellen Klasse
-Geo[Fachstelle Kanton]
-referenz(GeoIG Art. 8 Abs. 1)
-daten
-[1] Kanton
-[2] Gemeinde
-[1]
-
-53-AR Feuerungsanlagenregister kommunal
-54-AR Tankkataster
-
 bGS 814.0 Art. 26 Abs. 2
 bGS 814.01 Art. 17 Abs. 1
 bGS 814.0 Art. 76
@@ -3192,54 +3065,79 @@ bGS 211.1 Art. 180
 
 bGS 862.1 Art. 1, 8 ff., 34
 
-AfU
-
-OEREB
-Kataster
-
-OEREB Zugangs- DownKataster: berechti- loadgung
-dienst
-laufende
-Änderung
-en
-
 [2]
+
+TBA
+
+A
+
+TBA
+
 Gemeinden
 
-V
+A
+
+TBA
+
+Gemeinden
+
+A
+
+TBA
+
+A
+
+TBA
+
+A
+
+TBA
+
+A
+
+TBA
+
+A
+
+AfU
 
 B
 
 AfU
 
-IV
+Gemeinden
 
 B
 
 AfU
 
-IV
+B
+
+AfU
 
 A
 
 AAR
 
-IV
-
 B
 
 ARW
 
-IV
-
-A
 A
 
 ARW
 
 Gemeinden
 
-V
+•
+•
+•
+•
+•
+•
+•
+
+A
 
 •
 •
