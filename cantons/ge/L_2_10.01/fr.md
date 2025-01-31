@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/247569/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 10.01: Règlement sur l’occupation des eaux publiques(6) (a) (ROEP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er février 2025
 
 Règlement sur l’occupation
 des eaux publiques
@@ -39,46 +39,38 @@ Autorisations « à bien plaire » dans les eaux publiques
 
 Art. 1
 Conditions
-1
-Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont
+1 Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont
 personnelles et intransmissibles; elles ne sont délivrées que contre paiement d'une redevance annuelle établie
 conformément au tarif adopté par le Conseil d'Etat.(6)
-2
-Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la
+2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la
 voirie et les cours d’eau.
 Art. 2
 Requête
-1
-Les demandes d'autorisation doivent être adressées, en 2 exemplaires, au département du territoire(20) (ciaprès : département), soit pour lui la capitainerie cantonale du service du domaine public lacustre et de la
+1 Les demandes d'autorisation doivent être adressées, en 2 exemplaires, au département du territoire (20) (ciaprès : département), soit pour lui la capitainerie cantonale du service du domaine public lacustre et de la
 capitainerie(21).
-2
-Elles doivent être accompagnées des plans nécessaires.
-3
-Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les
+2 Elles doivent être accompagnées des plans nécessaires.
+3 Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les
 installations diverses, du 14 avril 1988.(6)
 Art. 3
 Compétence
-1
-Les autorisations sont accordées :
+1 Les autorisations sont accordées :
 a) par le Conseil d’Etat pour toutes les installations présentant un caractère de fixité et de durée, telles que
 ports, digues, môles, jetées, enrochements ou débarcadères;
 b) par le département pour tous les autres ouvrages de moindre importance.
-2
-Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas,
+2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas,
 elle est facultative. Le département sollicite, en cas de besoin, le préavis des divers intéressés, soit, cas
 échéant, celui des autres départements, de la commune du lieu de situation, des entreprises assurant un service
 public, des professionnels de la navigation et des Services industriels de Genève.(6)
-Art. 4(18) Cadastre
-Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par les soins d’un spécialiste en mensuration
-au sens de l’article 2 du règlement sur la mensuration officielle et les cadastres des restrictions de droit public
-à la propriété foncière, du sous-sol et 3D, du 24 juin 2015, aux frais du requérant, dès l’achèvement des travaux.
-Une copie du tableau de cadastration est remise au département, afin de permettre le calcul de la redevance.
+Art. 4(23) Cadastre
+Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par les soins d'une ingénieure géomètre
+brevetée ou d'un ingénieur géomètre breveté au sens de l'article 15 de la loi sur la géoinformation, du 21 juin
+2024, aux frais du requérant, dès l’achèvement des travaux. Une copie du tableau de cadastration est remise
+au département, afin de permettre le calcul de la redevance.
 Art. 5(2)
 Redevances
-1
-Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes :
+1 Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes :
 Redevances annuelles
-a) terrasse, abris, garages, par m2 de surface occupée
+a) terrasse, abris, garages, par m 2 de surface occupée
 032 fr.
 Source SILGENEVE PUBLIC, 1
 
@@ -91,8 +83,8 @@ linéaire de développement
 020 fr.
 c) enrochements le long du bord par mètre linéaire de développement,
 à l’exclusion de ceux qui sont destinés à protéger les terrains contre
-l’érosion
 011 fr.
+l’érosion
 d) passerelles et débarcadères :
 1° concessionnaire de transports, débarcadère pour fort tonnage,
 ponton, par objet
@@ -112,31 +104,25 @@ e) slips, glissières, par mètre linéaire
 f)
 palissades, pieux ou grilles séparatives
 064 fr.(22)
-2
-Les pontons, radeaux et autres embarcations nécessaires à des travaux lacustres sont soumis au paiement
+2 Les pontons, radeaux et autres embarcations nécessaires à des travaux lacustres sont soumis au paiement
 des redevances suivantes :
 Redevances annuelles
 a) sur estacade, par mètre linéaire
 255 fr.
 b) au large (pour 3 pontons au maximum)
 636 fr.(22)
-3
-Les activités commerciales ou sportives dans ou en bordure des eaux publiques, telles que les terrasses de
+3 Les activités commerciales ou sportives dans ou en bordure des eaux publiques, telles que les terrasses de
 café et installations analogues, sont soumises au paiement d'une redevance annuelle de 67 francs par m2 de
 surface occupée.(22)
-4
-Pour la prochaine indexation, le niveau de l’indice de base s’élève à 109,0.(22)
-5
-Les installations provisoires et occasionnelles sont soumises au paiement des redevances suivantes :
+4 Pour la prochaine indexation, le niveau de l’indice de base s’élève à 109,0. (22)
+5 Les installations provisoires et occasionnelles sont soumises au paiement des redevances suivantes :
 Redevances fixes
-a) pour une durée de 7 jours maximum, par m2
+a) pour une durée de 7 jours maximum, par m 2
 013 fr.
-b) pour une durée de 8 jours et plus, par m2
+b) pour une durée de 8 jours et plus, par m 2
 057 fr.(22)
-6
-Tout changement d'adresse du bénéficiaire doit être communiqué, dans les 14 jours, au département.(10)
-7
-Les redevances prévues à l'article 20 du règlement fixant le tarif des empiètements sur ou sous le domaine
+6 Tout changement d'adresse du bénéficiaire doit être communiqué, dans les 14 jours, au département.(10)
+7 Les redevances prévues à l'article 20 du règlement fixant le tarif des empiètements sur ou sous le domaine
 public, du 21 décembre 1988, sont prélevées par le département.(10)
 
 Chapitre II
@@ -207,6 +193,7 @@ n.t. : 5/1, 5/2
 20. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 22. n.t. : 5/1, 5/2, 5/3, 5/4, 5/5
+23. n.t. : 4
 
 Date
 d'adoption
@@ -260,6 +247,7 @@ vigueur
 04.09.2018
 27.02.2024
 28.02.2024
+15.01.2025
 
 03.09.2012
 01.01.2013
@@ -273,5 +261,6 @@ vigueur
 04.09.2018
 27.02.2024
 01.01.2024
+01.02.2025
 
 Source SILGENEVE PUBLIC, 3
