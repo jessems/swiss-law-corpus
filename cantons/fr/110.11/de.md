@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.11"
 title: "Verordnung über die Durchführung von statistischen Erhebungen des Kantons"
 lang: "de"
-version: "2020-03-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.11/versions/8162/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.11/versions/8163/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32317"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Durchführung von statistischen Erhebungen des Kantons
 
 (StatEV)
 
-vom 03.03.2020 (Fassung in Kraft getreten am 03.03.2020)
+vom 03.03.2020 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### Art. 2 Erhebungsorgane
 
-<sup>1</sup> Die Erhebungsorgane sind das Amt für Statistik (das Amt) als zentrale Statistikstelle des Kantons und die Verwaltungseinheiten und Institutionen gemäss Anhang 1 für die Erhebungen in ihrem Zuständigkeitsgebiet.
+<sup>1</sup> Die Erhebungsorgane sind das Amt für Statistik und Daten (das Amt) als zentrale Statistikstelle des Kantons und die Verwaltungseinheiten und Institutionen gemäss Anhang 1 für die Erhebungen in ihrem Zuständigkeitsgebiet.
 
 ###### Art. 3 Durchführung
 
@@ -199,7 +199,7 @@ beschliesst:
 
 ###### Art. A1-10 Besondere Bestimmungen
 
-<sup>1</sup> *Verknüpfung der gesammelten Daten:* Die Daten werden vom kantonalen Amt für Statistik gestützt auf einen Vertrag zwischen dem Bund und dem Kanton Freiburg mit dem Gebäude- und Wohnungsregister (GWR) des Bundesamts für Statistik und mit dem kantonalen Einwohnerregister (FriPers) verknüpft.
+<sup>1</sup> *Verknüpfung der gesammelten Daten:* Die Daten werden vom Amt für Statistik und Daten gestützt auf einen Vertrag zwischen dem Bund und dem Kanton Freiburg mit dem Gebäude- und Wohnungsregister (GWR) des Bundesamts für Statistik und mit dem kantonalen Einwohnerregister (FriPers) verknüpft.
 
 <sup>2</sup> *Öffentlich-private Partnerschaft:* Die Erhebung ist die Grundlage eines Referenzinformationssystems für die regionale Immobilienbranche. Ihr Nutzen wird von den öffentlichen und privaten Akteuren, die Mitglieder des Vereins des Wohn- und Immobilienmonitors Freiburg sind, anerkannt. Die Bedingungen und Pflichten dieses nichtgewinnorientierten Vereins werden in der Projektvereinbarung zwischen den Mitgliedern und der HSW-FR aufgeführt. Die Vereinbarung endet am 30.08.2022. Sie kann stillschweigend um vier Jahre verlängert werden.
 
@@ -212,9 +212,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 03.03.2020 | Erlass | Grunderlass | 03.03.2020 | 2020_025 |
+| 07.01.2025 | Art. 2 Abs. 1 | geändert | 01.02.2025 | 2025_003 |
+| 07.01.2025 | Art. A1-10 Abs. 1 | geändert | 01.02.2025 | 2025_003 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.03.2020 | 03.03.2020 | 2020_025 |
+| Art. 2 Abs. 1 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
+| Art. A1-10 Abs. 1 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |

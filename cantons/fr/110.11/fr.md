@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.11"
 title: "Verordnung über die Durchführung von statistischen Erhebungen des Kantons"
 lang: "fr"
-version: "2020-03-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.11/versions/8162/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.11/versions/8163/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32317"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant l'exécution des relevés statistiques cantonaux
 
 (ORStat)
 
-du 03.03.2020 (version entrée en vigueur le 03.03.2020)
+du 03.03.2020 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 ###### Art. 2 Organes responsables des relevés
 
-<sup>1</sup> Les organes responsables des relevés sont le Service de la statistique (ci-après: le Service), en tant qu'organe central de la statistique cantonale, ainsi que, pour les relevés dont elles ont la charge, les unités de l'administration cantonale et les institutions mentionnées dans l'Annexe 1.
+<sup>1</sup> Les organes responsables des relevés sont le Service de la statistique et de la donnée (ci-après: le Service), en tant qu'organe central de la statistique cantonale, ainsi que, pour les relevés dont elles ont la charge, les unités de l'administration cantonale et les institutions mentionnées dans l'Annexe 1.
 
 ###### Art. 3 Exécution
 
@@ -199,7 +199,7 @@ Arrête:
 
 ###### Art. A1-10 Dispositions particulières
 
-<sup>1</sup> *Appariement des données collectées:* Les données sont appariées par le Service cantonal de la statistique avec le Registre des bâtiments et logements (RegBL) de l'Office fédéral de la statistique en vertu d'un contrat entre la Confédération et l'Etat de Fribourg, ainsi qu'avec le registre cantonal des habitants (FriPers).
+<sup>1</sup> *Appariement des données collectées:* Les données sont appariées par le Service de la statistique et de la donnée avec le Registre des bâtiments et logements (RegBL) de l'Office fédéral de la statistique en vertu d'un contrat entre la Confédération et l'Etat de Fribourg, ainsi qu'avec le registre cantonal des habitants (FriPers).
 
 <sup>2</sup> *Partenariat public-privé:* L'enquête s'inscrit dans le système d'information de référence au service de l'immobilier régional. Son utilité est reconnue par des acteurs privés et publics réunis autour de l'Association de l'observatoire du logement et immobilier Fribourg. Les conditions et les obligations de cette Association sans but lucratif sont fixées dans une convention de projet signée entre les membres et la HEG-FR. Son échéance est fixée au 30 août 2022. Elle est renouvelable pour une période de quatre ans par tacite reconduction.
 
@@ -212,9 +212,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 03.03.2020 | Acte | acte de base | 03.03.2020 | 2020_025 |
+| 07.01.2025 | Art. 2 al. 1 | modifié | 01.02.2025 | 2025_003 |
+| 07.01.2025 | Art. A1-10 al. 1 | modifié | 01.02.2025 | 2025_003 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.03.2020 | 03.03.2020 | 2020_025 |
+| Art. 2 al. 1 | modifié | 07.01.2025 | 01.02.2025 | 2025_003 |
+| Art. A1-10 al. 1 | modifié | 07.01.2025 | 01.02.2025 | 2025_003 |
