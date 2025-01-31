@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2024-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2490/show_as_json"
+version: "2025-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Kantonale Ergänzungsleistungsverordnung, KELV)
 
-Vom 27.11.2007 (Stand 01.08.2024)
+Vom 27.11.2007 (Stand 01.02.2025)
 
 Der Regierungsrat,
 
@@ -38,6 +38,12 @@ verordnet:
 <sup>1</sup> Bei Aufenthalt in einem Alters- und Pflegeheim oder in einer Einrichtung für Menschen mit Behinderung werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt. \*
 
 <sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget). \*
+
+# 1a. Leistungen bei ambulanter Leistungserbringung \*
+
+###### Art. 2a \* Begrenzung der Kosten ambulanter Leistungserbringung
+
+<sup>1</sup> Bei ambulanten Leistungserbringungen gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung.
 
 # 2. Krankheits- und Behinderungskosten
 
@@ -248,20 +254,22 @@ verordnet:
 
 ###### Art. A1-1 \* Stationäre Unterbringung in Alters- und Pflegeheimen \*
 
-<sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
+<sup>1</sup> … \*
 
-- a. \* APG
-- a1. \* APGN
-- a2. \* APH Salem
-- a3. \* AH Schwanden, APH Linthal und APH Elm
-- a4. \* Pflegeabteilung Schwanden
-- a5. \* Wohngruppen Schwanden
-- b. \* Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
-- c. KLV (Pflege)
-  -  Stufe 1
-  -  Stufe 2
-  -  ab Stufe 3
-  -  …
+<sup>1a</sup> Die maximalen täglichen EL-Beiträge sind[^9]: \*
+
+| EL-Maxima in Franken | APGS | APG | Salem | APGN |
+|---|---|---|---|---|
+| Pension | 139.00 | 140.42 | 132.00 | 139.00 |
+| Pension Pflegeabteilung Schwanden | 148.00 |  |  |  |
+| Pension Wohngruppe Schwanden / Demenz | 158.00 |  |  |  |
+| Pension Salem Hospiz |  |  | 157.85 |  |
+| Betreuung | 36.00 | 34.66 | 36.80 | 34.30 |
+| Betreuung Salem Hospiz |  |  | 64.80 |  |
+| Pflege |  |  |  |  |
+| Pflegestufe 1 | 3.54 | 2.84 | 1.85 | 3.58 |
+| Pflegestufe 2 | 18.95 | 16.93 | 14.05 | 19.07 |
+| ab Pflegestufe 3 | 23.00 | 23.00 | 23.00 | 23.00 |
 
 <sup>2</sup> Dabei gilt:
 
@@ -269,18 +277,7 @@ verordnet:
 - 2. \* Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
 - 3. \* Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
 
-###### Art. A1-1a \* Stationäre Unterbringung im Hospiz \*
-
-<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem für die Zeit vom 1. August bis Ende 2024 betragen: \*
-
-- a. \* Pension
-- b. \* Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
-- c. KLV (Pflege)
-  -  Stufe 1
-  -  Stufe 2
-  -  ab Stufe 3
-
-<sup>2</sup> Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2 Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). \*
+###### Art. A1-1a \* … \*
 
 ###### Art. A1-2 \* Betreuung von Kindern und Jugendlichen
 
@@ -301,6 +298,14 @@ verordnet:
 - b. ab dem 12. Altersjahr
 
 <sup>4</sup> Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege werden pauschal 30 Tage vergütet.
+
+###### Art. A1-3 \* Ambulante Leistungserbringung
+
+<sup>1</sup> Die EL-Beiträge pro Stunde entsprechen den jeweiligen Restkosten, maximal jedoch:
+
+- a. Pflegeleistungen
+- b. hauswirtschaftliche Leistungen
+- c. Betreuungsleistungen
 
 # A2. … \*
 
@@ -480,6 +485,12 @@ SBE X/6 414
 | 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1 | geändert | SBE 2024 16 |
 | 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, a. | geändert | SBE 2024 16 |
 | 04.07.2024 | 01.08.2024 | Art. A1-1a Abs. 1, b. | geändert | SBE 2024 16 |
+| 07.01.2025 | 01.02.2025 | Titel 1a. | eingefügt | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. 2a | eingefügt | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-1 Abs. 1a | eingefügt | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-1a | aufgehoben | SBE 2025 1 |
+| 07.01.2025 | 01.02.2025 | Art. A1-3 | eingefügt | SBE 2025 1 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -509,6 +520,8 @@ SBE X/6 414
 | Art. 2 Abs. 1, b. | 23.10.2012 | 01.01.2013 | aufgehoben | SBE XII/5 |
 | Art. 2 Abs. 2 | 29.10.2013 | 01.01.2014 | eingefügt | SBE 2013 39 |
 | Art. 2 Abs. 2 | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Titel 1a. | 07.01.2025 | 01.02.2025 | eingefügt | SBE 2025 1 |
+| Art. 2a | 07.01.2025 | 01.02.2025 | eingefügt | SBE 2025 1 |
 | Art. 4 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | SBE XI/8 523 |
 | Art. 5 | 03.01.2023 | 01.01.2023 | Sachüberschrift geänd. | SBE 2023 02 |
 | Art. 5 Abs. 1 | 15.11.2011 | 01.01.2012 | geändert | SBE XII/3 207 |
@@ -600,6 +613,7 @@ SBE X/6 414
 | Art. A1-1 | 23.10.2012 | 01.01.2013 | totalrevidiert | SBE XII/5 |
 | Art. A1-1 | 01.12.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 58 |
 | Art. A1-1 | 03.01.2023 | 01.01.2023 | Sachüberschrift geänd. | SBE 2023 02 |
+| Art. A1-1 Abs. 1 | 07.01.2025 | 01.02.2025 | aufgehoben | SBE 2025 1 |
 | Art. A1-1 Abs. 1, a. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 Abs. 1, a. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
 | Art. A1-1 Abs. 1, a. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
@@ -621,6 +635,7 @@ SBE X/6 414
 | Art. A1-1 Abs. 1, c., 3. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
 | Art. A1-1 Abs. 1, c., 3. | 03.01.2023 | 01.01.2023 | geändert | SBE 2023 02 |
 | Art. A1-1 Abs. 1, c., 4. | 01.10.2019 | 01.01.2020 | aufgehoben | SBE 2019 30 |
+| Art. A1-1 Abs. 1a | 07.01.2025 | 01.02.2025 | eingefügt | SBE 2025 1 |
 | Art. A1-1 Abs. 2, 1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 Abs. 2, 1. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1 Abs. 2, 2. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
@@ -628,6 +643,7 @@ SBE X/6 414
 | Art. A1-1 Abs. 2, 3. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1a | 02.07.2020 | 01.08.2020 | eingefügt | SBE 2020 24 |
 | Art. A1-1a | 03.01.2023 | 01.01.2023 | Sachüberschrift geänd. | SBE 2023 02 |
+| Art. A1-1a | 07.01.2025 | 01.02.2025 | aufgehoben | SBE 2025 1 |
 | Art. A1-1a Abs. 1 | 04.07.2024 | 01.08.2024 | geändert | SBE 2024 16 |
 | Art. A1-1a Abs. 1, a. | 04.07.2024 | 01.08.2024 | geändert | SBE 2024 16 |
 | Art. A1-1a Abs. 1, b. | 04.07.2024 | 01.08.2024 | geändert | SBE 2024 16 |
@@ -639,6 +655,7 @@ SBE X/6 414
 | Art. A1-1a Abs. 1, c., 3. | 03.01.2023 | 01.01.2023 | geändert | SBE 2023 02 |
 | Art. A1-1a Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
+| Art. A1-3 | 07.01.2025 | 01.02.2025 | eingefügt | SBE 2025 1 |
 | Titel A2. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Titel A2. | 03.01.2023 | 01.01.2023 | aufgehoben | SBE 2023 02 |
 | Art. A2-1 | 03.01.2023 | 01.01.2023 | aufgehoben | SBE 2023 02 |
@@ -662,3 +679,4 @@ SBE X/6 414
 [^6]: GS VIII A/1/6
 [^7]: SR 831.232.51
 [^8]: SR 831.135.1
+[^9]: Es werden folgende Abkürzungen verwendet: Für die Alters- und Pflegeheime Glarus Süd: APGS, für die Alters- und Pflegeheime Glarus: APG und für die Alters- und Pflegeheime Glarus Nord: APGN.
