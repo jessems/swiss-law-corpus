@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Verordnung des EDI vom 5. September 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV)"
 short: "TSchAV"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2008-609-20180301-de-xml-7.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2008-609-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,19 +14,19 @@ format: "akn"
 
 Verordnung des EDI<br>über Ausbildungen in der Tierhaltung und<br>im Umgang mit Tieren
 
-(Tierschutz-Ausbildungsverordnung, TSchAV)**[^1]**
+(Tierschutz-Ausbildungsverordnung, TSchAV)[^1]
 
-vom 5. September 2008 (Stand am 1. März 2018)
+vom 5. September 2008 (Stand am 1. Februar 2025)
 
 Das Eidgenössische Departement des Innern (EDI)[^2],
 
-gestützt auf die Artikel 190 Absätze 3 und 4, 197 Absatz 3, 198 Absatz 3, <br>202 Absatz 2 und 203 Absatz 1 der Tierschutzverordnung vom 23. April 2008[^3] <br>(TSchV),
+gestützt auf die Artikel 76 Absatz 3, 190 Absatz 3, 197 Absatz 3, 198 Absatz 3, 198*c* Absatz 2 und 202 Absatz 2 der Tierschutzverordnung vom 23. April 2008[^3] (TSchV),[^4]
 
 verordnet:
 
 # 1. Kapitel: Gegenstand und Geltungsbereich
 
-###### Art. 1[^4]
+###### Art. 1[^5]
 
 <sup>1</sup>
 
@@ -64,25 +64,25 @@ Sie enthält die Prüfungsvorschriften für die Ausbildung von:
 - a. Personen nach Absatz 1;
 - b. Personen, die eine kantonale Bewilligung für die Verwendung von Geräten zu therapeutischen Zwecken im Umgang mit Hunden nach Artikel 76 Absatz 3 TSchV erwerben wollen.
 
-<sup>6</sup> Sie gilt nicht für die Ausbildung mit Sachkundenachweis für den Umgang mit Fischen und Panzerkrebsen nach Artikel 5*a* der Verordnung vom 24. November 1993[^5] zum Bundesgesetz über die Fischerei.
+<sup>6</sup> Sie gilt nicht für die Ausbildung mit Sachkundenachweis für den Umgang mit Fischen und Panzerkrebsen nach Artikel 5*a* der Verordnung vom 24. November 1993[^6] zum Bundesgesetz über die Fischerei.
 
 # 2. Kapitel: Fachspezifische berufsunabhängige Ausbildung
 
-## 1. Abschnitt: Betreuung, Pflege, Zucht und Haltung von Tieren[^6]
+## 1. Abschnitt: Betreuung, Pflege, Zucht und Haltung von Tieren[^7]
 
-###### Art. 2[^7] Lernziele
+###### Art. 2[^8] Lernziele
 
-<sup>1</sup> Das Ziel der Ausbildung nach Artikel 31 Absatz 5, 85 Absatz 2, 97 Absatz 2, 102 Absatz 2 oder 103 Buchstabe e TSchV muss sein, dass die Tierhalterin oder der Tierhalter beziehungsweise die für die Tierbetreuung verantwortliche Person schonend und fachgerecht mit den Tieren umgeht, sie tiergerecht hält, gesund erhält, verantwortungsbewusst züchtet und gesunde Jungtiere heranzieht.
+<sup>1</sup> Das Ziel der Ausbildung nach Artikel 31 Absatz 5, 85 Absatz 2, 97 Absatz 2, 102 Absatz 2 oder 4 oder 103 Buchstabe e TSchV muss sein, dass die Tierhalterin oder der Tierhalter beziehungsweise die für die Tierbetreuung verantwortliche Person schonend und fachgerecht mit den Tieren umgeht, sie tiergerecht hält, gesund erhält, verantwortungsbewusst züchtet und gesunde Jungtiere heranzieht.[^9]
 
 <sup>2</sup> Das Ziel der Ausbildung nach Artikel 102 Absatz 5 TSchV muss sein, dass die Person, welche die Klauenpflege für Rinder oder die Hufpflege für Equiden durchführt, schonend und fachgerecht mit den Tieren umzugehen weiss.
 
-###### Art. 3 Form und Umfang
+###### Art. 3[^10] Form und Umfang
 
-<sup>1</sup> Die Ausbildung umfasst einen theoretischen und einen praktischen Teil sowie ein Praktikum auf einem Betrieb nach Artikel 206 TSchV.
+<sup>1</sup> Die Ausbildung umfasst einen theoretischen und einen praktischen Teil sowie ein Praktikum in einem oder mehreren Betrieben nach Artikel 198*c* TSchV.
 
-<sup>2</sup> Der theoretische und der praktische Teil umfassen zusammen mindestens 40 Stunden, davon der theoretische Teil mindestens 20 und der praktische Teil min-destens 10 Stunden. Das Praktikum umfasst mindestens drei Monate.
+<sup>2</sup> Der theoretische und der praktische Teil umfassen zusammen mindestens 40 Stunden, davon der theoretische Teil mindestens 20 und der praktische Teil mindestens 10 Stunden.
 
-<sup>3</sup> In der Ausbildung von Personen, die gewerbsmässig Heimtiere oder Nutzhunde züchten, müssen mindestens 10 Stunden des theoretischen Teils für die Bereiche nach Artikel 4 Absatz 2 Buchstaben d–g eingesetzt werden.[^8]
+<sup>3</sup> Das Praktikum umfasst mindestens 360 Stunden. Davon können höchstens 80 Stunden in Kleingruppen absolviert werden.
 
 ###### Art. 4 Inhalt des theoretischen Teils
 
@@ -99,7 +99,7 @@ Der theoretische Teil vermittelt Grundkenntnisse über die betreuten Tiere in fo
 
 <sup>2</sup>
 
-Für die Ausbildung nach Artikel 31 Absatz 5, 85 Absatz 2, 97 Absatz 2, 102 Absatz 2 oder 103 Buchstabe e TSchV vermittelt der theoretische Teil vertiefte Kenntnisse über die betreuten Tiere in folgenden Bereichen:[^9]
+Für die Ausbildung nach Artikel 31 Absatz 5, 85 Absatz 2, 97 Absatz 2, 102 Absatz 2 oder 4 oder 103 Buchstabe e TSchV vermittelt der theoretische Teil vertiefte Kenntnisse über die betreuten Tiere in folgenden Bereichen:[^11]
 
 - a. Tierbetreuung sowie Pflege von kranken und verletzten Tieren;
 - b. Fütterung, insbesondere Futterzusammensetzung, physiologischer Futterbedarf und Beschäftigung im Zusammenhang mit der Futteraufnahme;
@@ -117,15 +117,37 @@ Für die Ausbildung nach Artikel 102 Absatz 5 TSchV vermittelt der theoretische 
 - b. fachgerechter Umgang mit den Tieren;
 - c. Haltungsbedingungen, die ein arttypisches Verhalten ermöglichen;
 - d. fachgerechte und schonende Durchführung der Dienstleistungen;
-- e. Reinigung und Desinfektion von Räumen, Gehegen und Gerätschaften.[^10]
+- e. Reinigung und Desinfektion von Räumen, Gehegen und Gerätschaften.[^12]
 
-###### Art. 5[^11] Inhalt des praktischen Teils
+<sup>4</sup> In der Ausbildung von Personen, die gewerbsmässig Heimtiere oder Nutzhunde züchten, müssen mindestens 10 Stunden des theoretischen Teils für die Bereiche nach Absatz 2 Buchstaben d–g eingesetzt werden.[^13]
 
-<sup>1</sup> Der praktische Teil der Ausbildung nach Artikel 31 Absatz 5, 85 Absatz 2, 97 Absatz 2, 102 Absatz 2 oder 103 Buchstabe e TSchV muss Übungen betreffend Umgang mit Tieren, Pflege, Verhaltensbeobachtungen, Einrichten von Gehegen und Hygiene beinhalten.[^12]
+###### Art. 4a[^14] Inhalt des praktischen Teils
+
+<sup>1</sup> Der praktische Teil der Ausbildung nach Artikel 31 Absatz 5, 85 Absatz 2, 97 Absatz 2, 102 Absatz 2 oder 4 oder 103 Buchstabe e TSchV muss Übungen betreffend Umgang mit Tieren, Pflege, Verhaltensbeobachtungen, Einrichten von Gehegen und Hygiene beinhalten.
 
 <sup>2</sup> Der praktische Teil der Ausbildung nach Artikel 102 Absatz 5 TSchV muss Übungen betreffend Umgang mit Tieren, Pflege, Hygiene sowie Ausübung der mit der Dienstleistung verbundenen Handgriffe am Tier beinhalten.
 
-## 1a. Abschnitt:[^13] Detailhandelsfachleute im Zoofachhandel
+###### Art. 5[^15] Praktikum
+
+<sup>1</sup>
+
+Für die Ausbildung nach Artikel 31 Absatz 5 TSchV und für die Ausbildung nach Artikel 85 Absatz 2 TSchV zur gewerbsmässigen Haltung von Wachteln der Art *Coturnix**japonica* können höchstens 240 Stunden an das Praktikum angerechnet werden, wenn:
+
+- a. die Tierhalterin oder der Tierhalter nachweist, dass sie oder er Tiere der entsprechenden Art bereits seit mindestens drei Jahren gehalten hat; und
+- b. die zuständige kantonale Vollzugsbehörde bei Kontrollen keine wesentlichen Mängel festgestellt hat.
+
+<sup>2</sup> Für die Ausbildung nach Artikel 102 Absatz 2 TSchV müssen mindestens 240 Stunden des Praktikums in einem Tierheim mit einer Bewilligung nach Artikel 101 Buchstabe a TSchV absolviert werden. Höchstens 80 Stunden können in einer Kleintierpraxis absolviert werden.
+
+<sup>3</sup>
+
+Für die Ausbildung nach Artikel 102 Absatz 4 TSchV können höchstens 240 Stunden an das Praktikum angerechnet werden, wenn:
+
+- a. die Tierhalterin oder der Tierhalter nachweist, dass sie oder er seit mindestens drei Jahren Mitglied eines Zuchtverbandes der entsprechenden Tierart ist und in dieser Zeit mindestens fünf Würfe gezüchtet hat; und
+- b. die zuständige kantonale Vollzugsbehörde bei Kontrollen keine wesentlichen Mängel festgestellt hat.
+
+<sup>4</sup> Für die Ausbildung nach Artikel 102 Absatz 5 TSchV kann die Ausbildungsorganisation für das Praktikum eine Anzahl Tiere festlegen, an denen die Huf- oder Klauenpflege durchgeführt werden muss. Deren Behandlung muss zusammen mit der Dokumentation mindestens einer Dauer von 360 Stunden entsprechen. 120 Stunden praktische Tätigkeit dürfen selbstständig durchgeführt werden. Alle Behandlungen sind zu dokumentieren.
+
+## 1a. Abschnitt:[^16] Detailhandelsfachleute im Zoofachhandel
 
 ###### Art. 5a Lernziele
 
@@ -133,7 +155,7 @@ Das Ziel der Ausbildung nach Artikel 103 Buchstabe b TSchV muss sein, dass Detai
 
 ###### Art. 5b Form und Umfang
 
-<sup>1</sup> Die Ausbildung besteht aus einem theoretischen Teil und einem Praktikum auf einem oder mehreren Betrieben nach Artikel 206 TSchV. Das Praktikum erfolgt tiergruppenspezifisch mit mindestens vier Tiergruppen nach Artikel 5*d* Absatz 1.
+<sup>1</sup> Die Ausbildung besteht aus einem theoretischen Teil und einem Praktikum in einem oder mehreren Betrieben nach Artikel 198*c* TSchV. Das Praktikum erfolgt tiergruppenspezifisch mit mindestens vier Tiergruppen nach Artikel 5*d* Absatz 1.[^17]
 
 <sup>2</sup> Der theoretische Teil umfasst mindestens 90 Stunden und das Praktikum mindestens 40 Arbeitstage, davon mindestens je zehn Arbeitstage bei vier verschiedenen Tiergruppen nach Artikel 5*d*.
 
@@ -189,8 +211,9 @@ Das Ziel der Ausbildung nach Artikel 150 TSchV muss sein, dass das Tiertransport
 Der praktische Teil erfolgt tiergruppenspezifisch durch Begleitung einer erfahrenen Tiertransporteurin oder eines erfahrenen Tiertransporteurs und umfasst:
 
 - a. für Geflügeltransportpersonal mindestens zwei Arbeitstage, die für Geflügel aufzuwenden sind;
+- a<sup>bis</sup>.[^18] für Equidentransportpersonal mindestens zwei Arbeitstage, die für Equiden aufzuwenden sind;
 - b. für Tiertransportpersonal für Heimtiere, Versuchstiere oder Wildtiere mindestens zwei Arbeitstage, die für regelmässig transportierte Tierarten dieser Tiergruppen aufzuwenden sind;
-- c. in allen übrigen Fällen mindestens fünf Arbeitstage, wovon mindestens ein Tag für jede Tiergruppe nach Artikel 9 Absatz 1 Buchstaben a–d aufzuwenden ist.[^14]
+- c. in allen übrigen Fällen mindestens fünf Arbeitstage, wovon mindestens ein Tag für jede Tiergruppe nach Artikel 9 Absatz 1 Buchstaben a–d aufzuwenden ist.[^19]
 
 ###### Art. 8 Inhalt des theoretischen Teils
 
@@ -224,21 +247,22 @@ Der praktische Teil wird tiergruppenspezifisch nach folgenden Tiergruppen vermit
 - c. Schweine;
 - d. kleine Wiederkäuer;
 - e. Geflügel;
-- f.[^15] Heimtiere, insbesondere Hunde und Katzen;
-- g.[^16] Versuchstiere; und
-- h.[^17] Wildtiere.
+- f.[^20] Heimtiere, insbesondere Hunde und Katzen;
+- g.[^21] Versuchstiere;
+- h.[^22] Wildtiere; und
+- i.[^23] Equiden.
 
 <sup>2</sup> Er muss Übungen betreffend Umgang mit Tieren wie Ein- und Ausladen, Treiben, Fahren und Betreuen von Tieren beinhalten.
 
-## 3. Abschnitt: Personal der Schlachtbetriebe[^18]
+## 3. Abschnitt: Personal der Schlachtbetriebe[^24]
 
-###### Art. 10[^19] Lernziele
+###### Art. 10[^25] Lernziele
 
 Das Ziel der Ausbildung nach Artikel 177 Absatz 2 TSchV muss sein, dass das Personal der Schlachtbetriebe schonend mit Tieren umgeht und sie korrekt betäubt und entblutet.
 
-###### Art. 11[^20] Form undUmfang
+###### Art. 11[^26] Form undUmfang
 
-<sup>1</sup> Die Ausbildung umfasst einen theoretischen und einen praktischen Teil. Der praktische Teil wird unter Anweisung während der Arbeit in einem oder mehreren Schlachtbetrieben[^21] absolviert. Er erfolgt aufgabenspezifisch mit mindestens einer Tiergruppe nach Artikel 9 Absatz 1. Personen, die Tätigkeiten mit mehr als einer Tiergruppe durchführen, müssen mit mindestens zwei Tiergruppen nach Artikel 9 Absatz 1 praktisch ausgebildet werden.
+<sup>1</sup> Die Ausbildung umfasst einen theoretischen und einen praktischen Teil. Der praktische Teil wird unter Anweisung während der Arbeit in einem oder mehreren Schlachtbetrieben[^27] absolviert. Er erfolgt aufgabenspezifisch mit mindestens einer Tiergruppe nach Artikel 9 Absatz 1. Personen, die Tätigkeiten mit mehr als einer Tiergruppe durchführen, müssen mit mindestens zwei Tiergruppen nach Artikel 9 Absatz 1 praktisch ausgebildet werden.
 
 <sup>2</sup> Personen in leitender Funktion sowie Tierschutzbeauftragte nach Artikel 177*a* Absatz 3 TSchV müssen sich in beiden Aufgabenbereichen nach Artikel 177 Absatz 2 Buchstaben a und b TSchV ausbilden lassen.
 
@@ -283,9 +307,9 @@ Der praktische Teil beinhaltet:
 
 ###### Art. 14 Lernziele
 
-<sup>1</sup> Das Ziel der Ausbildung nach Artikel 203 TSchV muss sein, dass Ausbilderinnen und Ausbilder von Tierhalterinnen und Tierhaltern über vertiefte Kenntnisse der artspezifischen Bedürfnisse der Tiere und ihrer tiergerechten Haltung verfügen.
+<sup>1</sup> Das Ziel der Ausbildung nach Artikel 203*a* TSchV muss sein, dass Ausbilderinnen und Ausbilder von Tierhalterinnen und Tierhaltern über vertiefte Kenntnisse der artspezifischen Bedürfnisse der Tiere und ihrer tiergerechten Haltung verfügen.[^28]
 
-<sup>2</sup> …[^22]
+<sup>2</sup> …[^29]
 
 <sup>3</sup> Nach Absolvieren der Ausbildung müssen Ausbilderinnen und Ausbilder ihre Kenntnisse verständlich und nachvollziehbar weitergeben können.
 
@@ -310,7 +334,7 @@ Der theoretische Teil vermittelt Grundkenntnisse in den folgenden Bereichen:
 
 Der praktische Teil vermittelt praktische Fähigkeiten in den Bereichen nach Artikel 16.
 
-## 5. Abschnitt: Leiterinnen und Leiter von Versuchstierhaltungen[^23]
+## 5. Abschnitt: Leiterinnen und Leiter von Versuchstierhaltungen[^30]
 
 ###### Art. 18 Lernziele
 
@@ -330,7 +354,7 @@ Die Ausbildung umfasst insgesamt mindestens 40 Stunden, davon der theoretische T
 
 Der praktische Teil vermittelt die Inhalte nach Artikel 25 Buchstaben a–f sowie die praktische Umsetzung der Vorgaben in einer bestehenden Versuchstierhaltung.
 
-## 6. Abschnitt: Versuchsdurchführende Personen[^24]
+## 6. Abschnitt: Versuchsdurchführende Personen[^31]
 
 ###### Art. 22 Lernziele
 
@@ -392,13 +416,13 @@ Der praktische Teil muss Übungen beinhalten betreffend:
 - f. hygienisches Arbeiten;
 - g. Erkennen der verschiedenen Stadien einer allgemeinen Anästhesie und deren Überwachung sowie Verabreichen von Analgetika und Überprüfung der Analgesie.
 
-## 7. Abschnitt: Tierschutzbeauftragte sowie Versuchsleiterinnen und Versuchsleiter[^25]
+## 7. Abschnitt: Tierschutzbeauftragte sowie Versuchsleiterinnen und Versuchsleiter[^32]
 
-###### Art. 26[^26] Lernziele
+###### Art. 26[^33] Lernziele
 
 Das Ziel der Ausbildung nach Artikel 129*b* Absatz 1 oder 132 Absatz 1 TSchV muss sein, dass die Tierschutzbeauftragten sowie die Versuchsleiterinnen und Versuchsleiter die Tierversuche fachgerecht und methodisch korrekt planen und leiten sowie das 3R-Prinzip anwenden.
 
-###### Art. 27[^27] Form und Umfang
+###### Art. 27[^34] Form und Umfang
 
 Die Ausbildung besteht aus einem theoretischen und einem versuchszielorientierten Teil von je mindestens 20 Stunden Dauer.
 
@@ -423,9 +447,9 @@ Der theoretische Teil vertieft die Lerninhalte nach Artikel 24 und vermittelt Ke
 
 Der versuchszielorientierte Teil vermittelt in geeigneter Form die methoden- und die tierartspezifischen Kenntnisse, die erforderlich sind, damit eine fachgerechte Durchführung der vorgesehenen Tierversuche gewährleistet ist.
 
-# 3. Kapitel: Ausbildung mit Sachkundenachweis[^28]
+# 3. Kapitel: Ausbildung mit Sachkundenachweis[^35]
 
-## 1. Abschnitt: Haltung und Betreuung von Haustieren sowie private Haltung und Betreuung von Wildtieren[^29]
+## 1. Abschnitt: Haltung und Betreuung von Haustieren sowie private Haltung und Betreuung von Wildtieren[^36]
 
 ###### Art. 30 Lernziel
 
@@ -441,11 +465,11 @@ Die Ausbildung vermittelt Grundkenntnisse oder praktische Fähigkeiten in den Be
 
 ## 2. Abschnitt: …
 
-###### Art. 33–35[^30]
+###### Art. 33–35[^37]
 
 ## 3. Abschnitt: Umgang mit Fischen und Panzerkrebsen
 
-###### Art. 36[^31] Lernziele
+###### Art. 36[^38] Lernziele
 
 Das Ziel der Ausbildung nach Artikel 97 Absatz 3 TSchV muss sein, dass die ausgebildeten Personen wissen, wie man schonend mit Fischen und Panzerkrebsen umgeht und deren unnötige Belastung vermeidet.
 
@@ -461,15 +485,15 @@ Die Ausbildung vermittelt:
 - b. vertiefte Kenntnisse über Haltungsanforderungen, insbesondere bei hoher Besatzdichte, und über die Belastung durch Markierungsmethoden;
 - c. die Fähigkeit zur schonenden Durchführung von Fang, Markierung, Hälterung und Tötung.
 
-## 4. Abschnitt: Betreuung von Tieren an Handelsveranstaltungen und in der Werbung[^32]
+## 4. Abschnitt: Betreuung von Tieren an Handelsveranstaltungen und in der Werbung[^39]
 
-###### Art. 39[^33] Lernziel
+###### Art. 39[^40] Lernziel
 
 Das Ziel der Ausbildung nach Artikel 103 Buchstabe d TSchV muss sein, dass die an Handelsveranstaltungen oder in der Werbung für die Betreuung eines Tieres verantwortliche Person weiss, wie man schonend mit ihm umgeht.
 
-###### Art. 40 Form und Umfang
+###### Art. 40[^41] Form und Umfang
 
-Die Ausbildung erfolgt in Form eines Kurses von mindestens drei Stunden Dauer oder eines Praktikums während mindestens drei Anlässen auf einem Betrieb nach Artikel 206 TSchV unter der Leitung einer Person mit entsprechendem Sachkundenachweis.
+Die Ausbildung erfolgt in Form eines Kurses von mindestens drei Stunden Dauer oder eines Praktikums während mindestens drei Anlässen in einem oder mehreren Betrieben nach Artikel 198*c* TSchV unter der Leitung einer Person mit entsprechendem Sachkundenachweis.
 
 ###### Art. 41 Inhalt der Ausbildung
 
@@ -491,11 +515,11 @@ Die Ausbildung erfolgt in Form eines Theoriekurses von mindestens drei Stunden D
 
 <sup>2</sup> Das praktische Üben auf dem eigenen Betrieb muss Übungen betreffend Vorbereitung des Tieres auf den Eingriff, korrektes Dosieren und Verabreichen von Tierarzneimitteln sowie die korrekte Vornahme des Eingriffs und die Überwachung des Tieres beinhalten.
 
-# 4. Kapitel:[^34] Ausbildung für die Verwendung von Geräten zu therapeutischen Zwecken im Umgang mit Hunden
+# 4. Kapitel:[^42] Ausbildung für die Verwendung von Geräten zu therapeutischen Zwecken im Umgang mit Hunden
 
 ###### Art. 44a Lernziel
 
-Das Ziel der Ausbildung[^35] nach Artikel 76 Absatz 3 TSchV muss sein, dass Personen, die Geräte zu therapeutischen Zwecken im Umgang mit Hunden einsetzen:
+Das Ziel der Ausbildung[^43] nach Artikel 76 Absatz 3 TSchV muss sein, dass Personen, die Geräte zu therapeutischen Zwecken im Umgang mit Hunden einsetzen:
 
 - a. wissen, wann eine Therapie mit solchen Geräten angebracht ist; und
 - b. diese Geräte korrekt, schonend und mit der nötigen Zurückhaltung anwenden können.
@@ -531,11 +555,11 @@ Das Praktikum muss Übungen beinhalten betreffend:
 - c. Methodik bei der Therapie von Hunden;
 - d. Auswahl und Durchführung von erfolgversprechenden Therapiemassnahmen.
 
-###### Art. 45–48[^36]
+###### Art. 45–48[^44]
 
-# 5. Kapitel: Weiterbildung[^37]
+# 5. Kapitel: Weiterbildung[^45]
 
-###### Art. 49 Zweck der Weiterbildung[^38]
+###### Art. 49 Zweck der Weiterbildung[^46]
 
 Zweck der Weiterbildung ist es, Fachkenntnisse und praktische Fähigkeiten auf den neuesten Stand des Wissens zu bringen.
 
@@ -547,13 +571,19 @@ Die Weiterbildung kann erfolgen:
 - b. in Form eines Praktikums;
 - c. durch die Teilnahme an Kongressen oder Workshops.
 
-# 6. Kapitel: Verfahren[^39]
+# 6. Kapitel: Verfahren[^47]
 
-## 1. Abschnitt: Grundsätze bei der Durchführung von Ausbildungen[^40]
+## 1. Abschnitt: Grundsätze bei der Durchführung von Ausbildungen[^48]
 
-###### Art. 51[^41] Kursunterlagen
+###### Art. 51[^49] Kursunterlagen
 
 Wer Ausbildungen durchführt, muss den Teilnehmerinnen und Teilnehmern schriftliche Unterlagen zum Lernstoff abgeben.
+
+###### Art. 51a[^50] Online-Unterricht
+
+<sup>1</sup> Der theoretische Ausbildungsteil kann vollständig über eine Lernplattform durchgeführt werden, wenn die Teilnehmerinnen und Teilnehmer eindeutig identifiziert werden können.
+
+<sup>2</sup> Die Durchführung mit anderen elektronischen Mitteln, namentlich per Videokonferenz, darf höchstens einen Viertel des theoretischen Ausbildungsteils umfassen.
 
 ###### Art. 52 Ausbildungskontrolle
 
@@ -563,9 +593,9 @@ Nach dem theoretischen Ausbildungsteil wird der Lernerfolg ausgewertet und dokum
 
 Das praktische Üben im Rahmen einer Ausbildung erfolgt unter Aufsicht anhand der täglich anfallenden Arbeit in einer Tierhaltung. Nur zu Übungszwecken dürfen keine Eingriffe an Tieren vorgenommen werden, ausser wenn ein Eingriff nach Artikel 141 TSchV als Tierversuch bewilligt worden ist.
 
-## 2. Abschnitt: Nachweis von Aus- und Weiterbildungen[^42]
+## 2. Abschnitt: Nachweis von Aus- und Weiterbildungen[^51]
 
-###### Art. 54[^43] Nachweis einer Ausbildung oder eines Kurses
+###### Art. 54[^52] Nachweis einer Ausbildung oder eines Kurses
 
 Die Bestätigung zum Nachweis einer Ausbildung nach Artikel 197 TSchV oder eines Kurses nach Artikel 198 Absatz 2 TSchV muss mindestens folgende Angaben enthalten:
 
@@ -576,7 +606,7 @@ Die Bestätigung zum Nachweis einer Ausbildung nach Artikel 197 TSchV oder eines
 
 ###### Art. 55 Nachweis eines Praktikums
 
-Die Bestätigung zum Nachweis eines Praktikums nach Artikel 198 Absatz 2 TSchV muss mindestens folgende Angaben enthalten:[^44]
+Die Bestätigung zum Nachweis eines Praktikums nach Artikel 198 Absatz 2 TSchV muss mindestens folgende Angaben enthalten:[^53]
 
 - a. Name, Adresse, Ausbildung und praktische Erfahrung der für die Betreuung der Praktikantin oder des Praktikanten verantwortlichen Person;
 - b. Angaben zum Tierbestand und zur Nutzungsform der Tierhaltung;
@@ -600,19 +630,15 @@ Die Bestätigung über die Teilnahme an einer Weiterbildung muss mindestens die 
 - b. Bezeichnung und Dauer der Weiterbildung mit Durchführungsort und ‑datum;
 - c. Name der Teilnehmerin oder des Teilnehmers.
 
-# 7. Kapitel: Prüfungsvorschriften[^45]
+# 7. Kapitel: Prüfungsvorschriften[^54]
 
 ## 1. Abschnitt: Prüfungsorganisation
 
-###### Art. 58 Durchführung der Prüfung
+###### Art. 58[^55] Durchführung der Prüfung
 
-<sup>1</sup> Die Anbieterinnen und Anbieter der fachspezifischen berufsunabhängigen Ausbildungen führen die Prüfungen zum Abschluss dieser Ausbildungen durch.[^46]
+<sup>1</sup> Die Ausbildungsorganisationen nach Artikel 198*a* TSchV führen die Prüfungen zum Abschluss der fachspezifischen berufsunabhängigen Ausbildungen durch.
 
-<sup>2</sup> Die Ausbildungsstätten nach Artikel 205 TSchV führen die Prüfung zum Abschluss der Ausbildung von Ausbilderinnen und Ausbildern von Tierhalterinnen und Tierhaltern durch.
-
-<sup>3</sup> Die Kantone führen die Prüfungen nach Artikel 76 Absatz 3 TSchV zur Erlangung der Bewilligung zum Verwenden von Geräten zu therapeutischen Zwecken im Umgang mit Hunden durch.[^47]
-
-<sup>4</sup> …[^48]
+<sup>2</sup> Die Kantone oder die von ihnen beauftragte Organisation führen die Prüfungen nach Artikel 76 Absatz 3 TSchV zur Erlangung der Bewilligung zum Verwenden von Geräten zu therapeutischen Zwecken im Umgang mit Hunden durch.
 
 ###### Art. 59 Prüfungsaufsicht
 
@@ -620,11 +646,13 @@ Die Bestätigung über die Teilnahme an einer Weiterbildung muss mindestens die 
 
 <sup>2</sup> Die Prüfungsaufsicht setzt sich aus mindestens drei Mitgliedern zusammen, die die Anforderungen an die Prüfungsexpertinnen und Prüfungsexperten nach Artikel 60 erfüllen.
 
+<sup>3</sup> Die Prüfungsaufsicht ist für die korrekte Durchführung der Prüfung gemäss Prüfungsreglement verantwortlich.[^56]
+
 ###### Art. 60 Prüfungsexpertinnen und Prüfungsexperten
 
 <sup>1</sup> Die Organisatorinnen und Organisatoren ernennen Prüfungsexpertinnen und Prüfungsexperten, die für die geprüften Fächer mindestens die Anforderungen nach Artikel 203 TSchV erfüllen.
 
-<sup>2</sup> Für die Abnahme der Prüfung ist zusätzlich zur Prüfungsexpertin oder zum Prüfungsexperten mindestens eine weitere, unabhängige Person als Beisitzerin oder Beisitzer anwesend.
+<sup>2</sup> Für die Abnahme der Prüfung muss zusätzlich zur Prüfungsexpertin oder zum Prüfungsexperten mindestens eine weitere, unabhängige Person anwesend sein. Bei der mündlichen Prüfung muss diese die Anforderungen nach Artikel 203 TSchV erfüllen.[^57]
 
 <sup>3</sup> Die Resultate sowie besondere Beobachtungen während der Prüfung, einschliesslich der Einwände der Kandidatinnen und Kandidaten, werden schriftlich festgehalten und von der prüfenden und der beisitzenden Person unterzeichnet.
 
@@ -638,19 +666,19 @@ Die Bestätigung über die Teilnahme an einer Weiterbildung muss mindestens die 
 
 <sup>1</sup> Die Anmeldung zur Prüfung erfolgt zuhanden der durchführenden Organisation mit dem Nachweis, dass die vorgeschriebenen Ausbildungskurse besucht worden sind.
 
-<sup>2</sup> Die durchführende Ausbildungsstätte entscheidet über die Zulassung zur Prüfung.
+<sup>2</sup> Die durchführende Organisation entscheidet über die Zulassung zur Prüfung.[^58]
 
 ###### Art. 63 Bewertung
 
 <sup>1</sup> Die Bewertung wird in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-<sup>2</sup> Die Prüfung zum Abschluss der fachspezifischen berufsunabhängigen Ausbildung ist bestanden, wenn der Notendurchschnitt mindestens 4 beträgt, wobei keine Teilnote unter 3 sein darf.[^49]
+<sup>2</sup> Die Prüfung zum Abschluss der fachspezifischen berufsunabhängigen Ausbildung ist bestanden, wenn der Notendurchschnitt mindestens 4 beträgt, wobei keine Teilnote unter 3 sein darf.[^59]
 
-<sup>3</sup> Die Prüfung zum Abschluss der fachspezifischen berufsunabhängigen Ausbildung des Tiertransportpersonals und des Personals der Schlachtberiebe ist bestanden, wenn mindestens die Note 4 erreicht wurde.[^50]
+<sup>3</sup> Die Prüfung zum Abschluss der fachspezifischen berufsunabhängigen Ausbildung des Tiertransportpersonals und des Personals der Schlachtberiebe ist bestanden, wenn mindestens die Note 4 erreicht wurde.[^60]
 
-<sup>4</sup> Die Prüfung zur Erlangung der Bewilligung zum Verwenden von Geräten zu therapeutischen Zwecken im Umgang mit Hunden nach Artikel 76 Absatz 3 TSchV ist bestanden, wenn der Notendurchschnitt mindestens 4 beträgt.[^51]
+<sup>4</sup> Die Prüfung zur Erlangung der Bewilligung zum Verwenden von Geräten zu therapeutischen Zwecken im Umgang mit Hunden nach Artikel 76 Absatz 3 TSchV ist bestanden, wenn der Notendurchschnitt mindestens 4 beträgt.[^61]
 
-<sup>5</sup> …[^52]
+<sup>5</sup> …[^62]
 
 ###### Art. 64 Wiederholung der Prüfung
 
@@ -668,7 +696,7 @@ Wer die Prüfung bestanden hat, erhält von der für die Prüfung zuständigen O
 - d. Bezeichnung der mit der Prüfung bestandenen Ausbildung;
 - e. Ort, Datum, Name und Unterschrift der Prüfungsorganisatorin oder des Prüfungsorganisators.
 
-## 2. Abschnitt:[^53] Form, Inhalt und Dauer der Prüfungen
+## 2. Abschnitt:[^63] Form, Inhalt und Dauer der Prüfungen
 
 ###### Art. 66 Form und Dauer der Prüfung
 
@@ -686,17 +714,17 @@ Wer die Prüfung bestanden hat, erhält von der für die Prüfung zuständigen O
 
 Aufgehoben
 
-# 8. Kapitel: Schlussbestimmungen[^54]
+# 8. Kapitel: Schlussbestimmungen[^64]
 
 ###### Art. 70 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. August 1986[^55] über den Erwerb des Fähigkeitsausweises für Tierpfleger (VTpf) wird aufgehoben.
+Die Verordnung vom 22. August 1986[^65] über den Erwerb des Fähigkeitsausweises für Tierpfleger (VTpf) wird aufgehoben.
 
 ###### Art. 71 Übergangsbestimmungen
 
-<sup>1</sup> Ausbildungen zur Erlangung des Fähigkeitsausweises nach Artikel 13 VTpf[^56]<sup>,</sup> die vor dem 1. Oktober 2008 begonnen wurden, werden nach bisherigem Recht durchgeführt.
+<sup>1</sup> Ausbildungen zur Erlangung des Fähigkeitsausweises nach Artikel 13 VTpf[^66]<sup>,</sup> die vor dem 1. Oktober 2008 begonnen wurden, werden nach bisherigem Recht durchgeführt.
 
-<sup>2</sup> Ausbildungen zur Ausbilderin oder zum Ausbilder von Tierhalterinnen und Tierhaltern, die vor dem 1. Oktober 2008 absolviert wurden, sowie langjährige einschlägige Erfahrung werden von der Ausbildungsstätte nach Artikel 205 TSchV an eine entsprechende Ausbildung nach dieser Verordnung angemessen angerechnet.
+<sup>2</sup> …[^67]
 
 ###### Art. 72 Inkrafttreten
 
@@ -705,56 +733,67 @@ Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 [^1]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
 [^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^3]: SR 455.1
-[^4]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^5]: SR 923.01
-[^6]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^7]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^8]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^9]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^10]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^11]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^12]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^13]: Eingefügt durch Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^14]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^15]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^16]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^17]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^18]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^20]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^21]: Ausdruck gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627). Die Änd. wurde im ganzen Text berücksichtigt.
-[^22]: Aufgehoben durch Ziff. I der V des EDI vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4873).
-[^23]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^6]: SR 923.01
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^8]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^11]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^12]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^13]: Eingefügt durch Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^14]: Eingefügt durch Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^16]: Eingefügt durch Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^17]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^18]: Eingefügt durch Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^20]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^21]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^22]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^23]: Eingefügt durch Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
 [^24]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^25]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^26]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^27]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^28]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^29]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^30]: Aufgehoben durch Ziff. I der V des EDI vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4873).
+[^26]: Fassung gemäss Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^27]: Ausdruck gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627). Die Änd. wurde im ganzen Text berücksichtigt.
+[^28]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^29]: Aufgehoben durch Ziff. I der V des EDI vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4873).
+[^30]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^31]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^32]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^33]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^34]: Ursprünglich 4a. Kap. Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^35]: Ausdruck gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627). Die Änd. wurde im ganzen Text berücksichtigt.
-[^36]: Aufgehoben durch Ziff. I der V des EDI vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 627).
-[^37]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^38]: Ausdruck gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627). Die Änd. wurde im ganzen Text berücksichtigt.
+[^34]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^35]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^36]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^37]: Aufgehoben durch Ziff. I der V des EDI vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4873).
+[^38]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^39]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^40]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^41]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^42]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^43]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^44]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^41]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^42]: Ursprünglich 4a. Kap. Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^43]: Ausdruck gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627). Die Änd. wurde im ganzen Text berücksichtigt.
+[^44]: Aufgehoben durch Ziff. I der V des EDI vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 627).
 [^45]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^46]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^47]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^48]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013 (AS 2013 3781). Aufgehoben durch Ziff. I der V des EDI vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 627).
+[^46]: Ausdruck gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627). Die Änd. wurde im ganzen Text berücksichtigt.
+[^47]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^48]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^49]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^50]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^51]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
-[^52]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013 (AS 2013 3781). Aufgehoben durch Ziff. I der V des EDI vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 627).
+[^50]: Eingefügt durch Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^51]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^52]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^53]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
 [^54]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
-[^55]: [AS 1986 1511]
-[^56]: [AS 1986 1511]
+[^55]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^56]: Eingefügt durch Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^57]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^58]: Fassung gemäss Ziff. I der V des EDI vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 22).
+[^59]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^60]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^61]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3781).
+[^62]: Eingefügt durch Ziff. I der V des EDI vom 23. Okt. 2013 (AS 2013 3781). Aufgehoben durch Ziff. I der V des EDI vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 627).
+[^63]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^64]: Fassung gemäss Ziff. I der V des EDI vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 627).
+[^65]: [AS 1986 1511]
+[^66]: [AS 1986 1511]
+[^67]: Aufgehoben durch Ziff. I der V des EDI vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 22).

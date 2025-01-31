@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Ordinanza del DFI del 5 settembre 2008 concernente le formazioni per la detenzione e il trattamento degli animali (Ordinanza sulla formazione in protezione degli animali, OFPAn)"
 short: "OFPAn"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20180301/it/xml/fedlex-data-admin-ch-eli-cc-2008-609-20180301-it-xml-7.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2008-609-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ Ordinanza del DFI<br>concernente le formazioni per la detenzione e il trattament
 
 (Ordinanza sulla formazione in protezione degli animali, OFPAn)[^1]
 
-del 5 settembre 2008 (Stato 1° marzo 2018)
+del 5 settembre 2008 (Stato 1° febbraio 2025)
 
 Il Dipartimento federale dell’interno (DFI)[^2],
 
-visti gli articoli 190 capoversi 3 e 4, 197 capoverso 3, 198 capoverso 3,<br>202 capoverso 2 e 203 capoverso 1 dell’ordinanza del 23 aprile 2008[^3]<br>sulla protezione degli animali (OPAn),
+visti gli articoli 76 capoverso 3, 190 capoverso 3, 197 capoverso 3, 198 capoverso 3, 198*c* capoverso 2 e 202 capoverso 2 dell’ordinanza del 23 aprile 2008[^3] sulla protezione degli animali (OPAn),[^4]
 
 ordina:
 
 # Capitolo 1: Oggetto e campo d’applicazione
 
-###### Art. 1[^4]
+###### Art. 1[^5]
 
 <sup>1</sup>
 
@@ -64,25 +64,25 @@ Essa contiene il regolamento d’esame per la formazione:
 - a. delle persone di cui al capoverso 1;
 - b. delle persone che intendono ottenere l’autorizzazione cantonale a utilizzare apparecchi a scopi terapeutici nel trattamento dei cani secondo l’articolo 76 capoverso 3 OPAn.
 
-<sup>6</sup> Essa non si applica alla formazione con un attestato di competenza per il trattamento di pesci e decapodi secondo l’articolo 5*a* dell’ordinanza del 24 novembre 1993[^5] concernente la legge federale sulla pesca.
+<sup>6</sup> Essa non si applica alla formazione con un attestato di competenza per il trattamento di pesci e decapodi secondo l’articolo 5*a* dell’ordinanza del 24 novembre 1993[^6] concernente la legge federale sulla pesca.
 
 # Capitolo 2: Formazione specialistica non legata a una professione
 
-## Sezione 1: Accudimento, cura, allevamento e detenzione di animali[^6]
+## Sezione 1: Accudimento, cura, allevamento e detenzione di animali[^7]
 
-###### Art. 2[^7] Obiettivi di apprendimento
+###### Art. 2[^8] Obiettivi di apprendimento
 
-<sup>1</sup> L’obiettivo della formazione di cui agli articoli 31 capoverso 5, 85 capoverso 2, 97 capoverso 2, 102 capoverso 2 o 103 lettera e OPAn è insegnare al detentore di animali o alla persona responsabile dell’accudimento degli animali a trattarli con riguardo e in modo corretto, a detenerli in modo adeguato, a mantenerli in buona salute, ad allevarli in modo responsabile e ad assicurare lo sviluppo di una progenie sana.
+<sup>1</sup> L’obiettivo della formazione di cui agli articoli 31 capoverso 5, 85 capoverso 2, 97 capoverso 2, 102 capoverso 2 o 4 oppure 103 lettera e OPAn è insegnare al detentore di animali o alla persona responsabile dell’accudimento degli animali a trattarli con riguardo e in modo corretto, a detenerli in modo adeguato, a mantenerli in buona salute, ad allevarli in modo responsabile e ad assicurare lo sviluppo di una progenie sana.[^9]
 
 <sup>2</sup> L’obiettivo della formazione di cui all’articolo 102 capoverso 5 OPAn è insegnare all’addetto alla cura degli unghioni dei bovini o degli zoccoli degli equidi a trattare gli animali con riguardo e in modo corretto.
 
-###### Art. 3 Forma e durata della formazione
+###### Art. 3[^10] Forma e durata della formazione
 
-<sup>1</sup> La formazione comprende una parte teorica e una parte pratica nonché un periodo di pratica in un’azienda di cui all’articolo 206 OPAn.
+<sup>1</sup> La formazione comprende una parte teorica e una parte pratica nonché un periodo di pratica in una o in diverse aziende secondo l’articolo 198*c* OPAn.
 
-<sup>2</sup> La parte teorica e la parte pratica comprendono complessivamente al minimo 40 ore, di cui almeno 20 sono dedicate alla parte teorica e almeno 10 alla parte pratica. Il periodo di pratica comprende almeno 3 mesi.
+<sup>2</sup> La parte teorica e la parte pratica comprendono complessivamente al minimo 40 ore, di cui almeno 20 sono dedicate alla parte teorica e almeno 10 alla parte pratica.
 
-<sup>3</sup> La formazione delle persone che allevano a titolo professionale animali da compagnia o cani da lavoro deve comprendere almeno 10 ore di insegnamento teorico nei settori di cui all’articolo 4 capoverso 2 lettere d–g.[^8]
+<sup>3</sup> Il periodo di pratica comprende almeno 360 ore. Di queste, un massimo di 80 ore può essere svolto in piccoli gruppi.
 
 ###### Art. 4 Contenuto della parte teorica
 
@@ -99,7 +99,7 @@ La parte teorica permette di acquisire le nozioni fondamentali inerenti agli ani
 
 <sup>2</sup>
 
-La parte teorica della formazione di cui agli articoli 31 capoverso 5, 85 capoverso 2, 97 capoverso 2, 102 capoverso 2 o 103 lettera e OPAn permette di acquisire conoscenze approfondite in merito agli animali accuditi negli ambiti seguenti:[^9]
+La parte teorica della formazione di cui agli articoli 31 capoverso 5, 85 capoverso 2, 97 capoverso 2, 102 capoverso 2 o 4 oppure 103 lettera e OPAn permette di acquisire conoscenze approfondite in merito agli animali accuditi negli ambiti seguenti:[^11]
 
 - a. accudimento nonché cura degli animali malati e feriti;
 - b. alimentazione, in particolare composizione del foraggio, fabbisogno alimentare fisiologico ed esigenze comportamentali legate all’assunzione di cibo;
@@ -117,15 +117,37 @@ La parte teorica della formazione di cui all’articolo 102 capoverso 5 OPAn per
 - b. trattamento corretto degli animali;
 - c. condizioni di detenzione che permettano agli animali di adottare il comportamento tipico della specie;
 - d. esecuzione dei servizi corretta e riguardosa;
-- e. pulizia e disinfezione dei locali, dei parchi e degli apparecchi.[^10]
+- e. pulizia e disinfezione dei locali, dei parchi e degli apparecchi.[^12]
 
-###### Art. 5[^11] Contenuto della parte pratica
+<sup>4</sup> La parte teorica della formazione di persone che allevano a titolo professionale animali da compagnia o cani da lavoro deve comprendere almeno 10 ore negli ambiti di cui al capoverso 2 lettere d–g.[^13]
 
-<sup>1</sup> La parte pratica della formazione di cui agli articoli 31 capoverso 5, 85 capoverso 2, 97 capoverso 2, 102 capoverso 2 o 103 lettera e OPAn deve comprendere esercizi inerenti al modo di trattare gli animali, di fornire loro le cure necessarie, di osservare il loro comportamento, di allestire un parco e di rispettare le norme igieniche.[^12]
+###### Art. 4a[^14] Contenuto della parte pratica
+
+<sup>1</sup> La parte pratica della formazione di cui agli articoli 31 capoverso 5, 85 capoverso 2, 97 capoverso 2, 102 capoverso 2 o 4 oppure 103 lettera e OPAn deve comprendere esercizi inerenti al modo di trattare gli animali, di fornire loro le cure necessarie, di osservare il loro comportamento, di allestire un parco e di rispettare le norme igieniche.
 
 <sup>2</sup> La parte pratica della formazione di cui all’articolo 102 capoverso 5 OPAn deve comprendere esercizi inerenti al modo di trattare gli animali, di fornire loro le cure necessarie, di rispettare le norme igieniche e alle manipolazioni sull’animale legate al servizio offerto.
 
-## Sezione 1a:[^13] Impiegati del commercio al dettaglio nel commercio specializzato di animali
+###### Art. 5[^15] Periodo di pratica
+
+<sup>1</sup>
+
+Per quanto riguarda la formazione di cui agli articoli 31 capoverso 5 OPAn e la formazione di cui all’articolo 85 capoverso 2 OPAn, per la detenzione professionale di quaglie della specie *Coturnix japonica* è possibile computare ai fini del periodo di pratica un massimo di 240 ore se:
+
+- a. il detentore di animali dimostra di tenere animali della specie corrispondente da almeno tre anni; e
+- b. l’autorità cantonale di esecuzione competente non ha riscontrato gravi carenze durante i controlli.
+
+<sup>2</sup> Per quanto riguarda la formazione di cui all’articolo 102 capoverso 2 OPAn, almeno 240 ore del periodo di pratica devono essere svolte in una pensione per animali munita di autorizzazione secondo l’articolo 101 lettera a OPAn. È possibile svolgere al massimo 80 ore in uno studio veterinario per piccoli animali.
+
+<sup>3</sup>
+
+Per quanto riguarda la formazione di cui all’articolo 102 capoverso 4 OPAn, ai fini del periodo di pratica è possibile computare un massimo di 240 ore se:
+
+- a. il detentore di animali dimostra di essere membro di un’associazione di allevatori della specie corrispondente da almeno tre anni e di aver allevato almeno cinque cucciolate durante questo periodo di tempo; e
+- b. l’autorità cantonale di esecuzione competente non ha riscontrato gravi carenze durante i controlli.
+
+<sup>4</sup> Per quanto riguarda la formazione di cui all’articolo 102 capoverso 5 OPAn, l’organizzazione di formazione può specificare il numero di animali sui quali deve essere effettuata la cura degli zoccoli o degli unghioni durante il periodo di pratica. La durata dei trattamenti, compreso il tempo dedicato alla documentazione, deve essere pari ad almeno 360 ore. 120 ore di attività pratica possono essere eseguite in modo autonomo. Tutti i trattamenti devono essere documentati.
+
+## Sezione 1a:[^16] Impiegati del commercio al dettaglio nel commercio specializzato di animali
 
 ###### Art. 5a Obiettivi di apprendimento
 
@@ -133,7 +155,7 @@ L’obiettivo della formazione di cui all’articolo 103 lettera b OPAn è che g
 
 ###### Art. 5b Forma e durata della formazione
 
-<sup>1</sup> La formazione comprende una parte teorica e un periodo di pratica in una o in diverse aziende secondo l’articolo 206 OPAn. Il periodo di pratica si svolge in modo specifico per ogni gruppo di animali e prevede almeno quattro gruppi di animali di cui all’articolo 5*d* capoverso 1.
+<sup>1</sup> La formazione comprende una parte teorica e un periodo di pratica in una o in diverse aziende secondo l’articolo 198*c* OPAn. Il periodo di pratica si svolge in modo specifico per ogni gruppo di animali e prevede almeno quattro gruppi di animali di cui all’articolo 5*d* capoverso 1.[^17]
 
 <sup>2</sup> La parte teorica comprende almeno 90 ore e il periodo di pratica almeno 40 giorni lavorativi, di cui al minimo dieci giorni lavorativi con quattro diversi gruppi di animali di cui all’articolo 5*d*.
 
@@ -189,8 +211,9 @@ L’obiettivo della formazione di cui all’articolo 150 OPAn è di insegnare al
 La parte pratica si svolge in modo specifico per ogni gruppo di animali sotto la supervisione di un trasportatore di animali esperto e dura:
 
 - a. per il personale addetto al trasporto di volatili almeno due giorni lavorativi, che devono essere impiegati per i volatili;
+- a<sup>bis</sup>.[^18] per il personale addetto al trasporto di equidi almeno due giorni lavorativi, che devono essere impiegati per gli equidi;
 - b. per il personale addetto al trasporto di animali da compagnia, animali da laboratorio o animali selvatici almeno due giorni lavorativi, che devono essere impiegati per le specie di questo gruppo di animali trasportate regolarmente;
-- c. in tutti gli altri casi almeno cinque giorni lavorativi, di cui almeno uno deve essere impiegato per ogni gruppo di animali di cui all’articolo 9 capoverso 1 lettere a–d.[^14]
+- c. in tutti gli altri casi almeno cinque giorni lavorativi, di cui almeno uno deve essere impiegato per ogni gruppo di animali di cui all’articolo 9 capoverso 1 lettere a–d.[^19]
 
 ###### Art. 8 Contenuto della parte teorica
 
@@ -224,21 +247,22 @@ La parte pratica si svolge in modo specifico per ognuno dei seguenti gruppi di a
 - c. suini;
 - d. piccoli ruminanti;
 - e. volatili;
-- f.[^15] animali da compagnia, in particolare cani e gatti;
-- g.[^16] animali da laboratorio; e
-- h.[^17] animali selvatici.
+- f.[^20] animali da compagnia, in particolare cani e gatti;
+- g.[^21] animali da laboratorio;
+- h.[^22] animali selvatici; e
+- i.[^23] equidi.
 
 <sup>2</sup> Essa deve comprendere esercitazioni inerenti al modo di trattare gli animali durante il carico e lo scarico, alla conduzione, alla guida e all’accudimento degli animali.
 
-## Sezione 3: Personale dei macelli[^18]
+## Sezione 3: Personale dei macelli[^24]
 
-###### Art. 10[^19] Obiettivi di apprendimento
+###### Art. 10[^25] Obiettivi di apprendimento
 
 L’obiettivo della formazione di cui all’articolo 177 capoverso 2 OPAn è di insegnare al personale dei macelli a trattare gli animali con riguardo nonché a stordirli e a dissanguarli correttamente.
 
-###### Art. 11[^20] Forma e durata della formazione
+###### Art. 11[^26] Forma e durata della formazione
 
-<sup>1</sup> La formazione comprende una parte teorica e una parte pratica. La parte pratica si svolge in base a indicazioni precise durante il lavoro in uno o in diversi macelli[^21]. Essa è effettuata in modo specifico con almeno un gruppo di animali di cui all’articolo 9 capoverso 1. Le persone che eseguono attività con più di un gruppo di animali devono svolgere la parte pratica con almeno due gruppi di animali di cui all’articolo 9 capoverso 1.
+<sup>1</sup> La formazione comprende una parte teorica e una parte pratica. La parte pratica si svolge in base a indicazioni precise durante il lavoro in uno o in diversi macelli[^27]. Essa è effettuata in modo specifico con almeno un gruppo di animali di cui all’articolo 9 capoverso 1. Le persone che eseguono attività con più di un gruppo di animali devono svolgere la parte pratica con almeno due gruppi di animali di cui all’articolo 9 capoverso 1.
 
 <sup>2</sup> Le persone che svolgono una funzione dirigente nonché gli incaricati della protezione degli animali secondo l’articolo 177*a* capoverso 3 OPAn devono seguire una formazione in entrambi i settori di competenza di cui all’articolo 177 capoverso 2 lettere a e b OPAn.
 
@@ -283,9 +307,9 @@ La parte pratica comprende:
 
 ###### Art. 14 Obiettivi di apprendimento
 
-<sup>1</sup> L’obiettivo della formazione di cui all’articolo 203 OPAn è di fornire ai formatori dei detentori di animali conoscenze approfondite riguardo alle esigenze particolari delle diverse specie animali e alla loro detenzione adeguata.
+<sup>1</sup> L’obiettivo della formazione di cui all’articolo 203*a* OPAn è di fornire ai formatori dei detentori di animali conoscenze approfondite riguardo alle esigenze particolari degli animali e alla loro detenzione adeguata.[^28]
 
-<sup>2</sup> ... [^22]
+<sup>2</sup> ... [^29]
 
 <sup>3</sup> Dopo aver svolto la formazione, i formatori devono essere in grado di trasmettere le loro conoscenze in modo semplice e comprensibile.
 
@@ -310,7 +334,7 @@ La parte teorica permette di acquisire le nozioni fondamentali negli ambiti segu
 
 La parte pratica permette di acquisire competenze pratiche negli ambiti di cui all’articolo 16.
 
-## Sezione 5: Direttori dei centri di detenzione di animali da laboratorio[^23]
+## Sezione 5: Direttori dei centri di detenzione di animali da laboratorio[^30]
 
 ###### Art. 18 Obiettivi di apprendimento
 
@@ -330,7 +354,7 @@ La formazione comprende complessivamente almeno 40 ore, di cui al minimo 30 sono
 
 La parte pratica permette di acquisire i contenuti di cui all’articolo 25 lettere a–f e l’applicazione pratica delle prescrizioni in un centro di detenzione di animali da laboratorio esistente.
 
-## Sezione 6: Persone che eseguono esperimenti[^24]
+## Sezione 6: Persone che eseguono esperimenti[^31]
 
 ###### Art. 22 Obiettivi di apprendimento
 
@@ -392,13 +416,13 @@ La parte pratica deve comprendere esercitazioni concernenti:
 - f. il modo di lavorare igienico;
 - g. il riconoscimento dei diversi stadi di un’anestesia generale e la loro sorveglianza nonché la somministrazione di analgesici e la sorveglianza dell’analgesia.
 
-## Sezione 7: Incaricati della protezione degli animali e responsabili d’esperimento[^25]
+## Sezione 7: Incaricati della protezione degli animali e responsabili d’esperimento[^32]
 
-###### Art. 26[^26] Obiettivi di apprendimento
+###### Art. 26[^33] Obiettivi di apprendimento
 
 L’obiettivo della formazione di cui agli articoli 129*b* capoverso 1 o 132 capoverso 1 OPAn è insegnare agli incaricati della protezione degli animali e ai responsabili d’esperimento a pianificare e a dirigere gli esperimenti sugli animali a regola d’arte e in modo metodicamente corretto nonché ad applicare il principio delle 3R.
 
-###### Art. 27[^27] Forma e durata della formazione
+###### Art. 27[^34] Forma e durata della formazione
 
 La formazione comprende una parte teorica e una parte incentrata sull’obiettivo sperimentale della durata rispettiva di almeno 20 ore.
 
@@ -423,7 +447,7 @@ La parte teorica approfondisce i contenuti didattici di cui all’articolo 24 e 
 
 La parte incentrata sull’obiettivo degli esperimenti permette di acquisire in una forma adeguata le nozioni specifiche sui metodi sperimentali e sulle specie animali indispensabili per garantire un’esecuzione a regola d’arte degli esperimenti previsti sugli animali.
 
-# Capitolo 3: Formazione con attestato di competenza[^28]
+# Capitolo 3: Formazione con attestato di competenza[^35]
 
 ## Sezione 1: Detenzione e accudimento di animali domestici nonché detenzione privata e accudimento di animali selvatici
 
@@ -441,11 +465,11 @@ La formazione permette di acquisire nozioni fondamentali o competenze pratiche n
 
 ## Sezione 2: ...
 
-###### Art. 33 a 35[^29]
+###### Art. 33 a 35[^36]
 
 ## Sezione 3: Trattamento di pesci e decapodi
 
-###### Art. 36[^30] Obiettivi di apprendimento
+###### Art. 36[^37] Obiettivi di apprendimento
 
 L’obiettivo della formazione di cui all’articolo 97 capoverso 3 OPAn è insegnare alle persone che svolgono la formazione come si trattano con riguardo i pesci e i decapodi, risparmiando loro ogni sofferenza evitabile.
 
@@ -461,15 +485,15 @@ La formazione permette di acquisire:
 - b. conoscenze approfondite inerenti ai requisiti per la detenzione, in particolare in caso di elevata densità di occupazione dei bacini, e al livello di sofferenza dovuto ai metodi di marchiatura;
 - c. la capacità di usare un trattamento di riguardo durante la cattura, la marchiatura, la detenzione temporanea nonché l’uccisione dei pesci e dei decapodi.
 
-## Sezione 4: Accudimento degli animali in occasione di manifestazioni commerciali e nell’ambito della pubblicità[^31]
+## Sezione 4: Accudimento degli animali in occasione di manifestazioni commerciali e nell’ambito della pubblicità[^38]
 
-###### Art. 39[^32] Obiettivi di apprendimento
+###### Art. 39[^39] Obiettivi di apprendimento
 
 L’obiettivo della formazione di cui all’articolo 103 lettera d OPAn è insegnare alla persona responsabile dell’accudimento come si tratta con riguardo un animale in occasione di manifestazioni commerciali o nell’ambito della pubblicità
 
-###### Art. 40 Forma e durata della formazione
+###### Art. 40[^40] Forma e durata della formazione
 
-La formazione si svolge sotto forma di un corso della durata di almeno 3 ore o di un periodo di pratica durante almeno 3 manifestazioni in un’azienda di cui all’articolo 206 OPAn, sotto la direzione di un titolare del rispettivo attestato di competenza.
+La formazione si svolge sotto forma di un corso della durata di almeno tre ore o di un periodo di pratica durante almeno tre manifestazioni in una o in diverse aziende secondo l’articolo 198*c* OPAn, sotto la direzione di un titolare del rispettivo attestato di competenza.
 
 ###### Art. 41 Contenuto della formazione
 
@@ -491,7 +515,7 @@ La formazione si svolge sotto forma di un corso di teoria della durata di almeno
 
 <sup>2</sup> L’esercitazione pratica nella propria azienda deve prevedere diversi esercizi concernenti la preparazione dell’animale all’intervento, il corretto dosaggio e la somministrazione di medicamenti veterinari nonché l’esecuzione corretta dell’intervento e la sorveglianza dell’animale.
 
-# Capitolo 4:[^33] Formazione per l’utilizzo di apparecchi a scopi terapeutici nel trattamento dei cani
+# Capitolo 4:[^41] Formazione per l’utilizzo di apparecchi a scopi terapeutici nel trattamento dei cani
 
 ###### Art. 44a Obiettivo di apprendimento
 
@@ -531,11 +555,11 @@ Il periodo di pratica deve comprendere esercizi concernenti:
 - c. i metodi terapeutici applicati ai cani;
 - d. la scelta e l’esecuzione di misure terapeutiche con buone prospettive di successo.
 
-###### Art. 45 a 48[^34]
+###### Art. 45 a 48[^42]
 
-# Capitolo 5: Formazione continua[^35]
+# Capitolo 5: Formazione continua[^43]
 
-###### Art. 49 Scopo della formazione continua[^36]
+###### Art. 49 Scopo della formazione continua[^44]
 
 Lo scopo della formazione continua o consiste nell’attualizzare le conoscenze tecniche e le competenze pratiche conformemente al più recente stato della scienza.
 
@@ -547,13 +571,19 @@ La formazione continua può svolgersi:
 - b. sotto forma di un periodo di pratica;
 - c. mediante la partecipazione a congressi o a workshop.
 
-# Capitolo 6: Procedura[^37]
+# Capitolo 6: Procedura[^45]
 
-## Sezione 1: Principi applicati nello svolgimento dei corsi di formazione[^38]
+## Sezione 1: Principi applicati nello svolgimento dei corsi di formazione[^46]
 
-###### Art. 51[^39] Documentazione dei corsi
+###### Art. 51[^47] Documentazione dei corsi
 
 Chiunque organizza e svolge corsi di formazione deve consegnare ai partecipanti una documentazione scritta sul programma d’insegnamento.
+
+###### Art. 51a[^48] Insegnamento online
+
+<sup>1</sup> La parte teorica della formazione può essere svolta interamente tramite una piattaforma didattica, a condizione che i partecipanti possano essere chiaramente identificati.
+
+<sup>2</sup> Al massimo un quarto della parte teorica può essere svolta mediante altri mezzi elettronici, in particolare tramite videochiamata.
 
 ###### Art. 52 Controllo delle conoscenze acquisite
 
@@ -563,9 +593,9 @@ Dopo la parte teorica della formazione viene effettuata una valutazione delle co
 
 L’esercitazione pratica nell’ambito di una formazione si svolge sotto vigilanza e in funzione del lavoro effettuato giornalmente in un’azienda detentrice di animali. È vietato eseguire interventi su animali soltanto per scopi di esercitazione, a meno che un intervento di cui all’articolo 141 OPAn sia stato autorizzato quale esperimento sugli animali.
 
-## Sezione 2: Attestazione della partecipazione a una formazione e a una formazione continua[^40]
+## Sezione 2: Attestazione della partecipazione a una formazione e a una formazione continua[^49]
 
-###### Art. 54[^41] Attestazione della partecipazione a una formazione o a un corso
+###### Art. 54[^50] Attestazione della partecipazione a una formazione o a un corso
 
 L’attestazione della partecipazione a una formazione di cui all’articolo 197 OPAn o a un corso di cui all’articolo 198 capoverso 2 OPAn deve contenere almeno le indicazioni seguenti:
 
@@ -576,7 +606,7 @@ L’attestazione della partecipazione a una formazione di cui all’articolo 197
 
 ###### Art. 55 Attestazione di un periodo di pratica
 
-L’attestazione della partecipazione a un periodo di pratica di cui all’articolo 198 capoverso 2 OPAn deve contenere almeno le indicazioni seguenti:[^42]
+L’attestazione della partecipazione a un periodo di pratica di cui all’articolo 198 capoverso 2 OPAn deve contenere almeno le indicazioni seguenti:[^51]
 
 - a. nome, indirizzo, formazione ed esperienza pratica della persona responsabile ’di seguire il praticante;
 - b. informazioni inerenti all’effettivo di animali e al tipo di utilizzazione degli animali;
@@ -600,19 +630,15 @@ La conferma della partecipazione a un corso di formazione continua deve contener
 - b. la designazione e la durata del corso di formazione continua con il luogo e la data di svolgimento;
 - c. il nome del partecipante.
 
-# Capitolo 7: Regolamento d’esame[^43]
+# Capitolo 7: Regolamento d’esame[^52]
 
 ## Sezione 1: Organizzazione degli es
 
-###### Art. 58 Svolgimento dell’esame
+###### Art. 58[^53] Svolgimento dell’esame
 
-<sup>1</sup> Le persone che offrono le formazioni specialistiche non legate a una professione organizzano gli esami al termine di tali formazioni.[^44]
+<sup>1</sup> Le organizzazioni di formazione secondo l’articolo 198*a* OPAn conducono gli esami al termine della formazione specialistica non legata a una professione.
 
-<sup>2</sup> I centri di formazione di cui all’articolo 205 OPAn organizzano l’esame al termine della formazione per i formatori dei detentori di animali.
-
-<sup>3</sup> <sup></sup>I Cantoni organizzano gli esami di cui all’articolo 76 capoverso 3 OPAn che permettono di ottenere l’autorizzazione a utilizzare apparecchi a scopi terapeutici nel trattamento dei cani.[^45]
-
-<sup>4</sup> ...[^46]
+<sup>2</sup> Spetta ai Cantoni o all’organizzazione da essi incaricata condurre gli esami di cui all’articolo 76 capoverso 3 OPAn per ottenere l’autorizzazione a utilizzare apparecchi a scopi terapeutici nel trattamento dei cani.
 
 ###### Art. 59 Sorveglianza degli esami
 
@@ -620,11 +646,13 @@ La conferma della partecipazione a un corso di formazione continua deve contener
 
 <sup>2</sup> Il comitato di sorveglianza degli esami si compone di almeno 3 membri che soddisfano i requisiti posti ai periti d’esame di cui all’articolo 60.
 
+<sup>3</sup> Il comitato di sorveglianza è responsabile del corretto svolgimento dell’esame in conformità al regolamento d’esame.[^54]
+
 ###### Art. 60 Periti d’esame
 
 <sup>1</sup> Gli organizzatori nominano i periti d’esame che soddisfano al minimo i requisiti di cui all’articolo 203 OPAn per le materie oggetto dell’esame.
 
-<sup>2</sup> Per lo svolgimento dell’esame occorre designare, oltre al perito d’esame, almeno un’altra persona indipendente in qualità di membro assistente.
+<sup>2</sup> Per lo svolgimento dell’esame occorre designare, oltre al perito d’esame, almeno un’altra persona indipendente. Nel caso dell’esame orale, questa persona deve soddisfare i requisiti di cui all’articolo 203 OPAn.[^55]
 
 <sup>3</sup> I risultati degli esami, le osservazioni particolari fatte durante gli esami e le obiezioni dei candidati devono essere registrati per scritto nonché firmati dalla persona esaminante e dal membro assistente.
 
@@ -638,19 +666,19 @@ La conferma della partecipazione a un corso di formazione continua deve contener
 
 <sup>1</sup> L’iscrizione all’esame deve essere inviata all’attenzione dell’organizzazione responsabile del suo svolgimento allegando l’attestazione della partecipazione ai corsi di formazione prescritti.
 
-<sup>2</sup> Il centro di formazione competente decide in merito all’ammissione all’esame.
+<sup>2</sup> L’organizzazione competente decide in merito all’ammissione all’esame.[^56]
 
 ###### Art. 63 Valutazione
 
 <sup>1</sup> La valutazione è espressa in punti interi e mezzi punti. La nota migliore è 6, la peggiore 1. Le note inferiori a 4 indicano prestazioni insufficienti.
 
-<sup>2</sup> L’esame al termine della formazione specialistica non legata a una professione è superato se la media delle note raggiunge almeno il 4 e se nessuna nota parziale è inferiore al 3.[^47]
+<sup>2</sup> L’esame al termine della formazione specialistica non legata a una professione è superato se la media delle note raggiunge almeno il 4 e se nessuna nota parziale è inferiore al 3.[^57]
 
-<sup>3</sup> L’esame al termine della formazione specialistica non legata a una professione del personale addetto al trasporto degli animali e del personale dei macelli è superato se è stata ottenuta almeno la nota 4.[^48]
+<sup>3</sup> L’esame al termine della formazione specialistica non legata a una professione del personale addetto al trasporto degli animali e del personale dei macelli è superato se è stata ottenuta almeno la nota 4.[^58]
 
-<sup>4</sup> L’esame che permette di ottenere l’autorizzazione a utilizzare apparecchi a scopi terapeutici nel trattamento dei cani secondo l’articolo 76 capoverso 3 OPAn è superato se la media delle note raggiunge almeno il 4.[^49]
+<sup>4</sup> L’esame che permette di ottenere l’autorizzazione a utilizzare apparecchi a scopi terapeutici nel trattamento dei cani secondo l’articolo 76 capoverso 3 OPAn è superato se la media delle note raggiunge almeno il 4.[^59]
 
-<sup>5</sup> ...[^50]
+<sup>5</sup> ...[^60]
 
 ###### Art. 64 Ripetizione dell’esame
 
@@ -668,7 +696,7 @@ Chi ha superato l’esame ottiene dall’organizzazione competente in questo amb
 - d. denominazione della formazione in cui si è superato l’esame;
 - e. luogo, data, nome e firma dell’organizzatore dell’esame.
 
-## Sezione 2:[^51] Forma, contenuto e durata degli esami
+## Sezione 2:[^61] Forma, contenuto e durata degli esami
 
 ###### Art. 66 Forma e durata dell’esame
 
@@ -686,73 +714,84 @@ Chi ha superato l’esame ottiene dall’organizzazione competente in questo amb
 
 Abrogati
 
-# Capitolo 8: Disposizioni finali[^52]
+# Capitolo 8: Disposizioni finali[^62]
 
 ###### Art. 70 Diritto previgente: abrogazione
 
-L’ordinanza del 22 agosto 1986[^53] concernente l’ottenimento del certificato di capacità di guardiano d’animali (OGA) è abrogata.
+L’ordinanza del 22 agosto 1986[^63] concernente l’ottenimento del certificato di capacità di guardiano d’animali (OGA) è abrogata.
 
 ###### Art. 71 Disposizioni transitorie
 
-<sup>1</sup> Le formazioni che permettono di ottenere il certificato di capacità di cui all’articolo 13 OGA[^54] e che sono state iniziate prima del 1° ottobre 2008 si svolgono conformemente al diritto previgente.
+<sup>1</sup> Le formazioni che permettono di ottenere il certificato di capacità di cui all’articolo 13 OGA[^64] e che sono state iniziate prima del 1° ottobre 2008 si svolgono conformemente al diritto previgente.
 
-<sup>2</sup> Le formazioni per i formatori dei detentori di animali che si sono svolte prima del 1° ottobre 2008 e un’esperienza pluriennale in questo ambito sono computate dal centro di formazione di cui all’articolo 205 OPAn adeguandole a una formazione equivalente secondo la presente ordinanza.
+<sup>2</sup> ...[^65]
 
 ###### Art. 72 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
-[^1]: Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^1]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
 [^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^3]: RS 455.1
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^5]: RS 923.01
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^8]: Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^10]: Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^13]: Introdotta dal n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^15]: Introdotta dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^16]: Introdotta dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^17]: Introdotta dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^18]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^19]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^21]: Nuova espr. giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627). Di detta mod. é tenuto conto in tutto il presente testo.
-[^22]: Abrogato dal n. I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4873).
-[^23]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^24]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^26]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^27]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^28]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^29]: Abrogati dal n. I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4873).
-[^30]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^31]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^32]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^33]: Originario Cap. 4a. Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^34]: Abrogati dal n. I dell’O del DFI del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 627).
-[^35]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^36]: Nuova espr. giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627). Di detta mod. é tenuto conto in tutto il presente testo.
-[^37]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^38]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^39]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^40]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^41]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^42]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^43]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^44]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^45]: Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^46]: Introdotto dal n. I dell’O del DFI del 23 ott. 2013 (RU 2013 3781). Abrogato dal n. I dell’O del DFI del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 627).
-[^47]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^48]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^49]: Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
-[^50]: Introdotto dal n. I dell’O del DFI del 23 ott. 2013 (RU 2013 3781). Abrogato dal n. I dell’O del DFI del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 627).
-[^51]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^52]: Nuovo testo giusta il n. I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
-[^53]: [RU 1986 1511]
-[^54]: [RU 1986 1511]
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^6]: RS 923.01
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^12]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^13]: Introdotto dalla cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^14]: Introdotto dalla cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^16]: Introdotta dalla cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^17]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^18]: Introdotta dalla cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^20]: Introdotta dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^21]: Introdotta dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^22]: Introdotta dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^23]: Introdotta dalla cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^25]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^26]: Nuovo testo giusta la cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^27]: Nuova espr. giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627). Di detta mod. é tenuto conto in tutto il presente testo.
+[^28]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^29]: Abrogato dalla cifra I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4873).
+[^30]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^32]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^34]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^35]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^36]: Abrogati dalla cifra I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4873).
+[^37]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^38]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^39]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^40]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^41]: Originario Cap. 4a. Introdotto dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^42]: Abrogati dalla cifra I dell’O del DFI del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 627).
+[^43]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^44]: Nuova espr. giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627). Di detta mod. é tenuto conto in tutto il presente testo.
+[^45]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^46]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^47]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^48]: Introdotto dalla cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^49]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^50]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^51]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^52]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^53]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^54]: Introdotto dalla cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^55]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^56]: Nuovo testo giusta la cifra I dell’O del DFI del 20 dic. 2024, in vigore il 1° feb. 2025 (RU 2025 22).
+[^57]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^58]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^59]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014 (RU 2013 3781).
+[^60]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2013 (RU 2013 3781). Abrogato dalla cifra I dell’O del DFI del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 627).
+[^61]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^62]: Nuovo testo giusta la cifra I dell’O del DFI del 10 gen. 2018, in vigore il 1° mar. 2018 (RU 2018 627).
+[^63]: [RU 1986 1511]
+[^64]: [RU 1986 1511]
+[^65]: Abrogato dalla cifra I dell’O del DFI del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 22).

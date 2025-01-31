@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "FDHA Ordinance of 5 September 2008 on Training in Animal Husbandry and Handling of Animals (Animal Welfare Training Ordinance, AWTO)"
 short: "AWTO"
 lang: "en"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20180301/en/xml/fedlex-data-admin-ch-eli-cc-2008-609-20180301-en-xml-7.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20250201/en/xml/fedlex-data-admin-ch-eli-cc-2008-609-20250201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,17 +18,17 @@ FDHA Ordinance<br>on Training in Animal Husbandry and<br>Handling of Animals
 
 (Animal Welfare Training Ordinance, AWTO)[^1]
 
-of 5 September 2008 (Status as of 1 March 2018)
+of 5 September 2008 (Status as of 1 February 2025)
 
 The Federal Department of Home Affairs (FDHA)[^2],
 
-based on Articles 190, paragraphs 3 and 4, 197 paragraph 3, 198 paragraph 3, <br>202 paragraph 2 and 203 paragraph 1 of the Animal Welfare Ordinance of 23 April 2008[^3] (AniWO),
+based on Articles 76 paragraph 3, 190 paragraph 3, 197 paragraph 3, 198 paragraph 3, 198*c* paragraph 2 and 202 paragraph 2 of the Animal Welfare Ordinance of 23 April 2008[^3] (AniWO),[^4]
 
 decrees:
 
 # Chapter 1 Purpose and Scope
 
-###### Art. 1[^4]
+###### Art. 1[^5]
 
 <sup>1</sup>
 
@@ -66,25 +66,25 @@ It contains the examination requirements for the training of:
 - a. persons stipulated in paragraph 1;
 - b. persons wishing to acquire a cantonal licence to use equipment for therapeutic purposes when handling dogs in accordance with Article 76 paragraph 3 AniWO.
 
-<sup>6</sup> It does not apply to training with a certificate of competence in handling fish and decapods in accordance with Article 5*a* of the Ordinance of 24 November 1993[^5] to the Federal Act on Fish.
+<sup>6</sup> It does not apply to training with a certificate of competence in handling fish and decapods in accordance with Article 5*a* of the Ordinance of 24 November 1993[^6] to the Federal Act on Fish.
 
 # Chapter 2 Special Training not leading to a Vocational Qualification
 
-## Section 1 Care, Breeding and Keeping of Animals[^6]
+## Section 1 Care, Breeding and Keeping of Animals[^7]
 
-###### Art. 2[^7] Learning objectives
+###### Art. 2[^8] Learning objectives
 
-<sup>1</sup> The objective of training in accordance with Article 31 paragraph 5, 85 paragraph 2, 97 paragraph 2, 102 paragraph 2 or 103 letter e AniWO must be to ensure that animal keepers or persons responsible for their care, handle them with due care, house them in a species-appropriate manner, keep them healthy, breed them responsibly and raise healthy young animals.
+<sup>1</sup> The practical part of training in accordance with Article 31 paragraph 5, 85 paragraph 2, 97 paragraph 2, 102 paragraph 2 or 4 or 103 letter e AniWO must contain practical exercises in handling the animals, care, observation of behaviour, setting up enclosures and hygiene.[^9]
 
 <sup>2</sup> The objective of training in accordance with Article 102 paragraph 5 AniWO must be to ensure that persons who perform hoof care for cattle or equids know how to handle the animals with due care.
 
-###### Art. 3 Form and scope
+###### Art. 3[^10] Form and scope
 
-<sup>1</sup> Training comprises a theoretical part, a practical part and a traineeship with an organisation in accordance with Article 206 AniWO.
+<sup>1</sup> Training comprises a theoretical part, a practical part and a traineeship with one or more organisations in accordance with Article 198*c*AniWO.
 
-<sup>2</sup> The theoretical part and the practical part together comprise at least 40 hours, of which the theoretical part accounts for at least 20 hours and the practical part at least 10 hours. The traineeship lasts at least three months.
+<sup>2</sup> The theoretical part and the practical part together comprise at least 40 hours, of which the theoretical part accounts for at least 20 hours and the practical part at least 10 hours.
 
-<sup>3</sup> At least 10 hours of the theoretical part of training for persons who breed pets or working dogs commercially must deal with the areas described in Article 4 paragraph 2 letters d–g.[^8]
+<sup>3</sup> The traineeship lasts for at least 360 hours. A maximum of 80 hours may be completed in small groups.
 
 ###### Art. 4 Content of the theoretical part
 
@@ -101,7 +101,7 @@ The theoretical part provides basic knowledge of the following aspects relating 
 
 <sup>2</sup>
 
-The theoretical part of training in accordance with Article 31 paragraph 5, 85 paragraph 2, 97 paragraph 2, 102 paragraph 2 or 103 letter e AniWO provides in-depth knowledge of the following aspects relating to the animals being cared for:[^9]
+The theoretical part of training in accordance with Article 31 paragraph 5, 85 paragraph 2, 97 paragraph 2, 102 paragraph 2 or 4 or 103 letter e AniWO provides in-depth knowledge of the following aspects relating to the animals being cared for:[^11]
 
 - a. animal care and the care of sick and injured animals;
 - b. feeding, in particular the composition of feed, physiological feed requirements and occupation in the context of feeding;
@@ -119,15 +119,37 @@ The theoretical part of training in accordance with Article 102 paragraph 5 AniW
 - b. correct handling of animals;
 - c. housing conditions that enable species-specific behaviour;
 - d. providing the services with due care;
-- e. cleaning and disinfection of rooms, enclosures and equipment.[^10]
+- e. cleaning and disinfection of rooms, enclosures and equipment.[^12]
 
-###### Art. 5[^11] Content of the practical part
+<sup>4</sup> At least 10 hours of the theoretical part of training for persons who breed pets or working dogs commercially must deal with the areas described in paragraph 2letters d–g.[^13]
 
-<sup>1</sup> The practical part of training in accordance with Article 31 paragraph 5, 85 paragraph 2, 97 paragraph 2, 102 paragraph 2 or 103 letter e AniWO must contain practical exercises in handling the animals, care, observation of behaviour, setting up enclosures and hygiene.[^12]
+###### Art. 4a[^14] Content of the practical part
+
+<sup>1</sup> The practical part of training in accordance with Article 31 paragraph 5, 85 paragraph 2, 97 paragraph 2, 102 paragraph 2 or 4 or 103 letter e AniWO must contain practical exercises in handling the animals, care, observation of behaviour, setting up enclosures and hygiene.
 
 <sup>2</sup> The practical part of training in accordance with Article 102 paragraph 5 AniWO must contain practical exercises in handling the animals, care, hygiene and carrying out the procedures on the animal associated with the services.
 
-## Section 1a[^13] Retail Specialists in the Pet Shop Business
+###### Art. 5[^15] Traineeship
+
+<sup>1</sup>
+
+In the case of training in accordance with Article 31 paragraph 5 AniWO and training in accordance with Article 85 paragraph 2 AniWO for the commercial keeping of quails of the species *Coturnix**japonica*, a maximum of 240 hours may be counted towards the traineeship provided:
+
+- a. the keeper provides evidence that he or she has kept animals of the relevant species for at least three years; and
+- b. the competent cantonal enforcement agency has not detected any serious deficiencies during inspections.
+
+<sup>2</sup> In the case of training in accordance with Article 102 paragraph 2 AniWO, a minimum of 240 hours of the traineeship must be completed in an animal shelter with a licence in accordance with Article 101 letter a AniWO. A maximum of 80 hours may be completed in a small animal practice.
+
+<sup>3</sup>
+
+In the case of training in accordance with Article 102 paragraph 4 AniWO, a maximum of 240 hours may be counted towards the traineeship if:
+
+- a. the keeper provides evidence that he or she has been a member of a breeding association for the species concerned and has bred at least five litters during this time; and
+- b. the competent cantonal enforcement agency has not detected any serious deficiencies in the course of inspections.
+
+<sup>4</sup> In the case of training in accordance with Article 102 paragraph 5 AniWO, the training organisation may specify a number of animals on which hoof care must be carried out during the traineeship. The treatment of these animals, together with its documentation, must account for a minimum of 360 hours. 120 hours of practical work may be carried out independently. All treatments must be documented.
+
+## Section 1a[^16] Retail Specialists in the Pet Shop Business
 
 ###### Art. 5a Learning objectives
 
@@ -135,7 +157,7 @@ The objective of training in accordance with Article 103 letter b AniWO must be 
 
 ###### Art. 5b Form and scope
 
-<sup>1</sup> Training consists of a theoretical part and a traineeship with one or more organisations as described in Article 206 AniWO. The traineeship relates to specific animal groups, involving at least four of the animal groups listed in Article 5*d* paragraph 1.
+<sup>1</sup> Training consists of a theoretical part and a traineeship with one or more facilities as described in Article 198*c* AniWO. The traineeship relates to specific animal groups, involving at least four of the animal groups listed in Article 5*d* paragraph 1.[^17]
 
 <sup>2</sup> The theoretical part comprises at least 90 hours, the traineeship at least 40 working days, of which at least ten working days must be devoted to each of four different animal groups listed in Article 5*d*.
 
@@ -191,8 +213,9 @@ The objective of training in accordance with Article 150 AniWO must be to ensure
 The practical part is provided for specific groups of animals and is learned by accompanying an experienced animal transport operator, comprising:
 
 - a. for poultry transport personnel: at least two working days spent on poultry;
+- a<sup>bis</sup>.[^18] for equid transport personnel: at least two working days spent on equids;
 - b. for animal transport personnel who transport pets, laboratory animals or wild animals: at least two working days spent on regularly transported animal species in these animal groups;
-- c. in all other cases at least five working days, of which at least one day must be spent on each of the animal groups listed in Article 9 paragraph 1 letters a–d.[^14]
+- c. in all other cases at least five working days, of which at least one day must be spent on each of the animal groups listed in Article 9 paragraph 1 letters a–d.[^19]
 
 ###### Art. 8 Content of the theoretical part
 
@@ -226,21 +249,22 @@ The practical part is taught with reference to the following specific animal gro
 - c. pigs;
 - d. small ruminants;
 - e. poultry;
-- f.[^15] pets, particularly dogs and cats;
-- g.[^16] laboratory animals; and
-- h.[^17] wild animals.
+- f.[^20] pets, particularly dogs and cats;
+- g.[^21] laboratory animals;
+- h.[^22] wild animals; and
+- i.[^23] equids.
 
 <sup>2</sup> It must contain practical exercises in the handling of animals in situations such as loading and unloading, herding, driving and care of the animals.
 
-## Section 3 Personnel in Slaughterhouse Facilities[^18]
+## Section 3 Personnel in Slaughterhouse Facilities[^24]
 
-###### Art. 10[^19] Learning objectives
+###### Art. 10[^25] Learning objectives
 
 The objective of training in accordance with Article 177 paragraph 2 AniWO must be to ensure that personnel in slaughterhouse facilities handle animals with due care and stun and bleed them correctly.
 
-###### Art. 11[^20] Form and scope
+###### Art. 11[^26] Form and scope
 
-<sup>1</sup> Training comprises a theoretical part and a practical part. The practical part is taught under instruction while working at one or more slaughterhouse facilities[^21]. It relates to specific tasks, involving at least one of the animal groups listed in Article 9 paragraph 1. Persons who perform activities with more than one animal group must receive practical training with at least two of the animal groups listed in Article 9 paragraph 1.
+<sup>1</sup> Training comprises a theoretical part and a practical part. The practical part is taught under instruction while working at one or more slaughterhouse facilities[^27]. It relates to specific tasks, involving at least one of the animal groups listed in Article 9 paragraph 1. Persons who perform activities with more than one animal group must receive practical training with at least two of the animal groups listed in Article 9 paragraph 1.
 
 <sup>2</sup> Persons with a managerial function and animal welfare officers in accordance with Article 177*a* paragraph 3 AniWO must be trained in both areas of activity in accordance with Article 177 paragraph 2 letters a and b AniWO.
 
@@ -285,9 +309,9 @@ The practical part comprises:
 
 ###### Art. 14 Learning objectives
 
-<sup>1</sup> The objective of training in accordance with Article 203 AniWO must be to give trainers of animal keepers in-depth knowledge of the species-specific needs of animals and their appropriate housing.
+<sup>1</sup> The objective of training in accordance with Article 203*a* AniWO must be to give trainers of animal keepers in-depth knowledge of the species-specific needs of animals and their appropriate housing.[^28]
 
-<sup>2</sup> ...[^22]
+<sup>2</sup> ...[^29]
 
 <sup>3</sup> After completing their training, trainers must be able to pass on their knowledge clearly and comprehensibly.
 
@@ -312,7 +336,7 @@ The theoretical part provides basic knowledge of the following:
 
 The practical part provides practical skills in the areas covered by Article 16.
 
-## Section 5 Heads of Laboratory Animal Facilities[^23]
+## Section 5 Heads of Laboratory Animal Facilities[^30]
 
 ###### Art. 18 Learning objectives
 
@@ -332,7 +356,7 @@ Training comprises at least 40 hours in total, of which the theoretical part acc
 
 The practical part teaches the content described in Article 25 letters a–f and the practical implementation of the requirements applicable to an existing laboratory animal facility.
 
-## Section 6 Persons who Conduct Experiments[^24]
+## Section 6 Persons who Conduct Experiments[^31]
 
 ###### Art. 22 Learning objectives
 
@@ -394,13 +418,13 @@ The practical part must contain practical exercises covering:
 - f. working hygienically;
 - g. recognition of the different stages of general anaesthesia and monitoring them, and administration of analgesics and checking analgesia.
 
-## Section 7 Animal Welfare Officers and Study Directors[^25]
+## Section 7 Animal Welfare Officers and Study Directors[^32]
 
-###### Art. 26[^26] Learning objectives
+###### Art. 26[^33] Learning objectives
 
 The objective of training in accordance with Article 129*b* paragraph 1 or 132 paragraph 1 AniWO must be to ensure that animal welfare officers and study directors plan and direct animal experiments correctly and apply the 3R principle.
 
-###### Art. 27[^27] Form and scope
+###### Art. 27[^34] Form and scope
 
 Training consists of a theoretical part and an experimental objective-focused part, each lasting at least 20 hours.
 
@@ -425,9 +449,9 @@ The theoretical part expands the teaching content described in Article 24 and pr
 
 The experimental objective-focused part provides in a suitable form the method- and species-specific knowledge required to ensure that the intended animal experiments are conducted correctly.
 
-# Chapter 3 Training with a Certificate of Competence[^28]
+# Chapter 3 Training with a Certificate of Competence[^35]
 
-## Section 1 Keeping and Caring for Pets and Keeping and Caring for Wild Animals on a Private Basis[^29]
+## Section 1 Keeping and Caring for Pets and Keeping and Caring for Wild Animals on a Private Basis[^36]
 
 ###### Art. 30 Learning objective
 
@@ -443,11 +467,11 @@ Training provides basic knowledge or practical skills in the area of legal found
 
 ## Section 2 ...
 
-###### Art. 33–35[^30]
+###### Art. 33–35[^37]
 
 ## Section 3 Handling Fish and Decapods
 
-###### Art. 36[^31] Learning objectives
+###### Art. 36[^38] Learning objectives
 
 The objective of training in accordance with Article 97 paragraph 3 AniWO must be to ensure that the trained persons know how to handle fish and decapods with due care and avoid unnecessary constraints on them.
 
@@ -463,15 +487,15 @@ Training provides:
 - b. in-depth knowledge of housing requirements, particularly where stocking density is high, and of constraints imposed by marking methods;
 - c. the ability to catch, mark, keep and kill the animals with due care.
 
-## Section 4 Caring for Animals at Fixed-term Events and in Advertising[^32]
+## Section 4 Caring for Animals at Fixed-term Events and in Advertising[^39]
 
-###### Art. 39[^33] Learning objective
+###### Art. 39[^40] Learning objective
 
 The objective of training in accordance with Article 103 letter d AniWO must be to ensure that the persons responsible for caring for animals during fixed-term events or advertising know how to handle them with due care.
 
-###### Art. 40 Form and scope
+###### Art. 40[^41] Form and scope
 
-Training is provided in the form of a course lasting at least three hours or a traineeship during at least three events at a business as described in Article 206 AniWO under the guidance of a person with a corresponding certificate of competence.
+Training is provided in the form of a course lasting at least three hours or a traineeship during at least three events at one or more facilities as described in Article 198*c* AniWO under the guidance of a person with a corresponding certificate of competence.
 
 ###### Art. 41 Content of the training
 
@@ -485,19 +509,19 @@ The objective of training in accordance with Article 32 AniWO must be to ensure 
 
 ###### Art. 43 Form and scope
 
-Training is provided in the form of a theory course lasting at least three hours, followed by practice under the guidance of a veterinarian on the keeper’s own premises.
+Training is provided in the form of a theory course lasting at least three hours, followed by practice under the guidance of a veterinarian on the keeper’s own facility.
 
 ###### Art. 44 Content of the training
 
 <sup>1</sup> Training provides basic knowledge of the legal foundations and anatomy and in-depth knowledge of the stress and pain caused, anaesthesia and surgery.
 
-<sup>2</sup> Practice on the keeper’s own premises must contain exercises in the appropriate preparation of the animal for the intervention, correct dosage and administration of veterinary drugs and the correct performance of the procedure and monitoring of the animal.
+<sup>2</sup> Practice on the keeper’s own facility must contain exercises in the appropriate preparation of the animal for the intervention, correct dosage and administration of veterinary drugs and the correct performance of the procedure and monitoring of the animal.
 
-# Chapter 4[^34] Training in the Use of Equipment for Therapeutic Purposes when Handling Dogs
+# Chapter 4[^42] Training in the Use of Equipment for Therapeutic Purposes when Handling Dogs
 
 ###### Art. 44a Learning objective
 
-The objective of training[^35] in accordance with Article 76 paragraph 3 AniWO must be to ensure that persons who use equipment for therapeutic purposes when handling dogs:
+The objective of training[^43] in accordance with Article 76 paragraph 3 AniWO must be to ensure that persons who use equipment for therapeutic purposes when handling dogs:
 
 - a. know when therapy with such equipment is appropriate; and
 - b. can use this equipment correctly, with due care and with the necessary moderation.
@@ -533,11 +557,11 @@ The traineeship must include practical exercises in:
 - c. methods for dog therapy;
 - d. selection and performance of therapeutic measures likely to produce a successful outcome.
 
-###### Art. 45–48[^36]
+###### Art. 45–48[^44]
 
-# Chapter 5 Continuing Education[^37]
+# Chapter 5 Continuing Education[^45]
 
-###### Art. 49 Purpose of continuing education[^38]
+###### Art. 49 Purpose of continuing education[^46]
 
 The purpose of continuing education is to update specialist knowledge and practical skills in line with the current state of knowledge.
 
@@ -549,13 +573,19 @@ Training may be provided:
 - b. in the form of a traineeship;
 - c. by participating in congresses or workshops.
 
-# Chapter 6 Procedure[^39]
+# Chapter 6 Procedure[^47]
 
-## Section 1 Principles of Conducting Training Courses[^40]
+## Section 1 Principles of Conducting Training Courses[^48]
 
-###### Art. 51[^41] Course documentation
+###### Art. 51[^49] Course documentation
 
 Any person who provides training must issue participants with written documents containing the material learned.
+
+###### Art. 51a[^50] Online teaching
+
+<sup>1</sup> The theory part of training may be taught in its entirety via an online teaching platform, provided the participants can be clearly identified.
+
+<sup>2</sup> Teaching by other electronic means, in particular by video conference, may account for a maximum of one quarter of the theory part of training.
 
 ###### Art. 52 Training management
 
@@ -565,9 +595,9 @@ The learning outcome is evaluated and documented after the theoretical part has 
 
 Practical exercises during training are performed under supervision by carrying out the day-to-day work in an animal housing facility. No procedures may be carried out on animals purely for training purposes unless that procedure has been approved as an animal experiment in accordance with Article 141 AniWO.
 
-## Section 2 Evidence of Training and Continuing Education[^42]
+## Section 2 Evidence of Training and Continuing Education[^51]
 
-###### Art. 54[^43] Evidence of training or of a course
+###### Art. 54[^52] Evidence of training or of a course
 
 The confirmation that provides evidence of training in accordance with Article 197 AniWO or of a course in accordance with Article 198 paragraph 2 AniWO must contain at least the following information:
 
@@ -578,7 +608,7 @@ The confirmation that provides evidence of training in accordance with Article 1
 
 ###### Art. 55 Evidence of a traineeship
 
-The confirmation that provides evidence of a traineeship in accordance with Article 198 paragraph 2 AniWO must contain at least the following information:[^44]
+The confirmation that provides evidence of a traineeship in accordance with Article 198 paragraph 2 AniWO must contain at least the following information:[^53]
 
 - a. the name, address, training and practical experience of the person responsible for looking after the trainee;
 - b. the details of the stock and form of use of the animal housing facility;
@@ -602,19 +632,15 @@ Confirmation of participation in continuing education must contain at least the 
 - b. the title and duration of the continuing education, with the place in which it was carried out and the date;
 - c. the name of the participant.
 
-# Chapter 7 Examination Regulations[^45]
+# Chapter 7 Examination Regulations[^54]
 
 ## Section 1 Organisation of Examinations
 
-###### Art. 58 Conduct of the examination
+###### Art. 58[^55] Conduct of the examinations
 
-<sup>1</sup> The organisations that offer specialist training independent of vocational training shall conduct the examinations that complete this training.[^46]
+<sup>1</sup> The training organisations in accordance with Article 198*a* AniWO shall conduct the examinations that complete the specialist training independent of vocational training.
 
-<sup>2</sup> The training facilities described in Article 205 AniWO shall conduct the examination that completes the training of trainers of animal keepers.
-
-<sup>3</sup> The cantons shall conduct the examinations in accordance with Article 76 paragraph 3 AniWO to gain approval to use equipment for therapeutic purposes when handling dogs.[^47]
-
-<sup>4</sup> ...[^48]
+<sup>2</sup> The cantons or the organisations that they engage shall conduct the examinations in accordance with Article 76 paragraph 3 AniWO to gain approval to use equipment for therapeutic purposes when handling dogs.
 
 ###### Art. 59 Examination supervisory board
 
@@ -622,11 +648,13 @@ Confirmation of participation in continuing education must contain at least the 
 
 <sup>2</sup> The examination supervisory board shall comprise at least three members who fulfil the requirements on examination experts stipulated in Article 60.
 
+<sup>3</sup> The examination supervisory board is responsible for the proper conduct of the examination in accordance with the examination regulations.[^56]
+
 ###### Art. 60 Examination experts
 
 <sup>1</sup> The organisers nominate examination experts who fulfil at least the requirements stipulated in Article 203 AniWO for the subjects to be examined.
 
-<sup>2</sup> In addition to the examination expert, at least one further independent person must be present in an advisory capacity when the examination is held.
+<sup>2</sup> In addition to the examination expert, at least one further independent person must be present when the examination is held. In the case of the oral examination, these persons must meet the requirements of Article 203 AniWO.[^57]
 
 <sup>3</sup> The results of and particular observations made during the examination, including objections raised by the candidates, shall be recorded in writing and signed by the inspecting person and the advisor.
 
@@ -640,19 +668,19 @@ Confirmation of participation in continuing education must contain at least the 
 
 <sup>1</sup> Candidates register with the organisation conducting the examination, providing evidence that the prescribed training courses have been attended.
 
-<sup>2</sup> The training facility conducting the examination decides whether candidates are allowed to sit the examination.
+<sup>2</sup> The training organisation conducting the examination decides whether candidates are allowed to sit the examination.[^58]
 
 ###### Art. 63 Evaluation
 
 <sup>1</sup> The evaluation is expressed in whole and half marks. 6 is the highest mark, 1 the lowest. The pass mark is 4.
 
-<sup>2</sup> The examination at the end of specialised training not leading to a vocational qualification has been passed if the average mark is at least 4; no mark for an individual part of the examination may be below 3.[^49]<sup>3</sup>
+<sup>2</sup> The examination at the end of specialised training not leading to a vocational qualification has been passed if the average mark is at least 4; no mark for an individual part of the examination may be below 3.[^59]<sup>3</sup>
 
-<sup>3</sup> The examination at the end of the specialised training not leading to a vocational qualification for animal transport personnel and personnel in slaughterhouse facilities has been passed if the candidate has achieved a mark of at least 4.[^50]
+<sup>3</sup> The examination at the end of the specialised training not leading to a vocational qualification for animal transport personnel and personnel in slaughterhouse facilities has been passed if the candidate has achieved a mark of at least 4.[^60]
 
-<sup>4</sup> The examination to gain approval to use equipment for therapeutic purposes when handling dogs in accordance with Article 76 paragraph 3 AniWO has been passed if the average mark is at least 4.[^51]
+<sup>4</sup> The examination to gain approval to use equipment for therapeutic purposes when handling dogs in accordance with Article 76 paragraph 3 AniWO has been passed if the average mark is at least 4.[^61]
 
-<sup>5</sup> ...[^52]
+<sup>5</sup> ...[^62]
 
 ###### Art. 64 Retaking an examination
 
@@ -670,7 +698,7 @@ A person who has passed the examination receives a certificate from the organisa
 - d. details of the training completed by the examination;
 - e. the place, date, name and signature of the examination organiser.
 
-## Section 2[^53] Form, Content and Duration of Examinations
+## Section 2[^63] Form, Content and Duration of Examinations
 
 ###### Art. 66 Form and duration of the examination
 
@@ -688,17 +716,17 @@ A person who has passed the examination receives a certificate from the organisa
 
 Repealed
 
-# Chapter 8 Final Provisions[^54]
+# Chapter 8 Final Provisions[^64]
 
 ###### Art. 70 Repeal of existing law
 
-The Ordinance of 22 August 1986[^55] on the VET Diploma for Animal Care Workers (ACWO) is repealed.
+The Ordinance of 22 August 1986[^65] on the VET Diploma for Animal Care Workers (ACWO) is repealed.
 
 ###### Art. 71 Transitional provisions
 
-<sup>1</sup> Training to obtain a certificate of competency in accordance with Article 13 ACWO[^56] that is started before 1 October 2008 shall be provided in accordance with the previous law.
+<sup>1</sup> Training to obtain a certificate of competency in accordance with Article 13 ACWO[^66] that is started before 1 October 2008 shall be provided in accordance with the previous law.
 
-<sup>2</sup> Training for trainers of animal keepers completed before 1 October 2008 and many years of relevant experience will be counted appropriately towards corresponding training in accordance with this Ordinance by the training facility in accordance with Article 205 AniWO.
+<sup>2</sup> …[^67]
 
 ###### Art. 72 Commencement
 
@@ -707,56 +735,67 @@ This Ordinance comes into force on 1 October 2008.
 [^1]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
 [^2]: The name of the administrative unit was modified in accordance with Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937), with effect from 1 Jan. 2013.
 [^3]: SR 455.1
-[^4]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^5]: SR 923.01
-[^6]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^7]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^8]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^9]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^10]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^11]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^12]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^13]: Inserted by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^14]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^15]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^16]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^17]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^18]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^19]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^20]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^21]: Term in accordance with No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627). This modification has been made throughout the text.
-[^22]: Repealed by No I of the FDHA Ordinance of 23 Nov. 2016, with effect from 1 Jan. 2017 (AS 2016 4873).
-[^23]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^4]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^5]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^6]: SR 923.01
+[^7]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^8]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^9]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^10]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^11]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^12]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^13]: Inserted by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^14]: Inserted by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^15]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^16]: Inserted by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^17]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^18]: Inserted by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^19]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^20]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^21]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^22]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^23]: Inserted by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
 [^24]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^25]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^26]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^27]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^28]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^29]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^30]: Repealed by No I of the FDHA Ordinance of 23 Nov. 2016, with effect from 1 Jan. 2017 (AS 2016 4873).
+[^26]: Amended by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^27]: Term in accordance with No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627). This modification has been made throughout the text.
+[^28]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^29]: Repealed by No I of the FDHA Ordinance of 23 Nov. 2016, with effect from 1 Jan. 2017 (AS 2016 4873).
+[^30]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^31]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^32]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^33]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^34]: Originally 4a. Chapter inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^35]: Tern amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627). This amendment has been made throughout the text.
-[^36]: Repealed by No I of the FDHA Ordinance of 10 Nov. 2018, with effect from 1 March 2018 (AS 2018 627).
-[^37]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^38]: Term amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627). This amendment has been made throughout the text.
+[^34]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^35]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^36]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^37]: Repealed by No I of the FDHA Ordinance of 23 Nov. 2016, with effect from 1 Jan. 2017 (AS 2016 4873).
+[^38]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^39]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^40]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^41]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^42]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^43]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^44]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^41]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^42]: Originally 4a. Chapter inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^43]: Tern amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627). This amendment has been made throughout the text.
+[^44]: Repealed by No I of the FDHA Ordinance of 10 Nov. 2018, with effect from 1 March 2018 (AS 2018 627).
 [^45]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^46]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^47]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^48]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013 (AS 2013 3781). Repealed by No I of the FDHA Ordinance of 10 Jan. 2018, with effect from 1 March 2018 (AS 2018 627).
+[^46]: Term amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627). This amendment has been made throughout the text.
+[^47]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^48]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^49]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^50]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^51]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
-[^52]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013 (AS 2013 3781). Repealed by No I of the FDHA Ordinance of 10 Jan. 2018, with effect from 1 March 2018 (AS 2018 627).
+[^50]: Inserted by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^51]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^52]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^53]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
 [^54]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
-[^55]: [AS 1986 1511]
-[^56]: [AS 1986 1511]
+[^55]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^56]: Inserted by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^57]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^58]: Amended by No I of the FDHA O of 20 Dec. 2024, in force since 1 Feb. 2025 (AS 2025 22).
+[^59]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^60]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^61]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3781).
+[^62]: Inserted by No I of the FDHA Ordinance of 23 Oct. 2013 (AS 2013 3781). Repealed by No I of the FDHA Ordinance of 10 Jan. 2018, with effect from 1 March 2018 (AS 2018 627).
+[^63]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^64]: Amended by No I of the FDHA Ordinance of 10 Jan. 2018, in force since 1 March 2018 (AS 2018 627).
+[^65]: [AS 1986 1511]
+[^66]: [AS 1986 1511]
+[^67]: Repealed by No I of the FDHA O of 20 Dec. 2024, with effect from 1 Feb. 2025 (AS 2025 22).
