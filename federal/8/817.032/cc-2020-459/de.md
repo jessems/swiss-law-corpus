@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV)"
 short: "MNKPV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20240201-de-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den mehrjährigen nationalen Kontrollplan <br>für die Lebe
 
 (MNKPV)
 
-vom 27. Mai 2020 (Stand am 1. Februar 2024)
+vom 27. Mai 2020 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -338,13 +338,14 @@ Anhang 1
 | 2.7 | Besamungs- und Deckstation für andere Huftiere als Pferde | 0.5 |
 | 2.8 | Sammelstelle für lose Agrarerzeugnisse | 8 |
 | 2.9 | Milchsammelstelle | 4 |
-| 2.10 | Grossbetrieb nach Artikel 3 Buchstabe l der Verordnung vom 16. Dezember 2016[^25] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
-| 2.11 | Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK | 2 |
-| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der <br>Verordnung vom 25. Mai 2011[^26] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
-| 2.13 | Verarbeitungsbetrieb im Bereich tierische Nebenprodukte nach Artikel 6 VTNP | 1 |
-| 2.14 | Sammelstelle von tierischen Nebenprodukten; Zwischenlagerung | 2 |
-| 2.15 | Detailhandelsbetrieb oder tierärztliche Privatapotheke, der <br>oder die Arzneimittel für Nutztiere führt | 5 |
-| 2.16 | Detailhandelsbetrieb oder tierärztliche Privatapotheke von Heimtierarztpraxen, der oder die keine Arzneimittel für Nutztiere führt | 10 |
+| 2.10 | Grossbetrieb nach Artikel 3 Buchstabe l der Verordnung vom 16. Dezember 2016[^25] über das Schlachten und die Fleischkontrolle (VSFK) | <br><br>1 |
+| 2.11 | Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m VSFK | <br>2 |
+| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der <br>Verordnung vom 25. Mai 2011[^26] über tierische Nebenprodukte (VTNP)verarbeitet | <br><br>1 |
+| 2.13 | Verarbeitungsbetrieb im Bereich tierische Nebenprodukte nach Artikel 6 VTNP | <br>1 |
+| 2.14 | Sammelstelle von tierischen Nebenprodukten; Zwischenlagerung | <br>2 |
+| 2.15 | Detailhandelsbetrieb oder tierärztliche Privatapotheke, der <br>oder die Arzneimittel für Nutztiere führt | <br>5 |
+| 2.16 | Detailhandelsbetrieb oder tierärztliche Privatapotheke von Heimtierarztpraxen, der oder die keine Arzneimittel für Nutztiere führt | <br><br>10 |
+| 2.17 | Viehhandelsunternehmen | 2 |
 
 ## Liste 3:<br>Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^27] unterstehen
 
