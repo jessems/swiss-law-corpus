@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250052/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -518,45 +518,18 @@ enfants.
 
 sociale est allouée de la même manière qu'à un couple marié.
 SECTION 7 : Frais de placement
-Placements
-d'enfants
-a) Placement
-familial ordinaire
-
-Art. 36 1 Pour un enfant ne présentant pas de difficultés particulières placé
-dans une famille d'accueil sans formation en éducation spécialisée, le
-montant admis à la répartition des dépenses de l'action sociale s'élève à
-1 000 francs par mois.
-2 Un supplément éducatif de 300 francs par mois est octroyé pour chaque
-
-enfant.
-3 Si des motifs particuliers dûment établis justifient une prise en charge plus
-
-lourde, le supplément éducatif de 300 francs peut être doublé.
-b) Placement
-dans une famille
-spécialisée
-
-Art. 37 Lorsque le placement doit s'effectuer dans une famille possédant
-une formation en éducation spécialisée, le montant admis à la répartition des
-dépenses de l'action sociale s'élève au maximum à 105 francs par jour, pour
-autant que la personne chargée de l'accueil soit au bénéfice de la formation
-requise.
-9
-
-850.111.1
-
-c) Placement
-dans des
-institutions non
+Art. 36 et 3714)
+Placement dans
+des institutions
+non
 subventionnées
 
 Art. 38
 Pour le placement d'enfants dans des institutions non
 subventionnées, l'autorité d'aide sociale statue de cas en cas.
 
-d) Obligation
-des parents et
+Obligation des
+parents et
 allocations
 familiales
 
@@ -568,6 +541,11 @@ pension dans les institutions jurassiennes.5)
 
 revenus insuffisants, les allocations familiales sont utilisées en priorité pour
 les frais de placement de l'enfant.
+
+9
+
+850.111.1
+
 Placements
 d'adultes
 
@@ -593,10 +571,6 @@ de moins de quatre ans et qui bénéficient d'un supplément d'intégration de
 300 francs en février 2017 conservent celui-ci jusqu'en juillet 2017. Ce
 supplément est réduit à 150 francs d'août à décembre 2017.
 
-10
-
-850.111.1
-
 Entrée en
 vigueur et
 abrogation
@@ -612,14 +586,24 @@ Le président : Claude Hêche
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+3)
+4)
 
 RSJU 850.1
 RSJU 832.115
-3) RS 210
-4) Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le
+RS 210
+Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le
 1er février 2011. Nouveaux montants selon le ch. I de l'arrêté du 18 décembre 2012, en
 vigueur depuis le 1er mars 2013.
-5) Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
+
+10
+
+850.111.1
+
+5)
+
+Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 6) Abrogé par le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1 er mars 2013
 7) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
@@ -635,7 +619,8 @@ vigueur depuis le 1er juillet 2021.
 13) Nouveau(x) montant(s) selon le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis
 le 1er janvier 2023. Nouveau(x) montant(s) selon le ch. I de l'arrêté du 25 juin 2024, en
 vigueur depuis le 1er janvier 2025
-2)
+14) Abrogés par le ch. I de l'arrêté du 12 novembre 2024, en vigueur depuis le 1er février
+2025
 
 11
 
