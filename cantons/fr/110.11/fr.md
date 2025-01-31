@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.11"
 title: "Verordnung über die Durchführung von statistischen Erhebungen des Kantons"
 lang: "fr"
-version: "2020-03-03"
-source: "https://www.lexfind.ch/tolv/220575/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.11
 Ordonnance concernant l'exécution des relevés statistiques
 cantonaux (ORStat)
-du 03.03.2020 (version entrée en vigueur le 03.03.2020)
+du 03.03.2020 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 7 février 2006 sur la statistique cantonale (LStat), notamment les
@@ -60,9 +60,8 @@ l'exploitation de données administratives au sens de l'article 5 al. 2 LStat.
 Art. 2
 Organes responsables des relevés
 1
-Les organes responsables des relevés sont le Service de la statistique (ciaprès: le Service), en tant qu'organe central de la statistique cantonale, ainsi
-que, pour les relevés dont elles ont la charge, les unités de l'administration
-cantonale et les institutions mentionnées dans l'Annexe 1.
+Les organes responsables des relevés sont le Service de la statistique et de la
+donnée (ci-après: le Service), en tant qu'organe central de la statistique cantonale, ainsi que, pour les relevés dont elles ont la charge, les unités de l'administration cantonale et les institutions mentionnées dans l'Annexe 1.
 Art. 3
 Exécution
 1
@@ -208,10 +207,11 @@ Emoluments
 1
 Les émoluments selon l'article 22 LStat sont perçus par le Service.
 A1
+1
 
 ANNEXE 1 – Liste des relevés (art. 1 al. 1)
+Enquête sur les logements réalisée sur la base des états locatifs
 
-1 Enquête sur les logements réalisée sur la base des états locatifs
 Art. A1-1 Organe responsable de l'enquête
 1
 Haute Ecole de gestion de Fribourg (HEG-FR)
@@ -303,9 +303,9 @@ Relevés statistiques cantonaux – O
 
 Art. A1-10 Dispositions particulières
 1
-Appariement des données collectées: Les données sont appariées par le Service cantonal de la statistique avec le Registre des bâtiments et logements
-(RegBL) de l'Office fédéral de la statistique en vertu d'un contrat entre la
-Confédération et l'Etat de Fribourg, ainsi qu'avec le registre cantonal des habitants (FriPers).
+Appariement des données collectées: Les données sont appariées par le Service de la statistique et de la donnée avec le Registre des bâtiments et logements (RegBL) de l'Office fédéral de la statistique en vertu d'un contrat entre
+la Confédération et l'Etat de Fribourg, ainsi qu'avec le registre cantonal des
+habitants (FriPers).
 2
 Partenariat public-privé: L'enquête s'inscrit dans le système d'information
 de référence au service de l'immobilier régional. Son utilité est reconnue par
@@ -329,38 +329,58 @@ Adoption
 Elément touché
 
 03.03.2020
+07.01.2025
+07.01.2025
 
 Acte
+Art. 2 al. 1
+Art. A1-10 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 03.03.2020
+01.02.2025
+01.02.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 03.03.2020
+01.02.2025
+01.02.2025
 
 Source (ROF depuis 2002)
 
 2020_025
+2025_003
+2025_003
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
+Art. A1-10 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 03.03.2020
+07.01.2025
+07.01.2025
 
 8
 
 2020_025
+2025_003
+2025_003

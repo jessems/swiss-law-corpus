@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.11"
 title: "Verordnung über die Durchführung von statistischen Erhebungen des Kantons"
 lang: "de"
-version: "2020-03-03"
-source: "https://www.lexfind.ch/tolv/220575/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.11
 Verordnung über die Durchführung von statistischen
 Erhebungen des Kantons (StatEV)
-vom 03.03.2020 (Fassung in Kraft getreten am 03.03.2020)
+vom 03.03.2020 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 7. Februar 2006 über die kantonale Statistik
@@ -57,7 +57,8 @@ Artikel 5 Abs. 2 StatG.
 Art. 2
 Erhebungsorgane
 1
-Die Erhebungsorgane sind das Amt für Statistik (das Amt) als zentrale Statistikstelle des Kantons und die Verwaltungseinheiten und Institutionen gemäss Anhang 1 für die Erhebungen in ihrem Zuständigkeitsgebiet.
+Die Erhebungsorgane sind das Amt für Statistik und Daten (das Amt) als
+zentrale Statistikstelle des Kantons und die Verwaltungseinheiten und Institutionen gemäss Anhang 1 für die Erhebungen in ihrem Zuständigkeitsgebiet.
 Art. 3
 Durchführung
 1
@@ -305,8 +306,7 @@ Art. A1-9 Kosten
 110'000 Franken pro Jahr, die von den strategischen Mitgliedern des Vereins des Wohnungs- und Immobilienmonitors Freiburg gemäss Projektvereinbarung finanziert werden.
 Art. A1-10 Besondere Bestimmungen
 1
-Verknüpfung der gesammelten Daten: Die Daten werden vom kantonalen
-Amt für Statistik gestützt auf einen Vertrag zwischen dem Bund und dem
+Verknüpfung der gesammelten Daten: Die Daten werden vom Amt für Statistik und Daten gestützt auf einen Vertrag zwischen dem Bund und dem
 Kanton Freiburg mit dem Gebäude- und Wohnungsregister (GWR) des Bundesamts für Statistik und mit dem kantonalen Einwohnerregister (FriPers)
 verknüpft.
 2
@@ -327,29 +327,53 @@ Statistische Erhebungen des Kantons – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.03.2020
+07.01.2025
+07.01.2025
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. A1-10 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 03.03.2020
+01.02.2025
+01.02.2025
+
+Quelle (ASF seit 2002)
 2020_025
+2025_003
+2025_003
+
+Inkrafttreten
+03.03.2020
+01.02.2025
+01.02.2025
+
+Quelle (ASF seit 2002)
+2020_025
+2025_003
+2025_003
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. A1-10 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 03.03.2020
+07.01.2025
+07.01.2025
 
 8
-
-Inkrafttreten Quelle (ASF seit 2002)
-03.03.2020
-2020_025
