@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "111.11"
 title: "Verordnung über die zivilrechtliche Bevölkerung"
 lang: "fr"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.11/versions/8031/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.11/versions/8149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5608"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la population dite légale
 
-du 16.08.2011 (version entrée en vigueur le 01.07.2024)
+du 16.08.2011 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,9 +39,9 @@ Arrête:
 
 ###### Art. 1 Définition
 
-<sup>1</sup> Sous réserve des alinéas 2 et 3 du présent article, la population dite légale correspond à la population résidante permanente établie annuellement, conformément à l'article 2 let. d de l'ordonnance sur le recensement fédéral de la population (RS 431.112.1).
+<sup>1</sup> Sous réserve des alinéas 2 et 3 du présent article, la population dite légale correspond à la population résidante permanente établie annuellement, conformément à l'article 2 let. d de l'ordonnance sur le recensement fédéral de la population (RS 431.112.1)[^1].
 
-<sup>2</sup> Les effectifs de la population dite légale peuvent être ajustés en cas d'erreurs ou d'imprécisions avérées de la population résidante permanente portées à la connaissance du Service de la statistique du canton de Fribourg et ne pouvant plus être prises en compte par l'Office fédéral de la statistique.
+<sup>2</sup> Les effectifs de la population dite légale peuvent être ajustés en cas d'erreurs ou d'imprécisions avérées de la population résidante permanente portées à la connaissance du Service de la statistique et de la donnée du canton de Fribourg et ne pouvant plus être prises en compte par l'Office fédéral de la statistique.
 
 <sup>3</sup> Les requérants et requérantes d'asile, les personnes admises à titre provisoire et les personnes à protéger logées dans un centre d'hébergement de requérants d'asile ainsi que les réfugié-e-s logés dans un centre d'hébergement, de formation et d'intégration ne sont pas comptés dans la population dite légale, cela quels que soient le type de permis dont ils bénéficient et la durée totale de leur séjour en Suisse.
 
@@ -82,6 +82,7 @@ Arrête:
 | 09.10.2017 | Art. 1 | modifié | 01.10.2017 | 2017_079 |
 | 24.06.2024 | Préambule | modifié | 01.07.2024 | 2024_049 |
 | 24.06.2024 | Art. 1 al. 3 | modifié | 01.07.2024 | 2024_049 |
+| 07.01.2025 | Art. 1 al. 2 | modifié | 01.02.2025 | 2025_003 |
 
 # Tableau des modifications – Par article
 
@@ -91,4 +92,7 @@ Arrête:
 | Préambule | modifié | 09.10.2017 | 01.10.2017 | 2017_079 |
 | Préambule | modifié | 24.06.2024 | 01.07.2024 | 2024_049 |
 | Art. 1 | modifié | 09.10.2017 | 01.10.2017 | 2017_079 |
+| Art. 1 al. 2 | modifié | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 1 al. 3 | modifié | 24.06.2024 | 01.07.2024 | 2024_049 |
+
+[^1]: RS 431.112.1

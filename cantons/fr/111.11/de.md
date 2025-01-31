@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "111.11"
 title: "Verordnung über die zivilrechtliche Bevölkerung"
 lang: "de"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.11/versions/8031/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.11/versions/8149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5608"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die zivilrechtliche Bevölkerung
 
-vom 16.08.2011 (Fassung in Kraft getreten am 01.07.2024)
+vom 16.08.2011 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,9 +39,9 @@ beschliesst:
 
 ###### Art. 1 Definition
 
-<sup>1</sup> Die zivilrechtliche Bevölkerung entspricht der jährlich erhobenen ständigen Wohnbevölkerung gemäss Artikel 2 Bst. d der Verordnung über die eidgenössische Volkszählung (SR 431.112.1); die Absätze 2 und 3 bleiben vorbehalten.
+<sup>1</sup> Die zivilrechtliche Bevölkerung entspricht der jährlich erhobenen ständigen Wohnbevölkerung gemäss Artikel 2 Bst. d der Verordnung über die eidgenössische Volkszählung (SR 431.112.1)[^1]; die Absätze 2 und 3 bleiben vorbehalten.
 
-<sup>2</sup> Der Bestand der zivilrechtlichen Bevölkerung kann angepasst werden, falls das Amt für Statistik des Kantons Freiburg Kenntnis von erwiesenen Fehlern oder Ungenauigkeiten im Bestand der ständigen Wohnbevölkerung hat, die das Bundesamt für Statistik nicht mehr berücksichtigen kann.
+<sup>2</sup> Der Bestand der zivilrechtlichen Bevölkerung kann angepasst werden, falls das Amt für Statistik und Daten des Kantons Freiburg Kenntnis von erwiesenen Fehlern oder Ungenauigkeiten im Bestand der ständigen Wohnbevölkerung hat, die das Bundesamt für Statistik nicht mehr berücksichtigen kann.
 
 <sup>3</sup> Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige, die in einer Asylunterkunft wohnen, sowie Flüchtlinge, die in einem Beherbergungs-, Ausbildungs- und Integrationszentrum untergebracht sind, zählen unabhängig von der Art der Aufenthaltsbewilligung und der Gesamtaufenthaltsdauer in der Schweiz nicht zur zivilrechtlichen Bevölkerung.
 
@@ -82,6 +82,7 @@ beschliesst:
 | 09.10.2017 | Art. 1 | geändert | 01.10.2017 | 2017_079 |
 | 24.06.2024 | Ingress | geändert | 01.07.2024 | 2024_049 |
 | 24.06.2024 | Art. 1 Abs. 3 | geändert | 01.07.2024 | 2024_049 |
+| 07.01.2025 | Art. 1 Abs. 2 | geändert | 01.02.2025 | 2025_003 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -91,4 +92,7 @@ beschliesst:
 | Ingress | geändert | 09.10.2017 | 01.10.2017 | 2017_079 |
 | Ingress | geändert | 24.06.2024 | 01.07.2024 | 2024_049 |
 | Art. 1 | geändert | 09.10.2017 | 01.10.2017 | 2017_079 |
+| Art. 1 Abs. 2 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 1 Abs. 3 | geändert | 24.06.2024 | 01.07.2024 | 2024_049 |
+
+[^1]: SR 431.112.1
