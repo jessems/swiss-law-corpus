@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20230701-de-xml-4.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20250201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Wasser- und Zugvogelreservate <br>von internationaler u
 
 (WZVV)
 
-vom 21. Januar 1991 (Stand am 1. Juli 2023)
+vom 21. Januar 1991 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -71,7 +71,13 @@ In den Wasser- und Zugvogelreservaten gelten folgende allgemeine Bestimmungen:
 - d. Das Tragen und Aufbewahren von Waffen und Fallen ist verboten. Die Kantone können für Personen, die innerhalb des Gebiets wohnen, Ausnahmen gestatten. Auf Wegen und Strassen dürfen Jagdberechtigte während der Jagd und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiess- und Inspektionspflicht) das Gebiet mit ungeladenen Waffen durchqueren.
 - e.[^13] Militärische Übungen mit scharfer oder Übungsmunition sowie das Starten und das Landen mit militärischen Luftfahrzeugen zu Ausbildungs- und Übungszwecken sind verboten. Vorbehalten sind die vertraglich geregelte Benützung besonderer Schiessplätze und militärischer Anlagen sowie von der Luftwaffe im Einvernehmen mit dem BAFU[^14] festgelegte abweichende Regelungen für militärische Luftfahrzeuge.
 - f.[^15] Das Abfliegen und Landen mit zivilen, bemannten Luftfahrzeugen ist verboten, ausser im Rahmen des Betriebs von bestehenden Flugplätzen sowie nach den Bestimmungen der Artikel 19 Absatz 3 Buchstabe a und 28 Absatz 1 der Aussenlandeverordnung vom 14. Mai 2014[^16].
-- [tab] f<sup>bis</sup>.[^17] Der Betrieb von zivilen, unbemannten Luftfahrzeugen ist verboten.
+- f<sup>bis</sup>.[^17]
+  Der Betrieb von zivilen, unbemannten Luftfahrzeugen ist verboten; vorbehalten sind polizeiliche Einsätze sowie Einsätze zur Rettung von Menschen; zusätzlich können die Kantone Ausnahmen bewilligen für:
+  - 1. die wissenschaftliche Forschung;
+  - 2. Programme zur Überwachung der Bestände von Tieren und der Lebensräume;
+  - 3. Inspektionen an Infrastrukturen;
+  - 4. Foto- oder Filmaufnahmen im Rahmen einer bewilligten Veranstaltung gemäss Absatz 2 sowie Foto- oder Filmaufnahmen im öffentlichen Interesse;
+  - 5. die Rehkitzrettung.
 - g.[^18] Das Fahren mit Drachensegelbrettern oder ähnlichen Geräten und der Betrieb von Modellbooten sind verboten.
 - h.[^19] Die Kantone können besondere Massnahmen zur Förderung und zum Schutz der Fischbestände (fischereiliche Hegemassnahmen) bewilligen, sofern dadurch die Zielsetzung der Wasser- und Zugvogelreservate nicht beeinträchtigt wird.
 
@@ -191,9 +197,9 @@ Die kantonale Fachstelle weist den Reservatsaufsehern folgende Aufgaben zu:
 
 <sup>2</sup> Das BAFU führt für die besondern Belange der Wasser- und Zugvogelreservate Weiterbildungskurse durch.
 
-# 5. Abschnitt:[^39] Abgeltungen
+# 5. Abschnitt:[^39] Abgeltungen und Finanzhilfen[^40]
 
-###### Art. 14 Aufsicht
+###### Art. 14 Abgeltung für die Aufsicht[^41]
 
 <sup>1</sup>
 
@@ -211,7 +217,7 @@ Der Grundbeitrag beträgt pro Jahr:
 - a. für alle Reservate von internationaler Bedeutung: 28 000 Franken;
 - b. für alle Reservate von nationaler Bedeutung: 14 000 Franken.
 
-###### Art. 15 Wildschäden
+###### Art. 15 Abgeltung für Wildschäden[^42]
 
 <sup>1</sup>
 
@@ -229,7 +235,11 @@ Die Höhe der Abgeltungen richtet sich:
 
 <sup>3</sup> Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
 
-<sup>4</sup> Werden trotz ihrer Erforderlichkeit und Zweckmässigkeit keine Massnahmen nach Artikel 8 oder 9 getroffen, so können die Abgeltungen verweigert oder zurückgefordert werden.[^40]
+<sup>4</sup> Werden trotz ihrer Erforderlichkeit und Zweckmässigkeit keine Massnahmen nach Artikel 8 oder 9 getroffen, so können die Abgeltungen verweigert oder zurückgefordert werden.[^43]
+
+###### Art. 15a[^44] Finanzhilfen für Massnahmen zur Arten- und Lebensraumförderung
+
+Die Höhe der globalen Finanzhilfen an die Kosten der Planung und Umsetzung von Massnahmen für die Arten- und Lebensraumförderung in den Reservaten nach Anhang 1 sowie in Reservaten nach Artikel 11 Absatz 4 des Jagdgesetzes wird zwischen dem Bund und den betroffenen Kantonen vereinbart; sie richtet sich nach dem Umfang, der Qualität, der Komplexität und der Wirksamkeit der Massnahmen.
 
 ###### Art. 16
 
@@ -241,7 +251,7 @@ Die Höhe der Abgeltungen richtet sich:
 
 <sup>2</sup> Es erlässt Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 
-<sup>3</sup> Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die Artikel 10–11 der Verordnung vom 16. Januar 1991[^41] über den Natur- und Heimatschutz sinngemäss.
+<sup>3</sup> Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die Artikel 10–11 der Verordnung vom 16. Januar 1991[^45] über den Natur- und Heimatschutz sinngemäss.
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -316,7 +326,7 @@ Anhang 2
 [^14]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^15]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^16]: SR 748.132.3
-[^17]: Eingefügt durch Anhang Ziff. 7 der Aussenlandeverordnung vom 14. Mai 2014 (AS 2014 1339). Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^17]: Eingefügt durch Anhang Ziff. 7 der Aussenlandeverordnung vom 14. Mai 2014 (AS 2014 1339). Fassung gemäss Anhang Ziff. 2 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
 [^18]: Eingefügt durch Ziff. I der V vom 13. Mai 2009 (AS 2009 2525). Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^19]: Eingefügt durch Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
 [^20]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
@@ -331,7 +341,7 @@ Anhang 2
 [^29]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^30]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^31]: SR 922.01
-[^32]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2179).
+[^32]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^33]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^34]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^35]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
@@ -339,5 +349,9 @@ Anhang 2
 [^37]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^38]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^39]: Fassung gemäss Ziff. I 23 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^40]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
-[^41]: SR 451.1
+[^40]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^41]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^42]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^43]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
+[^44]: Eingefügt durch Anhang Ziff. 2 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^45]: SR 451.1
