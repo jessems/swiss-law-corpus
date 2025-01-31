@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249142/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2025)
+Vom 21. März 2006 (Stand 1. Februar 2025)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -619,54 +619,59 @@ Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 A1. Anhang I: Aufgabenbereiche der Departemente und der
 Staatskanzlei (Art. 23 Abs. 2)
-Art. A1-1 Staatskanzlei
+Art. A1-1 * …
+Art. A1-1a *
+
+Staatskanzlei
+
 Zu den Aufgaben der Staatskanzlei gehören insbesondere:
 a.
-Sekretariat und juristische Betreuung Regierungsrat,
+Regierungsgeschäfte (Vorbereitung, Protokoll, Controlling),
 b.
-Koordination der Vorbereitung von Regierungsgeschäften durch
-die Departemente,
+Beschwerdeverfahren,
 c.
-Controlling Regierungsgeschäfte (ohne Finanzen),
+Verwaltungsinterne Rechtsberatung,
 d.
-Parlamentsdienst,
+Rechtssetzung (Betreuung Gesetzessammlung),
 e.
-Verbindung und Koordination zwischen Regierungsrat und Landrat,
+Politische Kommunikation (Unterstützung, Betreuung Newsroom,
+Social Media),
 f.
-Wahlen und Abstimmungen,
-g. *
-Information und Kommunikation,
+Kantonsmarketing (Koordination),
+g.
+Digitale Transformation (Planung, Controlling),
 h.
-juristische Beratung der Departemente ohne eigenes juristisches
-Personal,
-i. *
-Gesetzessammlung und amtliche Publikationen,
-k. *
-…
+Serviceportal und Geschäftsverwaltung (Anlaufstelle, Betreuung),
+i.
+Redaktion Memorial und Vorlagen,
+j.
+Organisation Landsgemeinde und Näfelser Fahrt,
+k.
+Wahlen und Abstimmungen,
 l.
-Koordinationsstelle Statistik,
+Politische Planung Regierung (Koordination, Controlling),
 m.
-Beglaubigungen und Apostillen,
-n. *
-…
+Beglaubigungen,
+n.
+Amtsblatt und Staatskalender,
 o.
-Nutzung des Rathauses und des Rathausplatzes zu privaten
-Zwecken,
+Infrastruktur Rathaus (Nutzung, Empfang, Telefonzentrale),
 1
 
 12
 
 II A/3/3
-p. *
-q. *
-r. *
-s. *
+p.
+q.
+r.
+s.
+t.
 
-Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie
-Vervielfältigungsgeräte, Postdienst,
-Telefonie (Budget/Rechnung), Telefonzentrale,
-Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps,
-Öffentlichkeitsprinzip.
+Weibeldienst und Post,
+Drucksachen und Büromaterial (Einkauf, Abgabe),
+Öffentlichkeitsprinzip und Statistik (Koordination),
+Aussenbeziehungen Kantone, ausländische Vertretungen,
+Ratssekretariat (Aufgaben gemäss Art. 62 Abs. 2 LRV).
 
 Art. A1-2 Departement Finanzen und Gesundheit
 Zu den Aufgaben des Departements Finanzen und Gesundheit gehören
@@ -728,12 +733,13 @@ d. *
 Abklärung,
 e. *
 Integration,
+f.
+schulisches Zusatzangebot,
 1
 
 13
 
 II A/3/3
-f.
 g.
 h.
 i.
@@ -746,7 +752,6 @@ p.
 q. *
 r. *
 
-schulisches Zusatzangebot,
 Berufsbildung und Berufsberatung,
 Mittelschulen,
 Fach-/Hochschulen, Universitäten,
@@ -812,12 +817,13 @@ Zu den Aufgaben des Departements Volkswirtschaft und Inneres gehören
 insbesondere:
 a.
 Gemeindewesen und Korporationswesen,
+b.
+Wirtschafts- und Tourismusförderung,
 1
 
 14
 
 II A/3/3
-b.
 c.
 d.
 e. *
@@ -837,7 +843,6 @@ s. *
 t.
 u.
 
-Wirtschafts- und Tourismusförderung,
 Regionalpolitik,
 Europafragen,
 Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
@@ -904,39 +909,33 @@ Gebäudeversicherung und Kulturschadenfonds.
 II A/3/3
 A2. Anhang II: Detailorganisation der Departemente und der
 Staatskanzlei (Art. 24 Abs. 2)5)
-Art. A2-1 Staatskanzlei
+Art. A2-1 * …
+Art. A2-1a *
+
+Staatskanzlei
+
 Die Staatskanzlei ist wie folgt gegliedert:
 a.
 Staatskanzlei
 0.1.
-Sekretariat Regierungsrat
+Kanzleisekretariat
 0.2.
-Controlling Regierungsgeschäfte
+Politik und Strategie
 0.3.
-Parlamentsdienst
+Kommunikation
 0.4.
-kantonales Wahlbüro
+Digitale Verwaltung
 0.5.
-Informationsdienst
+Parlamentsdienst (Ratssekretariat gemäss Art. 25 Abs. 1
+RVOG administrativ zugewiesen)
 0.6.
-Rechtsdienst
-0.7.
-Gesetzessammlung
-0.8.
-Weibeldienst
-0.9.
 Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ
 zugewiesen)
-0.10. *
-…
-0.11.
-Finanzkontrolle
-(gemäss
-Art. 25 Abs. 1
-RVOG
+0.7.
+Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG
 administrativ zugewiesen)
-0.12. *
-Digitale Verwaltung
+1.
+Recht
 1
 
 Art. A2-2 * Departement Finanzen und Gesundheit
@@ -976,6 +975,8 @@ Abteilung Spezialsteuern
 5. *
 Abteilung Administration und Entwicklung
 5.1.–5.2. * …
+5.3. *
+Projekte
 1
 
 5)
@@ -991,8 +992,6 @@ d.
 e. *
 f. *
 
-5.3. *
-Projekte
 Hauptabteilung Gesundheit
 0.1.
 Gesundheitspolizei
@@ -1065,15 +1064,15 @@ Art. 25 Abs. 2
 RVOG administrativ zugewiesen)
 3. *
 Gewerblich-industrielle Berufsfachschule mit Brückenangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+4. *
+Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 1
 
 17
 
 II A/3/3
-4. *
 d.
 
-Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 5. *
 …
 Hauptabteilung Kultur
@@ -1151,16 +1150,16 @@ Energie
 Abteilung Wald und Naturgefahren
 2.1.
 Wald
+2.2.
+Naturgefahren
 1
 
 18
 
 II A/3/3
-2.2.
 3.
 3.1.
 
-Naturgefahren
 Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
 Kantonale
 Jägerprüfungskommission
@@ -1232,6 +1231,8 @@ Pflege und Betreuung
 Abteilung Kindes- und Erwachsenenschutz
 1.1.
 Kindes- und Erwachsenenschutz
+1.2. *
+Erbschaft
 1
 
 19
@@ -1240,8 +1241,6 @@ II A/3/3
 
 d. *
 
-1.2. *
-Erbschaft
 1.3. *
 Private Mandatstragende
 2.
@@ -1321,18 +1320,17 @@ Strassenverkehrs- und Schifffahrtsamt
 Betreibungs- und Konkursamt
 4.1. *
 Konkursamt
+5. *
+Zivilstands- und Bürgerrechtsdienst
 1
 
 20
 
 II A/3/3
-
 e.
 
 f.
 
-5. *
-Zivilstands- und Bürgerrechtsdienst
 5.1. *
 Zivilstandsamt
 Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
@@ -3103,6 +3101,46 @@ geändert
 
 SBE 2024 24
 
+17.12.2024
+
+01.02.2025
+
+Art. A1-1
+
+aufgehoben
+
+SBE 2024 46
+
+17.12.2024
+
+01.02.2025
+
+Art. A1-1a
+
+eingefügt
+
+SBE 2024 46
+
+17.12.2024
+
+01.02.2025
+
+Art. A2-1
+
+aufgehoben
+
+SBE 2024 46
+
+17.12.2024
+
+01.02.2025
+
+Art. A2-1a
+
+eingefügt
+
+SBE 2024 46
+
 26
 
 II A/3/3
@@ -3318,6 +3356,16 @@ geändert
 
 SBE 2022 48
 
+Art. A1-1
+
+17.12.2024
+
+01.02.2025
+
+aufgehoben
+
+SBE 2024 46
+
 Art. A1-1 Abs. 1, g.
 
 08.11.2022
@@ -3398,6 +3446,16 @@ eingefügt
 
 SBE 2022 48
 
+Art. A1-1a
+
+17.12.2024
+
+01.02.2025
+
+eingefügt
+
+SBE 2024 46
+
 Art. A1-2 Abs. 1, k1.
 
 22.04.2014
@@ -3468,6 +3526,19 @@ geändert
 
 SBE XII/1 8
 
+27
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A1-3 Abs. 1, e.
 
 29.03.2022
@@ -3487,19 +3558,6 @@ Art. A1-3 Abs. 1, q.
 eingefügt
 
 SBE 2015 25
-
-27
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A1-3 Abs. 1, r.
 
@@ -3581,6 +3639,16 @@ geändert
 
 SBE XII/1 8
 
+Art. A2-1
+
+17.12.2024
+
+01.02.2025
+
+aufgehoben
+
+SBE 2024 46
+
 Art. A2-1 Abs. 1, a., 0.10.
 
 22.04.2014
@@ -3610,6 +3678,16 @@ Art. A2-1 Abs. 1, a., 0.12.
 eingefügt
 
 SBE 2022 66
+
+Art. A2-1a
+
+17.12.2024
+
+01.02.2025
+
+eingefügt
+
+SBE 2024 46
 
 Art. A2-2
 
@@ -3871,6 +3949,19 @@ geändert
 
 SBE 2019 27
 
+28
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-3 Abs. 1, b., 0.3.
 
 29.03.2022
@@ -3910,19 +4001,6 @@ Art. A2-3 Abs. 1, b., 0.5.
 geändert
 
 SBE 2022 15
-
-28
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-3 Abs. 1, b., 2.2.
 
@@ -4294,6 +4372,19 @@ geändert
 
 SBE 2023 16
 
+29
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-5 Abs. 1, b., 1.1.
 
 23.05.2023
@@ -4333,19 +4424,6 @@ Art. A2-5 Abs. 1, b., 3.2.
 geändert
 
 SBE 2023 16
-
-29
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-5 Abs. 1, b., 3.3.
 
@@ -4717,6 +4795,19 @@ aufgehoben
 
 SBE 2022 45
 
+30
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-6 Abs. 1, d., 1.3.
 
 06.09.2022
@@ -4756,19 +4847,6 @@ Art. A2-6 Abs. 1, d., 5.
 geändert
 
 SBE 2018 51
-
-30
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-6 Abs. 1, d., 5.1.
 
