@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-780-20210101-de-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2016-780-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über das Förderungskonzept für die Unterstützung <br>von Museen, Sammlungen und Netzwerken Dritter <br>zur Bewahrung des kulturellen Erbes
 
-vom 29. November 2016 (Stand am 1. Januar 2021)
+vom 29. November 2016 (Stand am 1. Februar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -42,9 +42,15 @@ Die Unterstützung von Museen, Sammlungen und Netzwerken Dritter (Institutionen)
 - b. die Institutionen zu stärken;
 - c. einer breiten Öffentlichkeit den Zugang zu den Institutionen und zum kulturellen Erbe zu erleichtern.
 
-# 2. Abschnitt: Förderbereiche
+# 2. Abschnitt: Grundsätze und Förderbereiche[^3]
 
-###### Art. 3
+###### Art. 2a[^4] Grundsätze
+
+<sup>1</sup> Es besteht kein Anspruch auf Unterstützung.
+
+<sup>2</sup> Die Finanzhilfeempfänger müssen sich für Nachhaltigkeit, Chancengleichheit, Diversität und eine angemessene Entschädigung der professionellen Kulturschaffenden einsetzen.
+
+###### Art. 3 Förderbereiche[^5]
 
 <sup>1</sup>
 
@@ -52,9 +58,9 @@ Die Institutionen können mit folgenden Arten von Finanzhilfen unterstützt werd
 
 - a. Finanzhilfen an Betriebskosten (Betriebsbeiträge);
 - b. Finanzhilfen an die Kosten von Vorhaben zur Bewahrung des kulturellen Erbes, namentlich für Massnahmen zur Inventarisierung und Digitalisierung von Kunstwerken, die mit der Abklärung und Publikation der Provenienzen verbunden sind (Projektbeiträge);
-- c. Finanzhilfen an die Kosten von Versicherungsprämien für Leihgaben an zeitlich befristete Ausstellungen in der Schweiz (Versicherungsbeiträge[^3]).
+- c. Finanzhilfen an die Kosten von Versicherungsprämien für Leihgaben an zeitlich befristete Ausstellungen in der Schweiz (Versicherungsbeiträge[^6]).
 
-<sup>2</sup> Es besteht kein Anspruch auf Unterstützung.
+<sup>2</sup> …[^7]
 
 # 3. Abschnitt: Fördervoraussetzungen
 
@@ -68,11 +74,11 @@ Museen und Sammlungen müssen:
 - b. ein Sammlungs- und ein Betriebskonzept aufweisen;
 - c. sämtliche Tätigkeiten nach Artikel 1 Buchstabe a ausüben;
 - d. über eine verbindliche Zusage zu ihrer Finanzierung durch die öffentliche Hand auf Kantons- oder Gemeindeebene mindestens im Umfang des Bundesbeitrages verfügen, wobei Sach- und Dienstleistungen nicht berücksichtigt werden;
-- e. die Ethischen Richtlinien für Museen des internationalen Museumsrats (ICOM) vom 4. November 1986[^4] und die Richtlinien der Washingtoner Konferenz vom 3. Dezember 1998[^5] in Bezug auf Kunstwerke, die von den Nazis konfisziert wurden, anerkennen und umsetzen.
+- e. die Ethischen Richtlinien für Museen des internationalen Museumsrats (ICOM) vom 4. November 1986[^8] und die Richtlinien der Washingtoner Konferenz vom 3. Dezember 1998[^9] in Bezug auf Kunstwerke, die von den Nazis konfisziert wurden, anerkennen und umsetzen.
 
 <sup>2</sup> Als Helvetica gelten Kulturgüter, die einen engen Bezug zur Schweiz aufweisen.
 
-###### Art. 5[^6] Betriebsbeiträge für Netzwerke Dritter
+###### Art. 5[^10] Betriebsbeiträge für Netzwerke Dritter
 
 Einen Betriebsbeitrag erhalten:
 
@@ -81,7 +87,9 @@ Einen Betriebsbeitrag erhalten:
   - 1. der Verband der Museen der Schweiz,
   - 2. die Stiftung Schweizer Museumspass,
   - 3. die Stiftung Schweizerisches Alpines Museum,
-  - 4.[^7] der Verband Bibliosuisse;
+  - 4.[^11] der Verband Bibliosuisse,
+  - 5.[^12] das Netzwerk für die Geschichte der Gleichstellung von Frau und Mann,
+  - 6.[^13] das Netzwerk zur Vermittlung der Geschichte zu den Opfern des Nationalsozialismus;
 - b.
   die folgenden Netzwerke des audiovisuellen Erbes:
   - 1. die Schweizerische Stiftung für die Photographie (Fotostiftung Schweiz),
@@ -102,7 +110,7 @@ Institutionen, die einen Betriebsbeitrag erhalten, können nicht zusätzlich mit
 
 Für Betriebsbeiträge an Museen und Sammlungen gelten folgende Förderkriterien:
 
-- a.[^8] Ausstrahlung und Qualität der Institution, namentlich gemessen an den Kooperationen auf nationaler und internationaler Ebene, an der Anzahl Eintritte, am Online-Angebot, an den wissenschaftlichen Publikationen und an der Beachtung in den Medien;
+- a.[^14] Ausstrahlung und Qualität der Institution, namentlich gemessen an den Kooperationen auf nationaler und internationaler Ebene, an der Anzahl Eintritte, am Online-Angebot, an den wissenschaftlichen Publikationen und an der Beachtung in den Medien;
 - b. Bedeutung der Sammlung, namentlich gemessen an ihrer Einzigartigkeit, ihrem Umfang und ihrem kulturellen Wert für die Schweiz;
 - c. Stellenwert der Vermittlungstätigkeit, namentlich gemessen am Umfang, an der Qualität, der Vielfalt und der Innovativität des Vermittlungsangebots.
 
@@ -132,7 +140,7 @@ Für Versicherungsbeiträge gelten folgende Förderkriterien:
 
 Die ausgerichteten Finanzhilfen betragen:
 
-- a.[^9] bei Betriebsbeiträgen an Museen und Sammlungen: höchstens 30 Prozent des jährlichen Gesamtaufwandes der Institution und mindestens 150 000 Franken;
+- a.[^15] bei Betriebsbeiträgen an Museen und Sammlungen: höchstens 30 Prozent des jährlichen Gesamtaufwandes der Institution und mindestens 150 000 Franken;
 - b. bei Projektbeiträgen: höchstens 50 Prozent der gesamten Kosten eines Vorhabens, höchstens jedoch 100 000 Franken pro Vorhaben und mindestens 20 000 Franken pro Vorhaben;
 - c. bei Versicherungsbeiträgen: höchstens 50 Prozent der gesamten Versicherungsprämien einer Ausstellung, höchstens jedoch 150 000 Franken pro Ausstellung und mindestens 20 000 Franken pro Ausstellung.
 
@@ -146,9 +154,9 @@ Die ausgerichteten Finanzhilfen betragen:
 
 ###### Art. 13 Verfahren für Betriebsbeiträge für Museen und Sammlungen
 
-<sup>1</sup> Das Bundesamt für Kultur (BAK) entscheidet alle vier Jahre über die Ausrichtung der Betriebsbeiträge.[^10]
+<sup>1</sup> Das Bundesamt für Kultur (BAK) entscheidet alle vier Jahre über die Ausrichtung der Betriebsbeiträge.[^16]
 
-<sup>2</sup> Die Frist für die Einreichung der Gesuche wird jeweils in der Ausschreibung festgelegt.[^11]
+<sup>2</sup> Die Frist für die Einreichung der Gesuche wird jeweils in der Ausschreibung festgelegt.[^17]
 
 <sup>3</sup> Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
 
@@ -156,13 +164,13 @@ Die ausgerichteten Finanzhilfen betragen:
 
 <sup>5</sup> Das BAK schliesst mit den Empfängern von Betriebsbeiträgen Leistungsvereinbarungen ab. Es legt darin insbesondere die Höhe der Finanzhilfe und die von den Empfängern zu erbringenden Leistungen fest.
 
-<sup>6</sup> Die Auszahlung der Finanzhilfe kann in mehreren Tranchen erfolgen. Der endgültige Betrag wird jeweils im Subventionsjahr gestützt auf die in der Leistungsvereinbarung vorgesehene Berichterstattung zum Vorjahr ausbezahlt.[^12]
+<sup>6</sup> Die Auszahlung der Finanzhilfe kann in mehreren Tranchen erfolgen. Der endgültige Betrag wird jeweils im Subventionsjahr gestützt auf die in der Leistungsvereinbarung vorgesehene Berichterstattung zum Vorjahr ausbezahlt.[^18]
 
 ###### Art. 14 Verfahren für Projektbeiträge
 
 <sup>1</sup> Das BAK entscheidet in der Regel alle zwei Jahre gestützt auf eine Ausschreibung über die Ausrichtung der Projektbeiträge.
 
-<sup>2</sup> Die Frist für die Einreichung der Gesuche wird jeweils in der Ausschreibung festgelegt. Gesuche um Ausrichtung von Projektbeiträgen für die Jahre 2018–2020 sind dem BAK bis zum 31. Oktober 2017 einzureichen.
+<sup>2</sup> Die Frist für die Einreichung der Gesuche wird jeweils in der Ausschreibung festgelegt.[^19]
 
 <sup>3</sup> Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten. Sie müssen eine Beschreibung des Vorhabens mit Zielformulierung, einen Massnahmen- und Zeitplan sowie ein Budget und einen Finanzierungsplan enthalten.
 
@@ -174,7 +182,7 @@ Die ausgerichteten Finanzhilfen betragen:
 
 <sup>3</sup> Die Gesuche haben alle notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
 
-<sup>4</sup> Institutionen, die im Vorjahr einen Versicherungsbeitrag erhalten haben, können im Folgejahr nicht erneut unterstützt werden.
+<sup>4</sup> …[^20]
 
 ###### Art. 16 Vorrangregel
 
@@ -196,24 +204,9 @@ Die Finanzhilfeempfänger sind verpflichtet:
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 18 Übergangsbestimmungen
+###### Art. 18[^21]
 
-<sup>1</sup> Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind, gilt die Verordnung des EDI vom 25. November 2015[^13] über das Förderungskonzept 2016–2017 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes.
-
-<sup>2</sup>
-
-Museen und Sammlungen, die für die Jahre 2016 und 2017 einen Betriebsbeitrag erhalten haben und ab dem Jahr 2018 nicht mehr oder mit einem im Vergleich zum Jahr 2017 um mindestens 30 Prozent tieferen Beitrag unterstützt werden, können einen einmaligen Überbrückungsbeitrag für das Jahr 2018 erhalten. Das BAK entscheidet auf Gesuch hin über die Ausrichtung des Überbrückungsbeitrags insbesondere unter Berücksichtigung:
-
-- a. der bisherigen Höhe der Finanzhilfe;
-- b. der Finanzsituation der Institution;
-- c. der Förderkriterien nach Artikel 8;
-- d. der Auswirkungen der Beitragskürzung auf die Aktivitäten der Institution im Jahr 2018.
-
-<sup>3</sup> Gesuche um einen Überbrückungsbeitrag sind bis zum 31. März 2017 einzureichen. Sie müssen alle notwendigen Angaben nach Absatz 2 enthalten.
-
-###### Art. 18a[^14] Übergangsbestimmung zur Änderung vom 13. März 2020
-
-Verfahren, die bei Inkrafttreten der Änderung vom 13. März 2020 nicht abgeschlossen sind, werden nach bisherigem Recht zu Ende geführt.
+###### Art. 18a[^22]
 
 ###### Art. 19 Inkrafttreten
 
@@ -221,15 +214,23 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 [^1]: SR 442.1
 [^2]: SR 442.11
-[^3]: Ausdruck gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^4]: Ethische Richtlinien für Museen von ICOM vom 4. Nov. 1986, revidiert am 6. Juli 2001 und am 8. Okt. 2004. Die Richtlinien sind abrufbar unter www.bak.admin.ch > Kulturerbe > Raubkunst > Museumsethik.
-[^5]: Die Richtlinien sind abrufbar unter www.bak.admin.ch > Kulturerbe > Raubkunst > Internationale Grundlagen.
-[^6]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
-[^7]: Eingefügt durch Ziff. I der V des EDI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5931).
-[^8]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
-[^9]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 785).
+[^4]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 785).
+[^5]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 785).
+[^6]: Ausdruck gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^7]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2024 785).
+[^8]: Ethische Richtlinien für Museen von ICOM vom 4. Nov. 1986, revidiert am 6. Juli 2001 und am 8. Okt. 2004. Die Richtlinien sind abrufbar unter: www.bak.admin.ch > Kulturerbe > Raubkunst > Museumsethik.
+[^9]: Die Richtlinien sind abrufbar unter: www.bak.admin.ch > Kulturerbe > Raubkunst > Internationale Grundlagen.
 [^10]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
-[^11]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
-[^12]: Eingefügt durch Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
-[^13]: AS 2015 5591
-[^14]: Eingefügt durch Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^11]: Eingefügt durch Ziff. I der V des EDI vom 16. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5931).
+[^12]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 785).
+[^13]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 785).
+[^14]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^16]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^17]: Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^18]: Eingefügt durch Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020 (AS 2020 1107).
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 785).
+[^20]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2024 785).
+[^21]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2024 785).
+[^22]: Eingefügt durch Ziff. I der V des EDI vom 13. März 2020 (AS 2020 1107). Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2024 785).
