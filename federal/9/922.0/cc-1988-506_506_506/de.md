@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)"
 short: "JSG"
 lang: "de"
-version: "2023-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20231201/de/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20231201-de-xml-4.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20250201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Jagd und den Schutz <br>wildlebender Säugetiere und 
 
 (Jagdgesetz, JSG)
 
-vom 20. Juni 1986 (Stand am 1. Dezember 2023)
+vom 20. Juni 1986 (Stand am 1. Februar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -53,7 +53,7 @@ Dieses Gesetz bezieht sich auf die folgenden in der Schweiz wildlebenden Tiere:
 
 ###### Art. 3 Grundsätze
 
-<sup>1</sup> Die Kantone regeln und planen die Jagd. Sie berücksichtigen dabei die örtlichen Verhältnisse sowie die Anliegen der Landwirtschaft und des Naturschutzes. Die nachhaltige Bewirtschaftung der Wälder und die natürliche Verjüngung mit standortgemässen Baumarten sollen sichergestellt sein.
+<sup>1</sup> Die Kantone regeln und planen die Jagd nach den Grundsätzen der Nachhaltigkeit und koordinieren die Jagdplanung soweit erforderlich untereinander. Sie berücksichtigen dabei die örtlichen Verhältnisse sowie die Anliegen der Landwirtschaft, des Naturschutzes, des Tierschutzes und der Tiergesundheit. Die Regulierung der Wildbestände wird so gestaltet, dass die nachhaltige Bewirtschaftung der Wälder und die natürliche Verjüngung mit standortgerechten Baumarten gesichert sind und grosse Schäden an Lebensmittelkulturen vermieden werden können.[^4]
 
 <sup>2</sup> Sie bestimmen die Voraussetzungen für die Jagdberechtigung, legen das Jagdsystem und das Jagdgebiet fest und sorgen für eine wirkungsvolle Aufsicht.
 
@@ -75,21 +75,36 @@ Dieses Gesetz bezieht sich auf die folgenden in der Schweiz wildlebenden Tiere:
 
 Die jagdbaren Arten und die Schonzeiten werden wie folgt festgelegt:
 
-- a. Rothirsch <br> vom 1. Februar bis 31. Juli
-- b. Wildschwein <br> vom 1. Februar bis 30. Juni
-- c. Damhirsch, Sikahirsch und Mufflon vom 1. Februar bis 31. Juli
-- d. Reh <br> vom 1. Februar bis 30. April
-- e. Gämse <br> vom 1. Januar bis 31. Juli
-- f. Feldhase, Schneehase und Wildkaninchen vom 1. Januar bis 30. September
-- g. Murmeltier <br> vom 16. Oktober bis 31. August
-- h. Fuchs <br> vom 1. März bis 15. Juni
-- i. Dachs <br> vom 16. Januar bis 15. Juni
-- k. Edelmarder und Steinmarder vom 16. Februar bis 31. August
-- l. Birkhahn, Schneehuhn und Rebhuhn vom 1. Dezember bis 15. Oktober
-- m. Ringeltaube, Türkentaube, Kolkrabe und Nebelkrähe vom 16. Februar bis 31. Juli
-- n. Fasan <br> vom 1. Februar bis 31. August
-- o. Haubentaucher, Blässhuhn, Kormoran und Wildenten vom 1. Februar bis 31. August;
-- p. Waldschnepfe <br> vom 15. Dezember bis 15. September
+- a. Rothirsch
+- vom 1. Februar bis 31. Juli
+- b. Wildschwein
+- vom 1. Februar bis 30. Juni
+- c. Damhirsch, Sikahirsch und Mufflon
+- vom 1. Februar bis 31. Juli
+- d. Reh
+- vom 1. Februar bis 30. April
+- e. Gämse
+- vom 1. Januar bis 31. Juli
+- f. Feldhase, Schneehase und Wildkaninchen
+- vom 1. Januar bis 30. September
+- g. Murmeltier
+- vom 16. Oktober bis 31. August
+- h. Fuchs
+- vom 1. März bis 15. Juni
+- i. Dachs
+- vom 16. Januar bis 15. Juni
+- k. Edelmarder und Steinmarder
+- vom 16. Februar bis 31. August
+- l. Birkhahn, Schneehuhn und Rebhuhn
+- vom 1. Dezember bis 15. Oktober
+- m. Ringeltaube, Türkentaube, Kolkrabe und Nebelkrähe
+- vom 16. Februar bis 31. Juli
+- n. Fasan
+- vom 1. Februar bis 31. August
+- o. Haubentaucher, Blässhuhn, Kormoran und Wildenten
+- vom 1. Februar bis 31. August;
+- p. Waldschnepfe
+- vom 15. Dezember bis 15. September
 
 <sup>2</sup> Bei den Wildenten sind die folgenden Arten geschützt: Wildgänse, Halbgänsearten (Brandgans und Rostgans), Säger und Schwäne sowie Marmelenten, Scheckenten, Kragenenten, Ruderenten, Spatelenten und Kolbenenten.
 
@@ -102,7 +117,7 @@ Während des ganzen Jahres können gejagt werden:
 
 <sup>4</sup> Die Kantone können die Schonzeiten verlängern oder die Liste der jagdbaren Arten einschränken. Sie sind dazu verpflichtet, wenn der Schutz örtlich bedrohter Arten dies erfordert.
 
-<sup>5</sup> Sie können mit vorheriger Zustimmung des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation[^4] (Departement) die Schonzeiten vorübergehend verkürzen, um zu grosse Bestände zu vermindern oder die Artenvielfalt zu erhalten.
+<sup>5</sup> Sie können mit vorheriger Zustimmung des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation[^5] (Departement) die Schonzeiten vorübergehend verkürzen, um zu grosse Bestände zu vermindern oder die Artenvielfalt zu erhalten.
 
 <sup>6</sup> Der Bundesrat kann nach Anhören der Kantone die Liste der jagdbaren Arten gesamtschweizerisch beschränken, wenn es zur Erhaltung bedrohter Arten notwendig ist, oder unter Angabe der entsprechenden Schonzeiten erweitern, sofern die Bestände geschützter Arten die Jagd wieder zulassen.
 
@@ -118,15 +133,15 @@ Während des ganzen Jahres können gejagt werden:
 
 <sup>1</sup> Alle Tiere nach Artikel 2, die nicht zu einer jagdbaren Art gehören, sind geschützt (geschützte Arten).
 
-<sup>2</sup> und <sup>3</sup> …[^5]
+<sup>2 und <sup>3</sup></sup> …[^6]
 
 <sup>4</sup> Die Kantone sorgen für einen ausreichenden Schutz der wildlebenden Säugetiere und Vögel vor Störung.
 
 <sup>5</sup> Sie regeln insbesondere den Schutz der Muttertiere und der Jungtiere während der Jagd sowie der Altvögel während der Brutzeit.
 
-<sup>6</sup> Bei der Planung und Ausführung von Bauten und Anlagen, die den Schutz der wildlebenden Säugetiere und Vögel beeinträchtigen können, hört der Bund die Kantone an. Für Vorhaben, die Schutzgebiete von internationaler und nationaler Bedeutung beeinträchtigen, ist die Stellungnahme des Bundesamts für Umwelt[^6] (Bundesamt) einzuholen.
+<sup>6</sup> Bei der Planung und Ausführung von Bauten und Anlagen, die den Schutz der wildlebenden Säugetiere und Vögel beeinträchtigen können, hört der Bund die Kantone an. Für Vorhaben, die Schutzgebiete von internationaler und nationaler Bedeutung beeinträchtigen, ist die Stellungnahme des Bundesamts für Umwelt[^7] (Bundesamt) einzuholen.
 
-###### Art. 7a[^7] Regulierung von Steinböcken und Wölfen und Finanzierung von Massnahmen
+###### Art. 7a[^8] Regulierung von Steinböcken und Wölfen und Finanzierung von Massnahmen
 
 <sup>1</sup>
 
@@ -143,9 +158,15 @@ Solche Regulierungen dürfen den Bestand der Population nicht gefährden und mü
 - b. das Eintreten eines Schadens oder einer Gefährdung von Menschen zu verhindern, sofern dies durch zumutbare Schutzmassnahmen nicht erreicht werden kann; oder
 - c. regional angemessene Wildbestände zu erhalten.
 
-###### Art. 8 Abschuss kranker und verletzter Tiere
+<sup>3</sup> Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Finanzhilfen an die Kosten für die Aufsicht und die Durchführung von Mass-nahmen zum Umgang mit Arten nach Absatz 1.
 
-Wildhüter, Jagdaufseher und Revierpächter sind berechtigt, verletzte und kranke Tiere auch ausserhalb der Jagdzeit zu erlegen. Solche Abschüsse sind der kantonalen Jagdbehörde unverzüglich zu melden.
+###### Art. 8[^9] Wildtierschutz
+
+<sup>1</sup> Haben Jagdberechtigte bei der Ausübung der Jagd Wildtiere verletzt oder können sie dies nicht klar beurteilen, so sorgen sie innert nützlicher Frist für eine fachgerechte Nachsuche. Die Kantone regeln die Einzelheiten.
+
+<sup>2</sup> Wildhüterinnen und Wildhüter sowie Jagdaufseherinnen und -aufseher können verletzte oder kranke Tiere jederzeit erlegen. Die Kantone können Jagdberechtigten gestatten, verletzte oder kranke Tiere jagdbarer Arten jederzeit zu erlegen. Solche Abschüsse sind der kantonalen Jagdbehörde unverzüglich zu melden.
+
+<sup>3</sup> Zum Verhüten von Unfällen mit Wildtieren und zur Sicherstellung der Durchlässigkeit der Landschaft für Wildtiere, insbesondere in den Wildtierkorridoren von überregionaler Bedeutung nach Artikel 11*a*, regeln die Kantone den fachgerechten Bau und Unterhalt von Zäunen.
 
 ###### Art. 9 Bewilligungen des Bundes
 
@@ -178,25 +199,42 @@ Eine Bewilligung des Bundes braucht, wer:
 
 <sup>5</sup> In den Jagdbanngebieten und Vogelreservaten ist die Jagd verboten. Die kantonalen Vollzugsorgane können jedoch den Abschuss von jagdbaren Tieren zulassen, wenn es für den Schutz der Lebensräume, für die Erhaltung der Artenvielfalt, zur Hege oder zur Verhütung von übermässigen Wildschäden notwendig ist.
 
-<sup>6</sup> Zu den Wasser- und Zugvogelreservaten von internationaler und nationaler Bedeutung und den eidgenössischen Jagdbanngebieten erlässt der Bundesrat die Schutzbestimmungen. Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Abgeltungen an die Kosten für die Aufsicht dieser Reservate und Gebiete.[^8]
+<sup>6</sup> Zu den Wasser- und Zugvogelreservaten von internationaler und nationaler Bedeutung und den eidgenössischen Jagdbanngebieten erlässt der Bundesrat die Schutzbestimmungen. Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Abgeltungen an die Kosten für die Aufsicht dieser Reservate und Gebiete, sowie Finanzhilfen an die Kosten für Massnahmen zur Arten- und Lebensraumförderung in diesen Reservaten und Gebieten sowie in Reservaten und Gebieten nach Absatz 4.[^10]
+
+###### Art. 11a[^11] Überregionale Wildtierkorridore
+
+<sup>1</sup> Der Bundesrat bezeichnet im Einvernehmen mit den Kantonen Wildtierkorridore von überregionaler Bedeutung, die der grossräumigen Vernetzung der Lebensräume der Wildtiere dienen.
+
+<sup>2</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeit für die räumliche und funktionale Sicherung der überregionalen Wildtierkorridore.
+
+<sup>3</sup> Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Abgeltungen an Massnahmen zur funktionalen Sicherung der überregionalen Wildtierkorridore. Deren Höhe richtet sich nach dem Umfang der Massnahmen und der Sanierungsbedürftigkeit der Korridore.
 
 # 4. Abschnitt: Wildschaden
 
-###### Art. 12 Verhütung von Wildschaden
+###### Art. 12 Verhütung von Wildschaden und Gefährdung von Menschen[^12]
 
 <sup>1</sup> Die Kantone treffen Massnahmen zur Verhütung von Wildschaden.
 
-<sup>2</sup> Sie können jederzeit Massnahmen gegen einzelne geschützte oder jagdbare Tiere, die erheblichen Schaden anrichten, anordnen oder erlauben. Mit der Durchführung dieser Massnahmen dürfen sie nur Jagdberechtigte und Aufsichtsorgane beauftragen.[^9]
+<sup>2</sup> Sie können jederzeit Massnahmen gegen einzelne geschützte oder jagdbare Tiere, die erheblichen Schaden anrichten oder eine Gefährdung von Menschen darstellen, anordnen oder erlauben.[^13] Mit der Durchführung dieser Massnahmen dürfen sie nur Jagdberechtigte und Aufsichtsorgane beauftragen.[^14]
 
-<sup>2bis</sup> Der Bundesrat kann geschützte Tierarten bezeichnen, bei denen das Bundesamt die Massnahmen nach Absatz 2 anordnet.[^10]
+<sup>2bis</sup> Der Bundesrat kann geschützte Tierarten bezeichnen, bei denen das Bundesamt die Massnahmen nach Absatz 2 anordnet.[^15]
 
-<sup>3</sup> Die Kantone bestimmen, welche Selbsthilfemassnahmen gegen jagdbare Tiere zum Schutze von Haustieren, Liegenschaften und landwirtschaftlichen Kulturen zulässig sind.[^11] Der Bundesrat bezeichnet die geschützten Tierarten, gegen die solche Selbsthilfemassnahmen ergriffen werden dürfen.
+<sup>3</sup> Die Kantone bestimmen, welche Selbsthilfemassnahmen gegen jagdbare Tiere zum Schutze von Haustieren, Liegenschaften und landwirtschaftlichen Kulturen zulässig sind.[^16] Der Bundesrat bezeichnet die geschützten Tierarten, gegen die solche Selbsthilfemassnahmen ergriffen werden dürfen.
 
-<sup>4</sup> Weist eine geschützte Tierart einen zu hohen Bestand auf und entsteht dadurch grosser Schaden oder eine erhebliche Gefährdung, so können die Kantone mit vorheriger Zustimmung des Departements Massnahmen zur Verringerung des Bestandes treffen. Vorbehalten bleibt die Bestandsregulierung von Arten gemäss Artikel 7*a* Absätze 1 und 2.[^12]
+<sup>4</sup> Weist eine geschützte Tierart einen zu hohen Bestand auf und entsteht dadurch grosser Schaden oder eine erhebliche Gefährdung, so können die Kantone mit vorheriger Zustimmung des Departements Massnahmen zur Verringerung des Bestandes treffen. Vorbehalten bleibt die Bestandsregulierung von Arten gemäss Artikel 7*a* Absätze 1 und 2.[^17]
 
-<sup>4bis</sup> Wölfe eines Rudels dürfen zwischen dem 1. Juni und dem 31. August mit vorgängiger Zustimmung des Bundesamtes reguliert werden, wenn das Rudel Schäden insbesondere an Nutztieren der Rinder- oder Pferdegattung anrichtet. Der Bundesrat regelt die Bedingungen.[^13]
+<sup>4bis</sup> Wölfe eines Rudels dürfen zwischen dem 1. Juni und dem 31. August mit vorgängiger Zustimmung des Bundesamtes reguliert werden, wenn das Rudel Schäden insbesondere an Nutztieren der Rinder- oder Pferdegattung anrichtet. Der Bundesrat regelt die Bedingungen.[^18]
 
-<sup>5</sup> Der Bund fördert und koordiniert die Massnahmen der Kantone zur Verhütung von Wildschaden, der durch Grossraubtiere an Nutztieren verursacht wird.[^14] Er kann gegen Entschädigung öffentlich-rechtliche Körperschaften oder Private mit dem Vollzug dieser Aufgaben beauftragen.[^15]
+<sup>5</sup>
+
+Der Bund fördert und koordiniert die Massnahme der Kantone zur Verhütung von Wildschaden, der verursacht wird durch:
+
+- a. Grossraubtiere an Nutztieren; oder
+- b. Biber an Bauten und Anlagen, die im öffentlichen Interesse liegen, und an Erschliessungswegen für Landwirtschaftsbetriebe oder an Uferböschungen, die für die Hochwassersicherheit von Bedeutung sind.[^19]
+
+<sup>6</sup> Er kann gegen Entgelt öffentlich-rechtliche Körperschaften oder Private mit dem Vollzug der Aufgaben nach Absatz 5 beauftragen.[^20]
+
+<sup>7</sup> Der Bund legt im Einvernehmen mit den Kantonen die Grundsätze der Herdenschutzmassnahmen und die Anforderungen an die Zumutbarkeit fest; der Kanton die Durchführbarkeit der Herdenschutzmassnahmen.[^21]
 
 ###### Art. 13 Entschädigung von Wildschaden
 
@@ -204,21 +242,25 @@ Eine Bewilligung des Bundes braucht, wer:
 
 <sup>2</sup> Die Kantone regeln die Entschädigungspflicht. Entschädigungen sind nur insoweit zu leisten, als es sich nicht um Bagatellschäden handelt und die zumutbaren Massnahmen zur Verhütung von Wildschaden getroffen worden sind. Aufwendungen für Verhütungsmassnahmen können bei der Entschädigung von Wildschaden berücksichtigt werden.
 
-<sup>3</sup> Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Abgeltungen an die Kosten für die Entschädigung von Wildschaden, der auf ein Reservat oder Gebiet nach Artikel 11 Absatz 6 zurückzuführen ist.[^16]
+<sup>3</sup> Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen globale Abgeltungen an die Kosten für die Entschädigung von Wildschaden, der auf ein Reservat oder Gebiet nach Artikel 11 Absatz 6 zurückzuführen ist.[^22]
 
-<sup>4</sup> Bund und Kantone beteiligen sich an der Vergütung von Schaden, der durch Tiere bestimmter geschützter Arten verursacht wird. Der Bundesrat bestimmt nach Anhören der Kantone diese geschützten Tierarten und die Voraussetzungen der Entschädigungspflicht.
+<sup>4</sup> Bund und Kantone beteiligen sich an der Vergütung von Schaden an Wald, landwirtschaftlichen Kulturen und Nutztieren, den Tiere bestimmter geschützter Arten verursachen, soweit die zumutbaren Massnahmen zur Verhütung von Wildschaden getroffen worden sind.[^23] Der Bundesrat bestimmt nach Anhören der Kantone diese geschützten Tierarten und die Voraussetzungen der Entschädigungspflicht.
+
+<sup>5</sup> Bei Schaden, den Biber verursachen, beteiligen sich Bund und Kantone zusätzlich zu Absatz 4 auch an der Vergütung von Schaden an Bauten und Anlagen, die im öffentlichen Interesse liegen, an privaten Verkehrsinfrastrukturen sowie an Uferböschungen, wenn durch deren Schädigung die Hochwassersicherheit nicht mehr gewährleistet werden kann. Entschädigungen werden nur ausgerichtet, soweit die zumutbaren Massnahmen zur Verhütung von Wildschaden getroffen wurden.[^24]
 
 # 5. Abschnitt: Information, Ausbildung und Forschung
 
 ###### Art. 14
 
-<sup>1</sup> Die Kantone sorgen dafür, dass die Bevölkerung über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz ausreichend informiert wird.
+<sup>1</sup> Bund und Kantone sorgen dafür, dass die Bevölkerung über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz, insbesondere über Grossraubtiere und das Zusammenleben, ausreichend informiert wird.[^25]
 
-<sup>2</sup> Sie regeln die Aus- und Weiterbildung der Wildschutzorgane und der Jäger. Für die zusätzliche Weiterbildung der Wildschutzorgane der eidgenössischen Schutzgebiete führt der Bund entsprechende Kurse durch.[^17]
+<sup>2</sup> Sie regeln die Aus- und Weiterbildung der Wildschutzorgane und der Jäger. Für die zusätzliche Weiterbildung der Wildschutzorgane der eidgenössischen Schutzgebiete führt der Bund entsprechende Kurse durch.[^26]
 
 <sup>3</sup> Der Bund fördert die Erforschung der wildlebenden Tiere, ihrer Krankheiten und ihres Lebensraumes. Zu diesem Zweck kann das Bundesamt für geschützte Tiere Ausnahmen von den Schutzbestimmungen dieses Gesetzes bewilligen. Für Ausnahmebewilligungen, die jagdbare Tiere betreffen, sind die Kantone zuständig.
 
-<sup>4</sup> Der Bund führt die Schweizerische Dokumentationsstelle für Wildforschung. Er fördert die Information der Öffentlichkeit und kann Forschungsstätten und anderen Einrichtungen von gesamtschweizerischer Bedeutung, welche der Bildung und Forschung dienen, Beiträge gewähren.
+<sup>4</sup> Der Bund führt die Schweizerische Forschungs-, Dokumentations- und Beratungsstelle für das Wildtiermanagement. Er fördert die Information der Öffentlichkeit und kann Forschungsstätten und andere Einrichtungen von gesamtschweizerischer Bedeutung, welche der Bildung, Forschung oder Beratung dienen, Beiträge gewähren.[^27]
+
+<sup>4bis</sup> Der Bund erfasst und dokumentiert in Zusammenarbeit mit den Kantonen die Bestände der Grossraubtiere, ihre Rolle im Ökosystem und die durch sie verursachten direkten und indirekten Schäden und informiert die Öffentlichkeit darüber.[^28]
 
 <sup>5</sup> Der Bundesrat erlässt Vorschriften über das Markieren von wildlebenden Säugetieren und Vögeln.
 
@@ -228,7 +270,7 @@ Eine Bewilligung des Bundes braucht, wer:
 
 <sup>1</sup> Wer durch die Jagdausübung Schaden verursacht, haftet dafür.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Obligationenrechts[^18] über die unerlaubten Handlungen.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Obligationenrechts[^29] über die unerlaubten Handlungen.
 
 ###### Art. 16 Versicherung
 
@@ -236,7 +278,7 @@ Eine Bewilligung des Bundes braucht, wer:
 
 <sup>2</sup> Der Geschädigte hat bis zur vertraglichen Versicherungssumme ein Forderungsrecht unmittelbar gegen den Versicherer.
 
-<sup>3</sup> Einreden aus dem Versicherungsvertrag oder aus dem Bundesgesetz vom 2. April 1908[^19] über den Versicherungsvertrag können dem Geschädigten nicht entgegengehalten werden.
+<sup>3</sup> Einreden aus dem Versicherungsvertrag oder aus dem Bundesgesetz vom 2. April 1908[^30] über den Versicherungsvertrag können dem Geschädigten nicht entgegengehalten werden.
 
 <sup>4</sup> Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungsnehmer oder den Versicherten, soweit er nach dem Versicherungsvertrag oder dem Bundesgesetz über den Versicherungsvertrag seine Leistungen verweigern oder kürzen könnte.
 
@@ -246,7 +288,7 @@ Eine Bewilligung des Bundes braucht, wer:
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung:[^20]
+Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung:[^31]
 
 - a. Tiere jagdbarer und geschützter Arten jagt oder tötet sowie Tiere geschützter Arten einfängt, gefangen hält oder sich aneignet;
 - b. Eier oder Jungvögel geschützter Arten ausnimmt oder das Brutgeschäft der Vögel stört;
@@ -256,7 +298,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsät
 - f. Tiere aus Schutzgebieten hinaustreibt oder herauslockt;
 - g. Tiere aussetzt;
 - h. Füchse, Dachse und Murmeltiere ausräuchert, begast, ausschwemmt oder anbohrt;
-- i.[^21] für die Jagd verbotene Hilfsmittel verwendet.
+- i.[^32] für die Jagd verbotene Hilfsmittel verwendet.
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
@@ -264,7 +306,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsät
 
 <sup>1</sup>
 
-Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berechtigung:[^22]
+Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berechtigung:[^33]
 
 - a. jagdbare Tiere einfängt, gefangen hält, sich aneignet oder einführt, um sie auszusetzen;
 - b. Jagdgebiete ohne ausreichenden Grund mit einer Schusswaffe betritt;
@@ -273,7 +315,8 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berecht
 - e. Massnahmen zum Schutze der Tiere vor Störung missachtet;
 - f. Eier oder Jungvögel jagdbarer Arten ausnimmt;
 - g. Böschungen, Feldraine oder Weiden flächenhaft abbrennt oder Hecken beseitigt;
-- h. den Jagdbetrieb behindert.
+- h. den Jagdbetrieb behindert;
+- i.[^34] die fachgerechte Nachsuche innert nützlicher Frist unterlässt, nachdem er oder sie bei der Ausübung der Jagd ein Wildtier verletzt hat oder dies nicht klar beurteilen kann.
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
@@ -285,7 +328,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berecht
 
 ###### Art. 19 Anwendung auf juristische Personen und Handelsgesellschaften
 
-Artikel 6 des Bundesgesetzes vom 22. März 1974[^23] über das Verwaltungsstrafrecht ist anwendbar.
+Artikel 6 des Bundesgesetzes vom 22. März 1974[^35] über das Verwaltungsstrafrecht ist anwendbar.
 
 ###### Art. 20 Entzug und Verweigerung der Jagdberechtigung
 
@@ -294,9 +337,9 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^23] über das Verwaltungsstrafr
 Die Jagdberechtigung kann vom Gericht für mindestens ein Jahr und höchstens zehn Jahre entzogen werden, wenn:
 
 - a. der Träger der Berechtigung vorsätzlich oder fahrlässig eine Person auf der Jagd getötet oder erheblich verletzt hat oder eine Widerhandlung nach Artikel 17 als Täter, Anstifter oder Gehilfe vorsätzlich begangen oder versucht hat; und
-- b. die Gefahr besteht, dass er weitere solche Taten begeht.[^24]
+- b. die Gefahr besteht, dass er weitere solche Taten begeht.[^36]
 
-<sup>1bis</sup> Die Massnahme kann auch angeordnet werden, wenn der Täter nach Artikel 19 Absätze 1 und 2 des Strafgesetzbuchs[^25] schuldunfähig oder vermindert schuldfähig ist.[^26]
+<sup>1bis</sup> Die Massnahme kann auch angeordnet werden, wenn der Täter nach Artikel 19 Absätze 1 und 2 des Strafgesetzbuchs[^37] schuldunfähig oder vermindert schuldfähig ist.[^38]
 
 <sup>2</sup> Der Entzug gilt für die ganze Schweiz.
 
@@ -308,37 +351,37 @@ Die Jagdberechtigung kann vom Gericht für mindestens ein Jahr und höchstens ze
 
 <sup>1</sup> Die Verfolgung und Beurteilung von Widerhandlungen ist Sache der Kantone.
 
-<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^27] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^28] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^29]
+<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^39] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^40] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^41]
 
-<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^30] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^31], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^32] oder das Tierseuchengesetz vom 1. Juli 1966[^33] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^34]
+<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^42] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^43], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^44] oder das Tierseuchengesetz vom 1. Juli 1966[^45] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^46]
 
-###### Art. 22[^35] Mitteilungspflicht
+###### Art. 22[^47] Mitteilungspflicht
 
-<sup>1</sup> Jeder vom Gericht verfügte Entzug der Jagdberechtigung ist dem Bundesamt mitzuteilen.[^36]
+<sup>1</sup> Jeder vom Gericht verfügte Entzug der Jagdberechtigung ist dem Bundesamt mitzuteilen.[^48]
 
 <sup>2</sup> Das Bundesamt stellt den Kantonen eine Liste der Personen zu, denen die Jagdberechtigung entzogen wurde; diese Liste dient den Kantonen dazu, den Entzug der Jagdberechtigung auf ihrem Gebiet zu gewährleisten.
 
-<sup>3</sup> Das Bundesamt darf diese Personendaten aufbewahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es sie und vernichtet die entsprechenden kantonalen Verfügungen.[^37] Es darf letztere in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken aufbewahren.
+<sup>3</sup> Das Bundesamt darf diese Personendaten aufbewahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es sie und vernichtet die entsprechenden kantonalen Verfügungen.[^49] Es darf letztere in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken aufbewahren.
 
 ###### Art. 23 Schadenersatz
 
-In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts[^38].
+In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts[^50].
 
-# 9. Abschnitt: Vollzug und Verfahren[^39]
+# 9. Abschnitt: Vollzug und Verfahren[^51]
 
-###### Art. 24 Vollzug durch den Bund[^40]
+###### Art. 24 Vollzug durch den Bund[^52]
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-###### Art. 25 Vollzug durch die Kantone[^41]
+###### Art. 25 Vollzug durch die Kantone[^53]
 
 <sup>1</sup> Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen alle Bewilligungen, für die nach diesem Gesetz nicht eine Bundesbehörde zuständig ist.
 
-<sup>2</sup> Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes[^42].
+<sup>2</sup> Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes[^54].
 
 <sup>3</sup> Alle kantonalen Erlasse über die Jagd sind vor ihrem Inkrafttreten dem Bundesamt mitzuteilen.
 
-###### Art. 25a[^43]
+###### Art. 25a[^55]
 
 ###### Art. 26 Durchsuchungsrecht und Beschlagnahme
 
@@ -348,11 +391,11 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 
 ###### Art. 27 Aufhebung und Änderung von Bundesgesetzen
 
-### Das Bundesgesetz vom 10. Juni 1925[^44] über Jagd und Vogelschutz <br>wird aufgehoben.
+### Das Bundesgesetz vom 10. Juni 1925[^56] über Jagd und Vogelschutz <br>wird aufgehoben.
 
-### und 3. …[^45]
+### und 3. …[^57]
 
-###### Art. 28[^46]
+###### Art. 28[^58]
 
 ###### Art. 29 Referendum und Inkrafttreten
 
@@ -360,52 +403,64 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1988[^47]
+Datum des Inkrafttretens: 1. April 1988[^59]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3207; BBl 2014 4909).
 [^3]: BBl 1983 II 1197
-[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^5]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2022, mit Wirkung seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^7]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
-[^8]: Fassung zweiter Satz gemäss Ziff. II 31 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^9]: Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
-[^10]: Eingefügt durch Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
-[^11]: Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
-[^12]: Zweiter Satz eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
-[^13]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
-[^14]: Eingefügt durch Anhang Ziff. 9 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075)
-[^15]: Satz eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^16]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3207; BBl 2014 4909).
-[^17]: Fassung gemäss Anhang Ziff. 43 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^18]: SR 220
-[^19]: SR 221.229.1
-[^20]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
-[^21]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
-[^22]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^23]: SR 313.0
-[^24]: Fassung gemäss Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^25]: SR 311.0
-[^26]: Eingefügt durch Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^27]: SR 631.0
-[^28]: SR 641.20
-[^29]: Fassung gemäss Ziff. I 35 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^30]: SR 453
-[^31]: SR 455
-[^32]: SR 817.0
-[^33]: SR 916.40
-[^34]: Fassung gemäss Anhang Ziff. II 8 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^35]: Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die An-passung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^4]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^6]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2022, mit Wirkung seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^8]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Dez. 2023, Abs. 3 in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^9]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^10]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^11]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^12]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^13]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^14]: Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
+[^15]: Eingefügt durch Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
+[^16]: Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187; BBl 2001 3845).
+[^17]: Zweiter Satz eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
+[^18]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Dez. 2023 (AS 2023 631; BBl 2022 1925, 2104).
+[^19]: Eingefügt durch Anhang Ziff. 9 des BG vom 22. März 2013 (AS 2013 3463, 3863; BBl 2012 2075). Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^20]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^21]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^22]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3207; BBl 2014 4909).
+[^23]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^24]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^25]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^26]: Fassung gemäss Anhang Ziff. 43 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^27]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^28]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^29]: SR 220
+[^30]: SR 221.229.1
+[^31]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
+[^32]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
+[^33]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^34]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022, in Kraft seit 1. Febr. 2025 (AS 2023 631; 2025 11; BBl 2022 1925, 2104).
+[^35]: SR 313.0
 [^36]: Fassung gemäss Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^37]: Fassung des ersten und zweiten Satzes gemäss Anhang 1 Ziff. II 87 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^38]: SR 220
-[^39]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^40]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^41]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^42]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^43]: Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^44]: [BS 9 544; AS 1954 559 Ziff. I 7; 1959 931 Art. 11 Bst. c; 1962 794; 1971 852; 1977 1907 Art. 1 und 2; 1981 497 Art. 1]
-[^45]: Die Änd. können unter AS 1988 506 konsultiert werden.
-[^46]: Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^47]: BRB vom 29. Febr. 1988
+[^37]: SR 311.0
+[^38]: Eingefügt durch Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^39]: SR 631.0
+[^40]: SR 641.20
+[^41]: Fassung gemäss Ziff. I 35 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^42]: SR 453
+[^43]: SR 455
+[^44]: SR 817.0
+[^45]: SR 916.40
+[^46]: Fassung gemäss Anhang Ziff. II 8 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^47]: Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die An-passung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^48]: Fassung gemäss Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^49]: Fassung des ersten und zweiten Satzes gemäss Anhang 1 Ziff. II 87 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^50]: SR 220
+[^51]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^52]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^53]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^54]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^55]: Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^56]: [BS 9 544; AS 1954 559 Ziff. I 7; 1959 931 Art. 11 Bst. c; 1962 794; 1971 852; 1977 1907 Art. 1 und 2; 1981 497 Art. 1]
+[^57]: Die Änd. können unter AS 1988 506 konsultiert werden.
+[^58]: Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^59]: BRB vom 29. Febr. 1988
