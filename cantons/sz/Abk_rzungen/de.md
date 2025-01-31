@@ -3,14 +3,15 @@ jurisdiction: "SZ"
 number: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/230612/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/255184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32679"
 format: "pdf"
 ---
 
 Abkürzungsverzeichnis
 Abkürzungsverzeichnis
+
 Allgemeine Abkürzungen
 Abl
 AS
@@ -60,11 +61,10 @@ DSG
 DSV
 EGzBGS
 EGzBSG
+EGzFGA
 EGzGSchG
 EGzNSG
-EGzOR
-
-SRSZ 1.2.2023
+SRSZ 1.2.2025
 
 Archivgesetz
 Archivverordnung
@@ -81,13 +81,13 @@ Denkmalschutzgesetz
 Denkmalschutzverordnung
 Einführungsgesetz zum Bundesgesetz über die Geldspiele
 Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
+Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege
 Einführungsgesetz zum Gewässerschutzgesetz
 Einführungsgesetz zum Nationalstrassengesetz
-Einführungsgesetz zum Schweizerischen Obligationenrecht
-
 1
 
 Abkürzungsverzeichnis
+EGzOR
 EGzRLG
 EGzSchKG
 EGzStromVG
@@ -100,6 +100,7 @@ EnG
 EnV
 EntG
 EntV
+FAV
 FHG
 FHG-BG
 FHV
@@ -117,17 +118,15 @@ GGG
 GGStV
 GOG
 GOKR
+GORR
 GöV
 GSK
 GSV
-HSG
-HSMV
-HuG
-IFHV
-IFM
+HöVV
 
 2
 
+Einführungsgesetz zum Schweizerischen Obligationenrecht
 Einführungsgesetz zum Rohrleitungsgesetz
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 Einführungsgesetz zum Stromversorgungsgesetz
@@ -140,6 +139,7 @@ Energiegesetz
 Energieverordnung
 Enteignungsgesetz
 Verordnung zum Enteignungsgesetz
+Verordnung zum Gesetz über den Finanzausgleich
 Gesetz über den kantonalen Finanzhaushalt
 Finanzhaushaltsgesetz für die Bezirke und Gemeinden
 Verordnung über den kantonalen Finanzhaushalt
@@ -159,21 +159,24 @@ Grundstückgewinnsteuerverordnung
 Gesetz über die Organisation der Gemeinden und
 Bezirke (Gemeindeorganisationsgesetz)
 Geschäftsordnung des Kantonsrates
+Geschäftsordnung des Regierungsrates
 Gesetz über die Förderung des öffentlichen Verkehrs
 Gesamtschweizerisches Geldspielkonkordat
 Geldspielverordnung
-Hochschulgesetz
-Haft-, Straf- und Massnahmenvollzugsverordnung
-Gesetz über das Halten von Hunden
-Interkantonale Fachhochschulvereinbarung
-Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld
+Vollzugsverordnung zur Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im
+ambulanten Bereich
 
 Abkürzungsverzeichnis
+HSG
+HSMV
+HuG
+IFHV
+IFM
 IFSV
 Ik-GBV
-IKTV
 IPHV
 IRV
+ITV
 IUV
 IVHSM
 IVöB
@@ -192,23 +195,26 @@ KFWG
 KGeoiG
 KGeoiV
 KGIG
+KiBeG
+KiBeV
 KLMG
 KOBG
 KOBV
 KÖREBKV
-KQStV
-KRV-USA
-KRWG
-KTG
 
-SRSZ 1.2.2023
+SRSZ 1.2.2025
 
+Hochschulgesetz
+Haft-, Straf- und Massnahmenvollzugsverordnung
+Gesetz über das Halten von Hunden
+Interkantonale Fachhochschulvereinbarung
+Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld
 Interkantonale Fachschulvereinbarung
 Verordnung über die Ersterfassung und Führung des
 Grundbuchs mittels Informatik
-Verordnung über die Informations- und Kommunikations-Technologie
 Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch
 Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung)
+Verordnung über die Informationstechnologie (ITVerordnung)
 Interkantonale Vereinbarung über die Beiträge an die
 Ausbildungskosten von universitären Hochschulen
 (Interkantonale Universitätsvereinbarung)
@@ -232,23 +238,24 @@ Kantonales Fuss- und Wanderweggesetz
 Kantonales Geoinformationsgesetz
 Verordnung zum kantonalen Geoinformationsgesetz
 Kantonales Gleichstellungsgesetz
+Kinderbetreuungsgesetz
+Kinderbetreuungsverordnung
 Kantonales Lebensmittelgesetz
 Kantonales Ordnungsbussengesetz
 Vollzugsverordnung zum kantonalen Ordnungsbussengesetz
-Verordnung über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen
-Quellensteuerverordnung
-Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von
-Amerika
-Kantonsratswahlgesetz
-Kurtaxengesetz
-
+Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 3
 
 Abkürzungsverzeichnis
+KQStV
+KRV-USA
+KRWG
+KTG
 KV
 KVAV
 KVStA
 KVStV
+KVWG
 KWaG
 KWRG
 KWRV
@@ -263,6 +270,8 @@ MigG
 MigV
 MSG
 MSV
+MuSG
+MuSV
 ÖDSG
 ÖDSV
 PBG
@@ -270,19 +279,20 @@ PBV
 PG
 PGL
 PKG
-PolG
-PolV
-PReglN
-PV
-PVL
 
 4
 
+Quellensteuerverordnung
+Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von
+Amerika
+Kantonsratswahlgesetz
+Kurtaxengesetz
 Kantonsverfassung
 Verordnung über die amtliche Vermessung
 Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern
 Kantonale Vollzugsverordnung zum Bundesgesetz
 über die Verrechnungssteuer
+Kantonales Gesetz über Velowege
 Kantonales Waldgesetz
 Wasserrechtsgesetz
 Vollzugsverordnung zum Wasserrechtsgesetz
@@ -296,26 +306,27 @@ Regierungsrates und der kantonalen Gerichte (Gesetz über die Magistratspersonen
 Verordnung zur Mitfinanzierung von Entwicklungsschwerpunkten
 Gesetz über die Motorfahrzeugabgaben
 Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz)
-Vollzugsverordnung zum Kantonalen Gesetz zum
-Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
+Verordnung zum Migrationsgesetz (Migrationsverordnung)
 Mittelschulgesetz
 Mittelschulverordnung
+Musikschulgesetz
+Musikschulverordnung
 Gesetz über die Öffentlichkeit der Verwaltung und
 den Datenschutz
 Verordnung zum Öffentlichkeits- und Datenschutzgesetz
 Planungs- und Baugesetz
-Planungs- und Bauverordnung (PBV)
+Planungs- und Bauverordnung
 Personal- und Besoldungsgesetz (Personalgesetz)
 Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule
 Gesetz über die Pensionskasse des Kantons Schwyz
 (Pensionskassengesetz)
-Polizeigesetz
-Polizeiverordnung
-Prüfungsreglement für Notare
-Personal- und Besoldungsverordnung (Personalverordnung)
-Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
 
 Abkürzungsverzeichnis
+PolG
+PolV
+PReglN
+PV
+PVL
 RVOG
 SEG
 SFV
@@ -338,18 +349,18 @@ VMJV
 VOSta
 VRP
 VSG
+VSMRP
 VSV
 VVAG
 VVDBG
-VVStG
-VVzKWaG
-VVzWPEG
-VVzUSG
-WAG
-WAV
 
-SRSZ 1.2.2023
+SRSZ 1.2.2025
 
+Polizeigesetz
+Polizeiverordnung
+Prüfungsreglement für Notare
+Personal- und Besoldungsverordnung (Personalverordnung)
+Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
 Gesetz über die Organisation des Regierungsrates
 und der kantonalen Verwaltung (Regierungs- und
 Verwaltungsorganisationsgesetz)
@@ -375,11 +386,30 @@ Verordnung über die Mediation im Jugendstrafverfahren
 Verordnung über die Organisation der Staatsanwaltschaft
 Verwaltungsrechtspflegegesetz
 Volksschulgesetz
+Verordnung über die Schiffsmelde- und -reinigungspflicht
 Volksschulverordnung
 Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei
 Kantonale Vollzugsverordnung zum Bundesgesetz
 über die direkte Bundessteuer
+5
+
+Abkürzungsverzeichnis
+VVStG
+VVzEGzFGA
+VVzKWaG
+VVzWPEG
+VVzUSG
+WAG
+WAV
+WBV
+WFV
+
+6
+
 Vollzugsverordnung zum Steuergesetz
+Vollzugsverordnung zum Einführungsgesetz zum
+Bundesgesetz über die Förderung der Ausbildung im
+Bereich der Pflege
 Vollzugsverordnung zum kantonalen Waldgesetz
 Vollzugsverordnung zum Bundesgesetz über die
 Wehrpflichtersatzabgabe
@@ -387,17 +417,6 @@ Vollzugsverordnung zum Einführungsgesetz zum
 Umweltschutzgesetz
 Wahl- und Abstimmungsgesetz
 Wahl- und Abstimmungsverordnung
-
-5
-
-Abkürzungsverzeichnis
-WBV
-WFV
-
-6
-
 Verordnung über den Weinbau
-Interkantonale Vereinbarung über die kantonalen
-Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den
-Kantonen
-(Weiterbildungsfinanzierungsvereinbarung)
+Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen
+Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung)
