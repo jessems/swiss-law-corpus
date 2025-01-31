@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20240201/it/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20240201-it-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20250201/it/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20250201-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo n. 2<br>riguardante taluni prodotti agricoli trasformati[^1]
 
 Conchiuso il 22 luglio 1972<br>Approvato dall’Assemblea federale il 3 ottobre 1972[^2]<br>Ratificazione svizzera comunicata il 21 dicembre 1972<br>Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° febbraio 2024)
+(Stato 1° febbraio 2025)
 
 ###### Art. 1 Principi generali
 
@@ -250,21 +250,21 @@ Tabella III
 
 # Prezzi interni di riferimento dell’UE e della Svizzera
 
-| Materia prima agricola | Prezzo interno di riferimento svizzero | Prezzo interno <br>di riferimento <br>dell’UE | **Articolo 4,****<br>paragrafo 1** Differenza prezzo di riferimento <br>svizzero/UE <br>applicata in Svizzera | **Articolo 3,****<br>paragrafo 3** Differenza prezzo di riferimento <br>svizzero/UE <br>applicata nell’UE |
+| Materia prima agricola | Prezzo interno <br>di riferimento <br>svizzero | Prezzo interno <br>di riferimento <br>dell’UE | **Articolo****4,****<br>****paragrafo** **1** Differenza prezzo <br>di riferimento <br>svizzero / UE <br>applicata in Svizzera | **Articolo****3,****<br>****paragrafo** **3** Differenza prezzo <br>di riferimento<br>svizzero / UE <br>applicata nell’UE |
 |---|---|---|---|---|
 |  | CHF per <br>100 kg netti | CHF per <br>100 kg netti | CHF per <br>100 kg netti | EUR per <br>100 kg netti |
-| Frumento tenero | 59,28 | 28,78 | 30,50 | 0,00 |
+| Frumento tenero | 60,35 | 20,93 | 39,40 | 0,00 |
 | Frumento duro | – | – | 1,20 | 0,00 |
-| Segale | 47,70 | 27,53 | 20,15 | 0,00 |
+| Segale | 47,37 | 18,48 | 28,90 | 0,00 |
 | Orzo | – | – | – | – |
 | Granturco | – | – | – | – |
-| Farina di frumento tenero | 101,28 | 53,18 | 48,10 | 0,00 |
-| Latte intero in polvere | 713,26 | 385,92 | 327,35 | 0,00 |
-| Latte scremato in polvere | 491,82 | 271,66 | 220,15 | 0,00 |
-| Burro | 1241,84 | 540,51 | 701,35 | 0,00 |
+| Farina di frumento tenero | 100,37 | 42,47 | 57,90 | 0,00 |
+| Latte intero in polvere | 724,26 | 356,22 | 368,05 | 0,00 |
+| Latte scremato in polvere | 498,09 | 237,55 | 260,55 | 0,00 |
+| Burro | 1247,15 | 556,88 | 690,25 | 0,00 |
 | Zucchero bianco | – | – | – | – |
 | Uova | – | – | 38,00 | 0,00 |
-| Patate fresche | 40,72 | 21,25 | 19,45 | 0,00 |
+| Patate fresche | 42,31 | 20,55 | 21,75 | 0,00 |
 | Grasso vegetale | – | – | 170,00 | 0,00 |
 
 Tabella IV
@@ -274,21 +274,21 @@ Tabella IV
 - a) Il dazio doganale per i prodotti elencati nell’appendice della presente tabella corrisponde ad una componente agricola calcolata sulla base della massa netta. Le composizioni standard sono indicate nell’appendice.
 - b) Importi di base di materie prime agricole di cui si tiene conto ai fini del calcolo delle componenti agricole:
 
-| Materia prima agricola | **Importo di base applicato in Svizzera****<br>**Articolo 3 paragrafo 2 | **Importo di base applicato****<br>nell’UE****<br>**Articolo 4 paragrafo 2 |
+| Materia prima agricola | **Importo di base applicato****<br>in Svizzera** <br>articolo 3, paragrafo 2 | **Importo di base applicato****<br>nell’UE** <br>articolo 4, paragrafo 2 |
 |---|---|---|
 |  | CHF per 100 kg netti | EUR per 100 kg netti |
-| Frumento tenero | 22,10 | 0,00 |
+| Frumento tenero | 29,80 | 0,00 |
 | Frumento duro | 1,00 | 0,00 |
-| Segale | 14,80 | 0,00 |
+| Segale | 22,75 | 0,00 |
 | Orzo | – | – |
 | Granturco | – | – |
-| Farina di frumento tenero | 34,10 | 0,00 |
-| Latte intero in polvere | 266,80 | 0,00 |
-| Latte scremato in polvere | 179,40 | 0,00 |
-| Burro | 529,70 | 0,00 |
+| Farina di frumento tenero | 47,20 | 0,00 |
+| Latte intero in polvere | 299,95 | 0,00 |
+| Latte scremato in polvere | 212,35 | 0,00 |
+| Burro | 549,35 | 0,00 |
 | Zucchero bianco | – | – |
 | Uova | 30,95 | 0,00 |
-| Patate fresche | 14,15 | 0,00 |
+| Patate fresche | 15,75 | 0,00 |
 | Grasso vegetale | 138,55 | 0,00 |
 
 - c) Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
