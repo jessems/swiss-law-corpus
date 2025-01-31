@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5896/show_as_json"
+version: "2025-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. August 2023)
+Vom 29. Juni 2006 (Stand 1. Februar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -49,7 +49,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 ###### § 5 Präsenz
 
-<sup>1</sup> Die Mitglieder sind verpflichtet, allen Sitzungen beizuwohnen.
+<sup>1</sup> Die Mitglieder sind verpflichtet, allen Sitzungen beizuwohnen. §§ 28a und 28b GO bestimmen die Ausnahmen. \*
 
 <sup>2</sup> Zu Beginn jeder Sitzung wird die Präsenz festgestellt. Wer sich innerhalb einer Viertelstunde nach der Eröffnung der Sitzung angemeldet hat, gilt als anwesend. \*
 
@@ -259,6 +259,16 @@ Für jede halbtägige Sitzung im Plenum:
 <sup>3</sup> Eine namentliche Abstimmung ist durchzuführen, falls zehn Ratsmitglieder dies schriftlich verlangen
 
 <sup>4</sup> Die Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO sowie die Aufhebung der Immunität und die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 29 Abs. 2 GO werden mit namentlicher Abstimmung durchgeführt.
+
+###### § 30b \* Abstimmungen in Abwesenheit
+
+<sup>1</sup> Ratsmitglieder, die aus persönlichen Gründen in Abwesenheit abstimmen wollen, melden dies dem Parlamentsdienst frühestmöglich, spätestens jedoch 24 Stunden vor Beginn einer Sitzung schriftlich, unter Angabe des Grundes und unter Beilage der erforderlichen Dokumente.
+
+<sup>2</sup> Ratsmitglieder, die wegen einer Krisensituation in Abwesenheit abstimmen wollen, melden dies dem Parlamentsdienst frühestmöglich vor Beginn der Sitzung schriftlich. Sie legen dar, inwiefern die Krisensituation sie an der Sitzungsteilnahme hindert.
+
+<sup>3</sup> Das Verfahren und die Informatikmittel zur Teilnahme an Abstimmungen in Abwesenheit müssen die Authentifizierung der betreffenden Ratsmitglieder und die korrekte Ermittlung der Abstimmungsergebnisse gewährleisten. Das Ratsbüro erlässt ausführende Bestimmungen.
+
+<sup>4</sup> Abstimmungen werden nicht wiederholt, wenn abwesende Ratsmitglieder ihre Stimme aus technischen Gründen nicht abgeben konnten.
 
 ###### § 31 Wahlen
 
@@ -547,10 +557,12 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 3 | Titel geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 3 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 3 Abs. 2 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.02.2025 | § 5 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 6 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 13 Abs. 2 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 27 | Titel geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 27 Abs. 1 | geändert | KB 11.02.2023 |
+| 08.02.2023 | 01.02.2025 | § 30b | eingefügt | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 39 Abs. 1 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 39 Abs. 3 | geändert | KB 11.02.2023 |
 | 08.02.2023 | 01.08.2023 | § 39 Abs. 5 | eingefügt | KB 11.02.2023 |
@@ -570,6 +582,7 @@ KB 05.07.2006
 | § 3 | 08.02.2023 | 01.08.2023 | Titel geändert | KB 11.02.2023 |
 | § 3 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 3 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
+| § 5 Abs. 1 | 08.02.2023 | 01.02.2025 | geändert | KB 11.02.2023 |
 | § 5 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 6 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 6 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
@@ -601,6 +614,7 @@ KB 05.07.2006
 | § 30 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 30a | 07.12.2011 | 06.06.2012 | eingefügt | - |
 | § 30a Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
+| § 30b | 08.02.2023 | 01.02.2025 | eingefügt | KB 11.02.2023 |
 | § 39 Abs. 1 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 39 Abs. 3 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 39 Abs. 5 | 08.02.2023 | 01.08.2023 | eingefügt | KB 11.02.2023 |
