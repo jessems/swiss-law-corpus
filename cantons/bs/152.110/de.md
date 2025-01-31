@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/240209/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des
 Grossen Rates
 (AB)
-Vom 29. Juni 2006 (Stand 1. August 2023)
+Vom 29. Juni 2006 (Stand 1. Februar 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 86 des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) vom 29. Juni
 2006 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Ver fassung Nr. 06.5165.02, vom 23. Mai 2006, *
@@ -65,13 +65,14 @@ Die ganztägigen Sitzungen beginnen um 09.00 Uhr und werden um 15.00 Uhr fortges
 
 Präsenz
 
-Die Mitglieder sind verpflichtet, allen Sitzungen beizuwohnen.
+Die Mitglieder sind verpflichtet, allen Sitzungen beizuwohnen. §§ 28a und 28b GO bestimmen die
+Ausnahmen. *
+2
 Zu Beginn jeder Sitzung wird die Präsenz festgestellt. Wer sich innerhalb einer Viertelstunde nach
 der Eröffnung der Sitzung angemeldet hat, gilt als anwesend. *
 3
 Die Namen der Abwesenden werden im Protokoll vermerkt.
 1
-2
 
 1)
 
@@ -469,6 +470,23 @@ und die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 29 
 namentlicher Abstimmung durchgeführt.
 1
 
+§ 30b *
+
+Abstimmungen in Abwesenheit
+
+Ratsmitglieder, die aus persönlichen Gründen in Abwesenheit abstimmen wollen, melden dies dem
+Parlamentsdienst frühestmöglich, spätestens jedoch 24 Stunden vor Beginn einer Sitzung schriftlich,
+unter Angabe des Grundes und unter Beilage der erforderlichen Dokumente.
+2
+Ratsmitglieder, die wegen einer Krisensituation in Abwesenheit abstimmen wollen, melden dies dem
+Parlamentsdienst frühestmöglich vor Beginn der Sitzung schriftlich. Sie legen dar, inwiefern die Krisensituation sie an der Sitzungsteilnahme hindert.
+3
+Das Verfahren und die Informatikmittel zur Teilnahme an Abstimmungen in Abwesenheit müssen
+die Authentifizierung der betreffenden Ratsmitglieder und die korrekte Ermittlung der Abstimmungsergebnisse gewährleisten. Das Ratsbüro erlässt ausführende Bestimmungen.
+4
+Abstimmungen werden nicht wiederholt, wenn abwesende Ratsmitglieder ihre Stimme aus technischen Gründen nicht abgeben konnten.
+1
+
 § 31
 
 Wahlen
@@ -490,7 +508,13 @@ Die Stimmenzählerinnen und Stimmenzähler haben die Zahl der ausgeteilten und d
 ausgeteilten, so ist der Wahlgang ungültig, und somit zu wiederholen.
 1
 
+6
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 33
+
+152.110
 
 Einsprachen
 
@@ -508,13 +532,7 @@ Petitionen mit Begehren, für die der Grosse Rat nicht zuständig ist, leitet di
 und dem Rat davon Kenntnis.
 1
 
-6
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 35
-
-152.110
 
 Begehren betreffend kantonale Anerkennung von Kirchen und Religionsgemeinschaften
 
@@ -559,11 +577,18 @@ Ratsmitglied mehr aufgenommen werden.
 Eine Diskussion findet nur statt, wenn der Anzug bestritten ist. Die Anzugstellerin oder der Anzugsteller hat nach einer Diskussion das Schlusswort.
 4
 Ein Anzug ist erledigt, wenn er vom Grossen Rat abgeschrieben worden ist.
-5
+1
+
+7
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
+152.110
+
 Schreiben zu Anzügen, die der Regierungsrat beantragt stehenzulassen, werden gesamthaft unter den
 neuen Geschäften traktandiert. Ein solcher Anzug ist zur späteren Traktandierung vorzusehen, wenn es
 ein Ratsmitglied bei der Behandlung der neuen Geschäfte verlangt.
-1
+5
 
 § 38
 
@@ -577,13 +602,7 @@ Das Ratsbüro kann die Stellungnahme des Regierungsrates zu einem Planungsanzug 
 Sachkommission zur Vorberatung überweisen.
 1
 
-7
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 39
-
-152.110
 
 Interpellation
 
@@ -644,12 +663,6 @@ Beschliesst der Grosse Rat, auf den Antrag einzutreten, so entscheidet er, an we
 Parlamentarische Erklärung
 
 Anträge für eine Parlamentarische Erklärung sind schriftlich und unterzeichnet vor der Sitzung einzureichen.
-2
-Die Grundsatzdebatte über die Parlamentarische Erklärung findet im Rahmen der Eintretensdebatte
-des Geschäftes statt, auf welches sich die Parlamentarische Erklärung bezieht.
-3
-Nach der Schlussabstimmung bzw. dem Nichteintretens- oder Rückweisungsbeschluss des Geschäftes bereinigt der Grosse Rat die Parlamentarische Erklärung und beschliesst mit einfachem Mehr, ob
-er sie in der bereinigten Fassung dem Regierungsrat überweisen will. Nach dem Überweisungsbeschluss ist die Parlamentarische Erklärung erledigt.
 1
 
 8
@@ -657,6 +670,13 @@ er sie in der bereinigten Fassung dem Regierungsrat überweisen will. Nach dem �
 Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
 152.110
+
+Die Grundsatzdebatte über die Parlamentarische Erklärung findet im Rahmen der Eintretensdebatte
+des Geschäftes statt, auf welches sich die Parlamentarische Erklärung bezieht.
+3
+Nach der Schlussabstimmung bzw. dem Nichteintretens- oder Rückweisungsbeschluss des Geschäftes bereinigt der Grosse Rat die Parlamentarische Erklärung und beschliesst mit einfachem Mehr, ob
+er sie in der bereinigten Fassung dem Regierungsrat überweisen will. Nach dem Überweisungsbeschluss ist die Parlamentarische Erklärung erledigt.
+2
 
 IV. Kommissionen
 § 43
@@ -724,15 +744,21 @@ Die Kommissionen können zur Vorbereitung einzelner Fragen Subkommissionen bilde
 1
 
 § 45
+1
 
 Abstimmungen
 
 Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-Der oder die Vorsitzende stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
-3
-Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
-1
+9
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 2
+3
+
+152.110
+
+Der oder die Vorsitzende stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
+Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
 
 § 46
 
@@ -741,17 +767,10 @@ Teilnahme von Mitgliedern des Regierungsrates und der Gerichte *
 Zu den Kommissionsberatungen können Mitglieder des Regierungsrates sowie Vertreterinnen und
 Vertreter der Gerichte beigezogen werden. Zu Regierungsvorlagen ist die Referentin oder der Referent
 des Regierungsrates anzuhören. *
-1
-
-9
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
+2
 Die Kommissionen sind berechtigt, vom Regierungsrat oder von einzelnen seiner Mitglieder sowie,
 unter Anzeige an das zuständige Mitglied des Regierungsrates, von Amtsstellen und Verwaltungsabteilungen nähere Aufschlüsse und Ergänzungen zu den Akten zu verlangen.
-2
+1
 
 § 46a *
 
@@ -814,7 +833,13 @@ Beschliesst eine Kommission Geheimhaltung gemäss § 61 der Geschäftsordnung, s
 Verwaltung und der Gerichte, die in diesem Beschluss ausdrücklich als Empfängerinnen und Empfänger genannt werden. *
 1
 
+10
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 52
+
+152.110
 
 Zwischenberichte
 
@@ -823,13 +848,7 @@ Die Präsidien der Spezialkommissionen haben für die letzte Session eines Amtsj
 Auf Ende einer Amtsperiode haben diese Kommissionen ausführliche Rechenschaftsberichte über ihre Tätigkeit und die bereits gefassten Beschlüsse abzuliefern. Über weitere Zwischenberichte entscheiden die Kommissionen selbst.
 1
 
-10
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 53
-
-152.110
 
 Anträge an den Grossen Rat; Berichterstattung
 
@@ -887,7 +906,6 @@ kann der Grosse Rat jederzeit mit zwei Dritteln der Stimmen beschliessen.
 Schlussbestimmung
 Diese Ausführungsbestimmungen sind zu publizieren. Sie werden auf den 9. September 2006 (Kunigundentag) wirksam. Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen zum Gesetz
 über die Geschäftsordnung des Grossen Rates (AB) vom 24. März 1988 aufgehoben.
-
 11
 
 152.110
@@ -1412,6 +1430,16 @@ KB 11.02.2023
 
 08.02.2023
 
+01.02.2025
+
+§ 5 Abs. 1
+
+geändert
+
+KB 11.02.2023
+
+08.02.2023
+
 01.08.2023
 
 § 6 Abs. 1
@@ -1447,6 +1475,16 @@ KB 11.02.2023
 § 27 Abs. 1
 
 geändert
+
+KB 11.02.2023
+
+08.02.2023
+
+01.02.2025
+
+§ 30b
+
+eingefügt
 
 KB 11.02.2023
 
@@ -1602,6 +1640,16 @@ KB 11.02.2023
 08.02.2023
 
 01.08.2023
+
+geändert
+
+KB 11.02.2023
+
+§ 5 Abs. 1
+
+08.02.2023
+
+01.02.2025
 
 geändert
 
@@ -1917,6 +1965,16 @@ geändert
 
 -
 
+§ 30b
+
+08.02.2023
+
+01.02.2025
+
+eingefügt
+
+KB 11.02.2023
+
 § 39 Abs. 1
 
 08.02.2023
@@ -1977,6 +2035,21 @@ geändert
 
 KB 11.02.2023
 
+14
+
+152.110
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 42a
 
 12.11.2008
@@ -1996,21 +2069,6 @@ eingefügt
 eingefügt
 
 -
-
-14
-
-152.110
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 44 Abs. 1
 
