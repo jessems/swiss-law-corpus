@@ -1,307 +1,256 @@
 ---
 jurisdiction: "LU"
 number: "545f"
-title: "Reglement über die Zertifikationslehrgänge (Certificate of Advanced Studies) in «Growth and Transformation» und «Innovation Management» an der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
+title: "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Growth and Transformation» des Instituts für Marketing and Analytics der Universität Luzern (IMA)"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/250385/de"
+version: "2025-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545f/versions/4377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33146"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 545f
-Reglement
-über die Zertifikationslehrgänge (Certificate of
-Advanced Studies) in «Growth and Transformation»
-und «Innovation Management» an der
-Wirtschaftswissenschaftlichen Fakultät der
-Universität Luzern
-vom 10. Dezember 2020 (Stand 1. Januar 2021)
+545f
+
+Reglement<br>zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Growth and Transformation» des Instituts für Marketing and Analytics der Universität Luzern (IMA) \*
+
+vom 10.12.2020 (Stand 01.02.2025)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
-auf Antrag des Senats,
+
+gestützt auf § 12 Absatz 2b des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1]),
+
+auf Antrag des Senats, \*
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
-Die Zertifikatslehrgänge «Growth and Transformation» und «Innovation Management», (im Weiteren als «die zwei Zertifikatslehrgänge» bezeichnet) sind universitäre
-Weiterbildungsangebote der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern.
-1
+###### § 1 Zweck
 
-2
+<sup>1</sup> Der Zertifikatslehrgang «Growth and Transformation» (Lehrgang) ist ein universitäres Weiterbildungsangebot der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern (Fakultät). \*
 
-Das Weiterbildungsangebot befähigt Führungs- und Fachkräfte, Innovations- und
-Wachstumsvorhaben in Unternehmen anzuführen und umzusetzen.
+<sup>2</sup> Der erfolgreiche Abschluss befähigt Absolvierende, Führungs-, Wachstums- und Transformationsprozesse in Organisationen umzusetzen. \*
 
-§ 2
+###### § 2 Gegenstand und Geltungsbereich
 
-Gegenstand und Geltungsbereich
-Dieses Reglement regelt die Zulassung zu den Angeboten, die Organisation und die
-Voraussetzungen zur Titelverleihung der zwei Zertifikatslehrgänge.
-1
+<sup>1</sup> Dieses Reglement regelt die Zulassung zum Weiterbildungsangebot, die Organisation und die Voraussetzungen zur Titelverleihung. \*
 
-1
+<sup>2</sup> Einzelheiten können in einer Wegleitung geregelt werden.
 
-*
+<sup>3</sup> Soweit dieses Reglement keine Bestimmungen enthält, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern[^2]. \*
 
-SRL Nr. 539
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+# 2 Organisation
+
+###### § 3 Trägerschaft \*
+
+<sup>1</sup> Das Institut für Marketing und Analytics (IMA) der Fakultät übt als Trägerschaft die Aufsicht über das Weiterbildungsangebot aus. Dieses unterliegt den Qualitätsanforderungen der Universität Luzern. \*
+
+<sup>2</sup> … \*
+
+###### § 4 Studienleitung
+
+<sup>1</sup> Die Studienleitung setzt sich aus zwei bis vier Personen der Universität Luzern zusammen. Sie werden von der Fakultätsversammlung für eine Amtsdauer von vier Jahren gewählt. Die Wiederwahl ist zulässig. \*
+
+<sup>2</sup> Die Studienleitung übernimmt unter anderem die folgenden Aufgaben:
+
+- a. \* Ausrichtung, Weiterentwicklung und Qualitätssicherung des Lehrgangs,
+- b. \* Entscheid über das Lehrangebot und über die Anrechnung und Zuordnung von ECTS-Punkten,
+- c. Zulassung von Studierenden,
+- d. \* Genehmigung des Budgets, der Gebühren, der Honorare, der Jahresrechnung, des Jahresberichts zuhanden des IMA und der Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- e. Entscheid über die Annahme und Verwendung von Drittmitteln und die Vergabe von Stipendien.
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Studienleitung ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
+
+###### § 5 Programmleitung
+
+<sup>1</sup> Die Programmleiterin oder der Programmleiter ist für die operative Entwicklung und Führung des Lehrgangs verantwortlich. Sie oder er kann durch eine Programmkoordinatorin oder einen Programmkoordinator unterstützt werden. Die Programmleitung wird durch die Studienleitung bestimmt und durch die Universität Luzern angestellt. Arbeitsort ist die Universität Luzern. Die Programmleiterin oder der Programmleiter ist insbesondere verantwortlich für \*
+
+- a. Auswahl, Anleitung und Förderung der Zusammenarbeit der Dozierenden,
+- b. Leitung der Programmadministration und Instruktion und Führung der Programmkoordination,
+- c. \* Antrag an die Studienleitung betreffend Zulassung von Studierenden,
+- d. Beratung der Studierenden,
+- e. \* Ausarbeitung von Vorschlägen für das Lehrangebot und von Massnahmen der Qualitätssicherung,
+- f. \* Evaluation des Lehrgangs sowie der Dozierenden,
+- g. Regelung der Leistungsnachweise und Organisation des ECTS-Systems,
+- h. \* Erstellung des Budgets, des Rechnungsabschlusses und des Jahresberichts zuhanden der Studienleitung.
+
+<sup>2</sup> Die Programmleiterin oder der Programmleiter nimmt an den Sitzungen der Studienleitung mit beratender Stimme teil. \*
+
+###### § 5a \* Lehrkörper
+
+<sup>1</sup> Der Lehrkörper besteht aus Dozierenden der Universität Luzern sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Innovationsmanagement und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
+
+# 3 Weiterbildungsangebot
+
+###### § 6 Umfang und Struktur \*
+
+<sup>1</sup> Der Lehrgang wird berufsbegleitend durchgeführt. Es setzt sich aus mehreren Modulen zum Schwerpunkt «Growth and Transformation» zusammen. \*
+
+<sup>2</sup> … \*
+
+###### § 7 Zulassung
+
+<sup>1</sup> Zum Lehrgang kann zugelassen werden, wer über ein abgeschlossenes Universitäts- oder Fachhochschulstudium unter Einschluss der pädagogischen Hochschulen sowie über ausreichend Praxiserfahrung im Innovationsmanagement oder in Business Operations verfügt. Studierende ohne entsprechenden Abschluss können von der Studienleitung «sur dossier» zugelassen werden, wenn sie nachweislich über einen vergleichbaren Bildungs- und Erfahrungshintergrund verfügen. \*
+
+<sup>2</sup> Die Studienleitung entscheidet über die Zulassung auf Antrag der Programmleiterin oder des Programmleiters. \*
+
+<sup>3</sup> Über die Äquivalenz der Abschlüsse entscheidet die Studienleitung aufgrund der Zulassungsrichtlinien der Universität Luzern nach Rücksprache mit den Studiendiensten. \*
+
+###### § 8 Leistungsnachweise und ECTS-Punkte \*
+
+<sup>1</sup> Der Lehrgang umfasst 18 ECTS-Punkte und gliedert sich in mehrere Module. \*
+
+<sup>2</sup> Der Abschluss des Lehrgangs setzt den erfolgreichen Besuch aller Module voraus. Absolviert eine Studierende oder ein Studierender mehrere CAS-Lehrgänge mit sich teilweise überschneidenden Inhalten, kann die Programmleitung eine Teildispens gewähren. \*
+
+<sup>3</sup> Für den erfolgreichen Abschluss des Lehrgangs ist ein Leistungsnachweis erforderlich, der bewertet wird. Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. \*
+
+<sup>4</sup> Wer ohne wichtigen Grund einem Leistungsnachweis fernbleibt, hat ihn nicht bestanden. Die Programmleitung entscheidet in dieser Sache.
+
+###### § 9 Qualitätssicherung und Reporting
+
+<sup>1</sup> Der Lehrgang wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert und evaluiert. \*
+
+<sup>2</sup> Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Dozierenden. \*
+
+<sup>3</sup> Die Studienleitung erstattet dem IMA und der Fakultät jährlich einen Bericht. \*
+
+# 4 Abschluss und Urkunde \*
+
+###### § 10 Zertifikat \*
+
+<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies (CAS) in Growth and Transformation of the University of Lucerne» muss der erfolgreiche Abschluss des Lehrgangs im Umfang von 18 ECTS-Punkten nachgewiesen werden. \*
+
+<sup>2</sup> Wer den Lehrgang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und von der Dekanin oder dem Dekan der Fakultät und von der oder dem Vorsitzenden der Studienleitung unterzeichnet wird. \*
+
+# 5 Finanzen
+
+###### § 11 Finanzielles, Überschüsse und Defizite
+
+<sup>1</sup> Über die Verwendung der Gewinne entscheidet die Studienleitung gemäss § 23 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^3]. \*
+
+<sup>2</sup> Die beanspruchten Querschnittsleistungen der Universität im Sinne von § 22 Absatz 4 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^4] werden durch eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren abgegolten. \*
+
+<sup>3</sup> Ein Defizit verbleibt nach Auflösung allfällig verfügbarer Rücklagen in der Rechnung der Trägerschaft. \*
+
+###### § 12 Honorare und Entschädigungen
+
+<sup>1</sup> Die Honorare der Dozierenden werden von der Programmleitung im Rahmen der durch den Universitätsrat verabschiedeten Richtlinie für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern[^5] festgelegt. \*
+
+<sup>2</sup> … \*
+
+# 6 Schlussbestimmungen
+
+###### § 13 Rechtspflege
+
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6] beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
 G 2020-100
 
-2
-2
-
-Nr. 545f
-Einzelheiten können in einer Wegleitung geregelt werden.
-
-3
-
-Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern 2.
-
-2 Organisation
-§ 3
-
-Wirtschaftswissenschaftliche Fakultät
-Die Wirtschaftswissenschaftliche Fakultät der Universität Luzern übt die Aufsicht über
-das Weiterbildungsangebot aus. Dieses unterliegt den Qualitätsanforderungen der Universität Luzern.
-1
-
-2
-
-Die Fakultät wählt die Studienleitung.
-
-§ 4
-
-Studienleitung
-Die Studienleitung setzt sich aus zwei bis vier Personen der Universität Luzern zusammen. Die Mitglieder der Studienleitung werden für vier Jahre gewählt. Eine Wiederwahl
-ist zulässig.
-1
-
-2
-
-Die Studienleitung übernimmt unter anderem die folgenden Aufgaben:
-a.
-Ausrichtung, Weiterentwicklung und Qualitätssicherung des Programms,
-b.
-Entscheid über das Lehrprogramm und über die Anrechnung und Zuordnung von
-ECTS-Punkten,
-c.
-Zulassung von Studierenden,
-d.
-Genehmigung des Budgets, der Gebühren, der Honorare, der Jahresrechnung, des
-Jahresberichtes zuhanden des Instituts für Management and Analytics und der
-Wirtschaftswissenschaftlichen Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-e.
-Entscheid über die Annahme und Verwendung von Drittmitteln und die Vergabe
-von Stipendien.
-3
-Die Programmleiterin beziehungsweise der Programmleiter nimmt an den Sitzungen
-der Studienleitung mit beratender Stimme teil.
-4
-
-Die Studienleitung ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
-
-2
-
-SRL Nr. 539i
-
-Nr. 545f
-
-3
-
-§ 5
-
-Programmleitung
-Die Programmleiterin oder der Programmleiter ist für die operationelle Entwicklung
-und Führung des Weiterbildungsprogramms verantwortlich. Sie oder er kann durch eine
-Programmkoordinatorin beziehungsweise einen Programmkoordinator unterstützt werden. Die Programmleitung wird durch die Universität Luzern angestellt. Arbeitsort ist
-die Universität Luzern. Die Programmleiterin oder der Programmleiter ist insbesondere
-verantwortlich für:
-a.
-Auswahl, Anleitung und Förderung der Zusammenarbeit der Dozierenden,
-b.
-Leitung der Programmadministration und Instruktion und Führung der Programmkoordination,
-c.
-Antrag an die Studienleitung zur Zulassung von Studierenden,
-d.
-Beratung der Studierenden,
-e.
-Ausarbeitung von Vorschlägen für Studienprogramme und von Massnahmen der
-Qualitätssicherung,
-f.
-Evaluation der Lehrgänge und des Programms sowie der Dozierenden,
-g.
-Regelung der Leistungsnachweise und Organisation des ECTS-Systems,
-h.
-Erstellung des Budgets und der Rechnungsabschlüsse sowie des Jahresberichtes
-zuhanden der Studienleitung.
-1
-
-3 Weiterbildungsangebot
-§ 6
-
-Umfang und Struktur des Weiterbildungsangebots
-Das Weiterbildungsangebot wird berufsbegleitend durchgeführt. Es umfasst zwei Zertifikatslehrgänge (CAS), welche sich jeweils aus mehreren Modulen zusammensetzen.
-1
-
-2
-
-Die Zertifikatslehrgänge beinhalten je spezifische Schwerpunkte, nämlich «Growth and
-Transformation» und «Innovation Management».
-
-§ 7
-
-Zulassung
-Zum CAS kann zugelassen werden, wer über ein abgeschlossenes Universitäts- oder
-Fachhochschulstudium (inkl. Pädagogische Hochschulen) verfügt. Teilnehmerinnen und
-Teilnehmer ohne entsprechenden Abschluss können von der Studienleitung «sur dossier» zugelassen werden, wenn sie ausreichende berufliche Erfahrungen vorweisen können.
-1
-
-2
-
-Die Studienleitung entscheidet über die Zulassung auf Antrag der Programmleiterin beziehungsweise des Programmleiters.
-3
-
-Über die Äquivalenz der Abschlüsse entscheidet die Zulassungsstelle der Universität
-Luzern aufgrund der Zulassungsrichtlinien.
-
-4
-
-Nr. 545f
-
-§ 8
-
-Leistungsnachweise und ECTS
-Jeder der zwei Zertifikatslehrgänge umfasst jeweils 18 ECTS und gliedert sich in mehrere Module.
-1
-
-2
-
-Der Abschluss des jeweiligen CAS setzt grundsätzlich den erfolgreichen Besuch aller
-Module voraus. Absolviert eine Teilnehmerin oder ein Teilnehmer mehrere CAS mit sich
-teilweise überschneidenden Inhalten, kann die Programmleitung eine Teilsuspendierung
-gewähren.
-3
-
-Für den erfolgreichen Abschluss der Zertifikatslehrgänge sind Leistungsnachweise erforderlich, die bewertet werden. Ungenügende Leistungsnachweise können einmal wiederholt werden.
-4
-
-Wer ohne wichtigen Grund einem Leistungsnachweis fernbleibt, hat ihn nicht bestanden. Die Programmleitung entscheidet in dieser Sache.
-
-§ 9
-
-Qualitätssicherung und Reporting
-Die Weiterbildungsprogramme werden durch systematische Rückmeldeverfahren und
-Auswertungen kontrolliert und evaluiert.
-1
-
-2
-
-Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der
-fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
-3
-
-Die Studienleitung erstattet der Fakultät jährlich einen Bericht.
-
-4 Abschlüsse und Zertifikate
-§ 10
-
-Abschluss
-Wer einen Studiengang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und von der Dekanin oder dem Dekan der Wirtschaftswissenschaftlichen Fakultät und der oder dem Vorsitzenden der Studienleitung unterzeichnet
-wird.
-1
-
-2
-
-Für den Erwerb eines «Certificate of Advanced Studies in Growth and Transformation
-of the University of Lucerne» oder eines «Certificate of Advanced Studies in Innovation
-Management of the University of Lucerne» muss der erfolgreiche Abschluss des entsprechenden Zertifikatslehrgangs im Umfang von 18 ECTS-Punkten nachgewiesen werden.
-
-Nr. 545f
-
-5
-
-5 Finanzen
-§ 11
-
-Finanzielles, Überschüsse und Defizite
-Die Kurse sind insgesamt kostendeckend durchzuführen. Über die Verwendung der
-Gewinne entscheidet die Studienleitung.
-1
-
-2
-
-Die beanspruchten Querschnittsleistungen der Universität (Infrastruktur, Administration usw.) werden in Übereinstimmung mit den Richtlinien der Universität Luzern kostendeckend abgegolten.
-
-§ 12
-
-Honorare und Entschädigungen
-Die Honorare der Dozierenden werden von der Programmleitung festgelegt und als
-Teil der normalen Budgetierung von der Studienleitung bewilligt. Die Saläre richten sich
-nach den marktüblichen Salären im Management-Weiterbildungsmarkt von Schweizer
-Universitäten. Spesen werden vergütet.
-1
-
-2
-
-Das Salär der Programmleiterin beziehungsweise des Programmleiters wird von der
-Studienleitung bestimmt.
-
-6 Schlussbestimmungen
-§ 13
-
-Rechtspflege
-Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege3 beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
-1
-
-2
-
-3
-
-Die Beschwerdefrist beträgt 30 Tage.
-
-SRL Nr. 40
-
-6
-
-Nr. 545f
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-10.12.2020
-
-Inkrafttreten
-01.01.2021
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2020-100
-
-Nr. 545f
-
-7
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-10.12.2020
-
-Inkrafttreten
-01.01.2021
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2020-100
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.12.2020 | 01.01.2021 | Erstfassung | G 2020-100 |
+| Erlasstitel | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| Ingress | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 1 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 1 Abs. 2 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 2 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 2 Abs. 3 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 3 | 18.10.2024 | 01.02.2025 | Titel geändert | G 2024-079 |
+| § 3 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 3 Abs. 2 | 18.10.2024 | 01.02.2025 | aufgehoben | G 2024-079 |
+| § 4 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 4 Abs. 2, a. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 4 Abs. 2, b. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 4 Abs. 2, d. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 4 Abs. 3 | 18.10.2024 | 01.02.2025 | aufgehoben | G 2024-079 |
+| § 5 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 5 Abs. 1, c. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 5 Abs. 1, e. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 5 Abs. 1, f. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 5 Abs. 1, h. | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 5 Abs. 2 | 18.10.2024 | 01.02.2025 | eingefügt | G 2024-079 |
+| § 5a | 18.10.2024 | 01.02.2025 | eingefügt | G 2024-079 |
+| § 6 | 18.10.2024 | 01.02.2025 | Titel geändert | G 2024-079 |
+| § 6 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 6 Abs. 2 | 18.10.2024 | 01.02.2025 | aufgehoben | G 2024-079 |
+| § 7 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 7 Abs. 2 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 7 Abs. 3 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 8 | 18.10.2024 | 01.02.2025 | Titel geändert | G 2024-079 |
+| § 8 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 8 Abs. 2 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 8 Abs. 3 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 9 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 9 Abs. 2 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 9 Abs. 3 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| Titel 4 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 10 | 18.10.2024 | 01.02.2025 | Titel geändert | G 2024-079 |
+| § 10 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 10 Abs. 2 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 11 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 11 Abs. 2 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 11 Abs. 3 | 18.10.2024 | 01.02.2025 | eingefügt | G 2024-079 |
+| § 12 Abs. 1 | 18.10.2024 | 01.02.2025 | geändert | G 2024-079 |
+| § 12 Abs. 2 | 18.10.2024 | 01.02.2025 | aufgehoben | G 2024-079 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.12.2020 | 01.01.2021 | Erlass | Erstfassung | G 2020-100 |
+| 18.10.2024 | 01.02.2025 | Erlasstitel | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | Ingress | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 1 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 1 Abs. 2 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 2 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 2 Abs. 3 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 3 | Titel geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 3 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 3 Abs. 2 | aufgehoben | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 4 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 4 Abs. 2, a. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 4 Abs. 2, b. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 4 Abs. 2, d. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 4 Abs. 3 | aufgehoben | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5 Abs. 1, c. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5 Abs. 1, e. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5 Abs. 1, f. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5 Abs. 1, h. | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5 Abs. 2 | eingefügt | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 5a | eingefügt | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 6 | Titel geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 6 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 6 Abs. 2 | aufgehoben | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 7 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 7 Abs. 2 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 7 Abs. 3 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 8 | Titel geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 8 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 8 Abs. 2 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 8 Abs. 3 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 9 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 9 Abs. 2 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 9 Abs. 3 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | Titel 4 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 10 | Titel geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 10 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 10 Abs. 2 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 11 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 11 Abs. 2 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 11 Abs. 3 | eingefügt | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 12 Abs. 1 | geändert | G 2024-079 |
+| 18.10.2024 | 01.02.2025 | § 12 Abs. 2 | aufgehoben | G 2024-079 |
+
+[^1]: SRL Nr. 539c
+[^2]: SRL Nr. 539i
+[^3]: SRL Nr. 539i
+[^4]: SRL Nr. 539i
+[^5]: Beschluss des Universitätsrates vom 17. Dezember 2021
+[^6]: SRL Nr. 40
