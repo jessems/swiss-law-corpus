@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/242406/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,23 +15,21 @@ format: "pdf"
 
 Verordnung
 über die Denkmalpflege (Denkmalpflegeverordnung, DPV)
-vom 25.10.2000 (Stand 01.11.2021)
+vom 25.10.2000 (Stand 01.02.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 8. September 1999 über die Denkmalpflege1) (Denkmalpflegegesetz, DPG),
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Zusammenarbeit zwischen Kanton und Gemeinden
+Art. 1 Zusammenarbeit zwischen Kanton und Gemeinden
 1
 Die kantonalen Fachstellen und die zuständigen Stellen der Gemeinden informieren sich frühzeitig gegenseitig im Rahmen ihrer gesetzlichen Zuständigkeiten und Pflichten über denkmalpflegerische Belange.
 2
 
 Wenn immer möglich und angezeigt konsultieren sie sich gegenseitig, bevor
 sie wichtige Entscheide in diesem Bereich treffen.
-Art. 2
-Zusammenarbeit mit Organisationen
+Art. 2 Zusammenarbeit mit Organisationen
 1
 Organisationen, die sich hauptsächlich denkmalpflegerischen Aufgaben widmen, können im Rahmen ihres Zweckes und ihrer Möglichkeiten insbesondere
 die Gemeinden bei der Erfüllung der ihnen obliegenden Aufgaben und Pflichten
@@ -61,8 +59,7 @@ BSG 721.0
 
 2
 
-Art. 3
-Erfassung und Untersuchung
+Art. 3 Erfassung und Untersuchung
 1
 Die mit der Erfassung und Untersuchung von Objekten beauftragten Stellen
 nehmen mit den Eigentümerinnen und Eigentümern rechtzeitig Verbindung auf
@@ -72,8 +69,7 @@ kurze äussere Besichtigung der Objekte geht.
 
 Private Eigentümerinnen und Eigentümer können Schäden, die im Zusammenhang mit der Erfassung und Untersuchung entstanden sind, schriftlich bei
 der Behörde geltend machen, die die Arbeiten veranlasst hat.
-Art. 4
-Schutz vor Beschädigung und Zerfall
+Art. 4 Schutz vor Beschädigung und Zerfall
 1
 Schutzvorkehrungen können getroffen werden, wenn die Eigentümerin oder
 der Eigentümer eines gefährdeten Denkmals nach schriftlicher Aufforderung
@@ -83,8 +79,7 @@ diese Frist unbenützt verstreicht.
 2
 
 Rechtsmittel gegen die behördliche Vornahme von Schutzvorkehrungen haben keine aufschiebende Wirkung.
-Art. 5
-Forschung
+Art. 5 Forschung
 1
 Im Sinne der denkmalpflegerischen Grundlagenforschung beteiligt sich der
 Kanton namentlich an den gesamtschweizerischen Werken "Die Kunstdenkmäler der Schweiz", herausgegeben von der Gesellschaft für Schweizerische
@@ -98,8 +93,7 @@ Die Bildungs- und Kulturdirektion setzt für die fachliche Begleitung der vom
 Kanton gemäss Vertrag zu erbringenden Leistungen Fachkommissionen ein. *
 
 2 Verzeichnis der beweglichen Denkmäler
-Art. 6
-Geltungsbereich
+Art. 6 Geltungsbereich
 1
 Das Verzeichnis der beweglichen Denkmäler umfasst bewegliche Denkmäler,
 die sich im Eigentum des Kantons oder seiner öffentlich-rechtlichen Anstalten
@@ -118,17 +112,12 @@ Körperschaften gemäss Gemeindegesetz mitgetragen oder massgeblich mitfinanzier
 
 Vorbehalten bleiben Gegenstände, die von Institutionen gemäss Absatz 1 und
 2 leihweise oder als Depositum temporär oder dauernd verwahrt werden.
-Art. 7
-Denkmalgruppen und zuständige Stellen des Kantons
+Art. 7 Denkmalgruppen und zuständige Stellen des Kantons
 1
 Zuständige Stellen des Kantons sind
-a
-
-das Staatsarchiv unter Vorbehalt von Buchstabe b für Bestände von Archiven (Schriftgut, Pläne, Karten, Fotos, elektronische Datenträger usw.)
-und Bibliotheken,
-b
-das Amt für Gemeinden und Raumordnung für Archivbestände des 20.
-und 21. Jahrhunderts öffentlich-rechtlicher Körperschaften gemäss
+a * das Staatsarchiv unter Vorbehalt von Buchstabe b für Bestände von Archiven (Schriftgut, Pläne, Karten, Fotos usw.),
+b * das Amt für Gemeinden und Raumordnung für Archivbestände des 20.
+und 21. Jahrhunderts öffentlich-rechtlicher Körperschaften gemäss dem
 Gemeindegesetz (GG) vom 16. März 19983)),
 c
 das Amt für Kultur für Museumsbestände und Werke der bildenden Kunst,
@@ -136,8 +125,7 @@ für archäologische Funde (Archäologischer Dienst) und andere Sachgüter
 (kantonale Denkmalpflege).
 2
 Die Koordination obliegt dem Amt für Kultur.
-Art. 8
-Führung des Verzeichnisses
+Art. 8 Führung des Verzeichnisses
 1
 Die zuständigen Stellen des Kantons führen das Verzeichnis der ihnen zugewiesenen Gruppen beweglicher Denkmäler.
 2
@@ -148,12 +136,14 @@ Die Verzeichnisse sind unter Vorbehalt der Datenschutzgesetzgebung öffentlich.
 Besteht über die Aufnahme eines beweglichen Denkmals in das Verzeichnis
 oder über den Denkmalcharakter eines Gegenstandes Uneinigkeit, entscheidet
 die sachlich zuständige Direktion bzw. die Staatskanzlei. *
-Art. 9
-Verzeichnisse und Inventare Dritter
+Art. 9 Verzeichnisse und Inventare Dritter
 1
 Die zuständigen Stellen des Kantons können an Stelle des eigenen Verzeichnisses Inventare und Verzeichnisse Dritter, die den Anforderungen genügen,
 zum integrierenden Bestandteil ihres Verzeichnisses erklären.
+2
 
+Sie können Eigentümerinnen und Eigentümer gemäss Artikel 6 Absatz 2 verpflichten, Gegenstände, denen im Sinne des Denkmalpflegegesetzes Denkmalcharakter zukommt, zu inventarisieren. Artikel 8 Absatz 3 gilt in diesem Fall
+sinngemäss.
 3)
 
 BSG 170.11
@@ -162,17 +152,12 @@ BSG 170.11
 
 4
 
-2
-
-Sie können Eigentümerinnen und Eigentümer gemäss Artikel 6 Absatz 2 verpflichten, Gegenstände, denen im Sinne des Denkmalpflegegesetzes Denkmalcharakter zukommt, zu inventarisieren. Artikel 8 Absatz 3 gilt in diesem Fall
-sinngemäss.
 3
 
 Verzeichnisse und Inventare Dritter gemäss Absatz 1 sind in einem Exemplar
 bei der zuständigen Stelle des Kantons zu hinterlegen. Über Ausnahmen von
 der Hinterlegungspflicht entscheidet die zuständige Stelle des Kantons . *
-Art. 10
-Bewilligung und Meldepflicht
+Art. 10 Bewilligung und Meldepflicht
 1
 Soll ein verzeichnetes bewegliches Denkmal auf Dauer aus dem Kanton Bern
 gebracht werden, bedarf dies der Zustimmung der sachlich zuständigen Direktion bzw. der Staatskanzlei.
@@ -180,8 +165,7 @@ gebracht werden, bedarf dies der Zustimmung der sachlich zuständigen Direktion 
 
 Andere Rechtsgeschäfte, welche die Eigenschaften des Denkmals und seine
 Verfügbarkeit innerhalb des Kantons Bern nicht beeinträchtigen, sind der zuständigen Stelle des Kantons zu melden.
-Art. 11
-Verfahren bei Verlust und Unregelmässigkeiten
+Art. 11 Verfahren bei Verlust und Unregelmässigkeiten
 1
 Stellen Eigentümerinnen oder Eigentümer bzw. Dritte den Verlust eines verzeichneten beweglichen Denkmals fest, haben sie dies unverzüglich der zuständigen Stelle des Kantons zu melden. Diese unternimmt ihrerseits die geeigneten Schritte, um den rechtmässigen Zustand wieder herzustellen.
 2
@@ -191,25 +175,22 @@ Verlust eines verzeichneten beweglichen Denkmals oder andere Unregelmässigkeite
 
 3 Unterschutzstellung
 3.1 Unbewegliche Denkmäler
-Art. 12
-Einvernehmliche Unterschutzstellung
+Art. 12 Einvernehmliche Unterschutzstellung
 1
 Einvernehmliche Unterschutzstellungen unbeweglicher Denkmäler erfolgen
 durch öffentlich-rechtliche Verträge, die für den Kanton vom Amt für Kultur abgeschlossen werden.
 2
 
 Die Verträge regeln neben dem örtlichen und sachlichen Umfang des Schutzes auch das Verfahren bei Veränderungen der unter Schutz gestellten unbeweglichen Denkmäler.
+Art. 13 Behördliche Unterschutzstellung
+1. Verfahren
+1
+Die formelle Antragstellung an den Regierungsrat für die behördliche Unterschutzstellung erfolgt in jedem Falle durch die Bildungs- und Kulturdirektion. *
 
 5
 
 426.411
 
-Art. 13
-
-Behördliche Unterschutzstellung
-1. Verfahren
-1
-Die formelle Antragstellung an den Regierungsrat für die behördliche Unterschutzstellung erfolgt in jedem Falle durch die Bildungs- und Kulturdirektion. *
 2
 
 Die Bildungs- und Kulturdirektion hört die Betroffenen vor der Antragstellung
@@ -221,17 +202,14 @@ Sie kann den Antrag mit einem Bericht der zuständigen Fachkommission ergänzen.
 Aufnahme ins Bauinventar) und Absatz 4 (innere Bauteile, Raumstrukturen und
 feste Ausstattungen in unbeweglichen Denkmälern privater Eigentümerinnen
 und Eigentümer) des Denkmalpflegegesetzes ist dieser Bericht zwingend. *
-Art. 14
-2. Veränderungen
+Art. 14 2. Veränderungen
 1
 Veränderungen an behördlich unter Schutz gestellten unbeweglichen Denkmälern erfordern eine schriftliche Bewilligung des Amtes für Kultur, wenn sie
 den in der Unterschutzstellungsverfügung umschriebenen Umfang des Schutzes tangieren.
-Art. 15
-3. Wiederherstellung
+Art. 15 3. Wiederherstellung
 1
 Die Baupolizeibehörde verfügt die Wiederherstellung des rechtmässigen Zustandes (Art. 17 Abs. 3 DPG4)) nach Rücksprache mit dem Amt für Kultur.
-Art. 16
-4. Aufhebung und Abänderung der Unterschutzstellung
+Art. 16 4. Aufhebung und Abänderung der Unterschutzstellung
 1
 Für die Aufhebung oder Abänderung der behördlichen Unterschutzstellung
 gilt das Verfahren nach Artikel 13 sinngemäss.
@@ -246,6 +224,10 @@ Art. 17
 Für die freiwillige Unterschutzstellung beweglicher Denkmäler im Eigentum
 Privater gilt das Verfahren gemäss Artikel 12 sinngemäss.
 
+3.3 Verzeichnis der unter Schutz gestellten Denkmäler
+Art. 18
+1
+Das Amt für Kultur führt das Verzeichnis der unter Schutz gestellten Denkmäler und sorgt für die Anmerkung der Unterschutzstellung unbeweglicher Denkmäler im Grundbuch.
 4)
 
 BSG 426.41
@@ -254,10 +236,6 @@ BSG 426.41
 
 6
 
-3.3 Verzeichnis der unter Schutz gestellten Denkmäler
-Art. 18
-1
-Das Amt für Kultur führt das Verzeichnis der unter Schutz gestellten Denkmäler und sorgt für die Anmerkung der Unterschutzstellung unbeweglicher Denkmäler im Grundbuch.
 2
 
 Das Verzeichnis ist nach Gemeinden geordnet, bezeichnet die unter Schutz
@@ -268,14 +246,11 @@ Umfang des Schutzes.
 Das Amt für Kultur meldet Änderungen des Verzeichnisses laufend den Regierungsstatthalterämtern und den Gemeinden.
 
 4 Archäologie
-Art. 19
-Zuständige Fachstelle
+Art. 19 Zuständige Fachstelle
 1
 Der Archäologische Dienst des Amtes für Kultur ist zuständige kantonale
 Fachstelle für den Bereich der Archäologie.
-Art. 20
-
-Felduntersuchungen
+Art. 20 Felduntersuchungen
 1. Umfang, Planung und Durchführung
 1
 Die Felduntersuchungen beschränken sich auf den für die wissenschaftliche
@@ -287,18 +262,11 @@ Bauarbeiten abzustimmen. Die Planung ist nach Beginn der Arbeiten wenn nötig la
 3
 
 Die Felduntersuchungen sind innerhalb der vereinbarten Fristen durchzuführen.
-Art. 21
-2. Bauverzögerungen
+Art. 21 2. Bauverzögerungen
 1
 Felduntersuchungen, die gemäss Artikel 20 bzw. gestützt auf Artikel 10f des
 Baugesetzes durchgeführt werden, begründen keine Entschädigungspflicht wegen Verzögerung von Bauarbeiten.
-
-7
-
-426.411
-
-Art. 22
-Kostenbeteiligung
+Art. 22 Kostenbeteiligung
 1
 Die Kostenbeteiligung von Gemeinden und anderen Trägerinnen und Trägern
 öffentlicher Aufgaben gemäss Artikel 24 Absatz 3 des Denkmalpflegegesetzes
@@ -309,6 +277,11 @@ Die Bildungs- und Kulturdirektion kann die Kostenbeteiligung auf Gesuch hin
 bis auf ein Minimum von zehn Prozent reduzieren, wenn die Kostenbeteiligung
 gemäss Absatz 1 als unzumutbar erscheint oder in einem offensichtlichen
 Missverhältnis zu den Kosten des Gesamtprojektes steht. *
+
+7
+
+426.411
+
 3
 
 Sie kann die Kostenbeteiligung bis auf ein Maximum von 50 Prozent erhöhen,
@@ -316,16 +289,14 @@ wenn dies als zumutbar erscheint oder die Kostenbeteiligung nur einen geringen A
 4
 
 Die Kostenbeteiligung wird in jedem Fall durch eine Verfügung der Bildungsund Kulturdirektion festgelegt. *
-Art. 23
-Bewilligungen
+Art. 23 Bewilligungen
 1
 Bewilligungen nach Artikel 25 des Denkmalpflegegesetzes erteilt der Archäologische Dienst.
 2
 
 Auf die Erteilung von Bewilligungen besteht kein Rechtsanspruch.
 
-Art. 24
-Präsentation archäologischer Funde
+Art. 24 Präsentation archäologischer Funde
 1
 Der Archäologische Dienst arbeitet zur Präsentation archäologischer Funde
 mit Museen im Kanton Bern zusammen.
@@ -337,19 +308,10 @@ in dessen Eigentum.
 
 Einzelheiten, insbesondere die Verantwortung für den Unterhalt der Funde
 und die Verzeichnung gemäss Artikel 6 bis 11, sind vertraglich zu regeln.
-Art. 25
-Fundentschädigung
+Art. 25 Fundentschädigung
 1
 Das finanzkompetente Organ legt Vergütungen an Finderinnen und Finder
 (Art. 26 Abs. 3 DPG5)) durch Verfügung fest.
-
-5)
-
-BSG 426.41
-
-426.411
-
-8
 
 5 Staatsbeiträge
 5.1 Ordentliche Mittel und Lotteriefonds
@@ -363,11 +325,19 @@ Anwendung. *
 3
 
 Abgeltungen (Art. 28 DPG6)) sind in jedem Fall aus ordentlichen Mitteln zu finanzieren.
+5)
+6)
+
+BSG 426.41
+BSG 426.41
+
+426.411
+
+8
 
 5.2 Finanzhilfen für die Erhaltung und Restaurierung von
 Baudenkmälern
-Art. 27
-Zuständige Fachstelle
+Art. 27 Zuständige Fachstelle
 1
 Die Kantonale Denkmalpflege des Amtes für Kultur ist zuständige kantonale
 Fachstelle bezüglich Finanzhilfen für die Erhaltung und Restaurierung von Baudenkmälern.
@@ -378,26 +348,16 @@ des Kantons (ordentliche Mittel und Lotteriefonds), des Bundes, der Gemeinden un
 3
 
 Gemeinden und Dritte sind verpflichtet, ihre Beitragsleistungen der Kantonalen Denkmalpflege zum Zweck der Koordination zu melden.
-Art. 28
-Beitragsberechtigte Arbeiten und Massnahmen
+Art. 28 Beitragsberechtigte Arbeiten und Massnahmen
 1
 Finanzhilfen für die Erhaltung und Restaurierung von Baudenkmälern sind
 möglich:
 a
-b
-
-6)
 
 für Massnahmen, die den Fortbestand eines Baudenkmals unter Berücksichtigung einer adäquaten Nutzung sichern oder die der Substanzbewahrung und der Werterhaltung als Baudenkmal dienen,
+b
 an Arbeiten, die zur Abklärung und zum Erreichen des Restaurierungsziels nötig sind (Bauaufnahme, Vor- und Bauuntersuchung, Dokumentation, Projekt, Ausführung) sowie an die Restaurierung gebundene Forschung und Dokumentation, jedoch ohne archäologische Untersuchungen,
-BSG 426.41
-
-9
-
-426.411
-
 c
-
 an Vorhaben zur Instandstellung des relevanten Bestandes und für Massnahmen, die für die Wirkung des Baudenkmals ausschlaggebend und unerlässlich sind,
 d
 für Massnahmen zur Ortsbildgestaltung.
@@ -410,8 +370,11 @@ worden sind.
 
 Auf die Ausrichtung von Finanzhilfen besteht kein Rechtsanspruch.
 
-Art. 29
-Ausschluss von Finanzhilfen
+9
+
+426.411
+
+Art. 29 Ausschluss von Finanzhilfen
 1
 Keine Finanzhilfen werden ausgerichtet:
 a
@@ -422,9 +385,7 @@ für Massnahmen, die den Wert eines Baudenkmals oder seine Zeugniskraft mindern,
 für wertvermehrende Massnahmen sowie für neue Ausstattungen,
 für Unterhaltsarbeiten, die nicht mit denkmalpflegerisch begründeten erhöhten Aufwendungen verbunden sind oder die nicht der Abwendung einer unmittelbaren Gefahr für die historische Substanz dienen.
 
-Art. 30
-
-Bemessung der Finanzhilfen
+Art. 30 Bemessung der Finanzhilfen
 a Im Allgemeinen
 1
 Finanzhilfen werden in der Regel als prozentualer Anteil an den beitragsberechtigten Kosten gemäss Artikel 28 gestützt auf den detaillierten Kostenvoranschlag ermittelt und unter Vorbehalt der Abrechnung zugesichert.
@@ -434,27 +395,21 @@ Die Prozentanteile richten sich im Einzelfall nach einer vom Regierungsrat perio
 3
 
 Ergeben sich aus der detaillierten Abrechnung erhebliche Mehr- oder Minderkosten, können die zugesicherten Beiträge erhöht oder gekürzt werden.
-Art. 31
-b Mehrkostenbeitrag und Kostenübernahme
+Art. 31 b Mehrkostenbeitrag und Kostenübernahme
 1
 Verlangt die Kantonale Denkmalpflege von Bauherrschaften für einzelne
 Massnahmen eine bestimmte Ausführung und ergeben sich daraus erhebliche
 Mehraufwendungen, können diese teilweise oder ganz übernommen werden.
-
-426.411
 2
 
 a
 b
 
-10
-
 Teilweise oder ganz übernommen werden können ferner:
 die Kosten zur Erhaltung und Restaurierung von Baudenkmälern mit geringem Nutzwert,
 die Kosten für Vorabklärungen und Projektalternativen.
 
-Art. 32
-c Reduzierte Finanzhilfen
+Art. 32 c Reduzierte Finanzhilfen
 1
 Die Finanzhilfen können reduziert oder gestrichen werden,
 a
@@ -463,8 +418,11 @@ b
 wenn der Unterhalt des Baudenkmals offensichtlich vernachlässigt wurde,
 wenn eine Doppelsubvention vorliegt.
 
-Art. 33
-Verzicht auf Unterschutzstellung
+426.411
+
+10
+
+Art. 33 Verzicht auf Unterschutzstellung
 1
 Auf das mit der Gewährung von Finanzhilfen verbundene Erfordernis der freiwilligen oder behördlichen Unterschutzstellung kann verzichtet werden,
 a
@@ -475,8 +433,7 @@ Fr. 5000.- nicht übersteigen,
 wenn es sich um ortsbildgestaltende Massnahmen wie Pflästerungen u.
 dgl. handelt.
 
-Art. 34
-Kürzung von Finanzhilfen
+Art. 34 Kürzung von Finanzhilfen
 1
 Zugesicherte Finanzhilfen können gekürzt oder gestrichen werden, wenn mit
 der Zusicherung verbundene Bedingungen und Auflagen nicht eingehalten
@@ -487,8 +444,7 @@ Vorbehalten bleibt die Rückforderung zugesicherter Finanzhilfen in den vom
 Gesetz (Art. 32 DPG7)) genannten Fällen.
 
 5.3 Übrige Finanzhilfen
-Art. 35
-Erhaltung und Restaurierung beweglicher Denkmäler
+Art. 35 Erhaltung und Restaurierung beweglicher Denkmäler
 1
 Die zuständigen Stellen des Kantons gemäss Artikel 7 können für die Erhaltung und Restaurierung von beweglichen Denkmälern (ohne archäologische
 Funde) Finanzhilfen zusichern bzw. beantragen.
@@ -498,26 +454,25 @@ Sie koordinieren ihre bzw. die von ihnen beantragten Finanzhilfen mit Beitragsle
 3
 
 Die Bestimmungen der Artikel 28 bis 34 gelangen sinngemäss zur Anwendung.
+Art. 36 Andere Zwecke
+1
+Finanzhilfen für andere Zwecke (Art. 29 Abs. 1 Bst. b, c und d DPG8)) werden
+durch das Amt für Kultur fallweise zugesichert bzw. beantragt.
 
+6 Organisation
+Art. 37 Zuständige Stellen des Kantons
+1
+Soweit diese Verordnung nichts anderes bestimmt, ist die Bildungs- und Kulturdirektion mit ihrem Amt für Kultur die für die Belange der Denkmalpflege zuständige Stelle des Kantons. *
 7)
+8)
 
+BSG 426.41
 BSG 426.41
 
 11
 
 426.411
 
-Art. 36
-Andere Zwecke
-1
-Finanzhilfen für andere Zwecke (Art. 29 Abs. 1 Bst. b, c und d DPG8)) werden
-durch das Amt für Kultur fallweise zugesichert bzw. beantragt.
-
-6 Organisation
-Art. 37
-Zuständige Stellen des Kantons
-1
-Soweit diese Verordnung nichts anderes bestimmt, ist die Bildungs- und Kulturdirektion mit ihrem Amt für Kultur die für die Belange der Denkmalpflege zuständige Stelle des Kantons. *
 2
 
 Die zuständigen Fachstellen im Amt für Kultur sind die Kantonale Denkmalpflege und der Archäologische Dienst.
@@ -525,8 +480,7 @@ Die zuständigen Fachstellen im Amt für Kultur sind die Kantonale Denkmalpflege
 
 Vorbehalten bleiben die Kompetenzen kantonaler und kommunaler Stellen
 gemäss Baugesetzgebung.
-Art. 38
-Delegation von Aufgaben an Gemeinden
+Art. 38 Delegation von Aufgaben an Gemeinden
 1
 Voraussetzung für die Delegation von Aufgaben an Gemeinden (Art. 36 Abs.
 2 DPG9)) ist eine fachlich qualifizierte Fachstelle, die mit den notwendigen
@@ -540,9 +494,7 @@ verbunden werden und ist im Amtsblatt zu veröffentlichen. *
 
 In der Verfügung ist die mit der Aufgabendelegation verbundene Abgeltung
 (Art. 28 DPG) festzulegen.
-Art. 39
-
-Fachkommissionen für Denkmalpflege und Archäologie
+Art. 39 Fachkommissionen für Denkmalpflege und Archäologie
 1. Zusammensetzung
 1
 Der Regierungsrat setzt auf Antrag der Bildungs- und Kulturdirektion für eine
@@ -556,24 +508,23 @@ Vertreter des Amtes für Kultur und seiner Fachstellen. *
 3
 
 Die Fachkommissionen können im Einzelfall zusätzliche Expertinnen und Experten beiziehen. *
-8)
-9)
-
-BSG 426.41
-BSG 426.41
-
-426.411
-
-12
-
 4
 
 Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen10).
-Art. 40
-2. Aufgaben
+Art. 40 2. Aufgaben
 1
 Die Fachkommissionen beraten die Bildungs- und Kulturdirektion in Grundsatzfragen der Denkmalpflege und der Archäologie. *
+
+9)
+10)
+
+BSG 426.41
+BSG 152.256
+
+426.411
 2
+
+12
 
 Den Fachkommissionen obliegen insbesondere folgende Aufgaben:
 
@@ -589,7 +540,8 @@ Stellungnahme zu umstrittenen Fällen.
 Die Fachkommissionen können zur Stellungnahme zu direktionsübergreifenden Fragen der Denkmalpflege und der Archäologie beigezogen werden.
 
 6a Vertreterinnen und Vertreter des Kantons in Organisationen *
-Art. 40a * Ernennung
+Art. 40a *
+Ernennung
 1
 Die Bildungs- und Kulturdirektion ernennt die Vertreterinnen und Vertreter des
 Kantons in den Leitungsorganen von Organisationen, die sich hauptsächlich
@@ -598,7 +550,8 @@ denkmalpflegerischen Aufgaben widmen. *
 
 Sie berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis.
 
-Art. 40b * Rechtliche Stellung
+Art. 40b *
+Rechtliche Stellung
 1
 Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und
 Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter 11), soweit für die Organisationen keine anderslautenden besonderen Regelungen gelten.
@@ -608,32 +561,28 @@ Personen können den Kanton auch nach Erreichen der Altersgrenze nach
 dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
 oder wenn dies aus anderen Gründen angezeigt erscheint.
 
-10)
+7 Übergangs- und Schlussbestimmungen
+Art. 41 Verzeichnis der beweglichen Denkmäler
+1
+Die Voraussetzungen für die Erstellung und Führung des Verzeichnisses der
+beweglichen Denkmäler sind bis zum 31. Dezember 2001 zu schaffen.
+
 11)
 
-BSG 152.256
 BSG 153.15
 
 13
 
 426.411
 
-7 Übergangs- und Schlussbestimmungen
-Art. 41
-Verzeichnis der beweglichen Denkmäler
-1
-Die Voraussetzungen für die Erstellung und Führung des Verzeichnisses der
-beweglichen Denkmäler sind bis zum 31. Dezember 2001 zu schaffen.
-Art. 42
-Altrechtliche Unterschutzstellungen
+Art. 42 Altrechtliche Unterschutzstellungen
 1
 Die Überführung des Inventars der Kunstaltertümer (Art. 39 DPG12)) in das
 Verzeichnis der unter Schutz gestellten Denkmäler (Art. 18) ist bis zum 31. Dezember 2001 abzuschliessen.
 2
 
 Für die Objekte des Inventars der Kunstaltertümer gilt Artikel 17 des Denkmalpflegegesetzes sinngemäss.
-Art. 43
-Änderung von Erlassen
+Art. 43 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -642,8 +591,7 @@ Folgende Erlasse werden geändert:
 Gemeindeverordnung (GV) vom 16. Dezember 199813):
 Bauverordnung (BauV) vom 6. März 198514):
 
-Art. 44
-Aufhebung von Erlassen
+Art. 44 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -663,10 +611,11 @@ Beschluss des Regierungsrates vom 22. März 1921 betreffend Verbot des
 Betretens der Pfahlbaustationen am Bieler- und Neuenburgersee (BSG
 426.481).
 
-Art. 45
-Inkrafttreten
+Art. 45 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
+Bern, 25. Oktober 2000
 
 12)
 
@@ -676,17 +625,13 @@ BSG 170.111
 BSG 721.1
 13)
 
-426.411
-Bern, 25. Oktober 2000
-
-14
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
-15
-
 426.411
+
+14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -713,6 +658,8 @@ Beschluss
 01.09.2021
 01.09.2021
 01.09.2021
+18.12.2024
+18.12.2024
 
 Inkrafttreten
 01.01.2001
@@ -738,6 +685,8 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.11.2021
+01.02.2025
+01.02.2025
 
 Element
 Erlass
@@ -763,6 +712,8 @@ Art. 39 Abs. 2
 Art. 39 Abs. 3
 Art. 40 Abs. 1
 Art. 40a Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
 
 Änderung
 Erstfassung
@@ -772,6 +723,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -813,10 +766,12 @@ BAG-Fundstelle
 21-067
 21-067
 21-067
+25-002
+25-002
+
+15
 
 426.411
-
-16
 
 Änderungstabelle - nach Artikel
 Element
@@ -824,6 +779,8 @@ Erlass
 Art. 2 Abs. 2, a
 Art. 5 Abs. 3
 Art. 5 Abs. 3
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
 Art. 8 Abs. 3
 Art. 9 Abs. 3
 Art. 13 Abs. 1
@@ -849,6 +806,8 @@ Beschluss
 08.02.2017
 21.12.2016
 01.09.2021
+18.12.2024
+18.12.2024
 29.10.2008
 29.10.2008
 01.09.2021
@@ -874,6 +833,8 @@ Inkrafttreten
 01.04.2017
 01.01.2017
 01.11.2021
+01.02.2025
+01.02.2025
 01.01.2009
 01.01.2009
 01.11.2021
@@ -914,6 +875,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -924,6 +887,8 @@ BAG-Fundstelle
 17-006
 17-002
 21-067
+25-002
+25-002
 08-122
 08-122
 21-067
