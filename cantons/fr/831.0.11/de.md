@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.11"
 title: "Ausführungsreglement zum Sozialhilfegesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.11/versions/6622/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.11/versions/8125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5404"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Sozialhilfegesetz
 
 (ARSHG)
 
-vom 30.11.1999 (Fassung in Kraft getreten am 01.01.2021)
+vom 30.11.1999 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -168,7 +168,7 @@ beschliesst:
 
 <sup>3</sup> Die Datenübermittlung zur Erarbeitung des Berichts findet in Absprache mit dem Amt für Informatik und Telekommunikation über angemessene technische und organisatorische Massnahmen statt, welche die Datensicherheit gewährleisten (Verfügbarkeit, Integrität und Vertraulichkeit). Die Daten werden in Datenspeichern bearbeitet und aufbewahrt, deren Zugänge über Schnittstellen geschützt und auditierbar sind.
 
-<sup>4</sup> Das Amt für Statistik ernennt die Mitarbeiterinnen und Mitarbeiter, die im Amt zur Datenbearbeitung befugt sind. Sie unterliegen für Steuerdaten im eigentlichen Sinne dem Steuergeheimnis.
+<sup>4</sup> Das Amt für Statistik und Daten ernennt die Mitarbeiterinnen und Mitarbeiter, die im Amt zur Datenbearbeitung befugt sind. Sie unterliegen für Steuerdaten im eigentlichen Sinne dem Steuergeheimnis.
 
 <sup>5</sup> Die Datennutzung betrifft die Erarbeitung des Berichts.
 
@@ -315,6 +315,7 @@ BL/AGS 1999 f 523 / d 534
 | 03.11.2020 | Art. A1-3 | eingefügt | 01.01.2021 | 2020_144 |
 | 03.11.2020 | Art. A1-4 | eingefügt | 01.01.2021 | 2020_144 |
 | 03.11.2020 | Art. A1-5 | eingefügt | 01.01.2021 | 2020_144 |
+| 07.01.2025 | Art. 21a Abs. 4 | geändert | 01.02.2025 | 2025_003 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -334,6 +335,7 @@ BL/AGS 1999 f 523 / d 534
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21a | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. 21a Abs. 4 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Abschnitt A1 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
 | Art. A1-1 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
 | Art. A1-2 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
