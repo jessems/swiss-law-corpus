@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250144/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et le
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 1er février 2025
 
 Règlement d’application de la loi
 sur les constructions et les
@@ -148,23 +148,26 @@ but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux 
 l'importance de l'objet, le département peut solliciter un nombre inférieur ou supérieur d'exemplaires. (119)
 2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
 a) extrait du plan de base de la mensuration officielle (ci-après : extrait du plan d'ensemble), lequel peut être
-obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un ingénieur-géomètre
-officiel, avec indication de la ou des parcelles concernées (10 ex.);(119)
+obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'une ingénieure
+géomètre brevetée ou d'un ingénieur géomètre breveté, avec indication de la ou des parcelles concernées
+(10 ex.);(138)
 b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la
 mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration
-officielle, soit auprès d'un ingénieur-géomètre officiel. Sur ce plan, la nouvelle construction doit être figurée
-et cotée par rapport aux limites de propriété, avec des niveaux aux angles des constructions, des coupes
-de principe sur la constructions projetée, et l'indication des gabarits théoriques, de telle sorte qu'il soit facile
-de déterminer ses relations avec les voies les plus proches (publiques ou chemins privés) et les propriétés
-limitrophes sur une profondeur de 15 m au moins, en indiquant les constructions existantes et, le cas
-échéant, les distances aux lisières forestières, au lac et aux cours d'eau. Sont également précisés : les
-emplacements de stationnement, l'aménagement des accès, les raccordements à la voie publique, les
-sens de circulation prévus, ainsi que les raccords aux canalisations d'évacuation existantes, les bâtiments
-encore non cadastrés ou qui ne nécessitent pas de cadastration, éventuellement à conserver ou à démolir,
-et les arbres à abattre (10 ex.). La signature du plan cadastral par un ingénieur-géomètre officiel est
-obligatoire, sauf lorsque l'objet de la demande porte uniquement sur la transformation, la rénovation ou le
-changement d'affectation d'une construction. Il en va de même pour les demandes de renseignement; (119)
-c) (108)
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté. Sur ce plan,
+la nouvelle construction doit être figurée et cotée par rapport aux limites de propriété, avec des niveaux
+aux angles des constructions, des coupes de principe sur la construction projetée, et l'indication des
+gabarits théoriques, de telle sorte qu'il soit facile de déterminer ses relations avec les voies les plus proches
+(publiques ou chemins privés) et les propriétés limitrophes sur une profondeur de 15 m au moins, en
+indiquant les constructions existantes et, le cas échéant, les distances aux lisières forestières, au lac et
+aux cours d'eau. Sont également précisés : les emplacements de stationnement, l'aménagement des
+accès, les raccordements à la voie publique, les sens de circulation prévus, ainsi que les raccords aux
+canalisations d'évacuation existantes, les bâtiments encore non cadastrés ou qui ne nécessitent pas de
+cadastration, éventuellement à conserver ou à démolir, et les arbres à abattre (10 ex.). La signature du
+plan cadastral par une ingénieure géomètre brevetée ou un ingénieur géomètre breveté est obligatoire,
+sauf lorsque l'objet de la demande porte uniquement sur la transformation, la rénovation ou le changement
+d'affectation d'une construction. Il en va de même pour les demandes de renseignement;(138)
+(108)
+c)
 d) (88)
 e) plan précisant l’emprise au sol, le gabarit et le volume du projet (10 ex.);(119)
 f) formules de renseignements concernant les services publics (eau, gaz, électricité, téléphone) délivrées
@@ -199,31 +202,35 @@ de développement, du 20 décembre 1978, lorsque la demande de renseignement por
 ou destiné à l'adoption d’un plan localisé de quartier.(95)
 Art. 8(21)
 Art. 9
+
 Demande définitive(21)
-1 La demande définitive doit être adressée au département sur formule officielle, en 10 exemplaires. Dans le
-but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux préavis ou en fonction de
-l'importance de l'objet, le département peut solliciter un nombre inférieur ou supérieur d'exemplaires. (119)
-2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
+
 Source SILGENEVE PUBLIC, 3
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+1 La demande définitive doit être adressée au département sur formule officielle, en 10 exemplaires. Dans le
+
+but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux préavis ou en fonction de
+l'importance de l'objet, le département peut solliciter un nombre inférieur ou supérieur d'exemplaires. (119)
+2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
 a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration
-officielle, soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées
-(10 ex.);(119)
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté, avec
+indication de la ou des parcelles concernées (10 ex.);(138)
 b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la
 mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration
-officielle, soit auprès d'un ingénieur-géomètre officiel. Sur ce plan, la nouvelle construction doit être figurée
-et cotée par rapport aux limites de propriété, avec des niveaux aux angles des constructions, des coupes
-de principe sur la construction projetée, et l'indication des gabarits théoriques, de telle sorte qu'il soit facile
-de déterminer ses relations avec les voies les plus proches (publiques ou chemins privés) et les propriétés
-limitrophes sur une profondeur de 15 m au moins, en indiquant les constructions existantes et, le cas
-échéant, les distances aux lisières forestières, au lac et aux cours d'eau. Sont également précisés : les
-emplacements de stationnement, l'aménagement des accès, les raccordements à la voie publique, les
-sens de circulation prévus, ainsi que les raccords aux canalisations d'évacuation existantes, les bâtiments
-encore non cadastrés ou qui ne nécessitent pas de cadastration, éventuellement à conserver ou à démolir,
-et les arbres à abattre (10 ex.). La signature du plan cadastral par un ingénieur-géomètre officiel est
-obligatoire, sauf lorsque l'objet de la demande porte uniquement sur la transformation, la rénovation ou le
-changement d'affectation d'une construction;(119)
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté. Sur ce plan,
+la nouvelle construction doit être figurée et cotée par rapport aux limites de propriété, avec des niveaux
+aux angles des constructions, des coupes de principe sur la construction projetée, et l'indication des
+gabarits théoriques, de telle sorte qu'il soit facile de déterminer ses relations avec les voies les plus proches
+(publiques ou chemins privés) et les propriétés limitrophes sur une profondeur de 15 m au moins, en
+indiquant les constructions existantes et, le cas échéant, les distances aux lisières forestières, au lac et
+aux cours d'eau. Sont également précisés : les emplacements de stationnement, l'aménagement des
+accès, les raccordements à la voie publique, les sens de circulation prévus, ainsi que les raccords aux
+canalisations d'évacuation existantes, les bâtiments encore non cadastrés ou qui ne nécessitent pas de
+cadastration, éventuellement à conserver ou à démolir, et les arbres à abattre (10 ex.). La signature du
+plan cadastral par une ingénieure géomètre brevetée ou un ingénieur géomètre breveté est obligatoire,
+sauf lorsque l'objet de la demande porte uniquement sur la transformation, la rénovation ou le changement
+d'affectation d'une construction;(138)
 (108)
 c)
 d) les éléments du calcul du ratio des places de parcs et au besoin les pièces nécessaires à l’octroi d’une
@@ -232,7 +239,7 @@ sur fonds privé, du 23 juillet 2008 (2 ex.);(98)
 e) un plan situant les arbres à abattre et à conserver en précisant, pour ces derniers, les mesures de
 protection envisagées, compte tenu des installations de chantier et des canalisations prévues; les
 emplacements réservés pour de nouvelles plantations doivent pareillement être mentionnés. Cas échéant,
-la décision de constatation de la nature forestière doit également être présentée;(78)
+la décision de constatation de la nature forestière doit également être présentée; (78)
 f) des plans clairs, précis, bien ordonnés et cotés de tous les étages (sous-sols, caves et combles compris)
 avec désignation de tous les locaux. Ils doivent notamment porter l’indication des canaux de fumée et de
 ventilation, des portes, des escaliers, des W.-C., des réservoirs, des dévaloirs et de la chaufferie (10 ex.);
@@ -259,21 +266,22 @@ exigées. Le département peut également exiger, selon l’importance du projet
 maquette;(119)
 m) plan indiquant les alignements et niveaux exécutés, sur demande du requérant, par les soins du
 département (10 ex.);(119)
-n) un relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (10 ex.);(119)
+n) relevé des niveaux du terrain naturel existant établi par une ingénieure géomètre brevetée ou un ingénieur
+géomètre breveté (10 ex.);(138)
 o) plan et coupes des travaux de terrassement de nature à modifier sensiblement le terrain naturel, tels que
 remblais ou déblais (10 ex.);(119)
 p) (119)
 q) formules de renseignements concernant les services publics (eau, gaz, électricité, téléphone) délivrées
 par le département, complétées et visées par lesdits services;(66)
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 r) (119)
 s) plan au 1/100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent
 être mentionnés les emplacements des signaux de chantier et de circulation, l’aménagement des accès,
 les sens de circulation, ainsi que toutes les mesures de sécurité dictées par les circonstances (10 ex.);(119)
 t) questionnaire relatif à la sécurité incendie;(74)
 u) attestation éventuelle du mandat;(66)
-Source SILGENEVE PUBLIC, 4
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 v) pour des installations de stockage d’hydrocarbures et liquides assimilés, le plan de situation doit préciser
 le tracé de la voie de cheminement des camions qui transportent les hydrocarbures et liquides assimilés.
 Sur le plan cadastral, la surface de l’installation projetée doit être figurée et cotée par rapport aux limites
@@ -329,17 +337,18 @@ Art. 10(34) Demande de démolition(21)
 1 La demande de démolition d'une construction doit être présentée au département sur formule officielle, en 5
 exemplaires. Dans le but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux préavis, le
 département peut solliciter autant d'exemplaires supplémentaires qu'il est nécessaire. (119)
-2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
-a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration
-officielle, soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées
-(5 ex.);(119)
-b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la
-mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-officielle, soit auprès d'un ingénieur-géomètre officiel. Sur ce plan, la construction à démolir est teintée en
-jaune, de telle sorte qu'il soit facile de la déterminer (5 ex.);(119)
+2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
+
+a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté, avec
+indication de la ou des parcelles concernées (5 ex.);(138)
+b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la
+mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté. Sur ce plan,
+la construction à démolir est teintée en jaune, de telle sorte qu'il soit facile de la déterminer (5 ex.);(138)
 c) (108)
 d) (88)
 e) (119)
@@ -366,12 +375,13 @@ l'instruction d'une demande impliquant le recueil de nombreux préavis ou en fon
 le département peut solliciter un nombre inférieur ou supérieur d'exemplaires. Le dossier de la demande
 complémentaire est limité aux pièces additionnelles utiles et joint au dossier de la demande principale dont il
 reçoit le numéro, suivi d'un indice. Les modifications doivent figurer sur les plans dans les teintes
-conventionnelles, soit jaune pour ce qui est à modifier et rouge pour ce qui est à construire. (119)
+conventionnelles, soit jaune pour ce qui est à modifier et rouge pour ce qui est à construire.(119)
 4 Dans tous les cas, il y a lieu de joindre un extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7
 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet
-cartographique de la mensuration officielle, soit auprès d'un ingénieur-géomètre officiel. La signature du plan
-cadastral par un ingénieur-géomètre officiel est obligatoire, sauf lorsque l'objet de la demande porte uniquement
-sur la transformation, la rénovation ou le changement d'affectation d'une construction (5 ou 10 ex.).(119)
+cartographique de la mensuration officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur
+géomètre breveté. La signature du plan cadastral par une ingénieure géomètre brevetée ou un ingénieur
+géomètre breveté est obligatoire, sauf lorsque l'objet de la demande porte uniquement sur la transformation, la
+rénovation ou le changement d'affectation d'une construction (5 ou 10 ex.)(138)
 5 A moins qu’elles ne portent sur des points mineurs, les demande et autorisation complémentaires sont
 publiées.(119)
 6 L’autorisation complémentaire suit, quant à sa validité, le sort de l’autorisation principale. (119)
@@ -381,14 +391,18 @@ d'accélérer l'instruction d'une demande impliquant le recueil de nombreux pré
 autant d'exemplaires supplémentaires qu'il est nécessaire.(119)
 2 Il y a notamment lieu de joindre, dans la mesure où ils sont nécessaires, les plans et documents suivants :(119)
 a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration
-officielle, soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées
-(5 ex.);(119)
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté, avec
+indication de la ou des parcelles concernées (5 ex.);(138)
 b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la
 mensuration officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration
-officielle, soit auprès d'un ingénieur-géomètre officiel. Sur ce plan, la construction concernée par les
-travaux projetés est teintée en rouge, de telle sorte qu'il soit facile de l'identifier. En cas de construction
-nouvelle, celle-ci doit être cotée par rapport aux limites de propriété. Doivent encore être précisés les autres
-bâtiments encore non cadastrés ou qui ne nécessitent pas de cadastration (5 ex.);(119)
+officielle, soit auprès d'une ingénieure géomètre brevetée ou d'un ingénieur géomètre breveté. Sur ce plan,
+la construction concernée par les travaux projetés est teintée en rouge, de telle sorte qu'il soit facile de
+l'identifier. En cas de construction nouvelle, celle-ci doit être cotée par rapport aux limites de propriété.
+Doivent encore être précisés les autres bâtiments encore non cadastrés ou qui ne nécessitent pas de
+cadastration (5 ex.);(138)
+Source SILGENEVE PUBLIC, 6
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 c) (108)
 d) (88)
 e) un plan situant les arbres à abattre et à conserver, en précisant, pour ces derniers, les mesures de
@@ -397,13 +411,12 @@ mentionnés;(66)
 f) plan des canalisations d’évacuation des eaux usées et pluviales existantes et à construire, jusqu’aux points
 de déversement aux collecteurs en indiquant les diamètres et niveaux (5 ex.);(123)
 g) feuille de calcul de la taxe unique de raccordement si agrandissement de la construction; (118)
-Source SILGENEVE PUBLIC, 6
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 h) plans, coupes et façades nécessaires à la compréhension du projet (5 ex.); sur ces plans, les parties à
 démolir sont en jaune et les parties à construire ou à transformer sont en rouge; (123)
-i) relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (5 ex.);(123)
-j) (119)
+i) relevé des niveaux du terrain naturel existant établi par une ingénieure géomètre brevetée ou un ingénieur
+géomètre breveté (5 ex.);(138)
+(119)
+j)
 k) plan au 1/100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent
 être mentionnés les emplacements des signaux de chantier et de circulation, l’aménagement des accès,
 les sens de circulation, ainsi que toutes les mesures de sécurité dictées par les circonstances (5 ex.);(123)
@@ -453,6 +466,9 @@ l’Etat de Genève une servitude de distance et vue droite. Cette servitude, qu
 ..... au plan ci-annexé, comporte l’interdiction de toute construction dans les limites de cette zone, étant entendu
 qu’en cas de construction à édifier dans l’avenir sur la parcelle n° ..... (fonds servant) la limite de la zone grevée
 doit être considérée comme limite de parcelle pour le calcul des distances et vues droites exigées par la loi sur
+Source SILGENEVE PUBLIC, 7
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 les constructions. Cette servitude ne peut être modifiée ou radiée sans l’accord du département. » (Voir croquis
 n° VIII).(123)
 Art. 13
@@ -460,11 +476,7 @@ Enregistrement des demandes
 1 Les demandes ne sont valablement déposées et, partant, l’autorité saisie, que si les prescriptions concernant
 les documents et pièces à joindre ont été respectées et si l’émolument d’enregistrement a été acquitté. Les
 dossiers incomplets sont retournés pour complément. Ils ne sont pas enregistrés.
-Source SILGENEVE PUBLIC, 7
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2 Lorsqu’une demande est recevable au sens de l’alinéa 1, le département adresse au requérant un accusé de
-
 réception précisant le numéro d’enregistrement de la demande et rappelant le délai d’examen.
 3 Les délais d’examen ne courent que du jour de l’enregistrement.
 4 Le département peut demander des renseignements ou des plans complémentaires, la modification de plans,
@@ -513,7 +525,11 @@ Art. 18(19) Consultation
 les demandes d’autorisation et les plans au département et lui adresser par écrit ses observations.
 2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des
 tiers.
-3 La consultation des demandes d’autorisation et des plans est soumise au dépôt d’une pièce d’identité. Celleci est rendue à la personne concernée après restitution du dossier complet.(119)
+3 La consultation des demandes d’autorisation et des plans est soumise au dépôt d’une pièce d’identité. Celleci est rendue à la personne concernée après restitution du dossier complet. (119)
+Source SILGENEVE PUBLIC, 8
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+
 Art. 19(19) Décision
 1 Si l’autorisation est refusée, le département notifie au requérant une décision motivée.
 2 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
@@ -521,9 +537,7 @@ Art. 19(19) Décision
 Section 3(21)
 
 Modes de calcul
-Source SILGENEVE PUBLIC, 8
 
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Art. 20
 Niveau inférieur du gabarit
 1 Pour le calcul du gabarit, le point de référence au sol est mesuré conformément aux dispositions du plan
@@ -562,7 +576,7 @@ surface.
 Art. 25(17) Saillies
 1 En dehors de l’alignement ou à front des voies publiques ou privées, peuvent être autorisés :(56)
 a) les saillies, telles que socles, vitrines, consoles, cordons, tablettes, pilastres et chaînages, à condition
-qu’elles ne dépassent pas l’alignement de plus d’un centième ( 1/100) de la distance entre bâtiments,
+qu’elles ne dépassent pas l’alignement de plus d’un centième (1/100) de la distance entre bâtiments,
 mesurée selon les dispositions légales et en aucun cas 0,30 m au-dessus de 2,70 m de hauteur, et 0,20
 m au-dessous de cette mesure;
 b) les avant-toits et corniches, à condition qu’ils ne dépassent pas l’alignement de plus du quinzième (1/15) de
@@ -575,25 +589,23 @@ d) sur les voies mesurant au moins 12 m de largeur entre alignement, de petits b
 pas 3,50 m de longueur en projection au sol, des balcons et tout autre avant-corps de la façade, à condition
 que :(46)
 1° ils se trouvent à 3,50 m de hauteur au moins au-dessus du sol,
+Source SILGENEVE PUBLIC, 9
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2° ils ne dépassent pas l’alignement de plus du quinzième ( 1/15) de la distance entre alignements et en
 aucun cas 1,50 m,
 3° leurs longueurs cumulées en projection au sol ne dépassent pas le tiers ( 1/3) de celle de la façade
 multipliée par le nombre d’étages,
 4° ne se trouvent à moins de 0,50 m de l’alignement du trottoir,
 5° ne s’approchent à moins de 1,80 m de l’axe d’une voie ferrée.
-Source SILGENEVE PUBLIC, 9
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-2 a)
-
-La longueur totale des balcons, calculée selon la lettre d, chiffre 3, peut être disposée librement sur la
+2 a) La longueur totale des balcons, calculée selon la lettre d, chiffre 3, peut être disposée librement sur la
 façade;
 b) les bow-windows peuvent être groupés horizontalement par 2 au plus;
 c) la longueur totale des autres avant-corps de la façade, calculée selon la lettre d, 3°, peut, sur préavis
 favorable de la commission d’architecture, être disposée librement sur la façade. (46)
 3 Les dispositions du présent article sont applicables aux saillies sur cour, lorsque l’implantation de la
 construction est fixée par un alignement côté cour.(56)
-4 Les dispositions régissant les distances et vues droites sont réservées. (56)
+4 Les dispositions régissant les distances et vues droites sont réservées.(56)
 Art. 26(17)
 Art. 27
 Sur toiture
@@ -604,7 +616,7 @@ les machineries d’ascenseur et les bouches de canaux de ventilation, pour auta
 à l’intérieur des pentes de 35°.
 3 Le département peut également accorder des dérogations en vue de faciliter la pose d’installations de captage
 de l’énergie solaire.(8)
-4 Restent réservées les dispositions applicables aux cheminées (art. 109).(8)
+4 Restent réservées les dispositions applicables aux cheminées (art. 109). (8)
 Art. 28
 Distances sur angles
 1 Pour calculer, sur les angles, les distances entre constructions et limites de propriété ou entre 2 bâtiments, on
@@ -635,23 +647,23 @@ communs, divisés par 20 ou 10 m 2.(7)
 l’alinéa 3.(7)
 
 Section 4(21)
+Art. 32
 
 Avis, réalisation de l’ouvrage et contrôles(39)
 
-Art. 32
 Plaque de contrôle
-1 Si le département accorde l’autorisation, sa délivrance peut s’accompagner de la remise d’une plaque de
-contrôle portant le numéro de l’autorisation.
-2 La plaque de contrôle doit être apposée sur le chantier dès son ouverture et jusqu’à l’achèvement des travaux,
-de manière à être nettement visible de la voie publique ou de l’accès principal au chantier.
-3 La plaque de contrôle doit être restituée à l'achèvement des travaux.(104)
-4 Si les travaux n’ont pas été entrepris, la plaque de contrôle doit être restituée au plus tard à l’échéance du
-délai de validité de l’autorisation.
 Source SILGENEVE PUBLIC, 10
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-5 L’obligation de faire apposer la plaque de contrôle de manière adéquate, de la restitution, de même que celle
+1 Si le département accorde l’autorisation, sa délivrance peut s’accompagner de la remise d’une plaque de
 
+contrôle portant le numéro de l’autorisation.
+2 La plaque de contrôle doit être apposée sur le chantier dès son ouverture et jusqu’à l’achèvement des travaux,
+de manière à être nettement visible de la voie publique ou de l’accès principal au chantier.
+3 La plaque de contrôle doit être restituée à l'achèvement des travaux. (104)
+4 Si les travaux n’ont pas été entrepris, la plaque de contrôle doit être restituée au plus tard à l’échéance du
+délai de validité de l’autorisation.
+5 L’obligation de faire apposer la plaque de contrôle de manière adéquate, de la restitution, de même que celle
 d’en prévenir ou d’en empêcher tout usage abusif, incombent au requérant.
 Art. 33
 Ouverture de chantier
@@ -664,7 +676,7 @@ civile, les documents requis par l’office cantonal de la protection de la popu
 doivent lui être adressés, conformément à l'article 27 du règlement d'exécution de la loi d'application des
 dispositions fédérales en matière de protection civile, du 26 août 2009.(102)
 3 Avant l’ouverture d’un chantier ayant pour objet la démolition d’une construction, un certificat de dératisation
-établi par une maison spécialisée doit être adressé au département.(7)
+établi par une maison spécialisée doit être adressé au département. (7)
 Art. 33A(39) Commencement des travaux
 1 Le commencement des travaux, au sens de l’article 4 de la loi, implique l’ouverture effective du chantier et la
 poursuite de la construction de l’ouvrage.
@@ -689,35 +701,35 @@ Pose de citerne
 L’avis des travaux d’étanchéité du local et de la citerne doit parvenir au département 8 jours avant le début de
 ceux-ci.
 
-Section 4A(51)
+Section 4A(138)
 
-Cadastre technique du sous-sol
+Cadastre des objets géotechniques
 
-Art. 36A(51) Report au cadastre technique du sous-sol
+Art. 36A(138) Intégration au cadastre des objets géotechniques
 Lorsque la réalisation d’une construction ou de tout autre ouvrage entraîne une occupation permanente du
-sous-sol par des objets tels qu’ancrages, parois moulées, pieux de fondation, conduites, etc., le bénéficiaire de
-l’autorisation est tenu de remettre au département, au plus tard à l’achèvement des travaux, la formule spéciale,
-délivrée par l’administration, dûment complétée, accompagnée des plans et coupes cotés conformes à
-l’exécution. Ces documents comportent toutes indications utiles, renseignant sur la nature, la fonction, la
-situation en plan et dans l’espace de ces objets.
+sous-sol par des objets tels qu’ancrages, parois moulées, pieux de fondation, conduites, installations de
+protection et de confinement des racines, etc., le bénéficiaire de l’autorisation est tenu de remettre à la direction
+de l'information du territoire, au plus tard à l’achèvement des travaux et selon les prescriptions en vigueur, les
+informations conformes à l’exécution nécessaires à la mise à jour du cadastre des objets géotechniques au
+sens de l'article 80 du règlement sur la géoinformation, du 15 janvier 2025.
 
 Section 5(104)
 
 Entrée en occupation
 
 Art. 37(104) Attestations de conformité
+Source SILGENEVE PUBLIC, 11
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 1 L’attestation prévue par l’article 7, alinéas 1 et 2, de la loi doit être adressée au département sur formule
+
 délivrée par celui-ci.
 2 Le département peut accepter des attestations partielles pour des parties de constructions ou d’installations
 achevées.
 3 Les constructions ou installations ouvertes au public, mais qui n’atteignent pas les seuils fixés à l’article 38 du
 présent règlement, sont soumises à la procédure de l’article 7, alinéa 1, de la loi.
 Art. 38(104) Permis d’occuper ou d’utiliser
-Source SILGENEVE PUBLIC, 11
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 1 Sont notamment considérés comme constructions ou installations ouvertes à un large public, au sens de
-
 l’article 7, alinéa 4, de la loi :
 a) les établissements publics, tels que cafés, restaurants, musées, salles de spectacle et de divertissement
 publics, pouvant accueillir 100 personnes ou plus;
@@ -770,22 +782,21 @@ Loi sur les forêts
 lisières de l'aire forestière (art. 11) sont réservées.(81)
 
 Chapitre IV
+Art. 43
 
 Règlements spéciaux
 
-Art. 43
 Installations et engins de levage
+Source SILGENEVE PUBLIC, 12
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Les installations et engins de levage ne doivent pas dépasser les cotes d’altitude fixées par le plan n° 20158
 délimitant les zones de sécurité de l’aéroport.
 Art. 44(17) Constructions à proximité de l’hôpital cantonal
 1 Il est interdit d’établir ou d’exploiter, à l’intérieur du périmètre délimité par le plan n° 25590-610, des
 constructions qui, compte tenu de la protection particulièrement étendue dont doivent jouir les établissements
-hospitaliers, sont soumises aux dispositions des articles 14 et 121 de la loi.(39)
-Source SILGENEVE PUBLIC, 12
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+hospitaliers, sont soumises aux dispositions des articles 14 et 121 de la loi. (39)
 2 Sont notamment interdites les constructions qui peuvent être, par leur nature, leur exploitation ou le trafic
-
 qu’elles provoquent, la source ou la cause de dangers, de bruits, d’émanations ou d’autres inconvénients qui
 ne peuvent être tolérés au voisinage des établissements hospitaliers.
 3 Ces dispositions ne sont pas applicables aux constructions d’intérêt public nécessitées par l’exploitation des
@@ -834,6 +845,10 @@ du sol, on installe :
 a) à proximité immédiate du chéneau, des barres de retenue continues, protégées contre la rouille, dont
 l’arête supérieure doit être distante d’au moins 14 cm de la surface du toit. Les barres doivent avoir un
 diamètre minimum de 3/8 pouce. Les barres à neige sont également admises comme barres de retenue;
+
+Source SILGENEVE PUBLIC, 13
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 b) en des points appropriés de solides crochets de service de 8 × 25 mm de section au moins, protégés
 contre la rouille, ou des dispositifs semblables auxquels il est possible de fixer des échelles de couvreur
 ou d’amarrer des cordes de sécurité.
@@ -841,12 +856,7 @@ ou d’amarrer des cordes de sécurité.
 couvreur ou les cordes de sécurité, doivent être aménagées pour faciliter un accès sûr à la toiture des bâtiments
 avec combles aux fins de réparations, de travaux de déblaiement de la neige et autres travaux.
 Installations diverses en toiture
-
-Source SILGENEVE PUBLIC, 13
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 3 Les installations en toiture qui présentent un danger d’accès, telles que notamment les souches de cheminées,
-
 les antennes, les luminaires et les échangeurs de chaleur, doivent être pourvues d’échelles, de passerelles et
 des barres d’appui nécessaires pour assurer la sécurité des personnes qui les entretiennent. (56)
 Art. 50(88) Garde-corps
@@ -896,14 +906,15 @@ d’application de la loi sur l’énergie, du 31 août 1988, est définie à l'
 Art. 56(83) Qualité thermique de l’enveloppe du bâtiment
 La qualité thermique de l’enveloppe du bâtiment doit, sauf cas particulier, être conforme à la norme SIA 380/1
 en vigueur.
+Source SILGENEVE PUBLIC, 14
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+
 Art. 56A(116) Isolation des embrasures en façade
 Constructions neuves
 1 Les embrasures en façade (vitrages, cadres de fenêtres, caissons de stores, etc.) de constructions neuves
 doivent être conçues de manière à respecter les prescriptions énergétiques en matière de construction des
 bâtiments au sens de la loi sur l'énergie, du 18 septembre 1986, soit les normes SIA 180 et 380/1 de la Société
-Source SILGENEVE PUBLIC, 14
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 suisse des ingénieurs et des architectes et à offrir un indice d'affaiblissement acoustique correspondant aux
 exigences de la norme SIA 181.
 Constructions existantes
@@ -957,18 +968,21 @@ Les nouveaux collecteurs d’ondes (antennes extérieures) doivent être conform
 le département, du point de vue de la sécurité publique et de l’esthétique. Ils doivent grouper sur un seul support
 la réception des ondes radio, UKW et télévision.
 Art. 58
+
 Antennes existantes
-1 Les antennes existantes qui ne sont pas conformes à l’un des types agréés doivent être modifiées ou
+
+Source SILGENEVE PUBLIC, 15
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+1 Les
+
+antennes existantes qui ne sont pas conformes à l’un des types agréés doivent être modifiées ou
 supprimées sur demande du département. Les antennes qui n’ont pas été modifiées ou supprimées sont, après
 accord avec l’administration des PTT, enlevées d’office aux frais de leur propriétaire.
 2 Les propriétaires d’immeubles sont responsables, à titre subsidiaire, de cet enlèvement au cas où le
 propriétaire de l’installation ne peut être atteint.
 Art. 59
-
 Antenne unique
-Source SILGENEVE PUBLIC, 15
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Les immeubles neufs ou complètement transformés ne peuvent être équipés que d’un collecteur unique, faisant
 partie d’une installation radioélectrique réceptrice de radiodiffusion sonore et visuelle, avec distribution
 collective.
@@ -1024,6 +1038,9 @@ peut être obtenue en tout temps en quantité suffisante.
 
 Section 6(65)
 [Art. 66, 67, 68, 69](65)
+Source SILGENEVE PUBLIC, 16
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 
 Section 7
 
@@ -1033,11 +1050,7 @@ Art. 70(132) Autorisation
 1 La mise en place, le remplacement ou la transformation d'une installation productrice de chaleur est en
 principe exclusivement soumis à autorisation énergétique au sens de l'article 13D du règlement d’application
 de la loi sur l’énergie, du 31 août 1988.
-Source SILGENEVE PUBLIC, 16
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2 Les articles 13N et 13O du règlement d’application de la loi sur l’énergie, du 31 août 1988, fixent les seuils de
-
 puissance à partir desquels une autorisation énergétique est exigée.
 Art. 71
 Réservoirs de combustible
@@ -1087,17 +1100,17 @@ Art. 88
 Installateurs-concessionnaires
 1 Seules ont le droit d’établir, de transformer ou de réparer une installation de gaz les personnes agréées en
 qualité d’installateurs-concessionnaires par les Services industriels de Genève.
+Source SILGENEVE PUBLIC, 17
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2 Aucune installation de gaz ne doit être mise en service avant que le service du gaz ait constaté qu’elle est
+
 conforme aux prescriptions ci-dessus. Ce contrôle ne diminue en rien la responsabilité de l’entrepreneur.
 Art. 88A(9) Inspections
 1 Le département peut faire procéder par les Services industriels de Genève ou par d’autres services agréés à
 des inspections des installations de gaz, notamment lorsque celles-ci ne sont pas régulièrement contrôlées par
 un organe compétent.(74)
-Source SILGENEVE PUBLIC, 17
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2 Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement de ces installations ainsi
-
 que pour la sécurité des personnes.
 
 Section 9
@@ -1149,8 +1162,14 @@ de l’immeuble doit être exigé; cette exigence ne concerne pas les bâtiments
 directive N° 7 du règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention
 des sapeurs-pompiers, du 25 juillet 1990.(101)
 Art. 97(74)
-Art. 98(74) Accès au sous-sol
+Art. 98(74)
+
+Accès au sous-sol
+Source SILGENEVE PUBLIC, 18
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 1 Les plans des caves, des étages en sous-sol et de leurs accès, de même que les plans des installations des
+
 Services industriels de Genève, doivent être déposés dans un coffret à porte métallique munie d’une serrure à
 cylindre normalisée agréée par les Services industriels de Genève, situé à proximité immédiate de l’entrée
 principale de l’immeuble avec inscription « Feu ». Le coffret doit également contenir les clefs d’un type autre
@@ -1158,10 +1177,6 @@ que le type « Services industriels », dûment étiquetées, des accès aux ét
 combles.
 2 Le présent article n’est pas applicable aux villas.
 [Art. 99, 100, 101, 102, 103](74)
-Source SILGENEVE PUBLIC, 18
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-
 Art. 104(123)
 Art. 105(74)
 Art. 105A(24) Accès aux immeubles et aux locaux de service
@@ -1178,13 +1193,13 @@ c) du service de l'environnement et des risques majeurs et du service de l'air, 
 non ionisants;(112)
 d) des entreprises privées de dépannage et d'interventions, des agences de sécurité, des agents de ville et
 des services techniques d'immeubles appelés à intervenir sur les installations techniques précitées, sous
-réserve, en ce qui concerne l'accès depuis le domaine public, des dispositions de l'article 105E, alinéa 3. (127)
+réserve, en ce qui concerne l'accès depuis le domaine public, des dispositions de l'article 105E, alinéa 3.(127)
 2 Les articles 105A à 105G ne s’appliquent pas aux villas.
 Art. 105B(24) Mode de fermeture
 1 Les accès aux immeubles et aux installations mentionnées à l’article 105A ne peuvent être verrouillés que par
 une serrure à double cylindre ou un système équivalent agréé par les Service industriels de Genève; lorsqu’il
 existe plusieurs accès, les « portes équipées » de la serrure à double cylindre sont déterminées par les Services
-industriels de Genève après consultation de la direction de l’inspectorat de la construction(124).
+industriels de Genève après consultation de la direction de l’inspectorat de la construction (124).
 2 Les coffrets « feu », les coffrets de colonnes sèches et les commandes de rappel « ascenseur » doivent être
 munis d’un cylindre de service.
 Art. 105C(24) Serrure à double cylindre
@@ -1206,8 +1221,12 @@ Art. 105E(84) « Clés de service »
 de Genève, le service d'incendie et de secours de la Ville de Genève, le service de l'environnement et des
 risques majeurs, le service de l'air, du bruit et des rayonnements non ionisants, l'office cantonal de la protection
 de la population et des affaires militaires, la direction de l’inspectorat de la construction (124), les compagnies
-communales de sapeurs-pompiers, la police et les entreprises d'ambulances agréées par le Conseil d'Etat. (112)
+communales de sapeurs-pompiers, la police et les entreprises d'ambulances agréées par le Conseil d'Etat.(112)
+Source SILGENEVE PUBLIC, 19
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises
+
 définies sous l’article 105A, alinéa 1, lettre d.(94)
 3 Les propriétaires qui auront formellement demandé que l'accès à leurs immeubles soit strictement réservé
 aux seuls services mentionnés à l'article 105A, alinéa 1, lettres a et b, pourront munir, à leurs frais, les accès
@@ -1215,10 +1234,6 @@ d'un cylindre d'une hiérarchie limitant cet accès aux seuls services susmentio
 4 Les frais relatifs à la distribution et la gestion des « clés de service » sont facturés aux requérants.
 Art. 105F(24) Sanctions administratives
 Tout usage abusif ou contrefaçon des clés de service expose le contrevenant aux sanctions prévues par la loi.
-Source SILGENEVE PUBLIC, 19
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-
 Art. 105G(84) Réclamation
 Toute décision des Services industriels de Genève prise en application des articles 105B, 105D et 105E, alinéa
 2, peut faire l'objet, dans les 30 jours dès sa notification, d'une réclamation à ces derniers qui statuent. A défaut,
@@ -1267,18 +1282,18 @@ Art. 118(7) Soupiraux
 1 Les caves en sous-sol doivent être ventilées par un moyen naturel ou mécanique approprié.
 2 Si les soupiraux sont établis, ils doivent l’être de manière à empêcher la chute éventuelle d’objets dans la cave
 et être pourvus à cet effet d’un obstacle incombustible approprié.
-Art. 119 Cours
+Art. 119
+
+Cours
+Source SILGENEVE PUBLIC, 20
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 La ventilation des cours doit être assurée par des ouvertures suffisantes.
 Art. 120(11) W.-C.
 Les W.-C. des appartements doivent comporter au minimum une cuvette à siège.
 Art. 121 Distribution
 L’eau doit être distribuée dans tous les W.-C., salles d’eau, cuisines et buanderies.
-Art. 122
-
-Courettes
-Source SILGENEVE PUBLIC, 20
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+Art. 122 Courettes
 Toutes les cours et courettes doivent être maintenues dans un état constant de propreté dans toutes leurs
 parties. Elles doivent être pourvues à cet effet d’un moyen d’accès facile fermé par une porte.
 Art. 123 Logements en sous-sol
@@ -1325,7 +1340,11 @@ de la façade.
 2 La longueur des vues droites doit être respectée.
 Art. 130(123)
 Art. 131(90) Eclairage des endroits accessibles au public
+Source SILGENEVE PUBLIC, 21
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 1 Les locaux accessibles au public tels que les allées, cours, escaliers, cages d’escaliers, dégagements, ou
+
 locaux des services communs, doivent pouvoir être éclairés instantanément et de manière sûre en tout temps.
 2 Doivent être éclairés en permanence :
 a) les voies d'évacuation telles que couloirs, escaliers et cages d'escaliers des établissements hébergeant
@@ -1334,10 +1353,6 @@ personnes;(123)
 b) les parkings collectifs.
 3 Les installations d'éclairage visant à satisfaire aux alinéas 1 et 2 ci-dessus doivent être aussi économes en
 énergie que possible.
-Source SILGENEVE PUBLIC, 21
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-
 Art. 132 Eclairage artificiel
 L’éclairage artificiel est électrique partout où le raccordement au réseau est possible.
 
@@ -1382,7 +1397,11 @@ Art. 154(74) Escaliers
 Tous les escaliers destinés à la circulation du public doivent être munis d’une main courante au moins de
 chaque côté.
 Art. 155(74) Décors et tentures
+Source SILGENEVE PUBLIC, 22
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 1 Les décors, décorations, tentures, vélums et mobiliers notamment placés dans les parties accessibles au
+
 public doivent être de classe de combustibilité 5 (difficilement combustibles) et de degré de densité de fumée 2
 au minimum.
 2 Pour le mobilier, un test grandeur nature peut être exigé. (123)
@@ -1390,9 +1409,6 @@ Art. 156(74) Dérogations
 Le département peut déroger aux dispositions de la présente section ainsi qu’à celles des prescriptions de
 l’Association pour autant que des mesures spéciales de sécurité soient prévues et que les établissements ne
 soient occupés qu’occasionnellement.
-Source SILGENEVE PUBLIC, 22
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Art. 157(56) Compétence
 La surveillance et le contrôle des mesures de sécurité incendie dans les établissements existants, au sens de
 l'article 5 du règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des
@@ -1434,6 +1450,9 @@ a) garages particuliers;
 b) garages collectifs;
 c) ateliers de réparation;
 Art. 182(11)
+Source SILGENEVE PUBLIC, 23
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Art. 183(123)
 Art. 184(97) Ventilation
 1 La teneur en monoxyde de carbone ne doit pas dépasser les valeurs moyenne (VME) et limite (VLE)
@@ -1442,9 +1461,6 @@ d'exposition fixées par la SUVA.
 a) une installation de ventilation forcée peut être exigée;
 b) une mise en garde sur les conséquences d'un séjour prolongé dans le garage assortie de conseils est
 affichée par le propriétaire aux entrées et sorties de celui-ci.
-Source SILGENEVE PUBLIC, 23
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 [Art. 185, 186, 187, 188, 189](74)
 Art. 190 Sol
 1 Le sol des garages doit être établi de façon à faciliter l’écoulement des liquides qu’il peut recevoir. Les conduits
@@ -1486,6 +1502,10 @@ l’évacuation directe des gaz d’échappement sur l’extérieur.
 2 Il est interdit d’essayer un moteur sans que les gaz soient évacués par ledit dispositif.
 Art. 207(11) Fosses de révision
 Les fosses de révision doivent être ventilées mécaniquement.
+Source SILGENEVE PUBLIC, 24
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+
 Art. 208(74)
 
 Section 4
@@ -1493,15 +1513,8 @@ Section 4
 Postes de distribution de carburant(74)
 
 [Art. 209, 210](74)
-Art. 211
-
-Champ d’application
-
-Source SILGENEVE PUBLIC, 24
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+Art. 211 Champ d’application
 1 Les articles 211 à 215 sont applicables à toutes constructions (ci-après : station) qui, par leur nature ou le
-
 trafic que provoque leur destination ou leur exploitation, peuvent créer un danger ou une gêne pour la
 circulation, soit notamment :
 a) les stations-service;
@@ -1550,6 +1563,9 @@ du passage des cyclistes et des piétons;
 d) la contre-route doit avoir une longueur minimum de 150 m. Une dimension supérieure peut être exigée en
 vue d’assurer la sécurité de la circulation ou de satisfaire à d’autres exigences découlant des conditions
 locales;
+Source SILGENEVE PUBLIC, 25
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 e) le débouché de la contre-route sur la route principale doit être aménagé de manière à éviter les dangers
 ou les gênes pour la circulation;
 f) la distance comprise entre les points de jonction de la route principale à la contre-route, d’une part, et les
@@ -1558,9 +1574,6 @@ moins; cette distance est calculée sur la base de la trajectoire théorique des
 la route principale, entrant ou sortant de la station.
 3 La transformation d’une station située le long d’une route principale ou d’une route qui lui est assimilée est
 soumise aux conditions suivantes :
-Source SILGENEVE PUBLIC, 25
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 a) le département peut exiger que les caractéristiques géométriques de la route (tracé en plan, profils en long
 et en travers) répondent aux normes de l’Union suisse des professionnels de la route, compte tenu d’une
 vitesse de marche théorique de 60 km/h dans les localités et de 80 km/h en dehors de celles-ci;
@@ -1614,7 +1627,9 @@ Dispositions applicables dans les différentes zones
 Section 1
 
 Première zone
+Source SILGENEVE PUBLIC, 26
 
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Art. 226 Gabarits de hauteur
 Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés aux croquis n os I et II
 (voir également : modes de calcul, articles 20 à 31).
@@ -1622,9 +1637,6 @@ Art. 227 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances
 entre bâtiments que :
 a) des murs en attente;
-Source SILGENEVE PUBLIC, 26
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 b) des constructions basses;
 c) des constructions de peu d’importance;
 d) des constructions en sous-sol.
@@ -1677,19 +1689,16 @@ Section 3
 Troisième zone
 
 Art. 234(119) Gabarits de hauteur
+Source SILGENEVE PUBLIC, 27
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° I (voir
 également : modes de calcul, art. 20 à 31).
 Art. 235(123) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 28, alinéa
 1, de la loi, est mesurée selon les indications du croquis n° V.
-Art. 236
-
-Constructions en limite de propriété
-Source SILGENEVE PUBLIC, 27
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+Art. 236 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances
-
 entre bâtiments que :
 a) des murs en attente dans les conditions particulières fixées par la loi;
 b) des constructions de peu d’importance;
@@ -1740,7 +1749,13 @@ b) qu’elles soient implantées à 4 m au moins de la façade, à moins que leu
 dépasse pas celle de la base de ces jours;
 c) qu’elles soient inscrites dans un gabarit limité par une ligne faisant un angle de 30° sur l’horizontale partant
 de la base inférieure des jours (croquis n° IV).(123)
-2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa
+Source SILGENEVE PUBLIC, 28
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux
+
+conditions prévues à l’alinéa
+
 précédent.
 
 Section 5(39)
@@ -1750,10 +1765,6 @@ Cinquième zone et zone agricole
 Art. 242(123) Gabarits
 Les dispositions applicables à la distance entre bâtiment et limite de propriété, à la surface de la parcelle et aux
 lucarnes dans les toitures sont figurées au croquis n° VI (voir également : modes de calcul, art. 20 à 31).
-Source SILGENEVE PUBLIC, 28
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-
 Art. 243 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances
 entre bâtiments que :
@@ -1799,17 +1810,17 @@ Art. 248 Porcheries
 voisinage, autoriser la construction de porcheries fermières en quatrième zone rurale et en cinquième zone. (39)
 2 La construction de porcheries industrielles n’est autorisée qu’en zone agricole, s’il n’en résulte pas
 d’inconvénients graves pour le voisinage. Elle est interdite dans les villages et hameaux. (39)
-3 Demeurent réservées les dispositions du règlement d’exécution de la loi sur les eaux, du 15 mars 2006.(91)
+3 Demeurent réservées les dispositions du règlement d’exécution de la loi sur les eaux, du 15 mars 2006. (91)
+Source SILGENEVE PUBLIC, 29
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+
 Art. 249(28)
 Art. 249A(25) Cabane à outils
 1 En zone agricole, le département peut, sur requête, tolérer à bien plaire la pose de cabanes amovibles sans
 fenêtres, de dimensions très modestes, soit de l’ordre de 5 m 2 au sol et 2 m en hauteur, destinées exclusivement
 au rangement d’outils aratoires nécessaires à la culture d’un terrain d’au moins 1000 m 2.(39)
-Source SILGENEVE PUBLIC, 29
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 2 Par leur implantation et leur aspect, ces cabanes ne doivent pas nuire à l’exploitation agricole, ni porter atteinte
-
 au site.
 3 Le département peut ordonner l’enlèvement des cabanes à outils dont l’utilité n’est plus établie. Cette
 restriction, qui est soumise à l’approbation préalable du requérant, fait l’objet d’une mention au registre foncier.
@@ -1836,7 +1847,7 @@ a) des murs en attente dans les conditions particulières fixées par la loi;
 b) des constructions de peu d’importance;
 c) des constructions en sous-sol;
 d) des constructions basses.
-2 Restent réservées les dispositions sur les droits de jour et celles de plans localisés de quartier.(39)
+2 Restent réservées les dispositions sur les droits de jour et celles de plans localisés de quartier. (39)
 Art. 253 Distances entre bâtiments
 Le département peut autoriser entre bâtiments industriels des distances inférieures à celles prévues par la loi
 s’il n’en résulte pas d’assombrissement des jours des locaux de travail. Cette dérogation ne peut être accordée
@@ -1862,19 +1873,19 @@ pouvoirs publics.
 3 Sont notamment considérés d’intérêt général, les écoles, les garderies d’enfants, les églises, les cliniques, les
 hôpitaux, les centres sportifs et les installations techniques des services publics.
 Art. 255(39) Perception
+Source SILGENEVE PUBLIC, 30
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Le département notifie également un bordereau relatif à l’émolument administratif dont le recouvrement est
 effectué selon le chapitre II du titre VI de la loi.
 Art. 256 Saillies sur voie publique
 Les saillies sur le domaine public font l’objet de redevances prévues par les lois sur le domaine public, les routes
 et les cours d’eau.
 Art. 257(117) Tarif des émoluments
-Source SILGENEVE PUBLIC, 30
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 Enregistrement d’une demande
-l'enregistrement des demandes d'autorisation de construire, lesquelles comprennent également les
+1 Pour l'enregistrement des demandes d'autorisation de construire, lesquelles comprennent également les
 demandes de renseignements, l'émolument s'élève à 250 francs par demande. Aucune demande d’autorisation
-n’est enregistrée tant que l’émolument y relatif n’a pas été acquitté.(123)
+n’est enregistrée tant que l’émolument y relatif n’a pas été acquitté. (123)
 Emoluments d’autorisation
 2 Les émoluments des alinéas 3 à 11 sont perçus sans préjudice de l'émolument d'enregistrement prévu à
 l'alinéa 1. La délivrance d'un permis d'habiter ou d'occuper consécutive à une autorisation de construire
@@ -1917,10 +1928,14 @@ Renonciation
 13 Lorsque le requérant renonce, en cours d'instruction, à sa demande d'autorisation de construire, l'émolument
 perçu est calculé selon les principes fixés aux alinéas 3 à 11. Selon les circonstances, il peut être réduit.
 L'autorité statue librement.(123)
-1 Pour
-
 Art. 258(123) Isolation des embrasures en façade
-1 Des émoluments sont perçus par le département chargé de l'énergie pour la notification d'une décision
+
+Source SILGENEVE PUBLIC, 31
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+1 Des
+
+émoluments sont perçus par le département chargé de l'énergie pour la notification d'une décision
 administrative de dérogation, d'exécution ou de prolongation d'un délai et pour le renvoi d'un dossier incomplet
 ou manifestement mal présenté, en matière d'isolation des embrasures en façade.
 2 Le tarif des émoluments est le suivant :
@@ -1935,10 +1950,6 @@ c) octroi d'une prolongation de délai
 d) renvoi d'un dossier incomplet ou
 100 fr.
 manifestement mal présenté
-Source SILGENEVE PUBLIC, 31
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
-
 Art. 259(117)
 
 Chapitre IX
@@ -1992,6 +2003,9 @@ ou tentent d’entraver le contrôle exercé par les fonctionnaires chargés de 
 notamment aux propriétaires et autres intéressés qui refusent de leur donner les renseignements dont ils
 peuvent avoir besoin pour l’exercice de leur mandat ou qui leur donnent des renseignements de nature à les
 induire en erreur.
+Source SILGENEVE PUBLIC, 32
+
+rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 
 Chapitre XI
 
@@ -2009,9 +2023,6 @@ Chapitre XII
 (114)
 
 Dispositions finales et transitoires
-Source SILGENEVE PUBLIC, 32
-
-rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 
 Art. 268(114) Clause abrogatoire
 Le règlement d’application de la loi sur les constructions et les installations diverses, du 9 mai 1961, est abrogé.
@@ -2057,16 +2068,6 @@ a. : 10/2d, 98/2, 102/1, 134
 8. n. : (d. : 27/3 >> 27/4) 27/3
 9. n. : 88A; n.t. : 94
 10. n.t. : 7/2b, 9/2b, 10/2b
-11. n. : 115/2, 184/2;
-n.t. : 16/1 phr. 1, 20/1, 21/1c, 25/b, 46/2,
-48, 50/5, 67, 99, 109, 110/2, 120, 124,
-145 phr. 2, 188, 196, 197, 199/1, 201/3,
-201/4, 207, 250/1;
-a. : 46/4, 146/1 phr. 3, 152, 182, 202
-12. n.t. : 17/2b, 17/2c, 17/2d, 52/3, 73/2,
-98/7, 199/2
-13. n.t. : 33/2
-14. n. : 105/2; n.t. : 133/1, 138, 148/2, 169
 
 Date
 d'adoption
@@ -2097,90 +2098,62 @@ vigueur
 21.05.1980
 09.06.1980
 16.06.1980
-09.07.1980
 
 07.06.1980
 19.06.1980
 26.06.1980
-17.07.1980
-
-15.12.1980
-
-30.12.1980
-
-24.06.1981
-18.11.1981
-
-02.07.1981
-26.11.1981
-
 Source SILGENEVE PUBLIC, 33
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+11. n. : 115/2, 184/2;
+n.t. : 16/1 phr. 1, 20/1, 21/1c, 25/b, 46/2,
+48, 50/5, 67, 99, 109, 110/2, 120, 124,
+145 phr. 2, 188, 196, 197, 199/1, 201/3,
+201/4, 207, 250/1;
+a. : 46/4, 146/1 phr. 3, 152, 182, 202
+12. n.t. : 17/2b, 17/2c, 17/2d, 52/3, 73/2,
+98/7, 199/2
+13. n.t. : 33/2
+14. n. : 105/2; n.t. : 133/1, 138, 148/2, 169
 15. n. : 259/3, 259/4;
-28.04.1982
 n.t. : 259/1, 259/2 objet I
 16. n.t. : 105/1, 133/1, 137/7, 141, 148/1,
-19.05.1982
 169
 17. n. : 17/2g, 96/4, 116A;
-23.03.1983
 n.t. : 25, 44, 63, 71/1, 73/2, 73/3, 79,
 89/1, 91, 116, 117, 139, 201/4;
 a. : 26, 64, 65, 90, 92, 93
 18. n.t. : 12 (voir croquis IX), 16/1a
-20.04.1983
 19. n.t. : 18, 19; a. : 6, 17/2e, 17/4
-29.06.1983
 20. n.t. : 4
-28.09.1983
 21. n. : 1A, 6, 10A, 17/4;
-09.11.1983
 n.t. : section 1 du chap. II, 7 (note),
 9 (note), 10 (note), 11/4, 24/2, 130/e;
 a. : section 2 du chap. II, section 3 du
 chap. II (d. : section 4-7 du chap. II >>
 sections 2-5 du chap. II), 8, 14
 22. n.t. : 216/2
-05.12.1983
 23. n.t. : 259/2 objet I A 3, 259/2 objet I A 6,
-12.03.1984
 259/2 objet I B 1.2, 259/2 objet I B 3
 24. n. : 105A, 105B, 105C, 105D, 105E,
-19.03.1984
 105F, 105G;
 n.t. : 70, 104/2c
 25. n. : 249A
-09.01.1985
 26. n.t. : section 2 du chap. IX, 265
-04.02.1985
 27. n. : 175A; n.t. : 172, 173, 175; a. : 174
-29.01.1986
 28. a. : 249
-26.03.1986
 29. n. : 33/2g; n.t. : 9/4, 11/3
-27.10.1986
 30. n. : 9/6
-08.12.1986
 31. n. : 50A, 50B, 95A
-08.12.1986
 32. n. : 10/2d; n.t. : 80, 157
-15.12.1986
 33. n. : (d. : 46-46A >> 46A-46B) 46, 68/2,
-01.04.1987
 69A, (d. : 97/2-6 >> 97/3-7) 97/2, 133A
 34. n.t. : 7, 9/1, 9/2, 10
-09.06.1987
 35. n. : 242A
-09.06.1987
 36. n. : 10B, 259/2 objet I E
-20.01.1988
 37. n.t. : 210/2
-30.03.1988
 38. n.t. : 105A/1, 105E, 105G
-06.06.1988
 39. n. : 33A;
-06.07.1988
 n.t. : 1A/1 phr. 1, 4/1, 4/2, 7/2a, 9/2i, 9/3,
 17/2, 17/4, 20/2, 24/2, 28/3, 29, section 4
 du chap. II, 34/2, 44/1, 46, 52/2, 56/1,
@@ -2189,33 +2162,60 @@ du chap. II, 34/2, 44/1, 46, 52/2, 56/1,
 241/1 phr. 1, section 5 du chap. VII,
 242A, 243/1a in fine, 243/1e, 243/2, 245,
 248/1, 248/2, 249A/1, 250/1, 252/2, 255,
-268;
-a. : section 2 du chap. IX, 265
-40. n. : (d. : 9/6 >> 9/7) 9/6
-10.08.1988
-41. n. : 77A/3, 77A/4
-31.08.1988
-42. n.t. : croquis I à XIII
-—
-43. n. : 259/5
-08.02.1989
-44. n.t. : 56
-06.03.1989
-45. n. : 56A; n.t. : 56/1
-12.04.1989
 
+09.07.1980
+
+17.07.1980
+
+15.12.1980
+
+30.12.1980
+
+24.06.1981
+18.11.1981
+28.04.1982
+
+02.07.1981
+26.11.1981
 06.05.1982
+
+19.05.1982
+
 27.05.1982
+
+23.03.1983
+
 31.03.1983
+
+20.04.1983
+29.06.1983
+28.09.1983
+09.11.1983
 
 28.04.1983
 07.07.1983
 01.10.1983
 01.12.1983
 
+05.12.1983
+12.03.1984
+
 15.12.1983
 22.03.1984
+
+19.03.1984
+
 29.03.1984
+
+09.01.1985
+04.02.1985
+29.01.1986
+26.03.1986
+27.10.1986
+08.12.1986
+08.12.1986
+15.12.1986
+01.04.1987
 
 17.01.1985
 12.02.1985
@@ -2226,6 +2226,14 @@ a. : section 2 du chap. IX, 265
 18.12.1986
 30.12.1986
 09.04.1987
+
+09.06.1987
+09.06.1987
+20.01.1988
+30.03.1988
+06.06.1988
+06.07.1988
+
 18.06.1987
 18.06.1987
 13.02.1988
@@ -2233,16 +2241,17 @@ a. : section 2 du chap. IX, 265
 14.06.1988
 14.07.1988
 
-18.08.1988
-22.09.1988
-15.10.1988
-16.02.1989
-16.03.1989
-15.04.1989
-
 Source SILGENEVE PUBLIC, 34
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+268;
+a. : section 2 du chap. IX, 265
+40. n. : (d. : 9/6 >> 9/7) 9/6
+41. n. : 77A/3, 77A/4
+42. n.t. : croquis I à XIII
+43. n. : 259/5
+44. n.t. : 56
+45. n. : 56A; n.t. : 56/1
 46. n. : 25/2c;
 n.t. : 3/4, 25/1d phr. 1, 29, 124, 130/e;
 a. : 242A
@@ -2293,17 +2302,21 @@ n.t. : 7/2b phr. 1, 9/2b phr. 1, 10/2b phr.
 67. n. : 1/f, 7/2h, 9/2v; n.t. : 16/1c
 68. n.t. : 56A/1, 56A/2, 56A/3, 56B/4
 69. n.t. : 56A/2, 56A/3
-70. n. : 9/8; n.t. : 56; a. : 9/2t
-71. n.t. : 149
-72. n.t. : 2.1.5. de la directive n° 2 sur
-décision du DIER;
-a. : 2.3 à 2.6 de la directive n° 2 sur
-décision du DIER
-73. n.t. : 2.1.5. de la directive n° 2 sur
-décision du DIER
 
+10.08.1988
+31.08.1988
+—
+08.02.1989
+06.03.1989
+12.04.1989
 12.04.1989
 
+18.08.1988
+22.09.1988
+15.10.1988
+16.02.1989
+16.03.1989
+15.04.1989
 20.04.1989
 
 03.05.1989
@@ -2363,23 +2376,21 @@ décision du DIER
 19.10.1994
 18.12.1995
 24.01.1996
-07.02.1996
-04.03.1996
-07.05.1996
 
 27.10.1994
 30.12.1995
 01.02.1996
-15.02.1996
-14.03.1996
-—
-
-20.08.1996
-
-—
 Source SILGENEVE PUBLIC, 35
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+70. n. : 9/8; n.t. : 56; a. : 9/2t
+71. n.t. : 149
+72. n.t. : 2.1.5. de la directive n° 2 sur
+décision du DIER;
+a. : 2.3 à 2.6 de la directive n° 2 sur
+décision du DIER
+73. n.t. : 2.1.5. de la directive n° 2 sur
+décision du DIER
 74. n. : 9/2t, 10B/2l, 168/2;
 n.t. : chap. I, 6, section 2 du chap. V, 62,
 70, 72/2, 80, 88A/1, section 11 du chap.
@@ -2431,14 +2442,18 @@ I, croquis II, croquis III, croquis VII,
 croquis X;
 a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 89. n. : 9/2z, 10B/2p
-90. n.t. : 131
-91. n.t. : 248/3
-92. n.t. : 6/2, 105A/1a, 105E/1
-93. n.t. : 259/1, 259/2, 259/3, 262/2, 264
-94. n.t. : 105A/1a, 105A/1c, 105B/1, 105E/1,
-105E/2
-95. n.t. : 7/3
-96. n. : 10C
+
+07.02.1996
+04.03.1996
+07.05.1996
+
+15.02.1996
+14.03.1996
+—
+
+20.08.1996
+
+—
 
 02.09.1998
 
@@ -2481,27 +2496,19 @@ a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 11.11.2004
 
 22.12.2004
-27.07.2005
-15.03.2006
-13.12.2006
-21.02.2007
-26.09.2007
 
 28.12.2004
-06.08.2005
-23.03.2006
-01.01.2007
-01.03.2007
-04.10.2007
-
-17.12.2007
-06.02.2008
-
-29.12.2007
-14.02.2008
 Source SILGENEVE PUBLIC, 36
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+90. n.t. : 131
+91. n.t. : 248/3
+92. n.t. : 6/2, 105A/1a, 105E/1
+93. n.t. : 259/1, 259/2, 259/3, 262/2, 264
+94. n.t. : 105A/1a, 105A/1c, 105B/1, 105E/1,
+105E/2
+95. n.t. : 7/3
+96. n. : 10C
 97. n.t. : 184
 98. n. : 7/2k, 9/2d
 99. n.t. : rectification selon 7C/1, B 2 05 (6/2,
@@ -2552,19 +2559,27 @@ n.t. : 3/3a, 3/3b, 7/1, 7/2 phr. 1, 7/2a,
 9/2f, 9/2g, 9/2h, 9/2i, 9/2j, 9/2k, 9/2l,
 9/2m, 9/2n, 9/2o, 9/2s, 9/2v, 10/1, 10/2
 phr. 1, 10/2a, 10/2b, 10/2g, 10/2h,
-10A/1, 10A/2, 10A/3, 10B/1, 10B/2 phr.
-1, 10B/2a, 10B/2b, 11/1, 11/4, 16/1,
-16/2, 33/1, 96/2, 234, 242, annexes
-(croquis I, croquis II, croquis III, croquis
-VII);
-a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
-120. n.t. : rectification selon 7C/1, B 2 05
-(1A/1b)
 
+27.07.2005
+15.03.2006
+13.12.2006
+21.02.2007
+26.09.2007
+
+06.08.2005
+23.03.2006
+01.01.2007
+01.03.2007
+04.10.2007
+
+17.12.2007
+06.02.2008
 02.04.2008
 23.07.2008
 11.11.2008
 
+29.12.2007
+14.02.2008
 10.04.2008
 31.07.2008
 11.11.2008
@@ -2633,13 +2648,17 @@ a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
 01.01.2015
 04.02.2015
 
-15.05.2015
-
-15.05.2015
-
 Source SILGENEVE PUBLIC, 37
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
+10A/1, 10A/2, 10A/3, 10B/1, 10B/2 phr.
+1, 10B/2a, 10B/2b, 11/1, 11/4, 16/1,
+16/2, 33/1, 96/2, 234, 242, annexes
+(croquis I, croquis II, croquis III, croquis
+VII);
+a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
+120. n.t. : rectification selon 7C/1, B 2 05
+(1A/1b)
 121. n.t. : 56A/4, 56A/5, 56A/6
 122. n.t. : rectification selon 7C/1, B 2 05
 (7/2k)
@@ -2682,6 +2701,13 @@ ACST/12/2017)
 n.t. : 1A/1b, 3, annexe (croquis IV)
 137. n. : 269/5;
 n.t. : 257/3, 257/4, 257/7, 257/11
+138. n.t. : 7/2a, 7/2b, 9/2a, 9/2b, 9/2n,
+10/2a, 10/2b, 10A/4, 10B/2a, 10B/2b,
+10B/2i, section 4A du chap. II, 36A
+
+15.05.2015
+
+15.05.2015
 
 28.10.2015
 23.12.2015
@@ -2732,5 +2758,9 @@ n.t. : 257/3, 257/4, 257/7, 257/11
 16.10.2024
 
 01.01.2025
+
+15.01.2025
+
+01.02.2025
 
 Source SILGENEVE PUBLIC, 38
