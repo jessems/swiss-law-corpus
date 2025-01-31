@@ -4,8 +4,8 @@ sr: "455.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/207"
 title: "Verordnung des BLV vom 12. April 2010 über die Haltung von Versuchstieren und die Erzeugung gentechnisch veränderter Tiere sowie über die Verfahren bei Tierversuchen (Tierversuchsverordnung)"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/207/20100501/de/xml/fedlex-data-admin-ch-eli-cc-2010-207-20100501-de-xml-3.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/207/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2010-207-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,9 @@ Verordnung des BLV<br>über die Haltung von Versuchstieren und <br>die Erzeugung
 
 (Tierversuchsverordnung)
 
-vom 12. April 2010 (Stand am 1. Mai 2010)
+vom 12. April 2010 (Stand am 1. Februar 2025)
 
-Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)*[^1]*,
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^1],
 
 gestützt auf die Artikel 124 Absatz 2, 136 Absatz 2, 142 Absatz 4 und 209 Absatz 1 der Tierschutzverordnung vom 23. April 2008[^2] (TSchV),
 
@@ -120,7 +120,7 @@ Im Rahmen der Erzeugung und Zucht gentechnisch veränderter Tiere sind zur Genot
 
 Bei kleinen Nagetieren sind als kombinierte Markierungs- und Genotypisierungsmethoden zulässig:
 
-- a. Amputation des ersten Glieds einer Zehe in den ersten zwölf Tagen nach der Geburt; es dürfen maximal zwei Zehenspitzen pro Tier amputiert werden;
+- a.[^3] Amputation des ersten Glieds einer Zehe in den ersten neun Tagen nach der Geburt; es dürfen maximal zwei Zehenspitzen pro Tier amputiert werden;
 - b. Kennzeichnung mittels Ohrlochung oder -kerbung nach dem Absetzen.
 
 ###### Art. 11 Phänotypisierung (Art. 124 TSchV)
@@ -169,7 +169,7 @@ Die Verantwortung für die Belastungserfassung bei kleinen Nagetieren liegt bei 
 
 <sup>4</sup> Wurden insgesamt 100 Tiere aus mindestens drei Generationen kontrolliert und dabei keine Belastungen festgestellt, so gilt die Linie als unbelastet.
 
-###### Art. 15 Belastungserfassung bei wahrscheinlich belasteten Linien<br>kleiner Nagetiere (Art. 124 TSchV)
+###### Art. 15 Belastungserfassung bei wahrscheinlich belasteten Linien <br>kleiner Nagetiere (Art. 124 TSchV)
 
 <sup>1</sup>
 
@@ -195,7 +195,8 @@ Die provisorische Meldung muss folgende Angaben enthalten:
 - a. präzise Beschreibung der beobachteten Belastungen im Rahmen der Zusammenfassung der Belastungserfassung;
 - b. wissenschaftliche Basisdaten nach Anhang 2;
 - c. geplante zusätzliche Beobachtungen;
-- d. geplante oder eingeleitete belastungsmindernde Massnahmen und deren erwartete Auswirkungen.
+- d. geplante oder eingeleitete belastungsmindernde Massnahmen und deren erwartete Auswirkungen;
+- e.[^4] geplante Abbruchkriterien.
 
 <sup>3</sup> Die provisorische Meldung muss innert zwei Wochen nach der Feststellung der Belastungen erfolgen.
 
@@ -212,6 +213,7 @@ Die definitive Meldung muss folgende Angaben enthalten:
 - a. wissenschaftliche Basisdaten nach Anhang 2;
 - b. konkreter Beobachtungsplan und Ergebnisse der Belastungserfassung inklusive Belastungskategorie;
 - c. anzuwendende belastungsmindernde Massnahmen und deren Auswirkungen;
+- c<sup>bis</sup>.[^5] anzuwendende Abbruchkriterien;
 - d. Güterabwägung zwischen den festgestellten Belastungen für die Tiere einerseits und dem potenziellen Nutzen für Forschung, Therapie oder Diagnostik und der Wahrscheinlichkeit, dass dieser Nutzen realisiert werden kann, andererseits;
 - e. beabsichtigter Umfang der Zucht sowie die zur Verwendung in Tierversuchen vorgesehene Anzahl Tiere.
 
@@ -260,7 +262,7 @@ Bei gentechnisch veränderten Linien sowie belasteten Mutanten sind die wichtigs
 
 <sup>2</sup> Das Datenblatt ist spätestens beim Einreichen eines Gesuchs um die Bewilligung eines Tierversuchs mit der entsprechenden Linie oder den entsprechenden Mutanten oder einer Meldung betreffend dieser Linie oder dieser Mutanten bei der kantonalen Behörde einzugeben.
 
-<sup>3</sup> Es dient als Mitteilung nach Artikel 13 der Einschliessungsverordnung vom 25. August 1999[^3], wenn gentechnisch veränderte Tiere von einem geschlossenen System in ein anderes verbracht werden. Bei der Weitergabe einer neuen, noch nicht ausreichend charakterisierten Linie oder einer wahrscheinlich belasteten Linie sind alle bis zu diesem Zeitpunkt vorliegenden Befunde mitzuliefern.
+<sup>3</sup> Es dient als Mitteilung nach Artikel 13 der Einschliessungsverordnung vom 25. August 1999[^6], wenn gentechnisch veränderte Tiere von einem geschlossenen System in ein anderes verbracht werden. Bei der Weitergabe einer neuen, noch nicht ausreichend charakterisierten Linie oder einer wahrscheinlich belasteten Linie sind alle bis zu diesem Zeitpunkt vorliegenden Befunde mitzuliefern.
 
 # 5. Abschnitt: Festlegung des Schweregrads von Belastungen
 
@@ -288,11 +290,13 @@ Für die Beurteilung der Verhältnismässigkeit eines Versuchs sind die Belastun
 
 # 6. Abschnitt: Kantonsübergreifende Tierversuche
 
-###### Art. 27 (Art. 139 Abs. 2 TSchV)
+###### Art. 27[^7] (Art. 145 Abs. 2 und 4 TSchV)
 
-<sup>1</sup> In den Meldungen über kantonsübergreifende Tierversuche sind die Tierzahlen nach Kanton zu trennen.
+<sup>1</sup> Bei kantonsübergreifenden Tierversuchen (Art. 139 Abs. 5 TSchV) sind die Tierzahlen dem Primärkanton zu melden. Sie sind nach Kanton aufzuschlüsseln.
 
 <sup>2</sup> Wechseln Tiere während des Versuchs den Standort, so sind sie lediglich in jenem Kanton zu erfassen, in dem der Versuch hauptsächlich stattgefunden hat.
+
+<sup>3</sup> Der Primärkanton prüft die Meldungen und übermittelt nach Artikel 145 Absatz 4 TSchV die Tierzahlen aller beteiligten Kantone dem BLV.
 
 # 7. Abschnitt: Gesuche und Meldungen betreffend Versuchstierhaltungen und Tierversuche
 
@@ -314,20 +318,43 @@ Gesuche um die Bewilligung von Versuchstierhaltungen müssen folgende Angaben en
 - l. Anzahl und Qualifikation des Personals;
 - m. Beschreibung der Tierbestandeskontrolle, gegebenenfalls einschliesslich der Dokumentation der Belastungserfassung.
 
-###### Art. 29 Inhalt der Meldungen über Versuchstierhaltungen (Art. 145 Abs. 1 Bst. b TSchV)
+###### Art. 29[^8] Inhalt der Meldungen über Versuchstierhaltungen (Art. 145 Abs. 1 Bst. b und 1<sup>bis</sup> TSchV)
 
 <sup>1</sup>
 
-Meldungen über Versuchstierhaltungen müssen folgende Angaben enthalten:
+Meldungen über Versuchstierhaltungen müssen pro Kalenderjahr folgende Angaben enthalten:
 
-- a. Anzahl im Betrieb geborene Tiere, gezählt zum Absetzzeitpunkt;
-- b. Anzahl Tiere, die aus dem Ausland importiert wurden.
+- a. Anzahl im Betrieb geborener Tiere;
+- b. Anzahl importierter Tiere;
+- c.
+  Anzahl Tiere, die nicht in einem Tierversuch eingesetzt wurden und:
+  - 1. an Dritte abgegeben wurden, oder
+  - 2. getötet wurden oder verendet sind.
 
 <sup>2</sup> Die Tierzahlen sind nach Tierarten aufzuschlüsseln.
 
-<sup>3</sup> Belastete Linien sind einzeln zu melden. Ihre Bezeichnung muss mit derjenigen des jeweiligen Datenblatts übereinstimmen.
+<sup>3</sup>
 
-<sup>4</sup>
+Die Tierzahlen sind wie folgt zu bestimmen:
+
+- a.
+  Zahlen nach Absatz 1 Buchstabe a:
+  - 1. für Mäuse und Ratten: spätestens ab dem Tag 9 nach der Geburt,
+  - 2. für Fische und Lurche: ab dem Stadium der freien Futteraufnahme,
+  - 3. für Vögel: ab dem Schlupf;
+- b.
+  Zahlen nach Absatz 1 Buchstabe b:
+  - 1. für importierte Eier und Larven von Fischen und Lurchen: ab dem Stadium der freien Futteraufnahme,
+  - 2. für Eier von Vögeln: ab dem Schlupf;
+- c.
+  Zahlen nach Absatz 1 Buchstabe c:
+  - 1. für Fische und Lurche: ab dem Stadium der freien Futteraufnahme,
+  - 2. für Vögel: ab dem Schlupf,
+  - 3. für alle übrigen Tiere als diejenigen nach den Ziffern 1 und 2: ab der Geburt.
+
+<sup>4</sup> Belastete Linien sind einzeln zu melden. Ihre Bezeichnung muss mit derjenigen des jeweiligen Datenblatts übereinstimmen.
+
+<sup>5</sup>
 
 Bei unbelasteten Linien können pro Tierart zusammengefasst werden:
 
@@ -368,9 +395,16 @@ Meldungen über Tierversuche müssen folgende Angaben enthalten:
 
 <sup>2</sup> Die Meldungen sind für durchgeführte und für nicht durchgeführte Tierversuche vorzunehmen.
 
-# 8. Abschnitt: Inkrafttreten
+# 8. Abschnitt: Schlussbestimmungen[^9]
 
-###### Art. 32
+###### Art. 31a[^10] Übergangsbestimmung zur Änderung vom 20. Dezember 2024
+
+In Abweichung von Artikel 29 Absätze 1 und 3 müssen die Meldungen über Versuchstierhaltungen betreffend die Kalenderjahre bis 2025 folgende Angaben enthalten:
+
+- a. Anzahl im Betrieb geborene Tiere, gezählt zum Absetzzeitpunkt;
+- b. Anzahl Tiere, die aus dem Ausland importiert wurden.
+
+###### Art. 32 Inkrafttreten[^11]
 
 Diese Verordnung tritt am 1. Mai 2010 in Kraft.
 
@@ -384,8 +418,9 @@ Anhang 1
 - b. Vorkern-Injektion bei Maus, Ratte, Kaninchen und Meerschweinchen;
 - c. Injektion und Aggregation embryonaler Stammzellen bei Maus und Ratte;
 - d. Einsatz viraler Vektoren bei Maus und Ratte;
-- e. intrazytoplasmatische Spermieninjektion bei der Maus;
-- f. Injektion ins Zytoplasma beziehungsweise in den Dottersack früher Embryonalstadien (1- bis16-Zellstadium) beim Zebrafisch.
+- e. intrazytoplasmatische Spermieninjektion bei der Maus und der Ratte;
+- f. Injektion ins Zytoplasma beziehungsweise in den Dottersack früher Embryonalstadien (1- bis16-Zellstadium) beim Zebrafisch;
+- g. Einsatz von Endonukleasen.
 
 Anhang 2
 
@@ -438,4 +473,12 @@ Tabelle 1: <br>Belastungserfassung bei gentechnisch veränderten Linien <br>und 
 
 [^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^2]: SR 455.1
-[^3]: [AS 1999 2783, 2003 4793 Ziff. I 3, 2006 4705 Ziff. II 82, 2007 4477 Ziff. IV 35, 2008 4377 Anhang 5 Ziff. 6. AS 2012 2777 Art. 33 Ziff. 1]. Siehe heute: die V vom 9. Mai 2012 (SR 814.912).
+[^3]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^4]: Eingefügt durch Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^5]: Eingefügt durch Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^6]: [AS 1999 2783; 2003 4793 Ziff. I 3; 2006 4705 Ziff. II 82; 2007 4477 Ziff. IV 35; 2008 4377 Anhang 5 Ziff. 6. AS 2012 2777 Art. 33 Ziff. 1]. Siehe heute: die V vom 9. Mai 2012 (SR 814.912).
+[^7]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^8]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^9]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^10]: Eingefügt durch Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
+[^11]: Eingefügt durch Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 25).
