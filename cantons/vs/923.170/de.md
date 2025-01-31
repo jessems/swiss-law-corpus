@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028"
 lang: "de"
-version: "2024-02-21"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.170/versions/3293/show_as_json"
+version: "2025-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.170/versions/3453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028
 
-vom 21.02.2024 (Stand 21.02.2024)
+vom 21.02.2024 (Stand 01.02.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -171,7 +171,8 @@ beschliesst:
   -  Uisträ Talbach,
   -  Inrä Talbach;
 - e) Bezirk Leuk:
-  -  Turtmänna, von der Wasserfassung Hübschweidi bis zur Brücke Zer Tänt, ist nur die Fliegenfischerei erlaubt;
+  -  Turtmänna, von der Wasserfassung Hübschweidi bis zur Brücke Zer Tänt, ist nur die Fliegenfischerei erlaubt,
+  -  Turtmänna vom Fuss des Wasserfalls Turtmann bis zur Rottenmündung sind nur künstliche Köder erlaubt;
 - f) Bezirk Siders:
   -  Navizence, von der Einmündung des Torrent de Pinsec bis zum Ausgleichbecken von Vissoie,
   -  Torrent de Pinsec,
@@ -409,9 +410,13 @@ CSW RO/AGS 2024-022
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 21.02.2024 | 21.02.2024 | Erlass | Erstfassung | RO/AGS 2024-022 |
+| 15.01.2025 | 01.02.2025 | Art. 8 Abs. 1, e), 1. | geändert | RO/AGS 2025-013 |
+| 15.01.2025 | 01.02.2025 | Art. 8 Abs. 1, e), 2. | eingefügt | RO/AGS 2025-013 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 21.02.2024 | 21.02.2024 | Erstfassung | RO/AGS 2024-022 |
+| Art. 8 Abs. 1, e), 1. | 15.01.2025 | 01.02.2025 | geändert | RO/AGS 2025-013 |
+| Art. 8 Abs. 1, e), 2. | 15.01.2025 | 01.02.2025 | eingefügt | RO/AGS 2025-013 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028"
 lang: "fr"
-version: "2024-02-21"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.170/versions/3293/show_as_json"
+version: "2025-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.170/versions/3453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>quinquennal sur l'exercice de la pêche en Valais pour les années 2024-2028
 
-du 21.02.2024 (état 21.02.2024)
+du 21.02.2024 (état 01.02.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -171,7 +171,8 @@ arrête:
   -  l'Uistre Talbach,
   -  l'Innre Talbach;
 - e) district de Loèche:
-  -  la Turtmänna, de la prise d’eau de Hübschweidi au pont de Zer Tänt, seule la pratique de la pêche à la mouche est autorisée;
+  -  la Turtmänna, de la prise d’eau de Hübschweidi au pont de Zer Tänt, seule la pratique de la pêche à la mouche est autorisée,
+  -  la Turtmänna, du pied de la cascade de Tourtmagne à l’embouchure du Rhône, seuls les leurres artificiels sont autorisés;
 - f) district de Sierre:
   -  la Navizence, de l’embouchure du torrent de Pinsec au bassin d’accumulation de Vissoie,
   -  le Torrent de Pinsec,
@@ -407,9 +408,13 @@ RCV RO/AGS 2024-022
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.02.2024 | 21.02.2024 | Acte législatif | première version | RO/AGS 2024-022 |
+| 15.01.2025 | 01.02.2025 | Art. 8 al. 1, e), 1. | modifié | RO/AGS 2025-013 |
+| 15.01.2025 | 01.02.2025 | Art. 8 al. 1, e), 2. | introduit | RO/AGS 2025-013 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.02.2024 | 21.02.2024 | première version | RO/AGS 2024-022 |
+| Art. 8 al. 1, e), 1. | 15.01.2025 | 01.02.2025 | modifié | RO/AGS 2025-013 |
+| Art. 8 al. 1, e), 2. | 15.01.2025 | 01.02.2025 | introduit | RO/AGS 2025-013 |
