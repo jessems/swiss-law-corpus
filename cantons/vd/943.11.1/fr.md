@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "943.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 décembre 1988 sur les procédés de réclame"
 lang: "fr"
-version: "2024-07-15"
-source: "https://www.lexfind.ch/tolv/241790/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21201"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 15.07.2024 (Actuelle)
-Document généré le : 15.07.2024
+Entrée en vigueur dès le 01.02.2025 (Actuelle)
+Document généré le : 11.02.2025
 
 RÈGLEMENT
 943.11.1
@@ -734,15 +734,13 @@ les arrêtés du 21 février 1975 et du 15 mai 1987 modifiant l'arrêté d'appli
 
 Art. 36a
 
-Dispositions transitoires de la modification du règlement du 3 juillet 2024 4
+Dispositions transitoires de la modification du règlement du 3 juillet 2024 4, 5
 
 1 Les exploitants d'un commerce qui sont au bénéfice d'une autorisation de vente en détail au sens de
 
-l'article 66a de la LEAE[C], ainsi que toute personne physique ou morale soumise à la loi sur les
-procédés de réclame[A] (LPR), ont jusqu'au 31 janvier 2025 pour procéder aux adaptations nécessaires
+l'article 66a de la LEAE, ainsi que toute personne physique ou morale soumise à la loi sur les procédés
+de réclame (LPR), ont jusqu'au 30 septembre 2025 pour procéder aux adaptations nécessaires
 conformément à l'article 2a, alinéas 2, 4 et 5, du présent règlement.
-[A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
-[C] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 
 Art. 37
 
@@ -757,9 +755,11 @@ Annexes
 
 3
 4
+5
 
 Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
 Modifié par le règlement du 03.07.2024 entré en vigueur le 15.07.2024
+Modifié par le règlement du 05.02.2025 entré en vigueur le 01.02.2025
 
 11
 
