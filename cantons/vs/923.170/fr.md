@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028"
 lang: "fr"
-version: "2024-02-21"
-source: "https://www.lexfind.ch/tolv/244855/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 quinquennal sur l'exercice de la pêche en
 Valais pour les années 2024-2028
-du 21.02.2024 (état 21.02.2024)
+du 21.02.2024 (état 01.02.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la pêche du 21 juin 1991 (LFSP);
@@ -338,8 +338,6 @@ h)
 
 i)
 
-j)
-
 6
 
 district de Viège:
@@ -355,9 +353,9 @@ l'Uistre Talbach,
 2.
 l'Innre Talbach;
 district de Loèche:
-1.
-la Turtmänna, de la prise d’eau de Hübschweidi au pont de Zer
-Tänt, seule la pratique de la pêche à la mouche est autorisée;
+1. * la Turtmänna, de la prise d’eau de Hübschweidi au pont de Zer
+Tänt, seule la pratique de la pêche à la mouche est autorisée,
+2. * la Turtmänna, du pied de la cascade de Tourtmagne à l’embouchure du Rhône, seuls les leurres artificiels sont autorisés;
 district de Sierre:
 1.
 la Navizence, de l’embouchure du torrent de Pinsec au bassin
@@ -389,17 +387,18 @@ la Morge, du tuyau aérien qui traverse la Morge au pont de la
 Morge,
 4.
 l'Ojintze;
-district d’Entremont:
-1.
-le Torrent de Bruson et torrent la Dransette (Le Pessot) à Lourtier, sur la totalité des parcours,
 
 923.170
-2.
+j)
 
 k)
 
 l)
 
+district d’Entremont:
+1.
+le Torrent de Bruson et torrent la Dransette (Le Pessot) à Lourtier, sur la totalité des parcours,
+2.
 les torrents en amont du lac de Champex jusqu’au Chemin d'Arpette, en amont du dépotoir,
 3.
 le Torrent d'Allèves,
@@ -458,14 +457,11 @@ district de Loèche:
 1.
 le canal Obere Phüla, partie supérieure, depuis la STEP jusqu'à
 sa source,
-2.
-le canal Mühlackern,
-3.
-le canal du Russen du pont de Zudannazstrasse au pont de la
-Pisciculture;
 7
 
 923.170
+2.
+3.
 d)
 
 e)
@@ -476,6 +472,9 @@ g)
 
 8
 
+le canal Mühlackern,
+le canal du Russen du pont de Zudannazstrasse au pont de la
+Pisciculture;
 district de Sierre:
 1.
 le canal de Crêtelongue du pont du Robinson à l’embouchure de
@@ -521,15 +520,15 @@ s'agit:
 l’autoroute (les Mûres),
 2.1.2.du pont de Châtaignier au premier pont aval de Châtaignier,
 2.1.3.du pont Mottier au pont de Branson,
-2.2. sur le canal du Syndicat:
-2.2.1.du pont Morand à la passerelle d’Ecône,
-2.2.2.de la route d’accès au pont de Saillon à l’ancien pont des Oies,
 
 923.170
 
 h)
 i)
 
+2.2. sur le canal du Syndicat:
+2.2.1.du pont Morand à la passerelle d’Ecône,
+2.2.2.de la route d’accès au pont de Saillon à l’ancien pont des Oies,
 2.2.3.du barrage à la gare de Saxon au chemin des Pralongs,
 2.2.4.du barrage au domaine de la Sarvaz à l’ancien passage à niveau
 Mon-Moulin,
@@ -577,6 +576,9 @@ Il est interdit de pêcher dans un ouvrage destiné à la montaison et/ou la
 dévalaison, ainsi que 20 mètres en amont et en aval de ceux-ci.
 1
 
+9
+
+923.170
 Art. 12
 
 Lac Léman
@@ -585,9 +587,6 @@ La pêche dans le lac Léman est régie par un accord franco-suisse et un
 concordat intercantonal.
 1
 
-9
-
-923.170
 Toute pêche est interdite dans le lac Léman, dans un rayon de 300 mètres
 aux embouchures du Rhône, du canal Stockalper et de la Bouverette.
 2
@@ -652,7 +651,21 @@ Hors Valais
 
 Fr. 189 Fr. 157
 
+10
+
+Fr. 20
+
+Fr. 196
 Fr. 346
+
+923.170
+Type de permis Lieu de domicile
+
+Taxe
+
+Repeuple- Taxe FCV- TOTAL
+ment
+PA
 
 Mi-mensuel
 
@@ -671,21 +684,6 @@ Hors Valais
 Fr. 106 Fr. 90
 
 Fr. 196
-
-10
-
-Fr. 20
-
-Fr. 196
-
-923.170
-Type de permis Lieu de domicile
-
-Taxe
-
-Repeuple- Taxe FCV- TOTAL
-ment
-PA
 
 Deux jours
 
@@ -786,6 +784,9 @@ domicile est en Valais, s’acquittent du prix du permis fixé pour les personne
 résidant en Valais.
 4
 
+11
+
+923.170
 Art. 17
 
 c) Taxe de repeuplement
@@ -795,9 +796,6 @@ délivrance du permis cantonal annuel, soit lors de la délivrance du permis
 annuel pour les canaux.
 1
 
-11
-
-923.170
 Art. 18
 
 d) Supplément pour les non-membres
@@ -954,18 +952,28 @@ Le département en charge de la pêche est chargé de l’exécution du présent
 Tableau des modifications par date de décision
 Adoption
 21.02.2024
+15.01.2025
+15.01.2025
 
 Entrée en vigueur
 21.02.2024
+01.02.2025
+01.02.2025
 
 Elément
 Acte législatif
+Art. 8 al. 1, e), 1.
+Art. 8 al. 1, e), 2.
 
 Modification
 première version
+modifié
+introduit
 
 Source publication
 RO/AGS 2024-022
+RO/AGS 2025-013
+RO/AGS 2025-013
 
 15
 
@@ -974,17 +982,27 @@ RO/AGS 2024-022
 Tableau des modifications par disposition
 Elément
 Acte législatif
+Art. 8 al. 1, e), 1.
+Art. 8 al. 1, e), 2.
 
 16
 
 Adoption
 21.02.2024
+15.01.2025
+15.01.2025
 
 Entrée en vigueur
 21.02.2024
+01.02.2025
+01.02.2025
 
 Modification
 première version
+modifié
+introduit
 
 Source publication
 RO/AGS 2024-022
+RO/AGS 2025-013
+RO/AGS 2025-013

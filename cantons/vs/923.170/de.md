@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028"
 lang: "de"
-version: "2024-02-21"
-source: "https://www.lexfind.ch/tolv/244855/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 5-Jahres-Beschluss über die Ausübung der
 Fischerei im Wallis für die Jahre 2024-2028
-vom 21.02.2024 (Stand 21.02.2024)
+vom 21.02.2024 (Stand 01.02.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Fischerei vom 21. Juni 1991 (BGF);
@@ -338,9 +338,9 @@ Uisträ Talbach,
 2.
 Inrä Talbach;
 Bezirk Leuk:
-1.
-Turtmänna, von der Wasserfassung Hübschweidi bis zur Brücke
-Zer Tänt, ist nur die Fliegenfischerei erlaubt;
+1. * Turtmänna, von der Wasserfassung Hübschweidi bis zur Brücke
+Zer Tänt, ist nur die Fliegenfischerei erlaubt,
+2. * Turtmänna vom Fuss des Wasserfalls Turtmann bis zur Rottenmündung sind nur künstliche Köder erlaubt;
 Bezirk Siders:
 1.
 Navizence, von der Einmündung des Torrent de Pinsec bis zum
@@ -380,16 +380,16 @@ die Bäche vom Champexsee aufwärts bis zur "Chemin d'Arpette"
 oberhalb des Kiesfangs,
 3.
 Torrent d'Allèves,
-4.
-Torrent de Pallasuit,
 
 923.170
+4.
 5.
 
 k)
 
 l)
 
+Torrent de Pallasuit,
 Dranse d'Entremont, von der Brücke von Vichères bis zur Brücke
 "Pont de la Dranse",
 6.
@@ -451,13 +451,10 @@ und der Brücke zur Fischzucht;
 Bezirk Siders:
 1.
 der Kanal von Crêtelongue von der Robinsonbrücke bis zur Mündung der Rèche,
-2.
-der Kanal von Granges und die Sümpfe von Pouta Fontanaz
-(siehe Hinweistafel),
 7
 
 923.170
-3.
+2.
 
 e)
 
@@ -467,6 +464,9 @@ g)
 
 8
 
+der Kanal von Granges und die Sümpfe von Pouta Fontanaz
+(siehe Hinweistafel),
+3.
 der Kanal, welcher die Fischzucht der Fischereisektion Siders
 speist,
 4.
@@ -509,13 +509,13 @@ Brücke,
 2.2.2.von der Zufahrtstrasse bei der Brücke von Saillon bis zur alten
 Brücke "des Oies",
 2.2.3.von der Sperre beim Bahnhof Saxon bis zum Weg des Pralongs,
-2.2.4.von der Sperre des Landgutes "Sarvaz" bis zum alten Bahnübergang von Mont-Moulin,
 
 923.170
 
 h)
 i)
 
+2.2.4.von der Sperre des Landgutes "Sarvaz" bis zum alten Bahnübergang von Mont-Moulin,
 2.3. im Kanal Milieu:
 2.3.1.von der Brücke Marais-Neuf bis zur Salentze,
 2.3.2.von der Brücke "route des Chasseurs" bis zur Kreuzung Saillon Fully,
@@ -563,13 +563,13 @@ Die Fischerei im Genfersee ist durch ein Abkommen (Frankreich-Schweiz)
 und durch ein interkantonales Konkordat geregelt.
 1
 
+9
+
+923.170
 Bei der Einmündung der Rhone, des Stockalperkanals und der Bouverette
 in den Genfersee ist die Fischerei in einem Umkreis von 300 Metern verboten.
 2
 
-9
-
-923.170
 Fischereipatente für den Genfersee können in den offiziellen Verkaufsstellen, sowie bei der Dienststelle bezogen werden.
 3
 
@@ -633,24 +633,17 @@ des
 Kantons
 
 Halbmonatspatent im Kanton
-
-Fr. 346
-
-Fr. 47
-
-Fr. 96
-
-Halbmonatspatent Ausserhalb Fr. 106 Fr. 90
-des
-Kantons
-
-Fr. 196
-
 10
 
 Fr. 49
 
+Fr. 47
+
 Fr. 20
+
+Fr. 346
+
+Fr. 96
 
 923.170
 Art der Patente
@@ -663,6 +656,12 @@ Wiederbe- Taxe
 völkerung WKSFV
 
 TOTAL
+
+Halbmonatspatent Ausserhalb Fr. 106 Fr. 90
+des
+Kantons
+
+Fr. 196
 
 Zweitages-Patent
 
@@ -754,14 +753,14 @@ Fischerinnen und Fischer die das 13. Altersjahr vollendet haben, wird auf
 die Grundtaxe eine Ermässigung von 50 Prozent gewährt. Der Erwachsenentarif ist vom erfüllten 16. Altersjahr an anwendbar.
 3
 
+11
+
+923.170
 Ausländerinnen und Ausländer, die im Besitze einer Aufenthaltsbewilligung
 sind, und deren Wohnort im Kanton Wallis ist, wird das Fischereipatent zum
 gleichen Preis wie für Einheimische abgegeben.
 4
 
-11
-
-923.170
 Art. 17
 
 c) Wiederbevölkerungstaxe
@@ -921,18 +920,28 @@ vorliegenden Beschlusses betraut.
 Änderungstabelle - Nach Beschluss
 Beschluss
 21.02.2024
+15.01.2025
+15.01.2025
 
 Inkrafttreten
 21.02.2024
+01.02.2025
+01.02.2025
 
 Element
 Erlass
+Art. 8 Abs. 1, e), 1.
+Art. 8 Abs. 1, e), 2.
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2024-022
+RO/AGS 2025-013
+RO/AGS 2025-013
 
 15
 
@@ -941,17 +950,27 @@ RO/AGS 2024-022
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 8 Abs. 1, e), 1.
+Art. 8 Abs. 1, e), 2.
 
 16
 
 Beschluss
 21.02.2024
+15.01.2025
+15.01.2025
 
 Inkrafttreten
 21.02.2024
+01.02.2025
+01.02.2025
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2024-022
+RO/AGS 2025-013
+RO/AGS 2025-013
