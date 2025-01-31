@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Eisenbahn-Netzzugangsverordnung vom 25. November 1998 (NZV)"
 short: "NZV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20240701/de/xml/fedlex-data-admin-ch-eli-cc-1999-142-20240701-de-xml-7.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250201-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Eisenbahn-Netzzugangsverordnung
 
 (NZV)
 
-vom 25. November 1998 (Stand am 1. Juli 2024)
+vom 25. November 1998 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -40,21 +40,21 @@ Kein Netzzugang muss gewährt werden auf:
 - b. Eisenbahnstrecken, deren besondere Beschaffenheit eine Benützung durch andere Eisenbahnverkehrsunternehmen ausschliesst;
 - c. Anlageteilen, die ein Eisenbahnunternehmen ausschliesslich für die Instandhaltung von Fahrzeugen oder Infrastruktur betreibt.
 
+<sup>4</sup> Die Bestimmungen des 6. Abschnittes über die Trassenpreise gelten auch für Strecken, für die der Bund mit der Infrastrukturbetreiberin eine Leistungsvereinbarung nach Artikel 51 EBG oder mit dem Eisenbahnverkehrsunternehmen eine Angebotsvereinbarung nach Artikel 21 der Verordnung vom 11. November 2009[^4] über die Abgeltung des regionalen Personenverkehrs abgeschlossen hat.[^5]
+
 ###### Art. 2
 
 Aufgehoben
 
-# 2. Abschnitt:[^4] Netzzugang für schweizerische Unternehmen
+# 2. Abschnitt:[^6] Netzzugang für schweizerische Unternehmen
 
 ###### Art. 3 Netzzugangsbewilligung (Art. 8c und 8d EBG)
 
 <sup>1</sup> Das Bundesamt für Verkehr (BAV) entscheidet innerhalb von drei Monaten nach Eingang über das Gesuch um Erteilung oder Erneuerung einer Netzzugangsbewilligung.
 
-<sup>2</sup> Es kann die Netzzugangsbewilligung auf bestimmte Verkehrsarten oder Strecken beschränken.
+<sup>2</sup> …[^7]
 
-###### Art. 4 Fachliche Eignung (Art. 8d Abs. 1 Bst. a EBG)
-
-Das Eisenbahnverkehrsunternehmen muss den Nachweis der fachlichen Eignung für einen sicheren und zuverlässigen Betrieb im Verfahren zur Erteilung der Sicherheitsbescheinigung erbringen.
+###### Art. 4[^8]
 
 ###### Art. 5 Finanzielle Leistungsfähigkeit (Art. 8d Abs. 1 Bst. b EBG)
 
@@ -62,21 +62,20 @@ Das Eisenbahnverkehrsunternehmen muss den Nachweis der fachlichen Eignung für e
 
 <sup>2</sup> Ist die finanzielle Leistungsfähigkeit ungenügend, jedoch eine finanzielle Sanierung im Gange, so kann das BAV eine provisorische Bewilligung für höchstens sechs Monate erteilen.
 
-<sup>3</sup> Die Angaben für die finanzielle Leistungsfähigkeit richten sich nach Anhang 1.[^5]
+<sup>3</sup> Die Angaben für die finanzielle Leistungsfähigkeit richten sich nach Anhang 1.[^9]
 
-###### Art. 5a[^6] Finanzgarantien für Infrastrukturbetreiberinnen (Art. 8d Abs. 1 Bst. b EBG)
+###### Art. 5a[^10]
 
-Das BAV kann eine Infrastrukturbetreiberin ermächtigen, von einem Eisenbahnverkehrsunternehmen für die Trassenpreise der folgenden zwei Monate eine Finanzgarantie in Form einer Vorauszahlung oder einer Bankgarantie zu verlangen, wenn das Eisenbahnverkehrsunternehmen nicht über eine Bankgarantie oder Bürgschaft nach Anhang 1 Ziffer 4 verfügt und:
+###### Art. 5b[^11] Versicherungsschutz (Art. 8d Abs. 1 Bst. b EBG)
 
-- a. sich im Zahlungsverzug für zwei mindestens 30 Tage auseinanderliegende Fälligkeitstermine befindet;
-- b. nach einer Kündigung der Netzzugangsvereinbarung durch die Infrastrukturbetreiberin wegen Zahlungsverzug erneut den Netzzugang beantragt; oder
-- c. gemäss einer Bonitätsbewertung durch eine unabhängige Prüfstelle den Trassenpreis mit hoher Wahrscheinlichkeit nicht fristgerecht zahlt.
+<sup>1</sup>
 
-###### Art. 5b[^7] Versicherungsschutz (Art. 8d Abs. 1 Bst. b EBG)
+Der Versicherungsschutz ist genügend, wenn das Unternehmen:
 
-<sup>1</sup> Der Versicherungsschutz ist genügend, wenn das Unternehmen nachweist, dass es gegen die Folgen seiner Haftpflicht bis zu einem Betrag von 100 Millionen Franken je Schadenereignis versichert ist, oder gleichwertige Sicherheiten vorweist.
+- a. nachweist, dass die Mindesthöhe der Versicherungssumme insgesamt 100 Millionen Franken je Schadensereignis beträgt und die Summe für jedes Kalenderjahr mindestens zweimal zur Verfügung steht; oder
+- b. gleichwertige Sicherheiten vorweist.
 
-<sup>2</sup> Endigt der Versicherungsvertrag vor dem im Nachweis über die Sicherstellung angegebenen Zeitpunkt, so muss sich das Versicherungsunternehmen darin verpflichten, bis zum Entzug der Bewilligung, längstens aber während 15 Tagen nach Benachrichtigung des BAV über das Ende des Vertrages gleichwohl Ersatzansprüche nach dessen Bestimmungen zu decken. Als Zeitpunkt des Entzugs gilt der Tag, an dem die Entzugsverfügung rechtskräftig wird.
+<sup>2</sup> Endigt der Versicherungsschutz vor dem im Nachweis über die Sicherstellung angegebenen Zeitpunkt, so muss sich das Versicherungsunternehmen im Versicherungsvertrag verpflichten, bis zum Entzug der Bewilligung, längstens aber während 15 Tagen nach Benachrichtigung des BAV über das Ende des Vertrages gleichwohl Ersatzansprüche nach dessen Bestimmungen zu decken. Als Zeitpunkt des Entzugs gilt der Tag, an dem die Entzugsverfügung rechtskräftig wird.
 
 ###### Art. 6 Zuverlässige Geschäftsführung (Art. 8d Abs. 1 Bst. c EBG)
 
@@ -101,13 +100,13 @@ Das Eisenbahnverkehrsunternehmen muss im Handelsregister eingetragen sein.
 
 # 3. Abschnitt: Netzzugang für ausländische Unternehmen
 
-###### Art. 9[^8]
+###### Art. 9[^12]
 
-Ausländische Netzzugangsbewilligungen können für Fahrten auf grenznahen Strecken anerkannt werden, ohne dass dafür ein zwischenstaatliches Abkommen über die gegenseitige Anerkennung von Netzzugangsbewilligungen erforderlich ist.
+Ein ausländisches Unternehmen benötigt einen Versicherungsschutz, welcher gleich hoch ist wie bei einem Schweizer Unternehmen.
 
-# 3a. Abschnitt:[^9] Netznutzungsplan
+# 3a. Abschnitt:[^13] Netznutzungsplan
 
-###### Art. 9a Inhalt[^10]
+###### Art. 9a Inhalt[^14]
 
 <sup>1</sup>
 
@@ -117,19 +116,19 @@ Der Netznutzungsplan enthält eine Netzgrafik und insbesondere Angaben über:
 - b. die für die einzelnen Verkehrsarten in den Modellstunden reservierten Mindestkapazitäten;
 - c. die Abweichungen für besondere Verkehre wie saisonale Angebote, Expressgüterzüge und Trassen mit besonderen Anforderungen, insbesondere bezüglich Geschwindigkeiten, Bremsreihen, Traktion und Lichtraumprofil;
 - d. Kapazitäten für die nicht geplante Nachfrage;
-- e. Einschränkungen infolge längerer Streckensperrungen.
+- e.[^15] bekannte planbare Kapazitätsbeschränkungen mit einer Dauer von mehr als sieben aufeinanderfolgenden Tagen und mit einer Beschränkung von mehr als 30 Prozent des geschätzten Verkehrsaufkommens pro Tag sowie ihre Auswirkungen auf die Kapazitäten jeder Verkehrsart.
 
-<sup>2</sup> Er enthält soweit erforderlich Angaben zu geplanten Ankunfts-, Abfahrts- und Durchfahrtszeiten.
+<sup>2</sup> Er enthält soweit erforderlich Angaben zu geplanten Ankunfts-, Abfahrts- und Durchfahrtszeiten sowie Angaben über Kapazitätsbeschränkungen mit einer Dauer von bis zu sieben aufeinanderfolgenden Tagen oder mit einer Beschränkung von weniger als 30 Prozent des geschätzten Verkehrsaufkommens pro Tag sowie ihre Auswirkungen auf die Kapazitäten jeder Verkehrsart.[^16]
 
-<sup>3</sup> …[^11]
+<sup>3</sup> …[^17]
 
-###### Art. 9b[^12] Pflichten der Infrastrukturbetreiberinnen
+###### Art. 9b[^18] Pflichten der Infrastrukturbetreiberinnen
 
 <sup>1</sup> Die Infrastrukturbetreiberinnen passen beim Erstellen eines neuen Netznutzungsplans die bestehenden Netznutzungspläne soweit erforderlich an.
 
 <sup>2</sup> Sie publizieren den Netznutzungsplan elektronisch.
 
-# 4. Abschnitt: Trassenvergabe[^13]
+# 4. Abschnitt: Trassenzuteilung[^19]
 
 ###### Art. 10 Pflichten der Infrastrukturbetreiberin
 
@@ -140,16 +139,16 @@ Die Infrastrukturbetreiberin gewährt den diskriminierungsfreien Zugang zu ihrem
 - a. sich bei Trassenzuteilung und Trassenpreis für den eigenen Bedarf an die gleichen Regeln hält, die für Dritte gelten;
 - b. Dritte bei Trassenzuteilung und Trassenpreis unter gleichen Bedingungen gleich behandelt;
 - c. keine technischen Bedingungen stellt, die keine Grundlage in Gesetzen und Verordnungen haben;
-- d.[^14] die grundsätzlichen Bedingungen des Netzzuganges, soweit sie in dieser Verordnung nicht ausgeführt sind, und die wesentlichen technischen Gegebenheiten der Strecke wie Profil (Neigung), Kurvenradien, Länge der Ausweichgleise, Perronlängen, Streckenklasse und Sicherheitsausrüstung publiziert;
-- e.[^15] Zusatzleistungen (Art. 22) anbietet, soweit dies mit der vorhandenen Infrastruktur und dem verfügbaren Personal möglich ist.
+- d.[^20] die grundsätzlichen Bedingungen des Netzzuganges, soweit sie in dieser Verordnung nicht ausgeführt sind, und die wesentlichen technischen Gegebenheiten der Strecke wie Profil (Neigung), Kurvenradien, Länge der Ausweichgleise, Perronlängen, Streckenklasse und Sicherheitsausrüstung publiziert;
+- e.[^21] Zusatzleistungen (Art. 22) anbietet, soweit dies mit der vorhandenen Infrastruktur und dem verfügbaren Personal möglich ist.
 
 <sup>2</sup> Das BAV legt die Art und Weise der Publikationen fest.
 
-<sup>3</sup> Die Zuständigkeit der Trassenvergabestelle bleibt vorbehalten.[^16]
+<sup>3</sup> Die Zuständigkeit der Trassenvergabestelle bleibt vorbehalten.[^22]
 
 ###### Art. 11 Antragsfrist für Trassen
 
-<sup>1</sup> Die ordentliche Trassenzuteilung erfolgt abgestimmt auf das Fahrplanverfahren. Das BAV legt die Fristen für die Beantragung von Trassen und das Zuteilungsverfahren in Anwendung des Zeitplans nach Anhang VII der Richtlinie 2012/34/EU[^17] zusammen mit jenen für das Fahrplanverfahren fest.[^18]
+<sup>1</sup> Die ordentliche Trassenzuteilung erfolgt abgestimmt auf das Fahrplanverfahren durch die Trassenvergabestelle. Das BAV legt die Fristen für die Beantragung von Trassen und das Zuteilungsverfahren zusammen mit jenen für das Fahrplanverfahren fest. Die Festlegung der Fristen erfolgt in Absprache mit der Schweizerischen Trassenvergabestelle und in Anwendung des Zeitplans nach Anhang VII der Richtlinie 2012/34/EU[^23]. Die ordentliche Trassenzuteilung erfolgt bei allen Trassenanträgen, welche bis zum Ablauf der Antragsfrist für die ordentliche Trassenzuteilung bei der Trassenvergabestelle eingereicht werden.[^24]
 
 <sup>2</sup> Wer ausserhalb der Fristen nach Absatz 1, aber wenigstens 60 Tage vor der ersten Fahrt, eine Trasse beantragt, erhält innert 30 Tagen die Mitteilung, ob die gewünschte Trasse frei ist.
 
@@ -160,69 +159,85 @@ Die letzte Frist, um eine Trasse zu beantragen, ist:
 - a. 17 Uhr am Tag vor der Durchführung einzelner, nicht regelmässiger Fahrten von Unternehmen, welche auf einer Strecke innerhalb der gleichen Fahrplanperiode bereits andere Trassen gebucht haben; oder
 - b. 30 Tage vor der ersten Fahrt in allen anderen Fällen.
 
-<sup>4</sup> Die Trassenvergabestelle kann die letztmögliche Antragsfrist in Absprache mit der Infrastrukturbetreiberin später ansetzen.[^19]
+<sup>4</sup> Die Trassenvergabestelle kann die letztmögliche Antragsfrist in Absprache mit der Infrastrukturbetreiberin später ansetzen.[^25]
 
 <sup>5</sup> Bei der Trassenzuteilung müssen Netzzugangsbewilligung und Sicherheitsbescheinigung nicht vorliegen.
 
-<sup>6</sup> Die Infrastrukturbetreiberin bearbeitet Ad-hoc-Anträge für einzelne Trassen in der Regel binnen fünf Arbeitstagen.[^20]
+<sup>6</sup> Die Infrastrukturbetreiberin bearbeitet Ad-hoc-Anträge für einzelne Trassen in der Regel binnen fünf Arbeitstagen.[^26]
 
-<sup>7</sup> Informationen über verfügbare Kapazitätsreserven werden allen interessierten Antragstellern zur Verfügung gestellt.[^21]
+<sup>7</sup> Informationen über verfügbare Kapazitätsreserven werden allen interessierten Antragstellern zur Verfügung gestellt.[^27]
 
-###### Art. 11a[^22] Übertragung von Trassen
+###### Art. 11a[^28] Übertragung von Trassen
 
-Eisenbahnverkehrsunternehmen[^23] dürfen ihnen zugeteilte Trassen nicht auf Dritte übertragen.
+Eisenbahnverkehrsunternehmen[^29] dürfen ihnen zugeteilte Trassen nicht auf Dritte übertragen.
 
-###### Art. 11b[^24] Bauarbeiten
+###### Art. 11b[^30] Planbare Bauarbeiten
 
-<sup>1</sup> Die Infrastrukturbetreiberin muss Bauarbeiten an einer Strecke, die während mehr als sieben aufeinanderfolgenden Tagen zu einer Einschränkung von mehr als einem Drittel des täglichen Verkehrsaufkommens führen, erstmals mindestens 24 Monate und in aktualisierter Form mindestens 12 Monate vor dem Beginn der betroffenen Fahrplanperiode veröffentlichen.
+<sup>1</sup> Die Infrastrukturbetreiberin beantragt Kapazitäten für planbare Bauarbeiten im Rahmen der Netzfahrplanerstellung.
 
-<sup>2</sup> Sie muss den betroffenen Eisenbahnverkehrsunternehmen und Anschliessern Wochenendsperren und verlängerte Nachtsperren drei Monate zum Voraus bekanntgeben.
+<sup>2</sup> Kapazitätsbeschränkungen mit einer Dauer von mehr als sieben aufeinanderfolgenden Tagen und mit einer Beschränkung von mehr als 30 Prozent des geschätzten Verkehrsaufkommens pro Tag muss die Infrastrukturbetreiberin zum ersten Mal mindestens 24 Monate und zum zweiten Mal in aktualisierter Form mindestens 12 Monate vor dem betreffenden Netzfahrplanwechsel veröffentlichen.
 
-<sup>3</sup> Sie kann Sperren ohne Auswirkungen auf die Anschlussgewährung des Personenverkehrs und mit der Möglichkeit, andere Strecken für den Gütertransport zu nutzen, mit den Eisenbahnverkehrsunternehmen und Anschliessern kurzfristig vereinbaren.
+<sup>3</sup> Kapazitätsbeschränkungen mit einer Dauer von bis zu sieben aufeinanderfolgenden Tagen oder mit einer Beschränkung von weniger als 30 Prozent des geschätzten Verkehrsaufkommens pro Tag muss die Infrastrukturbetreiberin den betroffenen Eisenbahnverkehrsunternehmen und Anschliessern sechs Monate und soweit erforderlich in aktualisierter Form mindestens drei Monate zum Voraus bekanntgeben.
 
-<sup>4</sup> Sie beantragt Kapazitäten für planbare Bauarbeiten im Rahmen der Netzfahrplanerstellung.
+<sup>4</sup> Die Infrastrukturbetreiberin kann Kapazitätsbeschränkungen ohne Auswirkungen auf die Transportketten im Personen- und Güterverkehr und mit der Möglichkeit, andere Strecken für den Gütertransport zu nutzen, mit den Eisenbahnverkehrsunternehmen und Anschliessern nach Ablauf der für die Bekanntgabe geltenden Frist von 12 Monaten nach Absatz 2 beziehungsweise 3 Monaten nach Absatz 3 vereinbaren.
 
-<sup>5</sup> Sind Kapazitäten aufgrund ausserplanmässiger Bauarbeiten nicht verfügbar, so informiert sie die betroffenen Eisenbahnverkehrsunternehmen so früh wie möglich darüber.
+<sup>5</sup> Bei drohenden wesentlichen Nachteilen für das Vorhaben oder Bauprojekt kann sie nach Ablauf der für die Bekanntgabe geltenden Frist von 12 Monaten nach Absatz 2 beziehungsweise 3 Monaten nach Absatz 3 ausnahmsweise Kapazitätsbeschränkungen mit Auswirkungen auf die Transportketten im Personen- und Güterverkehr oder ohne Möglichkeit, andere Strecken für den Gütertransport zu nutzen, anordnen. Die Frist für die Publikation der angepassten Fahrpläne nach Absatz 6 ist einzuhalten.
 
-<sup>6</sup> Sie legt nach Konsultation der Eisenbahnverkehrsunternehmen und der Besteller im konzessionierten Personenverkehr sowie nach Absprache mit der Trassenvergabestelle den Ersatzverkehr und die Umleitungen fest. Dabei sind die Transportketten zu gewährleisten. Die angepassten Fahrpläne sind mindestens zwei Monate im Voraus zu publizieren. Auf Reisende, Absender und Empfänger dürfen keine Mehrkosten überwälzt werden.
+<sup>6</sup> Im Fall einer Kapazitätsbeschränkung legt sie nach Konsultation der Eisenbahnverkehrsunternehmen und der weiteren interessierten Kreise sowie nach Absprache mit der Trassenvergabestelle den Ersatzverkehr und die Umleitungen fest. Dabei sind die Transportketten zu gewährleisten. Die angepassten Fahrpläne für die Reisenden sind mindestens zwei Monate im Voraus zu publizieren. Auf Reisende, Absender sowie Empfänger dürfen keine Mehrkosten überwälzt werden.
 
-<sup>7</sup> Im konzessionierten Personenverkehr auf Normalspurstrecken trägt die Infrastrukturbetreiberin die eigenen Kosten sowie die Kosten des Ersatzverkehrs. Die Eisenbahnverkehrsunternehmen tragen die eigenen Kosten.
+###### Art. 11c[^31] Kosten und Entschädigung bei planbaren Bauarbeiten
 
-<sup>8</sup> Im übrigen Verkehr entschädigt die Infrastrukturbetreiberin die Eisenbahnverkehrsunternehmen für die Mehrkosten des Ersatzverkehrs und der mit der Umleitung verbundenen Fahrleistungen. Das BAV regelt die Berechnung der Entschädigung.
+<sup>1</sup> Der Trassenpreis bei planbaren Bauarbeiten richtet sich nach den effektiv erbrachten Leistungen.
 
-<sup>9</sup> Der Trassenpreis richtet sich nach den effektiv erbrachten Leistungen.
+<sup>2</sup> Dauert die Kapazitätsbeschränkung im konzessionierten Personenverkehr auf Normalspurstrecken weniger als ein ganzes Fahrplanjahr, so trägt die Infrastrukturbetreiberin die eigenen Kosten sowie die Kosten des Ersatzverkehrs. Die Eisenbahnverkehrsunternehmen tragen die eigenen Kosten.
 
-<sup>10</sup> Gibt die Infrastrukturbetreiberin eine Einschränkung nicht rechtzeitig bekannt, so entschädigt sie die Eisenbahnverkehrsunternehmen für die dadurch entstandenen Mehrkosten und Mindererlöse mit einer Pauschale. Das BAV regelt die Berechnung der Pauschale.
+<sup>3</sup>
 
-###### Art. 12[^25] Trassenzuteilung
+Dauert die Kapazitätsbeschränkung im übrigen Verkehr weniger als ein ganzes Fahrplanjahr, so entschädigt die Infrastrukturbetreiberin die Eisenbahnverkehrsunternehmen für die Mehrkosten:
 
-<sup>1</sup> Die Trassenvergabestelle[^26] teilt die Trassen aufgrund des geltenden Netznutzungsplans zu.
+- a. des Ersatzverkehrs;
+- b. der mit einer Umleitung verbundenen Fahrleistungen;
+- c. der zeitlichen Verschiebung auf der ursprünglichen Strecke, sofern die Ver-schiebung mindestens 15 Minuten im Expressverkehr und 30 Minuten in den übrigen Verkehren beträgt.
 
-<sup>2</sup> Teilt sie eine Trasse nicht oder nicht zur gewünschten Zeit zu, so muss sie dies gegenüber dem antragstellenden Eisenbahnverkehrsunternehmen begründen.
+<sup>4</sup> Das BAV regelt die Berechnung der Entschädigung nach Absatz 3.
 
-<sup>3</sup> Will sie freigebliebene Trassen einer anderen Verkehrsart für ein regelmässiges Angebot des Personenverkehrs zuteilen, so bedarf sie der Genehmigung des BAV.
+<sup>5</sup>
 
-<sup>4</sup> Nutzt ein Eisenbahnverkehrsunternehmen eine Trasse auf einer überlasteten Strecke (Art. 12*a*) aus wirtschaftlichen Gründen oder aus Gründen, die es beeinflussen kann, in geringerem Ausmass, als dies die publizierten Netzzugangsbedingungen festlegen, so kann die Trassenvergabestelle die Trasse einer anderen Antragstellerin zuteilen.
+Dauert die Kapazitätsbeschränkung mindestens ein ganzes Fahrplanjahr, trägt die Infrastrukturbetreiberin:
 
-<sup>5</sup> Trassen für die europäischen Güterverkehrskorridore (Art. 9*a* Abs. 1 Bst. a) werden nach den Bestimmungen der Verordnung Nr. 913/2010/EU[^27] bestellt und zugeteilt.
+- a. die Mehrkosten des Ersatzverkehrs, die sich aus dem Vergleich der Kosten des bestellten Angebots für den Personenverkehr mit denen eines geeigneten zukünftigen oder vergangenen Fahrplanjahres ergeben;
+- b. die Kosten eines Ersatzverkehrs für Halte des Fernverkehrs, die nicht bedient werden können;
+- c. die Mehrkosten eines Ersatzverkehrs für jedes Anschlussgleis, das nicht bedient werden kann.
 
-<sup>6</sup> Vorbehalten bleiben die Bestimmungen über die Transporte im Rahmen der nationalen Sicherheitskooperation (Art. 41 des Personenbeförderungsgesetzes vom 20. März 2009[^28]).
+<sup>6</sup> Gibt die Infrastrukturbetreiberin eine Beschränkung nach Ablauf der Frist von 12 Monaten nach Artikel 11*b* Absatz 2 beziehungsweise 3 Monaten nach Artikel 11*b* Absatz 3 bekannt, so entschädigt sie die Eisenbahnverkehrsunternehmen für die dadurch entstandenen Mehrkosten und Mindererlöse mit einer Pauschale. Das BAV regelt die Berechnung der Pauschale.
 
-###### Art. 12a[^29] Überlastete Strecken
+###### Art. 12[^32] Trassenzuteilung
+
+<sup>1</sup> Die Trassenvergabestelle teilt die Trassen in der ordentlichen Trassenzuteilung aufgrund des geltenden Netznutzungsplans zu. Alle Trassen, welche nach Ablauf der Antragsfrist für die ordentliche Trassenzuteilung beantragt wurden, werden in der Reihenfolge ihres Eintreffens bei der Trassenvergabestelle im Rahmen der verbleibenden Kapazität zugeteilt.[^33]
+
+<sup>2</sup> Teilt die Trassenvergabestelle eine Trasse nicht oder nicht zur gewünschten Zeit zu, so muss sie dies gegenüber dem antragstellenden Eisenbahnverkehrsunternehmen begründen.[^34]
+
+<sup>3</sup> Will sie freigebliebene Trassen einer anderen Verkehrsart für ein regelmässiges Angebot des Personenverkehrs zuteilen, so muss diese Zuteilung durch das BAV genehmigt werden.[^35]
+
+<sup>4</sup> Nutzt ein Eisenbahnverkehrsunternehmen eine Trasse auf einer überlasteten Strecke (Art. 12*a*) aus wirtschaftlichen Gründen oder aus Gründen, die es beeinflussen kann, in geringerem Ausmass, als dies die publizierten Netzzugangsbedingungen festlegen, so kann die Trassenvergabestelle[^36] die Trasse einer anderen Antragstellerin zuteilen.
+
+<sup>5</sup> Trassen für die europäischen Güterverkehrskorridore (Art. 9*a* Abs. 1 Bst. a) werden nach den Bestimmungen der Verordnung Nr. 913/2010/EU[^37] bestellt und zugeteilt.
+
+<sup>6</sup> Vorbehalten bleiben die Bestimmungen über die Transporte im Rahmen der nationalen Sicherheitskooperation (Art. 41 des Personenbeförderungsgesetzes vom 20. März 2009[^38]).
+
+###### Art. 12a[^39] Überlastete Strecken
 
 <sup>1</sup> Kann die Trassenvergabestelle Anträge auf Trassenzuteilung wegen ungenügender Kapazität der Strecke nicht berücksichtigen, so erklärt sie die Strecke für überlastet.
 
 <sup>2</sup> Stehen alternative, nicht überlastete Strecken zur Verfügung, so sind diese als Ersatz anzubieten.
 
-<sup>3</sup> …[^30]
+<sup>3</sup> …[^40]
 
-<sup>4</sup> Bei einer Streckenüberlastung ermittelt die Trassenvergabestelle unter Einbezug der betroffenen Infrastrukturbetreiberin die Gründe in einer Kapazitätsanalyse und legt darin kurz- und mittelfristige Massnahmen zur Beseitigung der Überlastung dar. Sie veröffentlicht die Kapazitätsanalyse innerhalb von drei Monaten, nachdem die Strecke für überlastet erklärt worden ist. Sie kann die in der Kapazitätsanalyse dargelegten Massnahmen für die Nutzerinnen als verbindlich erklären.[^31]
+<sup>4</sup> Bei einer Streckenüberlastung ermittelt die Trassenvergabestelle unter Einbezug der betroffenen Infrastrukturbetreiberin die Gründe in einer Kapazitätsanalyse und legt darin kurz- und mittelfristige Massnahmen zur Beseitigung der Überlastung dar. Sie veröffentlicht die Kapazitätsanalyse innerhalb von drei Monaten, nachdem die Strecke für überlastet erklärt worden ist. Sie kann die in der Kapazitätsanalyse dargelegten Massnahmen für die Nutzerinnen als verbindlich erklären.[^41]
 
-<sup>5</sup> Die Infrastrukturbetreiberin muss dem BAV innerhalb von sechs Monaten nach Abschluss der Kapazitätsanalyse einen Plan zur Erhöhung der Kapazität vorlegen.[^32]
+<sup>5</sup> und <sup>6</sup> …[^42]
 
-<sup>6</sup> Das BAV unterbreitet den Plan den Nutzerinnen der überlasteten Strecke. Es genehmigt den Plan oder verlangt dessen Änderung.[^33]
-
-###### Art. 12b[^34] Kapazitätserklärung und Rahmenvereinbarung
+###### Art. 12b[^43] Kapazitätserklärung und Rahmenvereinbarung
 
 <sup>1</sup>
 
@@ -233,7 +248,7 @@ Die Trassenvergabestelle erstellt einen Überblick über die zugewiesene Rahmenk
 
 <sup>2</sup> Die Infrastrukturbetreiberinnen und die Unternehmen, die an der Durchführung des Eisenbahnverkehrs interessiert sind (Art. 9*a* Abs. 4 EBG), können über den Netzzugang eine Rahmenvereinbarung abschliessen. Darin legen sie die Merkmale der zuzuteilenden Trassen fest.
 
-<sup>3</sup> Stellt die Trassenvergabestelle Konflikte bei Anträgen für neue Rahmenvereinbarungen fest, so sucht sie nach einer einvernehmlichen Lösung. Kommt keine Lösung zustande, so richtet sich das Verfahren sinngemäss nach Artikel 12*c*Absatz 2 Buchstaben b und c.
+<sup>3</sup> Der Abschluss einer Rahmenvereinbarung ist bei der Trassenvergabestelle zu beantragen. Stellt die Trassenvergabestelle Konflikte bei Anträgen für Rahmenvereinbarungen fest, so sucht sie nach einer einvernehmlichen Lösung. Kommt keine Lösung zustande, so richtet sich das Verfahren sinngemäss nach Artikel 12*c* Absatz 2 Buchstaben b und c.[^44]
 
 <sup>4</sup> Die Rahmenvereinbarung darf keine ausschliesslichen Nutzungsrechte zusichern.
 
@@ -241,9 +256,9 @@ Die Trassenvergabestelle erstellt einen Überblick über die zugewiesene Rahmenk
 
 <sup>6</sup> Sie kann von der Infrastrukturbetreiberin nach Anhörung der Trassenvergabestelle im Interesse einer besseren Nutzung der Strecken gekündigt werden. Für diesen Fall kann die Vereinbarung Entschädigungszahlungen vorsehen.
 
-<sup>7</sup> Die Trassenvergabestelle koordiniert die Rahmenvereinbarungen für grenzüberschreitende Trassen mit den betroffenen ausländischen Infrastrukturbetreiberinnen nach den Artikeln 9, 10 und 12 der Durchführungsverordnung (EU) 2016/545[^35].
+<sup>7</sup> Die Trassenvergabestelle koordiniert die Rahmenvereinbarungen für grenzüberschreitende Trassen mit den betroffenen ausländischen Infrastrukturbetreiberinnen nach den Artikeln 9, 10 und 12 der Durchführungsverordnung (EU) 2016/545[^45].
 
-###### Art. 12c[^36] Konfliktregelung
+###### Art. 12c[^46] Konfliktregelung
 
 <sup>1</sup> Bei mehreren Anträgen für eine Trasse der gleichen Verkehrsart sucht die Trassenvergabestelle nach einer einvernehmlichen Lösung.
 
@@ -252,50 +267,48 @@ Die Trassenvergabestelle erstellt einen Überblick über die zugewiesene Rahmenk
 Kommt keine Lösung zustande, so gelten folgende Grundsätze:
 
 - a. Anträge, die aufgrund einer Rahmenvereinbarung gestellt wurden, haben Vorrang.
-- b. Das BAV kann für Anträge, die nicht aufgrund einer Rahmenvereinbarung gestellt werden, einen Vorrang definieren.
+- b.[^47] Für Anträge, die nicht aufgrund einer Rahmenvereinbarung gestellt werden, kann die Trassenvergabestelle einen Vorrang definieren; sie berücksichtigt dabei die technischen Rahmenbedingungen, die Transportketten, die Häufigkeit der Züge und die Bedürfnisse der Landesversorgung.
 - c. Zwischen gleichrangigen Anträgen führt die Trassenvergabestelle ein Bietverfahren durch.
 
-<sup>3</sup> Die Trassenvergabestelle regelt nach Anhörung des BAV die Einzelheiten des Bietverfahrens.[^37]
+<sup>3</sup> Die Trassenvergabestelle regelt nach Anhörung des BAV die Einzelheiten des Bietverfahrens.[^48]
 
 ###### Art. 13 Angaben über die Eisenbahnverkehrsunternehmen
 
 Die Namen und Adressen der Eisenbahnverkehrsunternehmen und die in den Dienstfahrplänen enthaltenen Angaben sind öffentlich.
 
-###### Art. 14[^38] Betriebsstörungen
+###### Art. 14[^49] Betriebsstörungen und nicht planbare Bauarbeiten
 
-<sup>1</sup> Die Infrastrukturbetreiberin hat im Falle von Betriebsstörungen ein Weisungsrecht gegenüber den Eisenbahnverkehrsunternehmen. Infrastrukturbetreiberin und Eisenbahnverkehrsunternehmen sind zur Behebung der Störung und zur Aufrechterhaltung des öffentlichen Verkehrs zur gegenseitigen Information und zu gegenseitigen Hilfeleistungen mit Personal und Material verpflichtet. Die Infrastrukturbetreiberin informiert die Trassenvergabestelle über aufgetretene Störungen und deren Behebung.[^39]
+<sup>1</sup> Infrastrukturbetreiberin und Eisenbahnverkehrsunternehmen sind zur Aufrechterhaltung des öffentlichen Verkehrs zur gegenseitigen Information und zu gegenseitigen Hilfeleistungen mit Personal und Material verpflichtet.
 
-<sup>2</sup> Führt die Störung voraussichtlich zu einer mehrtägigen Einschränkung, so legt die Infrastrukturbetreiberin nach Rücksprache mit der Trassenvergabestelle und den betroffenen Eisenbahnverkehrsunternehmen in einem Notfahrplan die Ausweichstrecken, die Trassen und den Ersatzverkehr fest.[^40] Sie publiziert den Notfahrplan in geeigneter Weise.
+<sup>2</sup> Im Falle einer Betriebsstörung hat die Infrastrukturbetreiberin für die Behebung der Störung ein Weisungsrecht gegenüber den Eisenbahnverkehrsunternehmen. Die Infrastrukturbetreiberin informiert die Trassenvergabestelle über aufgetretene Störungen und deren Behebung.
 
-<sup>3</sup> Der Notfahrplan stellt die bestmögliche Auslastung der vorhandenen Kapazität sicher. Im Notfahrplan ausgewiesene Anschlüsse des Personenverkehrs sind zu gewährleisten.
+<sup>3</sup> Führt die Störung voraussichtlich zu einer Kapazitätsbeschränkung von mindestens drei Tagen, so erarbeitet die Trassenvergabestelle zusammen mit den betroffenen Infrastrukturbetreiberinnen und Eisenbahnverkehrsunternehmen ein Verkehrskonzept für den Personen- und Güterverkehr. Dieses berücksichtigt die Transportbedürfnisse der verschiedenen Verkehrsarten und allfällige temporäre Verlagerungen auf die Strasse. Die Trassenvergabestelle legt nach Rücksprache mit den betroffenen Infrastrukturbetreiberinnen und Eisenbahnverkehrsunternehmen in einem Notfahrplan die Ausweichstrecken, die Trassen und den Ersatzverkehr fest und stellt die bestmögliche Auslastung der vorhandenen Kapazität auf dem Schienennetz sicher. Sie teilt die Trassen jedem Eisenbahnverkehrsunternehmen im Güterverkehr nach Massgabe seines Verkehrsanteils auf der von der Kapazitätsbeschränkung betroffenen Strecke und der Ausweichstrecke zu. Sie kann dem Personen- und dem Güterverkehr bereits zugeteilte Trassen entziehen, wenn dies der höchstmöglichen Auslastung der Kapazität dient.
 
-<sup>4</sup> Führt die Störung voraussichtlich zu einer Streckensperrung, die länger als drei Tage dauert, so ermittelt die Trassenvergabestelle den Verkehrsanteil der Eisenbahnverkehrsunternehmen am Güterverkehr auf der von der Sperrung betroffenen Strecke und auf der Ausweichstrecke.[^41] Sie teilt die Trassen auf der Ausweichstrecke jedem Eisenbahnverkehrsunternehmen nach Massgabe seines Verkehrsanteils auf der von der Sperrung betroffenen Strecke und der Ausweichstrecke zu. Sie kann dem Personen- und dem Güterverkehr bereits zugeteilte Trassen entziehen, wenn dies der bestmöglichen Auslastung der Kapazität dient.
+<sup>4</sup> Die Trassenvergabestelle stellt den Eisenbahnverkehrsunternehmen und den Infrastrukturbetreibern den Notfahrplan in geeigneter Weise zur Verfügung. Im Notfahrplan ausgewiesene Anschlüsse des Personenverkehrs sind zu gewährleisten.
 
-<sup>5</sup> Führt die Ausweichstrecke über die Netze mehrerer Infrastrukturbetreiberinnen, so setzen diese einen gemeinsamen Notfallstab ein, der die Aufgaben nach den Absätzen 2 und 3 wahrnimmt. Die Trassenvergabestelle kann im Notfallstab Einsitz nehmen.[^42]
+<sup>5</sup> Sind Kapazitäten aufgrund nicht planbarer Bauarbeiten nicht verfügbar, so informiert die Infrastrukturbetreiberin die betroffenen Eisenbahnverkehrsunternehmen so früh wie möglich darüber.
+
+<sup>6</sup> Der Trassenpreis bei nicht planbaren Bauarbeiten richtet sich nach den effektiv erbrachten Leistungen.
+
+###### Art. 14a[^50] Pilotversuche
+
+Das BAV kann zeitlich befristete Pilotversuche bewilligen, die von den Bestimmungen des 3*a*. und 4. Abschnitts abweichen, wenn diese Pilotversuche der europäischen Harmonisierung und der Erprobung neuer Modelle der Kapazitätsnutzung, der Fahrplanerstellung oder der Trassenzuteilung dienen. Das BAV hört vorgängig die Schweizerische Trassenvergabestelle und die interessierten Kreise an.
 
 # 5. Abschnitt: Netzzugangsvereinbarung
 
-###### Art. 15 Form und Inhalt
+###### Art. 15[^51] Form und Inhalt
 
-<sup>1</sup> Die Netzzugangsvereinbarung (Art. 9*c* Abs. 2 EBG) ist zwischen der Infrastrukturbetreiberin und dem Eisenbahnverkehrsunternehmen abzuschliessen.[^43] Sie ist in einer schweizerischen Amtssprache oder in Englisch schriftlich und im Doppel auszufertigen.
+<sup>1</sup> Die Netzzugangsvereinbarung (Art. 9*c* Abs. 2 EBG) ist zwischen der Infrastrukturbetreiberin und dem Eisenbahnverkehrsunternehmen abzuschliessen.
 
-<sup>2</sup>
+<sup>2</sup> Sie ist in einer schweizerischen Amtssprache oder in Englisch schriftlich auszufertigen.
 
-Sie enthält mindestens:
+<sup>3</sup> Die Infrastrukturbetreiberin muss ein Muster oder einen Verweis auf ein Muster der als Grundlage genutzten Netzzugangsvereinbarung veröffentlichen.
 
-- a. die Vertragsparteien;
-- b. die Zulässigkeit des Beizugs von Subunternehmern oder Partnerunternehmen und die in diesem Falle auszutauschenden Informationen;
-- c.[^44] …
-- d. die Vertragsdauer;
-- e. die Definition der Trassen sowie deren Qualität;
-- f. den Trassenpreis und die zu dessen Berechnung notwendigen Daten;
-- g. die bei Nichteinhaltung der Vereinbarung zu leistenden Zahlungen;
-- h. die Rücktrittsbedingungen für die Eisenbahnverkehrsunternehmen (Kündigungsklausel);
-- i. die vom Personal anzuwendende(n) Amtssprache(n);
-- j.[^45] die Regelung der Rechte und Pflichten bezüglich der Überwachung der Züge durch Zugkontrolleinrichtungen;
-- k.[^46] den Nachweis des Eisenbahnverkehrsunternehmens über eine genügende Haftpflichtversicherung.
+###### Art. 15a[^52] Finanzgarantien für Infrastrukturbetreiberinnen
 
-<sup>3</sup> Besteht bereits eine Vereinbarung und soll ihre Gültigkeit um eine einzelne Trasse ausgedehnt werden, genügt für die Bestätigung nach Absatz 2 Buchstaben e und f eine von der Infrastrukturbetreiberin aufgezeichnete elektronische Übermittlung durch die Eisenbahnverkehrsunternehmen.
+<sup>1</sup> Die Infrastrukturbetreiberin kann von einem Eisenbahnverkehrsunternehmen eine finanzielle Sicherheit für den Trassenpreis verlangen, um sich gegen Zahlungsausfälle abzusichern. Die Sicherheit muss verhältnismässig und diskriminierungsfrei sein.
+
+<sup>2</sup> Die Infrastrukturbetreiberin regelt die Einzelheiten in den grundsätzlichen Bedingungen des Netzzugangs nach Artikel 10 Absatz 1 Buchstabe d.
 
 ###### Art. 16 Ergänzendes Recht
 
@@ -304,15 +317,13 @@ Sieht die Vereinbarung nichts anderes vor, gelten folgende Bestimmungen:
 - a. Die Vereinbarung geht ohne weiteres auf einen allfälligen Rechtsnachfolger über.
 - b. Zeitliche und örtliche Abweichungen von der definierten Trasse sind nur im Falle höherer Gewalt zulässig.
 
-###### Art. 17[^47] Benützung eigener Infrastruktur
-
-Verkehrt ein Unternehmen auf seiner eigenen Infrastruktur, so muss es dem BAV im Voraus Angaben im Sinne von Artikel 15 Absatz 2 Buchstaben e–g und j machen.
+###### Art. 17[^53]
 
 # 6. Abschnitt: Trassenpreise
 
-###### Art. 18[^48] Grundsatz
+###### Art. 18[^54] Grundsatz
 
-<sup>1</sup> Das Entgelt nach Artikel 9*c* EBG (Trassenpreis) setzt sich zusammen aus dem Preis für die Grundleistungen und den Preisen für die Zusatzleistungen.[^49]
+<sup>1</sup> Das Entgelt nach Artikel 9*c* EBG (Trassenpreis) setzt sich zusammen aus dem Preis für die Grundleistungen und den Preisen für die Zusatzleistungen.[^55]
 
 <sup>2</sup>
 
@@ -326,7 +337,7 @@ Der Preis für die Grundleistungen setzt sich zusammen aus:
 
 <sup>4</sup> Weitergehende Differenzierungen und Rabatte als die in den Artikeln 19–22 festgelegten sind nicht zulässig. Vereinbarungen über Vereinfachungen bei der Abrechnung sind zulässig; es muss aber jederzeit nachgewiesen werden können, dass dadurch Dritte nicht benachteiligt werden.
 
-###### Art. 19[^50] Basispreis
+###### Art. 19[^56] Basispreis
 
 <sup>1</sup> Der Basispreis für alle Verkehrsarten deckt die Normgrenzkosten unter Berücksichtigung der unterschiedlichen Infrastrukturkosten im Netz, der Nachfrage sowie der Umweltbelastung der Fahrzeuge.
 
@@ -345,9 +356,9 @@ Der Basispreis Trasse wird durch folgende Preisfaktoren, Zuschläge und Rabatte 
 - b. einen qualitätsbezogenen Preisfaktor pro Trasse;
 - c. einen nachfragebezogenen Haltezuschlag;
 - d. qualitätsbezogene Zuschläge und Rabatte für die Umweltbelastung der Fahrzeuge;
-- e. einen Rabatt für Fahrten auf Strecken mit dem Zugsicherungssystem ETCS;
+- e.[^57] …
 - f. einen Rabatt für Traktionen, die eine bessere Auslastung der Kapazität einer Strecke ermöglichen;
-- g.[^51]
+- g.[^58]
   einen Rabatt von 10 Rappen pro Achse ab der fünften angetriebenen Achse für Trassen von alpenquerenden Güterzügen auf folgenden Strecken:
   - 1. Brig–Iselle,
   - 2. Altdorf–Bellinzona.
@@ -356,7 +367,7 @@ Der Basispreis Trasse wird durch folgende Preisfaktoren, Zuschläge und Rabatte 
 
 <sup>5</sup> Es kann Dritte damit beauftragen, die Berechnung des Verschleisses durch Fahrzeuge zu prüfen.
 
-###### Art. 19a[^52] Preisfaktoren, Zuschläge und Rabatte
+###### Art. 19a[^59] Preisfaktoren, Zuschläge und Rabatte
 
 <sup>1</sup> Der nachfragebezogene Preisfaktor pro Trasse verdoppelt den Basispreis pro Zugskilometer auf hochbelasteten Normalspurstrecken von Montag bis Freitag von 6–9 Uhr und von 16–19 Uhr (Hauptverkehrszeit). Als hochbelastet gilt eine Strecke, die in der Hauptverkehrszeit mindestens von sechs Zügen pro Hauptgleiskilometer und Stunde befahren wird. Das BAV publiziert eine Liste dieser Strecken.
 
@@ -365,15 +376,15 @@ Der Basispreis Trasse wird durch folgende Preisfaktoren, Zuschläge und Rabatte 
 Der qualitätsbezogene Preisfaktor pro Trasse multipliziert den Basispreis mit:
 
 - a. 1,25 für Trassen des konzessionierten Personenfernverkehrs (Kategorie A);
-- b. 1 für Trassen des übrigen konzessionierten Personenverkehrs (Kategorie B);
-- c.[^53] 0,4 für Trassen des nicht konzessionierten Personenverkehrs, Leerfahrten des Personenverkehrs sowie Trassen des Güterverkehrs (Kategorie C);
-- d.[^54]
-  0,3 für Trassen (Kategorie D):[^55]
+- b.[^60] 1 für Trassen des übrigen konzessionierten Personenverkehrs oder des grenzüberschreitenden Personenverkehrs aufgrund eines Staatsvertrages (Kategorie B);
+- c.[^61] 0,4 für Trassen des nicht konzessionierten Personenverkehrs, Leerfahrten des Personenverkehrs sowie Trassen des Güterverkehrs (Kategorie C);
+- d.[^62]
+  0,3 für Trassen (Kategorie D):[^63]
   - 1. von Lokzügen,
   - 2. mit einer gesamten Fahrzeit von mindestens 15 Minuten längerer Dauer als bei der schnellstmöglichen Trasse gleicher Höchstgeschwindigkeit,
   - 3. von Traktor- und Nahgüterzügen im Einzelwagenladungsverkehr.
 
-<sup>3</sup> …[^56]
+<sup>3</sup> …[^64]
 
 <sup>4</sup> Der nachfragebezogene Haltezuschlag beträgt 2 Franken pro Halt auf Strecken mit Mischverkehr von Regionalverkehr und mindestens zwölf Zügen des Personenfernverkehrs oder des überregionalen Güterverkehrs pro Tag. Das BAV publiziert eine Liste dieser Strecken.
 
@@ -382,31 +393,31 @@ Der qualitätsbezogene Preisfaktor pro Trasse multipliziert den Basispreis mit:
 Die qualitätsbezogenen Zuschläge und Rabatte für die Umweltbelastung der Fahrzeuge sind:
 
 - a. ein Zuschlag von 0,3 Rappen pro Bruttotonnenkilometer für Züge mit thermischer Traktion auf elektrifizierten Strecken, ausgenommen Versuchsfahrten, Fahrten mit historischen Fahrzeugen und Dienstzüge von Infrastrukturbetreiberinnen;
-- b.[^57]
+- b.[^65]
   für Gefahrguttransporte ein Zuschlag von:
   - 1. 2 Rappen pro Achskilometer für Fahrzeuge ohne Drehgestelle,
   - 2. 4 Rappen pro Drehgestellkilometer für Fahrzeuge mit Drehgestellen;
-- c.[^58] ein Rabatt für lärmarme Fahrzeuge (Lärmbonus).
+- c.[^66] ein Rabatt für lärmarme Fahrzeuge (Lärmbonus).
 
-<sup>6</sup> Das BAV kann für Fahrten auf Schmalspurstrecken, auf Grenzbetriebsstrecken nach Anhang 2 oder mit historischen Fahrzeugen eine Vereinfachung oder Pauschalierung der Preisfaktoren, Zuschläge und Rabatte vorsehen.[^59]
+<sup>6</sup> Das BAV kann für Fahrten auf Schmalspurstrecken, auf grenznahen Strecken oder mit historischen Fahrzeugen eine Vereinfachung oder Pauschalierung der Preisfaktoren, Zuschläge und Rabatte vorsehen.[^67]
 
-###### Art. 19b[^60] Lärmbonus
+###### Art. 19b[^68] Lärmbonus
 
 <sup>1</sup>
 
-Die Eisenbahnverkehrsunternehmen haben für Fahrten von Fahrzeugen des Güterverkehrs, die über Scheibenbremsen, Trommelbremsen oder Verbundstoff-Bremssohlen verfügen, Anspruch auf einen Lärmbonus von:[^61]
+Die Eisenbahnverkehrsunternehmen haben für Fahrten von Fahrzeugen des Güterverkehrs, die über Scheibenbremsen, Trommelbremsen oder Verbundstoff-Bremssohlen verfügen, Anspruch auf einen Lärmbonus von:[^69]
 
 - a. 1 Rappen pro Achskilometer für Fahrzeuge, deren Raddurchmesser weniger als 50 Zentimeter beträgt;
-- b.[^62] 1,6 Rappen pro Achskilometer für Fahrzeuge, die mit Verbundstoff-Bremssohlen oder Trommelbremsen ausgerüstet sind und deren Raddurchmesser 50 Zentimeter oder mehr beträgt;
+- b.[^70] 1,6 Rappen pro Achskilometer für Fahrzeuge, die mit Verbundstoff-Bremssohlen oder Trommelbremsen ausgerüstet sind und deren Raddurchmesser 50 Zentimeter oder mehr beträgt;
 - c. 3 Rappen pro Achskilometer für Fahrzeuge, die mit Scheibenbremsen ausgerüstet sind und deren Raddurchmesser 50 Zentimeter oder mehr beträgt.
 
-<sup>1bis</sup> Kein Lärmbonus wird gewährt für Züge, in denen mindestens ein Güterwagen, ausgenommen Spezialfahrzeuge mit geringer Laufleistung und historische Fahrzeuge, mit Grauguss-Bremssohlen ausgerüstet ist.[^63]
+<sup>1bis</sup> Kein Lärmbonus wird gewährt für Züge, in denen mindestens ein Güterwagen, ausgenommen Spezialfahrzeuge mit geringer Laufleistung und historische Fahrzeuge, mit Grauguss-Bremssohlen ausgerüstet ist.[^71]
 
 <sup>2</sup> Für Fahrzeuge mit anderen oder kombinierten Bremssystemen legt das BAV im Einzelfall die Kategorie fest. Es berücksichtigt dabei den Zulassungswert und die Betriebswerte.
 
-<sup>3</sup> Das BAV stellt eine Datenbank über die Fahrzeuge bereit, für die ein Lärmbonus geltend gemacht werden kann. Es bezeichnet die Stelle, die diese Datenbank betreibt.[^64]
+<sup>3</sup> Das BAV stellt eine Datenbank über die Fahrzeuge bereit, für die ein Lärmbonus geltend gemacht werden kann. Es bezeichnet die Stelle, die diese Datenbank betreibt.[^72]
 
-<sup>3bis</sup> …[^65]
+<sup>3bis</sup> …[^73]
 
 <sup>4</sup>
 
@@ -414,23 +425,15 @@ Die Eisenbahnverkehrsunternehmen müssen der bezeichneten Stelle jedes Fahrzeug,
 
 - a. zwölfstellige Fahrzeugnummer;
 - b. Name des Fahrzeughalters oder der Fahrzeughalterin;
-- c. Bremssystem und Raddurchmesser.[^66]
+- c. Bremssystem und Raddurchmesser.[^74]
 
 <sup>5</sup> Der Lärmbonus ist von den Infrastrukturbetreiberinnen zu erstatten.
 
-###### Art. 19c[^67] Rabatt für Zugsicherungssystem ETCS[^68]
+###### Art. 19c[^75]
 
-<sup>1</sup> Auf Gesuch hin wird für Fahrten auf Strecken, die auf das Zugssicherungssystem ETCS umgebaut wurden, auf dem Trassenpreis ein Rabatt von 25 000 Franken pro Fahrzeugausrüstung und Jahr gewährt.
+###### Art. 19d[^76] Stornierungsentgelt
 
-<sup>2</sup> Der Rabatt wird bis zum 31. Dezember 2024 für Fahrzeuge gewährt, die vor dem 1. Januar 2013 in Betrieb genommen wurden und die weder die Strecke Mattstetten–Rothrist noch die Lötschberg-Basisstrecke, die Gotthard-Basisstrecke oder die Ceneri-Basisstrecke befahren.
-
-<sup>3</sup> Vom Rabatt ausgeschlossen sind Fahrzeuge, deren ETCS-Ausrüstung vom Bund subventioniert worden ist.
-
-<sup>4</sup> Die Gesuche sind jeweils für ein Kalenderjahr zu stellen und spätestens Ende Juni des Folgejahres beim BAV einzureichen. Wird die Frist zur Einreichung der Gesuche nicht eingehalten, so entfällt der Anspruch auf den Rabatt.[^69]
-
-###### Art. 19d[^70] Stornierungsentgelt
-
-<sup>1</sup> Verzichtet ein Eisenbahnverkehrsunternehmen an einzelnen Tagen auf die Nutzung einer ihm definitiv zugeteilten Trasse oder von Teilen davon, so tritt an die Stelle des Trassenpreises ein Stornierungsentgelt. Dieses deckt insbesondere die verursachten Verwaltungskosten und trägt zur Deckung der Vorhaltekosten bei.[^71]
+<sup>1</sup> Verzichtet ein Eisenbahnverkehrsunternehmen an einzelnen Tagen auf die Nutzung einer ihm definitiv zugeteilten Trasse oder von Teilen davon, so tritt an die Stelle des Trassenpreises ein Stornierungsentgelt. Dieses deckt insbesondere die verursachten Verwaltungskosten und trägt zur Deckung der Vorhaltekosten bei.[^77]
 
 <sup>2</sup>
 
@@ -441,22 +444,22 @@ Das Stornierungsentgelt entspricht dem Basispreis Trasse nach Artikel 19 Absatz 
 - c. 0,7 bei Verzicht zwischen 30 und 5 Tage im Voraus;
 - d. 0,8 bei Verzicht zwischen 4 Tage und 24 Stunden vor der fahrplanmässigen Abfahrtszeit;
 - e. 1 bei Verzicht innert 24 Stunden vor der fahrplanmässigen Abfahrtszeit;
-- f. 2 bei Verzicht nach der fahrplanmässigen Abfahrtszeit.[^72]
+- f. 2 bei Verzicht nach der fahrplanmässigen Abfahrtszeit.[^78]
 
 <sup>3</sup>
 
 Auf überlasteten Strecken (Art. 12*a*) wird das Stornierungsentgelt auch fällig bei Verzicht auf:
 
 - a. eine provisorisch zugeteilte Trasse, wenn die Zuteilung mindestens fünf Arbeitstage zurückliegt;
-- b. eine bestellte Trasse, wenn die Bestellung zu Konflikten unter Nutzerinnen führt und die Trassenvergabestelle die betroffenen Nutzerinnen vor mehr als fünf Arbeitstagen über die Konflikte informiert hat.
+- b.[^79] eine bestellte Trasse, wenn die Bestellung zu Konflikten unter Nutzerinnen führt und die zuständige Trassenvergabestelle die betroffenen Nutzerinnen vor mehr als fünf Arbeitstagen über die Konflikte informiert hat.
 
-###### Art. 19e und 19f[^73]
+###### Art. 19e und 19f[^80]
 
-###### Art. 20[^74] Deckungsbeitrag
+###### Art. 20[^81] Deckungsbeitrag
 
 <sup>1</sup> Der Deckungsbeitrag im nicht konzessionierten Personenverkehr beträgt 0,0027 Franken pro Angebotskilometer, ausgenommen bei Leerfahrten.
 
-<sup>1bis</sup> Für die Berechnung des Deckungsbeitrags im konzessionierten Personenverkehr massgebend sind die Erträge aus dem Verkauf von Fahrausweisen, Reservationen, Zuschlägen und der Beförderung von Reisegepäck.[^75]
+<sup>1bis</sup> Für die Berechnung des Deckungsbeitrags im konzessionierten Personenverkehr massgebend sind die Erträge aus dem Verkauf von Fahrausweisen, Reservationen, Zuschlägen und der Beförderung von Reisegepäck.[^82]
 
 <sup>2</sup>
 
@@ -465,25 +468,27 @@ Der Deckungsbeitrag im konzessionierten Personenverkehr wird von der Konzessions
 - a. für bestellte Verkehre jeweils 18 Monate vor Beginn des Fahrplanjahres nach Anhörung der betroffenen Infrastrukturbetreiberinnen, Eisenbahnverkehrsunternehmen und Besteller;
 - b. für die anderen Verkehre bei der Konzessionserteilung aufgrund des Gesuchs und des Antrages der betroffenen Infrastrukturbetreiberinnen; wird die Konzession für mehr als fünf Jahre erteilt, ist eine periodische Überprüfung und Neufestlegung des Deckungsbeitrages vorzusehen.
 
-<sup>3</sup> Die Infrastrukturbetreiberin publiziert die Deckungsbeiträge im konzessionierten Personenverkehr.[^76]
+<sup>3</sup> Die Infrastrukturbetreiberin publiziert die Deckungsbeiträge im konzessionierten Personenverkehr.[^83]
 
-<sup>4</sup> Im Güterverkehr wird unter Vorbehalt von Absatz 5 kein Deckungsbeitrag erhoben.[^77]
+<sup>4</sup> Im Güterverkehr wird unter Vorbehalt von Absatz 5 kein Deckungsbeitrag erhoben.[^84]
 
-<sup>5</sup> Wird der Deckungsbeitrag im Rahmen eines Bietverfahrens nach Artikel 12*c* Absatz 2 Buchstabe c festgelegt, so ist dieser Beitrag geschuldet.[^78]
+<sup>5</sup> Wird der Deckungsbeitrag im Rahmen eines Bietverfahrens nach Artikel 12*c* Absatz 2 Buchstabe c festgelegt, so ist dieser Beitrag geschuldet.[^85]
 
-<sup>6</sup> Für Verkehre mit eidgenössischer Bewilligung gelten die Absätze 1<sup>bis</sup>–3 und 5 sinngemäss.[^79]
+<sup>6</sup> Für Verkehre mit eidgenössischer Bewilligung gelten die Absätze 1<sup>bis</sup>–3 und 5 sinngemäss.[^86]
 
-###### Art. 20a[^80] Strompreis
+###### Art. 20a[^87] Strompreis
 
-<sup>1</sup> Das BAV legt den Strompreis aufgrund der Angaben der Infrastrukturbetreiberinnen so fest, dass insgesamt keine ungedeckten Kosten entstehen. Es berücksichtigt dabei die Ergebnisse der Vorjahre.[^81]
+<sup>1</sup> Das BAV legt den Strompreis aufgrund der Angaben der Infrastrukturbetreiberinnen so fest, dass insgesamt keine ungedeckten Kosten entstehen. Es berücksichtigt dabei die Ergebnisse der Vorjahre.[^88]
 
 <sup>2</sup> Der Strompreis wird in der Hauptverkehrszeit um 20 Prozent erhöht und von <br>22–6 Uhr um 40 Prozent gesenkt.
 
-<sup>3</sup> Die Eisenbahnverkehrsunternehmen messen den Stromverbrauch mit in den Fahrzeugen installierten Messeinrichtungen. Für diese müssen sie über einen Konformitätsnachweis verfügen, der sich auf eine Konformitätsbewertung durch eine benannte Stelle stützt. Messen sie auf den interoperablen Strecken nach Artikel 15*a* Absatz 1 der Eisenbahnverordnung vom 23. November 1983[^82] den Stromverbrauch nicht mit diesen Einrichtungen, so erhebt die Infrastrukturbetreiberin ab dem 1. Januar 2020 einen Zuschlag von 25 Prozent auf dem Pauschalansatz der betreffenden Zugskategorie. Das BAV legt die Pauschalansätze entsprechend den gemessenen Mittelwerten pro Zugskategorie fest.[^83]
+<sup>3</sup> Die Eisenbahnverkehrsunternehmen messen den Stromverbrauch mit in den Fahrzeugen installierten Messeinrichtungen. Für diese müssen sie über einen Konformitätsnachweis verfügen, der sich auf eine Konformitätsbewertung durch eine benannte Stelle stützt. Fehlen die gemessenen Werte des Stromverbrauchs, sind sie fehlerhaft oder werden sie zu spät geliefert, so kann die Infrastrukturbetreiberin Ersatzwerte festlegen und den Stromverbrauch anhand dieser zuschlagfrei verrechnen. Die Ersatzwerte bestimmen sich anhand des vergangenen Verkehrs auf vergleichbaren Strecken mit vergleichbaren Fahrzeugen.[^89]
 
-<sup>4</sup> Bei Fahrten mit historischen Triebfahrzeugen wird kein Zuschlag erhoben.[^84]
+<sup>4</sup> Verzichten die Eisenbahnverkehrsunternehmen auf den interoperablen Strecken nach Artikel 15*a* Absatz 1 Buchstabe a der Eisenbahnverordnung vom 23. November 1983[^90] sowie der nicht interoperablen normalspurigen Strecke Emmenbrücke-Hübeli (Abzw.) – Beinwil am See – Lenzburg auf die Messung des Stromverbrauchs, so erhebt die Infrastrukturbetreiberin ab dem 1. Januar 2020 einen Zuschlag von 25 Prozent auf dem Pauschalansatz der betreffenden Zugskategorie. Das BAV legt die Pauschalansätze entsprechend den gemessenen Medianwerten pro Zugskategorie fest.[^91]
 
-###### Art. 21[^85] Grundleistungen
+<sup>5</sup> Bei Fahrten mit historischen Triebfahrzeugen wird kein Zuschlag erhoben.[^92]
+
+###### Art. 21[^93] Grundleistungen
 
 <sup>1</sup>
 
@@ -497,36 +502,44 @@ Die Grundleistungen umfassen:
 
 <sup>2</sup> Der Preis für die Grundleistungen wird als Anreiz zur Minimierung von Störungen und zur Erhöhung der Leistung des Schienennetzes durch ein Bonus-Malus-System ergänzt. Dieses kann Konventionalstrafen für Störungen des Netzbetriebs, eine Entschädigung für von Störungen betroffene Unternehmen und eine Bonusregelung für Leistungen, die das geplante Leistungsniveau übersteigen, umfassen. Das BAV regelt die Einzelheiten in einer Richtlinie.
 
-###### Art. 22 Zusatzleistungen
+###### Art. 22[^94] Zusatzleistungen
 
 <sup>1</sup>
 
-Die Infrastrukturbetreiberin legt die Preise für folgende Zusatzleistungen, soweit diese mit der vorhandenen Infrastruktur und dem verfügbaren Personal angeboten werden, diskriminierungsfrei fest und publiziert sie:[^86]
+Die Infrastrukturbetreiberin legt die Preise für folgende Zusatzleistungen in Funktion von Nachfrage und Anlagewert standortabhängig und diskriminierungsfrei fest und publiziert sie:
 
-- a.[^87] …
-- b.[^88] Gleisbelegung auf der Strecke bei einer vom Eisenbahnverkehrsunternehmen verlangten, nicht durch den Systemverkehr bedingten Wartezeit;
-- c. Abstellen von Zugskompositionen;
-- d. Rangierfahrstrassen;
-- e.[^89] stationäre Versorgung von Fahrzeugen mit Wasser und mit Strom, sofern dieser nicht nach Verbrauch abgerechnet werden kann;
-- e<sup>bis</sup>.[^90] Entsorgung von Abfällen, Fäkalien und Gebrauchtwasser;
-- f. Benutzung von Verladegleis und Verladeanlagen;
-- g. Rangieren in Rangierbahnhöfen;
-- h. Offenhaltung einer Strecke ausserhalb der üblichen Betriebszeiten;
-- i*.*[^91] Rangierdienstleistungen, soweit sie nicht in Rangierbahnhöfen erbracht werden;
-- j.[^92] zusätzliche Leistungen für die Information der Kundschaft;
-- k.[^93] Arbeitshilfen für Zugbegleiter und -begleiterinnen des Fernverkehrs zur Verbesserung der Betriebsabwicklung, insbesondere Videoüberwachung der Perronkanten;
-- l.[^94] Zusatzaufwand bei Trassenbestellungen, die nach 17 Uhr des Vortages erfolgen (Art. 11 Abs. 3 Bst. a);
-- m.[^95] Zusatzaufwand bei nachträglichen Änderungen an bereits zugeteilten Trassen.
+- a. Benutzung öffentlicher Verladeanlagen (Art. 62 Abs. 1 Bst. f EBG);
+- b. Gleisbelegung auf der Strecke bei einer vom Eisenbahnverkehrsunternehmen verlangten, nicht durch den Systemverkehr bedingten Wartezeit;
+- c. Abstellen von Eisenbahnfahrzeugen.
 
-<sup>2</sup> Die Preise nach Absatz 1 Buchstaben a–c und f sind als Knappheitspreise in Funktion von Nachfrage und Anlagewert standortabhängig zu bilden. Die übrigen Preise sind sinngemäss nach den Grundsätzen von Artikel 19 festzulegen. Zusätzlich können Kapital- und Abschreibungskosten von Anlagen, die hauptsächlich den Zusatzleistungen dienen, anteilsmässig geltend gemacht werden.[^96]
+<sup>2</sup>
 
-<sup>3</sup> Leistungen nach Absatz 1 Buchstabe i können von den Eisenbahnverkehrsunternehmen zu frei aushandelbaren Preisen auch bei anderen Unternehmen als der Infrastrukturbetreiberin zugekauft werden. In diesem Fall gelten sie als Serviceleistungen (Art. 23).[^97]
+Sie legt die Preise für folgende Zusatzleistungen diskriminierungsfrei und gemäss den Grundsätzen nach Artikel 19 fest und publiziert sie:
+
+- a. stationäre Versorgung von Fahrzeugen mit Wasser, Druckluft und Strom;
+- b. Einstellen von Rangierfahrstrassen;
+- c. Rangieren in Rangierbahnhöfen;
+- d. Offenhaltung einer Strecke ausserhalb der üblichen Betriebszeiten;
+- e. Zusatzaufwand bei Trassenbestellungen, die nach 17 Uhr des Vortages erfolgen (Art. 11 Abs. 3 Bst. a);
+- f. Zusatzaufwand bei nachträglichen Änderungen an bereits zugeteilten Trassen;
+- g. Planungs- und Sonderaufgaben im Zusammenhang mit aussergewöhnlichen Sendungen.
+
+<sup>3</sup>
+
+Sie legt die Preise für folgende Zusatzleistungen, soweit diese mit der vorhandenen Infrastruktur und dem verfügbaren Personal angeboten werden können, diskriminierungsfrei so fest, dass die vollen Kosten gedeckt sind und publiziert sie:
+
+- a. Entsorgung von Abfällen, Fäkalien und Gebrauchtwasser;
+- b. Rangierdienstleistungen, soweit sie nicht in Rangierbahnhöfen erbracht werden;
+- c. Leistungen für die Information der Kundschaft;
+- d. Arbeitshilfen für Zugbegleiter und -begleiterinnen des Fernverkehrs zur Verbesserung der Betriebsabwicklung, insbesondere Videoüberwachung der Perronkanten.
+
+<sup>4</sup> Rangierdienstleistungen nach Absatz 3 Buchstabe b können von anderen Unternehmen als der Infrastrukturbetreiberin als Serviceleistungen angeboten werden.
 
 ###### Art. 23 Serviceleistungen
 
 Die Serviceleistungen können von den Eisenbahnverkehrsunternehmen zu frei aushandelbaren Preisen auch bei anderen Unternehmen als der Infrastrukturbetreiberin zugekauft werden. Sie gehören nicht zum Netzzugang und umfassen insbesondere:
 
-- a.[^98] …
+- a.[^95] …
 - b. Distributionsleistungen;
 - c. Reisegepäck-handling;
 - d. Störungsintervention bei nicht betriebsbehindernden Mängeln, Kleinunterhalt, Grossunterhalt, Reinigung der Fahrzeuge;
@@ -534,51 +547,51 @@ Die Serviceleistungen können von den Eisenbahnverkehrsunternehmen zu frei ausha
 
 # 7. Abschnitt: Überwachung des Netzzuganges
 
-###### Art. 24[^99] Kontrollrecht der Infrastrukturbetreiberin
+###### Art. 24[^96] Kontrollrecht der Infrastrukturbetreiberin
 
-<sup>1</sup> Die Infrastrukturbetreiberin kann kontrollieren, ob die Eisenbahnverkehrsunternehmen die Vorschriften einhalten. Die Kontrollen dürfen, ausser bei objektiv erhärtetem Verdacht, den Betrieb nicht behindern.[^100]
+<sup>1</sup> Die Infrastrukturbetreiberin kann kontrollieren, ob die Eisenbahnverkehrsunternehmen die Vorschriften einhalten. Die Kontrollen dürfen, ausser bei objektiv erhärtetem Verdacht, den Betrieb nicht behindern.[^97]
 
 <sup>2</sup> Die Infrastrukturbetreiberinnen teilen dem BAV im Rahmen dieser Kontrollen festgestellte Unregelmässigkeiten mit.
 
 <sup>3</sup> Bei offensichtlicher Gefährdung von Passagieren, Dritten, Anlagen oder anderen Zügen kann die Infrastrukturbetreiberin die Weiterfahrt eines Zuges verbieten. Sie informiert das BAV innert drei Arbeitstagen darüber.
 
-###### Art. 25[^101] RailCom
+###### Art. 25[^98] RailCom
 
 <sup>1</sup> Die Kommission für den Eisenbahnverkehr (RailCom) eröffnet ihren Entscheid den Parteien innert zwei Monaten nach Abschluss der Instruktion.
 
-<sup>2</sup> Hat sie grundsätzliche Fragen zu beurteilen, die das Kartellgesetz vom 6. Oktober 1995[^102] berühren, so lädt sie die Wettbewerbskommission zur Stellungnahme ein. Sie führt deren Stellungnahme in ihrem Entscheid an.
+<sup>2</sup> Hat sie grundsätzliche Fragen zu beurteilen, die das Kartellgesetz vom 6. Oktober 1995[^99] berühren, so lädt sie die Wettbewerbskommission zur Stellungnahme ein. Sie führt deren Stellungnahme in ihrem Entscheid an.
 
-<sup>3</sup> Sie nimmt die Aufgaben nach Artikel 20 der Verordnung (EU) Nr. 913/2010[^103] wahr. Sie tauscht die erforderlichen Informationen und Daten mit den anderen zuständigen Regulierungsstellen aus.
+<sup>3</sup> Sie nimmt die Aufgaben nach Artikel 20 der Verordnung (EU) Nr. 913/2010[^100] wahr. Sie tauscht die erforderlichen Informationen und Daten mit den anderen zuständigen Regulierungsstellen aus.
 
 ###### Art. 26 Einsicht in die Vereinbarungen
 
-<sup>1</sup> …[^104]
+<sup>1</sup> …[^101]
 
 <sup>2</sup> Wer ein schutzwürdiges Interesse nachweist, insbesondere selbst eine Strecke befährt oder zu befahren plant, kann die Bekanntgabe der Trassenpreise verlangen. Ist ein Einsichtsrecht streitig, entscheidet die Schiedskommission.
 
-# 8. Abschnitt: Entzug der Netzzugangsbewilligung[^105]
+# 8. Abschnitt: Entzug der Netzzugangsbewilligung[^102]
 
 ###### Art. 27
 
-<sup>1</sup> Das BAV entzieht die Netzzugangsbewilligung, wenn die Bewilligungsinhaberin die Voraussetzungen nicht mehr erfüllt.[^106]
+<sup>1</sup> Das BAV entzieht die Netzzugangsbewilligung, wenn die Bewilligungsinhaberin die Voraussetzungen nicht mehr erfüllt.[^103]
 
 <sup>2</sup> Erfüllt die Inhaberin einer ausländischen Bewilligung die Anforderungen der Artikel 4–8 nicht mehr, verbietet ihr das BAV den Netzzugang. Das BAV teilt dies der Stelle mit, welche die Bewilligung ausgestellt hat.
 
-<sup>3</sup> Der Entzug einer ausländischen Bewilligung, die in der Schweiz anerkannt wird, gilt auch für die Schweiz.[^107]
+<sup>3</sup> Der Entzug einer ausländischen Bewilligung, die in der Schweiz anerkannt wird, gilt auch für die Schweiz.[^104]
 
 # 9. Abschnitt: Schlussbestimmungen
 
 ###### Art. 28 Änderung bisherigen Rechts
 
-…[^108]
+…[^105]
 
 ###### Art. 29 Übergangsbestimmungen
 
-<sup>1</sup> Für den aufgrund der Abgeltungsverordnung vom 18. Dezember 1995[^109] bestellten Verkehr bleiben die beim Inkrafttreten dieser Verordnung gültigen Trassenpreise und die Entschädigungen für die bisherigen Gemeinschaftsbahnhöfe und ‑strecken bis zum Fahrplanwechsel 1999 in Kraft. Die Frist nach Artikel 20 Absatz 1 Buchstabe a gilt erstmals für das Fahrplanjahr 2001/2002.
+<sup>1</sup> Für den aufgrund der Abgeltungsverordnung vom 18. Dezember 1995[^106] bestellten Verkehr bleiben die beim Inkrafttreten dieser Verordnung gültigen Trassenpreise und die Entschädigungen für die bisherigen Gemeinschaftsbahnhöfe und ‑strecken bis zum Fahrplanwechsel 1999 in Kraft. Die Frist nach Artikel 20 Absatz 1 Buchstabe a gilt erstmals für das Fahrplanjahr 2001/2002.
 
 <sup>2</sup> Für Transportunternehmen, die vor Inkrafttreten dieser Verordnung ihre Fahrzeuge auf fremden Strecken einsetzten, wird das Gesuch um Erteilung einer Netzzugangsbewilligung als Gesuch um Erneuerung dieser Bewilligung behandelt. Für notwendige Anpassungen, welche sich aus dem neuen Recht ergeben, gewährt das BAV den Unternehmen eine Frist von 6–24 Monaten. Während dieser Frist ist noch keine Sicherheitsbescheinigung erforderlich.
 
-###### Art. 29a[^110] Übergangsbestimmungen zur Änderung vom 29. Mai 2013
+###### Art. 29a[^107] Übergangsbestimmungen zur Änderung vom 29. Mai 2013
 
 <sup>1</sup> Nach bisherigem Recht erteilte Netzzugangsbewilligungen bleiben bis zu ihrem Ablauf gültig.
 
@@ -617,110 +630,107 @@ Anhang 2
 [^1]: SR 742.101
 [^2]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
 [^3]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^4]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^5]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^6]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^7]: Ursprünglich: Art. 5a.
-[^8]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^9]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^10]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^11]: Aufgehoben durch Ziff. I der V vom 5. Sept 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3277).
-[^12]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^13]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^14]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
-[^15]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^16]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^17]: Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates vom 21. November 2012 zur Schaffung eines einheitlichen europäischen Eisenbahnraums, zuletzt geändert durch Delegierter Beschluss (EU) 2017/2075 der Kommission vom 4. September 2017 zur Ersetzung des Anhangs VII der Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates zur Schaffung eines einheitlichen europäischen Eisenbahnraums, ABl. L 295 vom 14.11.2017, S. 69.
-[^18]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^19]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^20]: Eingefügt durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^21]: Eingefügt durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^22]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 2479).
-[^23]: Ausdruck gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^24]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^25]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^26]: Ausdruck gemäss Ziff. I 4 Abs. 1 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^27]: Verordnung (EU) Nr. 913/2010 des Europäischen Parlaments und des Rates vom 22. September 2010 zur Schaffung eines europäischen Schienennetzes für einen wettbewerbsfähigen Güterverkehr, ABl. L 276 vom 20.10.2010, S. 22.
-[^28]: SR 745.1
-[^29]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 2479).
-[^30]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 1915).
-[^31]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^32]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
-[^33]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
-[^34]: Eingefügt durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2479). Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^35]: Durchführungsverordnung (EU) 2016/545 der Kommission vom 7. April 2016 über Verfahren und Kriterien in Bezug auf Rahmenverträge für die Zuweisung von Fahrwegkapazität, Fassung gemäss ABl. L 94 vom 8.4.2016, S. 1.
-[^36]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^37]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^38]: Fassung gemäss Ziff. I der V vom 13. Aug. 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2603).
-[^39]: Dritter Satz eingefügt durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^40]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^41]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^42]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^43]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^44]: Aufgehoben durch Ziff. I der V vom 16. Juni 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 2479).
-[^45]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
-[^46]: Eingefügt durch Ziff. III der V vom 10. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 181).
-[^47]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^48]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^49]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^50]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^51]: Eingefügt durch Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2017 (AS 2016 157, 2019 4225).
-[^52]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^53]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^54]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^55]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^56]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2021 (AS 2019 4225).
-[^57]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^58]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^59]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^60]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
+[^4]: SR 745.16
+[^5]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^6]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^7]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^8]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^9]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^10]: Eingefügt durch Ziff. I der V vom 5. Sept 2018 (AS 2018 3277). Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^11]: Ursprünglich: Art. 5a. Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^12]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^13]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
+[^14]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^15]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^16]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^17]: Aufgehoben durch Ziff. I der V vom 5. Sept 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3277).
+[^18]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^19]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^20]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
+[^21]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^22]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^23]: Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates vom 21. November 2012 zur Schaffung eines einheitlichen europäischen Eisenbahnraums, zuletzt geändert durch Delegierter Beschluss (EU) 2017/2075 der Kommission vom 4. September 2017 zur Ersetzung des Anhangs VII der Richtlinie 2012/34/EU des Europäischen Parlaments und des Rates zur Schaffung eines einheitlichen europäischen Eisenbahnraums, ABl. L 295 vom 14.11.2017, S. 69.
+[^24]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^25]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^26]: Eingefügt durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^27]: Eingefügt durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^28]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 2479).
+[^29]: Ausdruck gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^30]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^31]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^32]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
+[^33]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^34]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^35]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^36]: Ausdruck gemäss Ziff. I 4 Abs. 1 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^37]: Verordnung (EU) Nr. 913/2010 des Europäischen Parlaments und des Rates vom 22. September 2010 zur Schaffung eines europäischen Schienennetzes für einen wettbewerbsfähigen Güterverkehr, ABl. L 276 vom 20.10.2010, S. 22.
+[^38]: SR 745.1
+[^39]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 2479).
+[^40]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 1915).
+[^41]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^42]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^43]: Eingefügt durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2479). Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^44]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^45]: Durchführungsverordnung (EU) 2016/545 der Kommission vom 7. April 2016 über Verfahren und Kriterien in Bezug auf Rahmenverträge für die Zuweisung von Fahrwegkapazität, Fassung gemäss ABl. L 94 vom 8.4.2016, S. 1.
+[^46]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
+[^47]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^48]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^49]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^50]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^51]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^52]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^53]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^54]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
+[^55]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
+[^56]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
+[^57]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^58]: Eingefügt durch Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2017 (AS 2016 157, 2019 4225).
+[^59]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
+[^60]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
 [^61]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^62]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^63]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^64]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^65]: Eingefügt durch Ziff. I der V vom 13. Aug. 2014 (AS 2014 2603). Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2021 (AS 2019 4225).
-[^66]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^67]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^68]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^69]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^70]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
-[^71]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^72]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^73]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 4163). Aufgehoben durch Ziff. I der V vom 5. Sept 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3277).
-[^74]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5813).
-[^75]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^76]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^77]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
-[^78]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^79]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^80]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5813). Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^81]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^82]: SR 742.141.1
-[^83]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^84]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
-[^85]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^86]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^87]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 1915).
-[^88]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^89]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^90]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
-[^91]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 2479).
-[^92]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^93]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
-[^94]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^95]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
-[^96]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5813).
-[^97]: Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 2479).
-[^98]: Aufgehoben durch Ziff. I der V vom 16. Juni 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 2479).
-[^99]: Fassung gemäss Ziff. I 4 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-[^100]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
-[^101]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^102]: SR 251
-[^103]: Verordnung (EU) Nr. 913/2010 des Europäischen Parlaments und des Rates vom 22. September 2010 zur Schaffung eines europäischen Schienennetzes für einen wettbewerbsfähigen Güterverkehr, Fassung gemäss ABl. L 276 vom 20.10.2010, S. 22.
-[^104]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
-[^105]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^106]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^107]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^108]: Die Änderungen können unter AS 1999 1070 konsultiert werden.
-[^109]: [AS 1996 443 2747, 1999 1070 Art. 28 Ziff. 1. AS 2009 5981 Art. 26 Bst. a]. Siehe heute die V vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (SR 742.120).
-[^110]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^62]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
+[^63]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^64]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2021 (AS 2019 4225).
+[^65]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^66]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
+[^67]: Eingefügt durch Ziff. I der V vom 24. Juni 2015 (AS 2015 2475). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^68]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
+[^69]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^70]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^71]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^72]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^73]: Eingefügt durch Ziff. I der V vom 13. Aug. 2014 (AS 2014 2603). Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2021 (AS 2019 4225).
+[^74]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^75]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
+[^76]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2017 (AS 2015 2475).
+[^77]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^78]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^79]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^80]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 4163). Aufgehoben durch Ziff. I der V vom 5. Sept 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3277).
+[^81]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5813).
+[^82]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^83]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4225).
+[^84]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4331).
+[^85]: Eingefügt durch Ziff. I der V vom 31. Aug. 2011 (AS 2011 4331). Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^86]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^87]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5813). Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
+[^88]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
+[^89]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^90]: SR 742.141.1
+[^91]: Eingefügt durch Ziff. I der V vom 5. Sept 2018 (AS 2018 3277). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^92]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^93]: Fassung gemäss Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4331).
+[^94]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^95]: Aufgehoben durch Ziff. I der V vom 16. Juni 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 2479).
+[^96]: Fassung gemäss Ziff. I 4 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+[^97]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
+[^98]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^99]: SR 251
+[^100]: Verordnung (EU) Nr. 913/2010 des Europäischen Parlaments und des Rates vom 22. September 2010 zur Schaffung eines europäischen Schienennetzes für einen wettbewerbsfähigen Güterverkehr, Fassung gemäss ABl. L 276 vom 20.10.2010, S. 22.
+[^101]: Aufgehoben durch Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
+[^102]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^103]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^104]: Fassung gemäss Ziff. I 4 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^105]: Die Änderungen können unter AS 1999 1070 konsultiert werden.
+[^106]: [AS 1996 443 2747, 1999 1070 Art. 28 Ziff. 1. AS 2009 5981 Art. 26 Bst. a]. Siehe heute die V vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (SR 742.120).
+[^107]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1651).
