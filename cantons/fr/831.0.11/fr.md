@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.11"
 title: "Ausführungsreglement zum Sozialhilfegesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.11/versions/6622/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.11/versions/8125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5404"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur l'aide sociale
 
 (RELASoc)
 
-du 30.11.1999 (version entrée en vigueur le 01.01.2021)
+du 30.11.1999 (version entrée en vigueur le 01.02.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -168,7 +168,7 @@ Arrête:
 
 <sup>3</sup> La transmission de données en vue de la production du rapport se fait en concertation avec le Service de l'informatique et des télécommunications par des moyens organisationnels et techniques adéquats pour assurer la sécurité des données (disponibilité, intégrité et confidentialité). Le traitement et la conservation des données se font dans un espace de stockage dont les accès sont protégés et peuvent être audités.
 
-<sup>4</sup> Le Service de la statistique nomme ses collaborateurs et collaboratrices habilités à traiter les données. Ces derniers sont soumis au secret fiscal pour les données fiscales proprement dites.
+<sup>4</sup> Le Service de la statistique et de la donnée nomme ses collaborateurs et collaboratrices habilités à traiter les données. Ces derniers sont soumis au secret fiscal pour les données fiscales proprement dites.
 
 <sup>5</sup> L'utilisation des données porte sur l'élaboration du rapport.
 
@@ -315,6 +315,7 @@ BL/AGS 1999 f 523 / d 534
 | 03.11.2020 | Art. A1-3 | introduit | 01.01.2021 | 2020_144 |
 | 03.11.2020 | Art. A1-4 | introduit | 01.01.2021 | 2020_144 |
 | 03.11.2020 | Art. A1-5 | introduit | 01.01.2021 | 2020_144 |
+| 07.01.2025 | Art. 21a al. 4 | modifié | 01.02.2025 | 2025_003 |
 
 # Tableau des modifications – Par article
 
@@ -334,6 +335,7 @@ BL/AGS 1999 f 523 / d 534
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 19 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21a | introduit | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. 21a al. 4 | modifié | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Section A1 | introduit | 03.11.2020 | 01.01.2021 | 2020_144 |
 | Art. A1-1 | introduit | 03.11.2020 | 01.01.2021 | 2020_144 |
 | Art. A1-2 | introduit | 03.11.2020 | 01.01.2021 | 2020_144 |
