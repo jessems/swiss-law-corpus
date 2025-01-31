@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2025-01-22"
-source: "https://www.lexfind.ch/tolv/250272/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 janvier 2025
+Dernières modifications au 1er février 2025
 
 Règlement sur les commissions
 officielles
@@ -38,17 +38,17 @@ a) la commission électorale centrale;
 b) la commission d’examen des traducteurs-jurés;
 c) la commission consultative en matière de protection des données, de transparence et d'archives
 publiques.(53)
-Art. 2(44) Département des finances, des ressources humaines et des affaires extérieures(70)
+Art. 2(44) Département des finances, des ressources humaines et des affaires extérieures (70)
 Dépendent du département des finances, des ressources humaines et des affaires extérieures :(70)
-a) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs;(73)
+a) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs; (73)
 b) la commission consultative en matière d'impôt à la source;(73)
 c) le conseil de la statistique cantonale;(73)
-d) la commission consultative de l'égalité entre femmes et hommes;(73)
+d) la commission consultative de l'égalité entre femmes et hommes; (73)
 e) la commission consultative sur les violences domestiques;(73)
 f) la commission consultative sur les thématiques liées à l'orientation sexuelle, l'identité de genre, l'expression
 de genre et les caractéristiques sexuelles;(73)
 g) la commission consultative de la solidarité internationale;(73)
-h) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire.(73)
+h) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (73)
 Art. 3(44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école et de la formation;(71)
@@ -64,8 +64,8 @@ j) la commission de formation professionnelle nature et environnement;
 k) la commission de formation professionnelle santé et social;
 l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
-n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité;(59)
-o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée.(60)
+n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
+o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
 Art. 4(70) Département des institutions et du numérique
 Dépendent du département des institutions et du numérique :
 Source SILGENEVE PUBLIC, 1
@@ -126,16 +126,17 @@ bb) la commission de dégustation chargée de procéder à la contre-expertise;
 cc) la commission technique des arbres;
 dd) la commission consultative de la diversité biologique;
 ee) la commission consultative instituée par l’article 37 de la loi sur la faune;
-ff) la commission consultative instituée par le règlement sur la passation des marchés publics;(70)
-gg) la commission d’attribution de subventions en faveur du développement d'un plan hydrogène cantonal;(76)
-hh) la commission consultative sur les réseaux thermiques structurants;(77)
-ii) la commission consultative de prévention des accidents.(78)
-Art. 6(70)
-
-Département de la santé et des mobilités
+ff) la commission consultative instituée par le règlement sur la passation des marchés publics; (70)
+gg) la commission d’attribution de subventions en faveur du développement d'un plan hydrogène cantonal; (76)
+hh) la commission consultative sur les réseaux thermiques structurants; (77)
+ii) la commission consultative de prévention des accidents;(78)
+jj) le conseil stratégique de la géoinformation institué par l'article 33 de la loi sur la géoinformation, du 21 juin
+2024.(79)
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+
+Art. 6(70) Département de la santé et des mobilités
 Dépendent du département de la santé et des mobilités :
 a) la commission consultative en matière de planification hospitalière;
 b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
@@ -193,44 +194,33 @@ Nomination des membres des commissions
 
 Art. 9
 Procédure en général
-1
-L’autorité à laquelle la commission est rattachée (ci-après : l’autorité compétente) veille au respect des articles
+1 L’autorité à laquelle la commission est rattachée (ci-après : l’autorité compétente) veille au respect des articles
 5 à 8 de la loi.
-2
-Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les
+2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les
 informations requises par la loi. Un curriculum vitae doit permettre à l’autorité d’apprécier les compétences de
-la personne candidate. Sauf si elle est membre du personnel de l’administration cantonale, la personne
-candidate adresse également un extrait de casier judiciaire à l’autorité compétente.(70)
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-3
-
-Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
+la personne candidate. Sauf si elle est membre du personnel de l’administration cantonale, la personne
+candidate adresse également un extrait de casier judiciaire à l’autorité compétente. (70)
+3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
 défaut, la candidature est radiée.
-4
-Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
+4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
 issues des milieux professionnels ou associatifs, l’entité concernée propose son ou ses représentants au sein
 de la commission.
-5
-Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
+5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
 l’expérience et les compétences déterminent le choix de l’autorité compétente.
 Art. 10
 Procédure lors du choix de membres par le Grand Conseil
-1
-Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes
+1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes
 par le Grand Conseil.
-2
-Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil
+2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil
 d’Etat.
 Art. 11
 Compétences du Conseil d’Etat
-1
-Les membres des commissions officielles sont nommés, par voie d’arrêté, par le Conseil d’Etat.
-2
-Sauf disposition légale ou réglementaire contraire, le Conseil d’Etat nomme le président.
-3
-Cas échéant, le Conseil d’Etat constate la disparition de l’une des conditions de nomination, conformément à
+1 Les membres des commissions officielles sont nommés, par voie d’arrêté, par le Conseil d’Etat.
+2 Sauf disposition légale ou réglementaire contraire, le Conseil d’Etat nomme le président.
+3 Cas échéant, le Conseil d’Etat constate la disparition de l’une des conditions de nomination, conformément à
 l’article 7, alinéa 2, de la loi.
 
 Chapitre III
@@ -239,11 +229,9 @@ Organisation et fonctionnement
 
 Art. 12
 Rattachement
-1
-Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un
+1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un
 département ou à la chancellerie d’Etat.
-2
-Le rattachement de la commission doit apparaître dans la correspondance.
+2 Le rattachement de la commission doit apparaître dans la correspondance.
 Art. 12A(23) Levée du secret de fonction
 Le conseiller d'Etat chargé du département auquel la commission est rattachée est habilité à lever le secret de
 fonction des commissaires, ainsi que des personnes visées à l'article 11, alinéa 6, de la loi.
@@ -270,45 +258,35 @@ La commission peut désigner des rapporteurs pour l'instruction de questions par
 experts lorsque c’est nécessaire.
 Art. 18
 Dates des séances et convocation
-1
-Les dates des séances sont en règle générale fixées avant la fin de l’année pour l’ensemble de l’année
+1 Les dates des séances sont en règle générale fixées avant la fin de l’année pour l’ensemble de l’année
 suivante.
-2
-Sauf circonstances exceptionnelles, la convocation est envoyée au plus tard 10 jours avant la date qui a été
+2 Sauf circonstances exceptionnelles, la convocation est envoyée au plus tard 10 jours avant la date qui a été
 fixée.
-3
-La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
-pièces nécessaires.
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
+
+pièces nécessaires.
 Art. 18A(52) Recours à la vidéoconférence
-1
-Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
+1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
 consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
-2
-Le président apprécie l’existence de justes motifs.
+2 Le président apprécie l’existence de justes motifs.
 Art. 19
 Suppléance
-1
-En cas d’absence prévue d’un titulaire, lorsque la loi ou le règlement prévoit la désignation de membres
+1 En cas d’absence prévue d’un titulaire, lorsque la loi ou le règlement prévoit la désignation de membres
 suppléants, la présidence détermine quel membre suppléant doit être convoqué.
-2
-Sous réserve de la séance constitutive de la commission, un membre suppléant ne peut siéger qu’en cas
+2 Sous réserve de la séance constitutive de la commission, un membre suppléant ne peut siéger qu’en cas
 d’absence d’un membre titulaire.(75)
-3
-La limitation fixée à l'alinéa 2 ne vaut pas pour :
+3 La limitation fixée à l'alinéa 2 ne vaut pas pour :
 a) les sous-commissions lors d’examens oraux;
 b) la commission électorale centrale.(75)
 Art. 20
 Ordre du jour
-1
-Un ordre du jour est établi par la présidence, qui le fait parvenir aux membres en même temps que la
+1 Un ordre du jour est établi par la présidence, qui le fait parvenir aux membres en même temps que la
 convocation.
-2
-A la demande de la moitié des membres présents, un ou plusieurs objets sont ajoutés à l’ordre du jour.
-3
-L’ordre du jour mentionne les points à traiter et l’ordre selon lequel ils seront abordés.
+2 A la demande de la moitié des membres présents, un ou plusieurs objets sont ajoutés à l’ordre du jour.
+3 L’ordre du jour mentionne les points à traiter et l’ordre selon lequel ils seront abordés.
 Art. 21
 Quorum
 Sauf disposition légale ou réglementaire contraire, une séance de commission ne peut être valablement tenue
@@ -316,11 +294,9 @@ que si la moitié des membres sont présents, plus la présidence. Cas échéant
 à fixer ultérieurement dans un délai raisonnable.
 Art. 22
 Délibérations et votes
-1
-La présidence détermine l’ordre des interventions. Une fois l’examen d’un point terminé, elle fait la synthèse
+1 La présidence détermine l’ordre des interventions. Une fois l’examen d’un point terminé, elle fait la synthèse
 des débats.
-2
-Sauf dispositions légales ou réglementaires contraires, la commission formule ses avis à la majorité des
+2 Sauf dispositions légales ou réglementaires contraires, la commission formule ses avis à la majorité des
 membres présents, en principe, à main levée. La présidence participe aux votes. Si nécessaire, la présidence
 peut décider de procéder à un vote à bulletin secret. Elle tranche en cas d’égalité.
 Art. 22A(52) Décisions par voie de circulation
@@ -333,10 +309,8 @@ ne requiert pas une discussion dans le cadre d’une séance;
 c) un délai raisonnable est imparti aux membres de la commission pour se déterminer.
 Art. 23
 Procès-verbaux
-1
-Chaque séance fait l’objet d’un procès-verbal qui doit être approuvé lors de la séance suivante au plus tard.
-2
-Le procès-verbal mentionne le lieu, la date et la durée de la séance, les membres présents et excusés et une
+1 Chaque séance fait l’objet d’un procès-verbal qui doit être approuvé lors de la séance suivante au plus tard.
+2 Le procès-verbal mentionne le lieu, la date et la durée de la séance, les membres présents et excusés et une
 synthèse des points abordés à l’ordre du jour ainsi que des décisions prises. Le procès-verbal mentionne le
 nom de son auteur.
 
@@ -346,104 +320,84 @@ Rémunération et remboursement de frais
 
 Art. 24
 Tâches ordinaires
-1
-Les membres des commissions officielles sont rémunérés pour le temps consacré aux séances, selon un tarif
+1 Les membres des commissions officielles sont rémunérés pour le temps consacré aux séances, selon un tarif
 horaire. Le temps de préparation que les commissaires doivent fournir avant et après les séances, y compris
 celui de rapporter sur un dossier, n’est pas rémunéré.
-2
-Les membres sont rémunérés de la façon suivante :
+2 Les membres sont rémunérés de la façon suivante :
 a) pour la présidence, à raison de 85 francs par heure;
 b) pour les membres, à raison de 65 francs par heure.
-3
-En dérogation à l’alinéa 2, la présidence des commissions suivantes est rémunérée à raison de 150 francs
-par heure :
-a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;(36)
-b) chambre des architectes et des ingénieurs;(36)
 Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-c) commission de surveillance des professions de la santé et des droits des patients.(36)
-4
-En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
+3 En dérogation à l’alinéa 2, la présidence des commissions suivantes est rémunérée à raison de 150 francs
+
+par heure :
+a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
+b) chambre des architectes et des ingénieurs;(36)
+c) commission de surveillance des professions de la santé et des droits des patients. (36)
+4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
-5
-En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
+5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
 de la santé et des droits des patients sont rémunérés à raison de 85 francs par heure.(16)
-6
-En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétairejuriste en application de l’article 2, alinéa 2, du règlement d’exécution de la loi d’application de la loi fédérale
+6 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétairejuriste en application de l’article 2, alinéa 2, du règlement d’exécution de la loi d’application de la loi fédérale
 sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que
 rédaction d’un jugement, d’une décision, d’un arrêt ou d’un projet d’arrêté, à raison de 150 francs par heure.(16)
-7
-En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les
+7 En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les
 animaux sont rémunérés de la façon suivante :
 a) un forfait de 120 francs par dossier rapporteur;
 b) un forfait de 20 francs par dossier lecteur.(16)
-8
-En dérogation à l'alinéa 2, la présidence de la commission cantonale d'éthique de la recherche est rémunérée
+8 En dérogation à l'alinéa 2, la présidence de la commission cantonale d'éthique de la recherche est rémunérée
 sur la base d'un mandat.(21)
-9
-En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
+9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
 sont rémunérés à raison de 200 francs par heure.(25)
-10
-En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
-65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent.(37)
-11
-En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
+10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
+65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
+11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
-12
-En dérogation aux alinéas 1 et 2, le membre de la commission pluridisciplinaire de recommandation sur les
+12 En dérogation aux alinéas 1 et 2, le membre de la commission pluridisciplinaire de recommandation sur les
 mesures de pédagogie spécialisée représentant une organisation se vouant statutairement à la défense des
 droits des personnes à besoin éducatif particulier ou handicapées, en application de l'article 22, alinéa 4, lettre
 f, du règlement sur la pédagogie spécialisée, du 23 juin 2021, est rémunéré à raison de 80 francs pour chaque
 heure d'étude de dossiers et de séance.(67)
-13
-En dérogation à l'alinéa 2, les membres de la commission cantonale d'indication sont rémunérés à raison de
+13 En dérogation à l'alinéa 2, les membres de la commission cantonale d'indication sont rémunérés à raison de
 125 francs par heure. La présidence peut être rémunérée sur la base d'un mandat. Si la présidence est confiée
 à une personne membre du personnel de l'administration cantonale, le département compétent indemnise le
 département auquel la personne est rattachée par voie de convention pro rata temporis sur la base de son
 traitement.(72)
-14
-La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
+14 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
 commission au secrétariat général du département auquel la commission est rattachée.(72)
 Art. 25
 Tâches extraordinaires
-1
-La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
+1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
 rédaction ou de recherche dépassant sensiblement le cadre des activités ordinaires, tels qu’un rapport détaillé
 ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la
 base d’un décompte détaillé dûment établi et signé par l’intéressé.
-2
-L’indemnité est calculée au tarif fixé à l’article 24.
-3
-L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
+2 L’indemnité est calculée au tarif fixé à l’article 24.
+3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
 du cadre budgétaire.
-4
-Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 14.(72)
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 14.(72)
 Art. 26
 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont
 rémunérées au tarif fixé à l’article 24.
 Art. 27
 Calcul de la durée
-1
-Les heures de séance et, cas échéant, les tâches extraordinaires, sont arrêtées à l’heure près suivant la règle
+1 Les heures de séance et, cas échéant, les tâches extraordinaires, sont arrêtées à l’heure près suivant la règle
 d’arrondi à l’unité supérieure ou inférieure selon que l’heure commencée dépasse ou non 30 minutes.
-2
-La première heure de séance entamée compte pour une heure entière.
+2 La première heure de séance entamée compte pour une heure entière.
 Art. 28
+
 Remboursement de frais
-1
-Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du
-personnel de l'administration cantonale, du 21 février 2007, s’applique par analogie en ce qui concerne le
-remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
-2
-Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
+
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-3
+1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du
 
-Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à
+personnel de l'administration cantonale, du 21 février 2007, s’applique par analogie en ce qui concerne le
+remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
+2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à
 l’article 24, alinéa 14.(72)
 Art. 29
 Membres de la fonction publique
@@ -466,24 +420,19 @@ Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend p
 de nomination des membres des commissions officielles.
 Art. 32
 Chancellerie d’Etat et départements
-1
-La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
-2
-A cet effet, la chancellerie d’Etat gère une base de données contenant :
+1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
+2 A cet effet, la chancellerie d’Etat gère une base de données contenant :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
 b) les nom, prénom, sexe, date de naissance, qualités et adresse des membres;
 c) la qualité de président, de membre titulaire ou de suppléant de chaque membre;
 d) la base constitutionnelle, légale ou réglementaire, sur laquelle la commission se fonde.
-3
-Les données suivantes sont publiques :
+3 Les données suivantes sont publiques :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
 b) les nom, prénom, sexe, année de naissance, qualités et lieu de domicile des membres;
 c) la qualité de président, de membre titulaire ou de suppléant de chaque membre;
 d) la base constitutionnelle, légale ou réglementaire, sur laquelle la commission se fonde.
-4
-Le département auquel une commission est rattachée met à jour régulièrement les données.
-5
-Conformément à l’article 14, alinéa 2, de la loi, chaque département rend publics, par voie électronique, les
+4 Le département auquel une commission est rattachée met à jour régulièrement les données.
+5 Conformément à l’article 14, alinéa 2, de la loi, chaque département rend publics, par voie électronique, les
 rapports annuels d’activité des commissions qui dépendent de lui, dans les 4 semaines qui suivent leur
 réception.(70)
 
@@ -510,10 +459,6 @@ Intitulé
 A 2 20.01 R sur les commissions
 officielles
 Modifications :
-1. n. : 7/k
-2. n.t. : 3/c
-3. n. : (d. : 24/5 >> 24/6) 24/5;
-a. : 6/k (d. : 6/l-w >> 6/k-v)
 
 Date
 d'adoption
@@ -525,16 +470,13 @@ vigueur
 
 01.06.2010
 
-19.05.2010
-09.06.2010
-24.11.2010
-
-01.06.2010
-09.06.2010
-02.12.2010
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+1. n. : 7/k
+2. n.t. : 3/c
+3. n. : (d. : 24/5 >> 24/6) 24/5;
+a. : 6/k (d. : 6/l-w >> 6/k-v)
 4. n. : 3/y
 5. a. : 4/j, 4/k
 6. n. : 8/t; n.t. : 8/s
@@ -586,10 +528,14 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 43. n. : 3/t
 44. n. : 8A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
 45. n. : (d. : 24/11 >> 24/12) 24/11
-46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
-47. a. : 7/o, 7/p, 7/q (d. : 7/r-z >> 7/o-w)
-48. n.t. : rectification selon 7C/1, B 2 05
-(25/4, 28/3)
+
+19.05.2010
+09.06.2010
+24.11.2010
+
+01.06.2010
+09.06.2010
+02.12.2010
 
 12.01.2011
 06.04.2011
@@ -684,21 +630,19 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 14.03.2018
 25.07.2018
 03.10.2018
-17.10.2018
-28.11.2018
-01.12.2018
 
 01.07.2017
 20.12.2017
 21.03.2018
 01.08.2018
 01.12.2018
-24.10.2018
-05.12.2018
-01.12.2018
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
+47. a. : 7/o, 7/p, 7/q (d. : 7/r-z >> 7/o-w)
+48. n.t. : rectification selon 7C/1, B 2 05
+(25/4, 28/3)
 49. n.t. : 4, 7
 50. n. : 2/g
 51. n. : 4/rr
@@ -736,6 +680,15 @@ n.t. : 25/4, 28/3
 76. n. : 5/gg
 77. n. : 5/hh
 78. n. : 5/ii
+79. n. : 5/jj
+
+17.10.2018
+28.11.2018
+01.12.2018
+
+24.10.2018
+05.12.2018
+01.12.2018
 
 08.05.2019
 21.08.2019
@@ -799,6 +752,7 @@ n.t. : 25/4, 28/3
 06.11.2024
 11.12.2024
 15.01.2025
+15.01.2025
 
 01.01.2024
 29.05.2024
@@ -806,5 +760,6 @@ n.t. : 25/4, 28/3
 13.11.2024
 01.01.2025
 22.01.2025
+01.02.2025
 
 Source SILGENEVE PUBLIC, 9
