@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2024-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20241018/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20241018-it-xml.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20250201/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20250201-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa ad un regime comune di transito[^1]
 
 Conclusa il 20 maggio 1987<br>Approvata dall’Assemblea federale l’8 ottobre 1987[^2]<br>Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987<br>Entrata in vigore il 1° gennaio 1988
 
-(Stato 18 ottobre 2024)
+(Stato 1° febbraio 2025)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -5203,95 +5203,27 @@ Allegato C1 dell’appendice III
 
 ## I. Impegno del fideiussore
 
-1. Il(la) sottoscritto(a)<sup>1</sup>
+1. Il(la) sottoscritto(a) (1)
 
-residente a<sup>2</sup>
+residente a (2)
 
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
 a concorrenza di un importo massimo di
 
-nei confronti dell’Unione europea costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica Ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica Ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica Francese, dall’Irlanda, dalla Repubblica Italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica Portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica Slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia nonché nei confronti della Repubblica d’Islanda, della Repubblica della Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, dell’Ucraina, del Regno Unito di Gran Bretagna e Irlanda del Nord<sup>3</sup> <sup>4</sup>, del Principato di Andorra e della Repubblica di San Marino<sup>5</sup>, per tutte le somme di cui il soggetto che costituisce la presente garanzia<sup>6</sup>:
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia) nonché nei confronti della Georgia, della Repubblica d’Islanda, della Repubblica della Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, dell’Ucraina, del Regno Unito di Gran Bretagna e Irlanda del Nord (3) (4), del Principato di Andorra e della Repubblica di San Marino (5), per tutte le somme di cui il soggetto che costituisce la presente garanzia (6):
 
-è o diventi debitore nei confronti di detti Paesi a titolo di dazi<sup>7</sup> e altri diritti e tributi dovuti<sup>7</sup>, con riguardo alle merci descritte di seguito oggetto dell’operazione doganale<sup>8</sup> seguente:
+è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti (7), con riguardo alle merci descritte di seguito oggetto della seguente operazione doganale (8):
 
 Descrizione delle merci:
 
 2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti degli Stati di cui al paragrafo 1, il pagamento delle somme richieste senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il regime speciale diverso dal regime di uso finale è stato appurato, che la vigilanza doganale sulle merci in regime di uso finale o la custodia temporanea si sono concluse correttamente o, nel caso delle operazioni diverse dai regimi speciali e dalla custodia temporanea, che la situazione delle merci è stata regolarizzata.
 
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario e finanziario nazionale.
 
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione doganale coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
 
-4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio<sup>9</sup> in ciascuno degli altri Stati di cui al punto 1, presso:
-
-| Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
-|---|---|
-
-Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei) debitamente comunicate.
-
-Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha eletto domicilio.
-
-Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
-
-(Fatto) a il
-
-(Firma)<sup>10</sup>
-
-## II. Accettazione dell’ufficio di garanzia
-
-Ufficio di garanzia di
-
-Impegno del fideiussore accettato il .................. a copertura dell’operazione doganale che ha dato luogo alla dichiarazione doganale/dichiarazione di custodia temporanea n. .................................... del ...........................<sup>11</sup>
-
-(Timbro e firma)
-
-- 1 Cognome e nome, o ragione sociale.
-- 2 Indirizzo completo.
-- 3 Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata Parte dell’Unione europea ai fini della presente garanzia. Pertanto, un fideiussore stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
-- 4 Cancellare il nome dello Stato (i nomi degli Stati) sul cui territorio la garanzia non può essere utilizzata.
-- 5 I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
-- 6 Cognome e nome, o ragione sociale, e indirizzo completo della persona che presta la garanzia.
-- 7 Applicabile con riguardo alle altre imposizioni dovute connesse all’importazione o all’esportazione delle merci quando la garanzia è utilizzata ai fini del vincolo delle merci al regime di transito unionale/comune o può essere utilizzata in più di uno Stato membro.
-- 8
-  Inserire una o più delle operazioni doganali seguenti:
-  - a) custodia temporanea;
-  - b) regime di transito unionale/regime di transito comune;
-  - c) regime di deposito doganale;
-  - d) regime di ammissione temporanea con esonero totale dai dazi all’importazione;
-  - e) regime di perfezionamento attivo;
-  - f) regime di uso finale;
-  - g) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana senza dilazione di pagamento;
-  - h) immissione in libera pratica nell’ambito di una dichiarazione doganale normale con dilazione di pagamento;
-  - i) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 166 del regolamento UE n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione;
-  - j) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 182 del regolamento UE n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione;
-  - k) regime di ammissione temporanea con parziale esonero dai dazi all’importazione;
-  - l) se diversa dalle precedenti, indicare il tipo di operazione.
-- 9 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in tale Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore o dei suoi mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
-- 0 Il firmatario deve far precedere la propria firma dalla menzione manoscritta seguente: «Buono a titolo di garanzia per l’importo di...», indicando l’importo in lettere.
-- 1 Deve essere compilato dall’ufficio in cui le merci sono state vincolate al regime o erano in custodia temporanea.
-
-Allegato C2 dell’appendice III
-
-# Impegno del fideiussore – garanzia isolata a mezzo di certificati
-
-## I. Impegno del fideiussore
-
-1. Il(la) sottoscritto(a)<sup>1</sup>
-
-residente a<sup>2</sup>
-
-si costituisce fideiussore in solido, presso l’ufficio di garanzia di
-
-nei confronti dell’Unione europea costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica Ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica Ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica Francese, dall’Irlanda, dalla Repubblica Italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica Portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica Slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, dell’Ucraina, del Regno Unito di Gran Bretagna e Irlanda del Nord<sup>3</sup>, del Principato di Andorra e della Repubblica di San Marino<sup>4</sup> per tutte le somme di cui un titolare del regime è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti in relazione all’importazione o all’esportazione delle merci vincolate al regime di transito comune/unionale, per i quali il(la) sottoscritto(a) ha accettato di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia isolata a concorrenza di un importo massimo di 10 000 EUR per certificato.
-
-2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti dei Paesi di cui al punto 1, il pagamento delle somme richieste, fino a concorrenza di 10 000 EUR per certificato di garanzia isolata e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità competenti, che l’operazione è stata appurata.
-
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
-
-3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione di transito comune/unionale, coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
-
-4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio<sup>5</sup> in ciascuno degli altri Stati di cui al punto 1, presso:
+4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio (9) in ciascuno degli altri Stati di cui al punto 1, presso:
 
 | Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
 |---|---|
@@ -5304,7 +5236,77 @@ Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se in
 
 Fatto a il
 
-(Firma)<sup>6</sup>
+(Firma) (10)
+
+## II. Accettazione dell’ufficio di garanzia
+
+Ufficio di garanzia di
+
+Impegno del fideiussore accettato il .................. a copertura dell’operazione doganale che ha dato luogo alla dichiarazione doganale/dichiarazione di custodia temporanea n. ….... del…....... (11)
+
+(Timbro e firma)
+
+Note:
+
+- (1) Cognome e nome o ragione sociale.
+- (2) Indirizzo completo.
+- (3) Ai sensi del protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia. Pertanto, un fideiussore stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
+- (4) Cancellare il nome dello Stato (i nomi degli Stati) sul cui territorio la garanzia non può essere utilizzata.
+- (5) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
+- (6) Cognome e nome, o ragione sociale, e indirizzo completo della persona che presta la garanzia.
+- (7) Applicabile con riguardo alle altre imposizioni dovute connesse all’importazione o all’esportazione delle merci quando la garanzia è utilizzata ai fini del vincolo delle merci al regime di transito unionale/comune o può essere utilizzata in più di uno Stato membro.
+- (8)
+  Inserire una o più delle operazioni doganali seguenti:
+  - a) custodia temporanea;
+  - b) regime di transito unionale/regime di transito comune;
+  - c) regime di deposito doganale;
+  - d) regime di ammissione temporanea con esonero totale dai dazi all’importazione;
+  - e) regime di perfezionamento attivo;
+  - f) regime di uso finale;
+  - g) immissione in libera pratica nell’ambito di una dichiarazione doganale normale senza dilazione di pagamento;
+  - h) immissione in libera pratica nell’ambito di una dichiarazione doganale normale con dilazione di pagamento;
+  - i) immissione in libera pratica nell’ambito di una dichiarazione doganale presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione;
+  - j) immissione in libera pratica nell’ambito di una dichiarazione doganale presentata a norma dell’articolo 182 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione;
+  - k) regime di ammissione temporanea con esonero parziale dai dazi all’importazione;
+  - l) se diversa dalle precedenti, indicare il tipo di operazione.
+- (9) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicilio del fideiussore e dei mandatari sono competenti in materia di vertenze inerenti alla presente garanzia.
+- (10) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia per l’importo di …», indicando l’importo in lettere.
+- (11) Deve essere compilato dall’ufficio in cui le merci sono state vincolate al regime o erano in custodia temporanea.
+
+Allegato C2 dell’appendice III
+
+# Impegno del fideiussore — garanzia isolata a mezzo di certificati
+
+## I. Impegno del fideiussore
+
+1. Il(la) sottoscritto(a) (1)
+
+residente a (2)
+
+si costituisce fideiussore in solido, presso l’ufficio di garanzia di
+
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Georgia, della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, dell’Ucraina, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui un titolare del regime è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti in relazione all’importazione o all’esportazione delle merci vincolate al regime di transito comune/unionale, per i quali il(la) sottoscritto(a) ha accettato di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia isolata a concorrenza di un importo massimo di 10 000 EUR per certificato.
+
+2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti dei Paesi di cui al punto 1, il pagamento delle somme richieste, fino a concorrenza di 10 000 EUR per certificato di garanzia isolata e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità competenti, che l’operazione è stata appurata.
+
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario e finanziario nazionale.
+
+3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione di transito comune/unionale, coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
+
+4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio (5) in ciascuno degli altri Stati di cui al punto 1, presso:
+
+| Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
+|---|---|
+
+Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei) debitamente comunicate.
+
+Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha eletto domicilio.
+
+Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
+
+Fatto a il
+
+(Firma) (6)
 
 ## II. Accettazione dell’ufficio di garanzia
 
@@ -5314,12 +5316,14 @@ Impegno del fideiussore accettato il
 
 (Timbro e firma)
 
-- Cognome e nome o ragione sociale.
-- 2 Indirizzo completo.
-- 3 Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata Parte dell’Unione europea ai fini della presente garanzia. Pertanto, un fideiussore stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
-- 4 I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
-- 5 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore o dei suoi mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
-- 6 Il firmatario deve far precedere la propria firma dalla menzione manoscritta seguente: «Buono a titolo di garanzia».
+<sup>Note:</sup>
+
+- (1) Cognome e nome o ragione sociale.
+- (2) Indirizzo completo.
+- (3) Ai sensi del protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia. Pertanto, un fideiussore stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
+- (4) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
+- (5) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicilio del fideiussore e dei mandatari sono competenti in materia di vertenze inerenti alla presente garanzia.
+- (6) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia».
 
 Allegato C3 dell’appendice III
 
@@ -5347,53 +5351,53 @@ Allegato C4 dell’appendice III
 
 ## I. Impegno del fideiussore
 
-1. Il(la) sottoscritto(a)<sup>1</sup>
+1. Il(la) sottoscritto(a) (1)
 
-residente a<sup>2</sup>
+residente a (2)
 
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
 a concorrenza di un importo massimo di
 
-nei confronti dell’Unione europea costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica Ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica Ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica Francese, dalla Repubblica Italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica Slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia, nonché nei confronti della Repubblica d’Islanda, della Repubblica della Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, dell’Ucraina, del Regno Unito di Gran Bretagna e Irlanda del Nord<sup>3</sup>, del Principato di Andorra e della Repubblica di San Marino<sup>4</sup>, per tutte le somme di cui il soggetto che costituisce la presente garanzia<sup>5</sup>
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Georgia, della Repubblica d’Islanda, della Repubblica della Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3) (4), del Principato di Andorra e della Repubblica di San Marino (5), per tutte le somme di cui il soggetto che costituisce la presente garanzia (6)
 
-è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti<sup>6</sup> che potrebbero sorgere o sono sorti con riguardo alle merci oggetto delle operazioni doganali descritte al punto 1 *bis* e/o al punto 1*<sup>ter</sup>*.
+è o diventi debitore nei confronti di detti Paesi a titolo di dazi e altri diritti e tributi dovuti (7) che potrebbero sorgere o sono sorti con riguardo alle merci oggetto delle operazioni doganali descritte al punto 1<sup>bis</sup> e/o al punto 1<sup>ter</sup>.
 
 L’importo massimo della garanzia comprende un importo di
 
-- a) che rappresenta il 100/50/30 %<sup>7</sup> della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese che potrebbero sorgere, pari alla somma degli importi di cui al punto 1*<sup>bis</sup>*,
+- a) che rappresenta il 100/50/30 % (8) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altri oneri che potrebbero sorgere, pari alla somma degli importi di cui al punto 1<sup>bis</sup>,
 - e
-- b) che rappresenta il 100/30 %<sup>7</sup> della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altri oneri insorti, pari alla somma degli importi di cui al punto 1*<sup>ter</sup>*.
+- b) che rappresenta il 100/30 % (8) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altri oneri sorti, pari alla somma degli importi di cui al punto 1<sup>ter</sup>.
 
-1*<sup>bis</sup>*. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altri oneri che potrebbero insorgere sono i seguenti per ciascuna delle finalità di seguito elencate<sup>8</sup>:
+1<sup>bis</sup>. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altri oneri che potrebbero sorgere sono i seguenti per ciascuna delle finalità di seguito elencate<sup>(9)</sup>:
 
-- a) custodia temporanea – ... ;
-- b) regime di transito unionale/regime di transito comune – ... ;
-- c) regime di deposito doganale – ... ;
-- d) regime di ammissione temporanea con esonero totale dai dazi all’importazione – ... ;
-- e) regime di perfezionamento attivo – ... ;
-- f) regime di uso finale – ... ;
-- g) se diversa dalle precedenti, indicare il tipo di operazione – ... .
+- a) custodia temporanea – ...;
+- b) regime di transito unionale/regime di transito comune – ...;
+- c) regime di deposito doganale – ...;
+- d) regime di ammissione temporanea con esonero totale dai dazi all’importazione – ...;
+- e) regime di perfezionamento attivo – ...;
+- f) regime di uso finale – ...;
+- g) se diversa dalle precedenti, indicare il tipo di operazione – ....
 
-1*<sup>ter</sup>*. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altre spese insorte sono i seguenti per ciascuna delle finalità di seguito elencate<sup>8</sup>:
+1<sup>ter</sup>. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altri oneri sorti sono i seguenti per ciascuna delle finalità di seguito elencate (9):
 
-- a) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana senza dilazione di pagamento – ... ;
-- b) immissione in libera pratica nell’ambito di una normale dichiarazione in dogana con dilazione di pagamento – ... ;
-- c) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 166 del regolamento UE n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione – ... ;
-- d) immissione in libera pratica nell’ambito di una dichiarazione in dogana presentata a norma dell’articolo 182 del regolamento UE n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione – ... ;
-- e) regime di ammissione temporanea con esonero parziale dai dazi all’importazione – ... ;
-- f) regime di uso finale – ...<sup>9</sup>;
-- g) se diversa dalle precedenti, indicare il tipo di operazione – ... .
+- a) immissione in libera pratica nell’ambito di una dichiarazione doganale normale senza dilazione di pagamento – ...;
+- b) immissione in libera pratica nell’ambito di una dichiarazione doganale normale con dilazione di pagamento – ...;
+- c) immissione in libera pratica nell’ambito di una dichiarazione doganale presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione – ...;
+- d) immissione in libera pratica nell’ambito di una dichiarazione doganale presentata a norma dell’articolo 182 del regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione – ...;
+- e) regime di ammissione temporanea con esonero parziale dai dazi all’importazione – ...;
+- f) regime di uso finale – ... (10);
+- g) se diversa dalle precedenti, indicare il tipo di operazione – ....
 
-2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle autorità competenti degli Stati di cui al punto 1, il pagamento delle somme richieste senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, fino al limite dell’importo massimo sopra indicato, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il regime speciale diverso dal regime di uso finale è stato appurato, che la vigilanza doganale sulle merci in regime di uso finale o la custodia temporanea si sono concluse correttamente o, nel caso delle operazioni diverse dai regimi speciali, che la situazione delle merci è stata regolarizzata.
+2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti degli Stati di cui al punto 1, il pagamento delle somme richieste senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, fino al limite dell’importo massimo sopra indicato, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il regime speciale diverso dal regime di uso finale è stato appurato, che la vigilanza doganale sulle merci in regime di uso finale o la custodia temporanea si sono concluse correttamente o, nel caso delle operazioni diverse dai regimi speciali, che la situazione delle merci è stata regolarizzata.
 
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario o finanziario nazionale.
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul mercato monetario e finanziario nazionale.
 
 Tale importo può essere diminuito delle somme già pagate in virtù del presente impegno soltanto quando il(la) sottoscritto(a) è invitato(a) a pagare un’obbligazione sorta in occasione di un’operazione doganale che ha avuto inizio anteriormente alla data di ricevimento della precedente richiesta di pagamento oppure nei trenta giorni successivi a tale data.
 
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento dell’obbligazione sorta in occasione dell’operazione doganale coperta dal presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
 
-4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio<sup>10</sup> in ciascuno degli altri Stati di cui al punto 1, presso:
+4. Ai fini del presente impegno, il(la) sottoscritto(a) elegge il proprio domicilio (11) in ciascuno degli altri Stati di cui al punto 1, presso:
 
 | Paese | Cognome e nome, o ragione sociale, e indirizzo completo |
 |---|---|
@@ -5404,9 +5408,9 @@ Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha 
 
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
 
-Fatto il
+Fatto a il
 
-(Firma)<sup>1</sup><sup>1</sup>
+(Firma) (12)
 
 ## II. Accettazione dell’ufficio di garanzia
 
@@ -5416,18 +5420,20 @@ Impegno del fideiussore accettato il
 
 (Timbro e firma)
 
-- 1 Cognome e nome o ragione sociale.
-- 2 Indirizzo completo.
-- 3 Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata Parte dell’Unione europea ai fini della presente garanzia. Pertanto, un fideiussore stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
-- 4 Cancellare il nome del Paese (i nomi dei Paesi) sul cui territorio la garanzia può essere utilizzata.
-- 5 I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
-- 6 Cognome e nome, o ragione sociale, e indirizzo completo della persona che fornisce la garanzia.
-- 7 Applicabile con riguardo alle altre imposizioni dovute connesse all’importazione o all’esportazione delle merci quando la garanzia è utilizzata ai fini del vincolo delle merci al regime di transito comune/unionale o può essere utilizzata in più di uno Stato membro o in più di una Parte contraente.
-- 8 Cancellare le menzioni inutili.
-- 9 I regimi diversi dal transito comune si applicano soltanto nell’Unione.
-- 10 Per gli importi dichiarati nell’ambito di una dichiarazione doganale per il regime di uso finale.
-- 11 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del garante o dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
-- 12 Il firmatario deve far precedere la propria firma dalla menzione manoscritta seguente: «Buono a titolo di garanzia per l’importo di ...», indicando l’importo in lettere.
+Note:
+
+- (1) Cognome e nome o ragione sociale.
+- (2) Indirizzo completo.
+- (3) Ai sensi del protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia. Pertanto, un fideiussore stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
+- (4) Cancellare il nome del Paese (i nomi dei Paesi) sul cui territorio la garanzia non può essere utilizzata.
+- (5) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
+- (6) Cognome e nome, o ragione sociale, e indirizzo completo della persona che fornisce la garanzia.
+- (7) Applicabile con riguardo alle altre imposizioni dovute connesse all’importazione o all’esportazione delle merci quando la garanzia è utilizzata ai fini del vincolo delle merci al regime di transito comune/unionale o può essere utilizzata in più di uno Stato membro o in più di una parte contraente.
+- (8) Cancellare le menzioni inutili.
+- (9) I regimi diversi dal transito comune si applicano soltanto nell’Unione.
+- (10) Per gli importi dichiarati nell’ambito di una dichiarazione doganale per il regime di uso finale.
+- (11) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore o dei mandatari sono competenti in materia di vertenze inerenti alla presente garanzia.
+- (12) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia per l’importo di…», indicando l’importo in lettere. »
 
 Allegato C5 dell’appendice III
 
@@ -5441,7 +5447,7 @@ Allegato C5 dell’appendice III
 | 4. Garante (cognome e nome o ragione sociale, indirizzo completo e Paese) |  |  |  |  |
 | 5. Ufficio doganale di garanzia (numero di riferimento) |  |  |  |  |
 | 6. Importo di riferimento Codice valuta | In cifre: | In lettere: |  |  |
-| 7. L’ufficio doganale di garanzia certifica che il titolare del regime sopra designato ha costituito una garanzia globale valida per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA – MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – UCRAINA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. L’ufficio doganale di garanzia certifica che il titolare del regime sopra designato ha costituito una garanzia globale valida per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA – GEORGIA – ISLANDA – MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – UCRAINA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Menzioni particolari |  |  |  |  |
 | 9. Termine di validità prorogato fino al gg/mm/aa compreso Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) | Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) |  |  |  |
 
@@ -5467,7 +5473,7 @@ Allegato C6 dell’appendice III
 | 3. Titolare del regime (cognome e nome o ragione sociale, indirizzo completo e Paese) |  |  |  |  |
 | 4. Ufficio doganale di garanzia (numero di riferimento) |  |  |  |  |
 | 5. Importo di riferimento Codice valuta | In cifre: | In lettere: |  |  |
-| 6. L’ufficio doganale di garanzia certifica che al titolare del regime sopra designato è stato concesso un esonero dalla garanzia valido per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA –MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – UCRAINA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. L’ufficio doganale di garanzia certifica che al titolare del regime sopra designato è stato concesso un esonero dalla garanzia valido per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA – GEORGIA – ISLANDA –MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – UCRAINA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Menzioni particolari |  |  |  |  |
 | 8. Termine di validità prorogato fino al gg/mm/aa compreso Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) | Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) |  |  |  |
 
@@ -7245,20 +7251,20 @@ inserire il riferimento della garanzia diverso dal numero di riferimento della g
 
 | Versione linguistica | Descrizione |
 |---|---|
-| BG опаковка NCS obal NDA N-emballagerDE N-UmschließungenEE N-pakendamineEL Συσκευασία NEN N packagingES envases NFI N-pakkausFR emballages NGA N - pacáistíochtHR N pakiranjeHU N csomagolásIS N umbúðirIT imballaggi NLT N pakuotéLV N iepakojumsMK N пакувањеMT ippakkjar NNL N-verpakkingenNO N-emballasjePL opakowania NPT embalagens NRO ambalaj NRS N паковањеSI N embalažaSK N - obalSV N förpackningTR N KaplarUA N паковання | Imballaggi N – 98200 |
-| BG Ограничена валидностCS Omezená platnostDA Begrænset gyldighedDE Beschränkte GeltungEE Piiratud kehtivusEL Περιορισμένη ισχύςEN Limited validityES Validez limitadaFI Voimassa rajoitetustiFR Validité limitéeGA Bailíocht theorantaHR Ograničena valjanostHU Korlátozott érvényűIS Takmarkað gildissviðIT Validità limitataLT Galiojimas apribotasLV Ierobežots derīgumsMK Ограничено важењеMT Validità limitataNL Beperkte geldigheidNO Begrenset gyldighetPL Ograniczona ważnośćPT Validade limitadaRO Validitate limitatăRS Ограничена важностSK Obmedzená platnosťSL Omejena veljavnostSV Begränsad giltighetTR Sınırlı GeçerliUA Дія обмежена | Validità limitata – 99200 |
-| BG ОсвободеноCS OsvobozeníDA FritagetDE BefreiungEE LoobutudEL ΑπαλλαγήEN WaiverES DispensaFI VapautettuFR DispenseGA TarscaoileadhHR OslobođenoHU MentességIS UndanþegiðIT DispensaLT Leista neplombuotiLV Derīgs bez zīmogaMK ИзземањеMT TneħħijaNL VrijstellingNO FritakPL ZwolnieniePT DispensaRO DerogareaRS ОслобођењеSK UpustenieSL OpustitevSV BefrielseTR VazgeçmeUA Звільнення | Dispensa – 99201 |
-| BG Алтернативно доказателствоCS Alternativní důkazDA Alternativt bevisDE AlternativnachweisEE Alternatiivsed tõendidEL Εναλλακτική απόδειξηEN Alternative proofES Prueba alternativaFI Vaihtoehtoinen todisteFR Preuve alternativeGA Cruthúnas malartachHR Alternativni dokazHU Alternatív igazolásIS Önnur sönnunIT Prova alternativaLT Alternatyvusis įrodymasLV Alternatīvs pierādījumsMK Алтернативен доказMT Prova alternattivaNL Alternatief bewijsNO Alternativt bevisPL Alternatywny dowódPT Prova alternativaRO Probă alternativăRS Алтернативни доказSK Alternatívny dôkazSL Alternativno dokaziloSV Alternativt bevisTR Alternatif KanıtUA Альтернативне підтвердження | Prova alternativa – 99202 |
-| BG Различия: митническо учреждение, където стоките са представени…………….. .................. (наименование и страна)CS Nesrovnalosti: úřad, kterému bylo zboží předloženo ..................... (název a země)DA Forskelle: det sted, hvor varerne blev frembudt ............................. (navn og land)DE Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ......... ……(Name und Land)EE Erinevused: asutus, kuhu kaup esitati ……............................................. (nimi ja riik)EL Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ........ (Όνομα και χώρα)EN Differences: office where goods were presented .......................... (name and country)ES Diferencias: mercancías presentadas en la oficina ..................... (nombre y país)FI Muutos: toimipaikka, jossa tavarat esitetty ................................... (nimi ja maa)FR Différences: marchandises présentées au bureau ........................... (nom et pays)GA Difríochtaí: oifig inár cuireadh na hearraí i láthair …...... (ainm agus tír)HR Razlike: Carinarnica kojoj je roba podnesena ............................. (naziv i zemlja)HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént .............. (név és ország)IS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e Paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Differenze: ufficio al quale sono state presentate le merci … (nome e Paese) – 99203 |
-| BG Излизането от ........................ подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …,CS Výstup ze ............................................. podléhá omezením nebo dávkám podle nařízení/směrnice/rozhodnutí č. …DA Udpassage fra ........................ undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. …DE Ausgang aus ........................ – gemäß Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.EE ....................... territooriumilt väljumise suhtes kohaldatakse piiranguid ja makse vastavalt määrusele/direktiivile/otsusele nr …EL Η έξοδος από ......................... υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. …EN Exit from ............................................... subject to restrictions or charges under Regulation/Directive/Decision No …ES Salida de ............ sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/Decisión no …FI ......... ........ vientiin sovelletaan asetuksen/direktiivin/päätöksen N:o … mukaisia rajoituksia tai maksujaFR Sortie de ...... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> …GA Scoir faoi réir srianta nó muirir faoin Uimhir Rialachán/ Treoir/Cinneadh …HR Izlaz iz ................................... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br …HU A kilépés ................ területéről a ................. rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esikIS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e Paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Uscita da …soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. … – 99204 |
-| BG Одобрен изпращачCS Schválený odesílatelDA Godkendt afsenderDE Zugelassener VersenderEE Volitatud kaubasaatjaEL Εγκεκριμένος αποστολέαςEN Authorised consignorES Expedidor autorizadoFI Valtuutettu lähettäjäFR Expéditeur agrééGA Coinsíneoir údaraitheHR Ovlašteni pošiljateljHU Engedélyezett feladóIS Viðurkenndur sendandiIT Speditore autorizzatoLT Įgaliotas gavėjasLV Atzītais nosūtītājsMK Овластен испраќачMT Awtorizzat li jibgħatNL Toegelaten afzenderNO Autorisert avsenderPL Upoważniony nadawcaPT Expedidor autorizadoRO Expeditor agreatRS Овлашћени пошиљалацSK Schválený odosielateľSL Pooblaščeni pošiljateljSV Godkänd avsändareTR İzinli GöndericiUA Авторизований вантажовідправник | Speditore autorizzato – 99206 |
-| BG Освободен от подписCS Podpis se nevyžadujeDA Fritaget for underskriftDE Freistellung von der UnterschriftsleistungEE Allkirjanõudest loobutudEL Δεν απαιτείται υπογραφήEN Signature waivedES Dispensa de firmaFI Vapautettu allekirjoituksestaFR Dispense de signatureGA Tharscaoileadh an síniúHR Oslobođeno potpisaHU Aláírás alól mentesítveIS Undanþegið undirskriftIT Dispensa dalla firmaLT Leista nepasirašytiLV Derīgs bez parakstaMK Изземање од потписMT Firma mhux meħtieġaNL Van ondertekening vrijgesteldNO Fritatt for underskriftPL Zwolniony ze składania podpisuPT Dispensada a assinaturaRO Dispensă de semnăturăRS Ослобођено од потписаSK Upustenie od podpisuSL Opustitev podpisaSV Befrielse från underskriftTR İmzadan VazgeçmeUA Звільнено від підпису | Dispensa dalla firma – 99207 |
-| BG ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕCS ZÁKAZ SOUBORNÉ JISTOTYDA FORBUD MOD SAMLET SIKKERHEDSSTILLELSEDE GESAMTSICHERHEIT UNTERSAGTEE ÜLDTAGATISE KASUTAMINE KEELATUDEL ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗEN COMPREHENSIVE GUARANTEE PROHIBITEDES GARANTÍA GLOBAL PROHIBIDAFI YLEISVAKUUDEN KÄYTTÖ KIELLETTYFR GARANTIE GLOBALE INTERDITEGA RATHAÍOCHT CHUIMSITHEACH COISCTHEHR ZABRANJENO ZAJEDNIČKO JAMSTVOHU ÖSSZKEZESSÉG TILOSIS ALLSHERJARTRYGGING BÖNNUÐIT GARANZIA GLOBALE VIETATALT NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTALV VISPĀRĒJS GALVOJUMS AIZLIEGTSMK ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈАMT MHUX PERMESSA GARANZIJA KOMPRENSIVANL DOORLOPENDE ZEKERHEID VERBODENNO FORBUD MOT BRUK AV UNIVERSALGARANTIPL ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJPT GARANTIA GLOBAL PROIBIDARO GARANŢIA GLOBALĂ INTERZISĂRS ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕSK ZÁKAZ CELKOVEJ ZÁRUKYSL PREPOVEDANO SPLOŠNO ZAVAROVANJESV SAMLAD SÄKERHET FÖRBJUDENTR KAPSAMLI TEMİNAT YASAKLANMIȘTIRUA ЗАГАЛЬНА ГАРАНТІЯ ЗАБОРОНЕНА | GARANZIA GLOBALE VIETATA – 99208 |
-| BG ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯCS NEOMEZENÉ POUŽITÍDA UBEGRÆNSET ANVENDELSEDE UNBESCHRÄNKTE VERWENDUNGEE PIIRAMATU KASUTAMINEEL ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗEN UNRESTRICTED USEES UTILIZACIÓN NO LIMITADAFI KÄYTTÖÄ EI RAJOITETTUFR UTILISATION NON LIMITÉEGA ÚSÁID NEAMHSHRIANTAHR NEOGRANIČENA UPORABAHU KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLATIS ÓTAKMÖRKUÐ NOTKUNIT UTILIZZAZIONE NON LIMITATALT NEAPRIBOTAS NAUDOJIMASLV NEIEROBEŽOTS IZMANTOJUMSMK УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕMT UŻU MHUX RISTRETTNL GEBRUIK ONBEPERKTNO UBEGRENSET BRUKPL NIEOGRANICZONE KORZYSTANIEPT UTILIZAÇÃO ILIMITADARO UTILIZARE NELIMITATĂRS НЕОГРАНИЧЕНА УПОТРЕБАSK NEOBMEDZENÉ POUŽITIESL NEOMEJENA UPORABASV OBEGRÄNSAD ANVÄNDNINGTR KISITLANMAMIȘ KULLANIMUA ВИКОРИСТАННЯ БЕЗ ОБМЕЖЕНЬ | UTILIZZAZIONE NON LIMITATA – 99209 |
-| BG Издаден впоследствиеCS Vystaveno dodatečněDA Udstedt efterfølgendeDE Nachträglich ausgestelltEE Välja antud tagasiulatuvaltEL Εκδοθέν εκ των υστέρωνEN Issued retroactivelyES Expedido a posterioriFI Annettu jälkikäteenFR Délivré a posterioriGA Eisithe go haisghníomhachHR Izdano naknadnoHU Kiadva visszamenőleges hatállyalIS Útgefið eftir áIT Rilasciato a posterioriLT Retrospektyvusis išdavimasLV Izsniegts retrospektīviMK Дополнително издаденоMT Maħruġ b’mod retrospettivNL Achteraf afgegevenNO Utstedt i etterhåndPL Wystawione retrospektywniePT Emitido a posterioriRO Eliberat ulteriorRS Накнадно издатоSK Vyhotovené dodatočneSL Izdano naknadnoSV Utfärdat i efterhandTR Sonradan DüzenlenmiştirUA Видано згодом | Rilasciato a posteriori – 99210 |
-| BG РазниCS RůzníDA DiverseDE VerschiedeneEE ErinevadEL ΔιάφοραEN VariousES VariosFI UseitaFR DiversGA ÉagsúilHR RazniHU TöbbféleIS ÝmisIT VariLT ĮvairūsLV DažādiMK РазличниMT DiversiNL DiversenNO DiversePL RóżnePT DiversosRO DiverseRS РазноSK RôzneSL RaznoSV FleraTR ÇeșitliUA Різне | Vari – 99211 |
-| BG НасипноCS Volně loženoDA BulkDE LoseEE PakendamataEL ΧύμαEN BulkES A granelFI IrtotavaraaFR VracGA BulcHR RasutoHU ÖmlesztettIS Vara í lausuIT Alla rinfusaLT NesupakuotaLV BeramsMK РефусMT Bil-kwantitáNL Los gestortNO BulkPL LuzemPT A granelRO VracRS РасутоSK Voľne loženéSL RazsutoSV BulkTR DökmeUA Навалювальний вантаж | Alla rinfusa – 99212 |
-| BG ИзпращачCS OdesílatelDA AfsenderDE VersenderEE SaatjaEL ΑποστολέαςEN ConsignorES ExpedidorFI LähettäjäFR ExpéditeurGA CoinsíneoirHR PošiljateljHU FeladóIS SendandiIT SpeditoreLT SiuntėjasLV NosūtītājsMK ИспраќачMT Min jikkonsenjaNL AfzenderNO AvsenderPL NadawcaPT ExpedidorRO ExpeditorRS ПошиљалацSK OdosielateľSL PošiljateljSV AvsändareTR GöndericiUA Вантажовідправник | Speditore – 99213 |
+| BG опаковка NCS obal NDA N-emballagerDE N-UmschließungenEE N-pakendamineEL Συσκευασία NEN N packagingES envases NFI N-pakkausFR emballages NGA N - pacáistíochtGE შეფუთვების რაოდენობაHR N pakiranjeHU N csomagolásIS N umbúðirIT imballaggi NLT N pakuotéLV N iepakojumsMK N пакувањеMT ippakkjar NNL N-verpakkingenNO N-emballasjePL opakowania NPT embalagens NRO ambalaj NRS N паковањеSI N embalažaSK N - obalSV N förpackningTR N KaplarUA N паковання | Imballaggi N – 98200 |
+| BG Ограничена валидностCS Omezená platnostDA Begrænset gyldighedDE Beschränkte GeltungEE Piiratud kehtivusEL Περιορισμένη ισχύςEN Limited validityES Validez limitadaFI Voimassa rajoitetustiFR Validité limitéeGA Bailíocht theorantaGE შეზღუდული ვადაHR Ograničena valjanostHU Korlátozott érvényűIS Takmarkað gildissviðIT Validità limitataLT Galiojimas apribotasLV Ierobežots derīgumsMK Ограничено важењеMT Validità limitataNL Beperkte geldigheidNO Begrenset gyldighetPL Ograniczona ważnośćPT Validade limitadaRO Validitate limitatăRS Ограничена важностSK Obmedzená platnosťSL Omejena veljavnostSV Begränsad giltighetTR Sınırlı GeçerliUA Дія обмежена | Validità limitata – 99200 |
+| BG ОсвободеноCS OsvobozeníDA FritagetDE BefreiungEE LoobutudEL ΑπαλλαγήEN WaiverES DispensaFI VapautettuFR DispenseGA TarscaoileadhGE განთავისუფლებაHR OslobođenoHU MentességIS UndanþegiðIT DispensaLT Leista neplombuotiLV Derīgs bez zīmogaMK ИзземањеMT TneħħijaNL VrijstellingNO FritakPL ZwolnieniePT DispensaRO DerogareaRS ОслобођењеSK UpustenieSL OpustitevSV BefrielseTR VazgeçmeUA Звільнення | Dispensa – 99201 |
+| BG Алтернативно доказателствоCS Alternativní důkazDA Alternativt bevisDE AlternativnachweisEE Alternatiivsed tõendidEL Εναλλακτική απόδειξηEN Alternative proofES Prueba alternativaFI Vaihtoehtoinen todisteFR Preuve alternativeGA Cruthúnas malartachGE ალტერნატიული მტკიცებულებაHR Alternativni dokazHU Alternatív igazolásIS Önnur sönnunIT Prova alternativaLT Alternatyvusis įrodymasLV Alternatīvs pierādījumsMK Алтернативен доказMT Prova alternattivaNL Alternatief bewijsNO Alternativt bevisPL Alternatywny dowódPT Prova alternativaRO Probă alternativăRS Алтернативни доказSK Alternatívny dôkazSL Alternativno dokaziloSV Alternativt bevisTR Alternatif KanıtUA Альтернативне підтвердження | Prova alternativa – 99202 |
+| BG Различия: митническо учреждение, където стоките са представени…………….. .................. (наименование и страна)CS Nesrovnalosti: úřad, kterému bylo zboží předloženo ..................... (název a země)DA Forskelle: det sted, hvor varerne blev frembudt ............................. (navn og land)DE Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ......... ……(Name und Land)EE Erinevused: asutus, kuhu kaup esitati ……............................................. (nimi ja riik)EL Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ........ (Όνομα και χώρα)EN Differences: office where goods were presented .......................... (name and country)ES Diferencias: mercancías presentadas en la oficina ..................... (nombre y país)FI Muutos: toimipaikka, jossa tavarat esitetty ................................... (nimi ja maa)FR Différences: marchandises présentées au bureau ........................... (nom et pays)GA Difríochtaí: oifig inár cuireadh na hearraí i láthair …...... (ainm agus tír)GE განსხვავება: ოფისი, სადაც წარედგინა ტვირთი…. (სახელი და ქვეყანაHR Razlike: Carinarnica kojoj je roba podnesena ............................. (naziv i zemlja)HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént .............. (név és ország)IS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e Paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Differenze: ufficio al quale sono state presentate le merci … (nome e Paese) – 99203 |
+| BG Излизането от ........................ подлежи на ограничения или такси съгласно Регламент/Директива/Решение № …,CS Výstup ze ............................................. podléhá omezením nebo dávkám podle nařízení/směrnice/rozhodnutí č. …DA Udpassage fra ........................ undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. …DE Ausgang aus ........................ – gemäß Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.EE ....................... territooriumilt väljumise suhtes kohaldatakse piiranguid ja makse vastavalt määrusele/direktiivile/otsusele nr …EL Η έξοδος από ......................... υποβάλλεται σε περιορισμούς ή σε επιβαρύνσεις από τον κανονισμό/την οδηγία/την απόφαση αριθ. …EN Exit from ............................................... subject to restrictions or charges under Regulation/Directive/Decision No …ES Salida de ............ sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/Decisión no …FI ......... ........ vientiin sovelletaan asetuksen/direktiivin/päätöksen N:o … mukaisia rajoituksia tai maksujaFR Sortie de ...... soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n<sup>o</sup> …GA Scoir faoi réir srianta nó muirir faoin Uimhir Rialachán/ Treoir/Cinneadh …GE გასვლა ................ ექვემდებარება შეზღუდვებს ან გადასახადებს რეგულაციის/დირექტივის/გადაწყვეტილების საფუძველზე No…HR Izlaz iz ................................... podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke br …HU A kilépés ................ területéről a ................. rendelet/irányelv/határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esikIS Breyting: tollstjóraskrifstofa þar sem vörum var framvísað ......... (nafn og land)IT Differenze: ufficio al quale sono state presentate le merci ........ (nome e Paese)LT Skirtumai: įstaiga, kuriai pateiktos prekės .................. (pavadinimas ir valstybė)LV Atšķirības: muitas iestāde, kurā preces tika uzrādītas .................. (nosaukums un valsts)MK Разлики: Испостава каде стоките се ставени на увид .......... (назив и земја)MT Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)NL Verschillen: kantoor waar de goederen zijn aangebracht ........... (naam en land)NO Forskjell: det tollsted hvor varene ble fremlagt ........................... (navn og land)PL Niezgodności: urząd, w którym przedstawiono towar .................. (nazwa i kraj)PT Diferenças: mercadorias apresentadas na estância ........................ (nome e país)RO Diferențe: mărfuri prezentate la biroul vamal .............................. (nume și țara)RS Разлике: царински орган којем је предата роба .................. (назив и земља)SK Rozdiely: úrad, ktorému bol tovar predložený ........................ (názov a krajina)SL Razlike: urad, pri katerem je bilo blago predloženo ............... (naziv in država)SV Avvikelse: tullkontor där varorna anmäldes .............................. (namn och land)TR Değişiklikler: Eşyanın sunulduğu idare ...................................... (adı ve ülkesi)UA Розбіжності: митниця, де товари були пред’явлені ………… (назва і країна) | Uscita da …soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. … – 99204 |
+| BG Одобрен изпращачCS Schválený odesílatelDA Godkendt afsenderDE Zugelassener VersenderEE Volitatud kaubasaatjaEL Εγκεκριμένος αποστολέαςEN Authorised consignorES Expedidor autorizadoFI Valtuutettu lähettäjäFR Expéditeur agrééGA Coinsíneoir údaraitheGE ავტორიზებული გამგზავნიHR Ovlašteni pošiljateljHU Engedélyezett feladóIS Viðurkenndur sendandiIT Speditore autorizzatoLT Įgaliotas gavėjasLV Atzītais nosūtītājsMK Овластен испраќачMT Awtorizzat li jibgħatNL Toegelaten afzenderNO Autorisert avsenderPL Upoważniony nadawcaPT Expedidor autorizadoRO Expeditor agreatRS Овлашћени пошиљалацSK Schválený odosielateľSL Pooblaščeni pošiljateljSV Godkänd avsändareTR İzinli GöndericiUA Авторизований вантажовідправник | Speditore autorizzato – 99206 |
+| BG Освободен от подписCS Podpis se nevyžadujeDA Fritaget for underskriftDE Freistellung von der UnterschriftsleistungEE Allkirjanõudest loobutudEL Δεν απαιτείται υπογραφήEN Signature waivedES Dispensa de firmaFI Vapautettu allekirjoituksestaFR Dispense de signatureGA Tharscaoileadh an síniúGE ხელმოწერისგან გათავისუფლებაHR Oslobođeno potpisaHU Aláírás alól mentesítveIS Undanþegið undirskriftIT Dispensa dalla firmaLT Leista nepasirašytiLV Derīgs bez parakstaMK Изземање од потписMT Firma mhux meħtieġaNL Van ondertekening vrijgesteldNO Fritatt for underskriftPL Zwolniony ze składania podpisuPT Dispensada a assinaturaRO Dispensă de semnăturăRS Ослобођено од потписаSK Upustenie od podpisuSL Opustitev podpisaSV Befrielse från underskriftTR İmzadan VazgeçmeUA Звільнено від підпису | Dispensa dalla firma – 99207 |
+| BG ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕCS ZÁKAZ SOUBORNÉ JISTOTYDA FORBUD MOD SAMLET SIKKERHEDSSTILLELSEDE GESAMTSICHERHEIT UNTERSAGTEE ÜLDTAGATISE KASUTAMINE KEELATUDEL ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗEN COMPREHENSIVE GUARANTEE PROHIBITEDES GARANTÍA GLOBAL PROHIBIDAFI YLEISVAKUUDEN KÄYTTÖ KIELLETTYFR GARANTIE GLOBALE INTERDITEGA RATHAÍOCHT CHUIMSITHEACH COISCTHEGE საერთო გარანტიის აკრძალვაHR ZABRANJENO ZAJEDNIČKO JAMSTVOHU ÖSSZKEZESSÉG TILOSIS ALLSHERJARTRYGGING BÖNNUÐIT GARANZIA GLOBALE VIETATALT NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTALV VISPĀRĒJS GALVOJUMS AIZLIEGTSMK ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈАMT MHUX PERMESSA GARANZIJA KOMPRENSIVANL DOORLOPENDE ZEKERHEID VERBODENNO FORBUD MOT BRUK AV UNIVERSALGARANTIPL ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJPT GARANTIA GLOBAL PROIBIDARO GARANŢIA GLOBALĂ INTERZISĂRS ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕSK ZÁKAZ CELKOVEJ ZÁRUKYSL PREPOVEDANO SPLOŠNO ZAVAROVANJESV SAMLAD SÄKERHET FÖRBJUDENTR KAPSAMLI TEMİNAT YASAKLANMIȘTIRUA ЗАГАЛЬНА ГАРАНТІЯ ЗАБОРОНЕНА | GARANZIA GLOBALE VIETATA – 99208 |
+| BG ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯCS NEOMEZENÉ POUŽITÍDA UBEGRÆNSET ANVENDELSEDE UNBESCHRÄNKTE VERWENDUNGEE PIIRAMATU KASUTAMINEEL ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗEN UNRESTRICTED USEES UTILIZACIÓN NO LIMITADAFI KÄYTTÖÄ EI RAJOITETTUFR UTILISATION NON LIMITÉEGA ÚSÁID NEAMHSHRIANTAGE შეუზღუდავი გამოყენებაHR NEOGRANIČENA UPORABAHU KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLATIS ÓTAKMÖRKUÐ NOTKUNIT UTILIZZAZIONE NON LIMITATALT NEAPRIBOTAS NAUDOJIMASLV NEIEROBEŽOTS IZMANTOJUMSMK УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕMT UŻU MHUX RISTRETTNL GEBRUIK ONBEPERKTNO UBEGRENSET BRUKPL NIEOGRANICZONE KORZYSTANIEPT UTILIZAÇÃO ILIMITADARO UTILIZARE NELIMITATĂRS НЕОГРАНИЧЕНА УПОТРЕБАSK NEOBMEDZENÉ POUŽITIESL NEOMEJENA UPORABASV OBEGRÄNSAD ANVÄNDNINGTR KISITLANMAMIȘ KULLANIMUA ВИКОРИСТАННЯ БЕЗ ОБМЕЖЕНЬ | UTILIZZAZIONE NON LIMITATA – 99209 |
+| BG Издаден впоследствиеCS Vystaveno dodatečněDA Udstedt efterfølgendeDE Nachträglich ausgestelltEE Välja antud tagasiulatuvaltEL Εκδοθέν εκ των υστέρωνEN Issued retroactivelyES Expedido a posterioriFI Annettu jälkikäteenFR Délivré a posterioriGA Eisithe go haisghníomhachGE გაიცემა რეტროაქტიულადHR Izdano naknadnoHU Kiadva visszamenőleges hatállyalIS Útgefið eftir áIT Rilasciato a posterioriLT Retrospektyvusis išdavimasLV Izsniegts retrospektīviMK Дополнително издаденоMT Maħruġ b’mod retrospettivNL Achteraf afgegevenNO Utstedt i etterhåndPL Wystawione retrospektywniePT Emitido a posterioriRO Eliberat ulteriorRS Накнадно издатоSK Vyhotovené dodatočneSL Izdano naknadnoSV Utfärdat i efterhandTR Sonradan DüzenlenmiştirUA Видано згодом | Rilasciato a posteriori – 99210 |
+| BG РазниCS RůzníDA DiverseDE VerschiedeneEE ErinevadEL ΔιάφοραEN VariousES VariosFI UseitaFR DiversGA ÉagsúilGE სხვადასხვაHR RazniHU TöbbféleIS ÝmisIT VariLT ĮvairūsLV DažādiMK РазличниMT DiversiNL DiversenNO DiversePL RóżnePT DiversosRO DiverseRS РазноSK RôzneSL RaznoSV FleraTR ÇeșitliUA Різне | Vari – 99211 |
+| BG НасипноCS Volně loženoDA BulkDE LoseEE PakendamataEL ΧύμαEN BulkES A granelFI IrtotavaraaFR VracGA BulcGE ნაყარიHR RasutoHU ÖmlesztettIS Vara í lausuIT Alla rinfusaLT NesupakuotaLV BeramsMK РефусMT Bil-kwantitáNL Los gestortNO BulkPL LuzemPT A granelRO VracRS РасутоSK Voľne loženéSL RazsutoSV BulkTR DökmeUA Навалювальний вантаж | Alla rinfusa – 99212 |
+| BG ИзпращачCS OdesílatelDA AfsenderDE VersenderEE SaatjaEL ΑποστολέαςEN ConsignorES ExpedidorFI LähettäjäFR ExpéditeurGA CoinsíneoirGE გამგზავნიHR PošiljateljHU FeladóIS SendandiIT SpeditoreLT SiuntėjasLV NosūtītājsMK ИспраќачMT Min jikkonsenjaNL AfzenderNO AvsenderPL NadawcaPT ExpedidorRO ExpeditorRS ПошиљалацSK OdosielateľSL PošiljateljSV AvsändareTR GöndericiUA Вантажовідправник | Speditore – 99213 |
 
 Allegato A3 bis dell’appendice III bis
 
