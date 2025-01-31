@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)"
 short: "OPCNP"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20240201-fr-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le plan de contrôle national pluriannuel de la chaîne agroal
 
 (OPCNP)
 
-du 27 mai 2020 (État le 1<sup>er</sup> février 2024)
+du 27 mai 2020 (État le 1<sup>er</sup> février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -345,6 +345,7 @@ Annexe 1
 | 2.14 | Centre de collecte de sous-produits animaux; stockage intermédiaire | 2 |
 | 2.15 | Commerce de détail ou pharmacie vétérinaire privée qui remet des médicaments pour animaux de rente | 5 |
 | 2.16 | Commerce de détail ou pharmacie vétérinaire privée d’un cabinet vétérinaire pour animaux de compagnie qui ne remet pas des médicaments pour animaux de rente | 10 |
+| 2.17 | Entreprise de marchand de bétail | 2 |
 
 ## Liste 3<br>Entreprises soumises au devoir d’annonce selon les art. 20 et 62 <br>de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires <br>et les objets usuels[^27]
 

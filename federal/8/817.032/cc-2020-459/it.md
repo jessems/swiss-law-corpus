@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP)"
 short: "OPCNP"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20240201-it-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20250201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul piano di controllo nazionale pluriennale della filiera agroalim
 
 (OPCNP)
 
-del 27 maggio 202 (Stato 1° febbraio 2024)
+del 27 maggio 202 (Stato 1° febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -315,11 +315,11 @@ Allegato 1
 
 ## Elenco 1Aziende che effettuano produzione primaria
 
-|  | Categoria d’azienda | Intervallo tra due controlli (n. max di anni) |
+|  | Categoria d’azienda | Intervallo tra due controlli <br>(n. max di anni) |
 |---|---|---|
 | 1.1 | Azienda annuale |  |
-| 1.1.1 | Azienda annuale, a produzione vegetale, che conta oltre cinque ettari di superficie coltiva aperta oppure oltre 50 are di colture speciali (controllo della produzione vegetale) | 8 |
-| 1.1.2 | Azienda annuale, a produzione animale, che conta oltre tre unità di bestiame grosso (controllo della produzione animale) | 4 |
+| 1.1.1 | Azienda annuale, a produzione vegetale, che conta oltre <br>cinque ettari di superficie coltiva aperta oppure oltre 50 are di colture speciali (controllo della produzione vegetale) | <br><br>8 |
+| 1.1.2 | Azienda annuale, a produzione animale, che conta oltre tre unità di bestiame grosso (controllo della produzione animale) | <br><br>4 |
 | 1.2 | Azienda detentrice di animali acquatici con una produzione annuale di oltre 500 kg | 4 |
 | 1.3 | Apicoltura con più di 40 arnie | 8 |
 | 1.4 | Azienda d’estivazione | 8 |
@@ -327,24 +327,27 @@ Allegato 1
 
 ## Elenco 2<br>Aziende con un ambito di attività a monte o direttamente a valle della produzione primaria
 
-|  | Categoria d’azienda | Intervallo tra due controlli (n. max di anni) |
+|  | Categoria d’azienda | Intervallo tra due controlli <br>(n. max di anni) |
 |---|---|---|
-| 2.1 | Azienda di fabbricazione registrata di premiscele per animali o di additivi alimentari per animali da reddito | 8 |
-| 2.2 | Azienda di fabbricazione autorizzata di premiscele per animali o di additivi alimentari per animali da reddito | 8 |
-| 2.3 | Azienda di fabbricazione registrata di materie prime per animali o di alimenti composti per animali da reddito | 8 |
-| 2.4 | Azienda di fabbricazione autorizzata di materie prime per animali o di alimenti composti per animali da reddito | 4 |
-| 2.5 | Esercizio commerciale o importatore di alimenti per animali da reddito | 8 |
+| 2.1 | Azienda di fabbricazione registrata di premiscele per <br>animali o di additivi alimentari per animali da reddito | <br>8 |
+| 2.2 | Azienda di fabbricazione autorizzata di premiscele per <br>animali o di additivi alimentari per animali da reddito | <br>8 |
+| 2.3 | Azienda di fabbricazione registrata di materie prime per <br>animali o di alimenti composti per animali da reddito | <br>8 |
+| 2.4 | Azienda di fabbricazione autorizzata di materie prime per animali o di alimenti composti per animali da reddito | <br>4 |
+| 2.5 | Esercizio commerciale o importatore di alimenti per <br>animali da reddito | <br>8 |
 | 2.6 | Stazione di monta e di inseminazione equina | 1 |
-| 2.7 | Stazione di monta e di inseminazione per gli ungulati diversi dai cavalli | 0,5 |
+| 2.7 | Stazione di monta e di inseminazione per gli ungulati <br>diversi dai cavalli | <br>0,5 |
 | 2.8 | Centro di raccolta di prodotti agricoli sfusi | 8 |
 | 2.9 | Centro di raccolta del latte | 4 |
 | 2.10 | Grande azienda di cui all’articolo 3 lettera l dell’ordinanza del 16 dicembre 2016[^25] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
 | 2.11 | Azienda con un’esigua capacità produttiva di cui<br>all’articolo 3 lettera m OMCC | 2 |
-| 2.12 | Azienda che trasforma sottoprodotti di origine animale di cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^26] concernente i sottoprodotti di origine animale (OSOAn) | 1 |
-| 2.13 | Impianto di trasformazione che tratta sottoprodotti di origine animale di cui all’articolo 6 OSOAn | 1 |
-| 2.14 | Centro di raccolta di sottoprodotti di origine animale; stoccaggio intermedio | 2 |
-| 2.15 | Commercio al dettaglio e farmacia veterinaria privata che dispensano medicamenti per animali da reddito | 5 |
-| 2.16 | Commercio al dettaglio e farmacia veterinaria privata di ambulatori veterinari per animali da compagnia che non dispensano medicamenti per animali da reddito | 10 |
+| 2.12 | Azienda che trasforma sottoprodotti di origine animale di <br>cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^26] concernente i sottoprodotti di origine animale (OSOAn) | <br><br>1 |
+| 2.13 | Impianto di trasformazione che tratta sottoprodotti di <br>origine animale di cui all’articolo 6 OSOAn | <br>1 |
+| 2.14 | Centro di raccolta di sottoprodotti di origine animale; <br>stoccaggio intermedio | <br>2 |
+| 2.15 | Commercio al dettaglio e farmacia veterinaria privata che <br>dispensano medicamenti per animali da reddito | <br>5 |
+| 2.16 | Commercio al dettaglio e farmacia veterinaria privata di <br>ambulatori veterinari per animali da compagnia che non <br>dispensano medicamenti per animali da reddito | <br><br>10 |
+
+| 2.17 | Azienda che commercia bestiame | 2 |
+|---|---|---|
 
 ## Elenco 3<br>Aziende soggette all’obbligo di notifica di cui agli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016<sup>[^27]</sup> sulle derrate alimentari e gli oggetti d’uso
 
@@ -515,14 +518,14 @@ Le ordinanze qui appresso sono modificate come segue:
 [^14]: RS 916.020
 [^15]: RS 916.351.0
 [^16]: RS 916.401
-[^17]: Nuovo testo giusta l’all. 3 n. II 5 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^17]: Nuovo testo giusta l’all. 3 cifra II n. 5 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^18]: RS 916.404.1
 [^19]: RS 910.15
 [^20]: RS 919.117.71
 [^21]: RS 916.408
-[^22]: Nuovo testo giusta l’all. 4 n. II 4 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^22]: Nuovo testo giusta l’all. 4 cifra II n. 4 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^23]: RS 910.15
-[^24]: [RU 2017 339; 2018 4171 all. 2 n. 2; 4209 all. 8 n. 5]
+[^24]: [RU 2017 339; 2018 4171 all. 2 n. 2, 4209 all. 8 n. 5]
 [^25]: RS 817.190
 [^26]: RS 916.441.22
 [^27]: RS 817.02
