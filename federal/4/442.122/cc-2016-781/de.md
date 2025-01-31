@@ -4,8 +4,8 @@ sr: "442.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/781"
 title: "Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Förderung der musikalischen Bildung"
 lang: "de"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20200715/de/xml/fedlex-data-admin-ch-eli-cc-2016-781-20200715-de-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2016-781-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI <br>über das Förderungskonzept für die Förderung <br>der musikalischen Bildung
 
-vom 29. November 2016 (Stand am 15. Juli 2020)
+vom 29. November 2016 (Stand am 1. Februar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -31,13 +31,15 @@ Die Förderung der musikalischen Bildung hat zum Ziel, Kinder und Jugendliche be
 
 ###### Art. 2 Grundsätze
 
-<sup>1</sup> Für Vorhaben, die nach Artikel 12 Absatz 2 KFG unterstützt werden, können nicht zusätzlich Beiträge nach der vorliegenden Verordnung beantragt werden.[^3]
+<sup>1</sup> Für Vorhaben, die nach Artikel 12 Absatz 2 KFG unterstützt werden, können nicht zusätzlich Finanzhilfen nach der vorliegenden Verordnung beantragt werden.[^3]
 
 <sup>2</sup> Es besteht kein Anspruch auf Unterstützung.
 
-###### Art. 3 Förderbereiche
+<sup>3</sup> Die Finanzhilfeempfänger müssen sich für Nachhaltigkeit, Chancengleichheit, Diversität und eine angemessene Entschädigung der professionellen Kulturschaffenden einsetzen.[^4]
 
-Es werden Beiträge für Vorhaben gewährt, welche die musikalische Bildung von Kindern und Jugendlichen durch eigenes, aktives Musizieren fördern, namentlich für Festivals und Wettbewerbe sowie für Vorhaben von Musikformationen.
+###### Art. 3[^5] Förderbereiche
+
+Es werden Finanzhilfen für Vorhaben gewährt, welche die musikalische Bildung von Kindern und Jugendlichen durch eigenes, aktives Musizieren fördern, namentlich für Festivals und Wettbewerbe sowie für Vorhaben von Musikformationen.
 
 # 3. Abschnitt: Fördervoraussetzungen
 
@@ -46,12 +48,12 @@ Es werden Beiträge für Vorhaben gewährt, welche die musikalische Bildung von 
 Die Vorhaben müssen die folgenden Voraussetzungen erfüllen:
 
 - a. Sie sind von gesamtschweizerischem Interesse nach Artikel 5.
-- b.[^4] …
+- b.[^6] …
 - c. Sie finden im ausserschulischen Bereich nach Artikel 6 statt.
 - d. Sie richten sich an Teilnehmerinnen und Teilnehmer, die mehrheitlich unter 26 Jahre alt sind.
 - e. Sie sind fachlich fundiert.
 - f. Sie sind angemessen organisiert und finanziert.
-- f<sup>bis</sup>.[^5] Sie verfügen über eine dem Format angemessene Mindestzahl an Teilnehmerinnen und Teilnehmern.
+- f<sup>bis</sup>.[^7] Sie verfügen über eine dem Format angemessene Mindestzahl an Teilnehmerinnen und Teilnehmern.
 - g. Sie werden in der Schweiz durchgeführt.
 
 ###### Art. 5 Gesamtschweizerisches Interesse
@@ -60,7 +62,7 @@ Die Vorhaben müssen die folgenden Voraussetzungen erfüllen:
 
 Von gesamtschweizerischem Interesse sind Vorhaben, die mindestens eine der folgenden Voraussetzungen erfüllen:
 
-- a.[^6] Sie bringen je einen angemessenen Anteil an Teilnehmerinnen und Teilnehmern aus verschiedenen Sprachregionen der Schweiz zusammen und ermöglichen eine Begegnung zwischen den Sprach- und Kulturgemeinschaften.
+- a.[^8] Sie bringen je einen angemessenen Anteil an Teilnehmerinnen und Teilnehmern aus verschiedenen Sprachregionen der Schweiz zusammen und ermöglichen eine Begegnung zwischen den Sprach- und Kulturgemeinschaften.
 - b. Sie werden in mehreren Sprachregionen der Schweiz durchgeführt.
 
 <sup>2</sup>
@@ -76,7 +78,7 @@ Erfüllt ein Vorhaben nur eine der Voraussetzungen nach Absatz 1, so muss es zus
 
 <sup>2</sup> Zum ordentlichen Schulunterricht zählt auch der Unterricht in fakultativen Schulfächern, soweit sie in den Zuständigkeitsbereich der Kantone, Städte und Gemeinden fallen.
 
-# 4. Abschnitt: Förderkriterien und Bemessung der Beiträge
+# 4. Abschnitt: Förderkriterien und Bemessung der Finanzhilfen[^9]
 
 ###### Art. 7 Förderkriterien
 
@@ -92,34 +94,36 @@ Die Vorhaben werden nach folgenden Kriterien beurteilt:
 
 <sup>2</sup> Das Bundesamt für Kultur (BAK) achtet auf eine angemessene Verteilung der Beiträge auf die verschiedenen Musiksparten.
 
-###### Art. 8 Bemessung und Art der Gewährung der Beiträge
+###### Art. 8 Bemessung und Art der Gewährung der Finanzhilfen[^10]
 
-<sup>1</sup> Die Beiträge betragen höchstens 30 Prozent der Kosten und höchstens 250 000 Franken pro Vorhaben.[^7]
+<sup>1</sup> Die Finanzhilfen betragen höchstens 30 Prozent der Kosten und höchstens 250 000 Franken pro Vorhaben.[^11]
 
 <sup>2</sup>
 
 Nicht anrechenbar sind namentlich die Kosten für:
 
-- a.[^8] Teilnehmerinnen und Teilnehmer ab 26 Jahren;
-- b.[^9] Teilnehmerinnen und Teilnehmer ohne Wohnsitz in der Schweiz;
+- a.[^12] Teilnehmerinnen und Teilnehmer ab 26 Jahren;
+- b.[^13] Teilnehmerinnen und Teilnehmer ohne Wohnsitz in der Schweiz;
 - c. Kompositionsaufträge;
 - d. die Produktion von Tonträgern.
 
 <sup>3</sup> Freiwilligenarbeit kann als Eigenleistung mit höchstens 10 Prozent der Gesamtkosten berücksichtigt werden.
 
-<sup>4</sup> Die Beiträge können in Form von Defizitgarantien gewährt werden.
+<sup>4</sup> Die Finanzhilfen können in Form von Defizitgarantien gewährt werden.[^14]
 
 # 5. Abschnitt: Verfahren und weitere Bestimmungen
 
 ###### Art. 9 Verfahren
 
-<sup>1</sup> Das BAK entscheidet über die Ausrichtung der Beiträge. Zur fachlichen Beurteilung der Gesuche kann es Expertinnen und Experten beiziehen.
+<sup>1</sup> Das BAK entscheidet über die Ausrichtung der Finanzhilfen. Zur fachlichen Beurteilung der Gesuche kann es Expertinnen und Experten beiziehen.[^15]
 
-<sup>2</sup> Gesuche um Ausrichtung von Beiträgen sind dem BAK jeweils bis zum 1. September einzureichen.[^10]
+<sup>2</sup> Gesuche um Ausrichtung von Finanzhilfen sind dem BAK einzureichen.[^16]
+
+<sup>2bis</sup> Für die Ausrichtung der Finanzhilfen kann das BAK Ausschreibungen durchführen. Es kommuniziert in der Ausschreibung die Eingabefristen.[^17]
 
 <sup>3</sup> Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
 
-<sup>4</sup> Besteht ein Vorhaben seit mindestens zehn Jahren und wurde es mindestens fünf Mal durchgeführt, so kann das BAK mit den Empfängerinnen und Empfängern von Finanzhilfen Leistungsvereinbarungen abschliessen. Es legt darin insbesondere die Höhe der Finanzhilfen und die von den Empfängern zu erbringenden Leistungen fest.[^11]
+<sup>4</sup> Das BAK kann mit den Finanzhilfeempfängern Leistungsvereinbarungen abschliessen. Es legt darin insbesondere die Höhe der Finanzhilfen und die von den Finanzhilfeempfängern zu erbringenden Leistungen fest.[^18]
 
 ###### Art. 10 Vorrangregel
 
@@ -127,33 +131,41 @@ Es wird denjenigen Gesuchen der Vorrang gegeben, welche die Kriterien in einer G
 
 ###### Art. 11 Auflagen
 
-Die Empfängerinnen und Empfänger von Beiträgen sind verpflichtet:
+Die Finanzhilfeempfänger sind verpflichtet:[^19]
 
 - a. die Unterstützung durch das BAK bekannt zu machen;
 - b. dem BAK alle notwendigen Auskünfte in Zusammenhang mit dem unterstützten Vorhaben zu erteilen;
 - c. dem BAK wesentliche Änderungen des unterstützten Vorhabens unverzüglich mitzuteilen.
 
-# 6. Abschnitt: Schlussbestimmungen[^12]
+# 6. Abschnitt: Schlussbestimmungen[^20]
 
-###### Art. 11a[^13] Übergangsbestimmung zur Änderung vom 12. Juni 2020
+###### Art. 11a[^21] Übergangsbestimmung zur Änderung vom 23. Dezember 2024
 
-Für Verfahren, die bei Inkrafttreten der Änderung vom 12. Juni 2020 nicht abgeschlossen sind, gilt das bisherige Recht.
+Für Verfahren, die bei Inkrafttreten der Änderung vom 23. Dezember 2024 nicht abgeschlossen sind, gilt das bisherige Recht.
 
-###### Art. 12 Inkrafttreten[^14]
+###### Art. 12 Inkrafttreten[^22]
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 [^1]: SR 442.1
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^3]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^4]: Aufgehoben durch Ziff. I der V des EDI vom 12. Juni 2020, mit Wirkung seit 15. Juli 2020 (AS 2020 2593).
-[^5]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^6]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^7]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^4]: Eingefügt durch Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^6]: Aufgehoben durch Ziff. I der V des EDI vom 12. Juni 2020, mit Wirkung seit 15. Juli 2020 (AS 2020 2593).
+[^7]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
 [^8]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^9]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^10]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^11]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^11]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
 [^12]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^13]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
-[^14]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
+[^13]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
+[^14]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^16]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^17]: Eingefügt durch Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^18]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
+[^21]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020 (AS 2020 2593). Fassung gemäss Ziff. I der V des EDI vom 23. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 13).
+[^22]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2593).
