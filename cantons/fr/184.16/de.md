@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/8077/show_as_json"
+version: "2025-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.16/versions/8123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)
 
-vom 24.06.2019 (Fassung in Kraft getreten am 01.12.2024)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.02.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -167,7 +167,7 @@ beschliesst:
 
 <sup>3</sup> Er erklärt die Regeln über die Integration der Quellen und die verschiedenen Hierarchien, die eingesetzt werden müssen, für gültig. Er stellt sicher, dass die Abläufe und die Bearbeitung der zugehörigen Daten fortlaufend verbessert werden.
 
-<sup>4</sup> Der Ausschuss für die Datenqualität setzt sich aus mindestens drei Mitgliedern zusammen, darunter die oder der Datenqualitätsverantwortliche des kantonalen Bezugssystems, die oder der in Artikel A2-3 erwähnt wird. Er wird von der Person, die für die Daten von Registern und speziellen Dienste im Amt für Statistik (StatA) verantwortlich ist, präsidiert.
+<sup>4</sup> Der Ausschuss für die Datenqualität setzt sich aus mindestens drei Mitgliedern zusammen, darunter die oder der Datenqualitätsverantwortliche des kantonalen Bezugssystems, die oder der in Artikel A2-3 erwähnt wird. Er wird von der Person, die für die Registerdaten und speziellen Projekte im Amt für Statistik und Daten (das Amt) verantwortlich ist, präsidiert.
 
 ###### Art. A1-3 Ausschuss für die bestimmungsgemässe Verwendung der Referenzdaten
 
@@ -228,7 +228,7 @@ beschliesst:
 - b) das Erarbeiten von fachlichen Regeln, die es erlauben, die Hierarchien zwischen den Datenquellen anzupassen und bei Divergenzen zur Identität, zum Umfang oder zu den Attributen der Personen zu vermitteln;
 - c) die Verbindung vom Netzwerk der Datenqualitätsverantwortlichen zu den Governance-Organen und zum ITA sicherstellen.
 
-<sup>2</sup> Die oder der Datenqualitätsverantwortliche des kantonalen Bezugssystems ist hierarchisch dem StatA zugewiesen. Sie oder er schickt dem Ausschuss für die Datenqualität regelmässig einen bewertenden Bericht über den Fortschritt ihrer oder seiner Arbeiten und denjenigen des Netzwerks der Datenqualitätsverantwortlichen.
+<sup>2</sup> Die oder der Datenqualitätsverantwortliche des kantonalen Bezugssystems ist hierarchisch dem Amt zugewiesen. Sie oder er schickt dem Ausschuss für die Datenqualität regelmässig einen bewertenden Bericht über den Fortschritt ihrer oder seiner Arbeiten und derjenigen des Netzwerks der Datenqualitätsverantwortlichen.
 
 ###### Art. A2-4 Netzwerk der Datenqualitätsverantwortlichen
 
@@ -368,7 +368,7 @@ beschliesst:
 
 ###### Art. A4-7 Bearbeitung der Daten zu Zwecken, die nicht personengebunden sind
 
-<sup>1</sup> Auf Entscheid des Staatsrats oder einer Direktion kann das StatA die Daten des kantonalen Bezugssystems gemäss den Bestimmungen der Gesetzgebung über die Statistik und über den Datenschutz für statistische, Planungs- oder wissenschaftliche Forschungszwecke bearbeiten.
+<sup>1</sup> Auf Entscheid des Staatsrats oder einer Direktion kann das Amt die Daten des kantonalen Bezugssystems gemäss den Bestimmungen der Gesetzgebung über die Statistik und über den Datenschutz für statistische, Planungs- oder wissenschaftliche Forschungszwecke bearbeiten.
 
 # A5 ANHANG 5 – Sicherheit, Datenschutz und Aufsicht (Art. 10)
 
@@ -409,6 +409,9 @@ beschliesst:
 | 31.01.2022 | Art. A5-3 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 | 06.07.2023 | Art. A5-1 Abs. 1 | geändert | 01.08.2023 | 2023_062 |
 | 05.11.2024 | Art. A2-1 Abs. 1, b), 5. | geändert | 01.12.2024 | 2024_087 |
+| 07.01.2025 | Art. A1-2 Abs. 4 | geändert | 01.02.2025 | 2025_003 |
+| 07.01.2025 | Art. A2-3 Abs. 2 | geändert | 01.02.2025 | 2025_003 |
+| 07.01.2025 | Art. A4-7 Abs. 1 | geändert | 01.02.2025 | 2025_003 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -420,9 +423,12 @@ beschliesst:
 | Art. 10 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 10 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 12 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. A1-2 Abs. 4 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. A2-1 Abs. 1, b), 5. | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. A2-3 Abs. 2 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. A2-5 Abs. 1, f) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A3-1 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. A4-7 Abs. 1 | geändert | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. A5-1 Abs. 1 | geändert | 06.07.2023 | 01.08.2023 | 2023_062 |
 | Art. A5-3 | Titel geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. A5-3 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
