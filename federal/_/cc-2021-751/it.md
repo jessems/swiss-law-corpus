@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/751"
 title: "Ordinanza del 3 novembre 2021 concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA)"
 short: "OIBDTA"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2021-751-20250101-it-xml-3.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2021-751-20250201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente Identitas AG e la banca dati <br>sul traffico di anima
 
 (OIBDTA)
 
-del 3 novembre 2021 (Stato 1° gennaio 2025)
+del 3 novembre 2021 (Stato 1° febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -464,7 +464,8 @@ I seguenti sistemi d’informazione possono acquisire i dati dalla BDTA tramite 
 - f. calcolatore di UBG;
 - g. eTransit;
 - h. Fleko;
-- i. RiBeS.
+- i. RiBeS;
+- j.[^49] sistema d’informazione e documentazione sui grandi predatori (GRIDS).
 
 # Capitolo 4: Calcolatore di UBG
 
@@ -485,9 +486,9 @@ Il calcolatore di UBG può acquisire i seguenti dati da altri sistemi d’inform
 
 <sup>1</sup>
 
-Per gli animali della specie bovina, i bufali, i bisonti e gli equidi Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 dell’ordinanza del 23 ottobre 2013[^49] sui pagamenti diretti (OPD):
+Per gli animali della specie bovina, i bufali, i bisonti e gli equidi Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 dell’ordinanza del 23 ottobre 2013[^50] sui pagamenti diretti (OPD):
 
-- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^50]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
+- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^51]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
 - b. per le aziende con pascoli comunitari e le aziende d’estivazione secondo gli articoli 8 e 9 OTerm, senza bisonti: l’effettivo di animali determinante e l’effettivo al 25 luglio, con un elenco di tutti i singoli animali;
 - c. l’evoluzione dell’effettivo durante i periodi di calcolo di cui all’articolo 36 OPD in aziende gestite durante tutto l’anno, aziende con pascoli comunitari e aziende d’estivazione.
 
@@ -497,21 +498,21 @@ Per gli animali della specie bovina, i bufali, i bisonti e gli equidi Identitas 
 
 <sup>4</sup> L’UFAG disciplina il calcolo dei dati e la forma in cui vanno messi a disposizione.
 
-###### Art. 43a[^51] Calcolo del numero di vacche macellate e dei rispettivi parti
+###### Art. 43a[^52] Calcolo del numero di vacche macellate e dei rispettivi parti
 
-<sup>1</sup> Identitas AG calcola annualmente il numero di vacche da latte macellate e dei rispettivi parti nonché il numero delle altre vacche macellate e dei rispettivi parti ai sensi degli articoli 36 capoverso 1<sup>bis</sup> e 37 capoversi 7 e 8 OPD[^52].
+<sup>1</sup> Identitas AG calcola annualmente il numero di vacche da latte macellate e dei rispettivi parti nonché il numero delle altre vacche macellate e dei rispettivi parti ai sensi degli articoli 36 capoverso 1<sup>bis</sup> e 37 capoversi 7 e 8 OPD[^53].
 
 <sup>2</sup> Salva i dati di cui al capoverso 1 nel calcolatore di UBG.
 
 <sup>3</sup> Li mette a disposizione dei servizi cantonali competenti, dell’UFAG e dell’Ufficio federale di statistica.
 
-###### Art. 44[^53] Calcolo dei valori UBG per animali delle specie ovina e caprina
+###### Art. 44[^54] Calcolo dei valori UBG per animali delle specie ovina e caprina
 
 <sup>1</sup>
 
-Per gli animali delle specie ovina e caprina Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 OPD[^54]:
+Per gli animali delle specie ovina e caprina Identitas AG calcola annualmente per categoria di animali e azienda detentrice di animali i dati di cui agli articoli 36 e 37 OPD[^55]:
 
-- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^55]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
+- a. per le aziende gestite durante tutto l’anno secondo l’articolo 6 OTerm[^56]: l’effettivo di animali determinante e l’effettivo al 1° gennaio, con un elenco di tutti i singoli animali;
 - b. per le aziende con pascoli comunitari e le aziende d’estivazione secondo gli articoli 8 e 9 OTerm: l’effettivo di animali determinante e l’effettivo al 25 luglio, con un elenco di tutti i singoli animali;
 - c. l’evoluzione dell’effettivo durante i periodi di calcolo di cui all’articolo 36 OPD in aziende gestite durante tutto l’anno, aziende con pascoli comunitari e aziende d’estivazione.
 
@@ -525,19 +526,19 @@ Per gli animali delle specie ovina e caprina Identitas AG calcola annualmente pe
 
 ###### Art. 45 Allestimento dell’elenco di UBG per animali della specie bovina, bufali, bisonti ed equidi
 
-Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^56], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali della specie bovina, dei bufali, dei bisonti e degli equidi. Tale elenco contiene:
+Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^57], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali della specie bovina, dei bufali, dei bisonti e degli equidi. Tale elenco contiene:
 
 - a. i dati di cui all’articolo 43 capoverso 1;
 - b. per gli animali della specie bovina, i bufali e i bisonti: i dati concernenti il tipo di utilizzazione di cui all’allegato 1 numero 1 lettera h numero 3;
-- c. per gli equidi: i dati concernenti lo scopo d’utilizzo di cui all’articolo 15 OMVet[^57].
+- c. per gli equidi: i dati concernenti lo scopo d’utilizzo di cui all’articolo 15 OMVet[^58].
 
-###### Art. 45a[^58] Allestimento dell’elenco delle vacche macellate e dei rispettivi parti
+###### Art. 45a[^59] Allestimento dell’elenco delle vacche macellate e dei rispettivi parti
 
-Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^59], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco con i dati di cui all’articolo 43*a*.
+Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^60], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco con i dati di cui all’articolo 43*a*.
 
-###### Art. 46[^60] Allestimento dell’elenco di UBG per animali delle specie ovina e caprina
+###### Art. 46[^61] Allestimento dell’elenco di UBG per animali delle specie ovina e caprina
 
-Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^61], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali delle specie ovina e caprina. Tale elenco contiene i dati di cui all’articolo 44 capoverso 1 e i dati concernenti il tipo di utilizzazione di cui all’allegato 1 numero 2 lettera h numero 3.
+Entro 15 giorni dalla scadenza dei periodi di calcolo di cui all’articolo 36 OPD[^62], Identitas AG mette a disposizione dei detentori di animali per via elettronica un elenco dei rispettivi animali delle specie ovina e caprina. Tale elenco contiene i dati di cui all’articolo 44 capoverso 1 e i dati concernenti il tipo di utilizzazione di cui all’allegato 1 numero 2 lettera h numero 3.
 
 ###### Art. 47 Messa a disposizione di uno strumento di calcolo per animali della specie bovina, bufali, bisonti ed equidi
 
@@ -546,7 +547,7 @@ Identitas AG mette a disposizione dei detentori di animali, nonché dei servizi 
 - a. l’effettivo di animali della specie bovina, di bufali, di bisonti e di equidi per categoria di animali in unità di bestiame grosso;
 - b. per l’alpeggio e l’estivazione: l’effettivo di animali della specie bovina, di bufali e di equidi per categoria di animali in carichi normali.
 
-###### Art. 48[^62] Messa a disposizione di uno strumento di calcolo per animali delle specie ovina e caprina
+###### Art. 48[^63] Messa a disposizione di uno strumento di calcolo per animali delle specie ovina e caprina
 
 Identitas AG mette a disposizione dei detentori di animali, nonché dei servizi ufficiali e di aziende, organizzazioni e organi di controllo coinvolti di cui all’articolo 34 uno strumento con cui, per un periodo a loro scelta di un anno al massimo, possono calcolare:
 
@@ -565,9 +566,9 @@ Identitas AG mette a disposizione dei detentori di animali, nonché dei servizi 
 
 ###### Art. 50 Scopo e contenuto di eTransit
 
-<sup>1</sup> eTransit è un sistema d’informazione per il rilascio e l’elaborazione di certificati d’accompagnamento elettronici per animali ad unghia fessa di cui all’articolo 12 OFE[^63].
+<sup>1</sup> eTransit è un sistema d’informazione per il rilascio e l’elaborazione di certificati d’accompagnamento elettronici per animali ad unghia fessa di cui all’articolo 12 OFE[^64].
 
-<sup>2</sup> Contiene i dati di cui all’articolo 12 capoverso 2 OFE e l’articolo 152 capoverso 1 lettera e dell’ordinanza del 23 aprile 2008[^64] sulla protezione degli animali.
+<sup>2</sup> Contiene i dati di cui all’articolo 12 capoverso 2 OFE e l’articolo 152 capoverso 1 lettera e dell’ordinanza del 23 aprile 2008[^65] sulla protezione degli animali.
 
 ###### Art. 51 Assegnazione del numero d’identificazione
 
@@ -590,15 +591,15 @@ eTransit può acquisire i seguenti dati dai sistemi d’informazione indicati qu
 
 <sup>1</sup> I detentori di animali possono rilasciare certificati d’accompagnamento elettronici.
 
-<sup>2</sup> I detentori di animali, i trasportatori e le imprese del commercio di animali possono consultare e utilizzare i certificati d’accompagnamento elettronici; durante la loro durata di validità secondo l’articolo 12*a* OFE[^65] possono completarli.
+<sup>2</sup> I detentori di animali, i trasportatori e le imprese del commercio di animali possono consultare e utilizzare i certificati d’accompagnamento elettronici; durante la loro durata di validità secondo l’articolo 12*a* OFE[^66] possono completarli.
 
-<sup>3</sup> ...[^66]
+<sup>3</sup> ...[^67]
 
 <sup>4</sup> Gli organi di polizia, come pure gli organi di controllo che controllano il trasporto di animali su incarico di terzi, possono chiedere all’UFAG l’accesso a eTransit. Dopo l’approvazione della domanda, possono consultare e utilizzare i certificati d’accompagnamento elettronici.
 
 <sup>5</sup> Il numero d’identificazione di cui all’articolo 51 funge da codice per la consultazione del certificato d’accompagnamento elettronico. L’utente deve procurarsi autonomamente tale codice.
 
-<sup>6</sup> Per svolgere i loro compiti, l’UFAG, l’USAV e i servizi cantonali competenti per l’esecuzione della legislazione in materia di epizoozie, di agricoltura, di protezione degli animali, di derrate alimentari e di agenti terapeutici possono consultare e utilizzare i certificati d’accompagnamento elettronici nonché completarli durante la loro durata di validità secondo l’articolo 12*a* OFE.[^67]
+<sup>6</sup> Per svolgere i loro compiti, l’UFAG, l’USAV e i servizi cantonali competenti per l’esecuzione della legislazione in materia di epizoozie, di agricoltura, di protezione degli animali, di derrate alimentari e di agenti terapeutici possono consultare e utilizzare i certificati d’accompagnamento elettronici nonché completarli durante la loro durata di validità secondo l’articolo 12*a* OFE.[^68]
 
 ###### Art. 55 Interfacce con altri sistemi
 
@@ -626,11 +627,11 @@ eTransit può acquisire i seguenti dati dai sistemi d’informazione indicati qu
 
 ###### Art. 58 Versamento dei contributi di eliminazione
 
-Identitas AG versa i contributi di eliminazione ai sensi dell’ordinanza del 10 novembre 2004[^68] concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale.
+Identitas AG versa i contributi di eliminazione ai sensi dell’ordinanza del 10 novembre 2004[^69] concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale.
 
 ###### Art. 59 Tassa di macellazione
 
-Identitas AG riscuote la tassa di macellazione di cui all’articolo 38*a* OFE[^69] e la versa all’USAV.
+Identitas AG riscuote la tassa di macellazione di cui all’articolo 38*a* OFE[^70] e la versa all’USAV.
 
 ###### Art. 60 Conservazione e archiviazione dei dati
 
@@ -638,7 +639,7 @@ Identitas AG riscuote la tassa di macellazione di cui all’articolo 38*a* OFE[^
 
 <sup>2</sup> Conserva i dati di eTransit relativi ai certificati d’accompagnamento elettronici per 3 anni.
 
-<sup>3</sup> L’archiviazione dei dati è retta dalle disposizioni della legge del 26 giugno 1998[^70] sull’archiviazione.
+<sup>3</sup> L’archiviazione dei dati è retta dalle disposizioni della legge del 26 giugno 1998[^71] sull’archiviazione.
 
 <sup>4</sup> Non appena cessa di svolgere un compito per la Confederazione, Identitas AG consegna i dati all’Archivio federale.
 
@@ -679,7 +680,7 @@ Gli emolumenti di cui all’articolo 45*b* capoverso 3 LFE servono esclusivament
 
 <sup>3</sup> Se nell’allegato 2 non è definita alcuna aliquota, gli emolumenti sono calcolati in base al tempo impiegato. La tariffa oraria ammonta a 75–200 franchi a seconda delle conoscenze specialistiche richieste al personale incaricato.
 
-<sup>4</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^71] sugli emolumenti.
+<sup>4</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^72] sugli emolumenti.
 
 ###### Art. 63 Fatturazione e decisione sugli emolumenti
 
@@ -786,7 +787,7 @@ Per gli animali della specie bovina, i bufali e i bisonti devono essere trasmess
   - 3. numero d’identificazione dell’animale,
   - 4. data di macellazione,
   - 5. data della notifica;
-  - 6. risultato della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM[^72], se rilevato,
+  - 6. risultato della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM[^73], se rilevato,
   - 7. numero BDTA del richiedente, se si intende far valere la macellazione nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM;
 - f.
   alla morte di un animale:
@@ -966,7 +967,7 @@ Per gli equidi devono essere trasmessi i seguenti dati:
   - 7. eventuale castrazione conformemente al passaporto per equide,
   - 8. data d’importazione,
   - 9.
-    scopo d’utilizzo di cui all’articolo 15 OMVet[^73]:
+    scopo d’utilizzo di cui all’articolo 15 OMVet[^74]:
     - – animale da reddito
     - – animale da compagnia conformemente al passaporto per equide,
   - 10.
@@ -1127,20 +1128,20 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza BDTA del 26 ottobre 2011[^74];
-- 2. l’ordinanza del 28 ottobre 2015[^75] sugli emolumenti per il traffico di animali.
+- 1. l’ordinanza BDTA del 26 ottobre 2011[^75];
+- 2. l’ordinanza del 28 ottobre 2015[^76] sugli emolumenti per il traffico di animali.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^76]
+...[^77]
 
 [^1]: RS 916.40
 [^2]: RS 910.1
 [^3]: RS 916.401
 [^4]: RS 919.117.71
-[^5]: Nuovo testo giusta l’all. 4 la cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^5]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^6]: RS 916.408
 [^7]: RS 919.117.71
 [^8]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
@@ -1149,10 +1150,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: RS 919.117.71
 [^12]: RS 916.401
 [^13]: RS 916.408
-[^14]: Nuovo testo giusta l’all. 4 la cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^14]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^15]: RS 916.441.22
 [^16]: RS 812.214.4
-[^17]: Nuovo testo giusta l’all. 4 la cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^17]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^18]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 642).
 [^19]: RS 916.401
 [^20]: RS 910.341
@@ -1182,33 +1183,34 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^44]: RS 910.91
 [^45]: RS 812.212.27
 [^46]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 706).
-[^47]: Nuovo testo giusta l’all. 4 la cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^47]: Nuovo testo giusta l’all. 4 cifra II n. 9 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^48]: RS 916.408
-[^49]: RS 910.13
-[^50]: RS 910.91
-[^51]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^52]: RS 910.13
-[^53]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
-[^54]: RS 910.13
-[^55]: RS 910.91
-[^56]: RS 910.13
-[^57]: RS 812.212.27
-[^58]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^59]: RS 910.13
-[^60]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
-[^61]: RS 910.13
-[^62]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
-[^63]: RS 916.401
-[^64]: RS 455.1
-[^65]: RS 916.401
-[^66]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 760).
-[^67]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
-[^68]: RS 916.407
-[^69]: RS 916.401
-[^70]: RS 152.1
-[^71]: RS 172.041.1
-[^72]: RS 916.341
-[^73]: RS 812.212.27
-[^74]: [RU 2011 5453; 2012 6859 all. n. 1; 2013 1753, 3041 cifra I n. 13, 3999; 2014 1389, 2243 all. n. 2; 2015 4255 all. n. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 n. 2, 4543 all. n. 2; 2019 3673 cifra I; 2020 2441 all. 4 n. 9; 2021 219 all. n. 1]
-[^75]: [RU 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 n. II; 2020 5757]
-[^76]: Le mod. possono essere consultate alla RU 2021 751.
+[^49]: Introdotta dall’all. n. 3 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^50]: RS 910.13
+[^51]: RS 910.91
+[^52]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
+[^53]: RS 910.13
+[^54]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
+[^55]: RS 910.13
+[^56]: RS 910.91
+[^57]: RS 910.13
+[^58]: RS 812.212.27
+[^59]: Introdotto dall’all. n. 4 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
+[^60]: RS 910.13
+[^61]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
+[^62]: RS 910.13
+[^63]: In vigore dal 1° gen. 2024 (art. 69 cpv. 2).
+[^64]: RS 916.401
+[^65]: RS 455.1
+[^66]: RS 916.401
+[^67]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 760).
+[^68]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 760).
+[^69]: RS 916.407
+[^70]: RS 916.401
+[^71]: RS 152.1
+[^72]: RS 172.041.1
+[^73]: RS 916.341
+[^74]: RS 812.212.27
+[^75]: [RU 2011 5453; 2012 6859 all. n. 1; 2013 1753, 3041 cifra I n. 13, 3999; 2014 1389, 2243 all. n. 2; 2015 4255 all. n. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 n. 2, 4543 all. n. 2; 2019 3673 cifra I; 2020 2441 all. 4 n. 9; 2021 219 all. n. 1]
+[^76]: [RU 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 cifra II; 2020 5757]
+[^77]: Le mod. possono essere consultate alla RU 2021 751.
