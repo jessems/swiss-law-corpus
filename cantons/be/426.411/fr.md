@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/242406/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection du patrimoine (OPat)
-du 25.10.2000 (état au 01.11.2021)
+du 25.10.2000 (état au 01.02.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 37 de la loi du 8 septembre 1999 sur la protection du patrimoine
@@ -23,8 +23,7 @@ vu l'article 37 de la loi du 8 septembre 1999 sur la protection du patrimoine
 arrête:
 
 1 Dispositions générales
-Art. 1
-Collaboration entre le canton et les communes
+Art. 1 Collaboration entre le canton et les communes
 1
 Les services spécialisés cantonaux et les services compétents des communes s'informent mutuellement en temps voulu des affaires qu'ils traitent en
 matière de protection du patrimoine, dans les limites de leurs compétences et
@@ -33,8 +32,7 @@ de leurs obligations légales.
 
 Si cette mesure est possible et indiquée, ils se consultent avant de prendre
 des décisions importantes dans ce domaine.
-Art. 2
-Collaboration avec des organisations
+Art. 2 Collaboration avec des organisations
 1
 Les organisations qui s'occupent principalement de la sauvegarde du patrimoine peuvent, conformément au but qu'elles se sont fixé et dans les limites de
 leurs possibilités, aider notamment les communes à accomplir les tâches qui
@@ -66,8 +64,7 @@ RSB 721.0
 Le recours à des organisations au sens des alinéas 1 et 2 ne dispense pas
 les communes de consulter les services cantonaux spécialisés dans les cas
 prévus par la loi.
-Art. 3
-Recensement et examen
+Art. 3 Recensement et examen
 1
 Les services chargés de recenser et d'examiner des objets prennent contact
 en temps utile avec les propriétaires afin de convenir d'une date et d'un mode
@@ -77,8 +74,7 @@ brève visite extérieure de l'objet.
 
 Les propriétaires privés d'un objet peuvent faire valoir par écrit des dommages causés lors du recensement et de l'examen, auprès de l'autorité qui a
 ordonné les travaux.
-Art. 4
-Protection contre les dégâts et la destruction
+Art. 4 Protection contre les dégâts et la destruction
 1
 Des mesures de protection peuvent être prises, si après y avoir été invité par
 écrit, le ou la propriétaire d'un bien du patrimoine menacé ne confirme pas par
@@ -88,8 +84,7 @@ sans que rien n'ait été entrepris.
 2
 
 Les recours formés contre des mesures de protection entreprises par les autorités n'ont pas d'effet suspensif.
-Art. 5
-Recherche
+Art. 5 Recherche
 1
 Le canton participe aux travaux de recherche fondamentale en matière de
 protection du patrimoine, notamment aux ouvrages «Monuments d'art et d'histoire de la Suisse», publié par la Société d'Histoire de l'Art en Suisse, et
@@ -108,8 +103,7 @@ prestations qu'il doit fournir conformément au contrat. *
 426.411
 
 2 Liste du patrimoine mobilier
-Art. 6
-Champ d'application
+Art. 6 Champ d'application
 1
 La liste du patrimoine mobilier comprend les biens du patrimoine mobilier qui
 appartiennent au canton ou à ses institutions de droit public ainsi qu'à des collectivités de droit public au sens de la loi sur les communes.
@@ -121,18 +115,12 @@ La liste comprend en outre les biens du patrimoine mobilier qui appartiennent
 
 Sont réservés les objets détenus à titre temporaire ou permanent en prêt ou
 en dépôt par des institutions au sens des alinéas 1 et 2.
-Art. 7
-
-Groupes de biens du patrimoine et services compétents du canton
+Art. 7 Groupes de biens du patrimoine et services compétents du canton
 1
 Les services compétents du canton sont
-a
-
-les Archives de l'Etat pour les fonds d'archives (documents, plans, cartes,
-photos, supports de données électroniques, etc.) et de bibliothèques,
-sous réserve de la lettre b,
-b
-l'Office des affaires communales et de l'organisation du territoire pour les
+a * les Archives de l'Etat pour les fonds d'archives (documents, plans, cartes,
+photos, etc.), sous réserve de la lettre b,
+b * l'Office des affaires communales et de l'organisation du territoire pour les
 archives des 20e et 21e siècles des collectivités de droit public au sens de
 la loi du 16 mars 1998 sur les communes (LCo)3),
 c
@@ -141,8 +129,7 @@ les découvertes archéologiques (Service archéologique) et d'autres biens
 (Service cantonal des monuments historiques).
 2
 La coordination incombe à l'Office de la culture.
-Art. 8
-Tenue de la liste
+Art. 8 Tenue de la liste
 1
 Les services compétents du canton dressent la liste des groupes de biens du
 patrimoine mobilier qui leur sont attribués.
@@ -153,6 +140,7 @@ Les listes sont publiques, sous réserve de la législation concernant la protec
 
 S'il y a désaccord à propos de l'admission d'un bien du patrimoine mobilier
 sur la liste ou à propos du caractère patrimonial d'un objet, la Direction compétente en la matière ou la Chancellerie d'Etat tranche. *
+
 3)
 
 RSB 170.11
@@ -161,8 +149,7 @@ RSB 170.11
 
 4
 
-Art. 9
-Listes et inventaires de tiers
+Art. 9 Listes et inventaires de tiers
 1
 Les services compétents du canton peuvent autoriser des listes et des inventaires de tiers qui satisfont aux exigences à faire partie intégrante de la liste
 qu'ils ont dressée eux-mêmes.
@@ -176,8 +163,7 @@ protection du patrimoine. Dans ce cas, l'article 8, alinéa 3 s'applique par ana
 Un exemplaire des listes et des inventaires de tiers visés à l'alinéa 1 doit être
 déposé au service compétent du canton. Toute dérogation à cette obligation
 relève du service compétent du canton. *
-Art. 10
-Autorisation et obligation d'information
+Art. 10 Autorisation et obligation d'information
 1
 Si un bien du patrimoine mobilier recensé doit être déplacé durablement hors
 du canton de Berne, il y a lieu de requérir l'approbation de la Direction compétente en la matière ou de la Chancellerie d'Etat.
@@ -185,8 +171,7 @@ du canton de Berne, il y a lieu de requérir l'approbation de la Direction comp�
 
 Les autres actes juridiques qui ne portent pas atteinte aux caractéristiques du
 bien ni à sa disponibilité dans le canton de Berne doivent être signalés au service compétent du canton.
-Art. 11
-Procédure en cas de perte ou d'irrégularités
+Art. 11 Procédure en cas de perte ou d'irrégularités
 1
 Si des propriétaires ou des tiers constatent la perte d'un bien du patrimoine
 mobilier recensé, ils doivent en avertir immédiatement le service compétent du
@@ -199,8 +184,7 @@ la perte d'un bien du patrimoine recensé ou d'autres irrégularités.
 
 3 Classement
 3.1 Patrimoine immobilier
-Art. 12
-Classement avec l'accord des propriétaires
+Art. 12 Classement avec l'accord des propriétaires
 1
 Les classements de biens du patrimoine immobilier avec l'accord des propriétaires interviennent par contrats de droit public conclus pour le canton par l'Office de la culture.
 
@@ -211,9 +195,7 @@ Les classements de biens du patrimoine immobilier avec l'accord des propriétair
 2
 
 Les contrats fixent, outre les limites géographiques et l'étendue de la protection, la marche à suivre en cas de transformation des biens du patrimoine immobilier classés.
-Art. 13
-
-Classement d'office
+Art. 13 Classement d'office
 1. Procédure
 1
 La demande formelle de classement d'office au Conseil-exécutif incombe toujours à la Direction de l'instruction publique et de la culture. *
@@ -227,20 +209,17 @@ Conseil-exécutif en même temps que sa demande. *
 Elle peut compléter la demande par un rapport de la commission spécialisée
 compétente. Pour les classements visés à l'article 15, alinéa 3 (absence d'inscription dans un inventaire) et alinéa 4 (détails d'architecture intérieure, agencement des pièces et équipements fixes d'un bien du patrimoine immobilier appartenant à des particuliers) de la loi sur la protection du patrimoine, ce rapport
 est obligatoire. *
-Art. 14
-2. Transformations
+Art. 14 2. Transformations
 1
 Les transformations opérées sur des biens du patrimoine immobilier classés
 d'office requièrent une autorisation écrite de l'Office de la culture, si elles
 touchent l'étendue de la protection fixée dans la décision de classement.
-Art. 15
-3. Rétablissement
+Art. 15 3. Rétablissement
 1
 L'autorité de la police des constructions statue sur le rétablissement du bien
 dans l'état conforme au droit (art. 17, al. 3 LPat4)) après entente avec l'Office de
 la culture.
-Art. 16
-4. Annulation et modification du classement
+Art. 16 4. Annulation et modification du classement
 1
 L'annulation ou la modification du classement d'office sont soumises par analogie à la procédure visée à l'article 13.
 2
@@ -279,14 +258,11 @@ L'Office de la culture communique au fur et à mesure les modifications de la
 liste aux préfectures et aux communes.
 
 4 Archéologie
-Art. 19
-Service spécialisé compétent
+Art. 19 Service spécialisé compétent
 1
 Le Service archéologique de l'Office de la culture est le service spécialisé
 compétent pour le domaine de l'archéologie dans le canton de Berne.
-Art. 20
-
-Fouilles
+Art. 20 Fouilles
 1. Etendue, planification et réalisation
 1
 L'étendue des fouilles est délimitée par les besoins de l'étude scientifique.
@@ -303,14 +279,12 @@ Les fouilles doivent être réalisées dans les délais convenus.
 
 426.411
 
-Art. 21
-2. Retardement des travaux de construction
+Art. 21 2. Retardement des travaux de construction
 1
 Les fouilles réalisées conformément à l'article 20 ou en vertu de l'article 10f
 de la loi sur les constructions5) ne justifient aucune obligation d'indemnisation
 en cas de retardement des travaux de construction.
-Art. 22
-Participation financière
+Art. 22 Participation financière
 1
 La participation financière des communes ou d'autres organismes chargés de
 tâches publiques au sens de l'article 24, alinéa 3 de la loi sur la protection du
@@ -328,8 +302,7 @@ qu'une contribution infime aux frais du projet dans son ensemble. *
 
 La participation financière est toujours fixée par décision de la Direction de
 l'instruction publique et de la culture. *
-Art. 23
-Autorisations
+Art. 23 Autorisations
 1
 Les autorisations visées à l'article 25 de la loi sur la protection du patrimoine 7)
 sont délivrées par le Service archéologique.
@@ -337,8 +310,7 @@ sont délivrées par le Service archéologique.
 
 Il n'existe aucun droit aux autorisations.
 
-Art. 24
-Présentation des découvertes archéologiques
+Art. 24 Présentation des découvertes archéologiques
 1
 Le Service archéologique collabore avec les musées du canton de Berne
 pour la présentation des découvertes archéologiques.
@@ -361,8 +333,7 @@ RSB 426.41
 
 8
 
-Art. 25
-Indemnisation
+Art. 25 Indemnisation
 1
 L'organe compétent en matière de finances fixe par décision l'indemnisation
 versée aux auteurs de la découverte (art. 26, al. 3 LPat8)).
@@ -382,8 +353,7 @@ Les indemnités (art. 28 LPat9)) sont toujours financées avec des fonds ordinai
 
 5.2 Aides financières pour la conservation et la restauration de
 monuments historiques
-Art. 27
-Service spécialisé compétent
+Art. 27 Service spécialisé compétent
 1
 Le Service cantonal des monuments historiques de l'Office de la culture est le
 service spécialisé auquel est dévolue la compétence en matière d'aides financières pour la conservation et la restauration des monuments historiques.
@@ -408,8 +378,7 @@ RSB 426.41
 
 426.411
 
-Art. 28
-Travaux et mesures subventionnables
+Art. 28 Travaux et mesures subventionnables
 1
 Une aide financière pour la conservation et la restauration de monuments historiques est envisageable
 a
@@ -436,8 +405,7 @@ par le Service cantonal des monuments historiques.
 
 Il n'existe aucun droit à des aides financières.
 
-Art. 29
-Travaux et mesures non subventionnables
+Art. 29 Travaux et mesures non subventionnables
 1
 Aucune aide financière n'est versée
 a
@@ -450,9 +418,7 @@ mise en place de nouveaux équipements;
 pour des travaux d'entretien qui n'apportent pas de meilleures garanties
 pour la conservation de l'objet ou qui ne contribuent pas à éviter un danger immédiat pour la conservation de sa substance historique.
 
-Art. 30
-
-Calcul des aides financières
+Art. 30 Calcul des aides financières
 a En général
 1
 Les aides financières correspondent en général à un pourcentage des frais
@@ -471,10 +437,7 @@ périodiquement par le Conseil-exécutif.
 
 Si le décompte détaillé fait état d'une augmentation ou d'une diminution des
 frais considérable, les subventions promises peuvent être augmentées ou diminuées.
-Art. 31
-
-b Subvention aux frais supplémentaires et prise en charge des
-frais
+Art. 31 b Subvention aux frais supplémentaires et prise en charge des frais
 1
 Si le Service cantonal des monuments historiques exige des maîtres de l'ouvrage que certaines mesures soient exécutées d'une certaine manière et qu'il
 en découle une augmentation considérable des frais, ceux-ci peuvent être partiellement ou totalement pris en charge.
@@ -489,8 +452,7 @@ les frais de conservation et de restauration de monuments historiques
 d'une faible valeur d'utilisation,
 les frais engendrés par des études préalables et des projets alternatifs.
 
-Art. 32
-c Aides financières réduites
+Art. 32 c Aides financières réduites
 1
 Les aides financières peuvent être réduites ou supprimées,
 a
@@ -499,8 +461,7 @@ b
 si l'entretien du monument historique a manifestement été négligé,
 s'il y a double subventionnement.
 
-Art. 33
-Renonciation au classement
+Art. 33 Renonciation au classement
 1
 Il est possible de renoncer à l'exigence du classement facultatif ou d'office
 d'un objet pour l'octroi d'une aide financière,
@@ -512,8 +473,7 @@ francs au total,
 s'il s'agit de mesures d'aménagement du site telles que des pavages ou
 des travaux similaires.
 
-Art. 34
-Diminution des aides financières
+Art. 34 Diminution des aides financières
 1
 Les aides financières promises peuvent être diminuées ou supprimées si les
 charges et les conditions auxquelles elle sont subordonnées ne sont pas remplies.
@@ -521,6 +481,7 @@ charges et les conditions auxquelles elle sont subordonnées ne sont pas remplie
 
 Le remboursement des aides financières dans les cas prévus par la loi (art.
 32 LPat10)) est réservé.
+
 10)
 
 RSB 426.41
@@ -530,8 +491,7 @@ RSB 426.41
 426.411
 
 5.3 Autres aides financières
-Art. 35
-Conservation et restauration du patrimoine mobilier
+Art. 35 Conservation et restauration du patrimoine mobilier
 1
 Les services compétents du canton visés à l'article 7 peuvent promettre ou
 solliciter des aides financières pour la conservation et la restauration de biens
@@ -544,15 +504,13 @@ les subventions versées par d'autres services ou des tiers.
 
 Les dispositions des articles 28 à 34 s'appliquent par analogie.
 
-Art. 36
-Autres buts
+Art. 36 Autres buts
 1
 Les aides financières destinées à d'autres buts (art. 29, al. 1, lit. b, c et d
 LPat11)) sont promises ou sollicitées cas par cas par l'Office de la culture.
 
 6 Organisation
-Art. 37
-Services compétents du canton
+Art. 37 Services compétents du canton
 1
 Sauf disposition contraire de la présente ordonnance, la Direction de l'instruction publique et de la culture, avec son Office de la culture, est le service compétent du canton pour tout ce qui touche à la protection du patrimoine. *
 2
@@ -562,8 +520,7 @@ monuments historiques et le Service archéologique.
 3
 
 Les compétences des services cantonaux et communaux prévues dans la législation sur les constructions sont réservées.
-Art. 38
-Délégation de tâches aux communes
+Art. 38 Délégation de tâches aux communes
 1
 La délégation de tâches aux communes (art. 36, al. 2 LPat 12)) suppose que
 celles-ci disposent d'un service spécialisé doté des compétences et de l'infrastructure nécessaires.
@@ -587,10 +544,7 @@ RSB 426.41
 
 12
 
-Art. 39
-
-Commissions d'experts pour la protection du patrimoine et pour
-l'archéologie
+Art. 39 Commissions d'experts pour la protection du patrimoine et pour l'archéologie
 1. Composition
 1
 Sur proposition de la Direction de l'instruction publique et de la culture, le
@@ -608,8 +562,7 @@ Exceptionnellement, les commissions d'experts peuvent faire appel à des experts
 L'indemnité versée aux membres des commissions est régie par l'ordonnance
 du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
 membres des commissions cantonales13).
-Art. 40
-2. Tâches
+Art. 40 2. Tâches
 1
 Les commissions d'experts conseillent la Direction de l'instruction publique et
 de la culture pour les questions fondamentales relevant de la protection du patrimoine et de l'archéologie. *
@@ -640,7 +593,8 @@ RSB 152.256
 
 6a Représentants et représentantes du canton dans les
 organisations *
-Art. 40a * Nomination
+Art. 40a *
+Nomination
 1
 La Direction de l'instruction publique et de la culture nomme les représentants
 et les représentantes du canton dans les organes de direction des organisations qui s'occupent principalement de la sauvegarde du patrimoine. *
@@ -648,7 +602,8 @@ et les représentantes du canton dans les organes de direction des organisations
 
 Elle veille à une répartition équilibrée des sexes.
 
-Art. 40b * Statut juridique
+Art. 40b *
+Statut juridique
 1
 Sauf dispositions contraires particulières applicables aux organisations, le
 mandat, la limite d’âge et les tâches des représentants et des représentantes
@@ -660,12 +615,10 @@ Des personnes peuvent représenter le canton même si elles ont dépassé la lim
 être mené à son terme ou lorsque cela paraît indiqué pour d’autres raisons.
 
 7 Dispositions transitoires et dispositions finales
-Art. 41
-Liste du patrimoine mobilier
+Art. 41 Liste du patrimoine mobilier
 1
 Les conditions préalables à l'élaboration et à la gestion de la liste du patrimoine mobilier doivent être créées d'ici au 31 décembre 2001.
-Art. 42
-Classement selon l'ancien droit
+Art. 42 Classement selon l'ancien droit
 1
 Le transfert de l'inventaire des antiquités (art. 39 LPat15)) dans la liste des
 biens du patrimoine classés (art. 18) doit être terminé jusqu'au 31 décembre
@@ -674,8 +627,7 @@ biens du patrimoine classés (art. 18) doit être terminé jusqu'au 31 décembre
 
 L'article 17 de la loi sur la protection du patrimoine s'applique par analogie
 aux objets figurant dans l'inventaire des antiquités.
-Art. 43
-Modification d'actes législatifs
+Art. 43 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -696,8 +648,7 @@ RSB 170.111
 
 Ordonnance du 6 mars 1985 sur les constructions (OC)17):
 
-Art. 44
-Abrogation d'actes législatifs
+Art. 44 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -717,8 +668,7 @@ ordonnance du 24 mars 1982 sur la Commission d'archéologie (RSB
 426.432.1),
 arrêté du Conseil-exécutif du 22 mars 1921 portant interdiction de pénétrer dans les stations lacustres et d'y pratiquer des fouilles (RSB 426.481).
 
-Art. 45
-Entrée en vigueur
+Art. 45 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
@@ -761,6 +711,8 @@ Décision
 01.09.2021
 01.09.2021
 01.09.2021
+18.12.2024
+18.12.2024
 
 Entrée en vigueur
 01.01.2001
@@ -786,6 +738,8 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 01.11.2021
+01.02.2025
+01.02.2025
 
 Elément
 
@@ -816,6 +770,8 @@ Art. 39 al. 2
 Art. 39 al. 3
 Art. 40 al. 1
 Art. 40a al. 1
+Art. 7 al. 1, a
+Art. 7 al. 1, b
 
 première version
 modifié
@@ -824,6 +780,8 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -864,6 +822,8 @@ modifié
 21-067
 21-067
 21-067
+25-002
+25-002
 
 426.411
 
@@ -878,6 +838,8 @@ Texte législatif
 Art. 2 al. 2, a
 Art. 5 al. 3
 Art. 5 al. 3
+Art. 7 al. 1, a
+Art. 7 al. 1, b
 Art. 8 al. 3
 Art. 9 al. 3
 Art. 13 al. 1
@@ -902,6 +864,8 @@ Art. 40b
 08.02.2017
 21.12.2016
 01.09.2021
+18.12.2024
+18.12.2024
 29.10.2008
 29.10.2008
 01.09.2021
@@ -927,6 +891,8 @@ Entrée en vigueur
 01.04.2017
 01.01.2017
 01.11.2021
+01.02.2025
+01.02.2025
 01.01.2009
 01.01.2009
 01.11.2021
@@ -970,6 +936,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -979,6 +947,8 @@ introduit
 17-006
 17-002
 21-067
+25-002
+25-002
 08-122
 08-122
 21-067
