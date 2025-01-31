@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2498/show_as_json"
+version: "2025-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2526/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2025)
+Vom 21.03.2006 (Stand 01.02.2025)
 
 Der Regierungsrat,
 
@@ -346,28 +346,32 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 # A1. Anhang I: Aufgabenbereiche der Departemente und der Staatskanzlei (Art. 23 Abs. 2)
 
-###### Art. A1-1 Staatskanzlei
+###### Art. A1-1 \* …
+
+###### Art. A1-1a \* Staatskanzlei
 
 <sup>1</sup> Zu den Aufgaben der Staatskanzlei gehören insbesondere:
 
-- a. Sekretariat und juristische Betreuung Regierungsrat,
-- b. Koordination der Vorbereitung von Regierungsgeschäften durch die Departemente,
-- c. Controlling Regierungsgeschäfte (ohne Finanzen),
-- d. Parlamentsdienst,
-- e. Verbindung und Koordination zwischen Regierungsrat und Landrat,
-- f. Wahlen und Abstimmungen,
-- g. \* Information und Kommunikation,
-- h. juristische Beratung der Departemente ohne eigenes juristisches Personal,
-- i. \* Gesetzessammlung und amtliche Publikationen,
-- k. \* …
-- l. Koordinationsstelle Statistik,
-- m. Beglaubigungen und Apostillen,
-- n. \* …
-- o. Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
-- p. \* Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
-- q. \* Telefonie (Budget/Rechnung), Telefonzentrale,
-- r. \* Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps,
-- s. \* Öffentlichkeitsprinzip.
+- a. Regierungsgeschäfte (Vorbereitung, Protokoll, Controlling),
+- b. Beschwerdeverfahren,
+- c. Verwaltungsinterne Rechtsberatung,
+- d. Rechtssetzung (Betreuung Gesetzessammlung),
+- e. Politische Kommunikation (Unterstützung, Betreuung Newsroom, Social Media),
+- f. Kantonsmarketing (Koordination),
+- g. Digitale Transformation (Planung, Controlling),
+- h. Serviceportal und Geschäftsverwaltung (Anlaufstelle, Betreuung),
+- i. Redaktion Memorial und Vorlagen,
+- j. Organisation Landsgemeinde und Näfelser Fahrt,
+- k. Wahlen und Abstimmungen,
+- l. Politische Planung Regierung (Koordination, Controlling),
+- m. Beglaubigungen,
+- n. Amtsblatt und Staatskalender,
+- o. Infrastruktur Rathaus (Nutzung, Empfang, Telefonzentrale),
+- p. Weibeldienst und Post,
+- q. Drucksachen und Büromaterial (Einkauf, Abgabe),
+- r. Öffentlichkeitsprinzip und Statistik (Koordination),
+- s. Aussenbeziehungen Kantone, ausländische Vertretungen,
+- t. Ratssekretariat (Aufgaben gemäss Art. 62 Abs. 2 LRV).
 
 ###### Art. A1-2 Departement Finanzen und Gesundheit
 
@@ -495,23 +499,21 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 # A2. Anhang II: Detailorganisation der Departemente und der Staatskanzlei (Art. 24 Abs. 2)[^5]
 
-###### Art. A2-1 Staatskanzlei
+###### Art. A2-1 \* …
+
+###### Art. A2-1a \* Staatskanzlei
 
 <sup>1</sup> Die Staatskanzlei ist wie folgt gegliedert:
 
 - a. Staatskanzlei
-  -  Sekretariat Regierungsrat
-  -  Controlling Regierungsgeschäfte
-  -  Parlamentsdienst
-  -  kantonales Wahlbüro
-  -  Informationsdienst
-  -  Rechtsdienst
-  -  Gesetzessammlung
-  -  Weibeldienst
-  -  Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-  -  …
-  -  Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+  -  Kanzleisekretariat
+  -  Politik und Strategie
+  -  Kommunikation
   -  Digitale Verwaltung
+  -  Parlamentsdienst (Ratssekretariat gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+  -  Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+  -  Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+  -  Recht
 
 ###### Art. A2-2 \* Departement Finanzen und Gesundheit
 
@@ -893,6 +895,10 @@ SBE IX/6 318
 | 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, d. | geändert | SBE 2023 34 |
 | 27.08.2024 | 01.01.2025 | Art. A1-4 Abs. 1, f1. | eingefügt | SBE 2024 24 |
 | 27.08.2024 | 01.01.2025 | Art. A2-4 Abs. 1, b., 1.3. | geändert | SBE 2024 24 |
+| 17.12.2024 | 01.02.2025 | Art. A1-1 | aufgehoben | SBE 2024 46 |
+| 17.12.2024 | 01.02.2025 | Art. A1-1a | eingefügt | SBE 2024 46 |
+| 17.12.2024 | 01.02.2025 | Art. A2-1 | aufgehoben | SBE 2024 46 |
+| 17.12.2024 | 01.02.2025 | Art. A2-1a | eingefügt | SBE 2024 46 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -919,6 +925,7 @@ SBE IX/6 318
 | Art. 33c | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
 | Art. 36 | 08.11.2022 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 48 |
 | Art. 36 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
+| Art. A1-1 | 17.12.2024 | 01.02.2025 | aufgehoben | SBE 2024 46 |
 | Art. A1-1 Abs. 1, g. | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
 | Art. A1-1 Abs. 1, i. | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
 | Art. A1-1 Abs. 1, k. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
@@ -927,6 +934,7 @@ SBE IX/6 318
 | Art. A1-1 Abs. 1, q. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-1 Abs. 1, r. | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
 | Art. A1-1 Abs. 1, s. | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
+| Art. A1-1a | 17.12.2024 | 01.02.2025 | eingefügt | SBE 2024 46 |
 | Art. A1-2 Abs. 1, k1. | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
 | Art. A1-2 Abs. 1, q. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. A1-2 Abs. 1, t. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
@@ -944,9 +952,11 @@ SBE IX/6 318
 | Art. A1-5 Abs. 1, s. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. A1-6 Abs. 1, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
+| Art. A2-1 | 17.12.2024 | 01.02.2025 | aufgehoben | SBE 2024 46 |
 | Art. A2-1 Abs. 1, a., 0.10. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-1 Abs. 1, a., 0.10. | 29.03.2022 | 01.08.2022 | aufgehoben | SBE 2022 15 |
 | Art. A2-1 Abs. 1, a., 0.12. | 20.12.2022 | 01.01.2023 | eingefügt | SBE 2022 66 |
+| Art. A2-1a | 17.12.2024 | 01.02.2025 | eingefügt | SBE 2024 46 |
 | Art. A2-2 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-2 | 10.05.2011 | 01.06.2011 | totalrevidiert | SBE XII/2 122 |
 | Art. A2-2 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
