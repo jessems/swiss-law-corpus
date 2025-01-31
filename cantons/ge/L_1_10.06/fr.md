@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et l'adressage des bâtiments"
 lang: "fr"
-version: "2020-06-10"
-source: "https://www.lexfind.ch/tolv/239748/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 10.06: Règlement sur les noms géographiques et l'adressage des bâtim
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 10 juin 2020
+Dernières modifications au 1er février 2025
 
 Règlement sur les noms
 géographiques et l'adressage des
@@ -112,7 +112,7 @@ d) 1 représentant des Archives d'Etat de Genève(5);
 e) 1 représentant de l'Association des communes genevoises;
 f) 1 représentant de la Ville de Genève;
 g) 1 historien.
-2 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition du département.(1)
+2 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition du département. (1)
 3 Le secrétariat de la commission est assuré par la direction de l'information du territoire (9).
 4 La commission peut procéder à des auditions dans le cadre de l'instruction des dossiers qui lui sont soumis.
 Elle peut, notamment, entendre la commune directement intéressée par l'objet soumis et des experts.
@@ -147,7 +147,7 @@ nom des communes au sens de l'ordonnance fédérale.
 Art. 12
 Localités
 1 Le Conseil d'Etat est l'autorité compétente pour fixer les modifications des localités (la délimitation, le nom et
-son orthographe) au sens de l'ordonnance fédérale. Il peut déléguer cette compétence au département. (11)
+son orthographe) au sens de l'ordonnance fédérale. Il peut déléguer cette compétence au département.(11)
 2 La direction de l'information du territoire (9) coordonne les modifications du périmètre des localités avec les
 communes concernées et la Poste et les communique à l’Office fédéral de topographie. (7)
 
@@ -162,7 +162,7 @@ non habitées peuvent être dénommées si un intérêt prépondérant l'exige.
 3 Les dénominations courtes se référant à la toponymie locale sont privilégiées.
 4 Les noms de personnalités importantes décédées, en principe, depuis plus de 10 ans et qui ont marqué de
 manière pérenne l'histoire de Genève, peuvent être proposés pour dénommer des rues (artères) et des objets
-topographiques. Les noms de personnalités féminines sont privilégiés.(11)
+topographiques. Les noms de personnalités féminines sont privilégiés. (11)
 5 Sur le territoire du canton, des rues (artères) ou des objets topographiques ne doivent pas recevoir une
 dénomination identique ou de même consonance.
 6 Les noms de rues (artères) fixés sont communiqués à l’Office fédéral de la statistique, ainsi qu’aux
@@ -180,7 +180,7 @@ territoire.
 2 L'exécutif communal informe de façon appropriée ses administrés de sa proposition et s'assure d'une large
 acceptation de celle-ci.
 3 A défaut de proposition de la commune, le Conseil d'Etat arrête d'office la dénomination.
-4 Le département, soit pour lui la direction de l'information du territoire(9), fixe par voie de directive les éléments
+4 Le département, soit pour lui la direction de l'information du territoire (9), fixe par voie de directive les éléments
 du dossier de proposition.(7)
 Art. 16
 Procédure
@@ -257,6 +257,8 @@ recommandée, ordonner la pose d'office et à leurs frais d'une signalisation du
 sanctions prévues aux articles 85 et 91 de la loi sur les routes sont réservées.
 6 La direction de l'information du territoire détermine les dimensions minimales de la signalisation des adresses
 sur les bâtiments par voie de directive.
+7 L’émolument pour la vente de plaques de numérotation des bâtiments par la direction de l'information du
+territoire est fixé, par plaque, à 50 francs.(12)
 
 Chapitre VI
 
@@ -265,13 +267,12 @@ Dénomination des stations
 Art. 25(11) Compétence
 1 Le Conseil d'Etat fixe les noms des stations de bus, ainsi que des nouveaux arrêts des lignes de trolleybus et
 de tramways, dans le cadre de l'approbation du rapport d'étape annuel des Transports publics genevois, en
-application de la concession de zone délivrée par l'Office fédéral des transports aux Transports publics
-genevois.
 Source SILGENEVE PUBLIC, 4
 
 rsGE L 1 10.06: Règlement sur les noms géographiques et l'adressage des bâtiments(11) (RNGAB)
+application de la concession de zone délivrée par l'Office fédéral des transports aux Transports publics
+genevois.
 2 La dénomination des nouvelles stations de trolleybus et de tramways est approuvée par le Conseil d'Etat dans
-
 le cadre de la procédure en approbation des plans prévus aux articles 17 et suivants de la loi fédérale sur les
 chemins de fer, du 20 décembre 1957, et 11 de la loi fédérale sur les entreprises de trolleybus, du 29 mars
 1950.
@@ -319,7 +320,7 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 Art. 32
 Dispositions transitoires
 1 Dans un délai de 5 ans dès l’entrée en vigueur du présent règlement, l’office du registre foncier et de la
-mensuration officielle assure la mise en conformité aux dispositions de l'ordonnance fédérale.(11)
+mensuration officielle assure la mise en conformité aux dispositions de l'ordonnance fédérale. (11)
 2 La commission conserve sa composition actuelle jusqu'à la fin de la législature en cours.
 
 RSG
@@ -335,8 +336,6 @@ Modifications :
 3. n.t. : 13
 4. n.t. : rectification selon 7C/1, B 2 05
 (5 (note), 5, 8/1c)
-5. n.t. : rectification selon 7C/1, B 2 05
-(8/1d)
 
 Date
 d'adoption
@@ -359,13 +358,11 @@ vigueur
 
 01.08.2012
 03.09.2012
-
-04.03.2013
-
-04.03.2013
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 1 10.06: Règlement sur les noms géographiques et l'adressage des bâtiments(11) (RNGAB)
+5. n.t. : rectification selon 7C/1, B 2 05
+(8/1d)
 6. n.t. : rectification selon 7C/1, B 2 05
 (5 (note), 5, 6 (note), 6, 8/1a, 8/1b, 8/3, 9,
 10/1, 10/2, 10/3, 12/2, 15/4, 16/1, 16/2,
@@ -386,6 +383,11 @@ n.t. : intitulé du règlement, cons., 3/a, 3/f,
 5, 6, 7/1, 11, 12/1, 13/4, chap. V, 22, 23,
 24, 32/1;
 a. : 25, 26, 27 (d. : 28 >> 25)
+12. n. : 24/7
+
+04.03.2013
+
+04.03.2013
 
 15.05.2014
 
@@ -408,5 +410,9 @@ a. : 25, 26, 27 (d. : 28 >> 25)
 03.06.2020
 
 10.06.2020
+
+15.01.2025
+
+01.02.2025
 
 Source SILGENEVE PUBLIC, 6
