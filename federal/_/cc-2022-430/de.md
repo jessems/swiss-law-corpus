@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/430"
 title: "Verordnung vom 27. Juli 2022 über die Beschränkung der Verwendung von Alteplase"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/430/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2022-430-20240201-de-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/430/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2022-430-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über die Beschränkung der Verwendung von Alteplase
 
-vom 27. Juli 2022 (Stand am 1. Februar 2024)
+vom 27. Juli 2022 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -50,6 +50,9 @@ Der in Artikel 1 aufgeführte Wirkstoff darf nur für die folgenden bei Swissmed
 
 <sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Januar 2025 verlängert.[^3]
 
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. August 2025 verlängert.[^4]
+
 [^1]: SR 531
 [^2]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Website des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
 [^3]: Eingefügt durch Ziff. I der V vom 15. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 3).
+[^4]: Eingefügt durch Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 795).
