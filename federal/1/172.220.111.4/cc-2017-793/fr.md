@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20231001-fr-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20250201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la protection des données personnelles du personnel de
 
 (OPDC)
 
-du 22 novembre 2017 (État le 1<sup>er</sup> octobre 2023)
+du 22 novembre 2017 (État le 1<sup>er</sup> février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -303,13 +303,14 @@ L’IGDP comprend les modules suivants:
 - g. gestion des déplacements, pour la saisie et le décompte des déplacements, y compris les coûts de déplacement et les frais correspondants;
 - h.[^28] introduction du personnel, pour la gestion des données personnelles des nouveaux employés;
 - i.[^29] données de base servant à l’établissement des certificats de travail;
-- j.[^30] gestion des absences consécutives à une maladie ou un accident.
+- j.[^30] gestion des absences consécutives à une maladie ou un accident;
+- k.[^31] administration des données pour l’engagement de personnel afin de faire face à un surcroît de travail extraordinaire ou particulièrement urgent, notamment en faveur de l’organisation de crise de l’administration fédérale.
 
 ###### Art. 33 Traitement des données
 
 <sup>1</sup> Les services du personnel, les centres de services spécialisés dans la gestion du personnel, les services financiers, les services d’assistance technique et les domaines spécialisés de l’OFPER traitent les données de l’IGDP pour autant que l’exécution de leurs tâches l’exige.
 
-<sup>2</sup> Les employés peuvent traiter leurs propres données, notamment les données personnelles, les données relatives au temps de travail, les frais, les coordonnées bancaires et les compétences, pour autant qu’ils disposent d’un droit d’accès.
+<sup>2</sup> Les employés peuvent traiter leurs propres données, notamment les données personnelles, les données relatives au temps de travail, les frais, les coordonnées bancaires, les compétences et les données relatives aux engagements de personnel auxiliaire, pour autant qu’ils disposent d’un droit d’accès.[^32]
 
 <sup>3</sup> Les supérieurs hiérarchiques peuvent consulter et approuver les données de leurs collaborateurs, notamment les données relatives au temps de travail, les frais et les compétences, pour autant qu’ils disposent d’un droit d’accès.
 
@@ -322,11 +323,11 @@ L’IGDP comprend les modules suivants:
 Les données, y compris les données sensibles, contenues dans l’IGDP peuvent être communiquées à d’autres systèmes d’information:
 
 - a. si pour l’autre système d’information il existe une base légale pour la communication des données et une base légale formelle pour la communication de données sensibles;
-- b.[^31] si le système d’information a été annoncé au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, de la loi fédérale du 25 septembre 2020 sur la protection des données<sup></sup>[^32];
+- b.[^33] si le système d’information a été annoncé au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, de la loi fédérale du 25 septembre 2020 sur la protection des données<sup></sup>[^34];
 - c. si un règlement de traitement a été établi pour ce système d’information;
 - d. s’il n’existe pas d’exigence de sécurité accrue pour les données des employés.
 
-<sup>2</sup> La communication des données a lieu par le biais de la base centralisée des identités visée à l’art. 13 de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^33], pour autant que les données soient disponibles.
+<sup>2</sup> La communication des données a lieu par le biais de la base centralisée des identités visée à l’art. 13 de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^35], pour autant que les données soient disponibles.
 
 <sup>3</sup> La communication des données peut se faire via un distributeur.
 
@@ -346,7 +347,7 @@ Lorsqu’un employé change d’unité administrative à l’intérieur de l’a
 
 <sup>1</sup> Les accès à l’IGDP et les modifications qui y sont apportées font en permanence l’objet d’un procès-verbal.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^34]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^36]
 
 <sup>3</sup> Ils peuvent être analysés par le service compétent de l’OFPER afin de vérifier le respect des prescriptions en matière de protection des données.
 
@@ -371,17 +372,17 @@ Le système d’information pour le contrôle de gestion du personnel contient l
 - a. données relatives à la santé en lien avec les rapports de travail, notamment absences consécutives à une maladie ou un accident;
 - b. données relatives aux prestations et aux compétences.
 
-<sup>2</sup> Les données destinées au système d’information pour le contrôle de gestion du personnel sont reprises de l’IGDP.[^35]
+<sup>2</sup> Les données destinées au système d’information pour le contrôle de gestion du personnel sont reprises de l’IGDP.[^37]
 
 <sup>3</sup>
 
 Les données relatives à la gestion du temps dans le système d’information pour le contrôle de gestion du personnel sont reprises également des systèmes suivants:
 
-- a. systèmes d’information nécessaires aux processus de soutien dans les domaines des finances et de la logistique de l’administration fédérale, visés aux art. 42 à 47 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^36];
-- b.[^37] système d’information pour la gestion intégrée des ressources, visé aux art. 179*a* à 179*f* LSIA;
-- c.[^38] …
+- a. systèmes d’information nécessaires aux processus de soutien dans les domaines des finances et de la logistique de l’administration fédérale, visés aux art. 42 à 47 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^38];
+- b.[^39] système d’information pour la gestion intégrée des ressources, visé aux art. 179*a* à 179*f* LSIA;
+- c.[^40] …
 - d. système d’information sur le personnel des unités administratives du DDPS hors du Groupement Défense, visé aux art. 72*j* à 72*j*<sup>sexies</sup> OSIAr;
-- e. système d’information «Perizoll», visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^39] [^40].
+- e. système d’information «Perizoll», visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^41] [^42].
 
 <sup>4</sup> Les données contenues dans le système d’information pour le contrôle de gestion du personnel sont énumérées à l’annexe 4.
 
@@ -401,18 +402,18 @@ Le système d’information pour le contrôle de gestion du personnel comprend l
 
 <sup>1</sup> Les services du personnel, les centres de services spécialisés dans la gestion du personnel, les services financiers, les domaines spécialisés de l’OFPER et les services d’assistance technique traitent les données pour autant que l’exécution de leurs tâches l’exige.
 
-<sup>1bis</sup> Les employés peuvent consulter leurs propres données, notamment les données relatives au temps de travail, pour autant qu’ils disposent d’un droit d’accès.[^41]
+<sup>1bis</sup> Les employés peuvent consulter leurs propres données, notamment les données relatives au temps de travail, pour autant qu’ils disposent d’un droit d’accès.[^43]
 
-<sup>1ter</sup> Les supérieurs hiérarchiques peuvent consulter les données de leurs collaborateurs, notamment les données relatives au temps de travail, pour autant qu’ils disposent d’un droit d’accès.[^42]
+<sup>1ter</sup> Les supérieurs hiérarchiques peuvent consulter les données de leurs collaborateurs, notamment les données relatives au temps de travail, pour autant qu’ils disposent d’un droit d’accès.[^44]
 
 <sup>2</sup> L’étendue des droits de traitement est réglée à l’annexe 4.
 
-###### Art. 42a[^43] Communication des données
+###### Art. 42a[^45] Communication des données
 
 Les données, y compris les données sensibles, contenues dans le système d’information pour le contrôle de gestion du personnel peuvent être communiquées à d’autres systèmes d’information:
 
 - a. si pour l’autre système d’information il existe une base légale pour la communication des données et une base légale formelle pour la communication des données sensibles;
-- b.[^44] si le système d’information a été déclaré au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, LPD[^45];
+- b.[^46] si le système d’information a été déclaré au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, LPD[^47];
 - c. si un règlement de traitement a été établi pour ce système d’information, et
 - d. s’il n’existe pas d’exigence de sécurité accrue pour les données des employés.
 
@@ -426,7 +427,7 @@ Les données, y compris les données sensibles, contenues dans le système d’i
 
 <sup>1</sup> Les accès au système d’information pour le contrôle de gestion du personnel font en permanence l’objet d’un procès-verbal.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^46]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^48]
 
 <sup>3</sup> Ils peuvent être analysés par le service compétent de l’OFPER afin de vérifier le respect des prescriptions en matière de protection des données.
 
@@ -464,7 +465,7 @@ Les participants aux cours, les responsables de la formation et de l’encadreme
 Les services responsables collectent les données pour le LMS de la Confédération:
 
 - a. auprès des participants aux cours;
-- b.[^47] dans l’IGDP.
+- b.[^49] dans l’IGDP.
 
 ###### Art. 50 Conservation, archivage et destruction
 
@@ -476,7 +477,7 @@ Les services responsables collectent les données pour le LMS de la Confédérat
 
 <sup>1</sup> Les accès au LMS de la Confédération et les modifications qui y sont apportées font en permanence l’objet d’un procès-verbal.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^48]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^50]
 
 <sup>3</sup> Ils peuvent être analysés par le service compétent de l’OFPER afin de vérifier le respect des prescriptions en matière de protection des données.
 
@@ -508,7 +509,7 @@ La durée de conservation est de cinq ans dans les cas suivants:
 Elle est de dix ans dans les cas suivants:
 
 - a. conseils et soutien dans les domaines de la gestion des revenus et du règlement des dettes;
-- b. décisions concernant les demandes de prestations au sens de l’ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération[^49];
+- b. décisions concernant les demandes de prestations au sens de l’ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération[^51];
 - c. affectations des moyens financiers destinés à l’intégration professionnelle de personnes handicapées dans l’administration fédérale.
 
 <sup>4</sup> Les demandes d’affectation des moyens financiers au sens de l’al. 3, let. c, sont conservées par l’OFPER pendant les dix ans qui suivent l’affectation des moyens financiers.
@@ -529,7 +530,7 @@ La CSPers octroie dans chaque cas d’espèce, aux personnes et aux services au 
 
 <sup>1</sup> Les accès au système d’information de la CSPers et les modifications qui y sont apportées font en permanence l’objet d’un procès-verbal.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^50]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an par l’OFPER, séparément du système dans lequel les données personnelles sont traitées.[^52]
 
 <sup>3</sup> Ils peuvent être analysés par le service compétent de l’OFPER afin de vérifier le respect des prescriptions en matière de protection des données.
 
@@ -537,7 +538,7 @@ La CSPers octroie dans chaque cas d’espèce, aux personnes et aux services au 
 
 La CSPers est responsable de son système d’information.
 
-# Chapitre 8[^51] Données relatives à la santé
+# Chapitre 8[^53] Données relatives à la santé
 
 ###### Art. 59 Contenu du dossier médical
 
@@ -553,7 +554,7 @@ Les médecins chargés de réaliser des expertises médicales ne peuvent communi
 
 L’abrogation et la modification d’autres actes sont réglées à l’annexe 8.
 
-###### Art. 67a[^52] Disposition transitoire relative à la modification du 19 octobre 2022
+###### Art. 67a[^54] Disposition transitoire relative à la modification du 19 octobre 2022
 
 L’OFPER conserve le dossier médical des employés et des candidats pendant dix ans à compter de l’entrée en vigueur de la modification du 19 octobre 2022, pour autant que ce dossier ait été créé avant le 1<sup>er</sup> janvier 2021.
 
@@ -687,8 +688,9 @@ Annexe 3
 
 #### 1.2.1 Dénomination
 
-- CCRH Centre de compétences Ressources humaines
-- OFIT Office fédéral de l’informatique et de la télécommunication
+CCRH Centre de compétences Ressources humaines
+
+OFIT Office fédéral de l’informatique et de la télécommunication
 
 #### 1.2.2 Mutation
 
@@ -919,8 +921,9 @@ Annexe 4
 
 #### 1.2.1 Dénomination
 
-- CCRH Centre de compétences Ressources humaines
-- OFIT Office fédéral de l’informatique et de la télécommunication
+CCRH Centre de compétences Ressources humaines
+
+OFIT Office fédéral de l’informatique et de la télécommunication
 
 #### 1.2.2 Téléchargement / lecture des données
 
@@ -1141,13 +1144,13 @@ Annexe 8
 
 I
 
-L’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération[^53] est abrogée.
+L’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération[^55] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^54]
+…[^56]
 
 [^1]: RS 172.220.1
 [^2]: RS 235.2
@@ -1179,27 +1182,29 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^28]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
 [^29]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
 [^30]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
-[^31]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^32]: RS 235.1
-[^33]: RS 172.010.59
-[^34]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
-[^36]: RS 611.01
-[^37]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^38]: Abrogée par l’annexe ch. 3 de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^39]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^40]: RS 631.061
-[^41]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
-[^42]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^31]: Introduite par l’annexe ch. 2 de l’O du 20 déc. 2024 sur l’organisation de crise de l’administration fédérale, en vigueur depuis le 1er fév. 2025 (RO 2025 6).
+[^32]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 20 déc. 2024 sur l’organisation de crise de l’administration fédérale, en vigueur depuis le 1er fév. 2025 (RO 2025 6).
+[^33]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^34]: RS 235.1
+[^35]: RS 172.010.59
+[^36]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^38]: RS 611.01
+[^39]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^40]: Abrogée par l’annexe ch. 3 de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^41]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^42]: RS 631.061
 [^43]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
-[^44]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 2022, en vigueur depuis le 1er sept. 2023 (RO 2022 617).
-[^45]: RS 235.1
-[^46]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^44]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^45]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^46]: Nouvelle teneur selon le ch. II de l’O du 19 oct. 2022, en vigueur depuis le 1er sept. 2023 (RO 2022 617).
+[^47]: RS 235.1
 [^48]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^49]: RS 172.222.023
+[^49]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
 [^50]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
-[^52]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
-[^53]: [RO 2011 5589; 2013 1617, 2209 ch. III; 2015 4095]
-[^54]: Les mod. peuvent être consultées au RO 2017 7271.
+[^51]: RS 172.222.023
+[^52]: Nouvelle teneur selon l’annexe 2 ch. II 25 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^54]: Introduit par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 617).
+[^55]: [RO 2011 5589; 2013 1617, 2209 ch. III; 2015 4095]
+[^56]: Les mod. peuvent être consultées au RO 2017 7271.

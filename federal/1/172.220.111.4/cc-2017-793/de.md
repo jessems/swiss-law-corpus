@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Verordnung vom 22. November 2017 über den Schutz von Personendaten des Bundespersonals (BPDV)"
 short: "BPDV"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2017-793-20231001-de-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2017-793-20250201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz von Personendaten des Bundespersonals
 
 (BPDV)
 
-vom 22. November 2017 (Stand am 1. Oktober 2023)
+vom 22. November 2017 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -303,13 +303,14 @@ Das IPDM besteht aus folgenden Komponenten:
 - g. Reisemanagement für die Erfassung und die Abrechnung von Reisen, einschliesslich Reisekosten und Spesen;
 - h.[^28] Personaleinarbeitung für die Verwaltung der Personendaten von neuen Angestellten;
 - i.[^29] Grunddaten für die Erstellung von Arbeitszeugnissen;
-- j.[^30] Management der Absenzen infolge von Krankheit und Unfall.
+- j.[^30] Management der Absenzen infolge von Krankheit und Unfall;
+- k.[^31] Administration der Daten für Personaleinsätze zur Bewältigung von ausserordentlichem oder besonders dringlichem Mehraufwand, insbesondere zugunsten der Krisenorganisation der Bundesverwaltung.
 
 ###### Art. 33 Datenbearbeitung
 
 <sup>1</sup> Die Personaldienste, die Fachdienstleistungszentren Personal, die Finanzdienste, die für den Support verantwortlichen Dienststellen und die Fachbereiche des EPA bearbeiten die Daten des IPDM, soweit dies für die Erfüllung ihrer Aufgaben notwendig ist.
 
-<sup>2</sup> Die Angestellten können ihre eigenen Daten, namentlich Personalien, Zeitdaten, Spesen, Bankverbindungen und Kompetenzen, bearbeiten, soweit ihnen ein Zugriffsrecht zusteht.
+<sup>2</sup> Die Angestellten können ihre eigenen Daten, namentlich Personalien, Zeitdaten, Spesen, Bankverbindungen, Kompetenzen und Angaben zu unterstützenden Personaleinsätzen, bearbeiten, soweit ihnen ein Zugriffsrecht zusteht.[^32]
 
 <sup>3</sup> Die Vorgesetzten können die Daten ihrer Mitarbeiterinnen und Mitarbeiter, namentlich Zeitdaten, Spesen und Kompetenzen, einsehen und genehmigen, soweit ihnen ein Zugriffsrecht zusteht.
 
@@ -322,11 +323,11 @@ Das IPDM besteht aus folgenden Komponenten:
 Daten, einschliesslich besonders schützenswerter Personendaten, aus dem IPDM können anderen Informationssystemen bekanntgegeben werden, sofern:
 
 - a. für das andere Informationssystem eine gesetzliche Grundlage für die Bekanntgabe der Daten und eine formell-gesetzliche Grundlage für die Bekanntgabe der besonders schützenswerten Personendaten besteht;
-- b.[^31] das Informationssystem dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten nach Artikel 12 Absatz 4 des Datenschutzgesetzes vom 25. September 2020[^32] gemeldet wurde;
+- b.[^33] das Informationssystem dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten nach Artikel 12 Absatz 4 des Datenschutzgesetzes vom 25. September 2020[^34] gemeldet wurde;
 - c. für das Informationssystem ein Bearbeitungsreglement besteht;
 - d. keine erhöhten Sicherheitsanforderungen an die Daten der Angestellten vorliegen.
 
-<sup>2</sup> Die Datenbekanntgabe erfolgt über den zentralen Identitätsspeicher nach Artikel 13 der Verordnung vom 19. Oktober 2016[^33] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV), soweit die Daten verfügbar sind.
+<sup>2</sup> Die Datenbekanntgabe erfolgt über den zentralen Identitätsspeicher nach Artikel 13 der Verordnung vom 19. Oktober 2016[^35] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV), soweit die Daten verfügbar sind.
 
 <sup>3</sup> Die Datenbekanntgabe kann über einen Verteiler erfolgen.
 
@@ -346,7 +347,7 @@ Wechseln Angestellte innerhalb der Bundesverwaltung zu einer anderen Verwaltungs
 
 <sup>1</sup> Die Zugriffe und die Änderungen im IPDM werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, vom EPA aufbewahrt.[^34]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, vom EPA aufbewahrt.[^36]
 
 <sup>3</sup> Sie können zwecks Überprüfung, ob die Datenschutzvorschriften eingehalten werden, von der für die Überwachung dieser Vorschriften zuständigen Stelle des EPA ausgewertet werden.
 
@@ -371,17 +372,17 @@ Das Informationssystem Personalcontrolling enthält folgende Kategorien besonder
 - a. Daten über die Gesundheit in Bezug auf das Arbeitsverhältnis, insbesondere Absenzen infolge von Krankheit und Unfall;
 - b. Angaben zu Leistungen und Kompetenzen.
 
-<sup>2</sup> Die Daten für das Informationssystem Personalcontrolling werden aus dem IPDM übernommen.[^35]
+<sup>2</sup> Die Daten für das Informationssystem Personalcontrolling werden aus dem IPDM übernommen.[^37]
 
 <sup>3</sup>
 
 Die Daten für die Personalzeitwirtschaft im Informationssystem Personalcontrolling werden zusätzlich übernommen aus:
 
-- a. den Informationssystemen für die Abwicklung der Supportprozesse Finanzen und Logistik nach den Artikeln 42–47 der Finanzhaushaltverordnung vom 5. April 2006[^36];
-- b.[^37] dem Informationssystem integrierte Ressourcenbewirtschaftung nach den Artikeln 179*a*–179*f* MIG;
-- c.[^38] …
+- a. den Informationssystemen für die Abwicklung der Supportprozesse Finanzen und Logistik nach den Artikeln 42–47 der Finanzhaushaltverordnung vom 5. April 2006[^38];
+- b.[^39] dem Informationssystem integrierte Ressourcenbewirtschaftung nach den Artikeln 179*a*–179*f* MIG;
+- c.[^40] …
 - d. dem Informationssystem über das Personal der Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung nach den Artikeln 72*j*–72*j*<sup>sexies</sup> MIV;
-- e. dem Informationssystem Perizoll nach Anhang 7 der Verordnung vom 23. August 2017[^39] über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit[^40].
+- e. dem Informationssystem Perizoll nach Anhang 7 der Verordnung vom 23. August 2017[^41] über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit[^42].
 
 <sup>4</sup> Die im Informationssystem Personalcontrolling enthaltenen Daten sind in Anhang 4 aufgeführt.
 
@@ -401,18 +402,18 @@ Das Informationssystem Personalcontrolling besteht aus folgenden Komponenten:
 
 <sup>1</sup> Die Personaldienste, die Fachdienstleistungszentren Personal, die Finanzdienste, die Fachbereiche EPA sowie die für den Support verantwortlichen Dienststellen bearbeiten die Daten, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
 
-<sup>1bis</sup> Die Angestellten können ihre eigenen Daten, namentlich Zeitdaten, einsehen, soweit ihnen ein Zugriffsrecht zusteht.[^41]
+<sup>1bis</sup> Die Angestellten können ihre eigenen Daten, namentlich Zeitdaten, einsehen, soweit ihnen ein Zugriffsrecht zusteht.[^43]
 
-<sup>1ter</sup> Die Vorgesetzten können die Daten ihrer Mitarbeiterinnen und Mitarbeiter, namentlich Zeitdaten, einsehen, soweit ihnen ein Zugriffsrecht zusteht.[^42]
+<sup>1ter</sup> Die Vorgesetzten können die Daten ihrer Mitarbeiterinnen und Mitarbeiter, namentlich Zeitdaten, einsehen, soweit ihnen ein Zugriffsrecht zusteht.[^44]
 
 <sup>2</sup> Der Umfang der Bearbeitungsrechte ist in Anhang 4 geregelt.
 
-###### Art. 42a[^43] Datenbekanntgabe
+###### Art. 42a[^45] Datenbekanntgabe
 
 Daten, einschliesslich besonders schützenswerter Personendaten, aus dem Informationssystem Personalcontrolling können anderen Informationssystemen bekanntgegeben werden, sofern:
 
 - a. für das andere Informationssystem eine gesetzliche Grundlage für die Bekanntgabe der Daten und eine formell-gesetzliche Grundlage für die Bekanntgabe der besonders schützenswerten Personendaten besteht;
-- b.[^44] das Informationssystem dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten nach Artikel 12 Absatz 4 DSG[^45] gemeldet wurde;
+- b.[^46] das Informationssystem dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten nach Artikel 12 Absatz 4 DSG[^47] gemeldet wurde;
 - c. für das Informationssystem ein Bearbeitungsreglement besteht; und
 - d. keine erhöhten Sicherheitsanforderungen an die Daten der Angestellten vorliegen.
 
@@ -426,7 +427,7 @@ Daten, einschliesslich besonders schützenswerter Personendaten, aus dem Informa
 
 <sup>1</sup> Die Zugriffe im Informationssystem Personalcontrolling werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden vom EPA während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^46]
+<sup>2</sup> Die Protokolle werden vom EPA während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^48]
 
 <sup>3</sup> Sie können zwecks Überprüfung, ob die Datenschutzvorschriften eingehalten werden, von der für die Überwachung dieser Vorschriften zuständigen Stelle des EPA ausgewertet werden.
 
@@ -464,7 +465,7 @@ Die Kursteilnehmerinnen und Kursteilnehmer, die für die Ausbildung und die Füh
 Die zuständigen Stellen beschaffen die Daten für das LMS Bund:
 
 - a. bei den Kursteilnehmerinnen und Kursteilnehmern;
-- b.[^47] aus dem IPDM.
+- b.[^49] aus dem IPDM.
 
 ###### Art. 50 Aufbewahrung, Archivierung und Vernichtung
 
@@ -476,7 +477,7 @@ Die zuständigen Stellen beschaffen die Daten für das LMS Bund:
 
 <sup>1</sup> Die Zugriffe und die Änderungen im LMS Bund werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden vom EPA während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^48]
+<sup>2</sup> Die Protokolle werden vom EPA während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^50]
 
 <sup>3</sup> Sie können zwecks Überprüfung, ob die Datenschutzvorschriften eingehalten werden, von der für die Überwachung dieser Vorschriften zuständigen Stelle des EPA ausgewertet werden.
 
@@ -508,7 +509,7 @@ Die Aufbewahrungsfrist beträgt fünf Jahre:
 Sie beträgt zehn Jahre:
 
 - a. bei Beratungen und bei der Unterstützung im Bereich Einkommensverwaltung sowie bei Schuldenregulierungen;
-- b. bei Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^49] über den Unterstützungsfonds für das Bundespersonal;
+- b. bei Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^51] über den Unterstützungsfonds für das Bundespersonal;
 - c. bei Mittelzuteilungen für die berufliche Integration von Menschen mit Behinderungen in die Bundesverwaltung.
 
 <sup>4</sup> Die Anträge um Mittelzuteilung nach Absatz 3 Buchstabe c werden beim EPA nach Abschluss der Mittelzuteilung während zehn Jahren aufbewahrt.
@@ -529,7 +530,7 @@ Die PSB erteilt im Einzelfall den Personen und den Stellen nach Artikel 27*d* Ab
 
 <sup>1</sup> Die Zugriffe und die Änderungen im Informationssystem der PSB werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden vom EPA während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^50]
+<sup>2</sup> Die Protokolle werden vom EPA während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^52]
 
 <sup>3</sup> Sie können zwecks Überprüfung, ob die Datenschutzvorschriften eingehalten werden, von der für die Überwachung dieser Vorschriften zuständigen Stelle des EPA ausgewertet werden.
 
@@ -537,7 +538,7 @@ Die PSB erteilt im Einzelfall den Personen und den Stellen nach Artikel 27*d* Ab
 
 Die PSB ist für das Informationssystem der PSB verantwortlich.
 
-# 8. Kapitel:[^51] Gesundheitsdaten
+# 8. Kapitel:[^53] Gesundheitsdaten
 
 ###### Art. 59
 
@@ -553,7 +554,7 @@ Aufgehoben
 
 Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 8 geregelt.
 
-###### Art. 67a[^52] Übergangsbestimmung zur Änderung vom 19. Oktober 2022
+###### Art. 67a[^54] Übergangsbestimmung zur Änderung vom 19. Oktober 2022
 
 Das EPA bewahrt die vor dem 1. Januar 2021 entstandenen medizinischen Akten der Bewerberinnen, Bewerber und Angestellten ab dem Zeitpunkt des Inkrafttretens der Änderung vom 19. Oktober 2022 noch zehn Jahre auf.
 
@@ -634,15 +635,11 @@ Anhang 2
 
 ## 5 Gesundheit
 
-5.1 Eignungsbeurteilung für sicherheitsrelevante Funktionen bei Eintritt
-
-5.2 Eignungsbeurteilung für sicherheitsrelevante Funktionen während des Arbeitsverhältnisses
-
+- 5.1 Eignungsbeurteilung für sicherheitsrelevante Funktionen bei Eintritt
+- 5.2 Eignungsbeurteilung für sicherheitsrelevante Funktionen während des Arbeitsverhältnisses
 - 5.3 Arztzeugnisse
 - 5.4 Ermächtigungen für Ärztinnen und Ärzte sowie Versicherungen
-
-5.5 Aufträge an Ärztinnen und Ärzte sowie medizinische Expertisen von Ärztinnen und Ärzten
-
+- 5.5 Aufträge an Ärztinnen und Ärzte sowie medizinische Expertisen von Ärztinnen und Ärzten
 - 5.6 Dauer der Absenzen infolge Krankheit und Unfall
 
 ## 6 Versicherungen Allgemein
@@ -691,8 +688,9 @@ Anhang 3
 
 #### 1.2.1 Bezeichnung
 
-- CCHR Competence Center Human Resources
-- BIT Bundesamt für Informatik und Telekommunikation
+CCHR Competence Center Human Resources
+
+BIT Bundesamt für Informatik und Telekommunikation
 
 #### 1.2.2 Mutieren
 
@@ -923,8 +921,9 @@ Anhang 4
 
 #### 1.2.1 Bezeichnung
 
-- CCHR Competence Center Human Resources
-- BIT Bundesamt für Informatik und Telekommunikation
+CCHR Competence Center Human Resources
+
+BIT Bundesamt für Informatik und Telekommunikation
 
 #### 1.2.2 Laden, Sichten und Simulation von Daten
 
@@ -1145,13 +1144,13 @@ Anhang 8
 
 I
 
-Die Verordnung vom 26. Oktober 2011[^53] über den Schutz von Personendaten des Bundespersonals wird aufgehoben.
+Die Verordnung vom 26. Oktober 2011[^55] über den Schutz von Personendaten des Bundespersonals wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^54]
+…[^56]
 
 [^1]: SR 172.220.1
 [^2]: SR 235.2
@@ -1183,27 +1182,29 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^28]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
 [^29]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
 [^30]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
-[^31]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^32]: SR 235.1
-[^33]: SR 172.010.59
-[^34]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^35]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
-[^36]: SR 611.01
-[^37]: Fassung gemäss Anhang Ziff. 3 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^38]: Aufgehoben durch Anhang Ziff. 3 der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^39]: SR 631.061
-[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^41]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
-[^42]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^31]: Eingefügt durch Anhang Ziff. 2 der V vom 20. Dez. 2024 über die Krisenorganisation der Bundesverwaltung, in Kraft seit 1. Febr. 2025 (AS 2025 6).
+[^32]: Fassung gemäss Anhang Ziff. 2 der V vom 20. Dez. 2024 über die Krisenorganisation der Bundesverwaltung, in Kraft seit 1. Febr. 2025 (AS 2025 6).
+[^33]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^34]: SR 235.1
+[^35]: SR 172.010.59
+[^36]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^37]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^38]: SR 611.01
+[^39]: Fassung gemäss Anhang Ziff. 3 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^40]: Aufgehoben durch Anhang Ziff. 3 der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^41]: SR 631.061
+[^42]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^43]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
-[^44]: Fassung gemäss Ziff. II der V vom 19. Okt. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 617).
-[^45]: SR 235.1
-[^46]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^47]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^44]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^45]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^46]: Fassung gemäss Ziff. II der V vom 19. Okt. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 617).
+[^47]: SR 235.1
 [^48]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^49]: SR 172.222.023
+[^49]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
 [^50]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^51]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
-[^52]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
-[^53]: [AS 2011 5589; 2013 1617, 2209 Ziff. III; 2015 4095]
-[^54]: Die Änderungen können unter AS 2017 7271 konsultiert werden.
+[^51]: SR 172.222.023
+[^52]: Fassung gemäss Anhang 2 Ziff. II 25 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^53]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^54]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^55]: [AS 2011 5589; 2013 1617, 2209 Ziff. III; 2015 4095]
+[^56]: Die Änderungen können unter AS 2017 7271 konsultiert werden.
