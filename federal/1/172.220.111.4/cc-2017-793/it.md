@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Ordinanza del 22 novembre 2017 sulla protezione dei dati personali del personale federale (OPDPers)"
 short: "OPDPers"
 lang: "it"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2017-793-20231001-it-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2017-793-20250201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dei dati personali<br>del personale federale
 
 (OPDPers)
 
-del 22 novembre 2017 (Stato 1° ottobre 2023)
+del 22 novembre 2017 (Stato 1° febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -303,13 +303,14 @@ Il SIGDP è costituito dai seguenti elementi:
 - g. gestione dei viaggi per la rilevazione e il conteggio dei viaggi, compresi i relativi costi e spese;
 - h.[^28] inserimento del personale per la gestione dei dati personali di nuovi impiegati;
 - i.[^29] dati di base per la redazione di attestati di lavoro;
-- j.[^30] gestione delle assenze in caso di malattia e infortunio.
+- j.[^30] gestione delle assenze in caso di malattia e infortunio;
+- k.[^31] amministrazione dei dati relativi a impieghi di personale per la gestione di oneri straordinari o particolarmente urgenti, in particolare a favore dell’organizzazione di crisi dell’Amministrazione federale.
 
 ###### Art. 33 Trattamento dei dati
 
 <sup>1</sup> I servizi del personale, i centri di prestazione di servizi in materia di personale, i servizi finanziari, i servizi responsabili del supporto tecnico e i settori specializzati dell’UFPER elaborano i dati del SIGDP, per quanto sia necessario all’adempimento dei loro compiti.
 
-<sup>2</sup> Gli impiegati possono elaborare i loro dati, più precisamente i dati personali, i dati riferiti agli orari di presenza, le spese, le coordinate bancarie e le competenze, purché abbiano il diritto di accedervi.
+<sup>2</sup> Gli impiegati possono elaborare i loro dati, più precisamente i dati personali, i dati riferiti agli orari di presenza, le spese, le coordinate bancarie, le competenze e le informazioni relative a impieghi di supporto, purché abbiano il diritto di accedervi.[^32]
 
 <sup>3</sup> I superiori possono accedere ai dati dei loro collaboratori e autorizzarli, purché abbiano diritto di accedervi; si tratta in particolare dei dati riferiti agli orari di presenza, alle spese e alle competenze.
 
@@ -322,11 +323,11 @@ Il SIGDP è costituito dai seguenti elementi:
 I dati contenuti nel SIGDP, compresi i dati personali degni di particolare protezione, possono essere trasmessi ad altri sistemi d’informazione a condizione che:
 
 - a. l’altro sistema d’informazione sia dotato di una base legale per la comunicazione dei dati e di una base legale formale per la comunicazione di dati personali degni di particolare protezione;
-- b.[^31] il sistema d’informazione sia stato notificato all’Incaricato federale della protezione dei dati e della trasparenza secondo l’articolo 12 capoverso 4 della legge federale del 25 settembre 2020[^32] sulla protezione dei dati (LPD);
+- b.[^33] il sistema d’informazione sia stato notificato all’Incaricato federale della protezione dei dati e della trasparenza secondo l’articolo 12 capoverso 4 della legge federale del 25 settembre 2020[^34] sulla protezione dei dati (LPD);
 - c. l’altro il sistema d’informazione sia dotato di un regolamento per il trattamento dei dati;
 - d. non sussistano elevati requisiti di sicurezza per i dati degli impiegati.
 
-<sup>2</sup> I dati, purché disponibili, vengono comunicati tramite l’archivio centralizzato delle identità conformemente all’articolo 13 dell’ordinanza del 19 ottobre 2016[^33] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
+<sup>2</sup> I dati, purché disponibili, vengono comunicati tramite l’archivio centralizzato delle identità conformemente all’articolo 13 dell’ordinanza del 19 ottobre 2016[^35] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
 
 <sup>3</sup> La comunicazione dei dati può avvenire attraverso un elenco di destinatari.
 
@@ -346,7 +347,7 @@ Quando un impiegato cambia unità all’interno dell’Amministrazione federale,
 
 <sup>1</sup> Gli accessi e le modifiche al SIGDP sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^34]
+<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^36]
 
 <sup>3</sup> Al fine di verificare il rispetto delle norme in materia di protezione dei dati, i verbali possono essere esaminati dall’ufficio dell’UFPER preposto alla vigilanza su queste norme.
 
@@ -371,17 +372,17 @@ Il sistema d’informazione per il controllo della gestione del personale contie
 - a. dati sullo stato di salute per quanto attiene al rapporto di lavoro, in particolare dati sulle assenze a seguito di malattia o infortunio;
 - b. indicazioni sulle prestazioni e le competenze.
 
-<sup>2</sup> I dati per il sistema d’informazione per il controllo della gestione del personale vengono ripresi dal SIGDP.[^35]
+<sup>2</sup> I dati per il sistema d’informazione per il controllo della gestione del personale vengono ripresi dal SIGDP.[^37]
 
 <sup>3</sup>
 
 I dati per la rilevazione delle presenze del personale vengono inoltre ripresi:
 
-- a. dai sistemi d’informazione per l’esecuzione dei processi di supporto alle finanze e alla logistica conformemente agli articoli 42–47 dell’ordinanza del 5 aprile 2006[^36] sulle finanze della Confederazione;
-- b.[^37] dal sistema d’informazione per la gestione integrata delle risorse conformemente agli articoli 179*a*–179*f* LSIM
-- c.[^38] ...
+- a. dai sistemi d’informazione per l’esecuzione dei processi di supporto alle finanze e alla logistica conformemente agli articoli 42–47 dell’ordinanza del 5 aprile 2006[^38] sulle finanze della Confederazione;
+- b.[^39] dal sistema d’informazione per la gestione integrata delle risorse conformemente agli articoli 179*a*–179*f* LSIM
+- c.[^40] …
 - d. dal sistema d’informazione concernente il personale delle unità amministrative del DDPS esterne all’Aggruppamento Difesa conformemente agli articoli 72*j*–72*j*<sup>sexies</sup> OSIM;
-- e. dal sistema d’informazione «Perizoll» conformemente all’allegato 7 dell’ordinanza del 23 agosto 2017[^39] sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini[^40].
+- e. dal sistema d’informazione «Perizoll» conformemente all’allegato 7 dell’ordinanza del 23 agosto 2017[^41] sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini[^42].
 
 <sup>4</sup> I dati contenuti nel sistema d’informazione per il controllo della gestione del personale sono elencati nell’allegato 4.
 
@@ -401,18 +402,18 @@ Il sistema d’informazione per il controllo della gestione del personale è cos
 
 <sup>1</sup> I servizi del personale, i centri di prestazione di servizi in materia di personale, i servizi finanziari, i settori specializzati dell’UFPER e i servizi responsabili del supporto tecnico elaborano i dati, per quanto sia necessario all’adempimento dei loro compiti.
 
-<sup>1bis</sup> Gli impiegati possono consultare i propri dati, più precisamente i dati riferiti agli orari di presenza, purché abbiano il diritto di accedervi.[^41]
+<sup>1bis</sup> Gli impiegati possono consultare i propri dati, più precisamente i dati riferiti agli orari di presenza, purché abbiano il diritto di accedervi.[^43]
 
-<sup>1ter</sup> I superiori possono consultare i dati dei loro collaboratori, più precisamente i dati riferiti agli orari di presenza, purché abbiano diritto di accedervi.[^42]
+<sup>1ter</sup> I superiori possono consultare i dati dei loro collaboratori, più precisamente i dati riferiti agli orari di presenza, purché abbiano diritto di accedervi.[^44]
 
 <sup>2</sup> La portata delle autorizzazioni al trattamento dei dati è disciplinata nell’allegato 4.
 
-###### Art. 42a[^43] Comunicazione dei dati
+###### Art. 42a[^45] Comunicazione dei dati
 
 I dati contenuti nel sistema d’informazione per il controllo della gestione del personale, compresi i dati personali degni di particolare protezione, possono essere trasmessi ad altri sistemi d’informazione a condizione che:
 
 - a. l’altro sistema d’informazione sia dotato di una base legale per la comunicazione dei dati e di una base legale formale per la comunicazione di dati personali degni di particolare protezione;
-- b.[^44] l’altro sistema d’informazione sia stato notificato all’Incaricato federale della protezione dei dati e della trasparenza ai sensi dell’articolo 12 capoverso 4 LPD[^45];
+- b.[^46] l’altro sistema d’informazione sia stato notificato all’Incaricato federale della protezione dei dati e della trasparenza ai sensi dell’articolo 12 capoverso 4 LPD[^47];
 - c. l’altro il sistema d’informazione sia dotato di un regolamento per il trattamento dei dati; e
 - d. non sussistano elevati requisiti di sicurezza per i dati degli impiegati.
 
@@ -426,7 +427,7 @@ I dati contenuti nel sistema d’informazione per il controllo della gestione de
 
 <sup>1</sup> Gli accessi al sistema d’informazione per il controllo della gestione del personale sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^46]
+<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^48]
 
 <sup>3</sup> Al fine di verificare il rispetto delle norme in materia di protezione dei dati, i verbali possono essere esaminati dall’ufficio dell’UFPER preposto alla vigilanza su queste norme.
 
@@ -464,7 +465,7 @@ I dati sono elaborati dai partecipanti ai corsi, dalle persone responsabili dell
 Gli organi competenti raccolgono i dati per la piattaforma LMS Confederazione presso:
 
 - a. i partecipanti ai corsi;
-- b.[^47] il SIGDP.
+- b.[^49] il SIGDP.
 
 ###### Art. 50 Conservazione, archiviazione e distruzione
 
@@ -476,7 +477,7 @@ Gli organi competenti raccolgono i dati per la piattaforma LMS Confederazione pr
 
 <sup>1</sup> Gli accessi alla piattaforma LMS Confederazione sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^48]
+<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^50]
 
 <sup>3</sup> Al fine di verificare il rispetto delle norme in materia di protezione dei dati, i verbali possono essere esaminati dall’ufficio dell’UFPER preposto alla vigilanza su queste norme.
 
@@ -508,7 +509,7 @@ Il termine di conservazione dei dati è di cinque anni per:
 Esso è di dieci anni per:
 
 - a. le consulenze e il supporto nell’ambito della gestione dei redditi e dell’estinzione dei debiti;
-- b. le decisioni in merito alle domande di prestazioni conformemente all’ordinanza del 18 dicembre 2002[^49] concernente il fondo di soccorso del personale federale;
+- b. le decisioni in merito alle domande di prestazioni conformemente all’ordinanza del 18 dicembre 2002[^51] concernente il fondo di soccorso del personale federale;
 - c. l’attribuzione di fondi per l’integrazione professionale delle persone con disabilità nell’Amministrazione federale.
 
 <sup>4</sup> Le richieste di attribuzione di fondi secondo il capoverso 3 lettera c sono conservate presso l’UFPER per dieci anni dopo la conclusione dell’attribuzione.
@@ -529,7 +530,7 @@ La CSPers assegna nel singolo caso alle persone e ai servizi di cui all’artico
 
 <sup>1</sup> Gli accessi e le modifiche al sistema d’informazione della CSPers sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^50]
+<sup>2</sup> I verbali sono conservati dall’UFPER per un anno separatamente dal sistema in cui sono trattati i dati personali.[^52]
 
 <sup>3</sup> Al fine di verificare il rispetto delle norme in materia di protezione dei dati, i verbali possono essere esaminati dall’ufficio dell’UFPER preposto alla vigilanza su queste norme.
 
@@ -537,7 +538,7 @@ La CSPers assegna nel singolo caso alle persone e ai servizi di cui all’artico
 
 La CSPers è responsabile del sistema d’informazione della CSPers.
 
-# Capitolo 8:[^51] Dati relativi alla salute
+# Capitolo 8:[^53] Dati relativi alla salute
 
 ###### Art. 59
 
@@ -553,7 +554,7 @@ I medici incaricati di effettuare una perizia possono trasmettere i dati relativ
 
 L’abrogazione e la modifica di altri atti normativi è disciplinata nell’allegato 8.
 
-###### Art. 67a[^52] Disposizione transitoria della modifica del 19 ottobre 2022
+###### Art. 67a[^54] Disposizione transitoria della modifica del 19 ottobre 2022
 
 Dall’entrata in vigore della modifica del 19 ottobre 2022, l’UFPER conserva i documenti medici dei candidati e degli impiegati redatti prima del 1° gennaio 2021 per 10 anni.
 
@@ -688,8 +689,9 @@ Allegato 3
 
 #### 1.2.1 Descrizione
 
-- CCRU Centro di competenza delle risorse umane
-- UFIT Ufficio federale dell’informatica e della telecomunicazione
+CCRU Centro di competenza delle risorse umane
+
+UFIT Ufficio federale dell’informatica e della telecomunicazione
 
 #### 1.2.2 Mutazione
 
@@ -705,7 +707,6 @@ Allegato 3
 - 1 Gestione del personale
 - 2 Controllo della gestione
 - 3 Approvazione
-
 - 4 Supporto della gestione
 - 5 Gestione tecnica
 
@@ -921,8 +922,9 @@ Allegato 4
 
 #### 1.2.1 Descrizione
 
-- CCRU Centro di competenza delle risorse umane
-- UFIT Ufficio federale dell’informatica e della telecomunicazione
+CCRU Centro di competenza delle risorse umane
+
+UFIT Ufficio federale dell’informatica e della telecomunicazione
 
 #### 1.2.2 Caricamento, visualizzazione e simulazione dei dati
 
@@ -1128,7 +1130,7 @@ Allegato 6
 - 2.1 Registro
 - 2.2 Analisi della situazione
 - 2.3 Dati di base del *case management*
-- 2.4 Piano d’integrazione (compresa la valutazione nell’ambito del *case manag**e**ment* della CSPers)
+- 2.4 Piano d’integrazione (compresa la valutazione nell’ambito del *case management* della CSPers)
 - 2.5 Continuazione del pagamento dello stipendio / incapacità lavorativa
 - 2.6 Attribuzione di fondi per l’integrazione professionale
 - 2.7 Domanda al fondo di soccorso del personale federale
@@ -1143,65 +1145,67 @@ Allegato 8
 
 I
 
-L’ordinanza del 26 ottobre 2011<sup>[^53]</sup> sulla protezione dei dati personali del personale federale è abrogata.
+L’ordinanza del 26 ottobre 2011<sup>[^55]</sup> sulla protezione dei dati personali del personale federale è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^54]
+…[^56]
 
 [^1]: RS 172.220.1
 [^2]: RS 235.2
-[^3]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^3]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
 [^4]: RS 172.220.111.3
 [^5]: RS 220
 [^6]: RS 412.10
 [^7]: RS 172.220.111.9
-[^8]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^8]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
 [^9]: RS 510.91
 [^10]: RS 510.911
 [^11]: Nuovo testo giusta l’all. n. 3 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^12]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^13]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^14]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^15]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^16]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^17]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^18]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^19]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^12]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^13]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^14]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^15]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^16]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^17]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^18]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^19]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
 [^21]: RS 151.1
-[^22]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^23]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^24]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^25]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^26]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^27]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^28]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^29]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^30]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^31]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^32]: RS 235.1
-[^33]: RS 172.010.59
-[^34]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^35]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^36]: RS 611.01
-[^37]: Nuovo testo giusta l’all. n. 3 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^38]: Abrogata dall’all. n. 3 dell’O del 3 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 133).
-[^39]: RS 631.061
-[^40]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^41]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^42]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^43]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^44]: Nuovo testo giusta il n. II dell’O del 19 ott. 2022, in vigore dal 1° set. 2023 (RU 2022 617).
-[^45]: RS 235.1
-[^46]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^47]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^48]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^49]: RS 172.222.023
-[^50]: Nuovo testo giusta l’all. 2 n. II 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^51]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^52]: Introdotto dal n. I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
-[^53]: [RU 2011 5589; 2013 1617, 2209 n. III; 2015 4095]
-[^54]: Le mod. possono essere consultate alla RU 2017 7271.
+[^22]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^23]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^24]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^25]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^26]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^27]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^28]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^29]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^30]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^31]: Introdotta dall’all. n. 2 dell’O del 20 dic. 2024 sull’organizzazione di crisi dell’Amministrazione federale, in vigore dal 1° feb. 2024 (RU 2025 6).
+[^32]: Nuovo testo giusta l’all. n. 2 dell’O del 20 dic. 2025 sull’organizzazione di crisi dell’Amministrazione federale, in vigore dal 1° feb. 2025 (RU 2025 6).
+[^33]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^34]: RS 235.1
+[^35]: RS 172.010.59
+[^36]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^37]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^38]: RS 611.01
+[^39]: Nuovo testo giusta l’all. n. 3 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
+[^40]: Abrogata dall’all. n. 3 dell’O del 3 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 133).
+[^41]: RS 631.061
+[^42]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^43]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^44]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^45]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^46]: Nuovo testo giusta la cifra II dell’O del 19 ott. 2022, in vigore dal 1° set. 2023 (RU 2022 617).
+[^47]: RS 235.1
+[^48]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^49]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^50]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^51]: RS 172.222.023
+[^52]: Nuovo testo giusta l’all. 2 cifra II n. 25 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^53]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^54]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 617).
+[^55]: [RU 2011 5589; 2013 1617, 2209 cifra III; 2015 4095]
+[^56]: Le mod. possono essere consultate alla RU 2017 7271.
