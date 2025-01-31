@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.112"
 title: "Verordnung über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/242806/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32692"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich
 (DAFAV)
-vom 20.05.2020 (Stand 01.07.2020)
+vom 20.05.2020 (Stand 01.02.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1) und Artikel 42 des Einführungsgesetzes vom 9. Dezember 2019 zum Ausländer- und Integrationsgesetz sowie
@@ -25,14 +25,12 @@ auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion sowie der Sicherh
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung regelt die Organisation und den Betrieb des Systems zur
 Bearbeitung von Personendaten im Asyl-, Flüchtlings- und Ausländerbereich
 (AFA-System).
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Diese Verordnung gilt für
 a
@@ -57,8 +55,7 @@ BSG 122.20
 
 2 AFA-System
 2.1 Allgemeines
-Art. 3
-Zweck
+Art. 3 Zweck
 1
 Das AFA-System dient den folgenden Direktionen und Stellen zur Erfüllung
 der Aufgaben nach Artikel 8 und 9 SAFG sowie nach Artikel 3, 4 und 8 EG AIG
@@ -69,8 +66,7 @@ b
 Gesundheits-, Sozial- und Integrationsdirektion sowie Sicherheitsdirektion,
 den weiteren für den Vollzug des SAFG sowie des EG AIG und AsylG zuständigen Stellen.
 
-Art. 4
-Betrieb und Verantwortung
+Art. 4 Betrieb und Verantwortung
 1
 Das Amt für Integration und Soziales (AIS) betreibt das AFA-System gemeinsam mit dem Amt für Bevölkerungsdienste (ABEV).
 2
@@ -79,8 +75,7 @@ Verantwortliche Behörde nach Artikel 8 Absatz 2 des Datenschutzgesetzes
 vom 19. Februar 1986 (KDSG)3) ist das AIS.
 
 2.2 Struktur und Inhalt
-Art. 5
-Struktur
+Art. 5 Struktur
 1
 Das AFA-System umfasst die folgenden Subsysteme:
 a
@@ -93,8 +88,7 @@ ein Fallführungssystem,
 ein Dokumenten-Managementsystem,
 ein Finanzierungs- und Abrechnungssystem.
 
-Art. 6
-Inhalt
+Art. 6 Inhalt
 1
 Das AFA-System führt Daten zu den Personen nach Artikel 2 Absatz 1 SAFG
 sowie nach Artikel 2 EG AIG und AsylG.
@@ -118,14 +112,12 @@ Merkmale nach Anhang 1 der eidgenössischen Verordnung vom 12. April
 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)4), soweit diese Daten nach der Bundesgesetzgebung bekanntgegeben werden,
 die weiteren Merkmale nach Anhang 1.
 
-Art. 7
-Örtlicher Datenumfang
+Art. 7 Örtlicher Datenumfang
 1
 Mit dem AFA-System können die Personendaten pro Einwohnergemeinde,
 als Kombination verschiedener Einwohnergemeinden oder über das ganze
 Kantonsgebiet bereitgestellt werden.
-Art. 8
-Besonders schützenswerte Personendaten und Funktionalitäten
+Art. 8 Besonders schützenswerte Personendaten und Funktionalitäten
 1
 Im AFA-System werden die folgenden besonders schützenswerten Personendaten bzw. Merkmale geführt:
 a
@@ -182,16 +174,14 @@ Sie erlassen die zur Umsetzung der ISDS-Massnahmen erforderlichen Weisungen oder
 Sie sorgen für eine angemessene Ausbildung der Benutzerinnen und Benutzer des AFA-Sytems.
 
 3.2 Berechtigungsregeln und -verwaltung
-Art. 10
-Berechtigungsregeln für Vollzugsstellen nach Artikel 2
+Art. 10 Berechtigungsregeln für Vollzugsstellen nach Artikel 2
 1
 Die Berechtigungen der Vollzugsstellen richten sich nach Anhang 1.
 2
 
 Jede Vollzugsstelle stellt in einer Weisung sicher, dass den Personen in ihrem Verantwortungsbereich jeweils lediglich jene Berechtigungen zugewiesen
 werden, die diese nach Massgabe ihrer Funktion und zur Erfüllung ihrer Aufgaben benötigen.
-Art. 11
-Erfassen von Daten durch den Krankenversicherer
+Art. 11 Erfassen von Daten durch den Krankenversicherer
 1
 Zur Ermittlung der Höhe der wirtschaftlichen Hilfe für die medizinische Grundversorgung nach Artikel 25 der Verordnung vom 20. Mai 2020 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFV)6) durch die zuständige Vollzugsstelle ist der nach Artikel 82a des eidgenössischen Asylgesetzes vom 26. Juni
 1998 (AsylG)7) zuständige Krankenversicherer berechtigt, die folgenden Personendaten im AFA-System zu erfassen:
@@ -214,8 +204,7 @@ die Kostenbeteiligung der versicherten Person,
 die Rechnung der Leistungserbringer.
 
 3.3 Datenaufbewahrung, -archivierung und -vernichtung
-Art. 12
-Aufbewahrung
+Art. 12 Aufbewahrung
 1
 Daten nach Anhang 1 werden nur so lange aufbewahrt, wie dies zur Erfüllung
 des Zwecks des SAFG sowie des EG AIG und AsylG geeignet und notwendig
@@ -229,13 +218,10 @@ zehn Jahre ab dem Datum der Einbürgerung der betroffenen Person,
 15 Jahre ab dem Datum der Beendigung der Anwesenheit der betroffenen
 Person in der Schweiz oder ab deren Wegzug aus dem Kanton Bern.
 
-Art. 13
-Archivierung
+Art. 13 Archivierung
 1
-Die Archivierung richtet sich nach den Bestimmungen des Gesetzes vom 31.
-März 2009 über die Archivierung (ArchG)8).
-Art. 14
-Vernichtung
+Die Archivierung richtet sich der Archivierungsgesetzgebung. *
+Art. 14 Vernichtung
 1
 Nicht mehr benötigte Personendaten, die nicht archivwürdig sind, sind nach
 Ablauf der Aufbewahrungsdauer zu vernichten.
@@ -246,10 +232,6 @@ Art. 15
 Diese Verordnung tritt am 1. Juli 2020 in Kraft.
 
 Bern, 20. Mai 2020
-
-8)
-
-BSG 108.1
 
 Im Namen des Regierungsrates
 Der Präsident: Ammann
@@ -262,18 +244,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 20.05.2020
+18.12.2024
 
 Inkrafttreten
 01.07.2020
+01.02.2025
 
 Element
 Erlass
+Art. 13 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-056
+25-002
 
 7
 
@@ -282,18 +269,23 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 13 Abs. 1
 
 Beschluss
 20.05.2020
+18.12.2024
 
 Inkrafttreten
 01.07.2020
+01.02.2025
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-056
+25-002
 
 1
 

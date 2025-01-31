@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.112"
 title: "Verordnung über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/242806/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32692"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le traitement des données dans le domaine de l'asile, des réfugiés et
 des étrangers (ODARE)
-du 20.05.2020 (état au 01.07.2020)
+du 20.05.2020 (état au 01.02.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 3 décembre 2019 sur l'aide sociale dans le domaine
@@ -27,14 +27,12 @@ sur proposition de la Direction de la santé, des affaires sociales et de l'int�
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance règle l'organisation et l'exploitation du système de
 traitement des données personnelles dans le domaine de l'asile, des réfugiés
 et des étrangers (système ARE).
-Art. 2
-Champ d'application
+Art. 2 Champ d'application
 1
 La présente ordonnance s'applique
 a
@@ -58,8 +56,7 @@ RSB 122.20
 
 2 Système ARE
 2.1 Généralités
-Art. 3
-But
+Art. 3 But
 1
 Le système ARE sert aux Directions et services suivants pour l'accomplissement des tâches visées aux articles 8 et 9 LAAR et aux articles 3, 4 et 8
 Li LFAE:
@@ -70,8 +67,7 @@ Direction de la santé, des affaires sociales et de l'intégration et Direction
 de la sécurité,
 autres services qui ont la compétence d'exécuter la LAAR et la Li LFAE.
 
-Art. 4
-Exploitation et responsabilité
+Art. 4 Exploitation et responsabilité
 1
 L'Office de l'intégration et de l'action sociale (OIAS) exploite le système ARE
 conjointement avec l'Office de la population (OPOP).
@@ -81,8 +77,7 @@ L'OIAS est l'autorité responsable conformément à l'article 8, alinéa 2 de la
 du 19 février 1986 sur la protection des données (LCPD)3).
 
 2.2 Structure et contenu
-Art. 5
-Structure
+Art. 5 Structure
 1
 Le système ARE comprend les systèmes sous-jacents suivants:
 a
@@ -95,8 +90,7 @@ un système de gestion des cas,
 un système de gestion des documents,
 un système de financement et de décompte.
 
-Art. 6
-Contenu
+Art. 6 Contenu
 1
 Le système ARE contient des données sur les personnes visées à l'article 2,
 alinéa 1 LAAR et à l'article 2 Li LFAE.
@@ -121,16 +115,12 @@ b
 861.112
 autres caractéristiques figurant à l'annexe 1.
 
-Art. 7
-Accès aux données en fonction du lieu
+Art. 7 Accès aux données en fonction du lieu
 1
 Le système ARE permet de disposer de données personnelles par commune
 municipale, par combinaison de plusieurs communes municipales ou pour tout
 le territoire cantonal.
-Art. 8
-
-Données personnelles particulièrement dignes de protection et
-fonctionnalités
+Art. 8 Données personnelles particulièrement dignes de protection et fonctionnalités
 1
 Les données personnelles ou caractéristiques suivantes particulièrement
 dignes de protection sont saisies dans le système ARE:
@@ -188,9 +178,8 @@ Ils édictent les directives ou prononcent les décisions visant à mettre en
 Ils veillent à ce que les utilisateurs et les utilisatrices du système ARE bénéficient d'une formation appropriée.
 
 3.2 Réglementation et gestion des autorisations
-Art. 10
-
-Réglementation des autorisations pour les services d'exécution visés à l'article 2
+Art. 10 Réglementation des autorisations pour les services d'exécution visés
+à l'article 2
 1
 Les autorisations des services d'exécution sont réglées à l'annexe 1.
 2
@@ -206,8 +195,7 @@ RSB 152.040.1
 
 861.112
 
-Art. 11
-Saisie de données par l'assureur-maladie
+Art. 11 Saisie de données par l'assureur-maladie
 1
 Pour permettre au service d'exécution compétent de déterminer l'aide matérielle pour les frais médicaux de base selon l'article 25 de l'ordonnance du
 20 mai 2020 sur l'aide sociale dans le domaine de l'asile et des réfugiés
@@ -221,8 +209,7 @@ participation aux frais de la personne assurée,
 facture du fournisseur de prestations.
 
 3.3 Conservation, archivage et destruction des données
-Art. 12
-Conservation
+Art. 12 Conservation
 1
 Les données visées à l'annexe 1 ne sont conservées qu'aussi longtemps
 qu'elles sont appropriées et nécessaires à la réalisation du but de la LAAR et
@@ -236,12 +223,10 @@ dix ans après la naturalisation de la personne concernée,
 quinze ans après la fin du séjour en Suisse de la personne concernée ou
 après son départ du canton de Berne.
 
-Art. 13
-Archivage
+Art. 13 Archivage
 1
-L'archivage est régi par la loi du 31 mars 2009 sur l'archivage (LArch)8).
-Art. 14
-Destruction
+L'archivage est régi par la législation sur l'archivage. *
+Art. 14 Destruction
 1
 Les données personnelles qui ne sont plus nécessaires et sont considérées
 comme étant dépourvues de valeur archivistique doivent être détruites à l'expiration du délai de conservation.
@@ -253,11 +238,9 @@ La présente ordonnance entre en vigueur le 1er juillet 2020.
 
 6)
 7)
-8)
 
 RSB 861.111
 RS 142.31
-RSB 108.1
 
 861.112
 Berne, le 20 mai 2020
@@ -274,9 +257,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.05.2020
+18.12.2024
 
 Entrée en vigueur
 01.07.2020
+01.02.2025
 
 Elément
 
@@ -285,10 +270,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 13 al. 1
 
 première version
+modifié
 
 20-056
+25-002
 
 861.112
 
@@ -300,19 +288,24 @@ Elément
 Décision
 
 Texte législatif
+Art. 13 al. 1
 
 20.05.2020
+18.12.2024
 
 Entrée en vigueur
 01.07.2020
+01.02.2025
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 20-056
+25-002
 
 1
 
