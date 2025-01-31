@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/243333/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über den Vollzug des Einführungsgesetzes
 zum Bundesgesetz über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung *
 (Kantonale Ergänzungsleistungsverordnung, KELV)
-Vom 27. November 2007 (Stand 1. August 2024)
+Vom 27. November 2007 (Stand 1. Februar 2025)
 
 Der Regierungsrat,
 gestützt auf die Artikel 2, 4, 6 und 7 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1), *
@@ -45,13 +45,13 @@ Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 b
 (Nebenkostenbudget). *
 1
 
-2. Krankheits- und Behinderungskosten
-2.1. Allgemeine Bestimmungen
-Art. 3
+1a. Leistungen bei ambulanter Leistungserbringung *
+Art. 2a *
 
-Zeitlich massgebende Kosten
+Begrenzung der Kosten ambulanter Leistungserbringung
 
-Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+Bei ambulanten Leistungserbringungen gelangen höchstens die Ansätze
+gemäss Anhang 1 zur Anrechnung.
 1
 
 1)
@@ -63,6 +63,14 @@ SBE X/6 414
 1
 
 VIII D/13/2
+2. Krankheits- und Behinderungskosten
+2.1. Allgemeine Bestimmungen
+Art. 3
+
+Zeitlich massgebende Kosten
+
+Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+2
 Massgebend ist das Datum der Rechnungsstellung. Ist keine Rechnung
 vorhanden, wird auf das Datum der Abrechnung der Krankenversicherung
 abgestellt. Vorbehalten bleibt Absatz 3.
@@ -71,7 +79,7 @@ Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzel
 Kosten nach Absatz 1 zu erfolgen. Das Gleiche gilt bei Wohnsitzverlegung
 des Berechtigten, wenn der alte und der neue Wohnsitzkanton für die zeitlich massgebenden Kosten voneinander abweichende Kriterien nach den
 Absätzen 1 und 2 anwenden.
-2
+1
 
 Art. 4
 
@@ -98,11 +106,6 @@ Erhöht sich die Kostenvergütung nach Artikel 14 Absatz 4 und 5 ELG oder
 nach Artikel 19b der Verordnung über die Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung (ELV)3), so wird die Hilflosenentschädigung der IV und der Unfallversicherung sowie der Assistenzbeitrag
 von den ausgewiesenen Pflege- und Betreuungskosten nach den Artikeln 13–16 abgezogen. *
-3
-Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung oder den Assistenzbeitrag der IV angerechnet, so werden diese
-im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen. *
-4
-…*
 1
 
 2)
@@ -114,6 +117,12 @@ SR 831.30
 SR 831.301
 
 VIII D/13/2
+Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung oder den Assistenzbeitrag der IV angerechnet, so werden diese
+im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen. *
+4
+…*
+3
+
 Art. 6
 
 Vergütung nach dem Tod des Versicherten
@@ -154,6 +163,15 @@ Wird eine Versicherung mit höherer Franchise nach Artikel 93 der Verordnung üb
 Summe der Franchise und des Selbstbehalts gemäss Artikel 103 Absatz 1 und 2 KVV vergütet. *
 1
 
+4)
+5)
+
+SR 832.10
+SR 832.102
+
+3
+
+VIII D/13/2
 Art. 9
 
 Zahnbehandlungskosten
@@ -164,17 +182,7 @@ werden vergütet.
 Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der
 UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-1
-
-4)
-5)
-
-SR 832.10
-SR 832.102
-
 3
-
-VIII D/13/2
 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 1500 Franken, so ist der Ausgleichskasse Glarus vor Behandlungsbeginn ein Kostenvoranschlag zur Genehmigung einzureichen. Andernfalls
 kann die Vergütung begrenzt oder verweigert werden. *
 4
@@ -190,7 +198,7 @@ des Versicherten verfügen. *
 8
 In Rechnung gestellte Zahnarztkosten, die von den Versicherten noch nicht
 bezahlt worden sind, können direkt dem Rechnungssteller oder der Rechnungsstellerin vergütet werden. *
-3
+1
 
 Art. 10
 
@@ -219,14 +227,15 @@ Erholungskuren und bei Aufenthalt in einem Heilbad. *
 Die Kostenbeteiligungen für die versicherten Personen gemäss Absatz 1
 richten sich in der Regel nach den Naturallohnansätzen bei der AHV
 (WEL 2067). *
-4
-Es werden ausschliesslich in der Schweiz entstandene Kosten für Erholungs- und Badekuren übernommen, wobei der Aufenthalt auf maximal drei
-Wochen pro Kalenderjahr begrenzt wird. *
 1
 
 4
 
 VIII D/13/2
+Es werden ausschliesslich in der Schweiz entstandene Kosten für Erholungs- und Badekuren übernommen, wobei der Aufenthalt auf maximal drei
+Wochen pro Kalenderjahr begrenzt wird. *
+4
+
 Art. 13 *
 
 Kosten für Hilfe, Pflege und Betreuung zu Hause
@@ -276,8 +285,6 @@ bei Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro Monat;
 b.
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2
 ELG.
-4
-Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht diesen Ansprüchen vor. *
 1
 
 6)
@@ -287,6 +294,9 @@ GS VIII A/1/6
 5
 
 VIII D/13/2
+Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht diesen Ansprüchen vor. *
+4
+
 Art. 17
 
 Transportkosten
@@ -340,11 +350,6 @@ Elektrobetten **
 15.02 HVI *
 elektrische und elektronische Kommunikationsgeräte ** inkl. die
 für die Abgabe notwendigen Dienstleistungen gemäss HVI
-15.04 HVI *
-Seitenwendegeräte **
-15.05 HVI *
-Umweltkontrollgeräte ** inkl. die für die Abgabe notwendigen
-Dienstleistungen gemäss HVI
 7)
 
 6
@@ -353,6 +358,11 @@ SR 831.232.51
 
 VIII D/13/2
 Hilfsmittelziffer Bezeichnung
+15.04 HVI *
+Seitenwendegeräte **
+15.05 HVI *
+Umweltkontrollgeräte ** inkl. die für die Abgabe notwendigen
+Dienstleistungen gemäss HVI
 *
 Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal
 30 Franken und wird auf besonderes Gesuch hin ausgerichtet.
@@ -444,47 +454,42 @@ nach geltendem Recht erbracht wurden, werden im bisherigen Rahmen
 während einer Übergangszeit von zwei Jahren seit Inkrafttreten der Änderung vom 1. Januar 2023 auch ohne Leistungsvereinbarung weiterhin übernommen.
 1
 
+A1. Anhang 1: Maximale EL-Beiträge *
+Art. A1-1 * Stationäre Unterbringung in Alters- und Pflegeheimen *
+1
+
+…*
+
 8
 
 VIII D/13/2
-A1. Anhang 1: Maximale EL-Beiträge *
-Art. A1-1 * Stationäre Unterbringung in Alters- und Pflegeheimen *
-Die maximalen täglichen EL-Beiträge sind:
-a. *
-APG
-135.80 Franken;
-a1. *
-APGN
-134.00 Franken;
-a2. *
-APH Salem
-132.00 Franken;
-a3. *
-AH Schwanden, APH Linthal und APH Elm
-131.00 Franken;
-a4. *
-Pflegeabteilung Schwanden
-140.00 Franken;
-a5. *
-Wohngruppen Schwanden
-150.00 Franken;
-b. *
-Betreuung, nicht kassenpflichtige Leistungen (NKLV)
-36.00 Franken;
-c.
-KLV (Pflege)
-1. *
-Stufe 1
-4.75 Franken;
-2. *
-Stufe 2
-22.60 Franken;
-3. *
-ab Stufe 3
-23.00 Franken.
-4. *
-…
-2
+1a
+
+Die maximalen täglichen EL-Beiträge sind9): *
+
+EL-Maxima in Franken
+Pension
+Pension Pflegeabteilung Schwanden
+Pension Wohngruppe Schwanden / Demenz
+Pension Salem Hospiz
+Betreuung
+Betreuung Salem Hospiz
+Pflege
+Pflegestufe 1
+Pflegestufe 2
+ab Pflegestufe 3
+
+APGS APG Salem APGN
+139.00 140.42 132.00 139.00
+148.00
+158.00
+157.85
+36.00 34.66 36.80 34.30
+64.80
+3.54 2.84 1.85 3.58
+18.95 16.93 14.05 19.07
+23.00 23.00 23.00 23.00
+
 Dabei gilt:
 1. *
 Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim
@@ -497,39 +502,12 @@ Oktober jeweils auf den 1. Januar des Folgejahres.
 3. *
 Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken
 und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
-1
+2
 
 Art. A1-1a *
 
-Stationäre Unterbringung im Hospiz *
+…*
 
-Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des
-Alters- und Pflegeheims Salem für die Zeit vom 1. August bis Ende 2024 betragen: *
-a. *
-Pension
-157.85 Franken;
-b. *
-Betreuung, nicht kassenpflichtige Leistungen (NKLV)
-64.80 Franken;
-c.
-KLV (Pflege)
-1. *
-Stufe 1
-4.75 Franken;
-1
-
-9
-
-VIII D/13/2
-2. *
-Stufe 2
-22.60 Franken;
-3. *
-ab Stufe 3
-23.00 Franken.
-2
-Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2
-Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). *
 Art. A1-2 * Betreuung von Kindern und Jugendlichen
 Die maximalen täglichen EL-Beiträge sind:
 a.
@@ -549,7 +527,15 @@ bis zum 12. Altersjahr
 b.
 ab dem 12. Altersjahr
 454 Franken.
-3
+1
+
+9)
+
+Es werden folgende Abkürzungen verwendet: Für die Alters- und Pflegeheime Glarus Süd: APGS, für die Alters- und Pflegeheime Glarus: APG und für die Altersund Pflegeheime Glarus Nord: APGN.
+
+9
+
+VIII D/13/2
 Bei Aufenthalt in SOS- und Kontaktpflegeplätzen betragen die persönlichen Auslagen gemäss separatem Nebenkostenbudget:
 a.
 bis zum 12. Altersjahr
@@ -561,6 +547,19 @@ max. 454 Franken.
 Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an
 fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege
 werden pauschal 30 Tage vergütet.
+3
+
+Art. A1-3 * Ambulante Leistungserbringung
+Die EL-Beiträge pro Stunde entsprechen den jeweiligen Restkosten, maximal jedoch:
+a.
+Pflegeleistungen
+15.35 Franken
+b.
+hauswirtschaftliche Leistungen
+41.64 Franken
+c.
+Betreuungsleistungen
+38.82 Franken
 1
 
 A2. … *
@@ -2305,6 +2304,66 @@ geändert
 
 SBE 2024 16
 
+07.01.2025
+
+01.02.2025
+
+Titel 1a.
+
+eingefügt
+
+SBE 2025 1
+
+07.01.2025
+
+01.02.2025
+
+Art. 2a
+
+eingefügt
+
+SBE 2025 1
+
+07.01.2025
+
+01.02.2025
+
+Art. A1-1 Abs. 1
+
+aufgehoben
+
+SBE 2025 1
+
+07.01.2025
+
+01.02.2025
+
+Art. A1-1 Abs. 1a
+
+eingefügt
+
+SBE 2025 1
+
+07.01.2025
+
+01.02.2025
+
+Art. A1-1a
+
+aufgehoben
+
+SBE 2025 1
+
+07.01.2025
+
+01.02.2025
+
+Art. A1-3
+
+eingefügt
+
+SBE 2025 1
+
 15
 
 VIII D/13/2
@@ -2550,6 +2609,26 @@ geändert
 
 SBE 2015 58
 
+Titel 1a.
+
+07.01.2025
+
+01.02.2025
+
+eingefügt
+
+SBE 2025 1
+
+Art. 2a
+
+07.01.2025
+
+01.02.2025
+
+eingefügt
+
+SBE 2025 1
+
 Art. 4 Abs. 1
 
 07.12.2010
@@ -2670,6 +2749,19 @@ geändert
 
 SBE XI/8 523
 
+16
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 9 Abs. 5
 
 07.12.2010
@@ -2689,19 +2781,6 @@ Art. 9 Abs. 6
 geändert
 
 SBE XI/8 523
-
-16
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 9 Abs. 7
 
@@ -3093,6 +3172,19 @@ geändert
 
 SBE XI/8 523
 
+17
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 17 Abs. 2
 
 03.01.2023
@@ -3112,19 +3204,6 @@ Art. 17 Abs. 3
 geändert
 
 SBE XI/8 523
-
-17
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 17 Abs. 4
 
@@ -3486,6 +3565,16 @@ Sachüberschrift geänd.
 
 SBE 2023 02
 
+Art. A1-1 Abs. 1
+
+07.01.2025
+
+01.02.2025
+
+aufgehoben
+
+SBE 2025 1
+
 Art. A1-1 Abs. 1, a.
 
 01.12.2015
@@ -3505,6 +3594,19 @@ Art. A1-1 Abs. 1, a.
 geändert
 
 SBE 2019 30
+
+18
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. A1-1 Abs. 1, a.
 
@@ -3535,19 +3637,6 @@ Art. A1-1 Abs. 1, a1.
 eingefügt
 
 SBE 2023 02
-
-18
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A1-1 Abs. 1, a2.
 
@@ -3709,6 +3798,16 @@ aufgehoben
 
 SBE 2019 30
 
+Art. A1-1 Abs. 1a
+
+07.01.2025
+
+01.02.2025
+
+eingefügt
+
+SBE 2025 1
+
 Art. A1-1 Abs. 2, 1.
 
 01.12.2015
@@ -3778,6 +3877,16 @@ Art. A1-1a
 Sachüberschrift geänd.
 
 SBE 2023 02
+
+Art. A1-1a
+
+07.01.2025
+
+01.02.2025
+
+aufgehoben
+
+SBE 2025 1
 
 Art. A1-1a Abs. 1
 
@@ -3889,6 +3998,16 @@ eingefügt
 
 SBE 2015 58
 
+Art. A1-3
+
+07.01.2025
+
+01.02.2025
+
+eingefügt
+
+SBE 2025 1
+
 Titel A2.
 
 15.12.2020
@@ -3898,6 +4017,19 @@ Titel A2.
 geändert
 
 SBE 2020 42
+
+19
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Titel A2.
 
@@ -3958,19 +4090,6 @@ Art. A2-1 Abs. 1, 11, 11.02
 geändert
 
 SBE 2020 42
-
-19
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-1 Abs. 1, 11, 11.03
 
