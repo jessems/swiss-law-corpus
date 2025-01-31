@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Verordnung des WBF vom 4. Juli 2000 über den nachträglichen Erwerb des Fachhochschultitels (VNEF)"
 short: "VNEF"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2000-361-20170101-de-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2000-361-20250201-de-xml-3.xml"
 format: "akn"
 ---
 
 414.711.5
 
-Verordnung des WBF<br>über den nachträglichen Erwerb <br>des Fachhochschultitels<sup>[^1]</sup>
+Verordnung des WBF<br>über den nachträglichen Erwerb <br>des Fachhochschultitels
 
-vom 4. Juli 2000 (Stand am 1. Januar 2017)
+(VNEF)<sup>[^1]</sup>
+
+vom 4. Juli 2000 (Stand am 1. Februar 2025)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^2],
 
@@ -22,82 +24,78 @@ gestützt auf Artikel 78 Absatz 2 des Hochschulförderungs- und <br>-koordinatio
 
 verordnet:
 
-###### Art. 1[^6] Erwerbsvoraussetzungen
+###### Art. 1[^6] Allgemeine Erwerbsvoraussetzungen
 
 <sup>1</sup>
 
-Voraussetzungen für den Erwerb des Fachhochschultitels in den Fachbereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen, Chemie und Life Sciences, Land- und Forstwirtschaft, Wirtschaft und Dienstleistungen sowie Design sind:[^7]
+Voraussetzungen für den Erwerb des Fachhochschultitels in den Fachbereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen, Chemie und Life Sciences, Land- und Forstwirtschaft, Wirtschaft und Dienstleistungen sowie Design sind:
 
 - a. ein Diplom einer anerkannten Ingenieurschule (HTL), einer Höheren Wirtschafts- und Verwaltungsschule (HWV), einer Höheren Fachschule für Gestaltung (HFG), einer Höheren Hauswirtschaftlichen Fachschule (HHF) oder ein in den Jahren 1998, 1999 oder 2000 abgeschlossenes Diplomstudium der Hotelfachschule Lausanne (EHL); und
-- b. eine anerkannte Berufspraxis von mindestens fünf Jahren oder ein Nachdiplomkurs auf Hochschulstufe.
+- b. eine anerkannte Berufspraxis (Art. 2 Abs. 1) von mindestens fünf Jahren oder ein Nachdiplomkurs auf Hochschulstufe (Art. 3).
 
-<sup>2</sup> In den Fachbereichen soziale Arbeit, Musik, Theater und andere Künste, angewandte Psychologie sowie angewandte Linguistik richten sich die Voraussetzungen für den Erwerb des Fachhochschultitels für Inhaberinnen und Inhaber eines Diploms einer höheren Fachschule nach Artikel 13 des Reglements der Erziehungsdirektorenkonferenz vom 10. Juni 1999[^8] über die Anerkennung kantonaler Fachhochschuldiplome in der Fassung vom 31. August 2004.[^9]
+<sup>2</sup> In den Fachbereichen soziale Arbeit, Musik, Theater und andere Künste, angewandte Psychologie sowie angewandte Linguistik richten sich die Voraussetzungen für den Erwerb des Fachhochschultitels für Inhaberinnen und Inhaber eines Diploms einer höheren Fachschule nach Artikel 13 des Reglements der Erziehungsdirektorenkonferenz vom 10. Juni 1999[^7] über die Anerkennung kantonaler Fachhochschuldiplome.
 
 <sup>3</sup>
 
-Voraussetzungen für den Erwerb des Fachhochschultitels im Fachbereich Gesundheit mit Ausnahme des Studiengangs Pflege sind:[^10]
+Voraussetzungen für den Erwerb des Fachhochschultitels im Fachbereich Gesundheit mit Ausnahme des Studiengangs Pflege sind:
 
 - a.
   einer der folgenden Abschlüsse:
   - 1.
-    eines der folgenden Diplome einer vom Schweizerischen Roten Kreuz (SRK) anerkannten Schule:[^11]
-    - – «dipl. Ernährungsberaterin»/«dipl. Ernährungsberater»,
-    - – «dipl. Hebamme»/«dipl. Entbindungspfleger»,
-    - – «dipl. Physiotherapeutin»/«dipl. Physiotherapeut»,
-  - 2. ein Ausweis des Schweizerischen Roten Kreuzes als «dipl. Ergotherapeutin»/«dipl. Ergotherapeut», ausgestellt nach Abschluss des Anerkennungsverfahrens des entsprechenden kantonalen Abschlusses;
+    eines der folgenden Diplome einer vom Schweizerischen Roten Kreuz (SRK) anerkannten Schule:
+    - – «dipl. Ernährungsberaterin» / «dipl. Ernährungsberater»
+    - – «dipl. Hebamme / «dipl. Entbindungspfleger»
+    - – «dipl. Physiotherapeutin» / «dipl. Physiotherapeut»,
+  - 2. ein Ausweis des SRK als «dipl. Ergotherapeutin» / «dipl. Ergotherapeut», ausgestellt nach Abschluss des Anerkennungsverfahrens des entsprechenden kantonalen Abschlusses;
 - b. eine anerkannte Berufspraxis (Art. 2 Abs. 2) von mindestens zwei Jahren; und
-- c. ein Nachdiplomkurs auf Hochschulstufe im Fachbereich Gesundheit oder eine andere gleichwertige Weiterbildung (Art. 3 Abs. 2).[^12]
+- c. ein Nachdiplomkurs auf Hochschulstufe im Fachbereich Gesundheit, Soziales, Psychologie, Medizin, Management oder Bildung (Art. 3) oder eine andere gleichwertige Weiterbildung.
 
-<sup>4</sup>
+###### Art. 1a[^8] Erwerbsvoraussetzungen im Studiengang Pflege
+
+<sup>1</sup>
 
 Voraussetzungen für den Erwerb des Fachhochschultitels des Studiengangs Pflege im Fachbereich Gesundheit sind:
 
 - a.
   eines der folgenden vom SRK anerkannten Diplome:
-  - 1. «Pflegefachfrau/Pflegefachmann»,
+  - 1. «Pflegefachfrau»/«Pflegefachmann»,
   - 2. «Gesundheits- und Krankenpflege, DN II»,
   - 3. «allgemeine Krankenpflege» (AKP),
   - 4. «psychiatrische Krankenpflege» (PsyKP),
   - 5. «Kinderkrankenpflege, Wochen- und Säuglingspflege» (KWS),
   - 6. «Gemeindekrankenpflege» (GKP),
-  - 7. «integrierte Krankenpflege» (IKP);
+  - 7. «integrierte Krankenpflege» (IKP),
+  - 8. «Krankenpflegerin oder Krankenpfleger der Schule für Krankenpflege Sarnen, Sarner Schwestern, mit der Zusatzausbildung für ambulante Krankenpflege»;
 - b.
   eine der folgenden ergänzenden Ausbildungen oder eines der folgenden ergänzenden Diplome:
-  - 1. «Höhere Fachausbildung Pflege Stufe II» (HöFa II) des SBK Bildungszentrums (BIZ), der Kaderschule für die Krankenpflege Aarau oder des Weiterbildungszentrums Gesundheitsberufe (WE’G),
-  - 2. «Certificat d’infirmière clinicienne/infirmier clinicien II» der Ecole supérieure d’enseignement infirmier (ESEI),
+  - 1. «Höhere Fachausbildung Pflege Stufe II» (HöFa II) des Bildungszentrums des Schweizer Berufsverbands für Pflegefachpersonal (SBK BIZ), der Kaderschule für die Krankenpflege Aarau oder des Weiterbildungszentrums Gesundheitsberufe (WE’G),
+  - 2. Certificat d’infirmière clinicienne / infirmier clinicien II» der Ecole supérieure d’enseignement infirmier (ESEI),
   - 3. «Diploma CRS indirizzo clinico» der Scuola superiore per le formazioni sanitarie,
-  - 4. vom Schweizer Berufsverband der Pflegefachfrauen und Pflegefachmänner (SBK) anerkannte «Höhere Fachausbildung Pflege Stufe I» (HöFa I),
-  - 5. «Höhere Fachausbildung Pflege Stufe I» der Kaderschule für die Krankenpflege Aarau, des WE’G oder von Careum Weiterbildung,
-  - 6. «Höhere Fachausbildung für Gesundheitsberufe Stufe I» (HFG) mit Schwerpunkt Pflege des WE’G,
-  - 7. «Certificat d’infirmière clinicienne/infirmier clinicien I» der ESEI,
-  - 8. vom SRK anerkanntes Diplom als «Gesundheitsschwester/Gesundheitspfleger»,
-  - 9. «Certificat d’Etudes Approfondies, Option Clinique» des Institut romand pour les sciences et les pratiques de la santé et du social (IRSP) oder der ESEI,
-  - 10. «Certificato CRS indirizzo clinico» der Scuola superiore per le formazioni sanitarie,
-  - 11. «WE’G-Zertifikat NDK Pflege» mit fachlichen Schwerpunkten,
-  - 12. «Nachdiplomkurs Pflege» mit fachlichen Schwerpunkten von Careum Weiterbildung,
-  - 13. «Diplom Careum Weiterbildung Mütter- und Väterberaterin»,
-  - 14. «WE’G-Diplom Mütterberaterin»,
-  - 15. «Certificat Le Bon Secours en Soins à la personne âgée et soins palliatifs»;
-- c. eine anerkannte Berufspraxis (Art. 2 Abs. 2) von mindestens zwei Jahren;
-- d. ein Nachdiplomkurs auf Hochschulstufe im Fachbereich Gesundheit oder eine andere gleichwertige Weiterbildung (Art. 3 Abs. 2), sofern nicht eine Ausbildung oder ein Diplom gemäss Buchstabe b Ziffern 1–3 nachgewiesen wird.[^13]
+  - 4. Nachdiplomstudium an einer höheren Fachschule im Fachbereich Gesundheit, Soziales, Psychologie, Management oder Bildung,
+  - 5. eidgenössischer Fachausweis im Fachbereich Gesundheit, Soziales, Psychologie, Medizin, Management oder Bildung,
+  - 6. eidgenössisches Diplom im Fachbereich Gesundheit, Soziales, Psychologie, Medizin, Management oder Bildung,
+  - 7. Weiterbildung im Fachbereich Gesundheit, Soziales, Psychologie, Medizin, Management oder Bildung mit einem Arbeitsaufwand im Umfang von mindestens 150 Stunden; und
+- c. eine anerkannte Berufspraxis (Art. 2 Abs. 2) von mindestens zwei Jahren.
 
-###### Art. 2[^14] Anerkannte Berufspraxis
+<sup>2</sup> Wer keine Ausbildung oder kein Diplom nach Absatz 1 Buchstabe b Ziffern 1–3 nachweisen kann, muss zusätzlich einen Nachdiplomkurs auf Hochschulstufe im Fachbereich Gesundheit, Soziales, Psychologie, Medizin, Management oder Bildung (Art. 3) oder eine andere gleichwertige Weiterbildung nachweisen.
+
+<sup>3</sup> Keine Ausbildung und kein Diplom nach Absatz 1 Buchstabe b muss nachweisen, wer mit höchstens zwei Nachdiplomkursen auf Hochschulstufe im Fachbereich Gesundheit, Soziales, Psychologie, Medizin, Management oder Bildung oder höchstens zwei anderen gleichwertigen Weiterbildungen mindestens 20 Kreditpunkte nach dem Europäischen Kredittransfersystem (European Credit Transfer System, ECTS) erreicht.
+
+###### Art. 2[^9] Anerkannte Berufspraxis
 
 <sup>1</sup> Als anerkannte Berufspraxis für Inhaberinnen und Inhaber eines Diploms nach Artikel 1 Absatz 1 Buchstabe a gilt eine nach dem Erwerb des HTL-, HWV-, HFG-, HHF- oder EHL-Diploms ausgeübte berufliche Tätigkeit im einschlägigen Berufsfeld.
 
-<sup>2</sup> Als anerkannte Berufspraxis für Gesuchstellerinnen und Gesuchsteller aus dem Gesundheitsbereich (Art. 1 Abs. 3 und 4) gilt eine nach dem 1. Juni 2001 ausgeübte berufliche Tätigkeit im einschlägigen Berufsfeld.[^15]
+<sup>2</sup> Als anerkannte Berufspraxis für Gesuchstellerinnen und Gesuchsteller aus dem Gesundheitsbereich (Art. 1 Abs. 3 und Art. 1*a*) gilt eine nach dem 1. Juni 2001 ausgeübte berufliche Tätigkeit im einschlägigen Berufsfeld.[^10]
 
-###### Art. 3[^16] Umfang der Nachdiplomkurse auf Hochschulstufe
+###### Art. 3[^11] Umfang der Nachdiplomkurse auf Hochschulstufe
 
-<sup>1</sup> Für Inhaberinnen und Inhaber eines Diploms nach Artikel 1 Absatz 1 Buchstabe a muss der Nachdiplomkurs auf Hochschulstufe mindestens 200 Lektionen oder 10 Kreditpunkte nach dem Europäischen Kredittransfersystem (European Credit Transfer System, ECTS) umfassen.
+<sup>1</sup> Für Gesuchstellerinnen und Gesuchsteller aus den Fachbereichen nach Artikel 1 Absätze 1 und 3 und Artikel 1*a* muss der Nachdiplomkurs auf Hochschulstufe mindestens 10 ECTS-Kreditpunkte umfassen.
 
-<sup>2</sup> Für Gesuchstellerinnen und Gesuchsteller aus dem Gesundheitsbereich (Art. 1 Abs. 3 und 4) muss der Nachdiplomkurs auf Hochschulstufe mindestens 200 Lektionen oder 10 ECTS-Kreditpunkte umfassen.[^17]
+<sup>2</sup> Ein ECTS-Kreditpunkt entspricht einem Arbeitsaufwand von 25–30 Stunden.
 
-<sup>3</sup> Ein ECTS-Kreditpunkt entspricht einem Arbeitsaufwand von 25–30 Stunden.
+###### Art. 4[^12] Gesuch
 
-###### Art. 4[^18] Gesuch
-
-<sup>1</sup> Das Gesuch ist dem Staatsekretariat für Bildung, Forschung und Innovation (SBFI)[^19] einzureichen.
+<sup>1</sup> Das Gesuch ist dem Staatsekretariat für Bildung, Forschung und Innovation (SBFI)[^13] einzureichen.
 
 <sup>2</sup>
 
@@ -108,19 +106,19 @@ Es muss enthalten:
 
 <sup>3</sup> Das Diplom oder der Ausweis, die erforderliche Berufspraxis, der Nachdiplomkurs auf Hochschulstufe und die andere gleichwertige Weiterbildung sind mit den Originaldokumenten oder mit beglaubigten Kopien davon zu belegen.
 
-###### Art. 5[^20] Prüfung der Gesuche und Entscheid
+###### Art. 5[^14] Prüfung der Gesuche und Entscheid
 
 <sup>1</sup> Das SBFI kann die Gesuch stellende Person zur Klärung von Zweifeln im Zusammenhang mit der nachgewiesenen Berufspraxis zu einem Fachgespräch einladen.
 
 <sup>2</sup> Es entscheidet über die Vergabe des Fachhochschultitels.
 
-###### Art. 6[^21]
+###### Art. 6[^15]
 
 ###### Art. 7 Titel
 
-<sup>1</sup> Der gesuchstellenden Person wird die Bewilligung zum Tragen des entsprechenden Fachhochschultitels nach Artikel 61 V-HFKG erteilt.[^22]
+<sup>1</sup> Der gesuchstellenden Person wird die Bewilligung zum Tragen des entsprechenden Fachhochschultitels nach Artikel 61 V-HFKG erteilt.[^16]
 
-<sup>2</sup> Mit der Bewilligung zum Tragen des Fachhochschultitels darf dessen Inhaberin oder dessen Inhaber die bisherigen Titel der entsprechenden Diplome nach Artikel 1 Absatz 1 Buchstabe a nicht mehr führen.[^23]
+<sup>2</sup> Mit der Bewilligung zum Tragen des Fachhochschultitels darf dessen Inhaberin oder dessen Inhaber die bisherigen Titel der entsprechenden Diplome nach Artikel 1 Absatz 1 Buchstabe a nicht mehr führen.[^17]
 
 <sup>3</sup> Das SBFI führt ein Verzeichnis der Personen, die einen Fachhochschultitel aufgrund dieser Verordnung tragen.
 
@@ -132,7 +130,7 @@ Es muss enthalten:
 
 <sup>3</sup> Sie trägt die Kosten der Ausstellung der Urkunde.
 
-###### Art. 9[^24] Übergangsbestimmung
+###### Art. 9[^18] Übergangsbestimmung
 
 Personen, die ihr Studium im Studienjahr 1996/1997 begonnen haben, müssen in Abweichung von Artikel 3 einen Nachdiplomkurs von mindestens 100 Lektionen oder 5 Kreditpunkte nachweisen. Diese Bestimmung gilt nicht für Inhaberinnen oder Inhaber eines Diploms nach Artikel 1 Absatz 2.
 
@@ -140,27 +138,21 @@ Personen, die ihr Studium im Studienjahr 1996/1997 begonnen haben, müssen in Ab
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-[^1]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655)
+[^1]: Fassung gemäss Ziff. I der V des WBF vom 18. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 9).
 [^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^3]: SR 414.20
 [^4]: SR 414.201
-[^5]: Fassung gemäss Ziff. I der V des WBF vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4611)
-[^6]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655)
-[^7]: Fassung gemäss Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4155)
-[^8]: Nicht in der SR oder AS veröffentlicht. Das Reglement kann beim: Staatsekretariat für Bildung, Forschung und Innovation, Einsteinstrasse 2, 3003 Bern bezogen und unter www.sbfi.admin.ch eingesehen werden.
-[^9]: Fassung gemäss Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4155)
-[^10]: Fassung gemäss Ziff. I der V des WBF vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4481).
-[^11]: Fassung gemäss Ziff. I der V des WBF vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4481).
-[^12]: Eingefügt durch Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1501).
-[^13]: Eingefügt durch Ziff. I der V des WBF vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4481).
-[^14]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655)
-[^15]: Eingefügt durch Ziff. I der V des WBF vom 17. März 2009 (AS 2009 1501). Fassung gemäss Ziff. I der V des WBF vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4481).
-[^16]: Fassung gemäss Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1501).
-[^17]: Fassung gemäss Ziff. I der V des WBF vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4481).
-[^18]: Fassung gemäss Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1501).
-[^19]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^20]: Fassung gemäss Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-[^21]: Aufgehoben durch Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-[^22]: Fassung gemäss Ziff. I der V des WBF vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4611)
-[^23]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655)
-[^24]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655)
+[^5]: Fassung gemäss Ziff. I der V des WBF vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4611).
+[^6]: Fassung gemäss Ziff. I der V des WBF vom 18. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 9).
+[^7]: Das Reglement kann beim Staatsekretariat für Bildung, Forschung und Innovation kostenlos abgerufen werden unter: www.sbfi.admin.ch > Hochschulen > Die Hochschulen > Koordination Hochschulbereich > Rechtliche Grundlagen.
+[^8]: Eingefügt durch Ziff. I der V des WBF vom 18. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 9).
+[^9]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655).
+[^10]: Eingefügt durch Ziff. I der V des WBF vom 17. März 2009 (AS 2009 1501). Fassung gemäss Ziff. I der V des WBF vom 18. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 9).
+[^11]: Fassung gemäss Ziff. I der V des WBF vom 18. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 9).
+[^12]: Fassung gemäss Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009 (AS 2009 1501).
+[^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^14]: Fassung gemäss Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+[^15]: Aufgehoben durch Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+[^16]: Fassung gemäss Ziff. I der V des WBF vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4611).
+[^17]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655).
+[^18]: Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005 (AS 2005 4655).
