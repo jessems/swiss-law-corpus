@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinance of 3 June 2016 on the Export, Import and Transit of Dual Use Goods, Specific Military Goods and Strategic Goods (Goods Control Ordinance, GCO)"
 short: "GCO"
 lang: "en"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20240601/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20240601-en-xml-4.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Control of Dual Use Goods, <br>Specific Military Goods and 
 
 (Goods Control Ordinance, GCO)
 
-of 3 June 2016 (Status as of 1 June 2024)
+of 3 June 2016 (Status as of 1 February 2025)
 
 The Swiss Federal Council,
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20240601-fr-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20250201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle des biens utilisables à des fins civiles et mili
 
 (Ordonnance sur le contrôle des biens, OCB)
 
-du 3 juin 2016 (État le 1<sup>er</sup> juin 2024)
+du 3 juin 2016 (État le 1<sup>er</sup> février 2025)
 
 Le Conseil fédéral suisse,
 
