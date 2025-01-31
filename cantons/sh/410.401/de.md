@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247949/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/251046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung über die Arbeitsverhältnisse der
 Lehrpersonen an den öffentlichen Schulen
 (Lehrerverordnung)
-Vom 25. Oktober 2005 (Stand 1. Dezember 2024)
+Vom 25. Oktober 2005 (Stand 1. Februar 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 55 des Schulgesetzes vom 27. April 1981, auf § 13 Abs. 2
 des Dekrets über die Schaffhauser Sonderschulen vom 19. Januar 2004, auf
@@ -133,14 +133,15 @@ Trägerschaft die jeweilige Schul- bzw. die Geschäftsleitung.
 
 Befristete und unbefristete Anstellung
 
-Der Anstellungsvertrag von neu in den Schuldienst im Kanton Schaffhausen eintretenden Lehrpersonen ist in der Regel auf zwei Jahre befristet. In
-begründeten Fällen kann eine kürzere Dauer vereinbart oder auf eine Befristung verzichtet werden.
+Lehrpersonen mit EDK-anerkanntem Diplom oder erfolgreichem Abschluss
+der kantonalen Intensivbegleitung zum Einstieg in den Lehrberuf werden in
+der Regel unbefristet angestellt. In begründeten Fällen kann eine Befristung
+vorgesehen werden. *
 1
 
-Voraussetzungen für eine unbefristete Anstellung sind ein für die entsprechende Schulstufe und die entsprechenden Unterrichtsfächer notwendiges
-Lehr- bzw. Fachlehrdiplom, eine zufriedenstellende zweijährige, die Anforderungen des Amtsauftrags erfüllende Berufstätigkeit sowie die Absolvierung
-allfälliger obligatorischer Berufseinführungen und Weiterbildungen. Über
-Ausnahmen entscheidet das Erziehungsdepartement.
+Die Anstellung der übrigen Lehrpersonen ist in der Regel auf ein oder zwei
+Jahre befristet. In begründeten Fällen kann auf eine Befristung verzichtet
+werden. *
 2
 
 § 8
@@ -148,11 +149,11 @@ Ausnahmen entscheidet das Erziehungsdepartement.
 Befristete und unbefristete Anstellung im Lehrauftragsverhältnis
 
 Als im Lehrauftragsverhältnis angestellt gelten Lehrpersonen, die in der
-Regel mindestens für die Dauer eines Schulsemesters befristet oder unbefristet angestellt werden und deren Pensum semesterweise je nach Bedarf
-veränderbar ist.
+Regel mindestens für die Dauer eines Schulsemesters angestellt werden
+und deren Pensum semesterweise je nach Bedarf veränderbar ist. *
 1
 
-Die Anstellungsbehörde kann von den Voraussetzungen für eine unbefristete Anstellung gemäss § 7 Abs. 2 dieser Verordnung abweichen.
+Die Anstellung kann befristet oder unbefristet erfolgen gemäss den Bestimmungen in § 7 dieser Verordnung. *
 2
 
 § 18 der Personalverordnung findet keine Anwendung auf im Lehrauftragsverhältnis angestellte Lehrpersonen.
@@ -179,11 +180,15 @@ abweichen.
 Kanton Schaffhausen
 Probezeit
 
-Zu Beginn der Anstellung gilt grundsätzlich eine Probezeit von drei Monaten.
+Bei unbefristeten Anstellungen gilt zu Beginn der Anstellung in der Regel
+eine Probezeit von sechs Monaten. In begründeten Fällen kann auf eine
+Probezeit verzichtet oder es kann eine kürzere Probezeit vereinbart werden. *
 1
 
-In begründeten Fällen kann auf eine Probezeit verzichtet oder es kann eine
-kürzere Probezeit vereinbart werden.
+Bei befristeten Anstellungen gilt zu Beginn der Anstellung in der Regel eine
+Probezeit von vier Monaten. In begründeten Fällen kann auf eine Probezeit
+verzichtet werden, eine kürzere oder eine längere Probezeit bis zu sechs
+Monaten vereinbart werden. *
 2
 
 § 11
@@ -217,15 +222,15 @@ Dauert die ganze oder teilweise Arbeitsaussetzung einer Lehrperson wegen Krankhe
 vollständigen Wiederaufnahme der Arbeit ungewiss, so erstattet die Schulbehörde bzw. Schulleitung der Dienststelle Primar- und Sekundarstufe I unter Beilage der bisherigen Arztzeugnisse schriftlich Bericht. *
 1
 
-Lehrpersonen, die Anspruch auf Leistungen der Pensionskasse erheben,
-haben der Dienststelle Primar- und Sekundarstufe I rechtzeitig ein schriftliches Gesuch zuhanden der Kasse einzureichen. Bei einer Pensionierung invaliditätshalber leitet die Dienststelle Primar- und Sekundarstufe I das Gesuch mit einem Antrag und mit einem Arztzeugnis an die Kasse weiter. *
-2
-
 4
 
 Kanton Schaffhausen
 
 410.401
+
+Lehrpersonen, die Anspruch auf Leistungen der Pensionskasse erheben,
+haben der Dienststelle Primar- und Sekundarstufe I rechtzeitig ein schriftliches Gesuch zuhanden der Kasse einzureichen. Bei einer Pensionierung invaliditätshalber leitet die Dienststelle Primar- und Sekundarstufe I das Gesuch mit einem Antrag und mit einem Arztzeugnis an die Kasse weiter. *
+2
 
 Die Schulbehörde bzw. Schulleitung kann in Absprache mit der Dienststelle
 Primar- und Sekundarstufe I nötigenfalls von sich aus eine vertrauensärztliche Untersuchung anordnen. Ergibt sich aus dem vertrauensärztlichen Bericht, dass die Lehrperson voraussichtlich die volle Arbeitsfähigkeit in absehbarer Zeit nicht wieder erlangt, so ist die Angelegenheit der Dienststelle Primar- und Sekundarstufe I zu unterbreiten. Diese stellt der Pensionskasse
@@ -262,13 +267,17 @@ Die Lehrpersonen werden bei der Anstellung in der Regel in ein Lohnband
 eingereiht.
 1
 
+5
+
+410.401
+
+Kanton Schaffhausen
+
 Für die Einreihung in eine Bandposition innerhalb des Lohnbandes werden
 die schulischen und ausserschulischen Tätigkeiten wie folgt angerechnet:
 2
 
 a)
-
-b)
 
 Lehrtätigkeit mit einem Pensum:
 1.
@@ -278,13 +287,6 @@ von 34% bis 67%: Anrechung der Dienstjahre zu zwei Dritteln
 3.
 ab 68%: volle Anrechnung der Dienstjahre
 Andere Berufstätigkeiten: angemessene Anrechnung der Dienstjahre
-5
-
-410.401
-c)
-
-Kanton Schaffhausen
-
 Erziehung von Kindern bis zum 18. Altersjahr:
 1.
 bis zwei Kinder: hälftige Anrechnung bis höchstens fünf
@@ -294,6 +296,9 @@ ab drei Kindern: Anrechnung zu drei Vierteln bis höchstens
 sieben Dienstjahre
 Lebenserfahrung ab dem 24. Altersjahr: angemessene Anrechnung
 zu höchstens einem Drittel und bis höchstens fünf Dienstjahre
+
+b)
+c)
 
 d)
 
@@ -327,7 +332,12 @@ Eine Änderung des Besoldungsansatzes erfolgt jeweils auf Beginn eines
 Monats. *
 6
 
+6
+
+Kanton Schaffhausen
 § 18
+
+410.401
 
 Lohnerhöhung
 
@@ -335,12 +345,7 @@ Eine Lohnerhöhung kann sowohl im befristeten als auch im unbefristeten
 Arbeitsverhältnis gewährt werden.
 1
 
-6
-
-Kanton Schaffhausen
 § 19
-
-410.401
 
 Lohnzahlung bei Krankheit und Unfall im befristeten Arbeitsverhältnis
 
@@ -380,18 +385,18 @@ Vor der geplanten Übernahme eines öffentlichen Amtes sind das Erziehungsdepart
 Schulen mit kantonaler Trägerschaft die jeweilige Schul- bzw. die Geschäftsleitung frühzeitig zu informieren. *
 1
 
+7
+
+410.401
+
+Kanton Schaffhausen
+
 Die Übernahme bedarf einer Bewilligung des Erziehungsdepartements im
 Einvernehmen mit der Schulbehörde bzw. Schulleitung resp. an Schulen mit
 kantonaler Trägerschaft einer Bewilligung der jeweiligen Schul- bzw. der Geschäftsleitung, wenn die Gefahr eines Interessenkonfliktes besteht oder die
 Abwesenheit während der ordentlichen Arbeitszeit bei einem Vollpensum
 mehr als 15 Tage im Schuljahr beträgt. *
 2
-
-7
-
-410.401
-
-Kanton Schaffhausen
 
 Die ausfallende Unterrichtszeit ist nachzuholen. Ist dies nicht möglich, wird
 eine Stellvertretung eingesetzt. Für die 15 Tage übersteigende Abwesenheit
@@ -428,16 +433,17 @@ haben sich für die Stundenplanung an allen Schultagen für den Schulunterricht 
 halten. Für Lehrpersonen, die weniger als drei Viertel eines Vollpensums unterrichten, gilt dies anteilsmässig.
 2
 
+8
+
+Kanton Schaffhausen
+
+410.401
+
 Ausserordentlicher vorzeitiger oder späterer Schulschluss ist den Erziehungsberechtigten der Schülerinnen und Schüler des Kindergartens sowie
 der Primar- und Orientierungsschule wenn immer möglich frühzeitig mitzuteilen.
 3
 
-8
-
-Kanton Schaffhausen
 § 25
-
-410.401
 
 Überstunden
 
@@ -484,8 +490,12 @@ Ferien
 Die Lehrpersonen können ihre Ferien ausschliesslich während der Schulferien beziehen.
 1
 
+9
+
+410.401
 § 28 *
 
+Kanton Schaffhausen
 Verpflichtung während der Schulferien bzw. der unterrichtsfreien
 Zeit
 
@@ -494,12 +504,8 @@ Sport- und Ferienlager zu leiten, an schulischen Veranstaltungen teilzunehmen un
 unterrichtsfreien Zeit zu erfüllen.
 1
 
-9
-
-410.401
 § 29
 
-Kanton Schaffhausen
 Umwandlung 13. Monatsrate
 
 Eine Umwandlung der 13. Monatsrate in den Bezug von zusätzlichen freien
@@ -541,7 +547,12 @@ Erfolgt der Umzug gemäss § 40 Abs. 1 lit. f der Personalverordnung an einem Sa
 werden.
 2
 
+10
+
+Kanton Schaffhausen
 § 31a *
+
+410.401
 
 Vaterschaftsurlaub1)
 
@@ -558,16 +569,6 @@ Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des
 Kindes bezogen werden. Er kann wochen- oder tageweise bezogen werden.
 Ein nicht bezogener Vaterschaftsurlaub verfällt entschädigungslos.
 3
-
-1)
-
-10
-
-Gilt für Kinder, welche nach dem 31. Dezember 2020 geboren werden.
-
-Kanton Schaffhausen
-
-410.401
 
 Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des Arbeitsverhältnisses zu beziehen. Es erfolgt keine Verlängerung des Arbeitsverhältnisses um nicht bezogene Vaterschaftsurlaubstage und es werden auch keine
 Urlaubstage ausbezahlt.
@@ -611,7 +612,16 @@ Der Arbeitgeber ist über die Modalitäten des Urlaubsbezuges sowie über
 Änderungen unverzüglich zu informieren.
 6
 
+1)
+
+Gilt für Kinder, welche nach dem 31. Dezember 2020 geboren werden.
+
+11
+
+410.401
 7
+
+Kanton Schaffhausen
 
 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
 
@@ -623,12 +633,8 @@ Allgemeines
 Entschädigungen oder Stundenentlastungen werden für dauernde oder besonders zeitaufwändige zusätzliche im Interesse der Schule liegende Aufgaben gewährt.
 1
 
-11
-
-410.401
 § 33
 
-Kanton Schaffhausen
 Sitzungsgelder
 
 Lehrpersonen beziehen als Mitglied einer vom Erziehungsdepartement eingesetzten Kommission oder Arbeitsgruppe ein Sitzungsgeld, sofern ihre
@@ -667,6 +673,12 @@ Abs. 1. *
 § 17 dieser Verordnung gilt für die Ansätze gemäss Abs. 1 und Abs. 2 entsprechend.
 3
 
+12
+
+Kanton Schaffhausen
+
+410.401
+
 Bei Stellvertretungen, die durchgehend drei Monate oder länger dauern,
 werden die Lehrpersonen ordnungsgemäss eingestuft. *
 4
@@ -679,12 +691,6 @@ Expertinnen bzw. Experten an der Kantonsschule, die für Prüfungen von
 ausserhalb der Schule beigezogen werden, erhalten für ihre Tätigkeit bei
 den mündlichen und schriftlichen Abschlussprüfungen eine Entschädigung. *
 1
-
-12
-
-Kanton Schaffhausen
-
-410.401
 
 Die Lehrpersonen der Kantonsschule haben unentgeltlich als Prüfungsexaminatorinnen bzw. -examinatoren an den Aufnahme-, Zwischen- und Abschlussprüfungen mitzuwirken. Diese Pflicht hat in einem angemessenen
 Verhältnis zur erteilten Lektionenzahl zu stehen. *
@@ -718,19 +724,17 @@ Die Einzelheiten der Entschädigung werden von der Hochschulleitung der
 Pädagogischen Hochschule in einem Reglement geregelt, welches vom Erziehungsdepartement genehmigt wird. *
 3
 
+13
+
+410.401
 § 37
 
+Kanton Schaffhausen
 Mentorate
 
 Lehrpersonen an der Kantonsschule erhalten für die Instruktion und
 Betreuung von neu angestellten Lehrpersonen pro Schulsemester eine Entschädigung. Diese ist aus dem der Schule zur Verfügung stehenden Lektionenpool zu leisten. *
 1
-
-13
-
-410.401
-
-Kanton Schaffhausen
 
 Die Entschädigung von Mentorinnen und Mentoren an Kindergärten, Primar- und Orientierungsschulen wird von der Dienststelle Primar- und Sekundarstufe I) in einem Reglement geregelt, welches vom Erziehungsdepartement genehmigt wird. Die Entschädigung von Mentorinnen und Mentoren an
 den Schaffhauser Sonderschulen regelt der Sonderschulrat in einem Reglement. *
@@ -763,6 +767,12 @@ Berufsauslagen für Lehrpersonen der Primar- und Sekundarstufe I werden
 durch die Gemeinden finanziert.
 1
 
+14
+
+Kanton Schaffhausen
+
+410.401
+
 6 Aus- und Weiterbildung *
 § 40 *
 
@@ -776,17 +786,11 @@ a)
 b)
 c)
 
-14
-
 die Ermöglichung des Besuches von Veranstaltungen, Seminaren,
 Kursen und Konferenzen, die der Vertiefung der Berufs- und der allgemeinen Kenntnisse dienen
 die Veranstaltung von kantonalen Kursen und Tagungen
 die Unterstützung der Lehrervereine für die berufliche Weiterbildung
 ihrer Mitglieder
-
-Kanton Schaffhausen
-
-410.401
 
 Die Schulbehörde bzw. Schulleitung bzw. Geschäftsleitung sowie der Erziehungsrat können Lehrpersonen verpflichten, sich aus- und weiterzubilden.
 2
@@ -818,6 +822,12 @@ die Kurs- bzw. Schulkosten, welche vom Kanton übernommen werden
 Die berufsbefähigenden Aus- und Weiterbildungen sind in der unterrichtsfreien Zeit zu absolvieren. Für Prüfungstage und Projekttage, welche während der Unterrichtszeit stattfinden, werden die Stellvertretungskosten übernommen.
 4
 
+15
+
+410.401
+
+Kanton Schaffhausen
+
 Die berufsbefähigenden Aus- und Weiterbildungen bedürfen der vorgängigen Zustimmung der zuständigen Schulbehörde bzw. Schulleitung bzw. Geschäftsleitung. Bei Lehrpersonen der Primar- und Sekundarstufe I bedarf es
 zudem der Bewilligung durch die Dienststelle Primar- und Sekundarstufe I.
 Es ist eine schriftliche Vereinbarung abzuschliessen. Diese enthält insbesondere die Einzelheiten zur berufsbefähigenden Aus- bzw. Weiterbildung,
@@ -828,12 +838,8 @@ sowie zur Rückzahlungspflicht gemäss § 50 der Personalverordnung.
 § 50 der Personalverordnung findet keine Anwendung auf befristet angestellte Lehrpersonen.
 6
 
-15
-
-410.401
 § 40b *
 
-Kanton Schaffhausen
 Übrige Weiterbildungen
 
 Die übrigen Weiterbildungen erfolgen insbesondere durch den Besuch
@@ -867,6 +873,12 @@ Das Verfahren und der Rechtsschutz richten sich nach Art. 16 des Personalgesetze
 Arbeitsverhältnis das Verwaltungsrechtspflegegesetz anwendbar.
 1
 
+16
+
+Kanton Schaffhausen
+
+410.401
+
 8 Schlussbestimmungen
 § 42
 
@@ -878,12 +890,6 @@ Diese Verordnung findet Anwendung auf alle im Zeitpunkt ihres In-KraftTretens be
 Ausgebildete Lehrpersonen an der Kindergarten-, Primar- und Orientierungsstufe, die nicht über das für die entsprechende Schulstufe bzw. die entsprechenden Unterrichtsfächer notwendige Lehr- bzw. Fachlehrdiplom verfügen, werden bis zur Auflösung des Arbeitsverhältnisses weiterhin unbefristet
 angestellt, wenn sie im Zeitpunkt des In-Kraft-Tretens dieser Verordnung bereits während mindestens zweier Jahre unbefristet angestellt waren.
 2
-
-16
-
-Kanton Schaffhausen
-
-410.401
 
 Lehrpersonen an der Kantonsschule und an der Pädagogischen Hochschule mit im Zeitpunkt des In-Kraft-Tretens dieser Verordnung bestehendem unbefristetem Arbeitsverhältnis und einer Entlöhnung von 100% des
 Ansatzes gemäss dem jeweiligen Lohnband werden bis zur Auflösung des
@@ -914,8 +920,16 @@ Diese Verordnung tritt am 1. November 2005 in Kraft.
 Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
 2
 
+2)
+
+Amtsblatt 2005, S. 1401.
+
+17
+
+410.401
 § T1 *
 
+Kanton Schaffhausen
 Übergangsbestimmung zur Änderung vom 4. Juni 2024
 
 Für Lehrpersonen, welche im Zeitpunkt der Inkraftsetzung der §§ 40a und
@@ -930,21 +944,11 @@ Besoldungsansätze Primar- und Sekundarstufe I
 Es wird dabei zwischen folgenden Schulstufen unterschieden: Kindergarten, 1. bis 3. Primarschule, 4. bis 6. Primarschule und Sekundarstufe I:
 1
 
-2)
-
-Amtsblatt 2005, S. 1401.
-
-17
-
-410.401
 Ansatz Lehrpersonen
 
-Kanton Schaffhausen
 schulische
 Heilpädagoginnen
 und Heilpädagogen
-
-pädagogisch-therapeutische Fachpersonen
 
 100%
 
@@ -967,11 +971,28 @@ Schulstufe an einer Pädagogischen
 Hochschule mit teilweise bzw. nicht
 bestandener Abschlussprüfung während maximal zwei Jahren
 
+18
+
+pädagogisch-therapeutische Fachpersonen
+EDK anerkannter
+Hochschulabschluss in
+Logopädie oder
+Psychomotorik
+
 EDK anerkanntes
 --Lehrdiplom der entsprechenden oder höheren Schulstufe;
 Zeugnis über die zweite Staatsprüfung in
 Deutschland für ein
 Lehramt an Sonderschulen / Sonderpädagogik
+
+410.401
+
+Kanton Schaffhausen
+Ansatz Lehrpersonen
+
+schulische
+Heilpädagoginnen
+und Heilpädagogen
 
 90%
 
@@ -994,24 +1015,6 @@ höheren Schulstufe an
 einer Pädagogischen
 Hochschule mit teilweise bzw. nicht bestandener Abschlussprüfung während maximal
 zwei Jahren
-
-18
-
-EDK anerkannter
-Hochschulabschluss in
-Logopädie oder
-Psychomotorik
-
-410.401
-
-Kanton Schaffhausen
-Ansatz Lehrpersonen
-
-schulische
-Heilpädagoginnen
-und Heilpädagogen
-
-pädagogisch-therapeutische Fachpersonen
 
 85%
 
@@ -1042,6 +1045,8 @@ Heilpädagogik
 § A1-2 *
 1
 
+pädagogisch-therapeutische Fachpersonen
+
 Kein EDK anerkannter
 Hochschulabschluss in
 Logopädie oder
@@ -1050,6 +1055,11 @@ Psychomotorik
 Besoldungsansätze Kantonsschule Schaffhausen
 
 Besoldungsansätze Kantonsschule Schaffhausen:
+19
+
+410.401
+
+Kanton Schaffhausen
 
 Ansatz Lehrpersonen
 100%
@@ -1072,11 +1082,6 @@ berufsbefähigenden Aus- und Weiterbildungen *
 Aus- und Weiterbildungen Primar- und Sekundarstufe I
 
 Aus- und Weiterbildungen Primar- und Sekundarstufe I:
-19
-
-410.401
-
-Kanton Schaffhausen
 
 Aus- / Weiterbildung
 
@@ -1120,20 +1125,6 @@ Pensum ab 23 Jahreslektionen: 5 Jahreslektionen
 son im Kanton SchaffEinstieg in den Lehrbe- hausen, Konferenzruf; Primarschule
 pflichtiges Pensum
 
-100%
-
-1. Jahr kantonale InAnstellung als Lehrper- Pensum bis 16 Jahres- 100%
-tensivbegleitung zum
-son im Kanton Schaff- lektionen: 3 JahreslekEinstieg in den Lehrbe- hausen, Konferenztionen; Pensum zwiruf; Sekundarstufe I
-pflichtiges Pensum
-schen 17 und
-22 Jahreslektionen:
-4 Jahreslektionen;
-Pensum ab 23 Jahreslektionen: 5 Jahreslektionen
-2. Jahr kantonale InAnstellung als Lehrper- --tensivbegleitung zum
-son im Kanton SchaffEinstieg in den Lehrbe- hausen, Konferenzruf; Sekundarstufe I
-pflichtiges Pensum
-
 20
 
 100%
@@ -1149,6 +1140,17 @@ Bezahlter Urlaub
 
 Übernahme der Kursbzw. Schulkosten
 
+1. Jahr kantonale InAnstellung als Lehrper- Pensum bis 16 Jahres- 100%
+tensivbegleitung zum
+son im Kanton Schaff- lektionen: 3 JahreslekEinstieg in den Lehrbe- hausen, Konferenztionen; Pensum zwiruf; Sekundarstufe I
+pflichtiges Pensum
+schen 17 und
+22 Jahreslektionen:
+4 Jahreslektionen;
+Pensum ab 23 Jahreslektionen: 5 Jahreslektionen
+2. Jahr kantonale InAnstellung als Lehrper- --tensivbegleitung zum
+son im Kanton SchaffEinstieg in den Lehrbe- hausen, Konferenzruf; Sekundarstufe I
+pflichtiges Pensum
 Master Schulische
 Heilpädagogik
 
@@ -1156,6 +1158,8 @@ EDK anerkanntes
 Lehrdiplom, Unbefristete Anstellung als
 Lehrperson im Kanton
 Schaffhausen, Konferenzpflichtiges Pensum während des gesamten Studiums
+
+100%
 
 Kindergartenlehrperso- 100% (exkl. Lehrmittel
 nen: 4.5 Jahreslektio- und Unterrichtsmaterinen und 4 Wochen
@@ -1204,12 +1208,25 @@ Lehrdiplom, Unbefristete Anstellung als
 Lehrperson im Kanton
 Schaffhausen, Konferenzpflichtiges Pensum während des gesamten Studiums
 
+21
+
+410.401
+
+Kanton Schaffhausen
+
+Aus- / Weiterbildung
+
+Voraussetzungen
+
+Bezahlter Urlaub
+
 Durch den Erziehungs- Anstellung als Lehrper- --rat angeordnete Weison im Kanton Schaffterbildung
 hausen
 
 § A2-2 *
 1
 
+Übernahme der Kursbzw. Schulkosten
 100%
 
 Aus- und Weiterbildungen Kantonsschule Schaffhausen
@@ -1228,19 +1245,6 @@ Anstellung als Schulleitungsmitglied
 
 1 Jahreslektion
 
-100% (exkl. Lehrmittel
-und Unterrichtsmaterial)
-
-21
-
-410.401
-
-Kanton Schaffhausen
-
-Aus- / Weiterbildung
-
-Voraussetzungen
-
 Kurs zum Sprachzertifikat
 C1 in Englisch für den Immersionsunterricht
 
@@ -1250,7 +1254,8 @@ Kantonsschule Schaffhausen, geplante Unterrichtstätigkeit im Immersionsunterric
 
 22
 
-Bezahlter Urlaub Übernahme der Kursbzw. Schulkosten
+100% (exkl. Lehrmittel
+und Unterrichtsmaterial)
 100% (exkl. Lehrmittel
 und Unterrichtsmaterial)
 
@@ -1606,6 +1611,73 @@ eingefügt
 
 Abl. 2023, S. 835
 
+04.06.2024 01.02.2025
+
+§ 7 Abs. 1
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+04.06.2024 01.02.2025
+
+§ 7 Abs. 2
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+04.06.2024 01.02.2025
+
+§ 8 Abs. 1
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+04.06.2024 01.02.2025
+
+§ 8 Abs. 2
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+24
+
+Fundstelle
+
+410.401
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+04.06.2024 01.02.2025
+
+§ 10 Abs. 1
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+04.06.2024 01.02.2025
+
+§ 10 Abs. 2
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
 04.06.2024 01.08.2024
 
 § 17 Abs. 1
@@ -1639,19 +1711,6 @@ S. 9
 
 totalrevidiert Abl. 07.06.2024,
 S. 9
-
-24
-
-Fundstelle
-
-410.401
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
 
 04.06.2024 01.08.2024
 
@@ -1800,6 +1859,60 @@ Abl. 2020, S.
 totalrevidiert Abl. 2017, S.
 1015
 
+§ 7 Abs. 1
+
+04.06.2024 01.02.2025
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+§ 7 Abs. 2
+
+04.06.2024 01.02.2025
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+§ 8 Abs. 1
+
+04.06.2024 01.02.2025
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+§ 8 Abs. 2
+
+04.06.2024 01.02.2025
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+§ 10 Abs. 1
+
+04.06.2024 01.02.2025
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
+§ 10 Abs. 2
+
+04.06.2024 01.02.2025
+
+geändert
+
+Abl. 07.06.2024,
+S. 9
+
 § 13 Abs. 1
 
 20.06.2017 01.08.2017
@@ -1877,6 +1990,19 @@ aufgehoben Abl. 2023, S. 835
 
 aufgehoben Abl. 2023, S. 835
 
+26
+
+Fundstelle
+
+410.401
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § 17 Abs. 5
 
 10.07.2007 01.01.2008
@@ -1930,19 +2056,6 @@ geändert
 
 Abl. 2017, S.
 1015
-
-26
-
-Fundstelle
-
-410.401
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § 23 Abs. 3
 
@@ -2068,6 +2181,18 @@ geändert
 Abl. 2020, S.
 1367
 
+27
+
+410.401
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § 35 Abs. 4
 
 18.08.2020 01.08.2020
@@ -2121,18 +2246,6 @@ eingefügt
 
 Abl. 07.06.2024,
 S. 9
-
-27
-
-410.401
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Titel 6
 
