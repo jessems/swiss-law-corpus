@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Verordnung des BAV vom 14. Mai 2012 über den Eisenbahn-Netzzugang (NZV-BAV)"
 short: "NZV-BAV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2012-371-20250101-de-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2012-371-20250201-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAV<br>über den Eisenbahn-Netzzugang[^1]
 
 (NZV-BAV)
 
-vom 14. Mai 2012 (Stand am 1. Januar 2025)
+vom 14. Mai 2012 (Stand am 1. Februar 2025)
 
 Das Bundesamt für Verkehr (BAV),
 
@@ -43,10 +43,10 @@ Der Basispreis Trasse beträgt:
 
 <sup>3</sup>
 
-Der Basispreis Verschleiss beträgt:
+Der Basispreis Verschleiss ist auf den Strecken nach Anhang 1 anwendbar und beträgt:[^9]
 
 - a. 0,29 Rp./Bruttotonnenkilometer (Btkm) für Fahrten auf Strecken, deren Oberbau auf eine zulässige Achslast von maximal 13 Tonnen ausgelegt ist;
-- b. 0,36 Rp./Btkm für Fahrten auf allen anderen Strecken.[^9]
+- b. 0,36 Rp./Btkm für Fahrten auf allen anderen Strecken.[^10]
 
 <sup>4</sup>
 
@@ -58,7 +58,7 @@ Für Fahrten auf Normalspurstrecken berechnet sich der Basispreis Verschleiss pr
 - d. Andere Fahrzeuge werden einer Gruppe von verwandten Fahrzeugtypen zugeordnet und für die einzelnen Geschwindigkeits- und Radienbänder mit einem Aufschlag von 25 Prozent gegenüber dem Höchstwert der Gruppe belastet.
 - e. Für geschleppte Triebfahrzeuge wird der Zugkraftkennwert gemäss der Formel im Anhang 1*a* abgezogen.
 
-<sup>5</sup> Für Fahrten auf Grenzbetriebsstrecken nach Anhang 2 NZV, Zahnradstrecken und Schmalspurstrecken einschliesslich Mehrschienengleise sind die Preise nach Absatz 3 direkt anwendbar.
+<sup>5</sup> Für Fahrten auf Zahnradstrecken, Schmalspurstrecken einschliesslich Mehrschienengleise sowie den in Anhang 3 genannten Strecken sind die Preise nach Absatz 3 direkt anwendbar.[^11]
 
 ###### Art. 2 Haltezuschlag (Art. 19a Abs. 4 NZV)
 
@@ -68,46 +68,23 @@ Für Fahrten auf Normalspurstrecken berechnet sich der Basispreis Verschleiss pr
 
 <sup>3</sup> Er wird für Züge, die fahrplanmässig an einem Bahnhof geteilt oder vereint werden, an diesem Bahnhof nur einmal erhoben.
 
-<sup>4</sup> In den Rangierbahnhöfen nach Artikel 5 wird kein Haltezuschlag erhoben.[^10]
+<sup>4</sup> In den Rangierbahnhöfen nach Artikel 5 wird kein Haltezuschlag erhoben.[^12]
 
-###### Art. 3[^11] Strompreis (Art. 20a NZV)
+###### Art. 3[^13] Strompreis (Art. 20a NZV)
 
-<sup>1</sup> Der Preis für den Bezug von Energie ab Fahrdraht (Strompreis) beträgt 14 Rp./kWh. Er wird täglich von 22 bis 6 Uhr um 40 Prozent gesenkt sowie von Montag bis Freitag von 6 bis 9 Uhr und von 16 bis 19 Uhr um 20 Prozent erhöht.[^12]
+<sup>1</sup> Der Preis für den Bezug von Energie ab Fahrdraht (Strompreis) beträgt 14 Rp./kWh. Er wird täglich von 22 bis 6 Uhr um 40 Prozent gesenkt sowie von Montag bis Freitag von 6 bis 9 Uhr und von 16 bis 19 Uhr um 20 Prozent erhöht.[^14]
 
 <sup>2</sup> Das BAV bewilligt den Gleichstrombahnen einen abweichenden Strompreis, wenn diese die abweichenden Kosten nachweisen.
 
-<sup>3</sup> Misst die Netzbenutzerin den Stromverbrauch nicht oder gibt sie der Infrastrukturbetreiberin die zwölfstellige Fahrzeugnummer des Triebfahrzeugs nicht an, so wird der Verbrauch anhand der Ansätze nach Anhang 5 mit einem Zuschlag nach Artikel 20*a* Absatz 3 NZV berechnet.[^13]
+<sup>3</sup> Verzichten die Eisenbahnverkehrsunternehmen auf die Messung des Stromverbrauchs auf den interoperablen Strecken nach Artikel 15*a*Absatz 1 Buchstabe a der Eisenbahnverordnung vom 23. November 1983[^15] sowie der nicht interoperablen normalspurigen Strecke Emmenbrücke-Hübeli (Abzw.) – Beinwil am See – Lenzburg oder geben sie der Infrastrukturbetreiberin die zwölfstellige Fahrzeugnummer des Triebfahrzeugs nicht an, so wird der Verbrauch anhand der Ansätze nach Anhang 5 mit einem Zuschlag nach Artikel 20*a*Absatz 4 NZV berechnet. Bei den übrigen Strecken legt das BAV die pauschalen Ansätze für den Stromverbrauch periodisch aufgrund der Angaben der Infrastrukturbetreiberin fest.[^16]
 
-<sup>4</sup>
+<sup>4</sup> …[^17]
 
-Für Fahrzeuge ohne Rekuperationsbremsen werden diese Ansätze mit folgenden Faktoren multipliziert:
+###### Art. 4[^18]
 
-- a. Faktor 1,45 für Fahrten des regionalen Personenverkehrs;
-- b. Faktor 1,15 für übrige Fahrten.[^14]
+# 2. Abschnitt: Zusatzleistungen, Publikation[^19]
 
-###### Art. 4 ETCS-Rabatt (Art. 19c NZV)
-
-<sup>1</sup>
-
-Der Rabatt von 25 000 Franken pro Fahrzeugausrüstung und Jahr wird der Netzbenutzerin ab dem Zeitpunkt der Inbetriebnahme des Zugsicherungssystems ETCS auf folgenden Strecken gewährt:
-
-- a. Pully–Brig;
-- b. Flüelen–Chiasso.
-
-<sup>2</sup> Das Gesuch ist beim BAV einzureichen und jährlich zu erneuern.
-
-<sup>3</sup>
-
-Es muss enthalten:
-
-- a. eine Liste der Fahrzeuge, für die der ETCS-Rabatt beantragt wird;
-- b. den Nachweis, dass diese Fahrzeuge regelmässig auf einer Strecke nach Absatz 1 eingesetzt werden.
-
-<sup>4</sup> Gestützt auf die Bewilligung des BAV erstattet die Infrastrukturbetreiberin dieser Strecke den ETCS-Rabatt der Netzbenutzerin.
-
-# 2. Abschnitt: Zusatzleistungen, Publikation[^15]
-
-###### Art. 5[^16] Rangieren in Rangierbahnhöfen (Art. 22 Abs. 1 Bst. g NZV)
+###### Art. 5[^20] Rangieren in Rangierbahnhöfen (Art. 22 Abs. 1 Bst. g NZV)
 
 Die Zusatzleistung Rangieren wird in den folgenden Rangierbahnhöfen im 24-Stunden-Betrieb angeboten:
 
@@ -136,76 +113,30 @@ Die Infrastrukturbetreiberin muss die Publikationen nach Artikel 10 Absatz 1 Buc
 
 <sup>2</sup> Sie muss die Berechnungsgrundlagen für die Festlegung der Preise für Zusatzleistungen bekanntgeben.
 
-# 3. Abschnitt: Trassenzuteilung[^17]
+# 3. Abschnitt: Trassenzuteilung[^21]
 
-###### Art. 8[^18] Trassenzuteilung bei Bestellkonflikten (Art. 12 und 12c Abs. 1 und 2 Bst. a und b NZV)
+###### Art. 8 und 9[^22]
 
-<sup>1</sup> Stehen Trassenanträge in Konflikt zueinander, so sucht die Infrastrukturbetreiberin mit den Antragstellerinnen nach einer einvernehmlichen Lösung.
+###### Art. 10[^23] Trassenzuteilung bei Kapazitätsbeschränkungen für Bauarbeiten (Art. 11b NZV)
 
-<sup>2</sup> Kommt keine Lösung zustande, so teilt die Infrastrukturbetreiberin die Trassen gemäss den Vorgaben des Netznutzungsplans zu. Vorrang haben Anträge, welche die reservierte Anzahl und die Qualität von Trassen derselben oder einer anderen Verkehrsart nicht einschränken.
+<sup>1</sup> Sind Kapazitätsbeschränkungen im Netznutzungsplan nicht oder nicht abschliessend berücksichtigt, so sucht die Infrastrukturbetreiberin mit den betroffenen Antragstellerinnen nach einer einvernehmlichen Lösung.
 
-<sup>3</sup>
+<sup>2</sup> Kommt keine einvernehmliche Lösung zustande, so teilt die Trassenvergabestelle die Trassen grundsätzlich allen Verkehrsarten anteilsmässig gemäss Netznutzungsplan zu.
 
-Bei Bestellkonflikten, die ausschliesslich Trassen des Personenverkehrs betreffen und für die keine Lösung nach Absatz 1 oder 2 zustande kommt, gilt die nachstehende Rangfolge:
+<sup>3</sup> Im Fall von Kapazitätsbeschränkungen, die im Netznutzungsplan nicht oder nicht abschliessend berücksichtigt wurden, kann die Trassenvergabestelle bereits zugewiesene Trassen anpassen.
 
-- a. Anträge, die aufgrund einer Rahmenvereinbarung gestellt werden;
-- b. Anträge für den vertakteten Personenverkehr;
-- c. Anträge für Züge, die den höheren Deckungsbeitrag liefern.
+# 4. Abschnitt:[^24] Kapazitätsbeschränkungen für Bauarbeiten[^25]
 
-<sup>4</sup>
+###### Art. 10a[^26] Anforderungen an Transportketten im Personenverkehr (Art. 11b Abs. 6 NZV)
 
-Bei Bestellkonflikten, die nicht ausschliesslich Trassen des Personenverkehrs betreffen und für die keine Lösung nach Absatz 1 oder 2 zustande kommt, gilt die nachstehende Rangfolge:
+Beim Ersatzverkehr gelten Transportketten im Personenverkehr als gewährleistet, wenn sich die gesamte Reisezeit für Reisen:
 
-- a. Anträge, die aufgrund einer Rahmenvereinbarung gestellt werden;
-- b. Anträge für Güterzüge, für die aus technischen Gründen, insbesondere aufgrund des beanspruchten Lichtraumprofils, keine Alternativen angeboten werden können; die Beweislast liegt bei der Antragstellerin;
-- c. Anträge im Rahmen abgestimmter Transportketten im ganzjährig beantragten Gütertransport, für die keine Alternativen möglich sind;
-- d.
-  Anträge für Züge, die im Fahrplanjahr wiederholt verkehren, nach Häufigkeit in nachstehender Rangfolge:
-  - 1. Züge, die im Jahresdurchschnitt an mindestens 5 Verkehrstagen pro Woche verkehren,
-  - 2. Züge, die im Jahresdurchschnitt an mindestens 3, aber weniger als 5 Verkehrstagen pro Woche verkehren,
-  - 3. Züge, die im Jahresdurchschnitt an mindestens 1, aber weniger als 3 Verkehrstagen pro Woche verkehren.
+- a. von bis zu einer Stunde planmässiger Dauer um höchstens 15 Minuten verlängert;
+- b. von mehr als einer Stunde planmässiger Dauer um höchstens 30 Minuten verlängert.
 
-<sup>5</sup> In den Fällen nach Absatz 4 Buchstabe d ist die Zahl der Verkehrstage gemäss Antrag massgebend. Innerhalb der einzelnen Häufigkeitskategorien sind die Anträge gleichrangig. Erreichen Züge im Jahresdurchschnitt weniger als einen Verkehrstag pro Woche, so werden die effektiv bestellten Verkehrstage pro Fahrplanjahr verglichen.
+###### Art. 10b Kosten der Eisenbahnverkehrsunternehmen bei Kapazitätsbeschränkungen (Art. 11c NZV)[^27]
 
-###### Art. 9[^19] Bietverfahren (Art. 12c Abs. 3 NZV)
-
-<sup>1</sup> Kommt durch das Verfahren nach Artikel 8 keine Lösung eines Bestellkonflikts zustande, so führt die Infrastrukturbetreiberin ein Bietverfahren durch.
-
-<sup>2</sup> Sie teilt allen betroffenen Antragstellerinnen mit, dass sie ein Bietverfahren durchführt. Sie fordert sie auf, innerhalb einer genau bezeichneten Frist ein Gebot abzugeben. Die Frist beträgt mindestens vier Arbeitstage, sofern sich die Infrastrukturbetreiberin mit den Antragstellerinnen nicht auf eine kürzere Frist einigt.
-
-<sup>3</sup> Ist am Bietverfahren ein Antrag für den Personenverkehr beteiligt, so muss das Gebot mindestens dem Deckungsbeitrag nach Artikel 20 NZV entsprechen.
-
-<sup>4</sup> Das höchste Gebot erhält den Zuschlag. Beträgt die Differenz zum zweithöchsten Gebot mehr als 1000 Franken, so legt die Infrastrukturbetreiberin den zu bezahlenden Betrag so fest, dass er 1000 Franken über dem zweithöchsten Gebot liegt.
-
-<sup>5</sup> Werden mehrere Gebote in derselben Höhe eingereicht, so wird das Bietverfahren weitergeführt, bis eine Antragstellerin obsiegt.
-
-<sup>6</sup> Die Infrastrukturbetreiberin führt über das Bietverfahren ein Protokoll.
-
-<sup>7</sup> Eine Antragstellerin, die im Bietverfahren unterliegt, kann ohne Kostenfolge von anderen Trassenzuteilungen zurücktreten, wenn sie nachweist, dass sie diese nur mit der im Rahmen des Bietverfahrens nicht zugeteilten Trasse nutzen könnte.
-
-<sup>8</sup> Der gebotene oder nach Absatz 4 festgelegte Betrag ist auch dann von der obsiegenden Antragstellerin geschuldet, wenn diese von der Trassenzuteilung zurücktritt. In diesem Fall wird die Trasse der Restkapazität zugewiesen.
-
-###### Art. 10[^20] Trassenvergabe bei zeitweisen Streckensperrungen für Bauarbeiten (Art. 11b NZV)
-
-<sup>1</sup> Sind zeitweise Streckensperrungen für Bauarbeiten im Netznutzungsplan nicht abschliessend berücksichtigt, so sucht die Infrastrukturbetreiberin mit den betroffenen Antragstellerinnen nach einer einvernehmlichen Lösung.
-
-<sup>2</sup> Kommt keine Lösung zustande, so sind die Trassen so weit als möglich anhand des Netznutzungsplans den Verkehrsarten zuzuteilen.
-
-<sup>3</sup> Reicht die aufgrund der Streckensperrungen eingeschränkte Kapazität für die Zuteilung der Trassen nach dem Netznutzungsplan nicht aus, so kann die Infrastrukturbetreiberin für die Dauer der Kapazitätseinschränkung die vorgesehene Anzahl Trassen und deren Qualität nach Verkehrsart für die betroffene Strecke sowie für die in Betracht gezogenen Umleitungsstrecken anpassen.
-
-# 4. Abschnitt:[^21] Streckensperrungen für Bauarbeiten
-
-###### Art. 10a Arten von Streckensperrungen (Art. 11b Abs. 1–3 NZV)
-
-<sup>1</sup> Eine Wochenendsperre beginnt frühestens am Freitagabend nach der Hauptverkehrszeit (HVZ) und endet spätestens am Montagmorgen vor der HVZ.
-
-<sup>2</sup> Eine verlängerte Nachtsperre beginnt frühestens am Abend nach der HVZ und endet spätestens am folgenden Morgen vor der HVZ.
-
-<sup>3</sup> Die Transportketten gelten im Personenverkehr als gewährleistet, wenn sich dadurch die gesamte Reisezeit für Reisen von bis zu einer Stunde planmässiger Dauer um höchstens 15 Minuten und für Reisen von längerer planmässiger Dauer um höchstens 30 Minuten verlängert.
-
-###### Art. 10b Kosten der Eisenbahnverkehrsunternehmen bei Streckensperrungen (Art. 11b Abs. 4 NZV)
-
-Die Eisenbahnverkehrsunternehmen tragen bei Streckensperrungen die eigenen Kosten für:
+Die Eisenbahnverkehrsunternehmen tragen bei Kapazitätsbeschränkungen die eigenen Kosten für:[^28]
 
 - a. die Planung und Vorbereitung des Ersatzverkehrs und der Umleitungen;
 - b. die zusätzlichen betrieblichen Leistungen;
@@ -213,215 +144,209 @@ Die Eisenbahnverkehrsunternehmen tragen bei Streckensperrungen die eigenen Koste
 - d. die Distribution; und
 - e. die Kommunikation.
 
-###### Art. 10c Entschädigung im übrigen Verkehr (Art. 11b Abs. 5 NZV)
+###### Art. 10c Entschädigung im übrigen Verkehr (Art. 11c Abs. 4 NZV)[^29]
 
-<sup>1</sup> Im Güterverkehr auf Normalspurstrecken entrichtet die Infrastrukturbetreiberin dem Eisenbahnverkehrsunternehmen bei Umleitungen auf der Schiene eine Entschädigung von 800 Franken pro betroffenen Zug, ausgenommen Dienstzüge.
+<sup>1</sup> Im Güterverkehr auf Normalspurstrecken entrichtet die Infrastrukturbetreiberin dem Eisenbahnverkehrsunternehmen bei Umleitungen auf der Schiene eine Entschädigung von 800 Franken pro betroffenen Zug, ausgenommen Dienstzüge. Umleitungen in Bahnhofsgebieten sind nur dann entschädigungspflichtig, wenn durch sie die maximale Zuglänge oder das maximale Zuggewicht reduziert wird.[^30]
 
 <sup>2</sup> Ist eine Umleitung auf der Schiene nicht möglich, so beträgt die Entschädigung 1500 Franken pro betroffenen Zug.
 
 <sup>3</sup> Auf Schmalspurstrecken entspricht die Entschädigung den Mehrkosten, die dem Eisenbahnverkehrsunternehmen entstehen.
 
-###### Art. 10d Pauschale bei verspäteter Bekanntgabe einer Sperrung (Art. 11b Abs. 6 NZV)
+###### Art. 10d[^31] Pauschale bei verspäteter Bekanntgabe einer Kapazitätsbeschränkung (Art. 11c Abs. 6 NZV)
 
-<sup>1</sup> Bei verspäteter Bekanntgabe einer Streckensperrung entrichtet die Infrastrukturbetreiberin dem Eisenbahnverkehrsunternehmen eine Pauschale von 2000 Franken pro betroffenen Zug.
+<sup>1</sup> Bei verspäteter Bekanntgabe einer Kapazitätsbeschränkung entrichtet die Infrastrukturbetreiberin dem Eisenbahnverkehrsunternehmen eine Pauschale von 2000 Franken pro betroffenen Zug.
 
 <sup>2</sup> Ist eine Umleitung auf der Schiene nicht möglich, so beträgt die Pauschale 3000 Franken pro betroffenen Zug.
 
-# 5. Abschnitt: Schlussbestimmungen[^22]
+# 5. Abschnitt: Schlussbestimmungen[^32]
 
-###### Art. 11[^23] Aufhebung bisherigen Rechts
+###### Art. 11[^33]
 
-Die Ausführungsbestimmungen vom 7. Juni 1999[^24] zur Eisenbahn-Netzzugangsverordnung werden aufgehoben.
+###### Art. 12[^34]
 
-###### Art. 12[^25] Übergangsbestimmung zur Änderung vom 21. September 2016
+###### Art. 12a[^35]
 
-Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009[^26] berechnet sich der Basispreis Verschleiss bis zum 9. Dezember 2017 nach Artikel 1 Absatz 3.
+###### Art. 12b[^36] Übergangsbestimmung zur Änderung vom 15. Dezember 2022
 
-###### Art. 12a[^27] Übergangsbestimmung zur Änderung vom 14. November 2019
+<sup>1</sup> Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009[^37], des Autoverlads und des Güterverkehrs, einschliesslich der zugehörigen Leerfahrten und Lokzüge, beträgt der Strompreis nach Artikel 3 Absatz 1 dieser Verordnung bis zum 31. Dezember 2023 12 Rp./kWh.
 
-Für Fahrzeuge, für die beim Inkrafttreten der Änderung vom 14. November 2019 ein Ersatz bestellt ist, wird der Zuschlag nach Artikel 20*a* Absatz 3 NZV bis zum 31. Dezember 2022 nicht erhoben.
+<sup>2</sup> Die Geltungsdauer nach Absatz 1 wird bis zum 31. Dezember 2024 verlängert.[^38]
 
-###### Art. 12b[^28] Übergangsbestimmung zur Änderung vom 15. Dezember 2022
-
-<sup>1</sup> Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009[^29], des Autoverlads und des Güterverkehrs, einschliesslich der zugehörigen Leerfahrten und Lokzüge, beträgt der Strompreis nach Artikel 3 Absatz 1 dieser Verordnung bis zum 31. Dezember 2023 12 Rp./kWh.
-
-<sup>2</sup> Die Geltungsdauer nach Absatz 1 wird bis zum 31. Dezember 2024 verlängert.[^30]
-
-###### Art. 12c[^31] Übergangsbestimmung zur Änderung vom 21. November 2024
+###### Art. 12c[^39] Übergangsbestimmung zur Änderung vom 21. November 2024
 
 Für Züge des Güterverkehrs, einschliesslich der zugehörigen Leerfahrten und Lokzüge, beträgt der Strompreis nach Artikel 3 Absatz 1 dieser Verordnung bis zum 31. Dezember 2025 11 Rp./kWh, vom 1. Januar bis zum 31. Dezember 2026 12 Rp./kWh und vom 1. Januar bis zum 31. Dezember 2027 13 Rp./kWh.
 
-###### Art. 13[^32] Inkrafttreten
+###### Art. 13[^40] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 Anhang 1
 
-(Art. 1 Abs. 2)
+(Art. 1 Abs. 2 und 3)
 
 # Streckenkategorien nach Artikel 19a Absatz 1 NZV
 
 | a. Normalspur: | b. Schmalspur: |
 |---|---|
 | 1. Streckenkategorie A | 1. Streckenkategorie A |
-| 300 Wengi-Ey – LBT – St. German | keine |
-| 302 Frutigen – Frutigen Nordportal |  |
-| 600.2 (Altdorf –) Rynächt – GBT – Giustizia<br>(– Bellinzona) |  |
-| 601 (Giubiasco –) CBT (– Lugano) |  |
-| 634 Sant’Antonino – Vigana (Bretella) |  |
-| 2. Streckenkategorie B mit <br>Nachfragefaktor 2 | 2. Streckenkategorie B mit <br>Nachfragefaktor 2 |
-| 100.1 Lausanne – Montreux | keine |
-| 100.3 Sion – Brig |  |
-| 150 Genève Aéroport – Lausanne |  |
-| 205 (Lausanne –) L.-Sébeillon <br>(– Renens VD) |  |
-| 210.1 Renens VD – Yverdon-les-Bains |  |
-| 210.2 Yverdon-les-Bains – Neuchâtel |  |
-| 210.3 Neuchâtel – Biel/Bienne |  |
-| 250.1 Lausanne – Palézieux |  |
-| 250.2 Palézieux – Fribourg/Freiburg – Flamatt |  |
-| 250.3 Flamatt – Bern |  |
-| 260 Biel/Bienne – Zollikofen |  |
-| 290 (Bern –) Bern Wyler – Thun |  |
-| 298 (Bern –) Holligen – Belp |  |
-| 310 Thun – Spiez |  |
-| 410.1 Biel/Bienne – Solothurn |  |
-| 450.1 Bern – Löchligut Abzw. – NBS <br>(– Olten) |  |
-| 450.2 Rothrist – Olten |  |
-| 460.1 Gümligen Süd – Konolfingen |  |
-| 460.2 Konolfingen – Langnau i. E. |  |
-| 500.1 Basel SBB – Liestal – Olten |  |
-| 500.2 Olten Nord – Olten RB – Olten |  |
-| 501 (Muttenz –) Pratteln (– Liestal) |  |
-| 504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz |  |
-| 508.1 Gellert Nord – Basel SBB RB Nordkopf |  |
-| 510 Olten – Sursee – Luzern |  |
-| 520 (Basel SBB –) Basel Bad. Bf. |  |
-| 601.3 Biasca – Bellinzona – Giubiasco |  |
-| 601.5 Lugano – Chiasso |  |
-| 650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach |  |
-| 660 (Luzern–) Fluhmühle – Zug – Thalwil |  |
-| 670.2 Samstagern – Pfäffikon SZ |  |
-| 670.3 Pfäffikon SZ – Rapperswil |  |
-| 672 Wädenswil – Samstagern – Biberbrugg – Einsiedeln |  |
-| 703 Zürich Altstetten – Herdern – Zürich HB |  |
-| 704.2 Zürich Altstetten – Hard <br>(– Zürich Oerlikon) |  |
-| 710 Brugg AG – Zürich HB |  |
-| 711.2 Zürich Altstetten – Zürich Hardbrücke <br>– Zürich HB (Museumstrasse) |  |
-| 715 Zürich Altstetten – Vorbhf. <br>– Zürich HB |  |
-| 719 Zürich Altstetten (– Zürich Wiedikon) |  |
-| 720 (Zürich HB –) ZBT (– Thalwil) |  |
-| 721.1 Zürich HB – Kilchberg – Thalwil |  |
-| 721.2 Thalwil – Pfäffikon SZ |  |
-| 721.3 Pfäffikon SZ – Ziegelbrücke |  |
-| 733 Zürich Stadelhofen – Stettbach – Chriesbach (– Dübendorf) |  |
-| 734 (Stettbach –) Neugut – Dietlikon |  |
-| 735.1 Zürich HB (Museumstrasse) – Meilen |  |
-| 740 Wallisellen – Uster – Rapperswil |  |
-| 750 Zürich Hardbrücke – Zürich Flughafen <br>– Hürlistein |  |
-| 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur |  |
-| 752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML) |  |
-| 755.2 Würenlos – Zürich Oerlikon |  |
-| 755.3 Zürich Oerlikon – Opfikon Süd – <br>Kloten – Dorfnest |  |
-| 755.4 Zürich Seebach – Opfikon Süd |  |
-| 757.1 Effretikon – Wetzikon |  |
-| 760.1 Zürich Oerlikon – Oberglatt |  |
-| 760.3 Bülach – Eglisau – Schaffhausen |  |
-| 762 Winterthur – Neuhausen |  |
-| 850.1 Winterthur – Wil – Gossau SG |  |
-| 850.2 Gossau SG – St. Gallen St. Fiden |  |
-| 870.2 Herisau – Lichtensteig |  |
-| 870.3 Herisau – St. Gallen |  |
-| 870.4 Romanshorn – St. Gallen St. Fiden |  |
-| 3. Streckenkategorie B mit <br>Nachfragefaktor 1 | 3. Streckenkategorie B mit <br>Nachfragefaktor 1 |
-| 026 (St-Louis –) Grenze – Basel <br>St. Johann – Basel SBB | keine |
-| 070 Basel Bad Bf. – Grenze <br>(– Weil [Rhein]) |  |
-| 072 Basel Bad Bf. – Grenze (– Lörrach) |  |
-| 075 Basel Bad Bf. – Grenze (– Waldshut) |  |
-| 081 Buchs SG – Grenze (– Schaan) |  |
-| 083 St. Margrethen – Grenze (– Lustenau) |  |
-| 100.2 Montreux – Martigny – Sion |  |
-| 100.3 Sion – Brig |  |
-| 131 Monthey – Les Paluds (– St-Maurice) |  |
-| 145 Brig – Grenze (– Iselle di Trasquera) |  |
-| 151 (Bellegarde –) Grenze – La Plaine – Châtelaine (– Genève) |  |
-| 152 La Praille – Furet (– Châtelaine) |  |
-| 153 (Genève –) Genève-Stade – Eaux-Vives – Grenze (– Annemasse) |  |
-| 190 Denges/Lonay – Lausanne-Triage – Bussigny/Renens VD |  |
-| 200 Grenze – Vallorbe – Daillens |  |
-| 211 Orbe – Chavornay |  |
-| 220 (Neuchâtel –) Kerzers – Bern |  |
-| 226.2 Moutier – Delémont |  |
-| 229 Basel SBB GB St. Jakob – Ruchfeld |  |
-| 230 Delémont – Basel SBB |  |
-| 232 Lengnau – Grenchenberg – Moutier |  |
-| 280 (Gümmenen) – Laupen – Flamatt |  |
-| 297 Schwarzenburg – Bern Fischermätteli |  |
-| 299 (Löchligut Abzw. –) Löchligut Süd Abzw. – Wankdorf Abzw. <br>(– Ostermundigen) |  |
-| 301 Spiez – Kandersteg – Brig |  |
-| 310 Spiez Abzw. – Interlaken Ost |  |
-| 320 Zweisimmen – Spiez |  |
-| 409 Biel Mett Abzw. – Madretsch |  |
-| 410.2 Solothurn – Oensingen – Olten |  |
-| 412 Oensingen – Balsthal |  |
-| 430 Solothurn – Wanzwil (– NBS – Olten) |  |
-| 440 Solothurn – Burgdorf |  |
-| 441 Burgdorf – Obermatt (– Langnau i. E.) |  |
-| 442 Hasle-Rüegsau – Konolfingen – Thun Abzw. |  |
-| 444.1 Ramsei – Sumiswald-Grünen |  |
-| 451.1 (Bern –) Löchligut Abzw. – Burgdorf |  |
-| 451.2 Burgdorf – Langenthal |  |
-| 451.3 Langenthal – Aarburg-Oftringen |  |
-| 459 Äspli – Mattstetten Abzw. <br>(– Hindelbank) |  |
-| 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen) |  |
-| 501 (Muttenz –) Pratteln (– Liestal) |  |
-| 508.3 Basel Kleinhüningen Hafen – Basel Bad Bf. |  |
-| 509 (Basel SBB RB) – Birsfelden Hafen – Basel Auhafen |  |
-| 512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken) |  |
-| 550 Rupperswil – Brugg AG |  |
-| 601.1 Immensee – Arth-Goldau – Erstfeld |  |
-| 601.2 Erstfeld – Göschenen – Biasca |  |
-| 601.4 Giubiasco – Lugano |  |
-| 630.1 Giubiasco – Cadenazzo Ovest |  |
-| 630.2 Cadenazzo Ovest – Locarno |  |
-| 633 Lugano-Vedeggio – Taverne-Torricella |  |
-| 637 Mendrisio – Stabio – Grenze <br>(– Varese) |  |
-| 638 Balerna Abzw. – Chiasso SM |  |
-| 653 (Lenzburg –) Hendschiken – Rotkreuz – Immensee |  |
-| 654 Brugg AG – Hendschiken (– Wohlen) |  |
-| 665 Zug – Arth-Goldau |  |
-| 670.1 Arth-Goldau – Biberbrugg |  |
-| 699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig) |  |
-| 704.1 Würenlos – Killwangen-Spreitenbach |  |
-| 705 Bülach – Winterthur |  |
-| 700 Pratteln – Stein-Säckingen <br>– Brugg AG |  |
-| 711.1 (Zug Chollermüli –) Zürich Altstetten |  |
-| 712 Zürich HB – Sihlbrugg |  |
-| 713 (Uetliberg –) Ringlikon – Zürich Giesshübel |  |
-| 717 Zürich Giesshübel – Zürich Wiedikon |  |
-| 735.2 Meilen – Rapperswil |  |
-| 736.1 Rapperswil – Uznach |  |
-| 755.1 Wettingen – Würenlos |  |
-| 757.2 Wetzikon – Hinwil – Bäretswil |  |
-| 760.2 Oberglatt – Bülach |  |
-| 770 (Waldshut –) Grenze – Trasadingen – <br>Schaffhausen – Thayngen – Grenze <br>(– Singen) |  |
-| 820.2 Kreuzlingen – Romanshorn |  |
-| 820.3 Romanshorn – Rorschach |  |
-| 830.2 Kreuzlingen – Grenze (– Konstanz) |  |
-| 831 (Konstanz –) Grenze – Kreuzlingen Hafen |  |
-| 840 Winterthur – Weinfelden – Romanshorn |  |
-| 849 (Weinfelden –) Romanshorn Süd – Romanshorn West (– Rorschach) |  |
-| 850.3 St. Gallen St. Fiden – Rorschach |  |
-| 852 Gossau SG – Sulgen |  |
-| 870.1 Lichtensteig – Wattwil – Nesslau – Neu St. Johann |  |
-| 871 Uznach – Wattwil |  |
-| 880 Rorschach – St. Margrethen – Sargans |  |
-| 900 Ziegelbrücke – Sargans |  |
-| 905 Sargans – Chur |  |
+| 300 Wengi-Ey – LBT – St. German | [tab]keine |
+| 302 Frutigen – Frutigen Nordportal | [tab] |
+| 600.2 (Altdorf –) Rynächt – GBT – Giustizia<br>(– Bellinzona) | [tab] |
+| 601 (Giubiasco –) CBT (– Lugano) | [tab] |
+| 634 Sant’Antonino – Vigana (Bretella) | [tab] |
+| 2. Streckenkategorie B <br>mit Nachfragefaktor 2 | 2. Streckenkategorie B <br>mit Nachfragefaktor 2 |
+| 100.1 Lausanne – Montreux | [tab]keine |
+| 100.3 Sion – Brig | [tab] |
+| 150 Genève Aéroport – Lausanne | [tab] |
+| 205 (Lausanne –) L.-Sébeillon <br>(– Renens VD) | [tab] |
+| 210.1 Renens VD – Yverdon-les-Bains | [tab] |
+| 210.2 Yverdon-les-Bains – Neuchâtel | [tab] |
+| 210.3 Neuchâtel – Biel/Bienne | [tab] |
+| 250.1 Lausanne – Palézieux | [tab] |
+| 250.2 Palézieux – Fribourg/Freiburg – Flamatt | [tab] |
+| 250.3 Flamatt – Bern | [tab] |
+| 260 Biel/Bienne – Zollikofen | [tab] |
+| 290 (Bern –) Bern Wyler – Thun | [tab] |
+| 298 (Bern –) Holligen – Belp | [tab] |
+| 310 Thun – Spiez | [tab] |
+| 410.1 Biel/Bienne – Solothurn | [tab] |
+| 450.1 Bern – Löchligut Abzw. – NBS <br>(– Olten) | [tab] |
+| 450.2 Rothrist – Olten | [tab] |
+| 460.1 Gümligen Süd – Konolfingen | [tab] |
+| 460.2 Konolfingen – Langnau i.E. | [tab] |
+| 500.1 Basel SBB – Liestal – Olten | [tab] |
+| 500.2 Olten Nord – Olten RB – Olten | [tab] |
+| 501 (Muttenz –) Pratteln (– Liestal) | [tab] |
+| 504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz | [tab] |
+| 508.1 Gellert Nord – Basel SBB RB Nordkopf | [tab] |
+| 510 Olten – Sursee – Luzern | [tab] |
+| 520 (Basel SBB –) Basel Bad. Bf. | [tab] |
+| 601.3 Biasca – Bellinzona – Giubiasco | [tab] |
+| 601.5 Lugano – Chiasso | [tab] |
+| 650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach | [tab] |
+| 660 (Luzern–) Fluhmühle – Zug – Thalwil | [tab] |
+| 670.2 Samstagern – Pfäffikon SZ | [tab] |
+| 670.3 Pfäffikon SZ – Rapperswil | [tab] |
+| 672 Wädenswil – Samstagern – Biberbrugg – Einsiedeln | [tab] |
+| 703 Zürich Altstetten – Herdern – Zürich HB | [tab] |
+| 704.2 Zürich Altstetten – Hard <br>(– Zürich Oerlikon) | [tab] |
+| 710 Brugg AG – Zürich HB | [tab] |
+| 711.2 Zürich Altstetten – Zürich Hardbrücke <br>– Zürich HB (Museumstrasse) | [tab] |
+| 715 Zürich Altstetten – Vorbhf. <br>– Zürich HB | [tab] |
+| 719 Zürich Altstetten (– Zürich Wiedikon) | [tab] |
+| 720 (Zürich HB –) ZBT (– Thalwil) | [tab] |
+| 721.1 Zürich HB – Kilchberg – Thalwil | [tab] |
+| 721.2 Thalwil – Pfäffikon SZ | [tab] |
+| 721.3 Pfäffikon SZ – Ziegelbrücke | [tab] |
+| 733 Zürich Stadelhofen – Stettbach – Chriesbach (– Dübendorf) | [tab] |
+| 734 (Stettbach –) Neugut – Dietlikon | [tab] |
+| 735.1 Zürich HB (Museumstrasse) – Meilen | [tab] |
+| 740 Wallisellen – Uster – Rapperswil | [tab] |
+| 750 Zürich Hardbrücke – Zürich Flughafen <br>– Hürlistein | [tab] |
+| 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur | [tab] |
+| 752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML) | [tab] |
+| 755.2 Würenlos – Zürich Oerlikon | [tab] |
+| 755.3 Zürich Oerlikon – Opfikon Süd – <br>Kloten – Dorfnest | [tab] |
+| 755.4 Zürich Seebach – Opfikon Süd | [tab] |
+| 757.1 Effretikon – Wetzikon | [tab] |
+| 760.1 Zürich Oerlikon – Oberglatt | [tab] |
+| 760.3 Bülach – Eglisau – Schaffhausen | [tab] |
+| 762 Winterthur – Neuhausen | [tab] |
+| 850.1 Winterthur – Wil – Gossau SG | [tab] |
+| 850.2 Gossau SG – St. Gallen St. Fiden | [tab] |
+| 870.2 Herisau – Lichtensteig | [tab] |
+| 870.3 Herisau – St. Gallen | [tab] |
+| 870.4 Romanshorn – St. Gallen St. Fiden | [tab] |
+| 3. Streckenkategorie B <br>mit Nachfragefaktor 1 | 3. Streckenkategorie B <br>mit Nachfragefaktor 1 |
+| 026 (St-Louis –) Grenze – Basel <br>St. Johann – Basel SBB | [tab]keine |
+| 070 Basel Bad. Bf. – Grenze <br>(– Weil [Rhein]) | [tab] |
+| 072 Basel Bad. Bf. – Grenze (– Lörrach) | [tab] |
+| 075 Basel Bad. Bf. – Grenze (– Waldshut) | [tab] |
+| 081 Buchs SG – Grenze (– Schaan) | [tab] |
+| 083 St. Margrethen – Grenze (– Lustenau) | [tab] |
+| 100.2 Montreux – Martigny – Sion | [tab] |
+| 100.3 Sion – Brig | [tab] |
+| 131 Monthey – Les Paluds (– St-Maurice) | [tab] |
+| 145 Brig – Grenze (– Iselle di Trasquera) | [tab] |
+| 151 (Bellegarde –) Grenze – La Plaine – Châtelaine (– Genève) | [tab] |
+| 152 La Praille – Furet (– Châtelaine) | [tab] |
+| 153 (Genève –) Genève-Stade – Eaux-Vives – Grenze (– Annemasse) | [tab] |
+| 190 Denges/Lonay – Lausanne-Triage – Bussigny/Renens VD | [tab] |
+| 200 Grenze – Vallorbe – Daillens | [tab] |
+| 211 Orbe – Chavornay | [tab] |
+| 220 (Neuchâtel –) Kerzers – Bern | [tab] |
+| 226.2 Moutier – Delémont | [tab] |
+| 229 Basel SBB GB St. Jakob – Ruchfeld | [tab] |
+| 230 Delémont – Basel SBB | [tab] |
+| 232 Lengnau – Grenchenberg – Moutier | [tab] |
+| 280 (Gümmenen) – Laupen – Flamatt | [tab] |
+| 297 Schwarzenburg – Bern Fischermätteli | [tab] |
+| 299 (Löchligut Abzw. –) Löchligut Süd Abzw. – Wankdorf Abzw. <br>(– Ostermundigen) | [tab] |
+| 301 Spiez – Kandersteg – Brig | [tab] |
+| 310 Spiez – Interlaken Ost | [tab] |
+| 320 Zweisimmen – Spiez | [tab] |
+| 409 Biel Mett Abzw. – Madretsch | [tab] |
+| 410.2 Solothurn – Oensingen – Olten | [tab] |
+| 412 Oensingen – Balsthal | [tab] |
+| 430 Solothurn – Wanzwil (– NBS – Olten) | [tab] |
+| 440 Solothurn – Burgdorf | [tab] |
+| 441 Burgdorf – Obermatt (– Langnau i.E.) | [tab] |
+| 442 Hasle-Rüegsau – Konolfingen – Thun Abzw. | [tab] |
+| 444.1 Ramsei – Sumiswald-Grünen | [tab] |
+| 451.1 (Bern –) Löchligut Abzw. – Burgdorf | [tab] |
+| 451.2 Burgdorf – Langenthal | [tab] |
+| 451.3 Langenthal – Aarburg-Oftringen | [tab] |
+| 459 Äspli – Mattstetten Abzw. <br>(– Hindelbank) | [tab] |
+| 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen) | [tab] |
+| 501 (Muttenz –) Pratteln (– Liestal) | [tab] |
+| 508.3 Basel Kleinhüningen Hafen – Basel Bad. Bf. | [tab] |
+| 509 (Basel SBB RB) – Birsfelden Hafen – Basel Auhafen | [tab] |
+| 512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken) | [tab] |
+| 550 Rupperswil – Brugg AG | [tab] |
+| 601.1 Immensee – Arth-Goldau – Erstfeld | [tab] |
+| 601.2 Erstfeld – Göschenen – Biasca | [tab] |
+| 601.4 Giubiasco – Lugano | [tab] |
+| 630.1 Giubiasco – Cadenazzo Ovest | [tab] |
+| 630.2 Cadenazzo Ovest – Locarno | [tab] |
+| 633 Lugano-Vedeggio – Taverne-Torricella | [tab] |
+| 637 Mendrisio – Stabio – Grenze <br>(– Varese) | [tab] |
+| 638 Balerna bif. – Chiasso SM | [tab] |
+| 653 (Lenzburg –) Hendschiken – Rotkreuz – Immensee | [tab] |
+| 654 Brugg AG – Hendschiken (– Wohlen) | [tab] |
+| 665 Zug – Arth-Goldau | [tab] |
+| 670.1 Arth-Goldau – Biberbrugg | [tab] |
+| 699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig) | [tab] |
+| 704.1 Würenlos – Killwangen-Spreitenbach | [tab] |
+| 705 Bülach – Winterthur | [tab] |
+| 700 Pratteln – Stein-Säckingen <br>– Brugg AG | [tab] |
+| 711.1 (Zug Chollermüli –) Zürich Altstetten | [tab] |
+| 712 Zürich HB – Sihlbrugg | [tab] |
+| 713 (Uetliberg –) Ringlikon – Zürich Giesshübel | [tab] |
+| 717 Zürich Giesshübel – Zürich Wiedikon | [tab] |
+| 735.2 Meilen – Rapperswil | [tab] |
+| 736.1 Rapperswil – Uznach | [tab] |
+| 755.1 Wettingen – Würenlos | [tab] |
+| 757.2 Wetzikon – Hinwil – Bäretswil | [tab] |
+| 760.2 Oberglatt – Bülach | [tab] |
+| 770 (Waldshut –) Grenze – Trasadingen – <br>Schaffhausen – Thayngen – Grenze <br>(– Singen) | [tab] |
+| 820.2 Kreuzlingen – Romanshorn | [tab] |
+| 820.3 Romanshorn – Rorschach | [tab] |
+| 830.2 Kreuzlingen – Grenze (– Konstanz) | [tab] |
+| 831 (Konstanz –) Grenze – Kreuzlingen Hafen | [tab] |
+| 840 Winterthur – Weinfelden – Romanshorn | [tab] |
+| 849 (Weinfelden –) Romanshorn Süd – Romanshorn West (– Rorschach) | [tab] |
+| 850.3 St. Gallen St. Fiden – Rorschach | [tab] |
+| 852 Gossau SG – Sulgen | [tab] |
+| 870.1 Lichtensteig – Wattwil – Nesslau – Neu St. Johann | [tab] |
+| 871 Uznach – Wattwil | [tab] |
+| 880 Rorschach – St. Margrethen – Sargans | [tab] |
+| 900 Ziegelbrücke – Sargans | [tab] |
+| 905 Sargans – Chur | [tab] |
 | 4. Streckenkategorie C | 4. Streckenkategorie C |
 | 102 Renens VD TL – Lausanne-Flon | 101 Lausanne-Flon – Echallens – Bercher |
 | 111 Puidoux-Chexbres – Vevey | 112.1 Vevey – Blonay |
 | 131 St. Gingolph – Monthey | 112.2 Blonay – Ondallaz (– Les Pleïades) |
-| 133 Martigny – Sembrancher – Orsières | 120 Montreux – Zweisimmen – Lenk i. S. |
+| 133 Martigny – Sembrancher – Orsières | 120 Montreux – Zweisimmen – Lenk i.S. |
 | 134 Sembrancher – Le Châble | 121 Montreux – Caux (– Rochers-de-Naye) |
 | 201 Le Brassus – Le Pont – Le Day | 122 Blonay – Chamby |
 | 218.1 Buttes – Fleurier – Travers | 124 Aigle – Le Sépey – Les Diablerets |
@@ -435,19 +360,20 @@ Anhang 1
 | 251 Palézieux – Payerne – Murten/<br>Morat – Lyss | 158 L’Isle-Mont-la-Ville – Apples |
 | 252 Yverdon-les-Bains – Payerne – <br>Fribourg/Freiburg | 212 Ste-Croix – Yverdon-les-Bains |
 | 254 Romont – Bulle | 213 Boudry – Neuchâtel-Place Pury |
-| 255.1 Ins – Muntelier (– Murten/Morat) | 222 Les Ponts-de-Martel – La Chaux-de-Fonds |
+| 255.1 Ins – Muntelier (– Murten/Morat) | 222 Les Ponts-de-Martel – La Chaux‑de‑Fonds |
 | 255.2 Murten/Morat – Givisiez <br>(– Fribourg/Freiburg) | 224 Les Brenets – Le Locle |
 | 411 Moutier – Solothurn West | 236 La Chaux-de-Fonds – Le Noirmont – Saignelégier – Glovelier |
-| 415 Busswil – Büren an der Aare | 237 Le Noirmont – Tramelan – Tavannes |
-| 443 Sumiswald-Grünen – Wasen i. E. | 253 Bulle Abzw. – Broc |
+| 415 Busswil – Büren an der Aare | 237 Le Noirmont– Tramelan – Tavannes |
+| 443 Sumiswald-Grünen – Wasen i.E. | 253 Bulle-bif. – Broc |
 | 444.2 Sumiswald-Grünen – <br>Affoltern-Weier – Huttwil | 256 Palézieux – Bulle – Montbovon |
 | 445 Langenthal – Huttwil – Wolhusen | 261 Ins – Täuffelen – Biel/Bienne |
-| 460.3 Langnau i. E. – Fluhmühle (– Luzern) | 295.1 Bern Egghölzli – Worb Dorf |
+| 460.3 Langnau i.E. – Fluhmühle (– Luzern) | 295.1 Bern Egghölzli – Worb Dorf |
 | 470 Luzern – Horw | 295.2 Worblaufen – Worb |
 | 503 Sissach – Läufelfingen – Olten Nord | 296 Worblaufen – Unterzollikofen |
 | 511 Triengen-Winikon – Sursee | 311 Interlaken Ost – Lauterbrunnen |
 | 514 Zofingen – Suhr – Lenzburg | 312 Zweilütschinen – Grindelwald |
-| 602 Arth-Goldau – Rigi Kulm603 Vitznau – Rigi Kulm | 313 Grütschalp – Mürren |
+| 602 Vitznau – Rigi Kulm | 313 Grütschalp – Mürren |
+| [tab]603 | [tab] |
 | 604 Rigi Staffel – Arth-Goldau | 315 Lauterbrunnen – Wengen |
 | 631 Cadenazzo Ovest – Grenze (– Luino) | 413 Solothurn – Niederbipp – Oensingen |
 | 645 (Lenzburg –) Gruemet – Wettingen | 414 Niederbipp – Langenthal – St. Urban Ziegelei |
@@ -456,7 +382,7 @@ Anhang 1
 | 701 (Waldshut –) Grenze – Koblenz – Turgi | 474 Meiringen – Innertkirchen |
 | 706 Stein-Säckingen – Koblenz – Eglisau | 480 Hergiswil – Engelberg |
 | 736.2 Uznach – Ziegelbrücke – Glarus – Linthal | 502 Liestal – Waldenburg |
-| 754 Winterthur Grüze – Bauma – Rüti | 505.2 Basel Dreispitz – Aesch BL Dorf |
+| 754 Winterthur Grüze – Bauma – Rüti | 505.2 Basel Dreispitz– Aesch BL Dorf |
 | 757.3 Bäretswil – Bauma | 506.1 Rodersdorf – Basel Heuwaage |
 | 761 Niederweningen – Oberglatt | 506.2 Basel Ruchfeld – Dornach |
 | 818 Etzwilen – Ramsen – Grenze <br>(– Singen) | 610 Brig – Andermatt |
@@ -467,36 +393,36 @@ Anhang 1
 | 857 Rorschach – Heiden | 632 Grono – Cama |
 | 872 Wil – Lichtensteig (– Wattwil) | 635 Lugano – Ponte Tresa |
 | 940 Ems Werk – Chur | 643 Aarau – Schöftland |
-|  | 644 Aarau – Menziken |
-|  | 655 Wohlen – Bremgarten – Dietikon |
-|  | 731 Zürich Rehalp – Esslingen |
-|  | 835 Frauenfeld – Wil |
-|  | 854 Gossau SG – Appenzell – Wasserauen |
-|  | 855 St. Gallen – Gais – Appenzell |
-|  | 856 Gais – Altstätten |
-|  | 858 Rheineck – Walzenhausen |
-|  | 859 St. Gallen – Trogen |
-|  | 908 Chur – Landquart |
-|  | 910 Landquart – Davos Platz |
-|  | 915 Filisur – Davos Platz |
-|  | 920 Disentis/Mustér (– Reichenau-Tamins) |
-|  | 930 Chur – Arosa |
-|  | 940 Chur – Reichenau-Tamins – St. Moritz |
-|  | 950 St. Moritz – Campocologno – Tirano |
-|  | 955 Klosters – Sagliains |
-|  | 959 Sagliains Abzw. Sasslatschtunnel – Sasslatsch Abzw. |
-|  | 960.1 Samedan – Pontresina |
-|  | 960.2 Bever – Scuol-Tarasp |
+| [tab] | 644 Aarau – Menziken |
+| [tab] | 655 Wohlen – Bremgarten – Dietikon |
+| [tab] | 731 Zürich Rehalp – Esslingen |
+| [tab] | 835 Frauenfeld – Wil |
+| [tab] | 854 Gossau SG – Appenzell – Wasserauen |
+| [tab] | 855 St. Gallen – Gais – Appenzell |
+| [tab] | 856 Gais – Altstätten |
+| [tab] | 858 Rheineck – Walzenhausen |
+| [tab] | 859 St. Gallen – Trogen |
+| [tab] | 908 Chur – Landquart |
+| [tab] | 910 Landquart – Davos Platz |
+| [tab] | 915 Filisur – Davos Platz |
+| [tab] | 920 Disentis/Mustér (– Reichenau-Tamins) |
+| [tab] | 930 Chur – Arosa |
+| [tab] | 940 Chur – Reichenau-Tamins – St. Moritz |
+| [tab] | 950 St. Moritz – Campocologno – Tirano |
+| [tab] | 955 Klosters – Sagliains |
+| [tab] | 959 Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung |
+| [tab] | 960.1 Samedan – Pontresina |
+| [tab] | 960.2 Bever – Scuol-Tarasp |
 | 5. Streckenkategorie D | 5. Streckenkategorie D |
 | [tab]keine | 143 Riffelalp – Hotel Riffelalp |
-|  | 159.1 Tramnetz Genf (TPG) |
-|  | 294.1 Tramnetz Bern (SVB) |
-|  | 505.1 Basel Bhf. SBB – Münchensteinerstr. |
-|  | 507.1 Tramnetz Basel (BVB) |
-|  | 507.2 Basel Schänzli – Pratteln (BLT) |
-|  | 759.1 Tramnetz Zürich (VBZ) |
-|  | 759.2 Verkehrsbetriebe Glattal |
-|  | 759.2 Limmattalbahn |
+| [tab] | 159.1 Tramnetz Genf (TPG) |
+| [tab] | 294.1 Tramnetz Bern (SVB) |
+| [tab] | 505.1 Basel Bhf. SBB – Münchensteinerstr. |
+| [tab] | 507.1 Tramnetz Basel (BVB) |
+| [tab] | 507.2 Basel Schänzli – Pratteln (BLT) |
+| [tab] | 759.1 Tramnetz Zürich (VBZ) |
+| [tab] | 759.2 Verkehrsbetriebe Glattal |
+| [tab] | 759.2 Limmattalbahn |
 
 Anhang 1a
 
@@ -504,7 +430,7 @@ Anhang 1a
 
 # Basispreis Verschleiss: Formel
 
-Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel berechnet werden:[^33]
+Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel berechnet werden:[^41]
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -554,13 +480,13 @@ Anhang 1c
 
 (Art. 1 Abs. 4 Bst. b)
 
-# Basispreis Verschleiss: Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband nach Anhang 1b<sup>[^34]</sup>
+# Basispreis Verschleiss: Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband nach Anhang 1b<sup>[^42]</sup>
 
 Anhang 1d
 
 (Art. 1 Abs. 4 Bst. c)
 
-# Basispreis Verschleiss: historische Fahrzeuge[^35]
+# Basispreis Verschleiss: historische Fahrzeuge[^43]
 
 Anhang 2
 
@@ -725,6 +651,28 @@ Anhang 2
 
 Anhang 3
 
+(Art. 1 Abs. 5)
+
+# Strecken, auf denen die Preise nach Artikel 1 Absatz 5 direkt anwendbar sind
+
+- 1. Basel Bad. Bf. – Grenze (– Weil am Rhein)
+- 2. Basel Bad. Bf. – Grenze (– Basel Bad. Rbf.)
+- 3. Basel Bad. Bf. – Infrastrukturgrenze BEV/SBB – Basel SBB PB/RB
+- 4. Basel RB-Nordkopf – Basel St. Jakob – Basel GB – Basel SBB
+- 5. Basel Bad. Bf. – Grenze (– Grenzach)
+- 6. Basel Bad. Bf. – Grenze (– Lörrach)
+- 7. (Kreuzlingen –) Infrastrukturgrenze SBB/BEV – Grenze (– Konstanz)
+- 8. (Kreuzlingen Hafen –) Infrastrukturgrenze SBB/BEV – Grenze (– Konstanz)
+- 9. Schaffhausen – Grenze (– Gottmadingen)
+- 10. Schaffhausen – Grenze (– Erzingen [Baden])
+- 11. St. Margrethen – Grenze (Österreich)
+- 12. Buchs SG – Grenze (Fürstentum Liechtenstein)
+- 13. Basel SBB – Basel St. Johann – Grenze (Frankreich)
+- 14. Vallorbe – Grenze (Frankreich)
+- 15. Genève-La Praille – La Plaine – Grenze (Frankreich)
+- 16. Genève-Cornavin – La Plaine – Grenze (Frankreich)
+- 17. Chiasso Smistamento – Grenze (Italien)
+
 Anhang 4
 
 (Art. 6 Abs. 3)
@@ -744,19 +692,18 @@ Anhang 5
 
 # Pauschale Ansätze für den Stromverbrauch
 
-| Zugskategorie | Ansätze (kWh pro Btkm) |  |
-|---|---|---|
-|  | Fahrzeuge mit Rekuperationsbremsen | Fahrzeuge ohne Rekuperationsbremsen |
-| 1. Intercity/Eurocity | 0.0235 | 0.0271 |
-| 2. Schnellzug/Interregio | 0.0235 | 0.0271 |
-| 3. Regionalzug | 0.0370 | 0.0537 |
-| 4. S-Bahn | 0.0370 | 0.0537 |
-| 5. Regioexpress | 0.0310 | 0.0356 |
-| 6. Ferngüterzug | 0.0180 | 0.0207 |
-| 7. Fahrten mit historischen Triebfahrzeugen | 0.0303 | 0.0348 |
-| 8. Traktorgüterzug | 0.0347 | 0.0399 |
-| 9. Lokzug | 0.0410 | 0.0471 |
-| 10. Leermaterialzüge des Personenverkehrs | 0.0295 | 0.0339 |
+| Zugskategorie | Ansätze <br>(kWh pro Btkm) |
+|---|---|
+| 1. Intercity/Eurocity | 0,0198 |
+| 2. Schnellzug/Interregio | 0,0195 |
+| 3. Regionalzug | 0,0332 |
+| 4. S-Bahn | 0,0332 |
+| 5. Regioexpress | 0,0274 |
+| 6. Ferngüterzug | 0,0159 |
+| 7. Fahrten mit historischen Triebfahrzeugen | 0,0303 |
+| 8. Traktorgüterzug | 0,0224 |
+| 9. Lokzug | 0,0340 |
+| 10. Leermaterialzüge des Personenverkehrs | 0,0248 |
 
 [^1]: Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3469).
 [^2]: SR 742.122
@@ -766,30 +713,38 @@ Anhang 5
 [^6]: Fassung gemäss Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4229).
 [^7]: Fassung gemäss Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4229).
 [^8]: Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 4229).
-[^9]: Fassung gemäss Ziff. I der V des BAV vom 10. Juni 2024, in Kraft seit 1. Jan. 2025 (AS 2024 317).
-[^10]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^11]: Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3469).
-[^12]: Fassung gemäss Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
-[^13]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^14]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^15]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^16]: Fassung gemäss Ziff. I der V vom 7. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 615).
-[^17]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^18]: Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 615).
-[^19]: Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 615).
-[^20]: Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 615).
+[^9]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^10]: Fassung gemäss Ziff. I der V des BAV vom 10. Juni 2024, in Kraft seit 1. Jan. 2025 (AS 2024 317).
+[^11]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^12]: Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
+[^13]: Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3469).
+[^14]: Fassung gemäss Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
+[^15]: SR 742.141.1
+[^16]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^17]: Aufgehoben durch Ziff. I der V des BAV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 47).
+[^18]: Aufgehoben durch Ziff. I der V des BAV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 47).
+[^19]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
+[^20]: Fassung gemäss Ziff. I der V vom 7. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 615).
 [^21]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^22]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
-[^23]: Ursprünglich Art. 8.
-[^24]: [AS 2000 1037; 2002 196; 2006 4801; 2007 4655; 2009 5815; 2011 1249]
-[^25]: Ursprünglich Art. 8a. Eingefügt durch Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3469).
-[^26]: SR 745.1
-[^27]: Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4229).
-[^28]: Eingefügt durch Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
-[^29]: SR 745.1
-[^30]: Eingefügt durch Ziff. I der V des BAV vom 27. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 718).
-[^31]: Eingefügt durch Ziff. I der V des BAV vom 21. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 700).
-[^32]: Ursprünglich Art. 9.
-[^33]: Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
-[^34]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen werden unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
-[^35]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+[^22]: Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017 (AS 2017 615). Aufgehoben durch Ziff. I der V des BAV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 47).
+[^23]: Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017 (AS 2017 615). Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^24]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
+[^25]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^26]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^27]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^28]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^29]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^30]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^31]: Fassung gemäss Ziff. I der V des BAV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 47).
+[^32]: Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 29).
+[^33]: Ursprünglich Art. 8. Aufgehoben durch Ziff. I der V des BAV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 47).
+[^34]: Ursprünglich Art. 8a. Eingefügt durch Ziff. I der V des BAV vom 21. Sept. 2016 (AS 2016 3469). Aufgehoben durch Ziff. I der V des BAV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 47).
+[^35]: Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019 (AS 2019 4229). Aufgehoben durch Ziff. I der V des BAV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 47).
+[^36]: Eingefügt durch Ziff. I der V des BAV vom 15. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 829).
+[^37]: SR 745.1
+[^38]: Eingefügt durch Ziff. I der V des BAV vom 27. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 718).
+[^39]: Eingefügt durch Ziff. I der V des BAV vom 21. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 700).
+[^40]: Ursprünglich Art. 9.
+[^41]: Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter: www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+[^42]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen werden unter: www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
+[^43]: Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter: www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.

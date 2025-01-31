@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordonnance de l'OFT du 14 mai 2012 sur l'accès au réseau ferroviaire (OARF-OFT)"
 short: "OARF-OFT"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-371-20250101-fr-xml-5.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-371-20250201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFT<br>sur l’accès au réseau ferroviaire[^1]
 
 (OARF-OFT)
 
-du 14 mai 2012 (État le 1<sup>er</sup> janvier 2025)
+du 14 mai 2012 (État le 1<sup>er</sup> février 2025)
 
 L’Office fédéral des transports (OFT),
 
@@ -43,10 +43,10 @@ Le prix de base lié au sillon s’élève à:
 
 <sup>3</sup>
 
-Le prix de base lié à l’usure s’élève à:
+Le prix de base lié à l’usure, qui est applicable aux tronçons énumérés à l’annexe 1, s’élève à:[^9]
 
 - a. 0,29 ct./tonne brute-kilomètre (tb-km) pour les tronçons dont la superstructure est prévue pour un poids par essieu de 13 t au maximum;
-- b. 0,36 ct./tb-km pour les courses sur tous les autres tronçons.[^9]
+- b. 0,36 ct./tb-km pour les courses sur tous les autres tronçons.[^10]
 
 <sup>4</sup>
 
@@ -58,7 +58,7 @@ Pour les courses sur les tronçons à voie normale, le prix de base lié à l’
 - d. les autres véhicules sont attribués à un groupe de types de véhicule apparenté et leur prix est augmenté pour chaque catégorie de vitesse et de rayon de 25 % par rapport à la valeur maximale du groupe;
 - e. les véhicules moteurs remorqués bénéficient d’une déduction de la valeur caractéristique de la traction conformément à la formule de l’annexe 1*a*.
 
-<sup>5</sup> Les prix visés à l’al. 3 sont applicables directement aux courses sur les tronçons d’exploitation frontalière visés à l’annexe 2 OARF, sur les tronçons à crémaillère et sur les tronçons à voie étroite, y compris les voies à écartement multiple.
+<sup>5</sup> Les prix visés à l’al. 3 sont applicables directement aux courses sur les tronçons à crémaillère et sur les tronçons à voie étroite, y compris les voies à écartement multiple, ainsi qu’aux tronçons énumérés à l’annexe 3.[^11]
 
 ###### Art. 2 Supplément pour arrêt (art. 19a, al. 4, OARF)
 
@@ -68,46 +68,23 @@ Pour les courses sur les tronçons à voie normale, le prix de base lié à l’
 
 <sup>3</sup> Lorsqu’un train est séparé ou assemblé à une gare conformément à l’horaire, le supplément pour cet arrêt n’est perçu qu’une fois.
 
-<sup>4</sup> Aucun supplément pour arrêt n’est perçu aux gares de triage énumérées à l’art. 5.[^10]
+<sup>4</sup> Aucun supplément pour arrêt n’est perçu aux gares de triage énumérées à l’art. 5.[^12]
 
-###### Art. 3[^11] Prix de l’électricité (art. 20a OARF)
+###### Art. 3[^13] Prix de l’électricité (art. 20a OARF)
 
-<sup>1</sup> Le prix de l’énergie au fil de contact (prix de l’électricité) est fixé à 14 ct./kWh. Il est réduit de 40 % entre 22 h et 6 h et augmenté de 20 % du lundi au vendredi de 6 h à 9 h et de 16 h à 19 h.[^12]
+<sup>1</sup> Le prix de l’énergie au fil de contact (prix de l’électricité) est fixé à 14 ct./kWh. Il est réduit de 40 % entre 22 h et 6 h et augmenté de 20 % du lundi au vendredi de 6 h à 9 h et de 16 h à 19 h.[^14]
 
 <sup>2</sup> L’OFT autorise les chemins de fer à courant continu à payer un prix du courant différent lorsque ceux-ci attestent de coûts différents.
 
-<sup>3</sup> Si l’utilisateur du réseau ne mesure pas la consommation d’électricité ou n’indique pas au gestionnaire d’infrastructure le numéro à douze chiffres du véhicule moteur, la consommation est calculée à l’aide des taux mentionnés à l’annexe 5 avec un supplément visé à l’art. 20*a,* al. 3, OARF.[^13]
+<sup>3</sup> Si les entreprises de transport ferroviaire renoncent à mesurer la consommation d’électricité sur les tronçons interopérables au sens de l’art. 15*a*, al. 1, let. a, de l’ordonnance du 23 novembre 1983 sur les chemins de fer[^15] ainsi que sur le tronçon à voie normale non interopérable Emmenbrücke-Hübeli (bif.) – Beinwil am See – Lenzburg, ou si elles n’indiquent pas au gestionnaire d’infrastructure le numéro à douze chiffres du véhicule moteur, la consommation est calculée à l’aide des taux mentionnés à l’annexe 5 avec un supplément tel que visé à l’art. 20*a,* al. 4, OARF. Pour les autres tronçons, l’OFT fixe périodiquement les taux forfaitaires pour la consommation d’électricité sur la base des indications fournies par le gestionnaire d’infrastructure.[^16]
 
-<sup>4</sup>
+<sup>4</sup> …[^17]
 
-Pour les véhicules sans freins à récupération, ces taux sont multipliés:
+###### Art. 4[^18]
 
-- a. par 1,45 pour les courses du transport régional de voyageurs;
-- b. par 1,15 pour les autres courses.[^14]
+# Section 2 Prestations complémentaires, publication[^19]
 
-###### Art. 4 Rabais ETCS (art. 19c OARF)
-
-<sup>1</sup>
-
-Le rabais est fixé à un forfait de 25 000 francs par équipement de véhicule et par année et il est accordé à l’utilisateur du réseau à partir de la mise en service du système de contrôle des trains ETCS sur les tronçons suivants:
-
-- a. Pully – Brig;
-- b. Flüelen – Chiasso.
-
-<sup>2</sup> La demande de rabais doit être présentée à l’OFT et renouvelée annuellement.
-
-<sup>3</sup>
-
-Elle contient:
-
-- a. une liste des véhicules pour lesquels le rabais ETCS est demandé;
-- b. l’attestation selon laquelle ces véhicules circulent régulièrement sur un des tronçons énumérés à l’al. 1.
-
-<sup>4</sup> Sur la base de la demande approuvée par l’OFT, le gestionnaire d’infrastructure accorde le rabais ETCS à l’utilisateur du réseau.
-
-# Section 2 Prestations complémentaires, publication[^15]
-
-###### Art. 5[^16] Triage dans les gares de triage (art. 22, al. 1, let. g, OARF)
+###### Art. 5[^20] Triage dans les gares de triage (art. 22, al. 1, let. g, OARF)
 
 La prestation complémentaire de triage est offerte 24 heures sur 24 dans les gares de triage suivantes:
 
@@ -136,76 +113,30 @@ Il incombe au gestionnaire d’infrastructure:
 
 <sup>2</sup> Le gestionnaire d’infrastructure communique les bases de calcul des prix des prestations complémentaires.
 
-# Section 3 Attribution des sillons[^17]
+# Section 3 Attribution des sillons[^21]
 
-###### Art. 8[^18] Attribution des sillons en cas de conflit de commande (art. 12 et 12c, al. 1 et 2, let. a et b, OARF)
+###### Art. 8 et 9[^22]
 
-<sup>1</sup> En cas de conflit entre différentes demandes de sillons, le gestionnaire d’infrastructure cherche une solution consensuelle avec les requérants.
+###### Art. 10[^23] Attribution de sillons lors de limitations de capacité en raison de travaux (art. 11b OARF)
 
-<sup>2</sup> Si aucune solution n’est trouvée, le gestionnaire d’infrastructure attribue les sillons conformément aux prescriptions du plan d’utilisation du réseau. Les demandes qui ne restreignent ni le nombre réservé ni la qualité des sillons du même ou d’un autre type de transport sont prioritaires.
+<sup>1</sup> Si des limitations de capacité ne sont pas prises en compte dans le plan d’utilisation du réseau ou si elles ne le sont pas de manière définitive, le gestionnaire d’infrastructure cherche une solution consensuelle avec les requérants concernés.
 
-<sup>3</sup>
+<sup>2</sup> Si aucune solution consensuelle n’est trouvée, le service d’attribution des sillons attribue en principe les sillons de manière proportionnelle à tous les types de transport conformément au plan d’utilisation du réseau.
 
-En cas de conflit de commande qui ne concerne que des sillons du trafic voyageurs et qui n’aboutit pas à une solution conformément à l’al. 1 ou 2, l’ordre de priorité est le suivant:
+<sup>3</sup> En cas de limitation de capacité qui n’ont pas été prises en compte dans le plan d’utilisation du réseau ou si elles ne l’ont pas été de manière définitive, le service d’attribution des sillons peut adapter les sillons déjà affectés.
 
-- a. demandes présentées en vertu d’une convention-cadre;
-- b. demandes relatives au trafic voyageurs selon l’horaire cadencé;
-- c. demandes relatives à des trains qui donnent lieu à la contribution de couverture la plus élevée.
+# Section 4[^24] Limitations de capacité en raison de travaux[^25]
 
-<sup>4</sup>
+###### Art. 10a[^26] Exigences applicables aux chaînes de transport de voyageurs (art. 11b, al. 6, OARF)
 
-En cas de conflit de commande qui ne concerne pas que des sillons du trafic voyageurs et qui n’aboutit pas à une solution conformément à l’al. 1 ou 2, l’ordre de priorité est le suivant:
+En cas de transport de remplacement, les chaînes de transport de voyageurs sont considérées comme garanties si la durée totale du voyage:
 
-- a. demandes présentées en vertu d’une convention-cadre;
-- b. demandes relatives aux trains de marchandises pour lesquels il n’est pas possible de proposer de solution de rechange pour des raisons techniques, notamment du fait du profil d’espace libre requis; la charge de la preuve incombe au requérant;
-- c. demandes présentées à l’année dans le cadre de chaînes coordonnées de transport de marchandises et pour lesquelles il n’est pas possible de proposer de solution de rechange;
-- d.
-  demandes pour des trains circulant de manière répétée au cours de l’année d’horaire selon l’ordre de priorité suivant, déterminé d’après la fréquence:
-  - 1. trains circulant en moyenne annuelle au moins 5 jours de transport par semaine,
-  - 2. trains circulant en moyenne annuelle au moins 3, mais moins de 5 jours de transport par semaine,
-  - 3. trains circulant en moyenne annuelle au moins 1, mais moins de 3 jours de transport par semaine.
+- a. n’est pas prolongée de plus de 15 minutes pour les voyages devant durer au plus une heure;
+- b. ni de plus de 30 minutes pour les voyages devant durer plus d’une heure.
 
-<sup>5</sup> Dans les cas visés à l’al. 4, let. d, le nombre de jours de transport indiqué dans la demande est déterminant. Les demandes sont de même rang au sein d’une même catégorie de fréquence. Si les trains circulent, en moyenne annuelle, moins d’un jour de transport par semaine, les jours de transport effectivement commandés par année d’horaire sont comparés.
+###### Art. 10b Coûts à la charge de l’entreprise de transport ferroviaire en cas de limitation de capacité (art. 11c OARF) [^27]
 
-###### Art. 9[^19] Procédure d’appel d’offres (art. 12c, al. 3, OARF)
-
-<sup>1</sup> Si la procédure conformément à l’art. 8 ne permet pas de régler un conflit de commande, le gestionnaire d’infrastructure lance une procédure d’appel d’offres.
-
-<sup>2</sup> Il informe tous les requérants concernés qu’il lance une procédure d’appel d’offres. Il les invite à présenter une offre dans un délai précis. Celui-ci est d’au moins quatre jours ouvrables, à moins que le gestionnaire d’infrastructure et les requérants ne s’entendent sur un délai plus bref.
-
-<sup>3</sup> Si une demande relative au trafic voyageurs est concernée par la procédure d’appel d’offres, l’offre en question doit correspondre au moins à la contribution de couverture visée à l’art. 20 OARF.
-
-<sup>4</sup> L’offre la plus élevée remporte l’adjudication. Si la différence par rapport à l’offre suivante dépasse 1000 francs, le gestionnaire d’infrastructure fixe le montant à payer de sorte qu’il soit supérieur de 1000 francs à l’offre suivante.
-
-<sup>5</sup> Si plusieurs offres égales sont présentées, la procédure d’appel d’offres est répétée jusqu’à ce qu’un requérant l’emporte.
-
-<sup>6</sup> Le gestionnaire d’infrastructure dresse un procès-verbal de la procédure d’appel d’offres.
-
-<sup>7</sup> Un requérant n’ayant pas remporté la procédure d’appel d’offres peut se rétracter gratuitement d’autres attributions de sillons s’il prouve qu’il ne pourrait pas les utiliser sans le sillon attribué dans le cadre de la procédure d’appel d’offres.
-
-<sup>8</sup> Le montant proposé ou fixé conformément à l’al. 4 est dû par le requérant qui a remporté la procédure d’appel d’offres même s’il se rétracte de l’attribution du sillon. Dans ce cas, le sillon est attribué aux capacités résiduelles.
-
-###### Art. 10[^20] Attribution de sillons lors de travaux le long de tronçons (art. 11b OARF)
-
-<sup>1</sup> Si les fermetures temporaires de tronçons en vue de travaux ne sont pas prises en compte de manière définitive dans le plan d’utilisation du réseau, le gestionnaire d’infrastructure cherche une solution consensuelle avec les requérants concernés.
-
-<sup>2</sup> Si aucune solution n’est trouvée, les sillons sont attribués aux types de transport dans la mesure du possible sur la base du plan d’utilisation du réseau.
-
-<sup>3</sup> Si la capacité restreinte du fait des fermetures de tronçons n’est pas suffisante pour attribuer les sillons conformément au plan d’utilisation du réseau, le gestionnaire d’infrastructure peut, pour la durée de la restriction de la capacité, adapter le nombre de sillons prévus et leur qualité en fonction du type de transport sur le tronçon concerné et sur les tronçons de contournement envisagés.
-
-# Section 4[^21] Fermetures de tronçons pour travaux de construction
-
-###### Art. 10a Types de fermetures de tronçons (art. 11b, al. 1 à 3, OARF)
-
-<sup>1</sup> Une fermeture en fin de semaine commence au plus tôt le vendredi soir après les heures de pointe (hdp) et se termine au plus tard le lundi matin avant les hdp.
-
-<sup>2</sup> Une fermeture nocturne prolongée commence au plus tôt le soir après les hdp et se termine au plus tard le lendemain matin avant les hdp.
-
-<sup>3</sup> Une chaîne de transport de voyageurs est considérée comme garantie si, du fait de la fermeture, la durée totale du voyage n’est pas prolongée de plus de 15 minutes pour les voyages devant durer au plus une heure, ni de plus de 30 minutes pour les voyages devant durer plus d’une heure.
-
-###### Art. 10b Coûts à charge de l’entreprise de transport ferroviaire en cas de fermetures de tronçons (art. 11b, al. 4, OARF)
-
-En cas de fermetures de tronçons, les entreprises de transport ferroviaire assument leurs propres coûts:
+En cas de limitation de capacité, les entreprises de transport ferroviaire assument leurs propres coûts:[^28]
 
 - a. de planification et de préparation des transports de remplacement et des déviations;
 - b. de prestations d’exploitation supplémentaires;
@@ -213,210 +144,204 @@ En cas de fermetures de tronçons, les entreprises de transport ferroviaire assu
 - d. de distribution, et
 - e. de communication.
 
-###### Art. 10c Indemnisation dans les autres transports (art. 11b, al. 5, OARF)
+###### Art. 10c Indemnisation dans les autres transports (art. 11b, al. 4, OARF)[^29]
 
-<sup>1</sup> En transport de marchandises sur tronçons à voie normale, le gestionnaire d’infrastructure indemnise l’entreprise de transport ferroviaire à hauteur de 800 francs par train concerné, exceptés les trains de service, en cas de déviations sur le rail.
+<sup>1</sup> En transport de marchandises sur tronçons à voie normale, le gestionnaire d’infrastructure indemnise l’entreprise de transport ferroviaire à hauteur de 800 francs par train concerné, excepté les trains de service, en cas de déviations sur le rail. Les déviations dans les zones de gare ne donnent lieu à une indemnisation que si elles réduisent la longueur maximale ou le poids maximal des trains.[^30]
 
 <sup>2</sup> Si une déviation sur le rail n’est pas possible, l’indemnité s’élève à 1500 francs par train concerné.
 
 <sup>3</sup> Sur les tronçons à voie étroite, l’indemnité compense les surcoûts occasionnés à l’entreprise de transport ferroviaire.
 
-###### Art. 10d Forfait en cas de communication tardive d’une fermeture (art. 11b, al. 6, OARF)
+###### Art. 10d[^31] Forfait en cas de communication tardive d’une limitation de capacités (art. 11c, al. 6, OARF)
 
-<sup>1</sup> En cas de communication tardive d’une fermeture de tronçon, le gestionnaire d’infrastructure verse à l’entreprise de transport ferroviaire un montant forfaitaire de 2000 francs par train concerné.
+<sup>1</sup> En cas de communication tardive d’une limitation de capacité, le gestionnaire d’infrastructure verse à l’entreprise de transport ferroviaire un montant forfaitaire de 2000 francs par train concerné.
 
 <sup>2</sup> Si une déviation sur le rail n’est pas possible, le forfait s’élève à 3000 francs par train concerné.
 
-# Section 5 Dispositions finales[^22]
+# Section 5 Dispositions finales[^32]
 
-###### Art. 11[^23] Abrogation du droit en vigueur
+###### Art. 11[^33]
 
-Les dispositions d’exécution du 7 juin 1999 de l’ordonnance sur l’accès au réseau ferroviaire<sup>[^24]</sup> sont abrogées.
+###### Art. 12[^34]
 
-###### Art. 12[^25] Disposition transitoire de la modification du 21 septembre 2016
+###### Art. 12a[^35]
 
-Pour les trains du transport régional de voyageurs indemnisé conformément à l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs<sup>[^26]</sup>, le prix de base lié à l’usure se calcule conformément à l’art. 1, al. 3, jusqu’au 9 décembre 2017.
+###### Art. 12b[^36] Disposition transitoire de la modification du 15 décembre 2022
 
-###### Art. 12a[^27] Disposition transitoire de la modification du 14 novembre 2019
+<sup>1</sup> Pour les trains du transport régional de voyageurs indemnisé conformément à l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs[^37] et pour ceux du chargement des automobiles et du transport de marchandises, y compris les courses à vide et trains de locomotives correspondants, le prix de l’électricité conformément à l’art. 3, al. 1, est fixé à 12 ct./kWh jusqu’au 31 décembre 2023.
 
-Le supplément selon l’art. 20*a*, al. 3, OARF n’est pas perçu jusqu’au 31 décembre 2022 sur les véhicules pour lesquels un remplacement est commandé lors de l’entrée en vigueur de la modification du 14 novembre 2019.
+<sup>2</sup> La durée de validité visée à l’al. 1 est prolongée jusqu’au 31 décembre 2024.[^38]
 
-###### Art. 12b[^28] Disposition transitoire de la modification du 15 décembre 2022
-
-<sup>1</sup> Pour les trains du transport régional de voyageurs indemnisé conformément à l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs[^29] et pour ceux du chargement des automobiles et du transport de marchandises, y compris les courses à vide et trains de locomotives correspondants, le prix de l’électricité conformément à l’art. 3, al. 1, est fixé à 12 ct./kWh jusqu’au 31 décembre 2023.
-
-<sup>2</sup> La durée de validité visée à l’al. 1 est prolongée jusqu’au 31 décembre 2024.[^30]
-
-###### Art. 12c[^31] Disposition transitoire de la modification du 21 novembre 2024
+###### Art. 12c[^39] Disposition transitoire de la modification du 21 novembre 2024
 
 Pour les trains du transport de marchandises, y compris les courses à vide et trains de locomotives correspondants, le prix de l’électricité conformément à l’art. 3, al. 1, est fixé à 11 ct./kWh jusqu’au 31 décembre 2025, à 12 ct./kWh du 1<sup>er</sup> janvier au 31 décembre 2026 et à 13 ct./kWh du 1<sup>er</sup> janvier au 31 décembre 2027.
 
-###### Art. 13[^32] Entrée en vigueur
+###### Art. 13[^40] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
 
 Annexe 1
 
-(art. 1, al. 2)
+(art. 1, al. 2 et 3)
 
 # Catégories de tronçons au sens de l’art. 19a, al. 1, OARF
 
 | a. voie normale: | b. voie étroite: |
 |---|---|
 | 1. Catégorie de tronçon A | 1. Catégorie de tronçon A |
-| 300 Wengi-Ey – LBT – St. German | aucune |
-| 302 Frutigen – Frutigen Nordportal |  |
-| 600.2 (Altdorf –) Rynächt – GBT – Giustizia<br>(– Bellinzona) |  |
-| 601 (Giubiasco –) CBT (– Lugano) |  |
-| 634 Sant’Antonino – Vigana (Bretella) |  |
-| 2. Catégorie de tronçon B; coefficient lié à la demande: 2 | 2. Catégorie de tronçon B; coefficient lié à la demande: 2 |
-| 100.1 Lausanne – Montreux | aucune |
-| 100.3 Sion – Brig |  |
-| 150 Genève Aéroport – Lausanne |  |
-| 205 (Lausanne –) L.-Sébeillon <br>(– Renens VD) |  |
-| 210.1 Renens VD – Yverdon-les-Bains |  |
-| 210.2 Yverdon-les-Bains – Neuchâtel |  |
-| 210.3 Neuchâtel – Biel/Bienne |  |
-| 250.1 Lausanne – Palézieux |  |
-| 250.2 Palézieux – Fribourg/Freiburg – Flamatt |  |
-| 250.3 Flamatt – Bern |  |
-| 260 Biel/Bienne – Zollikofen |  |
-| 290 (Bern –) Bern Wyler – Thun |  |
-| 298 (Bern –) Holligen – Belp |  |
-| 310 Thun – Spiez |  |
-| 410.1 Biel/Bienne – Solothurn |  |
-| 450.1 Bern – Löchligut bif. – NBS <br>(– Olten) |  |
-| 450.2 Rothrist – Olten |  |
-| 460.1 Gümligen Süd – Konolfingen |  |
-| 460.2 Konolfingen – Langnau i. E. |  |
-| 500.1 Basel SBB – Liestal – Olten |  |
-| 500.2 Olten Nord – Olten RB – Olten |  |
-| 501 (Muttenz –) Pratteln (– Liestal) |  |
-| 504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz |  |
-| 508.1 Gellert Nord – Basel SBB RB Nordkopf |  |
-| 510 Olten – Sursee – Luzern |  |
-| 520 (Basel SBB –) Basel Bad. Bf. |  |
-| 601.3 Biasca – Bellinzona – Giubiasco |  |
-| 601.5 Lugano – Chiasso |  |
-| 650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach |  |
-| 660 (Luzern–) Fluhmühle – Zug – Thalwil |  |
-| 670.2 Samstagern – Pfäffikon SZ |  |
-| 670.3 Pfäffikon SZ – Rapperswil |  |
-| 672 Wädenswil – Samstagern – Biberbrugg – Einsiedeln |  |
-| 703 Zürich Altstetten – Herdern – Zürich HB |  |
-| 704.2 Zürich Altstetten – Hard <br>(– Zürich Oerlikon) |  |
-| 710 Brugg AG – Zürich HB |  |
-| 711.2 Zürich Altstetten – Zürich Hardbrücke <br>– Zürich HB (Museumstrasse) |  |
-| 715 Zürich Altstetten – Vorbhf. <br>– Zürich HB |  |
-| 719 Zürich Altstetten (– Zürich Wiedikon) |  |
-| 720 (Zürich HB –) ZBT (– Thalwil) |  |
-| 721.1 Zürich HB – Kilchberg – Thalwil |  |
-| 721.2 Thalwil – Pfäffikon SZ |  |
-| 721.3 Pfäffikon SZ – Ziegelbrücke |  |
-| 733 Zürich Stadelhofen – Stettbach – Chriesbach (– Dübendorf) |  |
-| 734 (Stettbach –) Neugut – Dietlikon |  |
-| 735.1 Zürich HB (Museumstrasse) – Meilen |  |
-| 740 Wallisellen – Uster – Rapperswil |  |
-| 750 Zürich Hardbrücke – Zürich Flughafen <br>– Hürlistein |  |
-| 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur |  |
-| 752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML) |  |
-| 755.2 Würenlos – Zürich Oerlikon |  |
-| 755.3 Zürich Oerlikon – Opfikon Süd – <br>Kloten – Dorfnest |  |
-| 755.4 Zürich Seebach – Opfikon Süd |  |
-| 757.1 Effretikon – Wetzikon |  |
-| 760.1 Zürich Oerlikon – Oberglatt |  |
-| 760.3 Bülach – Eglisau – Schaffhausen |  |
-| 762 Winterthur – Neuhausen |  |
-| 850.1 Winterthur – Wil – Gossau SG |  |
-| 850.2 Gossau SG – St. Gallen St. Fiden |  |
-| 870.2 Herisau – Lichtensteig |  |
-| 870.3 Herisau – St. Gallen |  |
-| 870.4 Romanshorn – St. Gallen St. Fiden |  |
-| 3. Catégorie de tronçon B; coefficient lié à la demande: 1 | 3. Catégorie de tronçon B; coefficient lié à la demande: 1 |
-| 026 (St-Louis –) frontière – Basel <br>St. Johann – Basel SBB | aucune |
-| 070 Basel Bad Bf. – frontière <br>(– Weil [Rhein]) |  |
-| 072 Basel Bad Bf. – frontière (– Lörrach) |  |
-| 075 Basel Bad Bf. – frontière (– Waldshut) |  |
-| 081 Buchs SG – frontière (– Schaan) |  |
-| 083 St. Margrethen – frontière <br>(– Lustenau) |  |
-| 100.2 Montreux – Martigny – Sion |  |
-| 100.3 Sion – Brig |  |
-| 131 Monthey – Les Paluds (– St-Maurice) |  |
-| 145 Brig – frontière (– Iselle di Trasquera) |  |
-| 151 (Bellegarde –) frontière – La Plaine – Châtelaine (– Genève) |  |
-| 152 La Praille – Furet (– Châtelaine) |  |
-| 153 (Genève –) Genève-Stade – Eaux-Vives – frontière (– Annemasse) |  |
-| 190 Denges/Lonay – Lausanne-Triage – Bussigny/Renens VD |  |
-| 200 Frontière – Vallorbe – Daillens |  |
-| 211 Orbe – Chavornay |  |
-| 220 (Neuchâtel –) Kerzers – Bern |  |
-| 226.2 Moutier – Delémont |  |
-| 229 Basel SBB GB St. Jakob – Ruchfeld |  |
-| 230 Delémont – Basel SBB |  |
-| 232 Lengnau – Grenchenberg – Moutier |  |
-| 280 (Gümmenen) – Laupen – Flamatt |  |
-| 297 Schwarzenburg – Bern Fischermätteli |  |
-| 299 (Löchligut bif. –) Löchligut Süd bif. – Wankdorf bif. <br>(– Ostermundigen) |  |
-| 301 Spiez – Kandersteg – Brig |  |
-| 310 Spiez bif. – Interlaken Ost |  |
-| 320 Zweisimmen – Spiez |  |
-| 409 Biel Mett bif. – Madretsch |  |
-| 410.2 Solothurn – Oensingen – Olten |  |
-| 412 Oensingen – Balsthal |  |
-| 430 Solothurn – Wanzwil (– NBS – Olten) |  |
-| 440 Solothurn – Burgdorf |  |
-| 441 Burgdorf – Obermatt (– Langnau i. E.) |  |
-| 442 Hasle-Rüegsau – Konolfingen – Thun bif. |  |
-| 444.1 Ramsei – Sumiswald-Grünen |  |
-| 451.1 (Bern –) Löchligut bif. – Burgdorf |  |
-| 451.2 Burgdorf – Langenthal |  |
-| 451.3 Langenthal – Aarburg-Oftringen |  |
-| 459 Äspli – Mattstetten bif. <br>(– Hindelbank) |  |
-| 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen) |  |
-| 501 (Muttenz –) Pratteln (– Liestal) |  |
-| 508.3 Basel Kleinhüningen Hafen – Basel Bad Bf. |  |
-| 509 (Basel SBB RB) – Birsfelden Hafen – Basel Auhafen |  |
-| 512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken) |  |
-| 550 Rupperswil – Brugg AG |  |
-| 601.1 Immensee – Arth-Goldau – Erstfeld |  |
-| 601.2 Erstfeld – Göschenen – Biasca |  |
-| 601.4 Giubiasco – Lugano |  |
-| 630.1 Giubiasco – Cadenazzo Ovest |  |
-| 630.2 Cadenazzo Ovest – Locarno |  |
-| 633 Lugano-Vedeggio – Taverne-Torricella |  |
-| 637 Mendrisio – Stabio – frontière <br>(– Varese) |  |
-| 638 Balerna bif. – Chiasso SM |  |
-| 653 (Lenzburg –) Hendschiken – Rotkreuz – Immensee |  |
-| 654 Brugg AG – Hendschiken (– Wohlen) |  |
-| 665 Zug – Arth-Goldau |  |
-| 670.1 Arth-Goldau – Biberbrugg |  |
-| 699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig) |  |
-| 704.1 Würenlos – Killwangen-Spreitenbach |  |
-| 705 Bülach – Winterthur |  |
-| 700 Pratteln – Stein-Säckingen – Brugg AG |  |
-| 711.1 (Zug Chollermüli –) Zürich Altstetten |  |
-| 712 Zürich HB – Sihlbrugg |  |
-| 713 (Uetliberg –) Ringlikon – Zürich Giesshübel |  |
-| 717 Zürich Giesshübel – Zürich Wiedikon |  |
-| 735.2 Meilen – Rapperswil |  |
-| 736.1 Rapperswil – Uznach |  |
-| 755.1 Wettingen – Würenlos |  |
-| 757.2 Wetzikon – Hinwil – Bäretswil |  |
-| 760.2 Oberglatt – Bülach |  |
-| 770 (Waldshut –) frontière – Trasadingen – Schaffhausen – Thayngen – frontière <br>(– Singen) |  |
-| 820.2 Kreuzlingen – Romanshorn |  |
-| 820.3 Romanshorn – Rorschach |  |
-| 830.2 Kreuzlingen – frontière (– Konstanz) |  |
-| 831 (Konstanz –) frontière – Kreuzlingen Hafen |  |
-| 840 Winterthur – Weinfelden – Romanshorn |  |
-| 849 (Weinfelden –) Romanshorn Süd – Romanshorn West (– Rorschach) |  |
-| 850.3 St. Gallen St. Fiden – Rorschach |  |
-| 852 Gossau SG – Sulgen |  |
-| 870.1 Lichtensteig – Wattwil – Nesslau – Neu St. Johann |  |
-| 871 Uznach – Wattwil |  |
-| 880 Rorschach – St. Margrethen – Sargans |  |
-| 900 Ziegelbrücke – Sargans |  |
-| 905 Sargans – Chur |  |
+| 300 Wengi-Ey – LBT – St. German | [tab]aucune |
+| 302 Frutigen – Frutigen Nordportal | [tab] |
+| 600.2 (Altdorf –) Rynächt – GBT – Giustizia<br>(– Bellinzona) | [tab] |
+| 601 (Giubiasco –) CBT (– Lugano) | [tab] |
+| 634 Sant’Antonino – Vigana (Bretella) | [tab] |
+| 2. Catégorie de tronçon B; <br>coefficient lié à la demande: 2 | 2. Catégorie de tronçon B; <br>coefficient lié à la demande: 2 |
+| 100.1 Lausanne – Montreux | [tab]aucune |
+| 100.3 Sion – Brig | [tab] |
+| 150 Genève Aéroport – Lausanne | [tab] |
+| 205 (Lausanne –) L.-Sébeillon <br>(– Renens VD) | [tab] |
+| 210.1 Renens VD – Yverdon-les-Bains | [tab] |
+| 210.2 Yverdon-les-Bains – Neuchâtel | [tab] |
+| 210.3 Neuchâtel – Biel/Bienne | [tab] |
+| 250.1 Lausanne – Palézieux | [tab] |
+| 250.2 Palézieux – Fribourg/Freiburg – Flamatt | [tab] |
+| 250.3 Flamatt – Bern | [tab] |
+| 260 Biel/Bienne – Zollikofen | [tab] |
+| 290 (Bern –) Bern Wyler – Thun | [tab] |
+| 298 (Bern –) Holligen – Belp | [tab] |
+| 310 Thun – Spiez | [tab] |
+| 410.1 Biel/Bienne – Solothurn | [tab] |
+| 450.1 Bern – Löchligut bif. – NBS <br>(– Olten) | [tab] |
+| 450.2 Rothrist – Olten | [tab] |
+| 460.1 Gümligen Süd – Konolfingen | [tab] |
+| 460.2 Konolfingen – Langnau i. E. | [tab] |
+| 500.1 Basel SBB – Liestal – Olten | [tab] |
+| 500.2 Olten Nord – Olten RB – Olten | [tab] |
+| 501 (Muttenz –) Pratteln (– Liestal) | [tab] |
+| 504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz | [tab] |
+| 508.1 Gellert Nord – Basel SBB RB Nordkopf | [tab] |
+| 510 Olten – Sursee – Luzern | [tab] |
+| 520 (Basel SBB –) Basel Bad. Bf. | [tab] |
+| 601.3 Biasca – Bellinzona – Giubiasco | [tab] |
+| 601.5 Lugano – Chiasso | [tab] |
+| 650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach | [tab] |
+| 660 (Luzern–) Fluhmühle – Zug – Thalwil | [tab] |
+| 670.2 Samstagern – Pfäffikon SZ | [tab] |
+| 670.3 Pfäffikon SZ – Rapperswil | [tab] |
+| 672 Wädenswil – Samstagern – Biberbrugg – Einsiedeln | [tab] |
+| 703 Zürich Altstetten – Herdern – Zürich HB | [tab] |
+| 704.2 Zürich Altstetten – Hard <br>(– Zürich Oerlikon) | [tab] |
+| 710 Brugg AG – Zürich HB | [tab] |
+| 711.2 Zürich Altstetten – Zürich Hardbrücke <br>– Zürich HB (Museumstrasse) | [tab] |
+| 715 Zürich Altstetten – Vorbhf. <br>– Zürich HB | [tab] |
+| 719 Zürich Altstetten (– Zürich Wiedikon) | [tab] |
+| 720 (Zürich HB –) ZBT (– Thalwil) | [tab] |
+| 721.1 Zürich HB – Kilchberg – Thalwil | [tab] |
+| 721.2 Thalwil – Pfäffikon SZ | [tab] |
+| 721.3 Pfäffikon SZ – Ziegelbrücke | [tab] |
+| 733 Zürich Stadelhofen – Stettbach – Chriesbach (– Dübendorf) | [tab] |
+| 734 (Stettbach –) Neugut – Dietlikon | [tab] |
+| 735.1 Zürich HB (Museumstrasse) – Meilen | [tab] |
+| 740 Wallisellen – Uster – Rapperswil | [tab] |
+| 750 Zürich Hardbrücke – Zürich Flughafen <br>– Hürlistein | [tab] |
+| 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur | [tab] |
+| 752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML) | [tab] |
+| 755.2 Würenlos – Zürich Oerlikon | [tab] |
+| 755.3 Zürich Oerlikon – Opfikon Süd – <br>Kloten – Dorfnest | [tab] |
+| 755.4 Zürich Seebach – Opfikon Süd | [tab] |
+| 757.1 Effretikon – Wetzikon | [tab] |
+| 760.1 Zürich Oerlikon – Oberglatt | [tab] |
+| 760.3 Bülach – Eglisau – Schaffhausen | [tab] |
+| 762 Winterthur – Neuhausen | [tab] |
+| 850.1 Winterthur – Wil – Gossau SG | [tab] |
+| 850.2 Gossau SG – St. Gallen St. Fiden | [tab] |
+| 870.2 Herisau – Lichtensteig | [tab] |
+| 870.3 Herisau – St. Gallen | [tab] |
+| 870.4 Romanshorn – St. Gallen St. Fiden | [tab] |
+| 3. Catégorie de tronçon B; <br>coefficient lié à la demande: 1 | 3. Catégorie de tronçon B; <br>coefficient lié à la demande: 1 |
+| 026 (St-Louis –) frontière – Basel <br>St. Johann – Basel SBB | [tab]aucune |
+| 070 Basel Bad. Bf. – frontière <br>(– Weil [Rhein]) | [tab] |
+| 072 Basel Bad. Bf. – frontière (– Lörrach) | [tab] |
+| 075 Basel Bad. Bf. – frontière (– Waldshut) | [tab] |
+| 081 Buchs SG – frontière (– Schaan) | [tab] |
+| 083 St. Margrethen – frontière <br>(– Lustenau) | [tab] |
+| 100.2 Montreux – Martigny – Sion | [tab] |
+| 100.3 Sion – Brig | [tab] |
+| 131 Monthey – Les Paluds (– St-Maurice) | [tab] |
+| 145 Brig – frontière (– Iselle di Trasquera) | [tab] |
+| 151 (Bellegarde –) frontière – La Plaine – Châtelaine (– Genève) | [tab] |
+| 152 La Praille – Furet (– Châtelaine) | [tab] |
+| 153 (Genève –) Genève-Stade – Eaux-Vives – frontière (– Annemasse) | [tab] |
+| 190 Denges/Lonay – Lausanne-Triage – Bussigny/Renens VD | [tab] |
+| 200 Frontière – Vallorbe – Daillens | [tab] |
+| 211 Orbe – Chavornay | [tab] |
+| 220 (Neuchâtel –) Kerzers – Bern | [tab] |
+| 226.2 Moutier – Delémont | [tab] |
+| 229 Basel SBB GB St. Jakob – Ruchfeld | [tab] |
+| 230 Delémont – Basel SBB | [tab] |
+| 232 Lengnau – Grenchenberg – Moutier | [tab] |
+| 280 (Gümmenen) – Laupen – Flamatt | [tab] |
+| 297 Schwarzenburg – Bern Fischermätteli | [tab] |
+| 299 (Löchligut bif. –) Löchligut Süd bif. – Wankdorf bif. <br>(– Ostermundigen) | [tab] |
+| 301 Spiez – Kandersteg – Brig | [tab] |
+| 310 Spiez – Interlaken Ost | [tab] |
+| 320 Zweisimmen – Spiez | [tab] |
+| 409 Biel Mett bif. – Madretsch | [tab] |
+| 410.2 Solothurn – Oensingen – Olten | [tab] |
+| 412 Oensingen – Balsthal | [tab] |
+| 430 Solothurn – Wanzwil (– NBS – Olten) | [tab] |
+| 440 Solothurn – Burgdorf | [tab] |
+| 441 Burgdorf – Obermatt (– Langnau i. E.) | [tab] |
+| 442 Hasle-Rüegsau – Konolfingen – Thun bif. | [tab] |
+| 444.1 Ramsei – Sumiswald-Grünen | [tab] |
+| 451.1 (Bern –) Löchligut bif. – Burgdorf | [tab] |
+| 451.2 Burgdorf – Langenthal | [tab] |
+| 451.3 Langenthal – Aarburg-Oftringen | [tab] |
+| 459 Äspli – Mattstetten bif. <br>(– Hindelbank) | [tab] |
+| 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen) | [tab] |
+| 501 (Muttenz –) Pratteln (– Liestal) | [tab] |
+| 508.3 Basel Kleinhüningen Hafen – Basel Bad. Bf. | [tab] |
+| 509 (Basel SBB RB) – Birsfelden Hafen – Basel Auhafen | [tab] |
+| 512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken) | [tab] |
+| 550 Rupperswil – Brugg AG | [tab] |
+| 601.1 Immensee – Arth-Goldau – Erstfeld | [tab] |
+| 601.2 Erstfeld – Göschenen – Biasca | [tab] |
+| 601.4 Giubiasco – Lugano | [tab] |
+| 630.1 Giubiasco – Cadenazzo Ovest | [tab] |
+| 630.2 Cadenazzo Ovest – Locarno | [tab] |
+| 633 Lugano-Vedeggio – Taverne-Torricella | [tab] |
+| 637 Mendrisio – Stabio – frontière <br>(– Varese) | [tab] |
+| 638 Balerna bif. – Chiasso SM | [tab] |
+| 653 (Lenzburg –) Hendschiken – Rotkreuz – Immensee | [tab] |
+| 654 Brugg AG – Hendschiken (– Wohlen) | [tab] |
+| 665 Zug – Arth-Goldau | [tab] |
+| 670.1 Arth-Goldau – Biberbrugg | [tab] |
+| 699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig) | [tab] |
+| 704.1 Würenlos – Killwangen-Spreitenbach | [tab] |
+| 705 Bülach – Winterthur | [tab] |
+| 700 Pratteln – Stein-Säckingen – Brugg AG | [tab] |
+| 711.1 (Zug Chollermüli –) Zürich Altstetten | [tab] |
+| 712 Zürich HB – Sihlbrugg | [tab] |
+| 713 (Uetliberg –) Ringlikon – Zürich Giesshübel | [tab] |
+| 717 Zürich Giesshübel – Zürich Wiedikon | [tab] |
+| 735.2 Meilen – Rapperswil | [tab] |
+| 736.1 Rapperswil – Uznach | [tab] |
+| 755.1 Wettingen – Würenlos | [tab] |
+| 757.2 Wetzikon – Hinwil – Bäretswil | [tab] |
+| 760.2 Oberglatt – Bülach | [tab] |
+| 770 (Waldshut –) frontière – Trasadingen – Schaffhausen – Thayngen – frontière <br>(– Singen) | [tab] |
+| 820.2 Kreuzlingen – Romanshorn | [tab] |
+| 820.3 Romanshorn – Rorschach | [tab] |
+| 830.2 Kreuzlingen – frontière (– Konstanz) | [tab] |
+| 831 (Konstanz –) frontière – Kreuzlingen Hafen | [tab] |
+| 840 Winterthur – Weinfelden – Romanshorn | [tab] |
+| 849 (Weinfelden –) Romanshorn Süd – Romanshorn West (– Rorschach) | [tab] |
+| 850.3 St. Gallen St. Fiden – Rorschach | [tab] |
+| 852 Gossau SG – Sulgen | [tab] |
+| 870.1 Lichtensteig – Wattwil – Nesslau – Neu St. Johann | [tab] |
+| 871 Uznach – Wattwil | [tab] |
+| 880 Rorschach – St. Margrethen – Sargans | [tab] |
+| 900 Ziegelbrücke – Sargans | [tab] |
+| 905 Sargans – Chur | [tab] |
 | 4. Catégorie de tronçon C | 4. Catégorie de tronçon C |
 | 102 Renens VD TL – Lausanne-Flon | 101 Lausanne-Flon – Echallens – Bercher |
 | 111 Puidoux-Chexbres – Vevey | 112.1 Vevey – Blonay |
@@ -435,7 +360,7 @@ Annexe 1
 | 251 Palézieux – Payerne – Murten/Morat – Lyss | 158 L’Isle-Mont-la-Ville – Apples |
 | 252 Yverdon-les-Bains – Payerne – Fribourg/Freiburg | 212 Ste-Croix – Yverdon-les-Bains |
 | 254 Romont – Bulle | 213 Boudry – Neuchâtel-Place Pury |
-| 255.1 Ins – Muntelier (– Murten/Morat) | 222 Les Ponts-de-Martel – La Chaux-de-Fonds |
+| 255.1 Ins – Muntelier (– Murten/Morat) | 222 Les Ponts-de-Martel – La Chaux‑de‑Fonds |
 | 255.2 Murten/Morat – Givisiez <br>(– Fribourg/Freiburg) | 224 Les Brenets – Le Locle |
 | 411 Moutier – Solothurn West | 236 La Chaux-de-Fonds – Le Noirmont – Saignelégier – Glovelier |
 | 415 Busswil – Büren an der Aare | 237 Le Noirmont – Tramelan – Tavannes |
@@ -447,7 +372,8 @@ Annexe 1
 | 503 Sissach – Läufelfingen – Olten Nord | 296 Worblaufen – Unterzollikofen |
 | 511 Triengen-Winikon – Sursee | 311 Interlaken Ost – Lauterbrunnen |
 | 514 Zofingen – Suhr – Lenzburg | 312 Zweilütschinen – Grindelwald |
-| 602 Arth-Goldau – Rigi Kulm603 Vitznau – Rigi Kulm | 313 Grütschalp – Mürren |
+| 602 Arth-Goldau – Rigi Kulm | 313 Grütschalp – Mürren |
+| [tab]603 | [tab] |
 | 604 Rigi Staffel – Arth-Goldau | 315 Lauterbrunnen – Wengen |
 | 631 Cadenazzo Ovest – frontière (– Luino) | 413 Solothurn – Niederbipp – Oensingen |
 | 645 (Lenzburg –) Gruemet – Wettingen | 414 Niederbipp – Langenthal – St. Urban Ziegelei |
@@ -467,36 +393,36 @@ Annexe 1
 | 857 Rorschach – Heiden | 632 Grono – Cama |
 | 872 Wil – Lichtensteig (– Wattwil) | 635 Lugano – Ponte Tresa |
 | 940 Ems Werk – Chur | 643 Aarau – Schöftland |
-|  | 644 Aarau – Menziken |
-|  | 655 Wohlen – Bremgarten – Dietikon |
-|  | 731 Zürich Rehalp – Esslingen |
-|  | 835 Frauenfeld – Wil |
-|  | 854 Gossau SG – Appenzell – Wasserauen |
-|  | 855 St. Gallen – Gais – Appenzell |
-|  | 856 Gais – Altstätten |
-|  | 858 Rheineck – Walzenhausen |
-|  | 859 St. Gallen – Trogen |
-|  | 908 Chur – Landquart |
-|  | 910 Landquart – Davos Platz |
-|  | 915 Filisur – Davos Platz |
-|  | 920 Disentis/Mustér (– Reichenau-Tamins) |
-|  | 930 Chur – Arosa |
-|  | 940 Chur – Reichenau-Tamins – St. Moritz |
-|  | 950 St. Moritz – Campocologno – Tirano |
-|  | 955 Klosters – Sagliains |
-|  | 959 Sagliains bif. Sasslatschtunnel – Sasslatsch bif. |
-|  | 960.1 Samedan – Pontresina |
-|  | 960.2 Bever – Scuol-Tarasp |
+| [tab] | 644 Aarau – Menziken |
+| [tab] | 655 Wohlen – Bremgarten – Dietikon |
+| [tab] | 731 Zürich Rehalp – Esslingen |
+| [tab] | 835 Frauenfeld – Wil |
+| [tab] | 854 Gossau SG – Appenzell – Wasserauen |
+| [tab] | 855 St. Gallen – Gais – Appenzell |
+| [tab] | 856 Gais – Altstätten |
+| [tab] | 858 Rheineck – Walzenhausen |
+| [tab] | 859 St. Gallen – Trogen |
+| [tab] | 908 Chur – Landquart |
+| [tab] | 910 Landquart – Davos Platz |
+| [tab] | 915 Filisur – Davos Platz |
+| [tab] | 920 Disentis/Mustér (– Reichenau-Tamins) |
+| [tab] | 930 Chur – Arosa |
+| [tab] | 940 Chur – Reichenau-Tamins – St. Moritz |
+| [tab] | 950 St. Moritz – Campocologno – Tirano |
+| [tab] | 955 Klosters – Sagliains |
+| [tab] | 959 Sagliains bif. Sasslatschtunnel – Sasslatsch bif. |
+| [tab] | 960.1 Samedan – Pontresina |
+| [tab] | 960.2 Bever – Scuol-Tarasp |
 | 5. Catégorie de tronçon D | 5. Catégorie de tronçon D |
 | [tab]aucune | 143 Riffelalp – Hotel Riffelalp |
-|  | 159.1 Réseau de tramways Genève (TPG) |
-|  | 294.1 Réseau de tramways Bern (SVB) |
-|  | 505.1 Basel Bhf. SBB – Münchensteinerstr. |
-|  | 507.1 Réseau de tramways Basel (BVB) |
-|  | 507.2 Basel Schänzli – Pratteln (BLT) |
-|  | 759.1 Réseau de tramways Zürich (VBZ) |
-|  | 759.2 Verkehrsbetriebe Glattal |
-|  | 759.2 Limmattalbahn |
+| [tab] | 159.1 Réseau de tramways Genève (TPG) |
+| [tab] | 294.1 Réseau de tramways Bern (SVB) |
+| [tab] | 505.1 Basel Bhf. SBB – Münchensteinerstr. |
+| [tab] | 507.1 Réseau de tramways Basel (BVB) |
+| [tab] | 507.2 Basel Schänzli – Pratteln (BLT) |
+| [tab] | 759.1 Réseau de tramways Zürich (VBZ) |
+| [tab] | 759.2 Verkehrsbetriebe Glattal |
+| [tab] | 759.2 Limmattalbahn |
 
 Annexe 1a
 
@@ -504,7 +430,7 @@ Annexe 1a
 
 # Prix de base lié à l’usure: formule
 
-Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante[^33]:
+Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante[^41]:
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -517,7 +443,7 @@ Les variables sont:
 - k<sub>2</sub> facteur de calibrage destiné au calcul des coûts de maintenance issus des dégâts Qf1.2 sur l’ensemble du réseau, pondérés à 64 %: meulage des rails (dans les alignements et dans les courbes de rayon > 1200 m);
 - α coefficient d’exploitation de la performance installée; peut varier en fonction du type d’utilisation;
 - k<sub>3</sub> facteur de calibrage destiné au calcul des coûts de maintenance issus des dégâts sur l’ensemble du réseau liés à la traction, pondérés à 36 %: meulage des rails (dans les alignements et dans les courbes de rayon > 1200 m);
-- T<sub>PV</sub> valeur caractéristique de la traction: densité de puissance calculée analytiquement (puissance propulsive/force d’appui des roues);
+- T<sub>pv</sub> valeur caractéristique de la traction: densité de puissance calculée analytiquement (puissance propulsive/force d’appui des roues);
 - k<sub>4</sub> facteur de calibrage destiné au calcul des coûts de maintenance résultant des dégâts relatifs à Wbf: meulage des rails et remplacement de rails dans les courbes de rayon ≤ 1200 m;
 - F<sub>RWb</sub> valeur de dévers en fonction du rayon par rapport au facteur de calibrage k4;
 - W<sub>bf</sub> dégât dû à l’énergie de frottement spécifique, déterminé par simulation, de chaque essieu avant d’un châssis en fonction du rayon;
@@ -554,13 +480,13 @@ Annexe 1c
 
 (art. 1, al. 4, let. b)
 
-# Prix de base lié à l’usure: prix des types de véhicule par catégorie de vitesse et de rayon conformément à l’annexe 1b[^34]
+# Prix de base lié à l’usure: prix des types de véhicule par catégorie de vitesse et de rayon conformément à l’annexe 1b[^42]
 
 Annexe 1d
 
 (art. 1, al. 4, let. c)
 
-# Prix de base lié à l’usure: véhicules historiques[^35]
+# Prix de base lié à l’usure: véhicules historiques[^43]
 
 Annexe 2
 
@@ -725,6 +651,28 @@ Annexe 2
 
 Annexe 3
 
+(art. 1, al. 5)
+
+# Tronçons sur lesquels les prix visés à l’art. 1, al. 5, sont directement applicables
+
+- 1. Basel Bad. Bf. – frontière (– Weil am Rhein)
+- 2. Basel Bad. Bf. – frontière (– Basel Bad. Rbf.)
+- 3. Basel Bad. Bf. – frontière d’infrastructure BEV/SBB – Basel SBB PB/RB
+- 4. Basel RB-tête de gare Nord – Basel St. Jakob – Basel GB – Basel SBB
+- 5. Basel Bad. Bf. – frontière (– Grenzach)
+- 6. Basel Bad. Bf. – frontière (– Lörrach)
+- 7. (Kreuzlingen –) frontière d’infrastructure SBB/BEV – frontière (– Konstanz)
+- 8. (Kreuzlingen Hafen –) frontière d’infrastructure SBB/BEV – frontière (– Konstanz)
+- 9. Schaffhausen – frontière (– Gottmadingen)
+- 10. Schaffhausen – frontière (– Erzingen [Baden])
+- 11. St. Margrethen – frontière (Autriche)
+- 12. Buchs SG – frontière (Principauté de Liechtenstein)
+- 13. Basel SBB – Basel St. Johann – frontière (France)
+- 14. Vallorbe – frontière (France)
+- 15. Genève-La Praille – La Plaine – frontière (France)
+- 16. Genève-Cornavin – La Plaine – frontière (France)
+- 17. Chiasso Smistamento – frontière (Italie)
+
 Annexe 4
 
 (art. 6, al. 3)
@@ -744,19 +692,18 @@ Annexe 5
 
 # Taux forfaitaires pour la consommation de courant
 
-| Catégorie de trains | Taux (kWh par tbkm) |  |
-|---|---|---|
-|  | Véhicules avec freins électriques à récupération | Véhicules sans freins électriques à récupération |
-| 1. Intercity/Eurocity | 0,0235 | 0,0271 |
-| 2. Train direct/Interregio | 0,0235 | 0,0271 |
-| 3. Train régional | 0,0370 | 0,0537 |
-| 4. RER | 0,0370 | 0,0537 |
-| 5. Regioexpress | 0,0310 | 0,0356 |
-| 6. Train marchandises grandes lignes | 0,0180 | 0,0207 |
-| 7. Course de véhicule moteur historique | 0,0303 | 0,0348 |
-| 8. Train de tracteurs | 0,0347 | 0,0399 |
-| 9. Train de locomotives | 0,0410 | 0,0471 |
-| 10. Train vide du transport de voyageurs | 0,0295 | 0,0339 |
+| Catégorie de trains | Taux (kWh par tbkm) |
+|---|---|
+| 1. Intercity/Eurocity | 0,0198 |
+| 2. Train direct/Interregio | 0,0195 |
+| 3. Train régional | 0,0332 |
+| 4. RER | 0,0332 |
+| 5. Regioexpress | 0,0274 |
+| 6. Train marchandises grandes lignes | 0,0159 |
+| 7. Course de véhicule moteur historique | 0,0303 |
+| 8. Train de tracteurs | 0,0224 |
+| 9. Train de locomotives | 0,0340 |
+| 10. Train vide du transport de voyageurs | 0,0248 |
 
 [^1]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3469).
 [^2]: RS 742.122
@@ -766,30 +713,38 @@ Annexe 5
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 14 nov. 2019, en vigueur depuis le 1er janv. 2021 (RO 2019 4229).
 [^7]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 14 nov. 2019, en vigueur depuis le 1er janv. 2021 (RO 2019 4229).
 [^8]: Introduit par le ch. I de l’O de l’OFT du 14 nov. 2019, en vigueur depuis le 1er janv. 2021 (RO 2019 4229).
-[^9]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 10 juin 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 317).
-[^10]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^11]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3469).
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 15 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 829).
-[^13]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^14]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^15]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^16]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 615).
-[^17]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^18]: Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 615).
-[^19]: Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 615).
-[^20]: Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 615).
+[^9]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^10]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 10 juin 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 317).
+[^11]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^12]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
+[^13]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3469).
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 15 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 829).
+[^15]: RS 742.141.1
+[^16]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^17]: Abrogé par le ch. I de l’O de l’OFT du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 47).
+[^18]: Abrogé par le ch. I de l’O de l’OFT du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 47).
+[^19]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
+[^20]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 615).
 [^21]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^22]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
-[^23]: Anciennement art. 8.
-[^24]: [RO 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
-[^25]: Anciennement art. 8a. Introduit par le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3469).
-[^26]: RS 745.1
-[^27]: Introduit par le ch. I de l’O de l’OFT du 14 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4229).
-[^28]: Introduit par le ch. I de l’O de l’OFT du 15 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 829).
-[^29]: RS 745.1
-[^30]: Introduit par le ch. I de l’O de l’OFT du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 718).
-[^31]: Introduit par le ch. I de l’O de l’OFT du 21 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 700).
-[^32]: Anciennement art. 9.
-[^33]: Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
-[^34]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
-[^35]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
+[^22]: Introduits par le ch. I de l’O de l’OFT du 7 fév. 2017 (RO 2017 615). Abrogés par le ch. I de l’O de l’OFT du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 47).
+[^23]: Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017 (RO 2017 615). Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^24]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
+[^25]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^26]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^27]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^28]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^29]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^30]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^31]: Nouvelle teneur selon le ch. I de l’O de l’OFT du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 47).
+[^32]: Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 29).
+[^33]: Anciennement art. 8. Abrogé par le ch. I de l’O de l’OFT du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 47).
+[^34]: Anciennement art. 8a. Introduit par le ch. I de l’O de l’OFT du 21 sept. 2016 (RO 2016 3469). Abrogé par le ch. I de l’O de l’OFT du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 47).
+[^35]: Introduit par le ch. I de l’O de l’OFT du 14 nov. 2019 (RO 2019 4229). Abrogé par le ch. I de l’O de l’OFT du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 47).
+[^36]: Introduit par le ch. I de l’O de l’OFT du 15 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 829).
+[^37]: RS 745.1
+[^38]: Introduit par le ch. I de l’O de l’OFT du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 718).
+[^39]: Introduit par le ch. I de l’O de l’OFT du 21 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 700).
+[^40]: Anciennement art. 9.
+[^41]: Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
+[^42]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
+[^43]: Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
