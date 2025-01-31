@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/242646/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 215.341.2
 
 Kantonale Geoinformationsverordnung * (KGeoIV)
-vom 11.11.2015 (Stand 01.04.2022)
+vom 11.11.2015 (Stand 01.02.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 10 Absatz 2, Artikel 11 Absatz 4, Artikel 12 Absatz 1, Artikel
@@ -24,14 +24,12 @@ auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung enthält die Ausführungsbestimmungen zum Kantonalen
 Geoinformationsgesetz vom 8. Juni 2015 (KGeoIG), soweit nicht besondere
 Verordnungen bestehen.
-Art. 2
-Kantonaler Geobasisdatenkatalog und Katalog weiterer Geodaten
+Art. 2 Kantonaler Geobasisdatenkatalog und Katalog weiterer Geodaten
 1
 1 Anhang 1 enthält den Katalog der Geobasisdaten des Bundesrechts, die in
 der Zuständigkeit des Kantons oder der Gemeinden liegen.
@@ -58,8 +56,7 @@ BSG 215.341
 
 2
 
-Art. 3
-Harmonisierung
+Art. 3 Harmonisierung
 1
 Das Amt für Geoinformation bezeichnet unter Mitwirkung der zuständigen
 Stellen nach Artikel 6 KGeoIG und kantonalen Fachstellen nach Artikel 7
@@ -81,8 +78,7 @@ den Austausch und die Nutzung von Geodaten.
 2
 Betreffen Normen oder andere Vorgaben des Kantons auch die Gemeinden,
 werden diese in geeigneter Weise bei der Vorbereitung einbezogen.
-Art. 4
-Datenlieferungspflicht
+Art. 4 Datenlieferungspflicht
 1
 Die zuständigen Stellen nach Artikel 6 KGeoIG liefern die Geodaten sowie
 deren Aktualisierungen in der vorgegebenen Qualität an das Amt für Geoinformation.
@@ -91,8 +87,7 @@ deren Aktualisierungen in der vorgegebenen Qualität an das Amt für Geoinformat
 Die kantonalen Fachstellen nach Artikel 7 KGeoIG stellen sicher, dass die
 Geobasisdaten, die in der Zuständigkeit der Gemeinden liegen, sowie die Aktualisierungen der Geobasisdaten in der vorgegebenen Qualität an das Amt für
 Geoinformation geliefert werden.
-Art. 5
-Geodätische Bezugssysteme und Bezugsrahmen
+Art. 5 Geodätische Bezugssysteme und Bezugsrahmen
 1
 Der Lage- und der Höhenbezug der Geodaten nach Anhang 2 und 3 richten
 sich nach den geodätischen Beschreibungen und Fristen des Bundesrechts.
@@ -109,8 +104,7 @@ verwenden, muss die zuständige Stelle nach Artikel 6 KGeoIG die Transformation 
 
 215.341.2
 
-Art. 6
-Geodatenmodelle
+Art. 6 Geodatenmodelle
 1
 Den Geodaten nach Anhang 2 und 3 ist mindestens ein Geodatenmodell zugeordnet.
 2
@@ -130,8 +124,7 @@ die fachlichen Anforderungen und den Stand der Technik bestimmt.
 5
 
 Die Gemeinden können für Geobasisdaten in Anhang 1 und 2, die in ihrer Zuständigkeit liegen, das Geodatenmodell des Kantons erweitern. Die Erweiterungen bedürfen der Genehmigung durch die kantonale Fachstelle.
-Art. 7
-Darstellungsmodelle
+Art. 7 Darstellungsmodelle
 1
 Die jeweils zuständige Stelle nach Artikel 6 KGeoIG bzw. die kantonale Fachstelle nach Artikel 7 KGeoIG kann für Geodaten nach Anhang 2 und 3 ein oder
 mehrere Darstellungsmodelle vorgeben. Sie beschreibt diese und legt insbesondere den Detaillierungsgrad, die Signaturen und die Legenden fest.
@@ -145,8 +138,7 @@ Darstellungsmodell des Bundes erweitern, sofern sie bereits das Geodatenmodell e
 Die Gemeinden können für Geobasisdaten in Anhang 1 und 2, die in ihrer Zuständigkeit liegen, das Darstellungsmodell des Kantons erweitern, sofern sie
 bereits das Geodatenmodell erweitert haben. Die Erweiterungen bedürfen der
 Genehmigung durch die kantonale Fachstelle.
-Art. 8
-Geometadaten
+Art. 8 Geometadaten
 1
 Die Geodaten nach Anhang 2 und 3 werden durch Geometadaten beschrieben.
 2
@@ -168,8 +160,7 @@ Die weiteren Geodaten in Anhang 3 werden von der dort bezeichneten Stelle
 beschrieben.
 
 2 Verfügbarkeit
-Art. 9
-Nachführungskonzept
+Art. 9 Nachführungskonzept
 1
 Die zuständige Stelle nach Artikel 6 KGeoIG erstellt ein Nachführungskonzept
 für die Geodaten nach Anhang 1 bis 3, sofern die Spezialgesetzgebung keine
@@ -191,15 +182,13 @@ die Bedürfnisse der Nutzerinnen und Nutzer,
 den Stand der Technik,
 die Kosten der Nachführung.
 
-Art. 10
-Meldewesen
+Art. 10 Meldewesen
 1
 Die zuständige Stelle nach Artikel 6 KGeoIG erlässt Vorgaben zum Meldewesen.
 2
 
 Liegt die Zuständigkeit bei den Gemeinden, so erlässt die kantonale Fachstelle nach Artikel 7 KGeoIG die Vorgaben unter Beizug der zuständigen Stellen.
-Art. 11
-Historisierung
+Art. 11 Historisierung
 1
 Geobasisdaten des kantonalen Rechts, die eigentümer- oder behördenverbindliche Beschlüsse abbilden, werden so historisiert, dass jeder Rechtszustand mit hinreichender Sicherheit und vertretbarem Aufwand innert nützlicher
 Frist rekonstruiert werden kann.
@@ -220,8 +209,7 @@ Historisierung durch die kantonale Fachstelle nach Artikel 7 KGeoIG unter Beizug
 
 Die Historisierungsmethode wird dokumentiert.
 
-Art. 12
-Verfügbarkeit
+Art. 12 Verfügbarkeit
 1
 Die Geodaten nach Anhang 2 und 3 sind so aufzubewahren, dass sie in Bestand und Qualität erhalten bleiben.
 2
@@ -236,8 +224,7 @@ Amt für Geoinformation die Geodaten auf.
 Bei Geobasisdaten nach Anhang 1 und 2, die in der Zuständigkeit der
 Gemeinden liegen, kann die Aufbewahrung durch die kantonale Fachstelle
 nach Artikel 7 KGeoIG unter Beizug der Gemeinden sichergestellt werden.
-Art. 13
-Archivierung
+Art. 13 Archivierung
 1
 Archiviert werden die vom Staatsarchiv als archivwürdig bewerteten Geodaten sowie die wesentlichen Begleitdaten. Zu diesen gehören insbesondere
 a
@@ -275,14 +262,12 @@ Nutzung.
 
 4
 
-Im Übrigen richtet sich die Archivierung nach dem Gesetz vom 31. März 2009
-über die Archivierung (ArchG)2).
+Im Übrigen richtet sich die Archivierung nach der Archivierungsgesetzgebung. *
 
 3 Zugang und Nutzung
-Art. 14
-Zugangsberechtigung
+Art. 14 Zugangsberechtigung
 1
-Zugang und Nutzung der Geobasisdaten nach Anhang 1 richten sich nach Artikel 21 ff. der Verordnung des Bundesrates vom 21. Mai 2008 über Geoinformation (GeoIV)3).
+Zugang und Nutzung der Geobasisdaten nach Anhang 1 richten sich nach Artikel 21 ff. der Verordnung des Bundesrates vom 21. Mai 2008 über Geoinformation (GeoIV)2).
 2
 
 Für die Geodaten nach Anhang 2 und 3 gelten folgende Zugangsberechtigungsstufen:
@@ -297,18 +282,16 @@ nicht öffentlich zugängliche Geodaten: Zugangsberechtigungsstufe C.
 3
 Zugang und Nutzung von Geodaten durch Behörden richten sich nach
 Abschnitt 5.
-Art. 15
-Zugangsberechtigungsstufe A
+Art. 15 Zugangsberechtigungsstufe A
 1
 Geodaten der Zugangsberechtigungsstufe A sind öffentlich zugänglich.
 2
 
 Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn überwiegende öffentliche oder
 private Interessen nach Artikel 14 des kantonalen Datenschutzgesetzes vom
-19. Februar 1986 (KDSG)4) oder Artikel 29 des Gesetzes vom 2. November
-1993 über die Information der Bevölkerung (Informationsgesetz, IG)5) vorliegen.
-Art. 16
-Zugangsberechtigungsstufe B
+19. Februar 1986 (KDSG)3) oder Artikel 29 des Gesetzes vom 2. November
+1993 über die Information der Bevölkerung (Informationsgesetz, IG)4) vorliegen.
+Art. 16 Zugangsberechtigungsstufe B
 1
 Zu Geodaten der Zugangsberechtigungsstufe B wird im Einzelfall oder generell ganz oder für Teile des Datensatzes Zugang gewährt, wenn
 a
@@ -318,14 +301,12 @@ c
 2)
 3)
 4)
-5)
 
 er den Geheimhaltungsinteressen nicht widerspricht oder
 die Geheimhaltungsinteressen durch rechtliche, organisatorische oder
 technische Massnahmen gewahrt werden können und
 keine überwiegenden privaten Interessen entgegenstehen.
 
-BSG 108.1
 SR 510.620
 BSG 152.04
 BSG 107.1
@@ -334,16 +315,13 @@ BSG 107.1
 
 215.341.2
 
-Art. 17
-Zugangsberechtigungsstufe C
+Art. 17 Zugangsberechtigungsstufe C
 1
 Zu Geodaten der Zugangsberechtigungsstufe C wird kein Zugang gewährt.
-Art. 18
-Zugang zu Geometadaten
+Art. 18 Zugang zu Geometadaten
 1
 Geometadaten sind grundsätzlich frei zugänglich. Der Zugang kann eingeschränkt werden, wenn dies von der Spezialgesetzgebung vorgesehen ist.
-Art. 19
-Einwilligung zur Nutzung
+Art. 19 Einwilligung zur Nutzung
 1
 Die Einwilligung zur Nutzung der Geodaten in Anhang 2 und 3 wird erteilt,
 wenn
@@ -358,17 +336,14 @@ eine allfällige Gebühr durch Entscheid oder Vertrag festgelegt oder im
 Voraus bezogen wird.
 2
 Die Einwilligung zur Nutzung kann befristet werden, wenn der Verlust der Aktualität der Daten zu einer Gefährdung führen kann.
-Art. 20
-Verweigerung der Einwilligung
+Art. 20 Verweigerung der Einwilligung
 1
 Die Verweigerung der Einwilligung erfolgt durch Verfügung.
-Art. 21
-Nachträgliches Einwilligungsverfahren
+Art. 21 Nachträgliches Einwilligungsverfahren
 1
 Werden Geodaten widerrechtlich genutzt, so wird das Verfahren zur Erteilung
 der Einwilligung nachträglich von Amtes wegen durchgeführt.
-Art. 22
-Pflichten der Nutzerinnen und Nutzer
+Art. 22 Pflichten der Nutzerinnen und Nutzer
 1
 Die Nutzerinnen und Nutzer der Geodaten nach Anhang 1 bis 3
 a
@@ -383,8 +358,7 @@ wiedergeben.
 Werden Geodaten nach Anhang 1 bis 3 weitergegeben, gelten die Pflichten
 der Nutzerinnen und Nutzer auch für die empfangenden Dritten. Geodaten der
 Zugangsberechtigungsstufen B und C dürfen nicht weitergegeben werden.
-Art. 23
-Abgabestelle
+Art. 23 Abgabestelle
 1
 Das Amt für Geoinformation ist für die Abgabe der Geodaten zuständig.
 
@@ -396,8 +370,7 @@ Das Amt für Geoinformation ist für die Abgabe der Geodaten zuständig.
 
 Geodaten, die in der Zuständigkeit der Gemeinden liegen, können auch durch
 die Gemeinden abgegeben werden.
-Art. 24
-Gebühren
+Art. 24 Gebühren
 1
 Für die Abgabe von Geodaten nach Artikel 23 werden die Bereitstellungsund Versandkosten erhoben. Zusätzliche kundenspezifische Dienstleistungen
 werden nach Aufwand in Rechnung gestellt.
@@ -423,8 +396,7 @@ Die Gebühren nach Absatz 1 und 3 können ganz oder teilweise erlassen werden, w
 steuerbefreiten gemeinnützigen Organisationen verwendet werden.
 
 4 Geodienste
-Art. 25
-Zugang durch Geodienste
+Art. 25 Zugang durch Geodienste
 1
 Die Geodaten nach Anhang 1 bis 3 werden durch folgende Geodienste zugänglich und nutzbar gemacht:
 a
@@ -455,8 +427,7 @@ Prüfdienste.
 
 215.341.2
 
-Art. 26
-Aufbau und Betrieb
+Art. 26 Aufbau und Betrieb
 1
 Das Amt für Geoinformation baut die Geodienste nach Artikel 25 auf und betreibt sie.
 2
@@ -464,8 +435,7 @@ Das Amt für Geoinformation baut die Geodienste nach Artikel 25 auf und betreibt
 Die zuständigen Stellen nach Artikel 6 KGeoIG und die kantonalen Fachstellen nach Artikel 7 KGeoIG können in Absprache mit dem Amt für Geoinformation zusätzliche fachspezifische Geodienste aufbauen und betreiben.
 
 5 Datenaustausch unter Behörden
-Art. 27
-Zugang der kantonalen und kommunalen Behörden
+Art. 27 Zugang der kantonalen und kommunalen Behörden
 1
 Die Geodaten der Zugangsberechtigungsstufe A sind für alle kantonalen und
 kommunalen Behörden frei zugänglich.
@@ -477,8 +447,7 @@ und die Wahrung der Geheimhaltungsinteressen gewährleisten können.
 
 Zu Geodaten der Zugangsberechtigungsstufe C erhalten Mitarbeiterinnen und
 Mitarbeiter kantonaler und kommunaler Behörden Zugang, die diese zur Erfüllung ihres gesetzlichen Auftrags benötigen.
-Art. 28
-Austausch zwischen Kanton und Gemeinden
+Art. 28 Austausch zwischen Kanton und Gemeinden
 1
 Kanton und Gemeinden gewähren einander Zugang zu ihren Geodaten über
 Geodienste nach Artikel 25. Wo dies nicht möglich ist, wird der Zugang in einer
@@ -488,8 +457,7 @@ anderen Form übermittelt.
 
 Der Zugang zu und die Auslieferung von standardisierten Geodaten erfolgt
 kostenlos.
-Art. 29
-Austausch mit Bund und Kantonen
+Art. 29 Austausch mit Bund und Kantonen
 1
 Gewährt der Kanton dem Bund und den anderen Kantonen Zugang zu den
 Geobasisdaten in Anhang 1 und 2, so erfolgt dies wo möglich über Geodienste
@@ -498,8 +466,7 @@ nach Artikel 25.
 
 Für den Datenbezug werden keine Gebühren erhoben, sofern der Bezüger
 dem Kanton den gebührenfreien Zugang zu seinen Geobasisdaten einräumt.
-Art. 30
-Datenschutz und Geheimhaltung
+Art. 30 Datenschutz und Geheimhaltung
 1
 Die empfangende Stelle ist für die Einhaltung der Vorschriften über den Datenschutz und die Geheimhaltung verantwortlich.
 
@@ -512,8 +479,7 @@ Die empfangende Stelle ist für die Einhaltung der Vorschriften über den Datens
 Die abgebende Stelle weist die empfangende Stelle auf das Bestehen besonderer Vorschriften hin.
 
 6 Koordination
-Art. 31
-Kommission für Geoinformation
+Art. 31 Kommission für Geoinformation
 1
 Für die Koordination und Harmonisierung im Bereich der Geodaten nach Artikel 2 wird die Kommission für Geoinformation eingesetzt.
 2
@@ -524,8 +490,7 @@ Gemeinden drei Vertretungen in der Kommission für Geoinformation. *
 3
 
 Das Amt für Geoinformation übernimmt die Leitung der Kommission für Geoinformation und führt das Sekretariat.
-Art. 32
-Aufgaben
+Art. 32 Aufgaben
 1
 Die Kommission für Geoinformation wirkt bei der Umsetzung des KGeoIG mit,
 indem sie insbesondere
@@ -553,8 +518,7 @@ Bei geteilten Zuständigkeiten nach Artikel 6 Absatz 2 KGeoIG wird die Aufteilun
 215.341.2
 
 8 Übergangs- und Schlussbestimmungen
-Art. 34
-Änderungen von Erlassen
+Art. 34 Änderungen von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
@@ -564,36 +528,34 @@ d
 e
 
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion (Organisationsverordnung
-BVE, OrV BVE)6),
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantons-verwaltung (Gebührenverordnung, GebV)7),
-Verordnung vom 18. Dezember 2002 über das Grundstückdatenin-formationssystem (GRUDIS-Verordnung)8),
+BVE, OrV BVE)5),
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantons-verwaltung (Gebührenverordnung, GebV)6),
+Verordnung vom 18. Dezember 2002 über das Grundstückdatenin-formationssystem (GRUDIS-Verordnung)7),
 Einführungsverordnung vom 18. September 2013 zur eidgenössischen
-Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (EV ÖREBKV)9),
-Bauverordnung vom 6. März 1985 (BauV)10).
+Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (EV ÖREBKV)8),
+Bauverordnung vom 6. März 1985 (BauV)9).
 
-Art. 35
-Aufhebung eines Erlasses
+Art. 35 Aufhebung eines Erlasses
 1
 Die Geodatenverordnung vom 27. April 2005 (GeoV) (BSG 215.341.2) wird
 aufgehoben.
-Art. 36
-Inkrafttreten
+Art. 36 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 Bern, 11. November 2015
 
+5)
 6)
+7)
+8)
+9)
 
 BSG 152.221.191
 BSG 154.21
-8)
 BSG 215.321.5
-9)
 BSG 215.341.4
-10)
 BSG 721.1
-7)
 
 Im Namen des Regierungsrates
 Der Präsident: Käser
@@ -621,6 +583,7 @@ Beschluss
 23.02.2022
 23.02.2022
 23.02.2022
+18.12.2024
 
 Inkrafttreten
 01.01.2016
@@ -639,6 +602,7 @@ Inkrafttreten
 01.04.2022
 01.04.2022
 01.04.2022
+01.02.2025
 
 Element
 Erlass
@@ -657,6 +621,7 @@ Anhang 3
 Anhang 1
 Anhang 2
 Anhang 3
+Art. 13 Abs. 4
 
 Änderung
 Erstfassung
@@ -675,6 +640,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 15-95
@@ -693,6 +659,7 @@ BAG-Fundstelle
 22-018
 22-018
 22-018
+25-002
 
 13
 
@@ -702,6 +669,7 @@ BAG-Fundstelle
 Element
 Erlass
 Erlasstitel
+Art. 13 Abs. 4
 Art. 31 Abs. 2
 Anhang 1
 Anhang 1
@@ -720,6 +688,7 @@ Anhang 3
 Beschluss
 11.11.2015
 02.09.2020
+18.12.2024
 02.09.2020
 21.11.2018
 23.10.2019
@@ -738,6 +707,7 @@ Beschluss
 Inkrafttreten
 01.01.2016
 01.11.2020
+01.02.2025
 01.11.2020
 01.01.2019
 01.01.2020
@@ -757,6 +727,7 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -774,6 +745,7 @@ Inhalt geändert
 BAG-Fundstelle
 15-95
 20-088
+25-002
 20-088
 18-098
 19-069

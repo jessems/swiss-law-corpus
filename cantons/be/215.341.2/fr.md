@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "fr"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/242646/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la géoinformation * (OCGéo)
-du 11.11.2015 (état au 01.04.2022)
+du 11.11.2015 (état au 01.02.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 10, alinéa 2, 11, alinéa 4, 12, alinéa 1, 14, alinéa 4, 15, alinéa 3,
@@ -26,15 +26,12 @@ sur proposition de la Direction des travaux publics, des transports et de l’é
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance contient les dispositions d’exécution de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo), pour autant qu’il n’existe
 pas d’ordonnances particulières à ce sujet.
-Art. 2
-
-Catalogue cantonal des géodonnées de base et catalogue des
-autres géodonnées
+Art. 2 Catalogue cantonal des géodonnées de base et catalogue des autres
+géodonnées
 1
 L’annexe 1 comprend le catalogue des géodonnées de base relevant du droit
 fédéral, pour lesquelles le canton ou les communes sont compétentes.
@@ -60,8 +57,7 @@ RSB 215.341
 
 2
 
-Art. 3
-Harmonisation
+Art. 3 Harmonisation
 1
 Avec le concours des services compétents au sens de l’article 6 LCGéo et
 des services spécialisés du canton au sens de l’article 7 LCGéo, l’Office de l’information géographique désigne les normes à respecter obligatoirement et
@@ -85,8 +81,7 @@ l’échange et l’utilisation de géodonnées.
 Si des normes ou d’autres prescriptions du canton concernent également les
 communes, celles-ci sont associées de manière appropriée lors des travaux
 préparatoires.
-Art. 4
-Obligation de fournir les données
+Art. 4 Obligation de fournir les données
 1
 Les services compétents au sens de l’article 6 LCGéo fournissent à l’Office
 de l’information géographique les géodonnées ainsi que leurs mises à jour
@@ -96,8 +91,7 @@ conformément à la qualité prescrite.
 Les services spécialisés du canton au sens de l’article 7 LCGéo garantissent
 que les géodonnées de base qui relèvent de la compétence des communes
 ainsi que leurs mises à jour sont fournies à l’Office de l’information géographique conformément à la qualité prescrite.
-Art. 5
-Systèmes et cadres de référence géodésiques
+Art. 5 Systèmes et cadres de référence géodésiques
 1
 1 Les références planimétrique et altimétrique des géodonnées répertoriées
 aux annexes 2 et 3 se fondent sur les descriptions géodésiques et les délais figurant dans le droit fédéral.
@@ -118,8 +112,7 @@ Pour les géodonnées répertoriées aux annexes 2 et 3 qui utilisent d’autres
 systèmes de référence spatiaux, il incombe au service compétent au sens de
 l’article 6 LCGéo de garantir la transformation vers le système et le cadre de
 référence mentionnés à l’alinéa 2.
-Art. 6
-Modèles de géodonnées
+Art. 6 Modèles de géodonnées
 1
 Un modèle de géodonnées au moins est associé aux géodonnées répertoriées aux annexes 2 et 3.
 2
@@ -138,8 +131,7 @@ Un modèle de géodonnées est déterminé, dans le cadre fixé par les lois sp�
 
 Les communes peuvent étendre le modèle cantonal applicable aux géodonnées de base répertoriées aux annexes 1 et 2 qui relèvent de leur compétence.
 Les extensions requièrent l’approbation du service spécialisé du canton.
-Art. 7
-Modèles de représentation
+Art. 7 Modèles de représentation
 1
 Le service compétent au sens de l’article 6 LCGéo ou le service spécialisé du
 canton au sens de l’article 7 LCGéo peut prescrire un ou plusieurs modèles de
@@ -162,8 +154,7 @@ spécialisé du canton.
 
 4
 
-Art. 8
-Géométadonnées
+Art. 8 Géométadonnées
 1
 Les géodonnées répertoriées aux annexes 2 et 3 sont décrites par des géométadonnées.
 2
@@ -179,8 +170,7 @@ Les autres géodonnées répertoriées à l’annexe 3 sont décrites par le ser
 qui y est indiqué.
 
 2 Disponibilité
-Art. 9
-Concept de mise à jour
+Art. 9 Concept de mise à jour
 1
 Le service compétent au sens de l’article 6 LCGéo élabore un concept de
 mise à jour applicable aux géodonnées répertoriées aux annexes 1 à 3, pour
@@ -203,8 +193,7 @@ des besoins des utilisateurs et des utilisatrices,
 de l’état de la technique,
 des frais de mise à jour.
 
-Art. 10
-Système d’annonces
+Art. 10 Système d’annonces
 1
 Le service compétent au sens de l’article 6 LCGéo édicte des prescriptions
 concernant le système d’annonces.
@@ -217,8 +206,7 @@ services compétents.
 
 215.341.2
 
-Art. 11
-Etablissement de l’historique
+Art. 11 Etablissement de l’historique
 1
 L’historique des géodonnées de base relevant du droit cantonal qui reproduisent des décisions liant les propriétaires ou les autorités est établi de façon
 à pouvoir reconstruire dans un délai raisonnable tout état de droit avec une sécurité suffisante, moyennant une charge de travail acceptable.
@@ -233,8 +221,7 @@ compétence des communes peut être assuré par le service spécialisé du canto
 
 La méthode d’établissement de l’historique fait l’objet d’une documentation.
 
-Art. 12
-Disponibilité
+Art. 12 Disponibilité
 1
 Les géodonnées répertoriées aux annexes 2 et 3 doivent être conservées de
 façon à assurer le maintien de leur état et de leur qualité.
@@ -250,8 +237,7 @@ L’Office de l’information géographique se charge de conserver les géodonn�
 Dans le cas de géodonnées de base répertoriées aux annexes 1 et 2 qui relèvent de la compétence des communes, la conservation peut être assurée par
 le service spécialisé du canton au sens de l’article 7 LCGéo avec le concours
 des communes.
-Art. 13
-Archivage
+Art. 13 Archivage
 1
 L’archivage concerne les géodonnées qui, après évaluation par les Archives
 de l’Etat, sont réputées avoir une valeur archivistique et les principales données qui les accompagnent. Font notamment partie de ces dernières
@@ -289,16 +275,14 @@ les modalités de suppression des données dans le système source et
 f
 les modalités de consultation et d’utilisation des données archivées.
 4
-Pour le reste, l’archivage est régi par la loi du 31 mars 2009 sur l’archivage
-(LArch)2)
+Pour le reste, l’archivage est régi par la législation sur l'archivage. *
 
 3 Accès et utilisation
-Art. 14
-Autorisation d’accès
+Art. 14 Autorisation d’accès
 1
 L’accès aux géodonnées de base répertoriées à l’annexe 1 et l’utilisation de
 ces dernières sont régis par les articles 21 ss de l’ordonnance fédérale du 21
-mai 2008 sur la géoinformation (OGéo)3)
+mai 2008 sur la géoinformation (OGéo)2)
 2
 
 Pour les géodonnées répertoriées aux annexes 2 et 3, les niveaux d’autorisation d’accès suivants sont applicables:
@@ -312,30 +296,29 @@ géodonnées non accessibles au public: niveau C.
 3
 L’accès aux géodonnées et l’utilisation de ces dernières par des autorités
 sont régis par la section 5.
-Art. 15
-Niveau d’autorisation d’accès A
+Art. 15 Niveau d’autorisation d’accès A
 1
 Les géodonnées de niveau A sont accessibles au public.
-
-2)
-3)
-
-RSB 108.1
-RS 510.620
-
-7
-
-215.341.2
-
 2
 
 Dans des cas particuliers ou pour certaines parties du jeu de données dans le
 cas général, l’accès est limité, différé ou refusé si des intérêts publics ou privés
 prépondérants sont en cause au sens de l’article 14 de la loi cantonale du 19
-février 1986 sur la protection des données (LCPD)4) ou de l’article 29 de la loi
-du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn)5)
-Art. 16
-Niveau d’autorisation d’accès B
+février 1986 sur la protection des données (LCPD)3) ou de l’article 29 de la loi
+du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn)4)
+2)
+3)
+4)
+
+RS 510.620
+RSB 152.04
+RSB 107.1
+
+7
+
+215.341.2
+
+Art. 16 Niveau d’autorisation d’accès B
 1
 Dans des cas particuliers ou, dans le cas général, pour la totalité du jeu de
 données ou certaines de ses parties, l’accès aux géodonnées de niveau B est
@@ -349,17 +332,14 @@ que les intérêts liés au maintien du secret puissent être sauvegardés par
 des mesures juridiques, organisationnelles ou techniques et
 qu’aucun intérêt privé prépondérant ne s’y oppose.
 
-Art. 17
-Niveau d’autorisation d’accès C
+Art. 17 Niveau d’autorisation d’accès C
 1
 Aucun accès aux géodonnées de niveau d’autorisation C n’est accordé.
-Art. 18
-Accès aux géométadonnées
+Art. 18 Accès aux géométadonnées
 1
 En principe, les géométadonnées sont librement accessibles. L’accès peut
 être limité si la législation spéciale le prévoit.
-Art. 19
-Autorisation d’utilisation
+Art. 19 Autorisation d’utilisation
 1
 L’autorisation d’utilisation des géodonnées répertoriées aux annexes 2 et 3
 est délivrée si
@@ -375,35 +355,27 @@ préalablement perçu.
 2
 L’autorisation peut être limitée dans le temps si l’utilisation de données ayant
 perdu de leur actualité fait courir des risques.
-Art. 20
-Refus de l’autorisation
+Art. 20 Refus de l’autorisation
 1
 Tout refus d’une autorisation d’utilisation fait l’objet d’une décision.
+Art. 21 Procédure d’autorisation a posteriori
+1
+Si des géodonnées sont utilisées de manière illicite, une procédure d’octroi de
+l’autorisation est ouverte d’office a posteriori.
+Art. 22 Obligations incombant aux utilisateurs et aux utilisatrices
+1
+Les utilisateurs et les utilisatrices des géodonnées répertoriées aux annexes
+1à3
+a
 
-4)
-5)
-
-RSB 152.04
-RSB 107.1
+sont responsables du respect des conditions d’utilisation;
 
 215.341.2
 
 8
 
-Art. 21
-Procédure d’autorisation a posteriori
-1
-Si des géodonnées sont utilisées de manière illicite, une procédure d’octroi de
-l’autorisation est ouverte d’office a posteriori.
-Art. 22
-Obligations incombant aux utilisateurs et aux utilisatrices
-1
-Les utilisateurs et les utilisatrices des géodonnées répertoriées aux annexes
-1à3
-a
 b
 
-sont responsables du respect des conditions d’utilisation;
 sont responsables du respect des prescriptions relatives à la protection
 des données;
 c
@@ -412,16 +384,14 @@ ne peuvent transmettre des données, en l’absence de toute autre disposition, 
 Si des géodonnées répertoriées aux annexes 1 à 3 sont diffusées à des tiers,
 les obligations incombant aux utilisateurs et aux utilisatrices sont applicables
 également aux destinataires. La diffusion à des tiers de géodonnées de niveaux d’autorisation d’accès B ou C n’est pas autorisée.
-Art. 23
-Service de remise
+Art. 23 Service de remise
 1
 L’Office de l’information géographique est compétent pour la remise des géodonnées.
 2
 
 Les communes sont en droit de remettre des géodonnées qui relèvent de leur
 propre compétence.
-Art. 24
-Emoluments
+Art. 24 Emoluments
 1
 Des frais de préparation et d’envoi sont perçus pour la remise de géodonnées
 au sens de l’article 23. Toute prestation supplémentaire, spécifique à un client,
@@ -431,10 +401,10 @@ est facturée en fonction de la charge de travail.
 Aucun émolument n’est perçu pour l’accès aux géodonnées au sens de l’article 25.
 3
 
+Un émolument est perçu si
+
 a
 b
-
-Un émolument est perçu si
 
 des exigences supplémentaires sont posées à l’infrastructure technique;
 l’accès à des géodonnées de niveau d’autorisation B doit être mis en
@@ -442,19 +412,17 @@ place.
 4
 Les communes ne s’acquittent d’aucun émolument au sens de l’alinéa 3,
 lettre b.
-
-9
-
-215.341.2
-
 5
 
 Une exemption partielle ou totale des émoluments prévus aux alinéas 1 et 3
 est possible si les géodonnées sont utilisées à des fins de recherche et de formation ou si elles sont utilisées par des organisations d’utilité publique exonérées d’impôt.
 
+9
+
+215.341.2
+
 4 Géoservices
-Art. 25
-Accès via des géoservices
+Art. 25 Accès via des géoservices
 1
 Les géodonnées répertoriées aux annexes 1 à 3 sont rendues accessibles et
 utilisables par les géoservices suivants:
@@ -482,8 +450,7 @@ un accès en réseau à des géodonnées,
 des services de transformation,
 des services de contrôle.
 
-Art. 26
-Mise en place et exploitation
+Art. 26 Mise en place et exploitation
 1
 L’Office de l’information géographique assure la mise en place et l’exploitation
 des géoservices prévus à l’article 25.
@@ -492,28 +459,25 @@ des géoservices prévus à l’article 25.
 Les services compétents au sens de l’article 6 LCGéo et les services spécialisés du canton au sens de l’article 7 LCGéo peuvent mettre en place et exploiter des géoservices spécialisés supplémentaires d’entente avec l’Office de l’information géographique.
 
 5 Echange de données entre autorités
-Art. 27
-
-Accès accordé à des autorités cantonales et des autorités communales
+Art. 27 Accès accordé à des autorités cantonales et des autorités communales
 1
 Les géodonnées de niveau d’autorisation A sont librement accessibles à l’ensemble des autorités cantonales et des autorités communales.
-
-215.341.2
-
-10
-
 2
 
 Un accès aux géodonnées de niveau B est accordé aux autorités cantonales
 et aux autorités communales lorsqu’elles font valoir un intérêt public et qu’elles
 peuvent sauvegarder les intérêts liés au maintien du secret.
+
+215.341.2
+
+10
+
 3
 
 Un accès aux géodonnées de niveau C est accordé aux collaborateurs et aux
 collaboratrices des autorités cantonales et des autorités communales qui en
 ont besoin pour s’acquitter de leur mandat légal.
-Art. 28
-Echange entre le canton et les communes
+Art. 28 Echange entre le canton et les communes
 1
 Le canton et les communes s’accordent un accès mutuel à leurs géodonnées
 via les géoservices prévus à l’article 25. Lorsque c’est impossible, l’accès est
@@ -522,8 +486,7 @@ une forme différente.
 2
 
 L’accès aux géodonnées standard est gratuit, au même titre que leur transmission.
-Art. 29
-Echange avec la Confédération et les cantons
+Art. 29 Echange avec la Confédération et les cantons
 1
 Si le canton garantit l’accès aux géodonnées de base répertoriées aux annexes 1 et 2 à la Confédération et aux autres cantons, il s’effectue si possible
 via les géoservices prévus à l’article 25.
@@ -532,8 +495,7 @@ via les géoservices prévus à l’article 25.
 Aucun émolument n’est perçu pour l’obtention de données, à condition que le
 destinataire accorde en retour le droit au canton d’accéder gratuitement à ses
 propres géodonnées de base.
-Art. 30
-Protection des données et maintien du secret
+Art. 30 Protection des données et maintien du secret
 1
 Le service destinataire est responsable du respect des dispositions relatives à
 la protection des données et au maintien du secret.
@@ -542,8 +504,7 @@ la protection des données et au maintien du secret.
 Le service diffuseur informe le service destinataire de l’existence de prescriptions particulières.
 
 6 Coordination
-Art. 31
-Commission de géoinformation
+Art. 31 Commission de géoinformation
 1
 La Commission de géoinformation est instituée pour veiller à la coordination
 et à l’harmonisation dans le domaine des géodonnées répertoriées à l’article 2.
@@ -551,16 +512,15 @@ et à l’harmonisation dans le domaine des géodonnées répertoriées à l’a
 
 Les Directions, la Chancellerie d’Etat et le service compétent de la Direction
 de l'intérieur et de la justice désignent chacun un représentant ou une représentante et l’Association des communes bernoises trois représentants ou représentantes au sein de la Commission de géoinformation. *
+3
+
+L’Office de l’information géographique se charge de la direction de la Commission de géoinformation et assure le secrétariat.
 
 11
 
 215.341.2
 
-3
-
-L’Office de l’information géographique se charge de la direction de la Commission de géoinformation et assure le secrétariat.
-Art. 32
-Tâches
+Art. 32 Tâches
 1
 La Commission de géoinformation participe à la mise en application de la LCGéo en se chargeant en particulier des tâches suivantes:
 a
@@ -587,24 +547,24 @@ Art. 33
 En présence de compétences partagées au sens de l’article 6, alinéa 2 LCGéo, la répartition des frais de saisie, de mise à jour et de gestion des géodonnées de base est indiquée aux annexes 1 et 2.
 
 8 Dispositions transitoires et dispositions finales
-Art. 34
-Modifications d’actes législatifs
+Art. 34 Modifications d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
 b
 c
 
+5)
 6)
 7)
-8)
 
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction des travaux publics, des transports et de l’énergie (Ordonnance
-d’organisation TTE, OO TTE)6)
+d’organisation TTE, OO TTE)5)
 Ordonnance du 22 février 1995 fixant les émoluments de l’admi-nistration
-cantonale (Ordonnance sur les émoluments, OEmo)7)
+cantonale (Ordonnance sur les émoluments, OEmo)6)
 Ordonnance du 18 décembre 2002 concernant le système d’infor-mation
-sur les données relatives aux immeubles (Ordonnance GRUDIS)8)
+sur les données relatives aux immeubles (Ordonnance GRUDIS)7)
+
 RSB 152.221.191
 RSB 154.21
 RSB 215.321.5
@@ -616,23 +576,21 @@ e
 12
 
 Ordonnance du 18 septembre 2013 portant introduction de l’ordon-nance
-fédérale sur le cadastre des restrictions de droit public à la propriété foncière (OiOCRDP)9)
-Ordonnance du 6 mars 1985 sur les constructions (OC)10)
+fédérale sur le cadastre des restrictions de droit public à la propriété foncière (OiOCRDP)8)
+Ordonnance du 6 mars 1985 sur les constructions (OC)9)
 
-Art. 35
-Abrogation d’un acte législatif
+Art. 35 Abrogation d’un acte législatif
 1
 L’ordonnance du 27 avril 2005 sur les données géographiques (ODGéo)
 (RSB 215.341.2) est abrogée.
-Art. 36
-Entrée en vigueur
+Art. 36 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
 Berne, le 11 novembre 2015
 
+8)
 9)
-10)
 
 RSB 215.341.4
 RSB 721.1
@@ -675,6 +633,7 @@ Entrée en vigueur
 23.02.2022
 23.02.2022
 23.02.2022
+18.12.2024
 
 01.11.2020
 01.11.2020
@@ -683,6 +642,7 @@ Entrée en vigueur
 01.04.2022
 01.04.2022
 01.04.2022
+01.02.2025
 
 Elément
 
@@ -706,6 +666,7 @@ Annexe 3
 Annexe 1
 Annexe 2
 Annexe 3
+Art. 13 al. 4
 
 première version
 Contenu modifié
@@ -734,6 +695,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
 
 20-088
 20-088
@@ -742,6 +704,7 @@ Contenu modifié
 22-018
 22-018
 22-018
+25-002
 
 215.341.2
 
@@ -765,6 +728,7 @@ Entrée en vigueur
 
 Texte législatif
 Titre de l'acte législatif
+Art. 13 al. 4
 Art. 31 al. 2
 Annexe 1
 Annexe 1
@@ -786,6 +750,7 @@ modifié
 15-95
 20-088
 
+18.12.2024
 02.09.2020
 21.11.2018
 23.10.2019
@@ -801,6 +766,7 @@ modifié
 02.09.2020
 23.02.2022
 
+01.02.2025
 01.11.2020
 01.01.2019
 01.01.2020
@@ -817,6 +783,7 @@ modifié
 01.04.2022
 
 modifié
+modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -831,6 +798,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+25-002
 20-088
 18-098
 19-069
