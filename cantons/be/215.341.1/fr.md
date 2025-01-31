@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242645/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la mensuration officielle (OCMO)
-du 05.03.1997 (état au 01.01.2024)
+du 05.03.1997 (état au 01.02.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 2 et 42, alinéa 1 de l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle (OMO) 1)
@@ -24,8 +24,7 @@ arrête:
 
 1 Mise à jour permanente et gestion des données de la
 mensuration officielle
-Art. 1
-Tâches
+Art. 1 Tâches
 1
 Le géomètre conservateur ou la géomètre conservatrice
 a * assure la mise à jour permanente des éléments de la mensuration officielle et fournit les données au service spécialisé du canton au sens de
@@ -39,8 +38,7 @@ d
 dresse les plans du registre foncier et en atteste l'exactitude;
 e
 assure l'entretien des données qui lui ont été confiées;
-f
-archive les extraits destinés à la tenue du registre foncier et la documentation technique;
+f * conserve les extraits destinés à la tenue du registre foncier et la documentation technique;
 g * communique au service du cadastre toute modification représentable sur
 le plan d’ensemble des données de la mensuration officielle dans la région n’ayant pas fait l’objet d’une mensuration;
 h * communique toute obtention de données au service du cadastre dans le
@@ -61,16 +59,12 @@ RSB 215.341
 2
 
 Il ou elle se procure les ressources personnelles et matérielles nécessaires à
-l’accomplissement de ses tâches. Il ou elle garantit que son système informatique respecte les exigences définies à l’article 45 de l’ordonnance technique
-du DDPS du 10 juin 1994 sur la mensuration officielle (OTEMO) 3) et à l’article
-15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012
-concernant le registre foncier (OTRF)4). *
+l’accomplissement de ses tâches. Il ou elle garantit que son système informatique respecte les exigences définies dans l’ordonnance du DDPS du 24 août
+2023 sur la mensuration officielle (OMO-DDPS) 3) et à l’article 15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012 concernant le registre foncier (OTRF)4). *
 3
 
 La commune met à la disposition du géomètre conservateur ou de la géomètre conservatrice les éléments de la mensuration officielle qui lui sont nécessaires.
-Art. 2
-
-Obligations du géomètre conservateur et de la géomètre conservatrice
+Art. 2 Obligations du géomètre conservateur et de la géomètre conservatrice
 1 Principe
 1
 Le géomètre conservateur ou la géomètre conservatrice est tenue de s'acquitter de ses tâches conformément aux prescriptions et dans les délais.
@@ -87,8 +81,7 @@ de sa compétence.
 4
 
 Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par l'article 61 LCGéo5) n'est pas accordée. *
-Art. 3
-2 Obligation de se récuser
+Art. 3 2 Obligation de se récuser
 1
 Dans l'accomplissement de ses tâches, le géomètre conservateur ou la géomètre conservatrice se récuse s'il ou elle a un intérêt personnel dans l'affaire
 ou pourrait apparaître comme prévenue pour d'autres raisons.
@@ -108,21 +101,17 @@ RSB 215.341
 
 215.341.1
 
-Art. 4
-3 Direction personnelle
+Art. 4 3 Direction personnelle
 1
 Le géomètre conservateur ou la géomètre conservatrice dirige personnellement les travaux. Leur délégation à des tiers indépendants nécessite l'accord
 du service du cadastre. *
 2
 
 Il ou elle répond des activités des employés ou des tiers indépendants mandatés comme s'il s'agissait des siennes propres.
-Art. 5
-4 Suppléance
+Art. 5 4 Suppléance
 1
 En cas d’absence de plus de deux semaines, il convient de confier la suppléance à un ingénieur géomètre breveté inscrit au registre ou à une ingénieure géomètre brevetée inscrite au registre. *
-Art. 6
-
-5 Erreurs et lacunes dans les données de la mensuration officielle *
+Art. 6 5 Erreurs et lacunes dans les données de la mensuration officielle *
 1
 Le géomètre conservateur ou la géomètre conservatrice est tenue de rectifier
 à ses frais les erreurs qu'il ou elle a commises dans les données de la mensuration officielle. Le service du cadastre et la commune peuvent impartir des délais à cet effet. *
@@ -134,14 +123,8 @@ les données de la mensuration officielle, des erreurs qu'il ou elle n'a pas com
 
 …*
 
-Art. 7 *
-
-…
-
-Art. 8
-
-7 Endommagement et destruction d'éléments de la mensuration
-officielle
+Art. 7 * …
+Art. 8 7 Endommagement et destruction d'éléments de la mensuration officielle
 1
 Le canton répond de l'endommagement et de la destruction d'éléments de la
 mensuration officielle suite à un incendie ou à des sinistres causés par les éléments naturels. Il s'assure contre ces risques pour les frais de réparation.
@@ -149,8 +132,7 @@ mensuration officielle suite à un incendie ou à des sinistres causés par les 
 
 Le géomètre conservateur ou la géomètre conservatrice répond des autres
 dommages. Il ou elle peut conclure une assurance à cet effet.
-Art. 9
-8 Remise de l'œuvre cadastrale après expiration du contrat
+Art. 9 8 Remise de l'œuvre cadastrale après expiration du contrat
 1
 Une fois le contrat expiré, le géomètre conservateur ou la géomètre conservatrice transmet les éléments de l'œuvre cadastrale à son successeur ou à sa
 successeuse selon les instructions du service du cadastre. *
@@ -159,8 +141,7 @@ successeuse selon les instructions du service du cadastre. *
 
 4
 
-Art. 10
-Indemnités
+Art. 10 Indemnités
 1
 La commune indemnise le géomètre conservateur compétent ou la géomètre
 conservatrice compétente pour a à c inchangées, *
@@ -176,8 +157,7 @@ d'ensemble,
 d * les dépenses causées par la délivrance des données en vue de leur archivage conformément à l’article 10 LCGéo et de leur sécurité conformément à l’article 11, alinéa 3.
 2
 Au surplus, le géomètre conservateur ou la géomètre conservatrice est indemnisée par le biais des émoluments qu'il ou elle perçoit pour ses travaux.
-Art. 11
-Relations avec le service du cadastre *
+Art. 11 Relations avec le service du cadastre *
 1
 Au mois de janvier, le géomètre conservateur ou la géomètre conservatrice
 fait un rapport au service du cadastre sur l'activité exercée durant l'année précédente. *
@@ -189,8 +169,7 @@ consultés. *
 
 Le service du cadastre peut sauvegarder périodiquement les données de la
 mensuration officielle. *
-Art. 12
-Relations avec le bureau du registre foncier
+Art. 12 Relations avec le bureau du registre foncier
 1
 Le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier se prêtent mutuellement assistance. Ils fournissent gratuitement
 les renseignements nécessaires à l'accomplissement de leurs tâches. *
@@ -213,7 +192,8 @@ la Direction de l’intérieur et de la justice. *
 
 Le Conseil-exécutif tranche en dernière instance cantonale les litiges survenant entre le géomètre conservateur ou la géomètre conservatrice et le bureau
 du registre foncier. *
-Art. 12a * Réquisition d'inscription et suppression des affaires en cours
+Art. 12a *
+Réquisition d'inscription et suppression des affaires en cours
 1
 L'inscription au registre foncier des affaires en cours relevant de la couche
 d'information «biens-fonds» doit être requise dans l'année qui suit l'établissement de l'acte de mutation. Le géomètre conservateur ou la géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
@@ -229,7 +209,8 @@ géomètre conservatrice annule les affaires en cours n'ayant fait l'objet d'auc
 4
 
 Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la mandante.
-Art. 12b * Système d’annonces
+Art. 12b *
+Système d’annonces
 1
 La notification des décisions rendues en matière de construction au géomètre
 conservateur ou à la géomètre conservatrice est régie par les dispositions
@@ -271,8 +252,7 @@ Art. 13–14 *
 
 3 Emoluments pour les travaux exécutés par le géomètre
 conservateur ou la géomètre conservatrice *
-Art. 15
-Calcul
+Art. 15 Calcul
 1
 Les émoluments pour les travaux exécutés par le géomètre conservateur ou
 la géomètre conservatrice sont calculés en multipliant le nombre de points de
@@ -284,8 +264,7 @@ Les émoluments calculés selon l’alinéa 1 doivent être réduits si leurs mo
 
 Les émoluments ne comprennent pas la taxe sur la valeur ajoutée. *
 
-Art. 16
-Valeur du point
+Art. 16 Valeur du point
 1
 La valeur du point, qui ne doit pas dépasser la valeur fixée à l’annexe 2, est
 fixée dans le contrat de mise à jour passé entre la commune et le géomètre
@@ -295,7 +274,8 @@ conservateur ou la géomètre conservatrice. *
 …*
 
 3a Abornement *
-Art. 16a * Détermination simplifiée des limites
+Art. 16a *
+Détermination simplifiée des limites
 1
 Dans les régions agricoles et sylvicoles en zone de montagne et en zone
 d’estivage selon le cadastre de la production agricole ainsi que dans les régions improductives, les limites peuvent être déterminées sur la base de plans,
@@ -310,7 +290,8 @@ soit utilisée.
 
 215.341.1
 
-Art. 16b * Renonciation à l’abornement
+Art. 16b *
+Renonciation à l’abornement
 1
 Il peut être renoncé à la pose de signes de démarcation durables:
 a
@@ -329,7 +310,8 @@ d’eau, sauf en présence de limites de propriété aboutissantes;
 sur des ouvrages lorsqu’il faut s’attendre à ce qu’ils subissent ainsi un
 dommage disproportionné.
 
-Art. 16c * Signes de démarcation
+Art. 16c *
+Signes de démarcation
 1
 Le service du cadastre édicte des instructions régissant les exigences applicables à la matérialisation des limites et les signes de démarcation admissibles.
 
@@ -343,13 +325,11 @@ dans le domaine de la mensuration officielle.
 Il coordonne le financement et les décomptes conformément à l’article 56 LCGéo.
 
 4 Dispositions finales
-Art. 17
-Contrats de mise à jour existants
+Art. 17 Contrats de mise à jour existants
 1
 L'entrée en vigueur de la présente ordonnance annule les contrats de mise à
 jour conclus entre les arrondissements de mise à jour et les géomètres d'arrondissement (art. 48 LMO6)). *
-Art. 18
-Abrogation de textes législatifs
+Art. 18 Abrogation de textes législatifs
 1
 Les textes législatifs suivants sont abrogés:
 a
@@ -366,8 +346,7 @@ b
 
 ordonnance du 6 juillet 1994 concernant la compétence d'autoriser l'utilisation commerciale des données de la mensuration officielle.
 
-Art. 19
-Entrée en vigueur
+Art. 19 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
@@ -652,6 +631,8 @@ Décision
 02.09.2020
 22.11.2023
 22.11.2023
+18.12.2024
+18.12.2024
 
 10
 Entrée en vigueur
@@ -684,6 +665,8 @@ Entrée en vigueur
 01.11.2020
 01.01.2024
 01.01.2024
+01.02.2025
+01.02.2025
 
 Elément
 
@@ -720,6 +703,8 @@ Art. 12 al. 3
 Art. 12 al. 4
 Annexe 1
 Annexe 2
+Art. 1 al. 1, f
+Art. 1 al. 2
 
 abrogé
 abrogé
@@ -750,6 +735,8 @@ modifié
 modifié
 Contenu modifié
 Contenu modifié
+modifié
+modifié
 
 15-94
 15-94
@@ -780,6 +767,8 @@ Contenu modifié
 20-088
 23-082
 23-082
+25-002
+25-002
 
 11
 
@@ -793,9 +782,11 @@ Décision
 Texte législatif
 Préambule
 Art. 1 al. 1, a
+Art. 1 al. 1, f
 Art. 1 al. 1, g
 Art. 1 al. 1, g
 Art. 1 al. 1, h
+Art. 1 al. 2
 Art. 1 al. 2
 Art. 2 al. 2
 Art. 2 al. 4
@@ -829,16 +820,16 @@ Art. 12 al. 4
 Art. 12 al. 4
 Art. 12a
 Art. 12a al. 2
-Art. 12a al. 3
-Art. 12b
 
 05.03.1997
 11.11.2015
 11.11.2015
+18.12.2024
 26.01.2005
 11.11.2015
 11.11.2015
 11.11.2015
+18.12.2024
 11.11.2015
 11.11.2015
 26.01.2005
@@ -871,17 +862,17 @@ Art. 12b
 02.09.2020
 09.08.2000
 14.10.2009
-14.10.2009
-11.11.2015
 
 Entrée en vigueur
 01.01.1998
 01.01.2016
 01.01.2016
+01.02.2025
 01.04.2005
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2025
 01.01.2016
 01.01.2016
 01.04.2005
@@ -914,8 +905,6 @@ Entrée en vigueur
 01.11.2020
 01.10.2000
 01.01.2010
-01.01.2010
-01.01.2016
 
 Modification
 
@@ -926,7 +915,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -960,16 +951,16 @@ modifié
 modifié
 introduit
 modifié
-modifié
-introduit
 
 97-34
 15-94
 15-94
+25-002
 05-11
 15-94
 15-94
 15-94
+25-002
 15-94
 15-94
 05-11
@@ -1002,8 +993,6 @@ introduit
 20-088
 00-61
 09-119
-09-119
-15-94
 
 215.341.1
 
@@ -1013,6 +1002,8 @@ Elément
 
 Décision
 
+Art. 12a al. 3
+Art. 12b
 Titre 2
 Art. 13
 Art. 14
@@ -1043,6 +1034,8 @@ Annexe 2
 Annexe 2
 Annexe 2
 
+14.10.2009
+11.11.2015
 11.11.2015
 11.11.2015
 11.11.2015
@@ -1074,6 +1067,8 @@ Annexe 2
 22.11.2023
 
 Entrée en vigueur
+01.01.2010
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1108,6 +1103,8 @@ Modification
 
 Référence ROB
 
+modifié
+introduit
 abrogé
 abrogé
 abrogé
@@ -1138,6 +1135,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+09-119
+15-94
 15-94
 15-94
 15-94

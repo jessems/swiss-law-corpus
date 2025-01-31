@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242645/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 215.341.1
 
 Kantonale Verordnung über die amtliche Vermessung (KVAV)
-vom 05.03.1997 (Stand 01.01.2024)
+vom 05.03.1997 (Stand 01.02.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz 2 und Artikel 42 Absatz 1 der Verordnung des Bundesrats vom 18. November 1992 über die amtliche Vermessung (VAV)1) sowie Artikel 67 des
@@ -23,8 +23,7 @@ beschliesst:
 
 1 Laufende Nachführung und Bewirtschaftung der Daten der
 amtlichen Vermessung
-Art. 1
-Aufgaben
+Art. 1 Aufgaben
 1
 Die Nachführungsgeometerinnen und -geometer
 a * besorgen die laufende Nachführung der Bestandteile der amtlichen Vermessung und liefern die Daten an die kantonale Fachstelle nach Artikel 7
@@ -38,8 +37,7 @@ d
 erstellen Pläne für das Grundbuch und bescheinigen deren Richtigkeit;
 e
 unterhalten die ihnen anvertrauten Daten;
-f
-archivieren die Auszüge für die Grundbuchführung und die technische Dokumentation;
+f * bewahren die Auszüge für die Grundbuchführung und die technische Dokumentation auf;
 g * melden der Vermessungsaufsicht alle im Übersichtsplan darstellbaren Änderungen der Daten der amtlichen Vermessung im unvermessenen Gebiet;
 h * melden der Vermessungsaufsicht im Rahmen des Jahresberichts den Bezug von Daten.
 
@@ -58,17 +56,13 @@ BSG 215.341
 2
 
 Sie sorgen für die Personal- und Sachmittel, die zur Aufgabenerfüllung notwendig sind. Sie stellen sicher, dass ihre Informatiksysteme die Anforderungen
-nach Artikel 45 der Technischen Verordnung des VBS vom 10. Juni 1994 über
-die amtliche Vermessung (TVAV)3) und Artikel 15 der Technischen Verordnung
-des EJPD und des VSB vom 28. Dezember 2012 über das Grundbuch
-(TGBV)4) erfüllen. *
+nach der Verordnung des VBS vom 24. August 2023 über die amtliche Vermessung (VAV-VBS)3) und Artikel 15 der Technischen Verordnung des EJPD
+und des VSB vom 28. Dezember 2012 über das Grundbuch (TGBV)4) erfüllen. *
 3
 
 Die Gemeinden stellen ihnen die notwendigen Bestandteile der amtlichen
 Vermessung zur Verfügung.
-Art. 2
-
-Pflichten der Nachführungsgeometerinnen und -geometer
+Art. 2 Pflichten der Nachführungsgeometerinnen und -geometer
 1 Grundsatz
 1
 Die Nachführungsgeometerinnen und -geometer sind verpflichtet, die ihnen
@@ -86,8 +80,7 @@ Sie sind verpflichtet, Aufträge zu übernehmen, die in ihre Zuständigkeit fall
 
 Sie sind berechtigt, Aufträge abzulehnen, wenn der Kostenvorschuss nach
 Artikel 61 KGeoIG nicht geleistet wird. *
-Art. 3
-2 Ausstandspflicht
+Art. 3 2 Ausstandspflicht
 1
 Die Nachführungsgeometerinnen und -geometer treten bei der Erfüllung ihrer
 Aufgaben in den Ausstand, wenn sie ein persönliches Interesse haben oder
@@ -96,8 +89,7 @@ aus andern Gründen in der Sache befangen sein könnten.
 
 Sie überweisen in diesen Fällen die Angelegenheit ihrer Stellvertretung.
 
-Art. 4
-3 Persönliche Leitung
+Art. 4 3 Persönliche Leitung
 1
 Die Nachführungsgeometerinnen und -geometer haben die Arbeiten persönlich zu leiten. Die Übertragung auf selbständige Dritte bedarf der Zustimmung
 der Vermessungsaufsicht. *
@@ -108,20 +100,18 @@ Sie haften für Arbeiten, die von Angestellten oder selbständigen Dritten ausge
 3)
 4)
 
-SR 211.432.21
-SR 211.432.11
+RS 211.432.21
+RS 211.432.11
 
 3
 
 215.341.1
 
-Art. 5
-4 Stellvertretung
+Art. 5 4 Stellvertretung
 1
 Bei Abwesenheiten, die länger als 14 Tage dauern, ist eine patentierte und im
 Register eingetragene Ingenieur-Geometerin oder ein patentierter und im Register eingetragener Ingenieur-Geometer mit der Stellvertretung zu beauftragen. *
-Art. 6
-5 Fehler und Mängel in den Daten der amtlichen Vermessung *
+Art. 6 5 Fehler und Mängel in den Daten der amtlichen Vermessung *
 1
 Nachführungsgeometerinnen und -geometer haben Fehler in den Daten der
 amtlichen Vermessung, die sie selber verursacht haben, auf ihre Kosten zu
@@ -136,13 +126,8 @@ die Gemeinde und die Vermessungsaufsicht darauf aufmerksam. *
 
 …*
 
-Art. 7 *
-
-…
-
-Art. 8
-
-7 Beschädigung und Zerstörung von Bestandteilen der amtlichen
+Art. 7 * …
+Art. 8 7 Beschädigung und Zerstörung von Bestandteilen der amtlichen
 Vermessung
 1
 Der Kanton haftet für die Beschädigung und die Zerstörung von Bestandteilen
@@ -150,13 +135,10 @@ der amtlichen Vermessung, die auf Feuer- und Elementarereignisse zurückzuführe
 2
 
 Für andere Schadenereignisse haften die Nachführungsgeometerinnen und geometer. Sie können hierfür eine Versicherung abschliessen.
-Art. 9
-
-8 Übergabe des Vermessungswerks nach Beendigung des Vertragsverhältnisses
+Art. 9 8 Übergabe des Vermessungswerks nach Beendigung des Vertragsverhältnisses
 1
 Nach Beendigung des Vertragsverhältnisses sind die Bestandteile des Vermessungswerkes nach den Anweisungen der Vermessungsaufsicht den Nachfolgerinnen oder Nachfolgern zu übergeben. *
-Art. 10
-Entschädigung
+Art. 10 Entschädigung
 1
 Die Gemeinden entschädigen die zuständigen Nachführungsgeometerinnen
 und -geometer für *
@@ -179,8 +161,7 @@ d * die Aufwendungen im Zusammenhang mit der Datenlieferung für die Archivierun
 2
 Im übrigen werden die Nachführungsgeometerinnen und -geometer durch die
 Gebühren entschädigt, welche sie für ihre Verrichtungen erheben.
-Art. 11
-Geschäftsverkehr mit der Vermessungsaufsicht *
+Art. 11 Geschäftsverkehr mit der Vermessungsaufsicht *
 1
 Die Nachführungsgeometerinnen und -geometer haben der Vermessungsaufsicht im Januar über ihre Tätigkeit im vergangenen Jahr Bericht zu erstatten. *
 2
@@ -191,8 +172,7 @@ und ihren Organen jederzeit zur Einsicht zur Verfügung. *
 
 Die Vermessungsaufsicht kann periodisch Daten der amtlichen Vermessung
 sichern. *
-Art. 12
-Geschäftsverkehr mit dem Grundbuch
+Art. 12 Geschäftsverkehr mit dem Grundbuch
 1
 Die Nachführungsgeometerinnen und -geometer und das Grundbuchamt unterstützen sich gegenseitig. Sie erteilen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte unentgeltlich. *
 2
@@ -206,7 +186,8 @@ der Direktion für Inneres und Justiz. *
 4
 
 Über Streitigkeiten zwischen den Nachführungsgeometerinnen und -geometern und den Grundbuchämtern entscheidet der Regierungsrat kantonal letztinstanzlich. *
-Art. 12a * Anmeldung und Aufhebung von projektierten Geschäften
+Art. 12a *
+Anmeldung und Aufhebung von projektierten Geschäften
 1
 Projektierte Geschäfte der Informationsebene "Liegenschaften" sind innerhalb
 eines Jahres seit Erstellung der Mutationsakten zur grundbuchlichen Behandlung anzumelden. Die Nachführungsgeometerin oder der Nachführungsgeometer informiert die Auftraggebenden darüber.
@@ -227,7 +208,8 @@ Die Nachführungsgeometerin oder der Nachführungsgeometer hebt Geschäfte auf, 
 
 Die Kosten der Aufhebung der Mutation und der allfälligen Rückvermarkung
 tragen die Auftraggebenden.
-Art. 12b * Meldewesen
+Art. 12b *
+Meldewesen
 1
 Die Eröffnung der Bauentscheide an die Nachführungsgeometerin oder den
 Nachführungsgeometer richtet sich nach den Vorschriften über das Baubewilligungsverfahren.
@@ -264,8 +246,7 @@ Art. 13–14 *
 
 3 Gebühren für die Verrichtungen der
 Nachführungsgeometerinnen und -geometer *
-Art. 15
-Berechnung
+Art. 15 Berechnung
 1
 Die Gebühren für die Verrichtungen der Nachführungsgeometerinnen und geometer berechnen sich durch Multiplikation der Anzahl Taxpunkte des Anhangs 1 mit dem Wert des Taxpunktes. *
 2
@@ -277,8 +258,7 @@ konkreten Verrichtungen geboten war. *
 
 Die Gebühren schliessen die Mehrwertsteuer nicht ein. *
 
-Art. 16
-Taxpunktwert
+Art. 16 Taxpunktwert
 1
 Der Wert des Taxpunktes wird im Nachführungsvertrag zwischen der
 Gemeinde und der Nachführungsgeometerin oder dem Nachführungsgeometer
@@ -288,7 +268,8 @@ vereinbart. Er darf den Wert nach Anhang 2 nicht übersteigen. *
 …*
 
 3a Vermarkung *
-Art. 16a * Vereinfachte Grenzfeststellung
+Art. 16a *
+Vereinfachte Grenzfeststellung
 1
 In Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster sowie in unproduktiven Gebieten können die Grenzen gestützt auf Pläne, Luftbilder oder andere
 geeignete Grundlagen festgestellt werden.
@@ -297,7 +278,8 @@ geeignete Grundlagen festgestellt werden.
 Eine Nachführung in diesen Gebieten bedarf der Zustimmung der betroffenen
 Grundeigentümerinnen und Grundeigentümer zum Verfahren der vereinfachten
 Grenzfeststellung.
-Art. 16b * Verzicht auf die Vermarkung
+Art. 16b *
+Verzicht auf die Vermarkung
 1
 Auf das Anbringen von dauerhaften Grenzzeichen kann verzichtet werden
 a
@@ -321,7 +303,8 @@ an Bauwerken, wenn durch die Anbringung mit einem unverhältnismässigen Schaden
 
 e
 
-Art. 16c * Grenzzeichen
+Art. 16c *
+Grenzzeichen
 1
 Die Vermessungsaufsicht erlässt Weisungen über die Anforderungen an die
 Kennzeichnung der Grenzen und die zulässigen Grenzzeichen.
@@ -335,13 +318,11 @@ Die Vermessungsaufsicht unterstützt die Gemeinden bei Vergaben von Arbeiten im 
 Sie koordiniert die Finanzierung und Abrechnung nach Artikel 56 KGeoIG.
 
 4 Schlussbestimmungen
-Art. 17
-Bisherige Nachführungsverträge
+Art. 17 Bisherige Nachführungsverträge
 1
 Mit dem Inkrafttreten dieser Verordnung erlöschen die Nachführungsverträge
 zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG)5). *
-Art. 18
-Aufhebung von Erlassen
+Art. 18 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 a
@@ -351,8 +332,7 @@ Verordnung vom 23. Januar 1974 über den Gebührentarif für die Nachführung de
 Verordnung vom 6. Juli 1994 über die Bewilligungszuständigkeit für die
 gewerbliche Nutzung der Daten der amtlichen Vermessung.
 
-Art. 19
-Inkrafttreten
+Art. 19 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
@@ -638,6 +618,8 @@ Beschluss
 02.09.2020
 22.11.2023
 22.11.2023
+18.12.2024
+18.12.2024
 
 10
 Inkrafttreten
@@ -669,6 +651,8 @@ Inkrafttreten
 01.11.2020
 01.01.2024
 01.01.2024
+01.02.2025
+01.02.2025
 
 Element
 Art. 7
@@ -699,6 +683,8 @@ Art. 12 Abs. 3
 Art. 12 Abs. 4
 Anhang 1
 Anhang 2
+Art. 1 Abs. 1, f
+Art. 1 Abs. 2
 
 Änderung
 aufgehoben
@@ -729,6 +715,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-94
@@ -759,6 +747,8 @@ BAG-Fundstelle
 20-088
 23-082
 23-082
+25-002
+25-002
 
 11
 
@@ -769,9 +759,11 @@ Element
 Erlass
 Ingress
 Art. 1 Abs. 1, a
+Art. 1 Abs. 1, f
 Art. 1 Abs. 1, g
 Art. 1 Abs. 1, g
 Art. 1 Abs. 1, h
+Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 2 Abs. 2
 Art. 2 Abs. 4
@@ -806,17 +798,17 @@ Art. 12 Abs. 4
 Art. 12a
 Art. 12a Abs. 2
 Art. 12a Abs. 3
-Art. 12b
-Titel 2
 
 Beschluss
 05.03.1997
 11.11.2015
 11.11.2015
+18.12.2024
 26.01.2005
 11.11.2015
 11.11.2015
 11.11.2015
+18.12.2024
 11.11.2015
 11.11.2015
 26.01.2005
@@ -850,17 +842,17 @@ Beschluss
 09.08.2000
 14.10.2009
 14.10.2009
-11.11.2015
-11.11.2015
 
 Inkrafttreten
 01.01.1998
 01.01.2016
 01.01.2016
+01.02.2025
 01.04.2005
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2025
 01.01.2016
 01.01.2016
 01.04.2005
@@ -894,8 +886,6 @@ Inkrafttreten
 01.10.2000
 01.01.2010
 01.01.2010
-01.01.2016
-01.01.2016
 
 Änderung
 Erstfassung
@@ -903,7 +893,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -938,17 +930,17 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
 97-34
 15-94
 15-94
+25-002
 05-11
 15-94
 15-94
 15-94
+25-002
 15-94
 15-94
 05-11
@@ -982,11 +974,11 @@ BAG-Fundstelle
 00-61
 09-119
 09-119
-15-94
-15-94
 
 215.341.1
 Element
+Art. 12b
+Titel 2
 Art. 13
 Art. 14
 Art. 14 Abs. 1
@@ -1020,6 +1012,8 @@ Anhang 2
 Beschluss
 11.11.2015
 11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
 02.03.2011
 02.03.2011
@@ -1050,6 +1044,8 @@ Beschluss
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
 01.06.2011
 01.06.2011
@@ -1078,6 +1074,8 @@ Inkrafttreten
 01.01.2024
 
 Änderung
+eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1108,6 +1106,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+15-94
+15-94
 15-94
 15-94
 05-11
