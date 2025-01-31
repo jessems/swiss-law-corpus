@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.456.1"
 title: "Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2021-08-01"
-source: "https://zh.odat.ch/cc/415.456.1-113.html"
+version: "2025-02-01"
+source: "https://zh.odat.ch/cc/415.456.1-128.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23733"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -495,7 +495,7 @@ Gleiche oder inhaltlich ähnliche Module bzw. Studienleistungen können nicht me
 
 <sup>1</sup> Das Ergebnis eines Prüfungsmoduls der Diplomprüfung wird im Anschluss an die jeweilige Prüfung mündlich mitgeteilt.
 
-<sup>2</sup> Die Ergebnisse werden von der Direktorin bzw. dem Direktor LLBM mittels Notenbrief einschliesslich Rechtsmittelbelehrung verfügt.
+<sup>2</sup> Die Ergebnisse werden mittels Notenbrief einschliesslich Rechtsmittelbelehrung verfügt.[^5]
 
 ## C. Studienabschluss
 
@@ -573,17 +573,17 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 
 # 6. Abschnitt: Rechtsschutz
 
-###### § 60 Rechtsschutz
+###### § 60[^5] Rechtsschutz
 
-<sup>1</sup> Leistungsausweise gemäss § 42 unterliegen bezüglich der im letzten Semester neu ausgewiesenen Leistungen der Einsprache an die Studiendekanin oder den Studiendekan der Philosophischen Fakultät.
+<sup>1</sup> Der Einsprache an die Studiendekanin oder den Studiendekan unterliegen:
 
-<sup>2</sup> Der Notenbrief gemäss § 53 Abs. 2 unterliegt bezüglich der darin ausgewiesenen Leistungen der Einsprache an die Studiendekanin oder den Studiendekan der Philosophischen Fakultät.
+- a. der Leistungsausweis gemäss § 42 bezüglich der im letzten Semester neu ausgewiesenen Leistungen,
+- b. der Notenbrief gemäss § 53 Abs. 2 bezüglich der darin ausgewiesenen Leistungen,
+- c. alle übrigen Verfügungen gemäss dieser Rahmenverordnung.
 
-<sup>3</sup> Die Einsprache ist der Studiendekanin oder dem Studiendekan der Philosophischen Fakultät innerhalb von 30 Tagen nach Empfang des Leistungsausweises bzw. des Notenbriefs schriftlich und begründet einzureichen. Der Einspracheentscheid unterliegt dem Rekurs. \*Anerkennung durch die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) gemäss Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 ( LS 410.411).
+<sup>2</sup> Die Einsprache ist der Studiendekanin oder dem Studiendekan innerhalb von 30 Tagen nach Empfang des Leistungsausweises, des Notenbriefs bzw. der Verfügung schriftlich und begründet einzureichen. Der Einspracheentscheid unterliegt dem Rekurs. \*Anerkennung durch die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) gemäss Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 ( LS 410.411).
 
-<sup>4</sup> Die übrigen Verfügungen gemäss dieser Rahmenverordnung unterliegen dem Rekurs.
-
-<sup>5</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
+<sup>3</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
 
 # 7. Abschnitt: Schlussbestimmungen
 
@@ -601,4 +601,5 @@ Alle vor Inkrafttreten dieser Verordnung bereits immatrikulierten Studierenden w
 [^2]: LS 415.456.2.
 [^3]: LS 410.5.
 [^4]: LS 415.31.
-[^5]: OS 76, 121; Begründung siehe ABl 2020-11-27.
+[^5]: Fassung gemäss URB vom 4. November 2024 (OS 80, 13; ABl 2024-11-15). In Kraft seit 1. Februar 2025.
+[^6]: OS 76, 121; Begründung siehe ABl 2020-11-27.
