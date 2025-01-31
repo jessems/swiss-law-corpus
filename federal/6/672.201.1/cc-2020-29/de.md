@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/29"
 title: "Verordnung 1 des EFD vom 4. Dezember 2019 über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2020-29-20240201-de-xml-3.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2020-29-20250201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung 1 des EFD<br>über die Anrechnung ausländischer Quellensteuern
 
-vom 4. Dezember 2019 (Stand am 1. Februar 2024)
+vom 4. Dezember 2019 (Stand am 1. Februar 2025)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -41,15 +41,23 @@ Anhang
 
 # Liste der Vertragsstaaten
 
-(Gilt für die im Jahr 2023 fällig gewordenen Erträge)[^3]
+(Gilt für die im Jahr 2024 fällig gewordenen Erträge)[^3]
 
 Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund der in der nachstehenden Liste[^4] genannten Doppelbesteuerungsabkommen (DBA) anzurechnen.[^5]
 
-| *Vertragsstaaten**<br>*Datum des DBA | Erträge [A1] | Nicht rückforderbare <br>Quellensteuern der Vertragsstaaten in % [A2] |
+| *Vertragsstaaten* <br>Datum des DBA | Erträge [A1] | Nicht rückforderbare Quellensteuern der <br>Vertragsstaaten in % [A2] |
 |---|---|---|
-| Ägypten | Dividenden | 0 [B1] [B3] |
-| 20.5.1987 | Zinsen | 15 [C2] |
+|  | [tab] |  |
+| Ägypten | Dividenden |  |
+| 20.5.1987 | – von Tochtergesellschaften (ab 25 %) | 5 [B3] |
+|  | – übrige Dividenden | 10 [B1] |
+|  | Zinsen | 15 [C2] |
 |  | Lizenzgebühren | 12,5 [D22] |
+| Äthiopien [A4] | Dividenden |  |
+| 29.7.2021 | – von Tochtergesellschaften (ab 25 %) | 5 |
+|  | – übrige Dividenden | 10 [B1] |
+|  | Zinsen | 5 |
+|  | Lizenzgebühren | 5 |
 | Albanien | Dividenden |  |
 | 12.11.1999 | – von Tochtergesellschaften (ab 10 %) | 5 |
 |  | – übrige Dividenden | 8 [B1] |
@@ -65,13 +73,14 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 15 [D6] |
 |  | Vergütungen für technische Unterstützungsleistungen | 10 |
 | Armenien | Dividenden |  |
-| 12.6.2006 | – von Tochtergesellschaften (ab 25 %) | 5 [B5] |
-|  | – übrige Dividenden | 5/10 [B1] [B43] |
+| 12.6.2006 | – von Tochtergesellschaften (ab 50 %) | 0 [B38] |
+|  | – von Tochtergesellschaften (ab 10 %) | 5 [B42] |
+|  | – übrige Dividenden | 5 [B1] [B43] |
 |  | Zinsen | 10 [C29] |
 |  | Lizenzgebühren | 5 |
 | Aserbaidschan | Dividenden |  |
 | 23.2.2006 | – von Tochtergesellschaften (ab 20 %) | 5 [B6] |
-|  | – übrige Dividenden | 10 [B1] |
+|  | – übrige Dividenden | 5 [B1] |
 |  | Zinsen | 10 [C3] [C21] |
 |  | Lizenzgebühren | 10 [D4] |
 | Australien | Dividenden | 0 [B7] |
@@ -101,8 +110,8 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Brasilien | Dividenden | 0 [B14] |
 | 3.5.2018 | Zinsen | 15 [C23] |
 |  | Lizenzgebühren |  |
-|  | [tab]für das Recht auf Benutzung einer Marke | 15 |
-|  | [tab]andere | 10 |
+|  | für das Recht auf Benutzung einer Marke | 15 |
+|  | andere | 10 |
 |  | Vergütungen für technische Dienstleistungen | 10 |
 | Bulgarien | Dividenden |  |
 | 28.10.1991 | – von Tochtergesellschaften (ab 10 %) | 0 |
@@ -175,7 +184,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Island | Dividenden |  |
 | 10.7.2014 | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – übrige Dividenden | 15 |
-|  | [tab]Lizenzgebühren | 5 |
+|  | Lizenzgebühren | 5 |
 | Israel | Dividenden |  |
 | 2.7.2003 | – von Tochtergesellschaften (ab 10 %) | 5 |
 |  | – von Tochtergesellschaften (ab 10 %), jedoch keine ordentliche Besteuerung der ausschüttenden israelischen Gesellschaft | 10 |
@@ -194,7 +203,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Japan | Dividenden |  |
 | 19.1.1971 | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – übrige Dividenden | 10 |
-|  | [tab]Zinsen | 0 [C34] |
+|  | Zinsen | 0 [C34] |
 | Kanada | Dividenden |  |
 | 5.5.1997 | – von Tochtergesellschaften (ab 10 %) | 5 |
 |  | – übrige Dividenden | 15 |
@@ -208,7 +217,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Zinsen | 10 |
 |  | Lizenzgebühren (inkl. Leasing) | 10 [D9] |
 | Katar | Dividenden | 0 [B1] [B2] [B3] |
-| 24.9.2009 | [tab] |  |
+| 24.9.2009 |  |  |
 | Kosovo | Dividenden | 0 [B1] [B3] |
 | 26.5.2017 | Zinsen | 5 |
 | Kirgisistan | Dividenden |  |
@@ -222,11 +231,6 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Zinsen | 10 [C26] |
 |  | Lizenzgebühren | 10 |
 |  | Vergütungen für Dienstleistungen | 10 |
-| Südkorea | Dividenden |  |
-| 12.2.1980 | – von Tochtergesellschaften (ab 10 %) | 5 |
-|  | – übrige Dividenden | 15 |
-|  | Zinsen | 10 [C3] |
-|  | Lizenzgebühren | 5 |
 | Kuwait | Dividenden | 0 [B1] |
 | 16.2.1999 | Zinsen | 0 [C4] |
 |  | Lizenzgebühren | 0 [D2] |
@@ -263,7 +267,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | 25.2.2011 |  |  |
 | Marokko | Dividenden |  |
 | 31.3.1993 | – von Tochtergesellschaften (ab 25 %) | 7 |
-|  | – übrige Dividenden | 13,75 [B1] |
+|  | – übrige Dividenden | 12,5 [B1] |
 |  | Zinsen | 10 [C2] |
 |  | Lizenzgebühren | 10 |
 | Mexiko | Dividenden |  |
@@ -300,10 +304,10 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | 7.9.1987 | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – übrige Dividenden | 15 |
 | Oman | Dividenden |  |
-| 22.5.2015 | – von Tochtergesellschaften (ab 10 %) | 5 |
-|  | – übrige Dividenden | 10 [B1] |
-|  | [tab]Zinsen | 0/5 [C31] |
-|  | [tab]Lizenzgebühren | 8 |
+| 22.5.2015 | – von Tochtergesellschaften (ab 10 %) | 0 |
+|  | – übrige Dividenden | 0 [B1] |
+|  | Zinsen | 0 |
+|  | Lizenzgebühren | 0/8 [D14] |
 | Österreich | Dividenden |  |
 | 30.1.1974 | – von Tochtergesellschaften (ab 20 %) | 0 |
 |  | – übrige Dividenden | 15 |
@@ -334,7 +338,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 5 |
 | Rumänien | Dividenden |  |
 | 25.10.1993 | – von Tochtergesellschaften (ab 25 %) | 0 |
-|  | – übrige Dividenden | 5 [B1] |
+|  | – übrige Dividenden | 8 [B1] |
 |  | Zinsen | 5 [C6] |
 | Russland | Dividenden |  |
 | 15.11.1995 | – von Tochtergesellschaften (ab 20 %) | 5 [B5] |
@@ -345,10 +349,10 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Zinsen | 10 |
 |  | Lizenzgebühren | 5 |
 | Saudi-Arabien | Dividenden |  |
-| [tab]18.2.2018 | – von Tochtergesellschaften (ab 10 %) | [tab] 5 |
-| [tab] | – übrige Dividenden | [tab] 5 [B1] |
-| [tab] | [tab]Zinsen | [tab] 5 [C36] |
-| [tab] | [tab]Lizenzgebühren | [tab]5/7 [D15] |
+| 18.2.2018 | – von Tochtergesellschaften (ab 10 %) | 5 |
+|  | – übrige Dividenden | 5 [B1] |
+|  | Zinsen | 5 [C36] |
+|  | Lizenzgebühren | 5/7 [D15] |
 | Schweden | Dividenden |  |
 | 7.5.1965 | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – übrige Dividenden | 15 |
@@ -359,7 +363,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Singapur | Dividenden | 0 [B23] |
 | 24.02.2011 | Zinsen | 5 [C14] |
 |  | Lizenzgebühren | 5 |
-| Slowakei | Dividenden | 7 [B1] [B24] |
+| Slowakei | Dividenden | 10 [B1] [B24] |
 | 14.2.1997 | Zinsen | 5 [C6] |
 |  | Lizenzgebühren | 5 [D13] |
 | Slowenien | Dividenden |  |
@@ -381,20 +385,25 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | 8.5.2007 | – von Tochtergesellschaften (ab 20 %) | 5 |
 |  | – übrige Dividenden | 15 |
 |  | Zinsen | 5 |
+| Südkorea | Dividenden |  |
+| 12.2.1980 | – von Tochtergesellschaften (ab 10 %) | 5 |
+|  | – übrige Dividenden | 15 |
+|  | Zinsen | 10 [C3] |
+|  | Lizenzgebühren | 5 |
 | Tadschikistan | Dividenden |  |
 | 23.6.2010 | – von Tochtergesellschaften (ab 20 %) | 5 [B40] |
-|  | – übrige Dividenden | 12 [B1] [B40] |
+|  | – übrige Dividenden | 12/15 [B1] [B40] |
 |  | Zinsen | 10 |
 |  | Lizenzgebühren | 5 |
 | Taiwan | Dividenden |  |
-| *(Chinesisches Taipei)* | – von Tochtergesellschaften (ab 20 %) | 10 |
+| (Chinesisches Taipei) | – von Tochtergesellschaften (ab 20 %) | 10 |
 | 8.10.2007 [A3] | – übrige Dividenden | 15 |
 |  | Zinsen | 10 |
 |  | Lizenzgebühren | 10 |
 | Thailand | Dividenden |  |
 | 12.2.1996 | – von Tochtergesellschaften (ab 10 %) | 10 [B27] |
 |  | – übrige Dividenden | 10 [B1] [B27] |
-|  | [tab]Zinsen | 10 [C9] [C19] [C20] |
+|  | Zinsen | 10 [C9] [C19] [C20] |
 |  | Lizenzgebühren (inkl. Leasing) | 10 [D17] [D18] [D19] |
 | Trinidad und Tobago | Dividenden | 10 [B28] |
 | 1.2.1973 | Zinsen | 10 [C2] |
@@ -420,7 +429,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 10 |
 | Ukraine | Dividenden |  |
 | 30.10.2000 | – von Tochtergesellschaften (ab 10 %) | 5 |
-|  | – übrige Dividenden | 15 |
+|  | – übrige Dividenden | 15/5 [B44] |
 |  | Zinsen | 5 |
 |  | Lizenzgebühren | 5 |
 | Ungarn | Dividenden |  |
@@ -468,55 +477,57 @@ A. Allgemein
 
 [3] Zwischen der Schweiz und Taiwan besteht kein DBA. Es besteht lediglich eine private Doppelbesteuerungsvereinbarung. Diese wurde vom Bundesrat am 9. Dezember 2011 anerkannt. Ihre Bestimmungen sind seit dem 1. Januar 2011 anwendbar.
 
+[4] Zahlungen für technische Dienstleistungen sind vom Geltungsbereich des DBA ausgenommen und können nach dem innerstaatlichen Recht der Vertragsstaaten besteuert werden. Die ausländische Quellensteuer wird als Aufwand berücksichtigt. Es erfolgt keine Anrechnung.
+
 B. Dividenden
 
-[1] Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 15 %.
+[1] Berechtigung des Quellenstaats nach dem DBA zur Erhebung einer Quellensteuer von 15 %.
 
-[2] Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 10 %.
+[2] Berechtigung des Quellenstaats nach dem DBA zur Erhebung einer Quellensteuer von 10 %.
 
-[3] Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 5 %.
+[3] Berechtigung des Quellenstaats nach dem DBA zur Erhebung einer Quellensteuer von 5 %.
 
-[4] Argentinien erhebt eine Quellensteuer von 7 % auf Dividenden. Nach DBA wäre Argentinien berechtigt, eine Quellensteuer von 15 % bzw. 10 % bei einer Beteiligung von mindestens 25 % am Kapital zu erheben.
+[4] Argentinien erhebt eine Quellensteuer von 7 % auf Dividenden. Nach dem DBA wäre Argentinien berechtigt, eine Quellensteuer von 15 % bzw. 10 % bei einer Beteiligung von mindestens 25 % am Kapital zu erheben.
 
 [5] Vorausgesetzt, das ausländisch investierte Kapital übersteigt 200 000 Franken oder deren Gegenwert in anderer Währung.
 
-[6] Vorausgesetzt, die getätigten Investitionen betragen mindestens 200 000 US-Dollar.
+[6] Vorausgesetzt, die getätigten Investitionen betragen mindestens 200 000 US‑Dollar.
 
 [7] In gewissen Fällen («unfranked dividends») wird eine Quellensteuer von 30 % erhoben. In diesen Fällen wird eine Anrechnung der ausländischen Quellensteuer von 15 % gewährt, bei Dividenden von Tochtergesellschaften bei einer Beteiligung von mindestens 10 % jedoch nur 5 %, und bei einer Beteiligung von mindestens 80 % wird in der Regel gar keine Anrechnung der ausländischen Quellensteuer gewährt.
 
 [8] Anrechnung der ausländischen Quellensteuer, soweit die chilenische Gutschrift der Steuer erster Kategorie auf der chilenischen zusätzlichen Steuer gewährt wird. Als Bruttobetrag der Dividenden sind die erhaltenen Dividenden zuzüglich 15 % zu verstehen.
 
-[9] Gilt nur, wenn diese Beträge bei der Gewinnermittlung des Schuldners abzugsfähig sind (inkl. Solidaritätszuschlag). Deutschland wäre nach DBA berechtigt, eine Quellensteuer von 30 % zu erheben.
+[9] Gilt nur, wenn diese Beträge bei der Gewinnermittlung des Schuldners abzugsfähig sind (inkl. Solidaritätszuschlag). Deutschland wäre nach dem DBA berechtigt, eine Quellensteuer von 30 % zu erheben.
 
-[10] Ecuador erhebt eine Quellensteuer auf Dividenden, deren Satz in der Regel 10 % beträgt. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben.
+[10] Ecuador erhebt eine Quellensteuer auf Dividenden, deren Satz in der Regel 10 % beträgt. Nach dem DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben.
 
 [11] 10 % auf ausgeschütteten Dividenden von kotierten Gesellschaften, 15 % auf ausgeschütteten Dividenden von Gesellschaften, wenn die Gewinne nicht der Gewinnsteuer unterliegen.
 
-[12] Estland erhebt keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt, eine Quellensteuer auf Dividenden von 10 % bzw. 0 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
+[12] Estland erhebt keine Quellensteuern auf Dividenden. Nach dem DBA wäre es berechtigt, eine Quellensteuer auf Dividenden von 10 % bzw. 0 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
 
 [13] Bei wesentlichen ausländischen Interessen von nicht in der EU ansässigen Personen an der schweizerischen Gesellschaft allenfalls 15 % (Art. 11 Abs. 2 Bst. b Ziff. iii).
 
-[14] Brasilien erhebt zurzeit keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 10 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
+[14] Brasilien erhebt zurzeit keine Quellensteuern auf Dividenden. Nach dem DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 10 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
 
 [15] In der Türkei kann auf den einer schweizerischen Gesellschaft überwiesenen Gewinnen einer Betriebsstätte eine Quellensteuer in Höhe von maximal 5 % («branch profits tax») erhoben werden (nach innerstaatlichem türkischem Recht: 10 %), sofern diese Gewinne in der Schweiz (Sitzstaat des Unternehmens) steuerbefreit sind. Die Steuerbefreiung der Betriebsstätten ist in Artikel 52 des Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer (SR *642.11*) und in den einschlägigen kantonalen Bestimmungen verankert.
 
 [16] Gemäss internem Recht 10 % bei Dividenden, die an nicht ansässige natürliche Personen gezahlt werden.
 
-[17] Keine Quellensteuer für Dividenden aus Beteiligungen ab 50 % und im Mindestwert von 1 Million US-Dollar, sofern die Investition von der Regierung Kasachstans genehmigt worden ist und seitens der Schweiz vollumfänglich garantiert oder versichert ist.
+[17] Keine Quellensteuer für Dividenden aus Beteiligungen ab 50 % und im Mindestwert von 1 Million US‑Dollar, sofern die Investition von der Regierung Kasachstans genehmigt worden ist und seitens der Schweiz vollumfänglich garantiert oder versichert ist.
 
 [18] Wenn die Beteiligung, aufgrund derer die Dividende bezahlt wird, nicht während eines ununterbrochenen Zeitraums von zwei Jahren vor der Zahlung der Dividende gehalten worden ist, beträgt die nicht rückforderbare Steuer 5 %.
 
 [19] Zinsen aus Gewinnobligationen werden wie Dividenden behandelt.
 
-[20] Malaysia erhebt keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 25 % zu erheben.
+[20] Malaysia erhebt keine Quellensteuern auf Dividenden. Nach dem DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 25 % zu erheben.
 
-[21] Malta erhebt zurzeit keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 10 % am Kapital.
+[21] Malta erhebt zurzeit keine Quellensteuern auf Dividenden. Nach dem DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 10 % am Kapital.
 
-[22] Pakistan ist nach DBA berechtigt, eine Quellensteuer von 20 % zu erheben. Dividenden werden in Pakistan zu Sätzen zwischen 0 und 20 % besteuert, weshalb im Einzelfall Anrechnungen von ausländischen Quellensteuern von bis zu 20 % gewährt werden müssen, bzw. von bis zu 10 % bei einer Beteiligung von mindestens 20 % am Kapital.
+[22] Pakistan ist nach dem DBA berechtigt, eine Quellensteuer von 20 % zu erheben. Dividenden werden in Pakistan zu Sätzen zwischen 0 und 20 % besteuert, weshalb im Einzelfall Anrechnungen von ausländischen Quellensteuern von bis zu 20 % gewährt werden müssen, bzw. von bis zu 10 % bei einer Beteiligung von mindestens 20 % am Kapital.
 
-[23] Singapur erhebt auf Dividenden, mit Ausnahme von Dividenden von REIT («Real Estate Investment Trusts»), keine Quellensteuern. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
+[23] Singapur erhebt auf Dividenden, mit Ausnahme von Dividenden von REIT («Real Estate Investment Trusts»), keine Quellensteuern. Nach dem DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
 
-[24] Die Slowakei erhebt eine Quellensteuer von 7 % auf Dividenden, die mit nach dem 1. Januar 2017 erzielten Gewinnen finanziert wurden.
+[24] Die Slowakei erhebt eine Quellensteuer von 10 % auf Dividenden, die an natürliche Personen gezahlt werden. 0 % auf Dividenden, die an juristische Personen gezahlt werden, die aus Gewinnen stammen, die nach dem 1. Januar 2024 erzielt wurden.
 
 [25] Keine Sockelsteuer, wenn die Bedingungen von Artikel 10 Absatz 2 Buchstabe b des DBA und der Absätze II und III des Protokolls erfüllt sind.
 
@@ -528,15 +539,15 @@ B. Dividenden
 
 [29] Keine Anrechnung der ausländischen Quellensteuer für Einkünfte aus den Vereinigten Staaten, die aufgrund von Artikel 10 Absatz 2 (Dividenden, die von einem in den Vereinigten Staaten ansässigen REIT-«Real Estate Investment Trust» gezahlt werden), von Artikel 11 Absatz 6 oder von Artikel 22 des DBA der amerikanischen Quellensteuer zum Satz von 30 % unterliegen.
 
-[30] Venezuela erhebt keine Quellensteuern auf Dividenden, wenn sie aus besteuerten Gewinnen ausbezahlt werden. Nach DBA wäre es berechtigt, eine Quellensteuer von 10 % zu erheben, ausser es besteht eine Beteiligung von 25 % am Kapital.
+[30] Venezuela erhebt keine Quellensteuern auf Dividenden, wenn sie aus besteuerten Gewinnen ausbezahlt werden. Nach dem DBA wäre es berechtigt, eine Quellensteuer von 10 % zu erheben, ausser es besteht eine Beteiligung von 25 % am Kapital.
 
-[31] Die Vereinigten Arabischen Emirate erheben zurzeit keine Quellensteuern auf Dividenden. Nach DBA wären sie berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
+[31] Die Vereinigten Arabischen Emirate erheben zurzeit keine Quellensteuern auf Dividenden. Nach dem DBA wären sie berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
 
-[32] Das Vereinigte Königreich erhebt keine Quellensteuern auf Dividenden, mit Ausnahme von Dividenden von REIT («Real Estate Investment Trusts»). Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 10 % am Kapital.
+[32] Das Vereinigte Königreich erhebt keine Quellensteuern auf Dividenden, mit Ausnahme von Dividenden von REIT («Real Estate Investment Trusts»). Nach dem DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 10 % am Kapital.
 
 [33] Bei Dividenden, die zum Zweck der Wirtschaftsförderung in Vietnam nicht oder zu einem niedrigeren als im DBA vorgesehenen Satz besteuert werden, wird die Anrechnung der ausländischen Quellensteuer entsprechend den im DBA vorgesehenen Sätzen gewährt.
 
-[34] Vietnam wäre nach DBA berechtigt, eine Quellensteuer wie folgt zu erheben: 7 % bei Dividenden an Gesellschaften mit einer Beteiligung ab 50 % an der ausschüttenden Gesellschaft, 10 % bei Dividenden an Gesellschaften mit einer Beteiligung ab 25 % an der ausschüttenden Gesellschaft und 15 % in den übrigen Fällen.
+[34] Vietnam wäre nach dem DBA berechtigt, eine Quellensteuer wie folgt zu erheben: 7 % bei Dividenden an Gesellschaften mit einer Beteiligung ab 50 % an der ausschüttenden Gesellschaft, 10 % bei Dividenden an Gesellschaften mit einer Beteiligung ab 25 % an der ausschüttenden Gesellschaft und 15 % in den übrigen Fällen.
 
 [35] 0 %, wenn die Gesellschaft, welche die Dividenden erhält, direkt und während mindestens zwei Jahren mindestens 25 % des Kapitals an der die Dividenden zahlenden Gesellschaft hält, beide Gesellschaften der Steuer unterstellt sind, ohne von einer Steuer nach Artikel 2 des DBA befreit zu sein, keine dieser Gesellschaften gemäss einem mit einem Drittstaat abgeschlossenen DBA in diesem Drittstaat ansässig ist und beide Gesellschaften die Rechtsform einer Kapitalgesellschaft aufweisen.
 
@@ -544,21 +555,21 @@ B. Dividenden
 
 [37] Auf Dividenden erhebt Peru eine Quellensteuer von 5 %. Gemäss DBA wäre es berechtigt, eine Quellensteuer von 10 % zu erheben (Anwendung Meistbegünstigungsklausel).
 
-[38] …
+[38] Vorausgesetzt, das ausländisch investierte Kapital übersteigt 2 000 000 Franken oder deren Gegenwert in anderer Währung während einer Dauer von 365 Tagen.
 
 [39] 5 %, wenn die Dividenden von einer im Astana Hub ansässigen Gesellschaft bezahlt werden. Die kasachische Steuer beträgt 10 % nach kasachischem Recht, wenn die Dividenden von einer an der kasachischen Börse kotierten Gesellschaft bezahlt werden oder wenn die Anteile seit mehr als drei Jahren gehalten werden und die in Kasachstan ansässige Gesellschaft nicht in der Ausbeutung von Bodenschätzen tätig ist bzw. die Aktiven der Vermögenswerte der in Kasachstan ansässigen Gesellschaft nicht zu mehr als 50 % aus einer Beteiligung an einer in der Ausbeutung von Bodenschätzen tätigen Gesellschaft bestehen.
 
-[40] 15 % bei Auszahlung von Dividenden an nicht ansässige natürliche Personen.
+[40] Gemäss internem Recht 15 % bei Auszahlung von Dividenden an nicht ansässige natürliche Personen.
 
 [41] Auf der Auszahlung der Dividenden, die nach dem 31. Dezember 2017 erzielt wurden, wird keine Quellensteuer erhoben.
 
-[42] …
+[42] Vorausgesetzt, das ausländisch investierte Kapital übersteigt 200 000 Franken oder deren Gegenwert in anderer Währung während einer Dauer von 365 Tagen.
 
-[43] Gemäss internem Recht 5 % bei Dividenden, die an nicht ansässige natürliche Personen gezahlt werden.
+[43] Gemäss internem Recht 5 %.
 
-[44] …
+[44] 5 % auf Dividenden, die von steuerpflichtigen ukrainischen Unternehmen an natürliche Personen gezahlt werden.
 
-[45] Aufgrund der evolutiven Meistbegünstigungsklausel zwischen der Schweiz und Indien hat der Beitritt Litauens bzw. Kolumbiens zur OECD zur Folge, dass im Verhältnis zwischen Indien und der Schweiz der Anspruch auf die Anrechnung der ausländischen Quellensteuer für Dividenden, die ab dem 1. Januar 2021 fällig werden, auf 5 % begrenzt ist.
+[45] Aufgrund der evolutiven Meistbegünstigungsklausel zwischen der Schweiz und Indien hat der Beitritt Litauens bzw. Kolumbiens zur Organisation für wirtschaftliche Zusammenarbeit und Entwicklung zur Folge, dass im Verhältnis zwischen Indien und der Schweiz der Anspruch auf die Anrechnung der ausländischen Quellensteuer für Dividenden, die ab dem 1. Januar 2021 fällig werden, auf 5 % begrenzt ist.
 
 C. Zinsen
 
@@ -568,9 +579,9 @@ C. Zinsen
 
 [3] 5 % auf Zinsen von Bankdarlehen.
 
-[4] Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 10 %.
+[4] Berechtigung des Quellenstaats nach dem DBA zur Erhebung einer Quellensteuer von 10 %.
 
-[5] 0 % auf Zinsen von Obligationen, die von einer öffentlich-rechtlichen Körperschaft emittiert werden, und auf Zinsen, die für ein auf Grund der schweizerischen Bestimmungen über die Exportrisikogarantie gewährtes, garantiertes oder versichertes Darlehen oder einen genehmigten, garantierten oder versicherten Kredit gezahlt werden; 4,95 % für überwiesene Zinsen an internationale nicht ansässige Finanzinstitute.
+[5] 0 % auf Zinsen von Obligationen, die von einer öffentlich-rechtlichen Körperschaft emittiert werden, und auf Zinsen, die für ein aufgrund der schweizerischen Bestimmungen über die Exportrisikogarantie gewährtes, garantiertes oder versichertes Darlehen oder einen genehmigten, garantierten oder versicherten Kredit gezahlt werden; 4,95 % für überwiesene Zinsen an internationale nicht ansässige Finanzinstitute.
 
 [6] 0 % zwischen verbundenen Unternehmen.
 
@@ -618,11 +629,11 @@ C. Zinsen
 
 [28] Es bestehen zahlreiche Befreiungen in Israel. Insbesondere Zinsen für Staatsanleihen und Fremdwährungseinlagen bei Banken werden in Israel nicht besteuert.
 
-[29] 0 % gemäss internem Recht auf Zinsen von gewissen Staatsobligationen in ausländischer Währung. Nach dem DBA 0 % für Kreditverkäufe von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen und ausserdem auf Darlehen, die von einer Bank gewährt werden.
+[29] 0 % gemäss internem Recht auf Zinsen von gewissen Staatsobligationen in ausländischer Währung. Nach dem DBA 0 % für Kreditverkäufe von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen, ausserdem auf Darlehen, die von einer Bank gewährt werden und Zinszahlung an die Regierung des anderen Staates, seine politischen Unterabteilungen oder lokalen Körperschaften oder seine Zentralbank.
 
 [30] Der italienische Quellensteuersatz ist in gewissen Fällen, wie z. B. für Zinsen aus gewissen Obligationen, niedriger als 12,5 %.
 
-[31] Nach omanischem Recht wird eine Quellenteuer von 10 % erhoben, die durch das DBA auf höchstens 5 % beschränkt wird und in gewissen Fällen gar nicht erhoben werden darf (u. a. bei Darlehen zwischen Gesellschaften, Zinsen für Kreditkauf oder Bankdarlehen).
+[31] …
 
 [32] 0 % für Zinsen auf Staatsobligationen.
 
@@ -638,7 +649,7 @@ D. Lizenzgebühren
 
 [1] …
 
-[2] Berechtigung des Quellenstaates nach DBA zur Erhebung einer Quellensteuer von 10 %.
+[2] Berechtigung des Quellenstaates nach dem DBA zur Erhebung einer Quellensteuer von 10 %.
 
 [3] 5 % für Leasingzahlungen.
 
@@ -662,7 +673,7 @@ D. Lizenzgebühren
 
 [13] 0 % zwischen verbundenen Unternehmen.
 
-[14] …
+[14] 0 % für Vergütungen zur Benutzung von Schiffen, Flugzeugen und Flugzeugmotoren.
 
 [15] 5 % auf Zahlungen für die Nutzung von gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstung und 7 % für übrige Lizenzgebühren.
 
@@ -694,6 +705,6 @@ E. Dienstleistungsvergütungen
 
 [^1]: SR 672.201
 [^2]: [AS 1967 1711; 1981 1999 Ziff. I; 1988 604; 2001 1065; 2012 5983; 2019 167]
-[^3]: Für die 2022 fällig gewordenen Erträge siehe AS 2022 848.
+[^3]: Für die 2023 fällig gewordenen Erträge siehe AS 2023 812.
 [^4]: Die vorliegende Übersicht hält die nicht rückforderbaren Quellensteuern aufgrund der von der Schweiz abgeschlossenen Doppelbesteuerungsabkommen fest. Art. 9 des Abkommens vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten (SR 0.641.926.81) sieht unter bestimmten Voraussetzungen ein ausschliessliches Besteuerungsrecht im Ansässigkeitsstaat der empfangenden Person für zwischen verbundenen Gesellschaften gezahlte Dividenden, Zinsen und Lizenzgebühren vor. Eine schweizerische Gesellschaft, die aufgrund von Art. 9 dieses Abkommens von der ausländischen Quellensteuer befreite Dividenden, Zinsen, Lizenzgebühren vereinnahmt, kann für diese Einkünfte keine Anrechnung an die Schweizer Steuern geltend machen.
 [^5]: Die Anmerkungen finden sich am Schluss der Liste.

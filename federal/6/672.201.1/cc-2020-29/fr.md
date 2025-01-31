@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/29"
 title: "Ordonnance 1 du DFF du 4 décembre 2019 relative à l'imputation d'impôts étrangers prélevés à la source"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-29-20240201-fr-xml-3.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-29-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance 1 du DFF<br>relative à l’imputation d’impôts étrangers prélevés<br>à la source
 
-du 4 décembre 2019 (État le 1<sup>er</sup> février 2024)
+du 4 décembre 2019 (État le 1<sup>er</sup> février 2025)
 
 Le Département fédéral des Finances (DFF),
 
@@ -41,11 +41,11 @@ Annexe
 
 # Liste des États contractants
 
-(valable pour les revenus échus au cours de l’année 2023)[^3]
+(valable pour les revenus échus au cours de l’année 2024)[^3]
 
 Les montants d’impôts prélevés à la source non récupérables doivent actuellement être appliqués sur la base des conventions contre les doubles impositions mentionnées dans la liste ci-dessous[^4]<sup>,</sup>[^5].
 
-| *États contractants**<br>*Date de la convention | Revenus [A1] | Impôts à la source non récupérables <br>des États contractants en % [A2] |
+| *États contractants**<br>*Date de la convention | Revenus [A1] | Impôts à la source <br>non récupérables <br>des États contractants en % [A2] |
 |---|---|---|
 | Afrique du Sud | Dividendes |  |
 | 8.5.2007 | – de filiales (dès 20 %) | 5 |
@@ -69,15 +69,16 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | Arabie saoudite | Dividendes |  |
 | 18.2.2018 | – de filiales (dès 10 %) | 5 |
 |  | – autres | 5 [B1] |
-|  | [tab]Intérêts | 5 [C36] |
-|  | [tab]Redevances de licences | 5/7 [D15] |
+|  | Intérêts | 5 [C36] |
+|  | Redevances de licences | 5/7 [D15] |
 | Argentine | Dividendes | 7 [B4] |
 | 20.3.2014 | Intérêts | 12 |
 |  | Redevances de licences | 15 [D6] |
 |  | Rémunérations pour fourniture d’assistance technique | 10 |
 | Arménie | Dividendes |  |
-| 12.6.2006 | – de filiales (dès 25 %) | 5 [B5] |
-|  | – autres | 5/10 [B1] [B43] |
+| 12.6.2006 | – de filiales (dès 50 %) | 0 [B38] |
+|  | – de filiales (dès 10 %) | 5 [B42] |
+|  | – autres | 5 [B1] [B43] |
 |  | Intérêts | 10 [C29] |
 |  | Redevances de licences | 5 |
 | Australie | Dividendes | 0 [B7] |
@@ -88,7 +89,7 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 |  | – autres | 15 |
 | Azerbaïdjan | Dividendes |  |
 | 23.2.2006 | – de filiales (dès 20 %) | 5 [B6] |
-|  | – autres | 10 [B1] |
+|  | – autres | 5 [B1] |
 |  | Intérêts | 10 [C3] [C21] |
 | Bahreïn | Dividendes |  |
 | 23.11.2019 | – de filiales (dès 10 %) | 0 [B3] |
@@ -161,8 +162,10 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | Danemark | Dividendes |  |
 | 23.11.1973 | – de filiales (dès 10 %) | 0 |
 |  | – autres | 15 |
-| Égypte | Dividendes | 0 [B1] [B3] |
-| 20.5.1987 | Intérêts | 15 [C2] |
+| Égypte | Dividendes |  |
+| 20.5.1987 | – de filiales (dès 25 %) | 5 [B3] |
+|  | – autres | 10 [B1] |
+|  | Intérêts | 15 [C2] |
 |  | Redevances de licences | 12,5 [D22] |
 | Émirats arabes unis | Dividendes | 0 [B31] |
 | 6.10.2011 |  |  |
@@ -178,6 +181,11 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | États-Unis | Dividendes |  |
 | 2.10.1996 | – de filiales (dès 10 %) | 5 [B29] |
 |  | – autres | 15 [B29] |
+| Éthiopie [A4] | Dividendes |  |
+| 29.7.2021 | – de filiales (dès 25%) | 5 |
+|  | – autres | 10 [B1] |
+|  | Intérêts | 5 |
+|  | Redevances de licences | 5 |
 | Finlande | Dividendes |  |
 | 16.12.1991 | – de filiales (dès 10 %) | 0 |
 |  | – autres | 10 |
@@ -218,11 +226,11 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | 27.10.2002 | – de filiales (dès 15 %) | 0 [B3] |
 |  | – autres | 0 [B1] |
 |  | Intérêts | 0 [C4] |
-|  | Redevances de licences | de 5 à 7.5 [D25] |
+|  | Redevances de licences | de 5 à 7,5 [D25] |
 | Islande | Dividendes |  |
 | 10.7.2014 | – de filiales (dès 10 %) | 0 |
 |  | – autres | 15 |
-|  | [tab]Redevances de licences | 5 |
+|  | Redevances de licences | 5 |
 | Israël | Dividendes |  |
 | 2.7.2003 | – de filiales (dès 10 %) | 5 |
 |  | – de filiales (dès 10 %), dans les cas où la société israélienne distributrice n’est pas imposée ordinairement | 10 |
@@ -241,7 +249,7 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | Japon | Dividendes |  |
 | 19.1.1971 | – de filiales (dès 10 %) | 0 |
 |  | – autres | 10 |
-|  | [tab]Intérêts | 0 [C34] |
+|  | Intérêts | 0 [C34] |
 | Kazakhstan | Dividendes |  |
 | 21.10.1999 | – de filiales (dès 10 %) | 5 [B17] [B39] |
 |  | – autres | 10/15 [B39] |
@@ -290,7 +298,7 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | 25.2.2011 |  |  |
 | Maroc | Dividendes |  |
 | 31.3.1993 | – de filiales (dès 25 %) | 7 |
-|  | – autres | 13,75 [B1] |
+|  | – autres | 12,5 [B1] |
 |  | Intérêts | 10 [C2] |
 |  | Redevances de licences | 10 |
 | Mexique | Dividendes |  |
@@ -320,10 +328,10 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | 6.6.1980 | Intérêts | 10 [C16] |
 |  | Redevances de licences | 10 |
 | Oman | Dividendes |  |
-| 22.5.2015 | – de filiales (dès 10 %) | 5 |
-|  | – autres | 10 [B1] |
-|  | Intérêts | 0/5 [C31] |
-|  | Redevances de licences | 8 |
+| 22.5.2015 | – de filiales (dès 10 %) |  |
+|  | – autres | 0 [B1] |
+|  | Intérêts | 0 |
+|  | Redevances de licences | 0/8 [D14] |
 | Ouzbékistan | Dividendes |  |
 | 3.4.2002 | – de filiales (dès 20 %) | 5 |
 |  | – autres | 0/5 [B1] [B36] |
@@ -339,8 +347,8 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | 26.2.2010 | – de filiales (dès 10 %) | 0 |
 |  | – autres | 15 |
 | Pérou | Dividendes | 5 [B37] |
-| 21.9.2012 | [tab]Intérêts | 10 [C25] |
-|  | [tab]Redevances de licences | 15 |
+| 21.9.2012 | Intérêts | 10 [C25] |
+|  | Redevances de licences | 15 |
 |  | Rémunérations pour l’assistance technique et des services numériques | 10 |
 | Philippines | Dividendes |  |
 | 24.6.1998 | – de filiales (dès 10 %) | 10 |
@@ -358,10 +366,10 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 |  | Intérêts | 10 [C33] |
 |  | Redevances de licences | 5 |
 | Qatar | Dividendes | 0 [B1] [B2] [B3] |
-| 24.9.2009 | [tab] |  |
+| 24.9.2009 |  |  |
 | Roumanie | Dividendes |  |
 | 25.10.1993 | – de filiales (dès 25 %) | 0 |
-|  | – autres | 5 [B1] |
+|  | – autres | 8 [B1] |
 |  | Intérêts | 5 [C6] |
 | Royaume-Uni | Dividendes | 0 [B32] |
 | 8.12.1977 |  |  |
@@ -375,7 +383,7 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 | Singapour | Dividendes | 0 [B23] |
 | 24.2.2011 | Intérêts | 5 [C14] |
 |  | Redevances de licences | 5 |
-| Slovaquie | Dividendes | 7 [B1] [B24] |
+| Slovaquie | Dividendes | 10 [B1] [B24] |
 | 14.2.1997 | Intérêts | 5 [C6] |
 |  | Redevances de licences | 5 [D13] |
 | Slovénie | Dividendes |  |
@@ -394,7 +402,7 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 |  | – autres | 15 |
 | Tadjikistan | Dividendes |  |
 | 23.6.2010 | – de filiales (dès 20 %) | 5 [B40] |
-|  | – autres | 12 [B1] [B40] |
+|  | – autres | 12/15 [B1] [B40] |
 |  | Intérêts | 10 |
 |  | Redevances de licences | 5 |
 | Taïwan | Dividendes |  |
@@ -431,7 +439,7 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 |  | Bénéfices distribués d’un établissement stable | 5 [B15] |
 | Ukraine | Dividendes |  |
 | 30.10.2000 | – de filiales (dès 10 %) | 5 |
-|  | – autres | 15 |
+|  | – autres | 15/5 [B44] |
 |  | Intérêts | 5 |
 |  | Redevances de licences | 5 |
 | Uruguay | Dividendes |  |
@@ -451,11 +459,10 @@ Les montants d’impôts prélevés à la source non récupérables doivent actu
 |  | Redevances de licences (*leasing* inclus) |  |
 |  | – payées à des sociétés | 10 [D10] |
 |  | – payées à des personnes physiques | 5 [D2] [D10] |
-|  | [tab] |  |
 | Zambie | Dividendes |  |
 | 29.8.2017 | – de filiales (dès 10 %) | 5 |
 |  | – autres | 15 |
-|  | [tab]Intérêts | 10 |
+|  | Intérêts | 10 |
 |  | Redevances de licences | 5 |
 
 Notes
@@ -467,6 +474,8 @@ A. Général
 [2] Les taux d’impôt sont valables pour les cas normaux. Dans quelques cas, les taux effectifs sont inférieurs; quelques législations prévoient pour certains revenus des exonérations ou des réductions d’impôt; dans ces cas, l’imputation des impôts étrangers prélevés à la source n’est accordée que pour l’impôt effectivement prélevé. Font exception l’Égypte [C2, D22], la Jamaïque [C2, D8, E2], la Malaisie [C24, D11], le Maroc [C2], la Thaïlande [B27, C20, D19], Trinité-et-Tobago [C2], la Tunisie [D8] et le Vietnam [B33, C12, D10].
 
 [3] Il n’existe pas de convention entre la Suisse et Taïwan (Taipei chinois). Il existe seulement un accord privé contre les doubles impositions qui a été reconnu par le Conseil fédéral le 9 décembre 2011. Ses dispositions sont applicables depuis le 1<sup>er</sup> janvier 2011.
+
+[4] Les paiements pour des prestations de services techniques sont exclus du champ d’application de la convention et peuvent être imposés conformément au droit interne des États contractants. L’impôt étranger prélevé à la source est considéré comme une charge. Il n’y a pas d’imputation.
 
 B. Dividendes
 
@@ -516,7 +525,7 @@ B. Dividendes
 
 [23] Singapour ne perçoit aucun impôt à la source sur les dividendes, à l’exception des dividendes des REITs (*Real Estate Investment Trusts*). En vertu de la convention, Singapour aurait le droit de prélever un impôt à la source de 15 %, respectivement de 5 % pour une participation d’au moins 10 % au capital.
 
-[24] La Slovaquie prélève un impôt à la source de 7 % sur les dividendes issus de bénéfices postérieurs au 1<sup>er</sup> janvier 2017.
+[24] La Slovaquie prélève un impôt à la source de 10 % sur les dividendes versés à des personnes physiques. 0 % sur les dividendes versés à des personnes morales et issus de bénéfices réalisés après le 1<sup>er</sup> janvier 2024.
 
 [25] Pas d’impôt résiduel si les conditions de l’art. 10, par. 2, let. b, de la convention et des paragraphes II et III du protocole sont remplies.
 
@@ -544,21 +553,21 @@ B. Dividendes
 
 [37] Le Pérou prélève un impôt à la source de 5 % sur les dividendes. Selon la convention, il aurait le droit de prélever un impôt à la source de 10 % (application d’une clause de la nation la plus favorisée).
 
-[38] …
+[38] À condition que le capital étranger investi excède 2 000 000 CHF, ou cette valeur convertie en une autre monnaie, et la participation est détenue durant au moins 365 jours.
 
-[39] 5 % si les dividendes sont versés par une société résidente dans l’*Astana Hub.* 10 %, selon le droit kazakh, lorsque la participation au titre de laquelle le dividende est payé se réfèrent à une société cotée à la bourse du Kazakhstan ou ses actions sont détenues depuis plus de trois ans, la société résidente au Kazakhstan n’est pas considérée comme une société active dans l’exploitation du sous-sol et, le cas échéant, la participation d’une société active dans l’exploitation du sous-sol dans les actifs de la société résidente ne dépasse pas 50 %.
+[39] 5 % si les dividendes sont versés par une société résidente dans *l’Astana Hub. 10* %, selon le droit kazakh, lorsque la participation au titre de laquelle le dividende est payé se réfèrent à une société cotée à la bourse du Kazakhstan ou ses actions sont détenues depuis plus de trois ans, la société résidente au Kazakhstan n’est pas considérée comme une société active dans l’exploitation du sous-sol et, le cas échéant, la participation d’une société active dans l’exploitation du sous-sol dans les actifs de la société résidente ne dépasse pas 50 %.
 
-[40] 15 % dans le cas de dividendes payés à des personnes physiques non résidentes.
+[40] Selon le droit interne, 15 % dans le cas de dividendes payés à des personnes physiques non résidentes.
 
 [41] Il n’y a aucun impôt à la source prélevé sur le paiement de dividendes issus de bénéfices postérieurs au 31 décembre 2017.
 
-[42] …
+[42] À condition que le capital étranger investi excède 200 000 CHF, ou cette valeur convertie en une autre monnaie, monnaie, et la participation est détenue durant au moins 365 jours.
 
-[43] Selon le droit interne, 5 % dans le cas de dividendes payés à des personnes physiques non résidentes.
+[43] Selon le droit interne, 5 %.
 
-[44] …
+[44] 5 % sur les dividendes versés à des personnes physiques par des entreprises contribuables ukrainiennes.
 
-[45] En raison de la clause évolutive de la nation la plus favorisée entre la Suisse et l’Inde, l’adhésion de la Lituanie respectivement de la Colombie à l’OCDE a pour conséquence que, s’agissant des relations entre l’Inde et la Suisse, le droit à l’imputation de l’impôt étranger prélevé à la source pour les dividendes dus à partir du 1<sup>er</sup> janvier 2021 est limité à 5 %.
+[45] En raison de la clause évolutive de la nation la plus favorisée entre la Suisse et l’Inde, l’adhésion de la Lituanie respectivement de la Colombie à l’Organisation de coopération et de développement économiques a pour conséquence que, s’agissant des relations entre l’Inde et la Suisse, le droit à l’imputation de l’impôt étranger prélevé à la source pour les dividendes dus à partir du 1<sup>er</sup> janvier 2021 est limité à 5 %.
 
 C. Intérêts
 
@@ -582,7 +591,7 @@ C. Intérêts
 
 [10] 0 % pour les intérêts payés en relation avec une vente à crédit d’un équipement industriel, commercial ou scientifique ou en relation avec la vente à crédit d’une marchandise. 1 %, 5 % ou 10 % pour des intérêts sur certaines obligations; 8,25 % pour les intérêts versés sur des prêts accordés par des institutions financières étrangères en vue de financer l’acquisition d’équipements et pour les intérêts versés par une société holding sur des prêts accordés par des institutions financières étrangères en vue de financer l’acquisition de participations.
 
-[11] 0 % pour les intérêts payés en relation avec une vente à crédit d’un équipement industriel, commercial ou scientifique ou en relation avec la vente à crédit d’une marchandise d’une entreprise à une autre entreprise ainsi que pour les intérêts payés sur un prêt bancaire consenti pour une durée d’au moins trois ans en vue de financer des projets d’investissement. 7 % sur les intérêts payés par des institutions financières sur des dépôts en monnaie uruguayenne ou sur des *indexed units* dont l’échéance est supérieure à un an; 7 % sur des intérêts d’obligations avec une échéance supérieure à 3 ans émises au moyen d’une souscription publique et cotées en bourse; 7 % sur des certificats de revenu émis par des trusts financiers («*fideicomisos financieros*») par souscription publique et qui sont cotés, lorsque leur durée excède 3 ans; 7 % sur des intérêts de dépôts d’une durée d’une année ou inférieure à une année.
+[11] 0 % pour les intérêts payés en relation avec une vente à crédit d’un équipement industriel, commercial ou scientifique ou en relation avec la vente à crédit d’une marchandise d’une entreprise à une autre entreprise ainsi que pour les intérêts payés sur un prêt bancaire consenti pour une durée d’au moins trois ans en vue de financer des projets d’investissement. 7 % sur les intérêts payés par des institutions financières sur des dépôts en monnaie uruguayenne ou sur des *indexed units* dont l’échéance est supérieure à un an; 7 % sur des intérêts d’obligations avec une échéance supérieure à 3 ans émises au moyen d’une souscription publique et cotées en bourse; 7 % sur des certificats de revenu émis par des trusts financiers (*«fideicomisos financieros»*) par souscription publique et qui sont cotés, lorsque leur durée excède 3 ans; 7 % sur des intérêts de dépôts d’une durée d’une année ou inférieure à une année.
 
 [12] L’imputation de l’impôt étranger prélevé à la source est accordée aux taux prévus dans la convention pour les intérêts qui ne sont pas imposés au Vietnam, ou qui sont imposés à un taux inférieur à celui prévu dans la convention à des fins de promotion économique.
 
@@ -618,11 +627,11 @@ C. Intérêts
 
 [28] De nombreuses exonérations existent en Israël. En particulier, les intérêts pour les obligations d’État et de dépôts bancaires en monnaie étrangère ne sont pas imposés en Israël.
 
-[29] 0 % selon le droit interne sur les intérêts de certaines obligations d’État en devise étrangère. En vertu de la convention, 0 % sur la vente à crédit d’un équipement industriel, commercial ou scientifique et sur tout prêt accordé par une banque.
+[29] 0 % selon le droit interne sur les intérêts de certaines obligations d’État en devise étrangère. En vertu de la convention, 0 % sur la vente à crédit d’un équipement industriel, commercial ou scientifique, sur tout prêt accordé par une banque et sur les intérêts payés au gouvernement, à l’une de ses subdivisions politiques ou collectivités locales ou à la banque centrale de cet autre État.
 
 [30] Le taux de l’impôt à la source italien est dans certains cas, par ex. pour les intérêts de certaines obligations, inférieur à 12,5 %.
 
-[31] Oman prélève un impôt à la source de 10 %, lequel est limité à 5 % au maximum par la convention. Dans certains cas, l’impôt à la source ne peut pas être prélevé (notamment pour des intérêts sur prêts entre sociétés, liés à des achats à crédit ou sur des prêts bancaires).
+[31] …
 
 [32] 0 % pour les intérêts d’obligations d’État.
 
@@ -632,7 +641,7 @@ C. Intérêts
 
 [35] 0 % pour les intérêts d’obligations en vertu du droit interne (jusqu’au 31.12.2024).
 
-[36] Dans certains cas, la convention empêche l’Arabie saoudite de prélever un impôt à la source sur les intérêts (par ex. pour des intérêts liés à des achats à crédit, sur prêts entre sociétés ou sur des prêts d’institutions financières).
+[36] Dans certains cas, la convention empêche l*’*Arabie saoudite de prélever un impôt à la source sur les intérêts (par ex. pour des intérêts liés à des achats à crédit, sur prêts entre sociétés ou sur des prêts d*’*institutions financières).
 
 D. Redevances de licences
 
@@ -662,7 +671,7 @@ D. Redevances de licences
 
 [13] 0 % entre entreprises associées.
 
-[14] …
+[14] 0 % pour les redevances pour l’utilisation de bateaux, d’avions et de moteurs d’avion.
 
 [15] 5 % sur des paiements pour l’utilisation d’équipements dans le domaine industriel, commercial ou scientifique et 7 % pour les autres redevances de licences.
 
@@ -672,7 +681,7 @@ D. Redevances de licences
 
 [18] 5 % pour les redevances de licences d’œuvres littéraires, artistiques ou scientifiques.
 
-[19] L’imputation de l’impôt étranger prélevé à la source est accordée à concurrence de 10 % pour les redevances de licences qui sont exonérées de l’impôt thaïlandais ou imposées à un taux inférieur à celui prévu dans la convention en application de l’*Investment Promotion Act* (B.E. 2520), du *Revenue Code* (B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la promotion économique.
+[19] L’imputation de l’impôt étranger prélevé à la source est accordée à concurrence de 10 % pour les redevances de licences qui sont exonérées de l’impôt thaïlandais ou imposées à un taux inférieur à celui prévu dans la convention en application de l’*Investment Promotion*Act (B.E. 2520), du *Revenue Code* (B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la promotion économique.
 
 [20] …
 
@@ -694,6 +703,6 @@ E. Rémunérations pour prestations de services
 
 [^1]: RS 672.201
 [^2]: [RO 1967 1759; 1981 1999 ch. I; 1988 604; 2001 1065; 2012 5983; 2019 167]
-[^3]: Pour les revenus échus en 2022, voir RO 2022 848.
+[^3]: Pour les revenus échus en 2023, voir RO 2023 812.
 [^4]: Cette liste présente les impôts à la source non récupérables sur la base des conventions contre les doubles impositions conclues par la Suisse. Sous certaines conditions, l’art. 9 de l’accord du 26 oct. 2004 entre la Confédération suisse et l’Union européenne sur l’échange automatique d’informations relatives aux comptes financiers en vue d’améliorer le respect des obligations fiscales au niveau international (RS 0.641.926.81) prévoit une imposition exclusive dans l’État de résidence de la personne qui reçoit des dividendes, intérêts ou redevances de licence payés entre des entreprises associées. Une société suisse qui reçoit des dividendes, intérêts ou redevances de licence exonérés de l’impôt étranger à la source sur la base de l’art. 9 de cet accord ne peut pas faire valoir d’imputation d’impôt.
 [^5]: Les notes se trouvent à la fin de la liste.
