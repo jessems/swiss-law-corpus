@@ -1,25 +1,25 @@
 ---
 jurisdiction: "LU"
 number: "546h"
-title: "Reglement über den Zertifikatslehrgang CAS «Rehabilitation Management and Clinical Rehabilitation» der Universität Luzern, des Schweizer Paraplegiker Zentrums und der Schweizerischen Unfallversicherungsanstalt"
+title: "Reglement über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/546h/versions/4103/show_as_json"
+version: "2025-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546h/versions/4385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34346"
 format: "lexwork"
 ---
 
 546h
 
-Reglement<br>über den Zertifikatslehrgang CAS «Rehabilitation Management and Clinical Rehabilitation» der Universität Luzern, des Schweizer Paraplegiker Zentrums und der Schweizerischen Unfallversicherungsanstalt
+Reglement<br>über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital \*
 
-vom 23.06.2023 (Stand 01.08.2023)
+vom 23.06.2023 (Stand 01.02.2025)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+gestützt auf § 12 Absatz 2b des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1]),
 
-auf Antrag des Senats,
+auf Antrag des Senats, \*
 
 beschliesst:
 
@@ -27,9 +27,9 @@ beschliesst:
 
 ###### § 1 Zweck und Lernziele
 
-<sup>1</sup> Das universitäre Weiterbildungsangebot CAS «Rehabilitation Management and Clinical Rehabilitation» ist ein Zertifikatslehrgang der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern (Fakultät) in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum (SPZ) und der Schweizerischen Unfallversicherungsanstalt (Suva).
+<sup>1</sup> Das universitäre Weiterbildungsangebot CAS «Rehabilitationsmanagement» ist ein Zertifikatslehrgang der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern (Fakultät) in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum (SPZ), der Schweizerischen Unfallversicherungsanstalt (Suva) und dem Luzerner Kantonsspital (LUKS). \*
 
-<sup>2</sup> Ziel dieses Zertifikatslehrgangs ist es, qualifizierte Personen aus Gesundheitsversorgung, Management, Forschung und Lehre auf wissenschaftlich hohem Niveau und praxisorientiert im Bereich des Managements in der Rehabilitation und im Bereich der klinischen Rehabilitation mit den Schwerpunkten Rehabilitation im Gesundheitssystem, Funktionsfähigkeit und interdisziplinäre und interprofessionelle Versorgung weiterzubilden.
+<sup>2</sup> Ziel des Zertifikatslehrgangs ist es, die Teilnehmenden zu befähigen, eine aktive und führende Rolle als Spezialistin oder Spezialist für Rehabilitationsmanagement entlang des Patientenpfades in einem interprofessionellen Rehabilitationssetting zu übernehmen sowie Partnerschaften und ein Netzwerk im Schweizer Gesundheits- und Rehabilitationssektor aufzubauen. \*
 
 <sup>3</sup> Der erfolgreiche Abschluss befähigt Absolvierende, eine aktive und führende Rolle als Spezialistin oder Spezialist im Management in der Rehabilitation und in der klinischen Rehabilitation in einem interprofessionellen Rehabilitationssetting verantwortungsvoll einzunehmen.
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Einzelheiten können in der Wegleitung zum Zertifikatslehrgang geregelt werden.
 
-<sup>3</sup> Soweit dieses Reglement keine Bestimmungen enthält, gilt das Rahmenreglement für das Weiterbildungsangebot der Universität Luzern[^2].
+<sup>3</sup> Soweit dieses Reglement keine Bestimmungen enthält, gilt das Rahmenreglement für das Weiterbildungsangebot an der Universität Luzern[^2]. \*
 
 # 2 Organisation und Zulassung
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 4 Studienleitung
 
-<sup>1</sup> Die Studienleitung des Zertifikatslehrgangs setzt sich paritätisch aus je einer Person der Universität Luzern, des SPZ und der Suva zusammen. Die Mitglieder der Studienleitung werden von der Fakultätsversammlung für vier Jahre gewählt. Wiederwahl ist zulässig. Die Studienleitung kann weitere Mitglieder als Beisitzerinnen oder Beisitzer ernennen.
+<sup>1</sup> Die Studienleitung des Zertifikatslehrgangs setzt sich paritätisch aus je einer Person der Universität Luzern, des SPZ, der Suva und des LUKS zusammen. Die Mitglieder der Studienleitung werden von der Fakultätsversammlung für vier Jahre gewählt. Die Wiederwahl ist möglich. Die Studienleitung kann weitere Mitglieder als Beisitzerinnen oder Beisitzer ernennen. \*
 
 <sup>2</sup> Die Studienleitung konstituiert sich selbst. Das Präsidium der Studienleitung wird durch die Universität Luzern gestellt.
 
@@ -58,7 +58,7 @@ beschliesst:
 - a. Ausrichtung, Weiterentwicklung und wissenschaftliche Qualitätssicherung des Zertifikatlehrgangs,
 - b. Entscheid über den Zertifikatslehrgang und über die Anrechnung und Zuordnung von ECTS-Punkten,
 - c. Zulassung von Teilnehmenden,
-- d. Genehmigung des Budgets, der Honorare für die Dozierenden, der Jahresrechnung, des Jahresberichts zuhanden des SPZ, der Suva und der Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- d. \* Genehmigung des Budgets, der Honorare für die Dozierenden, der Jahresrechnung, des Jahresberichts zuhanden des SPZ, der Suva, des LUKS und der Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
 - e. Entscheid bei Unkorrektheiten bei Leistungsnachweisen,
 - f. Antrag an die Fakultät zur Verleihung der Titel,
 - g. Vorschlag an die Fakultät für die Wahl der Mitglieder der Studienleitung,
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>4</sup> Die Studienleitung ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
 
-<sup>5</sup> Die Studienleitung setzt ein Advisory Board ein; bei der Auswahl der Mitglieder des Advisory Boards wird eine ausgewogene Vertretung aller am Zertifikatlehrgang beteiligten Professionen angestrebt. Die Mitglieder unterstützen den Zertifikatlehrgang durch konzeptuelle Beratung, mit ihrem Netzwerk und gegebenenfalls als Dozierende.
+<sup>5</sup> Die Studienleitung setzt einen Expertenbeirat ein; bei der Auswahl der Mitglieder des Expertenbeirats wird eine ausgewogene Vertretung aller am Zertifikatlehrgang beteiligten Professionen angestrebt. Die Mitglieder unterstützen den Zertifikatlehrgang durch konzeptuelle Beratung, mit ihrem Netzwerk und gegebenenfalls als Dozierende. \*
 
 ###### § 5 Programmleitung
 
@@ -88,7 +88,7 @@ beschliesst:
 
 ###### § 6 Lehrkörper
 
-<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern, des SPZ und der Suva als auch aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Rehabilitation und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach fachlichen und didaktischen Kriterien erfolgt.
+<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern, des SPZ, der Suva und des LUKS als auch aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Rehabilitation und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach fachlichen und didaktischen Kriterien erfolgt. \*
 
 <sup>2</sup> Für die Dozierenden der Universität Luzern besteht keine Verpflichtung und kein Anspruch zur Mitwirkung am Zertifikatslehrgang.
 
@@ -162,13 +162,13 @@ beschliesst:
 
 ###### § 13 Certificate of Advanced Studies (CAS)
 
-<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Rehabilitation Management and Clinical Rehabilitation der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 12 ECTS-Punkten nachgewiesen werden.
+<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Rehabilitationsmanagement der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 12 ECTS-Punkten nachgewiesen werden. \*
 
 <sup>2</sup> Ein Diploma Supplement wird mit dem Abschluss ausgestellt; es gibt Aufschluss über Inhalt und Umfang des Studiengangs sowie über die Thematik der schriftlichen Arbeit.
 
 ###### § 14 Abschlussurkunde
 
-<sup>1</sup> Die Abschlussurkunde wird im Namen der Fakultät ausgestellt. Das Zertifikat enthält die Unterschriften aller drei Mitglieder der Studienleitung.
+<sup>1</sup> Die Abschlussurkunde wird im Namen der Fakultät ausgestellt. Das Zertifikat enthält die Unterschriften aller vier Mitglieder der Studienleitung. \*
 
 <sup>2</sup> Wer den Zertifikatslehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die bestandenen Leistungsnachweise (Academic Record).
 
@@ -184,15 +184,15 @@ beschliesst:
 
 <sup>4</sup> Die Höhe der Honorare der Dozierenden wird im Rahmen der durch den Universitätsrat verabschiedeten Richtlinie für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern[^4] von der Studienleitung festgelegt.
 
-<sup>5</sup> Die beanspruchten Querschnittsleistungen der Universität Luzern im Sinne von § 22 Absatz 4 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^5] werden durch eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren abgegolten, jene des SPZ und der Suva gemäss den entsprechenden Vereinbarungen.
+<sup>5</sup> Die beanspruchten Querschnittsleistungen der Universität Luzern im Sinne von § 22 Absatz 4 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^5] werden durch eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren abgegolten, jene des SPZ, der Suva und des LUKS gemäss den entsprechenden Vereinbarungen. \*
 
 ###### § 16 Ertragsüberschuss und Defizit
 
-<sup>1</sup> Wird ein Ertragsüberschuss erzielt, werden davon 20 Prozent abgegrenzt und eingesetzt:
+<sup>1</sup> Wird ein Ertragsüberschuss erzielt, können davon 70 Prozent abgegrenzt und folgendermassen eingesetzt werden: \*
 
-- a. als Sicherheit bei unterdurchschnittlichem Geschäftsgang bei künftigen Durchführungen,
-- b. zur Reinvestition in bestehende und künftige Weiterbildungsangebote,
-- c. für Forschungsprojekte im Zusammenhang mit der Weiterbildung.
+- a. \* als Abdeckung der Fixkosten bei rückläufigem und damit nicht mehr kostendeckendem Geschäftsgang,
+- b. \* zur Reinvestition in das bestehende und die Erweiterung des künftigen Weiterbildungsangebotes,
+- c. \* für Forschungsprojekte im Bereich Palliative Care im Zusammenhang mit dem Zertifikatslehrgang «CAS Palliative Care»[^6], z.B. auch in Kombination mit einer Masterarbeit.
 
 <sup>2</sup> Der restliche Ertragsüberschuss wird in der Rechnung der Fakultät ausgewiesen.
 
@@ -202,7 +202,7 @@ beschliesst:
 
 ###### § 17 Rechtspflege
 
-<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^6] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^7] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
@@ -213,16 +213,49 @@ G 2023-070
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 23.06.2023 | 01.08.2023 | Erstfassung | G 2023-070 |
+| Erlasstitel | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| Ingress | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 1 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 1 Abs. 2 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 2 Abs. 3 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 4 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 4 Abs. 3, d. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 4 Abs. 5 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 6 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 13 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 14 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 15 Abs. 5 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 16 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 16 Abs. 1, a. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 16 Abs. 1, b. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 16 Abs. 1, c. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 23.06.2023 | 01.08.2023 | Erlass | Erstfassung | G 2023-070 |
+| 18.12.2024 | 01.02.2025 | Erlasstitel | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | Ingress | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 1 Abs. 1 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 1 Abs. 2 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 2 Abs. 3 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 4 Abs. 1 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 4 Abs. 3, d. | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 4 Abs. 5 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 6 Abs. 1 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 13 Abs. 1 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 14 Abs. 1 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 15 Abs. 5 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 16 Abs. 1 | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 16 Abs. 1, a. | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 16 Abs. 1, b. | geändert | G 2025-008 |
+| 18.12.2024 | 01.02.2025 | § 16 Abs. 1, c. | geändert | G 2025-008 |
 
-[^1]: SRL Nr. 539
+[^1]: SRL Nr. 539c
 [^2]: SRL Nr. 539i
 [^3]: SRL Nr. 544
 [^4]: Beschluss des Universitätsrates vom 17. Dezember 2021
 [^5]: SRL Nr. 539i
-[^6]: SRL Nr. 40
+[^6]: SRL Nr. 546a
+[^7]: SRL Nr. 40
