@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234514/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/251041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er février 2025
 
 Loi d'application du code civil
 suisse et d'autres lois fédérales
@@ -697,7 +697,7 @@ a accès aux éléments pertinents du dossier médical de la personne concernée
 Art. 55(7)
 Art. 56
 Exécution des décisions
-1 L'exécution des décisions est assurée par le département chargé de la sécurité (14).
+1 L'exécution des décisions est assurée par le département chargé de la sécurité(14).
 2 En cas de nécessité, le Tribunal de protection peut requérir l'assistance de la force publique.
 Art. 57
 Sursis et prescription
@@ -1044,7 +1044,7 @@ Apposition
 Art. 94
 Autorités compétentes
 1 L'apposition des scellés est ordonnée par le juge de paix.
-2 En cas d'urgence, elle peut être ordonnée par un commissaire(9) de police. Dans ce cas, le commissaire (9) de
+2 En cas d'urgence, elle peut être ordonnée par un commissaire (9) de police. Dans ce cas, le commissaire (9) de
 police doit transmettre immédiatement au juge de paix le procès-verbal de l'opération avec les pièces annexées.
 3 L'exécution peut être confiée à la police.
 Art. 95
@@ -1236,7 +1236,7 @@ Mention
 Art. 119 Restrictions de droit public cantonal
 Le registre foncier établit la liste des cas de mentions n'entrant pas dans les catégories visées à l'article 129,
 alinéa 1, de l’ordonnance fédérale sur le registre foncier, du 23 septembre 2011, et la communique à l'Office
-fédéral chargé du droit du registre foncier et du droit foncier (14).
+fédéral chargé du droit du registre foncier et du droit foncier(14).
 
 Section 2
 
@@ -1284,7 +1284,7 @@ Art. 127 Ecoulement des eaux pluviales
 Tout propriétaire doit établir les toits de manière que les eaux pluviales s'écoulent sur son terrain ou sur la voie
 publique; il ne peut les faire verser sur le fonds de son voisin.
 Art. 128 Droit transitoire
-Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancien droit en vigueur au 1 er janvier
+Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancien droit en vigueur au 1er janvier
 1998.
 
 Section 4
@@ -1490,16 +1490,15 @@ mars 1929 (art. 21),
 7° de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A),
 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61),
 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82),
-10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979,
-11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre
-1997 (art. 25),
-12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
-13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994
-(art. 25),
-14° de la loi sur la gestion des déchets, du 20 mai 1999,
-15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,
-16° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24),
-17° de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (art. 30M); (16)
+10° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre
+1997 (art. 25),(20)
+11° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),(20)
+12° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994
+(art. 25),(20)
+13° de la loi sur la gestion des déchets, du 20 mai 1999,(20)
+14° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,(20)
+15° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24), (20)
+16° de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (art. 30M); (20)
 e) les émoluments et débours de l'office du registre foncier(14) et de la direction de l'information du territoire(14);
 f) les frais résultant des travaux d'office ordonnés par le géomètre cantonal.
 2 Les hypothèques prévues à l'alinéa 1, lettres a à d, prennent naissance en même temps que la créance
@@ -1538,23 +1537,23 @@ Art. 149 Engagement du bétail
 
 Chapitre II
 
-Registre foncier et mensuration officielle
-
-Section 1
-
 Registre foncier
 
-(14)
+Section 1(20)
 
-Sous-section 1 Dispositions générales
+Dispositions générales
+
+(20)
+
 Art. 150 Arrondissement
 Le territoire du canton de Genève forme un seul arrondissement du registre foncier (art. 953 CC).
+Art. 151 Organisation de l'office du registre foncier(14)
+1 Le département chargé du registre foncier (5) exerce la surveillance administrative sur ledit registre (5).
 Source SILGENEVE PUBLIC, 23
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-Art. 151 Organisation de l'office du registre foncier(14)
-1 Le département chargé du registre foncier (5) exerce la surveillance administrative sur ledit registre (5).
 2 Le Conseil d'Etat arrête l'organisation de l'office du registre foncier (14) et désigne les personnes autorisées à
+
 signer individuellement les extraits des registres, les décisions et attestations officielles, ainsi qu'à dresser les
 actes visant l'adaptation conventionnelle d'anciens droits dans la procédure d'introduction du registre foncier
 fédéral.
@@ -1602,20 +1601,21 @@ la présentation des réquisitions donnant lieu à une inscription au registre f
 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
 4 Les actes authentiques relatifs aux droits réels sur les immeubles sis dans le canton ne peuvent être
 instrumentés que par un notaire du canton.
-Art. 159
-
-Communications et transactions électroniques
+Art. 159 Communications et transactions électroniques
+1 L'office du registre foncier(14) est autorisé à communiquer et à conduire des transactions par voie électronique.
+Le Conseil d'Etat règle les modalités de communication et de transaction. A cet effet, il est habilité à faire usage
+de toutes les facultés réservées aux cantons par le droit fédéral.
 Source SILGENEVE PUBLIC, 24
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-1 L'office du registre foncier(14) est autorisé à communiquer et à conduire des transactions par voie électronique.
-
-Le Conseil d'Etat règle les modalités de communication et de transaction. A cet effet, il est habilité à faire usage
-de toutes les facultés réservées aux cantons par le droit fédéral.
 2 Les notaires du canton sont autorisés à établir des expéditions électroniques des actes qu'ils instrumentent.
+
 Ils sont par ailleurs habilités à légaliser des signatures et à authentifier des copies de manière électronique.
 
-Sous-section 2 Introduction du feuillet fédéral
+Section 2(20)
+
+Introduction du feuillet fédéral
+
 Art. 160 Epuration des droits
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre
 foncier cantonal.
@@ -1649,7 +1649,7 @@ commune intéressée.
 Tribunal de première instance.
 Art. 163 Copropriété divise de l'ancien droit
 1 Les anciens droits genevois de copropriété sont adaptés au droit civil fédéral par acte authentique dressé par
-le conservateur ou un agent autorisé de l'office du registre foncier(14), dans le cadre de la procédure d'introduction
+le conservateur ou un agent autorisé de l'office du registre foncier (14), dans le cadre de la procédure d'introduction
 du registre foncier fédéral.
 2 Si l'accord des propriétaires fait défaut, les anciens droits genevois de copropriété sont mentionnés au registre
 foncier conformément à l'article 45 du titre final du code civil.
@@ -1662,16 +1662,18 @@ Art. 165 Mise en vigueur
 1 A l'expiration du délai de recours, le conservateur adresse un rapport au Conseil d'Etat qui procède, par voie
 d'arrêté, à la clôture des anciens documents et à la mise en vigueur des nouveaux.
 2 Cet arrêté est publié dans la Feuille d'avis officielle.
-Source SILGENEVE PUBLIC, 25
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 3 En cas de recours portant sur des droits déterminés, le Conseil d'Etat peut néanmoins mettre en vigueur les
-
 nouveaux registres. Les droits litigieux sont dans ce cas inscrits par le conservateur à titre provisoire, jusqu'à
 décision définitive et exécutoire. Lors de l'inscription définitive, ces droits prennent le rang que leur assignait
 l'inscription d'origine.
+Source SILGENEVE PUBLIC, 25
 
-Sous-section 3 Dispositions spéciales
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+
+Section 3(20)
+
+Dispositions spéciales
+
 Art. 166 Epuration des droits en dehors de l'introduction du registre foncier fédéral
 1 L’épuration d’un grand nombre de servitudes, d’annotations ou de mentions qui sont devenues caduques en
 tout ou en grande partie ou dont la situation est devenue incertaine (art. 976c CC) est ordonnée par le Conseil
@@ -1705,163 +1707,7 @@ Art. 169 Avis aux propriétaires
 2 Toutefois, lorsqu'une réquisition d'inscription d'une mention affecte une pluralité d'immeubles appartenant à
 des propriétaires différents, le conservateur peut informer ces derniers par publication dans la Feuille d'avis
 officielle et par affichage au pilier public de la commune de situation des immeubles.
-
-Section 2
-
-Mensuration officielle(14)
-
-Sous-section 1 Dispositions générales
-Art. 170(3) Direction de l'information du territoire(14)
-1 Le Conseil d'Etat désigne le département responsable de la gestion administrative de la mensuration
-officielle(14).
-2 Il arrête son organisation et les dispositions d'exécution relatives à ses attributions. Il en nomme le directeur
-qui est aussi le géomètre cantonal.
-3 La direction de l’information du territoire (14) conçoit, planifie, attribue, surveille et vérifie les travaux de
-mensuration officielle (au sens des art. 3 et 42, al. 2, de l’ordonnance fédérale sur la mensuration officielle, du
-18 novembre 1992) sous la haute surveillance de la Direction fédérale des mensurations cadastrales.
-4 La direction de l’information du territoire (14) coordonne les travaux de mensuration officielle en fonction des
-exigences de la gestion du territoire.
-5 La direction de l’information du territoire (14) établit et met à jour les produits et les prestations cartographiques
-liés aux données de la mensuration officielle.
-Source SILGENEVE PUBLIC, 26
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-6 La direction de l’information du territoire (14) participe
-
-à l'établissement et à la mise à jour de données de
-références et de produits cartographiques relatifs à l'agglomération franco-valdo-genevoise.
-7 La direction de l’information du territoire (14) peut mandater des spécialistes en mensuration pour l'exécution de
-tout ou partie des tâches qui lui incombent.
-8 La direction de l’information du territoire(14) est l'organe responsable du cadastre des restrictions de droit public
-à la propriété foncière (au sens de l'art. 17, al. 2, de l'ordonnance fédérale sur le cadastre des restrictions de
-droit public à la propriété foncière, du 2 septembre 2009).
-Art. 171(3) Géomètre cantonal
-1 Le géomètre cantonal est le directeur de la direction de l'information du territoire (14) au sens de l’article 42,
-alinéa 1, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992. Il est porteur du brevet
-fédéral et inscrit au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs
-géomètres, du 21 mai 2008.
-2 Le géomètre cantonal statue sur les réclamations formulées, en cas d'opérations effectuées d'office par les
-ingénieurs géomètres officiels, lors des enquêtes publiques portant sur les premiers relevés et sur les
-renouvellements de mensuration.
-Art. 172(3) Ingénieurs géomètres officiels
-1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral et inscrits au registre des géomètres, au
-sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008.
-2 Ils sont seuls habilités à exécuter les tâches prévues à l'article 44, alinéa 2, de l'ordonnance fédérale sur la
-mensuration officielle, du 18 novembre 1992.
-Art. 173(3) Spécialistes en mensuration
-Les spécialistes en mensuration peuvent effectuer toutes opérations, à l'exclusion de celles réservées aux
-ingénieurs géomètres officiels.
-
-Sous-section 2(3) Mise à jour
-Art. 174(3) Tableau de mutation
-1 Les modifications de limites de biens-fonds, des cahiers de répartition des locaux de propriété par étage ou
-de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base
-d'un dossier de mutation établi par un ingénieur géomètre officiel.
-2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu
-au plus tard au moment de l'enregistrement de la mutation à la direction de l’information du territoire (14).
-3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont
-arrêtés dans le règlement d'exécution de la loi et dans les directives techniques de la direction de l’information
-du territoire(14).
-4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation à la direction de l’information
-du territoire(14), l'ingénieur géomètre officiel signale le fait et procède d'office à cette matérialisation dès que
-possible.
-Art. 175(3) Mutation de projet avec abornement différé
-1 En application de l'article 126 de l'ordonnance fédérale sur le registre foncier, du 23 septembre 2011,
-l'ingénieur géomètre officiel peut établir un dossier de mutation de projet sans matérialisation préalable de
-l'abornement et sans levé préalable :
-a) si les lieux sont inaccessibles pour effectuer ces opérations et s'il n'est pas possible d'enlever ces obstacles
-sans causer des dégâts importants;
-b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements en
-limite de biens-fonds dont la réalisation est imminente.
-2 Dans les deux cas, une mention de mutation de projet avec abornement différé doit être requise auprès de
-l'office du registre foncier(14).
-3 Lorsque les constructions ou les équipements ont été réalisés ou que les obstacles ont disparu, l'ingénieur
-géomètre officiel procède d'office à l'abornement et au levé et communique à l'office du registre foncier (14) que
-la mention peut être radiée.
-4 Le règlement sur la mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière,
-du sous-sol et 3D(14), du 24 juin 2015, et les directives de la direction de l'information du territoire(14) précisent les
-conditions techniques et financières d'exécution et d'inscription au registre foncier de telles mutations.
-Art. 176(3) Construction débordant une limite
-Source SILGENEVE PUBLIC, 27
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-1 Suite à une mutation de projet avec abornement différé, si une construction prévue en limite de parcelles
-
-déborde la limite de parcelles, l'ingénieur géomètre officiel doit, lorsque ce débordement est de peu
-d'importance, procéder d'office aux rectifications de limites.
-2 A cette fin, il doit préalablement soumettre pour accord un projet de tableau de mutation aux propriétaires
-concernés. Dans la mesure du possible, la rectification de limites est établie de manière à ce que les surfaces
-restent identiques.
-3 Au cas où l'accord de l'ensemble des propriétaires concernés n'est pas acquis, le projet de mutation est soumis
-au géomètre cantonal pour approbation éventuelle. Sa décision est communiquée par courrier recommandé
-aux propriétaires concernés.
-Art. 177(3) Obligation de mise à jour
-1 Le propriétaire est tenu de faire mettre à jour à ses frais et dans un délai de 3 mois, par un ingénieur géomètre
-officiel ou toute autre personne autorisée, les données de la mensuration officielle après toute modification de
-l'état des lieux de sa parcelle.
-2 En cas de refus ou si le propriétaire n'obtempère pas après une sommation du géomètre cantonal, ce dernier
-fait procéder d'office à la mise à jour. Les frais sont garantis par une hypothèque légale au sens de l'article 147.
-Art. 178(3) Rectifications
-Quiconque constate une erreur dans les données de la mensuration officielle en informe d'office la direction de
-l’information du territoire(14).
-Art. 179(3) Limites
-1 Lorsque la rectification porte sur la limite d'un bien-fonds ou d'un droit distinct et permanent immatriculé, le
-géomètre cantonal ne peut y procéder sans le consentement des intéressés.
-2 A défaut de consentement, l'Etat est autorisé à ouvrir une action en rectification auprès du Tribunal de
-première instance.
-Art. 180(3) Responsabilité
-La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément
-à l'article 177 se prescrit par 10 ans dès l'enregistrement du dossier de mutation à la direction de l’information
-du territoire(14).
-
-Sous-section 3(3) Foi publique
-Art. 181(3) Données de la mensuration officielle et du cadastre des restrictions de droit public à la
-propriété foncière
-1 Les effets de l'inscription définis aux articles 971 à 974 du code civil suisse, du 10 décembre 1907, s'appliquent
-également aux plans et extraits de plans établis par la direction de l’information du territoire(14) ou par un ingénieur
-géomètre officiel conformément aux articles 950 et 970 du code civil suisse, du 10 décembre 1907, et 37 de
-l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la
-mensuration enregistrée dans le système d'information de la mensuration officielle.
-2 Le plan du registre foncier au sens de l'article 950 du code civil suisse, du 10 décembre 1907, est établi à
-partir de la base de données informatique existante.
-3 Le contenu du cadastre des restrictions de droit public à la propriété foncière est réputé connu en application
-de l'article 17 de la loi fédérale sur la géoinformation, du 5 octobre 2007.
-
-Sous-section 4(3) Repère de la mensuration officielle
-Art. 182(3) Obligation du propriétaire
-Tout propriétaire est tenu de supporter sur son fonds les points fixes et les signes de repérage nécessaires à
-l’établissement et à la conservation des mensurations cadastrales, sous réserve des indemnités auxquelles il
-peut avoir droit en cas de dommage évident.
-Art. 183(3) Respect des signes de démarcation
-1 Il est interdit d'enlever, de déplacer ou d'endommager sans droit :
-a) les piquets, marques ou signes de délimitation;
-b) les bornes, chevilles ou autres signes de démarcation;
-c) les signes de démarcation territoriaux;
-d) les points fixes ou signaux de mensuration.
-2 Les frais de rétablissement sont à la charge des personnes responsables, soit les propriétaires des biensfonds pour les lettres a et b ci-dessus.
-Source SILGENEVE PUBLIC, 28
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-
-Art. 184(3) Amende
-1 Est puni de l'amende celui qui supprime, dégrade, détruit ou déplace les points fixes de la mensuration et les
-repères de nivellement placés par les soins des autorités fédérales ou cantonales dans le territoire du canton,
-les bornes frontières, les repères des points fixes, les signes de démarcation entre les propriétés privées et les
-domaines publics (bornes, chevilles, croix) et, d’une manière générale, tous les repères et signes de
-démarcation tant publics que privés, même provisoires, servant à la mensuration officielle, à l'abornement et à
-la détermination des frontières du canton.
-2 Les dispositions des articles 256 et 257 du code pénal suisse, du 21 décembre 1937, sont réservées.
-
-Sous-section 5(3) Dispositions spéciales
-Art. 185(3) Accès aux immeubles
-1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans
-les bâtiments, déplacer temporairement ou enlever des plantes et autres objets, dans la mesure nécessaire à
-l'exécution de leur activité.
-2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le
-gêner d'une manière notable, notamment lorsqu'il est nécessaire de pénétrer dans des immeubles ou d'enlever
-des choses.
-3 Au besoin, si le propriétaire, le locataire ou l’occupant n’obtempère pas malgré une mise en demeure, la
-direction de l'information du territoire(14) peut requérir l’assistance de la force publique.(10)
+[Art. 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185] (20)
 [Art. 186, 187, 188, 189, 190](3)
 
 Sous-section 6(3)
@@ -1881,30 +1727,30 @@ Chapitre I
 
 Dispositions générales
 
-Art. 205 Actes et titres authentiques
+Art. 205
+
+Actes et titres authentiques
+Source SILGENEVE PUBLIC, 26
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 1 Les actes et titres revêtant la forme authentique sont dressés par un notaire sous réserve des alinéas 2 et 3
+
 du présent article.
 2 Dans les cas de l'article 195a CC, ils peuvent être dressés par un juge de paix.
 3 Sont également des actes authentiques :
 a) les actes spéciaux dressés selon les formes prévues par le droit fédéral;
 b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un
 agent autorisé désigné par lui;
-c) les actes qui, en vertu des articles 139, alinéa 5, 167 et 179, alinéa 1, lettre b, de la présente loi, peuvent
-être dressés par un ingénieur géomètre officiel, lorsque la valeur des prestations, contre-prestations et
-soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat.
+c) les actes qui, en vertu des articles 139, alinéa 5, et 167 de la présente loi, peuvent être dressés par un
+ingénieur géomètre officiel, lorsque la valeur des prestations, contre-prestations et soultes relatives à ces
+actes ne dépasse pas le montant maximum arrêté par le Conseil d’Etat.(20)
 4 L'acte authentique est dressé dans la forme et selon les conditions prescrites par la loi sur le notariat, du 25
 novembre 1988, quel que soit l'auteur de l'acte.
 5 Si l'acte authentique a pour effet de créer, modifier ou supprimer une limite de propriété, il est accompagné
 d'un dossier de mutation.
 6 Les décisions officielles, déclarations et consentements des titulaires de droits réels ne nécessitant pas la
 forme authentique sont annexés à l'acte.
-Art. 206
-
-Publications
-
-Source SILGENEVE PUBLIC, 29
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+Art. 206 Publications
 Les publications prévues par le code civil et le code des obligations sont faites dans la Feuille d'avis officielle;
 le juge ou l'autorité administrative compétente fixe le nombre des publications nécessaires, qui ne peut
 excéder 3.
@@ -1946,6 +1792,9 @@ des opérations de la vente.
 Art. 212 Contestations
 Les contestations qui peuvent s'élever sont tranchées par le juge ayant autorisé ou ordonné la vente, statuant
 par voie de procédure sommaire et à huis clos.
+Source SILGENEVE PUBLIC, 27
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 
 Section 2
 
@@ -1963,12 +1812,7 @@ d) l'indication des lots avec, cas échéant, la réserve d'une vente en bloc;
 e) le montant des mises à prix;
 f) les lieu, jour et heure de l'adjudication, qui ne peut avoir lieu à moins de 30 jours dès la date du cahier des
 charges.
-Art. 215
-
-Sommation aux parties
-Source SILGENEVE PUBLIC, 30
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+Art. 215 Sommation aux parties
 Dans les 5 jours dès la date du cahier des charges, il est fait sommation aux parties de venir en prendre
 connaissance dans les 10 jours, en l'étude du notaire. Par le même acte, les lieux, jour et heure de l'adjudication
 leur sont signifiés, avec avertissement qu'il sera procédé à la vente, tant en leur absence qu'en leur présence.
@@ -2004,8 +1848,12 @@ Les enchères doivent croître au moins de 100 francs en 100 francs jusqu'à 10 
 1 000 francs au-delà.
 Art. 223 Adjudication
 1 L'adjudication est prononcée à l'extinction des feux en faveur du plus fort enchérisseur.
+Source SILGENEVE PUBLIC, 28
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 2 Aucune adjudication ne peut être faite après l'extinction de 3 bougies.
 3 Si pendant la durée de l'une des 3 bougies, il est survenu des enchères, l'adjudication n'est faite qu'après
+
 l'extinction des 2 bougies sans nouvelle enchère.
 4 Le notaire est assisté d'un huissier judiciaire chargé du service des bougies.
 Art. 224 Vente à tout prix
@@ -2019,11 +1867,7 @@ ne peut être inférieur à 15 jours.
 2 La date des nouvelles enchères est signifiée par écrit aux parties intéressées ou à leurs mandataires et la
 vente est annoncée, par des avis insérés à 5 jours au moins d'intervalle, 2 fois au moins dans la Feuille d'avis
 officielle, renfermant les indications prévues à l'article 217, et par une apposition d'affiches.
-Source SILGENEVE PUBLIC, 31
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 3 L'adjudicataire en demeure et les cautions qu'il a fournies sont tenues de la moins-value sur le prix de la
-
 première vente ainsi que de tout autre dommage.
 
 Chapitre III
@@ -2066,6 +1910,9 @@ Art. 230(1) Surveillance des fondations et des institutions de prévoyance
 L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée
 par la loi sur la surveillance des fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011.
 Art. 231(11) Protection des mineurs
+Source SILGENEVE PUBLIC, 29
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Le service compétent pour prendre les mesures de protection des mineurs est désigné par le règlement
 d’application de la loi sur l’enfance et la jeunesse.
 Art. 232 Service cantonal d'avance et de recouvrement des pensions alimentaires
@@ -2076,13 +1923,10 @@ Art. 233 Département de l'instruction publique, de la formation et de la jeunes
 l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, CC).
 2 Le département de l'instruction publique, de la formation et de la jeunesse (14) est l'autorité cantonale unique en
 matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, CC).
-3 Le département de l'instruction publique, de la formation et de la jeunesse (14) est l'office approprié chargé de
+3 Le département de l'instruction publique, de la formation et de la jeunesse(14) est l'office approprié chargé de
 conseiller l'enfant à sa demande (art. 268c, al. 3, CC).
 Art. 234 Conseil d'Etat
 1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
-Source SILGENEVE PUBLIC, 32
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 a) autorisation de changer de nom (art. 30 CC);
 b) autorisation de pratiquer le prêt sur gages (art. 907 CC);
 c) autorisation pour la célébration du mariage d'un étranger (art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le
@@ -2126,6 +1970,10 @@ Le retrait du droit d'accès par connexion directe à la base de données de la 
 territoire(14), ainsi que le non-respect de l'interdiction d'usage, ne dégagent en rien la responsabilité des
 contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et
 administratives des infractions commises.
+Source SILGENEVE PUBLIC, 30
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+
 Art. 240 Amendes
 1 Est passible d'une amende administrative de 200 francs à 100 000 francs tout contrevenant :
 a) à la présente loi;
@@ -2143,9 +1991,7 @@ cas de crimes ou de délits.
 Chapitre II
 
 Anciens droits – Dispositions d’exécution
-Source SILGENEVE PUBLIC, 33
 
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 241 Droits de survie attribués à la veuve
 Les droits de survie attribués à la veuve par les articles 1465, 1481 et 1570 du code civil genevois ne sont point
 considérés comme rentrant dans le régime matrimonial; en conséquence, ils ne peuvent plus être exercés dans
@@ -2183,6 +2029,10 @@ Art. 248 Exemption de publication
 Les opérations immobilières, assujetties à l'article 42 de la loi sur l'imposition des personnes morales, du 23
 septembre 1994, et à l'article 189 de la loi sur les droits d'enregistrement, du 9 octobre 1969, ne sont pas
 publiées.
+Source SILGENEVE PUBLIC, 31
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+
 Art. 249 Saisie progressive de données non répertoriées dans le registre accessoire des servitudes
 1 La saisie dans la base de données des servitudes et charges foncières non répertoriées dans le registre
 accessoire des servitudes et relatives à des immeubles sis sur des communes dans lesquelles le registre foncier
@@ -2200,9 +2050,6 @@ Art. 250 Dispositions d'exécution
 Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi. Il fixe également les émoluments et taxes
 pour l'activité, la délivrance d'extraits ou l'utilisation de données informatiques des services mentionnés dans la
 présente loi.
-Source SILGENEVE PUBLIC, 34
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 251 Clause abrogatoire
 Sont abrogées :
 a) la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;
@@ -2246,22 +2093,6 @@ section 2 du chap. II du titre V, 182, 183,
 chap. II du titre V, 185;
 a. : 186, 187, 188, 189, 190, 191, 192,
 193, 194, 195, 196, 197, 198, 199, 200,
-201, 202, 203, 204, sous-section 6 de la
-section 2 du chap. II du titre V,
-sous-section 7 de la section 2 du chap. II
-du titre V, sous-section 8 de la section 2
-du chap. II du titre V
-4. n.t. : rectification selon 7C/1, B 2 05
-(56/1, 229 (note), 229/1, 229/3)
-5. n.t. : rectification selon 7C/1, B 2 05
-(145/2, 147/1e, 147/4, chap. II du titre V,
-151/1, 151/2, 157/1, 159/1, 166/1,
-section II du chap. II du titre V, 170
-(note), 170/1, 170/3, 170/4, 170/5, 170/6,
-170/7, 170/8, 171/1, 174/2, 174/3, 174/4,
-175/4, 178, 180, 181/1, 185/3, 237 phr. 1,
-237/a, 239)
-6. n.t. : 252
 
 Date
 d'adoption
@@ -2285,20 +2116,25 @@ vigueur
 
 01.02.2014
 
-15.02.2014
-
-15.02.2014
-
-01.09.2014
-
-01.09.2014
-
-23.01.2015
-
-21.03.2015
-Source SILGENEVE PUBLIC, 35
+Source SILGENEVE PUBLIC, 32
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+201, 202, 203, 204, sous-section 6 de la
+section 2 du chap. II du titre V,
+sous-section 7 de la section 2 du chap. II
+du titre V, sous-section 8 de la section 2
+du chap. II du titre V
+4. n.t. : rectification selon 7C/1, B 2 05
+(56/1, 229 (note), 229/1, 229/3)
+5. n.t. : rectification selon 7C/1, B 2 05
+(145/2, 147/1e, 147/4, chap. II du titre V,
+151/1, 151/2, 157/1, 159/1, 166/1,
+section II du chap. II du titre V, 170
+(note), 170/1, 170/3, 170/4, 170/5, 170/6,
+170/7, 170/8, 171/1, 174/2, 174/3, 174/4,
+175/4, 178, 180, 181/1, 185/3, 237 phr. 1,
+237/a, 239)
+6. n.t. : 252
 7. n. : (d. : 3/2 >> 3/3) 3/2, 5/1w, 35A, 59A,
 78A;
 n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f,
@@ -2336,9 +2172,26 @@ section 2 du chap. II du titre V, 170
 17. n. : 78B
 18. n. : 12A/2d; n.t. : 6
 19. a. : 17/2
+20. n.t. : chap. II du titre V, 205/3c;
+a. : 147/1d 10° (d. : 147/1d 11°-17° >>
+147/1d 10°-16°), section 1 du chap. II du
+titre V, section 2 du chap. II du titre V (d. :
+sous-sections 1-3 de la section 1 du
+chap. II du titre V >> sections 1-3 du
+chap. II du titre V), 170, 171, 172, 173,
 
+15.02.2014
+
+15.02.2014
+
+01.09.2014
+
+01.09.2014
+
+23.01.2015
 26.02.2016
 
+21.03.2015
 23.04.2016
 
 24.11.2016
@@ -2368,11 +2221,19 @@ section 2 du chap. II du titre V, 170
 27.01.2023
 27.01.2023
 27.01.2023
+21.06.2024
 
 09.11.2019
 25.01.2020
 25.03.2023
 01.09.2023
 01.01.2024
+01.02.2025
 
-Source SILGENEVE PUBLIC, 36
+Source SILGENEVE PUBLIC, 33
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+174, 175, 176, 177, 178, 179, 180, 181,
+182, 183, 184, 185
+
+Source SILGENEVE PUBLIC, 34
