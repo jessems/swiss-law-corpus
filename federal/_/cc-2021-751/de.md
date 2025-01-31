@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/751"
 title: "Verordnung vom 3. November 2021 über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V)"
 short: "IdTVD-V"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2021-751-20250101-de-xml-3.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2021-751-20250201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Identitas AG und die Tierverkehrsdatenbank
 
 (IdTVD-V)
 
-vom 3. November 2021 (Stand am 1. Januar 2025)
+vom 3. November 2021 (Stand am 1. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -464,7 +464,8 @@ Die folgenden Informationssysteme können mittels Schnittstellen die Daten aus d
 - f. der GVE-Rechner;
 - g. das E-Transit;
 - h. das Fleko;
-- i. das Ribes.
+- i. das Ribes;
+- j.[^49] das Informations- und Dokumentationssystem über Grossraubtiere (GRIDS).
 
 # 4. Kapitel: GVE-Rechner
 
@@ -485,9 +486,9 @@ Der GVE-Rechner kann folgende Daten aus anderen Informationssystemen beziehen:
 
 <sup>1</sup>
 
-Die Identitas AG berechnet für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden jährlich nach Tierkategorie pro Tierhaltung die Daten nach den Artikeln 36 und 37 der Direktzahlungsverordnung vom 23. Oktober 2013[^49] (DZV):
+Die Identitas AG berechnet für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden jährlich nach Tierkategorie pro Tierhaltung die Daten nach den Artikeln 36 und 37 der Direktzahlungsverordnung vom 23. Oktober 2013[^50] (DZV):
 
-- a. für Ganzjahresbetriebe nach Artikel 6 LBV[^50]: den massgebenden Tierbestand und den Bestand am 1. Januar, mit Auflistung aller Einzeltiere;
+- a. für Ganzjahresbetriebe nach Artikel 6 LBV[^51]: den massgebenden Tierbestand und den Bestand am 1. Januar, mit Auflistung aller Einzeltiere;
 - b. für Sömmerungs- und Gemeinschaftsweidebetriebe nach den Artikeln 8 und 9 LBV, ohne Bisons: den massgebenden Tierbestand und den Bestand am 25. Juli, mit Auflistung aller Einzeltiere;
 - c. die Entwicklung des Bestands in den Bemessungsperioden nach Artikel 36 DZV auf Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben.
 
@@ -497,21 +498,21 @@ Die Identitas AG berechnet für Tiere der Rindergattung, Wasserbüffel, Bisons u
 
 <sup>4</sup> Das BLW erlässt Vorgaben, wie die Daten zu berechnen und in welcher Form sie zur Verfügung zu stellen sind.
 
-###### Art. 43a[^51] Berechnung der Anzahl der geschlachteten Kühe und ihrer Abkalbungen
+###### Art. 43a[^52] Berechnung der Anzahl der geschlachteten Kühe und ihrer Abkalbungen
 
-<sup>1</sup> Die Identitas AG berechnet jährlich die Anzahl der geschlachteten Milchkühe und ihrer Abkalbungen sowie die Anzahl der geschlachteten anderen Kühe und ihrer Abkalbungen nach den Artikeln 36 Absatz 1<sup>bis</sup> und 37 Absätze 7 und 8 DZV[^52].
+<sup>1</sup> Die Identitas AG berechnet jährlich die Anzahl der geschlachteten Milchkühe und ihrer Abkalbungen sowie die Anzahl der geschlachteten anderen Kühe und ihrer Abkalbungen nach den Artikeln 36 Absatz 1<sup>bis</sup> und 37 Absätze 7 und 8 DZV[^53].
 
 <sup>2</sup> Sie speichert die Daten nach Absatz 1 im GVE-Rechner.
 
 <sup>3</sup> Sie stellt die Daten den zuständigen kantonalen Stellen, dem BLW und dem Bundesamt für Statistik zur Verfügung.
 
-###### Art. 44[^53] Berechnung der GVE-Werte für Tiere der Schaf- und der Ziegengattung
+###### Art. 44[^54] Berechnung der GVE-Werte für Tiere der Schaf- und der Ziegengattung
 
 <sup>1</sup>
 
-Die Identitas AG berechnet für Tiere der Schaf- und der Ziegengattung jährlich nach Tierkategorie pro Tierhaltung die Daten nach den Artikeln 36 und 37 DZV[^54]:
+Die Identitas AG berechnet für Tiere der Schaf- und der Ziegengattung jährlich nach Tierkategorie pro Tierhaltung die Daten nach den Artikeln 36 und 37 DZV[^55]:
 
-- a. für Ganzjahresbetriebe nach Artikel 6 LBV[^55]: den massgebenden Tierbestand und den Bestand am 1. Januar, mit Auflistung aller Einzeltiere;
+- a. für Ganzjahresbetriebe nach Artikel 6 LBV[^56]: den massgebenden Tierbestand und den Bestand am 1. Januar, mit Auflistung aller Einzeltiere;
 - b. für Sömmerungs- und Gemeinschaftsweidebetriebe nach den Artikeln 8 und 9 LBV: den massgebenden Tierbestand und den Bestand am 25. Juli, mit Auflistung aller Einzeltiere;
 - c. die Entwicklung des Bestands in den Bemessungsperioden nach Artikel 36 DZV auf Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben.
 
@@ -525,19 +526,19 @@ Die Identitas AG berechnet für Tiere der Schaf- und der Ziegengattung jährlich
 
 ###### Art. 45 Erstellen des GVE-Verzeichnisses für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden
 
-Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^56] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden zur Verfügung. Dieses Verzeichnis enthält:
+Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^57] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden zur Verfügung. Dieses Verzeichnis enthält:
 
 - a. die Angaben nach Artikel 43 Absatz 1;
 - b. für Tiere der Rindergattung, Wasserbüffel und Bisons: die Angaben zur Nutzungsart nach Anhang 1 Ziffer 1 Buchstabe h Ziffer 3;
-- c. für Equiden: die Angaben zum Verwendungszweck nach Artikel 15 TAMV[^57].
+- c. für Equiden: die Angaben zum Verwendungszweck nach Artikel 15 TAMV[^58].
 
-###### Art. 45a[^58] Erstellen des Verzeichnisses der geschlachteten Kühe mit ihren Abkalbungen
+###### Art. 45a[^59] Erstellen des Verzeichnisses der geschlachteten Kühe mit ihren Abkalbungen
 
-Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^59] auf elektronischem Weg ein Verzeichnis mit den Angaben nach Artikel 43*a* zu.
+Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^60] auf elektronischem Weg ein Verzeichnis mit den Angaben nach Artikel 43*a* zu.
 
-###### Art. 46[^60] Erstellen des GVE-Verzeichnisses für Tiere der Schaf- und der Ziegengattung
+###### Art. 46[^61] Erstellen des GVE-Verzeichnisses für Tiere der Schaf- und der Ziegengattung
 
-Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^61] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Schaf- und der Ziegengattung zur Verfügung. Dieses Verzeichnis enthält die Angaben nach Artikel 44 Absatz 1 sowie die Angaben zur Nutzungsart nach Anhang 1 Ziffer 2 Buchstabe h Ziffer 3.
+Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^62] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Schaf- und der Ziegengattung zur Verfügung. Dieses Verzeichnis enthält die Angaben nach Artikel 44 Absatz 1 sowie die Angaben zur Nutzungsart nach Anhang 1 Ziffer 2 Buchstabe h Ziffer 3.
 
 ###### Art. 47 Bereitstellen eines Berechnungsintruments für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden
 
@@ -546,7 +547,7 @@ Die Identitas AG stellt den Tierhalterinnen und Tierhaltern sowie den Amtsstelle
 - a. den Bestand an Tieren der Rindergattung, Wasserbüffeln, Bisons und Equiden nach Tierkategorien in Grossvieheinheiten;
 - b. für die Alpung und Sömmerung den Bestand an Tieren der Rindergattung, Wasserbüffeln und Equiden nach Tierkategorien in Normalstössen.
 
-###### Art. 48[^62] Bereitstellen eines Berechnungsinstruments für Tiere der Schaf- und der Ziegengattung
+###### Art. 48[^63] Bereitstellen eines Berechnungsinstruments für Tiere der Schaf- und der Ziegengattung
 
 Die Identitas AG stellt den Tierhalterinnen und Tierhaltern sowie den Amtsstellen und beigezogenen Firmen, Organisationen und Kontrollorganen nach Artikel 34 ein Instrument zur Verfügung, mit dem sie, für einen wählbaren Zeitraum von maximal einem Jahr, Folgendes berechnen können:
 
@@ -565,9 +566,9 @@ Die Identitas AG stellt den Tierhalterinnen und Tierhaltern sowie den Amtsstelle
 
 ###### Art. 50 Zweck und Inhalt des E-Transit
 
-<sup>1</sup> Das E-Transit ist ein Informationssystem zur Ausstellung und Bearbeitung von elektronischen Begleitdokumenten für Klauentiere nach Artikel 12 TSV[^63].
+<sup>1</sup> Das E-Transit ist ein Informationssystem zur Ausstellung und Bearbeitung von elektronischen Begleitdokumenten für Klauentiere nach Artikel 12 TSV[^64].
 
-<sup>2</sup> Es enthält die Daten nach Artikel 12 Absatz 2 TSV und Artikel 152 Absatz 1 Buchstabe e der Tierschutzverordnung vom 23. April 2008[^64].
+<sup>2</sup> Es enthält die Daten nach Artikel 12 Absatz 2 TSV und Artikel 152 Absatz 1 Buchstabe e der Tierschutzverordnung vom 23. April 2008[^65].
 
 ###### Art. 51 Zuteilung der Identifikationsnummer
 
@@ -590,15 +591,15 @@ Das E-Transit kann folgende Daten aus anderen Informationssystemen beziehen:
 
 <sup>1</sup> Tierhalterinnen und Tierhalter können elektronische Begleitdokumente ausstellen.
 
-<sup>2</sup> Tierhalterinnen und Tierhalter, Transporteure und Tierhandelsunternehmen können elektronische Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV[^65] ergänzen.
+<sup>2</sup> Tierhalterinnen und Tierhalter, Transporteure und Tierhandelsunternehmen können elektronische Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV[^66] ergänzen.
 
-<sup>3</sup> …[^66]
+<sup>3</sup> …[^67]
 
 <sup>4</sup> Polizeiorgane sowie Kontrollorgane, die im Auftrag von Dritten Tiertransporte kontrollieren, können beim BLW einen Zugriff auf das E-Transit beantragen. Nach Bewilligung des Gesuchs können sie die elektronischen Begleitdokumente einsehen und diese verwenden.
 
 <sup>5</sup> Die Identifikationsnummer nach Artikel 51 dient als Schlüssel für die Einsichtnahme in das elektronische Begleitdokument. Die Benutzerin oder der Benutzer beschafft die Schlüssel selber.
 
-<sup>6</sup> Das BLW, das BLV und die kantonalen Stellen, die für den Vollzug der Tierseuchen-, der Landwirtschafts-, der Tierschutz-, der Lebensmittel- und der Heilmittelgesetzgebung zuständig sind, können zur Erfüllung ihrer Aufgaben die elektronischen Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV ergänzen.[^67]
+<sup>6</sup> Das BLW, das BLV und die kantonalen Stellen, die für den Vollzug der Tierseuchen-, der Landwirtschafts-, der Tierschutz-, der Lebensmittel- und der Heilmittelgesetzgebung zuständig sind, können zur Erfüllung ihrer Aufgaben die elektronischen Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV ergänzen.[^68]
 
 ###### Art. 55 Schnittstellen zu anderen Systemen
 
@@ -626,11 +627,11 @@ Das E-Transit kann folgende Daten aus anderen Informationssystemen beziehen:
 
 ###### Art. 58 Auszahlung der Entsorgungsbeiträge
 
-Die Identitas AG zahlt die Entsorgungsbeiträge nach der Verordnung vom 10. November 2004[^68] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten aus.
+Die Identitas AG zahlt die Entsorgungsbeiträge nach der Verordnung vom 10. November 2004[^69] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten aus.
 
 ###### Art. 59 Schlachtabgabe
 
-Die Identitas AG vereinnahmt die Schlachtabgabe nach Artikel 38*a* TSV[^69] und liefert sie dem BLV ab.
+Die Identitas AG vereinnahmt die Schlachtabgabe nach Artikel 38*a* TSV[^70] und liefert sie dem BLV ab.
 
 ###### Art. 60 Aufbewahrung und Archivierung der Daten
 
@@ -638,7 +639,7 @@ Die Identitas AG vereinnahmt die Schlachtabgabe nach Artikel 38*a* TSV[^69] und 
 
 <sup>2</sup> Die Daten des E-Transit zu elektronischen Begleitdokumenten sind von der Identitas AG während 3 Jahren aufzubewahren.
 
-<sup>3</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^70].
+<sup>3</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^71].
 
 <sup>4</sup> Sobald die Identitas AG eine Aufgabe für den Bund nicht mehr erfüllt, sind die Daten dem Bundesarchiv anzubieten.
 
@@ -679,7 +680,7 @@ Die Gebühren nach Artikel 45*b* Absatz 3 TSG dienen ausschliesslich der Finanzi
 
 <sup>3</sup> Ist in Anhang 2 kein Ansatz festgelegt, so werden die Gebühren nach Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 75–200 Franken.
 
-<sup>4</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^71].
+<sup>4</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^72].
 
 ###### Art. 63 Rechnungsstellung und Gebührenverfügung
 
@@ -786,7 +787,7 @@ Zu den Tieren der Rindergattung, Büffeln und Bisons sind folgende Daten zu übe
   - 3. die Identifikationsnummer des Tiers,
   - 4. das Schlachtdatum,
   - 5. das Datum der Meldung,
-  - 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV[^72], sofern erhoben,
+  - 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV[^73], sofern erhoben,
   - 7. die TVD-Nummer der Gesuchstellerin, sofern die Schlachtung bei einem Gesuch um Kontingentsanteile nach Artikel 24*b* SV geltend gemacht werden soll;
 - f.
   bei der Verendung eines Tiers:
@@ -966,7 +967,7 @@ Zu Equiden sind folgende Daten zu übermitteln:
   - 7. eine allfällige Kastration gemäss Equidenpass,
   - 8. das Einfuhrdatum,
   - 9.
-    den Verwendungszweck nach Artikel 15 TAMV[^73]:
+    den Verwendungszweck nach Artikel 15 TAMV[^74]:
     - – Nutztier
     - – Heimtier, gemäss Equidenpass,
   - 10.
@@ -1128,14 +1129,14 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. TVD-Verordnung vom 26. Oktober 2011[^74]
-- 2. Verordnung vom 28. Oktober 2015[^75] über die Gebühren für den Tierverkehr
+- 1. TVD-Verordnung vom 26. Oktober 2011[^75]
+- 2. Verordnung vom 28. Oktober 2015[^76] über die Gebühren für den Tierverkehr
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^76]
+…[^77]
 
 [^1]: SR 916.40
 [^2]: SR 910.1
@@ -1185,31 +1186,32 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^46]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 706).
 [^47]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
 [^48]: SR 916.408
-[^49]: SR 910.13
-[^50]: SR 910.91
-[^51]: Eingefügt durch Anhang Ziff. 4 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 264).
-[^52]: SR 910.13
-[^53]: In Kraft seit 1. Jan. 2024 in Kraft (Art. 69 Abs. 2).
-[^54]: SR 910.13
-[^55]: SR 910.91
-[^56]: SR 910.13
-[^57]: SR 812.212.27
-[^58]: Eingefügt durch Anhang Ziff. 4 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 264).
-[^59]: SR 910.13
-[^60]: In Kraft seit 1. Jan. 2024 in Kraft (Art. 69 Abs. 2).
-[^61]: SR 910.13
-[^62]: In Kraft seit 1. Jan. 2024 in Kraft (Art. 69 Abs. 2).
-[^63]: SR 916.401
-[^64]: SR 455.1
-[^65]: SR 916.401
-[^66]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 760).
-[^67]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
-[^68]: SR 916.407
-[^69]: SR 916.401
-[^70]: SR 152.1
-[^71]: SR 172.041.1
-[^72]: SR 916.341
-[^73]: SR 812.212.27
-[^74]: [AS 2011 5453; 2012 6859 Anhang Ziff. 1; 2013 1753, 3041 Ziff. I 13, 3999; 2014 1389, 2243 Anhang Ziff. 2; 2015 4255 Anhang Ziff. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 Art. 20 Ziff. 2, 4543 Anhang Ziff. 2; 2019 3673 Ziff. I; 2020 2441 Anhang 4 Ziff. 9; 2021 219 Anhang Ziff. 1]
-[^75]: [AS 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 Ziff. II; 2020 5757]
-[^76]: Die Änderungen können unter AS 2021 751 konsultiert werden.
+[^49]: Eingefügt durch Anhang Ziff. 3 der V vom 13. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 12).
+[^50]: SR 910.13
+[^51]: SR 910.91
+[^52]: Eingefügt durch Anhang Ziff. 4 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 264).
+[^53]: SR 910.13
+[^54]: In Kraft seit 1. Jan. 2024 in Kraft (Art. 69 Abs. 2).
+[^55]: SR 910.13
+[^56]: SR 910.91
+[^57]: SR 910.13
+[^58]: SR 812.212.27
+[^59]: Eingefügt durch Anhang Ziff. 4 der V vom 13. April 2022, in Kraft seit 1. Jan. 2024 (AS 2022 264).
+[^60]: SR 910.13
+[^61]: In Kraft seit 1. Jan. 2024 in Kraft (Art. 69 Abs. 2).
+[^62]: SR 910.13
+[^63]: In Kraft seit 1. Jan. 2024 in Kraft (Art. 69 Abs. 2).
+[^64]: SR 916.401
+[^65]: SR 455.1
+[^66]: SR 916.401
+[^67]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 760).
+[^68]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^69]: SR 916.407
+[^70]: SR 916.401
+[^71]: SR 152.1
+[^72]: SR 172.041.1
+[^73]: SR 916.341
+[^74]: SR 812.212.27
+[^75]: [AS 2011 5453; 2012 6859 Anhang Ziff. 1; 2013 1753, 3041 Ziff. I 13, 3999; 2014 1389, 2243 Anhang Ziff. 2; 2015 4255 Anhang Ziff. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 Art. 20 Ziff. 2, 4543 Anhang Ziff. 2; 2019 3673 Ziff. I; 2020 2441 Anhang 4 Ziff. 9; 2021 219 Anhang Ziff. 1]
+[^76]: [AS 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 Ziff. II; 2020 5757]
+[^77]: Die Änderungen können unter AS 2021 751 konsultiert werden.
