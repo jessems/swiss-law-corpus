@@ -3,5842 +3,2779 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/236234/fr"
+version: "2025-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/800.01?id=258cb2db-b772-411c-b0c5-6ed80967c762"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2024 (Actuelle)
-Document généré le : 27.02.2024
-
 LOI
+
 sur la santé publique
+
 (LSP)
 
-800.01
-
 du 29 mai 1985
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Dispositions générales
-Objet de la loi
+###### Art. 1 Objet de la loi
 
-1 La loi a pour objet l'organisation législative et administrative du système de santé. Elle règle en outre
+<sup>1</sup> La loi a pour objet l'organisation législative et administrative du système de santé. Elle règle en outre l'exercice de la médecine vétérinaire.
 
-l'exercice de la médecine vétérinaire.
+###### Art. 1a[^1]
 
-Art. 1a
+<sup>1</sup> Toute désignation de personne, de statut ou de fonction dans la présente loi vise indifféremment un homme ou une femme.
 
-26
+###### Art. 2 But de la loi
 
-1 Toute désignation de personne, de statut ou de fonction dans la présente loi vise indifféremment un
+<sup>1</sup> La loi a pour but de contribuer à la sauvegarde de la santé de la population et d'encourager la responsabilité collective et individuelle dans le domaine de la santé.
 
-homme ou une femme.
+# Chapitre II Organisation et compétences
 
-Art. 2
+###### Art. 3 Conseil d'Etat[^2]
 
-But de la loi
+<sup>1</sup> Sous réserve des compétences du Grand Conseil, le Conseil d'Etat, sur préavis du département en charge de la santé publique (ci-après : le département)[^3] , définit les orientations de la politique sanitaire du canton. Il prend les arrêtés et élabore les règlements nécessaires à l'exécution de la présente loi.
 
-1 La loi a pour but de contribuer à la sauvegarde de la santé de la population et d'encourager la
+###### Art. 4 Département de la santé et de l'action sociale[^4]
 
-responsabilité collective et individuelle dans le domaine de la santé.
+<sup>1</sup> Sous réserve des pouvoirs du Conseil d'Etat, le département propose et met en oeuvre la politique sanitaire du canton. Il assure l'exécution des lois, ordonnances, arrêtés et règlements fédéraux et cantonaux, ainsi que des conventions cantonales et intercantonales d'ordre sanitaire.
 
-Chapitre II
-Art. 3
+<sup>2</sup> Le département agit avec la collaboration des services de l'Etat. Le cas échéant, il s'assure le concours :
 
-Organisation et compétences
+- a. du Conseil de santé ;
+- b. de la Commission cantonale de politique sanitaire ;
+- c. des réseaux de soins reconnus d'intérêt public ;
+- d. des préfets ;
+- e. des médecins-délégués ;
+- f. des médecins-vétérinaires-délégués ;
+- g. des municipalités et des commissions de salubrité ;
+- h. des institutions d'intérêt public, des associations professionnelles, des groupements d'établissements sanitaires ;
+- i. des commissions permanentes en matière de santé publique nommées par le Conseil d'Etat ;
+- j. de la Commission d'examen des plaintes des patients et des résidents ou usagers d'établissements sanitaires et d'établissements socio-éducatifs (ci-après : la Commission d'examen des plaintes) ainsi que du Bureau cantonal de la médiation santé-handicap (ci-après : le Bureau de la médiation) ;
+- k. de la Commission pour les mesures sanitaires d'urgence préhospitalières (CMSU) ;
+- l. de la Commission des maladies transmissibles ;
+- m. de la Commission de promotion de la santé et de lutte contre les addictions (CPSLA).
 
-Conseil d'Etat 26
+###### Art. 5 …[^5]
 
-1 Sous réserve des compétences du Grand Conseil, le Conseil d'Etat, sur préavis du département en
+###### Art. 5a Département en charge des affaires vétérinaires[^6]
 
-charge de la santé publique (ci-après : le département)[A] , définit les orientations de la politique
-sanitaire du canton. Il prend les arrêtés et élabore les règlements nécessaires à l'exécution de la
-présente loi.
-[A] Voir l'organigramme de l'Etat de Vaud
+<sup>1</sup> Le département en charge des affaires vétérinaires est l'autorité compétente dans les domaines relevant de la médecine vétérinaire. Il est notamment compétent pour délivrer, suspendre ou retirer les autorisations de pratiquer et prendre toute mesure utile au bon exercice de la médecine vétérinaire. Il peut déléguer certaines tâches au vétérinaire cantonal. Les attributions du Conseil de santé sont réservées.
 
-26
+<sup>2</sup> Le département en charge des affaires vétérinaires assure l'exécution des lois, ordonnances, arrêtés et règlements fédéraux et cantonaux, ainsi que des conventions intercantonales afférant à la médecine vétérinaire.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+###### Art. 6 Service de la santé publique[^7]
 
-1
+<sup>1</sup> Le service en charge de la santé publique comprend le médecin cantonal et le chef de service ainsi que le personnel nécessaire pour l'exécution des tâches qui lui sont confiées par la présente loi ou par d'autres lois. Il est chargé notamment des tâches suivantes :
 
-Art. 4
+- a. mettre en oeuvre l'organisation hospitalière et adapter les instruments de planification et de financement aux dispositions légales ;
+- b. organiser et diversifier la prise en charge médico-sociale ainsi que renforcer la coordination des soins ;
+- c. conduire des programmes ciblés sur les problèmes de santé publique dominants, dans le domaine somatique comme dans celui de la santé mentale ;
+- d. maintenir la qualité et l'accessibilité des prestations de soins par des mesures de surveillance, de promotion de la qualité ainsi que par une information active de la population ;
+- e. identifier et mettre en oeuvre les mesures propres à assurer la disponibilité en nombre suffisant de professionnels de la santé ;
+- f. mettre en oeuvre l'organisation des mesures sanitaires d'urgence ainsi que des mesures propres à assurer la qualité des prestations et la disponibilité en nombre suffisant des services assurant la prise en charge des urgences préhospitalières et le transport des patients ;
+- g. lutter contre l'alcoolisme, le tabagisme, les toxicodépendances et autres addictions ;
+- h. promouvoir la santé, la prévention, l'information et l'éducation à la santé ;
+- i. ...
+- j. ...
+- k. ...
+- l. ...
 
-Département de la santé et de l'action sociale 6, 13, 22, 26, 31
+<sup>2</sup> Certaines tâches peuvent être précisées par voie réglementaire.
 
-1 Sous réserve des pouvoirs du Conseil d'Etat, le département propose et met en oeuvre la politique
+###### Art. 6a Organismes indépendants[^8]
 
-sanitaire du canton. Il assure l'exécution des lois, ordonnances, arrêtés et règlements fédéraux et
-cantonaux, ainsi que des conventions cantonales et intercantonales d'ordre sanitaire.
-2 Le département agit avec la collaboration des services de l'Etat. Le cas échéant, il s'assure le
+<sup>1</sup> Le Conseil d'Etat peut confier à des organismes indépendants (corporations et établissements publics ou privés) l'exécution de tâches qui concernent l'exploitation d'établissements sanitaires ou de formation, ou qui relèvent des domaines mentionnés à l'article 6.
 
-concours :
-a.
+<sup>2</sup> Il peut au besoin créer de telles institutions, y faire participer l'Etat ou leur allouer des subventions.
 
-du Conseil de santé ;
+<sup>3</sup> Le Grand Conseil se prononce soit par la voie du budget annuel, soit par celle de décrets spéciaux sur les engagements financiers résultant de l'application du présent article.
 
-b.
+###### Art. 7 Médecin cantonal[^9]
 
-de la Commission cantonale de politique sanitaire ;
+<sup>1</sup> Le médecin cantonal est le médecin référent de l'administration cantonale. Il est responsable des questions médicales concernant la santé publique. Il est secondé dans cette tâche par le pharmacien cantonal et le médecin-dentiste conseil.
 
-c.
+<sup>2</sup> Le médecin cantonal agit soit directement, soit par l'intermédiaire de médecins adjoints.
 
-des réseaux de soins reconnus d'intérêt public ;
+<sup>3</sup> Le médecin cantonal est habilité à effectuer des contrôles, impromptus ou annoncés, à émettre des directives et à prononcer des sanctions dans les domaines relevant de sa compétence.
 
-d.
+<sup>4</sup> Le médecin cantonal est responsable de l'organisation et de la mise en œuvre des mesures à prendre en cas d'événement particulier ou de catastrophe (ORCA sanitaire).
 
-des préfets ;
+###### Art. 8 Chef de service[^10]
 
-e.
+<sup>1</sup> Le chef du Service de la santé publique est responsable des questions de planification et de gestion sanitaire et de l'administration du service.
 
-des médecins-délégués ;
+###### Art. 9 Pharmacien cantonal[^11]
 
-f.
+<sup>1</sup> Le pharmacien cantonal est rattaché au service en charge de la santé publique.
 
-des médecins-vétérinaires-délégués ;
+<sup>2</sup> Il est chargé notamment :
 
-g.
+- a. de la surveillance des pharmacies et des drogueries ;
+- b. du contrôle de la fabrication et du commerce des produits thérapeutiques dans les domaines de compétences attribués par la législation fédérale sur les produits thérapeutiques et sur les stupéfiants[^12].
+- c. ...
 
-des municipalités et des commissions de salubrité ;
+###### Art. 10 Vétérinaire cantonal[^13]
 
-h.
+<sup>1</sup> Le vétérinaire cantonal est rattaché au département en charge des affaires vétérinaires.
 
-des institutions d'intérêt public, des associations professionnelles, des groupements
-d'établissements sanitaires ;
+<sup>2</sup> Ses attributions sont fixées notamment par les législations sur les épizooties[^14], sur les denrées alimentaires (contrôle des viandes), sur les produits thérapeutiques, sur la protection des animaux et sur la police des chiens.
 
-i.
+<sup>3</sup> Les dispositions de la présente loi s'appliquent à la médecine vétérinaire lorsqu'aucune loi spéciale n'en dispose autrement.
 
-des commissions permanentes en matière de santé publique nommées par le Conseil d'Etat ;
+###### Art. 11 …[^15]
 
-j.
+###### Art. 11a Médecin-dentiste conseil[^16]
 
-de la Commission d'examen des plaintes des patients et des résidents ou usagers d'établissements
-sanitaires et d'établissements socio-éducatifs (ci-après : la Commission d'examen des plaintes) ainsi
-que du Bureau cantonal de la médiation santé-handicap (ci-après : le Bureau de la médiation) ;
+<sup>1</sup> Le médecin-dentiste conseil est la personne de référence du médecin cantonal pour les problèmes relatifs à la médecine dentaire. Il est désigné par le département, lequel établit son cahier des charges. La Société vaudoise des médecins-dentistes est consultée.
 
-k.
+<sup>2</sup> Son poste est financé par le budget ordinaire de l'Etat.
 
-de la Commission pour les mesures sanitaires d'urgence préhospitalières (CMSU) ;
+###### Art. 12 Conseil de santé[^17]
 
-l.
+<sup>1</sup> Le Conseil de santé se compose de vingt et un membres au minimum, à savoir :
 
-de la Commission des maladies transmissibles ;
+- a. le chef du département, président;
+- b. le médecin cantonal, vice-président;
+- c. le procureur général;
+- d. un médecin, professeur de la Faculté de biologie et de médecine de l'Université de Lausanne;
+- e. trois autres médecins;
+- f. deux médecins-dentistes;
+- g. un médecin-vétérinaire;
+- h. un pharmacien;
+- i. un infirmier;
+- j. un représentant des assureurs maladie;
+- k. un représentant des communes;
+- l. un représentant des établissements sanitaires privés reconnus d'intérêt public;
+- m. trois avocats inscrits au registre cantonal et un juriste;
+- n. deux membres supplémentaires, qui peuvent être choisis hors des milieux de la santé publique;
+- o. un éthicien.
 
-m.
+<sup>2</sup> Le Conseil d'Etat désigne, pour chaque législature, les membres mentionnés sous lettres d) à o). Leur mandat ne peut excéder quinze ans. Pour le choix des membres mentionnés sous lettres d) à l) et o), les milieux concernés sont consultés lors de la désignation et lors de la reconduction.
 
-de la Commission de promotion de la santé et de lutte contre les addictions (CPSLA).
+<sup>3</sup> Le chef du département désigne ceux de ses collaborateurs directs qui assistent aux séances avec voix consultative. Il désigne en outre un secrétaire général responsable de la gestion administrative du Conseil de santé.
 
-Art. 5
+<sup>4</sup> Le Conseil de santé peut faire appel à des experts. Il peut entendre les représentants des associations professionnelles et des institutions issues de l'initiative privée.
 
-… 26
+###### Art. 13 Rôle[^18]
 
-Art. 5a
+<sup>1</sup> Le Conseil de santé se prononce par préavis ou par décision. Il donne notamment son préavis lorsque le chef du département ou cinq membres du Conseil de santé le demandent sur :
 
-Département en charge des affaires vétérinaires 33
+- a. les problèmes de santé publique ;
+- b. la nomination et le licenciement des directeurs, chefs de département, chefs de service et des chefs de divisions autonomes des établissements sanitaires cantonaux ou privés d'intérêt public, ainsi que des instituts sanitaires cantonaux.
 
-1 Le département en charge des affaires vétérinaires est l'autorité compétente dans les domaines
+<sup>2</sup> Après enquête, le Conseil de santé propose au chef du département, respectivement au chef du département en charge des affaires vétérinaires s'il s'agit d'un professionnel relevant de son champ de compétence, les mesures à envisager à l'encontre des professionnels de la santé en application de l'article 191 de la présente loi, sous réserve des compétences de la Commission d'examen des plaintes fixées à l'article 15d de la présente loi.
 
-relevant de la médecine vétérinaire. Il est notamment compétent pour délivrer, suspendre ou retirer les
-autorisations de pratiquer et prendre toute mesure utile au bon exercice de la médecine vétérinaire. Il
-peut déléguer certaines tâches au vétérinaire cantonal. Les attributions du Conseil de santé sont
-réservées.
+<sup>2bis</sup> Le Conseil de santé peut se prononcer par voie de circulation lorsque les circonstances le justifient. Pour être valable, sa proposition ou sa décision doivent être adoptées à l'unanimité des avis exprimés.
 
-Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-22 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-6
+<sup>3</sup> …
 
-13
+<sup>4</sup> …
 
-2
+<sup>5</sup> Le Conseil de santé est l'autorité de surveillance compétente pour délier du secret professionnel toute personne qui pratique une profession de la santé visée par l'article 321 du Code pénal[^19] ou par la présente loi. Il peut déléguer cette compétence sur la base d'un règlement interne.
 
-2 Le département en charge des affaires vétérinaires assure l'exécution des lois, ordonnances, arrêtés
+<sup>6</sup> Sont réservées les autres attributions du Conseil de santé prévues par les articles 4, 12, 39 et 178 ainsi que par d'autres lois touchant la santé publique.
 
-et règlements fédéraux et cantonaux, ainsi que des conventions intercantonales afférant à la médecine
-vétérinaire.
+<sup>7</sup> Le Conseil de santé peut décider de déléguer ses attributions à un ou plusieurs membres, notamment en cas d'urgence ou dans les domaines nécessitant une expérience spécifique.
 
-Art. 6
+<sup>8</sup> Les règles de fonctionnement du Conseil de santé sont fixées par le Conseil d'Etat.
 
-Service de la santé publique 6, 13, 26
+###### Art. 13a …[^20]
 
-1 Le service en charge de la santé publique comprend le médecin cantonal et le chef de service ainsi
+###### Art. 13b …[^21]
 
-que le personnel nécessaire pour l'exécution des tâches qui lui sont confiées par la présente loi ou par
-d'autres lois. Il est chargé notamment des tâches suivantes :
-a.
+###### Art. 13c …[^22]
 
-mettre en oeuvre l'organisation hospitalière et adapter les instruments de planification et de
-financement aux dispositions légales ;
+###### Art. 13d …[^23]
 
-b.
+###### Art. 13e Commission pour les mesures sanitaires d'urgence[^24]
 
-organiser et diversifier la prise en charge médico-sociale ainsi que renforcer la coordination des
-soins ;
+<sup>1</sup> Il est constitué une Commission pour les mesures sanitaires d'urgence préhospitalières (CMSU).
 
-c.
+###### Art. 13f Composition et organisation[^25]
 
-conduire des programmes ciblés sur les problèmes de santé publique dominants, dans le domaine
-somatique comme dans celui de la santé mentale ;
+<sup>1</sup> La CMSU comprend des représentants des services hospitaliers et préhospitaliers d'urgences, des associations intéressées et des services de l'administration concernés.
 
-d.
+<sup>2</sup> Les membres de la CMSU sont désignés par le Conseil d'Etat pour la durée d'une législature. Leur mandat est renouvelable.
 
-maintenir la qualité et l'accessibilité des prestations de soins par des mesures de surveillance, de
-promotion de la qualité ainsi que par une information active de la population ;
+<sup>3</sup> Pour le surplus, la CMSU s'organise elle-même. Elle peut confier certaines tâches à des experts.
 
-e.
+###### Art. 13g Rôle[^26]
 
-identifier et mettre en oeuvre les mesures propres à assurer la disponibilité en nombre suffisant de
-professionnels de la santé ;
+<sup>1</sup> La Commission pour les mesures sanitaires d'urgence préhospitalières (CMSU) est une commission consultative et de préavis dans les domaines suivants :
 
-f.
+- a. évaluation des besoins en matière de prise en charge des urgences préhospitalières ;
+- b. coordination de l'activité des services de prise en charge des urgences préhospitalières ;
+- c. aménagement et développement du dispositif de prise en charge des urgences préhospitalières ;
+- d. ...
+- e. fixation des niveaux de formation des intervenants préhospitaliers ;
+- f. ...
+- g. collaboration intercantonale et transfrontalière.
 
-mettre en oeuvre l'organisation des mesures sanitaires d'urgence ainsi que des mesures propres à
-assurer la qualité des prestations et la disponibilité en nombre suffisant des services assurant la
-prise en charge des urgences préhospitalières et le transport des patients ;
+<sup>2</sup> Elle rend compte au département.
 
-g.
+###### Art. 13h Financement[^27]
 
-lutter contre l'alcoolisme, le tabagisme, les toxicodépendances et autres addictions ;
+<sup>1</sup> Le financement de la CMSU est assuré par l'Etat.
 
-h.
+###### Art. 14 Médecins-délégués[^28]
 
-promouvoir la santé, la prévention, l'information et l'éducation à la santé ;
+<sup>1</sup> Les médecins-délégués représentent le département auprès des autorités communales et des particuliers. Ils secondent le médecin cantonal dans ses tâches.
 
-i.
+<sup>2</sup> Ils sont désignés pour la législature par le chef du département à raison d'un médecin-délégué au moins par district.
 
-...
+<sup>3</sup> Les compétences et les obligations des médecins-délégués sont définies dans un cahier des charges établi par le médecin cantonal.
 
-j.
+###### Art. 15 Médecins-vétérinaires-délégués[^29]
 
-...
+<sup>1</sup> Les médecins-vétérinaires-délégués et leurs suppléants représentent le département en charge des affaires vétérinaires auprès des autorités communales et des particuliers.
 
-k.
+<sup>2</sup> Ils sont désignés pour la législature par le chef du département en charge des affaires vétérinaires à raison d'un médecin-vétérinaire-délégué par district.
 
-...
+<sup>3</sup> Les compétences et les obligations des médecins-vétérinaires-délégués sont définies dans un cahier des charges établi par le département en charge des affaires vétérinaires.
 
-l.
+###### Art. 15a Bureau cantonal de la médiation santé-handicap[^30]
 
-...
+<sup>1</sup> Le Bureau de la médiation est composé d'un médiateur au moins engagé par le département et, sur préavis du médiateur, d'un secrétariat engagé par le Service de la santé publique. Sauf dispositions contraires de la présente loi, le médiateur est soumis à la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^31] .
 
-2 Certaines tâches peuvent être précisées par voie réglementaire.
+<sup>2</sup> Le médiateur est chargé d'informer les patients et les résidents des droits que leur consacre la LSP[^32] et le Code civil en matière de protection de l'adulte ainsi que de concilier les intéressés.
 
-Art. 6a
+<sup>2bis</sup> Il participe à l'information et à la promotion des droits des patients consacrés par la LSP et le Code civil[^33] auprès des personnes concernées.
 
-Organismes indépendants 1, 26
+<sup>3</sup> Il est compétent pour traiter de toute plainte relative à une violation des droits des patients ou des résidents consacrés par la LSP ou le Code civil. Il peut recourir à tout moyen qui lui semble raisonnablement utile à résoudre le différend qui sépare les intéressés.
 
-1 Le Conseil d'Etat peut confier à des organismes indépendants (corporations et établissements
+<sup>4</sup> Lorsque la plainte concerne le représentant d'une profession ou d'une institution ou établissement disposant de son propre médiateur, celui-ci traite la plainte par délégation. Le plaignant peut refuser la délégation.
 
-publics ou privés) l'exécution de tâches qui concernent l'exploitation d'établissements sanitaires ou de
-formation, ou qui relèvent des domaines mentionnés à l'article 6.
-2 Il peut au besoin créer de telles institutions, y faire participer l'Etat ou leur allouer des subventions.
+<sup>5</sup> Lorsque le médiateur ne parvient pas à résoudre le différend, il remet aux intéressés un document constatant l'échec de la médiation et attire l'attention du plaignant sur la possibilité de saisir la Commission d'examen des plaintes ou une autre instance. Les actes du médiateur ne sont pas susceptibles de recours.
 
-Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-1
-Modifié par la loi du 17.11.1986 entrée en vigueur le 20.01.1987
-6
+<sup>6</sup> Le Bureau de la médiation exerce également les compétences que lui attribue la LAIH[^34] .
 
-13
+<sup>7</sup> Le Bureau de la médiation adresse un rapport annuel au département. Le rapport est public.
 
-3
+<sup>8</sup> Le médiateur ne peut être membre de la Commission d'examen des plaintes.
 
-3 Le Grand Conseil se prononce soit par la voie du budget annuel, soit par celle de décrets spéciaux sur
+<sup>8bis</sup> Lorsque des faits graves sont allégués qui pourraient avoir un impact sur l'organisation d'un établissement ou d'une institution ou sur la pratique d'un professionnel de la santé, le médiateur peut en informer le département sans que le secret de fonction ne lui soit opposable. Pour le surplus, il est indépendant du département.
 
-les engagements financiers résultant de l'application du présent article.
+<sup>9</sup> Les autres règles d'organisation sont fixées par le Conseil d'Etat.
 
-Art. 7
+###### Art. 15b Qualité pour agir[^35]
 
-Médecin cantonal 26, 33
+<sup>1</sup> Toute personne qui souhaite obtenir une information sur un droit que la LSP ou le Code civil[^33] en matière de protection de l'adulte reconnaît aux patients ou aux résidents ou qui a un motif de se plaindre d'une violation d'un tel droit peut :
 
-1 Le médecin cantonal est le médecin référent de l'administration cantonale. Il est responsable des
+- a. s'adresser en tout temps au Bureau de la médiation ;
+- b. déposer une plainte auprès de la Commission d'examen des plaintes. Ni le dénonciateur, ni le plaignant qui requiert l'anonymat au sens de l'article 15c, alinéa 4 n'ont la qualité de partie.
 
-questions médicales concernant la santé publique. Il est secondé dans cette tâche par le pharmacien
-cantonal et le médecin-dentiste conseil.
-2 Le médecin cantonal agit soit directement, soit par l'intermédiaire de médecins adjoints.
-3 Le médecin cantonal est habilité à effectuer des contrôles, impromptus ou annoncés, à émettre des
+<sup>2</sup> Les compétences de l'autorité de protection de l'adulte indiquées à l'article 15d de la présente loi ainsi que les dispostions de la loi vaudoise d'application de la protection de l'adulte et de l'enfant (LVPAE)[^36] relatives à la qualité de partie sont réservées.
 
-directives et à prononcer des sanctions dans les domaines relevant de sa compétence.
+###### Art. 15c Procédure[^37]
 
-4 Le médecin cantonal est responsable de l'organisation et de la mise en œuvre des mesures à prendre
+<sup>1</sup> Les personnes impliquées dans une médiation se présentent personnellement et ne sont pas assistées par un mandataire professionnel. Le patient ou le résident peut se faire accompagner par une personne de confiance, de son choix.
 
-en cas d'événement particulier ou de catastrophe (ORCA sanitaire).
+<sup>2</sup> Lorsqu'une plainte est présentée directement à la Commission d'examen des plaintes sans que le médiateur n'ait été préalablement saisi, la commission informe le plaignant qu'il a le droit de tenter une conciliation devant le médiateur. Si le plaignant s'y refuse, la commission se saisit de la plainte et la traite.
 
-Art. 8
+<sup>3</sup> Le droit de saisir le médiateur se prescrit par cinq ans dès la survenance des faits reprochés.
 
-Chef de service 13
+<sup>4</sup> L'anonymat est garanti au plaignant qui le demande, auquel cas celui-ci perd sa qualité de partie et les droits qui lui sont attachés (art. 15b). Toutefois, si la plainte est jugée manifestement abusive, l'anonymat est levé.
 
-1 Le chef du Service de la santé publique est responsable des questions de planification et de gestion
+<sup>5</sup> Dans le cas de l'article 15d, alinéa 4, lettre d, la Commission d'examen des plaintes rend sa décision dans un délai de cinq jours si, lors du dépôt de la requête, la mesure contestée n'a pas cessé. Dans les autres cas, elle rend sa décision ou son préavis dans les six mois qui suivent le dépôt de la requête.
 
-sanitaire et de l'administration du service.
+<sup>6</sup> Les décisions prises par la Commission d'examen des plaintes sont susceptibles d'un recours administratif auprès du département.
 
-Art. 9
+<sup>7</sup> La procédure devant le médiateur et la Commission d'examen des plaintes doit être simple, rapide et gratuite.
 
-Pharmacien cantonal 13, 26
+###### Art. 15d Commission d'examen des plaintes, missions[^38]
 
-1 Le pharmacien cantonal est rattaché au service en charge de la santé publique.
-2 Il est chargé notamment :
+<sup>1</sup> Il est institué une Commission d'examen des plaintes des patients et des résidents ou usagers d'établissements sanitaires et d'établissements socio-éducatifs définis par la loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées[^34] (ci-après : la Commission d'examen des plaintes).
 
-a.
+<sup>2</sup> La Commission d'examen des plaintes a pour mission d'assurer le respect des droits des patients et des résidents consacrés par la présente loi et de traiter les plaintes relatives à la prise en charge par les professionnels de la santé ainsi que par les établissements ou institutions sanitaires touchant aux violations des droits de la personne.
 
-de la surveillance des pharmacies et des drogueries ;
+<sup>3</sup> …
 
-b.
+<sup>4</sup> La Commission d'examen des plaintes exerce, d'office ou sur requête, les attributions suivantes :
 
-du contrôle de la fabrication et du commerce des produits thérapeutiques dans les domaines de
-compétences attribués par la législation fédérale sur les produits thérapeutiques et sur les
-stupéfiants[B].
+- a. elle instruit les plaintes et, dans la mesure du possible, tente la conciliation entre les parties ;
+- b. elle peut demander aux professionnels de la santé, aux établissements sanitaires et aux institutions toutes les informations utiles à l'exécution de sa tâche ;
+- c. elle décide des mesures à prendre en application de l'article 191, alinéa 1, lettres a à c de la présente loi ;
+- d. elle peut ordonner la cessation des violations caractérisées des droits que la LSP reconnaît aux patients et résidents, en particulier en matière de contrainte (art. 23b à 23e LSP) ;
+- e. elle transmet son préavis au chef du département lorsque la mesure à prendre vise l'article 191, alinéa 1, lettres d à f.
+- f. elle peut émettre des recommandations à l'attention du chef du département.
 
-c.
+<sup>4bis</sup> La commission transmet au département copie de toute plainte déposée ainsi que des décisions prises sur la base de l'alinéa 4, lettres c et d ci-dessus.
 
-...
-[B] Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+<sup>5</sup> La Commission d'examen des plaintes des résidents exerce également les compétences que lui attribue la LAIH[^34] .
 
-Art. 10
+<sup>6</sup> …
 
-Vétérinaire cantonal 33
+<sup>7</sup> Les compétences de l'autorité de protection de l'adulte liées aux articles 20, 20a et 23d sont réservées.
 
-1 Le vétérinaire cantonal est rattaché au département en charge des affaires vétérinaires.
-2 Ses attributions sont fixées notamment par les législations sur les épizooties[C], sur les denrées
+###### Art. 15e Composition[^39]
 
-alimentaires (contrôle des viandes), sur les produits thérapeutiques, sur la protection des animaux et
-sur la police des chiens.
-3 Les dispositions de la présente loi s'appliquent à la médecine vétérinaire lorsqu'aucune loi spéciale
+<sup>1</sup> La Commission d'examen des plaintes est composée de seize membres, à savoir :
 
-n'en dispose autrement.
+- a. deux juristes, dont un président et un vice-président ;
+- b. un représentant d'associations de patients ;
+- c. un représentant d'associations de résidents ;
+- d. un représentant d'associations d'usagers ;
+- e. deux médecins, dont un psychiatre ;
+- f. un infirmier ;
+- g. un éducateur ;
+- h. un représentant du domaine social ;
+- i. un représentant du domaine éthique ;
+- j. un représentant de la direction d'un établissement hospitalier ;
+- k. un représentant de la direction d'un établissement médico-social ;
+- l. un représentant de la direction d'une institution socio-éducative ;
+- m. un représentant d'une association du personnel du domaine de la santé ;
+- n. un représentant d'une association du personnel du domaine du social.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26
-33
+<sup>2</sup> La Commission d'examen des plaintes dispose d'un secrétariat et d'un greffier engagés par le Service de la santé publique, sur préavis de la commission.
 
-4
+###### Art. 15f Désignation[^40]
 
-[C] Loi du 01.07.1966 sur les épizooties (RS 916.40)
+<sup>1</sup> Le Conseil d'Etat désigne les membres de la Commission d'examen des plaintes.
 
-Art. 11
+<sup>2</sup> Les membres de la commission sont désignés pour la durée d'une législature. Leur mandat est renouvelable deux fois. Les milieux concernés sont consultés lors de la désignation et de la reconduction. Les membres de la commission suivent une formation continue adaptée à leur charge.
 
-… 26
+<sup>3</sup> Les collaborateurs des services en charge de la santé publique, des assurances sociales et de la prévoyance sociale ne peuvent être membres de la Commission d'examen des plaintes. Ils peuvent toutefois être invités à ses séances.
 
-Art. 11a
+###### Art. 15g Organisation[^41]
 
-Médecin-dentiste conseil 26
+<sup>1</sup> La Commission d'examen des plaintes peut constituer des sous-commissions d'au minimum trois membres, représentatifs du domaine concerné. Elle définit leurs tâches et nomme leur président sous réserve des alinéas 3 et 3ter.
 
-1 Le médecin-dentiste conseil est la personne de référence du médecin cantonal pour les problèmes
+<sup>2</sup> La commission ou la sous-commission peut faire appel à des experts notamment lorsque la profession concernée n'est pas représentée dans la commission et procéder à toutes les auditions nécessaires à l'accomplissement de sa mission.
 
-relatifs à la médecine dentaire. Il est désigné par le département, lequel établit son cahier des charges.
-La Société vaudoise des médecins-dentistes est consultée.
-2 Son poste est financé par le budget ordinaire de l'Etat.
+<sup>3</sup> La Commission d'examen des plaintes peut valablement désigner une sous-commission, prendre des décisions ou rendre des préavis lorsqu'elle est composée d'au moins huit membres, sous réserve de l'alinéa 3ter. Lorsqu'une sous-commission a été désignée, celle-ci doit être composée d'au moins 3 membres pour émettre des préavis et d'au moins 5 membres pour rendre des décisions.
 
-Art. 12
+<sup>3bis</sup> La Commission d'examen des plaintes et les sous-commissions peuvent rendre des décisions ou des préavis par voie de circulation. Dans ce cas, un membre peut demander au président une délibération au cours d'une séance de la Commission d'examen des plaintes ou d'une sous-commission
 
-Conseil de santé 19, 26, 33
+<sup>3ter</sup> Dans les cas d'urgence (art. 15d, al. 4, lit. d) ou lorsqu'elle décide de mesures provisionnelles, une sous-commission, composée du président de la Commission d'examen des plaintes et d'au moins deux membres choisis par lui statue.
 
-1 Le Conseil de santé se compose de vingt et un membres au minimum, à savoir :
+<sup>4</sup> La Commission d'examen des plaintes adresse annuellement un rapport d'activité au département. Ce rapport est public.
 
-a.
+<sup>5</sup> Les autres règles d'organisation sont fixées par le Conseil d'Etat.
 
-le chef du département, président;
+###### Art. 15h Financement[^42]
 
-b.
+<sup>1</sup> Le financement du Bureau de la médiation et de la Commission d'examen des plaintes est assuré par l'Etat.
 
-le médecin cantonal, vice-président;
+###### Art. 16 Autorité sanitaire communale[^43]
 
-c.
+<sup>1</sup> La municipalité est l'autorité sanitaire communale.
 
-le procureur général;
+<sup>2</sup> Elle veille à la salubrité locale, à l'hygiène des constructions, des habitations, de la voirie, des plages et des piscines accessibles au public.
 
-d.
+<sup>3</sup> La municipalité a l'obligation d'informer sans délai le Service de la santé publique de tout fait important concernant la santé publique.
 
-un médecin, professeur de la Faculté de biologie et de médecine de l'Université de Lausanne;
+<sup>4</sup> Selon les directives du médecin cantonal, du chef du Service de la santé publique ou du médecin-délégué, elle prend les mesures urgentes pour combattre les maladies transmissibles. Elle organise la police des cimetières et des inhumations.
 
-e.
+<sup>5</sup> Demeurent réservés les articles 17a, 30 et suivants de la présente loi ainsi que la législation sur les épizooties[^14] .
 
-trois autres médecins;
+<sup>6</sup> Dans les limites de leurs attributions, les communes peuvent édicter des règlements d'application de la présente loi, sous réserve de l'approbation du chef de département concerné.
 
-f.
+###### Art. 17 Commissions de salubrité
 
-deux médecins-dentistes;
+<sup>1</sup> La commission de salubrité prévue par la législation sur les constructions et l'aménagement du territoire est instituée par commune ou groupement de communes. Elle est désignée par la ou les municipalités dont elle est l'organe de préavis pour ce qui concerne l'article 16.
 
-g.
+<sup>2</sup> Elle comprend trois membres au moins, dont un médecin et une personne compétente en matière de constructions.
 
-un médecin-vétérinaire;
+###### Art. 17a Secours[^44]
 
-h.
+<sup>1</sup> Les secours précédant l'intervention médicale proprement dite destinés notamment à désincarcérer les victimes d'accidents de la circulation sont assurés par les sapeurs-pompiers.
 
-un pharmacien;
+<sup>2</sup> L'organisation des interventions, l'équipement et la formation des intervenants sont placés sous le contrôle de l'Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA). Les dispositions de la législation en matière de défense incendie et de secours sont applicables.
 
-i.
+<sup>3</sup> Les frais d'équipement, de fonctionnement et de formation du personnel nécessaire à l'exercice de cette tâche sont supportés par l'Etat.
 
-un infirmier;
+###### Art. 18 Police sanitaire[^45]
 
-j.
+<sup>1</sup> Sur réquisition du département, du département en charge des affaires vétérinaires, du médecin cantonal ou du chef du Service de la santé publique, la force publique remplit des missions relatives à l'application de la présente loi.
 
-un représentant des assureurs maladie;
+###### Art. 18a Secret[^46]
 
-k.
+<sup>1</sup> Les membres des commissions et du Bureau de la médiation prévus par la présente loi sont soumis au secret de fonction. A ce titre, il leur est interdit de divulguer des faits dont ils ont eu connaissance dans l'exercice de leur fonction et qui doivent rester secrets en raison de leur nature, des circonstances ou d'instructions spéciales. Dans les mêmes limites, il leur est également interdit de communiquer à des tiers ou de conserver par devers eux, en original ou en copie, des documents établis par eux ou par d'autres. Ces obligations subsistent après la cessation de leur fonction. Le non-respect de ces obligations tombe sous le coup des articles y relatifs du Code pénal[^19].
 
-un représentant des communes;
+<sup>2</sup> Les personnes invitées à participer aux séances le sont également. Leur attention sera attirée sur cette obligation.
 
-l.
+# Chapitre III Relation entre patient, médecin et personnel soignant
 
-un représentant des établissements sanitaires privés reconnus d'intérêt public;
+###### Art. 19 Régime juridique[^47]
 
-m.
+<sup>1</sup> Le présent chapitre définit les relations entre patients, professionnels de la santé et établissements ou institutions sanitaires. Les dispositions de la législation fédérale et cantonale sont réservées.
 
-trois avocats inscrits au registre cantonal et un juriste;
+###### Art. 20 Libre choix du professionnel de la santé et de l'établissement sanitaire[^48]
 
-n.
+<sup>1</sup> Si son état nécessite des soins ambulatoires, et dans la mesure où il est en état de se déterminer, le patient a le libre choix d'un professionnel de la santé, pour autant que ce dernier soit disponible et estime pouvoir lui prodiguer utilement ses soins.
 
-deux membres supplémentaires, qui peuvent être choisis hors des milieux de la santé publique;
+<sup>2</sup> Chaque patient a le droit, si son état le justifie, d'être accueilli dans un établissement sanitaire d'intérêt public de son choix, pour autant que l'équipement et la capacité d'accueil de cet établissement permettent de fournir les prestations nécessaires.
 
-o.
+###### Art. 20a Accompagnement des patients en établissement[^49]
 
-un éthicien.
+<sup>1</sup> Toute personne séjournant dans un établissement sanitaire soumis à la présente loi a droit à une assistance et à des conseils pendant toute la durée de son séjour. Elle a le droit en particulier de requérir le soutien de ses proches et de maintenir le contact avec son entourage.
 
-2 Le Conseil d'Etat désigne, pour chaque législature, les membres mentionnés sous lettres d) à o). Leur
+<sup>2</sup> Des organismes indépendants à but non lucratif reconnus par le Département offrent leur assistance et leurs conseils aux personnes en établissement et ce à titre gratuit. Ils peuvent à cet effet désigner des accompagnants, ainsi qu'organiser et coordonner leurs activités. Les établissements tiennent à disposition des patients une liste à jour de ces accompagnants.
 
-mandat ne peut excéder quinze ans. Pour le choix des membres mentionnés sous lettres d) à l) et o),
-les milieux concernés sont consultés lors de la désignation et lors de la reconduction.
+<sup>3</sup> A la demande expresse d'un patient, un accompagnant peut l'assister dans ses démarches auprès des professionnels de la santé, de l'établissement et des autorités qui ne peuvent refuser sa présence. Il ne peut toutefois exercer aucune forme de représentation sous réserve des dispositions du code civil suisse[^33] y relatives.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.03.2006 entrée en vigueur le 01.07.2006
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-26
-19
+###### Art. 21 Droit à l'information[^50]
 
-5
+<sup>1</sup> Afin de pouvoir consentir de manière libre et éclairée et faire un bon usage des soins, chaque patient a le droit d'être informé de manière claire et appropriée sur son état de santé, les différents examens et traitements envisageables, les conséquences et les risques prévisibles qu'ils impliquent, le pronostic et les aspects financiers du traitement. Il peut solliciter un 2ème avis médical auprès d'un médecin extérieur.
 
-3 Le chef du département désigne ceux de ses collaborateurs directs qui assistent aux séances avec
+<sup>2</sup> Chaque patient doit également recevoir, lors de son admission dans un établissement sanitaire, une information par écrit sur ses droits et ses devoirs ainsi que sur les conditions de son séjour.
 
-voix consultative. Il désigne en outre un secrétaire général responsable de la gestion administrative du
-Conseil de santé.
-4 Le Conseil de santé peut faire appel à des experts. Il peut entendre les représentants des associations
+<sup>3</sup> Dans le cadre de ses compétences, tout professionnel de la santé s'assure que les patients qu'il soigne reçoivent les informations nécessaires afin de donner valablement leur consentement.
 
-professionnelles et des institutions issues de l'initiative privée.
+<sup>4</sup> L'assistance apportée à une personne incapable résidant dans un établissement médico-social ou une division C d'hôpitaux doit faire l'objet d'un contrat. Si l'EMS ou la division C d'hôpitaux est reconnu d'intérêt public au sens de la loi sur la planification et le financement des établissements d'intérêt public (LPFES)[^51] , le contrat d'hébergement prévu par cette législation vaut contrat d'assistance.
 
-Art. 13
+###### Art. 22 …[^52]
 
-Rôle 2, 7, 13, 24, 26, 31, 33
+###### Art. 23 Consentement libre et éclairé[^53]
 
-1 Le Conseil de santé se prononce par préavis ou par décision. Il donne notamment son préavis lorsque
+<sup>1</sup> Aucun soin ne peut être fourni sans le consentement libre et éclairé du patient concerné capable de discernement, qu'il soit majeur ou mineur.
 
-le chef du département ou cinq membres du Conseil de santé le demandent sur :
-a.
+<sup>2</sup> En cas de soins usuels et non invasifs, le consentement du patient peut être tacite.
 
-les problèmes de santé publique ;
+<sup>3</sup> Un patient capable de discernement peut à tout moment refuser ou interrompre des soins ou quitter un établissement. Le professionnel de la santé ou l'établissement concerné a alors le droit de lui demander de confirmer sa décision par écrit après l'avoir clairement informé des risques ainsi encourus. Les dispositions concernant le placement à des fins d'assistance et celles relatives aux soins aux détenus sont réservées.
 
-b.
+<sup>4</sup> Un échantillon de matériel biologique d'origine humaine ne peut être utilisé qu'aux fins approuvées par la personne concernée et dans le respect de ses droits de la personnalité. Il doit en principe être détruit après utilisation, sous réserve d'une décision contraire de la personne concernée et de la législation spéciale en la matière.
 
-la nomination et le licenciement des directeurs, chefs de département, chefs de service et des chefs
-de divisions autonomes des établissements sanitaires cantonaux ou privés d'intérêt public, ainsi que
-des instituts sanitaires cantonaux.
+<sup>5</sup> L'article 23, alinéa 4 n'est pas applicable aux collections de matériel biologique d'origine humaine dans la mesure où la recherche ultérieure du consentement des personnes concernées implique des difficultés et des démarches disproportionnées. Si le consentement ne peut être obtenu, la conservation de la collection à des fins de recherche est annoncée à la Commission d'éthique de la recherche désignée par le département.
 
-2 Après enquête, le Conseil de santé propose au chef du département, respectivement au chef du
+###### Art. 23a …[^54]
 
-département en charge des affaires vétérinaires s'il s'agit d'un professionnel relevant de son champ de
-compétence, les mesures à envisager à l'encontre des professionnels de la santé en application de
-l'article 191 de la présente loi, sous réserve des compétences de la Commission d'examen des plaintes
-fixées à l'article 15d de la présente loi.
-2bis Le Conseil de santé peut se prononcer par voie de circulation lorsque les circonstances le justifient.
+###### Art. 23b …[^55]
 
-Pour être valable, sa proposition ou sa décision doivent être adoptées à l'unanimité des avis exprimés.
-3…
-4…
+###### Art. 23c …[^56]
 
-5 Le Conseil de santé est l'autorité de surveillance compétente pour délier du secret professionnel toute
+###### Art. 23d Mesures de contrainte[^57]
 
-personne qui pratique une profession de la santé visée par l'article 321 du Code pénal[D] ou par la
-présente loi. Il peut déléguer cette compétence sur la base d'un règlement interne.
-6 Sont réservées les autres attributions du Conseil de santé prévues par les articles 4, 12,
+<sup>1</sup> Par principe, toute mesure de contrainte à l'égard des patients est interdite.
 
-39 et 178 ainsi que par d'autres lois touchant la santé publique.
+<sup>2</sup> Dans la mesure où le droit fédéral n'est pas applicable, les dispositions du Code civil relatives aux mesures limitant la liberté de mouvement (art.383 ss CC[^33] ) s'appliquent par analogie à toute mesure de contrainte à l'égard des patients et résidents, ainsi que des personnes qui se trouvent dans un établissement pénitentiaire à condition que celui-ci dispose de locaux adaptés et qu'une surveillance médicale soit assurée.
 
-7 Le Conseil de santé peut décider de déléguer ses attributions à un ou plusieurs membres, notamment
+<sup>3</sup> …
 
-en cas d'urgence ou dans les domaines nécessitant une expérience spécifique.
+<sup>4</sup> Sont réservés les articles 6g à 6i de la loi du 10 février 2004 sur les mesures d'aide et d'intégration pour les personnes handicapées.
 
-8 Les règles de fonctionnement du Conseil de santé sont fixées par le Conseil d'Etat.
+###### Art. 23e Procédure en cas de contestation[^58]
 
-[D] Code pénal suisse du 21.12.1937, RS 311.0
+<sup>1</sup> La personne concernée, son représentant, ses proches ou un accompagnant peuvent en appeler à la Commission d'examen des plaintes contre la mesure limitant la liberté de mouvement, conformément à l'article 15d.
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 20.05.1996 entrée en vigueur le 23.07.1996
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-24 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-7
+<sup>2</sup> Lorsque la mesure concerne une personne incapable de discernement en EMS ou divisions C d'hôpitaux, les personnes indiquées à l'alinéa précédent doivent s'adresser à l'autorité de protection de l'adulte.
 
-6
+<sup>3</sup> Le médiateur peut être sollicité au préalable dans tous les cas.
 
-Art. 13a
+<sup>4</sup> L'autorité de surveillance au sens de l'article 151 LSP[^32] est informée du dépôt de la requête ainsi que de la décision rendue. S'il s'agit d'un détenu, le Médecin cantonal en est informé.
 
-… 1, 22
+###### Art. 24 Droit d'accès au dossier du patient[^59]
 
-Art. 13b
+<sup>1</sup> Le patient a le droit de consulter son dossier et de s'en faire expliquer la signification. Il peut s'en faire remettre en principe gratuitement les pièces, en original ou en copie, ou les faire transmettre au professionnel de la santé de son choix.
 
-… 1, 19, 22
+<sup>2</sup> Ce droit ne s'étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers couvertes par le secret professionnel.
 
-Art. 13c
+<sup>3</sup> Si le professionnel de la santé a des raisons de craindre que la consultation du dossier puisse avoir de graves conséquences pour le patient, il peut demander que la consultation n'ait lieu qu'en sa présence ou celle d'un autre professionnel désigné par le patient.
 
-… 1, 22
+###### Art. 25 Recherche biomédicale avec des personnes[^60] – a) Principes
 
-Art. 13d
+<sup>1</sup> Toute recherche biomédicale impliquant des personnes doit être menée conformément aux règles des bonnes pratiques des essais cliniques, reconnues au niveau national, dont le but est de garantir la protection des sujets de recherche et d'assurer la qualité des résultats.
 
-… 1, 22
+<sup>2</sup> Une recherche biomédicale impliquant des personnes doit en particulier respecter les conditions suivantes :
 
-Art. 13e
+- a. l'investigateur responsable est titulaire d'un diplôme fédéral de médecin ou de médecin dentiste ou d'un diplôme équivalent et a l'autorisation de pratiquer la médecine ou la médecine dentaire. La législation fédérale est réservée ;
+- b. les risques prévisibles pour les sujets de recherche ne sont pas disproportionnés par rapport aux bénéfices potentiels de la recherche ;
+- c. la protection des données relatives aux sujets de recherche est garantie ;
+- d. la recherche a obtenu l'avis favorable de la ou des commissions d'éthique de la recherche compétentes ;
+- e. les sujets de recherche ont donné leur consentement libre, exprès et éclairé, par écrit ou attesté par écrit, après avoir été informés notamment sur la nature et le but de la recherche, l'ensemble des contraintes, des actes et des analyses impliqués, l'existence éventuelle d'autres traitements que ceux qui sont prévus dans la recherche, les risques et les inconforts prévisibles, les bénéfices potentiels, leur droit à une compensation en cas de dommages imputables à la recherche, leur droit de retirer leur consentement à tout moment sans préjudice pour la poursuite des soins.
 
-Commission pour les mesures sanitaires d'urgence 13
+<sup>3</sup> Les dispositions relatives à l'annonce préalable des recherches biomédicales ainsi que celles concernant l'autorisation d'exploiter et la surveillance des organismes de recherche sous contrat sont réglées par le Conseil d'Etat.
 
-1 Il est constitué une Commission pour les mesures sanitaires d'urgence préhospitalières (CMSU).
+###### Art. 25a b) Personnes mineures ou interdites et personnes incapables de discernement[^61]
 
-Art. 13f
+<sup>1</sup> Une recherche biomédicale ne peut impliquer des personnes mineures ou interdites ou des personnes incapables de discernement que si les conditions suivantes sont remplies :
 
-Composition et organisation 13, 26
+- a. les résultats attendus de la recherche comportent un bénéfice direct pour leur santé;
+- b. la recherche ne peut s'effectuer avec une efficacité comparable avec des sujets de recherche majeurs, non interdits et capables de discernement;
+- c. les conditions énoncées à l'article 25, alinéa 2, lettres a à d sont remplies;
+- d. les représentants légaux des sujets de recherche ont donné leur consentement libre et éclairé dans les conditions énoncées à l'article 25, alinéa 2, lettre e;
+- e. les sujets de recherche mineurs ou interdits capables de discernement ont donné leur consentement libre et éclairé dans les conditions énoncées à l'article 25, alinéa 2, lettre e ou, pour les sujets de recherche incapables de discernement, n'ont pas exprimé leur refus de participer à la recherche.
 
-1 La CMSU comprend des représentants des services hospitaliers et préhospitaliers d'urgences, des
+<sup>2</sup> A titre exceptionnel, une recherche biomédicale dont les résultats attendus ne comportent pas de bénéfice direct pour la santé des sujets de recherche peut impliquer des personnes mineures ou interdites ou des personnes incapables de discernement uniquement si les conditions énoncées aux lettres b à e de l'alinéa 1 ainsi que les conditions supplémentaires suivantes sont remplies :
 
-associations intéressées et des services de l'administration concernés.
+- a. la recherche doit permettre d'acquérir d'importantes connaissances sur l'état des sujets de recherche, leur maladie ou leur trouble en vue d'obtenir, à terme, un bénéfice direct pour les sujets de recherche concernés ou pour d'autres personnes dans la même catégorie d'âge ou souffrant de la même maladie ou trouble ou présentant les mêmes caractéristiques;
+- b. les risques et les inconforts qui peuvent être encourus par les sujets de recherche ainsi que les contraintes doivent être minimes.
 
-2 Les membres de la CMSU sont désignés par le Conseil d'Etat pour la durée d'une législature. Leur
+###### Art. 25b c) Recherche en situation d'urgence médicale[^62]
 
-mandat est renouvelable.
+<sup>1</sup> A titre exceptionnel, une recherche peut être menée en situation d'urgence médicale si les conditions suivantes sont remplies :
 
-3 Pour le surplus, la CMSU s'organise elle-même. Elle peut confier certaines tâches à des experts.
+- a. l'investigateur responsable a prévu une procédure ayant obtenu l'avis favorable de la commission d'éthique de la recherche pour que, chaque fois que cela est possible, le consentement des représentants légaux des sujets mineurs ou interdits soit recueilli et que la volonté des sujets de recherche soit établie, notamment en recherchant leurs directives anticipées ou en consultant leurs proches;
+- b. il n'existe pas d'indice que la personne concernée aurait refusé de participer à la recherche;
+- c. la recherche doit permettre d'acquérir d'importantes connaissances sur l'état des sujets de recherche, leur maladie ou leur trouble en vue d'obtenir, à terme, un bénéfice direct pour les sujets de recherche concernés ou pour d'autres personnes en situations d'urgence comparables;
+- d. un médecin qui n'est pas impliqué dans la recherche sauvegarde les intérêts de chaque sujet de recherche en assurant le suivi médical de celui-ci.
 
-Art. 13g
+###### Art. 25c Commission d'éthique de la recherche[^63]
 
-Rôle 13, 26, 31, 33
+<sup>1</sup> Les commissions d'éthique de la recherche procèdent à l'évaluation éthique des projets de recherche et en vérifient la qualité scientifique. Ce faisant, elles veillent à préserver les droits, la sécurité et le bien-être des sujets de recherche conformément aux règles reconnues des bonnes pratiques des essais cliniques, les recherches impliquant des populations vulnérables ou en situation d'urgence médicale faisant l'objet d'une attention particulière.
 
-1 La Commission pour les mesures sanitaires d'urgence préhospitalières (CMSU) est une commission
+<sup>2</sup> Le Conseil d'Etat réglemente la nomination, l'organisation et les compétences des commissions d'éthique de la recherche.
 
-consultative et de préavis dans les domaines suivants :
-a.
+###### Art. 25d Formation des professionnels de la santé[^64]
 
-évaluation des besoins en matière de prise en charge des urgences préhospitalières ;
+<sup>1</sup> Lorsque l'enseignement le nécessite, le patient prête son concours pour autant que son état le permette. Toutefois, si cette collaboration l'expose à des désagréments importants, il peut refuser de s'y prêter. Il doit être informé de ce droit de refus. Les personnes chargées de l'enseignement veillent à ce que la dignité et la vie privée du patient soient respectées en toutes circonstances.
 
-b.
+<sup>2</sup> S'il y a lieu, l'accord du représentant légal sera requis.
 
-coordination de l'activité des services de prise en charge des urgences préhospitalières ;
+###### Art. 26 Autopsies
 
-c.
+<sup>1</sup> Les autopsies ne peuvent être pratiquées si le patient de son vivant ou les proches après son décès s'y opposent. La famille peut obtenir des renseignements sur les résultats de l'autopsie. Le médecin cantonal peut ordonner une autopsie lorsque l'intérêt de la santé publique le justifie. Les autopsies médico-légales demeurent réservées.
 
-aménagement et développement du dispositif de prise en charge des urgences préhospitalières ;
+<sup>2</sup> L'article 73 demeure réservé.
 
-d.
+###### Art. 27 Prélèvement et transplantation d'organes et de tissus[^65]
 
-...
+<sup>1</sup> Le prélèvement et la transplantation d'organes, de tissus et de cellules sont régis par la législation fédérale.
 
-e.
+<sup>2</sup> L'autorité compétente pour autoriser à titre exceptionnel le prélèvement d'organes, de tissus ou de cellules régénérables sur une personne mineure ou incapable de discernement est l'autorité tutélaire.
 
-fixation des niveaux de formation des intervenants préhospitaliers ;
+<sup>3</sup> …
 
-f.
+<sup>4</sup> …
 
-...
+###### Art. 27a …[^66]
 
-g.
+###### Art. 27b …[^67]
 
-collaboration intercantonale et transfrontalière.
+###### Art. 27c Encouragement du don d'organes[^68]
 
-2 Elle rend compte au département.
+<sup>1</sup> L'Etat procède à une large diffusion dans l'ensemble de la population des règles sur le prélèvement et la transplantation d'organes et de tissus. Il peut mandater à cet effet un organisme public ou privé.
 
-Modifié par la loi du 17.11.1986 entrée en vigueur le 20.01.1987
-Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
-19 Modifié par la loi du 21.03.2006 entrée en vigueur le 01.07.2006
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-1
+<sup>2</sup> Il veille, à la mise en place de mesures visant à identifier et à traiter de manière adéquate les donneurs potentiels, dans les hôpitaux et centres de transplantations, conformément aux dispositions de la loi fédérale[^69] .
 
-22
+###### Art. 27d Assistance au suicide en établissement sanitaire reconnu d'intérêt public[^70]
 
-7
+<sup>1</sup> Les établissements sanitaires reconnus d'intérêt public ne peuvent refuser la tenue d'une assistance au suicide en leur sein, demandée par un patient ou un résident, si les conditions suivantes sont remplies :
 
-Art. 13h
+- a. le médecin responsable du traitement hospitalier ou de l'établissement médico-social (EMS), en concertation avec l'équipe soignante, le médecin traitant et les proches désignés par le patient ou le résident, vérifie que celui-ci :
+  - 1. est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider ;
+  - 2. souffre d'une maladie ou de séquelles d'accident, graves et incurables ;
+- b. des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résident.
 
-Financement 26
+<sup>2</sup> Lors de l'examen des conditions prévues à la lettre a) de l'alinéa 1, le médecin responsable peut solliciter l'avis d'un autre médecin autorisé à pratiquer dans le Canton de Vaud ou d'une commission d'évaluation interne à l'établissement.
 
-1 Le financement de la CMSU est assuré par l'Etat.
+<sup>3</sup> Le médecin responsable se détermine par écrit sur la demande d'assistance au suicide dans un délai raisonnable. Il en informe les instances de direction de l'établissement.
 
-Art. 14
+<sup>4</sup> Si le patient dispose d'un logement extérieur et lorsque l'établissement n'a pas une mission d'hébergement médico-social, le médecin responsable peut refuser que l'assistance au suicide se déroule au sein de l'établissement, à la condition que le retour du patient dans son logement soit raisonnablement exigible.
 
-Médecins-délégués 17, 19, 26, 33
+<sup>5</sup> Le personnel de l'établissement et le médecin responsable ou traitant impliqués ne peuvent participer, à titre professionnel, à la procédure de mise en oeuvre d'une assistance au suicide.
 
-1 Les médecins-délégués représentent le département auprès des autorités communales et des
+<sup>6</sup> Lorsque la mise en oeuvre de l'assistance au suicide se déroule au sein de l'établissement, le médecin responsable doit s'assurer que le moyen employé est soumis à prescription médicale.
 
-particuliers. Ils secondent le médecin cantonal dans ses tâches.
+<sup>7</sup> Le département précise les conditions d'application de cet article, après consultation des partenaires concernés.
 
-2 Ils sont désignés pour la législature par le chef du département à raison d'un médecin-délégué au
+# Chapitre IV Prévention
 
-moins par district.
+###### Art. 28 Champ d'application[^71]
 
-3 Les compétences et les obligations des médecins-délégués sont définies dans un cahier des charges
+<sup>1</sup> Les principaux domaines d'intervention sont :
 
-établi par le médecin cantonal.
+- a. l'hygiène et la protection de l'environnement ;
+- b. la promotion de la santé ;
+- c. la lutte contre les méfaits de l'alcoolisme, du tabagisme, des toxicodépendances et autres addictions ;
+- d. la santé scolaire ;
+- e. ...
+- f. la prévention des accidents et des traumatismes et la prévention des actes de violence ;
+- g. la santé au travail ;
+- h. l'éducation sportive et la médecine du sport ;
+- i. la santé sexuelle et reproductive ;
+- j. la santé maternelle et infantile ;
+- k. la prévention des maladies chroniques ;
+- l. la santé mentale ;
+- m. la prévention, la surveillance et le contrôle des maladies transmissibles.
 
-Art. 15
+###### Art. 29 Rôle de l'Etat[^72]
 
-Médecins-vétérinaires-délégués 17, 19, 33
+<sup>1</sup> L'Etat prend ou encourage les mesures de promotion de la santé et de prévention propres à maintenir et à améliorer la santé de la population.
 
-1 Les médecins-vétérinaires-délégués et leurs suppléants représentent le département en charge des
+<sup>2</sup> A cet effet, l'Etat collabore avec les communes, les professions de la santé et les associations privées intéressées. Il assure la coordination des activités dans ce domaine.
 
-affaires vétérinaires auprès des autorités communales et des particuliers.
+<sup>3</sup> L'Etat peut subventionner des programmes de prévention ou des institutions qui remplissent des missions de cette nature.
 
-2 Ils sont désignés pour la législature par le chef du département en charge des affaires vétérinaires à
+<sup>4</sup> L'Etat garantit l'accès aux dépistages du virus de l'immunodéficience humaine (VIH) et, en cas d'indication clinique, des autres infections sexuellement transmissibles en subventionnant les tests lorsque cela est nécessaire dans les consultations spécialisées pour les jeunes et certaines catégories de personnes à risques.
 
-raison d'un médecin-vétérinaire-délégué par district.
+###### Art. 29a Aide au développement[^73]
 
-3 Les compétences et les obligations des médecins-vétérinaires-délégués sont définies dans un cahier
+<sup>1</sup> Le département peut soutenir des projets dans des pays en développement. Ces projets doivent remplir les critères suivants :
 
-des charges établi par le département en charge des affaires vétérinaires.
+- a. promouvoir la santé dans le sens d'une approche communautaire et viser, à terme, l'autonomie de la communauté concernée ;
+- b. être documentés et prévoir des méthodes d'évaluation, conformément aux directives émises par le département.
 
-Art. 15a
+<sup>2</sup> Le département veille à ce que le soutien accordé sur la base de l'alinéa 1er soit coordonné avec les actions menées dans ce domaine par la Confédération et les autres départements.
 
-Bureau cantonal de la médiation santé-handicap 13, 26, 30, 31
+###### Art. 30 Rôle des communes
 
-1 Le Bureau de la médiation est composé d'un médiateur au moins engagé par le département et, sur
+<sup>1</sup> Les communes partagent avec l'Etat la responsabilité d'encourager la prévention. Elles peuvent confier certaines tâches aux institutions spécialisées mentionnées à l'article 31, les subventionner ou les faire bénéficier de l'aide de services communaux.
 
-préavis du médiateur, d'un secrétariat engagé par le Service de la santé publique. Sauf dispositions
-contraires de la présente loi, le médiateur est soumis à la loi du 12 novembre 2001 sur le personnel de
-l'Etat de Vaud[E] .
-2 Le médiateur est chargé d'informer les patients et les résidents des droits que leur consacre la LSP [F]
+###### Art. 31 Institutions spécialisées[^74]
 
-et le Code civil en matière de protection de l'adulte ainsi que de concilier les intéressés.
+<sup>1</sup> L'Etat et les communes peuvent collaborer notamment avec les institutions spécialisées suivantes :
 
-2bis Il participe à l'information et à la promotion des droits des patients consacrés par la LSP et le Code
+- a. les Ligues de la santé et les associations similaires, pour les maladies les plus fréquentes ou invalidantes ;
+- b. les associations se préoccupant de la lutte contre l'alcoolisme, le tabagisme, les toxicodépendances et les autres addictions ;
+- c. la Fondation Profa, pour l'éducation sexuelle, le planning familial, le conseil en périnatalité et le conseil conjugal ;
+- d. l'Organisme médico-social vaudois, pour la santé scolaire et les activités préventives des infirmières de santé publique.
 
-civil[G] auprès des personnes concernées.
+<sup>2</sup> L'Institut universitaire de médecine sociale et préventive ainsi que l'Institut universitaire de médecine et d'hygiène du travail peuvent participer, chacun dans son domaine, aux programmes de prévention.
 
-3 Il est compétent pour traiter de toute plainte relative à une violation des droits des patients ou des
+<sup>3</sup> La répartition des dépenses et revenus entre Etat et communes, relatifs aux subventions attribuées pour le planning familial en vertu du 1er alinéa, lettre c), s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^75] .
 
-résidents consacrés par la LSP ou le Code civil. Il peut recourir à tout moyen qui lui semble
-raisonnablement utile à résoudre le différend qui sépare les intéressés.
+###### Art. 32 Commission de promotion de la santé et de lutte contre les addictions[^76]
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-19 Modifié par la loi du 21.03.2006 entrée en vigueur le 01.07.2006
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-30 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-26
-17
+<sup>1</sup> Il est créé une Commission de promotion de la santé et de lutte contre les addictions (CPSLA) chargée de :
 
-8
+- a. conseiller le Conseil d'Etat en matière de politique de promotion de la santé, de prévention et de lutte contre les addictions ;
+- b. préaviser à l'attention du service en charge de la santé publique, du chef du département en charge de la santé et de l'action sociale ou du Conseil d'Etat sur les demandes de financement de projets touchant les domaines de prévention cités à l'article 28.
 
-4 Lorsque la plainte concerne le représentant d'une profession ou d'une institution ou établissement
+<sup>2</sup> La CPSLA sollicite le préavis du groupe permanent d'experts en matière d'addictions (GEA) dans les domaines relevant de la compétence de ce dernier (art. 33 ci-après).
 
-disposant de son propre médiateur, celui-ci traite la plainte par délégation. Le plaignant peut refuser la
-délégation.
-5 Lorsque le médiateur ne parvient pas à résoudre le différend, il remet aux intéressés un document
+###### Art. 32a Composition et organisation[^77]
 
-constatant l'échec de la médiation et attire l'attention du plaignant sur la possibilité de saisir la
-Commission d'examen des plaintes ou une autre instance. Les actes du médiateur ne sont pas
-susceptibles de recours.
-6 Le Bureau de la médiation exerce également les compétences que lui attribue la LAIH [H] .
-7 Le Bureau de la médiation adresse un rapport annuel au département. Le rapport est public.
-8 Le médiateur ne peut être membre de la Commission d'examen des plaintes.
+<sup>1</sup> La CPSLA comprend des représentants des services de l'administration concernés, des associations intéressées, des communes, des réseaux de soins et des milieux concernés.
 
-8bis Lorsque des faits graves sont allégués qui pourraient avoir un impact sur l'organisation d'un
+<sup>2</sup> Elle peut recourir à d'autres experts que ceux du GEA.
 
-établissement ou d'une institution ou sur la pratique d'un professionnel de la santé, le médiateur peut
-en informer le département sans que le secret de fonction ne lui soit opposable. Pour le surplus, il est
-indépendant du département.
-9 Les autres règles d'organisation sont fixées par le Conseil d'Etat.
+<sup>3</sup> Les membres de la CPSLA ainsi que son président sont nommés par le Conseil d'Etat pour la durée d'une législature. Leur mandat est renouvelable.
 
-[E] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[F] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[G] Code civil suisse du 10 décembre 1907, RS 210
-[H] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+<sup>4</sup> Le nombre de membres, la limitation du mandat ainsi que les autres règles de fonctionnement et d'organisation sont fixés par le Conseil d'Etat.
 
-BLV 850.61)
+###### Art. 33 Groupe d'experts en matière d'addictions (GEA)[^78]
 
-Art. 15b
+<sup>1</sup> Il est créé un Groupe d'experts en matière d'addictions chargé de donner son préavis à la CPSLA sur :
 
-Qualité pour agir 13, 26, 30, 31
+- les priorités cantonales dans le domaine d'addictions ;
+- les projets ou programmes relatifs aux addictions pour lesquels des demandes de financement sont adressées à la CPSLA.
 
-1 Toute personne qui souhaite obtenir une information sur un droit que la LSP ou le Code civil[G] en
+<sup>2</sup> Le GEA préavise directement au Conseil d'Etat pour tous les projets ou programmes liés à la répression dans le domaine des addictions.
 
-matière de protection de l'adulte reconnaît aux patients ou aux résidents ou qui a un motif de se
-plaindre d'une violation d'un tel droit peut :
-a.
+###### Art. 33a Composition et organisation[^79]
 
-s'adresser en tout temps au Bureau de la médiation ;
+<sup>1</sup> Le GEA comprend des représentants des associations et des services publics concernés.
 
-b.
+<sup>2</sup> Les membres du GEA et son président sont désignés par le Conseil d'Etat pour la durée d'une législature. Le président est membre de la CPSLA. Leur mandat est renouvelable.
 
-déposer une plainte auprès de la Commission d'examen des plaintes. Ni le dénonciateur, ni le
-plaignant qui requiert l'anonymat au sens de l'article 15c, alinéa 4 n'ont la qualité de partie.
+<sup>3</sup> Le nombre de membres, la limitation du mandat ainsi que les autres règles de fonctionnement et d'organisation sont fixés par le Conseil d'Etat.
 
-2 Les compétences de l'autorité de protection de l'adulte indiquées à l'article 15d de la présente loi ainsi
+###### Art. 34 Activités préventives des professions de la santé
 
-que les dispostions de la loi vaudoise d'application de la protection de l'adulte et de l'enfant (LVPAE) [I]
-relatives à la qualité de partie sont réservées.
-[G] Code civil suisse du 10 décembre 1907, RS 210
-[I] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
+<sup>1</sup> L'Etat encourage la prévention dans la formation et la pratique médicales, avec le concours notamment de la Faculté de médecine et des associations professionnelles médicales.
 
-211.255)
+<sup>2</sup> Il encourage également la prévention dans la formation et la pratique des autres professions de la santé, avec le concours des écoles et des associations professionnelles intéressées.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-30 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-13
-26
+###### Art. 35 Hygiène et protection de l'environnement[^80]
 
-9
+<sup>1</sup> Lorsque la qualité de vie ou les conditions de travail sont perturbées par des nuisances, l'Etat et les communes mettent en oeuvre les mesures propres à y remédier.
 
-Art. 15c
+<sup>2</sup> Les départements en charge de l'environnement et des infrastructures ainsi que les communes prennent sans retard les premières mesures commandées par l'hygiène, lorsque la salubrité publique est menacée ou compromise notamment par une contamination des eaux, une construction, un établissement, un dépôt de matières, un épandage, un écoulement, une pollution atmosphérique ou une émission sonore excessive, en collaboration avec les départements concernés.
 
-Procédure 13, 23, 25, 26, 30, 31
+<sup>3</sup> En cas de contamination des eaux de boisson distribuées sur son territoire, la municipalité avise immédiatement le Laboratoire cantonal et met en oeuvre les mesures prescrites par ce dernier.
 
-1 Les personnes impliquées dans une médiation se présentent personnellement et ne sont pas
+<sup>4</sup> En cas de besoin, le département ordonne ou prend lui-même les mesures nécessaires, aux frais du ou des responsables.
 
-assistées par un mandataire professionnel. Le patient ou le résident peut se faire accompagner par une
-personne de confiance, de son choix.
-2 Lorsqu'une plainte est présentée directement à la Commission d'examen des plaintes sans que le
+###### Art. 36 Fourniture d'eau de boisson
 
-médiateur n'ait été préalablement saisi, la commission informe le plaignant qu'il a le droit de tenter une
-conciliation devant le médiateur. Si le plaignant s'y refuse, la commission se saisit de la plainte et la
-traite.
-3 Le droit de saisir le médiateur se prescrit par cinq ans dès la survenance des faits reprochés.
-4 L'anonymat est garanti au plaignant qui le demande, auquel cas celui-ci perd sa qualité de partie et les
+<sup>1</sup> Quiconque livre, à titre gratuit ou onéreux, de l'eau de boisson à des tiers doit leur fournir une eau qui répond en tout temps aux exigences de l'ordonnance fédérale sur les denrées alimentaires[^81] . La même obligation incombe aux propriétaires de fontaines accessibles au public.
 
-droits qui lui sont attachés (art. 15b). Toutefois, si la plainte est jugée manifestement abusive,
-l'anonymat est levé.
+<sup>2</sup> Le fournisseur est tenu d'établir, d'entretenir et d'exploiter les installations de captage et de distribution conformément aux règles du métier et aux exigences de l'hygiène et de contrôler régulièrement l'eau livrée.
 
-5 Dans le cas de l'article 15d, alinéa 4, lettre d, la Commission d'examen des plaintes rend sa décision
+<sup>3</sup> La municipalité s'assure de la conformité des installations et de la qualité de l'eau.
 
-dans un délai de cinq jours si, lors du dépôt de la requête, la mesure contestée n'a pas cessé. Dans les
-autres cas, elle rend sa décision ou son préavis dans les six mois qui suivent le dépôt de la requête.
-6 Les décisions prises par la Commission d'examen des plaintes sont susceptibles d'un recours
+<sup>4</sup> Le Conseil d'Etat édicte les règlements d'application[^82] .
 
-administratif auprès du département.
+###### Art. 37 Plages et piscines[^83]
 
-7 La procédure devant le médiateur et la Commission d'examen des plaintes doit être simple, rapide et
+<sup>1</sup> La municipalité est tenue de faire contrôler régulièrement la qualité hygiénique de l'eau des plages accessibles au public.
 
-gratuite.
+<sup>2</sup> La création et l'exploitation d'une piscine accessible au public sont subordonnées à l'autorisation du département en charge de l'environnement . L'exploitant est tenu de faire contrôler périodiquement la qualité hygiénique de l'eau.
 
-Art. 15d
+<sup>3</sup> La municipalité veille au respect des exigences sanitaires.
 
-Commission d'examen des plaintes, missions 13, 26, 30, 31
+<sup>4</sup> Le Conseil d'Etat édicte les règlements d'application[^84] .
 
-1 Il est institué une Commission d'examen des plaintes des patients et des résidents ou usagers
+###### Art. 38 …[^85]
 
-d'établissements sanitaires et d'établissements socio-éducatifs définis par la loi du 10 février 2004 sur
-les mesures d'aide et d'intégration pour personnes handicapées[H] (ci-après : la Commission d'examen
-des plaintes).
-2 La Commission d'examen des plaintes a pour mission d'assurer le respect des droits des patients et
+###### Art. 39 Animaux, plantes, substances ou objets dangereux
 
-des résidents consacrés par la présente loi et de traiter les plaintes relatives à la prise en charge par les
-professionnels de la santé ainsi que par les établissements ou institutions sanitaires touchant aux
-violations des droits de la personne.
-3…
-4 La Commission d'examen des plaintes exerce, d'office ou sur requête, les attributions suivantes :
+<sup>1</sup> Sur préavis du Conseil de santé, le département peut réglementer ou interdire le commerce et la détention des animaux, des plantes ou des objets dangereux pour la santé publique, ainsi que la détention et l'utilisation d'agents pathogènes et des substances toxiques qu'ils produisent. Il en est de même de la publicité relative à leur commerce.
 
-a.
+###### Art. 40 Maladies transmissibles[^86]
 
-elle instruit les plaintes et, dans la mesure du possible, tente la conciliation entre les parties ;
+<sup>1</sup> Le département est l'autorité cantonale compétente pour appliquer la loi fédérale sur les épidémies et ses ordonnances d'exécution[^87] .
 
-b.
+<sup>2</sup> Le médecin cantonal, ou ses adjoints, est chargé des tâches médicales qui s'y rapportent. Il ordonne les mesures de surveillance, de prévention, de protection et de traitement, entre autres les études de couverture vaccinale et des enquêtes auprès des populations à risque. Il contrôle les déclarations incombant aux médecins et aux laboratoires et renseigne l'autorité fédérale.
 
-elle peut demander aux professionnels de la santé, aux établissements sanitaires et aux institutions
-toutes les informations utiles à l'exécution de sa tâche ;
+###### Art. 40a Commission cantonale des maladies transmissibles[^88]
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-25 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-30 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-13
-23
+<sup>1</sup> Il est créé une Commission cantonale de lutte contre les maladies transmissibles (Commission des Maladies Transmissibles - CMT). La commission transmet au département ou au médecin cantonal son préavis sur tous les aspects liés aux infections transmises à l'homme. Cela englobe notamment les questions liées à l'évolution des risques, aux mesures de prévention et de dépistage, aux déclarations, aux traitements ainsi qu'aux mesures d'organisation. Elle peut également se prononcer sur les enquêtes et études à effectuer.
 
-10
+###### Art. 40b Composition[^89]
 
-c.
+<sup>1</sup> La Commission des Maladies Transmissibles comprend aux maximum douze membres. Elle est présidée par le médecin cantonal ou le médecin cantonal adjoint responsable des maladies transmissibles. Les autres membres sont désignés par le Conseil d'Etat pour la durée d'une législature. Leur mandat est renouvelable.
 
-elle décide des mesures à prendre en application de l'article 191, alinéa 1, lettres a à c de la présente
-loi ;
+<sup>2</sup> Les membres doivent être des experts du domaine.
 
-d.
+###### Art. 40c Organisation[^90]
 
-elle peut ordonner la cessation des violations caractérisées des droits que la LSP reconnaît aux
-patients et résidents, en particulier en matière de contrainte (art. 23b à 23e LSP) ;
+<sup>1</sup> La Commission des Maladies Transmissibles peut fonctionner par délégation. Le président décide de la composition en fonction des circonstances.
 
-e.
+<sup>2</sup> Elle peut faire appel à des spécialistes externes.
 
-elle transmet son préavis au chef du département lorsque la mesure à prendre vise l'article 191,
-alinéa 1, lettres d à f.
+<sup>3</sup> Pour le surplus, la CMT s'organise elle-même.
 
-f.
+###### Art. 41 …[^91]
 
-elle peut émettre des recommandations à l'attention du chef du département.
+###### Art. 42 Vaccinations[^92]
 
-4bis La commission transmet au département copie de toute plainte déposée ainsi que des décisions
+<sup>1</sup> En tout temps, notamment en cas de menace de maladie transmissible, le Conseil d'Etat, par le médecin cantonal, peut ordonner la vaccination ou la revaccination d'office de la population ou des groupes particulièrement exposés ou vulnérables.
 
-prises sur la base de l'alinéa 4, lettres c et d ci-dessus.
+<sup>2</sup> L'Etat supporte les frais des vaccinations ordonnées d'office. Le Conseil d'Etat peut également décider de participer aux frais d'autres vaccinations.
 
-5 La Commission d'examen des plaintes des résidents exerce également les compétences que lui
+###### Art. 43 Responsabilité[^93]
 
-attribue la LAIH[H] .
-6…
+<sup>1</sup> L'Etat répond des conséquences dommageables de vaccinations ordonnées d'office.
 
-7 Les compétences de l'autorité de protection de l'adulte liées aux articles 20, 20a et 23d sont
+###### Art. 44 Frais des interventions[^94]
 
-réservées.
+<sup>1</sup> Outre les dépenses mises à la charge des cantons par la législation fédérale, l'Etat peut participer à des dépenses facultatives dans le domaine de la prévention. Le département fixe, de cas en cas, l'étendue et les conditions de cette participation.
 
-[H] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+<sup>2</sup> Le département peut mettre à la charge des personnes intéressées les frais des mesures de prévention, de protection et de traitement prises en application de l'article 40, alinéa 2.
 
-BLV 850.61)
+###### Art. 45 Santé scolaire[^95]
 
-Art. 15e
+<sup>1</sup> Les mesures de santé scolaire sont notamment la promotion de la santé, la prévention, la surveillance de l'état de santé des élèves fréquentant les établissements scolaires, l'éducation sexuelle, l'éducation pour la santé dentaire ainsi que l'appui utile à l'intégration des élèves en situation de handicap ou de maladie chronique.
 
-Composition 13, 26, 31
+###### Art. 46 Application
 
-1 La Commission d'examen des plaintes est composée de seize membres, à savoir :
+<sup>1</sup> Les mesures de santé scolaire sont mises en oeuvre par les médecins, médecins-dentistes et infirmières scolaires, ainsi que par le corps enseignant, le cas échéant avec le concours d'autres personnes exerçant une profession de la santé.
 
-a.
+###### Art. 47 Désignation[^96]
 
-deux juristes, dont un président et un vice-président ;
+<sup>1</sup> Les médecins et médecins-dentistes scolaires sont désignés par les municipalités après consultation du département. Ils peuvent être appelés à suivre des cours de perfectionnement.
 
-b.
+<sup>2</sup> Les infirmières scolaires sont engagées par le département ou par un organisme central auquel ce dernier en a confié la charge. Leur salaire est à la charge de l'Etat.
 
-un représentant d'associations de patients ;
+###### Art. 48 Surveillance et éducation[^97]
 
-c.
+<sup>1</sup> Les médecins, médecins-dentistes et infirmières scolaires surveillent l'état de santé des élèves. Le cas échéant, ils informent les parents des élèves des maladies ou anomalies constatées et leur conseillent de consulter le médecin de leur choix. En outre, ils se tiennent à la disposition des autorités civiles et scolaires pour toute question ressortissant à la santé des élèves. Ces activités sont organisées en collaboration avec le corps enseignant.
 
-un représentant d'associations de résidents ;
+<sup>2</sup> Les activités d'éducation pour la santé en milieu scolaire incombent en priorité au corps enseignant, qui fait appel quand cela est nécessaire aux conseils et à la collaboration du médecin, du médecin-dentiste et de l'infirmière scolaires ainsi que sous certaines conditions à des organismes spécialisés.
 
-d.
+<sup>3</sup> Ces activités s'exercent dans le cadre de l'horaire scolaire, sur la base d'un règlement établi par le Conseil d'Etat.
 
-un représentant d'associations d'usagers ;
+###### Art. 49 Service dentaire scolaire[^98]
 
-e.
+<sup>1</sup> Les communes ou groupements de communes organisent un service dentaire scolaire. Le département exerce le contrôle technique.
 
-deux médecins, dont un psychiatre ;
+<sup>2</sup> Les activités de médecine dentaire scolaire comprennent des mesures de surveillance, de dépistage et d'éducation pour la santé dans le domaine bucco-dentaire.
 
-f.
+###### Art. 50 Frais, locaux et équipements
 
-un infirmier ;
+<sup>1</sup> Les communes ou groupements de communes supportent les frais découlant des activités de santé scolaire dans les établissements dépendant d'eux. Ils sont tenus de fournir les locaux et l'équipement nécessaires.
 
-g.
+<sup>2</sup> Les frais occasionnés par les services de santé scolaire dans les établissements cantonaux sont supportés par l'Etat.
 
-un éducateur ;
+###### Art. 51 Alcoolisme, tabagisme, toxicodépendances et autres addictions[^99]
 
-h.
+<sup>1</sup> L'Etat organise la lutte contre l'alcoolisme, le tabagisme, les toxicodépendances et autres addictions.
 
-un représentant du domaine social ;
+<sup>2</sup> Le département encourage la prévention primaire, en particulier par l'éducation pour la santé, les activités de santé et les autres prestations médico-sociales à l'intention des jeunes.
 
-i.
+<sup>3</sup> Il soutient les efforts de prévention secondaire, de réduction des risques, de traitement et de réadaptation des alcooliques et autres toxicomanes, par l'intermédiaire des services publics ou privés.
 
-un représentant du domaine éthique ;
+###### Art. 52 Publicité
 
-j.
+<sup>1</sup> Le Conseil d'Etat peut interdire la publicité pour les boissons alcooliques, les produits du tabac et les autres substances potentiellement nuisibles à la santé sur la propriété privée de l'Etat. Il en est de même de la distribution d'échantillons.
 
-un représentant de la direction d'un établissement hospitalier ;
+<sup>2</sup> Les règlements communaux peuvent prévoir les mêmes mesures pour la propriété privée des communes.
 
-k.
+###### Art. 53 Autres mesures[^100]
 
-un représentant de la direction d'un établissement médico-social ;
+<sup>1</sup> L'Etat encourage les mesures visant à limiter la consommation ou l'usage d'alcool, de tabac ou de produits potentiellement nuisibles pour la santé, en particulier auprès des enfants et des jeunes. Le Conseil d'Etat peut en interdire l'usage ou la consommation dans certains locaux .
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-13
-26
+<sup>2</sup> Les communes peuvent appliquer les mêmes mesures.
 
-11
+###### Art. 54 Lutte contre l'abus des médicaments
 
-l.
+<sup>1</sup> Les personnes exerçant les professions soumises à la présente loi doivent, dans leur pratique professionnelle, lutter contre toute consommation abusive ou inadéquate de médicaments ou de substances nocives.
 
-un représentant de la direction d'une institution socio-éducative ;
+<sup>2</sup> Dans les cas d'abus graves, elles peuvent avertir le médecin cantonal.
 
-m.
+###### Art. 55 Protection de la santé et sécurité au travail[^101]
 
-un représentant d'une association du personnel du domaine de la santé ;
+<sup>1</sup> L'Etat encourage les mesures d'hygiène, de médecine et de sécurité au travail dans tous les secteurs d'activité professionnelle. Il intervient soit directement soit en donnant des mandats à des institutions publiques ou privées.
 
-n.
+<sup>2</sup> L'application de la législation fédérale sur le travail[^102] est réservée.
 
-un représentant d'une association du personnel du domaine du social.
+###### Art. 55a[^103]
 
-2 La Commission d'examen des plaintes dispose d'un secrétariat et d'un greffier engagés par le Service
+<sup>1</sup> En tant qu'employeur, l'Etat agit de manière exemplaire en matière de protection de la santé et de sécurité au travail, en particulier par l'application de la loi sur le travail[^104] et la loi sur l'assurance-accidents[^105]. Dans ce but, il se dote des ressources humaines et structurelles adaptées aux besoins de l'administration cantonale en la matière.
 
-de la santé publique, sur préavis de la commission.
+<sup>2</sup> Un règlement précise les modalités.
 
-Art. 15f
+###### Art. 55b[^106]
 
-Désignation 13, 26, 31
+<sup>1</sup> En tant qu'adjudicateur, l'Etat veille à ce que les entreprises choisies respectent et fassent respecter les règles relatives à la protection de la santé et à la sécurité au travail découlant des dispositions légales.
 
-1 Le Conseil d'Etat désigne les membres de la Commission d'examen des plaintes.
-2 Les membres de la commission sont désignés pour la durée d'une législature. Leur mandat est
+# Chapitre V Placement à des fins d'assistance[^107]
 
-renouvelable deux fois. Les milieux concernés sont consultés lors de la désignation et de la
-reconduction. Les membres de la commission suivent une formation continue adaptée à leur charge.
-3 Les collaborateurs des services en charge de la santé publique, des assurances sociales et de la
+###### Art. 56 Généralités[^108]
 
-prévoyance sociale ne peuvent être membres de la Commission d'examen des plaintes. Ils peuvent
-toutefois être invités à ses séances.
+<sup>1</sup> Le placement à des fins d'assistance est réglé par le Code civil[^33] et la loi vaudoise d'application de la protection de l'adulte et de l'enfant (LVPAE)[^36] . Il est complété par les articles 57ss de la présente loi.
 
-Art. 15g
+###### Art. 56a …[^109]
 
-Organisation 13, 26, 31
+###### Art. 56b …[^110]
 
-1 La Commission d'examen des plaintes peut constituer des sous-commissions d'au minimum trois
+###### Art. 56c …[^111]
 
-membres, représentatifs du domaine concerné. Elle définit leurs tâches et nomme leur président sous
-réserve des alinéas 3 et 3ter.
-2 La commission ou la sous-commission peut faire appel à des experts notamment lorsque la
+###### Art. 57 Compétences des médecins[^112]
 
-profession concernée n'est pas représentée dans la commission et procéder à toutes les auditions
-nécessaires à l'accomplissement de sa mission.
-3 La Commission d'examen des plaintes peut valablement désigner une sous-commission, prendre des
+<sup>1</sup> Les médecins désignés par le département sont habilités à ordonner un placement pour une durée maximale de six semaines.
 
-décisions ou rendre des préavis lorsqu'elle est composée d'au moins huit membres, sous réserve de
-l'alinéa 3ter. Lorsqu'une sous-commission a été désignée, celle-ci doit être composée d'au
-moins 3 membres pour émettre des préavis et d'au moins 5 membres pour rendre des décisions.
+<sup>2</sup> Ces médecins sont également compétents pour confirmer le placement d'une personne entrée de son plein gré au sens de l'article 427, alinéa 2 CC[^33] .
 
-3bis La Commission d'examen des plaintes et les sous-commissions peuvent rendre des décisions ou
+<sup>3</sup> Les compétences et les obligations de ces médecins sont définies dans un cahier des charges établi par le département. Ce dernier tient également une liste de ces médecins.
 
-des préavis par voie de circulation. Dans ce cas, un membre peut demander au président une
-délibération au cours d'une séance de la Commission d'examen des plaintes ou d'une souscommission
+<sup>4</sup> Les dispositions de la procédure civile[^113] en matière de récusation s'appliquent.
 
-3ter Dans les cas d'urgence (art. 15d, al. 4, lit. d) ou lorsqu'elle décide de mesures provisionnelles, une
+###### Art. 58 Mesures ambulatoires[^114]
 
-sous-commission, composée du président de la Commission d'examen des plaintes et d'au moins deux
-membres choisis par lui statue.
-4 La Commission d'examen des plaintes adresse annuellement un rapport d'activité au département. Ce
+<sup>1</sup> Sous réserve des compétences de l'autorité de protection de l'adulte, seul un médecin autorisé selon l'article 57 peut prescrire un traitement ambulatoire lorsqu'une cause de placement à des fins d'assistance existe mais qu'il estime que les soins requis par la personne peuvent être pratiqués sous forme ambulatoire.
 
-rapport est public.
+<sup>2</sup> La LVPAE[^36] précise la procédure applicable.
 
-5 Les autres règles d'organisation sont fixées par le Conseil d'Etat.
+###### Art. 59 …[^115]
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-13
-26
+###### Art. 60 …[^116]
 
-12
+###### Art. 61 …[^117]
 
-Art. 15h
+###### Art. 62 …[^118]
 
-Financement 13, 26, 31
+###### Art. 63 …[^119]
 
-1 Le financement du Bureau de la médiation et de la Commission d'examen des plaintes est assuré par
+###### Art. 64 …[^120]
 
-l'Etat.
+###### Art. 65[^121]
 
-Art. 16
+###### Art. 66 …[^122]
 
-Autorité sanitaire communale 12, 13, 14, 18
+###### Art. 67 …[^123]
 
-1 La municipalité est l'autorité sanitaire communale.
-2 Elle veille à la salubrité locale, à l'hygiène des constructions, des habitations, de la voirie, des plages
+###### Art. 68 …[^124]
 
-et des piscines accessibles au public.
+###### Art. 69 …[^125]
 
-3 La municipalité a l'obligation d'informer sans délai le Service de la santé publique de tout fait
+###### Art. 70 …[^126]
 
-important concernant la santé publique.
+# Chapitre VI Mesures diverses
 
-4 Selon les directives du médecin cantonal, du chef du Service de la santé publique ou du médecin-
+###### Art. 70a Publicité pour les traitements[^127]
 
-délégué, elle prend les mesures urgentes pour combattre les maladies transmissibles. Elle organise la
-police des cimetières et des inhumations.
-5 Demeurent réservés les articles 17a, 30 et suivants de la présente loi ainsi que la législation sur les
+<sup>1</sup> Il est interdit à quiconque de faire sans autorisation du département de la publicité pour des traitements.
 
-épizooties[C] .
+<sup>2</sup> Les articles 82 et 150 sont réservés.
 
-6 Dans les limites de leurs attributions, les communes peuvent édicter des règlements d'application de
+###### Art. 70b Traitement des données[^128]
 
-la présente loi, sous réserve de l'approbation du chef de département concerné.
-[C] Loi du 01.07.1966 sur les épizooties (RS 916.40)
+<sup>1</sup> Les autorités cantonales compétentes d'une part, et, d'autre part, les personnes et entités de droit public ou privé mentionnées ci-après sont habilitées à traiter et à communiquer des données personnelles, y compris des données sensibles, dans la mesure nécessaire à l'accomplissement de leurs tâches légales:
 
-Art. 17
+- 1. les professionnels de la santé, ainsi que les établissements, institutions et organisations régis par la présente loi;
+- 2. les personnes et entités chargées par le département compétent de développer des projets et d'effectuer des recherches ou d'établir des statistiques dans le domaine de la santé publique;
+- 3. les entités chargées par le département notamment de la gestion des factures des prestataires de soins.
 
-Commissions de salubrité
+###### Art. 70c Utilisation systématique du numéro AVS[^129]
 
-1 La commission de salubrité prévue par la législation sur les constructions et l'aménagement du
+<sup>1</sup> Les personnes et entités désignées à l'article 70b peuvent, dans la mesure nécessaire à l'exercice de leurs tâches légales, utiliser systématiquement le numéro AVS au sens de l'article 50c de la loi fédérale du 20 décembre 1946 sur l'assurance vieillesse et survivants.
 
-territoire est instituée par commune ou groupement de communes. Elle est désignée par la ou les
-municipalités dont elle est l'organe de préavis pour ce qui concerne l'article 16.
-2 Elle comprend trois membres au moins, dont un médecin et une personne compétente en matière de
+###### Art. 70d Accès au Registre cantonal des personnes[^130]
 
-constructions.
+<sup>1</sup> Les entités mentionnées à l'article 70b, alinéa 1, chiffre 3, ont accès au Registre cantonal des personnes (RCPers) s'agissant des données au sens de l'article 6 alinéa 1 de la loi d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes.
 
-Art. 17a
+###### Art. 70e Modalités d'accès au RCPers[^131]
 
-Secours 12
+<sup>1</sup> L'accès aux données du RCPers se fait par procédure d'appel.
 
-1 Les secours précédant l'intervention médicale proprement dite destinés notamment à désincarcérer
+<sup>2</sup> Seuls les personnes ou les collaborateurs dont l'exécution des tâches légales l'exigent ont accès au RCPers.
 
-les victimes d'accidents de la circulation sont assurés par les sapeurs-pompiers.
+###### Art. 70f Sensibilisation[^132]
 
-2 L'organisation des interventions, l'équipement et la formation des intervenants sont placés sous le
+<sup>1</sup> Les entités qui ont accès au RCPers sensibilisent les utilisateurs des données aux normes en matière de protection et de sécurité des données, notamment quant à l'interdiction de communiquer des données du RCPers à des tiers.
 
-contrôle de l'Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud
-(ECA). Les dispositions de la législation en matière de défense incendie et de secours sont applicables.
+###### Art. 71 Interruption non punissable de la grossesse[^133]
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-12 Modifié par la loi du 05.12.2001 entrée en vigueur le 01.01.2003
-14 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-18 Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
-13
-26
+<sup>1</sup> L'interruption de grossesse est régie par les dispositions du Code pénal suisse[^19] .
 
-13
+<sup>2</sup> Le département édicte les directives nécessaires à leur application.
 
-3 Les frais d'équipement, de fonctionnement et de formation du personnel nécessaire à l'exercice de
+<sup>3</sup> …
 
-cette tâche sont supportés par l'Etat.
+###### Art. 71a Interdiction des pratiques visant à modifier l'orientation affective et sexuelle ou l'identité de genre d'autrui[^134]
 
-Art. 18
+<sup>1</sup> Toute pratique visant à modifier ou réprimer l'orientation affective et sexuelle ou l'identité de genre d'autrui est interdite.
 
-Police sanitaire 13, 33
+<sup>2</sup> Est également interdite la promotion ou le fait de faciliter ou d'encourager l'accès ou le recours à de telles pratiques.
 
-1 Sur réquisition du département, du département en charge des affaires vétérinaires, du médecin
+<sup>3</sup> Les professionnels de la santé qui, manquant à leur devoir professionnel, auront prescrit ou administré un traitement supposé modifier ou réprimer l'orientation affective et sexuelle ou l'identité de genre d'autrui seront dénoncés au Département et sanctionnés en application de l'article 191.
 
-cantonal ou du chef du Service de la santé publique, la force publique remplit des missions relatives à
-l'application de la présente loi.
+<sup>4</sup> Les professionnels œuvrant, notamment, dans le domaine de l'éducation, de la santé, du social, du sport ou des activités de jeunesse ou des activités religieuses, qui constatent qu'une personne mineure ou incapable de discernement subit des pratiques désignées à l'alinéa 1, avisent l'autorité de protection de l'adulte et de l'enfant selon la législation applicable en la matière.
 
-Art. 18a
+<sup>5</sup> Ne sont pas concernés par les alinéas 1 à 3 :
 
-Secret 13, 31
+- a. les prestations d'aide et de soutien de nature psychosociale ou psychothérapeutique respectueuses de l'autodétermination de la personne et contribuant à la libre expression de son orientation affective et sexuelle ou de son identité de genre ;
+- b. les traitements hormonaux et les chirurgies d'affirmation du genre effectués avec le consentement libre et éclairé de la personne et indiqués médicalement dans le cadre des traitements reconnus de l'incongruence de genre.
 
-1 Les membres des commissions et du Bureau de la médiation prévus par la présente loi sont soumis
+###### Art. 72 Procréation humaine assistée[^135]
 
-au secret de fonction. A ce titre, il leur est interdit de divulguer des faits dont ils ont eu connaissance
-dans l'exercice de leur fonction et qui doivent rester secrets en raison de leur nature, des circonstances
-ou d'instructions spéciales. Dans les mêmes limites, il leur est également interdit de communiquer à
-des tiers ou de conserver par devers eux, en original ou en copie, des documents établis par eux ou par
-d'autres. Ces obligations subsistent après la cessation de leur fonction. Le non-respect de ces
-obligations tombe sous le coup des articles y relatifs du Code pénal[J].
-2 Les personnes invitées à participer aux séances le sont également. Leur attention sera attirée sur
+<sup>1</sup> La pratique de la procréation médicalement assistée, régie par la législation fédérale[^136] , est soumise à autorisation du département, sur préavis du médecin cantonal.
 
-cette obligation.
+<sup>2</sup> La surveillance relève de la compétence du médecin cantonal, conformément aux dispositions de la loi fédérale.
 
-[J] Code pénal suisse du 21.12.1937, RS 311.0
+<sup>3</sup> …
 
-Chapitre III
-Art. 19
+###### Art. 72a Transports médicalement nécessaires[^137]
 
-Relation entre patient, médecin et personnel soignant
+<sup>1</sup> Le Conseil d'Etat peut désigner les entreprises admises à effectuer les transports médicalement nécessaires au sens de la LAMal[^138] .
 
-Régime juridique 13, 26, 33
+###### Art. 73 Pompes funèbres et opérations mortuaires[^139]
 
-1 Le présent chapitre définit les relations entre patients, professionnels de la santé et établissements
+<sup>1</sup> L'inhumation, l'incinération et le transport de cadavres humains, ainsi que les interventions pratiquées sur eux font l'objet de règlements spéciaux[^140] .
 
-ou institutions sanitaires. Les dispositions de la législation fédérale et cantonale sont réservées.
+###### Art. 73a Entreprises de pompes funèbres[^141]
 
-Art. 20
+<sup>1</sup> L'exploitation d'une entreprise de pompes funèbres est soumise à l'autorisation du département.
 
-Libre choix du professionnel de la santé et de l'établissement sanitaire 13
+<sup>2</sup> Le responsable de l'entreprise doit :
 
-1 Si son état nécessite des soins ambulatoires, et dans la mesure où il est en état de se déterminer, le
+- a. avoir l'exercice des droits civils ;
+- b. ne pas avoir été condamné pour un crime ou un délit incompatible avec l'exercice de cette fonction ;
+- c. n'être débiteur d'aucun acte de défaut de biens, provisoire ou définitif ;
+- d. être au bénéfice d'une expérience jugée suffisante ;
+- e. bénéficier d'un état physique et psychique qui lui permet d'assumer les charges liées à cette activité.
 
-patient a le libre choix d'un professionnel de la santé, pour autant que ce dernier soit disponible et
-estime pouvoir lui prodiguer utilement ses soins.
-2 Chaque patient a le droit, si son état le justifie, d'être accueilli dans un établissement sanitaire
+<sup>3</sup> Les exigences minimales concernant les locaux, le matériel et les véhicules dont l'entreprise doit disposer sont fixées par le département.
 
-d'intérêt public de son choix, pour autant que l'équipement et la capacité d'accueil de cet établissement
-permettent de fournir les prestations nécessaires.
+<sup>4</sup> L'autorisation peut être retirée lorsque les conditions de son octroi ne sont pas ou plus remplies. Le département décide après avoir pris l'avis du service en charge de la santé publique. L'intéressé doit pouvoir se déterminer. Le retrait à titre de sanction administrative (art. 191) est réservé.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13
-33
+###### Art. 73b Règles et usages professionnels[^142]
 
-14
+<sup>1</sup> Le Conseil d'Etat soumet les entreprises de pompes funèbres à des règles et usages professionnels.
 
-Art. 20a
+<sup>2</sup> …
 
-Accompagnement des patients en établissement 13, 33
+<sup>3</sup> …
 
-1 Toute personne séjournant dans un établissement sanitaire soumis à la présente loi a droit à une
+# Chapitre VII Professions de la santé
 
-assistance et à des conseils pendant toute la durée de son séjour. Elle a le droit en particulier de
-requérir le soutien de ses proches et de maintenir le contact avec son entourage.
+## Section I Dispositions générales
 
-2 Des organismes indépendants à but non lucratif reconnus par le Département offrent leur assistance
+###### Art. 74 Champ d'application[^143]
 
-et leurs conseils aux personnes en établissement et ce à titre gratuit. Ils peuvent à cet effet désigner
-des accompagnants, ainsi qu'organiser et coordonner leurs activités. Les établissements tiennent à
-disposition des patients une liste à jour de ces accompagnants.
-3 A la demande expresse d'un patient, un accompagnant peut l'assister dans ses démarches auprès
+<sup>1</sup> Le Conseil d'Etat énumère les professions de la santé qui sont soumises au chapitre VII de la présente loi. Il en fixe les conditions et en réglemente l'exercice[^144] . Il prend préalablement l'avis des associations professionnelles concernées.
 
-des professionnels de la santé, de l'établissement et des autorités qui ne peuvent refuser sa présence.
-Il ne peut toutefois exercer aucune forme de représentation sous réserve des dispositions du code civil
-suisse[G] y relatives.
-[G] Code civil suisse du 10 décembre 1907, RS 210
+<sup>2</sup> Il peut soumettre l'exercice de ces professions à l'acquisition d'une expérience pratique.
 
-Art. 21
+<sup>3</sup> …
 
-Droit à l'information 13, 30
+###### Art. 75 Autorisation de pratiquer à titre indépendant[^145]
 
-1 Afin de pouvoir consentir de manière libre et éclairée et faire un bon usage des soins, chaque patient
+<sup>1</sup> L'exercice d'une profession de la santé à titre indépendant est soumis à autorisation du département qui fixe la procédure.
 
-a le droit d'être informé de manière claire et appropriée sur son état de santé, les différents examens et
-traitements envisageables, les conséquences et les risques prévisibles qu'ils impliquent, le pronostic et
-les aspects financiers du traitement. Il peut solliciter un 2ème avis médical auprès d'un médecin
-extérieur.
-2 Chaque patient doit également recevoir, lors de son admission dans un établissement sanitaire, une
+<sup>2</sup> Le département examine les demandes d'autorisation de pratiquer la profession de médecin à titre indépendant en étroite collaboration avec l'association professionnelle cantonale qui se détermine en particulier sur le parcours professionnel du requérant, notamment en lien avec le système de santé fédéral et vaudois, ainsi que sur son projet professionnel. Selon le résultat de cet examen, il peut assortir l'autorisation de pratiquer de recommandations.
 
-information par écrit sur ses droits et ses devoirs ainsi que sur les conditions de son séjour.
+<sup>3</sup> L'autorisation de pratiquer est accordée au requérant à condition qu'il :
 
-3 Dans le cadre de ses compétences, tout professionnel de la santé s'assure que les patients qu'il
+- a. soit titulaire d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal ;
+- b. ait l'exercice des droits civils ;
+- c. n'ait pas été condamné pour un crime ou un délit incompatible avec l'exercice de la profession ;
+- d. se trouve dans un état physique et psychique qui lui permet d'exercer sa profession ;
+- e. conclue une assurance responsabilité civile couvrant son activité.
 
-soigne reçoivent les informations nécessaires afin de donner valablement leur consentement.
+<sup>3bis</sup> L'autorisation peut être soumise à des conditions, notamment en matière de connaissances linguistiques. Le département fixe ces exigences.
 
-4 L'assistance apportée à une personne incapable résidant dans un établissement médico-social ou
+<sup>3ter</sup> Le Conseil d'Etat peut prévoir des conditions particulières de contrôle de l'aptitude à continuer à exercer pour les professionnels de la santé désireux de poursuivre leur activité professionnelle au-delà de 70 ans.
 
-une division C d'hôpitaux doit faire l'objet d'un contrat. Si l'EMS ou la division C d'hôpitaux est reconnu
-d'intérêt public au sens de la loi sur la planification et le financement des établissements d'intérêt
-public (LPFES) [K] , le contrat d'hébergement prévu par cette législation vaut contrat d'assistance.
-[K] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+<sup>4</sup> Les articles 74 alinéa 2, 75a, 120, 122b, 122f, 135, 141 et 153a sont réservés
 
-public et des réseaux de soins (BLV 810.01)
+<sup>5</sup> L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour manquement à ses devoirs professionnels.
 
-Art. 22
+<sup>6</sup> Le requérant au bénéfice d'une autorisation de pratiquer la même profession dans un autre canton bénéficie d'une procédure simplifiée selon les conditions fixées par le département.
 
-… 13
+<sup>7</sup> Les personnes mentionnées à l'alinéa précédent et les ressortissants étrangers qui, en vertu de traités internationaux, ont le droit d'exercer à titre indépendant, sans autorisation, une profession de la santé en Suisse pendant 90 jours au plus par année civile, doivent s'annoncer auprès de l'autorité compétente.
 
-Art. 23
+<sup>8</sup> …
 
-Consentement libre et éclairé 13, 26, 30
+<sup>9</sup> On entend par exercice à titre indépendant une activité non salariée, rémunérée par des honoraires.
 
-1 Aucun soin ne peut être fourni sans le consentement libre et éclairé du patient concerné capable de
+###### Art. 75a Autorisation de pratiquer pour les titulaires d'un diplôme ou d'un titre postgrade délivré par un Etat tiers[^146]
 
-discernement, qu'il soit majeur ou mineur.
+<sup>1</sup> Lorsque l'offre de soins médicaux est insuffisante selon les critères fixés par le département, ce dernier peut délivrer une autorisation de pratiquer à titre dépendant ou indépendant aux titulaires d'un diplôme ou d'un titre postgrade délivré par un Etat avec lequel la Suisse n'a pas conclu de traité sur la reconnaissance réciproque des diplômes. Le professionnel doit être titulaire d'un diplôme ou d'un titre postgrade équivalent à un diplôme ou à un titre postgrade fédéral et disposer de connaissances suffisantes du français.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-30 Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13
-33
+<sup>2</sup> Pour le surplus, le requérant doit remplir les conditions prévues par l'article 75.
 
-15
+###### Art. 76 Pratique à titre dépendant[^147]
 
-2 En cas de soins usuels et non invasifs, le consentement du patient peut être tacite.
-3 Un patient capable de discernement peut à tout moment refuser ou interrompre des soins ou quitter
+<sup>1</sup> L'exercice de la profession de médecin et de médecin-dentiste à titre dépendant est soumis à autorisation du département. Les règles et conditions régissant la pratique à titre indépendant s'appliquent par analogie. Lorsque le médecin est titulaire du seul diplôme fédéral ou d'un titre jugé équivalent, il ne peut exercer que sous la surveillance directe d'un médecin autorisé à pratiquer dans la même discipline.
 
-un établissement. Le professionnel de la santé ou l'établissement concerné a alors le droit de lui
-demander de confirmer sa décision par écrit après l'avoir clairement informé des risques ainsi
-encourus. Les dispositions concernant le placement à des fins d'assistance et celles relatives aux
-soins aux détenus sont réservées.
+<sup>2</sup> Les médecins titulaires du seul diplôme fédéral ou d'un titre équivalent sont dispensés de l'autorisation lorsqu'ils suivent une formation postgrade au sens de l'article 25 de la loi sur les professions médicales[^148]. Ils doivent pratiquer sous la surveillance directe d'un médecin au bénéfice d'une autorisation de pratique dans la même discipline.
 
-4 Un échantillon de matériel biologique d'origine humaine ne peut être utilisé qu'aux fins approuvées
+<sup>3</sup> L'exercice à titre dépendant des autres professions de la santé citées dans la présente loi ne nécessite pas d'autorisation. Il requiert toutefois la possession d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Les articles 119 alinéa 6, 122b alinéa 2 et 122e alinéa 7 sont réservés.
 
-par la personne concernée et dans le respect de ses droits de la personnalité. Il doit en principe être
-détruit après utilisation, sous réserve d'une décision contraire de la personne concernée et de la
-législation spéciale en la matière.
-5 L'article 23, alinéa 4 n'est pas applicable aux collections de matériel biologique d'origine humaine
+<sup>4</sup> L'exercice à titre dépendant d'une profession de la santé au sens de l'alinéa 3 est soumis à autorisation lorsque le professionnel assume des tâches de supervision ou exerce de façon professionnelle indépendante. Les règles et conditions régissant la pratique à titre indépendant s'appliquent alors par analogie.
 
-dans la mesure où la recherche ultérieure du consentement des personnes concernées implique des
-difficultés et des démarches disproportionnées. Si le consentement ne peut être obtenu, la
-conservation de la collection à des fins de recherche est annoncée à la Commission d'éthique de la
-recherche désignée par le département.
+<sup>4bis</sup> Le département peut soumettre d'autres professions de la santé au sens de l'alinéa 3 à autorisation.
 
-Art. 23a
+<sup>5</sup> Le département renseigne les employeurs sur l'appréciation des diplômes ainsi que sur les cas d'interdiction dont il a connaissance.
 
-… 13, 30
+<sup>6</sup> Les articles 86 et 93 sont réservés.
 
-Art. 23b
+###### Art. 76a Limitation de la pratique à titre dépendant[^149]
 
-… 13, 30, 32
+<sup>1</sup> Sur préavis de l'association professionnelle cantonale, le département peut décider, pour une durée maximale de trois ans renouvelable, de limiter par spécialité et/ou par région le nombre des médecins autorisés à pratiquer à titre dépendant au sens de l'article 76, alinéa 1.
 
-Art. 23c
+###### Art. 77 Appellation[^150]
 
-… 13, 30, 32
+<sup>1</sup> …
 
-Art. 23d
+<sup>2</sup> L'usage de titres ou de termes susceptibles de créer une confusion dans l'esprit du public est interdit.
 
-Mesures de contrainte 13, 30, 37
+###### Art. 78 …[^151]
 
-1 Par principe, toute mesure de contrainte à l'égard des patients est interdite.
-2 Dans la mesure où le droit fédéral n'est pas applicable, les dispositions du Code civil relatives aux
+###### Art. 78a Formation continue[^152]
 
-mesures limitant la liberté de mouvement (art.383 ss CC [G] ) s'appliquent par analogie à toute mesure
-de contrainte à l'égard des patients et résidents, ainsi que des personnes qui se trouvent dans un
-établissement pénitentiaire à condition que celui-ci dispose de locaux adaptés et qu'une surveillance
-médicale soit assurée.
-3…
-4 Sont réservés les articles 6g à 6i de la loi du 10 février 2004 sur les mesures d'aide et d'intégration
+<sup>1</sup> Les professionnels de la santé doivent suivre une formation continue afin de mettre à jour les connaissances et les compétences nécessaires au bon exercice de leur profession.
 
-pour les personnes handicapées.
+<sup>2</sup> Le Conseil d'Etat définit le minimum exigé en la matière, notamment s'agissant des connaissances du système de santé vaudois. Il peut confier l'organisation de la formation aux associations et organisations professionnelles.
 
-[G] Code civil suisse du 10 décembre 1907, RS 210
+###### Art. 79 Retrait de l'autorisation de pratiquer[^153]
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-32 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-37 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.01.2024
-13
-30
+<sup>1</sup> L'autorisation de pratiquer peut être retirée pour une durée déterminée ou indéterminée, ou encore assortie de conditions, si une ou plusieurs des conditions requises pour son octroi ne sont pas ou plus réunies.
 
-16
+<sup>2</sup> Il en va de même pour le droit d'exercer sans autorisation des professionnels étrangers travaillant jusqu'à 90 jours en Suisse.
 
-Art. 23e
+<sup>3</sup> Le département décide après avoir entendu la personne concernée.
 
-Procédure en cas de contestation 13, 30, 31
+<sup>4</sup> Les articles 184 et suivants sont réservés.
 
-1 La personne concernée, son représentant, ses proches ou un accompagnant peuvent en appeler à la
+###### Art. 80 Secret professionnel[^154]
 
-Commission d'examen des plaintes contre la mesure limitant la liberté de mouvement, conformément à
-l'article 15d.
-2 Lorsque la mesure concerne une personne incapable de discernement en EMS ou divisions C
+<sup>1</sup> Toute personne qui pratique une profession de la santé, ainsi que ses auxiliaires, est astreinte au secret professionnel.
 
-d'hôpitaux, les personnes indiquées à l'alinéa précédent doivent s'adresser à l'autorité de protection de
-l'adulte.
-3 Le médiateur peut être sollicité au préalable dans tous les cas.
-4 L'autorité de surveillance au sens de l'article 151 LSP[F] est informée du dépôt de la requête ainsi que
+<sup>2</sup> Le secret professionnel a pour but de protéger la sphère privée du patient. Il interdit aux personnes qui y sont tenues de transmettre des informations dont elles ont eu connaissance dans la pratique de leur profession. Il s'applique également entre professionnels de la santé.
 
-de la décision rendue. S'il s'agit d'un détenu, le Médecin cantonal en est informé.
-[F] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>3</sup> Lorsque les intérêts d'un patient l'exigent, les professionnels de la santé peuvent toutefois, avec son consentement, se transmettre des informations le concernant.
 
-Art. 24
+<sup>4</sup> Les avis et déclarations aux autorités sanitaires ordonnés par les lois et les règlements sont réservés.
 
-Droit d'accès au dossier du patient 13
+###### Art. 80a Déclaration[^155]
 
-1 Le patient a le droit de consulter son dossier et de s'en faire expliquer la signification. Il peut s'en faire
+<sup>1</sup> La personne astreinte au secret professionnel doit annoncer au médecin cantonal les faits susceptibles de constituer un cas de maltraitance ou de soins dangereux émanant d'autres professionnels de la santé.
 
-remettre en principe gratuitement les pièces, en original ou en copie, ou les faire transmettre au
-professionnel de la santé de son choix.
+<sup>2</sup> Elle ne peut pas se prévaloir du secret professionnel pour refuser de renseigner les autorités sanitaires sur les faits dont elle est elle-même accusée, ni pour refuser de témoigner devant les juridictions civiles dans le cadre de conflits l'opposant à ses patients.
 
-2 Ce droit ne s'étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son
+<sup>3</sup> Lorsque la maltraitance n'émane pas d'un professionnel de la santé, la personne astreinte au secret professionnel peut s'adresser au médecin cantonal et aux autorités compétentes.
 
-usage personnel, ni aux données concernant des tiers couvertes par le secret professionnel.
+<sup>4</sup> D'autres droits et obligations d'informer prévus dans la législation spéciale, en particulier en matière de protection de l'adulte et de l'enfant, sont réservés.
 
-3 Si le professionnel de la santé a des raisons de craindre que la consultation du dossier puisse avoir
+###### Art. 81 Compérage et dépendance[^156]
 
-de graves conséquences pour le patient, il peut demander que la consultation n'ait lieu qu'en sa
-présence ou celle d'un autre professionnel désigné par le patient.
+<sup>1</sup> Il est interdit à quiconque exerce une profession de la santé au sens de la présente loi de conclure une association ou de contracter une obligation incompatible avec les exigences de sa profession, notamment susceptible de faire prévaloir des considérations économiques sur l'intérêt de la santé du patient ou de porter atteinte à sa liberté de choix.
 
-Art. 25
+<sup>2</sup> …
 
-Recherche biomédicale avec des personnes 13, 26
+###### Art. 82 Publicité[^157]
 
-a) Principes
+<sup>1</sup> Les professionnels de la santé doivent s'abstenir de toute publicité qui n'est pas objective et ne répond pas à l'intérêt général. Cette publicité ne doit en outre ni importuner ni induire en erreur.
 
-1 Toute recherche biomédicale impliquant des personnes doit être menée conformément aux règles
+<sup>2</sup> Le département, sur proposition des associations professionnelles concernées, définit les notions mentionnées au premier alinéa et fixe les limites dans lesquelles la publicité est nécessaire au fonctionnement de leurs membres.
 
-des bonnes pratiques des essais cliniques, reconnues au niveau national, dont le but est de garantir la
-protection des sujets de recherche et d'assurer la qualité des résultats.
-2 Une recherche biomédicale impliquant des personnes doit en particulier respecter les conditions
+<sup>2bis</sup> Le département peut déléguer le contrôle du respect de cette disposition aux associations professionnelles. En cas de désaccord, le département tranche ou prend les mesures idoines.
 
-suivantes :
-a.
+<sup>3</sup> …
 
-l'investigateur responsable est titulaire d'un diplôme fédéral de médecin ou de médecin dentiste ou
-d'un diplôme équivalent et a l'autorisation de pratiquer la médecine ou la médecine dentaire. La
-législation fédérale est réservée ;
+<sup>4</sup> Il est interdit de mentionner des appareils spéciaux ou des méthodes de traitement particulières sous réserve de l'accord du département.
 
-b.
+<sup>5</sup> …
 
-les risques prévisibles pour les sujets de recherche ne sont pas disproportionnés par rapport aux
-bénéfices potentiels de la recherche ;
+<sup>6</sup> Toute forme de publicité est interdite aux personnes qui ne sont pas titulaires d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
-c.
+###### Art. 83 Titre de spécialiste[^158]
 
-la protection des données relatives aux sujets de recherche est garantie ;
+<sup>1</sup> L'utilisation des titres de spécialistes est réglée par le droit fédéral. Seules les personnes exerçant une profession médicale et possédant un titre postgrade fédéral ou jugé équivalent sont autorisées à s'intituler spécialistes.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13
-30
+<sup>2</sup> Les personnes ayant obtenu l'autorisation cantonale de faire état d'une spécialisation restent au bénéfice de ce droit.
 
-17
+###### Art. 84 Changement de nom, de domicile, d'activité[^159]
 
-d.
+<sup>1</sup> Quiconque exerce une profession de la santé doit informer, dans un délai de quinze jours, le département de tout changement de nom, de domicile ou d'activité professionnels.
 
-la recherche a obtenu l'avis favorable de la ou des commissions d'éthique de la recherche
-compétentes ;
+<sup>2</sup> A défaut et si le service doit procéder à des investigations, il peut facturer des frais jusqu'à cinq cents francs. Les articles 184 et suivants sont réservés.
 
-e.
+###### Art. 85 Remplacement[^160]
 
-les sujets de recherche ont donné leur consentement libre, exprès et éclairé, par écrit ou attesté par
-écrit, après avoir été informés notamment sur la nature et le but de la recherche, l'ensemble des
-contraintes, des actes et des analyses impliqués, l'existence éventuelle d'autres traitements que
-ceux qui sont prévus dans la recherche, les risques et les inconforts prévisibles, les bénéfices
-potentiels, leur droit à une compensation en cas de dommages imputables à la recherche, leur droit
-de retirer leur consentement à tout moment sans préjudice pour la poursuite des soins.
+<sup>1</sup> Les personnes autorisées à exercer une profession de la santé et désirant se faire remplacer doivent obtenir l'autorisation du département ou du département en charge des affaires vétérinaires. Le remplaçant doit avoir l'autorisation de pratiquer la même profession. Le département compétent peut prévoir des exceptions.
 
-3 Les dispositions relatives à l'annonce préalable des recherches biomédicales ainsi que celles
+<sup>2</sup> …
 
-concernant l'autorisation d'exploiter et la surveillance des organismes de recherche sous contrat sont
-réglées par le Conseil d'Etat.
+<sup>3</sup> En cas de décès, de maladie grave ou de force majeure, le département peut autoriser l'assistant d'une personne autorisée à exercer une profession médicale, à diriger le cabinet ou l'officine de cette personne pour une durée déterminée qui, en règle générale, ne dépassera pas une année.
 
-Art. 25a
+###### Art. 86 Responsabilité de l'employeur[^161]
 
-b) Personnes mineures ou interdites et personnes incapables de discernement 13
+<sup>1</sup> L'employeur de personnes exerçant une ou plusieurs professions relevant de la présente loi tient à la disposition du département une liste de ces personnes.
 
-1 Une recherche biomédicale ne peut impliquer des personnes mineures ou interdites ou des personnes
+<sup>2</sup> L'employeur s'assure en outre que les professionnels de la santé qu'il engage :
 
-incapables de discernement que si les conditions suivantes sont remplies :
-a.
+- a. sont titulaires d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal pour exercer leur profession. Les articles 75a et 124a sont réservés,
+- b. bénéficient d'un état de santé physique et psychique qui permet l'exercice de leur profession.
 
-les résultats attendus de la recherche comportent un bénéfice direct pour leur santé;
+<sup>3</sup> Avec la collaboration du département qui lui communique les renseignements en sa possession, l'employeur prend les mesures nécessaires s'il constate que le professionnel :
 
-b.
+- a. n'a pas l'exercice des droits civils,
+- b. n'est pas au bénéfice de la formation adéquate,
+- c. a fait l'objet d'une condamnation pénale ou d'une sanction disciplinaire incompatible avec l'exercice de sa profession,
+- d. a produit un titre faux à la base de son engagement.
 
-la recherche ne peut s'effectuer avec une efficacité comparable avec des sujets de recherche
-majeurs, non interdits et capables de discernement;
+<sup>4</sup> Dans le cas où l'employeur constate des compétences insuffisantes ou des comportements inadéquats chez un professionnel, ou s'il apprend que des poursuites judiciaires sont en cours pour des faits représentant des risques pour les patients, ou encore si les comportements en cause donnent lieu à la cessation des rapports de travail, il en informe le département.
 
-c.
+<sup>4bis</sup> L'alinéa 3 s'applique par analogie dans les cas où la personne employée n'est pas un professionnel de la santé au sens de la présente loi.
 
-les conditions énoncées à l'article 25, alinéa 2, lettres a à d sont remplies;
+<sup>4ter</sup> L'employeur offre les conditions nécessaires à la formation continue des professionnels de la santé qu'il emploie.
 
-d.
+<sup>5</sup> Le département peut effectuer des contrôles.
 
-les représentants légaux des sujets de recherche ont donné leur consentement libre et éclairé dans
-les conditions énoncées à l'article 25, alinéa 2, lettre e;
+###### Art. 87 Dossier du patient[^162]
 
-e.
+<sup>1</sup> Les professionnels de la santé tiennent pour chaque patient un dossier résumant leurs observations, les prestations fournies ou prescrites et, excepté pour les pharmaciens, l'évolution du cas.
 
-les sujets de recherche mineurs ou interdits capables de discernement ont donné leur consentement
-libre et éclairé dans les conditions énoncées à l'article 25, alinéa 2, lettre e ou, pour les sujets de
-recherche incapables de discernement, n'ont pas exprimé leur refus de participer à la recherche.
+<sup>2</sup> Font exception les professions de droguiste, d'ambulancier et d'opticien (lorsqu'il dirige un commerce d'optique ne pratiquant ni les examens de la vue, ni les adaptations des lentilles de contact).
 
-2 A titre exceptionnel, une recherche biomédicale dont les résultats attendus ne comportent pas de
+<sup>3</sup> Le dossier est conservé au cabinet du praticien, dans l'officine du pharmacien, dans l'établissement sanitaire ou l'organisation de soins. Il doit être accessible au remplaçant au sens de l'article 85, au successeur désigné par le patient ainsi qu'aux personnes chargées d'évaluer les soins requis dans les établissements médico-sociaux pour répondre aux exigences de la législation fédérale sur l'assurance maladie[^138] .
 
-bénéfice direct pour la santé des sujets de recherche peut impliquer des personnes mineures ou
-interdites ou des personnes incapables de discernement uniquement si les conditions énoncées aux
-lettres b à e de l'alinéa 1 ainsi que les conditions supplémentaires suivantes sont remplies :
-a.
+<sup>4</sup> Les articles 24 et 151 sont réservés.
 
-la recherche doit permettre d'acquérir d'importantes connaissances sur l'état des sujets de
-recherche, leur maladie ou leur trouble en vue d'obtenir, à terme, un bénéfice direct pour les sujets de
-recherche concernés ou pour d'autres personnes dans la même catégorie d'âge ou souffrant de la
-même maladie ou trouble ou présentant les mêmes caractéristiques;
+<sup>5</sup> Le dossier doit être conservé au moins pendant dix ans dès la dernière consultation. Les autres règles relatives à la conservation des dossiers sont fixées par le Conseil d'Etat. Ce dernier peut déroger à ce principe et fixer d'autres règles en cas de cessation d'activité ou de décès du praticien.
 
-b.
+###### Art. 88 Autorisation d'exploiter
 
-les risques et les inconforts qui peuvent être encourus par les sujets de recherche ainsi que les
-contraintes doivent être minimes.
+<sup>1</sup> Le Conseil d'Etat détermine quelles sont les professions pour lesquelles les installations doivent faire l'objet d'une autorisation d'exploiter.
 
-Art. 25b
+###### Art. 89 Attributions du département[^163]
 
-c) Recherche en situation d'urgence médicale 13
+<sup>1</sup> Le département est habilité à effectuer ou à faire effectuer les inspections des cabinets, instituts, installations et locaux afin de veiller au respect des dispositions de la présente loi et de ses règlements d'application.
 
-1 A titre exceptionnel, une recherche peut être menée en situation d'urgence médicale si les conditions
+<sup>2</sup> Il peut, par le médecin cantonal, procéder au contrôle nécessaire pour vérifier l'adéquation aux exigences de la santé publique et de la sécurité des patients.
 
-suivantes sont remplies :
+## Section II Professions médicales
 
-13
+###### Art. 90 Définition[^164]
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+<sup>1</sup> Les professions médicales au sens de la présente loi sont celles de médecin, médecin-dentiste, médecin-vétérinaire, pharmacien et chiropraticien.
 
-18
+###### Art. 91 …[^165]
 
-a.
+###### Art. 91a Devoir de participer aux dispositifs de garde et d'urgence[^166]
 
-l'investigateur responsable a prévu une procédure ayant obtenu l'avis favorable de la commission
-d'éthique de la recherche pour que, chaque fois que cela est possible, le consentement des
-représentants légaux des sujets mineurs ou interdits soit recueilli et que la volonté des sujets de
-recherche soit établie, notamment en recherchant leurs directives anticipées ou en consultant leurs
-proches;
+<sup>1</sup> Les membres des professions médicales doivent participer aux dispositifs de garde et d'urgence établis dans le canton.
 
-b.
+<sup>2</sup> Pour les médecins, le dispositif de garde est constitué par la garde de spécialité et la garde de premier recours qui comprend :
 
-il n'existe pas d'indice que la personne concernée aurait refusé de participer à la recherche;
+les médecins spécialistes en médecine interne générale ;
 
-c.
+les médecins praticiens ;
 
-la recherche doit permettre d'acquérir d'importantes connaissances sur l'état des sujets de
-recherche, leur maladie ou leur trouble en vue d'obtenir, à terme, un bénéfice direct pour les sujets de
-recherche concernés ou pour d'autres personnes en situations d'urgence comparables;
+les médecins spécialistes en pédiatrie ;
 
-d.
+les médecins gynécologues dans leur spécialité ;
 
-un médecin qui n'est pas impliqué dans la recherche sauvegarde les intérêts de chaque sujet de
-recherche en assurant le suivi médical de celui-ci.
+les médecins psychiatres dans leur spécialité.
 
-Art. 25c
+Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offrent des services d'urgence ou de soins intensifs et qui ont la mission de garantir les besoins en soins de la population en tout temps, conformément à l'article 91b ci-après.
 
-Commission d'éthique de la recherche 13, 26
+<sup>3</sup> Sur demande motivée, un membre d'une profession médicale peut être dispensé temporairement ou de manière permanente de son obligation de participer au dispositif de garde. L'âge, le nombre de gardes effectuées et une atteinte à la santé limitant la capacité de travail constituent notamment des motifs légitimes de dispense. Suivant le motif de dispense, une taxe de compensation forfaitaire dont le montant n'excède pas 20'000 francs par an est exigible. Elle ne sera pas prélevée en cas d'atteinte avérée à la santé limitant la capacité de travail et attestée par deux médecins indépendants.
 
-1 Les commissions d'éthique de la recherche procèdent à l'évaluation éthique des projets de recherche
+<sup>4</sup> Le département peut déléguer par convention l'organisation des dispositifs de garde et d'urgence et l'exécution des obligations y relatives à une association professionnelle. Dans un règlement soumis à l'approbation du département, l'association professionnelle concernée fixe notamment les modalités d'engagement des professionnels assujettis à la garde, les motifs de dispense, la procédure d'examen des demandes de dispense comprenant une voie de recours interne et le montant de la taxe d'exemption. Elle conserve le produit de la taxe qui est comptabilisé de manière distincte et affecté exclusivement à l'exécution des tâches confiées par la présente disposition.
 
-et en vérifient la qualité scientifique. Ce faisant, elles veillent à préserver les droits, la sécurité et le
-bien-être des sujets de recherche conformément aux règles reconnues des bonnes pratiques des
-essais cliniques, les recherches impliquant des populations vulnérables ou en situation d'urgence
-médicale faisant l'objet d'une attention particulière.
-2 Le Conseil d'Etat réglemente la nomination, l'organisation et les compétences des commissions
+<sup>5</sup> Par convention, l'Etat peut accorder à l'association professionnelle délégataire une subvention destinée à financer la rémunération des professionnels de la santé astreints à un dispositif de garde et d'urgence.
 
-d'éthique de la recherche.
+<sup>6</sup> Les décisions sur recours rendues par une association professionnelle sur les dispenses de l'obligation de participer au dispositif de garde et sur le paiement de la taxe de compensation peuvent faire l'objet d'un recours au département. Les membres des professions médicales qui ne respectent pas leur obligation de participer au dispositif de garde sont dénoncés au département.
 
-Art. 25d
+<sup>7</sup> Si aucune convention n'est signée ou si une association professionnelle ne met pas en place des mesures suffisantes, le département peut prendre directement les mesures d'organisation et veiller à leur exécution.
 
-Formation des professionnels de la santé 13
+###### Art. 91b Garde médicale des hôpitaux et cliniques[^167]
 
-1 Lorsque l'enseignement le nécessite, le patient prête son concours pour autant que son état le
+<sup>1</sup> L'organisation du dispositif de garde des hôpitaux et cliniques défini à l'article 91a, alinéa 2, fait l'objet d'une convention particulière entre le département et l'association professionnelle cantonale des médecins. Cette dernière règle les modalités d'application avec les associations représentatives des hôpitaux et des cliniques.
 
-permette. Toutefois, si cette collaboration l'expose à des désagréments importants, il peut refuser de
-s'y prêter. Il doit être informé de ce droit de refus. Les personnes chargées de l'enseignement veillent à
-ce que la dignité et la vie privée du patient soient respectées en toutes circonstances.
-2 S'il y a lieu, l'accord du représentant légal sera requis.
+<sup>2</sup> A défaut d'une convention entre le département et l'association professionnelle cantonale des médecins et après avoir entendu les intéressés, le département peut fixer les modalités pour une durée déterminée de 3 mois, renouvelable une fois, lorsqu'il estime qu'une situation de pénurie de médecins hospitaliers présente un risque pour la sécurité et la continuité de la mission d'un hôpital.
 
-Art. 26
+<sup>3</sup> Pour le surplus, les dispositions de l'article 91a, alinéas 3, 5 et 6 s'appliquent.
 
-Autopsies
+###### Art. 92 …[^168]
 
-1 Les autopsies ne peuvent être pratiquées si le patient de son vivant ou les proches après son décès
+###### Art. 93 Assistants[^169]
 
-s'y opposent. La famille peut obtenir des renseignements sur les résultats de l'autopsie. Le médecin
-cantonal peut ordonner une autopsie lorsque l'intérêt de la santé publique le justifie. Les autopsies
-médico-légales demeurent réservées.
-2 L'article 73 demeure réservé.
+<sup>1</sup> L'assistant exerce à titre dépendant sous la responsabilité et la surveillance directe d'un médecin, d'un médecin-dentiste, d'un médecin-vétérinaire d'un pharmacien ou d'un chiropraticien autorisé à pratiquer.
 
-Art. 27
+<sup>1bis</sup> Lorsqu'une liste d'établissements ou de cabinets de formation reconnus par l'institut fédéral désigné par la loi fédérale sur les professions médicales[^148] existe dans une discipline médicale donnée, seuls les établissements et cabinets figurant sur cette liste sont habilités à superviser un assistant au sens de la présente disposition.
 
-Prélèvement et transplantation d'organes et de tissus 13, 26
+<sup>2</sup> …
 
-1 Le prélèvement et la transplantation d'organes, de tissus et de cellules sont régis par la législation
+<sup>2bis</sup> L'assistant est porteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. L'employeur avise le département ou le département en charge des affaires vétérinaires de son engagement en précisant le but de formation poursuivi. Les dispositions transitoires concernant les pharmaciens sont réservées.
 
-fédérale.
+<sup>3</sup> …
 
-13
-26
+<sup>3bis</sup> Le département peut, sur demande motivée de l'employeur, autoriser au titre d'assistant au sens du présent article un professionnel de la santé non titulaire d'un titre admis au sens de l'alinéa 2bis en vue de l'obtention de ce titre.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>3ter</sup> Le département en charge des affaires vétérinaires peut, sur demande motivée de l'employeur, autoriser au titre d'assistant au sens du présent article un médecin-vétérinaire non titulaire d'un titre admis au sens de l'alinéa 2bis en vue de l'obtention d'un titre ou de l'acquisition d'une expérience pratique. La durée de cette autorisation est limitée aux besoins de la formation ou à deux ans pour le cas de l'acquisition d'une expérience pratique.
 
-19
+<sup>4</sup> La fonction d'assistant d'un médecin, d'un médecin-dentiste, d'un pharmacien ou d'un chiropraticien autorisé à pratiquer a pour but d'assurer la formation de l'intéressé en vue de l'obtention d'un titre admis par le droit fédéral et, à ce titre, elle ne peut revêtir qu'un caractère temporaire. La durée de l'autorisation est limitée aux besoins de cette formation.
 
-2 L'autorité compétente pour autoriser à titre exceptionnel le prélèvement d'organes, de tissus ou de
+<sup>5</sup> …
 
-cellules régénérables sur une personne mineure ou incapable de discernement est l'autorité tutélaire.
-3…
-4…
+<sup>6</sup> …
 
-Art. 27a
+<sup>7</sup> Un médecin, un médecin-dentiste ou un chiropraticien autorisé à pratiquer ne peut s'adjoindre plusieurs assistants.
 
-… 13, 26
+<sup>8</sup> Les responsables des services médicaux des établissements sanitaires peuvent s'adjoindre plusieurs assistants. Le département ou le département en charge des affaires vétérinaires peut limiter ce nombre en fonction de l'organisation du service médical de l'établissement.
 
-Art. 27b
+###### Art. 94 Médecins[^170] – a) Compétences
 
-… 13, 26
+<sup>1</sup> Le médecin a seul qualité:
 
-Art. 27c
+- a. pour déterminer ou apprécier l'état physique ou psychique des personnes et prescrire les mesures propres à la conservation et au rétablissement de leur santé selon l'état des connaissances professionnelles et scientifiques admises;
+- b. pour délivrer des déclarations et des certificats médicaux ou médico-légaux.
 
-Encouragement du don d'organes 13, 26
+<sup>2</sup> Sont réservées les attributions que la loi confère aux autres professions visées par la présente loi.
 
-1 L'Etat procède à une large diffusion dans l'ensemble de la population des règles sur le prélèvement et
+###### Art. 95 b) Cabinets secondaires[^171]
 
-la transplantation d'organes et de tissus. Il peut mandater à cet effet un organisme public ou privé.
+<sup>1</sup> Le médecin qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le médecin informe le département de l'existence de ces cabinets.
 
-2 Il veille, à la mise en place de mesures visant à identifier et à traiter de manière adéquate les donneurs
+###### Art. 96 Cabinets de groupe[^172]
 
-potentiels, dans les hôpitaux et centres de transplantations, conformément aux dispositions de la loi
-fédérale [L] .
-[L] Loi fédérale du 08.10.2004 sur la transplantation d'organes, de tissus et de cellule d'origine
+<sup>1</sup> Les cabinets de groupe réunissent des médecins autorisés à pratiquer à titre indépendant. Ils sont assimilés aux cabinets individuels.
 
-humaine (RS 810.21)
+<sup>2</sup> Le département émet des directives d'application en collaboration avec les associations professionnelles concernées.
 
-Art. 27d
+###### Art. 97 Institution de soins ambulatoires[^173]
 
-Assistance au suicide en établissement sanitaire reconnu d'intérêt public 29
+<sup>1</sup> Les institutions de soins ambulatoires sont des institutions où sont dispensés des soins médicaux par des médecins exerçant à titre dépendant.
 
-1 Les établissements sanitaires reconnus d'intérêt public ne peuvent refuser la tenue d'une assistance
+<sup>2</sup> Ils sont assimilés à des établissements sanitaires ou apparentés au sens des articles 144 et 152 LSP.
 
-au suicide en leur sein, demandée par un patient ou un résident, si les conditions suivantes sont
-remplies :
-a.
+<sup>3</sup> Si l'institution compte trois médecins ou moins autorisés à pratiquer à titre dépendant, ils sont assimilés à un cabinet de groupe. Ils peuvent s'adjoindre un médecin diplômé ou un assistant.
 
-b.
+<sup>4</sup> Après consultation des associations professionnelles concernées, le département peut assimiler des cabinets de groupe au sens de l'alinéa 3 ci-dessus ou des cabinets de groupes au sens de l'article 96 à des établissements sanitaires ou apparentés au sens des articles 144 et 152 , notamment s'ils pratiquent des interventions sensibles ou si d'autres spécialistes ou professionnels de la santé déploient leur activité au sein de la même structure.
 
-le médecin responsable du traitement hospitalier ou de l'établissement médico-social (EMS), en
-concertation avec l'équipe soignante, le médecin traitant et les proches désignés par le patient ou le
-résident, vérifie que celui-ci :
-1.
+<sup>5</sup> L'article 76 est réservé.
 
-est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa
-volonté de se suicider ;
+###### Art. 98 Déclarations au médecin cantonal
 
-2.
+<sup>1</sup> Le médecin déclare sans délai au médecin cantonal :
 
-souffre d'une maladie ou de séquelles d'accident, graves et incurables ;
+- a. tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale[^174] ;
+- b. les cas d'intoxications alimentaires ;
+- c. les atteintes à la santé causées par des radiations ionisantes.
 
-des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le
-résident.
+<sup>2</sup> Il peut agir de même dans les cas de pharmaco-dépendance et autres toxico-dépendances.
 
-2 Lors de l'examen des conditions prévues à la lettre a) de l'alinéa 1, le médecin responsable peut
+<sup>3</sup> Il avise également le médecin cantonal de toute intoxication dont la cause peut mettre en danger des tiers.
 
-solliciter l'avis d'un autre médecin autorisé à pratiquer dans le Canton de Vaud ou d'une commission
-d'évaluation interne à l'établissement.
-3 Le médecin responsable se détermine par écrit sur la demande d'assistance au suicide dans un délai
+###### Art. 99 Mesures thérapeutiques
 
-raisonnable. Il en informe les instances de direction de l'établissement.
+<sup>1</sup> Le médecin qui constate un cas de maladie tombant sous le coup de l'article 98 prescrit les mesures opportunes. Il se soumet aux directives du médecin cantonal.
 
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-29 Modifié par la loi du 21.02.2012 entrée en vigueur le 01.01.2013
-13
-26
+<sup>2</sup> Il lui signale les personnes qui, atteintes d'une maladie transmissible, refusent de se faire traiter ou interrompent prématurément leur traitement.
 
-20
+###### Art. 100 Médecins-dentistes – a) Compétences
 
-4 Si le patient dispose d'un logement extérieur et lorsque l'établissement n'a pas une mission
+<sup>1</sup> Le médecin-dentiste a seul qualité:
 
-d'hébergement médico-social, le médecin responsable peut refuser que l'assistance au suicide se
-déroule au sein de l'établissement, à la condition que le retour du patient dans son logement soit
-raisonnablement exigible.
-5 Le personnel de l'établissement et le médecin responsable ou traitant impliqués ne peuvent participer,
+- a. pour donner les soins et effectuer les interventions que nécessitent les affections odonto-stomatologiques, dans les limites fixées par le règlement des examens fédéraux[^175] , ainsi que pour prescrire les mesures propres à la conservation de la santé bucco-dentaire;
+- b. pour délivrer, en matière d'odonto-stomatologie, des déclarations et des certificats médicaux ou médico-légaux.
 
-à titre professionnel, à la procédure de mise en oeuvre d'une assistance au suicide.
+<sup>2</sup> Sont réservées les attributions que la loi confère aux médecins et aux autres professions visées par la présente loi. Les articles 13 et 19 à 25 sont applicables par analogie.
 
-6 Lorsque la mise en oeuvre de l'assistance au suicide se déroule au sein de l'établissement, le médecin
+###### Art. 101 b) Anesthésie
 
-responsable doit s'assurer que le moyen employé est soumis à prescription médicale.
+<sup>1</sup> Dans l'exercice de la médecine dentaire, l'anesthésie générale ne peut être pratiquée que sous le contrôle et la responsabilité d'un médecin.
 
-7 Le département précise les conditions d'application de cet article, après consultation des partenaires
+###### Art. 102 Prescription et utilisation de médicaments[^176]
 
-concernés.
+<sup>1</sup> Dans les limites de la médecine dentaire, le médecin-dentiste est habilité à prescrire et à utiliser des médicaments.
 
-Chapitre IV
-Art. 28
+###### Art. 103 Cabinets secondaires[^177]
 
-Prévention
+<sup>1</sup> Le médecin-dentiste qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le médecin-dentiste informe le département de l'existence de ces cabinets.
 
-Champ d'application 26, 33
+###### Art. 104 Cabinets de groupe[^178]
 
-1 Les principaux domaines d'intervention sont :
+<sup>1</sup> Les cabinets de groupe réunissent des médecins-dentistes autorisés à pratiquer à titre indépendant. Ils sont assimilés aux cabinets individuels.
 
-a.
+<sup>2</sup> Le département émet des directives d'application en collaboration avec les associations professionnelles concernées.
 
-l'hygiène et la protection de l'environnement ;
+###### Art. 105 Institutions de soins dentaires ambulatoires[^179]
 
-b.
+<sup>1</sup> Les institutions de soins dentaires ambulatoires sont des institutions où sont dispensés des soins médico-dentaires par des médecins-dentistes exerçant à titre dépendant.
 
-la promotion de la santé ;
+<sup>2</sup> Ils sont assimilés à des établissements sanitaires ou apparentés au sens des articles 144 et 152.
 
-c.
+<sup>3</sup> Si l'institution compte trois médecins-dentistes ou moins autorisés à pratiquer à titre dépendant, ils sont assimilés à un cabinet de groupe.
 
-la lutte contre les méfaits de l'alcoolisme, du tabagisme, des toxicodépendances et autres
-addictions ;
+<sup>4</sup> Après consultation des associations professionnelles concernées, le département peut assimiler des cabinets de groupe au sens de l'alinéa 3 ci-dessus ou des cabinets de groupe au sens de l'article 96 à des établissements sanitaires ou apparentés au sens des articles 144 et 152, notamment s'ils pratiquent des interventions sensibles ou si d'autres spécialistes ou professionnels de la santé déploient leur activité au sein de la même structure.
 
-d.
+<sup>5</sup> L'article 76 est réservé.
 
-la santé scolaire ;
+###### Art. 106 Médecins-vétérinaires – a) Compétences
 
-e.
+<sup>1</sup> Le médecin-vétérinaire a seul qualité:
 
-...
+- a. pour donner des soins médicaux aux animaux;
+- b. pour prescrire les médicaments vétérinaires et établir les ordonnances à cet usage;
+- c. pour délivrer des déclarations et des certificats vétérinaires.
 
-f.
+###### Art. 107[^180] – b) Cabinets secondaires
 
-la prévention des accidents et des traumatismes et la prévention des actes de violence ;
+<sup>1</sup> Le médecin-vétérinaire qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le médecin-vétérinaire informe le département en charge des affaires vétérinaires de l'existence de ces cabinets.
 
-g.
+###### Art. 108 c) Cabinets vétérinaires[^181]
 
-la santé au travail ;
+<sup>1</sup> Les médecins-vétérinaires autorisés à pratiquer à titre indépendant dans le canton exercent leur activité en cabinet individuel ou en cabinet de groupe.
 
-h.
+###### Art. 109 d) Cliniques vétérinaires[^182]
 
-l'éducation sportive et la médecine du sport ;
+<sup>1</sup> Par clinique vétérinaire, on entend une institution dans laquelle des animaux malades, accidentés ou opérés sont gardés en traitement et en pension, et qui fonctionne 24 heures sur 24, tous les jours de l'année, sous la surveillance permanente du personnel soignant.
 
-i.
+<sup>2</sup> Les cliniques vétérinaires sont soumises par analogie aux dispositions des articles 145 à 151.
 
-la santé sexuelle et reproductive ;
+###### Art. 109a e) Permanences vétérinaires[^183]
 
-j.
+<sup>1</sup> Par permanence vétérinaire, on entend une institution dans laquelle des animaux malades ou accidentés sont accueillis 24 heures sur 24, tous les jours de l'année, pour des soins ambulatoires.
 
-la santé maternelle et infantile ;
+###### Art. 110 Pharmaciens[^184] – a) Compétences
 
-k.
+<sup>1</sup> Le pharmacien a seul qualité pour effectuer les opérations suivantes et cela exclusivement dans une pharmacie :
 
-la prévention des maladies chroniques ;
+- a. l'exécution des prescriptions formulées dans les limites de leurs compétences par des médecins, des médecins-dentistes, des médecins-vétérinaires, des chiropraticiens et des sages-femmes ;
+- b. la vente des médicaments au public ;
+- c. ...
+- d. ...
+- e. la fabrication des médicaments conformément à l'article 169 de la présente loi.
 
-l.
+<sup>2</sup> Sont réservés les articles 140 et 176 à 179.
 
-la santé mentale ;
+<sup>3</sup> Le pharmacien peut exécuter les analyses médicales autorisées en pharmacie par la législation fédérale sur l'assurance maladie[^138] .
 
-m.
+<sup>4</sup> Le département peut confier au pharmacien des tâches de santé publique.
 
-la prévention, la surveillance et le contrôle des maladies transmissibles.
+###### Art. 111 b) Incompatibilité et collaboration[^185]
 
-26
-33
+<sup>1</sup> Sauf les cas prévus aux articles 176 et 177, l'exercice simultané de la pharmacie et d'une autre profession médicale est interdit, sous réserve de l'alinéa 3.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
+<sup>2</sup> Le département encourage la collaboration entre médecins et pharmaciens en soutenant la création de cercles de qualité.
 
-21
+<sup>3</sup> Avec l'accord des associations professionnelles cantonales de médecins et de pharmaciens, le département peut autoriser les médecins et les pharmaciens d'une même région à exercer des compétences supplémentaires dans les limites du droit fédéral.
 
-Art. 29
+###### Art. 112 c) Abus de produits thérapeutiques[^186]
 
-Rôle de l'Etat 26, 35
+<sup>1</sup> Le pharmacien avise immédiatement le médecin cantonal ou le pharmacien cantonal s'il soupçonne un usage abusif de produits thérapeutiques pouvant faire suspecter une dépendance.
 
-1 L'Etat prend ou encourage les mesures de promotion de la santé et de prévention propres à maintenir
+###### Art. 113 Pharmacien adjoint[^187]
 
-et à améliorer la santé de la population.
+<sup>1</sup> Le pharmacien responsable peut s'adjoindre un ou plusieurs pharmaciens adjoints.
 
-2 A cet effet, l'Etat collabore avec les communes, les professions de la santé et les associations privées
+<sup>2</sup> Le pharmacien adjoint est titulaire d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Le cas des assistants titulaires du certificat d'examen de l'Office fédéral de la santé publique est réservé.
 
-intéressées. Il assure la coordination des activités dans ce domaine.
+<sup>3</sup> Le pharmacien adjoint est autorisé conformément à l'article 76 alinéa 4 de la présente loi.
 
-3 L'Etat peut subventionner des programmes de prévention ou des institutions qui remplissent des
+###### Art. 114 …[^188]
 
-missions de cette nature.
-4 L'Etat garantit l'accès
+###### Art. 115 Définition de la pharmacie[^189]
 
-aux dépistages du virus de l'immunodéficience humaine (VIH) et, en cas
-d'indication clinique, des autres infections sexuellement transmissibles en subventionnant les tests
-lorsque cela est nécessaire dans les consultations spécialisées pour les jeunes et certaines catégories
-de personnes à risques.
+<sup>1</sup> On entend par pharmacie tout local ou installation dirigé par un pharmacien autorisé à pratiquer et servant à la préparation et au commerce des produits thérapeutiques aux fins d'assurer l'approvisionnement direct du public, des médecins ou des établissements sanitaires.
 
-Art. 29a
+###### Art. 116 Autorisation d'exploiter[^190]
 
-Aide au développement 26
+<sup>1</sup> L'installation et l'exploitation des pharmacies sont subordonnées à l'autorisation du département.
 
-1 Le département peut soutenir des projets dans des pays en développement. Ces projets doivent
+<sup>2</sup> La pharmacie doit être exploitée sous la direction d'un pharmacien autorisé à pratiquer (dit pharmacien responsable) qui doit exercer personnellement et effectivement une surveillance sur les actes pharmaceutiques qui s'y déroulent.
 
-remplir les critères suivants :
-a.
+<sup>3</sup> L'autorisation d'exploiter est délivrée au pharmacien responsable. Elle est personnelle et intransmissible.
 
-promouvoir la santé dans le sens d'une approche communautaire et viser, à terme, l'autonomie de la
-communauté concernée ;
+<sup>4</sup> Lorsque le pharmacien responsable n'est pas propriétaire de la pharmacie, il doit bénéficier vis-à-vis du propriétaire de toute l'indépendance nécessaire pour assumer la direction et la responsabilité de la pharmacie.
 
-b.
+<sup>5</sup> Un pharmacien ne peut diriger qu'une pharmacie. Avec l'accord du département, il peut toutefois remplacer provisoirement un pharmacien, contrôler une pharmacie d'établissement au sens de l'article 117 de la présente loi ou assurer une assistance pharmaceutique au sens de l'article 117a de la présente loi.
 
-être documentés et prévoir des méthodes d'évaluation, conformément aux directives émises par le
-département.
+###### Art. 116b Vente par correspondance[^191]
 
-2 Le département veille à ce que le soutien accordé sur la base de l'alinéa 1er soit coordonné avec les
+<sup>1</sup> La vente par correspondance de médicaments est régie par la législation fédérale et soumise à autorisation du département.
 
-actions menées dans ce domaine par la Confédération et les autres départements.
+<sup>2</sup> Le Conseil d'Etat réglemente la procédure d'autorisation.
 
-Art. 30
+###### Art. 117 Pharmacie d'établissement[^192]
 
-Rôle des communes
+<sup>1</sup> Le département peut autoriser les établissements sanitaires, les institutions socio-éducatives et les établissements de détention à tenir une pharmacie non accessible au public pour les traitements effectués dans ces établissements. Cette pharmacie est placée sous le contrôle du pharmacien.
 
-1 Les communes partagent avec l'Etat la responsabilité d'encourager la prévention. Elles peuvent
+<sup>2</sup> L'article 169 est réservé.
 
-confier certaines tâches aux institutions spécialisées mentionnées à l'article 31, les subventionner ou
-les faire bénéficier de l'aide de services communaux.
+###### Art. 117a Assistance pharmaceutique[^193]
 
-Art. 31
+<sup>1</sup> Les établissements médico-sociaux ainsi que les institutions socio-éducatives dans lesquelles des produits thérapeutiques sont dispensés peuvent être astreints par le département à se doter d'une assistance pharmaceutique afin de garantir l'usage rationnel, correct et économique des médicaments prescrits à leurs résidents.
 
-Institutions spécialisées 21, 26
+<sup>2</sup> Les conditions d'application sont fixées par le département, après consultation des associations faîtières.
 
-1 L'Etat et les communes peuvent collaborer notamment avec les institutions spécialisées suivantes :
+###### Art. 118 Règlement
 
-a.
+<sup>1</sup> Le Conseil d'Etat réglemente l'installation, la tenue, l'inspection des pharmacies, l'exécution et la répétition des ordonnances, la préparation et la vente des médicaments, ainsi que les modalités du remplacement au sens de l'article 85.
 
-les Ligues de la santé et les associations similaires, pour les maladies les plus fréquentes ou
-invalidantes ;
+###### Art. 119 Chiropraticiens[^194] – a) Compétences
 
-b.
+<sup>1</sup> Le chiropraticien a seul qualité :
 
-les associations se préoccupant de la lutte contre l'alcoolisme, le tabagisme, les toxicodépendances
-et les autres addictions ;
+- a. pour traiter les maladies et les troubles du fonctionnement auxquels s'appliquent les méthodes thérapeutiques qu'il a apprises dans le cadre de sa formation sanctionnée par les titres professionnels mentionnés à l'article 120;
+- b. pour délivrer, dans les limites de ses compétences, des déclarations et des certificats médicaux et médico-légaux.
 
-c.
+<sup>2</sup> Sont réservées les attributions que la loi confère aux médecins et autres professions visées par la présente loi.
 
-la Fondation Profa, pour l'éducation sexuelle, le planning familial, le conseil en périnatalité et le
-conseil conjugal ;
+<sup>3</sup> Le chiropraticien est habilité, dans les limites de ses compétences, à effectuer, à déléguer et à prescrire des examens d'imagerie diagnostique, des analyses de laboratoire et d'autres examens paracliniques ainsi qu'à prescrire des médicaments dans les limites fixées par la législation fédérale sur l'assurance maladie[^138].
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 18.12.2018 entrée en vigueur le 01.09.2019
-21 Modifié par la loi du 03.10.2006 entrée en vigueur le 01.01.2007
-26
-35
+<sup>3bis</sup> Il est habilité à utiliser les médicaments soumis à ordonnance médicale nécessaire à l'exercice de sa profession. Le département fixe la liste de ces médicaments.
 
-22
+<sup>4</sup> Le chiropraticien participe à la prévention des maladies et des accidents ainsi qu'au maintien et à la promotion de la santé.
 
-d.
+<sup>5</sup> …
 
-l'Organisme médico-social vaudois, pour la santé scolaire et les activités préventives des infirmières
-de santé publique.
+<sup>6</sup> Le chiropraticien pratique à titre dépendant ou indépendant. S'il s'agit d'un chiropraticien titulaire du seul diplôme fédéral ou d'un titre jugé équivalent par le droit fédéral, il exerce sous la supervision d'un chiropraticien autorisé à pratiquer dans le canton de Vaud.
 
-2 L'Institut universitaire de médecine sociale et préventive ainsi que l'Institut universitaire de médecine
+###### Art. 120[^195] – b) Autorisation de pratiquer
 
-et d'hygiène du travail peuvent participer, chacun dans son domaine, aux programmes de prévention.
-3 La répartition des dépenses et revenus entre Etat et communes, relatifs aux subventions attribuées
+<sup>1</sup> L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Les chiropraticiens titulaires d'une autorisation délivrée sur la base de l'examen intercantonal restent au bénéfice de cette autorisation.
 
-pour le planning familial en vertu du 1er alinéa, lettre c), s'effectue selon les principes établis dans la loi
-sur l'organisation et le financement de la politique sociale [M] .
-[M] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+<sup>2</sup> …
 
-Art. 32
+###### Art. 121 …[^196]
 
-Commission de promotion de la santé et de lutte contre les addictions 22, 26
+###### Art. 122 d) Cabinets secondaires[^197]
 
-1 Il est créé une Commission de promotion de la santé et de lutte contre les addictions (CPSLA)
+<sup>1</sup> Le chiropraticien qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts qu'alternativement. Le chiropraticien informe le département de l'existence de ces cabinets.
 
-chargée de :
-a.
+## Section III Autres professions de la santé
 
-conseiller le Conseil d'Etat en matière de politique de promotion de la santé, de prévention et de lutte
-contre les addictions ;
+###### Art. 122a Psychologues psychothérapeutes[^198] – a) Rôle et compétence
 
-b.
+<sup>1</sup> Le psychologue psychothérapeute administre des traitements dont l'efficacité est reconnue. Il n'est pas habilité à prescrire ou à administrer des médicaments.
 
-préaviser à l'attention du service en charge de la santé publique, du chef du département en charge
-de la santé et de l'action sociale ou du Conseil d'Etat sur les demandes de financement de projets
-touchant les domaines de prévention cités à l'article 28.
+<sup>2</sup> Le psychologue psychothérapeute attire l'attention du patient sur l'opportunité d'en référer à un médecin lorsque son état exige un examen ou un traitement d'ordre médical ; cette indication figure au dossier du patient.
 
-2 La CPSLA sollicite le préavis du groupe permanent d'experts en matière d'addictions (GEA) dans les
+<sup>3</sup> ...
 
-domaines relevant de la compétence de ce dernier (art. 33 ci-après).
+<sup>4</sup> Le psychologue psychothérapeute pratique à titre dépendant ou indépendant.
 
-Art. 32a
+###### Art. 122b[^199] – b) Autorisation de pratiquer
 
-Composition et organisation 26
+<sup>1</sup> L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre de base en psychologie ainsi que d'un titre postgrade en psychothérapie admis en Suisse conformément à un accord international ou au droit fédéral.
 
-1 La CPSLA comprend des représentants des services de l'administration concernés, des associations
+<sup>2</sup> Le psychologue psychothérapeute qui effectue une formation postgrade pratique sous la supervision directe d'un psychiatre ou d'un psychologue psychothérapeute autorisé à pratiquer. Le département peut émettre des directives concernant la pratique de la psychothérapie déléguée, en particulier quant au nombre autorisé d'assistants en formation.
 
-intéressées, des communes, des réseaux de soins et des milieux concernés.
-2 Elle peut recourir à d'autres experts que ceux du GEA.
+<sup>3</sup> Le psychologue psychothérapeute titulaire d'une autorisation de pratiquer délivrée avant l'entrée en vigueur de la loi fédérale sur les psychologues[^200] reste au bénéfice de cette autorisation.
 
-3 Les membres de la CPSLA ainsi que son président sont nommés par le Conseil d'Etat pour la durée
+###### Art. 122c Logopédistes-orthophonistes[^201] – a) Rôle et compétence
 
-d'une législature. Leur mandat est renouvelable.
+<sup>1</sup> Le logopédiste-orthophoniste administre des traitements aux personnes souffrant de troubles de la communication (langage oral et écrit, voix). Il exerce également des activités de conseil et de prévention dans les mêmes domaines.
 
-4 Le nombre de membres, la limitation du mandat ainsi que les autres règles de fonctionnement et
+<sup>2</sup> Le logopédiste-orthophoniste exerce à titre dépendant ou indépendant.
 
-d'organisation sont fixés par le Conseil d'Etat.
+<sup>3</sup> La législation sur la pédagogie spécialisée[^202] est réservée.
 
-Art. 33
+###### Art. 122d[^203] – b) Autorisation de pratiquer
 
-Groupe d'experts en matière d'addictions (GEA) 26
+<sup>1</sup> L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-1 Il est créé un Groupe d'experts en matière d'addictions chargé de donner son préavis à la CPSLA sur :
+<sup>2</sup> Le Conseil d'Etat peut fixer des conditions supplémentaires.
 
--
+###### Art. 122e Ostéopathes[^204]
 
-les priorités cantonales dans le domaine d'addictions ;
+<sup>1</sup> L'ostéopathe est habilité à prendre des mesures prophylactiques, et à traiter des troubles fonctionnels qui proviennent de modifications réversibles des structures de l'organisme, ceci selon les règles établies par l'ostéopathie.
 
--
+<sup>2</sup> L'ostéopathe est notamment autorisé à traiter des états tissulaires se traduisant par des restrictions de mobilité et par des dysfonctionnements de l'organisme à l'aide des techniques et des manipulations ostéopathiques.
 
-les projets ou programmes relatifs aux addictions pour lesquels des demandes de financement sont
-adressées à la CPSLA.
+<sup>3</sup> L'ostéopathe doit attirer l'attention du patient sur l'opportunité d'en référer à un médecin lorsque son état exige un examen ou un traitement d'ordre médical; cette indication figure au dossier du patient.
 
-22
-26
+<sup>4</sup> L'ostéopathe n'est pas habilité à procéder à d'autres interventions, à prescrire, à remettre ou administrer des médicaments ni à pratiquer des actes de radiologie et de laboratoire.
 
-Modifié par la loi du 30.01.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>5</sup> L'ostéopathe est porteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-23
+<sup>6</sup> L'ostéopathe pratique à titre dépendant ou indépendant.
 
-2 Le GEA préavise directement au Conseil d'Etat pour tous les projets ou programmes liés à la
+<sup>7</sup> Le professionnel qui effectue son stage pratique dans le but de se présenter à la seconde partie de l'examen intercantonal travaille sous la supervision directe d'un ostéopathe autorisé. Le département peut émettre des directives notamment sur le nombre autorisé de professionnels en formation.
 
-répression dans le domaine des addictions.
+<sup>8</sup> L'ostéopathe titulaire d'une autorisation délivrée sur la base d'un certificat de capacité reconnu par le département reste au bénéfice de cette autorisation.
 
-Art. 33a
+###### Art. 122f …[^205]
 
-Composition et organisation 26
+###### Art. 122g Stagiaire[^206]
 
-1 Le GEA comprend des représentants des associations et des services publics concernés.
-2 Les membres du GEA et son président sont désignés par le Conseil d'Etat pour la durée d'une
+<sup>1</sup> L'ostéopathe peut s'adjoindre un stagiaire en formation au maximum.
 
-législature. Le président est membre de la CPSLA. Leur mandat est renouvelable.
+<sup>2</sup> Le stagiaire exerce à titre dépendant sous la responsabilité et le contrôle direct de l'ostéopathe.
 
-3 Le nombre de membres, la limitation du mandat ainsi que les autres règles de fonctionnement et
+<sup>3</sup> Le stage est limité dans le temps aux besoins de la préparation à l'examen.
 
-d'organisation sont fixés par le Conseil d'Etat.
+###### Art. 122h Sages-femmes[^207]
 
-Art. 34
+<sup>1</sup> L'activité de la sage-femme consiste à :
 
-Activités préventives des professions de la santé
+- a. conseiller la future mère au cours de la grossesse, lui apporter les soins préventifs, assurer le suivi des grossesses physiologiques, dispenser les soins curatifs que prescrit le médecin ou que nécessite l'état de la patiente en cas d'urgence ; lorsqu'elle assure le suivi d'une grossesse physiologique, la sage-femme est tenue de signaler à la patiente qu'une consultation médicale est indiquée avant la 16ème semaine ;
+- b. assister la mère et l'enfant pendant l'accouchement, ainsi que conduire de façon indépendante un accouchement présumé normal ; s'il se présente des complications, elle est tenue de faire immédiatement appel à un médecin ;
+- c. donner les premiers soins au nouveau-né et à l'accouchée ainsi qu'enseigner aux parents les mesures d'hygiène personnelle et les soins à donner aux enfants ;
+- d. prescrire les examens et prescrire ou administrer les médicaments ou pansements nécessaires à l'exercice de sa profession. Le département fixe la liste de ces examens et de ces médicaments ;
+- e. contribuer à l'amélioration de la qualité et de l'efficacité des soins, au développement de la profession et collaborer à des programmes de promotion de la santé publique.
 
-1 L'Etat encourage la prévention dans la formation et la pratique médicales, avec le concours
+<sup>2</sup> La sage-femme pratique à titre dépendant ou indépendant.
 
-notamment de la Faculté de médecine et des associations professionnelles médicales.
+<sup>3</sup> La sage-femme peut délivrer des certificats d'incapacité dans le cadre de situations de grossesse ou d'allaitement.
 
-2 Il encourage également la prévention dans la formation et la pratique des autres professions de la
+###### Art. 122i Thérapeutes de la psychomotricité[^208] – a) Rôle et compétences
 
-santé, avec le concours des écoles et des associations professionnelles intéressées.
+<sup>1</sup> Le thérapeute de la psychomotricité examine, évalue et traite des patients souffrant de troubles psychomoteurs ou moteurs, liés à des troubles émotionnels cognitifs ou de la perception pour les prévenir ou en atténuer les répercussions.
 
-Art. 35
+<sup>2</sup> Il contribue aussi à la prévention par le dépistage des troubles psychomoteurs d'origine somatique, psychogène ou psychosociale et par la sensibilisation des autres professionnels.
 
-Hygiène et protection de l'environnement 26
+<sup>3</sup> Il collabore avec le médecin traitant et les autres professionnels de la santé concernés, le cas échéant.
 
-1 Lorsque la qualité de vie ou les conditions de travail sont perturbées par des nuisances, l'Etat et les
+<sup>4</sup> Le thérapeute de la psychomotricité pratique à titre dépendant ou indépendant.
 
-communes mettent en oeuvre les mesures propres à y remédier.
+<sup>5</sup> La législation sur la pédagogie spécialisée[^202] est réservée.
 
-2 Les départements en charge de l'environnement et des infrastructures ainsi que les communes
+###### Art. 122j[^209] – b) Autorisation de pratiquer
 
-prennent sans retard les premières mesures commandées par l'hygiène, lorsque la salubrité publique
-est menacée ou compromise notamment par une contamination des eaux, une construction, un
-établissement, un dépôt de matières, un épandage, un écoulement, une pollution atmosphérique ou une
-émission sonore excessive, en collaboration avec les départements concernés.
-3 En cas de contamination des eaux de boisson distribuées sur son territoire, la municipalité avise
+<sup>1</sup> L'autorisation de pratiquer est délivrée au thérapeute de la psychomotricité porteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-immédiatement le Laboratoire cantonal et met en oeuvre les mesures prescrites par ce dernier.
+<sup>2</sup> Le Conseil d'Etat peut fixer des conditions supplémentaires.
 
-4 En cas de besoin, le département ordonne ou prend lui-même les mesures nécessaires, aux frais du
+###### Art. 123 Ergothérapeutes[^210]
 
-ou des responsables.
+<sup>1</sup> Sur prescription du médecin, l'ergothérapeute collabore au traitement des malades et handicapés physiques ou psychiques qui éprouvent des difficultés à réaliser ou à organiser leurs activités quotidiennes. Le traitement vise à améliorer ou à maintenir les fonctions motrices, sensorielles, cognitives ou psychiques permettant ainsi la restauration de l'autonomie dans l'accomplissement des activités du patient.
 
-Art. 36
+<sup>2</sup> De manière autonome, l'ergothérapeute évalue les difficultés du patient et choisit librement les moyens et méthodes de traitement qu'il juge le mieux adaptés au patient. L'ergothérapeute propose, en séance individuelle ou de groupe, des activités ou exercices spécifiques aux besoins de la réhabilitation du patient.
 
-Fourniture d'eau de boisson
+<sup>3</sup> L'ergothérapeute aménage l'environnement des personnes handicapées, conseille sur le choix de moyens auxiliaires et confectionne des moyens adaptés individuellement aux besoins du patient (orthèses, supports de positionnement, aides techniques pour les activités quotidiennes).
 
-1 Quiconque livre, à titre gratuit ou onéreux, de l'eau de boisson à des tiers doit leur fournir une eau qui
+<sup>4</sup> L'ergothérapeute pratique à titre dépendant ou indépendant.
 
-répond en tout temps aux exigences de l'ordonnance fédérale sur les denrées alimentaires [N] . La
-même obligation incombe aux propriétaires de fontaines accessibles au public.
-2 Le fournisseur est tenu d'établir, d'entretenir et d'exploiter les installations de captage et de
+<sup>5</sup> L'ergothérapeute est porteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-distribution conformément aux règles du métier et aux exigences de l'hygiène et de contrôler
-régulièrement l'eau livrée.
-3 La municipalité s'assure de la conformité des installations et de la qualité de l'eau.
+###### Art. 123a Hygiénistes dentaires[^211] – a) Rôle et compétences
 
-26
+<sup>1</sup> L'hygiéniste dentaire administre les traitements d'hygiène bucco-dentaire.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>2</sup> Son activité comprend notamment les domaines suivants :
 
-24
+- a. a. l'enseignement de l'hygiène buccale et la prophylaxie des maladies bucco-dentaires ;
+- b. la fluoration locale ;
+- c. l'enlèvement du tartre, le nettoyage et le polissage des dents.
 
-4 Le Conseil d'Etat édicte les règlements d'application [O] .
+<sup>3</sup> En cas de soupçon d'affection bucco-dentaire sortant de son champ de compétences, l'hygiéniste adresse son patient à un médecin-dentiste.
 
-[N] Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[O] Voir règlement du 25.02.1998 sur l'approbation des plans directeurs et des installations de
+<sup>4</sup> Sous le contrôle du médecin-dentiste, l'hygiéniste peut effectuer des radiographies des dents et des mâchoires ainsi que le développement des clichés.
 
-distribution d'eau et sur l'approvisionnement en eau potable en temps de crise (BLV 721.31.1)
+<sup>5</sup> L'hygiéniste peut effectuer le traitement de la parodontite à l'exception des parodontites sévères. Le département fixe les modalités d'application.
 
-Art. 37
+<sup>6</sup> L'hygiéniste est habilité à pratiquer l'anesthésie locale sous la supervision d'un médecin-dentiste autorisé à pratiquer et à condition d'avoir suivi une formation spécifique reconnue par le département. Le département fixe les modalités d'application.
 
-Plages et piscines 26
+<sup>6bis</sup> L'hygiéniste est habilité à utiliser les médicaments soumis à ordonnance médicale nécessaires à l'exercice de sa profession. Le département fixe la liste de ces médicaments.
 
-1 La municipalité est tenue de faire contrôler régulièrement la qualité hygiénique de l'eau des plages
+<sup>7</sup> Les articles 13 et 19 à 25d sont applicables par analogie.
 
-accessibles au public.
+<sup>8</sup> L'hygiéniste dentaire pratique à titre dépendant ou indépendant.
 
-2 La création et l'exploitation d'une piscine accessible au public sont subordonnées à l'autorisation du
+<sup>9</sup> L'hygiéniste est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-département en charge de l'environnement . L'exploitant est tenu de faire contrôler périodiquement la
-qualité hygiénique de l'eau.
-3 La municipalité veille au respect des exigences sanitaires.
-4 Le Conseil d'Etat édicte les règlements d'application [P] .
+###### Art. 123b …[^212]
 
-[P] Voir règlement du 26.06.1987 sur le contrôle de la qualité hygiénique de l'eau des plages (BLV
+###### Art. 124 Infirmiers[^213]
 
-818.31.1) et arrêté du 10.05.1963 sur l'hygiène des piscines (BLV 818.31.2)
+<sup>1</sup> L'infirmier est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. Cette personne est compétente pour donner professionnellement les soins ci-après :
 
-Art. 38
+- a. soutien et suppléance dans les activités de la vie quotidienne ;
+- b. accompagnement dans les situations de crise et dans la période de fin de vie ;
+- c. participation aux mesures préventives, diagnostiques et thérapeutiques ;
+- d. participation à des actions de prévention des maladies et des accidents ainsi que de maintien et de promotion de la santé, de réadaptation fonctionnelle et de réinsertion sociale ;
+- e. contribution à l'amélioration de la qualité et de l'efficacité des soins infirmiers, au développement de la profession et collaboration à des programmes de recherche concernant la santé publique ;
+- f. délivrance de prescriptions sous le numéro de compte créancier de l'établissement sanitaire, dans le cadre d'un processus établi et supervisé par le médecin ;
+- g. organisation et contrôle des activités destinées aux bénéficiaires de soins en coordonnant les interventions interdisciplinaires, en supervisant les actes délégués à des auxiliaires et en veillant à la sécurité des processus.
 
-… 26
+<sup>2</sup> L'infirmier donne ces soins de façon autonome à l'exception de la lettre c où cette personne agit sur délégation du médecin.
 
-Art. 39
+<sup>3</sup> Les articles 13 et 19 à 25d sont applicables par analogie.
 
-Animaux, plantes, substances ou objets dangereux
+<sup>4</sup> L'infirmier pratique à titre dépendant ou indépendant.
 
-1 Sur préavis du Conseil de santé, le département peut réglementer ou interdire le commerce et la
+<sup>5</sup> Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins en application de la législation fédérale sur l'assurance-maladie[^138], l'infirmier doit remplir les conditions suivantes :
 
-détention des animaux, des plantes ou des objets dangereux pour la santé publique, ainsi que la
-détention et l'utilisation d'agents pathogènes et des substances toxiques qu'ils produisent. Il en est de
-même de la publicité relative à leur commerce.
+- a. être titulaire d'une autorisation de pratiquer à titre indépendant délivrée par le département ;
+- b. établir des modalités de collaboration avec les centres médico-sociaux rattachés à l'Association vaudoise d'aide et de soins à domicile et, à la demande du département, si les circonstances l'exigent, avec d'autres prestataires de soins ;
+- c. adhérer aux réseaux de soins conformément à l'article 3 de la loi vaudoise sur les réseaux[^214] ;
+- d. fournir au département toutes les informations utiles à la vérification du caractère approprié et économique des prestations délivrées, conformément à l'article 32 de la loi fédérale sur l'assurance-maladie[^138] , ainsi que la qualité des prestations délivrées sous un angle de santé publique. Le Conseil d'Etat fixe les principes applicables à la vérification de ces informations. Il peut notamment limiter le nombre d'heures donnant droit au financement de l'Etat.
 
-Art. 40
+<sup>6</sup> Le département est chargé de la mise en œuvre du versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins au sens de l'alinéa 5. Il peut confier cette tâche à des instances privées.
 
-Maladies transmissibles 26
+###### Art. 124a Assistante en soins et en santé communautaire[^215]
 
-1 Le département est l'autorité cantonale compétente pour appliquer la loi fédérale sur les épidémies et
+<sup>1</sup> L'assistante en soins et en santé communautaire accompagne et supplée des personnes dans les activités de la vie quotidienne.
 
-ses ordonnances d'exécution [Q] .
+<sup>2</sup> Elle travaille au sein d'équipes pluridisciplinaires dans des institutions sanitaires et sociales.
 
-2 Le médecin cantonal, ou ses adjoints, est chargé des tâches médicales qui s'y rapportent. Il ordonne
+<sup>3</sup> Elle assure des soins et des prestations relevant des domaines tant administratif que logistique et, sur délégation, médico-technique.
 
-les mesures de surveillance, de prévention, de protection et de traitement, entre autres les études de
-couverture vaccinale et des enquêtes auprès des populations à risque. Il contrôle les déclarations
-incombant aux médecins et aux laboratoires et renseigne l'autorité fédérale.
+<sup>4</sup> Elle pratique exclusivement à titre dépendant.
 
-[Q] Voir loi fédérale du 18.12.1970 sur la lutte contre les maladies transmissibles de l'homme (RS
+###### Art. 124b Infirmiers praticiens spécialisés[^216]
 
-818.101) et l'ensemble de la section RS 818.1 (Maladies transmissibles)
+<sup>1</sup> L'infirmier praticien spécialisé est une personne dont la formation, de niveau master, lui permet d'assumer, dans son champ de compétences et de manière autonome, les responsabilités médicales suivantes :
 
-26
+- a. prescrire et interpréter des tests diagnostiques ;
+- b. effectuer des actes médicaux ;
+- c. prescrire des médicaments et en assurer le suivi et les ajustements.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>2</sup> L'infirmier praticien spécialisé pratique en principe à titre dépendant, au sein d'un établissement sanitaire ou d'une organisation de soins. Il peut toutefois également pratiquer à titre indépendant, dans le cadre d'une convention passée avec un médecin autorisé à pratiquer à titre indépendant.
 
-25
+<sup>3</sup> L'infirmier praticien spécialisé assume la responsabilité pénale des actes qu'il effectue en application de l'alinéa 1. Le règlement précise les limites des responsabilités civiles énumérées à l'alinéa 1. Les organisations professionnelles concernées sont consultées sur le règlement.
 
-Art. 40a
+###### Art. 125 Infirmières assistantes
 
-Commission cantonale des maladies transmissibles 26
+<sup>1</sup> L'infirmière assistante, sous la direction du médecin ou de l'infirmière, dispense des soins de base et participe aux soins techniques que nécessitent les patients des établissements sanitaires ou des services de soins à domicile.
 
-1 Il est créé une Commission cantonale de lutte contre les maladies transmissibles (Commission des
+<sup>2</sup> Elle dispense, de sa propre initiative, les soins d'hygiène et de confort dans les établissements pour malades chroniques.
 
-Maladies Transmissibles - CMT). La commission transmet au département ou au médecin cantonal
-son préavis sur tous les aspects liés aux infections transmises à l'homme. Cela englobe notamment
-les questions liées à l'évolution des risques, aux mesures de prévention et de dépistage, aux
-déclarations, aux traitements ainsi qu'aux mesures d'organisation. Elle peut également se prononcer
-sur les enquêtes et études à effectuer.
+<sup>3</sup> L'infirmière assistante pratique exclusivement à titre dépendant.
 
-Art. 40b
+###### Art. 125a Masseurs médicaux[^217]
 
-Composition 26
+<sup>1</sup> Le masseur médical est spécialisé dans le domaine des traitements de médecine physique propres à exercer la mobilisation tissulaire manuelle et instrumentale à l'aide d'appareils, et par là-même, à participer au processus thérapeutique scientifiquement fondé qui influence de manière locale, réflexe ou générale, les différents tissus, organes et systèmes du corps humain.
 
-1 La Commission des Maladies Transmissibles comprend aux maximum douze membres. Elle est
+<sup>2</sup> Le masseur médical exerce à titre dépendant ou indépendant sur prescription d'un médecin. Il est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-présidée par le médecin cantonal ou le médecin cantonal adjoint responsable des maladies
-transmissibles. Les autres membres sont désignés par le Conseil d'Etat pour la durée d'une législature.
-Leur mandat est renouvelable.
-2 Les membres doivent être des experts du domaine.
+<sup>3</sup> Le masseur médical titulaire d'une autorisation délivrée sur la base d'un certificat de capacité reconnu par le département reste au bénéfice de cette autorisation.
 
-Art. 40c
+<sup>4</sup> Le massage sportif, de bien-être, de confort ou à but esthétique pratiqué sur une personne présumée en bonne santé ne relève pas de la présente loi.
 
-Organisation 26
+###### Art. 126 Podologues[^218]
 
-1 La Commission des Maladies Transmissibles peut fonctionner par délégation. Le président décide de
+<sup>1</sup> Le podologue assure, dans son champ de compétences, les soins préventifs, thérapeutiques et palliatifs des pieds, de sa propre initiative ou sur délégation médicale.
 
-la composition en fonction des circonstances.
+<sup>2</sup> Il est en outre habilité à confectionner des appareillages et des semelles orthopédiques.
 
-2 Elle peut faire appel à des spécialistes externes.
-3 Pour le surplus, la CMT s'organise elle-même.
+<sup>3</sup> Lorsqu'il soupçonne une affection médicale grave atteignant le pied, il adresse le patient à un médecin.
 
-Art. 41
+<sup>4</sup> Le podologue est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-…8
+<sup>5</sup> Le podologue pratique à titre dépendant ou indépendant.
 
-Art. 42
+###### Art. 127 Physiothérapeutes[^219]
 
-Vaccinations 26
+<sup>1</sup> Le physiothérapeute administre, sur prescription du médecin, du médecin-dentiste ou du chiropraticien des thérapies manuelles et des traitements mettant en oeuvre des agents physiques tels que mouvements, chaleur, électricité notamment. Il détermine de lui-même le traitement qu'il juge le mieux adapté au patient lorsque le médecin, le médecin-dentiste ou le chiropraticien ne l'a pas précisé.
 
-1 En tout temps, notamment en cas de menace de maladie transmissible, le Conseil d'Etat, par le
+<sup>2</sup> Lorsque le physiothérapeute dispense des soins à but préventif à des personnes présumées en bonne santé, la prescription médicale n'est pas requise.
 
-médecin cantonal, peut ordonner la vaccination ou la revaccination d'office de la population ou des
-groupes particulièrement exposés ou vulnérables.
-2 L'Etat supporte les frais des vaccinations ordonnées d'office. Le Conseil d'Etat peut également
+<sup>3</sup> Le physiothérapeute exerce à titre dépendant ou indépendant.
 
-décider de participer aux frais d'autres vaccinations.
+<sup>4</sup> Le physiothérapeute est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-Art. 43
+###### Art. 128 …[^220]
 
-Responsabilité 8
+###### Art. 129 Ambulanciers[^221]
 
-1 L'Etat répond des conséquences dommageables de vaccinations ordonnées d'office.
+<sup>1</sup> L'activité de l'ambulancier consiste à :
 
-Art. 44
+- a. assurer de façon autonome, dans son champ de compétences ou, pour les actes médico-délégués, sous l'autorité d'un médecin habilité, la prise en charge préhospitalière et le transport des patients nécessitant des soins ;
+- b. évaluer ou apprécier, dans les limites de ses compétences, l'état physique et psychique des personnes prises en charge ;
+- c. prendre, dans son champ de compétences, les mesures propres à maintenir ou rétablir les fonctions vitales ;
+- d. utiliser les médicaments nécessaires à l'exercice de sa profession selon les algorithmes fixés par le département ou sur délégation d'un médecin.
 
-Frais des interventions 24
+<sup>2</sup> L'ambulancier exerce sous sa propre responsabilité pour tout ce qui a trait aux techniques de sauvetage et aux soins préhospitaliers qui relèvent de sa compétence.
 
-1 Outre les dépenses mises à la charge des cantons par la législation fédérale, l'Etat peut participer à
+<sup>3</sup> L'ambulancier est détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-des dépenses facultatives dans le domaine de la prévention. Le département fixe, de cas en cas,
-l'étendue et les conditions de cette participation.
+<sup>4</sup> L'ambulancier pratique à titre dépendant ou indépendant.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-24 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-26
-8
+<sup>5</sup> L'ambulancier n'est pas astreint à la tenue d'un dossier du patient. Il établit toutefois un rapport d'intervention. L'article 87 alinéa 5 de la présente loi s'applique par analogie.
 
-26
+<sup>6</sup> Le Conseil d'Etat[^222] règle les modalités d'interventions et de transports.
 
-2 Le département peut mettre à la charge des personnes intéressées les frais des mesures de
+###### Art. 129a Techniciens ambulanciers[^223]
 
-prévention, de protection et de traitement prises en application de l'article 40, alinéa 2.
+<sup>1</sup> L'activité du technicien ambulancier consiste à :
 
-Art. 45
+- a. collaborer avec l'ambulancier, dans son champ de compétences, à la prise en charge des patients en situation urgente ou non urgente ;
+- b. assurer de façon autonome avec un équipier chauffeur la prise en charge des patients pour des transferts interhospitaliers stables.
 
-Santé scolaire 11, 26
+<sup>2</sup> Le technicien ambulancier pratique à titre dépendant.
 
-1 Les mesures de santé scolaire sont notamment la promotion de la santé, la prévention, la surveillance
+<sup>3</sup> Le technicien ambulancier est titulaire d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
 
-de l'état de santé des élèves fréquentant les établissements scolaires, l'éducation sexuelle, l'éducation
-pour la santé dentaire ainsi que l'appui utile à l'intégration des élèves en situation de handicap ou de
-maladie chronique.
+<sup>4</sup> Le Conseil d'Etat règle les modalités d'intervention et de transport des patients.
 
-Art. 46
+###### Art. 130 …[^224]
 
-Application
+###### Art. 130a …[^225]
 
-1 Les mesures de santé scolaire sont mises en oeuvre par les médecins, médecins-dentistes et
+###### Art. 130b …[^226]
 
-infirmières scolaires, ainsi que par le corps enseignant, le cas échéant avec le concours d'autres
-personnes exerçant une profession de la santé.
+###### Art. 130c Diététiciens[^227]
 
-Art. 47
+<sup>1</sup> L'activité du diététicien consiste à:
 
-Désignation 11
+- a. organiser, surveiller et expliquer la préparation des régimes alimentaires dans les établissements sanitaires;
+- b. prodiguer, sur prescription médicale, des conseils nutritionnels à des patients non hébergés dans un établissement sanitaire;
+- c. fournir, de sa propre initiative, des conseils nutritionnels à des personnes présumées en bonne santé.
 
-1 Les médecins et médecins-dentistes scolaires sont désignés par les municipalités après consultation
+<sup>2</sup> Le diététicien pratique à titre dépendant ou indépendant.
 
-du département. Ils peuvent être appelés à suivre des cours de perfectionnement.
+###### Art. 131 Techniciens en radiologie médicale[^228]
 
-2 Les infirmières scolaires sont engagées par le département ou par un organisme central auquel ce
+<sup>1</sup> L'activité que le technicien en radiologie déploie sous le contrôle du médecin consiste à:
 
-dernier en a confié la charge. Leur salaire est à la charge de l'Etat.
+- a. collaborer aux examens de radiodiagnostic et de techniques similaires;
+- b. dispenser des traitements de radiothérapie.
 
-Art. 48
+<sup>2</sup> Pour les examens radiologiques courants, il manipule de manière autonome les installations techniques de radiologie.
 
-Surveillance et éducation 26
+<sup>3</sup> Il assiste en outre le médecin pour les examens et les traitements de médecine nucléaire.
 
-1 Les médecins, médecins-dentistes et infirmières scolaires surveillent l'état de santé des élèves. Le
+<sup>4</sup> Le technicien en radiologie est habilité à prendre des clichés pour le radiodiagnostic sous le contrôle du chiropraticien dans les limites des compétences de ce dernier.
 
-cas échéant, ils informent les parents des élèves des maladies ou anomalies constatées et leur
-conseillent de consulter le médecin de leur choix. En outre, ils se tiennent à la disposition des autorités
-civiles et scolaires pour toute question ressortissant à la santé des élèves. Ces activités sont
-organisées en collaboration avec le corps enseignant.
-2 Les activités d'éducation pour la santé en milieu scolaire incombent en priorité au corps enseignant,
+<sup>5</sup> Le technicien en radiologie pratique exclusivement à titre dépendant.
 
-qui fait appel quand cela est nécessaire aux conseils et à la collaboration du médecin, du médecindentiste et de l'infirmière scolaires ainsi que sous certaines conditions à des organismes spécialisés.
-3 Ces activités s'exercent dans le cadre de l'horaire scolaire, sur la base d'un règlement établi par le
+###### Art. 132 Techniciens en salle d'opération[^229]
 
-Conseil d'Etat.
+<sup>1</sup> L'activité que le technicien en salle d'opération déploie sous le contrôle du médecin ou de l'infirmière consiste à:
 
-Art. 49
+- a. effectuer les travaux de préparation et d'asepsie des locaux, des instruments et du matériel;
+- b. effectuer le travail d'instrumentation durant l'opération.
 
-Service dentaire scolaire 26
+<sup>2</sup> Le technicien en salle d'opération pratique exclusivement à titre dépendant.
 
-1 Les communes ou groupements de communes organisent un service dentaire scolaire. Le
+###### Art. 133 Technicienne en analyses biomédicales diplômée[^230]
 
-département exerce le contrôle technique.
+<sup>1</sup> La technicienne en analyses biomédicales diplômée est titulaire du diplôme fédéral de la profession ou d'un titre jugé équivalent par l'autorité fédérale compétente.
 
-2 Les activités de médecine dentaire scolaire comprennent des mesures de surveillance, de dépistage
+<sup>2</sup> La technicienne en analyses biomédicales diplômée pratique des analyses et des examens de laboratoire sur du matériel humain en vue de fournir les données nécessaires au médecin pour l'établissement du diagnostic et la surveillance du traitement.
 
-et d'éducation pour la santé dans le domaine bucco-dentaire.
+<sup>3</sup> La technicienne en analyses biomédicales pratique exclusivement à titre dépendant.
 
-11
-26
+###### Art. 134 Opticiens[^231] – a) Rôle et compétences
 
-Modifié par la loi du 14.12.1999 entrée en vigueur le 01.01.2001
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>1</sup> Il existe deux catégories d'opticiens :
 
-27
+- a. l'opticien titulaire du diplôme fédéral de formation supérieure (opticien diplômé) ou l'optométriste, seuls autorisés à pratiquer les travaux à risques tels que les examens de la vue et l'adaptation des lentilles de contact ;
+- b. l'opticien titulaire du certificat fédéral de capacité (opticien) et dont l'activité consiste dans la fabrication des lunettes.
 
-Art. 50
+<sup>2</sup> Les deux catégories d'opticiens peuvent pratiquer à titre dépendant ou indépendant. Ils sont détenteurs d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal. L'étendue de l'activité autorisée dépend du type de titre.
 
-Frais, locaux et équipements
+<sup>3</sup> …
 
-1 Les communes ou groupements de communes supportent les frais découlant des activités de santé
+<sup>3bis</sup> La prescription de lunettes et lentilles de contact à des enfants de moins de 16 ans est du ressort exclusif de l'ophtalmologue.
 
-scolaire dans les établissements dépendant d'eux. Ils sont tenus de fournir les locaux et l'équipement
-nécessaires.
-2 Les frais occasionnés par les services de santé scolaire dans les établissements cantonaux sont
+<sup>4</sup> Seuls l'opticien, l'opticien diplômé et l'optométriste sont habilités à préparer les verres et les lentilles de contact destinés à une correction optique prédéterminée par un opticien diplômé, un optométriste ou un ophtalmologue.
 
-supportés par l'Etat.
+###### Art. 135 b) Commerces d'optique[^232]
 
-Art. 51
+<sup>1</sup> Le commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé ou d'un opticien. Le responsable doit être présent durant 80 % des heures d'ouverture. Il ne peut diriger qu'un seul commerce.
 
-Alcoolisme, tabagisme, toxicodépendances et autres addictions 26
+<sup>2</sup> Il existe deux catégories de magasins :
 
-1 L'Etat organise la lutte contre l'alcoolisme, le tabagisme, les toxicodépendances et autres addictions.
-2 Le département encourage la prévention primaire, en particulier par l'éducation pour la santé, les
+- a. les magasins de type A (avec équipement pour l'exécution des examens de la vue ou l'adaptation des lentilles de contact) doivent être placés sous la responsabilité d'un opticien diplômé;
+- b. les magasins de type B (sans équipement pour l'exécution des examens de la vue et l'adaptation des lentilles de contact) peuvent être placés sous la responsabilité d'un opticien.
 
-activités de santé et les autres prestations médico-sociales à l'intention des jeunes.
+<sup>3</sup> Le Conseil d'Etat peut réserver certaines activités particulières, notamment l'adaptation des verres de contact, aux opticiens diplômés ayant acquis une formation spécialisée dans ce domaine.
 
-3 Il soutient les efforts de prévention secondaire, de réduction des risques, de traitement et de
+###### Art. 136 c) Obligations professionnelles[^233]
 
-réadaptation des alcooliques et autres toxicomanes, par l'intermédiaire des services publics ou privés.
+<sup>1</sup> L'opticien diplômé est tenu d'adresser son client à un médecin lorsque l'examen de la vue permet de déceler un élément pathologique ou en fait craindre l'existence.
 
-Art. 52
+<sup>2</sup> …
 
-Publicité
+###### Art. 137 d) Conditions d'exploitation
 
-1 Le Conseil d'Etat peut interdire la publicité pour les boissons alcooliques, les produits du tabac et les
+<sup>1</sup> L'installation et l'exploitation d'un commerce d'optique sont subordonnées à l'autorisation du département.
 
-autres substances potentiellement nuisibles à la santé sur la propriété privée de l'Etat. Il en est de
-même de la distribution d'échantillons.
-2 Les règlements communaux peuvent prévoir les mêmes mesures pour la propriété privée des
+<sup>2</sup> L'autorisation d'exploiter est délivrée à l'opticien responsable. Elle est personnelle et intransmissible.
 
-communes.
+<sup>3</sup> Lorsque l'opticien responsable n'est pas propriétaire, il doit bénéficier vis-à-vis du propriétaire de toute l'indépendance nécessaire pour assumer la direction et la responsabilité du commerce.
 
-Art. 53
+<sup>4</sup> L'article 197 est réservé.
 
-Autres mesures 26
+###### Art. 138 e) Remplacement[^234]
 
-1 L'Etat encourage les mesures visant à limiter la consommation ou l'usage d'alcool, de tabac ou de
+<sup>1</sup> Un opticien peut remplacer un opticien diplômé à la tête d'un commerce d'optique de type A.
 
-produits potentiellement nuisibles pour la santé, en particulier auprès des enfants et des jeunes. Le
-Conseil d'Etat peut en interdire l'usage ou la consommation dans certains locaux .
-2 Les communes peuvent appliquer les mêmes mesures.
+<sup>2</sup> Dans ce cas le remplaçant n'est pas habilité à effectuer les examens de la vue et l'adaptation des lentilles de contact.
 
-Art. 54
+<sup>3</sup> Le remplacement ne durera pas plus de quatre semaines. Une éventuelle prolongation pourra être accordée par le département sur la base d'une demande motivée.
 
-Lutte contre l'abus des médicaments
+###### Art. 138a Orthoptiste[^235]
 
-1 Les personnes exerçant les professions soumises à la présente loi doivent, dans leur pratique
+<sup>1</sup> L'orthoptiste définit et applique les mesures thérapeutiques destinées à corriger les déviations strabiques, les troubles oculomoteurs et les troubles sensoriels visuels.
 
-professionnelle, lutter contre toute consommation abusive ou inadéquate de médicaments ou de
-substances nocives.
-2 Dans les cas d'abus graves, elles peuvent avertir le médecin cantonal.
+<sup>2</sup> Il pratique à titre dépendant sous la direction du médecin ophtalmologue.
 
-Art. 55
+###### Art. 139 …[^236]
 
-Protection de la santé et sécurité au travail 26
+###### Art. 140 Droguistes[^237] – a) Définition et compétences
 
-1 L'Etat encourage les mesures d'hygiène, de médecine et de sécurité au travail dans tous les secteurs
+<sup>1</sup> Il existe deux catégories de droguistes :
 
-d'activité professionnelle. Il intervient soit directement soit en donnant des mandats à des institutions
-publiques ou privées.
+- a. les titulaires du certificat fédéral de capacité, qui pratiquent exclusivement sous la supervision d'un droguiste titulaire du diplôme fédéral;
+- b. les titulaires du diplôme fédéral qui peuvent être autorisés à pratiquer à titre dépendant ou indépendant.
 
-26
+<sup>2</sup> Le département se prononce sur l'équivalence d'autres titres.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>3</sup> En dehors de son activité concernant les produits techniques ou relevant notamment de la législation sur les produits chimiques, le droguiste est autorisé à vendre des médicaments conformément aux dispositions de la législation fédérale sur les produits thérapeutiques.
 
-28
+###### Art. 141[^238]
 
-2 L'application de la législation fédérale sur le travail [R] est réservée.
+<sup>1</sup> Seul le droguiste titulaire du diplôme fédéral peut être autorisé à diriger une droguerie.
 
-[R] Voir loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS
+###### Art. 142[^239] – b) Conditions d'exploitation
 
-822.11) et loi du 05.07.2005 sur l'emploi (BLV 822.11)
+<sup>1</sup> La droguerie est exploitée sous la direction d'un droguiste diplômé, dit droguiste responsable, qui exerce personnellement et effectivement une surveillance sur l'activité qui y est déployée.
 
-Art. 55a
+<sup>2</sup> L'installation et l'exploitation des drogueries sont subordonnées à l'autorisation du département.
 
-26
+<sup>3</sup> Le droguiste diplômé ne peut diriger qu'une seule droguerie. Avec l'accord du département, il peut toutefois remplacer provisoirement un autre droguiste.
 
-1 En tant qu'employeur, l'Etat agit de manière exemplaire en matière de protection de la santé et de
+<sup>4</sup> L'autorisation d'exploiter est délivrée au droguiste responsable. Elle est personnelle et intransmissible.
 
-sécurité au travail, en particulier par l'application de la loi sur le travail [S] et la loi sur l'assuranceaccidents[T]. Dans ce but, il se dote des ressources humaines et structurelles adaptées aux besoins de
-l'administration cantonale en la matière.
-2 Un règlement précise les modalités.
+<sup>5</sup> Lorsque le droguiste responsable n'est pas propriétaire de la droguerie, il doit bénéficier vis-à-vis du propriétaire de l'indépendance nécessaire pour assumer la direction et la responsabilité de la droguerie.
 
-[S] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[T] Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+<sup>6</sup> …
 
-Art. 55b
+###### Art. 143 …[^240]
 
-26
+# Chapitre VIIbis Organisations de soins
 
-1 En tant qu'adjudicateur, l'Etat veille à ce que les entreprises choisies respectent et fassent respecter
+## Section I Dispositions générales
 
-les règles relatives à la protection de la santé et à la sécurité au travail découlant des dispositions
-légales.
+###### Art. 143a Définition[^241]
 
-Chapitre V
-Art. 56
+<sup>1</sup> Les organisations de soins sont des organisations qui emploient des personnes exerçant des professions soignantes au sens de l'article 74 et qui dispensent des soins à des patients non hébergés dans un établissement sanitaire.
 
-Placement à des fins d'assistance 30
+###### Art. 143b Autorisation d'exploiter[^242]
 
-Généralités 30
+<sup>1</sup> L'exploitation d'une organisation de soins, quelle que soit son importance, est soumise à l'autorisation préalable du département.
 
-1 Le placement à des fins d'assistance est réglé par le Code civil [G] et la loi vaudoise d'application de la
+<sup>2</sup> Le contrôle et la surveillance des organisations de soins sont régis par la présente loi et ses règlements d'application, la législation sur la planification et le financement des établissements sanitaires d'intérêt public[^51], ainsi que les dispositions légales liées à la part du coût des soins financée par l'Etat.
 
-protection de l'adulte et de l'enfant (LVPAE) [I] . Il est complété par les articles 57ss de la présente loi.
-[G] Code civil suisse du 10 décembre 1907, RS 210
-[I] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
+###### Art. 143c Conditions d'exploitation[^243]
 
-211.255)
+<sup>1</sup> Les organisations de soins respectent les conditions d'exploitation posées par la présente loi.
 
-Art. 56a
+<sup>2</sup> Le Conseil d'Etat peut fixer des conditions d'exploitation supplémentaires.
 
-… 13, 30
+<sup>3</sup> La publicité des organisations de soins est régie par les articles 82 et 150 de la présente loi par analogie.
 
-Art. 56b
+###### Art. 143d Sanctions[^244]
 
-… 13, 26, 30
+<sup>1</sup> Lorsque les conditions fixées ne sont pas observées, le département peut, en tout temps, restreindre le champ d'activité de l'organisation de soins ou en ordonner la fermeture temporaire ou définitive.
 
-Art. 56c
+###### Art. 143e Dossier du patient[^245]
 
-… 15, 30, 32
+<sup>1</sup> Les organisations de soins doivent tenir un dossier pour chaque patient. L'article 87 est applicable par analogie.
 
-Art. 57
+## Section II Organisations de soins à domicile
 
-Compétences des médecins 27, 30
+###### Art. 143f Définition[^246]
 
-1 Les médecins désignés par le département sont habilités à ordonner un placement pour une durée
+<sup>1</sup> L'organisation de soins à domicile fournit ambulatoirement ou au domicile du patient les soins et les prestations destinées à:
 
-maximale de six semaines.
+- a. permettre aux personnes qui le souhaitent de rester dans leur environnement familier et social;
+- b. éviter, différer ou raccourcir le séjour dans un établissement sanitaire.
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26
-30
+<sup>2</sup> Ces soins et ces prestations comprennent notamment les soins de base, les soins infirmiers, la physiothérapie, l'ergothérapie, ainsi que des activités de conseil et de prévention.
 
-29
+<sup>3</sup> Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens de la législation fédérale sur l'assurance-maladie[^138] si elle dispose d'un mandat du département et si les conditions cumulatives suivantes sont remplies :
 
-2 Ces médecins sont également compétents pour confirmer le placement d'une personne entrée de son
+- a. les problèmes de santé aigus du patient sont connus et stabilisés. Des prestations diagnostiques et thérapeutiques dans un hôpital de soins aigus ne sont plus nécessaires ;
+- b. le patient a besoin provisoirement d'un encadrement professionnel qualifié, en particulier par du personnel soignant ;
+- c. un séjour dans un centre de traitement et de réadaptation ou dans une unité de gériatrie d'un hôpital n'est pas indiqué ;
+- d. l'objectif de la prise en charge est que le patient puisse de nouveau exploiter dans son environnement habituel les aptitudes disponibles avant le séjour hospitalier ;
+- e. un plan de soins avec les mesures en vue d'atteindre les objectifs conformes à la lettre d. est établi.
 
-plein gré au sens de l'article 427, alinéa 2 CC [G] .
+###### Art. 143g Conditions d'exploitation[^247]
 
-3 Les compétences et les obligations de ces médecins sont définies dans un cahier des charges établi
+<sup>1</sup> L'organisation de soins à domicile doit disposer:
 
-par le département. Ce dernier tient également une liste de ces médecins.
+- a. d'un directeur répondant aux exigences des articles 147 à 149;
+- b. d'un médecin-conseil;
+- c. du personnel spécialisé ayant reçu la formation nécessaire à l'accomplissement de sa mission;
+- d. des équipements et des locaux nécessaires à la fourniture des soins mentionnés à l'article 143f;
+- e. d'une structure permettant de répondre aux demandes de soins;
+- f. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires;
+- g. d'un système d'évaluation et d'amélioration de la qualité agréé par le département;
 
-4 Les dispositions de la procédure civile[U] en matière de récusation s'appliquent.
+  ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose.
 
-[G] Code civil suisse du 10 décembre 1907, RS 210
-[U] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+<sup>2</sup> Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du versement par l'Etat de subventions destinées à couvrir la part résiduelle du coût des soins en application de la législation fédérale, une organisation de soins à domicile doit respecter par analogie les conditions posées par l'article 4, alinéa 1, lettres a, b, e et h, ainsi que par les articles 32a et suivants de la loi sur la planification et le financement des établissements sanitaires[^51] . Elle doit en outre bénéficier d'un mandat accordé par le département, sur la base des conditions suivantes :
 
-Art. 58
+- a. capacité de répondre à la couverture des besoins, notamment du point de vue des soins, du champ géographique d'intervention et du type de patientèle ;
+- b. présence d'un dispositif d'admission, d'évaluation et de suivi des cas ;
+- c. mise en place d'une permanence en fonction des besoins ;
+- d. élaboration de modalités de collaboration avec les Centres médico-sociaux rattachés à l'Association vaudoise d'aide et de soins à domicile ainsi qu'avec les réseaux de soins ;
+- e. engagement à fournir des informations permettant à l'Etat de vérifier le respect de la législation, notamment concernant l'affectation conforme des ressources allouées et l'édiction de règles comptables et financières ;
+- f. engagement à autoriser l'Etat à s'assurer de la qualité de la prise en charge des personnes ;
+- g. capacité à fournir des "soins aigus et de transition" au sens de l'article143f.
 
-Mesures ambulatoires 13, 30
+## Section III Organisations d'ergothérapie
 
-1 Sous réserve des compétences de l'autorité de protection de l'adulte, seul un médecin autorisé selon
+###### Art. 143h Conditions d'exploitation[^248]
 
-l'article 57 peut prescrire un traitement ambulatoire lorsqu'une cause de placement à des fins
-d'assistance existe mais qu'il estime que les soins requis par la personne peuvent être pratiqués sous
-forme ambulatoire.
-2 La LVPAE [I] précise la procédure applicable.
+<sup>1</sup> L'organisation d'ergothérapie doit être dirigée par un ergothérapeute au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
-[I] Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV
+<sup>2</sup> Elle doit disposer:
 
-211.255)
+- a. du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à l'article 123;
+- b. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires;
+- c. d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
 
-Modifié par la loi du 21.09.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-27 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-15
-32
+## Section IV Organisations de physiothérapie[^249]
 
-30
+###### Art. 143i Conditions d'exploitation[^250]
 
-Art. 59
+<sup>1</sup> L'organisation de physiothérapie est dirigée par un physiothérapeute au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
-… 30
+<sup>2</sup> Elle dispose:
 
-Art. 60
+- a. du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à l'article 127 ;
+- b. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires ;
+- c. d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
 
-… 30
+## Section V Organisations de diététique[^251]
 
-Art. 61
+###### Art. 143j Conditions d'exploitation[^252]
 
-… 30
+<sup>1</sup> L'organisation de diététique est dirigée par un diététicien au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
-Art. 62
+<sup>2</sup> Elle dispose:
 
-… 30
+- a. du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à l'article 130c ;
+- b. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires ;
+- c. d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
 
-Art. 63
+# Chapitre VIII Etablissements sanitaires
 
-… 30
+###### Art. 144 Définition[^253]
 
-Art. 64
+<sup>1</sup> Sont considérées comme établissements sanitaires les installations servant à l'hébergement des personnes en vue de la conservation, de l'amélioration ou du rétablissement de leur santé, ainsi que les institutions dans lesquelles des soins sont dispensés à des personnes non hospitalisées, dans la mesure où le caractère thérapeutique des prestations fournies l'emporte sur tout autre aspect.
 
-… 30
+<sup>2</sup> …
 
-Art. 65
+<sup>3</sup> Le Conseil d'Etat désigne les différents types d'établissements qui relèvent de cette définition.
 
-13
+## Section I Etablissements sanitaires de droit privé
 
-Art. 66
+###### Art. 145 Autorisation de construire et de transformer
 
-… 30
+<sup>1</sup> La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les conditions[^254]. Demeure réservée la législation sur les constructions et l'aménagement du territoire .
 
-Art. 67
+###### Art. 146 Autorisation d'exploiter[^255]
 
-… 30
+<sup>1</sup> L'exploitation d'un établissement sanitaire est soumise à l'autorisation préalable du département.
 
-Art. 68
+<sup>2</sup> Cette autorisation délivrée au requérant n'est pas transmissible.
 
-… 30
+<sup>3</sup> Lorsque le requérant n'entend pas diriger lui-même l'établissement, il désigne un responsable de l'exploitation. Il en va de même lorsque le requérant est une personne morale.
 
-Art. 69
+###### Art. 147 Conditions[^256]
 
-… 30
+<sup>1</sup> Pour obtenir une autorisation d'exploiter, le requérant doit démontrer que :
 
-Art. 70
+- a. l'établissement est dirigé par un responsable d'exploitation répondant aux conditions énumérées à l'article 148 de la présente loi;
+- b. l'établissement dispose d'un responsable médical (art. 149a) voire d'un responsable infirmier (art. 149b), ainsi que du personnel qualifié en nombre suffisant;
+- bbis. dans la mesure où il est autorisé à exploiter des services d'urgence ou de soins intensifs, l'établissement dispose d'un service de garde médicale adapté aux soins qu'il dispense et conforme aux exigences prévues par le règlement, en particulier d'un service apte à assurer une garde médicale 24 heures sur 24 et 7 jours sur 7 sous le responsabilité d'un médecin-chef;
+- c. son organisation est adéquate et respecte les droits des patients au sens de la présente loi;
+- d. la localisation de l'établissement, ses accès sont adéquats et son environnement ne présente pas d'inconvénient au sens de la présente loi;
+- e. l'établissement dispose des locaux et de l'équipement nécessaire répondant aux exigences d'hygiène et de sécurité des patients;
+- f. l'établissement répond aux exigences de prévention et de lutte contre l'incendie et les éléments naturels;
+- g. une assurance responsabilité civile couvre ses activités.
+- h. l'établissement contribue, dans la mesure de ses capacités, à la relève dans les professions de la santé. Il s'assure en outre que ses employés satisfont à l'exigence de formation continue prévue par la législation sanitaire. Le département fixe les modalités.
 
-… 30
+<sup>2</sup> Le requérant qui répond aux conditions susmentionnées reçoit une autorisation d'exploiter un établissement sanitaire de la part du département.
 
-Chapitre VI
-Art. 70a
+<sup>3</sup> Le Conseil d'Etat[^254] règle les conditions d'octroi et d'exercice de l'autorisation.
 
-Mesures diverses
+###### Art. 148 Responsable de l'exploitation[^257]
 
-Publicité pour les traitements 26
+<sup>1</sup> Le responsable de l'exploitation doit :
 
-1 Il est interdit à quiconque de faire sans autorisation du département de la publicité pour des
+- a. justifier de connaissances professionnelles suffisantes, fixées par le département ;
+- b. avoir l'exercice des droits civils ;
+- c. ne pas avoir été condamné pour un crime ou un délit incompatible avec la profession ;
+- d. bénéficier d'un état de santé physique ou psychique qui lui permet d'assumer les charges liées à la direction de l'établissement ;
+- e. n'être débiteur d'aucun acte de défaut de biens, provisoire ou définitif ;
+- f. suivre la formation continue fixée par le département.
 
-traitements.
+<sup>2</sup> Le département prend l'avis des associations concernées pour fixer les exigences mentionnées sous lettres a) et f).
 
-2 Les articles 82 et 150 sont réservés.
+<sup>3</sup> …
 
-Art. 70b
+<sup>4</sup> Le responsable d'exploitation qui répond aux conditions précitées reçoit une autorisation de diriger un établissement sanitaire.
 
-Traitement des données 33, 36
+<sup>5</sup> Le Conseil d'Etat[^254] règle les conditions d'octroi et d'exercice de l'autorisation.
 
-1 Les autorités cantonales compétentes d'une part, et, d'autre part, les personnes et entités de droit
+<sup>6</sup> L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour manquements à ses devoirs professionnels.
 
-public ou privé mentionnées ci-après sont habilitées à traiter et à communiquer des données
-personnelles, y compris des données sensibles, dans la mesure nécessaire à l'accomplissement de
-leurs tâches légales:
-1.
+###### Art. 149[^258]
 
-les professionnels de la santé, ainsi que les établissements, institutions et organisations régis par la
-présente loi;
+<sup>1</sup> Le responsable de l'exploitation dirige, personnellement et en fait, l'établissement sanitaire. Il met en place des conditions cadres permettant d'assurer la qualité et la sécurité des soins. Il veille au respect des exigences légales.
 
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-36 Modifié par la loi du 25.04.2023 entrée en vigueur le 01.08.2023
-30
-13
+<sup>2</sup> En collaboration avec le médecin responsable, il est tenu d'annoncer au médecin cantonal tout décès ou événement grave intervenu dans le cadre de l'établissement et susceptible d'engager sa responsabilité ou celle d'une personne exerçant ou ayant exercé une profession de la présente loi.
 
-31
+<sup>3</sup> Le Conseil d'Etat[^254] précise les conditions d'application de cette disposition.
 
-2.
+###### Art. 149a Responsabilité médicale[^259]
 
-les personnes et entités chargées par le département compétent de développer des projets et
-d'effectuer des recherches ou d'établir des statistiques dans le domaine de la santé publique;
+<sup>1</sup> La responsabilité médicale de l'établissement sanitaire est assumée par un médecin autorisé à pratiquer dans le canton de Vaud et choisi parmi les médecins ayant une activité régulière dans l'établissement.
 
-3.
+<sup>2</sup> Le médecin a pour tâche d'organiser le service médical, de veiller à ce que l'activité médicale soit conforme à la législation en la matière, de veiller à ce que les patients aient accès aux soins que nécessitent leurs besoins, de veiller à l'administration correcte des thérapies et des médicaments prescrits, de veiller à l'hygiène hospitalière. Dans ces domaines, il collabore directement avec la direction administrative de l'établissement et avec l'infirmier responsable des soins.
 
-les entités chargées par le département notamment de la gestion des factures des prestataires de
-soins.
+<sup>3</sup> Sa désignation est soumise à l'approbation du département.
 
-Art. 70c
+<sup>4</sup> Son remplacement doit être assuré.
 
-Utilisation systématique du numéro AVS 36
+<sup>5</sup> Le renvoi du médecin responsable de l'établissement fait l'objet d'un rapport circonstancié au département.
 
-1 Les personnes et entités désignées à l'article 70b peuvent, dans la mesure nécessaire à l'exercice de
+<sup>6</sup> La responsabilité médicale d'un établissement peut être confiée à une personne pratiquant une autre profession relevant du présent chapitre lorsque les soins qui y sont donnés relèvent de sa compétence et qu'elle a une activité régulière dans l'établissement.
 
-leurs tâches légales, utiliser systématiquement le numéro AVS au sens de l'article 50c de la loi fédérale
-du 20 décembre 1946 sur l'assurance vieillesse et survivants.
+<sup>7</sup> Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
 
-Art. 70d
+###### Art. 149b Responsabilité infirmière[^260]
 
-Accès au Registre cantonal des personnes 36
+<sup>1</sup> Les soins infirmiers délivrés dans les établissements sanitaires sont placés sous la responsabilité d'une infirmière responsable qui organise le service infirmier et veille à ce que l'activité infirmière soit conforme à la législation et aux bonnes pratiques. Elle garantit la qualité, la coordination et le développement des soins dispensés dans l'établissement.
 
-1 Les entités mentionnées à l'article 70b, alinéa 1, chiffre 3, ont accès au Registre cantonal des
+<sup>2</sup> Les hôpitaux et les cliniques comportant plusieurs départements ou sites disposent, en plus, d'une personne assumant la direction des soins. Celle-ci veille notamment au développement d'une philosophie et d'une pratique commune des soins entre les sites.
 
-personnes (RCPers) s'agissant des données au sens de l'article 6 alinéa 1 de la loi d'application de la loi
-fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels
-de personnes.
+<sup>3</sup> Ces responsables collaborent avec les directions médicale et administrative, ainsi qu'avec le responsable de la surveillance pharmaceutique de l'établissement.
 
-Art. 70e
+<sup>4</sup> Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
 
-Modalités d'accès au RCPers 36
+###### Art. 150 Publicité[^261]
 
-1 L'accès aux données du RCPers se fait par procédure d'appel.
-2 Seuls les personnes ou les collaborateurs dont l'exécution des tâches légales l'exigent ont accès au
+<sup>1</sup> Le Conseil d'Etat[^254] réglemente la publicité directe ou indirecte des établissements sanitaires dans le sens prévu à l'article 82, alinéas 1 et 2.
 
-RCPers.
+###### Art. 151 Surveillance et inspection[^262]
 
-Art. 70f
+<sup>1</sup> Le département est habilité à procéder, avec ou sans préavis, à l'inspection des établissements, notamment pour contrôler la qualité et la sécurité des prestations fournies aux patients et aux résidents.
 
-Sensibilisation 36
+<sup>2</sup> Les inspectrices disposent d'un libre accès aux locaux, aux documents liés à l'organisation de l'établissement et aux renseignements sur la dotation et les qualifications du personnel.
 
-1 Les entités qui ont accès au RCPers sensibilisent les utilisateurs des données aux normes en matière
+<sup>3</sup> Elles peuvent entendre le personnel ainsi que les patients ou résidents. Elles ont accès aux dossiers de ces derniers sous réserve de leur consentement lorsqu'ils ont leur capacité de discernement.
 
-de protection et de sécurité des données, notamment quant à l'interdiction de communiquer des
-données du RCPers à des tiers.
+###### Art. 151a Retrait de l'autorisation[^263]
 
-Art. 71
+<sup>1</sup> L'autorisation d'exploiter ou de diriger peut être retirée, en partie ou en totalité, pour une durée déterminée ou indéterminée, ou encore assortie de conditions, si une ou plusieurs conditions requises pour son octroi ne sont pas ou plus remplies.
 
-Interruption non punissable de la grossesse 26
+<sup>2</sup> Le département décide après avoir pris l'avis du service en charge de la santé publique. L'intéressé doit pouvoir se déterminer.
 
-1 L'interruption de grossesse est régie par les dispositions du Code pénal suisse [J] .
-2 Le département édicte les directives nécessaires à leur application.
-3…
+<sup>3</sup> Les articles 184 et suivants sont réservés.
 
-[J] Code pénal suisse du 21.12.1937, RS 311.0
+###### Art. 151b …[^264]
 
-Art. 72
+###### Art. 151c[^265]
 
-Procréation humaine assistée 26
+<sup>1</sup> Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 151, 151a et 151b.
 
-1 La pratique de la procréation médicalement assistée, régie par la législation fédérale [V] , est soumise à
+## Section II Etablissements apparentés de droit privé
 
-autorisation du département, sur préavis du médecin cantonal.
+###### Art. 152 Définition[^266]
 
-2 La surveillance relève de la compétence du médecin cantonal, conformément aux dispositions de la
+<sup>1</sup> Sont considérées comme apparentées aux établissements sanitaires les institutions dans lesquelles des prestations à caractère médical sans effet thérapeutique direct ou des prescriptions d'hygiène préventive sont dispensées ou sont effectuées notamment les laboratoires d'analyses médicales humaines et vétérinaires ainsi que les instituts de radiologie.
 
-loi fédérale.
-36
-26
+<sup>2</sup> …
 
-Modifié par la loi du 25.04.2023 entrée en vigueur le 01.08.2023
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+<sup>2bis</sup> Les articles 145 à 151c s'appliquent par analogie aux établissements apparentés de droit privé.
 
-32
+<sup>3</sup> Le Conseil d'Etat établit la liste des établissements apparentés.
 
-3…
+###### Art. 153[^267]
 
-[V] Loi fédérale du 18.12.1998 sur la procréation médicalement assistée (RS 810.11)
+<sup>1</sup> La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont soumis à l'autorisation du département. Le règlement[^268] fixe les conditions qui régissent la création et l'exploitation de l'établissement apparenté.
 
-Art. 72a
+###### Art. 153a[^269]
 
-Transports médicalement nécessaires 33
+<sup>1</sup> Sont considérés comme laboratoires indépendants d'analyses pour la médecine humaine les laboratoires mandatés par d'autres fournisseurs de prestations et qui font d'autres analyses que celles effectuées dans le cadre des soins de base au sens de la législation fédérale sur l'assurance-maladie.
 
-1 Le Conseil d'Etat peut désigner les entreprises admises à effectuer les transports médicalement
+<sup>2</sup> Le directeur du laboratoire indépendant est au bénéfice du titre de spécialiste en analyses de laboratoire médical FAMH (Association suisse des chefs de laboratoire d'analyses médicales) ou d'une formation reconnue par le département, dans les domaines d'activité du laboratoire.
 
-nécessaires au sens de la LAMal[W] .
+<sup>3</sup> Des analyses dans une discipline où le directeur ne possède pas les qualifications nécessaires peuvent être admises si un collaborateur est au bénéfice du titre de spécialiste en analyses de laboratoire médical FAMH ou d'une formation reconnue par le département dans cette discipline.
 
-[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+<sup>4</sup> Le directeur peut diriger plus d'un laboratoire, mais au maximum trois. Dans ce cas, il désigne un remplaçant dans chaque laboratoire.
 
-Art. 73
+###### Art. 154 Sanctions[^270]
 
-Pompes funèbres et opérations mortuaires 2
+<sup>1</sup> Les articles 151, 151a et 151b sont applicables par analogie.
 
-1 L'inhumation, l'incinération et le transport de cadavres humains, ainsi que les interventions pratiquées
+## Section III Etablissements et instituts sanitaires cantonaux et établissements sanitaires autonomes de droit public[^271]
 
-sur eux font l'objet de règlements spéciaux [X] .
+###### Art. 155 Etablissements et instituts sanitaires cantonaux[^272]
 
-[X] Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
+<sup>1</sup> Les établissements et instituts sanitaires cantonaux sont des établissements sanitaires, au sens des articles 144 et 152, ainsi que des instituts scientifiques créés et exploités par l'Etat. Ils sont placés sous l'autorité du département.
 
-Art. 73a
+<sup>2</sup> …
 
-Entreprises de pompes funèbres 2, 26
+###### Art. 155a Etablissements sanitaires autonomes de droit public[^273]
 
-1 L'exploitation d'une entreprise de pompes funèbres est soumise à l'autorisation du département.
-2 Le responsable de l'entreprise doit :
+<sup>1</sup> Les dispositions relatives aux établissements sanitaires de droit privé s'appliquent par analogie aux établissements sanitaires autonomes de droit public. Les lois spéciales qui régissent le statut de ces derniers sont réservées.
 
-a.
+###### Art. 156 Enseignement
 
-avoir l'exercice des droits civils ;
+<sup>1</sup> Certains établissements et instituts sanitaires cantonaux peuvent être chargés d'un enseignement universitaire, après consultation de la Faculté de médecine.
 
-b.
+###### Art. 157 Conventions
 
-ne pas avoir été condamné pour un crime ou un délit incompatible avec l'exercice de cette fonction ;
+<sup>1</sup> Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant sur l'enseignement, la recherche, les soins ou d'autres prestations.
 
-c.
+###### Art. 158 …[^274]
 
-n'être débiteur d'aucun acte de défaut de biens, provisoire ou définitif ;
+###### Art. 159 …[^275]
 
-d.
+# Chapitre IX ...[^276]
 
-être au bénéfice d'une expérience jugée suffisante ;
+###### Art. 160 …[^277]
 
-e.
+###### Art. 161 …[^278]
 
-bénéficier d'un état physique et psychique qui lui permet d'assumer les charges liées à cette activité.
+###### Art. 162 …[^279]
 
-3 Les exigences minimales concernant les locaux, le matériel et les véhicules dont l'entreprise doit
+###### Art. 163 …[^280]
 
-disposer sont fixées par le département.
+###### Art. 164 …[^281]
 
-4 L'autorisation peut être retirée lorsque les conditions de son octroi ne sont pas ou plus remplies. Le
+###### Art. 165 …[^282]
 
-département décide après avoir pris l'avis du service en charge de la santé publique. L'intéressé doit
-pouvoir se déterminer. Le retrait à titre de sanction administrative (art. 191) est réservé.
+# Chapitre X Produits thérapeutiques[^283]
 
-Art. 73b
+###### Art. 166 …[^284]
 
-Règles et usages professionnels 2, 26
+###### Art. 166a Produits thérapeutiques[^285]
 
-1 Le Conseil d'Etat soumet les entreprises de pompes funèbres à des règles et usages professionnels.
-2…
-3…
+<sup>1</sup> La législation fédérale[^286] sur les produits thérapeutiques est applicable.
 
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33
-2
+###### Art. 167 …[^287]
 
-33
+###### Art. 168 …[^288]
 
-Chapitre VII
+###### Art. 169 Autorisation de fabrication[^289]
 
-Professions de la santé
+<sup>1</sup> La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées par la législation fédérale[^286] est soumise à autorisation du département.
 
-Section I
+<sup>2</sup> …
 
-Dispositions générales
+<sup>3</sup> L'alinéa 1 est applicable à la fabrication de médicaments dans les drogueries, dans les limites fixées par la réglementation cantonale.
 
-Art. 74
+<sup>4</sup> Les remplissages et mélanges simples sans mise en forme galénique ne sont pas soumis à autorisation.
 
-Champ d'application 2, 4, 10, 13, 26
+<sup>5</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-1 Le Conseil d'Etat énumère les professions de la santé qui sont soumises au chapitre VII de la présente
+###### Art. 169a Sang et produits sanguins[^290]
 
-loi. Il en fixe les conditions et en réglemente l'exercice [Y] . Il prend préalablement l'avis des associations
-professionnelles concernées.
-2 Il peut soumettre l'exercice de ces professions à l'acquisition d'une expérience pratique.
-3…
+<sup>1</sup> Le stockage de sang et des produits sanguins est soumis à autorisation du département.
 
-[Y] Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
+<sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-Art. 75
+###### Art. 169b Surveillance et inspections[^291]
 
-Autorisation de pratiquer à titre indépendant 13, 26, 31, 33
+<sup>1</sup> Le service en charge de la santé publique est chargé de la surveillance et des inspections.
 
-1 L'exercice d'une profession de la santé à titre indépendant est soumis à autorisation du département
+###### Art. 169c Commerce de moyens et appareils thérapeutiques[^292]
 
-qui fixe la procédure.
+<sup>1</sup> Le commerce de moyens et appareils thérapeutiques et diagnostic peut être soumis à autorisation du département.
 
-2 Le département examine les demandes d'autorisation de pratiquer la profession de médecin à titre
+<sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-indépendant en étroite collaboration avec l'association professionnelle cantonale qui se détermine en
-particulier sur le parcours professionnel du requérant, notamment en lien avec le système de santé
-fédéral et vaudois, ainsi que sur son projet professionnel. Selon le résultat de cet examen, il peut
-assortir l'autorisation de pratiquer de recommandations.
-3 L'autorisation de pratiquer est accordée au requérant à condition qu'il :
+###### Art. 170 …[^293]
 
-a.
+###### Art. 171 Autorisation de mise sur le marché[^294]
 
-soit titulaire d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à
-un accord intercantonal ;
+<sup>1</sup> Les médicaments fabriqués dans une pharmacie ou une droguerie pour leur propre clientèle dans les limites fixées par la législation fédérale et cantonale conformément à l'article 169, alinéa 1 doivent obtenir une autorisation de mise sur le marché du département.
 
-b.
+<sup>2</sup> …
 
-ait l'exercice des droits civils ;
+<sup>3</sup> ...
 
-c.
+<sup>4</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation de mise sur le marché.
 
-n'ait pas été condamné pour un crime ou un délit incompatible avec l'exercice de la profession ;
+###### Art. 172 …[^295]
 
-d.
+###### Art. 173 …[^296]
 
-se trouve dans un état physique et psychique qui lui permet d'exercer sa profession ;
+###### Art. 174 …[^297]
 
-e.
+###### Art. 175 Mise dans le commerce[^298]
 
-conclue une assurance responsabilité civile couvrant son activité.
+<sup>1</sup> …
 
-3bis L'autorisation peut être soumise à des conditions, notamment en matière de connaissances
+<sup>2</sup> Lorsqu'un motif de santé publique le justifie, le département peut limiter ou interdire la mise dans le commerce de médicaments ou d'associations de médicaments, ainsi que leur prescription.
 
-linguistiques. Le département fixe ces exigences.
+###### Art. 176[^299]
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-4
+<sup>1</sup> Le Conseil d'Etat réglemente[^300] la remise des médicaments vétérinaires par les médecins-vétérinaires.
 
-34
+###### Art. 177[^301]
 
-3ter Le Conseil d'Etat peut prévoir des conditions particulières de contrôle de l'aptitude à continuer à
+<sup>1</sup> Lorsque les circonstances locales rendent l'approvisionnement en médicaments particulièrement difficile, le département peut accorder, à titre temporaire, à un médecin l'autorisation de dispenser des médicaments.
 
-exercer pour les professionnels de la santé désireux de poursuivre leur activité professionnelle au-delà
-de 70 ans.
-4 Les articles 74 alinéa 2, 75a, 120, 122b, 122f, 135, 141 et 153a sont réservés
-5 L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour
+<sup>2</sup> Au surplus, la dispensation de médicaments par les médecins et les médecins-dentistes n'est autorisée qu'en cas d'urgence.
 
-manquement à ses devoirs professionnels.
+<sup>3</sup> Les conseillères en planning familial sont autorisées à remettre la contraception d'urgence aux conditions fixées par la législation fédérale.
 
-6 Le requérant au bénéfice d'une autorisation de pratiquer la même profession dans un autre canton
+<sup>4</sup> La législation fédérale en matière de remise de médicaments est réservée.
 
-bénéficie d'une procédure simplifiée selon les conditions fixées par le département.
+###### Art. 178 Acquisition directe par l'Etat
 
-7 Les personnes mentionnées à l'alinéa précédent et les ressortissants étrangers qui, en vertu de traités
+<sup>1</sup> Lorsque cette mesure s'impose dans l'intérêt général de la santé publique, notamment en cas d'épidémie ou d'épizootie, ou de danger d'épidémie ou d'épizootie, le département peut, sur décision du Conseil d'Etat et après avoir requis le préavis du Conseil de santé, se procurer directement auprès des fabricants, des grossistes ou des pharmaciens, et distribuer en vue de leur application les vaccins, sérums et médicaments. Le département, sur préavis du Conseil de santé, décide dans chaque cas particulier des modalités d'exécution.
 
-internationaux, ont le droit d'exercer à titre indépendant, sans autorisation, une profession de la santé
-en Suisse pendant 90 jours au plus par année civile, doivent s'annoncer auprès de l'autorité
-compétente.
-8…
-9 On entend par exercice à titre indépendant une activité non salariée, rémunérée par des honoraires.
+###### Art. 179 Revente[^302]
 
-Art. 75a
+<sup>1</sup> Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques[^286] .
 
-Autorisation de pratiquer pour les titulaires d'un diplôme ou d'un titre postgrade
-délivré par un Etat tiers 31
+# Chapitre XI Mesures préparatoires et mesures sanitaires d'urgence
 
-1 Lorsque l'offre de soins médicaux est insuffisante selon les critères fixés par le département, ce
+###### Art. 180 Principes généraux[^303]
 
-dernier peut délivrer une autorisation de pratiquer à titre dépendant ou indépendant aux titulaires d'un
-diplôme ou d'un titre postgrade délivré par un Etat avec lequel la Suisse n'a pas conclu de traité sur la
-reconnaissance réciproque des diplômes. Le professionnel doit être titulaire d'un diplôme ou d'un titre
-postgrade équivalent à un diplôme ou à un titre postgrade fédéral et disposer de connaissances
-suffisantes du français.
-2 Pour le surplus, le requérant doit remplir les conditions prévues par l'article 75.
+<sup>1</sup> Le Conseil d'Etat prend les mesures préparatoires nécessaires pour faire face à des événements exceptionnels exigeant notamment l'engagement de moyens extraordinaires sur le plan sanitaire.
 
-Art. 76
+<sup>2</sup> L'organisation, les préparatifs ainsi que la structure des organes de conduite et leurs compétences sont fixés par voie réglementaire.
 
-Pratique à titre dépendant 2, 10, 13, 26, 31, 33
+<sup>3</sup> Tout organisateur de manifestation importante comportant des risques sanitaires doit mettre en place, à ses frais, une infrastructure adéquate et prendre les mesures nécessaires à la sécurité sanitaire de l'événement. Ces mesures doivent être validées par le service en charge de la santé publique qui en fixe les conditions.
 
-1 L'exercice de la profession de médecin et de médecin-dentiste à titre dépendant est soumis à
+###### Art. 181 …[^304]
 
-autorisation du département. Les règles et conditions régissant la pratique à titre indépendant
-s'appliquent par analogie. Lorsque le médecin est titulaire du seul diplôme fédéral ou d'un titre jugé
-équivalent, il ne peut exercer que sous la surveillance directe d'un médecin autorisé à pratiquer dans la
-même discipline.
-2 Les médecins titulaires du seul diplôme fédéral ou d'un titre équivalent sont dispensés de
+###### Art. 182 Application[^305]
 
-l'autorisation lorsqu'ils suivent une formation postgrade au sens de l'article 25 de la loi sur les
-professions médicales[Z]. Ils doivent pratiquer sous la surveillance directe d'un médecin au bénéfice
-d'une autorisation de pratique dans la même discipline.
+<sup>1</sup> Pour l'application du service sanitaire arrêté dans le cadre du concept protection de la population, le Conseil d'Etat peut notamment :
 
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-31
-2
+- a. astreindre les personnes exerçant une des professions de la présente loi, libérées ou exemptées du service militaire ou de la protection civile, à une formation minimale et à participer aux secours en cas de catastrophe ;
+- b. suspendre le libre choix du médecin et de l'établissement sanitaire ;
+- c. contraindre les établissements sanitaires de droit public et de droit privé à mettre en place un dispositif propre à accueillir et à traiter les patients qui leur sont confiés par des organes de conduite.
 
-35
+###### Art. 183 Urgences préhospitalières[^306]
 
-3 L'exercice à titre dépendant des autres professions de la santé citées dans la présente loi ne
+<sup>1</sup> On entend par urgences préhospitalières les urgences somatiques, psychiatriques et sociales.
 
-nécessite pas d'autorisation. Il requiert toutefois la possession d'un titre admis en Suisse
-conformément à un accord international, au droit fédéral ou à un accord intercantonal. Les
-articles 119 alinéa 6, 122b alinéa 2 et 122e alinéa 7 sont réservés.
+<sup>2</sup> Le Conseil d'Etat réglemente l'organisation et l'exploitation des services assurant la prise en charge des urgences préhospitalières. Ces dernières sont gérées par une Centrale d'appels sanitaires urgents.
 
-4 L'exercice à titre dépendant d'une profession de la santé au sens de l'alinéa 3 est soumis à
+<sup>3</sup> Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans un règlement. L'Etat participe à son financement.
 
-autorisation lorsque le professionnel assume des tâches de supervision ou exerce de façon
-professionnelle indépendante. Les règles et conditions régissant la pratique à titre indépendant
-s'appliquent alors par analogie.
-4bis Le département peut soumettre d'autres professions de la santé au sens de l'alinéa 3 à autorisation.
-5 Le département renseigne les employeurs sur l'appréciation des diplômes ainsi que sur les cas
+###### Art. 183a …[^307]
 
-d'interdiction dont il a connaissance.
-6 Les articles 86 et 93 sont réservés.
+# Chapitre XII Dispositions pénales et mesures d'exécution
 
-[Z] Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+###### Art. 184 Infractions[^308]
 
-Art. 76a
+<sup>1</sup> Quiconque enfreint la présente loi ou une de ses dispositions d'exécution est passible d'une amende de Fr. 500.- à Fr. 200'000.-.
 
-Limitation de la pratique à titre dépendant 31
+###### Art. 185 Usage indu d'un titre[^309]
 
-1 Sur préavis de l'association professionnelle cantonale, le département peut décider, pour une durée
+<sup>1</sup> Est passible d'une amende de Fr. 500.- à Fr. 100'000.- quiconque se donne indûment pour titulaire de l'une des professions relevant de la présente loi ou porte à cet égard un titre de nature à induire le public en erreur.
 
-maximale de trois ans renouvelable, de limiter par spécialité et/ou par région le nombre des médecins
-autorisés à pratiquer à titre dépendant au sens de l'article 76, alinéa 1.
+###### Art. 186 Exercice illégal d'une profession de la santé[^310]
 
-Art. 77
+<sup>1</sup> Est passible d'une amende de Fr. 500.- à Fr. 200'000.- quiconque, sans droit, fait acte de médecin, de médecin-vétérinaire, de médecin-dentiste, de pharmacien ou exerce l'une des autres professions relevant de la présente loi.
 
-Appellation 26
+<sup>2</sup> Lorsque le prévenu aura agi en cédant à un mobile honorable et que son acte n'aura produit aucun résultat dommageable, il pourra être exempté de toute peine.
 
-1…
-2 L'usage de titres ou de termes susceptibles de créer une confusion dans l'esprit du public est interdit.
+###### Art. 187 Complicité, tentative et instigation[^311]
 
-Art. 78
+<sup>1</sup> La complicité, la tentative et l'instigation d'une infraction à la présente loi ou à l'une de ses dispositions d'exécution sont punissables.
 
-… 2, 26
+###### Art. 188 Mesures spéciales[^312]
 
-Art. 78a
+<sup>1</sup> Indépendamment des peines prévues aux articles qui précèdent, l'autorité saisie d'une infraction peut ordonner toute mesure propre à faire cesser l'état de fait contraire au droit ; elle peut notamment ordonner le séquestre, la confiscation ou même la destruction des choses qui font l'objet de l'infraction ou qui ont servi à la commettre. Elle peut ordonner la publication du prononcé ou du jugement aux frais de la personne condamnée.
 
-Formation continue 31
+<sup>2</sup> Elle peut aussi mettre à la charge de la personne condamnée tout ou partie des frais des contrôles (inspections, analyses, expertises, etc.) qui ont permis de déceler l'infraction. Le département peut prendre une décision similaire à l'endroit d'une personne non condamnée si, par sa faute, elle a provoqué de tels contrôles. Il peut agir de même à l'égard de l'auteur d'une dénonciation faite à la légère.
 
-1 Les professionnels de la santé doivent suivre une formation continue afin de mettre à jour les
+###### Art. 189
 
-connaissances et les compétences nécessaires au bon exercice de leur profession.
+<sup>1</sup> Lorsque les mesures ordonnées en application de l'article 35 ne sont pas exécutées, l'autorité compétente peut y pourvoir d'office, aux frais du ou des responsables.
 
-2 Le Conseil d'Etat définit le minimum exigé en la matière, notamment s'agissant des connaissances du
+###### Art. 190 Procédure
 
-système de santé vaudois. Il peut confier l'organisation de la formation aux associations et
-organisations professionnelles.
+<sup>1</sup> La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements d'application, ont lieu conformément à la loi sur les contraventions[^313] .
 
-31
-26
-2
+###### Art. 191 Sanctions administratives[^314]
 
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
+<sup>1</sup> Lorsqu'une personne n'observe pas la présente loi ou ses dispositions d'application, lorsqu'elle a fait l'objet d'une condamnation pour un crime ou un délit, lorsqu'elle est convaincue d'immoralité ou de procédés frauduleux ou lorsqu'elle fait preuve dans l'exercice de sa profession de négligence, de résistance aux ordres de l'autorité ou d'incapacité, le département peut lui infliger les sanctions administratives suivantes :
 
-36
+- a. l'avertissement ;
+- b. le blâme ;
+- c. l'amende de Fr. 500.- à Fr. 20'000.- ;
+- d. la mise en place de conditions, la limitation, la suspension, le retrait temporaire ou définitif de l'autorisation de pratiquer, d'exploiter ou de diriger ou encore le retrait de la qualité de responsable.
+- e. la fermeture des locaux ;
+- f. l'interdiction de pratiquer.
 
-Art. 79
+<sup>1bis</sup> En cas de violation du devoir de formation continue au sens de l'article 78a de la présente loi, seules peuvent être prononcées les sanctions visées à l'alinéa 1 lettres a à c.
 
-Retrait de l'autorisation de pratiquer 26, 33
+<sup>2</sup> Ces sanctions peuvent être cumulées.
 
-1 L'autorisation de pratiquer peut être retirée pour une durée déterminée ou indéterminée, ou encore
+<sup>3</sup> Sauf dans les cas où un avertissement est prononcé, le département peut publier la décision prononcée dès qu'elle est exécutoire ou la communiquer aux autorités sanitaires d'autres cantons, à des organismes chargés d'appliquer la législation sur l'assurance-maladie obligatoire ou à d'autres tiers concernés lorsqu'un intérêt public ou privé prépondérant l'exige.
 
-assortie de conditions, si une ou plusieurs des conditions requises pour son octroi ne sont pas ou plus
-réunies.
-2 Il en va de même pour le droit d'exercer sans autorisation des professionnels étrangers travaillant
+<sup>3bis</sup> Un tel intérêt est présumé lorsque la communication est destinée à une commission ad hoc de l'association professionnelle dont la personne sanctionnée est membre.
 
-jusqu'à 90 jours en Suisse.
+<sup>4</sup> Les compétences de la Commission d'examen des plaintes, figurant à l'article 15d, alinéa 4, lettre c de la présente loi sont réservées.
 
-3 Le département décide après avoir entendu la personne concernée.
-4 Les articles 184 et suivants sont réservés.
+<sup>5</sup> Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à l'exercice de la médecine vétérinaire conformément à l'article 5a de la présente loi.
 
-Art. 80
+###### Art. 191a Mesures provisionnelles[^315]
 
-Secret professionnel 13
+<sup>1</sup> En cas d'urgence, le département peut en tout temps prendre les mesures propres à prévenir ou faire cesser un état de fait contraire à la présente loi ou menaçant la sécurité des patients ou le respect de leurs droits fondamentaux. Il peut notamment suspendre ou retirer provisoirement à son titulaire une autorisation de pratiquer, de diriger ou d'exploiter ou la qualité de responsable.
 
-1 Toute personne qui pratique une profession de la santé, ainsi que ses auxiliaires, est astreinte au
+<sup>2</sup> Lorsqu'une telle mesure est prise à l'encontre d'un établissement sanitaire, l'organe compétent de ce dernier dispose d'un délai d'un mois pour remplacer le titulaire de l'autorisation d'exploiter, de diriger ou le responsable. A défaut le département désigne un responsable.
 
-secret professionnel.
+<sup>3</sup> En cas de besoin, le département peut requérir l'intervention de la force publique.
 
-2 Le secret professionnel a pour but de protéger la sphère privée du patient. Il interdit aux personnes
+<sup>4</sup> Lorsque la situation l'exige, le département publie la décision prononcée dès qu'elle est exécutoire, ou la communique aux autorités sanitaires d'autres cantons, à des organismes chargés d'appliquer la législation sur l'assurance-maladie obligatoire ou à d'autres tiers concernés lorsqu'un intérêt public ou privé prépondérant l'exige.
 
-qui y sont tenues de transmettre des informations dont elles ont eu connaissance dans la pratique de
-leur profession. Il s'applique également entre professionnels de la santé.
-3 Lorsque les intérêts d'un patient l'exigent, les professionnels de la santé peuvent toutefois, avec son
+<sup>5</sup> Un tel intérêt est présumé lorsque la communication est destinée à une commission ad hoc de l'association professionnelle dont la personne sanctionnée est membre.
 
-consentement, se transmettre des informations le concernant.
+<sup>6</sup> Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à l'exercice de la médecine vétérinaire conformément à l'article 5a de la présente loi.
 
-4 Les avis et déclarations aux autorités sanitaires ordonnés par les lois et les règlements sont réservés.
+###### Art. 191b[^316]
 
-Art. 80a
+<sup>1</sup> Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 191 et 191a.
 
-Déclaration 13, 26, 27, 33
+###### Art. 192 Procédure[^317]
 
-1 La personne astreinte au secret professionnel doit annoncer au médecin cantonal les faits
+<sup>1</sup> La poursuite conduisant au prononcé d'une sanction administrative se prescrit par 2 ans à compter de la date à laquelle le département a eu connaissance des faits incriminés.
 
-susceptibles de constituer un cas de maltraitance ou de soins dangereux émanant d'autres
-professionnels de la santé.
+<sup>2</sup> Tout acte d'instruction ou de procédure que le département, une autorité de poursuite pénale ou un tribunal opère en rapport avec les faits incriminés, entraîne une interruption du délai de prescription.
 
-2 Elle ne peut pas se prévaloir du secret professionnel pour refuser de renseigner les autorités
+<sup>3</sup> La poursuite se prescrit dans tous les cas par dix ans à compter de la commission des faits incriminés.
 
-sanitaires sur les faits dont elle est elle-même accusée, ni pour refuser de témoigner devant les
-juridictions civiles dans le cadre de conflits l'opposant à ses patients.
-3 Lorsque la maltraitance n'émane pas d'un professionnel de la santé, la personne astreinte au secret
+<sup>4</sup> Si le fait incriminé constitue un acte réprimé par le droit pénal le délai de prescription plus long prévu par le droit pénal s'applique.
 
-professionnel peut s'adresser au médecin cantonal et aux autorités compétentes.
+###### Art. 192a Expropriation[^318]
 
-4 D'autres droits et obligations d'informer prévus dans la législation spéciale, en particulier en matière
+<sup>1</sup> Les droits nécessaires à la construction et à l'exploitation rationnelle d'un établissement sanitaire d'intérêt public peuvent être acquis par voie d'expropriation.
 
-de protection de l'adulte et de l'enfant, sont réservés.
+###### Art. 193 …[^319]
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-27 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-26
-33
+# Chapitre XIII Dispositions transitoires et finales
 
-37
+###### Art. 194
 
-Art. 81
+<sup>1</sup> Les personnes autorisées avant l'entrée en vigueur de la présente loi à pratiquer leur profession ou à exercer une activité soumise actuellement à ladite loi demeurent au bénéfice de cette autorisation.
 
-Compérage et dépendance 2, 26
+<sup>2</sup> Elles n'en sont pas moins tenues de se conformer aux autres exigences de la présente loi ainsi qu'à ses dispositions d'application. Exceptionnellement, le département peut accorder un délai à qui en établit la nécessité.
 
-1 Il est interdit à quiconque exerce une profession de la santé au sens de la présente loi de conclure
+###### Art. 194a Emoluments[^320]
 
-une association ou de contracter une obligation incompatible avec les exigences de sa profession,
-notamment susceptible de faire prévaloir des considérations économiques sur l'intérêt de la santé du
-patient ou de porter atteinte à sa liberté de choix.
-2…
+<sup>1</sup> Le service, de même que le département, peuvent percevoir des émoluments, de CHF 100.- à CHF 10'000.- pour toute opération ou décision prise en application de la présente loi.
 
-Art. 82
+<sup>2</sup> L'émolument est calculé en fonction de l'importance du travail accompli.
 
-Publicité 26, 33
+<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
 
-1 Les professionnels de la santé doivent s'abstenir de toute publicité qui n'est pas objective et ne
+<sup>4</sup> Le montant des frais extraordinaires, tels que notamment frais de recherche, d'expertise, d'enquête ou de publication, est perçu en sus.
 
-répond pas à l'intérêt général. Cette publicité ne doit en outre ni importuner ni induire en erreur.
+<sup>5</sup> En règle générale, les émoluments et les frais sont supportés par le requérant.
 
-2 Le département, sur proposition des associations professionnelles concernées, définit les notions
+<sup>6</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
 
-mentionnées au premier alinéa et fixe les limites dans lesquelles la publicité est nécessaire au
-fonctionnement de leurs membres.
-2bis Le département peut déléguer le contrôle du respect de cette disposition aux associations
+###### Art. 195 …[^321]
 
-professionnelles. En cas de désaccord, le département tranche ou prend les mesures idoines.
-3…
+###### Art. 196 …[^322]
 
-4 Il est interdit de mentionner des appareils spéciaux ou des méthodes de traitement particulières sous
+###### Art. 197[^323]
 
-réserve de l'accord du département.
-5…
+<sup>1</sup> Les opticiens exerçant leur profession conformément au droit applicable avant l'entrée en vigueur de la présente loi peuvent assumer ou continuer d'assumer la responsabilité d'un commerce d'optique sans être au bénéfice de la formation prévue par l'article 135.
 
-6 Toute forme de publicité est interdite aux personnes qui ne sont pas titulaires d'une autorisation de
+<sup>2</sup> Les restrictions concernant les examens de la vue sont maintenues.
 
-pratiquer à titre dépendant ou indépendant.
+<sup>3</sup> Le Conseil d'Etat peut soumettre les opticiens à de nouvelles restrictions en vertu de l'article 135, alinéa 2, de la présente loi.
 
-Art. 83
+###### Art. 198
 
-Titre de spécialiste 26
+<sup>1</sup> Dès son entrée en vigueur, la présente loi abroge :
 
-1 L'utilisation des titres de spécialistes est réglée par le droit fédéral. Seules les personnes exerçant
+- a. la loi du 22 mars 1926 concernant l'application dans le Canton de Vaud de la loi et des ordonnances fédérales sur les stupéfiants et réglementant leur usage ;
+- b. la loi du 27 novembre 1930 pour l'application dans le Canton de Vaud de la loi fédérale sur la lutte contre la tuberculose du 13 juin 1928 ;
+- c. la loi du 23 mai 1939 sur les malades mentaux et autres psychopathes ;
+- d. la loi du 12 décembre 1949 sur le traitement des alcooliques ;
+- e. la loi du 1er septembre 1952 sur la Chambre des médecins ;
+- f. la loi du 9 décembre 1952 sur l'organisation sanitaire ;
+- g. le décret du 8 septembre 1965 autorisant le subventionnement des centres officiels régionaux d'ambulances et de premiers secours.
 
-une profession médicale et possédant un titre postgrade fédéral ou jugé équivalent sont autorisées à
-s'intituler spécialistes.
-2 Les personnes ayant obtenu l'autorisation cantonale de faire état d'une spécialisation restent au
+###### Art. 199
 
-bénéfice de ce droit.
+<sup>1</sup> Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en application des lois du 4 septembre 1928 et du 9 décembre 1952 sur l'organisation sanitaire demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
 
-Art. 84
+###### Art. 199a Dispositions transitoires de la loi du 3 juin 2014[^324]
 
-Changement de nom, de domicile, d'activité 33
+<sup>1</sup> Dans un délai de trois mois dès l'entrée en vigueur de la loi du 3 juin 2014, le département informe les institutions de soins ambulatoires et les institutions de soins dentaires ambulatoires qui sont assimilées à des établissements sanitaires en application des articles 97, alinéa 4 et 105, alinéa 4. Ces institutions ont un délai d'un an dès la communication du département pour satisfaire aux conditions d'obtention de l'autorisation d'exploiter.
 
-1 Quiconque exerce une profession de la santé doit informer, dans un délai de quinze jours, le
+###### Art. 199b Disposition transitoire de la loi du 14 novembre 2017[^325]
 
-département de tout changement de nom, de domicile ou d'activité professionnels.
+<sup>1</sup> Les pharmaciens assistants agréés par le département selon l'article 93 alinéa 3 dans sa version au 1<sup>er</sup>janvier 2015, restent au bénéfice de cet agrément et peuvent exercer sous la supervision d'un pharmacien autorisé à pratiquer.
 
-2 A défaut et si le service doit procéder à des investigations, il peut facturer des frais jusqu'à cinq cents
+###### Art. 200
 
-francs. Les articles 184 et suivants sont réservés.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
+<sup>2</sup> Il est chargé de prendre toutes mesures pour assurer la transition entre la nouvelle loi et les dispositions qu'elle abroge.
 
-26
-
-38
-
-Art. 85
-
-Remplacement 26, 33
-
-1 Les personnes autorisées à exercer une profession de la santé et désirant se faire remplacer doivent
-
-obtenir l'autorisation du département ou du département en charge des affaires vétérinaires. Le
-remplaçant doit avoir l'autorisation de pratiquer la même profession. Le département compétent peut
-prévoir des exceptions.
-2…
-3 En cas de décès, de maladie grave ou de force majeure, le département peut autoriser l'assistant
-
-d'une personne autorisée à exercer une profession médicale, à diriger le cabinet ou l'officine de cette
-personne pour une durée déterminée qui, en règle générale, ne dépassera pas une année.
-
-Art. 86
-
-Responsabilité de l'employeur 13, 33
-
-1 L'employeur de personnes exerçant une ou plusieurs professions relevant de la présente loi tient à la
-
-disposition du département une liste de ces personnes.
-
-2 L'employeur s'assure en outre que les professionnels de la santé qu'il engage :
-
-a.
-
-sont titulaires d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou
-à un accord intercantonal pour exercer leur profession. Les articles 75a et 124a sont réservés,
-
-b.
-
-bénéficient d'un état de santé physique et psychique qui permet l'exercice de leur profession.
-
-3 Avec la collaboration du département qui lui communique les renseignements en sa possession,
-
-l'employeur prend les mesures nécessaires s'il constate que le professionnel :
-a.
-
-n'a pas l'exercice des droits civils,
-
-b.
-
-n'est pas au bénéfice de la formation adéquate,
-
-c.
-
-a fait l'objet d'une condamnation pénale ou d'une sanction disciplinaire incompatible avec l'exercice
-de sa profession,
-
-d.
-
-a produit un titre faux à la base de son engagement.
-
-4 Dans le cas où l'employeur constate des compétences insuffisantes ou des comportements
-
-inadéquats chez un professionnel, ou s'il apprend que des poursuites judiciaires sont en cours pour
-des faits représentant des risques pour les patients, ou encore si les comportements en cause donnent
-lieu à la cessation des rapports de travail, il en informe le département.
-4bis L'alinéa 3 s'applique par analogie dans les cas où la personne employée n'est pas un professionnel
-
-de la santé au sens de la présente loi.
-
-4ter L'employeur offre les conditions nécessaires à la formation continue des professionnels de la santé
-
-qu'il emploie.
-
-5 Le département peut effectuer des contrôles.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26
-33
-
-39
-
-Art. 87
-
-Dossier du patient 13, 26
-
-1 Les professionnels de la santé tiennent pour chaque patient un dossier résumant leurs observations,
-
-les prestations fournies ou prescrites et, excepté pour les pharmaciens, l'évolution du cas.
-
-2 Font exception les professions de droguiste, d'ambulancier et d'opticien (lorsqu'il dirige un commerce
-
-d'optique ne pratiquant ni les examens de la vue, ni les adaptations des lentilles de contact).
-
-3 Le dossier est conservé au cabinet du praticien, dans l'officine du pharmacien, dans l'établissement
-
-sanitaire ou l'organisation de soins. Il doit être accessible au remplaçant au sens de l'article 85, au
-successeur désigné par le patient ainsi qu'aux personnes chargées d'évaluer les soins requis dans les
-établissements médico-sociaux pour répondre aux exigences de la législation fédérale sur l'assurance
-maladie [W] .
-4 Les articles 24 et 151 sont réservés.
-5 Le dossier doit être conservé au moins pendant dix ans dès la dernière consultation. Les autres règles
-
-relatives à la conservation des dossiers sont fixées par le Conseil d'Etat. Ce dernier peut déroger à ce
-principe et fixer d'autres règles en cas de cessation d'activité ou de décès du praticien.
-[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 88
-
-Autorisation d'exploiter
-
-1 Le Conseil d'Etat détermine quelles sont les professions pour lesquelles les installations doivent faire
-
-l'objet d'une autorisation d'exploiter.
-
-Art. 89
-
-Attributions du département 26
-
-1 Le département est habilité à effectuer ou à faire effectuer les inspections des cabinets, instituts,
-
-installations et locaux afin de veiller au respect des dispositions de la présente loi et de ses règlements
-d'application.
-2 Il peut, par le médecin cantonal, procéder au contrôle nécessaire pour vérifier l'adéquation aux
-
-exigences de la santé publique et de la sécurité des patients.
-
-Section II
-Art. 90
-
-Professions médicales
-Définition 13
-
-1 Les professions médicales au sens de la présente loi sont celles de médecin, médecin-dentiste,
-
-médecin-vétérinaire, pharmacien et chiropraticien.
-
-13
-26
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-40
-
-Art. 91
-
-… 7, 26
-
-Art. 91a
-
-Devoir de participer aux dispositifs de garde et d'urgence 7, 13, 31, 33
-
-1 Les membres des professions médicales doivent participer aux dispositifs de garde et d'urgence
-
-établis dans le canton.
-
-2 Pour les médecins, le dispositif de garde est constitué par la garde de spécialité et la garde de premier
-
-recours qui comprend :
-
- les médecins spécialistes en médecine interne générale ;
- les médecins praticiens ;
- les médecins spécialistes en pédiatrie ;
- les médecins gynécologues dans leur spécialité ;
- les médecins psychiatres dans leur spécialité.
-Il peut être étendu à la garde médicale des hôpitaux et cliniques qui offrent des services d'urgence ou
-de soins intensifs et qui ont la mission de garantir les besoins en soins de la population en tout temps,
-conformément à l'article 91b ci-après.
-3 Sur demande motivée, un membre d'une profession médicale peut être dispensé temporairement ou
-
-de manière permanente de son obligation de participer au dispositif de garde. L'âge, le nombre de
-gardes effectuées et une atteinte à la santé limitant la capacité de travail constituent notamment des
-motifs légitimes de dispense. Suivant le motif de dispense, une taxe de compensation forfaitaire dont
-le montant n'excède pas 20'000 francs par an est exigible. Elle ne sera pas prélevée en cas d'atteinte
-avérée à la santé limitant la capacité de travail et attestée par deux médecins indépendants.
-4 Le département peut déléguer par convention l'organisation des dispositifs de garde et d'urgence et
-
-l'exécution des obligations y relatives à une association professionnelle. Dans un règlement soumis à
-l'approbation du département, l'association professionnelle concernée fixe notamment les modalités
-d'engagement des professionnels assujettis à la garde, les motifs de dispense, la procédure d'examen
-des demandes de dispense comprenant une voie de recours interne et le montant de la taxe
-d'exemption. Elle conserve le produit de la taxe qui est comptabilisé de manière distincte et affecté
-exclusivement à l'exécution des tâches confiées par la présente disposition.
-5 Par convention, l'Etat peut accorder à l'association professionnelle délégataire une subvention
-
-destinée à financer la rémunération des professionnels de la santé astreints à un dispositif de garde et
-d'urgence.
-6 Les décisions sur recours rendues par une association professionnelle sur les dispenses de
-
-l'obligation de participer au dispositif de garde et sur le paiement de la taxe de compensation peuvent
-faire l'objet d'un recours au département. Les membres des professions médicales qui ne respectent
-pas leur obligation de participer au dispositif de garde sont dénoncés au département.
-
-Modifié par la loi du 20.05.1996 entrée en vigueur le 23.07.1996
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-7
-
-26
-
-41
-
-7 Si aucune convention n'est signée ou si une association professionnelle ne met pas en place des
-
-mesures suffisantes, le département peut prendre directement les mesures d'organisation et veiller à
-leur exécution.
-
-Art. 91b
-
-Garde médicale des hôpitaux et cliniques 31
-
-1 L'organisation du dispositif de garde des hôpitaux et cliniques défini à l'article 91a, alinéa 2, fait l'objet
-
-d'une convention particulière entre le département et l'association professionnelle cantonale des
-médecins. Cette dernière règle les modalités d'application avec les associations représentatives des
-hôpitaux et des cliniques.
-2 A défaut d'une convention entre le département et l'association professionnelle cantonale des
-
-médecins et après avoir entendu les intéressés, le département peut fixer les modalités pour une durée
-déterminée de 3 mois, renouvelable une fois, lorsqu'il estime qu'une situation de pénurie de médecins
-hospitaliers présente un risque pour la sécurité et la continuité de la mission d'un hôpital.
-3 Pour le surplus, les dispositions de l'article 91a, alinéas 3, 5 et 6 s'appliquent.
-
-Art. 92
-
-…8
-
-Art. 93
-
-Assistants 2, 4, 13, 26, 33
-
-1 L'assistant exerce à titre dépendant sous la responsabilité et la surveillance directe d'un médecin,
-
-d'un médecin-dentiste, d'un médecin-vétérinaire d'un pharmacien ou d'un chiropraticien autorisé à
-pratiquer.
-1bis Lorsqu'une liste d'établissements ou de cabinets de formation reconnus par l'institut fédéral
-
-désigné par la loi fédérale sur les professions médicales[Z] existe dans une discipline médicale donnée,
-seuls les établissements et cabinets figurant sur cette liste sont habilités à superviser un assistant au
-sens de la présente disposition.
-2…
-2bis L'assistant est porteur d'un titre admis en Suisse conformément à un accord international, au droit
-
-fédéral ou à un accord intercantonal. L'employeur avise le département ou le département en charge
-des affaires vétérinaires de son engagement en précisant le but de formation poursuivi. Les
-dispositions transitoires concernant les pharmaciens sont réservées.
-3…
-
-3bis Le département peut, sur demande motivée de l'employeur, autoriser au titre d'assistant au sens du
-
-présent article un professionnel de la santé non titulaire d'un titre admis au sens de l'alinéa 2bis en vue
-de l'obtention de ce titre.
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-31
-8
-
-42
-
-3ter Le département en charge des affaires vétérinaires peut, sur demande motivée de l'employeur,
-
-autoriser au titre d'assistant au sens du présent article un médecin-vétérinaire non titulaire d'un titre
-admis au sens de l'alinéa 2bis en vue de l'obtention d'un titre ou de l'acquisition d'une expérience
-pratique. La durée de cette autorisation est limitée aux besoins de la formation ou à deux ans pour le
-cas de l'acquisition d'une expérience pratique.
-4 La fonction d'assistant d'un médecin, d'un médecin-dentiste, d'un pharmacien ou d'un chiropraticien
-
-autorisé à pratiquer a pour but d'assurer la formation de l'intéressé en vue de l'obtention d'un titre
-admis par le droit fédéral et, à ce titre, elle ne peut revêtir qu'un caractère temporaire. La durée de
-l'autorisation est limitée aux besoins de cette formation.
-5…
-6…
-7 Un médecin, un médecin-dentiste ou un chiropraticien autorisé à pratiquer ne peut s'adjoindre
-
-plusieurs assistants.
-
-8 Les responsables des services médicaux des établissements sanitaires peuvent s'adjoindre plusieurs
-
-assistants. Le département ou le département en charge des affaires vétérinaires peut limiter ce
-nombre en fonction de l'organisation du service médical de l'établissement.
-[Z] Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
-
-Art. 94
-
-Médecins 9
-
-a) Compétences
-
-1 Le médecin a seul qualité:
-
-a.
-
-pour déterminer ou apprécier l'état physique ou psychique des personnes et prescrire les mesures
-propres à la conservation et au rétablissement de leur santé selon l'état des connaissances
-professionnelles et scientifiques admises;
-
-b.
-
-pour délivrer des déclarations et des certificats médicaux ou médico-légaux.
-
-2 Sont réservées les attributions que la loi confère aux autres professions visées par la présente loi.
-
-Art. 95
-
-b) Cabinets secondaires 2
-
-1 Le médecin qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront
-
-ainsi ouverts qu'alternativement. Le médecin informe le département de l'existence de ces cabinets.
-
-Art. 96
-
-Cabinets de groupe 26
-
-1 Les cabinets de groupe réunissent des médecins autorisés à pratiquer à titre indépendant. Ils sont
-
-assimilés aux cabinets individuels.
-
-2 Le département émet des directives d'application en collaboration avec les associations
-
-professionnelles concernées.
-
-Modifié par la loi du 20.05.1997 entrée en vigueur le 22.07.1997
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-9
-2
-
-43
-
-Art. 97
-
-Institution de soins ambulatoires 26, 31
-
-1 Les institutions de soins ambulatoires sont des institutions où sont dispensés des soins médicaux
-
-par des médecins exerçant à titre dépendant.
-
-2 Ils sont assimilés à des établissements sanitaires ou apparentés au sens des articles 144 et 152 LSP.
-3 Si l'institution compte trois médecins ou moins autorisés à pratiquer à titre dépendant, ils sont
-
-assimilés à un cabinet de groupe. Ils peuvent s'adjoindre un médecin diplômé ou un assistant.
-
-4 Après consultation des associations professionnelles concernées, le département peut assimiler des
-
-cabinets de groupe au sens de l'alinéa 3 ci-dessus ou des cabinets de groupes au sens de l'article 96 à
-des établissements sanitaires ou apparentés au sens des articles 144 et 152 , notamment s'ils
-pratiquent des interventions sensibles ou si d'autres spécialistes ou professionnels de la santé
-déploient leur activité au sein de la même structure.
-5 L'article 76 est réservé.
-
-Art. 98
-
-Déclarations au médecin cantonal
-
-1 Le médecin déclare sans délai au médecin cantonal :
-
-a.
-
-tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale [AA] ;
-
-b.
-
-les cas d'intoxications alimentaires ;
-
-c.
-
-les atteintes à la santé causées par des radiations ionisantes.
-
-2 Il peut agir de même dans les cas de pharmaco-dépendance et autres toxico-dépendances.
-3 Il avise également le médecin cantonal de toute intoxication dont la cause peut mettre en danger des
-
-tiers.
-
-[AA] Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS
-
-818.101
-
-Art. 99
-
-Mesures thérapeutiques
-
-1 Le médecin qui constate un cas de maladie tombant sous le coup de l'article 98 prescrit les mesures
-
-opportunes. Il se soumet aux directives du médecin cantonal.
-
-2 Il lui signale les personnes qui, atteintes d'une maladie transmissible, refusent de se faire traiter ou
-
-interrompent prématurément leur traitement.
-
-Art. 100
-
-Médecins-dentistes
-
-a) Compétences
-
-1 Le médecin-dentiste a seul qualité:
-
-26
-31
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-
-44
-
-a.
-
-pour donner les soins et effectuer les interventions que nécessitent les affections odontostomatologiques, dans les limites fixées par le règlement des examens fédéraux [AB] , ainsi que pour
-prescrire les mesures propres à la conservation de la santé bucco-dentaire;
-
-b.
-
-pour délivrer, en matière d'odonto-stomatologie, des déclarations et des certificats médicaux ou
-médico-légaux.
-
-2 Sont réservées les attributions que la loi confère aux médecins et aux autres professions visées par la
-
-présente loi. Les articles 13 et 19 à 25 sont applicables par analogie.
-
-[AB] Voir ordonnance du 19.11.1980 concernant les examens de médecin-dentiste (RS 811.112.3)
-
-Art. 101
-
-b) Anesthésie
-
-1 Dans l'exercice de la médecine dentaire, l'anesthésie générale ne peut être pratiquée que sous le
-
-contrôle et la responsabilité d'un médecin.
-
-Art. 102
-
-Prescription et utilisation de médicaments 26
-
-1 Dans les limites de la médecine dentaire, le médecin-dentiste est habilité à prescrire et à utiliser des
-
-médicaments.
-
-Art. 103
-
-Cabinets secondaires 2
-
-1 Le médecin-dentiste qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils
-
-ne seront ainsi ouverts qu'alternativement. Le médecin-dentiste informe le département de l'existence
-de ces cabinets.
-
-Art. 104
-
-Cabinets de groupe 26
-
-1 Les cabinets de groupe réunissent des médecins-dentistes autorisés à pratiquer à titre indépendant.
-
-Ils sont assimilés aux cabinets individuels.
-
-2 Le département émet des directives d'application en collaboration avec les associations
-
-professionnelles concernées.
-
-Art. 105
-
-Institutions de soins dentaires ambulatoires 26, 31
-
-1 Les institutions de soins dentaires ambulatoires sont des institutions où sont dispensés des soins
-
-médico-dentaires par des médecins-dentistes exerçant à titre dépendant.
-
-2 Ils sont assimilés à des établissements sanitaires ou apparentés au sens des articles 144 et 152.
-3 Si l'institution compte trois médecins-dentistes ou moins autorisés à pratiquer à titre dépendant, ils
-
-sont assimilés à un cabinet de groupe.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-26
-2
-
-45
-
-4 Après consultation des associations professionnelles concernées, le département peut assimiler des
-
-cabinets de groupe au sens de l'alinéa 3 ci-dessus ou des cabinets de groupe au sens de l'article 96 à
-des établissements sanitaires ou apparentés au sens des articles 144 et 152, notamment s'ils
-pratiquent des interventions sensibles ou si d'autres spécialistes ou professionnels de la santé
-déploient leur activité au sein de la même structure.
-5 L'article 76 est réservé.
-
-Art. 106
-
-Médecins-vétérinaires
-
-a) Compétences
-
-1 Le médecin-vétérinaire a seul qualité:
-
-a.
-
-pour donner des soins médicaux aux animaux;
-
-b.
-
-pour prescrire les médicaments vétérinaires et établir les ordonnances à cet usage;
-
-c.
-
-pour délivrer des déclarations et des certificats vétérinaires.
-
-Art. 107
-
-2, 33
-
-b) Cabinets secondaires
-
-1 Le médecin-vétérinaire qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux.
-
-Ils ne seront ainsi ouverts qu'alternativement. Le médecin-vétérinaire informe le département en charge
-des affaires vétérinaires de l'existence de ces cabinets.
-
-Art. 108
-
-c) Cabinets vétérinaires 4
-
-1 Les médecins-vétérinaires autorisés à pratiquer à titre indépendant dans le canton exercent leur
-
-activité en cabinet individuel ou en cabinet de groupe.
-
-Art. 109
-
-d) Cliniques vétérinaires 4
-
-1 Par clinique vétérinaire, on entend une institution dans laquelle des animaux malades, accidentés ou
-
-opérés sont gardés en traitement et en pension, et qui fonctionne 24 heures sur 24, tous les jours de
-l'année, sous la surveillance permanente du personnel soignant.
-2 Les cliniques vétérinaires sont soumises par analogie aux dispositions des articles 145 à 151.
-
-Art. 109a
-
-e) Permanences vétérinaires 4
-
-1 Par permanence vétérinaire, on entend une institution dans laquelle des animaux malades ou
-
-accidentés sont accueillis 24 heures sur 24, tous les jours de l'année, pour des soins ambulatoires.
-
-2
-33
-4
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-46
-
-Art. 110
-
-Pharmaciens 26, 33
-
-a) Compétences
-
-1 Le pharmacien a seul qualité pour effectuer les opérations suivantes et cela exclusivement dans une
-
-pharmacie :
-a.
-
-l'exécution des prescriptions formulées dans les limites de leurs compétences par des médecins,
-des médecins-dentistes, des médecins-vétérinaires, des chiropraticiens et des sages-femmes ;
-
-b.
-
-la vente des médicaments au public ;
-
-c.
-
-...
-
-d.
-
-...
-
-e.
-
-la fabrication des médicaments conformément à l'article 169 de la présente loi.
-
-2 Sont réservés les articles 140 et 176 à 179.
-3 Le pharmacien peut exécuter les analyses médicales autorisées en pharmacie par la législation
-
-fédérale sur l'assurance maladie [W] .
-
-4 Le département peut confier au pharmacien des tâches de santé publique.
-
-[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 111
-
-b) Incompatibilité et collaboration 31
-
-1 Sauf les cas prévus aux articles 176 et 177, l'exercice simultané de la pharmacie et d'une autre
-
-profession médicale est interdit, sous réserve de l'alinéa 3.
-
-2 Le département encourage la collaboration entre médecins et pharmaciens en soutenant la création
-
-de cercles de qualité.
-
-3 Avec l'accord des associations professionnelles cantonales de médecins et de pharmaciens, le
-
-département peut autoriser les médecins et les pharmaciens d'une même région à exercer des
-compétences supplémentaires dans les limites du droit fédéral.
-
-Art. 112
-
-c) Abus de produits thérapeutiques 26
-
-1 Le pharmacien avise immédiatement le médecin cantonal ou le pharmacien cantonal s'il soupçonne
-
-un usage abusif de produits thérapeutiques pouvant faire suspecter une dépendance.
-
-Art. 113
-
-Pharmacien adjoint 33
-
-1 Le pharmacien responsable peut s'adjoindre un ou plusieurs pharmaciens adjoints.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-26
-33
-
-47
-
-2 Le pharmacien adjoint est titulaire d'un titre admis en Suisse conformément à un accord international,
-
-au droit fédéral ou à un accord intercantonal. Le cas des assistants titulaires du certificat d'examen de
-l'Office fédéral de la santé publique est réservé.
-3 Le pharmacien adjoint est autorisé conformément à l'article 76 alinéa 4 de la présente loi.
-
-Art. 114
-
-… 13
-
-Art. 115
-
-Définition de la pharmacie 26
-
-1 On entend par pharmacie tout local ou installation dirigé par un pharmacien autorisé à pratiquer et
-
-servant à la préparation et au commerce des produits thérapeutiques aux fins d'assurer
-l'approvisionnement direct du public, des médecins ou des établissements sanitaires.
-
-Art. 116
-
-Autorisation d'exploiter 26, 33
-
-1 L'installation et l'exploitation des pharmacies sont subordonnées à l'autorisation du département.
-2 La pharmacie doit être exploitée sous la direction d'un pharmacien autorisé à pratiquer (dit
-
-pharmacien responsable) qui doit exercer personnellement et effectivement une surveillance sur les
-actes pharmaceutiques qui s'y déroulent.
-3 L'autorisation d'exploiter est délivrée au pharmacien responsable. Elle est personnelle et
-
-intransmissible.
-
-4 Lorsque le pharmacien responsable n'est pas propriétaire de la pharmacie, il doit bénéficier vis-à-vis
-
-du propriétaire de toute l'indépendance nécessaire pour assumer la direction et la responsabilité de la
-pharmacie.
-5 Un pharmacien ne peut diriger qu'une pharmacie. Avec l'accord du département, il peut toutefois
-
-remplacer provisoirement un pharmacien, contrôler une pharmacie d'établissement au sens de
-l'article 117 de la présente loi ou assurer une assistance pharmaceutique au sens de l'article 117a de la
-présente loi.
-
-Art. 116b
-
-Vente par correspondance 26
-
-1 La vente par correspondance de médicaments est régie par la législation fédérale et soumise à
-
-autorisation du département.
-
-2 Le Conseil d'Etat réglemente la procédure d'autorisation.
-
-Art. 117
-
-Pharmacie d'établissement 26
-
-1 Le département peut autoriser les établissements sanitaires, les institutions socio-éducatives et les
-
-établissements de détention à tenir une pharmacie non accessible au public pour les traitements
-effectués dans ces établissements. Cette pharmacie est placée sous le contrôle du pharmacien.
-2 L'article 169 est réservé.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-48
-
-Art. 117a
-
-Assistance pharmaceutique 33
-
-1 Les établissements médico-sociaux ainsi que les institutions socio-éducatives dans lesquelles des
-
-produits thérapeutiques sont dispensés peuvent être astreints par le département à se doter d'une
-assistance pharmaceutique afin de garantir l'usage rationnel, correct et économique des médicaments
-prescrits à leurs résidents.
-2 Les conditions d'application sont fixées par le département, après consultation des associations
-
-faîtières.
-
-Art. 118
-
-Règlement
-
-1 Le Conseil d'Etat réglemente l'installation, la tenue, l'inspection des pharmacies, l'exécution et la
-
-répétition des ordonnances, la préparation et la vente des médicaments, ainsi que les modalités du
-remplacement au sens de l'article 85.
-
-Art. 119
-
-Chiropraticiens 8, 13, 26, 33
-
-a) Compétences
-
-1 Le chiropraticien a seul qualité :
-
-a.
-
-pour traiter les maladies et les troubles du fonctionnement auxquels s'appliquent les méthodes
-thérapeutiques qu'il a apprises dans le cadre de sa formation sanctionnée par les titres
-professionnels mentionnés à l'article 120;
-
-b.
-
-pour délivrer, dans les limites de ses compétences, des déclarations et des certificats médicaux et
-médico-légaux.
-
-2 Sont réservées les attributions que la loi confère aux médecins et autres professions visées par la
-
-présente loi.
-
-3 Le chiropraticien est habilité, dans les limites de ses compétences, à effectuer, à déléguer et à
-
-prescrire des examens d'imagerie diagnostique, des analyses de laboratoire et d'autres examens
-paracliniques ainsi qu'à prescrire des médicaments dans les limites fixées par la législation fédérale
-sur l'assurance maladie[W].
-3bis Il est habilité à utiliser les médicaments soumis à ordonnance médicale nécessaire à l'exercice de
-
-sa profession. Le département fixe la liste de ces médicaments.
-
-4 Le chiropraticien participe à la prévention des maladies et des accidents ainsi qu'au maintien et à la
-
-promotion de la santé.
-5…
-
-6 Le chiropraticien pratique à titre dépendant ou indépendant. S'il s'agit d'un chiropraticien titulaire du
-
-seul diplôme fédéral ou d'un titre jugé équivalent par le droit fédéral, il exerce sous la supervision d'un
-chiropraticien autorisé à pratiquer dans le canton de Vaud.
-
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33
-8
-
-49
-
-[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 120
-
-13, 26, 33
-
-b) Autorisation de pratiquer
-
-1 L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre admis en Suisse
-
-conformément à un accord international, au droit fédéral ou à un accord intercantonal. Les
-chiropraticiens titulaires d'une autorisation délivrée sur la base de l'examen intercantonal restent au
-bénéfice de cette autorisation.
-2…
-
-Art. 121
-
-… 13
-
-Art. 122
-
-d) Cabinets secondaires 2
-
-1 Le chiropraticien qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne
-
-seront ainsi ouverts qu'alternativement. Le chiropraticien informe le département de l'existence de ces
-cabinets.
-
-Section III
-Art. 122a
-
-Autres professions de la santé
-Psychologues psychothérapeutes 2, 8, 33
-
-a) Rôle et compétence
-
-1 Le psychologue psychothérapeute administre des traitements dont l'efficacité est reconnue. Il n'est
-
-pas habilité à prescrire ou à administrer des médicaments.
-
-2 Le psychologue psychothérapeute attire l'attention du patient sur l'opportunité d'en référer à un
-
-médecin lorsque son état exige un examen ou un traitement d'ordre médical ; cette indication figure au
-dossier du patient.
-3 ...
-4 Le psychologue psychothérapeute pratique à titre dépendant ou indépendant.
-
-Art. 122b
-
-2, 33
-
-b) Autorisation de pratiquer
-
-1 L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre de base en psychologie ainsi
-
-que d'un titre postgrade en psychothérapie admis en Suisse conformément à un accord international
-ou au droit fédéral.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-8
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-13
-26
-
-50
-
-2 Le psychologue psychothérapeute qui effectue une formation postgrade pratique sous la supervision
-
-directe d'un psychiatre ou d'un psychologue psychothérapeute autorisé à pratiquer. Le département
-peut émettre des directives concernant la pratique de la psychothérapie déléguée, en particulier quant
-au nombre autorisé d'assistants en formation.
-3 Le psychologue psychothérapeute titulaire d'une autorisation de pratiquer délivrée avant l'entrée en
-
-vigueur de la loi fédérale sur les psychologues[AC] reste au bénéfice de cette autorisation.
-
-[AC] Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS
-
-935.81)
-
-Art. 122c
-
-Logopédistes-orthophonistes 13, 33
-
-a) Rôle et compétence
-
-1 Le logopédiste-orthophoniste administre des traitements aux personnes souffrant de troubles de la
-
-communication (langage oral et écrit, voix). Il exerce également des activités de conseil et de
-prévention dans les mêmes domaines.
-2 Le logopédiste-orthophoniste exerce à titre dépendant ou indépendant.
-3 La législation sur la pédagogie spécialisée[AD] est réservée.
-
-[AD] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
-
-Art. 122d
-
-13, 33
-
-b) Autorisation de pratiquer
-
-1 L'autorisation de pratiquer est délivrée aux personnes titulaires d'un titre admis en Suisse
-
-conformément à un accord international, au droit fédéral ou à un accord intercantonal.
-2 Le Conseil d'Etat peut fixer des conditions supplémentaires.
-
-Art. 122e
-
-Ostéopathes 13, 33
-
-1 L'ostéopathe est habilité à prendre des mesures prophylactiques, et à traiter des troubles fonctionnels
-
-qui proviennent de modifications réversibles des structures de l'organisme, ceci selon les règles
-établies par l'ostéopathie.
-
-2 L'ostéopathe est notamment autorisé à traiter des états tissulaires se traduisant par des restrictions
-
-de mobilité et par des dysfonctionnements de l'organisme à l'aide des techniques et des manipulations
-ostéopathiques.
-3 L'ostéopathe doit attirer l'attention du patient sur l'opportunité d'en référer à un médecin lorsque son
-
-état exige un examen ou un traitement d'ordre médical; cette indication figure au dossier du patient.
-4 L'ostéopathe n'est pas habilité à procéder à d'autres interventions, à prescrire, à remettre ou
-
-administrer des médicaments ni à pratiquer des actes de radiologie et de laboratoire.
-
-13
-33
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-
-51
-
-5 L'ostéopathe est porteur d'un titre admis en Suisse conformément à un accord international, au droit
-
-fédéral ou à un accord intercantonal.
-
-6 L'ostéopathe pratique à titre dépendant ou indépendant.
-7 Le professionnel qui effectue son stage pratique dans le but de se présenter à la seconde partie de
-
-l'examen intercantonal travaille sous la supervision directe d'un ostéopathe autorisé. Le département
-peut émettre des directives notamment sur le nombre autorisé de professionnels en formation.
-8 L'ostéopathe titulaire d'une autorisation délivrée sur la base d'un certificat de capacité reconnu par le
-
-département reste au bénéfice de cette autorisation.
-
-Art. 122f
-
-… 13, 26, 33
-
-Art. 122g
-
-Stagiaire 13
-
-1 L'ostéopathe peut s'adjoindre un stagiaire en formation au maximum.
-2 Le stagiaire exerce à titre dépendant sous la responsabilité et le contrôle direct de l'ostéopathe.
-3 Le stage est limité dans le temps aux besoins de la préparation à l'examen.
-
-Art. 122h
-
-Sages-femmes 13, 33
-
-1 L'activité de la sage-femme consiste à :
-
-a.
-
-conseiller la future mère au cours de la grossesse, lui apporter les soins préventifs, assurer le suivi
-des grossesses physiologiques, dispenser les soins curatifs que prescrit le médecin ou que
-nécessite l'état de la patiente en cas d'urgence ; lorsqu'elle assure le suivi d'une grossesse
-physiologique, la sage-femme est tenue de signaler à la patiente qu'une consultation médicale est
-indiquée avant la 16ème semaine ;
-
-b.
-
-assister la mère et l'enfant pendant l'accouchement, ainsi que conduire de façon indépendante un
-accouchement présumé normal ; s'il se présente des complications, elle est tenue de faire
-immédiatement appel à un médecin ;
-
-c.
-
-donner les premiers soins au nouveau-né et à l'accouchée ainsi qu'enseigner aux parents les
-mesures d'hygiène personnelle et les soins à donner aux enfants ;
-
-d.
-
-prescrire les examens et prescrire ou administrer les médicaments ou pansements nécessaires à
-l'exercice de sa profession. Le département fixe la liste de ces examens et de ces médicaments ;
-
-e.
-
-contribuer à l'amélioration de la qualité et de l'efficacité des soins, au développement de la
-profession et collaborer à des programmes de promotion de la santé publique.
-
-2 La sage-femme pratique à titre dépendant ou indépendant.
-3 La sage-femme peut délivrer des certificats d'incapacité dans le cadre de situations de grossesse ou
-
-d'allaitement.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-52
-
-Art. 122i
-
-Thérapeutes de la psychomotricité 13, 33
-
-a) Rôle et compétences
-
-1 Le thérapeute de la psychomotricité examine, évalue et traite des patients souffrant de troubles
-
-psychomoteurs ou moteurs, liés à des troubles émotionnels cognitifs ou de la perception pour les
-prévenir ou en atténuer les répercussions.
-2 Il contribue aussi à la prévention par le dépistage des troubles psychomoteurs d'origine somatique,
-
-psychogène ou psychosociale et par la sensibilisation des autres professionnels.
-
-3 Il collabore avec le médecin traitant et les autres professionnels de la santé concernés, le cas
-
-échéant.
-
-4 Le thérapeute de la psychomotricité pratique à titre dépendant ou indépendant.
-5 La législation sur la pédagogie spécialisée[AD] est réservée.
-
-[AD] Loi du 01.09.2015 sur la pédagogie spécialisée(BLV 417.31)
-
-Art. 122j
-
-13, 33
-
-b) Autorisation de pratiquer
-
-1 L'autorisation de pratiquer est délivrée au thérapeute de la psychomotricité porteur d'un titre admis en
-
-Suisse conformément à un accord international, au droit fédéral ou à un accord intercantonal.
-2 Le Conseil d'Etat peut fixer des conditions supplémentaires.
-
-Art. 123
-
-Ergothérapeutes 10, 13, 26, 33
-
-1 Sur prescription du médecin, l'ergothérapeute collabore au traitement des malades et handicapés
-
-physiques ou psychiques qui éprouvent des difficultés à réaliser ou à organiser leurs activités
-quotidiennes. Le traitement vise à améliorer ou à maintenir les fonctions motrices, sensorielles,
-cognitives ou psychiques permettant ainsi la restauration de l'autonomie dans l'accomplissement des
-activités du patient.
-2 De manière autonome, l'ergothérapeute évalue les difficultés du patient et choisit librement les
-
-moyens et méthodes de traitement qu'il juge le mieux adaptés au patient. L'ergothérapeute propose, en
-séance individuelle ou de groupe, des activités ou exercices spécifiques aux besoins de la
-réhabilitation du patient.
-3 L'ergothérapeute aménage l'environnement des personnes handicapées, conseille sur le choix de
-
-moyens auxiliaires et confectionne des moyens adaptés individuellement aux besoins du patient
-(orthèses, supports de positionnement, aides techniques pour les activités quotidiennes).
-4 L'ergothérapeute pratique à titre dépendant ou indépendant.
-
-5 L'ergothérapeute est porteur d'un titre admis en Suisse conformément à un accord international, au
-
-droit fédéral ou à un accord intercantonal.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13
-33
-
-53
-
-Art. 123a
-
-Hygiénistes dentaires 13, 26, 33
-
-a) Rôle et compétences
-
-1 L'hygiéniste dentaire administre les traitements d'hygiène bucco-dentaire.
-2 Son activité comprend notamment les domaines suivants :
-
-a.
-
-a. l'enseignement de l'hygiène buccale et la prophylaxie des maladies bucco-dentaires ;
-
-b.
-
-la fluoration locale ;
-
-c.
-
-l'enlèvement du tartre, le nettoyage et le polissage des dents.
-
-3 En cas de soupçon d'affection bucco-dentaire sortant de son champ de compétences, l'hygiéniste
-
-adresse son patient à un médecin-dentiste.
-
-4 Sous le contrôle du médecin-dentiste, l'hygiéniste peut effectuer des radiographies des dents et des
-
-mâchoires ainsi que le développement des clichés.
-
-5 L'hygiéniste peut effectuer le traitement de la parodontite à l'exception des parodontites sévères. Le
-
-département fixe les modalités d'application.
-
-6 L'hygiéniste est habilité à pratiquer l'anesthésie locale sous la supervision d'un médecin-dentiste
-
-autorisé à pratiquer et à condition d'avoir suivi une formation spécifique reconnue par le département.
-Le département fixe les modalités d'application.
-6bis L'hygiéniste est habilité à utiliser les médicaments soumis à ordonnance médicale nécessaires à
-
-l'exercice de sa profession. Le département fixe la liste de ces médicaments.
-7 Les articles 13 et 19 à 25d sont applicables par analogie.
-8 L'hygiéniste dentaire pratique à titre dépendant ou indépendant.
-
-9 L'hygiéniste est détenteur d'un titre admis en Suisse conformément à un accord international, au droit
-
-fédéral ou à un accord intercantonal.
-
-Art. 123b
-
-… 13, 26, 33
-
-Art. 124
-
-Infirmiers 13, 33
-
-1 L'infirmier est détenteur d'un titre admis en Suisse conformément à un accord international, au droit
-
-fédéral ou à un accord intercantonal. Cette personne est compétente pour donner professionnellement
-les soins ci-après :
-a.
-
-soutien et suppléance dans les activités de la vie quotidienne ;
-
-b.
-
-accompagnement dans les situations de crise et dans la période de fin de vie ;
-
-c.
-
-participation aux mesures préventives, diagnostiques et thérapeutiques ;
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-54
-
-d.
-
-participation à des actions de prévention des maladies et des accidents ainsi que de maintien et de
-promotion de la santé, de réadaptation fonctionnelle et de réinsertion sociale ;
-
-e.
-
-contribution à l'amélioration de la qualité et de l'efficacité des soins infirmiers, au développement de
-la profession et collaboration à des programmes de recherche concernant la santé publique ;
-
-f.
-
-délivrance de prescriptions sous le numéro de compte créancier de l'établissement sanitaire, dans le
-cadre d'un processus établi et supervisé par le médecin ;
-
-g.
-
-organisation et contrôle des activités destinées aux bénéficiaires de soins en coordonnant les
-interventions interdisciplinaires, en supervisant les actes délégués à des auxiliaires et en veillant à la
-sécurité des processus.
-
-2 L'infirmier donne ces soins de façon autonome à l'exception de la lettre c où cette personne agit sur
-
-délégation du médecin.
-
-3 Les articles 13 et 19 à 25d sont applicables par analogie.
-4 L'infirmier pratique à titre dépendant ou indépendant.
-5 Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du
-
-versement par l'Etat des montants destinés à couvrir la part résiduelle du coût des soins en application
-de la législation fédérale sur l'assurance-maladie[W], l'infirmier doit remplir les conditions suivantes :
-a.
-
-être titulaire d'une autorisation de pratiquer à titre indépendant délivrée par le département ;
-
-b.
-
-établir des modalités de collaboration avec les centres médico-sociaux rattachés à l'Association
-vaudoise d'aide et de soins à domicile et, à la demande du département, si les circonstances
-l'exigent, avec d'autres prestataires de soins ;
-
-c.
-
-adhérer aux réseaux de soins conformément à l'article 3 de la loi vaudoise sur les réseaux [AE] ;
-
-d.
-
-fournir au département toutes les informations utiles à la vérification du caractère approprié et
-économique des prestations délivrées, conformément à l'article 32 de la loi fédérale sur l'assurancemaladie[W] , ainsi que la qualité des prestations délivrées sous un angle de santé publique. Le Conseil
-d'Etat fixe les principes applicables à la vérification de ces informations. Il peut notamment limiter le
-nombre d'heures donnant droit au financement de l'Etat.
-
-6 Le département est chargé de la mise en œuvre du versement par l'Etat des montants destinés à
-
-couvrir la part résiduelle du coût des soins au sens de l'alinéa 5. Il peut confier cette tâche à des
-instances privées.
-[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[AE] Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
-
-Art. 124a
-
-Assistante en soins et en santé communautaire 26
-
-1 L'assistante en soins et en santé communautaire accompagne et supplée des personnes dans les
-
-activités de la vie quotidienne.
-
-2 Elle travaille au sein d'équipes pluridisciplinaires dans des institutions sanitaires et sociales.
-
-26
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-55
-
-3 Elle assure des soins et des prestations relevant des domaines tant administratif que logistique et,
-
-sur délégation, médico-technique.
-
-4 Elle pratique exclusivement à titre dépendant.
-
-Art. 124b
-
-Infirmiers praticiens spécialisés 33
-
-1 L'infirmier praticien spécialisé est une personne dont la formation, de niveau master, lui permet
-
-d'assumer, dans son champ de compétences et de manière autonome, les responsabilités médicales
-suivantes :
-a.
-
-prescrire et interpréter des tests diagnostiques ;
-
-b.
-
-effectuer des actes médicaux ;
-
-c.
-
-prescrire des médicaments et en assurer le suivi et les ajustements.
-
-2 L'infirmier praticien spécialisé pratique en principe à titre dépendant, au sein d'un établissement
-
-sanitaire ou d'une organisation de soins. Il peut toutefois également pratiquer à titre indépendant, dans
-le cadre d'une convention passée avec un médecin autorisé à pratiquer à titre indépendant.
-3 L'infirmier praticien spécialisé assume la responsabilité pénale des actes qu'il effectue en application
-
-de l'alinéa 1. Le règlement précise les limites des responsabilités civiles énumérées à l'alinéa 1. Les
-organisations professionnelles concernées sont consultées sur le règlement.
-
-Art. 125
-
-Infirmières assistantes
-
-1 L'infirmière assistante, sous la direction du médecin ou de l'infirmière, dispense des soins de base et
-
-participe aux soins techniques que nécessitent les patients des établissements sanitaires ou des
-services de soins à domicile.
-
-2 Elle dispense, de sa propre initiative, les soins d'hygiène et de confort dans les établissements pour
-
-malades chroniques.
-
-3 L'infirmière assistante pratique exclusivement à titre dépendant.
-
-Art. 125a
-
-Masseurs médicaux 13, 26, 33
-
-1 Le masseur médical est spécialisé dans le domaine des traitements de médecine physique propres à
-
-exercer la mobilisation tissulaire manuelle et instrumentale à l'aide d'appareils, et par là-même, à
-participer au processus thérapeutique scientifiquement fondé qui influence de manière locale, réflexe
-ou générale, les différents tissus, organes et systèmes du corps humain.
-2 Le masseur médical exerce à titre dépendant ou indépendant sur prescription d'un médecin. Il est
-
-détenteur d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un
-accord intercantonal.
-3 Le masseur médical titulaire d'une autorisation délivrée sur la base d'un certificat de capacité reconnu
-
-par le département reste au bénéfice de cette autorisation.
-
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33
-13
-
-56
-
-4 Le massage sportif, de bien-être, de confort ou à but esthétique pratiqué sur une personne présumée
-
-en bonne santé ne relève pas de la présente loi.
-
-Art. 126
-
-Podologues 13, 33
-
-1 Le podologue assure, dans son champ de compétences, les soins préventifs, thérapeutiques et
-
-palliatifs des pieds, de sa propre initiative ou sur délégation médicale.
-
-2 Il est en outre habilité à confectionner des appareillages et des semelles orthopédiques.
-3 Lorsqu'il soupçonne une affection médicale grave atteignant le pied, il adresse le patient à un
-
-médecin.
-
-4 Le podologue est détenteur d'un titre admis en Suisse conformément à un accord international, au
-
-droit fédéral ou à un accord intercantonal.
-
-5 Le podologue pratique à titre dépendant ou indépendant.
-
-Art. 127
-
-Physiothérapeutes 13, 33
-
-1 Le physiothérapeute administre, sur prescription du médecin, du médecin-dentiste ou du
-
-chiropraticien des thérapies manuelles et des traitements mettant en oeuvre des agents physiques tels
-que mouvements, chaleur, électricité notamment. Il détermine de lui-même le traitement qu'il juge le
-mieux adapté au patient lorsque le médecin, le médecin-dentiste ou le chiropraticien ne l'a pas précisé.
-2 Lorsque le physiothérapeute dispense des soins à but préventif à des personnes présumées en bonne
-
-santé, la prescription médicale n'est pas requise.
-
-3 Le physiothérapeute exerce à titre dépendant ou indépendant.
-4 Le physiothérapeute est détenteur d'un titre admis en Suisse conformément à un accord international,
-
-au droit fédéral ou à un accord intercantonal.
-
-Art. 128
-
-…2
-
-Art. 129
-
-Ambulanciers 13, 26, 33
-
-1 L'activité de l'ambulancier consiste à :
-
-a.
-
-assurer de façon autonome, dans son champ de compétences ou, pour les actes médico-délégués,
-sous l'autorité d'un médecin habilité, la prise en charge préhospitalière et le transport des patients
-nécessitant des soins ;
-
-b.
-
-évaluer ou apprécier, dans les limites de ses compétences, l'état physique et psychique des
-personnes prises en charge ;
-
-c.
-
-prendre, dans son champ de compétences, les mesures propres à maintenir ou rétablir les fonctions
-vitales ;
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13
-33
-
-57
-
-d.
-
-utiliser les médicaments nécessaires à l'exercice de sa profession selon les algorithmes fixés par le
-département ou sur délégation d'un médecin.
-
-2 L'ambulancier exerce sous sa propre responsabilité pour tout ce qui a trait aux techniques de
-
-sauvetage et aux soins préhospitaliers qui relèvent de sa compétence.
-
-3 L'ambulancier est détenteur d'un titre admis en Suisse conformément à un accord international, au
-
-droit fédéral ou à un accord intercantonal.
-
-4 L'ambulancier pratique à titre dépendant ou indépendant.
-5 L'ambulancier n'est pas astreint à la tenue d'un dossier du patient. Il établit toutefois un rapport
-
-d'intervention. L'article 87 alinéa 5 de la présente loi s'applique par analogie.
-6 Le Conseil d'Etat [AF] règle les modalités d'interventions et de transports.
-
-[AF] Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients (
-
-BLV 810.81.1)
-
-Art. 129a
-
-Techniciens ambulanciers 33
-
-1 L'activité du technicien ambulancier consiste à :
-
-a.
-
-collaborer avec l'ambulancier, dans son champ de compétences, à la prise en charge des patients en
-situation urgente ou non urgente ;
-
-b.
-
-assurer de façon autonome avec un équipier chauffeur la prise en charge des patients pour des
-transferts interhospitaliers stables.
-
-2 Le technicien ambulancier pratique à titre dépendant.
-3 Le technicien ambulancier est titulaire d'un titre admis en Suisse conformément à un accord
-
-international, au droit fédéral ou à un accord intercantonal.
-
-4 Le Conseil d'Etat règle les modalités d'intervention et de transport des patients.
-
-Art. 130
-
-…8
-
-Art. 130a
-
-… 10, 13
-
-Art. 130b
-
-… 10, 13
-
-Art. 130c
-
-Diététiciens 10
-
-1 L'activité du diététicien consiste à:
-
-a.
-
-organiser, surveiller et expliquer la préparation des régimes alimentaires dans les établissements
-sanitaires;
-
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 24.09.1996 entrée en vigueur le 03.12.1996
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-33
-8
-
-58
-
-b.
-
-prodiguer, sur prescription médicale, des conseils nutritionnels à des patients non hébergés dans un
-établissement sanitaire;
-
-c.
-
-fournir, de sa propre initiative, des conseils nutritionnels à des personnes présumées en bonne
-santé.
-
-2 Le diététicien pratique à titre dépendant ou indépendant.
-
-Art. 131
-
-Techniciens en radiologie médicale 4
-
-1 L'activité que le technicien en radiologie déploie sous le contrôle du médecin consiste à:
-
-a.
-
-collaborer aux examens de radiodiagnostic et de techniques similaires;
-
-b.
-
-dispenser des traitements de radiothérapie.
-
-2 Pour les examens radiologiques courants, il manipule de manière autonome les installations
-
-techniques de radiologie.
-
-3 Il assiste en outre le médecin pour les examens et les traitements de médecine nucléaire.
-4 Le technicien en radiologie est habilité à prendre des clichés pour le radiodiagnostic sous le contrôle
-
-du chiropraticien dans les limites des compétences de ce dernier.
-
-5 Le technicien en radiologie pratique exclusivement à titre dépendant.
-
-Art. 132
-
-Techniciens en salle d'opération 4
-
-1 L'activité que le technicien en salle d'opération déploie sous le contrôle du médecin ou de l'infirmière
-
-consiste à:
-a.
-
-effectuer les travaux de préparation et d'asepsie des locaux, des instruments et du matériel;
-
-b.
-
-effectuer le travail d'instrumentation durant l'opération.
-
-2 Le technicien en salle d'opération pratique exclusivement à titre dépendant.
-
-Art. 133
-
-Technicienne en analyses biomédicales diplômée 26
-
-1 La technicienne en analyses biomédicales diplômée est titulaire du diplôme fédéral de la profession
-
-ou d'un titre jugé équivalent par l'autorité fédérale compétente.
-
-2 La technicienne en analyses biomédicales diplômée pratique des analyses et des examens de
-
-laboratoire sur du matériel humain en vue de fournir les données nécessaires au médecin pour
-l'établissement du diagnostic et la surveillance du traitement.
-3 La technicienne en analyses biomédicales pratique exclusivement à titre dépendant.
-
-4
-26
-
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-59
-
-Art. 134
-
-Opticiens 13, 26, 33
-
-a) Rôle et compétences
-
-1 Il existe deux catégories d'opticiens :
-
-a.
-
-l'opticien titulaire du diplôme fédéral de formation supérieure (opticien diplômé) ou l'optométriste,
-seuls autorisés à pratiquer les travaux à risques tels que les examens de la vue et l'adaptation des
-lentilles de contact ;
-
-b.
-
-l'opticien titulaire du certificat fédéral de capacité (opticien) et dont l'activité consiste dans la
-fabrication des lunettes.
-
-2 Les deux catégories d'opticiens peuvent pratiquer à titre dépendant ou indépendant. Ils sont
-
-détenteurs d'un titre admis en Suisse conformément à un accord international, au droit fédéral ou à un
-accord intercantonal. L'étendue de l'activité autorisée dépend du type de titre.
-3…
-3bis La prescription de lunettes et lentilles de contact à des enfants de moins de 16 ans est du ressort
-
-exclusif de l'ophtalmologue.
-
-4 Seuls l'opticien, l'opticien diplômé et l'optométriste sont habilités à préparer les verres et les lentilles
-
-de contact destinés à une correction optique prédéterminée par un opticien diplômé, un optométriste
-ou un ophtalmologue.
-
-Art. 135
-
-b) Commerces d'optique 13
-
-1 Le commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé ou d'un opticien.
-
-Le responsable doit être présent durant 80 % des heures d'ouverture. Il ne peut diriger qu'un seul
-commerce.
-2 Il existe deux catégories de magasins :
-
-a.
-
-les magasins de type A (avec équipement pour l'exécution des examens de la vue ou l'adaptation des
-lentilles de contact) doivent être placés sous la responsabilité d'un opticien diplômé;
-
-b.
-
-les magasins de type B (sans équipement pour l'exécution des examens de la vue et l'adaptation des
-lentilles de contact) peuvent être placés sous la responsabilité d'un opticien.
-
-3 Le Conseil d'Etat peut réserver certaines activités particulières, notamment l'adaptation des verres de
-
-contact, aux opticiens diplômés ayant acquis une formation spécialisée dans ce domaine.
-
-Art. 136
-
-c) Obligations professionnelles 13, 26
-
-1 L'opticien diplômé est tenu d'adresser son client à un médecin lorsque l'examen de la vue permet de
-
-déceler un élément pathologique ou en fait craindre l'existence.
-2…
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-60
-
-Art. 137
-
-d) Conditions d'exploitation
-
-1 L'installation et l'exploitation d'un commerce d'optique sont subordonnées à l'autorisation du
-
-département.
-
-2 L'autorisation d'exploiter est délivrée à l'opticien responsable. Elle est personnelle et intransmissible.
-3 Lorsque l'opticien responsable n'est pas propriétaire, il doit bénéficier vis-à-vis du propriétaire de toute
-
-l'indépendance nécessaire pour assumer la direction et la responsabilité du commerce.
-4 L'article 197 est réservé.
-
-Art. 138
-
-e) Remplacement 13
-
-1 Un opticien peut remplacer un opticien diplômé à la tête d'un commerce d'optique de type A.
-2 Dans ce cas le remplaçant n'est pas habilité à effectuer les examens de la vue et l'adaptation des
-
-lentilles de contact.
-
-3 Le remplacement ne durera pas plus de quatre semaines. Une éventuelle prolongation pourra être
-
-accordée par le département sur la base d'une demande motivée.
-
-Art. 138a
-
-Orthoptiste 26
-
-1 L'orthoptiste définit et applique les mesures thérapeutiques destinées à corriger les déviations
-
-strabiques, les troubles oculomoteurs et les troubles sensoriels visuels.
-
-2 Il pratique à titre dépendant sous la direction du médecin ophtalmologue.
-
-Art. 139
-
-…4
-
-Art. 140
-
-Droguistes 26
-
-a) Définition et compétences
-
-1 Il existe deux catégories de droguistes :
-
-a.
-
-les titulaires du certificat fédéral de capacité, qui pratiquent exclusivement sous la supervision d'un
-droguiste titulaire du diplôme fédéral;
-
-b.
-
-les titulaires du diplôme fédéral qui peuvent être autorisés à pratiquer à titre dépendant ou
-indépendant.
-
-2 Le département se prononce sur l'équivalence d'autres titres.
-3 En dehors de son activité concernant les produits techniques ou relevant notamment de la législation
-
-sur les produits chimiques, le droguiste est autorisé à vendre des médicaments conformément aux
-dispositions de la législation fédérale sur les produits thérapeutiques.
-
-13
-26
-4
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-61
-
-Art. 141
-
-26
-
-1 Seul le droguiste titulaire du diplôme fédéral peut être autorisé à diriger une droguerie.
-
-Art. 142
-
-33
-
-b) Conditions d'exploitation
-
-1 La droguerie est exploitée sous la direction d'un droguiste diplômé, dit droguiste responsable, qui
-
-exerce personnellement et effectivement une surveillance sur l'activité qui y est déployée.
-
-2 L'installation et l'exploitation des drogueries sont subordonnées à l'autorisation du département.
-3 Le droguiste diplômé ne peut diriger qu'une seule droguerie. Avec l'accord du département, il peut
-
-toutefois remplacer provisoirement un autre droguiste.
-
-4 L'autorisation d'exploiter est délivrée au droguiste responsable. Elle est personnelle et
-
-intransmissible.
-
-5 Lorsque le droguiste responsable n'est pas propriétaire de la droguerie, il doit bénéficier vis-à-vis du
-
-propriétaire de l'indépendance nécessaire pour assumer la direction et la responsabilité de la droguerie.
-6…
-
-Art. 143
-
-… 26
-
-Chapitre VIIbis Organisations de soins
-Section I
-Art. 143a
-
-Dispositions générales
-Définition 10
-
-1 Les organisations de soins sont des organisations qui emploient des personnes exerçant des
-
-professions soignantes au sens de l'article 74 et qui dispensent des soins à des patients non hébergés
-dans un établissement sanitaire.
-
-Art. 143b
-
-Autorisation d'exploiter 10, 33
-
-1 L'exploitation d'une organisation de soins, quelle que soit son importance, est soumise à l'autorisation
-
-préalable du département.
-
-2 Le contrôle et la surveillance des organisations de soins sont régis par la présente loi et ses
-
-règlements d'application, la législation sur la planification et le financement des établissements
-sanitaires d'intérêt public[K], ainsi que les dispositions légales liées à la part du coût des soins financée
-par l'Etat.
-[K] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
-
-public et des réseaux de soins (BLV 810.01)
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-10 Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-26
-33
-
-62
-
-Art. 143c
-
-Conditions d'exploitation 10, 33
-
-1 Les organisations de soins respectent les conditions d'exploitation posées par la présente loi.
-2 Le Conseil d'Etat peut fixer des conditions d'exploitation supplémentaires.
-3 La publicité des organisations de soins est régie par les articles 82 et 150 de la présente loi par
-
-analogie.
-
-Art. 143d
-
-Sanctions 10
-
-1 Lorsque les conditions fixées ne sont pas observées, le département peut, en tout temps, restreindre
-
-le champ d'activité de l'organisation de soins ou en ordonner la fermeture temporaire ou définitive.
-
-Art. 143e
-
-Dossier du patient 10
-
-1 Les organisations de soins doivent tenir un dossier pour chaque patient. L'article 87 est applicable par
-
-analogie.
-
-Section II
-Art. 143f
-
-Organisations de soins à domicile
-Définition 10, 28
-
-1 L'organisation de soins à domicile fournit ambulatoirement ou au domicile du patient les soins et les
-
-prestations destinées à:
-a.
-
-permettre aux personnes qui le souhaitent de rester dans leur environnement familier et social;
-
-b.
-
-éviter, différer ou raccourcir le séjour dans un établissement sanitaire.
-
-2 Ces soins et ces prestations comprennent notamment les soins de base, les soins infirmiers, la
-
-physiothérapie, l'ergothérapie, ainsi que des activités de conseil et de prévention.
-
-3 Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens
-
-de la législation fédérale sur l'assurance-maladie [W] si elle dispose d'un mandat du département et si
-les conditions cumulatives suivantes sont remplies :
-a.
-
-les problèmes de santé aigus du patient sont connus et stabilisés. Des prestations diagnostiques et
-thérapeutiques dans un hôpital de soins aigus ne sont plus nécessaires ;
-
-b.
-
-le patient a besoin provisoirement d'un encadrement professionnel qualifié, en particulier par du
-personnel soignant ;
-
-c.
-
-un séjour dans un centre de traitement et de réadaptation ou dans une unité de gériatrie d'un hôpital
-n'est pas indiqué ;
-
-d.
-
-l'objectif de la prise en charge est que le patient puisse de nouveau exploiter dans son
-environnement habituel les aptitudes disponibles avant le séjour hospitalier ;
-
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-28 Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-10
-33
-
-63
-
-e.
-
-un plan de soins avec les mesures en vue d'atteindre les objectifs conformes à la lettre d. est établi.
-[W] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 143g
-
-Conditions d'exploitation 10, 28
-
-1 L'organisation de soins à domicile doit disposer:
-
-a.
-
-d'un directeur répondant aux exigences des articles 147 à 149;
-
-b.
-
-d'un médecin-conseil;
-
-c.
-
-du personnel spécialisé ayant reçu la formation nécessaire à l'accomplissement de sa mission;
-
-d.
-
-des équipements et des locaux nécessaires à la fourniture des soins mentionnés à l'article 143f;
-
-e.
-
-d'une structure permettant de répondre aux demandes de soins;
-
-f.
-
-d'un système d'information permettant de fournir au département les renseignements statistiques
-nécessaires;
-
-g.
-
-d'un système d'évaluation et d'amélioration de la qualité agréé par le département;
-ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose.
-
-2 Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du
-
-versement par l'Etat de subventions destinées à couvrir la part résiduelle du coût des soins en
-application de la législation fédérale, une organisation de soins à domicile doit respecter par analogie
-les conditions posées par l'article 4, alinéa 1, lettres a, b, e et h, ainsi que par les articles 32a et suivants
-de la loi sur la planification et le financement des établissements sanitaires [K] . Elle doit en outre
-bénéficier d'un mandat accordé par le département, sur la base des conditions suivantes :
-a.
-
-capacité de répondre à la couverture des besoins, notamment du point de vue des soins, du champ
-géographique d'intervention et du type de patientèle ;
-
-b.
-
-présence d'un dispositif d'admission, d'évaluation et de suivi des cas ;
-
-c.
-
-mise en place d'une permanence en fonction des besoins ;
-
-d.
-
-élaboration de modalités de collaboration avec les Centres médico-sociaux rattachés à l'Association
-vaudoise d'aide et de soins à domicile ainsi qu'avec les réseaux de soins ;
-
-e.
-
-engagement à fournir des informations permettant à l'Etat de vérifier le respect de la législation,
-notamment concernant l'affectation conforme des ressources allouées et l'édiction de règles
-comptables et financières ;
-
-f.
-
-engagement à autoriser l'Etat à s'assurer de la qualité de la prise en charge des personnes ;
-
-g.
-
-capacité à fournir des "soins aigus et de transition" au sens de l'article143f.
-
-10
-28
-
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-64
-
-[K] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
-
-public et des réseaux de soins (BLV 810.01)
-
-Section III
-Art. 143h
-
-Organisations d'ergothérapie
-Conditions d'exploitation 10, 26
-
-1 L'organisation d'ergothérapie doit être dirigée par un ergothérapeute au bénéfice d'une autorisation de
-
-pratiquer à titre dépendant ou indépendant.
-2 Elle doit disposer:
-
-a.
-
-du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à l'article
-123;
-
-b.
-
-d'un système d'information permettant de fournir au département les renseignements statistiques
-nécessaires;
-
-c.
-
-d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
-
-Section IV
-Art. 143i
-
-Organisations de physiothérapie 33
-Conditions d'exploitation 33
-
-1 L'organisation de physiothérapie est dirigée par un physiothérapeute au bénéfice d'une autorisation
-
-de pratiquer à titre dépendant ou indépendant.
-2 Elle dispose:
-
-a.
-
-du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à
-l'article 127 ;
-
-b.
-
-d'un système d'information permettant de fournir au département les renseignements statistiques
-nécessaires ;
-
-c.
-
-d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
-
-Section V
-Art. 143j
-
-Organisations de diététique 33
-Conditions d'exploitation 33
-
-1 L'organisation de diététique est dirigée par un diététicien au bénéfice d'une autorisation de pratiquer à
-
-titre dépendant ou indépendant.
-2 Elle dispose:
-
-a.
-
-du personnel et des équipements nécessaires à la fourniture des traitements mentionnés à
-l'article 130c ;
-
-Modifié par la loi du 17.12.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-10
-26
-
-65
-
-b.
-
-d'un système d'information permettant de fournir au département les renseignements statistiques
-nécessaires ;
-
-c.
-
-d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
-
-Chapitre VIII
-Art. 144
-
-Etablissements sanitaires
-
-Définition 2, 5, 26
-
-1 Sont considérées comme établissements sanitaires les installations servant à l'hébergement des
-
-personnes en vue de la conservation, de l'amélioration ou du rétablissement de leur santé, ainsi que les
-institutions dans lesquelles des soins sont dispensés à des personnes non hospitalisées, dans la
-mesure où le caractère thérapeutique des prestations fournies l'emporte sur tout autre aspect.
-2…
-3 Le Conseil d'Etat désigne les différents types d'établissements qui relèvent de cette définition.
-
-Section I
-Art. 145
-
-Etablissements sanitaires de droit privé
-Autorisation de construire et de transformer
-
-1 La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire
-
-doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les
-conditions [AG]. Demeure réservée la législation sur les constructions et l'aménagement du territoire .
-
-[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
-
-de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-
-Art. 146
-
-Autorisation d'exploiter 26
-
-1 L'exploitation d'un établissement sanitaire est soumise à l'autorisation préalable du département.
-2 Cette autorisation délivrée au requérant n'est pas transmissible.
-3 Lorsque le requérant n'entend pas diriger lui-même l'établissement, il désigne un responsable de
-
-l'exploitation. Il en va de même lorsque le requérant est une personne morale.
-
-Art. 147
-
-Conditions 13, 26, 31, 33
-
-1 Pour obtenir une autorisation d'exploiter, le requérant doit démontrer que :
-
-a.
-
-l'établissement est dirigé par un responsable d'exploitation répondant aux conditions énumérées à
-l'article 148 de la présente loi;
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 11.12.1991 entrée en vigueur le 01.01.1992
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-2
-5
-
-66
-
-b.
-
-l'établissement dispose d'un responsable médical (art. 149a) voire d'un responsable infirmier (art.
-149b), ainsi que du personnel qualifié en nombre suffisant;
-
-bbis. dans la mesure où il est autorisé à exploiter des services d'urgence ou de soins intensifs,
-l'établissement dispose d'un service de garde médicale adapté aux soins qu'il dispense et
-conforme aux exigences prévues par le règlement, en particulier d'un service apte à assurer une
-garde médicale 24 heures sur 24 et 7 jours sur 7 sous le responsabilité d'un médecin-chef;
-c.
-
-son organisation est adéquate et respecte les droits des patients au sens de la présente loi;
-
-d.
-
-la localisation de l'établissement, ses accès sont adéquats et son environnement ne présente pas
-d'inconvénient au sens de la présente loi;
-
-e.
-
-l'établissement dispose des locaux et de l'équipement nécessaire répondant aux exigences d'hygiène
-et de sécurité des patients;
-
-f.
-
-l'établissement répond aux exigences de prévention et de lutte contre l'incendie et les éléments
-naturels;
-
-g.
-
-une assurance responsabilité civile couvre ses activités.
-
-h.
-
-l'établissement contribue, dans la mesure de ses capacités, à la relève dans les professions de la
-santé. Il s'assure en outre que ses employés satisfont à l'exigence de formation continue prévue par
-la législation sanitaire. Le département fixe les modalités.
-
-2 Le requérant qui répond aux conditions susmentionnées reçoit une autorisation d'exploiter un
-
-établissement sanitaire de la part du département.
-
-3 Le Conseil d'Etat [AG] règle les conditions d'octroi et d'exercice de l'autorisation.
-
-[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
-
-de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-
-Art. 148
-
-Responsable de l'exploitation 13, 26
-
-1 Le responsable de l'exploitation doit :
-
-a.
-
-justifier de connaissances professionnelles suffisantes, fixées par le département ;
-
-b.
-
-avoir l'exercice des droits civils ;
-
-c.
-
-ne pas avoir été condamné pour un crime ou un délit incompatible avec la profession ;
-
-d.
-
-bénéficier d'un état de santé physique ou psychique qui lui permet d'assumer les charges liées à la
-direction de l'établissement ;
-
-e.
-
-n'être débiteur d'aucun acte de défaut de biens, provisoire ou définitif ;
-
-f.
-
-suivre la formation continue fixée par le département.
-
-2 Le département prend l'avis des associations concernées pour fixer les exigences mentionnées sous
-
-lettres a) et f).
-13
-26
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-67
-
-3…
-4 Le responsable d'exploitation qui répond aux conditions précitées reçoit une autorisation de diriger un
-
-établissement sanitaire.
-
-5 Le Conseil d'Etat [AG] règle les conditions d'octroi et d'exercice de l'autorisation.
-6 L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour
-
-manquements à ses devoirs professionnels.
-
-[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
-
-de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-
-Art. 149
-
-26
-
-1 Le responsable de l'exploitation dirige, personnellement et en fait, l'établissement sanitaire. Il met en
-
-place des conditions cadres permettant d'assurer la qualité et la sécurité des soins. Il veille au respect
-des exigences légales.
-2 En collaboration avec le médecin responsable, il est tenu d'annoncer au médecin cantonal tout décès
-
-ou événement grave intervenu dans le cadre de l'établissement et susceptible d'engager sa
-responsabilité ou celle d'une personne exerçant ou ayant exercé une profession de la présente loi.
-3 Le Conseil d'Etat [AG] précise les conditions d'application de cette disposition.
-
-[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
-
-de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-
-Art. 149a
-
-Responsabilité médicale 13
-
-1 La responsabilité médicale de l'établissement sanitaire est assumée par un médecin autorisé à
-
-pratiquer dans le canton de Vaud et choisi parmi les médecins ayant une activité régulière dans
-l'établissement.
-
-2 Le médecin a pour tâche d'organiser le service médical, de veiller à ce que l'activité médicale soit
-
-conforme à la législation en la matière, de veiller à ce que les patients aient accès aux soins que
-nécessitent leurs besoins, de veiller à l'administration correcte des thérapies et des médicaments
-prescrits, de veiller à l'hygiène hospitalière. Dans ces domaines, il collabore directement avec la
-direction administrative de l'établissement et avec l'infirmier responsable des soins.
-3 Sa désignation est soumise à l'approbation du département.
-4 Son remplacement doit être assuré.
-5 Le renvoi du médecin responsable de l'établissement fait l'objet d'un rapport circonstancié au
-
-département.
-
-26
-13
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-
-68
-
-6 La responsabilité médicale d'un établissement peut être confiée à une personne pratiquant une autre
-
-profession relevant du présent chapitre lorsque les soins qui y sont donnés relèvent de sa compétence
-et qu'elle a une activité régulière dans l'établissement.
-7 Le règlement précise les exigences en matière de formation et les conditions d'exercice de la
-
-fonction.
-
-Art. 149b
-
-Responsabilité infirmière 13, 26
-
-1 Les soins infirmiers délivrés dans les établissements sanitaires sont placés sous la responsabilité
-
-d'une infirmière responsable qui organise le service infirmier et veille à ce que l'activité infirmière soit
-conforme à la législation et aux bonnes pratiques. Elle garantit la qualité, la coordination et le
-développement des soins dispensés dans l'établissement.
-2 Les hôpitaux et les cliniques comportant plusieurs départements ou sites disposent, en plus, d'une
-
-personne assumant la direction des soins. Celle-ci veille notamment au développement d'une
-philosophie et d'une pratique commune des soins entre les sites.
-
-3 Ces responsables collaborent avec les directions médicale et administrative, ainsi qu'avec le
-
-responsable de la surveillance pharmaceutique de l'établissement.
-
-4 Le règlement précise les exigences en matière de formation et les conditions d'exercice de la
-
-fonction.
-
-Art. 150
-
-Publicité 4, 26
-
-1 Le Conseil d'Etat [AG] réglemente la publicité directe ou indirecte des établissements sanitaires dans le
-
-sens prévu à l'article 82, alinéas 1 et 2.
-
-[AG] Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés
-
-de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-
-Art. 151
-
-Surveillance et inspection 13, 26
-
-1 Le département est habilité à procéder, avec ou sans préavis, à l'inspection des établissements,
-
-notamment pour contrôler la qualité et la sécurité des prestations fournies aux patients et aux
-résidents.
-
-2 Les inspectrices disposent d'un libre accès aux locaux, aux documents liés à l'organisation de
-
-l'établissement et aux renseignements sur la dotation et les qualifications du personnel.
-
-3 Elles peuvent entendre le personnel ainsi que les patients ou résidents. Elles ont accès aux dossiers
-
-de ces derniers sous réserve de leur consentement lorsqu'ils ont leur capacité de discernement.
-
-13
-26
-4
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-69
-
-Art. 151a
-
-Retrait de l'autorisation 13, 26
-
-1 L'autorisation d'exploiter ou de diriger peut être retirée, en partie ou en totalité, pour une durée
-
-déterminée ou indéterminée, ou encore assortie de conditions, si une ou plusieurs conditions requises
-pour son octroi ne sont pas ou plus remplies.
-2 Le département décide après avoir pris l'avis du service en charge de la santé publique. L'intéressé
-
-doit pouvoir se déterminer.
-
-3 Les articles 184 et suivants sont réservés.
-
-Art. 151b
-
-… 13, 26
-
-Art. 151c
-
-13
-
-1 Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 151, 151a et 151b.
-
-Section II
-Art. 152
-
-Etablissements apparentés de droit privé
-Définition 2, 26, 33
-
-1 Sont considérées comme apparentées aux établissements sanitaires les institutions dans lesquelles
-
-des prestations à caractère médical sans effet thérapeutique direct ou des prescriptions d'hygiène
-préventive sont dispensées ou sont effectuées notamment les laboratoires d'analyses médicales
-humaines et vétérinaires ainsi que les instituts de radiologie.
-2…
-2bis Les articles 145 à 151c s'appliquent par analogie aux établissements apparentés de droit privé.
-3 Le Conseil d'Etat établit la liste des établissements apparentés.
-
-Art. 153
-
-2
-
-1 La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont
-
-soumis à l'autorisation du département. Le règlement [AH] fixe les conditions qui régissent la création et
-l'exploitation de l'établissement apparenté.
-[AH] Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV
-
-812.05.1)
-
-Art. 153a
-
-13
-
-1 Sont considérés comme laboratoires indépendants d'analyses pour la médecine humaine les
-
-laboratoires mandatés par d'autres fournisseurs de prestations et qui font d'autres analyses que celles
-effectuées dans le cadre des soins de base au sens de la législation fédérale sur l'assurance-maladie.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-70
-
-2 Le directeur du laboratoire indépendant est au bénéfice du titre de spécialiste en analyses de
-
-laboratoire médical FAMH (Association suisse des chefs de laboratoire d'analyses médicales) ou d'une
-formation reconnue par le département, dans les domaines d'activité du laboratoire.
-3 Des analyses dans une discipline où le directeur ne possède pas les qualifications nécessaires
-
-peuvent être admises si un collaborateur est au bénéfice du titre de spécialiste en analyses de
-laboratoire médical FAMH ou d'une formation reconnue par le département dans cette discipline.
-4 Le directeur peut diriger plus d'un laboratoire, mais au maximum trois. Dans ce cas, il désigne un
-
-remplaçant dans chaque laboratoire.
-
-Art. 154
-
-Sanctions 13
-
-1 Les articles 151, 151a et 151b sont applicables par analogie.
-
-Section III
-Art. 155
-
-Etablissements et instituts sanitaires cantonaux et
-établissements sanitaires autonomes de droit public 33
-Etablissements et instituts sanitaires cantonaux 6, 33
-
-1 Les établissements et instituts sanitaires cantonaux sont des établissements sanitaires, au sens des
-
-articles 144 et 152, ainsi que des instituts scientifiques créés et exploités par l'Etat. Ils sont placés
-sous l'autorité du département.
-2…
-
-Art. 155a
-
-Etablissements sanitaires autonomes de droit public 33
-
-1 Les dispositions relatives aux établissements sanitaires de droit privé s'appliquent par analogie aux
-
-établissements sanitaires autonomes de droit public. Les lois spéciales qui régissent le statut de ces
-derniers sont réservées.
-
-Art. 156
-
-Enseignement
-
-1 Certains établissements et instituts sanitaires cantonaux peuvent être chargés d'un enseignement
-
-universitaire, après consultation de la Faculté de médecine.
-
-Art. 157
-
-Conventions
-
-1 Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant
-
-sur l'enseignement, la recherche, les soins ou d'autres prestations.
-
-13
-33
-6
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
-
-71
-
-Art. 158
-
-… 2, 4, 6
-
-Art. 159
-
-…6
-
-Chapitre IX
-Art. 160
-
-… 26
-
-Art. 161
-
-… 26
-
-Art. 162
-
-… 26
-
-Art. 163
-
-… 26
-
-Art. 164
-
-… 24, 26
-
-Art. 165
-
-… 26
-
-Chapitre X
-
-... 26
-
-Produits thérapeutiques 26
-
-Art. 166
-
-… 26
-
-Art. 166a
-
-Produits thérapeutiques 26
-
-1 La législation fédérale [AI] sur les produits thérapeutiques est applicable.
-
-[AI] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-Art. 167
-
-… 26
-
-Art. 168
-
-… 26
-
-Art. 169
-
-Autorisation de fabrication 26
-
-1 La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées
-
-par la législation fédérale [AI] est soumise à autorisation du département.
-2…
-
-3 L'alinéa 1 est applicable à la fabrication de médicaments dans les drogueries, dans les limites fixées
-
-par la réglementation cantonale.
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-6
-Modifié par la loi du 16.11.1993 entrée en vigueur le 01.01.1995
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-24 Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-2
-4
-
-72
-
-4 Les remplissages et mélanges simples sans mise en forme galénique ne sont pas soumis à
-
-autorisation.
-
-5 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
-
-[AI] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-Art. 169a
-
-Sang et produits sanguins 26
-
-1 Le stockage de sang et des produits sanguins est soumis à autorisation du département.
-2 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
-
-Art. 169b
-
-Surveillance et inspections 26
-
-1 Le service en charge de la santé publique est chargé de la surveillance et des inspections.
-
-Art. 169c
-
-Commerce de moyens et appareils thérapeutiques 26
-
-1 Le commerce de moyens et appareils thérapeutiques et diagnostic peut être soumis à autorisation du
-
-département.
-
-2 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
-
-Art. 170
-
-… 26
-
-Art. 171
-
-Autorisation de mise sur le marché 4, 26
-
-1 Les médicaments fabriqués dans une pharmacie ou une droguerie pour leur propre clientèle dans les
-
-limites fixées par la législation fédérale et cantonale conformément à l'article 169, alinéa 1 doivent
-obtenir une autorisation de mise sur le marché du département.
-2…
-3 ...
-4 Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation de mise sur le marché.
-
-Art. 172
-
-… 26
-
-Art. 173
-
-… 13
-
-Art. 174
-
-… 26
-
-Art. 175
-
-Mise dans le commerce 9, 24, 26
-
-1…
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26
-4
-
-73
-
-2 Lorsqu'un motif de santé publique le justifie, le département peut limiter ou interdire la mise dans le
-
-commerce de médicaments ou d'associations de médicaments, ainsi que leur prescription.
-
-Art. 176
-
-26
-
-1 Le Conseil d'Etat réglemente [AJ] la remise des médicaments vétérinaires par les médecins-
-
-vétérinaires.
-
-[AJ] Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
-
-Art. 177
-
-26
-
-1 Lorsque les circonstances locales rendent l'approvisionnement en médicaments particulièrement
-
-difficile, le département peut accorder, à titre temporaire, à un médecin l'autorisation de dispenser des
-médicaments.
-2 Au surplus, la dispensation de médicaments par les médecins et les médecins-dentistes n'est
-
-autorisée qu'en cas d'urgence.
-
-3 Les conseillères en planning familial sont autorisées à remettre la contraception d'urgence aux
-
-conditions fixées par la législation fédérale.
-
-4 La législation fédérale en matière de remise de médicaments est réservée.
-
-Art. 178
-
-Acquisition directe par l'Etat
-
-1 Lorsque cette mesure s'impose dans l'intérêt général de la santé publique, notamment en cas
-
-d'épidémie ou d'épizootie, ou de danger d'épidémie ou d'épizootie, le département peut, sur décision du
-Conseil d'Etat et après avoir requis le préavis du Conseil de santé, se procurer directement auprès des
-fabricants, des grossistes ou des pharmaciens, et distribuer en vue de leur application les vaccins,
-sérums et médicaments. Le département, sur préavis du Conseil de santé, décide dans chaque cas
-particulier des modalités d'exécution.
-
-Art. 179
-
-Revente 26
-
-1 Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un
-
-revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux
-termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques [AI] .
-[AI] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-Modifié par la loi du 20.05.1997 entrée en vigueur le 22.07.1997
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-9
-
-24
-
-74
-
-Chapitre XI
-Art. 180
-
-Mesures préparatoires et mesures sanitaires d'urgence
-
-Principes généraux 16, 26
-
-1 Le Conseil d'Etat prend les mesures préparatoires nécessaires pour faire face à des événements
-
-exceptionnels exigeant notamment l'engagement de moyens extraordinaires sur le plan sanitaire.
-
-2 L'organisation, les préparatifs ainsi que la structure des organes de conduite et leurs compétences
-
-sont fixés par voie réglementaire.
-
-3 Tout organisateur de manifestation importante comportant des risques sanitaires doit mettre en
-
-place, à ses frais, une infrastructure adéquate et prendre les mesures nécessaires à la sécurité
-sanitaire de l'événement. Ces mesures doivent être validées par le service en charge de la santé
-publique qui en fixe les conditions.
-
-Art. 181
-
-… 16
-
-Art. 182
-
-Application 16, 26
-
-1 Pour l'application du service sanitaire arrêté dans le cadre du concept protection de la population, le
-
-Conseil d'Etat peut notamment :
-a.
-
-astreindre les personnes exerçant une des professions de la présente loi, libérées ou exemptées du
-service militaire ou de la protection civile, à une formation minimale et à participer aux secours en
-cas de catastrophe ;
-
-b.
-
-suspendre le libre choix du médecin et de l'établissement sanitaire ;
-
-c.
-
-contraindre les établissements sanitaires de droit public et de droit privé à mettre en place un
-dispositif propre à accueillir et à traiter les patients qui leur sont confiés par des organes de
-conduite.
-
-Art. 183
-
-Urgences préhospitalières 13, 33
-
-1 On entend par urgences préhospitalières les urgences somatiques, psychiatriques et sociales.
-2 Le Conseil d'Etat réglemente l'organisation et l'exploitation des services assurant la prise en charge
-
-des urgences préhospitalières. Ces dernières sont gérées par une Centrale d'appels sanitaires urgents.
-3 Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans un
-
-règlement. L'Etat participe à son financement.
-
-Modifié par la loi du 23.11.2004 entrée en vigueur le 01.02.2005
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-16
-26
-
-75
-
-Art. 183a
-
-… 13, 31
-
-Chapitre XII
-Art. 184
-
-Dispositions pénales et mesures d'exécution
-
-Infractions 2, 4, 13, 26
-
-1 Quiconque enfreint la présente loi ou une de ses dispositions d'exécution est passible d'une amende
-
-de Fr. 500.- à Fr. 200'000.-.
-
-Art. 185
-
-Usage indu d'un titre 13, 26
-
-1 Est passible d'une amende de Fr. 500.- à Fr. 100'000.- quiconque se donne indûment pour titulaire de
-
-l'une des professions relevant de la présente loi ou porte à cet égard un titre de nature à induire le
-public en erreur.
-
-Art. 186
-
-Exercice illégal d'une profession de la santé 13, 20
-
-1 Est passible d'une amende de Fr. 500.- à Fr. 200'000.- quiconque, sans droit, fait acte de médecin, de
-
-médecin-vétérinaire, de médecin-dentiste, de pharmacien ou exerce l'une des autres professions
-relevant de la présente loi.
-
-2 Lorsque le prévenu aura agi en cédant à un mobile honorable et que son acte n'aura produit aucun
-
-résultat dommageable, il pourra être exempté de toute peine.
-
-Art. 187
-
-Complicité, tentative et instigation 26
-
-1 La complicité, la tentative et l'instigation d'une infraction à la présente loi ou à l'une de ses
-
-dispositions d'exécution sont punissables.
-
-Art. 188
-
-Mesures spéciales 26
-
-1 Indépendamment des peines prévues aux articles qui précèdent, l'autorité saisie d'une infraction peut
-
-ordonner toute mesure propre à faire cesser l'état de fait contraire au droit ; elle peut notamment
-ordonner le séquestre, la confiscation ou même la destruction des choses qui font l'objet de l'infraction
-ou qui ont servi à la commettre. Elle peut ordonner la publication du prononcé ou du jugement aux frais
-de la personne condamnée.
-2 Elle peut aussi mettre à la charge de la personne condamnée tout ou partie des frais des contrôles
-
-(inspections, analyses, expertises, etc.) qui ont permis de déceler l'infraction. Le département peut
-prendre une décision similaire à l'endroit d'une personne non condamnée si, par sa faute, elle a
-provoqué de tels contrôles. Il peut agir de même à l'égard de l'auteur d'une dénonciation faite à la
-légère.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-2
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-4
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-20 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-13
-31
-
-76
-
-Art. 189
-1 Lorsque les mesures ordonnées en application de l'article 35 ne sont pas exécutées, l'autorité
-
-compétente peut y pourvoir d'office, aux frais du ou des responsables.
-
-Art. 190
-
-Procédure
-
-1 La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements
-
-d'application, ont lieu conformément à la loi sur les contraventions [AK] .
-[AK] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-Art. 191
-
-Sanctions administratives 13, 26, 31, 33
-
-1 Lorsqu'une personne n'observe pas la présente loi ou ses dispositions d'application, lorsqu'elle a fait
-
-l'objet d'une condamnation pour un crime ou un délit, lorsqu'elle est convaincue d'immoralité ou de
-procédés frauduleux ou lorsqu'elle fait preuve dans l'exercice de sa profession de négligence, de
-résistance aux ordres de l'autorité ou d'incapacité, le département peut lui infliger les sanctions
-administratives suivantes :
-a.
-
-l'avertissement ;
-
-b.
-
-le blâme ;
-
-c.
-
-l'amende de Fr. 500.- à Fr. 20'000.- ;
-
-d.
-
-la mise en place de conditions, la limitation, la suspension, le retrait temporaire ou définitif de
-l'autorisation de pratiquer, d'exploiter ou de diriger ou encore le retrait de la qualité de responsable.
-
-e.
-
-la fermeture des locaux ;
-
-f.
-
-l'interdiction de pratiquer.
-
-1bis En cas de violation du devoir de formation continue au sens de l'article 78a de la présente loi, seules
-
-peuvent être prononcées les sanctions visées à l'alinéa 1 lettres a à c.
-2 Ces sanctions peuvent être cumulées.
-
-3 Sauf dans les cas où un avertissement est prononcé, le département peut publier la décision
-
-prononcée dès qu'elle est exécutoire ou la communiquer aux autorités sanitaires d'autres cantons, à
-des organismes chargés d'appliquer la législation sur l'assurance-maladie obligatoire ou à d'autres
-tiers concernés lorsqu'un intérêt public ou privé prépondérant l'exige.
-3bis Un tel intérêt est présumé lorsque la communication est destinée à une commission ad hoc de
-
-l'association professionnelle dont la personne sanctionnée est membre.
-
-4 Les compétences de la Commission d'examen des plaintes, figurant à l'article 15d, alinéa 4, lettre c de
-
-la présente loi sont réservées.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-13
-26
-
-77
-
-5 Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à
-
-l'exercice de la médecine vétérinaire conformément à l'article 5a de la présente loi.
-
-Art. 191a
-
-Mesures provisionnelles 26, 33
-
-1 En cas d'urgence, le département peut en tout temps prendre les mesures propres à prévenir ou faire
-
-cesser un état de fait contraire à la présente loi ou menaçant la sécurité des patients ou le respect de
-leurs droits fondamentaux. Il peut notamment suspendre ou retirer provisoirement à son titulaire une
-autorisation de pratiquer, de diriger ou d'exploiter ou la qualité de responsable.
-
-2 Lorsqu'une telle mesure est prise à l'encontre d'un établissement sanitaire, l'organe compétent de ce
-
-dernier dispose d'un délai d'un mois pour remplacer le titulaire de l'autorisation d'exploiter, de diriger ou
-le responsable. A défaut le département désigne un responsable.
-3 En cas de besoin, le département peut requérir l'intervention de la force publique.
-4 Lorsque la situation l'exige, le département publie la décision prononcée dès qu'elle est exécutoire, ou
-
-la communique aux autorités sanitaires d'autres cantons, à des organismes chargés d'appliquer la
-législation sur l'assurance-maladie obligatoire ou à d'autres tiers concernés lorsqu'un intérêt public ou
-privé prépondérant l'exige.
-5 Un tel intérêt est présumé lorsque la communication est destinée à une commission ad hoc de
-
-l'association professionnelle dont la personne sanctionnée est membre.
-
-6 Le département en charge des affaires vétérinaires est compétent lorsque les mesures ont trait à
-
-l'exercice de la médecine vétérinaire conformément à l'article 5a de la présente loi.
-
-Art. 191b
-
-26
-
-1 Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 191 et 191a.
-
-Art. 192
-
-Procédure 26
-
-1 La poursuite conduisant au prononcé d'une sanction administrative se prescrit par 2 ans à compter
-
-de la date à laquelle le département a eu connaissance des faits incriminés.
-
-2 Tout acte d'instruction ou de procédure que le département, une autorité de poursuite pénale ou un
-
-tribunal opère en rapport avec les faits incriminés, entraîne une interruption du délai de prescription.
-3 La poursuite se prescrit dans tous les cas par dix ans à compter de la commission des faits
-
-incriminés.
-
-4 Si le fait incriminé constitue un acte réprimé par le droit pénal le délai de prescription plus long prévu
-
-par le droit pénal s'applique.
-
-Art. 192a
-
-Expropriation 4
-
-1 Les droits nécessaires à la construction et à l'exploitation rationnelle d'un établissement sanitaire
-
-d'intérêt public peuvent être acquis par voie d'expropriation.
-26
-33
-4
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-Modifié par la loi du 21.05.1991 entrée en vigueur le 26.07.1991
-
-78
-
-Art. 193
-
-… 2, 3, 13
-
-Chapitre XIII
-
-Dispositions transitoires et finales
-
-Art. 194
-1 Les personnes autorisées avant l'entrée en vigueur de la présente loi à pratiquer leur profession ou à
-
-exercer une activité soumise actuellement à ladite loi demeurent au bénéfice de cette autorisation.
-
-2 Elles n'en sont pas moins tenues de se conformer aux autres exigences de la présente loi ainsi qu'à
-
-ses dispositions d'application. Exceptionnellement, le département peut accorder un délai à qui en
-établit la nécessité.
-
-Art. 194a
-
-Emoluments 34
-
-1 Le service, de même que le département, peuvent percevoir des émoluments, de CHF 100.- à CHF
-
-10'000.- pour toute opération ou décision prise en application de la présente loi.
-2 L'émolument est calculé en fonction de l'importance du travail accompli.
-3 Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
-
-4 Le montant des frais extraordinaires, tels que notamment frais de recherche, d'expertise, d'enquête ou
-
-de publication, est perçu en sus.
-
-5 En règle générale, les émoluments et les frais sont supportés par le requérant.
-6 Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque
-
-celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou
-abusif.
-
-Art. 195
-
-… 26
-
-Art. 196
-
-… 26
-
-Art. 197
-
-13
-
-1 Les opticiens exerçant leur profession conformément au droit applicable avant l'entrée en vigueur de
-
-la présente loi peuvent assumer ou continuer d'assumer la responsabilité d'un commerce d'optique
-sans être au bénéfice de la formation prévue par l'article 135.
-2 Les restrictions concernant les examens de la vue sont maintenues.
-3 Le Conseil d'Etat peut soumettre les opticiens à de nouvelles restrictions en vertu de l'article 135,
-
-alinéa 2, de la présente loi.
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.01.1988
-Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
-13 Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-34 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
-26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-2
-3
-
-79
-
-Art. 198
-1 Dès son entrée en vigueur, la présente loi abroge :
-
-a.
-
-la loi du 22 mars 1926 concernant l'application dans le Canton de Vaud de la loi et des ordonnances
-fédérales sur les stupéfiants et réglementant leur usage ;
-
-b.
-
-la loi du 27 novembre 1930 pour l'application dans le Canton de Vaud de la loi fédérale sur la lutte
-contre la tuberculose du 13 juin 1928 ;
-
-c.
-
-la loi du 23 mai 1939 sur les malades mentaux et autres psychopathes ;
-
-d.
-
-la loi du 12 décembre 1949 sur le traitement des alcooliques ;
-
-e.
-
-la loi du 1er septembre 1952 sur la Chambre des médecins ;
-
-f.
-
-la loi du 9 décembre 1952 sur l'organisation sanitaire ;
-
-g.
-
-le décret du 8 septembre 1965 autorisant le subventionnement des centres officiels régionaux
-d'ambulances et de premiers secours.
-
-Art. 199
-1 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le
-
-Conseil d'Etat en application des lois du 4 septembre 1928 et du 9 décembre 1952 sur l'organisation
-sanitaire demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
-
-Art. 199a
-
-Dispositions transitoires de la loi du 3 juin 2014 31
-
-1 Dans un délai de trois mois dès l'entrée en vigueur de la loi du 3 juin 2014, le département informe les
-
-institutions de soins ambulatoires et les institutions de soins dentaires ambulatoires qui sont
-assimilées à des établissements sanitaires en application des articles 97, alinéa 4 et 105, alinéa 4. Ces
-institutions ont un délai d'un an dès la communication du département pour satisfaire aux conditions
-d'obtention de l'autorisation d'exploiter.
-
-Art. 199b
-
-Disposition transitoire de la loi du 14 novembre 2017 33
-
-1 Les pharmaciens assistants agréés par le département selon l'article 93 alinéa 3 dans sa version
-
-au 1er janvier 2015, restent au bénéfice de cet agrément et peuvent exercer sous la supervision d'un
-pharmacien autorisé à pratiquer.
-
-Art. 200
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-2 Il est chargé de prendre toutes mesures pour assurer la transition entre la nouvelle loi et les
-
-dispositions qu'elle abroge.
-
-31
-33
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 14.11.2017 entrée en vigueur le 01.02.2018
-
-80
+[^1]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 1a; entrée en vigueur au 01.06.2009)
+[^2]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 6 du 16.11.1993 (Modification Al. 2; entrée en vigueur au 01.01.1995) / Modif. 13 du 19.03.2002 (Modification Al. 2 b,h; entrée en vigueur au 01.01.2003) / Modif. 22 du 30.01.2007 (Modification Al. 2 c,h; entrée en vigueur au 01.01.2008) / Modif. 26 du 17.03.2009 (Introduction Al. 2 j-m; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 2 j; entrée en vigueur au 01.01.2015)
+[^5]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 5; entrée en vigueur au 01.06.2009)
+[^6]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018)
+[^7]: Historique: Modif. 6 du 16.11.1993 (Abrogation Al. 1 c; entrée en vigueur au 01.01.1995) / Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1 a-h; entrée en vigueur au 01.06.2009; Abrogation Al. 1 i-l; entrée en vigueur au 01.06.2009)
+[^8]: Historique: Modif. 1 du 17.11.1986 (Introduction Art. 6a; entrée en vigueur au 20.01.1987) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^9]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 3,4; entrée en vigueur au 01.02.2018)
+[^10]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 8; entrée en vigueur au 01.01.2003)
+[^11]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 2 c; entrée en vigueur au 01.06.2009)
+[^12]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^13]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 2,3; entrée en vigueur au 01.02.2018)
+[^14]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
+[^15]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 11; entrée en vigueur au 01.06.2009)
+[^16]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 11a; entrée en vigueur au 01.06.2009)
+[^17]: Historique: Modif. 19 du 21.03.2006 (Modification Al. 2; entrée en vigueur au 01.07.2006) / Modif. 26 du 17.03.2009 (Modification Al. 1 d,j,m; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018)
+[^18]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 3; entrée en vigueur au 01.01.1988) / Modif. 7 du 20.05.1996 (Modification Al. 6; entrée en vigueur au 23.07.1996) / Modif. 13 du 19.03.2002 (Abrogation Al. 3; entrée en vigueur au 01.01.2003; Modification Al. 6-8; entrée en vigueur au 01.01.2003) / Modif. 24 du 06.05.2008 (Modification Al. 1 d; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. 1,2,5,6,7; entrée en vigueur au 01.06.2009; Abrogation Al. 4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 2,5; entrée en vigueur au 01.02.2018; Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
+[^19]: Code pénal suisse du 21.12.1937, RS 311.0
+[^20]: Historique: Modif. 1 du 17.11.1986 (Introduction Art. 13a; entrée en vigueur au 20.01.1987) / Modif. 22 du 30.01.2007 (Abrogation Art. 13a; entrée en vigueur au 01.01.2008)
+[^21]: Historique: Modif. 1 du 17.11.1986 (Introduction Art. 13b; entrée en vigueur au 20.01.1987) / Modif. 19 du 21.03.2006 (Modification Al. 1; entrée en vigueur au 01.07.2006) / Modif. 22 du 30.01.2007 (Abrogation Art. 13b; entrée en vigueur au 01.01.2008)
+[^22]: Historique: Modif. 1 du 17.11.1986 (Introduction Art. 13c; entrée en vigueur au 20.01.1987) / Modif. 22 du 30.01.2007 (Abrogation Art. 13c; entrée en vigueur au 01.01.2008)
+[^23]: Historique: Modif. 1 du 17.11.1986 (Introduction Art. 13d; entrée en vigueur au 20.01.1987) / Modif. 22 du 30.01.2007 (Abrogation Art. 13d; entrée en vigueur au 01.01.2008)
+[^24]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 13e; entrée en vigueur au 01.09.2002)
+[^25]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 13f; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^26]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 13g; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1 d; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^27]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 13h; entrée en vigueur au 01.06.2009)
+[^28]: Historique: Modif. 17 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005) / Modif. 19 du 21.03.2006 (Modification Al. 2; entrée en vigueur au 01.07.2006) / Modif. 26 du 17.03.2009 (Modification Al. 2,3; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018)
+[^29]: Historique: Modif. 17 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005) / Modif. 19 du 21.03.2006 (Modification Al. 2; entrée en vigueur au 01.07.2006) / Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018)
+[^30]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15a; entrée en vigueur au 01.01.2004) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.10.2009; Introduction Al. 2bis,6-9; entrée en vigueur au 01.10.2009) / Modif. 30 du 29.05.2012 (Modification Al. 2,2bis,3; entrée en vigueur au 01.01.2013) / Modif. 31 du 03.06.2014 (Modification Al. t,1,4,5,7,8; entrée en vigueur au 01.01.2015; Introduction Al. 8bis; entrée en vigueur au 01.01.2015)
+[^31]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^32]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^33]: Code civil suisse du 10 décembre 1907, RS 210
+[^34]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
+[^35]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 15b; entrée en vigueur au 01.10.2009) / Modif. 30 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 2; entrée en vigueur au 01.01.2013) / Modif. 31 du 03.06.2014 (Modification Al. 1 b; entrée en vigueur au 01.01.2015)
+[^36]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^37]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15c; entrée en vigueur au 01.01.2003) / Modif. 23 du 12.06.2007 (Modification Al. 6; entrée en vigueur au 01.01.2008) / Modif. 25 du 28.10.2008 (Modification Al. 6; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. 1-3,5,6; entrée en vigueur au 01.10.2009; Introduction Al. 7; entrée en vigueur au 01.10.2009) / Modif. 30 du 29.05.2012 (Modification Al. 5; entrée en vigueur au 01.01.2013) / Modif. 31 du 03.06.2014 (Modification Al. 1-3,5-7; entrée en vigueur au 01.01.2015)
+[^38]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15d; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-4; entrée en vigueur au 01.10.2009; Introduction Al. 5-6; entrée en vigueur au 01.10.2009) / Modif. 30 du 29.05.2012 (Modification Al. 4 d; entrée en vigueur au 01.01.2013; Introduction Al. 7; entrée en vigueur au 01.01.2013) / Modif. 31 du 03.06.2014 (Modification Al. 1,2,4 a-c,e,f,5; entrée en vigueur au 01.01.2015; Abrogation Al. 3,6; entrée en vigueur au 01.01.2015)
+[^39]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15e; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.10.2009; Introduction Al. 2; entrée en vigueur au 01.10.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1,2; entrée en vigueur au 01.01.2015)
+[^40]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15f; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 3; entrée en vigueur au 01.10.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1-3; entrée en vigueur au 01.01.2015)
+[^41]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15g; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.10.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1-4; entrée en vigueur au 01.01.2015; Introduction Al. 3bis, 3ter; entrée en vigueur au 01.01.2015)
+[^42]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 15h; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.10.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^43]: Historique: Modif. 12 du 05.12.2001 (Modification Al. 5; entrée en vigueur au 01.01.2003) / Modif. 13 du 19.03.2002 (Modification Al. 3,4; entrée en vigueur au 01.01.2003) / Modif. 14 du 11.02.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004) / Modif. 18 du 03.05.2005 (Modification Al. 6; entrée en vigueur au 01.07.2005)
+[^44]: Historique: Modif. 12 du 05.12.2001 (Introduction Art. 17a; entrée en vigueur au 01.01.2003)
+[^45]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 18; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^46]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 18a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^47]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 19; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 19; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^48]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 20; entrée en vigueur au 01.01.2003)
+[^49]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 20a; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 3; entrée en vigueur au 01.02.2018)
+[^50]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 21; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Introduction Al. 4; entrée en vigueur au 01.01.2013)
+[^51]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^52]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 22; entrée en vigueur au 01.01.2003)
+[^53]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 23; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Introduction Al. 5; entrée en vigueur au 01.06.2009) / Modif. 30 du 29.05.2012 (Modification Al. 3; entrée en vigueur au 01.01.2013)
+[^54]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 23a; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Abrogation Art. 23a; entrée en vigueur au 01.01.2013)
+[^55]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 23b; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Modification Al. t,1-3; entrée en vigueur au 01.01.2013; Introduction Al. 4-5; entrée en vigueur au 01.01.2013) / Modif. 32 du 03.03.2015 (Abrogation Art. 23b; entrée en vigueur au 01.09.2015)
+[^56]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 23c; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Modification Al. t,1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013) / Modif. 32 du 03.03.2015 (Abrogation Art. 23c; entrée en vigueur au 01.09.2015)
+[^57]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 23d; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Modification Al. 1-2; entrée en vigueur au 01.01.2013; Abrogation Al. 3; entrée en vigueur au 01.01.2013) / Modif. 37 du 21.11.2023 (Introduction Al. 4; entrée en vigueur au 01.01.2024)
+[^58]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 23e; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Modification Al. t,1-3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013) / Modif. 31 du 03.06.2014 (Modification Al. 1,3; entrée en vigueur au 01.01.2015)
+[^59]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 24; entrée en vigueur au 01.01.2003)
+[^60]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 25; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 2 a; entrée en vigueur au 01.06.2009; Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^61]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 25a; entrée en vigueur au 01.01.2003)
+[^62]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 25b; entrée en vigueur au 01.01.2003)
+[^63]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 25c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^64]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 25d; entrée en vigueur au 01.01.2003)
+[^65]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 27; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3-4; entrée en vigueur au 01.06.2009)
+[^66]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 27a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 27a; entrée en vigueur au 01.06.2009)
+[^67]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 27b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 27b; entrée en vigueur au 01.06.2009)
+[^68]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 27c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009)
+[^69]: Loi fédérale du 08.10.2004 sur la transplantation d'organes, de tissus et de cellule d'origine humaine (RS 810.21)
+[^70]: Historique: Modif. 29 du 21.02.2012 (Introduction Art. 27d; entrée en vigueur au 01.01.2013)
+[^71]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1 c,d,f; entrée en vigueur au 01.06.2009; Introduction Al. 1 i-l; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^72]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009) / Modif. 35 du 18.12.2018 (Introduction Al. 4; entrée en vigueur au 01.09.2019)
+[^73]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 29a; entrée en vigueur au 01.06.2009)
+[^74]: Historique: Modif. 21 du 03.10.2006 (Modification Al. 1 c; entrée en vigueur au 01.01.2007; Introduction Al. 3; entrée en vigueur au 01.01.2007) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^75]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^76]: Historique: Modif. 22 du 30.01.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 26 du 17.03.2009 (Modification Art. 32; entrée en vigueur au 01.06.2009)
+[^77]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 32a; entrée en vigueur au 01.06.2009)
+[^78]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 33; entrée en vigueur au 01.06.2009)
+[^79]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 33a; entrée en vigueur au 01.06.2009)
+[^80]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009)
+[^81]: Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
+[^82]: Voir règlement du 25.02.1998 sur l'approbation des plans directeurs et des installations de distribution d'eau et sur l'approvisionnement en eau potable en temps de crise (BLV 721.31.1)
+[^83]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009)
+[^84]: Voir règlement du 26.06.1987 sur le contrôle de la qualité hygiénique de l'eau des plages (BLV 818.31.1) et arrêté du 10.05.1963 sur l'hygiène des piscines (BLV 818.31.2)
+[^85]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 38; entrée en vigueur au 01.06.2009)
+[^86]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009)
+[^87]: Voir loi fédérale du 18.12.1970 sur la lutte contre les maladies transmissibles de l'homme (RS 818.101) et l'ensemble de la section RS 818.1 (Maladies transmissibles)
+[^88]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 40a; entrée en vigueur au 01.06.2009)
+[^89]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 40b; entrée en vigueur au 01.06.2009)
+[^90]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 40c; entrée en vigueur au 01.06.2009)
+[^91]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 41; entrée en vigueur au 03.12.1996)
+[^92]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009)
+[^93]: Historique: Modif. 8 du 24.09.1996 (Modification Art. 43; entrée en vigueur au 03.12.1996)
+[^94]: Historique: Modif. 24 du 06.05.2008 (Modification Art. 44; entrée en vigueur au 01.01.2009)
+[^95]: Historique: Modif. 11 du 14.12.1999 (Modification Art. 45; entrée en vigueur au 01.01.2001) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^96]: Historique: Modif. 11 du 14.12.1999 (Modification Art. 47; entrée en vigueur au 01.01.2001)
+[^97]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 2,3; entrée en vigueur au 01.06.2009)
+[^98]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009)
+[^99]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
+[^100]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^101]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009)
+[^102]: Voir loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11) et loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^103]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 55a; entrée en vigueur au 01.06.2009)
+[^104]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[^105]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^106]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 55b; entrée en vigueur au 01.06.2009)
+[^107]: Historique: Modif. 30 du 29.05.2012 (Modification ; entrée en vigueur au 01.01.2013)
+[^108]: Historique: Modif. 30 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^109]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 56a; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Abrogation Art. 56a; entrée en vigueur au 01.01.2013)
+[^110]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 56b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 3; entrée en vigueur au 01.06.2009) / Modif. 30 du 29.05.2012 (Abrogation Art. 56b; entrée en vigueur au 01.01.2013)
+[^111]: Historique: Modif. 15 du 21.09.2004 (Introduction Art. 56c; entrée en vigueur au 01.01.2005) / Modif. 30 du 29.05.2012 (Modification Art. 56c; entrée en vigueur au 01.01.2013) / Modif. 32 du 03.03.2015 (Abrogation Art. 56c; entrée en vigueur au 01.09.2015)
+[^112]: Historique: Modif. 27 du 19.05.2009 (Modification Art. 57; entrée en vigueur au 01.01.2011) / Modif. 30 du 29.05.2012 (Modification Al. t,1; entrée en vigueur au 01.01.2013; Introduction Al. 2-4; entrée en vigueur au 01.01.2013)
+[^113]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^114]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 30 du 29.05.2012 (Modification Art. 58; entrée en vigueur au 01.01.2013)
+[^115]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 59; entrée en vigueur au 01.01.2013)
+[^116]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 60; entrée en vigueur au 01.01.2013)
+[^117]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 61; entrée en vigueur au 01.01.2013)
+[^118]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 62; entrée en vigueur au 01.01.2013)
+[^119]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 63; entrée en vigueur au 01.01.2013)
+[^120]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 64; entrée en vigueur au 01.01.2013)
+[^121]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 65; entrée en vigueur au 01.01.2003)
+[^122]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 66; entrée en vigueur au 01.01.2013)
+[^123]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 67; entrée en vigueur au 01.01.2013)
+[^124]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 68; entrée en vigueur au 01.01.2013)
+[^125]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 69; entrée en vigueur au 01.01.2013)
+[^126]: Historique: Modif. 30 du 29.05.2012 (Abrogation Art. 70; entrée en vigueur au 01.01.2013)
+[^127]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 70a; entrée en vigueur au 01.06.2009)
+[^128]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 70b; entrée en vigueur au 01.02.2018) / Modif. 36 du 25.04.2023 (Modification tArt; entrée en vigueur au 01.08.2023; Modification Al. 1; entrée en vigueur au 01.08.2023; Modification Al. 1, 1-2; entrée en vigueur au 01.08.2023; Introduction Al. 1, 3; entrée en vigueur au 01.08.2023)
+[^129]: Historique: Modif. 36 du 25.04.2023 (Introduction Art. 70c; entrée en vigueur au 01.08.2023)
+[^130]: Historique: Modif. 36 du 25.04.2023 (Introduction Art. 70d; entrée en vigueur au 01.08.2023)
+[^131]: Historique: Modif. 36 du 25.04.2023 (Introduction Art. 70e; entrée en vigueur au 01.08.2023)
+[^132]: Historique: Modif. 36 du 25.04.2023 (Introduction tArt; entrée en vigueur au 01.08.2023; Introduction Al. 1; entrée en vigueur au 01.08.2023; Introduction Art. 70f; entrée en vigueur au 01.08.2023)
+[^133]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
+[^134]: Historique: Modif. 38 du 29.10.2024 (Introduction tArt; entrée en vigueur au 01.02.2025; Introduction Al. 1-5; entrée en vigueur au 01.02.2025; Introduction Art. 71a; entrée en vigueur au 01.02.2025)
+[^135]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
+[^136]: Loi fédérale du 18.12.1998 sur la procréation médicalement assistée (RS 810.11)
+[^137]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 72a; entrée en vigueur au 01.02.2018)
+[^138]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^139]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 73; entrée en vigueur au 01.01.1988)
+[^140]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
+[^141]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 73a; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 2 a-b; entrée en vigueur au 01.06.2009; Introduction Al. 2 e; entrée en vigueur au 01.06.2009)
+[^142]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 73b; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Abrogation Al. 2-3; entrée en vigueur au 01.06.2009)
+[^143]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a-c; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 d; entrée en vigueur au 26.07.1991) / Modif. 10 du 17.12.1997 (Modification Al. 1 c; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 74; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1-2; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009)
+[^144]: Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
+[^145]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3,4; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003; Introduction Al. 5; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3-5; entrée en vigueur au 01.06.2009; Introduction Al. 6-9; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 2,7; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Modification Al. 4,5,7; entrée en vigueur au 01.02.2018; Abrogation Al. 8; entrée en vigueur au 01.02.2018)
+[^146]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 75a; entrée en vigueur au 01.01.2015)
+[^147]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 3; entrée en vigueur au 01.01.1988) / Modif. 10 du 17.12.1997 (Modification Al. 3; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 76; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4-5; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 1-5; entrée en vigueur au 01.01.2015; Introduction Al. 6; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 4bis; entrée en vigueur au 01.02.2018)
+[^148]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^149]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 76a; entrée en vigueur au 01.07.2015)
+[^150]: Historique: Modif. 26 du 17.03.2009 (Abrogation Al. 1; entrée en vigueur au 01.06.2009)
+[^151]: Historique: Modif. 2 du 25.11.1987 (Abrogation Al. 1 e; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Abrogation Art. 78; entrée en vigueur au 01.06.2009)
+[^152]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 78a; entrée en vigueur au 01.01.2015)
+[^153]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 79; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 3; entrée en vigueur au 01.02.2018)
+[^154]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 80; entrée en vigueur au 01.01.2003)
+[^155]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 80a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1,3-4; entrée en vigueur au 01.06.2009) / Modif. 27 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 33 du 14.11.2017 (Modification Al. 4; entrée en vigueur au 01.02.2018)
+[^156]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009)
+[^157]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,2,4,6; entrée en vigueur au 01.06.2009; Abrogation Al. 3,5; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 2; entrée en vigueur au 01.02.2018; Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
+[^158]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^159]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 2; entrée en vigueur au 01.02.2018)
+[^160]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018)
+[^161]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 86; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1-5; entrée en vigueur au 01.02.2018; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.02.2018)
+[^162]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 87; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-5; entrée en vigueur au 01.06.2009)
+[^163]: Historique: Modif. 26 du 17.03.2009 (Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^164]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 90; entrée en vigueur au 01.01.2003)
+[^165]: Historique: Modif. 7 du 20.05.1996 (Modification Al. 2; entrée en vigueur au 23.07.1996; Introduction Al. 1 c; entrée en vigueur au 23.07.1996) / Modif. 26 du 17.03.2009 (Abrogation Art. 91; entrée en vigueur au 01.06.2009)
+[^166]: Historique: Modif. 7 du 20.05.1996 (Introduction Art. 91a; entrée en vigueur au 23.07.1996) / Modif. 13 du 19.03.2002 (Modification Art. 91a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.01.2015; Introduction Al. 2-7; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 4; entrée en vigueur au 01.02.2018)
+[^167]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 91b; entrée en vigueur au 01.01.2015)
+[^168]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 92; entrée en vigueur au 03.12.1996)
+[^169]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 4; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Abrogation Al. 8; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Art. 93; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-7; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.02.2018; Modification Al. 4,8; entrée en vigueur au 01.02.2018)
+[^170]: Historique: Modif. 9 du 20.05.1997 (Modification Al. 1 a; entrée en vigueur au 22.07.1997)
+[^171]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 95; entrée en vigueur au 01.01.1988)
+[^172]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 96; entrée en vigueur au 01.06.2009)
+[^173]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015)
+[^174]: Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS 818.101
+[^175]: Voir ordonnance du 19.11.1980 concernant les examens de médecin-dentiste (RS 811.112.3)
+[^176]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 102; entrée en vigueur au 01.06.2009)
+[^177]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 103; entrée en vigueur au 01.01.1988)
+[^178]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2; entrée en vigueur au 01.06.2009)
+[^179]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015)
+[^180]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 107; entrée en vigueur au 01.01.1988) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^181]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 108; entrée en vigueur au 26.07.1991)
+[^182]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 109; entrée en vigueur au 26.07.1991)
+[^183]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 109a; entrée en vigueur au 26.07.1991)
+[^184]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1 a,b,e,3; entrée en vigueur au 01.06.2009; Abrogation Al. 1 c,d; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 4; entrée en vigueur au 01.02.2018)
+[^185]: Historique: Modif. 31 du 03.06.2014 (Modification Al. t,1; entrée en vigueur au 01.01.2015; Introduction Al. 2,3; entrée en vigueur au 01.01.2015)
+[^186]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 112; entrée en vigueur au 01.06.2009)
+[^187]: Historique: Modif. 33 du 14.11.2017 (Modification Al. t,1; entrée en vigueur au 01.02.2018; Introduction Al. 2,3; entrée en vigueur au 01.02.2018)
+[^188]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 114; entrée en vigueur au 01.01.2003)
+[^189]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^190]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018)
+[^191]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 116b; entrée en vigueur au 01.06.2009)
+[^192]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 117; entrée en vigueur au 01.06.2009)
+[^193]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 117a; entrée en vigueur au 01.02.2018)
+[^194]: Historique: Modif. 8 du 24.09.1996 (Modification Al. 4; entrée en vigueur au 03.12.1996) / Modif. 13 du 19.03.2002 (Modification Art. 119; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 3bis; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Al. 5; entrée en vigueur au 01.02.2018; Modification Al. 6; entrée en vigueur au 01.02.2018)
+[^195]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 120; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^196]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 121; entrée en vigueur au 01.01.2003)
+[^197]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 122; entrée en vigueur au 01.01.1988)
+[^198]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 122a; entrée en vigueur au 01.01.1988) / Modif. 8 du 24.09.1996 (Modification Al. 3; entrée en vigueur au 03.12.1996) / Modif. 33 du 14.11.2017 (Modification Al. t,1,24; entrée en vigueur au 01.02.2018; Abrogation Al. 3; entrée en vigueur au 01.02.2018)
+[^199]: Historique: Modif. 2 du 25.11.1987 (Introduction Art. 122b; entrée en vigueur au 01.01.1988) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2,3; entrée en vigueur au 01.02.2018)
+[^200]: Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS 935.81)
+[^201]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122c; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^202]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
+[^203]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122d; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^204]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122e; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018; Introduction Al. 7,8; entrée en vigueur au 01.02.2018)
+[^205]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122f; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Al. 3; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Art. 122f; entrée en vigueur au 01.02.2018)
+[^206]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122g; entrée en vigueur au 01.01.2003)
+[^207]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122h; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^208]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122i; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 5; entrée en vigueur au 01.02.2018)
+[^209]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 122j; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2; entrée en vigueur au 01.02.2018)
+[^210]: Historique: Modif. 10 du 17.12.1997 (Introduction Al. 3; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Modification Art. 123; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 5; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 5; entrée en vigueur au 01.02.2018)
+[^211]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 123a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Introduction Al. 6bis; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 2,3,5,6,6bis; entrée en vigueur au 01.02.2018; Introduction Al. 9; entrée en vigueur au 01.02.2018)
+[^212]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 123b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Abrogation Art. 123b; entrée en vigueur au 01.02.2018)
+[^213]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 124; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2,4; entrée en vigueur au 01.02.2018; Introduction Al. 5,6; entrée en vigueur au 01.02.2018)
+[^214]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
+[^215]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 124a; entrée en vigueur au 01.06.2009)
+[^216]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 124b; entrée en vigueur au 01.02.2018)
+[^217]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 125a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018; Introduction Al. 4; entrée en vigueur au 01.02.2018)
+[^218]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 126; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Modification Al. 1,4; entrée en vigueur au 01.02.2018)
+[^219]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 127; entrée en vigueur au 01.01.2003) / Modif. 33 du 14.11.2017 (Introduction Al. 4; entrée en vigueur au 01.02.2018)
+[^220]: Historique: Modif. 2 du 25.11.1987 (Abrogation Art. 128; entrée en vigueur au 01.01.1988)
+[^221]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 129; entrée en vigueur au 01.09.2002) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,2,3,5; entrée en vigueur au 01.02.2018)
+[^222]: Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients ( BLV 810.81.1)
+[^223]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 129a; entrée en vigueur au 01.02.2018)
+[^224]: Historique: Modif. 8 du 24.09.1996 (Abrogation Art. 130; entrée en vigueur au 03.12.1996)
+[^225]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130a; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Abrogation Art. 130a; entrée en vigueur au 01.01.2003)
+[^226]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130b; entrée en vigueur au 01.01.1998) / Modif. 13 du 19.03.2002 (Abrogation Art. 130b; entrée en vigueur au 01.01.2003)
+[^227]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 130c; entrée en vigueur au 01.01.1998)
+[^228]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 131; entrée en vigueur au 26.07.1991)
+[^229]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 132; entrée en vigueur au 26.07.1991)
+[^230]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 133; entrée en vigueur au 01.06.2009)
+[^231]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 134; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 4; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Modification Al. 1,2,4; entrée en vigueur au 01.02.2018; Abrogation Al. 3; entrée en vigueur au 01.02.2018; Introduction Al. 3bis; entrée en vigueur au 01.02.2018)
+[^232]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003)
+[^233]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 136; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Al. 2; entrée en vigueur au 01.06.2009)
+[^234]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 138; entrée en vigueur au 01.01.2003)
+[^235]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 138a; entrée en vigueur au 01.06.2009)
+[^236]: Historique: Modif. 4 du 21.05.1991 (Abrogation Art. 139; entrée en vigueur au 26.07.1991)
+[^237]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
+[^238]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 141; entrée en vigueur au 01.06.2009)
+[^239]: Historique: Modif. 33 du 14.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.02.2018; Abrogation Al. 6; entrée en vigueur au 01.02.2018)
+[^240]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 143; entrée en vigueur au 01.06.2009)
+[^241]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143a; entrée en vigueur au 01.01.1998)
+[^242]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143b; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Introduction Al. 2; entrée en vigueur au 01.02.2018)
+[^243]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143c; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^244]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143d; entrée en vigueur au 01.01.1998)
+[^245]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143e; entrée en vigueur au 01.01.1998)
+[^246]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143f; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 3; entrée en vigueur au 01.10.2011)
+[^247]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143g; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 2; entrée en vigueur au 01.10.2011)
+[^248]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143h; entrée en vigueur au 01.01.1998) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^249]: Historique: Modif. 33 du 14.11.2017 (Introduction ; entrée en vigueur au 01.02.2018)
+[^250]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 143i; entrée en vigueur au 01.02.2018)
+[^251]: Historique: Modif. 33 du 14.11.2017 (Introduction ; entrée en vigueur au 01.02.2018)
+[^252]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 143j; entrée en vigueur au 01.02.2018)
+[^253]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 144; entrée en vigueur au 01.01.1988) / Modif. 5 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^254]: Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud ( BLV 810.03.1)
+[^255]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
+[^256]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1 d; entrée en vigueur au 01.01.2003; Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Al. 1 bbis; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1; entrée en vigueur au 01.02.2018)
+[^257]: Historique: Modif. 13 du 19.03.2002 (Introduction Al. 3,4; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2,4; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009)
+[^258]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009)
+[^259]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149a; entrée en vigueur au 01.01.2003)
+[^260]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
+[^261]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 150; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Art. 150; entrée en vigueur au 01.06.2009)
+[^262]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 151; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151; entrée en vigueur au 01.06.2009)
+[^263]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151a; entrée en vigueur au 01.06.2009)
+[^264]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 151b; entrée en vigueur au 01.06.2009)
+[^265]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151c; entrée en vigueur au 01.01.2003)
+[^266]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,3; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 2bis; entrée en vigueur au 01.02.2018)
+[^267]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 153; entrée en vigueur au 01.01.1988)
+[^268]: Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV 812.05.1)
+[^269]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 153a; entrée en vigueur au 01.01.2003)
+[^270]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 154; entrée en vigueur au 01.01.2003)
+[^271]: Historique: Modif. 33 du 14.11.2017 (Modification ; entrée en vigueur au 01.02.2018)
+[^272]: Historique: Modif. 6 du 16.11.1993 (Abrogation Al. 2; entrée en vigueur au 01.01.1995) / Modif. 33 du 14.11.2017 (Modification Al. t; entrée en vigueur au 01.02.2018)
+[^273]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 155a; entrée en vigueur au 01.02.2018)
+[^274]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 2; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1; entrée en vigueur au 26.07.1991) / Modif. 6 du 16.11.1993 (Abrogation Art. 158; entrée en vigueur au 01.01.1995)
+[^275]: Historique: Modif. 6 du 16.11.1993 (Abrogation Art. 159; entrée en vigueur au 01.01.1995)
+[^276]: Historique: Modif. 26 du 17.03.2009 (Abrogation ; entrée en vigueur au 01.06.2009)
+[^277]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 160; entrée en vigueur au 01.06.2009)
+[^278]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 161; entrée en vigueur au 01.06.2009)
+[^279]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 162; entrée en vigueur au 01.06.2009)
+[^280]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 163; entrée en vigueur au 01.06.2009)
+[^281]: Historique: Modif. 24 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Abrogation Art. 164; entrée en vigueur au 01.06.2009)
+[^282]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 165; entrée en vigueur au 01.06.2009)
+[^283]: Historique: Modif. 26 du 17.03.2009 (Modification ; entrée en vigueur au 01.06.2009)
+[^284]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 166; entrée en vigueur au 01.06.2009)
+[^285]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 166a; entrée en vigueur au 01.06.2009)
+[^286]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^287]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 167; entrée en vigueur au 01.06.2009)
+[^288]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 168; entrée en vigueur au 01.06.2009)
+[^289]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009)
+[^290]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169a; entrée en vigueur au 01.06.2009)
+[^291]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169b; entrée en vigueur au 01.06.2009)
+[^292]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169c; entrée en vigueur au 01.06.2009)
+[^293]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 170; entrée en vigueur au 01.06.2009)
+[^294]: Historique: Modif. 4 du 21.05.1991 (Abrogation Al. 3; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
+[^295]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 172; entrée en vigueur au 01.06.2009)
+[^296]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 173; entrée en vigueur au 01.01.2003)
+[^297]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 174; entrée en vigueur au 01.06.2009)
+[^298]: Historique: Modif. 9 du 20.05.1997 (Modification Art. 175; entrée en vigueur au 22.07.1997) / Modif. 24 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009; Abrogation Al. 1; entrée en vigueur au 01.06.2009)
+[^299]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 176; entrée en vigueur au 01.06.2009)
+[^300]: Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
+[^301]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
+[^302]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 179; entrée en vigueur au 01.06.2009)
+[^303]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 2; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^304]: Historique: Modif. 16 du 23.11.2004 (Abrogation Art. 181; entrée en vigueur au 01.02.2005)
+[^305]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 1 a; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^306]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 183; entrée en vigueur au 01.09.2002) / Modif. 33 du 14.11.2017 (Modification Al. t,1,2; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018)
+[^307]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 183a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Abrogation Art. 183a; entrée en vigueur au 01.01.2015)
+[^308]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 a; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 184; entrée en vigueur au 01.06.2009)
+[^309]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 185; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t; entrée en vigueur au 01.06.2009)
+[^310]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 20 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^311]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 187; entrée en vigueur au 01.06.2009)
+[^312]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^313]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^314]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Modification Al. 4; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018)
+[^315]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 191a; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Al. 4-6; entrée en vigueur au 01.02.2018)
+[^316]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 191b; entrée en vigueur au 01.06.2009)
+[^317]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
+[^318]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 192a; entrée en vigueur au 26.07.1991)
+[^319]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,5; entrée en vigueur au 01.01.1988) / Modif. 3 du 27.02.1991 (Abrogation Al. 1-4; entrée en vigueur au 01.07.1991) / Modif. 13 du 19.03.2002 (Abrogation Art. 193; entrée en vigueur au 01.01.2003)
+[^320]: Historique: Modif. 34 du 11.12.2018 (Introduction Art. 194a; entrée en vigueur au 01.01.2019)
+[^321]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
+[^322]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
+[^323]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^324]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 199a; entrée en vigueur au 01.01.2015)
+[^325]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^326]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^327]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^328]: RA 1928 78
+[^329]: Voir notamment art. 90, 91 et 93 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et art. 25 ss du règlement d'application du 19.09.1986 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^330]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux ( BLV 922.05.1)
+[^331]: Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et le règlement d'application du 19.09.1986 (BLV 700.11.1)
+[^332]: Pas encore adopté par le Conseil d'Etat
+[^333]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+[^334]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^335]: Voir loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^336]: Voir loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0) et ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02) ainsi que loi du 12.12.1994 relative à l'exécution de la loi précitée (BLV 817.01), Ordonnance du DFE du 23.11.2005 concernant l’hygiène lors de l’abattage d’animaux (RS 817.190.1) et règlement du 12.07.1995 sur les abattoirs et les contrôles en relation avec l'abattage (BLV 814.05.1)
+[^337]: Voir l'ensemble de la section BLV 419.900
+[^338]: Règlement du 06.09.2006 sur l'interdiction de fumer dans les locaux de l'administration cantonale (RSV 172.35). Abrogé par arrêté épurant la législation vaudoise
+[^339]: RA 1952 815
+[^340]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^341]: Voir convention intercantonale du 04.03.1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement (BLV 413.91)
+[^342]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[^343]: Service de prévoyance et d'aide sociales
