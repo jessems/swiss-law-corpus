@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238835/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er avril 2024
+Dernières modifications au 1er février 2025
 
 Règlement d’exécution de la loi
 sur les eaux
@@ -97,7 +97,7 @@ Approbation
 1 Une autorisation n'est délivrée que lorsque le projet présenté assure une protection des eaux suffisante et
 répond aux exigences de la législation sur les eaux.
 2 Lorsque l'autorisation est liée à une autorisation au sens de l'article 8 de la loi fédérale sur la pêche, du 21 juin
-1991, les décisions sont notifiées et publiées en même temps. (8)
+1991, les décisions sont notifiées et publiées en même temps.(8)
 3 L'autorisation est publiée dans la Feuille d'avis officielle.
 4 Lorsqu'une autorisation est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les
 constructions et les installations diverses, du 14 avril 1988, s'applique.(8)
@@ -306,8 +306,10 @@ Art. 23
 Cadastre des installations
 1 Les communes réalisent et tiennent à jour le cadastre des réseaux publics et des installations collectives
 privées d'assainissement situés sur leur territoire, selon les directives du département. (12)
-2 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un
-délai de 6 mois à compter de la réception des travaux.
+2 Le cadastre des réseaux publics et des installations collectives privées d'assainissement fait partie du cadastre
+des conduites au sens de l'article 79 du règlement sur la géoinformation, du 15 janvier 2025.(15)
+3 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un
+délai de 6 mois à compter de la réception des travaux.(15)
 
 Section 2
 
@@ -317,7 +319,7 @@ Art. 24
 Obligations et conditions de raccordement
 1 Lors de la réalisation ou de la transformation du réseau public existant, les propriétaires sont tenus d'adapter
 le système d'évacuation des eaux de leur bien-fonds conformément aux exigences du département, aux normes
-des associations professionnelles et à l'état de la technique.(6)
+des associations professionnelles et à l'état de la technique. (6)
 2 Le département peut imposer aux propriétaires des mesures de gestion des eaux pluviales à la parcelle, telles
 que l'infiltration si les conditions locales le permettent, ou la rétention. Lorsque de telles mesures ne sont pas
 envisageables, les raccordements se font en système séparatif dans la mesure où cela n'implique pas des
@@ -336,14 +338,13 @@ des véhicules les plus lourds.
 plusieurs chambres de contrôle doivent être réalisées sur le bien-fonds privé conformément aux exigences du
 département.(6)
 4 Le département peut accorder une dérogation à cette obligation lorsque la réalisation de telles chambres n'est
-techniquement pas possible ou engendre des coûts disproportionnés.(6)
+techniquement pas possible ou engendre des coûts disproportionnés. (6)
 Art. 26
 Plan des canalisations privées, attestations et contrats
 1 Pour des nouvelles constructions et lors de transformations importantes, le propriétaire remet au département
 le plan d'exécution des canalisations et des installations de protection des eaux du bien-fonds, le levé
 géométrique jusqu'aux points de déversement aux réseaux publics, ainsi que l'attestation de bien-facture des
 travaux selon les instructions du département.(6)
-
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
@@ -351,14 +352,16 @@ rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
 
 installations de protection des eaux du bien-fonds jusqu'aux points de déversement aux réseaux publics est
 exigé.
-3 Le propriétaire d'une installation privée de gestion des eaux à la parcelle ou de traitement des eaux polluées
+3 Ces informations permettent la mise à jour, selon les prescriptions en vigueur, du cadastre des conduites au
+sens de l'article 79 du règlement sur la géoinformation, du 15 janvier 2025. (15)
+4 Le propriétaire d'une installation privée de gestion des eaux à la parcelle ou de traitement des eaux polluées
 doit remettre au département, outre les documents susvisés, une copie du contrat d'entretien de son
-installation.(6)
+installation.(15)
 Art. 27
 Installations collectives privées d'intérêt local
 1 Sont réputées installations collectives privées d'intérêt local les installations qui desservent plusieurs
 habitations et recouvrent un secteur territorial important. Avec l’accord de la commune concernée, le
-département décide du statut d'installation collective privée d'intérêt local. (6)
+département décide du statut d'installation collective privée d'intérêt local.(6)
 2 Les études relatives à la réalisation d'installations collectives privées d’intérêt local sont totalement prises en
 charge par la commune concernée.
 3 Lorsque les installations collectives privées, situées en zone 5 de construction au sens de la loi d'application
@@ -408,11 +411,12 @@ totalité du fumier pour une durée de 6 mois au minimum.
 Art. 32
 Fosses à purin
 1 Les fosses et silos à purin doivent être parfaitement étanches et sans trop-plein.
-2 Les installations de stockage de purin doivent être dimensionnées pour permettre une durée d'entreposage
-de 4 mois au minimum.
 Source SILGENEVE PUBLIC, 6
 
 rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
+2 Les installations de stockage de purin doivent être dimensionnées pour permettre une durée d'entreposage
+
+de 4 mois au minimum.
 Art. 33(6) Installations de traitement des purins
 Les projets d'installations de traitement des purins doivent être soumis à l'approbation du département et être
 réalisés selon les règles de la technique.
@@ -476,18 +480,16 @@ Le prix des analyses est calculé conformément au « tarif pour le contrôle of
 l'Association des chimistes cantonaux suisses.
 
 Chapitre VII
-Art. 41
 
 Police de protection des eaux
-
-Organisation et missions de la police de la protection
-des eaux
 Source SILGENEVE PUBLIC, 7
 
 rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
-1 Les
+Art. 41
 
-membres de la police de la protection des eaux rattachée au département sont assermentés et se
+Organisation et missions de la police de la protection
+des eaux
+1 Les membres de la police de la protection des eaux rattachée au département sont assermentés et se
 légitiment au moyen de leur carte de légitimation, sauf si des circonstances exceptionnelles ou l’urgence les en
 empêchent.(6)
 2 La police de la protection des eaux est exercée sur l'ensemble du territoire du canton. Elle est notamment
@@ -544,13 +546,16 @@ Art. 47(3) Organisation et fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais au minimum une fois par an. Elle est présidée
 par un représentant de l’administration cantonale.
 2 L’office cantonal de l’eau(11) assure le secrétariat de la commission.
-Art. 48(3) Rôle des exploitants des barrages
-Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la
-compréhension des problématiques. Ils tiennent en particulier à jour un tableau de bord avec des indicateurs
-couvrant tous les domaines du développement durable.
+Art. 48(3)
+
+Rôle des exploitants des barrages
+
 Source SILGENEVE PUBLIC, 8
 
 rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
+Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la
+compréhension des problématiques. Ils tiennent en particulier à jour un tableau de bord avec des indicateurs
+couvrant tous les domaines du développement durable.
 Art. 49(3) Rémunération
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les
 commissions officielles, du 10 mars 2010.
@@ -660,5 +665,14 @@ vigueur
 20.03.2024
 
 01.04.2024
-
 Source SILGENEVE PUBLIC, 9
+
+rsGE L 2 05.01: Règlement d’exécution de la loi sur les eaux (REaux-GE)
+15. n. : (d. : 23/2 >> 23/3) 23/2, (d. : 26/3 >>
+26/4) 26/3
+
+15.01.2025
+
+01.02.2025
+
+Source SILGENEVE PUBLIC, 10
