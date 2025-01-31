@@ -3,307 +3,269 @@ jurisdiction: "GL"
 number: "V C/1/4"
 title: "Kantonales Feuerwehrreglement"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/243042/de"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/250435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7208"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-V C/1/4
 Kantonales Feuerwehrreglement
-Vom 5. November 2013 (Stand 1. Januar 2014)
+
+Vom 5. November 2013 (Stand 1. Februar 2025)
 
 Der Verwaltungsrat der Glarnersach,
-gestützt auf Artikel 49 des Gesetzes über den Brandschutz und die Feuerwehr (Brandschutzgesetz)1) sowie Artikel 2 der Verordnung zum Gesetz über
-den Brandschutz und die Feuerwehr (Brandschutzverordnung)2),
+
+gestützt auf Artikel 49 des Gesetzes über den Brandschutz und die Feuerwehr (Brandschutzgesetz)[^1] sowie Artikel 2 der Verordnung zum Gesetz über den Brandschutz und die Feuerwehr (Brandschutzverordnung)[^2],
+
 erlässt:
 
-1. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Funktionsbezeichnungen
+###### Art. 1 Funktionsbezeichnungen
 
-Die in diesem Reglement genannten Funktionen beziehen sich stets auf
-beide Geschlechter.
-1
+<sup>1</sup> Die in diesem Reglement genannten Funktionen beziehen sich stets auf beide Geschlechter.
 
-Art. 2
+###### Art. 2 Weisungskompetenz
 
-Weisungskompetenz
+<sup>1</sup> Die Geschäftsleitung der Glarnersach kann auf Antrag des Feuerwehrinspektorates Weisungen erlassen zu:
 
-Die Geschäftsleitung der Glarnersach kann auf Antrag des Feuerwehrinspektorates Weisungen erlassen zu:
-a.
-Grösse und Ausrüstung der Feuerwehren;
-b.
-Standards zu Einsatzzeiten und Einsatzmittel;
-c.
-Aus- und Weiterbildung;
-d.
-Gradierung der Angehörigen der Feuerwehr;
-e.
-Budgetierung und Rechnungsführung in der Spezialrechnung Feuerwehr der Gemeinden, soweit nicht Bestimmungen des Gesetzes
-über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden3) vorgehen;
-f.
-Bereichen, die nicht ausdrücklich einem anderen Organ zur Regelung übertragen sind.
-1
+- a. Grösse und Ausrüstung der Feuerwehren;
+- b. Standards zu Einsatzzeiten und Einsatzmittel;
+- c. Aus- und Weiterbildung;
+- d. Gradierung der Angehörigen der Feuerwehr;
+- e. Budgetierung und Rechnungsführung in der Spezialrechnung Feuerwehr der Gemeinden, soweit nicht Bestimmungen des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden[^3] vorgehen;
+- f. Bereichen, die nicht ausdrücklich einem anderen Organ zur Regelung übertragen sind.
 
-2. Feuerwehrinspektorat
-Art. 3
+# 2. Feuerwehrinspektorat
 
-Zuständigkeit
+###### Art. 3 Zuständigkeit
 
-Die Abteilung Intervention (Feuerwehrinspektorat) ist für den Vollzug der
-Massnahmen gemäss diesem Reglement zuständig.
-1
+<sup>1</sup> Die Abteilung Intervention (Feuerwehrinspektorat) ist für den Vollzug der Massnahmen gemäss diesem Reglement zuständig.
 
-1)
-2)
-3)
+###### Art. 4 Feuerwehrinstruktoren
 
-GS V C/1/1
-GS V C/1/2
-GS VI A/1/2
+<sup>1</sup> Das Feuerwehrinspektorat ernennt Personen, welche die vorgeschriebenen Ausbildungskurse der Feuerwehrkoordination Schweiz bestanden haben, zu Instruktoren.
 
-SBE 2013 43
+<sup>2</sup> Die Instruktoren stehen dem Feuerwehrinspektorat in folgenden Funktionen zur Verfügung:
 
-1
+- a. als Kurskommandant und/oder Klassenlehrer bei kantonalen oder regionalen Ausbildungskursen;
+- b. als Übungsleiter für Inspektionen in den Feuerwehren;
+- c. zur Mitarbeit in Arbeitsgruppen.
 
-V C/1/4
-Art. 4
+<sup>3</sup> Die Instruktoren werden für ihre Tätigkeit durch das Feuerwehrinspektorat entschädigt.
 
-Feuerwehrinstruktoren
+# 3. Organisation und Ausrüstung der Feuerwehren
 
-Das Feuerwehrinspektorat ernennt Personen, welche die vorgeschriebenen
-Ausbildungskurse der Feuerwehrkoordination Schweiz bestanden haben, zu
-Instruktoren.
-2
-Die Instruktoren stehen dem Feuerwehrinspektorat in folgenden Funktionen zur Verfügung:
-a.
-als Kurskommandant und/oder Klassenlehrer bei kantonalen oder
-regionalen Ausbildungskursen;
-b.
-als Übungsleiter für Inspektionen in den Feuerwehren;
-c.
-zur Mitarbeit in Arbeitsgruppen.
-3
-Die Instruktoren werden für ihre Tätigkeit durch das Feuerwehrinspektorat
-entschädigt.
-1
+###### Art. 5 Kategorien
 
-3. Organisation und Ausrüstung der Feuerwehren
-Art. 5
+<sup>1</sup> Die Feuerwehren werden in folgende Kategorien eingeteilt:
 
-Kategorien
+- a. kantonaler Stützpunkt: mit kantonalen Einsatzmitteln ausgerüstet, welche auf dem gesamten Kantonsgebiet zum Einsatz gelangen;
+- b. regionaler Stützpunkt: mit regionalen Einsatzmitteln ausgerüstet, welche regional zum Einsatz gelangen;
+- c. Gemeindefeuerwehr: Gesamtheit aller Ortsfeuerwehren einer Gemeinde;
+- d. Ortsfeuerwehr: zuständig für die ihr zugewiesenen Ortsteile;
+- e. Betriebsfeuerwehr.
 
-Die Feuerwehren werden in folgende Kategorien eingeteilt:
-a.
-kantonaler Stützpunkt: mit kantonalen Einsatzmitteln ausgerüstet,
-welche auf dem gesamten Kantonsgebiet zum Einsatz gelangen;
-b.
-regionaler Stützpunkt: mit regionalen Einsatzmitteln ausgerüstet,
-welche regional zum Einsatz gelangen;
-c.
-Gemeindefeuerwehr: Gesamtheit aller Ortsfeuerwehren einer
-Gemeinde;
-d.
-Ortsfeuerwehr: zuständig für die ihr zugewiesenen Ortsteile;
-e.
-Betriebsfeuerwehr.
-1
+###### Art. 6 Bestände, Ausrüstungen, Magazine
 
-Art. 6
+<sup>1</sup> Die Feuerwehren haben ihre Bestände, Ausrüstungen, Gerätschaften und Fahrzeuge ihren Aufgaben und Einsatzgebieten entsprechend zu dotieren.
 
-Bestände, Ausrüstungen, Magazine
+<sup>2</sup> Jede Ortsfeuerwehr integriert eine Gruppe Samariter oder medizinisches Fachpersonal in ihre Feuerwehrorganisation.
 
-Die Feuerwehren haben ihre Bestände, Ausrüstungen, Gerätschaften und
-Fahrzeuge ihren Aufgaben und Einsatzgebieten entsprechend zu dotieren.
-2
-Jede Ortsfeuerwehr integriert eine Gruppe Samariter oder medizinisches
-Fachpersonal in ihre Feuerwehrorganisation.
-3
-Ausrüstungen, Gerätschaften und Fahrzeuge haben in technischer Hinsicht
-einer anerkannten europäischen Norm bzw. den Weisungen des Feuerwehrinspektorates zu entsprechen.
-4
-Feuerwehrmagazine sind so zu erstellen, dass eine zweckmässige Unterbringung von Ausrüstung, Material und Fahrzeugen gewährleistet ist.
-1
+<sup>3</sup> Ausrüstungen, Gerätschaften und Fahrzeuge haben in technischer Hinsicht einer anerkannten europäischen Norm bzw. den Weisungen des Feuerwehrinspektorates zu entsprechen.
 
-Art. 7
+<sup>4</sup> Feuerwehrmagazine sind so zu erstellen, dass eine zweckmässige Unterbringung von Ausrüstung, Material und Fahrzeugen gewährleistet ist.
 
-Kantonale und regionale Einsatzmittel
+###### Art. 7 Kantonale und regionale Einsatzmittel
 
-Das Feuerwehrinspektorat bezeichnet, welche Einsatzmittel kantonal oder
-regional zum Einsatz gelangen. Sie werden unter der Federführung des Feuerwehrinspektorates beschafft und durch dieses finanziert.
-1
+<sup>1</sup> Das Feuerwehrinspektorat bezeichnet, welche Einsatzmittel kantonal oder regional zum Einsatz gelangen. Sie werden unter der Federführung des Feuerwehrinspektorates beschafft und durch dieses finanziert.
 
-2
+<sup>2</sup> Betrieb und Einsatz werden mit den Stützpunktfeuerwehren mit Leistungsvereinbarungen geregelt.
 
-V C/1/4
-Betrieb und Einsatz werden mit den Stützpunktfeuerwehren mit Leistungsvereinbarungen geregelt.
-2
+###### Art. 8 Dienstleistungsvereinbarungen
 
-Art. 8
+<sup>1</sup> Zur Optimierung der Schadenbekämpfung im Kanton können Vereinbarungen mit ausserkantonalen Feuerwehrorganisationen getroffen werden.
 
-Dienstleistungsvereinbarungen
+<sup>2</sup> Dienstleistungen zugunsten Dritter sind mit Vereinbarungen zu regeln.
 
-Zur Optimierung der Schadenbekämpfung im Kanton können Vereinbarungen mit ausserkantonalen Feuerwehrorganisationen getroffen werden.
-2
-Dienstleistungen zugunsten Dritter sind mit Vereinbarungen zu regeln.
-3
-Diese Dienstleistungsvereinbarungen werden durch das Feuerwehrinspektorat erstellt und mitunterzeichnet.
-1
+<sup>3</sup> Diese Dienstleistungsvereinbarungen werden durch das Feuerwehrinspektorat erstellt und mitunterzeichnet.
 
-4. Einsatzbereitschaft
-Art. 9
+# 4. Einsatzbereitschaft
 
-Übungsprogramm
+###### Art. 9 Übungsprogramm
 
-Jede Feuerwehr erstellt jährlich ein Übungsprogramm, welches durch das
-Feuerwehrinspektorat zu genehmigen ist.
-1
+<sup>1</sup> Jede Feuerwehr erstellt jährlich ein Übungsprogramm, welches durch das Feuerwehrinspektorat zu genehmigen ist.
 
-Art. 10
+###### Art. 10 Ausbildung
 
-Ausbildung
+<sup>1</sup> Die Ausbildung der Angehörigen der Feuerwehr erfolgt in der Feuerwehrorganisation selbst oder in kantonalen Kursen.
 
-Die Ausbildung der Angehörigen der Feuerwehr erfolgt in der Feuerwehrorganisation selbst oder in kantonalen Kursen.
-1
+###### Art. 11 Kurskosten
 
-Art. 11
+<sup>1</sup> Das Feuerwehrinspektorat trägt folgende Kosten für kantonale Kurse:
 
-Kurskosten
+- a. Organisation und Durchführung;
+- b. Verpflegung;
+- c. Unterkunft sowie Reisekosten an ausserkantonale Kurse.
 
-Das Feuerwehrinspektorat trägt folgende Kosten für kantonale Kurse:
-a.
-Organisation und Durchführung;
-b.
-Verpflegung;
-c.
-Unterkunft sowie Reisekosten an ausserkantonale Kurse.
-1
+###### Art. 12 Einsatzpläne
 
-Art. 12
+<sup>1</sup> Für besondere und abgelegene Objekte sowie für Einsätze bei Hochwasser und bei Waldbränden sind Einsatz- bzw. Interventionspläne zu erstellen.
 
-Einsatzpläne
+###### Art. 13 Alarmierung
 
-Für besondere und abgelegene Objekte sowie für Einsätze bei Hochwasser
-und bei Waldbränden sind Einsatz- bzw. Interventionspläne zu erstellen.
-1
+<sup>1</sup> Das Feuerwehrinspektorat beschafft ein zentrales System für die Alarmierung der Feuerwehren und sorgt für dessen Betrieb.
 
-Art. 13
+<sup>2</sup> Alle Feuerwehrdienstleistenden müssen an dieses Alarmierungssystem angeschlossen sein.
 
-Alarmierung
+<sup>3</sup> Weitere Einsatzdienste können an das Alarmierungssystem gegen Verrechnung angeschlossen werden.
 
-Das Feuerwehrinspektorat beschafft ein zentrales System für die Alarmierung der Feuerwehren und sorgt für dessen Betrieb.
-2
-Alle Feuerwehrdienstleistenden müssen an dieses Alarmierungssystem
-angeschlossen sein.
-3
-Weitere Einsatzdienste können an das Alarmierungssystem gegen Verrechnung angeschlossen werden.
-1
+###### Art. 14 Einsatzberichte
 
-3
+<sup>1</sup> Über den Verlauf eines Feuerwehreinsatzes hat die Feuerwehr innert zehn Tagen dem zuständigen Gemeindeorgan und dem Feuerwehrinspektorat einen schriftlichen Einsatzbericht zu erstatten.
 
-V C/1/4
-Art. 14
+###### Art. 15 Verrechnung von Einsatzkosten
 
-Einsatzberichte
+<sup>1</sup> Verrechenbare Einsatzkosten richten sich nach folgenden Ansätzen, wobei angebrochene Stunden voll verrechnet werden (alle Beträge in Fr.):
 
-Über den Verlauf eines Feuerwehreinsatzes hat die Feuerwehr innert zehn
-Tagen dem zuständigen Gemeindeorgan und dem Feuerwehrinspektorat
-einen schriftlichen Einsatzbericht zu erstatten.
-1
+- a. Personal
+  - 1. \* Einsatz pro Stunde 70.–
+  - 2. \* Reinigung / Retablierung pro Stunde 70.–
+  - 3. \* Verpflegung nach Aufwand
+- b. \* Einsatzfahrzeuge
+  - 1. \* Fahrzeuge bis 3,5 t Grundgebühr 100.–
+  - 1.1. \* zusätzlich pro Stunde 50.–
+  - 2. \* Fahrzeuge 3,5 bis 7,5 t Grundgebühr 150.–
+  - 2.1. \* zusätzlich pro Stunde 80.–
+  - 3. \* Fahrzeuge über 7,5 t Grundgebühr 300.–
+  - 3.1. \* zusätzlich pro Stunde 150.–
+  - 4. \* Autodrehleiter / Hubretter Grundgebühr 550.–
+  - 4.1. \* zusätzlich pro Stunde 300.–
 
-Art. 15
+5.–6.1. \*…
 
-Verrechnung von Einsatzkosten
+- 7. \* Drittfahrzeuge, -maschinen und Geräte wie Helikopter, Transportfahrzeuge, Saugwagen, Bagger, Bau- und Reinigungsmaschinen usw. nach Aufwand
+- c. \* Geräte und Ausrüstung
+  - 1. \* Kleingeräte (inkl. Reinigung, Retablierung) wie Pressluftatmer, Tauchpumpen, Wassersauger, Seilzugapparat, Kettensäge, Handwerkzeug, Wassersperre, Trennschleifer, Scheinwerfer einzeln, Absperrmaterial, Rauchgeräte inkl. Rauchmittel, Sichtschutzwand, Wasserbecken, Messgeräte usw. pro Einsatz 60.–
+  - 2. \* Geräte (inkl. Reinigung, Retablierung) wie hydraulisches Rettungsgerät, Motorspritzen, Lüfter, Heuwehrgerät, Beleuchtungsmaterial, Einsatzzelt, Materialanhänger, Schlauchanhänger, Beleuchtungsmodule, Stromaggregat, Schmutzwasserpumpe, Wasserlüfter, Wasserbecken ab 3000 l, Beaver, Streuanhänger, Hochdrucklöschanlage usw. pro Einsatz 120.–
 
-Verrechenbare Einsatzkosten richten sich nach folgenden Ansätzen, wobei
-angebrochene Stunden voll verrechnet werden (alle Beträge in Fr.):
-a.
-Personal
-1.
-Einsatz und Retablierung
-pro Stunde 65.–
-b.
-Einsatzmittel
-1.
-Einsatzfahrzeuge bis 3,5 t
-Grundgebühr 50.–
-1.1.
-pro Stunde 25.–
-2.
-Einsatzfahrzeuge 3,5 bis 8,5 t
-Grundgebühr 100.–
-2.1.
-pro Stunde 50.–
-3.
-Einsatzfahrzeuge über 8,5 t
-Grundgebühr 300.–
-3.1.
-pro Stunde 150.–
-4.
-Hubretter
-Grundgebühr 500.–
-4.1.
-pro Stunde 250.–
-5.
-Motorspritze
-Grundgebühr 30.–
-5.1.
-pro Stunde 20.–
-6.
-Heuwehrgerät
-Grundgebühr 30.–
-6.1.
-pro Stunde 20.–
-c.
-Ausrüstung
-1.
-Pressluft-Atemschutzgerät
-pro Stunde 15.–
-2.
-Langzeit-Atemschutzgerät
-pro Stunde 40.–
-3.
-Hochleistungslüfter
-pro Stunde 20.–
-4.
-mobiles Notstromaggregat
-pro Stunde 20.–
-5.
-Tauchpumpe
-pro Stunde 20.–
-6.
-hydraulische Werkzeuge
-Grundgebühr 50.–
-6.1.
-pro Stunde 30.–
-7.
-Feuerwehrschläuche (inkl. Waschen, Trocknen, Prüfen)
-7.1.
-Nennweite 100 mm
-je Schlauch 16.–
-7.2.
-Nennweite 75 mm
-je Schlauch 14.–
-7.3.
-Nennweite 40 oder 55 mm
-je Schlauch 11.–
-d.
-Verbrauchsmaterial
-1.
-Pioniermaterial (Bretter, Pfähle usw.)
-nach Aufwand
-e.
-Täuschungs- und Fehlalarme (z.B. Brandmelde- oder Sprinkleranlagen)
-1.
-1. Fehlalarm pro Kalenderjahr
-gratis
-2.
-2. Fehlalarm pro Kalenderjahr
-pauschal 500.–
-3.
-weitere Fehlalarme pro Kalenderjahr je zusätzlich 300.–
-1
+3.–6.1. \*…
 
-4
+- 7. \* Schlauchmaterial, Standardeinsatz mit Ersteinsatzelement pauschal 150.–
+
+7.0 \* Nennweite 150 mm oder einzeln pro Stück 30.–
+
+- 7.1. \* Nennweite 110 mm oder einzeln pro Stück 20.–
+- 7.2. \* Nennweite 75 mm oder einzeln pro Stück 16.–
+- 7.3. \* Nennweite 40–55 mm oder einzeln pro Stück 12.–
+
+7.4 \* Nennweite 25 mm oder einzeln pro Stück 10.–
+
+- 8. \* Waldbrand- und Wassertransportmaterial nach Aufwand
+- d. Verbrauchsmaterial
+  - 1. \* Plastik, Ölbinder, Bauholz, Feuerlöscher nach Aufwand
+  - 2. \* speziell für den Einsatz beschafftes Material nach Aufwand
+  - 3. \* Füllung Atemluftflasche pro Flasche 10.–
+
+d1. \* spezielle Verrechnung von Dienstleistungen
+
+- 1. Personenrettung aus Liftanlagen gemäss obigen Ansätzen
+- 2. Tragehilfe für Partnerorganisation gemäss obigen Ansätzen
+- e. \* Brandmelde-, Sprinkler- und Gaslöschanlagen, ausgerückte Feuerwehr zu Täuschungs- und Fehlalarm ohne Intervention
+  - 1. \* erster Alarm einer neu installierten und angemeldeten Anlage ohne Verrechnung
+  - 2. \* jeder weitere Alarm 1500.–
+  - 3. \*…
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | SBE Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, a., 1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, a., 2. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, a., 3. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 1.1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 2. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 2.1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 3. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 3.1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 4. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 4.1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 5. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 5.1. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 6. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 6.1. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, b., 7. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 2. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 3. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 4. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 5. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 6. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 6.1. |  | aufgehoben |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 7. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 7.0 |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 7.1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 7.2. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 7.3. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 7.4 |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, c., 8. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, d., 1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, d., 2. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, d., 3. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, d1. |  | eingefügt |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, e. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, e., 1. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, e., 2. |  | geändert |  | SBE 2024 47 |  |
+| 13.12.2024 |  | 01.02.2025 |  | Art. 15 Abs. 1, e., 3. |  | aufgehoben |  | SBE 2024 47 |  |
+
+Änderungstabelle - Nach Artikel
+
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | SBE Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Art. 15 Abs. 1, a., 1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, a., 2. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, a., 3. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 1.1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 2. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 2.1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 3. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 3.1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 4. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 4.1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 5. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 5.1. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 6. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 6.1. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, b., 7. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 2. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 3. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 4. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 5. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 6. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 6.1. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 7. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 7.0 |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 7.1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 7.2. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 7.3. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 7.4 |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, c., 8. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, d., 1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, d., 2. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, d., 3. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, d1. |  | 13.12.2024 |  | 01.02.2025 |  | eingefügt |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, e. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, e., 1. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, e., 2. |  | 13.12.2024 |  | 01.02.2025 |  | geändert |  | SBE 2024 47 |  |
+| Art. 15 Abs. 1, e., 3. |  | 13.12.2024 |  | 01.02.2025 |  | aufgehoben |  | SBE 2024 47 |  |
+
+[^1]: GS V C/1/1
+[^2]: GS V C/1/2
+[^3]: GS VI A/1/2
