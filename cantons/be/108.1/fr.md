@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "108.1"
-title: "Gesetz über die Archivierung"
+title: "Archivierungsgesetz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242216/fr"
+version: "2025-02-01"
+source: "https://www.lexfind.ch/tolv/253343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23598"
 format: "pdf"
 ---
@@ -14,21 +14,19 @@ format: "pdf"
 108.1
 
 Loi
-sur l'archivage (LArch)
-du 31.03.2009 (état au 01.01.2024)
+sur l'archivage * (LArch)
+du 31.03.2009 (état au 01.02.2025)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
-La présente loi règle la collecte, le classement et la conservation permanente
-de documents.
-Art. 2
-Objectifs d’effet
+La présente loi règle la prise en charge, le classement et la conservation de
+documents. *
+Art. 2 Objectifs d’effet
 1
 L’archivage de documents a pour buts
 a
@@ -38,210 +36,244 @@ d’assurer durablement la traçabilité des activités de l’Etat;
 de permettre l’étude du patrimoine culturel du canton de Berne, par la
 conservation d’archives textuelles, sonores ou iconographiques, dans l’intérêt des générations futures, et d’assurer la protection de ce patrimoine.
 
-Art. 3
-Définitions
+Art. 3 Définitions
 1
 Par documents sont entendus toute information enregistrée sur quelque support que ce soit, ainsi que tous les outils et toutes les données complémentaires qui sont nécessaires à la compréhension et à l’utilisation de ces informations.
 2
 
 Les documents qui présentent une valeur d’information grande et durable au
 vu des objectifs d’effet de l’archivage énoncés à l’article 2 sont réputés avoir
-une valeur archivistique.
+une valeur archivistique. *
+2a
+
+L’archivage est la prise en charge, le classement et la conservation permanente de documents réputés avoir une valeur archivistique. *
 3
 
 Par archives sont entendus les documents que des Archives ont pris en
-charge et conservent selon les prescriptions de la présente loi.
-4
-
-a
-
-Sont réputés autorités au sens de la présente loi
-les organes du canton, de ses établissements et de ses collectivités;
+charge à des fins d’archivage selon les prescriptions de la présente loi. *
 
 * Tableaux des modifications à la fin du document
 09-146
 
 108.1
-b
-c
+4
 
 2
 
-les organes des communes, de leurs établissements et des collectivi-tés
+Sont réputés autorités au sens de la présente loi
+
+a
+les organes du canton, de ses établissements et de ses collectivités;
+b * les organes des communes, de leurs établissements et des collectivités
 soumises à la loi du 16 mars 1998 sur les communes (LCo)1);
+c
 les personnes privées dans la mesure où elles accomplissent des tâches
 de droit public à elles confiées.
-
-Art. 4
-Champ d’application
+Art. 4 Champ d’application
 1
-La présente loi s’applique à l’archivage des documents des autorités au sens
-de l’article 3, alinéa 4.
+La présente loi s’applique aux documents des autorités. *
 2
 
-Elle est également applicable à l’archivage des documents des autorités mentionnées à l’alinéa 1 qui ont été dissoutes.
-Art. 5
-
-Principes de l’archivage
-1. Collecte des documents et évaluation
+Elle est également applicable aux documents des autorités qui ont été dissoutes. *
+Art. 5 Principes
+1. Prise en charge des documents et évaluation *
 1
-Les documents des autorités sont collectés, classés et conservés de manière
-à documenter l’essentiel du déroulement et le résultat des activités de l’Etat.
+Les documents des autorités sont pris en charge, classés et conservés de
+manière à documenter l’essentiel du déroulement et le résultat des activités de
+l’État. *
 2
 
-Ils font l’objet d’une évaluation, déterminante pour leur durée de conservation,
-en fonction de leur importance et de leur valeur d’information.
-Art. 6
-2. Classement et description des documents
+Ils font l’objet d’une évaluation, déterminante pour leur archivage ou leur élimination, en fonction de leur importance et de leur valeur d’information. *
+3
+
+Le délai de conservation est fixé en fonction d’exigences techniques. La législation spéciale est réservée. *
+Art. 6 2. Classement et description des documents
 1
-Les documents sont classés et décrits à l’aide des plans de classement et
-des instruments de recherche nécessaires.
+Les documents sont classés et décrits à l’aide des systèmes de classement
+et des instruments de recherche nécessaires. *
 2
 
-Les plans de classement et les réglementations relatives à la durée de
-conservation et à l’élimination de documents doivent être arrêtés par écrit.
-Art. 7
-Documents électroniques
+Les systèmes de classement et les réglementations relatives à l’évaluation,
+au délai de conservation et à l’élimination de documents doivent être arrêtés de
+manière centralisée et permanente sous une forme appropriée. *
+Art. 7 Documents numériques *
 1
-Les documents électroniques sont assimilés aux documents sur papier.
+Les documents numériques sont assimilés aux documents sur papier et viceversa. *
 2
 
-Les outils de gestion documentaire, tels que les systèmes de gestion électronique des documents ou des affaires, doivent tenir compte des exigences de
-l’archivage.
-
-2 Organisation de l’archivage
-Art. 8
-Obligation d’archiver
-1
-Les autorités sont tenues d’archiver leurs documents (gestion des archives)
-conformément aux prescriptions de la présente loi.
-2
-
+Les outils de gestion documentaire, tels que les systèmes de gestion et de
+contrôle des affaires ainsi que les applications spécialisées, doivent tenir
+compte des exigences de l’archivage. *
 1)
 
-Pour cela, elles peuvent recourir aux services d’entreprises spécialisées.
 RSB 170.11
 
 3
 
 108.1
 
-Art. 9
-Obligation de proposer les documents aux Archives de l’Etat
+2 Autorités *
+Art. 8 Obligations générales *
+1
+Les autorités sont tenues de veiller *
+a * à la prise en charge, au classement et à la conservation de leurs documents conformément aux prescriptions de la présente loi,
+b * à l’archivage, dans la mesure où elles ne sont pas soumises à l’obligation
+de proposer les documents au sens de l’article 9, alinéa 1.
+2
+Pour cela, elles peuvent recourir aux services d’entreprises spécialisées.
+Art. 9 Obligation de proposer les documents aux Archives de l’Etat
 1
 Les autorités suivantes sont tenues de proposer les documents dont elles ne
-se servent plus régulièrement aux Archives de l’Etat en vue de leur conservation définitive:
+se servent plus régulièrement aux Archives de l’État en vue de leur archivage: *
 a
 b
-c
+c*
 
 le Grand Conseil et ses organes,
 le Conseil-exécutif et les commissions cantonales par lui instituées,
-les Directions et la Chancellerie d’Etat, les offices et les services de l’administration centrale, à l’exception des institutions psychiatriques cantonales,
+les Directions et la Chancellerie d’État, y compris les offices et les services de l’administration centrale,
+c1 * l’administration cantonale décentralisée,
 d
 la Cour suprême, le Tribunal administratif, le Ministère public et les autorités de justice indépendantes de l’administration,
-e
-l’Université de Berne, la Haute école pédagogique germanophone et la
-Haute école spécialisée bernoise,
+e * l’Université de Berne, la Haute école spécialisée bernoise et la Haute
+école pédagogique germanophone,
+e1 * les fournisseurs de prestations désignés par le Conseil-exécutif par voie
+d’ordonnance au sens de la loi du 13 juin 2013 sur les soins hospitaliers
+(LSH)2), qui fournissent des prestations psychiatriques importantes,
 f
 les autorités qui sont dissoutes.
 2
-Le Conseil-exécutif règle l’organisation, la gestion et la conservation des documents et des instruments de recherche des Directions et de la Chancellerie
-d’Etat par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette
-compétence aux Directions et à la Chancellerie d’Etat.
-Art. 10
-Gestion des archives des hautes écoles
-1
-L’Université de Berne, la Haute école pédagogique germanophone et la
-Haute école spécialisée bernoise règlent la gestion de leurs archives dans un
-règlement.
-2
+Le Conseil-exécutif *
+a * règle l’organisation, la gestion et la conservation des documents et des
+instruments de recherche de l’administration centrale et de l’administration décentralisée du canton par voie d’ordonnance;
+b * peut déléguer partiellement ou totalement aux Directions et à la Chancellerie d’État la compétence visée à la lettre a.
 
-Elles s’occupent du préarchivage de leurs documents.
+2)
 
-Art. 11
-
-Gestion des archives de l’administration cantonale décentralisée
-et des communes
-1
-Le Conseil-exécutif règle par voie d’ordonnance la gestion des archives
-a
-b
-
-de l’administration cantonale décentralisée,
-des communes, de leurs établissements et des autres collectivités soumises à la loi sur les communes.
-2
-Il peut déléguer partiellement ou totalement cette compétence à la Direction
-de l’intérieur et de la justice. *
-Art. 12
-Gestion des archives des tribunaux
-1
-La Cour suprême édicte, d’entente avec les Archives de l’Etat, un règlement
-sur la gestion des archives des tribunaux civils et pénaux de première instance
-et d’instance supérieure.
+RSB 812.11
 
 108.1
 
 4
 
-2
-
-Le Tribunal administratif édicte, d’entente avec les Archives de l’Etat, un règlement sur la gestion des archives du Tribunal administratif et des autorités de
-justice indépendantes de l’administration.
 3
 
-Le Parquet général édicte, d’entente avec les Archives de l’Etat, un règlement
-sur la gestion des archives du Ministère public.
-Art. 13
-Elimination des documents
-1
-Les documents qui doivent être proposés aux Archives de l’Etat ou à d’autres
-Archives compétentes ne peuvent pas être éliminés sans leur autorisation.
-2
-
-Les Archives n’éliminent aucun document sans l’autorisation du service versant.
-Art. 14
-Archivage des données personnelles
-1
-Les données personnelles qui ne sont plus utilisées, au sens de l’article 19 de
-la loi du 19 février 1986 sur la protection des données (LCPD) 2), peuvent être
-confiées aux Archives dans la mesure où leur archivage est justifié selon la
-présente loi.
-2
-
-En vertu de l’article 19 LCPD, le service versant a accès aux données personnelles conservées comme moyen de preuve ou de sécurité.
-3
-
-Les autres données personnelles ne peuvent être consultées par le service
-versant que
-a
-
-dans l’intérêt de la personne concernée, si celle-ci a donné son accord ou
-qu’il peut être admis, au vu des circonstances, qu’elle le donnerait, ou
-b
-pour le traitement de données dans un but qui est sans relation directe
-avec les personnes intéressées, en vertu de l’article 20.
+Les personnes soumises au secret de fonction ou au secret professionnel
+ainsi que leur personnel auxiliaire sont libérés de l’obligation de garder le secret, pour autant que cela soit nécessaire pour répondre à l’obligation de proposer les documents. *
 4
-Toute personne contestant la véracité des données personnelles la concernant, archivées selon l’alinéa 1, peut faire joindre une contestation aux documents. Les archives elles-mêmes ne peuvent pas être modifiées.
-Art. 15
-Tâches des Archives de l’Etat
-1
-Les Archives de l’Etat assument notamment les tâches suivantes:
+
+L’obligation de proposer les documents pour les autorités au sens de l’alinéa 1, lettre e1 s’applique aux documents suivants: *
 a
 b
-2)
 
-elles collectent, classent et conservent tous les documents ayant une valeur archivistique des autorités soumises à l’obligation de les leur proposer et, si nécessaire, les restaurent;
-elles contribuent à la transmission du savoir historique et à la recherche
-historique pour les besoins du canton, de la science et de la culture;
+tous les documents jusqu’au 31 décembre 2016,
+les dossiers médicaux à partir du 1er janvier 2017.
+
+Art. 9a * Versement anticipé
+1
+Les Archives de l’État peuvent prendre en charge des copies de documents
+ayant une valeur archivistique avant l’expiration du délai de conservation.
+2
+
+La responsabilité en matière d’organisation, de gestion et de conservation
+des documents, ainsi qu’en matière de sauvegarde des droits des personnes
+concernées au sens des articles 21 ss de la loi du 19 février 1986 sur la protection des données (LCPD)3) reste du ressort de l’autorité versante jusqu’à l’expiration du délai de conservation.
+3
+
+Les Archives de l’État veillent à la sécurité des copies qu’elles ont prises en
+charge.
+Art. 10 Hautes écoles *
+1
+L’Université de Berne, la Haute école spécialisée bernoise et la Haute école
+pédagogique germanophone fixent l’organisation, la gestion et la conservation
+de leurs documents dans un règlement. *
+2
+
+…*
+
+Art. 11 Communes *
+1
+Le Conseil-exécutif édicte par voie d’ordonnance des prescriptions minimales
+concernant l’organisation, la gestion et la conservation des documents, ainsi
+que la gestion des archives des communes, de leurs établissements et des
+autres collectivités soumises à la loi sur les communes.
+2
+
+Il peut déléguer partiellement ou totalement cette compétence à la Direction
+de l’intérieur et de la justice. *
+
+3)
+
 RSB 152.04
 
 5
 
 108.1
 
-c
+Art. 12 Autorités judiciaires et Ministère public *
+1
+La Cour suprême fixe dans un règlement, d’entente avec les Archives de
+l’État, l’organisation, la gestion et la conservation des documents des tribunaux
+civils et pénaux de première instance et d’instance supérieure. *
+2
 
+Le Tribunal administratif fixe dans un règlement, d’entente avec les Archives
+de l’État, l’organisation, la gestion et la conservation des documents du Tribunal administratif et des autorités de justice indépendantes de l’administration. *
+3
+
+Le Parquet général fixe dans un règlement, d’entente avec les Archives de
+l’Éat, l’organisation, la gestion et la conservation des documents du Ministère
+public. *
+Art. 12a *
+Fournisseurs de prestations psychiatriques
+1
+Les autorités soumises à l’obligation de proposer les documents au sens de
+l’article 9, alinéa 1, lettre e1 fixent dans un règlement l’organisation, la gestion
+et la conservation de leurs documents.
+Art. 13 Elimination des documents
+1
+Les documents qui doivent être proposés aux Archives de l’Etat ou à d’autres
+Archives compétentes ne peuvent pas être éliminés sans leur autorisation.
+2
+
+Les Archives n’éliminent aucun document sans l’autorisation du service versant.
+Art. 14 Archivage des données personnelles
+1
+Les données personnelles qui ne sont plus utilisées, au sens de l’article 19 LCPD, peuvent être confiées aux Archives compétentes dans la mesure où leur archivage est justifié selon la présente loi. *
+2
+
+…*
+
+3
+
+Le service versant ne peut consulter des données personnelles archivées
+que *
+a * dans l’intérêt de la personne concernée, si celle-ci a donné son accord ou
+qu’il peut être admis, au vu des circonstances, qu’elle le donnerait;
+b * pour le traitement de données dans un but qui est sans relation directe
+avec les personnes intéressées en vertu de l’article 20 ou de la législation
+spéciale;
+c * à des fins de preuve ou
+d * pour retracer l’exécution initiale de tâches, si cela est nécessaire dans
+des cas isolés.
+
+108.1
+
+6
+
+4
+
+Toute personne contestant la véracité des données personnelles la concernant, archivées selon l’alinéa 1, peut faire joindre une contestation aux documents. Les archives elles-mêmes ne peuvent pas être modifiées.
+Art. 15 Tâches des Archives de l’Etat
+1
+Les Archives de l’État assument notamment les tâches suivantes: *
+a * elles prennent en charge, classent et conservent tous les documents
+ayant une valeur archivistique des autorités soumises à l’obligation de les
+leur proposer et, si nécessaire, les restaurent;
+b
+elles contribuent à la transmission du savoir historique et à la recherche
+historique pour les besoins du canton, de la science et de la culture;
+c
 elles disposent d’un atelier de restauration, d’une bibliothèque et d’une
 salle de lecture;
 d
@@ -249,13 +281,11 @@ elles évaluent la valeur archivistique des documents des autorités soumises à
 e
 elles conseillent les autorités soumises à l’obligation de proposer les documents et édictent des instructions à leur intention sur le versement des
 documents et des instruments de recherche;
-f
-elles peuvent inspecter les bureaux d’ordre et les services chargés de la
-gestion des informations des autorités soumises à l’obligation de proposer
-les documents et contrôler l’état des documents qui y sont conservés;
-g
-elles peuvent conseiller les autres autorités et les personnes privées sur
-des questions concernant l’archivage;
+f * elles ont un droit de regard sur l’organisation et la gestion des documents
+auprès des autorités soumises à l’obligation de proposer les documents et
+peuvent contrôler l’état des documents;
+g * elles peuvent conseiller les autres autorités et les personnes privées sur
+des questions concernant l’archivage et la gestion des archives;
 h
 elles peuvent prendre en charge et conserver des documents d’une autre
 provenance ayant une valeur archivistique s’ils sont d’importance pour
@@ -263,49 +293,81 @@ l’histoire du canton de Berne.
 2
 Le Conseil-exécutif règle le détail des tâches et de l’organisation des Archives
 de l’Etat par voie d’ordonnance.
+Art. 15a *
+Archives numériques à long terme en lien avec les communes
+1
+Le canton prévoit des archives numériques à long terme (ANLT), dans lesquelles les autorités responsables archivent des données issues d'applications
+utilisées conjointement par le canton, les communes municipales et les communes mixtes. Il
+a
+b
+
+finance la mise en place des ANLT;
+facture aux communes les frais d'exploitation et de développement au
+prorata de leur utilisation.
+
+7
+
+108.1
+
+2
+
+Les ANLT sont à disposition des communes municipales et des communes
+mixtes pour l'archivage de leurs données ne tombant pas sous le coup de l’alinéa 1, pour autant que les données remplissent les exigences de versement.
+Ces communes supportent l'ensemble des coûts de raccordement et d'utilisation des ANLT.
+3
+
+Le canton peut mettre à disposition des autres communes et collectivités de
+droit public au sens de l'article 2, alinéa 1 LCo des ANLT pour une utilisation
+facultative. Ces communes et collectivités supportent l'ensemble des coûts de
+mise en place, de raccordement et d'utilisation des ANLT.
+4
+
+Le Conseil-exécutif édicte les dispositions d’exécution. Il règle notamment les
+exigences de versement des données.
 
 3 Accès aux archives
-Art. 16
-Principe
+Art. 16 Principe
 1
-Les archives des autorités au sens de l’article 3, alinéa 4 sont accessibles au
-public selon les dispositions de la loi du 2 novembre 1993 sur l’information et
-l'aide aux médias (LIAM)3) et de la loi sur la protection des données. *
+Les archives des autorités sont accessibles au public selon les dispositions
+de la loi du 2 novembre 1993 sur l’information du public et l’aide aux médias
+(LIAM)4) ainsi que de la loi sur la protection des données. *
 2
 
 L’accès du public à des archives d’autres provenances est régi par les
 conventions de donation ou de dépôt, ou à défaut, par l’alinéa 1 applicable par
 analogie.
-Art. 17
-Documents ne contenant pas de données personnelles
+3
+
+Les documents déjà accessibles au public avant le versement aux Archives
+compétentes demeurent accessibles au public. *
+Art. 17 Délai de protection ordinaire *
 1
 Les documents qui ne sont pas accessibles au public au sens de l’article 16,
-alinéa 1 sont librement accessibles après l’expiration d’un délai de 30 ans pour
-autant qu’ils ne contiennent pas de données personnelles.
+alinéa 1 sont librement accessibles après l’expiration du délai de protection ordinaire de 30 ans. L’article 18 et les obligations particulières de garder le secret
+prévues par le droit fédéral et le droit cantonal sont réservés. *
 2
 
-Le délai de 30 ans commence à courir à la date du document le plus récent
-du dossier.
+Le délai de 30 ans commence à courir à la date du dernier traitement d’un
+dossier ou du document en question. *
 
-3)
+4)
 
 RSB 107.1
 
 108.1
 
-6
+8
 
-Art. 18
-Documents contenant des données personnelles
+Art. 18 Délais de protection particuliers *
 1
-Un document dont la consultation est restreinte ou exclue parce qu’il contient
-des données personnelles devient accessible au public trois ans après le décès de la personne concernée dans la mesure où le délai de 30 ans au sens
-de l’article 17 est écoulé.
+Un document qui contient des données personnelles et dont la consultation
+est restreinte ou exclue en vertu de l’article 16, alinéa 1 devient accessible au
+public trois ans après le décès de la personne concernée dans la mesure où le
+délai de protection ordinaire est écoulé. *
 2
 
 Si la date du décès de l’une des personnes concernées n’est pas connue, le
-document devient accessible au public à partir du 110e anniversaire de la personne concernée dans la mesure où le délai de 30 ans au sens de l’article 17
-est écoulé.
+document devient accessible au public à partir du 110 e anniversaire de la personne concernée dans la mesure où le délai de protection ordinaire est écoulé. *
 3
 
 Tout document d’archives vieux de plus de 110 ans est librement accessible
@@ -314,66 +376,133 @@ au public.
 
 L’accès aux documents mentionnés aux alinéas 1 à 3 est restreint ou exclu
 dans la mesure où une obligation particulière de garder le secret prévue par le
-droit fédéral ou le droit cantonal le demande.
+droit fédéral ou le droit cantonal l’exige. *
 5
 
-Le délai de 110 ans commence à courir à la date du document le plus récent
-du dossier.
-Art. 19
-Consultation par les services versants
+Le délai énoncé à l’alinéa 3 commence à courir à la date du dernier traitement
+d’un dossier ou du document en question. *
+Art. 18a *
+Obligations particulières de garder le secret
+1
+Lorsque la levée d’une obligation particulière de garder le secret est requise
+pour accéder à des archives, l’autorité compétente pour lever l’obligation statue
+à cet égard.
+2
+
+Après expiration du délai au sens de l’article 18, alinéa 3, les obligations particulières de garder le secret sont présumées caduques.
+Art. 19 Consultation par les services versants
 1
 Les services qui ont versé des documents peuvent les consulter en tout
 temps. L’article 14, alinéa 3 est réservé.
-Art. 20
-
-Consultation à des fins scientifiques ou à d’autres fins non personnelles
+Art. 20 Consultation à des fins scientifiques ou à d’autres fins non personnelles
 1
-Les Archives peuvent communiquer des données personnelles dans un but
-qui est sans relation directe avec les personnes intéressées, notamment pour
-la recherche, la jurisprudence, la statistique et la planification si les conditions
-de l’article 15 LCPD sont remplies. Les obligations particulières de garder le
-secret prévues par le droit fédéral et le droit cantonal sont réservées.
-Art. 21
-Restriction d’accès
+Les Archives peuvent communiquer des données personnelles pendant le délai de protection dans un but qui est sans relation directe avec les personnes
+intéressées, notamment pour la recherche, la jurisprudence, la statistique et la
+planification si les conditions de l’article 15 LCPD sont remplies. Les obligations particulières de garder le secret prévues par le droit fédéral et le droit
+cantonal sont réservées. *
+
+9
+
+108.1
+
+Art. 21 Restriction d’accès
 1
 L’accès à certaines catégories d’archives peut être restreint si des motifs liés
 à leur conservation l’exigent ou que leur consultation occasionne un travail disproportionné.
-Art. 22
-Gratuité
+Art. 22 Gratuité
 1
 La consultation des archives est en principe gratuite.
 2
 
 Un émolument peut être perçu pour des prestations particulières.
 
-7
 3
 
-108.1
 Les réglementations contraires du droit fédéral sont réservées.
 
-Art. 23
-Inaliénabilité et imprescriptibilité
+Art. 23 Inaliénabilité et imprescriptibilité
 1
-Les archives des autorités au sens de l’article 3, alinéa 4 sont inaliénables.
+Les archives des autorités sont inaliénables. *
 2
 
 Elles ne peuvent faire l’objet d’une prescription acquisitive ni être acquises de
-bonne foi. Le droit à leur restitution n’est pas soumis à prescription.
-Art. 24
-Utilisation d’archives à des fins commerciales
+bonne foi. *
+3
+
+Le droit à leur restitution n’est pas soumis à prescription. *
+
+Art. 24 Utilisation d’archives à des fins commerciales
 1
-L’utilisation à des fins commerciales des archives des autorités au sens de
-l’article 3, alinéa 4 requiert l’autorisation des Archives compétentes.
+L’utilisation à des fins commerciales des archives des autorités requiert l’autorisation des Archives compétentes. *
 2
 
 Cette autorisation peut être subordonnée à la conclusion d’un contrat circonscrivant l’utilisation des archives et mentionnant une éventuelle participation aux
 gains.
-Art. 25
-Exemplaires justificatifs
+3
+
+Elle n’est pas nécessaire lorsque les archives sont soumises à une licence
+libre au sens de l’article 26 LAN. *
+Art. 25 Exemplaires justificatifs
 1
 Les Archives compétentes ont droit à un exemplaire justificatif gratuit de toute
 œuvre ou publication qui se fonde en grande partie sur l’utilisation de leurs archives.
+
+108.1
+
+10
+
+3a Subventions *
+Art. 25a *
+Principes
+1
+Le canton peut aider à la réalisation des objectifs d’effet au sens de l’article 2
+en octroyant des subventions à des établissements de recherche d’importance
+nationale au sens de l’article 15 de la loi fédérale du 14 décembre 2012 sur
+l’encouragement de la recherche et de l’innovation (LERI)5).
+2
+
+Des subventions au titre de l’alinéa 1 sont uniquement octroyées à des établissements de recherche revêtant une importance exceptionnelle pour le canton de Berne.
+3
+
+Les dispositions de la législation sur les subventions cantonales sont applicables, dans la mesure où la présente loi ne contient pas de dispositions particulières.
+Art. 25b *
+Conditions
+1
+En règle générale, le canton octroie des subventions uniquement
+a
+b
+c
+
+si le besoin de financement est avéré;
+si la ou le bénéficiaire fournit une contribution personnelle raisonnable et
+si la Confédération, d’autres collectivités de droit public ou d’autres tiers
+participent dans une mesure comparable au financement.
+2
+La subvention est versée à titre subsidiaire et est généralement limitée à
+50 pour cent des frais imputables.
+3
+
+La présente loi ne confère aucun droit à l’octroi de subventions.
+
+Art. 25c *
+Exécution
+1
+En règle générale, le canton octroie des subventions sur la base de contrats
+de prestations de droit public.
+2
+
+Le Conseil-exécutif édicte les dispositions nécessaires, en particulier concernant les conditions, les bases de calcul et le montant des subventions.
+3
+
+Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent à l’octroi des subventions.
+
+5)
+
+RS 420.1
+
+11
+
+108.1
 
 4 Dispositions pénales
 Art. 26
@@ -392,30 +521,24 @@ Art. 27
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la présente loi, en particulier concernant
 a
-b
+b*
 c
-
-l’archivage des documents;
-le traitement des documents électroniques;
-les tâches et l’organisation des Archives de l’Etat;
-
-108.1
-d
+d*
 e
 f
 g
 
-8
-
-la gestion des archives de l’administration cantonale;
+l’archivage des documents;
+le traitement des documents numériques;
+les tâches et l’organisation des Archives de l’Etat;
+…
 l’archivage des documents par des personnes privées dans la mesure où
 des tâches de droit public leur sont confiées;
 les restrictions d’accès aux archives au sens de l’article 21;
 les émoluments pour prestations particulières.
 
 6 Dispositions finales
-Art. 28
-Modification d’actes législatifs
+Art. 28 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -423,14 +546,31 @@ Les actes législatifs suivants sont modifiés:
 3.
 
 Loi du 2 novembre 1993 sur l’information du public (Loi sur l’information,
-LIn)4)
-Loi du 19 février 1986 sur la protection des données (LCPD)5)
-Loi du 16 mars 1998 sur les communes (LCo)6)
+LIn)6)
+Loi du 19 février 1986 sur la protection des données (LCPD)7)
+Loi du 16 mars 1998 sur les communes (LCo)8)
 
-Art. 29
-Entrée en vigueur
+Art. 29 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+6)
+7)
+8)
+
+RSB 107.1
+RSB 152.04
+RSB 170.11
+
+108.1
+
+12
+
+T1 Disposition transitoire de la modification du 03.06.2024 *
+Art. T1-1 *
+Archives numériques à long terme (ANLT)
+1
+Le Conseil-exécutif fixe la date à partir de laquelle l’article 15a, alinéa 1 est
+applicable.
 
 Berne, le 31 mars 2009
 
@@ -441,15 +581,7 @@ le vice-chancelier: Krähenbühl
 ACE no 1898 du 4 novembre 2009:
 entrée en vigueur le 1er janvier 2010
 
-4)
-5)
-6)
-
-RSB 107.1
-RSB 152.04
-RSB 170.11
-
-9
+13
 
 108.1
 
@@ -458,11 +590,87 @@ Décision
 31.03.2009
 07.04.2021
 05.09.2022
+03.06.2024
 
 Entrée en vigueur
 01.01.2010
 01.07.2021
 01.01.2024
+01.02.2025
+
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 
 Elément
 
@@ -473,45 +681,810 @@ Référence ROB
 Texte législatif
 Art. 11 al. 2
 Art. 16 al. 1
+Titre de l'acte législatif
+Art. 1 al. 1
+Art. 3 al. 2
+Art. 3 al. 2a
+Art. 3 al. 3
+Art. 3 al. 4, b
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Titre 2
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 9 al. 1
+Art. 9 al. 1, c
+Art. 9 al. 1, c1
+Art. 9 al. 1, e
+Art. 9 al. 1, e1
+Art. 9 al. 2
+Art. 9 al. 2, a
+Art. 9 al. 2, b
+Art. 9 al. 3
+Art. 9 al. 4
+Art. 9a
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 11
 
 première version
+modifié
 modifié
 modifié
 
 09-146
 21-033
 23-073
+25-001
+
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+titre modifié
+
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
 
 108.1
+Décision
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
 
-10
+14
+Entrée en vigueur
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 11 al. 1
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12a
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14 al. 3, a
+Art. 14 al. 3, b
+Art. 14 al. 3, c
+Art. 14 al. 3, d
+Art. 15 al. 1
+Art. 15 al. 1, a
+Art. 15 al. 1, f
+Art. 15 al. 1, g
+Art. 15a
+Art. 16 al. 1
+Art. 16 al. 3
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 4
+Art. 18 al. 5
+Art. 18a
+Art. 20 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 24 al. 1
+Art. 24 al. 3
+Titre 3a
+Art. 25a
+Art. 25b
+Art. 25c
+Art. 27 al. 1, b
+Art. 27 al. 1, d
+Titre T1
+Art. T1-1
+
+révisé totalement
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+introduit
+introduit
+
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+
+15
+
+108.1
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-Art. 11 al. 2
-Art. 16 al. 1
+Modification
+
+Référence ROB
 
 31.03.2009
-07.04.2021
-05.09.2022
+03.06.2024
 
 Entrée en vigueur
 01.01.2010
+01.02.2025
+
+Texte législatif
+Titre de l'acte législatif
+Art. 1 al. 1
+Art. 3 al. 2
+Art. 3 al. 2a
+Art. 3 al. 3
+Art. 3 al. 4, b
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Titre 2
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 9 al. 1
+Art. 9 al. 1, c
+Art. 9 al. 1, c1
+Art. 9 al. 1, e
+Art. 9 al. 1, e1
+Art. 9 al. 2
+Art. 9 al. 2, a
+Art. 9 al. 2, b
+Art. 9 al. 3
+Art. 9 al. 4
+Art. 9a
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+
+première version
+modifié
+
+09-146
+25-001
+
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+07.04.2021
+
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 01.07.2021
+
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+titre modifié
+révisé totalement
+modifié
+
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+21-033
+
+108.1
+
+16
+
+Elément
+
+Décision
+
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12a
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14 al. 3, a
+Art. 14 al. 3, b
+Art. 14 al. 3, c
+Art. 14 al. 3, d
+Art. 15 al. 1
+Art. 15 al. 1, a
+Art. 15 al. 1, f
+Art. 15 al. 1, g
+Art. 15a
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 16 al. 3
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 4
+Art. 18 al. 5
+Art. 18a
+Art. 20 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 23 al. 3
+Art. 24 al. 1
+Art. 24 al. 3
+Titre 3a
+Art. 25a
+Art. 25b
+Art. 25c
+Art. 27 al. 1, b
+Art. 27 al. 1, d
+Titre T1
+Art. T1-1
+
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+05.09.2022
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+03.06.2024
+
+Entrée en vigueur
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 01.01.2024
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
+01.02.2025
 
 Modification
 
 Référence ROB
 
-première version
+titre modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+introduit
+introduit
 
-09-146
-21-033
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
 23-073
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
+25-001
