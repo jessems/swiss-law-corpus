@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20230701-it-xml-4.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20250201/it/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20250201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle riserve d’importanza internazionale <br>e nazionale d’ucc
 
 (ORUAM)
 
-del 21 gennaio 1991 (Stato 1° luglio 2023)
+del 21 gennaio 1991 (Stato 1° febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -71,7 +71,13 @@ Nelle riserve d’uccelli acquatici e migratori valgono le seguenti disposizioni
 - d. è vietato portare seco o conservare armi e trappole. I Cantoni possono autorizzare eccezioni per persone che abitano all’interno della zona. Le persone autorizzate a cacciare o obbligate al servizio militare hanno il diritto, rispettivamente durante la caccia o per adempiere gli obblighi militari (servizio, tiro e ispezione obbligatori), di attraversare la zona lungo sentieri o strade muniti di armi scariche;
 - e.[^13] gli esercizi militari con munizioni di guerra o d’esercizio come pure il decollo e l’atterraggio di aeromobili militari per scopi d’istruzione e addestramento sono vietati. Sono fatte salve l’utilizzazione vincolata da contratto di speciali poligoni di tiro e impianti militari nonché le regolamentazioni derogatorie per gli aeromobili militari stabilite dalle Forze aeree d’intesa con l’UFAM[^14];
 - f.[^15] sono vietati il decollo e l’atterraggio di aeromobili civili con occupanti, eccetto nell’ambito dell’esercizio di aerodromi esistenti e fatte salve le disposizioni degli articoli 19 capoverso 3 lettera a, nonché 28 capoverso 1 dell’ordinanza del 14 maggio 2014[^16] sugli atterraggi esterni;
-- f<sup>bis</sup>.[^17] la circolazione di aeromobili civili senza occupanti è vietata;
+- f<sup>bis</sup>.[^17]
+  la circolazione di aeromobili civili senza occupanti è vietata; sono fatti salvi gli interventi di polizia e gli interventi per il salvataggio di persone; i Cantoni possono inoltre autorizzare eccezioni per:
+  - 1. la ricerca scientifica,
+  - 2. programmi di monitoraggio degli effettivi di animali e dei biotopi,
+  - 3. ispezioni di infrastrutture,
+  - 4. fotografie e video realizzati nell’ambito di una manifestazione autorizzata secondo il capoverso 2, nonché per fotografie e video di interesse pubblico,
+  - 5. il salvataggio di cuccioli di capriolo;
 - g.[^18] la pratica del kitesurf o l’impiego di attrezzature analoghe come pure la pratica del modellismo navale sono vietati;
 - h.[^19] i Cantoni possono autorizzare misure speciali di promozione e protezione del patrimonio ittico (misure di gestione alieutica), nella misura in cui ciò non comprometta l’obiettivo delle riserve d’uccelli acquatici e migratori.
 
@@ -191,9 +197,9 @@ Il servizio cantonale competente affida i compiti seguenti ai sorveglianti delle
 
 <sup>2</sup> L’UFAM organizza corsi di perfezionamento sui problemi particolari relativi alle riserve degli uccelli acquatici e migratori.
 
-# Sezione 5:[^39] Indennità
+# Sezione 5:[^39] Indennità e aiuti finanziari[^40]
 
-###### Art. 14 Sorveglianza
+###### Art. 14 Indennità per la sorveglianza[^41]
 
 <sup>1</sup>
 
@@ -211,7 +217,7 @@ Il sussidio di base annuo è fissato come segue:
 - a. per tutte le riserve d’importanza internazionale: 28 000 franchi;
 - b. per tutte le riserve d’importanza nazionale: 14 000 franchi.
 
-###### Art. 15 Danni arrecati dalla selvaggina
+###### Art. 15 Indennità per danni arrecati dalla selvaggina[^42]
 
 <sup>1</sup>
 
@@ -229,7 +235,11 @@ L’ammontare delle indennità è stabilito in base:
 
 <sup>3</sup> L’ammontare delle indennità è negoziato tra l’UFAM e il Cantone interessato.
 
-<sup>4</sup> Non è versata alcuna indennità o ne viene chiesta la restituzione se non sono stati presi i provvedimenti di cui all’articolo 8 o 9, sebbene siano necessari e opportuni.[^40]
+<sup>4</sup> Non è versata alcuna indennità o ne viene chiesta la restituzione se non sono stati presi i provvedimenti di cui all’articolo 8 o 9, sebbene siano necessari e opportuni.[^43]
+
+###### Art. 15a[^44] Aiuti finanziari per misure di conservazione delle specie e dei biotopi
+
+L’ammontare degli aiuti finanziari globali per i costi di pianificazione e di attuazione delle misure di conservazione delle specie e dei biotopi nelle riserve di cui all’allegato 1 e nelle riserve secondo l’articolo 11 capoverso 4 della legge sulla caccia è concordato tra la Confederazione e i Cantoni interessati e dipende dall’entità, dalla qualità, dalla complessità e dall’efficacia delle misure.
 
 ###### Art. 16
 
@@ -241,7 +251,7 @@ Abrogato
 
 <sup>2</sup> L’UFAM emana direttive relative alla procedura in materia di accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
 
-<sup>3</sup> Per il pagamento del sussidio, la rendicontazione e il controllo, nonché per l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio 1991[^41] sulla protezione della natura e del paesaggio.
+<sup>3</sup> Per il pagamento del sussidio, la rendicontazione e il controllo, nonché per l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio 1991[^45] sulla protezione della natura e del paesaggio.
 
 # Sezione 6: Entrata in vigore
 
@@ -303,41 +313,45 @@ Allegato 2
 [^1]: RS 922.0
 [^2]: RS 451
 [^3]: RS 0.451.45
-[^4]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^4]: Nuovo testo giusta la cifra I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
 [^5]: www.bafu.admin.ch > Pagina iniziale > Temi > Tema Biodiversità > Informazioni per gli specialisti > Misure > Infrastruttura ecologica > Riserve di uccelli acquatici e migratori
 [^6]: RS 170.512
-[^7]: Nuovo testo giusta il n. I e III dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^8]: Nuovo testo giusta il n. II dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2004 1265).
-[^9]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^10]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^11]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^12]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^13]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-[^14]: Nuova esp. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209). Di detta mod. é tenuto conto in tutto il presente testo
-[^15]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^7]: Nuovo testo giusta le cifra I e III dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^8]: Nuovo testo giusta la cifra II dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2004 1265).
+[^9]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^10]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^11]: Introdotta dalla cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^12]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^13]: Nuovo testo giusta la cifra I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^14]: Nuova esp. giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209). Di detta mod. é tenuto conto in tutto il presente testo
+[^15]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^16]: RS 748.132.3
-[^17]: Introdotta dall’all. n. 7 dell’O del 14 mag. 204 sugli atterraggi esterni (RU 2014 1339). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^18]: Introdotta dal n. I dell’O del 13 mag. 2009 (RU 2009 2525). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^19]: Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-[^20]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^17]: Introdotta dall’all. n. 7 dell’O del 14 mag. 204 sugli atterraggi esterni (RU 2014 1339). Nuovo testo giusta l’all. n. 2 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^18]: Introdotta dalla cifra I dell’O del 13 mag. 2009 (RU 2009 2525). Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^19]: Introdotta dalla cifra I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^20]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^21]: RS 172.010
-[^22]: Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^22]: Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Nuovo testo giusta la cifra I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
 [^23]: RS 451
-[^24]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-[^25]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^26]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^27]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^28]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
-[^29]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^24]: Nuovo testo giusta la cifra I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^25]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^26]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^27]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^28]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^29]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^30]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^31]: RS 922.01
-[^32]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^33]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^34]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^35]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^36]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 20152209).
-[^37]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^38]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^39]: Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^40]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^41]: RS 451.1
+[^32]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^33]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^34]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^35]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^36]: Introdotta dalla cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^37]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^38]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^39]: Nuovo testo giusta la cifra I n. 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^40]: Nuovo testo giusta l’all. n. 2 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^41]: Nuovo testo giusta l’all. n. 2 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^42]: Nuovo testo giusta l’all. n. 2 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^43]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^44]: Introdotto dall’all. n. 2 dell’O sulla caccia del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
+[^45]: RS 451.1
