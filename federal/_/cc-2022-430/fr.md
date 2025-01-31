@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/430"
 title: "Ordonnance du 27 juillet 2022 sur la restriction d’utilisation de l’altéplase"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/430/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-430-20240201-fr-xml-2.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/430/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-430-20250201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>sur la restriction d’utilisation de l’altéplase
 
-du 27 juillet 2022 (État le 1<sup>er</sup> février 2024)
+du 27 juillet 2022 (État le 1<sup>er</sup> février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -50,6 +50,9 @@ Le principe actif visé à l’art. 1 peut être utilisé uniquement dans le cad
 
 <sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 janvier 2025.[^3]
 
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 août 2025.[^4]
+
 [^1]: RS 531
 [^2]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
 [^3]: Introduit par le ch. I de l’O du 15 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 3).
+[^4]: Introduit par le ch. I de l’O du 6 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2024 795).
