@@ -4,16 +4,18 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Ordinanza dell'USAV del 27 agosto 2008 sulla detenzione di animali da reddito e di animali domestici (Ordinanza sugli animali da reddito e domestici)"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20180301/it/xml/fedlex-data-admin-ch-eli-cc-2008-610-20180301-it-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2008-610-20250201-it-xml.xml"
 format: "akn"
 ---
 
 455.110.1
 
-Ordinanza dell’USAV<br>sulla detenzione di animali da reddito <br>e di animali domestici[^1]
+Ordinanza dell’USAV <br>sulla detenzione di animali da reddito e di animali domestici
 
-del 27 agosto 2008 (Stato 1° marzo 2018)
+(Ordinanza sugli animali da reddito e domestici)[^1]
+
+del 27 agosto 2008 (Stato 1° febbraio 2025)
 
 L’Ufficio federale di sicurezza alimentare e di veterinaria (USAV),
 
@@ -94,9 +96,7 @@ I pavimenti del settore di riposo dei suini possono presentare una parte perfora
 
 ## Sezione 3: Uscita[^5]
 
-###### Art. 7a[^6] Periodo di foraggiamento invernale
-
-Per periodo di foraggiamento invernale si intende il periodo dal 1° novembre al 30 aprile.
+###### Art. 7a[^6]
 
 ###### Art. 8 Registro delle uscite[^7]
 
@@ -179,11 +179,11 @@ Le coperture del canale del colaticcio perforate e munite di traverse rivestite 
 
 <sup>3</sup> Le parti del cordolo posteriore e del cordolo anteriore rivolte verso l’animale devono essere arrotondate o smussate con un taglio obliquo. Il cordolo posteriore, il cordolo anteriore come pure il livello del pavimento nella zona per la testa non possono superare il livello della superficie di riposo di più di 10 cm.
 
-<sup>4</sup> In caso di utilizzazione di tubi allineatori rigidi, i box contrapposti devono essere divisi mediante una tubo frontale o un’attrezzatura analoga. Tale elemento separatore deve trovarsi a metà tra i box contrapposti.
+<sup>4</sup> Nei box di riposo con dispositivo rigido per il collo, è necessario prevedere un’attrezzatura adeguata per garantire che gli animali non possano entrare nella zona per la testa.[^11]
 
 <sup>5</sup> Nel settore di riposo le piantane non devono disturbare gli animali, né quando sono coricati né al momento del coricamento o dell’alzata.
 
-<sup>6</sup> Nei box fronte muro, la piantana anteriore del battifianco deve essere fissata direttamente al muro oppure deve trovarsi ad una distanza di almeno 45 cm da quest’ultimo.
+<sup>6</sup> ... [^12]
 
 ###### Art. 17 Corsie
 
@@ -204,7 +204,7 @@ Nelle stalle a stabulazione libera, la larghezza delle corsie trasversali deve e
 
 <sup>2</sup> Fatta salva l’immobilizzazione di singoli animali sotto sorveglianza, l’uso di rastrelliere catturanti è concesso soltanto se ogni animale ha a disposizione almeno una posta di foraggiamento.
 
-###### Art. 19[^11] Abbeveratoi a tettarella
+###### Art. 19[^13] Abbeveratoi a tettarella
 
 Per l’abbeverata non è consentito l’impiego di abbeveratoi a tettarella o a succhiotto
 
@@ -314,7 +314,7 @@ La punta dei denti dei lattonzoli può essere levigata soltanto utilizzando gli 
 
 <sup>2</sup> Lama e alpaca devono essere oggetto di un trattamento antiparassitario praticato a regola d’arte.
 
-<sup>3</sup> I lama e gli alpaca devono essere tosati secondo la crescita e le condizioni del loro pelame.[^12]
+<sup>3</sup> I lama e gli alpaca devono essere tosati secondo la crescita e le condizioni del loro pelame.[^14]
 
 # Capitolo 7: Equidi
 
@@ -341,13 +341,17 @@ L’oscuramento dei settori può avvenire in modi differenti: allestendo una sup
 
 I parchi senza lettiera possono essere utilizzati soltanto in locali in cui nel settore occupato dagli animali la temperatura atmosferica non scende al di sotto dei 10 °C e non vi sono correnti d’aria.
 
-# Capitolo 8a:[^13] Polli domestici
+# Capitolo 8a:[^15] Polli domestici
 
-###### Art. 34a
+###### Art. 34a[^16] Posatoi e posatoi sopraelevati per i pulcini
 
-<sup>1</sup> Al di sopra dei posatoi destinati ai polli domestici, l’altezza libera deve essere di almeno 50 cm. I posatoi più bassi devono essere collocati a un’altezza minima di 50 cm dal pavimento del pollaio.
+<sup>1</sup> I posatoi devono essere collocati a un’altezza minima di 50 cm dal pavimento del pollaio. Per gli animali di razza nana è possibile ridurre tale altezza a 40 cm.
 
-<sup>2</sup> Per gli animali di razza nana è possibile ridurre a 40 cm le misure di cui al capoverso 1.
+<sup>2</sup> Nel caso di polli domestici, i pulcini ovaioli e riproduttori devono poter accedere a posatoi sopraelevati nelle prime due settimane di vita.
+
+###### Art. 34b[^17] Piani dei posatoi di foraggiamento
+
+Nel caso di polli domestici, i piani dei posatoi di foraggiamento installati al di sopra delle superfici grigliate possono essere calcolati come superficie calpestabile secondo l’allegato 1 tabella 9–1 numero 2 OPAn, se sono costituiti da una mangiatoia con due posatoi paralleli, la cui distanza tra gli assi misura almeno 30 cm. Una superficie grigliata al di sopra della quale vi è almeno un piano di posatoi di foraggiamento viene conteggiata 1,5 volte come superficie calpestabile.
 
 # Capitolo 9: Entrata in vigore
 
@@ -361,7 +365,7 @@ Allegato 1
 
 # Larghezza delle fessure e dimensioni dei fori<br>dei pavimenti perforati
 
-# 1[^14] Bovini
+## 1[^18] Bovini
 
 | Tipo di pavimenti perforati | Categoria di peso degli animali | Larghezza massima delle fessure o dimensioni massime dei fori [mm] |
 |---|---|---|
@@ -378,7 +382,7 @@ Allegato 1
 | [tab] | Più di 200 kg | 22 |
 | <sup>1</sup> La lunghezza delle celle non può superare i 90 mm. |  |  |
 
-# 2 Suini
+## 2 Suini
 
 | Tipo di pavimenti perforati | Categoria di peso degli animali | Larghezza massima delle fessure o dimensioni massime dei fori [mm] |
 |---|---|---|
@@ -449,17 +453,21 @@ Allegato 3
 | 23 Peso 300–400 kg | 210 | 200 | 160 |
 | 24 Peso superiore a 400 kg | 240 | 220 | 180 |
 
-[^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
+[^1]: Nuovo testo giusta la cifra I dell’O dell’USAV del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 23).
 [^2]: RS 455.1
-[^3]: Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
-[^4]: Nuovo testo giusta il n. I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
-[^5]: Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
-[^6]: Introdotto dal n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
-[^7]: Introdotta dal n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
-[^8]: Nuova espr. giusta il n. I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635). Di detta mod. é tenuto conto in tutto il presente testo.
-[^9]: Nuovo testo giusta il n. I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
-[^10]: Nuovo testo giusta il n. I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
-[^11]: Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
-[^12]: Nuovo testo giusta il n. I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
-[^13]: Introdotto dal n. I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
-[^14]: RU 2009 5389
+[^3]: Nuovo testo giusta la cifra I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
+[^6]: Introdotto dalla cifra I dell’O dell’USAV del 23 ott. 2013 (RU 2013 3787). Abrogato dalla cifra I dell’O dell’USAV del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 23).
+[^7]: Introdotta dalla cifra I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
+[^8]: Nuova espr. giusta la cifra I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta la cifra I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
+[^11]: Nuovo testo giusta la cifra I dell’O dell’USAV del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 23).
+[^12]: Abrogato dalla cifra I dell’O dell’USAV del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 23).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3787).
+[^14]: Nuovo testo giusta la cifra I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
+[^15]: Introdotto dalla cifra I dell’O dell’USAV del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 635).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’USAV del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 23).
+[^17]: Introdotto dalla cifra I dell’O dell’USAV del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 23).
+[^18]: RU 2009 5389

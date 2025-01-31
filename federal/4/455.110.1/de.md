@@ -4,16 +4,18 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Verordnung des BLV vom 27. August 2008 über die Haltung von Nutztieren und Haustieren (Nutz- und Haustierverordnung)"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2008-610-20180301-de-xml-6.xml"
+version: "2025-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2008-610-20250201-de-xml.xml"
 format: "akn"
 ---
 
 455.110.1
 
-Verordnung des BLV <br>über die Haltung von Nutztieren und Haustieren<sup>[^1]</sup>
+Verordnung des BLV <br>über die Haltung von Nutztieren und Haustieren
 
-vom 27. August 2008 (Stand am 1. März 2018)
+(Nutz- und Haustierverordnung)<sup>[^1]</sup>
+
+vom 27. August 2008 (Stand am 1. Februar 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -94,9 +96,7 @@ Böden im Liegebereich von Schweinen dürfen maximal folgenden Perforationsantei
 
 ## 3. Abschnitt: Auslauf[^5]
 
-###### Art. 7a[^6] Winterfütterungsperiode
-
-Als Winterfütterungsperiode gilt der Zeitraum vom 1. November bis zum 30. April.
+###### Art. 7a[^6]
 
 ###### Art. 8 Auslaufjournal[^7]
 
@@ -179,11 +179,11 @@ Perforierte Schwemmkanalabdeckungen mit gummierten Stegen, die zur Lägerverlän
 
 <sup>3</sup> Kotkante und Bugkante sind tierseitig abzurunden oder abzuschrägen. Kotkante, Bugkante und Bodenniveau des Kopfraumes dürfen die Liegefläche um nicht mehr als 10 cm überragen.
 
-<sup>4</sup> Gegenständige Boxen müssen bei der Verwendung von starren Nackenrohren durch ein Frontrohr oder eine ähnliche Einrichtung voneinander getrennt sein. Diese Abtrennung muss sich in der Mitte zwischen den gegenüberliegenden Boxen befinden.
+<sup>4</sup> In Liegeboxen mit starrer Nackensteuerung muss durch eine geeignete Einrichtung sichergestellt sein, dass die Tiere nicht in den Kopfraum gelangen können.<sup>[^11]</sup>
 
 <sup>5</sup> Stützen im Liegeboxenbereich dürfen die Tiere weder beim Liegen, Abliegen noch Aufstehen stören.
 
-<sup>6</sup> Die vordere Abstützung der Liegeboxen-Trennbügel muss bei wandständigen Boxen entweder ganz an der Wand oder aber mindestens 45 cm davon entfernt angebracht sein.
+<sup>6</sup> …[^12]
 
 ###### Art. 17 Laufgänge
 
@@ -314,7 +314,7 @@ Zum Abschleifen der Zahnspitzen von Saugferkeln dürfen nur hierzu vorgesehene G
 
 <sup>2</sup> Bei Lamas und Alpakas muss eine fachgerechte Parasitenbekämpfung durchgeführt werden.
 
-<sup>3</sup> Lamas und Alpakas müssen entsprechend ihrem Haarwachstum und -zustand geschoren werden.[^11]
+<sup>3</sup> Lamas und Alpakas müssen entsprechend ihrem Haarwachstum und -zustand geschoren werden.[^13]
 
 # 7. Kapitel: Equiden
 
@@ -341,13 +341,17 @@ Abgedunkelte Bereiche können mit unterschiedlichen Mitteln, wie durch eine erh�
 
 Gehege ohne Einstreu dürfen nur in Räumen verwendet werden, in denen im Tierbereich die Lufttemperatur nicht unter 10 °C fällt und keine Zugluft auftritt.
 
-# 8a. Kapitel:[^12] Haushühner
+# 8a. Kapitel:[^14] Haushühner
 
-###### Art. 34a
+###### Art. 34a<sup>[^15]</sup> Sitzstangen sowie erhöhte Sitzgelegenheiten für Küken
 
-<sup>1</sup> Oberhalb von Sitzstangen für Haushühner muss mindestens 50 cm lichte Höhe frei bleiben. Die tiefer gelegenen Sitzstangen müssen mindestens 50 cm über dem Stallboden angebracht sein.
+<sup>1</sup> Sitzstangen müssen mindestens 50 cm über dem Stallboden angebracht sein. Für Zwergrassen kann dieses Mass auf 40 cm reduziert werden.
 
-<sup>2</sup> Für Zwergrassen können die Masse nach Absatz 1 auf 40 cm reduziert werden.
+<sup>2</sup> Für Lege- und Elterntierküken der Haushühner muss in den ersten zwei Lebenswochen der Zugang zu erhöhten Sitzgelegenheiten gewährleistet sein.
+
+###### Art. 34b<sup>[^16]</sup> Sitzstangen-Fütterungsebenen
+
+Für Haushühner können über Gitterflächen eingerichtete Sitzstangen-Fütterungsebenen an die begehbare Fläche nach Anhang 1 Tabelle 9‑1 Ziffer 2 TSchV angerechnet werden, wenn sie aus einem Futtertrog mit zwei parallelen Sitzstangen bestehen, die einen Achsabstand von mindestens 30 cm haben. Eine Gitterfläche, über der sich mindestens eine Sitzstangen-Fütterungsebene befindet, wird 1,5‑mal als begehbare Fläche angerechnet.
 
 # 9. Kapitel: Inkrafttreten
 
@@ -361,7 +365,7 @@ Anhang 1
 
 # Spaltenweiten und Lochgrössen für perforierte Böden
 
-## 1<sup>[^13]</sup> Rinder
+## 1<sup>[^17]</sup> Rinder
 
 | Perforierter Boden | Gewichtskategorie | Maximale Spaltenweite <br>bzw. Lochgrösse, mm |
 |---|---|---|
@@ -435,16 +439,20 @@ Anhang 3
 | 23 Körpergewicht 300–400 kg | 210 | 200 | 160 |
 | 24 Körpergewicht über 400 kg | 240 | 220 | 180 |
 
-[^1]: Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^1]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 23).
 [^2]: SR 455.1
 [^3]: Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
 [^4]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
 [^5]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
-[^6]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
+[^6]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3787). Aufgehoben durch Ziff. I der V des BLV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 23).
 [^7]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3787).
 [^8]: Ausdruck gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635). Die Änd. wurde im ganzen Text berücksichtigt.
 [^9]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
 [^10]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
-[^11]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
-[^12]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
-[^13]: AS 2009 5389
+[^11]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 23).
+[^12]: Aufgehoben durch Ziff. I der V des BLV vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 23).
+[^13]: Fassung gemäss Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^14]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 635).
+[^15]: Fassung gemäss Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 23).
+[^16]: Eingefügt durch Ziff. I der V des BLV vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 23).
+[^17]: AS 2009 5389
