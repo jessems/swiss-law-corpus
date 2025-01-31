@@ -3,288 +3,193 @@ jurisdiction: "BS"
 number: "451.110"
 title: "Verordnung zum Gesetz über die Museen des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/240686/de"
+version: "2025-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/451.110/versions/6517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3562"
-format: "pdf"
+format: "lexwork"
 ---
 
-Museumsverordnung
-
 451.110
 
-Verordnung zum Gesetz über die Museen des Kantons Basel-Stadt *
+Verordnung zum Gesetz über die Museen des Kantons Basel-Stadt
+
 (Museumsverordnung)
-Vom 19. Dezember 2000 (Stand 1. Januar 2009)
+
+Vom 7. Januar 2025 (Stand 1. Februar 2025)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 6 des Gesetzes über die Museen des Kantons Basel-Stadt (Museumsgesetz) vom 16.
-Juni 1999 1) sowie gestützt auf die §§ 54 und 56 des Gesetzes betreffend die Organisation des Regie rungsrats und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976 2),
+
+gestützt auf § 14a des Gesetzes über die Museen des Kantons Basel-Stadt (Museumsgesetz) vom 16. Juni 1999[^1], unter Verweis auf seine Erläuterungen Nr. P241890
+
 beschliesst:
-§ 1
-
-Organisation
-
-Das zuständige Departement gemäss Museumsgesetz ist das Präsidialdepartement.
-Die Museen sind befugt, im Rahmen der gesetzlichen Vorschriften die für ihren Betrieb notwendigen
-Reglemente zu erlassen.
-1
-2
-
-§ 2
-
-Museumsdirektionen
-
-Die einzelnen Museumsdirektionen führen das ihnen unterstellte Museum in inhaltlicher, personeller
-und finanzieller Hinsicht ergebnisverantwortlich.
-2
-Sie legen im Rahmen der Leistungsvereinbarung mit dem Präsidialdepartement die strategische
-Grundausrichtung des Museums fest und sorgen für die entsprechende Umsetzung.
-3
-Sie sorgen für eine zweckmässige, effiziente, dem Sinn und den Zielen der Institution entsprechende
-Organisation des Museums.
-1
-
-§ 3
-
-Kommissionen
-
-Für jedes Museum besteht eine Kommission
-Als Mitglieder der Kommissionen wählen die Universität und der Regierungsrat Persönlichkeiten aus
-Wissenschaft, Kultur, Wirtschaft und Politik, welche nicht dem jeweiligen Museum angehören. In den
-Kommissionen sollen Persönlichkeiten vertreten sein, die das Museum in der Erfüllung seines Auftrags unterstützen können. In jeder Museumskommission soll mindestens ein hauptamtlicher Dozent
-oder eine hauptamtliche Dozentin aus einem der Fachbereiche des Museums vertreten sein. Die Dozenten und Dozentinnen werden von der Universität gewählt.
-3
-Vor der Wahl von neuen Kommissionsmitgliedern führen die Universität und das Präsidialdepartement konsultative Gespräche. Die Kommission ist vor der Wahl anzuhören und kann Wahlanträge für
-neue Kommissionsmitglieder und das Präsidium unterbreiten.
-4
-Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
-1
-2
-
-§ 4
-
-Aufgaben und Kompetenzen der Kommissionen
-
-Die Kommissionen begleiten, beraten und unterstützen die Museumsdirektionen in der Erfüllung ihres kulturellen und wissenschaftlichen Auftrags. Die Kommissionen sichern dabei insbesondere die
-Verbindung zur Universität und zu den Kreisen, die das Museum unterstützen. Die operative Führung
-der Museen obliegt ausschliesslich den Direktionen.
-2
-Die Kommissionen haben beratende Funktion, soweit ihnen nachfolgend nicht ausdrückliche Beschlusseskompetenz zugewiesen ist.
-1
-
-1)
-2)
-
-SG 451.100.
-SG 153.100.
 
-1
+# 1. Zuständigkeiten und Organisation
 
-Museumsverordnung
-3
+## 1.1 Zuständiges Departement
 
-451.110
+###### § 1
 
-Die Kommissionen beschliessen über:
-a)
-Ankäufe in die Sammlung des Museums, soweit die Kommissionen diese Aufgabe nicht
-an die jeweilige Direktion delegieren,
-b)
-die Bewilligung von Leihgaben aus der Sammlung des Museums, soweit die Kommissionen diese Aufgabe nicht an die jeweilige Direktion delegieren,
-c)
-die Annahme von Schenkungen und Vermächtnissen unter Vorbehalt der Genehmigung
-durch den Regierungsrat,
-d)
-den Antrag an das Präsidialdepartement betreffend die Wahl eines Museumsdirektors
-oder einer Museumsdirektorin,
-e)
-den Erlass des Reglements für die Kommission selbst sowie interner Reglemente im
-Kompetenzbereich der Kommissionen.
+<sup>1</sup> Das zuständige Departement gemäss Museumsgesetz ist das Präsidialdepartement.
 
-Die Kommissionen haben das Recht auf Informationen über die Belange des Museums, insbesondere
-Ausstellungspläne, Budget und Jahresrechnung.
-5
-Die Direktorin oder der Direktor nehmen an den Sitzungen der jeweiligen Kommission mit beratender Stimme teil, sofern nicht ihre persönlichen Angelegenheiten Gegenstand der Beratungen sind.
-4
+## 1.2 Museumsdirektorinnen und -direktoren
 
-§ 5
+###### § 2 Anstellungsbehörde
 
-Museumsdirektorenkonferenz: Vorsitz, Amtsdauer, Wiederwahl; Geschäftsordnung
+<sup>1</sup> Anstellungsbehörde der Museumsdirektorinnen und -direktoren ist die Vorsteherin oder der Vorsteher des Präsidialdepartements.
 
-Die Museumsdirektorenkonferenz wählt aus ihren Reihen den Vorsitzenden oder die Vorsitzende.
-Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist möglich, direkt anschliessend an eine Amtsperiode
-jedoch nur für eine weitere Amtsperiode. Der Vorsitz wechselt in der Regel im Turnus.
-2
-Die Museumsdirektorenkonferenz erlässt eine Geschäftsordnung.
-1
+###### § 3 Strategische Leitung
 
-§ 6*
+<sup>1</sup> Die Museumsdirektorinnen und -direktoren legen die strategische Ausrichtung des Museums fest. Sie tun dies im Rahmen der Leistungsziele des Grossen Rates, der strategischen Vorgaben des Regierungsrates und des Leistungsauftrags des Präsidialdepartements.
 
-Globalbudget, Leistungsvereinbarung
+###### § 4 Operative Leitung
 
-Innerhalb der Produktgruppenbudgets sind die Museen bei der Mittelverwendung im Rahmen der
-Rechtsetzung, Verwaltungsverordnungen und konkreter Weisungen sowie der Leistungsvereinbarung
-frei.
-2
-Das Präsidialdepartement schliesst mit den Museen jährlich eine Leistungsvereinbarung ab.
-3
-Die Leistungsvereinbarungen wahren die wissenschaftliche und künstlerische Freiheit und Führungsautonomie der Museen.
-4
-Die Museen berichten nach Ablauf des Berichtsjahres dem Präsidialdepartement mittels Produktgruppen-Jahresbericht. Unterjährig erfolgt die Berichterstattung an das Departement gemäss Leistungsvereinbarung.
-1
+<sup>1</sup> Die Museumsdirektorinnen und -direktoren sind für die fachliche, organisatorische, personelle und finanzielle Leitung des Museums verantwortlich.
 
-§ 7*
+<sup>2</sup> Sie sind für die Einhaltung des Leistungsauftrags und des Globalkredits verantwortlich.
 
-Aufgaben und Kompetenzen des Erziehungsdepartementes
+<sup>3</sup> Sie erlassen die für den Museumsbetrieb notwendigen Reglemente, insbesondere ein Organisationsreglement, und bringen diese dem Präsidialdepartement zur Kenntnis.
 
-§ 8
+<sup>4</sup> Sie erstellen für die Dauer der Globalkreditperiode eine Finanzplanung. Sie sorgen für ein wirksames internes Controlling und Risikomanagement.
 
-Sponsorenbeiträge
+<sup>5</sup> Sie legen nach Anhörung der zuständigen Museumskommission die ethischen Grundsätze zur Annahme von Drittmitteln fest und bringen diese dem Präsidialdepartement zur Kenntnis.
 
-Beiträge Dritter zu Reklamezwecken (Sponsorenbeiträge) gelten nicht als Schenkungen im Sinne des
-Museumsgesetzes und dieser Verordnung.
-1
+## 1.3 Museumsdirektorenkonferenz
 
-§ 9
+###### § 5 Organisation
 
-Aufhebung von Erlassen
+<sup>1</sup> Die Museumsdirektorenkonferenz konstituiert sich selbst.
 
-Die nachfolgend genannten Erlasse werden aufgehoben:
-– Verordnung betreffend Öffnungszeiten und Eintrittsbedingungen der staatlichen Museen des
-Kantons Basel-Stadt vom 1. September 1992
-– Ordnung der Kunstkommission vom 14. September 1954
-– Ordnung für die Benützung des Kupferstichkabinetts der Öffentlichen Kunstsammlung Basel vom 8.
-September 1952
-– Ordnung für die Benützung des Vortragssaales im Kunstmuseum vom 19. September 1962
-– Ordnung für das Naturhistorische Museum Basel vom 11. August 1956
-1
+<sup>2</sup> Sie wählt aus ihren Reihen die Vorsitzende oder den Vorsitzenden sowie eine Stellvertretung. Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist möglich, direkt anschliessend an eine Amtsperiode jedoch nur für eine weitere Amtsperiode. Der Vorsitz wechselt in der Regel im Turnus.
 
-2
+<sup>3</sup> Sie erlässt eine Geschäftsordnung und bringt diese dem Präsidialdepartement zur Kenntnis.
 
-Museumsverordnung
+<sup>4</sup> Eine Delegation des Präsidialdepartements kann an den Sitzungen der Museumsdirektorenkonferenz mit beratender Stimme teilnehmen.
 
-451.110
+###### § 6 Aufgaben
 
-– Ordnung für das Museum für Völkerkunde und das Schweizerische Museum für Volkskunde vom
-13. November 1950
-– Ordnung für den Besuch des Museums für Natur- und Völkerkunde vom 4. Januar 1935
-– Ordnung für das Stadt- und Münstermuseum im Kleinen Klingental vom 15. März 1940
+<sup>1</sup> Die Museumsdirektorenkonferenz befasst sich mit Fragestellungen, die museumsübergreifend von Bedeutung sind.
 
-Diese Verordnung ist zu publizieren; sie wird mit Ausnahme von § 3 Abs. 2 und 3 am 1. Januar 2001
-wirksam. § 3 Abs. 2 und 3 werden am 1. Juli 2001 wirksam.
+<sup>2</sup> Sie koordiniert die gemeinsamen Museumsaktivitäten und sorgt für Synergien, unter Achtung der Eigenständigkeiten der Museen.
 
-3
+## 1.4 Museumskommissionen
 
-451.110
+###### § 7 Amtsdauer und Wählbarkeit
 
-Museumsverordnung
+<sup>1</sup> Die Mitglieder der Museumskommissionen werden für eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist möglich. Die Mitwirkung in den Kommissionen ist eine ehrenamtliche Tätigkeit, welche nicht entschädigt wird.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>2</sup> Wählbar sind Personen, die das Museum in der Erfüllung seines Auftrags durch ihre Kompetenz, Erfahrung und Vernetzung unterstützen. In jeder Museumskommission soll mindestens eine hauptamtliche Dozentin oder ein hauptamtlicher Dozent der Universität Basel aus einem der Fachbereiche des Museums vertreten sein.
 
-Inkrafttreten
+<sup>3</sup> Das Präsidialdepartement unterbreitet der Universität Basel und dem Regierungsrat Wahlanträge. Die Museumskommission ist vorgängig anzuhören und kann dem Präsidialdepartement Wahlvorschläge unterbreiten.
 
-Element
+###### § 8 Aufgaben und Kompetenzen
 
-Änderung
+<sup>1</sup> Die Museumskommissionen begleiten, beraten und unterstützen die Museumsdirektorinnen und -direktoren in der Erfüllung des kulturellen und wissenschaftlichen Auftrags. Sie sichern dabei insbesondere die Verbindung zur Universität Basel und zu den Kreisen, die das Museum unterstützen.
 
-Fundstelle
+<sup>2</sup> Sie haben beratende Funktion, soweit ihnen gemäss Abs. 3 nicht ausdrücklich Beschlusskompetenz zugewiesen ist.
 
-19.12.2000
+<sup>3</sup> Sie beschliessen über:
 
-01.01.2001
+- a) Ankäufe in die Sammlung des Museums;
+- b) die Bewilligung von Leihgaben aus der Sammlung des Museums;
+- c) die Annahme von Schenkungen und erbrechtlichen Verfügungen unter Vorbehalt der Genehmigung durch den Regierungsrat;
+- d) den Antrag an das Präsidialdepartement betreffend die Anstellung der Museumsdirektorin oder des Museumsdirektors;
+- e) den Erlass ihres Organisationsreglements sowie weiterer Reglemente in ihren Kompetenzbereichen.
 
-Erlass
+<sup>4</sup> Sie können die Aufgaben gemäss lit. a – c an die Museumsdirektorin oder den Museumsdirektor delegieren.
 
-Erstfassung
+###### § 9 Recht auf Information
 
-KB 30.12.2000
+<sup>1</sup> Die Museumskommissionen haben ein Recht auf Information durch die Museumsdirektorin oder den Museumsdirektor über die Belange des Museums, insbesondere über die Ausstellungs- und Finanzplanung, die Jahresrechnung, wesentliche organisatorische Änderungen, das Sammlungskonzept und den Stand der Provenienzforschung.
 
-21.12.2004
+<sup>2</sup> Die Museumsdirektorin oder der Museumsdirektor nimmt an den Sitzungen der Museumskommission mit beratender Stimme teil, sofern nicht ihre oder seine persönlichen Angelegenheiten Gegenstand der Beratungen sind.
 
-10.04.2005
+###### § 10 Vorbereitung des Anstellungsantrags
 
-§6
+<sup>1</sup> Ist die Stelle der Museumsdirektorin oder des Museumsdirektors neu zu besetzen, setzt die Museumskommission des betroffenen Museums zur Vorbereitung ihres Anstellungsantrags eine Findungskommission ein.
 
-totalrevidiert
+<sup>2</sup> Der Findungskommission gehören an:
 
--
+- a) mindestens eine Delegierte oder ein Delegierter des Präsidialdepartements;
+- b) 3 – 5 Delegierte der Museumskommission;
+- c) bei Bedarf externe Fachpersonen, die von der Museumskommission bestimmt werden.
 
-21.12.2004
+<sup>3</sup> Die Findungskommission konstituiert sich selbst.
 
-10.04.2005
+<sup>4</sup> Sie kann sich durch externe Fachpersonen beraten lassen.
 
-§7
+<sup>5</sup> Sie unterbreitet der Museumskommission einen oder mehrere Vorschläge für geeignete Bewerberinnen oder Bewerber. Bei der Auswahl zieht sie mindestens zwei externe Fachpersonen bei, sei es als Mitglieder der Findungskommission gemäss Abs. 2 lit. c, sei es als Beratende gemäss Abs. 4.
 
-aufgehoben
+###### § 11 Amtsgeheimnis
 
--
+<sup>1</sup> Die Mitglieder der Museums- und Findungskommissionen sind zur Wahrung des Amtsgeheimnisses verpflichtet.
 
-09.12.2008
+# 2. Steuerung und Aufsicht
 
-01.01.2009
+###### § 12 Leistungsauftrag [^2]
 
-Erlasstitel
+<sup>1</sup> Der Leistungsauftrag gemäss § 6a Abs. 1 des Museumsgesetzes legt namentlich Folgendes fest:
 
-geändert
+- a) die zu erbringenden Leistungen zur Erfüllung der Wirkungs- und Leistungsziele im Rahmen des vom Grossen Rat beschlossenen Globalkredits;
+- b) die Wirkungs- und Leistungsmessung;
+- c) die Vorgaben für die ordentliche Berichterstattung (Inhalt, Umfang, Form und Zeitpunkt).
 
--
+<sup>2</sup> Er berücksichtigt die strategischen Zielsetzungen des Kantons in den anderen öffentlichen Aufgabenbereichen.
 
-4
+<sup>3</sup> Er wird in der Regel für die Dauer des Globalkredits festgelegt.
 
-451.110
+###### § 13 Berichterstattung
 
-Museumsverordnung
+<sup>1</sup> Die Museumsdirektorinnen und -direktoren stellen dem Präsidialdepartement alle für die Aufsicht notwendigen Informationen zur Verfügung, dies beinhaltet namentlich:
 
-Änderungstabelle - Nach Artikel
-Element
+- a) jährlich die Mehrjahresplanung und die Finanzplanung;
+- b) periodische Zwischenberichte über den Stand der Erfüllung des Leistungsauftrags und die Ausschöpfung des Globalkredits sowie die Risikobeurteilung.
 
-Beschluss
+<sup>2</sup> Die Museumsdirektorinnen und -direktoren informieren das Präsidialdepartement unverzüglich über wichtige Belange, insbesondere wenn die Erfüllung des Leistungsauftrags oder die Einhaltung des Globalkredits innerhalb der Globalkreditperiode gefährdet sind oder Reputationsschäden drohen.
 
-Inkrafttreten
+###### § 14 Aufsicht
 
-Änderung
+<sup>1</sup> Das Präsidialdepartement beaufsichtigt die Museen insbesondere auf Basis der Berichterstattung
 
-Fundstelle
+gemäss § 13.
 
-Erlass
+# 3. Verschiedene Bestimmungen
 
-19.12.2000
+###### § 15 Lagerung ausserhalb des Kantonsgebiets
 
-01.01.2001
+<sup>1</sup> Bei der Lagerung von Sammlungen ausserhalb des Kantonsgebiets sind die dafür einschlägigen Vorgaben des Kulturgüterschutzes einzuhalten.
 
-Erstfassung
+###### § 16 Information über sammlungsbezogene Risiken und Provenienzforschung
 
-KB 30.12.2000
+<sup>1</sup> Die Museen informieren das Präsidialdepartement über sammlungsbezogene Ansprüche Dritter, die gestützt auf rechtliche oder ethische Grundlagen geltend gemacht werden.
 
-Erlasstitel
+<sup>2</sup> Sie informieren das Präsidialdepartement über alle Fälle aus der Provenienzforschung, die einen Reputationsschaden oder finanzielle Folgekosten nach sich ziehen könnten.
 
-09.12.2008
+###### § 17 Vergütung der Leistungen an Schulklassen
 
-01.01.2009
+<sup>1</sup> Die Vergütung der Leistungen an Schulklassen gemäss § 12a Museumsgesetz[^3] erfolgt innerhalb des Globalkredits.
 
-geändert
+<sup>2</sup> Dem Grossen Rat werden im Rahmen der Budgetvorlage die entsprechenden Leistungs- und Kosteninformationen vorgelegt. Die Kostenvorgaben berechnen sich anhand der Ansätze gemäss § 12a Museumsgesetz.
 
--
+I
 
-§6
+*Schlussbestimmung*
 
-21.12.2004
+Diese Verordnung ist zu publizieren; sie tritt mit Ausnahme von § 12 am 1. Februar 2025 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz über die Museen des Kantons Basel-Stadt (Museumsverordnung) vom 19. Dezember 2000 aufgehoben. § 12 tritt am 1. Januar 2026 in Kraft.
 
-10.04.2005
+KB 11.02.2025
 
-totalrevidiert
+# Änderungstabelle - Nach Beschluss
 
--
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.01.2025 | 01.02.2025 | Erlass | Erstfassung | KB 11.02.2025 |
 
-§7
+# Änderungstabelle - Nach Artikel
 
-21.12.2004
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.01.2025 | 01.02.2025 | Erstfassung | KB 11.02.2025 |
 
-10.04.2005
-
-aufgehoben
-
--
-
-5
+[^1]: SG 451.100
+[^2]: § 12 tritt am 1. Januar 2026 in Kraft
+[^3]: SG 451.100
