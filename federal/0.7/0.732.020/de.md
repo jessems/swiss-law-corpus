@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit"
 lang: "de"
-version: "2023-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20230131/de/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20230131-de-xml-2.xml"
+version: "2025-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20250203/de/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20250203-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1997** 2380; BBl **1995** IV 1343
 
 Abgeschlossen in Wien am 17. Juni 1994 <br>Von der Bundesversammlung genehmigt am 20. Juni 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. September 1996 <br>In Kraft getreten für die Schweiz am 11. Dezember 1996
 
-(Stand am 31. Januar 2023)
+(Stand am 3. Februar 2025)
 
 *Präambel*
 
@@ -316,10 +316,11 @@ Geschehen zu Wien am 17. Juni 1994.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 31. Januar 2023
+Geltungsbereich am 3. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Ägypten | 25. September | 2023 | 24. Dezember | 2023 |
 | Albanien | 29. Juni | 2011 B | 27. September | 2011 |
 | Angola | 21. September | 2020 B | 20. Dezember | 2020 |
 | Argentinien | 17. April | 1997 | 16. Juli | 1997 |
@@ -339,6 +340,7 @@ Geltungsbereich am 31. Januar 2023
 | Dänemark*<sup>a</sup> | 13. November | 1998 | 11. Februar | 1999 |
 | Grönland | 26. September | 2016 | 26. September | 2016 |
 | Deutschland | 20. Januar | 1997 | 20. April | 1997 |
+| El Salvador | 22. März | 2024 B | 20. Juni | 2024 |
 | Estland | 3. Februar | 2006 B | 4. Mai | 2006 |
 | [tab]Europäische Atomgemeinschaft (EURATOM)* | 31. Januar | 2000 B | 30. April | 2000 |
 | Finnland | 22. Januar | 1996 | 24. Oktober | 1996 |
@@ -347,6 +349,7 @@ Geltungsbereich am 31. Januar 2023
 | Griechenland | 20. Juni | 1997 | 18. September | 1997 |
 | Indien | 31. März | 2005 | 29. Juni | 2005 |
 | Indonesien | 12. April | 2002 | 11. Juli | 2002 |
+| Irak | 21. November | 2023 B | 19. Februar | 2024 |
 | Irland | 11. Juli | 1996 | 24. Oktober | 1996 |
 | Island | 4. Juni | 2008 | 2. September | 2008 |
 | Italien | 15. April | 1998 | 14. Juli | 1998 |
@@ -363,6 +366,7 @@ Geltungsbereich am 31. Januar 2023
 | Kuwait | 11. Mai | 2006 B | 9. August | 2006 |
 | Lettland | 25. Oktober | 1996 B | 23. Januar | 1997 |
 | Libanon | 5. Juni | 1996 | 24. Oktober | 1996 |
+| Liberia | 18. September | 2024 B | 17. Dezember | 2024 |
 | Libyen | 13. August | 2009 B | 11. November | 2009 |
 | Litauen | 12. Juni | 1996 | 24. Oktober | 1996 |
 | Luxemburg | 7. April | 1997 | 6. Juli | 1997 |
@@ -373,8 +377,8 @@ Geltungsbereich am 31. Januar 2023
 | Mexiko | 26. Juli | 1996 | 24. Oktober | 1996 |
 | Moldau | 7. Mai | 1998 B | 5. August | 1998 |
 | Montenegro | 23. April | 2015 B | 22. Juli | 2015 |
-| Myanmar 6. Dezember2016 B 6. März2017 Niederlande* | 15. Oktober | 1996 | 13. Januar | 1997 |
 | Myanmar | 6. Dezember | 2016 B | 6. März | 2017 |
+| Niederlande* | 15. Oktober | 1996 | 13. Januar | 1997 |
 | Niger | 5. Dezember | 2016 B | 5. März | 2017 |
 | Nigeria | 4. April | 2007 | 3. Juli | 2007 |
 | Nordmazedonien | 15. März | 2006 B | 13. Juni | 2006 |
@@ -393,6 +397,7 @@ Geltungsbereich am 31. Januar 2023
 | Schweiz | 12. September | 1996 | 11. Dezember | 1996 |
 | Senegal | 24. Dezember | 2008 B | 24. März | 2009 |
 | Serbien | 18. Dezember | 2017 B | 18. März | 2018 |
+| Simbabwe | 25. September | 2023 B | 24. Dezember | 2023 |
 | Singapur | 15. Dezember | 1997 B | 15. März | 1998 |
 | Slowakei | 7. März | 1995 | 24. Oktober | 1996 |
 | Slowenien | 20. November | 1996 | 18. Februar | 1997 |
@@ -417,7 +422,7 @@ Geltungsbereich am 31. Januar 2023
 | Zypern | 17. März | 1999 B | 15. Juni | 1999 |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer. |  |  |  |  |
 | * Vorbehalte und Erklärungen |  |  |  |  |
-| ** Einwendung.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht publiziert. Die französischen und englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| ** Einwendung.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht publiziert. Die französischen und englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org > Resources > treaties > treaties-under-IAEA-auspices eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1997 2379
 [^2]: SR 0.732.031

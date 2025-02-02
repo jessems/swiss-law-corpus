@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2023-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20230131/it/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20230131-it-xml-2.xml"
+version: "2025-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20250203/it/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20250203-it-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 31 gennaio 2023)
+(Stato 3 febbraio 2025)
 
 *Preambolo*
 
@@ -326,7 +326,7 @@ Fatto a Vienna, il 17 giugno 1994.
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 gennaio 2023
+Campo d’applicazione il 3 febbraio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -359,6 +359,8 @@ Campo d’applicazione il 31 gennaio 2023
 | Cuba | 3 luglio | 2017 | 1° ottobre | 2017 |
 | Danimarca<sup>a</sup> | 13 novembre | 1998 | 11 febbraio | 1999 |
 | Groenlandia | 26 settembre | 2016 | 26 settembre | 2016 |
+| Egitto | 25 settembre | 2023 | 24 dicembre | 2023 |
+| El Salvador | 22 marzo | 2024 A | 20 giugno | 2024 |
 | Emirati Arabi Uniti | 31 luglio | 2009 A | 29 ottobre | 2009 |
 | Estonia | 3 febbraio | 2006 A | 4 maggio | 2006 |
 | Finlandia | 22 gennaio | 1996 | 24 ottobre | 1996 |
@@ -370,6 +372,7 @@ Campo d’applicazione il 31 gennaio 2023
 | Grecia | 20 giugno | 1997 | 18 settembre | 1997 |
 | India | 31 marzo | 2005 | 29 giugno | 2005 |
 | Indonesia | 12 aprile | 2002 | 11 luglio | 2002 |
+| Iraq | 21 novembre | 2023 A | 19 febbraio | 2024 |
 | Irlanda | 11 luglio | 1996 | 24 ottobre | 1996 |
 | Islanda | 4 giugno | 2008 | 2 settembre | 2008 |
 | Italia | 15 aprile | 1998 | 14 luglio | 1998 |
@@ -377,6 +380,7 @@ Campo d’applicazione il 31 gennaio 2023
 | Kuwait | 11 maggio | 2006 A | 9 agosto | 2006 |
 | Lettonia | 25 ottobre | 1996 A | 23 gennaio | 1997 |
 | Libano | 5 giugno | 1996 | 24 ottobre | 1996 |
+| Liberia | 18 settembre | 2024 A | 17 dicembre | 2024 |
 | Libia | 13 agosto | 2009 A | 11 novembre | 2009 |
 | Lituania | 12 giugno | 1996 | 24 ottobre | 1996 |
 | Lussemburgo | 7 aprile | 1997 | 6 luglio | 1997 |
@@ -425,7 +429,8 @@ Campo d’applicazione il 31 gennaio 2023
 | Ungheria | 18 marzo | 1996 | 24 ottobre | 1996 |
 | Uruguay | 3 settembre | 2003 | 2 dicembre | 2003 |
 | Vietnam | 16 aprile | 2010 A | 15 luglio | 2010 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, fran-cese ed inglese, può essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faroe. |  |  |  |  |
+| Zimbabwe | 25 settembre | 2023 A | 24 dicembre | 2023 |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org > Resources > Treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faroe. |  |  |  |  |
 
 [^1]: RU 1997 2379
 [^2]: RS 0.732.031
