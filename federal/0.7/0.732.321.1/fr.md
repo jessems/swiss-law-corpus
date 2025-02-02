@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convention du 26 septembre 1986 sur la notification rapide d'un accident nucléaire"
 lang: "fr"
-version: "2021-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20211217/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20211217-fr-xml-6.xml"
+version: "2025-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20250203/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20250203-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 31 mai 1988
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 1988
 
-(État le 17 décembre 2021)
+(État le 3 février 2025)
 
 Les États Parties à la présente Convention,
 
@@ -185,9 +185,9 @@ Adoptée par la Conférence générale de l’Agence internationale de l’éner
 
 (Suivent les signatures)
 
-Champ d’application le 17 décembre 2021
+Champ d’application le 3 février 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) <br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 10 août | 1987 | 10 septembre | 1987 |
 | Albanie | 30 septembre | 2003 A | 30 octobre | 2003 |
@@ -217,7 +217,7 @@ Champ d’application le 17 décembre 2021
 | Chine* | 10 septembre | 1987 | 11 octobre | 1987 |
 | Chypre | 4 janvier | 1989 A | 4 février | 1989 |
 | Colombie | 28 mars | 2003 A | 28 avril | 2003 |
-| Communauté européenne de l’énergie atomique (CEEA/EURATOM)* | 14 novembre | 2006 A | 14 décembre | 2006 |
+| Communauté européenne<br> de l’énergie atomique <br> (CEEA/EURATOM)* | 14 novembre | 2006 A | 14 décembre | 2006 |
 | Congo (Brazzaville) | 3 septembre | 2021 A | 3 octobre | 2021 |
 | Corée (Sud) | 8 juin | 1990 A | 9 juillet | 1990 |
 | Costa Rica | 16 septembre | 1991 | 17 octobre | 1991 |
@@ -257,6 +257,7 @@ Champ d’application le 17 décembre 2021
 | Lesotho | 17 septembre | 2013 A | 17 octobre | 2013 |
 | Lettonie | 28 décembre | 1992 A | 28 janvier | 1993 |
 | Liban | 17 avril | 1997 | 18 mai | 1997 |
+| Libéria | 18 septembre | 2024 A | 18 octobre | 2024 |
 | Libye | 13 août | 2009 A | 12 septembre | 2009 |
 | Liechtenstein | 19 avril | 1994 | 20 mai | 1994 |
 | Lituanie | 16 novembre | 1994 A | 17 décembre | 1994 |
@@ -264,6 +265,7 @@ Champ d’application le 17 décembre 2021
 | Macédoine du Nord | 20 septembre | 1996 S | 17 septembre | 1991 |
 | Madagascar | 3 mars | 2017 A | 2 avril | 2017 |
 | Malaisie* | 1<sup>er</sup> septembre | 1987 Si | 2 octobre | 1987 |
+| Malawi | 11 février | 2022 A | 13 mars | 2022 |
 | Mali | 1<sup>er</sup> octobre | 2007 | 30 octobre | 2007 |
 | Maroc | 7 octobre | 1993 | 7 novembre | 1993 |
 | Maurice* | 17 août | 1992 A | 17 septembre | 1992 |
@@ -282,16 +284,16 @@ Champ d’application le 17 décembre 2021
 | Norvège | 26 septembre | 1986 Si | 27 octobre | 1986 |
 | Nouvelle-Zélande | 11 mars | 1987 A | 11 avril | 1987 |
 | Oman* | 9 juillet | 2009 A | 8 août | 2009 |
-| [tab]Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO)* | 19 octobre | 1990 A | 19 novembre | 1990 |
-| [tab]Organisation météorologique mondiale (OMM)* | 17 avril | 1990 A | 18 mai | 1990 |
-| [tab]Organisation mondiale de la santé (OMS)* | 10 août | 1988 A | 10 septembre | 1988 |
+| [tab]Organisation des Nations Unies <br> pour l’alimentation et <br> l’agriculture (FAO)* | 19 octobre | 1990 A | 19 novembre | 1990 |
+| [tab]Organisation météorologique <br> mondiale (OMM)* | 17 avril | 1990 A | 18 mai | 1990 |
+| [tab]Organisation mondiale de la santé <br> (OMS)* | 10 août | 1988 A | 10 septembre | 1988 |
 | Pakistan* | 11 septembre | 1989 A | 12 octobre | 1989 |
 | Panama | 1<sup>er</sup> avril | 1999 | 2 mai | 1999 |
 | Paraguay | 6 février | 2013 | 8 mars | 2013 |
 | Pays‑Bas | 23 septembre | 1991 | 24 octobre | 1991 |
 | Aruba | 23 septembre | 1991 | 24 octobre | 1991 |
 | Curaçao | 10 octobre | 2010 | 10 octobre | 2010 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Sint Maarten | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pérou* | 17 juillet | 1995 A | 17 août | 1995 |
 | Philippines | 5 mai | 1997 A | 5 juin | 1997 |
@@ -318,13 +320,14 @@ Champ d’application le 17 décembre 2021
 | Tanzanie | 27 janvier | 2005 A | 26 février | 2005 |
 | Thaïlande* | 21 mars | 1989 | 21 avril | 1989 |
 | Tunisie | 24 février | 1989 | 27 mars | 1989 |
+| Turkménistan | 14 novembre | 2023 A | 14 décembre | 2023 |
 | Turquie* | 3 janvier | 1991 | 3 février | 1991 |
 | Ukraine* | 26 janvier | 1987 | 26 février | 1987 |
 | Uruguay | 21 décembre | 1989 A | 21 janvier | 1990 |
 | Venezuela* | 22 septembre | 2014 A | 22 octobre | 2014 |
 | Vietnam* | 29 septembre | 1987 A | 30 octobre | 1987 |
 | Zimbabwe | 20 septembre | 2021 | 20 octobre | 2021 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1988 1359
 [^2]: RS 0.732.011

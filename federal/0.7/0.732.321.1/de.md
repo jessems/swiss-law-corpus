@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2021-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20211217/de/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20211217-de-xml-6.xml"
+version: "2025-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20250203/de/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20250203-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1988** 1360; BBl **1987** III 105
 
 Abgeschlossen in Wien am 26. September 1986 <br>Von der Bundesversammlung genehmigt am 3. März 1988[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988 <br>In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 17. Dezember 2021)
+(Stand am 3. Februar 2025)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -177,7 +177,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie‑Organisati
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. Dezember 2021
+Geltungsbereich am 3. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -244,11 +244,13 @@ Geltungsbereich am 17. Dezember 2021
 | Lesotho | 17. September | 2013 B | 17. Oktober | 2013 |
 | Lettland | 28. Dezember | 1992 B | 28. Januar | 1993 |
 | Libanon | 17. April | 1997 | 18. Mai | 1997 |
+| Liberia | 18. September | 2024 B | 18. Oktober | 2024 |
 | Libyen | 13. August | 2009 B | 12. September | 2009 |
 | Liechtenstein | 19. April | 1994 | 20. Mai | 1994 |
 | Litauen | 16. November | 1994 B | 17. Dezember | 1994 |
 | Luxemburg | 26. September | 2000 | 27. Oktober | 2000 |
 | Madagaskar | 3. März | 2017 B | 2. April | 2017 |
+| Malawi | 11. Februar | 2022 B | 13. März | 2022 |
 | Malaysia* | 1. September | 1987 U | 2. Oktober | 1987 |
 | Mali | 1. Oktober | 2007 | 30. Oktober | 2007 |
 | Marokko | 7. Oktober | 1993 | 7. November | 1993 |
@@ -305,6 +307,7 @@ Geltungsbereich am 17. Dezember 2021
 | Tschechische Republik | 24. März | 1993 N | 1. Januar | 1993 |
 | Tunesien | 24. Februar | 1989 | 27. März | 1989 |
 | Türkei* | 3. Januar | 1991 | 3. Februar | 1991 |
+| Turkmenistan | 14. November | 2023 B | 14. Dezember | 2023 |
 | Ukraine* | 26. Januar | 1987 | 26. Februar | 1987 |
 | Ungarn | 10. März | 1987 | 10. April | 1987 |
 | Uruguay | 21. Dezember | 1989 B | 21. Januar | 1990 |
@@ -316,7 +319,7 @@ Geltungsbereich am 17. Dezember 2021
 | [tab]Weltgesundheitsorganisation (WHO)* | 10. August | 1988 B | 10. September | 1988 |
 | [tab]Weltorganisation für <br>Meteorologie (WMO)* | 17. April | 1990 B | 18. Mai | 1990 |
 | Zypern | 4. Januar | 1989 B | 4. Februar | 1989 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA) www.iaea.org/> Ressources > Traités > Les traités liés aux activités de l’AIEA eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA) www.iaea.org > Ressources > Traités > Les traités liés aux activités de l’AIEA eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
 [^1]: AS 1988 1359
 [^2]: SR 0.732.011
