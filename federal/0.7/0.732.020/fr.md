@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2023-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20230131/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20230131-fr-xml-2.xml"
+version: "2025-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20250203/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20250203-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 12 septembre 1996
 
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(État le 31 janvier 2023)
+(État le 3 février 2025)
 
 *Préambule*
 
@@ -324,9 +324,9 @@ Fait à Vienne, le 17 juin 1994.
 
 (Suivent les signatures)
 
-Champ d’application le 31 janvier 2023
+Champ d’application le 3 février 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 24 décembre | 1996 | 24 mars | 1997 |
 | Albanie | 29 juin | 2011 A | 27 septembre | 2011 |
@@ -351,13 +351,15 @@ Champ d’application le 31 janvier 2023
 | Chili | 20 décembre | 1996 | 20 mars | 1997 |
 | Chine | 9 avril | 1996 | 24 octobre | 1996 |
 | Chypre | 17 mars | 1999 A | 15 juin | 1999 |
-| [tab]Communauté européenne de l’énergie atomique (CEEA/EURATOM)* | 31 janvier | 2000 A | 30 avril | 2000 |
+| Communauté européenne<br> de l’énergie atomique <br> (CEEA/EURATOM)* | 31 janvier | 2000 A | 30 avril | 2000 |
 | Congo (Kinshasa) | 15 mars | 2021 A | 13 juin | 2021 |
 | Corée (Sud) | 19 septembre | 1995 | 24 octobre | 1996 |
 | Croatie | 18 avril | 1996 | 24 octobre | 1996 |
 | Cuba | 3 juillet | 2017 | 1<sup>er</sup> octobre | 2017 |
 | Danemark* <sup>a</sup> | 13 novembre | 1998 | 11 février | 1999 |
 | Groenland | 26 septembre | 2016 | 26 septembre | 2016 |
+| Égypte | 25 septembre | 2023 | 24 décembre | 2023 |
+| El Salvador | 22 mars | 2024 A | 20 juin | 2024 |
 | Émirats arabes unis | 31 juillet | 2009 A | 29 octobre | 2009 |
 | Espagne | 4 juillet | 1995 | 24 octobre | 1996 |
 | Estonie | 3 février | 2006 A | 4 mai | 2006 |
@@ -369,6 +371,7 @@ Champ d’application le 31 janvier 2023
 | Hongrie | 18 mars | 1996 | 24 octobre | 1996 |
 | Inde | 31 mars | 2005 | 29 juin | 2005 |
 | Indonésie | 12 avril | 2002 | 11 juillet | 2002 |
+| Iraq | 21 novembre | 2023 A | 19 février | 2024 |
 | Irlande | 11 juillet | 1996 | 24 octobre | 1996 |
 | Islande | 4 juin | 2008 | 2 septembre | 2008 |
 | Italie | 15 avril | 1998 | 14 juillet | 1998 |
@@ -378,6 +381,7 @@ Champ d’application le 31 janvier 2023
 | Koweït | 11 mai | 2006 A | 9 août | 2006 |
 | Lettonie | 25 octobre | 1996 A | 23 janvier | 1997 |
 | Liban | 5 juin | 1996 | 24 octobre | 1996 |
+| Libéria | 18 septembre | 2024 A | 17 décembre | 2024 |
 | Libye | 13 août | 2009 A | 11 novembre | 2009 |
 | Lituanie | 12 juin | 1996 | 24 octobre | 1996 |
 | Luxembourg | 7 avril | 1997 | 6 juillet | 1997 |
@@ -404,9 +408,9 @@ Champ d’application le 31 janvier 2023
 | République tchèque | 18 septembre | 1995 | 24 octobre | 1996 |
 | Roumanie | 1<sup>er</sup> juin | 1995 | 24 octobre | 1996 |
 | Royaume-Uni* | 17 janvier | 1996 | 24 octobre | 1996 |
-| [tab] Guernesey | 17 janvier | 1996 | 24 octobre | 1996 |
-| [tab] Île de Man | 17 janvier | 1996 | 24 octobre | 1996 |
-| [tab] Jersey | 17 janvier | 1996 | 24 octobre | 1996 |
+| Guernesey | 17 janvier | 1996 | 24 octobre | 1996 |
+| Île de Man | 17 janvier | 1996 | 24 octobre | 1996 |
+| Jersey | 17 janvier | 1996 | 24 octobre | 1996 |
 | Russie | 12 juillet | 1996 | 24 octobre | 1996 |
 | Sénégal | 24 décembre | 2008 A | 24 mars | 2009 |
 | Serbie | 18 décembre | 2017 A | 18 mars | 2018 |
@@ -423,7 +427,8 @@ Champ d’application le 31 janvier 2023
 | Ukraine* | 8 avril | 1998 | 7 juillet | 1998 |
 | Uruguay | 3 septembre | 2003 | 2 décembre | 2003 |
 | Vietnam | 16 avril | 2010 A | 15 juillet | 2010 |
-| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site de l’Agence internationale de l’énergie atomique (AIEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Iles Féroé. |  |  |  |  |
+| Zimbabwe | 25 septembre | 2023 A | 24 décembre | 2023 |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 1997 2380; FF 1995 IV 1308 RO 1997 2379
 [^2]: RS 0.732.031
