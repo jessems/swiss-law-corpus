@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convenzione del 26 settembre 1986 sulla tempestiva notifica di un incidente nucleare"
 lang: "it"
-version: "2021-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20211217/it/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20211217-it-xml-6.xml"
+version: "2025-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20250203/it/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20250203-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla tempestiva notifica di un incidente nucleare
 
 Conclusa a Vienna il 26 settembre 1986<br>Approvata dall’Assemblea federale il 3 marzo 1988[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988<br>Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 17 dicembre 2021)
+(Stato 3 febbraio 2025)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -183,7 +183,7 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 17 dicembre 2021
+Campo d’applicazione il 3 febbraio 2025
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -254,12 +254,14 @@ Campo d’applicazione il 17 dicembre 2021
 | Lesotho | 17 settembre | 2013 A | 17 ottobre | 2013 |
 | Lettonia | 28 dicembre | 1992 A | 28 gennaio | 1993 |
 | Libano | 17 aprile | 1997 | 18 maggio | 1997 |
+| Liberia | 18 settembre | 2024 A | 18 ottobre | 2024 |
 | Libia | 13 agosto | 2009 A | 12 settembre | 2009 |
 | Liechtenstein | 19 aprile | 1994 | 20 maggio | 1994 |
 | Lituania | 16 novembre | 1994 A | 17 dicembre | 1994 |
 | Lussemburgo | 26 settembre | 2000 | 27 ottobre | 2000 |
 | Macedonia del Nord | 20 settembre | 1996 S | 17 settembre | 1991 |
 | Madagascar | 3 marzo | 2017 A | 2 aprile | 2017 |
+| Malawi | 11 febbraio | 2022 A | 13 marzo | 2022 |
 | Malaysia<sup>*</sup> | 1° settembre | 1987 F | 2 ottobre | 1987 |
 | Mali | 1° ottobre | 2007 | 30 ottobre | 2007 |
 | Marocco | 7 ottobre | 1993 | 7 novembre | 1993 |
@@ -316,13 +318,14 @@ Campo d’applicazione il 17 dicembre 2021
 | Thailandia<sup>*</sup> | 21 marzo | 1989 | 21 aprile | 1989 |
 | Tunisia | 24 febbraio | 1989 | 27 marzo | 1989 |
 | Turchia<sup>*</sup> | 3 gennaio | 1991 | 3 febbraio | 1991 |
+| Turkmenistan | 14 novembre | 2023 A | 14 dicembre | 2023 |
 | Ucraina<sup>*</sup> | 26 gennaio | 1987 | 26 febbraio | 1987 |
 | Ungheria | 10 marzo | 1987 | 10 aprile | 1987 |
 | Uruguay | 21 dicembre | 1989 A | 21 gennaio | 1990 |
 | Venezuela<sup>*</sup> | 22 settembre | 2014 A | 22 ottobre | 2014 |
 | Vietnam<sup>*</sup> | 29 settembre | 1987 A | 30 ottobre | 1987 |
 | Zimbabwe | 20 settembre | 2021 | 20 ottobre | 2021 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Resources > Treaties, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org > Resources > Treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1988 1359
 [^2]: RS 0.732.011
