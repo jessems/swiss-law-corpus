@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2024-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20241013/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20241013-fr-xml-2.xml"
+version: "2025-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20250204/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20250204-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (État le 13 octobre 2024)
+du 15 août 2018 (État le 4 février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1009,7 +1009,7 @@ Annexe 5
 
 # Actes d’exécution et actes délégués de la Commission européenne portant suspension temporaire de l’exemption de visa pour les séjours de courte durée fondés sur le règlement (UE) 2018/1806
 
-Règlement délégué (UE) 2024/2059 de la Commission du 31 mai 2024 modifiant le règlement (UE) 2018/1806 en ce qui concerne la prolongation de la suspension temporaire de l’exemption de l’obligation de visa à l’égard des ressortissants du Vanuatu, JO L, 2024/2059,*2.08.2024*
+Actuellement, cette liste ne contient aucune entrée.
 
 [^1]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 549).
@@ -1055,8 +1055,8 @@ Règlement délégué (UE) 2024/2059 de la Commission du 31 mai 2024 modifiant l
 [^42]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 549).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^44]: RS 0.748.0
-[^45]: Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 303 du 28.11.2018, p. 39; modifié en dernier lieu par le règlement (UE) 2024/2495, JO L, 2024/2495, 23.9.2024.
-[^46]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2024, en vigueur depuis le 13 oct. 2024 (RO 2024 555).
+[^45]: Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 303 du 28.11.2018, p. 39; modifié en dernier lieu par le règlement (UE) 2025/11, JO L, 2025/11, 14.1.2025.
+[^46]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 4 fév. 2025 (RO 2025 45).
 [^47]: Cf. note de bas de page relative à l’art. 3, al. 1.
 [^48]: Décision du Conseil du 30 novembre 1994 relative à une action commune adoptée par le Conseil sur la base de l’article K.3 paragraphe 2 point b) du traité sur l’Union européenne en ce qui concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant dans un État membre (94/795/JAI), version du JO L 327 du 19.12.1994, p. 1.
 [^49]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6415).

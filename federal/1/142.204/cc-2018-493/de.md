@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2024-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20241013/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20241013-de-xml-2.xml"
+version: "2025-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20250204/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20250204-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Einreise und die Visumerteilung
 
 (VEV)
 
-vom 15. August 2018 (Stand am 13. Oktober 2024)
+vom 15. August 2018 (Stand am 4. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1009,7 +1009,7 @@ Anhang 5
 
 # Durchführungsrechtsakte und delegierte Rechtsakte der Europäischen Kommission zur vorübergehenden Aussetzung der Befreiung von der Visumpflicht für den kurzfristigen Aufenthalt, die gestützt auf die Verordnung (EU) 2018/1806 erlassen wurden
 
-Delegierte Verordnung (EU) 2024/2059 der Kommission vom 31. Mai 2024 zur Änderung der Verordnung (EU) 2018/1806 im Hinblick auf die Verlängerung der vorübergehenden Aussetzung der Befreiung von der Visumpflicht für Staatsangehörige Vanuatus, Fassung gemäss ABl, L 2024/2059, *2.8.2024*
+Diese Liste enthält zurzeit keine Einträge.
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -1056,8 +1056,8 @@ Delegierte Verordnung (EU) 2024/2059 der Kommission vom 31. Mai 2024 zur Änderu
 [^43]: Fassung gemäss Ziff. I der V vom 15. Sept. 2023, in Kraft seit 15. Okt. 2023 (AS 2023 549).
 [^44]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Mai 2022 (AS 2021 733).
 [^45]: SR 0.748.0
-[^46]: Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom 14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. L 303 vom 28.11.2018, S. 39; zuletzt geändert durch Verordnung (EU) 2024/2495, ABl. L, 2024/2495, 23.9.2024.
-[^47]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 13. Okt. 2024 (AS 2024 555).
+[^46]: Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom 14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. L 303 vom 28.11.2018, S. 39; zuletzt geändert durch Verordnung (EU) 2025/11, ABl. L, 2025/11, 14.1.2025.
+[^47]: Fassung gemäss Ziff. I der V vom 15. Jan. 2025, in Kraft seit 4. Febr. 2025 (AS 2025 45).
 [^48]: Siehe Fussnote zu Art. 3 Abs. 1.
 [^49]: Beschluss 94/795/JI des Rates vom 30. November 1994 über die vom Rat aufgrund von Artikel K.3 Absatz 2 Buchstabe b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in einem Mitgliedstaat, Fassung gemäss ABl. L 327 vom 19.12.1994, S. 1.
 [^50]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
