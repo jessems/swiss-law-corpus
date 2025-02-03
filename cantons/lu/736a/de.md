@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2025-01-24"
-source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4408/show_as_json"
+version: "2025-02-04"
+source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 24.01.2025)
+vom 04.07.2017 (Stand 04.02.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -69,6 +69,7 @@ beschliesst:
 | Altishofen \* | 23. Januar 2024 | 12. November 2024 |
 | Rickenbach \* | 26. Juni 2024 | 10. Dezember 2024 |
 | Werthenstein \* | 30. Oktober 2023 | 24. Januar 2025 |
+| Meggen \* | 9. Juni 2024 | 4. Februar 2025 |
 
 K 2017 1947 | G 2017-084
 
@@ -118,6 +119,7 @@ K 2017 1947 | G 2017-084
 | Ziff. 1 Abs. 1, Tabelle, "Altishofen" | 12.11.2024 | 12.11.2024 | eingefügt | G 2024-073 |
 | Ziff. 1 Abs. 1, Tabelle, "Rickenbach" | 10.12.2024 | 10.12.2024 | eingefügt | G 2024-103 |
 | Ziff. 1 Abs. 1, Tabelle, "Werthenstein" | 24.01.2025 | 24.01.2025 | eingefügt | G 2025-017 |
+| Ziff. 1 Abs. 1, Tabelle, "Meggen" | 04.02.2025 | 04.02.2025 | eingefügt | G 2025-018 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -165,6 +167,7 @@ K 2017 1947 | G 2017-084
 | 12.11.2024 | 12.11.2024 | Ziff. 1 Abs. 1, Tabelle, "Altishofen" | eingefügt | G 2024-073 |
 | 10.12.2024 | 10.12.2024 | Ziff. 1 Abs. 1, Tabelle, "Rickenbach" | eingefügt | G 2024-103 |
 | 24.01.2025 | 24.01.2025 | Ziff. 1 Abs. 1, Tabelle, "Werthenstein" | eingefügt | G 2025-017 |
+| 04.02.2025 | 04.02.2025 | Ziff. 1 Abs. 1, Tabelle, "Meggen" | eingefügt | G 2025-018 |
 
 [^1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
 [^2]: SRL Nr. 736
