@@ -4,8 +4,8 @@ sr: "0.822.722.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/544_563_561"
 title: "Convention n<sup>o</sup> 120 du 8 juillet 1964 concernant l'hygiène dans le commerce et les bureaux (avec recommandation)"
 lang: "fr"
-version: "2010-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/544_563_561/20100818/fr/xml/fedlex-data-admin-ch-eli-cc-1966-544_563_561-20100818-fr-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/544_563_561/20250205/fr/xml/fedlex-data-admin-ch-eli-cc-1966-544_563_561-20250205-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RO **1966** 563; FF **1965** I 686
 
 Texte original
 
-Convention n<sup>o</sup> 120<br>concernant l’hygiène dans le commerce et les bureaux
+Convention n° 120<br>concernant l’hygiène dans le commerce et les bureaux
 
 Adoptée à Genève le 8 juillet 1964
 
@@ -25,15 +25,15 @@ Instrument de ratification déposé par la Suisse le 18 février 1966
 
 Entrée en vigueur pour la Suisse le 18 février 1967
 
-(Etat le 18 août 2010)
+(État le 5 février 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 17 juin 1964, en sa quarante‑huitième session;
+Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 17 juin 1964, en sa quarante‑huitième session,
 
-Après avoir décidé d’adopter diverses propositions relatives à l’hygiène dans le commerce et les bureaux, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à l’hygiène dans le commerce et les bureaux, question qui constitue le quatrième point à l’ordre du jour de la session,
 
-Après avoir décidé que certaines de ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé que certaines de ces propositions prendraient la forme d’une convention internationale,
 
 adopte, ce huitième jour de juillet mil neuf cent soixante‑quatre, la convention ci‑après, qui sera dénommée Convention sur l’hygiène (commerce et bureaux), 1964.
 
@@ -43,9 +43,9 @@ adopte, ce huitième jour de juillet mil neuf cent soixante‑quatre, la convent
 
 La présente convention s’applique:
 
-- a. Aux établissements commerciaux;
-- b. Aux établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à un travail de bureau;
-- c. Dans la mesure où ils ne sont pas soumis à la législation nationale ou à d’autres dispositions régissant l’hygiène dans l’industrie, les mines, les transports ou l’agriculture, à tous services d’autres établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à des activités commerciales ou à des travaux de bureau.
+- a. aux établissements commerciaux;
+- b. aux établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à un travail de bureau;
+- c. dans la mesure où ils ne sont pas soumis à la législation nationale ou à d’autres dispositions régissant l’hygiène dans l’industrie, les mines, les transports ou l’agriculture, à tous services d’autres établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à des activités commerciales ou à des travaux de bureau.
 
 ###### Art. 2
 
@@ -59,8 +59,8 @@ Dans tous les cas où il n’apparaît pas certain que la présente convention s
 
 Tout Membre qui ratifie la présente convention s’engage:
 
-- a. A adopter et à maintenir en vigueur une législation qui assure l’application des principes généraux contenus dans la partie II;
-- b. A assurer que, dans la mesure où les conditions nationales le permettent et le rendent désirable, il soit donné effet aux dispositions de la recommandation sur l’hygiène (commerce et bureaux), 1964 ou à des dispositions équivalentes.
+- a. à adopter et à maintenir en vigueur une législation qui assure l’application des principes généraux contenus dans la partie II;
+- b. à assurer que, dans la mesure où les conditions nationales le permettent et le rendent désirable, il soit donné effet aux dispositions de la recommandation sur l’hygiène (commerce et bureaux), 1964 ou à des dispositions équivalentes.
 
 ###### Art. 5
 
@@ -126,9 +126,9 @@ Les bruits et les vibrations susceptibles de produire sur les travailleurs des e
 
 Tout établissement, institution, administration ou service auquel s’applique la présente convention doit, suivant son importance et suivant les risques supputés:
 
-- a. Soit posséder sa propre infirmerie ou son propre poste de premiers secours;
-- b. Soit posséder une infirmerie ou un poste de premiers secours en commun avec d’autres établissements, institutions, administrations ou services;
-- c. Soit posséder une ou plusieurs armoires, boîtes ou trousses de premiers secours.
+- a. soit posséder sa propre infirmerie ou son propre poste de premiers secours;
+- b. soit posséder une infirmerie ou un poste de premiers secours en commun avec d’autres établissements, institutions, administrations ou services;
+- c. soit posséder une ou plusieurs armoires, boîtes ou trousses de premiers secours.
 
 # III. Dispositions finales
 
@@ -170,8 +170,8 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 
 Au cas où la Conférence adopterait une nouvelle convention portant revision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne dispose autrement:
 
-- a. La ratification par un Membre de la nouvelle convention portant revision entraînerait de plein droit, nonobstant l’art. 22 ci‑dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant revision soit entrée en vigueur;
-- b. A partir de la date de l’entrée en vigueur de la nouvelle convention portant revision, la présente convention cesserait d’être ouverte à la ratification des Membres.
+- a. la ratification par un Membre de la nouvelle convention portant revision entraînerait de plein droit, nonobstant l’art. 22 ci‑dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant revision soit entrée en vigueur;
+- b. à partir de la date de l’entrée en vigueur de la nouvelle convention portant revision, la présente convention cesserait d’être ouverte à la ratification des Membres.
 
 <sup>2.</sup> La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant revision.
 
@@ -179,7 +179,7 @@ Au cas où la Conférence adopterait une nouvelle convention portant revision to
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-# Recommandation (n<sup>o</sup> 120) concernant l’hygiène dans le commerce et<br>les bureaux
+# Recommandation (n° 120) concernant l’hygiène dans le commerce et<br>les bureaux
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -195,18 +195,18 @@ I. Champ d’application
 
 1. La présente recommandation s’applique à tous les établissements, institutions ou administrations ci‑dessous, qu’ils soient publics ou privés:
 
-- a. Les établissements commerciaux;
-- b. Les établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à un travail de bureau, y compris les bureaux des professions libérales;
-- c. Dans la mesure où ils ne sont pas visés par le par. 2 ni soumis à la législation nationale ou à d’autres dispositions régissant l’hygiène dans l’industrie, les mines, les transports ou l’agriculture: les services d’autres établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à des activités commerciales ou à des travaux de bureau.
+- a. les établissements commerciaux;
+- b. les établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à un travail de bureau, y compris les bureaux des professions libérales;
+- c. dans la mesure où ils ne sont pas visés par le par. 2 ni soumis à la législation nationale ou à d’autres dispositions régissant l’hygiène dans l’industrie, les mines, les transports ou l’agriculture: les services d’autres établissements, institutions ou administrations dans lesquels les travailleurs sont occupés principalement à des activités commerciales ou à des travaux de bureau.
 
 2. La présente recommandation s’applique également aux établissements, institutions et administrations suivants:
 
-- a. Les établissements, institutions et administrations fournissant des services d’ordre personnel;
-- b. Les postes et les services de télécommunications;
-- c. Les entreprises de presse et d’édition;
-- d. Les hôtels et les pensions;
-- e. Les restaurants, cercles, cafés et autres établissements où sont servies des consommations;
-- f. Les entreprises de spectacles et de divertissements publics et autres services récréatifs.
+- a. les établissements, institutions et administrations fournissant des services d’ordre personnel;
+- b. les postes et les services de télécommunications;
+- c. les entreprises de presse et d’édition;
+- d. les hôtels et les pensions;
+- e. les restaurants, cercles, cafés et autres établissements où sont servies des consommations;
+- f. les entreprises de spectacles et de divertissements publics et autres services récréatifs.
 - 3. (1) Au besoin, des dispositions appropriées devraient être prises pour déterminer, après consultation des organisations représentatives d’employeurs et de travailleurs intéressées, la ligne de démarcation entre les établissements, institutions ou administrations auxquels s’applique la présente recommandation et les autres établissements.
 - (2) Dans tous les cas où il n’apparaît pas certain que la présente recommandation s’applique à un établissement, à une institution ou à une administration déterminés, la question devrait être tranchée soit par l’autorité compétente, après consultation des organisations représentatives d’employeurs et de travailleurs intéressées, soit selon toute autre méthode conforme à la législation et à la pratique nationales.
 
@@ -214,10 +214,10 @@ II. Méthodes d’application
 
 4. Compte tenu de la diversité des conditions et des pratiques nationales, il pourrait être donné effet aux dispositions de la présente recommandation:
 
-- a. Soit par voie de législation nationale;
-- b. Soit par voie de conventions collectives ou par toute autre forme d’accord passé entre les employeurs et les travailleurs intéressés;
-- c. Soit par voie de sentences arbitrales;
-- d. Soit par toute autre voie approuvée par l’autorité compétente après consultation des organisations représentatives d’employeurs et de travailleurs intéressées.
+- a. soit par voie de législation nationale;
+- b. soit par voie de conventions collectives ou par toute autre forme d’accord passé entre les employeurs et les travailleurs intéressés;
+- c. soit par voie de sentences arbitrales;
+- d. soit par toute autre voie approuvée par l’autorité compétente après consultation des organisations représentatives d’employeurs et de travailleurs intéressées.
 
 III. Entretien et propreté
 
@@ -226,14 +226,14 @@ III. Entretien et propreté
 - 6. (1) Lesdits lieux et ledit équipement devraient être tenus en bon état de propreté.
 - (2)
   Il faudrait notamment que soient nettoyés régulièrement:
-  - a. Le sol, les escaliers et les couloirs;
-  - b. Les vitres destinées à éclairer les locaux et les sources d’éclairage artificiel;
-  - c. Les murs, les plafonds et l’équipement.
+  - a. le sol, les escaliers et les couloirs;
+  - b. les vitres destinées à éclairer les locaux et les sources d’éclairage artificiel;
+  - c. les murs, les plafonds et l’équipement.
 
 7. Le nettoyage devrait être effectué:
 
-- a. Par des procédés soulevant le moins possible de poussière;
-- b. En dehors des heures de travail, sauf exigences particulières ou lorsque l’opération de nettoyage peut être effectuée sans inconvénient pour les travailleurs pendant les heures de travail.
+- a. par des procédés soulevant le moins possible de poussière;
+- b. en dehors des heures de travail, sauf exigences particulières ou lorsque l’opération de nettoyage peut être effectuée sans inconvénient pour les travailleurs pendant les heures de travail.
 
 8. Les vestiaires, les toilettes, les lavabos et, au besoin, d’autres installations communes mises à la disposition des travailleurs devraient être nettoyés régulièrement et désinfectés périodiquement.
 
@@ -247,26 +247,26 @@ IV. Aérage et ventilation
 
 12. Il faudrait notamment que:
 
-- a. Les dispositifs d’aération naturelle ou de ventilation artificielle soient conçus de telle sorte qu’ils assurent l’introduction d’une quantité suffisante d’air neuf ou épuré dans le local, par personne et par heure, compte tenu de la nature et des conditions du travail;
-- b. Des dispositions soient prises pour, dans la mesure du possible, éliminer ou rendre inoffensives les émanations, les poussières et les autres impuretés incommodantes ou nuisibles produites en cours de travail;
-- c. La vitesse normale de déplacement de l’air aux emplacements de travail fixes ne soit préjudiciable ni à la santé ni au confort des personnes qui y sont occupées;
-- d. Dans la mesure du possible et pour autant que les circonstances l’exigent, des mesures appropriées soient prises en vue d’assurer, dans les locaux fermés, un degré hygrométrique convenable de l’air.
+- a. les dispositifs d’aération naturelle ou de ventilation artificielle soient conçus de telle sorte qu’ils assurent l’introduction d’une quantité suffisante d’air neuf ou épuré dans le local, par personne et par heure, compte tenu de la nature et des conditions du travail;
+- b. des dispositions soient prises pour, dans la mesure du possible, éliminer ou rendre inoffensives les émanations, les poussières et les autres impuretés incommodantes ou nuisibles produites en cours de travail;
+- c. la vitesse normale de déplacement de l’air aux emplacements de travail fixes ne soit préjudiciable ni à la santé ni au confort des personnes qui y sont occupées;
+- d. dans la mesure du possible et pour autant que les circonstances l’exigent, des mesures appropriées soient prises en vue d’assurer, dans les locaux fermés, un degré hygrométrique convenable de l’air.
 
 13. Lorsqu’un lieu de travail est pourvu d’un système de conditionnement d’air, une ventilation de sécurité appropriée, naturelle ou artificielle, devrait être prévue.
 
-V. Eclairage
+V. Éclairage
 
 14. Tous les lieux affectés au travail ou prévus pour les déplacements des travailleurs ou encore utilisés pour les installations sanitaires ou d’autres installations communes mises à la disposition des travailleurs devraient être pourvus, pendant qu’ils sont susceptibles d’être utilisés, d’un éclairage, soit naturel, soit artificiel, soit de ces deux modes d’éclairage, d’une façon suffisante et adaptée aux besoins.
 
 15. Il faudrait notamment dans la mesure où cela est réalisable, que toutes dispositions soient prises:
 
 - a.
-  Pour assurer le confort visuel:
+  pour assurer le confort visuel:
   - (i) par des baies d’éclairage naturel, réparties d’une façon appropriée, et de dimensions suffisantes;
   - (ii) par un choix judicieux et une répartition appropriée des sources d’éclairage artificiel;
   - (iii) par un choix judicieux des couleurs à donner aux locaux et à l’équipement de ceux‑ci;
-- b. Pour prévenir la gêne ou les troubles provenant de l’éblouissement, des contrastes excessifs d’ombre et de lumière, de la réflexion de la lumière et des éclairages directs trop intenses;
-- c. Pour éliminer tout papillotement nuisible lorsqu’on utilise l’éclairage artificiel.
+- b. pour prévenir la gêne ou les troubles provenant de l’éblouissement, des contrastes excessifs d’ombre et de lumière, de la réflexion de la lumière et des éclairages directs trop intenses;
+- c. pour éliminer tout papillotement nuisible lorsqu’on utilise l’éclairage artificiel.
 
 16. Partout où un éclairage naturel suffisant peut, sans trop de difficultés, être réalisé, la préférence devrait lui être donnée.
 
@@ -298,9 +298,9 @@ VII. Espace unitaire de travail
 
 27. L’autorité compétente devrait préciser:
 
-- a. La superficie à prévoir dans les locaux fermés pour chaque travailleur qui y travaille régulièrement;
-- b. Le volume minimum, libre de tout encombrement, à prévoir dans tout local fermé pour chaque travailleur qui y travaille régulièrement;
-- c. La hauteur minimum des locaux neufs fermés où un travail s’effectuera régulièrement.
+- a. la superficie à prévoir dans les locaux fermés pour chaque travailleur qui y travaille régulièrement;
+- b. le volume minimum, libre de tout encombrement, à prévoir dans tout local fermé pour chaque travailleur qui y travaille régulièrement;
+- c. la hauteur minimum des locaux neufs fermés où un travail s’effectuera régulièrement.
 
 VIII. Eau potable
 
@@ -308,10 +308,10 @@ VIII. Eau potable
 
 - 29. (1)
   Les récipients utilisés pour la distribution de l’eau potable ou de toute autre boisson autorisée:
-  - a. Devraient être à fermeture étanche, et, le cas échéant, munis d’un robinet;
-  - b. Devraient porter une indication lisible précisant la nature de leur contenu;
-  - c. Ne devraient pas être des seaux, des tonneaux ou d’autres récipients à large ouverture, munis ou non d’un couvercle, dans lesquels il serait possible de plonger un instrument pour puiser du liquide;
-  - d. Devraient être constamment tenus en état de propreté.
+  - a. devraient être à fermeture étanche, et, le cas échéant, munis d’un robinet;
+  - b. devraient porter une indication lisible précisant la nature de leur contenu;
+  - c. ne devraient pas être des seaux, des tonneaux ou d’autres récipients à large ouverture, munis ou non d’un couvercle, dans lesquels il serait possible de plonger un instrument pour puiser du liquide;
+  - d. devraient être constamment tenus en état de propreté.
 - (2) Un nombre suffisant de récipients pour boire devrait être disponible; il devrait être possible de les laver avec de l’eau propre.
 - (3) L’usage de gobelets collectifs devrait être interdit.
 - 30. (1) L’eau qui ne provient pas d’un service officiellement agréé de distribution d’eau potable ne devrait pas être distribuée comme eau potable, à moins que le service d’hygiène compétent n’en autorise expressément la distribution et ne la contrôle périodiquement.
@@ -365,8 +365,8 @@ XII. Vestiaires
 
 - 47. (1)
   Les vestiaires devraient comporter:
-  - a. Des armoires individuelles de dimensions suffisantes, convenablement aérées et pouvant être fermées à clé, ou d’autres aménagements offrant les mêmes avantages;
-  - b. Des sièges en nombre suffisant.
+  - a. des armoires individuelles de dimensions suffisantes, convenablement aérées et pouvant être fermées à clé, ou d’autres aménagements offrant les mêmes avantages;
+  - b. des sièges en nombre suffisant.
 - (2) Des compartiments distincts devraient être prévus pour les vêtements de ville et l’équipement de travail, lorsque les travailleurs effectuent des opérations telles que le port d’un équipement de travail est nécessaire et que celui‑ci peut être contaminé, fortement souillé, maculé ou imprégné.
 
 48. Les vestiaires pour les hommes et pour les femmes devraient être séparés.
@@ -383,18 +383,18 @@ XIV. Substances et procédés incommodes, insalubres ou toxiques
 
 52. Il faudrait notamment que:
 
-- a. Toutes mesures appropriées et praticables soient prises pour remplacer ces substances ou ces procédés par des substances ou des procédés qui ne soient ni incommodes, ni insalubres, ni toxiques ou dangereux pour quelque raison que ce soit, ou qui le soient moins;
-- b. L’autorité compétente encourage les mesures de remplacement prévues à l’alinéa a et, dans le cas de la vente au détail, l’emploi de procédés ou de conditionnements excluant tout danger, et fournisse des conseils en la matière;
-- c. Lorsqu’il ne serait pas possible de recourir aux mesures de remplacement prévues à l’alinéa a, d’autres moyens de protection, tels que clôtures, isolation, ventilation, soient utilisés;
-- d. L’équipement prévu pour le contrôle et pour l’élimination des substances incommodes, insalubres, toxiques ou dangereuses pour quelque raison que ce soit, soit tenu en bon état à tout moment;
-- e. Toutes mesures appropriées et praticables soient prises pour protéger les travailleurs contre les risques résultant notamment du renversement, de l’écoulement, du dégagement, de l’éclaboussement de substances incommodes, insalubres, ou toxiques ou dangereuses pour quelque raison que ce soit;
-- f. Lorsqu’on manipule des substances toxiques ou dangereuses pour quelque raison que ce soit, il soit interdit de fumer, de manger, de boire ou de se farder; les produits alimentaires, les boissons, le tabac ou les produits pour se farder utilisés par les travailleurs ne devraient pas être exposés à la contamination de telles substances.
+- a. toutes mesures appropriées et praticables soient prises pour remplacer ces substances ou ces procédés par des substances ou des procédés qui ne soient ni incommodes, ni insalubres, ni toxiques ou dangereux pour quelque raison que ce soit, ou qui le soient moins;
+- b. l’autorité compétente encourage les mesures de remplacement prévues à l’alinéa a et, dans le cas de la vente au détail, l’emploi de procédés ou de conditionnements excluant tout danger, et fournisse des conseils en la matière;
+- c. lorsqu’il ne serait pas possible de recourir aux mesures de remplacement prévues à l’alinéa a, d’autres moyens de protection, tels que clôtures, isolation, ventilation, soient utilisés;
+- d. l’équipement prévu pour le contrôle et pour l’élimination des substances incommodes, insalubres, toxiques ou dangereuses pour quelque raison que ce soit, soit tenu en bon état à tout moment;
+- e. toutes mesures appropriées et praticables soient prises pour protéger les travailleurs contre les risques résultant notamment du renversement, de l’écoulement, du dégagement, de l’éclaboussement de substances incommodes, insalubres, ou toxiques ou dangereuses pour quelque raison que ce soit;
+- f. lorsqu’on manipule des substances toxiques ou dangereuses pour quelque raison que ce soit, il soit interdit de fumer, de manger, de boire ou de se farder; les produits alimentaires, les boissons, le tabac ou les produits pour se farder utilisés par les travailleurs ne devraient pas être exposés à la contamination de telles substances.
 
 53. Les récipients contenant des substances dangereuses devraient porter:
 
-- a. Un emblème de danger conforme aux normes internationales reconnues et caractérisant, au besoin, la nature du risque;
-- b. Le nom de la substance ou une désignation de repérage;
-- c. Dans la mesure du possible, les consignes essentielles relatives aux premiers soins à administrer dans les cas où la substance aurait porté atteinte à la santé ou à l’intégrité physique d’une personne.
+- a. un emblème de danger conforme aux normes internationales reconnues et caractérisant, au besoin, la nature du risque;
+- b. le nom de la substance ou une désignation de repérage;
+- c. dans la mesure du possible, les consignes essentielles relatives aux premiers soins à administrer dans les cas où la substance aurait porté atteinte à la santé ou à l’intégrité physique d’une personne.
 - 54. (1) Lorsque, malgré les mesures prises conformément aux par. 51 et 52, les opérations effectuées sont particulièrement salissantes ou comportent l’utilisation, la manutention ou la manipulation de substances, ou l’utilisation de procédés, qui sont insalubres, toxiques ou dangereux pour quelque raison que ce soit, et compte tenu de l’importance et de la nature des risques, les travailleurs devraient être protégés de manière adéquate par des vêtements de protection ou tout autre équipement ou moyen de protection individuelle nécessaires.
 - (2) Les vêtements, l’équipement et les moyens de protection individuelle devraient, selon le genre d’opération, comprendre, par exemple, un ou plusieurs des articles suivants: manteaux, blouses, tabliers, lunettes, gants, bonnets, casques, appareils respiratoires, chaussures, crèmes barrière et poudres spéciales.
 - (3) L’autorité compétente devrait fixer, au besoin, des normes d’efficacité minima pour les équipements et autres moyens de protection individuelle.
@@ -410,16 +410,16 @@ XV. Bruits et vibrations
 - 57. (1) Les bruits (émissions sonores comprises) et les vibrations susceptibles de produire sur les travailleurs des effets nuisibles devraient être réduits autant que possible par des mesures appropriées et praticables.
 - (2)
   Une attention spéciale devrait être accordée:
-  - a. A l’atténuation notable des bruits et des vibrations produits par les machines, mécanismes et appareils sonores;
-  - b. A l’isolation des sources des bruits et des vibrations qui ne peuvent être atténués;
-  - c. A la limitation de l’intensité et de la durée des émissions sonores, émissions musicales comprises;
-  - d. A l’installation d’un dispositif d’insonorisation pour isoler les bureaux du bruit des ateliers, des ascenseurs, des convoyeurs ou de la rue, chaque fois que les circonstances s’y prêtent.
+  - a. à l’atténuation notable des bruits et des vibrations produits par les machines, mécanismes et appareils sonores;
+  - b. à l’isolation des sources des bruits et des vibrations qui ne peuvent être atténués;
+  - c. à la limitation de l’intensité et de la durée des émissions sonores, émissions musicales comprises;
+  - d. à l’installation d’un dispositif d’insonorisation pour isoler les bureaux du bruit des ateliers, des ascenseurs, des convoyeurs ou de la rue, chaque fois que les circonstances s’y prêtent.
 
 58. Dans le cas où les mesures prévues au sous‑paragraphe (2) du par. 57 se révéleraient insuffisantes pour éliminer de façon adéquate les effets nuisibles du bruit et des vibrations:
 
-- a. Les travailleurs devraient être munis de protecteurs auriculaires appropriés quand ils sont exposés à des émissions sonores susceptibles de produire des effets nuisibles;
-- b. Des pauses de détentes systématiques, comprises dans les heures de travail, dans des locaux ou des lieux où il n’existe pas d’émissions sonores ni de vibrations, devraient être octroyées aux travailleurs qui sont exposés à des émissions sonores et à des vibrations susceptibles de produire des effets nuisibles;
-- c. Des systèmes de répartition ou de rotation des occupations devraient au besoin être appliqués.
+- a. les travailleurs devraient être munis de protecteurs auriculaires appropriés quand ils sont exposés à des émissions sonores susceptibles de produire des effets nuisibles;
+- b. des pauses de détentes systématiques, comprises dans les heures de travail, dans des locaux ou des lieux où il n’existe pas d’émissions sonores ni de vibrations, devraient être octroyées aux travailleurs qui sont exposés à des émissions sonores et à des vibrations susceptibles de produire des effets nuisibles;
+- c. des systèmes de répartition ou de rotation des occupations devraient au besoin être appliqués.
 
 XVI. Méthodes et rythmes de travail
 
@@ -435,9 +435,9 @@ XVII. Premiers secours
 
 63. Tout établissement, institution, administration ou service auquel s’applique la présente recommandation devrait, suivant son importance et suivant les risques supputés:
 
-- a. Soit posséder sa propre infirmerie ou son propre poste de premiers secours;
-- b. Soit posséder une infirmerie ou un poste de premiers secours en commun avec d’autres établissements, institutions, administrations ou services;
-- c. Soit posséder une ou plusieurs armoires, boîtes ou trousses de premiers secours.
+- a. soit posséder sa propre infirmerie ou son propre poste de premiers secours;
+- b. soit posséder une infirmerie ou un poste de premiers secours en commun avec d’autres établissements, institutions, administrations ou services;
+- c. soit posséder une ou plusieurs armoires, boîtes ou trousses de premiers secours.
 - 64. (1) L’équipement des infirmeries, postes, armoires, boîtes ou trousses de premiers secours prévus au par. 63 devrait être déterminé par l’autorité compétente suivant l’importance du personnel et la nature des risques.
 - (2) Le contenu des armoires, boîtes ou trousses de premiers secours devrait être conservé dans des conditions d’asepsie et convenablement entretenu; il devrait être vérifié au moins une fois par mois et les armoires, boîtes ou trousses devraient être regarnies à cette occasion ou, dans les cas où cela est nécessaire, immédiatement après usage.
 - (3) Chaque armoire, boîte ou trousse de premiers secours devrait contenir des instructions claires et simples pour les premiers soins à donner en cas d’urgence et porter de façon apparente le nom de la personne responsable désignée conformément au par. 65. Leur contenu devrait être soigneusement étiqueté.
@@ -461,9 +461,9 @@ XIX. Salles de repos
 
 70. Les salles de repos ainsi prévues devraient comprendre au moins:
 
-- a. Un local comptant des aménagements appropriés au climat pour diminuer les inconvénients du froid ou de la chaleur;
-- b. Une ventilation et un éclairage adéquats;
-- c. Des sièges appropriés en nombre suffisant.
+- a. un local comptant des aménagements appropriés au climat pour diminuer les inconvénients du froid ou de la chaleur;
+- b. une ventilation et un éclairage adéquats;
+- c. des sièges appropriés en nombre suffisant.
 
 XX. Plans et construction
 
@@ -471,13 +471,13 @@ XX. Plans et construction
 
 72. Les plans devraient comporter des données suffisantes, concernant notamment:
 
-- a. L’emplacement des locaux de travail, ainsi que des voies de circulation, des sorties normales, des issues de secours et des installations sanitaires;
-- b. Les dimensions des locaux de travail et des issues de secours, ainsi que des portes et fenêtres, avec indication de la hauteur des appuis;
-- c. La nature des sols, des parois et des plafonds;
-- d. Toutes machines et installations susceptibles d’émettre ou de dégager de la chaleur, de la vapeur, des gaz, des poussières, des odeurs, de la lumière, des bruits ou des vibrations en quantité telle que la santé, la sécurité ou le confort des travailleurs puissent en souffrir, ainsi que les mesures proposées pour combattre ces inconvénients;
-- e. Les modes de chauffage et d’éclairage;
-- f. Les installations éventuelles de ventilation mécanique;
-- g. Tous moyens d’insonorisation, de protection contre l’humidité et de réglage de la température.
+- a. l’emplacement des locaux de travail, ainsi que des voies de circulation, des sorties normales, des issues de secours et des installations sanitaires;
+- b. les dimensions des locaux de travail et des issues de secours, ainsi que des portes et fenêtres, avec indication de la hauteur des appuis;
+- c. la nature des sols, des parois et des plafonds;
+- d. toutes machines et installations susceptibles d’émettre ou de dégager de la chaleur, de la vapeur, des gaz, des poussières, des odeurs, de la lumière, des bruits ou des vibrations en quantité telle que la santé, la sécurité ou le confort des travailleurs puissent en souffrir, ainsi que les mesures proposées pour combattre ces inconvénients;
+- e. les modes de chauffage et d’éclairage;
+- f. les installations éventuelles de ventilation mécanique;
+- g. tous moyens d’insonorisation, de protection contre l’humidité et de réglage de la température.
 
 73. L’autorité compétente devrait accorder des délais raisonnables pour toute modification qu’elle exigerait afin que les établissements, institutions, administrations ou services auxquels s’applique la présente recommandation répondent aux dispositions de celle‑ci.
 
@@ -490,8 +490,8 @@ XXI. Mesures à prendre contre la propagation des maladies
 - 76. (1) Des dispositions devraient être prises en vue de prévenir la propagation des maladies transmissibles parmi le personnel d’un établissement, d’une institution, d’une administration ou d’un service auxquels s’applique la présente recommandation, ainsi qu’entre les travailleurs et le publie.
 - (2)
   Ces dispositions devraient notamment comprendre:
-  - a. Des mesures collectives ou individuelles de prévention technique et médicale, y compris la prévention des maladies infectieuses et la lutte contre les insectes, les rongeurs et autres animaux nuisibles;
-  - b. Des mesures de surveillance médicale.
+  - a. des mesures collectives ou individuelles de prévention technique et médicale, y compris la prévention des maladies infectieuses et la lutte contre les insectes, les rongeurs et autres animaux nuisibles;
+  - b. des mesures de surveillance médicale.
 
 XXII. Enseignement des mesures d’hygiène
 
@@ -499,8 +499,8 @@ XXII. Enseignement des mesures d’hygiène
 
 - 78. (1)
   Les travailleurs devraient être informés notamment:
-  - a. Des risques pour la santé inhérents à toutes substances nuisibles qu’ils peuvent être appelés à manutentionner, à manipuler ou à employer, même s’il s’agit de produits d’un usage peu courant dans l’établissement considéré;
-  - b. De la nécessité de se servir convenablement des dispositifs et de l’équipement prévus à des fins d’hygiène et de protection.
+  - a. des risques pour la santé inhérents à toutes substances nuisibles qu’ils peuvent être appelés à manutentionner, à manipuler ou à employer, même s’il s’agit de produits d’un usage peu courant dans l’établissement considéré;
+  - b. de la nécessité de se servir convenablement des dispositifs et de l’équipement prévus à des fins d’hygiène et de protection.
 - (2) Si des indications relatives à l’hygiène ne peuvent être données dans une langue comprise par les travailleurs, ceux‑ci devraient au moins être informés, dans une langue comprise par eux, du sens de certains termes, expressions, symboles et emblèmes importants du point de vue de l’hygiène.
 
 XXIII. Collaboration en matière d’hygiène
@@ -523,12 +523,13 @@ XXIV. Contrôle de l’application
 
 84. Si les moyens par lesquels il est donné effet aux dispositions de la présente recommandation le permettent, l’application effective desdites dispositions devrait être assurée par l’institution d’un système de sanctions adéquat.
 
-Champ d’application le 18 août 2010
+Champ d’application le 5 février 2025
 
-| Etats parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 12 juin | 1969 | 12 juin | 1970 |
 | Allemagne | 5 décembre | 1973 | 5 décembre | 1974 |
+| Arabie Saoudite | 7 décembre | 2020 A | 7 décembre | 2021 |
 | Azerbaïdjan | 19 mai | 1992 S | 19 mai | 1992 |
 | Bélarus | 26 février | 1968 | 26 février | 1969 |
 | Belgique | 17 mai | 1978 | 17 mai | 1979 |
@@ -536,23 +537,23 @@ Champ d’application le 18 août 2010
 | Brésil | 24 mars | 1969 | 24 mars | 1970 |
 | Bulgarie | 29 mars | 1965 | 29 mars | 1966 |
 | Chine |  |  |  |  |
-| [tab]Macao<sup>a</sup> <sup>b</sup> | 20 décembre | 1999 | 20 décembre | 1999 |
+| Macao <sup>a</sup> <sup>b</sup> | 20 décembre | 1999 | 20 décembre | 1999 |
 | Congo (Kinshasa) | 5 septembre | 1967 | 5 septembre | 1968 |
 | Costa Rica | 27 janvier | 1966 | 27 janvier | 1967 |
 | Cuba | 5 février | 1971 | 5 février | 1972 |
-| Danemark<sup>c</sup> | 17 juin | 1970 | 17 juin | 1971 |
+| Danemark <sup>c</sup> | 17 juin | 1970 | 17 juin | 1971 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
-| Equateur | 10 mars | 1969 | 10 mars | 1970 |
+| Équateur | 10 mars | 1969 | 10 mars | 1970 |
 | Espagne | 16 juin | 1970 | 16 juin | 1971 |
 | Finlande | 23 septembre | 1968 | 23 septembre | 1969 |
 | France | 6 avril | 1972 | 6 avril | 1973 |
-| [tab]Guadeloupe | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Guyana (française) | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Martinique | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Nouvelle-Calédonie | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Réunion | 27 novembre | 1974 | 27 novembre | 1974 |
-| [tab]Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
+| Guadeloupe | 27 novembre | 1974 | 27 novembre | 1974 |
+| Guyana (française) | 27 novembre | 1974 | 27 novembre | 1974 |
+| Martinique | 27 novembre | 1974 | 27 novembre | 1974 |
+| Nouvelle-Calédonie | 27 novembre | 1974 | 27 novembre | 1974 |
+| Polynésie française | 27 novembre | 1974 | 27 novembre | 1974 |
+| Réunion | 27 novembre | 1974 | 27 novembre | 1974 |
+| Saint-Pierre-et-Miquelon | 27 novembre | 1974 | 27 novembre | 1974 |
 | Ghana | 21 novembre | 1966 | 21 novembre | 1967 |
 | Guatemala | 21 octobre | 1975 | 21 octobre | 1976 |
 | Guinée | 12 décembre | 1966 | 12 décembre | 1967 |
@@ -575,9 +576,9 @@ Champ d’application le 18 août 2010
 | République centrafricaine | 5 juin | 2006 | 5 juin | 2007 |
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Royaume-Uni | 21 avril | 1967 | 21 avril | 1968 |
-| [tab]Gibraltar | 18 avril | 1975 | 18 avril | 1975 |
-| [tab]Guernesey | 12 novembre | 1974 | 12 novembre | 1974 |
-| [tab]Ile de Man | 12 novembre | 1974 | 12 novembre | 1974 |
+| Gibraltar | 18 avril | 1975 | 18 avril | 1975 |
+| Guernesey | 12 novembre | 1974 | 12 novembre | 1974 |
+| Île de Man | 12 novembre | 1974 | 12 novembre | 1974 |
 | Russie | 22 septembre | 1967 | 22 septembre | 1968 |
 | Sénégal | 25 avril | 1966 | 25 avril | 1967 |
 | Slovaquie | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -590,9 +591,7 @@ Champ d’application le 18 août 2010
 | Uruguay | 6 septembre | 1995 | 6 septembre | 1996 |
 | Venezuela | 3 juin | 1971 | 3 juin | 1972 |
 | Vietnam | 3 octobre | 1994 | 3 octobre | 1995 |
-| <sup>a</sup> | Applicable sans modification. |  |  |  |
-| <sup>b</sup> | Du 9 août 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
-| <sup>c</sup> | La conv. ne s'applique pas aux Iles Féroé, ni au Groenland. |  |  |  |
+| <sup>a</sup> Applicable sans modification.<sup>b</sup> Du 9 août 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> La conv. ne s’applique pas aux Îles Féroé, ni au Groenland. |  |  |  |  |
 
 [^1]: RO 1966 562
 [^2]: RS 0.120

@@ -4,8 +4,8 @@ sr: "0.822.722.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/544_563_561"
 title: "Übereinkommen Nr. 120 vom 8. Juli 1964 über den Gesundheitsschutz im Handel und in Büros (mit Empfehlung)"
 lang: "de"
-version: "2010-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/544_563_561/20100818/de/xml/fedlex-data-admin-ch-eli-cc-1966-544_563_561-20100818-de-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/544_563_561/20250205/de/xml/fedlex-data-admin-ch-eli-cc-1966-544_563_561-20250205-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS**1966** 544; BBl**196**5 I 678
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Übereinkommen Nr. 120 <br>über den Gesundheitsschutz im Handel und in Büros
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 18. Februar 1966
 
 In Kraft getreten für die Schweiz am 18. Februar 1967
 
-(Stand am 18. August 2010)
+(Stand am 5. Februar 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -520,9 +520,9 @@ XXIV. Durchführung
 
 84. Sofern die Art der Durchführung dieser Empfehlung es gestattet, sollte die wirksame Anwendung ihrer Bestimmungen durch angemessene Zwangsmassnahmen gewährleistet werden.
 
-Geltungsbereich am 18. August 2010
+Geltungsbereich am 5. Februar 2025
 
-| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 12. Juni | 1969 | 12. Juni | 1970 |
 | Aserbaidschan | 19. Mai | 1992 N | 19. Mai | 1992 |
@@ -532,9 +532,9 @@ Geltungsbereich am 18. August 2010
 | Brasilien | 24. März | 1969 | 24. März | 1970 |
 | Bulgarien | 29. März | 1965 | 29. März | 1966 |
 | China |  |  |  |  |
-| [tab]Macau<sup>a</sup> <sup>b</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
+| [tab]Macau <sup>a</sup> <sup>b</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
 | Costa Rica | 27. Januar | 1966 | 27. Januar | 1967 |
-| Dänemark<sup>c</sup> | 17. Juni | 1970 | 17. Juni | 1971 |
+| Dänemark <sup>c</sup> | 17. Juni | 1970 | 17. Juni | 1971 |
 | Deutschland | 5. Dezember | 1973 | 5. Dezember | 1974 |
 | Dschibuti | 3. August | 1978 N | 3. August | 1978 |
 | Ecuador | 10. März | 1969 | 10. März | 1970 |
@@ -569,6 +569,7 @@ Geltungsbereich am 18. August 2010
 | Polen | 26. Juni | 1968 | 26. Juni | 1969 |
 | Portugal | 24. Februar | 1983 | 24. Februar | 1984 |
 | Russland | 22. September | 1967 | 22. September | 1968 |
+| Saudi-Arabien | 7. Dezember | 2020 B | 7. Dezember | 2021 |
 | Schweden | 11. Juni | 1965 | 11. Juni | 1966 |
 | Schweiz | 18. Februar | 1966 | 18. Februar | 1967 |
 | Senegal | 25. April | 1966 | 25. April | 1967 |
@@ -587,9 +588,9 @@ Geltungsbereich am 18. August 2010
 | [tab]Insel Man | 12. November | 1974 | 12. November | 1974 |
 | Vietnam | 3. Oktober | 1994 | 3. Oktober | 1995 |
 | Zentralafrikanische Republik | 5. Juni | 2006 | 5. Juni | 2007 |
-| <sup>a</sup> | Anwendbar ohne Änderung. |  |  |  |
-| <sup>b</sup> | Vom 9. Aug. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Juli 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
-| <sup>c</sup> | Das Übereink. gilt nicht für die Färöer-Inseln und für Grönland. |  |  |  |
+| <sup>a</sup> Anwendbar ohne Änderung. |  |  |  |  |
+| <sup>b</sup> Vom 9. Aug. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Juli 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| <sup>c</sup> Das Übereink. gilt nicht für die Färöer-Inseln und für Grönland. |  |  |  |  |
 
 [^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 [^2]: AS 1966 543
