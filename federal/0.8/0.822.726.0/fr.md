@@ -4,14 +4,14 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Convention n<sup>o</sup> 160 du 25 juin 1985 concernant les statistiques du travail"
 lang: "fr"
-version: "2018-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20180808/fr/xml/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20180808-fr-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20250205/fr/xml/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20250205-fr-xml.xml"
 format: "akn"
 ---
 
 0.822.726.0
 
-RO **1988** 887; FF **1986** II 937
+<sup></sup>RO **1988** 887; FF **1986** II 937
 
 Texte original
 
@@ -19,13 +19,13 @@ Convention n<sup>o</sup> 160<br>concernant les statistiques du travail
 
 Conclue à Genève le 25 juin 1985<br>Approuvée par l’Assemblée fédérale le 17 décembre 1986[^1]<br>Instrument de ratification déposé par la Suisse le 7 mai 1987<br>Entrée en vigueur pour la Suisse le 7 mai 1988
 
-(Etat le 8 août 2018)
+(État le 5 février 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1985, en sa soixante et onzième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1985, en sa soixante et onzième session,
 
-après avoir décidé d’adopter diverses propositions relatives à la révision de la convention (n<sup>o</sup> 63) concernant les statistiques des salaires et des heures de travail, 1938[^2], question qui constitue le cinquième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à la révision de la convention (n<sup>o</sup> 63) concernant les statistiques des salaires et des heures de travail, 1938[^2], question qui constitue le cinquième point à l’ordre du jour de la session,
 
 considérant que ces propositions devraient prendre la forme d’une convention internationale,
 
@@ -195,87 +195,68 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 8 août 2018
+Champ d’application le le 5 février 2025
 
-| Etats parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Allemagne<sup>a</sup> | 25 avril | 1991 | 25 avril | 1992 |
-| Arménie<sup>b</sup> | 29 avril | 2005 | 29 avril | 2006 |
-| Australie<sup>a</sup> | 15 mai | 1987 | 15 mai | 1988 |
-| [tab] Ile Norfolk | 21 août | 1992 | 21 août | 1992 |
-| Autriche<sup>a</sup> | 3 juin | 1987 | 3 juin | 1988 |
-| Azerbaïdjan<sup>c</sup> | 19 mai | 1992 S | 19 mai | 1992 |
-| Bélarus<sup>c</sup> | 12 octobre | 1990 | 12 octobre | 1991 |
-| Bénin<sup>d</sup> | 6 avril | 2000 | 6 avril | 2001 |
-| Bolivie<sup>e</sup> | 14 novembre | 1990 | 14 novembre | 1991 |
-| Brésil<sup>f</sup> | 2 juillet | 1990 | 2 juillet | 1991 |
-| Canada<sup>g</sup> | 22 novembre | 1995 | 22 novembre | 1996 |
+| Allemagne <sup>a</sup> | 25 avril | 1991 | 25 avril | 1992 |
+| Arménie <sup>b</sup> | 29 avril | 2005 | 29 avril | 2006 |
+| Australie <sup>a</sup> | 15 mai | 1987 | 15 mai | 1988 |
+| Île Norfolk | 21 août | 1992 | 21 août | 1992 |
+| Autriche <sup>a</sup> | 3 juin | 1987 | 3 juin | 1988 |
+| Azerbaïdjan <sup>c</sup> | 19 mai | 1992 S | 19 mai | 1992 |
+| Bélarus <sup>c</sup> | 12 octobre | 1990 | 12 octobre | 1991 |
+| Bénin <sup>d</sup> | 6 avril | 2000 | 6 avril | 2001 |
+| Bolivie <sup>e</sup> | 14 novembre | 1990 | 14 novembre | 1991 |
+| Brésil <sup>f</sup> | 2 juillet | 1990 | 2 juillet | 1991 |
+| Canada <sup>g</sup> | 22 novembre | 1995 | 22 novembre | 1996 |
 | Chine |  |  |  |  |
-| [tab] Hong Kong | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| Chypre<sup>a</sup> | 1<sup>er</sup> décembre | 1987 | 1<sup>er</sup> décembre | 1988 |
-| Colombie<sup>h</sup> | 23 mars | 1990 | 23 mars | 1991 |
-| Corée (Sud)<sup>a</sup> | 8 décembre | 1997 | 8 décembre | 1998 |
-| Costa Rica<sup>a</sup> | 13 février | 2001 | 13 février | 2002 |
-| Côte d’Ivoire<sup>i</sup> | 1<sup>er</sup> avril | 2016 | 1<sup>er</sup> avril | 2017 |
-| Danemark<sup>a</sup> | 22 janvier | 1988 | 22 janvier | 1989 |
-| El Salvador<sup>a</sup> | 24 avril | 1987 | 24 avril | 1988 |
-| Espagne<sup>j</sup> | 3 octobre | 1989 | 3 octobre | 1990 |
-| Etats-Unis<sup>a</sup> | 11 juin | 1990 | 11 juin | 1991 |
-| Finlande<sup>a</sup> | 27 avril | 1987 | 27 avril | 1988 |
-| Grèce<sup>a</sup> | 17 mars | 1993 | 17 mars | 1994 |
-| Guatemala<sup>a</sup> | 7 avril | 1993 | 7 avril | 1994 |
-| Hongrie<sup>a</sup> | 9 avril | 2010 | 9 avril | 2011 |
-| Inde<sup>k</sup> | 1<sup>er</sup> avril | 1992 | 1<sup>er</sup> avril | 1993 |
-| Irlande<sup>l</sup> | 27 octobre | 1995 | 27 octobre | 1996 |
-| Israël<sup>a</sup> | 21 janvier | 2010 | 21 janvier | 2011 |
-| Italie<sup>a</sup> | 8 novembre | 1989 | 8 novembre | 1990 |
-| Kirghizistan<sup>c</sup> | 31 mars | 1992 S | 31 mars | 1992 |
-| Lettonie<sup>b</sup> | 10 juin | 1994 | 10 juin | 1995 |
-| Lituanie<sup>a</sup> | 10 juin | 1999 | 10 juin | 2000 |
-| Maurice<sup>i</sup> | 14 juin | 1994 | 14 juin | 1995 |
-| Mexique<sup>m</sup> | 18 avril | 1988 | 18 avril | 1989 |
-| Moldova<sup>n</sup> | 10 février | 2012 | 10 février | 2013 |
-| Norvège<sup>a</sup> | 6 août | 1987 | 6 août | 1988 |
-| Nouvelle-Zélande<sup>a</sup> | 6 novembre | 2001 | 6 novembre | 2002 |
-| Panama<sup>i</sup> | 3 avril | 1996 | 3 avril | 1997 |
-| Pays-Bas<sup>a</sup> | 5 octobre | 1990 | 5 octobre | 1991 |
-| Pologne<sup>d</sup> | 24 avril | 1991 | 24 avril | 1992 |
-| Portugal<sup>a</sup> | 8 décembre | 1993 | 8 décembre | 1994 |
-| République tchèque<sup>o</sup> | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Royaume-Uni<sup>a</sup> |  |  |  |  |
-| [tab] Gibraltar | 7 juillet | 1988 | 7 juillet | 1988 |
-| [tab] Ile de Man<sup>p</sup> | 25 mai | 1993 | 25 mai | 1993 |
-| Russie<sup>c</sup> | 27 août | 1990 | 27 août | 1991 |
-| Saint-Marin<sup>a</sup> | 1<sup>er</sup> juillet | 1988 | 1<sup>er</sup> juillet | 1989 |
-| Slovaquie<sup>o</sup> | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
-| Sri Lanka<sup>q</sup> | 1<sup>er</sup> avril | 1993 | 1<sup>er</sup> avril | 1994 |
-| Suède<sup>r</sup> | 22 septembre | 1986 | 24 avril | 1988 |
-| Suisse<sup>r</sup> | 7 mai | 1987 | 7 mai | 1988 |
-| Swaziland<sup>s</sup> | 22 septembre | 1992 | 22 septembre | 1993 |
-| Tadjikistan<sup>c</sup> | 26 novembre | 1993 S | 26 novembre | 1993 |
-| Ukraine<sup>c</sup> | 15 août | 1991 | 15 août | 1992 |
-
-- <sup>a</sup> Cet Etat a accepté tous les articles de la partie II.
-- <sup>b</sup> Cet Etat a accepté les art. 7, 12 et 13 de la partie II.
-- <sup>c</sup> Cet Etat a accepté les art. 7 à 10 de la partie II.
-- <sup>d</sup> Cet Etat a accepté les art. 7, 8 et 12 à 15 de la partie II.
-- <sup>e</sup> Cet Etat a accepté les art. 7, 8 et 15 de la partie II.
-- <sup>f</sup> Cet Etat a accepté les art. 7 à 10, 12, 13 et 15 de la partie II.
-- <sup>g</sup> Cet Etat a accepté les art. 7, 8, 9(1) et 10 à 15 de la partie II
-- <sup>h</sup> Cet Etat a accepté les art. 7, 8 et 10 à 15 de la partie II
-- <sup>i</sup> Cet Etat a accepté les art. 7 à 10 et 12 à 15 de la partie II.
-- <sup>j</sup> Cet Etat a accepté les art. 7 à 9 et 12 à 15 de la partie II.
-- <sup>k</sup> Cet Etat a accepté l’art. 8 de la partie II.
-- <sup>l</sup> Cet Etat a accepté les art. 7 à 9 et 11 à 15 de la partie II.
-- <sup>m</sup> Cet Etat a accepté les art. 7, 8, 9, 11, 12, 14 et 15 de la partie II
-- <sup>n</sup> Cet Etat a accepté les art. 7 à 13 et 14 par. 1 de la partie II.
-- <sup>o</sup> Cet Etat a accepté les art. 7 à 10 et 12 à 14 de la partie II.
-- <sup>p</sup> Cet Etat a accepté les art. 8 à 10 et 12 à 15 de la partie II
-- <sup>q</sup> Cet Etat a accepté les art. 7, 8, 10, 12, 13 et 15 de la partie II.
-- <sup>r</sup> Cet Etat a accepté tous les articles de la partie II, excepté l’art. 11.
-- <sup>s</sup> Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
-
-- [tab]
+| Hong Kong | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Chypre <sup>a</sup> | 1<sup>er</sup> décembre | 1987 | 1<sup>er</sup> décembre | 1988 |
+| Colombie <sup>h</sup> | 23 mars | 1990 | 23 mars | 1991 |
+| Corée (Sud) <sup>a</sup> | 8 décembre | 1997 | 8 décembre | 1998 |
+| Costa Rica <sup>a</sup> | 13 février | 2001 | 13 février | 2002 |
+| Côte d’Ivoire <sup>i</sup> | 1<sup>er</sup> avril | 2016 | 1<sup>er</sup> avril | 2017 |
+| Danemark <sup>a</sup> | 22 janvier | 1988 | 22 janvier | 1989 |
+| El Salvador <sup>a</sup> | 24 avril | 1987 | 24 avril | 1988 |
+| Espagne <sup>j</sup> | 3 octobre | 1989 | 3 octobre | 1990 |
+| Eswatini <sup>s</sup> | 22 septembre | 1992 | 22 septembre | 1993 |
+| États-Unis <sup>a</sup> | 11 juin | 1990 | 11 juin | 1991 |
+| Finlande <sup>a</sup> | 27 avril | 1987 | 27 avril | 1988 |
+| Grèce <sup>a</sup> | 17 mars | 1993 | 17 mars | 1994 |
+| Guatemala <sup>a</sup> | 7 avril | 1993 | 7 avril | 1994 |
+| Hongrie <sup>a</sup> | 9 avril | 2010 | 9 avril | 2011 |
+| Inde <sup>k</sup> | 1<sup>er</sup> avril | 1992 | 1<sup>er</sup> avril | 1993 |
+| Irlande <sup>l</sup> | 27 octobre | 1995 | 27 octobre | 1996 |
+| Israël <sup>a</sup> | 21 janvier | 2010 | 21 janvier | 2011 |
+| Italie <sup>a</sup> | 8 novembre | 1989 | 8 novembre | 1990 |
+| Kirghizistan <sup>c</sup> | 31 mars | 1992 S | 31 mars | 1992 |
+| Lettonie <sup>b</sup> | 10 juin | 1994 | 10 juin | 1995 |
+| Lituanie <sup>a</sup> | 10 juin | 1999 | 10 juin | 2000 |
+| Macédoine du Nord | 20 octobre | 2023 | 20 octobre | 2024 |
+| Maurice <sup>i</sup> | 14 juin | 1994 | 14 juin | 1995 |
+| Mexique <sup>m</sup> | 18 avril | 1988 | 18 avril | 1989 |
+| Moldova <sup>n</sup> | 10 février | 2012 | 10 février | 2013 |
+| Norvège <sup>a</sup> | 6 août | 1987 | 6 août | 1988 |
+| Nouvelle-Zélande <sup>a</sup> | 6 novembre | 2001 | 6 novembre | 2002 |
+| Panama <sup>i</sup> | 3 avril | 1996 | 3 avril | 1997 |
+| Pays-Bas <sup>a</sup> | 5 octobre | 1990 | 5 octobre | 1991 |
+| Pologne <sup>d</sup> | 24 avril | 1991 | 24 avril | 1992 |
+| Portugal <sup>a</sup> | 8 décembre | 1993 | 8 décembre | 1994 |
+| République tchèque <sup>o</sup> | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Royaume-Uni <sup>a</sup> | 27 mai | 1987 | 27 mai | 1988 |
+| Gibraltar | 7 juillet | 1988 | 7 juillet | 1988 |
+| Île de Man <sup>p</sup> | 25 mai | 1993 | 25 mai | 1993 |
+| Russie <sup>c</sup> | 27 août | 1990 | 27 août | 1991 |
+| Saint-Marin <sup>a</sup> | 1<sup>er</sup> juillet | 1988 | 1<sup>er</sup> juillet | 1989 |
+| Sierra Leone | 29 mars | 2022 | 29 mars | 2023 |
+| Slovaquie <sup>o</sup> | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Sri Lanka <sup>q</sup> | 1<sup>er</sup> avril | 1993 | 1<sup>er</sup> avril | 1994 |
+| Suède <sup>r</sup> | 22 septembre | 1986 | 24 avril | 1988 |
+| Suisse <sup>r</sup> | 7 mai | 1987 | 7 mai | 1988 |
+| Tadjikistan <sup>c</sup> | 26 novembre | 1993 S | 26 novembre | 1993 |
+| Ukraine <sup>c</sup> | 15 août | 1991 | 15 août | 1992 |
+| <sup>a</sup> Cet État a accepté tous les articles de la partie II.<sup>b</sup> Cet État a accepté les art. 7, 12 et 13 de la partie II.<sup>c</sup> Cet État a accepté les art. 7 à 10 de la partie II.<sup>d</sup> Cet État a accepté les art. 7, 8 et 12 à 15 de la partie II.<sup>e</sup> Cet État a accepté les art. 7, 8 et 15 de la partie II.<sup>f</sup> Cet État a accepté les art. 7 à 10, 12, 13 et 15 de la partie II.<sup>g</sup> Cet État a accepté les art. 7, 8, 9(1) et 10 à 15 de la partie II<sup>h</sup> Cet État a accepté les art. 7, 8 et 10 à 15 de la partie II<sup>i</sup> Cet État a accepté les art. 7 à 10 et 12 à 15 de la partie II.<sup>j</sup> Cet État a accepté les art. 7 à 9 et 12 à 15 de la partie II.<sup>k</sup> Cet État a accepté l’art. 8 de la partie II.<sup>l</sup> Cet État a accepté les art. 7 à 9 et 11 à 15 de la partie II.<sup>m</sup> Cet État a accepté les art. 7, 8, 9, 11, 12, 14 et 15 de la partie II<sup>n</sup> Cet État a accepté les art. 7 à 13 et 14 par. 1 de la partie II.<sup>o</sup> Cet État a accepté les art. 7 à 10 et 12 à 14 de la partie II.<sup>p</sup> Cet État a accepté les art. 8 à 10 et 12 à 15 de la partie II<sup>q</sup> Cet État a accepté les art. 7, 8, 10, 12, 13 et 15 de la partie II.<sup>r</sup> Cet État a accepté tous les articles de la partie II, excepté l’art. 11.<sup>s</sup> Cet État a accepté les art. 7, 8, 10 et 12 à 15 de la partie II. |  |  |  |  |
 
 [^1]: RO 1988 886
 [^2]: [RS 14 26; RO 1962 1404, 1973 1669, 1975 2497, 1982 516, 1985 1773]
