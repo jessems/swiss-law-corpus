@@ -4,8 +4,8 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Übereinkommen Nr. 160 vom 25. Juni 1985 über Arbeitsstatistiken"
 lang: "de"
-version: "2018-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20180808/de/xml/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20180808-de-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20250205/de/xml/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20250205-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1988** 887; BBl **1986** II 911
 
 Übersetzung
 
-Übereinkommen Nr. 160<br>über Arbeitsstatistiken
+Übereinkommen Nr. 160 <br>über Arbeitsstatistiken
 
 Abgeschlossen in Genf am 25. Juni 1985 <br>Von der Bundesversammlung genehmigt am 17. Dezember 1986[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 1987 <br>In Kraft getreten für die Schweiz am 7. Mai 1988
 
-(Stand am 8. August 2018)
+(Stand am 5. Februar 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -61,14 +61,14 @@ Dieses Übereinkommen enthält keinerlei Verpflichtung, Daten zu veröffentliche
 
 ###### Art. 5
 
-Jedes Mitglied, das dieses Übereinkommen ratifiziert, verpflichtet sich, dem Internationalen Arbeitsamt so bald wie möglich die gemäss dem Übereinkommen zusammengestellten und veröffentlichten Statistiken und Informationen über ihre Veröffentlichung zu übermitteln, insbesondere
+Jedes Mitglied, das dieses Übereinkommen ratifiziert, verpflichtet sich, dem Internationalen Arbeitsamt so bald wie möglich die gemäss dem Übereinkommen zusammengestellten und veröffentlichten Statistiken und Informationen über ihre Veröffentlichung zu übermitteln, insbesondere:
 
 - a) die die verwendeten Verbreitungsmittel kennzeichnenden Angaben (Titel und Kennziffern im Falle gedruckter Veröffentlichungen und die entsprechenden Beschreibungen im Falle von Daten, die in anderer Form verbreitet werden);
 - b) die neuesten Daten oder Zeiträume, für welche die verschiedenen Arten von Statistiken verfügbar sind, sowie die Daten ihrer Veröffentlichung oder Verbreitung.
 
 ###### Art. 6
 
-Es sind ausführliche Beschreibungen der bei der Erhebung und Zusammenstellung der Statistiken gemäss diesem Übereinkommen verwendeten Quellen, Konzepte, Definitionen und Methoden
+Es sind ausführliche Beschreibungen der bei der Erhebung und Zusammenstellung der Statistiken gemäss diesem Übereinkommen verwendeten Quellen, Konzepte, Definitionen und Methoden:
 
 - a) zu erarbeiten und auf dem neuesten Stand zu halten, um wesentlichen Änderungen Rechnung zu tragen;
 - b) dem Internationalen Arbeitsamt so bald wie möglich zu übermitteln;
@@ -195,7 +195,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. August 2018
+Geltungsbereich am 5. Februar 2025
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -214,24 +214,26 @@ Geltungsbereich am 8. August 2018
 | Dänemark <sup>c</sup> | 22. Januar | 1988 | 22. Januar | 1989 |
 | Deutschland <sup>c</sup> | 25. April | 1991 | 25. April | 1992 |
 | El Salvador <sup>d</sup> | 24. April | 1987 | 24. April | 1988 |
+| Eswatini <sup>h</sup> | 22. September | 1992 | 22. September | 1993 |
 | Finnland <sup>c</sup> | 27. April | 1987 | 27. April | 1988 |
 | Griechenland <sup>c</sup> | 17. März | 1993 | 17. März | 1994 |
 | Guatemala <sup>c</sup> | 7. April | 1993 | 7. April | 1994 |
-| Indien <sup>h</sup> | 1. April | 1992 | 1. April | 1993 |
-| Irland <sup>i</sup> | 27. Oktober | 1995 | 27. Oktober | 1996 |
+| Indien <sup>i</sup> | 1. April | 1992 | 1. April | 1993 |
+| Irland <sup>j</sup> | 27. Oktober | 1995 | 27. Oktober | 1996 |
 | Israel <sup>c</sup> | 21. Januar | 2010 | 21. Januar | 2011 |
 | Italien <sup>c</sup> | 8. November | 1989 | 8. November | 1990 |
-| Kanada <sup>j</sup> | 22. November | 1995 | 22. November | 1996 |
+| Kanada <sup>k</sup> | 22. November | 1995 | 22. November | 1996 |
 | Kirgisistan <sup>b</sup> | 31. März | 1992 N | 31. März | 1992 |
-| Kolumbien <sup>k</sup> | 23. März | 1990 | 23. März | 1991 |
+| Kolumbien <sup>l</sup> | 23. März | 1990 | 23. März | 1991 |
 | Korea (Süd-) <sup>c</sup> | 8. Dezember | 1997 | 8. Dezember | 1998 |
 | Lettland <sup>a</sup> | 10. Juni | 1994 | 10. Juni | 1995 |
 | Litauen <sup>c</sup> | 10. Juni | 1999 | 10. Juni | 2000 |
 | Mauritius <sup>g</sup> | 14. Juni | 1994 | 14. Juni | 1995 |
-| Mexiko <sup>l</sup> | 18. April | 1988 | 18. April | 1989 |
-| Moldau | 10. Februar | 2012 | 10. Februar | 2013 |
+| Mexiko <sup>m</sup> | 18. April | 1988 | 18. April | 1989 |
+| Moldau <sup>n</sup> | 10. Februar | 2012 | 10. Februar | 2013 |
 | Neuseeland <sup>c</sup> | 6. November | 2001 | 6. November | 2002 |
 | Niederlande <sup>c</sup> | 5. Oktober | 1990 | 5. Oktober | 1991 |
+| Nordmazedonien | 20. Oktober | 2023 | 20. Oktober | 2024 |
 | Norwegen <sup>c</sup> | 6. August | 1987 | 6. August | 1988 |
 | Österreich <sup>c</sup> | 3. Juni | 1987 | 3. Juni | 1988 |
 | Panama <sup>g</sup> | 3. April | 1996 | 3. April | 1997 |
@@ -239,14 +241,14 @@ Geltungsbereich am 8. August 2018
 | Portugal <sup>c</sup> | 8. Dezember | 1993 | 8. Dezember | 1994 |
 | Russland <sup>b</sup> | 27. August | 1990 | 27. August | 1991 |
 | San Marino <sup>c</sup> | 1. Juli | 1988 | 1. Juli | 1989 |
-| Schweden <sup>n</sup> | 22. September | 1986 | 24. April | 1988 |
-| Schweiz <sup>n</sup> | 7. Mai | 1987 | 7. Mai | 1988 |
-| Slowakei <sup>o</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
-| Spanien <sup>p</sup> | 3. Oktober | 1989 | 3. Oktober | 1990 |
-| Sri Lanka <sup>q</sup> | 1. April | 1993 | 1. April | 1994 |
-| Swasiland <sup>r</sup> | 22. September | 1992 | 22. September | 1993 |
+| Schweden <sup>o</sup> | 22. September | 1986 | 24. April | 1988 |
+| Schweiz <sup>o</sup> | 7. Mai | 1987 | 7. Mai | 1988 |
+| Sierra Leone | 29. März | 2022 | 29. März | 2023 |
+| Slowakei <sup>p</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
+| Spanien <sup>q</sup> | 3. Oktober | 1989 | 3. Oktober | 1990 |
+| Sri Lanka <sup>r</sup> | 1. April | 1993 | 1. April | 1994 |
 | Tadschikistan <sup>b</sup> | 26. November | 1993 N | 26. November | 1993 |
-| Tschechische Republik <sup>o</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
+| Tschechische Republik <sup>p</sup> | 1. Januar | 1993 N | 1. Januar | 1993 |
 | Ungarn <sup>c</sup> | 9. April | 2010 | 9. April | 2011 |
 | Ukraine <sup>b</sup> | 15. August | 1991 | 15. August | 1992 |
 | Vereinigte Staaten <sup>c</sup> | 11. Juni | 1990 | 11. Juni | 1991 |
@@ -254,29 +256,29 @@ Geltungsbereich am 8. August 2018
 | [tab]Gibraltar | 7. Juli | 1988 | 7. Juli | 1988 |
 | [tab]Insel Man <sup>s</sup> | 25. Mai | 1993 | 25. Mai | 1993 |
 | Zypern <sup>c</sup> | 1. Dezember | 1987 | 1. Dezember | 1988 |
-| <sup>a</sup>Dieser Staat hat die Art. 7, 12 und 13 von Teil II angenommen. |  |  |  |  |
-| <sup>b</sup>Dieser Staat hat die Art. 7–10 von Teil II angenommen. |  |  |  |  |
+| <sup>a</sup> Dieser Staat hat die Art. 7, 12 und 13 von Teil II angenommen. |  |  |  |  |
+| <sup>b</sup> Dieser Staat hat die Art. 7–10 von Teil II angenommen. |  |  |  |  |
 | <sup>c</sup> Dieser Staat hat alle Art. von Teil II angenommen. |  |  |  |  |
-| <sup>d</sup>Dieser Staat hat die Art. 7, 8 und 12–15 von Teil II angenommen. |  |  |  |  |
-| <sup>e</sup>Dieser Staat hat die Art. 7, 8 und 15 von Teil II angenommen. |  |  |  |  |
+| <sup>d</sup> Dieser Staat hat die Art. 7, 8 und 12–15 von Teil II angenommen. |  |  |  |  |
+| <sup>e</sup> Dieser Staat hat die Art. 7, 8 und 15 von Teil II angenommen. |  |  |  |  |
 | <sup>f</sup> Dieser Staat hat die Art. 7–10, 12, 13 und 15 von Teil II angenommen. |  |  |  |  |
-| <sup>g</sup>Dieser Staat hat die Art. 7–10 und 12–15 von Teil II angenommen. |  |  |  |  |
-| <sup>h</sup>Dieser Staat hat Art. 8 von Teil II angenommen. |  |  |  |  |
-| <sup>i</sup>Dieser Staat hat die Art. 7–9 und 11–15 von Teil II angenommen. |  |  |  |  |
-| <sup>j</sup>Dieser Staat hat die Art. 7, 8, 9 (1) und 10–15 von Teil II angenommen. |  |  |  |  |
-| <sup>k</sup>Dieser Staat hat die Art. 7, 8 und 10-15 von Teil II angenommen. |  |  |  |  |
-| <sup>l</sup>Dieser Staat hat die Art. 7, 8, 9, 11, 12, 14 und 15 von Teil II angenommen. |  |  |  |  |
-| <sup>m</sup>Dieser Staat hat die Artikel 7–13 und 14 Absatz 1 von Teil II angenommen. |  |  |  |  |
-| <sup>n</sup>Dieser Staat hat alle Art. von Teil II angenommen, ausgenommen Art. 11. |  |  |  |  |
-| <sup>o</sup>Dieser Staat hat die Art. 7–10 und 12–14 von Teil II angenommen. |  |  |  |  |
-| <sup>p</sup>Dieser Staat hat die Art. 7–9 und 12–15 von Teil II angenommen. |  |  |  |  |
-| <sup>q</sup>Dieser Staat hat die Art. 7, 8, 10, 12, 13 und 15 von Teil II angenommen. |  |  |  |  |
-| <sup>r</sup>Dieser Staat hat die Art. 7, 8, 10 und 12–15 von Teil II angenommen. |  |  |  |  |
-| <sup>s</sup>Dieser Staat hat die Art. 8–10 und 12–15 von Teil II angenommen. |  |  |  |  |
+| <sup>g</sup> Dieser Staat hat die Art. 7–10 und 12–15 von Teil II angenommen. |  |  |  |  |
+| <sup>h</sup> Dieser Staat hat die Art. 7, 8, 10 und 12–15 von Teil II angenommen. |  |  |  |  |
+| <sup>i</sup> Dieser Staat hat Art. 8 von Teil II angenommen. |  |  |  |  |
+| <sup>j</sup> Dieser Staat hat die Art. 7–9 und 11–15 von Teil II angenommen. |  |  |  |  |
+| <sup>k</sup> Dieser Staat hat die Art. 7, 8, 9 (1) und 10–15 von Teil II angenommen. |  |  |  |  |
+| <sup>l</sup> Dieser Staat hat die Art. 7, 8 und 10-15 von Teil II angenommen. |  |  |  |  |
+| <sup>m</sup> Dieser Staat hat die Art. 7, 8, 9, 11, 12, 14 und 15 von Teil II angenommen. |  |  |  |  |
+| <sup>n</sup> Dieser Staat hat die Artikel 7–13 und 14 Absatz 1 von Teil II angenommen. |  |  |  |  |
+| <sup>o</sup> Dieser Staat hat alle Art. von Teil II angenommen, ausgenommen Art. 11. |  |  |  |  |
+| <sup>p</sup> Dieser Staat hat die Art. 7–10 und 12–14 von Teil II angenommen. |  |  |  |  |
+| <sup>q</sup> Dieser Staat hat die Art. 7–9 und 12–15 von Teil II angenommen. |  |  |  |  |
+| <sup>r</sup> Dieser Staat hat die Art. 7, 8, 10, 12, 13 und 15 von Teil II angenommen. |  |  |  |  |
+| <sup>s</sup> Dieser Staat hat die Art. 8–10 und 12–15 von Teil II angenommen. |  |  |  |  |
 
 [^1]: AS 1988 886
-[^2]: [BS 14 27; AS 1962 1359, 1973 1669, 1975 2497, 1982 516, 1985 1773]
+[^2]: [BS 14 27; AS 1962 1359; 1973 1669; 1975 2497; 1982 516; 1985 1773]
 [^3]: SR 0.820.1
 [^4]: SR 0.820.1
-[^5]: [BS 14 27; AS 1962 1359, 1973 1669, 1975 2497, 1982 516, 1985 1773]
+[^5]: [BS 14 27; AS 1962 1359; 1973 1669; 1975 2497; 1982 516; 1985 1773]
 [^6]: SR 0.120
