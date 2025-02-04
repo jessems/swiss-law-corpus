@@ -4,28 +4,22 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Convenzione n. 122 del 9 luglio 1964 sulla politica dell'impiego, 1964"
 lang: "it"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20200715/it/xml/fedlex-data-admin-ch-eli-cc-2013-528-20200715-it-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250205/it/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250205-it-xml.xml"
 format: "akn"
 ---
 
 0.822.722.2
 
-RU **2013** 2499; FF **2012** 3751
+<sup></sup>RU **2013** 2499; FF **2012** 3751
 
 Traduzione
 
 Convenzione n. 122 <br>sulla politica dell’impiego, 1964
 
-Conclusa a Ginevra il 9 luglio 1964
+Conclusa a Ginevra il 9 luglio 1964<br>Approvata dall’Assemblea federale il 28 settembre 2012[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 febbraio 2013<br>Entrata in vigore per la Svizzera l’11 febbraio 2014
 
-Approvata dall’Assemblea federale il 28 settembre 2012[^1]
-
-Strumento di ratifica depositato dalla Svizzera l’11 febbraio 2013
-
-Entrata in vigore per la Svizzera l’11 febbraio 2014
-
-(Stato 15 luglio 2020)
+(Stato 5 febbraio 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -121,9 +115,9 @@ Il testo francese e il testo inglese della presente Convenzione fanno ugualmente
 
 (Seguono le firme)
 
-Campo d’applicazione il 15 luglio 2020
+Campo d’applicazione il 5 febbraio 2025
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 7 gennaio | 2009 | 7 gennaio | 2010 |
 | Algeria | 12 giugno | 1969 | 12 giugno | 1970 |
@@ -229,6 +223,7 @@ Campo d’applicazione il 15 luglio 2020
 | Trinidad e Tobago | 19 settembre | 2013 | 19 settembre | 2014 |
 | Tunisia | 17 febbraio | 1966 | 17 febbraio | 1967 |
 | Turchia | 13 dicembre | 1977 | 13 dicembre | 1978 |
+| Turkmenistan | 14 aprile | 2021 A | 14 aprile | 2022 |
 | Ucraina | 19 giugno | 1968 | 19 giugno | 1969 |
 | Uganda | 23 giugno | 1967 | 23 giugno | 1968 |
 | Ungheria | 18 giugno | 1969 | 18 giugno | 1970 |

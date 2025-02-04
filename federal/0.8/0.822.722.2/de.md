@@ -4,8 +4,8 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Übereinkommen Nr. 122 vom 9. Juli 1964 über die Beschäftigungspolitik, 1964"
 lang: "de"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20200715/de/xml/fedlex-data-admin-ch-eli-cc-2013-528-20200715-de-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250205/de/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250205-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2013
 
 In Kraft getreten für die Schweiz am 11. Februar 2014
 
-(Stand am 15. Juli 2020)
+(Stand am 5. Februar 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -35,7 +35,7 @@ geht davon aus, dass die Erklärung von Philadelphia die feierliche Verpflichtun
 
 dass es ferner gemäss der Erklärung von Philadelphia zu den Aufgaben der Internationalen Arbeitsorganisation gehört, die Auswirkungen der Wirtschafts- und Finanzpolitik auf die Beschäftigungspolitik im Hinblick auf das dort aufgestellte Hauptziel, dass «alle Menschen ungeachtet ihrer Rasse, ihres Glaubens und ihres Geschlechts ... das Recht» haben, «materiellen Wohlstand und geistige Entwicklung in Freiheit und Würde, in wirtschaftlicher Sicherheit und unter gleich günstigen Bedingungen zu erstreben», zu prüfen und in Erwägung zu ziehen; und
 
-dass ferner die Allgemeine Erklärung der Menschenrechte vorsieht, dass «jeder Mensch ... das Recht auf Arbeit, auf freie Berufswahl, auf angemessene und befriedigende Arbeitsbedingungen sowie auf Schutz gegen Arbeitslosigkeit» hat;
+dass ferner die Allgemeine Erklärung der Menschenrechte vorsieht, dass «jeder Mensch … das Recht auf Arbeit, auf freie Berufswahl, auf angemessene und befriedigende Arbeitsbedingungen sowie auf Schutz gegen Arbeitslosigkeit» hat;
 
 nimmt Kenntnis von den Bestimmungen der bestehenden internationalen Arbeitsübereinkommen und Empfehlungen, die mit der Beschäftigungspolitik unmittelbar zusammenhängen, insbesondere des Übereinkommens und der Empfehlung über die Arbeitsmarktverwaltung, 1948[^2], der Empfehlung betreffend die Berufsberatung, 1949, der Empfehlung betreffend die berufliche Ausbildung, 1962, und des Übereinkommens und der Empfehlung über Diskriminierung (Beschäftigung und Beruf), 1958[^3];
 
@@ -121,9 +121,9 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 15. Juli 2020
+Geltungsbereich am 5. Februar 2025
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 7. Januar | 2009 | 7. Januar | 2010 |
 | Algerien | 12. Juni | 1969 | 12. Juni | 1970 |
@@ -228,6 +228,7 @@ Geltungsbereich am 15. Juli 2020
 | Tschechische Republik | 1. Januar | 1993 | 1. Januar | 1994 |
 | Tunesien | 17. Februar | 1966 | 17. Februar | 1967 |
 | Türkei | 13. Dezember | 1977 | 13. Dezember | 1978 |
+| Turkmenistan | 14. April | 2021 B | 14. April | 2022 |
 | Uganda | 23. Juni | 1967 | 23. Juni | 1968 |
 | Ukraine | 19. Juni | 1968 | 19. Juni | 1969 |
 | Ungarn | 18. Juni | 1969 | 18. Juni | 1970 |
