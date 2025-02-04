@@ -4,8 +4,8 @@ sr: "0.822.722.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/544_563_561"
 title: "Convenzione n. 120 dell'8 luglio 1964 sull'igiene nel commercio e negli uffici (con raccomandazione)"
 lang: "it"
-version: "2010-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/544_563_561/20100818/it/xml/fedlex-data-admin-ch-eli-cc-1966-544_563_561-20100818-it-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/544_563_561/20250205/it/xml/fedlex-data-admin-ch-eli-cc-1966-544_563_561-20250205-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **1966** 561; FF **1965** I 581
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione n.120<br>sull’igiene nel commercio e negli uffici
 
-Conchiusa a Ginevra l’8 luglio 1964<br>Approvata dall’Assemblea federale il 20 settembre 1965[^2]<br>Ratificata dalla Svizzera con strumento depositato il 18 febbraio 1966<br>Entrata in vigore per la Svizzera il 18 febbraio 1967
+Conchiusa a Ginevra l’8 luglio 1964<br>Approvata dall’Assemblea federale il 20 settembre 1965[^1]<br>Ratificata dalla Svizzera con strumento depositato il 18 febbraio 1966<br>Entrata in vigore per la Svizzera il 18 febbraio 1967
 
-(Stato 18 agosto 2010)
+(Stato 5 febbraio 2025)
 
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
 
@@ -154,7 +154,7 @@ La disdetta avrà effetto soltanto un anno dopo la registrazione.
 
 ###### Art. 24
 
-Il Direttore generale dell’Ufficio internazionale del Lavoro informa compiutamente, per la registrazione, il Segretario generale delle Nazioni Unite, conformemente all’articolo 102 della Carta delle Nazioni Unite[^3], circa le ratificazioni e gli atti di disdetta che ha registrato, secondo gli articoli precedenti.
+Il Direttore generale dell’Ufficio internazionale del Lavoro informa compiutamente, per la registrazione, il Segretario generale delle Nazioni Unite, conformemente all’articolo 102 della Carta delle Nazioni Unite[^2], circa le ratificazioni e gli atti di disdetta che ha registrato, secondo gli articoli precedenti.
 
 ###### Art. 25
 
@@ -518,11 +518,12 @@ XXIV. Controllo dell’applicazione
 
 84. L’applicazione pratica di dette disposizioni deve essere assicurata dall’istituzione d’un sistema adeguato di sanzioni, se ciò è consentito dai mezzi usati per dare effetto alle disposizioni della presente raccomandazione.
 
-Campo d'applicazione il 18 agosto 2010
+Campo d’applicazione il 5 febbraio 2025
 
-| Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 12 giugno | 1969 | 12 giugno | 1970 |
+| Arabia Saudita | 7 dicembre | 2020 A | 7 dicembre | 2021 |
 | Azerbaigian | 19 maggio | 1992 S | 19 maggio | 1992 |
 | Belarus | 26 febbraio | 1968 | 26 febbraio | 1969 |
 | Belgio | 17 maggio | 1978 | 17 maggio | 1979 |
@@ -531,7 +532,7 @@ Campo d'applicazione il 18 agosto 2010
 | Bulgaria | 29 marzo | 1965 | 29 marzo | 1966 |
 | Ceca, Repubblica | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Cina |  |  |  |  |
-| [tab]Macao<sup>a</sup> <sup>b</sup> | 20 dicembre | 1999 | 20 dicembre | 1999 |
+| [tab]Macao <sup>a</sup> <sup>b</sup> | 20 dicembre | 1999 | 20 dicembre | 1999 |
 | Congo (Kinshasa) | 5 settembre | 1967 | 5 settembre | 1968 |
 | Costa Rica | 27 gennaio | 1966 | 27 gennaio | 1967 |
 | Cuba | 5 febbraio | 1971 | 5 febbraio | 1972 |
@@ -585,10 +586,9 @@ Campo d'applicazione il 18 agosto 2010
 | Uruguay | 6 settembre | 1995 | 6 settembre | 1996 |
 | Venezuela | 3 giugno | 1971 | 3 giugno | 1972 |
 | Vietnam | 3 ottobre | 1994 | 3 ottobre | 1995 |
-| <sup>a</sup> | Applicabile senza modifica. |  |  |  |
-| <sup>b</sup> | Dal 9 ago. al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della<br>dichiarazione cinese del 13 lug. la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |
-| <sup>c</sup> | La Conv. non s'applica alle Isole Féroé né alla Groenlandia. |  |  |  |
+| <sup>a</sup> Applicabile senza modifica. |  |  |  |  |
+| <sup>b</sup> Dal 9 ago. al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della<br>dichiarazione cinese del 13 lug. la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
+| <sup>c</sup> La Conv. non s'applica alle Isole Féroé né alla Groenlandia. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1966 560
-[^3]: RS 0.120
+[^1]: RU 1966 560
+[^2]: RS 0.120
