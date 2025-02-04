@@ -4,8 +4,8 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Convention n<sup>o</sup> 122 du 9 juillet 1964 sur la politique de l'emploi, 1964"
 lang: "fr"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20200715/fr/xml/fedlex-data-admin-ch-eli-cc-2013-528-20200715-fr-xml-2.xml"
+version: "2025-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20250205/fr/xml/fedlex-data-admin-ch-eli-cc-2013-528-20250205-fr-xml.xml"
 format: "akn"
 ---
 
@@ -17,31 +17,25 @@ Texte original
 
 Convention n<sup>o</sup> 122 <br>sur la politique de l’emploi, 1964
 
-Conclue à Genève le 9 juillet 1964
+Conclue à Genève le 9 juillet 1964<br>Approuvée par l’Assemblée fédérale le 28 septembre 2012[^1]<br>Instrument de ratification déposé par la Suisse le 11 février 2013<br>Entrée en vigueur pour la Suisse le 11 février 2014
 
-Approuvée par l’Assemblée fédérale le 28 septembre 2012[^1]
-
-Instrument de ratification déposé par la Suisse le 11 février 2013
-
-Entrée en vigueur pour la Suisse le 11 février 2014
-
-(Etat le 15 juillet 2020)
+(État le 5 février 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 17 juin 1964, en sa quarante-huitième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 17 juin 1964, en sa quarante-huitième session,
 
-considérant que la Déclaration de Philadelphie reconnaît l’obligation solennelle pour l’Organisation internationale du Travail de seconder la mise en oeuvre, parmi les différentes nations du monde, de programmes propres à réaliser la plénitude de l’emploi et l’élévation des niveaux de vie, et que le Préambule de la Constitution de l’Organisation prévoit la lutte contre le chômage et la garantie d’un salaire assurant des conditions d’existence convenables;
+considérant que la Déclaration de Philadelphie reconnaît l’obligation solennelle pour l’Organisation internationale du Travail de seconder la mise en oeuvre, parmi les différentes nations du monde, de programmes propres à réaliser la plénitude de l’emploi et l’élévation des niveaux de vie, et que le Préambule de la Constitution de l’Organisation prévoit la lutte contre le chômage et la garantie d’un salaire assurant des conditions d’existence convenables,
 
-considérant en outre qu’aux termes de la Déclaration de Philadelphie, il incombe à l’Organisation internationale du Travail d’examiner et de considérer les répercussions des politiques économiques et financières sur la politique de l’emploi, à la lumière de l’objectif fondamental selon lequel «tous les êtres humains, quels que soient leur race, leur croyance ou leur sexe, ont le droit de poursuivre leur progrès matériel et leur développement spirituel dans la liberté et la dignité, dans la sécurité économique et avec des chances égales»;
+considérant en outre qu’aux termes de la Déclaration de Philadelphie, il incombe à l’Organisation internationale du Travail d’examiner et de considérer les répercussions des politiques économiques et financières sur la politique de l’emploi, à la lumière de l’objectif fondamental selon lequel «tous les êtres humains, quels que soient leur race, leur croyance ou leur sexe, ont le droit de poursuivre leur progrès matériel et leur développement spirituel dans la liberté et la dignité, dans la sécurité économique et avec des chances égales»,
 
-considérant que la Déclaration universelle des droits de l’homme prévoit que «toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage»;
+considérant que la Déclaration universelle des droits de l’homme prévoit que «toute personne a droit au travail, au libre choix de son travail, à des conditions équitables et satisfaisantes de travail et à la protection contre le chômage»,
 
-notant les termes des conventions et recommandations internationales du travail existantes qui sont directement en rapport avec la politique de l’emploi, et en particulier la convention et la recommandation sur le service de l’emploi, 1948[^2], la recommandation sur l’orientation professionnelle, 1949, la recommandation sur la formation professionnelle, 1962, ainsi que la convention et la recommandation concernant la discrimination (emploi et profession), 1958[^3];
+notant les termes des conventions et recommandations internationales du travail existantes qui sont directement en rapport avec la politique de l’emploi, et en particulier la convention et la recommandation sur le service de l’emploi, 1948[^2], la recommandation sur l’orientation professionnelle, 1949, la recommandation sur la formation professionnelle, 1962, ainsi que la convention et la recommandation concernant la discrimination (emploi et profession), 1958[^3],
 
-considérant que ces instruments devraient être placés dans le contexte plus large d’un programme international visant à assurer l’expansion économique fondée sur le plein emploi, productif et librement choisi;
+considérant que ces instruments devraient être placés dans le contexte plus large d’un programme international visant à assurer l’expansion économique fondée sur le plein emploi, productif et librement choisi,
 
-après avoir décidé d’adopter diverses propositions relatives à la politique de l’emploi qui sont comprises dans la huitième question à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à la politique de l’emploi qui sont comprises dans la huitième question à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
@@ -121,7 +115,7 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 15 juillet 2020
+Champ d’application le 5 février 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -231,6 +225,7 @@ Champ d’application le 15 juillet 2020
 | Togo | 30 mars | 2012 | 30 mars | 2013 |
 | Trinité-et-Tobago | 19 septembre | 2013 | 19 septembre | 2014 |
 | Tunisie | 17 février | 1966 | 17 février | 1967 |
+| Turkménistan | 14 avril | 2021 A | 14 avril | 2022 |
 | Turquie | 13 décembre | 1977 | 13 décembre | 1978 |
 | Ukraine | 19 juin | 1968 | 19 juin | 1969 |
 | Uruguay | 2 juin | 1977 | 2 juin | 1978 |
