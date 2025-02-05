@@ -1,104 +1,54 @@
 ---
 jurisdiction: "BS"
 number: "571.300"
-title: "Verordnung betreffend Vollzug der Bundesverordnung über das militärische Kontrollwesen"
+title: "Verordnung über die Disziplinarstrafgewalt in der Militärverwaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/240263/de"
+version: "2025-02-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/571.300/versions/6557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4331"
-format: "pdf"
+format: "lexwork"
 ---
 
-Militärisches Kontrollwesen: Verordnung
-
 571.300
 
-Verordnung betreffend Vollzug der Bundesverordnung über das
-militärische Kontrollwesen
-Vom 9. Dezember 2008 (Stand 1. Januar 2009)
+Verordnung über die Disziplinarstrafgewalt in der Militärverwaltung
+
+Vom 28. Januar 2025 (Stand 6. Februar 2025)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 189 Abs. 5, 191 Abs. 5, 198 Abs. 2 und 206 Abs. 2 lit. d des Militärstrafgesetzes
-(MStG) vom 13. Juni 1927 1) und Art. 39 lit. a der Bundesverordnung über das militärische Kontrollwesen (VmK) vom 10. Dezember 2004 2),
+
+gestützt auf Art. 189, 192 Abs. 1, 195 Abs. 4, 198 Abs. 2 und 206 Abs. 2 lit. d des Militärstrafgesetzes (MStG) vom 13. Juni 1927[^1], unter Verweis auf seine Erläuterungen Nr. P250066,
+
 beschliesst:
-§ 1
-Zur erstinstanzlichen Bestrafung (Art. 39 lit. a VmK) mit Verweis, Busse, Arrest und zur Umwandlung von Bussen in Arrest ist das Kreiskommando Basel-Stadt zuständig.
-1
 
-§ 2
-Als Beschwerdeinstanz (Art. 206 Abs. 2 lit. d MStG) gegen Strafverfügungen und Verfügungen über
-Umwandlung von Bussen in Arrest wird der Bereichsleiter Rettung Basel-Stadt bezeichnet.
-1
+###### § 1
 
-§ 3
-Zuständig zum Vollzug der Disziplinarstrafen (Art. 198 Abs. 2 MStG), zur Festsetzung der Fristen,
-zur Einleitung der Betreibung und zur Umwandlung der Bussen (Art. 189 Abs. 5 und Art. 191 MStG)
-in Arrest ist in Verbindung mit Art. 39 lit. a VmK das Kreiskommando Basel-Stadt.
-1
+<sup>1</sup> Das Kreiskommando Basel-Stadt ist zuständig für die erstinstanzliche Disziplinarbestrafung gemäss Art. 195 Abs. 4 und 198 Abs. 2 MStG mit Verweis, Disziplinarbusse und Arrest sowie für die Umwandlung von Disziplinarbussen in Arrest.
 
-Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit der Änderung des Organisationsgesetzes rückwirkend auf den 1. Januar 2009 wirksam. 3) Auf den gleichen Zeitpunkt wird der Beschluss
-des Regierungsrates betreffend kantonale Zuständigkeitsvorschriften zur Verordnung des Bundesrates
-über das militärische Kontrollwesen vom 8. Januar 1980 aufgehoben.
+###### § 2
 
-1)
-2)
-3)
+<sup>1</sup> Die Bereichsleitung Rettung Basel-Stadt wird als Beschwerdeinstanz gemäss Art. 206 Abs. 2 lit. d MStG gegen eine Disziplinarstrafverfügung und Verfügungen über die Umwandlung einer Disziplinarbusse in Arrest bezeichnet.
 
-SR 321.0.
-SR 511.22.
-Publiziert am 14. 3. 2009.
+###### § 3
 
-1
+<sup>1</sup> Das Kreiskommando Basel-Stadt ist zuständig für den Vollzug der Disziplinarstrafen gemäss Art. 198 Abs. 2 MStG, für die Festsetzung der Fristen, für die Einleitung der Betreibung und für die Umwandlung der Disziplinarbussen in Arrest gemäss Art. 189 Abs. 5 und 6 sowie Art. 192 Abs. 1 MStG.
 
-571.300
+*Schlussbestimmung*
 
-Militärisches Kontrollwesen: Verordnung
+Diese Verordnung ist zu publizieren; sie tritt am fünften Tag nach der Publikation in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Vollzug der Bundesverordnung über das militärische Kontrollwesen vom 9. Dezember 2008 aufgehoben.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+KB 01.02.2025
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.01.2025 | 06.02.2025 | Erlass | Erstfassung | KB 01.02.2025 |
 
-Änderung
+# Änderungstabelle - Nach Artikel
 
-Fundstelle
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.01.2025 | 06.02.2025 | Erstfassung | KB 01.02.2025 |
 
-09.12.2008
-
-01.01.2009
-
-Erlass
-
-Erstfassung
-
-KB 14.03.2009
-
-2
-
-571.300
-
-Militärisches Kontrollwesen: Verordnung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-09.12.2008
-
-01.01.2009
-
-Erstfassung
-
-KB 14.03.2009
-
-3
+[^1]: SR 321.0.
