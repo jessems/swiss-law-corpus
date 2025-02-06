@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/16"
 title: "Verordnung des EDI vom 23. Dezember 2024 über das Förderungskonzept zur Verlagsförderung"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250201-de-xml-1.xml"
+version: "2025-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250207/de/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250207-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI <br>über das Förderungskonzept zur Verlagsförderung
 
-vom 23. Dezember 2024 (Stand am 1. Februar 2025)
+vom 23. Dezember 2024 (Stand am 7. Februar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -72,7 +72,7 @@ Von der Förderung ausgeschlossen sind:
 
 <sup>2</sup> Die Strukturbeiträge betragen pro Kalenderjahr mindestens 10 000 Franken und höchstens 60 000 Franken.
 
-<sup>3</sup> Die Förderbeiträge für Projekte von überregionaler Bedeutung betragen höchstens 175 000 Franken pro Jahr.
+<sup>3</sup> Die Förderbeiträge für Projekte von überregionaler Bedeutung betragen höchstens 175 000 Franken pro Kalenderjahr.[^2]
 
 ###### Art. 5 Referenzerlös und seine Gewichtung
 
@@ -125,11 +125,12 @@ Die Empfänger von Strukturbeiträgen sind verpflichtet:
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 13. März 2020[^2] über das Förderungskonzept zur Verlagsförderung wird aufgehoben.
+Die Verordnung des EDI vom 13. März 2020[^3] über das Förderungskonzept zur Verlagsförderung wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2025 in Kraft.
 
 [^1]: SR 442.1
-[^2]: [AS 2020 1171]
+[^2]: Berichtigung vom 7. Febr. 2025 (AS 2025 90).
+[^3]: [AS 2020 1171]

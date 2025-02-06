@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/16"
 title: "Ordinanza del DFI del 23 dicembre 2024 concernente il regime di promozione in favore delle case editrici"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250201-it-xml-1.xml"
+version: "2025-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250207/it/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250207-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI <br>concernente il regime di promozione in favore delle case editrici
 
-del 23 dicembre 2024 (Stato 1° febbraio 2025)
+del 23 dicembre 2024 (Stato 7 febbraio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -72,7 +72,7 @@ Sono escluse dalla promozione:
 
 <sup>2</sup> I contributi strutturali ammontano a un minimo di 10 000 franchi e a un massimo di 60 000 franchi per anno civile.
 
-<sup>3</sup> I contributi d’incentivazione per progetti d’importanza sovraregionale ammontano a un massimo di 175 000 franchi per anno civile.
+<sup>3</sup> I contributi d’incentivazione per progetti d’importanza sovraregionale ammontano a un massimo di 175 000 franchi per anno civile.[^2]
 
 ###### Art. 5 Cifra d’affari di riferimento e sua ponderazione
 
@@ -125,11 +125,12 @@ I beneficiari di contributi strutturali sono tenuti a:
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 13 marzo 2020[^2] concernente il regime di promozione in favore delle case editrici è abrogata.
+L’ordinanza del DFI del 13 marzo 2020[^3] concernente il regime di promozione in favore delle case editrici è abrogata.
 
 ###### Art. 10 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2025.
 
 [^1]: RS 442.1
-[^2]: [RU 2020 1171]
+[^2]: La correzione del 7 feb. 2025 concerne soltanto i testi tedesco e francese (RU 2025 90).
+[^3]: [RU 2020 1171]

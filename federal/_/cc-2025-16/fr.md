@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/16"
 title: "Ordonnance du DFI du 23 décembre 2024 instituant un régime d’encouragement des maisons d’édition"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250201-fr-xml-1.xml"
+version: "2025-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250207/fr/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250207-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI <br>instituant un régime d’encouragement des maisons d’édition
 
-du 23 décembre 2024 (État le 1<sup>er</sup> février 2025)
+du 23 décembre 2024 (État le 7 février 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -72,7 +72,7 @@ Ne peuvent bénéficier d’un soutien:
 
 <sup>2</sup> Les contributions structurelles s’élèvent à 10 000 francs au minimum et à 60 000 francs au maximum par année civile.
 
-<sup>3</sup> Les contributions à des projets d’importance suprarégionale s’élèvent à 175 000 francs par an.
+<sup>3</sup> Les contributions à des projets d’importance suprarégionale s’élèvent à 175 000 francs au maximum par année civile.[^2]
 
 ###### Art. 5 Chiffre d’affaires de référence et pondération
 
@@ -125,11 +125,12 @@ Les bénéficiaires des contributions structurelles sont tenus:
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 13 mars 2020 instituant un régime d’encouragement des maisons d’édition[^2] est abrogée.
+L’ordonnance du DFI du 13 mars 2020 instituant un régime d’encouragement des maisons d’édition[^3] est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2025.
 
 [^1]: RS 442.1
-[^2]: [RO 2020 1171]
+[^2]: Erratum du 7 fév. 2025 (RO 2025 90).
+[^3]: [RO 2020 1171]
