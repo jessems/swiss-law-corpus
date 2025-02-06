@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Ordonnance du 1er novembre 2023 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng)"
 short: "OEng"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250101-fr-xml-2.xml"
+version: "2025-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250207/fr/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250207-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la mise en circulation des engrais
 
 (Ordonnance sur les engrais, OEng)
 
-du 1<sup>er</sup> novembre 2023 (État le 1<sup>er</sup> janvier 2025)
+du 1<sup>er</sup> novembre 2023 (État le 7 février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -613,6 +613,8 @@ Les PFC 1 à 7 correspondent à celles définies dans l’annexe I du règlement
     - i. Engrais inorganique liquide simple à macroélément
     - ii. Engrais inorganique liquide composé à macroéléments
 - II. Engrais inorganique à oligo-éléments
+  - a) Engrais inorganique simple à oligo-élément
+  - b) Engrais inorganique composé à oligo-éléments
 
 ### 2. Amendement minéral basique
 
