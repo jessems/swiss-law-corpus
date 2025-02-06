@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Verordnung vom 1. November 2023 über das Inverkehrbringen von Düngern (Düngerverordnung, DüV)"
 short: "DüV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250101-de-xml-2.xml"
+version: "2025-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250207/de/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250207-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Inverkehrbringen von Düngern
 
 (Düngerverordnung, DüV)
 
-vom 1. November 2023 (Stand am 1. Januar 2025)
+vom 1. November 2023 (Stand am 7. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -613,6 +613,8 @@ Die PFC 1–7 entsprechen den in Anhang I der Verordnung (EU) 2019/1009[^42] fes
     - i. Flüssiger anorganischer Einnährstoff-Makronährstoff-Dünger
     - ii. Flüssiger anorganischer Mehrnährstoff-Makronährstoff-Dünger
 - II. Anorganischer Spurennährstoff-Dünger
+  - a) Anorganischer Einnährstoff-Spurennährstoff-Dünger
+  - b) Anorganischer Mehrnährstoff-Spurennährstoff-Dünger
 
 ### 2. Kalkdünger
 
@@ -640,7 +642,7 @@ Die PFC 1–7 entsprechen den in Anhang I der Verordnung (EU) 2019/1009[^42] fes
 
 ### 101. Recyclingdünger
 
-- A.
+- A. Kompost
 - B. Gärgut
 - I. Festes Gärgut
 - II. Flüssiges Gärgut
