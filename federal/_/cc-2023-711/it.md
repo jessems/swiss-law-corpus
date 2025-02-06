@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Ordinanza del 1° novembre 2023 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250101-it-xml-2.xml"
+version: "2025-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250207/it/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250207-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla messa in commercio di concimi
 
 (Ordinanza sui concimi, OCon)
 
-del 1° novembre 2023 (Stato 1° gennaio 2025)
+del 1° novembre 2023 (Stato 7 febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -613,6 +613,8 @@ Le PFC da 1 a 7 corrispondono a quelle definite nell’allegato I del regolament
     - i. Concime inorganico liquido semplice a base di macroelementi
     - ii. Concime inorganico liquido composto a base di macroelementi
 - II. Concime inorganico a base di microelementi
+  - a) Concime inorganico semplice a base di microelementi
+  - b) Concime inorganico composto a base di microelementi
 
 ### 2. Ammendante minerale basico
 
@@ -2178,5 +2180,5 @@ I seguenti atti normativi sono modificati come segue:
 [^51]: RS 919.117.71
 [^52]: RS 814.81
 [^53]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^54]: [RU 2001 522; 2003 940 all. n. 3, 4793 n. I 7, 4923; 2005 2695 n. II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2]
+[^54]: [RU 2001 522; 2003 940 all. n. 3, 4793 cifra I n. 7, 4923; 2005 2695 cifra II n. 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2]
 [^55]: Le mod. possono essere consultate alla RU 2023 711.
