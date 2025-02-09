@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250101-de-xml-5.xml"
+version: "2025-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250210/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250210-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. Januar 2025)
+vom 16. Januar 2019 (Stand am 10. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -287,7 +287,7 @@ Anhang 1
 | a. um 1– 5 km/h | [tab]40 |
 | b. um 6–10 km/h | [tab]120 |
 | c. um 11–15 km/h | [tab]250 |
-| 2. Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter Höchstgeschwindigkeit nach Abzug der vom ASTRA festgelegten Geräte- und Messunsicherheit ausserorts und auf Autostrassen (Art. 27 Abs. 1 SVG; Art. 4*a* Abs. 1 und Art. 5 VRV; Art. 22 Abs. 1 SSV) | [tab] |
+| 2. Überschreiten allgemeiner, fahrzeugbedingter oder signalisierter Höchstgeschwindigkeit nach Abzug der vom ASTRA festgelegten Geräte- und Messunsicherheit ausserorts und auf Autostrassen (Art. 27 Abs. 1 SVG; Art. 4*a* Abs. 1 und Art. 5 VRV; Art. 22 Abs. 1 SSV) |  |
 | a. um 1– 5 km/h | [tab]40 |
 | b. um 6–10 km/h | [tab]100 |
 | c. um 11–15 km/h | [tab]160 |
@@ -525,8 +525,6 @@ Anhang 1
 | 3. den erforderlichen Rückspiegel bei Motorfahrrädern (Art. 179*b* Abs. 1 VTS) | 20 |
 | 4. den erforderlichen Geschwindigkeitsmesser <br>(Art. 178*b*Abs. 3 und 222*q* VTS) | 20 |
 | 704. Mangelhafter Zustand des Reifens (Art. 175 Abs. 1, 178 Abs. 2 und 214 Abs. 1 VTS) pro Rad | 20 |
-| [tab] |  |
-| [tab] |  |
 | 8. Mitfahrerinnen und Mitfahrer |  |
 | 800. Nichttragen |  |
 | 1. der Sicherheitsgurten durch die Mitfahrerin oder den Mitfahrer (Art. 3*a* Abs. 1 VRV) | 60 |
@@ -577,8 +575,8 @@ Anhang 2
 | III. Bundesgesetz vom 19. Dezember 1986[^17] gegen den unlauteren Wettbewerb (UWG) |  |
 | 3001. Verletzung der Pflicht zur Preisbekanntgabe oder zur Grundpreisbekanntgabe (Art. 24 Abs. 1 Bst. a und Abs. 2 UWG) | [tab]200 |
 | III<sup>bis</sup>. Bundesgesetz vom 29. September 2023[^18] über das Verbot der Verhüllung des Gesichts (BVVG) |  |
-| 3001<sup>bis</sup>. Verhüllen oder Verbergen des Gesichts an öffentlichen oder privaten Orten, die der Allgemeinheit zur entgeltlichen oder unentgeltlichen Nutzung offenstehen, ohne dass eine Ausnahme nach Artikel 2 Absatz 2 BVVG vorliegt (Art. 2 Abs. 1 und 2 sowie Art. 3 Abs. 1 BVVG) | 100 |
-| 3002<sup>bis</sup>. Unbewilligtes Verhüllen des Gesichts an öffentlichen Orten (Art. 2 Abs. 1 und 3 sowie Art. 3 Abs. 1 BVVG) | 100 |
+| 3101. Verhüllen oder Verbergen des Gesichts an öffentlichen oder privaten Orten, die der Allgemeinheit zur entgeltlichen oder unentgeltlichen Nutzung offenstehen, ohne dass eine Ausnahme nach Artikel 2 Absatz 2 BVVG vorliegt (Art. 2 Abs. 1 und 2 sowie Art. 3 Abs. 1 BVVG) | 100 |
+| 3102. Unbewilligtes Verhüllen des Gesichts an öffentlichen Orten (Art. 2 Abs. 1 und 3 sowie Art. 3 Abs. 1 BVVG) | 100 |
 | IV. Bundesgesetz vom 1. Juli 1966[^19] über den Natur- und Heimatschutz (NHG) |  |
 | 4001. Unberechtigtes Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf Stück wildlebender Pflanzen der in Anhang 2 zur NHV[^20] aufgeführten Arten (Art. 24*a* Abs. 1 Bst. b NHG, Art. 20 Abs. 1 und 5 NHV) | [tab]100 |
 | V. Waffengesetz vom 20. Juni 1997[^21] (WG) |  |
@@ -588,7 +586,7 @@ Anhang 2
 | 6001. Benützung einer Nationalstrasse erster oder zweiter Klasse ohne die für die Abgabeperiode erforderliche Vignette (Art. 14 Abs. 1 i. V. m. Art. 6*a*–7*a* und 8 NSAG). | 200 |
 | 6002. Benützung einer Nationalstrasse erster oder zweiten Klasse mit einer für die Abgabeperiode erforderlichen Klebevignette, die nicht oder nicht an der vorgeschriebenen Stelle direkt am Fahrzeug aufgeklebt ist oder die beschädigt ist (Art. 14 Abs. 1 i. V. m. Art. 6*a*, 7 und 8 NSAG). | 200 |
 | VII. Bundesgesetz vom 3. Oktober 1975[^23] über die Binnenschifffahrt (BSG) |  |
-| **1.****Administrative Bestimmungen** | [tab] |
+| **1.****Administrative Bestimmungen** |  |
 | 7100. Nichtmitführen der erforderlichen Ausweise oder Urkunden (Art. 45 und 46 BSG, Art. 8 BSV[^24], Art. 1.06 BSO[^25]) |  |
 | 1. Nichtmitführen des erforderlichen Führerausweises oder Schifferpatentes (Art. 45 BSG, Art. 8 BSV, Art. 1.06 BSO) | 20 |
 | 2. Nichtmitführen des Schiffsausweises oder der Zulassungsurkunde (Art. 46 BSG, Art. 8 BSV, Art. 1.06 BSO) | 20 |
@@ -677,8 +675,8 @@ Anhang 2
 | XII. Jagdgesetz vom 20. Juni 1986[^33] (JSG) |  |
 | 12001. Betreten von Jagdgebieten ohne ausreichenden Grund mit einer Schusswaffe (Art. 18 Abs. 1 Bst. b und Abs. 3 JSG) | [tab]200 |
 | 12002. Wildernlassen von Hunden (Art. 18 Abs. 1 Bst. d und Abs. 3 JSG) | [tab]150 |
-| 12003. Betreten oder Befahren von Ruhezonen für Wildtiere ausserhalb der bezeichneten Routen und Wege (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 4<sup>ter</sup> JSV[^34]) | [tab]150 |
-| 12004. Missachtung der Leinenpflicht in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c VEJ[^35]) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c WZVV[^36]) | [tab]150 |
+| 12003. Betreten oder Befahren von Ruhezonen für Wildtiere ausserhalb der bezeichneten Routen und Wege (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 4*e*[^34] JSV[^35]) | [tab]150 |
+| 12004. Missachtung der Leinenpflicht in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c VEJ[^36]) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c WZVV[^37]) | [tab]150 |
 | 12005. Freies Zelten oder Campieren in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. e VEJ) | [tab]150 |
 | 12006. Betrieb von zivilen, unbemannten Luftfahrzeugen in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. f<sup>bis</sup> VEJ) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. f<sup>bis</sup> WZVV) | [tab]150 |
 | 12007. Skifahren ausserhalb von markierten Pisten, Routen oder Loipen in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. g VEJ) | [tab]150 |
@@ -686,11 +684,11 @@ Anhang 2
 | 12009. Fahren mit Drachensegelbrettern oder ähnlichen Geräten und Betreiben von Modellbooten in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. g WZVV) | [tab]150 |
 | 12010. Füttern von wildlebenden Tieren und das Einrichten von Salzlecken in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> VEJ) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> WZVV) | [tab]150 |
 | 12011. Nichtmitführen der vorgeschriebenen Ausweise während der Jagd (Art. 18 Abs. 4 JSG), je fehlender Ausweis | [tab]20 |
-| XIII. Bundesgesetz vom 21. Juni 1991[^37] über die Fischerei (BGF) |  |
-| 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^38]), je Fisch <br>oder Krebs | [tab]100 |
+| XIII. Bundesgesetz vom 21. Juni 1991[^38] über die Fischerei (BGF) |  |
+| 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^39]), je Fisch <br>oder Krebs | [tab]100 |
 | 13002. Unterschreiten der Fangmindestmasse (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2 Abs. 1 und 4 VBGF), je Fisch oder Krebs | [tab]100 |
 | 13003. Missachtung von Fangverboten (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2*a* VBGF), je Fisch oder Krebs | [tab]150 |
-| XIV. Bundesgesetz vom 23. März 2001[^39] über das Gewerbe der Reisenden |  |
+| XIV. Bundesgesetz vom 23. März 2001[^40] über das Gewerbe der Reisenden |  |
 | 14001. Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 Bst. b und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
@@ -703,7 +701,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^40]
+…[^41]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -738,10 +736,11 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^31]: SR 818.31
 [^32]: SR 921.0
 [^33]: SR 922.0
-[^34]: Jagdverordnung vom 29. Febr. 1988 (SR 922.01)
-[^35]: V vom 30. Sept. 1991 über die eidgenössischen Jagdbanngebiete (SR 922.31)
-[^36]: V vom 21. Jan. 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (SR 922.32)
-[^37]: SR 923.0
-[^38]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
-[^39]: SR 943.1
-[^40]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^34]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Feb. 2025 angepasst.
+[^35]: Jagdverordnung vom 29. Febr. 1988 (SR 922.01)
+[^36]: V vom 30. Sept. 1991 über die eidgenössischen Jagdbanngebiete (SR 922.31)
+[^37]: V vom 21. Jan. 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (SR 922.32)
+[^38]: SR 923.0
+[^39]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
+[^40]: SR 943.1
+[^41]: Die Änderungen können unter AS 2019 529 konsultiert werden.
