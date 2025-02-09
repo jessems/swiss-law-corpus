@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250101-it-xml-5.xml"
+version: "2025-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250210/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250210-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° gennaio 2025)
+del 16 gennaio 2019 (Stato 10 febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -287,7 +287,7 @@ Allegato 1
 | a. da 1 a 5 km/h | [tab]40 |
 | b. da 6 a 10 km/h | [tab]120 |
 | c. da 11 a 15 km/h | [tab]250 |
-| 2. Superamento, fuori delle località e su una semiautostrada, della velocità massima consentita, fissata a titolo generale o per taluni generi di veicoli, dopo la detrazione del margine di incertezza dovuto alla misura e agli apparecchi definito dall’USTRA (art. 27 cpv. 1 LCStr; art. 4*a* cpv. 1 e 5 ONC; art. 22 cpv. 1 OSStr) | [tab] |
+| 2. Superamento, fuori delle località e su una semiautostrada, della velocità massima consentita, fissata a titolo generale o per taluni generi di veicoli, dopo la detrazione del margine di incertezza dovuto alla misura e agli apparecchi definito dall’USTRA (art. 27 cpv. 1 LCStr; art. 4*a* cpv. 1 e 5 ONC; art. 22 cpv. 1 OSStr) |  |
 | a. da 1 a 5 km/h | [tab]40 |
 | b. da 6 a 10 km/h | [tab]100 |
 | c. da 11 a 15 km/h | [tab]160 |
@@ -575,8 +575,8 @@ Allegato 2
 | III. Legge federale del 19 dicembre 1986[^17] contro la concorrenza sleale (LCSl) |  |
 | 3001. Violazione dell’obbligo d’indicare i prezzi o il prezzo unitario (art. 24 cpv. 1 lett. a e cpv. 2 LCSl) | [tab]200 |
 | III<sup>bis</sup>. Legge federale del 29 settembre 2023[^18] sul divieto di dissimulare il viso (LDDV) |  |
-| 3001<sup>bis</sup>. Dissimulazione del viso nei luoghi pubblici o privati aperti alla collettività gratuitamente o a pagamento, a meno che sussista una delle eccezioni di cui all’articolo 2 capoverso 2 LDDV (art. 2 cpv. 1 e 2 nonché art. 3 cpv. 1 LDDV) | 100 |
-| 3002<sup>bis</sup>. Dissimulazione del viso senza autorizzazione in luoghi pubblici (art. 2 cpv. 1 e 3 nonché art. 3 cpv. 1 LDDV) | 100 |
+| 3101. Dissimulazione del viso nei luoghi pubblici o privati aperti alla collettività gratuitamente o a pagamento, a meno che sussista una delle eccezioni di cui all’articolo 2 capoverso 2 LDDV (art. 2 cpv. 1 e 2 nonché art. 3 cpv. 1 LDDV) | 100 |
+| 3102. Dissimulazione del viso senza autorizzazione in luoghi pubblici (art. 2 cpv. 1 e 3 nonché art. 3 cpv. 1 LDDV) | 100 |
 | IV. Legge federale del 1° luglio 1966[^19] sulla protezione della natura e del paesaggio (LPN) |  |
 | 4001. Raccogliere, dissotterrare, sradicare, trasportare, offrire in vendita, vendere, acquistare o distruggere, senza autorizzazione, non più di cinque esemplari di piante selvatiche delle specie designate nell’allegato 2 OPN[^20] (art. 24*a* cpv. 1 lett. b LPN, art. 20 cpv. 1 e 5 OPN) | [tab]100 |
 | V. Legge del 20 giugno 1997[^21] sulle armi (LArm) |  |
@@ -586,7 +586,7 @@ Allegato 2
 | 6001. Utilizzo di una strada nazionale di prima o di seconda classe senza il contrassegno necessario per il periodo di tassazione (art. 14 cpv. 1 in combinato disposto con art. 6*a*–7*a* e 8 LUSN). | 200 |
 | 6002. Utilizzo di una strada nazionale di prima o di seconda classe con il contrassegno adesivo necessario per il periodo di tassazione non incollato direttamente sul veicolo oppure non al posto prescritto o danneggiato (art. 14 cpv. 1 in combinato disposto con art. 6*a*, 7 e 8 LUSN). | 200 |
 | VII. Legge federale del 3 ottobre 1975[^23] sulla navigazione interna (LNI) |  |
-| **1.****Disposizioni amministrative** | [tab] |
+| **1.****Disposizioni amministrative** |  |
 | 7100. Omissione di tenere a bordo i documenti necessari (art. 45 e 46 LNI, art. 8 ONI[^24], art. 1.06 RNC[^25]) |  |
 | 1. Omissione di tenere a bordo la licenza di condurre necessaria (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
 | 2. Omissione di tenere a bordo la licenza di navigazione o il documento d’ammissione (art. 46 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
@@ -675,8 +675,8 @@ Allegato 2
 | XII. Legge del 20 giugno 1986[^33] sulla caccia (LCP) |  |
 | 12001. Entrare, senza un motivo sufficiente, in una zona di caccia muniti di un’arma da tiro (art. 18 cpv. 1 lett. b e cpv. 3 LCP) | [tab]200 |
 | 12002. Lasciare cacciare cani (art. 18 cpv. 1 lett. d e cpv. 3 LCP) | [tab]150 |
-| 12003. Accedere a o circolare in zone di tranquillità per la selvaggina al di fuori dei percorsi e sentieri utilizzabili (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 4<sup>ter</sup> OCP[^34]) | [tab]150 |
-| 12004. Inosservanza dell’obbligo di tenere i cani al guinzaglio in zone di tranquillità per la selvaggina, in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c OBAF[^35]) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c ORUAM[^36]) | [tab]150 |
+| 12003. Accedere a o circolare in zone di tranquillità per la selvaggina al di fuori dei percorsi e sentieri utilizzabili (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 4*e*[^34] OCP[^35]) | [tab]150 |
+| 12004. Inosservanza dell’obbligo di tenere i cani al guinzaglio in zone di tranquillità per la selvaggina, in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c OBAF[^36]) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. c ORUAM[^37]) | [tab]150 |
 | 12005. Piantare tende o campeggiare in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. e OBAF) | [tab]150 |
 | 12006. Circolazione di aeromobili civili senza occupanti in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. f<sup>bis</sup> OBAF) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. f<sup>bis</sup> ORUAM) | [tab]150 |
 | 12007. Attività sciatoria fuori delle strade, delle piste e degli itinerari segnalati in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. g OBAF) | [tab]150 |
@@ -684,11 +684,11 @@ Allegato 2
 | 12009. Pratica del kitesurf o impiego di attrezzature analoghe come pure pratica del modellismo navale in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. g ORUAM) | [tab]150 |
 | 12010. Foraggiamento di animali selvatici e posa di lecche saline in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. b<sup>bis</sup> OBAF) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. b<sup>bis</sup> ORUAM) | [tab]150 |
 | 12011. Omissione di recare seco i documenti prescritti durante la caccia (art. 18 cpv. 4 LCP) per documento mancante | [tab]20 |
-| XIII. Legge federale del 21 giugno 1991[^37] sulla pesca (LFSP) |  |
-| 13001. Pesca di pesci o gamberi durante il periodo protetto (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 1 cpv. 1–3 OLFP[^38], per pesce o gambero | [tab]100 |
+| XIII. Legge federale del 21 giugno 1991[^38] sulla pesca (LFSP) |  |
+| 13001. Pesca di pesci o gamberi durante il periodo protetto (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 1 cpv. 1–3 OLFP[^39], per pesce o gambero | [tab]100 |
 | 13002. Inosservanza della lunghezza minima del pescato (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 2 cpv. 1 e 4 OLFP), per pesce o gambero | [tab]100 |
 | 13003. Inosservanza dei divieti di pesca (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 2*a* OLFP), per pesce o gambero | [tab]150 |
-| XIV. Legge federale del 23 marzo 2001[^39] sul commercio ambulante |  |
+| XIV. Legge federale del 23 marzo 2001[^40] sul commercio ambulante |  |
 | 14001. Esercizio del commercio ambulante senza autorizzazione (art. 14 cpv. 1 lett. b e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14002. Offerta di merci o servizi la cui vendita nell’ambito del commercio ambulante infrange limitazioni o divieti (art. 14 cpv. 1 lett. e e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |
@@ -701,7 +701,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^40]
+...[^41]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -736,10 +736,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^31]: RS 818.31
 [^32]: RS 921.0
 [^33]: RS 922.0
-[^34]: O del 29 feb. 1988 sulla caccia (RS 922.01).
-[^35]: O del 30 set. 1991 sulle bandite federali (RS 922.31).
-[^36]: O del 21 gen. 1991 sulle riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori (RS 922.32).
-[^37]: RS 923.0
-[^38]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
-[^39]: RS 943.1
-[^40]: Le mod. possono essere consultate alla RU 2019 529.
+[^34]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° feb. 2025.
+[^35]: O del 29 feb. 1988 sulla caccia (RS 922.01).
+[^36]: O del 30 set. 1991 sulle bandite federali (RS 922.31).
+[^37]: O del 21 gen. 1991 sulle riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori (RS 922.32).
+[^38]: RS 923.0
+[^39]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
+[^40]: RS 943.1
+[^41]: Le mod. possono essere consultate alla RU 2019 529.

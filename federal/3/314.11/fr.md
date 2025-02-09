@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250101-fr-xml-5.xml"
+version: "2025-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250210/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250210-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (État le 1<sup>er</sup> janvier 2025)
+du 16 janvier 2019 (État le 10 février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -319,7 +319,7 @@ Annexe 1
 | 18. «Interdiction de faire demi-tour» (2.46; art. 27, al. 1, LCR et art. 27, al. 1, OSR) | 100 |
 | 19. «Chaînes à neige obligatoires» (2.48; art. 27, al. 1, LCR et art. 29, al. 1, OSR) | 100 |
 | 20. «Zone piétonne» (2.59.3; art. 27, al. 1, LCR et art. 22*c*, al. 1, OSR) | 100 |
-| 21. «Piste cyclable» (2.60; art. 27, al. 1, et 43, al. 2, LCR | 100 |
+| 21. «Piste cyclable» (2.60; art. 27, al. 1, et 43, al. 2, LCR) | 100 |
 | 22. «Chemin pour piétons» (2.61; art. 27, al. 1, LCR et art. 33, al. 2, OSR) | 100 |
 | 23. «Piste cyclable et chemin pour piétons» (2.63, 2.63.1; art. 27, al. 1, et art. 43, al. 2, LCR) | 100 |
 | 24. «Circulation interdite aux remorques autres que les semi-remorques et les remorques à essieu central» (2.09.1; art. 27, al. 1, LCR et art. 19, al. 1, let. f<sup>bis</sup>, OSR) | 100 |
@@ -574,9 +574,9 @@ Annexe 2
 | **III.****Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)**[^17] |  |
 | 3001. Violer l’obligation d’indiquer les prix ou le prix unitaire (art. 24, al. 1, let. a, et al. 2, LCD) | 200 |
 | **III****<sup>bis</sup>****.****Loi fédérale du 29 septembre 2023 sur l’interdiction de se dissimuler le visage (LIDV)**[^18] |  |
-| 3001<sup>bis</sup>. Dissimuler son visage dans les lieux publics ou privés accessibles au public à titre gratuit ou payant sans qu’une exception au sens de l’art. 2, al. 2, LIDV ne s’applique (art. 2, al. 1 et 2, et 3, al. 1, LIDV) | 100 |
-| 3002<sup>bis</sup>. Dissimuler son visage sans autorisation dans les lieux publics (art. 2, al. 1 et 3, et 3, al. 1, LIDV) | 100 |
-| **IV.****Loi fédérale du 1****<sup>er</sup>****juillet 1966 sur la protection de la nature et du paysage (LPN)**[^19] | [tab] |
+| 3101. Dissimuler son visage dans les lieux publics ou privés accessibles au public à titre gratuit ou payant sans qu’une exception au sens de l’art. 2, al. 2, LIDV ne s’applique (art. 2, al. 1 et 2, et 3, al. 1, LIDV) | 100 |
+| 3102. Dissimuler son visage sans autorisation dans les lieux publics (art. 2, al. 1 et 3, et 3, al. 1, LIDV) | 100 |
+| **IV.****Loi fédérale du 1****<sup>er</sup>****juillet 1966 sur la protection de la nature et du paysage (LPN)**[^19] |  |
 | 4001. Violer l’interdiction de cueillir, déterrer, arracher, emmener, mettre en vente, vendre, acheter ou détruire au maximum 5 plantes sauvages des espèces désignées à l’annexe 2 OPN[^20] (art. 24*a*, al. 1, let. b, LPN, art. 20, al. 1 et 5, OPN) | 100 |
 | **V.****Loi fédérale du 20 juin 1997 sur les armes (LArm)**[^21] |  |
 | 5001. Omettre de conserver sur soi le permis de port d’armes (art. 34, al. 1, let. h, LArm) | 20 |
@@ -585,7 +585,7 @@ Annexe 2
 | 6001. Emprunter une route nationale I ou II sans avoir acheté la vignette nécessaire pour la période de taxation (art. 14, al. 1, en rel. avec les art. 6*a* à 7*a* et 8 LVA) | 200 |
 | 6002. Emprunter une route nationale I ou II sans avoir collé la vignette nécessaire pour la période de taxation directement sur le véhicule ou à l’emplacement prescrit ou en ayant collé une vignette endommagée (art. 14, al. 1, en rel. avec les art. 6*a*, 7 et 8 LVA) | 200 |
 | **VII.****Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)**[^23] |  |
-| **1.****Dispositions administratives** | [tab] |
+| **1.****Dispositions administratives** |  |
 | 7100. Ne pas être muni des documents exigés (art. 45 et 46 LNI, art. 8 ONI[^24], art. 1.06 RNC[^25]) |  |
 | 1. Ne pas être muni du permis de conduire exigé (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
 | 2. Ne pas être muni du permis de navigation ou du certificat d’admission (art. 46 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
@@ -668,14 +668,14 @@ Annexe 2
 | 9002. Ne pas être muni du document de suivi lors du transport de déchets (art. 61, al. 1, let. k, LPE, art. 31, al. 4<sup>bis</sup> et 6, OMoD[^30]) | 100 |
 | **X.****Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif**[^31] |  |
 | 10001. Fumer dans des espaces fermés accessibles au public (art. 2, al. 1, et art. 5, al. 1, let. a, de la loi sur la protection contre le tabagisme passif) | 80 |
-| **XI.****Loi du 4 octobre 1991 sur les forêts (LFo)**[^32] | [tab] |
+| **XI.****Loi du 4 octobre 1991 sur les forêts (LFo)**[^32] |  |
 | 11001. Ne pas observer les limitations d’accès dans certaines zones forestières (art. 14, al. 2, let. a, et 43, al. 1, let. c, LFo) | 100 |
 | 11002. Circuler sans droit en forêt et sur des routes forestières avec des véhicules à moteur (art. 15 et 43, al. 1, let. d, LFo) | 100 |
-| **XII.****Loi du 20 juin 1986 sur la chasse (LChP)**[^33] | [tab] |
+| **XII.****Loi du 20 juin 1986 sur la chasse (LChP)**[^33] |  |
 | 12001. Pénétrer sans motif suffisant sur le territoire de chasse muni d’une arme de tir (art. 18, al. 1, let. b, et al. 3, LChP) | 200 |
 | 12002. Laisser chasser des chiens (art. 18, al. 1, let. d, et al. 3, LChP) | 150 |
-| 12003. Pénétrer ou circuler dans les zones de tranquillité pour la faune sauvage en dehors des chemins et itinéraires qu’il est autorisé d’y emprunter (art. 18, al. 1, let. e, et al. 3, LChP, art. 4<sup>ter</sup> OChP[^34]) | 150 |
-| 12004. Ne pas observer l’obligation de tenir les chiens en laisse dans les districts francs fédéraux (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. c, ODF[^35] et dans les réserves d’oiseaux d’eau et de migrateurs (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. c, OROEM[^36]) | 150 |
+| 12003. Pénétrer ou circuler dans les zones de tranquillité pour la faune sauvage en dehors des chemins et itinéraires qu’il est autorisé d’y emprunter (art. 18, al. 1, let. e, et al. 3, LChP, art. 4*e*[^34] OChP[^35]) | 150 |
+| 12004. Ne pas observer l’obligation de tenir les chiens en laisse dans les districts francs fédéraux (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. c, ODF[^36] et dans les réserves d’oiseaux d’eau et de migrateurs (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. c, OROEM[^37]) | 150 |
 | 12005. Camper librement dans les districts francs fédéraux (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. e, ODF) | 150 |
 | 12006. Faire circuler des aéronefs civils sans occupants dans les districts francs fédéraux (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. f<sup>bis</sup>, ODF) et dans les réserves d’oiseaux d’eau et de migrateurs (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. f<sup>bis</sup>, OROEM) | 150 |
 | 12007. Pratiquer le ski en dehors des pistes et itinéraires balisés dans les districts francs fédéraux (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. g, ODF) | 150 |
@@ -683,11 +683,11 @@ Annexe 2
 | 12009. Utiliser des planches à voile tirées par des cerfs-volants ou des engins du même type et faire circuler des modèles réduits d’engins flottants dans les réserves d’oiseaux d’eau et de migrateurs (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. g, OROEM) | 150 |
 | 12010. Affourager des animaux sauvages et installer des saunières dans les districts francs fédéraux (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. b<sup>bis</sup>, ODF) et dans les réserves d’oiseaux d’eau et de migrateurs (art. 18, al. 1, let. e, et al. 3, LChP, art. 5, al. 1, let. b<sup>bis</sup>, OROEM) | 150 |
 | 12011. Se livrer à la chasse sans avoir sur soi les pièces de légitimation prescrites (art. 18, al. 4, LChP), par pièce manquante | 20 |
-| **XIII.****Loi fédérale du 21 juin 1991 sur la pêche (LFSP)**[^37] |  |
-| 13001. Pêcher des poissons ou des écrevisses pendant les périodes de protection (art. 17, al. 1, let. a, et al. 3, LFSP, art. 1, al. 1 à 3, OLFP[^38]), par poisson ou écrevisse | 100 |
+| **XIII.****Loi fédérale du 21 juin 1991 sur la pêche (LFSP)**[^38] |  |
+| 13001. Pêcher des poissons ou des écrevisses pendant les périodes de protection (art. 17, al. 1, let. a, et al. 3, LFSP, art. 1, al. 1 à 3, OLFP[^39]), par poisson ou écrevisse | 100 |
 | 13002. Ne pas respecter la longueur minimale des poissons ou des écrevisses pêchés (art. 17, al. 1, let. a, et al. 3, LFSP, art. 2, al. 1 et 4, OLFP), par poisson ou écrevisse | 100 |
 | 13003. Ne pas respecter les interdictions de capture (art. 17, al. 1, let. a, et al. 3, LFSP, art. 2*a*, OLFP), par poisson ou écrevisse | 150 |
-| **XIV.****Loi fédérale du 23 mars 2001 sur le commerce itinérant**[^39] |  |
+| **XIV.****Loi fédérale du 23 mars 2001 sur le commerce itinérant**[^40] |  |
 | 14001. Pratiquer le commerce itinérant sans autorisation (art. 14, al. 1, let. b, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14002. Offrir des marchandises ou des services en violation des interdictions ou restrictions prévues (art. 14, al. 1, let. e, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
@@ -700,7 +700,7 @@ Annexe 3
 
 Les actes suivants sont modifiés comme suit:
 
-…[^40]
+…[^41]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -735,10 +735,11 @@ Les actes suivants sont modifiés comme suit:
 [^31]: RS 818.31
 [^32]: RS 921.0
 [^33]: RS 922.0
-[^34]: O du 29 février 1988 sur la chasse (RS 922.01)
-[^35]: O du 30 septembre 1991 concernant les districts francs fédéraux (RS 922.31)
-[^36]: O du 21 janvier 1991 sur les réserves d’oiseaux d’eau et de migrateurs d’importance internationale et nationale (RS 922.32)
-[^37]: RS 923.0
-[^38]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
-[^39]: RS 943.1
-[^40]: Les mod. peuvent être consultées au RO 2019 529.
+[^34]: Le renvoi a été adapté au 1er fév. 2025 en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^35]: O du 29 février 1988 sur la chasse (RS 922.01)
+[^36]: O du 30 septembre 1991 concernant les districts francs fédéraux (RS 922.31)
+[^37]: O du 21 janvier 1991 sur les réserves d’oiseaux d’eau et de migrateurs d’importance internationale et nationale (RS 922.32)
+[^38]: RS 923.0
+[^39]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
+[^40]: RS 943.1
+[^41]: Les mod. peuvent être consultées au RO 2019 529.
