@@ -4,20 +4,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/373"
 title: "Ordinaziun dals 28 da zercladur 2023 davart la renconuschientscha dals attestats da maturitad gimnasiala (ORM)"
 short: "ORM"
 lang: "rm"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20240801/rm/xml/fedlex-data-admin-ch-eli-cc-2023-373-20240801-rm-xml-2.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20250212/rm/xml/fedlex-data-admin-ch-eli-cc-2023-373-20250212-rm-xml-3.xml"
 format: "akn"
 ---
 
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
-
 413.11
+
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Ordinaziun <br>davart la renconuschientscha dals attestats da maturitad gimnasiala
 
 (ORM)
 
-dals 28 da zercladur 2023 (versiun dal 1. d’avust 2024)
+dals 28 da zercladur 2023 (versiun dals 12 da favrer 2025)
 
 Il Cussegl federal svizzer,
 
@@ -240,7 +240,7 @@ I vegn garantì, ch’ils scolars hajan la pussaivladad da frequentar in curs en
 
 <sup>1</sup> I vegn garantì, ch’ils scolars sviluppian vinavant lur cumpetenzas interculturalas, socialas e persunalas.
 
-<sup>2</sup> Ultra da quai vegnan stgaffidas premissas che permettan a mintga scolar da sa participar ad activitads da barat e da mobilitad en in’autra regiun linguistica da la Svizra u da l’exteriur.
+<sup>2</sup> Ultra da quai vegnan stgaffidas premissas che permettan a mintga scolar da sa participar ad activitads da barat e da mobilitad en in’autra regiun linguistica da la Svizra u da l’exteriur.[^3]
 
 ###### Art. 23 Engaschament per il bainstar general
 
@@ -361,9 +361,9 @@ Als scolars stat a disposiziun ina purschida gratuita da la cussegliaziun da pro
 
 ###### Art. 35 Aboliziun d’in auter decret
 
-L’Ordinaziun dals 15 da favrer 1995 davart ils attestats da maturitad[^3] vegn abolida.
+L’Ordinaziun dals 15 da favrer 1995 davart ils attestats da maturitad[^4] vegn abolida.
 
-###### Art. 36[^4] Disposiziuns transitoricas
+###### Art. 36[^5] Disposiziuns transitoricas
 
 <sup>1</sup> Las renconuschientschas d’attestats da maturitad gimnasiala vegnan concedidas tenor il dretg vertent, sche la dumonda da renconuschientscha è pendenta il mument che questa ordinaziun entra en vigur.
 
@@ -387,5 +387,6 @@ Questa ordinaziun entra en vigur il 1. d’avust 2024.
 
 [^1]: SR 414.110
 [^2]: SR 811.11
-[^3]: [AS 1995 1001; 2007 3477; 2018 2669]
-[^4]: Versiun tenor la cifra I da l’O dals 26 da zer. 2024, en vigur dapi il 1. d’avust 2024 (AS 2024 353).
+[^3]: La rectificaziun dals 12 da favr. 2025 concerna mo il text talian (AS 2025 97).
+[^4]: [AS 1995 1001; 2007 3477; 2018 2669]
+[^5]: Versiun tenor la cifra I da l’O dals 26 da zer. 2024, en vigur dapi il 1. d’avust 2024 (AS 2024 353).
