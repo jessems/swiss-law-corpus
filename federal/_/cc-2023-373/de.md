@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/373"
 title: "Verordnung vom 28. Juni 2023 über die Anerkennung von gymnasialen Maturitätszeugnissen (Maturitätsanerkennungsverordnung, MAV)"
 short: "MAV"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2023-373-20240801-de-xml-6.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20250212/de/xml/fedlex-data-admin-ch-eli-cc-2023-373-20250212-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Anerkennung von gymnasialen Maturitätszeugnissen
 
 (Maturitätsanerkennungsverordnung, MAV)
 
-vom 28. Juni 2023 (Stand am 1. August 2024)
+vom 28. Juni 2023 (Stand am 12. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -238,7 +238,7 @@ Es wird sichergestellt, dass die Schülerinnen und Schüler die Möglichkeit hab
 
 <sup>1</sup> Es wird sichergestellt, dass die Schülerinnen und Schüler ihre interkulturellen, gesellschaftlichen und persönlichen Kompetenzen weiterentwickeln.
 
-<sup>2</sup> Es werden zudem Voraussetzungen geschaffen, die es erlauben, dass jede Schülerin und jeder Schüler an Austausch‐ und Mobilitätsaktivitäten in einer anderen Sprachregion der Schweiz oder des Auslands teilnimmt.
+<sup>2</sup> Es werden zudem Voraussetzungen geschaffen, die es erlauben, dass jede Schülerin und jeder Schüler an Austausch‐ und Mobilitätsaktivitäten in einer anderen Sprachregion der Schweiz oder des Auslands teilnimmt.[^3]
 
 ###### Art. 23 Einsatz für das Gemeinwohl
 
@@ -359,9 +359,9 @@ Den Schülerinnen und Schülern steht ein kostenloses Angebot der Berufs-, Studi
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Maturitäts-Anerkennungsverordnung vom 15. Februar 1995[^3] wird aufgehoben.
+Die Maturitäts-Anerkennungsverordnung vom 15. Februar 1995[^4] wird aufgehoben.
 
-###### Art. 36[^4] Übergangsbestimmungen
+###### Art. 36[^5] Übergangsbestimmungen
 
 <sup>1</sup> Anerkennungen von gymnasialen Maturitätszeugnissen werden nach bisherigem Recht erteilt, wenn das Gesuch um Anerkennung zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig ist.
 
@@ -385,5 +385,6 @@ Diese Verordnung tritt am 1. August 2024 in Kraft.
 
 [^1]: SR 414.110
 [^2]: SR 811.11
-[^3]: [AS 1995 1001; 2007 3477; 2018 2669]
-[^4]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 353).
+[^3]: Die Berichtigung vom 12. Febr. 2025 betrifft nur den italienischen Text (AS 2025 97).
+[^4]: [AS 1995 1001; 2007 3477; 2018 2669]
+[^5]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 353).

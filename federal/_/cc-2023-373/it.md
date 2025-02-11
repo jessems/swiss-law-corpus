@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/373"
 title: "Ordinanza del 28 giugno 2023 concernente il riconoscimento degli attestati di maturità liceale (Ordinanza sulla maturità, ORM)"
 short: "ORM"
 lang: "it"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2023-373-20240801-it-xml-6.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20250212/it/xml/fedlex-data-admin-ch-eli-cc-2023-373-20250212-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente il riconoscimento degli attestati di maturità liceale
 
 (Ordinanza sulla maturità, ORM)
 
-del 28 giugno 2023 (Stato 1° agosto 2024)
+del 28 giugno 2023 (Stato 12 febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -56,7 +56,6 @@ In particolare, si fa riferimento ai requisiti minimi del piano quadro degli stu
 
 - a. gli ambiti di apprendimento e le competenze disciplinari nelle discipline fondamentali;
 - b. le direttive per la scelta degli ambiti di apprendimento e per le competenze disciplinari nelle materie dell’ambito a scelta;
-- [tab]
 - c. le competenze di base per l’idoneità generale agli studi universitari;
 - d. l’integrazione degli ambiti d’insegnamento trasversali, in particolare per quanto riguarda le competenze interdisciplinari e l’interdisciplinarità;
 - e. il lavoro di maturità.
@@ -205,12 +204,12 @@ Il tempo complessivo dedicato all’insegnamento è ripartito percentualmente co
 
 | Materie | in percentuale |
 |---|---|
-| a.Discipline fondamentali: |  |
-| 1.Lingue: lingua d’insegnamento, seconda lingua nazionale e terza lingua | min. 27 |
-| 2.Matematica, informatica e scienze sperimentali (biologia, chimica e fisica) | min. 27 |
-| 3.Scienze umane: storia, geografia, economia e diritto | min. 12 |
-| 4.Discipline artistiche: arti visive o musica oppure arti visive e musica | min. 6 |
-| b.Opzione specifica, opzione complementare e lavoro di maturità | min. 15 |
+| a. Discipline fondamentali: |  |
+| Lingue: lingua d’insegnamento, seconda lingua nazionale e terza lingua | min. 27 |
+| Matematica, informatica e scienze sperimentali (biologia, chimica e fisica) | min. 27 |
+| Scienze umane: storia, geografia, economia e diritto | min. 12 |
+| Discipline artistiche: arti visive o musica oppure arti visive e musica | min. 6 |
+| b. Opzione specifica, opzione complementare e lavoro di maturità | min. 15 |
 
 ###### Art. 19 Competenze di base
 
@@ -239,7 +238,7 @@ Si garantisce che gli allievi possano frequentare un corso nelle lingue seguenti
 
 <sup>1</sup> Si garantisce che gli allievi accrescano le proprie competenze interculturali, sociali e personali.
 
-<sup>2</sup> Si creano i presupposti affinché ogni allievo partecipi ad attività di scambio e mobilità in un’altra regione linguistica della Svizzera o all’estero.
+<sup>2</sup> Si creano i presupposti affinché ogni allievo possa partecipare ad attività di scambio e mobilità in un’altra regione linguistica della Svizzera o all’estero.[^3]
 
 ###### Art. 23 Impegno per il bene comune
 
@@ -360,9 +359,9 @@ Gli allievi possono usufruire di un servizio di consulenza gratuito per l’orie
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 15 febbraio 1995[^3] sulla maturità è abrogata.
+L’ordinanza del 15 febbraio 1995[^4] sulla maturità è abrogata.
 
-###### Art. 36[^4] Disposizioni transitorie
+###### Art. 36[^5] Disposizioni transitorie
 
 <sup>1</sup> I riconoscimenti degli attestati di maturità liceale sono rilasciati secondo il diritto anteriore se la domanda di riconoscimento è pendente alla data di entrata in vigore della presente ordinanza.
 
@@ -386,5 +385,6 @@ La presente ordinanza entra in vigore il 1° agosto 2024.
 
 [^1]: RS 414.110
 [^2]: RS 811.11
-[^3]: [RU 1995 1001; 2007 3477; 2018 2669]
-[^4]: Nuovo testo giusta il n. I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 353).
+[^3]: Correzione del 12 feb. 2025 (RU 2025 97).
+[^4]: [RU 1995 1001; 2007 3477; 2018 2669]
+[^5]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 353).
