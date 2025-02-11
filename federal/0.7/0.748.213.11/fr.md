@@ -4,20 +4,22 @@ sr: "0.748.213.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/912_929_949"
 title: "Accord multilatéral du 22 avril 1960 relatif aux certificats de navigabilité des aéronefs importés"
 lang: "fr"
-version: "1972-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/912_929_949/19720601/fr/xml/fedlex-data-admin-ch-eli-cc-1961-912_929_949-19720601-fr-xml-2.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/912_929_949/20250212/fr/xml/fedlex-data-admin-ch-eli-cc-1961-912_929_949-20250212-fr-xml-5.xml"
 format: "akn"
 ---
 
 0.748.213.11
 
-RO **1961** 929
+<sup></sup>RO **1961** 929; FF **1961** I 548
 
 Texte original
 
 Accord multilatéral<br>relatif aux certificats de navigabilité des aéronefs importés
 
 Conclu à Paris le 22 avril 1960<br>Approuvé par l’Assemblée fédérale le 21 juin 1961[^1]<br>Entré en vigueur pour la Suisse le 20 octobre 1961
+
+(État le 12 février 2025)
 
 Les États signataires du présent accord,
 
@@ -166,7 +168,7 @@ Les documents à produire aux termes de l’art. 3 du présent accord, auquel la
 - Le «poids à vide» comprendra le poids de tout le lest fixe, du carburant non utilisable, de l’huile non vidangeable, de la totalité du liquide de refroidissement et du fluide des circuits hydrauliques, ainsi que le poids de tous les accessoires, instruments, équipements et appareils (y compris les appareils de radio et leurs contenants, et tous autres éléments considérés comme inamovibles); le devis de poids comprendra, en outre, la liste des accessoires, équipements, appareils et autres éléments considérés comme amovibles; il indiquera leurs poids respectifs et leur position par rapport au centre de gravité;
 - e. Les états d’inspection et d’entretien nécessaires pour permettre à l’État qui doit immatriculer l’aéronef de s’assurer que cet aéronef peut satisfaire aux normes de navigabilité dudit État.
 
-# Champ d’application de la convention le 1<sup>er</sup> juin 1972
+Champ d’application de la convention le 12 février 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -182,17 +184,15 @@ Les documents à produire aux termes de l’art. 3 du présent accord, auquel la
 | Italie | 19 avril | 1968 | 19 mai | 1968 |
 | Luxembourg | 22 mars | 1965 | 21 avril | 1965 |
 | Norvège | 11 avril | 1962 | 11 mai | 1962 |
-| Pays-Bas [tab]Antilles néerlandaises | <br>25 septembre | <br>1962 | <br>25 octobre | <br>1962 |
+| Pays-Bas |  |  |  |  |
+| Aruba | 25 septembre | 1962 | 25 octobre | 1962 |
+| Curaçao | 25 septembre | 1962 | 25 octobre | 1962 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 25 septembre | 1962 | 25 octobre | 1962 |
+| Sint Maarten | 25 septembre | 1962 | 25 octobre | 1962 |
 | Portugal | 4 juin | 1968 | 4 juillet | 1968 |
 | Suède | 7 juin | 1960 | 24 août | 1961 |
 | Suisse | 20 septembre | 1961 | 20 octobre | 1961 |
-| * Déclarations, voir ci-après |  |  |  |  |
-
-# Déclarations
-
-Grande‑Bretagne
-
-Le Gouvernement du Royaume‑Uni a déclaré que s’agissant de l’art. 16 de l’accord, l’expression «territoire métropolitain» désigne uniquement, en ce qui concerne cet accord, le territoire du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord.
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: AF du 21 juin 1961 (RO 1961 928)
 [^2]: RS 0.748.0
