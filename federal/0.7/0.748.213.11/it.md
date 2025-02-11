@@ -4,22 +4,26 @@ sr: "0.748.213.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/912_929_949"
 title: "Accordo multilaterale del 22 aprile 1960 concernente i certificati di navigabilità degli aeromobili importati"
 lang: "it"
-version: "1972-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/912_929_949/19720601/it/xml/fedlex-data-admin-ch-eli-cc-1961-912_929_949-19720601-it-xml-2.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/912_929_949/20250212/it/xml/fedlex-data-admin-ch-eli-cc-1961-912_929_949-20250212-it-xml-5.xml"
 format: "akn"
 ---
 
 0.748.213.11
 
-Traduzione*[^1]*
+RU **1961** 949; FF **1961** 386 sommario; FF **1961** I 548 ediz. franc., BBl **1961** I 558 ediz. ted.
+
+Traduzione
 
 Accordo multilaterale<br>concernente i certificati di navigabilità degli aeromobili<br>importati
 
-Conchiuso a Parigi il 22 aprile 1960<br>Approvato dall’Assemblea federale il 21 giugno 1961[^2]<br>Entrato in vigore per la Svizzera il 20 ottobre 1961
+Conchiuso a Parigi il 22 aprile 1960<br>Approvato dall’Assemblea federale il 21 giugno 1961[^1]<br>Entrato in vigore per la Svizzera il 20 ottobre 1961
+
+(Stato 12 febbraio 2025)
 
 Gli Stati firmatari del presente accordo,
 
-Considerando che la Convenzione relativa alla navigazione aerea civile internazionale, conchiusa a Chicago il 7 dicembre 1944[^3], contiene determinate disposizioni concernenti i certificati di navigabilità,
+Considerando che la Convenzione relativa alla navigazione aerea civile internazionale, conchiusa a Chicago il 7 dicembre 1944[^2], contiene determinate disposizioni concernenti i certificati di navigabilità,
 
 considerando che non esiste, tuttavia, alcun accordo multilaterale concernente il rilascio e la convalidazione dei certificati di navigabilità degli aeromobili importati da uno Stato all’altro, e
 
@@ -32,7 +36,7 @@ hanno convenuto quanto segue:
 Il presente accordo è applicabile soltanto agli aeromobili civili costruiti sul territorio di uno Stato contraente e importati da uno Stato contraente in un altro, a condizione che detti aeromobili:
 
 - a. siano stati costruiti conformemente alla legislazione, ai regolamenti e alle specificazioni di navigabilità vigenti nello Stato del costruttore;
-- b. siano conformi alle norme minime di navigabilità adottate giusta le disposizioni della Convenzione relativa alla navigazione aerea civile[^4] internazio-nale;
+- b. siano conformi alle norme minime di navigabilità adottate giusta le disposizioni della Convenzione relativa alla navigazione aerea civile[^3] internazio-nale;
 - c. possano soddisfare alle specificazioni dei regolamenti di esercizio dello Stato d’importazione; e
 - d. soddisfino a tutte le altre condizioni speciali notificate conformemente alle disposizioni dell’articolo 4.
 
@@ -158,12 +162,12 @@ Elenco dei documenti
 I documenti da produrre giusta l’articolo 3 del presente accordo sono i seguenti:
 
 - a. un certificato di navigabilità rilasciato, rinnovato o convalidato durante il periodo di sessanta giorni che precede immediatamente la data della domanda presentata conformemente all’articolo 2 dello accordo;
-- b. il manuale di volo dell’aeromobile, o ogni altro documento ammesso per determinate categorie d’aeromobili dalle disposizioni dell’allegato alla convenzione relativa alla navigazione aerea civile internazionale,[^5] qui applicabile, indicando i dati sotto una forma che permetta all’aeromobile di soddisfare alle norme d’esercizio, come anche a ogni limite di impiego che completi dette norme, in vigore nello Stato che deve intavolare l’aeromobile, a meno che detto Stato non vi rinunci espressamente:
+- b. il manuale di volo dell’aeromobile, o ogni altro documento ammesso per determinate categorie d’aeromobili dalle disposizioni dell’allegato alla convenzione relativa alla navigazione aerea civile internazionale,[^4] qui applicabile, indicando i dati sotto una forma che permetta all’aeromobile di soddisfare alle norme d’esercizio, come anche a ogni limite di impiego che completi dette norme, in vigore nello Stato che deve intavolare l’aeromobile, a meno che detto Stato non vi rinunci espressamente:
 - c. il manuale di manutenzione dell’aeromobile redatto in modo idoneo a fornire tute le informazioni adeguate sul mantenimento delle sue attitudini al volo;
 - d. un prospetto dei pesi che indichi il «peso a vuoto» verificato dell’aeromobile e la contrattura corrispondente come anche le centrature limiti ammesse. Il «peso a vuoto» indica il peso di tutta la zavorra fissa, del carburante non utilizzabile, dell’olio non scaricabile, della totalità del liquido di raffreddamento e del fluido dei circuiti idraulici, come anche il peso di tutti gli accessori, strumenti, attrezzature e apparecchi (compresi gli apparecchi radio e i loro contenitori e ogni altro elemento considerato fisso); il prospetto dei pesi comprende, inoltre, l’elenco degli accessori, attrezzature, apparecchi e altri elementi considerati mobili, indicandone il peso e la posizione in rapporto al centro di gravità;
 - e. i rapporti di ispezione e di manutenzione necessari a consentire allo Stato che deve intavolare l’aeromobile di accertare che detto aeromobile può soddisfare alle norme di navigazione di detto Stato.
 
-# Campo d’applicazione della Convenzione il 1° giugno 1972
+Campo d’applicazione della Convenzione il 12 febbraio 2025
 
 | Stati partecipanti | Ratificazione |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -178,22 +182,18 @@ I documenti da produrre giusta l’articolo 3 del presente accordo sono i seguen
 | Italia | 19 aprile | 1968 | 19 maggio | 1968 |
 | Lussemburgo | 22 marzo | 1965 | 21 aprile | 1965 |
 | Norvegia | 11 aprile | 1962 | 11 maggio | 1962 |
-| Paesi Bassi | 25 settembre | 1962 | 25 ottobre | 1962 |
-| [tab]Antille olandesi |  |  |  |  |
+| Paesi Bassi |  |  |  |  |
+| Aruba | 25 settembre | 1962 | 25 ottobre | 1962 |
+| Curaçao | 25 settembre | 1962 | 25 ottobre | 1962 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba) | 25 settembre | 1962 | 25 ottobre | 1962 |
+| Sint Maarten | 25 settembre | 1962 | 25 ottobre | 1962 |
 | Portogallo | 4 giugno | 1968 | 4 luglio | 1968 |
 | Spagna | 1° agosto | 1961 | 31 agosto | 1961 |
 | Svezia | 7 giugno | 1960 | 24 agosto | 1961 |
 | Svizzera | 20 settembre | 1961 | 20 ottobre | 1961 |
-| * | Dichiarazioni, vedere qui appresso. |  |  |  |
+| * | Riserve e dichiarazioni. Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |
 
-# Dichiarazioni
-
-Gran Bretagna
-
-Il Governo del Regno Unito ha dichiarato che trattandosi dell’articolo 16 dell’accordo, l’espressione «territorio metropolitano» designa unicamente, per quanto concerne il detto accordo, il territorio del Regno Unito di Gran Bretagna e dell’Irlanda del Nord.
-
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+[^1]: RU 1961 948
 [^2]: RU 1961 948
-[^3]: RU 1961 948
+[^3]: RS 0.748.0
 [^4]: RS 0.748.0
-[^5]: RS 0.748.0

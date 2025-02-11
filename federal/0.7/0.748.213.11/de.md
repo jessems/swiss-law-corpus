@@ -4,26 +4,30 @@ sr: "0.748.213.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/912_929_949"
 title: "Übereinkommen vom 22. April 1960 über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge"
 lang: "de"
-version: "1972-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/912_929_949/19720601/de/xml/fedlex-data-admin-ch-eli-cc-1961-912_929_949-19720601-de-xml-2.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/912_929_949/20250212/de/xml/fedlex-data-admin-ch-eli-cc-1961-912_929_949-20250212-de-xml-5.xml"
 format: "akn"
 ---
 
 0.748.213.11
 
-[^1]as Übersetzung*[^2]*
+AS **1961** 912; BBl **1961** I 558
+
+Übersetzung
 
 Übereinkommen<br>über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge
 
 Abgeschlossen in Paris am 22. April 1960
 
-Von der Bundesversammlung genehmigt am 21. Juni 1961[^3]
+Von der Bundesversammlung genehmigt am 21. Juni 1961[^1]
 
 In Kraft getreten für die Schweiz am 20. Oktober 1961
 
+(Stand am 12. Februar 2025)
+
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
-In der Erwägung, dass das in Chikago am 7. Dezember 1944[^4] unterzeichnete Abkommen über die Internationale Zivilluftfahrt gewisse Bestimmungen über Lufttüchtigkeitsausweise enthält,
+In der Erwägung, dass das in Chikago am 7. Dezember 1944[^2] unterzeichnete Abkommen über die Internationale Zivilluftfahrt gewisse Bestimmungen über Lufttüchtigkeitsausweise enthält,
 
 In der Erwägung, dass dessenungeachtet kein Übereinkommen über die Ausstellung und Gültigerklärung von Lufttüchtigkeitsausweisen für Luftfahrzeuge vorliegt, die von einem Staat in einen andern eingeführt werden,
 
@@ -36,7 +40,7 @@ Haben folgendes vereinbart:
 Dieses Übereinkommen findet nur auf zivile Luftfahrzeuge Anwendung, die im Hoheitsgebiet eines Vertragsstaates gebaut worden sind und von einem Vertragsstaat in einen andern eingeführt werden, vorausgesetzt, dass diese Luftfahrzeuge:
 
 - a. in Übereinstimmung mit den im Herstellerstaat anwendbaren Gesetzen und sonstigen Vorschriften über Lufttüchtigkeit gebaut worden sind;
-- b. den anwendbaren Mindestanforderungen über Lufttüchtigkeit entsprechen, die auf Grund des Abkommens über die Internationale Zivilluftfahrt[^5] aufgestellt worden sind;
+- b. den anwendbaren Mindestanforderungen über Lufttüchtigkeit entsprechen, die auf Grund des Abkommens über die Internationale Zivilluftfahrt[^3] aufgestellt worden sind;
 - c. den Anforderungen der Betriebsvorschriften des Einfuhrstaates entsprechen können; und
 - d. allen anderen besonderen Bedingungen genügen, die nach Artikel 4 dieses Übereinkommens bekanntgegeben werden.
 
@@ -85,7 +89,7 @@ Jeder Vertragsstaat unterrichtet die andern Vertragsstaaten soweit wie möglich 
 
 ###### Art. 8
 
-Ein Vertragsstaat, in dessen Hoheitsgebiet ein Luftfahrzeug gebaut und aus dem es in einen anderen Vertragsstaat ausgeführt wird, der in der Folge dieses Luftfahrzeug nach Artikel 2 dieses Übereinkommens mit einem gültigen Lufttüchtigkeitsausweis versieht,
+Ein Vertragsstaat, in dessen Hoheitsgebiet ein Luftfahrzeug gebaut und aus dem es in einen anderen Vertragsstaat ausgeführt wird, der in der Folge dieses Luftfahrzeug nach Artikel 2 dieses Übereinkommens mit einem gültigen Lufttüchtigkeitsausweis versieht:
 
 - a. teilt allen andern Vertragsstaaten Einzelheiten der zwingend vorgeschriebenen Änderungen und Nachprüfungen mit, die jederzeit von ihm für dieses Luftfahrzeugmuster gefordert werden können; und
 - b.
@@ -157,19 +161,17 @@ Geschehen zu Paris, am zweiundzwanzigsten April neunzehnhundertsechzig, in einer
 
 Dieses Übereinkommen wird bei der Internationalen Zivilluftfahrtorganisation hinterlegt, und der Generalsekretär der Organisation übermittelt allen ihren Mitgliedstaaten beglaubigte Abschriften.
 
-Anhang zum Übereinkommen
-
-# Liste der Unterlagen
+Liste der Unterlagen
 
 Die Unterlagen, die nach Artikel 3 des Übereinkommens, dem dieser Anhang beigefügt ist, vorgelegt werden müssen, sind:
 
 - a. ein Lufttüchtigkeitsausweis, ausgestellt, erneuert oder gültig erklärt innerhalb eines Zeitraumes von 60 Tagen unmittelbar vor dem Zeitpunkt, zu dem der Antrag nach Artikel 2 des Übereinkommens gestellt worden ist;
-- b. das Flughandbuch des betreffenden Luftfahrzeuges oder ein Ersatz dafür, den der entsprechende Anhang zum Abkommen über die Internationale Zivilluftfahrt[^6] bestimmte Luftfahrzeugkategorien gestattet; diese Unterlagen müssen die Angaben in einer Form enthalten, die es dem Luftfahrzeug erlaubt, den Betriebsvorschriften und etwaigen diese Vorschriften ergänzenden Begrenzungen zu genügen, die in dem künftigen Eintragungsstaat in Kraft sind, sofern nicht dieser Staat ausdrücklich auf dieses Erfordernis verzichtet;
+- b. das Flughandbuch des betreffenden Luftfahrzeuges oder ein Ersatz dafür, den der entsprechende Anhang zum Abkommen über die Internationale Zivilluftfahrt[^4] bestimmte Luftfahrzeugkategorien gestattet; diese Unterlagen müssen die Angaben in einer Form enthalten, die es dem Luftfahrzeug erlaubt, den Betriebsvorschriften und etwaigen diese Vorschriften ergänzenden Begrenzungen zu genügen, die in dem künftigen Eintragungsstaat in Kraft sind, sofern nicht dieser Staat ausdrücklich auf dieses Erfordernis verzichtet;
 - c. das Unterhaltshandbuch des betreffenden Luftfahrzeuges, das so zusammen-gestellt ist, dass es für die Aufrechterhaltung der Lufttüchtigkeit des Luftfahrzeuges hinreichend Auskunft gibt;
 - d. eine Gewichtsliste, die das ermittelte «Leergewicht» des betreffenden Luftfahrzeuges und den entsprechenden Schwerpunkt sowie die Grenzen angibt, innerhalb derer der Schwerpunkt verlagert werden kann. Dieses «Leergewicht» umfasst das Gewicht des festen Ballastes, des unverbrauchbaren Treibstoffes, des nicht ablassbaren Öls, der Gesamtmenge der Motorkühl-stoffe und der hydraulischen Flüssigkeit sowie das Gewicht aller Zugehör, aller Instrumente, Ausrüstung und Geräte (einschliesslich der Funkausrüstung und ihrer Gehäuse und anderer Teile, die als fest und unbeweglich angesehen werden). Die Gewichtsliste enthält ferner eine Liste der Zugehör, der Ausrüstung, der Geräte und anderer Teile, die als beweglich angesehen werden sowie Einzelheiten über ihr Gewicht und ihren Abstand zum angegebenen Schwerpunkt; und
 - e. solche Prüfungs‑ und Unterhaltsberichte, die notwendig sind, um es dem künftigen Eintragungsstaat zu ermöglichen, festzustellen, ob das Luftfahrzeug den Lufttüchtigkeitsanforderungen dieses Staates genügen kann.
 
-# Geltungsbereich des Übereinkommens am 1. Juni 1972
+Geltungsbereich am 12. Februar 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -182,24 +184,21 @@ Die Unterlagen, die nach Artikel 3 des Übereinkommens, dem dieser Anhang beigef
 | Irland | 14. September | 1967 | 14. Oktober | 1967 |
 | Italien | 19. April | 1968 | 19. Mai | 1968 |
 | Luxemburg | 22. März | 1965 | 21. April | 1965 |
-| [tab]Niederlande, Niederländische<br>Antillen | <br>25. September | <br>1962 | <br>25. Oktober | <br>1962 |
+| [tab]Niederlande | 25. September | 1962 | 25. Oktober | 1962 |
+| Aruba | 25. September | 1962 | 25. Oktober | 1962 |
+| Curaçao | 25. September | 1962 | 25. Oktober | 1962 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 25. September | 1962 | 25. Oktober | 1962 |
+| Sint Maarten | 25. September | 1962 | 25. Oktober | 1962 |
 | Norwegen | 11. April | 1962 | 11. Mai | 1962 |
 | Österreich | 25. Juli | 1961 | 24. August | 1961 |
 | Portugal | 4. Juni | 1968 | 4. Juli | 1968 |
 | Schweden | 7. Juni | 1960 | 24. August | 1961 |
 | Schweiz | 20. September | 1961 | 20. Oktober | 1961 |
 | Spanien | 1. August | 1961 | 31. August | 1961 |
-| * | Erklärung siehe hiernach. |  |  |  |
+| * Vorbehalte und Erklärungen |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht publiziert. <br>Die französischen und englischen Texte können auf der Internetseite der Internationalen <br>Zivilluftfahrtorganisation: www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-# Erklärung
-
-Grossbritannien
-
-Die Regierung des Vereinigten Königreichs hat in Bezug auf Artikel 16 des Übereinkommens erklärt, dass als Mutterland im Sinne dieses Übereinkommens nur das Vereinigte Königreich Grossbritannien und Nordirland zu betrachten sei.
-
-[^1]: AS 1961 912; BBl 1961 I 558
-[^2]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^3]: AS 1961 911
+[^1]: AS 1961 911
+[^2]: SR 0.748.0
+[^3]: SR 0.748.0
 [^4]: SR 0.748.0
-[^5]: SR 0.748.0
-[^6]: SR 0.748.0
