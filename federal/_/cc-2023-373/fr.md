@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/373"
 title: "Ordonnance du 28 juin 2023 sur la reconnaissance des certificats de maturité gymnasiale (ORM)"
 short: "ORM"
 lang: "fr"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2023-373-20240801-fr-xml-6.xml"
+version: "2025-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/373/20250212/fr/xml/fedlex-data-admin-ch-eli-cc-2023-373-20250212-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la reconnaissance des certificats de maturité gymnasiale
 
 (ORM)
 
-du 28 juin 2023 (État le 1<sup>er</sup> août 2024)
+du 28 juin 2023 (État le 12 février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -204,12 +204,12 @@ Le temps total consacré à l’enseignement des disciplines ci-après est répa
 
 | Disciplines | Pourcentage |
 |---|---|
-| a.disciplines fondamentales: |  |
+| disciplines fondamentales: |  |
 | 1. langues: langue d’enseignement, deuxième langue nationale, troisième langue | au moins 27 % |
 | 2. mathématiques, informatique; sciences expérimentales: biologie, chimie, physique | au moins 27 % |
 | 3. sciences humaines et sociales: histoire, géographie, économie et droit | au moins 12 % |
 | 4. arts: arts visuels ou musique ou arts visuels et musique | au moins 6 % |
-| b.option spécifique, option complémentaire, travail de maturité | au moins 15 % |
+| b. option spécifique, option complémentaire, travail de maturité | au moins 15 % |
 
 ###### Art. 19 Compétences de base
 
@@ -238,7 +238,7 @@ Les élèves ont la possibilité de suivre un cours dans les langues suivantes:
 
 <sup>1</sup> Les élèves développent leurs compétences interculturelles, sociales et personnelles.
 
-<sup>2</sup> Les conditions nécessaires sont en outre réunies pour permettre à chaque élève de participer à des activités d’échanges et de mobilité dans une autre région linguistique en Suisse ou à l’étranger.
+<sup>2</sup> Les conditions nécessaires sont en outre réunies pour permettre à chaque élève de participer à des activités d’échanges et de mobilité dans une autre région linguistique en Suisse ou à l’étranger.[^3]
 
 ###### Art. 23 Engagement pour le bien commun
 
@@ -359,9 +359,9 @@ Une offre gratuite d’orientation professionnelle, universitaire et de carrièr
 
 ###### Art. 35 Abrogation d’un autre acte
 
-L’ordonnance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^3] est abrogée.
+L’ordonnance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^4] est abrogée.
 
-###### Art. 36[^4] Dispositions transitoires
+###### Art. 36[^5] Dispositions transitoires
 
 <sup>1</sup> Les reconnaissances de certificats de maturité gymnasiale sont octroyées selon l’ancien droit si la demande de reconnaissance est pendante au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -385,5 +385,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2024.
 
 [^1]: RS 414.110
 [^2]: RS 811.11
-[^3]: [RO 1995 1001; 2007 3477; 2018 2669]
-[^4]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 353).
+[^3]: Erratum du 12 fév. 2025, ne concerne que le texte italien (RO 2025 97).
+[^4]: [RO 1995 1001; 2007 3477; 2018 2669]
+[^5]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 353).
