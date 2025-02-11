@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "900.051.1"
 title: "RÈGLEMENT sur l'emploi du fonds de soutien à l'industrie vaudoise"
 lang: "fr"
-version: "2025-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2271910/html"
+version: "2025-02-12"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/900.051.1?id=56c7f50b-f5e9-4975-b4ac-8a8cf0f832aa"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34914"
 format: "portal-html"
 ---
@@ -80,7 +80,7 @@ arrête
 
 <sup>3</sup> Le cautionnement et l'arrière-cautionnement sont destinés prioritairement aux difficultés de trésorerie passagères selon l'alinéa 2 de l'article 3.
 
-<sup>4</sup> Le cautionnement et l'arrière-cautionnement sont destinés prioritairement aux difficultés de trésorerie passagères selon l'alinéa 2 de l'article 3.
+<sup>4</sup> L'arrière-cautionnement ne peut être accordé que pour les crédits cautionnés par Cautionnement romand, société coopérative.
 
 <sup>5</sup> Lors de l'octroi d'un cautionnement ou d'un arrière-cautionnement, le montant octroyé ne peut pas dépasser le capital disponible. Le capital disponible tient compte des engagements de cautionnements et arrière-cautionnements en cours ainsi que des éventuelles pertes encourues.
 
@@ -154,7 +154,7 @@ arrête
 
 <sup>2</sup> Pour tout projet dont le coût d'investissement est supérieur à CHF 1 million, l'aide à fonds perdu se monte à 10% au plus du coût total du projet, mais au maximum à CHF 300'000.-.
 
-<sup>3</sup> Le montant maximum de CHF 300'000.- selon l'alinéa 2 se calcule en incluant les aides déjà accordées sur la base du décret du 30 juin 2015 accordant au Conseil d'Etat un crédit de CHF 17'500'000.- destiné à financer la création d'un fonds de soutien en faveur des PME industrielles vaudoises[^6], et celles déjà accordées sur la base du décret du 15 décembre 2020 visant à allouer un montant de 8 millions de francs suisses au fonds de soutien à l'industrie en lien avec la pandémie coronavirus (COVID-19) et ses conséquences économiques[^7].
+<sup>3</sup> En outre, le montant total d'aides à fonds perdu octroyées à une même entreprise au moyen du fonds de soutien à l'industrie est au maximum de CHF 300'000.-. Ce montant maximum de CHF 300'000.- se calcule en incluant les aides déjà accordées sur la base du décret du 30 juin 2015 accordant au Conseil d'Etat un crédit de CHF 17'500'000.- destiné à financer la création d'un fonds de soutien en faveur des PME industrielles vaudoises, et celles déjà accordées sur la base du décret du 15 décembre 2020 visant à allouer un montant de 8 millions de francs suisses au fonds de soutien à l'industrie en lien avec la pandémie coronavirus (COVID-19) et ses conséquences économiques.
 
 ###### Art. 10 Versements
 
@@ -180,11 +180,11 @@ arrête
 
 ###### Art. 13 Acte de cautionnement
 
-<sup>1</sup> Un acte de cautionnement solidaire au sens de l'article 496 CO[^8] est établi en lien avec l'octroi du crédit mais seulement après qu'une décision d'octroi ait été rendue.
+<sup>1</sup> Un acte de cautionnement solidaire au sens de l'article 496 CO[^6] est établi en lien avec l'octroi du crédit mais seulement après qu'une décision d'octroi ait été rendue.
 
 ###### Art. 14 Condition
 
-<sup>1</sup> Un cautionnement ou un arrière-cautionnement est octroyé lorsque le crédit est mis à disposition par un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^9], une caisse de pension, une coopérative de droit public ou une compagnie d'assurance ayant son siège en Suisse.
+<sup>1</sup> Un cautionnement ou un arrière-cautionnement est octroyé lorsque le crédit est mis à disposition par un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^7], une caisse de pension, une coopérative de droit public ou une compagnie d'assurance ayant son siège en Suisse.
 
 # Chapitre III Contrôle et suivi
 
@@ -211,7 +211,7 @@ arrête
 [^3]: Historique: Modif. 1 du 12.02.2025 (Modification Al. 4; entrée en vigueur au 12.02.2025)
 [^4]: Loi fédérale du 06.10.2006 sur les aides financières aux organisations de cautionnement en faveur des PME, RS 951.25
 [^5]: Historique: Modif. 1 du 12.02.2025 (Modification Al. 3; entrée en vigueur au 12.02.2025)
-[^6]: Décret du 30.06.2015 accordant au Conseil d'Etat un crédit de CHF 17'500'000.- destiné à financer la création d'un fonds de soutien en faveur des PME industrielles vaudoises (BLV 900.055)
-[^7]: Décret du 15.12.2020 visant à allouer un montant de 8 millions de francs suisses au fonds de soutien à l'industrie en lien avec la pandémie coronavirus (COVID-19) et ses conséquences économiques (BLV 900.05.151220.3)
-[^8]: Code des obligations du 30 mars 1911, RS 220
-[^9]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne, RS 952.0
+[^6]: Code des obligations du 30 mars 1911, RS 220
+[^7]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne, RS 952.0
+[^8]: Décret du 15.12.2020 visant à allouer un montant de 8 millions de francs suisses au fonds de soutien à l'industrie en lien avec la pandémie coronavirus (COVID-19) et ses conséquences économiques (BLV 900.05.151220.3)
+[^9]: Décret du 30.06.2015 accordant au Conseil d'Etat un crédit de CHF 17'500'000.- destiné à financer la création d'un fonds de soutien en faveur des PME industrielles vaudoises (BLV 900.055)
