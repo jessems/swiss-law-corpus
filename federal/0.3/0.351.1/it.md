@@ -4,14 +4,14 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Convenzione europea di assistenza giudiziaria in materia penale, del 20 aprile 1959"
 lang: "it"
-version: "2022-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20220422/it/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20220422-it-xml-2.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20250213/it/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20250213-it-xml.xml"
 format: "akn"
 ---
 
 0.351.1
 
-RU **1967** 866; FF **1966** I 425
+<sup></sup> RU **1967** 866; FF **1966** I 425
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione europea<br>di assistenza giudiziaria in materia penale
 
 Conclusa a Strasburgo il 20 aprile 1959<br>Approvata dall’Assemblea federale il 27 settembre 1966[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966<br>Entrata in vigore per la Svizzera il 20 marzo 1967
 
-(Stato 22 aprile 2022)
+(Stato 13 febbraio 2025)
 
 *Preambolo*
 
@@ -283,9 +283,9 @@ Fatto a Strasburgo, il 20 aprile 1959, nelle lingue francese e inglese, i cui te
 
 (Seguono le firme)
 
-Campo d’applicazione il 22 aprile 2022
+Campo d’applicazione il 13 febbraio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania<sup>*</sup> | 4 aprile | 2000 | 3 luglio | 2000 |
 | Andorra<sup>*</sup> | 26 aprile | 2005 | 25 luglio | 2005 |
@@ -324,11 +324,12 @@ Campo d’applicazione il 22 aprile 2022
 | Paesi Bassi<sup>*</sup> | 14 febbraio | 1969 | 15 maggio | 1969 |
 | Aruba<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
 | Curaçao<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
 | Sint Maarten<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
 | Polonia<sup>*</sup> | 19 marzo | 1996 | 17 giugno | 1996 |
 | Portogallo<sup>*</sup> | 27 settembre | 1994 | 26 dicembre | 1994 |
 | Regno Unito<sup>*</sup> | 29 agosto | 1991 | 27 novembre | 1991 |
+| Gibilterra | 29 luglio | 2019 | 27 ottobre | 2019 |
 | Guernesey | 27 settembre | 2002 | 20 gennaio | 2003 |
 | Jersey<sup>*</sup> | 27 giugno | 2008 | 2 ottobre | 2008 |
 | Man, Isola di | 27 giugno | 2003 | 8 ottobre | 2003 |
@@ -348,7 +349,7 @@ Campo d’applicazione il 22 aprile 2022
 
 Riserve e dichiarazioni
 
-Svizzera**[^11]**
+Svizzera[^11]
 
 *Articolo 1.* Il Consiglio federale svizzero dichiara che le autorità seguenti devono essere considerate autorità giudiziarie svizzere ai fini della convenzione:
 
@@ -384,7 +385,7 @@ Articolo 2.
 
 *Articolo 16 paragrafo 2*. La Svizzera chiede che tutte le domande di assistenza giudiziaria trasmesse alle sue autorità e i loro allegati, eccettuate le domande intese alla consegna di citazioni per comparsa, siano corredate di una traduzione in lingua tedesca, francese o italiana, se esse non sono redatte in una di queste lingue.
 
-Dichiarazione svizzera dell’1.2.2022 in reazione alle dichiarazioni degli Stati partecipanti alla Procura europea sulla designazione di quest’ultima come autorità giudiziaria. *[^14]*
+Dichiarazione svizzera dell’1.2.2022 in reazione alle dichiarazioni degli Stati partecipanti alla Procura europea sulla designazione di quest’ultima come autorità giudiziaria. [^14]
 
 Il testo, in francese e inglese, della Dichiarazione svizzera può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
