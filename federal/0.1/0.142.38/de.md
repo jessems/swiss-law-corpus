@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Europäisches Übereinkommen vom 20. April 1959 über die Abschaffung des Visumszwanges für Flüchtlinge"
 lang: "de"
-version: "2013-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20130717/de/xml/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20130717-de-xml-2.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20250213/de/xml/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20250213-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS**1967** 851; BBl**1966** I 494
 
-Übersetzung aus dem englischen und französischen Originaltext*[^1]*
+Übersetzung
 
 Europäisches Übereinkommen <br>über die Abschaffung des Visumzwanges für Flüchtlinge
 
-Abgeschlossen in Strassburg am 20. April 1959 <br>Von der Bundesversammlung genehmigt am 27. September 1966[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966 <br>In Kraft getreten für die Schweiz am 21. Juni 1967
+Abgeschlossen in Strassburg am 20. April 1959 <br>Von der Bundesversammlung genehmigt am 27. September 1966[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966 <br>In Kraft getreten für die Schweiz am 21. Juni 1967
 
-(Stand am 17. Juli 2013)
+(Stand am 13. Februar 2025)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarates, in dem Wunsch, die Reisen der Flüchtlinge, die in ihrem Hoheitsgebiet wohnhaft sind, zu erleichtern,
 
@@ -27,9 +27,11 @@ haben folgendes vereinbart:
 
 ###### Art. 1
 
-<sup>1.</sup> Die Flüchtlinge, die ordnungsgemäss im Hoheitsgebiet einer der Vertragsparteien wohnhaft sind, sind auf Grund dieses Übereinkommens und unter Vorbehalt der Gegenseitigkeit bei der Einreise in das Hoheitsgebiet über alle Grenzen von der Visumspflicht befreit, sofern
+<sup>1.</sup>
 
-- a. sie im Besitz eines gültigen Reiseausweises nach dem Abkommen vom 28. Juli 1951[^3] über die Rechtsstellung der Flüchtlinge oder dem Übereinkommen vom 15. Oktober 1946[^4] betreffend die Ausstellung eines Reiseausweises an Flüchtlinge sind, der von den Behörden der Vertragspartei, in deren Hoheitsgebiet sie ihren ordnungsgemässen Aufenthalt haben, ausgestellt ist;
+Die Flüchtlinge, die ordnungsgemäss im Hoheitsgebiet einer der Vertragsparteien wohnhaft sind, sind auf Grund dieses Übereinkommens und unter Vorbehalt der Gegenseitigkeit bei der Einreise in das Hoheitsgebiet über alle Grenzen von der Visumspflicht befreit, sofern:
+
+- a. sie im Besitz eines gültigen Reiseausweises nach dem Abkommen vom 28. Juli 1951[^2] über die Rechtsstellung der Flüchtlinge oder dem Übereinkommen vom 15. Oktober 1946[^3] betreffend die Ausstellung eines Reiseausweises an Flüchtlinge sind, der von den Behörden der Vertragspartei, in deren Hoheitsgebiet sie ihren ordnungsgemässen Aufenthalt haben, ausgestellt ist;
 - b. ihr Aufenthalt nicht länger als drei Monate dauert.
 
 <sup>2.</sup> Für jeden Aufenthalt von längerer Dauer als drei Monaten oder für jede Einreise in das Hoheitsgebiet einer anderen Partei in der Absicht, dort eine Erwerbstätigkeit auszuüben, kann ein Visum verlangt werden.
@@ -64,9 +66,9 @@ Dieses Übereinkommen berührt nicht die Bestimmungen der geltenden oder zukünf
 
 ###### Art. 8
 
-Dieses Übereinkommen wird zur Unterzeichnung durch die Mitglieder des Europarates aufgelegt; sie können Vertragsparteien werden durch
+Dieses Übereinkommen wird zur Unterzeichnung durch die Mitglieder des Europarates aufgelegt; sie können Vertragsparteien werden durch:
 
-- a. Unterzeichnung ohne Vorbehalt der Ratifikation oder durch
+- a. Unterzeichnung ohne Vorbehalt der Ratifikation oder durch;
 - b. Unterzeichnung unter Vorbehalt der Ratifikation mit nachfolgender Ratifikation.
 
 Die Ratifikationsurkunden werden beim Generalsekretär des Europarates hinterlegt.
@@ -79,7 +81,7 @@ Die Ratifikationsurkunden werden beim Generalsekretär des Europarates hinterleg
 
 ###### Art. 10
 
-Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarates durch einstimmigen Beschluss jede Regierung eines Nichtmitgliedstaates, die Vertragspartei des Abkommens vom 28. Juli 1951[^5] über die Rechtsstellung der Flüchtlinge oder des Übereinkommens vom 15. Oktober 1946[^6] betreffend die Ausstellung eines Reiseausweises an Flüchtlinge ist, einladen, dem vorliegenden Übereinkommen beizutreten.
+Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarates durch einstimmigen Beschluss jede Regierung eines Nichtmitgliedstaates, die Vertragspartei des Abkommens vom 28. Juli 1951[^4] über die Rechtsstellung der Flüchtlinge oder des Übereinkommens vom 15. Oktober 1946[^5] betreffend die Ausstellung eines Reiseausweises an Flüchtlinge ist, einladen, dem vorliegenden Übereinkommen beizutreten.
 
 Der Beitritt wird einen Monat nach dem Tage der Hinterlegung der Beitrittserklärung beim Generalsekretär des Europarates wirksam.
 
@@ -101,7 +103,7 @@ Geschehen zu Strassburg am 20. April 1959 in französischer und englischer Sprac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. Juli 2013
+Geltungsbereich am 13. Februar 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -109,13 +111,13 @@ Geltungsbereich am 17. Juli 2013
 | Deutschland | 6. November | 1961 | 7. Dezember | 1961 |
 | Dänemark* | 30. November | 1960 U | 1. Januar | 1961 |
 | Finnland* | 4. Juli | 1990 | 5. August | 1990 |
-| Irland | 29. Oktober | 1969 U | 30. November | 1969 |
+| Irland* | 29. Oktober | 1969 U | 30. November | 1969 |
 | Island | 8. September | 1966 | 9. Oktober | 1966 |
 | Italien | 1. Juni | 1965 | 2. Juli | 1965 |
 | Liechtenstein* | 28. Oktober | 1969 B | 29. November | 1969 |
 | Luxemburg | 24. April | 1961 | 25. Mai | 1961 |
 | Malta* | 17. Januar | 1989 U | 18. Februar | 1989 |
-| Niederlande<sup>a</sup> | 3. August | 1960 | 3. September | 1960 |
+| Niederlande <sup>a</sup> | 3. August | 1960 | 3. September | 1960 |
 | Norwegen* | 25. November | 1960 U | 1. Januar | 1961 |
 | Polen* | 20. April | 2005 | 21. Mai | 2005 |
 | Portugal* | 12. Oktober | 1981 | 13. November | 1981 |
@@ -127,9 +129,8 @@ Geltungsbereich am 17. Juli 2013
 | Spanien | 30. Juni | 1982 | 1. August | 1982 |
 | Tschechische Republik | 9. März | 1999 U | 10. April | 1999 |
 | Ungarn* | 6. November | 2009 | 7. Dezember | 2009 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Für das Königreich in Europa. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 # Erklärungen
 
@@ -137,9 +138,8 @@ Schweiz
 
 Dauernder Aufenthalt im Sinne von Artikel 5 des Europäischen Übereinkommens über die Abschaffung des Visumzwanges für Flüchtlinge ist dort anzunehmen, wo der Mittelpunkt der persönlichen Interessen des Flüchtlings liegt. So gilt die Anwesenheit auf dem Gebiete eines anderen Vertragsstaates zum Besuche von Lehranstalten, zum Aufenthalt in Heilstätten, Erholungsheimen oder in andern ähnlichen Anstalten nicht als dauernder Aufenthalt im Sinne von Artikel 5.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 des BB vom 27. Sept. 1967 (AS 1967 805)
-[^3]: SR 0.142.30
-[^4]: SR 0.142.37
-[^5]: SR 0.142.30
-[^6]: SR 0.142.37
+[^1]: Art. 1 Abs. 1 des BB vom 27. Sept. 1967 (AS 1967 805)
+[^2]: SR 0.142.30
+[^3]: SR 0.142.37
+[^4]: SR 0.142.30
+[^5]: SR 0.142.37
