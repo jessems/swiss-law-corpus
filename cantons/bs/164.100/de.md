@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "164.100"
-title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
+title: "Lohngesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249086/de"
+version: "2025-02-13"
+source: "https://www.lexfind.ch/tolv/258042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ Lohn und Entschädigungen
 
 164.100
 
-Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und
-Mitarbeiter des Kantons Basel-Stadt
-(Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2025)
+Lohngesetz *
+(LG)
+Vom 18. Januar 1995 (Stand 13. Februar 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -266,6 +265,16 @@ In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen. 
 er den Wegfall des Anspruchs sowie die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen. *
 1
 
+§ 17a *
+
+Lohnnebenleistungen
+
+Der Regierungsrat kann zur Gewinnung und zum Erhalt der Mitarbeitenden Lohnnebenleistungen
+ausrichten.
+2
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+1
+
 § 18
 
 Dienstwohnung
@@ -305,18 +314,19 @@ Nach Anhören der Begutachtungskommission der Paritätischen Kommission für Per
 Auszahlung des Lohnes
 
 Der Jahreslohn wird in dreizehn gleichen Teilbeträgen ausbezahlt. Ein Dreizehntel des Lohnes (ausgenommen Sozialzulagen) wird monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausgerichtet.
-2
-Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so wird der 13. Monatslohn im
-Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
 1
 
 4
 
 Lohn und Entschädigungen
 
-§ 21a *
-
 164.100
+
+Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so wird der 13. Monatslohn im
+Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
+2
+
+§ 21a *
 
 Ferienlohn
 
@@ -376,14 +386,8 @@ nur zu 50% versichert und der das Maximum der Lohnklasse 28 übersteigende Betra
 …*
 1
 
-§ 24b *
-1
-
 4)
 
-Primat, Leistungsplan und Beiträge
-
-Der Anschluss bei der Pensionskasse des Kantons Basel-Stadt wird im Beitragsprimat geführt.
 § 24 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
 in «HR Basel-Stadt».
 
@@ -391,8 +395,13 @@ in «HR Basel-Stadt».
 
 Lohn und Entschädigungen
 
+§ 24b *
+
 164.100
 
+Primat, Leistungsplan und Beiträge
+
+Der Anschluss bei der Pensionskasse des Kantons Basel-Stadt wird im Beitragsprimat geführt.
 Der Regierungsrat genehmigt auf Vorschlag der Vorsorgekommission Staat den für den Bereich
 Staat gültigen Leistungsplan.
 3
@@ -422,6 +431,7 @@ j)
 60–65 Jahre 28,5%
 k)
 ab Rücktrittsalter 0,0%
+1
 2
 
 Davon leistet der Arbeitgeber zwei Drittel.
@@ -457,25 +467,24 @@ Ruhegehalt für Magistratspersonen
 
 Scheidet eine Magistratsperson aus dem Amt, so besteht ab dem vollendeten vierten Amtsjahr ein
 Anspruch auf ein Ruhegehalt. *
-2
-Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem Ausscheiden aus dem Amt folgt
-und besteht *
-a) *
-bei Ausscheiden nach Vollendung des vierten und vor Vollendung des achten Amtsjahres
-längstens für zwölf Monate;
 1
 
 6
 
 Lohn und Entschädigungen
 
-b) *
-c) *
-
 164.100
 
+Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem Ausscheiden aus dem Amt folgt
+und besteht *
+a) *
+bei Ausscheiden nach Vollendung des vierten und vor Vollendung des achten Amtsjahres
+längstens für zwölf Monate;
+b) *
 bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres längstens für 24 Monate und
+c) *
 bei Ausscheiden nach Vollendung des zwölften Amtsjahres längstens für 36 Monate.
+2
 
 Der Anspruch endet in jedem Fall am Ende des Monats, in welchem das ordentliche Rücktrittsalter er reicht wird. Bei Tod vor Erreichen des Rücktrittsalters oder mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse erlischt das Ruhegehalt.
 3
@@ -526,17 +535,18 @@ vom Kanton geleistet und als Einmaleinlage gutgeschrieben.
 Die vor dem Zeitpunkt des Wirksamwerdens dieses Gesetzes bisher versicherten Leistungen bei Tod,
 Alter und Invalidität bleiben für ehemalige Magistratspersonen betragsmässig garantiert, sofern diese
 zum Zeitpunkt des Wirksamwerdens dieses Gesetzes einen Anspruch auf Ruhegehalt haben.
-2
-Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
 1
 
 7
 
 Lohn und Entschädigungen
 
-§ 25
-
 164.100
+
+Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
+2
+
+§ 25
 
 Ausführungsbestimmungen
 
@@ -608,7 +618,6 @@ Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember 2021. *
 1
 
 § 32
-
 5)
 
 Änderung anderer Gesetze
@@ -1233,6 +1242,26 @@ Inhalt geändert
 
 KB 21.12.2024
 
+18.12.2024
+
+13.02.2025
+
+Erlasstitel
+
+geändert
+
+KB 21.12.2024 2
+
+18.12.2024
+
+13.02.2025
+
+§ 17a
+
+eingefügt
+
+KB 21.12.2024 2
+
 11
 
 164.100
@@ -1259,6 +1288,16 @@ Erlass
 Erstfassung
 
 KB 21.01.1995
+
+Erlasstitel
+
+18.12.2024
+
+13.02.2025
+
+geändert
+
+KB 21.12.2024 2
 
 § 1 Abs. 1
 
@@ -1409,6 +1448,16 @@ geändert
 geändert
 
 -
+
+§ 17a
+
+18.12.2024
+
+13.02.2025
+
+eingefügt
+
+KB 21.12.2024 2
 
 § 21a
 
@@ -1700,6 +1749,21 @@ aufgehoben
 
 -
 
+12
+
+164.100
+
+Lohn und Entschädigungen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 27b
 
 08.12.2004
@@ -1719,21 +1783,6 @@ aufgehoben
 aufgehoben
 
 -
-
-12
-
-164.100
-
-Lohn und Entschädigungen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 28
 
@@ -1832,7 +1881,7 @@ Anhang 1 164.100
 Lohngesetz
 
 Anhang 1 1)
-Lohntabelle gültig ab 1. Januar 2025
+Lohntabelle gültig ab 1. Januar 2026
 Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.25 2)
 
 1)
@@ -1854,49 +1903,49 @@ Fr.
 
 1
 
-40'989.00
+41’031.25
 
-46'579.00
+46’624.50
 
-67'073.50
+67'141.75
 
 2
 
-42'471.00
+42'510.00
 
-48'259.25
+48'308.00
 
-69'494.75
+69'563.00
 
 3
 
-44'037.50
+44'083.00
 
-50'043.50
+50'092.25
 
-72'059.00
+72'133.75
 
 4
 
-45'730.75
+45'776.75
 
-51'967.50
+52'019.50
 
-74'834.50
+74'909.25
 
 5
 
-47'599.50
+47'645.00
 
-54'089.75
+54'145.00
 
-77'889.50
+77'967.50
 
 6
 
-49'679.50
+49'731.50
 
-56'455.75
+56'511.00
 
 81'295.50
 
@@ -1906,177 +1955,177 @@ Fr.
 
 59'107.75
 
-85'114.25
+85'198.75
 
 8
 
-54'645.50
+54'700.75
 
-62'097.75
+62'159.50
 
-89'423.75
+89'511.50
 
 9
 
-57'606.25
+57'664.75
 
-65'461.50
+65'526.50
 
-94'266.25
+94'357.25
 
 10
 
-60'924.50
+60'986.25
 
-69'234.75
+69'303.00
 
-99'697.00
+99'797.75
 
 11
 
-64'629.50
+64'694.50
 
-73'443.50
+73'515.00
 
-105'758.25
+105'862.25
 
 12
 
-68'770.00
+68'835.00
 
-78'146.25
+78'224.25
 
-112'531.25
+112'641.75
 
 13
 
-73'359.00
+73'430.50
 
-83'362.50
+83'443.75
 
-120'045.25
+120'159.00
 
 14
 
-78'435.50
+78'510.25
 
-89'131.25
+89'219.00
 
-128'349.00
+128'472.50
 
 15
 
-84'022.25
+84'103.50
 
-95'481.75
+95'572.75
 
-137'491.25
+137'624.50
 
 16
 
-90'148.50
+90'236.25
 
-102'443.25
+102'540.75
 
-147'517.50
+147'657.25
 
 17
 
-96'830.50
+96'921.50
 
-110'035.25
+110'136.00
 
-158'447.25
+158'596.75
 
 18
 
-104'087.75
+104'182.00
 
-118'280.50
+118'387.75
 
-170'326.00
+170'478.75
 
 19
 
-111'939.75
+112'037.25
 
-127'201.75
+127'315.50
 
-183'173.25
+183'332.50
 
 20
 
-120'399.50
+120'503.50
 
-136'818.50
+136'938.75
 
-197'018.25
+197'190.50
 
 21
 
-129'470.25
+129'580.75
 
-147'127.50
+147'251.00
 
-211'861.00
+212'043.00
 
 22
 
-139'181.25
+139'295.00
 
-158'158.00
+158'288.00
 
-227'750.25
+227'935.50
 
 23
 
-149'513.00
+149'630.00
 
-169'900.25
+170'036.75
 
-244'656.75
+244'851.75
 
 24
 
-160'468.75
+160'592.25
 
-182'351.00
+182'490.75
 
-262'587.00
+262'788.50
 
 25
 
-172'061.50
+172'191.50
 
-195'526.50
+195'672.75
 
-281'557.25
+281'768.50
 
 26
 
-184'288.00
+184'418.00
 
-209'417.00
+209'566.50
 
-301'561.00
+301'775.50
 
 27
 
-197'138.50
+197'271.75
 
-224'019.25
+224'172.00
 
-322'588.50
+322'806.25
 
 28
 
-210'600.00
+210'736.50
 
-239'317.00
+239'473.00
 
-344'617.00
+344'841.25
 
-Fassung vom 10. Dezember 2024, in Kraft seit 1. Januar 2025 (KB 21.12.2024)
+Fassung vom 9. Dezember 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
 Der Mindestlohn gemäss den Vorgaben des Gesetzes über den kantonalen Mindestlohn (Mindestlohngesetz, MiLoG) vom 13. Januar 2021
 (SG 812.200) geht den Lohnansätzen gemäss Anhang 1 vor.
 
