@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Europäisches Übereinkommen vom 20. April 1959 über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2022-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20220422/de/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20220422-de-xml-2.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20250213/de/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20250213-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Europäisches Übereinkommen <br>über die Rechtshilfe in Strafsachen
 
 Abgeschlossen in Strassburg am 20. April 1959 <br>Von der Bundesversammlung genehmigt am 27. September 1966[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966 <br>In Kraft getreten für die Schweiz am 20. März 1967
 
-(Stand am 22. April 2022)
+(Stand am 13. Februar 2025)
 
 *Präambel*
 
@@ -287,7 +287,7 @@ Geschehen zu Strassburg, am 20. April 1959, in französischer und englischer Spr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. April 2022
+Geltungsbereich am 13. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -321,7 +321,7 @@ Geltungsbereich am 22. April 2022
 | Monaco* | 19. März | 2007 | 17. Juni | 2007 |
 | Montenegro* | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande* | 14. Februar | 1969 | 15. Mai | 1969 |
-| [tab]Aruba* | 21. Juli | 1993 | 21. Juli | 1993 |
+| Aruba* | 21. Juli | 1993 | 21. Juli | 1993 |
 | Curaçao* | 21. Juli | 1993 | 21. Juli | 1993 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba)* | 21. Juli | 1993 | 21. Juli | 1993 |
 | Sint Maarten* | 21. Juli | 1993 | 21. Juli | 1993 |
@@ -344,15 +344,16 @@ Geltungsbereich am 22. April 2022
 | Ukraine* | 11. März | 1998 | 9. Juni | 1998 |
 | Ungarn* | 13. Juli | 1993 | 11. Oktober | 1993 |
 | Vereinigtes Königreich* | 29. August | 1991 | 27. November | 1991 |
-| [tab]Guernsey | 27. September | 2002 | 20. Januar | 2003 |
-| [tab]Insel Man | 27. Juni | 2003 | 8. Oktober | 2003 |
-| [tab]Jersey* | 27. Juni | 2008 | 2. Oktober | 2008 |
+| Gibraltar | 29. Juli | 2019 | 27. Oktober | 2019 |
+| Guernsey | 27. September | 2002 | 20. Januar | 2003 |
+| Insel Man | 27. Juni | 2003 | 8. Oktober | 2003 |
+| Jersey* | 27. Juni | 2008 | 2. Oktober | 2008 |
 | Zypern* | 24. Februar | 2000 | 24. Mai | 2000 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
-Schweiz**[^11]**
+Schweiz[^11]
 
 *Artikel 1.* Der Schweizerische Bundesrat erklärt, dass als schweizerische Justizbehörden im Sinne des Übereinkommens zu betrachten sind:
 
@@ -384,7 +385,7 @@ Artikel 2
 
 *Artikel 13 Absatz 2.* Die Schweiz behält sich das Recht vor, Ersuchen nach Artikel 13 Absatz 2 nur stattzugeben, wenn darin die Notwendigkeit der Beschaffung des Strafregisterauszuges auf dem amtlichen Wege stichhaltig begründet ist, da jedermann das Recht hat, Auszüge aus dem Strafregister zu verlangen, die seine Person betreffen.
 
-*Artikel 15 Absatz 2.* Die Schweiz beabsichtigt, einen Einleitungssatz informativer Art der Erklärung zu Artikel 15 Absatz 2 des Übereinkommens mit folgendem Wortlaut hinzuzufügen: «Die Liste der örtlich zuständigen schweizerischen Zentralbehörden, an die ein Ersuchen gerichtet werden kann, kann online unter folgender Adresse abgefragt werden: http://www.elorge.admin.ch».
+*Artikel 15 Absatz 2.* Die Schweiz beabsichtigt, einen Einleitungssatz informativer Art der Erklärung zu Artikel 15 Absatz 2 des Übereinkommens mit folgendem Wortlaut hinzuzufügen: «Die Liste der örtlich zuständigen schweizerischen Zentralbehörden, an die ein Ersuchen gerichtet werden kann, kann online unter folgender Adresse abgefragt werden: www.elorge.admin.ch».
 
 *Artikel 16 Absatz 2.* Die Schweiz verlangt, dass an die schweizerischen Behörden gerichtete Rechtshilfeersuchen und deren Anlagen, mit Ausnahme der Ersuchen um Zustellung einer Vorladung, soweit sie nicht in deutscher, französischer oder italienischer Sprache abgefasst sind, mit einer Übersetzung in eine dieser Sprachen zu versehen sind.
 

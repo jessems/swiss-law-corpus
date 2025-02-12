@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959"
 lang: "fr"
-version: "2022-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20220422/fr/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20220422-fr-xml-2.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20250213/fr/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20250213-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention européenne<br>d’entraide judiciaire en matière pénale
 
 Conclue à Strasbourg le 20 avril 1959<br>Approuvée par l’Assemblée fédérale le 27 septembre 1966[^1]<br>Instrument de ratification déposé par la Suisse le 20 décembre 1966<br>Entrée en vigueur pour la Suisse le 20 mars 1967
 
-(Etat le 22 avril 2022)
+(État le 13 février 2025)
 
 *Préambule*
 
@@ -287,9 +287,9 @@ Fait à Strasbourg, le 20 avril 1959, en français et en anglais, les deux texte
 
 (Suivent les signatures)
 
-Champ d’application le 22 avril 2022
+Champ d’application le 13 février 2025
 
-| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie* | 4 avril | 2000 | 3 juillet | 2000 |
 | Allemagne* | 2 octobre | 1976 | 1<sup>er</sup> janvier | 1977 |
@@ -329,13 +329,14 @@ Champ d’application le 22 avril 2022
 | Pays-Bas* | 14 février | 1969 | 15 mai | 1969 |
 | Aruba* | 21 juillet | 1993 | 21 juillet | 1993 |
 | Curaçao* | 21 juillet | 1993 | 21 juillet | 1993 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba)* | 21 juillet | 1993 | 21 juillet | 1993 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)* | 21 juillet | 1993 | 21 juillet | 1993 |
 | Sint Maarten* | 21 juillet | 1993 | 21 juillet | 1993 |
 | Pologne* | 19 mars | 1996 | 17 juin | 1996 |
 | Portugal* | 27 septembre | 1994 | 26 décembre | 1994 |
 | République tchèque* | 15 avril | 1992 | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 17 mars | 1999 | 15 juin | 1999 |
 | Royaume-Uni* | 29 août | 1991 | 27 novembre | 1991 |
+| Gibraltar | 29 juillet | 2019 | 27 octobre | 2019 |
 | Guernesey | 27 septembre | 2002 | 20 janvier | 2003 |
 | Île de Man | 27 juin | 2003 | 8 octobre | 2003 |
 | Jersey* | 27 juin | 2008 | 2 octobre | 2008 |
@@ -348,11 +349,11 @@ Champ d’application le 22 avril 2022
 | Suisse* | 20 décembre | 1966 | 20 mars | 1967 |
 | Turquie* | 24 juin | 1969 | 22 septembre | 1969 |
 | Ukraine | 11 mars | 1998 | 9 juin | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^12]**
+Suisse[^12]
 
 *Art. 1.* Le Conseil fédéral suisse déclare que les autorités suivantes doivent être considérées comme autorités judiciaires suisses aux fins de la convention:
 
