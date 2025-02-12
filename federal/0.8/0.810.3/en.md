@@ -4,8 +4,8 @@ sr: "0.810.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1067"
 title: "Council of Europe Convention of 25 March 2015 against Trafficking in Human Organs"
 lang: "en"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20210201-en-xml-7.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20250213/en/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20250213-en-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Council of Europe Convention against Trafficking in Human Organs
 
 Concluded in Santiago de Compostela on 25 March 2015<br>Approved by the Federal Assembly on 19 June 2020[^1]<br>Swiss Instrument of Ratification deposited on 21 October 2020<br>Entry into force for Switzerland on 1 February 2021
 
-(Status as of 1 February 2021)
+(Status as of 13 February 2025)
 
 *Preamble*
 
@@ -401,21 +401,24 @@ Done in Santiago de Compostela, this 25th day of March 2015, in English and in F
 
 (Signatures follow)
 
-Scope of Application as of 8 December 2020
+Scope of Application as of 13 February 2025
 
 | Contracting States | Ratification |  | Entry into force |  |
 |---|---|---|---|---|
 | Albania | 6 June | 2016 | 1 March | 2018 |
+| Costa Rica | 24 November | 2021 | 1 March | 2022 |
 | Croatia* | 16 May | 2019 | 1 September | 2019 |
 | Czech Republic* | 21 September | 2017 | 1 March | 2018 |
+| France* | 18 January | 2023 | 1 May | 2023 |
 | Latvia | 9 July | 2019 | 1 November | 2019 |
 | Malta | 7 November | 2017 | 1 March | 2018 |
 | Moldova | 21 June | 2017 | 1 March | 2018 |
 | Montenegro | 5 February | 2019 | 1 June | 2019 |
 | Norway | 12 September | 2017 | 1 March | 2018 |
 | Portugal | 8 November | 2018 | 1 March | 2019 |
+| Spain* | 15 December | 2020 | 1 April | 2021 |
 | Switzerland | 21 October | 2020 | 1 February | 2021 |
-| * For reservations and declarations, see below. <br>The reservations and declarations are not published in the AS. The French and English texts may be viewed on the Council of Europe website: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis or obtained from the Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern. |  |  |  |  |
+| * Reservations and declarations. <br>The reservations and declarations are not published in the AS. The French and English texts may be viewed on the Council of Europe website: www.coe.int or obtained from the Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern. |  |  |  |  |
 
 [^1]: AS 2020 6567
 [^2]: SR 0.101

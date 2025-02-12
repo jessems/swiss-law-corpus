@@ -4,8 +4,8 @@ sr: "0.810.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1067"
 title: "Convenzione del Consiglio d'Europa del 25 marzo 2015 contro il traffico di organi umani"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20210201-it-xml-7.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20250213/it/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20250213-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione del Consiglio d’Europa <br>contro il traffico di organi umani
 
-Conclusa a Santiago de Compostela il 25 marzo 2015
+Conclusa a Santiago de Compostela il 25 marzo 2015<br>Approvata dall’Assemblea federale il 19 giugno 2020[^1]<br>Strumento di ratifica depositato dalla Svizzera il 21 ottobre 2020<br>Entrata in vigore per la Svizzera il 1° febbraio 2021
 
-Approvata dall’Assemblea federale il 19 giugno 2020[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 21 ottobre 2020
-
-Entrata in vigore per la Svizzera il 1° febbraio 2021
-
-(Stato 1° febbraio 2021)
+(Stato 13 febbraio 2021)
 
 *Preambolo*
 
@@ -409,21 +403,24 @@ Fatto a Santiago de Compostela il 25 marzo 2015, in francese e inglese, entrambi
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 dicembre 2020
+Campo d’applicazione il 13 febbraio 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 giugno | 2016 | 1° marzo | 2018 |
 | Ceca, Repubblica* | 21 settembre | 2017 | 1° marzo | 2018 |
+| Costa Rica | 24 novembre | 2021 | 1° marzo | 2022 |
 | Croazia* | 16 maggio | 2019 | 1° settembre | 2019 |
+| Francia* | 18 gennaio | 2023 | 1° maggio | 2023 |
 | Lettonia | 9 luglio | 2019 | 1° novembre | 2019 |
 | Malta | 7 novembre | 2017 | 1° marzo | 2018 |
 | Moldova | 21 giugno | 2017 | 1° marzo | 2018 |
 | Montenegro | 5 febbraio | 2019 | 1° giugno | 2019 |
 | Norvegia | 12 settembre | 2017 | 1° marzo | 2018 |
 | Portogallo | 8 novembre | 2018 | 1° marzo | 2019 |
+| Spagna* | 15 dicembre | 2020 | 1° aprile | 2021 |
 | Svizzera | 21 ottobre | 2020 | 1° febbraio | 2021 |
-| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2020 6567
 [^2]: RS 0.101
