@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Accord européen du 20 avril 1959 relatif à la suppression des visas pour les réfugiés"
 lang: "fr"
-version: "2013-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20130717/fr/xml/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20130717-fr-xml-2.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20250213/fr/xml/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20250213-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord européen<br>relatif à la suppression des visas pour les réfugiés
 
 Conclu à Strasbourg le 20 avril 1959<br>Approuvé par l’Assemblée fédérale le 27 septembre 1966[^1]<br>Instrument de ratification déposé par la Suisse le 20 décembre 1966<br>Entré en vigueur pour la Suisse le 21 janvier 1967
 
-(Etat le 17 juillet 2013)
+(État le 13 février 2025)
 
 Les Gouvernements signataires, Membres du Conseil de l’Europe, désireux de faciliter les voyages des réfugiés résidant sur leurs territoires,
 
@@ -85,7 +85,7 @@ Après l’entrée en vigueur du présent Accord, le Comité des Ministres du Co
 
 ###### Art. 11
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Membres du Conseil et aux Etats adhérents:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Membres du Conseil et aux États adhérents:
 
 - a. Toutes signatures avec les réserves éventuelles de ratification, le dépôt de tout instrument de ratification et la date de l’entrée en vigueur du présent Accord;
 - b. Le dépôt de tout instrument d’adhésion effectué en application de l’art. 10;
@@ -101,9 +101,9 @@ Fait à Strasbourg, le 20 avril 1959, en français et en anglais, les deux texte
 
 (Suivent les signatures)
 
-Champ d’application le 17 juillet 2013
+Champ d’application le 13 février 2025
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 6 novembre | 1961 | 7 décembre | 1961 |
 | Belgique | 20 avril | 1959 Si | 3 septembre | 1960 |
@@ -111,7 +111,7 @@ Champ d’application le 17 juillet 2013
 | Espagne | 30 juin | 1982 | 1<sup>er</sup> août | 1982 |
 | Finlande* | 4 juillet | 1990 | 5 août | 1990 |
 | Hongrie* | 6 novembre | 2009 | 7 décembre | 2009 |
-| Irlande | 29 octobre | 1969 Si | 30 novembre | 1969 |
+| Irlande* | 29 octobre | 1969 Si | 30 novembre | 1969 |
 | Islande | 8 septembre | 1966 | 9 octobre | 1966 |
 | Italie | 1<sup>er</sup> juin | 1965 | 2 juillet | 1965 |
 | Liechtenstein* | 28 octobre | 1969 A | 29 novembre | 1969 |
@@ -127,10 +127,9 @@ Champ d’application le 17 juillet 2013
 | Slovaquie* | 27 janvier | 2005 | 28 février | 2005 |
 | Suède* | 30 novembre | 1960 Si | 1<sup>er</sup> janvier | 1961 |
 | Suisse* | 20 décembre | 1966 | 21 janvier | 1967 |
-| * | Réserves et déclarations.<br>Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Pour le Royaume en Europe |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe |  |  |  |  |
 
-Réserves et déclarations
+Déclarations
 
 Suisse
 
