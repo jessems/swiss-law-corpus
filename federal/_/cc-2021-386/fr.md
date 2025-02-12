@@ -3,14 +3,14 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/386"
 title: "Convention du Conseil de l’Europe du 16 mai 2005 pour la prévention du terrorisme"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/386/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-386-20210701-fr-xml-3.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/386/20250213/fr/xml/fedlex-data-admin-ch-eli-cc-2021-386-20250213-fr-xml.xml"
 format: "akn"
 ---
 
 0.311.61
 
-RO **2021** 386, FF **2018** 6469
+RO **2021** 386; FF **2018** 6469
 
 Texte original
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 25 septembre 2020[^1]<br>Instrument 
 
 Entrée en vigueur pour la Suisse le 1er juillet 2021
 
-(Etat le 1<sup>er</sup> juillet 2021)
+(État le 13 février 2025)
 
-Les Etats membres du Conseil de l’Europe et les autres Signataires;
+Les États membres du Conseil de l’Europe et les autres Signataires;
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres;
 
@@ -231,7 +231,7 @@ La présente Convention ne s’applique pas lorsque les infractions visées aux 
 
 <sup>7</sup> Chaque fois qu’une Partie décide de ne pas extrader une personne en vertu de l’application de cette réserve, après avoir reçu une demande d’extradition d’une autre Partie, elle soumet l’affaire, sans exception aucune et sans retard injustifié, à ses autorités compétentes en vue de poursuites, sauf si d’autres dispositions ont été convenues entre la Partie requérante et la Partie requise. Les autorités compétentes, en vue des poursuites dans la Partie requise, prennent leur décision dans les mêmes conditions que pour toute infraction de caractère grave, conformément aux lois de cette Partie. La Partie requise communique sans retard injustifié l’issue finale des poursuites à la Partie requérante et au Secrétaire Général du Conseil de l’Europe, qui la communique à la Consultation des Parties prévue à l’art. 30.
 
-<sup>8</sup> La décision de refus de la demande d’extradition en vertu de cette réserve est communiquée aussitôt à la Partie requérante. Si aucune décision judiciaire sur le fond n’est prise dans la Partie requise en vertu du par. 7 dans un délai raisonnable, la Partie requérante peut en informer le Secrétaire Général du Conseil de l’Europe qui soumet la question à la Consultation des Parties prévue à l’art. 30. Cette Consultation examine la question, émet un avis sur la conformité du refus avec les dispositions de la Convention et le soumet au Comité des Ministres afin qu’il adopte une déclaration en la matière. Lorsqu’il exerce ses fonctions en vertu de ce paragraphe, le Comité des Ministres se réunit dans sa composition restreinte aux Etats contractants.
+<sup>8</sup> La décision de refus de la demande d’extradition en vertu de cette réserve est communiquée aussitôt à la Partie requérante. Si aucune décision judiciaire sur le fond n’est prise dans la Partie requise en vertu du par. 7 dans un délai raisonnable, la Partie requérante peut en informer le Secrétaire Général du Conseil de l’Europe qui soumet la question à la Consultation des Parties prévue à l’art. 30. Cette Consultation examine la question, émet un avis sur la conformité du refus avec les dispositions de la Convention et le soumet au Comité des Ministres afin qu’il adopte une déclaration en la matière. Lorsqu’il exerce ses fonctions en vertu de ce paragraphe, le Comité des Ministres se réunit dans sa composition restreinte aux États contractants.
 
 ###### Art. 21 Clause de discrimination
 
@@ -253,11 +253,11 @@ La présente Convention ne s’applique pas lorsque les infractions visées aux 
 
 ###### Art. 23 Signature et entrée en vigueur
 
-<sup>1</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe, de la Communauté européenne et des Etats non membres qui ont participé à son élaboration.
+<sup>1</sup> La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe, de la Communauté européenne et des États non membres qui ont participé à son élaboration.
 
 <sup>2</sup> La présente Convention est soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation sont déposés près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>3</sup> La présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle six Signataires, dont au moins quatre Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la présente Convention, conformément aux dispositions du par. 2.
+<sup>3</sup> La présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle six Signataires, dont au moins quatre États membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la présente Convention, conformément aux dispositions du par. 2.
 
 <sup>4</sup> Pour tout Signataire qui exprimera ultérieurement son consentement à être lié par la présente Convention, celle-ci entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de l’expression de son consentement à être lié par la présente Convention, conformément aux dispositions du par. 2.
 
@@ -350,7 +350,7 @@ Les Parties se concertent périodiquement, afin:
 
 ###### Art. 32 Notification
 
-Le Secrétaire Général du Conseil de l’Europe notifie aux Etats membres du Conseil de l’Europe, à la Communauté européenne, aux Etats non membres ayant participé à l’élaboration de la présente Convention, ainsi qu’à tout Etat y ayant adhéré ou ayant été invité à y adhérer:
+Le Secrétaire Général du Conseil de l’Europe notifie aux États membres du Conseil de l’Europe, à la Communauté européenne, aux États non membres ayant participé à l’élaboration de la présente Convention, ainsi qu’à tout Etat y ayant adhéré ou ayant été invité à y adhérer:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -360,7 +360,7 @@ Le Secrétaire Général du Conseil de l’Europe notifie aux Etats membres du C
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-Fait à Varsovie, le 16 mai 2005, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, à la Communauté européenne, aux Etats non membres ayant participé à l’élaboration de la Convention et à tout Etat invité à y adhérer.
+Fait à Varsovie, le 16 mai 2005, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe, à la Communauté européenne, aux États non membres ayant participé à l’élaboration de la Convention et à tout Etat invité à y adhérer.
 
 (Suivent les signatures)
 
@@ -380,56 +380,58 @@ Annexe
 - 10. Convention internationale pour la répression du financement du terrorisme, adoptée à New York le 9 décembre 1999[^15];
 - 11. Convention internationale pour la répression des actes de terrorisme nucléaire, adoptée à New York le 13 avril 2005[^16].
 
-Champ d’application le 21 juin 2021
+Champ d’application le 13 février 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 6 février | 2007 | 1<sup>er</sup> juin | 2007 |
 | Allemagne | 10 juin | 2011 | 1<sup>er</sup> octobre | 2011 |
-| Andorre * | 6 mai | 2008 | 1<sup>er</sup> septembre | 2008 |
-| Arménie * | 30 août | 2016 | 1<sup>er</sup> décembre | 2016 |
+| Andorre* | 6 mai | 2008 | 1<sup>er</sup> septembre | 2008 |
+| Arménie* | 30 août | 2016 | 1<sup>er</sup> décembre | 2016 |
 | Autriche | 15 décembre | 2009 | 1<sup>er</sup> avril | 2010 |
-| Azerbaïdjan * | 4 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Azerbaïdjan* | 4 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Belgique* | 7 janvier | 2022 | 1<sup>er</sup> mai | 2022 |
 | Bosnie et Herzégovine | 11 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
 | Bulgarie | 31 juillet | 2006 | 1<sup>er</sup> juin | 2007 |
 | Chypre | 23 janvier | 2009 | 1<sup>er</sup> mai | 2009 |
 | Croatie | 21 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
-| Danemark * | 24 avril | 2007 | 1<sup>er</sup> août | 2007 |
-| Espagne * | 27 février | 2009 | 1<sup>er</sup> juin | 2009 |
+| Danemark* | 24 avril | 2007 | 1<sup>er</sup> août | 2007 |
+| Espagne* | 27 février | 2009 | 1<sup>er</sup> juin | 2009 |
 | Estonie | 15 mai | 2009 | 1<sup>er</sup> septembre | 2009 |
 | Finlande | 17 janvier | 2008 | 1<sup>er</sup> mai | 2008 |
 | France | 29 avril | 2008 | 1<sup>er</sup> août | 2008 |
-| Hongrie * | 21 mars | 2011 | 1<sup>er</sup> juillet | 2011 |
+| Hongrie* | 21 mars | 2011 | 1<sup>er</sup> juillet | 2011 |
 | Italie | 21 février | 2017 | 1<sup>er</sup> juin | 2017 |
 | Lettonie | 2 février | 2009 | 1<sup>er</sup> juin | 2009 |
 | Liechtenstein | 22 novembre | 2016 | 1<sup>er</sup> mars | 2017 |
 | Lituanie | 15 mai | 2014 | 1<sup>er</sup> septembre | 2014 |
 | Luxembourg | 31 janvier | 2013 | 1<sup>er</sup> mai | 2013 |
 | Macédoine du Nord | 23 mars | 2010 | 1<sup>er</sup> juillet | 2010 |
-| Malte * | 8 juin | 2015 | 1<sup>er</sup> octobre | 2015 |
-| Moldova * | 13 mai | 2008 | 1<sup>er</sup> septembre | 2008 |
+| Malte* | 8 juin | 2015 | 1<sup>er</sup> octobre | 2015 |
+| Moldova* | 13 mai | 2008 | 1<sup>er</sup> septembre | 2008 |
 | Monaco | 25 avril | 2016 | 1<sup>er</sup> août | 2016 |
 | Monténégro | 12 septembre | 2008 | 1<sup>er</sup> janvier | 2009 |
-| Norvège * | 1<sup>er</sup> février | 2010 | 1<sup>er</sup> juin | 2010 |
-| Pays-Bas * | 22 juillet | 2010 | 1<sup>er</sup> novembre | 2010 |
+| Norvège* | 1<sup>er</sup> février | 2010 | 1<sup>er</sup> juin | 2010 |
+| Pays-Bas* | 22 juillet | 2010 | 1<sup>er</sup> novembre | 2010 |
 | Pays-Bas |  |  |  |  |
-| Aruba * | 22 juillet | 2010 | 1<sup>er</sup> novembre | 2010 |
+| Aruba* | 22 juillet | 2010 | 1<sup>er</sup> novembre | 2010 |
+| Curaçao* | 1<sup>er</sup> mars | 2024 | 1<sup>er</sup> mars | 2024 |
 | Partie caraïbe (Bonaire, <br>Sint Eustatius et Saba) | 1<sup>er</sup> octobre | 2019 | 1<sup>er</sup> octobre | 2019 |
 | Pologne | 3 avril | 2008 | 1<sup>er</sup> août | 2008 |
 | Portugal | 19 août | 2015 | 1<sup>er</sup> décembre | 2015 |
 | Roumanie | 21 février | 2007 | 1<sup>er</sup> juin | 2007 |
-| Russie * | 19 mai | 2006 | 1<sup>er</sup> juin | 2017 |
+| Russie* | 19 mai | 2006 | 1<sup>er</sup> juin | 2017 |
 | République tchèque | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2018 |
 | Saint-Marin | 12 janvier | 2021 | 1<sup>er</sup> mai | 2021 |
 | Serbie | 14 avril | 2009 | 1<sup>er</sup> août | 2009 |
 | Slovaquie | 29 janvier | 2007 | 1<sup>er</sup> juin | 2007 |
 | Slovénie | 18 décembre | 2009 | 1<sup>er</sup> avril | 2010 |
 | Suisse | 25 mars | 2021 | 1<sup>er</sup> juillet | 2021 |
-| Suède * | 30 août | 2010 | 1<sup>er</sup> décembre | 2010 |
-| Turquie * | 23 mars | 2012 | 1<sup>er</sup> juillet | 2012 |
-| Ukraine * | 21 décembre | 2006 | 1<sup>er</sup> juin | 2007 |
+| Suède* | 30 août | 2010 | 1<sup>er</sup> décembre | 2010 |
+| Turquie* | 23 mars | 2012 | 1<sup>er</sup> juillet | 2012 |
+| Ukraine* | 21 décembre | 2006 | 1<sup>er</sup> juin | 2007 |
 | Union européenne (UE) | 26 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet (Conseil de l’Europe http://conventions.coe.int) ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
 
 [^1]: art.1 al.1 let.a de l’AF du 25 sept. 2020 (RO 2021 360)
 [^2]: RS 0.111

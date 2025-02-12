@@ -3,14 +3,14 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/386"
 title: "Convenzione del Consiglio d’Europa del 16 maggio 2005 per la prevenzione del terrorismo"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/386/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-386-20210701-it-xml-3.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/386/20250213/it/xml/fedlex-data-admin-ch-eli-cc-2021-386-20250213-it-xml.xml"
 format: "akn"
 ---
 
 0.311.61
 
-RU **2021** 386; FF **2018** 5541
+<sup></sup> RU **2021** 386; FF **2018** 5541
 
 Traduzione
 
@@ -24,9 +24,9 @@ Strumento di ratifica depositato dalla Svizzera il 25 marzo 2021
 
 Entrata in vigore per la Svizzera il 1° luglio 2021
 
-(Stato 1° luglio 2021)
+(Stato 13 febbraio 2025)
 
-*Gli Stati membri del Consiglio d’Europa <br>e <br>gli altri firmatari della presente Convenzione,*
+*Gli Stati membri del Consiglio d’Europa**<br>e**<br>gli altri firmatari della presente Convenzione,*
 
 considerando che scopo del Consiglio d’Europa è realizzare un’unione più stretta fra i suoi membri;
 
@@ -382,7 +382,7 @@ Allegato
 - 10. Convenzione internazionale per la repressione del finanziamento del terrorismo, adottata a New York il 9 dicembre 1999[^16];
 - 11. Convenzione internazionale per la repressione degli atti di terrorismo nucleare, adottata a New York il 13 aprile 2005[^17] <sup>[^18]</sup>.
 
-# Campo d’applicazione il 21 giugno 2021
+Campo d’applicazione il 13 febbraio 2025
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -391,6 +391,7 @@ Allegato
 | Armenia * | 30 agosto | 2016 | 1° dicembre | 2016 |
 | Austria | 15 dicembre | 2009 | 1° aprile | 2010 |
 | Azerbaigian * | 4 aprile | 2014 | 1° agosto | 2014 |
+| Belgio* | 7 gennaio | 2022 | 1° maggio | 2022 |
 | Bosnia ed Erzegovina | 11 gennaio | 2008 | 1° maggio | 2008 |
 | Bulgaria | 31 luglio | 2006 | 1° giugno | 2007 |
 | Cipro | 23 gennaio | 2009 | 1° maggio | 2009 |
@@ -414,6 +415,7 @@ Allegato
 | Paesi Bassi * | 22 luglio | 2010 | 1° novembre | 2010 |
 | Paesi Bassi |  |  |  |  |
 | Aruba * | 22 luglio | 2010 | 1° novembre | 2010 |
+| Curaçao* | 1° marzo | 2024 | 1° marzo | 2024 |
 | Parte caraibica (Bonaire, <br>Sant’Eustachio e Saba) | 1° ottobre | 2019 | 1° ottobre | 2019 |
 | Polonia | 3 aprile | 2008 | 1° agosto | 2008 |
 | Portogallo | 19 agosto | 2015 | 1° dicembre | 2015 |
@@ -431,7 +433,7 @@ Allegato
 | Ucraina * | 21 dicembre | 2006 | 1° giugno | 2007 |
 | Ungheria * | 21 marzo | 2011 | 1° luglio | 2011 |
 | Unione europea (UE) | 26 giugno | 2018 | 1° ottobre | 2018 |
-| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito Internet (Consiglio d’Europa http://conventions.coe.int) o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 25 set. 2020 (RU 2021 360).
 [^2]: RS 0.111

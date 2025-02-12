@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/386"
 title: "Übereinkommen des Europarats vom 16. Mai 2005 zur Verhütung des Terrorismus"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/386/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-386-20210701-de-xml-3.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/386/20250213/de/xml/fedlex-data-admin-ch-eli-cc-2021-386-20250213-de-xml.xml"
 format: "akn"
 ---
 
@@ -22,9 +22,9 @@ Von der Bundesversammlung genehmigt am 25. September 2020[^1] <br>Schweizerische
 
 In Kraft getreten für die Schweiz am 1. Juli 2021
 
-(Stand am 1. Juli 2021)
+(Stand am 13. Februar 2025)
 
-*Die Mitgliedstaaten des Europarats <br>und <br>die anderen Unterzeichner dieses Übereinkommens,*
+*Die Mitgliedstaaten des Europarats**<br>und**<br>die anderen Unterzeichner dieses Übereinkommens,*
 
 von der Erwägung geleitet, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
 
@@ -380,18 +380,19 @@ Anhang
 - 10. Internationales Übereinkommen zur Bekämpfung der Finanzierung des Terrorismus, angenommen am 9. Dezember 1999[^20] in New York.
 - 11. Internationales Übereinkommen zur Bekämpfung nuklearterroristischer Handlungen, angenommen am 13. April 2005[^21] in New York[^22].
 
-Geltungsbereich am 21. Juni 2021
+Geltungsbereich am 13. Februar 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 6. Februar | 2007 | 1. Juni | 2007 |
-| Andorra * | 6. Mai | 2008 | 1. September | 2008 |
-| Armenien * | 30. August | 2016 | 1. Dezember | 2016 |
-| Aserbaidschan * | 4. April | 2014 | 1. August | 2014 |
+| Andorra* | 6. Mai | 2008 | 1. September | 2008 |
+| Armenien* | 30. August | 2016 | 1. Dezember | 2016 |
+| Aserbaidschan* | 4. April | 2014 | 1. August | 2014 |
+| Belgien* | 7. Januar | 2022 | 1. Mai | 2022 |
 | Bosnien und Herzegowina | 11. Januar | 2008 | 1. Mai | 2008 |
 | Bulgarien | 31. Juli | 2006 | 1. Juni | 2007 |
 | Deutschland | 10. Juni | 2011 | 1. Oktober | 2011 |
-| Dänemark * | 24. April | 2007 | 1. August | 2007 |
+| Dänemark* | 24. April | 2007 | 1. August | 2007 |
 | Estland | 15. Mai | 2009 | 1. September | 2009 |
 | Europäische Union (EU) | 26. Juni | 2018 | 1. Oktober | 2018 |
 | Finnland | 17. Januar | 2008 | 1. Mai | 2008 |
@@ -402,34 +403,35 @@ Geltungsbereich am 21. Juni 2021
 | Liechtenstein | 22. November | 2016 | 1. März | 2017 |
 | Litauen | 15. Mai | 2014 | 1. September | 2014 |
 | Luxemburg | 31. Januar | 2013 | 1. Mai | 2013 |
-| Malta * | 8. Juni | 2015 | 1. Oktober | 2015 |
-| Moldau * | 13. Mai | 2008 | 1. September | 2008 |
+| Malta* | 8. Juni | 2015 | 1. Oktober | 2015 |
+| Moldau* | 13. Mai | 2008 | 1. September | 2008 |
 | Monaco | 25. April | 2016 | 1. August | 2016 |
 | Montenegro | 12. September | 2008 | 1. Januar | 2009 |
-| Niederlande * | 22. Juli | 2010 | 1. November | 2010 |
+| Niederlande* | 22. Juli | 2010 | 1. November | 2010 |
 | Niederlande |  |  |  |  |
-| Aruba * | 22. Juli | 2010 | 1. November | 2010 |
+| Aruba* | 22. Juli | 2010 | 1. November | 2010 |
+| Curaçao* | 1. März | 2024 | 1. März | 2024 |
 | Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 1. Oktober | 2019 | 1. Oktober | 2019 |
 | Nordmazedonien | 23. März | 2010 | 1. Juli | 2010 |
-| Norwegen * | 1. Februar | 2010 | 1. Juni | 2010 |
+| Norwegen* | 1. Februar | 2010 | 1. Juni | 2010 |
 | Österreich | 15. Dezember | 2009 | 1. April | 2010 |
 | Polen | 3. April | 2008 | 1. August | 2008 |
 | Portugal | 19. August | 2015 | 1. Dezember | 2015 |
 | Rumänien | 21. Februar | 2007 | 1. Juni | 2007 |
-| Russland * | 19. Mai | 2006 | 1. Juni | 2017 |
+| Russland* | 19. Mai | 2006 | 1. Juni | 2017 |
 | San Marino | 12. Januar | 2021 | 1. Mai | 2021 |
-| Schweden * | 30. August | 2010 | 1. Dezember | 2010 |
+| Schweden* | 30. August | 2010 | 1. Dezember | 2010 |
 | Schweiz | 25. März | 2021 | 1. Juli | 2021 |
 | Serbien | 14. April | 2009 | 1. August | 2009 |
 | Slowakei | 29. Januar | 2007 | 1. Juni | 2007 |
 | Slowenien | 18. Dezember | 2009 | 1. April | 2010 |
-| Spanien * | 27. Februar | 2009 | 1. Juni | 2009 |
+| Spanien* | 27. Februar | 2009 | 1. Juni | 2009 |
 | Tschechische Republik | 21. September | 2017 | 1. Januar | 2018 |
-| Türkei * | 23. März | 2012 | 1. Juli | 2012 |
-| Ukraine * | 21. Dezember | 2006 | 1. Juni | 2007 |
-| Ungarn * | 21. März | 2011 | 1. Juli | 2011 |
+| Türkei* | 23. März | 2012 | 1. Juli | 2012 |
+| Ukraine* | 21. Dezember | 2006 | 1. Juni | 2007 |
+| Ungarn* | 21. März | 2011 | 1. Juli | 2011 |
 | Zypern | 23. Januar | 2009 | 1. Mai | 2009 |
-| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. a des BB vom 25. Sept. 2020 (AS 2021 360)
 [^2]: Österreich (AT) (durchgehend): lit.
