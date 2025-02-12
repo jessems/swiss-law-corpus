@@ -1,22 +1,22 @@
 ---
 jurisdiction: "BS"
 number: "164.420"
-title: "Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
+title: "Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeitenden des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/240300/de"
+version: "2025-02-13"
+source: "https://www.lexfind.ch/tolv/254506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3462"
 format: "pdf"
 ---
 
-Spesenverordnung
+Lohn und Entschädigungen
 
 164.420
 
 Verordnung über die Ausrichtung von Spesen und Entschädigungen an die
-Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
+Mitarbeitenden des Kantons Basel-Stadt *
 (Spesenverordnung)
-Vom 27. Juni 1995 (Stand 1. Juli 2020)
+Vom 27. Juni 1995 (Stand 13. Februar 2025)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -25,9 +25,9 @@ I.
 
 Allgemeines
 
-Mitarbeiterinnen und Mitarbeiter, die im Rahmen ihrer Tätigkeit funktionsbedingte Auslagen haben,
-erhalten diese im Sinne einer vollen oder teilweisen Spesen- bzw. Kostenvergütung nach Massgabe
-der nachstehenden Bestimmungen zurückerstattet.
+Mitarbeitende, die im Rahmen ihrer Tätigkeit funktionsbedingte Auslagen haben, erhalten diese im
+Sinne einer vollen oder teilweisen Spesen- bzw. Kostenvergütung nach Massgabe der nachstehenden
+Bestimmungen zurückerstattet. *
 2
 Die Departemente können für einzelne Bereiche von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung durch den Regierungsrat. *
 1
@@ -56,7 +56,7 @@ c)
 
 Reisespesen
 
-Reisespesen werden für Auslagen von Mitarbeiterinnen und Mitarbeitern auf Dienstreisen zur Erledigung von Dienstgeschäften ausserhalb des Dienstortes vergütet.
+Reisespesen werden für Auslagen von Mitarbeitenden auf Dienstreisen zur Erledigung von Dienstgeschäften ausserhalb des Dienstortes vergütet. *
 1
 
 A. Reise- und Transportspesen
@@ -81,7 +81,7 @@ Softwarebedingte, redaktionelle Einfügungen von Gliederungsbuchstaben oder -zif
 
 164.420
 
-Spesenverordnung
+Lohn und Entschädigungen
 
 § 5*
 
@@ -134,10 +134,11 @@ mit Dienstfahrzeugen obligatorisch.
 
 § 9
 
-Motorrad-, Moped- und Fahrradentschädigung
+Dienstfahrten mit Motorrad-, Moped- und Fahrrad *
 
-Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche werden anstelle eines
-Umweltschutz-Abonnements für die Verwendung privater Motorräder, Kleinmotorräder, Motorfahrräder und Fahrräder jährliche Pauschalentschädigungen von einheitlich CHF 300 ausgerichtet. *
+Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche werden anstelle einer
+Spesenentschädigung gemäss § 13 Abs. 1 für die Verwendung privater Motorräder, Kleinmotorräder,
+Motorfahrräder und Fahrräder jährliche Pauschalentschädigungen von einheitlich CHF 300 ausgerichtet. *
 2
 Zusätzliche Kilometer-Entschädigungen (bzw. Tram-Entschädigungen) werden keine ausgerichtet.
 Dies gilt auch für sporadisch ausgeführte Dienstfahrten.
@@ -161,12 +162,6 @@ Mitarbeiterinnen und Mitarbeiter der LK 16-28:
 
 1. Klasse
 
-b)
-
-Mitarbeiterinnen und Mitarbeiter der LK 01-15:
-
-2. Klasse
-
 2)
 
 Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
@@ -174,11 +169,17 @@ Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikation
 
 2
 
-Spesenverordnung
-
-c)
+Lohn und Entschädigungen
 
 164.420
+
+b)
+
+Mitarbeiterinnen und Mitarbeiter der LK 01-15:
+
+2. Klasse
+
+c)
 
 Mitarbeiterinnen und Mitarbeiter der LK 01-15 in Begleitung eines bzw. einer Vorgesetzen der Lohnklasse 16-28:
 
@@ -225,9 +226,12 @@ die effektiven Auslagen ersetzt werden.
 
 § 13
 
-Tramspesen
+Dienstfahrten mit Tram und Bus *
 
-Mitarbeiterinnen und Mitarbeiter, die durchschnittlich vier angeordnete Dienstfahrten (ohne Arbeitsweg) pro Woche ausführen müssen, haben Anspruch auf ein Umweltschutz-Abonnement des Tarifverbundes. Der Selbstbehalt beträgt 20% des um die Subvention des Wohnortkantons gekürzten Abonnements-Gesamtpreises. Für sporadische Dienstfahrten stehen auf den zuständigen Sekretariaten Mehrfahrtenkarten zur Verfügung.
+Bei durchschnittlich mindestens vier angeordneten Dienstfahrten pro Woche haben die Mitarbeitenden nach dem Erwerb eines Jobtickets des Tarifverbunds Nordwestschweiz (TNW) Anspruch auf eine
+Rückvergütung der Kosten bis zu einem Selbstbehalt von 20 %. *
+1bis
+Für sporadische Dienstfahrten stehen auf den zuständigen Sekretariaten Mehrfahrtenkarten zur Verfügung. *
 2
 Reinigungshilfen im Stundenlohn, die durchschnittlich für nicht mehr als drei Stunden pro Tag angestellt sind, erhalten einen Beitrag in der Höhe der effektiven Fahrtkosten für den Arbeitsweg, jedoch
 höchstens bis zu einem Betrag von CHF 27 pro Monat. *
@@ -242,10 +246,9 @@ C. Übrige Spesen und Kostenbeiträge
 § 15 *
 
 …
-
 3
 
-Spesenverordnung
+Lohn und Entschädigungen
 
 § 16
 
@@ -308,7 +311,7 @@ Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikation
 
 164.420
 
-Spesenverordnung
+Lohn und Entschädigungen
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -571,11 +574,91 @@ eingefügt
 
 KB 06.06.2020
 
+17.12.2024
+
+13.02.2025
+
+Erlasstitel
+
+geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§ 1 Abs. 1
+
+geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§ 3a Abs. 1
+
+geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§9
+
+Titel geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§ 9 Abs. 1
+
+geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§ 13
+
+Titel geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§ 13 Abs. 1
+
+geändert
+
+KB 05.07.2025
+
+17.12.2024
+
+13.02.2025
+
+§ 13 Abs. 1bis
+
+eingefügt
+
+KB 05.07.2025
+
 5
 
 164.420
 
-Spesenverordnung
+Lohn und Entschädigungen
 
 Änderungstabelle - Nach Artikel
 Element
@@ -598,6 +681,26 @@ Erstfassung
 
 KB 01.07.1995
 
+Erlasstitel
+
+17.12.2024
+
+13.02.2025
+
+geändert
+
+KB 05.07.2025
+
+§ 1 Abs. 1
+
+17.12.2024
+
+13.02.2025
+
+geändert
+
+KB 05.07.2025
+
 § 1 Abs. 2
 
 14.03.2017
@@ -617,6 +720,16 @@ KB 18.03.2017
 eingefügt
 
 KB 06.06.2020
+
+§ 3a Abs. 1
+
+17.12.2024
+
+13.02.2025
+
+geändert
+
+KB 05.07.2025
 
 §4
 
@@ -698,6 +811,16 @@ totalrevidiert
 
 -
 
+§9
+
+17.12.2024
+
+13.02.2025
+
+Titel geändert
+
+KB 05.07.2025
+
 § 9 Abs. 1
 
 06.03.2012
@@ -707,6 +830,16 @@ totalrevidiert
 geändert
 
 -
+
+§ 9 Abs. 1
+
+17.12.2024
+
+13.02.2025
+
+geändert
+
+KB 05.07.2025
 
 § 10
 
@@ -748,7 +881,7 @@ geändert
 
 KB 06.06.2020
 
-§ 11 Abs. 1
+§ 11 Abs. 1bis
 
 02.06.2020
 
@@ -797,6 +930,36 @@ KB 06.06.2020
 totalrevidiert
 
 -
+
+§ 13
+
+17.12.2024
+
+13.02.2025
+
+Titel geändert
+
+KB 05.07.2025
+
+§ 13 Abs. 1
+
+17.12.2024
+
+13.02.2025
+
+geändert
+
+KB 05.07.2025
+
+§ 13 Abs. 1
+
+17.12.2024
+
+13.02.2025
+
+eingefügt
+
+KB 05.07.2025
 
 § 13 Abs. 2
 
