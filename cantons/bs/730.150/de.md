@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften und Bebauungspläne"
 lang: "de"
-version: "2025-02-06"
-source: "https://www.lexfind.ch/tolv/250586/de"
+version: "2025-02-13"
+source: "https://www.lexfind.ch/tolv/250739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -912,7 +912,9 @@ Nr.
 
 213
 
-214
+214.A
+
+214.B
 
 215
 
@@ -927,8 +929,6 @@ Nr.
 220
 
 221.A
-
-221.B
 
 Seite
 GRB betreffend Areal Aeschengraben, Zonenänderung, Festsetzung eines Bebauungsplans sowie Abweisungen von Einsprachen im Bereich Aeschengraben, Nauenstrasse, Parkweg (Areal Aeschengraben). Vom 19. März 2014
@@ -958,6 +958,11 @@ Nauenstrasse, Gartenstrasse, Heumattstrasse (Areal BIZ) sowie Einschränkung des
 Geltungsbereichs der Baupläne Nr. 108 und Nr. 130. Vom 11. März 2015
 
 198
+
+RRB betreffend Festsetzung eines Bebauungsplans zweiter Stufe im Bereich Nauenstrasse, Gartenstrasse, Heumattstrasse, Centralbahnstrasse (Areal BIZ) vom
+4. Februar 2025
+
+267
 
 GRB betreffende Festsetzung eines Bebauungsplanes im Bereich Petersgraben, Spitalstrasse, Schanzenstrasse, Klingelbergstrasse und Hebelstrasse (Areal Universitätsspital) und Aufhebung des Bebauungsplans Nr. 107 vom 23. Oktober 1963. Vom
 20. Mai 2015
@@ -993,12 +998,6 @@ GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans sowie Abweisu
 GRB betreffend Areal Felix Platter; Zonenänderung, Festsetzung eines Bebauungsplans, Abweisung von Einsprachen sowie Widmung im Bereich Luzernerring, Burgfelderstrasse, Ensisheimerstrasse, Hegenheimerstrasse. Vom 20. Oktober 2016
 
 215
-
-RRB betreffend Festsetzung eines Bebauungsplanes zweiter Stufe sowie neue Bauund Strassenlinien im Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse
-/ Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter). Vom
-20. November 2018
-
-217
 X
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -1006,6 +1005,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
+221.B
+
 222
 
 223
@@ -1027,9 +1028,14 @@ Nr.
 
 233
 234
-235
 
 Seite
+RRB betreffend Festsetzung eines Bebauungsplanes zweiter Stufe sowie neue Bauund Strassenlinien im Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse
+/ Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter). Vom
+20. November 2018
+
+217
+
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des
 Wohnanteilsplans, Änderung der Baulinie sowie Abweisung von Einsprachen im
 Bereich Scherkesselweg, Neusatzsteg, Neusatzweglein, Hardrain (Bethesda-Areal).
@@ -1101,10 +1107,6 @@ GRB betreffend Aufhebung der Bebauungspläne Nr. 18 und Nr. 83, sowie Festsetzun
 
 244
 
-GRB betreffend Zonenplan- und Wohnanteilplanänderungen sowie Festsetzung eines Bebauungsplans im Gebiet Riehenstrasse, Peter Rot-Strasse. Vom 24. Juni 2020
-
-246
-
 XI
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -1114,6 +1116,10 @@ Spezielle Bauvorschriften / Bebauungspläne
 Nr.
 
 Seite
+GRB betreffend Zonenplan- und Wohnanteilplanänderungen sowie Festsetzung eines Bebauungsplans im Gebiet Riehenstrasse, Peter Rot-Strasse. Vom 24. Juni 2020
+
+246
+
 GRB betreffend Aufhebung der Bebauungspläne Nr. 41, Nr. 130 und Nr. 147 im
 Gebiet nördlich und westlich des Bahnhofs SBB, sowie Zonenänderungen und Festsetzung eines Bebauungsplans im Bereich Küchengasse, Elisabethenanlage sowie
 Abweisung einer Einsprache. Vom 25. Juni 2021
@@ -1169,6 +1175,7 @@ Tennisclub Old Boys, Schützenmatte West). Vom 11. Dezember 2024
 
 266
 
+235
 236
 
 239
@@ -8888,7 +8895,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-214
+214.A
 Basel
 Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ)
 GRB vom 11. März 2015
@@ -8905,16 +8912,16 @@ sind Büros, Dienstleistungs- und Konferenznutzungen inklusive der zum Betrieb n
 weiteren Nutzungen.
 2.2.
 Im Baubereich B gelten in Abweichung von der Grundordnung folgende Vorschriften:
-a.
+a)
 Die zulässige Wandhöhe beträgt auf allen Seiten 18 m.
-b.
+b)
 Innerhalb der zulässigen Wandhöhe dürfen auch weniger als fünf, aber höhere Vollgeschosse realisiert werden.
-c.
+c)
 Innerhalb der Dachprofillinie darf ein mehr als 3,5 m hohes Attikageschoss realisiert
 werden.
-d.
+d)
 Gegenüber der Heumattstrasse ist ein Lichteinfallswinkel von 60° einzuhalten.
-e.
+e)
 Der Abstand von Gebäuden zur Grundstücksgrenze und zur Baulinie darf unter Vorbehalt einer guten Gesamtwirkung frei gewählt werden.
 2.3.
 Über den gemäss Vorschrift 2.2. zulässigen Baukubus hinaus dürfen maximal 28’000 m2 BGF
@@ -11595,18 +11602,18 @@ erklärt.
 2. In Ergänzung/Abweichung zu den gültigen Zonenvorschriften der Zone für Nutzungen im öffentlichen Interesse gelten die folgenden Vorschriften des Bebauungsplans:
 a) Die Tennisanlage im Sportzentrum Schützenmatte, bestehend aus den Baubereichen A und B,
 ist zur sportlichen Betätigung im Rahmen der betrieblichen Möglichkeiten allgemein für eine
-breite Öffentlichkeit zugänglich. Insbesondere können auch Nichtmitglieder Tennisplätze mieten.
+breite Öffentlichkeit zugänglich. Insbesondere können auch Nichtmitglieder Tennisplätze
+mieten.
 b) Im Baubereich A ist eine Freiluft-Tennisanlage mit den dazu notwendigen und üblichen Infrastrukturen und Nebennutzungen erlaubt.
 c) Im Baubereich B ist ein Gebäude von hoher architektonischer Qualität mit einer maximalen
-Grundfläche von 3’050 m2 erlaubt. Die Wandhöhe darf die Höhenkote von 285.50 m ü. M. nicht
-überschreiten. Die Bruttogeschossfläche und die Anzahl Geschosse sind frei. Dachgeschosse
-sind nicht zulässig. Die Dachfläche ist arten- und strukturreich zu begrünen. Zwingend notwendige technische Anlagen sind zweckmässig in die Begrünung zu integrieren. Die Photovoltaik
-muss aufgeständert erstellt werden. Mittels eines Energiekonzepts ist aufzuzeigen, wie die Energieversorgung CO2-neutral erfolgt und wie die indirekten Treibhausgasemissionen im Rahmen
-der wirtschaftlichen und technischen Möglichkeiten Richtung Netto-Null reduziert werden.
-d) Die Flächen um die Tennisanlage innerhalb des Planungsperimeters sind als Kompensation für
-die verlorengehende Sportrasenfläche und im Sinne des ökologischen Ausgleichs naturnah und
-strukturreich zu gestalten und zu bepflanzen sowie für die Regenwasserbewirtschaftung nach
-dem Schwammstadtprinzip zu nutzen.
+Grundfläche von 3’050 m2 erlaubt. Die Wandhöhe darf die Höhenkote von 285.50 m ü. M.
+nicht überschreiten. Die Bruttogeschossfläche und die Anzahl Geschosse sind frei. Dachgeschosse sind nicht zulässig. Die Dachfläche ist arten- und strukturreich zu begrünen. Zwingend
+notwendige technische Anlagen sind zweckmässig in die Begrünung zu integrieren. Die Photovoltaik muss aufgeständert erstellt werden. Mittels eines Energiekonzepts ist aufzuzeigen,
+wie die Energieversorgung CO2-neutral erfolgt und wie die indirekten Treibhausgasemissionen im Rahmen der wirtschaftlichen und technischen Möglichkeiten Richtung Netto-Null reduziert werden.
+d) Die Flächen um die Tennisanlage innerhalb des Planungsperimeters sind als Kompensation
+für die verlorengehende Sportrasenfläche und im Sinne des ökologischen Ausgleichs naturnah
+und strukturreich zu gestalten und zu bepflanzen sowie für die Regenwasserbewirtschaftung
+nach dem Schwammstadtprinzip zu nutzen.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
 II. Abweisung der Einsprachen
@@ -11616,9 +11623,40 @@ III. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
 Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
 fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 336)
-
 336)
 
 In Kraft seit 6. 2. 2025 (KB 1. 2. 2025)
 
 266
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+214.B
+Nauenstrasse / Gartenstrasse / Heumattstrasse / Centralbahnstrasse (Areal BIZ)
+RRB vom 4. Februar 2025
+I. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 14’468 von Städtebau & Architektur vom 14. Oktober 2024 wird verbindlich
+erklärt.
+2. Ergänzend zu den Bebauungsplanvorschriften des Grossratsbeschlusses betreffend Bank für Internationalen Zahlungsausgleich (BIZ, BP Nr. 214) vom 11. März 2015 werden folgende Vorschriften erlassen:
+2.1. Geltungsbereich: Dieser Bebauungsplan gilt für die über den Baukubus von Baubereich B hinausgehenden Bauten und Bauteile.
+2.2. Bebauungsvorschriften
+a) An die zulässige Bruttogeschossfläche im Baubereich C werden alle Vollgeschosse angerechnet, deren Deckenunterkanten höher liegen als 24 m.
+b) Die Wandhöhe im Baubereich C darf 404 m ü. M. nicht überschreiten. Die Anzahl Vollgeschosse ist frei. Die Bruttogeschossfläche ist frei. Dachgeschosse sind nicht zulässig. Der Baubereich darf seitlich durch keine Bauten oder Bauteile überschritten werden. Die Wandhöhe
+darf nur durch sicherheitsrelevante Anlagen überschritten werden.
+c) Im Baufeld D dürfen Gebäudeteile entlang der Centralbahnstrasse und der Gartenstrasse eine
+Höhe von maximal 24 m erreichen.
+d) Vor der nutzbaren Fassade im Baubereich C befindliche Bauteile, die nicht dem Aufenthalt im
+Freien dienen, werden nicht an die BGF angerechnet.
+e) Das Gebäude ist nach dem Standard LEED zu zertifizieren. Angestrebt wird LEED Platinum.
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
+Gesamtkonzeption nicht beeinträchtigt wird.
+II. Publikation
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er tritt am fünften Tag nach der Publikation in Kraft. 337)
+
+337)
+
+In Kraft seit 13. 2. 2025 (KB 8. 2. 2025)
+
+267
