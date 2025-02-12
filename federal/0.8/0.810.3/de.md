@@ -4,8 +4,8 @@ sr: "0.810.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1067"
 title: "Übereinkommen des Europarats vom 25. März 2015 gegen den Handel mit menschlichen Organen"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20210201-de-xml-7.xml"
+version: "2025-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1067/20250213/de/xml/fedlex-data-admin-ch-eli-cc-2020-1067-20250213-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 2020
 
 In Kraft getreten für die Schweiz am 1. Februar 2021
 
-(Stand am 1. Februar 2021)
+(Stand am 13. Februar 2025)
 
 *Präambel*
 
@@ -409,11 +409,13 @@ Geschehen zu Santiago de Compostela am 25. März 2015 in englischer und französ
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. Dezember 2020
+Geltungsbereich am 13. Februar 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 6. Juni | 2016 | 1. März | 2018 |
+| Costa Rica | 24. November | 2021 | 1. März | 2022 |
+| Frankreich* | 18. Januar | 2023 | 1. Mai | 2023 |
 | Kroatien* | 16. Mai | 2019 | 1. September | 2019 |
 | Lettland | 9. Juli | 2019 | 1. November | 2019 |
 | Malta | 7. November | 2017 | 1. März | 2018 |
@@ -422,8 +424,9 @@ Geltungsbereich am 8. Dezember 2020
 | Norwegen | 12. September | 2017 | 1. März | 2018 |
 | Portugal | 8. November | 2018 | 1. März | 2019 |
 | Schweiz | 21. Oktober | 2020 | 1. Februar | 2021 |
+| Spanien* | 15. Dezember | 2020 | 1. April | 2021 |
 | Tschechische Republik* | 21. September | 2017 | 1. März | 2018 |
-| * Vorbehalte und Erklärungen siehe hiernach. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2020 6567
 [^2]: SR 0.101
