@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.500"
 title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2022-05-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.500/versions/6215/show_as_json"
+version: "2025-02-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.500/versions/6661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Wohnraumförderung
 
 (Wohnraumfördergesetz, WRFG)
 
-Vom 5. Juni 2013 (Stand 28. Mai 2022)
+Vom 5. Juni 2013 (Stand 17. Februar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -93,6 +93,62 @@ beschliesst:
 ###### § 6 Richt- und Nutzungsplanung
 
 <sup>1</sup> Der Kanton trägt im Rahmen der Richt- und Nutzungsplanung dem Zweck und den Grundsätzen dieses Gesetzes Rechnung.
+
+## I<sup>bis</sup>. Dauerhaft gemeinnützig vermieteter Wohnraum auf Transformationsarealen \*
+
+###### § 6a \* Vorgaben zum Wohnraum
+
+<sup>1</sup> Der Wohnraum im Sinne von § 101a Abs. 2 lit. a des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 gilt als dauerhaft gemeinnützig vermietet, wenn folgende Anforderungen erfüllt sind:
+
+- a) die Vermietung des Wohnraumes erfolgt gemeinnützig gemäss Art. 4 Abs. 3 des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 21. März 2003, wobei die Vermieterin selber keine Organisation des gemeinnützigen Wohnungsbaus sein muss;
+- b) der Nettomietzins des Wohnraumes wird nach dem Kostenmietprinzip berechnet;
+- c) die Vermietungskriterien werden eingehalten.
+
+###### § 6b \* Kostenmietprinzip
+
+<sup>1</sup> Der Nettomietzins wird nach dem Kostenmietprinzip berechnet.
+
+<sup>2</sup> Die Kostenmiete berechnet sich anhand der Liegenschaftskosten und der Beschränkungen gemäss dem Wohnraumförderungsgesetz sowie den damit zusammenhängenden Verordnungen des Bundes, sofern der Regierungsrat keine abweichenden Regelungen vorsieht. Wird die Liegenschaft in Form eines vom Regierungsrat genehmigten Musterbaurechtsvertrags abgegeben, wird auf den tatsächlichen Baurechtszins abgestellt.
+
+<sup>3</sup> Nicht anrechenbar sind diejenigen Kostenteile, die über den im Zeitpunkt des Baubegehrens geltenden Anlagekostenlimiten inklusive allfälliger Erhöhungen und Zuschläge gemäss der Verordnung des BWO über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte vom 27. Januar 2004 liegen. Diese Kostenteile werden bei der Nettomietzinsberechnung nicht berücksichtigt und können nicht auf die Mieterschaft überwälzt werden.
+
+<sup>4</sup> Der Regierungsrat kann die Einzelheiten regeln.
+
+###### § 6c \* Nettomietzinsanpassung
+
+<sup>1</sup> Der Nettomietzins gemäss § 6b kann angepasst werden:
+
+- a) auf Grund von Veränderungen des Referenzzinssatzes für Hypotheken oder des Baurechtszinssatzes;
+- b) infolge wertvermehrender Investitionen;
+- c) bei Erhöhungen der Unterhaltskosten, der Verwaltungskosten oder der mit der Sache verbundenen Lasten und öffentlichen Abgaben.
+
+<sup>2</sup> Mietzinsherabsetzungen sind zwingend vorzunehmen. Sie müssen spätestens auf den nächstmöglichen Kündigungstermin erfolgen.
+
+<sup>3</sup> Die Mitteilung von Mietzinserhöhungen richtet sich nach dem Schweizerischen Obligationenrecht (OR) vom 30. März 1911.
+
+<sup>4</sup> Nettomietzinsanpassungen sind dem zuständigen Departement vorhergehend mit den massgebenden Unterlagen zur Bewilligung vorzulegen.
+
+###### § 6d \* Vermietungskriterien
+
+<sup>1</sup> Die Eigentümerschaft von dauerhaft gemeinnützig vermietetem Wohnraum hat sicherzustellen, dass folgende Vermietungskriterien eingehalten werden:
+
+- a) Mieterinnen und Mieter mit geringen Einkommen und Vermögen sind angemessen zu berücksichtigen.
+- b) Mieterinnen und Mieter müssen während der Mietdauer ihren zivilrechtlichen Wohnsitz an der Adresse des Mietobjekts haben.
+- c) Der Wohnraum darf bei Mietantritt höchstens ein Zimmer mehr als Bewohnerinnen und Bewohner aufweisen. Es darf nur in begründeten Ausnahmefällen davon abgewichen werden.
+
+<sup>2</sup> Der Regierungsrat bestimmt die massgebenden Einkommens- und Vermögensgrenzen der Mieterinnen und Mieter und konkretisiert die Belegungsvorschriften.
+
+###### § 6e \* Bewilligung und Kontrolle
+
+<sup>1</sup> Die Prüfung der Einhaltung der im jeweiligen Bebauungsplan sowie diesem Gesetz enthaltenen Vorschriften zum Wohnraum erfolgen durch die zuständigen Departemente.
+
+<sup>2</sup> Mit der Bewilligung werden die einzuhaltenden Auflagen festgehalten.
+
+<sup>3</sup> Die zuständigen Departemente verfügen die erstmalige Höhe des Nettomietzinses der gesamten Liegenschaft. Die Eigentümerschaft gibt per Selbstdeklaration nach Fertigstellung und Vermietung über die Höhe der Nettomietzinsen der einzelnen Wohnungen Auskunft. Bei Abweichungen greifen die zuständigen Departemente mittels Verfügung korrigierend ein.
+
+<sup>4</sup> Die Eigentümerschaft ist zur Mitwirkung bei der Kontrolle verpflichtet und hat sämtliche Informationen zum Nachweis der Einhaltung der Vorschriften des Bebauungsplans, der Auflagen der Bewilligung, der Nettomietzinsen und der Vermietungskriterien zur Verfügung zu stellen.
+
+<sup>5</sup> Bei einem Verstoss gegen die durch die zuständigen Departemente festgelegten Nettomietzinsvorgaben verfügt das zuständige Departement die einzuhaltenden Nettomietzinsen für jede Wohnung einzeln und kann die Rückzahlung der unrechtmässig zu viel bezahlten Nettomietzinsen an die Mieterschaft inklusive eines Verzugszinses in der Höhe von 5 % anordnen.
 
 ## II. Schutz bestehenden Wohnraums
 
@@ -270,7 +326,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann zu Gunsten von besonders benachteiligten Personen kostengünstigen Wohnraum mit vergleichsweise geringen Grundflächen, einfachem und nachhaltigem Ausbaustandard sowie geringen Lebenszykluskosten bereitstellen und kostendeckend an diese vermieten. Der Regierungsrat kann eine geeignete Institution mit diesen Aufgaben betrauen.
 
-<sup>2</sup> Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozialleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse, einer Behinderung oder zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende Wohnung finden. \*
+<sup>2</sup> Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen[^2] Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozialleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse, einer Behinderung oder zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende Wohnung finden. \*
 
 <sup>3</sup> Es besteht kein Rechtsanspruch auf Abschluss eines entsprechenden Mietvertrages.
 
@@ -354,15 +410,15 @@ beschliesst:
 
 ###### § 24 Änderung bisherigen Rechts
 
-<sup>1</sup> Die nachstehenden Erlasse werden wie folgt geändert:[^2]
+<sup>1</sup> Die nachstehenden Erlasse werden wie folgt geändert:[^3]
 
-- 1. Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000[^3]
-- 2. Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni 1996[^4]
-- 3. Das Übertretungsstrafgesetz vom 15. Juni 1978[^5]
+- 1. Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000[^4]
+- 2. Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni 1996[^5]
+- 3. Das Übertretungsstrafgesetz vom 15. Juni 1978[^6]
 
 *Publikation und Wirksamkeit*
 
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit[^6].
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit[^7].
 
 KB 08.06.2013
 
@@ -431,6 +487,12 @@ KB 08.06.2013
 | 28.11.2021 | 28.05.2022 | § 21 Abs. 3 | geändert | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 | 28.11.2021 | 28.05.2022 | § 21 Abs. 4 | geändert | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 | 28.11.2021 | 28.05.2022 | § 22a | eingefügt | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
+| 15.05.2024 | 17.02.2025 | Titel I<sup>bis</sup>. | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 17.02.2025 | § 6a | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 17.02.2025 | § 6b | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 17.02.2025 | § 6c | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 17.02.2025 | § 6d | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 17.02.2025 | § 6e | eingefügt | KB 12.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -455,6 +517,12 @@ KB 08.06.2013
 | § 4 Abs. 4 | 28.11.2021 | 28.05.2022 | eingefügt | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 | § 4 Abs. 5 | 28.11.2021 | 28.05.2022 | eingefügt | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 | § 4 Abs. 6 | 28.11.2021 | 28.05.2022 | eingefügt | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
+| Titel I<sup>bis</sup>. | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
+| § 6a | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
+| § 6b | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
+| § 6c | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
+| § 6d | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
+| § 6e | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
 | § 7 Abs. 3 | 28.11.2021 | 28.05.2022 | geändert | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 | § 7 Abs. 3, lit. a) | 28.11.2021 | 28.05.2022 | geändert | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 | § 7 Abs. 3, lit. b) | 28.11.2021 | 28.05.2022 | geändert | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
@@ -499,8 +567,9 @@ KB 08.06.2013
 | § 22a | 28.11.2021 | 28.05.2022 | eingefügt | infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020 |
 
 [^1]: § 8a Abs. 3 lit. a wurde gemäss Urteil des Bundesgerichts vom 19. Dezember 2022 (1C 759/2021) aufgehoben.
-[^2]: Diese Änderungen werden hier nicht abgedruckt.
-[^3]: SG 640.100.
-[^4]: SG 650.100.
-[^5]: SG 253.100.
-[^6]: Wirksam seit 1. 7. 2014.
+[^2]: § 16 Abs 2: Infolge des neuen Gesetzes über die Ausrichtung von Mietbeiträgen (Mietbeitragsgesetz, MBG) vom 12. Februar 2025 (SG 890.500) wird der Begriff "Familienmietzinsbeiträge" durch "Mietbeiträge" ersetzt.
+[^3]: Diese Änderungen werden hier nicht abgedruckt.
+[^4]: SG 640.100.
+[^5]: SG 650.100.
+[^6]: SG 253.100.
+[^7]: Wirksam seit 1. 7. 2014.
