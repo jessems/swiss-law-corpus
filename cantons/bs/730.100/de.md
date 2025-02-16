@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/240446/de"
+version: "2025-02-17"
+source: "https://www.lexfind.ch/tolv/251026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsgesetz
 
 Bau- und Planungsgesetz
 (BPG)
-Vom 17. November 1999 (Stand 1. August 2022)
+Vom 17. November 1999 (Stand 17. Februar 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung 1), das Wohnbau- und
 Eigentumsförderungsgesetz vom 4. Oktober 1974 2), das Bundesgesetz über den Umweltschutz vom 7.
@@ -2248,6 +2248,15 @@ Soweit das Mass der baulichen Nutzung zum Ausgleich von Nutzungsverlusten erhöh
 Bodenmehrwert vollständig mit der Entschädigung verrechnet. *
 3
 
+3.5.1.bbis Mehrwertabgabe bei dauerhaft gemeinnütziger Vermietung *
+§ 121a *
+Wird Wohnraum gemäss den Vorgaben der §§ 6a - 6e WRFG dauerhaft gemeinnützig vermietet und
+ist dies mit einer Vereinbarung zwischen der Grundeigentümerschaft und dem Kanton verbindlich gesichert, wird der Mehrwertabgabesatz auf dem entsprechenden Anteil auf 20 % reduziert.
+2
+Entfällt die dauerhaft gemeinnützige Vermietung, wird die Mehrwertabgabe neu festgesetzt und die
+Differenz zur bereits entrichteten Mehrwertabgabe zur Zahlung fällig.
+1
+
 3.5.1.c) Erhebung
 § 122
 1
@@ -2293,23 +2302,22 @@ Die Abgabebefreiung gilt nicht, wenn die öffentliche Aufgabe im Erbringen von L
 die Private zu vergleichbaren Bedingungen anbieten.
 1
 
-5. Abschnitt: 2. Minderwertentschädigung
-2. a) Forderungsanmeldung
-§ 125
-Entschädigungen für Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind innerhalb
-eines Jahres beim Gemeinwesen zu beantragen, das die Beschränkung verfügt hat. Die zuständige
-Verwaltungsbehörde kann die Frist erstrecken.
-1
-
 37
 
 Bau- und Planungsgesetz
 
 730.100
 
+5. Abschnitt: 2. Minderwertentschädigung
+2. a) Forderungsanmeldung
+§ 125
+Entschädigungen für Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind innerhalb
+eines Jahres beim Gemeinwesen zu beantragen, das die Beschränkung verfügt hat. Die zuständige
+Verwaltungsbehörde kann die Frist erstrecken.
+2
 Entschädigungen für Bauten und Anlagen in Zonen für Freiraumnutzungen, die nicht mehr bewilligt
 werden könnten, sind vor Beginn der Abbrucharbeiten geltend zu machen. *
-2
+1
 
 2. b) Festsetzung
 § 126
@@ -2347,6 +2355,12 @@ Das Recht zum Heimschlag von Grundstücken wegen übermässiger Belastung durch 
 die Ausdehnung der Enteignung.
 2
 
+38
+
+Bau- und Planungsgesetz
+
+730.100
+
 7. Kapitel: Bodenordnung
 7.A. Landumlegung
 7.A.I. Zweck
@@ -2362,12 +2376,6 @@ dem Landerwerb für Werke im öffentlichen Interesse.
 Die Vorschriften über Landumlegungen mit anderem Zweck wie Boden- oder Grenzverbesserung
 bleiben vorbehalten.
 2
-
-38
-
-Bau- und Planungsgesetz
-
-730.100
 
 7.A.II. Einleitung
 § 129
@@ -2404,6 +2412,12 @@ Der Gebietsabgrenzungsplan wird in dem für die Nutzungsplanung geltenden Verfah
 und bekanntgemacht. Die Umlegungskommission hat die Stellung und die Rechte einer Partei.
 1
 
+39
+
+Bau- und Planungsgesetz
+
+730.100
+
 III.2. Wirkungen
 2.a) Umlegungsbann
 § 131
@@ -2424,12 +2438,6 @@ Die Genossenschaft hat die für die Umlegung nötigen Rechte und Pflichten.
 3
 Die Geschäfte der Genossenschaft werden von der Umlegungskommission besorgt.
 1
-
-39
-
-Bau- und Planungsgesetz
-
-730.100
 
 7.A.IV. Zuteilungsplan
 § 133
@@ -2461,6 +2469,12 @@ Berechtigten möglich.
 Mehr- oder Minderzuteilungen sind in Geld zu entschädigen.
 1
 
+40
+
+Bau- und Planungsgesetz
+
+730.100
+
 V.2. Bauten
 § 135
 Am Eigentum von Bauten, die nicht beseitigt werden müssen, soll die Umlegung möglichst nichts
@@ -2478,12 +2492,6 @@ neuen Grundstücke übertragen und geändert werden.
 2
 Grundpfandrechte sind nach Art. 802–804 des Zivilgesetzbuches zu übertragen oder abzulösen.
 1
-
-40
-
-Bau- und Planungsgesetz
-
-730.100
 
 V.4. Massgebliche Werte
 § 137
@@ -2515,6 +2523,12 @@ Wird die Beitragspflicht durch die Zuteilung von Allmendflächen nicht vollstän
 Gemeinde weitere Beiträge erheben.
 1
 
+41
+
+Bau- und Planungsgesetz
+
+730.100
+
 A.VII. Ausschlagung der Zuteilung
 § 141
 Die Berechtigten können die Zuteilung eines Grundstücks bis zum Ende der Auflage des Zuteilungsplanes ausschlagen.
@@ -2529,17 +2543,10 @@ Der von der Umlegungskommission bereinigte Zuteilungsplan ist während mindesten
 Einsicht aufzulegen.
 2
 Die Planauflage ist den Beteiligten mit dem Hinweis auf die Einsprachemöglichkeit persönlich anzuzeigen.
-1
-
-41
-
-Bau- und Planungsgesetz
-
-730.100
-
+3
 Wenn Strassen-, Weg- oder Baulinien festzusetzen sind, ist die Planauflage nach den Vorschriften
 über das Planungsverfahren auch öffentlich anzuzeigen.
-3
+1
 
 A.IX. Anfechtung des Zuteilungsplanes
 § 143
@@ -2567,6 +2574,12 @@ Zuteilungsplanes nicht betroffen werden können.
 Die Rechtsänderungen sind von Amtes wegen im Grundbuch einzutragen, wenn der Umlegungsbeschluss rechtskräftig geworden ist.
 1
 
+42
+
+Bau- und Planungsgesetz
+
+730.100
+
 A.XI. Nutzungspflicht
 § 145
 Mit der Zuteilung kann die Auflage verbunden werden, die Grundstücke innerhalb einer zumutbaren
@@ -2588,18 +2601,10 @@ Enteignung berechtigte Gemeinwesen oder Unternehmen die durch sein Vorhaben veru
 Die nicht durch Grundstücksmehrwerte gedeckten Kosten trägt,
 a)
 wer die Umlegung beantragt hat,
+b)
+der Kanton oder die Gemeinde, wenn der Regierungsrat oder der Gemeinderat die Umlegung von sich aus eingeleitet hat.
 1
 2
-
-42
-
-Bau- und Planungsgesetz
-
-b)
-
-730.100
-
-der Kanton oder die Gemeinde, wenn der Regierungsrat oder der Gemeinderat die Umlegung von sich aus eingeleitet hat.
 
 Kanton und Gemeinden können Beiträge an ungedeckte Kosten leisten, wenn die Umlegung einem
 erheblichen öffentlichen Interesse dient.
@@ -2628,6 +2633,12 @@ Die Kosten der Anfechtung des Zuteilungsplanes werden den Parteien unter sinngem
 Entschädigungen nach dem Enteignungsgesetz überbunden. *
 1
 
+43
+
+Bau- und Planungsgesetz
+
+730.100
+
 XII.4. Grundstückshaftung
 § 149
 Die Kosten der Umlegung sind auf die zugeteilten Grundstücke verlegte öffentlich-rechtliche Grundlasten.
@@ -2648,16 +2659,9 @@ Lasten und Rechte sind nach den für Landumlegungen geltenden Vorschriften zu ü
 3
 Das für das Vermessungswesen zuständige Amt oder bei Grundstücken in einer Landgemeinde der
 Gemeinderat beschliesst die Grenzregulierung und setzt die Entschädigungen fest.
-1
-
-43
-
-Bau- und Planungsgesetz
-
-730.100
-
-Die Beteiligten können innert 30 Tagen nach Zustellung des Beschlusses Rekurs bei der Expropriati onskommission erheben. Das weitere Verfahren richtet sich nach den Vorschriften über die Anfechtung des Zuteilungsplans im Umlegungsverfahren.
 4
+Die Beteiligten können innert 30 Tagen nach Zustellung des Beschlusses Rekurs bei der Expropriati onskommission erheben. Das weitere Verfahren richtet sich nach den Vorschriften über die Anfechtung des Zuteilungsplans im Umlegungsverfahren.
+1
 
 B.2. Kosten
 § 151
@@ -2680,6 +2684,12 @@ zur Überschreitung der zulässigen Bruttogeschossfläche führt, sofern damit n
 Neu zu bildende Parzellen haben über einen für die zonenkonforme Nutzung genügenden Zugang
 zum öffentlichen Strassennetz zu verfügen. Das zuständige Departement kann unter den Voraussetzungen von § 80 Ausnahmen von der Zugangspflicht bewilligen.
 1
+
+44
+
+Bau- und Planungsgesetz
+
+730.100
 
 8. Kapitel: Erschliessung
 8.1. Abschnitt: Erschliessungspflicht
@@ -2704,18 +2714,12 @@ a)
 die wichtigsten Strassenverbindungen von Kantonsteilen untereinander und mit ausserkantonalen Gebieten (Kantonsstrassen);
 b)
 die zur Grundstückserschliessung nötigen Wasser- und Energieversorgungsanlagen;
-44
-
-Bau- und Planungsgesetz
-
 c)
-d)
-2
-
-730.100
-
 Kanalisationen, die ausschliesslich der Entwässerung von Kantonsstrassen dienen;
+d)
 die Reinigung der durch die öffentliche Kanalisation abgeleiteten Abwässer.
+
+2
 
 Der Kanton kann Erschliessungsaufgaben durch Vertrag den Gemeinden oder Dritten übertragen.
 
@@ -2742,9 +2746,16 @@ Grundbuch an.
 Der Baubeschluss kann zur Schonung von Bauten, Anlagen und Bäumen, die nur unwesentlich über
 die Strassenlinie vortreten, Ausnahmen von der Abtretungspflicht bezeichnen. Er kann die Beiträge
 festsetzen.
-4
-Der Erlass eines Baubeschlusses kann unterbleiben, wenn keine Rechte zu erwerben und keine Beiträge zu erheben sind
 1
+
+45
+
+Bau- und Planungsgesetz
+
+730.100
+
+Der Erlass eines Baubeschlusses kann unterbleiben, wenn keine Rechte zu erwerben und keine Beiträge zu erheben sind
+4
 
 3.b) Zustellung und Anfechtung
 § 157
@@ -2767,17 +2778,10 @@ Vorgeschossene Kostenanteile der Gemeinde werden am Ende des Jahres zurückersta
 Erschliessung im Programm der Gemeinde vorgesehen war.
 2
 War der Zeitpunkt der Erschliessung nicht festgelegt, erfolgt die Rückerstattung fünf Jahre nach Ablauf des Jahres, in dem die Erschliessungsanlagen fertiggestellt worden sind.
-1
-
-45
-
-Bau- und Planungsgesetz
-
-730.100
-
+3
 Vorgeschossene Kostenanteile von Beitragspflichtigen werden am Ende des Jahres zurückerstattet, in
 dem die Erschliessungsanlagen fertiggestellt worden sind.
-3
+1
 
 1.4. Besonderheiten
 4.a) Duldungspflicht
@@ -2804,6 +2808,12 @@ soweit sie für den Verkehr nötig sind;
 b)
 soweit es technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
+46
+
+Bau- und Planungsgesetz
+
+730.100
+
 Zur Grundstückserschliessung nötige Trottoirs, Wege und vom Fussgängerverkehr beanspruchte
 Randzonen von Strassen und Plätzen sind von den Eigentümerinnen und Eigentümern der angrenzenden Grundstücke gangbar zu machen und nach dem Auftauen von Streumittelresten zu befreien. Zuwiderhandlungen werden mit Busse bestraft. *
 3
@@ -2828,19 +2838,12 @@ c).bb) Unterhalt und Erneuerung
 Der Unterhalt und die Erneuerung von Anschlussleitungen der auf öffentlichem Grund liegenden Kanalisationen ist bis zum ersten für Unterhaltsarbeiten geeigneten Zugang auf dem Grundstück Sache
 der Gemeinden. Der Zugang muss möglichst nahe an der Grenze liegen. Liegt er mehr als 3 m hinter
 der Strassenlinie, werden die Kosten für den Unterhalt und die Erneuerung der auf privatem Grund liegenden Teile der Anschlussleitung den zum Anschluss Verpflichteten auferlegt. *
-1
-
-46
-
-Bau- und Planungsgesetz
-
-730.100
-
+2
 Schäden, die nicht auf das Alter oder einen erlaubten Gebrauch der Leitungen zurückzuführen sind,
 hat zu beheben, wer sie verursacht hat.
 3
 Die Landgemeinden können abweichende Vorschriften erlassen.
-2
+1
 
 8.2. Abschnitt: Finanzierung
 8.A. Allgemeines
@@ -2855,6 +2858,12 @@ Gebühren dürfen nur zur Deckung von Kosten erhoben werden, die nicht durch Bei
 Leistungen gedeckt sind oder gedeckt werden sollten.
 1
 2
+
+47
+
+Bau- und Planungsgesetz
+
+730.100
 
 8.B. Erschliessungsbeiträge
 8.B.I. Beitragspflicht
@@ -2885,18 +2894,11 @@ wesentlich von den Annahmen des Baubeschlusses ab, sind die Beiträge neu festzu
 3
 Als Baukosten werden die Kosten einer 10 Meter breiten Strasse mit beiderseitigen Trottoirs in die
 Berechnung eingesetzt. Sie können im Einzelfall berechnet oder durch Verordnung festgelegt werden. *
-1
-
-47
-
-Bau- und Planungsgesetz
-
-730.100
-
+4
 Die für den Erlass des Baubeschlusses zuständige Behörde kann einen besonderen Ausbau oder eine
 besondere Ausstattung einer Strasse davon abhängig machen, dass die Mehrkosten ganz oder zum Teil
 durch freiwillige Beiträge gedeckt werden. Sie kann dafür Sicherstellung verlangen.
-4
+1
 
 8.B.II.2. Kanalisationsbeiträge
 § 167
@@ -2919,7 +2921,14 @@ Grundstücksteile, die mehr als 60 m hinter der Baulinie liegen;
 zu Grünanlagenzonen und zur Grünzone gehörende Grundstücksteile;
 4.
 Grundstücksteile ausserhalb der Bauzone;
+48
+
+Bau- und Planungsgesetz
+
 5.
+
+730.100
+
 Grundstücksteile, die zur Abtretung für ein im öffentlichen Interesse liegendes Werk be stimmt sind, das nicht der Beitragspflicht unterliegt.
 
 Grundstücksteile, die zwischen 30 und 60 m hinter der Baulinie liegen, werden zur Hälfte angerechnet. *
@@ -2954,11 +2963,6 @@ b)
 durch den Entscheid, mit dem die für die Beitragsberechnung massgebenden Flächen vergrössert werden, oder
 c)
 durch besondere Verfügungen.
-48
-
-Bau- und Planungsgesetz
-
-730.100
 
 8.B.IV. Zahlungstermine
 § 171
@@ -2979,11 +2983,18 @@ Kann ein Grundstück mangels Baureife nicht den Nutzungsplänen entsprechend beb
 Bei Zahlung vor dem festgesetzten Termin können Abzüge (Skonti) zugelassen werden.
 Verspätete Zahlungen sind zum gleichen Satz wie Steuerschulden beim Kanton von der Fälligkeit an
 zu verzinsen.
-3
-Sind die Grundstücke sechs Monate nach der vollständigen Erfüllung der Beitragspflicht noch nicht
-so weit erschlossen, dass sie den Nutzungsplänen entsprechend bebaut werden können, sind die Bei tragsleistungen in der zusätzlich beanspruchten Zeit zum gleichen Satz wie vorzeitig bezahlte kantonale Steuern zu verzinsen.
 1
 2
+
+49
+
+Bau- und Planungsgesetz
+
+730.100
+
+Sind die Grundstücke sechs Monate nach der vollständigen Erfüllung der Beitragspflicht noch nicht
+so weit erschlossen, dass sie den Nutzungsplänen entsprechend bebaut werden können, sind die Bei tragsleistungen in der zusätzlich beanspruchten Zeit zum gleichen Satz wie vorzeitig bezahlte kantonale Steuern zu verzinsen.
+3
 
 8.B.VI. Haftung der Grundstücke
 § 173
@@ -3014,12 +3025,6 @@ c)
 für die Beseitigung von ungenutztem Quellwasser, wenn die Einleitung in öffentliche Abwasseranlagen zulässig ist.
 1
 
-49
-
-Bau- und Planungsgesetz
-
-730.100
-
 C.2. Verfahren
 § 175
 Soweit die Verordnung nichts anderes bestimmt, richten sich das Veranlagungs-, das Einsprache- und
@@ -3031,6 +3036,12 @@ Grundwasser.
 § 176
 Der Kanton ersetzt den Gemeinden Kosten, die durch die Pflicht entstehen, das Abwasser aus ande ren Gemeinden abzunehmen und der zentralen Abwasserreinigungsanlage zuzuführen.
 1
+
+50
+
+Bau- und Planungsgesetz
+
+730.100
 
 3. Teil: Übergangs- und Schlussvorschriften
 I. Übergangsbestimmungen
@@ -3063,23 +3074,10 @@ Abweichende Übergangsbestimmungen bleiben vorbehalten.
 6
 § 73 Abs. 4 gilt für Neubauten, für die ab Inkrafttreten von § 73 Abs. 4 ein Baugesuch eingereicht
 wird. *
-1
-
-6)
-7)
-
-SG 730.150, Nr. 82a.
-SG 730.150, Nr. 69.
-
-50
-
-Bau- und Planungsgesetz
-
-730.100
-
+7
 Die im Zeitpunkt des Inkrafttretens von § 74 Abs. 2 - 4 hängigen Baugesuche werden in Abweichung
 von Abs. 1 nach bisherigem Recht beurteilt. *
-7
+1
 
 I.3. Weitergeltung von Zonenvorschriften
 § 179
@@ -3090,6 +3088,18 @@ zum Hochbautengesetz vom 11. Mai 1939 über Gebäudegruppen und Gebäudeabständ
 mit violetter Schraffur der Zone 2a (§ 16 Ziff. 1 Abs. 2 und § 20 Ziff. 2 und 3) noch fünf Jahre nach
 Inkrafttreten der Zonenvorschriften dieses Gesetzes wirksam.
 1
+
+6)
+7)
+
+SG 730.150, Nr. 82a.
+SG 730.150, Nr. 69.
+
+51
+
+Bau- und Planungsgesetz
+
+730.100
 
 I.4. Erschliessungspflicht
 I.4.a) Provisorisch angelegte Strassen
@@ -3121,14 +3131,7 @@ bisher nicht der Beitragspflicht unterlagen.
 3
 Vorzeitig entrichtete Beiträge für Korrektionen, die beim Inkrafttreten des Erschliessungsbeitragsrechts dieses Gesetzes weder beschlossen noch durch freiwillige Abtretungen zustande gekommen
 sind, können zurückgefordert werden. Die Rückzahlung muss innerhalb von fünf Jahren nach Inkrafttreten des Erschliessungsbeitragsrechts dieses Gesetzes beantragt werden.
-1
-
-51
-
-Bau- und Planungsgesetz
-
-730.100
-
+4
 Wird ein Grundstück durch eine weitere Strasse erschlossen, wird der Beitrag so festgesetzt, wie
 wenn die für bestehende Strassen erhobenen Beiträge nach diesem Gesetz berechnet worden wären.
 5
@@ -3139,7 +3142,13 @@ des Erschliessungsbeitragsrechts dieses Gesetzes vorhandenen Strassenfläche vor
 zur Strassenmitte. Sie wird durch die Länge der Grundstücksgrenze und die halbe Strassenbreite bestimmt.
 6
 Haftungsanmerkungen für Beiträge, die nicht mehr erhoben werden können, werden von Amtes wegen im Grundbuch gelöscht.
-4
+1
+
+52
+
+Bau- und Planungsgesetz
+
+730.100
 
 I.5.b) Kanalisationsbeiträge
 § 183
@@ -3181,17 +3190,26 @@ Folgende Erlasse werden aufgehoben:
 Hochbautengesetz vom 11. Mai 1939 mit Anhang;
 2.
 Verordnung betreffend die Bestimmung der Bruttogeschossfläche gemäss Hochbautengesetz vom 13. Dezember 1977;
-52
+3.
+Beschluss des Regierungsrates betreffend die Anwendbarkeit der Vorschriften von § 147
+des Hochbautengesetzes für die Messung der Wandhöhen an Halden und Böschungen
+vom 5. Dezember 1958;
+4.
+Verordnung betreffend minimale Mauerstärken im Kanton Basel-Stadt vom 20. August
+1968;
+5.
+Verordnung betreffend Vorschriften über die Verwendung von hochwertigem und
+Sondermauerwerk aus Backsteinen im Kanton Basel-Stadt vom 20. August 1968;
+6.
+Gesetz über Bodenordnungsmassnahmen vom 20. November 1969;
+7.
+Gesetz über Anlegung und Korrektion von Strassen vom 14. Januar 1937;
+8.
+Verordnung zum Gesetz über Anlegung und Korrektion von Strassen vom 23. Mai 1950;
+53
 
 Bau- und Planungsgesetz
 
-3.
-
-4.
-5.
-6.
-7.
-8.
 9.
 10.
 11.
@@ -3201,16 +3219,6 @@ Bau- und Planungsgesetz
 
 730.100
 
-Beschluss des Regierungsrates betreffend die Anwendbarkeit der Vorschriften von § 147
-des Hochbautengesetzes für die Messung der Wandhöhen an Halden und Böschungen
-vom 5. Dezember 1958;
-Verordnung betreffend minimale Mauerstärken im Kanton Basel-Stadt vom 20. August
-1968;
-Verordnung betreffend Vorschriften über die Verwendung von hochwertigem und
-Sondermauerwerk aus Backsteinen im Kanton Basel-Stadt vom 20. August 1968;
-Gesetz über Bodenordnungsmassnahmen vom 20. November 1969;
-Gesetz über Anlegung und Korrektion von Strassen vom 14. Januar 1937;
-Verordnung zum Gesetz über Anlegung und Korrektion von Strassen vom 23. Mai 1950;
 Verordnung betreffend Schutz der Allmend vor überragenden Baumästen vom 21. Mai
 1940;
 Grossratsbeschluss betreffend Strassenreinigung und Kehrichtabfuhr in der Stadt vom 9.
@@ -3230,7 +3238,7 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, we
 
 Wirksam seit 1. 1. 2001.
 
-53
+54
 
 730.100
 
@@ -3717,7 +3725,7 @@ geändert
 
 -
 
-54
+55
 
 730.100
 
@@ -4234,7 +4242,7 @@ KB 14.01.2017
 
 bis
 
-55
+56
 
 730.100
 
@@ -4649,11 +4657,31 @@ eingefügt
 
 KB 26.06.2021
 
-bis
+15.05.2024
+
+17.02.2025
+
+Titel 3.5.1.bbis
+
+eingefügt
+
+KB 12.06.2024
+
+15.05.2024
+
+17.02.2025
+
+§ 121a
+
+eingefügt
+
+KB 12.06.2024
 
 bis
 
-56
+bis
+
+57
 
 730.100
 
@@ -5140,7 +5168,7 @@ aufgehoben
 
 -
 
-57
+58
 
 730.100
 
@@ -5657,7 +5685,7 @@ KB 16.05.2020
 
 bis
 
-58
+59
 
 730.100
 
@@ -5821,6 +5849,26 @@ KB 16.05.2020
 eingefügt
 
 KB 16.05.2020
+
+Titel 3.5.1.bbis
+
+15.05.2024
+
+17.02.2025
+
+eingefügt
+
+KB 12.06.2024
+
+§ 121a
+
+15.05.2024
+
+17.02.2025
+
+eingefügt
+
+KB 12.06.2024
 
 § 122 Abs. 1bis
 
@@ -6074,4 +6122,4 @@ KB 26.06.2021
 
 bis
 
-59
+60
