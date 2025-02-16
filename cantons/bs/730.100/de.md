@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6218/show_as_json"
+version: "2025-02-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsgesetz
 
 (BPG)
 
-Vom 17. November 1999 (Stand 1. August 2022)
+Vom 17. November 1999 (Stand 17. Februar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -1636,6 +1636,14 @@ In den Zonen 2 und 2a 8 m
 
 <sup>4</sup> Soweit das Mass der baulichen Nutzung zum Ausgleich von Nutzungsverlusten erhöht wird, wird der Bodenmehrwert vollständig mit der Entschädigung verrechnet. \*
 
+##### 3.5.1.b<sup>bis</sup> Mehrwertabgabe bei dauerhaft gemeinnütziger Vermietung \*
+
+###### § 121a \*
+
+<sup>1</sup> Wird Wohnraum gemäss den Vorgaben der §§ 6a - 6e WRFG dauerhaft gemeinnützig vermietet und ist dies mit einer Vereinbarung zwischen der Grundeigentümerschaft und dem Kanton verbindlich gesichert, wird der Mehrwertabgabesatz auf dem entsprechenden Anteil auf 20 % reduziert.
+
+<sup>2</sup> Entfällt die dauerhaft gemeinnützige Vermietung, wird die Mehrwertabgabe neu festgesetzt und die Differenz zur bereits entrichteten Mehrwertabgabe zur Zahlung fällig.
+
 ##### 3.5.1.c) Erhebung
 
 ###### § 122
@@ -2521,6 +2529,8 @@ KB 20.11.1999
 | 24.06.2021 | 01.08.2022 | § 74 Abs. 3 | geändert | KB 26.06.2021 |
 | 24.06.2021 | 01.08.2022 | § 74 Abs. 4 | eingefügt | KB 26.06.2021 |
 | 24.06.2021 | 01.08.2022 | § 178 Abs. 7 | eingefügt | KB 26.06.2021 |
+| 15.05.2024 | 17.02.2025 | Titel 3.5.1.b<sup>bis</sup> | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 17.02.2025 | § 121a | eingefügt | KB 12.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2638,6 +2648,8 @@ KB 20.11.1999
 | § 121 Abs. 2 | 13.05.2020 | 09.07.2020 | geändert | KB 16.05.2020 |
 | § 121 Abs. 3 | 13.05.2020 | 09.07.2020 | geändert | KB 16.05.2020 |
 | § 121 Abs. 4 | 13.05.2020 | 09.07.2020 | eingefügt | KB 16.05.2020 |
+| Titel 3.5.1.b<sup>bis</sup> | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
+| § 121a | 15.05.2024 | 17.02.2025 | eingefügt | KB 12.06.2024 |
 | § 122 Abs. 1<sup>bis</sup> | 13.05.2020 | 09.07.2020 | eingefügt | KB 16.05.2020 |
 | § 122 Abs. 2<sup>bis</sup> | 13.05.2020 | 09.07.2020 | eingefügt | KB 16.05.2020 |
 | § 122 Abs. 3 | 13.05.2020 | 09.07.2020 | geändert | KB 16.05.2020 |
