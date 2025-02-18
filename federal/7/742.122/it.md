@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordinanza del 25 novembre 1998 concernente l'accesso alla rete ferroviaria (OARF)"
 short: "OARF"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250201/it/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250201-it-xml.xml"
+version: "2025-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250219/it/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250219-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’accesso alla rete ferroviaria
 
 (OARF)
 
-del 25 novembre 1998 (Stato 1° febbraio 2025)
+del 25 novembre 1998 (Stato 19 febbraio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -102,7 +102,9 @@ L’impresa di trasporto ferroviario deve essere iscritta nel registro di commer
 
 ###### Art. 9[^12]
 
-Un’impresa estera necessita di una copertura assicurativa della stessa portata di quella per le imprese svizzere.
+<sup>1</sup> Le autorizzazioni estere di accesso alla rete possono essere riconosciute per le corse su tratte in prossimità della frontiera senza che a tale scopo sia necessario un accordo internazionale sul riconoscimento reciproco delle autorizzazioni di accesso alla rete.
+
+<sup>2</sup> Un’impresa estera necessita di una copertura assicurativa della stessa portata di quella per le imprese svizzere.
 
 # Sezione 3a:[^13] Piano di utilizzazione della rete
 
@@ -638,7 +640,7 @@ Allegato 2
 [^9]: Nuovo testo giusta la cifra I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
 [^10]: Introdotto dalla cifra I dell’O del 5 set. 2018 (RU 2018 3277). Abrogato dalla cifra I dell’O del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 46).
 [^11]: Originario art. 5a. Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 46).
-[^12]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 46).
+[^12]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 46). Correzione del 19 feb. 2025 (RU 2025 119).
 [^13]: Introdotta dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
 [^14]: Introdotto dalla cifra I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
 [^15]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 46).
