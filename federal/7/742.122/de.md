@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Eisenbahn-Netzzugangsverordnung vom 25. November 1998 (NZV)"
 short: "NZV"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250201/de/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250201-de-xml.xml"
+version: "2025-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250219/de/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250219-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Eisenbahn-Netzzugangsverordnung
 
 (NZV)
 
-vom 25. November 1998 (Stand am 1. Februar 2025)
+vom 25. November 1998 (Stand am 19. Februar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -102,7 +102,9 @@ Das Eisenbahnverkehrsunternehmen muss im Handelsregister eingetragen sein.
 
 ###### Art. 9[^12]
 
-Ein ausländisches Unternehmen benötigt einen Versicherungsschutz, welcher gleich hoch ist wie bei einem Schweizer Unternehmen.
+<sup>1</sup> Ausländische Netzzugangsbewilligungen können für Fahrten auf grenznahen Strecken anerkannt werden, ohne dass dafür ein zwischenstaatliches Abkommen über die gegenseitige Anerkennung von Netzzugangsbewilligungen erforderlich ist.
+
+<sup>2</sup> Ein ausländisches Unternehmen benötigt einen Versicherungsschutz, welcher gleich hoch ist wie bei einem Schweizer Unternehmen.
 
 # 3a. Abschnitt:[^13] Netznutzungsplan
 
@@ -638,7 +640,7 @@ Anhang 2
 [^9]: Fassung gemäss Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
 [^10]: Eingefügt durch Ziff. I der V vom 5. Sept 2018 (AS 2018 3277). Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 46).
 [^11]: Ursprünglich: Art. 5a. Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
-[^12]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
+[^12]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46). Berichtigung vom 19. Febr. 2025 (AS 2025 119).
 [^13]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4163).
 [^14]: Eingefügt durch Ziff. I der V vom 5. Sept 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3277).
 [^15]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 46).
