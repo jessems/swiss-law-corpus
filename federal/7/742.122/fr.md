@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordonnance du 25 novembre 1998 sur l'accès au réseau ferroviaire (OARF)"
 short: "OARF"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250201-fr-xml.xml"
+version: "2025-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250219/fr/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250219-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’accès au réseau ferroviaire
 
 (OARF)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> février 2025)
+du 25 novembre 1998 (État le 19 février 2025)
 
 Le Conseil fédéral suisse,
 
@@ -102,7 +102,9 @@ L’entreprise de transport ferroviaire doit être inscrite au registre du comme
 
 ###### Art. 9[^14]
 
-Une entreprise étrangère doit avoir une couverture d’assurance aussi élevée que celle d’une entreprise suisse.
+<sup>1</sup> Pour les courses sur des tronçons limitrophes, les autorisations étrangères d’accès au réseau peuvent être reconnues, même sans accord bilatéral relatif à la reconnaissance mutuelle d’autorisations d’accès au réseau.
+
+<sup>2</sup> Une entreprise étrangère doit avoir une couverture d’assurance aussi élevée que celle d’une entreprise suisse.
 
 # Section 3a[^15] Plan d’utilisation du réseau
 
@@ -640,7 +642,7 @@ Annexe 2
 [^11]: Introduit par le ch. I de l’O du 5 sept. 2018 (RO 2018 3277). Abrogé par le ch. I de l’O du 20 déc. 2024, avec effet au 1er fév. 2025 (RO 2025 46).
 [^12]: Anciennement art. 5a. Nouvelle teneur selon le ch. I de l’O du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 46).
 [^13]: Selon le ch. I de l’O du 29 mai 2013, les chapitres ont été remplacés par des sections, avec effet au 1er juil. 2013.
-[^14]: Nouvelle teneur selon le ch. I de l’O du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 46).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 46). Erratum du 19 fév. 2025 (RO 2025 119).
 [^15]: Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4163).
 [^16]: Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3277).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 20 déc. 2024, en vigueur depuis le 1er fév. 2025 (RO 2025 46).
