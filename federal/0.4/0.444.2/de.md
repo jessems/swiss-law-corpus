@@ -4,8 +4,8 @@ sr: "0.444.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/101"
 title: "Übereinkommen vom 2. November 2001 über den Schutz des Unterwasser-Kulturerbes"
 lang: "de"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20230215/de/xml/fedlex-data-admin-ch-eli-cc-2020-101-20230215-de-xml-2.xml"
+version: "2025-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20250220/de/xml/fedlex-data-admin-ch-eli-cc-2020-101-20250220-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 2019
 
 In Kraft getreten für die Schweiz am 25. Januar 2020
 
-(Stand am 15. Februar 2023)
+(Stand am 20. Februar 2025)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur,
 
@@ -526,7 +526,7 @@ Diese Regel darf nicht so ausgelegt werden, als verhindere sie:
 - a) unter Berücksichtigung der Komplexität des Projekts und der Vertraulichkeit oder Sensibilität der Informationen so bald wie möglich zu veröffentlichen; und
 - b) in den einschlägigen öffentlichen Archiven zu hinterlegen.
 
-Geltungsbereich am 15. Februar 2023
+Geltungsbereich am 20. Februar 2025
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -548,6 +548,7 @@ Geltungsbereich am 15. Februar 2023
 | Estland<sup>*</sup> | 2. November | 2020 | 2. Februar | 2021 |
 | Frankreich | 7. Februar | 2013 | 7. Mai | 2013 |
 | Gabun | 1. Februar | 2010 | 1. Mai | 2010 |
+| Gambia | 10. November | 2023 | 10. Februar | 2024 |
 | Ghana | 20. Januar | 2016 | 20. April | 2016 |
 | Grenada | 15. Januar | 2009 | 15. April | 2009 |
 | Guatemala* | 3. November | 2015 | 3. Februar | 2016 |
@@ -556,12 +557,15 @@ Geltungsbereich am 15. Februar 2023
 | Guyana | 28. April | 2014 | 28. Juli | 2014 |
 | Haiti | 9. November | 2009 | 9. Februar | 2010 |
 | Honduras | 23. Juli | 2010 | 23. Oktober | 2010 |
+| Irak | 10. November | 2023 | 10. Februar | 2024 |
 | Iran | 16. Juni | 2009 | 16. September | 2009 |
 | Italien* | 8. Januar | 2010 | 8. April | 2010 |
 | Jamaika | 9. August | 2011 | 9. November | 2011 |
+| Jemen | 5. Juni | 2024 | 5. September | 2024 |
 | Jordanien | 2. Dezember | 2009 | 2. März | 2010 |
 | Kambodscha | 24. November | 2007 | 2. Januar | 2009 |
 | Kap Verde | 26. März | 2019 | 26. Juni | 2019 |
+| Katar | 10. November | 2023 | 10. Februar | 2024 |
 | Kongo (Kinshasa) | 28. September | 2010 | 28. Dezember | 2010 |
 | Kroatien | 1. Dezember | 2004 | 2. Januar | 2009 |
 | Kuba* | 26. Mai | 2008 | 2. Januar | 2009 |
@@ -574,6 +578,7 @@ Geltungsbereich am 15. Februar 2023
 | Mali | 2. März | 2021 | 2. Juni | 2021 |
 | Malta | 7. April | 2021 | 7. Juli | 2021 |
 | Marokko | 20. Juni | 2011 | 20. September | 2011 |
+| Mauretanien | 7. Juli | 2023 | 7. Oktober | 2023 |
 | Mexiko | 5. Juli | 2006 | 2. Januar | 2009 |
 | Mikronesien | 19. April | 2018 | 19. Juli | 2018 |
 | Montenegro | 18. Juli | 2008 | 1. Februar | 2009 |
@@ -588,6 +593,7 @@ Geltungsbereich am 15. Februar 2023
 | Polen | 18. Mai | 2021 | 18. August | 2021 |
 | Portugal<sup>*</sup> | 21. September | 2006 | 2. Januar | 2009 |
 | Rumänien | 31. Juli | 2007 | 2. Januar | 2009 |
+| São Tomé und Príncipe | 3. Oktober | 2024 | 3. Januar | 2025 |
 | Saudi-Arabien<sup>*</sup> | 13. November | 2015 | 13. Februar | 2016 |
 | Schweiz<sup>*</sup> | 25. Oktober | 2019 | 25. Januar | 2020 |
 | Senegal | 15. September | 2020 | 15. Dezember | 2020 |
