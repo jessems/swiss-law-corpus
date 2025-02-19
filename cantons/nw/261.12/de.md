@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.12"
 title: "Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht"
 lang: "de"
-version: "2022-12-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.12/versions/1068/show_as_json"
+version: "2025-02-20"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.12/versions/1354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13513"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Landratsbeschluss<br>über den Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht
 
-vom 09.06.2010 (Stand 01.12.2022)
+vom 09.06.2010 (Stand 20.02.2025)
 
 Der Landrat von Nidwalden,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht beträgt insgesamt höchstens 350 Stellenprozente. \*
+<sup>1</sup> Der Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht beträgt insgesamt höchstens 390 Stellenprozente. \*
 
 <sup>2</sup> Der Landrat legt bei der Wahl den Beschäftigungsgrad der einzelnen Präsidien fest.
 
@@ -43,6 +43,7 @@ A 2010, 1092
 |---|---|---|---|---|
 | 09.06.2010 | 09.06.2010 | Erlass | Erstfassung | A 2010, 1092 |
 | 30.11.2022 | 01.12.2022 | Ziff. 1 Abs. 1 | geändert | 2022-033 |
+| 19.02.2025 | 20.02.2025 | Ziff. 1 Abs. 1 | geändert | 2025-012 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -50,6 +51,7 @@ A 2010, 1092
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 09.06.2010 | Erstfassung | A 2010, 1092 |
 | Ziff. 1 Abs. 1 | 30.11.2022 | 01.12.2022 | geändert | 2022-033 |
+| Ziff. 1 Abs. 1 | 19.02.2025 | 20.02.2025 | geändert | 2025-012 |
 
 [^1]: NG 261.1
 [^2]: NG 261.1
