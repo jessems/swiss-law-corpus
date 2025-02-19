@@ -4,8 +4,8 @@ sr: "0.444.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/101"
 title: "Convenzione del 2 novembre 2001 sulla protezione del patrimonio culturale subacqueo"
 lang: "it"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2020-101-20230215-it-xml-2.xml"
+version: "2025-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20250220/it/xml/fedlex-data-admin-ch-eli-cc-2020-101-20250220-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione <br>sulla protezione del patrimonio culturale subacqueo
 
 Conclusa a Parigi il 2 novembre 2001<br>Approvata dall’Assemblea federale il 21 giugno 2019[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 ottobre 2019<br>Entrata in vigore per la Svizzera il 25 gennaio 2020
 
-(Stato 15 febbraio 2023)
+(Stato 20 febbraio 2025)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -520,7 +520,7 @@ La presente Regola non può essere interpretata nel senso d’impedire:
 - a) reso pubblico non appena possibile, tenendo conto della complessità del progetto e del carattere di riservatezza e di delicatezza delle informazioni; e
 - b) depositato presso archivi pubblici pertinenti.
 
-Campo d’applicazione il 15 febbraio 2023
+Campo d’applicazione il 20 febbraio 2025
 
 | Stati contraenti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -546,7 +546,8 @@ Campo d’applicazione il 15 febbraio 2023
 | Egitto | 30 agosto | 2017 | 30 novembre | 2017 |
 | Estonia<sup>*</sup> | 2 novembre | 2020 | 2 febbraio | 2021 |
 | Francia | 7 febbraio | 2013 | 7 maggio | 2013 |
-| Gabun | 1° febbraio | 2010 | 1° maggio | 2010 |
+| Gabon | 1° febbraio | 2010 | 1° maggio | 2010 |
+| Gambia | 10 novembre | 2023 | 10 febbraio | 2024 |
 | Ghana | 20 gennaio | 2016 | 20 aprile | 2016 |
 | Giamaica | 9 agosto | 2011 | 9 novembre | 2011 |
 | Giordania | 2 dicembre | 2009 | 2 marzo | 2010 |
@@ -558,6 +559,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Haiti | 9 novembre | 2009 | 9 febbraio | 2010 |
 | Honduras | 23 luglio | 2010 | 23 ottobre | 2010 |
 | Iran | 16 giugno | 2009 | 16 settembre | 2009 |
+| Iraq | 10 novembre | 2023 | 10 febbraio | 2024 |
 | Italia<sup>*</sup> | 8 gennaio | 2010 | 8 aprile | 2010 |
 | Kuwait | 30 maggio | 2017 | 30 agosto | 2017 |
 | Libano | 8 gennaio | 2007 | 2 gennaio | 2009 |
@@ -568,6 +570,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Mali | 2 marzo | 2021 | 2 giugno | 2021 |
 | Malta | 7 aprile | 2021 | 7 luglio | 2021 |
 | Marocco | 20 giugno | 2011 | 20 settembre | 2011 |
+| Mauritania | 7 luglio | 2023 | 7 ottobre | 2023 |
 | Messico | 5 luglio | 2006 | 2 gennaio | 2009 |
 | Micronesia | 19 aprile | 2018 | 19 luglio | 2018 |
 | Montenegro | 18 luglio | 2008 | 1° febbraio | 2009 |
@@ -581,11 +584,13 @@ Campo d’applicazione il 15 febbraio 2023
 | Paraguay | 7 settembre | 2006 | 2 gennaio | 2009 |
 | Polonia | 18 maggio | 2021 | 18 agosto | 2021 |
 | Portogallo<sup>*</sup> | 21 settembre | 2006 | 2 gennaio | 2009 |
+| Qatar | 10 novembre | 2023 | 10 febbraio | 2024 |
 | Repubblica Dominicana | 22 luglio | 2021 | 22 ottobre | 2021 |
 | Romania | 31 luglio | 2007 | 2 gennaio | 2009 |
 | Saint Kitts e Nevis | 3 dicembre | 2009 | 3 marzo | 2010 |
 | Saint Vincent e Grenadine | 8 novembre | 2010 | 8 febbraio | 2011 |
 | Santa Lucia | 1° febbraio | 2007 | 2 gennaio | 2009 |
+| São Tomé e Príncipe | 3 ottobre | 2024 | 3 gennaio | 2025 |
 | Senegal | 15 settembre | 2020 | 15 dicembre | 2020 |
 | Slovacchia | 11 marzo | 2009 | 11 giugno | 2009 |
 | Slovenia | 18 settembre | 2008 | 2 gennaio | 2009 |
@@ -597,6 +602,7 @@ Campo d’applicazione il 15 febbraio 2023
 | Tunisia | 15 gennaio | 2009 | 15 aprile | 2009 |
 | Ucraina<sup>*</sup> | 27 dicembre | 2006 | 2 gennaio | 2009 |
 | Ungheria | 19 marzo | 2014 | 19 giugno | 2014 |
+| Yemen | 5 giugno | 2024 | 5 settembre | 2024 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione

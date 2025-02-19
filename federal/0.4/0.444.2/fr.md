@@ -4,8 +4,8 @@ sr: "0.444.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/101"
 title: "Convention du 2 novembre 2001 sur la protection du patrimoine culturel subaquatique"
 lang: "fr"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20230215/fr/xml/fedlex-data-admin-ch-eli-cc-2020-101-20230215-fr-xml-2.xml"
+version: "2025-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20250220/fr/xml/fedlex-data-admin-ch-eli-cc-2020-101-20250220-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 octobre 2019
 
 Entrée en vigueur pour la Suisse le 25 janvier 2020
 
-(État le 15 février 2023)
+(État le 20 février 2025)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, <br>la science et la culture,
 
@@ -524,19 +524,19 @@ La présente règle ne peut être interprétée comme empêchant:
 - a) rendu public dès que possible, compte tenu de la complexité du projet et de la nature confidentielle ou sensible de l’information, et
 - b) déposé auprès des archives publiques appropriées.
 
-Champ d’application le 15 février 2023
+Champ d’application le 20 février 2025
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 12 mai | 2015 | 12 août | 2015 |
 | Albanie | 19 mars | 2009 | 19 juin | 2009 |
-| Algérie<sup>*</sup> | 26 février | 2015 | 26 mai | 2015 |
+| Algérie* | 26 février | 2015 | 26 mai | 2015 |
 | Antigua-et-Barbuda | 25 avril | 2013 | 25 juillet | 2013 |
-| Arabie Saoudite<sup>*</sup> | 13 novembre | 2015 | 13 février | 2016 |
-| Argentine<sup>*</sup> | 19 juillet | 2010 | 19 octobre | 2010 |
+| Arabie Saoudite* | 13 novembre | 2015 | 13 février | 2016 |
+| Argentine* | 19 juillet | 2010 | 19 octobre | 2010 |
 | Bahreïn | 7 mars | 2014 | 7 juin | 2014 |
 | Barbade | 2 octobre | 2008 | 2 janvier | 2009 |
-| Belgique<sup>*</sup> | 5 août | 2013 | 5 novembre | 2013 |
+| Belgique* | 5 août | 2013 | 5 novembre | 2013 |
 | Bolivie | 24 février | 2017 | 24 mai | 2017 |
 | Bosnie et Herzégovine | 22 avril | 2009 | 22 juillet | 2009 |
 | Bulgarie | 6 octobre | 2003 | 2 janvier | 2009 |
@@ -546,13 +546,14 @@ Champ d’application le 15 février 2023
 | Congo (Kinshasa) | 28 septembre | 2010 | 28 décembre | 2010 |
 | Costa Rica | 27 avril | 2018 | 27 juillet | 2018 |
 | Croatie | 1<sup>er</sup> décembre | 2004 | 2 janvier | 2009 |
-| Cuba<sup>*</sup> | 26 mai | 2008 | 2 janvier | 2009 |
+| Cuba* | 26 mai | 2008 | 2 janvier | 2009 |
 | Égypte | 30 août | 2017 | 30 novembre | 2017 |
 | Équateur | 1<sup>er</sup> décembre | 2006 | 2 janvier | 2009 |
 | Espagne | 6 juin | 2005 | 2 janvier | 2009 |
-| Estonie<sup>*</sup> | 2 novembre | 2020 | 2 février | 2021 |
+| Estonie* | 2 novembre | 2020 | 2 février | 2021 |
 | France | 7 février | 2013 | 7 mai | 2013 |
 | Gabon | 1<sup>er</sup> février | 2010 | 1<sup>er</sup> mai | 2010 |
+| Gambie | 10 novembre | 2023 | 10 février | 2024 |
 | Ghana | 20 janvier | 2016 | 20 avril | 2016 |
 | Grenade | 15 janvier | 2009 | 15 avril | 2009 |
 | Guatemala* | 3 novembre | 2015 | 3 février | 2016 |
@@ -563,6 +564,7 @@ Champ d’application le 15 février 2023
 | Honduras | 23 juillet | 2010 | 23 octobre | 2010 |
 | Hongrie | 19 mars | 2014 | 19 juin | 2014 |
 | Iran | 16 juin | 2009 | 16 septembre | 2009 |
+| Iraq | 10 novembre | 2023 | 10 février | 2024 |
 | Italie* | 8 janvier | 2010 | 8 avril | 2010 |
 | Jamaïque | 9 août | 2011 | 9 novembre | 2011 |
 | Jordanie | 2 décembre | 2009 | 2 mars | 2010 |
@@ -575,6 +577,7 @@ Champ d’application le 15 février 2023
 | Mali | 2 mars | 2021 | 2 juin | 2021 |
 | Malte | 7 avril | 2021 | 7 juillet | 2021 |
 | Maroc | 20 juin | 2011 | 20 septembre | 2011 |
+| Mauritanie | 7 juillet | 2023 | 7 octobre | 2023 |
 | Mexique | 5 juillet | 2006 | 2 janvier | 2009 |
 | Micronésie | 19 avril | 2018 | 19 juillet | 2018 |
 | Monténégro | 18 juillet | 2008 | 1<sup>er</sup> février | 2009 |
@@ -584,24 +587,27 @@ Champ d’application le 15 février 2023
 | Nioué | 15 novembre | 2019 | 15 février | 2020 |
 | Oman | 10 juin | 2020 | 10 septembre | 2020 |
 | Palestine | 8 décembre | 2011 | 8 mars | 2012 |
-| Panama<sup>*</sup> | 20 mai | 2003 | 2 janvier | 2009 |
+| Panama* | 20 mai | 2003 | 2 janvier | 2009 |
 | Paraguay | 7 septembre | 2006 | 2 janvier | 2009 |
 | Pologne | 18 mai | 2021 | 18 août | 2021 |
-| Portugal<sup>*</sup> | 21 septembre | 2006 | 2 janvier | 2009 |
+| Portugal* | 21 septembre | 2006 | 2 janvier | 2009 |
+| Qatar | 10 novembre | 2023 | 10 février | 2024 |
 | République dominicaine | 22 juillet | 2021 | 22 octobre | 2021 |
 | Roumanie | 31 juillet | 2007 | 2 janvier | 2009 |
 | Saint-Kitts-et-Nevis | 3 décembre | 2009 | 3 mars | 2010 |
 | Saint-Vincent-et-les Grenadines | 8 novembre | 2010 | 8 février | 2011 |
 | Sainte-Lucie | 1<sup>er</sup> février | 2007 | 2 janvier | 2009 |
+| Sao Tomé-et-Principe | 3 octobre | 2024 | 3 janvier | 2025 |
 | Sénégal | 15 septembre | 2020 | 15 décembre | 2020 |
 | Slovaquie | 11 mars | 2009 | 11 juin | 2009 |
 | Slovénie | 18 septembre | 2008 | 2 janvier | 2009 |
-| Suisse<sup>*</sup> | 25 octobre | 2019 | 25 janvier | 2020 |
+| Suisse* | 25 octobre | 2019 | 25 janvier | 2020 |
 | Togo | 7 juin | 2013 | 7 septembre | 2013 |
 | Trinité-et-Tobago | 27 juillet | 2010 | 27 octobre | 2010 |
 | Tunisie | 15 janvier | 2009 | 15 avril | 2009 |
-| Ukraine<sup>*</sup> | 27 décembre | 2006 | 2 janvier | 2009 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Ukraine* | 27 décembre | 2006 | 2 janvier | 2009 |
+| Yémen | 5 juin | 2024 | 5 septembre | 2024 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclaration
 
