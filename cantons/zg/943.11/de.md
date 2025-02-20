@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2022-04-09"
-source: "https://www.lexfind.ch/tolv/243140/de"
+version: "2025-02-21"
+source: "https://www.lexfind.ch/tolv/251075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "pdf"
 ---
@@ -17,11 +17,12 @@ Gesetz
 über das Gastgewerbe und den Kleinhandel mit
 gebrannten Wassern *
 (Gastgewerbegesetz, GGG)
-Vom 25. Januar 1996 (Stand 9. April 2022)
+Vom 25. Januar 1996 (Stand 21. Februar 2025)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 31 und 32quater der Bundesverfassung1), auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 1932 2) sowie auf
-§ 41 Abs. 1 Bst. b der Kantonsverfassung3), *
+gestützt auf das Bundesgesetz über die gebrannten Wasser (Alkoholgesetz,
+AlkG) vom 21. Juni 19321) und auf § 41 Abs. 1 Bst. b der Verfassung des
+Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 18942), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -36,12 +37,13 @@ Grundsatz
 Ohne anderslautende Bestimmungen können gastgewerbliche Tätigkeiten
 und der Handel mit alkoholhaltigen vergorenen Getränken im Rahmen der
 gesetzlichen Ordnung frei ausgeübt werden.
-
+§ 3
+Einschränkungen
+1
+Die freie Ausübung gastgewerblicher Tätigkeiten und des Handels mit alkoholhaltigen Getränken darf nur eingeschränkt werden, soweit es der Gesetzeszweck erfordert.
 1)
 2)
-3)
 
-SR 101
 SR 680
 BGS 111.1
 
@@ -50,17 +52,14 @@ GS 25, 229
 1
 
 943.11
-§ 3
-Einschränkungen
-1
-Die freie Ausübung gastgewerblicher Tätigkeiten und des Handels mit alkoholhaltigen Getränken darf nur eingeschränkt werden, soweit es der Gesetzeszweck erfordert.
 2
+
 Insbesondere verboten ist die Abgabe
 a) alkoholhaltiger Getränke an Jugendliche unter 16 Jahren,
 b) von Spirituosen oder verdünnten alkoholhaltigen Getränken auf der
 Basis von Spirituosen an Jugendliche unter 18 Jahren,
-c) alkoholhaltiger Getränke an Betrunkene,
-d) alkoholhaltiger Getränke mittels Automaten.
+c) * …
+d) * alkoholhaltiger Getränke mittels öffentlich zugänglicher Automaten.
 § 4
 Vollzug
 1
@@ -85,14 +84,14 @@ wird.
 3
 Die Abgabe alkoholhaltiger Getränke im privaten geschlossenen Bereich
 ist bewilligungspflichtig, soweit sie gewerbsmässig erfolgt.
-
-2
-
-943.11
 § 7
 Zuständigkeit
 1
 Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung zuständig.
+
+2
+
+943.11
 § 8
 Bewilligungsadresse
 1
@@ -128,14 +127,13 @@ Verantwortlichkeit
 1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber führt den Betrieb
 oder Anlass selbst. Im Falle der Abwesenheit setzt sie oder er eine geeignete Stellvertretung ein.
+2
+Sie oder er ist für die Einhaltung der massgebenden Bestimmungen durch
+Personen, die im Betrieb oder am Anlass mitwirken, verantwortlich.
 
 3
 
 943.11
-2
-
-Sie oder er ist für die Einhaltung der massgebenden Bestimmungen durch
-Personen, die im Betrieb oder am Anlass mitwirken, verantwortlich.
 § 11
 Erlöschen der Bewilligung
 1
@@ -171,16 +169,15 @@ Polizeiamt delegieren.
 Kürzere Öffnungszeiten
 1
 Der Gemeinderat verfügt für einen einzelnen Betrieb kürzere Öffnungszeiten, wenn der Schutz der Jugend, die öffentliche Ruhe, Ordnung und Sicherheit dies erfordern.
-
-4
-
-943.11
 § 15
 Freinächte
 1
 Der Gemeinderat kann einzelne Freinächte festlegen, die für alle Betriebe
 gelten.
 
+4
+
+943.11
 3. Beherbergung von Gästen
 § 16
 Meldepflicht
@@ -214,13 +211,11 @@ Erlöschen der Bewilligung
 Die Bewilligung erlischt mit
 a) dem Tode oder Verzicht der Bewilligungsinhaberin oder des Bewilligungsinhabers,
 b) der Aufgabe des Betriebs,
+c) dem Entzug der Bewilligung.
+
 5
 
 943.11
-c)
-
-dem Entzug der Bewilligung.
-
 5. Öffentliche Bekanntgabe
 § 22
 Veröffentlichung
@@ -244,7 +239,7 @@ Die Gebühren trägt, wer die Amtshandlung in eigenem Interesse beantragt
 oder durch sein Verhalten veranlasst hat.
 3
 Die Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom
-11. März 19744).
+11. März 19743).
 § 24
 Abgabe für den Kleinhandel mit gebrannten Wassern
 1
@@ -255,7 +250,7 @@ Betriebes oder Anlasses fest und bezieht sie.
 3
 Bei Betrieben wird die Abgabe jährlich bezogen, bei Anlässen mit der Bewilligungserteilung.
 
-4)
+3)
 
 6
 
@@ -285,7 +280,7 @@ Unter den gleichen Voraussetzungen kann auch die Polizei geeignete Sofortmassnah
 Grundsatz
 1
 Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz5)). *
+Verwaltungssachen (Verwaltungsrechtspflegegesetz4)). *
 § 27
 Einsprache
 1
@@ -293,7 +288,7 @@ Gegen Entscheide des Polizeiamtes und des Gemeinderates kann Einsprache erhoben 
 bis 3.
 § 28 *
 
-5)
+4)
 
 …
 
@@ -307,7 +302,7 @@ BGS 162.1
 Strafandrohung
 1
 Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss
-Übertretungsstrafgesetz6) geahndet, soweit nicht Strafbestimmungen des
+Übertretungsstrafgesetz5) geahndet, soweit nicht Strafbestimmungen des
 Bundesrechts Anwendung finden. *
 2
 Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines allfälligen Strafverfahrens angeordnet werden.
@@ -316,13 +311,13 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich das Gesetz über das Gastgewerbe und
 den Handel mit alkoholhaltigen Getränken (Gastgewerbegesetz) vom 5. Juli
-19847), das Gesetz über Tanzveranstaltungen und Tanzbetriebe (Tanzgesetz)
-vom 21. Oktober 19768), § 4 des Gesetzes über die Förderung des Fremdenverkehrs vom 17. April 1975 9), Ziff. 44 und 45 des Kantonsratsbeschlusses
-über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 197410).
+19846), das Gesetz über Tanzveranstaltungen und Tanzbetriebe (Tanzgesetz)
+vom 21. Oktober 19767), § 4 des Gesetzes über die Förderung des Fremdenverkehrs vom 17. April 1975 8), Ziff. 44 und 45 des Kantonsratsbeschlusses
+über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 19749).
 § 31
 Änderung bisherigen Rechts
 1
-Folgende Erlasse werden geändert:11)
+Folgende Erlasse werden geändert:10)
 § 32
 
 Bisherige gastgewerbliche Bewilligungen mit dem Recht des
@@ -336,19 +331,19 @@ Gesetz ersetzt.
 1
 Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem
 Recht zu behandeln.
-6)
+5)
 
 BGS 312.1
 GS 22, 519
-8)
-GS 20, 747
-9)
-GS 20, 565
-10)
-GS 20, 403
-11)
-Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
 7)
+GS 20, 747
+8)
+GS 20, 565
+9)
+GS 20, 403
+10)
+Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
+6)
 
 8
 
@@ -388,6 +383,9 @@ Beschluss
 27.01.2022
 27.01.2022
 27.01.2022
+28.11.2024
+28.11.2024
+28.11.2024
 
 10
 
@@ -411,6 +409,9 @@ Inkrafttreten
 09.04.2022
 09.04.2022
 09.04.2022
+21.02.2025
+21.02.2025
+21.02.2025
 
 Element
 Erlass
@@ -432,6 +433,9 @@ Ingress
 § 25 Abs. 1a
 § 25 Abs. 1b
 § 25 Abs. 3
+Ingress
+§ 3 Abs. 2, c)
+§ 3 Abs. 2, d)
 
 Änderung
 Erstfassung
@@ -453,6 +457,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 25, 229
@@ -474,6 +481,9 @@ GS 2022/021
 GS 2022/021
 GS 2022/021
 GS 2022/021
+GS 2025/006
+GS 2025/006
+GS 2025/006
 
 943.11
 
@@ -482,6 +492,9 @@ Element
 Erlass
 Erlasstitel
 Ingress
+Ingress
+§ 3 Abs. 2, c)
+§ 3 Abs. 2, d)
 § 5 Abs. 1
 § 8 Abs. 2, a)
 § 8 Abs. 2, b)
@@ -503,6 +516,9 @@ Beschluss
 25.01.1996
 27.01.2022
 27.01.2022
+28.11.2024
+28.11.2024
+28.11.2024
 22.12.1998
 27.01.2022
 27.01.2022
@@ -524,6 +540,9 @@ Inkrafttreten
 01.07.1996
 09.04.2022
 09.04.2022
+21.02.2025
+21.02.2025
+21.02.2025
 01.01.1999
 09.04.2022
 09.04.2022
@@ -546,6 +565,9 @@ Erstfassung
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -566,6 +588,9 @@ GS Fundstelle
 GS 25, 229
 GS 2022/021
 GS 2022/021
+GS 2025/006
+GS 2025/006
+GS 2025/006
 GS 26, 191
 GS 2022/021
 GS 2022/021
