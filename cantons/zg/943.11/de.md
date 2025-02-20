@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2022-04-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/2330/show_as_json"
+version: "2025-02-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/2679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern \*
 
 (Gastgewerbegesetz, GGG)
 
-Vom 25. Januar 1996 (Stand 9. April 2022)
+Vom 25. Januar 1996 (Stand 21. Februar 2025)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 31 und 32<sup>quater</sup> der Bundesverfassung[^1], auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 1932[^2] sowie auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^3], \*
+gestützt auf das Bundesgesetz über die gebrannten Wasser (Alkoholgesetz, AlkG) vom 21. Juni 1932[^1] und auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^2], \*
 
 beschliesst:
 
@@ -41,8 +41,8 @@ beschliesst:
 
 - a) alkoholhaltiger Getränke an Jugendliche unter 16 Jahren,
 - b) von Spirituosen oder verdünnten alkoholhaltigen Getränken auf der Basis von Spirituosen an Jugendliche unter 18 Jahren,
-- c) alkoholhaltiger Getränke an Betrunkene,
-- d) alkoholhaltiger Getränke mittels Automaten.
+- c) \* …
+- d) \* alkoholhaltiger Getränke mittels öffentlich zugänglicher Automaten.
 
 ###### § 4 Vollzug
 
@@ -191,7 +191,7 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren trägt, wer die Amtshandlung in eigenem Interesse beantragt oder durch sein Verhalten veranlasst hat.
 
-<sup>3</sup> Die Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^4].
+<sup>3</sup> Die Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^3].
 
 ###### § 24 Abgabe für den Kleinhandel mit gebrannten Wassern
 
@@ -222,7 +222,7 @@ beschliesst:
 
 ###### § 26 Grundsatz
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz[^5]). \*
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz[^4]). \*
 
 ###### § 27 Einsprache
 
@@ -234,17 +234,17 @@ beschliesst:
 
 ###### § 29 Strafandrohung
 
-<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^6] geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden. \*
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^5] geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden. \*
 
 <sup>2</sup> Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines allfälligen Strafverfahrens angeordnet werden.
 
 ###### § 30 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich das Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken (Gastgewerbegesetz) vom 5. Juli 1984[^7], das Gesetz über Tanzveranstaltungen und Tanzbetriebe (Tanzgesetz) vom 21. Oktober 1976[^8], § 4 des Gesetzes über die Förderung des Fremdenverkehrs vom 17. April 1975[^9], Ziff. 44 und 45 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974[^10].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich das Gesetz über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken (Gastgewerbegesetz) vom 5. Juli 1984[^6], das Gesetz über Tanzveranstaltungen und Tanzbetriebe (Tanzgesetz) vom 21. Oktober 1976[^7], § 4 des Gesetzes über die Förderung des Fremdenverkehrs vom 17. April 1975[^8], Ziff. 44 und 45 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974[^9].
 
 ###### § 31 Änderung bisherigen Rechts
 
-<sup>1</sup> Folgende Erlasse werden geändert:[^11]
+<sup>1</sup> Folgende Erlasse werden geändert:[^10]
 
 ###### § 32 Bisherige gastgewerbliche Bewilligungen mit dem Recht des Alkoholausschanks bzw. -verkaufs
 
@@ -285,6 +285,9 @@ GS 25, 229
 | 27.01.2022 | 09.04.2022 | § 25 Abs. 1a | eingefügt | GS 2022/021 |
 | 27.01.2022 | 09.04.2022 | § 25 Abs. 1b | eingefügt | GS 2022/021 |
 | 27.01.2022 | 09.04.2022 | § 25 Abs. 3 | aufgehoben | GS 2022/021 |
+| 28.11.2024 | 21.02.2025 | Ingress | geändert | GS 2025/006 |
+| 28.11.2024 | 21.02.2025 | § 3 Abs. 2, c) | aufgehoben | GS 2025/006 |
+| 28.11.2024 | 21.02.2025 | § 3 Abs. 2, d) | geändert | GS 2025/006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -293,6 +296,9 @@ GS 25, 229
 | Erlass | 25.01.1996 | 01.07.1996 | Erstfassung | GS 25, 229 |
 | Erlasstitel | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
 | Ingress | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
+| Ingress | 28.11.2024 | 21.02.2025 | geändert | GS 2025/006 |
+| § 3 Abs. 2, c) | 28.11.2024 | 21.02.2025 | aufgehoben | GS 2025/006 |
+| § 3 Abs. 2, d) | 28.11.2024 | 21.02.2025 | geändert | GS 2025/006 |
 | § 5 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 8 Abs. 2, a) | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
 | § 8 Abs. 2, b) | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
@@ -310,14 +316,13 @@ GS 25, 229
 | § 28 | 28.08.2008 | 01.01.2009 | aufgehoben | GS 29, 933 |
 | § 29 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
-[^1]: SR 101
-[^2]: SR 680
-[^3]: BGS 111.1
-[^4]: BGS 641.1
-[^5]: BGS 162.1
-[^6]: BGS 312.1
-[^7]: GS 22, 519
-[^8]: GS 20, 747
-[^9]: GS 20, 565
-[^10]: GS 20, 403
-[^11]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
+[^1]: SR 680
+[^2]: BGS 111.1
+[^3]: BGS 641.1
+[^4]: BGS 162.1
+[^5]: BGS 312.1
+[^6]: GS 22, 519
+[^7]: GS 20, 747
+[^8]: GS 20, 565
+[^9]: GS 20, 403
+[^10]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
