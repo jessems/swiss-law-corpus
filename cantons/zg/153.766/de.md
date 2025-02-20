@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.766"
 title: "Delegationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2021-07-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/2249/show_as_json"
+version: "2025-02-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/2682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung der Gesundheitsdirektion
 
 (DelV GD)
 
-Vom 19. Dezember 2014 (Stand 3. Juli 2021)
+Vom 19. Dezember 2014 (Stand 21. Februar 2025)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -31,7 +31,7 @@ verordnet:
 
 - a) Funktionsänderungen;
 - b) Beförderungen;
-- c) Weiter- und Zusatzbildungen sowie Studienurlaube ab einer Kostenübernahme von gesamthaft 4000 Franken (Kursgeld, Kursspesen und Lohnkosten für Zeitaufwand);
+- c) \* Aus-, Fort- und Weiterbildungen sowie Bildungsurlaube ab einer Kostenbeteiligung des Kantons von gesamthaft 15 000 Franken;
 - d) einmalige Zuwendungen;
 - e) Gehaltskürzungen;
 - f) \* individuelle Personalgeschäfte der kantonalen Organe der Gesundheitsdirektion gemäss § 4 Abs. 1 Bst. a bis c und Abs. 2 des Gesetzes über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz, GesG) vom 30. Oktober 2008[^3] und deren Stellvertreterinnen und Stellvertreter.
@@ -116,12 +116,14 @@ GS 2014/075
 | 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1, e) | geändert | GS 2021/040 |
 | 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1, f) | eingefügt | GS 2021/040 |
 | 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1, g) | eingefügt | GS 2021/040 |
+| 18.02.2025 | 21.02.2025 | Ziff. 1 Abs. 2, c) | geändert | GS 2025/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2014 | 01.01.2015 | Erstfassung | GS 2014/075 |
+| Ziff. 1 Abs. 2, c) | 18.02.2025 | 21.02.2025 | geändert | GS 2025/008 |
 | Ziff. 1 Abs. 2, f) | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
 | Ziff. 2 Abs. 1, b) | 31.03.2017 | 08.04.2017 | geändert | GS 2017/021 |
 | Ziff. 2 Abs. 1, b) | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
