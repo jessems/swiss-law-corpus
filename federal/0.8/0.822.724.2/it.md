@@ -4,8 +4,8 @@ sr: "0.822.724.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/561_561_561"
 title: "Convenzione n. 142 del 23 giugno 1975 concernente la funzione dell'orientamento e della formazione professionali nella valorizzazione delle risorse umane"
 lang: "it"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/561_561_561/20100826/it/xml/fedlex-data-admin-ch-eli-cc-1978-561_561_561-20100826-it-xml-5.xml"
+version: "2025-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/561_561_561/20250224/it/xml/fedlex-data-admin-ch-eli-cc-1978-561_561_561-20250224-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione n.142<br>concernente la funzione dell’orientamento<br>e della form
 
 Conchiusa a Ginevra il 23 giugno 1975 <br>Approvata dall’Assemblea federale il 14 marzo 1977[^1] <br>Ratificata dalla Svizzera con strumento depositato il 23 maggio 1977 <br>Entrata in vigore per la Svizzera il 23 maggio 1978
 
-(Stato 26 agosto 2010)
+(Stato 24 febbraio 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -116,7 +116,7 @@ Nel caso in cui la Conferenza adottasse una nuova convenzione comportante la rev
 
 Il tenore francese e inglese del testo della presente convenzione fanno parimente fede.
 
-Campo d’applicazione il 13 settembre 2010
+Campo d’applicazione il 24 febbraio 2025
 
 | Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ Campo d’applicazione il 13 settembre 2010
 | Antigua e Barbuda | 16 settembre | 2002 | 16 settembre | 2003 |
 | Argentina | 15 giugno | 1978 | 15 giugno | 1979 |
 | Australia | 10 settembre | 1985 | 10 settembre | 1986 |
-| [tab]Isola di Norfolk<sup>a</sup> | 21 agosto | 1992 | 21 agosto | 1992 |
+| [tab]Isola di Norfolk <sup>a</sup> | 21 agosto | 1992 | 21 agosto | 1992 |
 | Austria | 2 marzo | 1979 | 2 marzo | 1980 |
 | Azerbaigian | 19 maggio | 1992 S | 19 maggio | 1992 |
 | Belarus | 3 maggio | 1979 | 3 maggio | 1980 |
@@ -134,14 +134,15 @@ Campo d’applicazione il 13 settembre 2010
 | Burkina Faso | 28 ottobre | 2009 | 28 ottobre | 2010 |
 | Ceca, Repubblica | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Cina<sup>*</sup> |  |  |  |  |
-| [tab]Hong Kong<sup>a</sup> <sup>b</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
+| [tab]Hong Kong <sup>a</sup> <sup>b</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
 | Cipro | 28 giugno | 1977 | 28 giugno | 1978 |
-| Corea (Nord) | 21 gennaio | 1994 | 21 gennaio | 1995 |
+| Corea (Sud) | 21 gennaio | 1994 | 21 gennaio | 1995 |
 | Cuba | 5 gennaio | 1978 | 5 gennaio | 1979 |
 | Danimarca | 5 giugno | 1981 | 5 giugno | 1982 |
 | Ecuador | 26 ottobre | 1977 | 26 ottobre | 1978 |
 | Egitto | 25 marzo | 1982 | 25 marzo | 1983 |
 | El Salvador | 15 giugno | 1995 | 15 giugno | 1996 |
+| Figi | 21 gennaio | 2013 | 21 gennaio | 2014 |
 | Finlandia | 14 settembre | 1977 | 14 settembre | 1978 |
 | Francia<sup>*</sup> | 10 settembre | 1984 | 10 settembre | 1985 |
 | [tab]Guadalupa | 9 maggio | 1986 | 9 maggio | 1986 |
@@ -170,7 +171,7 @@ Campo d’applicazione il 13 settembre 2010
 | Libano | 23 febbraio | 2000 | 23 febbraio | 2001 |
 | Lituania | 26 settembre | 1994 | 26 settembre | 1995 |
 | Lussemburgo | 21 marzo | 2001 | 21 marzo | 2002 |
-| Macedonia | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macedonia del Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Messico | 28 giugno | 1978 | 28 giugno | 1979 |
 | Moldova | 19 dicembre | 2001 | 19 dicembre | 2002 |
 | Montenegro | 3 giugno | 2006 S | 3 giugno | 2006 |
@@ -182,12 +183,12 @@ Campo d’applicazione il 13 settembre 2010
 | Polonia | 10 ottobre | 1979 | 10 ottobre | 1980 |
 | Portogallo | 9 gennaio | 1981 | 9 gennaio | 1982 |
 | Regno Unito | 15 febbraio | 1977 | 15 febbraio | 1978 |
-| [tab]Gibilterra<sup>a</sup> | 5 dicembre | 1977 | 15 febbraio | 1978 |
-| [tab]Guernesey<sup>c</sup> | 20 febbraio | 1979 | 20 febbraio | 1979 |
+| [tab]Gibilterra <sup>a</sup> | 5 dicembre | 1977 | 15 febbraio | 1978 |
+| [tab]Guernesey <sup>c</sup> | 20 febbraio | 1979 | 20 febbraio | 1979 |
 | Rep. Centrafricana | 5 giugno | 2006 | 5 giugno | 2007 |
 | Russia | 3 maggio | 1979 | 3 maggio | 1980 |
 | San Marino | 23 maggio | 1985 | 23 maggio | 1986 |
-| Serbia<sup>d</sup> | 24 novembre | 2000 S | 6 dicembre | 1984 |
+| Serbia <sup>d</sup> | 24 novembre | 2000 S | 6 dicembre | 1984 |
 | Slovacchia | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 29 maggio | 1992 S | 29 maggio | 1992 |
 | Spagna | 16 maggio | 1977 | 16 maggio | 1978 |

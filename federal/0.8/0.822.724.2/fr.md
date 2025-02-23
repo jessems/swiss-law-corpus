@@ -4,8 +4,8 @@ sr: "0.822.724.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/561_561_561"
 title: "Convention n<sup>o</sup> 142 du 23 juin 1975 concernant le rôle de l'orientation et de la formation professionnelle dans la mise en valeur des ressources humaines"
 lang: "fr"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/561_561_561/20100826/fr/xml/fedlex-data-admin-ch-eli-cc-1978-561_561_561-20100826-fr-xml-5.xml"
+version: "2025-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/561_561_561/20250224/fr/xml/fedlex-data-admin-ch-eli-cc-1978-561_561_561-20250224-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RO **1978** 561; FF **1976** III 429
 
 Texte original
 
-Convention n<sup>o</sup> 142<br>concernant le rôle de l’orientation<br>et de la formation professionnelles dans<br>la mise en valeur des ressources humaines
+Convention n° 142<br>concernant le rôle de l’orientation<br>et de la formation professionnelles dans<br>la mise en valeur des ressources humaines
 
 Conclue à Genève le 23 juin 1975<br>Approuvée par l’Assemblée fédérale le 14 mars 1977[^1]<br>Instrument de ratification déposé par la Suisse le 23 mai 1977<br>Entrée en vigueur pour la Suisse le 23 mai 1978
 
-(Etat le 26 août 2010)
+(État le 24 février 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -116,7 +116,7 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 26 août 2010
+Champ d’application le 24 février 2025
 
 | États parties | Ratification<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Champ d’application le 26 août 2010
 | Antigua-et-Barbuda | 16 septembre | 2002 | 16 septembre | 2003 |
 | Argentine | 15 juin | 1978 | 15 juin | 1979 |
 | Australie |  |  |  |  |
-| [tab]Île Norfolk<sup>a</sup> | 21 août | 1992 | 21 août | 1992 |
+| Île Norfolk<sup>a</sup> | 21 août | 1992 | 21 août | 1992 |
 | Autriche | 2 mars | 1979 | 2 mars | 1980 |
 | Azerbaïdjan | 19 mai | 1992 S | 19 mai | 1992 |
 | Bélarus | 3 mai | 1979 | 3 mai | 1980 |
@@ -134,24 +134,25 @@ Champ d’application le 26 août 2010
 | Brésil | 24 novembre | 1981 | 24 novembre | 1982 |
 | Burkina Faso | 28 octobre | 2009 | 28 octobre | 2010 |
 | Chine |  |  |  |  |
-| [tab]Hong Kong* <sup>a</sup> <sup>b</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong* <sup>a</sup> <sup>b</sup> | 6 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Chypre | 28 juin | 1977 | 28 juin | 1978 |
-| Corée (Nord) | 21 janvier | 1994 | 21 janvier | 1995 |
+| Corée (Sud) | 21 janvier | 1994 | 21 janvier | 1995 |
 | Cuba | 5 janvier | 1978 | 5 janvier | 1979 |
 | Danemark | 5 juin | 1981 | 5 juin | 1982 |
 | Égypte | 25 mars | 1982 | 25 mars | 1983 |
 | El Salvador | 15 juin | 1995 | 15 juin | 1996 |
 | Équateur | 26 octobre | 1977 | 26 octobre | 1978 |
 | Espagne | 16 mai | 1977 | 16 mai | 1978 |
+| Fidji | 21 janvier | 2013 | 21 janvier | 2014 |
 | Finlande | 14 septembre | 1977 | 14 septembre | 1978 |
 | France* | 10 septembre | 1984 | 10 septembre | 1985 |
-| [tab]Guadeloupe | 9 mai | 1986 | 9 mai | 1986 |
-| [tab]Guyana (française) | 9 mai | 1986 | 9 mai | 1986 |
-| [tab]Martinique | 9 mai | 1986 | 9 mai | 1986 |
-| [tab]Nouvelle-Calédonie | 9 mai | 1986 | 9 mai | 1986 |
-| [tab]Polynésie française | 9 mai | 1986 | 9 mai | 1986 |
-| [tab]Réunion | 9 mai | 1986 | 9 mai | 1986 |
-| [tab]Saint-Pierre-et-Miquelon | 9 mai | 1986 | 9 mai | 1986 |
+| Guadeloupe | 9 mai | 1986 | 9 mai | 1986 |
+| Guyana (française) | 9 mai | 1986 | 9 mai | 1986 |
+| Martinique | 9 mai | 1986 | 9 mai | 1986 |
+| Nouvelle-Calédonie | 9 mai | 1986 | 9 mai | 1986 |
+| Polynésie française | 9 mai | 1986 | 9 mai | 1986 |
+| Réunion | 9 mai | 1986 | 9 mai | 1986 |
+| Saint-Pierre-et-Miquelon | 9 mai | 1986 | 9 mai | 1986 |
 | Géorgie | 22 juin | 1993 S | 22 juin | 1993 |
 | Grèce | 17 octobre | 1989 | 17 octobre | 1990 |
 | Guinée | 5 juin | 1978 | 5 juin | 1979 |
@@ -171,7 +172,7 @@ Champ d’application le 26 août 2010
 | Liban | 23 février | 2000 | 23 février | 2001 |
 | Lituanie | 26 septembre | 1994 | 26 septembre | 1995 |
 | Luxembourg | 21 mars | 2001 | 21 mars | 2002 |
-| Macédoine | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macédoine du Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Mexique | 28 juin | 1978 | 28 juin | 1979 |
 | Moldova | 19 décembre | 2001 | 19 décembre | 2002 |
 | Monténégro | 3 juin | 2006 S | 3 juin | 2006 |
@@ -179,14 +180,14 @@ Champ d’application le 26 août 2010
 | Niger | 28 janvier | 1993 | 28 janvier | 1994 |
 | Norvège | 24 novembre | 1976 | 24 novembre | 1977 |
 | Pays-Bas* | 19 juin | 1979 | 19 juin | 1980 |
-| [tab]Aruba | 6 août | 1986 | 6 août | 1986 |
+| Aruba | 6 août | 1986 | 6 août | 1986 |
 | Pologne | 10 octobre | 1979 | 10 octobre | 1980 |
 | Portugal | 9 janvier | 1981 | 9 janvier | 1982 |
 | République centrafricaine | 5 juin | 2006 | 5 juin | 2007 |
 | République tchèque | 1<sup>er</sup> janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Royaume-Uni | 15 février | 1977 | 15 février | 1978 |
-| [tab]Gibraltar* <sup>a</sup> | 5 décembre | 1977 | 15 février | 1978 |
-| [tab]Guernesey<sup>c</sup> | 20 février | 1979 | 20 février | 1979 |
+| Gibraltar* <sup>a</sup> | 5 décembre | 1977 | 15 février | 1978 |
+| Guernesey <sup>c</sup> | 20 février | 1979 | 20 février | 1979 |
 | Russie | 3 mai | 1979 | 3 mai | 1980 |
 | Saint-Marin | 23 mai | 1985 | 23 mai | 1986 |
 | Serbie<sup>d</sup> | 24 novembre | 2000 S | 6 décembre | 1984 |
