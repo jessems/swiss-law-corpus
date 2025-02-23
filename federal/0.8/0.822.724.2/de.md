@@ -4,8 +4,8 @@ sr: "0.822.724.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/561_561_561"
 title: "Übereinkommen Nr. 142 vom 23. Juni 1975 über die Berufsberatung und die Berufsbildung im Rahmen der Erschliessung des Arbeitskräftepotentials"
 lang: "de"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/561_561_561/20100826/de/xml/fedlex-data-admin-ch-eli-cc-1978-561_561_561-20100826-de-xml-5.xml"
+version: "2025-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/561_561_561/20250224/de/xml/fedlex-data-admin-ch-eli-cc-1978-561_561_561-20250224-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ format: "akn"
 
 Abgeschlossen in Genf am 23. Juni 1975 <br>Von der Bundesversammlung genehmigt am 14. März 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1977 <br>In Kraft getreten für die Schweiz am 23. Mai 1978
 
-(Stand am 26. August 2010)
+(Stand am 24. Februar 2025)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -116,7 +116,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 26. August 2010
+Geltungsbereich am 24. Februar 2025
 
 | Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -127,26 +127,27 @@ Geltungsbereich am 26. August 2010
 | Argentinien | 15. Juni | 1978 | 15. Juni | 1979 |
 | Aserbaidschan | 19. Mai | 1992 N | 19. Mai | 1992 |
 | Australien | 10. September | 1985 | 10. September | 1986 |
-| [tab]Norfolk-Insel<sup>a</sup> | 21. August | 1992 | 21. August | 1992 |
+| Norfolk-Insel <sup>a</sup> | 21. August | 1992 | 21. August | 1992 |
 | Belarus | 3. Mai | 1979 | 3. Mai | 1980 |
 | Bosnien und Herzegowina | 2. Juni | 1993 N | 2. Juni | 1993 |
 | Brasilien | 24. November | 1981 | 24. November | 1982 |
 | Burkina Faso | 28. Oktober | 2009 | 28. Oktober | 2010 |
 | China |  |  |  |  |
-| [tab]Hongkong* <sup>a</sup> <sup>b</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong* <sup>a</sup> <sup>b</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 5. Juni | 1981 | 5. Juni | 1982 |
 | Deutschland | 29. Dezember | 1980 | 29. Dezember | 1981 |
 | Ecuador | 26. Oktober | 1977 | 26. Oktober | 1978 |
 | El Salvador | 15. Juni | 1995 | 15. Juni | 1996 |
+| Fidschi | 21. Januar | 2013 | 21. Januar | 2014 |
 | Finnland | 14. September | 1977 | 14. September | 1978 |
 | Frankreich* | 10. September | 1984 | 10. September | 1985 |
-| [tab]Französisch-Guyana | 9. Mai | 1986 | 9. Mai | 1986 |
-| [tab]Französisch-Polynesien | 9. Mai | 1986 | 9. Mai | 1986 |
-| [tab]Guadeloupe | 9. Mai | 1986 | 9. Mai | 1986 |
-| [tab]Martinique | 9. Mai | 1986 | 9. Mai | 1986 |
-| [tab]Neukaledonien | 9. Mai | 1986 | 9. Mai | 1986 |
-| [tab]Réunion | 9. Mai | 1986 | 9. Mai | 1986 |
-| [tab]St Pierre und Miquelon | 9. Mai | 1986 | 9. Mai | 1986 |
+| Französisch-Guyana | 9. Mai | 1986 | 9. Mai | 1986 |
+| Französisch-Polynesien | 9. Mai | 1986 | 9. Mai | 1986 |
+| Guadeloupe | 9. Mai | 1986 | 9. Mai | 1986 |
+| Martinique | 9. Mai | 1986 | 9. Mai | 1986 |
+| Neukaledonien | 9. Mai | 1986 | 9. Mai | 1986 |
+| Réunion | 9. Mai | 1986 | 9. Mai | 1986 |
+| St Pierre und Miquelon | 9. Mai | 1986 | 9. Mai | 1986 |
 | Georgien | 22. Juni | 1993 N | 22. Juni | 1993 |
 | Griechenland | 17. Oktober | 1989 | 17. Oktober | 1990 |
 | Guinea | 5. Juni | 1978 | 5. Juni | 1979 |
@@ -161,20 +162,20 @@ Geltungsbereich am 26. August 2010
 | Jordanien | 23. Juli | 1979 | 23. Juli | 1980 |
 | Kenia | 9. April | 1979 | 9. April | 1980 |
 | Kirgisistan | 31. März | 1992 N | 31. März | 1992 |
-| Korea (Nord-) | 21. Januar | 1994 | 21. Januar | 1995 |
+| Korea (Süd-) | 21. Januar | 1994 | 21. Januar | 1995 |
 | Kuba | 5. Januar | 1978 | 5. Januar | 1979 |
 | Lettland | 8. März | 1993 | 8. März | 1994 |
 | Libanon | 23. Februar | 2000 | 23. Februar | 2001 |
 | Litauen | 26. September | 1994 | 26. September | 1995 |
 | Luxemburg | 21. März | 2001 | 21. März | 2002 |
-| Mazedonien | 17. November | 1991 N | 17. November | 1991 |
 | Mexiko | 28. Juni | 1978 | 28. Juni | 1979 |
 | Moldau | 19. Dezember | 2001 | 19. Dezember | 2002 |
 | Montenegro | 3. Juni | 2006 N | 3. Juni | 2006 |
 | Nicaragua | 4. November | 1977 | 4. November | 1978 |
 | Niederlande* | 19. Juni | 1979 | 19. Juni | 1980 |
-| [tab]Aruba | 6. August | 1986 | 6. August | 1986 |
+| Aruba | 6. August | 1986 | 6. August | 1986 |
 | Niger | 28. Januar | 1993 | 28. Januar | 1994 |
+| Nordmazedonien | 17. November | 1991 N | 17. November | 1991 |
 | Norwegen | 24. November | 1976 | 24. November | 1977 |
 | Österreich | 2. März | 1979 | 2. März | 1980 |
 | Polen | 10. Oktober | 1979 | 10. Oktober | 1980 |
@@ -196,8 +197,8 @@ Geltungsbereich am 26. August 2010
 | Ungarn | 17. Juni | 1976 | 19. Juli | 1977 |
 | Venezuela | 8. Oktober | 1984 | 8. Oktober | 1985 |
 | Vereinigtes Königreich | 15. Februar | 1977 | 15. Februar | 1978 |
-| [tab]Gibraltar* <sup>a</sup> | 5. Dezember | 1977 | 15. Februar | 1978 |
-| [tab]Guernsey<sup>d</sup> | 20. Februar | 1979 | 20. Februar | 1979 |
+| Gibraltar* <sup>a</sup> | 5. Dezember | 1977 | 15. Februar | 1978 |
+| Guernsey <sup>d</sup> | 20. Februar | 1979 | 20. Februar | 1979 |
 | Zentralafrikanische Republik | 5. Juni | 2006 | 5. Juni | 2007 |
 | Zypern | 28. Juni | 1977 | 28. Juni | 1978 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes > Consulter les normes internationales du travail > NORMLEX eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Mit Änderungen anwendbar.<sup>b</sup> Vom 5. März 1979 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>c</sup> Am 24. Nov. 2000, infolge der Aufnahme der Bundesrepublik Jugoslawien in die <br>Internationale Arbeitsorganisation, erklärt die Regierung Jugoslawiens, dass sie durch die Verpflichtungen des Übereink. gebunden bleibt, dessen Bestimmungen bisher auf ihrem Hoheitsgebiet anwendbar waren. Am 4. Febr. 2003 wird die Bundesrepublik Jugoslawien zu Serbien und Montenegro.<sup>d</sup> Ohne Änderungen anwendbar. |  |  |  |  |
