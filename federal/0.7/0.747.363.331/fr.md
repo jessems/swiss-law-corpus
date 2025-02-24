@@ -4,12 +4,14 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20210907/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20210907-fr-xml-4.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20250225/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20250225-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.747.363.331
+
+<sup></sup>RO **1982** 1321
 
 Texte original
 
@@ -17,11 +19,11 @@ Protocole de 1978<br>relatif à la Convention internationale de 1974<br>pour la 
 
 Conclu à Londres le 17 février 1978<br>Instrument d’adhésion déposé par la Suisse le 1<sup>er</sup> avril 1982<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1982
 
-(État le 7 septembre 2021)
+(État le 25 février 2025)
 
 Les Parties au présent Protocole,
 
-étant Parties à la Convention internationale[^1] de 1974 pour la sauvegarde de la vie humaine en mer, faite à Londres le 1<sup>er</sup> novembre 1974,
+étant Parties à la Convention inertnationale[^1] de 1974 pour la sauvegarde de la vie humaine en mer, faite à Londres le 1<sup>er</sup> novembre 1974,
 
 reconnaissant que ladite convention peut contribuer de manière appréciable à l’amélioration de la sécurité des navires et des biens en mer ainsi que de la sauvegarde de la vie humaine à bord des navires,
 
@@ -106,7 +108,7 @@ Fait à Londres ce dix-sept février mil neuf cent soixante-dix-huit.
 
 (Suivent les signatures)
 
-Champ d’application le 7 septembre 2021
+Champ d’application le 25 février 2025
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -145,7 +147,7 @@ Champ d’application le 7 septembre 2021
 | Croatie | 27 juillet | 1992 S | 8 octobre | 1991 |
 | Cuba | 19 juin | 1992 A | 19 septembre | 1992 |
 | Danemark | 27 novembre | 1980 A | 1<sup>er</sup> mai | 1981 |
-| Dominique | 21 juin | 2000 A | 21 juin | 2000 |
+| Dominique | 21 juin | 2000 A | 21 septembre | 2000 |
 | Égypte | 7 août | 1986 A | 7 novembre | 1986 |
 | Émirats arabes unis | 15 décembre | 1983 A | 15 mars | 1984 |
 | Équateur | 21 mai | 2008 A | 21 août | 2008 |
@@ -160,11 +162,13 @@ Champ d’application le 7 septembre 2021
 | Grèce | 17 juillet | 1981 A | 17 octobre | 1981 |
 | Grenade | 28 juin | 2004 A | 28 septembre | 2004 |
 | Guinée | 2 octobre | 2002 A | 2 janvier | 2003 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guinée équatoriale | 24 avril | 1996 A | 24 juillet | 1996 |
 | Guyana | 10 décembre | 1997 A | 10 mars | 1998 |
 | Honduras | 24 septembre | 1985 A | 24 décembre | 1985 |
 | Hongrie | 3 février | 1982 A | 3 mai | 1982 |
 | Îles Marshall | 26 avril | 1988 A | 26 juillet | 1988 |
+| Îles Salomon | 18 octobre | 2023 A | 18 janvier | 2024 |
 | Inde | 3 avril | 1986 A | 3 juillet | 1986 |
 | Indonésie | 23 août | 1988 A | 23 novembre | 1988 |
 | Iran | 31 août | 2000 A | 30 novembre | 2000 |
@@ -172,7 +176,7 @@ Champ d’application le 7 septembre 2021
 | Islande | 6 juillet | 1983 A | 6 octobre | 1983 |
 | Israël | 21 août | 1981 A | 21 novembre | 1981 |
 | Italie | 1<sup>er</sup> octobre | 1982 A | 1<sup>er</sup> janvier | 1983 |
-| Jamaïque | 17 août | 2005 A | 17 août | 2005 |
+| Jamaïque | 17 août | 2005 A | 17 novembre | 2005 |
 | Japon | 15 mai | 1980 A | 1<sup>er</sup> mai | 1981 |
 | Kazakhstan | 7 mars | 1994 A | 7 juin | 1994 |
 | Kenya | 7 juillet | 2015 A | 7 octobre | 2015 |
@@ -244,6 +248,6 @@ Champ d’application le 7 septembre 2021
 | Vietnam | 12 octobre | 1992 A | 12 janvier | 1993 |
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de code, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 25 nov. 1981 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 24 août 1999 au 19 déc. 1999, le protocole était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, le protocole est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
-[^1]: RO 1982 1321 RS 0.747.363.33
+[^1]: RS 0.747.363.33
 [^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1987 930; 1993 2514; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
 [^3]: RS 0.120
