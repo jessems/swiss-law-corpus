@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang)"
 lang: "de"
-version: "2022-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20221026/de/xml/fedlex-data-admin-ch-eli-cc-2016-454-20221026-de-xml-6.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20250225/de/xml/fedlex-data-admin-ch-eli-cc-2016-454-20250225-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 16. Mai 2016
 
 In Kraft getreten für die Schweiz am 16. August 2016
 
-(Stand am 26. Oktober 2022)
+(Stand am 25. Februar 2025)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -58,7 +58,9 @@ Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende Bede
 - c) alle Gegenstände, die ein Schiff auf See verloren hat und die gestrandet oder gesunken sind oder auf dem Meer treiben; oder
 - d) ein sinkendes oder strandendes Schiff oder ein Schiff, das aller Voraussicht nach sinken oder stranden wird, wenn keine wirksamen Hilfsmassnahmen für das Schiff oder den Gegenstand in Gefahr ergriffen werden.
 
-<sup>5.</sup> «Gefahr» bedeutet jeden Umstand oder jede Bedrohung, der beziehungsweise die
+<sup>5.</sup>
+
+«Gefahr» bedeutet jeden Umstand oder jede Bedrohung, der beziehungsweise die:
 
 - a) eine Gefahr oder ein Hindernis für die Schifffahrt darstellt; oder
 - b) aller Voraussicht nach schädliche Folgen grösseren Umfangs für die Meeresumwelt haben wird oder Schäden für die Küste oder für damit zusammenhängende Interessen eines oder mehrerer Staaten nach sich ziehen kann.
@@ -424,19 +426,21 @@ Ausgestellt von:
 
 5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) zu enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung oder sonstige Sicherheit abgeschlossen wurde.
 
-Geltungsbereich am 26. Oktober 2022
+Geltungsbereich am 25. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* | 27. April | 2015 B | 27. Juli | 2015 |
 | Antigua und Barbuda* | 9. Januar | 2015 B | 14. April | 2015 |
 | Bahamas* | 5. Juni | 2015 B | 5. September | 2015 |
+| Barbados* | 23. Juli | 2024 B | 23. Oktober | 2024 |
 | Belarus | 5. September | 2019 B | 5. Dezember | 2019 |
 | Belgien | 17. Januar | 2017 B | 17. April | 2017 |
 | Belize* | 17. Januar | 2018 B | 17. April | 2018 |
 | Bulgarien* | 8. Februar | 2012 B | 14. April | 2015 |
 | China* <sup>a</sup> | 11. November | 2016 B | 11. Februar | 2017 |
 | Cook-Inseln | 22. Dezember | 2014 B | 14. April | 2015 |
+| Côte d’Ivoire | 17. März | 2023 B | 17. Juni | 2023 |
 | Deutschland | 20. Juni | 2013 | 14. April | 2015 |
 | Dänemark* <sup>b</sup> | 14. April | 2014 | 14. April | 2015 |
 | Estland | 29. Juni | 2020 | 29. September | 2020 |
@@ -448,6 +452,7 @@ Geltungsbereich am 26. Oktober 2022
 | Honduras | 15. Februar | 2022 B | 15. Mai | 2022 |
 | Indien | 23. März | 2011 B | 14. April | 2015 |
 | Indonesien | 14. Dezember | 2020 B | 14. März | 2021 |
+| Irak | 8. August | 2023 B | 8. November | 2023 |
 | Iran | 19. April | 2011 B | 14. April | 2015 |
 | Japan | 1. Juli | 2020 B | 1. Oktober | 2020 |
 | Jordanien | 16. September | 2016 B | 16. Dezember | 2016 |
@@ -459,17 +464,20 @@ Geltungsbereich am 26. Oktober 2022
 | Korea (Nord-) | 8. Mai | 2017 B | 8. August | 2017 |
 | Kroatien* | 11. Juli | 2017 B | 11. Oktober | 2017 |
 | Liberia* | 8. Januar | 2015 B | 14. April | 2015 |
+| Litauen* | 5. November | 2024 B | 5. Februar | 2025 |
 | Luxemburg | 29. Juli | 2022 B | 29. Oktober | 2022 |
 | Madagaskar | 26. Juli | 2019 B | 26. Oktober | 2019 |
 | Malaysia | 28. November | 2013 B | 14. April | 2015 |
 | Malta* | 18. Januar | 2015 B | 18. April | 2015 |
 | Marokko | 13. Juni | 2013 B | 14. April | 2015 |
 | Marshallinseln* | 27. Oktober | 2014 B | 14. April | 2015 |
+| Montenegro* | 17. Februar | 2025 B | 17. Mai | 2025 |
 | Nauru | 23. März | 2020 B | 23. Juni | 2020 |
 | Niederlande* <sup>c</sup> | 19. Januar | 2016 | 19. April | 2016 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 20. Dezember | 2017 | 20. Dezember | 2017 |
 | Nigeria | 23. Juli | 2009 B | 14. April | 2015 |
 | Niue* | 27. April | 2015 B | 27. Juli | 2015 |
+| Norwegen | 11. November | 2024 B | 11. Februar | 2025 |
 | Oman | 30. April | 2020 B | 30. Juli | 2020 |
 | Pakistan | 17. Juni | 2022 B | 17. September | 2022 |
 | Palau | 29. September | 2011 B | 14. April | 2015 |
@@ -482,6 +490,7 @@ Geltungsbereich am 26. Oktober 2022
 | Saudi-Arabien | 18. Juli | 2019 B | 18. Oktober | 2019 |
 | Schweden* | 3. November | 2017 B | 3. Februar | 2018 |
 | Schweiz | 16. Mai | 2016 B | 16. August | 2016 |
+| Seychellen | 28. November | 2023 B | 28. Februar | 2024 |
 | Sierra Leone | 22. November | 2019 B | 22. Februar | 2020 |
 | Singapur | 8. Juni | 2017 B | 8. September | 2017 |
 | St. Kitts und Nevis | 31. März | 2016 B | 30. Juni | 2016 |
@@ -493,11 +502,12 @@ Geltungsbereich am 26. Oktober 2022
 | Tuvalu | 17. Februar | 2015 B | 17. Mai | 2015 |
 | Vereinigtes Königreich* | 30. November | 2012 B | 14. April | 2015 |
 | Bermudas | 31. März | 2021 | 31. März | 2021 |
+| Falklandinseln | 19. Dezember | 2024 | 19. Dezember | 2024 |
 | Gibraltar | 16. April | 2015 | 16. April | 2015 |
 | Insel Man | 14. April | 2015 | 14. April | 2015 |
-| Kaimaninseln | 7. Februar | 2017 | 7. Juli | 2017 |
+| Kaimaninseln | 7. Februar | 2017 | 7. Februar | 2017 |
 | Zypern* | 22. Juli | 2015 B | 22. Oktober | 2015 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und Macao.<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereink. gilt nur für den europäischen Teil der Niederlande. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und Macao.<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereink. gilt nur für den europäischen Teil der Niederlande. |  |  |  |  |
 
 [^1]: SR 0.747.305.15
 [^2]: SR 0.814.289
