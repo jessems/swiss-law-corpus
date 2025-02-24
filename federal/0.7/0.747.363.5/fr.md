@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2022-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20221026/fr/xml/fedlex-data-admin-ch-eli-cc-2016-454-20221026-fr-xml-6.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20250225/fr/xml/fedlex-data-admin-ch-eli-cc-2016-454-20250225-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(État le 26 octobre 2022)
+(État le 25 février 2025)
 
 Les États parties à la présente Convention,
 
@@ -410,7 +410,7 @@ Par
 |---|---|---|
 | (lieu) |  | (date) |
 
-*(signature et titre du fonctionnaire qui délivré ou vise le certificat)*
+*(signature et titre du fonctionnaire qui délivré ou vise le**certificat)*
 
 ## Notes explicatives:
 
@@ -424,9 +424,9 @@ Par
 
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)», il convient d’indiquer l’adresse de l’établissement principal de l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
 
-Champ d’application le 26 octobre 2022
+Champ d’application le 25 février 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 4 septembre | 2015 A | 4 décembre | 2015 |
 | Albanie* | 27 avril | 2015 A | 27 juillet | 2015 |
@@ -434,6 +434,7 @@ Champ d’application le 26 octobre 2022
 | Antigua-et-Barbuda* | 9 janvier | 2015 A | 14 avril | 2015 |
 | Arabie Saoudite | 18 juillet | 2019 A | 18 octobre | 2019 |
 | Bahamas* | 5 juin | 2015 A | 5 septembre | 2015 |
+| Barbade* | 23 juillet | 2024 A | 23 octobre | 2024 |
 | Bélarus | 5 septembre | 2019 A | 5 décembre | 2019 |
 | Belgique | 17 janvier | 2017 A | 17 avril | 2017 |
 | Belize* | 17 janvier | 2018 A | 17 avril | 2018 |
@@ -444,6 +445,7 @@ Champ d’application le 26 octobre 2022
 | Comores | 1<sup>er</sup> février | 2018 A | 1<sup>er</sup> mai | 2018 |
 | Congo (Kinshasa) | 19 mai | 2014 A | 14 avril | 2015 |
 | Corée (Nord) | 8 mai | 2017 A | 8 août | 2017 |
+| Côte d’Ivoire | 17 mars | 2023 A | 17 juin | 2023 |
 | Croatie* | 11 juillet | 2017 A | 11 octobre | 2017 |
 | Danemark* <sup>b</sup> | 14 avril | 2014 | 14 avril | 2015 |
 | Estonie | 29 juin | 2020 | 29 septembre | 2020 |
@@ -458,19 +460,23 @@ Champ d’application le 26 octobre 2022
 | Inde | 23 mars | 2011 A | 14 avril | 2015 |
 | Indonésie | 14 décembre | 2020 A | 14 mars | 2021 |
 | Iran | 19 avril | 2011 A | 14 avril | 2015 |
+| Iraq | 8 août | 2023 A | 8 novembre | 2023 |
 | Japon | 1<sup>er</sup> juillet | 2020 A | 1<sup>er</sup> octobre | 2020 |
 | Jordanie | 16 septembre | 2016 A | 16 décembre | 2016 |
 | Kazakhstan* | 28 avril | 2021 A | 28 juillet | 2021 |
 | Kenya* | 14 avril | 2015 A | 14 juillet | 2015 |
 | Libéria* | 8 janvier | 2015 A | 14 avril | 2015 |
+| Lituanie* | 5 novembre | 2024 A | 5 février | 2025 |
 | Luxembourg | 29 juillet | 2022 A | 29 octobre | 2022 |
 | Madagascar | 26 juillet | 2019 A | 26 octobre | 2019 |
 | Malaisie | 28 novembre | 2013 A | 14 avril | 2015 |
 | Malte* | 18 janvier | 2015 A | 18 avril | 2015 |
 | Maroc | 13 juin | 2013 A | 14 avril | 2015 |
+| Monténégro* | 17 février | 2025 A | 17 mai | 2025 |
 | Nauru | 23 mars | 2020 A | 23 juin | 2020 |
 | Nigéria | 23 juillet | 2009 A | 14 avril | 2015 |
 | Nioué* | 27 avril | 2015 A | 27 juillet | 2015 |
+| Norvège | 11 novembre | 2024 A | 11 février | 2025 |
 | Oman | 30 avril | 2020 A | 30 juillet | 2020 |
 | Pakistan | 17 juin | 2022 A | 17 septembre | 2022 |
 | Palaos | 29 septembre | 2011 A | 14 avril | 2015 |
@@ -483,13 +489,15 @@ Champ d’application le 26 octobre 2022
 | Bermudes | 31 mars | 2021 | 31 mars | 2021 |
 | Gibraltar | 16 avril | 2015 | 16 avril | 2015 |
 | Île de Man | 14 avril | 2015 | 14 avril | 2015 |
-| Îles Cayman | 7 février | 2017 | 7 juillet | 2017 |
+| Îles Cayman | 7 février | 2017 | 7 février | 2017 |
+| Îles Falkland | 19 décembre | 2024 | 19 décembre | 2024 |
 | Russie | 3 février | 2022 A | 3 mai | 2022 |
 | Saint-Kitts-et-Nevis | 31 mars | 2016 A | 30 juin | 2016 |
 | Saint-Marin | 11 avril | 2022 A | 11 juillet | 2022 |
 | Saint-Vincent-et-les Grenadines | 2 juillet | 2020 A | 2 octobre | 2020 |
 | Sainte-Lucie | 2 décembre | 2020 A | 2 mars | 2021 |
 | Sao Tomé-et-Principe | 15 août | 2022 A | 15 novembre | 2022 |
+| Seychelles | 28 novembre | 2023 A | 28 février | 2024 |
 | Sierra Leone | 22 novembre | 2019 A | 22 février | 2020 |
 | Singapour | 8 juin | 2017 A | 8 septembre | 2017 |
 | Suisse | 16 mai | 2016 A | 16 août | 2016 |
@@ -497,7 +505,7 @@ Champ d’application le 26 octobre 2022
 | Togo | 20 mars | 2015 A | 20 juin | 2015 |
 | Tonga | 17 mai | 2022 A | 17 août | 2022 |
 | Tuvalu | 17 février | 2015 A | 17 mai | 2015 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et Macao.<sup>b</sup> La Conv. ne s’applique pas au Îles Féroé et au Groenland.<sup>c</sup> La Conv. ne s’applique qu’à la partie européenne des Pays-Bas. |  |  |  |  |
+| * Réserves et déclarations. <br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et Macao.<sup>b</sup> La Conv. ne s’applique pas aux Îles Féroé et au Groenland.<sup>c</sup> La Conv. ne s’applique qu’à la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: RS 0.747.305.15
 [^2]: RS 0.814.289
