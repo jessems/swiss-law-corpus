@@ -4,24 +4,22 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20210907/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20210907-it-xml-4.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20250225/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20250225-it-xml-2.xml"
 format: "akn"
 ---
 
 0.747.363.331
 
+RU **1982** 1321
+
 Traduzione
 
 Protocollo del 1978<br>relativo alla Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in mare
 
-Conchiuso a Londra il 17 febbraio 1978
+Conchiuso a Londra il 17 febbraio 1978<br>Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982<br>Entrato in vigore per la Svizzera il 1° luglio 1982
 
-Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982
-
-Entrato in vigore per la Svizzera il 1° luglio 1982
-
-(Stato 7 settembre 2021)
+(Stato 25 febbraio 2025)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -110,9 +108,9 @@ Fatto a Londra il diciassette febbraio millenovecentosettantotto.
 
 (Si omettono le firme)
 
-Campo d’applicazione il 7 settembre 2021
+Campo d’applicazione il 25 febbraio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br> Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 7 giugno | 2004 A | 7 settembre | 2004 |
 | Algeria | 3 novembre | 1983 A | 3 febbraio | 1984 |
@@ -148,7 +146,7 @@ Campo d’applicazione il 7 settembre 2021
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba | 19 giugno | 1992 A | 19 settembre | 1992 |
 | Danimarca | 27 novembre | 1980 A | 1° maggio | 1981 |
-| Dominica | 21 giugno | 2000 A | 21 giugno | 2000 |
+| Dominica | 21 giugno | 2000 A | 21 settembre | 2000 |
 | Ecuador | 21 maggio | 2008 A | 21 agosto | 2008 |
 | Egitto | 7 agosto | 1986 A | 7 novembre | 1986 |
 | Emirati Arabi Uniti | 15 dicembre | 1983 A | 15 marzo | 1984 |
@@ -160,12 +158,13 @@ Campo d’applicazione il 7 settembre 2021
 | Francia | 21 dicembre | 1979 | 1° maggio | 1981 |
 | Germania<sup>*</sup> | 6 giugno | 1980 | 1° maggio | 1981 |
 | Ghana | 19 maggio | 1983 A | 19 agosto | 1983 |
-| Giamaica | 17 agosto | 2005 A | 17 agosto | 2005 |
+| Giamaica | 17 agosto | 2005 A | 17 novembre | 2005 |
 | Giappone | 15 maggio | 1980 A | 1° maggio | 1981 |
 | Grecia | 17 luglio | 1981 A | 17 ottobre | 1981 |
 | Grenada | 28 giugno | 2004 A | 28 settembre | 2004 |
 | Guinea | 2 ottobre | 2002 A | 2 gennaio | 2003 |
 | Guinea equatoriale | 24 aprile | 1996 A | 24 luglio | 1996 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guyana | 10 dicembre | 1997 A | 10 marzo | 1998 |
 | Honduras | 24 settembre | 1985 A | 24 dicembre | 1985 |
 | India | 3 aprile | 1986 A | 3 luglio | 1986 |
@@ -174,6 +173,7 @@ Campo d’applicazione il 7 settembre 2021
 | Irlanda | 29 novembre | 1983 A | 29 febbraio | 1984 |
 | Islanda | 6 luglio | 1983 A | 6 ottobre | 1983 |
 | Isole Marshall | 26 aprile | 1988 A | 26 luglio | 1988 |
+| Isole Salomone | 18 ottobre | 2023 A | 18 gennaio | 2024 |
 | Israele | 21 agosto | 1981 A | 21 novembre | 1981 |
 | Italia | 1° ottobre | 1982 A | 1° gennaio | 1983 |
 | Kazakstan | 7 marzo | 1994 A | 7 giugno | 1994 |
@@ -252,6 +252,6 @@ Campo d’applicazione il 7 settembre 2021
 
 - [tab]
 
-[^1]: RU 1982 1321 RS 0.747.363.33
+[^1]: RS 0.747.363.33
 [^2]: Questo allegato e i suoi emendamenti non sono pubblicati nella RU (RU 1987 930; 1993 2514; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
 [^3]: RS 0.120

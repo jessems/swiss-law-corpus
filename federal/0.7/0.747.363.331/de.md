@@ -4,12 +4,14 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protokoll von 1978 vom 17. Februar 1978 zu dem Internationalen Übereinkommen vom 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20210907/de/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20210907-de-xml-4.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20250225/de/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20250225-de-xml-2.xml"
 format: "akn"
 ---
 
 0.747.363.331
+
+AS **1982**1321
 
 Übersetzung
 
@@ -17,7 +19,7 @@ Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1974 <br>zum Sc
 
 Abgeschlossen in London am 17. Februar 1978 <br>Schweizerische Beitrittsurkunde hinterlegt am 1. April 1982 <br>In Kraft getreten für die Schweiz am 1. Juli 1982
 
-(Stand am 7. September 2021)
+(Stand am 25. Februar 2025)
 
 Die Vertragsparteien dieses Protokolls
 
@@ -49,7 +51,9 @@ Die Vertragsparteien dieses Protokolls verpflichten sich, dem Generalsekretär d
 
 ###### Art. IV Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
-<sup>(1)</sup> Dieses Protokoll liegt vom 1. Juni 1978 bis zum 1. März 1979 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Vorbehältlich des Absatzes 3 können Staaten Vertragsparteien des Protokolls werden,
+<sup>(1)</sup>
+
+Dieses Protokoll liegt vom 1. Juni 1978 bis zum 1. März 1979 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Vorbehältlich des Absatzes 3 können Staaten Vertragsparteien des Protokolls werden:
 
 - a) in dem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen,
 - b) in dem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
@@ -81,7 +85,9 @@ Die Vertragsparteien dieses Protokolls verpflichten sich, dem Generalsekretär d
 
 <sup>(1)</sup> Diese Protokoll wird beim Generalsekretär der Organisation (im folgenden als «Depositar» bezeichnet) hinterlegt.
 
-<sup>(2)</sup> Der Depositar
+<sup>(2)</sup>
+
+Der Depositar:
 
 - a) unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder ihm beigetreten sind,
   - i) von jeder neuen Unterzeichnung oder Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs- oder Beitrittsurkunde unter Angabe des Zeitpunkts;
@@ -101,7 +107,7 @@ Geschehen zu London am 17. Februar 1978.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. September 2021
+Geltungsbereich am 25. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -131,7 +137,7 @@ Geltungsbereich am 7. September 2021
 | Côte d’Ivoire | 5. Oktober | 1987 B | 5. Januar | 1988 |
 | Dänemark | 27. November | 1980 B | 1. Mai | 1981 |
 | Deutschland* | 6. Juni | 1980 | 1. Mai | 1981 |
-| Dominica | 21. Juni | 2000 B | 21. Juni | 2000 |
+| Dominica | 21. Juni | 2000 B | 21. September | 2000 |
 | Ecuador | 21. Mai | 2008 B | 21. August | 2008 |
 | Estland | 16. Dezember | 1991 B | 16. März | 1992 |
 | Fidschi | 28. Juli | 2004 B | 28. Oktober | 2004 |
@@ -141,6 +147,7 @@ Geltungsbereich am 7. September 2021
 | Grenada | 28. Juni | 2004 B | 28. September | 2004 |
 | Griechenland | 17. Juli | 1981 B | 17. Oktober | 1981 |
 | Guinea | 2. Oktober | 2002 B | 2. Januar | 2003 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. August | 2022 |
 | Guyana | 10. Dezember | 1997 B | 10. März | 1998 |
 | Honduras | 24. September | 1985 B | 24. Dezember | 1985 |
 | Indien | 3. April | 1986 B | 3. Juli | 1986 |
@@ -150,7 +157,7 @@ Geltungsbereich am 7. September 2021
 | Island | 6. Juli | 1983 B | 6. Oktober | 1983 |
 | Israel | 21. August | 1981 B | 21. November | 1981 |
 | Italien | 1. Oktober | 1982 B | 1. Januar | 1983 |
-| Jamaika | 17. August | 2005 B | 17. August | 2005 |
+| Jamaika | 17. August | 2005 B | 17. November | 2005 |
 | Japan | 15. Mai | 1980 B | 1. Mai | 1981 |
 | Kambodscha | 28. November | 1994 B | 28. Februar | 1995 |
 | Kasachstan | 7. März | 1994 B | 7. Juni | 1994 |
@@ -198,6 +205,7 @@ Geltungsbereich am 7. September 2021
 | Portugal* | 7. November | 1983 B | 7. Februar | 1984 |
 | Rumänien | 14. Januar | 2008 B | 14. April | 2008 |
 | Russland | 12. Mai | 1981 B | 12. August | 1981 |
+| Salomoninseln | 18. Oktober | 2023 B | 18. Januar | 2024 |
 | Samoa | 14. März | 1997 B | 14. Juni | 1997 |
 | San Marino | 21. April | 2021 B | 21. Juli | 2021 |
 | São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Januar | 1999 |
