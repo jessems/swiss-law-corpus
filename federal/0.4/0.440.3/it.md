@@ -4,28 +4,22 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuti del Centro internazionale di studi per la conservazione e il restauro di beni culturali del dicembre 1956"
 lang: "it"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20200409/it/xml/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20200409-it-xml-2.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20250225/it/xml/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20250225-it-xml.xml"
 format: "akn"
 ---
 
 0.440.3
 
-RU **1976** 2153, **2004**4987
+<sup></sup>RU **1976** 2153, **2004** 4987
 
 Traduzione
 
 Statuti<br>del Centro internazionale di studi per la conservazione e<br>il restauro dei beni culturali
 
-Adottati a Nuova Delhi nel dicembre 1956
+Adottati a Nuova Delhi nel dicembre 1956<br>Istrumento d’adesione depositato dalla Svizzera il 27 marzo 1959<br>Entrati in vigore per la Svizzera il 27 marzo 1959<br>Emendati con decisione dell’Assemblea generale il 21 novembre 2003
 
-Istrumento d’adesione depositato dalla Svizzera il 27 marzo 1959
-
-Entrati in vigore per la Svizzera il 27 marzo 1959
-
-Emendati con decisione dell’Assemblea generale il 21 novembre 2003
-
-(Stato 9 aprile 2020)
+(Stato 25 febbraio 2025)
 
 ###### Art. 1 Scopo e funzioni
 
@@ -200,9 +194,9 @@ L’ICCROM può essere sciolto da una decisione dell’Assemblea generale. L’A
 
 Il testo francese e il testo inglese del presente statuto fanno parimenti fede.
 
-Campo d’applicazione il 9 aprile 2020
+Campo d’applicazione il 25 febbraio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 8 gennaio | 2010 A | 7 febbraio | 2010 |
 | Albania | 11 aprile | 1962 | 11 aprile | 1962 |
@@ -329,6 +323,7 @@ Campo d’applicazione il 9 aprile 2020
 | Sudan | 10 novembre | 1960 | 10 novembre | 1960 |
 | Svezia | 1° settembre | 1969 | 1° settembre | 1969 |
 | Svizzera | 27 marzo | 1959 | 27 marzo | 1959 |
+| Tagikistan | 18 marzo | 2022 A | 17 aprile | 2022 |
 | Tanzania | 22 marzo | 2004 | 21 aprile | 2004 |
 | Thailandia | 8 febbraio | 1967 | 8 febbraio | 1967 |
 | Togo | 12 agosto | 2005 A | 11 settembre | 2005 |
@@ -338,9 +333,10 @@ Campo d’applicazione il 9 aprile 2020
 | Ucraina | 16 dicembre | 2015 A | 15 gennaio | 2016 |
 | Ungheria | 29 novembre | 2017 | 29 novembre | 2017 |
 | Uruguay | 7 febbraio | 2002 A | 9 marzo | 2002 |
+| Uzbekistan | 31 luglio | 2024 A | 30 agosto | 2024 |
 | Venezuela | 29 novembre | 1989 | 29 novembre | 1989 |
 | Vietnam | 7 agosto | 1972 | 7 agosto | 1972 |
 | Yemen | 19 maggio | 2008 A | 18 giugno | 2008 |
 | Zambia | 13 agosto | 2003 A | 12 settembre | 2003 |
 | Zimbabwe | 19 novembre | 1993 | 19 novembre | 1993 |
-| <sup>a</sup>Adesione conformemente all’art. 2 par. 4 degli Statuti. |  |  |  |  |
+| <sup>a</sup> Adesione conformemente all’art. 2 par. 4 degli Statuti. |  |  |  |  |

@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Satzung der Internationalen Studienzentrale für die Erhaltung und Restaurierung von Kulturgut vom Dezember 1956"
 lang: "de"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20200409/de/xml/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20200409-de-xml-2.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20250225/de/xml/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20250225-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Satzung <br>der Internationalen Studienzentrale für die Erhaltung <br>und Resta
 
 Angenommen in New Delhi im Dezember 1956 <br>Schweizerische Beitrittsurkunde hinterlegt am 27. März 1959 <br>In Kraft getreten für die Schweiz am 27. März 1959 <br>Geändert durch Beschluss der Generalversammlung am 24. April 1963
 
-(Stand am 9. April 2020)
+(Stand am 25. Februar 2025)
 
 ###### Art. 1 Zweck und Aufgaben
 
@@ -194,7 +194,7 @@ Die ICCROM kann durch Beschluss der Generalversammlung aufgelöst werden. Die Ge
 
 Der englische und der französische Wortlaut dieser Satzung sind gleichermassen verbindlich.
 
-Geltungsbereich am 9. April 2020
+Geltungsbereich am 25. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -320,6 +320,7 @@ Geltungsbereich am 9. April 2020
 | Südafrika | 18. Dezember | 2003 B | 17. Januar | 2004 |
 | Sudan | 10. November | 1960 | 10. November | 1960 |
 | Syrien | 5. November | 1959 | 5. November | 1959 |
+| Tadschikistan | 18. März | 2022 B | 17. April | 2022 |
 | Tansania | 22. März | 2004 | 21. April | 2004 |
 | Thailand | 8. Februar | 1967 | 8. Februar | 1967 |
 | Togo | 12. August | 2005 B | 11. September | 2005 |
@@ -331,6 +332,7 @@ Geltungsbereich am 9. April 2020
 | Ukraine | 16. Dezember | 2015 B | 15. Januar | 2016 |
 | Ungarn | 29. November | 2017 | 29. November | 2017 |
 | Uruguay | 7. Februar | 2002 B | 9. März | 2002 |
+| Usbekistan | 31. Juli | 2024 B | 30. August | 2024 |
 | Venezuela | 29. November | 1989 | 29. November | 1989 |
 | Vereinigte Arabische Emirate | 23. Dezember | 2009 B | 22. Januar | 2010 |
 | Vereinigte Staaten | 20. Januar | 1971 | 20. Januar | 1971 |
