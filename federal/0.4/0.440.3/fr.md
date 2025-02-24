@@ -4,14 +4,14 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuts de décembre 1956 du Centre international d'études pour la conservation et la restauration des biens culturels"
 lang: "fr"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20200409/fr/xml/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20200409-fr-xml-2.xml"
+version: "2025-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20250225/fr/xml/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20250225-fr-xml.xml"
 format: "akn"
 ---
 
 0.440.3
 
-RO **1976** 2153, **2004** 4987
+<sup></sup>RO **1976** 2153; **2004** 4987
 
 Texte original
 
@@ -19,7 +19,7 @@ Statuts<br>du Centre international d’études pour la conservation et<br>la res
 
 Adoptés à New Delhi en décembre 1956<br>Instrument d’adhésion déposé par la Suisse le 27 mars 1959<br>Entrés en vigueur pour la Suisse le 27 mars 1959<br>Amendés par décision de l’Assemblée générale le 21 novembre 2003
 
-(Etat le 9 avril 2020)
+(État le 25 février 2025)
 
 ###### Art. 1 But et fonctions
 
@@ -194,9 +194,9 @@ L’ICCROM peut être dissous par une décision de l’Assemblée générale. L�
 
 Les textes français et anglais des présents Statuts font également foi.
 
-Champ d'application le 9 avril 2020
+Champ d’application le 25 février 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 8 janvier | 2010 A | 7 février | 2010 |
 | Afrique du Sud | 18 décembre | 2003 A | 17 janvier | 2004 |
@@ -298,6 +298,7 @@ Champ d'application le 9 avril 2020
 | Norvège | 1<sup>er</sup> janvier | 1980 | 1<sup>er</sup> janvier | 1980 |
 | Nouvelle-Zélande | 19 mars | 1987 | 19 mars | 1987 |
 | Oman | 13 novembre | 2003 A | 13 décembre | 2003 |
+| Ouzbékistan | 31 juillet | 2024 A | 30 août | 2024 |
 | Pakistan | 2 janvier | 1964 | 2 janvier | 1964 |
 | Paraguay | 21 juin | 1973 | 21 juin | 1973 |
 | Pays-Bas | 16 avril | 1959 | 16 avril | 1959 |
@@ -323,6 +324,7 @@ Champ d'application le 9 avril 2020
 | Suède | 1<sup>er</sup> septembre | 1969 | 1<sup>er</sup> septembre | 1969 |
 | Suisse | 27 mars | 1959 | 27 mars | 1959 |
 | Syrie | 5 novembre | 1959 | 5 novembre | 1959 |
+| Tadjikistan | 18 mars | 2022 A | 17 avril | 2022 |
 | Tanzanie | 22 mars | 2004 | 21 avril | 2004 |
 | Tchad | 7 janvier | 2000 A | 6 février | 2000 |
 | Thaïlande | 8 février | 1967 | 8 février | 1967 |
@@ -337,4 +339,4 @@ Champ d'application le 9 avril 2020
 | Yémen | 19 mai | 2008 A | 18 juin | 2008 |
 | Zambie | 13 août | 2003 A | 12 septembre | 2003 |
 | Zimbabwe | 19 novembre | 1993 | 19 novembre | 1993 |
-| <sup>a</sup>Adhésion selon l’art. 2, par. 4 des Statuts |  |  |  |  |
+| <sup>a</sup> Adhésion selon l’art. 2, par. 4 des Statuts |  |  |  |  |
