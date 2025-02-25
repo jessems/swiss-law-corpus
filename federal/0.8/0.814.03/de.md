@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2023-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20231116/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20231116-de-xml-2.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250226/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250226-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 16. November 2023)
+(Stand am 26. Februar 2025)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -579,6 +579,8 @@ Anlage A
 |---|---|---|
 | Decabromdiphenylether (BDE-209) enthalten in kommerziellem Decabromdiphenylether (CAS-Nr.: 1163-19-5) | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien |
 |  | Verwendung | nach Teil IX dieser Anlage: Teile für Fahrzeuge nach Absatz 2 von Teil IX dieser Anlage; Luftfahrzeuge, für die eine Typengenehmigung vor Dezember 2018 beantragt und vor Dezember 2022 erteilt wurde, sowie Ersatzteile für diese Luftfahrzeuge; Textilien, die flammhemmende Eigenschaften aufweisen müssen, mit Ausnahme von Kleidern und Spielzeugen; Additive für Plastikgehäuse und Teile für elektrische Haushaltheizgeräte, Bügeleisen, Ventilatoren, Tauchsieder, welche elektrische Teile enthalten oder direkt mit elektrischen Teilen in Berührung kommen oder Normen in Bezug auf Flammhemmung erfüllen müssen, mit einem Gehalt von weniger als 10 Massenprozent des Teils; Polyurethanschaum zur Isolierung von Gebäuden. |
+| Dechloran Plus CAS-Nr.: 13560-89-9 «Dechloran Plus» umfasst seine *Syn-* (CAS‑Nr. 135821‑03‑3) und *Anti-*Isomere (CAS‑Nr. 135821‑74‑8). | Produktion | keine |
+|  | Verwendung | Gemäss den Bestimmungen nach Teil XI dieser Anlage:– Luftfahrt– Anwendungen in der Raumfahrt und Verteidigungsindustrie– Geräte und Anlagen für die medizinische Bildgebung und Strahlentherapie – Ersatzteile für die Reparatur von Erzeugnissen in Anwendungen, die den Bestimmungen der Absätze 2 und 3 von Teil XI dieser Anlage entsprechen |
 | Dicofol CAS-Nr.: 115-32-2, <br>CAS-Nr.: 10606-46-9 | Produktion | keine |
 |  | Verwendung | keine |
 | Dieldrin* CAS-Nr.: 60-57-1 | Produktion | keine |
@@ -601,6 +603,8 @@ Anlage A
 |  | Verwendung | keine |
 | Lindan* CAS Nr: 58-89-9 | Produktion | keine |
 |  | Verwendung | Humanarzneimittel zur Kopflaus- und Krätzebehandlung als Zweitlinientherapie |
+| Methoxychlor* «Methoxychlor» bezieht sich auf jedes mögliche Isomer von Dimethoxydiphenyltrichlorethan oder einer Kombination daraus. Zum Beispiel: CAS-Nr.: 72-43-5; CAS-Nr.: 30667-99-3; CAS-Nr.: 76733-77-2; CAS-Nr.: 255065-25-9; CAS-Nr.: 255065-26-0; CAS-Nr.: 59424-81-6; CAS-Nr.: 1348358-72-4. | Produktion | keine |
+|  | Verwendung | keine |
 | Mirex* CAS-Nr.: 2385-85-5 | Produktion | *zugelassen für die in das Register aufgenommenen Vertragsparteien* |
 |  | Verwendung | *Termitenvernichtungsmittel* |
 | Kurzkettige Chlorparaffine<br>(C<sub>10–13</sub>-Chloralkane)<sup>+</sup>: unverzweigte chlorierte Kohlenwasserstoffe mit Kettenlängen von C<sub>10</sub> bis C<sub>13</sub> und einem Chlorgehalt von über 48 Massenprozent Kurzkettige Chlorparaffine können beispielsweise in den Stoffen mit den nachstehenden CAS-Nummern enthalten sein: CAS-Nr.: 85535-84-8 CAS-Nr.: 68920-70-7 CAS-Nr.: 71011-12-6 CAS-Nr.: 85536-22-7 CAS-Nr.: 85681-73-8 CAS-Nr.: 108171-26-2 | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien |
@@ -621,6 +625,8 @@ Anlage A
 |  | Verwendung | Produkte und Erzeugnisse nach Massgabe von Teil V dieser Anlage |
 | Toxaphen* CAS-Nr.: 8001-35-2 | Produktion | keine |
 |  | Verwendung | keine |
+| UV-328 CAS-Nr. 25973-55-1 | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien, nach Massgabe von Teil XII dieser Anlage |
+|  | Verwendung | Gemäss den Bestimmungen nach Teil XI dieser Anlage: Teile von Motorfahrzeugen (Autos, Motorräder, Land- und Baumaschinen, Gabelstapler und alle weiteren Landfahrzeuge), wie Stossstangen, Kühlergrill, Spoiler, Innenverkleidung, Dachmodul, Soft-/Hardtop, Kofferraumdeckel und Heckscheibenwischer Industrielle Beschichtungsanwendungen für Motorfahrzeuge, Maschinen und Schienenfahrzeuge sowie Hochleistungsbeschichtungen für grosse Stahlkonstruktionen Mechanische Separatoren für Blutentnahmeröhrchen, bei Triacetylcellulose-Folie (TAC-Folie) in Polarisatoren Fotopapiere Ersatzteile für die Reparatur von Erzeugnissen in Anwendungen, die den Bestimmungen der Absätze 2 und 3 von Teil XII dieser Anlage entsprechen |
 
 **Anmerkungen:**
 
@@ -632,9 +638,7 @@ Anlage A
 - vi) Pentachlorphenol (CAS-Nr. 87-86-5), Natriumpentachlorphenat (CAS-Nr. 131-52-2 und 27735-64-4 (als Monohydrat)) und Pentachlorphenyllaurat (CAS-Nr. 3772-94-9) sowie ihr Umwandlungsprodukt Pentachloranisol (CAS-Nr. 1825-21-4) wurden als persistente organische Schadstoffe identifiziert.
 - vii) Die Anmerkung (i) gilt nicht für Mengen von Chemikalien, deren Name in der Spalte «Chemikalie» in Teil I dieser Anlage mit dem Zeichen «+» versehen ist und deren Konzentration in Mischungen 1 Massenprozent oder mehr beträgt.
 
-## Teil II
-
-**Polychlorierte Biphenyle**
+## Teil II Polychlorierte Biphenyle
 
 Jede Vertragspartei ist verpflichtet:
 
@@ -655,9 +659,7 @@ Jede Vertragspartei ist verpflichtet:
 - g. alle fünf Jahre einen Bericht über die Fortschritte bei der Beseitigung polychlorierter Biphenyle zu erstellen und ihn der Konferenz der Vertragsparteien nach Artikel 15 vorzulegen;
 - h. die unter Buchstabe g beschriebenen Berichte werden, soweit angebracht, von der Konferenz der Vertragsparteien bei ihren Überprüfungen hinsichtlich polychlorierter Biphenyle berücksichtigt. Die Konferenz der Vertragsparteien überprüft die Fortschritte hinsichtlich der Beseitigung polychlorierter Biphenyle unter Berücksichtigung dieser Berichte in fünfjährigen oder gegebenenfalls anderen Zeitabständen.
 
-## Teil III
-
-**Begriffsbestimmungen**
+## Teil III Begriffsbestimmungen
 
 Im Sinne dieser Anlage:
 
@@ -665,9 +667,7 @@ Im Sinne dieser Anlage:
 - b. bedeutet «Tetrabromdiphenylether» und «Pentabromdiphenylether» 2,2',4,4'-Tetrabromdiphenylether (BDE-47, CAS-Nr. 5436-43-1) und 2,2',4,4',5-Pentabromdiphenylether (BDE-99, CAS-Nr. 60348-60-9) und andere in handelsüblichem Pentabromdiphenylether enthaltene Tetra- und Pentabromdiphenylether;
 - c. bedeutet «Hexabromcyclododecan» Hexabromcyclododecan (CAS-Nr. 25637-99-4), 1,2,5,6,9,10-Hexabromcyclododecan (CAS-Nr. 3194-55-6) und seine wichtigsten Diastereomere: alpha-Hexabromcyclododecan (CAS-Nr. 134237-50-6), beta-Hexabromcyclododecan (CAS-Nr. 134237-51-7) und gamma-Hexabromcyclododecan (CAS-Nr. 134237-52-8).
 
-## Teil IV
-
-**Hexabromdiphenylether und Heptabromdiphenylether**
+## Teil IV Hexabromdiphenylether und Heptabromdiphenylether
 
 <sup>1</sup> Eine Vertragspartei kann die Verwertung von Hexabromdiphenylether und Heptabromdiphenylether enthaltenden oder möglicherweise enthaltenden Produkten und Erzeugnissen sowie die Verwendung und endgültige Entsorgung von Produkten und Erzeugnissen, die aus Hexabromdiphenylether und Heptabromdiphenylether enthaltenden oder möglicherweise enthaltenden verwerteten Materialien hergestellt sind, gestatten, sofern:
 
@@ -677,9 +677,7 @@ Im Sinne dieser Anlage:
 
 <sup>2</sup> Auf ihrer sechsten ordentlichen Tagung und auf jeder zweiten ordentlichen Tagung danach bewertet die Konferenz der Vertragsparteien die von den Vertragsparteien erzielten Fortschritte bei der Erreichung ihres endgültigen Ziels eines Verzichts auf in Produkten und Erzeugnissen enthaltenem Hexabromdiphenylether und Heptabromdiphenylether und überprüft das Erfordernis einer Fortsetzung dieser spezifischen Ausnahmeregelung. Diese Ausnahmeregelung erlischt in jedem Fall spätestens 2030.
 
-## Teil V
-
-**Tetrabromdiphenylether und Pentabromdiphenylether**
+## Teil V Tetrabromdiphenylether und Pentabromdiphenylether
 
 <sup>1</sup> Eine Vertragspartei kann die Verwertung von Tetrabromdiphenylether und Pentabromdiphenylether enthaltenden oder möglicherweise enthaltenden Produkten und Erzeugnissen sowie die Verwendung und endgültige Entsorgung von Produkten und Erzeugnissen, die aus Tetrabromdiphenylether und Pentabromdiphenylether enthaltenden oder möglicherweise enthaltenden verwerteten Materialien hergestellt sind, gestatten, sofern:
 
@@ -689,9 +687,7 @@ Im Sinne dieser Anlage:
 
 <sup>2</sup> Auf ihrer sechsten ordentlichen Tagung und auf jeder zweiten ordentlichen Tagung danach bewertet die Konferenz der Vertragsparteien die von den Vertragsparteien erzielten Fortschritte bei der Erreichung ihres endgültigen Ziels eines Verzichts auf in Produkten und Erzeugnissen enthaltenem Tetrabromdiphenylether und Pentabromdiphenylether und überprüft das Erfordernis einer Fortsetzung dieser spezifischen Ausnahmeregelung. Diese Ausnahmeregelung erlischt in jedem Fall spätestens 2030.
 
-## Teil VI
-
-**Technisches Endosulfan und seine Isomere (Endosulfan)**
+## Teil VI Technisches Endosulfan und seine Isomere (Endosulfan)
 
 Die Produktion und die Verwendung von Endosulfan werden eingestellt, vorbehaltlich für diejenigen Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, die Produktion und/oder die Verwendung von Endosulfan im Sinne von Artikel 4 des Übereinkommens zu gestatten. Für die folgenden Kombinationen von Kulturen und Schädlingen können spezifische Ausnahmeregelungen gestattet werden:
 
@@ -715,9 +711,7 @@ Die Produktion und die Verwendung von Endosulfan werden eingestellt, vorbehaltli
 | Tomate | Blattläuse, Kohlschabe, Zwergzikaden, Minierer, Trieb- und Fruchtbohrer, Weisse Fliegen |
 | Weizen | Blattläuse, Stängelbohrer, Termiten |
 
-## Teil VII
-
-**Hexabromcyclododecan**
+## Teil VII Hexabromcyclododecan
 
 Jede Vertragspartei, die für die Produktion und die Verwendung von Hexabromcyclododecan in Produkten und Erzeugnissen aus expandiertem oder extrudiertem Polystyrol im Gebäudesektor eine Ausnahmeregelung im Sinne von Artikel 4 hat registrieren lassen, ergreift die erforderlichen Massnahmen, damit expandiertes oder extrudiertes Polystyrol, welches Hexabromcyclododecan enthält, während seiner gesamten Lebensdauer durch seine Etikettierung oder auf andere Weise leicht identifiziert werden kann.
 
@@ -763,6 +757,40 @@ Alle Parteien, die eine Ausnahmeregelung nach Artikel 4 für die Produktion und 
 - e) unternimmt in Einklang mit Artikel 6 Absatz 1 so schnell wie möglich entschiedene Anstrengungen zum Erreichen eines umweltverträglichen Umgangs mit Feuerlöschschaumbeständen und -abfällen, die PFOA, ihre Salze oder PFOA-verwandte Verbindungen enthalten oder enthalten könnten.
 
 <sup>3</sup> Im Hinblick auf die spezifische Ausnahmeregelung für die Verwendung von Perfluoroctyliodid für die Produktion von Perfluoroctylbromid für die Herstellung pharmazeutischer Produkte, prüft die Vertragsstaatenkonferenz das weitere Erfordernis für diese spezifische Ausnahmeregelung auf ihrer 13. ordentlichen Tagung und auf jeder zweiten ordentlichen Tagung danach. Diese spezifische Ausnahmeregelung läuft in jedem Fall spätestens 2036 aus.
+
+## Teil XI Dechloran Plus
+
+<sup>1</sup> Die Verwendung von Dechloran Plus wird eingestellt; hiervon ausgenommen sind Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, es in Übereinstimmung mit Artikel 4 des Übereinkommens zu verwenden.
+
+<sup>2</sup> Für die Verwendung von Dechloran Plus in Ersatzteilen für die Reparatur von Erzeugnissen, bei deren Herstellung ursprünglich Dechloran Plus verwendet wurde, können bis zum Ende der Nutzungsdauer der betreffenden Erzeugnisse oder bis spätestens 2044 – je nachdem, welcher Zeitpunkt früher liegt – spezifische Ausnahmeregelungen gestattet werden, die auf die Anwendungen in den folgenden Bereichen beschränkt sind:
+
+- a. Luftfahrt (Reibungsstreifen an den Triebwerkverschalungen von Luftfahrzeugen und Dichtungsmittel zur Spaltenfüllung und Kantenversiegelung, Reparatur von Herstellungsfehlern in Triebwerken von Luftfahrzeugen, elektrische Betriebsmittel, Strukturplatten und Innenausstattung von Flugzeugkabinen usw.);
+- b. Raumfahrt (Satelliten, Sonden und andere Erkundungsgeräte, bemannte Kabinen und Laboratorien, Wärmedämmmaterialien für Raketenmotoren und Ausstattungen für den Bodendienst usw.);
+- c. Verteidigungsindustrie (Marineschiffe, Raketen, Startplattformen, Artilleriegeschütze, Kommunikationssysteme, Radar- und Lidar-Systeme und Unterstützungsausrüstungen usw.);
+- d. Motorfahrzeuge (alle Landfahrzeuge wie Autos, Motorräder, Land- und Baumaschinen sowie Gabelstapler; die Anwendungen umfassen: Kabel, Kabelbäume, Steckverbinder und Isolierbänder);
+- e. Ortsfeste Industriemaschinen (Kräne, Betonmischer und hydraulische Brecher usw.; die Anwendungen umfassen: Kabel, Kabelbäume, Steckverbinder und Isolierbänder), die in der Land- und Forstwirtschaft sowie im Baugewerbe verwendet werden;
+- f. Elektrische Betriebsmittel, die in der Schifffahrt, Gartenbewirtschaftung und Forstwirtschaft sowie im Freien verwendet werden;
+- g. Analyse-, Mess-, Kontroll-, Überwachungs-, Prüf-, Produktions- und Inspektionsgeräte.
+
+<sup>3</sup> Für die Verwendung von Dechloran Plus in Ersatzteilen für die Reparatur von Erzeugnissen, bei deren Herstellung ursprünglich Dechloran Plus verwendet wurde, können bis zum Ende der Nutzungsdauer der betreffenden Erzeugnisse unter Vorbehalt einer Überprüfung durch die Konferenz der Vertragsparteien spätestens 2041 spezifische Ausnahmeregelungen gestattet werden, die auf die Anwendungen in den folgenden Bereichen beschränkt sind:
+
+- a. Medizinische Geräte (Ultraschalldiagnosegeräte, Magnetresonanztomographen, Röntgengeräte, flexible Endoskope sowie Geräte und Anlagen für die Strahlentherapie);
+- b. In-vitro-Diagnosegeräte (Immunoassay-Analysegeräte, Hämatologie-Analysegeräte, Polymerase-Kettenreaktion-Testsysteme (PCR-Test), Gen-Analysegeräte, Analysegeräte für klinische Chemie, Blutgerinnungs- und Urinanalysegeräte).
+
+## Teil XII UV-328
+
+<sup>1</sup> Die Produktion und die Verwendung von UV-328 werden eingestellt; hiervon ausgenommen sind Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, es in Übereinstimmung mit Artikel 4 des Übereinkommens zu produzieren und/oder zu verwenden.
+
+<sup>2</sup> Für die Produktion und die Verwendung von UV-328 in Ersatzteilen für die Reparatur von Erzeugnissen, bei deren Herstellung ursprünglich UV‑328 verwendet wurde, können bis zum Ende der Nutzungsdauer der betreffenden Erzeugnisse oder bis spätestens 2044 – je nachdem, welcher Zeitpunkt früher liegt – spezifische Ausnahmeregelungen gestattet werden, die auf die Anwendungen in den folgenden Bereichen beschränkt sind:
+
+- a. Motorfahrzeuge (Autos, Motorräder, Land- und Baumaschinen, Gabelstapler und alle weiteren Landfahrzeuge);
+- b. Ortsfeste Industriemaschinen (Kräne, Betonmischer und hydraulische Brecher usw.), die in der Land- und Forstwirtschaft sowie im Baugewerbe verwendet werden;
+- c. Flüssigkristallanzeigen von nichtmedizinischen Analyse-, Mess-, Kontroll-, Überwachungs-, Prüf-, Produktions- und Inspektionsgeräten (Aufzeichnungsgeräte, Infrarotthermometer, digitale Speicheroszilloskope, Röntgengeräte usw.).
+
+<sup>3</sup> Für die Verwendung von UV-328 in Ersatzteilen für die Reparatur von Erzeugnissen, bei deren Herstellung UV‑328 ursprünglich verwendet wurde, können bis zum Ende der Nutzungsdauer der betreffenden Erzeugnisse unter Vorbehalt einer Überprüfung durch die Konferenz der Vertragsparteien spätestens 2041 spezifische Ausnahmeregelungen gestattet werden, die auf die Anwendungen in den folgenden Bereichen beschränkt sind:
+
+- a. Flüssigkristallanzeigen von Medizin- und In-vitro-Diagnosegeräten (Ultraschalldiagnosegeräte, flexible Endoskope, Immunoassay-Analysegeräte, Analysegeräte für klinische Chemie, Blutgerinnungsanalysegeräte usw.);
+- b. Flüssigkristallanzeigen von Analyse-, Mess-, Kontroll-, Überwachungs-, Prüf-, Produktions- und Inspektionsgeräten (Aufzeichnungsgeräte, Infrarotthermometer, digitale Speicheroszilloskope, Röntgengeräte usw.).
 
 Anlage B
 
@@ -1078,7 +1106,7 @@ Auf Ersuchen einer der Streitparteien kann das Schiedsgericht dringende einstwei
 
 ###### Art. 7
 
-Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln
+Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln:
 
 - (a) dem Schiedsgericht alle sachdienlichen Dokumente vorlegen, Auskünfte erteilen und Erleichterungen einräumen und
 - (b) dem Schiedsgericht die Möglichkeit geben, soweit nötig Zeugen oder Sachverständige zu laden und ihre Aussagen einzuholen.
@@ -1311,7 +1339,7 @@ Geltungsbereich am 13. Mai 2022
 | Portugal | 15. Juli | 2004 | 13. Oktober | 2004 |
 | Ruanda | 5. Juni | 2002 B | 17. Mai | 2004 |
 | Rumänien | 28. Oktober | 2004 | 26. Januar | 2005 |
-| Russland<sup>*</sup> | 17. August | 2011 | 15. November | 2011 |
+| Russland* | 17. August | 2011 | 15. November | 2011 |
 | Salomoninseln | 28. Juli | 2004 B | 26. Oktober | 2004 |
 | Sambia | 7. Juli | 2006 | 5. Oktober | 2006 |
 | Samoa | 4. Februar | 2002 | 17. Mai | 2004 |
@@ -1328,7 +1356,7 @@ Geltungsbereich am 13. Mai 2022
 | Slowakei | 5. August | 2002 | 17. Mai | 2004 |
 | Slowenien* | 4. Mai | 2004 | 2. August | 2004 |
 | Somalia | 26. Juli | 2010 B | 24. Oktober | 2010 |
-| Spanien<sup>*</sup> | 28. Mai | 2004 | 26. August | 2004 |
+| Spanien* | 28. Mai | 2004 | 26. August | 2004 |
 | Sri Lanka | 22. Dezember | 2005 | 22. März | 2006 |
 | St. Kitts und Nevis | 21. Mai | 2004 B | 19. August | 2004 |
 | St. Lucia | 4. Oktober | 2002 B | 17. Mai | 2004 |
@@ -1360,7 +1388,7 @@ Geltungsbereich am 13. Mai 2022
 | Vietnam | 22. Juli | 2002 | 17. Mai | 2004 |
 | Zentralafrikanische Republik | 12. Februar | 2008 | 12. Mai | 2008 |
 | Zypern | 7. März | 2005 B | 5. Juni | 2005 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland.<sup>b</sup> Das Übereink. gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland.<sup>b</sup> Das Übereink. gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2004 2795
 [^2]: SR 0.916.21
