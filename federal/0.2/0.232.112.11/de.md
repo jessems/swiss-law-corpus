@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2022-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20221011/de/xml/fedlex-data-admin-ch-eli-cc-2009-150-20221011-de-xml-3.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20250226/de/xml/fedlex-data-admin-ch-eli-cc-2009-150-20250226-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Juli 2007
 
 In Kraft getreten für die Schweiz am 16. März 2009
 
-(Stand am 11. Oktober 2022)
+(Stand am 26. Februar 2025)
 
 # Verzeichnis der Artikel
 
@@ -1314,7 +1314,7 @@ Nur vom Amt auszufüllen
 | 3. | Waren und/oder Dienstleistungen, die von dem Rechtsübergang <br>betroffen sind |  |
 | 3.1 | ◻ | Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der (den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft. |
 
-| (Formblatt Nr. 6, Seite 2) |  |  |
+| <br>(Formblatt Nr. 6, Seite 2) |  |  |
 |---|---|---|
 | 3.2 | ◻ | Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine Anmeldung oder Eintragung genannt wird und der Rechtsübergang nur einige der in dieser Anmeldung oder Eintragung angegebenen Waren und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die von dem Rechtsübergang betroffen sind, sind anzugeben: |
 | 3.3 | ◻ | Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei mindestens einer von ihnen nicht alle angegebenen Waren und/oder Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für jede Anmeldung und/oder Eintragung einzeln anzugeben, ob der Rechtsübergang alle oder nur einige Waren und/oder Dienstleistungen betrifft. Betrifft bei einer Anmeldung oder Eintragung die Änderung nur einige Waren und/oder Dienstleistungen, so sind die Angaben in der unter Nummer 3.2 beschriebenen Weise zu machen. |
@@ -1905,7 +1905,7 @@ Aktenzeichen des Vertreters des Lizenznehmers<sup>*</sup>:
 | 9. | Zusatzblätter |  |
 |  | ◻ | Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben: |
 
-Geltungsbereich am 11. Oktober 2022
+Geltungsbereich am 26. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1942,12 +1942,14 @@ Geltungsbereich am 11. Oktober 2022
 | Marokko | 22. April | 2022 B | 22. Juli | 2022 |
 | Moldau | 16. Dezember | 2008 | 16. März | 2009 |
 | Mongolei | 3. Dezember | 2010 B | 3. März | 2011 |
+| Montenegro | 24. April | 2023 B | 24. Juli | 2023 |
 | Neuseeland | 10. September | 2012 | 10. Dezember | 2012 |
 | Niederlande | 2. Oktober | 2009 B | 8. Januar | 2014 |
 | Curaçao | 2. Oktober | 2009 | 2. Januar | 2010 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 2. Oktober | 2009 | 2. Januar | 2010 |
 | Sint Maarten | 2. Oktober | 2009 | 2. Januar | 2010 |
 | Nordmazedonien | 6. Juli | 2010 | 6. Oktober | 2010 |
+| Norwegen | 1. Dezember | 2022 B | 1. März | 2023 |
 | Peru | 27. September | 2018 B | 27. Dezember | 2018 |
 | Polen | 2. April | 2009 B | 2. Juli | 2009 |
 | Rumänien | 25. März | 2008 | 16. März | 2009 |
@@ -1962,10 +1964,11 @@ Geltungsbereich am 11. Oktober 2022
 | Trinidad und Tobago | 4. Oktober | 2019 B | 4. Januar | 2020 |
 | Ukraine | 24. Februar | 2010 | 24. Mai | 2010 |
 | Uruguay* | 29. Januar | 2020 | 29. April | 2020 |
+| Usbekistan* | 10. Oktober | 2024 | 10. Januar | 2025 |
 | Vereinigtes Königreich | 21. März | 2012 | 21. Juni | 2012 |
 | Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
 | Vereinigte Staaten | 1. Oktober | 2008 | 16. März | 2009 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Der Vertrag gilt nicht für die Färöer und Grönland. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/ip/singapore/index.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werde.<sup>a</sup> Der Vertrag gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
 [^1]: SR 0.232.04
 [^2]: SR 0.232.112.9

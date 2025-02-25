@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE)"
 lang: "it"
-version: "2022-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20221011/it/xml/fedlex-data-admin-ch-eli-cc-2009-150-20221011-it-xml-3.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20250226/it/xml/fedlex-data-admin-ch-eli-cc-2009-150-20250226-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di Singapore<br>sul diritto dei marchi
 
 Concluso a Singapore il 27 marzo 2006<br>Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007<br>Entrato in vigore per la Svizzera il 16 marzo 2009
 
-(Stato 11 ottobre 2022)
+(Stato 26 febbraio 2025)
 
 # Elenco degli articoli
 
@@ -1972,7 +1972,7 @@ Riferimento del rappresentante del licenziatario<sup>*</sup>:
 | 9. | Fogli supplementari |  |
 |  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
 
-Campo d’applicazione l’11 ottobre 2022
+Campo d’applicazione il 26 febbraio 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2008,6 +2008,8 @@ Campo d’applicazione l’11 ottobre 2022
 | Marocco | 22 aprile | 2022 A | 22 luglio | 2022 |
 | Moldova | 16 dicembre | 2008 | 16 marzo | 2009 |
 | Mongolia | 3 dicembre | 2010 A | 3 marzo | 2011 |
+| Montenegro | 24 aprile | 2023 A | 24 luglio | 2023 |
+| Norvegia | 1° dicembre | 2022 A | 1° marzo | 2023 |
 | Nuova Zelanda | 10 settembre | 2012 | 10 dicembre | 2012 |
 | Organizzazione africana della<br> proprietà intellettuale | 13 novembre | 2015 A | 13 febbraio | 2016 |
 | Organizzazione della proprietà <br> intellettuale del Benelux (BOIP) | 8 ottobre | 2013 A | 8 gennaio | 2014 |
@@ -2032,7 +2034,8 @@ Campo d’applicazione l’11 ottobre 2022
 | Trinidad e Tobago | 4 ottobre | 2019 A | 4 gennaio | 2020 |
 | Ucraina | 24 febbraio | 2010 | 24 maggio | 2010 |
 | Uruguay<sup>*</sup> | 29 gennaio | 2020 | 29 aprile | 2020 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| Uzbekistan* | 10 ottobre | 2024 | 10 gennaio | 2025 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/ip/singapore/<br>index.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 | <sup>a</sup> Non si applica né alle isole Féroé né alla Groenlandia. |  |  |  |  |
 
 [^1]: RS 0.232.04
