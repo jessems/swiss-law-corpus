@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Traité de Singapour du 27 mars 2006 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2022-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20221011/fr/xml/fedlex-data-admin-ch-eli-cc-2009-150-20221011-fr-xml-3.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20250226/fr/xml/fedlex-data-admin-ch-eli-cc-2009-150-20250226-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 6 juillet 2007
 
 Entré en vigueur pour la Suisse le 16 mars 2009
 
-(État le 11 octobre 2022)
+(État le 26 février 2025)
 
 # Liste des articles
 
@@ -2026,7 +2026,7 @@ Référence du mandataire du preneur de licence<sup>*</sup>:
 | 9. | Feuilles supplémentaires |  |
 |  | ◻ | Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles: |
 
-Champ d’application le 11 octobre 2022
+Champ d’application le 26 février 2025
 
 | États parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2064,9 +2064,12 @@ Champ d’application le 11 octobre 2022
 | Maroc | 22 avril | 2022 A | 22 juillet | 2022 |
 | Moldova | 16 décembre | 2008 | 16 mars | 2009 |
 | Mongolie | 3 décembre | 2010 A | 3 mars | 2011 |
+| Monténégro | 24 avril | 2023 A | 24 juillet | 2023 |
+| Norvège | 1<sup>er</sup> décembre | 2022 A | 1<sup>er</sup> mars | 2023 |
 | Nouvelle-Zélande | 10 septembre | 2012 | 10 décembre | 2012 |
 | Organisation africaine <br> de la propriété intellectuelle | 13 novembre | 2015 A | 13 février | 2016 |
 | Organisation Benelux de la Pro priété Intellectuelle (OBPI) | 8 octobre | 2013 A | 8 janvier | 2014 |
+| Ouzbékistan* | 10 octobre | 2024 | 10 janvier | 2025 |
 | Pays-Bas | 2 octobre | 2009 A | 8 janvier | 2014 |
 | Curaçao | 2 octobre | 2009 | 2 janvier | 2010 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 2 octobre | 2009 | 2 janvier | 2010 |
@@ -2086,7 +2089,7 @@ Champ d’application le 11 octobre 2022
 | Trinité-et-Tobago | 4 octobre | 2019 A | 4 janvier | 2020 |
 | Ukraine | 24 février | 2010 | 24 mai | 2010 |
 | Uruguay* | 29 janvier | 2020 | 29 avril | 2020 |
-| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Le traité ne s’applique ni aux Îles Féroé ni au Groënland. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/treaties/fr/ip/singapore/index.html, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Le traité ne s’applique ni aux Îles Féroé ni au Groënland. |  |  |  |  |
 
 [^1]: RS 0.232.04
 [^2]: RS 0.232.112.9
