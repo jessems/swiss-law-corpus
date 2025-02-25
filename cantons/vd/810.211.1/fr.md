@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.211.1"
 title: "RÈGLEMENT d'application du décret du 13 mai 1957 sur la Policlinique médicale universitaire et dispensaire central de Lausanne"
 lang: "fr"
-version: "2019-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/11042019-1101-4180-1234-246060493962/html"
+version: "2025-02-26"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba87d32a-19d9-4f21-9147-ed6f6673b3dc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21765"
 format: "portal-html"
 ---
@@ -66,7 +66,7 @@ arrête
 
 <sup>2</sup> Le conseil se réunit au minimum trois fois l'an.
 
-<sup>3</sup> Le directeur général de la PMU, un représentant de la direction du service en charge de la santé (le service), un représentant de l'Université et un représentant du CHUV assistent aux séances avec voix consultative.
+<sup>3</sup> Le directeur général d'Unisanté, un représentant de la direction du service en charge de la santé (le service), un représentant de l'Université et un représentant du CHUV assistent aux séances avec voix consultative.
 
 <sup>4</sup> Au surplus, le conseil s'organise librement.
 
@@ -101,9 +101,9 @@ arrête
 
 ###### Art. 8 Direction générale[^6]
 
-<sup>1</sup> Le directeur général est un médecin avec rang académique de professeur de médecine interne générale auprès de l'Université.
+<sup>1</sup> ...
 
-<sup>2</sup> Il est nommé par le Conseil d'Etat, sur proposition du DSAS et sur préavis du Département de la formation, de la jeunesse et de la culture (DFJC), du conseil, du service en charge de la santé et de la direction de l'Université. Ses conditions d'engagement sont réglées par analogie avec le règlement sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV du 21 décembre 2016 (ci-après : R.Méd)[^7].
+<sup>2</sup> Le directeur général d'Unisanté est nommé par le Conseil d'Etat sur proposition commune du Département en charge de la santé et du Département en charge de la formation.
 
 <sup>3</sup> Le directeur général doit tout son temps à sa fonction.
 
@@ -119,7 +119,7 @@ arrête
 
 <sup>1</sup> Le personnel de la PMU, à l'exception des médecins assistants, est affilié à la Caisse de pensions de l'Etat de Vaud (CPEV), conformément à la législation régissant cette caisse. La part de l'employeur est à la charge de la PMU.
 
-<sup>2</sup> Les médecins assistants de la PMU sont affiliés à une autre institution de prévoyance, conformément à la loi sur la prévoyance professionnelle de certaines catégories de personnel du 12 septembre 1984[^8].
+<sup>2</sup> Les médecins assistants de la PMU sont affiliés à une autre institution de prévoyance, conformément à la loi sur la prévoyance professionnelle de certaines catégories de personnel du 12 septembre 1984[^7].
 
 ###### Art. 11 Financement
 
@@ -152,5 +152,5 @@ arrête
 [^4]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
 [^5]: Historique: Modif. 2 du 23.09.2026 (Modification tArt; entrée en vigueur au 01.10.2026; Modification Al. 1; entrée en vigueur au 01.10.2026; Introduction Al. 1bis; entrée en vigueur au 01.10.2026; Modification Al. 2; entrée en vigueur au 01.10.2026; Introduction Art. 8, Al. 3bis; entrée en vigueur au 01.10.2026)
 [^6]: Historique: Modif. 1 du 26.02.2025 (Abrogation Al. 1; entrée en vigueur au 26.02.2025; Modification Al. 2; entrée en vigueur au 26.02.2025) / Modif. 2 du 23.09.2026 (Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2026; Introduction Al. 3bis; entrée en vigueur au 01.10.2026; Modification Al. 4; entrée en vigueur au 01.10.2026)
-[^7]: Règlement du 21.12.2016 sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV (BLV 811.13.1)
-[^8]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
+[^7]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
+[^8]: Règlement du 21.12.2016 sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV (BLV 811.13.1)
