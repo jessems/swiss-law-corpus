@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.211.1"
 title: "RÈGLEMENT d'application du décret du 13 mai 1957 sur la Policlinique médicale universitaire et dispensaire central de Lausanne"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/183790/fr"
+version: "2025-02-26"
+source: "https://www.lexfind.ch/tolv/251475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21765"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 26.02.2025 (Actuelle)
+Document généré le : 21.03.2025
 
 RÈGLEMENT
 810.211.1
@@ -20,11 +20,14 @@ médicale universitaire et dispensaire central de Lausanne
 du 10 avril 2019
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu le décret du Grand Conseil du 13 mai 1957 sur la Policlinique médicale universitaire et
-dispensaire central de Lausanne
+dispensaire central de Lausanne [A]
 vu le préavis du Département de la santé et de l'action sociale
 vu le préavis du Département de la formation, de la jeunesse et de la culture
-
 arrête
+[A] Décret du 13.05.1957 sur la Policlinique médicale universitaire et dispensaire central de
+
+Lausanne (BLV 810.211)
+
 Art. 1
 
 Missions
@@ -67,11 +70,11 @@ f.
 
 analyse des liens entre environnement et santé ;
 
+1
+
 g.
 
 propositions portant sur l'organisation et le financement des systèmes de soins et de santé ;
-
-1
 
 h.
 
@@ -114,14 +117,14 @@ sont déterminés par l'Université en collaboration avec la PMU.
 
 Art. 4
 
-Organisation du conseil
+Organisation du conseil 1
 
 1 Les membres du conseil, dont son président, sont désignés par le Conseil d'Etat pour une durée de
 
 cinq ans.
 
 2 Le conseil se réunit au minimum trois fois l'an.
-3 Le directeur général de la PMU, un représentant de la direction du service en charge de la santé (le
+3 Le directeur général d'Unisanté, un représentant de la direction du service en charge de la santé (le
 
 service), un représentant de l'Université et un représentant du CHUV assistent aux séances avec voix
 consultative.
@@ -136,12 +139,16 @@ Compétences du conseil
 d'Etat et veille au respect de ses buts et missions.
 2 Il exerce notamment les attributions suivantes :
 
+1
+
+Modifié par le règlement du 26.02.2025 entré en vigueur le 26.02.2025
+
+2
+
 a.
 
 adopter, sous réserve de ratification par le Conseil d'Etat, le plan stratégique proposé par la
 direction ;
-
-2
 
 b.
 
@@ -191,9 +198,11 @@ Art. 6
 
 Rémunération du conseil
 
-1 L'arrêté sur les commissions du 19 octobre 1977 s'applique par analogie au calcul de la rémunération
+1 L'arrêté sur les commissions du 19 octobre 1977[B] s'applique par analogie au calcul de la
 
-des membres du conseil.
+rémunération des membres du conseil.
+
+[B] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
 
 Art. 7
 
@@ -207,24 +216,24 @@ soins.
 
 Art. 8
 
-Direction générale
+Direction générale 1
 
-1 Le directeur général est un médecin avec rang académique de professeur de médecine interne
+1 ...
+2 Le directeur général d'Unisanté est nommé par le Conseil d'Etat sur proposition commune du
 
-générale auprès de l'Université.
-
-2 Il est nommé par le Conseil d'Etat, sur proposition du DSAS et sur préavis du Département de la
-
-formation, de la jeunesse et de la culture (DFJC), du conseil, du service en charge de la santé et de la
-direction de l'Université. Ses conditions d'engagement sont réglées par analogie avec le règlement sur
-les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins
-agréés et les médecins hospitaliers du CHUV du 21 décembre 2016 (ci-après : R.Méd).
+Département en charge de la santé et du Département en charge de la formation.
 3 Le directeur général doit tout son temps à sa fonction.
+
+1
+
+Modifié par le règlement du 26.02.2025 entré en vigueur le 26.02.2025
+
+3
+
 4 Il est l'autorité d'engagement du personnel qui n'est pas engagé par le conseil. Il peut déléguer sa
 
 compétence aux autres membres de la direction. Le règlement du personnel fixe le cadre d'une telle
 délégation.
-3
 
 Art. 9
 
@@ -246,7 +255,10 @@ l'Etat de Vaud (CPEV), conformément à la législation régissant cette caisse.
 à la charge de la PMU.
 2 Les médecins assistants de la PMU sont affiliés à une autre institution de prévoyance, conformément
 
-à la loi sur la prévoyance professionnelle de certaines catégories de personnel du 12 septembre 1984.
+à la loi sur la prévoyance professionnelle de certaines catégories de personnel du 12 septembre 1984[C].
+[C] Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV
+
+172.45)
 
 Art. 11
 
@@ -293,6 +305,8 @@ Abrogation
 
 abrogé.
 
+4
+
 Art. 14
 
 Entrée en vigueur
@@ -302,4 +316,4 @@ Entrée en vigueur
 la formation, de la jeunesse et de la culture, de l'exécution du présent règlement qui entre en vigueur le
 1er mai 2019.
 
-4
+5
