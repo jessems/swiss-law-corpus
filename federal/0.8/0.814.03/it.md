@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2023-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20231116/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20231116-it-xml-2.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250226/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250226-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione di Stoccolma<br>sugli inquinanti organici persistenti
 
 Conclusa a Stoccolma il 22 maggio 2001<br>Approvata dall’Assemblea federale il 2 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003<br>Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 16 novembre 2023)
+(Stato 26 febbraio 2025)
 
 Le Parti alla presente Convenzione,
 
@@ -71,7 +71,7 @@ hanno convenuto quanto segue:
 
 Tenendo presente l’approccio precauzionale sancito dal Principio 15 della Dichiarazione di Rio sull’ambiente e lo sviluppo, la presente Convenzione ha l’obiettivo di proteggere la salute umana e l’ambiente contro gli inquinanti organici persistenti.
 
-# Definizioni
+###### Art. 2 Definizioni
 
 Ai fini della presente Convenzione:
 
@@ -574,6 +574,8 @@ Allegato A
 |---|---|---|
 | Decabromodifeniletere (BDE-209) del decabromodifeniletere commerciale (n. CAS: 1163-19-5) | Produzione | Come ammessa per le Parti iscritte nel registro |
 |  | Uso | Conformemente alla parte IX del presente allegato: Parti destinate ai veicoli specificati nel paragrafo 2 della parte IX del presente allegato; Tipi di aeromobili la cui domanda di omologazione è stata presentata prima di dicembre 2018 e ottenuta prima di dicembre 2022 e pezzi di ricambio destinati a questi aeromobili; Prodotti tessili che richiedono caratteristiche ignifughe, esclusi gli indumenti e i giocattoli; Additivi per alloggiamenti in plastica e parti destinate a elettrodomestici riscaldanti, ferri da stiro, ventilatori, riscaldatori a immersione contenenti parti elettriche o a contatto diretto con queste parti oppure che devono rispettare norme relative ai materiali ignifughi, con tenori inferiori al 10 per cento in massa della parte; Schiuma di poliuretano per l’isolamento degli edifici. |
+| Dechlorane Plus N. CAS 13560-89-9 Il «Dechlorane Plus» comprende i suoi isomeri *sin-* (n. CAS 135821‑03‑3) e *anti-* (n. CAS 135821‑74‑8). | Produzione | Nessuna |
+|  | Uso | Conformemente alla parte XI del presente allegato:– Aerospaziale– Applicazioni nel settore dello spazio e della difesa– Apparecchiature e impianti di diagnostica per immagini e di radioterapia– Pezzi di ricambio e forniture per la riparazione di articoli nelle applicazioni conformi alle disposizioni dei paragrafi 2 e 3 della parte XI del presente allegato |
 | Dicofol (n. CAS 115-32-2, <br>n. CAS 10606-46-9) | Produzione | Nessuna |
 |  | Uso | Nessuna |
 | Dieldrina* N. CAS: 60-57-1 | Produzione | Nessuna |
@@ -596,6 +598,8 @@ Allegato A
 |  | Uso | Nessuno |
 | Lindano* N. CAS: 58-89-9 | Produzione | Nessuna |
 |  | Uso | Prodotto farmaceutico per il trattamento di seconda linea dei pidocchi e della scabbia nelle persone |
+| Metossicloro* Sono detti «metossicloro» tutti gli isomeri possibili del dimetossidifeniltricloroetano e tutte le loro combinazioni. Ad esempio: n. CAS 72-43-5 n. CAS 30667-99-3 n. CAS 76733-77-2 n. CAS 255065-25-9 n. CAS 255065-26-0 n. CAS 59424-81-6 n. CAS 1348358-72-4 | Produzione | Nessuna |
+|  | Uso | Nessuno |
 | Mirex* N. CAS: 2385-85-5 | Produzione | *Come ammessa per le Parti iscritte nel registro* |
 |  | Uso | *Insetticida contro le termiti* |
 | Paraffine clorurate a catena corta (alcani, C<sub>10–13</sub>, clorurati)<sup>+</sup>: idrocarburi clorurati a catena lineare da C<sub>10</sub> a C<sub>13</sub> con un tenore in cloro superiore al 48 per cento in massa. Ad esempio, le sostanze con i numeri CAS seguenti possono contenere paraffine clorurate a catena corta: n. CAS 85535-84-8 n. CAS 68920-70-7 n. CAS 71011-12-6 n. CAS 85536-22-7 n. CAS 85681-73-8 n. CAS 108171-26-2 | Produzione | Come ammessa per le Parti iscritte nel registro |
@@ -617,6 +621,8 @@ Allegato A
 |  | Uso | Articoli conformemente alle disposizioni della parte V del presente allegato |
 | Toxafene* N. CAS: 8001-35-2 | Produzione | Nessuna |
 |  | Uso | Nessuno |
+| UV-328 N. CAS 25973-55-1 | Produzione | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte XII del presente allegato |
+|  | Uso | Conformemente alla parte XII del presente allegato: Parti di veicoli a motore (automobili, motociclette, macchine agricole ed edili, autocarri industriali e qualsiasi altro veicolo terrestre) quali paraurti, griglie di radiatori, spoiler, rivestimenti interni, moduli del tetto, hard/soft top, portellone del vano bagagli e tergicristallo posteriore Rivestimenti industriali per automobili, macchinari del genio civile e veicoli per il trasporto ferroviario come pure rivestimenti ultraresistenti per strutture di grandi dimensioni in acciaio Separatori meccanici per provette per il prelievo di sangue Pellicole in triacetato di cellulosa per polarizzatori Carte fotografiche Pezzi di ricambio per la riparazione di articoli nelle applicazioni conformi alle disposizioni dei paragrafi 2 e 3 della parte XII del presente allegato |
 
 **Note:**
 
@@ -747,6 +753,41 @@ Ciascuna parte che ha fatto registrare una deroga conformemente all’articolo 4
 - e) impegnarsi con determinazione per giungere in tempi brevi a una gestione ecologicamente razionale dei rilasci delle scorte di schiume antincendio e dei rifiuti che contengono o possono contenere PFOA, sali di questo acido o composti a esso correlati, conformemente al paragrafo 1 dell’articolo 6.
 
 <sup>3</sup> Quanto alla deroga specifica relativa all’uso di ioduro di perfluoroottile per la produzione di bromuro di perfluoroottile ai fini della fabbricazione di prodotti farmaceutici, in occasione della sua tredicesima riunione ordinaria e, in seguito, in occasione di una riunione ordinaria su due, la Conferenza delle Parti valuterà la necessità di mantenere questa deroga specifica. Quest’ultima scadrà in ogni caso al più tardi nel 2036.
+
+## Parte XI Dechlorane Plus
+
+<sup>1</sup> L’uso di Dechlorane Plus è eliminato, salvo per le Parti che hanno notificato al Segretariato la loro intenzione di usarlo, conformemente all’articolo 4.
+
+<sup>2</sup> Deroghe specifiche limitate alle applicazioni negli ambiti menzionati di seguito possono essere accordate relativamente all’uso di Dechlorane Plus nei pezzi di ricambio e nelle forniture per la riparazione di articoli la cui fabbricazione implicava l’uso di questa sostanza, fino al termine della durata di vita di tali articoli oppure fino al 2044, a seconda di quale interviene prima:
+
+- a. aerospaziale (pattini delle carenature delle turbine dei motori di aeromobili e prodotti d’impermeabilizzazione per colmare gli spazi vuoti e sigillare i bordi, riparazione di difetti di fabbricazione nei motori di aeromobili, materiale elettrico, pannelli strutturali e interno delle cabine di aeromobili ecc.);
+- b. spazio (satelliti, sonde e altro materiale esplorativo, cabine e laboratori abitati, materiale di isolamento termico per i motori di razzi e le installazioni di supporto a terra ecc.);
+- c. difesa (navi della marina, missili, piattaforme di lancio, pezzi d’artiglieria, materiale di comunicazione, sistemi radar e lidar nonché dispositivi di sostegno ecc.);
+- d. veicoli a motore (tutti i veicoli terrestri quali automobili, motociclette, macchine agricole ed edili, autocarri industriali; le applicazioni includono: cavi, fasci di cavi, connettori e nastri isolanti);
+- e. macchinari industriali fissi (gru a torre, betoniere e frantoi idraulici ecc.; le applicazioni includono: cavi, fasci di cavi, connettori e nastri isolanti) utilizzati nei settori dell’agricoltura, della selvicoltura e dell’edilizia;
+- f. materiale elettrico utilizzato nella marina, nell’orticoltura, nella selvicoltura e all’esterno;
+- g. strumenti di analisi, di misurazione, di controllo, di sorveglianza, di sperimentazione, di produzione e di ispezione.
+
+<sup>3</sup> Deroghe specifiche limitate alle applicazioni negli ambiti menzionati di seguito possono essere accordate relativamente all’uso di Dechlorane Plus nei pezzi di ricambio e nelle forniture per la riparazione di articoli la cui fabbricazione implicava l’uso di questa sostanza, fino al termine della durata di vita di tali articoli, con riserva di un riesame da parte della Conferenza delle Parti entro il 2041:
+
+- a. dispositivi medici (apparecchi per la diagnostica a ultrasuoni, sistemi di diagnostica per immagini a risonanza magnetica, sistemi di diagnostica per immagini a raggi X, endoscopi flessibili e apparecchiature e impianti di radioterapia);
+- b. dispositivi per la diagnostica in vitro (analizzatori immunologici, analizzatori ematologici, sistemi di rilevamento mediante reazione a catena della polimerasi [test PCR], analizzatori genetici, analizzatori di chimica clinica, analizzatori di coagulazione del sangue, analizzatori delle urine).
+
+## Parte XII UV-328
+
+<sup>1</sup> La produzione e l’uso di UV-328 sono eliminati, salvo per le Parti che hanno notificato al Segretariato la loro intenzione di produrlo e/o usarlo, conformemente all’articolo 4.
+
+<sup>2</sup> Deroghe specifiche limitate alle applicazioni negli ambiti menzionati di seguito possono essere accordate relativamente alla produzione e all’uso di UV‑328 per pezzi di ricambio destinati ad articoli la cui fabbricazione implicava l’uso di questa sostanza, fino al termine della durata di vita di tali articoli oppure fino al 2044, a seconda di quale interviene prima:
+
+- a. veicoli a motore (automobili, motociclette, macchine agricole ed edili, autocarri industriali e tutti gli altri veicoli terrestri);
+- b. macchinari industriali fissi (quali gru a torre, betoniere e frantoi idraulici) utilizzati nei settori dell’agricoltura, della selvicoltura e dell’edilizia;
+- c. schermi a cristalli liquidi di strumenti di analisi, di misurazione, di controllo, di sorveglianza, di sperimentazione, di produzione e di ispezione (registratori, termometri a infrarossi, oscilloscopi a memoria digitale, apparecchi per radiografia ecc.) diversi da quelli medici.
+
+<sup>3</sup> Deroghe specifiche limitate alle applicazioni in ambito medico menzionate di seguito possono essere accordate relativamente all’uso di UV‑328 per pezzi di ricambio destinati ad articoli la cui fabbricazione implicava l’uso di questa sostanza, fino al termine della durata di vita di tali articoli, con riserva di un riesame da parte della Conferenza delle Parti entro il 2041:
+
+- a. schermi a cristalli liquidi di dispositivi medici e di diagnostica in vitro (apparecchi per la diagnostica a ultrasuoni, endoscopi flessibili, analizzatori immunologici, analizzatori di chimica clinica, analizzatori di coagulazione del sangue ecc.);
+
+b. schermi a cristalli liquidi di strumenti di analisi, di misurazione, di controllo, di sorveglianza, di sperimentazione, di produzione e di ispezione (registratori, termometri a infrarossi, oscilloscopi a memoria digitale, apparecchi per radiografia ecc.).
 
 Allegato B
 
@@ -981,7 +1022,6 @@ Lo scopo dell’esame è valutare se una sostanza chimica può, essendo trasport
 - e) esposizione a livello locale e, in particolare, in seguito al trasporto a lunga distanza nell’ambiente, comprese informazioni sulla biodisponibilità;
 - f) valutazioni o profili del rischio a livello nazionale e internazionale, informazioni sull’etichettatura e classi di rischio, se disponibili;
 - g) status della sostanza chimica ai sensi delle convenzioni internazionali.
-- [tab]
 
 Allegato F
 
@@ -1015,8 +1055,7 @@ Le possibili misure di controllo delle sostanze chimiche esaminate in vista di u
   - ii) costi;
 - e) accesso alle informazioni ed educazione del pubblico;
 - f) stato delle capacità di controllo e monitoraggio;
-- a) qualsiasi misura di controllo nazionale o regionale adottata, comprese informazioni sulle alternative e altre informazioni pertinenti concernenti la gestione dei rischi.
-- [tab]
+- g) qualsiasi misura di controllo nazionale o regionale adottata, comprese informazioni sulle alternative e altre informazioni pertinenti concernenti la gestione dei rischi.
 
 Allegato G
 
@@ -1346,7 +1385,7 @@ Campo d’applicazione il 13 maggio 2022
 | Yemen | 9 gennaio | 2004 | 17 maggio | 2004 |
 | Zambia | 7 luglio | 2006 | 5 ottobre | 2006 |
 | Zimbabwe | 1° marzo | 2012 | 30 maggio | 2012 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto interna-zionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: <br>http://treaties.un.org, oppure ottenuto presso la Direzione del diritto interna-zionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 | <sup>c</sup> Al Regno in Europa. |  |  |  |  |
