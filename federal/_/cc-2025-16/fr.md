@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/16"
 title: "Ordonnance du DFI du 23 décembre 2024 instituant un régime d’encouragement des maisons d’édition"
 lang: "fr"
-version: "2025-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250207/fr/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250207-fr-xml.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250226/fr/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250226-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI <br>instituant un régime d’encouragement des maisons d’édition
 
-du 23 décembre 2024 (État le 7 février 2025)
+du 23 décembre 2024 (État le 26 février 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -76,7 +76,7 @@ Ne peuvent bénéficier d’un soutien:
 
 ###### Art. 5 Chiffre d’affaires de référence et pondération
 
-<sup>1</sup> La contribution structurelle d’une maison d’édition se calcule sur la base de la moyenne de son chiffre d’affaires de référence pour les quatre dernières années.
+<sup>1</sup> La contribution structurelle d’une maison d’édition se calcule sur la base de la moyenne de son chiffre d’affaires de référence pour les trois dernières années.[^3]
 
 <sup>2</sup> Le chiffre d’affaires de référence correspond au chiffre d’affaires réalisé exclusivement dans les domaines de la littérature, de la poésie, de la bande dessinée, des livres pour enfants, de la littérature jeunesse, du théâtre, des essais et des ouvrages de non-fiction véhiculant une valeur culturelle.
 
@@ -125,7 +125,7 @@ Les bénéficiaires des contributions structurelles sont tenus:
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 13 mars 2020 instituant un régime d’encouragement des maisons d’édition[^3] est abrogée.
+L’ordonnance du DFI du 13 mars 2020 instituant un régime d’encouragement des maisons d’édition[^4] est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -133,4 +133,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2025.
 
 [^1]: RS 442.1
 [^2]: Erratum du 7 fév. 2025 (RO 2025 90).
-[^3]: [RO 2020 1171]
+[^3]: Erratum du 26 fév. 2025 (RO 2025 134).
+[^4]: [RO 2020 1171]
