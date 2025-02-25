@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2022-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20220524/it/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20220524-it-xml-5.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20250226/it/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20250226-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Protocollo<br>relativo all’Accordo di Madrid<br>per la registrazione internazi
 
 Concluso a Madrid il 27 giugno 1989<br>Approvato dall’Assemblea federale il 1° ottobre 1996[^1]<br>Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997<br>Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 24 maggio 2022)
+(Stato 26 febbraio 2025)
 
 # Elenco degli articoli del Protocollo
 
@@ -350,9 +350,9 @@ Per ciò che concerne le parti contraenti, le finanze dell’Unione sono regolat
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 maggio 2022
+Campo d’applicazione il 26 febbraio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 26 marzo | 2018 A | 26 giugno | 2018 |
 | Albania | 30 aprile | 2003 A | 30 luglio | 2003 |
@@ -365,6 +365,7 @@ Campo d’applicazione il 24 maggio 2022
 | Bahrein* | 15 settembre | 2005 A | 15 dicembre | 2005 |
 | Belarus* | 18 ottobre | 2001 A | 18 gennaio | 2002 |
 | Belgio* | 22 dicembre | 1997 | 1° aprile | 1998 |
+| Belize* | 24 novembre | 2022 A | 24 febbraio | 2023 |
 | Bhutan | 4 maggio | 2000 A | 4 agosto | 2000 |
 | Bosnia ed Erzegovina | 27 ottobre | 2008 A | 27 gennaio | 2009 |
 | Botswana | 5 settembre | 2006 A | 5 dicembre | 2006 |
@@ -373,7 +374,7 @@ Campo d’applicazione il 24 maggio 2022
 | Bulgaria* | 2 luglio | 2001 A | 2 ottobre | 2001 |
 | Cambogia* | 5 marzo | 2015 A | 5 giugno | 2015 |
 | Canada* | 17 marzo | 2019 A | 17 giugno | 2019 |
-| Capo Verde | 6 aprile | 2022 A | 6 luglio | 2022 |
+| Capo Verde* | 6 aprile | 2022 A | 6 luglio | 2022 |
 | Ceca, Repubblica | 25 giugno | 1996 A | 25 settembre | 1996 |
 | Cile* | 4 aprile | 2022 A | 4 luglio | 2022 |
 | Cina* <sup>a</sup> | 1° settembre | 1995 A | 1° dicembre | 1995 |
@@ -422,6 +423,7 @@ Campo d’applicazione il 24 maggio 2022
 | Malawi* | 25 settembre | 2018 A | 25 dicembre | 2018 |
 | Malaysia* <sup>a</sup> | 27 settembre | 2019 A | 27 dicembre | 2019 |
 | Marocco* | 8 luglio | 1999 | 8 ottobre | 1999 |
+| Maurizio* | 6 febbraio | 2023 A | 6 maggio | 2023 |
 | Messico* | 19 novembre | 2012 A | 19 febbraio | 2013 |
 | Moldova* | 1° settembre | 1997 A | 1° dicembre | 1997 |
 | Monaco | 27 giugno | 1996 | 27 settembre | 1996 |
@@ -440,6 +442,7 @@ Campo d’applicazione il 24 maggio 2022
 | Pakistan* | 24 febbraio | 2021 A | 24 maggio | 2021 |
 | Polonia* | 4 dicembre | 1996 A | 4 marzo | 1997 |
 | Portogallo | 20 dicembre | 1996 | 20 marzo | 1997 |
+| Qatar* | 3 maggio | 2024 A | 3 agosto | 2024 |
 | Regno Unito* | 6 aprile | 1995 | 1° dicembre | 1995 |
 | Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
 | Guernesey* | 1° ottobre | 2020 | 1° ottobre | 2021 |
@@ -474,7 +477,7 @@ Campo d’applicazione il 24 maggio 2022
 | Vietnam* | 11 aprile | 2006 A | 11 luglio | 2006 |
 | Zambia* | 15 agosto | 2001 A | 15 novembre | 2001 |
 | Zimbabwe* | 11 dicembre | 2014 A | 11 marzo | 2015 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.<sup>b</sup> Applicabile ai dipartimenti e territori d’oltremare.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/registration/<br>madrid_protocol/index.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.<sup>b</sup> Applicabile ai dipartimenti e territori d’oltremare.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 Riserve e dichiarazioni
 

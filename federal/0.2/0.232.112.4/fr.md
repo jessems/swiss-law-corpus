@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2022-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20220524/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20220524-fr-xml-5.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20250226/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20250226-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> février 199
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 1997
 
-(État le 24 mai 2022)
+(État le 26 février 2025)
 
 # Liste des articles du Protocole
 
@@ -358,9 +358,9 @@ En ce qui concerne les parties contractantes, les finances de l’Union sont ré
 
 (Suivent les signatures)
 
-Champ d’application le 24 mai 2022
+Champ d’application le 26 février 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 26 mars | 2008 A | 26 juin | 2018 |
 | Albanie | 30 avril | 2003 A | 30 juillet | 2003 |
@@ -374,6 +374,7 @@ Champ d’application le 24 mai 2022
 | Bahreïn* | 15 septembre | 2005 A | 15 décembre | 2005 |
 | Bélarus* | 18 octobre | 2001 A | 18 janvier | 2002 |
 | Belgique* | 22 décembre | 1997 | 1<sup>er</sup> avril | 1998 |
+| Belize* | 24 novembre | 2022 A | 24 février | 2023 |
 | Bhoutan | 4 mai | 2000 A | 4 août | 2000 |
 | Bosnie et Herzégovine | 27 octobre | 2008 A | 27 janvier | 2009 |
 | Botswana | 5 septembre | 2006 A | 5 décembre | 2006 |
@@ -382,7 +383,7 @@ Champ d’application le 24 mai 2022
 | Bulgarie* | 2 juillet | 2001 A | 2 octobre | 2001 |
 | Cambodge* | 5 mars | 2015 A | 5 juin | 2015 |
 | Canada* | 17 mars | 2019 A | 17 juin | 2019 |
-| Cap-Vert | 6 avril | 2022 A | 6 juillet | 2022 |
+| Cap-Vert* | 6 avril | 2022 A | 6 juillet | 2022 |
 | Chili* | 4 avril | 2022 A | 4 juillet | 2022 |
 | Chine* <sup>a</sup> | 1<sup>er</sup> septembre | 1995 A | 1<sup>er</sup> décembre | 1995 |
 | Chypre | 4 août | 2003 A | 4 novembre | 2003 |
@@ -431,6 +432,7 @@ Champ d’application le 24 mai 2022
 | Malaisie* | 27 septembre | 2018 A | 27 décembre | 2018 |
 | Malawi* | 25 septembre | 2018 A | 25 décembre | 2018 |
 | Maroc* | 8 juillet | 1999 | 8 octobre | 1999 |
+| Maurice* | 6 février | 2023 A | 6 mai | 2023 |
 | Mexique* | 19 novembre | 2012 A | 19 février | 2013 |
 | Moldova* | 1<sup>er</sup> septembre | 1997 A | 1<sup>er</sup> décembre | 1997 |
 | Monaco | 27 juin | 1996 | 27 septembre | 1996 |
@@ -441,7 +443,7 @@ Champ d’application le 24 mai 2022
 | Norvège* | 29 décembre | 1995 A | 29 mars | 1996 |
 | Nouvelle-Zélande* <sup>c</sup> | 10 septembre | 2012 A | 10 décembre | 2012 |
 | Oman* | 16 juillet | 2007 A | 16 octobre | 2007 |
-| Organisation africaine de la propriété intellectuelle (OAPI)* | 5 décembre | 2014 A | 5 mars | 2015 |
+| Organisation africaine de la <br> propriété intellectuelle (OAPI)* | 5 décembre | 2014 A | 5 mars | 2015 |
 | Ouzbékistan* | 27 septembre | 2006 A | 27 décembre | 2006 |
 | Pakistan* | 24 février | 2021 A | 24 mai | 2021 |
 | Pays-Bas* | 28 novembre | 1997 | 1<sup>er</sup> avril | 1998 |
@@ -451,6 +453,7 @@ Champ d’application le 24 mai 2022
 | Philippines* | 25 avril | 2012 A | 25 juillet | 2012 |
 | Pologne* | 4 décembre | 1996 A | 4 mars | 1997 |
 | Portugal | 20 décembre | 1996 | 20 mars | 1997 |
+| Qatar* | 3 mai | 2024 A | 3 août | 2024 |
 | République tchèque | 25 juin | 1996 A | 25 septembre | 1996 |
 | Roumanie | 28 avril | 1998 | 28 juillet | 1998 |
 | Royaume-Uni* | 6 avril | 1995 | 1<sup>er</sup> décembre | 1995 |
@@ -482,7 +485,7 @@ Champ d’application le 24 mai 2022
 | Vietnam* | 11 avril | 2006 A | 11 juillet | 2006 |
 | Zambie* | 15 août | 2001 A | 15 novembre | 2001 |
 | Zimbabwe* | 11 décembre | 2014 A | 11 mars | 2015 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Non applicable à la région administrative spéciale de Hong Kong et à la région administrative spéciale de Macao.<sup>b</sup> Applicable aux départements et territoires d’outre-mer.<sup>c</sup> Le Protocole ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/treaties/fr/registration/madrid_protocol/index.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Non applicable à la région administrative spéciale de Hong Kong et à la région administrative spéciale de Macao.<sup>b</sup> Applicable aux départements et territoires d’outre-mer.<sup>c</sup> Le Protocole ne s’applique pas au Tokélaou. |  |  |  |  |
 
 Réserves et déclarations
 
