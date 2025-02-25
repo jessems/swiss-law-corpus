@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/16"
 title: "Ordinanza del DFI del 23 dicembre 2024 concernente il regime di promozione in favore delle case editrici"
 lang: "it"
-version: "2025-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250207/it/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250207-it-xml.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/16/20250226/it/xml/fedlex-data-admin-ch-eli-cc-2025-16-20250226-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI <br>concernente il regime di promozione in favore delle case editrici
 
-del 23 dicembre 2024 (Stato 7 febbraio 2025)
+del 23 dicembre 2024 (Stato 26 febbraio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -76,7 +76,7 @@ Sono escluse dalla promozione:
 
 ###### Art. 5 Cifra d’affari di riferimento e sua ponderazione
 
-<sup>1</sup> La base per il calcolo dei contributi strutturali di una casa editrice è la media delle sue cifre d’affari di riferimento degli ultimi quattro anni.
+<sup>1</sup> La base per il calcolo dei contributi strutturali di una casa editrice è la media delle sue cifre d’affari di riferimento degli ultimi tre anni.[^3]
 
 <sup>2</sup> La cifra d’affari di riferimento è il fatturato relativo esclusivamente ai generi narrativa, poesia, fumetti, libri per bambini e ragazzi, teatro, saggistica e opere non finzionali che veicolano un valore culturale.
 
@@ -125,7 +125,7 @@ I beneficiari di contributi strutturali sono tenuti a:
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 13 marzo 2020[^3] concernente il regime di promozione in favore delle case editrici è abrogata.
+L’ordinanza del DFI del 13 marzo 2020[^4] concernente il regime di promozione in favore delle case editrici è abrogata.
 
 ###### Art. 10 Entrata in vigore
 
@@ -133,4 +133,5 @@ La presente ordinanza entra in vigore il 1° febbraio 2025.
 
 [^1]: RS 442.1
 [^2]: La correzione del 7 feb. 2025 concerne soltanto i testi tedesco e francese (RU 2025 90).
-[^3]: [RU 2020 1171]
+[^3]: Correzione del 26 feb. 2025 (RU 2025 134).
+[^4]: [RU 2020 1171]
