@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convention du 15 décembre 1950 portant création d'un conseil de coopération douanière (avec annexe et protocole)"
 lang: "fr"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20220201-fr-xml-2.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20250226/fr/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20250226-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>portant création d’un conseil de coopération douanière
 
 Conclue à Bruxelles le 15 décembre 1950<br>Approuvée par l’Assemblée fédérale le 18 juin 1952[^1]<br>Instrument d’adhésion déposé par la Suisse le 19 décembre 1952<br>Entrée en vigueur pour la Suisse le 19 décembre 1952
 
-(Etat le 1<sup>er</sup> février 2022)
+(État le 26 février 2025)
 
 Les Gouvernements signataires de la présente Convention,
 
@@ -355,13 +355,9 @@ Fait à Bruxelles, le 15 décembre 1950 en langue française et en langue anglai
 
 (Suivent les signatures)
 
-Champ d’application le 1
+Champ d’application le 26 février 2025
 
-er
-
-février 2022
-
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 10 août | 2004 A | 10 août | 2004 |
 | Afrique du Sud | 24 mars | 1964 A | 24 mars | 1964 |
@@ -370,6 +366,7 @@ février 2022
 | Allemagne | 4 novembre | 1952 | 4 novembre | 1952 |
 | Andorre | 3 septembre | 1998 A | 3 septembre | 1998 |
 | Angola | 26 septembre | 1990 A | 26 septembre | 1990 |
+| Antigua-et-Barbuda | 10 avril | 2017 A | 10 avril | 2017 |
 | Arabie Saoudite | 8 mai | 1973 A | 8 mai | 1973 |
 | Argentine | 1<sup>er</sup> juillet | 1968 A | 1<sup>er</sup> juillet | 1968 |
 | Arménie | 30 juin | 1992 A | 30 juin | 1992 |
@@ -384,7 +381,6 @@ février 2022
 | Belgique | 11 décembre | 1952 | 11 décembre | 1952 |
 | Belize | 22 avril | 2008 A | 22 avril | 2008 |
 | Bénin | 9 novembre | 1998 A | 9 novembre | 1998 |
-| Bermudes <sup>a</sup> | 13 juillet | 1990 | 13 juillet | 1990 |
 | Bhoutan | 12 février | 2002 A | 12 février | 2002 |
 | Bolivie | 14 août | 1997 A | 14 août | 1997 |
 | Bosnie et Herzégovine | 4 juillet | 2008 A | 4 juillet | 2008 |
@@ -440,6 +436,7 @@ février 2022
 | Haïti | 31 janvier | 1958 A | 31 janvier | 1958 |
 | Honduras | 8 décembre | 2005 A | 8 décembre | 2005 |
 | Hongrie | 16 septembre | 1968 A | 16 septembre | 1968 |
+| Îles Salomon | 26 janvier | 2023 A | 26 janvier | 2023 |
 | Inde | 15 février | 1971 A | 15 février | 1971 |
 | Indonésie | 30 avril | 1957 A | 30 avril | 1957 |
 | Iran | 16 octobre | 1959 A | 16 octobre | 1959 |
@@ -491,6 +488,7 @@ février 2022
 | Ouganda | 3 novembre | 1964 A | 3 novembre | 1964 |
 | Ouzbékistan | 28 juillet | 1992 A | 28 juillet | 1992 |
 | Pakistan | 16 novembre | 1955 A | 16 novembre | 1955 |
+| Palaos | 2 février | 2024 A | 2 février | 2024 |
 | Palestine | 24 mars | 2015 A | 24 mars | 2015 |
 | Panama | 8 mars | 1996 A | 8 mars | 1996 |
 | Papouasie-Nouvelle-Guinée | 18 mars | 2002 A | 18 mars | 2002 |
@@ -509,6 +507,7 @@ février 2022
 | République tchèque | 1<sup>er</sup> janvier | 1993 A | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 15 janvier | 1969 A | 15 janvier | 1969 |
 | Royaume-Uni | 12 septembre | 1952 | 4 novembre | 1952 |
+| Bermudes <sup>a</sup> | 13 juillet | 1990 | 13 juillet | 1990 |
 | Russie | 8 juillet | 1991 A | 8 juillet | 1991 |
 | Rwanda | 3 mars | 1964 A | 3 mars | 1964 |
 | Sainte-Lucie | 12 mai | 2005 A | 12 mai | 2005 |
@@ -548,7 +547,7 @@ février 2022
 | Yémen | 1<sup>er</sup> juillet | 1993 A | 1<sup>er</sup> juillet | 1993 |
 | Zambie | 27 septembre | 1978 A | 27 septembre | 1978 |
 | Zimbabwe | 19 mars | 1981 A | 19 mars | 1981 |
-| <sup>*</sup> Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Admission selon l’art. Il a) ii) de la convention.<sup>b</sup> Du 13 juillet 1987 au 30 juin 1997, la Convention était applicable à Hong Kong <br>sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir <br>du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) <br>de la République populaire de Chine.<sup>c</sup> Du 7 juillet 1993 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Admission selon l’art. Il a) ii) de la convention.<sup>b</sup> Du 13 juillet 1987 au 30 juin 1997, la Convention était applicable à Hong Kong <br>sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir <br>du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) <br>de la République populaire de Chine.<sup>c</sup> Du 7 juillet 1993 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. |  |  |  |  |
 
 [^1]: RO 1953 41
 [^2]: RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet le 31 déc. 1988 (RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).

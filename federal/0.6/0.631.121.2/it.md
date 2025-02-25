@@ -4,14 +4,14 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20220201-it-xml-2.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20250226/it/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20250226-it-xml-2.xml"
 format: "akn"
 ---
 
 0.631.121.2
 
-RU **1953**42; FF **1952** I 525 ediz. ted. 533 ediz. franc.
+<sup></sup>RU **1953**42; FF **1952** I 525 ediz. ted. 533 ediz. franc.
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione<br>che istituisce un consiglio<br>di cooperazione doganale
 
 Conchiusa a Bruxelles il 15 dicembre 1950<br>Approvata dall’Assemblea federale il 18 giugno 1952[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952<br>Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-(Stato 1° febbraio 2022)
+(Stato 26 febbraio 2025)
 
 I Governi firmatari della presente Convenzione,
 
@@ -110,7 +110,7 @@ Il Consiglio è assistito da un Comitato tecnico permanente e da un Segretario g
 
 - a. – Sul territorio di ciascun Membro il Consiglio gode della capacità giuridica necessaria all’esercizio delle sue funzioni come è definita nell’Allegato alla presente Convenzione;
 - b. – il Consiglio, i rappresentanti dei suoi Membri, i consiglieri e i periti designati a coadiuvarli, e i funzionari del Consiglio godono dei privilegi e delle immunità contemplate in detto Allegato;
-- d. – quest’ultimo costituisce parte integrante della presente Convenzione e qualsiasi riferimento alla Convenzione deve intendersi come riferito anche all’Allegato.
+- c. – quest’ultimo costituisce parte integrante della presente Convenzione e qualsiasi riferimento alla Convenzione deve intendersi come riferito anche all’Allegato.
 
 ###### Art. XIV
 
@@ -355,15 +355,16 @@ Fatto a Bruxelles, il 15 dicembre 1950, in un solo esemplare, nelle lingue franc
 
 (Seguono le firme)
 
-Campo d’applicazione il 1° febbraio 2022
+Campo d’applicazione il 26 febbraio 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 10 agosto | 2004 A | 10 agosto | 2004 |
 | Albania | 31 agosto | 1992 A | 31 agosto | 1992 |
 | Algeria | 19 dicembre | 1966 A | 19 dicembre | 1966 |
 | Andorra | 3 settembre | 1998 A | 3 settembre | 1998 |
 | Angola | 26 settembre | 1990 A | 26 settembre | 1990 |
+| Antigua e Barbuda | 10 aprile | 2017 A | 10 aprile | 2017 |
 | Arabia Saudita | 8 maggio | 1973 A | 8 maggio | 1973 |
 | Argentina | 1° luglio | 1968 A | 1° luglio | 1968 |
 | Armenia | 30 giugno | 1992 A | 30 giugno | 1992 |
@@ -445,6 +446,7 @@ Campo d’applicazione il 1° febbraio 2022
 | Iraq | 6 giugno | 1990 A | 6 giugno | 1990 |
 | Irlanda | 23 settembre | 1952 A | 4 novembre | 1952 |
 | Islanda | 15 febbraio | 1971 | 15 febbraio | 1971 |
+| Isole Salomone | 26 gennaio | 2023 A | 26 gennaio | 2023 |
 | Israele | 23 maggio | 1958 A | 23 maggio | 1958 |
 | Italia | 20 novembre | 1952 | 20 novembre | 1952 |
 | Kazakstan | 30 giugno | 1992 A | 30 giugno | 1992 |
@@ -489,6 +491,7 @@ Campo d’applicazione il 1° febbraio 2022
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 1° luglio | 2001 | 1° luglio | 2001 |
 | Sint Maarten | 1° luglio | 2001 | 1° luglio | 2001 |
 | Pakistan | 16 novembre | 1955 A | 16 novembre | 1955 |
+| Palau | 2 febbraio | 2024 A | 2 febbraio | 2024 |
 | Palestina | 24 marzo | 2015 A | 24 marzo | 2015 |
 | Panama | 8 marzo | 1996 A | 8 marzo | 1996 |
 | Papua Nuova Guinea | 18 marzo | 2002 A | 18 marzo | 2002 |
@@ -544,7 +547,7 @@ Campo d’applicazione il 1° febbraio 2022
 | Yemen | 1° luglio | 1993 A | 1° luglio | 1993 |
 | Zambia | 27 settembre | 1978 A | 27 settembre | 1978 |
 | Zimbabwe | 19 marzo | 1981 A | 19 marzo | 1981 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Ammissione giusta l’art. II a) ii) della Conv.<sup>b</sup> Dal 13 lug. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<sup>c</sup> Dal 7 lug. 1993 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Ammissione giusta l’art. II a) ii) della Conv.<sup>b</sup> Dal 13 lug. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<sup>c</sup> Dal 7 lug. 1993 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. |  |  |  |  |
 
 [^1]: RU 1953 41
 [^2]: RU 1960 307. La Svizzera ha denunciato questa conv. con effetto dal 31 dic. 1988 (RU 1988 1299). Vedi ora la Conv. internazionale del 14 giu. 1983 sul sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
