@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2022-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20220524/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20220524-de-xml-5.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20250226/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20250226-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>zum Madrider Abkommen über die <br>internationale Registrierung v
 
 Abgeschlossen in Madrid am 27. Juni 1989 <br>Von der Bundesversammlung genehmigt am 1. Oktober 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997 <br>In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 24. Mai 2022)
+(Stand am 26. Februar 2025)
 
 # Verzeichnis der Artikel des Protokolls
 
@@ -357,12 +357,12 @@ Soweit die Vertragsparteien betroffen sind, werden die Finanzen des Verbands nac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. Mai 2022
+Geltungsbereich am 26. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 26. März | 2018 B | 26. Juni | 2018 |
-| Afrikanische Organisation für Geistiges Eigentum (OAPI) * | 5. Dezember | 2014 B | 5. März | 2015 |
+| Afrikanische Organisation für Geistiges Eigentum (OAPI)* | 5. Dezember | 2014 B | 5. März | 2015 |
 | Ägypten | 3. Juni | 2009 | 3. September | 2009 |
 | Albanien | 30. April | 2003 B | 30. Juli | 2003 |
 | Algerien* | 31. Juli | 2015 B | 31. Oktober | 2015 |
@@ -373,6 +373,7 @@ Geltungsbereich am 24. Mai 2022
 | Bahrain* | 15. September | 2005 B | 15. Dezember | 2005 |
 | Belarus* | 18. Oktober | 2001 B | 18. Januar | 2002 |
 | Belgien* | 22. Dezember | 1997 | 1. April | 1998 |
+| Belize* | 24. November | 2022 B | 24. Februar | 2023 |
 | Bhutan | 4. Mai | 2000 B | 4. August | 2000 |
 | Bosnien und Herzegowina | 27. Oktober | 2008 B | 27. Januar | 2009 |
 | Botsuana | 5. September | 2006 B | 5. Dezember | 2006 |
@@ -405,8 +406,9 @@ Geltungsbereich am 24. Mai 2022
 | Japan* | 14. Dezember | 1999 B | 14. März | 2000 |
 | Kambodscha* | 5. März | 2015 B | 5. Juni | 2015 |
 | Kanada* | 17. März | 2019 B | 17. Juni | 2019 |
-| Kap Verde | 6. April | 2022 B | 6. Juli | 2022 |
+| Kap Verde* | 6. April | 2022 B | 6. Juli | 2022 |
 | Kasachstan | 8. September | 2010 B | 8. Dezember | 2010 |
+| Katar* | 3. Mai | 2024 B | 3. August | 2024 |
 | Kenia* | 26. März | 1998 B | 26. Juni | 1998 |
 | Kolumbien* | 29. Mai | 2012 B | 29. August | 2012 |
 | Kirgisistan* | 17. März | 2004 B | 17. Juni | 2004 |
@@ -425,6 +427,7 @@ Geltungsbereich am 24. Mai 2022
 | Malawi* | 25. September | 2018 B | 25. Dezember | 2018 |
 | Malaysia* | 27. September | 2019 B | 27. Dezember | 2019 |
 | Marokko* | 8. Juli | 1999 | 8. Oktober | 1999 |
+| Mauritius* | 6. Februar | 2023 B | 6. Mai | 2023 |
 | Mexiko* | 19. November | 2012 B | 19. Februar | 2013 |
 | Moldau* | 1. September | 1997 B | 1. Dezember | 1997 |
 | Monaco | 27. Juni | 1996 | 27. September | 1996 |
@@ -481,7 +484,7 @@ Geltungsbereich am 24. Mai 2022
 | Insel Man* | 6. April | 1995 | 1. Dezember | 1995 |
 | Vietnam* | 11. April | 2006 B | 11. Juli | 2006 |
 | Zypern | 4. August | 2003 B | 4. November | 2003 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.<sup>b</sup> Anwendbar auf die Überseedepartemente und -territorien.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/registration/madrid_protocol/index.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.<sup>b</sup> Anwendbar auf die Überseedepartemente und -territorien.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
