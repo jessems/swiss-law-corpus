@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
 lang: "de"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20220201/de/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20220201-de-xml-2.xml"
+version: "2025-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20250226/de/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20250226-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Konvention <br>betreffend die Gründung eines Rates <br>für die Zusammenarbeit 
 
 Abgeschlossen in Brüssel am 15. Dezember 1950 <br>Von der Bundesversammlung genehmigt am 18. Juni 1952[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952 <br>In Kraft getreten für die Schweiz am 19. Dezember 1952
 
-(Stand am 1. Februar 2022)
+(Stand am 26. Februar 2025)
 
 Die Signatarstaaten vorliegender Konvention,
 
@@ -355,7 +355,7 @@ Ausgefertigt in Brüssel, am 15. Dezember 1950, in einem einzigen Exemplar in fr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. Februar 2022
+Geltungsbereich am 26. Februar 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -365,6 +365,7 @@ Geltungsbereich am 1. Februar 2022
 | Algerien | 19. Dezember | 1966 B | 19. Dezember | 1966 |
 | Andorra | 3. September | 1998 B | 3. September | 1998 |
 | Angola | 26. September | 1990 B | 26. September | 1990 |
+| Antigua und Barbuda | 10. April | 2017 B | 10. April | 2017 |
 | Äquatorialguinea | 22. Dezember | 2021 B | 22. Dezember | 2021 |
 | Argentinien | 1. Juli | 1968 B | 1. Juli | 1968 |
 | Armenien | 30. Juni | 1992 B | 30. Juni | 1992 |
@@ -379,7 +380,7 @@ Geltungsbereich am 1. Februar 2022
 | Belgien | 11. Dezember | 1952 | 11. Dezember | 1952 |
 | Belize | 22. April | 2008 B | 22. April | 2008 |
 | Benin | 9. November | 1998 B | 9. November | 1998 |
-| Bermuda<sup>a</sup> | 13. Juli | 1990 | 13. Juli | 1990 |
+| Bermuda <sup>a</sup> | 13. Juli | 1990 | 13. Juli | 1990 |
 | Bhutan | 12. Februar | 2002 B | 12. Februar | 2002 |
 | Bolivien | 14. August | 1997 B | 14. August | 1997 |
 | Bosnien und Herzegowina | 4. Juli | 2008 B | 4. Juli | 2008 |
@@ -391,8 +392,8 @@ Geltungsbereich am 1. Februar 2022
 | Burundi | 20. Oktober | 1964 B | 20. Oktober | 1964 |
 | Chile | 1. Juli | 1966 B | 1. Juli | 1966 |
 | China | 18. Juli | 1983 B | 18. Juli | 1983 |
-| [tab]Hongkong <sup>a</sup> <sup>b</sup> | 1. Juli | 1987 | 1. Juli | 1987 |
-| [tab]Macau <sup>a</sup> <sup>c</sup> | 7. Juli | 1993 | 7. Juli | 1993 |
+| Hongkong <sup>a</sup> <sup>b</sup> | 1. Juli | 1987 | 1. Juli | 1987 |
+| Macau <sup>a</sup> <sup>c</sup> | 7. Juli | 1993 | 7. Juli | 1993 |
 | Costa Rica | 29. August | 2001 B | 29. August | 2001 |
 | Côte d’Ivoire | 2. September | 1963 B | 2. September | 1963 |
 | Dänemark | 19. Oktober | 1951 | 4. November | 1952 |
@@ -475,9 +476,9 @@ Geltungsbereich am 1. Februar 2022
 | Neuseeland | 16. Mai | 1963 B | 16. Mai | 1963 |
 | Nicaragua | 24. September | 1998 B | 24. September | 1998 |
 | Niederlande | 23. Januar | 1953 | 23. Januar | 1953 |
-| [tab] Curaçao | 1. Juli | 2001 | 1. Juli | 2001 |
-| [tab] Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 1. Juli | 2001 | 1. Juli | 2001 |
-| [tab] Sint Maarten | 1. Juli | 2001 | 1. Juli | 2001 |
+| Curaçao | 1. Juli | 2001 | 1. Juli | 2001 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 1. Juli | 2001 | 1. Juli | 2001 |
+| Sint Maarten | 1. Juli | 2001 | 1. Juli | 2001 |
 | Niger | 1. Juli | 1981 B | 1. Juli | 1981 |
 | Nigeria | 21. August | 1963 B | 21. August | 1963 |
 | Nordmazedonien | 1. Juli | 1994 B | 1. Juli | 1994 |
@@ -486,6 +487,7 @@ Geltungsbereich am 1. Februar 2022
 | Österreich | 21. Januar | 1953 B | 21. Januar | 1953 |
 | Pakistan | 16. November | 1955 B | 16. November | 1955 |
 | Palästina | 24. März | 2015 B | 24. März | 2015 |
+| Palau | 2. Februar | 2024 B | 2. Februar | 2024 |
 | Panama | 8. März | 1996 B | 8. März | 1996 |
 | Papua-Neuguinea | 18. März | 2002 B | 18. März | 2002 |
 | Paraguay | 3. Oktober | 1969 B | 3. Oktober | 1969 |
@@ -496,6 +498,7 @@ Geltungsbereich am 1. Februar 2022
 | Ruanda | 3. März | 1964 B | 3. März | 1964 |
 | Rumänien | 15. Januar | 1969 B | 15. Januar | 1969 |
 | Russland | 8. Juli | 1991 B | 8. Juli | 1991 |
+| Salomoninseln | 26. Januar | 2023 B | 26. Januar | 2023 |
 | Sambia | 27. September | 1978 B | 27. September | 1978 |
 | Samoa | 1. Oktober | 2001 B | 1. Oktober | 2001 |
 | São Tomé und Príncipe | 23. September | 2009 B | 23. September | 2009 |
@@ -544,10 +547,7 @@ Geltungsbereich am 1. Februar 2022
 | Vietnam | 1. Juli | 1993 B | 1. Juli | 1993 |
 | Zentralafrikanische Republik | 28. Juli | 1986 B | 28. Juli | 1986 |
 | Zypern | 31. August | 1967 B | 31. August | 1967 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup> Zulassung gemäss Art. II a) ii) der Konv. |  |  |  |  |
-| <sup>b</sup> Vom 13. Juli 1987 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. |  |  |  |  |
-| <sup>c</sup> Vom 7. Juli 1993 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Zulassung gemäss Art. II a) ii) der Konv.<sup>b</sup> Vom 13. Juli 1987 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. <sup>c</sup> Vom 7. Juli 1993 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. |  |  |  |  |
 
 [^1]: AS 1953 41
 [^2]: AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt (AS 1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
