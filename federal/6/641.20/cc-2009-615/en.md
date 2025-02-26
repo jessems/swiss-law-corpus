@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Federal Act of 12 June 2009 on Value Added Tax (Value Added Tax Act, VAT Act)"
 short: "VAT Act"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250101-en-xml-1.xml"
+version: "2025-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250227/en/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250227-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Value Added Tax
 
 (Value Added Tax Act, VAT Act)
 
-of 12 June 2009 (Status as of 1 January 2025)
+of 12 June 2009 (Status as of 27 February 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1860,7 +1860,7 @@ If goods are supplied from abroad to Switzerland that are exempt from import tax
 [^32]: SR 313.0
 [^33]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^34]: Inserted by No I of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 438; BBl 2021 2363).
-[^35]: Inserted by No I of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 438; BBl 2021 2363).
+[^35]: Inserted by No I of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 438; BBl 2021 2363). The correction by the Federal Assembly Drafting Committee, published on 27 Feb. 2025, relates to the Italian text only (AS 2025 135).
 [^36]: Inserted by No I of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 438; BBl 2021 2363).
 [^37]: Amended by No I of the FA of 16 June 2023, in force since 1 Jan. 2025 (AS 2024 438; BBl 2021 2363).
 [^38]: SR 783.0

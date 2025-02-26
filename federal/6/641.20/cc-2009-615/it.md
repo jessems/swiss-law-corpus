@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250101-it-xml-5.xml"
+version: "2025-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250227/it/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250227-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>concernente l’imposta sul valore aggiunto
 
 (Legge sull’IVA, LIVA)
 
-del 12 giugno 2009 (Stato 1° gennaio 2025)
+del 12 giugno 2009 (Stato 27 febbraio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 130 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 25 giugno 2008[^2],
+visto l’articolo 130 della Costituzione federale[^1]; visto il messaggio del Consiglio federale del 25 giugno 2008[^2],
 
 decreta:
 
@@ -282,7 +282,7 @@ In mancanza di prestazione, non sono segnatamente considerati controprestazione:
 - k. i rimborsi, i contributi e gli aiuti finanziari ricevuti per la fornitura di beni all’estero esente dall’imposta in virtù dell’articolo 23 capoverso 2 numero 1;
 - l. gli emolumenti, i contributi o altri pagamenti ricevuti per attività sovrane.
 
-<sup>3</sup> Se una collettività pubblica designa espressamente come sussidio o altro contributo di diritto pubblico i mezzi finanziari da essa versati, tali mezzi sono considerati sussidi o altri contributi di diritto pubblico ai sensi del capoverso 2 lettera a.[^37]
+<sup>3</sup> Se una collettività pubblica indica espressamente al beneficiario che i mezzi finanziari da essa versatigli costituiscono un sussidio o un altro contributo di diritto pubblico, tali mezzi sono considerati un sussidio o altro contributo di diritto pubblico ai sensi del capoverso 2 lettera a.[^37]
 
 ###### Art. 19 Pluralità di prestazioni
 
@@ -1825,232 +1825,232 @@ In caso di fornitura in territorio svizzero di beni provenienti dall’estero ch
 [^1]: RS 101
 [^2]: FF 2008 6033
 [^3]: RU 2009 7129
-[^4]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^4]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^5]: RS 631.0
-[^6]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^7]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^8]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^9]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^6]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^7]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^8]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^9]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^10]: In quanto successore nel diritto del Comune di Tschlin, a partire dal 1° gen. 2013 Valsot deve versare alla Confederazione la compensazione per le forniture esonerate effettuate sulla sua parte del territorio delle enclavi doganali (RU 2012 3551).
-[^11]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^12]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^13]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^14]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^15]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018, la lett. b entra in 1° gen. 2019 (RU 2017 3575; FF 2015 2161).
-[^16]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^17]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^11]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^12]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^13]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^14]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^15]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018, la lett. b entra in 1° gen. 2019 (RU 2017 3575; FF 2015 2161).
+[^16]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^17]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^18]: RU 2009 7129
-[^19]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^20]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^21]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^22]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^23]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^24]: Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10). Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^25]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^26]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^27]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^28]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^29]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^30]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^31]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^32]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^33]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^19]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^20]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^21]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^22]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^23]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^24]: Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10). Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^25]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^26]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^27]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^28]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^29]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^30]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^31]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^32]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^33]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^34]: RS 313.0
-[^35]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^36]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^37]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^38]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^39]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^35]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^36]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^37]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363). Correzione della CdR dell’AF del 19 feb. 2025, pubblicata il 27 feb. 2025 (RU 2025 135).
+[^38]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^39]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^40]: RS 783.0
-[^41]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^41]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^42]: RU 2011 2423
-[^43]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^44]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^45]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^46]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^47]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^48]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^49]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^50]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^51]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^43]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^44]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^45]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^46]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^47]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^48]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^49]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^50]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^51]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^52]: RS 231.1
-[^53]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^54]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^55]: Nuovo testo giusta l’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^53]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^54]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^55]: Nuovo testo giusta l’all. cifra II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^56]: RS 951.31
 [^57]: RS 954.1
-[^58]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^58]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^59]: RS 831.40
 [^60]: RU 2009 7129
-[^61]: Nuovo testo giusta l’all. n. II 4 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^61]: Nuovo testo giusta l’all. cifra II 4 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 [^62]: RS 935.51
-[^63]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^64]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161). La correzione della Commissione di redazione dell’AF del 31 ago. 2017, pubblicata il 12 set. 2017, concerne soltanto il testo francese (RU 2017 4857).
-[^65]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^66]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^67]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^68]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^63]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^64]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161). La correzione della Commissione di redazione dell’AF del 31 ago. 2017, pubblicata il 12 set. 2017, concerne soltanto il testo francese (RU 2017 4857).
+[^65]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^66]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^67]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^68]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^69]: RU 2009 7129
-[^70]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^71]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^72]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^73]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^74]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^75]: Nuovo testo giusta il n. I 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^70]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^71]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^72]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^73]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^74]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^75]: Nuovo testo giusta la cifra I 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^76]: RS 631.0
-[^77]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^77]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^78]: RU 2010 1469
-[^79]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^80]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^81]: Introdotta dal n. I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
-[^82]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^79]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^80]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^81]: Introdotta dalla cifra I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
+[^82]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^83]: RS 632.10 all.
-[^84]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^84]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^85]: RU 2009 7129
-[^86]: Secondo per. introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^87]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^88]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^89]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^90]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^86]: Secondo per. introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^87]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^88]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^89]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^90]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
 [^91]: Nuovo testo giusta l’all. n.II 3 della LF del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 [^92]: RS 817.0
-[^93]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^94]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^95]: Nuovo testo giusta il n. IV della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^96]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^97]: Nuovo testo giusta il n. II 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 7667; FF 2017 2987 3003).
+[^93]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^94]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^95]: Nuovo testo giusta la cifra I V della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^96]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^97]: Nuovo testo giusta la cifra I I 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 7667; FF 2017 2987 3003).
 [^98]: Nuovo testo giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
 [^99]: RU 2009 7129
-[^100]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^101]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^100]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^101]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^102]: RU 2010 1469
-[^103]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^104]: Originario cpv. 4. Cpv. 3 abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^105]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^106]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^107]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^103]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^104]: Originario cpv. 4. Cpv. 3 abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^105]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^106]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^107]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^108]: RS 642.11
-[^109]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^109]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^110]: RU 2009 7129
 [^111]: Non ancora in vigore (RU 2009 5203).
-[^112]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^113]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^114]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^112]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^113]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^114]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^115]: RU 2009 7129
-[^116]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^117]: Nuovo testo del secondo per. giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^116]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^117]: Nuovo testo del secondo per. giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^118]: RU 2009 7129
-[^119]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^119]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^120]: RS 642.11
-[^121]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^121]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^122]: RS 221.301
-[^123]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^123]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^124]: RU 2009 7129
 [^125]: RU 2009 7129
-[^126]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^127]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^128]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^129]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^130]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^131]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^132]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^133]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^126]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^127]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^128]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^129]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^130]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^131]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^132]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^133]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^134]: RS 631.0
-[^135]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^136]: Nuova espr. giusta il n. I 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^137]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^135]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^136]: Nuova espr. giusta la cifra I 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^137]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^138]: RS 631.0
-[^139]: Nuovo testo giusta il n. I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
-[^140]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^139]: Nuovo testo giusta la cifra I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
+[^140]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^141]: RS 631.0
-[^142]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^142]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^143]: RU 2010 1469
 [^144]: RU 2010 1469
 [^145]: RU 2010 1469
-[^146]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^147]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^146]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^147]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^148]: RS 631.0
 [^149]: RU 2010 1469
 [^150]: RU 2010 1469
 [^151]: La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
 [^152]: La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
-[^153]: Nuovo testo giusta il n. I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^153]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
 [^154]: RS 631.0
 [^155]: RU 2009 7129
 [^156]: RS 631.0
-[^157]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^158]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^159]: Abrogata dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^157]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^158]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^159]: Abrogata dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^160]: RS 631.0
 [^161]: RS 631.0
 [^162]: RS 631.0
 [^163]: RU 2009 7129
 [^164]: RS 172.021
-[^165]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^165]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^166]: RS 631.0
 [^167]: RU 2009 7129
-[^168]: Introdotta dal n. I 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
-[^169]: Introdotto dal n. I 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
+[^168]: Introdotta dalla cifra I 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
+[^169]: Introdotto dalla cifra I 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
 [^170]: RS 431.03
 [^171]: Nuovo testo del per. giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^172]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^173]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^172]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^173]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^174]: RS 220
 [^175]: Nuovo testo del per. giusta l’all. n. 4 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
-[^176]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^177]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^176]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^177]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^178]: Nuovo testo giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^179]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^179]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^180]: RS 784.40
 [^181]: Nuovo testo giusta l’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
 [^182]: RS 173.110
 [^183]: Introdotto dall’all. n. 3 della LF del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
 [^184]: RS 631.0
-[^185]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^186]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^187]: Nuovo testo giusta l’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^185]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^186]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^187]: Nuovo testo giusta l’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^188]: Abrogato dall’all. n. 18 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^189]: RS 235.1
-[^190]: Introdotto dall’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^191]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^192]: Nuovo testo giusta l’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^193]: Abrogata dall’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^194]: Introdotto dall’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^195]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^190]: Introdotto dall’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^191]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^192]: Nuovo testo giusta l’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^193]: Abrogata dall’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^194]: Introdotto dall’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^195]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^196]: RS 614.0
-[^197]: Nuovo testo giusta l’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^198]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^199]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^200]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^197]: Nuovo testo giusta l’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^198]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^199]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^200]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^201]: RU 2009 7129
 [^202]: RS 952.0
 [^203]: RS 954.1
 [^204]: RS 958.1
-[^205]: Nuovo testo giusta l’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^206]: Introdotto dall’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^207]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^205]: Nuovo testo giusta l’all. cifra II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^206]: Introdotto dall’all. cifra II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^207]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^208]: RS 172.021
 [^209]: RU 2009 7129
 [^210]: RS 172.021
 [^211]: RS 281.1
-[^212]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^213]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^214]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^215]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^216]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^217]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^218]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^219]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^220]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^212]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^213]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^214]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^215]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^216]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^217]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^218]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^219]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^220]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^221]: RS 281.1
-[^222]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^222]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^223]: RU 2009 7129
-[^224]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^225]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^226]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^224]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^225]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^226]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^227]: RS 281.1
-[^228]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^229]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^228]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^229]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^230]: RS 311.0
 [^231]: RS 313.0
 [^232]: RS 313.0
@@ -2058,21 +2058,21 @@ In caso di fornitura in territorio svizzero di beni provenienti dall’estero ch
 [^234]: RS 313.0
 [^235]: RS 313.0
 [^236]: RS 311.0
-[^237]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^237]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^238]: RS 313.0
-[^239]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^240]: Abrogate dal n. I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^239]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^240]: Abrogate dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^241]: RS 311.0
 [^242]: RS 192.12
-[^243]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^244]: Abrogato dal n. I della LF del 16 giu. 2023, con effetto dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^245]: Introdotta dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^246]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^247]: [RU 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 all. n. II 5; 2005 4545 all. n. 2; 2006 2197 all. n. 52, 2673, 3243, 5379 all. n. II 5; 2007 1411 all. n. 7, 3425 all. n. 1, 6637 all. n. II 5]
+[^243]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^244]: Abrogato dalla cifra I della LF del 16 giu. 2023, con effetto dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^245]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^246]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^247]: [RU 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 all. cifra II 5; 2005 4545 all. n. 2; 2006 2197 all. n. 52, 2673, 3243, 5379 all. cifra II 5; 2007 1411 all. n. 7, 3425 all. n. 1, 6637 all. cifra II 5]
 [^248]: Le mod. possono essere consultate alla RU 2009 5203.
-[^249]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^250]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575 5059; FF 2015 2161).
-[^251]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^249]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^250]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575 5059; FF 2015 2161).
+[^251]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^252]: Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009 (FF 2009 3789).
 [^253]: L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
 [^254]: RU 2011 1167; FF 2008 6761. Priva d’oggetto giusta l’art. 21 cpv. 2 n. 28 lett. c qui avanti, con effetto dal 1° gen. 2018.
