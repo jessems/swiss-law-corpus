@@ -4,8 +4,8 @@ sr: "0.748.410.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/154_150_151"
 title: "Zusatzabkommen vom 18. September 1961 zum Warschauer Abkommen zur Vereinheitlichung von Regeln über die von einem andern als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2011-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20111115/de/xml/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20111115-de-xml-2.xml"
+version: "2025-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20250227/de/xml/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20250227-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1964** 154; BBl **1963** II 213
 
-Übersetzung*[^1]*
+Übersetzung
 
 Zusatzabkommen<br>zum Warschauer Abkommen zur Vereinheitlichung von Regeln <br>über die von einem anderen als dem vertraglichen Luftfrachtführer <br>ausgeführte Beförderung im internationalen Luftverkehr
 
-Abgeschlossen in Guadalajara am 18. September 1961 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1963[^2] <br>In Kraft getreten für die Schweiz am 1. Mai 1964
+Abgeschlossen in Guadalajara am 18. September 1961 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1963[^1] <br>In Kraft getreten für die Schweiz am 1. Mai 1964
 
-(Stand am 15. November 2011)
+(Stand am 27. Februar 2025)
 
 Die Unterzeichnerstaaten dieses Abkommens,
 
@@ -33,7 +33,7 @@ sind wie folgt übereingekommen:
 
 In diesem Abkommen bedeuten:
 
-- a. «Warschauer Abkommen» entweder das Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929[^3], oder das Warschauer Abkommen in der Fassung von Den Haag 1955[^4], je nachdem, ob die Beförderung nach dem in Buchstabe b genannten Vertrag dem einen oder dem anderen Abkommen unterliegt;
+- a. «Warschauer Abkommen» entweder das Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929[^2], oder das Warschauer Abkommen in der Fassung von Den Haag 1955[^3], je nachdem, ob die Beförderung nach dem in Buchstabe b genannten Vertrag dem einen oder dem anderen Abkommen unterliegt;
 - b. «vertraglicher Luftfrachtführer» eine Person, die als eine Vertragspartei mit einem Reisenden oder einem Absender oder mit einer für den Reisenden oder den Absender handelnden Person einen dem Warschauer Abkommen unterliegenden Beförderungsvertrag geschlossen hat;
 - c. «ausführender Luftfrachtführer» eine andere Person als den vertraglichen Luftfrachtführer, die auf Grund einer von dem vertraglichen Luftfrachtführer erteilten Ermächtigung die nach Buchstabe b vorgesehene Beförderung ganz oder zum Teil ausführt, hinsichtlich dieses Teiles jedoch nicht ein nachfolgender Luftfrachtführer im Sinn des Warschauer Abkommens ist. Die Ermächtigung wird bis zum Beweis des Gegenteils vermutet.
 
@@ -139,7 +139,7 @@ Dieses Abkommen wird bei der Regierung der Vereinigten Staaten von Mexiko hinter
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 15. November 2011
+Geltungsbereich am 27. Februar 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -154,11 +154,12 @@ Geltungsbereich am 15. November 2011
 | Brasilien | 8. Februar | 1967 | 9. Mai | 1967 |
 | Burkina Faso | 2. Juli | 1992 B | 30. September | 1992 |
 | China |  |  |  |  |
-| Hongkong<sup>a</sup> | 2. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>a</sup> | 2. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 20. Januar | 1967 B | 20. April | 1967 |
 | Deutschland* | 2. März | 1964 | 31. Mai | 1964 |
 | El Salvador | 11. Januar | 1979 B | 11. April | 1979 |
 | Estland | 21. April | 1998 B | 20. Juli | 1998 |
+| Eswatini | 12. Juli | 1971 B | 10. Oktober | 1971 |
 | Fidschi | 18. Januar | 1972 N | 10. Oktober | 1970 |
 | Finnland | 26. Mai | 1977 B | 24. August | 1977 |
 | Frankreich | 24. Januar | 1964 | 1. Mai | 1964 |
@@ -187,12 +188,11 @@ Geltungsbereich am 15. November 2011
 | Litauen | 9. Dezember | 1996 B | 9. März | 1997 |
 | Luxemburg | 23. August | 1968 B | 21. November | 1968 |
 | Malawi | 28. Oktober | 1977 B | 26. Januar | 1978 |
-| Malaysia | 17. Januar | 2008 B | 16. April | 2008 |
+| Malaysia | 17. Januar | 2008 B | 15. April | 2008 |
 | Mali | 3. Februar | 1999 B | 3. Mai | 1999 |
 | Marokko | 5. November | 1975 B | 3. Februar | 1976 |
 | Mauretanien | 27. März | 1979 B | 25. Juni | 1979 |
 | Mauritius | 15. Oktober | 1990 B | 13. Januar | 1991 |
-| Mazedonien | 19. Juni | 1991 B | 17. September | 1991 |
 | Mexiko | 16. Mai | 1962 | 1. Mai | 1964 |
 | Moldau | 26. Mai | 1997 B | 24. August | 1997 |
 | Montenegro | 30. Juli | 2008 N | 3. Juni | 2006 |
@@ -207,6 +207,7 @@ Geltungsbereich am 15. November 2011
 | Sint Maarten | 1. Januar | 1986 | 1. Januar | 1986 |
 | Niger | 14. Juli | 1964 B | 12. Oktober | 1964 |
 | Nigeria | 16. Juli | 1969 B | 14. Oktober | 1969 |
+| Nordmazedonien | 19. Juni | 1991 B | 17. September | 1991 |
 | Norwegen | 20. Januar | 1967 | 20. April | 1967 |
 | Österreich | 21. Dezember | 1965 B | 21. März | 1966 |
 | Pakistan | 21. Juli | 1965 B | 19. Oktober | 1965 |
@@ -229,7 +230,6 @@ Geltungsbereich am 15. November 2011
 | Slowakei | 11. Juli | 1994 N | 1. Januar | 1993 |
 | Slowenien | 19. August | 1998 N | 25. Juni | 1991 |
 | Südafrika | 4. Januar | 1974 B | 4. April | 1974 |
-| Swasiland | 12. Juli | 1971 B | 10. Oktober | 1971 |
 | Togo | 27. Juni | 1980 B | 25. September | 1980 |
 | Tschad | 9. März | 1971 B | 7. Juni | 1971 |
 | Tschechische Republik | 5. Dezember | 1994 N | 1. Januar | 1993 |
@@ -242,7 +242,7 @@ Geltungsbereich am 15. November 2011
 | Akrotiri und Dhekelia | 15. März | 1967 B | 13. Juni | 1967 |
 | Bermudas | 15. März | 1967 B | 13. Juni | 1967 |
 | Britische Jungferninseln | 15. März | 1967 B | 13. Juni | 1967 |
-| Britisches Antarktis- Territorium | 15. März | 1967 B | 13. Juni | 1967 |
+| Britisches Antarktis-<br> Territorium | 15. März | 1967 B | 13. Juni | 1967 |
 | Falklandinseln | 15. März | 1967 B | 13. Juni | 1967 |
 | Gibraltar | 15. März | 1967 B | 13. Juni | 1967 |
 | Insel Man | 15. März | 1967 B | 13. Juni | 1967 |
@@ -252,10 +252,8 @@ Geltungsbereich am 15. November 2011
 | St. Helena (mit Ascension) | 15. März | 1967 B | 13. Juni | 1967 |
 | Turks- und Caicosinseln | 15. März | 1967 B | 13. Juni | 1967 |
 | Zypern | 31. August | 1970 B | 29. November | 1970 |
+| <sup>a</sup> Vom 13. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 2. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
-- <sup>a</sup> Vom 13. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer <br> Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br> 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 2. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: AS 1964 153
-[^3]: SR 0.748.410
-[^4]: SR 0.748.410.1
+[^1]: AS 1964 153
+[^2]: SR 0.748.410
+[^3]: SR 0.748.410.1
