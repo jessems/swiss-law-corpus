@@ -4,22 +4,22 @@ sr: "0.748.410.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/154_150_151"
 title: "Convenzione completiva del 18 settembre 1961 della convenzione per l'unificazione di alcune norme sul trasporto aereo internazionale eseguito da persona diversa dal vettore contrattuale"
 lang: "it"
-version: "2011-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20111115/it/xml/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20111115-it-xml-2.xml"
+version: "2025-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20250227/it/xml/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20250227-it-xml.xml"
 format: "akn"
 ---
 
-?[^1]?
-
 0.748.410.2
 
-Traduzione*[^2]*
+<sup></sup>RU **1964** 151; FF **1963** II 193 ediz. franc. **1963** II 213 ediz. ted.
+
+Traduzione
 
 Convenzione completiva <br>della convenzione per l’unificazione di alcune norme <br>sul trasporto aereo internazionale eseguito <br>da persona diversa dal vettore contrattuale
 
-Conchiusa a Guadalajara il 18 settembre 1961 <br>Approvata dall’Assemblea federale il 13 dicembre 1963[^3] <br>Entrata in vigore per la Svizzera il 1° maggio 1964.
+Conchiusa a Guadalajara il 18 settembre 1961 <br>Approvata dall’Assemblea federale il 13 dicembre 1963[^1] <br>Entrata in vigore per la Svizzera il 1° maggio 1964
 
-(Stato 15 novembre 2011)
+(Stato 27 febbraio 2025)
 
 Gli Stati firmatari della presente convezione
 
@@ -33,7 +33,7 @@ hanno convenuto quanto segue:
 
 Nella presente convenzione:
 
-- a. «Convenzione di Varsavia» significa sia la convenzione per l’unificazione di alcune norme sul trasporto aereo internazionale, conchiusa a Varsavia il 12 ottobre 1929[^4], sia la convenzione di Varsavia emendata all’Aja nel 1955[^5], secondo che il trasporto, giusta il contratto di cui alla lettera b, sia retto dall’una o dall’altra;
+- a. «Convenzione di Varsavia» significa sia la convenzione per l’unificazione di alcune norme sul trasporto aereo internazionale, conchiusa a Varsavia il 12 ottobre 1929[^2], sia la convenzione di Varsavia emendata all’Aja nel 1955[^3], secondo che il trasporto, giusta il contratto di cui alla lettera b, sia retto dall’una o dall’altra;
 - b. «Vettore contrattuale» significa la persona che è parte in un contratto di trasporto, retto dalla convenzione di Varsavia e conchiuso con un viaggiatore o un mittente o con una persona che ne faccia le veci;
 - c. «Vettore effettivo» significa la persona diversa dal vettore contrattuale, che, per autorizzazione di quest’ultimo, eseguisce in tutto o in parte il trasporto, di cui alla lettera b, pur non essendo, rispettivamente a detta parte, un vettore successivo ai sensi della convenzione di Varsavia. L’autorizzazione è presunta sino a prova contraria.
 
@@ -137,7 +137,7 @@ La presente convenzione sarà depositata presso il governo degli Stati Uniti del
 
 (Seguono le firme)
 
-Campo d’applicazione il 15 novembre 2011
+Campo d’applicazione il 27 febbraio 2025
 
 | Stati partecipanti | Ratifica <br>Adesione (A) <br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -157,7 +157,7 @@ Campo d’applicazione il 15 novembre 2011
 | Ceca, Repubblica | 5 dicembre | 1994 S | 1° gennaio | 1993 |
 | Ciad | 9 marzo | 1971 A | 7 giugno | 1971 |
 | Cina |  |  |  |  |
-| Hong Kong<sup>a</sup> | 2 giugno | 1997 | 1° luglio | 1997 |
+| Hong Kong <sup>a</sup> | 2 giugno | 1997 | 1° luglio | 1997 |
 | Cipro | 31 agosto | 1970 A | 29 novembre | 1970 |
 | Colombia | 2 maggio | 1966 A | 31 luglio | 1966 |
 | Croazia | 7 ottobre | 1993 S | 8 ottobre | 1991 |
@@ -166,6 +166,7 @@ Campo d’applicazione il 15 novembre 2011
 | El Salvador | 11 gennaio | 1979 A | 11 aprile | 1979 |
 | Emirati Arabi Uniti | 4 maggio | 1964 A | 2 agosto | 1964 |
 | Estonia | 21 aprile | 1998 A | 20 luglio | 1998 |
+| Eswatini | 12 luglio | 1971 A | 10 ottobre | 1971 |
 | Figi | 18 gennaio | 1972 S | 10 ottobre | 1970 |
 | Filippine | 5 aprile | 1966 | 4 luglio | 1966 |
 | Finlandia | 26 maggio | 1977 A | 24 agosto | 1977 |
@@ -191,9 +192,9 @@ Campo d’applicazione il 15 novembre 2011
 | Libia | 22 maggio | 1969 A | 20 agosto | 1969 |
 | Lituania | 9 dicembre | 1996 A | 9 marzo | 1997 |
 | Lussemburgo | 23 agosto | 1968 A | 21 novembre | 1968 |
-| Macedonia | 19 giugno | 1991 A | 17 settembre | 1991 |
+| Macedonia del Nord | 19 giugno | 1991 A | 17 settembre | 1991 |
 | Malawi | 28 ottobre | 1977 A | 26 gennaio | 1978 |
-| Malaysia | 17 gennaio | 2008 A | 16 aprile | 2008 |
+| Malaysia | 17 gennaio | 2008 A | 15 aprile | 2008 |
 | Mali | 3 febbraio | 1999 A | 3 maggio | 1999 |
 | Marocco | 5 novembre | 1975 A | 3 febbraio | 1976 |
 | Mauritania | 27 marzo | 1979 A | 25 giugno | 1979 |
@@ -242,7 +243,6 @@ Campo d’applicazione il 15 novembre 2011
 | Sudafrica | 4 gennaio | 1974 A | 4 aprile | 1974 |
 | Svezia | 20 gennaio | 1967 | 20 aprile | 1967 |
 | Svizzera | 1° febbraio | 1964 | 1° maggio | 1964 |
-| Swaziland | 12 luglio | 1971 A | 10 ottobre | 1971 |
 | Togo | 27 giugno | 1980 A | 25 settembre | 1980 |
 | Tunisia | 6 maggio | 1970 A | 4 agosto | 1970 |
 | Ucraina | 16 ottobre | 1983 | 14 gennaio | 1984 |
@@ -250,12 +250,8 @@ Campo d’applicazione il 15 novembre 2011
 | Uzbekistan | 26 febbraio | 1997 A | 27 maggio | 1997 |
 | Zambia | 1° marzo | 1971 A | 30 maggio | 1971 |
 | Zimbabwe | 27 aprile | 1982 S | 18 agosto | 1980 |
-| <sup>a</sup> | Dal 13 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 2 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |
+| <sup>a</sup> Dal 13 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 2 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
 
-- [tab]
-
-[^1]: RU 1964 151; FF 1963 II 193 ediz. franc. 1963 II 213 ediz. ted.
-[^2]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta
-[^3]: RU 1964 150
-[^4]: RS 0.748.410
-[^5]: RS 0.748.410.1
+[^1]: RU 1964 150
+[^2]: RS 0.748.410
+[^3]: RS 0.748.410.1
