@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250101-fr-xml-5.xml"
+version: "2025-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250227/fr/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250227-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>régissant la taxe sur la valeur ajoutée<sup>[^1]</sup>
 
 (Loi sur la TVA, LTVA)
 
-du 12 juin 2009 (État le 1<sup>er</sup> janvier 2025)
+du 12 juin 2009 (État le 27 février 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1851,7 +1851,7 @@ En cas de livraison sur le territoire suisse de biens en provenance de l’étra
 [^33]: RS 313.0
 [^34]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^35]: Introduit par le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 438; FF 2021 2363).
-[^36]: Introduit par le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 438; FF 2021 2363).
+[^36]: Introduit par le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 438; FF 2021 2363). Erratum de la Cdr de l’Ass. féd. du 19 fév. 2025, publié le 27 fév. 2025, ne concerne que le texte italien (RO 2025 135).
 [^37]: Introduit par le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 438; FF 2021 2363).
 [^38]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 438; FF 2021 2363).
 [^39]: RS 783.0

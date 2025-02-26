@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250101-de-xml-5.xml"
+version: "2025-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250227/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250227-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Mehrwertsteuer
 
 (Mehrwertsteuergesetz, MWSTG)
 
-vom 12. Juni 2009 (Stand am 1. Januar 2025)
+vom 12. Juni 2009 (Stand am 27. Februar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1852,7 +1852,7 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die nach Artikel 53 Ab
 [^32]: SR 313.0
 [^33]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^34]: Eingefügt durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2024 438; BBl 2021 2363).
-[^35]: Eingefügt durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2024 438; BBl 2021 2363).
+[^35]: Eingefügt durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2024 438; BBl 2021 2363). Die Berichtigung der RedK der BVers vom 19. Febr. 2025, veröffentlicht am 27. Febr. 2025 betrifft nur den italienischen Text (AS 2025 135).
 [^36]: Eingefügt durch Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2024 438; BBl 2021 2363).
 [^37]: Fassung gemäss Ziff. I des BG vom 16. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2024 438; BBl 2021 2363).
 [^38]: SR 783.0
