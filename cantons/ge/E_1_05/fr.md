@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/251041/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er février 2025
+Dernières modifications au 28 février 2025
 
 Loi d'application du code civil
 suisse et d'autres lois fédérales
@@ -155,7 +155,7 @@ a) déposer une requête en modification de l'attribution de l'autorité parenta
 b) enregistrer le consentement donné à l'adoption par les père et mère de l'enfant (art. 265a, al. 2, CC) ou
 faire abstraction du consentement d’un des parents (art. 265d, al. 1, CC);
 c) approuver et modifier la convention conclue entre les parents adoptifs et les parents biologiques sur le droit
-d’entretenir des relations personnelles indiquées par les circonstances;(11)
+d’entretenir des relations personnelles indiquées par les circonstances; (11)
 d) entendre l’enfant et recueillir son consentement s’il est capable de discernement; (11)
 e) statuer en cas de divergence et si le bien de l’enfant est menacé;(11)
 f) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions
@@ -515,7 +515,7 @@ dont il estime la déposition nécessaire. Il peut également requérir tout rap
 police, pièces dont les parties peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y
 oppose.
 3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service
-de protection des mineurs ou du service de protection de l’adulte(2).
+de protection des mineurs ou de l’office de protection de l’adulte(21).
 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procèsverbal est signé par le juge et par son greffier.
 5 L’instruction a lieu indépendamment de la présence des parties.
 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
@@ -1236,7 +1236,7 @@ Mention
 Art. 119 Restrictions de droit public cantonal
 Le registre foncier établit la liste des cas de mentions n'entrant pas dans les catégories visées à l'article 129,
 alinéa 1, de l’ordonnance fédérale sur le registre foncier, du 23 septembre 2011, et la communique à l'Office
-fédéral chargé du droit du registre foncier et du droit foncier(14).
+fédéral chargé du droit du registre foncier et du droit foncier (14).
 
 Section 2
 
@@ -1284,7 +1284,7 @@ Art. 127 Ecoulement des eaux pluviales
 Tout propriétaire doit établir les toits de manière que les eaux pluviales s'écoulent sur son terrain ou sur la voie
 publique; il ne peut les faire verser sur le fonds de son voisin.
 Art. 128 Droit transitoire
-Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancien droit en vigueur au 1er janvier
+Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancien droit en vigueur au 1 er janvier
 1998.
 
 Section 4
@@ -1496,7 +1496,7 @@ mars 1929 (art. 21),
 12° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994
 (art. 25),(20)
 13° de la loi sur la gestion des déchets, du 20 mai 1999,(20)
-14° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,(20)
+14° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003, (20)
 15° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24), (20)
 16° de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (art. 30M); (20)
 e) les émoluments et débours de l'office du registre foncier(14) et de la direction de l'information du territoire(14);
@@ -1923,7 +1923,7 @@ Art. 233 Département de l'instruction publique, de la formation et de la jeunes
 l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, CC).
 2 Le département de l'instruction publique, de la formation et de la jeunesse (14) est l'autorité cantonale unique en
 matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, CC).
-3 Le département de l'instruction publique, de la formation et de la jeunesse(14) est l'office approprié chargé de
+3 Le département de l'instruction publique, de la formation et de la jeunesse (14) est l'office approprié chargé de
 conseiller l'enfant à sa demande (art. 268c, al. 3, CC).
 Art. 234 Conseil d'Etat
 1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
@@ -2235,5 +2235,11 @@ Source SILGENEVE PUBLIC, 33
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 174, 175, 176, 177, 178, 179, 180, 181,
 182, 183, 184, 185
+21. n.t. : rectification selon 7C/1, B 2 05
+(36/3)
+
+28.02.2025
+
+28.02.2025
 
 Source SILGENEVE PUBLIC, 34
