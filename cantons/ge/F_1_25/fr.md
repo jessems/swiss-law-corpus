@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2024-05-07"
-source: "https://www.lexfind.ch/tolv/239363/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivra
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 7 mai 2024
+Dernières modifications au 28 février 2025
 
 Loi sur les renseignements et les
 dossiers de police et la
@@ -51,14 +51,13 @@ Art. 1A(2) Secret
 Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou
 fichiers de police ne peut être communiqué à des tiers, à l’exception des autorités désignées par les articles 2,
 4 et 6 (art. 320 du code pénal suisse, du 21 décembre 1937).
-Art. 1B(14)
 Art. 2
 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter
 sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département des
-institutions et du numérique(38), au secrétaire général et aux secrétaires adjoints de ce département.(14)
+institutions et du numérique(38), au secrétaire général et aux secrétaires adjoints de ce département. (14)
 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président
-de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.(18)
+de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C. (18)
 3 Le département des institutions et du numérique(38), sur préavis du commandant(30) de la police, statue sur toute
 demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités
 de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
@@ -68,6 +67,7 @@ Formalités
 un dossier en communication est tenu de signer un récépissé, qui tient lieu de fiche de contrôle.
 2 Aucun dossier ne quitte les locaux de la sûreté sans avoir été inventorié.
 Art. 3A(14) Droits de la personne concernée
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance des certificats ...
@@ -113,24 +113,24 @@ Communication des renseignements
 
 Art. 4
 Communication des renseignements
-1 Le service de police compétent en matière de renseignements(28) est autorisé à renseigner par écrit les
+1 Le service de police compétent en matière de renseignements (28) est autorisé à renseigner par écrit les
 administrations suivantes :
 a) le secrétariat général du Grand Conseil pour les recours en grâce;
-b) le secteur passeports de l'office cantonal de la population et des migrations(36) lors de perte de passeport;
+b) le secteur passeports de l'office cantonal de la population et des migrations (36) lors de perte de passeport;
 c) le service chargé des naturalisations;
 d) la direction de l’office cantonal de la population et des migrations (26);
 e) l’office cantonal des véhicules(34);
 f) l’office cantonal de la détention(24);
-g) l’office cantonal de la protection de la population et des affaires militaires(24) en exécution des prescriptions
+g) l’office cantonal de la protection de la population et des affaires militaires (24) en exécution des prescriptions
 légales fédérales;
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à
 certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 i) les communes genevoises pour les naturalisations;
-j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de
-protection de l’adulte, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur
+j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et l’office de
+protection de l’adulte(40), en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur
 l’enfance et la jeunesse, du 1er mars 2018, et de la loi sur les violences domestiques, du 16 septembre
 2005;(32)
-k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
+k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005;(17)
 l) le service de la consommation et des affaires vétérinaires.(20)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution
 des tâches qui leur sont confiées par la loi.(2)
@@ -354,6 +354,8 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 38. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 2/3, 6/2)
 39. n.t. : rectification selon 7C/1, B 2 05 (7/2)
+40. n.t. : rectification selon 7C/1, B 2 05
+(4/1j)
 
 17.11.2006
 20.02.2007
@@ -444,7 +446,9 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 29.08.2023
 
 07.05.2024
+28.02.2025
 
 07.05.2024
+28.02.2025
 
 Source SILGENEVE PUBLIC, 5
