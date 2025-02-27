@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249928/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant uni
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 28 février 2025
 
 Règlement d'exécution de la loi
 sur le revenu déterminant unifié
@@ -51,7 +51,7 @@ i) Groupement intercommunal pour l'animation parascolaire (GIAP) : application d
 j) Transports publics genevois (TPG) : exonération ou application de rabais sur les abonnements mensuels
 ou annuels Unireso.(14)
 2 Les services de l'Etat visés à l'article 2, alinéa 2, lettre b, de la loi, sont les suivants :
-a) le service de protection de l'adulte;
+a) l’office de protection de l'adulte(15);
 b) le service de protection des mineurs.
 3 Les fondations immobilières de droit public et leur secrétariat, respectivement visés par les articles 14A et 14F
 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, sont autorisés au sens
@@ -483,15 +483,19 @@ rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant uni
 12. n. : 17/6; n.t. : 4/2
 13. n.t. : 5/2
 14. n. : 1/1j; n.t. : 12/3
+15. n.t. : rectification selon 7C/1, B 2 05
+(1/2a)
 
 19.10.2022
 21.06.2023
 17.04.2024
 21.08.2024
+28.02.2025
 
 01.11.2022
 28.06.2023
 01.01.2025
 01.01.2025
+28.02.2025
 
 Source SILGENEVE PUBLIC, 8
