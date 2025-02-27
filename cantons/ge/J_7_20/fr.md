@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235866/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 28 février 2025
 
 Loi sur la gestion des
 établissements pour personnes
@@ -166,7 +166,7 @@ Organe dirigeant
 responsabilités prévues par les dispositions légales correspondant à leur forme juridique respective.
 2 Une même personne morale peut être responsable de plusieurs établissements.
 3 Les conseils ou comités d’établissements exercent la surveillance sur les personnes auxquelles ils délèguent
-la gestion pour s’assurer notamment qu’elles observent la législation applicable. (11)
+la gestion pour s’assurer notamment qu’elles observent la législation applicable.(11)
 Art. 12
 Direction
 1 Les établissements sont dirigés par une directrice ou un directeur. (11)
@@ -200,7 +200,7 @@ expresses des résidantes et résidants.
 entourage et le personnel de l’établissement. Elle ou il veille en particulier à s’assurer de l’existence
 d’éventuelles directives anticipées ou de la volonté des résidantes et résidants relativement à leur fin de vie.
 5 Sa fonction fait l’objet d’un cahier des charges dont les points essentiels sont fixés par le département, après
-consultation de l’association faîtière des médecins répondants du secteur des établissements médico-sociaux.
+consultation de l’association faîtière des médecins répondants du secteur des structures pour seniors (13).
 6 La médecin répondante ou le médecin répondant collabore étroitement avec le service du médecin cantonal
 sur les thématiques de prévention et du contrôle des infections, en particulier lors d’épidémies potentielles ou
 avérées.
@@ -535,6 +535,8 @@ n.t. : 1, 2, 3/1, chap. II, 4, 8/b, 8/c, 9/3,
 35C/4, 36/3, 37/3b, 37/3c
 12. n.t. : rectification selon 7C/1, B 2 05
 (5A/1)
+13. n.t. : rectification selon 7C/1, B 2 05
+(14/5)
 
 Date
 d'adoption
@@ -576,4 +578,11 @@ vigueur
 
 27.02.2024
 
+28.02.2025
+
+28.02.2025
 Source SILGENEVE PUBLIC, 8
+
+rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
+
+Source SILGENEVE PUBLIC, 9
