@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "162.11"
-title: "Geschäftsordnung des Verwaltungsgerichtes"
+title: "Geschäftsordnung des Verwaltungsgerichts"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/243146/de"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ Kanton Zug
 
 162.11
 
-Geschäftsordnung des Verwaltungsgerichtes
-Vom 14. Januar 1977 (Stand 1. Januar 2013)
+Geschäftsordnung des Verwaltungsgerichts *
+(GO VG)
+Vom 14. Januar 1977 (Stand 28. Februar 2025)
 
 Das Verwaltungsgericht des Kantons Zug,
-gestützt auf § 56 des Gesetzes über die Verwaltungsrechtspflege vom
-1. April 1976 (Verwaltungsrechtspflegegesetz)1),
+gestützt auf § 56 des Gesetzes über den Rechtsschutz in Verwaltungssachen
+(Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19761), *
 beschliesst:
 
 1. Organisation
@@ -106,7 +107,7 @@ BGS 154.21
 
 Die Kammern bestehen aus je fünf Mitgliedern. Sie urteilen in Fünferoder Dreierbesetzung gemäss § 20. Bei Verhinderung eines Mitgliedes der
 Dreierkammer werden in erster Linie die weiteren Mitglieder der Kammer
-beigezogen. Dabei sind die §§ 10 und 12 sinngemäss anwendbar. *
+beigezogen, in zweiter Linie die übrigen ordentlichen Mitglieder des Gerichts und die Ersatzmitglieder. Dabei sind die §§ 10 und 12 sinngemäss anwendbar. *
 3
 …*
 § 5
@@ -129,12 +130,6 @@ die Steuerstreitigkeiten (§ 74 und § 75 des Verwaltungsrechtspflegegesetzes);
 die Verwaltungsgerichtsbeschwerden, die ausschliesslich Gebühren
 und Abgaben betreffen;
 3. * Rekurse gegen Steuererlasse durch einen Einzelrichter / eine Einzelrichterin.
-§ 7
-Sozialversicherungsrechtliche Kammer
-1
-Die sozialversicherungsrechtliche Kammer beurteilt:
-1.
-die Beschwerden gegen die Verfügungen der Familienausgleichskassen gemäss § 76 Ziffer 1 des Verwaltungsrechtspflegegesetzes;
 
 5)
 
@@ -143,8 +138,13 @@ SR 142.20
 3
 
 162.11
+§ 7
+Sozialversicherungsrechtliche Kammer
+1
+Die sozialversicherungsrechtliche Kammer beurteilt:
+1.
+die Beschwerden gegen die Verfügungen der Familienausgleichskassen gemäss § 76 Ziffer 1 des Verwaltungsrechtspflegegesetzes;
 2.
-
 die Beschwerden aus dem Gebiet der eidgenössischen Sozialversicherung, für die das Bundesrecht eine kantonale Rechtsmittelinstanz vorsieht (§ 77 des Verwaltungsrechtspflegegesetzes);
 3. * als Versicherungsgericht die Klagen aus dem Gebiet der eidgenössischen Sozialversicherung, für deren Beurteilung das Bundesrecht eine
 einzige kantonale Gerichtsbehörde vorschreibt (§ 82 des Verwaltungsrechtspflegegesetzes).
@@ -177,14 +177,14 @@ geworden sind;
 die Bewilligung der unentgeltlichen Rechtspflege und des unentgeltlichen Rechtsbeistandes gemäss § 27 des Verwaltungsrechtspflegegesetzes;
 4.
 die Auferlegung von Ordnungsbussen gemäss § 33 des Verwaltungsrechtspflegegesetzes;
-5.
-die Vertretung des Gerichtes nach aussen;
-6.
-die Gewährung von Rechtshilfe in Angelegenheiten der Verwaltungsgerichtsbarkeit und der Entscheid über Aktenedition an andere Behörden;
-
 4
 
 162.11
+5.
+6.
+
+die Vertretung des Gerichtes nach aussen;
+die Gewährung von Rechtshilfe in Angelegenheiten der Verwaltungsgerichtsbarkeit und der Entscheid über Aktenedition an andere Behörden;
 7. * Die Erledigung der anfallenden Verwaltungsgeschäfte, soweit diese
 nicht in die Zuständigkeit des Gesamtgerichtes fallen.
 2
@@ -192,8 +192,6 @@ Ist ein Geschäft einer Kammer zugewiesen, so übt ihr Vorsitzender hinsichtlich
 aus, welche die Gesetzgebung oder diese Geschäftsordnung, insbesondere
 in § 9 Abs. 1 Ziff. 2 bis 4 und Ziff. 6, §§ 11 und 12 sowie §§ 17 bis 32, dem
 Präsidenten überträgt. *
-3
-Gegen die Verweigerung der unentgeltlichen Rechtspflege oder des unentgeltlichen Rechtsbeistandes kann innert 30 Tagen an das Verwaltungsgericht Beschwerde geführt werden; der Entscheid liegt bei der in der Hauptsache zuständigen Kammer.
 § 10
 Präsident – Stellvertretung
 1
@@ -288,27 +286,28 @@ Referent
 Der Präsident bezeichnet für jedes Geschäft einen Richter als Referenten,
 soweit er nicht selbst als Referent amtet.
 2
-Der Referent leitet das Beweisverfahren und bestimmt die Entschädigungen, die an Zeugen und Übersetzer zu entrichten sind.
+Der Präsident kann die Leitung des Beweisverfahrens sowie die Vornahme
+der nötigen verfahrensrechtlichen Anordnungen einem Referenten delegieren. Die jeweiligen Zeichnungs- und Anweisungsberechtigungen gemäss
+Verordnung über die Zeichnungs- und Anweisungsberechtigung am Verwaltungsgericht (ZAV VG) vom 19. Februar 2024 sind7) zu respektieren. *
 3
 Der Referent unterbreitet dem Gericht einen schriftlichen Antrag oder
 einen Urteilsentwurf.
 § 20
 Beurteilung als Einzelrichter, in Dreier- oder Fünferbesetzung *
-1
-Die verwaltungsrechtliche Kammer urteilt in Fünferbesetzung, über
-Administrativmassnahmen gemäss SVG in Dreierbesetzung. *
 2
-Die abgaberechtliche, die sozialversicherungsrechtliche und die fürsorgerechtliche Kammer urteilen in Dreierbesetzung, sofern nicht ein Mitglied
-der Dreierkammer die Beurteilung in Fünferbesetzung verlangt. *
+Die Kammern urteilen in Dreierbesetzung, sofern nicht ein Mitglied der
+Dreierkammer die Beurteilung in Fünferbesetzung verlangt. *
 3
-Sind die Voraussetzungen für ein Nichteintreten auf eine Beschwerde, eine
-Klage oder einen Rekurs offensichtlich erfüllt, so kann die Beurteilung
-durch den Einzelrichter erfolgen. *
+Sind die Voraussetzungen für ein Nichteintreten auf ein Rechtsmittel offensichtlich erfüllt, so kann die Beurteilung durch den Einzelrichter erfolgen. *
 § 21
 Vollmacht
 1
 Parteivertreter haben als Ausweis eine Vollmacht zu den Akten zu legen;
 eine solche kann jederzeit nachgefordert werden.
+
+7)
+
+BGS 162.1
 
 7
 
@@ -415,28 +414,31 @@ Fällung des angefochtenen Urteils nicht mitgewirkt hatten, zur Prüfung
 Die beiden Richter unterbreiten ihren Antrag dem Gesamtgericht, das über
 das Revisionsgesuch entscheidet.
 § 34
-Veröffentlichung von grundsätzlichen Urteilen
+Veröffentlichung von Urteilen *
 1
-Grundsätzliche Urteile werden in geeigneter Form veröffentlicht.
+Das Verwaltungsgericht veröffentlicht seine Urteile in geeigneter Form. *
 2
 Berechtigte öffentliche oder private Interessen dürfen dabei nicht verletzt
 werden.
+3
+In besonderen Fällen, insbesondere bei öffentlichem Interesse, können
+auch Verfügungen oder Beschlüsse veröffentlicht werden. *
 
 3. Schlussbestimmung
 § 35
 Inkrafttreten
 1
-Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat 7)
-in Kraft. Sie gilt auch für die bereits anhängigen Verfahren.
+Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat 8)
+in Kraft. Sie gilt auch für die bereits anhängigen Verfahren. *
 2
 Diese Geschäftsordnung ist in die Gesetzessammlung aufzunehmen.
 
-7)
+8)
 
 10
 
-Vom Kantonsrat genehmigt am 27. Jan. 1977 (GS 21, 11), am 26. März 1992 (GS 24, 23)
-und am 28. Nov.1996 (GS 25, 453).
+Vom Kantonsrat genehmigt am 27. Januar 1977 (GS 21, 11), am 26. März 1992 (GS 24,
+23), am 28. November 1996 (GS 25, 453) und am 21. Februar 2025 (GS 2025/009).
 
 162.11
 
@@ -646,6 +648,18 @@ Beschluss
 31.01.2012
 31.01.2012
 31.01.2012
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
 
 12
 
@@ -661,6 +675,18 @@ Inkrafttreten
 28.06.2012
 28.06.2012
 28.06.2012
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
 
 Element
 § 5 Abs. 1, 4.
@@ -674,6 +700,18 @@ Element
 § 20
 § 20 Abs. 2
 § 20 Abs. 3
+Erlasstitel
+Ingress
+§ 4 Abs. 2
+§ 9 Abs. 3
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 34
+§ 34 Abs. 1
+§ 34 Abs. 3
+§ 35 Abs. 1
 
 Änderung
 eingefügt
@@ -686,6 +724,18 @@ geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 
 GS Fundstelle
@@ -700,12 +750,26 @@ GS 31, 575
 GS 31, 575
 GS 31, 575
 GS 31, 575
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
 
 162.11
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
 § 1 Abs. 2
 § 1 Abs. 3
 § 3 Abs. 1, 2.
@@ -723,6 +787,7 @@ Erlass
 § 3 Abs. 3
 § 4 Abs. 1, 4.
 § 4 Abs. 2
+§ 4 Abs. 2
 § 4 Abs. 3
 § 5 Abs. 1, 1.
 § 5 Abs. 1, 3.
@@ -737,13 +802,12 @@ Erlass
 § 7bis Abs. 1, 3.
 § 9 Abs. 1, 7.
 § 9 Abs. 2
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 13
-§ 13 Abs. 1
+§ 9 Abs. 3
 
 Beschluss
 14.01.1977
+21.02.2025
+21.02.2025
 31.10.1996
 31.10.1996
 31.10.1996
@@ -761,6 +825,7 @@ Beschluss
 31.01.2012
 07.11.1991
 31.10.1996
+21.02.2025
 31.10.1996
 31.10.1996
 31.10.1996
@@ -775,13 +840,12 @@ Beschluss
 31.01.2012
 07.11.1991
 31.10.1996
-31.10.1996
-31.10.1996
-31.01.2012
-07.11.1991
+21.02.2025
 
 Inkrafttreten
 27.01.1977
+28.02.2025
+28.02.2025
 28.11.1996
 28.11.1996
 28.11.1996
@@ -799,6 +863,7 @@ Inkrafttreten
 28.06.2012
 26.03.1992
 28.11.1996
+28.02.2025
 28.11.1996
 28.11.1996
 28.11.1996
@@ -813,10 +878,7 @@ Inkrafttreten
 01.01.2013
 26.03.1992
 28.11.1996
-28.11.1996
-28.11.1996
-28.06.2012
-26.03.1992
+28.02.2025
 
 Änderung
 Erstfassung
@@ -827,6 +889,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -836,6 +900,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -852,12 +917,11 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-Titel geändert
-geändert
 
 GS Fundstelle
 GS 21, 3
+GS 2025/009
+GS 2025/009
 GS 25, 451
 GS 25, 451
 GS 25, 451
@@ -875,6 +939,7 @@ GS 24, 21
 GS 31, 575
 GS 24, 21
 GS 25, 451
+GS 2025/009
 GS 25, 451
 GS 25, 451
 GS 25, 451
@@ -889,60 +954,98 @@ GS 31, 575
 GS 31, 575
 GS 24, 21
 GS 25, 451
-GS 25, 451
-GS 25, 451
-GS 31, 575
-GS 24, 21
+GS 2025/009
 
 13
 
 162.11
 Element
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 13
+§ 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 3
+§ 19 Abs. 2
 § 20
+§ 20 Abs. 1
 § 20 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 2
+§ 20 Abs. 2
+§ 20 Abs. 3
 § 20 Abs. 3
 § 20 Abs. 3
 § 25 Abs. 4
+§ 34
+§ 34 Abs. 1
+§ 34 Abs. 3
+§ 35 Abs. 1
 
 14
 
 Beschluss
+31.10.1996
+31.10.1996
+31.01.2012
+07.11.1991
 31.01.2012
 23.10.2007
 31.01.2012
 07.11.1991
+21.02.2025
 31.01.2012
 31.10.1996
+21.02.2025
 31.10.1996
 31.01.2012
+21.02.2025
 31.10.1996
 31.01.2012
+21.02.2025
 29.01.2004
+21.02.2025
+21.02.2025
+21.02.2025
+21.02.2025
 
 Inkrafttreten
+28.11.1996
+28.11.1996
+28.06.2012
+26.03.1992
 28.06.2012
 01.01.2008
 28.06.2012
 26.03.1992
+28.02.2025
 28.06.2012
 28.11.1996
+28.02.2025
 28.11.1996
 28.06.2012
+28.02.2025
 28.11.1996
 28.06.2012
+28.02.2025
 09.04.2004
+28.02.2025
+28.02.2025
+28.02.2025
+28.02.2025
 
 Änderung
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
+geändert
 Titel geändert
 geändert
 geändert
@@ -950,16 +1053,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
+GS 25, 451
+GS 25, 451
+GS 31, 575
+GS 24, 21
 GS 31, 575
 GS 29, 681
 GS 31, 575
 GS 24, 21
+GS 2025/009
 GS 31, 575
 GS 25, 451
+GS 2025/009
 GS 25, 451
 GS 31, 575
+GS 2025/009
 GS 25, 451
 GS 31, 575
+GS 2025/009
 GS 28, 55
+GS 2025/009
+GS 2025/009
+GS 2025/009
+GS 2025/009
