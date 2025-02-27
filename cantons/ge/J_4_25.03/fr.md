@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.03"
 title: "Règlement relatif aux prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249934/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31912"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 25.03: Règlement relatif aux prestations cantonales complémentaires �
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2025
+Dernières modifications au 28 février 2025
 
 Règlement relatif aux prestations
 cantonales complémentaires à
@@ -44,7 +44,7 @@ Résidence et placement
 à moins qu’il ne s’agisse d’une hospitalisation ou d’un placement dans un home ou dans un établissement
 médico-social pour personnes âgées ou invalides.
 2 Sont notamment considérés comme autorités compétentes pour le placement de l’intéressé hors canton : les
-Hôpitaux universitaires de Genève, le service de protection de l'adulte(19), le service de protection des mineurs(7),
+Hôpitaux universitaires de Genève, l’office de protection de l'adulte (27), le service de protection des mineurs(7),
 Pro Infirmis.
 3 Exceptionnellement, des prestations peuvent être versées à un orphelin ou un invalide placé hors du canton
 par ses propres parents ou représentants légaux. L’opportunité du placement peut être soumise à l’appréciation
@@ -323,6 +323,7 @@ protection de l’adulte » : 1/2
 24. n.t. : 2°cons., 3/1
 25. n.t. : 2°cons., 3/1
 26. n.t. : 2°cons., 3/1, 3/3
+27. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 20.09.2004
 
@@ -377,6 +378,7 @@ protection de l’adulte » : 1/2
 09.12.2020
 07.12.2022
 06.11.2024
+28.02.2025
 
 12.02.2014
 15.02.2014
@@ -385,5 +387,6 @@ protection de l’adulte » : 1/2
 01.01.2021
 01.01.2023
 01.01.2025
+28.02.2025
 
 Source SILGENEVE PUBLIC, 5
