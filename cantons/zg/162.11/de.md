@@ -1,23 +1,25 @@
 ---
 jurisdiction: "ZG"
 number: "162.11"
-title: "Geschäftsordnung des Verwaltungsgerichtes"
+title: "Geschäftsordnung des Verwaltungsgerichts"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.11/versions/1812/show_as_json"
+version: "2025-02-28"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.11/versions/2683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "lexwork"
 ---
 
 162.11
 
-Geschäftsordnung des Verwaltungsgerichtes
+Geschäftsordnung des Verwaltungsgerichts \*
 
-Vom 14. Januar 1977 (Stand 1. Januar 2013)
+(GO VG)
+
+Vom 14. Januar 1977 (Stand 28. Februar 2025)
 
 Das Verwaltungsgericht des Kantons Zug,
 
-gestützt auf § 56 des Gesetzes über die Verwaltungsrechtspflege vom 1. April 1976 (Verwaltungsrechtspflegegesetz)[^1],
+gestützt auf § 56 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 1976[^1], \*
 
 beschliesst:
 
@@ -64,7 +66,7 @@ beschliesst:
 - 3. die sozialversicherungsrechtliche Kammer;
 - 4. \* die fürsorgerechtliche Kammer.
 
-<sup>2</sup> Die Kammern bestehen aus je fünf Mitgliedern. Sie urteilen in Fünfer- oder Dreierbesetzung gemäss § 20. Bei Verhinderung eines Mitgliedes der Dreierkammer werden in erster Linie die weiteren Mitglieder der Kammer beigezogen. Dabei sind die §§ 10 und 12 sinngemäss anwendbar. \*
+<sup>2</sup> Die Kammern bestehen aus je fünf Mitgliedern. Sie urteilen in Fünfer- oder Dreierbesetzung gemäss § 20. Bei Verhinderung eines Mitgliedes der Dreierkammer werden in erster Linie die weiteren Mitglieder der Kammer beigezogen, in zweiter Linie die übrigen ordentlichen Mitglieder des Gerichts und die Ersatzmitglieder. Dabei sind die §§ 10 und 12 sinngemäss anwendbar. \*
 
 <sup>3</sup> … \*
 
@@ -121,7 +123,7 @@ beschliesst:
 
 <sup>2</sup> Ist ein Geschäft einer Kammer zugewiesen, so übt ihr Vorsitzender hinsichtlich der Verfahrensleitung und Verfahrenserledigung alle Befugnisse aus, welche die Gesetzgebung oder diese Geschäftsordnung, insbesondere in § 9 Abs. 1 Ziff. 2 bis 4 und Ziff. 6, §§ 11 und 12 sowie §§ 17 bis 32, dem Präsidenten überträgt. \*
 
-<sup>3</sup> Gegen die Verweigerung der unentgeltlichen Rechtspflege oder des unentgeltlichen Rechtsbeistandes kann innert 30 Tagen an das Verwaltungsgericht Beschwerde geführt werden; der Entscheid liegt bei der in der Hauptsache zuständigen Kammer.
+<sup>3</sup> \*
 
 ###### § 10 Präsident – Stellvertretung
 
@@ -184,17 +186,17 @@ beschliesst:
 
 <sup>1</sup> Der Präsident bezeichnet für jedes Geschäft einen Richter als Referenten, soweit er nicht selbst als Referent amtet.
 
-<sup>2</sup> Der Referent leitet das Beweisverfahren und bestimmt die Entschädigungen, die an Zeugen und Übersetzer zu entrichten sind.
+<sup>2</sup> Der Präsident kann die Leitung des Beweisverfahrens sowie die Vornahme der nötigen verfahrensrechtlichen Anordnungen einem Referenten delegieren. Die jeweiligen Zeichnungs- und Anweisungsberechtigungen gemäss Verordnung über die Zeichnungs- und Anweisungsberechtigung am Verwaltungsgericht (ZAV VG) vom 19. Februar 2024 sind[^7] zu respektieren. \*
 
 <sup>3</sup> Der Referent unterbreitet dem Gericht einen schriftlichen Antrag oder einen Urteilsentwurf.
 
 ###### § 20 Beurteilung als Einzelrichter, in Dreier- oder Fünferbesetzung \*
 
-<sup>1</sup> Die verwaltungsrechtliche Kammer urteilt in Fünferbesetzung, über Administrativmassnahmen gemäss SVG in Dreierbesetzung. \*
+<sup>1</sup> \*
 
-<sup>2</sup> Die abgaberechtliche, die sozialversicherungsrechtliche und die fürsorgerechtliche Kammer urteilen in Dreierbesetzung, sofern nicht ein Mitglied der Dreierkammer die Beurteilung in Fünferbesetzung verlangt. \*
+<sup>2</sup> Die Kammern urteilen in Dreierbesetzung, sofern nicht ein Mitglied der Dreierkammer die Beurteilung in Fünferbesetzung verlangt. \*
 
-<sup>3</sup> Sind die Voraussetzungen für ein Nichteintreten auf eine Beschwerde, eine Klage oder einen Rekurs offensichtlich erfüllt, so kann die Beurteilung durch den Einzelrichter erfolgen. \*
+<sup>3</sup> Sind die Voraussetzungen für ein Nichteintreten auf ein Rechtsmittel offensichtlich erfüllt, so kann die Beurteilung durch den Einzelrichter erfolgen. \*
 
 ###### § 21 Vollmacht
 
@@ -274,17 +276,19 @@ beschliesst:
 
 <sup>2</sup> Die beiden Richter unterbreiten ihren Antrag dem Gesamtgericht, das über das Revisionsgesuch entscheidet.
 
-###### § 34 Veröffentlichung von grundsätzlichen Urteilen
+###### § 34 Veröffentlichung von Urteilen \*
 
-<sup>1</sup> Grundsätzliche Urteile werden in geeigneter Form veröffentlicht.
+<sup>1</sup> Das Verwaltungsgericht veröffentlicht seine Urteile in geeigneter Form. \*
 
 <sup>2</sup> Berechtigte öffentliche oder private Interessen dürfen dabei nicht verletzt werden.
+
+<sup>3</sup> In besonderen Fällen, insbesondere bei öffentlichem Interesse, können auch Verfügungen oder Beschlüsse veröffentlicht werden. \*
 
 # 3. Schlussbestimmung
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat[^7] in Kraft. Sie gilt auch für die bereits anhängigen Verfahren.
+<sup>1</sup> Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat[^8] in Kraft. Sie gilt auch für die bereits anhängigen Verfahren. \*
 
 <sup>2</sup> Diese Geschäftsordnung ist in die Gesetzessammlung aufzunehmen.
 
@@ -341,12 +345,26 @@ GS 21, 3
 | 31.01.2012 | 28.06.2012 | § 20 | Titel geändert | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 20 Abs. 2 | geändert | GS 31, 575 |
 | 31.01.2012 | 28.06.2012 | § 20 Abs. 3 | geändert | GS 31, 575 |
+| 21.02.2025 | 28.02.2025 | Erlasstitel | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | Ingress | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 4 Abs. 2 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 9 Abs. 3 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 19 Abs. 2 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 20 Abs. 1 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 20 Abs. 2 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 20 Abs. 3 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 34 | Titel geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 34 Abs. 1 | geändert | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 34 Abs. 3 | eingefügt | GS 2025/009 |
+| 21.02.2025 | 28.02.2025 | § 35 Abs. 1 | geändert | GS 2025/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.01.1977 | 27.01.1977 | Erstfassung | GS 21, 3 |
+| Erlasstitel | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
+| Ingress | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 1 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 1 Abs. 3 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 3 Abs. 1, 2. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
@@ -364,6 +382,7 @@ GS 21, 3
 | § 3 Abs. 3 | 31.01.2012 | 28.06.2012 | eingefügt | GS 31, 575 |
 | § 4 Abs. 1, 4. | 07.11.1991 | 26.03.1992 | eingefügt | GS 24, 21 |
 | § 4 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 4 Abs. 2 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 4 Abs. 3 | 31.10.1996 | 28.11.1996 | aufgehoben | GS 25, 451 |
 | § 5 Abs. 1, 1. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 5 Abs. 1, 3. | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
@@ -378,6 +397,7 @@ GS 21, 3
 | § 7<sup>bis</sup> Abs. 1, 3. | 31.01.2012 | 01.01.2013 | eingefügt | GS 31, 575 |
 | § 9 Abs. 1, 7. | 07.11.1991 | 26.03.1992 | geändert | GS 24, 21 |
 | § 9 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 9 Abs. 3 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 10 Abs. 1 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 10 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 13 | 31.01.2012 | 28.06.2012 | Titel geändert | GS 31, 575 |
@@ -386,13 +406,21 @@ GS 21, 3
 | § 13 Abs. 2 | 23.10.2007 | 01.01.2008 | geändert | GS 29, 681 |
 | § 13 Abs. 2 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
 | § 13 Abs. 3 | 07.11.1991 | 26.03.1992 | aufgehoben | GS 24, 21 |
+| § 19 Abs. 2 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 20 | 31.01.2012 | 28.06.2012 | Titel geändert | GS 31, 575 |
 | § 20 Abs. 1 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
+| § 20 Abs. 1 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 20 Abs. 2 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 20 Abs. 2 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
+| § 20 Abs. 2 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 20 Abs. 3 | 31.10.1996 | 28.11.1996 | geändert | GS 25, 451 |
 | § 20 Abs. 3 | 31.01.2012 | 28.06.2012 | geändert | GS 31, 575 |
+| § 20 Abs. 3 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 | § 25 Abs. 4 | 29.01.2004 | 09.04.2004 | geändert | GS 28, 55 |
+| § 34 | 21.02.2025 | 28.02.2025 | Titel geändert | GS 2025/009 |
+| § 34 Abs. 1 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
+| § 34 Abs. 3 | 21.02.2025 | 28.02.2025 | eingefügt | GS 2025/009 |
+| § 35 Abs. 1 | 21.02.2025 | 28.02.2025 | geändert | GS 2025/009 |
 
 [^1]: BGS 162.1
 [^2]: BGS 721.11
@@ -400,4 +428,5 @@ GS 21, 3
 [^4]: BGS 154.21
 [^5]: SR 142.20
 [^6]: BGS 161.113
-[^7]: Vom Kantonsrat genehmigt am 27. Jan. 1977 (GS 21, 11), am 26. März 1992 (GS 24, 23) und am 28. Nov.1996 (GS 25, 453).
+[^7]: BGS 162.1
+[^8]: Vom Kantonsrat genehmigt am 27. Januar 1977 (GS 21, 11), am 26. März 1992 (GS 24, 23), am 28. November 1996 (GS 25, 453) und am 21. Februar 2025 (GS 2025/009).
