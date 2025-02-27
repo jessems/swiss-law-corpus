@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2025-02-15"
-source: "https://www.lexfind.ch/tolv/251028/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/255711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 février 2025
+Dernières modifications au 28 février 2025
 
 Loi sur l'imposition des
 personnes physiques
@@ -300,7 +300,7 @@ I. Principe(6)
 soit régie par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités
 pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les
 gratifications, les pourboires, les tantièmes, les avantages appréciables en argent dérivant de participations de
-collaborateur et les autres avantages appréciables en argent.(6)
+collaborateur et les autres avantages appréciables en argent. (6)
 2 Quel que soit leur montant, les frais de formation et de formation continue à des fins professionnelles assumés
 par l’employeur, frais de reconversion compris, ne constituent pas des avantages appréciables en argent au
 sens de l’alinéa 1.(20)
@@ -445,7 +445,7 @@ f) les revenus des biens immatériels.
 provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et
 de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale,
 etc.) sont imposables à hauteur de 70%, lorsque ces droits de participation équivalent à 10% au moins du
-capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative. (15)
+capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative.(15)
 3 Le remboursement d’apports, d’agios et de versements supplémentaires (réserves issues d’apports de capital)
 effectués par les détenteurs des droits de participations après le 31 décembre 1996 est traité de la même
 manière que le remboursement du capital-actions ou du capital social. L’alinéa 4 est réservé.(15)
@@ -453,7 +453,7 @@ manière que le remboursement du capital-actions ou du capital social. L’alin�
 capitaux ou une société coopérative cotée dans une bourse suisse ne distribue pas d’autres réserves au moins
 pour un montant équivalent, le remboursement est imposable à hauteur de la moitié de la différence entre le
 remboursement et la distribution des autres réserves, mais au plus à hauteur du montant des autres réserves
-pouvant être distribuées en vertu du droit commercial qui sont disponibles dans la société. (15)
+pouvant être distribuées en vertu du droit commercial qui sont disponibles dans la société.(15)
 5 L’alinéa 4 ne s’applique pas aux réserves issues d’apports de capital :
 a) qui ont été constituées après le 24 février 2008 dans le cadre de concentrations équivalant
 économiquement à des fusions, par l’apport de droits de participation ou de droits de sociétariat dans une
@@ -605,13 +605,13 @@ Source SILGENEVE PUBLIC, 9
 rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 n) les gains unitaires jusqu’à concurrence de 1 000 francs provenant d’un jeu d’adresse ou d’une loterie
 destinés à promouvoir les ventes qui ne sont pas soumis à la loi fédérale sur les jeux d’argent, du 29
-septembre 2017, selon l’article 1, alinéa 2, lettres d et e, de cette loi; (23)
+septembre 2017, selon l’article 1, alinéa 2, lettres d et e, de cette loi;(23)
 o) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour
 les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours,
 inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres
 en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires
 forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux
-administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;(23)
+administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées; (23)
 p) les revenus perçus en vertu de la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du
 19 juin 2020.(23)
 
@@ -761,7 +761,7 @@ d’administration par des tiers. Pour son propre logement, le contribuable peut
 forfaitaire au lieu du montant effectif de ces frais et primes.
 Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, est la suivante :
 1° 15%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans,
-2° 25%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans;(33)
+2° 25%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans; (33)
 e) les coûts d’investissement destinés à économiser l’énergie et à ménager l’environnement concernant les
 bâtiments existants en tant que frais d’entretien. Il en va de même des frais de démolition en vue d’une
 construction de remplacement. Ces frais sont déductibles selon les conditions fixées, en collaboration avec
@@ -810,7 +810,7 @@ faveur d’un parti politique, pour autant alternativement que ce parti :
 a) soit inscrit au registre des partis conformément à l’article 76a de la loi fédérale sur les droits politiques, du
 17 décembre 1976;
 b) soit représenté au Grand Conseil;
-c) ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conseil.(2)
+c) ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conseil. (2)
 Art. 38(24) Frais et dépenses non déductibles
 1 Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 a) les frais d’entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses
@@ -1216,7 +1216,7 @@ soumises à un impôt annuel entier.
 2 L'impôt est calculé sur la base du taux représentant le cinquième du barème inscrit à l’article 41.
 3 Pour déterminer ce taux, les diverses prestations telles que celles mentionnées à l’alinéa 1 du présent article
 sont additionnées. Il en va de même des prestations touchées par les époux vivant en ménage commun.
-L’application de l’article 41, alinéas 2 à 4, demeure réservée. (31)
+L’application de l’article 41, alinéas 2 à 4, demeure réservée.(31)
 4 Les déductions sociales prévues aux articles 39 et 40 ne sont pas autorisées.
 
 Chapitre IV
@@ -1332,13 +1332,10 @@ l’administration. Les membres de ces commissions sont désignés par le Consei
 moitié du département chargé de l’administration fiscale cantonale et pour moitié des groupements de
 propriétaires.
 5 A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition
-par le contribuable. Cette évaluation est indexée, chaque année, à l’indice genevois des prix à la consommation.
-L’indexation annuelle ne peut toutefois pas excéder 1%.
+par le contribuable.(36)
 6 Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur
 de succession retenue par le département pour la perception des droits d’enregistrement et de succession
-correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4. Cette valeur fiscale est
-indexée annuellement à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois
-pas excéder 1%.
+correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4.(36)
 7 L’adaptation de la valeur d’estimation en vertu de l’alinéa 6 est suspendue jusqu’à la prochaine évaluation en
 vertu de l’alinéa 4 :
 a) en cas de succession, pour le logement principal de la personne décédée, s’il est attribué en propriété ou
@@ -1385,14 +1382,13 @@ a) les meubles meublants, y compris les collections artistiques et scientifiques
 comme telles, les vêtements, ustensiles de ménage et livres servant à l'usage du contribuable et de sa
 famille;
 b) le capital versé à titre d'épargne à une institution de prévoyance au sens de la législation fédérale.
-Source SILGENEVE PUBLIC, 18
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 
 Section 3
 
 Détermination de la fortune nette
+Source SILGENEVE PUBLIC, 18
 
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 Art. 56
 Déduction des dettes; cautionnement
 1 Sont déduites de la fortune brute les dettes chirographaires ou hypothécaires justifiées par titres, extraits de
@@ -1573,6 +1569,7 @@ tendant vers
 
 en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la
 fortune des époux vivant en ménage commun.
+
 Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
@@ -1711,12 +1708,11 @@ la tranche
 
 2 303,45 fr.
 
-0,6914‰
-
 plus de 3 331 758 fr.
 
 1,1475‰
 
+0,6914‰
 tendant vers
 1,1475‰(27)
 
@@ -1767,11 +1763,12 @@ Art. 63
 Obligations du contribuable exerçant une activité lucrative indépendante
 Les contribuables qui exercent une activité lucrative indépendante doivent clôturer leurs comptes à chaque
 période fiscale, en cas de cessation de leur activité lucrative, ainsi qu'à la fin de l'assujettissement. La clôture
+des comptes n'est pas obligatoire lorsque l'activité n'a débuté qu'au cours du deuxième semestre de la période
+fiscale.
 Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
-des comptes n'est pas obligatoire lorsque l'activité n'a débuté qu'au cours du deuxième semestre de la période
-fiscale.
+
 Art. 64
 
 Imposition de la fortune
@@ -1837,12 +1834,13 @@ b) la loi sur l'imposition dans le temps des personnes physiques (LIPP-II), du 3
 c) la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP-III), du 22 septembre 2000;
 d) la loi sur l'imposition des personnes physiques – Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22
 septembre 2000;
+e) la loi sur l'imposition des personnes physiques – Détermination du revenu net – Calcul de l'impôt et rabais
+d'impôt – Compensation des effets de la progression à froid (LIPP-V), du 22 septembre 2000.
 Source SILGENEVE PUBLIC, 21
 
 rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
-e) la loi sur l'imposition des personnes physiques – Détermination du revenu net – Calcul de l'impôt et rabais
-d'impôt – Compensation des effets de la progression à froid (LIPP-V), du 22 septembre 2000.
 2 Restent toutefois réservées les dispositions prévues à l’article 72, alinéa 1.
+
 Art. 70
 Dispositions procédurales
 La loi de procédure fiscale, du 4 octobre 2001, dispose des règles de procédure pour l’application de la présente
@@ -1899,21 +1897,21 @@ l’article 14 est encore applicable jusqu’à l’année fiscale 2020. (9)
 3, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui
 pour l’année 2016.(9)
 Modification du 17 décembre 2015
+13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa
+1, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui
+pour l’année 2016.(10)
 Source SILGENEVE PUBLIC, 22
 
 rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
-13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa
-
-1, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui
-pour l’année 2016.(10)
 Modification du 21 septembre 2018
 14 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 35, a lieu
+
 pour la période fiscale 2021. L’indice de renchérissement pour l’année de référence est celui pour l’année de
 l’entrée en vigueur du nouveau droit.(13)
 Modification du 17 octobre 2019
 15 La première adaptation au renchérissement, selon l’article 67, alinéa 2, des montants prévus aux articles 36
 et 39, alinéa 1, lettres a et b, a lieu pour la période fiscale 2021. L’indice de renchérissement pour l’année de
-référence est celui pour l’année de l’entrée en vigueur du nouveau droit. (17)
+référence est celui pour l’année de l’entrée en vigueur du nouveau droit.(17)
 Modification du 2 septembre 2022
 16 La première adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 36A a
 lieu pour la période fiscale 2025. L'indice de référence est celui pour l'année de l'entrée en vigueur du nouveau
@@ -1963,6 +1961,8 @@ par Arrêt TF 2C_735/2017, du
 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A,
 49/4;
 n.t. : 19B/1, 22/2, 22/3, 23/1b
+16. n.t. : 27/k
+17. n. : 72/15; n.t. : 36, 39/1
 
 Date
 d'adoption
@@ -2018,11 +2018,14 @@ vigueur
 01.01.2020
 01.01.2020
 
+13.09.2019
+17.10.2019
+
+01.01.2019
+01.01.2021
 Source SILGENEVE PUBLIC, 23
 
 rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
-16. n.t. : 27/k
-17. n. : 72/15; n.t. : 36, 39/1
 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d
 19. n.t. : 4, 44/2, 44/6
 20. n. : 3/2g;
@@ -2049,15 +2052,13 @@ n.t. : 67/2, 67/5
 33. n.t. : 34/d
 34. n.t. : 41/1
 35. n.t. : 25/3, 34/b
+36. a. : 52/5 phr. 2, 52/5 phr. 3, 52/6 phr. 2,
+52/6 phr. 3 (Arrêt TF 9C_606/2024)
 
-13.09.2019
-17.10.2019
 16.01.2020
 16.01.2020
 30.10.2020
 
-01.01.2019
-01.01.2021
 01.01.2020
 01.01.2021
 19.12.2020
@@ -2093,6 +2094,7 @@ n.t. : 67/2, 67/5
 23.11.2023
 24.11.2024
 13.12.2024
+28.02.2025
 
 01.01.2024
 29.08.2023
@@ -2101,5 +2103,6 @@ n.t. : 67/2, 67/5
 01.01.2024
 01.01.2025
 15.02.2025
+28.02.2025
 
 Source SILGENEVE PUBLIC, 24
