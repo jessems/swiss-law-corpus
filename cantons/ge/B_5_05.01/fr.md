@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245574/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 05.01: Règlement d’application de la loi générale relative au pers
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er septembre 2024
+Dernières modifications au 28 février 2025
 
 Règlement d’application de la loi
 générale relative au personnel de
@@ -78,8 +78,8 @@ rsGE B 5 05.01: Règlement d’application de la loi générale relative au pers
 Art. 5
 Etat de santé
 1 Le membre du personnel doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction.
-2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du
-personnel de l’Etat.
+2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de prévention
+et de santé au travail(44).
 3 Suite à un examen médical, le médecin-conseil remet à l’intéressé, à l’office du personnel, au chef de service
 intéressé ainsi qu’à la caisse de prévoyance, une attestation d’aptitude, d’aptitude sous conditions ou
 d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
@@ -283,7 +283,7 @@ travailleur de la fonction publique.(3)
 mesure où cela est possible, à des endroits qui ne sont pas à la vue du public. Les services s’efforcent de
 mettre des panneaux à la disposition des organisations.
 4 Les chefs de service ne peuvent s’opposer à la distribution de tracts ou à l’affichage à l’intérieur des locaux
-administratifs, mais veillent à ce que cette diffusion ne perturbe pas la bonne marche de leur service. (3)
+administratifs, mais veillent à ce que cette diffusion ne perturbe pas la bonne marche de leur service.(3)
 5 Le personnel reçoit l’autorisation de se réunir après les heures de travail, dans un local mis à disposition par
 la direction des services concernés, dans la mesure des disponibilités.
 6 Un local par grande unité administrative ou par zone géographique est mis à disposition des organisations
@@ -366,7 +366,7 @@ appels et à leur durée, au poste de travail informatique ou au compte de messa
 par le chef du département ou son secrétaire général. Ces mesures respectent, dans toute la mesure du
 possible, la sphère privée des membres du personnel concernés. (18)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les
-membres du personnel et les mesures de contrôle y relatives.(18)
+membres du personnel et les mesures de contrôle y relatives. (18)
 Art. 24
 Absences
 1 Un membre du personnel empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le
@@ -540,7 +540,7 @@ atteint dans sa santé : le congé est limité au temps nécessaire
 moyennant un certificat médical dès le 1er jour (sauf pour les
 enfants jusqu’à 10 ans)(39)
 2 La supérieure ou le supérieur hiérarchique est compétent pour fixer, d’entente avec le membre du personnel,
-la date des congés mentionnés à l’alinéa 1, lettres a, b et m.(39)
+la date des congés mentionnés à l’alinéa 1, lettres a, b et m. (39)
 3 Les membres du personnel qui n’ont été qu’une partie de l’année au service de l’Etat ont droit aux congés
 spéciaux mentionnés à l’alinéa 1, lettres a, m et n, proportionnellement à la durée de leur activité. (39)
 4 Les congés spéciaux mentionnés à l’alinéa 1 sont proportionnels au taux d’activité des membres du personnel,
@@ -563,7 +563,7 @@ b) au-delà du 6e mois, à 20 semaines.(4)
 3 En cas d’hospitalisation ininterrompue du nouveau-né durant 2 semaines au moins immédiatement après sa
 naissance, la durée du congé est prolongée d’une durée équivalente à celle de l’hospitalisation, mais de
 8 semaines au plus.(38)
-4 Le jour de l’accouchement est compté dans la période de congé maternité. (38)
+4 Le jour de l’accouchement est compté dans la période de congé maternité.(38)
 5 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20
 semaines, les dispositions relatives à la maladie sont applicables dès le 1er jour d’absence.(38)
 6 Le congé maternité ne peut être cumulé avec celui octroyé selon l'article 34C.(38)
@@ -748,7 +748,7 @@ lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (20)
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
-14 jours, dès réception du compte rendu de l'entretien de service. (20)
+14 jours, dès réception du compte rendu de l'entretien de service.(20)
 Procédure écrite
 6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
 se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
@@ -774,7 +774,7 @@ suivantes :
 a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 2 ans et avoir
 accompli à satisfaction les tâches qui lui incombaient à ce titre;(10)
 b) être capable d’exercer ses droits civils;
-c) être, si la fonction occupée ou un intérêt public le commande, domiciliée dans le canton. (15)
+c) être, si la fonction occupée ou un intérêt public le commande, domiciliée dans le canton.(15)
 2 Tout fonctionnaire peut, avec motifs à l’appui, demander son transfert dans un autre service de
 l’administration. Les dispositions relatives à la mise au concours des fonctions permanentes restent réservées.
 3 Le fonctionnaire peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la
@@ -839,7 +839,7 @@ Mise au concours des fonctions permanentes
 Art. 50
 Ouverture d’inscription
 1 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration.
-2 Une inscription publique peut aussi être ouverte. (15)
+2 Une inscription publique peut aussi être ouverte.(15)
 3 Lors de toute inscription, le chef du département peut pressentir la candidature d'une personne qu'il estime
 avoir la qualification requise pour occuper le poste.(15)
 4 L'office du personnel prend toutes les mesures pour la publication des inscriptions internes ou publiques; cette
@@ -1460,6 +1460,7 @@ a. : 36
 (33A/1, 33A/2, 34/2a)
 42. n.t. : 92/1
 43. n. : 19A, 96
+44. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 
 31.08.2016
 11.04.2018
@@ -1493,8 +1494,10 @@ a. : 36
 
 28.06.2023
 14.08.2024
+28.02.2025
 
 05.07.2023
 01.09.2024
+28.02.2025
 
 Source SILGENEVE PUBLIC, 21
