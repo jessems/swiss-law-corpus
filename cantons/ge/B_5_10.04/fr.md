@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245579/fr"
+version: "2025-02-28"
+source: "https://www.lexfind.ch/tolv/251235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er septembre 2024
+Dernières modifications au 28 février 2025
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -130,10 +130,10 @@ Art. 4(26)
 Art. 5
 Etat de santé
 1 Le membre du personnel doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction. (37)
-2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du
-personnel de l’Etat.(49)
-3 Suite à un examen médical, le service de santé du personnel de l’Etat émet un préavis médical spécifiant, s'il
-y a lieu, les limitations fonctionnelles.(49)
+2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de prévention
+et de santé au travail(65).(49)
+3 Suite à un examen médical, le service de prévention et de santé au travail (65) émet un préavis médical
+spécifiant, s'il y a lieu, les limitations fonctionnelles.(49)
 4 Les maladies professionnelles de caractère temporaire, d’origine physique ou mentale, ne peuvent conduire
 à la suppression ou à la diminution du salaire.(37)
 Art. 5A(43) Conditions de réputation et extrait des casiers judiciaires
@@ -438,7 +438,7 @@ Art. 24
 Obligation de garder le secret
 1 Les membres du corps enseignant sont soumis au secret de fonction pour toutes les informations dont ils ont
 eu connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès
-aux documents et la protection des données personnelles (21), du 5 octobre 2001, ne leur permet pas de les
+aux documents et la protection des données personnelles(21), du 5 octobre 2001, ne leur permet pas de les
 communiquer à autrui. L'obligation de garder le secret subsiste après la cessation des rapports de service.
 2 Les membres du corps enseignant qui sont cités à comparaître dans un procès civil, pénal ou administratif
 pour être entendus comme témoins sur les constatations qu’ils ont pu faire en raison de leurs fonctions ou au
@@ -834,7 +834,7 @@ les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un
 responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit
-lorsque l'entretien a pour objet une infraction aux devoirs du personnel.(25)
+lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
@@ -1225,7 +1225,7 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l’indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée,
-le fait qu’il prend fin à son échéance, sous réserve de l’article 76;(43)
+le fait qu’il prend fin à son échéance, sous réserve de l’article 76; (43)
 f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend
@@ -1441,7 +1441,7 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l'indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, d’un an après l'obtention du titre professionnel requis,
-acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance; (43)
+acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance;(43)
 f) la charge de l'enseignement et la répartition des périodes hebdomadaires; (37)
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de
 l'obtention du titre requis, notamment de tout arrêt, suspension, élimination ou échec définitif de la
@@ -1494,7 +1494,7 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 Art. 92A(7) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.(30)
 
 Chapitre IV
 
@@ -1681,7 +1681,7 @@ b) prononcée par la conseillère ou le conseiller d'Etat chargé du départemen
 Art. 110(20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.(30)
 
 Chapitre IV
 
@@ -2649,6 +2649,8 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 63. n. : 19A, 167/5
 64. n.t. : rectification selon 7C/1, B 2 05
 (1A/c, 102/1)
+65. n.t. : rectification selon 7C/1, B 2 05 (5/2,
+5/3)
 
 27.07.2016
 
@@ -2705,5 +2707,9 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 03.04.2024
 01.09.2024
 27.08.2024
+
+28.02.2025
+
+28.02.2025
 
 Source SILGENEVE PUBLIC, 38
