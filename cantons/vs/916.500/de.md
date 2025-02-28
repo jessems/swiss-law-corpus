@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss über die Sömmerung 2024"
+title: "Beschluss über die Sömmerung 2025"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/244858/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,14 +12,17 @@ format: "pdf"
 916.500
 
 Beschluss
-über die Sömmerung 2024
-vom 28.02.2024 (Stand 01.03.2024)
+über die Sömmerung 2025
+vom 12.03.2025 (Stand 01.03.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (Lebensmittelgesetz, LMG);
 eingesehen das Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (Gewässerschutzgesetz, GSchG);
 eingesehen den Artikel 32 Absatz 1 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995 (TSV);
-eingesehen die Artikel 69, 77, 78 und 101 der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV);
+eingesehen die Artikel 69, 78 und 101 der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV);
+eingesehen den Artikel 10d der Verordnung über die Jagd und den Schutz
+wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung,
+JSV);
 auf Antrag des für die Gesundheit zuständigen Departements,
 beschliesst:
 
@@ -38,17 +41,17 @@ Transport darf nur in gereinigten und desinfizierten Tiertransportfahrzeugen
 erfolgen.
 2
 
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+916.500
 Die auf der Alp verantwortlichen Tierhalter oder Tierhalterinnen sowie das
 weitere Alppersonal sind verpflichtet, die Sömmerungstiere gewissenhaft
 und im Rahmen des Möglichen täglich zu beobachten und beim geringsten
 Krankheitsverdacht den zuständigen Tierarzt beizuziehen.
 3
 
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-916.500
 Die Sömmerung beginnt am 15. Mai und endet am 15. Oktober. Der
 Kantonstierarzt kann auf schriftliches und begründetes Gesuch hin die Erlaubnis für eine Sömmerungsdauer bis am 30. Oktober erteilen. Wenn sich
 Tiere über dieses Datum hinaus auf der Sommerweide befinden sollten und
@@ -77,6 +80,8 @@ f)
 g)
 h)
 
+2
+
 das Datum der ersten und letzten Anwendung;
 die Kennzeichnung der behandelten Tiere oder Tiergruppe wie bspw.
 die Ohrmarke;
@@ -89,6 +94,7 @@ Lebensmittel;
 der Name der abgabeberechtigten Person, die das Tierarzneimittel
 verschrieben, abgegeben oder verabreicht hat.
 
+916.500
 Werden Medikamente auf Vorrat bezogen, muss mit dem Tierarzt eine
 Tierarzneimittelvereinbarung abgeschlossen werden. Wird eine Tierarzneimittelvereinbarung abgeschlossen, muss der Tierarzt im Sömmerungsbetrieb während der Sömmerungsperiode mindestens einen Betriebsbesuch
 durchführen (Art. 10 und Anhang 1 TAMV). Bei Medikamenten, die auf Vorrat bezogen oder zurückgegeben werden, müssen folgende Aufzeichnungen
@@ -97,15 +103,11 @@ in einer Inventarliste vorgenommen werden:
 
 a)
 b)
-2
-
-das Datum der Übergabe;
-der Handelsname;
-
-916.500
 c)
 d)
 
+das Datum der Übergabe;
+der Handelsname;
 die Menge in Konfektionseinheiten;
 die Bezugsquelle, resp. die Person, welche die Arzneimittel zurücknimmt.
 
@@ -137,6 +139,9 @@ dem Kantonstierarzt zu vergraben. Über Spezialfälle entscheidet der
 Kantonstierarzt.
 1
 
+3
+
+916.500
 2 Tierverkehrskontrolle
 Art. 3
 
@@ -147,9 +152,6 @@ Weisungen wie für den übrigen Tierverkehr. Die nachfolgenden Punkte sind
 besonders zu beachten.
 1
 
-3
-
-916.500
 Art. 4
 
 Aufgaben des für den Sömmerungsbetrieb verantwortlichen
@@ -168,9 +170,8 @@ d)
 
 e)
 
-er muss die vorgeschriebenen Begleitdokumente, Tierlisten und Zeugnisse von den Tierhaltern am Tag der Auffuhr einziehen und ein Tierverzeichnis gemäss Artikel 8 TSV erstellen; das Tierverzeichnis enthält
-die Zu- und Abgänge, die Kennzeichen sowie die Belegungs- und
-Sprungdaten;
+er muss die vorgeschriebenen Begleitdokumente, Tierlisten und Zeugnisse von den Tierhaltern am Tag der Auffuhr einziehen und ein Tierverzeichnis gemäss Artikel 8 der Tierseuchenverordnung (TSV) erstellen; das Tierverzeichnis enthält die Zu- und Abgänge, die Kennzeichen
+sowie die Belegungs- und Sprungdaten;
 er muss allfällige Mutationen oder Abgänge (Krankheit, Unfall, Raubtiere) während der Sömmerungsperiode im Tierverzeichnis (TVD)
 nachführen;
 Ende der Sömmerung: er gibt die beim Auftrieb mitgebrachten Begleitdokumente wieder zurück unter folgenden Bedingungen:
@@ -194,6 +195,9 @@ Begleitdokument - Tierliste
 Klauentiere dürfen nur mit einem Begleitdokument versehen in einen anderen Betrieb transportiert werden.
 1
 
+4
+
+916.500
 Werden mehrere Tiere transportiert, empfiehlt es sich, diese auf der Tierliste aufzuführen.
 2
 
@@ -201,12 +205,9 @@ Eine Tierliste kann nur zusammen mit einem Begleitdokument verwendet
 werden. Auf dem Begleitdokument ist das Kästchen "Tierliste s. Beilage“ anzukreuzen.
 3
 
-4
-
-916.500
 Art. 6
 
-Melden von Tierbewegungen von Tieren der Rinder-, Schafund Ziegengattung an die TVD
+Melden von Tierbewegungen von Tieren der Rinder-, Schafund Ziegengattung an die Tierverkehrsdatenbank (TVD)
 
 Sämtliche Tierbewegungen von Tieren der Rinder-, Schaf- und Ziegengattung zu Sömmerungsbetrieben, Hirtenbetrieben, Gemeinschaftsweidebetrieben und zur Sömmerung im Ausland, müssen an die Tierverkehrsdatenbank
 via dem Portal www.agate.ch gemeldet werden. Die Informationen der Tierverkehrsdatenbank zu den verschiedenen Meldearten und -möglichkeiten
@@ -244,6 +245,9 @@ dem Sömmerungsbetrieb bleiben. Bei Fragen hilft der Agate-Helpdesk unter
 info@agatehelpdesk.ch oder unter Tel. 0848 222 400 weiter.
 1
 
+5
+
+916.500
 Art. 9
 
 Melden von Adressänderungen an die Hundedatenbank
@@ -254,9 +258,6 @@ vorgesehen ist ein Feld, in welchem temporäre Adressen eingetragen werden könn
 0848 777 100.
 1
 
-5
-
-916.500
 3 Sömmerungsvorschriften für den Grenzweidegang
 Art. 10
 
@@ -271,28 +272,40 @@ Art. 11
 
 Massnahmen in der Schweiz vor Antritt der Sömmerung
 
-In Bezug auf die Bovine Virus-Diarrhoe (BVD) gelten sinngemäss die Bestimmungen nach Artikel 18.
+In Bezug auf die Bovine Virus-Diarrhoe (BVD) gelten sinngemäss die Bestimmungen nach Artikel 19.
 1
 
-In Bezug auf die Blauzungenkrankheit gelten die aktuellen Bestimmungen
-und Anforderungen derjenigen Länder, in welche die Tiere zur Sömmerung
-verbracht werden. Tiere, die in Frankreich gesömmert werden, müssen gegen BTV-4 und BTV-8 geimpft werden. Tiere, die in Österreich gesömmert
-werden, müssen gegen BTV-8 geimpft werden. Tiere, die in Baden-Württemberg gesömmert werden, müssen nicht gegen BTV-8 geimpft werden.
+In Bezug auf die Blauzungenkrankheit und EHD gelten grundsätzlich die
+aktuellen Bestimmungen und Anforderungen der EU gemäss Delegierter
+Verordnung (EU) 2020/688[1]. Das BLV informiert auf der Webseite Schutzmassnahmen EU. Die nutzbaren Ausnahmebestimmungen veröffentlicht die
+EU Kommission auf der Webseite Bluetongue. Für Sömmerungstiere mit
+Grenzübertritt sind die Vorgaben der Bestimmungsländer zu beachten. Eine
+Impfung der Tiere gegen BTV-3, BTV-4 und BTV-8 sowie EHD sollte bei
+Verfügbarkeit der Impfstoffe erfolgen..
 2
 
+Vor Antritt der Sömmerung und für den Fall, dass ein Sömmerungsgebiet
+von BT oder EHD betroffen wird oder in eine Zone zu liegen kommt, sind direkte Absprachen zwischen den zuständigen Behörden erforderlich.
+3
+
+6
+
+916.500
 Die zur Sömmerung vorgesehenen Tiere müssen innerhalb 48 Stunden vor
 Antritt des Grenzweidegangs am Herkunftsort amtstierärztlich untersucht
 werden. Der amtliche Tierarzt stellt ein Gesundheitszeugnis aus, das die
 Tiere an den Bestimmungsort begleitet. Das für den saisonalen Grenzweidegang oder den Tagesweidegang von Rindern zu verwendende Gesundheitszeugnis ist grundsätzlich ein im TRACES NT-System abgebildetes Gesundheitszeugnis. Ist kein spezielles Zeugnis verfügbar, und für den Grenzweidegang anderer Tierkategorien, für die im bilateralen Veterinärabkommen keine speziellen Zeugnisse festgelegt sind, ist das zu verwendende Zeugnis mit
 den Veterinärdiensten des Bestimmungsortes abzusprechen. Das Gesundheitszeugnis für den Grenzweidegang bzw. den Tagesweidegang enthält folgende Angaben:
-3
+4
 
 a)
 
 b)
 c)
 
-6
+d)
+e)
+f)
 
 Bestätigung des Amtstierarztes, dass der Betrieb, dessen Tiere gesömmert werden, nicht wegen einer Rinderkrankheit gesperrt oder
 anderweitig beschränkt ist;
@@ -302,12 +315,6 @@ die Rinder des Betriebes, die gesömmert werden sollen, sind in den
 letzten 30 Tagen auf dem Herkunftsbetrieb gehalten worden und nicht
 mit einem Tier in Kontakt gekommen, das aus dem Ausland importiert
 wurde;
-
-916.500
-d)
-e)
-f)
-
 Anzahl der Rinder und Kennzeichnung (Ohrmarke);
 Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50 km);
 Anschrift des Bestimmungsbetriebes inkl. Registriernummer des ausgeschiedenen Weideplatzes; beim Grenzweidegang nach Deutschland
@@ -317,8 +324,11 @@ Zwischen dem Tierhalter und dem delegierten Tierarzt (kann nach Ermessen des Kan
 muss eine schriftliche Vereinbarung getroffen werden, in der sich der Tierhalter mit all den vorgesehenen Massnahmen sowie allen anderen auf lokaler Ebene des Bestimmungslandes eingeführten Massnahmen einverstanden erklärt und sich verpflichtet, alle anfallenden Kontrollkosten zu übernehmen. Insbesondere muss in dieser Vereinbarung die Informationspflicht des
 Halters gegenüber den ausländischen Behörden (rechtzeitige Meldung der
 Ankunft und der geplanten Rückkehr) festgehalten werden.
-4
+5
 
+7
+
+916.500
 Das zuständige kantonale Veterinäramt meldet den Veterinärbehörden des
 Nachbarlandes den Abgang der Tiere spätestens 24 Stunden vor Antritt des
 geplanten Grenzweideganges in Form einer TRACES-Meldung. In Absprache mit den zuständigen regionalen Veterinärbehörden des Nachbarlandes
@@ -327,26 +337,24 @@ Im TRACES-System existiert nur für die Sömmerung/den Grenzweidegang
 von Rindern ein spezielles Zeugnis. Für Schafe und Ziegen existieren z.T.
 regionale Zeugnismuster. In jedem Fall muss aber das vom zuständigen
 amtlichen Tierarzt unterschriebene und abgestempelte Original des Zeugnisses die Tiere begleiten.
-5
+6
 
 Der Tierhalter meldet den Abgang von Tieren der Rindergattung an die
-Tierverkehrsdatenbank.
-6
+TVD.
+7
 
 Die Tiere stehen während des gesamten Weideganges im Ausland unter
 zolltechnischer Kontrolle. Der Tierbesitzer hat sich beim Zoll über die entsprechenden Vorschriften und Abläufe zu orientieren.
-7
-
-Aufgrund der Anwendung der bilateralen Verträge erhebt der Schweizer
-Zoll keine veterinärtechnischen Gebühren im Auftrag des BLV mehr.
 8
 
-Besondere Massnahmen für den Grenzweidegang in Vorarlberg (Österreich): Die Kantone machen die Tierhalter auf das erhöhte Risiko einer Infektion mit boviner Tuberkulose aufmerksam.
+Aufgrund der Anwendung der bilateralen Verträge erhebt der Schweizer
+Zoll keine veterinärtechnischen Gebühren im Auftrag des Bundesamts für
+Lebensmittelsicherheit und Veterinärwesen (BLV) mehr.
 9
 
-7
+Besondere Massnahmen für den Grenzweidegang in Vorarlberg (Österreich): Die Kantone machen die Tierhalter auf das erhöhte Risiko einer Infektion mit boviner Tuberkulose aufmerksam.
+10
 
-916.500
 Beim Tagesweidegang müssen Massnahmen nach den Absätzen 2 bis 6
 nur zu Beginn der Weideperiode ergriffen werden. Für alle weiteren Grenzübertritte im gleichen Kalenderjahr ist keine amtstierärztliche Untersuchung
 oder TRACES-Meldung mehr notwendig und es fallen auch keine weiteren
@@ -354,15 +362,19 @@ Gebühren an. Der Tierbesitzer muss sich schriftlich verpflichten, jeden Kontakt
 Veterinäramt als auch den Veterinärbehörden im Ausland unverzüglich zu
 melden und die Veterinärbehörden im Ausland über das Ende der Weidezeit
 zu informieren.
-10
+11
 
 Art. 12
 
 Massnahmen am Bestimmungsort im Ausland
 
-Die Tiere dürfen keinen Kontakt mit ausländischen Herden haben (so gelten von den Rinderbeständen in den Nachbarländern nur derjenige in Österreich als "amtlich frei von IBR auf nationaler Ebene“, auch die BVD ist vielerorts verbreitet).
+Die Tiere dürfen keinen Kontakt mit ausländischen Herden haben (so gelten von den Rinderbeständen in den Nachbarländern nur derjenige in Österreich und Deutschland "amtlich frei von IBR auf nationaler Ebene“; auch die
+BVD ist vielerorts verbreitet).
 1
 
+8
+
+916.500
 Die Tiere sind am Bestimmungsort von den zuständigen Veterinärbehörden unverzüglich amtstierärztlich zu kontrollieren. Der Tierhalter ist dafür
 verantwortlich, dass die ausländischen Behörden rechtzeitig über die Ankunft der Tiere informiert werden.
 2
@@ -385,7 +397,7 @@ c)
 d)
 e)
 
-8
+f)
 
 Datum des Abtransportes;
 Anzahl der Rinder und Kennzeichnung (Nummer der Ohrmarke);
@@ -393,10 +405,6 @@ Anschrift des Bestimmungsbetriebes;
 Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50 km);
 Bestätigung des Amtstierarztes, die Rinder innerhalb von 48 Stunden
 vor der Rückkehr in den Heimatbetrieb untersucht und frei von Anzeichen einer Infektionskrankheit befunden zu haben;
-
-916.500
-f)
-
 Bestätigung des Amtstierarztes, dass die Sömmerungsweide nicht wegen einer Rinderkrankheit gesperrt werden musste oder während der
 Weidezeit ein Tuberkulose-, Brucellose- oder Leukosefall aufgetreten
 ist.
@@ -412,6 +420,9 @@ zu unterrichten. Für alle weiteren Grenzübertritte im gleichen Kalenderjahr
 ist keine Untersuchung oder TRACES–Meldung notwendig.
 6
 
+9
+
+916.500
 Art. 13
 
 Massnahmen in der Schweiz nach Rückkehr der Tiere
@@ -427,7 +438,7 @@ anstatt auf dem Herkunftsbetrieb sowohl im Herkunfts- als auch im Bestimmungslan
 2
 
 Der Tierhalter meldet den Zugang von Tieren der Rindergattung an die
-Tierverkehrsdatenbank.
+TVD.
 3
 
 Es gibt keine Vorschriften des BLV zur amtstierärztlichen Überwachung
@@ -441,9 +452,6 @@ Blauzungenkrankheit geimpft wurden, müssen mittels Blutuntersuchung auf
 das Vorhandensein von Blauzungenvirus untersucht werden.
 5
 
-9
-
-916.500
 Besondere Massnahmen für den Grenzweidegang in Vorarlberg (Österreich): Alle Rinder werden einer Untersuchung auf bovine Tuberkulose mittels Hauttuberkulintest unterzogen. Die Untersuchung findet frühestens 8
 Wochen nach der Rückkehr in die Schweiz statt. Die Rinder unterliegen bis
 zum Vorliegen des Untersuchungsresultates einer Verbringungssperre.
@@ -457,6 +465,9 @@ Als Begleitdokument nach Artikel 12 TSV gilt für den Transport vom Herkunftsbet
 erübrigt sich demnach die Ausstellung eines Begleitdokumentes.
 1
 
+10
+
+916.500
 Art. 15
 
 Bewilligung für den grenzüberschreitenden Transport
@@ -492,9 +503,6 @@ Der während der Sömmerung verantwortliche Tierhalter muss jeden Abort
 von Tieren der Rindergattung dem delegierten Tierarzt melden.
 1
 
-10
-
-916.500
 Tiere, welche Anzeichen von Verwerfen zeigen oder bereits verworfen haben, sind sofort von der Herde abzusondern. Die Tiere sind so lange von der
 Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen ist.
 2
@@ -504,6 +512,9 @@ eine Probenentnahme durch einen Tierarzt/eine Tierärztin zu suchen, sicherzuste
 mehrmals gründlich zu reinigen.
 3
 
+11
+
+916.500
 Art. 19
 
 Bovine Virus-Diarrhoe (BVD)
@@ -539,9 +550,6 @@ dem vorgesehenen Datum der Sömmerung erfolgen. Tierärztliche Zeugnisse mit ein
 dürfen nicht angenommen werden.
 2
 
-11
-
-916.500
 Die Tiere gemäss Absatz 2 dieses Artikels, müssen im Fall eines Abortes
 den Sömmerungsbetrieb verlassen.
 3
@@ -560,6 +568,9 @@ von weniger als 262 Tage), wobei das Kalb während mindestens 10 Tagen
 überlebt. In diesem Fall ist eine tierärztliche Bestätigung erforderlich.
 6
 
+12
+
+916.500
 Während der Sömmerungszeit sind die Alpvorstände und Alpvögte berechtigt, ein Tier, das in eine der beiden vorgenannten Kategorien eingereiht
 werden müsste, wegzubringen.
 7
@@ -579,9 +590,29 @@ Schafe
 Bei Räude wird eine vorbeugende Behandlung der Schafe vor der Sömmerung gegen die Räude empfohlen.
 1
 
-Es dürfen nur Tiere mit einem gesunden Fundament aufgetrieben werden.
-Hinkende Tiere, besonders solche, die Anzeichen der Klauenfäule (Moderhinke) zeigen, werden herdenweise in den Herkunftsbestand zurückgewiesen.
 2
+
+Bezüglich der Moderhinke-Krankheit (Klauenfäule):
+
+a)
+b)
+
+c)
+d)
+
+dürfen nur Tiere aus Tierhaltungen mit dem Moderhinke-Status "frei" in
+Sömmerungsbetriebe verstellt werden;
+ist der Alpbewirtschafter dafür verantwortlich, dass eine Auffuhrkontrolle durchgeführt wird. Die Tiere sind hinsichtlich Lahmheiten zu
+kontrollieren. Hinkende Tiere, besonders solche mit Anzeichen der
+Moderhinke, sind fahrzeugweise bzw. herdenweise in den Herkunftsbestand zurückzuweisen und der Kantonstierärztin / dem Kantonstierarzt zu melden (Seuchenverdacht);
+ist die gemeinsame Nutzung von Sammelplätzen und Wegen durch
+Schafe verschiedener Alpen soweit möglich zu vermeiden;
+kann die Kantonstierärztin / der Kantonstierarzt auf Gesuch hin Sömmerungsbetriebe bewilligen, die ausschliesslich Schafe aus Tierhaltungen mit dem Status "gesperrt" aufnehmen dürfen. Voraussetzung ist,
+dass der Alpbewirtschafter nachweisen kann, dass für andere Schafe
+keine Gefahr einer Ansteckung besteht und dass Massnahmen zur
+Gewährleistung des Tierwohls und zum Schutz der Wildtiere getroffen
+werden. Die Kantonstierärztin / der Kantonstierarzt ordnet über solche
+Sömmerungsbetriebe die einfache Sperre 1. Grades sowie die erforderlichen sichernden Massnahmen an.
 
 Es dürfen keine Tiere auf Alpen und Sömmerungsweiden verbracht werden, die klinische Anzeichen der infektiösen Augenentzündung aufweisen
 (stark gerötete Augen, eitrige Verklebungen, Augentrübungen).
@@ -591,65 +622,52 @@ Es dürfen keine Tiere auf Alpen und Sömmerungsweiden verbracht werden, die kli
 
 Jeder Abort ist dem delegierten Tierarzt zu melden.
 
+13
+
+916.500
 Art. 22
 1
-
-12
 
 Ziegen
 
 Jeder Abort ist dem delegierten Tierarzt zu melden.
 
-916.500
 5 Herdenschutzhunde
 Art. 23
 
 Definition und Organisation
 
 Gemäss Artikel 30 AGTSchG, gelten nur solche Hunde als Herdenschutzhunde, welche in einem mit der anerkannten Einrichtung abgeschlossenem
-Vertrag aufgeführt sind.
+Vertrag aufgeführt sind, d. h. getestet und registriert im Sinne von Artikel 10d
+Absatz 2 der JSV.
 1
 
-Andere Nutzhunde nach Artikel 69 TSchV können für die Bewachung und
-den Schutz von Nutztieren eingesetzt werden, nachdem sie durch einen von
-der kantonalen Fachstelle für Herdenschutz organisierten Test nachgewiesen haben, dass ihr Verhalten keine objektive Bedrohung für die öffentliche
-Sicherheit darstellt und sie zum weitgehend selbstständigen Schutz von Tieren befähigt sind.
+Anerkannte Herdenschutzhunde sind ausschliesslich den Bestimmungen
+des Bundesrechts unterstellt d.h. insbesondere den vom BAFU erlassenen
+Weisungen.
 2
-
-Herdenschutzhunde, die nach Absatz 1 anerkannt sind, sind ausschliesslich den Bestimmungen des Bundesrechts unterstellt d.h. insbesondere den
-vom BAFU erlassenen Weisungen.
-3
 
 Der Hundehalter im Sinne der Tierschutzgesetzgebung ist die Person, welche den Anspruch hat über ein Tier länger als vorübergehend zu verfügen.
 Personen, die während mehreren Wochen die Verantwortung für ein Tier haben, gelten als Tierhalter. Für die Hunde im Sinne der Absätze 1 und 2 gilt
 während der Sömmerung der Verantwortliche der Alpe als Hundehalter.
-4
+3
 
 Die kantonale Kommission für Herdenschutzhunde ist das zuständige
 kantonale Organ für die nach Absatz 1 anerkannten Herdenschutzhunde, sie
 steht unter der Leitung des kantonalen Herdenschutzbeauftragten und besteht mindestens aus:
-5
+4
 
 a)
 b)
 c)
 d)
 
-dem kantonalen Herdenschutzbeauftragten (DLW, Landwirtschaftszentrum Visp);
+dem kantonalen Herdenschutzbeauftragten (DLW);
 einem Vertreter des Veterinäramtes (Vetamt, Dienststelle für Verbraucherschutz und Veterinärwesen, DVSV);
 einem Vertreter der Dienststelle für Jagd, Fischerei und Wildtiere
 (DJFW);
 ein Vertreter der Vereinigung "Walliser Wanderwege" (Valrando).
 
-Vorfälle, die durch geprüfte, im Sinne von Absatz 2, Nutzhunde verursacht
-werden, werden vom Vetamt nach Artikel 39 AGTSchG behandelt. In diesen
-Fällen ist der Halter nach Artikel 77 TSchV dafür verantwortlich, dass sein
-Hund weder Menschen noch Tiere gefährdet.
-6
-
-13
-
-916.500
 Art. 24
 
 Informationen für Spaziergänger
@@ -658,6 +676,9 @@ Der Hundehalter muss auf Platz Informationstafeln für die Spaziergänger
 auf allen Gehwegen, die die Schutzzone durchqueren aufstellen und befestigen, und dies in beiden Richtungen.
 1
 
+14
+
+916.500
 Diese Informationstafeln müssen klar, ersichtlich und verständlich sein,
 auch für Leute, die die mit Herdenschutzhunden verbundene Gefahr nicht
 kennen. Sie muss folgende Informationen enthalten:
@@ -676,7 +697,7 @@ kann.
 Art. 25
 
 Massnahmen bei Fällen von Aggressivität, bei verdächtigem
-oder unangemessenem Verhalten eines anerkannten Herdenschutzhundes im Sinne von Absatz 1
+oder unangemessenem Verhalten eines anerkannten Herdenschutzhundes
 
 Wird ein Vorfall oder ein unangemessenens Verhalten gegenüber Menschen oder Tieren gemeldet, so trifft die zuständige Stelle nach der Beurteilung der Situation geeignete Massnahmen.
 1
@@ -693,16 +714,10 @@ nach Beissvorfällen zur Beurteilung des Einsatzzwecks von Herdenschutzhunden (H
 nach Beschwerden über das Wildern/Streunen oder Lärm;
 bei Beschwerden über ihre Haltungsbedingungen.
 
-Die Kosten werden durch die Fachstelle "Herdenschutzhunde" des BAFUs
-getragen.
+Wenn es die Situation erfordert, kann das Vetamt ringende Sicherheitsmassnahmen anordnen, bis die zuständige Stelle einen Entscheid getroffen
+hat.
 3
 
-Wenn es die Situation erfordert, kann das Veterinäramt dringende Sicherheitsmassnahmen anordnen, bis die zuständige Stelle einen Entscheid getroffen hat.
-4
-
-14
-
-916.500
 6 Plätze für mobile Melkstände
 Art. 26
 
@@ -716,6 +731,9 @@ Betrifft diejenigen Sömmerungsgebiete, die mobile Melkstände benutzen,
 die an mindestens 7 aufeinanderfolgenden Tagen am gleichen Ort aufgestellt sind.
 2
 
+15
+
+916.500
 Art. 27
 1
 
@@ -759,13 +777,13 @@ Es müssen Vorkehrungen getroffen werden, damit der Boden nicht morastig und nic
 nicht tiefer als bis zum Kronsaum der Klauen im Boden einsinken.
 1
 
-15
-
-916.500
 Ausscheidungen dürfen keine Gefahr für die Gewässerqualität darstellen,
 auch nicht bei starken Regenfällen (Abfluss oder Versickerung).
 2
 
+16
+
+916.500
 7 Verantwortliche Person für die Umsetzung der guten
 Herstellungspraxis bei der Produktion von Lebensmitteln
 tierischen Ursprungs
@@ -815,9 +833,6 @@ eidgenössischen Tierseuchengesetz oder nach Artikel 28 AGTSchG mit
 Busse bestraft. Vorbehalten sind Forderungen Dritter.
 2
 
-16
-
-916.500
 Der Kantonstierarzt sowie der Kantonschemiker (Abschnitt 7) sind mit der
 Ausführung der vorliegenden Vorschriften beauftragt. Sie sind ermächtigt, in
 Dringlichkeitsfällen, alle ihnen notwendig erscheinenden Massnahmen zur
@@ -830,12 +845,12 @@ Ausführung dieses Beschlusses zu treffen.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-28.02.2024
+12.03.2025
 
 18
 
 Inkrafttreten
-01.03.2024
+01.03.2025
 
 Element
 Erlass
@@ -844,7 +859,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2024-026
+RO/AGS 2025-035
 
 916.500
 
@@ -853,15 +868,15 @@ Element
 Erlass
 
 Beschluss
-28.02.2024
+12.03.2025
 
 Inkrafttreten
-01.03.2024
+01.03.2025
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2024-026
+RO/AGS 2025-035
 
 19

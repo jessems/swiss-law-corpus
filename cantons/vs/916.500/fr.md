@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss über die Sömmerung 2024"
+title: "Beschluss über die Sömmerung 2025"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/244858/fr"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 916.500
 
 Arrêté
-concernant l'estivage 2024
-du 28.02.2024 (état 01.03.2024)
+concernant l'estivage 2025
+du 12.03.2025 (état 01.03.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 juin
@@ -21,8 +21,10 @@ vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 ju
 vu la loi fédérale sur la protection des eaux du 24 janvier 1991 (LEaux);
 vu l'article 32 alinéa 1 de l'ordonnance fédérale sur les épizooties du 27 juin
 1995 (OFE);
-vu les articles 69, 77, 78 et 101 de l’ordonnance fédérale sur la protection
-des animaux du 23 avril 2008 (OPAn);
+vu les articles 69, 78 et 101 de l’ordonnance fédérale sur la protection des
+animaux du 23 avril 2008 (OPAn);
+vu l’article 10d de ordonnance sur la chasse et la protection des mammifères et oiseaux sauvages du 29 février 1988 (ordonnance sur la chasse,
+OChP);
 sur la proposition du département en charge de la santé,
 arrête:
 
@@ -60,7 +62,7 @@ sur la protection des animaux (LALPA). Elle peut en dernier ressort faire appel 
 procéder au tir des animaux concernés.
 4
 
-Obligation d'inscrire les médicaments vétérinaires dans un registre: Selon
+Obligation d'inscrire les médicaments vétérinaires dans un registre: selon
 l'ordonnance sur les médicaments vétérinaires (OMédV), presque tous les
 médicaments vétérinaires administrés à des animaux de rente doivent être
 inscrits dans un registre (tous les médicaments remis sur ordonnance, tous
@@ -290,12 +292,17 @@ En ce qui concerne la diarrhée virale bovine (BVD), les mêmes conditions
 que pour l’estivage en Suisse s’appliquent selon l’article 18.
 1
 
-Pour ce qui est de la maladie de la langue bleue, ce sont les dispositions et
-exigences actuelles du pays où les animaux sont estivés qui s’appliquent.
-Les animaux qui sont estivés en France doivent être vaccinés contre le BTV4 et le BTV-8. Ceux qui sont estivés en Autriche doivent être vaccinés contre
-le BTV-8. Les animaux qui sont estivés dans le Bade-Wurtemberg ne
-doivent pas être vaccinés contre le BTV-8.
+S’agissant de la maladie de la langue bleue et de la maladie hémorragique
+épizootique (EHD), ce sont en principe les dispositions et les exigences actuelles du règlement délégué (UE) 2020/688 [1] qui s’appliquent L’OSAV
+fournit des informations à ce sujet sur sa page internet Mesures de protection dans les échanges avec l’UE. La Commission européenne publie les
+dérogations utilisables sur sa page web Bluetongue. Si les animaux sont estivés à l’étranger, les prescriptions du pays de destination doivent être respectées. Les animaux devraient être vaccinés contre le BTV-3, le BTV-4, le
+BTV-8 et contre l’EHD lorsque les vaccins seront disponibles.
 2
+
+Les autorités compétentes doivent convenir entre elles des modalités de
+l’estivage avant qu’il ne débute et pour le cas où une région d’estivage serait
+touchée par la BT ou l’EHD ou serait située dans une zone touchée.
+3
 
 6
 
@@ -304,7 +311,7 @@ Les animaux qu’il est prévu d’estiver doivent faire l’objet d’un examen
 leur lieu de destination. Le certificat sanitaire à utiliser pour le pacage saisonnier ou le pacage journalier des bovins est en principe un certificat sanitaire reproduit dans le système TRACES NT. En l'absence de certificat spécifique disponible, et pour le pacage des autres catégories d'animaux pour
 lesquelles l'accord vétérinaire bilatéral ne fixe aucun certificat spécial, le certificat à utiliser doit être défini avec les services vétérinaires du lieu de destination. Le certificat sanitaire à utiliser pour le pacage frontalier ou le pacage
 journalier doit comporter les informations suivantes:
-3
+4
 
 a)
 
@@ -333,7 +340,7 @@ accepter toutes les mesures prévues et les autres mesures prises au niveau
 local dans le pays de destination et il s'engage à supporter tous les frais liés
 au contrôle. La convention doit contenir une disposition stipulant que le détenteur d'animaux est tenu d'informer les autorités étrangères (annonce de
 l'arrivée des animaux et de la date prévue du retour en Suisse).
-4
+5
 
 7
 
@@ -347,38 +354,39 @@ les moutons et les chèvres, il n'existe à l'heure actuelle que des modèles de
 certificats régionaux. Néanmoins les animaux doivent être accompagnés
 dans tous les cas de l'original du certificat signé par le vétérinaire officiel
 compétent et marqué de son sceau.
-5
+6
 
 Le détenteur d'animaux annonce à la BDTA le départ d'animaux de l'espèce bovine.
-6
+7
 
 Les animaux doivent rester sous contrôle douanier pendant toute la durée
 du pacage à l’étranger. Le détenteur des animaux doit s’informer des prescriptions et des procédures auprès de la douane.
-7
+8
 
 En raison de l’application des accords bilatéraux, la douane suisse ne perçoit plus d’émoluments vétérinaires sur mandat de l’office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
-8
+9
 
 Mesures spéciales applicables au pacage transfrontalier dans le Voralberg
 (Autriche): des risques élevés existent, lors de pacage dans cette région,
 que les animaux contractent la tuberculose bovine.
-9
+10
 
 En cas de pacage journalier, les mesures visées aux alinéas 2 à 6 ne
 doivent être prises qu’au début de la période de pacage. Pour tous les
 autres franchissements de la frontière dans la même année calendaire, aucun contrôle vétérinaire officiel ou message TRACES n’est nécessaire et aucun émolument supplémentaire n’est perçu. Le détenteur des animaux s’engage, par écrit, à informer sans tarder le service ou office vétérinaire cantonal compétent et les autorités vétérinaires étrangères compétentes de tout
 contact de ses animaux avec des animaux du pays voisin et à communiquer
 à ces dernières la date de la fin du pacage.
-10
+11
 
 Art. 12
 
 Mesures au lieu de destination à l'étranger
 
 Les animaux ne doivent pas avoir de contact avec des troupeaux étrangers
-(seuls les troupeaux autrichiens, parmi tous les troupeaux de bovins des
-pays qui nous entourent, sont considérés comme "officiellement indemnes
-d'IBR sur le plan national"; en outre, la BVD est présente à de nombreux endroits).
+(seuls les troupeaux autrichiens et allemands, parmi tous les troupeaux de
+bovins des pays qui nous entourent, sont considérés comme "officiellement
+indemnes d'IBR sur le plan national"; en outre, la BVD est présente à de
+nombreux endroits).
 1
 
 8
@@ -625,9 +633,36 @@ Moutons
 En cas de gale, il est recommandé d’administrer un traitement prophylactique contre la gale à tous les moutons avant l’estivage.
 1
 
-Seuls des animaux ayant des onglons sains peuvent être estivés. Les animaux qui boitent, notamment ceux qui présentent des signes de piétin
-doivent être refoulés par troupeau entier dans leur troupeau d'origine.
 2
+
+En ce qui concerne la maladie du Piétin:
+
+a)
+
+b)
+
+c)
+
+seuls les moutons provenant d’unités d’élevage ayant le statut "indemne" de piétin peuvent être déplacés vers une exploitation d’estivage;
+l’alpagiste est tenu de contrôler les animaux conduits à l’alpage et de
+vérifier notamment s’ils boitent. Les animaux boiteux, en particulier
+ceux qui présentent des signes de piétin doivent être renvoyés dans
+leur exploitation de provenance par véhicule ou troupeau entiers et annoncés au vétérinaire cantonal (suspicion d’épizootie);
+il faut éviter autant que possible que des moutons provenant d’alpages
+différents utilisent les mêmes lieux de rassemblement ou empruntent
+les mêmes chemins;
+
+13
+
+916.500
+d)
+
+sur demande, le vétérinaire cantonal peut autoriser les exploitations
+d’estivage à accueillir exclusivement des moutons provenant d’unités
+d’élevage ayant le statut "sous séquestre". Cela n’est possible que si
+l’alpagiste peut prouver qu’il n’y a pas de risque de contamination pour
+d’autres moutons et que des mesures sont prises pour garantir le bienêtre des animaux et la protection des animaux sauvages. Le vétérinaire cantonal place ces exploitations d’estivage sous séquestre
+simple de premier degré et ordonne les mesures de sécurité nécessaires.
 
 Aucun animal présentant des signes cliniques d’ophtalmie infectieuse (forte
 rougeur des yeux, conjonctivite, yeux troubles) ne peut être mené à l'alpage
@@ -645,61 +680,46 @@ Chèvres
 
 Tout avortement doit être annoncé au vétérinaire délégué.
 
-13
-
-916.500
 5 Chiens de protection de troupeaux
 Art. 23
 
 Définition et organisation
 
 Conformément à l’article 30 LALPA seuls sont considérés chiens de protection des troupeaux les chiens visés par un contrat conclu avec l'institution
-reconnue.
+reconnue, c’est à dire testés et enregistrés au sens de l’article 10d alinéa 2
+de l’OChP.
 1
 
-D’autres chiens utilitaires au sens de l’article 69 OPAn peuvent être engagés pour la garde et la protection des animaux de rente après avoir prouvé
-par un test organisé par le service cantonal spécialisé pour la protection des
-troupeaux que leur comportement ne représente pas une menace objective
-pour la sécurité publique et sont habilités à protéger des animaux de manière largement autonome.
+Les chiens de protection des troupeaux reconnus sont exclusivement soumis aux dispositions du droit fédéral; c’est-à-dire notamment aux directives
+émises par l’OFEV.
 2
-
-Les chiens de protection des troupeaux reconnus selon l’alinéa 1 sont exclusivement soumis aux dispositions du droit fédéral; c’est-à-dire notamment
-aux directives émises par l’OFEV.
-3
 
 Le détenteur au sens de la législation sur la protection des animaux est la
 personne qui détient le pouvoir de disposer d’un animal plus que temporairement. Les personnes qui assurent pendant plusieurs semaines la responsabilité d’un animal sont considérées comme détenteurs. Pour les chiens au
 sens des alinéas 1 et 2, est considéré comme détenteur pendant l’estivage
 le responsable de l’alpage.
-4
+3
 
+14
+
+916.500
 La commission cantonale pour les chiens de protection des troupeaux est
 l’organe cantonal compétent pour les chiens de protection reconnus au sens
 de l’alinéa 1, il est placé sous la direction du responsable cantonal pour la
 protection des troupeaux et se compose au minimum de:
-5
+4
 
 a)
 b)
 c)
 d)
 
-le responsable cantonal pour la protection des troupeaux (SCA, Landwirtschaftzentrum Visp);
+le responsable cantonal pour la protection des troupeaux (SCA);
 un représentant de l'Office vétérinaire cantonal (Ovet, Service de la
 consommation et affaires vétérinaires, SCAV);
 un représentant du Service de la chasse, pêche et faune (SCPF);
 un représentant de l'association valaisanne de la randonnée (Valrando).
 
-Les incidents qui seraient provoqués par des chiens utilitaires testés au
-sens de l'alinéa 2 sont traités par l'Ovet selon l'article 39 LALPA. Dans ces
-cas, leur détenteur est responsable conformément à l'article 77 OPAn de
-faire en sorte que leur chien ne mette pas en danger des êtres humains ou
-des animaux.
-6
-
-14
-
-916.500
 Art. 24
 
 Information des promeneurs
@@ -723,7 +743,7 @@ un ou plusieurs numéros de téléphone en cas de problème.
 
 Art. 25
 
-Mesures en cas d'agression, de comportement suspect ou inadéquat d'un chien de protection reconnu au sens de l'alinéa 1
+Mesures en cas d'agression, de comportement suspect ou inadéquat d'un chien de protection reconnu
 
 Lors de l'annonce d'un incident ou d'un comportement inadéquat avec des
 personnes ou des animaux, l'organe compétent prend les mesures appropriées après évaluation de la situation.
@@ -742,13 +762,12 @@ chiens de protection de troupeaux (CPT);
 après une plainte pour chasse/divagation ou pour nuisance sonore;
 lors de plainte sur leurs conditions de détention.
 
-Les frais engendrés par l'expertise sont à la charge du service spécialisé
-de l'OFEV "Chiens de protection des troupeaux".
+Si la situation l'exige, l'Ovet peut ordonner des mesures sécuritaires urgentes jusqu'à décision de l'organe compétent.
 3
 
-Si la situation l'exige, l'Ovet peut ordonner des mesures sécuritaires urgentes jusqu'à décision de l'organe compétent.
-4
+15
 
+916.500
 6 Places de traites mobiles
 Art. 26
 
@@ -759,9 +778,6 @@ la production laitière dans toute zone aménagée pour ces infrastructures et
 de garantir la protection des eaux.
 1
 
-15
-
-916.500
 Les zones d'estivage concernées sont toutes celles qui utilisent les traites
 mobiles stationnant au moins 7 jours de suite sur la même place.
 2
@@ -806,13 +822,13 @@ Il faut prendre les dispositions pour empêcher toute création de bourbier.
 L’enfoncement dans le terrain ne devrait pas dépasser la couronne de l'onglon des bovins.
 1
 
+16
+
+916.500
 Les excréments ne doivent pas représenter un danger pour la qualité des
 eaux, même en cas de fortes précipitations (ruissellement ou percolation).
 2
 
-16
-
-916.500
 7 Personne garante de la mise en oeuvre des bonnes pratiques
 lors de la production des denrées alimentaires d'origine animale
 Art. 30
@@ -855,24 +871,25 @@ la loi d’application de la loi fédérale sur les épizooties ou en vertu de l
 28 LALPA. Demeure réservée la responsabilité civile vis-à-vis des tiers.
 2
 
+17
+
+916.500
 Le vétérinaire cantonal de même que le chimiste cantonal (section 7) sont
 chargés de l’exécution des présentes prescriptions. Ils sont autorisés à
 prendre d’urgence les mesures qu’ils jugeront utiles en vue de l'exécution du
 présent arrêté.
 3
 
-17
+18
 
 916.500
 
 Tableau des modifications par date de décision
 Adoption
-28.02.2024
-
-18
+12.03.2025
 
 Entrée en vigueur
-01.03.2024
+01.03.2025
 
 Elément
 Acte législatif
@@ -881,7 +898,9 @@ Modification
 première version
 
 Source publication
-RO/AGS 2024-026
+RO/AGS 2025-035
+
+19
 
 916.500
 
@@ -889,16 +908,16 @@ Tableau des modifications par disposition
 Elément
 Acte législatif
 
+20
+
 Adoption
-28.02.2024
+12.03.2025
 
 Entrée en vigueur
-01.03.2024
+01.03.2025
 
 Modification
 première version
 
 Source publication
-RO/AGS 2024-026
-
-19
+RO/AGS 2025-035
