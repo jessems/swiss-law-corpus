@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/3524/show_as_json"
+version: "2025-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/3742/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getr
 
 (Gastgewerbeverordnung, GGV)
 
-Vom 25.03.1998 (Stand 01.07.2024)
+Vom 25.03.1998 (Stand 01.03.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -45,9 +45,11 @@ beschliesst:
 
 <sup>1</sup> Ein Fähigkeitsausweis ist nicht erforderlich, wenn der Betrieb
 
-- a) \* über Ausschankräume mit einer Gesamtfläche von maximal 25 m² verfügt oder maximal 16 Sitzplätze und keine Stehplätze anbietet;
+- a) \* über Ausschankräume mit einer Gesamtfläche von maximal 25 m² verfügt oder maximal 16 Sitzplätze und keine Stehplätze anbietet oder die wöchentliche Öffnungszeit von 20 Stunden nicht übersteigt;
 - b) \* im Sortiment maximal 3 einzelne vergorene alkoholhaltige Getränke und keine Spirituosen und spirituosenhaltigen Getränke führt und
 - c) \* selbst gekochte oder sonstwie selbst verarbeitete Lebensmittel ausschliesslich gleichentags abgibt.
+
+<sup>2</sup> In Betrieben und Einrichtungen, die dem Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG) vom 12. Januar 2016[^2] unterstellt sind, ist für die Erbringung der Verpflegung im Rahmen ihrer Betreuungsaufgabe kein Fähigkeitsausweis erforderlich. \*
 
 ###### § 4 Einzelanlässe
 
@@ -59,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Im Falle des Todes, bei unfall- oder krankheitsbedingtem Ausfall sowie bei anderen begründeten Abwesenheiten der Person, die den Fähigkeitsausweis besitzt, kann der Gastgewerbebetrieb vorübergehend durch eine geeignete Person weitergeführt werden.
 
-<sup>2</sup> Einer Person, die neu einen Gastgewerbebetrieb übernehmen will und eine ausreichende praktische Tätigkeit gemäss § 10 Abs. 1 nachweist, jedoch nicht über den erforderlichen Fähigkeitsausweis verfügt, erlaubt der Gemeinderat die Betriebsführung während einer Frist von 12 Monaten. Innert dieser Frist ist der Fähigkeitsausweis zu erwerben. \*
+<sup>2</sup> Einer Person, die neu einen Gastgewerbebetrieb übernehmen will, jedoch nicht über den erforderlichen Fähigkeitsausweis verfügt, erlaubt der Gemeinderat die Betriebsführung während einer Frist von 12 Monaten. Innert dieser Frist ist der Fähigkeitsausweis zu erwerben. \*
 
 ## 1.3. Aufnahme der Wirtetätigkeit
 
@@ -106,11 +108,11 @@ beschliesst:
 
 ###### § 10 Zulassung zur Wirtefachprüfung
 
-<sup>1</sup> Zur Wirtefachprüfung wird zugelassen, wer eine praktische Tätigkeit von mindestens sechs Monaten nachweist, bei der die erforderlichen praktischen Kenntnisse über die Hygiene erworben werden konnten.
+<sup>1</sup> … \*
 
-<sup>2</sup> Über die Zulassung zur Wirtefachprüfung entscheidet das AVS. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Zulassungsentscheid steht unter dem Vorbehalt der fristgerechten Zahlung der Prüfungsgebühr. \*
+<sup>3</sup> Eine fristgerechte Zahlung der Prüfungsgebühr ist Voraussetzung für die Zulassung zur Wirtefachprüfung. \*
 
 ###### § 10a \* …
 
@@ -169,7 +171,9 @@ beschliesst:
 
 ###### § 16 Erteilung des Fähigkeitsausweises
 
-<sup>1</sup> Die erfolgreichen Kandidaten und Kandidatinnen erhalten einen Fähigkeitsausweis.
+<sup>1</sup> Der Fähigkeitsausweis wird nach erfolgreich bestandener Wirtefachprüfung und dem Nachweis einer mindestens halbjährigen Tätigkeit in einem Verpflegungsbetrieb oder einem ähnlichen Betrieb erteilt. \*
+
+<sup>2</sup> Das Anrecht auf Erteilung des Fähigkeitsausweises fällt dahin, wenn nicht innert einer Frist von drei Jahren nach bestandener Wirtefachprüfung der Nachweis der praktischen Tätigkeit gemäss Absatz 1 erbracht wird. \*
 
 ## 1.5. Anerkennung von Fähigkeitsausweisen
 
@@ -282,7 +286,7 @@ beschliesst:
 
 ###### § 29 Publikation; Inkrafttreten
 
-<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen mit dem Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^2] am 1. Mai 1998 in Kraft.
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen mit dem Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^3] am 1. Mai 1998 in Kraft.
 
 Aarau, 25. März 1998
 
@@ -369,6 +373,14 @@ Pfirter
 | 13.03.2024 | 01.07.2024 | § 23 Abs. 1, lit. f) | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 27 | aufgehoben | 2024/04-03 |
+| 22.01.2025 | 01.03.2025 | § 3 Abs. 1, lit. a) | geändert | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 3 Abs. 2 | eingefügt | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 5 Abs. 2 | geändert | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 10 Abs. 1 | aufgehoben | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 10 Abs. 2 | aufgehoben | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 10 Abs. 3 | geändert | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 16 Abs. 1 | geändert | 2025/01-05 |
+| 22.01.2025 | 01.03.2025 | § 16 Abs. 2 | eingefügt | 2025/01-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -377,9 +389,12 @@ Pfirter
 | Erlass | 25.03.1998 | 01.05.1998 | Erstfassung | 1998 S. 111 |
 | Ingress | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 3 Abs. 1, lit. a) | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 3 Abs. 1, lit. a) | 22.01.2025 | 01.03.2025 | geändert | 2025/01-05 |
 | § 3 Abs. 1, lit. b) | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 3 Abs. 1, lit. c) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 3 Abs. 2 | 22.01.2025 | 01.03.2025 | eingefügt | 2025/01-05 |
 | § 5 Abs. 2 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 5 Abs. 2 | 22.01.2025 | 01.03.2025 | geändert | 2025/01-05 |
 | § 6 Abs. 3 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 6 Abs. 3, lit. a) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 6 Abs. 3, lit. b) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
@@ -395,14 +410,19 @@ Pfirter
 | § 9 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 9 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 9 Abs. 3 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 10 Abs. 1 | 22.01.2025 | 01.03.2025 | aufgehoben | 2025/01-05 |
 | § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 10 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 10 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 10 Abs. 2 | 22.01.2025 | 01.03.2025 | aufgehoben | 2025/01-05 |
 | § 10 Abs. 3 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 10 Abs. 3 | 22.01.2025 | 01.03.2025 | geändert | 2025/01-05 |
 | § 10a | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 10a | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 10b | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 10c | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 16 Abs. 1 | 22.01.2025 | 01.03.2025 | geändert | 2025/01-05 |
+| § 16 Abs. 2 | 22.01.2025 | 01.03.2025 | eingefügt | 2025/01-05 |
 | § 17 Abs. 2 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 17 Abs. 3 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 17 Abs. 4 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
@@ -443,4 +463,5 @@ Pfirter
 | § 28a | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 
 [^1]: SAR 970.100
-[^2]: SAR 970.100
+[^2]: SAR 815.300
+[^3]: SAR 970.100
