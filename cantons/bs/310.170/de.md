@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.170"
 title: "Verordnung über die Gebühren im Gesundheitswesen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/4432/show_as_json"
+version: "2025-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/6755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4468"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren im Gesundheitswesen
 
-Vom 22. Oktober 2013 (Stand 1. Mai 2018)
+Vom 22. Oktober 2013 (Stand 1. März 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -95,6 +95,16 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für die Bewilligung der Tätigkeiten in der Fortpflanzungsmedizin gemäss Art. 8 Bundesgesetz über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) vom 18. Dezember 1998 beträgt Fr. 700.
 
+###### § 10a \* Zulassung von ambulanten Leistungserbringern
+
+<sup>1</sup> Die Gebühr für die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Art. 36 KVG beträgt für:
+
+- a) selbstständig tätige Gesundheitsfachpersonen
+- b) Betriebe und Organisationen
+- c) Laboratorien
+- d) Abgabestellen für Mittel und Gegenstände
+- e) Transport- und Rettungsunternehmen
+
 # II. Bewilligungsänderungen
 
 ###### § 11 Veränderte Verhältnisse
@@ -128,7 +138,7 @@ beschliesst:
 
 <sup>2</sup> Die Gebühr für Inspektionen gemäss Art. 12 FMedG beträgt Fr. 1'000 bis Fr. 3’000. Für alle anderen Inspektionen und Kontrollen beträgt die Gebühr Fr. 300 bis Fr. 2'000.
 
-<sup>3</sup> Wird die Inspektion durch das Regionale Heilmittelinspektorat Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach dessen Gebührenreglement vom 22. März 2004.
+<sup>3</sup> Wird die Inspektion durch das Regionale Heilmittelinspektorat Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach dessen Gebührenreglement vom 22. März 2004.[^5]
 
 ###### § 15 \* …
 
@@ -147,10 +157,10 @@ beschliesst:
 
 ###### § 17
 
-<sup>1</sup> Folgende Erlasse werden geändert:[^5]
+<sup>1</sup> Folgende Erlasse werden geändert:[^6]
 
-- a) Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011[^6];
-- b) Heilmittelverordnung vom 6. Dezember 2011[^7].
+- a) Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011[^7];
+- b) Heilmittelverordnung vom 6. Dezember 2011[^8].
 
 <sup>2</sup> Folgende Erlasse werden aufgehoben:
 
@@ -160,7 +170,7 @@ beschliesst:
 
 # VII. Schlussbestimmung
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam.[^8]
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam.[^9]
 
 KB 26.10.2013
 
@@ -175,6 +185,7 @@ KB 26.10.2013
 | 24.04.2018 | 01.05.2018 | § 1 Abs. 1 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 11 Abs. 1, lit. a) | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 13 Abs. 3 | eingefügt | KB 28.04.2018 |
+| 04.02.2025 | 01.03.2025 | § 10a | eingefügt | KB 08.02.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -183,6 +194,7 @@ KB 26.10.2013
 | Erlass | 22.10.2013 | 27.10.2013 | Erstfassung | KB 26.10.2013 |
 | § 1 | 24.04.2018 | 01.05.2018 | Titel geändert | KB 28.04.2018 |
 | § 1 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 10a | 04.02.2025 | 01.03.2025 | eingefügt | KB 08.02.2025 |
 | § 11 Abs. 1, lit. a) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 13 Abs. 3 | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
 | Titel IV. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
@@ -192,7 +204,8 @@ KB 26.10.2013
 [^2]: SG 153.800.
 [^3]: SG 300.100.
 [^4]: SG 834.400.
-[^5]: Diese Änderungen werden hier nicht abgedruckt.
-[^6]: SG 310.120.
-[^7]: SG 340.100.
-[^8]: Wirksam seit 27. 10. 2013.
+[^5]: Dieses Reglement gilt nicht mehr. Es gilt die jeweils aktuelle Fassung des Gebührenreglements auf der Webseite des RHI Regionalen Heilmittelinspektorates der Nordwestschweiz: https://www.rhinw.ch/grundlagen.php.
+[^6]: Diese Änderungen werden hier nicht abgedruckt.
+[^7]: SG 310.120.
+[^8]: SG 340.100.
+[^9]: Wirksam seit 27. 10. 2013.
