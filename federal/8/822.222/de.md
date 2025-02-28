@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)"
 short: "ARV 2"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20190201/de/xml/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20190201-de-xml-6.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Arbeits- und Ruhezeit der berufsmässigen Führer von l
 
 (ARV 2)[^1]
 
-vom 6. Mai 1981 (Stand am 1. Februar 2019)
+vom 6. Mai 1981 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -83,13 +83,14 @@ Die Verordnung gilt nicht für Führer, die berufsmässige Personentransporte du
 - a.[^25] mit Fahrzeugen, die für ärztliche Aufgaben nach der Norm SN EN 1789[^26] ausgerüstet sind;
 - b. mit Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von nicht mehr als 30 km/h;
 - c. von Behinderten, Schülern oder Arbeitern;
-- d. bei denen der Fahrpreis in anderen Leistungen eingerechnet ist und die Fahrstrecke nicht mehr als 50 km beträgt.[^27]
+- d. bei denen der Fahrpreis in anderen Leistungen eingerechnet ist und die Fahrstrecke nicht mehr als 50 km beträgt;
+- e.[^27] mit führerlosen Fahrzeugen, sofern diese mit anderen Mitteln als den konventionellen Bedienelementen geführt werden.[^28]
 
-<sup>2</sup> ...[^28]
+<sup>2</sup> …[^29]
 
-<sup>3</sup> Wird mit einem Fahrzeug nach Artikel 3 Absatz 1 eine Privatfahrt ausgeführt, so gelten nur die Artikel 15–16*a* und 23.[^29]
+<sup>3</sup> Wird mit einem Fahrzeug nach Artikel 3 Absatz 1 eine Privatfahrt ausgeführt, so gelten nur die Artikel 15–16*a* und 23.[^30]
 
-<sup>4</sup> Die Verordnung gilt nicht für Führer, die der Bundesgesetzgebung über die Arbeit in Unternehmen des öffentlichen Verkehrs[^30] unterstehen und nur Transporte ausführen, die von dieser Gesetzgebung erfasst werden. Gilt diese nur für einen Teil ihrer Tätigkeit, so darf die gesamte berufliche Tätigkeit die in dieser Verordnung festgelegten Grenzen nicht überschreiten. Die Kontrollmittel (Art. 14) sind für die gesamte berufliche Tätigkeit zu verwenden.
+<sup>4</sup> Die Verordnung gilt nicht für Führer, die der Bundesgesetzgebung über die Arbeit in Unternehmen des öffentlichen Verkehrs[^31] unterstehen und nur Transporte ausführen, die von dieser Gesetzgebung erfasst werden. Gilt diese nur für einen Teil ihrer Tätigkeit, so darf die gesamte berufliche Tätigkeit die in dieser Verordnung festgelegten Grenzen nicht überschreiten. Die Kontrollmittel (Art. 14) sind für die gesamte berufliche Tätigkeit zu verwenden.
 
 # 3. Abschnitt: Arbeitszeit, Lenkzeit, Ruhezeit
 
@@ -97,7 +98,7 @@ Die Verordnung gilt nicht für Führer, die berufsmässige Personentransporte du
 
 <sup>1</sup> Die wöchentliche Höchstarbeitszeit des Arbeitnehmers beträgt 48 Stunden und in Taxibetrieben 53 Stunden.
 
-<sup>2</sup> ...[^31]
+<sup>2</sup> …[^32]
 
 <sup>3</sup> Ist die Arbeitszeit geschichtet, so müssen die Schichten spätestens nach sechs Wochen wechseln, ausser wenn der Arbeitnehmer einer anderen Regelung ausdrücklich zustimmt.
 
@@ -107,17 +108,17 @@ Die Verordnung gilt nicht für Führer, die berufsmässige Personentransporte du
 
 <sup>2</sup> Wurden in einer Woche mehr als 4 Überstunden geleistet, so meldet der Arbeitgeber dies der Vollzugsbehörde vierteljährlich, und zwar innerhalb von 14 Tagen nach Quartalsende.
 
-<sup>3</sup> Die Überzeitarbeit kann durch einen Lohnzuschlag nach Obligationenrecht[^32] oder durch Freizeit von mindestens gleicher Dauer ausgeglichen werden. Ein solcher Ausgleich ist innert dreier Monate vorzunehmen, sofern Arbeitgeber und Arbeitnehmer nicht einen längeren Zeitraum vereinbaren; dieser Zeitraum darf in keinem Fall länger als zwölf Monate sein.
+<sup>3</sup> Die Überzeitarbeit kann durch einen Lohnzuschlag nach Obligationenrecht[^33] oder durch Freizeit von mindestens gleicher Dauer ausgeglichen werden. Ein solcher Ausgleich ist innert dreier Monate vorzunehmen, sofern Arbeitgeber und Arbeitnehmer nicht einen längeren Zeitraum vereinbaren; dieser Zeitraum darf in keinem Fall länger als zwölf Monate sein.
 
 ###### Art. 7 Tägliche und wöchentliche Höchstlenkzeit
 
-<sup>1</sup> Die Lenkzeit zwischen zwei aufeinander folgenden täglichen Ruhezeiten (Art. 9) darf 9 Stunden nicht überschreiten. ...[^33]
+<sup>1</sup> Die Lenkzeit zwischen zwei aufeinander folgenden täglichen Ruhezeiten (Art. 9) darf 9 Stunden nicht überschreiten. …[^34]
 
 <sup>2</sup> Die Lenkzeit innerhalb einer Woche darf höchstens 45 Stunden betragen.
 
 <sup>3</sup> Die tägliche und die wöchentliche Höchstlenkzeit darf auch bei Überzeitarbeit (Art. 6) nicht überschritten werden.
 
-###### Art. 8[^34] Pausen
+###### Art. 8[^35] Pausen
 
 <sup>1</sup> Der Führer hat nach einer Lenkzeit von 4½ Stunden eine Pause von mindestens 45 Minuten einzulegen, sofern er nicht direkt anschliessend eine tägliche Ruhezeit oder einen wöchentlichen Ruhetag beginnt. Legt der Führer die Pause vor Ablauf von 4½ Stunden Lenkzeit ein, genügen eine Pause von 30 Minuten oder zwei Pausen von je 20 Minuten. Während der Pausen darf der Führer kein Fahrzeug lenken.
 
@@ -135,7 +136,7 @@ Arbeitspausen sind wie folgt einzulegen:
 
 ###### Art. 9 Tägliche Ruhezeit
 
-<sup>1</sup> Der Führer muss zu jedem Zeitpunkt seiner beruflichen Tätigkeit 11 der vorangegangenen 24 Stunden als zusammenhängende Ruhezeit verbracht haben. Diese darf dreimal je Woche bis auf 9 Stunden verkürzt werden.[^35]
+<sup>1</sup> Der Führer muss zu jedem Zeitpunkt seiner beruflichen Tätigkeit 11 der vorangegangenen 24 Stunden als zusammenhängende Ruhezeit verbracht haben. Diese darf dreimal je Woche bis auf 9 Stunden verkürzt werden.[^36]
 
 <sup>2</sup>
 
@@ -143,17 +144,17 @@ Der Führer darf innerhalb von 24 Stunden die tägliche Ruhezeit in höchstens d
 
 - a. einer der Zeitabschnitte mindestens 8 Stunden beträgt;
 - b. kein Zeitabschnitt weniger als 1 Stunde beträgt; und
-- c. die Ruhezeit insgesamt mindestens 12 Stunden beträgt.[^36]
+- c. die Ruhezeit insgesamt mindestens 12 Stunden beträgt.[^37]
 
 <sup>3</sup> Während der täglichen Ruhezeit darf keine berufliche Tätigkeit ausgeübt werden.
 
-###### Art. 10[^37]
+###### Art. 10[^38]
 
 ###### Art. 11 Wöchentlicher Ruhetag
 
 <sup>1</sup> Jede Woche hat der Arbeitnehmer einen Ruhetag von mindestens 24 zusammenhängenden Stunden einzuhalten. Die tägliche Ruhezeit (Art. 9) muss unmittelbar vorausgehen oder folgen. Der Ruhetag muss, abgesehen von den Ausnahmen nach Absatz 2, auf einen Sonntag oder Feiertag fallen; er soll am Wohnort zugebracht werden können.
 
-<sup>2</sup> Dem Arbeitnehmer, der zu Sonntagsarbeiten herangezogen werden muss, sind im Jahr wenigstens 20 Ruhetage an einem Sonntag oder einem Feiertag zu gewähren.[^38] Die 24-stündige Ersatzruhe für Sonntagsarbeit ist an einem der sechs Werktage zu gewähren, die dem betreffenden Sonntag unmittelbar vorausgehen oder folgen; sie darf nicht nach 06.00 Uhr beginnen und nicht vor 20.00 Uhr enden. Zwischen zwei Ruhetagen dürfen höchstens zwölf Arbeitstage liegen.
+<sup>2</sup> Dem Arbeitnehmer, der zu Sonntagsarbeiten herangezogen werden muss, sind im Jahr wenigstens 20 Ruhetage an einem Sonntag oder einem Feiertag zu gewähren.[^39] Die 24-stündige Ersatzruhe für Sonntagsarbeit ist an einem der sechs Werktage zu gewähren, die dem betreffenden Sonntag unmittelbar vorausgehen oder folgen; sie darf nicht nach 06.00 Uhr beginnen und nicht vor 20.00 Uhr enden. Zwischen zwei Ruhetagen dürfen höchstens zwölf Arbeitstage liegen.
 
 <sup>3</sup> Der Ruhetag gilt als an einem Sonntag oder Feiertag bezogen, wenn von den zusammenhängenden 24 Stunden mindestens 18 auf den Sonntag oder Feiertag fallen.
 
@@ -179,7 +180,7 @@ Die tägliche Ruhezeit (Art. 9), der wöchentliche Ruhetag (Art. 11) und der wö
 
 Zur Kontrolle der Einhaltung der Arbeits-, Lenk- und Ruhezeit (Art. 5–12) dienen namentlich:
 
-- a.[^39] die Aufzeichnungen des Fahrtschreibers (Art. 15–16*a*);
+- a.[^40] die Aufzeichnungen des Fahrtschreibers (Art. 15–16*a*);
 - b. die Eintragungen im Arbeitsbuch (Art. 17 und 18), in betriebsinternen Tagesrapporten (Art. 19 Abs. 1) oder in Kontrollkarten (Art. 25 Abs. 4);
 - c. die Eintragungen in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit (Art. 21).
 
@@ -187,7 +188,7 @@ Zur Kontrolle der Einhaltung der Arbeits-, Lenk- und Ruhezeit (Art. 5–12) dien
 
 <sup>1</sup> Solange sich ein Führer im Fahrzeug oder in dessen Nähe befindet, muss er den Fahrtschreiber während seiner beruflichen Tätigkeit ständig in Betrieb halten und so bedienen, dass die Lenkzeit, die übrige Arbeitszeit und die Pausen richtig aufgezeichnet werden und für jeden einzelnen Führer zweifelsfrei ersichtlich sind.
 
-<sup>2</sup> Werden mit dem Fahrzeug Privatfahrten ausgeführt, so ist der Fahrtschreiber ständig in Betrieb zu halten; dabei ist die Pausenstellung (Stellung «0» oder «Stuhl») zu wählen. Lässt die Pausenstellung keine eindeutige Unterscheidung zwischen privaten und berufsmässigen Fahrten zu, so führt der Führer eine fortlaufende Kontrolle über die von ihm getätigten Privatfahrten.[^40]
+<sup>2</sup> Werden mit dem Fahrzeug Privatfahrten ausgeführt, so ist der Fahrtschreiber ständig in Betrieb zu halten; dabei ist die Pausenstellung (Stellung «0» oder «Stuhl») zu wählen. Lässt die Pausenstellung keine eindeutige Unterscheidung zwischen privaten und berufsmässigen Fahrten zu, so führt der Führer eine fortlaufende Kontrolle über die von ihm getätigten Privatfahrten.[^41]
 
 <sup>3</sup> Der Führer muss den Fahrtschreiber auf Verlangen der Vollzugsbehörde öffnen und die notwendigen Auskünfte erteilen. Er darf ihn unterwegs für die Funktionskontrolle öffnen, jedoch höchstens einmal im Tag.
 
@@ -195,7 +196,7 @@ Zur Kontrolle der Einhaltung der Arbeits-, Lenk- und Ruhezeit (Art. 5–12) dien
 
 <sup>1</sup> Auf dem Fahrzeug sind genügend leere, zum Fahrtschreiber passende Einlageblätter bzw. Wochenbündel mitzuführen; war der Vortag ein Arbeitstag, so ist auch das beschriebene Einlageblatt dieses Tages oder eine Kopie davon mitzuführen. Es dürfen nur typengeprüfte Einlageblätter verwendet werden, die für das betreffende Gerät zugelassen sind. Der Führer hat die Blätter sorgfältig aufzubewahren.
 
-<sup>2</sup> Für jedes Fahrzeug ist je Tag nur ein Einlageblatt zu verwenden; jedes Einlageblatt darf nur einmal benützt werden. Leisten mehr als zwei Führer ihre gesamte Tagesarbeit auf dem gleichen, mit einem Eintage-Fahrtschreiber ausgerüsteten Fahrzeug (Schichtbetrieb), so kann die Vollzugsbehörde jedem Führer die Verwendung eines separaten Einlageblattes gestatten, wenn auf diesem die gesamte Tagesarbeit des Führers aufgezeichnet wird und dadurch eine wirksamere Kontrolle ermöglicht wird. Die Bewilligung wird auf ein Jahr befristet; dem ASTRA[^41] ist eine Kopie zuzustellen. Das ASTRA kann in besonderen Fällen weitere Ausnahmen gestatten.
+<sup>2</sup> Für jedes Fahrzeug ist je Tag nur ein Einlageblatt zu verwenden; jedes Einlageblatt darf nur einmal benützt werden. Leisten mehr als zwei Führer ihre gesamte Tagesarbeit auf dem gleichen, mit einem Eintage-Fahrtschreiber ausgerüsteten Fahrzeug (Schichtbetrieb), so kann die Vollzugsbehörde jedem Führer die Verwendung eines separaten Einlageblattes gestatten, wenn auf diesem die gesamte Tagesarbeit des Führers aufgezeichnet wird und dadurch eine wirksamere Kontrolle ermöglicht wird. Die Bewilligung wird auf ein Jahr befristet; dem ASTRA[^42] ist eine Kopie zuzustellen. Das ASTRA kann in besonderen Fällen weitere Ausnahmen gestatten.
 
 <sup>3</sup> Der Führer muss jeden Tag vor der Übernahme des Fahrzeugs auf dem Einlageblatt des Eintage-Fahrtschreibers seinen Namen und gegebenenfalls den des zweiten Führers in lesbarer Schrift vermerken, ferner Datum, Kontrollschildnummer des Fahrzeugs und Kilometerstand vor Beginn der Fahrt. Spätestens bei Arbeitsende ist der neue Kilometerstand und das Total der gefahrenen Kilometer zu vermerken; die Namen der Führer sind zu berichtigen, wenn Änderungen eingetreten sind.
 
@@ -205,21 +206,21 @@ Zur Kontrolle der Einhaltung der Arbeits-, Lenk- und Ruhezeit (Art. 5–12) dien
 
 <sup>6</sup> Wird das Fahrzeug am gleichen Tag von mehr als zwei Führern gelenkt, müssen die weiteren Führer ihren Namen, entsprechend der von ihnen benützten Position «1» bzw. «2» am Fahrtschreiber, neben dem Namen des Führers 1 oder 2 eintragen; sie können ihren Namen mit der zutreffenden Angabe «1» bzw. «2» auch im nicht grafierten Feld des Einlageblattes eintragen.
 
-<sup>6bis</sup> ...[^42]
+<sup>6bis</sup> …[^43]
 
 <sup>7</sup> Freiwillige Vermerke auf den Einlageblättern dürfen die Auswertung nicht erschweren.
 
 <sup>8</sup> Die gebrauchten Einlageblätter und Wochenbündel sind dem Arbeitgeber spätestens am ersten Arbeitstag der folgenden Woche abzugeben, bei Fahrten im Ausland nach der Rückkehr in die Schweiz. Das einzelne Wochenbündel muss geheftet werden. Einlageblätter und Wochenbündel sind in zeitlicher Reihenfolge und nach Fahrzeugen geordnet aufzubewahren (Art. 23 Abs. 3).
 
-###### Art. 16a[^43] Fahrtschreiber nach Artikel 100 Absätze 2–4 VTS[^44]
+###### Art. 16a[^44] Fahrtschreiber nach Artikel 100 Absätze 2–4 VTS[^45]
 
-Ist das Fahrzeug mit einem Fahrtschreiber nach Artikel 100 Absätze 2–4 VTS[^45] oder einem vom Bundesrat als gleichwertig anerkannten Fahrtschreiber (Art. 222 Abs. 9 Bst. c zweiter Satz VTS) ausgerüstet, so gelten anstelle der Artikel 14, 15 Absätze 1 und 3, 16, 17, 18, 23 und 28 Absatz 2 der vorliegenden Verordnung die Artikel 13–15, 16*a*, 18, 21 Absatz 2 und 24 Absätze 3–5 ARV 1[^46].
+Ist das Fahrzeug mit einem Fahrtschreiber nach Artikel 100 Absätze 2–4 VTS[^46] oder einem vom Bundesrat als gleichwertig anerkannten Fahrtschreiber (Art. 222 Abs. 9 Bst. c zweiter Satz VTS) ausgerüstet, so gelten anstelle der Artikel 14, 15 Absätze 1 und 3, 16, 17, 18, 23 und 28 Absatz 2 der vorliegenden Verordnung die Artikel 13–15, 16*a*, 18, 21 Absatz 2 und 24 Absätze 3–5 ARV 1[^47].
 
 ###### Art. 17 Arbeitsbuch
 
 <sup>1</sup> Der Führer muss während der Fahrt stets ein Arbeitsbuch mit sich führen, es der Vollzugsbehörde auf Verlangen vorweisen und es in leserlicher und unverwischbarer Schrift ausfüllen.
 
-<sup>2</sup> Das Arbeitsbuch enthält Wochenblätter und Tagesblätter, in denen der Führer die für die Kontrolle erforderlichen Angaben über seine Arbeits-, Lenk- und Ruhezeit von Hand einträgt. Das ASTRA bestimmt den Inhalt, die Anordnung und die Grösse des Arbeitsbuches näher. Das Bundesamt für Bauten und Logistik[^47] gibt es heraus und stellt es den Kantonen zum Selbstkostenpreis zur Verfügung.
+<sup>2</sup> Das Arbeitsbuch enthält Wochenblätter und Tagesblätter, in denen der Führer die für die Kontrolle erforderlichen Angaben über seine Arbeits-, Lenk- und Ruhezeit von Hand einträgt. Das ASTRA bestimmt den Inhalt, die Anordnung und die Grösse des Arbeitsbuches näher. Das Bundesamt für Bauten und Logistik[^48] gibt es heraus und stellt es den Kantonen zum Selbstkostenpreis zur Verfügung.
 
 <sup>3</sup> Der Führer darf gleichzeitig nur ein Arbeitsbuch benützen, auch wenn er bei mehr als einem Arbeitgeber beschäftigt ist. Das Arbeitsbuch ist persönlich und nicht übertragbar.
 
@@ -301,7 +302,7 @@ Der Arbeitgeber überwacht laufend anhand der verfügbaren Unterlagen, wie Einla
 
 <sup>4</sup> Für Führer, die nach Artikel 19 Absatz 3 von der Führung des Arbeitsbuches befreit sind, genügt ein Doppel der Befreiungsverfügung als Aufstellung. Die Dauer einer allfälligen Überschreitung der wöchentlichen Arbeitszeit, die in der Verfügung angegeben ist, muss jedoch schriftlich festgehalten werden.
 
-<sup>5</sup> Spätestens am Ende des Monats muss die Aufstellung nach den Absätzen 1 und 3 für den vorletzten Monat vollständig sein. Für im Ausland tätige Führer ist die Aufstellung zu erstellen, sobald sie in die Schweiz zurückgekehrt sind.[^48]
+<sup>5</sup> Spätestens am Ende des Monats muss die Aufstellung nach den Absätzen 1 und 3 für den vorletzten Monat vollständig sein. Für im Ausland tätige Führer ist die Aufstellung zu erstellen, sobald sie in die Schweiz zurückgekehrt sind.[^49]
 
 <sup>6</sup> Der Arbeitgeber, der die Aufstellung durch Dritte ausführen lässt, bleibt für die Richtigkeit der Angaben verantwortlich.
 
@@ -315,7 +316,7 @@ Der Arbeitgeber überwacht laufend anhand der verfügbaren Unterlagen, wie Einla
 
 <sup>4</sup> Der Arbeitgeber führt ein Verzeichnis, in dem die Namen der Führer, ihre Adresse und ihr Geburtsjahr sowie die Nummern ihrer Arbeitsbücher eingetragen sind.
 
-<sup>5</sup> Der Arbeitgeber muss dafür sorgen, dass Personendaten der Führer und Führerinnen, die im Zusammenhang mit der Durchführung dieser Verordnung bei ihm anfallen, nur für die Zwecke dieser Verordnung verwendet und gegen unbefugten Zugriff geschützt werden.[^49]
+<sup>5</sup> Der Arbeitgeber muss dafür sorgen, dass Personendaten der Führer und Führerinnen, die im Zusammenhang mit der Durchführung dieser Verordnung bei ihm anfallen, nur für die Zwecke dieser Verordnung verwendet und gegen unbefugten Zugriff geschützt werden.[^50]
 
 ###### Art. 23 Auskunftspflicht
 
@@ -328,7 +329,7 @@ Der Arbeitgeber überwacht laufend anhand der verfügbaren Unterlagen, wie Einla
 Arbeitgeber und selbständigerwerbende Führer müssen am Geschäftssitz während zweier Jahre aufbewahren:
 
 - a. die Aufstellung über die Arbeits-, Lenk- und Ruhezeit (Art. 21);
-- b.[^50] die Einlageblätter und Wochenbündel des Fahrtschreibers (Art. 16 und 16*a*);
+- b.[^51] die Einlageblätter und Wochenbündel des Fahrtschreibers (Art. 16 und 16*a*);
 - c. die Wochen- und Tagesblätter des Arbeitsbuches und die ausgefüllten Arbeitsbücher (Art. 18);
 - d. allfällige betriebsinterne Tagesrapporte (Art. 19 Abs. 1), Kontrollkarten (Art. 25 Abs. 4), Bewilligungen (Art. 16 Abs. 2) und Befreiungsverfügungen (Art. 19 Abs. 1 und 3).
 
@@ -336,7 +337,7 @@ Arbeitgeber und selbständigerwerbende Führer müssen am Geschäftssitz währen
 
 <sup>5</sup> Die Dokumente sind der Vollzugsbehörde auf Verlangen vorzuweisen oder einzusenden.
 
-###### Art. 24[^51]
+###### Art. 24[^52]
 
 # 5. Abschnitt: Sonderbestimmungen
 
@@ -344,13 +345,13 @@ Arbeitgeber und selbständigerwerbende Führer müssen am Geschäftssitz währen
 
 <sup>1</sup> Die Kantone können für Taxiführer in städtischen Verhältnissen anstelle der Artikel 5, 6, 8, 9, 11, 12, 17, 18 und 21 andere Bestimmungen erlassen und diese auch für selbständigerwerbende Taxiführer anwendbar erklären. Sie können diese Zuständigkeit an die Gemeinden delegieren.
 
-<sup>2</sup> ...[^52]
+<sup>2</sup> …[^53]
 
 <sup>3</sup> Die Kantone überwachen den Vollzug der kommunalen Bestimmungen.
 
-<sup>4</sup> Die Kantone können anordnen, dass die Taxiführer anstelle des Arbeitsbuches (Art. 17 und 18) Kontrollkarten führen. Die Kontrollkarten müssen die wesentlichen Angaben des Arbeitsbuches enthalten.[^53]
+<sup>4</sup> Die Kantone können anordnen, dass die Taxiführer anstelle des Arbeitsbuches (Art. 17 und 18) Kontrollkarten führen. Die Kontrollkarten müssen die wesentlichen Angaben des Arbeitsbuches enthalten.[^54]
 
-###### Art. 26[^54]
+###### Art. 26[^55]
 
 ###### Art. 27 Führer im Nebenberuf
 
@@ -364,18 +365,18 @@ Arbeitgeber und selbständigerwerbende Führer müssen am Geschäftssitz währen
 
 ###### Art. 28 Strafbestimmungen
 
-<sup>1</sup> Wer die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit (Art. 5–13) verletzt, wird mit Busse bestraft.[^55]
+<sup>1</sup> Wer die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit (Art. 5–13) verletzt, wird mit Busse bestraft.[^56]
 
 <sup>2</sup>
 
-Mit Busse wird bestraft, wer die Kontrollbestimmungen (Art. 15–23) verletzt, insbesondere wer:[^56]
+Mit Busse wird bestraft, wer die Kontrollbestimmungen (Art. 15–23) verletzt, insbesondere wer:[^57]
 
 - a. die Kontrollmittel nicht oder nicht vorschriftsgemäss führt;
 - b. den Fahrtschreiber nicht in Betrieb hält, nicht richtig bedient oder die Aufzeichnungen verfälscht;
-- c.[^57] in Kontrolldokumenten, z. B. auf den Einlageblättern des Fahrtschreibers, in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit, im Arbeitsbuch oder im Verzeichnis der Führer, wahrheitswidrige oder unvollständige Angaben macht oder ihre Lesbarkeit erschwert;
-- d.[^58] ...
+- c.[^58] in Kontrolldokumenten, z. B. auf den Einlageblättern des Fahrtschreibers, in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit, im Arbeitsbuch oder im Verzeichnis der Führer, wahrheitswidrige oder unvollständige Angaben macht oder ihre Lesbarkeit erschwert;
+- d.[^59] …
 
-<sup>3</sup> Wer die nach den Sonderbestimmungen (Art. 25 und 27) bestehenden Pflichten oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.[^59]
+<sup>3</sup> Wer die nach den Sonderbestimmungen (Art. 25 und 27) bestehenden Pflichten oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.[^60]
 
 <sup>4</sup> Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Führers veranlasst oder nicht nach seinen Möglichkeiten verhindert hat, untersteht der gleichen Strafandrohung wie der Führer. Der Richter kann den Führer milder bestrafen oder von einer Bestrafung absehen, wenn die Umstände es rechtfertigen.
 
@@ -393,17 +394,17 @@ Die zuständige Behörde kann Administrativmassnahmen anordnen, wenn eine Verlet
 
 ###### Art. 31 Aufgaben der Kantone
 
-<sup>1</sup> Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug zuständigen Behörden.[^60]
+<sup>1</sup> Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug zuständigen Behörden.[^61]
 
-<sup>2</sup> Die Kontrolle der Arbeits- und Ruhezeiten auf der Strasse und in den Betrieben richtet sich nach der Strassenverkehrskontrollverordnung vom 28. März 2007[^61]<sup>.</sup>[^62]
+<sup>2</sup> Die Kontrolle der Arbeits- und Ruhezeiten auf der Strasse und in den Betrieben richtet sich nach der Strassenverkehrskontrollverordnung vom 28. März 2007[^62]<sup>.</sup>[^63]
 
-<sup>3</sup> ...[^63]
+<sup>3</sup> …[^64]
 
 <sup>4</sup> Die Vollzugsbehörde erstellt ein Verzeichnis der Betriebe, die im Kanton ihren Geschäftssitz oder eine Zweigniederlassung haben und Fahrzeuge nach Artikel 3 einsetzen. Sie führt eine Liste der jedem Betrieb abgegebenen Arbeitsbücher.
 
 <sup>5</sup> Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verordnung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen. Trifft sie auf Anzeige hin keine oder ungenügende Vorkehren, so kann die übergeordnete Behörde und nötigenfalls das ASTRA angerufen werden.
 
-###### Art. 32[^64] Aufgaben des Bundes
+###### Art. 32[^65] Aufgaben des Bundes
 
 <sup>1</sup> Das ASTRA übt die Oberaufsicht über den Vollzug der Verordnung durch die Kantone aus; es kann den Vollzugsbehörden im Einzelfall Weisungen erteilen und aus zwingenden Gründen Abweichungen von einzelnen Bestimmungen gestatten.
 
@@ -411,7 +412,7 @@ Die zuständige Behörde kann Administrativmassnahmen anordnen, wenn eine Verlet
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Januar 1966[^65] über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
+Die Verordnung vom 18. Januar 1966[^66] über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
 
 ###### Art. 34 Inkrafttreten
 
@@ -443,42 +444,43 @@ Diese Verordnung tritt am 1. September 1981 in Kraft.
 [^24]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1701).
 [^25]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 337).
 [^26]: SN EN 1789, Rettungsdienstfahrzeuge und ihre Ausrüstung – Krankenkraftwagen, Ausgabe SN EN 1789+2:2014. Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^27]: Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^28]: Aufgehoben durch Ziff. I der V vom 25. März 1998, mit Wirkung seit 1. Mai 1998 (AS 1998 1188).
-[^29]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4947).
-[^30]: SR 822.21,SR 822.211
-[^31]: Aufgehoben durch Ziff. I der V vom 25. März 1998, mit Wirkung seit 1. Mai 1998 (AS 1998 1188).
-[^32]: SR 220
-[^33]: Letzter Satz aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1188).
-[^34]: Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^35]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995 4028).
-[^36]: Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-[^37]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Okt. 1995 (AS 1995 4028).
-[^38]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995 4028).
-[^39]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4947).
-[^40]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1701).
-[^41]: Ausdruck gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^42]: Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028). Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4947).
-[^43]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011 (AS 2011 4947). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 337).
-[^44]: SR 741.41
+[^27]: Eingefügt durch Anhang Ziff. 5 der V vom 13. Dez. 2024 über das automatisierte Fahren, in Kraft seit 1. März 2025 (AS 2025 50).
+[^28]: Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^29]: Aufgehoben durch Ziff. I der V vom 25. März 1998, mit Wirkung seit 1. Mai 1998 (AS 1998 1188).
+[^30]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4947).
+[^31]: SR 822.21,SR 822.211
+[^32]: Aufgehoben durch Ziff. I der V vom 25. März 1998, mit Wirkung seit 1. Mai 1998 (AS 1998 1188).
+[^33]: SR 220
+[^34]: Letzter Satz aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1188).
+[^35]: Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^36]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995 4028).
+[^37]: Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
+[^38]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Okt. 1995 (AS 1995 4028).
+[^39]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995 4028).
+[^40]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4947).
+[^41]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1701).
+[^42]: Ausdruck gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^43]: Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028). Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4947).
+[^44]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011 (AS 2011 4947). Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 337).
 [^45]: SR 741.41
-[^46]: SR 822.221
-[^47]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^48]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3909).
-[^49]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 337).
-[^50]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4947).
-[^51]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Okt. 1995 (AS 1995 4028).
-[^52]: Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006 (AS 2006 1701).
-[^53]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
-[^54]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Okt. 1995 (AS 1995 4028).
-[^55]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
+[^46]: SR 741.41
+[^47]: SR 822.221
+[^48]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^49]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3909).
+[^50]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 337).
+[^51]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4947).
+[^52]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Okt. 1995 (AS 1995 4028).
+[^53]: Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006 (AS 2006 1701).
+[^54]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
+[^55]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Okt. 1995 (AS 1995 4028).
 [^56]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
-[^57]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2193).
-[^58]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2193).
-[^59]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
-[^60]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2193).
-[^61]: SR 741.013
-[^62]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2193).
-[^63]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2193).
-[^64]: Fassung gemäss Anhang Ziff. 13 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation, in Kraft seit 1. Jan. 2000 (AS 2000 243).
-[^65]: [AS 1966 39, 1969 793 Art. 36 Ziff. 2, 1973 948, 1975 375]
+[^57]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
+[^58]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2193).
+[^59]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2193).
+[^60]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2193).
+[^61]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2193).
+[^62]: SR 741.013
+[^63]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2193).
+[^64]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2193).
+[^65]: Fassung gemäss Anhang Ziff. 13 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation, in Kraft seit 1. Jan. 2000 (AS 2000 243).
+[^66]: [AS 1966 39; 1969 793 Art. 36 Ziff. 2; 1973 948; 1975 375]
