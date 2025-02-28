@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Bundesgesetz vom 20. März 1998 über die Schweizerischen Bundesbahnen (SBBG)"
 short: "SBBG"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20200701-de-xml-5.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Schweizerischen Bundesbahnen
 
 (SBBG)
 
-vom 20. März 1998 (Stand am 1. Juli 2020)
+vom 20. März 1998 (Stand am 1. März 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -48,7 +48,7 @@ Dieses Gesetz regelt die Errichtung, den Zweck und die Organisation der Schweize
 
 <sup>3</sup> Die SBB sind nach betriebswirtschaftlichen Grundsätzen zu führen. Sie erhalten die Eisenbahninfrastruktur in gutem Zustand und passen sie den Erfordernissen des Verkehrs und dem Stand der Technik an.
 
-<sup>4</sup> ...[^6]
+<sup>4</sup> …[^6]
 
 ###### Art. 4 und 5[^7]
 
@@ -132,7 +132,7 @@ Für die Verantwortlichkeit der Mitglieder des Verwaltungsrates und der Generald
 
 <sup>3</sup> Die Pensionskasse der SBB wird nach dem Grundsatz der Bilanzierung in geschlossener Kasse geführt.[^16]
 
-<sup>4</sup> ...[^17]
+<sup>4</sup> …[^17]
 
 # 6. Abschnitt: Rechnungswesen
 
@@ -140,13 +140,21 @@ Für die Verantwortlichkeit der Mitglieder des Verwaltungsrates und der Generald
 
 ###### Art. 20[^19] Finanzierung
 
-<sup>1</sup> Die Investitionen ausserhalb der Sparte Infrastruktur werden über vollverzinsliche und rückzahlbare Darlehen des Bundes finanziert. Im Einvernehmen mit der Eidgenössischen Finanzverwaltung können die SBB im Einzelfall andere Finanzierungsmodalitäten anwenden, wenn sich diese wirtschaftlich als vorteilhaft erweisen.
+<sup>1</sup> Die SBB können Investitionen ausserhalb des abgeltungsberechtigten Bereichs der Sparte Infrastruktur durch verzinsliche und rückzahlbare Darlehen der Bundestresorerie finanzieren, solange sie die in den strategischen Zielen des Bundesrates definierten Vorgaben zur Nettoverschuldung einhalten.
 
-<sup>2</sup> Der Bundesrat legt in den strategischen Zielen den maximal zulässigen Umfang der Mittelaufnahme beim Bund fest.
+<sup>2</sup> Übersteigt der Fremdfinanzierungsbedarf der SBB für diese Investitionen die Vorgaben zur Nettoverschuldung nach Absatz 1, so ist dieser durch Kapitalzuschüsse des Bundes zu decken. Der Bundesrat beantragt der Bundesversammlung im Rahmen des Voranschlags die erforderlichen Kapitalzuschüsse.
+
+<sup>3</sup> Die Eidgenössische Finanzverwaltung (EFV) schliesst mit den SBB öffentlich-rechtliche Vereinbarungen über die Vorgänge nach den Absätzen 1 und 2 ab, die insbesondere die damit verbundenen Auflagen und Bedingungen festlegen.
+
+<sup>4</sup> Können die SBB die Darlehen nach Absatz 1 nicht zurückzahlen oder müssen sie ihre Bilanz sanieren, so kann der Bundesrat der Bundesversammlung im Rahmen des Voranschlags die Umwandlung der Darlehen in Eigenkapital beantragen.
+
+<sup>5</sup> Die SBB können im Einvernehmen mit der EFV im Einzelfall andere Finanzierungsarten anwenden, wenn sich diese für den Bund und die SBB wirtschaftlich als vorteilhaft erweisen.
+
+<sup>6</sup> Sie können zur Sicherstellung ihrer Zahlungsfähigkeit neben den Darlehen nach Absatz 1 bei der EFV oder im Einvernehmen mit der EFV bei Dritten rückzahlbare Vorschüsse von höchstens 1 Milliarde Franken mit festen Laufzeiten von bis zu einem Jahr aufnehmen.
 
 ###### Art. 21 Befreiung von Versicherungspflichten[^20]
 
-<sup>1</sup> ...[^21]
+<sup>1</sup> …[^21]
 
 <sup>2</sup> Die SBB sind den Vorschriften der Kantone und Gemeinden über die Versicherungspflicht nicht unterworfen.
 
@@ -179,7 +187,7 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind folgende Vorkehrungen 
 - c. Der Bundesrat wählt den Verwaltungsrat und bezeichnet dessen Präsidenten oder Präsidentin, beschliesst die ersten Statuten, bestimmt die Revisionsstelle und genehmigt das Budget.
 - d. Der Verwaltungsrat der SBB ernennt die mit der Geschäftsführung und Vertretung betrauten Personen, erstellt das Budget zur Genehmigung durch den Bundesrat und erlässt das Organisationsreglement.
 
-<sup>3</sup> Das Departement kann die Zuweisungen nach Absatz 2 Buchstabe b innert 15 Jahren nach Inkrafttreten dieses Gesetzes mittels Verfügung bereinigen.
+<sup>3</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann die Zuweisungen nach Absatz 2 Buchstabe b innert 15 Jahren nach Inkrafttreten dieses Gesetzes mittels Verfügung bereinigen.[^26]
 
 <sup>4</sup> Die SBB führen als Arbeitgeberin die bestehenden Dienst- und Anstellungsverhältnisse weiter.
 
@@ -191,13 +199,21 @@ Mit Inkrafttreten dieses Gesetzes erlangen die SBB Rechtspersönlichkeit.
 
 ###### Art. 26 Weiterführung der Aktiven und Passiven
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes übernehmen die SBB die Aktiven und Passiven der Anstalt SBB, unter Vorbehalt des Bundesbeschlusses vom 20. März 1998[^26] über die Refinanzierung der Schweizerischen Bundesbahnen.
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes übernehmen die SBB die Aktiven und Passiven der Anstalt SBB, unter Vorbehalt des Bundesbeschlusses vom 20. März 1998[^27] über die Refinanzierung der Schweizerischen Bundesbahnen.
 
 <sup>2</sup> Der Grundbucheintrag derjenigen Grundstücke und beschränkten dinglichen Rechte, die auf die SBB oder die von ihr bezeichneten und beherrschten Gesellschaften übertragen werden, ist nach entsprechender Anmeldung steuer- und gebührenfrei auf diese umzuschreiben.
 
-###### Art. 26a[^27] Übergangsbestimmung
+###### Art. 26a[^28] Übergangsbestimmung
 
 Die erste Leistungsvereinbarung nach Inkrafttreten der Änderung vom 17. Dezember 2010 dieses Gesetzes gilt zwei Jahre.
+
+###### Art. 26b[^29] Übergangsbestimmung zur Änderung vom 27. September 2024
+
+<sup>1</sup> Der Bund leistet den SBB zur Reduktion der verzinslichen Nettoverschuldung einen Kapitalzuschuss in der Höhe der in den Jahren 2020–2022 entrichteten Deckungsbeiträge im Fernverkehr von 850 Millionen Franken.
+
+<sup>2</sup> Im Einvernehmen mit dem UVEK schliesst das Eidgenössische Finanzdepartement mit den SBB eine öffentlich-rechtliche Vereinbarung ab, die insbesondere die mit dem Kapitalzuschuss verbundenen Auflagen und Bedingungen festlegt.
+
+<sup>3</sup> Die SBB sind für den Kapitalzuschuss von jeglichen Steuern des Bundes, der Kantone und der Gemeinden befreit.
 
 ###### Art. 27 Referendum und Inkrafttreten
 
@@ -205,15 +221,15 @@ Die erste Leistungsvereinbarung nach Inkrafttreten der Änderung vom 17. Dezembe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens[^28]: <br>Art. 16: 1. Dezember 1998 <br>Alle übrigen Bestimmungen: 1. Januar 1999
+Datum des Inkrafttretens[^30]: <br>Art. 16: 1. Dezember 1998 <br>Alle übrigen Bestimmungen: 1. Januar 1999
 
-# Übergangsbestimmung zur Änderung vom 18. März 2011[^29]
+# Übergangsbestimmung zur Änderung vom 18. März 2011[^31]
 
 Refinanzierung eines Sanierungsbeitrags der SBB
 
 <sup>1</sup> Der Bund refinanziert die SBB einmalig mit einem Betrag von 1148 Millionen Franken als Beitrag zur Sanierung ihrer Pensionskasse.
 
-<sup>2</sup> Die SBB leisten als Arbeitgeber im Rahmen eines Sanierungskonzepts an ihre Pensionskasse eine Sanierungseinlage in der Höhe von 1148 Millionen Franken und zusätzlich namhafte Sanierungsbeiträge im Sinne von Artikel 65*d* Absatz 3 Buchstabe a des Bundesgesetzes vom 25. Juni 1982[^30] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+<sup>2</sup> Die SBB leisten als Arbeitgeber im Rahmen eines Sanierungskonzepts an ihre Pensionskasse eine Sanierungseinlage in der Höhe von 1148 Millionen Franken und zusätzlich namhafte Sanierungsbeiträge im Sinne von Artikel 65*d* Absatz 3 Buchstabe a des Bundesgesetzes vom 25. Juni 1982[^32] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
 <sup>3</sup> Die SBB und die Pensionskasse der SBB verzichten auf allfällige Nachforderungen gegenüber dem Bund als Träger und Leistungsgarant der ehemaligen Pensions- und Hilfskasse der SBB. Die Pensionskasse der SBB verzichtet auf solche Forderungen auch gegenüber den SBB.
 
@@ -227,13 +243,13 @@ Anhang
 
 # Aufhebung und Änderung bisherigen Rechts
 
-## 1. Das Bundesgesetz vom 23. Juni 1944[^31] über die Schweizerischen Bundesbahnen wird aufgehoben.
+## 1. Das Bundesgesetz vom 23. Juni 1944[^33] über die Schweizerischen Bundesbahnen wird aufgehoben.
 
 *Aufgehoben*
 
 ## 2.–9.
 
-...[^32]
+…[^34]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5031; BBl 2010 2523).
@@ -253,17 +269,19 @@ Anhang
 [^16]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5031; BBl 2010 2523).
 [^17]: Aufgehoben durch Ziff. I des BG vom 18. März 2011, mit Wirkung seit 1. Dez. 2011 (AS 2011 5031; BBl 2010 2523).
 [^18]: Aufgehoben durch Ziff. II 17 des BG vom 20. März 2009 über die Bahnreform 2, mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-[^19]: Fassung gemäss Ziff. II 5 des BG vom 21. Juni 2013 über die Finanzierung und den Aus-bau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+[^19]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 104; BBl 2023 2204).
 [^20]: Fassung gemäss Ziff. II 17 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 [^21]: Aufgehoben durch Ziff. II 17 des BG vom 20. März 2009 über die Bahnreform 2, mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 [^22]: SR 721.80
 [^23]: Fassung gemäss Ziff. II 17 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 [^24]: SR 220
 [^25]: SR 221.301
-[^26]: [AS 1998 2845; AS 2008 3437 Ziff. I 13]
-[^27]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2011 1389; BBl 2010 4933).
-[^28]: BRB vom 25. Nov. 1998
-[^29]: AS 2011 5031; BBl 2010 2523
-[^30]: SR 831.40
-[^31]: [BS 7 195; AS 1962 359, 1968 1221 Ziff. II Abs. 1, 1977 2249 Ziff. I 813, 1979 114 Art. 69, 1982 1225, 1986 1974 Art. 53 Ziff. 6, 1987 263, 1997 3017]
-[^32]: Die Änderungen können unter AS 1998 2847 konsultiert werden.
+[^26]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 104; BBl 2023 2204).
+[^27]: [AS 1998 2845; AS 2008 3437 Ziff. I 13]
+[^28]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2011 1389; BBl 2010 4933).
+[^29]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 104; BBl 2023 2204).
+[^30]: BRB vom 25. Nov. 1998
+[^31]: AS 2011 5031; BBl 2010 2523
+[^32]: SR 831.40
+[^33]: [BS 7 195; AS 1962 359; 1968 1221 Ziff. II Abs. 1; 1977 2249 Ziff. I, 813; 1979 114 Art. 69; 1982 1225; 1986 1974 Art. 53 Ziff. 6; 1987 263; 1997 3017]
+[^34]: Die Änderungen können unter AS 1998 2847 konsultiert werden.

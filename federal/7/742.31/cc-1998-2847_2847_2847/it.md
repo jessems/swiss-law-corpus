@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Legge federale del 20 marzo 1998 sulle Ferrovie federali svizzere (LFFS)"
 short: "LFFS"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20200701/it/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20200701-it-xml-5.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle Ferrovie federali svizzere
 
 (LFFS)
 
-del 20 marzo 1998 (Stato 1° luglio 2020)
+del 20 marzo 1998 (Stato 1° marzo 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -138,13 +138,21 @@ Per la responsabilità dei membri del consiglio di amministrazione e della direz
 
 ###### Art. 20[^19] Finanziamento
 
-<sup>1</sup> Gli investimenti al di fuori del settore dell’infrastruttura sono finanziati mediante prestiti fruttiferi e rimborsabili della Confederazione. D’intesa con l’Amministrazione federale delle finanze, le FFS possono applicare nel singolo caso altre modalità di finanziamento che si dimostrino economicamente vantaggiose.
+<sup>1</sup> Le FFS possono finanziare investimenti al di fuori del settore infrastrutturale beneficiario di indennità mediante mutui della Tesoreria federale gravati da interessi e rimborsabili, sempre che rispettino le esigenze riguardanti l’indebitamento netto definite negli obiettivi strategici del Consiglio federale.
 
-<sup>2</sup> Il Consiglio federale fissa negli obiettivi strategici il volume massimo di finanziamenti ottenibili presso la Confederazione.
+<sup>2</sup> Se per questi investimenti il fabbisogno delle FFS in termini di finanziamento esterno supera le esigenze riguardanti l’indebitamento netto secondo il capoverso 1, tale fabbisogno è coperto con apporti di capitale della Confederazione. Nel quadro del preventivo, il Consiglio federale chiede all’Assemblea federale gli apporti di capitale necessari.
+
+<sup>3</sup> L’Amministrazione federale delle finanze (AFF) conclude con le FFS convenzioni di diritto pubblico sulle operazioni di cui ai capoversi 1 e 2, che fissano in particolare gli oneri e le condizioni corrispondenti.
+
+<sup>4</sup> Se le FFS non sono in grado di rimborsare i mutui di cui al capoverso 1 o devono risanare il loro bilancio, nel quadro del preventivo il Consiglio federale può chiedere all’Assemblea federale la conversione dei mutui in capitale proprio.
+
+<sup>5</sup> D’intesa con l’AFF, le FFS possono applicare nel singolo caso altre modalità di finanziamento che si dimostrino economicamente vantaggiose per la Confederazione e le FFS.
+
+<sup>6</sup> Per garantire la loro solvibilità, oltre ai mutui di cui al capoverso 1, le FFS possono ottenere dall’AFF o d’intesa con l’AFF da terzi anticipi rimborsabili per un importo massimo di un miliardo di franchi con una durata fissa non superiore a un anno.
 
 ###### Art. 21 Esenzione assicurativa[^20]
 
-<sup>1</sup> …[^21]
+<sup>1</sup> ...[^21]
 
 <sup>2</sup> Le disposizioni cantonali e comunali sull’obbligo di assicurarsi non sono applicabili alle FFS.
 
@@ -177,7 +185,7 @@ Al momento dell’entrata in vigore della presente legge devono essere prese le 
 - c. il Consiglio federale nomina il consiglio d’amministrazione e ne designa il presidente, emana i primi statuti, determina l’ufficio di revisione e approva il preventivo;
 - d. il consiglio d’amministrazione delle FFS nomina le persone incaricate della gestione e della rappresentanza dell’azienda, allestisce il preventivo in vista della sua approvazione da parte del Consiglio federale ed emana il regolamento organizzativo.
 
-<sup>3</sup> Entro 15 anni dall’entrata in vigore della presente legge, il Dipartimento può adeguare mediante decisione le attribuzioni di cui al capoverso 2 lettera b.
+<sup>3</sup> Entro 15 anni dall’entrata in vigore della presente legge, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) può adeguare mediante decisione le attribuzioni di cui al capoverso 2 lettera b.[^26]
 
 <sup>4</sup> Quale datore di lavoro, le FFS continuano i rapporti di servizio e i rapporti d’impiego esistenti.
 
@@ -189,13 +197,21 @@ Con l’entrata in vigore della presente legge le FFS acquistano personalità gi
 
 ###### Art. 26 Ripresa degli attivi e dei passivi
 
-<sup>1</sup> Con l’entrata in vigore della presente legge le FFS riprendono gli attivi e i passivi dell’Azienda FFS, fatto salvo il decreto federale del 20 marzo 1998[^26] sul rifinanziamento delle Ferrovie federali svizzere.
+<sup>1</sup> Con l’entrata in vigore della presente legge le FFS riprendono gli attivi e i passivi dell’Azienda FFS, fatto salvo il decreto federale del 20 marzo 1998[^27] sul rifinanziamento delle Ferrovie federali svizzere.
 
 <sup>2</sup> La trascrizione nel registro fondiario dei fondi e dei diritti reali limitati trasferiti alle FFS o alle società da esse designate e nelle quali esse hanno una partecipazione preponderante deve essere effettuata conformemente al relativo annuncio e senza conseguenze fiscali e tributarie.
 
-###### Art. 26a[^27] Disposizione transitoria
+###### Art. 26a[^28] Disposizione transitoria
 
 La prima convenzione sulle prestazioni conclusa dopo l’entrata in vigore della modifica del 17 dicembre 2010 della presente legge è valida due anni.
+
+###### Art. 26b[^29] Disposizione transitoria della modifica del 27 settembre 2024
+
+<sup>1</sup> Al fine di ridurre l’indebitamento netto gravato da interessi, la Confederazione versa alle FFS un apporto di capitale di 850 milioni di franchi pari all’ammontare dei contributi di copertura versati durante gli esercizi 2020–2022 nel traffico a lunga distanza.
+
+<sup>2</sup> Il Dipartimento federale delle finanze, d’intesa con il DATEC, conclude con le FFS una convenzione di diritto pubblico, che fissa in particolare gli oneri e le condizioni inerenti all’apporto di capitale.
+
+<sup>3</sup> Per quanto concerne l’apporto di capitale, le FFS sono esonerate da qualsiasi imposta federale, cantonale e comunale.
 
 ###### Art. 27 Referendum ed entrata in vigore
 
@@ -203,15 +219,15 @@ La prima convenzione sulle prestazioni conclusa dopo l’entrata in vigore della
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^28] 1° gennaio 1999<br>Art. 16: 1° dicembre 1998
+Data dell’entrata in vigore:[^30] 1° gennaio 1999<br>Art. 16: 1° dicembre 1998
 
-# Disposizione transitoria della modifica del 18 marzo 2011[^29]
+# Disposizione transitoria della modifica del 18 marzo 2011[^31]
 
 Rifinanziamento di un contributo di risanamento delle FFS
 
 <sup>1</sup> La Confederazione rifinanzia le FFS con un importo unico di 1148 milioni di franchi quale contributo per risanare la loro Cassa pensioni.
 
-<sup>2</sup> Nel quadro di un piano di risanamento, le FFS in quanto datore di lavoro erogano alla propria Cassa pensioni un conferimento pari a 1148 milioni di franchi oltre a rilevanti contributi di risanamento ai sensi dell’articolo 65*d* capoverso 3 lettera a della legge federale del 25 giugno 1982[^30] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+<sup>2</sup> Nel quadro di un piano di risanamento, le FFS in quanto datore di lavoro erogano alla propria Cassa pensioni un conferimento pari a 1148 milioni di franchi oltre a rilevanti contributi di risanamento ai sensi dell’articolo 65*d* capoverso 3 lettera a della legge federale del 25 giugno 1982[^32] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 <sup>3</sup> Le FFS e la Cassa pensioni delle FFS rinunciano a eventuali pretese supplementari nei confronti della Confederazione in quanto titolare e garante delle prestazioni dell’ex Cassa pensioni e di soccorso delle FFS. La Cassa pensioni delle FFS rinuncia a simili pretese anche nei confronti delle FFS.
 
@@ -225,43 +241,45 @@ Allegato
 
 # Diritto previgente: abrogazione e modifica
 
-## 1. La legge federale del 23 giugno 1944[^31] sulle Ferrovie federali svizzere
+## 1. La legge federale del 23 giugno 1944[^33] sulle Ferrovie federali svizzere
 
 Abrogata
 
 ## 2. a 9.
 
-...[^32]
+...[^34]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
+[^2]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
 [^3]: FF 1997 I 809
 [^4]: RS 742.101
-[^5]: Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^6]: Abrogato dal n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^7]: Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^8]: Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^9]: Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Abrogato dal n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^10]: Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^5]: Introdotto dalla cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta la cifra I n. 5 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^6]: Abrogato dalla cifra II n. 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^7]: Abrogati dalla cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^8]: Nuovo testo giusta la cifra II n. 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^9]: Introdotto dalla cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Abrogato dalla cifra II n. 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^10]: Nuovo testo giusta la cifra II n. 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
 [^11]: RS 220
 [^12]: RS 220
 [^13]: RS 220
 [^14]: RS 220
 [^15]: RS 220
-[^16]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
-[^17]: Abrogato dal n. I della LF del 18 mar. 2011, con effetto dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
-[^18]: Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^19]: Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^20]: Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^21]: Abrogato dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^16]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
+[^17]: Abrogato dalla cifra I della LF del 18 mar. 2011, con effetto dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
+[^18]: Abrogati dalla cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^19]: Nuovo testo giusta la cifra I della LF del 27 set. 2024, in vigore dal 1° mar. 2025 (RU 2055 104; FF 2023 2204).
+[^20]: Nuovo testo giusta la cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^21]: Abrogato dalla cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^22]: RS 721.80
-[^23]: Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^23]: Nuovo testo giusta la cifra II n. 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^24]: RS 220
 [^25]: RS 221.301
-[^26]: [RU 1998 2845. RU 2008 3437 n. I 13]
-[^27]: Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 1389; FF 2010 4327).
-[^28]: DCF del 25 nov. 1998.
-[^29]: RU 2011 5031; FF 2010 2215
-[^30]: RS 831.40
-[^31]: [CS 7 195; RU 1962 371, 1968 1181 n. II cpv. 1, 1977 2249 n. I 813, 1979 114 art. 69, 1982 1225, 1986 1974 art. 53 n. 6, 1987 263, 1997 3017]
-[^32]: Le mod. possono essere consultate alla RU 1998 2847.
+[^26]: Nuovo testo giusta la cifra I della LF del 27 set. 2024, in vigore dal 1° mar. 2025 (RU 2055 104; FF 2023 2204).
+[^27]: [RU 1998 2845. RU 2008 3437 cifra I n. 13]
+[^28]: Introdotto dalla cifra I della LF del 17 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 1389; FF 2010 4327).
+[^29]: Introdotto dal la cifra I della LF del 27 set. 2024, in vigore dal 1° mar. 2025 (RU 2055 104; FF 2023 2204).
+[^30]: DCF del 25 nov. 1998.
+[^31]: RU 2011 5031; FF 2010 2215
+[^32]: RS 831.40
+[^33]: [CS 7 195; RU 1962 371, 1968 1181 cifra II cpv. 1, 1977 2249 cifra I n. 813, 1979 114 art. 69, 1982 1225, 1986 1974 art. 53 n. 6, 1987 263, 1997 3017]
+[^34]: Le mod. possono essere consultate alla RU 1998 2847.
