@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.16"
 title: "Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234680/fr"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.30.16
 Ordonnance fixant le tarif des frais du Service de la sécurité
 alimentaire et des affaires vétérinaires (OFSAAV)
-du 19.08.2014 (version entrée en vigueur le 01.01.2024)
+du 19.08.2014 (version entrée en vigueur le 01.03.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les législations fédérale et cantonale en matière de sécurité alimentaire et
@@ -81,7 +81,7 @@ Fr. 180
 b) chef-fe de section, de secteur ou de laboratoire:
 Fr. 150
 c) vétérinaire officiel-le, chimiste, inspecteur ou inspectrice, contrôleur ou contrôleuse, expert ou experte officiel-le:
-Fr. 132
+Fr. 138
 d) collaborateur ou collaboratrice technique, laborantin
 ou laborantine spécialisé-e, assistant ou assistante officiel-le:
 Fr. 110
@@ -257,19 +257,23 @@ Elément touché
 
 19.08.2014
 13.06.2023
+10.02.2025
 
 Acte
 Art. 1 al. 1, i)
+Art. 4 al. 1, c)
 
 Type de
 modification
 acte de base
 introduit
+modifié
 
 Entrée en
 vigueur
 01.09.2014
 01.01.2024
+01.03.2025
 
 Source (ROF depuis 2002)
 
@@ -277,27 +281,33 @@ Entrée en
 vigueur
 01.09.2014
 01.01.2024
+01.03.2025
 
 Source (ROF depuis 2002)
 
 2014_064
 2023_051
+2025_009
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 1, i)
+Art. 4 al. 1, c)
 
 Type de
 modification
 acte de base
 introduit
+modifié
 
 Adoption
 19.08.2014
 13.06.2023
+10.02.2025
 
 6
 
 2014_064
 2023_051
+2025_009
