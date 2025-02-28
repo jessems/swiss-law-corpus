@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordinanza sull'organizzazione del Consiglio federale del 29 novembre 2013 (OOrg-CF)"
 short: "OOrg-CF"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250101-it-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Consiglio federale
 
 (OOrg-CF)
 
-del 29 novembre 2013 (Stato 1° gennaio 2025)
+del 29 novembre 2013 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -44,7 +44,9 @@ ordina:
 
 <sup>1</sup> Se impossibilitati a partecipare alle deliberazioni del Collegio, i membri del Consiglio federale ne informano tempestivamente il cancelliere della Confederazione.
 
-<sup>2</sup> Se non può partecipare alle deliberazioni, il cancelliere della Confederazione è rappresentato da un vicecancelliere.
+<sup>2</sup> Se non può partecipare alle deliberazioni, il cancelliere della Confederazione è sostituito dal vicecancelliere da lui designato.[^3]
+
+<sup>3</sup> Se un vicecancelliere non può assistere alle deliberazioni, il cancelliere della Confederazione può designare un quadro dirigente della Cancelleria federale in sua vece.[^4]
 
 ###### Art. 4 Obbligo di ricusazione (art. 20 LOGA)
 
@@ -91,7 +93,7 @@ Gli allegati comprendono:
 - e. l’elenco delle note informative;
 - f. la versione approvata del verbale allargato delle decisioni della seduta precedente.
 
-<sup>5</sup> Il Consiglio federale può ordinare misure supplementari per la messa a verbale delle deliberazioni.[^3]
+<sup>5</sup> Il Consiglio federale può ordinare misure supplementari per la messa a verbale delle deliberazioni.[^5]
 
 ###### Art. 6 Relazioni con l’estero
 
@@ -108,7 +110,7 @@ Gli allegati comprendono:
 I documenti redatti in nome del Consiglio federale sono firmati in uno dei seguenti modi:
 
 - a. dal presidente della Confederazione e dal cancelliere della Confederazione a mano o con una firma elettronica qualificata secondo l’articolo 2 lettera e della legge del 18 marzo 2016 sulla firma elettronica (FiEle)<sup>2</sup>;
-- b. dalla Cancelleria federale con un sigillo elettronico regolamentato secondo l’articolo 2 lettera d FiEle, intestato al Consiglio federale.[^4]
+- b. dalla Cancelleria federale con un sigillo elettronico regolamentato secondo l’articolo 2 lettera d FiEle, intestato al Consiglio federale.[^6]
 
 <sup>2</sup> Su mandato del Consiglio federale il cancelliere della Confederazione firma documenti designati dal Consiglio federale.
 
@@ -121,7 +123,7 @@ I documenti redatti in nome del Consiglio federale sono firmati in uno dei segue
 È consentito accettare:
 
 - a. vantaggi esigui conformi agli usi sociali;
-- b. vantaggi che servono prevalentemente per scopi di servizio, a condizione che il Consiglio federale preveda esplicitamente la possibilità di accettarli.[^5]
+- b. vantaggi che servono prevalentemente per scopi di servizio, a condizione che il Consiglio federale preveda esplicitamente la possibilità di accettarli.[^7]
 
 <sup>3</sup> Se, per motivi di cortesia e nell’interesse generale della Confederazione, i membri del Consiglio federale o il cancelliere della Confederazione non possono rifiutare un omaggio, esso è accettato quale omaggio a favore della Confederazione.
 
@@ -173,11 +175,13 @@ Allegato
 
 # Modifica di altri atti normativi
 
-…[^6]
+…[^8]
 
 [^1]: RS 172.010
 [^2]: Correzione del 21 gen. 2014 (RU 2014 241).
-[^3]: Introdotto dalla cifra I dell’O del 17 mag. 2017, in vigore dal 1° lug. 2017 (RU 2017 3277).
-[^4]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 10 gen. 2024 (RU 2023 810).
-[^5]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 650)
-[^6]: Le mod. possono essere consultate alla RU 2013 4561.
+[^3]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° mar. 2025 (RU 2025 99)
+[^4]: Introdotto dalla cifra I dell’O del 29 gen. 2025, in vigore dal 1° mar. 2025 (RU 2025 99)
+[^5]: Introdotto dalla cifra I dell’O del 17 mag. 2017, in vigore dal 1° lug. 2017 (RU 2017 3277).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 10 gen. 2024 (RU 2023 810).
+[^7]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 650)
+[^8]: Le mod. possono essere consultate alla RU 2013 4561.
