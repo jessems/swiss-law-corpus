@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/302"
 title: "Convention de Strasbourg du 27 septembre 2012 sur la limitation de la responsabilité en navigation intérieure (CLNI 2012)"
 short: "CLNI 2012"
 lang: "fr"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/302/20240801/fr/xml/fedlex-data-admin-ch-eli-cc-2024-302-20240801-fr-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/302/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2024-302-20250301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention de Strasbourg de 2012 <br>sur la limitation de la responsabilité en 
 
 Conclue à Strasbourg le 27 septembre 2012<br>Approuvée par l’Assemblée fédérale le 22 décembre 2023[^1]<br>Instrument de ratification déposé par la Suisse le 23 avril 2024<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> août 2024
 
-(État le 1<sup>er</sup> août 2024)
+(État le 1<sup>er</sup> mars 2025)
 
 Les États parties à la présente Convention,
 
@@ -88,7 +88,7 @@ Si une personne en droit de limiter sa responsabilité selon les règles de la p
 
 # Chapitre II Limites de responsabilité
 
-###### Art. 6 Limites générales
+###### Art. 6[^4] Limites générales
 
 <sup>1.</sup>
 
@@ -96,41 +96,41 @@ Les limites de responsabilité à l’égard des créances autres que celles men
 
 - a)
   à l’égard des créances pour mort ou lésions corporelles:
-  - (i) pour un bateau non destiné au transport de marchandises, notamment un bateau à passagers, 400 unités de compte pour chaque mètre cube de déplacement d’eau du bateau à l’enfoncement maximal autorisé, majoré pour les bateaux munis de moyens mécaniques de propulsion de 1 400 unités de compte pour chaque KW de la puissance de leurs machines de propulsion,
-  - (ii) pour un bateau destiné au transport de marchandises, 400 unités de compte par tonne de port en lourd du bateau, majoré pour les bateaux munis de moyens mécaniques de propulsion de 1 400 unités de compte pour chaque KW de la puissance de leurs machines de propulsion,
-  - (iii) pour un pousseur ou remorqueur, 1 400 unités de compte pour chaque KW de la puissance de leurs machines de propulsion,
-  - (iv) pour un pousseur qui, au moment où le dommage a été causé, était accouplé avec des barges en convoi poussé, la limite de responsabilité calculée conformément à l’al. (iii) est majorée de 200 unités de compte par tonne de port en lourd des barges poussées; cette majoration n’est pas applicable dans la mesure où il est prouvé que le pousseur a fourni à l’une ou plusieurs de ces barges des services d’assistance ou de sauvetage,
-  - (v) pour un bateau muni de moyens mécaniques de propulsion qui, au moment où le dommage a été causé, assurait la propulsion d’autres bateaux accouplés à ce bateau, la limite de responsabilité calculée conformément aux alinéas (i), (ii) ou (iii) est majorée de 200 unités de compte par tonne de port en lourd ou par mètre cube de déplacement d’eau des autres bateaux; cette majoration n’est pas applicable dans la mesure où il est prouvé que ce bateau a fourni à l’un ou plusieurs des bateaux accouplés des services d’assistance ou de sauvetage,
+  - (i) pour un bateau non destiné au transport de marchandises, notamment un bateau à passagers, 450 unités[^5] de compte pour chaque mètre cube de déplacement d’eau du bateau à l’enfoncement maximal autorisé, majoré pour les bateaux munis de moyens mécaniques de propulsion de 1 576 unités[^6] de compte pour chaque KW de la puissance de leurs machines de propulsion,
+  - (ii) pour un bateau destiné au transport de marchandises, 450 unités[^7] de compte par tonne de port en lourd du bateau, majoré pour les bateaux munis de moyens mécaniques de propulsion de 1 576 unités[^8] de compte pour chaque KW de la puissance de leurs machines de propulsion,
+  - (iii) pour un pousseur ou remorqueur, 1 576 unités[^9] de compte pour chaque KW de la puissance de leurs machines de propulsion,
+  - (iv) pour un pousseur qui, au moment où le dommage a été causé, était accouplé avec des barges en convoi poussé, la limite de responsabilité calculée conformément à l’al. (iii) est majorée de 225 unités[^10] de compte par tonne de port en lourd des barges poussées; cette majoration n’est pas applicable dans la mesure où il est prouvé que le pousseur a fourni à l’une ou plusieurs de ces barges des services d’assistance ou de sauvetage,
+  - (v) pour un bateau muni de moyens mécaniques de propulsion qui, au moment où le dommage a été causé, assurait la propulsion d’autres bateaux accouplés à ce bateau, la limite de responsabilité calculée conformément aux alinéas (i), (ii) ou (iii) est majorée de 225 unités[^11] de compte par tonne de port en lourd ou par mètre cube de déplacement d’eau des autres bateaux; cette majoration n’est pas applicable dans la mesure où il est prouvé que ce bateau a fourni à l’un ou plusieurs des bateaux accouplés des services d’assistance ou de sauvetage,
   - (vi) pour les engins ou outillages flottants et mobiles au sens de l’art. premier par. 2 let. b) deuxième phrase, leur valeur au moment de l’événement;
 - b) à l’égard de toutes les autres créances, la moitié de la limite de responsabilité calculée conformément à la let. a);
 - c) lorsque la limite de responsabilité calculée conformément à la let. a) est insuffisante pour régler intégralement les créances y visées, la limite de responsabilité calculée conformément à la let. b) peut être utilisée pour régler le solde impayé des créances visées à la let. a) et ce solde impayé vient en concurrence avec les créances visées à la let. b);
-- d) en aucun cas, les limites de responsabilité ne peuvent être inférieures à 400 000 unités de compte à l’égard des créances pour mort ou lésions corporelles et à 200 000 unités de compte à l’égard de toutes les autres créances.
+- d) en aucun cas, les limites de responsabilité ne peuvent être inférieures à 450 400 unités[^12] de compte à l’égard des créances pour mort ou lésions corporelles et à 225 200 unités[^13] de compte à l’égard de toutes les autres créances.
 
 <sup>2.</sup> Toutefois, sans préjudice des droits relatifs aux créances pour mort ou lésions corporelles conformément au par. 1 let. c), un État partie peut stipuler dans sa législation nationale que les créances pour dommages causés aux ouvrages d’art des ports, bassins, voies navigables, écluses, barrages, ponts et aides à la navigation ont, sur les autres créances visées au par. 1 let. b), la priorité qui est prévue par cette législation.
 
 <sup>3.</sup> Les limites de responsabilité visées au par. 1 let. d) s’appliquent aussi à tout assistant fournissant des services d’assistance ou de sauvetage à un bateau et n’agissant ni à partir d’un bateau de navigation intérieure ni à partir d’un navire de mer ou à tout assistant agissant uniquement à bord du bateau auquel il fournit des services d’assistance ou de sauvetage.
 
-###### Art. 7 Limites applicables aux créances dues à un dommage découlant du transport de marchandises dangereuses
+###### Art. 7[^14] Limites applicables aux créances dues à un dommage découlant du transport de marchandises dangereuses
 
 <sup>1.</sup>
 
 Les limites de responsabilité pour un bateau transportant des marchandises dangereuses à l’égard des créances nées de dommages découlant directement ou indirectement de la nature dangereuse de ces marchandises, sont calculées comme suit:
 
-- a) à l’égard de créances pour mort ou lésions corporelles, le double de la limite de responsabilité calculée conformément à l’art. 6, par. 1, let. a), mais au minimum 10 millions d’unités de compte;
-- b) à l’égard de toutes les autres créances, le double de la limite de responsabilité calculée conformément à l’art. 6, par. 1, let. b), mais au minimum 10 millions d’unités de compte.
+- a) à l’égard de créances pour mort ou lésions corporelles, le double de la limite de responsabilité calculée conformément à l’art. 6, par. 1, let. a), mais au minimum 11 260 000 d’unités[^15] de compte;
+- b) à l’égard de toutes les autres créances, le double de la limite de responsabilité calculée conformément à l’art. 6, par. 1, let. b), mais au minimum 11 260 000 d’unités[^16] de compte.
 
 <sup>2.</sup> Lorsque la limite de responsabilité calculée conformément au par. 1 let. a), est insuffisante pour régler intégralement les créances y visées, la limite de responsabilité calculée conformément au par. 1 let. b), peut être utilisée pour régler le solde impayé des créances visées au par. 1 let. a), ce solde impayé venant en concurrence avec les créances visées au par. 1 let. b).
 
-###### Art. 8 Limites applicables aux créances des passagers
+###### Art. 8[^17] Limites applicables aux créances des passagers
 
 <sup>1.</sup>
 
-À l’égard des créances résultant de la mort ou de lésions corporelles des passagers d’un bateau et nées d’un même événement, la limite de responsabilité pour ce bateau est fixée à une somme de 100 000 unités de compte, multipliées par:
+À l’égard des créances résultant de la mort ou de lésions corporelles des passagers d’un bateau et nées d’un même événement, la limite de responsabilité pour ce bateau est fixée à une somme de 112 600[^18] unités de compte, multipliées par:
 
 - a) le nombre de passagers que le bateau est autorisé à transporter d’après le certificat du bateau, ou
 - b) si le nombre de passagers que le bateau est autorisé à transporter n’est pas prescrit, le nombre de passagers effectivement transportés au moment de l’événement.
 
-Toutefois, la limite de responsabilité ne peut être inférieure à 2 millions d’unités de compte.
+Toutefois, la limite de responsabilité ne peut être inférieure à 2 252 000 d’unités[^19] de compte.
 
 <sup>2.</sup>
 
@@ -147,7 +147,7 @@ Aux fins du présent article, «créances résultant de la mort ou de lésions c
 
 <sup>3.</sup> Les États parties peuvent fixer, sur la base de la méthode de calcul visée au par. 1, l’équivalent des montants visés aux art. 6 à 8 et 10 dans leur monnaie nationale en chiffres arrondis. Lorsque, par suite d’un changement de la valeur en Droits de tirage spéciaux de la monnaie nationale, les montants exprimés en cette monnaie s’écartent de plus de 10 pour cent de la valeur réelle exprimée en Droits de tirage spéciaux aux art. 6 à 8 et 10, les montants devront être adaptés à la valeur réelle. Les États parties communiquent au dépositaire les sommes exprimées en monnaie nationale ainsi que toute modification de ces sommes.
 
-###### Art. 10 Concours de créances
+###### Art. 10[^20] Concours de créances
 
 <sup>1.</sup>
 
@@ -156,10 +156,10 @@ Sans préjudice du par. 2, les limites de responsabilité calculées conforméme
 - a) à l’égard de la personne ou des personnes visées à l’art. premier par. 2 let. a) et de toute personne dont les faits, négligences ou fautes entraînent la responsabilité de celle‑ci ou de celles‑ci, ou
 - b) à l’égard du propriétaire d’un bateau qui fournit des services d’assistance ou de sauvetage à partir de ce bateau et à l’égard de l’assistant ou des assistants agissant à partir dudit bateau et de toute personne dont les faits, négligences ou fautes entraînent la responsabilité de celui‑ci ou de ceux‑ci, ou
 - c) à l’égard de l’assistant ou des assistants n’agissant pas à partir d’un bateau de navigation intérieure ou d’un navire de mer ou agissant uniquement à bord du bateau auquel des services d’assistance ou de sauvetage sont fournis et de toute personne dont les faits, négligences ou fautes entraînent la responsabilité de celui‑ci ou de ceux‑ci.
-- 2. a) Lorsque, conformément à l’art. 6 par. 1 let. a) al. (iv), la limite de responsabilité pour un pousseur qui, au moment où le dommage a été causé, était accouplé avec des barges en convoi poussé, est majorée, à l’égard des créances nées de l’événement, de 200 unités de compte par tonne de port en lourd des barges poussées, la limite de responsabilité pour chacune des barges est réduite, à l’égard des créances nées de ce même événement, de 200 unités de compte pour chaque tonne de port en lourd de la barge poussée.
-- b) Lorsque, conformément à l’art. 6 par. 1 let. a) al. (v), la limite de responsabilité pour un bateau muni de moyens mécaniques de propulsion qui, au moment où le dommage a été causé, assurait la propulsion d’autres bateaux accouplés à ce bateau, est majorée, à l’égard des créances nées de l’événement, de 200 unités de compte par tonne de port en lourd ou par mètre cube de déplacement d’eau des bateaux accouplés, la limite de responsabilité pour chaque bateau accouplé est réduite, à l’égard des créances nées de ce même événement, de 200 unités de compte pour chaque tonne de port en lourd ou pour chaque mètre cube de déplacement d’eau du bateau accouplé.
+- 2. a) Lorsque, conformément à l’art. 6 par. 1 let. a) al. (iv), la limite de responsabilité pour un pousseur qui, au moment où le dommage a été causé, était accouplé avec des barges en convoi poussé, est majorée, à l’égard des créances nées de l’événement, de 225 unités[^21] de compte par tonne de port en lourd des barges poussées, la limite de responsabilité pour chacune des barges est réduite, à l’égard des créances nées de ce même événement, de 225 unités[^22] de compte pour chaque tonne de port en lourd de la barge poussée.
+- b) Lorsque, conformément à l’art. 6 par. 1 let. a) al. (v), la limite de responsabilité pour un bateau muni de moyens mécaniques de propulsion qui, au moment où le dommage a été causé, assurait la propulsion d’autres bateaux accouplés à ce bateau, est majorée, à l’égard des créances nées de l’événement, de 225 unités[^23] de compte par tonne de port en lourd ou par mètre cube de déplacement d’eau des bateaux accouplés, la limite de responsabilité pour chaque bateau accouplé est réduite, à l’égard des créances nées de ce même événement, de 225 unités[^24] de compte pour chaque tonne de port en lourd ou pour chaque mètre cube de déplacement d’eau du bateau accouplé.
 
-<sup>3.</sup> Les par. 1 et 2 s’appliquent par analogie aux limites de responsabilité calculées conformément à l’art. 7. Le par. 2 s’applique toutefois en prenant pour base 400 unités de compte au lieu de 200 unités de compte.
+<sup>3.</sup> Les par. 1 et 2 s’appliquent par analogie aux limites de responsabilité calculées conformément à l’art. 7. Le par. 2 s’applique toutefois en prenant pour base 450 unités[^25] de compte au lieu de 225 unités[^26] de compte.
 
 <sup>4.</sup> La limite de responsabilité calculée conformément à l’art. 8 s’applique à l’ensemble de toutes les créances nées d’un même événement à l’égard de la personne ou des personnes visées à l’art. premier par. 2 let. a), s’agissant du bateau auquel il est fait référence à l’art. 8 et de toute personne dont les faits, négligences ou fautes entraînent la responsabilité de celle-ci ou de celles-ci.
 
@@ -167,7 +167,7 @@ Sans préjudice du par. 2, les limites de responsabilité calculées conforméme
 
 <sup>1.</sup> La limitation de la responsabilité peut être invoquée même si le fonds de limitation visé à l’art. 12 n’a pas été constitué. Toutefois, un État partie peut stipuler dans sa législation nationale que lorsqu’une action est intentée devant ses tribunaux pour obtenir le paiement d’une créance soumise à limitation, une personne responsable ne peut invoquer le droit de limiter sa responsabilité que si un fonds de limitation a été constitué conformément aux dispositions de la présente Convention ou est constitué lorsque le droit de limiter la responsabilité est invoqué.
 
-2 Si la limitation de la responsabilité est invoquée sans constitution d’un fonds de limitation, les dispositions de l’art. 13 s’appliquent.
+<sup>2.</sup> Si la limitation de la responsabilité est invoquée sans constitution d’un fonds de limitation, les dispositions de l’art. 13 s’appliquent.
 
 # Chapitre III Le fonds de limitation
 
@@ -216,7 +216,7 @@ La présente Convention s’applique aussi à la limitation de la responsabilit�
 Tout État peut, lors de la signature, de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, ou à tout moment ultérieur, exclure l’application de la présente Convention au moyen d’une déclaration notifiée au dépositaire dans les cas où la voie d’eau mentionnée au par. 1:
 
 - a) est située sur son territoire, et
-- b) ne figure pas à l’annexe I de l’Accord européen sur les grandes voies navigables d’importance internationale (AGN)[^4].
+- b) ne figure pas à l’annexe I de l’Accord européen sur les grandes voies navigables d’importance internationale (AGN)[^27].
 
 La voie d’eau concernée par l’exclusion doit découler clairement de la déclaration.
 
@@ -336,7 +336,7 @@ Suisse
 
 a. Déclaration portant sur l’art. 15, par. 2, let. a et b
 
-La Suisse déclare exclure l’application des règles de la Convention aux voies d’eau situées sur son territoire qui ne sont pas énoncées dans l’annexe I de l’Accord européen du 19 janvier 1996 sur les grandes voies navigables d’importance internationale[^5].
+La Suisse déclare exclure l’application des règles de la Convention aux voies d’eau situées sur son territoire qui ne sont pas énoncées dans l’annexe I de l’Accord européen du 19 janvier 1996 sur les grandes voies navigables d’importance internationale[^28].
 
 b. Réserve portant sur l’art. 18, par. 1, let. a
 
@@ -349,5 +349,28 @@ La Suisse se réserve le droit d’exclure l’application des règles de la Con
 [^1]: Art. 1, al. 1, de l’AF du 22 déc. 2023 (RO 2026 256).
 [^2]: RO 1998 1000
 [^3]: RS 0.747.208
-[^4]: RS 0.747.207
-[^5]: RS 0.747.207
+[^4]: Mis à jour par la mod. adoptée par les États parties le 1er juin 2024, en vigueur depuis le 1er mars 2025 (RO 2025 113).
+[^5]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 400 unités.
+[^6]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 1 400 unités.
+[^7]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 400 unités.
+[^8]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 1 400 unités
+[^9]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 1 400 unités.
+[^10]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^11]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^12]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 400 000 unités.
+[^13]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 000 unités.
+[^14]: Mis à jour par la mod. adoptée par les États parties le 1er juin 2024, en vigueur depuis le 1er mars 2025 (RO 2025 113).
+[^15]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 10 millions d’unités.
+[^16]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 10 millions d’unités.
+[^17]: Mis à jour par la mod. adoptée par les États parties le 1er juin 2024, en vigueur depuis le 1er mars 2025 (RO 2025 113).
+[^18]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 100 000 unités.
+[^19]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 2 millions d’unités.
+[^20]: Mis à jour par la mod. adoptée par les États parties le 1er juin 2024, en vigueur depuis le 1er mars 2025 (RO 2025 113).
+[^21]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^22]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^23]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^24]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^25]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 400 unités.
+[^26]: Limite de responsabilité selon la mod. du 1er juin 2024, entrée en vigueur le 1er mars 2025. Limite de responsabilité précédente: 200 unités.
+[^27]: RS 0.747.207
+[^28]: RS 0.747.207

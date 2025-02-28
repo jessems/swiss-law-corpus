@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/302"
 title: "Convenzione di Strasburgo del 27 settembre 2012 sulla limitazione della responsabilità nella navigazione interna (CLNI 2012)"
 short: "CLNI 2012"
 lang: "it"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/302/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2024-302-20240801-it-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/302/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2024-302-20250301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione di Strasburgo del 2012 <br>sulla limitazione della responsabilità n
 
 Conclusa a Strasburgo il 27 settembre 2012<br>Approvata dall’Assemblea federale il 22 dicembre 2023[^1] <br>Ratificata dalla Svizzera con strumento depositato il 23 aprile 2024<br>Entrata in vigore per la Svizzera il 1° agosto 2024
 
-(Stato 1° agosto 2024)
+(Stato 1° marzo 2025)
 
 Gli Stati Parte a questa Convenzione,
 
@@ -88,7 +88,7 @@ Se una persona avente diritto di limitare la propria responsabilità secondo le 
 
 # Capitolo II Limiti di responsabilità
 
-###### Art. 6 Limiti generali
+###### Art. 6[^4] Limiti generali
 
 <sup>1.</sup>
 
@@ -96,41 +96,41 @@ I limiti di responsabilità per rivendicazioni diverse da quelle citate agli art
 
 - a)
   per rivendicazioni relative a morte o lesioni corporali:
-  - i) per un battello non destinato al trasporto di merci, in particolare un battello per passeggeri, 400 unità di conto per metro cubo di stazzamento del battello in caso di immersione massima autorizzata, maggiorato per i battelli con mezzi di propulsione meccanica di 1400 unità di conto per kW di potenza della propulsione meccanica,
-  - ii) per un battello destinato al trasporto di merci, 400 unità di conto per tonnellata di capacità di carico del battello, maggiorato per i battelli con mezzi di propulsione meccanica di 1400 unità di conto per kW di potenza della propulsione meccanica,
-  - iii) per un battello di spinta o un rimorchiatore, 1400 unità di conto per kW di potenza della propulsione meccanica,
-  - iv) per un battello di spinta che, al momento in cui il danno è stato causato, era accoppiato con barconi formando un convoglio spinto, il limite di responsabilità calcolato conformemente al capoverso iii) è aumentato di 200 unità di conto per tonnellata di capacità di carico dei barconi spinti; tale aumento non è applicabile nella misura in cui sia provato che il battello di spinta ha fornito a uno o più barconi spinti servizi d’assistenza o di salvataggio,
-  - v) per un battello con mezzi di propulsione meccanica propria che, al momento in cui il danno è stato causato, assicura la propulsione di altri battelli accoppiati a questo battello, il limite di responsabilità calcolato secondo i capoversi i), ii) o iii) è aumentato di 200 unità di conto per tonnellata di capacità di carico o per metro cubo di stazzamento degli altri battelli; tale aumento non è applicabile nella misura in cui sia provato che tale battello ha fornito a uno o più battelli accoppiati servizi d’assistenza o di salvataggio,
+  - i) per un battello non destinato al trasporto di merci, in particolare un battello per passeggeri, 450 unità di conto[^5] per metro cubo di stazzamento del battello in caso di immersione massima autorizzata, maggiorato per i battelli con mezzi di propulsione meccanica di 1576 unità di conto[^6] per kW di potenza della propulsione meccanica,
+  - ii) per un battello destinato al trasporto di merci, 450 unità di conto[^7] per tonnellata di capacità di carico del battello, maggiorato per i battelli con mezzi di propulsione meccanica di 1576 unità di conto[^8] per kW di potenza della propulsione meccanica,
+  - iii) per un battello di spinta o un rimorchiatore, 1576 unità di conto[^9] per kW di potenza della propulsione meccanica,
+  - iv) per un battello di spinta che, al momento in cui il danno è stato causato, era accoppiato con barconi formando un convoglio spinto, il limite di responsabilità calcolato conformemente al capoverso iii) è aumentato di 225 unità di conto[^10] per tonnellata di capacità di carico dei barconi spinti; tale aumento non è applicabile nella misura in cui sia provato che il battello di spinta ha fornito a uno o più barconi spinti servizi d’assistenza o di salvataggio,
+  - v) per un battello con mezzi di propulsione meccanica propria che, al momento in cui il danno è stato causato, assicura la propulsione di altri battelli accoppiati a questo battello, il limite di responsabilità calcolato secondo i capoversi i), ii) o iii) è aumentato di 225 unità di conto[^11] per tonnellata di capacità di carico o per metro cubo di stazzamento degli altri battelli; tale aumento non è applicabile nella misura in cui sia provato che tale battello ha fornito a uno o più battelli accoppiati servizi d’assistenza o di salvataggio,
   - vi) per impianti o attrezzature galleggianti e mobili secondo l’articolo 1 paragrafo 2 lettera b) seconda frase, il loro valore al momento dell’evento;
 - b) per tutte le altre rivendicazioni, la metà del limite di responsabilità calcolato in conformità della lettera a);
 - c) qualora il limite di responsabilità calcolato in conformità della lettera a) sia insufficiente a saldare interamente le rivendicazioni ivi previste, il limite di responsabilità calcolato conformemente alla lettera b) può essere utilizzato per saldare la rimanenza non pagata delle rivendicazioni di cui alla lettera a), laddove la rimanenza non pagata è parificata alle rivendicazioni di cui alla lettera b);
-- d) i limiti di responsabilità non possono in nessun caso essere inferiori a 400 000 unità di conto per le rivendicazioni relative a morte o lesioni corporali e a 200 000 unità di conto per tutte le altre rivendicazioni.
+- d) i limiti di responsabilità non possono in nessun caso essere inferiori a 450 400 unità di conto[^12] per le rivendicazioni relative a morte o lesioni corporali e a 225 200 unità di conto[^13] per tutte le altre rivendicazioni.
 
 <sup>2.</sup> Tuttavia, senza pregiudizio per il diritto di rivendicazione per morte o lesioni corporali conformemente al paragrafo 1 lettera c), uno Stato Parte può stabilire nella sua legislazione nazionale che le rivendicazioni per danni alle opere portuali, ai bacini, alle vie navigabili, alle chiuse, alle dighe, ai ponti e agli aiuti alla navigazione hanno la priorità prevista da questa legislazione sulle rivendicazioni di cui al paragrafo 1 lettera b).
 
 <sup>3.</sup> I limiti di responsabilità di cui al paragrafo 1 lettera d) si applicano pure a ogni addetto al recupero che fornisce servizi d’assistenza o di salvataggio a un battello e che non opera né a partire da un battello di navigazione interna né da un battello di navigazione marittima o a ogni addetto al recupero che opera unicamente a bordo del battello al quale fornisce servizi d’assistenza o di salvataggio.
 
-###### Art. 7 Limiti di responsabilità per rivendicazioni relative a danni <br>legati al trasporto di merci pericolose
+###### Art. 7[^14] Limiti di responsabilità per rivendicazioni relative a danni <br>legati al trasporto di merci pericolose
 
 <sup>1.</sup>
 
 I limiti di responsabilità per un battello che trasporta merci pericolose nel caso di rivendicazioni relative a danni provocati direttamente o indirettamente dalla natura pericolosa di tali merci sono calcolati come segue:
 
-- a) per rivendicazioni relative a morte o lesioni corporali il doppio del limite di responsabilità calcolato conformemente all’articolo 6 paragrafo 1 lettera a), ma almeno 10 milioni di unità di conto;
-- b) per tutte le altre rivendicazioni il doppio del limite di responsabilità calcolato conformemente all’articolo 6 paragrafo 1 lettera b), ma almeno 10 milioni di unità di conto.
+- a) per rivendicazioni relative a morte o lesioni corporali il doppio del limite di responsabilità calcolato conformemente all’articolo 6 paragrafo 1 lettera a), ma almeno 11 260 000 unità di conto[^15];
+- b) per tutte le altre rivendicazioni il doppio del limite di responsabilità calcolato conformemente all’articolo 6 paragrafo 1 lettera b), ma almeno 11 260 000 unità di conto[^16].
 
 <sup>2.</sup> Qualora il limite di responsabilità calcolato conformemente al paragrafo 1 lettera a) sia insufficiente a saldare interamente le rivendicazioni ivi previste, il limite di responsabilità calcolato conformemente al paragrafo 1 lettera b) può essere utilizzato per saldare la rimanenza non pagata delle rivendicazioni di cui al paragrafo 1 lettera a), laddove la rimanenza non pagata è parificata alle rivendicazioni di cui al paragrafo 1 lettera b).
 
-###### Art. 8 Limiti applicabili alle rivendicazioni dei passeggeri
+###### Art. 8[^17] Limiti applicabili alle rivendicazioni dei passeggeri
 
 <sup>1.</sup>
 
-Nel caso delle rivendicazioni derivanti dalla morte o da lesioni corporali dei passeggeri di un battello e connesse a uno stesso evento, il limite di responsabilità è fissato a un importo di 100 000 unità di conto moltiplicato per:
+Nel caso delle rivendicazioni derivanti dalla morte o da lesioni corporali dei passeggeri di un battello e connesse a uno stesso evento, il limite di responsabilità è fissato a un importo di 112 600 unità di conto[^18] moltiplicato per:
 
 - a) il numero dei passeggeri che il battello è autorizzato a trasportare in base al certificato del battello; oppure
 - b) se il numero di passeggeri che il battello è autorizzato a trasportare non è prescritto, il numero di passeggeri effettivamente trasportati dal battello al momento dell’evento.
 
-Il limite della responsabilità non può tuttavia essere inferiore a 2 milioni di unità di conto.
+Il limite della responsabilità non può tuttavia essere inferiore a 2 252 000 unità di conto[^19].
 
 <sup>2.</sup>
 
@@ -147,7 +147,7 @@ Ai fini del presente articolo, «rivendicazioni per morte o lesioni corporali de
 
 <sup>3.</sup> Gli Stati Parte alla presente Convenzione possono fissare, sulla base del metodo di calcolo di cui al paragrafo 1, l’equivalente degli importi citati dagli articoli 6–8 e 10 nella loro valuta nazionale in cifre arrotondate. Se, in seguito a un cambiamento del valore in Diritti Speciali di Prelievo della valuta nazionale, gli importi espressi in tale valuta differiscono di oltre il 10 per cento dal valore reale espresso in Diritti Speciali di Prelievo negli articoli 6–8 e 10, gli importi dovranno essere adeguati al valore reale. Gli Stati Parte alla presente Convenzione comunicano al depositario le somme espresse in valuta nazionale nonché ogni modifica di tali somme.
 
-###### Art. 10 Cumulo di rivendicazioni
+###### Art. 10[^20] Cumulo di rivendicazioni
 
 <sup>1.</sup>
 
@@ -156,10 +156,10 @@ Senza pregiudizio per il paragrafo 2, i limiti di responsabilità calcolati seco
 - a) della persona o delle persone di cui all’articolo 1 paragrafo 2 lettera a) e di chiunque delle cui azioni, negligenze o inadempienze essa o esse siano responsabili; o
 - b) del proprietario di un battello che presta servizi d’assistenza o di salvataggio a partire da questo battello e nei confronti degli addetti al recupero che operano a partire da detto battello e di chiunque delle cui azioni, negligenze o inadempienze egli o essi siano responsabili; o
 - c) degli addetti al recupero o degli addetti al recupero che non operano a partire da un battello di navigazione interna o da una nave marittima o operano unicamente a bordo del battello al quale sono prestati servizi d’assistenza e di salvataggio e di chiunque delle cui azioni, negligenze o inadempienze essi siano responsabili.
-- 2. a) Se, conformemente all’articolo 6 paragrafo 1 lettera a) capoverso iv), il limite di responsabilità per un battello di spinta che, al momento del danno, era accoppiato con barconi in convoglio spinto, è maggiorato, relativamente alle rivendicazioni derivate dall’evento, di 200 unità di conto per tonnellata di capacità di carico dei barconi spinti, il limite di responsabilità di ogni barcone è ridotto, per le rivendicazioni derivanti da questo stesso evento, di 200 unità di conto per ogni tonnellata di capacità di carico del barcone spinto.
-- b) Se, conformemente all’articolo 6 paragrafo 1 lettera a) capoverso v), il limite di responsabilità per un battello munito di mezzi di propulsione meccanica che, al momento del danno, garantisce la propulsione ad altri battelli accoppiati a quest’ultimo, è maggiorato, per le rivendicazioni derivanti dall’evento, di 200 unità di conto per tonnellata di capacità di carico o per metro cubo di stazzamento dei battelli accoppiati, il limite di responsabilità per ogni battello accoppiato è ridotto, per le rivendicazioni derivanti dallo stesso evento, di 200 unità di conto per ogni tonnellata di capacità di carico o per ogni metro cubo di stazzamento del battello accoppiato.
+- 2. a) Se, conformemente all’articolo 6 paragrafo 1 lettera a) capoverso iv), il limite di responsabilità per un battello di spinta che, al momento del danno, era accoppiato con barconi in convoglio spinto, è maggiorato, relativamente alle rivendicazioni derivate dall’evento, di 225 unità di conto[^21] per tonnellata di capacità di carico dei barconi spinti, il limite di responsabilità di ogni barcone è ridotto, per le rivendicazioni derivanti da questo stesso evento, di 225 unità di conto[^22] per ogni tonnellata di capacità di carico del barcone spinto.
+- b) Se, conformemente all’articolo 6 paragrafo 1 lettera a) capoverso v), il limite di responsabilità per un battello munito di mezzi di propulsione meccanica che, al momento del danno, garantisce la propulsione ad altri battelli accoppiati a quest’ultimo, è maggiorato, per le rivendicazioni derivanti dall’evento, di 225 unità di conto[^23] per tonnellata di capacità di carico o per metro cubo di stazzamento dei battelli accoppiati, il limite di responsabilità per ogni battello accoppiato è ridotto, per le rivendicazioni derivanti dallo stesso evento, di 225 unità di conto[^24] per ogni tonnellata di capacità di carico o per ogni metro cubo di stazzamento del battello accoppiato.
 
-<sup>3.</sup> Per i limiti di responsabilità calcolati secondo l’articolo 7 si applicano per analogia i paragrafi 1 e 2. Il paragrafo 2 va tuttavia applicato tenendo presente che la base di calcolo deve essere di 400 unità di conto e non di 200 unità di conto.
+<sup>3.</sup> Per i limiti di responsabilità calcolati secondo l’articolo 7 si applicano per analogia i paragrafi 1 e 2. Il paragrafo 2 va tuttavia applicato tenendo presente che la base di calcolo deve essere di 450 unità di conto[^25] e non di 225 unità di conto[^26].
 
 <sup>4.</sup> Il limite di responsabilità calcolato secondo l’articolo 8 si applica all’insieme delle rivendicazioni derivanti da uno stesso evento nei riguardi della persona o delle persone di cui all’articolo 1 paragrafo 2 lettera a), rispetto al battello menzionato nell’articolo 8 e di chiunque delle cui azioni, negligenze o inadempienze essa o esse siano responsabili.
 
@@ -216,7 +216,7 @@ La presente Convenzione si applica pure alla limitazione della responsabilità d
 Ogni Stato Parte può al momento della firma, della ratifica, dell’accettazione, dell’approvazione o dell’adesione o in qualsiasi momento successivo escludere, mediante una dichiarazione notificata al depositario, l’applicazione della presente Convenzione a una delle vie d’acqua menzionate al paragrafo 1 purché:
 
 - a) sia situata sul territorio di tale Stato; e
-- b) non sia elencata nell’allegato I dell’Accordo europeo sulle grandi idrovie d’importanza nazionale (AGN)[^4].
+- b) non sia elencata nell’allegato I dell’Accordo europeo sulle grandi idrovie d’importanza nazionale (AGN)[^27].
 
 La via navigabile esclusa deve essere indicata in maniera chiara e univoca nella dichiarazione.
 
@@ -336,7 +336,7 @@ Svizzera
 
 a. Dichiarazione in merito all’articolo 15 paragrafo 2 lettere a e b:
 
-La Svizzera dichiara di escludere l’applicazione della Convenzione alle vie navigabili situate sul suo territorio non elencate nell’allegato I dell’Accordo europeo del 19 gennaio 1996[^5] sulle grandi idrovie d’importanza internazionale.
+La Svizzera dichiara di escludere l’applicazione della Convenzione alle vie navigabili situate sul suo territorio non elencate nell’allegato I dell’Accordo europeo del 19 gennaio 1996[^28] sulle grandi idrovie d’importanza internazionale.
 
 b. Riserva all’articolo 18 paragrafo 1 lettera a:
 
@@ -349,5 +349,28 @@ La Svizzera si riserva il diritto di escludere completamente o parzialmente l’
 [^1]: Art. 1 cpv. 1 del DF del 22 dic. 2023 (RU 2026 256).
 [^2]: RU 1998 1000
 [^3]: RS 0.747.208
-[^4]: RS 0.747.207
-[^5]: RS 0.747.207
+[^4]: Aggiornato dalla mod. adottata dagli Stati membri il 1° giu. 2024, in vigore dal 1° mar. 2025 (RU 2025 113).
+[^5]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 400 unità di conto.
+[^6]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 1400 unità di conto.
+[^7]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 400 unità di conto.
+[^8]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 1400 unità di conto.
+[^9]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 1400 unità di conto.
+[^10]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^11]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^12]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 400 000 unità di conto.
+[^13]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 000 unità di conto.
+[^14]: Aggiornato dalla mod. adottata dagli Stati membri il 1° giu. 2024, in vigore dal 1° mar. 2025 (RU 2025 113).
+[^15]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 10 milioni di unità di conto.
+[^16]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 10 milioni di unità di conto.
+[^17]: Aggiornato dalla mod. adottata dagli Stati membri il 1° giu. 2024, in vigore dal 1° mar. 2025 (RU 2025 113).
+[^18]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 100 000 unità di conto.
+[^19]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 2 milioni di unità di conto.
+[^20]: Aggiornato dalla mod. adottata dagli Stati membri il 1° giu. 2024, in vigore dal 1° mar. 2025 (RU 2025 113).
+[^21]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^22]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^23]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^24]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^25]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 400 unità di conto.
+[^26]: Limite di responsabilità conformemente alla mod. del 1° giugno 2024, entrato in vigore il 1° marzo 2025. Limite di responsabilità precedente: 200 unità di conto.
+[^27]: RS 0.747.207
+[^28]: RS 0.747.207
