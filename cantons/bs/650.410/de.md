@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.410"
 title: "Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/650.410/versions/4321/show_as_json"
+version: "2025-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/650.410/versions/6488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3988"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe
 
 (Gasttaxenverordnung)
 
-Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+Vom 12. Dezember 2017 (Stand 1. März 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,13 +31,13 @@ beschliesst:
 
 ###### § 2 Höhe der Gasttaxe
 
-<sup>1</sup> Die Höhe der Gasttaxe beträgt Fr. 4.
+<sup>1</sup> Die Höhe der Gasttaxe beträgt Fr. 4.20. \*
 
 ###### § 3 Verwendung der Gasttaxenerträge
 
 <sup>1</sup> Pro gasttaxenpflichtige Übernachtung geht ein Betrag, dessen Höhe der Regierungsrat bestimmt, an den Tarifverbund Nordwestschweiz (TNW) zur Finanzierung der Nutzung des öffentlichen Verkehrs durch die Gäste.
 
-<sup>2</sup> Über die weitere Verwendung der Gasttaxenerträge entscheidet das Departement nach Deckung seiner Vollzugskosten in Höhe von 1.5% der Gasttaxenerträge (brutto).
+<sup>2</sup> Über die weitere Verwendung der Gasttaxenerträge entscheidet das Departement nach Deckung seiner Vollzugskosten. \*
 
 <sup>3</sup> Das Departement kann mit Dritten im Sinne von § 2 Abs. 2 des Gesetzes eine Vereinbarung abschliessen.
 
@@ -105,11 +105,15 @@ KB 16.12.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 16.12.2017 |
+| 17.12.2024 | 01.03.2025 | § 2 Abs. 1 | geändert | KB 21.12.2024 |
+| 17.12.2024 | 01.03.2025 | § 3 Abs. 2 | geändert | KB 21.12.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | KB 16.12.2017 |
+| § 2 Abs. 1 | 17.12.2024 | 01.03.2025 | geändert | KB 21.12.2024 |
+| § 3 Abs. 2 | 17.12.2024 | 01.03.2025 | geändert | KB 21.12.2024 |
 
 [^1]: SG 650.400.
