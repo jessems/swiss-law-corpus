@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.01"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/8297/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2284"
 format: "pdf"
 ---
@@ -13,126 +13,273 @@ format: "pdf"
 
 Verordnung
 über die Stiftungsaufsicht
-vom 2. September 2003 (Stand 1. Oktober 2003)
+(VStA)
+vom 11. Februar 2025 (Stand 1. März 2025)
 
-Der Regierungsrat von Appenzell A.Rh.,
-gestützt auf Art. 97 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge1) und Art. 35a Abs.
-4 des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches2),
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 35a Abs. 4 des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches1),
 verordnet:
 Art. 1
 
-Aufgaben
+Geltungsbereich
 
 1
 
-Die kantonale Stiftungsaufsicht beaufsichtigt und wandelt die ihr unterstellten Stiftungen und Vorsorgeeinrichtungen nach Massgabe der gesetzlichen
-Bestimmungen.
+Diese Verordnung regelt die Ausübung der Stiftungsaufsicht durch die Aufsichtsbehörden von Kanton und Gemeinden.
 2
 
-Sie kann die Prüfung der Jahresrechnungen von patronalen Stiftungen jenen Gemeinden übertragen, welche dies wünschen3).
-3
-
-Sie führt das Register für berufliche Vorsorge4) und ein Verzeichnis der Stiftungen. Das Register und das Verzeichnis sind öffentlich.
-4
-
-Die folgenden Bestimmungen gelten auch für die kommunalen Stiftungen
-und deren Aufsicht.
+Sie ist nicht anwendbar, soweit der Kantonsrat die Aufgaben der Stiftungsaufsicht einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen hat.2)
 Art. 2
 
-Periodische Berichterstattung
+Aufgaben der Aufsichtsbehörde
 
 1
 
-Die Stiftungen und die Vorsorgeeinrichtungen reichen innert sechs Monaten nach Abschluss des Geschäftsjahres die vom Stiftungsrat genehmigte
-und unterzeichnete Jahresrechnung mit den vom Gesetz vorgeschriebenen
-Unterlagen ein.
+Die Aufsichtsbehörde sorgt dafür, dass das Stiftungsvermögen seinen
+Zwecken gemäss verwendet wird.3)
+2
+
+Sie prüft, ob die Stiftungsurkunde sowie weitere Reglemente und Rechtsvorschriften eingehalten werden. Stellt sie Mängel fest, trifft sie die erforderlichen Massnahmen zur Behebung.
+3
+
+Sie nimmt die weiteren Aufgaben wahr, für die sie nach Bundesrecht 4) und
+kantonalem Recht5) zuständig ist.
+
 1)
 
-BVG (SR 831.40)
 EG zum ZGB (bGS 211.1)
+Art. 35 Abs. 5 EG zum ZGB (bGS 211.1)
 3)
-Art. 1 Abs. 2 der V über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen (BVV 1; SR 831.435.1)
+Art. 84 Abs. 2 ZGB (SR 210)
 4)
-Art. 11 Abs. 1 BVV 1
+Art. 80 ff. ZGB (SR 210
+5)
+Art. 35a EG zum ZGB (bGS 211.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1518 / 21.02.2025
 2)
-
-844
 
 1
 
 212.01
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Die Stiftungen legen zudem einen Tätigkeitsbericht bei. Sammeln sie öffentlich Mittel, haben sie auch einen Kontrollstellenbericht und eine Mittelflussrechnung einzureichen.
-3
-
-Die Vorsorgeeinrichtungen mit reglementarischen Leistungsansprüchen
-reichen mindestens alle drei Jahre einen Bericht des anerkannten Experten
-für berufliche Vorsorge ein.
-4
-
-Die Stiftungsaufsicht kann jederzeit weitere Unterlagen einverlangen.
-
 Art. 3
 
-Informationspflichten der Vorsorgeeinrichtungen, Stiftungen und
-Stiftungsräte
+Ausserrhodische Gesetzessammlung
+
+Stiftungsverzeichnis
 
 1
 
-Die Stiftungsräte haben die Stiftungsaufsicht unverzüglich über Vorgänge
-zu informieren, die ein rasches Einschreiten der Aufsichtsbehörde erfordern
-oder auf das Vermögen oder die Tätigkeit der Stiftung einen wesentlichen
-Einfluss haben können1).
+Die Aufsichtsbehörde führt ein öffentliches Verzeichnis der ihr unterstellten
+Stiftungen.
 2
 
-Sie melden insbesondere die Gefährdung von massgeblichen Vermögensteilen, Umstrukturierungen von Arbeitgeberfirmen sowie Personalentlassungen.
-3
-
-Stiftungen und Vorsorgeeinrichtungen reichen der Stiftungsaufsicht alle
-vom Stiftungsrat genehmigten Reglemente und deren Änderungen ein.
+Das Verzeichnis enthält Name, Sitz und Zweck der Stiftung sowie Kontaktangaben.
 Art. 4
 
-Abklärung des Sachverhalts, administrative Massnahmen
+Jährliche Berichterstattung der Stiftung
 
 1
 
-Die Stiftungsaufsicht klärt die tatsächlichen Verhältnisse von Amtes wegen
-ab. Sie ist insbesondere befugt, alle Unterlagen der Stiftungen einzusehen,
-die Geschäftsführung und das Rechnungswesen am Sitz der Stiftungen zu
-prüfen oder prüfen zu lassen und Expertisen einzuholen.
+Die Stiftung reicht der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres folgende Unterlagen ein:
+a)
+b)
+
+c)
+d)
+
+e)
+
+Bericht über die Geschäftstätigkeit;
+vom Stiftungsrat genehmigte und rechtsgültig unterzeichnete Jahresrechnung (inklusive Vorjahreszahlen) bestehend aus Bilanz, Erfolgsrechnung und Anhang;
+rechtsgültig unterzeichnetes Protokoll des Stiftungsrats über die Genehmigung der Jahresrechnung;
+Bericht der Revisionsstelle oder, wenn die Stiftung von der Pflicht zur
+Bezeichnung einer Revisionsstelle befreit ist, eine Vollständigkeitserklärung;
+Entschädigungsreglement, sofern Vergütungen an das oberste Stiftungsorgan oder die Geschäftsleitung ausgerichtet werden.
+
 2
 
-Die Stiftungsaufsicht trifft die zur Erfüllung des Stiftungszwecks erforderlichen Anordnungen, wenn die Stiftungsorgane nicht im Rahmen pflichtgemässen Ermessens handeln.
+In begründeten Fällen kann die Frist zur Einreichung der jährlichen Berichterstattung erstreckt werden. Das Erstreckungsgesuch ist der Aufsichtsbehörde vor Ablauf der Frist einzureichen.
 Art. 5
-
-Inkrafttreten, Aufhebung bisherigen Rechts
-
 1
 
-Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
+Untersuchungsgrundsatz
 
-1)
+Die Aufsichtsbehörde untersucht den Sachverhalt von Amtes wegen.
 
-Vgl. Art. 58a der V über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2; SR 831.441.1)
+2
+
+Sie ist befugt, alle Unterlagen der Stiftung einzusehen sowie Geschäftsführung und Rechnungswesen am Sitz der Stiftung zu prüfen oder prüfen zu
+lassen.
+3
+
+Die Untersuchung durch die Aufsichtsbehörde bewirkt keine Entlastung
+von Stiftungsorganen.
 
 2
 
 Ausserrhodische Gesetzessammlung
 
+Art. 6
+
 212.01
+
+Mitwirkungspflicht der Stiftungsorgane
+
+1
+
+Die Stiftungsorgane informieren die Aufsichtsbehörde unverzüglich über
+Vorgänge, die voraussichtlich ein Einschreiten der Aufsichtsbehörde erfordern oder einen wesentlichen Einfluss auf das Vermögen oder die Tätigkeit
+der Stiftung haben.
+2
+
+Neue oder geänderte Reglemente sind der Aufsichtsbehörde umgehend
+und unaufgefordert einzureichen.
+3
+
+Die Aufsichtsbehörde kann von den Stiftungsorganen jederzeit weitere
+Auskünfte oder Unterlagen einverlangen.
+Art. 7
+
+Aufsichtsrechtliche Massnahmen
+
+1
+
+Die Aufsichtsbehörde trifft alle Massnahmen, die nach Massgabe des
+Rechts zur Durchführung der Aufsicht erforderlich sind. Sie kann insbesondere:
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+Weisungen erteilen und vorsorgliche Massnahmen anordnen;
+Beschlüsse der Stiftungsorgane ändern oder aufheben;
+Stiftungsorgane einschliesslich Revisionsstelle ermahnen, verwarnen
+oder abberufen;
+fehlende Organe oder Sachwalter ernennen;
+Sachverständige beiziehen und Gutachten einholen;
+Verfügungen mit Strafandrohung nach Art. 292 StGB6) verbinden;
+Ersatzvornahmen anordnen;
+Strafanzeige erstatten.
 
 2
 
-Gleichzeitig wird die Verordnung vom 20. Februar 1984 zum Bundesgesetz
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) aufgehoben.
+Die Kosten für aufsichtsrechtliche Massnahmen gehen zulasten der betroffenen Stiftung.
+Art. 8
 
-2)
+Zusammenarbeit mit der Steuerverwaltung
 
-bGS 832.40 (lf. Nr. 144)
+1
+
+Die Aufsichtsbehörde zeigt der Steuerverwaltung die Errichtung, Änderung
+oder Aufhebung einer Stiftung an und überweist ihr eine Kopie der entsprechenden Urkunde.
+2
+
+Für Auskünfte über die Gewährung von Steuerbefreiung ist die Steuerverwaltung zuständig. Die Stiftung informiert die Aufsichtsbehörde über die von
+der Steuerverwaltung erhaltene Auskunft.
+6)
+
+SR 311.0
 
 3
+
+212.01
+
+Ausserrhodische Gesetzessammlung
+
+3
+
+Die Aufsichtsbehörde teilt der Steuerverwaltung mit, wenn sie Hinweise
+darauf hat, dass eine Steuerbefreiung zu Unrecht besteht. 7)
+Art. 9
+
+Gebühren
+
+1
+
+Die kantonale Aufsichtsbehörde erhebt für ihre Tätigkeit eine Gebühr im
+Rahmen des Gesetzes über die Gebühren in Verwaltungssachen. 8) Die Höhe der Gebühr richtet sich nach Anhang 1.
+2
+
+Die Gebühren der kommunalen Aufsichtsbehörde richten sich nach dem
+Gebührentarif für die Gemeinden.9)
+
+7)
+8)
+9)
+
+4
+
+Vgl. Art. 154 Abs. 2 Steuergesetz (bGS 621.11)
+bGS 233.2
+bGS 153.2
+
+212.01
+
+Anhang 1: Gebühren der kantonalen
+Stiftungsaufsicht
+(Stand 1. März 2025)
+A. Gebühr für die Prüfung der jährlichen Berichterstattung1
+Bilanzsumme der Stiftung
+
+Prüfungsgebühr
+
+bis Fr. 250'000
+
+Fr. 250
+
+bis Fr. 500'000
+
+Fr. 400
+
+bis Fr. 1'000'000
+
+Fr. 500
+
+bis Fr. 2'500'000
+
+Fr. 650
+
+bis Fr. 5'000'000
+
+Fr. 800
+
+bis Fr. 10'000'000
+
+Fr. 1'000
+
+bis Fr. 25'000'000
+
+Fr. 1'800
+
+über Fr. 25'000'000
+
+Fr. 2'500
+
+Für ausserordentlichen Aufwand kann eine zusätzliche Gebühr nach dem ordentlichen Stundenansatz (B) erhoben werden.
+B.
+
+Gebühren nach Zeitaufwand
+
+Die Gebühren für die weiteren Tätigkeiten der Aufsichtsbehörde bemessen
+sich nach dem Zeitaufwand. Der ordentliche Stundenansatz beträgt 150 Franken.
+Für die dringliche Erledigung (innerhalb von fünf Arbeitstagen) wird ein Zuschlag von 150 Franken pro Stunde erhoben.
+C.
+
+Kanzleigebühren
+
+Mahnung zur Einreichung der jährlichen Berichterstattung
+
+Fr. 50
+
+Fristerstreckung im Wiederholungsfall
+
+Fr. 50
+
+1 Anwendbar auf Prüfungen ab dem Berichtsjahr 2024
+
+1
