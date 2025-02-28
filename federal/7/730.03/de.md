@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)"
 short: "EnFV"
 lang: "de"
-version: "2025-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250123/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250123-de-xml.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der Produktion von Elektrizität <br>aus erne
 
 (Energieförderungsverordnung, EnFV)
 
-vom 1. November 2017 (Stand am 23. Januar 2025)
+vom 1. November 2017 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -3587,34 +3587,7 @@ Anhang 3
 ## 3 Abweichungen von Ziffer 5 Anhang 1 StromVV
 
 - 3.1 Der Leveragefaktor ergibt sich aus dem Eigenkapitalanteil von 50 Prozent beziehungsweise dem Fremdkapitalanteil von 50 Prozent am Gesamtkapital.
-- 3.2 Das unlevered Beta wird mit Hilfe einer Peer Group aus vergleichbaren europäischen Energieversorgungsunternehmen ermittelt. Die Beta-Werte der Peer-Group-Unternehmen werden auf wöchentlicher Basis über einen Zeitraum von zwei Jahren ermittelt. Die Peer Group wird jährlich überprüft und wenn möglich verbessert. Kann bei gewissen Technologien aufgrund der Kapitalmarktdaten keine Peer Group gebildet werden, so wird das Beta über eine Umfrage bei mehreren Fachexperten und Fachexpertinnen zur Einschätzung der relativen Risiken von Investitionen in diese Technologie festgelegt.
-- 3.3
-  Für das unlevered Beta gelten die folgenden pauschalen Werte:
-  - a. unter 0,25 0,2
-  - b. von 0,25 bis unter 0,35 0,3
-  - c. von 0,35 bis unter 0,45 0,4
-  - d. von 0,45 bis unter 0,55 0,5
-  - e. von 0,55 bis unter 0,65 0,6
-  - f. von 0,65 bis unter 0,75 0,7
-  - g. von 0,75 bis unter 0,85 0,8
-  - h. 0,85 oder mehr 0,9
-- 3.4 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist, liegen bei 0,25, 0,35, 0,45, 0,55, 0,65, 0,75 und 0,85.
-
-## 4 Abweichungen von Ziffer 7 Anhang 1 StromVV
-
-- 4.1
-  Für die Summe aus Bonitätszuschlag inklusive Emissions- und Beschaffungskosten gelten die folgenden pauschalen Werte:
-  - a. unter 0,625 Prozent: 0,50 Prozent
-  - b. von 0,625 bis unter 0,875 Prozent 0,75 Prozent
-  - c. von 0,875 bis unter 1,125 Prozent 1,00 Prozent
-  - d. von 1,125 bis unter 1,375 Prozent 1,25 Prozent
-  - e. von 1,375 bis unter 1,625 Prozent 1,50 Prozent
-  - f. von 1,625 bis unter 1,875 Prozent 1,75 Prozent
-  - g. von 1,875 bis unter 2,125 Prozent 2,00 Prozent
-  - h. von 2,125 bis unter 2,375 Prozent 2,25 Prozent
-  - i. von 2,375 bis unter 2,625 Prozent 2,50 Prozent
-  - j. 2.625 Prozent oder mehr 2,75 Prozent
-- 4.2 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist, liegen bei 0,625, 0,875, 1,125, 1,375, 1,625, 1,875, 2,125, 2,375 und 2,625 Prozent.
+- 3.2 Das Unlevered Beta wird mit Hilfe einer Peergroup aus vergleichbaren europäischen Energieversorgungsunternehmen ermittelt. Die Peergroup wird jährlich überprüft und wenn möglich verbessert. Kann bei gewissen Technologien aufgrund der Kapitalmarktdaten keine Peergroup gebildet werden, so wird das Beta über eine Umfrage bei mehreren Fachexperten und Fachexpertinnen zur Einschätzung der relativen Risiken von Investitionen in diese Technologie festgelegt.
 
 Anhang 4
 
