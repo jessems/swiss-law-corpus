@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.16"
 title: "Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/7939/show_as_json"
+version: "2025-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/8140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant le tarif des frais du Service de la sécurité alimentaire et 
 
 (OFSAAV)
 
-du 19.08.2014 (version entrée en vigueur le 01.01.2024)
+du 19.08.2014 (version entrée en vigueur le 01.03.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -188,6 +188,7 @@ Arrête:
 |---|---|---|---|---|
 | 19.08.2014 | Acte | acte de base | 01.09.2014 | 2014_064 |
 | 13.06.2023 | Art. 1 al. 1, i) | introduit | 01.01.2024 | 2023_051 |
+| 10.02.2025 | Art. 4 al. 1, c) | modifié | 01.03.2025 | 2025_009 |
 
 # Tableau des modifications – Par article
 
@@ -195,3 +196,4 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Art. 1 al. 1, i) | introduit | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. 4 al. 1, c) | modifié | 10.02.2025 | 01.03.2025 | 2025_009 |
