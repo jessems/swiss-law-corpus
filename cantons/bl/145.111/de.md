@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/2804/show_as_json"
+version: "2025-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/4272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
 format: "lexwork"
 ---
@@ -13,99 +13,99 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion
 
-Vom 08.02.2018 (Stand 01.01.2021)
+Vom 08.02.2018 (Stand 01.03.2025)
 
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
 
-gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November 2017[^1] (Vo FHG), \*
+gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung (Vo FHG) vom 14. November 2017[^1], \*
 
 beschliesst:
 
 ###### § 1 Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG) \*
 
-<sup>1</sup> Die Dienststellenleiter und Dienststellenleiterinnen der Sicherheitsdirektion sind zuständig für die Bewilligung:
+<sup>1</sup> Die Dienststellenleiter und Dienststellenleiterinnen der Sicherheitsdirektion sind zuständig für die Bewilligung von:
 
-- a. von einmaligen Ausgaben von mehr als CHF 100‘000 bis CHF 300‘000,
-- b. von wiederkehrenden Ausgaben von mehr als CHF 75‘000 bis CHF 100‘000.
+- a. einmaligen Ausgaben von mehr als CHF 100‘000.– bis CHF 300‘000.–;
+- b. wiederkehrenden Ausgaben von mehr als CHF 75‘000.– bis CHF 100‘000.–.
 
 ###### § 2 Zuständigkeit innerhalb des Generalsekretariats
 
-<sup>1</sup> Die Abteilungsleiter und Abteilungsleiterinnen des Generalsekretariats sind zuständig für die Bewilligung:
+<sup>1</sup> Die Abteilungsleiter und Abteilungsleiterinnen des Generalsekretariats sind zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
-###### § 3 Zuständigkeit innerhalb des Rechtsdienstes von Regierungsrat und Landrat
+###### § 3 Zuständigkeit innerhalb des Rechtsdiensts von Regierungsrat und Landrat
 
-<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin des Rechtsdienstes von Regierungsrat und Landrat ist zusätzlich zu § 1 zuständig für die Bewilligung:
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin des Rechtsdiensts von Regierungsrat und Landrat ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 4 Zuständigkeit innerhalb der Zivilrechtsverwaltung
 
-<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Zivilrechtsverwaltung ist zusätzlich zu § 1 zuständig für die Bewilligung:
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Zivilrechtsverwaltung ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75'000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75'000.–.
 
 ###### § 5 Zuständigkeit innerhalb der Polizei Basel-Landschaft
 
-<sup>1</sup> Der Leiter oder die Leiterin Vizekommando und die Hauptabteilungsleiter und Hauptabteilungsleiterinnen der Polizei Basel-Landschaft sind je zuständig für die Bewilligung:
+<sup>1</sup> Der Leiter oder die Leiterin Vizekommando und die Hauptabteilungsleiter und Hauptabteilungsleiterinnen der Polizei Basel-Landschaft sind je zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
-###### § 6 Zuständigkeit innerhalb des Amts für Migration
+###### § 6 Zuständigkeit innerhalb des Amts für Migration, Integration und Bürgerrecht \*
 
-<sup>1</sup> Der stellvertretende Amtschef oder die stellvertretende Amtschefin, der Leiter oder die Leiterin der Abteilung Geschäftsführung und Ressourcen sowie der Leiter oder die Leiterin und dessen bzw. deren stellvertretende Person der Abteilung Asyl und Rückkehrberatung des Amts für Migration sind je zuständig für die Bewilligung:
+<sup>1</sup> Die stellvertretende Dienststellenleiterin oder der stellvertretende Dienststellenleiter, die Leiterin oder der Leiter des Stabsbereichs sowie die Leiterin oder der Leiter und dessen bzw. deren stellvertretende Person der Abteilung Asyl und Rückkehr des Amts für Migration, Integration und Bürgerrecht sind je zuständig für die Bewilligung von: \*
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 7 Zuständigkeit innerhalb des Amts für Militär und Bevölkerungsschutz
 
-<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen des Amts für Militär und Bevölkerungsschutz sind zuständig für die Bewilligung:
+<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen des Amts für Militär und Bevölkerungsschutz sind zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 8 Zuständigkeit innerhalb der Motorfahrzeugkontrolle
 
-<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Motorfahrzeugkontrolle ist zusätzlich zu § 1 zuständig für die Bewilligung:
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Motorfahrzeugkontrolle ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 8a \* Zuständigkeit innerhalb des Amts für Justizvollzug
 
-<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu § 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung:
+<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu § 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000;
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 9 Zuständigkeit innerhalb der Jugendanwaltschaft
 
-<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Jugendanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung:
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Jugendanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 10 \* …
 
 ###### § 11 Zuständigkeit innerhalb der Staatsanwaltschaft
 
-<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Staatsanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung:
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Staatsanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-- a. \* von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-- b. \* von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis CHF 75‘000.
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
 ###### § 12 Zahlungsanweisungen (§ 41 Vo FHG) \*
 
 <sup>1</sup> Die Ausgabenbewilligung erfolgt innerhalb der besonderen Zuständigkeit der Direktion gemäss § 39 Abs. 4 Vo FHG als Zahlungsanweisung für: \*
 
-- a. Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug,
-- b. \* Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.),
+- a. Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug;
+- b. \* Ausgaben für die Strafverfolgung (z. B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u. a.);
 - c. \* Ausgaben für Personen in Obhut.
 
 <sup>2</sup> Als Rechtsentscheide gemäss § 41 Abs. 1 Bst. c Vo FHG gelten für den Bereich der Staatsanwaltschaft insbesondere: \*
@@ -128,7 +128,7 @@ beschliesst:
 
 <sup>1</sup> Die Dienststellen sorgen für die dezentrale Aufbewahrung der Ausgabenbewilligungen in ihrem Bereich.
 
-###### § 16 Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG) \*
+###### § 16 Abrechnung (§ 48 Abs. 2 Bst. b Vo FHG) \*
 
 <sup>1</sup> Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
 
@@ -179,6 +179,8 @@ GS 2018.017
 | 08.08.2019 | 01.10.2019 | § 11 Abs. 1, Bst. a. | geändert | GS 2019.042 |
 | 08.08.2019 | 01.10.2019 | § 11 Abs. 1, Bst. b. | geändert | GS 2019.042 |
 | 19.11.2020 | 01.01.2021 | § 10 | aufgehoben | 2020.094 |
+| 22.01.2025 | 01.03.2025 | § 6 | Titel geändert | GS 2025.005 |
+| 22.01.2025 | 01.03.2025 | § 6 Abs. 1 | geändert | GS 2025.005 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -195,6 +197,8 @@ GS 2018.017
 | § 4 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 5 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 5 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 6 | 22.01.2025 | 01.03.2025 | Titel geändert | GS 2025.005 |
+| § 6 Abs. 1 | 22.01.2025 | 01.03.2025 | geändert | GS 2025.005 |
 | § 6 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 6 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
 | § 7 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
