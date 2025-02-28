@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20240101-it-xml-7.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20250301-it-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulla tariffa delle dogane
 
 (LTD)
 
-del 9 ottobre 1986 (Stato 1° gennaio 2024)
+del 9 ottobre 1986 (Stato 1° marzo 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -96,7 +96,7 @@ Sull’importazione, l’esportazione e il transito delle merci attraverso la li
 
 ###### Art. 9a[^16] Modifiche convenute nell’ambito dell’OMC
 
-Il Consiglio federale è abilitato a modificare temporaneamente la tariffa generale delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein<sup>©La_lista_d®</sup>[^17] si applica provvisoriamente.
+Il Consiglio federale è abilitato a modificare temporaneamente la tariffa generale delle dogane quando una modifica della lista LIX-Svizzera-Liechtenstein[^17] si applica provvisoriamente.
 
 # Sezione 6:[^18] Applicazione di accordi internazionali nel settore agricolo
 
@@ -193,33 +193,33 @@ Allegato 2
 [^4]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^5]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^6]: RS 946.201
-[^7]: Nuovo testo giusta il n. I 1 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
+[^7]: Nuovo testo giusta la cifra I n. 1 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
 [^8]: Introdotta dall’all. n. 3 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
-[^9]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 217; FF 1991 I 892).
-[^10]: Originaria Sez. 5. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^11]: Originario art. 10. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^12]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^9]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 217; FF 1991 I 892).
+[^10]: Originaria Sez. 5. Nuovo testo giusta la cifra I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^11]: Originario art. 10. Nuovo testo giusta la cifra I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^12]: Nuovo testo giusta la cifra I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
 [^13]: Originario art. 11.
-[^14]: Introdotta dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^14]: Introdotta dalla cifra I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
 [^15]: RS 0.632.11
-[^16]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^16]: Introdotto dalla cifra I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
 [^17]: La lista LIX-Svizzera-Liechtenstein non è pubblicata né nella RU, né nella RS. Un estratto può essere studiato o richiesto presso l’Ufficio federale della dogana e della sicurezza dei confini, Direzione generale delle dogane, Tariffa doganale, 3003 Berna (031/322 67 11).
-[^18]: Introdotta dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^18]: Introdotta dalla cifra I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
 [^19]: Nuovo testo giusta l’all. n. 4 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^20]: RS 910.1
 [^21]: Nuovo testo giusta l’all. n. 3 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
-[^22]: Nuova espr. giusta il n. I 16 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^22]: Nuova espr. giusta la cifra I n. 16 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
 [^23]: Originaria Sez. 4.
 [^24]: Originario art. 8.
-[^25]: Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^26]: Originario art. 9. Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
-[^27]: Nuovo testo giusta il n. I 1 della LF del 24 mar. 2006 sul nuovo dispositivo normativo concernente il rapporto sulla politica economica esterna, in vigore dal 1° gen. 2007 (RU 2006 4097; FF 2006 1709).
-[^28]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
+[^25]: Nuovo testo giusta la cifra I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^26]: Originario art. 9. Nuovo testo giusta la cifra I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
+[^27]: Nuovo testo giusta la cifra I n. 1 della LF del 24 mar. 2006 sul nuovo dispositivo normativo concernente il rapporto sulla politica economica esterna, in vigore dal 1° gen. 2007 (RU 2006 4097; FF 2006 1709).
+[^28]: Nuovo testo giusta la cifra I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
 [^29]: Originaria Sez. 7. Gli originari art. 12 a 15 diventano art. 14 a 17.
-[^30]: Nuovo testo giusta il n. I 1 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
-[^31]: Nuovo testo giusta il n. I 17 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^30]: Nuovo testo giusta la cifra I n. 1 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
+[^31]: Nuovo testo giusta la cifra I n. 17 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^32]: [RU 1959 1397]
 [^33]: Art. 1 dell’O del 4 nov. 1987 (RU 1987 2309).
-[^34]: N. IV della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
-[^35]: La Tariffa generale non è pubblicata nella RU. Può essere consultata gratuitamente nel sito Internet dell’Ufficio federale della dogana e della sicurezza dei confini all’indirizzo www.bazg.admin.ch > Documentazione > Basi legali > Riscossione di tributi > Tariffa doganale Il contenuto dell’ultima modifica è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/86 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^36]: La Tariffa generale non è pubblicata nella RU. Può essere consultata gratuitamente nel sito Internet dell’Ufficio federale della dogana e della sicurezza dei confini all’indirizzo www.bazg.admin.ch > Documentazione > Basi legali > Riscossione di tributi > Tariffa doganale
+[^34]: Cifra IV della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
+[^35]: La Tariffa generale non è pubblicata nella RU. Può essere consultata gratuitamente nel sito Internet dell’Ufficio federale della dogana e della sicurezza dei confini all’indirizzo www.bazg.admin.ch/it > L’UDSC > Basi legali > Basi Legali > Riscossione di tributi > Tariffa doganale.
+[^36]: La Tariffa generale non è pubblicata nella RU. Può essere consultata gratuitamente nel sito Internet dell’Ufficio federale della dogana e della sicurezza dei confini all’indirizzo www.bazg.admin.ch/it > L’UDSC > Basi legali > Basi Legali > Riscossione di tributi > Tariffa doganale.
