@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250101-de-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Januar 2025)
+vom 29. September 1995 (Stand am 1. März 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -528,7 +528,7 @@ Die Versicherung übernimmt die Kosten für folgende Massnahmen der medizinische
 | m.[^123] Impfung gegen Tollwut | Postexpositionelle Impfung nach Exposition durch ein tollwütiges oder tollwutverdächtiges Tier gemäss Impfplan 2024. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
 | n.[^124] Impfung gegen Covid-19 | Gemäss Impfplan 2024 und gemäss der Empfehlung des BAG und der EKIF für die Covid‑19-Impfung vom 2. Oktober 2023[^125]:– bei besonders gefährdeten Personen ab 16 Jahren;– bei Personen ab 65 Jahren;– bei schwangeren Frauen; und – bei Personen ab 6 Monaten mit einer schweren Immuninsuffizienz. Die Kosten werden nur für die Impfung mit Impfstoffen übernommen, die für die betreffende Altersgruppe und Indikation über die nötige Zulassung verfügen. |
 | o.[^126] Impfung gegen Herpes Zoster | Mit dem adjuvantierten Subunit-Impfstoff. Bei den Alters- und Risikogruppen gemäss Impfplan 2024. |
-| p.[^127] Impfung gegen Mpox | Für Personen mit einem erhöhten Expositionsrisiko gemäss «Analyserahmen und Empfehlungen zur Impfung gegen Affenpocken» des BAG und der EKIF vom 1. September 2022[^128]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. Für die Impfung inklusive Impfstoff wird eine pauschale Vergütung vereinbart. Die Kostenübernahme ist in Evaluation bis zum 31. Dezember 2025. |
+| p.[^127] Impfung gegen Mpox | Für Personen mit einem erhöhten Expositionsrisiko gemäss «Analyserahmen und Empfehlungen zur Impfung gegen Affenpocken» des BAG und der EKIF vom 1. September 2022[^128]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. Die Versicherung übernimmt einen Betrag von 100 Franken pro Impfstoffdosis. Die Kostenübernahme ist in Evaluation bis zum 31. Dezember 2025. |
 | q.[^129] Impfung gegen Rotaviren | Gemäss Impfplan 2024. |
 
 <sup>2</sup>
@@ -1706,7 +1706,7 @@ Anhang 4
 [^124]: Eingefügt durch Ziff. I der V des EDI vom 30. Nov. 2020 (AS 2020 6327). Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
 [^125]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 [^126]: Eingefügt durch Ziff. I der V des EDI vom 1. Dez. 2021 (AS 2021 885). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
-[^127]: Eingefügt durch Ziff. I der V des EDI vom 24. April 2023 (AS 2023 244). Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 788).
+[^127]: Eingefügt durch Ziff. I der V des EDI vom 24. April 2023 (AS 2023 244). Fassung gemäss Ziff. I der V des EDI vom 31. Jan. 2025, in Kraft seit 1. März 2025 (AS 2025 125).
 [^128]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 [^129]: Eingefügt durch Ziff. I der V des EDI vom 29. Nov. 2023 (AS 2023 807). Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
 [^130]: Eingefügt durch Ziff. I der V des EDI vom 16. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 313).

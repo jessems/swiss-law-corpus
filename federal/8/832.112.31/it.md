@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250101-it-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° gennaio 2025)
+del 29 settembre 1995 (Stato 1° marzo 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -528,7 +528,7 @@ L’assicurazione assume i costi delle misure di medicina preventiva seguenti (a
 | m.[^117] Vaccinazione contro la rabbia | Vaccinazione in seguito a esposizione a un animale affetto, o sospettato di essere affetto, dalla rabbia secondo il Calendario vaccinale 2024. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
 | n.[^118] Vaccinazione contro la COVID‑19 | Secondo il Calendario vaccinale 2024 e secondo la raccomandazione di vaccinazione dell’UFSP e della CFV anti-COVID‑19 del 2 ottobre 2023[^119]:– per le persone particolarmente a rischio a partire dai 16 anni; – per le persone a partire dai 65 anni; – per le donne incinte; e – per le persone a partire dai 6 mesi con immunodeficienza grave. Sono assunti unicamente i costi della vaccinazione effettuata con vaccini omologati per il relativo gruppo d’età e la relativa indicazione. |
 | o.[^120] Vaccinazione contro l’herpes zoster | Con il vaccino a subunità adiuvato. Per gruppi d’età e gruppi a rischio secondo il Calendario vaccinale 2024. |
-| p.[^121] Vaccinazione contro mpox | Per persone con un elevato rischio di esposizione secondo il documento «Quadro analitico e raccomandazioni per la vaccinazione contro il vaiolo delle scimmie» dell’UFSP e della CFV del 1° settembre 2022[^122]. Se effettuata per motivi professionali, i costi non sono assunti dall’assicurazione. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario. L’assunzione dei costi è in fase di valutazione fino al 31 dicembre 2025. |
+| p.[^121] Vaccinazione contro mpox | Per persone con un elevato rischio di esposizione secondo il documento «Quadro analitico e raccomandazioni per la vaccinazione contro il vaiolo delle scimmie» dell’UFSP e della CFV del 1° settembre 2022[^122]. Se effettuata per motivi professionali, i costi non sono assunti dall’assicurazione. L’assicurazione assume un contributo di 100 franchi per ogni dose di vaccino. L’assunzione dei costi è in fase di valutazione fino al 31 dicembre 2025. |
 | q.[^123] Vaccinazione contro i rotavirus | Secondo il Calendario vaccinale 2024. |
 
 <sup>2</sup>
@@ -1594,14 +1594,14 @@ Allegato 4
 [^16]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
 [^17]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5283).
 [^18]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^19]: Nuovo testo giusta lʼall. 6 cifra II 5 dellʼO del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
+[^19]: Nuovo testo giusta lʼall. 6 cifra II n. 5 dellʼO del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
 [^20]: Nuovo testo giusta la cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
 [^21]: Nuovo testo giusta la cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
 [^22]: Nuova espr. giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^23]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
 [^24]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^25]: Introdotta dalla cifra I dellʼO del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo giusta la cifra I dellʼO del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
-[^26]: Introdotta dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^26]: Introdotta dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
 [^27]: Introdotta dalla cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
 [^28]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^29]: Introdotta dalla cifra I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689).
@@ -1628,10 +1628,10 @@ Allegato 4
 [^50]: Introdotto dalla cifra I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta la cifra I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
 [^51]: RS 831.20
 [^52]: Introdotto dalla cifra I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta la cifra I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^53]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^53]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
 [^54]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
 [^55]: RS 832.10
-[^56]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 RU 2009 3527 6849 n. I).
+[^56]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 RU 2009 3527 6849 cifra I).
 [^57]: Nuovo testo giusta la cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
 [^58]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
 [^59]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
@@ -1641,10 +1641,10 @@ Allegato 4
 [^63]: Introdotto dalla cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
 [^64]: Nuovo testo giusta la cifra I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
 [^65]: Introdotto dalla cifra I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^66]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^67]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^66]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
+[^67]: Introdotto dalla cifra I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
 [^68]: Introdotto dalla cifra I dellʼO del DFI dell’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 221).
-[^69]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^69]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
 [^70]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^71]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^72]: Introdotto dalla cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849).
@@ -1660,8 +1660,8 @@ Allegato 4
 [^82]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^83]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^84]: RS 832.10
-[^85]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^86]: Introdotto dalla cifra I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato dalla cifra I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^85]: Nuovo testo giusta la cifra I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
+[^86]: Introdotto dalla cifra I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato dalla cifra I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527 6849 cifra I).
 [^87]: Introdotta dalla cifra I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997 (RU 1997 564).
 [^88]: Originario art. 9a.
 [^89]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
@@ -1696,7 +1696,7 @@ Allegato 4
 [^118]: Introdotta dalla cifra I dellʼO del DFI del 30 nov. 2020 (RU 2020 6327). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
 [^119]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
 [^120]: Introdotta dalla cifra I dellʼO del DFI del 1° dic. 2021 (RU 2021 885). Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
-[^121]: Introdotta dalla cifra I dellʼO del DFI del 24 apr. 2023 (RU 2023 244). Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 788).
+[^121]: Introdotta dalla cifra I dellʼO del DFI del 24 apr. 2023 (RU 2023 244). Nuovo testo giusta la cifra I dellʼO del DFI del 31 gen. 2025, in vigore dal 1° mar. 2025 (RU 2025 125).
 [^122]: Il documento (disponibile soltanto in tedesco e francese) può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 [^123]: Introdotta dalla cifra I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
 [^124]: Introdotto dalla cifra I dellʼO del DFI del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 313).
@@ -1879,11 +1879,11 @@ Allegato 4
 [^301]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
 [^302]: RS 810.12
 [^303]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^304]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
+[^304]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 cifra II]
 [^305]: [RU 1965 423, 1968 968, 1974 688, 1986 891]
-[^306]: [RU 1965 612, 1986 1487 n. II]
-[^307]: [RU 1965 1201, 1986 1487 n. II, 1988 973]
-[^308]: [RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
+[^306]: [RU 1965 612, 1986 1487 cifra II]
+[^307]: [RU 1965 1201, 1986 1487 cifra II, 1988 973]
+[^308]: [RU 1965 1202, 1968 754, 1971 1258, 1986 1487 cifra II, 1988 2012, 1993 349, 1995 890]
 [^309]: [RU 1986 87]
 [^310]: [RU 1991 519; 1994 743, 1078; 1995 891]
 [^311]: [RU 1968 1463, 1986 1487]
@@ -1905,7 +1905,7 @@ Allegato 4
 [^327]: RU 2007 4443
 [^328]: RU 2010 3249
 [^329]: RU 2011 657
-[^330]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
+[^330]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 cifra III cpv. 2).
 [^331]: RU 2015 1359
 [^332]: Nuovo testo giusta la cifra I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
 [^333]: RU 2015 4189
