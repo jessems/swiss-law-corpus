@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20240101-de-xml-7.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20250301-de-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zolltarifgesetz
 
 (ZTG)
 
-vom 9. Oktober 1986 (Stand am 1. Januar 2024)
+vom 9. Oktober 1986 (Stand am 1. März 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -221,5 +221,5 @@ Anhang 2
 [^32]: [AS 1959 1343]
 [^33]: Art. 1 der V vom 4. Nov. 1987 (AS 1987 2309).
 [^34]: Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
-[^35]: Der Inhalt des Generaltarifs wird in der AS und in der SR nicht publiziert. Er kann beim Bundesamt für Zoll und Grenzsicherheit kostenlos abgerufen werden unter: www.bazg.admin.ch > Dokumentation > Rechtsgrundlagen > Abgabenerhebung > Zolltarif. Der Inhalt der letzten Änderung kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/86 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^36]: Der Inhalt des Generaltarifs wird in der AS und in der SR nicht publiziert. Er kann beim Bundesamt für Zoll und Grenzsicherheit kostenlos abgerufen werden unter: www.bazg.admin.ch > Dokumentation > Rechtsgrundlagen > Abgabenerhebung > Zolltarif.
+[^35]: Der Inhalt des Generaltarifs wird in der AS und in der SR nicht publiziert. Er kann beim Bundesamt für Zoll und Grenzsicherheit kostenlos abgerufen werden unter: www.bazg.admin.ch/de > Das BAZG > Rechtliche Grundlagen > Rechtsgrundlagen > Abgabenerhebung > Zolltarif.
+[^36]: Der Inhalt des Generaltarifs wird in der AS und in der SR nicht publiziert. Er kann beim Bundesamt für Zoll und Grenzsicherheit kostenlos abgerufen werden unter: www.bazg.admin.ch/de > Das BAZG > Rechtliche Grundlagen > Rechtsgrundlagen > Abgabenerhebung > Zolltarif.
