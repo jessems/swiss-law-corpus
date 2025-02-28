@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20240501/de/xml/fedlex-data-admin-ch-eli-cc-2000-24-20240501-de-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2000-24-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über eine leistungsabhängige Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabegesetz, SVAG)
 
-vom 19. Dezember 1997 (Stand am 1. Mai 2024)
+vom 19. Dezember 1997 (Stand am 1. März 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -263,7 +263,9 @@ Das BAZG kann zur Kontrolle, ob die gefahrenen Kilometer, die sich aus der in de
 
 <sup>1</sup> Der Reinertrag wird zu einem Drittel als gebundene Ausgabe den Kantonen zugewiesen und verbleibt zu zwei Dritteln beim Bund.
 
-<sup>2</sup> Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung[^25] sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
+<sup>2</sup> Der Bund weist seinen Anteil am Reinertrag dem Bahninfrastrukturfonds nach dem Bahninfrastrukturfondsgesetz vom 21. Juni 2013[^25] zu.[^26]
+
+<sup>2bis</sup> Sofern der Bundesrat in der Finanzplanung des Bahninfrastrukturfonds eine Reserve von mindestens 300 Millionen Franken ausweist, verwendet der Bund die nicht für die Bildung der Reserve benötigten Mittel zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.[^27]
 
 <sup>3</sup> Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der von ihnen getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
 
@@ -276,20 +278,20 @@ Bei der Verteilung des Anteils der Kantone nach Absatz 1 sind die besonderen Aus
 - c. der Bevölkerung der Kantone;
 - d. der steuerlichen Belastung des Motorfahrzeugverkehrs.
 
-###### Art. 19a[^26] Verwendung der Mittel aus der Erhöhung der Abgabe ab 2008
+###### Art. 19a[^28] Verwendung der Mittel aus der Erhöhung der Abgabe ab 2008
 
-Die Mittel, die den Kantonen aus der Erhöhung der Abgabe ab 2008 zusätzlich zustehen, werden für die Ausrichtung von Beiträgen zur Substanzerhaltung der Hauptstrassen in Berggebieten und Randregionen nach Artikel 14 des Bundesgesetzes vom 22. März 1985[^27] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel verwendet.
+Die Mittel, die den Kantonen aus der Erhöhung der Abgabe ab 2008 zusätzlich zustehen, werden für die Ausrichtung von Beiträgen zur Substanzerhaltung der Hauptstrassen in Berggebieten und Randregionen nach Artikel 14 des Bundesgesetzes vom 22. März 1985[^29] über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel verwendet.
 
 # 6. Abschnitt: Strafbestimmungen und Rechtsmittel
 
-###### Art. 19b[^28] Abgabewiderhandlungen
+###### Art. 19b[^30] Abgabewiderhandlungen
 
 Als Abgabewiderhandlungen gelten:
 
 - a. die Hinterziehung der Abgabe;
 - b. die Gefährdung der Abgabe.
 
-###### Art. 20[^29] Hinterziehung der Abgabe
+###### Art. 20[^31] Hinterziehung der Abgabe
 
 <sup>1</sup>
 
@@ -304,7 +306,7 @@ Mit Busse bis zum Fünffachen der hinterzogenen Abgabe oder des unrechtmässigen
 
 <sup>4</sup> Lässt sich die hinterzogene Abgabe oder der unrechtmässige Abgabevorteil nicht genau ermitteln, so wird die Abgabe beziehungsweise der Abgabevorteil im Rahmen des Verwaltungsverfahrens geschätzt.
 
-###### Art. 20a[^30] Gefährdung der Abgabe durch Verletzung von Verfahrenspflichten
+###### Art. 20a[^32] Gefährdung der Abgabe durch Verletzung von Verfahrenspflichten
 
 <sup>1</sup>
 
@@ -318,11 +320,11 @@ Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis 10 000 Franken.
 
-###### Art. 21[^31]
+###### Art. 21[^33]
 
-###### Art. 22[^32] Strafverfolgung
+###### Art. 22[^34] Strafverfolgung
 
-<sup>1</sup> Abgabewiderhandlungen nach diesem Gesetz werden nach dem Bundesgesetz vom 22. März 1974[^33] über das Verwaltungsstrafrecht verfolgt und beurteilt.
+<sup>1</sup> Abgabewiderhandlungen nach diesem Gesetz werden nach dem Bundesgesetz vom 22. März 1974[^35] über das Verwaltungsstrafrecht verfolgt und beurteilt.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.
 
@@ -332,11 +334,11 @@ Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Soweit der Vollzug den Zollbehörden obliegt, können Verfügungen des Zollamtes innerhalb von 30 Tagen bei der Eidgenössischen Oberzolldirektion angefochten werden.
 
-<sup>3</sup> Gegen erstinstanzliche Veranlagungsverfügungen der Eidgenössischen Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden.[^34]
+<sup>3</sup> Gegen erstinstanzliche Veranlagungsverfügungen der Eidgenössischen Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden.[^36]
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^35]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^37]
 
-###### Art. 23a[^36] Beanstandung der Rechnungsstellung bei der Nutzung des Dienstes eines EETS‑Anbieters
+###### Art. 23a[^38] Beanstandung der Rechnungsstellung bei der Nutzung des Dienstes eines EETS‑Anbieters
 
 <sup>1</sup> Hält eine abgabepflichtige Person die Rechnungsstellung eines zugelassenen Anbieters des europäischen Dienstes zur elektronischen Erhebung von Strassenbenützungsgebühren (EETS-Anbieter) für fehlerhaft, so muss sie die Rechnung innerhalb der Einsprachefrist beim EETS-Anbieter beanstanden. Dieser hat die Beanstandung zu prüfen. Liegt die Bearbeitung der Beanstandung nicht in seiner Kompetenz, so leitet er diese an das BAZG weiter.
 
@@ -346,13 +348,13 @@ Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfassung[^37] wird, gestützt auf dessen Absatz 8, verzichtet.
+<sup>1</sup> Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfassung[^39] wird, gestützt auf dessen Absatz 8, verzichtet.
 
-<sup>2</sup> Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 1994[^38] wird mit dem Inkrafttreten des Gesetzes aufgehoben.
+<sup>2</sup> Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 1994[^40] wird mit dem Inkrafttreten des Gesetzes aufgehoben.
 
-###### Art. 25[^39]
+###### Art. 25[^41]
 
-###### Art. 25a[^40] Übergangsbestimmungen zur Änderung vom 17. März 2023
+###### Art. 25a[^42] Übergangsbestimmungen zur Änderung vom 17. März 2023
 
 <sup>1</sup> Für Fahrzeuge, die bei Inkrafttreten der Änderung vom 17. März 2023 mit dem bisherigen Erfassungsgerät ausgerüstet sind, gilt das bisherige Recht. Spätestens ab 1. Januar 2025 muss der Dienst des beauftragten oder eines zugelassenen Anbieters nach neuem Recht genutzt werden.
 
@@ -364,7 +366,7 @@ Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2001[^41] <br>Artikel 11 Absatz 2: 1. Februar 2000[^42] <br>Artikel 23: 1. April 2000[^43]
+Datum des Inkrafttretens: 1. Januar 2001[^43] <br>Artikel 11 Absatz 2: 1. Februar 2000[^44] <br>Artikel 23: 1. April 2000[^45]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
@@ -390,22 +392,24 @@ Datum des Inkrafttretens: 1. Januar 2001[^41] <br>Artikel 11 Absatz 2: 1. Februa
 [^22]: SR 313.0
 [^23]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
 [^24]: Eingefügt durch Anhang Ziff. II 3 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^25]: [AS 1999 741]. Siehe heute Art. 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
-[^26]: Eingefügt durch Anhang Ziff. II 3 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^27]: SR 725.116.2
-[^28]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^29]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^25]: SR 742.140
+[^26]: Fassung gemäss Ziff. II des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 104; BBl 2023 2204).
+[^27]: Eingefügt durch Ziff. II des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 104; BBl 2023 2204).
+[^28]: Eingefügt durch Anhang Ziff. II 3 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^29]: SR 725.116.2
 [^30]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^31]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, mit Wirkung seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
-[^32]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^33]: SR 313.0
-[^34]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
-[^35]: Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^36]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^37]: [AS 1994 1099; 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999 (SR 101).
-[^38]: [AS 1994 2509; 1995 4425 Anhang 1 Ziff. II 12; 1998 1796 Art. 1 Ziff. 19; 1999 1750, 3585]
-[^39]: Aufgehoben durch Ziff. I des BG vom 17. März 2023, mit Wirkung seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^40]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^41]: Abs. 1 der V vom 6. März 2000 (AS 2000 1169).
-[^42]: BRB vom 23. Dez. 1999
-[^43]: Abs. 2 der V vom 6. März 2000 (AS 2000 1169).
+[^31]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^32]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^33]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, mit Wirkung seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
+[^34]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^35]: SR 313.0
+[^36]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit 1. April 2008 (AS 2008 765; BBl 2006 9539).
+[^37]: Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^38]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^39]: [AS 1994 1099; 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999 (SR 101).
+[^40]: [AS 1994 2509; 1995 4425 Anhang 1 Ziff. II 12; 1998 1796 Art. 1 Ziff. 19; 1999 1750, 3585]
+[^41]: Aufgehoben durch Ziff. I des BG vom 17. März 2023, mit Wirkung seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^42]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
+[^43]: Abs. 1 der V vom 6. März 2000 (AS 2000 1169).
+[^44]: BRB vom 23. Dez. 1999
+[^45]: Abs. 2 der V vom 6. März 2000 (AS 2000 1169).
