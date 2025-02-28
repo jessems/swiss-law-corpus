@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.11"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/242938/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14688"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Planungs- und Baugesetz
-vom 27. Juni 2017 (Stand 1. Juli 2024)
+vom 27. Juni 2017 (Stand 1. März 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -143,8 +143,11 @@ Regierung als Baubewilligungsbehörde (Art. 132 Abs. 4 und 135 PBG)*
 Die Regierung ist zuständig für die Erteilung der Baubewilligung:*
 a)* für Anlagen zur Gewinnung erneuerbarer Energien, sofern dem Kanton von
 Bundesrechts wegen die Bewilligungskompetenz zukommt;
-b)* bei Abbau- oder Deponievorhaben, die auf einem kantonalen Sondernutzungsplan beruhen. Sie eröffnet die Baubewilligung zusammen mit den weiteren kantonalen Bewilligungen und Verfügungen als Gesamtentscheid.
+b)* bei Abbau- oder Deponievorhaben, die auf einem kantonalen Sondernutzungsplan beruhen.
 1
+
+Sie eröffnet die Baubewilligung zusammen mit den weiteren kantonalen Bewilligungen und Verfügungen als Gesamtentscheid.*
+2
 
 III. Natur- und Heimatschutz
 1. Baudenkmäler und archäologische Denkmäler
@@ -408,6 +411,8 @@ Art. 9a
 Art. 9a, Abs. 1
 Art. 9a, Abs. 1, a)
 Art. 9a, Abs. 1, b)
+Art. 9a, Abs. 1, b)
+Art. 9a, Abs. 2
 Art. 20, Abs. 2
 Art. 21, Abs. 1
 Art. 24, Abs. 2
@@ -423,6 +428,8 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -458,6 +465,8 @@ Erlassdatum Vollzugsbeginn
 2024-016
 2024-016
 2024-016
+2025-002
+2025-002
 2021-066
 2021-066
 2021-066
@@ -467,6 +476,8 @@ Erlassdatum Vollzugsbeginn
 21.05.2024
 21.05.2024
 21.05.2024
+14.01.2025
+14.01.2025
 29.06.2021
 29.06.2021
 29.06.2021
@@ -476,6 +487,8 @@ Erlassdatum Vollzugsbeginn
 01.07.2024
 01.07.2024
 01.07.2024
+01.03.2025
+01.03.2025
 01.10.2021
 01.10.2021
 01.10.2021
@@ -523,14 +536,20 @@ Art. 9a
 21.05.2024
 21.05.2024
 21.05.2024
+14.01.2025
+14.01.2025
 
 01.07.2024
 01.07.2024
 01.07.2024
+01.03.2025
+01.03.2025
 
 Art. 9a, Abs. 1
 Art. 9a, Abs. 1, a)
 Art. 9a, Abs. 1, b)
+Art. 9a, Abs. 1, b)
+Art. 9a, Abs. 2
 
 8
 
@@ -549,6 +568,8 @@ Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 nGS-Fundstelle
 2017-050
@@ -565,6 +586,12 @@ nGS-Fundstelle
 2024-016
 2024-016
 2024-016
+2025-002
+2025-002
+
+731.11
+
+9
 
 731.11
 Anhang 1
