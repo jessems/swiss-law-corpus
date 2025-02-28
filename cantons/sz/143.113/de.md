@@ -1,254 +1,311 @@
 ---
 jurisdiction: "SZ"
 number: "143.113"
-title: "Verordnung über die Informations- und Kommunikations-Technologie"
+title: "Verordnung über die Informationstechnologie"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/230367/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/263551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17544"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Informations- und Kommunikations-Technologie (IKTV)[^1]
+# Verordnung über die Informationstechnologie (IT-Verordnung, ITV)[^1][^2]
 
 (Vom 1. September 2015)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 3 und 4 des Gesetzes über die Organisation der Regierungsrates und der kantonalen Verwaltung vom 27. November 1986[^2] sowie § 42 Abs. 3 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^3],
+gestützt auf §§ 3 und 4 des Gesetzes über die Organisation der Regierungsrates und der kantonalen Verwaltung vom 27. November 1986[^3] sowie § 42 Abs. 3 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^4],
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Zweck
+###### § 1[^5] Zweck
 
-Diese Verordnung regelt Zuständigkeiten, Aufgaben und Sicherheitsanforderungen bei der Steuerung und beim Einsatz der Informations- und Kommunikations-Technologie (IKT) in der kantonalen Verwaltung.
+Diese Verordnung regelt Zuständigkeiten, Aufgaben und Sicherheitsanforderungen bei der Steuerung und beim Einsatz der Informationstechnologie (IT) in der kantonalen Verwaltung.
 
-###### § 2 Geltungsbereich
+###### § 2[^6] Geltungsbereich
 
 <sup>1</sup> Die Verordnung gilt für:
 
 - a) die Departemente, Staatskanzlei und Ämter der kantonalen Verwaltung;
-- b) die Benutzer der kantonalen IKT;
-- c) Drittpersonen, soweit die Sicherheit, Funktionsfähigkeit und Verfügbarkeit der IKT betroffen sind.
+- b) die Benutzer der kantonalen IT;
+- c) berechtigte Dritte, soweit die Sicherheit, Funktionsfähigkeit und Verfügbarkeit der IT betroffen sind.
 
-<sup>2</sup> Für die kantonalen Gerichte, Anstalten und Schulen gilt diese Verordnung insoweit, als diese IKT-Dienstleistungen des Kantons beziehen. Die Gerichte werden in diesem Fall gleich behandelt wie ein Departement, die Anstalten und Schulen wie ein Amt.
+<sup>2</sup> Für die kantonalen Gerichte, Anstalten und Schulen gilt diese Verordnung, soweit diese Informatikmittel oder digitale Leistungen des Kantons beziehen. Die Gerichte werden in diesem Fall gleich behandelt wie ein Departement, die Anstalten und Schulen wie ein Amt.
 
-###### § 3 Ausnahmen
+###### § 3[^7] Ausnahmen
 
 Die Verordnung kommt namentlich nicht zur Anwendung bei:
 
 - a) Funk-, Alarmierungs-, Schliess- und Einsatzleitsystemen sowie der Notruftelefonie der Kantonspolizei;
-- b) speziellen IKT-Mitteln, die der polizeilichen Ermittlungsarbeit und weiteren spezifischen Polizeitätigkeiten dienen;
+- b) speziellen Informatikmitteln, die der polizeilichen Ermittlungsarbeit und weiteren spezifischen Polizeitätigkeiten dienen;
 - c) eigenen Netzen der kantonalen Schulen;
 - d) kantonalen Anlagen der Gebäudetechnik;
 - e) kantonseigenen Anlagen, die ausschliesslich der Steuerung technischer Prozesse dienen.
 
-###### § 4 Begriffe
+<sup>2</sup> Für die Informationstechnologie in diesen Bereichen ist das zuständige öffentliche Organ verantwortlich.
+
+###### § 4[^8] Begriffe
 
 Im Sinne dieser Verordnung bedeuten:
 
-- a) Informations- und Kommunikations-Technologie (IKT): die Steuerung, Planung und Einführung sowie der Betrieb und Unterhalt von Prozessen und Techniken, welche der elektronischen oder elektronisch unterstützten Bearbeitung von Informationen aller Art und deren Übermittlung inklusive Telefonie dienen;
-- b) Informatik-und Kommunikationsmittel: Geräte, Einrichtungen und Dienste, insbesondere Computersysteme, Computerprogramme, Telefonie- und Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen;
-- c) Basis-IKT: sämtliche Informatikbelange ohne die Fachanwendungen;
-- d) Fachanwendungen: Informatikprogramme, welche für die Aufgabenerfüllung der Ämter auf Benutzerebene erforderlich sind;
-- e) Servicekatalog: Liste der Standarddienstleistungen, die das Amt für Informatik im Bereich der IKT erbringt;
-- f) Benutzer: Person, welche von einem IKT-Mittel Gebrauch macht;
-- g) Informatikcenter: Dienste, die für die operativen Informatikbelange einer oder mehrerer Amtsstellen zuständig sind;
-- h) Telefoniedienste: umfassen alle Dienstleistungen im Zusammenhang mit der Mobil- oder Festnetztelefonie.
+- a) Informationstechnologie (IT): die Steuerung, Planung und Einführung sowie der Betrieb und Unterhalt von Prozessen und Techniken, welche der elektronischen oder elektronisch unterstützten Bearbeitung von Informationen aller Art und deren Übermittlung inklusive Telekommunikation dienen;
+- b) Informatikmittel: Geräte, Einrichtungen und Dienste, insbesondere Kommunikationsnetzwerke, Betrieb- und Datenbearbeitungssysteme, Hard- und Software sowie Supportprogramme, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen;
+- c) Basisdienste: Informatikmittel, die der verwaltungsweiten Grundversorgung und der Zusammenarbeit dienen, insbesondere Basisinfrastruktur und Querschnittsanwendungen, ausgenommen Fachanwendungen;
+- d) Fachanwendungen: Informatikmittel, welche zur Steuerung und Abwicklung von Geschäftsabläufen und zur spezifischen Aufgabenerfüllung des zuständigen öffentlichen Organs erforderlich sind;
+- e) digitale Leistungen: Dienstleistungen im Bereich IT, für die das Amt für Informatik zuständig ist und die es selbst oder durch beauftragte Dritte für die Benutzer erbringt;
+- f) Benutzer: natürliche oder juristische Person, welche zur Erfüllung einer öffentlichen Aufgabe von einem Informatikmittel Gebrauch macht;
+- g) Informationen: alle Aufzeichnungen, welche die Erfüllung einer öffentlichen Aufgabe betreffen, unabhängig von ihrer Darstellungsform und ihrem Informationsträger;
+- h) Informationssicherheit: alle Massnahmen zum Schutz von Informationen und Informatikmitteln, die zur Gewährleistung ihrer Vertraulichkeit, Integrität, Verfügbarkeit und Nachvollziehbarkeit dienen;
+- i) Informationssicherheits- und Datenschutzkonzept (ISDS-Konzept): strukturierte Beschreibung der Sicherheitsanforderungen an ein Informatikmittel, der geplanten und umgesetzten Sicherheitsmassnahmen sowie der verbleibenden Restrisiken;
+- j) IT-Sicherheit: organisatorische, personelle und technische Massnahmen im Bereich der Informationssicherheit, wie Sicherung der Stromversorgung und Netzwerkverbindungen, sichere Programme, Systeme zur Erkennung schädlicher Software, Einrichtung einer klaren und sicheren Informationsstruktur und -ablage, Schulung der Benutzer;
+- k) IT-Grundschutz: minimale organisatorische, personelle und technische Sicherheitsvorkehrungen im Bereich der IT-Sicherheit zur Gewährleistung des normalen Schutzbedarfs.
 
 # II. Grundsätze
 
-###### § 5 Ziele
+###### § 5[^9] Ziele
 
-<sup>1</sup> Die IKT unterstützt die Wirtschaftlichkeit, Wirksamkeit und Sicherheit von Geschäftsabläufen.
+<sup>1</sup> Die IT unterstützt die Wirtschaftlichkeit, Wirksamkeit und Sicherheit von Geschäftsabläufen.
 
 <sup>2</sup> Sie dient der Erfüllung der öffentlichen Aufgaben und richtet sich nach den Bedürfnissen der Benutzer.
 
-###### § 6 Beschaffung
+###### § 6[^10] Beschaffung
 
-<sup>1</sup> Die Beschaffung von Informatik- und Kommunikationsmitteln erfolgt gemäss der Binnenmarktgesetzgebung, den interkantonalen und kantonalen Vorschriften über das öffentliche Beschaffungswesen und der kantonalen Finanzhaushaltsgesetzgebung.
+<sup>1</sup> Die Beschaffung von Informatikmitteln erfolgt gemäss der Binnenmarktgesetzgebung, den interkantonalen und kantonalen Vorschriften über das öffentliche Beschaffungswesen und der kantonalen Finanzhaushaltsgesetzgebung.
 
-<sup>2</sup> Die Allgemeinen Geschäftsbedingungen (AGB) der Schweizerischen Informatikkonferenz (SIK) sind bei der Beschaffung von IKT-Produkten und -Leistungen grundsätzlich anzuwenden.
+<sup>2</sup> Die Zulässigkeit der Beschaffung setzt voraus, dass:
 
-<sup>3</sup> Vor der Beschaffung überprüft das Amt für Informatik die Einhaltung dieser Vorgaben. Es kann Weisungen für die Beschaffung erlassen, wobei es die Bedürfnisse der Departemente und Ämter berücksichtigt.
+- a) der Bedarf nicht durch bestehende Basisdienste oder Fachanwendungen gleichwertig abgedeckt werden kann;
+- b) bei vertraglichen Abreden anerkannte Standardverträge verwendet werden;
+- c) die Anforderungen an den Datenschutz und die Informationssicherheit eingehalten werden;
+- d) bestehende Standards zwecks Kompatibilität und Revisionstauglichkeit der Informatikmittel übernommen werden;
+- e) das IT-Vorhaben vorgängig durch das Amt für Informatik geprüft und das Ergebnis berücksichtigt wurde;
+- f) die weitergehenden Vorgaben des Amts für Informatik beachtet werden.
 
-###### § 7 Softwarelösungen
+<sup>3</sup> Die Departemente, die Staatskanzlei und die Ämter entwickeln grundsätzlich keine eigenen Informatikmittel. Vorbehalten bleiben Entwicklungen, Anpassungen oder Weiterentwicklungen durch das Amt für Informatik.
 
-<sup>1</sup> Vorbehältlich der Anpassung von Standardprodukten werden in der kantonalen Verwaltung grundsätzlich keine eigenen Softwarelösungen entwickelt. Der Regierungsrat entscheidet über Ausnahmen.
+###### § 7[^11]
 
-<sup>2</sup> Bei der Beschaffung von neuen Softwarelösungen ist sicherzustellen, dass diese die Anforderungen des Datenschutzes, der Datensicherheit und der Revisionstauglichkeit erfüllen.
+###### § 8[^12] Zusammenarbeit
 
-###### § 8 Zusammenarbeit
+<sup>1</sup> Bei der Weiterentwicklung der Basisdienste und der Fachanwendungen ist die harmonisierte Zusammenarbeit mit den Gemeinden und Bezirken, anderen Kantonen und dem Bund unter Wahrung der Grundsätze dieser Verordnung anzustreben.
 
-Bei der Weiterentwicklung der Basis-IKT und der Fachanwendungen ist die harmonisierte Zusammenarbeit mit den Gemeinden und Bezirken, anderen Kantonen und dem Bund unter Wahrung der Grundsätze dieser Verordnung anzustreben.
+<sup>2</sup> Die Departemente, die Staatskanzlei und die Ämter koordinieren ihre Zusammenarbeitsvorhaben mit dem Amt für Informatik.
 
 # III. Zuständigkeiten
 
-###### § 9 Regierungsrat
+###### § 9[^13] Regierungsrat
 
 Der Regierungsrat:
 
-- a) bestimmt und überwacht die mehrjährige IKT-Strategie;
-- b) legt die Organisation der Basis-IKT fest;
-- c) bezeichnet die Informatikcenter;
-- d) erlässt Weisungen über die Aufgaben des Amtes für Informatik und die Informatikcenter;
-- e) entscheidet bei Uneinigkeiten zwischen den Departementen, Ämtern, dem Amt für Informatik und den Informatikcentern.
+- a) bestimmt und überwacht die mehrjährige strategische Ausrichtung der digitalen Verwaltung;
+- b) legt auf Antrag des Finanzdepartements die Organisation der Informatikmittel, IT-Vorhaben und Informationssicherheit fest;
+- c) erlässt Weisungen über die Informationstechnologie;
+- d) entscheidet bei Uneinigkeiten zwischen den Departementen, der Staatskanzlei, den Ämtern und dem Amt für Informatik.
 
-###### § 10 Departemente und Staatskanzlei
+###### § 10[^14] Departemente, Staatskanzlei und Ämter
 
-Den Departementen und der Staatskanzlei obliegen:
+<sup>1</sup> Die Departemente, die Staatskanzlei und die Ämter sind für den Einsatz der ihnen bereitgestellten oder genehmigten Informatikmittel unter Einhaltung dieser Verordnung verantwortlich und:
 
-- a) die verordnungskonforme Verwendung der Informatik- und Kommunikationsmittel;
-- b) die Stellungnahme zu Vorhaben im Bereich der Basis-IKT;
-- c) die Koordination der Informatik- und Kommunikationsbelange innerhalb ihres Zuständigkeitsbereichs;
-- d) der Vollzug dieser Verordnung;
-- e) die Führung der ihnen zugeteilten Informatikcenter.
+- a) treffen alle erforderlichen Massnahmen im Bereich der Informationssicherheit, um ihre Informationen und Informatikmittel vor missbräuchlichem Zugriff, unbefugter Bearbeitung, Beschädigung, Verlust und Funktionsbeeinträchtigung zu schützen oder schützen zu lassen;
+- b) koordinieren die Informatikbelange innerhalb ihres Zuständigkeitsbereichs und arbeiten mit dem Amt für Informatik unter Einhaltung der Weisungen und zentralen Führungsmethodik bei IT-Vorhaben zusammen;
+- c) melden IT-Vorhaben vor Beginn der Planung dem Amt für Informatik;
+- d) gewähren den Aufsichts- und Justizorganen im Umfang ihrer gesetzlichen Befugnisse und in Absprache mit dem Amt für Informatik Einsicht in die erforderlichen Informationen.
 
-###### § 11 Finanzdepartement
+<sup>2</sup> Die Departemente und die Staatskanzlei:
+
+- a) wirken bei Vorhaben im Bereich der Basisdienste mit;
+- b) bestimmen einen Beauftragten für Informationssicherheit (ISB) in ihrem Zuständigkeitsbereich zur Aufgabenerfüllung nach § 17a Abs. 2.
+
+<sup>3</sup> Die Ämter sind bei ihren Fachanwendungen im Rahmen der Vorgaben des Amts für Informatik zuständig für:
+
+- a) deren Auswahl, Planung, Beschaffung und Einführung;
+- b) deren Betrieb, und Unterhalt;
+- c) die Informationssicherheit und den Datenschutz.
+
+###### § 11[^15] Finanzdepartement
 
 Dem Finanzdepartement obliegt:
 
-- a) die Entwicklung und Umsetzung der mehrjährigen IKT-Strategie;
-- b) die Führung der Basis-IKT, soweit nicht andere Stellen damit beauftragt sind;
-- c) die Beratung des Regierungsrates in allen Informatikbelangen;
-- d) die Festlegung des IKT-Servicekatalogs;
-- e) die Zusammenarbeit mit den Departementen, der Staatskanzlei, den Gerichten, Anstalten und Schulen zum Zweck einer geordneten und wirtschaftlichen Entwicklung der Informatik.
+- a) die Entwicklung und Umsetzung der mehrjährigen strategischen Ausrichtung der digitalen Verwaltung;
+- b) die Beratung des Regierungsrates in allen Informatik- und Informationssicherheitsbelangen;
+- c) die Umsetzung der Organisation der Informatikmittel, IT-Vorhaben und Informationssicherheit;
+- d) die Bezeichnung des kantonalen Informationssicherheitsbeauftragten (KISB);
+- e) der Erlass von Vorgaben zur Steuerung und Abwicklung von IT-Vorhaben, insbesondere von Projekten, Beschaffungen, Auslagerungen und Weiterentwicklungen sowie der Informationssicherheit.
+- f) die Zusammenarbeit mit den Departementen, der Staatskanzlei, den Gerichten, Anstalten und Schulen zum Zweck einer geordneten und wirtschaftlichen Entwicklung der Informatik.
 
-###### § 12 Ämter
+###### § 12[^16]
 
-Die Ämter sind für den Einsatz ihrer Informatik- und Kommunikationsmittel unter Einhaltung dieser Verordnung verantwortlich und nehmen insbesondere folgende Aufgaben wahr:
-
-- a) sie treffen alle erforderlichen Massnahmen technischer und organisatorischer Art, um die Datenverarbeitungsanlagen, die Datenübermittlungsanlagen, den Datenbestand und die Datenträger vor missbräuchlicher Benutzung, Beschädigung, Verlust und Funktionsbeeinträchtigung zu schützen;
-- b) sie bestimmen die zur Bearbeitung von Daten befugten Personen und deren Zugriffsrechte;
-- c) sie gewähren dem kantonalen Datenschutzbeauftragten und der Finanzkontrolle auf Verlangen im Rahmen derer Aufgabenerfüllung Einsicht in die Historie-Daten;
-- d) sie regeln mit ihrem zugeteilten Informatikcenter den Betrieb und den Unterhalt ihrer Fachanwendungen.
-
-###### § 13 Amt für Informatik
+###### § 13[^17] Amt für Informatik
 
 <sup>1</sup> Das Amt für Informatik ist verantwortlich für:
 
-- a) den Betrieb, den Unterhalt und die Weiterentwicklung der Basis-IKT;
-- b) die Datensicherung und die -wiederherstellung;
-- c) die fachliche Leitung der kantonalen Informatikcenter;
+- a) den Betrieb, den Unterhalt und die Weiterentwicklung der Basisdienste;
+- b) die Informationssicherung und -wiederherstellung;
+- c) die Fachaufsicht über den KISB;
 - d) die Bereitstellung wirtschaftlicher und wirksamer Informatikmittel;
-- e) die Schaffung einer angemessenen Redundanz der Mittel der Basis-IKT;
-- f) die Einhaltung der Vorgaben bei Beschaffungen;
-- g) die Genehmigung der IKT-Beschaffungen und Auslagerungsvorhaben der Ämter;
-- h) die Unterstützung der Departemente und Ämter bei der Durchführung von IKT-Projekten;
-- i) die Sicherstellung eines bedürfnisgerechten Ausbildungsangebotes für die Informatikbenutzer;
-- j) die Erarbeitung des Servicekatalogs in Zusammenarbeit mit den Ämtern und Informatikcentern.
+- e) die Gewährleistung einer angemessenen Redundanz und Standardisierung der Basisdienste;
+- f) den Beizug des Staatsarchivs bei der Planung von IT-Vorhaben;
+- g) die Genehmigung und Unterstützung von IT-Vorhaben;
+- h) die Bereitstellung eines IT-Ausbildungsangebotes für die Benutzer;
+- i) die Erarbeitung und Erbringung von digitalen Leistungen in Zusammenarbeit mit den Departementen, der Staatskanzlei und den Ämtern;
+- j) die Führung eines aktuellen, zentralen Benutzerverzeichnisses innerhalb der Telekommunikationssysteme.
 
-<sup>2</sup> Das Amt für Informatik kann einzelne Aufgaben den Informatikcentern übertragen und Ausnahmen von der Genehmigungspflicht gemäss Bst. g festlegen.
+<sup>2</sup> Es kann den Bezirken und Gemeinden für die Beratung und Koordination in Informatikbelangen zur Verfügung stehen.
 
-<sup>3</sup> Es kann den Bezirken und Gemeinden für die Beratung und Koordination in Informatikbelangen zur Verfügung stehen.
+###### § 14[^18]
 
-###### § 14 Informatikcenter
+###### § 15[^19] Telekommunikationssysteme
 
-<sup>1</sup> Die Informatikcenter sind für die Planung, die Realisierung, den Betrieb, den Support, die Sicherheit und die Überwachung der ihnen spezifisch zugeteilten Basis-IKT und der Fachanwendungen zuständig.
-
-<sup>2</sup> Die Informatikcenter erarbeiten, aktualisieren und entwickeln ein Notfallkonzept für die Basis-IKT und Fachanwendungen in ihrem Zuständigkeitsbereich.
-
-###### § 15 Telefoniedienste
-
-<sup>1</sup> Die Aufgaben der Telefoniedienste werden vom Amt für Informatik wahrgenommen.
+<sup>1</sup> Die Telekommunikationssysteme werden durch das Amt für Informatik bereitgestellt.
 
 <sup>2</sup> Daneben bestehen folgende Zuständigkeiten:
 
-- a) das Hochbauamt veranlasst und überwacht die notwendigen baulichen Installationen im Telefoniebereich in den Gebäuden der kantonalen Verwaltung in Koordination mit dem Amt für Informatik;
+- a) das Hochbauamt veranlasst und überwacht die notwendigen baulichen Installationen im Telekommunikationsbereich in den Gebäuden der kantonalen Verwaltung in Koordination mit dem Amt für Informatik;
 - b) die Staatskanzlei führt die Telefonzentrale und ein aktuelles, zentrales Telefonnummernverzeichnis;
-- c) das zuständige Informatikcenter kümmert sich um die spezifischen Kommunikationsbedürfnisse der Kantonspolizei und des kantonalen Führungsstabes.
+- c) die Kantonspolizei und der kantonale Führungsstab sind für ihre spezifischen Kommunikationsbedürfnisse besorgt.
 
-# IV. IKT-Sicherheit
+# IV. Informationssicherheit[^20]
 
-###### § 16 Sicherheitsgrundsätze
+###### § 16[^21] Schutzziele und Schutzbedarf
 
-<sup>1</sup> Die Informatikmittel sind gegen Verlust und unerwünschte Einwirkungen zu sichern.
+<sup>1</sup> Die Schutzziele stellen sicher, dass Informationen und Informatikmittel:
 
-<sup>2</sup> Es sind die notwendigen und geeigneten innerbetrieblichen Massnahmen zu treffen, um die Daten vor unbefugtem Zugriff und unbefugter Bearbeitung zu schützen.
+- a) nur für Berechtigte zugänglich sind (Vertraulichkeit);
+- b) bei Bedarf verfügbar sind (Verfügbarkeit);
+- c) nicht unberechtigt oder unbeabsichtigt verändert werden (Integrität) und
+- d) ihre Nutzung nachvollziehbar gewährleistet ist (Nachvollziehbarkeit).
 
-###### § 17 Zuständigkeiten
+<sup>2</sup> Zur Erreichung der Schutzziele sind die Informationen und Informatikmittel einzuordnen nach:
 
-<sup>1</sup> Das Amt für Informatik unterstützt die Dateninhaber und Betreiber von zentralen Datenbanken bei der Festlegung und der Umsetzung von Sicherheitsmassnahmen.
+- a) normalem Schutzbedarf;
+- b) besonderem Schutzbedarf.
+
+<sup>3</sup> Es gelten folgende allgemeinen Sicherheitsgrundsätze:
+
+- a) Informatikmittel sind unter Beachtung der Informatiksicherheit gegen Verlust und unerwünschte Einwirkungen zu sichern;
+- b) Informationen sind unter Beachtung der Informationssicherheit gegen unbefugten Zugriff und unbefugte Bearbeitung zu schützen;
+- c) soweit kein besonderer Schutzbedarf die Führung eines aktuellen ISDS-Konzepts erfordert, genügt der IT-Grundschutz.
+
+###### § 16a[^22] Klassifikation
+
+<sup>1</sup> Informationen sind in einem einfachen Prozess zu unterteilen in:
+
+- a) öffentlich: die Veröffentlichung erfolgt durch Freigabe des zuständigen öffentlichen Organs, soweit keine Risiken für die Informationssicherheit bestehen;
+- b) intern: die Kenntnisnahme durch Unbefugte kann die Erfüllung öffentlicher Aufgaben beeinträchtigen;
+- c) vertraulich: die Kenntnisnahme durch Unbefugte kann die Erfüllung öffentlicher Aufgaben erheblich beeinträchtigen;
+- d) geheim: die Kenntnisnahme durch Unbefugte kann die Erfüllung öffentlicher Aufgaben schwerwiegend beeinträchtigen.
+
+<sup>2</sup> Nicht klassifizierte Informationen gelten als vertraulich, soweit sie Personendaten enthalten. Andernfalls sind sie als intern zu bewerten und haben einen normalen Schutzbedarf.
+
+<sup>3</sup> Informatikmittel, die vertrauliche oder geheime Informationen enthalten, haben einen besonderen Schutzbedarf. Sein Umfang und die erforderlichen Massnahmen bestimmen sich durch das ISDS-Konzept.
+
+###### § 17[^23] Zuständigkeiten
+
+<sup>1</sup> Der Regierungsrat trägt die Gesamtverantwortung für die Informationssicherheit und legt die strategischen Leitlinien der Informationssicherheit fest.
 
 <sup>2</sup> Das Finanzdepartement:
 
-- a) legt nach Rücksprache mit den Departementen und der Staatskanzlei die Schutzziele fest;
-- b) erstellt einen Massnahmenplan zur Erreichung und Kontrolle der Schutzziele;
-- c) erlässt die notwendigen Weisungen.
+- a) erlässt Vorgaben zur Umsetzung des Schutzbedarfs und der Klassifikation;
+- b) genehmigt die zu verwendenden Informatikmittel mit besonderem Schutzbedarf;
+- c) steuert die Gewährleistung der Schutzziele mittels eines Informationssicherheits-Management-Systems (ISMS).
 
-# V. Gebrauch und Missbrauch von IKT-Mitteln
+<sup>3</sup> Die Departemente, die Staatskanzlei und die Ämter:
 
-###### § 18 Verantwortlichkeit
+- a) bestimmen für ihre Informationen und Informatikmittel den Schutzbedarf und die Klassifikation;
+- b) führen nach den Vorgaben des KISB je ein aktuelles ISDS-Konzept für Informationen und Informatikmittel mit besonderem Schutzbedarf.
 
-<sup>1</sup> Alle Benutzer und Drittpersonen im Sinne von § 2 sind für den rechtmässigen und sicheren Gebrauch der IKT-Mittel verantwortlich.
+<sup>4</sup> Das Amt für Informatik unterstützt die Departemente, Staatskanzlei, Ämter und Benutzer bei der Festlegung und der Umsetzung von Sicherheitsmassnahmen.
+
+###### § 17a[^24] Informationssicherheitsbeauftragte
+
+<sup>1</sup> Der KISB nimmt insbesondere folgende Aufgaben wahr:
+
+- a) er führt und entwickelt das ISMS und erstellt die ISDS-Konzeptvorlage;
+- b) er berät und unterstützt die zuständigen Organe bei der operativen Umsetzung der Informationssicherheit;
+- c) er erstattet dem Finanzdepartement regelmässig Bericht über den Stand der Informationssicherheit in der kantonalen Verwaltung und informiert es über bekannte und neue Bedrohungen und über Massnahmen, die dagegen zu ergreifen sind;
+- d) er besorgt die fachliche Führung der ISB, erstellt ihr Pflichtenheft und bestimmt ihre Aus- und Weiterbildung;
+- e) er erlässt Richtlinien und Empfehlungen für die Benutzer und schult und sensibilisiert diese regelmässig im Bereich der Informationssicherheit.
+
+<sup>2</sup> Die ISB sind insbesondere für die interne Umsetzung der Vorgaben im Bereich der Informationssicherheit und des ISMS zuständig.
+
+# V. Gebrauch und Missbrauch von Informatikmitteln[^25]
+
+###### § 18[^26] Verantwortlichkeit
+
+<sup>1</sup> Alle Benutzer und berechtigten Dritten sind für den rechtmässigen und sicheren Gebrauch der Informatikmittel verantwortlich.
 
 <sup>2</sup> Diese Verordnung bildet einen integrierenden Bestandteil der Anstellungs- bzw. Auftragsbedingungen des Kantons.
 
-###### § 19 Grundsätze
+###### § 19[^27] Grundsätze
 
-<sup>1</sup> Es dürfen nur die von den Informatikcentern bereitgestellten oder genehmigten IKT-Mittel verwendet werden.
+<sup>1</sup> Es dürfen nur die vom Amt für Informatik bereitgestellten oder genehmigten Informatikmittel verwendet werden.
 
 <sup>2</sup> Die Informatikmittel dienen grundsätzlich der Erfüllung dienstlicher Aufgaben.
 
-<sup>3</sup> Individuelle Benutzernamen und Passwörter sind persönlich und dürfen nicht an unberechtigte Dritte weitergegeben werden.
+<sup>3</sup> Zugangsinformationen sind persönlich und dürfen nicht weitergegeben werden.
 
-###### § 20 Private Nutzung
+<sup>4</sup> Beim Einsatz privater Informatikmittel als Arbeitsmittel finden die Vorschriften dieser Verordnung Anwendung, soweit dies zur Gewährleistung der Informationssicherheit erforderlich ist.
 
-<sup>1</sup> Die Verwendung von IKT-Mitteln zu privaten Zwecken darf den Dienstbetrieb nicht erschweren oder einschränken.
+###### § 20[^28] Private Nutzung
+
+<sup>1</sup> Die Verwendung von Informatikmitteln zu privaten Zwecken darf weder missbräuchlich sein noch den Dienstbetrieb erschweren, einschränken oder die Sicherheit gefährden.
 
 <sup>2</sup> Sie unterliegt unter Vorbehalt abweichender Regelungen den gleichen Gebrauchs- und Missbrauchsvorschriften wie die dienstliche Benutzung.
 
-<sup>3</sup> Private Daten sind in einem separaten Verzeichnis abzulegen, das die Bezeichnung «privat» trägt.
+<sup>3</sup> Private Informationen der Benutzer sind in einer separaten Ablage aufzubewahren, welche die Bezeichnung «privat» trägt.
 
-###### § 21 Berechtigungen im Umgang mit dienstlichen und privaten Daten
+###### § 21[^29] Besondere Berechtigungen
 
-<sup>1</sup> Ist der Dateninhaber verhindert und besteht Notwendigkeit und Dringlichkeit, hat der Amtsvorsteher oder eine von ihm schriftlich ermächtigte Person unter den folgenden Vorbehalten Zugang zu dessen dienstlichen und privaten Verzeichnissen:
+<sup>1</sup> Ist der Benutzer verhindert und besteht Notwendigkeit und Dringlichkeit, hat der Vorsteher des Departements, der Staatskanzlei und des Amts oder eine von ihm schriftlich ermächtigte Person unter folgenden Vorbehalten Zugang zu dessen Informationen:
 
-- a) als «privat» gekennzeichnete Verzeichnisse dürfen weder geöffnet noch gelöscht werden;
-- b) Daten, deren privater Inhalt aus dem Betreff oder Dateinamen ersichtlich ist, dürfen weder geöffnet noch gelöscht werden;
-- c) alle übrigen Daten dürfen zwecks Bearbeitung geöffnet werden;
-- d) Daten, deren privater Inhalt erst nach dem Öffnen ersichtlich ist, dürfen nicht mehr weiter bearbeitet werden und der Dateninhaber muss so bald wie möglich über den Vorgang informiert werden;
-- e) über den Inhalt der geöffneten privaten Daten ist Stillschweigen zu bewahren.
+- a) als «privat» gekennzeichnete Ablagen dürfen weder geöffnet noch gelöscht werden;
+- b) Informationen, deren privater Inhalt aus dem Betreff oder Dateinamen ersichtlich ist, dürfen weder geöffnet noch gelöscht werden;
+- c) alle übrigen Informationen dürfen zwecks Bearbeitung geöffnet werden;
+- d) Informationen, deren privater Inhalt erst nach dem Öffnen ersichtlich ist, dürfen nicht mehr weiterbearbeitet werden und der Benutzer muss so bald wie möglich über den Vorgang informiert werden;
+- e) über den Inhalt der geöffneten privaten Informationen ist Stillschweigen zu bewahren.
 
-<sup>2</sup> Bei Beendigung des Arbeits- bzw. Auftragsverhältnisses hat der Dateninhaber seine privaten Daten zu löschen und die dienstlichen bzw. geschäftlichen Daten gemäss den Weisungen des Amtsvorstehers oder der von ihm schriftlich ermächtigten Person bereitzustellen.
+<sup>2</sup> Bei Beendigung des Arbeits- bzw. Auftragsverhältnisses hat der Benutzer seine privaten Informationen zu löschen und die übrigen Informationen gemäss den Weisungen des Vorstehers des Departements, der Staatskanzlei und des Amts oder der von ihm schriftlich ermächtigten Person bereitzustellen.
 
-<sup>3</sup> Kann der Dateninhaber dieser Pflicht bis zur Beendigung des Arbeits- bzw. Auftragsverhältnisses nicht nachkommen, werden die privaten Daten in sinngemässer Anwendung von Abs. 1 aussortiert und gelöscht.
+<sup>3</sup> Kann der Benutzer dieser Pflicht bis zur Beendigung des Arbeits- bzw. Auftragsverhältnisses nicht nachkommen, werden seine privaten Informationen in sinngemässer Anwendung von Abs. 1 aussortiert und gelöscht.
 
-###### § 22 Missbrauch
+###### § 22[^30] Missbrauch
 
-<sup>1</sup> Missbräuchlich ist jede Verwendung der IKT-Mittel, die gegen diese Verordnung oder geltendes Recht verstösst.
+<sup>1</sup> Missbräuchlich ist jede Verwendung der Informatikmittel, die gegen diese Verordnung oder geltendes Recht verstösst.
 
 <sup>2</sup> Als missbräuchlich gilt insbesondere:
 
-- a) die Einrichtung, der Anschluss oder die Installation nicht bewilligter IKT-Mittel;
-- b) die Manipulation von IKT-Mitteln des Kantons;
-- c) Vorkehrungen zur Störung des Betriebs der IKT-Mittel;
+- a) die Einrichtung, der Anschluss oder die Installation nicht genehmigter Informatikmittel;
+- b) die Manipulation von Informatikmitteln des Kantons;
+- c) Vorkehrungen zur Störung des Betriebs der Informatikmittel;
 - d) die Erstellung, Speicherung, Ausführung und Verbreitung von Fernsteuerungs-, Spionage- und Virenprogrammen;
-- e) der Versand von E-Mails in Täuschungs- oder Belästigungsabsicht und private Massenversendungen;
-- f) der Zugriff auf Daten mit rassistischem oder pornografischem Inhalt sowie deren Erfassung, Verarbeitung, Speicherung und Übermittlung;
-- g) das widerrechtliche Kopieren von Daten oder Software jeglicher Art.
+- e) der Versand von Informationen in Form von E-Mails oder in anderen Formaten in Täuschungs- oder Belästigungsabsicht und privater Massenversendungen;
+- f) die unbefugte Weitergabe und Bearbeitung von Informationen mit beleidigendem, diskriminierendem, rassistischem, pornografischem oder sonstigem herabsetzendem Inhalt;
+- g) das widerrechtliche Kopieren von Informationen oder Software jeglicher Art.
 
 # VI. Schutz- und Kontrollmassnahmen
 
-###### § 23 Technischer Schutz
+###### § 23[^31] Technischer Schutz
 
-<sup>1</sup> Die Schutzmassnahmen bezwecken die Überprüfung und Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit und der Verfügbarkeit der IKT-Mittel.
+<sup>1</sup> Die Schutzmassnahmen bezwecken die Überprüfung und Gewährleistung der technischen Sicherheit, Funktionsfähigkeit und Verfügbarkeit der bereitgestellten Informatikmittel.
 
-<sup>2</sup> Zum Schutz gegen technischen Schaden und Missbrauch werden vorrangig technische Massnahmen eingesetzt, wobei die Interessen der Benutzer und Drittpersonen im Sinne von § 2 angemessen zu berücksichtigen sind.
+<sup>2</sup> Zum Schutz gegen technischen Schaden und Missbrauch werden vorrangig technische Massnahmen eingesetzt, wobei die Interessen von Benutzern und berechtigten Dritten angemessen zu berücksichtigen sind.
 
-<sup>3</sup> Zur Verhinderung des Missbrauchs kann namentlich:
+<sup>3</sup> Zur Vermeidung und Behebung von Schäden oder Missbrauch kann das Amt für Informatik namentlich:
 
-- a) der Zugang zu bestimmten Internetadressen oder Telefonnummern beschränkt oder verhindert werden;
-- b) ein geeignetes Überwachungs- oder Analysewerkzeug eingesetzt werden, wobei Spionageprogramme nicht gestattet sind.
+- a) ein geeignetes Überwachungs- oder Analysewerkzeug einsetzen;
+- b) den Zugang zu bestimmten Internetadressen oder Telefonnummern beschränken oder verhindern;
+- c) den Zugang zu oder den Betrieb von Informatikmitteln zeitweise oder dauerhaft einschränken;
+- d) eine Schwachstellenanalyse durch Einsatz anerkannter Methoden und Werkzeuge durchführen oder durch beauftragte Dritte durchführen lassen.
 
-###### § 24 Aufzeichnungen
+###### § 24[^32] Aufzeichnungen
 
-<sup>1</sup> Beim Benutzen der IKT-Mittel können jederzeit Kommunikationsranddaten und Systemprotokolle aufgezeichnet werden:
+<sup>1</sup> Beim Benutzen der Informatikmittel können jederzeit Kommunikationsranddaten und Systemprotokolle aufgezeichnet werden:
 
 - a) bei der Anmeldung am PC;
-- b) beim Zugriff auf Standard- und Fachanwendungen sowie Datenbanken;
+- b) beim Zugriff auf Basisdienste und Fachanwendungen;
 - c) beim E-Mailverkehr;
 - d) beim Internet-Zugriff;
 - e) bei Telefonieverbindungen.
@@ -256,7 +313,10 @@ Die Ämter sind für den Einsatz ihrer Informatik- und Kommunikationsmittel unte
 <sup>2</sup> Die Aufzeichnungen dienen insbesondere:
 
 - a) zur Kontrolle der Einhaltung dieser Verordnung;
-- b) zur Behebung von Störungen bei den IKT-Systemen.
+- b) zur Behebung von Störungen bei den IT-Systemen;
+- c) zur Optimierung von Prozessen.
+
+<sup>3</sup> Zur Auswertung dieser Aufzeichnungen können automatisierte Verfahren eingesetzt werden.
 
 ###### § 25 Anonyme Auswertung
 
@@ -264,37 +324,46 @@ Die Ämter sind für den Einsatz ihrer Informatik- und Kommunikationsmittel unte
 
 <sup>2</sup> Die anonyme Auswertung dient ausschliesslich statistischen Zwecken und lässt keine Rückschlüsse auf einzelne Personen zu.
 
-###### § 26 Pseudonyme Auswertung
+###### § 26[^33] Pseudonyme Auswertung
 
 <sup>1</sup> Wird aufgrund der anonymen Auswertung ein Missbrauch vermutet, kann das Amt für Informatik stichprobenartige, pseudonyme Auswertungen vornehmen.
 
-<sup>2</sup> Das betroffene Amt wird über das Resultat der pseudonymen Auswertungen informiert.
+<sup>2</sup> Der Vorsteher des betroffenen Departements bzw. der Staatskanzlei und des Amts wird über das Resultat der pseudonymen Auswertungen informiert.
 
-###### § 27 Personenbezogene Auswertung
+<sup>3</sup> Pseudonyme Auswertungen können auch zur Prozessoptimierung eingesetzt werden, soweit die betroffenen Benutzer vorab über Art und Umfang der Auswertung informiert wurden.
 
-<sup>1</sup> Besteht nach der pseudonymen Auswertung ein konkreter Missbrauchsverdacht oder steht der Missbrauch von IKT-Mitteln fest, können personenbezogene Auswertungen der Zugriffs-, E-Mail-, Internet- und Telefonprotokolle durch den Vorsteher des betroffenen Amtes oder den zuständigen Departementsvorsteher schriftlich angeordnet werden.
+###### § 27[^34] Benutzerbezogene Auswertung
+
+<sup>1</sup> Besteht nach der pseudonymen Auswertung ein konkreter Missbrauchsverdacht, können benutzerbezogene Auswertungen der Zugriffs-, E-Mail-, Internet- und Telefonprotokolle durch den Vorsteher des Departements oder der Staatskanzlei und nach vorheriger Konsultation des Amtsvorstehers schriftlich angeordnet werden.
 
 <sup>2</sup> Das Amt für Informatik:
 
-- a) führt die personenbezogenen Auswertungen durch;
+- a) führt die benutzerbezogenen Auswertungen durch;
 - b) sichert die entsprechenden Protokolle;
-- c) informiert den zuständigen Amts- oder Departementsvorsteher umgehend über das Ergebnis der Auswertungen.
+- c) informiert den Vorsteher des Departements oder der Staatskanzlei umgehend über das Ergebnis der Auswertungen.
 
-<sup>3</sup> Der zuständige Amts- oder Departementsvorsteher informiert die betroffene Person über das Ergebnis der personenbezogenen Auswertung.
+<sup>3</sup> Der Vorsteher des Departements oder der Staatskanzlei informiert den betroffenen Benutzer und den Amtsvorsteher über das Ergebnis der benutzerbezogenen Auswertung.
 
-###### § 28 Vorbehaltene Massnahmen
+###### § 28[^35] Vorbehaltene Massnahmen
 
-Vorbehalten bleiben dringliche, notwendige und verhältnismässige personenbezogene Auswertungen sowie die Datenweitergabe zur Schadenminderung, zur strafrechtlichen Verfolgung nach den Bestimmungen der Strafprozessordnung[^4] oder im Rahmen der parlamentarischen Oberaufsicht gemäss § 13a der Geschäftsordnung für den Kantonsrat[^5].
+Vorbehalten bleiben dringliche, notwendige und verhältnismässige benutzerbezogene Auswertungen sowie die Weitergabe von Informationen:
 
-###### § 29 Vernichtung von Aufzeichnungen und Auswertungen
+- a) an zur Schadenminderung beauftragte Dritte;
+- b) an die Aufsichts- und Justizorgane im Umfang ihrer gesetzlichen Befugnisse.
 
-Aufzeichnungen und Auswertungen werden spätestens nach sechs Monaten vernichtet, wenn sie nicht zur Beweisführung sicherzustellen sind.
+###### § 29[^36] Vernichtung von Aufzeichnungen und Auswertungen
+
+Die Vernichtung von Aufzeichnungen und Auswertungen nach spätestens sechs Monaten unterbleibt, wenn diese unverändert aufbewahrt werden müssen:
+
+- a) zu Beweiszwecken;
+- b) zur Durchführung einer behördlichen oder gerichtlichen Untersuchung;
+- c) zum Schutz der öffentlichen Sicherheit.
 
 # VII. Auslagerung
 
-###### § 30 Zulässigkeit
+###### § 30[^37] Zulässigkeit
 
-<sup>1</sup> Die Auslagerung von IKT-Dienstleistungen ist zulässig, sofern die Vorschriften über den Datenschutz und den Finanzhaushalt sowie die Bestimmungen dieser Verordnung eingehalten werden.
+<sup>1</sup> Die Auslagerung von Informatikmitteln oder digitalen Leistungen ist zulässig, sofern die gesetzlichen Vorschriften, insbesondere über den Datenschutz und den Finanzhaushalt sowie die Bestimmungen dieser Verordnung eingehalten werden.
 
 <sup>2</sup> Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende Punkte regelt:
 
@@ -303,23 +372,31 @@ Aufzeichnungen und Auswertungen werden spätestens nach sechs Monaten vernichtet
 - c) Verantwortlichkeiten;
 - d) verwendete Techniken, einschliesslich Entwicklung und Wartung;
 - e) Zugriffs- und Zutrittsrechte;
-- f) Sicherheits- und Datenlöschkonzept;
-- g) Standorte der Hardware und der Datenbearbeitung;
+- f) Informationssicherheits- und Datenschutzkonzept;
+- g) Standorte der Hardware und der Informationsbearbeitung;
 - h) Kontrollrechte und Aufsicht;
 - i) Beizug von Dritten;
 - j) Leistungsstörungen und Konventionalstrafe;
 - k) angemessene Massnahmen;
 - l) Aufbewahrung und Archivierung;
-- m) Sicherstellung des Eigentums an Daten und Hilfsprogrammen zur Weiterverwendung bei Auflösung des Vertrages;
-- n) Rückführung und Löschung der Daten im Fall der Vertragsauflösung.
+- m) Sicherstellung des Eigentums an Informationen und Hilfsprogrammen zur Weiterverwendung bei Auflösung des Vertrages;
+- n) Rückführung und Löschung der Informationen im Fall der Vertragsauflösung.
 
 <sup>3</sup> Die auslagernde Verwaltungseinheit stellt durch organisatorische, technische und vertragliche Vorkehrungen sicher, dass die kantonale Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht einhält oder die Geschäftstätigkeit einstellt.
 
-###### § 31 Genehmigungspflicht
+###### § 31[^38] Genehmigungspflicht
 
-<sup>1</sup> Die Auslagerung von IKT-Dienstleistungen von übergeordneter Bedeutung bedarf der Genehmigung des Regierungsrates.
+<sup>1</sup> Die Auslagerung von Informatikmitteln oder digitalen Leistungen von übergeordneter Bedeutung bedarf der Genehmigung des Regierungsrates. Dazu gehören insbesondere Auslagerungen:
+
+- a) von Basisdiensten;
+- b) an Organe des Bundes;
+- c) an Organe anderer Kantone.
 
 <sup>2</sup> Die übrigen Auslagerungsvorhaben sind vom Amt für Informatik zu genehmigen.
+
+<sup>3</sup> Die Auslagerung kann verweigert werden, wenn sie die Anforderungen nach § 30 nicht erfüllt.
+
+<sup>4</sup> Bestehende Auslagerungen sind im Falle einer Vertragsanpassung oder mindestens alle vier Jahre auf ihre Zulässigkeit zu überprüfen.
 
 # VIII. Schlussbestimmungen
 
@@ -329,12 +406,46 @@ Der Regierungsrat regelt das Verfahren und die Herausgabe von Daten nach den §�
 
 ###### § 33 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2015 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2015 in Kraft.[^39]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 24-47.
-[^2]: SRSZ 143.110.
-[^3]: SRSZ 140.410.
-[^4]: SR 312.0.
-[^5]: SRSZ 142.110.
+[^1]: GS 24-47 mit Änderungen vom 11. Februar 2025 (GS 27-60).
+[^2]: Erlasstitel in der Fassung vom 11. Februar 2025.
+[^3]: SRSZ 143.110.
+[^4]: SRSZ 140.410.
+[^5]: Fassung vom 11. Februar 2025.
+[^6]: Abs. 1 Bst. b und c sowie Abs. 2 in der Fassung vom 11. Februar 2025.
+[^7]: Abs. 1 Bst. b in der Fassung vom und Abs. 2 neu eingefügt am 11. Februar 2025.
+[^8]: Abs. 1 Bst. a bis h in der Fassung vom und Bst. i bis k neu eingefügt am 11. Februar 2025.
+[^9]: Abs. 1 in der Fassung vom 11. Februar 2025.
+[^10]: Abs. 1 bis 3 in der Fassung vom 11. Februar 2025.
+[^11]: Aufgehoben am 11. Februar 2025.
+[^12]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 11. Februar 2025.
+[^13]: Abs. 1 Bst. a bis d in der Fassung vom und Bst. e aufgehoben am 11. Februar 2025.
+[^14]: Überschrift, Abs. 1 Bst. a bis d, Abs. 2 in der Fassung vom, Abs. 1 Bst. e aufgehoben am und Abs. 3 neu eingefügt am 11. Februar 2025.
+[^15]: Abs. 1 Bst. a bis e in der Fassung vom und Bst. f neu eingefügt am 11. Februar 2025, bisheriger Bst. e wird zu Bst. f.
+[^16]: Aufgehoben am 11. Februar 2025.
+[^17]: Abs. 1 Bst. a bis c sowie e bis j und Abs.2 in der Fassung vom, Abs. 3 aufgehoben am 11. Februar 2025, bisheriger Abs. 3 wird zu Abs. 2.
+[^18]: Aufgehoben am 11. Februar 2025.
+[^19]: Überschrift, Abs. 1 und 2 Bst. a und c in der Fassung vom 11. Februar 2025.
+[^20]: Haupttitel in der Fassung vom 11. Februar 2025.
+[^21]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 11. Februar 2025.
+[^22]: Neu eingefügt am 11. Februar 2025.
+[^23]: Abs. 1 und 2 Bst. a bis c in der Fassung vom, Abs. 3 und 4 neu eingefügt am 11. Februar 2025.
+[^24]: Neu eingefügt am 11. Februar 2025.
+[^25]: Haupttitel in der Fassung vom 11. Februar 2025.
+[^26]: Abs. 1 in der Fassung vom 11. Februar 2025.
+[^27]: Abs. 1 und 3 in der Fassung vom, Abs. 4 neu eingefügt am 11. Februar 2025.
+[^28]: Abs. 1 und 3 in der Fassung vom 11. Februar 2025.
+[^29]: Überschrift, Abs. 1 bis 3 in der Fassung vom 11. Februar 2025.
+[^30]: Abs. 1 und 2 Bst. a bis c sowie e bis g in der Fassung vom 11. Februar 2025.
+[^31]: Abs. 1 bis 3 Bst. a und b in der Fassung vom, Abs. 3 Bst. c und d neu eingefügt am 11. Februar 2025.
+[^32]: Abs. 1 Einleitungssatz und Bst. b, Abs. 2 Bst. b in der Fassung vom, Abs. 2 Bst c und Abs. 3 neu eingefügt am 11. Februar 2025.
+[^33]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 11. Februar 2025.
+[^34]: Überschrift, Abs. 1, Abs. 2 Bst. a und c sowie Abs. 3 in der Fassung vom 11. Februar 2025.
+[^35]: Abs. 1 in der Fassung vom 11. Februar 2025.
+[^36]: Abs. 1 in der Fassung vom 11. Februar 2025.
+[^37]: Abs. 1 und 2 Bst. f, g, m und n in der Fassung vom 11. Februar 2025.
+[^38]: Abs. 1 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 11. Februar 2025.
+[^39]: Änderungen vom 11. Februar 2025 am 1. März 2025 (Abl 2025 443) in Kraft getreten.
