@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.111"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/230399/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/263561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17233"
 format: "pdf-layout"
 ---
@@ -216,10 +216,7 @@ Die Sicherheitsassistenten bekleiden keinen Dienstgrad, sondern tragen die Funkt
 
 ###### § 20 Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat kann den Angehörigen des Polizeikorps unentgeltlich Rechtsschutz gewähren, wenn sie für die Folgen aus dienstlichem Handeln:
-
-- a) in Erfüllung ihrer Pflichten verantwortlich gemacht werden;
-- b) als Geschädigte Forderungen einzuklagen haben.
+<sup>1</sup> Der Regierungsrat kann den Angehörigen des Polizeikorps unentgeltlich Rechtsschutz gewähren, wenn sie für die Folgen aus dienstlichem Handeln: in Erfüllung ihrer Pflichten verantwortlich gemacht werden; als Geschädigte Forderungen einzuklagen haben.
 
 <sup>2</sup> Bei Dringlichkeit kann der Polizeikommandant den Rechtsschutz unter Vorbehalt der nachträglichen Genehmigung durch den Regierungsrat vorzeitig gewähren.
 
@@ -399,10 +396,9 @@ Die Angehörigen des Polizeikorps werden vom Departementsvorsteher mit folgender
 
 <sup>1</sup> Der Polizeikommandant kann austretenden Angehörigen des Polizeikorps auf schriftliches Gesuch hin die persönliche Dienstwaffe wie folgt vergünstigt oder unentgeltlich überlassen:
 
-Austritt Anschaffungspreis
-
-| a) im 6. Dienstjahr: | 50% |
+| Austritt | Anschaffungspreis |
 |---|---|
+| a) im 6. Dienstjahr: | 50% |
 | b) im 7. Dienstjahr: | 40% |
 | c) im 8. Dienstjahr: | 30% |
 | d) im 9. Dienstjahr: | 20% |
@@ -605,17 +601,17 @@ Die Befugnis, im Auftrag der zuständigen Staatsanwaltschaft Zeugen einzuvernehm
 - i) Schnittstellenbeschreibung;
 - j) technische und organisatorische Massnahmen zur Gewährleistung der Informationssicherheit.
 
-###### § 62 Informationssicherheit
+###### § 62[^8] Informationssicherheit
 
 <sup>1</sup> Die Kantonspolizei ist für die Pflege und Erhaltung der polizeilichen Personendaten zuständig.
 
 <sup>2</sup> Sie trifft alle notwendigen Massnahmen zum Schutz der Personendaten vor unberechtigtem Zugriff, unbeabsichtigter und unbefugter Veränderung oder Offenbarung, Zerstörung und Verlust sowie zur Wiederherstellung der Informationssicherheit bei Datenschutzverletzungen
 
-<sup>3</sup> Für die Informationssicherheit bei den automatisierten Datenbearbeitungssystemen gelten die Vorschriften der Verordnung über die Informations- und Kommunikations-Technologie vom 1. September 2015 (IKTV)[^8], soweit diese im polizeilichen Bereich zur Anwendung kommen.
+<sup>3</sup> Für die Informationssicherheit bei den automatisierten Datenbearbeitungssytemen gelten die Vorschriften der Verordnung über die Informationstechnologie vom 1. September 2015 (ITV)[^9], soweit diese im polizeilichen Bereich zur Anwendung kommen.
 
 # XIII. Aufsichtsbeschwerde
 
-###### § 63 Entgegennahme
+###### § 62 Entgegennahme
 
 <sup>1</sup> Gibt das Verhalten eines Angehörigen des Polizeikorps der Kantonspolizei zu Beanstandungen Anlass, kann der Betroffene schriftlich Beschwerde einreichen:
 
@@ -624,7 +620,7 @@ Die Befugnis, im Auftrag der zuständigen Staatsanwaltschaft Zeugen einzuvernehm
 
 <sup>2</sup> Die zuständige Beschwerdeinstanz nimmt die Beschwerde entgegen und ordnet die notwendigen Massnahmen zu deren Behandlung an.
 
-###### § 64 Erledigung
+###### § 63 Erledigung
 
 <sup>1</sup> Der betroffene Korpsangehörige ist anzuhören.
 
@@ -636,13 +632,13 @@ Die Befugnis, im Auftrag der zuständigen Staatsanwaltschaft Zeugen einzuvernehm
 
 # XIV. Übergangs- und Schlussbestimmungen
 
-###### § 65 Bisherige Dienstgrade
+###### § 64 Bisherige Dienstgrade
 
 Dienstgrade, die nach bisherigem Recht erworben wurden, bleiben bestehen.
 
-###### § 66 Änderung eines Erlasses
+###### § 65 Änderung eines Erlasses
 
-Die Strassenverordnung vom 18. Januar 2000 (StraV)[^9] wird wie folgt geändert:
+Die Strassenverordnung vom 18. Januar 2000 (StraV)[^10] wird wie folgt geändert:
 
 § 24 Abs. 2 bis 4[^2] Die Bewilligung für das Aufstellen, Anbringen und die Änderung von Reklamen und ähnlichen Ankündigungen wird im Rahmen des massgeblichen Verfahrens erteilt durch:
 
@@ -656,30 +652,31 @@ Bisherige Abs. 3 und 4 werden aufgehoben.
 
 <sup>1</sup> Das Aufstellen oder Anbringen von Abstimmungs- und Wahlplakaten ist innerorts gestattet und bedarf keiner Bewilligung. Die Gemeinden können in einem Reglement Standorte ausscheiden, an denen das Plakatieren ausgeschlossen ist. Vorbehalten bleibt die Zustimmung des Grundeigentümers.
 
-<sup>2</sup> Die Plakate müssen die Anforderungen an die Verkehrssicherheit gemäss dem Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)[^10] und der Signalisationsverordnung vom 5. September 1999 (SSV)[^11] erfüllen.
+<sup>2</sup> Die Plakate müssen die Anforderungen an die Verkehrssicherheit gemäss dem Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)[^11] und der Signalisationsverordnung vom 5. September 1999 (SSV)[^12] erfüllen.
 
 <sup>3</sup> Abstimmungs- und Wahlplakate dürfen frühestens sechs Wochen vor dem Urnengang aufgestellt oder angebracht werden und sind bis spätestens eine Woche nach dem Urnengang wieder zu entfernen.
 
-###### § 67 Aufhebung eines Erlasses
+###### § 66 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement der Kantonspolizei vom 23. Januar 2001[^12] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement der Kantonspolizei vom 23. Januar 2001[^13] aufgehoben.
 
-###### § 68 Inkrafttreten
+###### § 67 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. April 2022 in Kraft.[^13]
+<sup>2</sup> Sie tritt am 1. April 2022 in Kraft.[^14]
 
-[^1]: GS 26-72.
+[^1]: GS 26-72 mit Änderungen vom 11. Februar 2025 (ITV, GS 27-60a).
 [^2]: SRSZ 520.110.
 [^3]: SR 514.54.
 [^4]: SR 514.541.
 [^5]: SR 121.
 [^6]: SR 120.
 [^7]: SRSZ 140.410.
-[^8]: SRSZ 143.113.
-[^9]: SRSZ 442.111.
-[^10]: SR 741.01.
-[^11]: SR 741.21.
-[^12]: GS 20-22.
-[^13]: Abl 2020 851.
+[^8]: Abs. 3 in der Fassung vom 11. Februar 2025.
+[^9]: SRSZ 143.113.
+[^10]: SRSZ 442.111.
+[^11]: SR 741.01.
+[^12]: SR 741.21.
+[^13]: GS 20-22.
+[^14]: Abl 2020 851; Änderungen vom 11. Februar 2025 am 1. März 2025 (Abl 2025 443) in Kraft getreten.
