@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250101-it-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il materiale bellico
 
 (Ordinanza sul materiale bellico, OMB)
 
-del 25 febbraio 1998 (Stato 1° gennaio 2025)
+del 25 febbraio 1998 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -231,15 +231,15 @@ Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la 
 
 <sup>1</sup> Le autorizzazioni di principio, quelle generali e quelle specifiche non sono trasferibili.
 
-<sup>2</sup> Le autorizzazioni specifiche di importazione, di esportazione e di transito sono valide un anno e possono essere prorogate di sei mesi al massimo.
+<sup>2</sup> Le autorizzazioni specifiche di importazione, di esportazione e di transito sono valide due anni e possono essere prorogate di un anno al massimo.[^51]
 
 <sup>3</sup> Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito sono valide due anni. Se sono state rilasciate sulla base di un’autorizzazione di principio, esse perdono la loro validità alla scadenza dell’autorizzazione di principio.
 
-###### Art. 16[^51] Imposizione doganale
+###### Art. 16[^52] Imposizione doganale
 
 <sup>1</sup> L’imposizione doganale al momento dell’importazione, dell’esportazione e del transito è retta dalle disposizioni previste dalla normativa doganale.
 
-<sup>2</sup> Chiunque importa, esporta o fa transitare merci con un’autorizzazione deve indicare nella dichiarazione doganale il tipo di autorizzazione, l’autorità preposta all’autorizzazione e il numero dell’autorizzazione.[^52]
+<sup>2</sup> Chiunque importa, esporta o fa transitare merci con un’autorizzazione deve indicare nella dichiarazione doganale il tipo di autorizzazione, l’autorità preposta all’autorizzazione e il numero dell’autorizzazione.[^53]
 
 # Sezione 6: Controllo e disposizioni amministrative
 
@@ -260,7 +260,7 @@ I documenti seguenti devono poter essere prodotti per dieci anni quali giustific
 - a. le fatture dei fornitori;
 - b. le copie delle fatture inviate ai clienti e ai contraenti; in caso di pagamento in contanti, una dichiarazione firmata dal cliente con la quale certifica di aver ricevuto la merce;
 - c. i contratti inerenti alle transazioni di beni immateriali, «know-how» compreso, concernenti materiale bellico;
-- d.[^53] i documenti di trasporto con indicazione dei Paesi di transito.
+- d.[^54] i documenti di trasporto con indicazione dei Paesi di transito.
 
 ###### Art. 18 Obbligo di diligenza
 
@@ -270,13 +270,13 @@ Chi ha l’obbligo di tenere la contabilità deve accertarsi, prima di consegnar
 
 <sup>1</sup> La SECO esegue i controlli.
 
-<sup>2</sup> Il controllo al confine incombe all’Ufficio federale della dogana e dell’UDSC.[^54]
+<sup>2</sup> Il controllo al confine incombe all’Ufficio federale della dogana e dell’UDSC.[^55]
 
-###### Art. 20[^55] Esame da parte dell’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico
+###### Art. 20[^56] Esame da parte dell’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico
 
 L’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico ha il compito, in particolare, di verificare se le forniture di materiale bellico sono arrivate nel luogo di destinazione previsto e autorizzato.
 
-###### Art. 21[^56] Misure amministrative
+###### Art. 21[^57] Misure amministrative
 
 <sup>1</sup> Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito possono essere revocate se circostanze straordinarie lo esigono. Sono revocate se, dopo la loro concessione, le condizioni sono mutate a tal punto da adempiere le premesse per il rifiuto ai sensi dell’articolo 9*e* capoverso 4.
 
@@ -293,23 +293,23 @@ Gli emolumenti per le autorizzazioni ammontano a:
 - a. 500 franchi per un’autorizzazione di principio;
 - b. 250 franchi per la successiva revisione, l’adeguamento o il rilascio di una nuova autorizzazione di principio;
 - c. 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a 5000 franchi per le autorizzazioni di importazione o di esportazione;
-- d.[^57] 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
-- e.[^58] ...
-- f.[^59] 100 franchi per le autorizzazioni specifiche di transito.
+- d.[^58] 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
+- e.[^59] ...
+- f.[^60] 100 franchi per le autorizzazioni specifiche di transito.
 
-<sup>2</sup> Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della metà.[^60]
+<sup>2</sup> Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della metà.[^61]
 
 <sup>3</sup> Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli emolumenti riscossi in eccedenza possono essere rimborsati su domanda e dopo aver dedotto le spese amministrative. La domanda deve essere presentata entro tre anni dal rilascio dell’autorizzazione.
 
-<sup>4</sup> Non è riscosso alcun emolumento per le autorizzazioni di importazione e di esportazione di materiale bellico destinato all’esercito svizzero, all’UDSC, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.[^61]
+<sup>4</sup> Non è riscosso alcun emolumento per le autorizzazioni di importazione e di esportazione di materiale bellico destinato all’esercito svizzero, all’UDSC, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.[^62]
 
 <sup>5</sup>
 
 Non è riscosso alcun emolumento per le autorizzazioni di transito di:
 
-- a.[^62] armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
+- a.[^63] armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
 - b. materiale bellico che deve essere fatto transitare dalla Svizzera nel quadro di procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;
-- c.[^63] ... [^64]
+- c.[^64] ... [^65]
 
 <sup>6</sup>
 
@@ -318,9 +318,9 @@ Non è riscosso alcun emolumento per:
 - a. il rifiuto di una domanda d’autorizzazione, la sospensione e la revoca dell’autorizzazione;
 - b. la proroga di un’autorizzazione;
 - c. i controlli di cui all’articolo 19;
-- d. le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento, le ispezioni in aziende e le manifestazioni informative.[^65]
+- d. le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento, le ispezioni in aziende e le manifestazioni informative.[^66]
 
-<sup>7</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^66] sugli emolumenti.[^67]
+<sup>7</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^67] sugli emolumenti.[^68]
 
 # Sezione 8: Disposizioni finali
 
@@ -332,13 +332,13 @@ Non è riscosso alcun emolumento per:
 
 ###### Art. 24 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 1973[^68] sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 1973[^69] sul materiale bellico è abrogata.
 
-###### Art 24a[^69] Disposizione transitoria della modifica del 19 settembre 2014
+###### Art 24a[^70] Disposizione transitoria della modifica del 19 settembre 2014
 
 Le domande pendenti al momento dell’entrata in vigore della modifica del 19 settembre 2014 sono trattate conformemente al nuovo diritto.
 
-###### Art. 24b[^70] Disposizioni transitorie della modifica del 30 marzo 2022
+###### Art. 24b[^71] Disposizioni transitorie della modifica del 30 marzo 2022
 
 <sup>1</sup> Le domande pendenti al momento dell’entrata in vigore delle modifiche del 30 marzo 2022 sono trattate conformemente al diritto anteriore.
 
@@ -348,9 +348,9 @@ Le domande pendenti al momento dell’entrata in vigore della modifica del 19 se
 
 ###### Art. 25 ...
 
-<sup>1</sup> e <sup>2</sup> ...[^71]
+<sup>1</sup> e <sup>2</sup> ...[^72]
 
-<sup>3</sup> ...[^72]
+<sup>3</sup> ...[^73]
 
 ###### Art. 26 Entrata in vigore
 
@@ -479,86 +479,87 @@ Allegato 3
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^73] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. l’Accordo del 26 ottobre 2004[^74] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. l’Accordo del 17 dicembre 2004[^75] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. l’Accordo del 28 aprile 2005[^76] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. il Protocollo del 28 febbraio 2008[^77] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
+- a. l’Accordo del 26 ottobre 2004[^74] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. l’Accordo del 26 ottobre 2004[^75] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. l’Accordo del 17 dicembre 2004[^76] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. l’Accordo del 28 aprile 2005[^77] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. il Protocollo del 28 febbraio 2008[^78] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
 
 [^1]: RS 514.51
 [^2]: RS 510.10
 [^3]: RS 172.010
-[^4]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^5]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^4]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^5]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^6]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^7]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^8]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^9]: Abrogato dal n. I dell’O del 30 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 227).
-[^10]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5533).
-[^11]: Originario art. 5a. Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^12]: Introdotto dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^13]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
-[^14]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
-[^15]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^16]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta l’all. 4 n. II 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
-[^17]: Nuovo testo giusta il n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^18]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^7]: Abrogata dalla cifra I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^8]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^9]: Abrogato dalla cifra I dell’O del 30 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 227).
+[^10]: Introdotto dalla cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5533).
+[^11]: Originario art. 5a. Introdotto dalla cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^12]: Introdotto dalla cifra I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^13]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^14]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^15]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^16]: Introdotto dalla cifra I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta l’all. 4 cifra II n. 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
+[^17]: Nuovo testo giusta la cifra III n. 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^18]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
 [^19]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^20]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-[^21]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^22]: Nuova espr. giusta l’all. 4 n. II 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in tutto il presente testo.
-[^23]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^24]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
-[^25]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^20]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dalla cifra I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+[^21]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^22]: Nuova espr. giusta l’all. 4 cifra II n. 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in tutto il presente testo.
+[^23]: Introdotto dalla cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^24]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^25]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
 [^26]: RS 514.54
-[^27]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^27]: Introdotto dalla cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^28]: RS 514.54
-[^29]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^29]: Introdotto dalla cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^30]: RS 514.54
-[^31]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^32]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^31]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^32]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
 [^33]: Nuovo testo giustal’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^34]: RS 946.202
-[^35]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^36]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^35]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^36]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
 [^37]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
-[^38]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^38]: Introdotto dalla cifra III n. 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
 [^39]: Nuovo testo giusta l’art. 17 n. 2 dell’O del 13 nov. 2024 sulla cooperazione militare internazionale, in vigore dal 1° gen. 2024 (RU 2024 685).
 [^40]: RS 580.81
 [^41]: Nuovo testo giusta l’art. 17 n. 2 dell’O del 13 nov. 2024 sulla cooperazione militare internazionale, in vigore dal 1° gen. 2024 (RU 2024 685).
-[^42]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^42]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dalla cifra I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
 [^43]: RS 748.111.1
-[^44]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^45]: Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^46]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^47]: Introdotta dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^48]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^49]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^50]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^51]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^52]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^53]: Introdotta dall’appendice 2 n. 2 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^54]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^55]: Nuovo testo giusta l’all. n. 19 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
-[^56]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^57]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^58]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^59]: Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^60]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^61]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^62]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^63]: Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-[^64]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^65]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-[^66]: RS 172.041.1
-[^67]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-[^68]: [RU 1973 120, 256; 1978 199; 1980 536 art. 91; 1987 791; 1992 2497; 1996 1035 n. II; 1997 17 art. 38 n. 2]
-[^69]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^70]: Introdotto dal n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
-[^71]: Abrogati dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^72]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^73]: RS 0.362.31
-[^74]: RS 0.362.1
-[^75]: RS 0.362.32
-[^76]: RS 0.362.33
-[^77]: RS 0.362.311
+[^44]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^45]: Nuovo testo giusta l’all. 4 cifra II n. 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^46]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^47]: Introdotta dalla cifra I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^48]: Introdotto dalla cifra I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta l’all. 4 cifra II n. 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^49]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^50]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^51]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° mar. 2025 (RU 2025 76).
+[^52]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^53]: Introdotto dalla cifra III n. 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^54]: Introdotta dall’appendice 2 n. 2 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^55]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^56]: Nuovo testo giusta l’all. n. 19 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^57]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^58]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^59]: Abrogata dalla cifra I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^60]: Introdotta dalla cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^61]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^62]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^63]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^64]: Abrogata dalla cifra I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+[^65]: Introdotto dalla cifra I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^66]: Introdotto dalla cifra I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+[^67]: RS 172.041.1
+[^68]: Introdotto dalla cifra I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+[^69]: [RU 1973 120, 256; 1978 199; 1980 536 art. 91; 1987 791; 1992 2497; 1996 1035 cifra II; 1997 17 art. 38 n. 2]
+[^70]: Introdotto dalla cifra I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
+[^71]: Introdotto dalla cifra I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^72]: Abrogati dalla cifra I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^73]: Introdotto dalla cifra I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dalla cifra IV n. 14 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^74]: RS 0.362.31
+[^75]: RS 0.362.1
+[^76]: RS 0.362.32
+[^77]: RS 0.362.33
+[^78]: RS 0.362.311
