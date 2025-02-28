@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Sicherheitsdirektion"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/242672/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/253738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Sicherheitsdirektion * (DelDV
 SID)
-vom 28.02.2011 (Stand 01.07.2021)
+vom 28.02.2011 (Stand 01.03.2025)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
@@ -38,10 +38,8 @@ Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der
 Sie regelt im Weiteren die Delegation von sonstigen Entscheid- und Verfügungsbefugnissen, unter Vorbehalt spezialgesetzlicher Vorschriften.
 
 2 Befugnisse im Personalbereich
-Art. 2 *
+Art. 2 * …
 1)
-
-…
 
 BSG 153.01
 BSG 153.011.1
@@ -61,9 +59,7 @@ BSG 152.221.141
 
 2
 
-Art. 3
-
-Anstellungsbehörden
+Art. 3 Anstellungsbehörden
 1. Grundsatz *
 1
 Die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinnen und
@@ -73,9 +69,7 @@ Zuständigkeitsbereich, unter Vorbehalt der Artikel 4 bis 6. *
 2
 
 Im Verhinderungsfall kommt die Befugnis gemäss Absatz 1 den Stellvertreterinnen und Stellvertretern zu. *
-Art. 4
-
-2. Sonderfälle
+Art. 4 2. Sonderfälle
 2.1 Amt für Justizvollzug *
 1
 Die Vorsteherin oder der Vorsteher des Amts für Justizvollzug (AJV) ist zuständig für die Ernennung ihrer oder seiner Stellvertreterin bzw. ihres oder seines Stellvertreters und für die Anstellung der Geschäftsleitungsmitglieder. *
@@ -88,39 +82,37 @@ Die Chefinnen und Chefs der Geschäftsbereiche sind zuständig für die Anstellu
 2
 
 Im Verhinderungsfall kommen die Befugnisse den jeweiligen Stellvertreterinnen und Stellvertretern zu. *
-Art. 5
-2.2 Strassenverkehrs- und Schifffahrtsamt *
+Art. 5 2.2 Strassenverkehrs- und Schifffahrtsamt *
 1
 Die Vorsteherin oder der Vorsteher des Strassenverkehrs- und Schifffahrtsamt (SVSA) ist zuständig für die Anstellung der Kadermitarbeiterinnen und mitarbeiter ab Stufe Bereichsleiterin oder Bereichsleiter. Im Verhinderungsfall
 kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu. Die Anstellung der übrigen Mitarbeiterinnen und Mitarbeiter der Organisationseinheit erfolgt durch die Personalverantwortlichen des zentralen Personaldienstes, in
-Absprache mit den Linienvorgesetzten der betroffenen Abteilungen.
+Absprache mit den Linienvorgesetzten der betroffenen Abteilungen. *
 2
 
-Die Kündigung von Anstellungsverhältnissen erfolgt durch die Amtsvorsteherin oder den Amtsvorsteher. Im Verhinderungsfall kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu.
+Die Kündigung von Anstellungsverhältnissen erfolgt durch die Amtsvorsteherin oder den Amtsvorsteher. Im Verhinderungsfall kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu. *
 
 3
 
 152.221.141.1
 
-Art. 6
-2.3 Kantonspolizei *
+Art. 6 2.3 Kantonspolizei *
 1
 Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die
 Anstellungen für die Stellen der Kaderstufen 3 und 4. Die Chefin oder der Chef
-der Abteilung Ressourcen und Dienstleistungen ist zuständig für die Anstellung
-der übrigen Mitarbeiterinnen und Mitarbeiter. Sie oder er kann diese Kompetenz ganz oder teilweise an die Chefin oder den Chef Personaldienst übertragen. *
+der Abteilung Ressourcen und Dienstleistungen (R+DL) ist zuständig für die
+Anstellung der übrigen Mitarbeiterinnen und Mitarbeiter. Sie oder er kann diese
+Kompetenz ganz oder teilweise an die Chefin oder den Chef Personaldienst
+übertragen. *
 2
 
 Im Verhinderungsfall kommt die Befugnis gemäss Absatz 1 den Stellvertreterinnen oder Stellvertretern zu. *
-Art. 6a *
-Bewirtschaftung des Stellenplans
+Art. 6a * Bewirtschaftung des Stellenplans
 1
 Die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinnen und
 Amtsvorsteher sowie die Polizeikommandantin oder der Polizeikommandant
 bewirtschaften den Stellenplan gemäss Artikel 12 Absatz 1 PV im Rahmen des
-jährlich von der Sicherheitsdirektorin oder vom Sicherheitsdirektor pro Amt bewilligten Sollbestands.
-Art. 7
-Weitere personalrechtliche Bewilligungen und Anordnungen
+jährlich von der Sicherheitsdirektorin oder vom Sicherheitsdirektor pro Amt bewilligten Sollbestands. *
+Art. 7 Weitere personalrechtliche Bewilligungen und Anordnungen
 1
 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
 und Anordnungen folgt der Zuständigkeit für die Begründung von Arbeitsverhältnissen, unter Vorbehalt der Absätze 2 bis 7: *
@@ -173,8 +165,7 @@ durch die Abteilungsleiterinnen und Abteilungsleiter erteilt. *
 Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstabe c, e, h, m,
 n und o werden im Amt für Bevölkerungsschutz, Sport und Militär (BSM) durch
 die Abteilungsleiterinnen und Abteilungsleiter sowie die Leiterin oder den Leiter
-der Geschäftsstelle in La Neuveville erteilt. Dasselbe gilt für die Bewilligungen
-gemäss Absatz 1 Buchstabe g, soweit nicht Abweichungen vom Jahresarbeitszeitmodell betreffend, sowie Absatz 1 Buchstabe k, soweit die Weiterbildungen
+der Geschäftsstelle Berner Jura erteilt. Dasselbe gilt für die Bewilligungen gemäss Absatz 1 Buchstabe g, soweit nicht Abweichungen vom Jahresarbeitszeitmodell betreffend, sowie Absatz 1 Buchstabe k, soweit die Weiterbildungen
 nicht gemäss Artikel 176 ff. PV rückzahlungspflichtig sind. *
 5
 
@@ -197,9 +188,16 @@ die jeweiligen Vorgesetzten erteilt. *
 
 152.221.141.1
 
+8
+
+Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstabe e und g,
+soweit es Anordnungen einer Abweichung vom ordentlichen Arbeitszeitrahmen
+betrifft, Buchstabe i und k, soweit es die Bewilligung zum Besuch von nicht
+rückzahlungspflichtigen Weiterbildungsveranstaltungen betrifft, sowie Buchstabe l und, unter Vorbehalt von Satz 2, Buchstabe o werden im Amt für Bevölkerungsdienste (ABEV) durch die Abteilungsleiterinnen und Abteilungsleiter erteilt. Die Bewilligungen gemäss Absatz 1 Buchstabe c, h, m, n und o, soweit es
+bezahlten Urlaub bis zwei Wochen betrifft, werden durch die direkten Vorgesetzten erteilt. Im Verhinderungsfall kommt die Befugnis der jeweiligen Stellvertreterin oder dem jeweiligen Stellvertreter zu. *
+
 3 Ausgabenbefugnisse
-Art. 8
-Sicherheitsdirektorin oder Sicherheitsdirektor *
+Art. 8 Sicherheitsdirektorin oder Sicherheitsdirektor *
 1
 Die Sicherheitsdirektorin oder der Sicherheitsdirektor bewilligt folgende Ausgaben: *
 a
@@ -208,8 +206,7 @@ b
 neue einmalige Ausgaben von 200'001 bis 500'000 Franken,
 gebundene einmalige Ausgaben von 500'001 bis 1'000'000 Franken.
 
-Art. 9
-Generalsekretariat, Ämter, Kantonspolizei
+Art. 9 Generalsekretariat, Ämter, Kantonspolizei
 1
 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher sowie die Polizeikommandantin oder der Polizeikommandant bewilligen *
 a
@@ -223,25 +220,14 @@ gebundene einmalige Ausgaben bis 500'000 Franken,
 gebundene wiederkehrende Ausgaben bis 200'000 Franken.
 2
 Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter. *
-Art. 10
-
-Untergeordnete Gliederungseinheiten
+Art. 10 Untergeordnete Gliederungseinheiten
 1. AJV *
 1
 Die Ausgabenbefugnisse der Vorsteherin oder des Vorstehers des AJV werden gemäss Anhang 1 an die darin bezeichneten Stellen delegiert. *
 1a
 
 Das nächst höhere finanzkompetente Organ des AJV und das Geschäftsfeld
-Ressourcen sind in jedem Falle zu informieren. *
-2
-
-Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter. *
-Art. 11
-2. SVSA *
-1
-Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
-SVSA werden an die Abteilungseiterinnen und Abteilungsleiter entsprechend
-den ihnen übertragenen Aufgabenbereichen delegiert.
+Management, Services & Entwicklung sind in jedem Falle zu informieren. *
 2
 
 Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter. *
@@ -250,35 +236,45 @@ Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen
 
 6
 
+Art. 11 2. SVSA *
+1
+Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
+SVSA werden an die Abteilungseiterinnen und Abteilungsleiter entsprechend
+den ihnen übertragenen Aufgabenbereichen delegiert. *
+2
+
+Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter. *
 3
 
 Vorbehalten bleibt die vorgängige Zustimmung zu Ausgaben durch die Amtsvorsteherin oder den Amtsvorsteher aufgrund besonderer finanzpolitischer Vorgaben des Grossen Rates oder des Regierungsrates sowie für Ausgaben, deren Betrag 20'000 Franken übersteigt und die eine vorgängige Kreditverschiebung von einer Kostenart auf eine andere voraussetzen. Sämtliche mit wiederkehrenden Kosten verbundenen Grundsatzentscheide und Aktionen bedürfen
 der Zustimmung der Amtsvorsteherin oder des Amtsvorstehers. *
-Art. 12
-3. BSM *
+Art. 12 3. BSM *
 1
 Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
-BSM werden bis zu 10'000 Franken an die Stabschefin oder den Stabschef, die
+BSM werden bis zu 30'000 Franken an die Stabschefin oder den Stabschef, die
 Vorsteherinnen und Vorsteher der Abteilungen sowie die Leiterin oder den
-Leiter der Geschäftsstelle in La Neuveville delegiert, soweit die Ausgaben ihre
-Gliederungseinheiten betreffen. *
+Leiter der Geschäftsstelle Berner Jura delegiert, soweit die Ausgaben ihre Gliederungseinheiten betreffen. *
 2
 
 Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter. *
-Art. 13
-4. Kantonspolizei *
+Art. 13 4. Kantonspolizei *
 1
 Die Ausgabenbefugnisse der Polizeikommandantin oder des Polizeikommandanten werden gemäss Anhang 2 (Finanzkompetenzen der Kantonspolizei) an
 die darin bezeichneten Stellen delegiert. *
 2
 
 Im Verhinderungsfall erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter. *
-Art. 13a * 5. ABEV *
+Art. 13a *
+5. ABEV *
 1
-Die Ausgabenbefugnisse der Vorsteherin oder des Vorstehers des Amts für
-Bevölkerungsdienste (ABEV) werden für Ausgaben bis zu 10'000 Franken an
-die Vorsteherinnen und Vorsteher der Abteilungen sowie an die Leiterinnen
-und Leiter der Ressourcenbereiche entsprechend der ihnen übertragenen Aufgabenbereiche delegiert. *
+Die Ausgabenbefugnisse der Vorsteherin oder des Vorstehers des ABEV
+werden für Ausgaben bis zu 30'000 Franken an die Leiterinnen und Leiter der
+Abteilungen entsprechend der ihnen übertragenen Aufgabenbereiche delegiert. *
+
+7
+
+152.221.141.1
+
 2
 
 Vorbehalten bleibt in Fällen gemäss Absatz 1 die vorgängige Zustimmung zu
@@ -288,22 +284,13 @@ und Aktionen bedürfen der Zustimmung der Amtsvorsteherin oder des Amtsvorsteher
 
 Im Verhinderungsfall erstrecken sich die Ausgabenbefugnisse gemäss Absatz
 1 und 2 auf die jeweiligen Stellvertreterinnen und Stellvertreter. *
-
-7
-
-152.221.141.1
-
-Art. 14
-Vorbehalt der Lotteriegesetzgebung
+Art. 14 Vorbehalt der Lotteriegesetzgebung
 1
 Allfällige abweichende Finanzkompetenzen gemäss der Lotteriegesetzgebung bleiben vorbehalten.
-Art. 15 *
-
-…
+Art. 15 * …
 
 4 Sonstige Entscheid- und Verfügungsbefugnisse oder zuständigkeiten
-Art. 16
-Grundsatz
+Art. 16 Grundsatz
 1
 Die Entscheid- und Verfügungszuständigkeiten innerhalb der Ämter und der
 Kantonspolizei richten sich in erster Linie nach den bestehenden
@@ -311,8 +298,7 @@ spezialgesetzlichen Regelungen, so namentlich in den Bereichen des Ausländer- u
 2
 
 Soweit weder diese noch die nachfolgenden Bestimmungen spezielle Vorschriften enthalten, ist jeweils das betroffene Amt oder die Kantonspolizei zuständig.
-Art. 17
-Direktion und Generalsekretariat
+Art. 17 Direktion und Generalsekretariat
 1
 Die Entscheid- und Verfügungszuständigkeiten im Bereich der Direktion richten sich in erster Linie nach den bestehenden spezialgesetzlichen Regelungen.
 Besteht keine Delegation, entscheidet die Sicherheitsdirektorin oder der Sicherheitsdirektor, bei einer Verhinderung die ordentliche Stellvertreterin oder
@@ -320,22 +306,21 @@ der ordentliche Stellvertreter. *
 2
 
 Im Verhinderungsfall vertritt die Leiterin oder der Leiter Rechtsdienst die stellvertretende juristische Generalsekretärin oder den stellvertretenden juristischen Generalsekretär. *
+
+152.221.141.1
+
+8
+
 3
 
 Im Bereich Verwaltungsjustiz und in Staatshaftungssachen ist die Leiterin
 oder der Leiter Rechtsdienst zuständig für Vernehmlassungen, Abschreibungsverfügungen und selbstständig anfechtbare Zwischenverfügungen und -entscheide sowie für Entscheide betreffend unentgeltliche Rechtspflege, soweit
 nicht im Hauptentscheid darüber befunden wird. Im Verhinderungsfall kommen
 die Befugnisse der ordentlichen Stellvertreterin oder dem ordentlichen Stellvertreter zu. Zuständig für prozessleitende Verfügungen sind die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter des Rechtsdienstes. *
-
-152.221.141.1
-
-8
-
 4
 
 Die Leiterin oder der Leiter Fonds und Bewilligungen ist zuständig für die Bewilligung von Kleinspielen gemäss der Geldspielgesetzgebung, bei einer Verhinderung die ordentliche Stellvertreterin oder der ordentliche Stellvertreter. *
-Art. 18
-SVSA
+Art. 18 SVSA
 1
 Wo in der Spezialgesetzgebung das SVSA oder die entsprechende zuständige kantonale Behörde oder Stelle als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung oder im Massengeschäft dem betroffenen Fachbereich übertragen.
 2
@@ -343,8 +328,7 @@ Wo in der Spezialgesetzgebung das SVSA oder die entsprechende zuständige kanton
 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist die Abteilung
 Administrative Verkehrssicherheit im Bereich ADMAS und Rekurskommission,
 in den übrigen Fällen der Stab/Rechtsdienst.
-Art. 19
-Kantonspolizei
+Art. 19 Kantonspolizei
 1
 Wo in der Spezialgesetzgebung die Kantonspolizei als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit von der Polizeikommandantin, vom Polizeikommandanten, von der stellvertretenden Polizeikommandantin oder vom stellvertretenden Polizeikommandanten wahrgenommen.
 Vorbehalten bleiben spezielle Zuständigkeiten im gerichtspolizeilichen Bereich
@@ -352,39 +336,79 @@ gemäss der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
 (Strafprozessordnung, StPO)7) sowie die nachfolgend aufgelisteten Fälle: *
 a * Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 bis 3 der Verordnung vom 15. Dezember
 2004 über den Vollzug des eidgenössischen Waffenrechts [Kantonale
-Waffenverordnung, KWV]8)): Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), Kriminalabteilung,
-b * Erteilung und Entzug eines Waffenscheins (Art. 1 KWV): Mitarbeiterin
-oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung,
-c * Erteilung und Entzug von Erwerbsscheinen für Sprengmittel (Art. 1 und 3
-der Verordnung vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche Stoffe [Kantonale Sprengstoffverordnung, KSprstV]9)):
-Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung,
-d * Sicherstellung von Fahrzeugen (Art. 7 der Strassenverkehrsverordnung
-vom 20. Oktober 2004 [StrVV]10)): Chefin oder Chef des Fachbereichs
-Verkehr der Abteilung Verkehr, Umwelt und Prävention,
+Waffenverordnung, KWV]8)): Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), R+DL,
+b * Erteilung und Entzug eines Waffenerwerbsscheins (Art. 1 KWV): Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, R+DL,
 7)
+8)
 
 SR 312.0
 BSG 943.511.1
-9)
-BSG 943.521
-10)
-BSG 761.111
-8)
 
 9
+c*
+
+d*
+
+e*
+f*
+g*
+
+h*
+
+i*
+
+9)
+
+152.221.141.1
+Erteilung und Entzug von Erwerbsscheinen für Sprengmittel (Art. 1 und 3
+der Verordnung vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche Stoffe [Kantonale Sprengstoffverordnung, KSprstV]9)):
+Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, R+DL,
+Sicherstellung von Fahrzeugen (Art. 7 der Strassenverkehrsverordnung
+vom 20. Oktober 2004 [StrVV]10)): Mitarbeiterinnen und Mitarbeiter der Regionalpolizei, der Kriminalabteilung (KA) und der Abteilung Verkehr, Umwelt und Prävention (VU+P) sowie der Abteilung Planung und Einsatz
+(P+E),
+Sicherstellung von anderen Gegenständen (Art. 101 des Polizeigesetzes
+vom 10. Februar 2019 [PolG]11)): Mitarbeiterinnen und Mitarbeiter der Regionalpolizei, der KA sowie der Abteilung VU+P,
+Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV) 12): Chefin oder Chef des Fachbereichs Verkehr der Abteilung VU+P,
+Erteilung und Entzug von Bewilligungen und Anerkennungen für das Erbringen von Sicherheitsdienstleistungen durch Private (Art. 2, 3 und 6 des
+Gesetzes vom 13. Juni 2018 über das Erbringen von Sicherheitsdienstleistungen durch Private [SDPG]13)): Mitarbeiterin oder Mitarbeiter des
+Fachbereichs WSG, R+DL,
+Auskunft, Einsicht, Berichtigung sowie Vernichtung im Zusammenhang
+mit Personendaten, Informationen und Akten (Art. 3 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung [EG ZSJ]14), Art. 141 des Polizeigesetzes vom 10. Februar 2019 [PolG]15), Art. 21 und 23 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG]16)): Chefin oder Chef
+Recht, R+DL,
+Videoüberwachungen an öffentlichen Orten sowie zum Schutz öffentlicher
+Gebäude und Anlagen (Art. 123 und 124 PolG): Chefin oder Chef Recht,
+R+DL,
+
+BSG 943.521
+BSG 761.111
+11)
+BSG 551.1
+12)
+SR 741.21
+13)
+BSG 551.4
+14)
+BSG 271.1
+15)
+BSG 551.1
+16)
+BSG 152.04
+10)
 
 152.221.141.1
 
-e * Sicherstellung von anderen Gegenständen (Art. 101 des Polizeigesetzes
-vom 10. Februar 2019 [PolG]11)): alle Mitarbeiterinnen und Mitarbeiter der
-Regionalpolizeien, der Kriminalabteilung und der Abteilung Verkehr, Umwelt und Prävention,
-f * Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV) 12): Chefin oder Chef des Fachbereichs Verkehr der Abteilung Verkehr, Umwelt und Prävention.
+10
+
+k*
+
+Anordnungen gemäss Artikel 251a Buchstaben b und c StPO: Mitarbeiterinnen und Mitarbeiter der Regionalpolizei, der KA sowie der Abteilungen
+VU+P und P+E.
 2
 In den nachfolgenden Fällen wird die Verfügungszuständigkeit der betreffenden Abteilung der Kantonspolizei übertragen, wobei die Polizeikommandantin
 oder der Polizeikommandant in einem Dienstbefehl festlegt, welche Mitarbeiterinnen und Mitarbeiter mit Polizeifunktion innerhalb der jeweiligen Abteilung zur
 Unterzeichnung ermächtigt sind: *
 a * Wegweisungs- und Fernhalteverfügung gemäss Artikel 83 PolG,
-b * Rayonverfügung gemäss Artikel 2 Absatz 1 Buchstabe a der Einführungsverordnung vom 14. Oktober 2009 zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen13),
+b * Rayonverfügung gemäss Artikel 2 Absatz 1 Buchstabe a der Einführungsverordnung vom 14. Oktober 2009 zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen17),
 c * Meldeauflage gemäss Artikel 2 Absatz 1 Buchstabe b der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von
 Sportveranstaltungen,
 d * Polizeigewahrsam gemäss Artikel 2 Absatz 1 Buchstabe c der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
@@ -392,24 +416,11 @@ e * vorläufige Festnahme gemäss Artikel 217 StPO,
 f * polizeilicher Gewahrsam gemäss Artikel 91 PolG.
 3
 Im Verhinderungsfall kommen die Befugnisse gemäss Absatz 1 und 2 den jeweiligen Stellvertreterinnen und Stellvertretern zu. *
-Art. 20
-BSM
+Art. 20 BSM
 1
 Wo in der Spezialgesetzgebung das BSM oder die zuständige kantonale Militärbehörde als entscheid- und verfügungszuständig bezeichnet wird, wird diese
 Zuständigkeit grundsätzlich der betroffenen Abteilung übertragen. Im Bereich
 Wehrpflichtersatz wird die Befugnis zum Erlass von Entscheiden und Verfügungen auf Stufe Fachbereich delegiert. Die Kreiskommandantin oder der Kreiskommandant bzw. deren oder dessen Stellvertretung sind berechtigt, Entscheide und Verfügungen in ihrem Zuständigkeitsbereich und im Bereich der Disziplinarstrafen zu erlassen. *
-11)
-
-BSG 551.1
-SR 741.21)
-13)
-BSG 551.212
-12)
-
-152.221.141.1
-
-10
-
 2
 
 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt, unter
@@ -417,7 +428,16 @@ Vorbehalt des Bereichs Wehrpflichtersatz, in dem der Fachbereich dafür zuständ
 3
 
 Verfügungen und Entscheide im Bereich des Submissionsverfahrens zur Erstellung von Sirenen ergehen auf Stufe Amt.
-Art. 20a * ABEV *
+17)
+
+BSG 551.212
+
+11
+
+152.221.141.1
+
+Art. 20a *
+ABEV *
 1
 Wo in der Spezialgesetzgebung das ABEV als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung
 übertragen. *
@@ -425,12 +445,11 @@ Wo in der Spezialgesetzgebung das ABEV als entscheid- und verfügungszuständig 
 
 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt. Die
 Amtsvorsteherin oder der Amtsvorsteher kann die Zuständigkeit für einzelne
-Bereiche den Abteilungsleiterinnen und den Abteilungsleitern übertragen.
+Bereiche den Abteilungsleiterinnen und den Abteilungsleitern übertragen. *
 3
 
 Im Verhinderungsfall kommen die Befugnisse gemäss Absatz 1 und 2 den jeweiligen Stellvertreterinnen und Stellvertretern zu. *
-Art. 21
-Unterschriftsberechtigung
+Art. 21 Unterschriftsberechtigung
 1
 Grundsätzlich unterzeichnen die Vorsteherinnen und Vorsteher der verfügenden und entscheidenden Behörden, im Verhinderungsfall deren Stellvertreterinnen und Stellvertreter. *
 2
@@ -440,31 +459,26 @@ Verfügungen oder Amtsberichte und eigentliche Massenverfügungen) oder führung
 3
 
 Bei Geschäften von besonderer Tragweite unterzeichnen die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinnen und die Amtsvorsteher
-sowie die Polizeikommandantin oder der Polizeikommandant auf Stufe Generalsekretariat, Amt und Kantonspolizei. Im Verhinderungsfall kommt die Befugnis deren Stellvertreterinnen und Stellvertretern zu.
+sowie die Polizeikommandantin oder der Polizeikommandant auf Stufe Generalsekretariat, Amt und Kantonspolizei. Im Verhinderungsfall kommt die Befugnis deren Stellvertreterinnen und Stellvertretern zu. *
 
 5 Übergangs- und Schlussbestimmungen
-Art. 22
-Übergangsbestimmung
+Art. 22 Übergangsbestimmung
 1
 Diese Direktionsverordnung gilt für alle zum Zeitpunkt des Inkrafttretens bestehenden Angestelltenverhältnisse und hängigen Anstellungsverfahren.
-
-11
-
-152.221.141.1
-
-Art. 23
-Inkrafttreten
+Art. 23 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
+152.221.141.1
 Bern, 28. Februar 2011
 
+12
 Der Polizei- und Militärdirektor
 Hans-Jürg Käser
 
-152.221.141.1
+13
 
-12
+152.221.141.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -687,9 +701,9 @@ BAG-Fundstelle
 16-085
 16-085
 
-13
-
 152.221.141.1
+
+14
 
 Beschluss
 16.11.2016
@@ -925,7 +939,7 @@ BAG-Fundstelle
 20-085
 20-085
 
-152.221.141.1
+15
 Beschluss
 26.08.2020
 26.08.2020
@@ -953,8 +967,27 @@ Beschluss
 26.08.2020
 04.05.2021
 04.05.2021
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
 
-14
+152.221.141.1
 Inkrafttreten
 01.10.2020
 01.10.2020
@@ -982,6 +1015,25 @@ Inkrafttreten
 01.10.2020
 01.07.2021
 01.07.2021
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
 
 Element
 Art. 13 Abs. 2
@@ -1010,6 +1062,25 @@ Art. 20a Abs. 3
 Art. 21 Abs. 1
 Art. 17 Abs. 3
 Art. 17 Abs. 4
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 6a Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
+Art. 7 Abs. 7
+Art. 7 Abs. 8
+Art. 8
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
 
 Änderung
 geändert
@@ -1038,6 +1109,25 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 20-085
@@ -1066,8 +1156,206 @@ BAG-Fundstelle
 20-085
 21-042
 21-042
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
 
-15
+152.221.141.1
+
+16
+
+Beschluss
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+
+Inkrafttreten
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+
+Element
+Art. 10 Abs. 1a
+Art. 11 Abs. 1
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13a Abs. 1
+Art. 13a Abs. 2
+Art. 13a Abs. 3
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
+Art. 19 Abs. 1, g
+Art. 19 Abs. 1, h
+Art. 19 Abs. 1, i
+Art. 19 Abs. 1, k
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 20a Abs. 2
+Art. 20a Abs. 3
+Art. 21 Abs. 1
+Art. 21 Abs. 3
+Anhang 1
+
+22.01.2025
+
+01.03.2025
+
+Anhang 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+
+BAG-Fundstelle
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+25-021
+
+17
 
 152.221.141.1
 
@@ -1081,20 +1369,28 @@ Art. 1 Abs. 1
 Art. 2
 Art. 3
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 4
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 1
+Art. 4 Abs. 1
 Art. 4 Abs. 1a
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
 Art. 4 Abs. 1b
 Art. 4 Abs. 2
 Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 Art. 6
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6a
+Art. 6a Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1, b
 Art. 7 Abs. 1, f
@@ -1107,14 +1403,6 @@ Art. 7 Abs. 1, n
 Art. 7 Abs. 1, o
 Art. 7 Abs. 2
 Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 4
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 7 Abs. 5
-Art. 7 Abs. 6
-Art. 7 Abs. 6
 
 Beschluss
 28.02.2011
@@ -1125,20 +1413,28 @@ Beschluss
 06.12.2013
 06.12.2013
 06.12.2013
+22.01.2025
 26.08.2020
 06.12.2013
 08.06.2016
 08.06.2016
 16.11.2016
+22.01.2025
 16.11.2016
+22.01.2025
 16.11.2016
+22.01.2025
 16.11.2016
 06.12.2013
+22.01.2025
+22.01.2025
 06.12.2013
 06.12.2013
 16.11.2016
+22.01.2025
 26.08.2020
 26.08.2020
+22.01.2025
 26.08.2020
 26.08.2020
 16.11.2016
@@ -1150,14 +1446,6 @@ Beschluss
 26.08.2020
 26.08.2020
 06.12.2013
-26.08.2020
-26.08.2020
-06.12.2013
-16.11.2016
-26.08.2020
-16.11.2016
-26.08.2020
-16.11.2016
 26.08.2020
 
 Inkrafttreten
@@ -1169,20 +1457,28 @@ Inkrafttreten
 01.02.2014
 01.02.2014
 01.02.2014
+01.03.2025
 01.10.2020
 01.02.2014
 01.08.2016
 01.08.2016
 01.01.2017
+01.03.2025
 01.01.2017
+01.03.2025
 01.01.2017
+01.03.2025
 01.01.2017
 01.02.2014
+01.03.2025
+01.03.2025
 01.02.2014
 01.02.2014
 01.01.2017
+01.03.2025
 01.10.2020
 01.10.2020
+01.03.2025
 01.10.2020
 01.10.2020
 01.01.2017
@@ -1194,14 +1490,6 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.02.2014
-01.10.2020
-01.10.2020
-01.02.2014
-01.01.2017
-01.10.2020
-01.01.2017
-01.10.2020
-01.01.2017
 01.10.2020
 
 Änderung
@@ -1214,12 +1502,6 @@ aufgehoben
 Titel geändert
 geändert
 geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 Titel geändert
 Titel geändert
@@ -1227,6 +1509,20 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -1238,14 +1534,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
@@ -1257,20 +1545,28 @@ BAG-Fundstelle
 14-12
 14-12
 14-12
+25-021
 20-085
 14-12
 16-043
 16-043
 16-085
+25-021
 16-085
+25-021
 16-085
+25-021
 16-085
 14-12
+25-021
+25-021
 14-12
 14-12
 16-085
+25-021
 20-085
 20-085
+25-021
 20-085
 20-085
 16-085
@@ -1282,185 +1578,397 @@ BAG-Fundstelle
 20-085
 20-085
 14-12
-20-085
-20-085
-14-12
-16-085
-20-085
-16-085
-20-085
-16-085
 20-085
 
 152.221.141.1
 Element
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 4
+Art. 7 Abs. 4
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 5
+Art. 7 Abs. 5
+Art. 7 Abs. 6
+Art. 7 Abs. 6
+Art. 7 Abs. 6
 Art. 7 Abs. 7
+Art. 7 Abs. 7
+Art. 7 Abs. 8
+Art. 8
 Art. 8
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 10
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 1a
 Art. 10 Abs. 1a
 Art. 10 Abs. 2
 Art. 11
 Art. 11
+Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
+Art. 11 Abs. 3
 Art. 12
+Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 13
 Art. 13 Abs. 1
 Art. 13 Abs. 1
+
+18
+Beschluss
+22.01.2025
+26.08.2020
+22.01.2025
+06.12.2013
+16.11.2016
+26.08.2020
+22.01.2025
+16.11.2016
+26.08.2020
+22.01.2025
+16.11.2016
+26.08.2020
+22.01.2025
+26.08.2020
+22.01.2025
+22.01.2025
+26.08.2020
+22.01.2025
+26.08.2020
+22.01.2025
+26.08.2020
+22.01.2025
+26.08.2020
+08.06.2016
+26.08.2020
+08.06.2016
+16.11.2016
+22.01.2025
+16.11.2016
+22.01.2025
+26.08.2020
+06.12.2013
+26.08.2020
+22.01.2025
+26.08.2020
+06.12.2013
+22.01.2025
+26.08.2020
+16.11.2016
+26.08.2020
+22.01.2025
+26.08.2020
+26.08.2020
+06.12.2013
+16.11.2016
+
+Inkrafttreten
+01.03.2025
+01.10.2020
+01.03.2025
+01.02.2014
+01.01.2017
+01.10.2020
+01.03.2025
+01.01.2017
+01.10.2020
+01.03.2025
+01.01.2017
+01.10.2020
+01.03.2025
+01.10.2020
+01.03.2025
+01.03.2025
+01.10.2020
+01.03.2025
+01.10.2020
+01.03.2025
+01.10.2020
+01.03.2025
+01.10.2020
+01.08.2016
+01.10.2020
+01.08.2016
+01.01.2017
+01.03.2025
+01.01.2017
+01.03.2025
+01.10.2020
+01.02.2014
+01.10.2020
+01.03.2025
+01.10.2020
+01.02.2014
+01.03.2025
+01.10.2020
+01.01.2017
+01.10.2020
+01.03.2025
+01.10.2020
+01.10.2020
+01.02.2014
+01.01.2017
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+25-021
+20-085
+25-021
+14-12
+16-085
+20-085
+25-021
+16-085
+20-085
+25-021
+16-085
+20-085
+25-021
+20-085
+25-021
+25-021
+20-085
+25-021
+20-085
+25-021
+20-085
+25-021
+20-085
+16-043
+20-085
+16-043
+16-085
+25-021
+16-085
+25-021
+20-085
+14-12
+20-085
+25-021
+20-085
+14-12
+25-021
+20-085
+16-085
+20-085
+25-021
+20-085
+20-085
+14-12
+16-085
+
+19
+Element
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 13a
 Art. 13a
 Art. 13a Abs. 1
+Art. 13a Abs. 1
 Art. 13a Abs. 2
+Art. 13a Abs. 2
+Art. 13a Abs. 3
 Art. 13a Abs. 3
 Art. 15
 Art. 16 Abs. 1
 Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, b
 Art. 19 Abs. 1, b
+Art. 19 Abs. 1, b
 Art. 19 Abs. 1, c
 Art. 19 Abs. 1, c
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
 
-16
+152.221.141.1
 Beschluss
+22.01.2025
 26.08.2020
-26.08.2020
-26.08.2020
-26.08.2020
-26.08.2020
-08.06.2016
-26.08.2020
-08.06.2016
-16.11.2016
-16.11.2016
-26.08.2020
+22.01.2025
 06.12.2013
 26.08.2020
 26.08.2020
-06.12.2013
+22.01.2025
 26.08.2020
-16.11.2016
+22.01.2025
 26.08.2020
-26.08.2020
-26.08.2020
-06.12.2013
-16.11.2016
-26.08.2020
-06.12.2013
-26.08.2020
-26.08.2020
-26.08.2020
-26.08.2020
+22.01.2025
 16.11.2016
 16.11.2016
 26.08.2020
+22.01.2025
 06.12.2013
+22.01.2025
 06.12.2013
 04.05.2021
+22.01.2025
 04.05.2021
+22.01.2025
 06.12.2013
 16.11.2016
 26.08.2020
+22.01.2025
 06.12.2013
 16.11.2016
 26.08.2020
+22.01.2025
 16.11.2016
 26.08.2020
+22.01.2025
 16.11.2016
 26.08.2020
+22.01.2025
+06.12.2013
+16.11.2016
+26.08.2020
+22.01.2025
+06.12.2013
+16.11.2016
+26.08.2020
+22.01.2025
+06.12.2013
 
 Inkrafttreten
+01.03.2025
 01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.08.2016
-01.10.2020
-01.08.2016
-01.01.2017
-01.01.2017
-01.10.2020
+01.03.2025
 01.02.2014
 01.10.2020
 01.10.2020
-01.02.2014
+01.03.2025
 01.10.2020
-01.01.2017
+01.03.2025
 01.10.2020
-01.10.2020
-01.10.2020
-01.02.2014
-01.01.2017
-01.10.2020
-01.02.2014
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
+01.03.2025
 01.01.2017
 01.01.2017
 01.10.2020
+01.03.2025
 01.02.2014
+01.03.2025
 01.02.2014
 01.07.2021
+01.03.2025
 01.07.2021
+01.03.2025
 01.02.2014
 01.01.2017
 01.10.2020
+01.03.2025
 01.02.2014
 01.01.2017
 01.10.2020
+01.03.2025
 01.01.2017
 01.10.2020
+01.03.2025
 01.01.2017
 01.10.2020
+01.03.2025
+01.02.2014
+01.01.2017
+01.10.2020
+01.03.2025
+01.02.2014
+01.01.2017
+01.10.2020
+01.03.2025
+01.02.2014
 
 Änderung
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1468,9 +1976,26 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
+geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1483,65 +2008,64 @@ geändert
 geändert
 
 BAG-Fundstelle
+25-021
 20-085
-20-085
-20-085
-20-085
-20-085
-16-043
-20-085
-16-043
-16-085
-16-085
-20-085
+25-021
 14-12
 20-085
 20-085
-14-12
+25-021
 20-085
-16-085
+25-021
 20-085
-20-085
-20-085
-14-12
-16-085
-20-085
-14-12
-20-085
-20-085
-20-085
-20-085
+25-021
 16-085
 16-085
 20-085
+25-021
 14-12
+25-021
 14-12
 21-042
+25-021
 21-042
+25-021
 14-12
 16-085
 20-085
+25-021
 14-12
 16-085
 20-085
+25-021
 16-085
 20-085
+25-021
 16-085
 20-085
-
-17
+25-021
+14-12
+16-085
+20-085
+25-021
+14-12
+16-085
+20-085
+25-021
+14-12
 
 152.221.141.1
 
+20
+
 Element
-Art. 19 Abs. 1, d
-Art. 19 Abs. 1, d
-Art. 19 Abs. 1, d
-Art. 19 Abs. 1, e
-Art. 19 Abs. 1, e
-Art. 19 Abs. 1, e
 Art. 19 Abs. 1, f
 Art. 19 Abs. 1, f
+Art. 19 Abs. 1, g
+Art. 19 Abs. 1, h
+Art. 19 Abs. 1, i
+Art. 19 Abs. 1, k
+Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 2, a
 Art. 19 Abs. 2, b
@@ -1551,24 +2075,28 @@ Art. 19 Abs. 2, e
 Art. 19 Abs. 2, f
 Art. 19 Abs. 3
 Art. 20 Abs. 1
+Art. 20 Abs. 1
 Art. 20a
 Art. 20a
 Art. 20a Abs. 1
+Art. 20a Abs. 2
+Art. 20a Abs. 3
 Art. 20a Abs. 3
 Art. 21 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 3
 Anhang 1
 Anhang 1
 
 Beschluss
-06.12.2013
+26.08.2020
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
+22.01.2025
 16.11.2016
-26.08.2020
-06.12.2013
-16.11.2016
-26.08.2020
-06.12.2013
-26.08.2020
-16.11.2016
+22.01.2025
 26.08.2020
 26.08.2020
 26.08.2020
@@ -1577,24 +2105,28 @@ Beschluss
 26.08.2020
 26.08.2020
 16.11.2016
+22.01.2025
 06.12.2013
 26.08.2020
 26.08.2020
+22.01.2025
 26.08.2020
+22.01.2025
 26.08.2020
+22.01.2025
+22.01.2025
 06.12.2013
 16.11.2016
 
 Inkrafttreten
-01.02.2014
+01.10.2020
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
 01.01.2017
-01.10.2020
-01.02.2014
-01.01.2017
-01.10.2020
-01.02.2014
-01.10.2020
-01.01.2017
+01.03.2025
 01.10.2020
 01.10.2020
 01.10.2020
@@ -1603,27 +2135,41 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.01.2017
+01.03.2025
 01.02.2014
 01.10.2020
 01.10.2020
+01.03.2025
 01.10.2020
+01.03.2025
 01.10.2020
+01.03.2025
+01.03.2025
 01.02.2014
 01.01.2017
 
+Anhang 1
+
+22.01.2025
+
+01.03.2025
+
+Anhang 2
 Anhang 2
 
 16.11.2016
+22.01.2025
 
 01.01.2017
+01.03.2025
 
 Änderung
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1640,232 +2186,233 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Name und Inhalt
+geändert
 eingefügt
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
+20-085
+25-021
+25-021
+25-021
+25-021
+25-021
+16-085
+25-021
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+16-085
+25-021
+14-12
+20-085
+20-085
+25-021
+20-085
+25-021
+20-085
+25-021
+25-021
 14-12
 16-085
-20-085
-14-12
+25-021
 16-085
-20-085
-14-12
-20-085
-16-085
-20-085
-20-085
-20-085
-20-085
-20-085
-20-085
-20-085
-16-085
-14-12
-20-085
-20-085
-20-085
-20-085
-14-12
-16-085
-16-085
+25-021
 
 1
 
 152.221.141.1-A1
 
 Anhang 1 zu Artikel 10 Absatz 1
-(Stand 01.01.2017)
+(Stand 01.03.2025)
 
 Finanzkompetenzen des AJV
 Neue einmalige Ausgaben
-
-Amtsvorsteher oder
-Amtsvorsteherin bzw.
-seine oder
-ihre Stellvertretung
 
 bis CHF
 50‘000
 bis CHF
 100‘000
-
-Information
-
 bis CHF
 200‘000
-
-Entscheid
-
 Neue wiederkehrende
 Ausgaben
-
-Amtsvorsteher oder
-Amtsvorsteherin bzw.
-seine oder
-ihre Stellvertretung
 
 bis CHF
 25‘000
 bis CHF
 50‘000
+bis CHF
+100‘000
 
-Information
-
-Chef/Chefin
-Geschäftsfeld
-oder dessen
-bzw. deren
+Amtsvorsteherin oder
+Amtsvorsteher bzw. ihre
+oder seine
 Stellvertretung
 
-Chef/Chefin
-Geschäftsbereich oder
-dessen bzw.
-deren Stellvertretung
-
-Geschäftsfeld
-Ressourcen
-
 Information
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Information
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Entscheid
 
 Entscheid
 
 Information
-
 Entscheid
 
 Information
-
 Information
 
-Chef/Chefin
-Geschäftsfeld
-oder dessen
-bzw. deren
+Entscheid
+
+Amtsvorsteherin oder
+Amtsvorsteher bzw. ihre
+oder seine
 Stellvertretung
 
-Chef/Chefin
-Geschäftsbereich oder
-dessen bzw.
-deren Stellvertretung
+Geschäftsfeld
+Management,
+Services &
+Entwicklung
+
+Information
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Information
+Entscheid
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Entscheid
 
 Geschäftsfeld
-Ressourcen
+Management,
+Services &
+Entwicklung
 
 Information
-
-Entscheid
-
 Information
-
-Entscheid
-
 Information
 
 2
 
 152.221.141.1-A1
-
-bis CHF
-100‘000
-
-Entscheid
-
 Gebundene
 einmalige
 Ausgaben
-
-Amtsvorsteher oder
-Amtsvorsteherin bzw.
-seine oder
-ihre Stellvertretung
 
 bis CHF
 100‘000
 bis CHF
 250‘000
-
-Information
-
 bis CHF
 500‘000
-
-Entscheid
-
 Gebundene
 wiederkehrende Ausgaben
-
-Amtsvorsteher oder
-Amtsvorsteherin bzw.
-seine oder
-ihre Stellvertretung
 
 bis CHF
 50‘000
 bis CHF
 100‘000
-
-Information
-
 bis CHF
 200‘000
 
-Entscheid
-
-Information
-
-Chef/Chefin
-Geschäftsfeld
-oder dessen
-bzw. deren
+Amtsvorsteherin oder
+Amtsvorsteher bzw. ihre
+oder seine
 Stellvertretung
 
-Chef/Chefin
-Geschäftsbereich oder
-dessen bzw.
-deren Stellvertretung
-
-Geschäftsfeld
-Ressourcen
-
 Information
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Information
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Entscheid
 
 Entscheid
 
 Information
-
 Entscheid
 
 Information
-
 Information
 
-Chef/Chefin
-Geschäftsfeld
-oder dessen
-bzw. deren
+Entscheid
+
+Amtsvorsteherin oder
+Amtsvorsteher bzw. ihre
+oder seine
 Stellvertretung
 
-Chef/Chefin
-Geschäftsbereich oder
-dessen bzw.
-deren Stellvertretung
+Geschäftsfeld
+Management,
+Services &
+Entwicklung
+
+Information
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Information
+Entscheid
+
+Chefin oder
+Chef Geschäftsfeld
+bzw. ihre
+oder seine
+Stellvertretung
+Entscheid
 
 Geschäftsfeld
-Ressourcen
+Management,
+Services &
+Entwicklung
 
 Information
-
-Entscheid
-
 Information
-
-Entscheid
-
-Information
-
 Information
 
 1
