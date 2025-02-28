@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordinance of 1 July 2020 on Clinical Trials with Medical Devices (CTO-MedD)"
 short: "CTO-MedD"
 lang: "en"
-version: "2024-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/en/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-en-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20250301/en/xml/fedlex-data-admin-ch-eli-cc-2020-553-20250301-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Clinical Trials of Medical Devices
 
 (ClinO-MD)
 
-of 1 July 2020 (Status as of 17 December 2024)
+of 1 July 2020 (Status as of 1 March 2025)
 
 The Swiss Federal Council,
 
@@ -505,18 +505,26 @@ For category C clinical trials, the notifications and reports specified in Artic
 
 <sup>2</sup> The investigator must retain all documents required to identify and provide post-trial care to participants, as well as all other original data, for at least ten years after the completion or premature termination of the clinical trial. The retention period for implantable devices is at least 15 years.
 
-# Chapter 5 Transparency
+# Chapter 5 Registration and Publication<sup>[^89]</sup>
 
-###### Art. 41[^89] Registration
+###### Art. 41[^90] Registration and data to be entered
 
-The sponsor must register clinical trials in accordance with Articles 64, 65 paragraphs 1 and 3, and Articles 66 and 67 ClinO[^90].
+<sup>1</sup> The sponsor must register clinical trials in accordance with Article 64 paragraphs 1, 2, 3 and 4 and Article 66 ClinO<sup>[^91]</sup> and enter the relevant data.
 
-###### Art. 42[^91] Publication of results
+<sup>2</sup> The data to be entered under paragraph 1 shall be automatically published no later than six months after approval has been granted for the clinical trial on the portal specified in Article 67 ClinO.
 
-The sponsor must publish the results of clinical trials in a recognised register in accordance with Article 64 paragraph 1 ClinO[^92] within the following periods:
+###### Art. 42[^92] Publication of results<sup>[^93]</sup>
+
+<sup>1</sup>
+
+The sponsor must ensure that a summary of the trial results is entered and published in a recognised registry as specified in Article 64 paragraph 1 letter a or b ClinO[^94] within the following period:<sup>[^95]</sup>
 
 - a. for completed clinical trials of devices that already bear a conformity marking and were used in accordance with the instructions for use, or in the event of a premature termination or interruption of a clinical trial: immediately after submitting the final report in accordance with Article 37;
 - b. for all other completed clinical trials: at the latest before the device is placed on the market or one year after submitting the final report in accordance with Article 37 if the device has not been placed on the market by this point in time.
+
+<sup>2</sup> For the purpose of publication on the portal specified in Article 67 ClinO, the sponsor must additionally ensure that, within the period specified in paragraph 1, a lay summary of the trial results in accordance with Annex 5 number 2.15 ClinO is entered in the cantonal information system; the entry must be made at least in those national languages of Switzerland in which persons were recruited.<sup>[^96]</sup>
+
+<sup>3</sup> If publication in accordance with paragraphs 1 and 2 is not possible within the specified period for scientific reasons, the sponsor must explain this in the application documents and indicate when publication will take place.<sup>[^97]</sup>
 
 # Chapter 6 Final Provisions
 
@@ -528,7 +536,7 @@ The Federal Department of Home Affairs may update Annex 1 in line with internati
 
 The amendment of other legislation is regulated in Annex 2.
 
-###### Art. 45[^93] Information on directly applicable legal acts of the European Commission
+###### Art. 45[^98] Information on directly applicable legal acts of the European Commission
 
 Swissmedic shall provide on its website information on legal acts of the European Commission that, under the terms of this Ordinance, are directly applicable in Switzerland in the version binding on the Member States of the European Union.
 
@@ -538,15 +546,15 @@ Swissmedic shall provide on its website information on legal acts of the Europea
 
 <sup>2</sup>
 
-For the purposes of enforcing this Ordinance, and particularly in providing electronic forms and aids to enforcement, Swissmedic and the ethics committees shall comply with the implementing acts and delegated acts adopted by the European Commission under Articles 70, 78 and 81 EU-MDR[^94] and Articles 66, 74 and 77 EU-IVDR[^95], specifically in reference to:[^96]
+For the purposes of enforcing this Ordinance, and particularly in providing electronic forms and aids to enforcement, Swissmedic and the ethics committees shall comply with the implementing acts and delegated acts adopted by the European Commission under Articles 70, 78 and 81 EU-MDR[^99] and Articles 66, 74 and 77 EU-IVDR[^100], specifically in reference to:[^101]
 
 - a. harmonised electronic forms for applications for clinical trials and their assessment, procedures to be performed by ethics committees and Swissmedic and for the coordinated assessment procedure;
 - b. harmonised electronic forms for substantial modifications;
 - c. harmonised electronic forms for reporting serious adverse events and device deficiencies;
 - d. the exchange of information between the Member States and Switzerland in the course of communication of intended measures, the premature termination of a clinical trial for reasons of safety, the withdrawal of an application and refusal to approve a clinical trial;
 - e. deadlines for reporting serious adverse events and device deficiencies that are notifiable by virtue of their gravity;
-- f.[^97] the requirements of Chapter II of Annex XV to EU-MDR and Chapter I of Annex XIV to EU-IVDR;
-- g.[^98] ...
+- f.[^102] the requirements of Chapter II of Annex XV to EU-MDR and Chapter I of Annex XIV to EU-IVDR;
+- g.[^103] ...
 
 ###### Art. 47 Cooperation with the European Commission and authorities of the contracting states
 
@@ -558,25 +566,25 @@ For the purposes of enforcing this Ordinance, and particularly in providing elec
 
 <sup>1</sup> Approvals for clinical trials of devices issued by the competent ethics committee and Swissmedic prior to the entry into force of this Ordinance shall remain valid until their expiry date.
 
-<sup>2</sup> The results of clinical trials of devices that are still in progress when this Ordinance enters into force have to be published in a recognised register in accordance with Article 64 paragraph 1 ClinO[^99] within the deadlines specified in Article 42.
+<sup>2</sup> The results of clinical trials of devices that are still in progress when this Ordinance enters into force have to be published in a recognised register in accordance with Article 64 paragraph 1 ClinO[^104] within the deadlines specified in Article 42.
 
 <sup>3</sup> Where clinical trials in accordance with paragraph 1 undergo substantial modifications, the sponsor must apply for categorisation under Article 6 at the same time.
 
-###### Art. 48a[^100] Transitional provisions for performance studies approved prior to the entry into force of the amendment of 4 May 2022
+###### Art. 48a[^105] Transitional provisions for performance studies approved prior to the entry into force of the amendment of 4 May 2022
 
 If a clinical trial in accordance with Article 48 is a performance study, in the event of substantial modifications, the sponsor must also simultaneously apply for a categorisation in accordance with Article 6*a*.
 
-###### Art. 48b<sup>[^101]</sup> Transitional provisions to the Amendment of 7 June 2024
+###### Art. 48b<sup>[^106]</sup> Transitional provisions to the Amendment of 7 June 2024
 
-For clinical trials of devices authorised before the Amendment of 7 June 2024 comes into force, with regard to liability and coverage requirements, Article 10 paragraphs 1 letter c in the version of 26 May 2022[^102] and 2 and Articles 11–14 ClinO in the version of 1 January 2014[^103] apply. If approval for the clinical trial was granted for a limited period, these requirements are governed by the amended law when the approval is renewed.[^104]
+For clinical trials of devices authorised before the Amendment of 7 June 2024 comes into force, with regard to liability and coverage requirements, Article 10 paragraphs 1 letter c in the version of 26 May 2022[^107] and 2 and Articles 11–14 ClinO in the version of 1 January 2014[^108] apply. If approval for the clinical trial was granted for a limited period, these requirements are governed by the amended law when the approval is renewed.[^109]
 
-###### Art. 49[^105]
+###### Art. 49[^110]
 
 ###### Art. 50 Commencement
 
 <sup>1</sup> Subject to the exceptions in paragraph 2, this Ordinance comes into force on 26 May 2021.
 
-<sup>2</sup> ...[^106]
+<sup>2</sup> ...[^111]
 
 Annex 1
 
@@ -587,7 +595,7 @@ Annex 1
 ## 1 Application documents for category A clinical trials
 
 - 1.1
-  The application documents specified in Chapter II of Annex XV to EU-MDR[^107] or Chapter I of Annex XIV and Section 2.3.2 letter c of Annex XIII to EU-IVDR[^108], taking account of the amendments to these Annexes adopted by the European Commission by means of delegated acts on the basis of Article 70 EU-MDR and Article 66 EU-IVDR, must be submitted, including:
+  The application documents specified in Chapter II of Annex XV to EU-MDR[^112] or Chapter I of Annex XIV and Section 2.3.2 letter c of Annex XIII to EU-IVDR[^113], taking account of the amendments to these Annexes adopted by the European Commission by means of delegated acts on the basis of Article 70 EU-MDR and Article 66 EU-IVDR, must be submitted, including:
   - a. the following specification with reference to Chapter II Sections 1.1 and 3.1.2 of Annex XV to EU-MDR and Chapter I Section 1.1 of Annex XIV to EU-IVDR: name, address and contact details of the sponsor and, where the sponsor is not domiciled or does not have a place of business in Switzerland, its agent in Switzerland;
   - b. the following information in addition to that required by Chapter II Section 3.1 of Annex XV to EU-MDR and Section 2.3.2 letter c of Annex XIII to EU-IVDR for multi-centre clinical trials in Switzerland: name, address and contact details of the coordinating investigator in Switzerland.
 - 1.1bis For clinical trials that are also being conducted or are due to be conducted in EU or EEA states, any opinions of the relevant foreign ethics committee on the clinical trial must also be submitted, including any conditions and the reasons for these conditions.
@@ -616,14 +624,14 @@ Annex 1
 For clinical trials of devices capable of emitting ionising radiation and for accompanying examinations involving ionising radiation (Art. 14 para. 1), the following additional information and documents must be submitted:
 
 - a. Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- b. the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^109].
+- b. the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^114].
 
 ## 5 Additional application documents for category C clinical trials of devices capable of emitting ionising radiation and for clinical trials which include accompanying examinations involving ionising radiation and require an opinion from the FOPH in accordance with Article 14 paragraph 2
 
 For category C clinical trials of devices capable of emitting ionising radiation (Art. 18) and for accompanying examinations involving ionising radiation which require an opinion from the FOPH in accordance with Article 14 paragraph 2, the following information must be submitted in addition to the information listed under number 4:
 
 - 5.1
-  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^110]</sup>. This comprises:
+  Information specified in the FOPH form for clinical trials involving radiopharmaceuticals or radiolabelled compounds<sup>[^115]</sup>. This comprises:
   - a. information on the properties, and in particular on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity,
   - b. information on the effective dose and on organ doses,
   - c. for authorised radiopharmaceuticals: the prescribing information,
@@ -639,7 +647,7 @@ Annex 2
 
 The following are amended as follows:
 
-...[^111]
+...[^116]
 
 [^1]: SR 810.30
 [^2]: SR 812.21
@@ -729,26 +737,31 @@ The following are amended as follows:
 [^86]: Amended by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 323).
 [^87]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 323).
 [^88]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 323).
-[^89]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^90]: SR 810.305
-[^91]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^92]: SR 810.305
-[^93]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^94]: See the footnote to Art. 4 para. 1 let. a.
-[^95]: See the footnote to Art. 2a para. 3.
-[^96]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^97]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^98]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^99]: SR 810.305
-[^100]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^101]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 323).
-[^102]: AS 2022 294
-[^103]: SR 810.305; AS 2013 3407
-[^104]: Correction of 17 Dec. 2024 (AS 2024 779).
-[^105]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^106]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^107]: See the footnote to Art. 4 para. 1 let. a.
-[^108]: See the footnote to Art. 2a para. 3.
-[^109]: SR 814.50
-[^110]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
-[^111]: The amendments may be consulted under AS 2020 3033.
+[^89]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 323).
+[^90]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 323).
+[^91]: SR 810.305
+[^92]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^93]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 323).
+[^94]: SR 810.305
+[^95]: Amended by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 323).
+[^96]: Inserted by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 323).
+[^97]: Inserted by No I of the O of 7 June 2024, in force since 1 March 2025 (AS 2024 323).
+[^98]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^99]: See the footnote to Art. 4 para. 1 let. a.
+[^100]: See the footnote to Art. 2a para. 3.
+[^101]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^102]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^103]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^104]: SR 810.305
+[^105]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^106]: Inserted by No I of the O of 7 June 2024, in force since 1 Nov. 2024 (AS 2024 323).
+[^107]: AS 2022 294
+[^108]: SR 810.305; AS 2013 3407
+[^109]: Correction of 17 Dec. 2024 (AS 2024 779).
+[^110]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^111]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^112]: See the footnote to Art. 4 para. 1 let. a.
+[^113]: See the footnote to Art. 2a para. 3.
+[^114]: SR 814.50
+[^115]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^116]: The amendments may be consulted under AS 2020 3033..
