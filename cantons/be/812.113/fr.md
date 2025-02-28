@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.113"
 title: "Direktionsverordnung über die Spitalversorgung"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/242833/fr"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/253889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33706"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les soins hospitaliers (ODSH)
-du 23.11.2021 (état au 01.01.2023)
+du 23.11.2021 (état au 01.03.2025)
 
 Le directeur de la santé, des affaires sociales et de l’intégration du canton de
 Berne,
@@ -23,8 +23,7 @@ vu l’article 27b, alinéa 1, l’article 31c, alinéa 3, l’article 31e, alin
 alinéa 1, l’article 33, alinéa 3, l’article 34, alinéa 2, l’article 35, alinéa 3 et l’article 48, alinéa 1 de l’ordonnance du 23 octobre 2013 sur les soins hospitaliers
 (OSH)1), *
 arrête:
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance de Direction règle
 a
@@ -34,8 +33,7 @@ b
 les paramètres régissant la formation et le perfectionnement dans les professions de la santé non universitaires,
 c * la nature et le volume des données à livrer par les fournisseurs de prestations ainsi que la date de leur remise,
 d * les disciplines médicales dans lesquelles l’offre est considérée comme insuffisante dans le cadre de la formation postgrade en médecine.
-Art. 2
-Coûts d’exploitation normatifs dans le domaine du sauvetage
+Art. 2 Coûts d’exploitation normatifs dans le domaine du sauvetage
 1
 Les coûts d’exploitation normatifs s’élèvent à 1'714'969 francs par an et par
 équipe de sauvetage. *
@@ -57,10 +55,8 @@ RSB 521.1
 
 2
 
-Art. 3
-
-Formation et perfectionnement dans les professions de la santé
-non universitaires
+Art. 3 Formation et perfectionnement dans les professions de la santé non
+universitaires
 1
 L’annexe 1 règle les professions de la santé non universitaires pour lesquelles les fournisseurs de prestations participent à la formation et au perfectionnement.
 2
@@ -75,8 +71,7 @@ les professions de la santé non universitaires.
 
 L’annexe 4 règle les indemnités applicables à chaque formation et chaque
 perfectionnement dans les professions de la santé non universitaires.
-Art. 4
-Remise des données par les fournisseurs de prestations
+Art. 4 Remise des données par les fournisseurs de prestations
 1
 Les fournisseurs de prestations hospitalières et les maisons de naissance remettent à l’Office de la santé (ODS) les données selon l’annexe 5.
 2
@@ -87,10 +82,8 @@ selon l’annexe 6.
 
 Les fournisseurs de prestations transmettent à l’ODS les données requises
 selon les chiffres 1 et 5 à 9 de l’annexe 5 par le biais de la plateforme électronique mise à leur disposition par l'ODS.
-Art. 4a *
-
-Disciplines médicales dans lesquelles l’offre est insuffisante dans
-le cadre de la formation postgrade en médecine
+Art. 4a * Disciplines médicales dans lesquelles l’offre est insuffisante dans le
+cadre de la formation postgrade en médecine
 1
 Sont considérées comme disciplines médicales dans lesquelles l’offre est insuffisante pour ce qui est de l’indemnisation de la prestation de formation postgrade selon l’article 31c OSH
 a
@@ -115,8 +108,7 @@ la psychiatrie et psychothérapie d’enfants et d’adolescents.
 
 812.113
 
-Art. 5
-Entrée en vigueur
+Art. 5 Entrée en vigueur
 1
 La présente ordonnance de Direction entre en vigueur le 1er janvier 2022.
 
@@ -137,6 +129,7 @@ Décision
 06.12.2022
 06.12.2022
 06.12.2022
+09.12.2024
 
 Entrée en vigueur
 01.01.2022
@@ -146,6 +139,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2025
 
 Elément
 
@@ -160,6 +154,7 @@ Art. 1 al. 1, d
 Art. 2 al. 1
 Art. 4a
 Annexe 5
+Annexe 5
 
 première version
 modifié
@@ -167,6 +162,7 @@ modifié
 introduit
 modifié
 introduit
+Contenu modifié
 Contenu modifié
 
 21-126
@@ -176,6 +172,7 @@ Contenu modifié
 22-116
 22-116
 22-116
+25-007
 
 5
 
@@ -193,6 +190,7 @@ Art. 1 al. 1, d
 Art. 2 al. 1
 Art. 4a
 Annexe 5
+Annexe 5
 
 23.11.2021
 06.12.2022
@@ -201,6 +199,7 @@ Annexe 5
 06.12.2022
 06.12.2022
 06.12.2022
+09.12.2024
 
 Entrée en vigueur
 01.01.2022
@@ -210,6 +209,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2025
 
 Modification
 
@@ -222,6 +222,7 @@ introduit
 modifié
 introduit
 Contenu modifié
+Contenu modifié
 
 21-126
 22-116
@@ -230,6 +231,7 @@ Contenu modifié
 22-116
 22-116
 22-116
+25-007
 
 1
 
@@ -585,9 +587,9 @@ en CHF
 812.113-A5
 
 Annexe 5 à l’article 4, alinéa 1
-(état au 01.01.2023)
-Les fournisseurs de prestations hospitalières et les maisons de naissance remettent les
-données suivantes à l’Office de la santé (ODS):
+(état au 01.03.2025)
+Les fournisseurs de prestations hospitalières et les maisons de naissance
+remettent les données suivantes à l’Office de la santé (ODS):
 Fournisseurs Données concernant les Fréquence et
 de prestations soins hospitaliers
 délai
@@ -596,6 +598,13 @@ Forme
 
 Base légale
 
+par voie
+électronique,
+via la plateforme
+SpiGes1
+
+art. 127 LSH2
+
 1 Fournisseurs de statistique des hôpitaux
 prestations
 selon les consignes de la
@@ -603,11 +612,10 @@ hospitalières et DSSI
 maisons de
 naissance
 
-annuelle, trois
-par voie
-art. 84a, al. 1,
-mois après la fin électronique, via la lit. f LAMal2
-de l’année civile plateforme SDEP1
+annuelle,
+trois mois après
+la fin de l’année
+civile
 
 2 Fournisseurs de rapport de gestion
 prestations
@@ -616,20 +624,20 @@ hospitalières et - comptes annuels:
 maisons de
 - bilan
 naissance
-- compte de résultats
+- compte de résultat
 - tableau des flux de
 trésorerie
 - état du capital propre
 - annexe
 - rapport annuel
 
-annuelle, six
+annuelle,
 par voie
-mois après la fin électronique
-de l’exercice
+six mois après la électronique
+fin de l’exercice
 comptable
 
-art. 127 LSH3
+art. 127 LSH
 
 3 Fournisseurs de données relatives aux
 prestations
@@ -638,44 +646,80 @@ hospitalières et consignes de l’ODS
 maisons de
 naissance
 
-trimestrielle, un par voie
-mois après la fin électronique
-du trimestre
+trimestrielle,
+par voie
+20 jours après la électronique
+fin du trimestre
 
 art. 127 LSH
 
-4 Fournisseurs de factures groupée selon les annuelle, selon
+4 Fournisseurs de factures groupée selon les annuelle,
 prestations
 consignes de l’ODS
-mandat
+selon mandat
 hospitalières et
 maisons de
 naissance
-5 Fournisseurs de statistique médicale des
-prestations
-hôpitaux selon les
-hospitalières et consignes de la DSSI
-maisons de
-naissance
-
-1
 
 par voie
 électronique
 
-annuelle, trois
-par voie
-art. 84a, al. 1,
-mois après la fin électronique, via la lit. f LAMal
-de l’année civile plateforme SDEP
+art. 127 LSH
 
-Plateforme pour le relevé des données hospitalières
-Loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal; RS 832.10)
-3
-Loi du 13 juin 2013 sur les soins hospitaliers (LSH; RSB 812.11)
-2
+5 Fournisseurs de enquête SpiGes selon les
+prestations
+consignes de la DSSI
+hospitalières et
+maisons de
+naissance
+
+annuelle,
+trois mois après
+la fin de l’année
+civile
+
+par voie
+électronique,
+via la plateforme
+SpiGes
 
 art. 127 LSH
+
+6 …
+
+…
+
+…
+
+…
+
+…
+
+7 …
+
+…
+
+…
+
+…
+
+…
+
+8 …
+
+…
+
+…
+
+…
+
+…
+
+1
+2
+
+Hospitalisations stationnaires (Spitalstationäre Gesundheitsversorgung)
+Loi du 13 juin 2013 sur les soins hospitaliers (LSH; RSB 812.11)
 
 2
 
@@ -688,57 +732,20 @@ Forme
 
 Base légale
 
-annuelle, trois
+9 Fournisseurs de prestations ambulatoires annuelle,
 par voie
-6 Fournisseurs de statistique médicale des
-art. 127 LSH
 prestations
-hôpitaux par site et
-mois après la fin électronique, via la
-psychiatriques données complémentaires de l’année civile plateforme SDEP
-ambulatoires en en psychiatrie sur les cas
+et prestations de clinique trois mois après électronique
+psychiatriques de jour en milieu
+la fin de l’année
+ambulatoires en hospitalier selon le contrat civile
 milieu
-ambulatoires et les cas de
+de prestations et les
 hospitalier
-clinique de jour selon les
 consignes de la DSSI
-7 Fournisseurs de comptabilité par unité
-annuelle, trois
-par voie
+
 art. 127 LSH
-prestations
-finale d’imputation avec
-mois après la fin électronique, via la
-hospitalières et données sur les coûts et de l’année civile plateforme SDEP
-maisons de
-sur les rentrées
-naissance
-financières liées ou non à
-un cas spécifique selon
-les consignes de la DSSI
-8 Fournisseurs de comptabilité par unité
-annuelle, trois
-par voie
-art. 127 LSH
-prestations
-finale d’imputation avec
-mois après la fin électronique, via la
-psychiatriques données sur les coûts et de l’année civile plateforme SDEP
-ambulatoires en sur les rentrées
-milieu
-financières liées ou non à
-hospitalier
-un cas spécifique selon
-les consignes de la DSSI
-9 Fournisseurs de prestations ambulatoires annuelle, trois
-par voie
-art. 127 LSH
-prestations
-en milieu hospitalier selon mois après la fin électronique, via la
-psychiatriques le contrat de prestations et de l’année civile plateforme SDEP
-ambulatoires en les consignes de la DSSI
-milieu
-hospitalier
+
 10 Fournisseurs de assurance qualité
 selon mandat
 prestations
@@ -765,9 +772,8 @@ comptabilité par unité
 finale d’imputation selon
 REKOLE®)
 
-annuelle, quatre par voie
-mois après la fin électronique
-de l’année civile
+par voie
+électronique
 
 art. 15 OCP1,
 et 127 LSH
@@ -777,31 +783,16 @@ maisons de
 naissance
 répertoriés
 
-données nécessaires pour trimestrielle, un par voie
+données nécessaires pour trimestrielle,
+par voie
 l’exercice du droit de
-mois après la fin électronique
+un mois après la électronique
 recours du canton
-du trimestre
+fin du trimestre
 visé à l’article 79a LAMal
 
 art. 127 LSH
-et 79a LAMal
-
-1
-
-Ordonnance fédérale du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par
-les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l’assurancemaladie (OCP; RS 832.104)
-
-3
-
-812.113-A5
-Fournisseurs Données concernant les Fréquence et
-de prestations soins hospitaliers
-délai
-
-Forme
-
-Base légale
+et 79a LAMal2
 
 13 Hôpitaux
 répertoriés
@@ -825,36 +816,46 @@ répertoriés
 rapport d’activité sur
 l’aumônerie hospitalière
 
-annuelle, le 31
-mars
+annuelle,
+le 31 mars
 
 par voie
 électronique
 
 art. 127 LSH
 
-15 Fournisseurs de statistique des institutions annuelle, trois
-par voie
+15 Fournisseurs de statistique des institutions
 prestations
 médico-sociales
-mois après la fin électronique
 hospitalières et (OFS)
-de l’année civile
 maisons de
 naissance
+
+annuelle,
+par voie
+trois mois après électronique
+la fin de l’année
+civile
 
 art. 84a, al. 1,
 lit. f LAMal
 
-16 Fournisseurs de plan des postes de soins annuelle, quatre par voie
+16 Fournisseurs de plan des postes de soins
 prestations
-et d’assistance ainsi que mois après la fin électronique
+et d’assistance ainsi que
 hospitalières
 des professions de la
-de l’année civile
 santé médico-techniques
 et médico-thérapeutiques
 non universitaires
+
+annuelle,
+quatre mois
+après la fin de
+l’année civile
+
+par voie
+électronique
 
 art. 127 LSH
 
@@ -863,11 +864,25 @@ prestations
 effectivement fournie
 hospitalières
 
+annuelle,
+par voie
+deux mois après électronique
+la fin de l’année
+civile
+
 art. 127 LSH
 
-annuelle, deux par voie
-mois après la fin électronique
-de l’année civile
+1
+
+annuelle,
+quatre mois
+après la fin de
+l’année civile
+
+Ordonnance fédérale du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par
+les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l’assurancemaladie (OCP; RS 832.104)
+2
+Loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal; RS 832.10)
 
 1
 
