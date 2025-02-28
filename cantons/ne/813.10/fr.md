@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/225931/fr"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
-1er juillet 2021
+1er mars 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27, 34 et 34a de la Constitution de la République et
@@ -202,8 +202,8 @@ vertu de la LEI et de l'OLCP. Il est également l'autorité cantonale compétent
 sens de la législation sur les travailleurs détachés.
 17)
 
-Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 19) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 18)
 
@@ -288,7 +288,7 @@ compétences et le fonctionnement de la commission.
 20)
 
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 22) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 21)
 
@@ -378,8 +378,8 @@ canton, conformément aux articles 359 et suivants CO.
 23)
 24)
 
-Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
-Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 
 5
 
@@ -557,7 +557,7 @@ peuvent être utilisées qu'à des fins statistiques. Elles ne peuvent être pub
 27)
 28)
 
-Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 
 7
@@ -639,13 +639,13 @@ d et e, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le 
 29)
 
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1er janvier 2015
 31) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
 32) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
-33) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
+33) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1er janvier 2015
 34) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
 35) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
-36) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 er janvier 2015
+36) Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1er janvier 2015
 30)
 
 8
@@ -722,10 +722,10 @@ sens de la LACI conformément à la présente loi et arrête leur organisation.
 
 37)
 
-Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 39) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-40) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+40) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 41) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 38)
 
@@ -788,24 +788,32 @@ du travail. Elles ont notamment pour but de:
 
 a) permettre le maintien en emploi en améliorant les compétences
 professionnelles des employé-e-s;
-b) favoriser le recrutement des demandeuses et demandeurs d’emploi;
-c) développer les compétences des demandeuses et demandeurs d’emploi;
 
 42)
 
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 44) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 45) Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-46) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+46) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021 et L du 1er
+octobre 2024 (FO 2024 N° 43) avec effet au 1 er mars 2025; approbation fédérale délivrée le
+27 janvier 2025 par le chef du Département fédéral de l’économie, de la formation et de la
+recherche (DEFR)
 43)
 
 10
 
 813.10
+b) favoriser le recrutement des demandeuses et demandeurs d’emploi;
+c) développer les compétences des demandeuses et demandeurs d’emploi;
 d) permettre l’acquisition d’une expérience professionnelle;
 e) lutter contre le chômage par des aides aux employeurs et aux employé-e-s
 en cas de circonstances exceptionnelles.
+Ces mesures veillent à favoriser l’évolution des compétences des
+demandeuses et demandeurs d’emploi notamment vers les besoins d’une
+économie durable d’un point de vue écologique et social.
+2bis
+
 Le Conseil d’Etat fixe les conditions d'octroi des mesures cantonales
 d’intégration professionnelle (IP).
 3
@@ -856,20 +864,17 @@ Il veille à ce que les activités de placement et de location de services soien
 exercées conformément à la législation, en particulier en ce qui concerne les
 conditions appliquées aux travailleurs placés ou dont les services sont loués. Il
 peut à cette fin faire appel à des organismes indépendants de l'administration.
-
-Section 9: Surveillance du marché du travail et contrôles49)
-Art. 5050)
 47)
+48)
 
 Abrogés par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-49) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-50) Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-48)
 
 11
 
 813.10
+Section 9: Surveillance du marché du travail et contrôles49)
+Art. 5050)
 Contrôles
 
 Art. 5151) 1Le service de l’emploi effectue les contrôles nécessaires et constate
@@ -937,27 +942,31 @@ la commission
 travail est renseignée, en principe au moins une fois par année, au sujet des
 tripartite chargée
 de l'observation du activités de lutte contre le travail au noir.
-marché du travail 2
+marché du travail
+
+49)
+
+Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+51) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 30
+mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+52) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+53) Abrogés par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+54) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+55) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+50)
+
+12
+
+813.10
+2
 
 En accord avec le Conseil d'Etat, elle peut déléguer aux organes de l'Etat
 compétents en matière de lutte contre le travail au noir certaines tâches de
 contrôle qui relèvent de sa compétence en vertu de la législation fédérale. Elle
 est alors informée du résultat de ces contrôles.
-
 Base de données
 
-51)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 30
-mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
-52) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-53) Abrogés par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-54) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-55) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
-
-12
-
-813.10
 Art. 5756) 1Le service de l’emploi tient un registre des dénonciations reçues,
 des contrôles effectués ainsi que des infractions et des personnes dénoncées
 au ministère public, dans le cadre de ses tâches légales. Il y enregistre
@@ -1019,9 +1028,6 @@ de main-d'œuvre étrangère.
 
 Abrogé.
 
-Section 11: Application de la loi sur le travail60)
-Jours fériés
-
 56)
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 30
@@ -1029,15 +1035,18 @@ mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
 57) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
 58) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 59) Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-60) Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 
 13
 
 813.10
+Section 11: Application de la loi sur le travail60)
+Jours fériés
+
 Art. 61a61) Les jours fériés légaux qui sont assimilés au dimanche et pendant
 lesquels, sous réserve des exceptions prévues par la loi fédérale, il est interdit
 d'occuper des travailleuses et travailleurs sont les jours fériés prévus à l'article
 3 de la loi sur le dimanche et les jours fériés, du 30 septembre 199162).
+
 Exception du
 dimanche
 
@@ -1090,6 +1099,23 @@ de l'article 63 est répartie entre elles en fonction de la population.
 Pour les calculs, sont pris en considération les chiffres du dernier recensement
 cantonal.
 Art. 6667)
+
+60)
+
+Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+62) RSN 941.02
+63) Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+64) Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
+65) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
+du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+66) Abrogé par L du 19 décembre 2017 (FO 2017 N° 52) avec effet au 1 er janvier 2018
+67) Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
+61)
+
+14
+
+813.10
 Commissions
 nommées par le
 Conseil d'Etat
@@ -1099,21 +1125,6 @@ d'Etat détermine le financement des commissions qu'il a nommées en
 application de la présente loi ainsi que le mode d'indemnisation de leurs
 membres.
 
-61)
-
-Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-RSN 941.02
-63) Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-64) Introduit par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet 2021
-65) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
-66) Abrogé par L du 19 décembre 2017 (FO 2017 N° 52) avec effet au 1 er janvier 2018
-67) Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
-62)
-
-14
-
-813.10
 Commissions
 paritaires
 
@@ -1174,10 +1185,6 @@ dès leur notification auprès du Tribunal cantonal.
 Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte peuvent
 faire l'objet d'un recours dans les 30 jours dès leur notification auprès du Tribunal
 cantonal; il en est de même pour les décisions incidentes.
-4
-
-La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197971), s'appliquent pour le surplus.
 
 68)
 
@@ -1185,12 +1192,15 @@ Teneur selon L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 Abrogé par L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1 er juillet 2021
 70) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 28 mai 2008 (FO 2008 N° 29) et
 L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-71) RSN 152.130
 69)
 
 15
 
 813.10
+4
+
+La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du 27
+juin 197971), s'appliquent pour le surplus.
 Voies de droit
 dans les autres
 domaines
@@ -1247,13 +1257,15 @@ représentant de ses obligations envers les personnes chargées du contrôle du
 marché de l'emploi ou pour faire cesser l'empêchement répond personnellement
 de cette infraction.
 
-72)
+71)
 
+RSN 152.130
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 2 novembre 2010 (FO 2010 N°
 45) avec effet au 1er janvier 2011 et L du 30 mars 2021 (FO 2021 N° 16) avec effet au 1er juillet
 2021
 73) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 30 mars 2021 (FO 2021 N° 16)
 avec effet au 1er juillet 2021
+72)
 
 16
 
