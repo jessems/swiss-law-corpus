@@ -1,237 +1,131 @@
 ---
 jurisdiction: "UR"
 number: "1.4221"
-title: "REGLEMENT zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz"
+title: "Reglement zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/247724/de"
+version: "2025-03-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.4221/versions/948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17851"
-format: "pdf"
+format: "lexwork"
 ---
 
 1.4221
-REGLEMENT
-zum Bundesgesetz über die Ausländerinnen und Ausländer und über
-die Integration und zum Asylgesetz
-(vom 26. November 20191; Stand am 1. Juli 2020)
+
+Reglement<br>zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz
+
+Vom 26.11.2019 (Stand 01.03.2025)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz)2vom 16. Dezember 2005, auf das Asylgesetz3 vom 26. Juni 1998
-und auf Artikel 94 der Verfassung des Kantons Uri4,
+
+gestützt auf Artikel 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, SR 142.20), auf das Asylgesetz (SR 142.31) und auf Artikel 94 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Gegenstand
+# 1 Gegenstand
 
-Artikel 1
-Dieses Reglement vollzieht das Ausländer- und Integrationsgesetz, das
-Asylgesetz und die gestützt darauf erlassenen Verordnungen des Bundesrats.
-2. Abschnitt:
+###### Artikel 1
 
-Ausländerinnen und Ausländer
+<sup>1</sup> Dieses Reglement vollzieht das Ausländer- und Integrationsgesetz, das Asylgesetz und die gestützt darauf erlassenen Verordnungen des Bundesrats.
 
-Artikel 2
+# 2 Ausländerinnen und Ausländer
 
-Amt für Arbeit und Migration
+###### Artikel 2 Amt für Arbeit und Migration
 
-1 Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im
+<sup>1</sup> Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im Sinne des Ausländer- und Integrationsgesetzes und der darauf gestützten Verordnungen.
 
-Sinne des Ausländer- und Integrationsgesetzes und der darauf gestützten
-Verordnungen.
-2 Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden
+<sup>2</sup> Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden überträgt und die weder nach Bundesrecht noch nach kantonalem Recht ausdrücklich einer anderen Behörde zugewiesen sind.
 
-überträgt und die weder nach Bundesrecht noch nach kantonalem Recht
-ausdrücklich einer anderen Behörde zugewiesen sind.
+###### Artikel 3 Einwohnergemeinden
 
-AB vom 13. Dezember 2019
-SR 142.20
-SR 142.31
-4
-RB 1.1101
-1
-2
-3
+<sup>1</sup> Die Einwohnergemeinden führen eine Kontrolle über Ausländerinnen und Ausländer, die sich in der Gemeinde aufhalten. Sie sind die gemäss Artikel 17 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (SR 142.201) für die An- und Abmeldung nach Artikel 12 und 15 des Ausländer- und Integrationsgesetzes zuständige Behörde.
 
-1
+<sup>2</sup> Sie leisten Amtshilfe nach Artikel 97 des Ausländer- und Integrationsgesetzes.
 
-1.4221
-Artikel 3
+###### Artikel 4 \* Ansprechstelle für Integrationsfragen
 
-Einwohnergemeinden
+<sup>1</sup> Die Abteilung Integration im Direktionssekretariat der Bildungs- und Kulturdirektion ist Ansprechstelle für Integrationsfragen nach Artikel 56 Absatz 4 des Ausländer- und Integrationsgesetzes.
 
-1 Die Einwohnergemeinden führen eine Kontrolle über Ausländerinnen und
+<sup>2</sup> Sie vollzieht das kantonale Integrationsprogramm (KIP) und trifft insbesondere die damit verbundenen Verfügungen, soweit nichts anderes geregelt ist. \*
 
-Ausländer, die sich in der Gemeinde aufhalten. Sie sind die gemäss
-Artikel 17 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit 5
-für die An- und Abmeldung nach Artikel 12 und 15 des Ausländer- und Integrationsgesetzes zuständige Behörde.
-2 Sie leisten Amtshilfe nach Artikel 97 des Ausländer- und Integrationsge-
+# 3 Asylsuchende, vorläufig aufgenommene Personen und Flüchtlinge
 
-setzes.
+###### Artikel 5 Amt für Arbeit und Migration
 
-Artikel 46
+<sup>1</sup> Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im Sinne des Asylgesetzes und der darauf gestützten Verordnungen.
 
-Ansprechstelle für Integrationsfragen
+<sup>2</sup> Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden überträgt und die weder nach Bundesrecht noch nach kantonalem Recht ausdrücklich einer anderen Behörde zugewiesen sind. Dazu kann es die Hilfe der Kantonspolizei beanspruchen.
 
-Die Abteilung Integration im Direktionssekretariat der Bildungs- und Kulturdirektion ist Ansprechstelle für Integrationsfragen nach Artikel 56 Absatz 4
-des Ausländer- und Integrationsgesetzes.
-3. Abschnitt:
+###### Artikel 6 Amt für Soziales
 
-Asylsuchende, vorläufig aufgenommene Personen und
-Flüchtlinge
+<sup>1</sup> Das Amt für Soziales ist die zuständige Sozialhilfebehörde im Sinne von Artikel 80a des Asylgesetzes.
 
-Artikel 5
+<sup>2</sup> Sie gewährleistet die Sozialhilfe für Personen, die sich gestützt auf das Asylgesetz im Kanton Uri aufhalten. Vorläufig aufgenommene Personen sind diesen gleichgestellt.
 
-Amt für Arbeit und Migration
+<sup>3</sup> Sie weist den Asylsuchenden, die dem Kanton Uri zugewiesen sind, einen Aufenthaltsort zu. Sie kann diesen eine Unterkunft zuweisen oder sie kollektiv unterbringen.
 
-1 Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im
+<sup>4</sup> Das Amt für Soziales meldet als zuständige kantonale Sozialhilfebehörde im Sinne von Artikel 53 Absatz 5 des Ausländer- und Integrationsgesetzes stellenlose anerkannte Flüchtlinge und vorläufig aufgenommene Personen bei der öffentlichen Arbeitsvermittlung.
 
-Sinne des Asylgesetzes und der darauf gestützten Verordnungen.
+###### Artikel 7 Einwohnergemeinden
 
-2 Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden
+<sup>1</sup> Die Einwohnergemeinden sorgen für die Unterkunft jener Asylsuchenden, die der Kanton ihnen zuweist, sofern nicht der Kanton oder in dessen Auftrag Dritter diese Aufgabe übernimmt.
 
-überträgt und die weder nach Bundesrecht noch nach kantonalem Recht
-ausdrücklich einer anderen Behörde zugewiesen sind. Dazu kann es die
-Hilfe der Kantonspolizei beanspruchen.
-Artikel 6
+<sup>2</sup> Sie gewähren Flüchtlingen mit Niederlassungsbewilligung, die sich in ihrer Gemeinde aufhalten, Sozialhilfe nach dem Gesetz über die öffentliche Sozialhilfe (RB 20.3421).
 
-Amt für Soziales
+<sup>3</sup> Zudem gewähren sie jenen Personen Nothilfe, die ihrer Gemeinde zugewiesen und auf deren Asylgesuch nicht eingetreten oder deren Asylgesuch rechtskräftig abgewiesen worden ist.
 
-1 Das Amt für Soziales ist die zuständige Sozialhilfebehörde im Sinne von
+# 4 Andere Behörden
 
-Artikel 80a des Asylgesetzes.
+###### Artikel 8 Kantonspolizei
 
-2 Sie gewährleistet die Sozialhilfe für Personen, die sich gestützt auf das
+<sup>1</sup> Die Kantonspolizei unterstützt das Amt für Arbeit und Migration beim Vollzug des Ausländer- und Integrationsgesetzes und des Asylgesetzes.
 
-Asylgesetz im Kanton Uri aufhalten. Vorläufig aufgenommene Personen
-sind diesen gleichgestellt.
+<sup>2</sup> Insbesondere trifft sie im Auftrag des Amts Abklärungen, hört sie Ausländerinnen und Ausländer an und wirkt sie mit beim Vollzug von Zwangsmassnahmen, die das Amt für Arbeit und Migration angeordnet hat.
 
-3 Sie weist den Asylsuchenden, die dem Kanton Uri zugewiesen sind, einen
+###### Artikel 9 Zuständige richterliche Behörde
 
-Aufenthaltsort zu. Sie kann diesen eine Unterkunft zuweisen oder sie
-kollektiv unterbringen.
+<sup>1</sup> Sieht das Bundesrecht eine richterliche Überprüfung einer Zwangsmassnahme oder die Zustimmung einer Zwangsmassnahme vor, so urteilt das Zwangsmassnahmengericht nach Artikel 19e des Gesetzes über die Organisation der richterlichen Behörden (RB 2.3221) als kantonale richterliche Behörde.
 
-SR 142.201
-Fassung gemäss RRB vom 28. April 2020, in Kraft gesetzt auf den 1. Juli 2020 (AB vom
-15. Mai 2020).
-5
-6
+<sup>2</sup> Es hat insbesondere:
 
-2
+- a) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen (Art. 70 Abs. 2 Ausländer- und Integrationsgesetz)
+- b) auf Gesuch hin nachträglich die Rechtmässigkeit der Festhaltung zu überprüfen (Art. 73 Abs. 5 Ausländer- und Integrationsgesetz)
+- c) Beschwerden gegen angeordnete Ein- und Ausgrenzung zu beurteilen (Art. 74 Abs. 3 Ausländer- und Integrationsgesetz)
+- d) die Rechtmässigkeit und Angemessenheit der Vorbereitungshaft (Art. 75 Ausländer- und Integrationsgesetz), Ausschaffungshaft (Art. 76 Ausländer- und Integrationsgesetz), Haft im Rahmen des Dublin-Verfahrens (Art. 76a Ausländer- und Integrationsgesetz) und Durchsetzungshaft (Art. 78 Ausländer- und Integrationsgesetz) zu prüfen (Art. 80 Abs. 2 Ausländer- und Integrationsgesetz)
 
-1.4221
-4 Das Amt für Soziales meldet als zuständige kantonale Sozialhilfebehörde
+<sup>3</sup> Entscheidungen der zuständigen richterlichen Behörde können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
 
-im Sinne von Artikel 53 Absatz 5 des Ausländer- und Integrationsgesetzes
-stellenlose anerkannte Flüchtlinge und vorläufig aufgenommene Personen
-bei der öffentlichen Arbeitsvermittlung.
-Artikel 7
+# 5 Schlussbestimmungen
 
-Einwohnergemeinden
+###### Artikel 10 Rechtsmittel
 
-1 Die Einwohnergemeinden sorgen für die Unterkunft jener Asylsuchenden,
+<sup>1</sup> Verfügungen, die die Behörden nach diesem Reglement gestützt auf das Ausländer- und Integrationsgesetz, auf das Asylgesetz oder auf die gestützt darauf erlassenen Verordnungen des Bundesrats treffen, können innert 30 Tagen seit der Eröffnung mit Einsprache bei der verfügenden Behörde angefochten werden. Vorbehalten bleiben besondere Bestimmungen nach diesem Reglement.
 
-die der Kanton ihnen zuweist, sofern nicht der Kanton oder in dessen
-Auftrag Dritter diese Aufgabe übernimmt.
+<sup>2</sup> Der Einspracheentscheid ist direkt mit Verwaltungsgerichtsbeschwerde beim Obergericht anfechtbar.
 
-2 Sie gewähren Flüchtlingen mit Niederlassungsbewilligung, die sich in ihrer
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Gemeinde aufhalten, Sozialhilfe nach dem Gesetz über die öffentliche Sozialhilfe7.
-3 Zudem gewähren sie jenen Personen Nothilfe, die ihrer Gemeinde
+###### Artikel 11 Aufhebung bisherigen Rechts
 
-zugewiesen und auf deren Asylgesuch nicht eingetreten oder deren Asylgesuch rechtskräftig abgewiesen worden ist.
-4. Abschnitt:
+<sup>1</sup> Das Reglement vom 18. September 2007 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz wird aufgehoben.
 
-Andere Behörden
+###### Artikel 12 Inkrafttreten
 
-Artikel 8
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2020 in Kraft.
 
-Kantonspolizei
+AB 13.12.2019
 
-1 Die Kantonspolizei unterstützt das Amt für Arbeit und Migration beim
+# Änderungstabelle - Nach Beschluss
 
-Vollzug des Ausländer- und Integrationsgesetzes und des Asylgesetzes.
-2 Insbesondere trifft sie im Auftrag des Amts Abklärungen, hört sie Auslän-
-
-derinnen und Ausländer an und wirkt sie mit beim Vollzug von Zwangsmassnahmen, die das Amt für Arbeit und Migration angeordnet hat.
-Artikel 9
-
-Zuständige richterliche Behörde
-
-1 Sieht das Bundesrecht eine richterliche Überprüfung einer Zwangsmass-
-
-nahme oder die Zustimmung einer Zwangsmassnahme vor, so urteilt das
-Zwangsmassnahmengericht nach Artikel 19e des Gesetzes über die Organisation der richterlichen Behörden8 als kantonale richterliche Behörde.
-2 Es hat insbesondere:
-
-a) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen
-(Art. 70 Abs. 2 Ausländer- und Integrationsgesetz);
-b) auf Gesuch hin nachträglich die Rechtmässigkeit der Festhaltung zu
-überprüfen (Art. 73 Abs. 5 Ausländer- und Integrationsgesetz);
-
-7
-8
-
-RB 20.3421
-RB 2.3221
-
-3
-
-1.4221
-c) Beschwerden gegen angeordnete Ein- und Ausgrenzung zu beurteilen
-(Art. 74 Abs. 3 Ausländer- und Integrationsgesetz);
-d) die Rechtmässigkeit und Angemessenheit der Vorbereitungshaft (Art. 75
-Ausländer- und Integrationsgesetz), Ausschaffungshaft (Art. 76
-Ausländer- und Integrationsgesetz), Haft im Rahmen des Dublin-Verfahrens (Art. 76a Ausländer- und Integrationsgesetz) und Durchsetzungshaft (Art. 78 Ausländer- und Integrationsgesetz) zu prüfen (Art. 80 Abs. 2
-Ausländer- und Integrationsgesetz).
-3 Entscheidungen der zuständigen richterlichen Behörde können mit
-
-Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
-5. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 10
-
-Rechtsmittel
-
-1 Verfügungen, die die Behörden nach diesem Reglement gestützt auf das
-
-Ausländer- und Integrationsgesetz, auf das Asylgesetz oder auf die gestützt
-darauf erlassenen Verordnungen des Bundesrats treffen, können innert 30
-Tagen seit der Eröffnung mit Einsprache bei der verfügenden Behörde
-angefochten werden. Vorbehalten bleiben besondere Bestimmungen nach
-diesem Reglement.
-2 Der Einspracheentscheid ist direkt mit Verwaltungsgerichtsbeschwerde
-
-beim Obergericht anfechtbar.
-
-3 Im Übrigen richtet sich das Verfahren nach der Verordnung über die
-
-Verwaltungsrechtspflege9.
-Artikel 11
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 18. September 2007 zum Bundesgesetz über die
-Ausländerinnen und Ausländer und zum Asylgesetz 10 wird aufgehoben.
-Artikel 12
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2020 in Kraft.
-
-9
-
-RB 2.2345
-RB 1.4221
-
-10
-
-4
-
-1.4221
-Im Namen des Regierungsrats
-Der Landammann: Roger Nager
-Der Kanzleidirektor: Roman Balli
-
-5
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 26.11.2019 | 01.01.2020 | Erlass | Erstfassung | AB 13.12.2019 |
+| 28.04.2020 | 01.07.2020 | Artikel 4 | totalrevidiert | AB 15.05.2020 |
+| 04.02.2025 | 01.03.2025 | Artikel 4 Abs. 2 | eingefügt | AB 14.02.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.11.2019 | 01.01.2020 | Erstfassung | AB 13.12.2019 |
+| Artikel 4 | 28.04.2020 | 01.07.2020 | totalrevidiert | AB 15.05.2020 |
+| Artikel 4 Abs. 2 | 04.02.2025 | 01.03.2025 | eingefügt | AB 14.02.2025 |
