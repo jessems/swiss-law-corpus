@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.1/versions/1309/show_as_json"
+version: "2025-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.1/versions/1348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zur Erhaltung und Förderung der Gesundheit \*
 
 (Gesundheitsgesetz, GesG)
 
-vom 30.05.2007 (Stand 01.07.2024)
+vom 30.05.2007 (Stand 01.03.2025)
 
 Der Landrat von Nidwalden,
 
@@ -345,7 +345,7 @@ beschliesst:
 
 <sup>1</sup> Gesundheitsfachpersonen haben aussergewöhnliche Todesfälle unverzüglich der Kantonspolizei zu melden.
 
-<sup>2</sup> Sie sind berechtigt, Wahrnehmungen, die auf ein Verbrechen gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen, der Kantonspolizei zu melden. \*
+<sup>2</sup> Sie sind berechtigt, Wahrnehmungen, die auf eine mögliche Straftat gegen Leib und Leben, die Freiheit, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen, der Kantonspolizei zu melden. \*
 
 ###### Art. 33 Fortbildungspflicht
 
@@ -576,7 +576,7 @@ beschliesst:
 
 - 1. bei Einwilligung der oder des Berechtigten;
 - 2. bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im Sinne des Schweizerischen Strafgesetzbuches[^30];
-- 3. gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
+- 3. \* gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die Freiheit, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
 - 4. im Rahmen ihrer Meldepflicht gemäss Art. 32;
 - 5. \* …
 
@@ -1084,6 +1084,8 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | 25.09.2019 | 01.01.2020 | Art. 86 | aufgehoben | A 2019, 1624, 2215 |
 | 25.09.2019 | 01.01.2020 | Art. 90 Abs. 1 | geändert | A 2019, 1624, 2215 |
 | 24.04.2024 | 01.07.2024 | Art. 40 Abs. 1a | eingefügt | 2024-018 |
+| 27.11.2024 | 01.03.2025 | Art. 32 Abs. 2 | geändert | 2025-008 |
+| 27.11.2024 | 01.03.2025 | Art. 47 Abs. 2, 3. | geändert | 2025-008 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1109,6 +1111,7 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | Art. 27 Abs. 1, 2. | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707 |
 | Art. 32 | 20.04.2016 | 01.07.2016 | Titel geändert | A 2016, 707 |
 | Art. 32 Abs. 2 | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707 |
+| Art. 32 Abs. 2 | 27.11.2024 | 01.03.2025 | geändert | 2025-008 |
 | Art. 37 | 20.04.2016 | 01.07.2016 | totalrevidiert | A 2016, 707 |
 | Art. 37a | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 37b | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
@@ -1130,6 +1133,7 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | Art. 45a | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 45b | 20.04.2016 | 01.07.2016 | totalrevidiert | A 2016, 707 |
 | Art. 45c | 25.09.2019 | 01.01.2020 | eingefügt | A 2019, 1624, 2215 |
+| Art. 47 Abs. 2, 3. | 27.11.2024 | 01.03.2025 | geändert | 2025-008 |
 | Art. 47 Abs. 2, 5. | 20.04.2016 | 01.07.2016 | aufgehoben | A 2016, 707 |
 | Art. 47 Abs. 3, 1. | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
 | Art. 51 | 14.12.2011 | 01.01.2013 | totalrevidiert | A 2011, 1743; A 2012, 558 |
