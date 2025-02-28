@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250101-fr-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20250301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)[^1]
 
-du 29 septembre 1995 (État le 1<sup>er</sup> janvier 2025)
+du 29 septembre 1995 (État le 1<sup>er</sup> mars 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -528,7 +528,7 @@ L’assurance prend en charge les mesures médicales de prévention suivantes (a
 | m.[^123] Vaccination contre la rage | Vaccination post-expositionnelle, après une exposition à un animal enragé ou susceptible de l’être, selon le plan de vaccination 2024. En cas d’indication professionnelle la vaccination n’est pas prise en charge par l’assurance. |
 | n.[^124] Vaccination contre le COVID-19 | Selon le plan de vaccination 2024 et selon la recommandation de vaccination de l’OFSP et de la CFV contre le COVID‑19 du 2 octobre 2023[^125]:– pour les personnes vulnérables à partir de 16 ans; – pour les personnes à partir de 65 ans;– pour les femmes enceintes;– pour les personnes à partir de 6 mois présentant une immunodéficience sévère. Seules sont prises en charge les vaccinations effectuées avec des vaccins disposant de l’autorisation requise pour le groupe d’âge et l’indication concernés. |
 | o.[^126] Vaccination contre l’herpès zoster | Avec le vaccin sous-unitaire adjuvanté. Pour les groupes d’âge et les groupes à risque selon le plan de vaccination 2024. |
-| p.[^127] Vaccination contre le mpox | Pour les personnes à risque d’exposition élevé conformément au document du 1<sup>er</sup> septembre 2022 «Variole du singe: cadre analytique et recommandations de vaccination»[^128] établi par l’OFSP et la CFV. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). La prise en charge des coûts <br>est en cours d’évaluation jusqu’au 31 décembre 2025. |
+| p.[^127] Vaccination contre le mpox | Pour les personnes à risque d’exposition élevé conformément au document du 1<sup>er</sup> septembre 2022 «Variole du singe: cadre analytique et recommandations de vaccination»[^128] établi par l’OFSP et la CFV. En cas d’indication professionnelle, la vaccination n’est pas prise en charge par l’assurance. L’assurance prend en charge une contribution de 100 francs par dose vaccinale. La prise en charge des coûts est en cours d’évaluation jusqu’au 31 décembre 2025. |
 | [tab]q.[^129] Vaccination contre les rotavirus | Selon le plan de vaccination 2024. |
 
 <sup>2</sup>
@@ -1705,7 +1705,7 @@ Annexe 4
 [^124]: Introduite par le ch. I de l’O du DFI du 30 nov. 2020 (RO 2020 6327). Nouvelle teneur selon le ch. I de l’O du DFI du 17 juin 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 303).
 [^125]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^126]: Introduite par le ch. I de l’O du DFI du 1er déc. 2021 (RO 2021 885). Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 840).
-[^127]: Introduite par le ch. I de l’O du DFI du 24 avr. 2023 (RO 2023 244). Nouvelle teneur selon le ch. I de l’O du DFI du 29 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 788).
+[^127]: Introduite par le ch. I de l’O du DFI du 24 avr. 2023 (RO 2023 244). Nouvelle teneur selon le ch. I de l’O du DFI du 31 janv. 2025, en vigueur depuis le 1er mars 2025 (RO 2025 125).
 [^128]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^129]: Introduite par le ch. I de l’O du DFI du 29 nov. 2023 (RO 2023 807). Nouvelle teneur selon le ch. I de l’O du DFI du 17 juin 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 303).
 [^130]: Introduit par le ch. I de l’O du DFI du 16 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 313).
