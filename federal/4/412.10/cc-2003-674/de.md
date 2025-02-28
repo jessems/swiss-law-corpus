@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-de-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20250301-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Berufsbildung
 
 (Berufsbildungsgesetz, BBG)
 
-vom 13. Dezember 2002 (Stand am 1. Juli 2024)
+vom 13. Dezember 2002 (Stand am 1. März 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -644,12 +644,12 @@ Der Bund kürzt bewilligte Beiträge oder verweigert neue Beiträge, wenn die Be
 
 Die Bundesversammlung bewilligt jeweils mit einfachem Bundesbeschluss für eine mehrjährige Beitragsperiode:
 
-- a.
+- a.[^24] den Zahlungsrahmen für die Pauschalbeiträge an die Kantone nach Artikel 53;
+- a<sup>bis</sup>.[^25] den Zahlungsrahmen für die Abgeltungen für die EHB nach Artikel 48 Absatz 2;
+- a<sup>ter</sup>.[^26]
   den Zahlungsrahmen für:
-  - 1. die Pauschalbeiträge an die Kantone nach Artikel 53,
-  - 2. die Beiträge nach Artikel 56 an die Durchführung eidgenössischer Berufsprüfungen und eidgenössischer höherer Fachprüfungen sowie an Bildungsgänge höherer Fachschulen,
-  - 3. die Beiträge nach Artikel 56*a* an Absolventinnen und Absolventen von vorbereitenden Kursen;
-- a<sup>bis</sup>.[^24] den Zahlungsrahmen für die Abgeltungen für die EHB nach Artikel 48 Absatz 2;
+  - 1. die Beiträge nach Artikel 56 an die Durchführung eidgenössischer Berufsprüfungen und eidgenössischer höherer Fachprüfungen sowie an Bildungsgänge höherer Fachschulen,
+  - 2. die Beiträge nach Artikel 56*a* an Absolventinnen und Absolventen von vorbereitenden Kursen;
 - b.
   den Verpflichtungskredit für:
   - 1. die Beiträge nach Artikel 54 an Projekte zur Entwicklung der Berufsbildung und zur Qualitätsentwicklung,
@@ -663,9 +663,9 @@ Die Bundesversammlung bewilligt jeweils mit einfachem Bundesbeschluss für eine 
 
 <sup>1</sup> Zur Förderung der Berufsbildung können Organisationen der Arbeitswelt, die für Bildung und Weiterbildung sowie Prüfungen zuständig sind, eigene Berufsbildungsfonds schaffen und äufnen.
 
-<sup>2</sup> Die Organisationen umschreiben den Förderungszweck ihres Berufsbildungsfonds. Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen Bildung unterstützen.[^25]
+<sup>2</sup> Die Organisationen umschreiben den Förderungszweck ihres Berufsbildungsfonds. Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen Bildung unterstützen.[^27]
 
-<sup>3</sup> Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbildungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 1956[^26] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+<sup>3</sup> Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbildungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 1956[^28] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 
 <sup>4</sup>
 
@@ -693,8 +693,8 @@ Voraussetzung für die Verbindlicherklärung ist, dass:
 Rechtsmittelbehörden sind:
 
 - a. eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
-- b.[^27] das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
-- c. und d.[^28] …
+- b.[^29] das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
+- c. und d.[^30] …
 
 <sup>2</sup> Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
@@ -720,7 +720,7 @@ Mit Busse wird bestraft, wer:
 - a. einen geschützten Titel führt, ohne die erforderlichen Prüfungen bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen zu haben;
 - b. einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-<sup>2</sup> Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 1986[^29] gegen den unlauteren Wettbewerb bleiben vorbehalten.
+<sup>2</sup> Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 1986[^31] gegen den unlauteren Wettbewerb bleiben vorbehalten.
 
 ###### Art. 64 Strafverfolgung
 
@@ -749,38 +749,15 @@ Soweit der Vollzug nicht dem Bund zugewiesen ist, obliegt er den Kantonen.
 
 ###### Art. 67 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.[^30]
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.[^32]
 
-###### Art. 68 Anerkennung ausländischer Diplome und Ausweise[^31]
+###### Art. 68 Anerkennung ausländischer Diplome und Ausweise[^33]
 
 <sup>1</sup> Der Bundesrat regelt die Anerkennung ausländischer Diplome und Ausweise der Berufsbildung im Geltungsbereich dieses Gesetzes.
 
-<sup>2</sup> Im Bereich der Anerkennung ausländischer Diplome und Ausweise der Berufsbildung kann der Bundesrat selbstständig völkerrechtliche Verträge abschliessen.[^32]
+<sup>2</sup> Im Bereich der Anerkennung ausländischer Diplome und Ausweise der Berufsbildung kann der Bundesrat selbstständig völkerrechtliche Verträge abschliessen.[^34]
 
-###### Art. 69 Eidgenössische Berufsbildungskommission
-
-<sup>1</sup> Der Bundesrat bestellt eine eidgenössische Berufsbildungskommission.
-
-<sup>2</sup> Sie setzt sich aus höchstens 15 Vertreterinnen und Vertretern von Bund, Kantonen, Organisationen der Arbeitswelt sowie der Wissenschaft zusammen. Die Kantone haben für drei Mitglieder das Vorschlagsrecht.
-
-<sup>3</sup> Sie wird von der Staatssekretärin oder dem Staatssekretär des SBFI geleitet.
-
-<sup>4</sup> Das SBFI führt das Sekretariat.
-
-###### Art. 70 Aufgaben der eidgenössischen Berufsbildungskommission
-
-<sup>1</sup>
-
-Die Berufsbildungskommission hat folgende Aufgaben:
-
-- a. sie berät die Bundesbehörden in allgemeinen Fragen der Berufsbildung, in Fragen der Entwicklung und der Koordination und deren Abstimmung mit der allgemeinen Bildungspolitik;
-- b. sie beurteilt Projekte zur Entwicklung der Berufsbildung nach Artikel 54, Gesuche um Beitrage für besondere Leistungen im öffentlichen Interesse nach Artikel 55 und um Unterstützung im Bereich der Berufsbildung nach Artikel 56 sowie Forschung, Studien, Pilotversuche und Dienstleistungen im Bereich der Berufsbildung und der berufsorientierten Weiterbildung nach Artikel 48 Absatz 2 Buchstabe b.
-
-<sup>2</sup> Sie kann von sich Anträge stellen und gibt zu den zu beurteilenden Projekten zuhanden der Subventionsbehörde Empfehlungen ab.
-
-###### Art. 71 Eidgenössische Berufsmaturitätskommission
-
-Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.[^33] Die Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in Fragen der Anerkennung von Qualifikationsverfahren.
+###### Art. 69–71[^35]
 
 # 10. Kapitel: Schlussbestimmungen
 
@@ -798,7 +775,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>4</sup> Die Kostenbeteiligung des Bundes wird innert vier Jahren stufenweise auf den in Artikel 59 Absatz 2 festgelegten Anteil erhöht.
 
-###### Art. 73a[^34] Übergangsbestimmungen zur Änderung vom 16. Dezember 2022 (Anerkennung altrechtlicher kantonaler und interkantonaler Abschlüsse)
+###### Art. 73a[^36] Übergangsbestimmungen zur Änderung vom 16. Dezember 2022 (Anerkennung altrechtlicher kantonaler und interkantonaler Abschlüsse)
 
 <sup>1</sup> Der Bund ist zuständig für die Anerkennung von altrechtlichen kantonalen und altrechtlichen interkantonalen Abschlüssen in Bereichen der Berufsbildung, die gemäss diesem Gesetz in Bundeskompetenz liegen.
 
@@ -810,7 +787,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2004[^35]
+Datum des Inkrafttretens: 1. Januar 2004[^37]
 
 Anhang
 
@@ -822,14 +799,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. April 1978[^36] über die Berufsbildung;
-- 2. Bundesgesetz vom 19. Juni 1992[^37] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+- 1. Bundesgesetz vom 19. April 1978[^38] über die Berufsbildung;
+- 2. Bundesgesetz vom 19. Juni 1992[^39] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^38]
+…[^40]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -854,18 +831,20 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^21]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^22]: Aufgehoben durch Anhang Ziff. 8 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^23]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^24]: Eingefügt durch Art. 36 des EHB-Gesetzes vom 25. Sept. 2020, in Kraft seit 1. Aug. 2021 (AS 2021 414; BBl 2020 661).
-[^25]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^26]: SR 221.215.311
-[^27]: Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^28]: Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^29]: SR 241
-[^30]: Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
-[^31]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
-[^32]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
-[^33]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^34]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2022 über die Förderung der Ausbildung im Bereich der Pflege, in Kraft seit 1. Juli 2024 (AS 2024 212; BBl 2022 1498).
-[^35]: BRB vom 19. Nov. 2003
-[^36]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
-[^37]: [AS 1992 1973]
-[^38]: Die Änderungen können unter AS 2003 4557 konsultiert werden.
+[^24]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 75; BBl 2024 900).
+[^25]: Eingefügt durch Art. 36 des EHB-Gesetzes vom 25. Sept. 2020, in Kraft seit 1. Aug. 2021 (AS 2021 414; BBl 2020 661).
+[^26]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. März 2025 (AS 2025 75; BBl 2024 900).
+[^27]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^28]: SR 221.215.311
+[^29]: Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^30]: Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^31]: SR 241
+[^32]: Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
+[^33]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
+[^34]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
+[^35]: Aufgehoben durch Ziff. I des BG vom 27. Sept. 2024, mit Wirkung seit 1. März 2025 (AS 2025 75; BBl 2024 900).
+[^36]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Dez. 2022 über die Förderung der Ausbildung im Bereich der Pflege, in Kraft seit 1. Juli 2024 (AS 2024 212; BBl 2022 1498).
+[^37]: BRB vom 19. Nov. 2003
+[^38]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
+[^39]: [AS 1992 1973]
+[^40]: Die Änderungen können unter AS 2003 4557 konsultiert werden.

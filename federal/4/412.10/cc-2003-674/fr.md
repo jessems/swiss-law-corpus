@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-fr-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20250301-fr-xml-3.xml"
 format: "akn"
 ---
 
 412.10
 
-Loi fédérale<br>sur la formation professionnelle
+Loi fédérale<br>sur la formation professionnelle[^1]*
 
 (LFPr)
 
-du 13 décembre 2002 (État le 1<sup>er</sup> juillet 2024)
+du 13 décembre 2002 (État le 1<sup>er</sup> mars 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 63 de la Constitution[^1], <br>vu le message du Conseil fédéral du 6 septembre 2000[^2],
+vu l’art. 63 de la Constitution[^2], <br>vu le message du Conseil fédéral du 6 septembre 2000[^3],
 
 arrête:
 
@@ -63,7 +63,7 @@ La présente loi encourage et développe:
 
 - a. un système de formation professionnelle qui permette aux individus de s’épanouir sur les plans professionnel et personnel et de s’intégrer dans la société, en particulier dans le monde du travail, tout en les rendant aptes et disposés à faire preuve de flexibilité professionnelle et à rester dans le monde du travail;
 - b. un système de formation professionnelle qui serve la compétitivité des entreprises;
-- c.[^3] l’égalité des chances de formation sur le plan social et à l’échelle régionale, l’égalité effective entre les sexes, l’élimination des inégalités qui frappent les personnes handicapées dans la formation professionnelle, de même que l’égalité des chances et l’intégration des étrangers;
+- c.[^4] l’égalité des chances de formation sur le plan social et à l’échelle régionale, l’égalité effective entre les sexes, l’élimination des inégalités qui frappent les personnes handicapées dans la formation professionnelle, de même que l’égalité des chances et l’intégration des étrangers;
 - d. la perméabilité des types et des filières de formation au sein de la formation professionnelle ainsi qu’entre la formation professionnelle et les autres secteurs du système éducatif;
 - e. la transparence du système de formation professionnelle.
 
@@ -135,7 +135,7 @@ Le Conseil fédéral peut, dans le cadre des moyens disponibles, prendre des mes
 
 ###### Art. 14 Contrat d’apprentissage
 
-<sup>1</sup> Les personnes qui commencent une formation et les prestataires de la formation à la pratique professionnelle concluent un contrat d’apprentissage. Ce contrat est régi par les dispositions y relatives du code des obligations[^4] (art. 344 à 346*a*), à moins que la présente loi n’en dispose autrement.
+<sup>1</sup> Les personnes qui commencent une formation et les prestataires de la formation à la pratique professionnelle concluent un contrat d’apprentissage. Ce contrat est régi par les dispositions y relatives du code des obligations[^5] (art. 344 à 346*a*), à moins que la présente loi n’en dispose autrement.
 
 <sup>2</sup> Le contrat est conclu au début de l’apprentissage et porte sur toute la durée de la formation. Il peut être conclu pour chaque partie de l’apprentissage si ce dernier a lieu successivement dans plusieurs entreprises.
 
@@ -166,7 +166,7 @@ Elle permet notamment à la personne en formation d’acquérir:
 
 <sup>4</sup> Les ordonnances sur la formation fixent les modalités de l’enseignement obligatoire dispensé dans une deuxième langue.
 
-<sup>5</sup> L’éducation physique est régie par la loi du 17 juin 2011 sur l’encouragement du sport[^5].[^6]
+<sup>5</sup> L’éducation physique est régie par la loi du 17 juin 2011 sur l’encouragement du sport[^6].[^7]
 
 ###### Art. 16 Contenus, lieux de formation, responsabilités
 
@@ -214,7 +214,7 @@ La formation professionnelle initiale se déroule en règle générale dans les 
 
 ###### Art. 19 Ordonnances sur la formation
 
-<sup>1</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^7] édicte des ordonnances portant sur la formation professionnelle initiale. Il le fait à la demande des organisations du monde du travail ou, au besoin, de son propre chef.
+<sup>1</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^8] édicte des ordonnances portant sur la formation professionnelle initiale. Il le fait à la demande des organisations du monde du travail ou, au besoin, de son propre chef.
 
 <sup>2</sup>
 
@@ -228,7 +228,7 @@ Les ordonnances sur la formation fixent en particulier:
 
 <sup>3</sup> Les procédures de qualification des formations non formelles se fondent sur les ordonnances correspondantes.
 
-<sup>4</sup> …[^8]
+<sup>4</sup> …[^9]
 
 ## Section 3 Prestataires
 
@@ -347,7 +347,7 @@ La formation professionnelle supérieure s’acquiert:
 
 <sup>1</sup> La personne qui souhaite se présenter aux examens professionnels fédéraux ou aux examens professionnels fédéraux supérieurs doit disposer d’une expérience professionnelle et de connaissances spécifiques dans le domaine concerné.
 
-<sup>2</sup> Les organisations du monde du travail compétentes définissent les conditions d’admission, le niveau exigé, les procédures de qualification, les certificats délivrés et les titres décernés. Elles tiennent compte des filières de formation qui font suite aux examens. Leurs prescriptions sont soumises à l’approbation du SEFRI. Elles sont publiées dans la Feuille fédérale sous la forme d’un renvoi au sens de l’art. 13, al. 1, let. g, et 3, de la loi du 18 juin 2004 sur les publications officielles[^9].[^10]
+<sup>2</sup> Les organisations du monde du travail compétentes définissent les conditions d’admission, le niveau exigé, les procédures de qualification, les certificats délivrés et les titres décernés. Elles tiennent compte des filières de formation qui font suite aux examens. Leurs prescriptions sont soumises à l’approbation du SEFRI. Elles sont publiées dans la Feuille fédérale sous la forme d’un renvoi au sens de l’art. 13, al. 1, let. g, et 3, de la loi du 18 juin 2004 sur les publications officielles[^10].[^11]
 
 <sup>3</sup> Le Conseil fédéral fixe les conditions d’obtention de l’approbation et la procédure à suivre.
 
@@ -359,7 +359,7 @@ La formation professionnelle supérieure s’acquiert:
 
 <sup>2</sup> La formation à temps complet dure au moins deux ans, y compris les stages; la formation en marge d’une activité professionnelle dure au minimum trois ans.
 
-<sup>3</sup> En collaboration avec les organisations compétentes, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^11] fixe des prescriptions minimales pour la reconnaissance par la Confédération des filières de formation et des cours post-diplôme proposés par les écoles supérieures. Ces prescriptions portent sur les conditions d’admission, le niveau exigé en fin d’études, les procédures de qualification, les certificats délivrés et les titres décernés.
+<sup>3</sup> En collaboration avec les organisations compétentes, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^12] fixe des prescriptions minimales pour la reconnaissance par la Confédération des filières de formation et des cours post-diplôme proposés par les écoles supérieures. Ces prescriptions portent sur les conditions d’admission, le niveau exigé en fin d’études, les procédures de qualification, les certificats délivrés et les titres décernés.
 
 <sup>4</sup> Les cantons peuvent proposer eux-mêmes des filières de formation.
 
@@ -391,7 +391,7 @@ Elle soutient notamment l’offre visant:
 
 <sup>3</sup> Elle soutient de surcroît les mesures visant à promouvoir la coordination, la transparence et la qualité de l’offre de formation continue à des fins professionnelles.
 
-<sup>4</sup> Les cours de formation continue à des fins professionnelles qu’elle encourage doivent être coordonnés avec les mesures concernant le marché du travail prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^12].
+<sup>4</sup> Les cours de formation continue à des fins professionnelles qu’elle encourage doivent être coordonnés avec les mesures concernant le marché du travail prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^13].
 
 # Chapitre 5 Procédures de qualification, certificats et titres
 
@@ -433,7 +433,7 @@ Seuls les titulaires d’un diplôme sanctionnant une formation professionnelle 
 
 <sup>1</sup> Reçoit le certificat fédéral de maturité professionnelle le titulaire d’un certificat fédéral de capacité qui a réussi l’examen de maturité professionnelle reconnu par la Confédération ou qui a suivi avec succès une procédure de qualification équivalente.
 
-<sup>2</sup> …[^13]
+<sup>2</sup> …[^14]
 
 <sup>3</sup> Les cantons veillent à ce que les examens de maturité professionnelle aient lieu et délivrent les certificats. La Confédération peut elle aussi, à titre complémentaire, organiser de tels examens.
 
@@ -493,13 +493,13 @@ Seuls les titulaires d’un diplôme sanctionnant une formation professionnelle 
 
 La Confédération peut offrir des cours de formation aux autres responsables de la formation professionnelle tels que les experts aux examens ou les autres personnes travaillant dans la formation professionnelle.
 
-###### Art. 48[^14] Encouragement de la formation pédagogique des enseignants
+###### Art. 48[^15] Encouragement de la formation pédagogique des enseignants
 
 <sup>1</sup> La Confédération encourage la pédagogie professionnelle.
 
-<sup>2</sup> Elle gère à cet effet la Haute école fédérale en formation professionnelle (HEFP). Les tâches et l’organisation de cette institution sont réglées dans la loi du 25 septembre 2020 sur la HEFP[^15].
+<sup>2</sup> Elle gère à cet effet la Haute école fédérale en formation professionnelle (HEFP). Les tâches et l’organisation de cette institution sont réglées dans la loi du 25 septembre 2020 sur la HEFP[^16].
 
-###### Art. 48a[^16]
+###### Art. 48a[^17]
 
 # Chapitre 7 Orientation professionnelle, universitaire et de carrière
 
@@ -519,7 +519,7 @@ La Confédération peut offrir des cours de formation aux autres responsables de
 
 <sup>1</sup> Les cantons veillent à offrir un service d’orientation professionnelle, universitaire et de carrière.
 
-<sup>2</sup> Ils veillent à coordonner l’orientation professionnelle, universitaire et de carrière avec les mesures relatives au marché du travail prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^17].
+<sup>2</sup> Ils veillent à coordonner l’orientation professionnelle, universitaire et de carrière avec les mesures relatives au marché du travail prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^18].
 
 # Chapitre 8 Participation de la Confédération aux coûts de la formation professionnelle; fonds en faveur de la formation professionnelle
 
@@ -538,11 +538,11 @@ Elle verse le reste de sa participation:
 - a. aux cantons et à des tiers pour qu’ils financent des projets de développement de la formation professionnelle et de développement de la qualité (art. 54);
 - b. aux cantons et à des tiers en contrepartie de prestations particulières d’intérêt public (art. 55);
 - c. à des tiers pour la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs et pour soutenir des filières de formation dans les écoles supérieures (art. 56);
-- d.[^18] aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 56*a*).
+- d.[^19] aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 56*a*).
 
 ###### Art. 53 Forfaits versés aux cantons
 
-<sup>1</sup> Les forfaits versés aux cantons sont calculés principalement sur la base du nombre de personnes effectuant une formation professionnelle initiale. Ils tiennent compte en outre, de manière appropriée, du volume et du genre de l’offre de formation initiale et de formation professionnelle supérieure. Le Conseil fédéral peut retenir des critères supplémentaires.[^19]
+<sup>1</sup> Les forfaits versés aux cantons sont calculés principalement sur la base du nombre de personnes effectuant une formation professionnelle initiale. Ils tiennent compte en outre, de manière appropriée, du volume et du genre de l’offre de formation initiale et de formation professionnelle supérieure. Le Conseil fédéral peut retenir des critères supplémentaires.[^20]
 
 <sup>2</sup>
 
@@ -550,7 +550,7 @@ Les forfaits sont versés aux cantons pour:
 
 - a.
   l’offre:
-  - 1. d’encadrement individuel spécialisé destiné aux personnes engagées dans une formation professionnelle initiale[^20] de deux ans (art. 18, al. 2),
+  - 1. d’encadrement individuel spécialisé destiné aux personnes engagées dans une formation professionnelle initiale[^21] de deux ans (art. 18, al. 2),
   - 2. de mesures préparant à la formation professionnelle initiale (art. 12),
   - 3. d’écoles professionnelles (art. 21),
   - 4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
@@ -593,7 +593,7 @@ Par prestations particulières d’intérêt public, on entend notamment:
 
 La Confédération peut soutenir par des subventions la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs; elle peut également soutenir des filières de formation dans les écoles supérieures, offertes par des organisations du monde du travail.
 
-###### Art. 56a[^21] Subventions aux personnes ayant suivi des cours préparatoires
+###### Art. 56a[^22] Subventions aux personnes ayant suivi des cours préparatoires
 
 <sup>1</sup> La Confédération peut verser des subventions aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 28).
 
@@ -603,7 +603,7 @@ La Confédération peut soutenir par des subventions la tenue des examens profes
 
 <sup>4</sup> Suite à une demande, la Confédération peut verser des subventions partielles aux personnes qui suivent des cours préparatoires aux examens professionnels fédéraux ou aux examens professionnels fédéraux supérieurs. Le Conseil fédéral règle les détails.
 
-###### Art. 56b[^22] Système d’information
+###### Art. 56b[^23] Système d’information
 
 <sup>1</sup> Le SEFRI gère un système d’information afin de contrôler le versement des subventions visées à l’art. 56*a* et d’établir et d’analyser des statistiques à ce sujet.
 
@@ -613,7 +613,7 @@ Il traite les données suivantes dans le système d’information:
 
 - a. les données permettant d’identifier les bénéficiaires des subventions visés à l’art. 56*a*, al. 1 et 4;
 - b. les données permettant d’identifier les personnes ayant passé des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs au sens de l’art. 28;
-- c.[^23] …
+- c.[^24] …
 - d. les données relatives à la subvention reçue en vertu de l’art. 56*a*, al. 1 et 4;
 - e. les données relatives aux cours préparatoires qui ont été suivis;
 - f. les données relatives aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs qui ont été passés.
@@ -638,18 +638,18 @@ Les subventions visées aux art. 53 à 56 ne sont allouées que si le projet:
 
 La Confédération réduit le montant des subventions allouées ou refuse d’en allouer de nouvelles si le bénéficiaire néglige gravement de s’acquitter des tâches qui lui incombent en vertu de la présente loi ou enfreint gravement ses obligations.
 
-###### Art. 59[^24] Financement et participation de la Confédération
+###### Art. 59[^25] Financement et participation de la Confédération
 
 <sup>1</sup>
 
 L’Assemblée fédérale approuve pour chaque période de subventionnement pluriannuelle, par voie d’arrêté fédéral simple:
 
-- a.
+- a.[^26] le plafond des dépenses pour les forfaits versés aux cantons en vertu de l’art. 53;
+- a<sup>bis</sup>. [^27] le plafond des dépenses fixé pour les indemnités versées à la HEFP en vertu de l’art. 48, al. 2;
+- a<sup>ter</sup>.[^28]
   le plafond des dépenses pour:
-  - 1. les forfaits versés aux cantons en vertu de l’art. 53,
-  - 2. les subventions destinées à la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs ainsi qu’aux filières de formation des écoles supérieures en vertu de l’art. 56,
-  - 3. les subventions versées en vertu de l’art. 56*a* aux personnes ayant suivi des cours préparatoires;
-- a<sup>bis</sup>. [^25] le plafond des dépenses fixé pour les indemnités versées à la HEFP en vertu de l’art. 48, al. 2;
+  - 1. les subventions destinées à la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs ainsi qu’aux filières de formation des écoles supérieures en vertu de l’art. 56,
+  - 2. les subventions versées en vertu de l’art. 56*a* aux personnes ayant suivi des cours préparatoires;
 - b.
   le crédit d’engagement pour:
   - 1. les subventions visées à l’art. 54 en faveur de projets de développement de la formation professionnelle et de développement de la qualité,
@@ -663,9 +663,9 @@ L’Assemblée fédérale approuve pour chaque période de subventionnement plur
 
 <sup>1</sup> Les organisations du monde du travail actives dans le domaine de la formation, de la formation continue à des fins professionnelles et de la tenue d’examens peuvent créer et alimenter leurs propres fonds pour encourager la formation professionnelle.
 
-<sup>2</sup> Elles définissent les buts de leur fonds en faveur de la formation professionnelle. Elles doivent notamment soutenir les entreprises de leur branche pour développer la formation spécifique à leur domaine.[^26]
+<sup>2</sup> Elles définissent les buts de leur fonds en faveur de la formation professionnelle. Elles doivent notamment soutenir les entreprises de leur branche pour développer la formation spécifique à leur domaine.[^29]
 
-<sup>3</sup> Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la participation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^27] est applicable par analogie.
+<sup>3</sup> Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la participation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^30] est applicable par analogie.
 
 <sup>4</sup>
 
@@ -693,8 +693,8 @@ Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
 Les autorités de recours sont:
 
 - a. une autorité cantonale désignée par le canton, pour les décisions prises par les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
-- b.[^28] le SEFRI, pour les autres décisions prises par des organisations extérieures à l’administration fédérale.
-- c. et d. [^29] …
+- b.[^31] le SEFRI, pour les autres décisions prises par des organisations extérieures à l’administration fédérale.
+- c. et d. [^32] …
 
 <sup>2</sup> Au surplus la procédure est régie par les dispositions générales du droit de la procédure administrative fédérale.
 
@@ -720,7 +720,7 @@ Sera puni de l’amende quiconque:
 - a. porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
 - b. utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 
-<sup>2</sup> Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^30] sont réservées.
+<sup>2</sup> Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^33] sont réservées.
 
 ###### Art. 64 Poursuite pénale
 
@@ -749,38 +749,15 @@ Dans la mesure où elle n’appartient pas à la Confédération, l’exécution
 
 ###### Art. 67 Tâches confiées à des tiers
 
-La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des émoluments pour les décisions et services rendus.[^31]
+La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des émoluments pour les décisions et services rendus.[^34]
 
-###### Art. 68 Reconnaissance des diplômes et des certificats étrangers[^32]
+###### Art. 68 Reconnaissance des diplômes et des certificats étrangers[^35]
 
 <sup>1</sup> Le Conseil fédéral règle la reconnaissance des diplômes et des certificats étrangers de la formation professionnelle couverte par la présente loi.
 
-<sup>2</sup> Il peut conclure de sa propre autorité des accords internationaux dans le domaine de la reconnaissance des diplômes et des certificats étrangers de la formation professionnelle.[^33]
+<sup>2</sup> Il peut conclure de sa propre autorité des accords internationaux dans le domaine de la reconnaissance des diplômes et des certificats étrangers de la formation professionnelle.[^36]
 
-###### Art. 69 Commission fédérale de la formation professionnelle
-
-<sup>1</sup> Le Conseil fédéral nomme une commission fédérale de la formation professionnelle.
-
-<sup>2</sup> La commission se compose de quinze membres au plus représentant la Confédération, les cantons, les organisations du monde du travail et les milieux scientifiques. Les cantons peuvent proposer trois membres.
-
-<sup>3</sup> La commission est dirigée par le secrétaire d’État à la formation, à la recherche et à l’innovation[^34].
-
-<sup>4</sup> Le SEFRI assure le secrétariat de la commission.
-
-###### Art. 70 Tâches de la Commission fédérale de la formation professionnelle
-
-<sup>1</sup>
-
-La Commission fédérale de la formation professionnelle est chargée des tâches suivantes:
-
-- a. elle conseille les autorités fédérales sur les questions générales relevant de la politique en matière de formation professionnelle et sur les questions de développement, de coordination et d’harmonisation de celles-ci avec la politique générale en matière de formation;
-- b. elle évalue les projets de développement de la formation professionnelle visés à l’art. 54, les demandes de subventions pour des prestations particulières d’intérêt public visées à l’art. 55 et les demandes de soutien dans le domaine de la formation professionnelle visées à l’art. 56 ainsi que les projets de recherche, les études, les projets pilote et les prestations de service dans le domaine de la formation professionnelle et de la formation continue à des fins professionnelles visées à l’art. 48, al. 2, let. b.
-
-<sup>2</sup> Elle peut émettre des propositions de sa propre initiative et fournir des recommandations à l’intention des autorités octroyant des subventions au sujet des projets à évaluer.
-
-###### Art. 71 Commission fédérale de la maturité professionnelle
-
-Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.[^35] Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
+###### Art. 69 à 71[^37]
 
 # Chapitre 10 Dispositions finales
 
@@ -798,7 +775,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>4</sup> La participation de la Confédération aux coûts de la formation professionnelle sera adaptée progressivement en vue d’atteindre, dans un délai de quatre ans, la part définie à l’art. 59, al. 2.
 
-###### Art. 73a[^36] Dispositions transitoires relatives à la modification du 16 décembre 2022 (Reconnaissance de diplômes cantonaux et intercantonaux délivrés selon l’ancien droit)
+###### Art. 73a[^38] Dispositions transitoires relatives à la modification du 16 décembre 2022 (Reconnaissance de diplômes cantonaux et intercantonaux délivrés selon l’ancien droit)
 
 <sup>1</sup> La Confédération a la compétence de reconnaître des diplômes cantonaux et intercantonaux délivrés selon l’ancien droit et obtenus dans un domaine de la formation professionnelle qui relève de la compétence de la Confédération conformément à la présente loi.
 
@@ -810,42 +787,44 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^37]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^39]
 
-[^1]: RS 101
-[^2]: FF 2000 5256
-[^3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
-[^4]: RS 220
-[^5]: RS 415.0
-[^6]: Nouvelle teneur selon l’art. 34 ch. 3 de la LF du 17 juin 2011 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-[^7]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Introduit par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4929; FF 2003 7047). Abrogé par l’annexe ch. 4 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^9]: RS 170.512
-[^10]: Phrase introduite par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
-[^11]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^12]: RS 837.0
-[^13]: Abrogé par l’annexe ch. II 2 de la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
-[^14]: Nouvelle teneur selon l’art. 36 de la L du 25 sept. 2020 sur la HEFP, en vigueur depuis le 1er août 2021 (RO 2021 414; FF 2020 641).
-[^15]: RS 412.106
-[^16]: Introduit par l’annexe ch. 1 de la LF du 18 juin 2010 (RO 2010 5003; FF 2009 6525). Abrogé par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, avec effet au 1er août 2021 (RO 2021 414; FF 2020 641).
-[^17]: RS 837.0
-[^18]: Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
-[^19]: Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^20]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
-[^21]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2000 5256
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
+[^5]: RS 220
+[^6]: RS 415.0
+[^7]: Nouvelle teneur selon l’art. 34 ch. 3 de la LF du 17 juin 2011 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+[^8]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Introduit par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4929; FF 2003 7047). Abrogé par l’annexe ch. 4 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^10]: RS 170.512
+[^11]: Phrase introduite par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
+[^12]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: RS 837.0
+[^14]: Abrogé par l’annexe ch. II 2 de la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
+[^15]: Nouvelle teneur selon l’art. 36 de la L du 25 sept. 2020 sur la HEFP, en vigueur depuis le 1er août 2021 (RO 2021 414; FF 2020 641).
+[^16]: RS 412.106
+[^17]: Introduit par l’annexe ch. 1 de la LF du 18 juin 2010 (RO 2010 5003; FF 2009 6525). Abrogé par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, avec effet au 1er août 2021 (RO 2021 414; FF 2020 641).
+[^18]: RS 837.0
+[^19]: Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^20]: Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^21]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
 [^22]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
-[^23]: Abrogée par l’annexe ch. 8 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^24]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
-[^25]: Introduit par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, en vigueur depuis le 1er août 2021 (RO 2021 414; FF 2020 641).
-[^26]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^27]: RS 221.215.311
-[^28]: Nouvelle teneur selon l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^29]: Abrogées par l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^30]: RS 241
-[^31]: Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005 (RO 2005 4635; FF 2004 117).
-[^32]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
-[^33]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
-[^34]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^35]: Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^36]: Introduit par l’annexe ch. 3 de la LF du 16 déc. 2022 relative à l’encouragement de la formation dans le domaine des soins infirmiers, en vigueur depuis le 1er juil. 2024 (RO 2024 212; FF 2022 1498).
-[^37]: ACF du 19 nov. 2003
+[^23]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^24]: Abrogée par l’annexe ch. 8 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 75; FF 2024 900).
+[^27]: Introduit par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, en vigueur depuis le 1er août 2021 (RO 2021 414; FF 2020 641).
+[^28]: Introduite par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 75; FF 2024 900).
+[^29]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^30]: RS 221.215.311
+[^31]: Nouvelle teneur selon l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^32]: Abrogées par l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^33]: RS 241
+[^34]: Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005 (RO 2005 4635; FF 2004 117).
+[^35]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
+[^36]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
+[^37]: Abrogés par le ch. I de la LF du 27 sept. 2024, avec effet au 1er mars 2025 (RO 2025 75; FF 2024 900).
+[^38]: Introduit par l’annexe ch. 3 de la LF du 16 déc. 2022 relative à l’encouragement de la formation dans le domaine des soins infirmiers, en vigueur depuis le 1er juil. 2024 (RO 2024 212; FF 2022 1498).
+[^39]: ACF du 19 nov. 2003

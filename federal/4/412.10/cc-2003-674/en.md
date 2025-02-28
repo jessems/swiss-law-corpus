@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Federal Act of 13 December 2002 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Act, VPETA)"
 short: "VPETA"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-en-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20250301/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20250301-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act*<br>*on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Act, VPETA)
 
-of 13 December 2002 (Status as of 1 July 2024)
+of 13 December 2002 (Status as of 1 March 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -646,12 +646,12 @@ The Confederation shall reduce approved subsidies or withhold new subsidies if t
 
 For each multi-year subsidy period, the Federal Assembly shall issue a simple Federal Decree to approve the following:
 
-- a.
+- a.[^24] the expenditure limits for the fixed subsidies paid to the Cantons referred to in Article 53;
+- a<sup>bis</sup>.[^25] the expenditure limits for the subsidy payments to SFUVET under Article 48 paragraph 2;
+- a<sup>ter</sup>.[^26]
   the expenditure limits for:
-  - 1. the fixed subsidies paid to the Cantons referred to in Article 53,
-  - 2. the subsidies referred to in Article 56 for organising federal professional examinations, advanced federal professional examinations and study programmes at professional education institutions,
-  - 3. the subsidies referred to in Article 56*a* to persons who complete a preparatory course;
-- a<sup>bis</sup>.[^24] the details of subsidy payments to SFUVET under Article 48 paragraph 2;
+  - 1. the subsidies referred to in Article 56 for organising federal professional examinations, advanced federal professional examinations and study programmes at professional education institutions,
+  - 2. the subsidies referred to in Article 56*a* to persons who complete a preparatory course;
 - b.
   the guaranteed budget for:
   - 1. subsidies referred to in Article 54 for projects that seek to develop and improve the quality of the VPET system,
@@ -665,9 +665,9 @@ For each multi-year subsidy period, the Federal Assembly shall issue a simple Fe
 
 <sup>1</sup> In order to promote the VPET system, professional organisations responsible for organising VET, professional education, job-related CET and corresponding examinations may create and maintain their own VPET funds.
 
-<sup>2</sup> The professional organisations shall describe the purpose of their VPET fund. Specifically, the fund should be used to fund the activities of companies in their branch that carry out training activities for specific fields of activity.[^25]
+<sup>2</sup> The professional organisations shall describe the purpose of their VPET fund. Specifically, the fund should be used to fund the activities of companies in their branch that carry out training activities for specific fields of activity.[^27]
 
-<sup>3</sup> At the request of corresponding professional organisation, the Federal Council may declare the professional organisation’s VPET fund mandatory for all companies within the given economic branch and require that each company contribute to the fund. By analogy, the provisions of the Federal Act of 28 September 1956[^26] on the Declaration of General Application of Collective Employment Agreements also apply.
+<sup>3</sup> At the request of corresponding professional organisation, the Federal Council may declare the professional organisation’s VPET fund mandatory for all companies within the given economic branch and require that each company contribute to the fund. By analogy, the provisions of the Federal Act of 28 September 1956[^28] on the Declaration of General Application of Collective Employment Agreements also apply.
 
 <sup>4</sup>
 
@@ -695,8 +695,8 @@ In order for a fund to qualify as mandatory, the following conditions must be me
 The appeal authorities are:
 
 - a. a local cantonal authority selected by the Canton, for decisions reached by the Cantons or by VET or professional education providers working under a contract signed with the Canton;
-- b.[^27] SERI, for decisions reached by professional organisations outside the Confederation.
-- [tab] c. and d.[^28] …
+- b.[^29] SERI, for decisions reached by professional organisations outside the Confederation.
+- [tab] c. and d.[^30] …
 
 <sup>2</sup> All other cases shall be governed by the general provisions on federal administrative procedure.
 
@@ -726,7 +726,7 @@ Any person who:
 
 shall be liable to a fine.
 
-<sup>2</sup> The criminal provisions of the Federal Act of 19 December 1986[^29] on Unfair Competition are reserved.
+<sup>2</sup> The criminal provisions of the Federal Act of 19 December 1986[^31] on Unfair Competition are reserved.
 
 ###### Art. 64 Prosecution
 
@@ -755,38 +755,15 @@ The Cantons shall be responsible for implementing all measures that have not bee
 
 ###### Art. 67 Delegation of tasks to third parties
 
-The Confederation and the Cantons may delegate implementation to professional organisations. These organisations may charge fees for consultation and services rendered.[^30]
+The Confederation and the Cantons may delegate implementation to professional organisations. These organisations may charge fees for consultation and services rendered.[^32]
 
-###### Art. 68 Recognition of foreign vocational and professional qualifications[^31]
+###### Art. 68 Recognition of foreign vocational and professional qualifications[^33]
 
 <sup>1</sup> The Federal Council shall establish criteria for the recognition of foreign vocational and professional qualifications that fall within the scope of application of this Act.
 
-<sup>2</sup> The Federal Council may independently enter into international agreements on the recognition of foreign vocational and professional qualifications.[^32]
+<sup>2</sup> The Federal Council may independently enter into international agreements on the recognition of foreign vocational and professional qualifications.[^34]
 
-###### Art. 69 Federal Commission for Vocational and Professional Education and Training
-
-<sup>1</sup> The Federal Council shall create a Federal Commission for Vocational and Professional Education and Training (EBBK).
-
-<sup>2</sup> The EBBK shall be composed of no more than 15 representatives chosen from federal and cantonal levels, from professional organisations as well as from academic circles. The Cantons shall have the right to nominate three members.
-
-<sup>3</sup> The EBBK shall be run by the State Secretary of SERI.
-
-<sup>4</sup> SERI shall run the EBBK Secretariat.
-
-###### Art. 70 Tasks of the EBBK
-
-<sup>1</sup>
-
-The EBBK shall carry out the following tasks:
-
-- a. the provision of advice to the Confederation on general matters relating to the VPET system as well as on matters relating to development, coordination and harmonisation with general education sector policies;
-- b. the assessment of VPET development projects referred to in Article 54, requests for funding of specific activities that serve the public interest referred to in Article 55, subsidies for professional education referred to in Article 56 as well as activities relating to research, studies, pilot projects and services relating to the VET, professional education and job-related CET sectors referred to in Article 48 paragraph 2 letter b.
-
-<sup>2</sup> The EBBK may also submit its own proposals and provide grant funding agencies with recommendations on projects under assessment.
-
-###### Art. 71 Federal Vocational Baccalaureate Commission
-
-The Federal Council shall appoint a Federal Vocational Baccalaureate Commission (FVBC).[^33] The FVBC shall act as an advisory body for all matters relating to the FVB, particularly the recognition of qualification procedures.
+###### Art. 69–71[^35]
 
 # Chapter 10 Final Provisions
 
@@ -804,7 +781,7 @@ The repeal and amendment of current legislation are regulated in the Annex.
 
 <sup>4</sup> The Confederation shall gradually increase its subsidy over a period of four years until this subsidy reaches the level established in Article 59 paragraph 2.
 
-###### Art. 73a[^34] Transitional provision to the Amendment of 16 December 2022 (Recognition of cantonal and intercantonal qualifications under the old law)
+###### Art. 73a[^36] Transitional provision to the Amendment of 16 December 2022 (Recognition of cantonal and intercantonal qualifications under the old law)
 
 <sup>1</sup> The Confederation is responsible for recognising cantonal and intercantonal qualifications under the old law in fields of VPET that fall under federal jurisdiction in accordance with this Act.
 
@@ -816,7 +793,7 @@ The repeal and amendment of current legislation are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the date when this Act comes into force.
 
-Commencement Date: 1 January 2004[^35]
+Commencement Date: 1 January 2004[^37]
 
 Annex
 
@@ -828,14 +805,14 @@ I
 
 The following enactments are repealed:
 
-- 1. Federal Act of 19 April 1978[^36] on Vocational Education and Training;
-- 2. Federal Act of 19 June 1992[^37] on Financial Aid to Professional Education Institutions Specialised in Social Care.
+- 1. Federal Act of 19 April 1978[^38] on Vocational Education and Training;
+- 2. Federal Act of 19 June 1992[^39] on Financial Aid to Professional Education Institutions Specialised in Social Care.
 
 II
 
 The following enactments are amended as follows:
 
-…[^38]
+…[^40]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -860,18 +837,20 @@ The following enactments are amended as follows:
 [^21]: Inserted by No I of FA of 16 Dec 2016, in force since 1 Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^22]: Repealed by Annex No 8 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), with effect from 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^23]: Amended by No I of FA of 16 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^24]: Inserted by Art. 36 of the SFUVET Act of 25 Sept. 2020, in force since 1 Aug. 2021 (AS 2021 414; BBl 2020 661).
-[^25]: Second sentence amended by Annex No 13 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^26]: SR 221.215.311
-[^27]: Amended by Annex No 35 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^28]: Repealed by Annex No 35 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^29]: SR 241
-[^30]: Sentence inserted by No II of the FA of 17 Dec. 2004, in force since 5 Oct. 2005 (AS 2005 4635; BBl 2004 145).
-[^31]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
-[^32]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
-[^33]: Amended by No I 6.2 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-[^34]: Inserted by Annex No 3 of the FA of 16 Dec. 2022 on Promoting Training in the Nursing Profession, in force since 1 July 2024 (AS 2024 212; BBl 2022 1498).
-[^35]: FCD of 19 Nov. 2003.
-[^36]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2]
-[^37]: [AS 1992 1973]
-[^38]: The amendments may be consulted under AS 2003 4557.
+[^24]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 March 2025 (AS 2025 75; BBl 2024 900).
+[^25]: Inserted by Art. 36 of the SFUVET Act of 25 Sept. 2020, in force since 1 Aug. 2021 (AS 2021 414; BBl 2020 661).
+[^26]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 March 2025 (AS 2025 75; BBl 2024 900).
+[^27]: Second sentence amended by Annex No 13 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^28]: SR 221.215.311
+[^29]: Amended by Annex No 35 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^30]: Repealed by Annex No 35 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^31]: SR 241
+[^32]: Sentence inserted by No II of the FA of 17 Dec. 2004, in force since 5 Oct. 2005 (AS 2005 4635; BBl 2004 145).
+[^33]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
+[^34]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
+[^35]: Repealed by No I of the FA of 27 Sept. 2024, with effect from 1 March 2025 (AS 2025 75; BBl 2024 900).
+[^36]: Inserted by Annex No 3 of the FA of 16 Dec. 2022 on Promoting Training in the Nursing Profession, in force since 1 July 2024 (AS 2024 212; BBl 2022 1498).
+[^37]: FCD of 19 Nov. 2003.
+[^38]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2]
+[^39]: [AS 1992 1973]
+[^40]: The amendments may be consulted under AS 2003 4557.
