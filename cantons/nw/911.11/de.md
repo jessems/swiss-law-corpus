@@ -1,791 +1,462 @@
 ---
 jurisdiction: "NW"
 number: "911.11"
-title: "Vollzugsverordnung zum Gesetz über das Polizeiwesen"
+title: "Verordnung zum Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/229560/de"
+version: "2025-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/911.11/versions/1350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12010"
-format: "pdf"
+format: "lexwork"
 ---
 
 911.11
-Vollzugsverordnung
-zum Gesetz über das Polizeiwesen
+
+Verordnung<br>zum Gesetz über das Polizeiwesen \*
+
 (Polizeiverordnung, PolV)
-vom 14. Oktober 2014 (Stand 1. November 2014)
+
+vom 14.10.2014 (Stand 01.03.2025)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 55
-und 66 des Gesetzes vom 11. Juni 2014 über das Polizeiwesen (Polizeigesetz, PolG)1),
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 55 und 66 des Gesetzes vom 11. Juni 2014 über das Polizeiwesen (Polizeigesetz, PolG)[^1], \*
+
 beschliesst:
-1 Organisation
-§ 1
-
-Gliederung
-
-Die Polizei gliedert sich in folgende Dienstabteilungen:
-1.
-Verkehrs- und Sicherheitspolizei;
-2.
-Kriminalpolizei;
-3.
-Kommandodienst.
-1
-
-Die Dienstabteilungen sind in einzelne Dienststellen gegliedert; diese
-können in Gruppen unterteilt werden.
-2
-
-§ 2
-
-Verkehrs- und Sicherheitspolizei
-
-Die Verkehrs- und Sicherheitspolizei ist zuständig für:
-1.
-die Überwachung und Kontrolle des Verkehrs auf öffentlichen
-Strassen und Gewässern;
-2.
-die Massnahmen für die öffentliche Sicherheit und Ordnung sowie
-den Personen- und Objektschutz.
-1
-
-§ 3
-
-Kriminalpolizei
-
-Die Kriminalpolizei ist zuständig für die präventiven und repressiven
-Massnahmen zur Bekämpfung von strafbaren Handlungen im Kantonsgebiet sowie den Staatsschutz.
-1
-
-1)
-
-NG 911.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-911.11
-§ 4
-
-Kommandodienst
-
-Der Kommandodienst:
-1.
-beschafft der Polizeikommandantin oder dem Polizeikommandanten die Führungsgrundlagen;
-2.
-besorgt die Stabsaufgaben;
-3.
-betreibt die Einsatzzentrale.
-1
-
-§ 5
-
-Sondergruppen
-
-Die Polizei führt zu ihrer Aufgabenerfüllung folgende Sondergruppen:
-1.
-Alpine Einsatzgruppe;
-2.
-ARV (Arbeits- und Ruhezeitverordnung);
-3.
-Hundeführer;
-4.
-Intervention;
-5.
-Motorradfahrer;
-6.
-Ordnungsdienst;
-7.
-Seepolizei;
-8.
-Verkehrsinstruktion.
-1
-
-Die Polizeikommandantin oder der Polizeikommandant kann bei Bedarf weitere, zeitlich befristete Sondergruppen bilden.
-2
-
-§ 6
-
-Funktionen
-
-Bei der Polizei gibt es folgende Funktionen:
-1.
-Polizeikommandantin oder Polizeikommandant;
-2.
-Dienstabteilungsleiterin oder Dienstabteilungsleiter;
-3.
-Dienstellenleiterin oder Dienststellenleiter;
-4.
-Gruppenführerin oder Gruppenführer;
-5.
-Polizistin oder Polizist;
-6.
-Polizeianwärterin oder Polizeianwärter;
-7.
-zivile Verwaltungsangestellte.
-1
-
-Für die Funktionen gemäss Ziff. 1 und 2 sind Stellvertretungen festzulegen.
-2
-
-Das Polizeikorps setzt sich aus den Polizeiangehörigen mit den Funktionen gemäss Ziff. 1–5 zusammen.
-3
-
-§ 7
-
-Dienstgrad, Offiziersrang
-
-Die Direktion ordnet den einzelnen Funktionen in einer Weisung die
-möglichen Dienstgrade zu.
-1
-
-2
-
-911.11
-Die Anstellungsinstanz weist jedem Korpsangehörigen den Dienstgrad
-zu.
-2
-
-Korpsangehörige mit den Funktionen gemäss § 6 Abs. 1 Ziff. 1 und 2
-sind im Offiziersrang.
-3
-
-§ 8
-
-Polizeikommandantin, Polizeikommandant
-
-Die Polizeikommandantin oder der Polizeikommandant ist insbesondere zuständig für:
-1.
-den Dienstbetrieb;
-2.
-die Organisation des Polizeiführungsstabes als beratendes Organ;
-3.
-die Gliederung und Aufgabenzuteilung der Dienstabteilungen;
-4.
-den Erlass der erforderlichen Dienstanweisungen insbesondere
-über die Organisation, den Dienstbetrieb, die Kommunikation, die
-Sondergruppen, die Rekrutierung, die Aus- und Weiterbildung,
-die Führung im Polizeieinsatz sowie die Bekleidung und Ausrüstung;
-5.
-die Regelung der personellen und funktionellen Unterstellungen
-durch Organigramme und Weisungen;
-6.
-die Festlegung der Aufgaben der einzelnen Stellen im Stellenbeschrieb.
-1
 
-§ 9
+# 1 Organisation
 
-Offizierspikett
+###### § 1 Gliederung
 
-Korpsangehörige im Offiziersrang leisten abwechselnd das Offizierspikett und stellen die ständige Polizeiführung sicher.
-1
+<sup>1</sup> Die Polizei gliedert sich in folgende Abteilungen: \*
 
-Die Pikettoffizierin oder der Pikettoffizier ist zuständig für:
-1.
-die Festlegung der Belohnungen bei der Mitwirkung von Privaten
-bei Personennachforschungen gemäss Art. 26 Abs. 3 PolG;
-2.
-Identitätsfeststellungen gemäss Art. 27 Abs. 3 PolG, die länger
-als zwei Stunden dauern;
-3.
-Wegweisungen und Fernhaltungen gemäss Art. 31 PolG;
-4.
-den Polizeigewahrsam gemäss Art. 35 ff. PolG;
-5.
-Massnahmen
-gemäss
-dem
-Persönlichkeitsschutzgesetz
-(PSchG)2);
-6.
-die Durchsuchung von nicht öffentlichen Räumlichkeiten gemäss
-Art. 40 PolG;
-7.
-die Überwachung des Post- und Fernmeldeverkehrs ausserhalb
-von Strafverfahren;
-2
+- 1. Verkehrs- und Sicherheitspolizei;
+- 2. Kriminalpolizei;
+- 3. \* Kommandoabteilung.
 
-2)
+<sup>2</sup> Die Abteilungen sind in einzelne Dienste gegliedert; diese können in Gruppen unterteilt werden. \*
 
-NG 211.2
+###### § 2 Verkehrs- und Sicherheitspolizei
 
-3
+<sup>1</sup> Die Verkehrs- und Sicherheitspolizei ist zuständig für:
 
-911.11
-8.
+- 1. die Überwachung und Kontrolle des Verkehrs auf öffentlichen Strassen und Gewässern;
+- 2. die Massnahmen für die öffentliche Sicherheit und Ordnung sowie den Personen- und Objektschutz.
 
-Aufgebote für:
-a)
-externe Polizeikräfte,
-b)
-Kantons- oder Notfallarzt,
-c)
-Care-Team,
-d)
-weitere ereignisbezogene Einsatzkräfte;
-die Einberufung von Medienkonferenzen.
+###### § 3 Kriminalpolizei
 
-9.
-§ 10
+<sup>1</sup> Die Kriminalpolizei ist zuständig für die präventiven und repressiven Massnahmen zur Bekämpfung von strafbaren Handlungen im Kantonsgebiet sowie den Nachrichtendienst. \*
 
-Weitere Pikettdienste
+<sup>2</sup> Sie führt eine Fachstelle für das Bedrohungsmanagement. \*
 
-Die Leiterinnen oder Leiter sowie ihre Stellvertreterinnen oder Stellvertreter der Dienstabteilungen Verkehrs- und Sicherheitspolizei sowie Kriminalpolizei leisten abwechselnd Pikett und stellen die ständige Führung der jeweiligen Abteilung sicher.
-1
+###### § 4 Kommandoabteilung \*
 
-Korpsangehörige können zu Pikettdienst verpflichtet werden, um die
-dauernde Einsatzbereitschaft der Dienstabteilungen und Sondergruppen sicherzustellen.
-2
+<sup>1</sup> Die Kommandoabteilung: \*
 
-2 Dienstrecht
-2.1 Allgemeine Bestimmungen
-§ 11
+- 1. beschafft der Polizeikommandantin oder dem Polizeikommandanten die Führungsgrundlagen;
+- 2. besorgt die Stabsaufgaben;
+- 3. betreibt die Einsatzzentrale.
 
-Grundsatz
+###### § 5 Sondergruppen
 
-Soweit diese Verordnung nichts anderes regelt, gelten die Bestimmungen der Personalgesetzgebung3).
-1
+<sup>1</sup> Die Polizei führt zu ihrer Aufgabenerfüllung folgende Sondergruppen:
 
-§ 12
+- 1. Alpine Einsatzgruppe;
+- 2. \* …
+- 3. Hundeführer;
+- 4. Intervention;
+- 5. Motorradfahrer;
+- 6. Ordnungsdienst;
+- 7. Seepolizei;
+- 8. \* Verkehrsinstruktion;
+- 9. \* Führungsunterstützung.
 
-Anstellungsinstanz
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant kann bei Bedarf weitere, zeitlich befristete Sondergruppen bilden.
 
-Die Polizeikommandantin oder der Polizeikommandant ist Anstellungsinstanz für alle Korpsangehörigen sowie für die Polizeianwärterinnen
-und Polizeianwärter.
-1
+###### § 6 Funktionen
 
-2
+<sup>1</sup> Bei der Polizei gibt es folgende Funktionen:
 
-Sie oder er legt die Anfangslöhne fest.
+- 1. Polizeikommandantin oder Polizeikommandant;
+- 2. \* Abteilungschefin oder Abteilungschef;
+- 3. \* Dienstchefin oder Dienstchef;
+- 4. Gruppenführerin oder Gruppenführer;
+- 5. Polizistin oder Polizist;
+- 6. Polizeianwärterin oder Polizeianwärter;
+- 7. zivile Verwaltungsangestellte.
 
-3
+<sup>2</sup> Für die Funktionen gemäss Ziff. 1 und 2 sind Stellvertretungen festzulegen.
 
-Die Anstellung erfolgt nach Rücksprache mit der Direktion.
+<sup>3</sup> Das Polizeikorps setzt sich aus den Polizeiangehörigen mit den Funktionen gemäss Ziff. 1–5 zusammen.
 
-§ 13
-
-Anstellungsbedingungen
+###### § 7 Dienstgrad, Offiziersrang
 
-Zur Aufnahme in das Polizeikorps sind die Voraussetzungen gemäss §
-16 Ziff. 1–5 sowie ein erfolgreicher Abschluss der Polizeischule erforderlich.
-1
+<sup>1</sup> Die Direktion ordnet den einzelnen Funktionen in einer Weisung die möglichen Dienstgrade zu.
 
-3)
+<sup>2</sup> Die Anstellungsinstanz weist jedem Korpsangehörigen den Dienstgrad zu.
 
-4
+<sup>3</sup> Korpsangehörige mit den Funktionen gemäss § 6 Abs. 1 Ziff. 1 und 2 sind im Offiziersrang.
 
-NG 165.1
+###### § 8 Polizeikommandantin, Polizeikommandant
 
-911.11
-Für Bewerberinnen und Bewerber, die bereits anderswo Polizeidienst
-geleistet haben, kann eine Ausnahme von § 16 Ziff. 5 gemacht werden.
-2
-
-Für Bewerberinnen und Bewerber mit besonderer Fachausbildung
-kann auf das Alterserfordernis gemäss § 16 Ziff. 5 sowie auf das Erfordernis des Abschlusses einer Polizeischule verzichtet werden.
-3
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant ist insbesondere zuständig für:
 
-4
+- 1. den Dienstbetrieb;
+- 2. die Organisation des Polizeiführungsstabes als beratendes Organ;
+- 3. \* die Gliederung und Aufgabenzuteilung der Abteilungen;
+- 4. \* den Erlass der erforderlichen Dienstbefehle insbesondere über die Organisation, den Dienstbetrieb, die Kommunikation, die Sondergruppen, die Rekrutierung, die Aus- und Weiterbildung, die Führung im Polizeieinsatz sowie die Bekleidung und Ausrüstung;
+- 5. die Regelung der personellen und funktionellen Unterstellungen durch Organigramme und Weisungen;
+- 6. die Festlegung der Aufgaben der einzelnen Stellen im Stellenbeschrieb.
 
-Für Verwaltungsangestellte gelten § 16 Ziff. 1–4.
+###### § 9 Offizierin, Offizier \*
 
-§ 14
+<sup>1</sup> … \*
 
-Aufgabenwahrnehmung
+<sup>2</sup> Die Offizierin oder der Offizier ist zuständig für: \*
 
-Die Korpsangehörigen haben sich ungeachtet ihrer Zuteilung zu einer
-Dienstabteilung mit allen polizeilichen Aufgaben zu befassen.
-1
+- 1. die Festlegung der Belohnungen bei der Mitwirkung von Privaten bei Personennachforschungen gemäss Art. 26 Abs. 3 PolG;
+- 2. Identitätsfeststellungen gemäss Art. 27 Abs. 3 PolG, die länger als zwei Stunden dauern;
+- 3. Wegweisungen und Fernhaltungen gemäss Art. 31 PolG;
+- 4. den Polizeigewahrsam gemäss Art. 35 ff. PolG;
+- 5. Massnahmen gemäss dem Persönlichkeitsschutzgesetz (PSchG)[^2];
+- 6. die Durchsuchung von nicht öffentlichen Räumlichkeiten gemäss Art. 40 PolG;
+- 7. die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren;
+- 8. Aufgebote für:
+  -  externe Polizeikräfte,
+  -  Kantons- oder Notfallarzt,
+  -  Care-Team,
+  -  weitere ereignisbezogene Einsatzkräfte;
+- 9. die Einberufung von Medienkonferenzen.
 
-Sie haben im Dienst unabhängig vom zugeteilten Aufgabenbereich tätig zu werden, wenn sie eine strafbare Handlung verhindern können
-oder wenn ihnen eine begangene Straftat bekannt wird.
-2
+###### § 10 Pikettdienste \*
 
-§ 15
+<sup>1</sup> Korpsangehörige im Offiziersrang leisten abwechselnd das Offizierspikett und stellen die ständige Polizeiführung sicher. \*
 
-Pflichten der Polizeiangehörigen
+<sup>1a</sup> Die Abteilungschefinnen und -chefs und ihre Stellvertreterinnen und Stellvertreter leisten abwechselnd Pikett und stellen die ständige Führung der jeweiligen Abteilung sicher. \*
 
-Polizeiangehörige erfüllen die ihnen übertragenen Aufgaben gewissenhaft, unparteiisch und beförderlich. Sie:
-1.
-vermeiden jedes Verhalten, das dem Ruf der Polizei schadet;
-2.
-verhalten sich innerhalb und ausserhalb des Dienstes vorbildlich;
-3.
-sind bei der Ausübung des Dienstes und im Kontakt mit der Bevölkerung höflich, hilfsbereit und bestimmt;
-4.
-üben ihren Dienst mit Sorgfalt gegenüber Dritten, Mitarbeitenden,
-Tieren, der Ausrüstung und Sachen Dritter aus;
-5.
-erfüllen ihre Dienstpflichten ohne Ansehen der betroffenen Person; Umstände, welche Polizeiangehörige befangen erscheinen
-lassen, melden sie ihren Vorgesetzten.
-1
+<sup>2</sup> Korpsangehörige können zu Pikettdienst verpflichtet werden, um die dauernde Einsatzbereitschaft der Abteilungen und Sondergruppen sicherzustellen. \*
 
-Korpsangehörige haben auch ausserhalb der Dienstzeit einem Aufgebot Folge zu leisten.
-2
+# 2 Dienstrecht
 
-2.2 Polizeianwärterin, Polizeianwärter
-§ 16
+## 2.1 Allgemeine Bestimmungen
 
-Aufnahmebedingungen
+###### § 11 Grundsatz
 
-Für die Anstellung als Polizeianwärterin oder Polizeianwärter sind als
-Mindesterfordernisse zu erfüllen:
-1.
-das Schweizer Bürgerrecht;
-2.
-ein einwandfreier Leumund;
-3.
-der Nachweis guter Gesundheit;
-1
+<sup>1</sup> Soweit diese Verordnung nichts anderes regelt, gelten die Bestimmungen der Personalgesetzgebung[^3].
 
-5
+###### § 12 Anstellungsinstanz
 
-911.11
-4.
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant ist Anstellungsinstanz für alle Korpsangehörigen sowie für die Polizeianwärterinnen und Polizeianwärter.
 
-eine erfolgreich abgeschlossene Berufsausbildung oder die Maturität;
-ein Lebensalter zwischen 22 und 35 Jahren; und
-das Bestehen einer Eignungsprüfung.
+<sup>2</sup> Sie oder er legt die Anfangslöhne fest.
 
-5.
-6.
-§ 17
+<sup>3</sup> Die Anstellung erfolgt nach Rücksprache mit der Direktion.
 
-Eignungsprüfung
+###### § 13 Anstellungsbedingungen
 
-Die Eignungsprüfung besteht aus:
-1.
-einem Eignungsgespräch;
-2.
-einem schriftlichen Teil mit für den Polizeiberuf relevantem Inhalt;
-3.
-einer Sportprüfung;
-4.
-allfälligen weiteren Tests.
-1
+<sup>1</sup> Zur Aufnahme in das Polizeikorps sind die Voraussetzungen gemäss § 16 Ziff. 1–5 sowie ein erfolgreicher Abschluss der Polizeischule erforderlich.
 
-§ 18
+<sup>2</sup> Für Bewerberinnen und Bewerber, die bereits anderswo Polizeidienst geleistet haben, kann eine Ausnahme von § 16 Ziff. 5 gemacht werden.
 
-Ausbildung
+<sup>3</sup> Für Bewerberinnen und Bewerber mit besonderer Fachausbildung kann auf das Alterserfordernis gemäss § 16 Ziff. 5 sowie auf das Erfordernis des Abschlusses einer Polizeischule verzichtet werden.
 
-Polizeianwärterinnen und Polizeianwärter werden an der Polizeischule
-zu Polizistinnen und Polizisten ausgebildet.
-1
+<sup>4</sup> Für Verwaltungsangestellte gelten § 16 Ziff. 1–4.
 
-Die Polizeikommandantin oder der Polizeikommandant bestimmt:
-1.
-die Ausbildungsziele;
-2.
-den Ausbildungsstoff;
-3.
-die Organisation im Rahmen der geltenden Vereinbarungen
-betreffend den Besuch auswärtiger Polizeischulen.
-2
+###### § 14 Aufgabenwahrnehmung
 
-§ 19
+<sup>1</sup> Die Korpsangehörigen haben sich ungeachtet ihrer Zuteilung zu einer Abteilung mit allen polizeilichen Aufgaben zu befassen. \*
 
-Praktischer Einsatz
+<sup>2</sup> Sie haben im Dienst unabhängig vom zugeteilten Aufgabenbereich tätig zu werden, wenn sie eine strafbare Handlung verhindern können oder wenn ihnen eine begangene Straftat bekannt wird.
 
-Beim praktischen Einsatz bei der Polizei untersteht die Polizeianwärterin oder der Polizeianwärter den gleichen Dienstvorschriften wie die
-Korpsangehörigen.
-1
+###### § 15 Pflichten der Polizeiangehörigen
 
-§ 20
+<sup>1</sup> Polizeiangehörige erfüllen die ihnen übertragenen Aufgaben gewissenhaft, unparteiisch und beförderlich. Sie:
 
-Wesentliche Kündigungsgründe
+- 1. vermeiden jedes Verhalten, das dem Ruf der Polizei schadet;
+- 2. verhalten sich innerhalb und ausserhalb des Dienstes vorbildlich;
+- 3. sind bei der Ausübung des Dienstes und im Kontakt mit der Bevölkerung höflich, hilfsbereit und bestimmt;
+- 4. üben ihren Dienst mit Sorgfalt gegenüber Dritten, Mitarbeitenden, Tieren, der Ausrüstung und Sachen Dritter aus;
+- 5. erfüllen ihre Dienstpflichten ohne Ansehen der betroffenen Person; Umstände, welche Polizeiangehörige befangen erscheinen lassen, melden sie ihren Vorgesetzten.
 
-Jedes Nichtbestehen der Berufsprüfung oder ein Ausschluss von der
-Polizeischule gelten als wesentliche Gründe gemäss Art. 59 Abs. 1 des
-Personalgesetzes (PersG)4).
-1
+<sup>2</sup> Korpsangehörige haben auch ausserhalb der Dienstzeit einem Aufgebot Folge zu leisten.
 
-§ 21
+## 2.2 Polizeianwärterin, Polizeianwärter
 
-Rückerstattungspflicht der Ausbildungskosten
+###### § 16 Aufnahmebedingungen
 
-Polizeianwärterinnen und Polizeianwärter beziehungsweise Polizistinnen und Polizisten haben dem Kanton die mit der Ausbildung entstandenen Kosten (inklusive Lohn während der Polizeischule) zurückzuerstatten, wenn sie:
-1.
-die Ausbildung abbrechen;
-1
+<sup>1</sup> Für die Anstellung als Polizeianwärterin oder Polizeianwärter sind als Mindesterfordernisse zu erfüllen:
 
-4)
+- 1. das Schweizer Bürgerrecht;
+- 2. ein einwandfreier Leumund;
+- 3. der Nachweis guter Gesundheit;
+- 4. eine erfolgreich abgeschlossene Berufsausbildung oder die Maturität;
+- 5. ein Lebensalter zwischen 22 und 35 Jahren; und
+- 6. das Bestehen einer Eignungsprüfung.
 
-6
+###### § 17 Eignungsprüfung
 
-NG 165.1
+<sup>1</sup> Die Eignungsprüfung besteht aus:
 
-911.11
-2.
-3.
+- 1. einem Eignungsgespräch;
+- 2. einem schriftlichen Teil mit für den Polizeiberuf relevantem Inhalt;
+- 3. einer Sportprüfung;
+- 4. allfälligen weiteren Tests.
 
-die Berufsprüfung nicht bestehen;
-binnen dreier Jahre nach dem Anstellungsbeginn als Polizistin
-oder Polizist aus dem Arbeitsverhältnis austreten.
+###### § 18 Ausbildung
 
-Vorbehalten bleibt die Kostenübernahme durch das Konkordatsmitglied im Sinne von Art. 32 Abs. 3 des Konkordates über Errichtung und
-Betrieb einer interkantonalen Polizeischule Hitzkirch 5), wenn Polizistinnen oder Polizisten in den Dienst eines anderen Konkordatsmitglieds
-wechseln.
-2
+<sup>1</sup> Polizeianwärterinnen und Polizeianwärter werden an der Polizeischule zu Polizistinnen und Polizisten ausgebildet.
 
-Die Rückerstattung ist vor dem Stellenantritt als Polizeianwärterin oder
-Polizeianwärter in einem Vertrag zu regeln. Sie richtet sich nach den
-Vorschriften der Weiterbildungsverordnung über die Rückerstattung von
-Weiterbildungskosten6).
-3
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant bestimmt:
 
-2.3 Arbeitszeiten, Erreichbarkeit
-§ 22
+- 1. die Ausbildungsziele;
+- 2. den Ausbildungsstoff;
+- 3. die Organisation im Rahmen der geltenden Vereinbarungen betreffend den Besuch auswärtiger Polizeischulen.
 
-Arbeitszeiten
+###### § 19 Praktischer Einsatz
 
-Die Arbeitszeiten für Polizeiangehörige sind auf die besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet. Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung
-betreffend die Öffnungszeiten, die Block- und Gleitzeiten, die gleitende
-Arbeitszeit sowie die Jahresarbeitszeit sind für Polizeiangehörige nicht
-anwendbar.
-1
+<sup>1</sup> Beim praktischen Einsatz bei der Polizei untersteht die Polizeianwärterin oder der Polizeianwärter den gleichen Dienstvorschriften wie die Korpsangehörigen.
 
-Die Polizeikommandantin oder der Polizeikommandant regelt die Einsatzzeiten in einer Weisung.
-2
+###### § 20 Wesentliche Kündigungsgründe
 
-3
+<sup>1</sup> Jedes Nichtbestehen der Berufsprüfung oder ein Ausschluss von der Polizeischule gelten als wesentliche Gründe gemäss Art. 59 Abs. 1 des Personalgesetzes (PersG)[^4].
 
-Der Dienstbetrieb wird im Dienst- und Arbeitsplan festgelegt.
+###### § 21 Rückerstattungspflicht der Ausbildungskosten
 
-Die Polizeikommandantin oder der Polizeikommandant kann in begründeten Einzelfällen Ausnahmen von den festgelegten Arbeits- und
-Einsatzzeiten vorsehen.
-4
+<sup>1</sup> Polizeianwärterinnen und Polizeianwärter beziehungsweise Polizistinnen und Polizisten haben dem Kanton die mit der Ausbildung entstandenen Kosten (inklusive Lohn während der Polizeischule) zurückzuerstatten, wenn sie:
 
-§ 23
+- 1. die Ausbildung abbrechen;
+- 2. die Berufsprüfung nicht bestehen;
+- 3. binnen dreier Jahre nach dem Anstellungsbeginn als Polizistin oder Polizist aus dem Arbeitsverhältnis austreten.
 
-Erreichbarkeit
+<sup>2</sup> Vorbehalten bleibt die Kostenübernahme durch das Konkordatsmitglied im Sinne von Art. 32 Abs. 3 des Konkordates über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch[^5], wenn Polizistinnen oder Polizisten in den Dienst eines anderen Konkordatsmitglieds wechseln.
 
-Alle Korpsangehörigen müssen während dem Pikettdienst gewährleisten, dass sie sich binnen 35 Minuten ab Alarmierung und unter Einhaltung der gesetzlichen Vorschriften bei der Einsatzzentrale der Polizei
-einfinden.
-1
+<sup>3</sup> Die Rückerstattung ist vor dem Stellenantritt als Polizeianwärterin oder Polizeianwärter in einem Vertrag zu regeln. Sie richtet sich nach den Vorschriften der Weiterbildungsverordnung über die Rückerstattung von Weiterbildungskosten[^6].
 
-5)
-6)
+## 2.3 Arbeitszeiten, Erreichbarkeit
 
-NG 912.4
-NG 165.114
+###### § 22 Arbeitszeiten
 
-7
+<sup>1</sup> Die Arbeitszeiten für Polizeiangehörige sind auf die besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet. Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung betreffend die Öffnungszeiten, die Block- und Gleitzeiten, die gleitende Arbeitszeit sowie die Jahresarbeitszeit sind für Polizeiangehörige nicht anwendbar.
 
-911.11
-2.4 Weiterbildung
-§ 24
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant regelt die Einsatzzeiten in einem Dienstbefehl. \*
 
-Weiterbildung
+<sup>3</sup> Der Dienstbetrieb wird im Dienst- und Arbeitsplan festgelegt.
 
-Die Polizeikommandantin oder der Polizeikommandant fördert die Weiterbildung der Polizeiangehörigen auf allen Stufen. Sie oder er kann im
-Einvernehmen mit der Direktion Kurse und Vorträge veranstalten oder
-Korpsangehörige zum Besuch von Schulen, Vorträgen, Kursen und
-Lehrgängen sowie Samariter- und Rettungskursen verpflichten.
-1
+<sup>4</sup> Die Polizeikommandantin oder der Polizeikommandant kann in begründeten Einzelfällen Ausnahmen von den festgelegten Arbeits- und Einsatzzeiten vorsehen.
 
-§ 25
+###### § 23 Erreichbarkeit
 
-Körperliche Leistungsfähigkeit
+<sup>1</sup> Alle Korpsangehörigen müssen während dem Pikettdienst gewährleisten, dass sie sich binnen 35 Minuten ab Alarmierung und unter Einhaltung der gesetzlichen Vorschriften bei der Einsatzzentrale der Polizei einfinden.
 
-Die Polizeikommandantin oder der Polizeikommandant fördert die körperliche Leistungsfähigkeit der Polizeiangehörigen.
-1
+## 2.4 Weiterbildung
+
+###### § 24 Weiterbildung
+
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant fördert die Weiterbildung der Polizeiangehörigen auf allen Stufen. Sie oder er kann im Einvernehmen mit der Direktion Kurse und Vorträge veranstalten oder Korpsangehörige zum Besuch von Schulen, Vorträgen, Kursen und Lehrgängen sowie Samariter- und Rettungskursen verpflichten.
+
+###### § 25 Körperliche Leistungsfähigkeit
+
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant fördert die körperliche Leistungsfähigkeit der Polizeiangehörigen.
 
 Zu diesem Zwecke werden Anlässe zur sportlichen Betätigung veranstaltet und die körperliche Leistungsfähigkeit geprüft.
-3 Ausrüstung, Bekleidung und Bewaffnung
-§ 26
 
-Grundsatz
+# 3 Ausrüstung, Bekleidung und Bewaffnung
 
-Korpsangehörige sowie Polizeianwärterinnen und Polizeianwärter werden auf Kosten des Kantons uniformiert, bewaffnet und ausgerüstet.
-1
+###### § 26 Grundsatz
 
-Ausrüstungsgegenstände, die nicht persönlich abgegeben werden,
-zählen zum Korpsmaterial und werden nur bei Bedarf zur Verfügung gestellt.
-2
+<sup>1</sup> Korpsangehörige sowie Polizeianwärterinnen und Polizeianwärter werden auf Kosten des Kantons uniformiert, bewaffnet und ausgerüstet.
 
-Ausrüstung und Bewaffnung bleiben Eigentum des Kantons und dürfen nur zu dienstlichen Zwecken verwendet werden.
-3
+<sup>2</sup> Ausrüstungsgegenstände, die nicht persönlich abgegeben werden, zählen zum Korpsmaterial und werden nur bei Bedarf zur Verfügung gestellt.
 
-4
+<sup>3</sup> Ausrüstung und Bewaffnung bleiben Eigentum des Kantons und dürfen nur zu dienstlichen Zwecken verwendet werden.
 
-Die Direktion ordnet die Einzelheiten in einer Weisung.
+<sup>4</sup> Die Direktion ordnet die Einzelheiten in einer Weisung.
 
-Bei Austritt oder Entlassung aus dem Polizeidienst sind dem Kanton
-alle Uniformstücke, Dienstwaffen, Ausrüstungsgegenstände, Dienstausweise und die dienstlichen Akten, einschliesslich Kopien irgendwelcher
-Art, zurückzugeben.
-5
+<sup>5</sup> Bei Austritt oder Entlassung aus dem Polizeidienst sind dem Kanton alle Uniformstücke, Dienstwaffen, Ausrüstungsgegenstände, Dienstausweise und die dienstlichen Akten, einschliesslich Kopien irgendwelcher Art, zurückzugeben.
 
-§ 27
+###### § 27 Sorgfaltspflicht
 
-Sorgfaltspflicht
+<sup>1</sup> Die Polizeiangehörigen sind zur sachgemässen Pflege von Bewaffnung und Ausrüstung verpflichtet.
 
-Die Polizeiangehörigen sind zur sachgemässen Pflege von Bewaffnung und Ausrüstung verpflichtet.
-1
+<sup>2</sup> Fahrlässig verlorene oder beschädigte Gegenstände werden auf Kosten der Polizistin oder des Polizisten ersetzt oder instand gestellt.
 
-Fahrlässig verlorene oder beschädigte Gegenstände werden auf
-Kosten der Polizistin oder des Polizisten ersetzt oder instand gestellt.
-2
+<sup>3</sup> Verluste und Mängel sind unverzüglich zu melden.
 
-3
+###### § 28 Waffen
 
-8
+<sup>1</sup> Die Polizei verfügt über folgende Waffen:
 
-Verluste und Mängel sind unverzüglich zu melden.
+- 1. Hand- und Faustfeuerwaffen:
+  -  Automatische und halbautomatische Waffen,
+  -  Repetierwaffen,
+  -  Pistolen,
+  -  Einzellader.
+- 2. übrige Waffen:
+  -  Destabilisierungsgeräte (DSG),
+  -  Polizei-Einsatz-Stock,
+  -  Handwurfkörper,
+  -  weitere Waffen gemäss Waffengesetz.
 
-911.11
-§ 28
+<sup>2</sup> Die Polizei darf neue Waffen und deren Bestandteile erst nach Zustimmung der Direktion verwenden.
 
-Waffen
+<sup>3</sup> Die Verwendung von Waffen zu Testzwecken bedarf der Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
 
-Die Polizei verfügt über folgende Waffen:
-1.
-Hand- und Faustfeuerwaffen:
-a.
-Automatische und halbautomatische Waffen,
-b.
-Repetierwaffen,
-c.
-Pistolen,
-d.
-Einzellader.
-2.
-übrige Waffen:
-a.
-Destabilisierungsgeräte (DSG),
-b.
-Polizei-Einsatz-Stock,
-c.
-Handwurfkörper,
-d.
-weitere Waffen gemäss Waffengesetz.
-1
+###### § 29 Munition
 
-Die Polizei darf neue Waffen und deren Bestandteile erst nach Zustimmung der Direktion verwenden.
-2
+<sup>1</sup> Die Polizei verwendet folgende Munitionsarten:
 
-Die Verwendung von Waffen zu Testzwecken bedarf der Bewilligung
-der Polizeikommandantin oder des Polizeikommandanten.
-3
+- 1. Pistolenmunition;
+- 2. Gewehrmunition;
+- 3. Granaten; und
+- 4. Kartuschen.
 
-§ 29
+<sup>2</sup> Die Polizei darf neue oder andere Munitionsarten erst nach Zustimmung der Direktion verwenden.
 
-Munition
+<sup>3</sup> Die Verwendung von Munition zu Testzwecken bedarf der Bewilligung der Polizeikommandantin oder des Polizeikommandanten.
 
-Die Polizei verwendet folgende Munitionsarten:
-1.
-Pistolenmunition;
-2.
-Gewehrmunition;
-3.
-Granaten; und
-4.
-Kartuschen.
-1
+# 4 Private Sicherheitsdienstleistungen
 
-Die Polizei darf neue oder andere Munitionsarten erst nach Zustimmung der Direktion verwenden.
-2
+###### § 30 Bewilligungsverfahren
 
-Die Verwendung von Munition zu Testzwecken bedarf der Bewilligung
-der Polizeikommandantin oder des Polizeikommandanten.
-3
+<sup>1</sup> Die Polizei ist Bewilligungsbehörde im Sinne des Konkordates über private Sicherheitsdienstleistungen[^7].
 
-4 Private Sicherheitsdienstleistungen
-§ 30
+<sup>2</sup> Sie fordert die für die Bewilligungserteilung erforderlichen Unterlagen ein.
 
-Bewilligungsverfahren
+# 5 Datenschutz
 
-Die Polizei ist Bewilligungsbehörde im Sinne des Konkordates über
-private Sicherheitsdienstleistungen7).
-1
+###### § 31 Gegenstand
 
-Sie fordert die für die Bewilligungserteilung erforderlichen Unterlagen
-ein.
-2
+<sup>1</sup> Dieses Kapitel regelt den Betrieb und die Benützung der elektronischen Datenbearbeitungssysteme der Polizei mit Ausnahme von gerichtspolizeilichen Daten und Daten in Systemen des Bundes, sofern auf diese Bundesrecht anwendbar ist.
 
-7)
+<sup>2</sup> Gerichtspolizeiliche Daten sind sämtliche Daten, die zur Abklärung einer strafbaren Handlung erhoben werden; für sie gelten die Bestimmungen der Strafprozessordnung[^8].
 
-NG 911.2
+###### § 32 Zweck
 
-9
+<sup>1</sup> Elektronische Datenbearbeitungssysteme dienen:
 
-911.11
-5 Datenschutz
-§ 31
+- 1. der Verwaltung von Personen , Fall- und Sachdaten;
+- 2. der unterstützenden Geschäftskontrolle und dem Journal;
+- 3. dem Erstellen und Bearbeiten von Berichten.
 
-Gegenstand
+<sup>2</sup> Mit den elektronischen Datenbearbeitungssystemen dürfen nur personen-, fall- und sachbezogene Daten bearbeitet werden, die zur Erfüllung der gesetzlichen Aufgaben unerlässlich sind.
 
-Dieses Kapitel regelt den Betrieb und die Benützung der elektronischen Datenbearbeitungssysteme der Polizei mit Ausnahme von gerichtspolizeilichen Daten und Daten in Systemen des Bundes, sofern auf
-diese Bundesrecht anwendbar ist.
-1
+###### § 33 Verantwortlichkeit
 
-Gerichtspolizeiliche Daten sind sämtliche Daten, die zur Abklärung einer strafbaren Handlung erhoben werden; für sie gelten die Bestimmungen der Strafprozessordnung8).
-2
+<sup>1</sup> Die Verantwortung für die Einhaltung des Datenschutzes und die Gewährleistung der Datensicherheit liegt bei der Polizeikommandantin oder dem Polizeikommandanten.
 
-§ 32
+<sup>2</sup> Die Polizei und das Informatikleistungszentrum (ILZ) stellen durch organisatorische und technische Massnahmen sicher, dass die Datenschutzbestimmungen des Bundes und des Kantons eingehalten werden und die Datensicherheit jederzeit gewährleistet ist.
 
-Zweck
+<sup>3</sup> Die Polizeiangehörigen haben die Vorschriften der Polizei und des ILZ einzuhalten.
 
-Elektronische Datenbearbeitungssysteme dienen:
-1.
-der Verwaltung von Personen , Fall- und Sachdaten;
-2.
-der unterstützenden Geschäftskontrolle und dem Journal;
-3.
-dem Erstellen und Bearbeiten von Berichten.
-1
+###### § 34 Berechtigungen
 
-Mit den elektronischen Datenbearbeitungssystemen dürfen nur personen-, fall- und sachbezogene Daten bearbeitet werden, die zur Erfüllung
-der gesetzlichen Aufgaben unerlässlich sind.
-2
+<sup>1</sup> Die elektronischen Datenbearbeitungssysteme sind ausschliesslich von berechtigten Polizeiangehörigen zu betreiben und anzuwenden.
 
-§ 33
+<sup>2</sup> Die Polizeiangehörigen haben zu denjenigen Personendaten Zugriff, die zur Erfüllung ihrer gesetzlichen Aufgaben zwingend notwendig sind.
 
-Verantwortlichkeit
+<sup>3</sup> Auf Antrag der Polizeikommandantin oder des Polizeikommandanten bezeichnet die Direktion die Stellen und Funktionen bei der Polizei mit Lese-, Schreib-, Mutations- oder Rechercheberechtigungen in den Datenbearbeitungssystemen.
 
-Die Verantwortung für die Einhaltung des Datenschutzes und die Gewährleistung der Datensicherheit liegt bei der Polizeikommandantin
-oder dem Polizeikommandanten.
-1
+<sup>4</sup> Die Polizeikommandantin oder der Polizeikommandant überprüft die Berechtigungen der Polizeiangehörigen jährlich.
 
-Die Polizei und das Informatikleistungszentrum (ILZ) stellen durch organisatorische und technische Massnahmen sicher, dass die Datenschutzbestimmungen des Bundes und des Kantons eingehalten werden
-und die Datensicherheit jederzeit gewährleistet ist.
-2
+###### § 35 Löschung und Widerruf von Daten
 
-Die Polizeiangehörigen haben die Vorschriften der Polizei und des ILZ
-einzuhalten.
-3
+<sup>1</sup> Auf Antrag der Polizeikommandantin oder des Polizeikommandanten bezeichnet die Direktion eine Stelle, die verantwortlich ist:
 
-§ 34
+- 1. für den Widerruf der Daten gemäss Art. 26 Abs. 2 PolG;
+- 2. für die Löschung der Daten gemäss Art. 60 PolG.
 
-Berechtigungen
+# 6 Schlussbestimmungen
 
-Die elektronischen Datenbearbeitungssysteme sind ausschliesslich
-von berechtigten Polizeiangehörigen zu betreiben und anzuwenden.
-1
+###### § 36 Änderung bisherigen Rechts
 
-Die Polizeiangehörigen haben zu denjenigen Personendaten Zugriff,
-die zur Erfüllung ihrer gesetzlichen Aufgaben zwingend notwendig sind.
-2
+<sup>1</sup> Anhang 6 der Vollzugsverordnung vom 1. Dezember 1998 zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Entlöhnungsverordnung, EntlV)[^9] wird wie folgt geändert: …
 
-8)
+###### § 37 Aufhebung bisherigen Rechts
 
-SR 312.0
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-10
+- 1. Dienstreglement vom 12. Oktober 1992 über die Kantonspolizei[^10];
+- 2. Reglement vom 19. September 1988 über die Dienstkleidung, die persönliche Bewaffnung und Ausrüstung der Polizeibeamten[^11];
+- 3. Reglement 19. September 1988 über die Beförderung bei der Kantonspolizei[^12];
+- 4. Reglement vom 4. November 1996 über die Haltung von Polizeihunden[^13].
 
-911.11
-Auf Antrag der Polizeikommandantin oder des Polizeikommandanten
-bezeichnet die Direktion die Stellen und Funktionen bei der Polizei mit
-Lese-, Schreib-, Mutations- oder Rechercheberechtigungen in den Datenbearbeitungssystemen.
-3
+###### § 38 Inkrafttreten
 
-Die Polizeikommandantin oder der Polizeikommandant überprüft die
-Berechtigungen der Polizeiangehörigen jährlich.
-4
-
-§ 35
-
-Löschung und Widerruf von Daten
-
-Auf Antrag der Polizeikommandantin oder des Polizeikommandanten
-bezeichnet die Direktion eine Stelle, die verantwortlich ist:
-1.
-für den Widerruf der Daten gemäss Art. 26 Abs. 2 PolG;
-2.
-für die Löschung der Daten gemäss Art. 60 PolG.
-1
-
-6 Schlussbestimmungen
-§ 36
-
-Änderung bisherigen Rechts
-
-Anhang 6 der Vollzugsverordnung vom 1. Dezember 1998 zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Entlöhnungsverordnung, EntlV)9) wird wie folgt geändert: …
-1
-
-§ 37
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1.
-Dienstreglement vom 12. Oktober 1992 über die Kantonspolizei10);
-2.
-Reglement vom 19. September 1988 über die Dienstkleidung, die
-persönliche Bewaffnung und Ausrüstung der Polizeibeamten 11);
-3.
-Reglement 19. September 1988 über die Beförderung bei der
-Kantonspolizei12);
-4.
-Reglement vom 4. November 1996 über die Haltung von Polizeihunden13).
-1
-
-§ 38
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. November 2014 in Kraft.
-
-NG165.113
-A 1992, 1650
-11)
-A 1988, 1693
-12)
-A 1988, 1699
-13)
-A 1996, 2117
-9)
-
-10)
-
-11
-
-911.11
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-14.10.2014
-
-01.11.2014
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Verordnung tritt am 1. November 2014 in Kraft.
 
 A 2014, 1790
 
-12
+# Änderungstabelle - Nach Beschluss
 
-911.11
-Änderungstabelle - Nach Artikel
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.10.2014 | 01.11.2014 | Erlass | Erstfassung | A 2014, 1790 |
+| 18.02.2025 | 01.03.2025 | Erlasstitel | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | Ingress | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 1 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 1 Abs. 1, 3. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 1 Abs. 2 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 3 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 3 Abs. 2 | eingefügt | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 4 | Titel geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 4 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 5 Abs. 1, 2. | aufgehoben | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 5 Abs. 1, 8. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 5 Abs. 1, 9. | eingefügt | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 6 Abs. 1, 2. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 6 Abs. 1, 3. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 8 Abs. 1, 3. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 8 Abs. 1, 4. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 9 | Titel geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 9 Abs. 1 | aufgehoben | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 9 Abs. 2 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 | Titel geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 Abs. 1a | eingefügt | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 Abs. 2 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 14 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 22 Abs. 2 | geändert | 2025-009 |
 
-Beschluss
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.10.2014 | 01.11.2014 | Erstfassung | A 2014, 1790 |
+| Erlasstitel | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| Ingress | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 1 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 1 Abs. 1, 3. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 1 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 3 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 3 Abs. 2 | 18.02.2025 | 01.03.2025 | eingefügt | 2025-009 |
+| § 4 | 18.02.2025 | 01.03.2025 | Titel geändert | 2025-009 |
+| § 4 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 5 Abs. 1, 2. | 18.02.2025 | 01.03.2025 | aufgehoben | 2025-009 |
+| § 5 Abs. 1, 8. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 5 Abs. 1, 9. | 18.02.2025 | 01.03.2025 | eingefügt | 2025-009 |
+| § 6 Abs. 1, 2. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 6 Abs. 1, 3. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 8 Abs. 1, 3. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 8 Abs. 1, 4. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 9 | 18.02.2025 | 01.03.2025 | Titel geändert | 2025-009 |
+| § 9 Abs. 1 | 18.02.2025 | 01.03.2025 | aufgehoben | 2025-009 |
+| § 9 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 10 | 18.02.2025 | 01.03.2025 | Titel geändert | 2025-009 |
+| § 10 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 10 Abs. 1a | 18.02.2025 | 01.03.2025 | eingefügt | 2025-009 |
+| § 10 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 14 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 22 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
 
-Änderung
-
-Fundstelle
-
-Erlass
-
-14.10.2014
-
-01.11.2014
-
-Erstfassung
-
-A 2014, 1790
-
-13
+[^1]: NG 911.1
+[^2]: NG 211.2
+[^3]: NG 165.1
+[^4]: NG 165.1
+[^5]: NG 912.4
+[^6]: NG 165.114
+[^7]: NG 911.2
+[^8]: SR 312.0
+[^9]: NG165.113
+[^10]: A 1992, 1650
+[^11]: A 1988, 1693
+[^12]: A 1988, 1699
+[^13]: A 1996, 2117
