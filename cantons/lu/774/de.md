@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "774"
 title: "Kantonale Energieverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/59464/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11253"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 774
 Kantonale Energieverordnung
 (KEnV)
-vom 25. September 2018 (Stand 1. Januar 2019)
+vom 25. September 2018 (Stand 1. März 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8, 10 Absätze 1 und 2, 12 Absatz 4, 13 Absatz 4, 14 Absatz 5, 15 Absätze 2 und 3, 18 Absatz 2, 19 Absatz 3, 20 Absatz 3, 24 Absatz 3, 26 Absatz 1, 28 Absatz 3, 30 Absätze 1 und 3 sowie 32 Absatz 2 des Kantonalen Energiegesetzes vom
@@ -94,8 +94,8 @@ Die in Absatz 2 erwähnten Inhalte können Gegenstand eines Konzepts oder eines 
 
 Thermische Netze
 Wird gleichzeitig mit dem Baubewilligungsverfahren für ein thermisches Netz ein Enteignungsverfahren durchgeführt, erfolgt eine gemeinsame öffentliche Auflage aller Gesuchsunterlagen. Der Regierungsrat erlässt zusammen mit seinem Entscheid über das
-Enteignungsrecht allfällige Bewilligungen und Verfügungen aller kantonalen Stellen und
-eröffnet die Baubewilligung der Gemeinde.
+Enteignungsrecht allfällige Bewilligungen und Verfügungen aller kantonalen Stellen
+und eröffnet die Baubewilligung der Gemeinde.
 1
 
 § 5
@@ -157,10 +157,9 @@ GEAK-pflichtig im Sinn von § 10 Absatz 1 des Gesetzes sind Gebäude der Kategor
 
 2
 
-Eigentümerinnen und Eigentümer, die für Sanierungsmassnahmen an der Gebäudehülle
-eine Finanzhilfe nach § 10 Absatz 2 des Gesetzes beantragen, haben zusammen mit dem
-Beitragsgesuch einen gültigen Gebäudeenergieausweis mit Beratungsbericht (GEAK
-Plus) für das betreffende Gebäude einzureichen, soweit der GEAK Plus für diese Gebäudekategorie zur Verfügung steht und die Finanzhilfe 10 000 Franken übersteigt.
+Eigentümerinnen und Eigentümer, die für Sanierungsmassnahmen an der Gebäudehülle eine Finanzhilfe nach § 10 Absatz 2 des Gesetzes beantragen, haben zusammen mit
+dem Beitragsgesuch einen gültigen Gebäudeenergieausweis mit Beratungsbericht (GEAK Plus) für das betreffende Gebäude einzureichen, soweit der GEAK Plus für diese
+Gebäudekategorie zur Verfügung steht und die Finanzhilfe 10 000 Franken übersteigt.
 3
 
 Die Dienststelle Umwelt und Energie ist für den Vollzug der Vorschriften zum Gebäudeenergieausweis zuständig. Sie kann andere kantonale Stellen beiziehen. Bei Neubauten ist der Gebäudeenergieausweis im Rahmen des Baubewilligungsverfahrens zusammen mit der Ausführungsbestätigung gemäss § 28 von der Baubewilligungsbehörde einzuverlangen.
@@ -220,21 +219,39 @@ Nr. 774
 
 5
 
-3.2 Eigenstromerzeugung bei Neubauten
+3.2 Eigenstromerzeugung bei Bauten *
 § 13
 
-Mindestvorgabe, Art der Stromerzeugung
-Die auf dem, am oder im Gebäude installierte Elektrizitätserzeugungsanlage muss bei
-Neubauten mindestens eine installierte Leistung von 10 W pro m² Energiebezugsfläche
-erbringen, insgesamt jedoch nicht mehr als 30 kW.
+Mindestvorgaben, Art der Stromerzeugung *
+Bei Neubauten gilt das Stromerzeugungspotenzial im Sinn von § 15 Absatz 1 des Gesetzes als angemessen ausgenutzt, wenn die belegbare Dachfläche vollständig mit PVModulen belegt ist oder mit einer anderen auf, an oder in dem Gebäude selbst oder einem anderen Gebäude innerhalb eines Areals derselben Eigentümerschaft installierten
+Anlage Elektrizität im selben Umfang erzeugt wird. Dabei wird davon ausgegangen,
+dass ein Quadratmeter PV-Fläche eine Leistung von 200 Watt erbringt. *
 1
 
 2
 
-Die Art der Eigenstromerzeugung ist bei Neubauten frei wählbar, soweit sie auf dem,
-am oder im Gebäude erfolgt.
-3
+Bei bestehenden Bauten gilt als Dachsanierung im Sinn von § 15 Absatz 1bis des Gesetzes die neue Eindeckung oder Abdichtung des Daches. Für die Ausnutzung des Stromerzeugungspotenzials ist die Hälfte der bei Neubauten geltenden Anforderungen gemäss
+Absatz 1 zu erfüllen. *
+2bis
 
+Als belegbare Dachfläche gelten 50 Prozent der zur Eigenstromerzeugung nutzbaren
+Dachfläche. Die nutzbare Dachfläche ergibt sich aus der Summe aller Teildachflächen,
+die grösser als 25 m² sind und die Installation von mindestens sechs zusammenhängenden Photovoltaik-Modulen ermöglichen sowie *
+a.
+bei Neubauten entweder einen Winkel von 0 bis 20 Grad gegenüber der Horizontalen oder einen Winkel bis 60 Grad gegenüber der Horizontalen und eine Ausrichtung zwischen West-Nordwest (110 Grad) und Ost-Nordost (-110 Grad) haben, oder
+b.
+bei bestehenden Bauten eine Eignung von mindestens «gut» gemäss Geodatenmodell «Solarenergie: Eignung Dächer (Sonnendach.ch)» des Bundesamtes für Energie aufweisen.
+2ter
+Terrassen gelten nicht als nutzbare Dachfläche. *
+2quater
+
+Solarthermieanlagen können angerechnet werden. Dabei wird davon ausgegangen,
+dass ein Quadratmeter Solarthermie-Fläche *
+a.
+bei Schrägdächern einem Quadratmeter PV-Fläche entspricht,
+b.
+bei Flachdächern drei Quadratmeter PV-Fläche entspricht.
+3
 Elektrizität aus Wärmekraftkopplungsanlagen kann nur berücksichtigt werden, wenn
 sie nicht zur Erfüllung der Anforderungen an die Deckung des Wärmebedarfs (gemäss
 Art. 1.23 Anhang 1) eingerechnet wird.
@@ -242,25 +259,32 @@ Art. 1.23 Anhang 1) eingerechnet wird.
 § 14
 
 Nachweis, Ersatzabgabe
-Der Nachweis der minimal zu installierenden Leistung gemäss § 13 Absatz 1 ist im
-Baubewilligungsverfahren mittels Formular zu erbringen.
+Der Nachweis, dass die Anforderungen gemäss § 13 erfüllt werden, ist im Baubewilligungs- oder Meldeverfahren mittels Formular zu erbringen. *
 1
 
 2
 
-Bei der Bauabnahme ist zu belegen, dass die effektiv installierte Leistung der im Nachweis errechneten minimalen Leistung entspricht. Ab einer Abweichung von ≥ 1 kW
-nicht realisierter Leistung ist die Ersatzabgabe geschuldet.
+Wird die gemäss § 13 zu realisierende Leistung um mehr als 1 kW unterschritten, ist
+die Ersatzabgabe geschuldet. Vorbehalten bleibt § 15. *
 3
 
 Die Ersatzabgabe beträgt 1000 Franken pro kW nicht realisierter Leistung und ist der
 Gemeinde zu bezahlen.
 
+6
+
+Nr. 774
+
 § 15
 
-Befreiung
-Befreit von der Pflicht zur Eigenstromerzeugung sind Erweiterungen von bestehenden
-Gebäuden, wenn die neu geschaffene Energiebezugsfläche weniger als 50 m² oder maximal 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr
-als 1000 m² beträgt.
+Befreiung und Ausnahme *
+Befreit von der Pflicht zur Eigenstromerzeugung sind *
+a. * Teildachflächen, auf denen der erwartete Jahresertrag weniger als 800 kWh pro
+kWp installierter Leistung beträgt,
+b. * Traglufthallen, Gewächshäuser und Wintergärten mit verglastem Dach sowie Folientunnel und andere vergleichbare Bauten.
+2
+Können die Mindestvorgaben gemäss § 13 bezüglich der Dachbelegung mit PV-Modulen aufgrund von konkreten Gegebenheiten am Gebäude im Einzelfall planerisch nachweislich nicht vollumfänglich erreicht werden, gilt die Pflicht zur Eigenstromerzeugung
+mit der Installation der maximal möglichen Dachbelegung als erfüllt. *
 1
 
 3.3 Grossverbraucher
@@ -275,10 +299,6 @@ b.
 c.
 nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
 1
-
-6
-
-Nr. 774
 
 § 17
 
@@ -300,6 +320,10 @@ selbst und regeln die Aufnahme und den Ausschluss von Mitgliedern.
 Wärmekraftkopplungsanlagen
 Wärmeerzeugungsanlagen, die mit fossiler Energie betrieben werden und eine thermische Leistung von weniger als 2 MW aufweisen, müssen nicht als Wärmekraftkopplungsanlagen ausgestaltet werden.
 1
+
+Nr. 774
+
+7
 
 § 19
 
@@ -333,10 +357,6 @@ Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf. Die Gemeinden
 orientieren sich am Gebäudestandard «Energiestadt 2015».
 1
 
-Nr. 774
-
-7
-
 2
 
 Ist die Einhaltung des Standards aus technischen, wirtschaftlichen, finanz- oder sozialpolitischen Gründen nicht zumutbar oder wegen des Denkmalschutzes nicht möglich,
@@ -363,6 +383,10 @@ ausgeschöpften Voranschlagskredites des Aufgabenbereichs möglich.
 
 Förderbeiträge
 Auf Förderbeiträge besteht kein Rechtsanspruch.
+
+8
+
+Nr. 774
 
 2
 
@@ -392,10 +416,6 @@ dass ihnen der vorzeitige Baubeginn bewilligt wurde. Die Bewilligung des vorzeit
 Baubeginns verleiht keinen Anspruch auf einen Beitrag.
 1
 
-8
-
-Nr. 774
-
 § 26
 
 Auszahlung
@@ -418,9 +438,16 @@ Projektnachweis einzureichen, mit dem belegt wird, dass die energierelevanten Vo
 Projektnachweis.
 1
 
+Nr. 774
+
+9
+
 2
 
-Der Projektnachweis ist von der Bauherrschaft und von dem oder der Projektverantwortlichen zu unterzeichnen.
+Der Projektnachweis ist mit einem von der Bauherrschaft und der projektverantwortlichen Person eigenhändig unterzeichneten Unterschriftenblatt im PDF-Format digital
+einzureichen. Alternativ kann der Projektnachweis mit einer elektronischen Signatur
+nach Artikel 14 Absatz 2bis des Schweizerischen Obligationenrechts (OR) vom 30. März
+19113 versehen oder nach einer Authentifizierung mit einem zugelassenen elektronischen Identitätsnachweis digital eingereicht werden. *
 
 § 28
 
@@ -433,58 +460,226 @@ der Gemeinde zu bestätigen, dass gemäss bewilligtem Projektnachweis gebaut wur
 2
 
 Die Bestätigung hat schriftlich und, wo ein Baubewilligungsverfahren erforderlich ist,
-im Rahmen der Baukontrolle zu erfolgen. Sie ist von der Bauherrschaft und von dem
-oder der Projektverantwortlichen zu unterzeichnen.
+im Rahmen der Baukontrolle zu erfolgen. Sie ist mit einem von der Bauherrschaft und
+der projektverantwortlichen Person eigenhändig unterzeichneten Unterschriftenblatt im
+PDF-Format digital einzureichen. Alternativ kann die Bestätigung mit einer elektronischen Signatur nach Artikel 14 Absatz 2bis OR4 versehen oder nach einer Authentifizierung mit einem zugelassenen elektronischen Identitätsnachweis digital eingereicht werden. *
 
 § 29
 1
-2
 
 Inbetriebsetzung und Abnahme gebäudetechnischer Anlagen
 Gebäudetechnische Anlagen sind fachgerecht in Betrieb zu setzen und einzuregulieren.
 
+2
+
 Der Planer oder die Planerin hat die gebäudetechnischen Anlagen abzunehmen, die
 Einhaltung der energierechtlichen Vorschriften zu überprüfen und in einem Abnahmeprotokoll zu bestätigen. Er oder sie hat das Abnahmeprotokoll der Baubewilligungsbehörde oder der Dienststelle Umwelt und Energie auf deren Verlangen einzureichen.
 
-Nr. 774
+3
+4
 
-9
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-25.09.2018
-
-Inkrafttreten
-01.01.2019
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2018-56
+SR 220
+SR 220
 
 10
 
 Nr. 774
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Titel 3.2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2bis
+§ 13 Abs. 2ter
+§ 13 Abs. 2quater
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 2
+§ 27 Abs. 2
+§ 28 Abs. 2
+
 Beschlussdatum
 25.09.2018
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
 
 Inkrafttreten
 01.01.2019
-
-Element
-Erlass
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2018-56
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+
+Nr. 774
+
+11
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+25.09.2018
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+14.01.2025
+
+Inkrafttreten
+01.01.2019
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+
+Element
+Erlass
+Titel 3.2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2bis
+§ 13 Abs. 2ter
+§ 13 Abs. 2quater
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 2
+§ 27 Abs. 2
+§ 28 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+Fundstelle G
+G 2018-56
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
+G 2025-015
 
 Nr. 774-A1
 
