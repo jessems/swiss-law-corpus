@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinanza del 20 settembre 2013 sulle sperimentazioni cliniche ad eccezione delle sperimentazioni cliniche con dispositivi medici (Ordinanza sulle sperimentazioni cliniche, OSRUm)"
 short: "OSRUm"
 lang: "it"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20241101-it-xml-26.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250301-it-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche ad eccezione delle sperimentazioni c
 
 (Ordinanza sulle sperimentazioni cliniche, OSRUm)
 
-del 20 settembre 2013 (Stato 1° novembre 2024)
+del 20 settembre 2013 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -144,9 +144,10 @@ Oltre alle informazioni previste nell’articolo 16 capoverso 2 LRUm la persona 
 - f. il suo diritto di essere informata sui risultati concernenti la sua salute, nonché il diritto di rinunciare a questa informazione o di designare una persona che prenda per lei questa decisione;
 - g. le misure previste per il risarcimento di eventuali danni in relazione alla sperimentazione clinica, compreso il modo di procedere in caso di danni;
 - h. il promotore e le principali fonti di finanziamento della sperimentazione clinica;
+- h<sup>bis</sup>.[^31] le indicazioni sulla data prevista di pubblicazione della sintesi divulgativa dei risultati della sperimentazione secondo l’articolo 65*a* capoverso 2 nonché la voce alla quale tali risultati sono reperibili nel portale di cui all’articolo 67;
 - i. ulteriori informazioni necessarie alla persona interessata per decidere.
 
-<sup>2</sup> Se il materiale biologico prelevato nella sperimentazione clinica o i dati sanitari personali raccolti nella stessa sono destinati ad un ulteriore utilizzo nella ricerca, la persona interessata dev’essere informata anche sulle disposizioni degli articoli 28−32 dell’ordinanza del 20 settembre 2013[^31] sulla ricerca umana.
+<sup>2</sup> Se il materiale biologico prelevato nella sperimentazione clinica o i dati sanitari personali raccolti nella stessa sono destinati ad un ulteriore utilizzo nella ricerca, la persona interessata dev’essere informata anche sulle disposizioni degli articoli 28−32 dell’ordinanza del 20 settembre 2013[^32] sulla ricerca umana.
 
 <sup>3</sup> L’informazione può aver luogo a tappe. Può inoltre avvenire in forme diverse da quella testuale.
 
@@ -155,13 +156,13 @@ Oltre alle informazioni previste nell’articolo 16 capoverso 2 LRUm la persona 
 Occorre garantire con misure appropriate che la persona interessata comprenda i contenuti essenziali dell’informazione, in particolare:
 
 - a. alla persona interessata devono essere illustrati lo scopo e la modalità di svolgimento dell’informazione;
-- b. i contenuti dell’informazione devono essere trasmessi in modo adeguato, strutturato e comprensibile.[^32]
+- b. i contenuti dell’informazione devono essere trasmessi in modo adeguato, strutturato e comprensibile.[^33]
 
-###### Art. 7a[^33] Informazione in caso di esami genetici
+###### Art. 7a[^34] Informazione in caso di esami genetici
 
 <sup>1</sup>
 
-Se durante lo svolgimento di esami genetici presintomatici, esami genetici prenatali ed esami nell’ambito della pianificazione familiare (art. 3 lett. e, g e i della legge federale del 15 giugno 2018[^34] concernente gli esami genetici sull’essere umano, LEGU) emergono risultati riguardanti la salute della persona interessata, quest’ultima deve inoltre essere informata circa:
+Se durante lo svolgimento di esami genetici presintomatici, esami genetici prenatali ed esami nell’ambito della pianificazione familiare (art. 3 lett. e, g e i della legge federale del 15 giugno 2018[^35] concernente gli esami genetici sull’essere umano, LEGU) emergono risultati riguardanti la salute della persona interessata, quest’ultima deve inoltre essere informata circa:
 
 - a. lo scopo, il tipo e la significatività dell’esame;
 - b. la frequenza e il tipo di anomalia da accertare;
@@ -170,11 +171,11 @@ Se durante lo svolgimento di esami genetici presintomatici, esami genetici prena
 
 <sup>2</sup> In caso di svolgimento di esami presintomatici (art. 3 lett. e LEGU) la persona interessata deve inoltre essere informata circa le condizioni alle quali gli istituti di assicurazione possono esigere la comunicazione di dati risultanti dagli esami genetici eseguiti (art. 43 e 44 LEGU).
 
-###### Art. 7b[^35] Informazione in caso di esami prenatali volti a valutare un rischio
+###### Art. 7b[^36] Informazione in caso di esami prenatali volti a valutare un rischio
 
-In caso di svolgimento di esami prenatali volti a valutare un rischio (art. 3 lett. h LEGU[^36]) la donna incinta deve inoltre essere informata circa il contenuto dell’articolo 23 LEGU.
+In caso di svolgimento di esami prenatali volti a valutare un rischio (art. 3 lett. h LEGU[^37]) la donna incinta deve inoltre essere informata circa il contenuto dell’articolo 23 LEGU.
 
-###### Art. 7c[^37] Forma del consenso
+###### Art. 7c[^38] Forma del consenso
 
 <sup>1</sup> Il consenso deve essere rilasciato con firma autografa o in forma elettronica.
 
@@ -212,7 +213,7 @@ Nel singolo caso si può derogare all’informazione in forma scritta se:
 - a. a causa delle conoscenze linguistiche della persona interessata l’informazione scritta costituisce un onere eccessivo; e
 - b. per l’informazione orale si ricorre a un traduttore indipendente e qualificato, il quale conferma per scritto che l’informazione ha avuto luogo.
 
-###### Art. 8a[^38] Comunicazione dei risultati
+###### Art. 8a[^39] Comunicazione dei risultati
 
 <sup>1</sup> Il diritto all’informazione della persona interessata secondo l’articolo 8 capoverso 1 LRUm si applica ai risultati concernenti la sua salute ottenuti con esami che soddisfano gli standard attuali di validità analitica e clinica.
 
@@ -247,17 +248,17 @@ Si può omettere l’anonimizzazione del materiale biologico e dei dati personal
 
 - a. alla somministrazione di un medicamento omologato, utilizzato conformemente all’informazione professionale;
 - b. alla somministrazione di un medicamento omologato, qualora sia considerata un trattamento standard in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale;
-- c.[^39] all’impiego di un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer e notificato secondo l’articolo 6 capoverso 3 ODmed[^40] nella versione del 1° gennaio 2002[^41] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed e utilizzato conformemente alle istruzioni per l’uso;
-- d.[^42] all’esecuzione di un altro intervento considerato un intervento standard in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale.
+- c.[^40] all’impiego di un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer e notificato secondo l’articolo 6 capoverso 3 ODmed[^41] nella versione del 1° gennaio 2002[^42] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed e utilizzato conformemente alle istruzioni per l’uso;
+- d.[^43] all’esecuzione di un altro intervento considerato un intervento standard in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale.
 
-<sup>2</sup> È inoltre esonerato dalla responsabilità civile di cui all’articolo 19 capoverso 1 LRUm chi prova che un danno equivalente sarebbe potuto sopraggiungere anche se la persona danneggiata si fosse sottoposta a una terapia ordinaria per la cura della sua malattia.[^43]
+<sup>2</sup> È inoltre esonerato dalla responsabilità civile di cui all’articolo 19 capoverso 1 LRUm chi prova che un danno equivalente sarebbe potuto sopraggiungere anche se la persona danneggiata si fosse sottoposta a una terapia ordinaria per la cura della sua malattia.[^44]
 
 ###### Art. 11 Proroga della prescrizione
 
 La prescrizione delle pretese di risarcimento per danni imputabili all’utilizzo di:
 
-- a. radiazioni ionizzanti è retta dall’articolo 40 della legge federale del 22 marzo 1991[^44] sulla radioprotezione;
-- b. organismi geneticamente modificati è retta dall’articolo 32 della legge del 21 marzo 2003[^45] sull’ingegneria genetica.
+- a. radiazioni ionizzanti è retta dall’articolo 40 della legge federale del 22 marzo 1991[^45] sulla radioprotezione;
+- b. organismi geneticamente modificati è retta dall’articolo 32 della legge del 21 marzo 2003[^46] sull’ingegneria genetica.
 
 ###### Art. 12 Eccezioni dall’obbligo di garanzia
 
@@ -277,13 +278,13 @@ L’obbligo di garanzia può essere adempiuto mediante:
 
 <sup>2</sup> L’entità della somma di copertura è disciplinata nell’allegato 2.
 
-<sup>3</sup> La garanzia deve coprire i danni che si manifestano entro 20 anni dalla conclusione della sperimentazione clinica.[^46]
+<sup>3</sup> La garanzia deve coprire i danni che si manifestano entro 20 anni dalla conclusione della sperimentazione clinica.[^47]
 
 ###### Art. 14 Protezione del danneggiato
 
 <sup>1</sup> Il recesso dal contratto d’assicurazione da parte dell’impresa di assicurazione non è ammesso dopo il sopraggiungere dell’evento temuto.
 
-<sup>2</sup> Il danneggiato o i suoi successori legali vantano un diritto di credito diretto nei confronti dell’impresa di assicurazione nei limiti della copertura assicurativa. Le eccezioni derivanti dal contratto d’assicurazione o dalla legge del 2 aprile 1908[^47] sul contratto d’assicurazione non possono essere opposte agli aventi diritto.
+<sup>2</sup> Il danneggiato o i suoi successori legali vantano un diritto di credito diretto nei confronti dell’impresa di assicurazione nei limiti della copertura assicurativa. Le eccezioni derivanti dal contratto d’assicurazione o dalla legge del 2 aprile 1908[^48] sul contratto d’assicurazione non possono essere opposte agli aventi diritto.
 
 <sup>3</sup> Se è citata in giudizio in virtù del capoverso 2, l’impresa di assicurazione può far valere una pretesa di regresso nei confronti dello stipulante.
 
@@ -343,20 +344,20 @@ Chi conserva dati sanitari personali nell’ambito di una sperimentazione clinic
 Chi conserva materiale biologico nell’ambito di una sperimentazione clinica deve segnatamente:
 
 - a. rispettare per analogia i principi di cui al capoverso 1;
-- b.[^48] garantire i requisiti tecnici per la conservazione appropriata del materiale biologico, consultando le direttive riconosciute a livello nazionale e internazionale;
+- b.[^49] garantire i requisiti tecnici per la conservazione appropriata del materiale biologico, consultando le direttive riconosciute a livello nazionale e internazionale;
 - c. mettere a disposizione le risorse necessarie alla conservazione.
 
-## Sezione 7:[^49] Operazioni relative ai dati genetici nell’ambito di rapporti assicurativi
+## Sezione 7:[^50] Operazioni relative ai dati genetici nell’ambito di rapporti assicurativi
 
 ###### Art. 18a
 
-In caso di rapporti assicurativi, alle operazioni relative ai dati genetici raccolti nel quadro di sperimentazioni cliniche si applicano gli articoli 42–44 LEGU[^50].
+In caso di rapporti assicurativi, alle operazioni relative ai dati genetici raccolti nel quadro di sperimentazioni cliniche si applicano gli articoli 42–44 LEGU[^51].
 
 # Capitolo 2: Procedura di autorizzazione e di notifica per sperimentazioni cliniche con medicamenti o prodotti ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 19[^51] Classificazione delle sperimentazioni cliniche con medicamenti
+###### Art. 19[^52] Classificazione delle sperimentazioni cliniche con medicamenti
 
 <sup>1</sup>
 
@@ -393,13 +394,13 @@ Le sperimentazioni cliniche con medicamenti rientrano nella categoria C se il pr
 
 <sup>4</sup> Se una sperimentazione clinica rientra in più di una categoria, essa è attribuita alla categoria più alta; le categorie sono ordinate in ordine crescente dalla A alla C.
 
-###### Art. 20[^52] Classificazione delle sperimentazioni cliniche con prodotti ai sensi dell’articolo 2a capoverso 2 LATer
+###### Art. 20[^53] Classificazione delle sperimentazioni cliniche con prodotti ai sensi dell’articolo 2a capoverso 2 LATer
 
 <sup>1</sup>
 
 Le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer rientrano nella categoria A se:
 
-- a. il prodotto in esame è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^53] nella versione del 1° gennaio 2002[^54] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed; e
+- a. il prodotto in esame è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^54] nella versione del 1° gennaio 2002[^55] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed; e
 - b. viene utilizzato conformemente alle istruzioni per l’uso.
 
 <sup>2</sup>
@@ -418,25 +419,25 @@ Alle sperimentazioni cliniche con espianti standardizzati si applicano per analo
 
 <sup>1</sup> Sono considerate sperimentazioni cliniche della terapia genica ai sensi della presente ordinanza le sperimentazioni nel corso delle quali sono introdotte informazioni genetiche nelle cellule somatiche (terapia genica somatica).
 
-<sup>2</sup> Sono considerate sperimentazioni cliniche con organismi geneticamente modificati ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti organismi geneticamente modificati ai sensi dell’ordinanza del 10 settembre 2008[^55] sull’emissione deliberata nell’ambiente, in particolare con virus competenti per la replicazione.
+<sup>2</sup> Sono considerate sperimentazioni cliniche con organismi geneticamente modificati ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti organismi geneticamente modificati ai sensi dell’ordinanza del 10 settembre 2008[^56] sull’emissione deliberata nell’ambiente, in particolare con virus competenti per la replicazione.
 
 <sup>3</sup> Sono considerate sperimentazioni cliniche con organismi patogeni ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti organismi patogeni ai sensi dell’ordinanza sull’emissione deliberata nell’ambiente.
 
 <sup>4</sup> Alle sperimentazioni cliniche della terapia genica e alle sperimentazioni cliniche con organismi geneticamente modificati o patogeni si applicano per analogia le disposizioni della presente ordinanza relative alle sperimentazioni cliniche con medicamenti.
 
-###### Art. 23 Coordinamento e informazione nella procedura di autorizzazione nonché termine per la presentazione della domanda alla seconda autorità preposta al rilascio dell’autorizzazione [^56]
+###### Art. 23 Coordinamento e informazione nella procedura di autorizzazione nonché termine per la presentazione della domanda alla seconda autorità preposta al rilascio dell’autorizzazione [^57]
 
-<sup>1</sup> Lo sperimentatore e il promotore possono presentare la domanda contemporaneamente alla commissione d’etica competente e a Swissmedic[^57].
+<sup>1</sup> Lo sperimentatore e il promotore possono presentare la domanda contemporaneamente alla commissione d’etica competente e a Swissmedic[^58].
 
-<sup>1bis</sup> Per le sperimentazioni cliniche delle categorie B e C, la domanda deve essere presentata alla seconda autorità preposta entro due anni dal rilascio dell’autorizzazione da parte della prima autorità preposta.[^58]
+<sup>1bis</sup> Per le sperimentazioni cliniche delle categorie B e C, la domanda deve essere presentata alla seconda autorità preposta entro due anni dal rilascio dell’autorizzazione da parte della prima autorità preposta.[^59]
 
-<sup>1ter</sup> Su richiesta del titolare dell’autorizzazione, la prima autorità preposta al rilascio dell’autorizzazione può prorogare il termine di cui al capoverso 1<sup>bis</sup>. Una richiesta di questo tipo è considerata una modifica essenziale alla sperimentazione clinica.[^59]
+<sup>1ter</sup> Su richiesta del titolare dell’autorizzazione, la prima autorità preposta al rilascio dell’autorizzazione può prorogare il termine di cui al capoverso 1<sup>bis</sup>. Una richiesta di questo tipo è considerata una modifica essenziale alla sperimentazione clinica.[^60]
 
-<sup>1quater</sup> Se il termine di cui al capoverso 1<sup>bis</sup> o il termine prorogato di cui al capoverso 1<sup>ter</sup> è superato o la richiesta di proroga del termine di cui al capoverso 1<sup>ter</sup> è rifiutata, l’autorizzazione rilasciata decade.[^60]
+<sup>1quater</sup> Se il termine di cui al capoverso 1<sup>bis</sup> o il termine prorogato di cui al capoverso 1<sup>ter</sup> è superato o la richiesta di proroga del termine di cui al capoverso 1<sup>ter</sup> è rifiutata, l’autorizzazione rilasciata decade.[^61]
 
 <sup>2</sup> La commissione d’etica competente e Swissmedic s’informano reciprocamente sugli aspetti concernenti gli ambiti di verifica sia secondo l’articolo 25 sia secondo l’articolo 32 e coordinano le loro valutazioni.
 
-###### Art. 23a[^61] Termine per includere la prima persona partecipante
+###### Art. 23a[^62] Termine per includere la prima persona partecipante
 
 <sup>1</sup> La prima persona partecipante deve essere inclusa nella sperimentazione clinica entro due anni dal rilascio dell’ultima autorizzazione necessaria.
 
@@ -454,7 +455,7 @@ Alle sperimentazioni cliniche con espianti standardizzati si applicano per analo
 
 <sup>2</sup> La commissione d’etica competente può esigere informazioni supplementari.
 
-<sup>3</sup> Il promotore può presentare la domanda al posto dello sperimentatore. In tal caso, egli si assume anche gli obblighi dello sperimentatore di cui agli articoli 29 e 36*a*, nonché gli obblighi di notifica e di fare rapporto nei confronti della commissione d’etica competente.[^62]
+<sup>3</sup> Il promotore può presentare la domanda al posto dello sperimentatore. In tal caso, egli si assume anche gli obblighi dello sperimentatore di cui agli articoli 29 e 36*a*, nonché gli obblighi di notifica e di fare rapporto nei confronti della commissione d’etica competente.[^63]
 
 ###### Art. 25 Ambiti di verifica
 
@@ -473,15 +474,15 @@ La commissione d’etica competente verifica:
   - 6. lo svolgimento previsto per informare e ottenere il consenso, compresa l’adeguatezza del termine di riflessione,
   - 7. l’adeguatezza dell’indennizzo delle persone partecipanti,
   - 8. il rispetto delle prescrizioni relative all’integrità scientifica;
-- d<sup>bis</sup>.[^63] se del caso, il rispetto dei requisiti posti al consenso in forma elettronica (art. 7*c* cpv. 3 lett. a–c);
+- d<sup>bis</sup>.[^64] se del caso, il rispetto dei requisiti posti al consenso in forma elettronica (art. 7*c* cpv. 3 lett. a–c);
 - e. la completezza dei documenti relativi al reclutamento, all’informazione e al consenso, nonché la loro intelligibilità, segnatamente in merito all’eventuale coinvolgimento di persone particolarmente vulnerabili;
-- e<sup>bis</sup>.[^64] la debita considerazione del diritto all’informazione della persona interessata (art. 8 cpv. 1 LRUm);
+- e<sup>bis</sup>.[^65] la debita considerazione del diritto all’informazione della persona interessata (art. 8 cpv. 1 LRUm);
 - f. la garanzia del diritto a un indennizzo in caso di danni (art. 20 LRUm);
 - g. le sufficienti conoscenze ed esperienze dello sperimentatore e delle altre persone che svolgono la sperimentazione clinica in merito al settore specifico e allo svolgimento di una sperimentazione clinica;
 - h. l’idoneità delle infrastrutture nel luogo di svolgimento;
 - i. il finanziamento della sperimentazione clinica e gli accordi tra il promotore, i terzi e lo sperimentatore in merito alla ripartizione dei compiti, alla retribuzione e alla pubblicazione;
-- j.[^65] nelle sperimentazioni cliniche con medicamenti che possono emettere radiazioni ionizzanti e che sono classificati nella categoria A, inoltre, il rispetto della legislazione in materia di radioprotezione e la stima delle dosi;
-- k.[^66] negli esami di accompagnamento con radiazioni ionizzanti, inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, ove non sia necessario ottenere un parere dell’UFSP conformemente all’articolo 36*a* capoverso 4;
+- j.[^66] nelle sperimentazioni cliniche con medicamenti che possono emettere radiazioni ionizzanti e che sono classificati nella categoria A, inoltre, il rispetto della legislazione in materia di radioprotezione e la stima delle dosi;
+- k.[^67] negli esami di accompagnamento con radiazioni ionizzanti, inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, ove non sia necessario ottenere un parere dell’UFSP conformemente all’articolo 36*a* capoverso 4;
 - l. altri ambiti, ove necessario per garantire la protezione delle persone partecipanti.
 
 ###### Art. 26 Procedura e termini
@@ -506,7 +507,7 @@ La commissione d’etica competente verifica:
 
 <sup>5</sup> La commissione direttiva decide entro 45 giorni dalla conferma del ricevimento della domanda formalmente corretta. Comunica la sua decisione alle commissioni d’etica interessate e, per le sperimentazioni cliniche delle categorie B e C, a Swissmedic.
 
-###### Art. 28[^67]
+###### Art. 28[^68]
 
 ###### Art. 29 Modifiche
 
@@ -522,7 +523,7 @@ Sono considerate modifiche essenziali:
 - b. le modifiche del protocollo della sperimentazione, segnatamente modifiche dovute a nuove conoscenze scientifiche che concernono la prescrizione della sperimentazione, il metodo d’esame, i criteri orientati all’obiettivo o il concetto di analisi statistica;
 - c. il cambiamento del luogo di svolgimento o lo svolgimento della sperimentazione clinica in un ulteriore luogo; oppure
 - d. il cambiamento del promotore, dello sperimentatore coordinatore o dello sperimentatore responsabile nel luogo di svolgimento;
-- e.[^68] la proroga del termine di cui agli articoli 23, 23*a* e 50; nella domanda presentata alla commissione d’etica lo sperimentatore indica se la documentazione è ancora aggiornata, in particolare per quanto concerne la rilevanza scientifica della questione di ricerca; in caso contrario presenta una documentazione aggiornata.
+- e.[^69] la proroga del termine di cui agli articoli 23, 23*a* e 50; nella domanda presentata alla commissione d’etica lo sperimentatore indica se la documentazione è ancora aggiornata, in particolare per quanto concerne la rilevanza scientifica della questione di ricerca; in caso contrario presenta una documentazione aggiornata.
 
 <sup>4</sup> La commissione d’etica decide delle modifiche essenziali entro 30 giorni. L’articolo 26 si applica per analogia.
 
@@ -532,7 +533,7 @@ Sono considerate modifiche essenziali:
 
 ## Sezione 3: Procedura presso Swissmedic
 
-###### Art. 30[^69] Deroghe all’obbligo di autorizzazione
+###### Art. 30[^70] Deroghe all’obbligo di autorizzazione
 
 Le sperimentazioni cliniche della categoria A sono esonerate dall’obbligo di autorizzazione da parte di Swissmedic conformemente all’articolo 54 capoverso 1 LATer.
 
@@ -540,7 +541,7 @@ Le sperimentazioni cliniche della categoria A sono esonerate dall’obbligo di a
 
 <sup>1</sup> Il promotore presenta per esame a Swissmedic i documenti di cui all’allegato 4.
 
-<sup>1bis</sup> In conformità con il contenuto dell’allegato 4, Swissmedic può stilare un elenco di documenti specifici necessari per la presentazione della domanda.[^70]
+<sup>1bis</sup> In conformità con il contenuto dell’allegato 4, Swissmedic può stilare un elenco di documenti specifici necessari per la presentazione della domanda.[^71]
 
 <sup>2</sup> Swissmedic può esigere informazioni supplementari.
 
@@ -585,22 +586,22 @@ Per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capov
 
 <sup>3</sup>
 
-Sono considerate modifiche essenziali:[^71]
+Sono considerate modifiche essenziali:[^72]
 
 - a. le modifiche apportate al medicamento, dispositivo medico-diagnostico in vitro o prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer o alla sua somministrazione o utilizzazione;
 - b. le modifiche sulla base di nuovi dati preclinici e clinici che possono avere ripercussioni sulla sicurezza del prodotto; oppure
 - c. le modifiche concernenti la fabbricazione del medicamento, dispositivo medico-diagnostico in vitro o prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer che possono avere ripercussioni sulla sicurezza del prodotto;
-- d.[^72] la proroga del termine di cui agli articoli 23 e 23*a*; nella richiesta presentata a Swissmedic il promotore indica se la documentazione è ancora aggiornata, in particolare per quanto concerne la sicurezza e la qualità dei medicamenti; in caso contrario presenta una documentazione aggiornata.
+- d.[^73] la proroga del termine di cui agli articoli 23 e 23*a*; nella richiesta presentata a Swissmedic il promotore indica se la documentazione è ancora aggiornata, in particolare per quanto concerne la sicurezza e la qualità dei medicamenti; in caso contrario presenta una documentazione aggiornata.
 
 <sup>4</sup> Swissmedic decide entro 30 giorni dal ricevimento dei documenti completi interessati dalla modifica. L’articolo 33 si applica per analogia.
 
 <sup>5</sup> Le altre modifiche che concernono i documenti presentati a Swissmedic devono essere notificate quanto prima a Swissmedic.
 
-## Sezione 4: Disposizioni speciali per sperimentazioni cliniche della terapia genica, per sperimentazioni cliniche con organismi geneticamente modificati o con agenti patogeni, nonché per sperimentazioni cliniche in cui si utilizzano radiazioni ionizzanti[^73]
+## Sezione 4: Disposizioni speciali per sperimentazioni cliniche della terapia genica, per sperimentazioni cliniche con organismi geneticamente modificati o con agenti patogeni, nonché per sperimentazioni cliniche in cui si utilizzano radiazioni ionizzanti[^74]
 
 ###### Art. 35 Sperimentazioni cliniche della terapia genica e sperimentazioni cliniche con organismi geneticamente modificati o con agenti patogeni
 
-<sup>1</sup> Per le sperimentazioni cliniche delle categorie B e C della terapia genica e per le sperimentazioni cliniche con organismi geneticamente modificati o con agenti patogeni secondo l’articolo 22, occorre presentare a Swissmedic i documenti previsti nell’allegato 4 numero 1.[^74]
+<sup>1</sup> Per le sperimentazioni cliniche delle categorie B e C della terapia genica e per le sperimentazioni cliniche con organismi geneticamente modificati o con agenti patogeni secondo l’articolo 22, occorre presentare a Swissmedic i documenti previsti nell’allegato 4 numero 1.[^75]
 
 <sup>2</sup> Prima di rilasciare l’autorizzazione Swissmedic chiede il parere della Commissione federale di esperti per la sicurezza biologica (CFSB), dell’Ufficio federale dell’ambiente (UFAM) e dell’UFSP.
 
@@ -613,17 +614,17 @@ Esso rilascia l’autorizzazione se:
 - a. la CFSB ha confermato la qualità e la sicurezza biologica del prodotto riguardo alla persona partecipante, come pure all’essere umano e all’ambiente;
 - b. l’UFSP e l’UFAM non hanno presentato obiezioni alla sperimentazione clinica in base alla valutazione dei dati sull’ambiente.
 
-<sup>5</sup> Swissmedic decide entro 60 giorni dalla conferma del ricevimento dei documenti formalmente corretti. Comunica la sua decisione alle autorità federali e cantonali competenti.[^75]
+<sup>5</sup> Swissmedic decide entro 60 giorni dalla conferma del ricevimento dei documenti formalmente corretti. Comunica la sua decisione alle autorità federali e cantonali competenti.[^76]
 
-<sup>6</sup> ... [^76]
+<sup>6</sup> ... [^77]
 
 <sup>7</sup> Swissmedic, l’UFSP e l’UFAM emanano congiuntamente direttive sulla valutazione dei rischi per gli esseri umani e l’ambiente.
 
-###### Art. 36 Sperimentazioni cliniche con medicamenti che possono emettere radiazioni ionizzanti[^77]
+###### Art. 36 Sperimentazioni cliniche con medicamenti che possono emettere radiazioni ionizzanti[^78]
 
-<sup>1</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti che possono emettere radiazioni ionizzanti, devono essere presentati a Swissmedic anche i documenti previsti nell’allegato 4 numero 5.[^78]
+<sup>1</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti che possono emettere radiazioni ionizzanti, devono essere presentati a Swissmedic anche i documenti previsti nell’allegato 4 numero 5.[^79]
 
-<sup>2</sup> Per le sperimentazioni cliniche della categoria C, prima di rilasciare l’autorizzazione Swissmedic chiede il parere dell’UFSP. L’UFSP verifica il rispetto della legislazione sulla radioprotezione e la stima delle dosi.[^79]
+<sup>2</sup> Per le sperimentazioni cliniche della categoria C, prima di rilasciare l’autorizzazione Swissmedic chiede il parere dell’UFSP. L’UFSP verifica il rispetto della legislazione sulla radioprotezione e la stima delle dosi.[^80]
 
 <sup>3</sup>
 
@@ -634,9 +635,9 @@ Swissmedic rilascia l’autorizzazione se:
 
 <sup>4</sup> Swissmedic decide sulle sperimentazioni cliniche della categoria C entro 60 giorni dal ricevimento dei documenti formalmente corretti. Esso comunica la sua decisione all’UFSP.
 
-<sup>5</sup> ... [^80]
+<sup>5</sup> ... [^81]
 
-###### Art. 36a[^81] Procedura per gli esami di accompagnamento con radiazioni ionizzanti
+###### Art. 36a[^82] Procedura per gli esami di accompagnamento con radiazioni ionizzanti
 
 <sup>1</sup> Per gli esami di accompagnamento con radiazioni ionizzanti, lo sperimentatore presenta alla commissione d’etica competente gli ulteriori documenti di cui all’allegato 3 numero 5. Fatti salvi i capoversi 2–6, la procedura di autorizzazione è retta dagli articoli 24–27 e 29.
 
@@ -648,7 +649,7 @@ Lo sperimentatore fornisce inoltre all’UFSP la documentazione di cui all’all
 - b.
   un dispositivo medico che può emettere radiazioni ionizzanti:
   - 1. non è impiegato conformemente alle istruzioni per l’uso, o
-  - 2. non reca un marchio di conformità secondo l’articolo 13 ODmed[^82]; oppure
+  - 2. non reca un marchio di conformità secondo l’articolo 13 ODmed[^83]; oppure
 - c. è impiegata un’altra sorgente radioattiva.
 
 <sup>3</sup> Se un’ulteriore presentazione dei documenti in conformità con il capoverso 2 dovesse essere necessaria, lo sperimentatore deve informare la commissione etica a riguardo.
@@ -664,17 +665,17 @@ La commissione d’etica rilascia l’autorizzazione se:
 
 <sup>6</sup> La commissione d’etica decide entro 45 giorni dal ricevimento della documentazione formalmente corretta. Comunica la sua decisione all’UFSP.
 
-## Sezione 5: Documentazione, notifiche e rapporto[^83]
+## Sezione 5: Documentazione, notifiche e rapporto[^84]
 
-###### Art. 37 Misure di sicurezza e tutela[^84]
+###### Art. 37 Misure di sicurezza e tutela[^85]
 
 <sup>1</sup> Se durante lo svolgimento di una sperimentazione clinica devono essere adottate senza indugio misure di sicurezza e tutela, lo sperimentatore notifica entro sette giorni alla commissione d’etica tali misure e le circostanze per cui si sono rese necessarie.
 
 <sup>2</sup> Per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer, tale notifica deve aver luogo entro due giorni.
 
-<sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C le notifiche di cui ai capoversi 1 e 2 devono essere presentate anche a Swissmedic. Tale obbligo incombe al promotore.[^85]
+<sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C le notifiche di cui ai capoversi 1 e 2 devono essere presentate anche a Swissmedic. Tale obbligo incombe al promotore.[^86]
 
-###### Art. 38[^86] Prima visita nonché conclusione, arresto prematuro, interruzione e ripresa della sperimentazione clinica
+###### Art. 38[^87] Prima visita nonché conclusione, arresto prematuro, interruzione e ripresa della sperimentazione clinica
 
 <sup>1</sup>
 
@@ -695,46 +696,46 @@ Lo sperimentatore notifica alla commissione d’etica entro 30 giorni:
 
 <sup>5</sup> Per le sperimentazioni cliniche delle categorie B e C le notifiche e i rapporti di cui ai capoversi 1–3 devono essere presentati anche a Swissmedic. Tali obblighi incombono al promotore.
 
-###### Art. 39 Eventi indesiderati (Adverse Events, AE) in caso disperimentazioni cliniche con medicamenti[^87]
+###### Art. 39 Eventi indesiderati (Adverse Events, AE) in caso disperimentazioni cliniche con medicamenti[^88]
 
-<sup>1</sup> Se durante una sperimentazione clinica della categoria C si manifestano eventi indesiderati, lo sperimentatore deve documentarli nella forma standardizzata.[^88]
+<sup>1</sup> Se durante una sperimentazione clinica della categoria C si manifestano eventi indesiderati, lo sperimentatore deve documentarli nella forma standardizzata.[^89]
 
-<sup>1bis</sup> In casi eccezionali motivati, per le sperimentazioni cliniche della categoria C il promotore può escludere dall’obbligo di documentazione gli eventi indesiderati non reputati essenziali ai fini della valutazione della sicurezza nel protocollo della sperimentazione.[^89]
+<sup>1bis</sup> In casi eccezionali motivati, per le sperimentazioni cliniche della categoria C il promotore può escludere dall’obbligo di documentazione gli eventi indesiderati non reputati essenziali ai fini della valutazione della sicurezza nel protocollo della sperimentazione.[^90]
 
 <sup>2</sup>
 
 Se durante una sperimentazione clinica della categoria B si manifestano eventi indesiderati, lo sperimentatore deve documentarli nella forma standardizzata se:
 
 - a. gli eventi indesiderati sono reputati essenziali ai fini della valutazione della sicurezza nel protocollo della sperimentazione; o
-- b. le autorità preposte al rilascio dell’autorizzazione lo esigono.[^90]
+- b. le autorità preposte al rilascio dell’autorizzazione lo esigono.[^91]
 
 <sup>3</sup> Per le sperimentazioni cliniche della categoria A non sussiste l’obbligo della documentazione di eventi indesiderati.
 
 <sup>4</sup> La definizione degli eventi indesiderati è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
-###### Art. 40 Eventi indesiderati gravi (Serious Adverse Events, SAE) in caso di sperimentazioni cliniche con medicamenti[^91]
+###### Art. 40 Eventi indesiderati gravi (Serious Adverse Events, SAE) in caso di sperimentazioni cliniche con medicamenti[^92]
 
 <sup>1</sup> Se durante una sperimentazione clinica si manifestano eventi indesiderati gravi in persone partecipanti, lo sperimentatore deve documentarli nella forma standardizzata e notificarli al promotore entro 24 ore da quando ne è venuto a conoscenza. Fanno eccezione gli eventi che non sono sottoposti all’obbligo di notifica secondo il protocollo della sperimentazione.
 
-<sup>2</sup> e <sup>3</sup> ... [^92]
+<sup>2</sup> e <sup>3</sup> ... [^93]
 
 <sup>4</sup> La definizione degli eventi indesiderati gravi è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
-###### Art. 41 Sospetto di reazione avversa grave e inattesa a un medicamento (Suspected Unexpected Serious Adverse Reaction, SUSAR) in casi di sperimentazioni cliniche con medicamenti[^93]
+###### Art. 41 Sospetto di reazione avversa grave e inattesa a un medicamento (Suspected Unexpected Serious Adverse Reaction, SUSAR) in casi di sperimentazioni cliniche con medicamenti[^94]
 
-<sup>1</sup> Se durante una sperimentazione clinica si manifesta in una persona partecipante un sospetto di reazione avversa grave e inattesa a un medicamento, lo sperimentatore deve documentarlo nella forma standardizzata e notificarlo al promotore entro 24 ore da quando ne è venuto a conoscenza.[^94]
+<sup>1</sup> Se durante una sperimentazione clinica si manifesta in una persona partecipante un sospetto di reazione avversa grave e inattesa a un medicamento, lo sperimentatore deve documentarlo nella forma standardizzata e notificarlo al promotore entro 24 ore da quando ne è venuto a conoscenza.[^95]
 
-<sup>2</sup> Lo sperimentatore notifica alla commissione d’etica competente entro sette giorni un sospetto di reazione avversa inattesa a un medicamento manifestatosi in Svizzera e con esito potenzialmente letale o letale, ed entro 15 giorni il sospetto di un’altra reazione avversa grave e inattesa.[^95]
+<sup>2</sup> Lo sperimentatore notifica alla commissione d’etica competente entro sette giorni un sospetto di reazione avversa inattesa a un medicamento manifestatosi in Svizzera e con esito potenzialmente letale o letale, ed entro 15 giorni il sospetto di un’altra reazione avversa grave e inattesa.[^96]
 
-<sup>3</sup> Se in una sperimentazione clinica multicentrica si manifesta un sospetto di reazione avversa grave e inattesa a un medicamento in uno dei luoghi di svolgimento in Svizzera, lo sperimentatore coordinatore presenta la notifica di cui al capoverso 2 entro lo stesso termine anche alla commissione d’etica interessata.[^96]
+<sup>3</sup> Se in una sperimentazione clinica multicentrica si manifesta un sospetto di reazione avversa grave e inattesa a un medicamento in uno dei luoghi di svolgimento in Svizzera, lo sperimentatore coordinatore presenta la notifica di cui al capoverso 2 entro lo stesso termine anche alla commissione d’etica interessata.[^97]
 
 <sup>4</sup> Per le sperimentazioni cliniche delle categorie B e C, le notifiche di cui al capoverso 2 devono esser presentate anche a Swissmedic. Tale obbligo incombe al promotore. Per le sperimentazioni cliniche della categoria A, l’obbligo di notifica spetta al promotore conformemente all’articolo 59 capoversi 1 e 2 LATer.
 
-<sup>4bis</sup> Gli obblighi di cui ai capoversi 1–4 si applicano anche se lo sperimentatore o il promotore vengono a conoscenza di un caso sospetto manifestatosi dopo la conclusione della sperimentazione clinica in Svizzera, oppure se lo sperimentatore o il promotore sono venuti a conoscenza di un tale caso sospetto solo dopo la conclusione della sperimentazione clinica.[^97]
+<sup>4bis</sup> Gli obblighi di cui ai capoversi 1–4 si applicano anche se lo sperimentatore o il promotore vengono a conoscenza di un caso sospetto manifestatosi dopo la conclusione della sperimentazione clinica in Svizzera, oppure se lo sperimentatore o il promotore sono venuti a conoscenza di un tale caso sospetto solo dopo la conclusione della sperimentazione clinica.[^98]
 
-<sup>5</sup> La definizione di sospetto di reazione avversa grave e inattesa a un medicamento è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.[^98]
+<sup>5</sup> La definizione di sospetto di reazione avversa grave e inattesa a un medicamento è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.[^99]
 
-###### Art. 42[^99] Eventi indesiderati gravi (Serious Adverse Events, SAE) e vizi sopraggiunti durante sperimentazioni cliniche con prodotti ai sensi dell’articolo 2a capoverso 2 LATer[^100]
+###### Art. 42[^100] Eventi indesiderati gravi (Serious Adverse Events, SAE) e vizi sopraggiunti durante sperimentazioni cliniche con prodotti ai sensi dell’articolo 2a capoverso 2 LATer[^101]
 
 <sup>1</sup>
 
@@ -746,47 +747,47 @@ Lo sperimentatore notifica alla commissione d’etica competente entro sette gio
   - 2. a un intervento avvenuto durante la sperimentazione clinica;
 - b. i vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame che avrebbero potuto causare eventi indesiderati gravi senza provvedimenti appropriati, senza un intervento oppure in condizioni meno favorevoli.
 
-<sup>2</sup> Se in una sperimentazione clinica multicentrica sopraggiungono eventi indesiderati gravi o vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica anche alla commissione d’etica interessata.[^101]
+<sup>2</sup> Se in una sperimentazione clinica multicentrica sopraggiungono eventi indesiderati gravi o vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica anche alla commissione d’etica interessata.[^102]
 
-<sup>3</sup> Per una sperimentazione clinica della categoria C, le notifiche di cui al capoverso 1 devono essere presentate anche a Swissmedic. Quest’obbligo incombe al promotore. Egli notifica a Swissmedic anche gli eventi sopraggiunti all’estero e i vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame. Per una sperimentazione clinica della categoria A, l’obbligo di notifica incombe al promotore secondo l’articolo 15 capoverso 1 ODmed[^102] nella versione del 1° gennaio 2002[^103] in applicazione dell’articolo 103 capoverso 2 ODmed.
+<sup>3</sup> Per una sperimentazione clinica della categoria C, le notifiche di cui al capoverso 1 devono essere presentate anche a Swissmedic. Quest’obbligo incombe al promotore. Egli notifica a Swissmedic anche gli eventi sopraggiunti all’estero e i vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame. Per una sperimentazione clinica della categoria A, l’obbligo di notifica incombe al promotore secondo l’articolo 15 capoverso 1 ODmed[^103] nella versione del 1° gennaio 2002[^104] in applicazione dell’articolo 103 capoverso 2 ODmed.
 
 <sup>4</sup> La definizione degli eventi indesiderati gravi e dei vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
 ###### Art. 43 Rapporto sulla sicurezza delle persone partecipanti alla sperimentazione
 
-<sup>1</sup> Lo sperimentatore sottopone una volta all’anno alla commissione d’etica competente un elenco degli eventi e dei vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame e delle reazioni avverse ai medicamenti di cui agli articoli 40–42. Su questa base le presenta un rapporto sul grado di gravità di tali eventi e reazioni, sul relativo nesso di causalità con l’intervento e sulla sicurezza delle persone partecipanti, e la informa sul progresso generale della sperimentazione clinica.[^104]
+<sup>1</sup> Lo sperimentatore sottopone una volta all’anno alla commissione d’etica competente un elenco degli eventi e dei vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame e delle reazioni avverse ai medicamenti di cui agli articoli 40–42. Su questa base le presenta un rapporto sul grado di gravità di tali eventi e reazioni, sul relativo nesso di causalità con l’intervento e sulla sicurezza delle persone partecipanti, e la informa sul progresso generale della sperimentazione clinica.[^105]
 
-<sup>2</sup> Per le sperimentazioni cliniche che sono condotte anche all’estero sulla base dello stesso protocollo della sperimentazione, nell’elenco e nel rapporto devono inoltre figurare gli eventi, i vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame e le reazioni avverse ai medicamenti sopraggiunti all’estero.[^105]
+<sup>2</sup> Per le sperimentazioni cliniche che sono condotte anche all’estero sulla base dello stesso protocollo della sperimentazione, nell’elenco e nel rapporto devono inoltre figurare gli eventi, i vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame e le reazioni avverse ai medicamenti sopraggiunti all’estero.[^106]
 
 <sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C occorre presentare anche a Swissmedic un rapporto conformemente ai capoversi 1 e 2. Tale obbligo incombe al promotore.
 
-###### Art. 44[^106] Impiego di radiazioni ionizzanti[^107]
+###### Art. 44[^107] Impiego di radiazioni ionizzanti[^108]
 
-<sup>1</sup> Per le sperimentazioni cliniche che prevedono l’impiego di radiazioni ionizzanti, lo sperimentatore verifica il rispetto del vincolo di dose di cui all’articolo 45 dell’ordinanza del 26 aprile 2017[^108] sulla radioprotezione.[^109]
+<sup>1</sup> Per le sperimentazioni cliniche che prevedono l’impiego di radiazioni ionizzanti, lo sperimentatore verifica il rispetto del vincolo di dose di cui all’articolo 45 dell’ordinanza del 26 aprile 2017[^109] sulla radioprotezione.[^110]
 
 <sup>2</sup> Notifica alla commissione d’etica competente il superamento del vincolo di dose ammesso entro sette giorni lavorativi dal momento in cui ne ha conoscenza.
 
-<sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti che emettono radiazioni ionizzanti, la notifica di cui al capoverso 2 deve essere presentata anche a Swissmedic. Tale obbligo incombe al promotore.[^110]
+<sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti che emettono radiazioni ionizzanti, la notifica di cui al capoverso 2 deve essere presentata anche a Swissmedic. Tale obbligo incombe al promotore.[^111]
 
 <sup>4</sup> La commissione d’etica competente e Swissmedic possono richiedere la consulenza tecnica dell’UFSP per valutare il calcolo o la stima della dose nonché per definire ulteriori misure.
 
-<sup>5</sup> Per ogni impiego di radiazioni ionizzanti, lo sperimentatore documenta nel rapporto finale sintetico di cui all’articolo 38 tutte le indicazioni rilevanti ai fini della radioprotezione, in particolare la stima retrospettiva delle dosi per le persone partecipanti.[^111]
+<sup>5</sup> Per ogni impiego di radiazioni ionizzanti, lo sperimentatore documenta nel rapporto finale sintetico di cui all’articolo 38 tutte le indicazioni rilevanti ai fini della radioprotezione, in particolare la stima retrospettiva delle dosi per le persone partecipanti.[^112]
 
-<sup>6</sup> Non sussiste alcun obbligo di fare rapporto secondo il capoverso 5 nel caso di radiofarmaci impiegati in modo conforme all’omologazione e nel caso di dispositivi medici recanti un marchio di conformità secondo l’articolo 13 ODmed[^112] impiegati conformemente alle istruzioni per l’uso.[^113]
+<sup>6</sup> Non sussiste alcun obbligo di fare rapporto secondo il capoverso 5 nel caso di radiofarmaci impiegati in modo conforme all’omologazione e nel caso di dispositivi medici recanti un marchio di conformità secondo l’articolo 13 ODmed[^113] impiegati conformemente alle istruzioni per l’uso.[^114]
 
-<sup>7</sup> Nell’ambito del parere di cui all’articolo 36*a* o su domanda, l’UFSP può prevedere ulteriori deroghe all’obbligo di fare rapporto di cui al capoverso 5.[^114]
+<sup>7</sup> Nell’ambito del parere di cui all’articolo 36*a* o su domanda, l’UFSP può prevedere ulteriori deroghe all’obbligo di fare rapporto di cui al capoverso 5.[^115]
 
-<sup>8</sup> Qualora l’UFSP abbia formulato un parere secondo l’articolo 36 o 36*a,*lo sperimentatore inoltra il rapporto finale sintetico all’UFSP.[^115]
+<sup>8</sup> Qualora l’UFSP abbia formulato un parere secondo l’articolo 36 o 36*a,*lo sperimentatore inoltra il rapporto finale sintetico all’UFSP.[^116]
 
-###### Art. 44a[^116] Assunzione da parte del promotore degli obblighi di notifica e di fare rapporto dello sperimentatore
+###### Art. 44a[^117] Assunzione da parte del promotore degli obblighi di notifica e di fare rapporto dello sperimentatore
 
 Il promotore può assumersi, al posto dello sperimentatore gli obblighi di notifica e di fare rapporto nei confronti della commissione d’etica o delle commissioni d’etica elencati in questa sezione, se questa eventualità è prevista nella documentazione a corredo della domanda.
 
 ###### Art. 45 Obbligo di conservazione
 
-<sup>1</sup> Il promotore conserva tutti i dati relativi alla sperimentazione clinica fino alla data di scadenza dell’ultimo lotto fornito del medicamento in esame o dell’ultimo prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer fabbricato, ma almeno per 20 anni dalla conclusione o dall’arresto prematuro della sperimentazione clinica.[^117]
+<sup>1</sup> Il promotore conserva tutti i dati relativi alla sperimentazione clinica fino alla data di scadenza dell’ultimo lotto fornito del medicamento in esame o dell’ultimo prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer fabbricato, ma almeno per 20 anni dalla conclusione o dall’arresto prematuro della sperimentazione clinica.[^118]
 
-<sup>2</sup> Lo sperimentatore conserva tutti i documenti necessari all’identificazione e alla cura successiva delle persone partecipanti alla sperimentazione, nonché tutti gli altri dati originali durante almeno 20 anni dalla conclusione o dall’arresto prematuro della sperimentazione clinica.[^118]
+<sup>2</sup> Lo sperimentatore conserva tutti i documenti necessari all’identificazione e alla cura successiva delle persone partecipanti alla sperimentazione, nonché tutti gli altri dati originali durante almeno 20 anni dalla conclusione o dall’arresto prematuro della sperimentazione clinica.[^119]
 
 <sup>3</sup> Per le sperimentazioni cliniche con espianti standardizzati e per le sperimentazioni cliniche con sangue e suoi derivati il termine di conservazione è retto dall’articolo 40 capoverso 1 LATer.
 
@@ -798,7 +799,7 @@ Il promotore può assumersi, al posto dello sperimentatore gli obblighi di notif
 
 <sup>2</sup> Se procede a ispezioni, Swissmedic ne informa previamente la commissione d’etica competente, nonché altre autorità cantonali e federali competenti. Queste ultime possono partecipare all’ispezione.
 
-<sup>3</sup> Le competenze di Swissmedic sono rette dall’articolo 62 dell’ordinanza del 14 novembre 2018[^119] sull’autorizzazione dei medicamenti.
+<sup>3</sup> Le competenze di Swissmedic sono rette dall’articolo 62 dell’ordinanza del 14 novembre 2018[^120] sull’autorizzazione dei medicamenti.
 
 <sup>4</sup> Swissmedic può inoltre svolgere ispezioni all’estero a spese del promotore, ove necessario per la verifica delle sperimentazioni cliniche svolte in Svizzera. Il promotore deve essere informato previamente.
 
@@ -831,21 +832,21 @@ Swissmedic può revocare l’autorizzazione, sospenderla o vincolare il prosiegu
 
 <sup>3</sup> Le sperimentazioni cliniche di trapianti di tessuti o cellule embrionali e fetali rientrano nella categoria C.
 
-###### Art. 50 Coordinamento e informazione nella procedura di autorizzazione nonché termine per la presentazione della domanda alla seconda autorità preposta al rilascio dell’autorizzazione[^120]
+###### Art. 50 Coordinamento e informazione nella procedura di autorizzazione nonché termine per la presentazione della domanda alla seconda autorità preposta al rilascio dell’autorizzazione[^121]
 
 <sup>1</sup> Lo sperimentatore e il promotore possono presentare contemporaneamente le domande alla commissione d’etica competente e all’UFSP.
 
-<sup>1bis</sup> Per le sperimentazioni cliniche della categoria C, la domanda deve essere presentata alla seconda autorità preposta entro due anni dal rilascio dell’autorizzazione da parte della prima autorità preposta.[^121]
+<sup>1bis</sup> Per le sperimentazioni cliniche della categoria C, la domanda deve essere presentata alla seconda autorità preposta entro due anni dal rilascio dell’autorizzazione da parte della prima autorità preposta.[^122]
 
-<sup>1ter</sup> Su richiesta del titolare dell’autorizzazione, la prima autorità preposta al rilascio dell’autorizzazione può prorogare il termine di cui al capoverso 1<sup>bis</sup>. Una richiesta di questo tipo è considerata una modifica essenziale alla sperimentazione clinica.[^122]
+<sup>1ter</sup> Su richiesta del titolare dell’autorizzazione, la prima autorità preposta al rilascio dell’autorizzazione può prorogare il termine di cui al capoverso 1<sup>bis</sup>. Una richiesta di questo tipo è considerata una modifica essenziale alla sperimentazione clinica.[^123]
 
-<sup>1quater</sup> Se il termine di cui al capoverso 1<sup>bis</sup> o il termine prorogato di cui al capoverso 1<sup>ter</sup> è superato o la richiesta di proroga del termine di cui al capoverso 1<sup>ter</sup> è rifiutata, l’autorizzazione rilasciata decade.[^123]
+<sup>1quater</sup> Se il termine di cui al capoverso 1<sup>bis</sup> o il termine prorogato di cui al capoverso 1<sup>ter</sup> è superato o la richiesta di proroga del termine di cui al capoverso 1<sup>ter</sup> è rifiutata, l’autorizzazione rilasciata decade.[^124]
 
 <sup>2</sup> La commissione d’etica competente e l’UFSP si informano reciprocamente su aspetti che riguardano gli ambiti di verifica previsti sia dall’articolo 25 sia dall’articolo 53 e coordinano le loro valutazioni.
 
 ## Sezione 2: Procedura presso la commissione d’etica competente
 
-###### Art. 51[^124]
+###### Art. 51[^125]
 
 Per la procedura di autorizzazione delle sperimentazioni cliniche di trapianti presso la commissione d’etica competente sono applicabili per analogia gli articoli 23*a*–27, 29 e 36*a*.
 
@@ -885,10 +886,10 @@ Sono considerate modifiche essenziali:
 
 - a. le nuove conoscenze scientifiche, segnatamente sulla base di nuovi dati preclinici e clinici che si ripercuotono sulla valutazione della sicurezza degli organi, dei tessuti e delle cellule utilizzati; oppure
 - b. le modifiche concernenti l’origine, i test da eseguire o il deposito degli organi, dei tessuti e delle cellule utilizzati;
-- c.[^125] nelle sperimentazioni cliniche con trapianto di tessuti e cellule embrionali e fetali: le modifiche che possono ripercuotersi sulla sicurezza delle persone partecipanti;
-- d.[^126] la proroga dei termini di cui agli articoli 23*a* e 50; nella richiesta presentata all’UFSP il promotore indica se la documentazione è ancora aggiornata, in particolare per quanto concerne le questioni della provenienza, della sicurezza e della qualità degli organi, dei tessuti e delle cellule utilizzati; in caso contrario presenta una documentazione aggiornata.
+- c.[^126] nelle sperimentazioni cliniche con trapianto di tessuti e cellule embrionali e fetali: le modifiche che possono ripercuotersi sulla sicurezza delle persone partecipanti;
+- d.[^127] la proroga dei termini di cui agli articoli 23*a* e 50; nella richiesta presentata all’UFSP il promotore indica se la documentazione è ancora aggiornata, in particolare per quanto concerne le questioni della provenienza, della sicurezza e della qualità degli organi, dei tessuti e delle cellule utilizzati; in caso contrario presenta una documentazione aggiornata.
 
-<sup>4</sup> ...[^127]
+<sup>4</sup> ...[^128]
 
 <sup>5</sup> L’UFSP decide entro 30 giorni dal ricevimento dei documenti completi interessati dalla modifica. L’articolo 33 si applica per analogia.
 
@@ -896,23 +897,23 @@ Sono considerate modifiche essenziali:
 
 ###### Art. 56 Disposizioni particolari per sperimentazioni cliniche di trapianti di tessuti e cellule embrionali o fetali
 
-<sup>1</sup> L’UFSP rilascia l’autorizzazione se, oltre all’articolo 53, sono adempite le condizioni di cui all’articolo 34 dell’ordinanza del 16 marzo 2007[^128] sui trapianti.
+<sup>1</sup> L’UFSP rilascia l’autorizzazione se, oltre all’articolo 53, sono adempite le condizioni di cui all’articolo 34 dell’ordinanza del 16 marzo 2007[^129] sui trapianti.
 
 <sup>2</sup> Rilascia l’autorizzazione entro 60 giorni dal ricevimento dei documenti completi, ma entro 30 giorni nel caso delle modifiche essenziali.
 
 <sup>3</sup> Per le sperimentazioni cliniche di trapianti di tessuti e cellule embrionali o fetali sono inoltre applicabili gli articoli 35, 36 e 38 dell’ordinanza del 16 marzo 2007 sui trapianti.
 
-## Sezione 4: Documentazione, notifiche e rapporto[^129]
+## Sezione 4: Documentazione, notifiche e rapporto[^130]
 
-###### Art. 57 Disposizioni applicabili[^130]
+###### Art. 57 Disposizioni applicabili[^131]
 
-<sup>1</sup> Gli articoli 37–39, 44 e 44*a* sono applicabili per analogia alla documentazione, alle notifiche e ai rapporti relativi alle sperimentazioni cliniche di trapianti.[^131]
+<sup>1</sup> Gli articoli 37–39, 44 e 44*a* sono applicabili per analogia alla documentazione, alle notifiche e ai rapporti relativi alle sperimentazioni cliniche di trapianti.[^132]
 
 <sup>2</sup> Gli obblighi che, conformemente a tali disposizioni, sono da osservare nei confronti di Swissmedic vanno adempiuti nei confronti dell’UFSP per le sperimentazioni cliniche di trapianti.
 
 <sup>3</sup> Per le sperimentazioni cliniche di trapianti, l’obbligo di registrazione, la tracciabilità e l’obbligo di conservazione del promotore e dello sperimentatore sono retti dagli articoli 34 e 35 della legge sui trapianti.
 
-###### Art. 57a[^132] Notifica di eventi indesiderati gravi
+###### Art. 57a[^133] Notifica di eventi indesiderati gravi
 
 <sup>1</sup> Se durante una sperimentazione clinica si manifestano eventi indesiderati gravi in persone partecipanti, lo sperimentatore deve documentarli nella forma standardizzata e notificarli al promotore entro 24 ore da quando ne è venuto a conoscenza. Fanno eccezione gli eventi che non sono sottoposti all’obbligo di notifica secondo il protocollo della sperimentazione.
 
@@ -926,7 +927,7 @@ Sono considerate modifiche essenziali:
 
 <sup>6</sup> La definizione di eventi indesiderati gravi è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
-###### Art. 57b[^133] Rapporto sulla sicurezza delle persone partecipanti alla sperimentazione
+###### Art. 57b[^134] Rapporto sulla sicurezza delle persone partecipanti alla sperimentazione
 
 <sup>1</sup> Lo sperimentatore sottopone una volta all’anno alla commissione d’etica competente un elenco degli eventi di cui all’articolo 57, su questa base le presenta un rapporto sul grado di gravità di tali eventi, sul relativo nesso di causalità con l’intervento e sulla sicurezza delle persone partecipanti e la informa sul progresso generale della sperimentazione clinica.
 
@@ -965,14 +966,14 @@ Il presente capitolo è applicabile alle sperimentazioni cliniche che non tratta
 
 <sup>1</sup>
 
-Una sperimentazione clinica rientra nella categoria A se l’intervento esaminato:[^134]
+Una sperimentazione clinica rientra nella categoria A se l’intervento esaminato:[^135]
 
 - a. comporta soltanto rischi e incomodi minimi; oppure
 - b. è considerato un intervento standard in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale.
 
 <sup>2</sup>
 
-Una sperimentazione clinica rientra nella categoria B se l’intervento esaminato:[^135]
+Una sperimentazione clinica rientra nella categoria B se l’intervento esaminato:[^136]
 
 - a. comporta rischi e incomodi maggiori rispetto a quelli minimi; e
 - b. non è considerato un intervento standard secondo il capoverso 1 lettera b.
@@ -983,12 +984,12 @@ Una sperimentazione clinica rientra nella categoria B se l’intervento esaminat
 
 Sono applicabili per analogia:
 
-- a.[^136] per la procedura d’autorizzazione delle sperimentazioni cliniche, gli articoli 24–27, 29 e 36*a*;
-- a<sup>bis</sup>.[^137] per il termine di scadenza dell’autorizzazione, l’articolo 23*a*;
+- a.[^137] per la procedura d’autorizzazione delle sperimentazioni cliniche, gli articoli 24–27, 29 e 36*a*;
+- a<sup>bis</sup>.[^138] per il termine di scadenza dell’autorizzazione, l’articolo 23*a*;
 - b. per la notifica di misure di sicurezza e tutela, l’articolo 37 capoverso 1;
-- c.[^138] per la notifica della prima visita della prima persona partecipante alla sperimentazione clinica nonché per la notifica e il rapporto in caso di conclusione, arresto prematuro, interruzione e ripresa della sperimentazione clinica, l’articolo 38 capoversi 1–4;
+- c.[^139] per la notifica della prima visita della prima persona partecipante alla sperimentazione clinica nonché per la notifica e il rapporto in caso di conclusione, arresto prematuro, interruzione e ripresa della sperimentazione clinica, l’articolo 38 capoversi 1–4;
 - d. per il rapporto sulla sicurezza delle persone partecipanti, l’articolo 43 capoversi 1 e 2;
-- d<sup>bis</sup>.[^139] per la notifica e il rapporto in caso di esami di accompagnamento con radiazioni ionizzanti, l’articolo 44;
+- d<sup>bis</sup>.[^140] per la notifica e il rapporto in caso di esami di accompagnamento con radiazioni ionizzanti, l’articolo 44;
 - e. per l’obbligo di conservazione, l’articolo 45 capoverso 2.
 
 ###### Art. 63 Documentazione e notifica di eventi indesiderati gravi
@@ -1011,47 +1012,50 @@ Se durante una sperimentazione clinica si manifestano nelle persone partecipanti
 
 <sup>3</sup> Se necessario per garantire la sicurezza e la salute delle persone partecipanti, occorre indicare nel protocollo della sperimentazione o su richiesta della commissione d’etica competente ulteriori eventi indesiderati che devono essere documentati o notificati.
 
-<sup>4</sup> Se nel caso di una sperimentazione clinica multicentrica si manifestano eventi indesiderati gravi in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica conformemente ai capoversi 1 e 3 entro lo stesso termine anche alla commissione d’etica interessata.[^140]
+<sup>4</sup> Se nel caso di una sperimentazione clinica multicentrica si manifestano eventi indesiderati gravi in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica conformemente ai capoversi 1 e 3 entro lo stesso termine anche alla commissione d’etica interessata.[^141]
 
-# Capitolo 5: Registrazione
+# Capitolo 5: Registrazione e pubblicazione[^142]
 
-###### Art. 64 Registri ammessi e dati da iscrivere
+###### Art. 64 Registrazione e dati da iscrivere[^143]
 
 <sup>1</sup>
 
-Per una sperimentazione clinica autorizzata, il promotore deve iscrivere i dati di cui all’allegato 5 numero 1:
+Il promotore deve registrare e pubblicare una sperimentazione clinica autorizzata iscrivendo i dati di cui all’allegato 5 numero 1:[^144]
 
-- a. in un registro primario riconosciuto dall’Organizzazione mondiale della sanità (OMS)[^141]; oppure
-- b. nel registro della Biblioteca medica nazionale degli Stati Uniti d’America[^142].
+- a. in un registro primario riconosciuto dall’Organizzazione mondiale della sanità (OMS)[^145]; oppure
+- b. nel registro della Biblioteca medica nazionale degli Stati Uniti d’America[^146].
 
-<sup>2</sup> Inoltre egli registra in una banca dati complementare della Confederazione i dati di cui all’allegato 5 numero 2 formulati in una lingua nazionale della Svizzera.
+<sup>2</sup> Inoltre, iscrive i dati di cui all’allegato 5 numeri 2.1–2.9, nelle lingue nazionali della Svizzera in cui è previsto il reclutamento, anche nel sistema d’informazione dei Cantoni di cui all’articolo 56*a* LRUm.[^147]
 
-<sup>3</sup> I dati devono essere registrati nella versione autorizzata dalla commissione d’etica competente.
+<sup>2bis</sup> Per le sperimentazioni cliniche della fase I in cui il medicamento in esame è somministrato esclusivamente a persone adulte, i dati di cui all’allegato 5 numero 3.1 possono inizialmente essere esentati dall’iscrizione di cui ai capoversi 1, 2 e 4; devono tuttavia essere iscritti e automaticamente pubblicati al più tardi entro il termine indicato all’allegato 5 numero 3.2.[^148]
 
-###### Art. 65 Momento della registrazione
+<sup>3</sup> I dati devono essere iscritti nella versione autorizzata dalla commissione d’etica competente. Devono essere aggiornati regolarmente.[^149]
 
-<sup>1</sup> La registrazione di cui all’articolo 64 deve essere effettuata al più tardi prima dello svolgimento della sperimentazione clinica; è fatto salvo il capoverso 2.
+<sup>4</sup> La registrazione e l’iscrizione di cui ai capoversi 1 e 2 devono avvenire prima dello svolgimento della sperimentazione clinica ed entro sei mesi dal rilascio della relativa autorizzazione.[^150]
 
-<sup>2</sup> Le sperimentazioni cliniche in cui il medicamento in esame è somministrato per la prima volta a persone adulte (sperimentazioni cliniche della fase I) devono essere registrate al più tardi entro un anno dalla loro conclusione.
+<sup>5</sup> I dati di cui all’allegato 5 numeri 2.1–2.14 sono pubblicati automaticamente nel portale di cui all’articolo 67 al più tardi sei mesi dopo il rilascio dell’autorizzazione della sperimentazione clinica.[^151]
 
-<sup>3</sup> Il promotore deve aggiornare i dati registrati secondo le prescrizioni del relativo registro di cui all’articolo 64 capoverso 1, ma almeno una volta all’anno.
+###### Art. 65[^152]
+
+###### Art. 65a[^153] Pubblicazione dei risultati della sperimentazione
+
+<sup>1</sup> Il promotore deve garantire che una sintesi dei risultati della sperimentazione sia iscritta e pubblicata in un registro di cui all’articolo 64 capoverso 1 lettera a o b entro un anno dalla conclusione o dall’arresto prematuro della sperimentazione clinica. Un’interruzione che supera i due anni è considerata un arresto prematuro.
+
+<sup>2</sup> Al fine della pubblicazione nel portale di cui all’articolo 67, egli è inoltre tenuto a garantire che nel sistema d’informazione dei Cantoni sia iscritta una sintesi divulgativa dei risultati della sperimentazione secondo l’allegato 5 numero 2.15; si applica il termine di cui al capoverso 1. L’iscrizione deve avvenire almeno nelle lingue nazionali della Svizzera in cui le persone sono state reclutate.
+
+<sup>3</sup> Per le sperimentazioni cliniche della fase I in cui il medicamento in esame è somministrato esclusivamente a persone adulte, la pubblicazione dei risultati della sperimentazione di cui ai capoversi 1 e 2 deve avvenire al più tardi entro il termine indicato all’allegato 5 numero 3.2.
+
+<sup>4</sup> Se per motivi scientifici non è possibile eseguire puntualmente la pubblicazione dei risultati della sperimentazione di cui ai capoversi 1 e 2, il promotore deve spiegarne il motivo nella documentazione a corredo della domanda indicando quando la pubblicazione avrà luogo.
 
 ###### Art. 66 Responsabilità
 
 Il promotore è responsabile dell’esattezza e della completezza dei dati registrati.
 
-###### Art. 67 Portale
+###### Art. 67[^154] Portale
 
-<sup>1</sup> L’accesso pubblico a informazioni relative a sperimentazioni cliniche condotte in Svizzera è garantito mediante l’accesso informatizzato a un registro o a più registri (portale).
+<sup>1</sup> L’UFSP gestisce un portale che garantisce l’accesso pubblico a informazioni relative a sperimentazioni cliniche condotte in Svizzera mediante l’accesso informatizzato a un registro o a più registri.
 
-<sup>2</sup>
-
-Il portale permette segnatamente di:
-
-- a. collegare i dati della banca dati complementare della Confederazione con quelli dei registri ammessi secondo l’articolo 64 capoverso 1;
-- b. cercare le sperimentazioni cliniche mediante parole chiavi.
-
-<sup>3</sup> La gestione del portale e della banca dati complementare della Confederazione è garantita dall’organo di coordinamento di cui all’articolo 10 dell’ordinanza del 20 settembre 2013[^143] sull’organizzazione relativa alla LRUm.
+<sup>2</sup> Il portale permette segnatamente di collegare i dati da iscrivere di cui agli articoli 64 e 65*a*, nonché agli articoli 41 e 42 OSRUm-Dmed[^155], e di pubblicare questi dati nonché altri dati presenti nel sistema d’informazione dei Cantoni di cui all’allegato 5.
 
 # Capitolo 6: Disposizioni finali
 
@@ -1063,9 +1067,9 @@ Il Dipartimento federale dell’interno può aggiornare gli allegati 1–5 confo
 
 Sono abrogate:
 
-- 1. l’ordinanza del 14 giugno 1993[^144] concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica;
-- 2. l’ordinanza del 17 ottobre 2001[^145] sulle sperimentazioni cliniche con agenti terapeutici;
-- 3. l’ordinanza del 30 giugno 1993[^146] sugli studi HIV.
+- 1. l’ordinanza del 14 giugno 1993[^156] concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica;
+- 2. l’ordinanza del 17 ottobre 2001[^157] sulle sperimentazioni cliniche con agenti terapeutici;
+- 3. l’ordinanza del 30 giugno 1993[^158] sugli studi HIV.
 
 ###### Art. 70 Modifica di altri atti normativi
 
@@ -1079,13 +1083,13 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 <sup>3</sup> Su richiesta, l’autorità che ha autorizzato la sperimentazione clinica prima del 1° gennaio 2014 può classificare la sperimentazione in un’altra categoria. In tal caso, gli obblighi di responsabilità, garanzia, notifica, rapporto e documentazione sono retti dal nuovo diritto.
 
-<sup>4</sup> La commissione d’etica competente prende la decisione di cui al capoverso 3 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^147] sull’organizzazione relativa alla LRUm.
+<sup>4</sup> La commissione d’etica competente prende la decisione di cui al capoverso 3 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^159] sull’organizzazione relativa alla LRUm.
 
 <sup>5</sup> La verifica delle modifiche essenziali è retta dal nuovo diritto.
 
-###### Art. 72[^148] Disposizioni transitorie relative alla modifica del 7 giugno 2024
+###### Art. 72[^160] Disposizioni transitorie relative alla modifica del 7 giugno 2024
 
-<sup>1</sup> Per le sperimentazioni cliniche in corso autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024 i termini di cui agli articoli 23*a* capoverso 1, 38 capoverso 2 terza frase e 65*a* capoverso 1 seconda frase[^149] iniziano a decorrere dall’entrata in vigore della presente modifica; per le sperimentazioni cliniche che prima dell’entrata in vigore della presente modifica dispongono di una sola delle due autorizzazioni necessarie, il termine di cui agli articoli 23 capoverso 1<sup>bis</sup> e 50 capoverso 1<sup>bis</sup> inizia a decorrere dall’entrata in vigore della presente modifica.
+<sup>1</sup> Per le sperimentazioni cliniche in corso autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024 i termini di cui agli articoli 23*a* capoverso 1, 38 capoverso 2 terza frase e 65*a* capoverso 1 seconda frase iniziano a decorrere dall’entrata in vigore della presente modifica; per le sperimentazioni cliniche che prima dell’entrata in vigore della presente modifica dispongono di una sola delle due autorizzazioni necessarie, il termine di cui agli articoli 23 capoverso 1<sup>bis</sup> e 50 capoverso 1<sup>bis</sup> inizia a decorrere dall’entrata in vigore della presente modifica.
 
 <sup>2</sup> Per le sperimentazioni cliniche in corso autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024 l’insieme degli obblighi di notifica, rapporto e documentazione di cui al capitolo 2 sezione 5, capitolo 3 sezione 4 nonché capitolo 4 sezione 2 possono essere adempiuti secondo il diritto anteriore entro un anno dall’entrata in vigore della presente modifica.
 
@@ -1093,7 +1097,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 <sup>4</sup> Se una sperimentazione clinica con medicamenti autorizzata dopo l’entrata in vigore della modifica del 7 giugno 2024 secondo il nuovo diritto rientra in un’altra categoria di cui all’articolo 19, il promotore può richiedere, entro un anno dall’entrata in vigore della modifica, un adeguamento della categoria in qualità di modifica essenziale. La richiesta deve essere presentata prima a Swissmedic e, dopo l’autorizzazione, alla commissione d’etica competente.
 
-###### Art. 73[^150]
+###### Art. 73[^161]
 
 ###### Art. 74 Entrata in vigore
 
@@ -1107,19 +1111,19 @@ Allegato 1
 
 ## 1. Regole in materia di integrità scientifica
 
-È applicabile il Codice di condotta sull’integrità scientifica delle Accademie svizzere delle scienze nella versione del maggio 2021[^151].
+È applicabile il Codice di condotta sull’integrità scientifica delle Accademie svizzere delle scienze nella versione del maggio 2021[^162].
 
 ## 2. Regole della Buona prassi clinica
 
 Quali regole della Buona prassi clinica sono applicabili:
 
-- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^152]</sup> (Linea guida ICH);
-- 2. per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^153] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^154] e la concretizzazione mediante la norma EN ISO 14155: 2011[^155]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^156]</sup>;
+- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^163]</sup> (Linea guida ICH);
+- 2. per le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^164] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^165] e la concretizzazione mediante la norma EN ISO 14155: 2011[^166]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^167]</sup>;
 - 3. per le sperimentazioni cliniche di cui ai capitoli 3 e 4, per analogia la Linea guida ICH.
 
 ## 3. Classificazione internazionale delle malattie
 
-È applicabile l’*International Classification of Diseases* dell’OMS nella versione del 2010 (ICD-10)[^157]; è determinante il gruppo di malattie definito da un codice a tre caratteri.
+È applicabile l’*International Classification of Diseases* dell’OMS nella versione del 2010 (ICD-10)[^168]; è determinante il gruppo di malattie definito da un codice a tre caratteri.
 
 Allegato 2
 
@@ -1167,7 +1171,7 @@ Allegato 3
 - 1.5 altri documenti consegnati alla persona partecipante alla sperimentazione;
 - 1.6 indicazioni relative al genere e all’entità dell’indennizzo previsto per le persone partecipanti alla sperimentazione;
 - 1.7 in caso di sperimentazioni cliniche con medicamenti: l’informazione professionale;
-- 1.8 in caso di sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer notificati secondo l’articolo 6 capoverso 3 ODmed[^158] nella versione del 1° gennaio 2002[^159] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed: le indicazioni concernenti la conformità, la relativa destinazione d’uso e le istruzioni per l’uso fornite all’atto della notifica;
+- 1.8 in caso di sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer notificati secondo l’articolo 6 capoverso 3 ODmed[^169] nella versione del 1° gennaio 2002[^170] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed: le indicazioni concernenti la conformità, la relativa destinazione d’uso e le istruzioni per l’uso fornite all’atto della notifica;
 - 1.9 in caso di sperimentazioni cliniche in cui sono utilizzati preparati non originali: prova del rispetto della Buona prassi di fabbricazione e della corretta caratterizzazione dei medicamenti o prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer;
 - 1.10 curriculum vitae dello sperimentatore, compreso l’attestato delle sue conoscenze ed esperienze, nonché un elenco delle altre persone coinvolte nella sperimentazione clinica con l’indicazione delle loro funzioni, conoscenze ed esperienze in materia;
 - 1.11 indicazioni sull’idoneità e sulla disponibilità delle infrastrutture nel luogo di svolgimento della sperimentazione;
@@ -1231,12 +1235,12 @@ Allegato 3
 ## 5. Ulteriori documenti per le sperimentazioni cliniche della categoria A con medicamenti che possono emettere radiazioni ionizzanti e per gli esami di accompagnamento con radiazioni ionizzanti
 
 - 5.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle dosi tumorali;
-- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^160] sulla radioprotezione.
+- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^171] sulla radioprotezione.
 
 ## 6. Ulteriori documenti per le sperimentazioni cliniche che comprendono esami di accompagnamento con radiazioni ionizzanti e richiedono un parere dell’UFSP conformemente all’articolo 36a capoverso 4
 
 - 6.1
-  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^161]. Tra queste figurano:
+  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^172]. Tra queste figurano:
   - a. le indicazioni sulle caratteristiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza del radionuclide,
   - b. le indicazioni sulla dose efficace e sulle dosi relative agli organi,
   - c. per i radiofarmaci omologati: l’informazione professionale,
@@ -1255,7 +1259,7 @@ Allegato 4
 - 1.1 Informazioni amministrative;
 - 1.2 protocollo della sperimentazione;
 - 1.3 documenti sul tipo di impiego, sulla sicurezza e sulla valutazione rischi-benefici del prodotto in sperimentazione alla luce dei dati clinici e non clinici;
-- 1.4 documenti sulla qualità e sulla fabbricazione del prodotto in sperimentazione, compresa la prova del rispetto della Buona prassi di fabbricazione (*Good Manufacturing Practices, GMP*);
+- 1.4 documenti sulla qualità e sulla fabbricazione del prodotto in sperimentazione, compresa la prova del rispetto della Buona prassi di fabbricazione (*Good**Manufacturing**Practices, GMP*);
 - 1.5 prova del rispetto della corretta caratterizzazione;
 - 1.6 informazioni circa eventuali procedure di autorizzazione in corso o concluse presso le autorità di vigilanza sui medicamenti di altri Paesi;
 - 1.7 informazioni circa eventuali procedure di autorizzazione in corso o concluse presso una commissione d’etica in Svizzera.
@@ -1268,11 +1272,11 @@ Allegato 4
 - 3.2 protocollo della sperimentazione;
 - 3.3 scheda di raccolta dei dati (*Case Report Form, CRF*);
 - 3.4
-  in caso di sperimentazioni cliniche con un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer che non è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^162] nella versione del 1° gennaio 2002[^163] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, la relativa documentazione comprendente:
+  in caso di sperimentazioni cliniche con un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer che non è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^173] nella versione del 1° gennaio 2002[^174] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, la relativa documentazione comprendente:
   - a. il dossier per lo sperimentatore con un elenco delle informazioni cliniche e non cliniche attuali relative al prodotto oggetto della sperimentazione e ai suoi componenti,
   - b. l’elenco delle norme applicabili ai prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer e la descrizione di tutte le divergenze,
   - c. la documentazione e la motivazione di eventuali divergenze rispetto alla norma ISO 14155,
-  - d. l’assicurazione o la liberazione del fabbricante conformemente all’allegato VIII della direttiva 93/42/CEE[^164] o all’allegato 6 della direttiva 90/385/CEE[^165],
+  - d. l’assicurazione o la liberazione del fabbricante conformemente all’allegato VIII della direttiva 93/42/CEE[^175] o all’allegato 6 della direttiva 90/385/CEE[^176],
   - e. conferma della disponibilità dei documenti conformemente all’allegato VIII della direttiva 93/42/CEE o all’allegato 6 della direttiva 90/385/CEE,
   - f. se il promotore della sperimentazione clinica e il fabbricante del prodotto non coincidono: il contratto concluso tra il promotore e il fabbricante in materia di gestione dei rischi;
 - 3.5
@@ -1292,9 +1296,9 @@ Allegato 4
 ## 5. Documenti supplementari per le sperimentazioni cliniche con medicamenti che possono emettere radiazioni ionizzanti
 
 - 5.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle dosi tumorali;
-- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^166] sulla radioprotezione;
+- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^177] sulla radioprotezione;
 - 5.3
-  per i medicamenti che possono emettere radiazioni ionizzanti: indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^167]. Tra queste figurano:
+  per i medicamenti che possono emettere radiazioni ionizzanti: indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^178]. Tra queste figurano:
   - a. le indicazioni sulle caratteristiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza del radionuclide,
   - b. le indicazioni sulla dose efficace e sulle dosi relative agli organi,
   - c. per i radiofarmaci omologati: l’informazione professionale,
@@ -1315,24 +1319,56 @@ Allegato 4
 
 Allegato 5
 
-(art. 64)
+(art. 64 e 65*a*)
 
-# Contenuti della registrazione
+# Dati da iscrivere e pubblicati nel portale
 
-## 1. Dati da iscrivere a registro
+## 1. Dati da iscrivere in un registro
 
-Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.1[^168].
+Vanno iscritti in un registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.3.1[^179].
 
-## 2. Dati da iscrivere nella banca dati complementare
+## 2. Dati da iscrivere nel sistema d’informazione dei Cantoni
 
-Nella banca dati complementare di cui all’articolo 64 capoverso 2 vanno iscritti, in una lingua nazionale della Svizzera, i seguenti dati:
+- 2.1 Nome del registro secondo l’articolo 64 capoverso 1 in cui i dati sono stati iscritti e il numero di registrazione attribuito dal registro;
+- 2.2 titolo della sperimentazione clinica e sintesi divulgativa del protocollo della sperimentazione;
+- 2.3 malattia o stato di salute in esame;
+- 2.4 indicazione del fatto che la sperimentazione clinica esamina una malattia rara;
+- 2.5 intervento in esame;
+- 2.6 criteri di inclusione ed esclusione;
+- 2.7 luoghi di svolgimento della sperimentazione in Svizzera;
+- 2.8 informazioni di contatto di una persona responsabile della sperimentazione clinica;
+- 2.9 stato del reclutamento in Svizzera;
+- 2.10 promotore e, qualora si tratti di un promotore estero, rappresentanza in Svizzera;
+- 2.11 data dell’autorizzazione della sperimentazione clinica rilasciata dalla commissione d’etica e nome di quest’ultima;
+- 2.12 numero di identificazione dello studio della commissione d’etica;
+- 2.13 indicazione sulla partecipazione allo studio di particolari popolazioni e, se del caso, quali;
+- 2.14 data di inizio e di conclusione della sperimentazione clinica in Svizzera;
+- 2.15
+  sintesi divulgativa dei risultati della sperimentazione che riporti segnatamente:
+  - a. titolo e numeri identificativi della sperimentazione clinica (in particolare il numero di protocollo della sperimentazione, il numero di identificazione dello studio della commissione d’etica e il numero di registrazione nel registro di cui all’art. 64 cpv. 1),
+  - b. nome e informazioni di contatto del promotore,
+  - c. informazioni generali sulla sperimentazione clinica (in particolare luogo e momento dello svolgimento, scopi principali della sperimentazione e ragioni che giustificano il suo svolgimento),
+  - d. descrizione della popolazione oggetto di studio; in particolare numero di persone che hanno partecipato allo studio in Svizzera e in altri Paesi, distribuzione in base ai gruppi di età e sesso nonché criteri di inclusione ed esclusione,
+  - e. nome dell’intervento in esame, compresi gli interventi di confronto o i placebo,
+  - f. descrizione e frequenza degli effetti indesiderati dovuti all’intervento,
+  - g. principali risultati della sperimentazione clinica,
+  - h. osservazioni sul risultato della sperimentazione clinica,
+  - i. indicazione circa eventuali sperimentazioni cliniche più approfondite previste,
+  - j. indicazione su dove reperire ulteriori informazioni.
 
-- a. il nome del registro secondo l’articolo 64 capoverso 1 in cui i dati sono stati iscritti, il momento della registrazione e il numero di identificazione attribuito dal registro;
-- b. la titolatura della sperimentazione clinica e la sintesi del protocollo della sperimentazione formulata in termini comprensibili a tutti (linguaggio divulgativo);
-- c. l’intervento relativo alla salute in esame;
-- d. la malattia o lo stato di salute in esame;
-- e. i criteri di inclusione ed esclusione;
-- f. i luoghi di svolgimento della sperimentazione.
+## 3. Eccezioni nella registrazione e nella pubblicazione di sperimentazioni cliniche della fase I in cui il medicamento in esame è somministrato esclusivamente a persone adulte
+
+### 3.1. Dati con obbligo di registrazione differito
+
+- 3.1.1 Sintesi divulgativa del protocollo della sperimentazione;
+- 3.1.2 indicazioni precise sulla malattia in esame; deve però essere indicato il gruppo di malattie secondo l’ICD;
+- 3.1.3 medicamento in esame;
+- 3.1.4 criteri di inclusione ed esclusione;
+- 3.1.5 endpoint primari e secondari.
+
+### 3.2. Termine per l’iscrizione, la registrazione e la pubblicazione differite
+
+30 mesi dalla conclusione o dall’arresto prematuro della sperimentazione clinica.
 
 Allegato 6
 
@@ -1342,7 +1378,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^169]
+…[^180]
 
 [^1]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
 [^2]: RS 810.30
@@ -1352,164 +1388,175 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: Nuovo testo giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^7]: RS 812.213
 [^8]: Espressione stralciata giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294). Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: Nuova espressione giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Nuova espressione giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322). Di detta mod. è tenuto conto in tutto il presente testo.
 [^10]: Nuova espr. giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281). Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^11]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
 [^12]: RS 812.219
 [^13]: RS 810.306
 [^14]: RS 810.213
-[^15]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^15]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
 [^16]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^17]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^18]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^19]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^17]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^18]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^19]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
 [^20]: RS 812.213
-[^21]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^22]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^23]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^24]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^25]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^26]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^21]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^22]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^23]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^24]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^25]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^26]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
 [^27]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
 [^28]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^29]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^30]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^31]: RS 810.301
-[^32]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^33]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^34]: RS 810.12
-[^35]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^36]: RS 810.12
-[^37]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^38]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^39]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^40]: RS 812.213
-[^41]: RU 2001 3487
-[^42]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^43]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^44]: RS 814.50
-[^45]: RS 814.91
-[^46]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^47]: RS 221.229.1
-[^48]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^49]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^50]: RS 810.12
-[^51]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^52]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^53]: RS 812.213
-[^54]: RU 2001 3487
-[^55]: RS 814.911
-[^56]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^57]: Nuova espressione giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322). Di detta mod. è tenuto conto in tutto il presente testo.
-[^58]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^59]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^60]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^61]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^62]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^63]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^64]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^65]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^66]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^67]: Abrogato dal n. I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^68]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^69]: Nuovo testo giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^70]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^71]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^72]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^73]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^74]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^75]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^76]: Abrogato dal n. I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^77]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^78]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^79]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^80]: Abrogato dal n. I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^81]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322; 582).
-[^82]: RS 812.213
-[^83]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^84]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^85]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^86]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^87]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^88]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^89]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^90]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^91]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^92]: Abrogati dal n. I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^93]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^94]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^95]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^96]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^97]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^98]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^99]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^100]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^101]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^102]: RS 812.213
-[^103]: RU 2001 3487
-[^104]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^105]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^106]: Nuovo testo giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
-[^107]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^108]: RS 814.501
-[^109]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^110]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^111]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^112]: RS 812.213
-[^113]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^114]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^115]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^116]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^117]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^118]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^119]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^120]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^121]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^122]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^123]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^124]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^125]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^126]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^127]: Abrogato dal n. I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^128]: RS 810.211
-[^129]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^130]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^131]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^132]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^133]: Introdotto dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^134]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^135]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^136]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^137]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^138]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^139]: Introdotta dal n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^140]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^141]: I registri possono essere consultati all’indirizzo: www.who.int > programmes and projects > clinical trials international registry platform.
-[^142]: Il registro può essere consultato all’indirizzo: www.clinicaltrials.gov
-[^143]: RS 810.308
-[^144]: [RU 1993 1983]
-[^145]: [RU 2001 3511; 2004 4037 n. I 6; 2007 5651 n. II 3; 2010 1215 all. 7, 4043; 2012 2777 all. 5 n. 4]
-[^146]: [RU 1993 2294]
-[^147]: RS 810.308
-[^148]: Nuovo testo giusta il n. I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
-[^149]: In vigore il 1° mar. 2025 (RU 2024 322).
-[^150]: Abrogato dal n. I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
-[^151]: www.akademien-schweiz.ch > Publications > Autres publications
-[^152]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
-[^153]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^154]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^155]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e Swissmedic, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^156]: Il testo della linea guida può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure scaricato dal sito: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^157]: Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int/ > Data > Classifications
-[^158]: RS 812.213
-[^159]: RU 2001 3487
-[^160]: RS 814.50
-[^161]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
-[^162]: RS 812.213
-[^163]: RU 2001 3487
-[^164]: Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^165]: Direttiva 90/385/CEE del Consiglio del 20 giugno 1990 per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^166]: RS 814.50
-[^167]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
-[^168]: La serie minima di dati può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricata dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int > programmes and projects > clinical trials international registry platform > registry network.
-[^169]: Le mod. possono essere consultate alla RU 2013 3407.
+[^29]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^30]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^31]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322; 582).
+[^32]: RS 810.301
+[^33]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^34]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^35]: RS 810.12
+[^36]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^37]: RS 810.12
+[^38]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^39]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^40]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^41]: RS 812.213
+[^42]: RU 2001 3487
+[^43]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^44]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^45]: RS 814.50
+[^46]: RS 814.91
+[^47]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^48]: RS 221.229.1
+[^49]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^50]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^51]: RS 810.12
+[^52]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^53]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^54]: RS 812.213
+[^55]: RU 2001 3487
+[^56]: RS 814.911
+[^57]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^58]: Nuova espressione giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322). Di detta mod. è tenuto conto in tutto il presente testo.
+[^59]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^60]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^61]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^62]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^63]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^64]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^65]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^66]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^67]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^68]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^69]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^70]: Nuovo testo giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^71]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^72]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^73]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^74]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^75]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^76]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^77]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^78]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^79]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^80]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^81]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^82]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322; 582).
+[^83]: RS 812.213
+[^84]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^85]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^86]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^87]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^88]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^89]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^90]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^91]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^92]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^93]: Abrogati dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^94]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^95]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^96]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^97]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^98]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^99]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^100]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^101]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^102]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^103]: RS 812.213
+[^104]: RU 2001 3487
+[^105]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^106]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^107]: Nuovo testo giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+[^108]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^109]: RS 814.501
+[^110]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^111]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^112]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^113]: RS 812.213
+[^114]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^115]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^116]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^117]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^118]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^119]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^120]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^121]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^122]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^123]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^124]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^125]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^126]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^127]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^128]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^129]: RS 810.211
+[^130]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^131]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^132]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^133]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^134]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^135]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^136]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^137]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^138]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^139]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^140]: Introdotta dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^141]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^142]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^143]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^144]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^145]: I registri possono essere consultati all’indirizzo: www.who.int > programmes and projects > clinical trials international registry platform.
+[^146]: Il registro può essere consultato all’indirizzo: www.clinicaltrials.gov
+[^147]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^148]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^149]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^150]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^151]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^152]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° mar. 2025 (RU 2024 322).
+[^153]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^154]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 322).
+[^155]: RS 810.306
+[^156]: [RU 1993 1983]
+[^157]: [RU 2001 3511; 2004 4037 cifra I n. 6; 2007 5651 cifra II n. 3; 2010 1215 all. 7, 4043; 2012 2777 all. 5 n. 4]
+[^158]: [RU 1993 2294]
+[^159]: RS 810.308
+[^160]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 322).
+[^161]: Abrogato dalla cifra I dell’O del 7 giu. 2024, con effetto dal 1° nov. 2024 (RU 2024 322).
+[^162]: www.akademien-schweiz.ch > Publications > Autres publications
+[^163]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
+[^164]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^165]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^166]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e Swissmedic, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^167]: Il testo della linea guida può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure scaricato dal sito: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^168]: Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int/ > health topics > Classifications.
+[^169]: RS 812.213
+[^170]: RU 2001 3487
+[^171]: RS 814.50
+[^172]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
+[^173]: RS 812.213
+[^174]: RU 2001 3487
+[^175]: Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^176]: Direttiva 90/385/CEE del Consiglio del 20 giugno 1990 per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^177]: RS 814.50
+[^178]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
+[^179]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
+[^180]: Le mod. possono essere consultate alla RU 2013 3407.
