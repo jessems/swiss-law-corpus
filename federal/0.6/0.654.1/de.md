@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250101-de-xml.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 2017[^1]
 
 In Kraft getreten am 1. Dezember 2017
 
-(Stand am 1. Januar 2025)
+(Stand am 1. März 2025)
 
 In der Erwägung, dass die Staaten der Unterzeichner der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen oder des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem Beginn des automatischen Austauschs länderbezogener Berichte für sie in Kraft und wirksam sein muss;
 
@@ -152,7 +152,7 @@ Sofern die Vereinbarung nichts anderes vorsieht, benachrichtigt das Sekretariat 
 
 Geschehen in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-Geltungsbereich am 1. Januar 2025
+Geltungsbereich am 1. März 2025
 
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 8 Absatz 2 dieser Vereinbarung:
 
@@ -170,17 +170,18 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Bahrain | 1. Januar 2019* |
 | Barbados | 1. Januar 2018 |
 | Belgien | 1. Januar 2018** |
-| Belize | 1. Januar 2018**[^3] |
+| Belize | 1. Januar 2018 |
 | Bermudas | 1. Januar 2018* |
 | Brasilien | 1. Januar 2018** |
 | Britische Jungferninseln | 1. Januar 2018* |
 | Bulgarien | 1. Januar 2018** |
 | Chile | 1. Januar 2018 |
 | China | 1. Januar 2018 |
-| Costa Rica | 1. Januar 2018**[^4] |
-| Curaçao | 1. Januar 2018**[^5] |
+| Costa Rica | 1. Januar 2018 |
+| Curaçao | 1. Januar 2018 |
 | Dänemark | 1. Januar 2018** |
 | Deutschland | 1. Januar 2018** |
+| Dominikanische Republik | 1. Jannuar 2024 |
 | Estland | 1. Januar 2018** |
 | Färöer | 1. Januar 2024 |
 | Finnland | 1. Januar 2018** |
@@ -223,7 +224,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Montserrat | 1. Januar 2024* |
 | Neuseeland | 1. Januar 2018** |
 | Niederlande | 1. Januar 2018** |
-| Nigeria | 1. Januar 2018 |
+| Nigeria | 1. Januar 2018* |
 | Norwegen | 1. Januar 2018** |
 | Oman | 1. Januar 2021* |
 | Österreich | 1. Januar 2018** |
@@ -245,6 +246,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Spanien | 1. Januar 2018** |
 | Südafrika | 1. Januar 2018** |
 | Thailand | 1. Januar 2023 |
+| Trinidad und Tobago | 1. Januar 2025* |
 | Tschechien | 1. Januar 2018** |
 | Tunesien | 1. Januar 2018* |
 | Türkei | 1. Januar 2019 |
@@ -253,12 +255,10 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Ungarn | 1. Januar 2018 |
 | Uruguay | 1. Januar 2018** |
 | Vereinigte Arabische Emirate | 1. Januar 2019* |
+| Vietnam | 1. Januar 2024* |
 | Zypern | 1. Januar 2018 |
-| * Diese Staaten und Gebiete wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 8 Absatz 1 Buchstabe b der Multilateralen Vereinbarung ständig in nichtreziproker Weise an. Dies bedeutet, dass sie keine länderbezogene Berichte von der Schweiz erhalten, der Schweiz aber solche Berichte übermitteln werden.** Einschliesslich freiwillig in der Schweiz eingereichte länderbezogene Berichte für Steuerperioden 2016 und 2017 gemäss Erklärung zum zeitlichen Geltungsbereich für den Informationsaustausch gemäss der multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte[^6]. |  |
+| * Diese Staaten und Gebiete wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 8 Absatz 1 Buchstabe b der Multilateralen Vereinbarung ständig in nichtreziproker Weise an. Dies bedeutet, dass sie keine länderbezogene Berichte von der Schweiz erhalten, der Schweiz aber solche Berichte übermitteln werden.** Einschliesslich freiwillig in der Schweiz eingereichte länderbezogene Berichte für Steuerperioden 2016 und 2017 gemäss Erklärung zum zeitlichen Geltungsbereich für den Informationsaustausch gemäss der multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte[^3]. |  |
 
 [^1]: AS 2017 7243
 [^2]: SR 0.652.1
-[^3]: Bis und mit Steuerperiode 2022 übermittelt nur Belize länderbezogene Berichte und erhält keine länderbezogene Berichte. Ab Steuerperiode 2023 (Austausch ab 2025) tauschen die Schweiz und Belize gegenseitig länderbezogene Berichte aus.
-[^4]: Bis und mit Steuerperiode 2022 übermittelt nur Costa Rica länderbezogene Berichte und erhält keine länderbezogene Berichte. Ab Steuerperiode 2023 (Austausch ab 2025) tauschen die Schweiz und Costa Rica gegenseitig länderbezogene Berichte aus.
-[^5]: Bis und mit Steuerperiode 2022 übermittelt nur Curaçao länderbezogene Berichte und erhält keine länderbezogene Berichte. Ab Steuerperiode 2023 (Austausch ab 2025) tauschen die Schweiz und Curaçao gegenseitig länderbezogene Berichte aus.
-[^6]: AS 2018 25
+[^3]: AS 2018 25
