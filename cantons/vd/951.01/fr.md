@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "951.01"
 title: "LOI organisant la Banque Cantonale Vaudoise"
 lang: "fr"
-version: "2021-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c7f90b74-28b8-42d7-bc67-046972c42501/html"
+version: "2025-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/951.01?id=88fb1d2a-f88f-45b7-b149-76fc03096249"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19858"
 format: "portal-html"
 ---
@@ -124,7 +124,7 @@ décrète
 
 <sup>4</sup> Sur proposition du Conseil d'administration, le Conseil d'Etat nomme le secrétaire de ce Conseil, qui est également celui de l'Assemblée générale des actionnaires.
 
-<sup>5</sup> Le président et les membres du Conseil d'administration sont nommés pour quatre ans. Ils sont rééligibles; toutefois, la durée totale de leur mandat ne peut excéder seize ans. Ils sont en outre tenus de se démettre à la fin de l'année civile où ils atteignent 70 ans.
+<sup>5</sup> Le président et les membres du Conseil d'administration sont nommés pour quatre ans. Ils sont rééligibles; toutefois, la durée totale de leur mandat ne peut excéder douze ans.
 
 <sup>6</sup> Le président du Conseil d'administration n'exerce aucune activité entraînant un conflit d'intérêts avec ceux de la Banque. Chaque membre du Conseil d'administration doit régler ses affaires personnelles et professionnelles de manière à éviter les conflits d'intérêts avec la Banque.
 
@@ -171,7 +171,7 @@ décrète
 
 <sup>1</sup> La Direction générale est composée d'un président nommé par le Conseil d'Etat, sur proposition du Conseil d'administration, et de membres nommés par le Conseil d'administration.
 
-<sup>2</sup> Le président et les membres de la direction générale sont tenus de se démettre de leurs fonctions à la fin de l'année civile au cours de laquelle ils atteignent 65 ans.
+<sup>2</sup> Le président et les membres de la direction générale sont tenus de se démettre de leurs fonctions à l'âge prévu de 65 ans. Une dérogation est possible jusqu'à 68 ans, sur décision des organes compétents.
 
 ###### Art. 17 b) Compétences[^14]
 
