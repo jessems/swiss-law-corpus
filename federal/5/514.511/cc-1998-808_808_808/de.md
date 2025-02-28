@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250101-de-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Kriegsmaterial
 
 (Kriegsmaterialverordnung, KMV)
 
-vom 25. Februar 1998 (Stand am 1. Januar 2025)
+vom 25. Februar 1998 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -231,15 +231,15 @@ Bei der Bewilligung von Auslandsgeschäften nach Artikel 22 KMG und des Abschlus
 
 <sup>1</sup> Grund-, General- und Einzelbewilligungen sind nicht übertragbar.
 
-<sup>2</sup> Ein-, Aus- und Durchfuhreinzelbewilligungen sind ein Jahr gültig und können um höchstens sechs Monate verlängert werden.
+<sup>2</sup> Ein-, Aus- und Durchfuhreinzelbewilligungen sind zwei Jahre gültig und können um höchstens ein Jahr verlängert werden.[^53]
 
 <sup>3</sup> Generaleinfuhrbewilligungen und Generaldurchfuhrbewilligungen sind zwei Jahre gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, verlieren sie mit dem Wegfall dieser Bewilligung ihre Gültigkeit.
 
-###### Art. 16[^53] Zollabfertigung
+###### Art. 16[^54] Zollabfertigung
 
 <sup>1</sup> Die Zollveranlagung bei der Ein-, Aus- und Durchfuhr richtet sich nach den Bestimmungen der Zollgesetzgebung.
 
-<sup>2</sup> Wer Waren mit einer Bewilligung ein-, aus- oder durchführt, muss in der Zollanmeldung die Bewilligungsart, die Bewilligungsstelle und die Bewilligungsnummer angeben.[^54]
+<sup>2</sup> Wer Waren mit einer Bewilligung ein-, aus- oder durchführt, muss in der Zollanmeldung die Bewilligungsart, die Bewilligungsstelle und die Bewilligungsnummer angeben.[^55]
 
 # 6. Abschnitt: Kontrolle und Verwaltungsmassnahmen
 
@@ -260,7 +260,7 @@ Die folgenden Unterlagen müssen während zehn Jahren als Belege der Buchführun
 - a. die Rechnungen der Lieferanten;
 - b. die Doppel der Rechnungen an die Bezüger und Vertragspartner; bei Barzahlung die unterschriftlichen Empfangsbestätigungen für die Ware durch die Bezüger;
 - c. die Verträge über Geschäfte mit Immaterialgütern einschliesslich Know-how für Kriegsmaterial;
-- d.[^55] Transportdokumente mit Angaben zu den Durchfuhrstaaten.
+- d.[^56] Transportdokumente mit Angaben zu den Durchfuhrstaaten.
 
 ###### Art. 18 Sorgfaltspflicht
 
@@ -270,13 +270,13 @@ Der Buchführungspflichtige hat sich vor der Abgabe des Materials beziehungsweis
 
 <sup>1</sup> Das SECO führt die Kontrollen durch.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt dem BAZG.[^56]
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem BAZG.[^57]
 
-###### Art. 20[^57] Prüfung durch die Zentralstelle zur Bekämpfung <br>illegaler Kriegsmaterialgeschäfte
+###### Art. 20[^58] Prüfung durch die Zentralstelle zur Bekämpfung <br>illegaler Kriegsmaterialgeschäfte
 
 Die Zentralstelle zur Bekämpfung illegaler Kriegsmaterialgeschäfte muss insbesondere prüfen, ob Lieferungen von Kriegsmaterial an den vorgesehenen und genehmigten Bestimmungsorten eingetroffen sind.
 
-###### Art. 21[^58] Verwaltungsmassnahmen
+###### Art. 21[^59] Verwaltungsmassnahmen
 
 <sup>1</sup> Generaleinfuhr- und Generaldurchfuhrbewilligungen können widerrufen werden, wenn ausserordentliche Umstände es erfordern. Sie werden widerrufen, wenn sich nach ihrer Erteilung die Verhältnisse so geändert haben, dass die Voraussetzungen für die Verweigerung nach Artikel 9*e* Absatz 4 erfüllt sind.
 
@@ -293,23 +293,23 @@ Die Gebühren für die Bewilligungen betragen:
 - a. für die Erstausstellung einer Grundbewilligung 500 Franken;
 - b. für die nachträgliche Ergänzung, Anpassung oder Neuausstellung einer Grundbewilligung 250 Franken;
 - c. für Ein- oder Ausfuhrbewilligungen: 0,8 Prozent des Güterwertes, jedoch mindestens 50 und höchstens 5000 Franken;
-- d.[^59] für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20 KMG: 200 Franken;
-- e.[^60] …
-- f.[^61] für Durchfuhreinzelbewilligungen: 100 Franken.
+- d.[^60] für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20 KMG: 200 Franken;
+- e.[^61] …
+- f.[^62] für Durchfuhreinzelbewilligungen: 100 Franken.
 
-<sup>2</sup> Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausserordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um höchstens die Hälfte erhöht werden.[^62]
+<sup>2</sup> Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausserordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um höchstens die Hälfte erhöht werden.[^63]
 
 <sup>3</sup> Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder werden die bewilligten Güter zurückgesandt, so kann die zuviel erhobene Gebühr auf Gesuch hin und unter Abzug der Verwaltungskosten zurückerstattet werden. Das Gesuch muss spätestens drei Jahre nach Ausstellung der Bewilligung eingereicht werden.
 
-<sup>4</sup> Für Ein- und Ausfuhrbewilligungen von Kriegsmaterial, das für die schweizerische Armee, das BAZG, für schweizerische und liechtensteinische Polizeikorps oder für internationale Organisationen oder deren Büros in der Schweiz bestimmt ist, werden keine Gebühren erhoben.[^63]
+<sup>4</sup> Für Ein- und Ausfuhrbewilligungen von Kriegsmaterial, das für die schweizerische Armee, das BAZG, für schweizerische und liechtensteinische Polizeikorps oder für internationale Organisationen oder deren Büros in der Schweiz bestimmt ist, werden keine Gebühren erhoben.[^64]
 
 <sup>5</sup>
 
 Es werden keine Gebühren erhoben für Durchfuhrbewilligungen für:
 
-- a.[^64] Feuerwaffen mit dazugehöriger Munition, die Schützen oder Jäger glaubhaft für Wett- oder Trainingsschiessen, eine Ausbildung oder für die Jagd in einem Drittstaat durchführen;
+- a.[^65] Feuerwaffen mit dazugehöriger Munition, die Schützen oder Jäger glaubhaft für Wett- oder Trainingsschiessen, eine Ausbildung oder für die Jagd in einem Drittstaat durchführen;
 - b. Kriegsmaterial, das im Rahmen polizeilicher oder gerichtlicher Ermittlungsverfahren für Abklärungen in Drittstaaten durch die Schweiz durchgeführt werden muss;
-- c.[^65] …[^66]
+- c.[^66] …[^67]
 
 <sup>6</sup>
 
@@ -318,9 +318,9 @@ Keine Gebühren werden erhoben für:
 - a. die Ablehnung von Bewilligungsgesuchen, die Sistierung und den Widerruf von Bewilligungen;
 - b. die Verlängerung von Bewilligungen;
 - c. Kontrollen nach Artikel 19;
-- d. Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.[^67]
+- d. Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.[^68]
 
-<sup>7</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^68].[^69]
+<sup>7</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^69].[^70]
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -332,13 +332,13 @@ Keine Gebühren werden erhoben für:
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Januar 1973[^70] über das Kriegsmaterial wird aufgehoben.
+Die Verordnung vom 10. Januar 1973[^71] über das Kriegsmaterial wird aufgehoben.
 
-###### Art. 24a[^71] Übergangsbestimmung zur Änderung vom 19. September 2014
+###### Art. 24a[^72] Übergangsbestimmung zur Änderung vom 19. September 2014
 
 Gesuche, die zum Zeitpunkt des Inkrafttretens der Änderungen vom 19. September 2014 hängig sind, werden nach neuem Recht behandelt.
 
-###### Art. 24b[^72] Übergangsbestimmungen zur Änderung vom 30. März 2022
+###### Art. 24b[^73] Übergangsbestimmungen zur Änderung vom 30. März 2022
 
 <sup>1</sup> Gesuche, die zum Zeitpunkt des Inkrafttretens der Änderungen vom 30. März 2022 hängig sind, werden nach bisherigem Recht behandelt.
 
@@ -348,9 +348,9 @@ Gesuche, die zum Zeitpunkt des Inkrafttretens der Änderungen vom 19. September 
 
 ###### Art. 25 …
 
-<sup>1</sup> und <sup>2</sup> …[^73]
+<sup>1</sup> und <sup>2</sup> …[^74]
 
-<sup>3</sup> …[^74]
+<sup>3</sup> …[^75]
 
 ###### Art. 26 Inkrafttreten
 
@@ -477,11 +477,11 @@ Anhang 3
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^75] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
-- b. Abkommen vom 26. Oktober 2004[^76] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Übereinkommen vom 17. Dezember 2004[^77] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- d. Abkommen vom 28. April 2005[^78] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- e. Protokoll vom 28. Februar 2008[^79] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^76] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
+- b. Abkommen vom 26. Oktober 2004[^77] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Übereinkommen vom 17. Dezember 2004[^78] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- d. Abkommen vom 28. April 2005[^79] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- e. Protokoll vom 28. Februar 2008[^80] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 [^1]: SR 514.51
 [^2]: SR 510.10
@@ -535,30 +535,31 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^50]: Eingefügt durch Ziff. I der V vom 27. Aug. 2008 (AS 2008 5495). Fassung gemäss Anhang 4 Ziff. II 20 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 [^51]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
 [^52]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
-[^53]: Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^54]: Eingefügt durch Ziff. III 1 der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
-[^55]: Eingefügt durch Beilage 2 Ziff. 2 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^56]: Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008 (AS 2008 5495).
-[^57]: Fassung gemäss Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-[^58]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
+[^53]: Fassung gemäss Ziff. I der V vom 29. Jan. 2025, in Kraft seit 1. März 2025 (AS 2025 76).
+[^54]: Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^55]: Eingefügt durch Ziff. III 1 der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^56]: Eingefügt durch Beilage 2 Ziff. 2 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^57]: Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008 (AS 2008 5495).
+[^58]: Fassung gemäss Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
 [^59]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
-[^60]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, mit Wirkung seit 1. März 2002 (AS 2002 312).
-[^61]: Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
-[^62]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
+[^60]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
+[^61]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, mit Wirkung seit 1. März 2002 (AS 2002 312).
+[^62]: Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
 [^63]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
-[^64]: Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008 (AS 2008 5495).
-[^65]: Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 12. Dez. 2008 (AS 2008 5495).
-[^66]: Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
-[^67]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2671).
-[^68]: SR 172.041.1
-[^69]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2671).
-[^70]: [AS 1973 116, 1978 199, 1980 536 Art. 91, 1987 791, 1992 2497, 1996 1035 Ziff. II, 1997 17 Art. 38 Ziff. 2]
-[^71]: Eingefügt durch Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014 (AS 2014 3045).
-[^72]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 227).
-[^73]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, mit Wirkung seit 1. März 2002 (AS 2002 312).
-[^74]: Eingefügt durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001 (AS 2002 312). Aufgehoben durch Ziff. IV 14 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^75]: SR 0.362.31
-[^76]: SR 0.362.1
-[^77]: SR 0.362.32
-[^78]: SR 0.362.33
-[^79]: SR 0.362.311
+[^64]: Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
+[^65]: Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008 (AS 2008 5495).
+[^66]: Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 12. Dez. 2008 (AS 2008 5495).
+[^67]: Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
+[^68]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2671).
+[^69]: SR 172.041.1
+[^70]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2671).
+[^71]: [AS 1973 116, 1978 199, 1980 536 Art. 91, 1987 791, 1992 2497, 1996 1035 Ziff. II, 1997 17 Art. 38 Ziff. 2]
+[^72]: Eingefügt durch Ziff. I der V vom 19. Sept. 2014, in Kraft seit 1. Nov. 2014 (AS 2014 3045).
+[^73]: Eingefügt durch Ziff. I der V vom 30. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 227).
+[^74]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, mit Wirkung seit 1. März 2002 (AS 2002 312).
+[^75]: Eingefügt durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001 (AS 2002 312). Aufgehoben durch Ziff. IV 14 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^76]: SR 0.362.31
+[^77]: SR 0.362.1
+[^78]: SR 0.362.32
+[^79]: SR 0.362.33
+[^80]: SR 0.362.311

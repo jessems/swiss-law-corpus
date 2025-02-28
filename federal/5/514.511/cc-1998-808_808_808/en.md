@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinance of 25 February 1998 on War Material (War Material Ordinance, WMO)"
 short: "WMO"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250101-en-xml-1.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/en/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on War Materiel
 
 (War Materiel Ordinance, WMO)
 
-of 25 February 1998 (Status as of 1 January 2025)
+of 25 February 1998 (Status as of 1 March 2025)
 
 The Swiss Federal Council,
 
@@ -233,15 +233,15 @@ In the case of the licensing of foreign transactions under Article 22 WMA and of
 
 <sup>1</sup> Initial, general and specific licences may not be assigned.
 
-<sup>2</sup> Import, export and transit licences are valid for one year and may be extended by a maximum of six months.
+<sup>2</sup> Import, export and transit licences are valid for two years and may be extended by a maximum of one year.[^53]
 
 <sup>3</sup> General import licences and general transit licences are valid for two years. If they have been issued on the basis of an initial licence, they cease to be valid on the expiry of the initial licence.
 
-###### Art. 16[^53] Customs clearance
+###### Art. 16[^54] Customs clearance
 
 <sup>1</sup> Customs clearance for import, export and transit is governed by the provisions of the customs legislation.
 
-<sup>2</sup> Any person or entity that imports or exports goods with a licence, or carries such goods in transit, must indicate the type of licence, issuing office and licence number in the customs declaration.[^54]
+<sup>2</sup> Any person or entity that imports or exports goods with a licence, or carries such goods in transit, must indicate the type of licence, issuing office and licence number in the customs declaration.[^55]
 
 # Section 6 Controls and Administrative Measures
 
@@ -262,7 +262,7 @@ The following documents must be available for inspection for a period of ten yea
 - a. invoices from suppliers;
 - b. copies of invoices addressed to purchasers and contractual parties; where payment is made in cash, receipts for the goods signed by the purchasers;
 - c. contracts relating to transactions relating to intellectual property including know-how pertaining to war materiel;
-- d.[^55] transport documents with details of the transit states.
+- d.[^56] transport documents with details of the transit states.
 
 ###### Art. 18 Duty of diligence
 
@@ -272,13 +272,13 @@ A person required to maintain records must, prior to handing over materiel or tr
 
 <sup>1</sup> SECO carries out the controls.
 
-<sup>2</sup> Controls at the border are the responsibility of the FOCBS.[^56]
+<sup>2</sup> Controls at the border are the responsibility of the FOCBS.[^57]
 
-###### Art. 20[^57] Examination by the Central Office for the Combating the Illegal Trade in War Materiel
+###### Art. 20[^58] Examination by the Central Office for the Combating the Illegal Trade in War Materiel
 
 The Central Office for Combating the Illegal Trade in War Materiel must in particular examine whether supplies of war materiel have arrived at the planned and approved destinations.
 
-###### Art. 21[^58] Administrative measures
+###### Art. 21[^59] Administrative measures
 
 <sup>1</sup> General import and general transit licences may be revoked if exceptional circumstances so require. They shall be revoked if, following their granting, circumstances have changed to the extent that the requirements for refusal under Article 9*e* paragraph 4 are fulfilled.
 
@@ -295,23 +295,23 @@ The licence fees are as follows:
 - a. for first issue of an initial licence, 500 francs;
 - b. for the subsequent amendment, modification or reissue of an initial licence, 250 francs;
 - c. for import and export licences: 0.8 per cent of the value of the goods, but with the minimum fee being 50 francs and the maximum 5000 francs;
-- d.[^59] for brokerage, trading, general import and general transit licences as well as licences for contracts under Article 20 WMA: 200 francs;
-- e.[^60] ...
-- f.[^61] for specific transit licences: 100 francs.
+- d.[^60] for brokerage, trading, general import and general transit licences as well as licences for contracts under Article 20 WMA: 200 francs;
+- e.[^61] ...
+- f.[^62] for specific transit licences: 100 francs.
 
-<sup>2</sup> The fees in terms of paragraph 1 letters a, b, d and f may, if exceptional costs are incurred in the granting of a licence, be increased by a maximum of one half of the stipulated fee.[^62]
+<sup>2</sup> The fees in terms of paragraph 1 letters a, b, d and f may, if exceptional costs are incurred in the granting of a licence, be increased by a maximum of one half of the stipulated fee.[^63]
 
 <sup>3</sup> If import or export licences are not or are only partially used, or if the licensed goods are returned, application may be made for the excess fee to be refunded, under deduction of the administrative costs. The application must be made at the latest three years following issue of the licence.
 
-<sup>4</sup> No fees are charged for import and export licences for war materiel that is intended for the Swiss Armed Forces, the FOCBS, for Swiss and Liechtenstein police forces or for international organisations or their offices in Switzerland.[^63]
+<sup>4</sup> No fees are charged for import and export licences for war materiel that is intended for the Swiss Armed Forces, the FOCBS, for Swiss and Liechtenstein police forces or for international organisations or their offices in Switzerland.[^64]
 
 <sup>5</sup>
 
 No fees are charged for transit licences for:
 
-- a.[^64] firearms, and the ammunition pertaining thereto that are carried in transit by marksmen or hunters, provided they produce credible evidence that they are to be used for participating in a third country in a shooting competition, in shooting or other training or in a hunt;
+- a.[^65] firearms, and the ammunition pertaining thereto that are carried in transit by marksmen or hunters, provided they produce credible evidence that they are to be used for participating in a third country in a shooting competition, in shooting or other training or in a hunt;
 - b. war materiel that must be carried in transit through Switzerland in the course of police-type or judicial investigation proceedings in third countries;
-- c.[^65] ...[^66]
+- c.[^66] ...[^67]
 
 <sup>6</sup>
 
@@ -320,9 +320,9 @@ No fees are charged for:
 - a. the rejection of licensing applications, or the suspension and recall of licences;
 - b. the extension of licences;
 - c. controls as under Article 19;
-- d. services, in particular responding to enquiries, company visits and information events.[^67]
+- d. services, in particular responding to enquiries, company visits and information events.[^68]
 
-<sup>7</sup> In addition, the provisions of the General Fees Ordinance of 8 September 2004[^68] apply.[^69]
+<sup>7</sup> In addition, the provisions of the General Fees Ordinance of 8 September 2004[^69] apply.[^70]
 
 # Section 8 Final Provisions
 
@@ -334,13 +334,13 @@ No fees are charged for:
 
 ###### Art. 24 Repeal of current legislation
 
-The Ordinance of 10 January 1973[^70] on War Materiel is repealed.
+The Ordinance of 10 January 1973[^71] on War Materiel is repealed.
 
-###### Art. 24a[^71] Transitional provision to the amendment of 19 September 2014
+###### Art. 24a[^72] Transitional provision to the amendment of 19 September 2014
 
 Applications that are pending when the amendments of 19 September 2014 come into force are dealt with under the new law.
 
-###### Art. 24b[^72] Transitional provision to the amendment of 30 March 2022
+###### Art. 24b[^73] Transitional provision to the amendment of 30 March 2022
 
 <sup>1</sup> Applications that are pending when the amendments of 30 March 2022 come into force are dealt with under the previous law.
 
@@ -350,9 +350,9 @@ Applications that are pending when the amendments of 19 September 2014 come into
 
 ###### Art. 25 ...
 
-<sup>1</sup> and<sup>2</sup>...[^73]
+<sup>1</sup> and<sup>2</sup>...[^74]
 
-<sup>3</sup> ...[^74]
+<sup>3</sup> ...[^75]
 
 ###### Art. 26 Commencement
 
@@ -479,11 +479,11 @@ Annex 3
 
 The Schengen Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^75] between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
-- b. the Agreement of 26 October 2004[^76] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
-- c. the Agreement of 17 December 2004[^77] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- d. the Agreement of 28 April 2005[^78] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
-- e. the Protocol of 28 February 2008[^79] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
+- a. the Agreement of 26 October 2004[^76] between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
+- b. the Agreement of 26 October 2004[^77] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
+- c. the Agreement of 17 December 2004[^78] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- d. the Agreement of 28 April 2005[^79] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
+- e. the Protocol of 28 February 2008[^80] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
 
 [^1]: AS 514.51
 [^2]: SR 510.10
@@ -537,30 +537,31 @@ The Schengen Association Agreements comprise:
 [^50]: Inserted by No I of the O of 27 Aug. 2008 (AS 2008 5495). Amended by Annex 4 No II 20 of the Ordinance of 4 Dec. 2009 on the Federal Intelligence Service, in force since 1 Jan. 2010 (AS 2009 6937).
 [^51]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
 [^52]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
-[^53]: Amended by Annex 4 No 10 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^54]: Inserted by No III 1 of the O of 17 Sept. 2021, in force since 1 Nov. 2021 (AS 2021 595).
-[^55]: Inserted by Schedule 2 No 2 of the O of 21 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 6781).
-[^56]: Amended by No I of the O of 27 Aug. 2008, in force since 12 Dec. 2008 (AS 2008 5495).
-[^57]: Amended by Annex No 19 of the O of 12 Dec. 2008, in force since 1 Jan. 2009 (AS 2008 6305).
-[^58]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
+[^53]: Amended by No I of the O of 29 Jan. 2025, in force since 1 March 2025 (AS 2025 76).
+[^54]: Amended by Annex 4 No 10 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^55]: Inserted by No III 1 of the O of 17 Sept. 2021, in force since 1 Nov. 2021 (AS 2021 595).
+[^56]: Inserted by Schedule 2 No 2 of the O of 21 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 6781).
+[^57]: Amended by No I of the O of 27 Aug. 2008, in force since 12 Dec. 2008 (AS 2008 5495).
+[^58]: Amended by Annex No 19 of the O of 12 Dec. 2008, in force since 1 Jan. 2009 (AS 2008 6305).
 [^59]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
-[^60]: Repealed by No I of the O of 21 Nov. 2001, with effect from 1 March 2002 (AS 2002 312).
-[^61]: Inserted by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
-[^62]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
+[^60]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
+[^61]: Repealed by No I of the O of 21 Nov. 2001, with effect from 1 March 2002 (AS 2002 312).
+[^62]: Inserted by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
 [^63]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
-[^64]: Amended by No I of the O of 27 Aug. 2008, in force since 12 Dec. 2008 (AS 2008 5495).
-[^65]: Repealed by No I of the O of 27 Aug. 2008, with effect from 12 Dec. 2008 (AS 2008 5495).
-[^66]: Inserted by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
-[^67]: Inserted by No I of the O of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2671).
-[^68]: SR 172.041.1
-[^69]: Inserted by No I of the O of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2671).
-[^70]: [AS 1973 116, 1978 199, 1980 536 Art. 91, 1987 791, 1992 2497, 1996 1035 No II, 1997 17 Art. 38 No 2]
-[^71]: Inserted by No I of the O of 19 Sept. 2014, in force since 1 Nov. 2014 (AS 2014 3045).
-[^72]: Inserted by No I of the O of 30 March 2022, in force since 1 May 2022 (AS 2022 227).
-[^73]: Repealed by No I of the O of 21 Nov. 2001, with effect from 1 March 2002 (AS 2002 312).
-[^74]: Inserted by No I of the Ordinance on War Materiel of Nov. 2001 (AS 2002 312). Repealed by No IV 14 of the O of 22 Aug. 2007 on the formal revision of the FA, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^75]: SR 0.362.31
-[^76]: SR 0.362.1
-[^77]: SR 0.362.32
-[^78]: SR 0.362.33
-[^79]: SR 0.362.311
+[^64]: Amended by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
+[^65]: Amended by No I of the O of 27 Aug. 2008, in force since 12 Dec. 2008 (AS 2008 5495).
+[^66]: Repealed by No I of the O of 27 Aug. 2008, with effect from 12 Dec. 2008 (AS 2008 5495).
+[^67]: Inserted by No I of the O of 21 Nov. 2001, in force since 1 March 2002 (AS 2002 312).
+[^68]: Inserted by No I of the O of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2671).
+[^69]: SR 172.041.1
+[^70]: Inserted by No I of the O of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2671).
+[^71]: [AS 1973 116, 1978 199, 1980 536 Art. 91, 1987 791, 1992 2497, 1996 1035 No II, 1997 17 Art. 38 No 2]
+[^72]: Inserted by No I of the O of 19 Sept. 2014, in force since 1 Nov. 2014 (AS 2014 3045).
+[^73]: Inserted by No I of the O of 30 March 2022, in force since 1 May 2022 (AS 2022 227).
+[^74]: Repealed by No I of the O of 21 Nov. 2001, with effect from 1 March 2002 (AS 2002 312).
+[^75]: Inserted by No I of the Ordinance on War Materiel of Nov. 2001 (AS 2002 312). Repealed by No IV 14 of the O of 22 Aug. 2007 on the formal revision of the FA, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^76]: SR 0.362.31
+[^77]: SR 0.362.1
+[^78]: SR 0.362.32
+[^79]: SR 0.362.33
+[^80]: SR 0.362.311
