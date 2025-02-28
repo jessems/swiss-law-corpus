@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordonnance du 27 mai 2020 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20250101-fr-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20250301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution de la législation sur les denrées alimentaire
 
 (OELDAl)
 
-du 27 mai 2020 (État le 1<sup>er</sup> janvier 2025)
+du 27 mai 2020 (État le 1<sup>er</sup> mars 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1583,6 +1583,10 @@ S’ils ont déjà été envoyés au moment de l’entrée en vigueur de la modi
 - a. Gotu kola (*Centella asiatica*) en provenance du Sri Lanka;
 - b. piments du genre *Capsicum* en provenance du Viêt Nam.
 
+###### Art. 118f[^81] Disposition transitoire de la modification du 6 février 2025
+
+S’ils ont déjà été envoyés au moment de l’entrée en vigueur de la modification du 6 février 2025, les lots de graines de cumin en provenance de Turquie peuvent être importés jusqu’au 30 avril 2025 sans certificat officiel ni résultats d’échantillonnages et d’analyses.
+
 ###### Art. 119 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2020.
@@ -1602,7 +1606,7 @@ Annexe 2
 
 # Denrées alimentaires d’origine non animale provenant de certains pays, temporairement soumises à des contrôles renforcés en vertu des art. 37 à 43
 
-- 1. Ensemble des denrées alimentaires figurant à l’annexe I du règlement d’exécution (UE) 2019/1793[^81].
+- 1. Ensemble des denrées alimentaires figurant à l’annexe I du règlement d’exécution (UE) 2019/1793[^82].
 - 2. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe I du règlement d’exécution y renvoie.
 
 Annexe 3
@@ -1611,7 +1615,7 @@ Annexe 3
 
 # Denrées alimentaires d’origine non animale provenant de certains pays, dont l’importation est soumise à des contrôles renforcés avec conditions supplémentaires en vertu des art. 37 à 43, en raison d’un risque de contamination par des mycotoxines, par des résidus de pesticides ou en raison d’un risque de contamination microbienne
 
-- 1. Ensemble des denrées alimentaires figurant à l’annexe II, tableau 1, du règlement d’exécution (UE) 2019/1793[^82], à l’exception de la gomme de guar originaire d’Inde.
+- 1. Ensemble des denrées alimentaires figurant à l’annexe II, tableau 1, du règlement d’exécution (UE) 2019/1793[^83], à l’exception de la gomme de guar originaire d’Inde.
 - 2. Denrées alimentaires au sens de l’annexe II, tableau 2, énumérées à l’annexe II, tableau 1, du règlement d’exécution, en raison d’un risque de contamination par les mycotoxines et contenant plus de 20 % de la denrée alimentaire concernée dans le tableau 1.
 - 3. Tous les denrées alimentaires figurant à l’annexe II, tableau 3, du règlement d’exécution.
 - 4. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe II du règlement d’exécution y renvoie.
@@ -1636,7 +1640,7 @@ Annexe 4
 
 |  | Francs |  |  |
 |---|---|---|---|
-| 2.1 | Autorisations selon les art. 17, 29, 31, 35, 38 et 50 <br>ODAlOUs[^83] |  | 200–50 000 |
+| 2.1 | Autorisations selon les art. 17, 29, 31, 35, 38 et 50 <br>ODAlOUs[^84] |  | 200–50 000 |
 | 2.2 | Autorisations selon les dispositions du DFI sur les nouvelles sortes de denrées alimentaires |  | 200–50 000 |
 
 ## 3. Examens
@@ -1672,20 +1676,20 @@ Annexe 5
 
 | Analyte(s) | Produit | Méthode |
 |---|---|---|
-| Nitrate | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 1882/2006[^84] |
-| Perchlorate | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 333/2007[^85] |
-| Mycotoxines | Toutes les denrées alimentaires | conformément aux annexes I et II du règlement (CE) 401/2006[^86] |
+| Nitrate | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 1882/2006[^85] |
+| Perchlorate | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 333/2007[^86] |
+| Mycotoxines | Toutes les denrées alimentaires | conformément aux annexes I et II du règlement (CE) 401/2006[^87] |
 | Ochratoxine A | Figues sèches | conformément aux annexes I et II du règlement (CE) 401/2006 |
 | Arsenic (inorganique), plomb, cadmium, mercure et zinc (inorganique) | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 333/2007 |
 | 3-monochloropropanediol (3‑MCPD), esters d’acides gras de 3-MCPD et esters d’acides gras de glycidol | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 333/2007 |
 | Hydrocarbures aromatiques polycycliques | Toutes les denrées alimentaires | conformément à l’annexe du règlement (CE) n<sup>o</sup> 333/2007 |
-| Acide érucique | Toutes les denrées alimentaires | conformément à l’annexe du règlement (UE) 2015/705[^87] |
+| Acide érucique | Toutes les denrées alimentaires | conformément à l’annexe du règlement (UE) 2015/705[^88] |
 | Atropine et scopolamine | Toutes les denrées alimentaires | conformément à l’annexe I, section J du règlement (UE) 401/2006 |
-| Toxines microbiennes en vertu de l’annexe 9 de l’OCont | Toutes les denrées alimentaires | conformément à l’annexe 5 du règlement d’exécution (UE) 2019/627[^88] |
-| Divers contaminants | gélatine et collagène | conformément à la *Pharma**copoea**Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10), de novembre 2018[^89] |
-| Pesticides | Toutes les denrées alimentaires | conformément à l’annexe de la directive 2002/63/CE[^90] |
-| Dioxines et PCB | Toutes les denrées alimentaires | conformément aux annexes I à IV au règlement (UE) 2017/644[^91] |
-| Substances perfluoroalkylées | Toutes les denrées alimentaires | conformément à l’annexe du règlement d’exécution (UE) 2022/1428[^92] |
+| Toxines microbiennes en vertu de l’annexe 9 de l’OCont | Toutes les denrées alimentaires | conformément à l’annexe 5 du règlement d’exécution (UE) 2019/627[^89] |
+| Divers contaminants | gélatine et collagène | conformément à la *Pharma**copoea**Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10), de novembre 2018[^90] |
+| Pesticides | Toutes les denrées alimentaires | conformément à l’annexe de la directive 2002/63/CE[^91] |
+| Dioxines et PCB | Toutes les denrées alimentaires | conformément aux annexes I à IV au règlement (UE) 2017/644[^92] |
+| Substances perfluoroalkylées | Toutes les denrées alimentaires | conformément à l’annexe du règlement d’exécution (UE) 2022/1428[^93] |
 
 Annexe 6
 
@@ -1708,7 +1712,7 @@ Annexe 6
   - k. linéarité;
   - l. incertitude de mesure;
   - m. autres critères pouvant être retenus selon les besoins.
-- 2. Les valeurs caractérisant la précision visée au ch. 1, let. e, sont obtenues grâce à un essai interlaboratoires mené selon un protocole admis sur le plan international pour ce type d’essai [par ex., ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»[^93]] ou basées sur des tests de conformité à d’éventuels critères de performance établis pour les méthodes d’analyse.
+- 2. Les valeurs caractérisant la précision visée au ch. 1, let. e, sont obtenues grâce à un essai interlaboratoires mené selon un protocole admis sur le plan international pour ce type d’essai [par ex., ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»[^94]] ou basées sur des tests de conformité à d’éventuels critères de performance établis pour les méthodes d’analyse.
 - 3. Les valeurs de la répétabilité et de la reproductibilité au sens du ch. 1, let. f et g, sont exprimées sous une forme reconnue sur le plan international [par ex., intervalles de confiance de 95 %, tels que définis dans la norme ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»].
 - 4. Les résultats de l’essai interlaboratoires sont rendus publics ou accessibles sans restriction.
 - 5. La préférence doit être accordée aux méthodes d’analyse uniformément applicables à divers groupes de produits plutôt qu’aux méthodes applicables uniquement à des produits spécifiques.
@@ -1753,7 +1757,7 @@ Annexe 8
 - 2. coordination des activités des laboratoires officiels avec pour objectif d’harmoniser et d’améliorer les méthodes d’analyse, d’essai ou de diagnostic en laboratoire et leur utilisation;
 - 3. organisation, le cas échéant, d’essais interlaboratoires ou d’essais d’aptitude entre les laboratoires officiels, prise de mesures consécutives adaptées après de tels essais et notification des résultats de ces essais et des mesures consécutives à l’OSAV;
 - 4. garantie de transfert à l’OSAV et aux laboratoires officiels des informations collectées auprès du laboratoire de référence de l’Union européenne;
-- 5. soutien scientifique et technique de l’OSAV dans le domaine d’activité, dans le cadre de la mise en œuvre du plan de contrôle national et des programmes de contrôle coordonnés et adoptés en vertu de l’art. 18 OPCNP[^94];
+- 5. soutien scientifique et technique de l’OSAV dans le domaine d’activité, dans le cadre de la mise en œuvre du plan de contrôle national et des programmes de contrôle coordonnés et adoptés en vertu de l’art. 18 OPCNP[^95];
 - 6. validation, le cas échéant, des réactifs et des lots de réactifs, gestion et mise à jour des listes des substances de référence et des réactifs disponibles, ainsi que des fabricants et fournisseurs de ces substances et réactifs;
 - 7. organisation de sessions d’échange d’expériences et, si nécessaire, de formations destinées au personnel des laboratoires officiels;
 - 8. le cas échéant, soutien de l’OSAV dans le diagnostic des foyers de maladies et zoonoses d’origine alimentaire, ainsi que, pour les lots non conformes aux prescriptions, dans l’étude des isolats d’agents pathogènes dans le cadre de la confirmation du diagnostic, de la caractérisation et de la classification taxonomique.
@@ -1890,17 +1894,18 @@ Annexe 10
 [^78]: Introduit par le ch. I de l’O de l’OSAV du 8 fév. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 63).
 [^79]: Introduit par le ch. I de l’O de l’OSAV du 7 juil. 2023, en vigueur depuis le 1er août 2023 (RO 2023 380).
 [^80]: Introduit par le ch. I de l’O de l’OSAV du 9 juil. 2024, en vigueur depuis le 1er août 2024 (RO 2024 351).
-[^81]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2024/1662, JO L 2024/1662, 12.6.2024.
-[^82]: Cf. note de bas de page relative à l’annexe 2.
-[^83]: RS 817.02
-[^84]: Règlement (CE) no 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, version du JO L 364 du 20.12.2006, p. 25.
-[^85]: Règlement (CE) no 333/2007 de la Commission du 28 mars 2007 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 88 du 29.3.2007, p. 29; modifié en dernier lieu par le règlement (UE) no 2022/2418, JO L 318 du 12.12.2022, p. 4.
-[^86]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.5.2014, p. 29.
-[^87]: Règlement (UE) 2015/705 de la Commission du 30 avril 2015 portant fixation des modes de prélèvement d’échantillons et des critères de performance des méthodes d’analyse pour le contrôle officiel des teneurs en acide érucique dans les denrées alimentaires et abrogeant la directive 80/891/CEE de la Commission, version du JO L 113 du 1.5.2015, p. 29.
-[^88]: Règlement d’exécution (UE) 2019/627 de la Commission du 15 mars 2019 établissant des modalités uniformes pour la réalisation des contrôles officiels en ce qui concerne les produits d’origine animale destinés à la consommation humaine conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil et modifiant le règlement (CE) no 2074/2005 de la Commission en ce qui concerne les contrôles officiels, version du JO L 131 du 17.05.2019, p. 51.
-[^89]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol‑Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
-[^90]: Directive 2002/63/CE de la Commission du 11 juillet 2002 fixant des méthodes communautaires de prélèvement d’échantillons pour le contrôle officiel des résidus de pesticides sur et dans les produits d’origine végétale et animale et abrogeant la directive 79/700/CEE, version du JO L 187 du 16.7.2002, p. 30.
-[^91]: Règlement (UE) 2017/644 de la Commission du 5 avril 2017 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en dioxines, en PCB de type dioxine et en PCB autres que ceux de type dioxine de certaines denrées alimentaires et abrogeant le Règlement (UE) no 589/2014, version du JO L 92 du 6.4.2017, p. 9.
-[^92]: Règlement d’exécution (UE) 2022/1428 de la Commission du 24 août 2022 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en substances perfluoroalkylées dans certaines denrées alimentaires, version du JO L 221 du 26.8.2022, p. 66.
-[^93]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^94]: RS 817.032
+[^81]: Introduit par le ch. I de l’O de l’OSAV du 6 fév. 2025, en vigueur depuis le 1er mars 2025 (RO 2025 100).
+[^82]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2024/3153, JO L, 2024/3153, 19.12.2024.
+[^83]: Cf. note de bas de page relative à l’annexe 2.
+[^84]: RS 817.02
+[^85]: Règlement (CE) no 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, version du JO L 364 du 20.12.2006, p. 25.
+[^86]: Règlement (CE) no 333/2007 de la Commission du 28 mars 2007 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 88 du 29.3.2007, p. 29; modifié en dernier lieu par le règlement (UE) no 2022/2418, JO L 318 du 12.12.2022, p. 4.
+[^87]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.5.2014, p. 29.
+[^88]: Règlement (UE) 2015/705 de la Commission du 30 avril 2015 portant fixation des modes de prélèvement d’échantillons et des critères de performance des méthodes d’analyse pour le contrôle officiel des teneurs en acide érucique dans les denrées alimentaires et abrogeant la directive 80/891/CEE de la Commission, version du JO L 113 du 1.5.2015, p. 29.
+[^89]: Règlement d’exécution (UE) 2019/627 de la Commission du 15 mars 2019 établissant des modalités uniformes pour la réalisation des contrôles officiels en ce qui concerne les produits d’origine animale destinés à la consommation humaine conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil et modifiant le règlement (CE) no 2074/2005 de la Commission en ce qui concerne les contrôles officiels, version du JO L 131 du 17.05.2019, p. 51.
+[^90]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol‑Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
+[^91]: Directive 2002/63/CE de la Commission du 11 juillet 2002 fixant des méthodes communautaires de prélèvement d’échantillons pour le contrôle officiel des résidus de pesticides sur et dans les produits d’origine végétale et animale et abrogeant la directive 79/700/CEE, version du JO L 187 du 16.7.2002, p. 30.
+[^92]: Règlement (UE) 2017/644 de la Commission du 5 avril 2017 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en dioxines, en PCB de type dioxine et en PCB autres que ceux de type dioxine de certaines denrées alimentaires et abrogeant le Règlement (UE) no 589/2014, version du JO L 92 du 6.4.2017, p. 9.
+[^93]: Règlement d’exécution (UE) 2022/1428 de la Commission du 24 août 2022 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en substances perfluoroalkylées dans certaines denrées alimentaires, version du JO L 221 du 26.8.2022, p. 66.
+[^94]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^95]: RS 817.032
