@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520e"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/520e/versions/4035/show_as_json"
+version: "2025-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/520e/versions/4391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
 
 (Gebührenverordnung HSLU, GebVo-HSLU)
 
-vom 14.12.2012 (Stand 01.09.2013)
+vom 14.12.2012 (Stand 01.03.2025)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Art. 3 Gebühren für das Aufnahmeverfahren
 
-<sup>1</sup> Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 200.– bis Fr. 900.–.
+<sup>1</sup> Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 100.– bis Fr. 900.–. \*
 
 <sup>2</sup> Bei einem Übergang vom Bachelor- zum Masterstudium innerhalb der Hochschule Luzern kann die Gebühr für das Aufnahmeverfahren erlassen werden.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>4</sup> Über die genaue Höhe der Gebühren entscheidet das aufnehmende Departement der Hochschule Luzern.
 
-<sup>5</sup> Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet.
+<sup>5</sup> Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet. Ausgenommen davon ist eine Rückerstattung bereits bezahlter Gebühren von ausländischen Studierenden, wenn diese ohne eigenes Verschulden nachgewiesenermassen kein Visum erhalten. \*
 
 ###### Art. 4 Gebühren im Bereich Ausbildung
 
@@ -58,11 +58,13 @@ beschliesst:
 - a. für immatrikulierte Studierende pro Semester Fr. 800.–
 - b. für Hörerinnen und Hörer, pro Semester mindestens Fr. 200.– bis maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte aller besuchten Veranstaltungen.
 
+<sup>1<sup>bis</sup></sup> Ausländische Studierende haben neben den allgemeinen Studiengebühren eine zusätzliche Studiengebühr von Fr. 500.– pro Semester zu entrichten. Dies gilt nicht für ausländische Studierende, deren Wohnsitzkanton für sie FHV-Beiträge leistet. \*
+
 <sup>2</sup> Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen, werden zusätzlich kostendeckend in Rechnung gestellt.
 
 ###### Art. 5 Gebühren im Bereich Weiterbildung
 
-<sup>1</sup> Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von Fr. 300.– bis Fr. 50 000.– kostendeckend festgelegt.
+<sup>1</sup> Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von Fr. 0.– bis Fr. 50 000.– kostendeckend festgelegt. \*
 
 # 3 Prüfungs- und Diplomgebühren
 
@@ -101,7 +103,7 @@ beschliesst:
 
 ###### Art. 8 Administrative Gebühren
 
-<sup>1</sup> In den Studiengebühren sind die administrativen Gebühren, namentlich für die HSLU-Card oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet.
+<sup>1</sup> In den Studiengebühren sind die administrativen Gebühren, namentlich für den Studierendenausweis oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet. \*
 
 ###### Art. 9 Spezialangebote
 
@@ -140,8 +142,13 @@ G 2012 415
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 14.12.2012 | 01.03.2013 | Erstfassung | G 2012 415 |
+| Art. 3 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | G 2025-014 |
+| Art. 3 Abs. 5 | 13.12.2024 | 01.03.2025 | geändert | G 2025-014 |
+| Art. 4 Abs. 1<sup>bis</sup> | 13.12.2024 | 01.03.2025 | eingefügt | G 2025-014 |
+| Art. 5 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | G 2025-014 |
 | Titel 4 | 04.07.2013 | 01.09.2013 | eingefügt | G 2013 388 |
 | Art. 7a | 04.07.2013 | 01.09.2013 | eingefügt | G 2013 388 |
+| Art. 8 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | G 2025-014 |
 | Art. 10 | 04.07.2013 | 01.09.2013 | geändert | G 2013 388 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -152,6 +159,11 @@ G 2012 415
 | 04.07.2013 | 01.09.2013 | Titel 4 | eingefügt | G 2013 388 |
 | 04.07.2013 | 01.09.2013 | Art. 7a | eingefügt | G 2013 388 |
 | 04.07.2013 | 01.09.2013 | Art. 10 | geändert | G 2013 388 |
+| 13.12.2024 | 01.03.2025 | Art. 3 Abs. 1 | geändert | G 2025-014 |
+| 13.12.2024 | 01.03.2025 | Art. 3 Abs. 5 | geändert | G 2025-014 |
+| 13.12.2024 | 01.03.2025 | Art. 4 Abs. 1<sup>bis</sup> | eingefügt | G 2025-014 |
+| 13.12.2024 | 01.03.2025 | Art. 5 Abs. 1 | geändert | G 2025-014 |
+| 13.12.2024 | 01.03.2025 | Art. 8 Abs. 1 | geändert | G 2025-014 |
 
 [^1]: SRL Nr. 520
 [^2]: SRL Nr. 680
