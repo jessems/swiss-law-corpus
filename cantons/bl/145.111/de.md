@@ -3,973 +3,227 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/248846/de"
+version: "2025-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/4272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 145.111
 
-Reglement über die Zuständigkeiten für
-Ausgabenbewilligungen in der Sicherheitsdirektion
-Vom 8. Februar 2018 (Stand 1. Januar 2021)
+Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion
+
+Vom 08.02.2018 (Stand 01.03.2025)
+
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
-gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG), *
+
+gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung (Vo FHG) vom 14. November 2017[^1], \*
+
 beschliesst:
-§ 1
-Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG) *
-1
-Die Dienststellenleiter und Dienststellenleiterinnen der Sicherheitsdirektion
-sind zuständig für die Bewilligung:
-a.
-von einmaligen Ausgaben von mehr als CHF 100‘000 bis CHF 300‘000,
-b.
-von wiederkehrenden Ausgaben von mehr als CHF 75‘000 bis
-CHF 100‘000.
-§ 2
-Zuständigkeit innerhalb des Generalsekretariats
-1
-Die Abteilungsleiter und Abteilungsleiterinnen des Generalsekretariats sind
-zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 3
 
-Zuständigkeit innerhalb des Rechtsdienstes von Regierungsrat
-und Landrat
-1
-Der Dienststellenleiter oder die Dienststellenleiterin des Rechtsdienstes von
-Regierungsrat und Landrat ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
+###### § 1 Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG) \*
 
-1) SGS 310.11
+<sup>1</sup> Die Dienststellenleiter und Dienststellenleiterinnen der Sicherheitsdirektion sind zuständig für die Bewilligung von:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. einmaligen Ausgaben von mehr als CHF 100‘000.– bis CHF 300‘000.–;
+- b. wiederkehrenden Ausgaben von mehr als CHF 75‘000.– bis CHF 100‘000.–.
 
-GS 2018.017
+###### § 2 Zuständigkeit innerhalb des Generalsekretariats
 
-2
+<sup>1</sup> Die Abteilungsleiter und Abteilungsleiterinnen des Generalsekretariats sind zuständig für die Bewilligung von:
 
-145.111
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
-§ 4
-Zuständigkeit innerhalb der Zivilrechtsverwaltung
-1
-Der Dienststellenleiter oder die Dienststellenleiterin der Zivilrechtsverwaltung
-ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75'000.
-§ 5
-Zuständigkeit innerhalb der Polizei Basel-Landschaft
-1
-Der Leiter oder die Leiterin Vizekommando und die Hauptabteilungsleiter und
-Hauptabteilungsleiterinnen der Polizei Basel-Landschaft sind je zuständig für
-die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 6
-Zuständigkeit innerhalb des Amts für Migration
-1
-Der stellvertretende Amtschef oder die stellvertretende Amtschefin, der Leiter
-oder die Leiterin der Abteilung Geschäftsführung und Ressourcen sowie der
-Leiter oder die Leiterin und dessen bzw. deren stellvertretende Person der Abteilung Asyl und Rückkehrberatung des Amts für Migration sind je zuständig für
-die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 7
+###### § 3 Zuständigkeit innerhalb des Rechtsdiensts von Regierungsrat und Landrat
 
-Zuständigkeit innerhalb des Amts für Militär und Bevölkerungsschutz
-1
-Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen des Amts für Militär
-und Bevölkerungsschutz sind zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 8
-Zuständigkeit innerhalb der Motorfahrzeugkontrolle
-1
-Der Dienststellenleiter oder die Dienststellenleiterin der Motorfahrzeugkontrolle ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin des Rechtsdiensts von Regierungsrat und Landrat ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
-GS 2018.017
+###### § 4 Zuständigkeit innerhalb der Zivilrechtsverwaltung
 
-145.111
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Zivilrechtsverwaltung ist zusätzlich zu § 1 zuständig für die Bewilligung von:
 
-3
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75'000.–.
 
-§ 8a *
-Zuständigkeit innerhalb des Amts für Justizvollzug
-1
-Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu
-§ 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000;
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 9
-Zuständigkeit innerhalb der Jugendanwaltschaft
-1
-Der Dienststellenleiter oder die Dienststellenleiterin der Jugendanwaltschaft
-ist zusätzlich zu § 1 zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 10 *
+###### § 5 Zuständigkeit innerhalb der Polizei Basel-Landschaft
 
-…
+<sup>1</sup> Der Leiter oder die Leiterin Vizekommando und die Hauptabteilungsleiter und Hauptabteilungsleiterinnen der Polizei Basel-Landschaft sind je zuständig für die Bewilligung von:
 
-§ 11
-Zuständigkeit innerhalb der Staatsanwaltschaft
-1
-Der Dienststellenleiter oder die Dienststellenleiterin der Staatsanwaltschaft ist
-zusätzlich zu § 1 zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
-§ 12
-Zahlungsanweisungen (§ 41 Vo FHG) *
-1
-Die Ausgabenbewilligung erfolgt innerhalb der besonderen Zuständigkeit der
-Direktion gemäss § 39 Abs. 4 Vo FHG als Zahlungsanweisung für: *
-a.
-Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug,
-b. * Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.),
-c. * Ausgaben für Personen in Obhut.
-2
-Als Rechtsentscheide gemäss § 41 Abs. 1 Bst. c Vo FHG gelten für den Bereich der Staatsanwaltschaft insbesondere: *
-a.
-Einstellungsverfügungen;
-b.
-Strafbefehle;
-c.
-Nicht-Anhandnahme-Verfügungen;
-d.
-Verfügungen betreffend Entschädigung der amtlichen Verteidiger und der
-unentgeltlichen Rechtspflege für die Privatklägerschaft;
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 6 Zuständigkeit innerhalb des Amts für Migration, Integration und Bürgerrecht \*
+
+<sup>1</sup> Die stellvertretende Dienststellenleiterin oder der stellvertretende Dienststellenleiter, die Leiterin oder der Leiter des Stabsbereichs sowie die Leiterin oder der Leiter und dessen bzw. deren stellvertretende Person der Abteilung Asyl und Rückkehr des Amts für Migration, Integration und Bürgerrecht sind je zuständig für die Bewilligung von: \*
+
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
+
+###### § 7 Zuständigkeit innerhalb des Amts für Militär und Bevölkerungsschutz
+
+<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen des Amts für Militär und Bevölkerungsschutz sind zuständig für die Bewilligung von:
+
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
+
+###### § 8 Zuständigkeit innerhalb der Motorfahrzeugkontrolle
+
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Motorfahrzeugkontrolle ist zusätzlich zu § 1 zuständig für die Bewilligung von:
+
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
+
+###### § 8a \* Zuständigkeit innerhalb des Amts für Justizvollzug
+
+<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu § 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung von:
+
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
+
+###### § 9 Zuständigkeit innerhalb der Jugendanwaltschaft
+
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Jugendanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung von:
+
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
+
+###### § 10 \* …
+
+###### § 11 Zuständigkeit innerhalb der Staatsanwaltschaft
+
+<sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Staatsanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung von:
+
+- a. \* einmaligen Ausgaben von mehr als CHF 20‘000.– bis CHF 100‘000.–;
+- b. \* wiederkehrenden Ausgaben von mehr als CHF 20‘000.– bis CHF 75‘000.–.
+
+###### § 12 Zahlungsanweisungen (§ 41 Vo FHG) \*
+
+<sup>1</sup> Die Ausgabenbewilligung erfolgt innerhalb der besonderen Zuständigkeit der Direktion gemäss § 39 Abs. 4 Vo FHG als Zahlungsanweisung für: \*
+
+- a. Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug;
+- b. \* Ausgaben für die Strafverfolgung (z. B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u. a.);
+- c. \* Ausgaben für Personen in Obhut.
+
+<sup>2</sup> Als Rechtsentscheide gemäss § 41 Abs. 1 Bst. c Vo FHG gelten für den Bereich der Staatsanwaltschaft insbesondere: \*
+
+- a. Einstellungsverfügungen;
+- b. Strafbefehle;
+- c. Nicht-Anhandnahme-Verfügungen;
+- d. Verfügungen betreffend Entschädigung der amtlichen Verteidiger und der unentgeltlichen Rechtspflege für die Privatklägerschaft;
+- e. Verfügungen betreffend Parteientschädigungen, Genugtuung und Entschädigungsansprüchen.
+
+###### § 13 Stellvertretung
+
+<sup>1</sup> Bei Abwesenheit der in den §§ 1–11 aufgeführten Personen sind die Stellvertretungen für die entsprechenden Ausgabenbewilligungen zuständig. \*
+
+###### § 14 Unzulässige Weiterdelegation
+
+<sup>1</sup> Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1–11 ist unzulässig. \*
+
+###### § 15 Aufbewahrung und Nachweisbarkeit (§ 41 Vo FHG) \*
+
+<sup>1</sup> Die Dienststellen sorgen für die dezentrale Aufbewahrung der Ausgabenbewilligungen in ihrem Bereich.
+
+###### § 16 Abrechnung (§ 48 Abs. 2 Bst. b Vo FHG) \*
+
+<sup>1</sup> Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
+
+###### § 17 Publikation (§ 48 Abs. 3 Vo FHG) \*
+
+<sup>1</sup> Dieses Reglement sowie dessen Änderungen sind in den Gesetzessammlungen zu publizieren.
 
 GS 2018.017
 
-4
-
-145.111
-
-e.
-
-Verfügungen betreffend Parteientschädigungen, Genugtuung und Entschädigungsansprüchen.
-
-§ 13
-Stellvertretung
-1
-Bei Abwesenheit der in den §§ 1–11 aufgeführten Personen sind die Stellvertretungen für die entsprechenden Ausgabenbewilligungen zuständig. *
-§ 14
-Unzulässige Weiterdelegation
-1
-Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1–11 ist unzulässig. *
-§ 15
-Aufbewahrung und Nachweisbarkeit (§ 41 Vo FHG) *
-1
-Die Dienststellen sorgen für die dezentrale Aufbewahrung der Ausgabenbewilligungen in ihrem Bereich.
-§ 16
-Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG) *
-1
-Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
-§ 17
-Publikation (§ 48 Abs. 3 Vo FHG) *
-1
-Dieses Reglement sowie dessen Änderungen sind in den Gesetzessammlungen zu publizieren.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.017
-
-145.111
-
-5
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-08.02.2018
-
-01.01.2018
-
-Erlass
-
-Erstfassung
-
-GS 2018.017
-
-13.09.2018
-
-01.01.2019
-
-§ 8a
-
-eingefügt
-
-GS 2018.062
-
-14.12.2018
-
-01.01.2019
-
-§ 12 Abs. 1, Bst. b.
-
-geändert
-
-GS 2018.088
-
-14.12.2018
-
-01.01.2019
-
-§ 12 Abs. 1, Bst. c.
-
-eingefügt
-
-GS 2018.088
-
-08.08.2019
-
-01.10.2019
-
-Ingress
-
-geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§1
-
-Titel geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 12
-
-Titel geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 12 Abs. 1
-
-geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 12 Abs. 2
-
-geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 13 Abs. 1
-
-geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 14 Abs. 1
-
-geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 15
-
-Titel geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 16
-
-Titel geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 17
-
-Titel geändert
-
-2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 2 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 2 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 3 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 3 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 4 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 4 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 5 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 5 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 6 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 6 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 7 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 7 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 8 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 8 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 8a Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 8a Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 9 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 9 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 10 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 10 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 11 Abs. 1, Bst. a.
-
-geändert
-
-GS 2019.042
-
-08.08.2019
-
-01.10.2019
-
-§ 11 Abs. 1, Bst. b.
-
-geändert
-
-GS 2019.042
-
-19.11.2020
-
-01.01.2021
-
-§ 10
-
-aufgehoben
-
-2020.094
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.017
-
-145.111
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-08.02.2018
-
-01.01.2018
-
-Erstfassung
-
-GS 2018.017
-
-Ingress
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-2019.042
-
-§1
-
-08.08.2019
-
-01.10.2019
-
-Titel geändert
-
-2019.042
-
-§ 2 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 2 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 3 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 3 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 4 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 4 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 5 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 5 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 6 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 6 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 7 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 7 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 8 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 8 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 8a
-
-13.09.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.062
-
-§ 8a Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 8a Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 9 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 9 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 10
-
-19.11.2020
-
-01.01.2021
-
-aufgehoben
-
-2020.094
-
-§ 10 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 10 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 11 Abs. 1, Bst. a.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 11 Abs. 1, Bst. b.
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-GS 2019.042
-
-§ 12
-
-08.08.2019
-
-01.10.2019
-
-Titel geändert
-
-2019.042
-
-§ 12 Abs. 1
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-2019.042
-
-§ 12 Abs. 1, Bst. b.
-
-14.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.088
-
-§ 12 Abs. 1, Bst. c.
-
-14.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.088
-
-§ 12 Abs. 2
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-2019.042
-
-§ 13 Abs. 1
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-2019.042
-
-§ 14 Abs. 1
-
-08.08.2019
-
-01.10.2019
-
-geändert
-
-2019.042
-
-§ 15
-
-08.08.2019
-
-01.10.2019
-
-Titel geändert
-
-2019.042
-
-§ 16
-
-08.08.2019
-
-01.10.2019
-
-Titel geändert
-
-2019.042
-
-§ 17
-
-08.08.2019
-
-01.10.2019
-
-Titel geändert
-
-2019.042
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.017
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 08.02.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.017 |
+| 13.09.2018 | 01.01.2019 | § 8a | eingefügt | GS 2018.062 |
+| 14.12.2018 | 01.01.2019 | § 12 Abs. 1, Bst. b. | geändert | GS 2018.088 |
+| 14.12.2018 | 01.01.2019 | § 12 Abs. 1, Bst. c. | eingefügt | GS 2018.088 |
+| 08.08.2019 | 01.10.2019 | Ingress | geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 1 | Titel geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 12 | Titel geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 12 Abs. 1 | geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 12 Abs. 2 | geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 13 Abs. 1 | geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 14 Abs. 1 | geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 15 | Titel geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 16 | Titel geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 17 | Titel geändert | 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 2 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 2 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 3 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 3 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 4 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 4 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 5 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 5 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 6 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 6 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 7 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 7 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 8 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 8 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 8a Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 8a Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 9 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 9 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 10 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 10 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 11 Abs. 1, Bst. a. | geändert | GS 2019.042 |
+| 08.08.2019 | 01.10.2019 | § 11 Abs. 1, Bst. b. | geändert | GS 2019.042 |
+| 19.11.2020 | 01.01.2021 | § 10 | aufgehoben | 2020.094 |
+| 22.01.2025 | 01.03.2025 | § 6 | Titel geändert | GS 2025.005 |
+| 22.01.2025 | 01.03.2025 | § 6 Abs. 1 | geändert | GS 2025.005 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 08.02.2018 | 01.01.2018 | Erstfassung | GS 2018.017 |
+| Ingress | 08.08.2019 | 01.10.2019 | geändert | 2019.042 |
+| § 1 | 08.08.2019 | 01.10.2019 | Titel geändert | 2019.042 |
+| § 2 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 2 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 3 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 3 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 4 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 4 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 5 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 5 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 6 | 22.01.2025 | 01.03.2025 | Titel geändert | GS 2025.005 |
+| § 6 Abs. 1 | 22.01.2025 | 01.03.2025 | geändert | GS 2025.005 |
+| § 6 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 6 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 7 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 7 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 8 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 8 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 8a | 13.09.2018 | 01.01.2019 | eingefügt | GS 2018.062 |
+| § 8a Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 8a Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 9 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 9 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 10 | 19.11.2020 | 01.01.2021 | aufgehoben | 2020.094 |
+| § 10 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 10 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 11 Abs. 1, Bst. a. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 11 Abs. 1, Bst. b. | 08.08.2019 | 01.10.2019 | geändert | GS 2019.042 |
+| § 12 | 08.08.2019 | 01.10.2019 | Titel geändert | 2019.042 |
+| § 12 Abs. 1 | 08.08.2019 | 01.10.2019 | geändert | 2019.042 |
+| § 12 Abs. 1, Bst. b. | 14.12.2018 | 01.01.2019 | geändert | GS 2018.088 |
+| § 12 Abs. 1, Bst. c. | 14.12.2018 | 01.01.2019 | eingefügt | GS 2018.088 |
+| § 12 Abs. 2 | 08.08.2019 | 01.10.2019 | geändert | 2019.042 |
+| § 13 Abs. 1 | 08.08.2019 | 01.10.2019 | geändert | 2019.042 |
+| § 14 Abs. 1 | 08.08.2019 | 01.10.2019 | geändert | 2019.042 |
+| § 15 | 08.08.2019 | 01.10.2019 | Titel geändert | 2019.042 |
+| § 16 | 08.08.2019 | 01.10.2019 | Titel geändert | 2019.042 |
+| § 17 | 08.08.2019 | 01.10.2019 | Titel geändert | 2019.042 |
+
+[^1]: SGS 310.11
