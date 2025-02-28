@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.16"
 title: "Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/7939/show_as_json"
+version: "2025-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/8140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und V
 
 (KLSVWV)
 
-vom 19.08.2014 (Fassung in Kraft getreten am 01.01.2024)
+vom 19.08.2014 (Fassung in Kraft getreten am 01.03.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -188,6 +188,7 @@ beschliesst:
 |---|---|---|---|---|
 | 19.08.2014 | Erlass | Grunderlass | 01.09.2014 | 2014_064 |
 | 13.06.2023 | Art. 1 Abs. 1, i) | eingefügt | 01.01.2024 | 2023_051 |
+| 10.02.2025 | Art. 4 Abs. 1, c) | geändert | 01.03.2025 | 2025_009 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -195,3 +196,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Art. 1 Abs. 1, i) | eingefügt | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. 4 Abs. 1, c) | geändert | 10.02.2025 | 01.03.2025 | 2025_009 |
