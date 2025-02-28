@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2655/show_as_json"
+version: "2025-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild
 
-Vom 21. Dezember 2011 (Stand 1. Januar 2025)
+Vom 21. Dezember 2011 (Stand 1. März 2025)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -89,11 +89,15 @@ verfügt:
 
 - a) § 9b Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^11] betreffend Entgegennahmen der Meldungen und Nachweisen, dass keine Gefahr der Einschleppung von Schadorganismen besteht;
 - b) § 9b Abs. 2 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^12] betreffend Bewilligungserteilung zur Einwasserung von immatrikulierungspflichten Booten, die zuvor auf einem anderen kantonalen, ausserkantonalen oder ausländischen Gewässer eingesetzt worden sind, einschliesslich Zuständigkeit zur Bewilligungserteilung;
-- c) § 9c Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^13] betreffend Abschluss von Vereinbarungen mit Inhaberinnen und Inhabern von Bootsreinigungsanlagen sowie von konzessionierten Einwasserungsstellen über die Reinigung von einzuwassernden Booten.
+- c) \* § 9c Abs. 1 der Verordnung über die Inbetriebnahme und das Stationieren von Booten (Bootsstationierungsverordnung, BSVO) vom 17. Dezember 1974[^13] betreffend Abschluss von Vereinbarungen mit Inhaberinnen und Inhabern von Bootsreinigungsanlagen sowie von konzessionierten Einwasserungsstellen über die Reinigung von einzuwassernden Booten;
+- d) \* § 3 Abs. 1 der Verordnung über das Einwassern von Booten (Einwasserungsverordnung) vom 18. Februar 2025[^14] betreffend Ausstellung einer Einwasserungsbewilligung für den Ägerisee;
+- e) \* § 3 Abs. 2 der Verordnung über das Einwassern von Booten (Einwasserungsverordnung) vom 18. Februar 2025[^15] betreffend Entgegennahme des Antrags zum Erhalt einer Einwasserungsbewilligung für den Ägerisee;
+- f) \* § 3 Abs. 3 der Verordnung über das Einwassern von Booten (Einwasserungsverordnung) vom 18. Februar 2025[^16] betreffend Entgegennahme der Meldung zum Einsetzen des Boots auf einem anderen Gewässer;
+- g) \* § 3 Abs. 4 der Verordnung über das Einwassern von Booten (Einwasserungsverordnung) vom 18. Februar 2025[^17] betreffend Erteilung der Einwasserungsbewilligung bei einem Gewässerwechsel.
 
 ###### Ziff. 2
 
-<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^14] aufgehoben.
+<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^18] aufgehoben.
 
 GS 31, 367
 
@@ -165,6 +169,11 @@ GS 31, 367
 | 11.12.2024 | 01.01.2025 | Ziff. 1b Abs. 1, n) | aufgehoben | GS 2024/077 |
 | 11.12.2024 | 01.01.2025 | Ziff. 1b Abs. 1, q) | aufgehoben | GS 2024/077 |
 | 11.12.2024 | 01.01.2025 | Ziff. 1b Abs. 1, r) | geändert | GS 2024/077 |
+| 27.02.2025 | 01.03.2025 | Ziff. 1c Abs. 1, c) | geändert | GS 2025/010 |
+| 27.02.2025 | 01.03.2025 | Ziff. 1c Abs. 1, d) | eingefügt | GS 2025/010 |
+| 27.02.2025 | 01.03.2025 | Ziff. 1c Abs. 1, e) | eingefügt | GS 2025/010 |
+| 27.02.2025 | 01.03.2025 | Ziff. 1c Abs. 1, f) | eingefügt | GS 2025/010 |
+| 27.02.2025 | 01.03.2025 | Ziff. 1c Abs. 1, g) | eingefügt | GS 2025/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -234,6 +243,11 @@ GS 31, 367
 | Ziff. 1b Abs. 1, q) | 11.12.2024 | 01.01.2025 | aufgehoben | GS 2024/077 |
 | Ziff. 1b Abs. 1, r) | 11.12.2024 | 01.01.2025 | geändert | GS 2024/077 |
 | Ziff. 1c | 26.03.2024 | 29.03.2024 | eingefügt | GS 2024/021 |
+| Ziff. 1c Abs. 1, c) | 27.02.2025 | 01.03.2025 | geändert | GS 2025/010 |
+| Ziff. 1c Abs. 1, d) | 27.02.2025 | 01.03.2025 | eingefügt | GS 2025/010 |
+| Ziff. 1c Abs. 1, e) | 27.02.2025 | 01.03.2025 | eingefügt | GS 2025/010 |
+| Ziff. 1c Abs. 1, f) | 27.02.2025 | 01.03.2025 | eingefügt | GS 2025/010 |
+| Ziff. 1c Abs. 1, g) | 27.02.2025 | 01.03.2025 | eingefügt | GS 2025/010 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.2
@@ -248,4 +262,8 @@ GS 31, 367
 [^11]: BGS 753.3
 [^12]: BGS 753.3
 [^13]: BGS 753.3
-[^14]: GS 27, 725
+[^14]: BGS 753.32
+[^15]: BGS 753.32
+[^16]: BGS 753.32
+[^17]: BGS 753.32
+[^18]: GS 27, 725
