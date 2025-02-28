@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Loi du 20 mars 1998 sur les Chemins de fer fédéraux (LCFF)"
 short: "LCFF"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20200701-fr-xml-5.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20250301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur les Chemins de fer fédéraux
 
 (LCFF)
 
-du 20 mars 1998 (Etat le 1<sup>er</sup> juillet 2020)
+du 20 mars 1998 (État le 1<sup>er</sup> mars 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -138,9 +138,17 @@ La responsabilité des membres du conseil d’administration, de la direction g�
 
 ###### Art. 20[^22] Financement
 
-<sup>1</sup> Les investissements opérés en dehors du secteur de l’infrastructure sont financés par des prêts remboursables, intégralement rémunérés, accordés par la Confédération. D’entente avec l’Administration fédérale des finances, les CFF peuvent utiliser d’autres modalités de financement dans les cas où de telles modalités peuvent se révéler plus avantageuses.
+<sup>1</sup> Les CFF peuvent obtenir des prêts remboursables soumis à intérêts auprès de la Trésorerie fédérale pour financer les investissements réalisés en dehors du domaine indemnisé du secteur de l’infrastructure, tant qu’ils respectent les exigences relatives à l’endettement net définies dans les objectifs stratégiques du Conseil fédéral.
 
-<sup>2</sup> Le Conseil fédéral fixe dans les objectifs stratégiques le montant maximal autorisé pour les emprunts auprès de la Confédération.
+<sup>2</sup> Si le montant du financement externe dont les CFF ont besoin pour réaliser ces investissements excède les exigences relatives à l’endettement net prévues à l’al. 1, il doit être couvert par des apports en capital de la Confédération. Le Conseil fédéral propose à l’Assemblée fédérale les apports en capital nécessaires dans le cadre du budget.
+
+<sup>3</sup> L’Administration fédérale des finances (AFF) conclut avec les CFF des conventions de droit public concernant les opérations visées aux al. 1 et 2, qui fixent notamment les charges et les conditions qui y sont liées.
+
+<sup>4</sup> Si les CFF ne sont pas en mesure de rembourser les prêts visés à l’al. 1 ou s’ils doivent assainir leur bilan, le Conseil fédéral peut proposer à l’Assemblée fédérale, dans le cadre du budget, de convertir les prêts en capital propre.
+
+<sup>5</sup> En accord avec l’AFF, les CFF peuvent utiliser d’autres modes de financement dans les cas où la solution proposée est plus avantageuse pour la Confédération et les CFF.
+
+<sup>6</sup> Afin d’assurer leur solvabilité, ils peuvent, outre les prêts visés à l’al. 1, contracter auprès de l’AFF ou, en accord avec l’AFF, auprès de tiers, des avances remboursables d’un montant maximal d’un milliard de francs dont l’échéance fixe n’excède pas un an.
 
 ###### Art. 21 Dispense de l’obligation de s’assurer[^23]
 
@@ -177,7 +185,7 @@ En vue de l’entrée en vigueur de la présente loi, les mesures suivantes sont
 - c. il nomme le conseil d’administration et en désigne le président; il arrête en outre les premiers statuts, désigne l’organe de révision et approuve le budget;
 - d. le conseil d’administration des CFF nomme les personnes chargées de la gestion et de la représentation de l’entreprise, dresse le budget en vue de son approbation et édicte le règlement d’organisation.
 
-<sup>3</sup> Dans un délai de quinze ans après l’entrée en vigueur de la présente loi, le département peut mettre au point, par des décisions, les transferts visés à l’al. 2, let. b.
+<sup>3</sup> Dans un délai de quinze ans après l’entrée en vigueur de la présente loi, le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) peut mettre au point, par des décisions, les transferts visés à l’al. 2, let. b.[^29]
 
 <sup>4</sup> En leur qualité d’employeur, les CFF maintiennent les conditions d’engagement et les rapports de service actuels.
 
@@ -189,13 +197,21 @@ Les CFF acquièrent la personnalité juridique par l’entrée en vigueur de la 
 
 ###### Art. 26 Reprise de l’actif et du passif
 
-<sup>1</sup> Dès l’entrée en vigueur de la présente loi, les CFF reprennent l’actif et le passif de l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 sur le refinancement des Chemins de fer fédéraux[^29].
+<sup>1</sup> Dès l’entrée en vigueur de la présente loi, les CFF reprennent l’actif et le passif de l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 sur le refinancement des Chemins de fer fédéraux[^30].
 
 <sup>2</sup> Les mutations au registre foncier des droits de propriété immobilière et des autres droits réels transférés aux CFF ou aux sociétés qu’ils ont désignées et dans lesquelles ils détiennent la majorité sont effectuées conformément à l’annonce qui en est faite et sans qu’aucun impôt ni aucun émolument ne soit perçu.
 
-###### Art. 26a[^30] Disposition transitoire
+###### Art. 26a[^31] Disposition transitoire
 
 La première convention sur les prestations conclue après l’entrée en vigueur de la modification du 17 décembre 2010 de la présente loi est limitée à deux ans.
+
+###### Art. 26b[^32] Disposition transitoire de la modification du 27 septembre 2024
+
+<sup>1</sup> Afin de réduire l’endettement net des CFF soumis à intérêts, la Confédération verse à ces derniers un apport en capital d’un montant de 850 millions de francs équivalant aux contributions de couverture versées dans le trafic grandes lignes durant les années 2020 à 2022.
+
+<sup>2</sup> En accord avec le DETEC, le Département fédéral des finances conclut avec les CFF une convention de droit public qui fixe notamment les charges et les conditions relatives à l’apport en capital.
+
+<sup>3</sup> Les CFF sont exemptés de tout impôt fédéral, cantonal et communal sur cet apport.
 
 ###### Art. 27 Référendum et entrée en vigueur
 
@@ -203,15 +219,15 @@ La première convention sur les prestations conclue après l’entrée en vigueu
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^31] 1<sup>er</sup> janvier 1999<br>Art. 16: 1<sup>er</sup> décembre 1998
+Date de l’entrée en vigueur:[^33] 1<sup>er</sup> janvier 1999<br>Art. 16: 1<sup>er</sup> décembre 1998
 
-# Disposition transitoire de la modification du 18 mars 2011[^32]
+# Disposition transitoire de la modification du 18 mars 2011[^34]
 
 Refinancement d’une contribution à l’assainissement de la caisse de pensions des CFF
 
 <sup>1</sup> La Confédération refinance les CFF à titre unique par un montant de 1148 millions de francs affecté à l’assainissement de leur caisse de pensions.
 
-<sup>2</sup> En leur qualité d’employeur, les CFF versent à leur caisse de pensions, dans le cadre d’une stratégie d’assainissement, un montant de 1148 millions de francs auquel s’ajoutent d’importantes contributions d’assainissement au sens de l’art. 65*d*, al. 3, let. a, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^33].
+<sup>2</sup> En leur qualité d’employeur, les CFF versent à leur caisse de pensions, dans le cadre d’une stratégie d’assainissement, un montant de 1148 millions de francs auquel s’ajoutent d’importantes contributions d’assainissement au sens de l’art. 65*d*, al. 3, let. a, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^35].
 
 <sup>3</sup> Les CFF et la caisse de pensions des CFF renoncent à faire valoir d’éventuelles prétentions supplémentaires à l’égard de la Confédération, en sa qualité de fondatrice et garante des prestations de l’ancienne caisse de pensions et de secours des CFF. La caisse de pensions des CFF renonce également à faire valoir de telles prétentions à l’égard des CFF.
 
@@ -225,13 +241,13 @@ Annexe
 
 # Abrogation et modification du droit en vigueur
 
-## 1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux[^34]
+## 1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux[^36]
 
 Abrogée
 
 ## 2. à 9.
 
-...[^35]
+...[^37]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5031; FF 2010 2295).
@@ -254,17 +270,19 @@ Abrogée
 [^19]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5031; FF 2010 2295).
 [^20]: Abrogé par le ch. I de la LF du 18 mars 2011, avec effet au 1er déc. 2011 (RO 2011 5031; FF 2010 2295).
 [^21]: Abrogés par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^22]: Nouvelle teneur selon le ch. II 5 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 104; FF 2023 2204).
 [^23]: Nouvelle teneur selon le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^24]: Abrogé par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^25]: RS 721.80
 [^26]: Nouvelle teneur selon le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^27]: RS 220
 [^28]: RS 221.301
-[^29]: [RO 1998 2845. RO 2008 3437 ch.I 13]
-[^30]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 1389; FF 2010 4495).
-[^31]: ACF du 25 nov. 1998
-[^32]: RO 2011 5031; FF 2010 2295
-[^33]: RS 831.40
-[^34]: [RS 7 195; RO 1962 365, 1968 1265 ch. II al. 1, 1977 2249 ch. I 813, 1979 114 art. 69, 1982 1225,1986 1974 art. 53 ch. 6, 1987 263, 1997 3017]
-[^35]: Les mod. peuvent être consultées au RO 1998 2847.
+[^29]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 104; FF 2023 2204).
+[^30]: [RO 1998 2845. RO 2008 3437 ch.I 13]
+[^31]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 1389; FF 2010 4495).
+[^32]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 104; FF 2023 2204).
+[^33]: ACF du 25 nov. 1998
+[^34]: RO 2011 5031; FF 2010 2295
+[^35]: RS 831.40
+[^36]: [RS 7 195; RO 1962 365; 1968 1265 ch. II al. 1; 1977 2249 ch. I 813; 1979 114 art. 69; 1982 1225;1986 1974 art. 53 ch. 6; 1987 263; 1997 3017]
+[^37]: Les mod. peuvent être consultées au RO 1998 2847.
