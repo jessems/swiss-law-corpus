@@ -3,119 +3,83 @@ jurisdiction: "ZG"
 number: "753.32"
 title: "Verordnung über das Einwassern von Booten"
 lang: "de"
-version: "2024-04-12"
-source: "https://www.lexfind.ch/tolv/238929/de"
+version: "2025-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.32/versions/2685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34639"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 753.32
 
-Verordnung
-über das Einwassern von Booten
-Vom 9. April 2024 (Stand 12. April 2024)
+Verordnung<br>über das Einwassern von Booten
+
+(Einwasserungsverordnung)
+
+Vom 18. Februar 2025 (Stand 1. März 2025)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 19881),
+
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^1],
+
 beschliesst:
-§ 1
-Zweck
-1
-Diese Verordnung bezweckt die Verhinderung der Verbreitung von aquatischen invasiven Neobiota, insbesondere der Quaggamuschel, in Zuger
-Gewässern.
-§ 2
-Beschränkung der Einwasserung
-1
-Auf dem Ägerisee sowie auf dem im Kanton Zug gelegenen Teil des Zugersees dürfen ausschliesslich Boote einwassern, die gemäss §§ 2 und 3 der
-Verordnung über die Inbetriebnahme und das Stationieren von Booten vom
-17. Dezember 1974 (BSVO)2) im Kanton Zug immatrikuliert sind (Boote
-mit ZG-Kontrollschildern).
-2
-Private Einwasserungsstellen dürfen nur von Booten entsprechend der jeweiligen Konzession benützt werden. Es ist verboten, private Einwasserungsstellen weiteren Booten zur Verfügung zu stellen.
-§ 3
-Beschränkung der Immatrikulationen
-1
-Im Kanton Zug ist die Anzahl der Immatrikulationen für Boote (ZGKontrollschilder) beschränkt auf die konzessionierten Abstellplätze und die
-bestehenden privaten Abstellplätze im Sinne von § 3 BSVO.
 
-1)
-2)
+###### § 1 Zweck
 
-BGS 753.1
-BGS 753.3
+<sup>1</sup> Diese Verordnung bezweckt die Verhinderung der Verbreitung von aquatischen invasiven Neobiota wie der Quaggamuschel in Zuger Gewässern.
 
-GS 2024/028
+###### § 2 Einwassern auf dem im Kanton Zug gelegenen Teil des Zugersees
 
-1
+<sup>1</sup> Auf dem im Kanton Zug gelegenen Teil des Zugersees dürfen ausschliesslich Boote einwassern und verkehren, die über eine Einwasserungsbewilligung für den Zugersee verfügen. Die Einwasserungsbewilligung kann auf der Meldeplattform von Umwelt Zentralschweiz beantragt werden und gilt bis zu einem Gewässerwechsel.
 
-753.32
-§ 4
-Pflichten bei Gewässerwechsel
-1
-Bei einem innerkantonalen, interkantonalen oder internationalen Gewässerwechsel von Booten, die im Kanton Zug immatrikuliert sind, gilt bei der
-Wiedereinwasserung in den Ägerisee oder den im Kanton Zug gelegenen
-Teil des Zugersees die Reinigungs-, Melde- und Bewilligungspflicht gemäss §§ 9a und 9b BSVO.
-§ 5
-Ausnahmen vom Einwasserungsverbot
-1
-Für besondere Anlässe (namentlich Sportanlässe und dergleichen) auf dem
-Ägerisee oder dem im Kanton Zug gelegenen Teil des Zugersees sowie in
-anderen begründeten Einzelfällen kann die Direktion des Innern eine Ausnahme vom Einwasserungsverbot gemäss § 2 dieser Verordnung bewilligen.
-2
-Es gelten die Reinigungs- und Meldepflichten gemäss §§ 9a und 9b BSVO.
-§ 6
-Polizeiliche Massnahmen
-1
-Bei Verstössen gegen Bestimmungen dieser Verordnung kann die Zuger
-Polizei Boote auf Kosten und Gefahr der Schiffseigentümerin bzw. des
-Schiffseigentümers vorübergehend sicherstellen. Die Zuger Polizei kann
-überdies eine fachmännische Reinigung auf Kosten der Schiffseigentümerin
-bzw. des Schiffseigentümers anordnen.
-§ 7
-Geltungsdauer
-1
-Diese Verordnung ist auf ein Jahr ab Inkrafttreten befristet.
+<sup>2</sup> Für ein Boot, das zuvor auf einem anderen Gewässer eingesetzt wurde, gelten die Reinigungs- und Meldepflichten gemäss §§ 9a und 9b der Verordnung über die Inbetriebnahme und das Stationieren von Booten vom 17. Dezember 1974 (BSVO)[^2]. Die Einwasserungsbewilligung für den Gewässerwechsel kann nach einer fachmännischen Reinigung durch eine autorisierte Reinigungsstelle auf der Meldeplattform von Umwelt Zentralschweiz beantragt werden.
 
-2
+<sup>3</sup> Ausgenommen von den Bewilligungspflichten sind Boote der Blaulichtorganisationen (Feuerwehr und Polizei).
 
-753.32
+###### § 3 Einwassern auf dem Ägerisee
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-09.04.2024
+<sup>1</sup> Auf dem Ägerisee dürfen ausschliesslich Boote einwassern und verkehren, die gemäss §§ 2 und 3 BSVO[^3] im Kanton Zug immatrikuliert sind (ZG-Kontrollschild), den Ägerisee als Heimgewässer deklariert haben und über eine Einwasserungsbewilligung der Direktion des Innern verfügen. Ausnahmen sind möglich für befristete Sondereinsätze. Diesfalls gilt Abs. 4.
 
-Inkrafttreten
-12.04.2024
+<sup>2</sup> Das Heimgewässer ist beim Strassenverkehrsamt in den Schiffsausweis eintragen zu lassen. Die Einwasserungsbewilligung kann nach erfolgtem Eintrag bei der Direktion des Innern beantragt werden und gilt bis zu einem Gewässerwechsel.
 
-Element
-Erlass
+<sup>3</sup> Bootshaltende erhalten mit der Einwasserungsbewilligung zwei identische Kontrollaufkleber. Diese sind äusserlich gut sichtbar beidseitig am Boot jeweils links vom Kontrollschild anzubringen. Wird das Boot auf einem anderen Gewässer eingesetzt, ist dies der Direktion des Innern zu melden. Die Kontrollaufkleber sind in diesem Fall zu entfernen und dem Amt für Wald und Wild abzugeben. Für eine Wiedereinwasserung gilt Abs. 4.
 
-Änderung
-Erstfassung
+<sup>4</sup> Für ein Boot, das zuvor auf einem anderen Gewässer eingesetzt wurde, gelten die Reinigungs- und Meldepflichten gemäss §§ 9a und 9b BSVO. Die fachmännische Reinigung hat durch eine autorisierte Reinigungsstelle zu erfolgen. Zusätzlich ist vor dem Entscheid der Direktion des Innern über die Einwasserungsbewilligung (Gewässerwechsel) eine kostenpflichtige Kontrolle (Bootsrumpf, Bilgen, Motor und Zubehör) durch das Amt für Wald und Wild vorzunehmen. Die Einwasserungsbewilligung darf nur erteilt werden, wenn die Verschleppung aquatischer Schadorganismen wie der Quaggamuschel ausgeschlossen werden kann. Occasionsmotoren unterstehen ebenfalls der kostenpflichtigen Kontrollpflicht durch das Amt für Wald und Wild.
 
-GS Fundstelle
-GS 2024/028
+<sup>5</sup> Ausgenommen von den Bewilligungspflichten sind Boote der Blaulichtorganisationen (Feuerwehr und Polizei).
 
-3
+###### § 4 Weitere Reinigungspflichten und Verbote für den Ägerisee und seine Zuflüsse
 
-753.32
+<sup>1</sup> Sämtliche Gegenstände, Maschinen und Geräte, welche in verschiedenen Gewässern eingesetzt werden, sind vor der Benutzung im Ägerisee und in dessen Zuflüssen zu reinigen. Dies betrifft insbesondere nicht immatrikulierte Wasserfahrzeuge im Sinne von Art. 2 Abs. 1 Bst. a der Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 (Binnenschifffahrtsverordnung, BSV)[^4] sowie sonstiges Sport- und Freizeitequipment einschliesslich jeglicher Bekleidung, Ausrüstung und Zubehör.
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
+<sup>2</sup> Die Tauchausrüstung ist vor der Benutzung im Ägerisee zu desinfizieren oder zu reinigen und vollständig trocknen zu lassen.
 
-4
+<sup>3</sup> Die Ausrüstung zum Fischen ist vor der Benutzung im Ägerisee und dessen Zuflüssen zu reinigen und vollständig trocknen zu lassen. Es dürfen nur Köderfische verwendet werden, welche im Ägerisee gefangen wurden.
 
-Beschluss
-09.04.2024
+<sup>4</sup> Das Einbringen von Materialien wie Kies und Steine in den Ägerisee und seine Zuflüsse ist verboten, wenn diese Materialien aus einem anderen Gewässer stammen.
 
-Inkrafttreten
-12.04.2024
+###### § 5 Polizeiliche Massnahmen
 
-Änderung
-Erstfassung
+<sup>1</sup> Bei Verstössen gegen Bestimmungen dieser Verordnung kann die Zuger Polizei Boote auf Kosten und Gefahr der Bootseigentümerin bzw. des Bootseigentümers vorübergehend sicherstellen. Die Zuger Polizei kann überdies eine fachmännische Reinigung durch eine autorisierte Reinigungsstelle oder eine zusätzliche Kontrolle im Sinne von § 3 Abs. 4 auf Kosten der Bootseigentümerin bzw. des Bootseigentümers anordnen.
 
-GS Fundstelle
-GS 2024/028
+###### § 6 Strafbestimmung
+
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieser Verordnung werden mit Busse bis 10 000 Franken bestraft.
+
+GS 2025/007
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 18.02.2025 | 01.03.2025 | Erlass | Erstfassung | GS 2025/007 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.02.2025 | 01.03.2025 | Erstfassung | GS 2025/007 |
+
+[^1]: BGS 753.1
+[^2]: BGS 753.3
+[^3]: BGS 753.3
+[^4]: SR 747.201.1
