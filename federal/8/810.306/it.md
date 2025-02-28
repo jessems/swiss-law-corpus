@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordinanza del 1° luglio 2020 sulle sperimentazioni cliniche con dispositivi medici (OSRUm-Dmed)"
 short: "OSRUm-Dmed"
 lang: "it"
-version: "2024-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/it/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-it-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2020-553-20250301-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche con dispositivi medici
 
 (OSRUm-Dmed)
 
-del 1° luglio 2020 (Stato 17 dicembre 2024)
+del 1° luglio 2020 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -503,18 +503,26 @@ Per le sperimentazioni cliniche della categoria C, le notifiche e i rapporti di 
 
 <sup>2</sup> Lo sperimentatore conserva tutti i documenti necessari all’identificazione e alla cura successiva delle persone partecipanti alla sperimentazione, nonché tutti gli altri dati originali durante almeno dieci anni dalla conclusione o dall’arresto prematuro della sperimentazione clinica. Per i dispositivi impiantabili, il termine di conservazione è di almeno 15 anni.
 
-# Capitolo 5: Trasparenza
+# Capitolo 5: Registrazione e pubblicazione[^88]
 
-###### Art. 41[^88] Registrazione
+###### Art. 41[^89] Registrazione e dati da iscrivere
 
-Il promotore deve registrare le sperimentazioni cliniche secondo gli articoli 64, 65 capoversi 1 e 3, 66 e 67 OSRUm[^89].
+<sup>1</sup> Il promotore deve registrare le sperimentazioni cliniche e iscriverne i dati secondo gli articoli 64 capoversi 1, 2, 3 e 4 nonché 66 OSRUm[^90].
 
-###### Art. 42[^90] Pubblicazione dei risultati
+<sup>2</sup> I dati da iscrivere secondo il capoverso 1 sono pubblicati automaticamente nel portale di cui all’articolo 67 OSRUm al più tardi sei mesi dopo il rilascio dell’autorizzazione per la sperimentazione clinica.
 
-Il promotore deve pubblicare i risultati delle sperimentazioni cliniche in un registro riconosciuto secondo l’articolo 64 capoverso 1 OSRUm[^91] entro il seguente termine:
+###### Art. 42[^91] Pubblicazione dei risultati della sperimentazione[^92]
+
+<sup>1</sup>
+
+Il promotore deve garantire che una sintesi dei risultati della sperimentazione sia iscritta e pubblicata in un registro riconosciuto secondo l’articolo 64 capoverso 1 lettere a o b OSRUm[^93] entro il seguente termine:[^94]
 
 - a. per le sperimentazioni cliniche concluse con dispositivi già provvisti di un marchio di conformità che sono utilizzati conformemente alle istruzioni per l’uso nonché in caso di arresto prematuro o interruzione della sperimentazione clinica: immediatamente dopo la presentazione del rapporto finale secondo l’articolo 37;
 - b. per tutte le altre sperimentazioni cliniche concluse: al più tardi prima che il dispositivo venga immesso in commercio, oppure un anno dopo la presentazione del rapporto finale secondo l’articolo 37 se fino a quel momento il dispositivo non è ancora stato immesso in commercio.
+
+<sup>2</sup> Al fine della pubblicazione nel portale di cui all’articolo 67 OSRUm, egli è inoltre tenuto a garantire che nel sistema d’informazione dei Cantoni sia iscritta una sintesi divulgativa dei risultati della sperimentazione secondo l’allegato 5 numero 2.15 OSRUm, rispettando il termine stabilito al capoverso 1; l’iscrizione deve avvenire almeno nelle lingue nazionali della Svizzera in cui le persone sono state reclutate.[^95]
+
+<sup>3</sup> Se per motivi scientifici non è possibile eseguire puntualmente la pubblicazione di cui ai capoversi 1 e 2, il promotore deve spiegarne il motivo nella documentazione a corredo della domanda indicando quando la pubblicazione avrà luogo.[^96]
 
 # Capitolo 6: Disposizioni finali
 
@@ -526,7 +534,7 @@ Il Dipartimento federale dell’interno può aggiornare l’allegato 1 conformem
 
 La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
-###### Art. 45[^92] Informazione sugli atti della Commissione europea direttamente applicabili
+###### Art. 45[^97] Informazione sugli atti della Commissione europea direttamente applicabili
 
 Swissmedic informa sul proprio sito Internet sugli atti della Commissione europea la cui versione vincolante per gli Stati membri dell’UE è secondo la presente ordinanza direttamente applicabile anche per la Svizzera.
 
@@ -536,15 +544,15 @@ Swissmedic informa sul proprio sito Internet sugli atti della Commissione europe
 
 <sup>2</sup>
 
-Nell’esecuzione della presente ordinanza, in particolare per fornire moduli elettronici e aiuti all’esecuzione, Swissmedic e le commissioni d’etica si attengono agli atti di esecuzione e agli atti delegati emanati dalla Commissione europea secondo gli articoli 70, 78 e 81 UE-MDR[^93] e gli articoli 66, 74 e 77 UE-IVDR[^94], segnatamente per quanto concerne:[^95]
+Nell’esecuzione della presente ordinanza, in particolare per fornire moduli elettronici e aiuti all’esecuzione, Swissmedic e le commissioni d’etica si attengono agli atti di esecuzione e agli atti delegati emanati dalla Commissione europea secondo gli articoli 70, 78 e 81 UE-MDR[^98] e gli articoli 66, 74 e 77 UE-IVDR[^99], segnatamente per quanto concerne:[^100]
 
 - a. i moduli elettronici uniformi per le domande relative agli studi clinici e alla loro valutazione, per la procedura presso le commissioni d’etica e Swissmedic e per la procedura di valutazione coordinata;
 - b. i moduli elettronici uniformi per le modifiche essenziali;
 - c. i moduli elettronici uniformi per la notifica di eventi indesiderati gravi e dei difetti dei dispositivi;
 - d. lo scambio di informazioni tra gli Stati membri e la Svizzera nell’ambito dell’annuncio di misure, dell’arresto prematuro di una sperimentazione clinica per motivi di sicurezza, del ritiro di una domanda e del rifiuto di autorizzare una sperimentazione clinica;
 - e. i termini di notifica di eventi indesiderati gravi e dei difetti dei dispositivi che, a causa della loro gravità, sono soggetti all’obbligo di notifica;
-- f.[^96] i requisiti di cui all’allegato XV capo II UE-MDR e all’allegato XIV capo 1 UE-IVDR;
-- g.[^97] ...
+- f.[^101] i requisiti di cui all’allegato XV capo II UE-MDR e all’allegato XIV capo 1 UE-IVDR;
+- g.[^102] ...
 
 ###### Art. 47 Collaborazione con la Commissione europea e le autorità degli Stati contraenti
 
@@ -556,25 +564,25 @@ Nell’esecuzione della presente ordinanza, in particolare per fornire moduli el
 
 <sup>1</sup> Le autorizzazioni rilasciate dalla commissione d’etica competente e da Swissmedic per le sperimentazioni cliniche con dispositivi prima dell’entrata in vigore della presente ordinanza restano valide fino alla scadenza della durata dell’autorizzazione.
 
-<sup>2</sup> I risultati delle sperimentazioni cliniche con dispositivi in corso al momento dell’entrata in vigore della presente ordinanza devono essere pubblicati in un registro riconosciuto ai sensi dell’articolo 64 capoverso 1 OSRUm[^98] entro il termine di cui all’articolo 42.
+<sup>2</sup> I risultati delle sperimentazioni cliniche con dispositivi in corso al momento dell’entrata in vigore della presente ordinanza devono essere pubblicati in un registro riconosciuto ai sensi dell’articolo 64 capoverso 1 OSRUm[^103] entro il termine di cui all’articolo 42.
 
 <sup>3</sup> In caso di modifiche essenziali di sperimentazioni cliniche di cui al capoverso 1, il promotore deve richiedere nel contempo una classificazione conformemente all’articolo 6.
 
-###### Art. 48a[^99] Disposizioni transitorie per gli studi delle prestazioni autorizzati prima dell’entrata in vigore della modifica del 4 maggio 2022
+###### Art. 48a[^104] Disposizioni transitorie per gli studi delle prestazioni autorizzati prima dell’entrata in vigore della modifica del 4 maggio 2022
 
 Se la sperimentazione clinica di cui all’articolo 48 è uno studio delle prestazioni, in caso di modifiche essenziali il promotore deve richiedere nel contempo una classificazione conformemente all’articolo 6*a*.
 
-###### Art. 48b[^100] Disposizioni transitorie relative alla modifica del 7 giugno 2024
+###### Art. 48b[^105] Disposizioni transitorie relative alla modifica del 7 giugno 2024
 
-Per le sperimentazioni cliniche con dispositivi autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024, in merito agli obblighi di responsabilità e garanzia si applicano gli articoli 10 capoversi 1 lettera c nella versione del 26 maggio 2022[^101], e 2 nonché gli articoli 11–14 OSRUm nella versione del 1° gennaio 2014[^102]. Se l’autorizzazione per la sperimentazione clinica è stata rilasciata a tempo determinato, in caso di rinnovo dell’autorizzazione tali obblighi sono retti dal nuovo diritto.[^103]
+Per le sperimentazioni cliniche con dispositivi autorizzate prima dell’entrata in vigore della modifica del 7 giugno 2024, in merito agli obblighi di responsabilità e garanzia si applicano gli articoli 10 capoversi 1 lettera c nella versione del 26 maggio 2022[^106], e 2 nonché gli articoli 11–14 OSRUm nella versione del 1° gennaio 2014[^107]. Se l’autorizzazione per la sperimentazione clinica è stata rilasciata a tempo determinato, in caso di rinnovo dell’autorizzazione tali obblighi sono retti dal nuovo diritto.[^108]
 
-###### Art. 49[^104]
+###### Art. 49[^109]
 
 ###### Art. 50 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 26 maggio 2021.
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> ...[^110]
 
 Allegato 1
 
@@ -585,7 +593,7 @@ Allegato 1
 ## 1. Documenti per le sperimentazioni cliniche della categoria A
 
 - 1.1
-  Occorre presentare i documenti di cui all’allegato XV capo II UE-MDR[^106] o di cui all’allegato XIV capo I e all’allegato XIII punto 2.3.2 lettera c UE-IVDR[^107], tenendo conto delle modifiche a tali allegati apportate dalla Commissione europea mediante atti delegati basati sull’articolo 70 UE-MDR o sull’articolo 66 UE-IVDR, con:
+  Occorre presentare i documenti di cui all’allegato XV capo II UE-MDR[^111] o di cui all’allegato XIV capo I e all’allegato XIII punto 2.3.2 lettera c UE-IVDR[^112], tenendo conto delle modifiche a tali allegati apportate dalla Commissione europea mediante atti delegati basati sull’articolo 70 UE-MDR o sull’articolo 66 UE-IVDR, con:
   - a. le seguenti precisazioni concernenti l’allegato XV capo II punti 1.1 e 3.1.2 UE-MDR o l’allegato XIV capo I punto 1.1 UE-IVDR: nome, indirizzo e coordinate del promotore e, qualora non abbia né sede né domicilio in Svizzera, del suo rappresentante in Svizzera;
   - b. le seguenti ulteriori indicazioni concernenti l’allegato XV capo II punto 3.1.3 UE-MDR o l’allegato XIII punto 2.3.2 lettera c UE-IVDR per le sperimentazioni cliniche multicentriche in Svizzera: nome, indirizzo e dati di contatto dello sperimentatore coordinatore in Svizzera.
 - 1.1<sup>bis</sup> Per le sperimentazioni cliniche che sono o devono essere svolte anche in Stati UE o SEE, occorre inoltre presentare eventuali perizie sulla sperimentazione clinica effettuate dalla commissione d’etica estera corrispondente, inclusi gli eventuali oneri e la motivazione di questi oneri.
@@ -614,14 +622,14 @@ Allegato 1
 Per le sperimentazioni cliniche con dispositivi che possono emettere radiazioni ionizzanti e per gli esami di accompagnamento con radiazioni ionizzanti (art. 14 cpv. 1) occorre inoltre presentare le indicazioni e i documenti seguenti:
 
 - a. indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle eventuali dosi tumorali;
-- b. le licenze richieste conformemente alla legge federale del 22 marzo 1991[^108] sulla radioprotezione (LRaP).
+- b. le licenze richieste conformemente alla legge federale del 22 marzo 1991[^113] sulla radioprotezione (LRaP).
 
 ## 5 Ulteriori documenti per le sperimentazioni cliniche della categoria C con dispositivi che possono emettere radiazioni ionizzanti nonché per le sperimentazioni cliniche che comprendono esami di accompagnamento con radiazioni ionizzanti e richiedono un parere dell’UFSP conformemente all’articolo 14 capoverso 2
 
 Oltre ai documenti di cui al numero 4, per le sperimentazioni cliniche della categoria C con dispositivi che possono emettere radiazioni ionizzanti (art. 18) e per gli esami di accompagnamento con radiazioni ionizzanti, che richiedono un parere dell’UFSP conformemente all’articolo 14 capoverso 2, occorre presentare le seguenti indicazioni:
 
 - 5.1
-  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^109]. Tra queste fugurano:
+  Indicazioni secondo il modulo di domanda dell’UFSP per la realizzazione di sperimentazioni cliniche con radiofarmaci o con sostanze marcate radioattivamente[^114]. Tra queste fugurano:
   - a. le indicazioni sulle caratteristiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza del radionuclide,
   - b. le indicazioni sulla dose efficace e sulle dosi relative agli organi,
   - c. per i radiofarmaci omologati: l’informazione professionale,
@@ -637,7 +645,7 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^110]
+...[^115]
 
 [^1]: RS 810.30
 [^2]: RS 812.21
@@ -726,26 +734,31 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^85]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^86]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
 [^87]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^88]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^89]: RS 810.305
-[^90]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^91]: RS 810.305
-[^92]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^93]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^94]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^95]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^96]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^97]: Abrogata dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^98]: RS 810.305
-[^99]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
-[^100]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
-[^101]: RU 2022 294
-[^102]: RS 810.305
-[^103]: Correzione del 17 dic. 2024 (RU 2024 779).
-[^104]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^105]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
-[^106]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
-[^107]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
-[^108]: RS 814.50
-[^109]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
-[^110]: Le mod. possono essere consultate alla RU 2020 3033.
+[^88]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 323).
+[^89]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 323).
+[^90]: RS 810.305
+[^91]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^92]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 323).
+[^93]: RS 810.305
+[^94]: Nuovo testo giusta la cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 323).
+[^95]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 323).
+[^96]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° mar. 2025 (RU 2024 323).
+[^97]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^98]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^99]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^100]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^101]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^102]: Abrogata dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^103]: RS 810.305
+[^104]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^105]: Introdotto dalla cifra I dell’O del 7 giu. 2024, in vigore dal 1° nov. 2024 (RU 2024 323).
+[^106]: RU 2022 294
+[^107]: RS 810.305
+[^108]: Correzione del 17 dic. 2024 (RU 2024 779).
+[^109]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^110]: Abrogato dalla cifra I dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294).
+[^111]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
+[^112]: Cfr. nota a piè di pagina relativa all’art. 2a cpv. 3.
+[^113]: RS 814.50
+[^114]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, divisione Radioprotezione, 3003 Berna, oppure scaricato dal sito www.ufsp.admin.ch > Leggi e autorizzazioni > Domande & autorizzazioni > Radioprotezione: Licenze, condizioni e supervisione.
+[^115]: Le mod. possono essere consultate alla RU 2020 3033.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Verordnung vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten (KlinV-Mep)"
 short: "KlinV-Mep"
 lang: "de"
-version: "2024-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20241217/de/xml/fedlex-data-admin-ch-eli-cc-2020-553-20241217-de-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2020-553-20250301-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über klinische Versuche mit Medizinprodukten
 
 (KlinV-Mep)
 
-vom 1. Juli 2020 (Stand am 17. Dezember 2024)
+vom 1. Juli 2020 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -503,18 +503,26 @@ Für klinische Versuche der Kategorie C sind die Meldungen und Berichte nach den
 
 <sup>2</sup> Die Prüfperson muss sämtliche für die Identifizierung und die Nachbetreuung der teilnehmenden Personen notwendigen Unterlagen sowie alle anderen Originaldaten während mindestens 10 Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren. Bei implantierbaren Produkten beträgt die Aufbewahrungsfrist mindestens 15 Jahre.
 
-# 5. Kapitel: Transparenz
+# 5. Kapitel: Registrierung und Veröffentlichung[^89]
 
-###### Art. 41[^89] Registrierung
+###### Art. 41[^90] Registrierung und einzutragende Daten
 
-Der Sponsor muss klinische Versuche nach den Artikeln 64, 65 Absätze 1 und 3, 66 und 67 KlinV[^90] registrieren.
+<sup>1</sup> Der Sponsor muss klinische Versuche nach den Artikeln 64 Absätze 1, 2, 3 und 4 sowie 66 KlinV[^91] registrieren bzw. die entsprechenden Daten eintragen.
 
-###### Art. 42[^91] Veröffentlichung der Ergebnisse
+<sup>2</sup> Die nach Absatz 1 einzutragenden Daten werden spätestens sechs Monate nach Erteilung der Bewilligung des klinischen Versuchs automatisch im Portal nach Artikel 67 KlinV veröffentlicht.
 
-Der Sponsor muss die Ergebnisse klinischer Versuche in einem anerkannten Register nach Artikel 64 Absatz 1 KlinV[^92] innert folgender Frist veröffentlichen:
+###### Art. 42[^92] Veröffentlichung der Ergebnisse[^93]
+
+<sup>1</sup>
+
+Der Sponsor muss sicherstellen, dass eine Zusammenfassung der Versuchsergebnisse in einem anerkannten Register nach Artikel 64 Absatz 1 Buchstabe a oder b KlinV[^94] innert folgender Frist eingetragen und veröffentlicht wird:[^95]
 
 - a. bei abgeschlossenen klinischen Versuchen mit Produkten, die bereits ein Konformitätskennzeichen tragen und gemäss Gebrauchsanweisung verwendet wurden sowie bei Abbruch oder Unterbruch eines klinischen Versuchs: unmittelbar nach Einreichung des Schlussberichts nach Artikel 37;
 - b. bei allen anderen abgeschlossenen klinischen Versuchen: spätestens bevor das Produkt in Verkehr gebracht wird, oder ein Jahr nach Einreichung des Schlussberichts nach Artikel 37, wenn es bis zu diesem Zeitpunkt noch nicht in Verkehr gebracht wurde.
+
+<sup>2</sup> Zwecks Veröffentlichung im Portal nach Artikel 67 KlinV muss er zusätzlich sicherstellen, dass eine Laienzusammenfassung der Versuchsergebnisse nach Anhang 5 Ziffer 2.15 KlinV unter Einhaltung der in Absatz 1 angegebenen Frist im Informationssystem der Kantone eingetragen wird; die Eintragung muss mindestens in den Landessprachen der Schweiz erfolgen, in welchen Personen rekrutiert wurden.[^96]
+
+<sup>3</sup> Ist die fristgerechte Veröffentlichung nach den Absätzen 1 und 2 aus wissenschaftlichen Gründen nicht möglich, so muss dies der Sponsor in den Gesuchsunterlagen begründen und angeben, wann die Veröffentlichung erfolgen wird.[^97]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -526,7 +534,7 @@ Das Eidgenössische Departement des Innern kann Anhang 1 entsprechend der intern
 
 Die Änderung anderer Erlasse wird in Anhang 2 geregelt.
 
-###### Art. 45[^93] Information über direkt anwendbare Rechtsakte der Europäischen Kommission
+###### Art. 45[^98] Information über direkt anwendbare Rechtsakte der Europäischen Kommission
 
 Die Swissmedic informiert auf ihrer Internetseite über die Rechtsakte der Europäischen Kommission, die gemäss dieser Verordnung in der jeweils für die EU-Mitgliedstaaten verbindlichen Fassung auch für die Schweiz direkt anwendbar sind.
 
@@ -536,15 +544,15 @@ Die Swissmedic informiert auf ihrer Internetseite über die Rechtsakte der Europ
 
 <sup>2</sup>
 
-Beim Vollzug dieser Verordnung, insbesondere bei der Bereitstellung elektronischer Formulare und Vollzugshilfen, beachten die Swissmedic und die Ethikkommissionen die von der Europäischen Kommission nach den Artikeln 70, 78 und 81 EU-MDR[^94] und nach den Artikeln 66, 74 und 77 EU-IVDR[^95] erlassenen Durchführungsrechtsakte und delegierten Rechtsakte, namentlich in Bezug auf:[^96]
+Beim Vollzug dieser Verordnung, insbesondere bei der Bereitstellung elektronischer Formulare und Vollzugshilfen, beachten die Swissmedic und die Ethikkommissionen die von der Europäischen Kommission nach den Artikeln 70, 78 und 81 EU-MDR[^99] und nach den Artikeln 66, 74 und 77 EU-IVDR[^100] erlassenen Durchführungsrechtsakte und delegierten Rechtsakte, namentlich in Bezug auf:[^101]
 
 - a. einheitliche elektronische Formulare für Gesuche bezüglich klinischer Versuche und deren Bewertung, für die Verfahren bei den Ethikkommissionen und bei der Swissmedic sowie für das koordinierte Bewertungsverfahren;
 - b. einheitliche elektronische Formulare für wesentliche Änderungen;
 - c. einheitliche elektronische Formulare zur Meldung von schwerwiegenden unerwünschten Ereignissen und von Mängeln an Produkten;
 - d. den Informationsaustausch zwischen den Mitgliedstaaten und der Schweiz im Rahmen der Ankündigung von Massnahmen, des Abbruchs eines klinischen Versuchs aus Sicherheitsgründen, des Rückzugs eines Gesuchs und der Verweigerung der Bewilligung eines klinischen Versuchs;
 - e. Fristen zur Meldung von schwerwiegenden unerwünschten Ereignissen und von Produktmängeln, die aufgrund ihrer Schwere meldepflichtig sind;
-- f.[^97] die Anforderungen nach Anhang XV Kapitel II EU-MDR und nach Anhang XIV Kapitel 1 EU-IVDR;
-- g.[^98] …
+- f.[^102] die Anforderungen nach Anhang XV Kapitel II EU-MDR und nach Anhang XIV Kapitel 1 EU-IVDR;
+- g.[^103] …
 
 ###### Art. 47 Zusammenarbeit mit der Europäischen Kommission und den Behörden der Vertragsstaaten
 
@@ -556,25 +564,25 @@ Beim Vollzug dieser Verordnung, insbesondere bei der Bereitstellung elektronisch
 
 <sup>1</sup> Bewilligungen der zuständigen Ethikkommission und der Swissmedic für klinische Versuche mit Produkten, die vor dem Inkrafttreten dieser Verordnung erteilt worden sind, bleiben bis zum Ablauf der Bewilligungsdauer gültig.
 
-<sup>2</sup> Die Ergebnisse klinischer Versuche mit Produkten, die im Zeitpunkt des Inkrafttretens dieser Verordnung im Gange sind, müssen in einem anerkannten Register nach Artikel 64 Absatz 1 KlinV[^99] innert der Frist nach Artikel 42 veröffentlicht werden.
+<sup>2</sup> Die Ergebnisse klinischer Versuche mit Produkten, die im Zeitpunkt des Inkrafttretens dieser Verordnung im Gange sind, müssen in einem anerkannten Register nach Artikel 64 Absatz 1 KlinV[^104] innert der Frist nach Artikel 42 veröffentlicht werden.
 
 <sup>3</sup> Bei wesentlichen Änderungen von klinischen Versuchen nach Absatz 1 muss der Sponsor gleichzeitig eine Kategorisierung nach Artikel 6 beantragen.
 
-###### Art. 48a[^100] Übergangsbestimmungen für vor dem Inkrafttreten der Änderung vom 4. Mai 2022 bewilligte Leistungsstudien
+###### Art. 48a[^105] Übergangsbestimmungen für vor dem Inkrafttreten der Änderung vom 4. Mai 2022 bewilligte Leistungsstudien
 
 Handelt es sich beim klinischen Versuch nach Artikel 48 um eine Leistungsstudie, so muss der Sponsor bei wesentlichen Änderungen gleichzeitig eine Kategorisierung nach Artikel 6*a* beantragen.
 
-###### Art. 48b[^101] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
+###### Art. 48b[^106] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
 
-Für klinische Versuche mit Produkten, die vor dem Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, sind betreffend die Haftungs- und Sicherstellungspflichten die Artikel 10 Absätze 1 Buchstabe c in der Fassung vom 26. Mai 2022[^102], und 2 sowie Artikel 11–14 KlinV in der Fassung vom 1. Januar 2014[^103], anwendbar. Wurde die Bewilligung für den klinischen Versuch befristet erteilt, so richten sich diese Pflichten bei Erneuerung der Bewilligung nach neuem Recht.[^104]
+Für klinische Versuche mit Produkten, die vor dem Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, sind betreffend die Haftungs- und Sicherstellungspflichten die Artikel 10 Absätze 1 Buchstabe c in der Fassung vom 26. Mai 2022[^107], und 2 sowie Artikel 11–14 KlinV in der Fassung vom 1. Januar 2014[^108], anwendbar. Wurde die Bewilligung für den klinischen Versuch befristet erteilt, so richten sich diese Pflichten bei Erneuerung der Bewilligung nach neuem Recht.[^109]
 
-###### Art. 49[^105]
+###### Art. 49[^110]
 
 ###### Art. 50 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 26. Mai 2021 in Kraft.
 
-<sup>2</sup> …[^106]
+<sup>2</sup> …[^111]
 
 Anhang 1
 
@@ -585,7 +593,7 @@ Anhang 1
 ## 1 Gesuchsunterlagen für klinische Versuche der Kategorie A
 
 - 1.1
-  Einzureichen sind die Gesuchsunterlagen nach Anhang XV Kapitel II EU-MDR[^107] oder nach Anhang XIV Kapitel I und Anhang XIII Abschnitt 2.3.2 Buchstabe c EU-IVDR[^108], unter Berücksichtigung der Änderungen dieser Anhänge, die von der Europäischen Kommission mittels auf Artikel 70 EU-MDR beziehungsweise Artikel 66 EU-IVDR gestützter delegierter Rechtsakte vorgenommen werden, mit:
+  Einzureichen sind die Gesuchsunterlagen nach Anhang XV Kapitel II EU-MDR[^112] oder nach Anhang XIV Kapitel I und Anhang XIII Abschnitt 2.3.2 Buchstabe c EU-IVDR[^113], unter Berücksichtigung der Änderungen dieser Anhänge, die von der Europäischen Kommission mittels auf Artikel 70 EU-MDR beziehungsweise Artikel 66 EU-IVDR gestützter delegierter Rechtsakte vorgenommen werden, mit:
   - a. der folgenden Spezifikation bezüglich Anhang XV Kapitel II Abschnitte 1.1 und 3.1.2 EU-MDR beziehungsweise Anhang XIV Kapitel I Abschnitt 1.1 EU-IVDR: Name, Anschrift und Kontaktdaten des Sponsors und, falls dieser weder einen Sitz noch eine Niederlassung in der Schweiz hat, seines Vertreters in der Schweiz;
   - b. folgenden zusätzlichen Angaben zu Anhang XV Kapitel II Abschnitt 3.1.3 EU-MDR beziehungsweise Anhang XIII Abschnitt 2.3.2 Buchstabe c EU-IVDR bei multizentrischen klinischen Versuchen in der Schweiz: Name, Anschrift und Kontaktdaten zur koordinierenden Prüfperson in der Schweiz.
 - 1.1<sup>bis</sup> Bei klinischen Versuchen, die auch in EU- oder EWR-Staaten durchgeführt werden oder werden sollen, sind zusätzlich allfällige Gutachten der entsprechenden ausländischen Ethikkommission zum klinischen Versuch, einschliesslich allfälliger Auflagen und der Begründung für diese Auflagen, einzureichen.
@@ -614,14 +622,14 @@ Anhang 1
 Für klinische Versuche mit Produkten, die ionisierende Strahlung aussenden können, sowie für Begleituntersuchungen mit ionisierender Strahlung (Art. 14 Abs. 1), müssen zusätzlich folgende Angaben und Unterlagen eingereicht werden:
 
 - a. Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- b. die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^109].
+- b. die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^114].
 
 ## 5. Zusätzliche Gesuchsunterlagen für klinische Versuche der Kategorie C mit Produkten, die ionisierende Strahlung aussenden können sowie für klinische Versuche, die Begleituntersuchungen mit ionisierender Strahlung umfassen und eine Stellungnahme des BAG nach Artikel 14 Absatz 2 erfordern
 
 Für klinische Versuche der Kategorie C mit Produkten, die ionisierende Strahlung aussenden können (Art. 18) sowie für Begleituntersuchungen mit ionisierender Strahlung, die eine Stellungnahme des BAG nach Artikel 14 Absatz 2 erfordern, müssen zusätzlich zu den Unterlagen nach Ziffer 4 folgende Angaben eingereicht werden:
 
 - 5.1
-  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^110]. Darunter fallen:
+  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^115]. Darunter fallen:
   - a. Angaben zu den Eigenschaften, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit,
   - b. Angaben zur effektiven Dosis und zu Organdosen,
   - c. bei zugelassenen Radiopharmazeutika: die Fachinformation,
@@ -637,7 +645,7 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^111]
+…[^116]
 
 [^1]: SR 810.30
 [^2]: SR 812.21
@@ -727,26 +735,31 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^86]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 323).
 [^87]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 323).
 [^88]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 323).
-[^89]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^90]: SR 810.305
-[^91]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^92]: SR 810.305
-[^93]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^94]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
-[^95]: Siehe Fussnote zu Art. 2a Abs. 3.
-[^96]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^97]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^98]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
-[^99]: SR 810.305
-[^100]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^101]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 323).
-[^102]: AS 2022 294
-[^103]: SR 810.305; AS 2013 3407
-[^104]: Berichtigung vom 17. Dez. 2024 (AS 2024 779).
-[^105]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
-[^106]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
-[^107]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
-[^108]: Siehe Fussnote zu Art. 2a Abs. 3.
-[^109]: SR 814.50
-[^110]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
-[^111]: Die Änderungen können unter AS 2020 3033 konsultiert werden.
+[^89]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 323).
+[^90]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 323).
+[^91]: SR 810.305
+[^92]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^93]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 323).
+[^94]: SR 810.305
+[^95]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 323).
+[^96]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 323).
+[^97]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 323).
+[^98]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^99]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
+[^100]: Siehe Fussnote zu Art. 2a Abs. 3.
+[^101]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^102]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^103]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
+[^104]: SR 810.305
+[^105]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^106]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 323).
+[^107]: AS 2022 294
+[^108]: SR 810.305; AS 2013 3407
+[^109]: Berichtigung vom 17. Dez. 2024 (AS 2024 779).
+[^110]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
+[^111]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 26. Mai 2022 (AS 2022 294).
+[^112]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
+[^113]: Siehe Fussnote zu Art. 2a Abs. 3.
+[^114]: SR 814.50
+[^115]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
+[^116]: Die Änderungen können unter AS 2020 3033 konsultiert werden.
