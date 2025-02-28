@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.43"
 title: "Verordnung über die Privatschulen und die private Schulung"
 lang: "de"
-version: "2019-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.43/versions/2381/show_as_json"
+version: "2025-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.43/versions/4170/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4196"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Privatschulen und die private Schulung
 
-Vom 26.06.2018 (Stand 01.03.2019)
+Vom 26.06.2018 (Stand 01.03.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Private Schulung
 
-<sup>1</sup> Als «private Schulung» gilt die Beschulung der eigenen Kinder durch die Erziehungsberechtigten oder eine von ihnen mit der Beschulung beauftragte Drittperson in einer Gruppe von bis zu 8 Schülerinnen und Schülern.
+<sup>1</sup> Als «private Schulung» gilt die Beschulung der eigenen Kinder durch die Erziehungsberechtigten oder eine von ihnen mit der Beschulung beauftragte Drittperson. 1 Familie kann sich maximal mit 1 weiteren Familie zusammenschliessen. \*
 
 # 2 Voraussetzungen der Bewilligung
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### § 6 Personal
 
-<sup>1</sup> Die Schule verpflichtet sich, zur Mehrheit Lehrpersonen anzustellen, die über eine fachliche und pädagogische Ausbildung für die entsprechende Schulstufe und ein von der Eidgenössischen Erziehungsdirektorenkonferenz anerkanntes und gleichwertiges Diplom verfügen.
+<sup>1</sup> Die Schule verpflichtet sich, zur Mehrheit Lehrpersonen anzustellen, die über eine fachliche und pädagogische Ausbildung für die entsprechende Schulstufe oder ein von der Eidgenössischen Erziehungsdirektorenkonferenz anerkanntes und gleichwertiges Diplom verfügen. \*
 
 <sup>2</sup> Die Schule verpflichtet sich weiter, von allen Personen, die regelmässig in Kontakt mit Schülerinnen und Schülern kommen, bei ihrer Anstellung einen Sonderprivatauszug gemäss Art. 371a Strafgesetzbuch[^3] einzuholen.
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 9 Pädagogisches Konzept
 
-<sup>1</sup> Die Privatschulen und die Erziehungsberechtigten im Fall der privaten Schulung geben Auskunft über pädagogisches Vorgehen, Zielsetzung, Niveaus, Schulfächer, Stundentafel, Umfang der Unterrichtszeit, Lernstandorientierung usw.
+<sup>1</sup> Die Privatschulen und die Erziehungsberechtigten im Fall der privaten Schulung reichen Unterlagen über pädagogisches Vorgehen, Zielsetzung, Niveaus, Schulfächer, Stundentafel, Umfang der Unterrichtszeit, Lernstandorientierung usw. ein. \*
 
 <sup>2</sup> Sie gewährleisten einen Volksschulabschluss gemäss § 7a Bildungsgesetz vom 6. Juni 2002[^4] und die Anschlussfähigkeit an eine weiterführende Ausbildung.
 
@@ -93,11 +93,11 @@ beschliesst:
 
 ###### § 10 Teilnahme an Checks
 
-<sup>1</sup> Die Privatschulen verpflichten sich zur Teilnahme am Check in der 3. Klasse Sekundarschule (S3) gemäss § 8 der Verordnung vom 11. Juni 2013 über die schulische Laufbahn[^5]. \*
+<sup>1</sup> Die Privatschulen verpflichten sich zur Teilnahme an einem der beiden Checks in der Sekundarschule gemäss § 8 der Verordnung über die schulische Laufbahn vom 11. Juni 2013[^5] (S2 oder S3). \*
 
 <sup>2</sup> Privatschulen, die kein Angebot auf der Sekundarstufe I haben, verpflichten sich zur Teilnahme am Check in der 5. Klasse Primarschule (P5) gemäss § 8 Laufbahnverordnung [^6]. \*
 
-<sup>3</sup> Die Teilnahme an den Checks nach den Abs. 1 und 2 ist kostenlos. Die Teilnahme an den übrigen Checks ist freiwillig und kostenpflichtig.
+<sup>3</sup> Die Teilnahme an den obligatorischen Checks nach den Abs. 1 und 2 ist kostenlos. Eine Teilnahme an den übrigen Checks ist möglich, aber kostenpflichtig. \*
 
 <sup>4</sup> Die Bestimmungen für die öffentlichen Schulen gelten sinngemäss.
 
@@ -134,6 +134,8 @@ beschliesst:
 <sup>4</sup> Die Erstbewilligung für eine Privatschule erfolgt für 1 Schuljahr.
 
 <sup>5</sup> Die folgende Bewilligung erfolgt unbefristet.
+
+<sup>5<sup>bis</sup></sup> In Ausnahmefällen kann eine Verlängerung der Befristung verfügt werden. \*
 
 <sup>6</sup> Bei der privaten Schulung erfolgt die Bewilligung jeweils befristet auf 1 Schuljahr.
 
@@ -197,19 +199,31 @@ GS 2018.049
 | 19.02.2019 | 01.03.2019 | § 10 Abs. 1 | geändert | GS 2019.009 |
 | 19.02.2019 | 01.03.2019 | § 10 Abs. 2 | geändert | GS 2019.009 |
 | 19.02.2019 | 01.03.2019 | § 20 Abs. 4 | geändert | GS 2019.009 |
+| 04.02.2025 | 01.03.2025 | § 2 Abs. 1 | geändert | GS 2025.004 |
+| 04.02.2025 | 01.03.2025 | § 6 Abs. 1 | geändert | GS 2025.004 |
+| 04.02.2025 | 01.03.2025 | § 9 Abs. 1 | geändert | GS 2025.004 |
+| 04.02.2025 | 01.03.2025 | § 10 Abs. 1 | geändert | GS 2025.004 |
+| 04.02.2025 | 01.03.2025 | § 10 Abs. 3 | geändert | GS 2025.004 |
+| 04.02.2025 | 01.03.2025 | § 14 Abs. 5<sup>bis</sup> | eingefügt | GS 2025.004 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.06.2018 | 01.08.2018 | Erstfassung | GS 2018.049 |
+| § 2 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
+| § 6 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
+| § 9 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
 | § 10 Abs. 1 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
+| § 10 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
 | § 10 Abs. 2 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
+| § 10 Abs. 3 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
+| § 14 Abs. 5<sup>bis</sup> | 04.02.2025 | 01.03.2025 | eingefügt | GS 2025.004 |
 | § 20 Abs. 4 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
 
 [^1]: GS 34.0637, SGS 640
 [^2]: SR 311.0
 [^3]: SR 311.0
 [^4]: GS 34.0637, SGS 640
-[^5]: GS 38.0147, SGS 640.21
+[^5]: SGS 640.21
 [^6]: GS 38.0147, SGS 640.21
