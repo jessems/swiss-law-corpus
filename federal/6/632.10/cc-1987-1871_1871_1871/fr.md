@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20240101-fr-xml-7.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20250301-fr-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur le tarif des douanes
 
 (LTaD)
 
-du 9 octobre 1986 (État le 1<sup>er</sup> janvier 2024)
+du 9 octobre 1986 (État le 1<sup>er</sup> mars 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -224,5 +224,5 @@ Annexe 2
 [^35]: [RO 1959 1397]
 [^36]: Art. 1 de l’O du 4 nov. 1987 (RO 1987 2309).
 [^37]: Ch. IV de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis le 1er juil. 2001 (RO 2001 1539; FF 1999 8599).
-[^38]: Le texte du tarif général n’est publié ni au RO ni au RS. Il peut être consulté gratuitement sur le site Internet de l’Office fédéral de la douane et de la sécurité des frontières: www.bazg.admin.ch > Documentation > Bases légales > Perception de redevances > Tarif des douanes. Le contenu de la dernière mod. est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/86 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^39]: Le texte du tarif général n’est publié ni au RO ni au RS. Il peut être consulté gratuitement sur le site Internet de l’Office fédéral de la douane et de la sécurité des frontières: www.bazg.admin.ch > Documentation > Bases légales > Perception de redevances > Tarif des douanes.
+[^38]: Le texte du tarif général n’est publié ni au RO ni au RS. Il peut être consulté gratuitement sur le site Internet de l’Office fédéral de la douane et de la sécurité des frontières: www.bazg.admin.ch/fr > L’OFDF > Bases légales > Bases légales > Perception de redevance > Tarif des douanes.
+[^39]: Le texte du tarif général n’est publié ni au RO ni au RS. Il peut être consulté gratuitement sur le site Internet de l’Office fédéral de la douane et de la sécurité des frontières: www.bazg.admin.ch/fr > L’OFDF > Bases légales > Bases légales > Perception de redevance > Tarif des douanes.

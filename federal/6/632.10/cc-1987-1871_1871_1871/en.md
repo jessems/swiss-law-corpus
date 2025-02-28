@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Customs Tariff Act of 9 October 1986 (CTA)"
 short: "CTA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20240101-en-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20250301/en/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20250301-en-xml-15.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Customs Tariff Act
 
 (CTA)
 
-of 9 October 1986 (Status as of 1 January 2024)
+of 9 October 1986 (Status as of 1 March 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -223,5 +223,5 @@ Annex 2
 [^32]: [AS 1959 1343]
 [^33]: Art. 1 of the O of 4 Nov. 1987 (AS 1987 2309).
 [^34]: No IV of the FA of 24 March 2000 on the Repeal of the Grain Act, in force since 1 July 2001 (AS 2001 1539; BBl 1999 9261).
-[^35]: The content of the General Tariff is not published in the AS or the SR. It may be accessed free of charge at the Federal Office for Customs and Border Security under: www.bazg.admin.ch > Dokumentation > Rechtsgrundlagen > Abgabenerhebung > Zolltarif. The content of the latest amendment may be accessed under: https://fedlex.data.admin.ch/eli/oc/2023/86 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^36]: The content of the General Tariff is not published in the AS or the SR. It may be accessed free of charge at the Federal Office for Customs and Border Security under: www.bazg.admin.ch > Dokumentation > Rechtsgrundlagen > Abgabenerhebung > Zolltariff.
+[^35]: The content of the General Tariff is not published in the AS or the SR. It may be accessed free of charge at the Federal Office for Customs and Border Security under: www.bazg.admin.ch/en > The FOCBS > Legal basis > Legal Foundation > Collection of charges > Customs tariff.
+[^36]: The content of the General Tariff is not published in the AS or the SR. It may be accessed free of charge at the Federal Office for Customs and Border Security under: www.bazg.admin.ch/en > The FOCBS > Legal basis > Legal Foundation > Collection of charges > Customs tariff.
