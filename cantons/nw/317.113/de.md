@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.113"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/235918/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13571"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Gebühren an der Hochschule Luzern,
 FH Zentralschweiz
 (Gebührenverordnung-HSLU)
-vom 14. Dezember 2012 (Stand 1. September 2013)
+vom 14. Dezember 2012 (Stand 1. März 2025)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 10 Absatz 2 der Zentralschweizer FachhochschulVereinbarung vom 15. September 20111),
@@ -61,7 +61,7 @@ Art. 3
 
 Gebühren für das Aufnahmeverfahren
 
-Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 200.– bis Fr. 900.–.
+Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 100.– bis Fr. 900.–. *
 1
 
 Bei einem Übergang vom Bachelor- zum Masterstudium innerhalb der
@@ -76,7 +76,9 @@ Die Gebühr für die Nachbearbeitung von Aufnahmegesuchen beträgt
 Departement der Hochschule Luzern.
 4
 
-Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet.
+Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet. Ausgenommen davon ist eine Rückerstattung bereits bezahlter Gebühren von
+ausländischen Studierenden, wenn diese ohne eigenes Verschulden
+nachgewiesenermassen kein Visum erhalten. *
 5
 
 Art. 4
@@ -100,9 +102,12 @@ Art. 5
 Gebühren im Bereich Weiterbildung
 
 Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von
-Fr. 300.– bis Fr. 50'000.– kostendeckend festgelegt.
+Fr. 0.– bis Fr. 50'000.– kostendeckend festgelegt. *
 1
 
+2
+
+317.113
 3 Prüfungs- und Diplomgebühren
 Art. 6
 
@@ -117,9 +122,6 @@ Masterprüfungen, pro Semester Fr. 150.–, insgesamt maximal
 Fr. 450.– (3 Semester), bzw. Fr. 600.– (4 Semester).
 1
 
-2
-
-317.113
 Die Verrechnung der Prüfungsgebühren erfolgt pauschal, unabhängig
 von den abgerechneten ECTS-Punkten.
 2
@@ -164,18 +166,18 @@ entspricht.
 Weitere Kosten, namentlich für Freifächer, Lehrmittel oder Arbeitsmaterialien, werden zusätzlich kostendeckend in Rechnung gestellt.
 3
 
+3
+
+317.113
 5 Übrige Gebühren
 Art. 8
 
 Administrative Gebühren
 
-In den Studiengebühren sind die administrativen Gebühren, namentlich für die HSLU-Card oder Fotokopien, nicht enthalten. Diese werden
-von der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet.
+In den Studiengebühren sind die administrativen Gebühren, namentlich für den Studierendenausweis oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor kostendeckend festgelegt
+und separat verrechnet. *
 1
 
-3
-
-317.113
 Art. 9
 
 Spezialangebote
@@ -217,6 +219,9 @@ Bei Nichtbezahlung der Gebühren kann die Hochschule Luzern ihre
 Leistungen verweigern, insbesondere die Validierung des Studierendenausweises oder die Fortsetzung des Studiums.
 3
 
+4
+
+317.113
 Art. 13
 
 Härtefälle
@@ -234,11 +239,8 @@ ein Gebührenerlass ausgeschlossen.
 
 3
 
-4
-
 Aufnahmegebühren können nicht erlassen werden.
 
-317.113
 7 Schlussbestimmungen
 Art. 14
 
@@ -302,6 +304,46 @@ totalrevidiert
 
 A 2013, 1364
 
+13.12.2024
+
+01.03.2025
+
+Art. 3 Abs. 1
+
+geändert
+
+2025-013
+
+13.12.2024
+
+01.03.2025
+
+Art. 3 Abs. 5
+
+geändert
+
+2025-013
+
+13.12.2024
+
+01.03.2025
+
+Art. 5 Abs. 1
+
+geändert
+
+2025-013
+
+13.12.2024
+
+01.03.2025
+
+Art. 8 Abs. 1
+
+geändert
+
+2025-013
+
 6
 
 317.113
@@ -327,6 +369,36 @@ Erstfassung
 
 A 2013, 1364
 
+Art. 3 Abs. 1
+
+13.12.2024
+
+01.03.2025
+
+geändert
+
+2025-013
+
+Art. 3 Abs. 5
+
+13.12.2024
+
+01.03.2025
+
+geändert
+
+2025-013
+
+Art. 5 Abs. 1
+
+13.12.2024
+
+01.03.2025
+
+geändert
+
+2025-013
+
 Titel 4
 
 04.07.2013
@@ -346,6 +418,16 @@ Art. 7a
 eingefügt
 
 A 2013, 1364
+
+Art. 8 Abs. 1
+
+13.12.2024
+
+01.03.2025
+
+geändert
+
+2025-013
 
 Art. 10
 
