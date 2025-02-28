@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/245342/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. August 2024)
+Vom 25. Mai 2004 (Stand 1. März 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 19861)
@@ -183,21 +183,30 @@ bbis)* vom Leiter oder von der Leiterin der Abteilung Gesundheitsversorgung:
 Betriebs- und Berufsausübungsbewilligungen sowie Bewilligungen von Zweigpraxen;
 2.
 Verfügungen gemäss der Heilmittel- und Betäubungsmittelgesetzgebung;
-3.
+3.*
 Verfügungen über die Zulassung bzw. Nichtzulassung von
 Leistungserbringern zur Tätigkeit zulasten der obligatorischen
-Krankenpflegeversicherung;
-4.
-Verfügungen und Anordnungen im Bereich der ambulanten
-Pflege (Spitex), der Langzeitpflege (Alters- und Pflegeheime)
-sowie in den übrigen Belangen im Zusammenhang mit dem
-Alter;
+Krankenpflegeversicherung.
+4.*
+…
 5.*
+…
+6.*
+…
+7.*
+…
+bter)* vom Leiter oder von der Leiterin der Abteilung Alter, Pflege und
+Suchthilfe:
+1.
+Verfügungen und Anordnungen im Bereich der ambulanten
+Pflege (Spitex) und der Langzeitpflege (Alters- und Pflegeheime), wie insbesondere Betriebsbewilligungen, sowie in den
+übrigen Belangen im Zusammenhang mit dem Alter;
+2.
 Verfügungen und Anordnungen im Zusammenhang mit Einzelfallanerkennungen für Solothurner und Solothurnerinnen
 mit ausserkantonalem Heimaufenthalt;
-6.*
+3.
 Verfügungen und Anordnungen im Suchtbereich;
-7.*
+4.
 Verfügungen und Anordnungen im Zusammenhang mit dem
 Vollzug der Ausbildungsverpflichtung und der Gewährung
 von Beiträgen für Ausbildungsleistungen gemäss dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (EG Ausbildungsfördergesetz
@@ -224,12 +233,6 @@ Bewilligungen für ärztliche Verschreibung von Heroin;
 6.*
 Bewilligungen zur Behandlung betäubungsmittelabhängiger
 Personen mit Betäubungsmitteln.
-cbis)* vom für das Bewilligungswesen zuständigen Sachbearbeiter oder
-von der für das Bewilligungswesen zuständigen Sachbearbeiterin:
-1.
-Mitteilungen betreffend die Tätigkeitsaufnahme von 90-TageDienstleistenden;
-2.*
-Mitteilungen betreffend die Tätigkeitsaufnahme von auskunfts- und meldepflichtigen Personen.
 1)
 2)
 
@@ -239,6 +242,12 @@ BGS 811.17.
 BGS 111.1.
 
 122.218
+cbis)* vom für das Bewilligungswesen zuständigen Sachbearbeiter oder
+von der für das Bewilligungswesen zuständigen Sachbearbeiterin:
+1.
+Mitteilungen betreffend die Tätigkeitsaufnahme von 90-TageDienstleistenden;
+2.*
+Mitteilungen betreffend die Tätigkeitsaufnahme von auskunfts- und meldepflichtigen Personen.
 cter)* vom Leiter oder von der Leiterin der Abteilung Lebensmittelkontrolle:
 1.*
 Bewilligungen für Fumoirs;
@@ -279,27 +288,25 @@ und Schulzahnpflege;
 1novies.* Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement zuständig ist;
 2.*
 …
-3.*
-Beschwerdeentscheide nach der Lebensmittelgesetzgebung;
-4.*
-Beschwerdeentscheide im Bereich der Sozialhilfe;
-5.*
-…
-6.*
-Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe
-a des Justizvollzugsgesetzes2);
 1)
-2)
 
 SR 814.711.
-BGS 331.11.
 
 5
 
 122.218
-7.*
+3.*
+4.*
+5.*
+6.*
 
-Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei3);
+Beschwerdeentscheide nach der Lebensmittelgesetzgebung;
+Beschwerdeentscheide im Bereich der Sozialhilfe;
+…
+Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe
+a des Justizvollzugsgesetzes1);
+7.*
+Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei2);
 8.*
 Aufsichtsbeschwerdeentscheide, für welche das Departement
 zuständig ist;
@@ -353,6 +360,15 @@ betreffen;
 11.* …
 12.* Opferhilfe;
 13.* …
+1)
+2)
+
+6
+
+BGS 331.11.
+BGS 511.11.
+
+122.218
 gbis)* vom Leiter oder von der Leiterin der Abteilung Gesellschaftsfragen
 Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
@@ -361,35 +377,12 @@ die Prävention, insbesondere Gewaltprävention;
 die Integration, mit Ausnahme von Verfügungen und Anordnungen, welche die Deutsch-Integrationskurse betreffen;
 3.*
 die Familie;
-3)
-
-6
-
-BGS 511.11.
-
-122.218
-h)*
-i)*
-
-j)*
-
-jbis)*
-k)*
-l)*
-
-lbis)*
-
-lter)*
-
-m)*
-n)*
-o)*
-
 4.*
 die Jugendhilfe und -förderung;
 5.*
 die Gleichstellung, soweit nicht an die Oberämter delegiert.
-…
+h)* …
+i)*
 vom Leiter oder von der Leiterin der Abteilung Soziale Leistungen
 Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
@@ -404,6 +397,7 @@ Asyl und Flüchtlinge;
 die Familienergänzungsleistungen;
 6.*
 den Kindes- und Erwachsenenschutz.
+j)*
 vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
 die Alimentenbevorschussung und das Alimenteninkasso;
@@ -415,8 +409,10 @@ die Alimentenbevorschussung und das Alimenteninkasso;
 Vollstreckungen;
 5.*
 …
+jbis)* …
+k)*
 …
-…
+l)*
 vom Chef oder von der Chefin des Migrationsamtes:
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -433,7 +429,7 @@ des Amtes zugewiesenen Verrichtungen;
 …
 7.*
 …
-von den Leitern oder Leiterinnen der Abteilungen und vom Leiter
+lbis)* von den Leitern oder Leiterinnen der Abteilungen und vom Leiter
 oder von der Leiterin Rechtsdienst des Migrationsamtes
 1.
 Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer und nach der Asylgesetzgebung;
@@ -442,18 +438,31 @@ Verfügungen nach der Gesetzgebung über die Ausweise für
 Schweizerische Staatsangehörige;
 3.*
 Verfügungen im Zusammenhang mit dem Vollzug der strafrechtlichen Landesverweisung.
+
+7
+
+122.218
+lter)*
+
+m)*
+n)*
+o)*
+p)*
+
+q)*
+
+r)*
+
+s)*
+
+2
+
 vom Verwaltungsjuristen oder von der Verwaltungsjuristin des Migrationsamtes
 1.
 Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer.
 …
 …
 …
-
-7
-
-122.218
-p)*
-
 vom Chef oder von der Chefin Amt für Justizvollzug
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -479,14 +488,6 @@ vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
 1.
 Bewilligungen für private Sicherheitsdienstleistungen.
 
-q)*
-
-r)*
-
-s)*
-
-2
-
 …*
 
 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
@@ -503,12 +504,23 @@ b)* …
 c)*
 …
 d)* …
+
+1)
+
+8
+
+BGS 331.11.
+
+122.218
 e)*
+
+f)*
+
 vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
 1.
 Genehmigung der öffentlich-rechtlichen Verträge über die
 Bildung von Schulkreisen und der öffentlich-rechtlichen Verträge zur Führung einzelner Schulstufen und Fächer ohne
-Schulkreisbildung (§§ 13 Abs. 4 und 15 Abs. 2 Volksschulgesetz [VSG] vom 26. Januar 20222)) sowie Genehmigung der
+Schulkreisbildung (§§ 13 Abs. 4 und 15 Abs. 2 Volksschulgesetz [VSG] vom 26. Januar 20221)) sowie Genehmigung der
 kommunalen Schulordnungen (§ 74 Abs. 2 Bst. e VSG);
 2.
 Aufnahme in das kantonale Spezialangebot Verhalten (§ 31
@@ -516,21 +528,9 @@ Abs. 4 VSG);
 3.
 Einzelbeschulungen zu Hause nach einem Spitalaufenthalt
 (§ 33 Abs. 3 VSG);
-1)
-2)
-
-8
-
-BGS 331.11.
-BGS 413.111.
-
-122.218
 4.
-5.
-
-f)*
-
 Anordnung von Sonderschulmassnahmen (§ 35 Abs. 2 VSG);
+5.
 Bewilligung zur beschleunigten Absolvierung der Schulpflicht
 (§ 45 Abs. 4 VSG);
 6.
@@ -546,17 +546,17 @@ pädagogische und pädagogisch-therapeutische Tätigkeiten
 Erteilung und Entzug der Bewilligungen für Privatschulen und
 Privatunterricht (§§ 99, 100, 104 und 105 VSG);
 10.
-Ausstellung von Gleichwertigkeitsanerkennungen (§ 33 Volksschulverordnung [VSV] vom 5. September 20221));
+Ausstellung von Gleichwertigkeitsanerkennungen (§ 33 Volksschulverordnung [VSV] vom 5. September 20222));
 11.
 Beschwerdeentscheide, die das Departement dem Volksschulamt zur Erledigung zuweist;
 12.
 Beurlaubung von Lehrpersonen (§ 344 Gesamtarbeitsvertrag
-[GAV] vom 25. Oktober 20042)).
+[GAV] vom 25. Oktober 20043)).
 vom Leiter oder von der Leiterin der Abteilung Berufsschulen des
 Amtes für Berufsbildung, Mittel- und Hochschulen:
 1.
 Verfügungen und Anordnungen im Zusammenhang mit der
-bedarfsgerechten Erhöhung der Anzahl Ausbildungsabschlüsse in Pflege an der Höheren Fachschule Olten und der Gewährung von Ausbildungsbeiträgen gemäss dem EG Ausbildungsfördergesetz Pflege3).
+bedarfsgerechten Erhöhung der Anzahl Ausbildungsabschlüsse in Pflege an der Höheren Fachschule Olten und der Gewährung von Ausbildungsbeiträgen gemäss dem EG Ausbildungsfördergesetz Pflege4).
 
 2.2.4. Geschäftskreis des Finanzdepartementes
 § 6
@@ -570,24 +570,12 @@ Entscheide über Vergütungen von Sachschäden an privaten
 Fahrzeugen;
 2.
 Beschwerdeentscheide betreffend Gebührenforderungen;
-3.*
-Zulassung zur Prüfung von Fachpersonen der Amtschreibereien.
-b)* …
-c)*
-vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
-1.
-Genehmigung von Steuerreglementen der Gemeinden.
-d)* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
-1.
-Erlass von Steuern und Gebühren.
-e)*
-vom Chef oder von der Chefin des Amtes für Finanzen
-1.
-Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 1)
 2)
 3)
+4)
 
+BGS 413.111.
 BGS 413.121.1.
 BGS 126.3.
 BGS 811.17.
@@ -595,10 +583,27 @@ BGS 811.17.
 9
 
 122.218
+3.*
+b)*
+c)*
+d)*
+e)*
 f)*
 
 g)*
 
+Zulassung zur Prüfung von Fachpersonen der Amtschreibereien.
+
+…
+vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
+1.
+Genehmigung von Steuerreglementen der Gemeinden.
+vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementssekretär oder von der Departementssekretärin:
+1.
+Erlass von Steuern und Gebühren.
+vom Chef oder von der Chefin des Amtes für Finanzen
+1.
+Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
 1.
 die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83
@@ -636,22 +641,6 @@ b)* vom Departementssekretär oder von der Departementssekretärin
 oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
 1.*
 Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung. Verfügungen nach der Jagd- und Fischereigesetzgebung können auch vom Leiter oder von der Leiterin der Abteilung Jagd und Fischerei unterzeichnet werden.
-c)*
-vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
-oder vom Kantonsoberförster oder von der Kantonsoberförsterin
-oder vom Kreisförster oder von der Kreisförsterin:
-1.
-Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
-d)* vom Departementssekretär oder von der Departementssekretärin,
-vom Amtsvorsteher oder von der Amtsvorsteherin:
-1.
-Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
-2.
-Verfügungen nach der Landwirtschaftsgesetzgebung.
-e)*
-vom Kantonstierarzt oder von der Kantonstierärztin:
-1.
-Erteilung der Viehhandelspatente;
 1)
 
 10
@@ -659,8 +648,11 @@ Erteilung der Viehhandelspatente;
 SR 211.412.11.
 
 122.218
-2.*
-3.
+c)*
+
+d)*
+
+e)*
 
 f)*
 
@@ -668,7 +660,23 @@ g)
 
 h)*
 
+vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
+oder vom Kantonsoberförster oder von der Kantonsoberförsterin
+oder vom Kreisförster oder von der Kreisförsterin:
+1.
+Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
+vom Departementssekretär oder von der Departementssekretärin,
+vom Amtsvorsteher oder von der Amtsvorsteherin:
+1.
+Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
+2.
+Verfügungen nach der Landwirtschaftsgesetzgebung.
+vom Kantonstierarzt oder von der Kantonstierärztin:
+1.
+Erteilung der Viehhandelspatente;
+2.*
 …
+3.
 Erteilung der Fähigkeitsausweise für Bieneninspektoren und
 Bieneninspektorinnen;
 4.
@@ -712,9 +720,16 @@ In Begnadigungssachen
 Empfehlungen zum Rückzug eines Gesuches;
 2.
 Entscheide über die aufschiebende Wirkung eines Gesuches;
+11
+
+122.218
 3.
-verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein Nichteintretensentscheid zu fällen ist.
 c)
+
+d)
+e)*
+
+verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein Nichteintretensentscheid zu fällen ist.
 In Rechtsanwalts- und Notariatssachen
 1.
 Verfügungen nach der Juristischen Prüfungsverordnung;
@@ -725,13 +740,7 @@ Bewilligungen nach § 10 Absatz 2 des Anwaltsgesetzes;
 4.
 Verfügungen über die Entbindung von Notaren von der
 Schweigepflicht.
-d)
 Verfügungen nach der Verordnung über die juristische Grundausbildung;
-11
-
-122.218
-e)*
-
 Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
 
 3. Schlussbestimmungen
@@ -2985,10 +2994,32 @@ Inkrafttreten
 18.06.2024
 18.06.2024
 18.06.2024
+09.12.2024
 
 01.07.2024
 01.07.2024
 01.07.2024
+01.03.2025
+
+09.12.2024
+
+01.03.2025
+
+09.12.2024
+
+01.03.2025
+
+09.12.2024
+
+01.03.2025
+
+09.12.2024
+
+01.03.2025
+
+09.12.2024
+
+01.03.2025
 
 Element
 § 4 Abs. 1, i), 6.
@@ -3024,6 +3055,17 @@ Element
 § 5 Abs. 1, e)
 § 5 Abs. 1, f)
 § 7ter
+§ 4 Abs. 1, bbis),
+3.
+§ 4 Abs. 1, bbis),
+4.
+§ 4 Abs. 1, bbis),
+5.
+§ 4 Abs. 1, bbis),
+6.
+§ 4 Abs. 1, bbis),
+7.
+§ 4 Abs. 1, bter)
 
 Änderung
 eingefügt
@@ -3090,10 +3132,32 @@ GS 2024, 15
 geändert
 eingefügt
 eingefügt
+geändert
 
 GS 2024, 15
 GS 2024, 15
 GS 2024, 15
+GS 2024, 46
+
+aufgehoben
+
+GS 2024, 46
+
+aufgehoben
+
+GS 2024, 46
+
+aufgehoben
+
+GS 2024, 46
+
+aufgehoben
+
+GS 2024, 46
+
+eingefügt
+
+GS 2024, 46
 
 21
 
@@ -3141,14 +3205,13 @@ Element
 § 4 Abs. 1, b)
 § 4 Abs. 1, bbis)
 § 4 Abs. 1, bbis),
+3.
+§ 4 Abs. 1, bbis),
+4.
+§ 4 Abs. 1, bbis),
 5.
 § 4 Abs. 1, bbis),
-6.
-§ 4 Abs. 1, bbis),
-6.
-§ 4 Abs. 1, bbis),
-7.
-§ 4 Abs. 1, c), 1.
+5.
 
 22
 
@@ -3308,11 +3371,11 @@ GS 2021, 47
 
 25.10.2021
 25.10.2021
-06.06.2023
+09.12.2024
 
 01.01.2022
 01.01.2022
-01.10.2023
+01.03.2025
 
 aufgehoben
 eingefügt
@@ -3320,42 +3383,46 @@ geändert
 
 GS 2021, 47
 GS 2021, 47
-GS 2023, 20
+GS 2024, 46
+
+09.12.2024
+
+01.03.2025
+
+aufgehoben
+
+GS 2024, 46
 
 06.06.2023
 
 01.10.2023
 
-eingefügt
+geändert
 
 GS 2023, 20
 
-18.06.2024
+09.12.2024
 
-01.07.2024
+01.03.2025
 
-geändert
+aufgehoben
 
-GS 2024, 15
-
-18.06.2024
-
-01.07.2024
-
-eingefügt
-
-GS 2024, 15
-
-22.12.2015
-
-01.03.2016
-
-geändert
-
-GS 2015, 61
+GS 2024, 46
 
 122.218
 Element
+§ 4 Abs. 1, bbis),
+6.
+§ 4 Abs. 1, bbis),
+6.
+§ 4 Abs. 1, bbis),
+6.
+§ 4 Abs. 1, bbis),
+7.
+§ 4 Abs. 1, bbis),
+7.
+§ 4 Abs. 1, bter)
+§ 4 Abs. 1, c), 1.
 § 4 Abs. 1, c),
 1bis.
 § 4 Abs. 1, c),
@@ -3398,29 +3465,65 @@ Element
 1novies.
 § 4 Abs. 1, d),
 2.
-§ 4 Abs. 1, d),
-2.
-§ 4 Abs. 1, d),
-3.
-§ 4 Abs. 1, d),
-3.
-§ 4 Abs. 1, d),
-3.
-§ 4 Abs. 1, d),
-4.
-§ 4 Abs. 1, d),
-5.
 
 Beschluss
-30.04.2019
+06.06.2023
 
 Inkrafttreten
-01.09.2019
+01.10.2023
 
 Änderung
 eingefügt
 
 GS Fundstelle
+GS 2023, 20
+
+18.06.2024
+
+01.07.2024
+
+geändert
+
+GS 2024, 15
+
+09.12.2024
+
+01.03.2025
+
+aufgehoben
+
+GS 2024, 46
+
+18.06.2024
+
+01.07.2024
+
+eingefügt
+
+GS 2024, 15
+
+09.12.2024
+
+01.03.2025
+
+aufgehoben
+
+GS 2024, 46
+
+09.12.2024
+22.12.2015
+30.04.2019
+
+01.03.2025
+01.03.2016
+01.09.2019
+
+eingefügt
+geändert
+eingefügt
+
+GS 2024, 46
+GS 2015, 61
 GS 2019, 8
 
 30.04.2019
@@ -3582,12 +3685,76 @@ eingefügt
 
 GS 2012, 1
 
+23
+
+122.218
+Element
+§ 4 Abs. 1, d),
+2.
+§ 4 Abs. 1, d),
+3.
+§ 4 Abs. 1, d),
+3.
+§ 4 Abs. 1, d),
+3.
+§ 4 Abs. 1, d),
+4.
+§ 4 Abs. 1, d),
+5.
+§ 4 Abs. 1, d),
+5.
+§ 4 Abs. 1, d),
+6.
+§ 4 Abs. 1, d),
+7.
+§ 4 Abs. 1, d),
+8.
+§ 4 Abs. 1, d),
+9.
+§ 4 Abs. 1, dbis)
+§ 4 Abs. 1, dbis)
+§ 4 Abs. 1, dter)
+§ 4 Abs. 1, dter)
+§ 4 Abs. 1, dter),
+1.
+§ 4 Abs. 1, dter),
+1bis.
+§ 4 Abs. 1, dter),
+2.
+§ 4 Abs. 1, dter),
+2bis.
+§ 4 Abs. 1, dter),
+2ter.
+§ 4 Abs. 1, dter),
+2quater.
+§ 4 Abs. 1, dter),
+2quinquies.
+§ 4 Abs. 1, dter),
+2sexies.
+§ 4 Abs. 1, dter),
+3.
+§ 4 Abs. 1, dter),
+3bis.
+§ 4 Abs. 1, dter),
+4.
+§ 4 Abs. 1, dter),
+5.
+§ 4 Abs. 1, e)
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, f)
+
+24
+
+Beschluss
 22.12.2015
 
+Inkrafttreten
 01.03.2016
 
+Änderung
 aufgehoben
 
+GS Fundstelle
 GS 2015, 61
 
 17.01.2012
@@ -3630,75 +3797,12 @@ eingefügt
 
 GS 2017, 60
 
-23
-
-122.218
-Element
-§ 4 Abs. 1, d),
-5.
-§ 4 Abs. 1, d),
-6.
-§ 4 Abs. 1, d),
-7.
-§ 4 Abs. 1, d),
-8.
-§ 4 Abs. 1, d),
-9.
-§ 4 Abs. 1, dbis)
-§ 4 Abs. 1, dbis)
-§ 4 Abs. 1, dter)
-§ 4 Abs. 1, dter)
-§ 4 Abs. 1, dter),
-1.
-§ 4 Abs. 1, dter),
-1bis.
-§ 4 Abs. 1, dter),
-2.
-§ 4 Abs. 1, dter),
-2bis.
-§ 4 Abs. 1, dter),
-2ter.
-§ 4 Abs. 1, dter),
-2quater.
-§ 4 Abs. 1, dter),
-2quinquies.
-§ 4 Abs. 1, dter),
-2sexies.
-§ 4 Abs. 1, dter),
-3.
-§ 4 Abs. 1, dter),
-3bis.
-§ 4 Abs. 1, dter),
-4.
-§ 4 Abs. 1, dter),
-5.
-§ 4 Abs. 1, e)
-§ 4 Abs. 1, f)
-§ 4 Abs. 1, f)
-§ 4 Abs. 1, f)
-§ 4 Abs. 1, f), 2.
-§ 4 Abs. 1, f), 3.
-§ 4 Abs. 1, g)
-§ 4 Abs. 1, g)
-§ 4 Abs. 1, g)
-§ 4 Abs. 1, g)
-§ 4 Abs. 1, g),
-1.
-§ 4 Abs. 1, g),
-1.
-
-24
-
-Beschluss
 25.10.2021
 
-Inkrafttreten
 01.01.2022
 
-Änderung
 aufgehoben
 
-GS Fundstelle
 GS 2021, 47
 
 25.10.2021
@@ -3848,58 +3952,30 @@ GS 2017, 60
 06.06.2006
 12.07.2005
 21.03.2011
-25.10.2021
-21.03.2011
-21.03.2011
-06.06.2006
-21.03.2011
-19.08.2014
-25.10.2021
-21.03.2011
 
 01.08.2006
 01.08.2005
 01.07.2011
-01.01.2022
-01.07.2011
-01.07.2011
-01.08.2006
-01.07.2011
-01.12.2014
-01.01.2022
-01.07.2011
 
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 
 GS 2011,6
-GS 2021, 47
-GS 2011,6
-GS 2011,6
-GS 2011,6
-GS 2014, 30
-GS 2021, 47
-GS 2011,6
-
-19.08.2014
-
-01.12.2014
-
-aufgehoben
-
-GS 2014, 30
 
 122.218
 Element
+§ 4 Abs. 1, f)
+§ 4 Abs. 1, f), 2.
+§ 4 Abs. 1, f), 3.
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, g)
+§ 4 Abs. 1, g),
+1.
+§ 4 Abs. 1, g),
+1.
 § 4 Abs. 1, g),
 2.
 § 4 Abs. 1, g),
@@ -3942,29 +4018,60 @@ Element
 9quinquies.
 § 4 Abs. 1, g),
 10.
-§ 4 Abs. 1, g),
-10.
-§ 4 Abs. 1, g),
-11.
-§ 4 Abs. 1, g),
-11.
-§ 4 Abs. 1, g),
-12.
-§ 4 Abs. 1, g),
-13.
-§ 4 Abs. 1, g),
-13.
 
 Beschluss
+25.10.2021
+21.03.2011
+21.03.2011
+06.06.2006
+21.03.2011
+19.08.2014
+25.10.2021
 21.03.2011
 
 Inkrafttreten
+01.01.2022
+01.07.2011
+01.07.2011
+01.08.2006
+01.07.2011
+01.12.2014
+01.01.2022
 01.07.2011
 
 Änderung
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 2021, 47
+GS 2011,6
+GS 2011,6
+GS 2011,6
+GS 2014, 30
+GS 2021, 47
+GS 2011,6
+
+19.08.2014
+
+01.12.2014
+
+aufgehoben
+
+GS 2014, 30
+
+21.03.2011
+
+01.07.2011
+
+geändert
+
 GS 2011,6
 
 25.10.2021
@@ -4127,12 +4234,76 @@ eingefügt
 
 GS 2011,6
 
+25
+
+122.218
+Element
+§ 4 Abs. 1, g),
+10.
+§ 4 Abs. 1, g),
+11.
+§ 4 Abs. 1, g),
+11.
+§ 4 Abs. 1, g),
+12.
+§ 4 Abs. 1, g),
+13.
+§ 4 Abs. 1, g),
+13.
+§ 4 Abs. 1, gbis)
+§ 4 Abs. 1, gbis)
+§ 4 Abs. 1, gbis),
+1.
+§ 4 Abs. 1, gbis),
+2.
+§ 4 Abs. 1, gbis),
+2.
+§ 4 Abs. 1, gbis),
+3.
+§ 4 Abs. 1, gbis),
+4.
+§ 4 Abs. 1, gbis),
+5.
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, h)
+§ 4 Abs. 1, h),
+1.
+§ 4 Abs. 1, h),
+2.
+§ 4 Abs. 1, h),
+3.
+§ 4 Abs. 1, h),
+4.
+§ 4 Abs. 1, h),
+5.
+§ 4 Abs. 1, h),
+5.
+§ 4 Abs. 1, h),
+6.
+§ 4 Abs. 1, h),
+6.
+§ 4 Abs. 1, h),
+6.
+§ 4 Abs. 1, h),
+7.
+§ 4 Abs. 1, h),
+7.
+
+26
+
+Beschluss
 19.08.2014
 
+Inkrafttreten
 01.12.2014
 
+Änderung
 aufgehoben
 
+GS Fundstelle
 GS 2014, 30
 
 21.03.2011
@@ -4175,82 +4346,18 @@ aufgehoben
 
 GS 2015, 61
 
-25
-
-122.218
-Element
-§ 4 Abs. 1, gbis)
-§ 4 Abs. 1, gbis)
-§ 4 Abs. 1, gbis),
-1.
-§ 4 Abs. 1, gbis),
-2.
-§ 4 Abs. 1, gbis),
-2.
-§ 4 Abs. 1, gbis),
-3.
-§ 4 Abs. 1, gbis),
-4.
-§ 4 Abs. 1, gbis),
-5.
-§ 4 Abs. 1, h)
-§ 4 Abs. 1, h)
-§ 4 Abs. 1, h)
-§ 4 Abs. 1, h)
-§ 4 Abs. 1, h)
-§ 4 Abs. 1, h),
-1.
-§ 4 Abs. 1, h),
-2.
-§ 4 Abs. 1, h),
-3.
-§ 4 Abs. 1, h),
-4.
-§ 4 Abs. 1, h),
-5.
-§ 4 Abs. 1, h),
-5.
-§ 4 Abs. 1, h),
-6.
-§ 4 Abs. 1, h),
-6.
-§ 4 Abs. 1, h),
-6.
-§ 4 Abs. 1, h),
-7.
-§ 4 Abs. 1, h),
-7.
-§ 4 Abs. 1, h),
-8.
-§ 4 Abs. 1, h),
-9.
-§ 4 Abs. 1, h),
-10.
-§ 4 Abs. 1, h),
-11.
-§ 4 Abs. 1, h),
-12.
-§ 4 Abs. 1, h),
-13.
-
-26
-
-Beschluss
 19.08.2014
 25.10.2021
 25.10.2021
 
-Inkrafttreten
 01.12.2014
 01.01.2022
 01.01.2022
 
-Änderung
 eingefügt
 geändert
 geändert
 
-GS Fundstelle
 GS 2014, 30
 GS 2021, 47
 GS 2021, 47
@@ -4402,56 +4509,20 @@ aufgehoben
 
 GS 2014, 30
 
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
 122.218
 Element
+§ 4 Abs. 1, h),
+8.
+§ 4 Abs. 1, h),
+9.
+§ 4 Abs. 1, h),
+10.
+§ 4 Abs. 1, h),
+11.
+§ 4 Abs. 1, h),
+12.
+§ 4 Abs. 1, h),
+13.
 § 4 Abs. 1, h),
 14.
 § 4 Abs. 1, h),
@@ -4494,29 +4565,65 @@ Element
 § 4 Abs. 1, l), 4.
 § 4 Abs. 1, l), 4.
 § 4 Abs. 1, l), 4.
-§ 4 Abs. 1, l), 5.
-§ 4 Abs. 1, l), 5.
-§ 4 Abs. 1, l), 6.
-§ 4 Abs. 1, l), 6.
-§ 4 Abs. 1, l), 7.
-§ 4 Abs. 1, l), 7.
-§ 4 Abs. 1, lbis)
-§ 4 Abs. 1, lbis),
-2.
-§ 4 Abs. 1, lbis),
-3.
-§ 4 Abs. 1, lter)
 
 Beschluss
-22.12.2015
+21.03.2011
 
 Inkrafttreten
-01.03.2016
+01.07.2011
 
 Änderung
-eingefügt
+aufgehoben
 
 GS Fundstelle
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+22.12.2015
+
+01.03.2016
+
+eingefügt
+
 GS 2015, 61
 
 22.12.2015
@@ -4589,14 +4696,6 @@ GS 2017, 60
 21.09.2010
 05.04.2011
 14.01.2014
-21.09.2010
-14.01.2014
-21.09.2010
-14.01.2014
-21.09.2010
-06.05.2013
-14.01.2014
-21.03.2017
 
 01.08.2006
 01.07.2011
@@ -4628,14 +4727,6 @@ GS 2017, 60
 01.01.2011
 01.07.2011
 01.04.2014
-01.01.2011
-01.04.2014
-01.01.2011
-01.04.2014
-01.01.2011
-01.01.2012
-01.04.2014
-01.06.2017
 
 geändert
 geändert
@@ -4667,14 +4758,6 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
 
 GS 2011,6
 GS 2021, 47
@@ -4703,32 +4786,23 @@ GS 2014, 1
 GS 2014, 1
 GS 2011,12
 GS 2014, 1
-GS 2014, 1
-GS 2014, 1
-GS 2013, 13
-GS 2014, 1
-GS 2017, 11
-
-21.03.2017
-
-01.06.2017
-
-eingefügt
-
-GS 2017, 11
-
-14.01.2014
-
-01.04.2014
-
-eingefügt
-
-GS 2014, 1
 
 27
 
 122.218
 Element
+§ 4 Abs. 1, l), 5.
+§ 4 Abs. 1, l), 5.
+§ 4 Abs. 1, l), 6.
+§ 4 Abs. 1, l), 6.
+§ 4 Abs. 1, l), 7.
+§ 4 Abs. 1, l), 7.
+§ 4 Abs. 1, lbis)
+§ 4 Abs. 1, lbis),
+2.
+§ 4 Abs. 1, lbis),
+3.
+§ 4 Abs. 1, lter)
 § 4 Abs. 1, m)
 § 4 Abs. 1, n)
 § 4 Abs. 1, n)
@@ -4769,40 +4843,73 @@ Element
 3.
 § 5 Abs. 1, b),
 4.
-§ 5 Abs. 1, b),
-4.
-§ 5 Abs. 1, b),
-6.
-§ 5 Abs. 1, b),
-7.
-§ 5 Abs. 1, b),
-8.
-§ 5 Abs. 1, b),
-9.
-§ 5 Abs. 1, b),
-9.
 
 28
 
 Beschluss
 21.09.2010
+14.01.2014
+21.09.2010
+14.01.2014
+21.09.2010
+06.05.2013
+14.01.2014
+21.03.2017
+
+Inkrafttreten
+01.01.2011
+01.04.2014
+01.01.2011
+01.04.2014
+01.01.2011
+01.01.2012
+01.04.2014
+01.06.2017
+
+Änderung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2014, 1
+GS 2014, 1
+GS 2013, 13
+GS 2014, 1
+GS 2017, 11
+
+21.03.2017
+
+01.06.2017
+
+eingefügt
+
+GS 2017, 11
+
+14.01.2014
+21.09.2010
 13.12.2011
 14.01.2014
 13.12.2011
 
-Inkrafttreten
+01.04.2014
 01.01.2011
 01.04.2012
 01.04.2014
 01.04.2012
 
-Änderung
+eingefügt
 aufgehoben
 geändert
 aufgehoben
 geändert
 
-GS Fundstelle
+GS 2014, 1
 GS 2011, 66
 GS 2014, 1
 GS 2011, 66
@@ -4944,56 +5051,20 @@ geändert
 
 -
 
-20.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016, 30
-
-21.03.2011
-
-01.07.2011
-
-aufgehoben
-
-GS 2011,6
-
-20.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016, 30
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
-20.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016, 30
-
 122.218
 Element
+§ 5 Abs. 1, b),
+4.
+§ 5 Abs. 1, b),
+6.
+§ 5 Abs. 1, b),
+7.
+§ 5 Abs. 1, b),
+8.
+§ 5 Abs. 1, b),
+9.
+§ 5 Abs. 1, b),
+9.
 § 5 Abs. 1, b),
 10.
 § 5 Abs. 1, b),
@@ -5036,29 +5107,65 @@ Element
 1.
 § 7 Abs. 1, a),
 2.
-§ 7 Abs. 1, a),
-4.
-§ 7 Abs. 1, a),
-5.
-§ 7 Abs. 1, a),
-5.
-§ 7 Abs. 1, a),
-6.
-§ 7 Abs. 1, a),
-6.
-§ 7 Abs. 1, a),
-6.
 
 Beschluss
-01.04.2008
+20.09.2016
 
 Inkrafttreten
-01.08.2008
+01.01.2017
 
 Änderung
-eingefügt
+geändert
 
 GS Fundstelle
+GS 2016, 30
+
+21.03.2011
+
+01.07.2011
+
+aufgehoben
+
+GS 2011,6
+
+20.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016, 30
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+20.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016, 30
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
 -
 
 01.04.2008
@@ -5217,12 +5324,67 @@ geändert
 
 GS 2012, 68
 
+29
+
+122.218
+Element
+§ 7 Abs. 1, a),
+4.
+§ 7 Abs. 1, a),
+5.
+§ 7 Abs. 1, a),
+5.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+7.
+§ 7 Abs. 1, a),
+7.
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, b),
+1.
+§ 7 Abs. 1, b),
+1.
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, e),
+2.
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, f), 1.
+§ 7 Abs. 1, f), 2.
+§ 7 Abs. 1, g),
+2.
+§ 7 Abs. 1, g),
+3.
+§ 7 Abs. 1, g),
+3.
+§ 7 Abs. 1, g),
+4.
+§ 7 Abs. 1, h)
+Titel 2.2.6.
+§ 7bis
+§ 7bis Abs. 1, e)
+§ 7bis Abs. 1, e)
+§ 7ter
+
+30
+
+Beschluss
 21.03.2011
 
+Inkrafttreten
 01.07.2011
 
+Änderung
 aufgehoben
 
+GS Fundstelle
 GS 2011,6
 
 06.06.2006
@@ -5265,55 +5427,12 @@ aufgehoben
 
 GS 2015, 48
 
-29
-
-122.218
-Element
-§ 7 Abs. 1, a),
-7.
-§ 7 Abs. 1, a),
-7.
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, b),
-1.
-§ 7 Abs. 1, b),
-1.
-§ 7 Abs. 1, c)
-§ 7 Abs. 1, d)
-§ 7 Abs. 1, e)
-§ 7 Abs. 1, e),
-2.
-§ 7 Abs. 1, f)
-§ 7 Abs. 1, f), 1.
-§ 7 Abs. 1, f), 2.
-§ 7 Abs. 1, g),
-2.
-§ 7 Abs. 1, g),
-3.
-§ 7 Abs. 1, g),
-3.
-§ 7 Abs. 1, g),
-4.
-§ 7 Abs. 1, h)
-Titel 2.2.6.
-§ 7bis
-§ 7bis Abs. 1, e)
-§ 7bis Abs. 1, e)
-§ 7ter
-
-30
-
-Beschluss
 14.01.2014
 
-Inkrafttreten
 01.04.2014
 
-Änderung
 eingefügt
 
-GS Fundstelle
 GS 2014, 1
 
 22.09.2015
