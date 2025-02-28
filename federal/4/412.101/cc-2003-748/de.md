@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2003-748-20240701-de-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2003-748-20250301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Berufsbildung
 
 (Berufsbildungsverordnung, BBV)
 
-vom 19. November 2003 (Stand am 1. Juli 2024)
+vom 19. November 2003 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -717,9 +717,9 @@ Beiträge für Bildungsgänge höherer Fachschulen werden nur gewährt, wenn:
 
 ###### Art. 66 …[^32]
 
-<sup>1</sup> Das SBFI erlässt Richtlinien über die Gesuchstellung, die Budgetierung und die Abrechnung von Vorhaben nach den Artikeln 54–56 BBG.
+<sup>1</sup> Das SBFI erlässt Richtlinien über die Gesuchstellung, den Beizug von Expertinnen und Experten, die Budgetierung und die Abrechnung von Vorhaben nach den Artikeln 54–56 BBG.[^33]
 
-<sup>2</sup> Es unterbreitet die Gesuche der eidgenössischen Berufsbildungskommission zur Beurteilung. Bei Projekten nach Artikel 54 BBG gilt für die Unterbreitung eine Mindestgrenze der Projektkosten von 250 000 Franken.
+<sup>2</sup> ...[^34]
 
 <sup>3</sup>
 
@@ -738,7 +738,7 @@ Für ein Projekt nach Artikel 54 BBG legt das SBFI in der Verfügung zusätzlich
 - b. Anschluss- und Umsetzungsmassnahmen;
 - c. die Information über die Ergebnisse und deren Verbreitung.
 
-## 6. Abschnitt:[^33] Beiträge an Absolventinnen und Absolventen von vorbereitenden Kursen (Art. 56a und 56b BBG)
+## 6. Abschnitt:[^35] Beiträge an Absolventinnen und Absolventen von vorbereitenden Kursen (Art. 56a und 56b BBG)
 
 ###### Art. 66a Beitragsgesuche und Zeitpunkte
 
@@ -812,7 +812,7 @@ Das SBFI richtet Teilbeiträge aus, wenn:
 
 <sup>3</sup> Es richtet Beiträge ausschliesslich an Teilnehmerinnen und Teilnehmer aus.
 
-<sup>4</sup> Trifft innerhalb der Frist gemäss Artikel 66*d* Absatz 1 Buchstabe b Ziffer 2 keine Verfügung über Bestehen oder Nichtbestehen der absolvierten eidgenössischen Berufsprüfung oder eidgenössischen höheren Fachprüfung ein, so wird der ausbezahlte Betrag zur Rückzahlung fällig. Es gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^34].
+<sup>4</sup> Trifft innerhalb der Frist gemäss Artikel 66*d* Absatz 1 Buchstabe b Ziffer 2 keine Verfügung über Bestehen oder Nichtbestehen der absolvierten eidgenössischen Berufsprüfung oder eidgenössischen höheren Fachprüfung ein, so wird der ausbezahlte Betrag zur Rückzahlung fällig. Es gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^36].
 
 ###### Art. 66f Beitragssatz, Obergrenze und anrechenbare Kursgebühren
 
@@ -827,11 +827,11 @@ Die Obergrenze der anrechenbaren Kursgebühren beträgt pro beitragsberechtigte 
 
 <sup>3</sup> Als anrechenbar gilt nur der Anteil der Kursgebühren, der unmittelbar der Wissensvermittlung für die eidgenössische Berufsprüfung oder die eidgenössische höhere Fachprüfung dient. Nicht als anrechenbar gelten namentlich Spesen für Reisen, Verpflegung und Übernachtung.
 
-<sup>4</sup> Kursgebühren, die über Beiträge im Rahmen der Interkantonalen Vereinbarung vom 22. März 2012[^35] über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) verbilligt wurden, sind nicht anrechenbar.
+<sup>4</sup> Kursgebühren, die über Beiträge im Rahmen der Interkantonalen Vereinbarung vom 22. März 2012[^37] über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) verbilligt wurden, sind nicht anrechenbar.
 
 ###### Art. 66g Liste der vorbereitenden Kurse
 
-<sup>1</sup> Das SBFI führt eine Liste der vorbereitenden Kurse. Die Liste ist Bestandteil der Verordnung und wird durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004[^36]). Sie ist in elektronischer Form zugänglich[^37]. Das SBFI führt die Liste jährlich nach.
+<sup>1</sup> Das SBFI führt eine Liste der vorbereitenden Kurse. Die Liste ist Bestandteil der Verordnung und wird durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004[^38]). Sie ist in elektronischer Form zugänglich[^39]. Das SBFI führt die Liste jährlich nach.
 
 <sup>2</sup>
 
@@ -879,15 +879,15 @@ Der Kursanbieter stellt zuhanden der Teilnehmerin oder des Teilnehmers eine Best
 
 <sup>2</sup> Die Aufgabenübertragung geschieht mittels Leistungsvereinbarung.
 
-## 7. Abschnitt: Kürzung oder Verweigerung von Bundesbeiträgen (Art. 58 BBG)[^38]
+## 7. Abschnitt: Kürzung oder Verweigerung von Bundesbeiträgen (Art. 58 BBG)[^40]
 
 ###### Art. 67
 
 Die Kürzung oder Verweigerung von Bundesbeiträgen nach Artikel 58 BBG bemisst sich nach der Schwere der Pflichtverletzung des Beitragsempfängers. Die Kürzung beträgt höchstens ein Drittel.
 
-## 8. Abschnitt: Berufsbildungsfonds[^39]
+## 8. Abschnitt: Berufsbildungsfonds[^41]
 
-###### Art. 68 Antrag auf Verbindlichkeit (Art. 60 BBG)[^40]
+###### Art. 68 Antrag auf Verbindlichkeit (Art. 60 BBG)[^42]
 
 <sup>1</sup>
 
@@ -908,9 +908,9 @@ Der Antrag wird schriftlich beim SBFI eingereicht und enthält namentlich folgen
 
 <sup>3</sup> Die Organisation verfügt im Sinne von Artikel 60 Absatz 4 Buchstabe b BBG über eine eigene Bildungsinstitution, wenn sie ein Angebot, das sich hauptsächlich mit der Aus- und Weiterbildung in der Branche beschäftigt, selber bereitstellt oder an einem solchen Angebot beteiligt ist.
 
-<sup>4–7</sup> …[^41]
+<sup>4–7</sup> …[^43]
 
-###### Art. 68a[^42] Beitragserhebung (Art. 60 BBG)
+###### Art. 68a[^44] Beitragserhebung (Art. 60 BBG)
 
 <sup>1</sup> Die Organisation der Arbeitswelt stellt die Beiträge bei den unterstellten Betrieben in Rechnung.
 
@@ -918,26 +918,26 @@ Der Antrag wird schriftlich beim SBFI eingereicht und enthält namentlich folgen
 
 <sup>3</sup> Die Organisation der Arbeitswelt verfügt den Beitrag, wenn der Betrieb dies verlangt oder nicht zahlt.
 
-<sup>4</sup> Eine rechtskräftige Beitragsverfügung ist im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^43] über Schuldbetreibung und Konkurs einem vollstreckbaren gerichtlichen Entscheid gleichgestellt.
+<sup>4</sup> Eine rechtskräftige Beitragsverfügung ist im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^45] über Schuldbetreibung und Konkurs einem vollstreckbaren gerichtlichen Entscheid gleichgestellt.
 
-###### Art. 68b[^44] Überprüfung der Verwendung der Gelder, Buchführung und <br>Revision (Art. 60 BBG)
+###### Art. 68b[^46] Überprüfung der Verwendung der Gelder, Buchführung und <br>Revision (Art. 60 BBG)
 
 <sup>1</sup> Die Verwendung der Gelder aus dem Fonds wird periodisch überprüft.
 
-<sup>2</sup> Für die Buchführung der vom Bundesrat für verbindlich erklärten Berufsbildungsfonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts[^45].
+<sup>2</sup> Für die Buchführung der vom Bundesrat für verbindlich erklärten Berufsbildungsfonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts[^47].
 
 <sup>3</sup> Die Rechnungen der vom Bundesrat für verbindlich erklärten Fonds werden jährlich durch unabhängige Stellen revidiert. Die Revisionsberichte werden dem SBFI zur Kenntnisnahme eingereicht.
 
-# 9. Kapitel: Anerkennung ausländischer Abschlüsse[^46]
+# 9. Kapitel: Anerkennung ausländischer Abschlüsse[^48]
 
-###### Art. 69[^47] Eintreten (Art. 68 BBG)
+###### Art. 69[^49] Eintreten (Art. 68 BBG)
 
 Das SBFI oder Dritte (gemäss Art. 67 BBG) vergleichen auf Gesuch hin einen ausländischen Abschluss mit einem entsprechenden schweizerischen Abschluss der Berufsbildung, wenn:
 
 - a. der ausländische Abschluss auf staatlichen Rechts- oder Verwaltungsvorschriften beruht und von der zuständigen Behörde oder Institution im Herkunftsstaat verliehen worden ist; und
 - b. die Inhaberin oder der Inhaber des ausländischen Abschlusses Sprachkenntnisse in einer Amtssprache des Bundes nachweist, die für die Berufsausübung in der Schweiz erforderlich sind.
 
-###### Art. 69a[^48] Reglementierte Berufe (Art. 68 BBG)
+###### Art. 69a[^50] Reglementierte Berufe (Art. 68 BBG)
 
 <sup>1</sup>
 
@@ -952,15 +952,15 @@ Das SBFI oder Dritte anerkennen einen ausländischen Abschluss für die Ausübun
 
 <sup>3</sup> Die Kosten für die Ausgleichsmassnahmen werden den Absolventinnen und Absolventen in Rechnung gestellt.
 
-###### Art. 69b[^49] Nicht reglementierte Berufe (Art. 68 BBG)
+###### Art. 69b[^51] Nicht reglementierte Berufe (Art. 68 BBG)
 
 <sup>1</sup> Sind bei einem ausländischen Abschluss eines Berufs, dessen Ausübung nicht reglementiert ist, die Voraussetzungen nach Artikel 69*a* Absatz 1 Buchstabe a und b erfüllt, so ordnen das SBFI oder Dritte den Abschluss durch eine Niveaubestätigung dem schweizerischen Bildungssystem zu.
 
 <sup>2</sup> Sind sämtliche Voraussetzungen nach Artikel 69*a* Absatz 1 erfüllt, so anerkennen das SBFI oder Dritte den ausländischen Abschluss.
 
-###### Art. 69c[^50]
+###### Art. 69c[^52]
 
-###### Art. 70[^51]
+###### Art. 70[^53]
 
 # 10. Kapitel: Schlussbestimmungen
 
@@ -974,12 +974,12 @@ Das SBFI oder Dritte anerkennen einen ausländischen Abschluss für die Ausübun
 
 Es ist Kontaktstelle für die gegenseitige Diplomanerkennung im Rahmen des Vollzugs folgender internationaler Verträge:
 
-- a. Abkommen vom 21. Juni 1999[^52] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
-- b. Übereinkommen vom 4. Januar 1960[^53] zur Errichtung einer Europäischen Freihandelsassoziation.
+- a. Abkommen vom 21. Juni 1999[^54] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
+- b. Übereinkommen vom 4. Januar 1960[^55] zur Errichtung einer Europäischen Freihandelsassoziation.
 
-###### Art. 71a[^54] Gebühren des SBFI
+###### Art. 71a[^56] Gebühren des SBFI
 
-Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Aufgabenbereich des SBFI richten sich nach der Gebührenverordnung SBFI vom 16. Juni 2006[^55].
+Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Aufgabenbereich des SBFI richten sich nach der Gebührenverordnung SBFI vom 16. Juni 2006[^57].
 
 ###### Art. 72 Zutrittsrecht und Auskunftspflicht (Art. 65 Abs. 4 BBG)
 
@@ -991,13 +991,13 @@ Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Au
 
 <sup>1</sup> Das SBFI entzieht Ausweise und Titel, die auf rechtswidrige Weise erwirkt wurden. Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-<sup>2</sup> Der rechtskräftige Entzug eines Ausweises wird den Kantonen mitgeteilt; ein allfälliger Eintrag im öffentlichen Register wird gelöscht.[^56]
+<sup>2</sup> Der rechtskräftige Entzug eines Ausweises wird den Kantonen mitgeteilt; ein allfälliger Eintrag im öffentlichen Register wird gelöscht.[^58]
 
-###### Art. 73a[^57] Anerkennung von altrechtlichen kantonalen und interkantonalen Abschlüssen im Bereich der Berufsbildung in Gesundheitsberufen (Art. 73a BBG)
+###### Art. 73a[^59] Anerkennung von altrechtlichen kantonalen und interkantonalen Abschlüssen im Bereich der Berufsbildung in Gesundheitsberufen (Art. 73a BBG)
 
 <sup>1</sup> Die Durchführung der Verfahren zur Anerkennung von altrechtlichen kantonalen und altrechtlichen interkantonalen Abschlüssen im Bereich der Berufsbildung in Gesundheitsberufen wird dem Schweizerischen Roten Kreuz übertragen. Die Einzelheiten der Aufgabenübertragung werden in einem öffentlich-rechtlichen Vertrag zwischen dem SBFI und dem Schweizerischen Roten Kreuz geregelt.
 
-<sup>2</sup> Die Gebühren nach der Gebührenverordnung SBFI vom 16. Juni 2006[^58] sind für die Verfahren zur Anerkennung der Abschlüsse anwendbar.
+<sup>2</sup> Die Gebühren nach der Gebührenverordnung SBFI vom 16. Juni 2006[^60] sind für die Verfahren zur Anerkennung der Abschlüsse anwendbar.
 
 ## 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 
@@ -1005,7 +1005,7 @@ Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Au
 
 <sup>1</sup> Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
-<sup>2</sup> Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des Bundesgesetzes vom 19. April 1978[^59] über die Berufsbildung vom WBF erlassen wurden, ist das SBFI zuständig.
+<sup>2</sup> Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des Bundesgesetzes vom 19. April 1978[^61] über die Berufsbildung vom WBF erlassen wurden, ist das SBFI zuständig.
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
@@ -1021,13 +1021,13 @@ Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Au
 
 ###### Art. 76 Berufsbildungsverantwortliche ausserhalb des altrechtlichen <br>Geltungsbereichs (Art. 73 BBG)
 
-<sup>1</sup> Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bundesgesetzes vom 19. April 1978[^60] über die Berufsbildung, die während mindestens fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44 und 45.
+<sup>1</sup> Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bundesgesetzes vom 19. April 1978[^62] über die Berufsbildung, die während mindestens fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44 und 45.
 
-<sup>2</sup> und <sup>3</sup> …[^61]
+<sup>2 und <sup>3</sup></sup> …[^63]
 
 <sup>4</sup> Allfällige Nachqualifikationen haben innerhalb von fünf Jahren nach dem Entscheid des SBFI zu erfolgen.
 
-###### Art. 76a[^62] Lehrbefähigung für das Erteilen von Sportunterricht
+###### Art. 76a[^64] Lehrbefähigung für das Erteilen von Sportunterricht
 
 Das nach bisherigem Recht erworbene eidgenössische Turn- und Sportlehrerdiplom I oder II, das Diplom «Sportlehrerin FH» oder «Sportlehrer FH» sowie das Bachelordiplom in Sport der Eidgenössischen Hochschule für Sport Magglingen gelten als Lehrbefähigung im Sinne von Artikel 46 Absatz 3.
 
@@ -1041,10 +1041,10 @@ Die ersten vier Jahre nach Inkrafttreten des BBG gilt folgende Regelung:
 
 - a.
   Aufgaben nach Artikel 53 Absatz 2 BBG, für die der Bund bisher gestützt auf eines der folgenden Gesetze Beiträge gewährt hat, unterstützt er weiterhin nach diesen Gesetzen:
-  - 1. Bundesgesetz vom 19. April 1978[^63] über die Berufsbildung,
-  - 2. Landwirtschaftsgesetz vom 29. April 1998[^64],
-  - 3. Waldgesetz vom 4. Oktober 1991[^65],
-  - 4. Bundesgesetz vom 19. Juni 1992[^66] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+  - 1. Bundesgesetz vom 19. April 1978[^65] über die Berufsbildung,
+  - 2. Landwirtschaftsgesetz vom 29. April 1998[^66],
+  - 3. Waldgesetz vom 4. Oktober 1991[^67],
+  - 4. Bundesgesetz vom 19. Juni 1992[^68] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 - b. Die übrigen Aufgaben nach Artikel 53 Absatz 2 BBG unterstützt der Bund im Rahmen der verfügbaren Mittel nach Artikel 53 Absatz 1 BBG.
 
 ###### Art. 78 Bauvorhaben und Mieten (Art. 73 Abs. 3 BBG)
@@ -1059,7 +1059,7 @@ Die ersten vier Jahre nach Inkrafttreten des BBG gilt folgende Regelung:
 
 <sup>5</sup> Der Zahlungskredit für Bauten und Mieten geht zu Lasten des Zahlungsrahmens nach Artikel 59 Absatz 1 Buchstabe a BBG.
 
-###### Art. 78a[^67] Übergangsbestimmungen zur Änderung vom 15. September 2017
+###### Art. 78a[^69] Übergangsbestimmungen zur Änderung vom 15. September 2017
 
 <sup>1</sup> Für Kurse, die auf eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen vorbereiten, können Beiträge nach den Artikeln 66*c* und 66*e* beantragt werden, wenn die Kurse nach dem 1. Januar 2017 begonnen haben.
 
@@ -1079,13 +1079,13 @@ Anhang
 
 I
 
-Die Verordnung vom 7. November 1979[^68] über die Berufsbildung (BBV) wird aufgehoben.
+Die Verordnung vom 7. November 1979[^70] über die Berufsbildung (BBV) wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^69]
+…[^71]
 
 [^1]: SR 412.10
 [^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
@@ -1119,40 +1119,42 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^30]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6473).
 [^31]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
 [^32]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5147).
-[^33]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^34]: SR 616.1
-[^35]: Zu finden auf der Website der Konferenz der kantonalen Erziehungsdirektoren (EDK) unter www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
-[^36]: SR 170.512
-[^37]: Die Liste ist abrufbar unter: www.sbfi.admin.ch > Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
-[^38]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^39]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^40]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6005).
-[^41]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 6005).
+[^33]: Fassung gemäss Ziff. I der V vom 29. Jan. 2025, in Kraft seit 1. März 2025 (AS 2025 82).
+[^34]: Aufgehoben durch Ziff. I der V vom 29. Jan. 2025, mit Wirkung seit 1. März 2025 (AS 2025 82).
+[^35]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
+[^36]: SR 616.1
+[^37]: Zu finden auf der Website der Konferenz der kantonalen Erziehungsdirektoren (EDK) unter www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
+[^38]: SR 170.512
+[^39]: Die Liste ist abrufbar unter: www.sbfi.admin.ch > Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
+[^40]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
+[^41]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
 [^42]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6005).
-[^43]: SR 281.1
-[^44]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6005). Die bisherigen Abs. 5–7 von Art. 68 wurden zu Abs. 1–3 dieses Artikels.
-[^45]: SR 220
-[^46]: Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-[^47]: Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-[^48]: Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-[^49]: Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-[^50]: Ursprünglich: Art. 69a. Eingefügt durch Ziff. II der V vom 14. Sept. 2005 (AS 2005 4645). Aufgehoben durch Anhang Ziff. 2 der V vom 21. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 5113).
-[^51]: Aufgehoben durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
-[^52]: SR 0.142.112.681
-[^53]: SR 0.632.31
-[^54]: Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2639).
-[^55]: SR 412.109.3
-[^56]: Die Berichtigung vom 8. Febr. 2021 betrifft nur den französischen Text (AS 2021 74).
-[^57]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 217).
-[^58]: SR 412.109.3
-[^59]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-[^60]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-[^61]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
-[^62]: Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[^63]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-[^64]: SR 910.1
-[^65]: SR 921.0
-[^66]: [AS 1992 1973. AS 2003 4557 Anhang I 2]
-[^67]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^68]: [AS 1979 1712; 1985 670 Ziff. I 1; 1993 7, 1998 1822 Art. 26; 2001 979 Ziff. II]
-[^69]: Die Änderungen können unter AS 2003 5047 konsultiert werden.
+[^43]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 6005).
+[^44]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6005).
+[^45]: SR 281.1
+[^46]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6005). Die bisherigen Abs. 5–7 von Art. 68 wurden zu Abs. 1–3 dieses Artikels.
+[^47]: SR 220
+[^48]: Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^49]: Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^50]: Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^51]: Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^52]: Ursprünglich: Art. 69a. Eingefügt durch Ziff. II der V vom 14. Sept. 2005 (AS 2005 4645). Aufgehoben durch Anhang Ziff. 2 der V vom 21. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 5113).
+[^53]: Aufgehoben durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
+[^54]: SR 0.142.112.681
+[^55]: SR 0.632.31
+[^56]: Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2639).
+[^57]: SR 412.109.3
+[^58]: Die Berichtigung vom 8. Febr. 2021 betrifft nur den französischen Text (AS 2021 74).
+[^59]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 217).
+[^60]: SR 412.109.3
+[^61]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^62]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^63]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
+[^64]: Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
+[^65]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^66]: SR 910.1
+[^67]: SR 921.0
+[^68]: [AS 1992 1973. AS 2003 4557 Anhang I 2]
+[^69]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
+[^70]: [AS 1979 1712; 1985 670 Ziff. I 1; 1993 7, 1998 1822 Art. 26; 2001 979 Ziff. II]
+[^71]: Die Änderungen können unter AS 2003 5047 konsultiert werden.

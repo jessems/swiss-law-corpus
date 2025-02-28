@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinance of 19 November 2003 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Ordinance, VPETO)"
 short: "VPETO"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20240701-en-xml-3.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20250301/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20250301-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Ordinance, VPETO)
 
-of 19 November 2003 (Status as of 1 July 2024)
+of 19 November 2003 (Status as of 1 March 2025)
 
 The Swiss Federal Council,
 
@@ -715,7 +715,9 @@ Subsidies for study programmes at professional education institutions shall be p
 
 ###### Art. 66 …[^32]
 
-<sup>1</sup> SERI shall establish guidelines for funding requests, budgeting and the calculation of project costs under Articles 54–56 VPETA.
+<sup>1</sup> SERI shall establish guidelines for funding requests, the involvement of experts, budgeting and the calculation of project costs under Articles 54–56 VPETA.[^33]
+
+<sup>2</sup> ...[^34]
 
 <sup>2</sup> SERI shall submit incoming funding requests to the Federal Commission for Vocational and Professional Education and Training (EBBK) to obtain its opinion. For the projects mentioned in Article 54 VPETA, only projects whose total cost exceeds CHF 250,000 shall be submitted.
 
@@ -736,7 +738,7 @@ For projects mentioned in Article 54 VPETA, SERI shall provide the following inf
 - b. follow-up and implementation measures;
 - c. information on results and dissemination.
 
-## Section 6[^33] Subsidies for Completion of Preparatory Courses for Federal Professional Examinations (Art. 56a and 56b VPETA)
+## Section 6[^35] Subsidies for Completion of Preparatory Courses for Federal Professional Examinations (Art. 56a and 56b VPETA)
 
 ###### Art. 66a Subsidy applications and timeframes
 
@@ -810,7 +812,7 @@ SERI shall make partial payment of the subsidy if:
 
 <sup>3</sup> These subsidy payments shall be made exclusively to the course participant.
 
-<sup>4</sup> If SERI does not receive the examination report attesting to the pass/fail score obtained on the federal professional examination within the timeframe mentioned in Article 66*d* paragraph 1 letter b number 2, then any subsidy amounts paid in advance must be paid back. The provisions of the Federal Act of 5 October 1990[^34] on Financial Assistance and Subsidies shall apply.
+<sup>4</sup> If SERI does not receive the examination report attesting to the pass/fail score obtained on the federal professional examination within the timeframe mentioned in Article 66*d* paragraph 1 letter b number 2, then any subsidy amounts paid in advance must be paid back. The provisions of the Federal Act of 5 October 1990[^36] on Financial Assistance and Subsidies shall apply.
 
 ###### Art. 66f Subsidy amount, upper threshold and eligible course fees
 
@@ -825,11 +827,11 @@ The upper threshold for eligible course fees per eligible person and qualificati
 
 <sup>3</sup> Only the portion of the course fees that is directly used to impart knowledge required for federal professional examinations is considered eligible for a subsidy. Expenses for travel, food and accommodation are not considered as eligible.
 
-<sup>4</sup> Course fees that were reduced by virtue of the Intercantonal Agreement of 22 March 2012[^35] on Funding Contributions for Study Programmes at Professional Education Institutions (ICA-PEI) are not eligible.
+<sup>4</sup> Course fees that were reduced by virtue of the Intercantonal Agreement of 22 March 2012[^37] on Funding Contributions for Study Programmes at Professional Education Institutions (ICA-PEI) are not eligible.
 
 ###### Art. 66g List of preparatory courses
 
-<sup>1</sup> SERI shall maintain a list of preparatory courses for federal professional examinations. This list shall be included in the Ordinance and published by reference (Art. 5 para. 1 let. c of the Federal Act of 18 June 2004[^36] on the Compilations of Federal Legislation and the Federal Gazette). This list shall be accessible in electronic form[^37]. SERI shall update this list on an annual basis.
+<sup>1</sup> SERI shall maintain a list of preparatory courses for federal professional examinations. This list shall be included in the Ordinance and published by reference (Art. 5 para. 1 let. c of the Federal Act of 18 June 2004[^38] on the Compilations of Federal Legislation and the Federal Gazette). This list shall be accessible in electronic form[^39]. SERI shall update this list on an annual basis.
 
 <sup>2</sup>
 
@@ -877,15 +879,15 @@ The course provider shall issue a confirmation form to the participant using a t
 
 <sup>2</sup> The said delegation of tasks shall take place by virtue of a performance agreement.
 
-## Section 7 Reduction or Withholding of Federal Funding (Art. 58 VPETA)[^38]
+## Section 7 Reduction or Withholding of Federal Funding (Art. 58 VPETA)[^40]
 
 ###### Art. 67
 
 The reduction or withholding of federal subsidies mentioned in Article 58 VPETA shall depend on the severity of the breach of obligations on the part of the subsidy recipient. The reduction may not exceed one-third of the funding granted.
 
-## Section 8 VPET Fund[^39]
+## Section 8 VPET Fund[^41]
 
-###### Art. 68 Request for mandatory status (Art. 60 VPETA)[^40]
+###### Art. 68 Request for mandatory status (Art. 60 VPETA)[^42]
 
 <sup>1</sup>
 
@@ -906,9 +908,9 @@ The request shall be sent to SERI in writing and shall include the following inf
 
 <sup>3</sup> The professional organisation is deemed to have its own training institutions for the purposes of Article 60 paragraph 4 letter b VPETA when it directly or indirectly offers VET, professional education and/or CET courses in the economic branch.
 
-<sup>4 – 7</sup> …[^41]
+<sup>4 – 7</sup> …[^43]
 
-###### Art. 68a[^42] Collection of contributions (Art. 60 VPETA)
+###### Art. 68a[^44] Collection of contributions (Art. 60 VPETA)
 
 <sup>1</sup> The professional organisations shall bill affiliated companies for their contributions.
 
@@ -916,26 +918,26 @@ The request shall be sent to SERI in writing and shall include the following inf
 
 <sup>3</sup> The professional organisation shall issue a formal demand for the contribution if a company so requests or does not pay.
 
-<sup>4</sup> A legally valid demand for a contribution is equivalent to an enforceable court order in terms of Article 80 of the Federal Act of 11 April 1889[^43] on Debt Enforcement and Bankruptcy.
+<sup>4</sup> A legally valid demand for a contribution is equivalent to an enforceable court order in terms of Article 80 of the Federal Act of 11 April 1889[^45] on Debt Enforcement and Bankruptcy.
 
-###### Art. 68b[^44] Checks on use, accounting and auditing (Art. 60 VPETA)
+###### Art. 68b[^46] Checks on use, accounting and auditing (Art. 60 VPETA)
 
 <sup>1</sup> The use of sums drawn from the VPET fund shall be checked on a regular basis.
 
-<sup>2</sup> Accounting-related matters for VPET funds declared mandatory by the Federal Council is subject to the provisions contained in Articles 957–964 of the Swiss Code of Obligations [^45].
+<sup>2</sup> Accounting-related matters for VPET funds declared mandatory by the Federal Council is subject to the provisions contained in Articles 957–964 of the Swiss Code of Obligations [^47].
 
 <sup>3</sup> The accounts of VPET funds declared mandatory by the Federal Council shall be audited by an independent auditing firm on a yearly basis. Auditor’s Reports shall be sent to SERI for information.
 
-# Chapter 9 Recognition of Foreign Qualifications[^46]
+# Chapter 9 Recognition of Foreign Qualifications[^48]
 
-###### Art. 69[^47] Comparison (Art. 68 VPETA)
+###### Art. 69[^49] Comparison (Art. 68 VPETA)
 
 On request, SERI or a third party (under Art. 67 VPETA) will compare a foreign qualification with a corresponding Swiss vocational or professional qualification if:
 
 - a. the foreign qualification complies with national legal or governmental regulations and was issued by the corresponding authority or institution of the country of issuance; and
 - b. the holder of the foreign qualification demonstrates proficiency in an official language of the Confederation that is required in order to work in the profession concerned in Switzerland.
 
-###### Art. 69a[^48] Regulated occupations and professions (Art. 68 VPETA)
+###### Art. 69a[^50] Regulated occupations and professions (Art. 68 VPETA)
 
 <sup>1</sup>
 
@@ -950,15 +952,15 @@ SERI or a third party will recognise a foreign qualification as equivalent to a 
 
 <sup>3</sup> The costs for compensatory measures are paid by the holder of the foreign qualification.
 
-###### Art. 69b[^49] Non-regulated occupations and professions (Art. 68 VPETA)
+###### Art. 69b[^51] Non-regulated occupations and professions (Art. 68 VPETA)
 
 <sup>1</sup> If the criteria set out in Article 69*a* para 1 let. a and b are met for a non-regulated occupation or profession, SERI or a third party will determine what level the foreign qualification holds within the Swiss education system and will issue a level certificate.
 
 <sup>2</sup> If all of the criteria set out in Article 69*a* para 1 are met, SERI or a third party shall recognise the foreign qualification.
 
-###### Art. 69c[^50]
+###### Art. 69c[^52]
 
-###### Art. 70[^51]
+###### Art. 70[^53]
 
 # Chapter 10 Final Provisions
 
@@ -972,12 +974,12 @@ SERI or a third party will recognise a foreign qualification as equivalent to a 
 
 SERI shall act as the point of contact for the mutual recognition of qualifications by virtue of the following international agreements:
 
-- a. Bilateral Agreement of 21 June 1999[^52] between the Swiss Confederation and the European Union and its Member States on the Free Movement of Persons;
-- b. Convention of 4 January 1960[^53] Establishing the European Free Trade Association.
+- a. Bilateral Agreement of 21 June 1999[^54] between the Swiss Confederation and the European Union and its Member States on the Free Movement of Persons;
+- b. Convention of 4 January 1960[^55] Establishing the European Free Trade Association.
 
-###### Art. 71a[^54] SERI fees
+###### Art. 71a[^56] SERI fees
 
-SERI fees charged for rendering first instance decisions and services shall be governed by the SERI Ordinance of 16 June 2006[^55] on Fees.
+SERI fees charged for rendering first instance decisions and services shall be governed by the SERI Ordinance of 16 June 2006[^57] on Fees.
 
 ###### Art. 72 Right of access and right to information (Art. 65 para. 4 VPETA)
 
@@ -989,13 +991,13 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 <sup>1</sup> SERI may withdraw qualifications that were obtained by illicit means. The right to prosecute is reserved.
 
-<sup>2</sup> The cantons shall be notified of the legal revocation of qualifications; any entries in the public register shall be deleted.[^56]
+<sup>2</sup> The cantons shall be notified of the legal revocation of qualifications; any entries in the public register shall be deleted.[^58]
 
-###### Art. 73a[^57] Recognition of cantonal and intercantonal qualifications under the previous law in the field of professional education in the healthcare professions (Art. 73a VPETA)
+###### Art. 73a[^59] Recognition of cantonal and intercantonal qualifications under the previous law in the field of professional education in the healthcare professions (Art. 73a VPETA)
 
 <sup>1</sup> The conduct of procedures to recognise cantonal and intercantonal qualifications under the previous law in the field of professional education in the healthcare professions shall be delegated to the Swiss Red Cross. The details of the transfer of duties shall be regulated in a public law agreement between SERI and the Swiss Red Cross.
 
-<sup>2</sup> The fees in accordance with the SERI Fees Ordinance of 16 June 2006[^58] apply to the procedures for the recognition of qualifications.
+<sup>2</sup> The fees in accordance with the SERI Fees Ordinance of 16 June 2006[^60] apply to the procedures for the recognition of qualifications.
 
 ## Section 2 Repeal and Amendment of Current Legislation
 
@@ -1003,7 +1005,7 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 <sup>1</sup> The repeal and amendment of previous legislation are set forth in the Annex.
 
-<sup>2</sup> SERI is responsible for repealing training regulations based on Article 12 of the Federal Act of 19 April 1978[^59] on Vocational Education and Training issued by the EAER.
+<sup>2</sup> SERI is responsible for repealing training regulations based on Article 12 of the Federal Act of 19 April 1978[^61] on Vocational Education and Training issued by the EAER.
 
 ## Section 3 Transitional Provisions
 
@@ -1019,13 +1021,13 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 ###### Art. 76 VET professionals outside the scope of the previous act (Art. 73 VPETA)
 
-<sup>1</sup> Workplace trainers who do not fall within the scope of the Federal Act of 19 April 1978[^60] on Vocational Education and Training but who have trained learners for at least five years shall be considered as qualified for the purposes of Articles 44 and 45.
+<sup>1</sup> Workplace trainers who do not fall within the scope of the Federal Act of 19 April 1978[^62] on Vocational Education and Training but who have trained learners for at least five years shall be considered as qualified for the purposes of Articles 44 and 45.
 
-<sup>2</sup> and <sup>3</sup> …[^61]
+<sup>2</sup> and <sup>3</sup> …[^63]
 
 <sup>4</sup> Any further qualifications must be obtained within five years of SERI’s decision.
 
-###### Art. 76a[^62] Qualifications required to teach sport
+###### Art. 76a[^64] Qualifications required to teach sport
 
 Holders of the following qualifications meet the requirement established in Article 46 paragraph 3 to teach sport: Federal Diploma I or II in Physical Education and Sports Instruction, UAS Degree in Sports Instruction or Bachelor of Science in Sports issued by the Swiss Federal Institute of Sport Magglingen.
 
@@ -1039,10 +1041,10 @@ For the first four years following commencement of VPETA, the following rule sha
 
 - a.
   the cantonal tasks mentioned in Article 53 paragraph 2 VPETA, for which the Confederation has thus far provided subsidies by virtue of the following federal acts, shall continue to be funded by virtue of these acts:
-  - 1. Federal Act of 19 April 1978[^63] on Vocational Education and Training,
-  - 2. Federal Act of 29 April 1998[^64] on Agriculture,
-  - 3. Federal Act of 4 October 1991[^65] on Forests,
-  - 4. Federal Act of 19 June 1992[^66] on Financial Aid to Professional Education Institutions Specialised in Social Care;
+  - 1. Federal Act of 19 April 1978[^65] on Vocational Education and Training,
+  - 2. Federal Act of 29 April 1998[^66] on Agriculture,
+  - 3. Federal Act of 4 October 1991[^67] on Forests,
+  - 4. Federal Act of 19 June 1992[^68] on Financial Aid to Professional Education Institutions Specialised in Social Care;
 - b. the remaining cantonal tasks mentioned in Article 53 paragraph 2 VPETA shall receive Confederation funding to the extent of available resources mentioned in Article 53 paragraph 1 VPETA.
 
 ###### Art. 78 Buildings and leases (Art. 73 para. 3 VPETA)
@@ -1057,7 +1059,7 @@ For the first four years following commencement of VPETA, the following rule sha
 
 <sup>5</sup> The funds used for building projects and leases shall be drawn from the budget mentioned in Article 59 paragraph 1 letter a VPETA.
 
-###### Art. 78a[^67] Transitional provisions to the amendment of 15 September 2017
+###### Art. 78a[^69] Transitional provisions to the amendment of 15 September 2017
 
 <sup>1</sup> Subsidies under Articles 66*c* and 66*e* may be requested for preparatory courses for federal professional examinations if the said preparatory courses began after 1 January 2017.
 
@@ -1077,13 +1079,13 @@ Annex
 
 I
 
-The Federal Ordinance of 7 November 1979[^68] on Vocational Education and Training (BBV) is repealed.
+The Federal Ordinance of 7 November 1979[^70] on Vocational Education and Training (BBV) is repealed.
 
 II
 
 The following ordinances are amended as follows:
 
-...[^69]
+...[^71]
 
 [^1]: SR 412.10
 [^2]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
@@ -1117,40 +1119,42 @@ The following ordinances are amended as follows:
 [^30]: Inserted by No I of the O of 14 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 6473).
 [^31]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^32]: Repealed by No I of the O of 15 Sept 2017, with effect from 1 Jan. 2018 (AS 2017 5147).
-[^33]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^34]: SR 616.1
-[^35]: May be found on the website of the Conference of Cantonal Ministers of Education (EDK) at www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
-[^36]: SR 170.512
-[^37]: This list may be found at: www.sbfi.admin.ch >Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
-[^38]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^39]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^40]: Inserted by No I of the O of 3 Dec. 2010, in force since 1 Jan. 2011 (AS 2010 6005).
-[^41]: Repealed by No I of the O of 3 Dec. 2010, with effect from 1 Jan. 2011 (AS 2010 6005).
+[^33]: Amended by No I of the O of 29 Jan. 2025, in force since 1 March 2025 (AS 2025 82).
+[^34]: Repealed by No I of the O of 29 Jan. 2025, with effect from 1 March 2025 (AS 2025 82).
+[^35]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
+[^36]: SR 616.1
+[^37]: May be found on the website of the Conference of Cantonal Ministers of Education (EDK) at www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
+[^38]: SR 170.512
+[^39]: This list may be found at: www.sbfi.admin.ch >Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
+[^40]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
+[^41]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^42]: Inserted by No I of the O of 3 Dec. 2010, in force since 1 Jan. 2011 (AS 2010 6005).
-[^43]: SR 281.1
-[^44]: Inserted by No I of the O of 3 Dec. 2010, in force since 1 Jan. 2011 (AS 2010 6005). The previous Art. 68 Abs. 5–7 have become paras. 1–3 of this Article.
-[^45]: SR 220
-[^46]: Amended by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
-[^47]: Amended by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
-[^48]: Inserted by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
-[^49]: Inserted by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
-[^50]: Originally: Art. 69a. Inserted by No II of the O of 14 Sept. 2005 (AS 2005 4645). Repealed by Annex No 2 of the O of 21 Dec. 2016, with effect from 1 Jan. 2017 (AS 2016 5113).
-[^51]: Repealed by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, with effect from 1 Jan. 2015 (AS 2014 4137).
-[^52]: SR 0.142.112.681
-[^53]: SR 0.632.31
-[^54]: Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2639).
-[^55]: SR 412.109.3
-[^56]: The correction of 8 Feb. 2021 relates to the French text only (AS 2021 74).
-[^57]: Inserted by No I of the O of 8 May 2024, in force since 1 July 2024 (AS 2024 217).
-[^58]: SR 412.109.3
-[^59]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^60]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^61]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
-[^62]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
-[^63]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^64]: SR 910.1
-[^65]: SR 921.0
-[^66]: [AS 1992 1973. AS 2003 4557 Annex I 2]
-[^67]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^68]: [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
-[^69]: The amendments may be consulted under AS 2003 5047.
+[^43]: Repealed by No I of the O of 3 Dec. 2010, with effect from 1 Jan. 2011 (AS 2010 6005).
+[^44]: Inserted by No I of the O of 3 Dec. 2010, in force since 1 Jan. 2011 (AS 2010 6005).
+[^45]: SR 281.1
+[^46]: Inserted by No I of the O of 3 Dec. 2010, in force since 1 Jan. 2011 (AS 2010 6005). The previous Art. 68 Abs. 5–7 have become paras. 1–3 of this Article.
+[^47]: SR 220
+[^48]: Amended by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
+[^49]: Amended by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
+[^50]: Inserted by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
+[^51]: Inserted by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, in force since 1 Jan. 2015 (AS 2014 4137).
+[^52]: Originally: Art. 69a. Inserted by No II of the O of 14 Sept. 2005 (AS 2005 4645). Repealed by Annex No 2 of the O of 21 Dec. 2016, with effect from 1 Jan. 2017 (AS 2016 5113).
+[^53]: Repealed by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, with effect from 1 Jan. 2015 (AS 2014 4137).
+[^54]: SR 0.142.112.681
+[^55]: SR 0.632.31
+[^56]: Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2639).
+[^57]: SR 412.109.3
+[^58]: The correction of 8 Feb. 2021 relates to the French text only (AS 2021 74).
+[^59]: Inserted by No I of the O of 8 May 2024, in force since 1 July 2024 (AS 2024 217).
+[^60]: SR 412.109.3
+[^61]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^62]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^63]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
+[^64]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
+[^65]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^66]: SR 910.1
+[^67]: SR 921.0
+[^68]: [AS 1992 1973. AS 2003 4557 Annex I 2]
+[^69]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
+[^70]: [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
+[^71]: The amendments may be consulted under AS 2003 5047.
