@@ -3,210 +3,117 @@ jurisdiction: "BS"
 number: "650.410"
 title: "Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/240396/de"
+version: "2025-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/650.410/versions/6488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3988"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gasttaxe: Verordnung
 
 650.410
 
 Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe
+
 (Gasttaxenverordnung)
-Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+
+Vom 12. Dezember 2017 (Stand 1. März 2025)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 17 des Gesetzes betreffend die Erhebung einer Gasttaxe vom 18. Oktober 2017 1), unter Verweis auf seine Erläuterungen P171872,
+
+gestützt auf § 17 des Gesetzes betreffend die Erhebung einer Gasttaxe vom 18. Oktober 2017[^1], unter Verweis auf seine Erläuterungen P171872,
+
 beschliesst:
-§ 1
 
-Zuständigkeiten
+###### § 1 Zuständigkeiten
 
-Das Departement für Wirtschaft, Soziales und Umwelt ist für den Vollzug des Gesetzes betreffend
-die Erhebung einer Gasttaxe zuständig, soweit der Regierungsrat nicht einzelne Aufgaben des
-Vollzugs gemäss § 9 Abs. 2 des Gesetzes an einen Dritten übertragen hat.
-2
-Zuständige Behörde ist das Amt für Wirtschaft und Arbeit.
-1
+<sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt ist für den Vollzug des Gesetzes betreffend die Erhebung einer Gasttaxe zuständig, soweit der Regierungsrat nicht einzelne Aufgaben des Vollzugs gemäss § 9 Abs. 2 des Gesetzes an einen Dritten übertragen hat.
 
-§ 2
-1
+<sup>2</sup> Zuständige Behörde ist das Amt für Wirtschaft und Arbeit.
 
-Höhe der Gasttaxe
+###### § 2 Höhe der Gasttaxe
 
-Die Höhe der Gasttaxe beträgt Fr. 4.
+<sup>1</sup> Die Höhe der Gasttaxe beträgt Fr. 4.20. \*
 
-§ 3
+###### § 3 Verwendung der Gasttaxenerträge
 
-Verwendung der Gasttaxenerträge
+<sup>1</sup> Pro gasttaxenpflichtige Übernachtung geht ein Betrag, dessen Höhe der Regierungsrat bestimmt, an den Tarifverbund Nordwestschweiz (TNW) zur Finanzierung der Nutzung des öffentlichen Verkehrs durch die Gäste.
 
-Pro gasttaxenpflichtige Übernachtung geht ein Betrag, dessen Höhe der Regierungsrat bestimmt, an
-den Tarifverbund Nordwestschweiz (TNW) zur Finanzierung der Nutzung des öffentlichen Verkehrs
-durch die Gäste.
-2
-Über die weitere Verwendung der Gasttaxenerträge entscheidet das Departement nach Deckung seiner Vollzugskosten in Höhe von 1.5% der Gasttaxenerträge (brutto).
-3
-Das Departement kann mit Dritten im Sinne von § 2 Abs. 2 des Gesetzes eine Vereinbarung ab schliessen.
-1
+<sup>2</sup> Über die weitere Verwendung der Gasttaxenerträge entscheidet das Departement nach Deckung seiner Vollzugskosten. \*
 
-§ 4
+<sup>3</sup> Das Departement kann mit Dritten im Sinne von § 2 Abs. 2 des Gesetzes eine Vereinbarung abschliessen.
 
-Verteilung der Gästepässe an die Beherbergungsbetriebe
+###### § 4 Verteilung der Gästepässe an die Beherbergungsbetriebe
 
-Die Verteilung der Gästepässe erfolgt durch das Amt für Wirtschaft und Arbeit, durch einen gemäss
-§ 9 Abs. 2 des Gesetzes mit dem Vollzug beauftragten Dritten oder mittels eines von diesem betriebenen elektronischen Ausgabesystems.
-2
-Näheres regelt das Departement.
-1
+<sup>1</sup> Die Verteilung der Gästepässe erfolgt durch das Amt für Wirtschaft und Arbeit, durch einen gemäss § 9 Abs. 2 des Gesetzes mit dem Vollzug beauftragten Dritten oder mittels eines von diesem betriebenen elektronischen Ausgabesystems.
 
-§ 5
+<sup>2</sup> Näheres regelt das Departement.
 
-Pflichtige Beherbergungsbetriebe
+###### § 5 Pflichtige Beherbergungsbetriebe
 
-Pflichtig gemäss § 6 Abs. 1 des Gesetzes sind die Betreiberinnen und Betreiber von Beherbergungsbetrieben, die gewerbsmässig beziehungsweise mindestens fünf Tage pro Kalenderjahr gegen Entgelt
-Personen beherbergen.
-1
+<sup>1</sup> Pflichtig gemäss § 6 Abs. 1 des Gesetzes sind die Betreiberinnen und Betreiber von Beherbergungsbetrieben, die gewerbsmässig beziehungsweise mindestens fünf Tage pro Kalenderjahr gegen Entgelt Personen beherbergen.
 
-§ 6
+###### § 6 Meldepflicht
 
-Meldepflicht
+<sup>1</sup> Die Betreiberinnen und Betreiber beziehungsweise deren gemäss § 6 Abs. 4 des Gesetzes beauftragten Vermittlerinnen und Vermittler haben bis zum Sechsten des Folgemonats die im vergangenen Monat erfolgten Übernachtungen zu melden.
 
-Die Betreiberinnen und Betreiber beziehungsweise deren gemäss § 6 Abs. 4 des Gesetzes beauftragten Vermittlerinnen und Vermittler haben bis zum Sechsten des Folgemonats die im vergangenen Mo nat erfolgten Übernachtungen zu melden.
-2
-Das Departement wird ermächtigt, das aktuelle Meldeformular durch ein elektronisches Meldesystem
-zu ersetzen.
-1
+<sup>2</sup> Das Departement wird ermächtigt, das aktuelle Meldeformular durch ein elektronisches Meldesystem zu ersetzen.
 
-1)
+<sup>3</sup> Näheres regelt das Departement.
 
-SG 650.400.
+###### § 7 Rechnungsstellung
 
-1
+<sup>1</sup> Nach Eingang der Meldung stellt das Amt für Wirtschaft und Arbeit den Beherbergungsbetrieben oder ihren Vermittlerinnen und Vermittlern die Gasttaxe in Rechnung.
 
-Gasttaxe: Verordnung
-3
+###### § 8 Fälligkeit, Verzugszins, Mahngebühren
 
-650.410
+<sup>1</sup> Die Zahlungsfrist beträgt 30 Tage nach Zustellung der Rechnung.
 
-Näheres regelt das Departement.
+<sup>2</sup> Nach dieser Frist sind die säumigen Beherbergungsbetriebe oder ihre Vermittlerinnen und Vermittler zu mahnen.
 
-§ 7
+<sup>3</sup> Nach Ablauf der Mahnfrist wird ein Verzugszins in Höhe von 5% erhoben.
 
-Rechnungsstellung
+<sup>4</sup> Für nicht rechtzeitig bezahlte Rechnungen können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
 
-Nach Eingang der Meldung stellt das Amt für Wirtschaft und Arbeit den Beherbergungsbetrieben
-oder ihren Vermittlerinnen und Vermittlern die Gasttaxe in Rechnung.
-1
+- a) Mahngebühren ab zweiter Mahnung: Fr. 40;
+- b) Umtriebsgebühr für Inkassomassnahmen: Fr. 50.
 
-§ 8
+<sup>5</sup> Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 
-Fälligkeit, Verzugszins, Mahngebühren
+###### § 9 Abweichende Vereinbarungen mit Vermittlerinnen und Vermittlern
 
-Die Zahlungsfrist beträgt 30 Tage nach Zustellung der Rechnung.
-Nach dieser Frist sind die säumigen Beherbergungsbetriebe oder ihre Vermittlerinnen und Vermittler
-zu mahnen.
-3
-Nach Ablauf der Mahnfrist wird ein Verzugszins in Höhe von 5% erhoben.
-4
-Für nicht rechtzeitig bezahlte Rechnungen können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
-a)
-Mahngebühren ab zweiter Mahnung: Fr. 40;
-b)
-Umtriebsgebühr für Inkassomassnahmen: Fr. 50.
-1
-2
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit kann mit Vermittlerinnen und Vermittlern vertraglich von § 6 bis § 8 abweichende Regelungen vereinbaren.
 
-Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
-5
+###### § 10 Daten- und Aktenaufbewahrungspflicht
 
-§ 9
+<sup>1</sup> Die Beherbergungsbetriebe und die Vermittlerinnen und Vermittler haben alle im Zusammenhang mit der Gasttaxengesetzgebung zu führenden Daten und Akten mindestens zehn Jahre lang aufzubewahren.
 
-Abweichende Vereinbarungen mit Vermittlerinnen und Vermittlern
+###### § 11 Verjährung
 
-Das Amt für Wirtschaft und Arbeit kann mit Vermittlerinnen und Vermittlern vertraglich von § 6 bis
-§ 8 abweichende Regelungen vereinbaren.
-1
+<sup>1</sup> Die Verjährung richtet sich nach den Bestimmungen des Gesetzes über die direkten Steuern (Steuergesetz) vom 12. April 2000.
 
-§ 10
+###### § 12 Rechtsmittel
 
-Daten- und Aktenaufbewahrungspflicht
+<sup>1</sup> Gegen die Gasttaxenrechnung und die Veranlagung kann beim Departement nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 Rekurs erhoben werden.
 
-Die Beherbergungsbetriebe und die Vermittlerinnen und Vermittler haben alle im Zusammenhang
-mit der Gasttaxengesetzgebung zu führenden Daten und Akten mindestens zehn Jahre lang aufzube wahren.
-1
+*Schlussbestimmung*
 
-§ 11
-
-Verjährung
-
-Die Verjährung richtet sich nach den Bestimmungen des Gesetzes über die direkten Steuern (Steuergesetz) vom 12. April 2000.
-1
-
-§ 12
-
-Rechtsmittel
-
-Gegen die Gasttaxenrechnung und die Veranlagung kann beim Departement nach den Bestimmungen
-des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt (Organisationsgesetz, OG) vom 22. April 1976 Rekurs erhoben werden.
-1
-
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt
-wird die Vollziehungsverordnung zum Gesetz betreffend die Erhebung einer Gasttaxe vom 22. November 1994 aufgehoben.
-
-2
-
-650.410
-
-Gasttaxe: Verordnung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-12.12.2017
-
-01.01.2018
-
-Erlass
-
-Erstfassung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt wird die Vollziehungsverordnung zum Gesetz betreffend die Erhebung einer Gasttaxe vom 22. November 1994 aufgehoben.
 
 KB 16.12.2017
 
-3
+# Änderungstabelle - Nach Beschluss
 
-650.410
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 16.12.2017 |
+| 17.12.2024 | 01.03.2025 | § 2 Abs. 1 | geändert | KB 21.12.2024 |
+| 17.12.2024 | 01.03.2025 | § 3 Abs. 2 | geändert | KB 21.12.2024 |
 
-Gasttaxe: Verordnung
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | KB 16.12.2017 |
+| § 2 Abs. 1 | 17.12.2024 | 01.03.2025 | geändert | KB 21.12.2024 |
+| § 3 Abs. 2 | 17.12.2024 | 01.03.2025 | geändert | KB 21.12.2024 |
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-12.12.2017
-
-01.01.2018
-
-Erstfassung
-
-KB 16.12.2017
-
-4
+[^1]: SG 650.400.
