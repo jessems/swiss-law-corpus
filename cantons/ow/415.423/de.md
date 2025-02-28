@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.423"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/236798/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13896"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Gebühren an der Hochschule Luzern, FH
 Zentralschweiz
 (Gebührenverordnung-HSLU)
-vom 14. Dezember 2012 (Stand 1. September 2013)
+vom 14. Dezember 2012 (Stand 1. März 2025)
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 10 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
 beschliesst:
@@ -60,7 +60,7 @@ Gebühren für das Aufnahmeverfahren
 
 1
 
-Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 200.– bis Fr. 900.–.
+Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 100.– bis Fr. 900.–. *
 2
 
 Bei einem Übergang vom Bachelor- zum Masterstudium innerhalb der
@@ -76,7 +76,7 @@ nach Aufwand) maximal Fr. 500.–.
 5
 
 Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf
-der Anmeldefrist werden die Gebühren nicht zurückerstattet.
+der Anmeldefrist werden die Gebühren nicht zurückerstattet. Ausgenommen davon ist eine Rückerstattung bereits bezahlter Gebühren von ausländischen Studierenden, wenn diese ohne eigenes Verschulden nachgewiesenermassen kein Visum erhalten. *
 Art. 4
 
 Gebühren im Bereich Ausbildung
@@ -93,31 +93,30 @@ maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte aller besuchten Veranst
 
 Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen, werden zusätzlich kostendeckend in Rechnung gestellt.
 Art. 5
+1
 
 Gebühren im Bereich Weiterbildung
 
-1
+Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von Fr.
+0.– bis Fr. 50 000.– kostendeckend festgelegt. *
 
-Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von
-Fr. 300.– bis Fr. 50 000.– kostendeckend festgelegt.
+2
+
+415.423
 3. PRÜFUNGS- UND DIPLOMGEBÜHREN
 Art. 6
-1
 
 Prüfungsgebühren
+
+1
 
 Die Prüfungsgebühren werden wie folgt festgelegt:
 a.
 Bachelorprüfungen, pro Semester Fr. 150.–, insgesamt maximal
 Fr. 900.–;
-2
-
-415.423
 b.
-
 Masterprüfungen, pro Semester Fr. 150.–, insgesamt maximal
 Fr. 450.– (3 Semester) bzw. Fr. 600.– (4 Semester).
-
 2
 
 Die Verrechnung der Prüfungsgebühren erfolgt pauschal, unabhängig
@@ -155,10 +154,6 @@ b.
 für übrige Studierende: Nebst der Studiengebühr von Fr. 800.– pro
 Semester wird eine Gebühr auferlegt, welche dem maximalen Beitrag der Vereinbarungskantone der Interkantonalen Fachschulvereinbarung, des Regionalen Schulabkommens RSA der NWEDK
 oder des Regionalen Schulabkommens Zentralschweiz entspricht.
-3
-
-Weitere Kosten, namentlich für Freifächer, Lehrmittel oder Arbeitsmaterialien, werden zusätzlich kostendeckend in Rechnung gestellt.
-
 3)
 
 Die durch den Nachtrag vom 4. Juli 2013 eingefügte Titelnummer IV. wurde aus
@@ -166,6 +161,9 @@ technischen Gründen angepasst
 3
 
 415.423
+3
+
+Weitere Kosten, namentlich für Freifächer, Lehrmittel oder Arbeitsmaterialien, werden zusätzlich kostendeckend in Rechnung gestellt.
 4. ÜBRIGE GEBÜHREN4) *
 Art. 8
 
@@ -174,8 +172,9 @@ Administrative Gebühren
 1
 
 In den Studiengebühren sind die administrativen Gebühren, namentlich
-für die HSLU-Card oder Fotokopien, nicht enthalten. Diese werden von
-der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet.
+für den Studierendenausweis oder Fotokopien, nicht enthalten. Diese
+werden von der Rektorin oder dem Rektor kostendeckend festgelegt und
+separat verrechnet. *
 Art. 9
 
 Spezialangebote
@@ -202,6 +201,14 @@ Mahngebühren
 
 Für Mahnungen und Erinnerungsschreiben der Hochschule Luzern beträgt die Gebühr 15 Franken bei der ersten Mahnung und 30 Franken für
 jede weitere Mahnung.
+
+4)
+
+4
+
+Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
+
+415.423
 5. VOLLZUG5) *
 Art. 12
 
@@ -213,16 +220,6 @@ Die Gebühren der Hochschule Luzern werden vor Beginn des Studienjahres beziehun
 2
 
 Bei Studienabbruch oder –unterbruch ohne rechtzeitige Abmeldung bleiben die Studiengebühren für das ganze Semester geschuldet.
-4)
-
-5)
-
-4
-
-Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
-Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
-
-415.423
 3
 
 Bei Nichtbezahlung der Gebühren kann die Hochschule Luzern ihre
@@ -247,6 +244,8 @@ Aufnahmegebühren können nicht erlassen werden.
 Art. 14
 1
 
+5)
+
 6)
 
 Inkrafttreten
@@ -254,7 +253,17 @@ Inkrafttreten
 Die Verordnung tritt am 1. März 2013 in Kraft. Sie ist zu veröffentlichen.
 
 Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
+Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
 5
+
+415.423
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2012, 85
+geändert durch:
+- Nachtrag vom 13. Dezember 2024, in Kraft seit 1. März 2025 (OGS
+2025, 2)
+
+6
 
 415.423
 
@@ -276,6 +285,10 @@ Fundstelle
 04.07.2013
 04.07.2013
 04.07.2013
+13.12.2024
+13.12.2024
+13.12.2024
+13.12.2024
 
 01.03.2013
 01.09.2013
@@ -284,6 +297,10 @@ Fundstelle
 01.09.2013
 01.09.2013
 01.09.2013
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
 
 Erlass
 Titel 3a.
@@ -292,10 +309,18 @@ Titel 4.
 Art. 10 Abs. 1
 Titel 5.
 Titel 6.
+Art. 3 Abs. 1
+Art. 3 Abs. 5
+Art. 5 Abs. 1
+Art. 8 Abs. 1
 
 Erstfassung
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -308,8 +333,12 @@ OGS 2013, 38
 OGS 2013, 38
 OGS 2013, 38
 OGS 2013, 38
+OGS 2025, 2
+OGS 2025, 2
+OGS 2025, 2
+OGS 2025, 2
 
-6
+7
 
 415.423
 
@@ -325,43 +354,63 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 5
+Art. 5 Abs. 1
 Titel 3a.
 Art. 7a
 Titel 4.
+Art. 8 Abs. 1
 Art. 10 Abs. 1
 Titel 5.
 Titel 6.
 
 14.12.2012
+13.12.2024
+13.12.2024
+13.12.2024
 04.07.2013
 04.07.2013
 04.07.2013
+13.12.2024
 04.07.2013
 04.07.2013
 04.07.2013
 
 01.03.2013
+01.03.2025
+01.03.2025
+01.03.2025
 01.09.2013
 01.09.2013
 01.09.2013
+01.03.2025
 01.09.2013
 01.09.2013
 01.09.2013
 
 Erstfassung
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 
 OGS 2012, 85
+OGS 2025, 2
+OGS 2025, 2
+OGS 2025, 2
 OGS 2013, 38
 OGS 2013, 38
 OGS 2013, 38
+OGS 2025, 2
 OGS 2013, 38
 OGS 2013, 38
 OGS 2013, 38
 
-7
+8
