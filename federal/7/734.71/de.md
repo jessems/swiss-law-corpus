@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-226-20250101-de-xml-1.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2008-226-20250301-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Stromversorgungsverordnung
 
 (StromVV)
 
-vom 14. März 2008 (Stand am 1. Januar 2025)
+vom 14. März 2008 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -118,7 +118,7 @@ Für die Berechnung der anrechenbaren Energiekosten gelten die folgenden Grunds�
 
 ###### Art. 4b[^18] Standardstromprodukt
 
-Die Verteilnetzbetreiber müssen bei der Stromkennzeichnung ab dem Tarifjahr 2028 gegenüber den Endverbrauchern, die mit dem Standardstromprodukt (Art. 6 Abs. 2<sup>bis</sup> StromVG) versorgt werden, für mindestens zwei Drittel der in jedem Quartal gelieferten Elektrizität Herkunftsnachweiswese verwenden, die eine inländische und erneuerbare Herkunft des Stroms belegen.
+Die Verteilnetzbetreiber müssen bei der Stromkennzeichnung ab dem Tarifjahr 2028 gegenüber den Endverbrauchern, die mit dem Standardstromprodukt (Art. 6 Abs. 2<sup>bis</sup> StromVG) versorgt werden, für mindestens zwei Drittel der in jedem Quartal gelieferten Elektrizität Herkunftsnachweise verwenden, die eine inländische und erneuerbare Herkunft des Stroms belegen.
 
 ###### Art. 4c[^19] Absicherung gegen Marktpreisschwankungen
 
@@ -128,7 +128,7 @@ Die Verteilnetzbetreiber müssen Strategien für eine strukturierte Beschaffung 
 
 <sup>1</sup> Von den Kosten, die für Massnahmen zur Erreichung der Zielvorgaben zur Effizienzsteigerung anfallen, kann den Endverbrauchern mit Grundversorgung derjenige Anteil belastet werden, der ihrem Anteil am Referenzstromabsatz entspricht.
 
-<sup>2</sup> Festen Endverbrauchern und Endverbrauchern, die auf den Netzzugang verzichtet haben und die für die Bestimmung des Referenzstromabsatzes nicht berücksichtigt werden (Art. 51*a* Abs. 2 der Energieverordnung vom 1. November 2017[^21] [EnV]), dürfen nicht mit Kosten belastet werden.
+<sup>2</sup> Feste Endverbraucher und Endverbraucher, die auf den Netzzugang verzichtet haben und die für die Bestimmung des Referenzstromabsatzes nicht berücksichtigt werden (Art. 51*a* Abs. 2 der Energieverordnung vom 1. November 2017[^21] [EnV]), dürfen nicht mit Kosten belastet werden.
 
 <sup>3</sup>
 
@@ -136,7 +136,7 @@ Die Kosten sind nur anrechenbar, wenn die Verteilnetzbetreiber:
 
 - a. die Massnahmen in einem transparenten, diskriminierungsfreien und marktorientierten Verfahren in Auftrag gegeben haben;
 - b. die Nachweise von Massnahmen höchstens zu marktüblichen Ansätzen erworben haben;
-- c. die Massnahmen kostenbasiert, jedoch höchsten zu marktüblichen Ansätzen selber umgesetzt haben.
+- c. die Massnahmen kostenbasiert, jedoch höchstens zu marktüblichen Ansätzen selber umgesetzt haben.
 
 ###### Art. 4e[^22] Mitteilung von Änderungen der Grundversorgungstarife
 
@@ -542,25 +542,27 @@ Für die jährliche Verzinsung der für den Betrieb der Netze notwendigen Vermö
   - 2. das betriebsnotwendige Nettoumlaufvermögen.
 - b.[^92] Der kalkulatorische Zinssatz entspricht dem Satz der durchschnittlichen Kosten des eingesetzten Kapitals (durchschnittlicher Kapitalkostensatz, Weighted Average Cost of Capital, WACC).
 
-<sup>3bis</sup> Das UVEK legt den WACC jährlich nach Anhang 1 fest.[^93]
+<sup>3bis</sup> Das UVEK legt den WACC, basierend auf der Berechnung des BFE gemäss den Vorgaben von Anhang 1, jährlich fest. Es konsultiert dazu vorgängig die ElCom.[^93]
 
-<sup>4</sup> Können die ursprünglichen Anschaffungs- bzw. Herstellkosten für bestehende Anlagen ausnahmsweise nicht mehr festgestellt werden, so sind sie wie folgt zu berechnen: Die Wiederbeschaffungspreise werden transparent mit sachgerechten, offiziell ausgewiesenen Preisindizes auf den Anschaffungs- bzw. Herstellzeitpunkt zurückgerechnet. Bereits in Rechnung gestellte Betriebs- und Kapitalkosten für betriebsnotwendige Vermögenswerte sind dabei in Abzug zu bringen. In jedem Fall ist höchstens der Wert einer vergleichbaren Anlage anrechenbar. Vom so ermittelten Wert sind 20 Prozent in Abzug zu bringen.[^94]
+<sup>3ter</sup> Es veröffentlicht den WACC für das Folgejahr jeweils bis Ende März im Internet und im Bundesblatt.[^94]
 
-###### Art. 13a[^95] Kostenzuordnung für Massnahmen bei Gefährdung des sicheren Übertragungsnetzbetriebs
+<sup>4</sup> Können die ursprünglichen Anschaffungs- bzw. Herstellkosten für bestehende Anlagen ausnahmsweise nicht mehr festgestellt werden, so sind sie wie folgt zu berechnen: Die Wiederbeschaffungspreise werden transparent mit sachgerechten, offiziell ausgewiesenen Preisindizes auf den Anschaffungs- bzw. Herstellzeitpunkt zurückgerechnet. Bereits in Rechnung gestellte Betriebs- und Kapitalkosten für betriebsnotwendige Vermögenswerte sind dabei in Abzug zu bringen. In jedem Fall ist höchstens der Wert einer vergleichbaren Anlage anrechenbar. Vom so ermittelten Wert sind 20 Prozent in Abzug zu bringen.[^95]
+
+###### Art. 13a[^96] Kostenzuordnung für Massnahmen bei Gefährdung des sicheren Übertragungsnetzbetriebs
 
 Die folgenden Kosten sind nicht als Kosten für Massnahmen bei Gefährdung des sicheren Übertragungsnetzbetriebs nach Artikel 20*a* Absatz 5 StromVG anrechenbar:
 
 - a. von Verteilnetzbetreibern für Massnahmen, die zu ihren regulären Aufgaben nach Artikel 8 Absatz 1 Buchstabe a StromVG gehören;
 - b. von Erzeugern, Endverbrauchern und Speicherbetreibern für Massnahmen zur Unterstützung von Verteilnetzbetreibern nach Artikel 8 Absatz 1<sup>bis</sup> erster Satz StromVG.
 
-###### Art. 13a<sup>bis</sup>[^96] Anrechenbare Kosten von Mess-, Steuer- und Regelsystemen
+###### Art. 13a<sup>bis</sup>[^97] Anrechenbare Kosten von Mess-, Steuer- und Regelsystemen
 
 Als anrechenbare Kosten gelten:
 
 - a. die Kapital- und Betriebskosten von Messsystemen nach dieser Verordnung;
-- b.[^97] die Kapital- und Betriebskosten von Steuer- und Regelsystemen, die im Sinn von Artikel 8*c* eingesetzt werden, einschliesslich der ausgerichteten Vergütung (Art. 8*c* Abs. 1 Bst. c).
+- b.[^98] die Kapital- und Betriebskosten von Steuer- und Regelsystemen, die im Sinn von Artikel 8*c* eingesetzt werden, einschliesslich der ausgerichteten Vergütung (Art. 8*c* Abs. 1 Bst. c).
 
-###### Art. 13b[^98] Anrechenbare Kosten von innovativen Massnahmen für intelligente Netze
+###### Art. 13b[^99] Anrechenbare Kosten von innovativen Massnahmen für intelligente Netze
 
 <sup>1</sup> Als innovative Massnahme für intelligente Netze gilt das Erproben und Nutzen neuartiger Methoden und Produkte aus Forschung und Entwicklung zum Zwecke einer zukünftigen Erhöhung der Sicherheit, Leistungsfähigkeit oder Effizienz des Netzes.
 
@@ -573,13 +575,13 @@ Die Kosten solcher Massnahmen gelten bis zu einem Betrag von höchstens 1 Prozen
 
 <sup>3</sup> Die Netzbetreiber dokumentieren ihre innovativen Massnahmen und veröffentlichen die Dokumentation. Sie beschreiben namentlich das Projekt, die angewendete Methode, den erwarteten und den erzielten Nutzen sowie die Auslagen. Die ElCom kann Mindestanforderungen festlegen.
 
-###### Art. 13c[^99] Anrechenbare Kosten von Massnahmen zur Sensibilisierung im Bereich der Verbrauchsreduktion
+###### Art. 13c[^100] Anrechenbare Kosten von Massnahmen zur Sensibilisierung im Bereich der Verbrauchsreduktion
 
 <sup>1</sup> Als anrechenbare Kosten von Massnahmen zur Sensibilisierung im Bereich der Verbrauchsreduktion gelten die Kosten, die dem Verteilnetzbetreiber dadurch entstehen, dass er die Messdaten der Endverbraucher in seinem Netzgebiet so bearbeitet, dass diese ihren individuellen Elektrizitätsverbrauch während verschiedener Zeitperioden mit demjenigen anderer Endverbraucher mit gleichartiger Verbrauchscharakteristik vergleichen können.
 
 <sup>2</sup> Die Kosten solcher Massnahmen gelten bis zu einem Betrag von höchstens 0,5 Prozent der anrechenbaren Betriebskosten des Netzbetreibers im betreffenden Jahr, höchstens aber bis zu einem Betrag von 250 000 Franken pro Jahr, als anrechenbare Betriebskosten.
 
-###### Art. 13d[^100] Anrechenbare Kosten von Informationsmassnahmen und von Öffentlichkeitsarbeit
+###### Art. 13d[^101] Anrechenbare Kosten von Informationsmassnahmen und von Öffentlichkeitsarbeit
 
 <sup>1</sup> Als anrechenbare Kosten von Informationsmassnahmen gelten die Kosten des Netzbetreibers für die Bereitstellung von Informationen im Rahmen eines Vorhabens nach Artikel 15 Absatz 3<sup>bis</sup> Buchstabe b StromVG, namentlich über Umfang, Notwendigkeit und zeitlichen Ablauf des Vorhabens sowie über dessen voraussichtliche Auswirkungen auf Umwelt, Raum und Betroffene, soweit diese Informationen notwendig sind, um den vom Vorhaben Betroffenen die Meinungsbildung und die allfällige Mitwirkung am Verfahren zu ermöglichen.
 
@@ -587,7 +589,7 @@ Die Kosten solcher Massnahmen gelten bis zu einem Betrag von höchstens 1 Prozen
 
 <sup>3</sup> Die anrechenbaren Kosten nach diesem Artikel sind nach den Grundsätzen der Artikel 12 und 13 den Betriebs- und Kapitalkosten zuzuordnen.
 
-###### Art. 13e[^101] Erzeugungsbedingte Verstärkungen: Kosten
+###### Art. 13e[^102] Erzeugungsbedingte Verstärkungen: Kosten
 
 <sup>1</sup> Netzverstärkungen aufgrund von Anlagen, die auf der Transformationsebene zwischen dem Nieder- und dem Mittelspannungsnetz angeschlossen werden, fallen unter Artikel 15*b* Absatz 3 StromVG.
 
@@ -597,7 +599,7 @@ Die Kosten solcher Massnahmen gelten bis zu einem Betrag von höchstens 1 Prozen
 
 <sup>4</sup> Verteilnetzbetreiber haben die Abgeltungen und Vergütungen für Netzverstärkungen nach Artikel 15*b* Absatz 3 und 4 StromVG vom regulatorischen Anlagevermögen in Abzug zu bringen.
 
-###### Art. 13f[^102] Erzeugungsbedingte Verstärkungen: Aufgaben
+###### Art. 13f[^103] Erzeugungsbedingte Verstärkungen: Aufgaben
 
 <sup>1</sup>
 
@@ -641,17 +643,17 @@ Die ElCom muss:
 Die nationale Netzgesellschaft stellt individuell in Rechnung:
 
 - a. den Netzbetreibern und den direkt am Übertragungsnetz angeschlossenen Endverbrauchern die Kosten für den Ausgleich von Wirkverlusten und die Lieferung von Blindenergie, die sie verursacht haben;
-- b.[^103] den Bilanzgruppen die verursachten Kosten für die Ausgleichsenergie, inklusive der Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, und für das Fahrplanmanagement sowie die Bezüge aus der Stromreserve gemäss WResV[^104];
-- c.[^105] den Verursachern von Mindererlösen für die grenzüberschreitende Netznutzung den entsprechenden Betrag; das UVEK kann für die Gewährung von Ausnahmen nach Artikel 17 Absatz 6 StromVG abweichende Regeln vorsehen.
+- b.[^104] den Bilanzgruppen die verursachten Kosten für die Ausgleichsenergie, inklusive der Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, und für das Fahrplanmanagement sowie die Bezüge aus der Stromreserve gemäss WResV[^105];
+- c.[^106] den Verursachern von Mindererlösen für die grenzüberschreitende Netznutzung den entsprechenden Betrag; das UVEK kann für die Gewährung von Ausnahmen nach Artikel 17 Absatz 6 StromVG abweichende Regeln vorsehen.
 
 <sup>2</sup>
 
 Sie stellt den Netzbetreibern und den am Übertragungsnetz direkt angeschlossenen Endverbrauchern entsprechend der bezogenen elektrischen Energie der Endverbraucher folgende Kosten in Rechnung:
 
-- a.[^106] die Kosten für Systemmanagement, Messdatenmanagement, Schwarzstart- und Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung, Primärregelung und die Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, welche nicht einer Bilanzgruppe zugeordnet werden können. Die ElCom legt jährlich den Höchstbetrag fest;
-- a<sup>bis</sup>.[^107] die Kosten im Zusammenhang mit der Stromreserve gemäss WResV;
-- b.[^108] die Kosten für Verstärkungen im Verteilnetz und von Anschlussleitungen nach Artikel 15*b* Absätze 3–5 StromVG;
-- c.[^109] …
+- a.[^107] die Kosten für Systemmanagement, Messdatenmanagement, Schwarzstart- und Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung, Primärregelung und die Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, welche nicht einer Bilanzgruppe zugeordnet werden können. Die ElCom legt jährlich den Höchstbetrag fest;
+- a<sup>bis</sup>.[^108] die Kosten im Zusammenhang mit der Stromreserve gemäss WResV;
+- b.[^109] die Kosten für Verstärkungen im Verteilnetz und von Anschlussleitungen nach Artikel 15*b* Absätze 3–5 StromVG;
+- c.[^110] …
 
 <sup>3</sup>
 
@@ -672,13 +674,13 @@ Die nicht individuell in Rechnung gestellten anrechenbaren Kosten, Abgaben und L
 
 <sup>2</sup> Das Entgelt für die Netznutzung darf pro Netzebene die anrechenbaren Kosten sowie Abgaben und Leistungen an Gemeinwesen dieser Netzebene nicht übersteigen.
 
-<sup>3</sup> Entstehen in Verteilnetzen durch Anschluss oder Betrieb von Erzeugungsanlagen oder von Speichern ohne Endverbrauch unverhältnismässige Mehrkosten, so sind diese nicht Teil der Netzkosten. Sie müssen in einem angemessenen Umfang von den Erzeugern und den Betreibern der Speicher ohne Endverbrauch getragen werden.[^110]
+<sup>3</sup> Entstehen in Verteilnetzen durch Anschluss oder Betrieb von Erzeugungsanlagen oder von Speichern ohne Endverbrauch unverhältnismässige Mehrkosten, so sind diese nicht Teil der Netzkosten. Sie müssen in einem angemessenen Umfang von den Erzeugern und den Betreibern der Speicher ohne Endverbrauch getragen werden.[^111]
 
 ###### Art. 17 Anlastung von Kosten zwischen Netzen und Ermittlung der Höchstleistung
 
 Die Netzbetreiber legen transparente und diskriminierungsfreie Richtlinien für die Anlastung von Kosten zwischen direkt miteinander verbundenen Netzen der gleichen Netzebene und für die einheitliche Ermittlung des jährlichen Mittelwertes der tatsächlichen monatlichen Höchstleistung fest.
 
-###### Art. 18[^111] Netznutzungstarife
+###### Art. 18[^112] Netznutzungstarife
 
 <sup>1</sup> Die Netzbetreiber sind verantwortlich für die Festlegung der Netznutzungstarife.
 
@@ -688,7 +690,7 @@ Die Netzbetreiber legen transparente und diskriminierungsfreie Richtlinien für 
 
 <sup>4</sup> Sie können ihnen zusätzliche Netznutzungstarife zur Auswahl stellen, den Endverbrauchern mit Leistungsmessung auch solche mit einer nichtdegressive Arbeitskomponente (Rp./kWh) von weniger als 70 Prozent.
 
-###### Art. 18a[^112] Deckungsdifferenzen im Bereich der Netzkosten
+###### Art. 18a[^113] Deckungsdifferenzen im Bereich der Netzkosten
 
 <sup>1</sup> Stimmt die Summe des Netznutzungsentgelts, das der Netzbetreiber während eines Tarifjahres erhoben hat, nicht mit den anrechenbaren Netzkosten überein (Deckungsdifferenz), so muss er diese Abweichung innert der nächsten drei Tarifjahre ausgleichen. Bei einer Unterdeckung kann er auf den Ausgleich verzichten.
 
@@ -701,11 +703,11 @@ Der Zinssatz, den der Netzbetreiber gegenüber dem Endverbraucher anwenden muss,
 - a. bei einer Unterdeckung: höchstens dem Fremdkapitalkostensatz gemäss Anhang 1;
 - b. bei einer Überdeckung: mindestens dem Fremdkapitalkostensatz gemäss Anhang 1.
 
-###### Art. 18b[^113] Befreiung von der Pflicht zur Entrichtung des Netznutzungsentgelts
+###### Art. 18b[^114] Befreiung von der Pflicht zur Entrichtung des Netznutzungsentgelts
 
-Die Befreiung von der Pflicht zur Entrichtung des Netznutzungsentgelts (Art. 14*a* Abs. 1 und 3 StromVG) umfasst auch die Kosten für die Systemdienstleistungen, die Stromreserve nach der WResV[^114] und den Netzzuschlag nach Artikel 35 EnG sowie die Kosten im Zusammenhang mit den Artikeln 15*a* und 15*b* StromVG.
+Die Befreiung von der Pflicht zur Entrichtung des Netznutzungsentgelts (Art. 14*a* Abs. 1 und 3 StromVG) umfasst auch die Kosten für die Systemdienstleistungen, die Stromreserve nach der WResV[^115] und den Netzzuschlag nach Artikel 35 EnG sowie die Kosten im Zusammenhang mit den Artikeln 15*a* und 15*b* StromVG.
 
-###### Art. 19[^115] Effizienzvergleiche sowie Überprüfung der Netznutzungs- und Elektrizitätstarife oder einzelner Kostenkomponenten
+###### Art. 19[^116] Effizienzvergleiche sowie Überprüfung der Netznutzungs- und Elektrizitätstarife oder einzelner Kostenkomponenten
 
 <sup>1</sup> Zur Überprüfung der Netznutzungstarife und -entgelte sowie der Elektrizitätstarife oder einzelner Kostenkomponenten eines effizienten Netzes, einer effizienten Energielieferung an Endverbraucher in der Grundversorgung oder eines effizienten Messwesens in der Grundversorgung kann die ElCom die Kosten vergleichbarer Netzbetreiber heranziehen. Sie wendet bei Effizienzvergleichen soweit möglich statistisch-ökonometrische Methoden an. Bei derartigen Effizienzvergleichen, die sich auf die gesamten Netzkosten beziehen, hört die ElCom die betroffenen Kreise vorgängig an.
 
@@ -715,7 +717,7 @@ Die Befreiung von der Pflicht zur Entrichtung des Netznutzungsentgelts (Art. 14*
 
 ## 3. Abschnitt: Engpässe bei grenzüberschreitenden Lieferungen, Ausnahmen beim Netzzugang und bei der Berechnung der anrechenbaren Netzkosten
 
-###### Art. 20[^116] Handhabung der Vorrangregelung bei grenzüberschreitenden Lieferungen
+###### Art. 20[^117] Handhabung der Vorrangregelung bei grenzüberschreitenden Lieferungen
 
 Die nationale Netzgesellschaft erstattet der ElCom Bericht über die Handhabung der Vorrangregelung nach Absatz 17 Absatz 2 StromVG und stellt ihr einen Antrag für die Verwendung der Einnahmen nach Artikel 17 Absatz 5 StromVG.
 
@@ -733,7 +735,7 @@ Die nationale Netzgesellschaft erstattet der ElCom Bericht über die Handhabung 
 
 <sup>2</sup> Sie legt die Preise für die Systemdienstleistungen so fest, dass deren Kosten gedeckt werden. Resultiert aus dem Verkauf von Systemdienstleistungen ein Gewinn oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
 
-<sup>3–5</sup> …[^117]
+<sup>3–5</sup> …[^118]
 
 <sup>6</sup> Sie erstattet der ElCom jährlich Bericht über die tatsächliche Erbringung und Anlastung der Kosten der Systemdienstleistungen.
 
@@ -747,25 +749,25 @@ Die nationale Netzgesellschaft erstattet der ElCom Bericht über die Handhabung 
 
 <sup>4</sup> Jede Bilanzgruppe hat einen beteiligten Teilnehmer zu bezeichnen, der die Bilanzgruppe gegenüber der nationalen Netzgesellschaft und Dritten vertritt (Bilanzgruppenverantwortlicher).
 
-<sup>5</sup> …[^118]
+<sup>5</sup> …[^119]
 
-###### Art. 24[^119] Bilanzgruppe für erneuerbare Energien
+###### Art. 24[^120] Bilanzgruppe für erneuerbare Energien
 
 <sup>1</sup> Das BFE bezeichnet nach Anhörung der nationalen Netzgesellschaft den Verantwortlichen der Bilanzgruppe für erneuerbare Energien.
 
-<sup>2</sup> Der Verantwortliche der Bilanzgruppe für erneuerbare Energien legt in Richtlinien transparente und diskriminierungsfreie Regeln für die Einspeisung von Elektrizität zum Referenzmarktpreis nach Artikel 14 Absatz 1 oder 105 Absatz 1 EnFV[^120] fest.[^121] Diese Richtlinien müssen vom BFE genehmigt werden.
+<sup>2</sup> Der Verantwortliche der Bilanzgruppe für erneuerbare Energien legt in Richtlinien transparente und diskriminierungsfreie Regeln für die Einspeisung von Elektrizität zum Referenzmarktpreis nach Artikel 14 Absatz 1 oder 105 Absatz 1 EnFV[^121] fest.[^122] Diese Richtlinien müssen vom BFE genehmigt werden.
 
 <sup>3</sup> Er erstellt Fahrpläne und stellt diese der nationalen Netzgesellschaft zu.
 
 <sup>4</sup> Der Verantwortliche der Bilanzgruppe für erneuerbare Energien fordert die Kosten für die unvermeidbare Ausgleichsenergie seiner Bilanzgruppe und seine Vollzugskosten beim BFE zulasten des Netzzuschlagsfonds ein.
 
-###### Art. 24a und 24b[^122]
+###### Art. 24a und 24b[^123]
 
-###### Art. 25[^123] Zuordnung der Einspeisepunkte
+###### Art. 25[^124] Zuordnung der Einspeisepunkte
 
-<sup>1</sup> Einspeisepunkte mit einer Anschlussleistung von höchstens 30 kVA, über die Elektrizität zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 der EnFV[^124] abgenommen wird und die nicht mit einer Lastgangmessung mit automatischer Datenübermittlung oder einem intelligenten Messsystem ausgestattet sind, sowie Einspeisepunkte, über die Elektrizität nach Artikel 73 Absatz 4 EnG[^125] abgenommen wird, sind im Umfang der abgenommenen Elektrizität der Bilanzgruppe zugeordnet, welche die festen Endverbraucher in diesem Netzgebiet beliefert.
+<sup>1</sup> Einspeisepunkte mit einer Anschlussleistung von höchstens 30 kVA, über die Elektrizität zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 der EnFV[^125] abgenommen wird und die nicht mit einer Lastgangmessung mit automatischer Datenübermittlung oder einem intelligenten Messsystem ausgestattet sind, sowie Einspeisepunkte, über die Elektrizität nach Artikel 73 Absatz 4 EnG[^126] abgenommen wird, sind im Umfang der abgenommenen Elektrizität der Bilanzgruppe zugeordnet, welche die festen Endverbraucher in diesem Netzgebiet beliefert.
 
-<sup>2</sup> Einspeisepunkte, über die Elektrizität von Anlagen mit einer Leistung von weniger als 100 kW (Art. 14 Abs. 1 EnFV) oder von Anlagen mit einer Leistung ab 100 kW bis weniger als 500 kW, die bereits eine Vergütung nach bisherigem Recht erhalten, zum Referenzmarktpreis abgenommen wird und die mit einer Lastgangmessung mit automatischer Datenübermittlung oder einem intelligenten Messsystem ausgestattet sind, sind im Umfang der abgenommenen Elektrizität der Bilanzgruppe für erneuerbare Energien zugeordnet.[^126]
+<sup>2</sup> Einspeisepunkte, über die Elektrizität von Anlagen mit einer Leistung von weniger als 100 kW (Art. 14 Abs. 1 EnFV) oder von Anlagen mit einer Leistung ab 100 kW bis weniger als 500 kW, die bereits eine Vergütung nach bisherigem Recht erhalten, zum Referenzmarktpreis abgenommen wird und die mit einer Lastgangmessung mit automatischer Datenübermittlung oder einem intelligenten Messsystem ausgestattet sind, sind im Umfang der abgenommenen Elektrizität der Bilanzgruppe für erneuerbare Energien zugeordnet.[^127]
 
 ###### Art. 26 Regel- und Ausgleichsenergie
 
@@ -773,9 +775,9 @@ Die nationale Netzgesellschaft erstattet der ElCom Bericht über die Handhabung 
 
 <sup>2</sup> Die Beschaffung von Regelenergie kann, soweit technisch möglich, auch grenzüberschreitend erfolgen.
 
-<sup>3</sup> Verkauft ein Erzeuger, dessen Anlage Elektrizität nach Artikel 15 EnG[^127] oder zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV[^128] einspeist, die physisch gelieferte Elektrizität oder einen Teil davon der nationalen Netzgesellschaft als Regelenergie, so erhält er für diese Elektrizität weder eine Vergütung nach Artikel 15 EnG noch den Referenzmarktpreis nach Artikel 25 Absatz 1 Buchstabe b EnFV.[^129]
+<sup>3</sup> Verkauft ein Erzeuger, dessen Anlage Elektrizität nach Artikel 15 EnG[^128] oder zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV[^129] einspeist, die physisch gelieferte Elektrizität oder einen Teil davon der nationalen Netzgesellschaft als Regelenergie, so erhält er für diese Elektrizität weder eine Vergütung nach Artikel 15 EnG noch den Referenzmarktpreis nach Artikel 25 Absatz 1 Buchstabe b EnFV.[^130]
 
-# 4a. Kapitel:[^130] Pilotprojekte
+# 4a. Kapitel:[^131] Pilotprojekte
 
 ###### Art. 26a
 
@@ -799,11 +801,11 @@ Das Gesuch für ein Pilotprojekt ist beim UVEK einzureichen. Es muss alle Angabe
 
 <sup>6</sup> Das BFE führt nach Abschluss des Projekts und im Hinblick auf den möglichen Erlass einer Gesetzesänderung zuhanden des UVEK eine Evaluation durch. Es informiert die Öffentlichkeit über die Projekte und über die gewonnenen Erkenntnisse.
 
-# 4b. Kapitel:[^131] Informationen zum Elektrizitätsgrosshandelsmarkt
+# 4b. Kapitel:[^132] Informationen zum Elektrizitätsgrosshandelsmarkt
 
-###### Art. 26a<sup>bis</sup>[^132] Informationspflicht
+###### Art. 26a<sup>bis</sup>[^133] Informationspflicht
 
-<sup>1</sup> Wer Sitz oder Wohnsitz in der Schweiz hat, an einem Elektrizitätsgrosshandelsmarkt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EU-REMIT-Verordnung)[^133] verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in gleicher Form auch der ElCom liefern.
+<sup>1</sup> Wer Sitz oder Wohnsitz in der Schweiz hat, an einem Elektrizitätsgrosshandelsmarkt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EU-REMIT-Verordnung)[^134] verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in gleicher Form auch der ElCom liefern.
 
 <sup>2</sup>
 
@@ -839,7 +841,7 @@ Als Grosshandelsprodukte gelten, unabhängig davon, ob sie an der Börse oder au
 
 <sup>3</sup> Sie bewahrt die Daten so lange auf, wie sie sie braucht, längstens aber zehn Jahre nach der Datenlieferung. Danach bietet sie sie dem Bundesarchiv an. Daten, die das Bundesarchiv nicht für archivierungswürdig hält, werden gelöscht.
 
-# 4c. Kapitel:[^134] Veröffentlichung von Qualitäts- und Effizienzvergleichen
+# 4c. Kapitel:[^135] Veröffentlichung von Qualitäts- und Effizienzvergleichen
 
 ###### Art. 26d
 
@@ -862,13 +864,13 @@ Als Grosshandelsprodukte gelten, unabhängig davon, ob sie an der Börse oder au
 Es erlässt die notwendigen technischen und administrativen Vorschriften, namentlich kann es:
 
 - a. technische und administrative Mindestanforderungen an ein sicheres, leistungsfähiges und effizientes Netz festlegen; und
-- b. internationale technische und administrative Bestimmungen und Normen sowie Empfehlungen anerkannter Fachorganisationen für verbindlich erklären.[^135]
+- b. internationale technische und administrative Bestimmungen und Normen sowie Empfehlungen anerkannter Fachorganisationen für verbindlich erklären.[^136]
 
 <sup>3</sup> Es erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit der Massnahmen des StromVG und der Verordnung.
 
-<sup>4</sup> Die Netzbetreiber konsultieren vor dem Erlass von Richtlinien nach Artikel 3 Absätze 1 und 2, 7 Absatz 2, 8*b*Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23 Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie veröffentlichen diese Richtlinien und die Richtlinie nach Artikel 8 Absatz 2 über eine einzige frei zugängliche Adresse im Internet. Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen Ausführungsbestimmungen erlassen.[^136]
+<sup>4</sup> Die Netzbetreiber konsultieren vor dem Erlass von Richtlinien nach Artikel 3 Absätze 1 und 2, 7 Absatz 2, 8*b*Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23 Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie veröffentlichen diese Richtlinien und die Richtlinie nach Artikel 8 Absatz 2 über eine einzige frei zugängliche Adresse im Internet. Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen Ausführungsbestimmungen erlassen.[^137]
 
-<sup>5</sup> Für den Beizug von privaten Organisationen gilt Artikel 67 EnG[^137] sinngemäss.[^138]
+<sup>5</sup> Für den Beizug von privaten Organisationen gilt Artikel 67 EnG[^138] sinngemäss.[^139]
 
 ## 2. Abschnitt: Änderung bisherigen Rechts
 
@@ -878,7 +880,7 @@ Die Änderungen bisherigen Rechts werden im Anhang geregelt.
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 29[^139]
+###### Art. 29[^140]
 
 ###### Art. 30 Anpassung bestehender Vertragverhältnisse
 
@@ -890,7 +892,7 @@ Die Änderungen bisherigen Rechts werden im Anhang geregelt.
 
 Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss Artikel 32 StromVG bedarf einer Bewilligung der ElCom. Der Antrag nach Artikel 20 Absatz 1 an die ElCom muss die weiteren Kosten im Übertragungsnetz ausweisen und darlegen, inwiefern diese nicht durch das Netznutzungsentgelt gedeckt sind.
 
-## 4. Abschnitt:[^140] Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
+## 4. Abschnitt:[^141] Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
 
 ###### Art. 31a Zinssatz für die betriebsnotwendigen Vermögenswerte und Korrekturfaktor
 
@@ -900,7 +902,7 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss A
 
 <sup>3</sup> Ist das Netznutzungsentgelt für das Jahr 2009 kleiner als das ausgewiesene Netznutzungsentgelt für das Jahr 2008, so kann die ElCom für das Jahr 2009 die Anwendung des Netznutzungsentgelts des Jahres 2008 genehmigen.
 
-###### Art. 31b[^141]
+###### Art. 31b[^142]
 
 ###### Art. 31c Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
 
@@ -916,7 +918,7 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss A
 
 <sup>2</sup> Verfügungen von Behörden, gegen die kein Rechtsmittel ergriffen wurde, können auf Antrag oder von Amtes wegen an die Artikel 13 Absatz 4, 15 Absatz 2 Buchstabe a, 31*a*–31*c*angepasst werden, wenn das öffentliche Interesse an der Anwendbarkeit dieser Bestimmungen das private Interesse am Bestand der Verfügung überwiegt.
 
-## 4a. Abschnitt:[^142] Übergangsbestimmung zur Änderung vom 1. November 2017
+## 4a. Abschnitt:[^143] Übergangsbestimmung zur Änderung vom 1. November 2017
 
 ###### Art. 31e Einführung intelligenter Messsysteme
 
@@ -927,9 +929,9 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss A
 Innerhalb der Übergangsfrist von Absatz 1 bestimmt der Netzbetreiber, wann er Endverbraucher und Erzeuger mit einem intelligenten Messsystem nach Artikel 8*a* und 8*b* ausstatten will. Unabhängig davon sind mit einem solchen Messsystem auszustatten:
 
 - a. Endverbraucher, wenn sie von ihrem Anspruch auf Netzzugang Gebrauch machen;
-- b.[^143] …
+- b.[^144] …
 
-<sup>3</sup> und <sup>4</sup> …[^144]
+<sup>3 und <sup>4</sup></sup> …[^145]
 
 <sup>5</sup> Notwendige Sonderabschreibungen wegen des Ausbaus von noch nicht vollständig abgeschriebenen Messeinrichtungen des Netzbetreibers sind ebenfalls anrechenbare Kosten.
 
@@ -943,9 +945,9 @@ Die Netznutzungstarife des Tarifjahres 2018 richten sich nach bisherigem Recht.
 
 ###### Art. 31h Abnahme und Vergütung von Elektrizität aus Anlagen, die zum Referenz-Marktpreis einspeisen
 
-Die Bilanzgruppe für erneuerbare Energien, die übrigen Bilanzgruppen und die Netzbetreiber müssen Elektrizität aus Anlagen, die zum Referenz-Marktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV[^145] einspeisen, bis zum 31. Dezember 2018 nach bisherigem Recht abnehmen und vergüten.
+Die Bilanzgruppe für erneuerbare Energien, die übrigen Bilanzgruppen und die Netzbetreiber müssen Elektrizität aus Anlagen, die zum Referenz-Marktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV[^146] einspeisen, bis zum 31. Dezember 2018 nach bisherigem Recht abnehmen und vergüten.
 
-## 4b. Abschnitt:[^146] Übergangsbestimmungen zur Änderung vom 3. April 2019
+## 4b. Abschnitt:[^147] Übergangsbestimmungen zur Änderung vom 3. April 2019
 
 ###### Art. 31i Übertragung von Schaltfeldern
 
@@ -953,13 +955,13 @@ Die Bilanzgruppe für erneuerbare Energien, die übrigen Bilanzgruppen und die N
 
 <sup>2</sup> Wird der Leistungsbetrieb eines Kernkraftwerks innerhalb der Übergangsfrist von Absatz 1 endgültig eingestellt, so muss das Schaltfeld beim Übergang zu diesem Kraftwerk nicht mehr übertragen werden.
 
-###### Art. 31j[^147]
+###### Art. 31j[^148]
 
-###### Art. 31k[^148] Lieferung von Elektrizität nach Artikel 6 Absatz 5<sup>bis</sup> StromVG
+###### Art. 31k[^149] Lieferung von Elektrizität nach Artikel 6 Absatz 5<sup>bis</sup> StromVG
 
 Vom Recht, Endverbraucher mit Grundversorgung nach den Bedingungen von Artikel 6 Absatz 5<sup>bis</sup> StromVG mit Elektrizität zu beliefern, dürfen die Verteilnetzbetreiber erstmals für das Tarifjahr 2019 und letztmals für das Tarifjahr 2030 Gebrauch machen.
 
-## 4c. Abschnitt:[^149] Übergangsbestimmungen zur Änderung vom 25. November 2020
+## 4c. Abschnitt:[^150] Übergangsbestimmungen zur Änderung vom 25. November 2020
 
 ###### Art. 31l
 
@@ -980,19 +982,19 @@ Der Netzbetreiber kann Messsysteme, die elektronische Messmittel mit Lastgangmes
 
 <sup>6</sup> Intelligente Messsysteme, die dem Endverbraucher, Erzeuger oder Speicherbetreiber den Abruf und das Herunterladen seiner Messdaten nicht so ermöglichen, wie in Artikel 8*a* Absatz 1 Buchstabe a Ziffer 3 und Absatz 2 Buchstabe c vorgeschrieben, sind umgehend, spätestens aber bis zum 30. Juni 2021 nachzurüsten. Ausnahmen nach den Absätzen 1 und 2 bleiben vorbehalten.
 
-## 4d. Abschnitt:[^150] Übergangsbestimmung zur Änderung vom 23. November 2022
+## 4d. Abschnitt:[^151] Übergangsbestimmung zur Änderung vom 23. November 2022
 
 ###### Art. 31m
 
 Die neuen Bestimmungen zum Umgang mit Deckungsdifferenzen gelten erstmals für die Deckungsdifferenzen des auf das Inkrafttreten folgenden Geschäftsjahres.
 
-## 4e. Abschnitt:[^151] Übergangsbestimmung zur Änderung vom 29. November 2023
+## 4e. Abschnitt:[^152] Übergangsbestimmung zur Änderung vom 29. November 2023
 
 ###### Art. 31n
 
-Innerhalb der Übergangsfrist von Artikel 31*e* Absatz 1 bestimmt der Netzbetreiber, wann er Endverbraucher und Erzeuger mit einem intelligenten Messsystem nach Artikel 8*a* und 8*b* ausstatten will. Unabhängig davon sind Erzeuger mit einem solchen Messsystem auszustatten, wenn sie eine neue Erzeugungsanlage an das Elektrizitätsnetz anschliessen, deren Installation der Bewilligungspflicht nach Artikel 6 der Niederspannungs-Installationsverordnung vom 7. November 2001[^152] unterliegt.
+Innerhalb der Übergangsfrist von Artikel 31*e* Absatz 1 bestimmt der Netzbetreiber, wann er Endverbraucher und Erzeuger mit einem intelligenten Messsystem nach Artikel 8*a* und 8*b* ausstatten will. Unabhängig davon sind Erzeuger mit einem solchen Messsystem auszustatten, wenn sie eine neue Erzeugungsanlage an das Elektrizitätsnetz anschliessen, deren Installation der Bewilligungspflicht nach Artikel 6 der Niederspannungs-Installationsverordnung vom 7. November 2001[^153] unterliegt.
 
-## 4f. Abschnitt:[^153] Übergangsbestimmung zur Änderung vom 20. November 2024
+## 4f. Abschnitt:[^154] Übergangsbestimmung zur Änderung vom 20. November 2024
 
 ###### Art. 31o
 
@@ -1005,9 +1007,9 @@ Erzeugungsbedingte Verstärkungen werden gemäss bisherigem Recht vergütet, wen
 - a. der Netzbetreiber das technische Anschlussgesuch genehmigt hat; oder
 - b. der Netzanschlussvertrag abgeschlossen wurde.
 
-## 5. Abschnitt: Inkrafttreten[^154]
+## 5. Abschnitt: Inkrafttreten[^155]
 
-###### Art. 32 …[^155]
+###### Art. 32 …[^156]
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. April 2008 in Kraft.
 
@@ -1015,107 +1017,87 @@ Erzeugungsbedingte Verstärkungen werden gemäss bisherigem Recht vergütet, wen
 
 <sup>3</sup> Artikel 2 Absatz 2 Buchstabe d tritt am 1. Januar 2010 in Kraft.
 
-<sup>4</sup> …[^156]
+<sup>4</sup> …[^157]
 
 Anhang 1
 
-(Art. 4 Abs. 3 Bst. a Ziff. 5, 4*f* Abs. 3, 8*a*Abs. 4, 13 Abs. 3<sup>bis</sup> und 18*a* Abs. 3)
+(Art. 4 Abs. 3 Bst. a Ziff. 5, 4*f* Abs. 3, 8*a* Abs. 4, 13 Abs. 3<sup>bis</sup> und 18*a* Abs. 3)
 
-# Bestimmung des durchschnittlichen Kapitalkostensatzes
+# Bestimmung des WACC
 
-## 1 Definition
+## 1 WACC
 
-- 1.1 Der durchschnittliche Kapitalkostensatz ist die Summe der mit 40 Prozent gewichteten Kosten für das Eigenkapital (Eigenkapitalkostensatz) und der mit 60 Prozent gewichteten Kosten für das Fremdkapital (Fremdkapitalkostensatz).
-- 1.2
-  Berechnungsgrundlage bilden die folgenden Parameter:
-  - a. risikoloser Zinssatz für das Eigenkapital;
-  - b. Marktrisikoprämie;
-  - c. levered Beta;
-  - d. risikoloser Zinssatz für das Fremdkapital;
-  - e. Bonitätszuschlag inklusive Emissions- und Beschaffungskosten.
-- 1.3 Der Eigenkapitalkostensatz wird berechnet, indem der risikolose Zinssatz für das Eigenkapital und das Produkt aus Marktrisikoprämie und levered Beta addiert werden.
-- 1.4 Der Fremdkapitalkostensatz wird berechnet, indem zum risikolosen Zinssatz für das Fremdkapital ein Bonitätszuschlag inklusive eines pauschalen Ansatzes für die Emissions- und Beschaffungskosten addiert wird.
-- 1.5 Das BFE konkretisiert die Vorschriften zu den Parametern nach Ziffer 1.2.
+- 1.1 Der WACC entspricht der Summe aus 40 Prozent des Eigenkapitalkostensatzes (Z<sub>EK</sub>) und 60 Prozent des Fremdkapitalkostensatzes (Z<sub>FK</sub>):
+- *WACC = 0,4 x Z**<sub>EK</sub>**+ 0,6 x Z**<sub>FK</sub>*
+- 1.2 Der Z<sub>EK</sub> entspricht der Summe aus dem risikolosen Zinssatz für das Eigenkapital (rlZ<sub>EK</sub>) und dem Produkt aus der Marktrisikoprämie (MRP) und dem Marktrisiko (*Levered Beta,* *β**<sub>i</sub>*):
+- *Z**<sub>EK</sub>**= rlZ**<sub>EK</sub>**+ MRP x β**<sub>l</sub>*
+- 1.3 Der Z<sub>FK</sub> entspricht der Summe aus dem risikolosen Zinssatz für das Fremdkapital (rlZ<sub>FK</sub>) und einem Bonitätszuschlag (BoZ), der auch die Emissions- und Beschaffungskosten berücksichtigt:
+- *Z**<sub>FK</sub>**= rlZ**<sub>FK</sub>**+ BoZ*
 
-## 2 Jährliche Berechnung und Festlegung
+## 2 Risikoloser Zinssatz für das Eigenkapital
 
-- 2.1 Das BFE ermittelt jährlich die Werte für die einzelnen Parameter und berechnet daraus den durchschnittlichen Kapitalkostensatz.
-- 2.2 Veränderungen beim risikolosen Zinssatz für das Eigenkapital, bei der Marktrisikoprämie und beim unlevered Beta (Ziff. 5.2) sind nur zu berücksichtigen, wenn die jeweiligen Grenzwerte zwei Jahre in Folge über- oder unterschritten werden.
-- 2.3 Veränderungen beim risikolosen Zinssatz für das Fremdkapital werden bereits bei einer einmaligen Über- oder Unterschreitung des jeweiligen Grenzwertes berücksichtigt. Der Bonitätszuschlag wird in Abhängigkeit von der Höhe des risikolosen Zinssatzes für das Fremdkapital festgelegt. Liegt dieser bei 0,5 Prozent oder darunter, so kommt für den Bonitätszuschlag ein 5-Jahres-Durchschnitt zur Anwendung. Liegt er über 0,5 Prozent, so wird der Bonitätszuschlag über den Jahresdurchschnitt des vorangegangenen Kalenderjahres ermittelt.
-- 2.4 Aufgrund der Berechnung des BFE und nach Konsultation der ElCom legt das UVEK den durchschnittlichen Kapitalkostensatz jährlich fest und veröffentlicht ihn im Internet und im Bundesblatt. Die Festlegung erfolgt jeweils bis Ende März, erstmals bis zum 31. März 2013 für das Jahr 2014.
+- 2.1 Der risikolose Zinssatz für das Eigenkapital entspricht der für das vorangehende Kalenderjahr veröffentlichten durchschnittlichen Jahresrendite (Zero-Bond-Rendite) von Schweizer Bundesobligationen mit einer Restlaufzeit von zehn Jahren.
+- 2.2 Fällt der so berechnete Wert zwischen zwei ganze Prozentzahlen, so wird der Mittelwert verwendet.
 
-## 3 Risikoloser Zinssatz für das Eigenkapital
+## 3 Marktrisikoprämie
 
-- 3.1 Der risikolose Zinssatz für das Eigenkapital entspricht der für das vorangehende Kalenderjahr veröffentlichten durchschnittlichen Jahresrendite von Schweizer Bundesobligationen mit einer Restlaufzeit von zehn Jahren (Zero-Bond-Rendite).
-- 3.2
-  Dabei gelten die folgenden pauschalen Werte:
-  - a. unter 3 Prozent: 2,5 Prozent;
-  - b. von 3 bis unter 4 Prozent: 3,5 Prozent;
-  - c. von 4 bis unter 5 Prozent: 4,5 Prozent;
-  - d. von 5 bis unter 6 Prozent: 5,5 Prozent;
-  - e. 6 Prozent oder mehr: 6,5 Prozent.
-- 3.3 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist (Ziff. 2.2), liegen bei 3, 4, 5 und 6 Prozent.
+- 3.1 Die Marktrisikoprämie entspricht der Differenz zwischen der erwarteten Aktienmarktrendite (*Total Market Return*) und dem risikolosen Zinssatz für das Eigenkapital (Ziff. 2).
+- 3.2 Die erwartete Aktienmarktrendite entspricht der Summe aus der realen historischen Aktienmarktrendite und der aktuellen Inflationserwartung. Fällt der so berechnete Wert zwischen zwei ganze Prozentzahlen, so wird der Mittelwert verwendet.
+- 3.3 Die reale historische Aktienmarktrendite wird aus dem Durchschnitt zwischen dem geometrischem und dem arithmetischen Mittel der realen Jahresrenditen des Schweizer Aktienmarkts seit 1926 ermittelt. Massgebend sind die im Index für Aktienrealwerte veröffentlichten Renditen.
+- 3.4 Die aktuelle Inflationserwartung entspricht der von der Schweizerischen Nationalbank im vorangehenden Kalenderjahr veröffentlichten langfristigen Inflationserwartung.
 
-## 4 Marktrisikoprämie
+## 4 Marktrisiko
 
-- 4.1 Als Marktrisikoprämie gilt die Differenz zwischen der Aktienmarktrendite (Index), als Durchschnitt von arithmetischem und geometrischem Mittel, und der Rendite einer risikolosen Anlage, als arithmetisches Mittel.
-- 4.2 Grundlage für die Ermittlung sind die veröffentlichten jeweiligen Zahlenreihen ab 1926, bei der Aktienmarktrendite der Index der Aktiennominalwerte und bei der risikolosen Anlage die Rendite von Schweizer Bundesobligationen mit einer Laufzeit von zehn Jahren.
-- 4.3
-  Für die Marktrisikoprämie gelten die folgenden pauschalen Werte:
-  - a. unter 4,5 Prozent: 4,5 Prozent;
-  - b. von 4,5 bis unter 5,5 Prozent: 5,0 Prozent;
-  - c. 5,5 Prozent oder mehr: 5,5 Prozent.
-- 4.4 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist (Ziff. 2.2), liegen bei 4,5 und 5,5 Prozent.
+- 4.1 Das *Levered Beta* entspricht dem Produkt aus dem Marktrisiko unter Ausschluss der Verschuldung (*Unlevered Beta*) und einem Faktor, der den Einfluss des Verhältnisses von Eigen- und Fremdkapital auf die Eigenkapitalrendite abbildet (Leverage-Faktor).
+- 4.2 Das *Unlevered Beta* wird mit Hilfe einer Peergroup aus vergleichbaren europäischen Netzbetreibern ermittelt. Dabei wird auf die Vergleichbarkeit der Peergroup mit Schweizer Netzbetreibern in Bezug auf den Umsatzanteil von Stromverteilung und -transport, den Regulierungsrahmen einschliesslich der Art der Preisregulierung und andere relevante Risikotreiber geachtet. Etwaige Unterschiede des Risikoprofils zwischen der Peergroup und Schweizer Netzbetreibern können mit unterschiedlichen Gewichtungen von Teilen der Peergroup oder einzelner Unternehmen der Peergroup oder mit direkten Korrekturen am *Unlevered Beta* berücksichtigt werden. Bei den erforderlichen Korrekturen wird der Fokus auf die europäischen Übertragungsnetzbetreiber gelegt.
+- 4.3 Für die Bestimmung des WACC wird das *Unlevered Beta* wie folgt gerundet:
 
-## 5 Levered Beta
+| tatsächlicher Wert | gerundeter Wert |
+|---|---|
+| unter 0,025 | 0,00 |
+| von 0,025 bis unter 0,075 | 0,05 |
+| von 0,075 bis unter 0,125 | 0,10 |
+| von 0,125 bis unter 0,175 | 0,15 |
+| von 0,175 bis unter 0,225 | 0,20 |
+| von 0,225 bis unter 0,275 | 0,25 |
+| von 0,275 bis unter 0,325 | 0,30 |
+| von 0,325 bis unter 0,375 | 0,35 |
+| von 0,375 bis unter 0,425 | 0,40 |
+| von 0,425 bis unter 0,475 | 0,45 |
+| von 0,475 bis unter 0,525 | 0,50 |
+| von 0,525 bis unter 0,575 | 0,55 |
+| von 0,575 bis unter 0,625 | 0,60 |
+| von 0,625 bis unter 0.675 | 0,65 |
+| von 0,675 bis unter 0,725 | 0,70 |
+| von 0,725 bis unter 0,775 | 0,75 |
+| von 0,775 bis unter 0,825 | 0,80 |
+| von 0,825 bis unter 0,875 | 0,85 |
+| ab 0,875 | 0,90 |
 
-- 5.1 Das levered Beta ist das Produkt aus dem unlevered Beta und dem Leveragefaktor. Der Leveragefaktor ergibt sich aus dem Eigenkapitalanteil von 40 Prozent beziehungsweise dem Fremdkapitalanteil von 60 Prozent am Gesamtkapital.
-- 5.2 Das unlevered Beta wird mit Hilfe einer Peer Group aus vergleichbaren europäischen Energieversorgungsunternehmen ermittelt. Die Beta-Werte der Peer-Group-Unternehmen werden auf monatlicher Basis über einen Zeitraum von drei Jahren ermittelt. Die Peer Group wird jährlich überprüft und wenn möglich verbessert.
-- 5.3
-  Für das unlevered Beta gelten die folgenden pauschalen Werte:
-  - a. unter 0,25: 0,2;
-  - b. von 0,25 bis unter 0,35: 0,3;
-  - c. von 0,35 bis unter 0,45: 0,4;
-  - d. von 0,45 bis unter 0,55: 0,5;
-  - e. 0,55 oder mehr: 0,6.
-- 5.4 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist (Ziff. 2.2), liegen bei 0,25, 0,35, 0,45 und 0,55.
+## 5 Risikoloser Zinssatz für das Fremdkapital
 
-## 6 Risikoloser Zinssatz für das Fremdkapital
+- 5.1 Der risikolose Zinssatz für das Fremdkapital entspricht der für das vorangehende Kalenderjahr veröffentlichten durchschnittlichen Jahresrendite (Zero-Bond-Rendite) von Schweizer Bundesobligationen mit einer Restlaufzeit von fünf Jahren.
+- 5.2 Fällt der so berechnete Wert zwischen zwei ganze Prozentzahlen, so wird der Mittelwert verwendet.
 
-- 6.1 Der risikolose Zinssatz für das Fremdkapital entspricht der für das vorangehende Kalenderjahr veröffentlichten durchschnittlichen Jahresrendite von Schweizer Bundesobligationen mit einer Restlaufzeit von fünf Jahren (Zero-Bond-Rendite).
-- 6.2
-  Dabei gelten die folgenden pauschalen Werte:
-  - a. unter 0,5 Prozent: 0,50 Prozent;
-  - b. von 0,5 bis unter 1,0 Prozent: 0,75 Prozent;
-  - c. von 1,0 bis unter 1,5 Prozent: 1,25 Prozent;
-  - d. von 1,5 bis unter 2,0 Prozent: 1,75 Prozent;
-  - e. von 2,0 bis unter 2,5 Prozent: 2,25 Prozent;
-  - f. von 2,5 bis unter 3,0 Prozent: 2,75 Prozent;
-  - g. von 3,0 bis unter 3,5 Prozent: 3,25 Prozent;
-  - h. von 3,5 bis unter 4,0 Prozent: 3,75 Prozent;
-  - i. von 4,0 bis unter 4,5 Prozent: 4,25 Prozent;
-  - j. von 4,5 bis unter 5,0 Prozent: 4,75 Prozent;
-  - k. 5,0 Prozent oder mehr: 5,00 Prozent.
-- 6.3 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist (Ziff. 2.3), liegen bei 0,5, 1,0, 1,5, 2,0, 2,5, 3,0, 3,5, 4,0, 4,5 und 5,0 Prozent.
+## 6 Bonitätszuschlag zuzüglich Emissions- und Beschaffungskosten
 
-## 7 Bonitätszuschlag inkl. Emissions- und Beschaffungskosten
+- 6.1 Als Bonitätszuschlag für das Ausfallrisiko gilt die Differenz zwischen der durchschnittlichen Verzinsung von Anleihen von Schweizer Unternehmen mit vergleichbarer Bonität wie jene der Peergroup und der durchschnittlichen Verzinsung von risikolosen Anleihen (Index-Differenz). Eigenheiten des Risikoprofils von Schweizer Stromnetzbetreibern und etwaige Unterschiede zur Peergroup sind bei der Ermittlung der Bonität zu berücksichtigen.
+- 6.2 Für die Emissions- und Beschaffungskosten werden zusätzliche 0,5 Prozentpunkte angerechnet.
+- 6.3 Der Bonitätszuschlag zuzüglich der 0,5 Prozentpunkte für Emissions- und Beschaffungskosten wird wie folgt gerundet:
 
-- 7.1 Als Bonitätszuschlag für das Ausfallrisiko gilt die Differenz zwischen der durchschnittlichen Verzinsung von Anleihen von Schweizer Unternehmen mit guter Bonität und der durchschnittlichen Verzinsung von risikolosen Anleihen (Index-Differenz).
-- 7.2 Für die Emissions- und Beschaffungskosten sind 50 Basispunkte anrechenbar, was 0,5 Prozent entspricht.
-- 7.3
-  Für die Summe aus Bonitätszuschlag inklusive Emissions- und Beschaffungskosten gelten die folgenden pauschalen Werte:
-  - a. unter 0,625 Prozent: 0,50 Prozent;
-  - b. von 0,625 bis unter 0,875 Prozent: 0,75 Prozent;
-  - c. von 0,875 bis unter 1,125 Prozent: 1,00 Prozent;
-  - d. von 1,125 bis unter 1,375 Prozent: 1,25 Prozent;
-  - e. von 1,375 bis unter 1,625 Prozent: 1,50 Prozent;
-  - f. von 1,625 bis unter 1,875 Prozent: 1,75 Prozent;
-  - g. 1,875 Prozent oder mehr: 2,00 Prozent.
-- 7.4 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist (Ziff. 2.3), liegen bei 0,625, 0,875, 1,125, 1,375, 1,625 und 1,875 Prozent.
+| tatsächlicher Wert | gerundeter Wert |
+|---|---|
+| unter 0,125 Prozent | 0,00 Prozent |
+| von 0,125 bis unter 0,375 Prozent | 0,25 Prozent |
+| von 0,375 bis unter 0,625 Prozent | 0,50 Prozent |
+| von 0,625 bis unter 0,875 Prozent | 0,75 Prozent |
+| von 0,875 bis unter 1,125 Prozent | 1,00 Prozent |
+| von 1,125 bis unter 1,375 Prozent | 1,25 Prozent |
+| von 1,375 bis unter 1,625 Prozent | 1,50 Prozent |
+| von 1,625 bis unter 1,875 Prozent | 1,75 Prozent |
 
-## 8 Übergangsbestimmung zur Änderung vom 4. Dezember 2015
-
-- Der durchschnittliche Kapitalkostensatz für das Tarifjahr 2016 bestimmt sich nach bisherigem Recht.
+- Bei höheren Werten erfolgt die Rundung analog.
+- [tab]
 
 Anhang 1a
 
@@ -1134,7 +1116,7 @@ Die Netzbetreiber, Erzeuger, Speicherbetreiber und Dienstleister nach Artikel 5*
 
 ## 2 Mindestwerte
 
-Für die nachstehenden Aufgaben müssen, soweit diese anwendbar sind, mindestens die folgenden Werte gemäss Ziffer 3.1.1 des IKT-Minimalstandards[^157] der entsprechenden Kategorie erreicht und muss deren Erreichung auf Verlangen der ElCom nachgewiesen werden (vgl. Art. 5*a* Abs. 3):
+Für die nachstehenden Aufgaben müssen, soweit diese anwendbar sind, mindestens die folgenden Werte gemäss Ziffer 3.1.1 des IKT-Minimalstandards[^158] der entsprechenden Kategorie erreicht und muss deren Erreichung auf Verlangen der ElCom nachgewiesen werden (vgl. Art. 5*a* Abs. 3):
 
 |  | Schutzniveau <br>für Kategorie A | Schutzniveau <br>für Kategorie B | Schutzniveau <br>für Kategorie C |
 |---|---|---|---|
@@ -1283,7 +1265,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^158]
+…[^159]
 
 [^1]: SR 734.7
 [^2]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
@@ -1311,7 +1293,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^24]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 706).
 [^25]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
 [^26]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 282).
-[^27]: Der IKT-Minimalstandard kann kostenlos beim Bundesamt für wirtschaftliche Landesversorgung unter www.bwl.admin.ch > Bereiche > IKT > IKT-Minimalstandard abgerufen oder per E‑Mail an: info@bwl.admin.ch bezogen werden.
+[^27]: Der IKT-Minimalstandard kann kostenlos beim Bundesamt für Cybersicherheit unter www.ncsc.admin.ch > Informationen für > Informationen für IT-Spezialistinnen und -Spezialisten > Themen > Empfehlungen IKT-Minimalstandards abgerufen werden.
 [^28]: Ursprünglich: Art. 5a. Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^29]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^30]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
@@ -1377,69 +1359,70 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^90]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1381).
 [^91]: Fassung gemäss Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. März 2013 (AS 2013 559).
 [^92]: Fassung gemäss Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. März 2013 (AS 2013 559).
-[^93]: Eingefügt durch Ziff. I der V vom 30. Jan. 2013 (AS 2013 559). Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^94]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
-[^95]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^96]: Ursprünglich: Art. 13a. Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
-[^97]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
-[^98]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
+[^93]: Eingefügt durch Ziff. I der V vom 30. Jan. 2013 (AS 2013 559). Fassung gemäss Ziff. I der V vom 12. Febr. 2025, in Kraft seit 1. März 2025 (AS 2025 121).
+[^94]: Eingefügt durch Ziff. I der V vom 12. Febr. 2025, in Kraft seit 1. März 2025 (AS 2025 121).
+[^95]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
+[^96]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^97]: Ursprünglich: Art. 13a. Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
+[^98]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^99]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^100]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
-[^101]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^101]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^102]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^103]: Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
-[^104]: SR 734.722
-[^105]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^106]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
-[^107]: Eingefügt durch Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve (AS 2022 514). Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
-[^108]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^109]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
-[^110]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^111]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
-[^112]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
-[^113]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^114]: SR 734.722
-[^115]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^116]: Fassung gemäss Ziff. I der V vom 30. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 5001).
-[^117]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 706).
-[^118]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4629).
-[^119]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
-[^120]: SR 730.03
-[^121]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft vom 1. Juni 2019 bis zum 31. Dez. 2030 (AS 2019 1381; 2022 772).
-[^122]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2016 4629). Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
-[^123]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
-[^124]: SR 730.03
-[^125]: SR 730.0
-[^126]: Fassung gemäss Ziff. III der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
-[^127]: SR 730.0
-[^128]: SR 730.03
-[^129]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
-[^130]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
-[^131]: Ursprünglich: 4a. Kapitel. Eingefügt durch Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. Juli 2013 (AS 2013 559).
-[^132]: Ursprünglich: Art. 26a.
-[^133]: Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom 25. Okt. 2011 über die Integrität und Transparenz des Energiegrosshandelsmarkts, Fassung gemäss ABl. L 326 vom 8.12.2011, S. 1.
-[^134]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^135]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^103]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^104]: Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
+[^105]: SR 734.722
+[^106]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^107]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
+[^108]: Eingefügt durch Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve (AS 2022 514). Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
+[^109]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^110]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
+[^111]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^112]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
+[^113]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
+[^114]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^115]: SR 734.722
+[^116]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^117]: Fassung gemäss Ziff. I der V vom 30. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 5001).
+[^118]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 706).
+[^119]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4629).
+[^120]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
+[^121]: SR 730.03
+[^122]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft vom 1. Juni 2019 bis zum 31. Dez. 2030 (AS 2019 1381; 2022 772).
+[^123]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2016 4629). Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
+[^124]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
+[^125]: SR 730.03
+[^126]: SR 730.0
+[^127]: Fassung gemäss Ziff. III der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
+[^128]: SR 730.0
+[^129]: SR 730.03
+[^130]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
+[^131]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
+[^132]: Ursprünglich: 4a. Kapitel. Eingefügt durch Ziff. I der V vom 30. Jan. 2013, in Kraft seit 1. Juli 2013 (AS 2013 559).
+[^133]: Ursprünglich: Art. 26a.
+[^134]: Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom 25. Okt. 2011 über die Integrität und Transparenz des Energiegrosshandelsmarkts, Fassung gemäss ABl. L 326 vom 8.12.2011, S. 1.
+[^135]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
 [^136]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^137]: SR 730.0
-[^138]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
-[^139]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
-[^140]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
-[^141]: Aufgehoben durch Ziff. I der V vom 30. Jan. 2013, mit Wirkung seit 1. März 2013 (AS 2013 559).
-[^142]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
-[^143]: Aufgehoben durch Ziff. II der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 762).
-[^144]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1381).
-[^145]: SR 730.03
-[^146]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
-[^147]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6141).
-[^148]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
-[^149]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6141).
-[^150]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
-[^151]: Eingefügt durch Ziff. II der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 762).
-[^152]: SR 734.27
-[^153]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
-[^154]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
-[^155]: Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6467).
-[^156]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
-[^157]: Siehe Fussnote zu Art. 5a Abs. 1.
-[^158]: Die Änderungen können unter AS 2008 1223 konsultiert werden.
+[^137]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^138]: SR 730.0
+[^139]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
+[^140]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
+[^141]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
+[^142]: Aufgehoben durch Ziff. I der V vom 30. Jan. 2013, mit Wirkung seit 1. März 2013 (AS 2013 559).
+[^143]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
+[^144]: Aufgehoben durch Ziff. II der V vom 29. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 762).
+[^145]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1381).
+[^146]: SR 730.03
+[^147]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
+[^148]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6141).
+[^149]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
+[^150]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6141).
+[^151]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 772).
+[^152]: Eingefügt durch Ziff. II der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 762).
+[^153]: SR 734.27
+[^154]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 706).
+[^155]: Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
+[^156]: Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6467).
+[^157]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
+[^158]: Siehe Fussnote zu Art. 5a Abs. 1.
+[^159]: Die Änderungen können unter AS 2008 1223 konsultiert werden.
