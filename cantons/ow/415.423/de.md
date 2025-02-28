@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.423"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.423/versions/779/show_as_json"
+version: "2025-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.423/versions/1930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13896"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
 
 (Gebührenverordnung-HSLU)
 
-vom 14.12.2012 (Stand 01.09.2013)
+vom 14.12.2012 (Stand 01.03.2025)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Art. 3 Gebühren für das Aufnahmeverfahren
 
-<sup>1</sup> Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 200.– bis Fr. 900.–.
+<sup>1</sup> Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 100.– bis Fr. 900.–. \*
 
 <sup>2</sup> Bei einem Übergang vom Bachelor- zum Masterstudium innerhalb der Hochschule Luzern kann die Gebühr für das Aufnahmeverfahren erlassen werden.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>4</sup> Über die genaue Höhe der Gebühren entscheidet das aufnehmende Departement der Hochschule Luzern.
 
-<sup>5</sup> Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet.
+<sup>5</sup> Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet. Ausgenommen davon ist eine Rückerstattung bereits bezahlter Gebühren von ausländischen Studierenden, wenn diese ohne eigenes Verschulden nachgewiesenermassen kein Visum erhalten. \*
 
 ###### Art. 4 Gebühren im Bereich Ausbildung
 
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### Art. 5 Gebühren im Bereich Weiterbildung
 
-<sup>1</sup> Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von Fr. 300.– bis Fr. 50 000.– kostendeckend festgelegt.
+<sup>1</sup> Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von Fr. 0.– bis Fr. 50 000.– kostendeckend festgelegt. \*
 
 # 3. PRÜFUNGS- UND DIPLOMGEBÜHREN
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### Art. 8 Administrative Gebühren
 
-<sup>1</sup> In den Studiengebühren sind die administrativen Gebühren, namentlich für die HSLU-Card oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet.
+<sup>1</sup> In den Studiengebühren sind die administrativen Gebühren, namentlich für den Studierendenausweis oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet. \*
 
 ###### Art. 9 Spezialangebote
 
@@ -139,6 +139,14 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 1. März 2013 in Kraft. Sie ist zu veröffentlichen.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2012, 85
+
+geändert durch:
+
+- Nachtrag vom 13. Dezember 2024, in Kraft seit 1. März 2025 (OGS 2025, 2)
+
 OGS 2012, 85
 
 # Änderungstabelle - Nach Beschluss
@@ -152,15 +160,23 @@ OGS 2012, 85
 | 04.07.2013 | 01.09.2013 | Art. 10 Abs. 1 | geändert | OGS 2013, 38 |
 | 04.07.2013 | 01.09.2013 | Titel 5. | geändert | OGS 2013, 38 |
 | 04.07.2013 | 01.09.2013 | Titel 6. | geändert | OGS 2013, 38 |
+| 13.12.2024 | 01.03.2025 | Art. 3 Abs. 1 | geändert | OGS 2025, 2 |
+| 13.12.2024 | 01.03.2025 | Art. 3 Abs. 5 | geändert | OGS 2025, 2 |
+| 13.12.2024 | 01.03.2025 | Art. 5 Abs. 1 | geändert | OGS 2025, 2 |
+| 13.12.2024 | 01.03.2025 | Art. 8 Abs. 1 | geändert | OGS 2025, 2 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.2012 | 01.03.2013 | Erstfassung | OGS 2012, 85 |
+| Art. 3 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
+| Art. 3 Abs. 5 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
+| Art. 5 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
 | Titel 3a. | 04.07.2013 | 01.09.2013 | eingefügt | OGS 2013, 38 |
 | Art. 7a | 04.07.2013 | 01.09.2013 | eingefügt | OGS 2013, 38 |
 | Titel 4. | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
+| Art. 8 Abs. 1 | 13.12.2024 | 01.03.2025 | geändert | OGS 2025, 2 |
 | Art. 10 Abs. 1 | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
 | Titel 5. | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
 | Titel 6. | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
