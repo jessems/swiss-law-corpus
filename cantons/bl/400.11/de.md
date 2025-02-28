@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248755/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/252769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Raumplanungs- und Baugesetz (RBV)
-Vom 27. Oktober 1998 (Stand 1. Januar 2024)
+Vom 27. Oktober 1998 (Stand 1. März 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -925,8 +925,8 @@ bzw. des Strasseneigentümers zwischen den Strassenlinien Anlagen der Verkehrsbe
 Duldung öffentlicher Einrichtungen
 1
 Die Eigentümerinnen und Eigentümer von Liegenschaften haben das Anbringen von Strassentafeln, Einrichtungen für öffentliche Beleuchtungen, Hydranten- und Schiebertafeln, Hydranten, Befestigungen für öffentliche Leitungen,
-Fixpunkten für Vermessungszwecke und ähnliche im öffentlichen Interesse
-notwendigen Einrichtungen zu dulden.
+Stromverteilkästen NE7, Fixpunkten für Vermessungszwecke und ähnliche, im
+öffentlichen Interesse notwendige Einrichtungen zu dulden. *
 16) Vgl. Anhang 1, S. 7.
 17) Vgl. Anhang 1, S. 8.
 18) Vgl. Anhang 1, S. 9.
@@ -2111,8 +2111,8 @@ GS 33.0340
 
 42
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -2509,7 +2509,7 @@ GS 33.0340
 400.11
 
 43
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2936,7 +2936,7 @@ GS 33.0340
 400.11
 
 44
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3363,7 +3363,7 @@ GS 33.0340
 400.11
 
 45
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3513,6 +3513,16 @@ eingefügt
 
 GS 2023.098
 
+18.02.2025
+
+01.03.2025
+
+§ 56 Abs. 1
+
+geändert
+
+GS 2025.008
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -3521,10 +3531,10 @@ GS 33.0340
 
 46
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3921,7 +3931,7 @@ GS 33.0340
 47
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4068,6 +4078,16 @@ GS 2014.106
 geändert
 
 GS 2014.106
+
+§ 56 Abs. 1
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
 
 § 57
 
@@ -4329,16 +4349,6 @@ geändert
 
 GS 2017.045
 
-Titel 5.4
-
-11.09.2012
-
-01.01.2014
-
-eingefügt
-
-GS 37.1037
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -4348,13 +4358,23 @@ GS 33.0340
 48
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+Titel 5.4
+
+11.09.2012
+
+01.01.2014
+
+eingefügt
+
+GS 37.1037
 
 § 79a
 
@@ -4756,16 +4776,6 @@ eingefügt
 
 GS 2014.106
 
-§ 52i IVHB
-
-02.12.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.106
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -4775,13 +4785,23 @@ GS 33.0340
 49
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 52i IVHB
+
+02.12.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.106
 
 § 52j IVHB
 
