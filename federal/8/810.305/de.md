@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 short: "KlinV"
 lang: "de"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20241101/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20241101-de-xml-26.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20250301-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über klinische Versuche <br>mit Ausnahme klinischer Versuche mit
 
 (Verordnung über klinische Versuche; KlinV)
 
-vom 20. September 2013 (Stand am 1. November 2024)
+vom 20. September 2013 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -144,9 +144,10 @@ Zusätzlich zu den Inhalten nach Artikel 16 Absatz 2 HFG muss die betroffene Per
 - f. ihr Recht, über die ihre Gesundheit betreffenden Ergebnisse informiert zu werden, sowie ihr Recht, auf diese Information zu verzichten oder eine Person zu bestimmen, die diese Entscheidung für sie treffen soll;
 - g. die Massnahmen, die zur Deckung allfälliger Schäden im Zusammenhang mit dem klinischen Versuch vorgesehen sind, einschliesslich der Vorgehensweise im Schadensfall;
 - h. den Sponsor und die Hauptfinanzierungsquellen des klinischen Versuchs;
+- h<sup>bis</sup>.[^30] Angaben zum erwarteten Zeitpunkt der Veröffentlichung der Laienzusammenfassung der Versuchsergebnisse nach Artikel 65*a* Absatz 2 und unter welchem Eintrag im Portal nach Artikel 67 diese zu finden sein werden;
 - i. weitere Inhalte, die für den Entscheid der betroffenen Person erforderlich sind.
 
-<sup>2</sup> Ist eine Weiterverwendung des im klinischen Versuch entnommenen biologischen Materials oder der im klinischen Versuch erhobenen gesundheitsbezogenen Personendaten für die Forschung beabsichtigt, so muss die betroffene Person zusätzlich über die Inhalte nach den Artikeln 28–32 der Humanforschungsverordnung vom 20. September 2013[^30] aufgeklärt werden.
+<sup>2</sup> Ist eine Weiterverwendung des im klinischen Versuch entnommenen biologischen Materials oder der im klinischen Versuch erhobenen gesundheitsbezogenen Personendaten für die Forschung beabsichtigt, so muss die betroffene Person zusätzlich über die Inhalte nach den Artikeln 28–32 der Humanforschungsverordnung vom 20. September 2013[^31] aufgeklärt werden.
 
 <sup>3</sup> Die Aufklärung kann in Etappen durchgeführt werden. Sie kann zusätzlich in anderer als der Textform erfolgen.
 
@@ -155,13 +156,13 @@ Zusätzlich zu den Inhalten nach Artikel 16 Absatz 2 HFG muss die betroffene Per
 Es ist durch geeignete Massnahmen sicherzustellen, dass die betroffene Person die wesentlichen Aufklärungsinhalte versteht; insbesondere:
 
 - a. ist die betroffene Person über Sinn und Ablauf der Aufklärung zu informieren;
-- b. sind die Aufklärungsinhalte geeignet, strukturiert und anschaulich zu vermitteln.[^31]
+- b. sind die Aufklärungsinhalte geeignet, strukturiert und anschaulich zu vermitteln.[^32]
 
-###### Art. 7a[^32] Aufklärung bei genetischen Untersuchungen
+###### Art. 7a[^33] Aufklärung bei genetischen Untersuchungen
 
 <sup>1</sup>
 
-Sofern bei der Durchführung präsymptomatischer genetischer Untersuchungen, pränataler genetischer Untersuchungen und Untersuchungen zur Familienplanung (Art. 3 Bst. e, g und i des Bundesgesetzes über genetische Untersuchungen beim Menschen vom 15. Juni 2018[^33], GUMG) Ergebnisse anfallen, die ihre Gesundheit betreffen, muss die betroffene Person zusätzlich über Folgendes aufgeklärt werden:
+Sofern bei der Durchführung präsymptomatischer genetischer Untersuchungen, pränataler genetischer Untersuchungen und Untersuchungen zur Familienplanung (Art. 3 Bst. e, g und i des Bundesgesetzes über genetische Untersuchungen beim Menschen vom 15. Juni 2018[^34], GUMG) Ergebnisse anfallen, die ihre Gesundheit betreffen, muss die betroffene Person zusätzlich über Folgendes aufgeklärt werden:
 
 - a. Zweck, Art und Aussagekraft der Untersuchung;
 - b. Häufigkeit und Art der abzuklärenden Störung;
@@ -170,11 +171,11 @@ Sofern bei der Durchführung präsymptomatischer genetischer Untersuchungen, pr�
 
 <sup>2</sup> Bei der Durchführung präsymptomatischer Untersuchungen (Art. 3 Bst. e GUMG) muss die betroffene Person zusätzlich über die Voraussetzungen, unter denen Versicherungseinrichtungen die Bekanntgabe von Daten aus durchgeführten genetischen Untersuchungen verlangen können, aufgeklärt werden (Art. 43 und Art. 44 GUMG).
 
-###### Art. 7b[^34] Aufklärung bei pränatalen Risikoabklärungen
+###### Art. 7b[^35] Aufklärung bei pränatalen Risikoabklärungen
 
-Bei der Durchführung pränataler Risikoabklärungen (Art. 3 Bst. h GUMG[^35]) muss die schwangere Frau zusätzlich über die Inhalte nach Artikel 23 GUMG aufgeklärt werden.
+Bei der Durchführung pränataler Risikoabklärungen (Art. 3 Bst. h GUMG[^36]) muss die schwangere Frau zusätzlich über die Inhalte nach Artikel 23 GUMG aufgeklärt werden.
 
-###### Art. 7c[^36] Form der Einwilligung
+###### Art. 7c[^37] Form der Einwilligung
 
 <sup>1</sup> Die Einwilligung muss durch eigenhändige Unterschrift oder in elektronischer Form abgegeben werden.
 
@@ -212,7 +213,7 @@ Von der Schriftform der Aufklärung kann im Einzelfall abgewichen werden, wenn:
 - a. sich diese aufgrund der Sprachkenntnisse der betroffenen Person nur mit unverhältnismässigem Aufwand umsetzen lässt; und
 - b. zur mündlichen Aufklärung eine unabhängige qualifizierte Übersetzerin oder ein unabhängiger qualifizierter Übersetzer beigezogen wird und diese oder dieser die erfolgte Aufklärung schriftlich bestätigt.
 
-###### Art. 8a[^37] Mitteilung von Ergebnissen
+###### Art. 8a[^38] Mitteilung von Ergebnissen
 
 <sup>1</sup> Das Recht der betroffenen Person auf Information nach Artikel 8 Absatz 1 HFG gilt für ihre Gesundheit betreffende Ergebnisse, die mit Untersuchungen gewonnen wurden, welche die aktuellen Standards der analytischen und der klinischen Validität erfüllen.
 
@@ -247,17 +248,17 @@ Von der Haftpflicht bei klinischen Versuchen gemäss Artikel 19 Absatz 1 HFG wir
 
 - a. die Verabreichung eines zugelassenen, gemäss der Fachinformation angewendeten Arzneimittels;
 - b. die Verabreichung eines zugelassenen Arzneimittels, wenn diese in einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist;
-- c.[^38] den Einsatz eines Produkts nach Artikel 2*a* Absatz 2 HMG, das nach Artikel 6 Absatz 3 MepV[^39] in der Fassung vom 1. Januar 2002[^40] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde und gemäss der Gebrauchsanweisung angewendet wird;
-- d.[^41] die Anwendung einer anderen Intervention, die in einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist.
+- c.[^39] den Einsatz eines Produkts nach Artikel 2*a* Absatz 2 HMG, das nach Artikel 6 Absatz 3 MepV[^40] in der Fassung vom 1. Januar 2002[^41] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde und gemäss der Gebrauchsanweisung angewendet wird;
+- d.[^42] die Anwendung einer anderen Intervention, die in einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist.
 
-<sup>2</sup> Von der Haftpflicht gemäss Artikel 19 Absatz 1 HFG wird zudem befreit, wer beweist, dass ein vergleichbarer Schaden auch dann hätte eintreten können, wenn sich die geschädigte Person zur Behandlung ihrer Krankheit der üblichen Therapie unterzogen hätte.[^42]
+<sup>2</sup> Von der Haftpflicht gemäss Artikel 19 Absatz 1 HFG wird zudem befreit, wer beweist, dass ein vergleichbarer Schaden auch dann hätte eintreten können, wenn sich die geschädigte Person zur Behandlung ihrer Krankheit der üblichen Therapie unterzogen hätte.[^43]
 
 ###### Art. 11 Verlängerung der Verjährung
 
 Die Verjährung von Ersatzansprüchen für Schäden, die auf:
 
-- a. die Anwendung ionisierender Strahlung[^43] zurückzuführen sind, richtet sich nach Artikel 40 des Strahlenschutzgesetzes vom 22. März 1991[^44];
-- b. die Verwendung gentechnisch veränderter Organismen zurückzuführen sind, richtet sich nach Artikel 32 des Gentechnikgesetzes vom 21. März 2003[^45].
+- a. die Anwendung ionisierender Strahlung[^44] zurückzuführen sind, richtet sich nach Artikel 40 des Strahlenschutzgesetzes vom 22. März 1991[^45];
+- b. die Verwendung gentechnisch veränderter Organismen zurückzuführen sind, richtet sich nach Artikel 32 des Gentechnikgesetzes vom 21. März 2003[^46].
 
 ###### Art. 12 Ausnahmen von der Sicherstellungspflicht
 
@@ -277,13 +278,13 @@ Die Sicherstellungspflicht kann erfüllt werden:
 
 <sup>2</sup> Die Höhe der Deckungssumme richtet sich nach Anhang 2.
 
-<sup>3</sup> Die Sicherstellung muss Schäden, die bis zu 20 Jahre nach Abschluss des klinischen Versuchs eintreten, umfassen.[^46]
+<sup>3</sup> Die Sicherstellung muss Schäden, die bis zu 20 Jahre nach Abschluss des klinischen Versuchs eintreten, umfassen.[^47]
 
 ###### Art. 14 Schutz der geschädigten Person
 
 <sup>1</sup> Die Kündigung des Versicherungsvertrags durch das Versicherungsunternehmen ist unzulässig nach Eintreten des befürchteten Ereignisses.
 
-<sup>2</sup> Die geschädigte Person oder ihr Rechtsnachfolger hat im Rahmen der Versicherungsdeckung ein direktes Forderungsrecht gegenüber dem Versicherungsunternehmen. Einreden aus dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz vom 2. April 1908[^47] können ihr oder ihm nicht entgegengehalten werden.
+<sup>2</sup> Die geschädigte Person oder ihr Rechtsnachfolger hat im Rahmen der Versicherungsdeckung ein direktes Forderungsrecht gegenüber dem Versicherungsunternehmen. Einreden aus dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz vom 2. April 1908[^48] können ihr oder ihm nicht entgegengehalten werden.
 
 <sup>3</sup> Wird das Versicherungsunternehmen nach Absatz 2 belangt, so kommt ihm ein Rückgriffsrecht gegenüber dem Versicherungsnehmer zu.
 
@@ -343,20 +344,20 @@ Wer im Rahmen eines klinischen Versuchs gesundheitsbezogene Personendaten aufbew
 Wer im Rahmen eines klinischen Versuchs biologisches Material aufbewahrt, muss namentlich:
 
 - a. die in Absatz 1 genannten Grundsätze sinngemäss beachten;
-- b.[^48] die technischen Anforderungen für die sachgerechte Aufbewahrung des biologischen Materials gewährleisten; dabei sind national und international anerkannte Leitlinien beizuziehen;
+- b.[^49] die technischen Anforderungen für die sachgerechte Aufbewahrung des biologischen Materials gewährleisten; dabei sind national und international anerkannte Leitlinien beizuziehen;
 - c. die erforderlichen Ressourcen für die Aufbewahrung bereitstellen.
 
-## 7. Abschnitt:[^49] Umgang mit genetischen Daten bei Versicherungsverhältnissen
+## 7. Abschnitt:[^50] Umgang mit genetischen Daten bei Versicherungsverhältnissen
 
 ###### Art. 18a
 
-Bei Versicherungsverhältnissen gelten für den Umgang mit genetischen Daten aus klinischen Versuchen die Artikel 42–44 GUMG[^50].
+Bei Versicherungsverhältnissen gelten für den Umgang mit genetischen Daten aus klinischen Versuchen die Artikel 42–44 GUMG[^51].
 
 # 2. Kapitel: Bewilligungs- und Meldeverfahren für klinische Versuche mit Arzneimitteln, Produkten nach Artikel 2a Absatz 2 HMG oder Transplantatprodukten
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 19[^51] Kategorisierung der klinischen Versuche mit Arzneimitteln
+###### Art. 19[^52] Kategorisierung der klinischen Versuche mit Arzneimitteln
 
 <sup>1</sup>
 
@@ -393,13 +394,13 @@ Sie entsprechen der Kategorie C, wenn das Prüfpräparat einen Wirkstoff enthäl
 
 <sup>4</sup> Entspricht ein klinischer Versuch mehreren Kategorien, so fällt er in die höchste dieser Kategorien; die Einteilung der Kategorien erfolgt aufsteigend von A nach C.
 
-###### Art. 20[^52] Kategorisierung der klinischen Versuche mit Produkten nach Artikel 2a Absatz 2 HMG
+###### Art. 20[^53] Kategorisierung der klinischen Versuche mit Produkten nach Artikel 2a Absatz 2 HMG
 
 <sup>1</sup>
 
 Klinische Versuche mit Produkten nach Artikel 2*a* Absatz 2 HMG entsprechen der Kategorie A, wenn:
 
-- a. das zu untersuchende Produkt nach Artikel 6 Absatz 3 MepV[^53] in der Fassung vom 1. Januar 2002[^54] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde; und
+- a. das zu untersuchende Produkt nach Artikel 6 Absatz 3 MepV[^54] in der Fassung vom 1. Januar 2002[^55] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde; und
 - b. gemäss der Gebrauchsanweisung angewendet wird.
 
 <sup>2</sup>
@@ -418,25 +419,25 @@ Für klinische Versuche mit Transplantatprodukten gelten sinngemäss die Vorschr
 
 <sup>1</sup> Als klinische Versuche der Gentherapie nach dieser Verordnung gelten Versuche, bei denen genetische Information in somatische Zellen eingebracht wird (somatische Gentherapie).
 
-<sup>2</sup> Als klinische Versuche mit gentechnisch veränderten Organismen nach dieser Verordnung gelten Versuche mit Arzneimitteln, die gentechnisch veränderte Organismen im Sinne der Freisetzungsverordnung vom 10. September 2008[^55] enthalten, insbesondere mit replikationskompetenten Viren.
+<sup>2</sup> Als klinische Versuche mit gentechnisch veränderten Organismen nach dieser Verordnung gelten Versuche mit Arzneimitteln, die gentechnisch veränderte Organismen im Sinne der Freisetzungsverordnung vom 10. September 2008[^56] enthalten, insbesondere mit replikationskompetenten Viren.
 
 <sup>3</sup> Als klinische Versuche mit pathogenen Organismen nach dieser Verordnung gelten Versuche mit Arzneimitteln, die pathogene Organismen im Sinne der Freisetzungsverordnung enthalten.
 
 <sup>4</sup> Auf klinische Versuche der Gentherapie sowie auf klinische Versuche mit gentechnisch veränderten oder mit pathogenen Organismen finden die Vorschriften dieser Verordnung zu klinischen Versuchen mit Arzneimitteln sinngemäss Anwendung.
 
-###### Art. 23 Koordination und Information bei Bewilligungsverfahren sowie Frist zur Einreichung des Gesuchs bei der zweiten Bewilligungsbehörde[^56]
+###### Art. 23 Koordination und Information bei Bewilligungsverfahren sowie Frist zur Einreichung des Gesuchs bei der zweiten Bewilligungsbehörde[^57]
 
-<sup>1</sup> Die Prüfperson und der Sponsor können die Gesuche bei der zuständigen Ethikkommission und bei der Swissmedic[^57] gleichzeitig einreichen.
+<sup>1</sup> Die Prüfperson und der Sponsor können die Gesuche bei der zuständigen Ethikkommission und bei der Swissmedic[^58] gleichzeitig einreichen.
 
-<sup>1bis</sup> Für klinische Versuche der Kategorien B und C muss das Gesuch innerhalb von zwei Jahren nach Erteilung der Bewilligung durch die erste Bewilligungsbehörde bei der zweiten Bewilligungsbehörde eingereicht werden.[^58]
+<sup>1bis</sup> Für klinische Versuche der Kategorien B und C muss das Gesuch innerhalb von zwei Jahren nach Erteilung der Bewilligung durch die erste Bewilligungsbehörde bei der zweiten Bewilligungsbehörde eingereicht werden.[^59]
 
-<sup>1ter</sup> Auf Antrag der Inhaberin oder des Inhabers der Bewilligung kann die erste Bewilligungsbehörde die Frist nach Absatz 1<sup>bis</sup> verlängern. Ein solcher Antrag gilt als wesentliche Änderung am klinischen Versuch.[^59]
+<sup>1ter</sup> Auf Antrag der Inhaberin oder des Inhabers der Bewilligung kann die erste Bewilligungsbehörde die Frist nach Absatz 1<sup>bis</sup> verlängern. Ein solcher Antrag gilt als wesentliche Änderung am klinischen Versuch.[^60]
 
-<sup>1quater</sup> Wird die Frist nach Absatz 1<sup>bis</sup> oder die nach Absatz 1<sup>ter</sup> verlängerte Frist überschritten oder wird ein Antrag auf Fristverlängerung gemäss Absatz 1<sup>ter</sup> abgelehnt, so verfällt die erteilte Bewilligung.[^60]
+<sup>1quater</sup> Wird die Frist nach Absatz 1<sup>bis</sup> oder die nach Absatz 1<sup>ter</sup> verlängerte Frist überschritten oder wird ein Antrag auf Fristverlängerung gemäss Absatz 1<sup>ter</sup> abgelehnt, so verfällt die erteilte Bewilligung.[^61]
 
 <sup>2</sup> Die zuständige Ethikkommission und die Swissmedic informieren sich gegenseitig über Aspekte, welche die Prüfbereiche sowohl nach Artikel 25 als auch nach Artikel 32 betreffen, und koordinieren ihre Beurteilungen.
 
-###### Art. 23a[^61] Frist bis zum Einschluss der ersten teilnehmenden Person
+###### Art. 23a[^62] Frist bis zum Einschluss der ersten teilnehmenden Person
 
 <sup>1</sup> Die erste teilnehmende Person muss innerhalb von zwei Jahren nach Erteilung der letzten erforderlichen Bewilligung in den klinischen Versuch eingeschlossen werden.
 
@@ -454,7 +455,7 @@ Für klinische Versuche mit Transplantatprodukten gelten sinngemäss die Vorschr
 
 <sup>2</sup> Die Ethikkommission kann zusätzliche Informationen verlangen.
 
-<sup>3</sup> Anstelle der Prüfperson kann der Sponsor das Gesuch einreichen. Er übernimmt diesfalls die Pflichten der Prüfperson nach den Artikeln 29 und 36*a* sowie die Melde- und Berichterstattungspflichten gegenüber der zuständigen Ethikkommission.[^62]
+<sup>3</sup> Anstelle der Prüfperson kann der Sponsor das Gesuch einreichen. Er übernimmt diesfalls die Pflichten der Prüfperson nach den Artikeln 29 und 36*a* sowie die Melde- und Berichterstattungspflichten gegenüber der zuständigen Ethikkommission.[^63]
 
 ###### Art. 25 Prüfbereiche
 
@@ -473,15 +474,15 @@ Die zuständige Ethikkommission überprüft:
   - 6. den vorgesehenen Ablauf zur Aufklärung und zur Einholung der Einwilligung, einschliesslich der Angemessenheit der Bedenkfrist,
   - 7. die Angemessenheit der Entschädigung der teilnehmenden Personen,
   - 8. die Einhaltung der Vorgaben zur wissenschaftlichen Integrität;
-- d<sup>bis</sup>.[^63] gegebenenfalls die Einhaltung der Anforderungen an die Einwilligung in elektronischer Form (Art. 7*c* Abs. 3 Bst. a–c);
+- d<sup>bis</sup>.[^64] gegebenenfalls die Einhaltung der Anforderungen an die Einwilligung in elektronischer Form (Art. 7*c* Abs. 3 Bst. a–c);
 - e. die Vollständigkeit der Unterlagen zur Rekrutierung, zur Aufklärung und zur Einwilligung sowie deren Verständlichkeit, namentlich hinsichtlich eines allfälligen Einbezugs besonders verletzbarer Personen;
-- e<sup>bis</sup>.[^64] die Berücksichtigung des Rechts der betroffenen Person auf Information (Art. 8 Abs. 1 HFG);
+- e<sup>bis</sup>.[^65] die Berücksichtigung des Rechts der betroffenen Person auf Information (Art. 8 Abs. 1 HFG);
 - f. die Sicherstellung des Rechts auf Entschädigung im Schadensfall (Art. 20 HFG);
 - g. die hinreichenden Kenntnisse und Erfahrungen der Prüfperson und der übrigen Personen, die den klinischen Versuch durchführen, in Bezug auf das betreffende Fachgebiet sowie die Durchführung eines klinischen Versuchs;
 - h. die Eignung der Infrastrukturen am Durchführungsort;
 - i. die Finanzierung des klinischen Versuchs sowie die Vereinbarungen zwischen Sponsor, Dritten und Prüfperson hinsichtlich der Zuteilung von Aufgaben, der Vergütung und der Publikation;
-- j.[^65] bei klinischen Versuchen mit Arzneimitteln, die ionisierende Strahlung aussenden können und der Kategorie A zugeordnet sind: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung;
-- k.[^66] bei Begleituntersuchungen mit ionisierender Strahlung: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des BAG gemäss Artikel 36*a* Absatz 4 einzuholen ist;
+- j.[^66] bei klinischen Versuchen mit Arzneimitteln, die ionisierende Strahlung aussenden können und der Kategorie A zugeordnet sind: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung;
+- k.[^67] bei Begleituntersuchungen mit ionisierender Strahlung: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des BAG gemäss Artikel 36*a* Absatz 4 einzuholen ist;
 - l. weitere Bereiche, sofern dies zur Beurteilung des Schutzes der teilnehmenden Personen notwendig ist.
 
 ###### Art. 26 Verfahren und Fristen
@@ -506,7 +507,7 @@ Die zuständige Ethikkommission überprüft:
 
 <sup>5</sup> Die Leitkommission entscheidet innerhalb von 45 Tagen nach der Bestätigung des Eingangs des formal korrekten Gesuchs. Sie teilt den Entscheid den beteiligten Ethikkommissionen und bei klinischen Versuchen der Kategorien B und C der Swissmedic mit.
 
-###### Art. 28[^67]
+###### Art. 28[^68]
 
 ###### Art. 29 Änderungen
 
@@ -522,7 +523,7 @@ Als wesentliche Änderungen gelten:
 - b. Änderungen des Prüfplans, namentlich Änderungen aufgrund neuer wissenschaftlicher Erkenntnisse, welche die Versuchsanordnung, die Prüfmethode, die Zielkriterien oder das statistische Auswertungskonzept betreffen;
 - c. die Änderung des Durchführungsortes oder die Durchführung des klinischen Versuchs an einem zusätzlichen Durchführungsort;
 - d. die Änderung des Sponsors, der koordinierenden Prüfperson oder der an einem Durchführungsort verantwortlichen Prüfperson; oder
-- e.[^68] die Verlängerung der Frist nach den Artikeln 23, 23*a* und 50; die Prüfperson legt im Gesuch an die Ethikkommission dar, ob die Gesuchsunterlagen noch aktuell sind, insbesondere in Bezug auf die wissenschaftliche Relevanz der Fragestellung; ist dies nicht der Fall, so reicht sie aktualisierte Gesuchsunterlagen ein.
+- e.[^69] die Verlängerung der Frist nach den Artikeln 23, 23*a* und 50; die Prüfperson legt im Gesuch an die Ethikkommission dar, ob die Gesuchsunterlagen noch aktuell sind, insbesondere in Bezug auf die wissenschaftliche Relevanz der Fragestellung; ist dies nicht der Fall, so reicht sie aktualisierte Gesuchsunterlagen ein.
 
 <sup>4</sup> Die Ethikkommission entscheidet über wesentliche Änderungen innerhalb von 30 Tagen. Artikel 26 ist sinngemäss anwendbar.
 
@@ -532,7 +533,7 @@ Als wesentliche Änderungen gelten:
 
 ## 3. Abschnitt: Verfahren bei der Swissmedic
 
-###### Art. 30[^69] Ausnahme von der Bewilligungspflicht
+###### Art. 30[^70] Ausnahme von der Bewilligungspflicht
 
 Klinische Versuche der Kategorie A sind von der Bewilligungspflicht bei Swissmedic nach Artikel 54 Absatz 1 HMG ausgenommen.
 
@@ -540,7 +541,7 @@ Klinische Versuche der Kategorie A sind von der Bewilligungspflicht bei Swissmed
 
 <sup>1</sup> Der Sponsor reicht der Swissmedic die Gesuchsunterlagen gemäss Anhang 4 zur Prüfung ein.
 
-<sup>1bis</sup> In Übereinstimmung mit dem Inhalt von Anhang 4 kann die Swissmedic eine Liste spezifischer Unterlagen erstellen, die für die Einreichung des Gesuchs erforderlich sind.[^70]
+<sup>1bis</sup> In Übereinstimmung mit dem Inhalt von Anhang 4 kann die Swissmedic eine Liste spezifischer Unterlagen erstellen, die für die Einreichung des Gesuchs erforderlich sind.[^71]
 
 <sup>2</sup> Die Swissmedic kann zusätzliche Informationen verlangen.
 
@@ -590,17 +591,17 @@ Als wesentliche Änderungen gelten:
 - a. Änderungen am Arzneimittel oder Produkt nach Art. 2*a* Absatz 2 HMG oder an dessen Verabreichung beziehungsweise Anwendung;
 - b. Änderungen aufgrund neuer präklinischer und klinischer Daten, die sich auf die Produktesicherheit auswirken können;
 - c. Änderungen betreffend die Herstellung des Arzneimittels oder Produkts nach Art. 2*a* Absatz 2 HMG, die sich auf die Produktesicherheit auswirken können; oder
-- d.[^71] die Verlängerung der Frist nach den Artikeln 23 und 23*a*; der Sponsor legt im Antrag an die Swissmedic dar, ob die Gesuchsunterlagen noch aktuell sind, insbesondere in Bezug auf Arzneimittelsicherheit und -qualität; ist dies nicht der Fall, so reicht er aktualisierte Gesuchsunterlagen ein.
+- d.[^72] die Verlängerung der Frist nach den Artikeln 23 und 23*a*; der Sponsor legt im Antrag an die Swissmedic dar, ob die Gesuchsunterlagen noch aktuell sind, insbesondere in Bezug auf Arzneimittelsicherheit und -qualität; ist dies nicht der Fall, so reicht er aktualisierte Gesuchsunterlagen ein.
 
 <sup>4</sup> Die Swissmedic entscheidet innerhalb von 30 Tagen nach Eingang der vollständigen von der Änderung betroffenen Gesuchsunterlagen. Artikel 33 ist sinngemäss anwendbar.
 
 <sup>5</sup> Übrige Änderungen, die an die Swissmedic eingereichte Unterlagen betreffen, müssen der Swissmedic so rasch als möglich gemeldet werden.
 
-## 4. Abschnitt: Besondere Bestimmungen für klinische Versuche der Gentherapie, für klinische Versuche mit gentechnisch veränderten oder mit pathogenen Organismen sowie für klinische Versuche, bei denen ionisierende Strahlung zur Anwendung kommt[^72]
+## 4. Abschnitt: Besondere Bestimmungen für klinische Versuche der Gentherapie, für klinische Versuche mit gentechnisch veränderten oder mit pathogenen Organismen sowie für klinische Versuche, bei denen ionisierende Strahlung zur Anwendung kommt[^73]
 
 ###### Art. 35 Klinische Versuche der Gentherapie und klinische Versuche <br>mit gentechnisch veränderten oder mit pathogenen Organismen
 
-<sup>1</sup> Bei klinischen Versuchen der Kategorien B und C der Gentherapie und bei klinischen Versuchen mit gentechnisch veränderten oder mit pathogenen Organismen nach Artikel 22 müssen der Swissmedic die Dokumente nach Anhang 4 Ziffer 1 eingereicht werden.[^73]
+<sup>1</sup> Bei klinischen Versuchen der Kategorien B und C der Gentherapie und bei klinischen Versuchen mit gentechnisch veränderten oder mit pathogenen Organismen nach Artikel 22 müssen der Swissmedic die Dokumente nach Anhang 4 Ziffer 1 eingereicht werden.[^74]
 
 <sup>2</sup> Vor der Erteilung der Bewilligung holt die Swissmedic die Stellungnahme der Eidgenössischen Fachkommission für biologische Sicherheit (EFBS), des Bundesamtes für Umwelt (BAFU) und des BAG ein.
 
@@ -613,17 +614,17 @@ Es erteilt die Bewilligung, wenn:
 - a. die EFBS die Qualität und die biologische Sicherheit des Präparates in Bezug auf die teilnehmenden Personen sowie in Bezug auf Mensch und Umwelt bestätigt hat; und
 - b. das BAG und das BAFU gestützt auf die Beurteilung der Umweltdaten keine Einwände gegen den klinischen Versuch vorgebracht haben.
 
-<sup>5</sup> Die Swissmedic entscheidet innerhalb von 60 Tagen nach der Bestätigung des Eingangs der formal korrekten Gesuchsunterlagen. Sie teilt ihren Entscheid den zuständigen Behörden des Bundes und der Kantone mit.[^74]
+<sup>5</sup> Die Swissmedic entscheidet innerhalb von 60 Tagen nach der Bestätigung des Eingangs der formal korrekten Gesuchsunterlagen. Sie teilt ihren Entscheid den zuständigen Behörden des Bundes und der Kantone mit.[^75]
 
-<sup>6</sup> …[^75]
+<sup>6</sup> …[^76]
 
 <sup>7</sup> Die Swissmedic, das BAG und das BAFU erlassen gemeinsam Richtlinien zur Beurteilung des Risikos für Mensch und Umwelt.
 
-###### Art. 36 Klinische Versuche mit Arzneimitteln, die ionisierende Strahlung aussenden können[^76]
+###### Art. 36 Klinische Versuche mit Arzneimitteln, die ionisierende Strahlung aussenden können[^77]
 
-<sup>1</sup> Für klinische Versuche der Kategorien B und C mit Arzneimitteln, die ionisierende Strahlung aussenden können, müssen der Swissmedic zusätzlich die Dokumente nach Anhang 4 Ziffer 5 eingereicht werden.[^77]
+<sup>1</sup> Für klinische Versuche der Kategorien B und C mit Arzneimitteln, die ionisierende Strahlung aussenden können, müssen der Swissmedic zusätzlich die Dokumente nach Anhang 4 Ziffer 5 eingereicht werden.[^78]
 
-<sup>2</sup> Bei klinischen Versuchen der Kategorie C holt die Swissmedic vor der Erteilung der Bewilligung eine Stellungnahme des BAG ein. Das BAG prüft die Einhaltung der Strahlenschutzgesetzgebung und die Dosisabschätzung.[^78]
+<sup>2</sup> Bei klinischen Versuchen der Kategorie C holt die Swissmedic vor der Erteilung der Bewilligung eine Stellungnahme des BAG ein. Das BAG prüft die Einhaltung der Strahlenschutzgesetzgebung und die Dosisabschätzung.[^79]
 
 <sup>3</sup>
 
@@ -634,9 +635,9 @@ Die Swissmedic erteilt die Bewilligung, wenn:
 
 <sup>4</sup> Die Swissmedic entscheidet über klinische Versuche der Kategorie C innerhalb von 60 Tagen nach der Bestätigung des Eingangs der formal korrekten Gesuchsunterlagen. Die Swissmedic teilt seinen Entscheid dem BAG mit.
 
-<sup>5</sup> …[^79]
+<sup>5</sup> …[^80]
 
-###### Art. 36a[^80] Verfahren bei Begleituntersuchungen mit ionisierender Strahlung
+###### Art. 36a[^81] Verfahren bei Begleituntersuchungen mit ionisierender Strahlung
 
 <sup>1</sup> Bei Begleituntersuchungen mit ionisierender Strahlung reicht die Prüfperson der zuständigen Ethikkommission die zusätzlichen Gesuchsunterlagen nach Anhang 3 Ziffer 5 ein. Das Bewilligungsverfahren richtet sich unter Vorbehalt der Absätze 2–6 nach den Artikeln 24–27 und 29.
 
@@ -647,7 +648,7 @@ Die Prüfperson reicht zusätzlich dem BAG die Gesuchsunterlagen nach Anhang 3 Z
 - a. ein eingesetztes Radiopharmazeutikum nicht zulassungskonform angewendet wird oder in der Schweiz nicht zugelassen ist;
 - b. ein eingesetztes Medizinprodukt, das ionisierende Strahlung aussenden kann,
   - 1. nicht gemäss Gebrauchsanweisung angewendet wird, oder
-  - 2. kein Konformitätskennzeichen nach Artikel 13 MepV[^81] trägt; oder
+  - 2. kein Konformitätskennzeichen nach Artikel 13 MepV[^82] trägt; oder
 - c. eine andere radioaktive Quelle zur Anwendung kommt.
 
 <sup>3</sup> Falls eine zusätzliche Einreichung von Gesuchsunterlagen nach Absatz 2 erforderlich ist, teilt die Prüfperson dies der Ethikkommission mit.
@@ -663,17 +664,17 @@ Die Ethikkommission erteilt die Bewilligung, wenn:
 
 <sup>6</sup> Sie entscheidet innerhalb von 45 Tagen nach der Bestätigung des Eingangs der formal korrekten Gesuchsunterlagen. Sie teilt ihren Entscheid dem BAG mit.
 
-## 5. Abschnitt: Dokumentation, Meldungen und Berichterstattung[^82]
+## 5. Abschnitt: Dokumentation, Meldungen und Berichterstattung[^83]
 
-###### Art. 37 Bei Sicherheits- und Schutzmassnahmen[^83]
+###### Art. 37 Bei Sicherheits- und Schutzmassnahmen[^84]
 
 <sup>1</sup> Müssen während der Durchführung eines klinischen Versuchs unverzüglich Sicherheits- und Schutzmassnahmen getroffen werden, so meldet die Prüfperson diese Massnahmen sowie die Umstände, aufgrund derer sie notwendig wurden, der Ethikkommission innerhalb von 7 Tagen.
 
 <sup>2</sup> Bei klinischen Versuchen mit Produkten nach Art. 2*a* Absatz 2 HMG ist diese Meldung innerhalb von 2 Tagen zu erstatten.
 
-<sup>3</sup> Für klinische Versuche der Kategorien B und C sind die Meldungen nach den Absätzen 1 und 2 zusätzlich der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor.[^84]
+<sup>3</sup> Für klinische Versuche der Kategorien B und C sind die Meldungen nach den Absätzen 1 und 2 zusätzlich der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor.[^85]
 
-###### Art. 38[^85] Bei erster Visite sowie Abschluss, Abbruch, Unterbruch und Wiederaufnahme des klinischen Versuchs
+###### Art. 38[^86] Bei erster Visite sowie Abschluss, Abbruch, Unterbruch und Wiederaufnahme des klinischen Versuchs
 
 <sup>1</sup>
 
@@ -694,46 +695,46 @@ Die Prüfperson meldet der Ethikkommission innerhalb von 30 Tagen:
 
 <sup>5</sup> Für klinische Versuche der Kategorien B und C sind die Meldungen und Berichte nach den Absätzen 1–3 zusätzlich der Swissmedic zu erstatten. Diese Pflichten obliegen dem Sponsor.
 
-###### Art. 39 Bei unerwünschten Ereignissen (Adverse Events, AE) bei klinischen Versuchen mit Arzneimitteln[^86]
+###### Art. 39 Bei unerwünschten Ereignissen (Adverse Events, AE) bei klinischen Versuchen mit Arzneimitteln[^87]
 
-<sup>1</sup> Treten bei der Durchführung eines klinischen Versuchs der Kategorie C unerwünschte Ereignisse auf, so muss die Prüfperson diese in standardisierter Weise dokumentieren.[^87]
+<sup>1</sup> Treten bei der Durchführung eines klinischen Versuchs der Kategorie C unerwünschte Ereignisse auf, so muss die Prüfperson diese in standardisierter Weise dokumentieren.[^88]
 
-<sup>1bis</sup> In begründeten Ausnahmefällen kann der Sponsor im Prüfplan unerwünschte Ereignisse, welche als nicht kritisch für die Sicherheitsbewertung bezeichnet sind, bei klinischen Versuchen der Kategorie C von der Dokumentationspflicht ausnehmen.[^88]
+<sup>1bis</sup> In begründeten Ausnahmefällen kann der Sponsor im Prüfplan unerwünschte Ereignisse, welche als nicht kritisch für die Sicherheitsbewertung bezeichnet sind, bei klinischen Versuchen der Kategorie C von der Dokumentationspflicht ausnehmen.[^89]
 
 <sup>2</sup>
 
 Treten bei der Durchführung eines klinischen Versuchs der Kategorie B unerwünschte Ereignisse auf, so muss die Prüfperson diese in standardisierter Weise dokumentieren, wenn:
 
 - a. die unerwünschten Ereignisse im Prüfplan als kritisch für die Sicherheitsbewertung bezeichnet sind; oder
-- b. dies von den Bewilligungsbehörden gefordert wurde.[^89]
+- b. dies von den Bewilligungsbehörden gefordert wurde.[^90]
 
 <sup>3</sup> Für klinische Versuche der Kategorie A besteht keine Pflicht zur Dokumentation unerwünschter Ereignisse.
 
 <sup>4</sup> Die Definition unerwünschter Ereignisse richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
 
-###### Art. 40 Bei schwerwiegenden unerwünschten Ereignissen (Serious Adverse Events, SAE) bei klinischen Versuchen mit Arzneimitteln[^90]
+###### Art. 40 Bei schwerwiegenden unerwünschten Ereignissen (Serious Adverse Events, SAE) bei klinischen Versuchen mit Arzneimitteln[^91]
 
 <sup>1</sup> Treten bei der Durchführung des klinischen Versuchs bei teilnehmenden Personen schwerwiegende unerwünschte Ereignisse auf, so muss die Prüfperson diese in standardisierter Weise dokumentieren und dem Sponsor innerhalb von 24 Stunden nach Bekanntwerden melden. Ausgenommen sind Ereignisse, die gemäss Prüfplan nicht meldepflichtig sind.
 
-<sup>2</sup> und <sup>3</sup> …[^91]
+<sup>2</sup> und <sup>3</sup> …[^92]
 
 <sup>4</sup> Die Definition schwerwiegender unerwünschter Ereignisse richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
 
-###### Art. 41 Bei Verdachtsfällen auf eine unerwartete schwerwiegende Arzneimittelwirkung (Suspected Unexpected Serious Adverse Reaction, SUSAR) bei klinischen Versuchen mit Arzneimitteln[^92]
+###### Art. 41 Bei Verdachtsfällen auf eine unerwartete schwerwiegende Arzneimittelwirkung (Suspected Unexpected Serious Adverse Reaction, SUSAR) bei klinischen Versuchen mit Arzneimitteln[^93]
 
-<sup>1</sup> Tritt bei der Durchführung des Versuchs bei einer teilnehmenden Person ein Verdachtsfall auf eine unerwartete schwerwiegende Arzneimittelwirkung auf, so muss die Prüfperson diesen in standardisierter Weise dokumentieren und dem Sponsor innert 24 Stunden nach Bekanntwerden melden.[^93]
+<sup>1</sup> Tritt bei der Durchführung des Versuchs bei einer teilnehmenden Person ein Verdachtsfall auf eine unerwartete schwerwiegende Arzneimittelwirkung auf, so muss die Prüfperson diesen in standardisierter Weise dokumentieren und dem Sponsor innert 24 Stunden nach Bekanntwerden melden.[^94]
 
-<sup>2</sup> Die Prüfperson meldet einen in der Schweiz aufgetretenen Verdachtsfall auf eine unerwartete Arzneimittelwirkung mit lebensbedrohlichen oder tödlichen Folgen der zuständigen Ethikkommission innerhalb von 7 Tagen, einen Verdachtsfall auf eine sonstige unerwartete schwerwiegende Arzneimittelwirkung innerhalb von 15 Tagen.[^94]
+<sup>2</sup> Die Prüfperson meldet einen in der Schweiz aufgetretenen Verdachtsfall auf eine unerwartete Arzneimittelwirkung mit lebensbedrohlichen oder tödlichen Folgen der zuständigen Ethikkommission innerhalb von 7 Tagen, einen Verdachtsfall auf eine sonstige unerwartete schwerwiegende Arzneimittelwirkung innerhalb von 15 Tagen.[^95]
 
-<sup>3</sup> Tritt bei einem multizentrischen klinischen Versuch ein Verdachtsfall auf eine unerwartete schwerwiegende Arzneimittelwirkung an einem der Durchführungsorte in der Schweiz auf, so erstattet die koordinierende Prüfperson die Meldung nach Absatz 2 innert gleicher Frist auch der beteiligten Ethikkommission.[^95]
+<sup>3</sup> Tritt bei einem multizentrischen klinischen Versuch ein Verdachtsfall auf eine unerwartete schwerwiegende Arzneimittelwirkung an einem der Durchführungsorte in der Schweiz auf, so erstattet die koordinierende Prüfperson die Meldung nach Absatz 2 innert gleicher Frist auch der beteiligten Ethikkommission.[^96]
 
 <sup>4</sup> Für klinische Versuche der Kategorien B und C sind die Meldungen nach Absatz 2 auch der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor. Für klinische Versuche der Kategorie A obliegt dem Sponsor die Meldepflicht nach Artikel 59 Absätze 1 und 2 HMG.
 
-<sup>4bis</sup> Die Pflichten nach den Absätzen 1*–*4 gelten auch dann, wenn die Prüfperson oder der Sponsor von einem Verdachtsfall Kenntnis erlangen, der nach Abschluss des klinischen Versuchs in der Schweiz aufgetreten ist, oder wenn die Prüfperson oder der Sponsor erst nach Abschluss des klinischen Versuchs von einem solchen Verdachtsfall Kenntnis erlangen.[^96]
+<sup>4bis</sup> Die Pflichten nach den Absätzen 1*–*4 gelten auch dann, wenn die Prüfperson oder der Sponsor von einem Verdachtsfall Kenntnis erlangen, der nach Abschluss des klinischen Versuchs in der Schweiz aufgetreten ist, oder wenn die Prüfperson oder der Sponsor erst nach Abschluss des klinischen Versuchs von einem solchen Verdachtsfall Kenntnis erlangen.[^97]
 
-<sup>5</sup> Die Definition des Verdachtsfalls auf eine unerwartete schwerwiegende Arzneimittelwirkung richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.[^97]
+<sup>5</sup> Die Definition des Verdachtsfalls auf eine unerwartete schwerwiegende Arzneimittelwirkung richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.[^98]
 
-###### Art. 42[^98] Bei schwerwiegenden unerwünschten Ereignissen (Serious Adverse Events, SAE) und Mängeln bei klinischen Versuchen mit Produkten nach Artikel 2a Absatz 2 HMG[^99]
+###### Art. 42[^99] Bei schwerwiegenden unerwünschten Ereignissen (Serious Adverse Events, SAE) und Mängeln bei klinischen Versuchen mit Produkten nach Artikel 2a Absatz 2 HMG[^100]
 
 <sup>1</sup>
 
@@ -745,47 +746,47 @@ Die Prüfperson meldet der zuständigen Ethikkommission innerhalb von 7 Tagen:
   - 2. auf einen im klinischen Versuch erfolgten Eingriff;
 - b. Mängel am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG, die ohne angemessene Massnahmen, ohne einen Eingriff oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätten führen können.
 
-<sup>2</sup> Treten bei einem multizentrischen klinischen Versuch an einem der Durchführungsorte schwerwiegende unerwünschte Ereignisse oder Mängel am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG auf, so erstattet die koordinierende Prüfperson die Meldung auch der beteiligten Ethikkommission.[^100]
+<sup>2</sup> Treten bei einem multizentrischen klinischen Versuch an einem der Durchführungsorte schwerwiegende unerwünschte Ereignisse oder Mängel am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG auf, so erstattet die koordinierende Prüfperson die Meldung auch der beteiligten Ethikkommission.[^101]
 
-<sup>3</sup> Für einen klinischen Versuch der Kategorie C sind die Meldungen nach Absatz 1 auch der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor. Er meldet der Swissmedic zudem im Ausland aufgetretene Ereignisse und am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG beobachtete Mängel. Bei einem klinischen Versuch der Kategorie A obliegt dem Sponsor die Meldepflicht nach Artikel 15 Absatz 1 MepV[^101] in der Fassung vom 1. Januar 2002[^102] in Anwendung von Artikel 103 Absatz 2 MepV.
+<sup>3</sup> Für einen klinischen Versuch der Kategorie C sind die Meldungen nach Absatz 1 auch der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor. Er meldet der Swissmedic zudem im Ausland aufgetretene Ereignisse und am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG beobachtete Mängel. Bei einem klinischen Versuch der Kategorie A obliegt dem Sponsor die Meldepflicht nach Artikel 15 Absatz 1 MepV[^102] in der Fassung vom 1. Januar 2002[^103] in Anwendung von Artikel 103 Absatz 2 MepV.
 
 <sup>4</sup> Die Definition schwerwiegender unerwünschter Ereignisse und Mängel an Produkten nach Artikel 2*a* Absatz 2 HMG richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
 
 ###### Art. 43 Berichterstattung über die Sicherheit der teilnehmenden Personen
 
-<sup>1</sup> Die Prüfperson legt der zuständigen Ethikkommission einmal jährlich eine Liste der Ereignisse und Mängel am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG beziehungsweise Arzneimittelwirkungen nach den Artikeln 40–42 vor. Sie erstattet ihr daraus abgeleitet einen Bericht über deren Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen, und informiert die Ethikkommission über den allgemeinen Fortschritt des klinischen Versuchs.[^103]
+<sup>1</sup> Die Prüfperson legt der zuständigen Ethikkommission einmal jährlich eine Liste der Ereignisse und Mängel am zu untersuchenden Produkt nach Artikel 2*a* Absatz 2 HMG beziehungsweise Arzneimittelwirkungen nach den Artikeln 40–42 vor. Sie erstattet ihr daraus abgeleitet einen Bericht über deren Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen, und informiert die Ethikkommission über den allgemeinen Fortschritt des klinischen Versuchs.[^104]
 
-<sup>2</sup> Bei klinischen Versuchen, die nach gleichem Prüfplan auch im Ausland durchgeführt werden, sind zusätzlich die Ereignisse und Mängel am zu untersuchenden Produkt nach Artikel 2*a*Absatz 2 HMG beziehungsweise die Arzneimittelwirkungen im Ausland in die Liste und den Bericht aufzunehmen.[^104]
+<sup>2</sup> Bei klinischen Versuchen, die nach gleichem Prüfplan auch im Ausland durchgeführt werden, sind zusätzlich die Ereignisse und Mängel am zu untersuchenden Produkt nach Artikel 2*a*Absatz 2 HMG beziehungsweise die Arzneimittelwirkungen im Ausland in die Liste und den Bericht aufzunehmen.[^105]
 
 <sup>3</sup> Für klinische Versuche der Kategorien B und C ist auch der Swissmedic Bericht nach den Absätzen 1 und 2 zu erstatten. Diese Pflicht obliegt dem Sponsor.
 
-###### Art. 44[^105] Bei der Anwendung von ionisierender Strahlung[^106]
+###### Art. 44[^106] Bei der Anwendung von ionisierender Strahlung[^107]
 
-<sup>1</sup> Die Prüfperson überprüft bei klinischen Versuchen mit jeglicher Anwendung von ionisierender Strahlung die Einhaltung des Dosisrichtwertes nach Artikel 45 der Strahlenschutzverordnung vom 26. April 2017[^107].[^108]
+<sup>1</sup> Die Prüfperson überprüft bei klinischen Versuchen mit jeglicher Anwendung von ionisierender Strahlung die Einhaltung des Dosisrichtwertes nach Artikel 45 der Strahlenschutzverordnung vom 26. April 2017[^108].[^109]
 
 <sup>2</sup> Sie meldet eine Überschreitung des zulässigen Dosisrichtwertes innerhalb von sieben Arbeitstagen nach Bekanntwerden der zuständigen Ethikkommission.
 
-<sup>3</sup> Für klinische Versuche der Kategorien B und C mit Arzneimitteln, die ionisierende Strahlung aussenden, ist die Meldung nach Absatz 2 auch der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor.[^109]
+<sup>3</sup> Für klinische Versuche der Kategorien B und C mit Arzneimitteln, die ionisierende Strahlung aussenden, ist die Meldung nach Absatz 2 auch der Swissmedic zu erstatten. Diese Pflicht obliegt dem Sponsor.[^110]
 
 <sup>4</sup> Die zuständige Ethikkommission und Swissmedic können zur Beurteilung der Dosisberechnung oder der Dosisabschätzung sowie zur Bestimmung der weiteren Massnahmen die fachliche Beratung des BAG einholen.
 
-<sup>5</sup> Die Prüfperson dokumentiert bei jeglicher Anwendung von ionisierender Strahlung im zusammenfassenden Schlussbericht nach Artikel 38 alle für den Strahlenschutz relevanten Angaben, insbesondere die retrospektive Dosisabschätzung für die teilnehmenden Personen.[^110]
+<sup>5</sup> Die Prüfperson dokumentiert bei jeglicher Anwendung von ionisierender Strahlung im zusammenfassenden Schlussbericht nach Artikel 38 alle für den Strahlenschutz relevanten Angaben, insbesondere die retrospektive Dosisabschätzung für die teilnehmenden Personen.[^111]
 
-<sup>6</sup> Keine Berichterstattungspflicht nach Absatz 5 besteht bei zulassungskonform angewendeten Radiopharmazeutika und bei nach Gebrauchsanweisung angewendeten Medizinprodukten mit Konformitätskennzeichen nach Artikel 13 MepV[^111].[^112]
+<sup>6</sup> Keine Berichterstattungspflicht nach Absatz 5 besteht bei zulassungskonform angewendeten Radiopharmazeutika und bei nach Gebrauchsanweisung angewendeten Medizinprodukten mit Konformitätskennzeichen nach Artikel 13 MepV[^112].[^113]
 
-<sup>7</sup> Das BAG kann im Rahmen der Stellungnahme nach Artikel 36*a* oder auf Gesuch hin weitere Ausnahmen von der Berichterstattungspflicht nach Absatz 5 vorsehen.[^113]
+<sup>7</sup> Das BAG kann im Rahmen der Stellungnahme nach Artikel 36*a* oder auf Gesuch hin weitere Ausnahmen von der Berichterstattungspflicht nach Absatz 5 vorsehen.[^114]
 
-<sup>8</sup> Die Prüfperson leitet den zusammenfassenden Schlussbericht an das BAG weiter, falls das BAG eine Stellungnahme nach Artikel 36 oder 36*a*abgegeben hat.[^114]
+<sup>8</sup> Die Prüfperson leitet den zusammenfassenden Schlussbericht an das BAG weiter, falls das BAG eine Stellungnahme nach Artikel 36 oder 36*a*abgegeben hat.[^115]
 
-###### Art. 44a[^115] Übernahme der Melde- und Berichterstattungspflichten der Prüfperson durch den Sponsor
+###### Art. 44a[^116] Übernahme der Melde- und Berichterstattungspflichten der Prüfperson durch den Sponsor
 
 Anstelle der Prüfperson kann der Sponsor die in diesem Abschnitt aufgeführten Melde- und Berichterstattungspflichten gegenüber der Ethikkommission oder den Ethikkommissionen übernehmen, wenn dies in den Gesuchsunterlagen so vorgesehen ist.
 
 ###### Art. 45 Aufbewahrungspflicht
 
-<sup>1</sup> Der Sponsor muss sämtliche Daten, die den klinischen Versuch betreffen, bis zum Verfalldatum der letzten ausgelieferten Charge des zu untersuchenden Arzneimittels oder des zuletzt hergestellten Produkts nach Artikel 2*a* Absatz 2 HMG, mindestens aber während zwanzig Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren.[^116]
+<sup>1</sup> Der Sponsor muss sämtliche Daten, die den klinischen Versuch betreffen, bis zum Verfalldatum der letzten ausgelieferten Charge des zu untersuchenden Arzneimittels oder des zuletzt hergestellten Produkts nach Artikel 2*a* Absatz 2 HMG, mindestens aber während zwanzig Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren.[^117]
 
-<sup>2</sup> Die Prüfperson muss sämtliche für die Identifizierung und die Nachbetreuung der teilnehmenden Personen notwendigen Unterlagen sowie alle anderen Originaldaten während mindestens zwanzig Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren.[^117]
+<sup>2</sup> Die Prüfperson muss sämtliche für die Identifizierung und die Nachbetreuung der teilnehmenden Personen notwendigen Unterlagen sowie alle anderen Originaldaten während mindestens zwanzig Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren.[^118]
 
 <sup>3</sup> Für klinische Versuche mit Transplantatprodukten und für klinische Versuche mit Blut und Blutprodukten richtet sich die Aufbewahrungspflicht nach Artikel 40 Absatz 1 HMG.
 
@@ -797,7 +798,7 @@ Anstelle der Prüfperson kann der Sponsor die in diesem Abschnitt aufgeführten 
 
 <sup>2</sup> Führt die Swissmedic Inspektionen durch, so informiert die Swissmedic vorgängig die zuständige Ethikkommission sowie weitere zuständige Behörden des Kantons und des Bundes. Diese können an der Inspektion teilnehmen.
 
-<sup>3</sup> Die Befugnisse von Swissmedic richten sich nach Artikel 62 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^118].
+<sup>3</sup> Die Befugnisse von Swissmedic richten sich nach Artikel 62 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^119].
 
 <sup>4</sup> Die Swissmedic kann zudem im Ausland Inspektionen zulasten des Sponsors durchführen, wenn dies zur Überprüfung des in der Schweiz durchgeführten klinischen Versuchs notwendig ist. Der Sponsor ist vorgängig zu informieren.
 
@@ -830,21 +831,21 @@ Die Swissmedic kann die erteilte Bewilligung widerrufen, sistieren oder die Weit
 
 <sup>3</sup> Klinische Versuche der Transplantation embryonaler und fötaler Gewebe und Zellen entsprechen der Kategorie C.
 
-###### Art. 50 Information und Koordination bei Bewilligungsverfahren sowie Frist zur Einreichung bei der zweiten Bewilligungsbehörde[^119]
+###### Art. 50 Information und Koordination bei Bewilligungsverfahren sowie Frist zur Einreichung bei der zweiten Bewilligungsbehörde[^120]
 
 <sup>1</sup> Die Prüfperson und der Sponsor können die Gesuche bei der zuständigen Ethikkommission und beim BAG gleichzeitig einreichen.
 
-<sup>1bis</sup> Für klinische Versuche der Kategorie C muss das Gesuch innerhalb von zwei Jahren nach Erteilung der Bewilligung durch die erste Bewilligungsbehörde bei der zweiten Bewilligungsbehörde eingereicht werden.[^120]
+<sup>1bis</sup> Für klinische Versuche der Kategorie C muss das Gesuch innerhalb von zwei Jahren nach Erteilung der Bewilligung durch die erste Bewilligungsbehörde bei der zweiten Bewilligungsbehörde eingereicht werden.[^121]
 
-<sup>1ter</sup> Auf Antrag der Inhaberin oder des Inhabers der Bewilligung kann die erste Bewilligungsbehörde die Frist nach Absatz 1<sup>bis</sup> verlängern. Ein solcher Antrag gilt als wesentliche Änderung am klinischen Versuch.[^121]
+<sup>1ter</sup> Auf Antrag der Inhaberin oder des Inhabers der Bewilligung kann die erste Bewilligungsbehörde die Frist nach Absatz 1<sup>bis</sup> verlängern. Ein solcher Antrag gilt als wesentliche Änderung am klinischen Versuch.[^122]
 
-<sup>1quater</sup> Wird die Frist nach Absatz 1<sup>bis</sup> oder die nach Absatz 1<sup>ter</sup> verlängerte Frist überschritten oder ein Antrag auf Fristverlängerung gemäss Absatz 1<sup>ter</sup> abgelehnt, so verfällt die erteilte Bewilligung.[^122]
+<sup>1quater</sup> Wird die Frist nach Absatz 1<sup>bis</sup> oder die nach Absatz 1<sup>ter</sup> verlängerte Frist überschritten oder ein Antrag auf Fristverlängerung gemäss Absatz 1<sup>ter</sup> abgelehnt, so verfällt die erteilte Bewilligung.[^123]
 
 <sup>2</sup> Die zuständige Ethikkommission und das BAG informieren sich gegenseitig über Aspekte, welche die Prüfbereiche sowohl nach Artikel 25 als auch nach Artikel 53 betreffen, und koordinieren ihre Beurteilungen.
 
 ## 2. Abschnitt: Verfahren bei der zuständigen Ethikkommission
 
-###### Art. 51[^123]
+###### Art. 51[^124]
 
 Für das Bewilligungsverfahren klinischer Versuche der Transplantation bei der zuständigen Ethikkommission sind die Artikel 23*a*–27, 29 und 36*a* sinngemäss anwendbar.
 
@@ -884,10 +885,10 @@ Als wesentliche Änderungen gelten:
 
 - a. neue wissenschaftliche Erkenntnisse, namentlich aufgrund neuer präklinischer und klinischer Daten, die sich auf die Beurteilung der Sicherheit der verwendeten Organe, Gewebe und Zellen auswirken;
 - b. Änderungen betreffend die Herkunft, die durchzuführenden Tests oder die Lagerung der verwendeten Organe, Gewebe und Zellen; oder
-- c.[^124] bei klinischen Versuchen der Transplantation embryonaler oder fötaler Gewebe und Zellen: Änderungen, die sich auf die Sicherheit der teilnehmenden Personen auswirken können;
-- d.[^125] die Verlängerung der Fristen nach den Artikeln 23*a* und 50; der Sponsor legt im Antrag an das BAG dar, ob die Gesuchsunterlagen noch aktuell sind, insbesondere in Bezug auf Fragen der Herkunft, Sicherheit und Qualität der verwendeten Organe, Gewebe und Zellen; ist dies nicht der Fall, so reicht er aktualisierte Gesuchsunterlagen ein.
+- c.[^125] bei klinischen Versuchen der Transplantation embryonaler oder fötaler Gewebe und Zellen: Änderungen, die sich auf die Sicherheit der teilnehmenden Personen auswirken können;
+- d.[^126] die Verlängerung der Fristen nach den Artikeln 23*a* und 50; der Sponsor legt im Antrag an das BAG dar, ob die Gesuchsunterlagen noch aktuell sind, insbesondere in Bezug auf Fragen der Herkunft, Sicherheit und Qualität der verwendeten Organe, Gewebe und Zellen; ist dies nicht der Fall, so reicht er aktualisierte Gesuchsunterlagen ein.
 
-<sup>4</sup> …[^126]
+<sup>4</sup> …[^127]
 
 <sup>5</sup> Das BAG entscheidet innerhalb von 30 Tagen nach Eingang der vollständigen von der Änderung betroffenen Gesuchsunterlagen. Artikel 33 ist sinngemäss anwendbar.
 
@@ -895,23 +896,23 @@ Als wesentliche Änderungen gelten:
 
 ###### Art. 56 Besondere Bestimmungen für klinische Versuche <br>der Transplantation embryonaler oder fötaler Gewebe und Zellen
 
-<sup>1</sup> Das BAG erteilt die Bewilligung, wenn zusätzlich zu Artikel 53 die Voraussetzungen nach Artikel 34 der Transplantationsverordnung vom 16. März 2007[^127] erfüllt sind.
+<sup>1</sup> Das BAG erteilt die Bewilligung, wenn zusätzlich zu Artikel 53 die Voraussetzungen nach Artikel 34 der Transplantationsverordnung vom 16. März 2007[^128] erfüllt sind.
 
 <sup>2</sup> Es erteilt die Bewilligung innert 60 Tagen, bei wesentlichen Änderungen innert 30 Tagen nach Eingang der vollständigen Gesuchsunterlagen.
 
 <sup>3</sup> Für klinische Versuche der Transplantation embryonaler oder fötaler Gewebe und Zellen sind zusätzlich die Artikel 35, 36 und 38 der Transplantationsverordnung anwendbar.
 
-## 4. Abschnitt: Dokumentation, Meldungen und Berichterstattung[^128]
+## 4. Abschnitt: Dokumentation, Meldungen und Berichterstattung[^129]
 
-###### Art. 57 Anwendbare Bestimmungen[^129]
+###### Art. 57 Anwendbare Bestimmungen[^130]
 
-<sup>1</sup> Für die Dokumentation, die Meldungen und die Berichterstattung für klinische Versuche der Transplantation sind die Artikel 37–39, 44 und 44*a* sinngemäss anwendbar.[^130]
+<sup>1</sup> Für die Dokumentation, die Meldungen und die Berichterstattung für klinische Versuche der Transplantation sind die Artikel 37–39, 44 und 44*a* sinngemäss anwendbar.[^131]
 
 <sup>2</sup> Die Pflichten, die nach diesen Bestimmungen gegenüber der Swissmedic wahrgenommen werden müssen, sind für klinische Versuche der Transplantation gegenüber dem BAG wahrzunehmen.
 
 <sup>3</sup> Für klinische Versuche der Transplantation richten sich die Aufzeichnungspflicht, die Rückverfolgbarkeit und die Aufbewahrungspflichten des Sponsors und des Prüfers nach den Artikeln 34 und 35 des Transplantationsgesetzes.
 
-###### Art. 57a[^131] Meldung schwerwiegender unerwünschter Ereignisse
+###### Art. 57a[^132] Meldung schwerwiegender unerwünschter Ereignisse
 
 <sup>1</sup> Treten bei der Durchführung des klinischen Versuchs bei teilnehmenden Personen schwerwiegende unerwünschte Ereignisse auf, so muss die Prüfperson diese in standardisierter Weise dokumentieren und dem Sponsor innerhalb von 24 Stunden nach Bekanntwerden melden. Ausgenommen sind Ereignisse, die gemäss Prüfplan nicht meldepflichtig sind.
 
@@ -925,7 +926,7 @@ Als wesentliche Änderungen gelten:
 
 <sup>6</sup> Die Definition schwerwiegender unerwünschter Ereignisse richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
 
-###### Art. 57b[^132] Berichterstattung über die Sicherheit der teilnehmenden Personen
+###### Art. 57b[^133] Berichterstattung über die Sicherheit der teilnehmenden Personen
 
 <sup>1</sup> Die Prüfperson legt der zuständigen Ethikkommission einmal jährlich eine Liste der Ereignisse nach Artikel 57*a* vor und erstattet ihr daraus abgeleitet einen Bericht über deren Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen und informiert die Ethikkommission über den allgemeinen Fortschritt des klinischen Versuchs.
 
@@ -964,14 +965,14 @@ Dieses Kapitel ist anwendbar auf klinische Versuche, die weder Versuche mit Arzn
 
 <sup>1</sup>
 
-Ein klinischer Versuch entspricht der Kategorie A, wenn die untersuchte Intervention:[^133]
+Ein klinischer Versuch entspricht der Kategorie A, wenn die untersuchte Intervention:[^134]
 
 - a. nur mit minimalen Risiken und Belastungen verbunden ist; oder
 - b. in einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist.
 
 <sup>2</sup>
 
-Ein klinischer Versuch entspricht der Kategorie B, wenn die untersuchte Intervention:[^134]
+Ein klinischer Versuch entspricht der Kategorie B, wenn die untersuchte Intervention:[^135]
 
 - a. mit mehr als minimalen Risiken und Belastungen verbunden ist; und
 - b. nicht als Standard nach Absatz 1 Buchstabe b ausgewiesen ist.
@@ -982,12 +983,12 @@ Ein klinischer Versuch entspricht der Kategorie B, wenn die untersuchte Interven
 
 Sinngemäss anwendbar sind:
 
-- a.[^135] für das Bewilligungsverfahren für klinische Versuche die Artikel 24–27, 29 und 36*a*;
-- a<sup>bis</sup>.[^136] für die Befristung der Bewilligung Artikel 23*a*;
+- a.[^136] für das Bewilligungsverfahren für klinische Versuche die Artikel 24–27, 29 und 36*a*;
+- a<sup>bis</sup>.[^137] für die Befristung der Bewilligung Artikel 23*a*;
 - b. für die Meldung von Sicherheits- und Schutzmassnahmen Artikel 37 Absatz 1;
-- c.[^137] für die Meldung der ersten Visite der ersten teilnehmenden Person sowie für die Meldung und Berichterstattung bei Abschluss, Abbruch, Unterbruch und Wiederaufnahme des klinischen Versuchs Artikel 38 Absätze 1–4;
+- c.[^138] für die Meldung der ersten Visite der ersten teilnehmenden Person sowie für die Meldung und Berichterstattung bei Abschluss, Abbruch, Unterbruch und Wiederaufnahme des klinischen Versuchs Artikel 38 Absätze 1–4;
 - d. für die Berichterstattung über die Sicherheit der teilnehmenden Personen Artikel 43 Absätze 1 und 2;
-- d<sup>bis</sup>.[^138] für die Meldung und Berichterstattung bei Begleituntersuchungen mit ionisierender Strahlung Artikel 44;
+- d<sup>bis</sup>.[^139] für die Meldung und Berichterstattung bei Begleituntersuchungen mit ionisierender Strahlung Artikel 44;
 - e. für die Aufbewahrungspflicht Artikel 45 Absatz 2.
 
 ###### Art. 63 Dokumentation und Meldung schwerwiegender<br>unerwünschter Ereignisse
@@ -1010,47 +1011,50 @@ Als schwerwiegendes unerwünschtes Ereignis gilt jedes Ereignis, das:
 
 <sup>3</sup> Ist es zur Gewährleistung der Sicherheit und der Gesundheit der teilnehmenden Personen erforderlich, so sind im Prüfplan oder auf Verlangen der zuständigen Ethikkommission weitere unerwünschte Ereignisse zu bezeichnen, die dokumentiert oder gemeldet werden müssen.
 
-<sup>4</sup> Treten bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse an einem der Durchführungsorte auf, so erstattet die koordinierende Prüfperson die Meldung nach den Absätzen 1 und 3 innert gleicher Frist auch der beteiligten Ethikkommission.[^139]
+<sup>4</sup> Treten bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse an einem der Durchführungsorte auf, so erstattet die koordinierende Prüfperson die Meldung nach den Absätzen 1 und 3 innert gleicher Frist auch der beteiligten Ethikkommission.[^140]
 
-# 5. Kapitel: Registrierung
+# 5. Kapitel: Registrierung und Veröffentlichung[^141]
 
-###### Art. 64 ZulässigeRegister und einzutragende Daten
+###### Art. 64 Registrierung und einzutragende Daten[^142]
 
 <sup>1</sup>
 
-Der Sponsor muss für einen bewilligten klinischen Versuch die Daten nach Anhang 5 Ziffer 1 registrieren:
+Der Sponsor muss einen bewilligten klinischen Versuch registrieren und veröffentlichen, indem er die Daten nach Anhang 5 Ziffer 1 einträgt:[^143]
 
-- a. in einem von der Weltgesundheitsorganisation (WHO) anerkannten Primär-Register[^140]; oder
-- b. im Register der Nationalen Medizinbibliothek der Vereinigten Staaten von Amerika[^141].
+- a. in einem von der Weltgesundheitsorganisation (WHO) anerkannten Primär-Register[^144]; oder
+- b. im Register der Nationalen Medizinbibliothek der Vereinigten Staaten von Amerika[^145].
 
-<sup>2</sup> Er trägt die Daten nach Anhang 5 Ziffer 2 in einer Landessprache der Schweiz zusätzlich in der ergänzenden Datenbank des Bundes ein.
+<sup>2</sup> Er trägt die Daten nach Anhang 5 Ziffern 2.1–2.9 in den Landessprachen der Schweiz, in denen die Rekrutierung beabsichtigt ist, zusätzlich im Informationssystem der Kantone nach Artikel 56*a* HFG ein.[^146]
 
-<sup>3</sup> Die Daten sind in der von der zuständigen Ethikkommission bewilligten Fassung einzutragen.
+<sup>2bis</sup> Bei klinischen Versuchen der Phase I, in denen das zu untersuchende Arzneimittel ausschliesslich erwachsenen Personen verabreicht wird, können die Daten nach Anhang 5 Ziffer 3.1 vorerst von der Eintragung gemäss Absatz 1, 2 und 4 ausgenommen werden; sie müssen aber spätestens innert der in Anhang 5 Ziffer 3.2 angegebenen Frist eingetragen und automatisch veröffentlicht werden.[^147]
 
-###### Art. 65 Zeitpunkt der Registrierung
+<sup>3</sup> Die Daten sind in der von der zuständigen Ethikkommission bewilligten Fassung einzutragen. Sie sind regelmässig zu aktualisieren.[^148]
 
-<sup>1</sup> Die Registrierung nach Artikel 64 muss spätestens vor der Durchführung des klinischen Versuchs erfolgen; vorbehalten bleibt Absatz 2.
+<sup>4</sup> Die Registrierung und Eintragung nach den Absätzen 1 und 2 müssen vor der Durchführung und innert sechs Monaten nach Erteilung der Bewilligung des klinischen Versuchs erfolgen.[^149]
 
-<sup>2</sup> Klinische Versuche, in denen das zu untersuchende Arzneimittel erstmals erwachsenen Personen verabreicht wird (klinische Versuche der Phase I), müssen spätestens ein Jahr nach Abschluss des klinischen Versuchs registriert werden.
+<sup>5</sup> Die Daten nach Anhang 5 Ziffern 2.1‑2.14 werden spätestens sechs Monate nach Erteilung der Bewilligung des klinischen Versuchs automatisch im Portal nach Artikel 67 veröffentlicht.[^150]
 
-<sup>3</sup> Der Sponsor muss die eingetragenen Daten nach den Vorgaben des jeweiligen Registers nach Artikel 64 Absatz 1, jedoch mindestens einmal jährlich aktualisieren.
+###### Art. 65[^151]
+
+###### Art. 65a[^152] Veröffentlichung der Versuchsergebnisse
+
+<sup>1</sup> Der Sponsor muss sicherstellen, dass eine Zusammenfassung der Versuchsergebnisse innert eines Jahres nach Abschluss oder Abbruch des klinischen Versuchs in einem Register nach Artikel 64 Absatz 1 Buchstabe a oder b eingetragen und veröffentlicht wird. Ein mehr als zwei Jahre dauernder Unterbruch gilt als Abbruch.
+
+<sup>2</sup> Zwecks Veröffentlichung im Portal nach Artikel 67 muss er zusätzlich sicherstellen, dass eine Laienzusammenfassung der Versuchsergebnisse nach Anhang 5 Ziffer 2.15 im Informationssystem der Kantone eingetragen wird; es gilt die Frist nach Absatz 1. Die Eintragung muss mindestens in den Landessprachen der Schweiz erfolgen, in welchen Personen rekrutiert wurden.
+
+<sup>3</sup> Bei klinischen Versuchen der Phase I in denen das zu untersuchende Arzneimittel ausschliesslich erwachsenen Personen verabreicht wird, muss die Veröffentlichung der Versuchsergebnisse nach den Absätzen 1 und 2 spätestens innert der in Anhang 5 Ziffer 3.2 angegebenen Frist erfolgen.
+
+<sup>4</sup> Ist die fristgerechte Veröffentlichung der Versuchsergebnisse nach den Absätzen 1 und 2 aus wissenschaftlichen Gründen nicht möglich, so muss dies der Sponsor in den Gesuchsunterlagen begründen und angeben, wann die Veröffentlichung erfolgen wird.
 
 ###### Art. 66 Verantwortlichkeit
 
 Der Sponsor ist für die Richtigkeit und die Vollständigkeit der eingetragenen Daten verantwortlich.
 
-###### Art. 67 Portal
+###### Art. 67[^153] Portal
 
-<sup>1</sup> Der öffentliche Zugang zu Informationen über in der Schweiz durchgeführte klinische Versuche wird durch einen informatikbasierten Zugang zu einem Register oder mehreren Registern (Portal) sichergestellt.
+<sup>1</sup> Das BAG betreibt ein Portal, das den öffentlichen Zugang zu Informationen über in der Schweiz durchgeführte klinische Versuche durch einen informatikbasierten Zugang zu einem Register oder mehreren Registern sicherstellt.
 
-<sup>2</sup>
-
-Das Portal ermöglicht namentlich:
-
-- a. die Verknüpfung der Daten der ergänzenden Datenbank des Bundes mit denjenigen der zulässigen Register nach Artikel 64 Absatz 1;
-- b. die stichwortorientierte Suche nach klinischen Versuchen.
-
-<sup>3</sup> Der Betrieb des Portals sowie der ergänzenden Datenbank des Bundes wird durch die Koordinationsstelle nach Artikel 10 der Organisationsverordnung HFG vom 20. September 2013[^142] sichergestellt.
+<sup>2</sup> Das Portal ermöglicht namentlich die Verknüpfung der nach Artikel 64 und 65*a* sowie Artikel 41 und 42 der KlinV‑Mep[^154] einzutragenden Daten und die Veröffentlichung derselben sowie weiterer Daten aus dem Informationssystem der Kantone entsprechend Anhang 5.
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -1062,9 +1066,9 @@ Das Eidgenössische Departement des Innern kann die Anhänge 1–5 entsprechend 
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 14. Juni 1993[^143] über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung;
-- 2. Verordnung vom 17. Oktober 2001[^144] über klinische Versuche mit Heilmitteln;
-- 3. HIV-Studienverordnung vom 30. Juni 1993[^145].
+- 1. Verordnung vom 14. Juni 1993[^155] über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung;
+- 2. Verordnung vom 17. Oktober 2001[^156] über klinische Versuche mit Heilmitteln;
+- 3. HIV-Studienverordnung vom 30. Juni 1993[^157].
 
 ###### Art. 70 Änderungen anderer Erlasse
 
@@ -1078,13 +1082,13 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 
 <sup>3</sup> Auf Gesuch hin kann die Behörde, die den klinischen Versuch vor dem 1. Januar 2014 bewilligt hat, den klinischen Versuch in eine andere Kategorie einteilen. Diesfalls richten sich die Haftungs-, Sicherstellungs-, Melde-, Berichterstattungs- und Dokumentationspflichten nach neuem Recht.
 
-<sup>4</sup> Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^146].
+<sup>4</sup> Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^158].
 
 <sup>5</sup> Die Überprüfung von wesentlichen Änderungen richtet sich nach neuem Recht.
 
-###### Art. 72[^147] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
+###### Art. 72[^159] Übergangsbestimmungen zur Änderung vom 7. Juni 2024
 
-<sup>1</sup> Die Fristen nach den Artikeln 23*a* Absatz 1, 38 Absatz 2 dritter Satz, und 65*a* Absatz 1 zweiter Satz[^148] beginnen bei laufenden klinischen Versuchen, die vor Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, ab Inkrafttreten dieser Änderung zu laufen; bei klinischen Versuchen, die vor Inkrafttreten dieser Änderung erst über eine von zwei notwendigen Bewilligungen verfügen, beginnt die Frist nach den Artikeln 23 Absatz 1<sup>bis</sup> und 50 Absatz 1<sup>bis</sup> ab Inkrafttreten dieser Änderung zu laufen.
+<sup>1</sup> Die Fristen nach den Artikeln 23*a* Absatz 1, 38 Absatz 2 dritter Satz, und 65*a* Absatz 1 zweiter Satz beginnen bei laufenden klinischen Versuchen, die vor Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, ab Inkrafttreten dieser Änderung zu laufen; bei klinischen Versuchen, die vor Inkrafttreten dieser Änderung erst über eine von zwei notwendigen Bewilligungen verfügen, beginnt die Frist nach den Artikeln 23 Absatz 1<sup>bis</sup> und 50 Absatz 1<sup>bis</sup> ab Inkrafttreten dieser Änderung zu laufen.
 
 <sup>2</sup> Bei laufenden klinischen Versuchen, die vor Inkrafttreten der Änderung vom 7. Juni 2024 bewilligt wurden, können die Melde-, Berichterstattungs- und Dokumentationspflichten in ihrer Gesamtheit nach Kapitel 2 Abschnitt 5, Kapitel 3 Abschnitt 4 sowie Kapitel 4 Abschnitt 2 bis ein Jahr nach Inkrafttreten dieser Änderung nach bisherigem Recht erfüllt werden.
 
@@ -1092,7 +1096,7 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 
 <sup>4</sup> Fällt ein bewilligter klinischer Versuch mit Arzneimitteln nach dem Inkrafttreten der Änderung vom 7. Juni 2024 nach neuem Recht in eine andere Kategorie nach Artikel 19, so kann der Sponsor bis ein Jahr nach Inkrafttreten der Änderung vom 7. Juni 2024 eine Anpassung der Kategorie in Form einer wesentlichen Änderung beantragen. Diese muss zuerst bei der Swissmedic und nach deren Bewilligung bei der zuständigen Ethikkommission eingereicht werden.
 
-###### Art. 73[^149]
+###### Art. 73[^160]
 
 ###### Art. 74 Inkrafttreten
 
@@ -1106,19 +1110,19 @@ Anhang 1
 
 ## 1. Regeln über die wissenschaftliche Integrität
 
-Anwendbar ist der Kodex zur wissenschaftlichen Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom Mai 2021[^150].
+Anwendbar ist der Kodex zur wissenschaftlichen Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom Mai 2021[^161].
 
 ## 2. Regeln über die Gute Klinische Praxis
 
 Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
-- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^151]</sup> (ICH-Leitlinie);
-- 2. bei klinischen Versuchen mit Produkten nach Art. 2*a* Absatz 2 HMG: die Anhänge VIII und X der Richtlinie 93/42/EWG[^152] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^153] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^154]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^155];
+- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^162]</sup> (ICH-Leitlinie);
+- 2. bei klinischen Versuchen mit Produkten nach Art. 2*a* Absatz 2 HMG: die Anhänge VIII und X der Richtlinie 93/42/EWG[^163] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^164] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^165]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^166];
 - 3. bei klinischen Versuchen nach dem 3. und 4. Kapitel sinngemäss die ICH-Leitlinie.
 
 ## 3. Internationale Klassifizierung von Krankheiten
 
-Anwendbar ist die *International Classification of Diseases* der WHO in der Fassung von 2010 (ICD-10)[^156]; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
+Anwendbar ist die *International Classification of Diseases* der WHO in der Fassung von 2010 (ICD-10)[^167]; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
 
 Anhang 2
 
@@ -1166,7 +1170,7 @@ Anhang 3
 - 1.5 weitere Unterlagen, die der teilnehmenden Person abgegeben werden;
 - 1.6 Angaben über Art und Ausmass der Entschädigung der teilnehmenden Personen;
 - 1.7 bei klinischen Versuchen mit Arzneimitteln: die Fachinformation;
-- 1.8 bei klinischen Versuchen mit Produkten nach Artikel 2*a* Absatz 2 HMG, die nach Artikel 6 Absatz 3 MepV[^157] in der Fassung vom 1. Januar 2002[^158] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurden: die bei der Meldung gemachten Angaben zur Konformität, deren Zweckbestimmung und Gebrauchsanweisung;
+- 1.8 bei klinischen Versuchen mit Produkten nach Artikel 2*a* Absatz 2 HMG, die nach Artikel 6 Absatz 3 MepV[^168] in der Fassung vom 1. Januar 2002[^169] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurden: die bei der Meldung gemachten Angaben zur Konformität, deren Zweckbestimmung und Gebrauchsanweisung;
 - 1.9 bei klinischen Versuchen, in denen nicht Originalpräparate angewendet werden: Nachweis über die Einhaltung der Guten Herstellungspraxis und der korrekten Kennzeichnung der Arzneimittel oder Produkte nach Art. 2*a* Absatz 2 HMG;
 - 1.10 Lebenslauf der Prüfperson einschliesslich des Nachweises über deren Kenntnisse und Erfahrungen sowie eine Auflistung der weiteren am klinischen Versuch beteiligten Personen, einschliesslich ihrer Funktionen und der entsprechenden fachlichen Kenntnisse;
 - 1.11 Angaben über die Geeignetheit und Verfügbarkeit der Infrastrukturen am Durchführungsort;
@@ -1230,12 +1234,12 @@ Anhang 3
 ## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche der Kategorie A mit Arzneimitteln, die ionisierende Strahlung aussenden können, sowie für Begleituntersuchungen mit ionisierender Strahlung
 
 - 5.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^159].
+- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^170].
 
 ## 6. Zusätzliche Gesuchsunterlagen für klinische Versuche, welche Begleituntersuchungen mit ionisierender Strahlung umfassen und eine Stellungnahme des BAG nach Artikel 36a Absatz 4 erfordern
 
 - 6.1
-  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^160]. Darunter fallen:
+  Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^171]. Darunter fallen:
   - a. Angaben zu den Eigenschaften, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit;
   - b. Angaben zur effektiven Dosis und zu Organdosen;
   - c. bei zugelassenen Radiopharmazeutika: die Fachinformation;
@@ -1268,11 +1272,11 @@ Anhang 4
 - 3.2 Prüfplan;
 - 3.3 Datenerhebungsbogen *(Case Report Form, CRF)*;
 - 3.4
-  bei klinischen Versuchen mit einem Produkt nach Artikel 2*a* Absatz 2 HMG, das nicht nach Artikel 6 Absatz 3 MepV[^161] in der Fassung vom 1. Januar 2002[^162] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde: dessen Dokumentation, enthaltend:
+  bei klinischen Versuchen mit einem Produkt nach Artikel 2*a* Absatz 2 HMG, das nicht nach Artikel 6 Absatz 3 MepV[^172] in der Fassung vom 1. Januar 2002[^173] in Anwendung von Artikel 108 Absatz 1 Buchstabe b MepV gemeldet wurde: dessen Dokumentation, enthaltend:
   - a. Prüferinformation (*Investigator’s Brochure, IB*) mit Zusammenstellung der aktuellen klinischen und nichtklinischen Informationen über das Prüfprodukt und seine Bestandteile,
   - b. Liste der anwendbaren Normen für Produkte nach Art. 2*a* Absatz 2 HMG und Beschreibung sämtlicher Abweichungen,
   - c. Dokumentation und Begründung allfälliger Abweichungen von der Norm ISO 14155,
-  - d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG[^163] oder Anhang 6 der Richtlinie 90/385/EWG[^164],
+  - d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG[^174] oder Anhang 6 der Richtlinie 90/385/EWG[^175],
   - e. Bestätigung der Bereithaltung der Unterlagen gemäss Anhang VIII der Richtlinie 93/42/EWG oder Anhang 6 der Richtlinie 90/385/EWG,
   - f. sofern der Sponsor des klinischen Versuchs und der Hersteller des Produkts nicht identisch sind: Vertrag zwischen Sponsor und Hersteller bezüglich Risikomanagement;
 - 3.5
@@ -1292,9 +1296,9 @@ Anhang 4
 ## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche mit Arzneimitteln, die ionisierende Strahlung aussenden können
 
 - 5.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^165];
+- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^176];
 - 5.3
-  bei Arzneimitteln, die ionisierende Strahlung aussenden können: Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^166]. Darunter fallen:
+  bei Arzneimitteln, die ionisierende Strahlung aussenden können: Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^177]. Darunter fallen:
   - a. Angaben zu den Eigenschaften, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit,
   - b. Angaben zur effektiven Dosis und zu Organdosen,
   - c. bei zugelassenen Radiopharmazeutika: die Fachinformation,
@@ -1315,24 +1319,56 @@ Anhang 4
 
 Anhang 5
 
-(Art. 64)
+(Art. 64 und 65*a*)
 
-# Inhalte der Registrierung
+# Einzutragende und im Portal veröffentlichte Daten
 
 ## 1. In einem Register einzutragende Daten
 
-In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO festgelegten Minimaldatensatz der Version 1.2.1[^167] einzutragen.
+In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO festgelegten Minimaldatensatz der Version 1.3.1[^178] einzutragen.
 
-## 2. In der ergänzenden Datenbank einzutragende Daten
+## 2. Im Informationssystem der Kantone einzutragende Daten
 
-In der ergänzenden Datenbank nach Artikel 64 Absatz 2 sind folgende Daten in einer Schweizer Landessprache einzutragen:
+- 2.1 Bezeichnung des Registers nach Artikel 64 Absatz 1, in dem die Daten eingetragen wurden und die Registrierungsnummer, die vom Register vergeben wurde;
+- 2.2 Titel des klinischen Versuchs sowie Laienzusammenfassung des Prüfplans;
+- 2.3 untersuchte Krankheit beziehungsweise untersuchter Gesundheitszustand;
+- 2.4 Angabe, ob im klinischen Versuch eine seltene Krankheit untersucht wird;
+- 2.5 die zu untersuchende Intervention;
+- 2.6 Ein- und Ausschlusskriterien;
+- 2.7 Durchführungsorte in der Schweiz;
+- 2.8 Kontaktangaben einer für den klinischen Versuch zuständigen Person;
+- 2.9 Rekrutierungsstatus in der Schweiz;
+- 2.10 Sponsor, bei ausländischem Sponsor zusätzlich dessen Vertretung in der Schweiz;
+- 2.11 Datum der Versuchsbewilligung durch die Ethikkommission sowie Name der bewilligenden Ethikkommission;
+- 2.12 Studienidentifikationsnummer der Ethikkommission;
+- 2.13 Angabe, ob spezielle Studienpopulationen teilnehmen, und gegebenenfalls, welche;
+- 2.14 Datum des Beginns und des Abschlusses des klinischen Versuchs in der Schweiz;
+- 2.15
+  Laienzusammenfassung der Versuchsergebnisse, namentlich:
+  - a. Titel und Identifikationsnummern des klinischen Versuchs (namentlich Prüfplan-Codenummer, Studienidentifikationsnummer der Ethikkommission und Registrierungsnummer im Register nach Art. 64 Abs. 1),
+  - b. Name und Kontaktangaben des Sponsors,
+  - c. allgemeine Informationen zum klinischen Versuch (insbesondere wo und wann der Versuch durchgeführt wurde, Hauptziele des Versuchs und Erläuterung der Gründe für die Durchführung des Versuchs),
+  - d. Beschreibung der Studienpopulation; insbesondere Anzahl der Personen, die in der Schweiz und anderen Staaten am klinischen Versuch teilgenommen haben, deren Verteilung nach Altersgruppen und Geschlecht sowie Ein- und Ausschlusskriterien,
+  - e. Bezeichnung der untersuchten Intervention, inklusive Vergleichsinterventionen oder Placebos,
+  - f. Beschreibung der interventionsbedingten unerwünschten Wirkungen und deren Häufigkeit,
+  - g. Hauptergebnisse des klinischen Versuchs,
+  - h. Anmerkungen zum Ergebnis des klinischen Versuchs,
+  - i. Angabe, ob weiterführende klinische Versuche vorgesehen sind,
+  - j. Angabe, wo zusätzliche Informationen zu finden sind.
 
-- a. Bezeichnung des Registers nach Artikel 64 Absatz 1, in dem die Daten eingetragen wurden, sowie der Zeitpunkt der Registrierung und die Identifikationsnummer, die vom Register vergeben wurde;
-- b. Titel des klinischen Versuchs sowie Zusammenfassung des Studienprotokolls in allgemeinverständlicher Sprache (Laiensprache);
-- c. die zu untersuchende gesundheitsbezogene Intervention;
-- d. untersuchte Krankheit beziehungsweise untersuchter Gesundheitszustand;
-- e. Ein- und Ausschlusskriterien;
-- f. Durchführungsorte.
+## 3. Ausnahmen bei der Registrierung und Veröffentlichung von klinischen Versuchen der Phase I, in denen das zu untersuchende Arzneimittel ausschliesslich erwachsenen Personen verabreicht wird
+
+### 3.1. Daten mit verzögerter Registrierungspflicht
+
+- 3.1.1 Laienzusammenfassung des Prüfplans;
+- 3.1.2 genaue Angabe der untersuchten Krankheit, die Krankheitsgruppe nach ICD muss jedoch angegeben werden;
+- 3.1.3 untersuchtes Arzneimittel;
+- 3.1.4 Ein- und Ausschlusskriterien;
+- 3.1.5 primäre und sekundäre Endpunkte.
+
+### 3.2. Frist für die verzögerte Eintragung, Registrierung und Veröffentlichung
+
+30 Monate nach Abschluss oder Abbruch des klinischen Versuchs.
 
 Anhang 6
 
@@ -1342,7 +1378,7 @@ Anhang 6
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^168]
+…[^179]
 
 [^1]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
 [^2]: SR 810.30
@@ -1373,142 +1409,153 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^27]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
 [^28]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^29]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^30]: SR 810.301
-[^31]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^32]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^33]: SR 810.12
-[^34]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^35]: SR 810.12
-[^36]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^30]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322, 582).
+[^31]: SR 810.301
+[^32]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^33]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^34]: SR 810.12
+[^35]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^36]: SR 810.12
 [^37]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^38]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^39]: SR 812.213
-[^40]: AS 2001 3487
-[^41]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^38]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^39]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^40]: SR 812.213
+[^41]: AS 2001 3487
 [^42]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^43]: Ausdruck gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^44]: SR 814.50
-[^45]: SR 814.91
-[^46]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^47]: SR 221.229.1
-[^48]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^49]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^50]: SR 810.12
-[^51]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^52]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^53]: SR 812.213
-[^54]: AS 2001 3487
-[^55]: SR 814.911
-[^56]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^57]: Ausdruck gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^58]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^43]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^44]: Ausdruck gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^45]: SR 814.50
+[^46]: SR 814.91
+[^47]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^48]: SR 221.229.1
+[^49]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^50]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^51]: SR 810.12
+[^52]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^53]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^54]: SR 812.213
+[^55]: AS 2001 3487
+[^56]: SR 814.911
+[^57]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^58]: Ausdruck gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^59]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^60]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^61]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^62]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^63]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^62]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^63]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^64]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^65]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^65]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^66]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^67]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^68]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^69]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^70]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^67]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^68]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
+[^69]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^70]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
 [^71]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^72]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^72]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^73]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^74]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^75]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^76]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^75]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^76]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
 [^77]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^78]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^79]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^80]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322, 582).
-[^81]: SR 812.213
-[^82]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^79]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^80]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
+[^81]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322, 582).
+[^82]: SR 812.213
 [^83]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^84]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^85]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^86]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^87]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^88]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^89]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^88]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^89]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^90]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^91]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^92]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^91]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^92]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
 [^93]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^94]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^95]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^96]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^97]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^98]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^99]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^96]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^97]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^98]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^99]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
 [^100]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^101]: SR 812.213
-[^102]: AS 2001 3487
-[^103]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^104]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
-[^105]: Fassung gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-[^106]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^107]: SR 814.501
-[^108]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^101]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^102]: SR 812.213
+[^103]: AS 2001 3487
+[^104]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^105]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
+[^106]: Fassung gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+[^107]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^108]: SR 814.501
 [^109]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^110]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^111]: SR 812.213
-[^112]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^111]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^112]: SR 812.213
 [^113]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^114]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^114]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^115]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^116]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^116]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^117]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^118]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^119]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^120]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^118]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^119]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^120]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^121]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^122]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^123]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^124]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^123]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^124]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^125]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^126]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^127]: SR 810.211
-[^128]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^129]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^130]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^131]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^126]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^127]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
+[^128]: SR 810.211
+[^129]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^130]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^131]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^132]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^133]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^133]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^134]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
 [^135]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^136]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^137]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^138]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^139]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^140]: Die Register sind einsehbar unter: www.who.int/ > Programmes and projects > Clinical Trials International Registry Platform.
-[^141]: Das Register ist einsehbar unter: www.clinicaltrials.gov.
-[^142]: SR 810.308
-[^143]: [AS 1993 1983]
-[^144]: [AS 2001 3511; 2004 4037 Ziff. I 6; 2007 5651 Ziff. II 3; 2010 1215 Anhang 7 4043; 2012 2777 Anhang 5 Ziff. 4]
-[^145]: [AS 1993 2294]
-[^146]: SR 810.308
-[^147]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
-[^148]: Tritt am 1. März 2025 in Kraft (AS 2024 322).
-[^149]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
-[^150]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
-[^151]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
-[^152]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^153]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^154]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie bei der Swissmedic, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^155]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^156]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter: www.who.int/ > Data > Classifications.
-[^157]: SR 812.213
-[^158]: AS 2001 3487
-[^159]: SR 814.50
-[^160]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
-[^161]: SR 812.213
-[^162]: AS 2001 3487
+[^136]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^137]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^138]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^139]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^140]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^141]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^142]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^143]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^144]: Die Register sind einsehbar unter: www.who.int/ > Programmes and projects > Clinical Trials International Registry Platform.
+[^145]: Das Register ist einsehbar unter: www.clinicaltrials.gov.
+[^146]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^147]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^148]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^149]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^150]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^151]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. März 2025 (AS 2024 322).
+[^152]: Eingefügt durch Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^153]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. März 2025 (AS 2024 322).
+[^154]: SR 810.306
+[^155]: [AS 1993 1983]
+[^156]: [AS 2001 3511; 2004 4037 Ziff. I 6; 2007 5651 Ziff. II 3; 2010 1215 Anhang 7 4043; 2012 2777 Anhang 5 Ziff. 4]
+[^157]: [AS 1993 2294]
+[^158]: SR 810.308
+[^159]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Nov. 2024 (AS 2024 322).
+[^160]: Aufgehoben durch Ziff. I der V vom 7. Juni 2024, mit Wirkung seit 1. Nov. 2024 (AS 2024 322).
+[^161]: www.akademien-schweiz.ch > Publikationen > Weitere Publikationen
+[^162]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter: www.clinicaltrials.gov > Work products > ICH Guidelines > Efficacy Guidelines.
 [^163]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
 [^164]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^165]: SR 814.50
-[^166]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
-[^167]: Der Minimaldatensatz kann beim Bundesamt für Gesundheit, 3003 Bern, kostenlos eingesehen oder unter folgenden Internetadressen abgerufen werden: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.who.int > Programmes and projects > Clinical Trials International Registry Platform > Registry network.
-[^168]: Die Änd. können unter AS 2013 3407 konsultiert werden.
+[^165]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie bei der Swissmedic, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^166]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^167]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter: www.who.int/ > Health topics > Classifications of disease.
+[^168]: SR 812.213
+[^169]: AS 2001 3487
+[^170]: SR 814.50
+[^171]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse: www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht.
+[^172]: SR 812.213
+[^173]: AS 2001 3487
+[^174]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^175]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^176]: SR 814.50
+[^177]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesetze & Bewilligungen > Gesuche & Bewilligungen > Strahlenschutz: Bewilligungen, Voraussetzungen und Aufsicht abgerufen werden.
+[^178]: www.who.int > Data > Data collections > International Clinical Trials Registry Platform (ICTRP) > ICTRP Registry Network > WHO data set
+[^179]: Die Änd. können unter AS 2013 3407 konsultiert werden.
