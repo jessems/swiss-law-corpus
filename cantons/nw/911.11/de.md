@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NW"
 number: "911.11"
-title: "Vollzugsverordnung zum Gesetz über das Polizeiwesen"
+title: "Verordnung zum Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2014-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/911.11/versions/665/show_as_json"
+version: "2025-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/911.11/versions/1350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12010"
 format: "lexwork"
 ---
 
 911.11
 
-Vollzugsverordnung<br>zum Gesetz über das Polizeiwesen
+Verordnung<br>zum Gesetz über das Polizeiwesen \*
 
 (Polizeiverordnung, PolV)
 
-vom 14.10.2014 (Stand 01.11.2014)
+vom 14.10.2014 (Stand 01.03.2025)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 55 und 66 des Gesetzes vom 11. Juni 2014 über das Polizeiwesen (Polizeigesetz, PolG)[^1],
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 55 und 66 des Gesetzes vom 11. Juni 2014 über das Polizeiwesen (Polizeigesetz, PolG)[^1], \*
 
 beschliesst:
 
@@ -27,13 +27,13 @@ beschliesst:
 
 ###### § 1 Gliederung
 
-<sup>1</sup> Die Polizei gliedert sich in folgende Dienstabteilungen:
+<sup>1</sup> Die Polizei gliedert sich in folgende Abteilungen: \*
 
 - 1. Verkehrs- und Sicherheitspolizei;
 - 2. Kriminalpolizei;
-- 3. Kommandodienst.
+- 3. \* Kommandoabteilung.
 
-<sup>2</sup> Die Dienstabteilungen sind in einzelne Dienststellen gegliedert; diese können in Gruppen unterteilt werden.
+<sup>2</sup> Die Abteilungen sind in einzelne Dienste gegliedert; diese können in Gruppen unterteilt werden. \*
 
 ###### § 2 Verkehrs- und Sicherheitspolizei
 
@@ -44,11 +44,13 @@ beschliesst:
 
 ###### § 3 Kriminalpolizei
 
-<sup>1</sup> Die Kriminalpolizei ist zuständig für die präventiven und repressiven Massnahmen zur Bekämpfung von strafbaren Handlungen im Kantonsgebiet sowie den Staatsschutz.
+<sup>1</sup> Die Kriminalpolizei ist zuständig für die präventiven und repressiven Massnahmen zur Bekämpfung von strafbaren Handlungen im Kantonsgebiet sowie den Nachrichtendienst. \*
 
-###### § 4 Kommandodienst
+<sup>2</sup> Sie führt eine Fachstelle für das Bedrohungsmanagement. \*
 
-<sup>1</sup> Der Kommandodienst:
+###### § 4 Kommandoabteilung \*
+
+<sup>1</sup> Die Kommandoabteilung: \*
 
 - 1. beschafft der Polizeikommandantin oder dem Polizeikommandanten die Führungsgrundlagen;
 - 2. besorgt die Stabsaufgaben;
@@ -59,13 +61,14 @@ beschliesst:
 <sup>1</sup> Die Polizei führt zu ihrer Aufgabenerfüllung folgende Sondergruppen:
 
 - 1. Alpine Einsatzgruppe;
-- 2. ARV (Arbeits- und Ruhezeitverordnung);
+- 2. \* …
 - 3. Hundeführer;
 - 4. Intervention;
 - 5. Motorradfahrer;
 - 6. Ordnungsdienst;
 - 7. Seepolizei;
-- 8. Verkehrsinstruktion.
+- 8. \* Verkehrsinstruktion;
+- 9. \* Führungsunterstützung.
 
 <sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant kann bei Bedarf weitere, zeitlich befristete Sondergruppen bilden.
 
@@ -74,8 +77,8 @@ beschliesst:
 <sup>1</sup> Bei der Polizei gibt es folgende Funktionen:
 
 - 1. Polizeikommandantin oder Polizeikommandant;
-- 2. Dienstabteilungsleiterin oder Dienstabteilungsleiter;
-- 3. Dienstellenleiterin oder Dienststellenleiter;
+- 2. \* Abteilungschefin oder Abteilungschef;
+- 3. \* Dienstchefin oder Dienstchef;
 - 4. Gruppenführerin oder Gruppenführer;
 - 5. Polizistin oder Polizist;
 - 6. Polizeianwärterin oder Polizeianwärter;
@@ -99,16 +102,16 @@ beschliesst:
 
 - 1. den Dienstbetrieb;
 - 2. die Organisation des Polizeiführungsstabes als beratendes Organ;
-- 3. die Gliederung und Aufgabenzuteilung der Dienstabteilungen;
-- 4. den Erlass der erforderlichen Dienstanweisungen insbesondere über die Organisation, den Dienstbetrieb, die Kommunikation, die Sondergruppen, die Rekrutierung, die Aus- und Weiterbildung, die Führung im Polizeieinsatz sowie die Bekleidung und Ausrüstung;
+- 3. \* die Gliederung und Aufgabenzuteilung der Abteilungen;
+- 4. \* den Erlass der erforderlichen Dienstbefehle insbesondere über die Organisation, den Dienstbetrieb, die Kommunikation, die Sondergruppen, die Rekrutierung, die Aus- und Weiterbildung, die Führung im Polizeieinsatz sowie die Bekleidung und Ausrüstung;
 - 5. die Regelung der personellen und funktionellen Unterstellungen durch Organigramme und Weisungen;
 - 6. die Festlegung der Aufgaben der einzelnen Stellen im Stellenbeschrieb.
 
-###### § 9 Offizierspikett
+###### § 9 Offizierin, Offizier \*
 
-<sup>1</sup> Korpsangehörige im Offiziersrang leisten abwechselnd das Offizierspikett und stellen die ständige Polizeiführung sicher.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Pikettoffizierin oder der Pikettoffizier ist zuständig für:
+<sup>2</sup> Die Offizierin oder der Offizier ist zuständig für: \*
 
 - 1. die Festlegung der Belohnungen bei der Mitwirkung von Privaten bei Personennachforschungen gemäss Art. 26 Abs. 3 PolG;
 - 2. Identitätsfeststellungen gemäss Art. 27 Abs. 3 PolG, die länger als zwei Stunden dauern;
@@ -124,11 +127,13 @@ beschliesst:
   -  weitere ereignisbezogene Einsatzkräfte;
 - 9. die Einberufung von Medienkonferenzen.
 
-###### § 10 Weitere Pikettdienste
+###### § 10 Pikettdienste \*
 
-<sup>1</sup> Die Leiterinnen oder Leiter sowie ihre Stellvertreterinnen oder Stellvertreter der Dienstabteilungen Verkehrs- und Sicherheitspolizei sowie Kriminalpolizei leisten abwechselnd Pikett und stellen die ständige Führung der jeweiligen Abteilung sicher.
+<sup>1</sup> Korpsangehörige im Offiziersrang leisten abwechselnd das Offizierspikett und stellen die ständige Polizeiführung sicher. \*
 
-<sup>2</sup> Korpsangehörige können zu Pikettdienst verpflichtet werden, um die dauernde Einsatzbereitschaft der Dienstabteilungen und Sondergruppen sicherzustellen.
+<sup>1a</sup> Die Abteilungschefinnen und -chefs und ihre Stellvertreterinnen und Stellvertreter leisten abwechselnd Pikett und stellen die ständige Führung der jeweiligen Abteilung sicher. \*
+
+<sup>2</sup> Korpsangehörige können zu Pikettdienst verpflichtet werden, um die dauernde Einsatzbereitschaft der Abteilungen und Sondergruppen sicherzustellen. \*
 
 # 2 Dienstrecht
 
@@ -158,7 +163,7 @@ beschliesst:
 
 ###### § 14 Aufgabenwahrnehmung
 
-<sup>1</sup> Die Korpsangehörigen haben sich ungeachtet ihrer Zuteilung zu einer Dienstabteilung mit allen polizeilichen Aufgaben zu befassen.
+<sup>1</sup> Die Korpsangehörigen haben sich ungeachtet ihrer Zuteilung zu einer Abteilung mit allen polizeilichen Aufgaben zu befassen. \*
 
 <sup>2</sup> Sie haben im Dienst unabhängig vom zugeteilten Aufgabenbereich tätig zu werden, wenn sie eine strafbare Handlung verhindern können oder wenn ihnen eine begangene Straftat bekannt wird.
 
@@ -232,7 +237,7 @@ beschliesst:
 
 <sup>1</sup> Die Arbeitszeiten für Polizeiangehörige sind auf die besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet. Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung betreffend die Öffnungszeiten, die Block- und Gleitzeiten, die gleitende Arbeitszeit sowie die Jahresarbeitszeit sind für Polizeiangehörige nicht anwendbar.
 
-<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant regelt die Einsatzzeiten in einer Weisung.
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant regelt die Einsatzzeiten in einem Dienstbefehl. \*
 
 <sup>3</sup> Der Dienstbetrieb wird im Dienst- und Arbeitsplan festgelegt.
 
@@ -385,12 +390,62 @@ A 2014, 1790
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.10.2014 | 01.11.2014 | Erlass | Erstfassung | A 2014, 1790 |
+| 18.02.2025 | 01.03.2025 | Erlasstitel | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | Ingress | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 1 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 1 Abs. 1, 3. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 1 Abs. 2 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 3 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 3 Abs. 2 | eingefügt | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 4 | Titel geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 4 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 5 Abs. 1, 2. | aufgehoben | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 5 Abs. 1, 8. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 5 Abs. 1, 9. | eingefügt | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 6 Abs. 1, 2. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 6 Abs. 1, 3. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 8 Abs. 1, 3. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 8 Abs. 1, 4. | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 9 | Titel geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 9 Abs. 1 | aufgehoben | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 9 Abs. 2 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 | Titel geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 Abs. 1a | eingefügt | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 10 Abs. 2 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 14 Abs. 1 | geändert | 2025-009 |
+| 18.02.2025 | 01.03.2025 | § 22 Abs. 2 | geändert | 2025-009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.10.2014 | 01.11.2014 | Erstfassung | A 2014, 1790 |
+| Erlasstitel | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| Ingress | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 1 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 1 Abs. 1, 3. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 1 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 3 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 3 Abs. 2 | 18.02.2025 | 01.03.2025 | eingefügt | 2025-009 |
+| § 4 | 18.02.2025 | 01.03.2025 | Titel geändert | 2025-009 |
+| § 4 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 5 Abs. 1, 2. | 18.02.2025 | 01.03.2025 | aufgehoben | 2025-009 |
+| § 5 Abs. 1, 8. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 5 Abs. 1, 9. | 18.02.2025 | 01.03.2025 | eingefügt | 2025-009 |
+| § 6 Abs. 1, 2. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 6 Abs. 1, 3. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 8 Abs. 1, 3. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 8 Abs. 1, 4. | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 9 | 18.02.2025 | 01.03.2025 | Titel geändert | 2025-009 |
+| § 9 Abs. 1 | 18.02.2025 | 01.03.2025 | aufgehoben | 2025-009 |
+| § 9 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 10 | 18.02.2025 | 01.03.2025 | Titel geändert | 2025-009 |
+| § 10 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 10 Abs. 1a | 18.02.2025 | 01.03.2025 | eingefügt | 2025-009 |
+| § 10 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 14 Abs. 1 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
+| § 22 Abs. 2 | 18.02.2025 | 01.03.2025 | geändert | 2025-009 |
 
 [^1]: NG 911.1
 [^2]: NG 211.2
