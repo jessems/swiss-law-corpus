@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordinanza del 19 giugno 1995 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti, OLR 1)"
 short: "OLR 1"
 lang: "it"
-version: "2024-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20241231/it/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20241231-it-xml-7.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla durata del lavoro e del riposo <br>dei conducenti professiona
 
 (Ordinanza per gli autisti, OLR 1)
 
-del 19 giugno 1995 (Stato 31 dicembre 2024)
+del 19 giugno 1995 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -107,17 +107,18 @@ Nel traffico interno, la presente ordinanza non si applica inoltre ai conducenti
 - f.[^23] veicoli impiegati da maestri conducenti o centri di formazione periodica nel quadro della formazione pratica di guida o della formazione periodica pratica, a condizione che durante queste corse non vengano effettuati trasporti commerciali di persone o cose;
 - g.[^24] veicoli usati dai servizi di canalizzazione, protezione contro le inondazioni, manutenzione della rete stradale e nettezza urbana, dai servizi di approvvigionamento idrico, elettrico e di gas come anche veicoli usati da fornitori di servizi di telecomunicazione e di radiotelevisione nonché per la rilevazione di emittenti e riceventi radiotelevisivi;
 - h.[^25] veicoli usati per il trasporto di materiale da circo o per fiere e mercati;
-- i.[^26] veicoli assegnati soltanto al traffico interno di un’impresa, autorizzati a circolare su strada pubblica soltanto con il permesso dell’autorità (art. 33 dell’O del 20 nov. 1959[^27] sull’assicurazione dei veicoli e art. 72 cpv. 1 lett. e dell’O del 27 ott. 1976[^28] sull’ammissione alla circolazione di persone e veicoli, OAC), o usati esclusivamente su strade all’interno di centri di smistamento quali porti, interporti e terminali ferroviari.
+- i.[^26] veicoli assegnati soltanto al traffico interno di un’impresa, autorizzati a circolare su strada pubblica soltanto con il permesso dell’autorità (art. 33 dell’O del 20 nov. 1959[^27] sull’assicurazione dei veicoli e art. 72 cpv. 1 lett. e dell’O del 27 ott. 1976[^28] sull’ammissione alla circolazione di persone e veicoli, OAC), o usati esclusivamente su strade all’interno di centri di smistamento quali porti, interporti e terminali ferroviari;
+- j.[^29] veicoli senza conducente, se guidati con strumenti diversi rispetto ai comandi convenzionali.
 
-<sup>2bis</sup> Nel traffico interno, i conducenti che impiegano i veicoli di cui al capoverso 2 lettera a per il trasporto professionale di persone sottostanno all’ordinanza del 6 maggio 1981[^29] sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti.[^30]
+<sup>2bis</sup> Nel traffico interno, i conducenti che impiegano i veicoli di cui al capoverso 2 lettera a per il trasporto professionale di persone sottostanno all’ordinanza del 6 maggio 1981[^30] sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti.[^31]
 
-<sup>3</sup> Nel traffico interno la presente ordinanza non si applica ai conducenti che sottostanno alla legge dell’8 ottobre 1971[^31] sulla durata del lavoro ed eseguono unicamente trasporti contemplati in detta legge. Se vengono eseguiti altri trasporti suppletivi, per la loro attività professionale complessiva essi devono rispettare le prescrizioni degli articoli 5–12 relative alla durata del lavoro, della guida e del riposo e gestire i mezzi di controllo giusta gli articoli 14–16.
+<sup>3</sup> Nel traffico interno la presente ordinanza non si applica ai conducenti che sottostanno alla legge dell’8 ottobre 1971[^32] sulla durata del lavoro ed eseguono unicamente trasporti contemplati in detta legge. Se vengono eseguiti altri trasporti suppletivi, per la loro attività professionale complessiva essi devono rispettare le prescrizioni degli articoli 5–12 relative alla durata del lavoro, della guida e del riposo e gestire i mezzi di controllo giusta gli articoli 14–16.
 
-<sup>4</sup> ...[^32]
+<sup>4</sup> ...[^33]
 
 # Sezione 3: Periodi di guida, di lavoro, pause, periodi di riposo
 
-###### Art. 5[^33] Periodo di guida
+###### Art. 5[^34] Periodo di guida
 
 <sup>1</sup> Il periodo di guida tra un periodo di riposo giornaliero e quello immediatamente successivo o tra un periodo di riposo giornaliero e un periodo di riposo settimanale non può superare 9 ore. Può essere esteso a 10 ore due volte in una settimana.
 
@@ -125,35 +126,35 @@ Nel traffico interno, la presente ordinanza non si applica inoltre ai conducenti
 
 <sup>3</sup> Il periodo complessivo di guida sull’arco di due settimane consecutive non può superare 90 ore.
 
-###### Art. 6[^34] Durata del lavoro
+###### Art. 6[^35] Durata del lavoro
 
 <sup>1</sup> La durata media della settimana lavorativa del lavoratore non può superare 48 ore in un periodo di 26 settimane. La durata massima della settimana lavorativa può essere estesa a 60 ore.
 
 <sup>2</sup> Le ore di lavoro svolte presso diversi datori di lavoro vengono sommate tra loro. Ogni datore di lavoro è tenuto a chiedere per scritto al lavoratore di presentargli la distinta delle ore di lavoro svolte presso un altro datore di lavoro. Il lavoratore fornisce tali informazioni per scritto.
 
-###### Art. 7[^35] Tempo di disponibilità
+###### Art. 7[^36] Tempo di disponibilità
 
 <sup>1</sup> Il tempo di disponibilità e la sua probabile durata devono essere conosciuti dal conducente anticipatamente affinché possa considerarlo tale. In caso contrario esso viene considerato durata del lavoro.
 
-<sup>2</sup> Durante il tempo di disponibilità non possono essere effettuati né pause dal lavoro né periodi di riposo.[^36]
+<sup>2</sup> Durante il tempo di disponibilità non possono essere effettuati né pause dal lavoro né periodi di riposo.[^37]
 
 ###### Art. 8 Pause
 
 <sup>1</sup> Dopo un periodo di guida di 4 ore e mezzo il conducente deve osservare una pausa di almeno 45 minuti. La pausa decade se inizia immediatamente dopo un periodo di riposo giornaliero o settimanale.
 
-<sup>2</sup> La pausa di cui al capoverso 1 può essere suddivisa in una pausa di almeno 15 minuti, seguita da una pausa di almeno 30 minuti; queste pause vanno effettuate in modo da assicurare l’osservanza del capoverso 1.[^37]
+<sup>2</sup> La pausa di cui al capoverso 1 può essere suddivisa in una pausa di almeno 15 minuti, seguita da una pausa di almeno 30 minuti; queste pause vanno effettuate in modo da assicurare l’osservanza del capoverso 1.[^38]
 
-<sup>3</sup> I lavoratori non possono lavorare più di 6 ore senza effettuare una pausa. Se la durata complessiva del lavoro è di 6 – 9 ore la pausa deve essere di almeno 30 minuti, se supera le 9 ore la pausa deve essere di almeno 45 minuti. Le pause possono essere suddivise in periodi di almeno 15 minuti ciascuno.[^38]
+<sup>3</sup> I lavoratori non possono lavorare più di 6 ore senza effettuare una pausa. Se la durata complessiva del lavoro è di 6 – 9 ore la pausa deve essere di almeno 30 minuti, se supera le 9 ore la pausa deve essere di almeno 45 minuti. Le pause possono essere suddivise in periodi di almeno 15 minuti ciascuno.[^39]
 
-<sup>4</sup> Durante le pause di cui ai capoversi 1–3, il conducente non può esercitare alcuna attività professionale.[^39]
+<sup>4</sup> Durante le pause di cui ai capoversi 1–3, il conducente non può esercitare alcuna attività professionale.[^40]
 
-<sup>5</sup> Le pause di cui ai capoversi 1–3 non sono considerate periodi di riposo.[^40]
+<sup>5</sup> Le pause di cui ai capoversi 1–3 non sono considerate periodi di riposo.[^41]
 
-###### Art. 9[^41] Periodo di riposo giornaliero
+###### Art. 9[^42] Periodo di riposo giornaliero
 
 <sup>1</sup> Entro 24 ore dalla fine del periodo di riposo giornaliero o settimanale precedente, il conducente deve effettuare un nuovo periodo di riposo giornaliero.
 
-<sup>2</sup> Il periodo di riposo giornaliero deve essere di almeno 11 ore (periodo di riposo giornaliero regolare). Se di durata complessiva di almeno 12 ore, può essere suddiviso in due parti. La prima deve avere una durata ininterrotta di almeno 3 ore e la seconda di almeno 9 ore.[^42]
+<sup>2</sup> Il periodo di riposo giornaliero deve essere di almeno 11 ore (periodo di riposo giornaliero regolare). Se di durata complessiva di almeno 12 ore, può essere suddiviso in due parti. La prima deve avere una durata ininterrotta di almeno 3 ore e la seconda di almeno 9 ore.[^43]
 
 <sup>3</sup> Il conducente non può effettuare più di tre periodi di riposo giornaliero ridotto tra due periodi di riposo settimanale. La durata minima di un periodo di riposo giornaliero ridotto è di 9 ore.
 
@@ -165,11 +166,11 @@ Nel traffico interno, la presente ordinanza non si applica inoltre ai conducenti
 
 <sup>7</sup> In trasferta, i periodi di riposo giornaliero possono essere effettuati nel veicolo, purché questo sia in sosta e dotato delle opportune attrezzature per il riposo di tutti i conducenti.
 
-###### Art. 10[^43]
+###### Art. 10[^44]
 
-###### Art. 11[^44] Periodo di riposo settimanale
+###### Art. 11[^45] Periodo di riposo settimanale
 
-<sup>1</sup> Nel corso di due settimane il conducente deve effettuare due periodi di riposo settimanale di almeno 45 ore ciascuno (periodo di riposo settimanale regolare).[^45]
+<sup>1</sup> Nel corso di due settimane il conducente deve effettuare due periodi di riposo settimanale di almeno 45 ore ciascuno (periodo di riposo settimanale regolare).[^46]
 
 <sup>2</sup> Uno dei due periodi di riposo può essere ridotto fino a un minimo di 24 ore (periodo di riposo settimanale ridotto). La riduzione deve essere compensata da un periodo di riposo equivalente e ininterrotto nel corso delle seguenti tre settimane.
 
@@ -179,7 +180,7 @@ Nel traffico interno, la presente ordinanza non si applica inoltre ai conducenti
 
 <sup>5</sup> Un periodo di riposo settimanale che inizi in una settimana e si prolunghi nella settimana successiva può essere conteggiato in una delle due, ma non in entrambe.
 
-<sup>6</sup> In trasferta, i periodi di riposo settimanale ridotti possono essere effettuati nel veicolo, purché questo sia in sosta e dotato delle opportune attrezzature per il riposo di tutti i conducenti. I periodi di riposo settimanale regolari e quelli superiori a 45 ore a compensazione di periodi di riposo settimanale ridotti non possono essere effettuati a bordo del veicolo. Essi devono essere trascorsi in un alloggio adeguato, che tenga conto delle specificità di genere e che sia dotato di opportune attrezzature per il riposo e appropriati servizi igienici.[^46]
+<sup>6</sup> In trasferta, i periodi di riposo settimanale ridotti possono essere effettuati nel veicolo, purché questo sia in sosta e dotato delle opportune attrezzature per il riposo di tutti i conducenti. I periodi di riposo settimanale regolari e quelli superiori a 45 ore a compensazione di periodi di riposo settimanale ridotti non possono essere effettuati a bordo del veicolo. Essi devono essere trascorsi in un alloggio adeguato, che tenga conto delle specificità di genere e che sia dotato di opportune attrezzature per il riposo e appropriati servizi igienici.[^47]
 
 <sup>7</sup>
 
@@ -187,19 +188,19 @@ In deroga al capoverso 2, i due periodi di riposo possono essere ridotti a 24 or
 
 - a. il conducente effettua trasporti internazionali di cose;
 - b. i due periodi di riposo settimanale ridotti consecutivi iniziano al di fuori dello Stato di domicilio del conducente e della sede dell’impresa; e
-- c. nel corso di quattro settimane consecutive sono effettuati almeno quattro periodi di riposo settimanale, di cui almeno due regolari.[^47]
+- c. nel corso di quattro settimane consecutive sono effettuati almeno quattro periodi di riposo settimanale, di cui almeno due regolari.[^48]
 
-<sup>8</sup> Laddove siano stati effettuati consecutivamente due periodi di riposo settimanale ridotti di cui al capoverso 7, il successivo periodo di riposo settimanale regolare deve essere preceduto da un periodo di riposo a compensazione dei due suddetti periodi ridotti. Il periodo a compensazione e il successivo periodo di riposo settimanale regolare devono essere presi in una sola volta.[^48]
+<sup>8</sup> Laddove siano stati effettuati consecutivamente due periodi di riposo settimanale ridotti di cui al capoverso 7, il successivo periodo di riposo settimanale regolare deve essere preceduto da un periodo di riposo a compensazione dei due suddetti periodi ridotti. Il periodo a compensazione e il successivo periodo di riposo settimanale regolare devono essere presi in una sola volta.[^49]
 
-###### Art. 11a[^49] Rinvio del periodo di riposo settimanale durante corse circolari transfrontaliere
+###### Art. 11a[^50] Rinvio del periodo di riposo settimanale durante corse circolari transfrontaliere
 
 <sup>1</sup>
 
 In deroga all’articolo 11 capoverso 3, il conducente può rinviare l’inizio del periodo di riposo settimanale fino a un massimo di dodici periodi di 24 ore consecutivi a partire dalla fine del precedente periodo di riposo settimanale regolare se:
 
-- a. effettua un’unica corsa circolare transfrontaliera di persone (art. 8 cpv. 1 lett. f dell’O del 4 nov. 2009[^50] sul trasporto di viaggiatori);
+- a. effettua un’unica corsa circolare transfrontaliera di persone (art. 8 cpv. 1 lett. f dell’O del 4 nov. 2009[^51] sul trasporto di viaggiatori);
 - b. la corsa circolare ha una durata di almeno 24 ore consecutive in uno Stato diverso da quello in cui la corsa ha avuto inizio; e
-- c. il veicolo è equipaggiato con un tachigrafo[^51] digitale.
+- c. il veicolo è equipaggiato con un tachigrafo[^52] digitale.
 
 <sup>2</sup> In caso di guida tra le 22.00 e le 6.00, il periodo di guida di cui all’articolo 8 capoverso 1 deve essere ridotto a 3 ore, tranne che in presenza di equipaggio multiplo.
 
@@ -210,19 +211,19 @@ Se il conducente rinvia il periodo di riposo settimanale, dopo il rinvio deve ef
 - a. due periodi di riposo settimanale regolare; oppure
 - b. un periodo di riposo settimanale regolare e un periodo di riposo settimanale ridotto di almeno 24 ore; la riduzione deve essere compensata da un periodo di riposo equivalente e ininterrotto nel corso delle tre settimane seguenti.
 
-###### Art. 11b[^52] Viaggio di andata o di ritorno dal luogo di stazionamento del veicolo
+###### Art. 11b[^53] Viaggio di andata o di ritorno dal luogo di stazionamento del veicolo
 
 <sup>1</sup> Il tempo impiegato dal lavoratore per recarsi dal suo domicilio al luogo ove normalmente inizia o termina il lavoro non è considerato durata del lavoro. Se il veicolo si trova in un luogo diverso da quello abituale, per cui la durata del tragitto risulta più lunga del solito, la differenza temporale rispetto alla normale durata del tragitto è considerata durata del lavoro.
 
 <sup>2</sup> Non è considerato durata del lavoro secondo il capoverso 1 il tempo trascorso dal lavoratore su un treno o una nave traghetto e durante il quale il lavoratore dispone di una cuccetta, di una branda o di un posto dove stendersi.
 
-###### Art. 11c[^53] Equipaggio multiplo
+###### Art. 11c[^54] Equipaggio multiplo
 
 <sup>1</sup> In caso di equipaggio multiplo, il tempo trascorso a fianco del conducente o in una cuccetta durante la corsa del veicolo è considerato tempo di disponibilità.
 
 <sup>2</sup> Durante la prima ora di equipaggio multiplo la presenza di un altro o più conducenti è facoltativa, durante il periodo restante è obbligatoria.
 
-###### Art. 11d[^54] Trasporti combinati
+###### Art. 11d[^55] Trasporti combinati
 
 <sup>1</sup> Il periodo durante il quale il conducente accompagna un veicolo trasportato a bordo di un traghetto o di un treno è considerato tempo di disponibilità. Il conducente può conteggiare questo tempo come periodo di riposo giornaliero o settimanale se dispone di una cuccetta, di una branda o di un posto dove stendersi.
 
@@ -236,7 +237,7 @@ Se il tempo trascorso durante il trasporto combinato è conteggiato come periodo
 - b. la durata complessiva delle interruzioni non supera l’ora; e
 - c. dispone di una cuccetta a bordo del traghetto o del treno.
 
-###### Art. 12 Deroghe in caso d’emergenza e in circostanze eccezionali[^55]
+###### Art. 12 Deroghe in caso d’emergenza e in circostanze eccezionali[^56]
 
 <sup>1</sup> Nella misura in cui la sicurezza del traffico lo consente, il conducente può derogare alle disposizioni sulla durata del lavoro, della guida e del riposo per raggiungere un’area di stazionamento appropriata, nella misura in cui sia necessario a garantire la sicurezza delle persone trasportate, del veicolo o del suo carico.
 
@@ -245,15 +246,15 @@ Se il tempo trascorso durante il trasporto combinato è conteggiato come periodo
 Nella misura in cui la sicurezza della circolazione stradale lo consente, in circostanze eccezionali il conducente può derogare agli articoli 5 capoversi 1 e 2 e 9 capoverso 1 e superare il periodo di guida giornaliero e settimanale fino a:
 
 - a. un’ora, al fine di raggiungere la sede dell’impresa o il proprio domicilio per effettuare un periodo di riposo settimanale;
-- b. due ore, al fine di raggiungere la sede dell’impresa o il proprio domicilio per effettuare un periodo di riposo settimanale regolare, a condizione di aver osservato una pausa di 30 minuti consecutivi subito prima del periodo di guida aggiuntivo.[^56]
+- b. due ore, al fine di raggiungere la sede dell’impresa o il proprio domicilio per effettuare un periodo di riposo settimanale regolare, a condizione di aver osservato una pausa di 30 minuti consecutivi subito prima del periodo di guida aggiuntivo.[^57]
 
-<sup>1ter</sup> Ogni eventuale estensione del tempo di guida deve essere compensata da un periodo di riposo equivalente. Quest’ultimo deve essere effettuato assieme a un periodo di riposo giornaliero o settimanale senza interruzione entro la fine della terza settimana successiva alla settimana in questione.[^57]
+<sup>1ter</sup> Ogni eventuale estensione del tempo di guida deve essere compensata da un periodo di riposo equivalente. Quest’ultimo deve essere effettuato assieme a un periodo di riposo giornaliero o settimanale senza interruzione entro la fine della terza settimana successiva alla settimana in questione.[^58]
 
-<sup>2</sup> Il conducente deve menzionare sul disco per il tachigrafo analogico e su un foglio speciale per il tachigrafo o digitale genere e motivo della deroga alle prescrizioni relative alla durata del lavoro, della guida e del riposo. L’articolo 14*b* capoverso 4 si applica per analogia.[^58]
+<sup>2</sup> Il conducente deve menzionare sul disco per il tachigrafo analogico e su un foglio speciale per il tachigrafo o digitale genere e motivo della deroga alle prescrizioni relative alla durata del lavoro, della guida e del riposo. L’articolo 14*b* capoverso 4 si applica per analogia.[^59]
 
 # Sezione 4: Disposizioni sul controllo
 
-###### Art. 13[^59] Mezzi di controllo
+###### Art. 13[^60] Mezzi di controllo
 
 Per controllare se i periodi di guida, i periodi di lavoro, le pause e i periodi di riposo siano stati osservati (art. 5–11) occorrono segnatamente:
 
@@ -265,11 +266,11 @@ Per controllare se i periodi di guida, i periodi di lavoro, le pause e i periodi
 - f. le iscrizioni nei rapporti giornalieri ad uso interno delle aziende e le date degli apparecchi di controllo del tempo di lavoro all’interno delle aziende;
 - g. le iscrizioni figuranti nel registro della durata del lavoro, della guida e del riposo.
 
-###### Art. 13a[^60] Carte per il tachigrafo
+###### Art. 13a[^61] Carte per il tachigrafo
 
 <sup>1</sup>
 
-Per il controllo dei periodi di lavoro, di guida e di riposo sono rilasciate le seguenti carte per il tachigrafo:[^61]
+Per il controllo dei periodi di lavoro, di guida e di riposo sono rilasciate le seguenti carte per il tachigrafo:[^62]
 
 - a. carte del conducente;
 - b. carte dell’officina;
@@ -287,31 +288,31 @@ Le carte per il tachigrafo sono ritirate o annullate prima della scadenza della 
 
 <sup>3</sup> Una modifica delle indicazioni contenute nelle carte per il tachigrafo esige il rilascio di una nuova carta. Il titolare deve notificare all’autorità competente, entro 14 giorni, ogni modifica intervenuta. La vecchia carta perde la sua validità con la consegna della nuova carta.
 
-<sup>4</sup> La richiesta di rinnovo può essere inoltrata al più presto sei mesi prima della scadenza della validità delle carte. Se la richiesta è inoltrata meno di 15 giorni prima della scadenza della validità, è rilasciata una nuova carta.[^62]
+<sup>4</sup> La richiesta di rinnovo può essere inoltrata al più presto sei mesi prima della scadenza della validità delle carte. Se la richiesta è inoltrata meno di 15 giorni prima della scadenza della validità, è rilasciata una nuova carta.[^63]
 
 <sup>5</sup> In caso di danneggiamento, cattivo funzionamento, smarrimento o furto di una carta per il tachigrafo, il titolare della carta deve darne notifica all’autorità competente entro sette giorni. Entro tale termine egli deve chiedere la sostituzione della carta. Con la notifica, la carta per il tachigrafo perde la sua validità.
 
-###### Art. 13b[^63] Carta del conducente
+###### Art. 13b[^64] Carta del conducente
 
-<sup>1</sup> Le carte del conducente sono rilasciate a conducenti in possesso di una licenza per allievo conducente o di una licenza di condurre in formato carta di credito (LCC) delle categorie B, C, D, delle sottocategorie C1 o D1 o della categoria speciale F (art. 3 OAC[^64]). Ai conducenti di veicoli provenienti dall’estero che hanno bisogno di una licenza di condurre svizzera (art. 42 cpv. 3<sup>bis</sup> OAC) non possono essere rilasciate carte del conducente se residenti in uno Stato dell’Unione europea.[^65]
+<sup>1</sup> Le carte del conducente sono rilasciate a conducenti in possesso di una licenza per allievo conducente o di una licenza di condurre in formato carta di credito (LCC) delle categorie B, C, D, delle sottocategorie C1 o D1 o della categoria speciale F (art. 3 OAC[^65]). Ai conducenti di veicoli provenienti dall’estero che hanno bisogno di una licenza di condurre svizzera (art. 42 cpv. 3<sup>bis</sup> OAC) non possono essere rilasciate carte del conducente se residenti in uno Stato dell’Unione europea.[^66]
 
-<sup>2</sup> La richiesta di una carta del conducente deve essere inoltrata all’Ufficio federale delle strade e contiene i dati del richiedente conformemente all’allegato 2 numero 212 dell’ordinanza del 30 novembre 2018[^66] concernente il sistema d’informazione sull’ammissione alla circolazione (OSIAC).[^67]
+<sup>2</sup> La richiesta di una carta del conducente deve essere inoltrata all’Ufficio federale delle strade e contiene i dati del richiedente conformemente all’allegato 2 numero 212 dell’ordinanza del 30 novembre 2018[^67] concernente il sistema d’informazione sull’ammissione alla circolazione (OSIAC).[^68]
 
 <sup>3</sup> La carta del conducente ha una durata di validità di cinque anni.
 
 <sup>4</sup> Per ogni conducente può essere rilasciata soltanto una carta del conducente. La stessa è personale e non è trasferibile.
 
-<sup>5</sup> Se trasferisce il domicilio in Svizzera, il titolare di una carta del conducente valida rilasciata da uno Stato estero può presentare all’Ufficio federale delle strade una domanda di conversione della carta del conducente. La carta del conducente estera deve essere consegnata all’Ufficio federale delle strade.[^68]
+<sup>5</sup> Se trasferisce il domicilio in Svizzera, il titolare di una carta del conducente valida rilasciata da uno Stato estero può presentare all’Ufficio federale delle strade una domanda di conversione della carta del conducente. La carta del conducente estera deve essere consegnata all’Ufficio federale delle strade.[^69]
 
-<sup>6</sup> Le carte del conducente devono essere restituite all’Ufficio federale delle strade in caso di modifiche secondo l’articolo 13*a* capoverso 3, danneggiamento o cattivo funzionamento. Se una carta del conducente sostituita viene ritrovata, essa deve essere consegnata all’autorità entro 14 giorni. I dati memorizzati sulla carta devono essere preventivamente assicurati.[^69]
+<sup>6</sup> Le carte del conducente devono essere restituite all’Ufficio federale delle strade in caso di modifiche secondo l’articolo 13*a* capoverso 3, danneggiamento o cattivo funzionamento. Se una carta del conducente sostituita viene ritrovata, essa deve essere consegnata all’autorità entro 14 giorni. I dati memorizzati sulla carta devono essere preventivamente assicurati.[^70]
 
 <sup>7</sup> Il furto di una carta del conducente deve essere denunciato alle autorità competenti dello Stato in cui è avvenuto.
 
-###### Art. 13c[^70] Carta dell’officina
+###### Art. 13c[^71] Carta dell’officina
 
-<sup>1</sup> Le carte dell’officina sono rilasciate alle officine che dispongono di un’autorizzazione di cui all’articolo 101 dell’ordinanza del 19 giugno 1995[^71] concernente le esigenze tecniche per i veicoli stradali (OETV) e non soddisfano le condizioni per il rilascio di una carta dell’azienda. In casi motivati le carte dell’officina possono essere rilasciate anche alle officine che soddisfano le condizioni per il rilascio di una carta dell’azienda se le loro attività aziendali non pregiudicano il sistema di sicurezza secondo il regolamento (UE) n. 165/2014[^72].[^73]
+<sup>1</sup> Le carte dell’officina sono rilasciate alle officine che dispongono di un’autorizzazione di cui all’articolo 101 dell’ordinanza del 19 giugno 1995[^72] concernente le esigenze tecniche per i veicoli stradali (OETV) e non soddisfano le condizioni per il rilascio di una carta dell’azienda. In casi motivati le carte dell’officina possono essere rilasciate anche alle officine che soddisfano le condizioni per il rilascio di una carta dell’azienda se le loro attività aziendali non pregiudicano il sistema di sicurezza secondo il regolamento (UE) n. 165/2014[^73].[^74]
 
-<sup>2</sup> La richiesta di una carta dell’officina deve essere inoltrata all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^74] e contiene i dati relativi all’officina e al corrispondente tecnico conformemente all’allegato 2 numeri 222 e 223 OSIAC[^75].[^76]
+<sup>2</sup> La richiesta di una carta dell’officina deve essere inoltrata all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^75] e contiene i dati relativi all’officina e al corrispondente tecnico conformemente all’allegato 2 numeri 222 e 223 OSIAC[^76].[^77]
 
 <sup>3</sup> La carta dell’officina ha una durata di validità di un anno.
 
@@ -319,35 +320,35 @@ Le carte per il tachigrafo sono ritirate o annullate prima della scadenza della 
 
 <sup>5</sup> Le carte dell’officina devono essere restituite all’UDSC in caso di modifiche secondo l’articolo 13*a* capoverso 3, danneggiamento o cattivo funzionamento. Se viene ritrovata, una carta dell’officina sostituita deve essere consegnata all’autorità entro 14 giorni. I dati memorizzati sulla carta devono essere preventivamente salvati.
 
-###### Art. 13d[^77] Carta dell’azienda
+###### Art. 13d[^78] Carta dell’azienda
 
 <sup>1</sup> Le carte dell’azienda sono rilasciate ai datori di lavoro, ai conducenti indipendenti e ai noleggiatori di veicoli con tachigrafo digitale.
 
-<sup>2</sup> La richiesta di una carta dell’azienda deve essere inoltrata all’Ufficio federale delle strade e contiene i dati relativi all’azienda conformemente all’allegato 2 numero 232 OSIAC[^78].[^79]
+<sup>2</sup> La richiesta di una carta dell’azienda deve essere inoltrata all’Ufficio federale delle strade e contiene i dati relativi all’azienda conformemente all’allegato 2 numero 232 OSIAC[^79].[^80]
 
 <sup>3</sup> La carta dell’azienda ha una durata di validità di cinque anni.
 
 <sup>4</sup> La carta dell’azienda è intestata all’azienda. A un’azienda possono essere rilasciate più carte dell’azienda.
 
-###### Art. 13e[^80] Carta di controllo
+###### Art. 13e[^81] Carta di controllo
 
 <sup>1</sup> Le carte di controllo sono rilasciate alle autorità preposte ai controlli stradali e aziendali dei Cantoni e dell’UDSC.
 
-<sup>2</sup> La richiesta di una carta di controllo deve essere inoltrata all’autorità competente e contiene i dati relativi all’autorità di controllo conformemente all’allegato 2 numero 242 OSIAC[^81].[^82]
+<sup>2</sup> La richiesta di una carta di controllo deve essere inoltrata all’autorità competente e contiene i dati relativi all’autorità di controllo conformemente all’allegato 2 numero 242 OSIAC[^82].[^83]
 
-<sup>3</sup> La carta di controllo ha una validità di due anni.[^83]
+<sup>3</sup> La carta di controllo ha una validità di due anni.[^84]
 
 <sup>4</sup> La carta di controllo non è personale ed è trasferibile. A un’autorità possono essere rilasciate più carte di controllo.
 
-###### Art. 14[^84] Tachigrafo
+###### Art. 14[^85] Tachigrafo
 
-<sup>1</sup> Finché si trova nel veicolo o nelle sue vicinanze, il conducente deve, durante la sua attività, tenere costantemente in funzione il tachigrafo e utilizzarlo in modo che siano registrati puntualmente i periodi di guida, gli altri periodi di lavoro, il tempo di disponibilità e le pause. In caso di equipaggio multiplo, i conducenti utilizzano il tachigrafo in modo che questi dati siano differenziati dall’apparecchio per ciascun conducente.[^85]
+<sup>1</sup> Finché si trova nel veicolo o nelle sue vicinanze, il conducente deve, durante la sua attività, tenere costantemente in funzione il tachigrafo e utilizzarlo in modo che siano registrati puntualmente i periodi di guida, gli altri periodi di lavoro, il tempo di disponibilità e le pause. In caso di equipaggio multiplo, i conducenti utilizzano il tachigrafo in modo che questi dati siano differenziati dall’apparecchio per ciascun conducente.[^86]
 
 <sup>2</sup> Il datore di lavoro e il conducente provvedono al funzionamento ineccepibile e all’uso corretto del tachigrafo.
 
-<sup>3</sup> In caso di guasto o di funzionamento difettoso del tachigrafo, il datore di lavoro o il conducente indipendente deve provvedere a farlo riparare al più presto da un’officina in possesso di un’autorizzazione corrispondente. Qualora il rientro del veicolo alla sede dell’impresa non sia possibile entro una settimana dall’accaduto, la riparazione deve essere effettuata durante il viaggio.[^86]
+<sup>3</sup> In caso di guasto o di funzionamento difettoso del tachigrafo, il datore di lavoro o il conducente indipendente deve provvedere a farlo riparare al più presto da un’officina in possesso di un’autorizzazione corrispondente. Qualora il rientro del veicolo alla sede dell’impresa non sia possibile entro una settimana dall’accaduto, la riparazione deve essere effettuata durante il viaggio.[^87]
 
-###### Art. 14a[^87] Uso del tachigrafo analogico
+###### Art. 14a[^88] Uso del tachigrafo analogico
 
 <sup>1</sup>
 
@@ -361,11 +362,11 @@ Il conducente deve apportare sul disco le seguenti indicazioni:
 - c. dopo l’estrazione del disco, terminata l’ultima corsa della giornata: il nuovo stato del contachilometri e il totale dei chilometri percorsi;
 - d. in caso di cambio di veicolo durante la giornata: i chilometri percorsi con il veicolo precedente e con il nuovo veicolo;
 - e. eventualmente l’ora del cambio di veicolo;
-- f.[^88] all’inizio della prima sosta utile dopo aver attraversato il confine di Stato: il Paese in cui è entrato.
+- f.[^89] all’inizio della prima sosta utile dopo aver attraversato il confine di Stato: il Paese in cui è entrato.
 
-<sup>2</sup> Se non è in grado di utilizzare il tachigrafo poiché non si trova nelle vicinanze del veicolo, il conducente deve iscrivere costantemente sul disco i dati relativi ai periodi di lavoro e di riposo e ai tempi di disponibilità, a mano o in altro modo idoneo, in maniera leggibile. Le iscrizioni fatte a mano non devono pregiudicare le registrazioni dell’apparecchio.[^89]
+<sup>2</sup> Se non è in grado di utilizzare il tachigrafo poiché non si trova nelle vicinanze del veicolo, il conducente deve iscrivere costantemente sul disco i dati relativi ai periodi di lavoro e di riposo e ai tempi di disponibilità, a mano o in altro modo idoneo, in maniera leggibile. Le iscrizioni fatte a mano non devono pregiudicare le registrazioni dell’apparecchio.[^90]
 
-<sup>3</sup> In caso di guasto o di funzionamento difettoso del tachigrafo il conducente deve annotare sul disco o su un foglio speciale da accludere al disco i corrispondenti dati concernenti i periodi di lavoro, di guida, di riposo e i tempi di disponibilità che non sono più registrati in maniera ineccepibile.[^90]
+<sup>3</sup> In caso di guasto o di funzionamento difettoso del tachigrafo il conducente deve annotare sul disco o su un foglio speciale da accludere al disco i corrispondenti dati concernenti i periodi di lavoro, di guida, di riposo e i tempi di disponibilità che non sono più registrati in maniera ineccepibile.[^91]
 
 <sup>4</sup> Nessun disco deve essere utilizzato per un periodo più lungo di quello per il quale è destinato.
 
@@ -373,19 +374,19 @@ Il conducente deve apportare sul disco le seguenti indicazioni:
 
 <sup>6</sup> Il datore di lavoro deve mettere gratuitamente a disposizione del lavoratore i dischi e, a richiesta, consegnargli una copia dei dischi utilizzati.
 
-###### Art. 14b[^91] Uso del tachigrafo digitale
+###### Art. 14b[^92] Uso del tachigrafo digitale
 
-<sup>1</sup> Il conducente deve inserire nel tachigrafo il Paese d’inizio e di fine dell’attività professionale. All’inizio della prima sosta utile dopo aver attraversato il confine di Stato, deve inoltre inserire il Paese in cui è entrato. L’inserimento non è necessario se il tachigrafo è collegato a un servizio di posizionamento satellitare e registra automaticamente queste informazioni.[^92]
+<sup>1</sup> Il conducente deve inserire nel tachigrafo il Paese d’inizio e di fine dell’attività professionale. All’inizio della prima sosta utile dopo aver attraversato il confine di Stato, deve inoltre inserire il Paese in cui è entrato. L’inserimento non è necessario se il tachigrafo è collegato a un servizio di posizionamento satellitare e registra automaticamente queste informazioni.[^93]
 
-<sup>2</sup> Le carte del conducente e del secondo conducente devono rimanere inserite nell’apparecchio durante l’intera durata dell’attività professionale. Nell’inserire e nell’estrarre la carta, il conducente deve rispondere «sì» o «no» alle richieste di input dell’apparecchio.[^93]
+<sup>2</sup> Le carte del conducente e del secondo conducente devono rimanere inserite nell’apparecchio durante l’intera durata dell’attività professionale. Nell’inserire e nell’estrarre la carta, il conducente deve rispondere «sì» o «no» alle richieste di input dell’apparecchio.[^94]
 
-<sup>3</sup> Se non è in grado di utilizzare il tachigrafo poiché non si trova nelle vicinanze del veicolo, il conducente deve, prima di riprendere la corsa, inserire manualmente nell’apparecchio i dati relativi ai periodi di lavoro e di riposo e ai tempi di disponibilità.[^94]
+<sup>3</sup> Se non è in grado di utilizzare il tachigrafo poiché non si trova nelle vicinanze del veicolo, il conducente deve, prima di riprendere la corsa, inserire manualmente nell’apparecchio i dati relativi ai periodi di lavoro e di riposo e ai tempi di disponibilità.[^95]
 
-<sup>4</sup> In caso di guasto o di funzionamento difettoso del tachigrafo il conducente deve annotare su un foglio speciale i corrispondenti dati concernenti i periodi di lavoro, di guida e di riposo e i tempi di disponibilità che non sono più registrati, stampati o scaricati in maniera ineccepibile. Il foglio deve inoltre essere provvisto delle indicazioni sulla persona (cognome, nome, numero della carta del conducente o della licenza di condurre), del numero di targa del veicolo utilizzato, del luogo dell’inizio e della fine dell’attività professionale nonché della data e della firma. L’articolo 14*c* si applica per analogia.[^95]
+<sup>4</sup> In caso di guasto o di funzionamento difettoso del tachigrafo il conducente deve annotare su un foglio speciale i corrispondenti dati concernenti i periodi di lavoro, di guida e di riposo e i tempi di disponibilità che non sono più registrati, stampati o scaricati in maniera ineccepibile. Il foglio deve inoltre essere provvisto delle indicazioni sulla persona (cognome, nome, numero della carta del conducente o della licenza di condurre), del numero di targa del veicolo utilizzato, del luogo dell’inizio e della fine dell’attività professionale nonché della data e della firma. L’articolo 14*c* si applica per analogia.[^96]
 
-<sup>5</sup> Se la carta del conducente è danneggiata, presenta guasti, è stata rubata o non si trova in possesso del conducente titolare, quest’ultimo deve stampare, all’inizio dell’attività professionale, i dati relativi al veicolo utilizzato e completare l’estratto con cognome, nome, numero della licenza di condurre, data e firma. Al termine dell’attività professionale il conducente deve stampare i dati registrati dal tachigrafo e completare parimenti l’estratto con cognome, nome, numero della licenza di condurre, data e firma. Sono da annotare anche i periodi di tempo non registrati dal tachigrafo, durante i quali il conducente ha svolto altre mansioni rispetto alla guida, preso periodi di disponibilità, pause o periodi di riposo diversi rispetto all’estratto compilato all’inizio della sua attività lavorativa. Se durante l’attività professionale ha luogo un cambio di veicolo, per ogni veicolo deve essere allestito un estratto corrispondente. L’articolo 14*c* si applica per analogia.[^96]
+<sup>5</sup> Se la carta del conducente è danneggiata, presenta guasti, è stata rubata o non si trova in possesso del conducente titolare, quest’ultimo deve stampare, all’inizio dell’attività professionale, i dati relativi al veicolo utilizzato e completare l’estratto con cognome, nome, numero della licenza di condurre, data e firma. Al termine dell’attività professionale il conducente deve stampare i dati registrati dal tachigrafo e completare parimenti l’estratto con cognome, nome, numero della licenza di condurre, data e firma. Sono da annotare anche i periodi di tempo non registrati dal tachigrafo, durante i quali il conducente ha svolto altre mansioni rispetto alla guida, preso periodi di disponibilità, pause o periodi di riposo diversi rispetto all’estratto compilato all’inizio della sua attività lavorativa. Se durante l’attività professionale ha luogo un cambio di veicolo, per ogni veicolo deve essere allestito un estratto corrispondente. L’articolo 14*c* si applica per analogia.[^97]
 
-<sup>5bis</sup> La procedura di cui al capoverso 5 si applica anche ai conducenti che partecipano alle prove sul campo di un tachigrafo non ancora omologato.[^97]
+<sup>5bis</sup> La procedura di cui al capoverso 5 si applica anche ai conducenti che partecipano alle prove sul campo di un tachigrafo non ancora omologato.[^98]
 
 <sup>6</sup> Nei casi di cui al capoverso 5 il conducente può proseguire la corsa senza carta del conducente per un periodo massimo di 15 giorni civili; un periodo più lungo è consentito soltanto se necessario per il rientro del veicolo.
 
@@ -393,23 +394,23 @@ Il conducente deve apportare sul disco le seguenti indicazioni:
 
 <sup>8</sup> Il datore di lavoro deve mettere gratuitamente a disposizione del lavoratore la carta da stampa nonché gli altri strumenti necessari per scaricare i dati dalla carta del conducente e, a richiesta, consegnargli gratuitamente una copia degli estratti o dei dati restanti.
 
-###### Art. 14c[^98] Presentazione dei documenti o dei dati riguardanti il tachigrafo
+###### Art. 14c[^99] Presentazione dei documenti o dei dati riguardanti il tachigrafo
 
-<sup>1</sup> Se guida un veicolo con un tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità d’esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 56 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta; i dischi precedenti sono restituiti al datore di lavoro affinché li conservi (art. 18 cpv. 3).[^99]
+<sup>1</sup> Se guida un veicolo con un tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità d’esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 56 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta; i dischi precedenti sono restituiti al datore di lavoro affinché li conservi (art. 18 cpv. 3).[^100]
 
-<sup>1bis</sup> Se guida a titolo professionale un autoveicolo per il trasporto di persone che, oltre a quello del conducente, ha un numero di posti a sedere non superiore a 16 (art. 4 cpv. 2 lett. a in combinato disposto con art. 4 cpv. 2<sup>bis</sup>) ed è provvisto di tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità di esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 28 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta.[^100]
+<sup>1bis</sup> Se guida a titolo professionale un autoveicolo per il trasporto di persone che, oltre a quello del conducente, ha un numero di posti a sedere non superiore a 16 (art. 4 cpv. 2 lett. a in combinato disposto con art. 4 cpv. 2<sup>bis</sup>) ed è provvisto di tachigrafo analogico, il conducente deve essere in grado di presentare in qualsiasi momento all’autorità di esecuzione il disco del giorno in corso e i dischi utilizzati nei precedenti 28 giorni nonché la carta del conducente, nel caso sia titolare di una tale carta.[^101]
 
 <sup>2</sup> Se guida un veicolo con un tachigrafo digitale, il conducente deve essere in grado di presentare in ogni momento all’autorità d’esecuzione la carta del conducente.
 
 <sup>3</sup>
 
-Se guida alternativamente un veicolo con tachigrafo analogico e un veicolo con tachigrafo digitale, il conducente deve poter presentare in ogni momento all’autorità d’esecuzione:[^101]
+Se guida alternativamente un veicolo con tachigrafo analogico e un veicolo con tachigrafo digitale, il conducente deve poter presentare in ogni momento all’autorità d’esecuzione:[^102]
 
 - a. il disco e gli estratti della giornata in corso conformemente all’articolo 14*b* capoversi 4 e 5;
-- b.[^102] i dischi, i fogli speciali di cui all’articolo 14*b* capoverso 4 e gli estratti secondo l’articolo 14*b* capoverso 5 dei precedenti 56 giorni durante i quali ha guidato un veicolo;
-- c. la carta del conducente.[^103]
+- b.[^103] i dischi, i fogli speciali di cui all’articolo 14*b* capoverso 4 e gli estratti secondo l’articolo 14*b* capoverso 5 dei precedenti 56 giorni durante i quali ha guidato un veicolo;
+- c. la carta del conducente.[^104]
 
-###### Art. 14d[^104] Tachigrafo digitale per veicoli da noleggio
+###### Art. 14d[^105] Tachigrafo digitale per veicoli da noleggio
 
 I noleggiatori di veicoli devono, su richiesta, mettere a disposizione del locatario, al più tardi entro un mese dalla fine del periodo di noleggio, i dati registrati nella memoria del tachigrafo che si riferiscono alle corse effettuate dal locatario e ai quali quest’ultimo non può accedere direttamente. A tale riguardo dev’essere garantita la protezione dei dati.
 
@@ -419,7 +420,7 @@ I noleggiatori di veicoli devono, su richiesta, mettere a disposizione del locat
 
 Il lavoratore compila un libretto di lavoro indicante la durata del suo lavoro, se:
 
-- a.[^105] non gli è dato di provarla con altri mezzi di controllo (dischi del tachigrafo, carta del conducente, estratti, rapporti giornalieri e apparecchi di controllo del tempo di lavoro); o
+- a.[^106] non gli è dato di provarla con altri mezzi di controllo (dischi del tachigrafo, carta del conducente, estratti, rapporti giornalieri e apparecchi di controllo del tempo di lavoro); o
 - b. non esercita un’attività secondo un orario fisso di lavoro.
 
 <sup>2</sup> Il lavoratore può utilizzare soltanto un libretto di lavoro alla volta, anche se è occupato presso più di un datore di lavoro. Il libretto di lavoro è personale e non trasferibile.
@@ -439,7 +440,7 @@ Mediante i mezzi di controllo disponibili, il datore di lavoro si accerta in con
 - c. i tempi di disponibilità;
 - d. i periodi di riposo giornalieri effettuati e, in caso di eventuale ripartizione del riposo, la durata dei periodi parziali di riposo;
 - e. i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la durata dei periodi di riposo ridotti;
-- f. eventuali periodi di lavoro presso altri datori di lavoro.[^106]
+- f. eventuali periodi di lavoro presso altri datori di lavoro.[^107]
 
 <sup>2</sup>
 
@@ -447,19 +448,19 @@ I conducenti indipendenti iscrivono in un registro le seguenti indicazioni:
 
 - a. il periodo di guida giornaliero;
 - b. i periodi di riposo giornalieri effettuati e, in caso di eventuale ripartizione del riposo, la durata dei periodi parziali di riposo;
-- c. i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la durata dei periodi di riposo ridotti.[^107]
+- c. i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la durata dei periodi di riposo ridotti.[^108]
 
 <sup>3</sup> Per i conducenti il cui periodo di guida giornaliero è manifestamente inferiore a 7 ore, secondo il controllo sommario dei dischi del tachigrafo, non è necessario iscrivere nel registro la durata della guida.
 
-<sup>4</sup> Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 2 deve contenere tutte le iscrizioni relative al penultimo mese. Per i conducenti che svolgono l’attività all’estero il registro deve essere compilato appena possibile dopo il rientro in Svizzera.[^108]
+<sup>4</sup> Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 2 deve contenere tutte le iscrizioni relative al penultimo mese. Per i conducenti che svolgono l’attività all’estero il registro deve essere compilato appena possibile dopo il rientro in Svizzera.[^109]
 
-<sup>4bis</sup> Su richiesta del lavoratore, il datore di lavoro deve consegnargli una copia del registro.[^109]
+<sup>4bis</sup> Su richiesta del lavoratore, il datore di lavoro deve consegnargli una copia del registro.[^110]
 
-<sup>5</sup> I datori di lavoro e i conducenti indipendenti che fanno tenere da terzi il registro o la gestione dei dati memorizzati restano responsabili dell’esattezza delle iscrizioni, della sicurezza, della conservazione dei dati scaricati e della loro completezza.[^110]
+<sup>5</sup> I datori di lavoro e i conducenti indipendenti che fanno tenere da terzi il registro o la gestione dei dati memorizzati restano responsabili dell’esattezza delle iscrizioni, della sicurezza, della conservazione dei dati scaricati e della loro completezza.[^111]
 
-<sup>6</sup> L’autorità di esecuzione può dispensare dal compilare il registro dei periodi di lavoro, di guida e di riposo secondo i capoversi 1 e 2 il conducente che esercita l’attività professionale secondo un orario quotidiano invariabile, che escluda ogni infrazione delle prescrizioni sulla durata del lavoro, della guida e del riposo. La corrispondente decisione di dispensa, la cui validità è limitata a un anno, menziona l’orario e il nome del conducente ed eventualmente del datore di lavoro; non può essere prorogata se, durante il periodo di dispensa, il conducente ha effettuato oltre 20 corse all’infuori dell’orario.[^111]
+<sup>6</sup> L’autorità di esecuzione può dispensare dal compilare il registro dei periodi di lavoro, di guida e di riposo secondo i capoversi 1 e 2 il conducente che esercita l’attività professionale secondo un orario quotidiano invariabile, che escluda ogni infrazione delle prescrizioni sulla durata del lavoro, della guida e del riposo. La corrispondente decisione di dispensa, la cui validità è limitata a un anno, menziona l’orario e il nome del conducente ed eventualmente del datore di lavoro; non può essere prorogata se, durante il periodo di dispensa, il conducente ha effettuato oltre 20 corse all’infuori dell’orario.[^112]
 
-###### Art. 16a[^112] Scaricamento di dati dal tachigrafo digitale
+###### Art. 16a[^113] Scaricamento di dati dal tachigrafo digitale
 
 Se il veicolo è provvisto di tachigrafo digitale, i datori di lavoro e i conducenti indipendenti devono provvedere affinché:
 
@@ -489,20 +490,20 @@ Se il veicolo è provvisto di tachigrafo digitale, i datori di lavoro e i conduc
 Il datore di lavoro deve ripartire l’attività professionale del conducente in modo che questi, nell’arco di quattro settimane consecutive e al fine di effettuare un periodo di riposo settimanale di almeno 45 ore, possa ritornare:
 
 - a. nella sede dell’impresa da cui normalmente dipende e dove inizia il suo periodo di riposo settimanale; oppure
-- b. al proprio domicilio.[^113]
+- b. al proprio domicilio.[^114]
 
 <sup>1ter</sup>
 
 Laddove il conducente abbia effettuato due periodi di riposo settimanale ridotti consecutivi ai sensi dell’articolo 11 capoverso 7, il datore di lavoro deve ripartire l’attività professionale del conducente in modo che questi possa ritornare, già prima dell’inizio del periodo di riposo settimanale regolare superiore a 45 ore effettuato a compensazione:
 
 - a. nella sede dell’impresa da cui normalmente dipende e dove inizia il suo periodo di riposo settimanale; oppure
-- b. al proprio domicilio.[^114]
+- b. al proprio domicilio.[^115]
 
 <sup>2</sup> Il datore di lavoro deve vegliare a che il lavoratore osservi le disposizioni sulla durata del lavoro, della guida e del riposo, tenga correttamente i mezzi di controllo e glieli consegni per tempo.
 
 <sup>3</sup> Il datore di lavoro tiene un elenco comprendente i nomi dei conducenti, il loro indirizzo e la loro data di nascita nonché l’eventuale numero dei libretti di lavoro.
 
-<sup>3bis</sup> Il datore di lavoro deve vegliare a che i dati personali dei conducenti raccolti in relazione all’esecuzione della presente ordinanza siano utilizzati unicamente ai fini della stessa e protetti da accessi non autorizzati.[^115]
+<sup>3bis</sup> Il datore di lavoro deve vegliare a che i dati personali dei conducenti raccolti in relazione all’esecuzione della presente ordinanza siano utilizzati unicamente ai fini della stessa e protetti da accessi non autorizzati.[^116]
 
 <sup>4</sup> Il salario dei lavoratori non può essere calcolato in base alle distanze percorse, al volume delle merci trasportate o ad altre prestazioni che compromettono la sicurezza della circolazione stradale.
 
@@ -514,25 +515,25 @@ Laddove il conducente abbia effettuato due periodi di riposo settimanale ridotti
 
 <sup>3</sup>
 
-I datori di lavoro e i conducenti indipendenti devono conservare per tre anni, ordinati per conducente, presso la sede dell’azienda:[^116]
+I datori di lavoro e i conducenti indipendenti devono conservare per tre anni, ordinati per conducente, presso la sede dell’azienda:[^117]
 
 - a. i dischi del tachigrafo (art. 14);
-- b.[^117] tutti i dati scaricati sia dalla memoria del tachigrafo digitale sia dalle carte del conducente e dell’azienda e le rispettive copie di sicurezza (art. 16*a*); il termine di conservazione decorre dal momento in cui il pacchetto di dati è scaricato;
-- c.[^118] i fogli settimanali del libretto di lavoro, prove equivalenti e i libretti di lavoro riempiti (art. 15);
-- d.[^119] il registro dei periodi di lavoro, di guida e di risposo (art. 16);
-- e.[^120] eventuali decisioni di dispensa (art. 16 cpv. 6).
+- b.[^118] tutti i dati scaricati sia dalla memoria del tachigrafo digitale sia dalle carte del conducente e dell’azienda e le rispettive copie di sicurezza (art. 16*a*); il termine di conservazione decorre dal momento in cui il pacchetto di dati è scaricato;
+- c.[^119] i fogli settimanali del libretto di lavoro, prove equivalenti e i libretti di lavoro riempiti (art. 15);
+- d.[^120] il registro dei periodi di lavoro, di guida e di risposo (art. 16);
+- e.[^121] eventuali decisioni di dispensa (art. 16 cpv. 6).
 
-<sup>4</sup> Le succursali che dispongono di veicoli in maniera autonoma conservano questi documenti e questi dati nella propria sede.[^121]
+<sup>4</sup> Le succursali che dispongono di veicoli in maniera autonoma conservano questi documenti e questi dati nella propria sede.[^122]
 
-<sup>5</sup> Su richiesta, i documenti e i dati devono essere presentati o inviati all’autorità d’esecuzione nella forma richiesta da quest’ultima.[^122]
+<sup>5</sup> Su richiesta, i documenti e i dati devono essere presentati o inviati all’autorità d’esecuzione nella forma richiesta da quest’ultima.[^123]
 
-<sup>6</sup> Le informazioni a fini statistici o di ricerca sono rette dalle disposizioni della legge federale del 25 settembre 2020[^123] sulla protezione dei dati, dell’ordinanza del 31 agosto 2022[^124] sulla protezione dei dati e della legge federale del 9 ottobre 1992[^125] sulla statistica federale.[^126]
+<sup>6</sup> Le informazioni a fini statistici o di ricerca sono rette dalle disposizioni della legge federale del 25 settembre 2020[^124] sulla protezione dei dati, dell’ordinanza del 31 agosto 2022[^125] sulla protezione dei dati e della legge federale del 9 ottobre 1992[^126] sulla statistica federale.[^127]
 
 # Sezione 5: Disposizioni speciali
 
-###### Art. 19[^127] Persone che seguono la formazione di autista di veicoli pesanti AFC
+###### Art. 19[^128] Persone che seguono la formazione di autista di veicoli pesanti AFC
 
-<sup>1</sup> Le disposizioni del presente capoverso si applicano soltanto alle persone che seguono la formazione di autista di veicoli pesanti AFC (art. 6 cpv. 2 OAC[^128]) e che non hanno compiuto il 18° anno d’età. La durata quotidiana del lavoro della persona che segue la formazione di autista di veicoli pesanti non può superare nove ore; il tempo dedicato ai corsi obbligatori è considerato tempo di lavoro. Il tempo di lavoro deve essere compreso tra le ore 05.00 e le ore 22.00; i Cantoni possono prevedere eccezioni nell’interesse della formazione professionale. Il periodo di riposo giornaliero di cui all’articolo 9 capoverso 2 non può essere ridotto.
+<sup>1</sup> Le disposizioni del presente capoverso si applicano soltanto alle persone che seguono la formazione di autista di veicoli pesanti AFC (art. 6 cpv. 2 OAC[^129]) e che non hanno compiuto il 18° anno d’età. La durata quotidiana del lavoro della persona che segue la formazione di autista di veicoli pesanti non può superare nove ore; il tempo dedicato ai corsi obbligatori è considerato tempo di lavoro. Il tempo di lavoro deve essere compreso tra le ore 05.00 e le ore 22.00; i Cantoni possono prevedere eccezioni nell’interesse della formazione professionale. Il periodo di riposo giornaliero di cui all’articolo 9 capoverso 2 non può essere ridotto.
 
 <sup>2</sup> Le persone in formazione e gli istruttori sottostanno alle prescrizioni in materia di controllo conformemente all’articolo 15.
 
@@ -554,7 +555,7 @@ Durante le corse di guida effettuate nell’ambito della formazione, l’istrutt
 
 <sup>3</sup> Per i conducenti impiegati a titolo accessorio, che all’infuori di tale occupazione non esercitano altra attività lucrativa in qualità di lavoratore, quali contadini, studenti e casalinghe, l’autorità di esecuzione stabilisce un numero di ore come base di durata del lavoro, nella misura in cui ciò s’imponga a causa dell’occupazione nella loro professione principale.
 
-###### Art. 20a[^129] Conducenti del servizio invernale
+###### Art. 20a[^130] Conducenti del servizio invernale
 
 <sup>1</sup>
 
@@ -580,22 +581,22 @@ Nei casi di cui al capoverso 1 vigono le seguenti disposizioni:
 
 ###### Art. 21 Disposizioni penali
 
-<sup>1</sup> Chiunque viola le disposizioni sulla durata del lavoro, della guida, delle pause, del riposo e del tempo di disponibilità (art. 5–11) è punito con la multa.[^130]
+<sup>1</sup> Chiunque viola le disposizioni sulla durata del lavoro, della guida, delle pause, del riposo e del tempo di disponibilità (art. 5–11) è punito con la multa.[^131]
 
 <sup>2</sup>
 
-È punito con la multa chiunque viola le disposizioni sul controllo (art. 13–18), in particolare chi:[^131]
+È punito con la multa chiunque viola le disposizioni sul controllo (art. 13–18), in particolare chi:[^132]
 
 - a. non tiene o non tiene correttamente i mezzi di controllo (art. 13), non se ne serve o non se ne serve correttamente, non li usa o li danneggia;
 - b. fornisce dati personali falsi o incompleti all’autorità competente per il rilascio delle carte per il tachigrafo (art. 13*a*–13*d*);
-- c.[^132] non mantiene in funzione il tachigrafo, lo adopera scorrettamente, ne falsifica le registrazioni o non provvede a farlo riparare per tempo;
+- c.[^133] non mantiene in funzione il tachigrafo, lo adopera scorrettamente, ne falsifica le registrazioni o non provvede a farlo riparare per tempo;
 - d. fa iscrizioni non veritiere o incomplete nei documenti di controllo o nei dati elettronici, ne rende difficoltosa la lettura, ne altera il contenuto o provoca una cancellazione parziale o totale dei dati;
 - e. utilizza carte difettose, contraffatte o non valide o non usa nessuna carta per il tachigrafo digitale;
 - f. mette a disposizione di terzi la sua carta per il tachigrafo oppure ne utilizza una di cui non è il titolare;
-- g.[^133] ...
-- h. manipola l’intero sistema del tachigrafo digitale in modo tale che i dati da esso forniti sono errati.[^134]
+- g.[^134] ...
+- h. manipola l’intero sistema del tachigrafo digitale in modo tale che i dati da esso forniti sono errati.[^135]
 
-<sup>3</sup> Chiunque contravviene agli obblighi o alle prescrizioni da osservare secondo le disposizioni speciali (art. 19–20*a*) è punito con la multa.[^135]
+<sup>3</sup> Chiunque contravviene agli obblighi o alle prescrizioni da osservare secondo le disposizioni speciali (art. 19–20*a*) è punito con la multa.[^136]
 
 <sup>4</sup> Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi della presente ordinanza oppure non glielo impedisce, nei limiti delle sue possibilità, è passibile della stessa pena inflitta al conducente. Il giudice può attenuare la pena per il lavoratore o esentarlo da una pena se le circostanze lo giustificano.
 
@@ -607,35 +608,35 @@ Nei casi di cui al capoverso 1 vigono le seguenti disposizioni:
 
 # Sezione 7: Esecuzione
 
-###### Art. 23[^136] Compiti dei Cantoni
+###### Art. 23[^137] Compiti dei Cantoni
 
-<sup>1</sup> I Cantoni applicano la presente ordinanza e designano le autorità competenti per l’esecuzione nonché gli uffici competenti per il rilascio, la revoca e la dichiarazione di non validità delle carte di controllo.[^137]
+<sup>1</sup> I Cantoni applicano la presente ordinanza e designano le autorità competenti per l’esecuzione nonché gli uffici competenti per il rilascio, la revoca e la dichiarazione di non validità delle carte di controllo.[^138]
 
-<sup>2</sup> Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto dall’ordinanza del 28 marzo 2007[^138] sul controllo della circolazione stradale.[^139]
+<sup>2</sup> Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto dall’ordinanza del 28 marzo 2007[^139] sul controllo della circolazione stradale.[^140]
 
-<sup>3</sup> ...[^140]
+<sup>3</sup> ...[^141]
 
 <sup>4</sup> Le autorità d’esecuzione approntano un elenco delle aziende aventi la sede sociale o una succursale nel Cantone. Esse tengono un elenco dei libretti di lavoro rilasciati a ciascuna azienda.
 
 ###### Art. 24 Compiti della Confederazione
 
-<sup>1</sup> Il DATEC[^141] può emanare istruzioni generali per l’esecuzione della presente ordinanza.
+<sup>1</sup> Il DATEC[^142] può emanare istruzioni generali per l’esecuzione della presente ordinanza.
 
-<sup>2</sup> Nel caso particolare, l’Ufficio federale delle strade[^142] può autorizzare, per motivi impellenti, deroghe a singole disposizioni.
+<sup>2</sup> Nel caso particolare, l’Ufficio federale delle strade[^143] può autorizzare, per motivi impellenti, deroghe a singole disposizioni.
 
-<sup>3</sup> L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa la forma e l’aspetto delle carte per il tachigrafo e li pubblica.[^143]
+<sup>3</sup> L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa la forma e l’aspetto delle carte per il tachigrafo e li pubblica.[^144]
 
-<sup>4</sup> L’UDSC è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte per le officine.[^144]
+<sup>4</sup> L’UDSC è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte per le officine.[^145]
 
-<sup>5</sup> L’Ufficio federale delle strade è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte del conducente e dell’azienda.[^145]
+<sup>5</sup> L’Ufficio federale delle strade è competente per il rilascio, la revoca e la dichiarazione di non validità delle carte del conducente e dell’azienda.[^146]
 
-# Sezione 8: Disposizioni transitorie[^146]
+# Sezione 8: Disposizioni transitorie[^147]
 
-###### Art. 25[^147]
+###### Art. 25[^148]
 
 Le carte di controllo rilasciate prima del 15 marzo 2019 conservano la validità di 5 anni.
 
-###### Art. 26 a 28[^148]
+###### Art. 26 a 28[^149]
 
 # Sezione 9: Entrata in vigore
 
@@ -671,123 +672,124 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 [^26]: Introdotta dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 [^27]: RS 741.31
 [^28]: RS 741.51
-[^29]: RS 822.222
-[^30]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
-[^31]: RS 822.21
-[^32]: Introdotto dall’all. 1 n. 4 dell’O del 2 set. 1998 (RU 1998 2352). Abrogato dalla cifra I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
-[^33]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^29]: Introdotta dall’all. n. 4 dell’O del 13 dic. 2024 sulla guida automatizzata, in vigore dal 1° mar. 2025 (RU 2025 50).
+[^30]: RS 822.222
+[^31]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
+[^32]: RS 822.21
+[^33]: Introdotto dall’all. 1 n. 4 dell’O del 2 set. 1998 (RU 1998 2352). Abrogato dalla cifra I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
 [^34]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 [^35]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^36]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^37]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^38]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^39]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^36]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^37]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^38]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^39]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
 [^40]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 [^41]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^42]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^43]: Abrogato dalla cifra I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
-[^44]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^45]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^42]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^43]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^44]: Abrogato dalla cifra I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
+[^45]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 [^46]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^47]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^47]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
 [^48]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^49]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^50]: RS 745.11
-[^51]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335). Di detta mod. é tenuto conto in tutto il presente testo.
-[^52]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^49]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^50]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^51]: RS 745.11
+[^52]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335). Di detta mod. é tenuto conto in tutto il presente testo.
 [^53]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^54]: Introdotto dalla cifra I dell’O del 30 giu. 2010 (RU 2010 3239). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^55]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^56]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^54]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^55]: Introdotto dalla cifra I dell’O del 30 giu. 2010 (RU 2010 3239). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^56]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
 [^57]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^58]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^58]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
 [^59]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^60]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^61]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^60]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^61]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^62]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^63]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^64]: RS 741.51
-[^65]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
-[^66]: RS 741.58
-[^67]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^68]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^63]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^64]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^65]: RS 741.51
+[^66]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
+[^67]: RS 741.58
+[^68]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^69]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^70]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^71]: RS 741.41
-[^72]: Regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 relativo ai tachigrafi nel settore dei trasporti su strada, che abroga il regolamento (CEE) n. 3821/85 del Consiglio relativo all’apparecchio di controllo nel settore dei trasporti su strada e modifica il regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada, versione della GU L 60 del 28.2.2014, pag. 1.
-[^73]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^74]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
-[^75]: RS 741.58
-[^76]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^77]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^78]: RS 741.58
-[^79]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^80]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^81]: RS 741.58
-[^82]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^83]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^84]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^85]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^86]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^87]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^88]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^89]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^70]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^71]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^72]: RS 741.41
+[^73]: Regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 relativo ai tachigrafi nel settore dei trasporti su strada, che abroga il regolamento (CEE) n. 3821/85 del Consiglio relativo all’apparecchio di controllo nel settore dei trasporti su strada e modifica il regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada, versione della GU L 60 del 28.2.2014, pag. 1.
+[^74]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^75]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
+[^76]: RS 741.58
+[^77]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^78]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^79]: RS 741.58
+[^80]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^81]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^82]: RS 741.58
+[^83]: Nuovo testo giusta l’all. 4 cifra II n. 10 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^84]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^85]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^86]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^87]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^88]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^89]: Introdotta dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
 [^90]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^91]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^92]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 2 feb. 2022 (RU 2021 792).
-[^93]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
-[^94]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^91]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^92]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^93]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 2 feb. 2022 (RU 2021 792).
+[^94]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
 [^95]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^96]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^97]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^98]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^99]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
-[^100]: Introdotto dalla cifra I dell’O del 28 ago. 2024, in vigore dal 31 dic. 2024 (RU 2024 482).
-[^101]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
+[^96]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^97]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^98]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^99]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^100]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
+[^101]: Introdotto dalla cifra I dell’O del 28 ago. 2024, in vigore dal 31 dic. 2024 (RU 2024 482).
 [^102]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
-[^103]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^104]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^105]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^106]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^107]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^108]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^109]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^110]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^111]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^112]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^113]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^103]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 31 dic. 2024 (RU 2021 792).
+[^104]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^105]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^106]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^107]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^108]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^109]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^110]: Introdotto dalla cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^111]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^112]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^113]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^114]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^115]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^116]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^115]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^116]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
 [^117]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^118]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^119]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^120]: Introdotta dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^121]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^120]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^121]: Introdotta dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 [^122]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^123]: RS 235.1
-[^124]: RS 235.11
-[^125]: RS 431.01
-[^126]: Introdotto dalla cifra I dell’O del 29 mar. 2006 (RU 2006 1689). Nuovo testo giusta l’all. 2 n. II 111 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^127]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
-[^128]: RS 741.51
-[^129]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^130]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^131]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
-[^132]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^133]: Abrogata dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
-[^134]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^135]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
-[^136]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^137]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^138]: RS 741.013
-[^139]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2191).
-[^140]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
-[^141]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
+[^123]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^124]: RS 235.1
+[^125]: RS 235.11
+[^126]: RS 431.01
+[^127]: Introdotto dalla cifra I dell’O del 29 mar. 2006 (RU 2006 1689). Nuovo testo giusta l’all. 2 cifra II n. 111 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^128]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
+[^129]: RS 741.51
+[^130]: Introdotto dalla cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^131]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^132]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2191).
+[^133]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^134]: Abrogata dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
+[^135]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^136]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).
+[^137]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^138]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^139]: RS 741.013
+[^140]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2191).
+[^141]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
 [^142]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
-[^143]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-[^144]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689). La correzione del 3 ago. 2022 concerne soltanto il testo francese (RU 2022 434).
-[^145]: Introdotto dalla cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
-[^146]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-[^147]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
-[^148]: Abrogati dalla cifra I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1689).
+[^143]: Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
+[^144]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^145]: Introdotto dalla cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689). La correzione del 3 ago. 2022 concerne soltanto il testo francese (RU 2022 434).
+[^146]: Introdotto dalla cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+[^147]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+[^148]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 335).
+[^149]: Abrogati dalla cifra I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1689).
