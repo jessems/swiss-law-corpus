@@ -1,306 +1,84 @@
 ---
 jurisdiction: "LU"
 number: "597"
-title: "Reglement für das Historische Museum Luzern"
+title: "Reglement für das Museum Luzern"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/184757/de"
+version: "2025-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/597/versions/4410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9829"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 597
-Reglement
-für das Historische Museum Luzern *
-vom 5. Mai 1987 (Stand 1. Juli 2003)
+597
+
+Reglement<br>für das Museum Luzern
+
+(Museumsreglement)
+
+vom 04.02.2025 (Stand 01.03.2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 3 Absatz 2 und 6 Absatz 1 des Kulturförderungsgesetzes vom 13.
-September 19941 sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 19932,
-auf Antrag des Erziehungsdepartementes, *
-beschliesst:
 
-§ 1
-1
+gestützt auf die §§ 3 Absatz 2 und 6 Absatz 1 des Kulturförderungsgesetzes vom 13. September 1994[^1] sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^2],
 
-Historisches Museum
-Das Historische Museum ist eine Sammlungs-, Bildungs- und Forschungsstätte.
+auf Antrag des Bildungs- und Kulturdepartementes,
 
-2
+###### § 1 Museum Luzern
 
-Es sammelt, inventarisiert, konserviert fachgerecht und bearbeitet nach wissenschaftlichen Grundsätzen bewegliche Kulturgüter, vornehmlich aus dem Kanton Luzern.
-3
+<sup>1</sup> Das Museum Luzern ist das kantonale Museum für die Themen Natur, Geschichte und Gesellschaft. Als kantonale Sammlungs-, Ausstellungs- und Vermittlungsstätte bringt das Museum das kulturelle, historische und naturgeschichtliche Erbe des Kantons in Beziehung zum regionalen, nationalen oder internationalen Umfeld.
 
-Geeignete Teile der Sammlungen werden nach wissenschaftlichen und didaktischen
-Gesichtspunkten für die Öffentlichkeit ständig oder vorübergehend ausgestellt.
+###### § 2 Aufgaben
 
-§ 2*
+<sup>1</sup> Das Museum unterhält und erweitert Sammlungen beweglicher Objekte, darunter Naturobjekte und Kulturgüter aus dem Kanton Luzern und der Zentralschweiz, und erschliesst diese mit zeitgemässen Methoden der Wissenschaft.
 
-Sammlungen
-Das Historische Museum sammelt insbesondere:
-a.
-Textilien, Trachten und Kostüme (inkl. Innerschweiz und Schweiz),
-b.
-Kunsthandwerk (Gold- und Silberschmiedearbeiten, Glasmalerei),
-c.
-Zeugnisse der religiösen Volkskultur (v.a. persönliche und lokalisierte Objekte),
-d.
-Zeugnisse des Tourismus (u.a. Souvenirs und Andenken),
-e.
-industrielle Produkte (v.a. Frühindustrie),
-f.
-Objekte aus Schule und Unterricht (Schulmöbel und Instrumente, persönliche
-Schulutensilien),
-g.
-Militaria der kantonalen Truppen (v.a. persönliche Ausrüstung).
-1
+<sup>2</sup> Es vermittelt in geeigneter Form die kultur- und naturhistorische Entwicklungsgeschichte des Kantons Luzern an eine breite Öffentlichkeit des Kantons Luzern und darüber hinaus.
 
-1
-2
+<sup>3</sup> Es berücksichtigt in seiner Tätigkeit die Normen und Standards des International Council of Museums (ICOM).
 
-*
+###### § 3 Sammlungen
 
-SRL Nr. 402
-SRL Nr. 680
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die Sammlungen enthalten Objekte im Eigentum des Kantons Luzern sowie Objekte Dritter, die das Museum als Deposita für eine begrenzte Zeit aufnimmt.
 
-G 1987 141
+<sup>2</sup> Der Direktor oder die Direktorin erlässt ein Sammlungskonzept, welche die Entwicklung und Erweiterung der Sammlungen sowie die Kriterien für die Aufnahme von Deposita und Schenkungen regelt. Das Sammlungskonzept ist durch die zuständige Dienststelle zu genehmigen.
 
-2
+<sup>3</sup> Die Gegenstände der Sammlungen sind in der Regel unveräusserlich. Über Ausnahmen entscheidet die Dienststelle Kultur auf Antrag des Direktors oder der Direktorin. Ein Erlös kommt den Sammlungen des Museums zugute.
 
-Nr. 597
+###### § 4 Organisation
 
-§ 3
+<sup>1</sup> Das Museum ist eine Abteilung der Dienststelle Kultur. Die Leitung Dienststelle Kultur ist für die übergeordneten strategischen Belange zuständig.
 
-Handbibliothek
-Das Historische Museum unterhält eine Handbibliothek, die der Erschliessung und
-wissenschaftlichen Bearbeitung der Sammlungen sowie der Lehr- und Forschungstätigkeit dient.
-1
+<sup>2</sup> Das Museum wird von einem Direktor oder von einer Direktorin geleitet. Zu den Aufgaben gehören insbesondere:
 
-§ 4
+- a. Leitung des Museums in fachlicher, betriebswirtschaftlicher und personeller Hinsicht,
+- b. Vertretung des Museums nach aussen,
+- c. Verantwortung für die fachliche Ausrichtung, die inhaltliche Entwicklung und die Programmgestaltung des Museums,
+- d. Erstellung und Umsetzung eines Museumskonzepts.
 
-Übernahme von Leihgaben
-Das Museum kann Leihgaben übernehmen, die in die kulturgeschichtlichen Sammlungen des Kantons passen.
-1
+###### § 5 Zusammenarbeit
 
-In die Übernahmeverträge sind die vom Bildungs- und Kulturdepartement 3 festgelegten Vertragsbedingungen aufzunehmen.
-2
+<sup>1</sup> Das Museum arbeitet mit anderen Institutionen, Organisationen und Partnern zusammen. Es pflegt insbesondere die Zusammenarbeit mit der Zentral- und Hochschulbibliothek, mit der Kantonsarchäologie, mit dem Staatsarchiv, mit museumsnahen Vereinigungen und Institutionen, mit den Schulen des Kantons Luzern sowie mit kulturtouristischen Anbietern.
 
-§ 5*
+###### § 6 Gebühren
 
-…
+<sup>1</sup> Das Museum erhebt für den Besuch von Ausstellungen und Sammlungen sowie für weitere Dienstleistungen Gebühren. Diese tragen zur Deckung der Kosten bei.
 
-§ 6*
+<sup>2</sup> Der Direktor oder die Direktorin legt die Eintrittspreise fest. Die Höhe der Eintrittspreise orientiert sich an den Eintrittspreisen vergleichbarer Institutionen und beträgt maximal 20 Franken.
 
-Ausstellungen
-Die Ausstellungen sind öffentlich. Die Öffnungszeiten werden von der Direktion im
-Einvernehmen mit dem Bildungs- und Kulturdepartement festgelegt.
-1
+<sup>3</sup> Für Schulklassen aus dem Kanton Luzern, Kinder unter sechs Jahren und Mitglieder des Freundesvereins des Museums ist der Eintritt gratis. Für Gruppen und spezielle Besuchskategorien kann eine Reduktion gewährt werden.
 
-§ 7
+G 2025-019
 
-Zusammenarbeit mit anderen Institutionen
-Das Historische Museum arbeitet mit den Schulen des Kantons Luzern, dem kantonalen Zeughaus, den historischen Vereinen und Gesellschaften sowie mit dem Gönnerverein des Historischen Museums zusammen.
-1
+# Änderungstabelle - nach Paragraf
 
-§ 8*
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 04.02.2025 | 01.03.2025 | Erstfassung | G 2025-019 |
 
-…
+# Änderungstabelle - nach Beschlussdatum
 
-§ 9
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.02.2025 | 01.03.2025 | Erlass | Erstfassung | G 2025-019 |
 
-Direktor
-Der Direktor leitet das Museum. Er
-a.
-überwacht die Sammel- und Forschungstätigkeit am Museum,
-b.
-plant und organisiert Ausstellungen und sonstige Veranstaltungen (Kurse, Vorträge, Führungen) im Museum,
-c.
-erstellt zuhanden des Bildungs- und Kulturdepartementes den jährlichen Voranschlag und den Jahresbericht,
-d.
-entscheidet über Anschaffungen im Rahmen des bewilligten Voranschlages, über
-Ausleihe, Anleihe und Tausch von Sammelgut,
-e. * holt die Stellungnahme des Bildungs- und Kulturdepartementes zu grundsätzlichen Fragen der Museumskonzeption und zu weiteren wichtigen Sach- und Personalfragen ein.
-f.* …
-1
-
-3
-
-Departementsbezeichnung in den §§ 4, 6, 9 und 10 gemäss Änderung des Organisationsgesetzes
-vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-Nr. 597
-
-3
-
-§ 10 *
-
-Eintrittspreise
-Die Eintrittspreise werden von der Direktion im Einvernehmen mit dem Bildungs- und
-Kulturdepartement festgelegt.
-1
-
-2
-
-Sie dürfen das ortsübliche Mittel nicht übersteigen und betragen maximal fünfzehn
-Franken.
-3
-
-Für Gruppen und spezielle Besucherkategorien kann die Direktion eine Reduktion auf
-die Einzel-Eintrittspreise gewähren.
-4
-
-Für Mitglieder des Vereins Freunde des Historischen Museums, geführte Schulklassen
-aus dem Kanton Luzern und Kinder unter sechs Jahren ist der Eintritt gratis.
-
-§ 10a *
-
-Weitere Gebühren
-Für Ausleihen, Beratungen, die Kursraumbenützung und weitere Dienstleistungen können Gebühren bis zu fünftausend Franken erhoben werden. Diese werden von der Direktion des Historischen Museums festgesetzt.
-1
-
-§ 11
-1
-
-Inkrafttreten
-Das Reglement tritt am 1. Juni 1987 in Kraft. Es ist zu veröffentlichen.
-
-4
-
-Nr. 597
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Erlasstitel
-Ingress
-§2
-§5
-§6
-§8
-§ 9 Abs. 1, e.
-§ 9 Abs. 1, f .
-§ 10
-§ 10a
-
-Beschlussdatum
-05.05.1987
-07.12.1993
-09.11.1999
-09.11.1999
-09.11.1999
-09.11.1999
-21.02.1992
-21.02.1992
-21.02.1992
-09.11.1999
-09.11.1999
-
-Inkrafttreten
-01.06.1987
-01.01.1994
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.03.1992
-01.03.1992
-01.03.1992
-01.01.2000
-01.01.2000
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-
-Fundstelle G
-G 1987 141
-G 1993 444
-G 1999 307
-G 1999 307
-G 1999 307
-G 1999 307
-G 1992 95
-G 1992 95
-G 1992 95
-G 1999 307
-G 1999 307
-
-Nr. 597
-
-5
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-05.05.1987
-21.02.1992
-21.02.1992
-21.02.1992
-07.12.1993
-09.11.1999
-09.11.1999
-09.11.1999
-09.11.1999
-09.11.1999
-09.11.1999
-
-Inkrafttreten
-01.06.1987
-01.03.1992
-01.03.1992
-01.03.1992
-01.01.1994
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-
-Element
-Erlass
-§8
-§ 9 Abs. 1, e.
-§ 9 Abs. 1, f .
-Erlasstitel
-Ingress
-§2
-§5
-§6
-§ 10
-§ 10a
-
-Änderung
-Erstfassung
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-
-Fundstelle G
-G 1987 141
-G 1992 95
-G 1992 95
-G 1992 95
-G 1993 444
-G 1999 307
-G 1999 307
-G 1999 307
-G 1999 307
-G 1999 307
-G 1999 307
+[^1]: SRL Nr. 402
+[^2]: SRL Nr. 608
