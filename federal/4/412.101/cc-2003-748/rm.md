@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinaziun dals 19 da november 2003 davart la furmaziun professiunala (OFPr)"
 short: "OFPr"
 lang: "rm"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20240701-rm-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20250301/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20250301-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,13 +18,13 @@ Ordinaziun<br>davart la furmaziun professiunala
 
 (OFPr)
 
-dals 19 da november 2003 (versiun dal 1. da fanadur 2024)
+dals 19 da november 2003 (versiun dal 1. da mars 2025)
 
 Il Cussegl federal svizzer,
 
 sa basond sin l’artitgel 65 alinea 1 da la Lescha federala dals 13 da december 2002[^1] davart la furmaziun professiunala (LFPr),
 
-ordinescha:
+ordinescha
 
 # 1. chapitel Disposiziuns generalas
 
@@ -424,7 +424,7 @@ Il SEFRI publitgescha en furma electronica ina glista[^17]:
 
 <sup>1</sup>
 
-Tgi che instruescha en la pratica u en scola la furmaziun fundamentala professiunala, sto avair ina furmaziun che correspunda a las pretensiuns minimalas tenor ils artitgels 44 fin 47. Questa furmaziun vegn cumprovada:
+Tgi che instruescha en la pratica u en scola la furmaziun fundamentala professiunala, sto avair ina furmaziun che correspunda a las pretensiuns minimalas tenor ils artitgels 44–47. Questa furmaziun vegn cumprovada:
 
 - a. cun in diplom federal u cun in diplom renconuschì da la Confederaziun; u
 - b. per furmaturs professiunals che han frequentà in curs da 40 uras, cun in certificat da curs.
@@ -719,13 +719,13 @@ Contribuziuns per furmaziuns da scolas spezialisadas superiuras vegnan mo conced
 
 ###### Art. 66 …[^32]
 
-<sup>1</sup> Il SEFRI decretescha directivas davart la dumonda, davart la budgetaziun e davart ils rendaquints dals projects tenor ils artitgels 54 fin 56 LFPr.
+<sup>1</sup> Il SEFRI decretescha directivas davart l’inoltraziun da dumondas, davart la consultaziun d’experts, davart la budgetaziun e davart il rendaquint da projects tenor ils artitgels 54–56 LFPr.[^33]
 
-<sup>2</sup> El suttametta las dumondas al giudicament da la Cumissiun federala per la furmaziun professiunala. Projects tenor l’artitgel 54 LFPr vegnan suttamess a la cumissiun, sch’ils custs dal project surpassan la summa 250 000 francs.
+<sup>2</sup> ...[^34]
 
 <sup>3</sup>
 
-En la disposiziun davart la concessiun d’ina contribuziun ad in project tenor ils artitgels 54 fin 56 LFPr fixescha il SEFRI en spezial:
+En la disposiziun davart la concessiun d’ina contribuziun ad in project tenor ils artitgels 54–56 LFPr fixescha il SEFRI en spezial:
 
 - a. l’import da la contribuziun garantida;
 - b. las mesiras per controllar, sche las finamiras èn vegnidas cuntanschidas;
@@ -740,7 +740,7 @@ Per ils projects tenor l’artitgel 54 LFPr fixescha il SEFRI supplementarmain e
 - b. mesiras consecutivas e mesiras da realisaziun;
 - c. l’infurmaziun davart ils resultats e lur derasaziun.
 
-## 6. part[^33] Contribuziuns ad absolvents da curs preparatorics (art. 56a e 56b LFPr)
+## 6. part[^35] Contribuziuns ad absolvents da curs preparatorics (art. 56a e 56b LFPr)
 
 ###### Art. 66a Dumondas da contribuziun e termins
 
@@ -814,7 +814,7 @@ Il SEFRI paja mo contribuziuns parzialas, sche:
 
 <sup>3</sup> Il SEFRI paja las contribuziuns mo a participants.
 
-<sup>4</sup> Sch’i n’è avant maun nagina disposiziun davart la reussida u la nunreussida da l’examen professiunal federal u da l’examen professiunal federal superiur absolvì entaifer il termin tenor l’artitgel 66*d* alinea 1 litera b cifra 2, sto vegnir restituida la summa pajada. Valair valan las disposiziuns da la Lescha da subvenziuns dals 5 d’october 1990[^34].
+<sup>4</sup> Sch’i n’è avant maun nagina disposiziun davart la reussida u la nunreussida da l’examen professiunal federal u da l’examen professiunal federal superiur absolvì entaifer il termin tenor l’artitgel 66*d* alinea 1 litera b cifra 2, sto vegnir restituida la summa pajada. Valair valan las disposiziuns da la Lescha da subvenziuns dals 5 d’october 1990[^36].
 
 ###### Art. 66f Tariffa da contribuziun, limita superiura e taxas da curs imputablas
 
@@ -829,11 +829,11 @@ La limita superiura da las taxas da curs imputablas importa per persuna subvenzi
 
 <sup>3</sup> Imputabla è mo quella part da las taxas da curs che serva directamain a l’intermediaziun da savida per l’examen professiunal federal u per l’examen professiunal federal superiur. Betg imputablas n’èn en spezial spesas da viadi, d’alimentaziun e da pernottaziun.
 
-<sup>4</sup> Taxas da curs ch’èn vegnidas reducidas tras contribuziuns en il rom da la Cunvegna interchantunala dals 22 da mars 2012[^35] davart las contribuziuns per las scolaziuns da las scolas spezialisadas superiuras (CSSS) n’èn betg imputablas.
+<sup>4</sup> Taxas da curs ch’èn vegnidas reducidas tras contribuziuns en il rom da la Cunvegna interchantunala dals 22 da mars 2012[^37] davart las contribuziuns per las scolaziuns da las scolas spezialisadas superiuras (CSSS) n’èn betg imputablas.
 
 ###### Art. 66g Glista dals curs preparatorics
 
-<sup>1</sup> Il SEFRI maina ina glista dals curs preparatorics. La glista è ina part integrala da l’ordinaziun e vegn publitgada tras in renviament (art. 5 al. 1 lit. c da la Lescha dals 18 da zercladur 2004[^36] davart las publicaziuns uffizialas). Ella è accessibla en furma electronica[^37]. Il SEFRI actualisescha mintga onn la glista.
+<sup>1</sup> Il SEFRI maina ina glista dals curs preparatorics. La glista è ina part integrala da l’ordinaziun e vegn publitgada tras in renviament (art. 5 al. 1 lit. c da la Lescha dals 18 da zercladur 2004[^38] davart las publicaziuns uffizialas). Ella è accessibla en furma electronica[^39]. Il SEFRI actualisescha mintga onn la glista.
 
 <sup>2</sup>
 
@@ -881,15 +881,15 @@ Il purschider da curs emetta ina conferma tenor il model dal SEFRI per mauns dal
 
 <sup>2</sup> Las incumbensas vegnan delegadas tras ina cunvegna da prestaziun.
 
-## 7. part Reducziun u refusa da contribuziuns federalas (art. 58 LFPr)[^38]
+## 7. part Reducziun u refusa da contribuziuns federalas (art. 58 LFPr)[^40]
 
 ###### Art. 67
 
 La reducziun u la refusa da contribuziuns federalas tenor l’artitgel 58 LFPr vegn calculada tenor il grad da la violaziun da las obligaziuns tras la persuna che survegn las contribuziuns. La reducziun importa maximalmain in terz.
 
-## 8. part Fond per la furmaziun professiunala[^39]
+## 8. part Fond per la furmaziun professiunala[^41]
 
-###### Art. 68 Dumondas pertutgond l’obligaziun (art. 60 LFPr)[^40]
+###### Art. 68 Dumondas pertutgond l’obligaziun (art. 60 LFPr)[^42]
 
 <sup>1</sup>
 
@@ -910,9 +910,9 @@ La dumonda vegn inoltrada en scrit al SEFRI e cuntegna en spezial las suandantas
 
 <sup>3</sup> L’organisaziun posseda – en il senn da l’artitgel 60 alinea 4 litera b LFPr – ina atgna instituziun da furmaziun, sch’ella metta sezza a disposiziun ina purschida che s’occupa principalmain da la scolaziun e da la furmaziun supplementara en la branscha u sch’ella è participada ad ina tala purschida.
 
-<sup>4–7</sup> …[^41]
+<sup>4–7</sup> …[^43]
 
-###### Art. 68a[^42] Incassament da contribuziuns (art. 60 LFPr)
+###### Art. 68a[^44] Incassament da contribuziuns (art. 60 LFPr)
 
 <sup>1</sup> L’organisaziun dal mund da lavur metta en quint las contribuziuns a las instituziuns suttamessas.
 
@@ -920,26 +920,26 @@ La dumonda vegn inoltrada en scrit al SEFRI e cuntegna en spezial las suandantas
 
 <sup>3</sup> L’organisaziun dal mund da lavur decretescha l’import sche l’instituziun suttamessa pretenda quai u na paja betg.
 
-<sup>4</sup> In decret davart il pajament da l’import ha vigur legala tenor l’artitgel 80 da la Lescha federala dals 11 d’avrigl 1889[^43] da scussiun e da concurs ed ha la medema vigur ch’ina decisiun giuridica executabla.
+<sup>4</sup> In decret davart il pajament da l’import ha vigur legala tenor l’artitgel 80 da la Lescha federala dals 11 d’avrigl 1889[^45] da scussiun e da concurs ed ha la medema vigur ch’ina decisiun giuridica executabla.
 
-###### Art. 68b[^44] Controlla dal diever dals daners, da la contabilitad e revisiun (art. 60 LFPr)
+###### Art. 68b[^46] Controlla dal diever dals daners, da la contabilitad e revisiun (art. 60 LFPr)
 
 <sup>1</sup> L’utilisaziun dals daners or dal fond vegn examinada periodicamain.
 
-<sup>2</sup> Per la contabilitad dal fond per la furmaziun professiunala ch’è vegnì declerà dal Cussegl federal sco liant valan las disposiziuns tenor ils artitgels 957 fin 964 dal dretg d’obligaziuns[^45].
+<sup>2</sup> Per la contabilitad dal fond per la furmaziun professiunala ch’è vegnì declerà dal Cussegl federal sco liant valan las disposiziuns tenor ils artitgels 957–964 dal dretg d’obligaziuns[^47].
 
 <sup>3</sup> Ils quints dal fond ch’è vegnì declerà dal Cussegl federal sco liant vegnan revedids annualmain tras posts independents. Ils rapports da revisiun vegnan inoltrads al SEFRI per enconuschientscha.
 
-# 9. chapitel Renconuschientscha da diploms esters[^46]
+# 9. chapitel Renconuschientscha da diploms esters[^48]
 
-###### Art. 69[^47] Entrada (art. 68 LFPr)
+###### Art. 69[^49] Entrada (art. 68 LFPr)
 
 Il SEFRI u terzas persunas (tenor l’art. 67 LFPr) cumpareglian sin dumonda in diplom ester cun in diplom svizzer correspundent da la furmaziun professiunala, sche:
 
 - a. il diplom ester sa basa sin prescripziuns giuridicas u administrativas statalas ed è vegnì emess da l’autoritad u da l’instituziun cumpetenta en il stadi d’origin; e
 - b. il titular dal diplom ester cumprova d’avair enconuschientschas d’ina lingua uffiziala da la Confederaziun ch’èn necessarias per exercitar la professiun en Svizra.
 
-###### Art. 69a[^48] Professiuns reglamentadas (art. 68 LFPr)
+###### Art. 69a[^50] Professiuns reglamentadas (art. 68 LFPr)
 
 <sup>1</sup>
 
@@ -954,15 +954,15 @@ Il SEFRI u terzas persunas renconuschan in diplom ester che vala per exercitar i
 
 <sup>3</sup> Ils custs per las mesiras cumpensatoricas vegnan mess a quint als absolvents.
 
-###### Art. 69b[^49] Professiuns betg reglamentadas (art. 68 LFPr)
+###### Art. 69b[^51] Professiuns betg reglamentadas (art. 68 LFPr)
 
 <sup>1</sup> Sche las premissas tenor l’artitgel 69*a* alinea 1 literas a e b èn ademplidas tar in diplom ester d’ina professiun betg reglamentada, attribueschan il SEFRI u terzas persunas il diplom al sistem da furmaziun svizzer tras ina conferma dal nivel.
 
 <sup>2</sup> Sche tut las premissas tenor l’artitgel 69*a* alinea 1 èn ademplidas, renconuschan il SEFRI u terzas persunas il diplom ester.
 
-###### Art. 69c<sup>[^50]</sup>
+###### Art. 69c<sup>[^52]</sup>
 
-###### Art. 70[^51]
+###### Art. 70[^53]
 
 # 10. chapitel Disposiziuns finalas
 
@@ -976,12 +976,12 @@ Il SEFRI u terzas persunas renconuschan in diplom ester che vala per exercitar i
 
 El è il post da contact per la renconuschientscha vicendaivla dals diploms en il rom da l’execuziun dals suandants contracts internaziunals:
 
-- a. cunvegna dals 21 da zercladur 1999[^52] tranter la Confederaziun svizra d’ina vart e la communitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas;
-- b. convenziun dals 4 da schaner 1960[^53] per la fundaziun da l’associaziun europeica da commerzi liber (AECL).
+- a. Cunvegna dals 21 da zercladur 1999[^54] tranter la Confederaziun svizra d’ina vart e la communitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas;
+- b. Convenziun dals 4 da schaner 1960[^55] per la fundaziun da l’associaziun europeica da commerzi liber (AECL).
 
-###### Art. 71a[^54] Taxas dal SEFRI
+###### Art. 71a[^56] Taxas dal SEFRI
 
-Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima instanza e per servetschs furnids en il champ d’incumbensa dal SEFRI sa drizzan tenor l’urden da taxas dal UFFT dals 16 da zercladur 2006[^55].
+Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima instanza e per servetschs furnids en il champ d’incumbensa dal SEFRI sa drizzan tenor l’urden da taxas dal UFFT dals 16 da zercladur 2006[^57].
 
 ###### Art. 72 Dretg d’access ed obligaziun da dar infurmaziuns (art. 65 al. 4 LFPr)
 
@@ -993,13 +993,13 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 <sup>1</sup> Il SEFRI retira attestats e titels ch’èn vegnids acquirids en moda illegala. La persecuziun penala resta resalvada.
 
-<sup>2</sup> La retratga definitiva d’in attestat vegn communitgada als chantuns; in’eventuala inscripziun en il register uffizial vegn annullada.[^56]
+<sup>2</sup> La retratga definitiva d’in attestat vegn communitgada als chantuns; in’eventuala inscripziun en il register uffizial vegn annullada.[^58]
 
-###### Art. 73a[^57] Renconuschientscha da diploms chantunals ed interchantunals emess tenor il dretg vegl en il sectur da la furmaziun da professiuns da sanadad (art. 73a LFPr)
+###### Art. 73a[^59] Renconuschientscha da diploms chantunals ed interchantunals emess tenor il dretg vegl en il sectur da la furmaziun da professiuns da sanadad (art. 73a LFPr)
 
 <sup>1</sup> La realisaziun da las proceduras da renconuschientscha da diploms chantunals ed interchantunals emess tenor il dretg vegl en il sectur da la furmaziun da professiuns da sanadad vegn delegada a la Crusch Cotschna Svizra. Ils detagls da la delegaziun da las incumbensas vegnan reglads en in contract da dretg public tranter il SEFRI e la Crusch Cotschna Svizra.
 
-<sup>2</sup> Las taxas tenor l’Ordinaziun dals 16 da zercladur 2006[^58] davart las taxas dal SEFRI èn applitgablas per las proceduras da renconuschientscha dals diploms.
+<sup>2</sup> Las taxas tenor l’Ordinaziun dals 16 da zercladur 2006[^60] davart las taxas dal SEFRI èn applitgablas per las proceduras da renconuschientscha dals diploms.
 
 ## 2. part Aboliziun e midada dal dretg vertent
 
@@ -1007,7 +1007,7 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 <sup>1</sup> L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
-<sup>2</sup> Per l’aboliziun da reglaments da scolaziun ch’èn vegnids decretads dal DEFR sa basond sin l’artitgel 12 da la Lescha federala dals 19 d’avrigl 1978[^59] davart la furmaziun professiunala, è cumpetent il SEFRI.
+<sup>2</sup> Per l’aboliziun da reglaments da scolaziun ch’èn vegnids decretads dal DEFR sa basond sin l’artitgel 12 da la Lescha federala dals 19 d’avrigl 1978[^61] davart la furmaziun professiunala, è cumpetent il SEFRI.
 
 ## 3. part Disposiziuns transitoricas
 
@@ -1023,13 +1023,13 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 ###### Art. 76 Persunas responsablas per la furmaziun professiunala ordaifer il champ d’applicaziun dal dretg vegl (art. 73 LFPr)
 
-<sup>1</sup> Furmaturs da la professiun ordaifer il champ d’applicaziun da la Lescha federala dals 19 d’avrigl 1978[^60] davart la furmaziun professiunala che han instruì durant almain 5 onns emprendists, valan sco qualifitgads en il senn dals artitgels 44 e 45.
+<sup>1</sup> Furmaturs da la professiun ordaifer il champ d’applicaziun da la Lescha federala dals 19 d’avrigl 1978[^62] davart la furmaziun professiunala che han instruì durant almain 5 onns emprendists, valan sco qualifitgads en il senn dals artitgels 44 e 45.
 
-<sup>2</sup> e <sup>3</sup> …[^61]
+<sup>2 e <sup>3</sup></sup> …[^63]
 
 <sup>4</sup> Eventualas qualificaziuns posteriuras ston vegnir acquiridas entaifer 5 onns suenter la decisiun dal SEFRI.
 
-###### Art. 76a[^62] Qualificaziun d’instruir sport
+###### Art. 76a[^64] Qualificaziun d’instruir sport
 
 Ils diploms survegnids tenor il dretg vegl – il diplom federal I e II per magisters da gimnastica e da sport, il diplom «magister da sport SAP» ed il diplom da bachelor en sport da la Scola auta federala da sport a Magglingen – valan sco qualificaziuns d’instruir tenor l’alinea 3 da l’artitgel 46.
 
@@ -1043,10 +1043,10 @@ Ils emprims 4 onns suenter l’entrada en vigur da la LFPr vala la suandanta reg
 
 - a.
   las incumbensas tenor l’artitgel 53 alinea 2 LFPr che la Confederaziun ha sustegnì fin ussa sin basa d’ina da las suandantas leschas, sustegna ella vinavant tenor questas leschas:
-  - 1. Lescha federala dals 19 d’avrigl 1978[^63] davart la furmaziun professiunala,
-  - 2. Lescha d’agricultura dals 29 d’avrigl 1998[^64],
-  - 3. Lescha dal guaud dals 4 d’october 1991[^65],
-  - 4. Lescha federala dals 19 da zercladur 1992[^66] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala;
+  - 1. Lescha federala dals 19 d’avrigl 1978[^65] davart la furmaziun professiunala,
+  - 2. Lescha d’agricultura dals 29 d’avrigl 1998[^66],
+  - 3. Lescha dal guaud dals 4 d’october 1991[^67],
+  - 4. Lescha federala dals 19 da zercladur 1992[^68] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala;
 - b. las ulteriuras incumbensas tenor l’artitgel 53 alinea 2 LFPr sustegna la Confederaziun en il rom dals meds ch’èn avant maun tenor l’artitgel 53 alinea 1 LFPr.
 
 ###### Art. 78 Projects da construcziun e locaziuns (art. 73 al. 3 LFPr)
@@ -1061,7 +1061,7 @@ Ils emprims 4 onns suenter l’entrada en vigur da la LFPr vala la suandanta reg
 
 <sup>5</sup> Il credit da pajament per ils edifizis e per las locaziuns va a quint da la limita d’expensas tenor l’artitgel 59 alinea 1 litera a LFPr.
 
-###### Art. 78a[^67] Disposiziuns transitoricas da la midada dals 15 da settember 2017
+###### Art. 78a[^69] Disposiziuns transitoricas da la midada dals 15 da settember 2017
 
 <sup>1</sup> Contribuziuns tenor ils artitgels 66*c* e 66*e* pon vegnir dumandadas mo per curs preparatorics per examens professiunals federals u per examens professiunals federals superiurs che han cumenzà suenter il 1. da schaner 2017.
 
@@ -1081,13 +1081,13 @@ Agiunta
 
 I
 
-L’Ordinaziun dals 7 da november 1979[^68] davart la furmaziun professiunala (OFPr) vegn abolida.
+L’Ordinaziun dals 7 da november 1979[^70] davart la furmaziun professiunala (OFPr) vegn abolida.
 
 II
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-...[^69]
+...[^71]
 
 [^1]: SR 412.10
 [^2]: Designaziun da l’unitad administrativa tenor l’al. 3 da l’art. 16 da l’O da publicaziun dals 17 da nov. 2004 (AS 2004 4937), adattada per il 1. da schan. 2013. Questa adattaziun è vegnida fatga en tut il text.
@@ -1121,40 +1121,42 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^30]: Integrà tenor la cifra I da l’O dals 14 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6473).
 [^31]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^32]: Abolì tras la cifra I da l’O dals 15 da sett. 2017, cun effect dapi il 1. da schan. 2018 (AS 2017 5147).
-[^33]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^34]: SR 616.1
-[^35]: La cunvegna po vegnir consultada sin la pagina d’internet da la Conferenza svizra dals directurs chantunals da l’educaziun publica (CDEP) sut www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
-[^36]: SR 170.512
-[^37]: La glista po vegnir consultada sut www.sbfi.admin.ch > Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
-[^38]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^39]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^40]: Integrà tras la cifra I da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005).
-[^41]: Abolì tras la cifra I da l’O dals 3 da dec. 2010, cun effect dapi il 1. da schan. 2011 (AS 2010 6005).
-[^42]: Integrà tras la cifra 1 da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005).
-[^43]: SR 281.1
-[^44]: Integrà tras la cifra I da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005). Ils alineas 5–7 da l’artitgel 68 existent èn daventads ils alineas 1–3 da quest artitgel.
-[^45]: SR 220
-[^46]: Versiun tenor la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
-[^47]: Versiun tenor la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
-[^48]: Integrà tras la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
-[^49]: Integrà tras la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
-[^50]: Oriundamain: art. 69a. Integrà tras la cifra II da l’O dals 14 da sett. 2005 (AS 2005 4645). Abolì tras la cifra 2 da l’agiunta da l’O dals 21 da dec. 2016, cun effect dapi il 1. da schan. 2017 (AS 2016 5113).
-[^51]: Abolì tras la cifra 2 da l’agiunta da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, cun effect dapi il 1. da schan. 2015 (AS 2014 4137).
-[^52]: SR 0.142.112.681
-[^53]: SR 0.632.31
-[^54]: Integrà tras la cifra 2 da l’agiunta da l’urden da taxas dal UFFT dals 16 da zer. 2006, en vigur dapi il 1. d’avust 2006 (AS 2006 2639).
-[^55]: SR 412.109.3
-[^56]: La rectificaziun dals 8 da favr. 2021 concerna mo il text franzos (AS 2021 74).
-[^57]: Integrà tras la cifra I da l’O dals 8 da matg 2024, en vigur dapi il 1. da fan. 2024 (AS 2024 217).
-[^58]: SR 412.109.3
-[^59]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
-[^60]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
-[^61]: Abolì tras la cifra 1 da l’agiunta da l’O dals 14 da dec. 2018, cun effect dapi il 1. da favr. 2019 (AS 2019 155).
-[^62]: Integrà tras la cifra 3 da l’artitgel 82 da l’O per la promoziun dal sport dals 23 da matg 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3967).
-[^63]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
-[^64]: SR 910.1
-[^65]: SR 921.0
-[^66]: [AS 1992 1973. AS 2003 4557 agiunta I 2]
-[^67]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^68]: [AS 1979 1712; 1985 670 cifra I 1; 1993 7; 1998 1822 art. 26; 2001 979 cifra II]
-[^69]: Las midadas pon vegnir consultadas en la AS 2003 5047.
+[^33]: Versiun tenor la cifra I da l’O dals 29 da schan. 2025, en vigur dapi il 1. da mars 2025 (AS 2025 82).
+[^34]: Abolì tras la cifra I da l’O dals 29 da schan. 2025, cun effect dapi il 1. da mars 2025 (AS 2025 82).
+[^35]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
+[^36]: SR 616.1
+[^37]: La cunvegna po vegnir consultada sin la pagina d’internet da la Conferenza svizra dals directurs chantunals da l’educaziun publica (CDEP) sut www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
+[^38]: SR 170.512
+[^39]: La glista po vegnir consultada sut www.sbfi.admin.ch > Bildung > Höhere Berufsbildung > Bundesbeiträge vorbereitende Kurse BP und HFP > Liste der vorbereitenden Kurse
+[^40]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
+[^41]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
+[^42]: Integrà tras la cifra I da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005).
+[^43]: Abolì tras la cifra I da l’O dals 3 da dec. 2010, cun effect dapi il 1. da schan. 2011 (AS 2010 6005).
+[^44]: Integrà tras la cifra 1 da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005).
+[^45]: SR 281.1
+[^46]: Integrà tras la cifra I da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005). Ils alineas 5–7 da l’artitgel 68 existent èn daventads ils alineas 1–3 da quest artitgel.
+[^47]: SR 220
+[^48]: Versiun tenor la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
+[^49]: Versiun tenor la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
+[^50]: Integrà tras la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
+[^51]: Integrà tras la cifra 2 da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur dapi il 1. da schan. 2015 (AS 2014 4137).
+[^52]: Oriundamain: art. 69a. Integrà tras la cifra II da l’O dals 14 da sett. 2005 (AS 2005 4645). Abolì tras la cifra 2 da l’agiunta da l’O dals 21 da dec. 2016, cun effect dapi il 1. da schan. 2017 (AS 2016 5113).
+[^53]: Abolì tras la cifra 2 da l’agiunta da l’O dals 12 da nov. 2014 tar la LF davart l’agid a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, cun effect dapi il 1. da schan. 2015 (AS 2014 4137).
+[^54]: SR 0.142.112.681
+[^55]: SR 0.632.31
+[^56]: Integrà tras la cifra 2 da l’agiunta da l’urden da taxas dal UFFT dals 16 da zer. 2006, en vigur dapi il 1. d’avust 2006 (AS 2006 2639).
+[^57]: SR 412.109.3
+[^58]: La rectificaziun dals 8 da favr. 2021 concerna mo il text franzos (AS 2021 74).
+[^59]: Integrà tras la cifra I da l’O dals 8 da matg 2024, en vigur dapi il 1. da fan. 2024 (AS 2024 217).
+[^60]: SR 412.109.3
+[^61]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^62]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^63]: Abolì tras la cifra 1 da l’agiunta da l’O dals 14 da dec. 2018, cun effect dapi il 1. da favr. 2019 (AS 2019 155).
+[^64]: Integrà tras la cifra 3 da l’artitgel 82 da l’O per la promoziun dal sport dals 23 da matg 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3967).
+[^65]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^66]: SR 910.1
+[^67]: SR 921.0
+[^68]: [AS 1992 1973. AS 2003 4557 agiunta I 2]
+[^69]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
+[^70]: [AS 1979 1712; 1985 670 cifra I 1; 1993 7; 1998 1822 art. 26; 2001 979 cifra II]
+[^71]: Las midadas pon vegnir consultadas en la AS 2003 5047.
