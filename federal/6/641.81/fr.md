@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20240501-fr-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20250301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>concernant une redevance sur le trafic des poids lourds liée 
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
 
-du 19 décembre 1997 (État le 1<sup>er</sup> mai 2024)
+du 19 décembre 1997 (État le 1<sup>er</sup> mars 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -261,7 +261,9 @@ L’OFDF peut utiliser les données du tachygraphe pour contrôler si la longueu
 
 <sup>1</sup> Un tiers du produit net est destiné aux cantons au titre d’une dépense liée, tandis que les deux autres tiers restent acquis à la Confédération.
 
-<sup>2</sup> La part de la Confédération au produit net est destinée en premier lieu au financement des grands projets ferroviaires, au sens de l’art. 23 des dispositions transitoires de la constitution fédérale[^25], ainsi qu’à la couverture des coûts non couverts du trafic routier qu’elle supporte.
+<sup>2</sup> La part de la Confédération au produit net est affectée au fonds régi par la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire[^25].[^26]
+
+<sup>2bis</sup> Dès lors que le Conseil fédéral inscrit une réserve de 300 millions de francs au minimum dans la planification financière du fonds d’infrastructure ferroviaire, la Confédération affecte les montants qui ne sont pas requis pour alimenter cette réserve à la compensation des coûts non couverts qui lui incombent au titre du trafic routier.[^27]
 
 <sup>3</sup> Les cantons utilisent en priorité leur part au produit net pour couvrir leurs dépenses dans le domaine des coûts non couverts du trafic routier.
 
@@ -274,20 +276,20 @@ Lors de la répartition des contributions entre les cantons conformément à l�
 - c. la population des cantons;
 - d. l’imposition des véhicules à moteur.
 
-###### Art. 19a[^26] Utilisation des moyens issus de l’augmentation de la redevance depuis 2008
+###### Art. 19a[^28] Utilisation des moyens issus de l’augmentation de la redevance depuis 2008
 
-Les cantons utilisent les moyens supplémentaires qui leur reviennent à la suite de l’augmentation de la redevance depuis 2008 pour l’allocation de contributions pour le maintien de la qualité des routes principales dans les régions de montagne et les régions périphériques conformément à l’art. 14 de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien[^27].
+Les cantons utilisent les moyens supplémentaires qui leur reviennent à la suite de l’augmentation de la redevance depuis 2008 pour l’allocation de contributions pour le maintien de la qualité des routes principales dans les régions de montagne et les régions périphériques conformément à l’art. 14 de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien[^29].
 
 # Section 6 Dispositions pénales et voies de droit
 
-###### Art. 19b[^28] Infractions fiscales
+###### Art. 19b[^30] Infractions fiscales
 
 Sont réputées infractions fiscales:
 
 - a. la soustraction de la redevance;
 - b. la mise en péril de la redevance.
 
-###### Art. 20[^29] Soustraction de la redevance
+###### Art. 20[^31] Soustraction de la redevance
 
 <sup>1</sup>
 
@@ -302,7 +304,7 @@ Est puni d’une amende pouvant atteindre le quintuple de la redevance soustrait
 
 <sup>4</sup> La redevance soustraite ou l’avantage fiscal illicite qui ne peuvent être déterminés exactement sont estimés dans le cadre de la procédure administrative.
 
-###### Art. 20a[^30] Mise en péril de la redevance du fait de la violation d’obligations de procédure
+###### Art. 20a[^32] Mise en péril de la redevance du fait de la violation d’obligations de procédure
 
 <sup>1</sup>
 
@@ -316,11 +318,11 @@ Est puni d’une amende de 20 000 francs au plus quiconque intentionnellement:
 
 <sup>2</sup> L’auteur qui agit par négligence est puni d’une amende de 10 000 francs au plus.
 
-###### Art. 21[^31]
+###### Art. 21[^33]
 
-###### Art. 22[^32] Poursuite pénale
+###### Art. 22[^34] Poursuite pénale
 
-<sup>1</sup> Les infractions fiscales visées par la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^33].
+<sup>1</sup> Les infractions fiscales visées par la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^35].
 
 <sup>2</sup> L’OFDF est l’autorité de poursuite et de jugement.
 
@@ -330,11 +332,11 @@ Est puni d’une amende de 20 000 francs au plus quiconque intentionnellement:
 
 <sup>2</sup> Dans la mesure où l’exécution incombe aux autorités douanières, la décision du Bureau des douanes peut faire l’objet d’un recours auprès de la Direction générale des douanes dans un délai de 30 jours.
 
-<sup>3</sup> Les décisions de taxation rendues en première instance par la Direction générale des douanes sont sujettes à opposition dans un délai de 30 jours.[^34]
+<sup>3</sup> Les décisions de taxation rendues en première instance par la Direction générale des douanes sont sujettes à opposition dans un délai de 30 jours.[^36]
 
-<sup>4</sup> Au surplus, les voies de droit sont régies par les dispositions générales de la procédure fédérale*.*[^35]
+<sup>4</sup> Au surplus, les voies de droit sont régies par les dispositions générales de la procédure fédérale*.*[^37]
 
-###### Art. 23a[^36] Contestation de la facturation en cas d’utilisation du service d’un prestataire du SET
+###### Art. 23a[^38] Contestation de la facturation en cas d’utilisation du service d’un prestataire du SET
 
 <sup>1</sup> Si l’assujetti considère que la facturation d’un prestataire agréé du service européen de télépéage (prestataire du SET) est erronée, il doit contester la facture auprès du prestataire du SET dans le délai d’opposition. Ce dernier doit examiner la contestation. Si le traitement de la contestation ne relève pas de la compétence du prestataire, celui-ci transmet la contestation à l’OFDF.
 
@@ -344,13 +346,13 @@ Est puni d’une amende de 20 000 francs au plus quiconque intentionnellement:
 
 ###### Art. 24 Abrogation du droit en vigueur
 
-<sup>1</sup> La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédérale[^37] est supprimée conformément à l’al. 8 de cette disposition.
+<sup>1</sup> La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédérale[^39] est supprimée conformément à l’al. 8 de cette disposition.
 
-<sup>2</sup> L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre 1994[^38] réglant la redevance sur le trafic des poids lourds.
+<sup>2</sup> L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre 1994[^40] réglant la redevance sur le trafic des poids lourds.
 
-###### Art. 25[^39]
+###### Art. 25[^41]
 
-###### Art. 25a[^40] Dispositions transitoires relatives à la modification du 17 mars 2023
+###### Art. 25a[^42] Dispositions transitoires relatives à la modification du 17 mars 2023
 
 <sup>1</sup> L’ancien droit s’applique aux véhicules qui, au moment de l’entrée en vigueur de la modification du 17 mars 2023, sont équipés de l’ancien appareil de saisie. Le service du prestataire mandaté ou d’un prestataire agréé selon le nouveau droit devra être utilisé au plus tard à partir du 1<sup>er</sup> janvier 2025.
 
@@ -362,7 +364,7 @@ Est puni d’une amende de 20 000 francs au plus quiconque intentionnellement:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1<sup>er</sup> janvier 2001[^41]<br>Art. 11 al. 2: 1<sup>er</sup> février 2000[^42]<br>Art. 23: 1<sup>er</sup> avril 2000[^43]
+Entrée en vigueur: 1<sup>er</sup> janvier 2001[^43]<br>Art. 11 al. 2: 1<sup>er</sup> février 2000[^44]<br>Art. 23: 1<sup>er</sup> avril 2000[^45]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
@@ -388,22 +390,24 @@ Entrée en vigueur: 1<sup>er</sup> janvier 2001[^41]<br>Art. 11 al. 2: 1<sup>er<
 [^22]: RS 313.0
 [^23]: Introduite par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^24]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
-[^25]: [RS 1 3; RO 1999 742]. Actuellement: art. 196 ch. 12 de la Cst. du 18 avr. 1999 (RS 101).
-[^26]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
-[^27]: RS 725.116.2
-[^28]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^29]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^25]: RS 742.140
+[^26]: Nouvelle teneur selon le ch. II de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 104; FF 2023 2204).
+[^27]: Introduit par le ch. II de la LF du 27 sept. 2024, en vigueur depuis le 1er mars 2025 (RO 2025 104; FF 2023 2204).
+[^28]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^29]: RS 725.116.2
 [^30]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^31]: Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^32]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^33]: RS 313.0
-[^34]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^35]: Nouvelle teneur selon l’annexe ch. 56 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^36]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^37]: [RS 1 3; RO 1994 1100, 1999 742]. Actuellement: art. 196 ch. 2 de la Cst. du 18 avr. 1999 (RS 101).
-[^38]: [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
-[^39]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^40]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^41]: O du 6 mars 2000 (RO 2000 1169).
-[^42]: ACF du 23 déc. 1999
+[^31]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^32]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^33]: Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^35]: RS 313.0
+[^36]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^37]: Nouvelle teneur selon l’annexe ch. 56 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^38]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^39]: [RS 1 3; RO 1994 1100, 1999 742]. Actuellement: art. 196 ch. 2 de la Cst. du 18 avr. 1999 (RS 101).
+[^40]: [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
+[^41]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
+[^42]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^43]: O du 6 mars 2000 (RO 2000 1169).
+[^44]: ACF du 23 déc. 1999
+[^45]: O du 6 mars 2000 (RO 2000 1169).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20240501/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20240501-it-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>concernente una tassa sul traffico pesante<br>commisurata alle prestazioni<br>(Legge sul traffico pesante, LTTP)
 
-del 19 dicembre 1997 (Stato 1° maggio 2024)
+del 19 dicembre 1997 (Stato 1° marzo 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -259,7 +259,9 @@ L’UDSC può utilizzare i dati del tachigrafo per controllare se i chilometri p
 
 <sup>1</sup> Un terzo dei proventi netti è assegnato ai Cantoni come spesa vincolata e due terzi restano alla Confederazione.
 
-<sup>2</sup> La Confederazione impiega la sua quota innanzitutto per finanziare i grandi progetti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione federale[^25] e per compensare i costi non coperti del traffico stradale da essa sopportati.
+<sup>2</sup> La Confederazione assegna la sua quota dei proventi netti al Fondo per l’infrastruttura ferroviaria secondo la legge del 21 giugno 2013[^25] sul Fondo per l’infrastruttura ferroviaria.[^26]
+
+<sup>2bis</sup> Se nella pianificazione finanziaria del Fondo per l’infrastruttura ferroviaria il Consiglio federale prevede una riserva di almeno 300 milioni di franchi, la Confederazione impiega i mezzi non necessari alla costituzione della riserva per compensare i costi non coperti del traffico stradale da essa sopportati.[^27]
 
 <sup>3</sup> I Cantoni impiegano la loro quota innanzitutto per compensare i costi non coperti del traffico stradale da essi sopportati.
 
@@ -272,20 +274,20 @@ La ripartizione della quota dei Cantoni secondo il capoverso 1 considera le ripe
 - c. la popolazione cantonale;
 - d. l’imposizione fiscale dei veicoli a motore.
 
-###### Art. 19a[^26] Impiego dei mezzi ricavati dall’aumento della tassa a partire dal 2008
+###### Art. 19a[^28] Impiego dei mezzi ricavati dall’aumento della tassa a partire dal 2008
 
-I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa sono impiegati per versare contributi per il mantenimento del sostrato qualitativo delle strade principali nelle regioni di montagna e nelle regioni periferiche secondo l’articolo 14 della legge federale del 22 marzo 1985[^27] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.
+I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa sono impiegati per versare contributi per il mantenimento del sostrato qualitativo delle strade principali nelle regioni di montagna e nelle regioni periferiche secondo l’articolo 14 della legge federale del 22 marzo 1985[^29] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo.
 
 # Sezione 6: Disposizioni penali e rimedi giuridici
 
-###### Art. 19b[^28] Infrazioni fiscali
+###### Art. 19b[^30] Infrazioni fiscali
 
 Sono considerate infrazioni fiscali:
 
 - a. la sottrazione della tassa;
 - b. la messa in pericolo della tassa.
 
-###### Art. 20[^29] Sottrazione della tassa
+###### Art. 20[^31] Sottrazione della tassa
 
 <sup>1</sup>
 
@@ -300,7 +302,7 @@ Sono considerate infrazioni fiscali:
 
 <sup>4</sup> Se non possono essere determinati esattamente, la tassa sottratta o il profitto fiscale indebito sono stimati nell’ambito del procedimento amministrativo.
 
-###### Art. 20a[^30] Messa in pericolo della tassa mediante violazione degli obblighi procedurali
+###### Art. 20a[^32] Messa in pericolo della tassa mediante violazione degli obblighi procedurali
 
 <sup>1</sup>
 
@@ -314,11 +316,11 @@ Sono considerate infrazioni fiscali:
 
 <sup>2</sup> Se ha agito per negligenza, l’autore è punito con la multa fino a 10 000 franchi.
 
-###### Art. 21[^31]
+###### Art. 21[^33]
 
-###### Art. 22[^32] Perseguimento penale
+###### Art. 22[^34] Perseguimento penale
 
-<sup>1</sup> Le infrazioni fiscali alla presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^33] sul diritto penale amministrativo.
+<sup>1</sup> Le infrazioni fiscali alla presente legge sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^35] sul diritto penale amministrativo.
 
 <sup>2</sup> L’UDSC è l’autorità di perseguimento e giudizio.
 
@@ -328,11 +330,11 @@ Sono considerate infrazioni fiscali:
 
 <sup>2</sup> Per quanto l’esecuzione spetti alle autorità doganali, le decisioni dell’ufficio doganale possono essere impugnate entro 30 giorni dinanzi alla Direzione generale delle dogane.
 
-<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^34]
+<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^36]
 
-<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^35]
+<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^37]
 
-###### Art. 23a[^36] Contestazione della fatturazione in caso di ricorso al servizio di un fornitore del SET
+###### Art. 23a[^38] Contestazione della fatturazione in caso di ricorso al servizio di un fornitore del SET
 
 <sup>1</sup> Se considera errata la fatturazione emessa da un fornitore autorizzato del sistema europeo per la riscossione elettronica delle tasse sull’uso delle strade (fornitore del SET), la persona assoggettata al pagamento della tassa può contestare la fattura al fornitore del SET entro il termine di opposizione. Il fornitore del SET è tenuto a verificare la contestazione. Qualora il trattamento della contestazione non rientri nella sua competenza, la trasmette all’UDSC.
 
@@ -342,13 +344,13 @@ Sono considerate infrazioni fiscali:
 
 ###### Art. 24 Diritto previgente: abrogazione
 
-<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^37] è abrogata in base al capoverso 8 di tale articolo.
+<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^39] è abrogata in base al capoverso 8 di tale articolo.
 
-<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^38] concernente la tassa sul traffico pesante.
+<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^40] concernente la tassa sul traffico pesante.
 
-###### Art. 25[^39]
+###### Art. 25[^41]
 
-###### Art. 25a[^40] Disposizione transitoria della modifica del 17 marzo 2023
+###### Art. 25a[^42] Disposizione transitoria della modifica del 17 marzo 2023
 
 <sup>1</sup> Ai veicoli che all’entrata in vigore della modifica del 17 marzo 2023 sono equipaggiati con un apparecchio di rilevazione precedente si applica il diritto anteriore. A partire al più tardi dal 1° gennaio 2025 per tali veicoli occorre ricorrere al servizio del fornitore incaricato o di un fornitore autorizzato secondo il nuovo diritto.
 
@@ -360,48 +362,50 @@ Sono considerate infrazioni fiscali:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^41] <br>art. 11 cpv. 2: 1° febbraio 2000[^42]<br>art. 23: 1° aprile 2000[^43]
+Data dell’entrata in vigore: 1° gennaio 2001[^43] <br>art. 11 cpv. 2: 1° febbraio 2000[^44]<br>art. 23: 1° aprile 2000[^45]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^2]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^3]: FF 1996 V 407
-[^4]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^5]: Abrogata dal n. I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^6]: Abrogato dal n. I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^4]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^5]: Abrogata dalla cifra I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^6]: Abrogato dalla cifra I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^7]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
-[^8]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^9]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^10]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^8]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^9]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^10]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^11]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
-[^12]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^13]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^14]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^15]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^16]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^17]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^12]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^13]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^14]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^15]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^16]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^17]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^18]: RS 631.0
 [^19]: Nuovo testo giusta l’all. n. 11 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^20]: RS 281.1
-[^21]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, (RU 2008 765; FF 2006 8743). Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^21]: Introdotto dalla cifra I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, (RU 2008 765; FF 2006 8743). Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^22]: RS 313.0
-[^23]: Introdotta dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^24]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^25]: [CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
-[^26]: Introdotto dall’all. n. II 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^27]: RS 725.116.2
-[^28]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^29]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^30]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^31]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^32]: Nuovo testo giusta il n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^33]: RS 313.0
-[^34]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^35]: Nuovo testo giusta l’all. n. 56 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^36]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^37]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
-[^38]: [RU 1994 2509; 1995 4425 all. 1 n. II 12; 1998 1796 art. 1 n. 19; 1999 1750, 3385]
-[^39]: Abrogato dal n. I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^40]: Introdotto dal n. I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^41]: O del 6 mar. 2000 (RU 2000 1169).
-[^42]: DCF del 23 dic. 1999.
+[^23]: Introdotta dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^24]: Introdotto dall’all. cifra II n. 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^25]: RS 742.140
+[^26]: Nuovo testo giusta la cifra II della LF del 30 set. 2024, in vigore dal 1° mar. 2025 (RU 2025 104; FF 2023 2204)
+[^27]: Introdotto dalla cifra II della LF del 30 set. 2024, in vigore dal 1° mar. 2025 (RU 2025 104; FF 2023 2204)
+[^28]: Introdotto dall’all. cifra II n. 3 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^29]: RS 725.116.2
+[^30]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^31]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^32]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^33]: Abrogato dalla cifra I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^34]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^35]: RS 313.0
+[^36]: Nuovo testo giusta la cifra I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^37]: Nuovo testo giusta l’all. n. 56 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^38]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^39]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
+[^40]: [RU 1994 2509; 1995 4425 all. 1 cifra II n. 12; 1998 1796 art. 1 n. 19; 1999 1750, 3385]
+[^41]: Abrogato dalla cifra I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
+[^42]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^43]: O del 6 mar. 2000 (RU 2000 1169).
+[^44]: DCF del 23 dic. 1999.
+[^45]: O del 6 mar. 2000 (RU 2000 1169).
