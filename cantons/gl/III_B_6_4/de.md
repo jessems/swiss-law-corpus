@@ -1,33 +1,33 @@
 ---
 jurisdiction: "GL"
 number: "III B/6/4"
-title: "Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung"
+title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2020-10-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/6/4/versions/2189/show_as_json"
+version: "2025-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/6/4/versions/2530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7217"
 format: "lexwork"
 ---
 
 III B/6/4
 
-Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung
+Verordnung über die Führung des Grundbuchs mittels Informatik \*
 
-Vom 31.10.2000 (Stand 01.10.2020)
+Vom 31.10.2000 (Stand 01.03.2025)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 250 Absatz 3 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches,[^1]
+gestützt auf Artikel 250 Absatz 3 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches,[^1] \*
 
 beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Diese Verordnung regelt die Führung des Grundbuchs mit elektronischer Datenverarbeitung im Rahmen der bundesrechtlichen Bestimmungen.
+<sup>1</sup> Diese Verordnung regelt die Führung des Grundbuchs mittels Informatik im Rahmen der bundesrechtlichen Bestimmungen. \*
 
 ###### Art. 2 Datensicherheit und Datenschutz
 
-<sup>1</sup> Das Grundbuchamt stellt die Daten des EDV-Grundbuchs durch geeignete technische Vorkehren sicher und schützt sie vor Zerstörung sowie vor unberechtigtem Zugriff.
+<sup>1</sup> Das Grundbuchamt stellt die Daten des informatisierten Grundbuchs durch geeignete technische Vorkehren sicher und schützt sie vor Zerstörung sowie vor unberechtigtem Zugriff. \*
 
 <sup>2</sup> Der Regierungsrat erlässt ein Konzept über Datensicherheit und Datenschutz.
 
@@ -58,21 +58,27 @@ beschliesst:
 
 <sup>1</sup> Im Hauptbuch darf nebst den bundesrechtlich vorgesehenen Personendaten auch der Allianzname geführt werden. Weitere Personendaten, die aus den Anmeldungsbelegen hervorgehen, dürfen in einem Hilfsregister elektronisch gespeichert werden.
 
+###### Art. 4a \* Datenbearbeitung
+
+<sup>1</sup> Die Verknüpfung der Software des Grundbuches mit der kantonalen Datenplattform der Einwohnerregister zur Erfassung und Aktualisierung der Daten mittels automatischem Zugriffs- und Abgleichverfahren ist zulässig.
+
+<sup>2</sup> Der automatische Zugriff und Abgleich umfasst die Personendaten der Merkmalsgruppen 1–4 und 6 gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^3].
+
 ###### Art. 5 Aufnahme von Grundstücken
 
-<sup>1</sup> Miteigentumsanteile von Ehegatten sowie Autoabstellplätze im Miteigentum und dergleichen können ohne Verselbstständigung der Anteile ins EDV-Grundbuch aufgenommen werden.
+<sup>1</sup> Miteigentumsanteile von Ehegatten sowie Autoabstellplätze im Miteigentum und dergleichen können ohne Verselbstständigung der Anteile ins informatisierte Grundbuch aufgenommen werden. \*
 
 ###### Art. 6 Dienstbarkeiten
 
-<sup>1</sup> Bei der Übernahme der Daten von Dienstbarkeiten ins EDV-Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen Datenverarbeitung angepasst.
+<sup>1</sup> Bei der Übernahme der Daten von Dienstbarkeiten ins informatisierte Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen Datenverarbeitung angepasst. \*
 
-###### Art. 7 Übergang zum EDV-Grundbuch
+###### Art. 7 Übergang zum informatisierten Grundbuch \*
 
-<sup>1</sup> Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mit elektronischer Datenverarbeitung, wenn das vom Kanton gewählte EDV-Programm Gewähr für fachgerechte Anwendung des EDV-Grundbuchs sowie Datensicherheit und Datenschutz bietet.
+<sup>1</sup> Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mittels Informatik, wenn die vom Kanton gewählte Software Gewähr für fachgerechte Anwendung des informatisierten Grundbuchs sowie Datensicherheit und Datenschutz bietet. \*
 
 ###### Art. 8 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt mit der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement in Kraft.[^3]
+<sup>1</sup> Diese Verordnung tritt mit der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement in Kraft.[^4]
 
 SBE VII/8 355
 
@@ -85,17 +91,36 @@ SBE VII/8 355
 | 08.09.2020 | 01.10.2020 | Art. 3 Abs. 1a | eingefügt | SBE 2020 34 |
 | 08.09.2020 | 01.10.2020 | Art. 3 Abs. 2a | eingefügt | SBE 2020 34 |
 | 08.09.2020 | 01.10.2020 | Art. 3 Abs. 3 | geändert | SBE 2020 34 |
+| 11.02.2025 | 01.03.2025 | Erlasstitel | geändert | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Ingress | geändert | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 1 Abs. 1 | geändert | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 2 Abs. 1 | geändert | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 4a | eingefügt | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 5 Abs. 1 | geändert | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 6 Abs. 1 | geändert | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 7 | Sachüberschrift geänd. | SBE 2025 2 |
+| 11.02.2025 | 01.03.2025 | Art. 7 Abs. 1 | geändert | SBE 2025 2 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.10.2000 | 20.02.2001 | Erstfassung | SBE VII/8 355 |
+| Erlasstitel | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
+| Ingress | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
+| Art. 1 Abs. 1 | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
+| Art. 2 Abs. 1 | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
 | Art. 3 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 342 |
 | Art. 3 Abs. 1a | 08.09.2020 | 01.10.2020 | eingefügt | SBE 2020 34 |
 | Art. 3 Abs. 2a | 08.09.2020 | 01.10.2020 | eingefügt | SBE 2020 34 |
 | Art. 3 Abs. 3 | 08.09.2020 | 01.10.2020 | geändert | SBE 2020 34 |
+| Art. 4a | 11.02.2025 | 01.03.2025 | eingefügt | SBE 2025 2 |
+| Art. 5 Abs. 1 | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
+| Art. 6 Abs. 1 | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
+| Art. 7 | 11.02.2025 | 01.03.2025 | Sachüberschrift geänd. | SBE 2025 2 |
+| Art. 7 Abs. 1 | 11.02.2025 | 01.03.2025 | geändert | SBE 2025 2 |
 
 [^1]: GS III B/1/1
 [^2]: SR 211.432.1
-[^3]: Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 20. Februar 2001
+[^3]: GS I C/21/3
+[^4]: Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 20. Februar 2001
