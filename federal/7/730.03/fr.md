@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'encouragement de la production d'électricité issue d'énergies renouvelables (OEneR)"
 short: "OEneR"
 lang: "fr"
-version: "2025-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250123/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250123-fr-xml.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement de la production d’électricité issue d�
 
 (OEneR)
 
-du 1<sup>er</sup> novembre 2017 (État le 23 janvier 2025)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> mars 2025)
 
 Le Conseil fédéral suisse,
 
@@ -3584,34 +3584,7 @@ Annexe 3
 ## 3 Dérogation au ch. 5 de l’annexe 1 OApEl
 
 - 3.1 L’effet de levier résulte de la part au capital total, qui se monte respectivement à 50 % pour les fonds propres et à 50 % pour les fonds étrangers.
-- 3.2 Le bêta *unlevered* est déterminé sur la base d’un groupe d’entreprises européennes comparables (*Peer Group*) d’approvisionnement en énergie. Les valeurs bêta du groupe d’entreprises sont établies sur une base hebdomadaire sur une période de deux ans. Le groupe d’entreprises fait chaque année l’objet d’une vérification et, si possible, d’une amélioration. Si les données du marché financier disponibles ne permettent pas de former un groupe d’entreprises pour certaines technologies, le bêta est déterminé sur la base d’une enquête menée auprès de plusieurs spécialistes afin d’évaluer les risques relatifs liés aux investissements dans la technologie concernée.
-- 3.3
-  Les valeurs forfaitaires suivantes s’appliquent au bêta *unlevered*:
-  - a. moins de 0,25 0,2
-  - b. de 0,25 à moins de 0,35 0,3
-  - c. de 0,35 à moins de 0,45 0,4
-  - d. de 0,45 à moins de 0,55 0,5
-  - e. de 0,55 à moins de 0,65 0,6
-  - f. de 0,65 à moins de 0,75 0,7
-  - g. de 0,75 à moins de 0,85 0,8
-  - h. 0,85 ou plus 0,9
-- 3.4 Les valeurs limites à prendre en compte pour ce paramètre sont les suivantes: 0,25, 0,35, 0,45, 0,55, 0,65, 0,75 et 0,85.
-
-## 4 Dérogation au ch. 7 de l’annexe 1 OApEl
-
-- 4.1
-  Les valeurs forfaitaires suivantes s’appliquent à la prime de risque d’insolvabilité (frais d’émission et frais d’acquisition y compris):
-  - a. moins de 0,625 % 0,50 %
-  - b. de 0,625 à moins de 0,875 % 0,75 %
-  - c. de 0,875 à moins de 1,125 % 1,00 %
-  - d. de 1,125 à moins de 1,375 % 1,25 %
-  - e. de 1,375 à moins de 1,625 % 1,50 %
-  - f. de 1,625 à moins de 1,875 % 1,75 %
-  - g. de 1,875 à moins de 2,125 % 2,00 %
-  - h. de 2,125 à moins de 2,375 % 2,25 %
-  - i. de 2,375 à moins de 2,625 % 2,50 %
-  - j. 2,625 % ou plus 2,75 %
-- 4.2 Les valeurs limites à prendre en compte pour ce paramètre sont les suivantes: 0,625 %, 0,875 %, 1,125 %, 1,375 %, 1,625 %, 1,875 %, 2,125 %, 2,375 % et 2,625 %.
+- 3.2 Le *unlevered beta* est déterminé sur la base d’entreprises européennes comparables (peer group) d’approvisionnement en énergie. Le groupe d’entreprises fait chaque année l’objet d’une vérification et, si possible, d’une amélioration. Si les données du marché financier disponibles ne permettent pas de former un groupe d’entreprises pour certaines technologies, le bêta est déterminé sur la base d’une enquête menée auprès de plusieurs spécialistes afin d’évaluer les risques relatifs liés aux investissements dans la technologie concernée.
 
 Annexe 4
 

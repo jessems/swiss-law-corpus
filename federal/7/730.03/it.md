@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn)"
 short: "OPEn"
 lang: "it"
-version: "2025-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250123/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250123-it-xml.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione della produzione di elettricità generata<br>a par
 
 (Ordinanza sulla promozione dell’energia, OPEn)
 
-del 1° novembre 2017 (Stato 23 gennaio 2025)
+del 1° novembre 2017 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -3587,34 +3587,7 @@ Allegato 3
 ## 3 Deroga al numero 5 allegato 1 OAEl
 
 - 3.1 Il coefficiente di leva finanziaria corrisponde a una quota del capitale complessivo pari al 50 per cento per il capitale proprio e al 50 per cento per il capitale di terzi.
-- 3.2 Il beta unlevered viene rilevato con l’aiuto di un «peer group» da imprese di approvvigionamento elettrico europee paragonabili. I valori beta del «peer group» vengono rilevati settimanalmente su un arco di tempo di due anni. Il «peer group» viene verificato ogni anno e se possibile migliorato. Se per determinate tecnologie non si può costituire un peer group sulla scorta dei dati del mercato di capitale, il beta viene determinato grazie a un’inchiesta svolta presso numerosi esperti del settore per valutare i pertinenti rischi degli investimenti in tale tecnologia.
-- 3.3
-  Al beta unlevered si applicano i seguenti valori forfettari:
-  - a. minore di 0,25 0,2
-  - b. uguale o maggiore di 0,25 e minore di 0,35 0,3
-  - c. uguale o maggiore di 0,35 e minore di 0,45 0,4
-  - d. uguale o maggiore di 0,45 e minore di 0,55 0,5
-  - e. uguale o maggiore di 0,55 e minore di 0,65 0,6
-  - f. uguale o maggiore di 0,65 e minore di 0,75 0,7
-  - g. uguale o maggiore di 0,75 e minore di 0,85 0,8
-  - h. uguale o maggiore di 0,85 0,9
-- 3.4 I valori limite il cui superamento, in senso positivo o negativo, deve essere preso in considerazione sono: 0,25, 0,35, 0,45, 0,55, 0,65, 0,75 e 0,85.
-
-## 4 Deroga al numero 7 allegato 1 OAEl
-
-- 4.1
-  Alla somma del supplemento di solvibilità e dei costi di emissione e di acquisizione si applicano i seguenti valori forfettari:
-  - a. minore dello 0,625 per cento 0,50 per cento
-  - b. uguale o maggiore dello 0,625 e minore dello 0,875 per cento 0,75 per cento
-  - c. uguale o maggiore dello 0,875 e minore dell’1,125 per cento 1,00 per cento
-  - d. uguale o maggiore dell’1,125 e minore dell’1,375 per cento 1,25 per cento
-  - e. uguale o maggiore dell’1,375 e minore dell’1,625 per cento 1,50 per cento
-  - f. uguale o maggiore dell’1,625 e minore dell’1,875 per cento 1,75 per cento
-  - g. uguale o maggiore dell’1,875 e minore del 2,125 per cento 2,00 per cento
-  - h. uguale o maggiore del 2,125 e minore del 2,375 per cento 2,25 per cento
-  - i. uguale o maggiore del 2,375 e minore del 2,625 per cento 2,50 per cento
-  - j. uguale o maggiore del 2,625 per cento 2,75 per cento
-- 4.2 I valori limite il cui superamento, in senso positivo o negativo, deve essere preso in considerazione sono 0,625, 0,875, 1,125, 1,375, 1,625, 1,875, 2,125, 2,375 e 2,625 per cento.
+- 3.2 L’unlevered beta è determinato sulla base di un gruppo di imprese di approvvigionamento energetico europee comparabili (peer group). Il peer group viene verificato ogni anno e se possibile migliorato. Se i dati disponibili del mercato dei capitali non consentono di costituire un peer group per determinate tecnologie, il beta viene determinato grazie a un’inchiesta svolta presso numerosi esperti del settore per valutare i pertinenti rischi degli investimenti in tale tecnologia.
 
 Allegato 4
 
