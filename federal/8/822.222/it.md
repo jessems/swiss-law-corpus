@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Ordinanza del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti (OLR 2)"
 short: "OLR 2"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20190201/it/xml/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20190201-it-xml-6.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20250301-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla durata del lavoro e del riposo dei conducenti professionali 
 
 (OLR2)[^1]
 
-del 6 maggio 1981 (Stato 1° febbraio 2019)
+del 6 maggio 1981 (Stato 1° marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -83,13 +83,14 @@ La presente ordinanza non è applicabile ai conducenti che eseguono trasporti pr
 - a.[^27] con veicoli equipaggiati per compiti sanitari secondo la norma SN EN 1789[^28];
 - b. con veicoli con una velocità massima, per tipo di costruzione, non superiore ai 30 km/h;
 - c. disabili, scolari e operai;
-- d. per i quali il prezzo del trasporto è incluso in altre prestazioni e il tragitto non superi i 50 km.[^29]
+- d. per i quali il prezzo del trasporto è incluso in altre prestazioni e il tragitto non superi i 50 km;
+- e.[^29] con veicoli senza conducente, se questi sono guidati con strumenti diversi rispetto ai comandi convenzionali.[^30]
 
-<sup>2</sup> ...[^30]
+<sup>2</sup> ...[^31]
 
-<sup>3</sup> Se è effettuata una corsa privata con un veicolo giusta l’articolo 3 capoverso 1, sono applicabili soltanto gli articoli 15–16*a* e 23.[^31]
+<sup>3</sup> Se è effettuata una corsa privata con un veicolo giusta l’articolo 3 capoverso 1, sono applicabili soltanto gli articoli 15–16*a* e 23.[^32]
 
-<sup>4</sup> La presente ordinanza non si applica ai conducenti sottoposti alla legislazione federale sul lavoro nelle imprese di trasporti pubblici[^32] che effettuano solo trasporti retti da detta legislazione. Se essa si applica soltanto a una parte della loro attività professionale, l’insieme di quest’attività non deve tuttavia superare i limiti fissati dalla presente ordinanza. I mezzi di controllo (art. 14) devono essere utilizzati per l’insieme dell’attività professionale.
+<sup>4</sup> La presente ordinanza non si applica ai conducenti sottoposti alla legislazione federale sul lavoro nelle imprese di trasporti pubblici[^33] che effettuano solo trasporti retti da detta legislazione. Se essa si applica soltanto a una parte della loro attività professionale, l’insieme di quest’attività non deve tuttavia superare i limiti fissati dalla presente ordinanza. I mezzi di controllo (art. 14) devono essere utilizzati per l’insieme dell’attività professionale.
 
 # Capo 3: Durata del lavoro, della guida e del riposo
 
@@ -97,7 +98,7 @@ La presente ordinanza non è applicabile ai conducenti che eseguono trasporti pr
 
 <sup>1</sup> La durata massima della settimana lavorativa comporta per il lavoratore 48 ore, nelle imprese di tassì 53 ore.
 
-<sup>2</sup> ...[^33]
+<sup>2</sup> ...[^34]
 
 <sup>3</sup> I lavoratori che operano a squadre devono cambiare di squadra almeno una volta ogni 6 settimane, purché essi non abbiano approvato espressamente un’altra regolamentazione.
 
@@ -107,17 +108,17 @@ La presente ordinanza non è applicabile ai conducenti che eseguono trasporti pr
 
 <sup>2</sup> Se un lavoratore effettua in una settimana più di quattro ore straordinarie, il suo datore di lavoro deve annunciarlo all’autorità d’esecuzione, in un rapporto trimestrale da presentare entro i 14 giorni che seguono la fine del trimestre.
 
-<sup>3</sup> Il lavoro straordinario può essere compensato sia con un supplemento salariale ai sensi del Codice delle obbligazioni[^34], sia con tempo libero almeno della stessa durata. Una tale compensazione deve aver luogo entro tre mesi, a meno che il datore di lavoro e il lavoratore non abbiano convenuto un termine più lungo; questo termine non può in alcun caso superare i 12 mesi.
+<sup>3</sup> Il lavoro straordinario può essere compensato sia con un supplemento salariale ai sensi del Codice delle obbligazioni[^35], sia con tempo libero almeno della stessa durata. Una tale compensazione deve aver luogo entro tre mesi, a meno che il datore di lavoro e il lavoratore non abbiano convenuto un termine più lungo; questo termine non può in alcun caso superare i 12 mesi.
 
 ###### Art. 7 Durata massima di guida giornaliera e settimanale
 
-<sup>1</sup> La durata di guida entro due periodi consecutivi di riposo quotidiano (art. 9) non deve superare 9 ore. ...[^35]
+<sup>1</sup> La durata di guida entro due periodi consecutivi di riposo quotidiano (art. 9) non deve superare 9 ore. ...[^36]
 
 <sup>2</sup> La durata della guida nel corso di una settimana deve essere al massimo di 45 ore.
 
 <sup>3</sup> Anche nel caso di lavoro straordinario (art. 6), la durata giornaliera e settimanale massima della guida non deve essere superata.
 
-###### Art. 8[^36] Pause
+###### Art. 8[^37] Pause
 
 <sup>1</sup> Dopo una guida di 4 ore e mezzo il conducente deve osservare una pausa di almeno 45 minuti nella misura in cui non inizia, immediatamente dopo, un periodo di riposo quotidiano o un giorno di riposo settimanale. Se il conducente osserva la pausa prima dello scadere delle 4 ore e mezzo di guida, sono sufficienti una pausa di 30 minuti oppure due pause di 20 minuti ciascuna. Durante le pause il conducente deve astenersi dalla guida di un veicolo.
 
@@ -135,7 +136,7 @@ Le pause di lavoro vanno osservate come segue:
 
 ###### Art. 9 Riposo quotidiano
 
-<sup>1</sup> In ogni momento della sua attività professionale, il conducente deve aver beneficiato di un periodo di riposo di 11 ore consecutive nelle precedenti 24 ore. Questo riposo può essere portato tre volte per settimana a 9 ore.[^37]
+<sup>1</sup> In ogni momento della sua attività professionale, il conducente deve aver beneficiato di un periodo di riposo di 11 ore consecutive nelle precedenti 24 ore. Questo riposo può essere portato tre volte per settimana a 9 ore.[^38]
 
 <sup>2</sup>
 
@@ -143,17 +144,17 @@ Nel corso di 24 ore il conducente può suddividere il riposo quotidiano in tre p
 
 - a. uno dei periodi comporti almeno 8 ore;
 - b. nessuno dei periodi comporti meno di un ora, e
-- c. il riposo comporti in totale almeno 12 ore.[^38]
+- c. il riposo comporti in totale almeno 12 ore.[^39]
 
 <sup>3</sup> Durante il riposo quotidiano il conducente non deve esercitare alcuna attività professionale.
 
-###### Art. 10[^39]
+###### Art. 10[^40]
 
 ###### Art. 11 Riposo settimanale
 
 <sup>1</sup> Ogni settimana, il lavoratore deve osservare un giorno di riposo di almeno 24 ore consecutive. Il riposo quotidiano (art. 9) deve precedere o seguire immediatamente il riposo settimanale. Eccetto nei casi previsti al capoverso 2, il giorno di riposo settimanale deve coincidere con una domenica o con un giorno festivo; il lavoratore deve poterlo trascorrere a domicilio.
 
-<sup>2</sup> Il datore di lavoro è tenuto ad accordare annualmente, ai lavoratori che devono prestare servizio di domenica, almeno 20 giorni di riposo coincidenti con una domenica o un giorno festivo.[^40] Il riposo di 24 ore destinato a compensare il lavoro domenicale deve essere accordato durante uno dei 6 giorni feriali che immediatamente precedono o seguono la domenica lavorativa; esso non deve cominciare dopo le 06.00 e terminare prima delle 20.00. Tra due giorni di riposo devono esserci al massimo 12 giorni lavorativi.
+<sup>2</sup> Il datore di lavoro è tenuto ad accordare annualmente, ai lavoratori che devono prestare servizio di domenica, almeno 20 giorni di riposo coincidenti con una domenica o un giorno festivo.[^41] Il riposo di 24 ore destinato a compensare il lavoro domenicale deve essere accordato durante uno dei 6 giorni feriali che immediatamente precedono o seguono la domenica lavorativa; esso non deve cominciare dopo le 06.00 e terminare prima delle 20.00. Tra due giorni di riposo devono esserci al massimo 12 giorni lavorativi.
 
 <sup>3</sup> Il giorno di riposo è ritenuto coincidere con una domenica o un giorno festivo se, delle 24 ore consecutive, almeno 18 cadono in una domenica o un giorno festivo.
 
@@ -163,7 +164,7 @@ Nel corso di 24 ore il conducente può suddividere il riposo quotidiano in tre p
 
 ###### Art. 12 Semigiornata libera settimanale
 
-<sup>1</sup> Il lavoratore la cui durata del lavoro è ripartita su più di 5 mattine e pomeriggi[^41] della settimana ha diritto, oltre al giorno di riposo settimanale, a una semigiornata libera per settimana.
+<sup>1</sup> Il lavoratore la cui durata del lavoro è ripartita su più di 5 mattine e pomeriggi[^42] della settimana ha diritto, oltre al giorno di riposo settimanale, a una semigiornata libera per settimana.
 
 <sup>2</sup> Il lavoratore d’accordo con il datore di lavoro può ritirare in una sola volta le semigiornate risultanti da quattro settimane consecutive di lavoro, purché il differimento di queste semigiornate libere non implichi un sorpasso della durata massima del lavoro fissata negli articoli 5 e 6; i giorni di libero devono essere presi nel corso dello stesso periodo di quattro settimane.
 
@@ -179,7 +180,7 @@ Nel corso di 24 ore il conducente può suddividere il riposo quotidiano in tre p
 
 Per controllare se la durata del lavoro, della guida e del riposo sia stata osservata (art. 5–12), bisogna basarsi soprattutto:
 
-- a.[^42] sulle indicazioni registrate dal tachigrafo[^43] (art. 15–16*a*);
+- a.[^43] sulle indicazioni registrate dal tachigrafo[^44] (art. 15–16*a*);
 - b. sulle iscrizioni fatte nel libretto di lavoro (art. 17 e 18), nei rapporti giornalieri ad uso interno delle aziende (art. 19 cpv. 1) o nelle carte di lavoro (art. 25 cpv. 4);
 - c. sulle iscrizioni figuranti nel registro della durata del lavoro, della guida e del riposo (art. 21).
 
@@ -187,7 +188,7 @@ Per controllare se la durata del lavoro, della guida e del riposo sia stata osse
 
 <sup>1</sup> Fin tanto che il conducente si trova nel veicolo o in prossimità di esso, egli deve sempre tenere il tachigrafo in funzione durante la sua attività professionale e servirsene in maniera tale che la durata della guida e degli altri lavori nonché le pause siano correttamente indicate ed appaiano visibili per ogni singolo conducente senza che sorgano dubbi.
 
-<sup>2</sup> Se sono effettuate corse di carattere privato con il veicolo, il tachigrafo deve essere mantenuto continuamente in funzione; bisogna scegliere la posizione «Pausa» (posizione «0» o il simbolo «sedia»). Se la posizione «Pausa» non consente una distinzione univoca tra corse di carattere privato e corse professionali, il conducente tiene un controllo permanente delle corse private effettuate.[^44]
+<sup>2</sup> Se sono effettuate corse di carattere privato con il veicolo, il tachigrafo deve essere mantenuto continuamente in funzione; bisogna scegliere la posizione «Pausa» (posizione «0» o il simbolo «sedia»). Se la posizione «Pausa» non consente una distinzione univoca tra corse di carattere privato e corse professionali, il conducente tiene un controllo permanente delle corse private effettuate.[^45]
 
 <sup>3</sup> Su domanda delle autorità d’esecuzione, il conducente deve aprire il tachigrafo e fornire le informazioni necessarie. Egli può aprirlo durante la corsa per controllare il suo funzionamento, ma al massimo una volta al giorno.
 
@@ -195,7 +196,7 @@ Per controllare se la durata del lavoro, della guida e del riposo sia stata osse
 
 <sup>1</sup> Il conducente deve prendersi un numero sufficiente di dischi di riserva rispettivamente di blocchetti settimanali, adatti per il tachigrafo; se il giorno precedente era un giorno feriale, egli deve pure portarsi seco il disco contenente le iscrizioni di quel giorno o una copia di esso. Possono essere adoperati soltanto dischi omologati, autorizzati per l’apparecchio montato nel veicolo. Il conducente deve conservare accuratamente i dischi.
 
-<sup>2</sup> Il conducente deve utilizzare non più di un disco per veicolo e per giorno; ogni disco deve essere utilizzato una sola volta. Se più di due conducenti assolvono la totalità del loro lavoro quotidiano sullo stesso veicolo equipaggiato di un tachigrafo che serve alla registrazione giornaliera (lavoro a turni), l’autorità di esecuzione può permettere a ogni conducente di utilizzare un disco individuale, a condizione che la totalità del lavoro quotidiano compiuto dal conducente vi sia registrata e che ciò permetta un controllo più efficace. La validità del permesso è limitata a un anno; all’USTRA[^45] si deve inviare una copia di questo permesso. In casi particolari, esso può autorizzare altre eccezioni.
+<sup>2</sup> Il conducente deve utilizzare non più di un disco per veicolo e per giorno; ogni disco deve essere utilizzato una sola volta. Se più di due conducenti assolvono la totalità del loro lavoro quotidiano sullo stesso veicolo equipaggiato di un tachigrafo che serve alla registrazione giornaliera (lavoro a turni), l’autorità di esecuzione può permettere a ogni conducente di utilizzare un disco individuale, a condizione che la totalità del lavoro quotidiano compiuto dal conducente vi sia registrata e che ciò permetta un controllo più efficace. La validità del permesso è limitata a un anno; all’USTRA[^46] si deve inviare una copia di questo permesso. In casi particolari, esso può autorizzare altre eccezioni.
 
 <sup>3</sup> Ogni giorno, al momento di prendere in consegna il veicolo, il conducente deve iscrivere in maniera ben visibile, sul disco del tachigrafo che serve alla registrazione giornaliera, il suo nome e quello dell’eventuale secondo conducente, inoltre la data, il numero delle targhe del veicolo e il chilometraggio all’inizio della corsa. Al più tardi alla fine del lavoro, egli deve annotare il nuovo chilometraggio e il totale dei chilometri percorsi; se vi è stato un cambiamento d’autista, si dovrà rettificare l’iscrizione dei nomi.
 
@@ -205,21 +206,21 @@ Per controllare se la durata del lavoro, della guida e del riposo sia stata osse
 
 <sup>6</sup> Se il veicolo viene guidato lo stesso giorno da più di due conducenti, gli altri conducenti devono iscrivere il loro nome, a seconda che abbiano utilizzato la posizione «1» o «2» del tachigrafo, accanto al nome del conducente 1 o 2; essi possono pure iscrivere il loro nome, seguito dalla concernente indicazione «1» o «2», nel campo non rimasto impresso.
 
-<sup>6bis</sup> ...[^46]
+<sup>6bis</sup> ...[^47]
 
 <sup>7</sup> Le iscrizioni facoltative non devono rendere difficile la lettura del disco.
 
 <sup>8</sup> I dischi e le serie di dischi adoperati devono essere consegnati al datore di lavoro al più tardi il primo giorno di lavoro della settimana successiva e, nel caso di viaggi all’estero, dopo il ritorno in Svizzera. Ogni serie di dischi dovrà essere agganciata assieme. I dischi e le serie di dischi devono essere classificati e conservati in ordine cronologico, per veicolo (art. 23 cpv. 3).
 
-###### Art. 16a[^47] Tachigrafo secondo l’articolo 100 capoversi 2–4 OETV
+###### Art. 16a[^48] Tachigrafo secondo l’articolo 100 capoversi 2–4 OETV
 
-Se il veicolo è equipaggiato di un tachigrafo secondo l’articolo 100 capoversi 2–4 OETV[^48] oppure di un tachigrafo riconosciuto equivalente dal Consiglio federale (art. 222 cpv. 9 lett. c secondo per. OETV), in luogo degli articoli 14, 15 capoversi 1 e 3, 16, 17, 18, 23 e 28 capoverso 2 della presente ordinanza, si applicano gli articoli <br>13–15, 16*a*, 18, 21 capoverso 2 e 24 capoversi 3–5 OLR 1[^49].
+Se il veicolo è equipaggiato di un tachigrafo secondo l’articolo 100 capoversi 2–4 OETV[^49] oppure di un tachigrafo riconosciuto equivalente dal Consiglio federale (art. 222 cpv. 9 lett. c secondo per. OETV), in luogo degli articoli 14, 15 capoversi 1 e 3, 16, 17, 18, 23 e 28 capoverso 2 della presente ordinanza, si applicano gli articoli <br>13–15, 16*a*, 18, 21 capoverso 2 e 24 capoversi 3–5 OLR 1[^50].
 
 ###### Art. 17 Libretto di lavoro
 
 <sup>1</sup> Il conducente deve sempre prender seco durante ogni corsa un libretto di lavoro ch’egli presenterà su richiesta all’autorità d’esecuzione e lo compilerà con scrittura leggibile e indelebile.
 
-<sup>2</sup> Il libretto di lavoro contiene fogli settimanali e fogli quotidiani sui quali il conducente iscrive a mano le indicazioni concernenti la durata del lavoro, della guida e del riposo necessari per i controlli. L’USTRA decide sul contenuto, sulla presentazione e sulle dimensioni del libretto di lavoro. L’Ufficio federale delle costruzioni e della logistica[^50] lo fa stampare e lo mette a disposizione dei Cantoni al prezzo di costo.
+<sup>2</sup> Il libretto di lavoro contiene fogli settimanali e fogli quotidiani sui quali il conducente iscrive a mano le indicazioni concernenti la durata del lavoro, della guida e del riposo necessari per i controlli. L’USTRA decide sul contenuto, sulla presentazione e sulle dimensioni del libretto di lavoro. L’Ufficio federale delle costruzioni e della logistica[^51] lo fa stampare e lo mette a disposizione dei Cantoni al prezzo di costo.
 
 <sup>3</sup> Il conducente può utilizzare soltanto un libretto di lavoro alla volta, anche se è al servizio di più di un datore di lavoro. Il libretto di lavoro è personale e non trasferibile.
 
@@ -301,7 +302,7 @@ Ricorrendo ai mezzi disponibili, quali i dischi e le serie di dischi settimanali
 
 <sup>4</sup> Per i conducenti dispensati secondo l’articolo 19 capoverso 3 dal compilare il libretto di lavoro, il doppio della decisione di dispensa può sostituire il registro. Ogni eventuale superamento della durata settimanale del lavoro, fissata nella decisione, deve tuttavia essere annotato nel registro.
 
-<sup>5</sup> Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 3 deve contenere tutte le iscrizioni relative al penultimo mese. Per i conducenti che lavorano all’estero, il registro deve essere compilato appena essi sono rientrati in Svizzera.[^51]
+<sup>5</sup> Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 3 deve contenere tutte le iscrizioni relative al penultimo mese. Per i conducenti che lavorano all’estero, il registro deve essere compilato appena essi sono rientrati in Svizzera.[^52]
 
 <sup>6</sup> Il datore di lavoro che fa tenere il registro da terzi è responsabile dell’esattezza delle iscrizioni.
 
@@ -315,7 +316,7 @@ Ricorrendo ai mezzi disponibili, quali i dischi e le serie di dischi settimanali
 
 <sup>4</sup> Il datore di lavoro tiene un elenco comprendente i nomi dei conducenti, il loro indirizzo e la loro data di nascita nonché il numero dei loro libretti di lavoro.
 
-<sup>5</sup> Il datore di lavoro provvede affinché i dati personali dei conducenti raccolti in relazione all’esecuzione della presente ordinanza siano utilizzati unicamente ai fini di questa ordinanza e protetti da accessi non autorizzati.[^52]
+<sup>5</sup> Il datore di lavoro provvede affinché i dati personali dei conducenti raccolti in relazione all’esecuzione della presente ordinanza siano utilizzati unicamente ai fini di questa ordinanza e protetti da accessi non autorizzati.[^53]
 
 ###### Art. 23 Obbligo d’informazione
 
@@ -328,7 +329,7 @@ Ricorrendo ai mezzi disponibili, quali i dischi e le serie di dischi settimanali
 Il datore di lavoro e i conducenti indipendenti devono conservare durante due anni, presso la sede dell’azienda:
 
 - a. il registro della durata del lavoro, della guida e del riposo (art. 21);
-- b.[^53] i dischi e le serie di dischi settimanali del tachigrafo (art. 16 e 16*a*);
+- b.[^54] i dischi e le serie di dischi settimanali del tachigrafo (art. 16 e 16*a*);
 - c. i fogli settimanali e quotidiani del libretto di lavoro e i libretti di lavoro compilati (art. 18);
 - d. eventuali rapporti giornalieri ad uso interno dell’azienda (art. 19 cpv. 1), le carte di lavoro (art. 25 cpv. 4), i permessi (art. 16 cpv. 2) e le decisioni di dispensa (art. 19 cpv. 1 e 3).
 
@@ -336,7 +337,7 @@ Il datore di lavoro e i conducenti indipendenti devono conservare durante due an
 
 <sup>5</sup> I documenti devono essere presentati o inviati alle autorità d’esecuzione che ne facessero richiesta.
 
-###### Art. 24[^54]
+###### Art. 24[^55]
 
 # Capo 5: Disposizioni speciali
 
@@ -344,13 +345,13 @@ Il datore di lavoro e i conducenti indipendenti devono conservare durante due an
 
 <sup>1</sup> I Cantoni possono emanare, per i conducenti di tassì che esercitano la loro attività in agglomerazioni urbane, delle prescrizioni deroganti agli articoli 5, 6, 8, 9, 11, 12, 17, 18 e 21 e possono pure dichiarare che queste prescrizioni si applicano anche ai conducenti di tassì indipendenti. I Cantoni possono delegare questa competenza ai Comuni.
 
-<sup>2</sup> ...[^55]
+<sup>2</sup> ...[^56]
 
 <sup>3</sup> I Cantoni sorvegliano l’applicazione delle prescrizioni comunali.
 
-<sup>4</sup> I Cantoni possono prescrivere che i conducenti di tassì debbano riempire, al posto del libretto di lavoro (art. 17 e 18), carte di lavoro. Le carte di lavoro devono contenere le principali indicazioni previste nel libretto di lavoro.[^56]
+<sup>4</sup> I Cantoni possono prescrivere che i conducenti di tassì debbano riempire, al posto del libretto di lavoro (art. 17 e 18), carte di lavoro. Le carte di lavoro devono contenere le principali indicazioni previste nel libretto di lavoro.[^57]
 
-###### Art. 26[^57]
+###### Art. 26[^58]
 
 ###### Art. 27 Conducente a titolo accessorio
 
@@ -364,18 +365,18 @@ Il datore di lavoro e i conducenti indipendenti devono conservare durante due an
 
 ###### Art. 28 Disposizioni penali
 
-<sup>1</sup> Chiunque viola le disposizioni sulla durata del lavoro, della guida e del riposo (art. 5–13) è punito con la multa.[^58]
+<sup>1</sup> Chiunque viola le disposizioni sulla durata del lavoro, della guida e del riposo (art. 5–13) è punito con la multa.[^59]
 
 <sup>2</sup>
 
-È punito con la multa chiunque viola le disposizioni sul controllo (art. 15–23), in particolare chi:[^59]
+È punito con la multa chiunque viola le disposizioni sul controllo (art. 15–23), in particolare chi:[^60]
 
-- a.[^60] non fa uso dei mezzi di controllo oppure non li usa correttamente;
-- b.[^61] non mantiene il tachigrafo in funzione, lo adopera scorrettamente o falsifica le registrazioni;
-- c.[^62] fa iscrizioni inveritiere o incomplete su un documento di controllo, in particolare sul disco del tachigrafo, nel registro della durata del lavoro, della guida e del riposo, nel libretto di lavoro o nell’elenco di conducenti, oppure ne rende difficile la lettura;
-- d.[^63] ...
+- a.[^61] non fa uso dei mezzi di controllo oppure non li usa correttamente;
+- b.[^62] non mantiene il tachigrafo in funzione, lo adopera scorrettamente o falsifica le registrazioni;
+- c.[^63] fa iscrizioni inveritiere o incomplete su un documento di controllo, in particolare sul disco del tachigrafo, nel registro della durata del lavoro, della guida e del riposo, nel libretto di lavoro o nell’elenco di conducenti, oppure ne rende difficile la lettura;
+- d.[^64] ...
 
-<sup>3</sup> Chiunque contravviene agli obblighi o alle prescrizioni da osservare giusta le disposizioni speciali (art. 25 e 27) è punito con la multa.[^64]
+<sup>3</sup> Chiunque contravviene agli obblighi o alle prescrizioni da osservare giusta le disposizioni speciali (art. 25 e 27) è punito con la multa.[^65]
 
 <sup>4</sup> Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi della presente ordinanza oppure che non glielo impedisce, nei limiti delle sue possibilità, è passibile della stessa pena che il conducente. Il giudice può attenuare la pena per il lavoratore o esentarlo da una pena se le circostanze lo giustifichino.
 
@@ -393,17 +394,17 @@ L’autorità competente può ordinare provvedimenti amministrativi se una viola
 
 ###### Art. 31 Compiti dei Cantoni
 
-<sup>1</sup> I Cantoni applicano la presente ordinanza. Essi designano le autorità competenti per l’esecuzione.[^65]
+<sup>1</sup> I Cantoni applicano la presente ordinanza. Essi designano le autorità competenti per l’esecuzione.[^66]
 
-<sup>2</sup> Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto dall’ordinanza del 28 marzo 2007[^66] sul controllo della circolazione stradale.[^67]
+<sup>2</sup> Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto dall’ordinanza del 28 marzo 2007[^67] sul controllo della circolazione stradale.[^68]
 
-<sup>3</sup> ...[^68]
+<sup>3</sup> ...[^69]
 
 <sup>4</sup> L’autorità d’esecuzione stabilisce un elenco delle imprese aventi la loro sede sociale o una succursale nel Cantone e che utilizzano veicoli menzionati nell’articolo 3. Essa tiene una lista dei libretti di lavoro rilasciati a ogni azienda.
 
 <sup>5</sup> L’autorità d’esecuzione ha l’obbligo di esaminare le denunce per inosservanza alla presente ordinanza e, se risultano giustificate, di prendere i provvedimenti che si impongono. Se, in caso di denuncia, essa non interviene o prende provvedimenti insufficienti, l’autorità superiore e se necessario l’USTRA ne possono essere investiti.
 
-###### Art. 32[^69] Compiti della Confederazione
+###### Art. 32[^70] Compiti della Confederazione
 
 <sup>1</sup> L’USTRA esercita la sovrintendenza in materia di esecuzione della presente ordinanza da parte dei Cantoni; può impartire alle autorità d’esecuzione direttive in singoli casi e, per ragioni impellenti, autorizzare deroghe a singole disposizioni.
 
@@ -411,79 +412,80 @@ L’autorità competente può ordinare provvedimenti amministrativi se una viola
 
 ###### Art. 33 Abrogazione del diritto precedente
 
-L’ordinanza del 18 gennaio 1966[^70] sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
+L’ordinanza del 18 gennaio 1966[^71] sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
 
 ###### Art. 34 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1981.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^1]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
 [^2]: RS 741.01
-[^3]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^3]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
 [^4]: RS 822.221
 [^5]: RS 822.11
-[^6]: Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3909).
-[^7]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
-[^8]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^6]: Introdotto dalla cifra I dell’O del 29 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3909).
+[^7]: Nuovo testo giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^8]: Nuovo testo giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
 [^9]: RS 741.41
 [^10]: RS 741.31
-[^11]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
+[^11]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
 [^12]: RS 741.013
 [^13]: Nuova espr. giusta l’art. 1 n. 22 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
 [^14]: Nuova espr. giusta l’art. 1 n. 22 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
-[^15]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
-[^16]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
-[^17]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
-[^18]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^19]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
-[^20]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
+[^15]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
+[^16]: Nuovo testo giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^17]: Nuovo testo giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^18]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^19]: Nuovo testo giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^20]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
 [^21]: RS 821.221
-[^22]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1701).
-[^23]: Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^24]: Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^25]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^26]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1701).
-[^27]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337).
-[^28]: SN EN 1789, Rettungsdienstfahrzeuge und ihre Ausrüstung – Krankenkraftwagen, edizione SN EN 1789+2:2014. Questa norma può essere ottenuta a pagamento nella versione originale tedesca presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^29]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^30]: Abrogato dal n. I dell’O del 25 mar. 1998, con effetto dal 1° mag. 1998 (RU 1998 1188).
-[^31]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
-[^32]: RS 822.21, 822.211
-[^33]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^34]: RS 220
-[^35]: Per. abrogato dal n. I dell’O del 25 mar. 1998, con effetto dal 1° mag. 1998 (RU 1998 1188).
-[^36]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^37]: Nuovo testo del per. giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
-[^38]: Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
-[^39]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ott. 1995 (RU 1995 4028).
-[^40]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
-[^41]: RU 1981 1728
-[^42]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
-[^43]: Nuova espr. giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337). Di detta mod. é tenuto conto in tutto il presente testo
-[^44]: Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1701).
-[^45]: Nuova espressione giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909). Di detta mod. é tenuto conto in tutto il presente testo.
-[^46]: Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 4028). Abrogato dal n. I dell’O del 12 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4947).
-[^47]: Introdotto dal n. I dell’O del 12 ott. 2011 (RU 2011 4947). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337).
-[^48]: RS 741.41
-[^49]: RS 822.221
-[^50]: Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
-[^51]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
-[^52]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337).
-[^53]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
-[^54]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ott. 1995 (RU 1995 4028).
-[^55]: Abrogato dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1701).
-[^56]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
-[^57]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ott. 1995 (RU 1995 4028).
-[^58]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
-[^59]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
-[^60]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
-[^61]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
-[^62]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2193).
-[^63]: Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
-[^64]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
-[^65]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2193).
-[^66]: RS 741.013
-[^67]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2193).
-[^68]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
-[^69]: Nuovo testo giusta il n. 13 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, in vigore dal 1° gen. 2000 (RU 2000 243).
-[^70]: [RU 1966 39, 1969 811 art. 36 n. 2, 1973 949, 1975 375]
+[^22]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1701).
+[^23]: Introdotto dalla cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^24]: Introdotto dalla cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^25]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^26]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1701).
+[^27]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337).
+[^28]: SN EN 1789, Rettungsdienstfahrzeuge und ihre Ausrüstung – Krankenkraftwagen, edizione SN EN 1789+2:2014. Questa norma può essere ottenuta a pagamento nella versione originale tedesca presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^29]: Introdotta dall’all. n. 5 dell’O del 13 dic. 2024 sulla guida automatizzata, in vigore dal 1° mar. 2025 (RU 2025 50).
+[^30]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^31]: Abrogato dalla cifra I dell’O del 25 mar. 1998, con effetto dal 1° mag. 1998 (RU 1998 1188).
+[^32]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
+[^33]: RS 822.21, 822.211
+[^34]: Abrogato la cifra I dell’O del 25 mar. 1998, con effetto dal 1° mag. 1998 (RU 1998 1188).
+[^35]: RS 220
+[^36]: Per. abrogato dalla cifra I dell’O del 25 mar. 1998, con effetto dal 1° mag. 1998 (RU 1998 1188).
+[^37]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^38]: Nuovo testo del per. giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^39]: Nuovo testo giusta la cifra I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^40]: Abrogato dalla cifra I dell’O del 19 giu. 1995, con effetto dal 1° ott. 1995 (RU 1995 4028).
+[^41]: Nuovo testo giusta la cifra I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995 (RU 1995 4028).
+[^42]: RU 1981 1728
+[^43]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
+[^44]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337). Di detta mod. é tenuto conto in tutto il presente testo
+[^45]: Nuovo testo giusta la cifra I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1701).
+[^46]: Nuova espr. giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909). Di detta mod. é tenuto conto in tutto il presente testo.
+[^47]: Introdotto dalla cifra I dell’O del 19 giu. 1995 (RU 1995 4028). Abrogato dalla cifra I dell’O del 12 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4947).
+[^48]: Introdotto dalla cifra I dell’O del 12 ott. 2011 (RU 2011 4947). Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337).
+[^49]: RS 741.41
+[^50]: RS 822.221
+[^51]: Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
+[^52]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
+[^53]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 337).
+[^54]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
+[^55]: Abrogato dalla cifra I dell’O del 19 giu. 1995, con effetto dal 1° ott. 1995 (RU 1995 4028).
+[^56]: Abrogato dalla cifra I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1701).
+[^57]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
+[^58]: Abrogato dalla cifra I dell’O del 19 giu. 1995, con effetto dal 1° ott. 1995 (RU 1995 4028).
+[^59]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
+[^60]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
+[^61]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
+[^62]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
+[^63]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2193).
+[^64]: Abrogata dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
+[^65]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2193).
+[^66]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2193).
+[^67]: RS 741.013
+[^68]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2193).
+[^69]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
+[^70]: Nuovo testo giusta il n. 13 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, in vigore dal 1° gen. 2000 (RU 2000 243).
+[^71]: [RU 1966 39, 1969 811 art. 36 n. 2, 1973 949, 1975 375]
