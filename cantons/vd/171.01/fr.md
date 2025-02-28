@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2023-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/54172c01-b18d-4d6b-b380-12215da85cef/html"
+version: "2025-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7ba033de-e528-4cf8-95c7-f291edd5fa3a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "portal-html"
 ---
@@ -391,7 +391,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 36 Crédits supplémentaires au budget du Grand Conseil[^22]
 
-<sup>1</sup> Les dispositions de la loi sur les finances[^23] relatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
+<sup>1</sup> Les dispositions de la loi sur les finances relatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du Grand Conseil, sous réserve des alinéas ci-dessous.
 
 <sup>2</sup> Toute demande de crédit supplémentaire au budget du Grand Conseil est élaborée et traitée conformément à l'article 35, alinéas 3 et 4 de la présente loi.
 
@@ -399,17 +399,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Lorsque le crédit supplémentaire n'est pas compensé, il est octroyé par la Commission des finances sur proposition du Bureau du Grand Conseil. La Commission des finances est nantie du préavis du Département des finances[^21] .
 
+<sup>5</sup> Les crédits supplémentaires destinés à financer les travaux d'une commission d'enquête parlementaire ne sont pas compensés. Ils sont octroyés par le Bureau, qui est lié par les besoins de la commission d'enquête parlementaire, pour toute la durée des travaux de la commission. Le Bureau transmet le projet de crédit supplémentaire pour préavis technique à la Commission des finances, laquelle siège hors présence du Conseil d'Etat, du Département en charge des finances et de leurs représentants. La commission des finances rend son rapport dans le délai fixé par le Bureau.
+
 # Chapitre V Commissions
 
 ## Section I Généralités
 
-###### Art. 37 Type de commissions[^24]
+###### Art. 37 Type de commissions[^23]
 
 <sup>1</sup> Il existe, au sein du Grand Conseil, différents types de commissions. Il s'agit des commissions de surveillance, thématiques ou ad hoc. Il est en outre institué une commission de rédaction.
 
 <sup>2</sup> Dans des cas exceptionnels, une commission d'enquête parlementaire peut être instituée.
 
-###### Art. 38 Tâches générales des commissions[^25]
+###### Art. 38 Tâches générales des commissions[^24]
 
 <sup>1</sup> Les Commissions de gestion et des finances sont des commissions de surveillance.
 
@@ -419,7 +421,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Le traitement des pétitions et des grâces est confié à une commission de type thématique et est régi par les dispositions particulières de la présente loi.
 
-###### Art. 39 Moyens généraux des commissions[^26]
+###### Art. 39 Moyens généraux des commissions[^25]
 
 <sup>1</sup> Les commissions mentionnées à l'article 38 sont en droit d'obtenir du Conseil d'Etat les informations utiles à l'accomplissement de leur mission. Elles peuvent également obtenir les renseignements de nature technique directement des collaborateurs de l'administration ou, par l'intermédiaire du Conseil d'Etat, des personnes exerçant des tâches publiques déléguées par l'Etat. En cas de doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les renseignements demandés, désignera la ou les personnes chargées de le faire.
 
@@ -433,7 +435,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>6</sup> Les moyens des commissions de surveillance sont réservés.
 
-###### Art. 39a Séances de commissions[^27]
+###### Art. 39a Séances de commissions[^26]
 
 <sup>1</sup> Les commissions siègent en principe dans le Parlement vaudois et leurs membres doivent y être présents physiquement. Elles peuvent tenir séance à distance aux conditions fixées aux alinéa 4 et suivants du présent article.
 
@@ -492,7 +494,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ### Sous-section I Dispositions générales et communes aux commissions en matière de gestion et de finances
 
-###### Art. 46 Nombre de membres, élection et composition[^28]
+###### Art. 46 Nombre de membres, élection et composition[^27]
 
 <sup>1</sup> Les commissions en matière de gestion et de finances sont composées de 15 membres chacune, sans suppléants.
 
@@ -510,19 +512,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Chaque fois qu'il l'estime nécessaire, mais une fois par an au moins, le Bureau réunit la conférence des présidents des commissions en matière de gestion et de finances et thématiques pour organiser et coordonner leurs travaux.
 
-###### Art. 49 Présence du Conseil d'Etat[^29] – a) En général
+###### Art. 49 Présence du Conseil d'Etat[^28] – a) En général
 
 <sup>1</sup> Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y sont appelés. Cette règle s'applique aux commissions thématiques mandatées par les commissions de surveillance, dans l'exercice dudit mandat.
 
 <sup>2</sup> Si, durant leur activité, elles traitent d'affaires importantes ou découvrent des éléments importants, elles doivent entendre le chef de département intéressé avant de clore leurs travaux.
 
-###### Art. 49a b) Commission de gestion[^30]
+###### Art. 49a b) Commission de gestion[^29]
 
 <sup>1</sup> A leur demande, les membres du Conseil d'Etat sont entendus avant la rédaction finale du rapport de gestion.
 
-###### Art. 49b c) Commission des finances[^31]
+###### Art. 49b c) Commission des finances[^30]
 
-<sup>1</sup> Le chef du département en charge des finances assiste aux séances de la Commission des finances sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances[^23].
+<sup>1</sup> Le chef du département en charge des finances assiste aux séances de la Commission des finances sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances[^31].
 
 <sup>2</sup> A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget, des comptes et des crédits supplémentaires de leur département.
 
@@ -603,7 +605,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 56 Compétence
 
-<sup>1</sup> La Commission des finances exerce ses compétences propres conformément à la loi sur les finances[^23] . Notamment, elle :
+<sup>1</sup> La Commission des finances exerce ses compétences propres conformément à la loi sur les finances[^31] . Notamment, elle :
 
 - préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits supplémentaires, les comptes de l'Etat, les plafonds d'emprunts, la loi annuelle d'impôt et, le cas échéant, sur les propositions de mesures d'assainissement, conformément à l'article 165 de la Constitution cantonale[^1] ;
 - est un organe consultatif et de préavis ; elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur toute proposition ayant des conséquences financières ;
@@ -861,7 +863,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 71 Procédure[^62]
 
-<sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^23] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
+<sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^31] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
 
 <sup>2</sup> Les dispositions de la loi sur la procédure administrative[^63] relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
 
@@ -1684,15 +1686,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 [^20]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 7; entrée en vigueur au 01.07.2011)
 [^21]: Voir l'organigramme de l'Etat de Vaud
 [^22]: Historique: Modif. 23 du 19.11.2024 (Modification Al. 1; entrée en vigueur au 01.03.2025; Introduction Al. 5; entrée en vigueur au 01.03.2025)
-[^23]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^24]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^25]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011)
-[^26]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2-6; entrée en vigueur au 01.07.2011)
-[^27]: Historique: Modif. 22 du 09.05.2023 (Introduction Art. 39a; entrée en vigueur au 01.09.2023)
-[^28]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,3; entrée en vigueur au 01.07.2017)
-[^29]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 49; entrée en vigueur au 01.07.2011)
-[^30]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49a; entrée en vigueur au 01.07.2011)
-[^31]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49b; entrée en vigueur au 01.07.2011)
+[^23]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^24]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011)
+[^25]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2-6; entrée en vigueur au 01.07.2011)
+[^26]: Historique: Modif. 22 du 09.05.2023 (Introduction Art. 39a; entrée en vigueur au 01.09.2023)
+[^27]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,3; entrée en vigueur au 01.07.2017)
+[^28]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 49; entrée en vigueur au 01.07.2011)
+[^29]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49a; entrée en vigueur au 01.07.2011)
+[^30]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49b; entrée en vigueur au 01.07.2011)
+[^31]: Loi du 20.09.2005 sur les finances (BLV 610.11)
 [^32]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 50; entrée en vigueur au 01.07.2011) / Modif. 10 du 12.03.2013 (Modification Al. 5,7; entrée en vigueur au 01.01.2014)
 [^33]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
 [^34]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
