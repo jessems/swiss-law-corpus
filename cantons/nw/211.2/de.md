@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.2"
 title: "Gesetz zum Schutz der Persönlichkeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.2/versions/959/show_as_json"
+version: "2025-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.2/versions/1347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13428"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Schutz der Persönlichkeit \*
 
 (Persönlichkeitsschutzgesetz, PSchG)
 
-vom 25.06.2008 (Stand 01.01.2022)
+vom 25.06.2008 (Stand 01.03.2025)
 
 Der Landrat von Nidwalden,
 
@@ -29,24 +29,24 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz bestimmt die zuständigen Instanzen gemäss der Art. 28ff. ZGB und regelt das anwendbare Verfahren.
 
-<sup>2</sup> Es regelt die Massnahmen zur Verminderung von Gewalt, Drohungen und Nachstellungen sowie die Zusammenarbeit der damit befassten Stellen.
+<sup>2</sup> Es regelt die Massnahmen zur Verminderung von Gewalt, Drohungen und Nachstellungen sowie die Zusammenarbeit der damit befassten Stellen. Massnahmen nach dem Gesetz über das Polizeiwesen (Polizeigesetz, PolG)[^2] bleiben vorbehalten. \*
 
 # 2 Zuständigkeit
 
 ###### Art. 2 \* Kantonsgericht 1. Kollegialgericht
 
-<sup>1</sup> Das Kantonsgericht als Kollegialgericht ist zuständig für die Beurteilung von Klagen zum Schutz der Persönlichkeit gemäss Art. 28a und 28b ZGB[^2].
+<sup>1</sup> Das Kantonsgericht als Kollegialgericht ist zuständig für die Beurteilung von Klagen zum Schutz der Persönlichkeit gemäss Art. 28a und 28b ZGB[^3].
 
 ###### Art. 3 \* 2. Einzelgericht
 
 <sup>1</sup> Das Kantonsgericht als Einzelgericht ist zuständig für:
 
 - 1. die gerichtliche Beurteilung einer nach Art. 8 angeordneten sofortigen Ausweisung;
-- 2. die Beurteilung von Klagen betreffend das Recht auf Gegendarstellung gemäss Art. 28l ZGB[^3].
+- 2. die Beurteilung von Klagen betreffend das Recht auf Gegendarstellung gemäss Art. 28l ZGB[^4].
 
 ###### Art. 4 Kantonspolizei
 
-<sup>1</sup> Die Kantonspolizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB[^4].
+<sup>1</sup> Die Kantonspolizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB[^5].
 
 ###### Art. 4a \* Amt
 
@@ -58,13 +58,13 @@ beschliesst:
 
 ###### Art. 5 \* Grundsatz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den zivilgerichtlichen Behörden nach der Schweizerischen Zivilprozessordnung (ZPO)[^5].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren vor den zivilgerichtlichen Behörden nach der Schweizerischen Zivilprozessordnung (ZPO)[^6].
 
 ###### Art. 6 \* …
 
 ###### Art. 7 \* Anordnung einer Pflichtberatung
 
-<sup>1</sup> Mit der Anordnung von vorsorglichen Massnahmen wegen widerrechtlicher Verletzung der Persönlichkeit oder von Massnahmen gemäss Art. 28b ZGB[^6] kann die verletzende Person richterlich verpflichtet werden, sich einer Beratung von bestimmter Dauer über den Umgang mit Gewalt zu unterziehen.
+<sup>1</sup> Mit der Anordnung von vorsorglichen Massnahmen wegen widerrechtlicher Verletzung der Persönlichkeit oder von Massnahmen gemäss Art. 28b ZGB[^7] kann die verletzende Person richterlich verpflichtet werden, sich einer Beratung von bestimmter Dauer über den Umgang mit Gewalt zu unterziehen.
 
 ## 3.2 Sofortige Ausweisung (Art. 28b Abs. 4 ZGB)
 
@@ -76,7 +76,7 @@ beschliesst:
 
 Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum Haus ab. Die ausgewiesene Person erhält die Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen.
 
-<sup>3</sup> Die Ausweisung gilt während 14 Tagen ab Mitteilung an die verletzende Person. Sie ergeht unter der Strafandrohung gemäss Art. 292 StGB[^7].
+<sup>3</sup> Die Ausweisung gilt während 14 Tagen ab Mitteilung an die verletzende Person. Sie ergeht unter der Strafandrohung gemäss Art. 292 StGB[^8].
 
 ###### Art. 9 Information
 
@@ -140,15 +140,15 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 ###### Art. 15a \* Anordnung
 
-<sup>1</sup> Das Gericht prüft vor Anordnung einer elektronischen Überwachung gemäss Art. 28c ZGB[^8] zusammen mit dem Amt deren Vollziehbarkeit.
+<sup>1</sup> Das Gericht prüft vor Anordnung einer elektronischen Überwachung gemäss Art. 28c ZGB[^9] zusammen mit dem Amt deren Vollziehbarkeit.
 
-<sup>2</sup> Die angeordneten Überwachungsmassnahmen ergehen unter der Strafandrohung gemäss Art. 292 StGB[^9].
+<sup>2</sup> Die angeordneten Überwachungsmassnahmen ergehen unter der Strafandrohung gemäss Art. 292 StGB[^10].
 
 <sup>3</sup> Das Gericht stellt dem Amt und der Polizei den rechtskräftigen Anordnungsentscheid zu.
 
 ###### Art. 15b \* Meldepflichten bei Verstössen
 
-<sup>1</sup> Das Amt teilt dem die elektronische Überwachung anordnenden Gericht die Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGBB[^10]. beziehungsweise gegen angeordnete Überwachungsmassnahmen gemäss Art. 28c ZGB spätestens am ersten Werktag nach Kenntnisnahme mit.
+<sup>1</sup> Das Amt teilt dem die elektronische Überwachung anordnenden Gericht die Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGBB[^11]. beziehungsweise gegen angeordnete Überwachungsmassnahmen gemäss Art. 28c ZGB spätestens am ersten Werktag nach Kenntnisnahme mit.
 
 <sup>2</sup> Das Gericht bringt diese Verstösse bei der Strafverfolgungsbehörde zur Anzeige. Es informiert die Parteien und die Polizei darüber.
 
@@ -184,7 +184,7 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 ###### Art. 20 Gerichtsverfahren
 
-<sup>1</sup> Die Verlegung und Bemessung der Prozesskosten richten sich nach Massgabe der ZPO[^11] und dem Prozesskostengesetz[^12]. \*
+<sup>1</sup> Die Verlegung und Bemessung der Prozesskosten richten sich nach Massgabe der ZPO[^12] und dem Prozesskostengesetz[^13]. \*
 
 <sup>2</sup> Das Verfahren nach Art. 10 ist kostenpflichtig. Es besteht keine Kostenvorschusspflicht.
 
@@ -198,7 +198,7 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung vom 29. November 1985 zur Bundesgesetzgebung über den Persönlichkeitsschutz[^13].
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung vom 29. November 1985 zur Bundesgesetzgebung über den Persönlichkeitsschutz[^14].
 
 ###### Art. 23 Inkrafttreten
 
@@ -206,7 +206,7 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 <sup>2</sup> Es bedarf im Rahmen von Art. 52 Abs. 4 des Schlusstitels zum Zivilgesetzbuch der Genehmigung durch den Bund.
 
-<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^14] fest.
+<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^15] fest.
 
 A 2008, 1421, 1845
 
@@ -234,6 +234,7 @@ A 2008, 1421, 1845
 | 29.09.2021 | 01.01.2022 | Art. 15a | eingefügt | A 2021, 1786, 2311 |
 | 29.09.2021 | 01.01.2022 | Art. 15b | eingefügt | A 2021, 1786, 2311 |
 | 29.09.2021 | 01.01.2022 | Art. 15c | eingefügt | A 2021, 1786, 2311 |
+| 27.11.2024 | 01.03.2025 | Art. 1 Abs. 2 | geändert | 2025-008 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +242,7 @@ A 2008, 1421, 1845
 |---|---|---|---|---|
 | Erlass | 25.06.2008 | 01.10.2008 | Erstfassung | A 2008, 1421, 1845 |
 | Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 1 Abs. 2 | 27.11.2024 | 01.03.2025 | geändert | 2025-008 |
 | Art. 2 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 3 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 4a | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
@@ -261,16 +263,17 @@ A 2008, 1421, 1845
 | Art. 20 Abs. 1 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 
 [^1]: SR 210
-[^2]: SR 210
+[^2]: NG 911.1
 [^3]: SR 210
 [^4]: SR 210
-[^5]: SR 272
-[^6]: SR 210
-[^7]: SR 311.0
-[^8]: SR 210
-[^9]: SR 311.0
-[^10]: SR 210
-[^11]: SR 272
-[^12]: NG 261.2
-[^13]: A 1985, 1291
-[^14]: Datum des Inkrafttretens: 1. Oktober 2008; vom Bund genehmigt am 23. September 2008
+[^5]: SR 210
+[^6]: SR 272
+[^7]: SR 210
+[^8]: SR 311.0
+[^9]: SR 210
+[^10]: SR 311.0
+[^11]: SR 210
+[^12]: SR 272
+[^13]: NG 261.2
+[^14]: A 1985, 1291
+[^15]: Datum des Inkrafttretens: 1. Oktober 2008; vom Bund genehmigt am 23. September 2008
