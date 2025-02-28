@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490"
 title: "Energiegesetz"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/248387/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/252366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2343"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 490
 
 Energiegesetz (EnG BL)
-Vom 16. Juni 2016 (Stand 1. Mai 2020)
+Vom 16. Juni 2016 (Stand 1. März 2025)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 und § 115 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
 beschliesst:2)
@@ -23,24 +23,27 @@ beschliesst:2)
 § 1
 Zweck
 1
-Dieses Gesetz bezweckt langfristig die Gewährleistung einer hohen Versorgungssicherheit im Kantonsgebiet mittels einer diversifizierten, im volkswirtschaftlichen Interesse liegenden, nachhaltigen, effizienten sowie umweltschonenden Energieversorgung.
+Dieses Gesetz bezweckt die Gewährleistung der Versorgungssicherheit im
+Kantonsgebiet mittels einer diversifizierten, im volkswirtschaftlichen Interesse
+liegenden, nachhaltigen, effizienten sowie umweltschonenden Energieversorgung. *
 2
-Zur Erreichung der Zwecksetzung stehen in dieser Reihenfolge die Einsparung von Energie, die Verbesserung der Energieeffizienz und eine möglichst
-weitgehende Deckung des Energiebedarfs durch anfallende erneuerbare Energien im Vordergrund.
+Zur Erreichung der Zwecksetzung stehen die Einsparung von Energie, die
+Verbesserung der Energieeffizienz und eine möglichst weitgehende Deckung
+des Energiebedarfs durch anfallende erneuerbare Energien und deren Speicherung im Vordergrund. *
 3
 Bei der Anwendung dieses Gesetzes sind die Grundsätze der Nachhaltigkeit,
 der Verhältnismässigkeit und der wirtschaftlichen Tragbarkeit zu berücksichtigen. Zudem berücksichtigt der Regierungsrat den Stand der Technik und
 stimmt seine Festlegungen mit den anderen Kantonen ab.
 § 2
 Ziele und Wirksamkeitskontrolle
+1bis
+Die Entwicklung des Endenergieverbrauchs im Kanton muss bis zum
+Jahr 2050 das Netto-Null-Emissionsziel ermöglichen. *
 1
 Der Endenergieverbrauch im Kanton ohne Mobilität ist bis zum Jahr 2050 um
 40 % gegenüber dem Jahr 2000 (6‘500 GWh) zu reduzieren.
 2
-Der Anteil erneuerbarer Energien am Gesamtenergieverbrauch (ohne Mobilität) soll bis zum Jahr 2030 auf mindestens 40 % gesteigert werden.
-3
-Im Gebäudebereich soll bis zum Jahr 2030 der Heizwärmebedarf für Neubauten auf durchschnittlich 20 kWh pro Quadratmeter Energiebezugsfläche und
-Jahr gesenkt werden.
+Der Anteil erneuerbarer Energien am Gesamtenergieverbrauch (ohne Mobilität) soll bis zum Jahr 2030 auf mindestens 70 % gesteigert werden. *
 
 1) SGS 100
 2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. August 2016. Mit Verfügung der
@@ -54,8 +57,10 @@ GS 2016.045
 
 490
 
-Im Gebäudebereich soll bis zum Jahr 2050 der nicht erneuerbare Heizwärmebedarf für bestehende Bauten auf durchschnittlich 40 kWh pro Quadratmeter
-Energiebezugsfläche und Jahr gesenkt werden.
+Im Gebäudebereich soll bis zum Jahr 2030 der Heizwärmebedarf für Neubauten auf durchschnittlich 20 kWh pro Quadratmeter Energiebezugsfläche und
+Jahr gesenkt werden.
+4
+Im Gebäudebereich soll bis zum Jahr 2050 der Heizwärmebedarf für bestehende Bauten auf durchschnittlich 40 kWh pro Quadratmeter Energiebezugsfläche und Jahr gesenkt werden. *
 5
 Der Kanton strebt an, die Abhängigkeit von importierter nicht erneuerbarer
 Energie so weit wie möglich unter Einbezug der volkswirtschaftlichen Interessen zu reduzieren.
@@ -70,7 +75,7 @@ beim Vollzug dieses Gesetzes zusammenarbeiten.
 Der Kanton nimmt seine Koordinationsfunktion in Bewilligungsverfahren wahr,
 begleitet die Erstellung von Energieproduktionsanlagen und moderiert nach
 Bedarf zwischen Anspruchsgruppen.
-4
+3
 
 2 Energieplanung, Gemeinden und Grossverbraucher
 § 3
@@ -97,10 +102,7 @@ als Grundlage der Gemeinden für deren Energieplanung.
 Gemeinden, Energieproduzenten und -verteiler sowie Grossverbraucher sind
 verpflichtet, bei Bedarf Auskünfte und Informationen für die Energieplanung zu
 erteilen.
-§ 4
-Energieplanung der Gemeinden
-1
-Die Gemeinden können für ihr Gebiet oder ihre Region eine eigene Energieplanung erstellen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.045
@@ -109,6 +111,15 @@ GS 2016.045
 
 490
 
+§ 4
+Energieplanung der Gemeinden
+1
+Die Gemeinden, die über ein Gasverteilnetz verfügen, haben innert 5 Jahren
+nach Inkrafttreten eine Energieplanung für ihr Gebiet oder ihre Region zu erstellen. Die übrigen Gemeinden können eine Energieplanung für ihr Gebiet
+oder ihre Region erstellen. Für die Energieplanung stellt der Kanton den
+Gemeinden die bei ihm vorhandenen, energieplanerisch relevanten Daten und
+einen Leitfaden kostenfrei zur Verfügung. *
+2
 Die Energieplanung der Gemeinden bedarf der Genehmigung der Bau- und
 Umweltschutzdirektion, welche die Planung auf ihre Übereinstimmung mit
 übergeordnetem Recht und der Energieplanung des Kantons überprüft.
@@ -120,8 +131,6 @@ Im Rahmen von kommunalen Quartierplanungen können die Gemeinden weitergehende e
 5
 Weitergehende energetische Anforderungen an Gebäude oder an die Nutzung erneuerbarer Energien müssen mit möglichst effizienten und anerkannten
 Verfahren umgesetzt werden können.
-2
-
 § 5
 Grossverbraucher
 1
@@ -145,11 +154,6 @@ oder teilweise entbinden.
 5
 Der Kanton kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht
 eingehalten werden.
-§ 6
-Areale
-1
-Der Kanton kann im Einverständnis mit der Standortgemeinde für Areale mit
-einer Arealfläche von mehr als 5‘000 m² bei Vorliegen einer langfristigen Energieplanung eine Vereinbarung mit Zielen für die Senkung des Energieverbrauchs und dem Anteil zu nutzender erneuerbarer Energie abschliessen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -159,10 +163,15 @@ GS 2016.045
 
 490
 
+§ 6
+Areale
+1
+Der Kanton kann im Einverständnis mit der Standortgemeinde für Areale mit
+einer Arealfläche von mehr als 5‘000 m² bei Vorliegen einer langfristigen Energieplanung eine Vereinbarung mit Zielen für die Senkung des Energieverbrauchs und dem Anteil zu nutzender erneuerbarer Energie abschliessen.
+2
 Der Kanton kann Areale gemäss Abs. 1 von der Einhaltung von in der Vereinbarung näher bezeichneten energietechnischen Vorschriften ganz oder teilweise entbinden.
 3
 In der Zielvereinbarung werden bereits getätigte Massnahmen zur Entwicklung des Energieverbrauchs grundsätzlich berücksichtigt.
-2
 
 3 Energieberatung
 § 7
@@ -193,13 +202,6 @@ Sparsame und effiziente Energienutzung
 Neubauten, Umnutzungen, Umbauten und neue Anlagen, welche nicht über
 eine eigene, saisonal ausreichende Versorgung mit erneuerbarer Energie verfügen, sind so zu erstellen und zu betreiben, dass der Energiebedarf gering ist
 und die Energie sparsam und effizient eingesetzt wird.
-2
-Für die Sanierung bestehender Bauten und Anlagen kann der Landrat zur
-Reduktion des Energiebedarfs in einem Dekret Massnahmen vorschreiben.
-3
-Haustechnische Anlagen, die neu erstellt, ersetzt oder wesentlich geändert
-werden, müssen dem Stand der Energietechnik entsprechen. Sie sind so zu
-betreiben, dass der Energiebedarf möglichst gering ist und die Energie sparsam und effizient eingesetzt wird.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.045
@@ -207,6 +209,14 @@ GS 2016.045
 5
 
 490
+
+Für die Sanierung bestehender Bauten und Anlagen kann der Landrat zur
+Reduktion des Energiebedarfs in einem Dekret Massnahmen vorschreiben.
+3
+Haustechnische Anlagen, die neu erstellt, ersetzt oder wesentlich geändert
+werden, müssen dem Stand der Energietechnik entsprechen. Sie sind so zu
+betreiben, dass der Energiebedarf möglichst gering ist und die Energie sparsam und effizient eingesetzt wird.
+2
 
 § 10
 Anteil erneuerbarer Energie
@@ -245,11 +255,6 @@ andere Wärmeerzeugung ersetzt werden.
 6
 Bestehende Elektroheizungen ohne ein Wasserverteilsystem zur Gebäudebeheizung, bei denen die Erstinstallation älter als 25 Jahre ist, müssen innert
 15 Jahren durch eine andere Wärmeerzeugung ersetzt werden.
-7
-Der Regierungsrat kann für begründete Fälle Ausnahmen vorsehen z. B. für
-besonders energieeffiziente Gebäude, für Provisorien, Kirchen usw. oder im
-Einzelfall bewilligen, namentlich für Härtefälle.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.045
@@ -258,6 +263,11 @@ GS 2016.045
 
 490
 
+Der Regierungsrat kann für begründete Fälle Ausnahmen vorsehen z. B. für
+besonders energieeffiziente Gebäude, für Provisorien, Kirchen usw. oder im
+Einzelfall bewilligen, namentlich für Härtefälle.
+7
+
 § 14
 Heizung und Kühlung im Freien
 1
@@ -265,6 +275,9 @@ Heizungen und Kühlungen im Freien für Terrassen, Rampen, Rinnen, Sitzplätze, 
 2
 Heizungen im Freien für Bäder werden bewilligt, wenn sie mit gleichwertiger
 erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
+2bis
+Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste
+vorhanden ist. *
 3
 Bestehende Heizungen und Kühlungen sind bei einem Ersatz oder einem
 Umbau gemäss Abs. 1 und Abs. 2 anzupassen.
@@ -296,20 +309,19 @@ Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren Brennstoffen
 und weitgehend genutzt wird.
 3
 Der Regierungsrat kann für spezielle Fälle die Menge der zu nutzenden Wärme reduzieren oder Ausnahmen vorsehen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+7
+
+490
+
 § 18
 Nutzung von Abwärme
 1
 Im Gebäude anfallende Abwärme, insbesondere aus Kälteanlagen sowie aus
 gewerblichen und industriellen Prozessen, ist möglichst zu nutzen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.045
-
-490
-
-7
-
 § 19
 Verbrauchsabhängige Wärmekostenabrechnung
 1
@@ -329,6 +341,36 @@ Die Gebäudeeigentümerschaft muss die notwendigen Erfassungsgeräte zur
 individuellen Warmwasserkostenabrechnung installieren und unterhalten.
 5
 Die kantonale Behörde kann Ausnahmen bewilligen.
+§ 19a * Gebäudeautomation
+1
+Im Hinblick auf einen möglichst tiefen Energieverbrauch sind Neubauten der
+Kategorien III–XII (SIA 380/1) mit Einrichtungen zur Gebäudeautomation auszurüsten, soweit es technisch möglich und wirtschaftlich zumutbar ist.
+2
+Die Verordnung regelt das Verfahren und die weiteren Einzelheiten.
+§ 19b * Betriebsoptimierung
+1
+In neuen und bestehenden Nichtwohnbauten mit einem jährlichen Elektrizitätsverbrauch zwischen 0,2 und 0,5 GWh ist periodisch eine Betriebsoptimierung für die Gewerke Heizung, Lüftung, Klima, Kälte, Sanitär, Elektro und Gebäudeautomation vorzunehmen. Bei neuen Nichtwohnbauten ist die Betriebsoptimierung bis spätestens 3 Jahre nach Inbetriebsetzung, bei bestehenden
+Nichtwohnbauten innert 3 Jahren nach Inkrafttreten dieser Bestimmung ein
+erstes Mal durchzuführen.
+2
+Von Abs. 1 ausgenommen sind:
+a.
+Grossverbraucher, die mit der zuständigen Behörde eine Vereinbarung
+im Sinne von § 5 abgeschlossen haben;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+490
+
+8
+b.
+
+Verbraucher, die auf freiwilliger Basis eine Zielvereinbarung abgeschlossen haben oder bereits eine systematische Betriebsoptimierung durchführen.
+3
+Die Dokumentation zu den Betriebsoptimierungen ist während 10 Jahren aufzubewahren. Sie ist der Bau- und Umweltschutzdirektion auf Verlangen vorzulegen.
+4
+Die Verordnung regelt das Verfahren und die weiteren Einzelheiten.
 
 5 Standorte für Energiegewinnungsanlagen aus übergeordnetem
 Interesse
@@ -352,14 +394,6 @@ zu berücksichtigen.
 Ansonsten gehen die Interessen an der Erzeugung erneuerbarer Energien
 den ästhetischen, naturschützerischen oder landschaftsschützerischen Anliegen grundsätzlich vor.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.045
-
-8
-
-490
-
 6 Gewinnung von Energie aus dem Untergrund
 § 22
 Verfügungs- und Nutzungsrecht
@@ -368,37 +402,51 @@ Das Verfügungsrecht über die Energie im Untergrund steht dem Kanton zu.
 2
 Als Untergrund gilt das Erdinnere ausserhalb des nach Privatrecht geschützten Eigentumsbereichs.
 3
-Bei der Energiegewinnung aus dem Untergrund und Energiespeicherung wird
-zwischen oberflächennahem Untergrund (< 600 m) und tiefem Untergrund
-(> 600 m) unterschieden.
+Bei der Energiegewinnung aus dem Untergrund und der Energiespeicherung
+im Untergrund wird unterschieden zwischen: *
+a. * untiefem (< 400 m) Untergrund;
+b. * mitteltiefem (400–3000 m) Untergrund;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+9
+
+490
+
+c. * tiefem (> 3000 m) Untergrund.
 4
-Die Nutzung des oberflächennahen Untergrunds umfasst insbesondere Erdsonden, Energiekörbe, Energiepfähle und Erdregister. Für die Nutzung von
-Grundwasser gilt das Gesetz über die Nutzung und den Schutz des
-Grundwassers vom 3. April 19673).
+Die Nutzung des untiefen Untergrunds umfasst insbesondere Erdsonden,
+Energiekörbe, Energiepfähle und Erdregister oder Wärmespeicher. Für die
+Nutzung von Grundwasser gilt das Gesetz über die Nutzung und den Schutz
+des Grundwassers (Grundwassergesetz) vom 3. April 19673). *
 5
-Die Nutzung des tiefen Untergrunds umfasst Geothermie, Gasspeicherung,
-Erdgas, Schiefergas, Schieferöl. Der Einsatz von Fracking-Technologien für
-die Nutzung von Schiefergas und Schieferöl ist nicht zulässig.
+Die Nutzung des mitteltiefen und tiefen Untergrunds umfasst Grundwassernutzung, Geothermie, Gasspeicherung, Erdgas, Schiefergas, Schieferöl. Der
+Einsatz von Fracking-Technologien für die Nutzung von Schiefergas und
+Schieferöl ist nicht zulässig. *
 6
 Der Kanton kann das Nutzungsrecht selbst ausüben, auf Basis einer Bewilligung oder einer Konzession an Dritte übertragen oder öffentlich ausschreiben.
 § 23
 Bewilligungs- und Konzessionspflicht
 1
-Bewilligungspflichtig ist die Nutzung des oberflächennahen Untergrunds.
+Bewilligungspflichtig ist die Nutzung des untiefen Untergrunds. *
 2
-Für die oberflächennahe Nutzung beurteilt der Kanton die Risiken und bezeichnet die geeigneten Gebiete für die Nutzung mit Erdsonden.
+Für die Nutzung des untiefen Untergrunds beurteilt der Kanton die Risiken
+und bezeichnet die geeigneten Gebiete für die Nutzung mit Erdsonden. Ebenso bezeichnet der Kanton Gebiete, in welchen für neue Installationen eine Regeneration geboten ist. *
+2bis
+Die Bau- und Umweltschutzdirektion kann Vorschriften über die einzureichenden und aufzubewahrenden Unterlagen, die erforderlichen Schutzvorrichtungen, die Anforderungen an die Eigenkontrolle und die Überwachung und
+Abnahme von Anlagen zur Erdwärmenutzung und Wärmespeicherung im Untergrund erlassen sowie technische Normen als verbindlich erklären. *
 3
-Der Regierungsrat kann für Erkundungsmassnahmen im tiefen Untergrund eine Bewilligung erteilen. Die Bewilligung setzt voraus, dass die gebietsspezifischen Gegebenheiten und Risiken der Erkundung gutachterlich analysiert und
-beurteilt worden sind. Es besteht kein Rechtsanspruch auf die Erteilung einer
-Bewilligung zur Erkundung des Untergrunds.
+Der Regierungsrat kann für Erkundungsmassnahmen im mitteltiefen und tiefen Untergrund eine Bewilligung erteilen. Die Bewilligung setzt voraus, dass die
+gebietsspezifischen Gegebenheiten und Risiken der Erkundung gutachterlich
+analysiert und beurteilt worden sind. Es besteht kein Rechtsanspruch auf die
+Erteilung einer Bewilligung zur Erkundung des Untergrunds. *
 4
 Treten bei bewilligten Erkundungsmassnahmen Schäden auf oder drohen
 solche, so kann der Regierungsrat die Bewilligung jederzeit widerrufen. Einem
 Rechtsmittel gegen einen solchen Bewilligungsentzug kommt keine aufschiebende Wirkung zu.
 5
-Wer Energie aus dem tiefen Untergrund nutzen will, bedarf einer Konzession
-des Regierungsrats. Eine solche setzt eine vorgängige Richtplanfestsetzung
-voraus.
+Wer Energie aus dem mitteltiefen und tiefen Untergrund nutzen will, bedarf einer Konzession des Regierungsrats. Eine solche setzt eine vorgängige Richtplanfestsetzung voraus. *
 6
 Bewilligungen und Konzessionen nach den Bestimmungen dieses Gesetzes
 erlöschen durch Zeitablauf, Verzicht, Widerruf, insbesondere wegen Zuwiderhandlungen oder durch Nichtnutzung.
@@ -409,14 +457,14 @@ erlöschen durch Zeitablauf, Verzicht, Widerruf, insbesondere wegen Zuwiderhandl
 
 GS 2016.045
 
-9
+10
 
 490
 
-Der Kanton ist berechtigt, die Daten und Messergebnisse sowie technische
-und wissenschaftliche Erkenntnisse aus Erkundungsmassnahmen gegen
-angemessene Entschädigung für den Eigengebrauch zu erwerben, wenn diese
-nicht bereits bekannt sind oder in einem anschliessenden Konzessionsverfahren offengelegt werden müssen.
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss nach Abschluss der Untersuchungen bzw. der Bauarbeiten die geologischen und hydrogeologischen Untersuchungsergebnisse sowie die technischen Daten zur
+Bohrung der Bau- und Umweltschutzdirektion unentgeltlich zur Verfügung stellen. *
+8
+Die Ergebnisse stehen zur Einsichtnahme offen, sofern ein öffentliches Interesse nachgewiesen wird. *
 7
 
 § 24
@@ -447,19 +495,19 @@ Zuteilung der Netzgebiete
 1
 Der Regierungsrat teilt auf den Netzebenen 3, 5 und 7 die gesamte Fläche
 des Kantons in Netzgebiete auf und weist sie den Netzbetreibern zu.
-2
-Die Netzbetreiber sind nach Massgabe der bundesrechtlichen Vorgaben für
-den Netzbetrieb in den ihnen zugewiesenen Netzgebieten zuständig.
 4) SR 814.01
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.045
 
-10
+11
 
 490
 
+Die Netzbetreiber sind nach Massgabe der bundesrechtlichen Vorgaben für
+den Netzbetrieb in den ihnen zugewiesenen Netzgebieten zuständig.
+3
 Beim Erlass der Verfügungen über die Aufteilung und Zuweisung der Netzgebiete berücksichtigt der Regierungsrat über die prioritäre Versorgungssicherheit hinaus die bestehenden Eigentumsverhältnisse an den Elektrizitätsnetzen,
 die Betriebsverhältnisse und die vertraglichen Regelungen über die Netze.
 4
@@ -469,7 +517,7 @@ Gemeinde tätigen Netzbetreibern zugewiesen.
 Bestehende Netzgebiete werden nur ausnahmsweise aufgeteilt.
 6
 Vor der Bildung und Zuweisung der Netzgebiete werden die betroffenen Netzbetreiber und Gemeinden angehört.
-3
+2
 
 § 26
 Geringfügige Veränderungen der Netzgebietsgrenzen
@@ -503,30 +551,32 @@ für Endverbraucher und Elektrizitätserzeuger zu erstellen.
 Der Netzbetreiber ist verpflichtet, sämtliche Endverbraucher und Elektrizitätserzeuger seines Gebiets anzuschliessen, sofern diese es verlangen. Er hat die
 Netzanschlusskosten transparent und nach Massgabe der Rechtsgleichheit
 auszugestalten.
-3
-Befindet sich der Endverbraucher ausserhalb der Bauzone, dürfen ihm die
-tatsächlich verursachten Anschlusskosten und die Kosten für den allfälligen
-Ersatz der Anschlussleitung auferlegt werden. Im Streitfall erlässt der Netzbetreiber eine Verfügung mit Rechtsmittelbelehrung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.045
 
-11
+12
 
 490
 
+Befindet sich der Endverbraucher ausserhalb der Bauzone, dürfen ihm die
+tatsächlich verursachten Anschlusskosten und die Kosten für den allfälligen
+Ersatz der Anschlussleitung auferlegt werden. Im Streitfall erlässt der Netzbetreiber eine Verfügung mit Rechtsmittelbelehrung.
+4
 Gegen die Verfügung des Netzbetreibers kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 5
 Betreibt ein Netzeigentümer das Netz nicht selbst, so hat er alle Massnahmen
 des Netzbetreibers zu dulden, die dieser zur Erfüllung seiner gesetzlichen
 Pflichten ergreift.
-4
+3
 
 § 29
 Leistungsaufträge
 1
-Der Regierungsrat kann im Interesse der Endkunden den Netzbetreibern
-einen Leistungsauftrag nach Art. 5 Abs. 1 des Bundesgesetzes über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 20075) erteilen für:
+Der Regierungsrat kann im Interesse der Endkundinnen und Endkunden den
+Netzbetreibern einen Leistungsauftrag nach Art. 5 Abs. 1 des Bundesgesetzes
+über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 20075) erteilen für: *
 a.
 die Verbesserung der Grundversorgung über das durch Art. 5–7 des
 Stromversorgungsgesetzes gebotene Mass hinaus;
@@ -535,8 +585,9 @@ die Verbesserung der Versorgungssicherheit über das durch Art. 8 des
 Stromversorgungsgesetzes gebotene Mass hinaus, insbesondere zur Bewältigung von ausserordentlichen Lagen;
 c.
 das Erbringen von Dienstleistungen im Elektrizitätsbereich;
-d.
-die Information und Beratung über den sparsamen und umweltschonenden Einsatz von Elektrizität.
+d. * die Information und Beratung über den sparsamen und umweltschonenden Einsatz von Elektrizität;
+e. * einen definierten Zubau von Anlagen zur Produktion von Strom aus erneuerbaren Energien;
+f. * einen definierten Zubau von Stromspeicheranlagen in der Region.
 2
 Kosten, die durch Leistungsaufträge anfallen, werden auf den Stromrechnungen der Endkunden separat ausgewiesen.
 § 30
@@ -547,6 +598,17 @@ einsehbar.
 2
 Für die Erstellung und Nachführung des Netzgebietskatasters haben die
 Netzbetreiber dem Regierungsrat die erforderlichen Unterlagen und Pläne einzureichen.
+
+5) SR 734.7
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+490
+
+13
+
 § 31
 Überprüfungsbefugnisse des Regierungsrats
 1
@@ -556,18 +618,6 @@ Der Regierungsrat kann diejenigen Kosten, die Abgaben und Leistungen an
 das Gemeinwesen darstellen, überprüfen.
 3
 Der Regierungsrat kann eine Verordnung über die Grundsätze der Massnahmen und der Kosten, die Abgaben und Leistungen an das Gemeinwesen darstellen, erlassen.
-
-5) SR 734.7
-6) SR 734.7
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.045
-
-12
-
-490
-
 § 32
 Übernahme und Abgeltung von Elektrizität
 1
@@ -589,7 +639,7 @@ Ausgenommen sind Netze, wenn die abgegebene maximale elektrische Leistung unter 
 3
 Im Streitfall entscheidet der Regierungsrat.
 
-8 Verteilung von leitungsgebundenem Gas
+8 Verteilung von leitungsgebundenem Gas und thermischer Energie *
 § 34
 Konzession für Gasnetze
 1
@@ -597,7 +647,25 @@ Die Gemeinden können mit den Netzbetreibern von Gasnetzen für ihr
 Gemeindegebiet Konzessionsverträge abschliessen. Für die Konzessionsabgabe gelten das Kostendeckungs- und das Äquivalenzprinzip.
 2
 Ausgenommen sind Netze, welche unter Bundesaufsicht stehen.
+6) SR 734.7
+7) SR 730.0. Alt: Art. 7–7ater des Energiegesetzes vom 26. Juni 1998, neu: Art. 15 des Energiegesetzes vom 30. September 2016.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+14
 3
+
+490
+
+Im Streitfall entscheidet der Regierungsrat.
+
+§ 34a * Konzession für thermische Netze
+1
+Die Gemeinden können mit den Betreibern von thermischen Netzen für ihr
+Gemeindegebiet Konzessionsverträge abschliessen. Für die Konzessionsabgabe gelten das Kostendeckungs- und Äquivalenzprinzip.
+2
 Im Streitfall entscheidet der Regierungsrat.
 
 9 Förderbeiträge
@@ -606,17 +674,7 @@ Energieförderbeiträge
 1
 Der Regierungsrat legt im Rahmen einer Ausgabenbewilligung «Baselbieter
 Energiepaket» Standardförderbeiträge fest. *
-
-7) SR 730.0. Alt: Art. 7–7ater des Energiegesetzes vom 26. Juni 1998, neu: Art. 15 des Energiegesetzes vom 30. September 2016.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.045
-
-13
-
-490
-
+1bis
 Der Regierungsrat berichtet spätestens nach der Hälfte der Laufzeit über
 die Ausschöpfung der Ausgabenbewilligung und die erreichte CO₂-Reduktion.
 Er nimmt entsprechende Erhöhungen der Förderbeiträge vor oder beschliesst,
@@ -631,14 +689,30 @@ Wärmeerzeugung und Verteilung aus erneuerbaren Quellen und Nutzung
 von Abwärme;
 c.
 Energieeffizienzmassnahmen in Gewerbe und Industrie;
-d. * Energiemassnahmen bei Neubauten, wenn deren Energieverbrauch
+*
+d.
+Energiemassnahmen bei Neubauten, wenn deren Energieverbrauch
 deutlich kleiner ist als gesetzlich gefordert;
-e. * …
+*
+e.
+…
 f. * …
 g. * Holzfeuerungsanlagen mit einer Feuerungswärmeleistung von mindestens 250 kW und Anschlüsse an damit versorgte Wärmenetze zur Gewährleistung eines wirtschaftlichen Betriebs gemäss den Kriterien von in
-der Schweiz anerkannten Fachorganisationen. Das verfeuerte Holz muss
-nachweislich zu mindestens 80 % aus regionaler Produktion oder mindestens aus der Schweiz stammen.
-3
+der Schweiz anerkannten Fachorganisationen; das verfeuerte Holz muss
+nachweislich zu mindestens 80 % aus regionaler Produktion oder aus der
+Schweiz stammen;
+h. * Massnahmen zur Förderung von emissionsarmen Kraftfahrzeugen;
+i. * Anlagen zur Energiespeicherung;
+j. * Anlagen zur Produktion von erneuerbarer Energie.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+15
+
+490
+
 Fördermassnahmen werden regelmässig überprüft, und es werden diejenigen
 Technologien gefördert, welche mit dem geringsten Förderaufwand eine sichere, wirtschaftliche, ökologische und ausreichende Energieversorgung sicherstellen. Dabei wird der Stand der Technik berücksichtigt, und beinahe
 wirtschaftliche Massnahmen mit der grössten ökologischen Wirkung werden
@@ -654,15 +728,7 @@ Er erteilt den für den Vollzug beigezogenen Dritten Leistungsaufträge und
 überprüft periodisch deren Tätigkeiten durch Aufsicht.
 7
 Auf Förderbeiträge besteht kein Rechtsanspruch.
-1bis
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.045
-
-14
-
-490
+3
 
 10 Vollzug und Rechtspflege
 § 36
@@ -688,6 +754,14 @@ wesentlich verletzt werden.
 3
 Die Ausnahmebewilligung, auf die kein Anspruch auf Gewährung besteht,
 kann mit Bedingungen und/oder Auflagen verknüpft werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+16
+
+490
+
 § 39
 Ausführungsbestimmungen
 1
@@ -701,20 +775,11 @@ zum Vollzug dieses Gesetzes erforderlichen Prüfungen, Kontrollen und Abnahmen G
 2
 Der Regierungsrat legt die Gebührenhöhe für den kantonalen Bereich unter
 Beachtung des Kostendeckungs- und Äquivalenzprinzips fest.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.045
-
-15
-
-490
-
 § 41
 Strafbestimmungen
 1
-Widerhandlungen gegen Bestimmungen dieses Gesetzes und der zugehörigen Verordnungen und sich darauf stützende Verfügungen und Entscheide
-werden mit Busse bis zu CHF 10'000.– bestraft.
+Widerhandlungen gegen Bestimmungen dieses Gesetzes, des zugehörigen
+Dekrets, der zugehörigen Verordnungen und sich darauf stützende Verfügungen und Entscheide werden mit Busse bis zu CHF 10'000.– bestraft. *
 2
 Fahrlässige Widerhandlungen, Versuche und Gehilfenschaft sind strafbar.
 3
@@ -726,10 +791,10 @@ GS 2016.045
 
 490
 
-16
+17
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -828,6 +893,296 @@ Anhang 1
 Inhalt geändert
 
 GS 2020.038
+
+19.10.2023
+
+01.03.2025
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 2 Abs. 1bis
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 2 Abs. 4
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 14 Abs. 2bis
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 19a
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 19b
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 22 Abs. 3
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 22 Abs. 3, Bst. a.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 22 Abs. 3, Bst. b.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 22 Abs. 3, Bst. c.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 22 Abs. 4
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 22 Abs. 5
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 1
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 2
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 2bis
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 3
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 5
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 7
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 23 Abs. 8
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 29 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 29 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 29 Abs. 1, Bst. f.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+Titel 8
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 34a
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 35 Abs. 2, Bst. g.
+
+geändert
+
+GS 2024.046
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -835,12 +1190,79 @@ GS 2016.045
 
 490
 
-17
+18
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+19.10.2023
+
+01.03.2025
+
+§ 35 Abs. 2, Bst. h.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 35 Abs. 2, Bst. i.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 35 Abs. 2, Bst. j.
+
+eingefügt
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+§ 41 Abs. 1
+
+geändert
+
+GS 2024.046
+
+19.10.2023
+
+01.03.2025
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.046
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+490
+
+19
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -857,6 +1279,286 @@ Erlass
 Erstfassung
 
 GS 2016.045
+
+§ 1 Abs. 1
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 1 Abs. 2
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 2 Abs. 1bis
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 2 Abs. 2
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 2 Abs. 4
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 4 Abs. 1
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 14 Abs. 2bis
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 19a
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 19b
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 22 Abs. 3
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 22 Abs. 3, Bst. a.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 22 Abs. 3, Bst. b.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 22 Abs. 3, Bst. c.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 22 Abs. 4
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 22 Abs. 5
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 23 Abs. 1
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 23 Abs. 2
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 23 Abs. 2bis
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 23 Abs. 3
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 23 Abs. 5
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 23 Abs. 7
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 23 Abs. 8
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 29 Abs. 1
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 29 Abs. 1, Bst. d.
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 29 Abs. 1, Bst. e.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 29 Abs. 1, Bst. f.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+Titel 8
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 34a
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
 
 § 35 Abs. 1
 
@@ -918,6 +1620,63 @@ eingefügt
 
 GS 2020.038
 
+§ 35 Abs. 2, Bst. g.
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
+
+§ 35 Abs. 2, Bst. h.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+§ 35 Abs. 2, Bst. i.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.045
+
+490
+
+20
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 35 Abs. 2, Bst. j.
+
+19.10.2023
+
+01.03.2025
+
+eingefügt
+
+GS 2024.046
+
 § 35 Abs. 4
 
 30.01.2020
@@ -927,6 +1686,16 @@ GS 2020.038
 geändert
 
 GS 2020.038
+
+§ 41 Abs. 1
+
+19.10.2023
+
+01.03.2025
+
+geändert
+
+GS 2024.046
 
 Anhang 1
 
@@ -938,9 +1707,21 @@ Inhalt geändert
 
 GS 2020.038
 
+Anhang 1
+
+19.10.2023
+
+01.03.2025
+
+Inhalt geändert
+
+GS 2024.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.045
+
+Vademecum SGS 490
 
 Erlasstitel:
 
@@ -954,27 +1735,35 @@ GS-Nr.
 
 2016.045
 
-Erlassdatum 16.06.2016 (LRV 2015-288)
+Erlassdatum
+
+16.06.2016 (2015/288, Totalrevision Energiegesetz Basel-Landschaft)
+
 In Kraft seit
 
 01.01.2017
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-Bemerkungen
+19.10.2023 2024.046
 
-30.01.2020
+01.03.2025 2022/683, Energieplanungsbericht 2022
 
-2020.038
+30.01.2020 2020.038
 
-01.05.2020
+01.05.2020 2019/457, Energieförderprogramm «Baselbieter Energiepaket»
 
-LRV 2019/457, Energieförderprogramm «Baselbieter Energiepaket»
+1/1
