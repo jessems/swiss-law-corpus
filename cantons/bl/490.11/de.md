@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2023-06-10"
-source: "https://www.lexfind.ch/tolv/248304/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/252251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2339"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 490.11
 
 Energieverordnung (EnV BL)
-Vom 20. Dezember 2016 (Stand 10. Juni 2023)
+Vom 20. Dezember 2016 (Stand 1. März 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und in Anwendung des kantonalen Energiegesetzes vom
@@ -109,10 +109,7 @@ erstattet dem Landrat Bericht.
 § 7
 Grossverbraucher
 1
-Grossverbraucher müssen innerhalb von 5 Jahren nach Inkrafttreten dieser
-Verordnung die Bestimmungen gemäss § 5 des Energiegesetzes3) umgesetzt
-haben.
-
+Grossverbraucher müssen die Bestimmungen gemäss § 5 des Energiegesetzes3) umsetzen. Das Amt für Umweltschutz und Energie informiert Grossverbraucher über ihre Pflichten und legt die Fristen sowie weitere Rahmenbedingungen fest. *
 3) SGS 490
 
 * Änderungstabellen am Schluss des Erlasses
@@ -123,14 +120,29 @@ GS 2016.085
 
 490.11
 
+Die Verbrauchsanalyse hat durch eine Fachperson zu erfolgen. Das Amt für
+Umweltschutz und Energie legt die Anforderungen an die Verbrauchsanalyse,
+an die Massnahmen zur Verbrauchsoptimierung und die Fachperson fest. *
+3
+Der Kanton kann den Gemeinden auf Antrag die für eine kommunale Energieplanung erforderlichen Daten aus dem Vollzug des Grossverbrauchermodells zur Verfügung stellen, namentlich den jährlichen Energiebedarf, Angaben
+zu benötigten Temperaturen und allfällige, relevante saisonale Unterschiede. *
+2
+
 § 8
 Solarkataster
 1
-Der Kanton führt einen Solarkataster.
+Der Kanton führt verschiedene Kataster, die der langfristigen Entwicklung einer nachhaltigen Energieversorgung und der Erfüllung der Ziele nach § 2 des
+Energiegesetzes4) dienen, insbesondere: *
+a. * Solarkataster;
+b. * Abwärme aus Abwasserreinigungsanlagen;
+c. * Übersicht zur Nutzung der Erdwärme;
+d. * Kataster zur Erdwärmesondendichte;
+e. * Grundwasserpotenziale im Heiz- und Kühlfall;
+f. * Kataster mit Fernwärmegebieten.
 2
-Der Solarkataster zeigt die solaren Potenziale für Photovoltaik- und solarthermische Anlagen auf den Gebäuden im Kanton auf.
+Die Kataster zeigen spezifische Potenziale und Einschränkungen mit Raumbezug auf. *
 3
-Der Solarkataster wird über das kantonale Geoportal der Allgemeinheit zugänglich gemacht.
+Die Kataster werden über das kantonale Geoportal der Allgemeinheit kostenlos zugänglich gemacht. *
 
 3 Energieberatung
 § 9
@@ -145,6 +157,17 @@ aus einem Energiefachbüro beaufsichtigt. Den Vorsitz des Aufsichtsgremiums
 hat eine Gemeindevertretung inne.
 3
 Für die Energieberatung wird durch das Aufsichtsgremium ein Leistungsauftrag an die regionalen Energieversorger erteilt.
+
+4) SGS 490
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+4
+
+490.11
+
 § 9a *
 
 Anforderungen an öffentliche Bauten und Anlagen von Kanton
@@ -166,14 +189,6 @@ Energiebezugsfläche betragen.
 Sind die Anforderungen nach Abs. 1–4 nicht mit den Vorschriften über den
 Denkmal- und Ortsbildschutz vereinbar, technisch nicht möglich oder mit unverhältnismässig hohen Kosten verbunden, erteilt das Amt für Umweltschutz
 und Energie auf begründetes Gesuch hin eine Ausnahmebewilligung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-4
-
-490.11
 
 4 Energiesparen und dezentrale Energiegewinnungsanlagen
 § 10
@@ -204,6 +219,14 @@ Grenzwerte gemäss Anhang 1 nicht überschreiten.
 2
 Werden Bauteile der thermischen Gebäudehülle neu aufgebaut, gelten die
 Einzelanforderungen für Neubauten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+5
+
+490.11
+
 § 12
 Systemanforderungen an den Wärmeschutz
 1
@@ -224,14 +247,6 @@ betroffenen Räume ebenfalls in den Systemnachweis einbeziehen.
 Sommerlicher Wärmeschutz
 1
 Der sommerliche Wärmeschutz von Gebäuden ist nach dem Stand der Technik nachzuweisen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-5
-
-490.11
-
 § 14
 
 Erleichterungen an den winterlichen/sommerlichen Wärmeschutz
@@ -244,36 +259,19 @@ Aussensaunas, die wegen ihrer Funktion nur sporadisch beheizt werden;
 diese müssen mit einer Steuerung/Regelung ausgerüstet und betrieben
 werden, welche eine dem Verwendungszweck eingeschränkte Beheizung
 ermöglicht;
-*
-c.
-Gebäude oder Räume, in denen längerfristig beträchtliche, anderweitig
+c. * Gebäude oder Räume, in denen längerfristig beträchtliche, anderweitig
 nicht nutzbare Fremd- oder Abwärmemengen anfallen und bei denen
 deshalb das Einhalten der Anforderungen zu einem sinnwidrigen Ergebnis führen würde;
 d. * Gebäude, die auf weniger als 10 °C aktiv beheizt werden;
 e. * schützenswerte Kulturdenkmäler, falls Vorschriften über den Denkmaloder Ortsbildschutz verletzt würden;
-f. * Umbauten, wenn die Einhaltung der Anforderungen mit unverhältnismässigem Aufwand verbunden wäre oder zu bauphysikalisch begründeten
+*
+f.
+Umbauten, wenn die Einhaltung der Anforderungen mit unverhältnismässigem Aufwand verbunden wäre oder zu bauphysikalisch begründeten
 Schäden führen würde.
 2
 Auf Gesuch hin können Erleichterungen von den Anforderungen an den sommerlichen Wärmeschutz gewährt werden für:
 a.
 Gebäude, deren Nutzung auf maximal 3 Jahre befristet ist;
-b.
-Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird und die Behaglichkeit gemäss Norm SIA 180 gewährleistet ist;
-c. * transparente Bauteile, die aus betrieblichen Gründen nicht ausgerüstet
-werden können;
-d. * schützenswerte Kulturdenkmäler, falls Vorschriften über den Denkmaloder Ortsbildschutz verletzt würden.
-3
-Gesuche für Erleichterungen müssen eine nachvollziehbare Energiebilanz,
-Vorschläge für angemessene Wärmeschutzmassnahmen sowie Vorschläge für
-gleichwertige Kompensationsmassnahmen für den Mehrbedarf an Energie wegen der Erleichterungen enthalten.
-§ 15
-Kühl- und Tiefkühlräume
-1
-Bei Kühl- und Tiefkühlräumen darf der mittlere Wärmezufluss durch die umschliessenden Bauteile pro Temperaturzone 5 Watt/m² nicht überschreiten.
-2
-Für die Berechnung ist von der Auslegungstemperatur des gekühlten Raumes einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
-a.
-in beheizten Räumen: Auslegungstemperatur für die Beheizung;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
@@ -282,6 +280,35 @@ GS 2016.085
 
 490.11
 
+b.
+
+Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird und die Behaglichkeit gemäss Norm SIA 180 gewährleistet ist;
+*
+c.
+transparente Bauteile, die aus betrieblichen Gründen nicht ausgerüstet
+werden können;
+*
+d.
+schützenswerte Kulturdenkmäler, falls Vorschriften über den Denkmaloder Ortsbildschutz verletzt würden.
+3
+Gesuche für Erleichterungen müssen eine nachvollziehbare Energiebilanz,
+Vorschläge für angemessene Wärmeschutzmassnahmen sowie Vorschläge für
+gleichwertige Kompensationsmassnahmen für den Mehrbedarf an Energie wegen der Erleichterungen enthalten.
+§ 14a *
+
+Ausnahmen von der Pflicht zur Nutzung der Sonnenenergie bei
+Gebäuden nach Art. 45a Energiegesetz5)
+1
+Ist die Erstellung einer Solaranlage gemäss Art. 45a Energiegesetz des Bundes nicht mit den Vorschriften über den Denkmal- oder Ortsbildschutz vereinbar, technisch nicht möglich oder mit unverhältnismässig hohen Kosten verbunden, erteilt das Amt für Umweltschutz und Energie auf begründetes Gesuch hin eine Ausnahmebewilligung.
+§ 15
+Kühl- und Tiefkühlräume
+1
+Werden Kühlräume auf eine Temperatur von weniger als 8 °C gekühlt, darf
+der mittlere Wärmezufluss durch die umschliessenden Bauteile pro Temperaturzone 5 W/m² nicht überschreiten. *
+2
+Für die Berechnung ist von der Auslegungstemperatur des gekühlten Raumes einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
+a.
+in beheizten Räumen: Auslegungstemperatur für die Beheizung;
 b.
 gegen Aussenklima: 20° C;
 c.
@@ -299,7 +326,18 @@ Der mittlere U-Wert der Gebäudehülle (ohne Boden gerechnet) darf nicht
 über 2,4 Watt/m²xKelvin liegen;
 b.
 die Aussenwanddämmung muss bis 40 cm ins Erdreich reichen;
+5) SR 730.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+7
+
+490.11
+
 c.
+
 es müssen Rahmenprofile mit Gummiabdeckungen auf der Kaltseite verwendet werden.
 2
 Für beheizte Traglufthallen gelten die folgenden Mindestanforderungen:
@@ -328,14 +366,6 @@ Warmwasser *
 1
 Wassererwärmer müssen für eine Betriebstemperatur von höchstens 60° C
 ausgelegt werden. Ausgenommen sind solche, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-7
-
-490.11
-
 § 20
 Wärmekraftkopplungsanlagen bei grossen Heizungsanlagen
 1
@@ -349,8 +379,17 @@ b.
 eine Beteiligung an einer neuen gleichwertigen Elektrizitätserzeugungsanlage mit erneuerbarer Energie nachgewiesen wird oder
 c.
 die Massnahme wirtschaftlich nicht zumutbar ist.
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+8
+
+490.11
+
 Die Bestimmungen gemäss Abs. 1 und 2 gelten auch beim Ersatz einer Wärmeerzeugungsanlage, sofern dies technisch möglich ist.
+3
+
 § 21
 Wärmeverteilung
 1
@@ -360,6 +399,15 @@ Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für
 3
 Für Räume oder Raumgruppen mit unterschiedlichen Nutzungen oder verschiedenen Betriebszeiten muss die Wärmeverteilung so ausgelegt werden,
 dass ein individueller Betrieb möglich ist.
+4
+Ein Rohrleitungsstück, das eine warmgehaltene mit einer nicht warmgehaltenen Leitung verbindet, ist durch einen Wärmesiphon nach der Norm SIA 385/1
+«Anlagen für Trinkwarmwasser in Gebäuden – Grundlagen und Anforderungen» zu trennen. *
+5
+Erfolgt die Wärmeverteilung bei der Heizungsanlage über ein wassergeführtes System oder bei der Warmwasserversorgung durch ein Zirkulationssystem,
+ist vor der Inbetriebnahme ein hydraulischer Abgleich der Stränge durchzuführen. *
+6
+Für die Kompaktheit der Warmwasserspeicherung und -verteilung darf die
+Warmwasser-Verlustzahl nach der Norm SIA 385/2 «Anlagen für Trinkwarmwasser in Gebäuden – Warmwasserbedarf, Gesamtanforderungen und Auslegung» 50 % nicht übersteigen. *
 § 22
 Wärmedämmung von haustechnischen Installationen
 1
@@ -375,12 +423,11 @@ Bei höheren Betriebstemperaturen als 90° C sind die minimal vorgeschriebenen D
 4
 Bei maximalen Vorlauftemperaturen unter 30° C kann die Dämmstärke von
 Wärmeverteilleitungen gemäss Anhang 4 halbiert werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
 
-8
+9
 
 490.11
 
@@ -429,7 +476,7 @@ nach dem Stand der Technik aufweist.
 
 GS 2016.085
 
-9
+10
 
 490.11
 
@@ -491,7 +538,7 @@ die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttäti
 
 GS 2016.085
 
-10
+11
 
 490.11
 
@@ -545,7 +592,7 @@ b. * Gebäude mit tiefem Heizwärmebedarf unter 15 Kilowattstunden pro Quadratme
 
 GS 2016.085
 
-11
+12
 
 490.11
 
@@ -578,23 +625,93 @@ Heizung und Kühlung im Freien
 Heizungen im Freien zur Erwärmung von Weichen öffentlicher Verkehrsmittel
 benötigen keine Bewilligung.
 2
-Elektrisch betriebene Heizstrahler sind für Betriebe der Gastro- und EventBranche befristet bis zum 30. Juni 2022 ohne Bewilligung zugelassen. *
+…*
 § 33
 Heizbare Freiluftbäder
 1
 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
 2
-Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste
-vorhanden ist.
+…*
 3
 Bei Bädern, die auch im Winter beheizt werden, darf der mittlere U-Wert des
 Beckens inkl. Abdeckung höchstens 0,6 Watt/m²xK betragen.
+§ 33a * Gebäudeautomation
+1
+Neubauten der Kategorien III–XII (SIA 380/1) mit mindestens 1'000 m² Energiebezugsfläche sind mit Einrichtungen zur Gebäudeautomation auszurüsten,
+die insbesondere folgende Überwachungsfunktionen aufweisen:
+a.
+Erfassung der Energieverbrauchsdaten getrennt nach Hauptenergieträger;
+b.
+Ermittlung der Energieeffizienz-Kennzahlen der Wärmepumpen und Kältemaschinen;
+c.
+Ermittlung der Energieeffizienz-Kennzahlen von Wärmerückgewinnungsund Abwärmenutzungsanlagen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+13
+
+490.11
+
+d.
+
+Erfassung der Betriebszeiten der Hauptkomponenten für die Aufbereitung
+und Verteilung der Wärme, Kälte und Luft;
+e.
+Erfassung der wichtigsten Vor- und Rücklauftemperaturen sowie einiger
+repräsentativer Raumtemperaturen und der Aussentemperatur;
+f.
+benutzerfreundliche Darstellung der in Bst. a–e erwähnten Daten an einer
+zentralen Stelle, in mindestens folgender Granularität: Jahr, Monat, Woche, Tag und Stunde;
+g.
+benutzerfreundliche Vergleichsmöglichkeiten mit aussagekräftigen Vorperioden in der Darstellung nach Bst. f.
+2
+Die Erhebung der in Abs. 1 Bst. a–e genannten Daten ist in einem Messkonzept darzulegen.
+3
+Die Einhaltung der Pflichten gemäss Abs. 1 ist im ordentlichen Baubewilligungsverfahren nachzuweisen.
+4
+Ist die Installation einer Gebäudeautomation nach Abs. 1 technisch nicht
+möglich oder mit unverhältnismässig hohen Kosten verbunden, erteilt das Amt
+für Umweltschutz und Energie auf begründetes Gesuch hin eine Ausnahmebewilligung.
+§ 33b * Betriebsoptimierung
+1
+Eine Betriebsoptimierung umfasst die Überprüfung der Einstell- und Verbrauchswerte der Anlagen für:
+a.
+Heizung;
+b.
+Lüftung;
+c.
+Klima;
+d.
+Kälte;
+e.
+Sanitär;
+f.
+Elektro;
+g.
+Gebäudeautomation.
+Gegebenenfalls sind die Anlagen neu einzustellen.
+2
+Die Betriebsoptimierung hat durch eine Fachperson zu erfolgen. Das Amt für
+Umweltschutz und Energie legt die Anforderungen an die Fachperson fest.
+3
+Die Durchführung der Betriebsoptimierung ist in einem Bericht festzuhalten,
+der über die Arbeiten Auskunft gibt. Zudem muss die Berichterstattung eine
+Angabe über die Entwicklung des Energieverbrauchs enthalten.
+4
+Besteht eine durch das Amt für Umweltschutz und Energie vorgegebene
+Form der Berichterstattung, ist diese zu verwenden.
+5
+Eine periodische Betriebsoptimierung ist alle 5 Jahre vorzunehmen.
+6
+Der mittlere Elektrizitätsverbrauch über die vergangenen 3 Jahre bildet die
+Grundlage für die Feststellung einer Pflicht zur Betriebsoptimierung.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
 
-12
+14
 
 490.11
 
@@ -603,7 +720,7 @@ GS 2016.085
 Übernahme und Abgeltung von Elektrizität
 1
 Für fossil betriebene Wärmekraftkopplungsanlagen, welche bei Inkrafttreten
-des Energiegesetzes vom 16. Juni 20164) in Betrieb waren, gilt Besitzstand für
+des Energiegesetzes vom 16. Juni 20166) in Betrieb waren, gilt Besitzstand für
 die Vergütung der produzierten Elektrizität, welche in das Netz der Netzbetreiberin eingespiesen wird.
 2
 Der Besitzstand gilt so lange, bis die Anlage komplett ersetzt werden muss,
@@ -611,6 +728,42 @@ jedoch maximal 20 Jahre ab Inbetriebsetzung der Anlage.
 3
 Beim Ersatz von Teilen der Anlage zur Erhaltung der Betriebstüchtigkeit bleibt
 der Besitzstand gewährt.
+
+5a Gewinnung von Energie aus dem Untergrund *
+§ 34a *
+
+Anforderungen an die Nutzung der Energie aus dem Untergrund
+1
+Bei Erdsonden legt das Amt für Umweltschutz und Energie mit der gewässerschutzrechtlichen Bewilligung die jeweils einzuhaltenden Anforderungen an die
+Bohrung und Erstellung der Anlage fest. Es kann insbesondere:
+a.
+eine elektronische Druck- und Durchflussprüfung verlangen;
+b.
+die Art und Menge der verwendeten Hinterfüllung bestimmen;
+c.
+ein Bohrprotokoll mit eingemessenen Bohrstandorten einfordern.
+2
+Bei Anlagen zur Wärmespeicherung oder aktiven Regeneration kann das Amt
+für Umweltschutz und Energie Wärmemessungsinstallationen sowie ein Monitoring verlangen, falls die in den Untergrund zugeführte Wärme zu einer Erwärmung von Grund- oder Oberflächengewässer führen könnte.
+3
+Das Amt für Umweltschutz und Energie darf die geologischen Primärdaten
+und die prozessierten geologischen Primärdaten anderen, staatlichen Institutionen und Forschungseinrichtungen zur Verfügung stellen. Diese stellen sicher,
+dass die Daten zweckbestimmt eingesetzt und nicht ohne die Zustimmung der
+Bewilligungsinhaberin oder des Bewilligungsinhabers an Dritte weitergegeben
+werden.
+4
+Das Amt für Umweltschutz und Energie hört vor der Erteilung von Konzessionen und Bewilligungen für die Nutzung des mitteltiefen und tiefen Untergrunds
+die betroffenen Gemeinden an und stellt diesen nach einem Entscheid die Unterlagen zur Verfügung.
+
+6) SGS 490
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+15
+
+490.11
 
 6 Vollzug und Rechtspflege
 § 35
@@ -638,22 +791,12 @@ Auskunfts- und Mitwirkungspflicht
 1
 Jede natürliche und juristische Person ist verpflichtet, die für den Vollzug der
 kantonalen Energiegesetzgebung notwendigen Auskünfte zu erteilen.
-
-4) SGS 490
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-13
-
-490.11
-
-Für die Führung der kantonalen Energiestatistik ist der zuständigen Behörde
-auf Verlangen Auskunft über Energiedaten von Bauten und Anlagen zu erteilen, insbesondere Angaben zum Energieträger, zum Energieverbrauch und
-zum Verwendungszweck.
 2
-
+Für die Führung der kantonalen Energiestatistik und die Überprüfung der Ziele nach § 2 des Energiegesetzes7) ist der zuständigen Behörde auf deren Verlangen hin Auskunft über Energiedaten zu erteilen, insbesondere Angaben
+zum *
+a. * Energieträger;
+b. * Energieverbrauch;
+c. * Verwendungszweck.
 § 38
 Gebühren
 1
@@ -664,7 +807,18 @@ a.
 Erleichterungen winterlicher Wärmeschutz, Befristung auf 3
 Jahre
 CHF 300.–;
+7) SGS 490
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+16
+
+490.11
+
 b.
+
 Erleichterungen winterlicher Wärmeschutz für Aussensaunas
 CHF 300.–;
 c.
@@ -693,10 +847,10 @@ GS 2016.085
 
 490.11
 
-14
+17
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -955,6 +1109,136 @@ GS 2023.040
 geändert
 
 GS 2023.040
+
+18.02.2025
+
+01.03.2025
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 7 Abs. 2
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 7 Abs. 3
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 1, Bst. f.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 14a
+
+eingefügt
+
+GS 2025.008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -962,12 +1246,179 @@ GS 2016.085
 
 490.11
 
-15
+18
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+18.02.2025
+
+01.03.2025
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 21 Abs. 4
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 21 Abs. 5
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 21 Abs. 6
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 32 Abs. 2
+
+aufgehoben
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 33 Abs. 2
+
+aufgehoben
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 33a
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 33b
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+Titel 5a
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 34a
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 37 Abs. 2
+
+geändert
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 37 Abs. 2, Bst. a.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 37 Abs. 2, Bst. b.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+§ 37 Abs. 2, Bst. c.
+
+eingefügt
+
+GS 2025.008
+
+18.02.2025
+
+01.03.2025
+
+Anhang 4
+
+Inhalt geändert
+
+GS 2025.008
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+490.11
+
+19
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -994,6 +1445,126 @@ GS 2016.085
 geändert
 
 GS 2022.018
+
+§ 7 Abs. 1
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
+
+§ 7 Abs. 2
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 7 Abs. 3
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 1
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
+
+§ 8 Abs. 1, Bst. a.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 1, Bst. b.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 1, Bst. c.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 1, Bst. d.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 1, Bst. e.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 1, Bst. f.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 8 Abs. 2
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
+
+§ 8 Abs. 3
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
 
 § 9a
 
@@ -1095,6 +1666,26 @@ eingefügt
 
 GS 2023.040
 
+§ 14a
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 15 Abs. 1
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
+
 § 16 Abs. 2, Bst. a.
 
 30.05.2023
@@ -1124,6 +1715,36 @@ GS 2022.018
 geändert
 
 GS 2022.018
+
+§ 21 Abs. 4
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 21 Abs. 5
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 21 Abs. 6
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
 
 § 25 Abs. 2
 
@@ -1185,6 +1806,23 @@ eingefügt
 
 GS 2020.078
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+490.11
+
+20
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32 Abs. 2
 
 20.04.2021
@@ -1205,6 +1843,106 @@ geändert
 
 GS 2021.083
 
+§ 32 Abs. 2
+
+18.02.2025
+
+01.03.2025
+
+aufgehoben
+
+GS 2025.008
+
+§ 33 Abs. 2
+
+18.02.2025
+
+01.03.2025
+
+aufgehoben
+
+GS 2025.008
+
+§ 33a
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 33b
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+Titel 5a
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 34a
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 37 Abs. 2
+
+18.02.2025
+
+01.03.2025
+
+geändert
+
+GS 2025.008
+
+§ 37 Abs. 2, Bst. a.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 37 Abs. 2, Bst. b.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
+§ 37 Abs. 2, Bst. c.
+
+18.02.2025
+
+01.03.2025
+
+eingefügt
+
+GS 2025.008
+
 Anhang 1
 
 25.01.2022
@@ -1224,6 +1962,16 @@ Anhang 2
 Inhalt geändert
 
 GS 2022.018
+
+Anhang 4
+
+18.02.2025
+
+01.03.2025
+
+Inhalt geändert
+
+GS 2025.008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1423,42 +2171,171 @@ mehr als 2‘000
 160 mm
 120 mm
 
-Anhang 4
-Minimale Dämmstärken bei Heizungs- und Warmwasserverteilleitungen in Abhängigkeit der
-Wärmeleitfähigkeit und der Nennweite
+SGS 490.11 – Anhang 4
+Stand 01.03.2025
+
+Anhang 4 Minimale Dämmstärken Heizungs- und Warmwasserverteilleitungen
+Minimale Dämmstärken bei Heizungsverteilleitungen in Abhängigkeit der Wärmeleitfähigkeit
+und der Nennweite
 Rohrnennweite
-Dämmstärke bei
-Dämmstärke bei
 DN
+
 Zoll
-0,03 W/(m.K) < λ ≤ 0,05 W/(m.K)
-λ ≤ 0,03 W/(m.K)
-3
+
 10 – 15
-/8" - 1/2"
-40 mm
-30 mm
-3
 20 – 32
-/4" - 11/4"
-50 mm
-40 mm
 40 – 50
-11/2" - 2"
-60 mm
-50 mm
 65 – 80
-80 mm
-60 mm
-21/2" - 3"
 100 – 150
-100 mm
-80 mm
-4" - 6"
 175 – 200
-7" - 8"
-120 mm
-80 mm
+
+⅜–½
+¾ – 1¼
+1½ – 2
+2½ – 3
+4–6
+7–8
+
+Dämmstärke (mm)
+bei
+0,03 W/(m K) < λ ≤
+0,05 W/(m K)
+40
+50
+60
+80
+100
+120
+
+Dämmstärke (mm)
+bei
+λ ≤ 0,03 W/(m K)
+30
+40
+50
+60
+80
+80
+
+Minimale Dämmstärken in Millimeter (mm) bei Warmwasserverteilleitungen in Abhängigkeit
+der Wärmeleitfähigkeit bei 40 °C und des Aussendurchmessers der Rohrleitung
+Aussendurchmesser 15,0 18,0 22,0 28,0 35,0 42,0 54,0 64,0 76,1 88,9
+(mm)
+λ in W/(m K)
+0,010
+5
+6
+7
+8
+9
+10
+12
+14
+16
+17
+0,015
+10
+10
+12
+14
+16
+18
+20
+24
+26
+29
+0,020
+17
+18
+20
+23
+26
+28
+32
+36
+39
+43
+0,025
+26
+28
+30
+34
+38
+40
+46
+50
+55
+60
+0,030
+40
+42
+45
+49
+53
+57
+63
+68
+74
+80
+0,035
+58
+60
+63
+68
+72
+77
+85
+90
+97
+104
+0,040
+70
+70
+75
+79
+84
+89
+97
+100 110 118
+0,045
+70
+70
+75
+79
+84
+89
+97
+100 110 118
+0,050
+70
+70
+75
+79
+84
+89
+97
+100 110 118
+
+108,0
+
+20
+33
+48
+66
+88
+113
+128
+128
+128
+
+Bei Aussendurchmessern zwischen den Tabellenwerten gilt der nächsthöhere Durchmesser.
+Für beliebige λ-Werte ist zwischen den jeweiligen Nachbarwerten zu interpolieren.
+Der λ-Wert ist für eine Temperatur von 40 °C anzugeben. Sollte der Wert bei einer tieferen
+Messtemperatur vorliegen, so muss er um 0,4 % pro Grad erhöht werden.
+Bei einem Rohr-an-Rohr-Zirkulationssystem gilt als massgebender Aussendurchmesser die
+Summe der Aussendurchmesser beider Rohrleitungen.
+
+1/1
 
 Anhang 5
 Maximal zulässige UR - Werte von erdverlegten Leitungen in Abhängigkeit der Nennweite
