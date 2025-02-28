@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordonnance sur l'organisation du Conseil fédéral du 29 novembre 2013 (Org CF)"
 short: "Org CF"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250101-fr-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Conseil fédéral
 
 (Org CF)
 
-du 29 novembre 2013 (État le 1<sup>er</sup> janvier 2025)
+du 29 novembre 2013 (État le 1<sup>er</sup> mars 2025)
 
 Le Conseil fédéral suisse,
 
@@ -44,7 +44,9 @@ arrête:
 
 <sup>1</sup> Les membres du Conseil fédéral informent à temps le chancelier de la Confédération s’ils ne peuvent participer aux délibérations du Conseil fédéral.
 
-<sup>2</sup> Le chancelier de la Confédération est remplacé par un vice-chancelier en cas d’empêchement.
+<sup>2</sup> Si le chancelier de la Confédération ne peut prendre part aux délibérations, il est remplacé par le vice-chancelier qu’il a désigné.[^2]
+
+<sup>3</sup> Si un vice-chancelier ne peut assister à une séance, le chancelier de la Confédération peut désigner un cadre de la Chancellerie fédérale exerçant une fonction dirigeante pour le remplacer.[^3]
 
 ###### Art. 4 Obligation de se récuser (art. 20 LOGA)
 
@@ -91,7 +93,7 @@ Les annexes comprennent:
 - e. la liste des notes d’information;
 - f. la version approuvée du procès-verbal élargi des décisions de la séance précédente.
 
-<sup>5</sup> Le Conseil fédéral peut ordonner des mesures supplémentaires pour consigner les délibérations.[^2]
+<sup>5</sup> Le Conseil fédéral peut ordonner des mesures supplémentaires pour consigner les délibérations.[^4]
 
 ###### Art. 6 Relations avec l’étranger
 
@@ -107,8 +109,8 @@ Les annexes comprennent:
 
 Les documents rédigés au nom du Conseil fédéral sont signés de l’une des manières suivantes:
 
-- a. par le président de la Confédération et par le chancelier de la Confédération à la main ou au moyen d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique (SCSE)[^3];
-- b. par la Chancellerie fédérale au moyen d’un cachet électronique réglementé au sens de l’art. 2, let. d, SCSE qui soit au nom du Conseil fédéral.[^4]
+- a. par le président de la Confédération et par le chancelier de la Confédération à la main ou au moyen d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique (SCSE)[^5];
+- b. par la Chancellerie fédérale au moyen d’un cachet électronique réglementé au sens de l’art. 2, let. d, SCSE qui soit au nom du Conseil fédéral.[^6]
 
 <sup>2</sup> Le chancelier de la Confédération signe les documents désignés par le Conseil fédéral à la demande de ce dernier.
 
@@ -121,7 +123,7 @@ Les documents rédigés au nom du Conseil fédéral sont signés de l’une des 
 Peuvent être acceptés:
 
 - a. des avantages de faible importance conformes aux usages sociaux;
-- b. des avantages qui servent de manière prépondérante à des fins professionnelles, à condition que le Conseil fédéral ait expressément prévu leur acceptabilité.[^5]
+- b. des avantages qui servent de manière prépondérante à des fins professionnelles, à condition que le Conseil fédéral ait expressément prévu leur acceptabilité.[^7]
 
 <sup>3</sup> Si un membre du Conseil fédéral ou le chancelier de la Confédération ne peut pas, dans l’intérêt général de la Confédération, refuser un don pour des raisons de politesse, il l’accepte en tant que don en faveur de la Confédération.
 
@@ -173,11 +175,13 @@ Annexe
 
 # Modification d’autres actes
 
-…[^6]
+…[^8]
 
 [^1]: RS 172.010
-[^2]: Introduit par le ch. I de l’O du 17 mai 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3277).
-[^3]: RS 943.03
-[^4]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 10 janv. 2024 (RO 2023 810).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 650).
-[^6]: Les mod. peuvent être consultées au RO 2013 4561.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er mars 2025 (RO 2025 99).
+[^3]: Introduit par le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er mars 2025 (RO 2025 99).
+[^4]: Introduit par le ch. I de l’O du 17 mai 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3277).
+[^5]: RS 943.03
+[^6]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2023, en vigueur depuis le 10 janv. 2024 (RO 2023 810).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 650).
+[^8]: Les mod. peuvent être consultées au RO 2013 4561.

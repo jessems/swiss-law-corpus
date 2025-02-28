@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Organisationsverordnung für den Bundesrat vom 29. November 2013 (OV-BR)"
 short: "OV-BR"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250101-de-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2013-812-20250301-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für den Bundesrat
 
 (OV-BR)
 
-vom 29. November 2013 (Stand am 1. Januar 2025)
+vom 29. November 2013 (Stand am 1. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -44,7 +44,9 @@ verordnet:
 
 <sup>1</sup> Die Mitglieder des Bundesrates informieren die Bundeskanzlerin oder den Bundeskanzler frühzeitig, wenn sie an der Teilnahme an den Verhandlungen des Bundesrates verhindert sind.
 
-<sup>2</sup> Kann die Bundeskanzlerin oder der Bundeskanzler nicht teilnehmen, so wird sie oder er durch eine Vizekanzlerin oder einen Vizekanzler vertreten.
+<sup>2</sup> Kann die Bundeskanzlerin oder der Bundeskanzler an den Verhandlungen nicht teilnehmen, so wird sie oder er durch die von ihr oder ihm bezeichnete Vizekanzlerin oder den von ihr oder ihm bezeichneten Vizekanzler vertreten.[^2]
+
+<sup>3</sup> Kann eine Vizekanzlerin oder ein Vizekanzler den Verhandlungen nicht beiwohnen, so kann die Bundeskanzlerin oder der Bundeskanzler ein Mitglied des Kaders der Bundeskanzlei mit Leitungsfunktion als Vertretung bezeichnen.[^3]
 
 ###### Art. 4 Ausstandspflicht (Art. 20 RVOG)
 
@@ -91,7 +93,7 @@ Die Beilagen umfassen:
 - e. die Liste der Informationsnotizen;
 - f. die genehmigte Fassung des erweiterten Beschlussprotokolls der vorangegangenen Sitzung.
 
-<sup>5</sup> Der Bundesrat kann zur Protokollierung der Verhandlungen zusätzliche Massnahmen anordnen.[^2]
+<sup>5</sup> Der Bundesrat kann zur Protokollierung der Verhandlungen zusätzliche Massnahmen anordnen.[^4]
 
 ###### Art. 6 Verkehr mit dem Ausland
 
@@ -107,8 +109,8 @@ Die Beilagen umfassen:
 
 Dokumente, die im Namen des Bundesrates verfasst werden, werden auf eine der folgenden Arten unterzeichnet:
 
-- a. von der Bundespräsidentin oder dem Bundespräsidenten und von der Bundeskanzlerin oder dem Bundeskanzler je handschriftlich oder mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^3] über die elektronische Signatur (ZertES);
-- b. von der Bundeskanzlei mit einem auf den Bundesrat lautenden geregelten elektronischen Siegel nach Artikel 2 Buchstabe d ZertES.[^4]
+- a. von der Bundespräsidentin oder dem Bundespräsidenten und von der Bundeskanzlerin oder dem Bundeskanzler je handschriftlich oder mit einer qualifizierten elektronischen Signatur nach Artikel 2 Buchstabe e des Bundesgesetzes vom 18. März 2016[^5] über die elektronische Signatur (ZertES);
+- b. von der Bundeskanzlei mit einem auf den Bundesrat lautenden geregelten elektronischen Siegel nach Artikel 2 Buchstabe d ZertES.[^6]
 
 <sup>2</sup> Die Bundeskanzlerin oder der Bundeskanzler unterzeichnet vom Bundesrat bestimmte Schreiben im Auftrag des Bundesrates.
 
@@ -121,7 +123,7 @@ Dokumente, die im Namen des Bundesrates verfasst werden, werden auf eine der fol
 Erlaubt ist die Annahme von:
 
 - a. geringfügigen und sozial üblichen Vorteilen;
-- b. Vorteilen, die überwiegend zu dienstlichen Zwecken genutzt werden, sofern der Bundesrat ausdrücklich vorsieht, dass die entsprechenden Vorteile angenommen werden dürfen.[^5]
+- b. Vorteilen, die überwiegend zu dienstlichen Zwecken genutzt werden, sofern der Bundesrat ausdrücklich vorsieht, dass die entsprechenden Vorteile angenommen werden dürfen.[^7]
 
 <sup>3</sup> Können Mitglieder des Bundesrates oder die Bundeskanzlerin oder der Bundeskanzler Geschenke aus Höflichkeitsgründen im Gesamtinteresse des Bundes nicht ablehnen, so nehmen sie diese als Geschenke für den Bund an.
 
@@ -175,11 +177,13 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^6]
+…[^8]
 
 [^1]: SR 172.010
-[^2]: Eingefügt durch Ziff. I der V vom 17. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3277).
-[^3]: SR 943.03
-[^4]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 10. Jan. 2024 (AS 2023 810).
-[^5]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 650).
-[^6]: Die Änderungen können unter AS 2013 4561 konsultiert werden.
+[^2]: Fassung gemäss Ziff. I der V vom 29. Jan. 2025, in Kraft seit 1. März 2025 (AS 2025 99).
+[^3]: Eingefügt durch Ziff. I der V vom 29. Jan. 2025, in Kraft seit 1. März 2025 (AS 2025 99).
+[^4]: Eingefügt durch Ziff. I der V vom 17. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3277).
+[^5]: SR 943.03
+[^6]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 10. Jan. 2024 (AS 2023 810).
+[^7]: Fassung gemäss Ziff. I der V vom 13. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 650).
+[^8]: Die Änderungen können unter AS 2013 4561 konsultiert werden.
