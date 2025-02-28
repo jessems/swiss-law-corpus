@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/232876/fr"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/258912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2023 (Actuelle)
-Document généré le : 15.11.2023
+Entrée en vigueur dès le 01.03.2025 (Actuelle)
+Document généré le : 08.02.2026
 
 LOI
 sur le Grand Conseil
@@ -827,11 +827,11 @@ propose le budget correspondant au Grand Conseil.
 
 Art. 36
 
-Crédits supplémentaires au budget du Grand Conseil
+Crédits supplémentaires au budget du Grand Conseil 23
 
-1 Les dispositions de la loi sur les finances [I] relatives aux crédits supplémentaires s'appliquent à ceux
+1 Les dispositions de la loi sur les finances relatives aux crédits supplémentaires s'appliquent à ceux
 
-relatifs au budget du Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
+relatifs au budget du Grand Conseil, sous réserve des alinéas ci-dessous.
 
 2 Toute demande de crédit supplémentaire au budget du Grand Conseil est élaborée et traitée
 
@@ -842,8 +842,10 @@ conformément à l'article 35, alinéas 3 et 4 de la présente loi.
 ou égal à un million de francs et par la Commission des finances au-delà.
 
 7
+23
 
 Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+Modifié par la loi du 19.11.2024 entrée en vigueur le 01.03.2025
 
 12
 
@@ -851,8 +853,14 @@ Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
 
 sur proposition du Bureau du Grand Conseil. La Commission des finances est nantie du préavis du
 Département des finances[H] .
+5 Les crédits supplémentaires destinés à financer les travaux d'une commission d'enquête
+
+parlementaire ne sont pas compensés. Ils sont octroyés par le Bureau, qui est lié par les besoins de la
+commission d'enquête parlementaire, pour toute la durée des travaux de la commission. Le Bureau
+transmet le projet de crédit supplémentaire pour préavis technique à la Commission des finances,
+laquelle siège hors présence du Conseil d'Etat, du Département en charge des finances et de leurs
+représentants. La commission des finances rend son rapport dans le délai fixé par le Bureau.
 [H] Voir l'organigramme de l'Etat de Vaud
-[I] Loi du 20.09.2005 sur les finances (BLV 610.11)
 
 Chapitre V
 
@@ -903,6 +911,11 @@ demandés, désignera la ou les personnes chargées de le faire.
 2 En cas de refus opposé par un collaborateur de l'administration, les commissions s'adressent au chef
 
 de service, qui désignera la ou les personnes chargées de donner les informations.
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+13
 
 3 Dans les cas prévus à l'article 10, alinéa 2, le Conseil d'Etat peut refuser des informations aux
 
@@ -911,11 +924,6 @@ commissions.
 4 En cas de refus du Conseil d'Etat ou de la personne requise de fournir des informations aux
 
 commissions, l'article 10, alinéas 3 à 5 est applicable par analogie.
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-13
 
 5 Avec l'accord du Bureau et après avoir entendu le chef du département concerné, les commissions
 
@@ -973,6 +981,12 @@ Conseil.
 
 équipée des moyens nécessaires pour participer à une séance de commission à distance.
 
+22
+
+Modifié par la loi du 09.05.2023 entrée en vigueur le 01.09.2023
+
+14
+
 Art. 40
 
 Vote du président
@@ -986,13 +1000,6 @@ Art. 41
 Vacance et remplacement
 
 1 Lorsqu'un siège devient vacant, il reste acquis au groupe auquel appartenait le député à remplacer.
-
-22
-
-Modifié par la loi du 09.05.2023 entrée en vigueur le 01.09.2023
-
-14
-
 2 Le règlement [D] fixe les conditions de remplacement au sein des commissions.
 
 [D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
