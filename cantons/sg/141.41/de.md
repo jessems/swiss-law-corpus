@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250457/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. Februar 2025)
+vom 4. Januar 2011 (Stand 1. März 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -324,8 +324,8 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-001
 2018-017
+2018-001
 2018-052
 2019-002
 2019-020
@@ -402,6 +402,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 4
@@ -430,10 +431,10 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
-Anhang 8
 Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -476,11 +477,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
-2019-047
 2019-048
+2019-047
 2020-017
 2020-028
 2020-054
@@ -492,6 +492,7 @@ nGS-Fundstelle
 2022-075
 2023-072
 2024-068
+2025-007
 2015-020
 2018-001
 2023-072
@@ -524,6 +525,7 @@ Erlassdatum
 13.12.2022
 21.11.2023
 10.12.2024
+04.02.2025
 03.02.2015
 05.12.2017
 21.11.2023
@@ -556,6 +558,7 @@ Vollzugsbeginn
 01.03.2023
 01.01.2024
 01.01.2025
+01.03.2025
 01.01.2015
 01.01.2018
 01.01.2024
@@ -586,7 +589,6 @@ Vollzugsbeginn
 2020-080
 2023-072
 2017-017
-2018-001
 
 09.11.2021
 21.11.2023
@@ -600,7 +602,6 @@ Vollzugsbeginn
 13.10.2020
 21.11.2023
 13.12.2016
-05.12.2017
 
 01.01.2022
 01.01.2024
@@ -614,12 +615,12 @@ Vollzugsbeginn
 01.01.2021
 01.01.2024
 01.06.2017
-01.01.2018
 
 5
 
 141.41
 Bestimmung
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -640,8 +641,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-001
 2019-089
 2020-042
 2021-042
@@ -653,6 +656,7 @@ nGS-Fundstelle
 2024-068
 
 Erlassdatum
+05.12.2017
 03.12.2019
 19.05.2020
 11.05.2021
@@ -664,6 +668,7 @@ Erlassdatum
 10.12.2024
 
 Vollzugsbeginn
+01.01.2018
 01.01.2020
 01.06.2020
 01.06.2021
@@ -702,15 +707,14 @@ geändert
 Artikeltitel geändert
 geändert
 eingefügt
-Artikeltitel geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
+2015-042
 2015-019
 2015-020
 2016-001
@@ -815,24 +819,23 @@ Art. 5
 
 05.12.2017
 05.12.2017
-05.12.2017
 
-01.01.2018
 01.01.2018
 01.01.2018
 
 Art. 5, Abs. 1, b)
 Art. 5a
-Art. 6
 
 6
 
 2018-001
 2018-001
-2018-001
 
 141.41
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+05.12.2017
+01.01.2018
+Art. 6
 05.12.2017
 05.12.2017
 05.12.2017
@@ -873,7 +876,6 @@ Erlassdatum
 15.06.2021
 29.06.2021
 
-Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
@@ -914,7 +916,6 @@ Vollzugsbeginn
 21.06.2021
 01.10.2021
 
-Bestimmung
 Art. 6, Abs. 1
 Art. 6a
 Anhang 2
@@ -957,20 +958,15 @@ Anhang 6
 
 06.07.2021
 28.09.2021
-09.11.2021
-16.11.2021
 
 01.08.2021
 01.10.2021
-01.01.2022
-01.12.2021
 
 Anhang 5
 Anhang 8
-Anhang 6
-Anhang 3
 
 Änderungstyp
+Artikeltitel geändert
 geändert
 eingefügt
 Inhalt geändert
@@ -1012,10 +1008,9 @@ Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
+2018-001
 2018-001
 2018-001
 2018-001
@@ -1057,13 +1052,13 @@ nGS-Fundstelle
 2021-066
 2021-068
 2021-077
-2021-084
-2021-085
 
 7
 
 141.41
 Erlassdatum
+09.11.2021
+16.11.2021
 18.01.2022
 28.06.2022
 22.11.2022
@@ -1083,10 +1078,13 @@ Erlassdatum
 10.12.2024
 10.12.2024
 07.01.2025
+04.02.2025
 
 8
 
 Vollzugsbeginn
+01.01.2022
+01.12.2021
 20.01.2022
 01.09.2022
 01.12.2022
@@ -1106,8 +1104,11 @@ Vollzugsbeginn
 01.01.2025
 01.01.2025
 01.02.2025
+01.03.2025
 
 Bestimmung
+Anhang 6
+Anhang 3
 Anhang 8
 Anhang 2
 Anhang 3
@@ -1127,6 +1128,7 @@ Anhang 8
 Anhang 3
 Anhang 8
 Anhang 5
+Anhang 3
 
 Änderungstyp
 Inhalt geändert
@@ -1134,9 +1136,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1150,6 +1155,8 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2021-084
+2021-085
 2022-005
 2022-041
 2022-059
@@ -1169,6 +1176,7 @@ nGS-Fundstelle
 2024-068
 2024-068
 2025-001
+2025-007
 
 141.41
 Anhang
@@ -2903,8 +2911,8 @@ an die zuständige
 Bundesbehörde
 
 Art. 53 des
-Gesetzes über das
-St.Galler
+Gesetzes über
+das St.Galler
 Bürgerrecht
 
 Leiterin oder
@@ -3385,7 +3393,7 @@ Sachbearbeiterin
 oder Sachbearbeiter der Sozialhilfe des Amtes
 für Soziales
 
-DI.A.22
+DI.A.2225
 
 Departement
 des Innern
@@ -3401,10 +3409,12 @@ Zuständigkeitsgesetzes
 
 Leiterin oder
 Leiter der Abteilung Familie und
-Sozialhilfe des
+Sozialhilfe und
+Leiterin oder Leiter
+des Stabs des
 Amtes für Soziales
 
-DI.A.23
+DI.A.2325
 
 Departement
 des Innern
@@ -3420,11 +3430,14 @@ Zuständigkeitsgesetzes
 
 Leiterin oder
 Leiter der Abteilung Familie und
-Sozialhilfe des
+Sozialhilfe und
+Leiterin oder Leiter
+des Stabs des
 Amtes für Soziales
 
 24	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+25 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
 
 141.41
 
@@ -3443,7 +3456,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.2425
+DI.A.2426
 
 Departement
 des Innern
@@ -3462,21 +3475,22 @@ von Menschen mit
 Behinderung
 
 Leiterin oder Leiter
-der Abteilung
-Behinderung des
-Amtes für Soziales
+der Abteilung Alter
+und Behinderung
+des Amtes für
+Soziales
 
-DI.A.2526
-
-…
-
-…
+DI.A.2527
 
 …
 
 …
 
-DI.A.2626
+…
+
+…
+
+DI.A.2627
 
 …
 
@@ -3549,9 +3563,8 @@ im Ausland
 Leiterin oder
 Leiter Rechtsdienst
 
-25	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-26	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
+26	Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+27	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
 Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
 
 141.41
@@ -3568,7 +3581,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.3027
+DI.A.3028
 
 Departement
 des Innern
@@ -3588,7 +3601,7 @@ Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-DI.A.3128
+DI.A.3129
 
 Departement
 des Innern
@@ -3609,7 +3622,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3228
+DI.A.3229
 
 Departement
 des Innern
@@ -3631,7 +3644,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3329
+DI.A.3330
 
 Departement
 des Innern
@@ -3650,20 +3663,28 @@ von Menschen
 mit Behinderung
 
 Leiterin oder Leiter
-der Abteilung
-Behinderung des
-Amtes für Soziales
+der Abteilung Alter
+und Behinderung
+des Amtes für
+Soziales
 
-DI.A.3428
+DI.A.3430
 
 Departement
 des Innern
 
 Entscheid über
-Kostenbefreiung im
-Einzelfall
+Kostenbefreiung
+im Einzelfall für
+die Tätigkeit der
+Ombudsstelle nach
+dem Bundesgesetz
+über die Institutionen
+zur Förderung der
+Eingliederung von
+invaliden Personen
 
-Art. 30 Abs. 2 des
+Art. 31 Abs. 2 des
 Gesetzes über die
 soziale Sicherung
 und Integration
@@ -3671,11 +3692,35 @@ von Menschen mit
 Behinderung
 
 Leiterin oder Leiter
-der Abteilung
-Behinderung des
-Amtes für Soziales
+der Abteilung Alter
+und Behinderung
+des Amtes für
+Soziales
 
-DI.A.3530
+Nr.
+
+28	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
+29	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+30 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+DI.A.3531
 
 Departement
 des Innern
@@ -3691,33 +3736,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-Nr.
-
-27	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
-28	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-29 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-30	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.A.36 31
+DI.A.36 32
 
 Departement
 des Innern
@@ -3735,13 +3754,12 @@ und 3 des Schweizerischen Zivilgesetzbuches und
 Art. 4 der Einführungsverordnung
 zum Schweizerischen Zivilgesetzbuch
 
-Bereichsleiterin
-oder Bereichsleiter
+Fachliche Leitung
 Adoptiv- und
 Pflegefamilien des
 Amtes für Soziales
 
-DI.A.3732
+DI.A.3733
 
 Departement
 des Innern
@@ -3756,7 +3774,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3831
+DI.A.3834
 
 Departement
 des Innern
@@ -3778,7 +3796,7 @@ Leiterin oder Leiter
 des Stabs des
 Amtes für Soziales
 
-DI.A.39 33
+DI.A.39 35
 
 Departement
 des Innern
@@ -3802,9 +3820,12 @@ und Stv. Leiterin
 oder Stv. Leiter des
 Amtes für Kultur
 
-31 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-32	Eingefügt durch Abschnitt II des V. Nachtrags zur V über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020084 (sGS 351.53).
-33 Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
+31	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+32 Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+33	Eingefügt durch Abschnitt II des V. Nachtrags zur V über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020084 (sGS 351.53).
+34 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+35 Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
 
 141.41
 Zuständige
@@ -3822,7 +3843,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.40 34
+DI.A.40 36
 
 Departement
 des Innern
@@ -3845,7 +3866,7 @@ Integration und
 Gleichstellung des
 Amtes für Soziales
 
-DI.A.4134
+DI.A.4136
 
 Departement
 des Innern
@@ -3865,7 +3886,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.4235
+DI.A.4237
 
 Departement
 des Innern
@@ -3888,15 +3909,16 @@ von invaliden
 Personen
 
 Leiterin oder Leiter
-der Abteilung
-Behinderung des
-Amtes für Soziales
+der Abteilung Alter
+und Behinderung
+des Amtes für
+Soziales
 
-34
-35
+36
+37
 
 Eingefügt durch XXII. Nachtrag vom 22. November 2022, nGS 2022-059.
-Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
 
 141.41
 
@@ -4012,7 +4034,8 @@ Amt für
 Gemeinden
 und Bürgerrecht
 
-Weitere Verfügungen als Aufsichtsbehörde im Zivilstandswesen
+Weitere Verfügungen als Aufsichtsbehörde im
+Zivilstandswesen
 
 Art. 4 und 5 der
 kantonalen
@@ -4209,14 +4232,13 @@ Pflege- und Tagespflegekindern
 Leiterin oder
 Leiter der Abteilung Familie und
 Sozialhilfe sowie
-Bereichsleiterin
-oder Bereichsleiter
+Fachliche Leitung
 Adoptiv- und
 Pflegefamilien
 
 6
 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-7	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+7	Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
 
 141.41
 
@@ -4262,7 +4284,7 @@ Leiter der
 Abteilung Kinder
 und Jugend
 
-DI.B.03.04 8
+DI.B.03.04 9
 
 Amt für
 Soziales
@@ -4285,20 +4307,10 @@ von Menschen mit
 Behinderung
 
 Leiterin oder Leiter
-der Abteilung
-Behinderung
+der Abteilung Alter
+und Behinderung
 
-DI.B.03.05 9
-
-…
-
-…
-
-…
-
-…
-
-DI.B.03.06 10
+DI.B.03.05 10
 
 …
 
@@ -4308,7 +4320,17 @@ DI.B.03.06 10
 
 …
 
-DI.B.03.07 11
+DI.B.03.06 11
+
+…
+
+…
+
+…
+
+…
+
+DI.B.03.07 12
 
 Amt für
 Soziales
@@ -4334,10 +4356,11 @@ Familie und
 Sozialhilfe
 
 8	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-9	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
+9	Geändert durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
+10	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
 Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
-10 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-11	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
+11 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+12	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
 4. Dezember 2012, nGS 48–46 (sGS 912.3).
 
 141.41
@@ -4356,7 +4379,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.08 12
+DI.B.03.08 13
 
 Amt für
 Soziales
@@ -4377,7 +4400,7 @@ oder
 Sachbearbeiter
 der Sozialhilfe
 
-DI.B.03.09 13
+DI.B.03.09 14
 
 …
 
@@ -4387,7 +4410,7 @@ DI.B.03.09 13
 
 …
 
-DI.B.03.10 13
+DI.B.03.10 14
 
 …
 
@@ -4397,7 +4420,7 @@ DI.B.03.10 13
 
 …
 
-DI.B.03.11 14
+DI.B.03.11 15
 
 …
 
@@ -4407,7 +4430,7 @@ DI.B.03.11 14
 
 …
 
-DI.B.03.1214
+DI.B.03.1215
 
 …
 
@@ -4417,33 +4440,17 @@ DI.B.03.1214
 
 …
 
-DI.B.03.1315
+DI.B.03.1316
 
-Amt für
-Soziales
+…
 
-Entscheid über
-Gesuch zur Überschreitung der
-Höchstansätze
-bei der Intensivbetreuung von
-Menschen mit
-Behinderung
+…
 
-Art. 5 Abs. 3
-des Regierungsbeschlusses über
-die Höchstansätze
-für Leistungen
-in anerkannten
-Einrichtungen
-für erwachsene
-Menschen mit
-Behinderung
+…
 
-Leiterin oder Leiter
-der Abteilung
-Behinderung
+…
 
-DI.B.03.1415
+DI.B.03.1417
 
 Amt für
 Soziales
@@ -4477,14 +4484,16 @@ der Abteilung
 Familie und
 Sozialhilfe
 
-12
 13
 14
 15
+16
+17
 
 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 Aufgehoben durch XXI. Nachtrag vom 16. November 2021, nGS 2021-085.
 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+Aufgehoben durch XXVI. Nachtrag vom 4. Februar 2025, nGS 2025-007.
 Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 
 141.41
@@ -4504,7 +4513,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.04 16
+DI.B.04 18
 
 Grundbuchaufsicht
 
@@ -4536,7 +4545,7 @@ Mitarbeiter
 der Abteilung
 Grundbuchaufsicht
 
-DI.B.05 17
+DI.B.05 19
 
 …
 
@@ -4546,7 +4555,7 @@ DI.B.05 17
 
 …
 
-DI.B.05.0118
+DI.B.05.0120
 
 Amt für Kultur
 
@@ -4564,7 +4573,7 @@ der Abteilung
 Denkmalpflege
 
 DI.B.05.01.01 Amt für
-19
+21
 Kultur
 
 Erhebung von
@@ -4581,7 +4590,7 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0220
+DI.B.05.02 22
 
 Massnahmen und
 Art. 10 Bst. d
@@ -4601,13 +4610,13 @@ Archäologie
 
 Amt für Kultur
 
-16 Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-17	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+18 Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+19	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
 vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
-18	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-19	Eingefügt durch Abschnitt II des II. Nachtrags zur V zum Planungs- und Baugesetz vom
-13. Dezember 2022, nGS 2022-075 (sGS 731.11).
 20	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+21	Eingefügt durch Abschnitt II des II. Nachtrags zur V zum Planungs- und Baugesetz vom
+13. Dezember 2022, nGS 2022-075 (sGS 731.11).
+22	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 
@@ -4627,7 +4636,7 @@ Umschreibung
 Grundlage
 
 DI.B.05.02.01 Amt für
-21
+23
 Kultur
 
 Erhebung von
@@ -4645,7 +4654,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0322
+DI.B.05.0324
 
 …
 
@@ -4655,7 +4664,7 @@ DI.B.05.0322
 
 …
 
-DI.B.05.04 23
+DI.B.05.04 25
 
 Amt für Kultur
 
@@ -4673,7 +4682,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.05 23
+DI.B.05.05 25
 
 Amt für Kultur
 
@@ -4691,7 +4700,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.06 24
+DI.B.05.06 25
 
 Amt für Kultur
 
@@ -4712,7 +4721,7 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturerbe
 
-DI.B.05.0725
+DI.B.05.0726
 
 Amt für Kultur
 
@@ -4732,15 +4741,13 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturförderung
 
-21	Eingefügt durch Abschnitt II des II. Nachtrags zur V zum Planungs- und Baugesetz vom
+23	Eingefügt durch Abschnitt II des II. Nachtrags zur V zum Planungs- und Baugesetz vom
 13. Dezember 2022, nGS 2022-075 (sGS 731.11).
-22	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+24	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
 2019-048 (sGS 277.12).
-23	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+25	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
 2019-048 (sGS 277.12).
-24	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048 (sGS 277.12).
-25	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
+26	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
 2019-047.
 
 141.41
