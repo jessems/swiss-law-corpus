@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/229559/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "pdf"
 ---
@@ -13,11 +13,12 @@ format: "pdf"
 Gesetz
 über das Polizeiwesen
 (Polizeigesetz, PolG)
-vom 11. Juni 2014 (Stand 1. Januar 2022)
+vom 11. Juni 2014 (Stand 1. März 2025)
 
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung,
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, *
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -91,16 +92,16 @@ Amts- und Vollzugshilfe für Verwaltung und Justiz;
 6.
 Betrieb der kantonalen Alarmstelle sowie Hilfeleistung bei Not
 und im Katastrophenfall;
-7.
-Wahrnehmung der Aufgaben der Bewilligungsbehörde im Sinne
-des Konkordates über private Sicherheitsdienstleistungen 3);
+7. * …
+7a. * Ergreifung von beratenden und präventiven Schutzmassnahmen
+im Rahmen des Bedrohungsmanagements;
 8.
 Erfüllung der weiteren ihr durch die Gesetzgebung übertragenen
 Aufgaben.
 3
 
 Sie ist die für die Fälle häuslicher Gewalt zuständige kantonale Stelle
-gemäss Art. 55a Abs. 2 StGB4). *
+gemäss Art. 55a Abs. 2 StGB3). *
 4
 
 Art. 4
@@ -129,11 +130,9 @@ vorsieht.
 2
 
 3)
-4)
 
 2
 
-NG 911.2
 SR 311.0
 
 911.1
@@ -199,7 +198,7 @@ Personalrechtlich unterstehen sie dem Kanton Nidwalden.
 911.1
 Soweit die Polizeiangehörigen durch die am Einsatzort geltenden Bestimmungen über die Haftung für von ihnen verursachte Schäden
 schlechter gestellt werden als bei der Anwendung des Gesetz über die
-Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz) 5),
+Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)4),
 übernimmt der Kanton den Mehrbetrag.
 3
 
@@ -243,7 +242,7 @@ welche die öffentliche Sicherheit und Ordnung unmittelbar stört oder gefährde
 verantwortlich ist.
 1
 
-5)
+4)
 
 4
 
@@ -283,8 +282,7 @@ Art. 15
 
 Betreten privater Grundstücke und Räume
 
-Die Polizei kann zur Erfüllung ihrer Aufgaben private Grundstücke
-ohne Einwilligung der Person betreten, die am Grundstück die Sachherrschaft hat.
+Die Polizei kann zur Erfüllung ihrer Aufgaben private Grundstücke ohne Einwilligung der Person betreten, die am Grundstück die Sachherrschaft hat.
 1
 
 Sie kann private Räume ohne Einwilligung des Berechtigten nur zur
@@ -562,6 +560,120 @@ Befragung
 Die Polizei kann eine Person ohne Beachtung besonderer Formvorschriften zu Sachverhalten befragen.
 1
 
+3.3a Bedrohungsmanagement *
+Art. 30a *
+
+Erkennung, Einschätzung
+
+Die Polizei ergreift zur frühzeitigen Erkennung und Einschätzung von
+Gefährdungssituationen sowie zur Verhinderung von möglichen Straftaten die notwendigen präventiven und beratenden Massnahmen.
+1
+
+2
+
+Sie kann ein Fallmonitoring betreiben.
+
+Fehlen hinreichende Anzeichen für eine Gefährdungssituation, löscht
+die Polizei die erhobenen Personendaten unverzüglich.
+3
+
+Der Regierungsrat ernennt eine Fachgruppe als beratendes Organ.
+Die Mitglieder der Fachgruppe können besonders schützenswerte Daten und Persönlichkeitsprofile bearbeiten und untereinander austauschen.
+4
+
+Art. 30b *
+
+Melderecht, Auskunftspflicht
+
+Bei Anzeichen von Gefährdungssituationen sind gegenüber der Polizei
+zur Meldung berechtigt:
+1.
+bei Gerichtsbehörden die Präsidentinnen oder Präsidenten und
+deren Stellvertretungen;
+2.
+bei kantonalen Behörden und Amtsstellen die Vorsteherinnen
+oder Vorsteher der Direktionen und Ämter sowie deren Stellvertretungen;
+3.
+bei öffentlich-rechtlichen Anstalten die Direktorin oder der Direktor
+sowie deren Stellvertretungen;
+1
+
+10
+
+911.1
+4.
+5.
+6.
+
+bei Gemeindebehörden die Gemeindeschreiberinnen und
+Gemeindeschreiber und die Schulleiterinnen und Schulleiter sowie deren Stellvertretungen;
+Gesundheitsfachpersonen gemäss Gesundheitsgesetz;
+leitende Organe von Organisationen, die öffentliche Aufgaben
+wahrnehmen.
+
+Meldeberechtigte Personen müssen gegenüber der Polizei auf Anfrage Auskunft über gefährdende Personen erteilen.
+2
+
+Für die Meldung und die Auskünfte sind die kommunalen und kantonalen Angestellten und Behördenmitglieder vom Amtsgeheimnis und die
+Gesundheitsfachpersonen vom Berufsgeheimnis entbunden.
+3
+
+Die Polizei kann im sozialen Umfeld der gefährdenden Person um
+Auskunft ersuchen. Die Personen aus dem sozialen Umfeld sind gegenüber der Polizei nicht zur Auskunft verpflichtet.
+4
+
+Art. 30c *
+
+Massnahmen
+1. Präventivansprache
+
+Liegen Anzeichen für eine Gefährdungssituation vor, kann die Polizei
+die gefährdende Person ansprechen und sie auf allfällige Straffolgen
+hinweisen.
+1
+
+Die Präventivansprache kann entweder direkt, auf Vorladung hin oder
+schriftlich erfolgen.
+2
+
+Art. 30d *
+
+2. Auflagen
+
+Liegen Anzeichen für eine Gefährdungssituation vor, kann die Polizei
+die gefährdende Person verpflichten:
+1.
+sich für eine bestimmte Dauer zu bestimmten Zeiten und bei einer
+bestimmten Behörde oder Amtsstelle zu melden;
+2.
+an Beratungsangeboten teilzunehmen.
+1
+
+Die Auflage ist auf sechs Monate begrenzt. Sie kann wiederholt angeordnet werden.
+2
+
+Art. 30e *
+
+3. weitere Massnahmen
+
+Sind von der Gefährdungssituation Dritte betroffen, kann die Polizei
+diese informieren.
+1
+
+Betrifft die Gefährdungssituation den Arbeitsplatz und können Personen an der Arbeitsstelle gefährdet sein, erfolgt die Information gegenüber der Arbeitgeberin oder dem Arbeitgeber der gefährdenden Person.
+2
+
+11
+
+911.1
+Die Polizei kann betroffenen Personen oder Organisationen eine visuelle Aufnahme der gefährdenden Person zur Verfügung stellen. Sie
+kann zu diesem Zweck auf vorhandene Daten zurückgreifen.
+3
+
+Die Polizei hat die Persönlichkeitsrechte der gefährdenden Person und
+von Dritten soweit möglich zu wahren.
+4
+
 3.4 Wegweisung und Fernhaltung
 Art. 31
 
@@ -581,16 +693,59 @@ die Person selber ernsthaft und unmittelbar gefährdet ist; oder
 die Wahrung der Rechte von Personen dies erfordert.
 1
 
-In besonderen Fällen, insbesondere bei Ausführungs-, Fortsetzungsoder Wiederholungsgefahr der Gefährdung oder Störung, kann die Polizei das Verbot unter Androhung der Straffolgen von Art. 292 Strafgesetzbuch (StGB)6) für höchstens 14 Tage verfügen.
+In besonderen Fällen, insbesondere bei Ausführungs-, Fortsetzungsoder Wiederholungsgefahr, kann die Polizei das Verbot für höchstens
+14 Tage verfügen. *
 2
 
-6)
+Art. 31a *
 
-SR 311.0
+Häusliche Gewalt, Stalking
+1. Massnahmen
 
-10
+Die Polizei kann gegen eine Person ein Rayon-, Annäherungs- und
+Kontaktverbot aussprechen, wenn:
+1.
+die Person eine andere Person innerhalb einer bestehenden oder
+aufgelösten familiären oder partnerschaftlichen Beziehung ernsthaft gefährdet oder mit einer ernsthaften Gefährdung droht; oder
+2.
+die Person eine andere Person direkt, über Dritte oder unter Verwendung von Kommunikationsmitteln wiederholt bedroht, belästigt, verfolgt, ihr auflauert oder nachstellt.
+1
+
+Die Polizei kann dieser Person insbesondere verbieten:
+1.
+sich an bestimmten, eng umgrenzten Orten, namentlich bestimmten Strassen, Plätzen oder Quartieren, aufzuhalten;
+2
+
+12
 
 911.1
+2.
+3.
+
+sich einer bestimmten oder dieser nahestehenden Person anzunähern;
+mit einer bestimmten oder dieser nahestehenden Person in irgendeiner Form Kontakt aufzunehmen oder sie in anderer Weise
+zu belästigen.
+
+Massnahmen nach dem Gesetz zum Schutz der Persönlichkeit (Persönlichkeitsschutzgesetz, PSchG)5) bleiben vorbehalten.
+3
+
+Art. 31b *
+
+2. Verfahren und Rechtsschutz
+
+Die Anordnung erfolgt schriftlich und gilt höchstens 14 Tage ab Mitteilung.
+1
+
+Die Polizei informiert die involvierten Personen über die Möglichkeiten
+der gerichtlichen Überprüfung und die Verlängerung des Verbots durch
+das Zivilgericht.
+2
+
+Für die Aushändigung der Anordnung und die Zustellung an das
+Kantonsgericht, die gerichtliche Beurteilung, die Verlängerung des Verbots, das Verhältnis zu anderen Massnahmen sowie die Kosten im Gerichtsverfahren sind Art. 9 Abs. 3–4, Art. 10–12 sowie Art. 14 und Art. 20
+PSchG6) sinngemäss anwendbar.
+3
+
 3.5 Zu- und Rückführung
 Art. 32
 
@@ -614,6 +769,15 @@ Anzeichen von Alkohol-, Betäubungsmittel-, oder sonstigem
 Suchtmittelmissbrauch aufweist.
 1
 
+5)
+6)
+
+NG 211.2
+NG 211.2
+
+13
+
+911.1
 Die Polizei führt die Person ohne Verzug der Inhaberin oder dem Inhaber der elterlichen Sorge oder Obhut, der Kindes- und Erwachsenenschutzbehörde oder einer anderen zuständigen Stelle zu.
 2
 
@@ -643,19 +807,14 @@ und unmittelbar gefährdet;
 sie sich in einem die freie Willensbildung beeinträchtigenden Zustand befindet;
 3.
 dadurch weitere Störungen der öffentlichen Sicherheit und Ordnung vermieden werden können;
-1
-
-11
-
-911.1
 4.
-5.
-6.
-
 voraussichtlich eine fürsorgerische Unterbringung anzuordnen ist;
+5.
 sie sich einer Freiheitsstrafe oder einer freiheitsentziehenden
 Massnahme durch Flucht entzogen hat; oder
+6.
 dies zur Sicherstellung einer Zu- oder Rückführung notwendig ist.
+1
 
 Art. 36
 
@@ -674,6 +833,9 @@ Richterliche Überprüfung
 Die Rechtmässigkeit des Freiheitsentzuges ist auf Antrag der betroffenen Person so rasch als möglich richterlich zu überprüfen.
 1
 
+14
+
+911.1
 2
 
 Zuständig ist das Verwaltungsgericht als Einzelgericht.
@@ -704,9 +866,6 @@ Die Durchsuchung wird von einer Person gleichen Geschlechts vorgenommen, es sei 
 Weitergehende körperliche Untersuchungen, insbesondere im Intimbereich, sind unter den Voraussetzungen gemäss Abs. 1 Ziff. 1–5 zulässig. Die Polizei beauftragt damit eine Ärztin oder einen Arzt.
 3
 
-12
-
-911.1
 Art. 39
 
 Sachen
@@ -731,6 +890,9 @@ Die Durchsuchung erfolgt nach Möglichkeit in Gegenwart der Person,
 welche die Sachherrschaft ausübt.
 2
 
+15
+
+911.1
 Art. 40
 
 Räume
@@ -768,9 +930,6 @@ um zu verhindern, dass eine in Gewahrsam genommene Person
 sie missbräuchlich verwendet.
 1
 
-13
-
-911.1
 Art. 42
 
 Rückgabe
@@ -788,6 +947,9 @@ Sicherstellung erfolgte.
 Kann ein Tier weder zurückgegeben noch anderweitig platziert werden, ist über das weitere Vorgehen unter Beizug der für das Veterinärwesen zuständigen kantonalen Stelle zu entscheiden.
 3
 
+16
+
+911.1
 Art. 43
 
 Verwertung, Vernichtung
@@ -828,9 +990,6 @@ Die Massnahmen gemäss Art. 43 und Art. 44 werden der betroffenen
 Person angedroht. In dringenden Fällen kann von der Androhung abgesehen werden.
 1
 
-14
-
-911.1
 3.9 Überwachung und Informationsbeschaffung
 Art. 46
 
@@ -845,11 +1004,16 @@ Tonaufnahmen machen oder Daten speichern, wenn:
 1.
 konkrete Anhaltspunkte bestehen, dass es zu Verbrechen oder
 Vergehen kommen könnte und es sich zur Abwehr drohender Gefahren als geeignet und erforderlich erweist;
-2.
-eine gesetzliche Grundlage dies vorsieht; oder
-3.
-es sich um einen polizeilichen Sondereinsatz handelt.
 2
+
+17
+
+911.1
+2.
+3.
+
+eine gesetzliche Grundlage dies vorsieht; oder
+es sich um einen polizeilichen Sondereinsatz handelt.
 
 Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
 3
@@ -878,9 +1042,6 @@ Sie kann auch in elektronischen Medien erfolgen.
 Für den Einsatz technischer Geräte gilt Art. 46 Abs. 2 und 3 sinngemäss.
 4
 
-15
-
-911.1
 Art. 48
 
 Verdeckte Vorermittlung
@@ -905,6 +1066,9 @@ Die Polizei stattet die verdeckt Vorermittelnden mit einer Legende aus,
 die ihnen eine Identität verleiht, die von der wahren Identität abweicht.
 3
 
+18
+
+911.1
 Für den Einsatz technischer Geräte gilt Art. 46 Abs. 2 und 3 sinngemäss.
 4
 
@@ -914,10 +1078,10 @@ Art. 289 StPO7).
 
 Art. 49
 
-Verdeckte Registrierung
+Verdeckte Registrierung, gezielte Kontrolle *
 
 Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen und Fahrzeuge gemäss Art. 36 ff. des EU-Beschlusses
-über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten Generation (SIS II) 8) verdeckt registrieren lassen.
+über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten Generation (SIS II)8) zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle ausschreiben. *
 1
 
 Art. 50
@@ -927,15 +1091,6 @@ Vertrauliche Quellen
 Zum Zweck der Informationsbeschaffung kann die Polizei unter Zusicherung der Vertraulichkeit von Informantinnen beziehungsweise Informanten oder Vertrauenspersonen einzelfallweise Hinweise entgegennehmen, die der polizeilichen Aufgabenerfüllung dienen.
 1
 
-7)
-8)
-
-SR 312.0
-Beschluss 2007/533/JI vom 12. Juni 2007, Amtsblatt der EU Nr. L 205/63 vom 7.8.2007
-
-16
-
-911.1
 Art. 51
 
 Überwachung des Fernmeldeverkehrs
@@ -954,6 +1109,17 @@ schwerdeinstanz ist das Verwaltungsgericht.
 
 Be-
 
+SR 312.0
+Beschluss 2007/533/ vom 12. Juni 2007, Amtsblatt der EU Nr. L 205/63 vom 7. August
+2007
+9)
+SR 780.1
+7)
+8)
+
+19
+
+911.1
 4 Dienstrecht
 Art. 52
 
@@ -995,13 +1161,6 @@ Ergänzende Bestimmungen
 Der Regierungsrat erlässt in einer Verordnung insbesondere Vorschriften über die Organisation, die Bekleidung, die Ausrüstung und die Bewaffnung.
 1
 
-9)
-
-SR 780.1
-
-17
-
-911.1
 5 Datenschutz
 Art. 56
 
@@ -1019,15 +1178,25 @@ Datenbeschaffung und -bearbeitung, Datenbearbeitungssysteme
 Die Polizei kann zur Erfüllung ihrer Aufgaben:
 1.
 Daten beschaffen, bearbeiten sowie geeignete Datenbearbeitungssysteme aufbauen und betreiben;
+1
+
+10)
+
+NG 232.1
+
+20
+
+911.1
 2.
+
 besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, soweit es zur Verhinderung und Erkennung von Verbrechen und Vergehen unentbehrlich ist;
+2a. * im Rahmen des Bedrohungsmanagements besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten und
+beschaffen;
 3.
 nicht verifizierte Daten und Daten über Anhaltspunkte bearbeiten;
 oder
 4.
 betroffenen Personen die Einsichtnahme in Daten verweigern, soweit dies für die Erfüllung ihrer Aufgabe notwendig ist.
-1
-
 Art. 58
 
 Datenweitergabe
@@ -1050,25 +1219,27 @@ Das gegenseitige Übernehmen von Stammdaten sowie der Austausch
 von Informationen über laufende und abgeschlossene Verfahren zwischen Staatsanwaltschaft und Polizei sind zulässig.
 3
 
-10)
-
-NG 232.1
-
-18
-
-911.1
 Die Bekanntgabe von Personendaten, die bei einem Schengen-Staat
 erhoben wurden, an einen Drittstaat, eine internationale Einrichtung
 oder an Private richtet sich ausserhalb von Strafverfahren sinngemäss
 nach dem Bundesgesetz über den Informationsaustausch zwischen den
 Strafverfolgungsbehörden des Bundes und denjenigen der anderen
-Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG) 11).
+Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG)11).
 4
 
 Besonders schützenswerte Personendaten dürfen nur gemäss Art. 11
 Abs. 2 kDSG12) weitergegeben werden.
 5
 
+11)
+12)
+
+SR 362.2
+NG 232.1
+
+21
+
+911.1
 Art. 59
 
 Datenaustausch im Abrufverfahren
@@ -1107,15 +1278,6 @@ spätestens 5 Jahren nach deren Erhebung, wenn die Polizei die
 Daten von sich aus erhoben hat.
 1
 
-11)
-12)
-
-SR 362.2
-NG 232.1
-
-19
-
-911.1
 Besteht berechtigter Grund zur Annahme, dass eine Löschung die
 schutzwürdigen Interessen der betroffenen Person beeinträchtigen würde, werden die personenbezogenen Daten nicht gelöscht, sondern lediglich gesperrt. Gesperrte Daten dürfen nur zu dem Zweck verarbeitet
 werden, der ihrer Löschung entgegenstand.
@@ -1124,6 +1286,9 @@ werden, der ihrer Löschung entgegenstand.
 Anonymisierte Aufnahmen dürfen unbefristet zu Schulungs- und Ausbildungszwecken sowie Öffentlichkeitsarbeit verwendet werden.
 3
 
+22
+
+911.1
 6 Kosten und Haftung
 Art. 61
 
@@ -1169,13 +1334,6 @@ Die Rückgabe von sichergestellten Tieren, Fahrzeugen und Sachen
 kann von der Zahlung der Kosten abhängig gemacht werden.
 2
 
-13)
-
-NG 265.5
-
-20
-
-911.1
 Art. 63
 
 Haftung
@@ -1183,6 +1341,15 @@ Haftung
 Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes14).
 1
 
+13)
+14)
+
+NG 265.5
+NG 161.2
+
+23
+
+911.1
 7 Alarmanlagen
 Art. 64
 
@@ -1220,15 +1387,6 @@ Für die Tiere, Fahrzeuge und Sachen, welche vor dem Inkrafttreten
 dieses Gesetzes sichergestellt wurden, gelangt Art. 62 nicht zur Anwendung.
 1
 
-14)
-15)
-
-NG 161.2
-NG 265.1
-
-21
-
-911.1
 Art. 68
 
 Änderung bisherigen Rechts
@@ -1245,6 +1403,16 @@ Art. 69
 Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)17) wird wie folgt geändert: …
 1
 
+NG 265.1
+NG 211.1
+17)
+NG 261.1
+15)
+16)
+
+24
+
+911.1
 Art. 70
 
 3. Verwaltungsrechtspflegeverordnung
@@ -1266,7 +1434,7 @@ Art. 72
 
 5. Kantonales Strassenverkehrsgesetz
 
-Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz) 20)
+Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz)20)
 wird wie folgt geändert: …
 1
 
@@ -1284,24 +1452,6 @@ Art. 74
 Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)22) wird wie folgt geändert: …
 1
 
-NG 211.1
-NG 261.1
-18)
-NG 265.1
-19)
-NG 421.1
-20)
-NG 651.1
-21)
-NG 761.1
-22)
-NG 911.1
-16)
-17)
-
-22
-
-911.1
 Art. 75
 
 Aufhebung bisherigen Rechts
@@ -1320,17 +1470,27 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest 24).
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest24).
 
+NG 265.1
+NG 421.1
+20)
+NG 651.1
+21)
+NG 761.1
+22)
+NG 911.1
 23)
-24)
-
 NG 911.11
+24)
 In Kraft seit 1. November 2014
+18)
+19)
 
-23
+25
 
 911.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1372,9 +1532,160 @@ eingefügt
 
 A 2021, 1786, 2311
 
-24
+27.11.2024
+
+01.03.2025
+
+Ingress
+
+geändert
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 3 Abs. 3, 7.
+
+aufgehoben
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 3 Abs. 3, 7a.
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Titel 3.3a
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 30a
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 30b
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 30c
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 30d
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 30e
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 31 Abs. 2
+
+geändert
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 31a
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 31b
+
+eingefügt
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 49
+
+Titel geändert
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 49 Abs. 1
+
+geändert
+
+2025-008
+
+27.11.2024
+
+01.03.2025
+
+Art. 57 Abs. 1, 2a.
+
+eingefügt
+
+2025-008
+
+26
 
 911.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1396,6 +1707,36 @@ Erstfassung
 
 A 2014, 1085, 1578
 
+Ingress
+
+27.11.2024
+
+01.03.2025
+
+geändert
+
+2025-008
+
+Art. 3 Abs. 3, 7.
+
+27.11.2024
+
+01.03.2025
+
+aufgehoben
+
+2025-008
+
+Art. 3 Abs. 3, 7a.
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
 Art. 3 Abs. 4
 
 29.09.2021
@@ -1405,6 +1746,126 @@ Art. 3 Abs. 4
 eingefügt
 
 A 2021, 1786, 2311
+
+Titel 3.3a
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 30a
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 30b
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 30c
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 30d
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 30e
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 31 Abs. 2
+
+27.11.2024
+
+01.03.2025
+
+geändert
+
+2025-008
+
+Art. 31a
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 31b
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
+
+Art. 49
+
+27.11.2024
+
+01.03.2025
+
+Titel geändert
+
+2025-008
+
+Art. 49 Abs. 1
+
+27.11.2024
+
+01.03.2025
+
+geändert
+
+2025-008
+
+Art. 57 Abs. 1, 2a.
+
+27.11.2024
+
+01.03.2025
+
+eingefügt
+
+2025-008
 
 Art. 65
 
@@ -1416,4 +1877,4 @@ totalrevidiert
 
 A 2015, 881, 1338
 
-25
+27
