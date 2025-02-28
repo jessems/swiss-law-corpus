@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/244396/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. Juli 2023)
+vom 20. November 2007 (Stand 1. März 2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -499,20 +499,28 @@ schriftlich einzureichen. Die Anstellungsbehörde entscheidet nach Rücksprache 
 schriftlich und auf Wunsch in Form einer Verfügung mitzuteilen. *
 Art. 21
 
-Mitarbeitendengespräch / Vorgesetzenbeurteilung *
+Mitarbeitendengespräch *
 
 1
 
-Im Mitarbeitendengespräch wird auf der Grundlage des Stellenbeschriebs
-die Zielerreichung, die Qualität der Arbeit, das Verhalten und die Leistung
-beurteilt. Das Mitarbeitendengespräch dient der Förderung und der Motivation der Angestellten und gibt ihnen Gelegenheit, ihre Anliegen vorzubringen.
-Im Mitarbeitendengespräch werden die Ziele und allfällige Entwicklungsmassnahmen vereinbart.
+Das Mitarbeitendengespräch dient der Förderung und der Motivation der
+Angestellten. Es gibt ihnen Gelegenheit, ihre Anliegen zum Anstellungsverhältnis vorzubringen und sich zur Zusammenarbeit und zum Führungsverhalten der Vorgesetzten zu äussern. *
 2
 
-Aufbau und Methodik von Mitarbeitendengesprächen sowie der Vorgesetztenbeurteilungen erfolgen nach den Weisungen des Regierungsrates.
+Im Mitarbeitendengespräch werden auf der Grundlage des Stellenbeschriebs die Zielerreichung, die Qualität der Arbeit, das Verhalten und die
+Leistung der Mitarbeitenden beurteilt. Es werden Ziele und allfällige Entwicklungsmassnahmen vereinbart. *
 3
 
-Vor Ablauf der Probezeit ist mit der oder dem Angestellten ein Mitarbeitendengespräch zu führen.
+Die Beurteilung der Mitarbeitenden bildet die Grundlage für individuelle
+Lohnmassnahmen. Die Beurteilung hat auf sachlichen Kriterien und Merkmalen zu beruhen, die für das Anstellungsverhältnis massgebend sind. Die
+Bewertungen müssen nachvollziehbar sein. *
+4
+
+Bei Uneinigkeit über die Beurteilung können Mitarbeitende eine Aussprache mit der Anstellungsbehörde verlangen. *
+5
+
+Das Personalamt stellt einen Beurteilungsbogen mit Wegleitung zur Verfügung, der von der vorgesetzten Stelle auszufüllen ist. Beurteilungsbogen
+und Wegleitung bedürfen der Genehmigung durch den Regierungsrat. *
 Art. 22
 
 Förderung der Angestellten
@@ -527,12 +535,6 @@ durch den Kanton sowie die Rückzahlungspflicht der oder des Angestellten. *
 
 Fortbildung ist obligatorisch und der Kanton trägt die Kosten. Es besteht
 keine Rückzahlungspflicht der oder des Angestellten.
-3
-
-Die individuelle Weiterbildung wird auf Antrag der oder des Angestellten
-oder der Anstellungsbehörde in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine
-allfällige Kostenbeteiligung durch den Kanton sowie die Rückerstattungspflicht der oder des Angestellten. Die Kostenbeteiligung ist abhängig vom
-Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten. *
 
 9
 
@@ -540,6 +542,12 @@ Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten K
 
 Ausserrhodische Gesetzessammlung
 
+3
+
+Die individuelle Weiterbildung wird auf Antrag der oder des Angestellten
+oder der Anstellungsbehörde in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine
+allfällige Kostenbeteiligung durch den Kanton sowie die Rückerstattungspflicht der oder des Angestellten. Die Kostenbeteiligung ist abhängig vom
+Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten. *
 4
 
 Die gesamten Kosten der Aus- oder Weiterbildung setzen sich zusammen
@@ -584,6 +592,13 @@ Die «Intensiv-Weiterbildung» ist vor Erreichen des 55. Altersjahrs anzutreten.
 
 Bedingungen für die Absolvierung der «Intensiv-Weiterbildung» sind, dass
 die Stellvertretung sichergestellt ist und der Schule durch die Wahl des Zeitpunkts keine Nachteile entstehen.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+142.212
+
 4
 
 Das Programm der «Intensiv-Weiterbildung» steht im Zusammenhang mit
@@ -594,13 +609,6 @@ den Schulleitungen Richtlinien zur Programmgestaltung. *
 Der Lohn sowie die Kosten der Stellvertretung gehen zulasten des
 Kantons. Die Lehrenden haben einen Teil der Spesen (Reisen, Verpflegung,
 Unterkunft) selbst zu tragen.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-142.212
-
 6
 
 Die Rückerstattungspflicht des bezogenen Lohnes richtet sich nach
@@ -648,7 +656,12 @@ c) Erfassung der Arbeitszeit
 1
 
 Die Angestellten erfassen ihre Arbeitszeit. Die vorgesetzte Stelle überwacht die Arbeitszeiterfassung (Art. 8).
+11
+
+142.212
 Art. 30
+
+Ausserrhodische Gesetzessammlung
 
 d) Arbeitszeitmodelle
 
@@ -659,15 +672,8 @@ werden geregelt im:
 a)
 Anhang 1 für die kantonale Verwaltung;
 b)–c) * …
-11
-
-142.212
 d)
-
-Ausserrhodische Gesetzessammlung
-
 Anhang 4 für die Fachpersonen der Logopädie und Psychomotorik.
-
 Art. 31
 
 e) Vertrauensarbeitszeit *
@@ -702,6 +708,7 @@ a)
 b)
 c)
 d)
+2
 
 sie die notwendigen persönlichen Voraussetzungen mitbringen,
 die betreffenden Aufgaben fürs Homeoffice geeignet sind,
@@ -709,10 +716,15 @@ die betrieblichen Gegebenheiten die Arbeit im Homeoffice zulassen
 und
 der Arbeitsplatz im Homeoffice den betrieblichen Anforderungen entspricht.
 
-2
-
 Auf die Ermöglichung von Homeoffice besteht kein Rechtsanspruch. Die
 Anstellungsbehörde kann die Bewilligung jederzeit widerrufen.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+142.212
+
 3
 
 Die Nutzung privater Infrastruktur für das Homeoffice wird nicht entschädigt. Vorbehalten bleiben abweichende Regelungen, wenn kein fester
@@ -721,15 +733,8 @@ Arbeitsplatz zur Verfügung steht.
 
 Das Personalamt erlässt Richtlinien zum Homeoffice in der kantonalen
 Verwaltung. Die betroffenen Anstellungsbehörden sind vorgängig anzuhören.
-
-12
-
-Ausserrhodische Gesetzessammlung
-
 Art. 32
 1
-
-142.212
 
 Meldepflichten *
 
@@ -771,18 +776,17 @@ Das Gesundheitsmanagement dient der Gesundheit und dem Wohlbefinden der Mitarbei
 
 Das Departement Finanzen unterbreitet dem Regierungsrat zu diesem
 Zweck ein Konzept mit Massnahmen. Es bezeichnet eine Fachstelle für Gesundheitsmanagement, das die Massnahmen koordiniert und die Organisationseinheiten bei der Umsetzung unterstützt.
-Art. 33b * Case Management
-1
-
-Das Departement Finanzen stellt sicher, dass für Angestellte mit gesundheitlichen Beeinträchtigungen ein Case Management zur Verfügung steht.
-Es kann zu diesem Zweck Leistungsvereinbarungen mit Dritten abschliessen.
-
 13
 
 142.212
 
 Ausserrhodische Gesetzessammlung
 
+Art. 33b * Case Management
+1
+
+Das Departement Finanzen stellt sicher, dass für Angestellte mit gesundheitlichen Beeinträchtigungen ein Case Management zur Verfügung steht.
+Es kann zu diesem Zweck Leistungsvereinbarungen mit Dritten abschliessen.
 2
 
 Das Case Management leistet Unterstützung und Beratung im Sozial-, Gesundheits- und Versicherungsbereich. Es orientiert sich dabei an fachlichen
@@ -831,22 +835,22 @@ Gehör zu gewähren.
 
 …*
 
-Art. 35
-1
-
-Besondere Verpflichtungen *
-
-Ist im Arbeitsvertrag die besondere Pflicht der Verwendung bestimmter Geräte, Arbeitskleider oder Sicherheitsvorrichtungen vorgesehen, so ist der
-Arbeitgeber für deren zur Verfügungstellung und Instandhaltung zuständig.
-
 14
 
 Ausserrhodische Gesetzessammlung
 
-Art. 36
-1
+Art. 35
 
 142.212
+
+Besondere Verpflichtungen *
+
+1
+
+Ist im Arbeitsvertrag die besondere Pflicht der Verwendung bestimmter Geräte, Arbeitskleider oder Sicherheitsvorrichtungen vorgesehen, so ist der
+Arbeitgeber für deren zur Verfügungstellung und Instandhaltung zuständig.
+Art. 36
+1
 
 Einschränkung des Streikrechts *
 
@@ -887,15 +891,15 @@ Zugriff auf das Personaldossier haben nur die Anstellungsbehörden und
 das Personalamt. Andere Verwaltungsstellen haben Zugang zu Dokumenten
 des Personaldossiers, soweit es für die Erfüllung ihrer Aufgaben notwendig
 ist. Vorbehalten bleiben die Bestimmungen des Archivgesetzes.
-3
-
-Das Personaldossier kann zum Zweck der Personal-, Lohn- und Versicherungsbewirtschaftung im Personalinformationssystem bearbeitet werden. Es ist vor unberechtigtem Zugriff zu schützen.
-
 15
 
 142.212
 
 Ausserrhodische Gesetzessammlung
+
+3
+
+Das Personaldossier kann zum Zweck der Personal-, Lohn- und Versicherungsbewirtschaftung im Personalinformationssystem bearbeitet werden. Es ist vor unberechtigtem Zugriff zu schützen.
 
 VIII. Massnahmen bei ungenügender Leistung oder
 Pflichtverletzung *
@@ -927,11 +931,18 @@ Art. 39 *
 
 X. Beendigung des Arbeitsverhältnisses
 Art. 40–41 *
-Art. 42
+
+16
+
+…
 
 (10.)
 
-…
+Ausserrhodische Gesetzessammlung
+
+Art. 42
+
+142.212
 
 Kündigung durch die oder den Angestellten
 
@@ -944,14 +955,8 @@ und informiert die Anstellungsbehörde. *
 
 Die Anstellungsbehörde legt das Weitere nach Art. 43 Abs. 1 lit. a-e fest
 und teilt es der oder dem Angestellten schriftlich mit. *
-16
-
-Ausserrhodische Gesetzessammlung
-
 Art. 43
 1
-
-142.212
 
 Kündigung durch die Anstellungsbehörde *
 
@@ -998,7 +1003,13 @@ Eine erhebliche Zahl von Kündigungen liegt vor, wenn innerhalb von
 2
 
 Der Regierungsrat erlässt in Zusammenarbeit mit der Vertretung der Angestellten einen Mustersozialplan.
+
+17
+
+142.212
 Art. 46
+
+Ausserrhodische Gesetzessammlung
 
 Grundloses Nichtantreten oder Verlassen des Arbeitsplatzes *
 
@@ -1007,12 +1018,6 @@ Grundloses Nichtantreten oder Verlassen des Arbeitsplatzes *
 Ein grundloses Nichtantreten oder Verlassen des Arbeitsplatzes durch die
 oder den Angestellten ist von der vorgesetzten Stelle in jedem Fall innert
 nützlicher Frist an die Anstellungsbehörde und das Personalamt zu melden. *
-
-17
-
-142.212
-
-Ausserrhodische Gesetzessammlung
 
 XI. Schlussbestimmungen
 Art. 47
@@ -1622,6 +1627,12 @@ Beschluss
 13.06.2023
 13.06.2023
 13.06.2023
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
 
 Inkrafttreten
 01.01.2017
@@ -1646,6 +1657,12 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
 
 Element
 Art. 40
@@ -1670,6 +1687,12 @@ Art. 19 Abs. 1bis
 Art. 19a
 Art. 19a Abs. 1
 Art. 25 Abs. 2
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 5
 
 Änderung
 aufgehoben
@@ -1694,6 +1717,12 @@ eingefügt
 Titel geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 142.212
 Lf. Nr. / Abl.
@@ -1719,6 +1748,12 @@ Lf. Nr. / Abl.
 1485 / 16.06.2023
 1485 / 16.06.2023
 1485 / 16.06.2023
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
 
 21
 
@@ -1993,6 +2028,12 @@ Art. 19b
 Art. 20
 Art. 20 Abs. 1
 Art. 21
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 5
 Art. 22
 Art. 22 Abs. 1
 Art. 22 Abs. 3
@@ -2035,12 +2076,6 @@ Art. 36 Abs. 1, a)
 Art. 37
 Art. 37 Abs. 1
 Art. 37 Abs. 2
-Art. 37 Abs. 3
-Art. 37a
-Titel 8.
-Art. 38 Abs. 1
-Art. 38 Abs. 1, a)
-Art. 38 Abs. 1, b)
 
 Beschluss
 13.06.2023
@@ -2049,6 +2084,12 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
 06.12.2016
 06.12.2016
 06.12.2016
@@ -2091,12 +2132,6 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
 
 Inkrafttreten
 01.07.2023
@@ -2105,6 +2140,12 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
+01.03.2025
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2147,12 +2188,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
 Titel geändert
@@ -2165,6 +2200,12 @@ Titel geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 Titel geändert
@@ -2203,12 +2244,6 @@ aufgehoben
 Titel geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 142.212
 Lf. Nr. / Abl.
@@ -2218,6 +2253,12 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
+1519 / 28.02.2025
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
@@ -2260,17 +2301,17 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
 
 23
 
 142.212
 Element
+Art. 37 Abs. 3
+Art. 37a
+Titel 8.
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
 Art. 38 Abs. 1, c)
 Art. 38 Abs. 2
 Art. 38a
@@ -2318,6 +2359,12 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
 26.04.2022
 06.12.2016
 09.12.2014
@@ -2342,11 +2389,23 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.06.2022
 01.01.2017
 01.01.2015
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 eingefügt
@@ -2371,6 +2430,12 @@ aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
