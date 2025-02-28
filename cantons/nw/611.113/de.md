@@ -1,0 +1,133 @@
+---
+jurisdiction: "NW"
+number: "611.113"
+title: "Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands"
+lang: "de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251251/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/35001"
+format: "pdf"
+---
+
+611.113
+Regierungsratsbeschluss
+zur Anwendbarkeit des Gewässerraumabstands
+vom 18. Februar 2025 (Stand 1. März 2025)
+
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 177d
+des Gesetzes vom 21. Mai 2014 über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz, PBG)1),
+beschliesst:
+Ziff. 1
+Die Bestimmungen zum Gewässerraumabstand gemäss Art. 118, 121
+und 122 der letzten vor der Änderung vom 29. Mai 2024 geltenden Fassung des Planungs- und Baugesetzes2) sind in den Gemeinden wie folgt
+anwendbar:
+1
+
+Gemeinde
+
+Anwendbarkeit des Gewässerraumabstands
+
+Beckenried
+
+noch anwendbar
+
+Buochs
+
+noch anwendbar
+
+Dallenwil
+
+noch anwendbar
+
+Emmetten
+
+noch anwendbar
+
+Ennetbürgen
+
+noch anwendbar
+
+Ennetmoos
+
+ab 1. März 2025 nicht mehr anwendbar
+
+Hergiswil
+
+ab 1. März 2025 nicht mehr anwendbar
+
+Oberdorf
+
+noch anwendbar
+
+Stans
+
+ab 1. März 2025 nicht mehr anwendbar
+
+Stansstad
+
+noch anwendbar
+
+Wolfenschiessen
+
+noch anwendbar
+
+1)
+2)
+
+NG 611.1
+NG 611.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+611.113
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.02.2025
+
+01.03.2025
+
+Erlass
+
+Erstfassung
+
+2025-007
+
+2
+
+611.113
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+18.02.2025
+
+01.03.2025
+
+Erstfassung
+
+2025-007
+
+3
