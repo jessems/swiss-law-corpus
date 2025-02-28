@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/247487/de"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 zur Erhaltung und Förderung der Gesundheit *
 (Gesundheitsgesetz, GesG)
-vom 30. Mai 2007 (Stand 1. Juli 2024)
+vom 30. Mai 2007 (Stand 1. März 2025)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
@@ -724,9 +724,8 @@ Meldepflicht, Melderecht *
 Gesundheitsfachpersonen haben aussergewöhnliche Todesfälle unverzüglich der Kantonspolizei zu melden.
 1
 
-Sie sind berechtigt, Wahrnehmungen, die auf ein Verbrechen gegen
-Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit
-schliessen lassen, der Kantonspolizei zu melden. *
+Sie sind berechtigt, Wahrnehmungen, die auf eine mögliche Straftat
+gegen Leib und Leben, die Freiheit, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen, der Kantonspolizei zu melden. *
 2
 
 Art. 33
@@ -1174,8 +1173,8 @@ bei Einwilligung der oder des Berechtigten;
 2.
 bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im
 Sinne des Schweizerischen Strafgesetzbuches30);
-3.
-gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
+3. * gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die Freiheit, die
+sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
 4.
 im Rahmen ihrer Meldepflicht gemäss Art. 32;
 5. * …
@@ -2761,6 +2760,20 @@ eingefügt
 
 2024-018
 
+27.11.2024 01.03.2025
+
+Art. 32 Abs. 2
+
+geändert
+
+2025-008
+
+27.11.2024 01.03.2025
+
+Art. 47 Abs. 2, 3. geändert
+
+2025-008
+
 39
 
 711.1
@@ -2923,6 +2936,14 @@ geändert
 
 A 2016, 707
 
+Art. 32 Abs. 2
+
+27.11.2024 01.03.2025
+
+geändert
+
+2025-008
+
 Art. 37
 
 20.04.2016 01.07.2016
@@ -3023,14 +3044,6 @@ eingefügt
 
 A 2014, 1856, A 2015, 52
 
-Art. 41e
-
-22.10.2014 01.01.2015
-
-eingefügt
-
-A 2014, 1856, A 2015, 52
-
 40
 
 711.1
@@ -3039,6 +3052,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+Art. 41e
+
+22.10.2014 01.01.2015
+
+eingefügt
+
+A 2014, 1856, A 2015, 52
 
 Art. 41f
 
@@ -3095,6 +3116,12 @@ Art. 45c
 eingefügt
 
 A 2019, 1624, 2215
+
+Art. 47 Abs. 2, 3. 27.11.2024 01.03.2025
+
+geändert
+
+2025-008
 
 Art. 47 Abs. 2, 5. 20.04.2016 01.07.2016
 
@@ -3324,6 +3351,15 @@ eingefügt
 
 A 2016, 707
 
+41
+
+711.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. 87
 
 20.04.2016 01.07.2016
@@ -3339,15 +3375,6 @@ Art. 89
 totalrevidiert
 
 A 2015, 881, 1338
-
-41
-
-711.1
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. 90 Abs. 1
 
