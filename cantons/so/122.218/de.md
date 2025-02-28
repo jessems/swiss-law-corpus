@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2024-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5463/show_as_json"
+version: "2025-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.08.2024)
+Vom 25.05.2004 (Stand 01.03.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -95,8 +95,13 @@ beschliesst:
 - b<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Gesundheitsversorgung:
   -  Betriebs- und Berufsausübungsbewilligungen sowie Bewilligungen von Zweigpraxen;
   -  Verfügungen gemäss der Heilmittel- und Betäubungsmittelgesetzgebung;
-  -  Verfügungen über die Zulassung bzw. Nichtzulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung;
-  -  Verfügungen und Anordnungen im Bereich der ambulanten Pflege (Spitex), der Langzeitpflege (Alters- und Pflegeheime) sowie in den übrigen Belangen im Zusammenhang mit dem Alter;
+  -  Verfügungen über die Zulassung bzw. Nichtzulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
+  -  …
+  -  …
+  -  …
+  -  …
+- b<sup>ter</sup>)\* vom Leiter oder von der Leiterin der Abteilung Alter, Pflege und Suchthilfe:
+  -  Verfügungen und Anordnungen im Bereich der ambulanten Pflege (Spitex) und der Langzeitpflege (Alters- und Pflegeheime), wie insbesondere Betriebsbewilligungen, sowie in den übrigen Belangen im Zusammenhang mit dem Alter;
   -  Verfügungen und Anordnungen im Zusammenhang mit Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
   -  Verfügungen und Anordnungen im Suchtbereich;
   -  Verfügungen und Anordnungen im Zusammenhang mit dem Vollzug der Ausbildungsverpflichtung und der Gewährung von Beiträgen für Ausbildungsleistungen gemäss dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (EG Ausbildungsfördergesetz Pflege) vom 15. Mai 2024[^6].
@@ -258,7 +263,7 @@ beschliesst:
 - b)\* …
 - c)\* vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
   -  Genehmigung von Steuerreglementen der Gemeinden.
-- d)\* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
+- d)\* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementssekretär oder von der Departementssekretärin:
   -  Erlass von Steuern und Gebühren.
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
@@ -632,6 +637,12 @@ GS 99, 156
 | 18.06.2024 | 01.07.2024 | § 5 Abs. 1, e) | geändert | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 5 Abs. 1, f) | eingefügt | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 7<sup>ter</sup> | eingefügt | GS 2024, 15 |
+| 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 3. | geändert | GS 2024, 46 |
+| 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 4. | aufgehoben | GS 2024, 46 |
+| 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 5. | aufgehoben | GS 2024, 46 |
+| 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 6. | aufgehoben | GS 2024, 46 |
+| 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 7. | aufgehoben | GS 2024, 46 |
+| 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>ter</sup>) | eingefügt | GS 2024, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -661,10 +672,16 @@ GS 99, 156
 | § 4 Abs. 1, a), 6. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, b) | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, b<sup>bis</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, b<sup>bis</sup>), 3. | 09.12.2024 | 01.03.2025 | geändert | GS 2024, 46 |
+| § 4 Abs. 1, b<sup>bis</sup>), 4. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
 | § 4 Abs. 1, b<sup>bis</sup>), 5. | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
+| § 4 Abs. 1, b<sup>bis</sup>), 5. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
 | § 4 Abs. 1, b<sup>bis</sup>), 6. | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 4 Abs. 1, b<sup>bis</sup>), 6. | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
+| § 4 Abs. 1, b<sup>bis</sup>), 6. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
 | § 4 Abs. 1, b<sup>bis</sup>), 7. | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 4 Abs. 1, b<sup>bis</sup>), 7. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
+| § 4 Abs. 1, b<sup>ter</sup>) | 09.12.2024 | 01.03.2025 | eingefügt | GS 2024, 46 |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, c), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
