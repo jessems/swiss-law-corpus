@@ -3,485 +3,209 @@ jurisdiction: "BS"
 number: "310.170"
 title: "Verordnung über die Gebühren im Gesundheitswesen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/240409/de"
+version: "2025-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/6755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4468"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gebühren im Gesundheitswesen: Verordnung
 
 310.170
 
 Verordnung über die Gebühren im Gesundheitswesen
-Vom 22. Oktober 2013 (Stand 1. Mai 2018)
+
+Vom 22. Oktober 2013 (Stand 1. März 2025)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 34 Abs. 4 und Art. 65 Abs. 1 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000 1), §§ 4 und 5 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 2), § 65 des Gesundheitsgesetzes (GesG) vom 21. September
-2011 3) und § 51a des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15.
-November 1989 4),
+
+gestützt auf Art. 34 Abs. 4 und Art. 65 Abs. 1 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^1], §§ 4 und 5 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972[^2], § 65 des Gesundheitsgesetzes (GesG) vom 21. September 2011[^3] und § 51a des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989[^4],
+
 beschliesst:
 
-I. Bewilligungspflichtige Tätigkeiten und Betriebe
-§ 1
-1
-
-Berufsausübung *
-
-Die Gebühr für die Bewilligung zur Berufsausübung gemäss § 30 GesG beträgt für: *
-a)
-universitäre Medizinalberufe gemäss Art. 2 Bundesgesetz über die universitären Medizinalberufe (MedBG) vom 23. Juni 2006 sowie Psychologieberufe gemäss Art. 2 Bundesgesetz über die Psychologieberufe (PsyG) vom 18.
-März 2011
-b)
-Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage,
-Physiotherapie, Podologie, Gesundheits- und Krankenpflege, Zahnprothetik,
-Geburtshilfe sowie des Rettungswesens
-c)
-das Führen eines medizinischen Laboratoriums
-d)
-nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten
-
-Fr. 700
-
-Fr. 400
-Fr. 700
-Fr. 400
-
-Die Gebühren gemäss Abs. 1 gelten auch für die Bewilligung des Erbringens von medizinischen
-Ferndienstleistungen auf diesen Gebieten (§ 30 Abs. 1 Bst. e GesG).
-3
-Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
-2
-
-§ 2
-
-Eingeschränkte Berufsausübung
-
-Die Gebühr für die Bewilligung der eingeschränkten Berufsausübung nach § 8 Verordnung über die
-Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011
-beträgt die Hälfte der Gebühren gemäss § 1.
-1
-
-§ 3
-1
-
-1)
-2)
-3)
-4)
-
-Betriebe
-
-Die Gebühr für eine Betriebsbewilligung gemäss § 36 GesG beträgt für:
-a)
-Spitäler
-Fr. 700-7'000
-b)
-Pflegeheime
-Fr. 700-3'500
-c)
-Organisationen der spitalexternen Gesundheits- und Krankenpflege
-Fr. 400-2'000
-d)
-ambulante Einrichtungen in den Gebieten der universitären Medizinalberufe
-gemäss Art. 2 MedBG sowie der Psychologieberufe gemäss Art. 2 PsyG
-Fr. 700-3'500
-SR 812.21.
-SG 153.800.
-SG 300.100.
-SG 834.400.
+# I. Bewilligungspflichtige Tätigkeiten und Betriebe
 
-1
+###### § 1 Berufsausübung \*
 
-Gebühren im Gesundheitswesen: Verordnung
+<sup>1</sup> Die Gebühr für die Bewilligung zur Berufsausübung gemäss § 30 GesG beträgt für: \*
 
-e)
+- a) universitäre Medizinalberufe gemäss Art. 2 Bundesgesetz über die universitären Medizinalberufe (MedBG) vom 23. Juni 2006 sowie Psychologieberufe gemäss Art. 2 Bundesgesetz über die Psychologieberufe (PsyG) vom 18. März 2011
+- b) Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Gesundheits- und Krankenpflege, Zahnprothetik, Geburtshilfe sowie des Rettungswesens
+- c) das Führen eines medizinischen Laboratoriums
+- d) nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten
 
-f)
-g)
-h)
-i)
+<sup>2</sup> Die Gebühren gemäss Abs. 1 gelten auch für die Bewilligung des Erbringens von medizinischen Ferndienstleistungen auf diesen Gebieten (§ 30 Abs. 1 Bst. e GesG).
 
-310.170
+<sup>3</sup> Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
 
-ambulante Einrichtungen in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage,
-Physiotherapie, Podologie, Zahnprothetik, Geburtshilfe sowie nicht ärztliche
-Alternativ- und Komplementärmedizin
-Fr. 400-2'000
-Geburtshäuser
-Fr. 400-2'000
-Apotheken
-Fr. 700-3'500
-medizinische Laboratorien
-Fr. 700-3'500
-Rettungsdienste
-Fr. 700-3'500
+###### § 2 Eingeschränkte Berufsausübung
 
-Die Gebühren gemäss Abs. 1 gelten auch für die Betriebsbewilligung von Organisationen, die medizinische Ferndienstleistungen auf diesen Gebieten anbieten (§ 36 Abs. 1 Bst. f GesG).
-3
-Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
-2
+<sup>1</sup> Die Gebühr für die Bewilligung der eingeschränkten Berufsausübung nach § 8 Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011 beträgt die Hälfte der Gebühren gemäss § 1.
 
-§ 4
+###### § 3 Betriebe
 
-Stellvertretungsbewilligung
+<sup>1</sup> Die Gebühr für eine Betriebsbewilligung gemäss § 36 GesG beträgt für:
 
-Die Gebühr für die Bewilligung der Tätigkeit als Stellvertreterin oder Stellvertreter gemäss § 29 Abs.
-1 Bewilligungsverordnung beträgt Fr. 150.
-1
+- a) Spitäler
+- b) Pflegeheime
+- c) Organisationen der spitalexternen Gesundheits- und Krankenpflege
+- d) ambulante Einrichtungen in den Gebieten der universitären Medizinalberufe gemäss Art. 2 MedBG sowie der Psychologieberufe gemäss Art. 2 PsyG
+- e) ambulante Einrichtungen in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Zahnprothetik, Geburtshilfe sowie nicht ärztliche Alternativ- und Komplementärmedizin
+- f) Geburtshäuser
+- g) Apotheken
+- h) medizinische Laboratorien
+- i) Rettungsdienste
 
-§ 5
+<sup>2</sup> Die Gebühren gemäss Abs. 1 gelten auch für die Betriebsbewilligung von Organisationen, die medizinische Ferndienstleistungen auf diesen Gebieten anbieten (§ 36 Abs. 1 Bst. f GesG).
 
-Herstellungsbewilligung
+<sup>3</sup> Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
 
-Die Gebühr für die Bewilligung der Herstellung von Arzneimitteln gemäss § 5 Abs. 1 Heilmittelver ordnung vom 6. Dezember 2011 beträgt:
-a)
-für die Herstellung von Zytostatika
-Fr. 600
-b)
-für die Herstellung von allen anderen Arzneimitteln
-Fr. 400
-1
+###### § 4 Stellvertretungsbewilligung
 
-§ 6
+<sup>1</sup> Die Gebühr für die Bewilligung der Tätigkeit als Stellvertreterin oder Stellvertreter gemäss § 29 Abs. 1 Bewilligungsverordnung beträgt Fr. 150.
 
-Detailhandelsbewilligung und Abgabebewilligung
+###### § 5 Herstellungsbewilligung
 
-Die Gebühr für die Bewilligung des Detailhandels mit Arzneimitteln oder Tierarzneimitteln gemäss §
-18 Heilmittelverordnung beträgt Fr. 400.
-2
-Die Gebühr für die Bewilligung der Abgabe von Heilmitteln an Ausstellungen und Messen gemäss §
-23 Heilmittelverordnung beträgt Fr. 200.
-1
+<sup>1</sup> Die Gebühr für die Bewilligung der Herstellung von Arzneimitteln gemäss § 5 Abs. 1 Heilmittelverordnung vom 6. Dezember 2011 beträgt:
 
-§ 7
+- a) für die Herstellung von Zytostatika
+- b) für die Herstellung von allen anderen Arzneimitteln
 
-Versandhandelsbewilligung
+###### § 6 Detailhandelsbewilligung und Abgabebewilligung
 
-Die Gebühr für die Bewilligung des Versandhandels mit Arzneimitteln gemäss § 17 Heilmittelverordnung beträgt Fr. 500 bis 2’000.
-1
+<sup>1</sup> Die Gebühr für die Bewilligung des Detailhandels mit Arzneimitteln oder Tierarzneimitteln gemäss § 18 Heilmittelverordnung beträgt Fr. 400.
 
-§ 8
+<sup>2</sup> Die Gebühr für die Bewilligung der Abgabe von Heilmitteln an Ausstellungen und Messen gemäss § 23 Heilmittelverordnung beträgt Fr. 200.
 
-Betäubungsmittelbewilligung
+###### § 7 Versandhandelsbewilligung
 
-Die Gebühr für die Bewilligung des Anbaus, des Bezugs, der Lagerung und der Verwendung von Betäubungsmitteln nach Art. 14 BetmG beträgt Fr. 200 bis 1'000.
-2
-Die Gebühr für den Bezug von Betäubungsmittelrezeptblöcken beträgt Fr. 30 pro Rezeptblock.
-1
+<sup>1</sup> Die Gebühr für die Bewilligung des Versandhandels mit Arzneimitteln gemäss § 17 Heilmittelverordnung beträgt Fr. 500 bis 2’000.
 
-§ 9
+###### § 8 Betäubungsmittelbewilligung
 
-Bewilligung zur Lagerung von Blut und Blutprodukten
+<sup>1</sup> Die Gebühr für die Bewilligung des Anbaus, des Bezugs, der Lagerung und der Verwendung von Betäubungsmitteln nach Art. 14 BetmG beträgt Fr. 200 bis 1'000.
 
-Die Gebühr für die Bewilligung zur Lagerung von Blut und Blutprodukten gemäss § 16 Heilmittelverordnung beträgt Fr. 400.
-2
-Die Gebühr für die Erneuerung der Bewilligung beträgt Fr. 200.
-1
+<sup>2</sup> Die Gebühr für den Bezug von Betäubungsmittelrezeptblöcken beträgt Fr. 30 pro Rezeptblock.
 
-§ 10
+###### § 9 Bewilligung zur Lagerung von Blut und Blutprodukten
 
-Fortpflanzungsmedizin
+<sup>1</sup> Die Gebühr für die Bewilligung zur Lagerung von Blut und Blutprodukten gemäss § 16 Heilmittelverordnung beträgt Fr. 400.
 
-Die Gebühr für die Bewilligung der Tätigkeiten in der Fortpflanzungsmedizin gemäss Art. 8 Bundesgesetz über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) vom
-18. Dezember 1998 beträgt Fr. 700.
-1
+<sup>2</sup> Die Gebühr für die Erneuerung der Bewilligung beträgt Fr. 200.
 
-2
+###### § 10 Fortpflanzungsmedizin
 
-Gebühren im Gesundheitswesen: Verordnung
+<sup>1</sup> Die Gebühr für die Bewilligung der Tätigkeiten in der Fortpflanzungsmedizin gemäss Art. 8 Bundesgesetz über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) vom 18. Dezember 1998 beträgt Fr. 700.
 
-310.170
+###### § 10a \* Zulassung von ambulanten Leistungserbringern
 
-II. Bewilligungsänderungen
-§ 11
+<sup>1</sup> Die Gebühr für die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Art. 36 KVG beträgt für:
 
-Veränderte Verhältnisse
+- a) selbstständig tätige Gesundheitsfachpersonen
+- b) Betriebe und Organisationen
+- c) Laboratorien
+- d) Abgabestellen für Mittel und Gegenstände
+- e) Transport- und Rettungsunternehmen
 
-Die Gebühr für die Änderung einer Bewilligung aufgrund von veränderten Verhältnissen nach § 20
-Abs. 2 Bewilligungsverordnung beträgt:
-a) *
-für die Berufsausübung gemäss § 30 GesG
-Fr. 200
-b)
-für Betriebsbewilligungen
-Fr. 200-500
-1
+# II. Bewilligungsänderungen
 
-III. Meldungen und Bescheinigungen
-§ 12
+###### § 11 Veränderte Verhältnisse
 
-Meldungen
+<sup>1</sup> Die Gebühr für die Änderung einer Bewilligung aufgrund von veränderten Verhältnissen nach § 20 Abs. 2 Bewilligungsverordnung beträgt:
 
-Die Gebühr für Meldungen von Fachpersonen und Betrieben in den Gebieten Augenoptik und nicht
-ärztliche Alternativ- und Komplementärmedizin im bewilligungsfreien Bereich gemäss § 7 Abs. 2 Bewilligungsverordnung beträgt Fr. 100.
-2
-Die Gebühr für Meldungen von Stellvertretungen und Assistenzen gemäss § 29 Abs. 2 und 3 sowie §
-30 Abs. 2 Bewilligungsverordnung beträgt Fr. 100.
-1
+- a) \* für die Berufsausübung gemäss § 30 GesG
+- b) für Betriebsbewilligungen
 
-§ 13
+# III. Meldungen und Bescheinigungen
 
-Bescheinigungen
+###### § 12 Meldungen
 
-Die Gebühr für die Ausstellung einer Unbedenklichkeitsbescheinigung (Certificate of good standing)
-beträgt Fr. 75.
-2
-Die Gebühr für die Beglaubigung von ärztlichen Zeugnissen oder Rezepten beträgt Fr. 30.
-3
-Die Gebühr für das Ausstellen eines Bewilligungsdokuments beträgt Fr. 50. *
-1
+<sup>1</sup> Die Gebühr für Meldungen von Fachpersonen und Betrieben in den Gebieten Augenoptik und nicht ärztliche Alternativ- und Komplementärmedizin im bewilligungsfreien Bereich gemäss § 7 Abs. 2 Bewilligungsverordnung beträgt Fr. 100.
 
-IV. Inspektionen, Kontrollen *
-§ 14
+<sup>2</sup> Die Gebühr für Meldungen von Stellvertretungen und Assistenzen gemäss § 29 Abs. 2 und 3 sowie § 30 Abs. 2 Bewilligungsverordnung beträgt Fr. 100.
 
-Inspektionen und Kontrollen
+###### § 13 Bescheinigungen
 
-Die Gebühr für Inspektionen und Kontrollen im Rahmen des Vollzugs der eidgenössischen und
-kantonalen Medizinal- und Heilmittelgesetzgebung richtet sich nach dem Zeitaufwand. Der Stundenansatz beträgt Fr. 200.
-2
-Die Gebühr für Inspektionen gemäss Art. 12 FMedG beträgt Fr. 1'000 bis Fr. 3’000. Für alle anderen
-Inspektionen und Kontrollen beträgt die Gebühr Fr. 300 bis Fr. 2'000.
-3
-Wird die Inspektion durch das Regionale Heilmittelinspektorat Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach dessen Gebührenreglement vom 22. März 2004.
-1
+<sup>1</sup> Die Gebühr für die Ausstellung einer Unbedenklichkeitsbescheinigung (Certificate of good standing) beträgt Fr. 75.
 
-§ 15 *
+<sup>2</sup> Die Gebühr für die Beglaubigung von ärztlichen Zeugnissen oder Rezepten beträgt Fr. 30.
 
-…
+<sup>3</sup> Die Gebühr für das Ausstellen eines Bewilligungsdokuments beträgt Fr. 50. \*
 
-V. Tarifaufsicht
-§ 16
-1
+# IV. Inspektionen, Kontrollen \*
 
-Tariffestsetzung sowie Genehmigung und Verlängerung von Tarifverträgen
+###### § 14 Inspektionen und Kontrollen
 
-Die Spruchgebühr gemäss § 51a Abs. 3 GKV kann ganz oder teilweise erlassen werden:
-a)
-wenn sie für die am Verfahren beteiligte Partei eine unverhältnismässige wirtschaftliche
-Belastung darstellt; oder
-b)
-wenn sie für mehrere Verfahren derselben Art geschuldet ist, die sich inhaltlich gleichen
-und in der gleichen Tarifperiode rechtshängig gemacht worden sind.
+<sup>1</sup> Die Gebühr für Inspektionen und Kontrollen im Rahmen des Vollzugs der eidgenössischen und kantonalen Medizinal- und Heilmittelgesetzgebung richtet sich nach dem Zeitaufwand. Der Stundenansatz beträgt Fr. 200.
 
-Die Gebühr für die Verfahren der Genehmigung und der Verlängerung von Tarifverträgen gemäss
-Art. 46 Abs. 4 und Art. 47 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18.
-März 1994 beträgt pro Parteiseite des Tarifvertrages Fr. 75.
-2
+<sup>2</sup> Die Gebühr für Inspektionen gemäss Art. 12 FMedG beträgt Fr. 1'000 bis Fr. 3’000. Für alle anderen Inspektionen und Kontrollen beträgt die Gebühr Fr. 300 bis Fr. 2'000.
 
-3
+<sup>3</sup> Wird die Inspektion durch das Regionale Heilmittelinspektorat Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach dessen Gebührenreglement vom 22. März 2004.[^5]
 
-Gebühren im Gesundheitswesen: Verordnung
+###### § 15 \* …
 
-310.170
+# V. Tarifaufsicht
 
-VI. Änderung und Aufhebung bisherigen Rechts
-§ 17
-1
+###### § 16 Tariffestsetzung sowie Genehmigung und Verlängerung von Tarifverträgen
 
-Folgende Erlasse werden geändert: 5)
-a)
-Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011 6);
-b)
-Heilmittelverordnung vom 6. Dezember 2011 7).
+<sup>1</sup> Die Spruchgebühr gemäss § 51a Abs. 3 GKV kann ganz oder teilweise erlassen werden:
 
-2
+- a) wenn sie für die am Verfahren beteiligte Partei eine unverhältnismässige wirtschaftliche Belastung darstellt; oder
+- b) wenn sie für mehrere Verfahren derselben Art geschuldet ist, die sich inhaltlich gleichen und in der gleichen Tarifperiode rechtshängig gemacht worden sind.
 
-Folgende Erlasse werden aufgehoben:
-a)
-Verordnung betreffend Gebühren für Berufsausübende im Gesundheitsbereich und für
-Bewilligungen für medizinische Institute und Spitäler sowie Alters- und Pflegeheime
-(Gebührenverordnung Gesundheitsbereich) vom 15. September 1992;
-b)
-Verordnung betreffend Gebühren des Desinfektionsdienstes des Gesundheitsamtes BaselStadt vom 15. November 1994;
-c)
-Verordnung über die Gebühren der Prüfung in nicht ärztlicher Alternativ- und Komplementärmedizin vom 6. Dezember 2011.
+<sup>2</sup> Die Gebühr für die Verfahren der Genehmigung und der Verlängerung von Tarifverträgen gemäss Art. 46 Abs. 4 und Art. 47 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 beträgt pro Parteiseite des Tarifvertrages Fr. 75.
 
-VII. Schlussbestimmung
+# VI. Änderung und Aufhebung bisherigen Rechts
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 8)
+###### § 17
 
-5)
-6)
-7)
-8)
+<sup>1</sup> Folgende Erlasse werden geändert:[^6]
 
-Diese Änderungen werden hier nicht abgedruckt.
-SG 310.120.
-SG 340.100.
-Wirksam seit 27. 10. 2013.
+- a) Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011[^7];
+- b) Heilmittelverordnung vom 6. Dezember 2011[^8].
 
-4
+<sup>2</sup> Folgende Erlasse werden aufgehoben:
 
-310.170
+- a) Verordnung betreffend Gebühren für Berufsausübende im Gesundheitsbereich und für Bewilligungen für medizinische Institute und Spitäler sowie Alters- und Pflegeheime (Gebührenverordnung Gesundheitsbereich) vom 15. September 1992;
+- b) Verordnung betreffend Gebühren des Desinfektionsdienstes des Gesundheitsamtes Basel-Stadt vom 15. November 1994;
+- c) Verordnung über die Gebühren der Prüfung in nicht ärztlicher Alternativ- und Komplementärmedizin vom 6. Dezember 2011.
 
-Gebühren im Gesundheitswesen: Verordnung
+# VII. Schlussbestimmung
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.10.2013
-
-27.10.2013
-
-Erlass
-
-Erstfassung
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam.[^9]
 
 KB 26.10.2013
 
-07.07.2015
-
-16.07.2015
-
-Titel IV.
-
-geändert
-
-KB 15.07.2015
-
-07.07.2015
-
-16.07.2015
-
-§ 15
-
-aufgehoben
-
-KB 15.07.2015
-
-24.04.2018
-
-01.05.2018
-
-§1
-
-Titel geändert
-
-KB 28.04.2018
-
-24.04.2018
-
-01.05.2018
-
-§ 1 Abs. 1
-
-geändert
-
-KB 28.04.2018
-
-24.04.2018
-
-01.05.2018
-
-§ 11 Abs. 1, lit. a)
-
-geändert
-
-KB 28.04.2018
-
-24.04.2018
-
-01.05.2018
-
-§ 13 Abs. 3
-
-eingefügt
-
-KB 28.04.2018
-
-5
-
-310.170
-
-Gebühren im Gesundheitswesen: Verordnung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-22.10.2013
-
-27.10.2013
-
-Erstfassung
-
-KB 26.10.2013
-
-§1
-
-24.04.2018
-
-01.05.2018
-
-Titel geändert
-
-KB 28.04.2018
-
-§ 1 Abs. 1
-
-24.04.2018
-
-01.05.2018
-
-geändert
-
-KB 28.04.2018
-
-§ 11 Abs. 1, lit. a)
-
-24.04.2018
-
-01.05.2018
-
-geändert
-
-KB 28.04.2018
-
-§ 13 Abs. 3
-
-24.04.2018
-
-01.05.2018
-
-eingefügt
-
-KB 28.04.2018
-
-Titel IV.
-
-07.07.2015
-
-16.07.2015
-
-geändert
-
-KB 15.07.2015
-
-§ 15
-
-07.07.2015
-
-16.07.2015
-
-aufgehoben
-
-KB 15.07.2015
-
-6
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.10.2013 | 27.10.2013 | Erlass | Erstfassung | KB 26.10.2013 |
+| 07.07.2015 | 16.07.2015 | Titel IV. | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 15 | aufgehoben | KB 15.07.2015 |
+| 24.04.2018 | 01.05.2018 | § 1 | Titel geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 1 Abs. 1 | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 11 Abs. 1, lit. a) | geändert | KB 28.04.2018 |
+| 24.04.2018 | 01.05.2018 | § 13 Abs. 3 | eingefügt | KB 28.04.2018 |
+| 04.02.2025 | 01.03.2025 | § 10a | eingefügt | KB 08.02.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2013 | 27.10.2013 | Erstfassung | KB 26.10.2013 |
+| § 1 | 24.04.2018 | 01.05.2018 | Titel geändert | KB 28.04.2018 |
+| § 1 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 10a | 04.02.2025 | 01.03.2025 | eingefügt | KB 08.02.2025 |
+| § 11 Abs. 1, lit. a) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 13 Abs. 3 | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
+| Titel IV. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 15 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+
+[^1]: SR 812.21.
+[^2]: SG 153.800.
+[^3]: SG 300.100.
+[^4]: SG 834.400.
+[^5]: Dieses Reglement gilt nicht mehr. Es gilt die jeweils aktuelle Fassung des Gebührenreglements auf der Webseite des RHI Regionalen Heilmittelinspektorates der Nordwestschweiz: https://www.rhinw.ch/grundlagen.php.
+[^6]: Diese Änderungen werden hier nicht abgedruckt.
+[^7]: SG 310.120.
+[^8]: SG 340.100.
+[^9]: Wirksam seit 27. 10. 2013.
