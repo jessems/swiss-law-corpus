@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31.2"
 title: "RÈGLEMENT de l'examen professionnel en vue de l'obtention du certificat cantonal d'aptitudes et du diplôme pour licence"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c4753a5b-26b5-4300-8ec0-9530cac3b21b/html"
+version: "2025-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0c77f412-6229-4845-9bbe-8ce019012cbb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19402"
 format: "portal-html"
 ---
@@ -91,87 +91,61 @@ arrête
 
 <sup>1</sup> Le programme complet des cours comprend les modules suivants :
 
-a. Module A : Prescriptions d'hygiène
-
-1. législation sur les denrées alimentaires et hygiène,
-
-2. achat, stockage, entretien, nettoyage, gestion des déchets en cuisine et au service.
-
-b. Module B : Droit des établissements et préventions
-
-1. Module B1 Droit des établissements
-
-1.1. loi sur les auberges et les débits de boissons (LADB),
-
-2. Module B2 Préventions
-
-2.1. législation fédérale sur l'alcool,
-
-2.2. loi fédérale sur les produits stupéfiants,
-
-2.3. prévention des incendies,
-
-2.4. prévention des brigandages et incivilités,
-
-2.5. prévention du bruit et gestion du voisinage,
-
-2.6. prévention des risques liés à la consommation d'alcool.
-
-c. Module C : Connaissances générales de droit
-
-1. Module C1 Connaissances générales de droit
-
-1.1. connaissances générales de droit, contrats,
-
-1.2. bail à loyer et reprise d'établissement,
-
-2. Module C2 Droit du travail et assurances sociales
-
-2.1. droit du travail, police des étrangers et lutte contre le travail illicite,
-
-2.2. décomptes de salaires et assurances sociales.
-
-d. Module D : Comptabilité
-
-1. prescriptions légales et bases comptables, TVA, indices et caractéristiques de gestion.
-
-e. Module E : Connaissances générales de l'alimentation et des produits
-
-1. principes et tendances alimentaires,
-
-2. connaissances des produits du terroir vaudois,
-
-3. mise en valeur et transformation des produits du terroir vaudois.
-
-f. Module F : Conduite et organisation d'un établissement
-
-1. marketing et communication,
-
-2. gestion de l'exploitation et du personnel,
-
-3. structure de l'offre et des prix,
-
-4. développement durable et organisation d'un établissement.
-
-g. Module G : Vente, service et tourisme
-
-1. connaissances du service,
-
-2. connaissances des boissons,
-
-3. comportement envers le client,
-
-4. le tourisme : offre, demande, tendances et opportunités.
-
-h. Module H : Cuisine
-
-1. infrastructures dans le domaine de la cuisine, réception de la marchandise, entretien et nettoyage,
-
-2. connaissances de la cuisine,
-
-3. calcul d'un menu.
+- a. Module A : Prescriptions d'hygiène
+  - 1. législation sur les denrées alimentaires et hygiène,
+  - 2. achat, stockage, entretien, nettoyage, gestion des déchets en cuisine et au service.
+- b. Module B : Droit des établissements et préventions
+  - 1. Module B1 Droit des établissements
+    - 1.1 loi sur les auberges et les débits de boissons (LADB).
+  - 2. Module B2 Préventions
+    - 2.1 législation fédérale sur l'alcool,
+    - 2.2 loi fédérale sur les produits stupéfiants,
+    - 2.3 prévention des incendies,
+    - 2.4 prévention des brigandages et incivilités,
+    - 2.5 prévention du bruit et gestion du voisinage,
+    - 2.6 prévention des risques liés à la consommation d'alcool.
+- c. Module C : Connaissances générales de droit
+  - 1. Module C1 Connaissances générales de droit
+    - 1.1 connaissances générales de droit, contrats,
+    - 1.2 bail à loyer et reprise d'établissement.
+  - 2. Module C2 Droit du travail et assurances sociales
+    - 2.1 droit du travail, police des étrangers et lutte contre le travail illicite,
+    - 2.2 décomptes de salaires et assurances sociales.
+- d. Module D : Comptabilité
+  - 1. prescriptions légales et bases comptables, TVA, indices et caractéristiques de gestion.
+- e. Module E : Connaissances générales de l'alimentation et des produits
+  - 1. principes et tendances alimentaires,
+  - 2. connaissances des produits du terroir vaudois,
+  - 3. mise en valeur et transformation des produits du terroir vaudois.
+- f. Module F : Conduite et organisation d'un établissement
+  - 1. marketing et communication,
+  - 2. gestion de l'exploitation et du personnel,
+  - 3. structure de l'offre et des prix,
+  - 4. développement durable et organisation d'un établissement.
+- g. Module G : Vente, service et tourisme
+  - 1. connaissances du service,
+  - 2. connaissances des boissons,
+  - 3. comportement envers le client,
+  - 4. le tourisme : offre, demande, tendances et opportunités.
+- h. Module H : Cuisine
+  - 1. infrastructures dans le domaine de la cuisine, réception de la marchandise, entretien et nettoyage,
+  - 2. connaissances de la cuisine,
+  - 3. calcul d'un menu.
 
 <sup>2</sup> Conformément aux exigences du droit du travail, toutes les entreprises qui cotisent aux assurances accident et maladie des employés doivent mettre en place un concept de sécurité. Un cours de "Personne de Contact pour la Sécurité au Travail" (PCST) est organisé par l'association. Aucun examen ne doit être passé.
+
+###### Art. 11a Œnotourisme[^4]
+
+<sup>1</sup> Une formation spéciale est organisée pour les licences de caveau et les licences particulières de capite de vigne.
+
+<sup>2</sup> Cette formation est composée des cours suivants :
+
+- a. introduction à l'œnotourisme,
+- b. législation sur les denrées alimentaires et hygiène,
+- c. hygiène en cuisine,
+- d. législation sur les auberges et les débits de boissons,
+- e. prévention des risques liés à la consommation d'alcool,
+- f. aménagement du territoire et constructions.
 
 ###### Art. 12 Modalités d'inscription
 
@@ -181,11 +155,9 @@ h. Module H : Cuisine
 
 <sup>3</sup> Il joint :
 
-un curriculum vitae et une copie d'une pièce d'identité valable munie d'une photographie pour les ressortissants suisses (passeport, carte d'identité, permis de conduire) ou du permis de séjour pour les ressortissants étrangers,
-
-les certificats et diplômes dont il est le titulaire,
-
-l'attestation de l'autorité compétente pour délivrer les autorisations permettant d'exploiter un établissement dans le ou les cantons ou dans le pays où il a exercé son activité.
+- a. un curriculum vitae et une copie d'une pièce d'identité valable munie d'une photographie pour les ressortissants suisses (passeport, carte d'identité, permis de conduire) ou du permis de séjour pour les ressortissants étrangers,
+- b. les certificats et diplômes dont il est le titulaire,
+- c. l'attestation de l'autorité compétente pour délivrer les autorisations permettant d'exploiter un établissement dans le ou les cantons ou dans le pays où il a exercé son activité.
 
 <sup>4</sup> Le département et l'association peuvent exiger tous les renseignements complémentaires nécessaires.
 
@@ -201,14 +173,14 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>1</sup> L'obligation de passer l'examen sur les modules A à E dépend du type de licence que le candidat souhaite obtenir et est définie à l'article 15.
 
-###### Art. 15 Types de licences[^4]
+###### Art. 15 Types de licences[^5]
 
 <sup>1</sup> En fonction du type de licence que le candidat souhaite obtenir, l'examen doit porter sur les modules suivants :
 
 - a. Discothèque, night-club, salon de jeux, hôtel, café-restaurant, café-bar, gîte rural, table d'hôtes, chalet d'alpage, tea-room, traiteur et bar à café : les modules A, B, C, D, E ;
 - b. Discothèque et night-club sans restauration : les modules A, B, C, D ;
 - c. Restauration mobile : les modules A, B1, C2 ;
-- d. Caveau : les modules A, B ;
+- d. Caveau et licence particulière de capite de vigne : formation spéciale prévue par l'article 11a du présent règlement.
 - e. Buvette : le module B.
 
 ###### Art. 16 Emolument d'inscription à l'examen
@@ -225,7 +197,7 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 # Chapitre V Licence provisoire et dispenses du cours et de l'examen
 
-###### Art. 18 Licence provisoire[^5]
+###### Art. 18 Licence provisoire[^6]
 
 <sup>1</sup> Peuvent obtenir une licence provisoire jusqu'à la prochaine session ouverte de cours et d'examen, les personnes qui justifient de la formation professionnelle suivante :
 
@@ -236,11 +208,11 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 - e. les personnes qui reprennent un caveau ou une buvette (art.13, litt. c et 15 de la loi).
 - f. les titulaires d'un brevet fédéral ou d'un diplôme de formation supérieure dans les métiers de bouche.
 
-###### Art. 19 Conjoint survivant ou partenaire[^6]
+###### Art. 19 Conjoint survivant ou partenaire[^7]
 
 <sup>1</sup> La personne qui a collaboré activement, pendant les trois ans au moins qui ont précédé le décès de son conjoint ou de son partenaire enregistré, à l'exploitation de l'établissement tenu par celui-ci, doit suivre les cours et passer l'examen sur le module B uniquement.
 
-###### Art. 20 Dispenses du cours et de l'examen[^7]
+###### Art. 20 Dispenses du cours et de l'examen[^8]
 
 <sup>1</sup> Le département octroie les dispenses de cours et d'examen, dont les modalités sont définies dans une directive.
 
@@ -256,9 +228,9 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>4</sup> Le département peut également accorder des dispenses de cours et d'examen à des personnes qui sont au bénéfice d'une formation professionnelle différente de celles mentionnées à l'alinéa 2 ou d'une expérience professionnelle exceptionnelle. Dans ce dernier cas, le département peut compléter son dossier de demande de dispense en exigeant des renseignements complémentaires, notamment un extrait du registre du commerce, des attestations de paiement d'assurances sociales AVS et LPP, etc.
 
-###### Art. 21 …[^8]
+###### Art. 21 …[^9]
 
-###### Art. 22 …[^9]
+###### Art. 22 …[^10]
 
 ###### Art. 23 Préavis de la commission d'examen
 
@@ -272,7 +244,7 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>2</sup> Ils transmettent les résultats à la commission d'examen, accompagnés des épreuves écrites et du résultat de l'examen oral de chaque candidat.
 
-###### Art. 25 Appréciation et échelle des notes[^10]
+###### Art. 25 Appréciation et échelle des notes[^11]
 
 <sup>1</sup> Les experts apprécient les connaissances et les capacités professionnelles des candidats pour chaque matière. La valeur des travaux doit être exprimée dans toutes les branches de tous les modules selon le barème du SEFRI suivant :
 
@@ -314,7 +286,7 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 <sup>2</sup> L'examen est considéré comme partiellement réussi, lorsque le candidat a obtenu une note moyenne inférieure à 4,0 dans un module ou dans plusieurs modules. L'intéressé n'est pas tenu de refaire les cours mais doit repasser un examen sur toutes les branches du module ou des modules insuffisants, sous réserve de l'article 35 du présent règlement.
 
-###### Art. 29 Troisième échec[^11]
+###### Art. 29 Troisième échec[^12]
 
 <sup>1</sup> Le candidat qui a subi trois échecs ne peut pas se représenter à l'examen sur le module échoué avant un délai de deux ans, à compter du dernier échec. Il peut toutefois suivre une nouvelle fois le cours sur le module échoué durant le délai de 2 ans, mais au plus tôt 3 mois avant la fin du délai de 2 ans.
 
@@ -346,11 +318,11 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 
 ###### Art. 34 Recours au Tribunal cantonal
 
-<sup>1</sup> La décision du département peut faire l'objet d'un recours au Tribunal cantonal, Cour de droit administratif et public, conformément à la loi sur la procédure administrative[^12] .
+<sup>1</sup> La décision du département peut faire l'objet d'un recours au Tribunal cantonal, Cour de droit administratif et public, conformément à la loi sur la procédure administrative[^13] .
 
 # Chapitre X Dispositions transitoires et finales
 
-###### Art. 35 Dispositions transitoires[^13]
+###### Art. 35 Dispositions transitoires[^14]
 
 <sup>1</sup> Les certificats de capacité, les certificats cantonaux d'aptitudes et les diplômes qui ont été obtenus, ainsi que les modules attestés comme réussis avant l'entrée en vigueur du présent règlement, continuent à être reconnus.
 
@@ -371,13 +343,14 @@ l'attestation de l'autorité compétente pour délivrer les autorisations permet
 [^1]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 [^2]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
 [^3]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 3 du 09.09.2026 (Modification Al. 1, a, 1-2; entrée en vigueur au 09.09.2026)
-[^4]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 2 du 15.01.2025 (Introduction Art. 11a; entrée en vigueur au 01.03.2025; Modification Al. 1, d; entrée en vigueur au 01.03.2025)
-[^5]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^4]: Historique: Modif. 2 du 15.01.2025 (Introduction Art. 11a; entrée en vigueur au 01.03.2025)
+[^5]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 2 du 15.01.2025 (Modification Al. 1, d; entrée en vigueur au 01.03.2025)
 [^6]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^7]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
-[^8]: Historique: Modif. 1 du 20.12.2017 (Abrogation Art. 21; entrée en vigueur au 01.01.2018)
-[^9]: Historique: Modif. 1 du 20.12.2017 (Abrogation Art. 22; entrée en vigueur au 01.01.2018)
-[^10]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^11]: Historique: Modif. 1 du 20.12.2017 (Modification Al. t; entrée en vigueur au 01.01.2018)
-[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^13]: Historique: Modif. 1 du 20.12.2017 (Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^7]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^8]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^9]: Historique: Modif. 1 du 20.12.2017 (Abrogation Art. 21; entrée en vigueur au 01.01.2018)
+[^10]: Historique: Modif. 1 du 20.12.2017 (Abrogation Art. 22; entrée en vigueur au 01.01.2018)
+[^11]: Historique: Modif. 1 du 20.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^12]: Historique: Modif. 1 du 20.12.2017 (Modification Al. t; entrée en vigueur au 01.01.2018)
+[^13]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^14]: Historique: Modif. 1 du 20.12.2017 (Introduction Al. 4; entrée en vigueur au 01.01.2018)
