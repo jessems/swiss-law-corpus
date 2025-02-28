@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-it-xml-4.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20250301-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla formazione professionale
 
 (Legge sulla formazione professionale, LFPr)
 
-del 13 dicembre 2002 (Stato 1° luglio 2024)
+del 13 dicembre 2002 (Stato 1° marzo 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -644,12 +644,12 @@ La Confederazione riduce i contributi già assegnati o rifiuta nuovi contributi 
 
 Mediante decreto federale semplice, l’Assemblea federale approva di volta in volta per un periodo pluriennale di sovvenzionamento:
 
-- a.
+- a.[^26] il limite di spesa per i contributi forfettari ai Cantoni secondo l’articolo 53;
+- a<sup>bis</sup>.[^27] il limite di spesa per le indennità da versare alla SUFFP secondo l’articolo 48 capoverso 2;
+- a<sup>ter</sup>.[^28]
   il limite di spesa per:
-  - 1. i contributi forfettari ai Cantoni secondo l’articolo 53,
-  - 2. i contributi di cui all’articolo 56 per l’organizzazione degli esami federali di professione e degli esami professionali federali superiori nonché per i cicli di formazione nelle scuole specializzate superiori,
-  - 3. i contributi di cui all’articolo 56*a* alle persone che hanno seguito i corsi di preparazione;
-- a<sup>bis</sup>.[^26] il limite di spesa per le indennità da versare alla SUFFP secondo l’articolo 48 capoverso 2;
+  - 1. i contributi di cui all’articolo 56 per l’organizzazione degli esami federali di professione e degli esami professionali federali superiori nonché per i cicli di formazione nelle scuole specializzate superiori,
+  - 2. i contributi di cui all’articolo 56a alle persone che hanno seguito i corsi di preparazione;
 - b.
   il credito d’impegno per:
   - 1. i contributi di cui all’articolo 54 per progetti di sviluppo della formazione professionale e di sviluppo della qualità,
@@ -663,9 +663,9 @@ Mediante decreto federale semplice, l’Assemblea federale approva di volta in v
 
 <sup>1</sup> Per promuovere la formazione professionale, le organizzazioni del mondo del lavoro competenti in materia di formazione, di formazione continua e di esami, possono istituire e alimentare propri fondi a favore della formazione professionale.
 
-<sup>2</sup> Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della formazione professionale. Esse devono segnatamente sostenere le aziende del loro ramo nella formazione specifica al settore professionale.[^27]
+<sup>2</sup> Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della formazione professionale. Esse devono segnatamente sostenere le aziende del loro ramo nella formazione specifica al settore professionale.[^29]
 
-<sup>3</sup> Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare obbligatoria la partecipazione a un fondo a favore della formazione professionale per le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 1956[^28] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si applicano per analogia.
+<sup>3</sup> Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare obbligatoria la partecipazione a un fondo a favore della formazione professionale per le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 1956[^30] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si applicano per analogia.
 
 <sup>4</sup>
 
@@ -693,8 +693,8 @@ Il Consiglio federale può procedere in questo senso a condizione che:
 Le autorità di ricorso sono:
 
 - a. l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
-- b.[^29] la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione federale;
-- c. e d. [^30] ...
+- b.[^31] la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione federale;
+- c. e d. [^32] ...
 
 <sup>2</sup> Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura amministrativa federale.
 
@@ -720,7 +720,7 @@ Le autorità di ricorso sono:
 - a. si attribuisce un titolo protetto senza aver superato i corrispondenti esami o senza aver seguito con successo una procedura di qualificazione equivalente;
 - b. utilizza un titolo atto a suscitare l’impressione che egli abbia superato l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-<sup>2</sup> Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 1986[^31] contro la concorrenza sleale.
+<sup>2</sup> Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 1986[^33] contro la concorrenza sleale.
 
 ###### Art. 64 Procedimento penale
 
@@ -749,38 +749,15 @@ Per quanto non sia assegnata alla Confederazione, l’esecuzione spetta ai Canto
 
 ###### Art. 67 Delega di compiti a terzi
 
-La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti per le loro decisioni e per i servizi da loro prestati.[^32]
+La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti per le loro decisioni e per i servizi da loro prestati.[^34]
 
-###### Art. 68 Riconoscimento di diplomi e certificati esteri[^33]
+###### Art. 68 Riconoscimento di diplomi e certificati esteri[^35]
 
 <sup>1</sup> Il Consiglio federale disciplina il riconoscimento dei diplomi e dei certificati esteri di formazione professionale che rientrano nel campo di applicazione della presente legge.
 
-<sup>2</sup> Nell’ambito del riconoscimento di diplomi e certificati esteri della formazione professionale il Consiglio federale può concludere autonomamente trattati internazionali.[^34]
+<sup>2</sup> Nell’ambito del riconoscimento di diplomi e certificati esteri della formazione professionale il Consiglio federale può concludere autonomamente trattati internazionali.[^36]
 
-###### Art. 69 Commissione federale della formazione professionale
-
-<sup>1</sup> Il Consiglio federale nomina una Commissione federale della formazione professionale.
-
-<sup>2</sup> La Commissione è composta di al massimo 15 rappresentanti della Confederazione, dei Cantoni, delle organizzazioni del mondo del lavoro e delle cerchie scientifiche. I Cantoni possono proporre tre membri.
-
-<sup>3</sup> La Commissione è presieduta dal segretario di Stato della SEFRI[^35].
-
-<sup>4</sup> La SEFRI gestisce la segreteria.
-
-###### Art. 70 Compiti della Commissione federale della formazione professionale
-
-<sup>1</sup>
-
-La Commissione federale della formazione professionale svolge i seguenti compiti:
-
-- a. fornisce consulenza alle autorità federali su questioni generali in materia di formazione professionale, su questioni relative allo sviluppo e al coordinamento nonché alla loro armonizzazione con la politica generale in materia di formazione;
-- b. valuta i progetti di sviluppo della formazione professionale secondo l’articolo 54, le richieste di sussidi per prestazioni particolari di interesse pubblico secondo l’articolo 55 e le richieste di sostegno nel settore della formazione professionale secondo l’articolo 56 nonché la ricerca, gli studi, i progetti pilota e la prestazione di servizi nel settore della formazione professionale e della formazione professionale continua secondo l’articolo 48 capoverso 2 lettera b.
-
-<sup>2</sup> La Commissione può, di propria iniziativa, presentare proposte e sottopone alle autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
-
-###### Art. 71 Commissione federale di maturità professionale
-
-Il Consiglio federale istituisce una Commissione federale di maturità professionale.[^36] La Commissione è organo consultivo per le questioni inerenti alla maturità professionale, in particolare per quelle relative al riconoscimento delle procedure di qualificazione.
+###### Art. 69 a 71[^37]
 
 # Capitolo 10: Disposizioni finali
 
@@ -798,7 +775,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>4</sup> La partecipazione alle spese della Confederazione è adeguata progressivamente alla quota stabilita nell’articolo 59 capoverso 2 entro quattro anni.
 
-###### Art. 73a[^37] Disposizioni transitorie della modifica del 16 dicembre 2022 (Riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore)
+###### Art. 73a[^38] Disposizioni transitorie della modifica del 16 dicembre 2022 (Riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore)
 
 <sup>1</sup> La Confederazione è competente per il riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore e conseguiti nei settori della formazione professionale che rientrano nella sfera di competenze della Confederazione conformemente alla presente legge.
 
@@ -810,7 +787,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2004[^38]
+Data dell’entrata in vigore: 1° gennaio 2004[^39]
 
 Allegato
 
@@ -822,14 +799,14 @@ I
 
 Le seguenti leggi sono abrogate:
 
-- 1. legge federale del 19 aprile 1978[^39] sulla formazione professionale;
-- 2. legge federale del 19 giugno 1992[^40] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+- 1. legge federale del 19 aprile 1978[^40] sulla formazione professionale;
+- 2. legge federale del 19 giugno 1992[^41] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 
 Gli atti legislativi seguenti sono modificati come segue:
 
-...[^41]
+...[^42]
 
 [^1]: RS 101
 [^2]: FF 2000 4957
@@ -837,38 +814,39 @@ Gli atti legislativi seguenti sono modificati come segue:
 [^4]: RS 220
 [^5]: RS 415.0
 [^6]: Nuovo testo giusta dall’art. 34 n. 3 della L del 17 giu. 2011 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
-[^7]: Nuova espr. giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^7]: Nuova espr. giusta la cifra I n. 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
 [^8]: Introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RU 2004 4929; FF 2003 6699). Abrogato dall’all. n. 4 della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^9]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^10]: RS 170.512
 [^11]: Per. introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali, in vigore dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
-[^12]: Nuova espr. giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^12]: Nuova espr. giusta la cifra I n. 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
 [^13]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^14]: RS 837.0
-[^15]: Abrogato dall’all. n. II 2 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^15]: Abrogato dall’all. cifra II n. 2 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
 [^16]: Nuovo testo giusta l’art. 36 della L del 25 set. 2020 sulla SUFFP, in vigore dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
 [^17]: RS 412.106
 [^18]: Introdotto dall’all. n. 1 della LF del 18 giu. 2010 (RU 2010 5003; FF 2009 6281). Abrogato dall’art. 36 della L del 25 set. 2020 sulla SUFFP, con effetto dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
 [^19]: RS 837.0
-[^20]: Introdotta dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
-[^21]: Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^22]: Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
-[^23]: Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
+[^20]: Introdotta dalla cifra I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
+[^21]: Nuovo testo giusta la cifra II n. 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^22]: Introdotto dalla cifra I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
+[^23]: Introdotto dalla cifra I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
 [^24]: Abrogata dall’all. n. 8 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^25]: Nuovo testo giusta il n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
-[^26]: Introdotta dall’art. 36 della L del 25 set. 2020 sulla SUFFP, in vigore dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
-[^27]: Nuovo testo del per. giusta l’all. n. 13 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^28]: RS 221.215.311
-[^29]: Nuovo testo giusta l’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^30]: Abrogate dall’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^31]: RS 241
-[^32]: Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635; FF 2004 113).
-[^33]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
-[^34]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
-[^35]: Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^36]: Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^37]: Introdotto dall’all. n. 3 della LF del 16 dic. 2022 sulla promozione della formazione in cure infermieristiche, in vigore dal 1° lug. 2024 (RU 2024 212; FF 2022 1498).
-[^38]: DCF del 19 nov. 2003.
-[^39]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
-[^40]: [RU 1992 1973]
-[^41]: Le mod. possono essere consultate alla RU 2003 4557.
+[^25]: Nuovo testo giusta la cifra I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
+[^26]: Nuovo testo giusta la cifra I della LF del 27 set. 2024, in vigore dal 1° mar. 2025 (RU 2025 75; FF 2024 900).
+[^27]: Introdotta dall’art. 36 della L del 25 set. 2020 sulla SUFFP, in vigore dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
+[^28]: Introdotta dalla cifra I della LF del 27 set. 2024, in vigore dal 1° mar. 2025 (RU 2025 75; FF 2024 900).
+[^29]: Nuovo testo del per. giusta l’all. n. 13 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^30]: RS 221.215.311
+[^31]: Nuovo testo giusta l’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^32]: Abrogate dall’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^33]: RS 241
+[^34]: Per. introdotto dalla cifra II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635; FF 2004 113).
+[^35]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
+[^36]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
+[^37]: Abrogati dalla cifra I della LF del 27 set. 2024, in vigore dal 1° mar. 2025 (RU 2025 75; FF 2024 900).
+[^38]: Introdotto dall’all. n. 3 della LF del 16 dic. 2022 sulla promozione della formazione in cure infermieristiche, in vigore dal 1° lug. 2024 (RU 2024 212; FF 2022 1498).
+[^39]: DCF del 19 nov. 2003.
+[^40]: [RU 1979 1687; 1985 660 I 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 cpv. 2 all. n. 1; 1998 1822 art. 2; 1999 2374 I 2; 2003 187 cifra II n. 2]
+[^41]: [RU 1992 1973]
+[^42]: Le mod. possono essere consultate alla RU 2003 4557.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Lescha federala dals 13 da december 2002 davart la furmaziun professiunala (LFPr)"
 short: "LFPr"
 lang: "rm"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20240701-rm-xml-2.xml"
+version: "2025-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20250301/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20250301-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la furmaziun professiunala
 
 (LFPr)
 
-dals 13 da december 2002 (versiun dal 1. da fanadur 2024)
+dals 13 da december 2002 (versiun dal 1. da mars 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -646,12 +646,12 @@ La Confederaziun reducescha contribuziuns permessas u refusa novas contribuziuns
 
 L’Assamblea federala permetta per ina perioda da contribuziun da plirs onns, mintgamai tras in simpel conclus federal:
 
-- a.
+- a.[^24] il rom da pajaments per las contribuziuns pauschalas pajadas als chantuns tenor l’artitgel 53;
+- a<sup>bis</sup>.[^25] il rom da pajaments per las indemnisaziuns pajadas a la SAFFP tenor l’artitgel 48 alinea 2;
+- a<sup>ter</sup>.[^26]
   il rom da pajaments per:
-  - 1. las contribuziuns pauschalas pajadas als chantuns tenor l’artitgel 53,
-  - 2. las contribuziuns tenor l’artitgel 56 per la realisaziun dals examens professiunals federals e dals examens professiunals federals superiurs sco er per scolaziuns da scolas spezialisadas superiuras,
-  - 3. las contribuziuns tenor l’artitgel 56*a* ad absolvents da curs preparatorics;
-- a<sup>bis</sup>.[^24] la limita per las indemnisaziuns pajadas a la SAFFP tenor l’artitgel 48 alinea 2;
+  - 1. las contribuziuns tenor l’artitgel 56 per la realisaziun dals examens professiunals federals e dals examens professiunals federals superiurs sco er per scolaziuns da scolas spezialisadas superiuras,
+  - 2. las contribuziuns tenor l’artitgel 56*a* ad absolvents da curs preparatorics;
 - b.
   il credit d’impegn per:
   - 1. las contribuziuns tenor l’artitgel 54 per projects per sviluppar la furmaziun professiunala e per sviluppar la qualitad,
@@ -665,9 +665,9 @@ L’Assamblea federala permetta per ina perioda da contribuziun da plirs onns, m
 
 <sup>1</sup> Per promover la furmaziun professiunala pon las organisaziuns dal mund da lavur ch’èn cumpetentas per la furmaziun e per la furmaziun supplementara sco er per ils examens crear ed accumular agens fonds per la furmaziun professiunala.
 
-<sup>2</sup> Las organisaziuns defineschan l’intent da promoziun da lur fond per la furmaziun professiunala. Cunzunt duain ellas sustegnair ils manaschis da lur branscha a sviluppar la furmaziun specifica per la professiun.<sup>[^25]</sup>
+<sup>2</sup> Las organisaziuns defineschan l’intent da promoziun da lur fond per la furmaziun professiunala. Cunzunt duain ellas sustegnair ils manaschis da lur branscha a sviluppar la furmaziun specifica per la professiun.<sup>[^27]</sup>
 
-<sup>3</sup> Sin dumonda da l’organisaziun cumpetenta po il Cussegl federal declerar il fond per la furmaziun professiunala da questa organisaziun sco liant per tut ils manaschis da la branscha ed obligar quests ultims da pajar contribuziuns da furmaziun. Qua valan confurm al senn las disposiziuns da la Lescha federala dals 28 da settember 1956[^26] davart la decleranza impegnativa da contracts collectivs da lavur.
+<sup>3</sup> Sin dumonda da l’organisaziun cumpetenta po il Cussegl federal declerar il fond per la furmaziun professiunala da questa organisaziun sco liant per tut ils manaschis da la branscha ed obligar quests ultims da pajar contribuziuns da furmaziun. Qua valan confurm al senn las disposiziuns da la Lescha federala dals 28 da settember 1956[^28] davart la decleranza impegnativa da contracts collectivs da lavur.
 
 <sup>4</sup>
 
@@ -695,8 +695,8 @@ La premissa per declerar las disposiziuns sco liantas è, che:
 Las autoritads da meds legals èn:
 
 - a. in’autoritad chantunala designada dal chantun per disposiziuns d’autoritads chantunalas e da purschiders che han ina incumbensa chantunala;
-- b.[^27] il SEFRI per autras disposiziuns d’organisaziuns ordaifer l’administraziun federala;
-- [tab] c. e d.[^28] …
+- b.[^29] il SEFRI per autras disposiziuns d’organisaziuns ordaifer l’administraziun federala;
+- [tab] c. e d.[^30] …
 
 <sup>2</sup> Dal rest sa drizza la procedura tenor las disposiziuns generalas da la giurisdicziun administrativa federala.
 
@@ -722,7 +722,7 @@ Cun ina multa vegn chastià, tgi che:
 - a. porta in titel protegì senza avair reussì cun success ils examens necessaris u passà ina procedura da qualificaziun equivalenta;
 - b. utilisescha in titel che dat l’impressiun ch’el haja reussì l’examen correspundent u haja passà ina procedura da qualificaziun equivalenta.
 
-<sup>2</sup> Las disposiziuns penalas da la Lescha federala dals 19 da december 1986[^29] davart la concurrenza illoiala restan resalvadas.
+<sup>2</sup> Las disposiziuns penalas da la Lescha federala dals 19 da december 1986[^31] davart la concurrenza illoiala restan resalvadas.
 
 ###### Art. 64 Persecuziun penala
 
@@ -751,38 +751,15 @@ Uschenavant che l’execuziun n’è betg attribuida a la Confederaziun, è ella
 
 ###### Art. 67 Transferiment d’incumbensas a terzas persunas
 
-La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.[^30]
+La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.[^32]
 
-###### Art. 68 Renconuschientscha da diploms e d’attestats esters[^31]
+###### Art. 68 Renconuschientscha da diploms e d’attestats esters[^33]
 
 <sup>1</sup> Il Cussegl federal regla la renconuschientscha da diploms e d’attestats esters da la furmaziun professiunala en il champ d’applicaziun da questa lescha.
 
-<sup>2</sup> En il sectur da la renconuschientscha da diploms e d’attestats esters da la furmaziun professiunala po il Cussegl federal concluder en atgna cumpetenza contracts internaziunals.[^32]
+<sup>2</sup> En il sectur da la renconuschientscha da diploms e d’attestats esters da la furmaziun professiunala po il Cussegl federal concluder en atgna cumpetenza contracts internaziunals.[^34]
 
-###### Art. 69 Cumissiun federala per la furmaziun professiunala
-
-<sup>1</sup> Il Cussegl federal nominescha ina cumissiun federala per la furmaziun professiunala.
-
-<sup>2</sup> Ella sa cumpona da maximalmain 15 represchentantas e represchentants da la Confederaziun, dals chantuns, da las organisaziuns dal mund da lavur sco er da la scienza. Ils chantuns han il dretg da proponer trais commembras u commembers.
-
-<sup>3</sup> La cumissiun vegn presidiada dal secretari da stadi dal SEFRI.
-
-<sup>4</sup> Il SEFRI maina il secretariat.
-
-###### Art. 70 Incumbensas da la cumissiun federala per la furmaziun professiunala
-
-<sup>1</sup>
-
-La cumissiun per la furmaziun professiunala ha las suandantas incumbensas:
-
-- a. ella cusseglia las autoritads federalas en dumondas generalas da la furmaziun professiunala, en dumondas dal svilup e da la coordinaziun sco er da l’armonisaziun cun la politica da furmaziun generala;
-- b. ella giuditgescha ils projects per sviluppar la furmaziun professiunala tenor l’artitgel 54, las dumondas da contribuziun per prestaziuns spezialas ch’èn d’in interess public tenor l’artitgel 55 e las dumondas da sustegn en il sectur da la furmaziun professiunala tenor l’artitgel 56 sco er la perscrutaziun, ils studis, ils projects da pilot ed ils servetschs en il sectur da la furmaziun professiunala e da la furmaziun supplementara orientada a la professiun tenor l’artitgel 48 alinea 2 litera b.
-
-<sup>2</sup> Ella po far sezza propostas e fa recumandaziuns per mauns da l’autoritad da subvenziun davart ils projects che ston vegnir giuditgads.
-
-###### Art. 71 Cumissiun federala per la maturitad professiunala
-
-Il Cussegl federal nominescha ina cumissiun federala per la maturitad professiunala.[^33] La cumissiun è l’organ consultativ per dumondas da la maturitad professiunala, en spezial per dumondas davart la renconuschientscha da proceduras da qualificaziun.
+###### Art. 69–71[^35]
 
 # 10. chapitel Disposiziuns finalas
 
@@ -800,7 +777,7 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 <sup>4</sup> La participaziun als custs tras la Confederaziun vegn augmentada entaifer quatter onns progressivamain sin quella part ch’è fixada en l’artitgel 59 alinea 2.
 
-###### Art. 73a[^34] Disposiziuns transitoricas da la midada dals 16 da december 2022 (renconuschientscha da diploms chantunals ed interchantunals emess tenor il dretg vegl)
+###### Art. 73a[^36] Disposiziuns transitoricas da la midada dals 16 da december 2022 (renconuschientscha da diploms chantunals ed interchantunals emess tenor il dretg vegl)
 
 <sup>1</sup> La Confederaziun è cumpetenta per renconuscher diploms chantunals ed interchantunals emess tenor il dretg vegl en secturs da la furmaziun professiunala ch’èn, tenor questa lescha, en la cumpetenza federala.
 
@@ -812,7 +789,7 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2004[^35]
+Data da l’entrada en vigur: 1. da schaner 2004[^37]
 
 Agiunta
 
@@ -824,14 +801,14 @@ I
 
 Ils suandants decrets vegnan abolids:
 
-- 1. Lescha federala dals 19 d’avrigl 1978[^36] davart la furmaziun professiunala;
-- 2. Lescha federala dals 19 da zercladur 1992[^37] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala.
+- 1. Lescha federala dals 19 d’avrigl 1978[^38] davart la furmaziun professiunala;
+- 2. Lescha federala dals 19 da zercladur 1992[^39] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^38]
+…[^40]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -856,18 +833,20 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^21]: Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^22]: Abolì tras la cifra 8 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
 [^23]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^24]: Integrà tras l’art. 36 da la LF dals 25 da sett. 2020 davart la SAFFP, en vigur dapi il 1. d’avust 2021 (AS 2021 414; BBl 2020 661).
-[^25]: Versiun da la segunda frasa tenor la cifra 13 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
-[^26]: SR 221.215.311
-[^27]: Versiun tenor la cifra 35 da l’agiuntada la L dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^28]: Abolì tras la cifra 35 da l’agiunta da la L dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^29]: SR 241
-[^30]: Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils 5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
-[^31]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
-[^32]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
-[^33]: Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
-[^34]: Integrà tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2022 davart la promoziun da la scolaziun en il sectur da la tgira, en vigur dapi il 1. da fan. 2024 (AS 2024 212; BBl 2022 1498).
-[^35]: COCF dals 19 da nov. 2003.
-[^36]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
-[^37]: [AS 1992 1973]
-[^38]: Las midadas pon vegnir consultadas en il AS 2003 4557.
+[^24]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. da mars 2025 (AS 2025 75; BBl 2024 900).
+[^25]: Integrà tras l’art. 36 da la LF dals 25 da sett. 2020 davart la SAFFP, en vigur dapi il 1. d’avust 2021 (AS 2021 414; BBl 2020 661).
+[^26]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. da mars 2025 (AS 2025 75; BBl 2024 900).
+[^27]: Versiun da la segunda frasa tenor la cifra 13 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+[^28]: SR 221.215.311
+[^29]: Versiun tenor la cifra 35 da l’agiuntada la L dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^30]: Abolì tras la cifra 35 da l’agiunta da la L dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^31]: SR 241
+[^32]: Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils 5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
+[^33]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
+[^34]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
+[^35]: Abolì tras la cifra I da la LF dals 27 da sett. 2024, cun effect dapi il 1. da mars 2025 (AS 2025 75; BBl 2024 900).
+[^36]: Integrà tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2022 davart la promoziun da la scolaziun en il sectur da la tgira, en vigur dapi il 1. da fan. 2024 (AS 2024 212; BBl 2022 1498).
+[^37]: COCF dals 19 da nov. 2003.
+[^38]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
+[^39]: [AS 1992 1973]
+[^40]: Las midadas pon vegnir consultadas en il AS 2003 4557.
