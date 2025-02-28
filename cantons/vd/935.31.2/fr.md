@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "935.31.2"
 title: "RÈGLEMENT de l'examen professionnel en vue de l'obtention du certificat cantonal d'aptitudes et du diplôme pour licence"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/250275/fr"
+version: "2025-03-01"
+source: "https://www.lexfind.ch/tolv/251303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19402"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 28.02.2025 (Actuelle)
-Document généré le : 21.01.2025
+Entrée en vigueur dès le 01.03.2025 (Actuelle)
+Document généré le : 01.03.2025
 
 RÈGLEMENT
 935.31.2
@@ -205,6 +205,45 @@ accident et maladie des employés doivent mettre en place un concept de sécurit
 "Personne de Contact pour la Sécurité au Travail" (PCST) est organisé par l'association. Aucun examen
 ne doit être passé.
 
+Art. 11a
+
+Œnotourisme 2
+
+1 Une formation spéciale est organisée pour les licences de caveau et les licences particulières de
+
+capite de vigne.
+
+2 Cette formation est composée des cours suivants :
+
+a.
+2
+
+introduction à l'œnotourisme,
+
+Modifié par le règlement du 15.01.2025 entré en vigueur le 01.03.2025
+
+4
+
+b.
+
+législation sur les denrées alimentaires et hygiène,
+
+c.
+
+hygiène en cuisine,
+
+d.
+
+législation sur les auberges et les débits de boissons,
+
+e.
+
+prévention des risques liés à la consommation d'alcool,
+
+f.
+
+aménagement du territoire et constructions.
+
 Art. 12
 
 Modalités d'inscription
@@ -217,8 +256,6 @@ sur son site internet.
 
 d'exploiter ou qu'il souhaite obtenir.
 3 Il joint :
-
-4
 
 a. un curriculum vitae et une copie d'une pièce d'identité valable munie d'une photographie pour
 les ressortissants suisses (passeport, carte d'identité, permis de conduire) ou du permis de
@@ -250,11 +287,19 @@ souhaite obtenir et est définie à l'article 15.
 
 Art. 15
 
-Types de licences 1
+Types de licences 1, 2
 
 1 En fonction du type de licence que le candidat souhaite obtenir, l'examen doit porter sur les modules
 
 suivants :
+1
+2
+
+Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+Modifié par le règlement du 15.01.2025 entré en vigueur le 01.03.2025
+
+5
+
 a.
 
 Discothèque, night-club, salon de jeux, hôtel, café-restaurant, café-bar, gîte rural, table d'hôtes, chalet
@@ -270,7 +315,8 @@ Restauration mobile : les modules A, B1, C2 ;
 
 d.
 
-Caveau : les modules A, B ;
+Caveau et licence particulière de capite de vigne : formation spéciale prévue par l'article 11a du
+présent règlement.
 
 e.
 
@@ -288,12 +334,6 @@ suivante d'examen et n'est pas remboursé, à l'exception des cas prévus à l'a
 
 pour de justes motifs, notamment en cas de maladie attestée par un certificat médical, d'accident ou
 de décès dans la famille.
-
-1
-
-Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-5
 
 Art. 17
 
@@ -319,6 +359,9 @@ Licence provisoire 1
 1 Peuvent obtenir une licence provisoire jusqu'à la prochaine session ouverte de cours et d'examen, les
 
 personnes qui justifient de la formation professionnelle suivante :
+
+1
+
 a.
 
 les titulaires de diplômes d'écoles hôtelières suisses, ainsi que les titulaires d'un certificat de
@@ -337,6 +380,10 @@ précitées, ou répondant aux conditions définies par l'article 20 alinéa 4 i
 d.
 
 les personnes concernées par l'article 19 du présent règlement ;
+
+Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+
+6
 
 e.
 
@@ -365,8 +412,6 @@ une directive.
 
 2 Sont partiellement dispensés du cours et de l'examen obligatoires pour la reprise d'un établissement :
 
-1
-
 a.
 
 les titulaires de diplômes d'écoles hôtelières suisses reconnues, ainsi que les titulaires d'un certificat
@@ -376,10 +421,6 @@ le département ;
 b.
 
 les titulaires de toutes formations analogues à l'alinéa 2 lettre a et reconnues par le SEFRI ;
-
-Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-6
 
 c.
 
@@ -421,6 +462,12 @@ Préavis de la commission d'examen
 
 1 Le département peut, en cas de besoin, requérir l'avis de la commission d'examen sur les dispenses.
 
+1
+
+Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+
+7
+
 Chapitre VI
 Art. 24
 
@@ -446,15 +493,6 @@ chaque matière. La valeur des travaux doit être exprimée dans toutes les bran
 selon le barème du SEFRI suivant :
 Not Appréciation Qualité des prestations
 e
-
-1
-1
-
-Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-7
-
 6
 
 excellent
@@ -518,6 +556,12 @@ nul
 
 chaque module. Elle pourra comporter une décimale.
 
+1
+
+Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+
+8
+
 Art. 26
 
 Evaluation
@@ -543,8 +587,6 @@ et discute des cas particuliers.
 
 président en cas d'absence du président, étant prépondérante.
 3 Elle transmet ses résultats aux candidats.
-
-8
 
 Art. 28
 
@@ -590,6 +632,12 @@ Liste des candidats
 
 candidats et le résultat de leur examen. Cette liste n'est pas publique.
 
+1
+
+Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+
+9
+
 Chapitre VIII
 Art. 32
 
@@ -617,12 +665,6 @@ Recours au département
 délai de trente jours suivant la communication des résultats.
 
 2 Une avance de frais est exigée par le département pour l'instruction du recours.
-
-1
-
-Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-9
 
 Art. 34
 
@@ -658,6 +700,12 @@ nouveau droit.
 décembre 2019 pour suivre les cours et passer les examens des modules définis à l'article 15 du
 présent règlement.
 
+1
+
+Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
+
+10
+
 Art. 36
 
 Disposition abrogatoire
@@ -674,8 +722,4 @@ Entrée en vigueur
 
 vigueur le 1er janvier 2016.
 
-1
-
-Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
-
-10
+11
