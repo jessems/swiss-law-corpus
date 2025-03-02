@@ -4,28 +4,22 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocollo del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20200611/it/xml/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20200611-it-xml-2.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20250303/it/xml/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20250303-it-xml.xml"
 format: "akn"
 ---
 
 0.747.711
 
-RU **1993** 1923; FF **1992** II 1313
+<sup></sup>RU **1993** 1923; FF **1992** II 1313
 
 Traduzione
 
-Protocollo<br>per la repressione di atti illeciti contro la sicurezza<br>delle piattaforme fisse situate sulla piattaforma<br>continentale**[^1]**
+Protocollo<br>per la repressione di atti illeciti contro la sicurezza<br>delle piattaforme fisse situate sulla piattaforma<br>continentale[^1]
 
-Concluso a Roma il 10 marzo 1988
+Concluso a Roma il 10 marzo 1988<br>Approvato dall’Assemblea federale il 28 settembre 1992[^2]<br>Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993<br>Entrato in vigore per la Svizzera il 10 giugno 1993
 
-Approvato dall’Assemblea federale il 28 settembre 1992[^2]
-
-Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993
-
-Entrato in vigore per la Svizzera il 10 giugno 1993
-
-(Stato 11 giugno 2020)
+(Stato 3 marzo 2025)
 
 Gli Stati Parti del presente Protocollo,
 
@@ -181,9 +175,9 @@ Fatto a Roma il dieci marzo millenovecentottantotto.
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 giugno 2020
+Campo d’applicazione il 3 marzo 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 23 settembre | 2003 A | 22 dicembre | 2003 |
 | Albania | 19 giugno | 2002 A | 17 settembre | 2002 |
@@ -255,11 +249,12 @@ Campo d’applicazione l’11 giugno 2020
 | Guyana | 30 gennaio | 2003 A | 30 aprile | 2003 |
 | Honduras | 17 maggio | 2005 A | 15 agosto | 2005 |
 | India | 15 ottobre | 1999 A | 13 gennaio | 2000 |
-| Iran* | 30 ottobre | 2009 A | 28 gennaio | 2010 |
+| Iran<sup>*</sup> | 30 ottobre | 2009 A | 28 gennaio | 2010 |
+| Iraq | 8 agosto | 2023 | 6 novembre | 2023 |
 | Irlanda | 10 settembre | 2004 A | 9 dicembre | 2004 |
 | Islanda | 28 maggio | 2002 A | 26 agosto | 2002 |
 | Isole Marshall | 16 ottobre | 1995 A | 14 gennaio | 1996 |
-| Israele | 6 gennaio | 2009 | 6 aprile | 2009 |
+| Israele<sup>*</sup> | 6 gennaio | 2009 | 6 aprile | 2009 |
 | Italia | 26 gennaio | 1990 | 1° marzo | 1992 |
 | Kazakstan | 24 novembre | 2003 A | 24 febbraio | 2004 |
 | Kenya | 21 gennaio | 2002 A | 21 aprile | 2002 |
@@ -311,7 +306,7 @@ Campo d’applicazione l’11 giugno 2020
 | Portogallo | 5 gennaio | 1996 A | 4 aprile | 1996 |
 | Qatar | 18 settembre | 2003 A | 17 dicembre | 2003 |
 | Regno Unito<sup>*</sup> | 3 maggio | 1991 | 1° marzo | 1992 |
-| Isola di Man | 8 febbraio | 1999 | 7 maggio | 1999 |
+| Isola di Man | 8 febbraio | 1999 | 8 febbraio | 1999 |
 | Jersey | 17 ottobre | 2014 | 17 ottobre | 2014 |
 | Romania | 2 giugno | 1993 A | 31 agosto | 1993 |
 | Russia | 4 maggio | 2001 | 2 agosto | 2001 |
@@ -347,7 +342,7 @@ Campo d’applicazione l’11 giugno 2020
 | Vanuatu | 18 febbraio | 1999 A | 19 maggio | 1999 |
 | Vietnam | 12 luglio | 2002 A | 10 ottobre | 2002 |
 | Yemen | 30 giugno | 2000 A | 28 settembre | 2000 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere ottenuto sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Gli em. del 14 ott. 2005 (RS 0.747.711.1; RU 2010 3345) sono inseriti nel presente testo. Questi em. sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque i loro campi d’applicazione.
 [^2]: Art. 1 lett. b del DF del 28 set. 1992 (RU 1993 1909).
