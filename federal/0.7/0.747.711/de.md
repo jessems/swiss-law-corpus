@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20200611/de/xml/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20200611-de-xml-2.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20250303/de/xml/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20250303-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1993** 1923; BBl **1992** II 1561
 
 Übersetzung
 
-Protokoll <br>zur Bekämpfung widerrechtlicher Handlungen <br>gegen die Sicherheit fester Plattformen, <br>die sich auf dem Festlandsockel befinden**<sup>[^1]</sup>**
+Protokoll <br>zur Bekämpfung widerrechtlicher Handlungen <br>gegen die Sicherheit fester Plattformen, <br>die sich auf dem Festlandsockel befinden<sup>[^1]</sup>
 
 Abgeschlossen in Rom am 10. März 1988 <br>Von der Bundesversammlung genehmigt am 28. September 1992[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993 <br>In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 11. Juni 2020)
+(Stand am 3. März 2025)
 
 Die Vertragsstaaten dieses Protokolls –
 
@@ -43,7 +43,9 @@ sind wie folgt übereingekommen:
 
 ###### Art. 2
 
-<sup>1.</sup> Eine Straftat begeht, wer widerrechtlich und vorsätzlich
+<sup>1.</sup>
+
+Eine Straftat begeht, wer widerrechtlich und vorsätzlich:
 
 - a) durch Gewalt oder Drohung mit Gewalt oder durch eine andere Form der Einschüchterung eine feste Plattform in Besitz nimmt oder die Herrschaft darüber ausübt oder
 - b) eine gewalttätige Handlung gegen eine Person auf einer festen Plattform verübt, wenn diese Handlung geeignet ist, die Sicherheit dieser Plattform zu gefährden, oder
@@ -83,7 +85,9 @@ Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit 
 - a) gegen eine feste Plattform, während sie sich auf dem Festlandsockel dieses Staates befindet, oder auf einer solchen festen Plattform; oder
 - b) von einem Angehörigen dieses Staates.
 
-<sup>2.</sup> Ein Vertragsstaat kann seine Gerichtsbarkeit über eine solche Straftat auch begründen,
+<sup>2.</sup>
+
+Ein Vertragsstaat kann seine Gerichtsbarkeit über eine solche Straftat auch begründen:
 
 - a) wenn sie von einem Staatenlosen begangen wird, der seinen gewöhnlichen Aufenthalt in diesem Staat hat; oder
 - b) wenn bei ihrer Begehung ein Angehöriger dieses Staates festgehalten, bedroht, verletzt oder getötet wird; oder
@@ -99,7 +103,7 @@ Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit 
 
 Dieses Protokoll lässt die Regeln des Völkerrechts über feste Plattformen, die sich auf dem Festlandsockel befinden, unberührt.
 
-###### Art. 4 <sup>bi</sup><sup>s</sup>[^13]Schlussklauseln des Protokolls von 2005 zur Bekämpfung <br>widerrechtlicher Handlungen gegen die Sicherheit fester <br>Plattformen, die sich auf dem Festlandsockel befinden
+###### Art. 4<sup>bis</sup>[^13] Schlussklauseln des Protokolls von 2005 zur Bekämpfung <br>widerrechtlicher Handlungen gegen die Sicherheit fester <br>Plattformen, die sich auf dem Festlandsockel befinden
 
 Die Schlussklauseln des Protokolls von 2005 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden, sind die Artikel 8–13 des Protokolls von 2005 zum Protokoll von 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden. Bezugnahmen auf Vertragsstaaten im vorliegenden Protokoll gelten als Bezugnahmen auf Vertragsstaaten des Protokolls von 2005.
 
@@ -107,7 +111,9 @@ Die Schlussklauseln des Protokolls von 2005 zur Bekämpfung widerrechtlicher Han
 
 <sup>1.</sup> Dieses Protokoll liegt am 10. März 1988 in Rom und vom 14. März 1988 bis zum 9. März 1989 am Sitz der Internationalen Seeschifffahrts-Organisation (im folgenden als «Organisation» bezeichnet) für jeden Staat, der das Übereinkommen unterzeichnet hat, zur Unterzeichnung auf. Danach steht es zum Beitritt offen.
 
-<sup>2.</sup> Die Staaten können ihre Zustimmung, durch dieses Protokoll gebunden zu sein, ausdrücken,
+<sup>2.</sup>
+
+Die Staaten können ihre Zustimmung, durch dieses Protokoll gebunden zu sein, ausdrücken:
 
 - a) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen; oder
 - b) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen; oder
@@ -145,7 +151,9 @@ Die Schlussklauseln des Protokolls von 2005 zur Bekämpfung widerrechtlicher Han
 
 <sup>1.</sup> Dieses Protokoll wird beim Generalsekretär hinterlegt.
 
-<sup>2.</sup> Der Generalsekretär
+<sup>2.</sup>
+
+Der Generalsekretär:
 
 - a) unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder ihm beigetreten sind, sowie alle Mitglieder der Organisation über
   - i) jede neue Unterzeichnung oder Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs- oder Beitrittsurkunde sowie den jeweiligen Zeitpunkt,
@@ -166,7 +174,7 @@ Geschehen zu Rom am 10. März 1988
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Juni 2020
+Geltungsbereich am 3. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -223,10 +231,11 @@ Geltungsbereich am 11. Juni 2020
 | Guyana | 30. Januar | 2003 B | 30. April | 2003 |
 | Honduras | 17. Mai | 2005 B | 15. August | 2005 |
 | Indien | 15. Oktober | 1999 B | 13. Januar | 2000 |
+| Irak | 8. August | 2023 | 6. November | 2023 |
 | Iran* | 30. Oktober | 2009 B | 28. Januar | 2010 |
 | Irland | 10. September | 2004 B | 9. Dezember | 2004 |
 | Island | 28. Mai | 2002 B | 26. August | 2002 |
-| Israel | 6. Januar | 2009 | 6. April | 2009 |
+| Israel* | 6. Januar | 2009 | 6. April | 2009 |
 | Italien | 26. Januar | 1990 | 1. März | 1992 |
 | Jamaika* | 19. August | 2005 | 17. November | 2005 |
 | Japan | 24. April | 1998 B | 23. Juli | 1998 |
@@ -328,11 +337,11 @@ Geltungsbereich am 11. Juni 2020
 | Vereinigte Arabische Emirate* | 15. September | 2005 B | 14. Dezember | 2005 |
 | Vereinigte Staaten | 6. Dezember | 1994 | 6. März | 1995 |
 | Vereinigtes Königreich* | 3. Mai | 1991 | 1. März | 1992 |
-| [tab]Insel Man | 8. Februar | 1999 | 7. Mai | 1999 |
-| [tab]Jersey | 17. Oktober | 2014 | 17. Oktober | 2014 |
+| Insel Man | 8. Februar | 1999 | 8. Februar | 1999 |
+| Jersey | 17. Oktober | 2014 | 17. Oktober | 2014 |
 | Vietnam | 12. Juli | 2002 B | 10. Oktober | 2002 |
 | Zypern | 2. Februar | 2000 B | 2. Mai | 2000 |
-| <sup>*</sup> Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 - [tab]
 
