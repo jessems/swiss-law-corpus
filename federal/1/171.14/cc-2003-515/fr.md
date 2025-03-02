@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des Etats du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2022-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20221128/fr/xml/fedlex-data-admin-ch-eli-cc-2003-515-20221128-fr-xml-8.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20250303/fr/xml/fedlex-data-admin-ch-eli-cc-2003-515-20250303-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement du Conseil des États
 
 (RCE)
 
-du 20 juin 2003 (État le 28 novembre 2022)
+du 20 juin 2003 (État le 3 mars 2025)
 
 Le Conseil des États,
 
@@ -303,13 +303,15 @@ Le destinataire d’une intervention y répond par écrit avant le début de la 
 
 ### b. Déclarations
 
-###### Art. 27 Déclarations du Conseil des États
+###### Art. 27[^12] Déclarations du Conseil des États
 
 <sup>1</sup> Sur proposition écrite d’un député ou d’une commission, le conseil peut faire une déclaration sur un événement ou un problème important de politique extérieure ou intérieure.
 
-<sup>2</sup> Le conseil peut décider de débattre d’un projet de déclaration. Il peut adopter celui-ci, le rejeter ou le renvoyer à la commission.
+<sup>2</sup> Tout député peut déposer des propositions visant à amender une proposition de déclaration.
 
-<sup>3</sup> Un projet de déclaration est classé d’office s’il n’a pas été examiné pendant la session en cours ou la session suivante.
+<sup>3</sup> Le conseil décide d’abord s’il souhaite procéder à un examen. S’il rejette l’examen, les propositions sont liquidées. S’il décide de procéder à un examen, les propositions sont mises aux voix conformément aux art. 78 et 79 LParl. Le conseil adopte ou rejette le projet de déclaration mis au net.
+
+<sup>4</sup> Si le conseil décide de délibérer, il peut demander à la commission compétente de procéder à l’examen préalable des propositions. Si la commission ne présente pas ses propositions avant le début de la session ordinaire suivante, le conseil décide de procéder à l’examen des propositions ou de les classer.
 
 ###### Art. 28 Déclarations du Conseil fédéral
 
@@ -317,7 +319,7 @@ Le destinataire d’une intervention y répond par écrit avant le début de la 
 
 <sup>2</sup> Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-### c.[^12] Immunité
+### c.[^13] Immunité
 
 ###### Art. 28a
 
@@ -347,7 +349,7 @@ Dans les cas prévus à l’art. 44, al. 2, le secrétaire du conseil établit u
 - a. les objets traités;
 - b. les propositions déposées;
 - c. le résultat des votes et des élections;
-- d. le nom des députés excusés.[^13]
+- d. le nom des députés excusés.[^14]
 
 <sup>2</sup> Le procès-verbal est soumis à l’approbation du président.
 
@@ -355,7 +357,7 @@ Dans les cas prévus à l’art. 44, al. 2, le secrétaire du conseil établit u
 
 Le président vérifie que le quorum est atteint:
 
-- a. avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^14];
+- a. avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^15];
 - b. si un député le demande.
 
 ###### Art. 32 Présence
@@ -417,7 +419,7 @@ Tout député peut faire une brève déclaration personnelle, afin de répondre 
 
 <sup>1</sup> Les propositions visant à amender un objet soumis à délibération sont à remettre au président par écrit et autant que possible avant le début des débats portant sur l’objet concerné.
 
-<sup>1bis</sup> …[^15]
+<sup>1bis</sup> …[^16]
 
 <sup>2</sup> Dès qu’une proposition est déposée, le président vérifie qu’elle est recevable.
 
@@ -427,9 +429,9 @@ Tout député peut faire une brève déclaration personnelle, afin de répondre 
 
 <sup>1</sup> Lorsqu’une motion d’ordre est déposée, le conseil l’examine généralement sur-le-champ.
 
-<sup>2</sup> Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de les développer brièvement.[^16]
+<sup>2</sup> Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de les développer brièvement.[^17]
 
-<sup>3</sup> Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou le chapitre concerné. [^17]
+<sup>3</sup> Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou le chapitre concerné. [^18]
 
 ###### Art. 40 Clôture de la discussion
 
@@ -451,15 +453,15 @@ Avant le vote, le président présente un bref aperçu des propositions déposé
 
 <sup>1</sup> Aucun député n’est obligé de voter.
 
-<sup>2</sup> Chaque député peut motiver brièvement son vote ou son abstention aussi bien avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^18].
+<sup>2</sup> Chaque député peut motiver brièvement son vote ou son abstention aussi bien avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^19].
 
-###### Art. 44[^19] Mode de scrutin
+###### Art. 44[^20] Mode de scrutin
 
-<sup>1</sup> Chaque député vote dans la salle où siège le conseil, sauf exception de sa place, au moyen du système électronique.[^20]
+<sup>1</sup> Chaque député vote dans la salle où siège le conseil, sauf exception de sa place, au moyen du système électronique.[^21]
 
 <sup>2</sup> Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe en panne, le vote a lieu à main levée ou par appel nominal.
 
-###### Art. 44a[^21] Saisie et publication des données relatives aux votes
+###### Art. 44a[^22] Saisie et publication des données relatives aux votes
 
 <sup>1</sup> Le système de vote électronique compte et enregistre les suffrages exprimés à chaque scrutin.
 
@@ -467,7 +469,7 @@ Avant le vote, le président présente un bref aperçu des propositions déposé
 
 <sup>3</sup> Le président communique le résultat du vote.
 
-<sup>4</sup> Le résultat du vote est publié sous la forme d’une liste nominative.[^22]
+<sup>4</sup> Le résultat du vote est publié sous la forme d’une liste nominative.[^23]
 
 <sup>5</sup>
 
@@ -479,15 +481,15 @@ Pour chacun des députés, une des mentions suivantes figure sur la liste nomina
 - d. n’a pas participé au vote;
 - e. excusé.
 
-<sup>6</sup> Le député qui, avant le début de la séance, a annoncé son absence pour une journée entière en raison d’un mandat qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité, d’accident ou de maladie est considéré comme excusé.[^23]
+<sup>6</sup> Le député qui, avant le début de la séance, a annoncé son absence pour une journée entière en raison d’un mandat qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité, de paternité, d’accident ou de maladie est considéré comme excusé.[^24]
 
-<sup>6bis</sup> Le député qui, avant le début de la séance, a annoncé son absence pour une partie de la journée en raison d’un mandat qui lui a été confié par un organe parlementaire est considéré comme excusé pour cette partie de la journée.[^24]
+<sup>6bis</sup> Le député qui, avant le début de la séance, a annoncé son absence pour une partie de la journée en raison d’un mandat qui lui a été confié par un organe parlementaire est considéré comme excusé pour cette partie de la journée.[^25]
 
-<sup>7</sup> …[^25]
+<sup>7</sup> …[^26]
 
-###### Art. 45 Vote à main levée[^26]
+###### Art. 45 Vote à main levée[^27]
 
-<sup>1</sup> Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est évident, le comptage des voix est facultatif.[^27]
+<sup>1</sup> Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est évident, le comptage des voix est facultatif.[^28]
 
 <sup>2</sup>
 
@@ -495,9 +497,9 @@ Les voix et les abstentions sont toujours comptées:
 
 - a. lorsqu’il s’agit d’un vote sur l’ensemble;
 - b. lorsqu’il s’agit d’un vote final;
-- c. lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^28].
+- c. lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^29].
 
-###### Art. 46[^29] Vote par appel nominal
+###### Art. 46[^30] Vote par appel nominal
 
 <sup>1</sup> Le vote a lieu par appel nominal selon l’art. 44, al. 2, si la demande en est faite au moyen d’une motion d’ordre approuvée par dix députés au moins.
 
@@ -548,7 +550,7 @@ Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes
 
 ###### Art. 49 Abrogation du droit en vigueur
 
-Le règlement du Conseil des États du 24 septembre 1986[^30] est abrogé.
+Le règlement du Conseil des États du 24 septembre 1986[^31] est abrogé.
 
 ###### Art. 50 Entrée en vigueur
 
@@ -556,31 +558,32 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> décembre 2003 en mêm
 
 [^1]: RS 171.10
 [^2]: FF 2003 3101
-[^3]: Abrogé par le ch. I de l’A du CE du 20 mars 2008, avec effet au 1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
-[^4]: Nouvelle teneur selon le ch. I de l’A du CE du 20 mars 2008, en vigueur depuis le 1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
+[^3]: Abrogé par le ch. I de la D du CE du 20 mars 2008, avec effet au 1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
+[^4]: Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2008, en vigueur depuis le 1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
 [^5]: Nouvelle teneur selon le ch. I de la D du CE du 30 sept. 2022 (Institution de sous-commissions), en vigueur depuis le 28 nov. 2022 (RO 2022 677; FF 2022 301, 433).
-[^6]: Abrogé par le ch. I de l’A du CE du 17 juin 2011 (Organe du conseil compétent en matière d’examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
-[^7]: Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1605; FF 2020 4209).
-[^8]: Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3695; FF 2011 6261 6297).
-[^9]: Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1605; FF 2020 4209).
-[^10]: Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3695; FF 2011 6261 6297).
-[^11]: Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3695; FF 2011 6261 6297).
-[^12]: Introduite par le ch. I de l’A du CE du 17 juin 2011 (Organe du conseil compétent en matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
-[^13]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^14]: RS 101
-[^15]: Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1605; FF 2020 4209).
-[^16]: RO 2009 6919
+[^6]: Abrogé par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en matière d’examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
+[^7]: Introduit par le ch. I de la D du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1605; FF 2020 4209).
+[^8]: Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3695; FF 2011 6261 6297).
+[^9]: Introduit par le ch. I de la D du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1605; FF 2020 4209).
+[^10]: Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3695; FF 2011 6261 6297).
+[^11]: Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3695; FF 2011 6261 6297).
+[^12]: Nouvelle teneur selon le ch. I de la D du CE du 20 déc. 2024 (Procédure en matière de déclarations et congé de paternité comme motif d’excuse), en vigueur depuis le 3 mars 2025 (RO 2024 794).
+[^13]: Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
+[^14]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^15]: RS 101
+[^16]: Introduit par le ch. I de la D du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1605; FF 2020 4209).
 [^17]: RO 2009 6919
-[^18]: RS 101
-[^19]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^20]: Nouvelle teneur selon le ch. II de l’A du CE du 2 juin 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement [II]), en vigueur depuis le 2 juin 2020 (RO 2020 2119; FF 2020 4641).
-[^21]: Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^22]: Nouvelle teneur selon le ch. I de la D du CE du 17 déc. 2021 (Liste nominative pour chaque vote), en vigueur depuis le 28 fév. 2022 (RO 2022 107; FF 2021 2696).
-[^23]: Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
-[^24]: Introduit par le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
-[^25]: Abrogé par le ch. I de la D du CE du 17 déc. 2021 (Liste nominative pour chaque vote), avec effet au 28 fév. 2022 (RO 2022 107; FF 2021 2696).
-[^26]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^18]: RO 2009 6919
+[^19]: RS 101
+[^20]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^21]: Nouvelle teneur selon le ch. II de la D du CE du 2 juin 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement [II]), en vigueur depuis le 2 juin 2020 (RO 2020 2119; FF 2020 4641).
+[^22]: Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^23]: Nouvelle teneur selon le ch. I de la D du CE du 17 déc. 2021 (Liste nominative pour chaque vote), en vigueur depuis le 28 fév. 2022 (RO 2022 107; FF 2021 2696).
+[^24]: Nouvelle teneur selon le ch. I de la D du CE du 20 déc. 2024 (Procédure en matière de déclarations et congé de paternité comme motif d’excuse), en vigueur depuis le 3 mars 2025 (RO 2024 794).
+[^25]: Introduit par le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
+[^26]: Abrogé par le ch. I de la D du CE du 17 déc. 2021 (Liste nominative pour chaque vote), avec effet au 28 fév. 2022 (RO 2022 107; FF 2021 2696).
 [^27]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^28]: RS 101
-[^29]: Nouvelle teneur selon le ch. I de l’A du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^30]: [RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 241]
+[^28]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^29]: RS 101
+[^30]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^31]: [RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 241]
