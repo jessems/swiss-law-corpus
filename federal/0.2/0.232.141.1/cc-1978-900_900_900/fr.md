@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Traité de coopération du 19 juin 1970 en matière de brevets (PCT)"
 short: "PCT"
 lang: "fr"
-version: "2022-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20220823/fr/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20220823-fr-xml-3.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20250303/fr/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20250303-fr-xml.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 14 septembre 1977
 
 Entré en vigueur pour la Suisse le 24 janvier 1978
 
-(État le 23 août 2022)
+(État le 3 mars 2025)
 
 Les États contractants,
 
@@ -894,9 +894,9 @@ Fait à Washington le dix‑neuf juin mil neuf cent soixante‑dix.
 
 (Suivent les signatures)
 
-Champ d’application le 23 août 2022
+Champ d’application le 3 mars 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 16 décembre | 1998 A | 16 mars | 1999 |
 | Albanie | 4 juillet | 1995 A | 4 octobre | 1995 |
@@ -994,6 +994,7 @@ Champ d’application le 23 août 2022
 | Mali | 19 juillet | 1984 A | 19 octobre | 1984 |
 | Malte* | 1<sup>er</sup> décembre | 2006 A | 1<sup>er</sup> mars | 2007 |
 | Maroc | 8 juillet | 1999 A | 8 octobre | 1999 |
+| Maurice | 15 décembre | 2022 A | 15 mars | 2023 |
 | Mauritanie | 13 janvier | 1983 A | 13 avril | 1983 |
 | Mexique | 1<sup>er</sup> octobre | 1994 A | 1<sup>er</sup> janvier | 1995 |
 | Moldova* | 14 février | 1994 S | 25 décembre | 1991 |
@@ -1060,6 +1061,7 @@ Champ d’application le 23 août 2022
 | Turkménistan* | 1<sup>er</sup> mars | 1995 S | 25 décembre | 1991 |
 | Turquie | 1<sup>er</sup> octobre | 1995 A | 1<sup>er</sup> janvier | 1996 |
 | Ukraine* | 21 septembre | 1992 S | 25 décembre | 1991 |
+| Uruguay* | 7 octobre | 2024 A | 7 janvier | 2025 |
 | Vietnam | 10 décembre | 1992 A | 10 mars | 1993 |
 | Zambie | 15 août | 2001 A | 15 novembre | 2001 |
 | Zimbabwe | 11 mars | 1997 A | 11 juin | 1997 |
