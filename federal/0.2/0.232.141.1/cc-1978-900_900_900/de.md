@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT)"
 short: "PCT"
 lang: "de"
-version: "2022-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20220823/de/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20220823-de-xml-3.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20250303/de/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20250303-de-xml.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ Vertrag <br>über die internationale Zusammenarbeit <br>auf dem Gebiet des Paten
 
 Abgeschlossen in Washington am 19. Juni 1970 <br>Von der Bundesversammlung genehmigt am 29. November 1976[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977 <br>In Kraft getreten für die Schweiz am 24. Januar 1978
 
-(Stand am 23. August 2022)
+(Stand am 3. März 2025)
 
 Die Vertragsstaaten,
 
@@ -895,7 +895,7 @@ Geschehen in Washington am neunzehnten Juni tausendneunhundertsiebzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. August 2022
+Geltungsbereich am 3. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -989,6 +989,7 @@ Geltungsbereich am 23. August 2022
 | Malta* | 1. Dezember | 2006 B | 1. März | 2007 |
 | Marokko | 8. Juli | 1999 B | 8. Oktober | 1999 |
 | Mauretanien | 13. Januar | 1983 B | 13. April | 1983 |
+| Mauritius | 15. Dezember | 2022 B | 15. März | 2023 |
 | Mexiko | 1. Oktober | 1994 B | 1. Januar | 1995 |
 | Moldau* | 14. Februar | 1994 N | 25. Dezember | 1991 |
 | Monaco | 22. März | 1979 | 22. Juni | 1979 |
@@ -1054,6 +1055,7 @@ Geltungsbereich am 23. August 2022
 | Uganda | 9. November | 1994 B | 9. Februar | 1995 |
 | Ukraine* | 21. September | 1992 N | 25. Dezember | 1991 |
 | Ungarn* | 27. März | 1980 | 27. Juni | 1980 |
+| Uruguay* | 7. Oktober | 2024 B | 7. Januar | 2025 |
 | Usbekistan* | 18. August | 1993 N | 25. Dezember | 1991 |
 | Vereinigte Arabische Emirate | 10. Dezember | 1998 B | 10. März | 1999 |
 | Vereinigte Staaten* | 26. November | 1975 | 24. Januar | 1978 |
@@ -1064,7 +1066,7 @@ Geltungsbereich am 23. August 2022
 | Vietnam | 10. Dezember | 1992 B | 10. März | 1993 |
 | Zentralafrikanische Republik | 15. September | 1971 B | 24. Januar | 1978 |
 | Zypern | 1. Januar | 1998 B | 1. April | 1998 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Dieser Vertrag gilt nicht für Macau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/registration/pct/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertrag gilt nicht für Macau. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung nach Art. 67 Abs. 1 Bst. b des Vertrages. Der nachstehende Wortlaut des Vertrages weicht in verschiedenen Punkten geringfügig ab von der mit der Botschaft veröffentlichten Fassung (BBl 1976 I 137–275), die noch nicht amtlich bereinigt war. Wie die parlamentarische Redaktionskommission festgestellt hat, sind die Unterschiede rein redaktioneller Natur.
 [^2]: Art. 1 Ziff. 2 des BB vom 29. Nov. 1976 (AS 1977 1709)
