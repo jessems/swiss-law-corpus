@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Standing Orders of the Council of States of 20 June 2003 (SO-CS)"
 short: "SO-CS"
 lang: "en"
-version: "2022-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20221128/en/xml/fedlex-data-admin-ch-eli-cc-2003-515-20221128-en-xml-7.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20250303/en/xml/fedlex-data-admin-ch-eli-cc-2003-515-20250303-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Standing Orders of the Council of States
 
 (SO-CS)
 
-of 20 June 2003 (Status as of 28 November 2022)
+of 20 June 2003 (Status as of 3 March 2025)
 
 The Council of States,
 
@@ -305,13 +305,15 @@ The addressee of a procedural request shall respond to the request in writing by
 
 ### b. Statements
 
-###### Art. 27 Statement by the Council of States
+###### Art. 27[^12] Statement by the Council of States
 
-<sup>1</sup> At the request of a member of the Council or a committee, the Council may make a statement on important events or on foreign or domestic policy matters.
+<sup>1</sup> At the written request of a member of the Council or a committee, the Council may make a statement on important events or on foreign or domestic policy matters.
 
-<sup>2</sup> The Council may decide to hold a discussion on the draft of a statement. It may approve or reject the draft or refer it back to the committee.
+<sup>2</sup> Any member of the Council may submit requests for amendment in response to a request for a statement.
 
-<sup>3</sup> The draft of a statement shall be abandoned if it is not considered in the ongoing or subsequent session.
+<sup>3</sup> The Council shall first decide whether it wishes to hold a debate. If it decides not to hold a debate, the requests are regarded as having been dealt with. If it decides to hold a debate, it shall revise the requests in accordance with Articles 78 and 79 ParlA. The Council shall either accept or reject the revised draft of the statement.
+
+<sup>4</sup> If the Council decides to hold a debate, it may have the requests subjected to a preliminary examination by the committee responsible. If the committee does not submit its requests by the start of the next ordinary session, the Council shall decide either to hold a debate or abandon the requests.
 
 ###### Art. 28 Statement by the Federal Council
 
@@ -319,7 +321,7 @@ The addressee of a procedural request shall respond to the request in writing by
 
 <sup>2</sup> At the request of a member, the Council may decide to hold a discussion on the statement.
 
-### c.[^12] Lifting Immunity
+### c.[^13] Lifting Immunity
 
 ###### Art. 28a
 
@@ -349,7 +351,7 @@ In the cases under Article 44 paragraph 2, the Clerk to the Council shall take t
 - a. the matters that have been discussed;
 - b. the proposals made;
 - c. the result of the votes and elections;
-- d. the members of the Council who have been excused.[^13]
+- d. the members of the Council who have been excused.[^14]
 
 <sup>2</sup> The President shall approve the minutes.
 
@@ -357,7 +359,7 @@ In the cases under Article 44 paragraph 2, the Clerk to the Council shall take t
 
 The President shall verify whether the Council is quorate:
 
-- a. before elections, votes on entire bills and final votes as well as votes on provisions that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^14] in order to be accepted;
+- a. before elections, votes on entire bills and final votes as well as votes on provisions that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^15] in order to be accepted;
 - b. at the request of a member of the Council.
 
 ###### Art. 32 Attendance
@@ -419,7 +421,7 @@ Any member of the Council may make a brief personal statement; this may be used 
 
 <sup>1</sup> A proposed amendment must be submitted to the President in writing and normally before the debate on the item of business concerned.
 
-<sup>1bis</sup> ...[^15]
+<sup>1bis</sup> ...[^16]
 
 <sup>2</sup> He or she shall examine the proposed amendments on their filing to confirm that they fulfil the formal requirements.
 
@@ -453,15 +455,15 @@ Before the vote, the President shall provide a brief summary of the proposed ame
 
 <sup>1</sup> No member of the Council is obliged to vote.
 
-<sup>2</sup> Prior to votes on entire bills and final votes on legislative bills, as well as votes in which the approval of a majority of members of the Council is required under Article 159 paragraph 3 of the Federal Constitution[^16], each member of the Council shall be entitled to state briefly the reasons for his or her vote or abstention.
+<sup>2</sup> Prior to votes on entire bills and final votes on legislative bills, as well as votes in which the approval of a majority of members of the Council is required under Article 159 paragraph 3 of the Federal Constitution[^17], each member of the Council shall be entitled to state briefly the reasons for his or her vote or abstention.
 
-###### Art. 44[^17] Voting
+###### Art. 44[^18] Voting
 
 <sup>1</sup> Each member of the Council votes from his or her desk using the electronic voting system.
 
 <sup>2</sup> If sittings are held in camera or if the electronic voting equipment is defective, voting is by show of hands or roll call.
 
-###### Art. 44a[^18] Recordings and publishing voting data
+###### Art. 44a[^19] Recordings and publishing voting data
 
 <sup>1</sup> The electronic voting system counts and records the votes cast in every vote.
 
@@ -469,7 +471,7 @@ Before the vote, the President shall provide a brief summary of the proposed ame
 
 <sup>3</sup> The President announces the result.
 
-<sup>4</sup> The result is published in the form of a list of names.[^19]
+<sup>4</sup> The result is published in the form of a list of names.[^20]
 
 <sup>5</sup>
 
@@ -481,15 +483,15 @@ On the list of names, for each member it is indicated whether he or she:
 - d. does not participate in the vote; or
 - e. is excused.
 
-<sup>6</sup> A person is regarded as excused if he or she gives notice of being unable to attend an entire day's sitting at the latest by the start of the sitting due to an assignment from a permanent delegation in accordance with Article 60 ParlA or due to close family bereavement, maternity, accident or illness.[^20]
+<sup>6</sup> A person is regarded as excused if he or she gives notice of being unable to attend an entire day's sitting at the latest by the start of the sitting due to an assignment from a permanent delegation in accordance with Article 60 ParlA or due to close family bereavement, maternity or paternity leave, accident or illness.[^21]
 
-<sup>6bis</sup> A person is regarded as partially excused if he or she gives notice of being unable to attend part of a day's sitting at the latest by the start of the sitting due to an assignment from a parliamentary body.[^21]
+<sup>6bis</sup> A person is regarded as partially excused if he or she gives notice of being unable to attend part of a day's sitting at the latest by the start of the sitting due to an assignment from a parliamentary body.[^22]
 
-<sup>7</sup> …[^22]
+<sup>7</sup> …[^23]
 
-###### Art. 45 Voting by a show of hands[^23]
+###### Art. 45 Voting by a show of hands[^24]
 
-<sup>1</sup> When voting by a show of hands in accordance with Article 44 paragraph 2, the votes need not be counted if the result of the vote is obvious.[^24]
+<sup>1</sup> When voting by a show of hands in accordance with Article 44 paragraph 2, the votes need not be counted if the result of the vote is obvious.[^25]
 
 <sup>2</sup>
 
@@ -497,9 +499,9 @@ The number of votes cast and the number of abstentions must be counted in every 
 
 - a. votes on entire bills;
 - b. final votes;
-- c. votes that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^25] in order to be accepted.
+- c. votes that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^26] in order to be accepted.
 
-###### Art. 46[^26] Roll call voting
+###### Art. 46[^27] Roll call voting
 
 <sup>1</sup> Voting takes place in the cases under Article 44 paragraph 2 by calling the roll if this is requested by at least 10 members of the Council.
 
@@ -550,7 +552,7 @@ The following persons are allowed access to the Chamber and its anterooms (the L
 
 ###### Art. 49 Repeal of current legislation
 
-The Standing Orders of the Council of States of 24 September 1986[^27] are repealed.
+The Standing Orders of the Council of States of 24 September 1986[^28] are repealed.
 
 ###### Art. 50 Commencement
 
@@ -558,28 +560,29 @@ These Standing Orders come into force together with the Parliament Act on 1 Dece
 
 [^1]: SR 171.10
 [^2]: BBl 2003 3508
-[^3]: Repealed by No I of the Decree of 20 March 2008, with effect from 1 April 2008 (AS 2008 1215; BBl 2008 1861 1863).
-[^4]: Amended by No I of the Decree of 20 March 2008, in force since 1 April 2008 (AS 2008 1215; BBl 2008 1861 1863).
-[^5]: Amended by No I of the Decree of 30 Sept. 2022 (Appointing Subcommittees), in force since 28 Nov. 2022 (AS 2022 677; BBl 2022 301, 433).
-[^6]: Repealed by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), with effect from 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-[^7]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^8]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^9]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^10]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^11]: Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
-[^12]: Inserted by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), in force since 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-[^13]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^14]: SR 101
-[^15]: Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
-[^16]: SR 101
-[^17]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^18]: Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^19]: Amended by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), in force since 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
-[^20]: Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-[^21]: Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-[^22]: Repealed by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), with effect from 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
-[^23]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^24]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^25]: SR 101
-[^26]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^27]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1 and 241].
+[^3]: Repealed by No I of the SD of 20 March 2008, with effect from 1 April 2008 (AS 2008 1215; BBl 2008 1861 1863).
+[^4]: Amended by No I of the SD of 20 March 2008, in force since 1 April 2008 (AS 2008 1215; BBl 2008 1861 1863).
+[^5]: Amended by No I of the SD of 30 Sept. 2022 (Appointing Subcommittees), in force since 28 Nov. 2022 (AS 2022 677; BBl 2022 301, 433).
+[^6]: Repealed by No I of the SD of 17 June 2011 (Council body responsible for application to lift immunity), with effect from 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+[^7]: Inserted by No I of the CS SD of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^8]: Amended by No I of the SD of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^9]: Inserted by No I of the CS SD of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^10]: Amended by No I of the SD of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^11]: Amended by No I of the SD of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^12]: Amended by No I of the SD of 20 Dec. 2024 (Procedure for Statements and Paternity Leave as Grounds for being Excused), in force since 3 March 2025 (AS 2024 794).
+[^13]: Inserted by No I of the SD of 17 June 2011 (Council body responsible for application to lift immunity), in force since 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+[^14]: Amended by No I of the SD of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^15]: SR 101
+[^16]: Inserted by No I of the CS SD of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^17]: SR 101
+[^18]: Amended by No I of the SD of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^19]: Inserted by No I of the SD of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^20]: Amended by No I of the SD of 17 Dec. 2021 (List of Names for All Votes), in force since 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
+[^21]: Amended by No I of the SD of 20 Dec. 2024 (Procedure for Statements and Paternity Leave as Grounds for being Excused), in force since 3 March 2025 (AS 2024 794).
+[^22]: Inserted by No I of the SD of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+[^23]: Repealed by No I of the SD of 17 Dec. 2021 (List of Names for All Votes), with effect from 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
+[^24]: Amended by No I of the SD of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^25]: Amended by No I of the SD of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^26]: SR 101
+[^27]: Amended by No I of the SD of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^28]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1 and 241].
