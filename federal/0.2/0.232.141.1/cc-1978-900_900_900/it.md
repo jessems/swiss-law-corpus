@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT)"
 short: "PCT"
 lang: "it"
-version: "2022-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20220823/it/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20220823-it-xml-3.xml"
+version: "2025-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20250303/it/xml/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20250303-it-xml.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ Trattato di cooperazione<br>in materia di brevetti
 
 Conchiuso a Washington il 19 giugno 1970<br>Approvato dall’Assemblea federale il 29 novembre 1976[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977<br>Entrato in vigore per la Svizzera il 24 gennaio 1978
 
-(Stato 23 agosto 2022)
+(Stato 3 marzo 2025)
 
 Gli Stati contraenti,
 
@@ -891,9 +891,9 @@ Fatto a Washington il diciannove giugno millenovecentosettanta.
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 agosto 2022
+Campo d’applicazione il 3 marzo 2025
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 4 luglio | 1995 A | 4 ottobre | 1995 |
 | Algeria<sup>*</sup> | 8 dicembre | 1999 | 8 marzo | 2000 |
@@ -932,7 +932,7 @@ Campo d’applicazione il 23 agosto 2022
 | Corea (Nord) | 8 aprile | 1980 A | 8 luglio | 1980 |
 | Corea (Sud) | 10 maggio | 1984 A | 10 agosto | 1984 |
 | Costa Rica | 3 maggio | 1999 A | 3 agosto | 1999 |
-| Côte d'Ivoire | 31 gennaio | 1991 | 30 aprile | 1991 |
+| Côte d’Ivoire | 31 gennaio | 1991 | 30 aprile | 1991 |
 | Croazia | 1° aprile | 1998 A | 1° luglio | 1998 |
 | Cuba<sup>*</sup> | 16 aprile | 1996 A | 16 luglio | 1996 |
 | Danimarca | 1° settembre | 1978 | 1° dicembre | 1978 |
@@ -992,6 +992,7 @@ Campo d’applicazione il 23 agosto 2022
 | Malta<sup>*</sup> | 1° dicembre | 2006 A | 1° marzo | 2007 |
 | Marocco | 8 luglio | 1999 A | 8 ottobre | 1999 |
 | Mauritania | 13 gennaio | 1983 A | 13 aprile | 1983 |
+| Maurizio | 15 dicembre | 2022 A | 15 marzo | 2023 |
 | Messico | 1° ottobre | 1994 A | 1° gennaio | 1995 |
 | Moldova<sup>*</sup> | 14 febbraio | 1994 S | 25 dicembre | 1991 |
 | Monaco | 22 marzo | 1979 | 22 giugno | 1979 |
@@ -1041,7 +1042,6 @@ Campo d’applicazione il 23 agosto 2022
 | Spagna | 16 agosto | 1989 A | 16 novembre | 1989 |
 | Sri Lanka | 26 novembre | 1981 A | 26 febbraio | 1982 |
 | Stati Uniti<sup>*</sup> | 26 novembre | 1975 | 24 gennaio | 1978 |
-| Tutti i territori di cui gli Stati <br> Uniti garantiscono le relazioni <br> internazionali | 26 novembre | 1975 | 24 gennaio | 1978 |
 | Sudafrica<sup>*</sup> | 16 dicembre | 1998 A | 16 marzo | 1999 |
 | Sudan | 16 gennaio | 1984 A | 16 aprile | 1984 |
 | Svezia<sup>*</sup> | 17 febbraio | 1978 | 17 maggio | 1978 |
@@ -1057,20 +1057,21 @@ Campo d’applicazione il 23 agosto 2022
 | Ucraina<sup>*</sup> | 21 settembre | 1992 S | 25 dicembre | 1991 |
 | Uganda | 9 novembre | 1994 A | 9 febbraio | 1995 |
 | Ungheria<sup>*</sup> | 27 marzo | 1980 | 27 giugno | 1980 |
+| Uruguay* | 7 ottobre | 2024 A | 7 gennaio | 2025 |
 | Uzbekistan<sup>*</sup> | 18 agosto | 1993 S | 25 dicembre | 1991 |
 | Vietnam | 10 dicembre | 1992 A | 10 marzo | 1993 |
 | Zambia | 15 agosto | 2001 A | 15 novembre | 2001 |
 | Zimbabwe | 11 marzo | 1997 A | 11 giugno | 1997 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/registration/pct/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Il trattato non s’applica al Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà <br>intellettuale (OMPI): www.wipo.int/treaties/fr/registration/pct/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il trattato non s’applica al Macao. |  |  |  |  |
 
 [^1]: Art. 1 n. 2 del DF del 29 nov. 1976 (RU 1977 1709).
-[^2]: RS 0.232.01/.04
+[^2]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^3]: RS 0.232.141.11
 [^4]: RS 0.232.141.11
 [^5]: RS 0.232.141.11
-[^6]: RS 0.232.01/.04
+[^6]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^7]: RS 0.232.04
-[^8]: RS 0.232.01/.04
+[^8]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^9]: RS 0.232.141.11
 [^10]: RS 0.232.141.11
 [^11]: RS 0.232.141.11
@@ -1083,7 +1084,7 @@ Campo d’applicazione il 23 agosto 2022
 [^18]: RS 0.232.141.11
 [^19]: RS 0.232.141.11
 [^20]: RS 0.232.141.11
-[^21]: Nuovo testo giusta il n. I della mod. del 3 ott. 2001, in vigore dal 1° apr. 2002 (RU 2005 1507).
+[^21]: Nuovo testo giusta la cifra I della mod. del 3 ott. 2001, in vigore dal 1° apr. 2002 (RU 2005 1507).
 [^22]: Nuovo testo giusta la mod. entrata in vigore il 1° gen. 1985 (RU 1984 1538).
 [^23]: RS 0.232.141.11
 [^24]: RS 0.232.141.11
@@ -1091,7 +1092,7 @@ Campo d’applicazione il 23 agosto 2022
 [^26]: RS 0.232.141.11
 [^27]: RS 0.232.141.11
 [^28]: RS 0.232.141.11
-[^29]: RS 0.232.01/.04
+[^29]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^30]: RS 0.232.141.11
 [^31]: RS 0.232.141.11
 [^32]: Nuovo testo giusta la mod. entrata in vigore il 1° gen. 1985 (RU 1984 1538).
@@ -1112,8 +1113,8 @@ Campo d’applicazione il 23 agosto 2022
 [^47]: RS 0.232.04
 [^48]: RS 0.232.141.11
 [^49]: RS 0.232.141.11
-[^50]: RS 0.232.01/.04
+[^50]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^51]: RS 0.232.141.11
 [^52]: RS 0.232.141.11
-[^53]: RS 0.232.01/.04
-[^54]: RS 0.232.01/.04
+[^53]: RS 00.232.01,0.232.02,0.232.03,0.232.04
+[^54]: RS 0.232.01,0.232.02,0.232.03,0.232.04
