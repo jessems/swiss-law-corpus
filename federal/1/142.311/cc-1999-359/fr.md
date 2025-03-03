@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250101-fr-xml-3.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250304/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250304-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 1<sup>er</sup> janvier 2025)
+du 11 août 1999 (État le 4 mars 2025)
 
 Le Conseil fédéral suisse,
 
@@ -497,7 +497,7 @@ Les personnes nouvellement arrivées en Suisse qui ont obtenu la protection prov
 
 <sup>1</sup> Les personnes à protéger titulaires d’une autorisation de séjour en vertu de l’art. 33 LEI obtiennent un titre B, délivré pour une durée maximale d’un an. Sous réserve de l’al. 2, le canton de séjour prolonge la validité de ce document, en règle générale, pour une durée maximale d’un an à chaque fois.[^117]
 
-<sup>2</sup> L’autorisation de séjour n’est valable que pour la durée de l’admission provisoire. Elle prend fin à la date que fixe le Conseil fédéral dans sa décision de lever la protection provisoire.
+<sup>2</sup> L’autorisation de séjour n’est valable que pour la durée de la protection provisoire. Elle prend fin à la date que fixe le Conseil fédéral dans sa décision de lever la protection provisoire.[^118]
 
 <sup>3</sup> Le séjour de l’étranger jusqu’à l’exécution du renvoi est, par analogie, régi par les art. 42 et 43 de la loi.
 
@@ -507,7 +507,7 @@ Les personnes nouvellement arrivées en Suisse qui ont obtenu la protection prov
 
 La décision générale de lever la protection provisoire est publiée dans la Feuille fédérale.
 
-###### Art. 48 Octroi du droit d’être entendu en cas de levée de la protection provisoire (art. 76, al. 2, LAsi)[^118]
+###### Art. 48 Octroi du droit d’être entendu en cas de levée de la protection provisoire (art. 76, al. 2, LAsi)[^119]
 
 Le droit d’être entendu est exercé, en règle générale, par écrit.
 
@@ -525,11 +525,11 @@ Le terme «longtemps» signifie, en règle générale, quinze jours.
 
 ###### Art. 52 Renonciation à l’audition en cas de révocation de la protection provisoire (art. 78, al. 4, LAsi)
 
-L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu avant d’obtenir la protection provisoire ne fait pas l’objet d’une autre audition, mais a la possibilité d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale, par écrit.[^119]
+L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu avant d’obtenir la protection provisoire ne fait pas l’objet d’une autre audition, mais a la possibilité d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale, par écrit.[^120]
 
-# Chapitre 5 Voies de droit et procédure de recours[^120]
+# Chapitre 5 Voies de droit et procédure de recours[^121]
 
-## Section 1[^121] Principes des voies de droit
+## Section 1[^122] Principes des voies de droit
 
 ###### Art. 52a Accès et qualité (art. 102f à 102l LAsi)
 
@@ -539,13 +539,13 @@ L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu ava
 
 <sup>3</sup> Lorsque plusieurs prestataires ont été mandatés et que plusieurs bureaux de conseil juridique ont été habilités, la qualité du conseil et de la représentation juridique doit être assurée moyennant notamment une coordination adéquate.
 
-## Section 2[^122] Voies de droit à l’aéroport et dans les centres de la Confédération
+## Section 2[^123] Voies de droit à l’aéroport et dans les centres de la Confédération
 
-###### Art. 52a<sup>bis</sup>[^123] Information sur le mécanisme de traitement des plaintes de l’agence de l’Union européenne compétente en matière de surveillance des frontières extérieures Schengen (art. 102g, al. 3, LAsi)
+###### Art. 52a<sup>bis</sup>[^124] Information sur le mécanisme de traitement des plaintes de l’agence de l’Union européenne compétente en matière de surveillance des frontières extérieures Schengen (art. 102g, al. 3, LAsi)
 
-<sup>1</sup> <sup>1</sup> Durant son séjour dans un centre de la Confédération ou à l’aéroport, le requérant d’asile est informé dans le cadre du conseil au sens de l’art. 102*g* LAsi de la possibilité de déposer, auprès de l’Agence européenne de garde-frontières et de garde-côtes (Agence), une plainte concernant des violations des droits fondamentaux en relation avec des interventions de cette agence.
+<sup>1<sup>1</sup></sup> Durant son séjour dans un centre de la Confédération ou à l’aéroport, le requérant d’asile est informé dans le cadre du conseil au sens de l’art. 102*g* LAsi de la possibilité de déposer, auprès de l’Agence européenne de garde-frontières et de garde-côtes (Agence), une plainte concernant des violations des droits fondamentaux en relation avec des interventions de cette agence.
 
-<sup>2</sup> Le requérant est notamment informé du mécanisme de traitement des plaintes de l’Agence visé à l’art. 111 du règlement (UE) 2019/1896[^124] et des possibles violations des droits fondamentaux inscrits dans la Charte des droits fondamentaux de l’Union européenne[^125].
+<sup>2</sup> Le requérant est notamment informé du mécanisme de traitement des plaintes de l’Agence visé à l’art. 111 du règlement (UE) 2019/1896[^125] et des possibles violations des droits fondamentaux inscrits dans la Charte des droits fondamentaux de l’Union européenne[^126].
 
 <sup>3</sup> Les prestataires mandatés veillent à ce que les informations soient adaptées aux besoins des requérants d’asile et leur soit fournie dès que possible après le dépôt de leur demande.
 
@@ -563,15 +563,15 @@ L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu ava
 
 <sup>6</sup>
 
-Outre les tâches visées à l’art. 102*k*, al. 1, let. a à g, LAsi, le représentant juridique à l’aéroport accomplit notamment les tâches suivantes:[^126]
+Outre les tâches visées à l’art. 102*k*, al. 1, let. a à g, LAsi, le représentant juridique à l’aéroport accomplit notamment les tâches suivantes:[^127]
 
 - a. participation à l’audition sommaire conformément à l’art. 22, al. 1, LAsi;
 - b. représentation juridique lors de l’octroi du droit d’être entendu conformément à l’art. 22, al. 4, LAsi;
 - c. avis sur le projet de décision d’asile négative conformément à l’art. 52*d*.
 
-###### Art. 52b<sup>bis</sup>[^127] Conseil et aide lors du dépôt d’une plainte auprès de l’Agence (art. 102k, al. 1, let. g, LAsi)
+###### Art. 52b<sup>bis</sup>[^128] Conseil et aide lors du dépôt d’une plainte auprès de l’Agence (art. 102k, al. 1, let. g, LAsi)
 
-<sup>1</sup> Si un requérant d’asile fait valoir que des actions ou l’inaction du personnel participant à une intervention de l’Agence ont porté atteinte à ses droits fondamentaux, le représentant juridique désigné l’aide et le conseille, dans les centres de la Confédération et à l’aéroport, en vue du dépôt d’une plainte écrite selon l’art. 111 du règlement (UE) 2019/1896[^128].
+<sup>1</sup> Si un requérant d’asile fait valoir que des actions ou l’inaction du personnel participant à une intervention de l’Agence ont porté atteinte à ses droits fondamentaux, le représentant juridique désigné l’aide et le conseille, dans les centres de la Confédération et à l’aéroport, en vue du dépôt d’une plainte écrite selon l’art. 111 du règlement (UE) 2019/1896[^129].
 
 <sup>2</sup> Le conseil et l’aide visés à l’al. 1 sont assurés jusqu’à la date de la transmission définitive de la plainte à l’Agence.
 
@@ -591,15 +591,15 @@ Outre les tâches visées à l’art. 102*k*, al. 1, let. a à g, LAsi, le repr�
 
 Lorsque le représentant juridique désigné dans le centre de la Confédération ou à l’aéroport n’est pas disposé à déposer un recours parce que celui-ci serait voué à l’échec, il informe le requérant d’asile des autres possibilités de conseil et de représentation juridique.
 
-## Section 3[^129] Voies de droit dans la procédure étendue après l’attribution à un canton
+## Section 3[^130] Voies de droit dans la procédure étendue après l’attribution à un canton
 
-###### Art. 52f Conseil et représentation juridique dans la procédure étendue (art. 102l, al. 1, 1<sup>bis</sup> et 3 LAsi)[^130]
+###### Art. 52f Conseil et représentation juridique dans la procédure étendue (art. 102l, al. 1, 1<sup>bis</sup> et 3 LAsi)[^131]
 
 <sup>1</sup> Lors de l’entretien de départ précédant l’attribution au canton en vue de mener la procédure étendue, le représentant juridique désigné informe le requérant d’asile de la suite de la procédure d’asile et des possibilités de conseil et de représentation juridique dans le cadre de la procédure étendue.
 
 <sup>2</sup> Une fois attribué au canton en vue de mener la procédure étendue, le requérant d’asile peut s’adresser au bureau de conseil juridique compétent du canton d’attribution pour être conseillé ou représenté lors des étapes de la procédure de première instance déterminantes pour la décision d’asile.
 
-<sup>2bis</sup> Il peut s’adresser au bureau de conseil juridique compétent de son canton d’attribution pour être conseillé et aidé au sens de l’art. 52*b*<sup>bis</sup>.[^131]
+<sup>2bis</sup> Il peut s’adresser au bureau de conseil juridique compétent de son canton d’attribution pour être conseillé et aidé au sens de l’art. 52*b*<sup>bis</sup>.[^132]
 
 <sup>3</sup>
 
@@ -653,9 +653,9 @@ Lors de l’évaluation des conditions visées à l’al. 2, le SEM tient compte
 
 Les bureaux de conseil juridique et le SEM procèdent à un échange d’informations régulier, en vue notamment de coordonner les tâches et d’assurer la qualité.
 
-## Section 4 Procédure de recours au niveau fédéral[^132]
+## Section 4 Procédure de recours au niveau fédéral[^133]
 
-###### Art. 53[^133] Exigences relatives à l’assistance judiciaire d’office dans les procédures de recours (art. 102m, al. 3, LAsi)
+###### Art. 53[^134] Exigences relatives à l’assistance judiciaire d’office dans les procédures de recours (art. 102m, al. 3, LAsi)
 
 Les personnes visées à l’art. 102*m*, al. 3, peuvent être habilitées à assurer l’assistance judiciaire d’office notamment lorsqu’elles réunissent les conditions suivantes:
 
@@ -664,7 +664,7 @@ Les personnes visées à l’art. 102*m*, al. 3, peuvent être habilitées à as
 - c. elles possèdent un diplôme universitaire en droit délivré par une université suisse ou un diplôme étranger équivalent;
 - d. elles conseillent et assurent la représentation juridique des requérants d’asile à titre d’activité principale depuis au moins un an.
 
-###### Art. 53a[^134] Début du délai de recours en cas de décision prise à l’égard d’un requérant d’asile mineur non accompagné
+###### Art. 53a[^135] Début du délai de recours en cas de décision prise à l’égard d’un requérant d’asile mineur non accompagné
 
 Lorsqu’un requérant d’asile mineur non accompagné ne dispose ni d’un tuteur ni d’un curateur ni même d’un représentant légal, la décision de première instance doit être notifiée à l’intéressé et à la personne de confiance. Le délai de recours commence à courir le jour suivant la notification la plus tardive de ladite décision.
 
@@ -672,33 +672,33 @@ Lorsqu’un requérant d’asile mineur non accompagné ne dispose ni d’un tut
 
 ###### Art. 54 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée[^135].
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée[^136].
 
 ###### Art. 55 Disposition transitoire
 
 Le droit actuel s’applique jusqu’à l’entrée en vigueur de l’art. 21.
 
-###### Art. 55<sup>bis</sup>[^136] Disposition transitoire de la modification du 4 septembre 2013
+###### Art. 55<sup>bis</sup>[^137] Disposition transitoire de la modification du 4 septembre 2013
 
-Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du 12 décembre 2008[^137].
+Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du 12 décembre 2008[^138].
 
-###### Art. 55<sup>ter</sup>[^138] Disposition transitoire pour la modification du 20 septembre 2019
+###### Art. 55<sup>ter</sup>[^139] Disposition transitoire pour la modification du 20 septembre 2019
 
 En dérogation à l’art. 30, al. 1, la validité des titres N établis avant le 1<sup>er</sup> juillet 2021 est limitée à six mois au maximum.
 
-###### Art. 56 Entrée en vigueur et durée de validité[^139]
+###### Art. 56 Entrée en vigueur et durée de validité[^140]
 
 <sup>1</sup> La présente ordonnance, à l’exception de l’art. 21, entre en vigueur le 1<sup>er</sup> octobre 1999.
 
 <sup>2</sup> L’art. 21 entre en vigueur le 1<sup>er</sup> janvier 2000.
 
-<sup>3</sup> La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre 2015[^140], est prolongée jusqu’au 28 septembre 2019: art. 7*a*, al. 2 et 3, 12, al. 2, 16*b*, 16*c*, 17, 18, 19, al. 1, 21, al. 3, 23 et 55<sup>bis</sup>.[^141]
+<sup>3</sup> La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre 2015[^141], est prolongée jusqu’au 28 septembre 2019: art. 7*a*, al. 2 et 3, 12, al. 2, 16*b*, 16*c*, 17, 18, 19, al. 1, 21, al. 3, 23 et 55<sup>bis</sup>.[^142]
 
-<sup>4</sup> La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au 28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.[^142]
+<sup>4</sup> La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au 28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.[^143]
 
-# Dispositions finales de la modification du 13 décembre 1999[^143]
+# Dispositions finales de la modification du 13 décembre 1999[^144]
 
-En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud 8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération[^144] ou dans les aéroports suisses.
+En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud 8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération[^145] ou dans les aéroports suisses.
 
 Annexe 1
 
@@ -708,10 +708,10 @@ Annexe 1
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^145];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^146];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^147];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^148].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^146];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^147];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^148];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^149].
 
 Annexe 2
 
@@ -886,34 +886,35 @@ Annexe 3
 [^115]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^116]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
 [^117]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^118]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^118]: Erratum du 4 mars 2025 (RO 2025 143).
 [^119]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^120]: Anciennement avant l’art. 53. Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^121]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^121]: Anciennement avant l’art. 53. Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^122]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^123]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
-[^124]: Règlement (UE) 2019/1896 du Parlement européen et du Conseil du 13 novembre 2019 relatif au corps européen de garde-frontières et de garde-côtes et abrogeant les règlements (UE) no 1052/2013 et (UE) 2016/1624, version selon JO L 295 du 14.11. 2019, p. 1
-[^125]: Charte des droits fondamentaux de l’Union européenne, JO C 326 du 26.10.2012, p. 391
-[^126]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
-[^127]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
-[^128]: Cf. note de bas de page relative à l’art. 52abis, al. 2.
-[^129]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^130]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
-[^131]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
-[^132]: Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^134]: Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
-[^135]: [RO 1991 1138; 1992 1618; 1995 5043; 1997 2775]
-[^136]: Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^137]: RO 2008 5421
-[^138]: Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^140]: RO 2013 3065
-[^141]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^123]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^124]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
+[^125]: Règlement (UE) 2019/1896 du Parlement européen et du Conseil du 13 novembre 2019 relatif au corps européen de garde-frontières et de garde-côtes et abrogeant les règlements (UE) no 1052/2013 et (UE) 2016/1624, version selon JO L 295 du 14.11. 2019, p. 1
+[^126]: Charte des droits fondamentaux de l’Union européenne, JO C 326 du 26.10.2012, p. 391
+[^127]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
+[^128]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
+[^129]: Cf. note de bas de page relative à l’art. 52abis, al. 2.
+[^130]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^131]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
+[^132]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 460).
+[^133]: Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^135]: Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
+[^136]: [RO 1991 1138; 1992 1618; 1995 5043; 1997 2775]
+[^137]: Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^138]: RO 2008 5421
+[^139]: Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^141]: RO 2013 3065
 [^142]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^143]: RO 2000 64
-[^144]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^145]: RS 0.142.392.68
-[^146]: RS 0.362.32
-[^147]: RS 0.142.393.141
-[^148]: RS 0.142.395.141
+[^143]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^144]: RO 2000 64
+[^145]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^146]: RS 0.142.392.68
+[^147]: RS 0.362.32
+[^148]: RS 0.142.393.141
+[^149]: RS 0.142.395.141
