@@ -4,8 +4,8 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Übereinkommen vom 21. November 1947 über die Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen (mit Anhängen)"
 lang: "de"
-version: "2021-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20210922/de/xml/fedlex-data-admin-ch-eli-cc-2012-664-20210922-de-xml-2.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20250304/de/xml/fedlex-data-admin-ch-eli-cc-2012-664-20250304-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 25. September 2012
 
 In Kraft getreten für die Schweiz am 25. September 2012
 
-(Stand am 22. September 2021)
+(Stand am 4. März 2025)
 
 Da die Generalversammlung der Vereinten Nationen am 13. Februar 1946 eine Entschliessung angenommen hat, wonach die Vorrechte und Immunitäten, welche die Vereinten Nationen und die verschiedenen Sonderorganisationen geniessen, so weit wie möglich vereinheitlicht werden sollen;
 
@@ -591,7 +591,7 @@ Die allgemeinen Bestimmungen finden auf die Weltorganisation für Tourismus[^37]
 
 6. Die Vorrechte und Immunitäten, Befreiungen und Erleichterungen nach Abschnitt 21 werden auch dem stellvertretenden Generalsekretär der Organisation, seinem Ehegatten und minderjährigen Kindern gewährt.
 
-Geltungsbereich am 22. September 2021
+Geltungsbereich am 4. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -601,6 +601,7 @@ Geltungsbereich am 22. September 2021
 | Angola | 9. Mai | 2012 B | 9. Mai | 2012 |
 | Antigua und Barbuda | 14. Dezember | 1988 N | 1. November | 1981 |
 | Argentinien | 10. Oktober | 1963 B | 10. Oktober | 1963 |
+| Armenien* | 16. Mai | 2022 | 16. Mai | 2022 |
 | Australien | 9. Mai | 1986 B | 9. Mai | 1986 |
 | Bahamas | 17. März | 1977 N | 10. Juli | 1973 |
 | Bahrain | 17. September | 1992 B | 17. September | 1992 |
@@ -683,6 +684,7 @@ Geltungsbereich am 22. September 2021
 | Nigeria | 26. Juni | 1961 N | 1. Oktober | 1960 |
 | Nordmazedonien | 11. März | 1996 N | 17. November | 1991 |
 | Norwegen* | 25. Januar | 1950 B | 25. Januar | 1950 |
+| Oman* | 19. Oktober | 2023 B | 19. Oktober | 2023 |
 | Österreich | 21. Juli | 1950 B | 21. Juli | 1950 |
 | Pakistan* | 23. Juli | 1951 B | 23. Juli | 1951 |
 | Palästina | 29. März | 2018 B | 29. März | 2018 |
@@ -725,7 +727,7 @@ Geltungsbereich am 22. September 2021
 | Vereinigtes Königreich* | 16. August | 1949 B | 16. August | 1949 |
 | Zentralafrikanische Republik | 15. Oktober | 1962 B | 15. Oktober | 1962 |
 | Zypern | 6. Mai | 1964 N | 16. August | 1960 |
-| * Vorbehalte und Erklärungen** EinwendungenDie Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen** EinwendungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärung
 

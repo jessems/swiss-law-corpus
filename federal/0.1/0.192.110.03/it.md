@@ -4,26 +4,22 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Convenzione del 21 novembre 1947 sui privilegi e le immunità delle istituzioni specializzate (con all.)"
 lang: "it"
-version: "2021-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20210922/it/xml/fedlex-data-admin-ch-eli-cc-2012-664-20210922-it-xml-2.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20250304/it/xml/fedlex-data-admin-ch-eli-cc-2012-664-20250304-it-xml.xml"
 format: "akn"
 ---
 
 0.192.110.03
 
-RU **2012** 5695
+<sup></sup>RU **2012** 5695
 
 Traduzione
 
 Convenzione<br>sui privilegi e le immunità delle istituzioni specializzate
 
-Conclusa a New York il 21 novembre 1947
+Conclusa a New York il 21 novembre 1947<br>Strumento di adesione depositato dalla Svizzera il 25 settembre 2012<br>Entrata in vigore per la Svizzera il 25 settembre 2012
 
-Strumento di adesione depositato dalla Svizzera il 25 settembre 2012
-
-Entrata in vigore per la Svizzera il 25 settembre 2012
-
-(Stato 22 settembre 2021)
+(Stato 4 marzo 2025)
 
 Considerato che il 13 febbraio 1946 l’Assemblea generale dell’Organizzazione delle Nazioni Unite ha adottato una risoluzione volta a unificare, nella misura del possibile, i privilegi e le immunità di cui godono l’Organizzazione delle Nazioni Unite e le diverse istituzioni specializzate;
 
@@ -589,15 +585,16 @@ All’Organizzazione mondiale del turismo[^37] (di seguito denominata «l’Orga
 
 6. Al Segretario generale aggiunto dell’Organizzazione, al suo coniuge e ai suoi figli minorenni sono concessi i privilegi, le immunità, le esenzioni e le agevolazioni di cui alla sezione 21 delle clausole standard.
 
-Campo d’applicazione il 22 settembre 2021
+Campo d’applicazione il 4 marzo 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 15 dicembre | 2003 A | 15 dicembre | 2003 |
 | Algeria | 25 marzo | 1964 A | 25 marzo | 1964 |
 | Angola | 9 maggio | 2012 A | 9 maggio | 2012 |
 | Antigua e Barbuda | 14 dicembre | 1988 S | 1° novembre | 1981 |
 | Argentina | 10 ottobre | 1963 A | 10 ottobre | 1963 |
+| Armenia* | 16 maggio | 2022 | 16 maggio | 2022 |
 | Australia | 9 maggio | 1986 A | 9 maggio | 1986 |
 | Austria | 21 luglio | 1950 A | 21 luglio | 1950 |
 | Bahama | 17 marzo | 1977 S | 10 luglio | 1973 |
@@ -685,6 +682,7 @@ Campo d’applicazione il 22 settembre 2021
 | Norvegia* | 25 gennaio | 1950 A | 25 gennaio | 1950 |
 | Nuova Zelanda* | 25 novembre | 1960 A | 25 novembre | 1960 |
 | Tokelau | 25 novembre | 1960 A | 25 novembre | 1960 |
+| Oman* | 19 ottobre | 2023 A | 19 ottobre | 2023 |
 | Paesi Bassi** | 2 dicembre | 1948 A | 2 dicembre | 1948 |
 | Pakistan* | 23 luglio | 1951 A | 23 luglio | 1951 |
 | Palestina | 29 marzo | 2018 A | 29 marzo | 2018 |
@@ -723,7 +721,7 @@ Campo d’applicazione il 22 settembre 2021
 | Vanuatu | 2 gennaio | 2008 A | 2 gennaio | 2008 |
 | Zambia | 16 giugno | 1975 S | 24 ottobre | 1964 |
 | Zimbabwe | 5 marzo | 1991 A | 5 marzo | 1991 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto la dichiarazione della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione
 
@@ -752,37 +750,37 @@ La Svizzera si impegna di applicare le disposizioni della Convenzione, in confor
 [^1]: RS 0.120
 [^2]: RS 0.193.501
 [^3]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 14 set. 1948.
-[^4]: RS 0.820.1; Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1919.
+[^4]: Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1919 (RS 0.820.1).
 [^5]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 28 dic. 1965.
-[^6]: RS 0.910.5; Statuto dell’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (FAO), del 16 ott. 1945.
+[^6]: Statuto dell’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (FAO), del 16 ott. 1945 (RS 0.910.5).
 [^7]: Traduzione dal testo originale inglese ricevuto dal Segretario generale l’11 ago. 1948.
-[^8]: RS 0.748.0;Conv. relativa all’aviazione civile internazionale, del 7 dic. 1944.
+[^8]: Conv. relativa all’aviazione civile internazionale, del 7 dic. 1944 (RS 0.748.0).
 [^9]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 7 feb. 1949.
-[^10]: RS 0.401; Cost. dell’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura, del 16 nov. 1945.
+[^10]: Cost. dell’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura, del 16 nov. 1945 (RS 0.401).
 [^11]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 9 mag. 1949.
-[^12]: RS 0.979.1; Statuto del Fondo monetario internazionale, del 22 lug. 1944.
+[^12]: Statuto del Fondo monetario internazionale, del 22 lug. 1944 (RS 0.979.1).
 [^13]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 apr. 1949.
-[^14]: RS 0.979.2; Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 lug. 1944.
+[^14]: Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 lug. 1944 (RS 0.979.2).
 [^15]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 25 lug. 1958.
-[^16]: RS 0.810.1; Cost. dell’Organizzazione mondiale della Sanità, del 22 lug. 1946 .
+[^16]: Cost. dell’Organizzazione mondiale della Sanità, del 22 lug. 1946 (RS 0.810.1).
 [^17]: Traduzione dal testo originale francese ricevuto dal Segretario generale l’11 lug. 1949.
-[^18]: RS 0.783.51; Cost. dell’Unione postale universale, del 10 lug. 1964.
+[^18]: Cost. dell’Unione postale universale, del 10 lug. 1964 (RS 0.783.51).
 [^19]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 gen. 1951.
-[^20]: RS 0.784.01; Cost. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992.
+[^20]: Cost. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992 (RS 0.784.01).
 [^21]: L’Organizzazione internazionale per i rifugiati è stata sciolta il 15 feb. 1952.
 [^22]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 dic. 1951.
-[^23]: RS 0.429.01; Conv. per l’Organizzazione meteorologica mondiale, dell’11 ott. 1947.
+[^23]: Conv. per l’Organizzazione meteorologica mondiale, dell’11 ott. 1947 (RS 0.429.01).
 [^24]: Traduzione dal testo originale francese ricevuto dal Segretario generale l’8 apr. 2002.
-[^25]: RS 0.747.305.91; Conv. istitutiva dell’Organizzazione marittima internazionale,del 6 mar. 1948.
+[^25]: Conv. istitutiva dell’Organizzazione marittima internazionale,del 6 mar. 1948 (RS 0.747.305.91).
 [^26]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 22 apr. 1959.
-[^27]: RS 0.979.4; Statuto della Società finanziaria internazionale, del 25 mag. 1955.
+[^27]: Statuto della Società finanziaria internazionale, del 25 mag. 1955 (RS 0.979.4).
 [^28]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 feb. 1962.
-[^29]: RS 0.979.3; Statuto dell’Associazione Internazionale di Sviluppo, del 26 gen. 1960.
+[^29]: Statuto dell’Associazione Internazionale di Sviluppo, del 26 gen. 1960 (RS 0.979.3).
 [^30]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 19 ott. 1977.
-[^31]: RS 0.230; Conv. istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale, del 14 lug. 1967.
+[^31]: Conv. istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale, del 14 lug. 1967 (RS 0.230).
 [^32]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 dic. 1977.
-[^33]: RS 0.972.0; Acc. per l’istituzione di un Fondo internazionale di sviluppo agricolo, del 13 giu. 1976.
+[^33]: Acc. per l’istituzione di un Fondo internazionale di sviluppo agricolo, del 13 giu. 1976 (RS 0.972.0).
 [^34]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 set. 1987.
-[^35]: RS 0.974.11; Atto costitutivo dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell’8 apr. 1979.
+[^35]: Atto costitutivo dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell’8 apr. 1979 (RS 0.974.11).
 [^36]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 30 lug. 2008.
-[^37]: RS 0.935.21; Statuti dell’Organizzazione mondiale del turismo (OMT), del 27 set. 1970
+[^37]: Statuti dell’Organizzazione mondiale del turismo (OMT), del 27 set. 1970 (RS 0.935.21).
