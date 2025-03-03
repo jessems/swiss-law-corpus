@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2022-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20220928/de/xml/fedlex-data-admin-ch-eli-cc-2008-358-20220928-de-xml-3.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20250304/de/xml/fedlex-data-admin-ch-eli-cc-2008-358-20250304-de-xml.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 28. September 2022)
+(Stand am 4. März 2025)
 
 Die Vertragsparteien,
 
@@ -246,7 +246,7 @@ Der Verweis auf die «Verletzung eines durch diesen Vertrag oder die Berner Übe
 
 Die Vertragsparteien können sich nicht auf diesen Artikel berufen, um Verwertungssysteme zu entwerfen oder einzuführen, die Förmlichkeiten vorschreiben, die nach der Berner Übereinkunft oder diesem Vertrag nicht zulässig sind und den freien Warenverkehr unterbinden oder den Genuss von Rechten verhindern, die dieser Vertrag gewährleistet.
 
-Geltungsbereich am 28. September 2022
+Geltungsbereich am 4. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -269,7 +269,6 @@ Geltungsbereich am 28. September 2022
 | Bulgarien | 29. März | 2001 B | 6. März | 2002 |
 | Burkina Faso | 19. Juli | 1999 | 6. März | 2002 |
 | Burundi | 12. Januar | 2016 B | 12. April | 2016 |
-| Cabo Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Chile | 11. April | 2001 | 6. März | 2002 |
 | China | 9. März | 2007 B | 9. Juni | 2007 |
 | Hongkong | 23. September | 2008 | 1. Oktober | 2008 |
@@ -300,13 +299,16 @@ Geltungsbereich am 28. September 2022
 | Jamaika | 12. März | 2002 B | 12. Juni | 2002 |
 | Japan | 6. Juni | 2000 B | 6. März | 2002 |
 | Jordanien | 27. Januar | 2004 B | 27. April | 2004 |
+| Kamerun | 9. Januar | 2025 B | 9. April | 2025 |
 | Kanada | 13. Mai | 2014 | 13. August | 2014 |
+| Kap Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Kasachstan | 12. August | 2004 | 12. November | 2004 |
 | Katar | 28. Juli | 2005 B | 28. Oktober | 2005 |
 | Kirgisistan | 10. September | 1998 | 6. März | 2002 |
 | Kiribati | 22. März | 2021 B | 22. Juni | 2021 |
 | Kolumbien | 29. November | 2000 | 6. März | 2002 |
 | Komoren | 25. Januar | 2021 B | 25. April | 2021 |
+| Korea (Nord-) | 30. Januar | 2024 B | 30. April | 2024 |
 | Korea (Süd-) | 24. März | 2004 B | 24. Juni | 2004 |
 | Kroatien | 3. Juli | 2000 | 6. März | 2002 |
 | Lettland | 22. März | 2000 B | 6. März | 2002 |
@@ -349,12 +351,15 @@ Geltungsbereich am 28. September 2022
 | Slowakei | 14. Januar | 2000 | 6. März | 2002 |
 | Slowenien | 19. November | 1999 | 6. März | 2002 |
 | Spanien | 14. Dezember | 2009 | 14. März | 2010 |
+| St. Kitts und Nevis | 8. Juli | 2024 B | 8. Oktober | 2024 |
 | St. Lucia | 24. November | 1999 B | 6. März | 2002 |
+| St. Vincent und die Grenadinen | 6. April | 2023 B | 6. Juli | 2023 |
 | Tadschikistan | 5. Januar | 2009 B | 5. April | 2009 |
 | Thailand | 13. Juli | 2022 B | 13. Oktober | 2022 |
 | Togo | 21. Februar | 2003 | 21. Mai | 2003 |
 | Trinidad und Tobago | 28. August | 2008 B | 28. November | 2008 |
 | Tschechische Republik | 10. Oktober | 2001 B | 6. März | 2002 |
+| Tunesien | 16. März | 2023 B | 16. Juni | 2023 |
 | Türkei | 28. August | 2008 B | 28. November | 2008 |
 | Uganda | 28. Januar | 2022 B | 28. April | 2022 |
 | Ukraine | 29. November | 2001 B | 6. März | 2002 |

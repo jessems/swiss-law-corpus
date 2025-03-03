@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Trattato OMPI del 20 dicembre 1996 sul diritto d'autore (WCT) (con dich.)"
 short: "WCT"
 lang: "it"
-version: "2022-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20220928/it/xml/fedlex-data-admin-ch-eli-cc-2008-358-20220928-it-xml-3.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20250304/it/xml/fedlex-data-admin-ch-eli-cc-2008-358-20250304-it-xml.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ Trattato OMPI sul diritto d’autore
 
 Concluso a Ginevra il 20 dicembre 1996<br>Approvato dall’Assemblea federale il 5 ottobre 2007[^1]<br>Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008<br>Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 28 settembre 2022)
+(Stato 4 marzo 2025)
 
 Le Parti contraenti,
 
@@ -240,7 +240,7 @@ Resta inteso che l’espressione «qualsiasi violazione dei diritti contemplati 
 
 Resta altresì inteso che le Parti contraenti non potranno avvalersi di questo articolo per ideare e attuare sistemi di gestione dei diritti aventi l’effetto di imporre formalità non ammesse né dalla Convenzione di Berna né dal presente trattato, di ostacolare la libera circolazione delle merci e impedire il godimento dei diritti protetti in forza del trattato.
 
-Campo d’applicazione il 28 settembre 2022
+Campo d’applicazione il 4 marzo 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -264,6 +264,7 @@ Campo d’applicazione il 28 settembre 2022
 | Bulgaria | 29 marzo | 2001 A | 6 marzo | 2002 |
 | Burkina Faso | 19 luglio | 1999 | 6 marzo | 2002 |
 | Burundi | 12 gennaio | 2016 A | 12 aprile | 2016 |
+| Camerun | 9 gennaio | 2025 A | 9 aprile | 2025 |
 | Canada | 13 maggio | 2014 | 13 agosto | 2014 |
 | Capo Verde | 22 febbraio | 2019 A | 22 maggio | 2019 |
 | Ceca, Repubblica | 10 ottobre | 2001 A | 6 marzo | 2002 |
@@ -274,7 +275,8 @@ Campo d’applicazione il 28 settembre 2022
 | Cipro | 4 agosto | 2003 A | 4 novembre | 2003 |
 | Colombia | 29 novembre | 2000 | 6 marzo | 2002 |
 | Comore | 25 gennaio | 2021 A | 25 aprile | 2021 |
-| Corea (Sud) | 24 marzo | 2004 A | 24 giugno | 2004 |
+| Corea del Nord | 30 gennaio | 2024 A | 30 aprile | 2024 |
+| Corea del Sud | 24 marzo | 2004 A | 24 giugno | 2004 |
 | Costa Rica | 23 maggio | 2000 | 6 marzo | 2002 |
 | Croazia | 3 luglio | 2000 | 6 marzo | 2002 |
 | Danimarca | 14 dicembre | 2009 | 14 marzo | 2010 |
@@ -339,7 +341,9 @@ Campo d’applicazione il 28 settembre 2022
 | Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 1° febbraio | 2001 | 6 marzo | 2002 |
 | Russia | 5 novembre | 2008 A | 5 febbraio | 2009 |
+| Saint Kitts e Nevis | 8 luglio | 2024 A | 8 ottobre | 2024 |
 | Saint Lucia | 24 novembre | 1999 A | 6 marzo | 2002 |
+| Saint Vincent e Grenadine | 6 aprile | 2023 A | 6 luglio | 2023 |
 | San Marino | 2 giugno | 2020 A | 2 settembre | 2020 |
 | São Tomé e Príncipe | 27 gennaio | 2020 A | 27 aprile | 2020 |
 | Senegal | 18 febbraio | 2002 | 18 maggio | 2002 |
@@ -355,6 +359,7 @@ Campo d’applicazione il 28 settembre 2022
 | Thailandia | 13 luglio | 2022 A | 13 ottobre | 2022 |
 | Togo | 21 febbraio | 2003 | 21 maggio | 2003 |
 | Trinidad e Tobago | 28 agosto | 2008 A | 28 novembre | 2008 |
+| Tunisia | 16 marzo | 2023 A | 16 giugno | 2023 |
 | Turchia | 28 agosto | 2008 A | 28 novembre | 2008 |
 | Ucraina | 29 novembre | 2001 A | 6 marzo | 2002 |
 | Uganda | 28 gennaio | 2022 A | 28 aprile | 2022 |
