@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Traité de Marrakech du 27 juin 2013 visant à faciliter l'accès des aveugles, des déficients visuels et des personnes ayant d'autres difficultés de lecture des textes imprimés aux uvres publiées (avec décl. communes)"
 lang: "fr"
-version: "2023-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20231228/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20231228-fr-xml-2.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20250304/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20250304-fr-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Traité de Marrakech <br>visant à faciliter l’accès des aveugles, des déficients visuels et des personnes ayant d’autres difficultés de lecture <br>des textes imprimés aux œuvres publiées
 
-Conclu à Marrakech le 27 juin 2013
+Conclu à Marrakech le 27 juin 2013<br>Approuvé par l’Assemblée fédérale le 21 juin 2019[^1]<br>Instrument de ratification déposé par la Suisse le 11 février 2020<br>Entré en vigueur pour la Suisse le 11 mai 2020
 
-Approuvé par l’Assemblée fédérale le 21 juin 2019[^1]
-
-Instrument de ratification déposé par la Suisse le 11 février 2020
-
-Entré en vigueur pour la Suisse le 11 mai 2020
-
-(État le 28 décembre 2023)
+(État le 4 mars 2025)
 
 Les Parties contractantes,
 
@@ -236,7 +230,7 @@ Fait à Marrakech, le 27 juin 2013
 
 (Suivent les signatures)
 
-Déclarations communes
+# Déclarations communes
 
 Déclaration commune concernant l’art. 2.a)
 
@@ -290,9 +284,9 @@ Déclaration commune concernant l’art. 10.2)
 
 Il est entendu que lorsqu’une œuvre constitue une œuvre au sens de l’art. 2.a) du présent Traité, y compris les œuvres sous forme audio, les limitations et exceptions prévues dans le présent Traité s’appliquent *mutatis mutandis* aux droits connexes dans la mesure nécessaire pour réaliser l’exemplaire en format accessible, le distribuer et le mettre à la disposition des personnes bénéficiaires.
 
-Champ d’application le 28 décembre 2023
+Champ d’application le 4 mars 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 26 juillet | 2018 | 26 octobre | 2018 |
 | Arabie Saoudite | 21 novembre | 2018 A | 21 février | 2019 |
@@ -305,9 +299,9 @@ Champ d’application le 28 décembre 2023
 | Bélarus | 22 juillet | 2020 | 22 octobre | 2020 |
 | Belize | 9 novembre | 2018 A | 9 février | 2019 |
 | Bolivie | 12 mars | 2019 A | 12 juin | 2019 |
+| Bosnie et Herzégovine | 20 janvier | 2021 | 20 avril | 2021 |
 | Botswana | 5 octobre | 2016 A | 5 janvier | 2017 |
 | Brésil | 11 décembre | 2015 | 30 septembre | 2016 |
-| Bosnie et Herzégovine | 20 janvier | 2021 | 20 avril | 2021 |
 | Burkina Faso | 31 juillet | 2017 | 31 octobre | 2017 |
 | Cameroun | 5 octobre | 2021 | 5 janvier | 2022 |
 | Canada* | 30 juin | 2016 A | 30 septembre | 2016 |
@@ -325,15 +319,17 @@ Champ d’application le 28 décembre 2023
 | Équateur | 29 juin | 2016 | 30 septembre | 2016 |
 | États-Unis | 8 février | 2019 | 8 mai | 2019 |
 | Éthiopie | 2 novembre | 2020 | 2 février | 2021 |
+| Géorgie* | 26 novembre | 2024 A | 26 février | 2025 |
 | Ghana | 11 mai | 2018 | 11 août | 2018 |
 | Guatemala | 29 juin | 2016 | 30 septembre | 2016 |
 | Honduras | 29 mars | 2017 A | 29 juin | 2017 |
-| Îles Cook | 19 mars | 2019 A | 19 juin | 2019 |
 | Îles Marshall | 8 février | 2019 A | 8 mai | 2019 |
 | Inde | 24 juin | 2014 | 30 septembre | 2016 |
 | Indonésie | 28 janvier | 2020 | 28 avril | 2020 |
+| Iraq | 23 avril | 2024 A | 23 juillet | 2024 |
 | Islande | 9 décembre | 2021 A | 9 mars | 2022 |
 | Israël | 21 mars | 2016 A | 30 septembre | 2016 |
+| Jamaïque | 28 mai | 2024 A | 28 août | 2024 |
 | Japon* | 1<sup>er</sup> octobre | 2018 A | 1<sup>er</sup> janvier | 2019 |
 | Jordanie | 26 juin | 2018 | 26 septembre | 2018 |
 | Kenya | 2 juin | 2017 | 2 septembre | 2017 |
@@ -355,9 +351,11 @@ Champ d’application le 28 décembre 2023
 | Nigéria | 4 octobre | 2017 | 4 janvier | 2018 |
 | Norvège | 31 août | 2021 | 30 novembre | 2021 |
 | Nouvelle-Zélande | 4 octobre | 2019 A | 4 janvier | 2020 |
+| Îles Cook | 19 mars | 2019 A | 19 juin | 2019 |
 | Tokelau | 4 octobre | 2019 A | 4 janvier | 2020 |
 | Ouganda | 23 avril | 2018 | 23 juillet | 2018 |
 | Ouzbékistan | 7 mars | 2022 A | 7 juin | 2022 |
+| Pakistan | 12 mars | 2024 A | 12 juin | 2024 |
 | Panama | 10 février | 2017 | 10 mai | 2017 |
 | Paraguay | 20 janvier | 2015 | 30 septembre | 2016 |
 | Philippines | 18 décembre | 2018 A | 18 mars | 2019 |
@@ -372,6 +370,7 @@ Champ d’application le 28 décembre 2023
 | Île de Man | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 8 février | 2018 A | 8 mai | 2018 |
 | Rwanda | 25 octobre | 2021 A | 25 janvier | 2022 |
+| Saint-Kitts-et-Nevis | 8 juillet | 2024 A | 8 octobre | 2024 |
 | Saint-Marin | 2 juin | 2020 | 2 septembre | 2020 |
 | Saint-Vincent-et-les Grenadines | 5 septembre | 2016 A | 5 décembre | 2016 |
 | Sainte-Lucie | 11 juin | 2020 A | 11 septembre | 2020 |
@@ -393,7 +392,7 @@ Champ d’application le 28 décembre 2023
 | Venezuela | 2 octobre | 2019 A | 2 janvier | 2020 |
 | Vietnam | 6 décembre | 2022 A | 6 mars | 2023 |
 | Zimbabwe | 12 septembre | 2019 | 12 décembre | 2019 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Traité de Marrakech ne s’applique pas à Macao. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/treaties/fr/ip/marrakesh/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Traité de Marrakech ne s’applique pas à Macao. |  |  |  |  |
 
 [^1]: Art. 1, al. 1 de l’AF du 21 juin 2019 (RO 2020 1013).
 [^2]: RS 0.109
