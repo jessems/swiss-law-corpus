@@ -4,14 +4,14 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Convention du 21 novembre 1947 sur les privilèges et immunités des institutions spécialisées (avec annexes)"
 lang: "fr"
-version: "2021-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20210922/fr/xml/fedlex-data-admin-ch-eli-cc-2012-664-20210922-fr-xml-2.xml"
+version: "2025-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20250304/fr/xml/fedlex-data-admin-ch-eli-cc-2012-664-20250304-fr-xml.xml"
 format: "akn"
 ---
 
 0.192.110.03
 
-RO **2012** 5695
+<sup></sup>RO **2012** 5695
 
 Texte original
 
@@ -23,7 +23,7 @@ Instrument d’adhésion déposé par la Suisse le 25 septembre 2012
 
 Entrée en vigueur pour la Suisse le 25 septembre 2012
 
-(Etat le 22 septembre 2021)
+(État le 4 mars 2025)
 
 Considérant que l’Assemblée générale de l’Organisation des Nations Unies a adopté le 13 février 1946 une résolution tendant à l’unification, dans la mesure du possible, des privilèges et immunités dont jouissent l’Organisation des Nations Unies et les différentes institutions spécialisées;
 
@@ -591,9 +591,9 @@ Les clauses standard s’appliquent à l’Organisation mondiale du tourisme[^37
 
 6. Les privilèges, immunités, exemptions et facilités dont il est question à la section 21 des clauses standard sont accordés au Secrétaire général adjoint de l’Organisation, à sa conjointe et à ses enfants mineurs.
 
-Champ d’application le 22 septembre 2021
+Champ d’application le 4 mars 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 30 août | 2002 A | 30 août | 2002 |
 | Albanie | 15 décembre | 2003 A | 15 décembre | 2003 |
@@ -602,6 +602,7 @@ Champ d’application le 22 septembre 2021
 | Angola | 9 mai | 2012 A | 9 mai | 2012 |
 | Antigua-et-Barbuda | 14 décembre | 1988 S | 1<sup>er</sup> novembre | 1981 |
 | Argentine | 10 octobre | 1963 A | 10 octobre | 1963 |
+| Arménie* | 16 mai | 2022 | 16 mai | 2022 |
 | Australie | 9 mai | 1986 A | 9 mai | 1986 |
 | Autriche | 21 juillet | 1950 A | 21 juillet | 1950 |
 | Bahamas | 17 mars | 1977 S | 10 juillet | 1973 |
@@ -640,12 +641,12 @@ Champ d’application le 22 septembre 2021
 | France* | 2 août | 2000 A | 2 août | 2000 |
 | Gabon* | 29 juin | 1961 A | 29 juin | 1961 |
 | Gambie | 1<sup>er</sup> août | 1966 S | 18 février | 1965 |
+| Géorgie | 18 juillet | 2007 A | 18 juillet | 2007 |
 | Ghana | 9 septembre | 1958 A | 9 septembre | 1958 |
 | Grèce | 21 juin | 1977 A | 21 juin | 1977 |
 | Guatemala | 30 juin | 1951 A | 30 juin | 1951 |
 | Guinée | 1<sup>er</sup> juillet | 1959 A | 1<sup>er</sup> juillet | 1959 |
 | Guyana | 13 septembre | 1973 A | 13 septembre | 1973 |
-| Géorgie | 18 juillet | 2007 A | 18 juillet | 2007 |
 | Haïti | 16 avril | 1952 A | 16 avril | 1952 |
 | Honduras | 16 août | 2012 A | 16 août | 2012 |
 | Hongrie | 2 août | 1967 A | 2 août | 1967 |
@@ -680,13 +681,14 @@ Champ d’application le 22 septembre 2021
 | Mongolie | 3 mars | 1970 A | 3 mars | 1970 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Mozambique | 6 octobre | 2011 A | 6 octobre | 2011 |
+| Népal | 23 février | 1954 A | 23 février | 1954 |
 | Nicaragua | 6 avril | 1959 A | 6 avril | 1959 |
 | Niger | 15 mai | 1968 A | 15 mai | 1968 |
 | Nigéria | 26 juin | 1961 S | 1<sup>er</sup> octobre | 1960 |
 | Norvège* | 25 janvier | 1950 A | 25 janvier | 1950 |
 | Nouvelle-Zélande* | 25 novembre | 1960 A | 25 novembre | 1960 |
 | Tokelau | 25 novembre | 1960 A | 25 novembre | 1960 |
-| Népal | 23 février | 1954 A | 23 février | 1954 |
+| Oman* | 19 octobre | 2023 A | 19 octobre | 2023 |
 | Ouganda | 11 août | 1983 A | 11 août | 1983 |
 | Ouzbékistan | 18 février | 1997 A | 18 février | 1997 |
 | Pakistan* | 23 juillet | 1951 A | 23 juillet | 1951 |
@@ -697,23 +699,23 @@ Champ d’application le 22 septembre 2021
 | Pologne | 19 juin | 1969 A | 19 juin | 1969 |
 | Portugal | 8 novembre | 2012 A | 8 novembre | 2012 |
 | Qatar<sup>*</sup> | 10 janvier | 2014 A | 10 janvier | 2014 |
+| République centrafricaine | 15 octobre | 1962 A | 15 octobre | 1962 |
+| République tchèque | 22 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 15 septembre | 1970 A | 15 septembre | 1970 |
 | Royaume-Uni* | 16 août | 1949 A | 16 août | 1949 |
 | Russie* | 10 janvier | 1966 A | 10 janvier | 1966 |
 | Rwanda | 15 avril | 1964 A | 15 avril | 1964 |
-| République centrafricaine | 15 octobre | 1962 A | 15 octobre | 1962 |
-| République tchèque | 22 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Sainte-Lucie | 2 septembre | 1986 A | 2 septembre | 1986 |
 | Samoa | 17 décembre | 2014 A | 17 décembre | 2014 |
+| Sénégal | 2 mars | 1966 A | 2 mars | 1966 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Seychelles | 24 juillet | 1985 A | 24 juillet | 1985 |
 | Sierra Leone | 13 mars | 1962 S | 27 avril | 1961 |
 | Singapour | 18 mars | 1966 S | 9 août | 1965 |
 | Slovaquie | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
-| Suisse* | 25 septembre | 2012 A | 25 septembre | 2012 |
 | Suède | 12 septembre | 1951 A | 12 septembre | 1951 |
-| Sénégal | 2 mars | 1966 A | 2 mars | 1966 |
+| Suisse* | 25 septembre | 2012 A | 25 septembre | 2012 |
 | Tanzanie | 29 octobre | 1962 A | 29 octobre | 1962 |
 | Thaïlande | 30 mars | 1956 A | 30 mars | 1956 |
 | Togo | 15 juillet | 1960 A | 15 juillet | 1960 |
@@ -725,7 +727,7 @@ Champ d’application le 22 septembre 2021
 | Vanuatu | 2 janvier | 2008 A | 2 janvier | 2008 |
 | Zambie | 16 juin | 1975 S | 24 octobre | 1964 |
 | Zimbabwe | 5 mars | 1991 A | 5 mars | 1991 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclaration
 
