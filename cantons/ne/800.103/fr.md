@@ -3,318 +3,157 @@ jurisdiction: "NE"
 number: "800.103"
 title: "Arrêté fixant les modalités de l’entretien d’orientation dans le réseau de santé"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/184009/fr"
+version: "2025-03-05"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.103.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32309"
-format: "pdf"
+format: "portal-html"
 ---
 
-800.103
-8
+5 mars 2025
 
-20
-janvier
-2020
+Arrêté fixant les modalités de l’entretien d’orientation dans le réseau de santé (AMEORS)
 
-Arrêté
-fixant les modalités de l’entretien d’orientation dans le
-réseau de santé (AMEORS)
+[^1]
 
-État au
-1er janvier 2020
+État au 5 mars 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi de santé (LS), du 6 févier 19951) et en particulier l’article 83c ;
-vu le rapport du Conseil d'État au Grand Conseil à l'appui d'un projet de loi
-portant modification de la loi de santé (LS) (Planification médico-sociale pour
-les personnes âgées), du 14 mars 2012 ;
-vu le rapport d'information du Conseil d'État au Grand Conseil concernant la
-réalisation et les perspectives de la planification médico-sociale, du 6 juillet
-2015 ;
-vu le projet pilote mené par l’Association Réseau Orientation Santé Social
-(AROSS) dans les régions du Locle et du Val-de-Travers ;
-vu la proposition du conseiller d'État, chef du Département des finances et de
-la santé,
+
+vu la loi sur l’accompagnement et le soutien à domicile (LASDom), du 1<sup>er</sup>novembre 2022[^2] ;
+
+vu la loi sur AROSS (Accueil Réseau Orientation Santé Social) (LAROSS), du 28 mars 2023[^3] ;
+
+vu la proposition du conseiller d'état, chef du Département de la santé, des régions et des sports,
+
 arrête :
 
-CHAPITRE 1
-Dispositions générales
-Champ
-d’application
+# Chapitre 1 Dispositions générales
 
-Article premier 1Conformément à l’article 83c LS, le présent arrêté vise à
-mettre en place l’entretien d’orientation (ci-après : EO) et à en assurer la
-promotion en tant qu’élément essentiel des prestations de maintien à domicile
-mises à disposition des personnes en âge AVS.
-Il tient compte du fait que l’EO doit intervenir le plus tôt possible dans le
-processus d’accompagnement de la personne, qu’elle présente ou non des
-signes de fragilité.
-2
+###### Article premier Objet
 
-3
+<sup>1</sup> Conformément à l’article 18 alinéa 5 de la Loi sur l’accompagnement et le soutien à domicile (LASDom), du 1<sup>er</sup> novembre 2022, le présent arrêté fixe les modalités et les conditions nécessaires au bon déroulement des entretiens d’orientation (ci-après : EO).
 
-La personne reste libre de solliciter un EO et de suivre les recommandations
-qui en ressortent.
-But de l'entretien
-d'orientation
+<sup>2</sup> Il vise à assurer la promotion des EO en tant qu’élément essentiel des prestations d’accompagnement et de soutien à domicile.
 
-Art. 2 1L'EO a pour but d'orienter la personne en âge AVS dans le réseau
-socio-sanitaire neuchâtelois en lui permettant d'obtenir toutes les informations
-utiles, complètes et actuelles relatives au maintien à domicile ou pour une
-admission en EMS ou en pension, et de proposer des solutions individualisées
-correspondant à ses besoins.
-2
+###### Art. 2 Compétence
 
-Il doit permettre à la personne de faire ses choix de vie de manière éclairée
-grâce à une information neutre et indépendante.
+<sup>1</sup> AROSS, dans le cadre de ses missions (art. 3 LAROSS), mène les EO de manière objective, neutre et indépendante.
 
-FO 2020 No 4
-1) RSN 800.1
+<sup>2</sup> Il respecte le libre-choix et le droit à l’autodétermination des personnes, ainsi que le droit des patient-e-s, en particulier le secret professionnel.
 
-1
+<sup>3</sup> Il s'assure que le personnel, chargé de mener les EO, bénéficie d'une formation adéquate pour le faire.
 
-800.103
-3
+###### Art. 3 Gratuité
 
-Par une orientation adéquate de la personne, il permet une utilisation optimale
-des ressources socio-sanitaires et de s'assurer que la personne bénéficie de la
-bonne prestation, au bon moment et au bon endroit.
-Acteurs du
-réseau sociosanitaire
+AROSS ne facture aucune prestation à charge de la personne ou des assurances sociales.
 
-Art. 3 1Les acteurs du réseau socio-sanitaire regroupent les professionnel-les et les institutions régi-e-s par la loi de santé, ainsi que d’autres entités
-apportant un soutien aux personnes en âge AVS.
-Le plus tôt possible, lorsqu’il accompagne une personne en âge AVS, chaque
-acteur du réseau socio-sanitaire invite la personne à contacter l’Association
-Réseau Orientation Santé Social (ci-après : l’AROSS), organisme chargé de
-l’orientation au sens du chapitre 2, pour un EO.
-2
+# Chapitre 2 Orientation
 
-3
+## Entretien d'orientation
 
-Les acteurs du réseau socio-sanitaire informent la personne sur les missions
-de l’AROSS.
+###### Art. 4 But de l'entretien d'orientation
 
-CHAPITRE 2
-AROSS
-Généralités
+<sup>1</sup> L'EO mené par AROSS a pour but d'orienter de manière adéquate les personnes en âge assurance-vieillesse et survivants (AVS) dans le réseau socio-sanitaire neuchâtelois, en leur permettant d'obtenir :
 
-Art. 4
+- a) toutes les informations utiles, complètes et actuelles relatives à l’accompagnement et au soutien à domicile ou pour une admission en établissement médicaux-social (EMS) de long séjour ou en pension ;
+- b) des solutions individualisées correspondant à ses besoins.
 
-L’AROSS est chargée de mener les entretiens d'orientation.
+<sup>2</sup> Par une orientation adéquate de la personne, on entend une orientation qui garantit que la personne bénéficie des bonnes prestations, au bon moment et au bon endroit et qui favorise une utilisation optimale des ressources socio- sanitaires.
 
-1
+<sup>3</sup> De manière exceptionnelle et motivée, l’EO peut être réalisé pour une personne qui n’a pas atteint l’âge AVS.
 
-L’AROSS est une institution de santé au sens de l’article 78, lettre a LS.
+###### Art. 5 Requête
 
-2
+<sup>1</sup> L'EO peut être demandé par la personne, son entourage, ou par un acteur du réseau socio-sanitaire, à tout moment, dès lors que la personne concernée est en âge AVS.
 
-Le Conseil d’État fixe les prestations attendues de l’AROSS et leur
-financement par contrat de prestations.
-3
+<sup>2</sup> Si l'EO n'est pas demandé par la personne elle-même, AROSS s'assure que la personne concernée ou, si celle-ci est incapable de discernement, la personne habilitée à la représenter, a donné son consentement à la tenue d’un EO et à la récolte des informations qui la concernent.
 
-Missions
+###### Art. 6 Préparation de l’EO
 
-Art. 5 1L'AROSS
-a pour
-missions l'information,
-l'orientation
-et
-l'accompagnement des personnes en âge AVS dans le réseau socio-sanitaire.
-Pour ce faire, elle fait une évaluation générale de la situation de la personne.
-2
+<sup>1</sup> AROSS invite la personne concernée et/ou la personne habilitée à la représenter à participer à l’EO.
 
-Elle collabore étroitement et coordonne ses prestations avec les autres
-acteurs du réseau socio-sanitaire.
-3
-
-Elle définit les critères de priorisation pour les hébergements en EMS avec
-mission de long séjour et en pension conjointement avec les autres acteurs du
-réseau socio-sanitaire. Si nécessaire, les critères font l’objet de réévaluations.
-Obligations
+<sup>2</sup> Il contacte les acteurs du réseau socio-sanitaire (art. 4, let. *b* LASDOM) qui interviennent déjà auprès de la personne en vue de récolter les informations utiles pour une orientation adéquate.
 
-Art. 6
+<sup>3</sup> Les acteurs au sens de l’alinéa 2 et les proches de la personne concernée peuvent être associés à la préparation de l'EO et, au besoin, être invités à y participer.
 
-1
+###### Art. 7 Déroulement EO
 
-L'AROSS mène les EO de manière objective, neutre et indépendante.
-
-Elle respecte le libre-choix et le droit à l’autodétermination des personnes,
-ainsi que le droit des patient-e-s, en particulier le secret médical.
-2
-
-3
-
-Elle s'assure que ses collaborateurs-trices, chargé-e-s de mener les EO,
-bénéficient d'une formation adéquate pour le faire.
-Gratuité
-
-Art. 7 L’AROSS ne facture aucune prestation à charge de la personne ou des
-assurances sociales.
-
-CHAPITRE 3
-Orientation
-Entretien d'orientation
-Requête
-
-2
-
-Art. 8 1L'EO peut être demandé par la personne, son entourage, ou par un
-acteur du réseau socio-sanitaire, à tout moment, dès lors que la personne
-concernée est en âge AVS.
-
-800.103
-2
-
-Si l'EO n'est pas demandé par la personne elle-même, l'AROSS s'assure que
-la personne concernée ou, si celle-ci est incapable de discernement, la
-personne habilitée à la représenter, a donné son consentement à la tenue d’un
-EO et à la récolte des informations qui la concernent.
-L’EO est gratuit.
-
-3
-
-Préparation de
-l'EO
-
-Art. 9 1L'AROSS invite à l’EO la personne concernée et/ou la personne
-habilitée à la représenter.
-2
-
-Elle contacte les autres acteurs du réseau socio-sanitaire déjà investis dans la
-situation en vue de récolter les informations utiles pour une orientation
-adéquate.
-3
-
-Les proches de la personne et les acteurs du réseau socio-sanitaire déjà
-investis dans la situation peuvent être associés à la préparation de l'EO et, au
-besoin, être invités à y participer.
-Déroulement EO
-
-Art. 10 1L'EO se déroule dans un endroit approprié en fonction de la situation
-de la personne et des circonstances.
-2
-
-Il aboutit à des propositions synthétisées dans une recommandation écrite,
-destinée à la personne ou son-sa représentant-e.
-Sous réserve de l’accord de la personne ou de son-sa représentant-e, la
-recommandation est transmise aux acteurs du réseau socio-sanitaire déjà
-investis auprès de la personne.
-3
-
-De manière générale, l’AROSS informe la personne ou son-sa représentant-e
-quant à l’usage de ses données et s’assure de son consentement.
-4
-
-5
-
-Si un hébergement en EMS avec mission de long séjour ou en pension
-s'avère adéquat et que la personne donne son accord, celle-ci est inscrite dans
-l'outil relatif à l’hébergement qui permet de tenir compte des critères de
-priorisation.
-Le cas échéant, l’AROSS informe et explique à la personne les critères de
-priorisation et leur influence sur les recommandations qui lui sont faites.
-6
-
-Orientation sur dossier
-Orientation sur
-dossier
-
-Art. 11 1L'AROSS peut exceptionnellement, ou selon la procédure convenue
-avec les partenaires, orienter la personne sur dossier pour une demande
-d’hébergement en EMS avec mission de long séjour ou en pension, si la
-situation est claire et que la personne elle-même ou son-sa représentant-e, est
-d’accord avec l’orientation envisagée.
-L'AROSS contrôle que l’orientation envisagée corresponde bien aux besoins
-énoncés de la personne et qu'elle respecte les critères de priorisation. Dans le
-cas contraire, elle propose des alternatives.
-2
-
-Si l'AROSS doute de l’orientation envisagée, elle propose un EO.
-
-3
-
-CHAPITRE 4
-Suivi et accompagnement
-Principe
-
-3
-
-800.103
-Art. 12 1L'AROSS peut accompagner la personne dans ses démarches en
-collaboration avec les acteurs du réseau socio-sanitaire déjà investis auprès
-de la personne.
-2
-
-Elle peut assurer le suivi de la personne de manière à garantir que les
-orientations prises continuent de correspondre à sa volonté et à ses besoins.
-
-CHAPITRE 5
-Admission en EMS et pension
-Obligations pour
-les EMS et
-pension
-
-Art. 13 1Les EMS avec mission de long séjour et les pensions sis dans le
-canton respectent les critères de priorisation de l’outil relatif à l’hébergement
-qui fait office de liste d’attente unique.
-Avant toute admission pour un long séjour d’une personne résidant hors ou
-dans le canton, les EMS avec mission de long séjour et les pensions sis dans
-le canton sont tenus de s’assurer qu’un EO, au sens du présent arrêté, a eu
-lieu.
-2
-
-3
-
-Les EMS situés hors-canton qui souhaitent accueillir pour un long séjour une
-personne en âge AVS domiciliée dans le canton de Neuchâtel sont tenus de
-s’assurer qu’un EO a eu lieu et que ses recommandations valident
-l’hébergement de la personne. Les dispositions du Règlement sur le
-financement résiduel des soins en cas de maladie (RFRS)2), du 9 juillet 2018
-sont réservées.
-
-CHAPITRE 6
-Acteurs du réseau socio-sanitaire
-Rôle
-
-Art. 14 1Les acteurs du réseau socio-sanitaire coordonnent leurs prestations
-avec l’AROSS.
-Ils contribuent à la promotion de l’EO auprès de leur patients, clients ou
-résidents et de leur personnel de manière à ce que celui-ci participe également
-à la promotion de l’EO.
-2
-
-Suivi des
-recommandations
-
-Art. 15 Dans leur pratique, les acteurs du réseau socio-sanitaire suivent,
-valorisent et utilisent les recommandations établies suite à l’EO et acceptées
-par la personne, à moins que des éléments nouveaux nécessitent qu’elles
-soient revues. Ils en informent alors l’AROSS.
-
-Accueil d'urgence
-
-Art. 16 Lorsqu’une personne est admise en lit d'accueil d'urgence en dehors
-des heures et jours ouvrables, l'institution contacte dès que possible l'AROSS
-afin qu'elle procède à un EO.
-
-CHAPITRE 5
-Dispositions finales
-Entrée en vigueur
-et publication
-
-Art. 17
-
-1
-
-Le présent règlement entre en vigueur le 1er janvier 2020.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-2)
-
-4
-
-RSN 821.107
+<sup>1</sup> L'EO se déroule dans un endroit approprié en fonction de la situation de la personne et des circonstances.
+
+<sup>2</sup> Il aboutit à des propositions synthétisées dans une recommandation écrite, destinée à la personne concernée ou la personne habilitée à la représenter.
+
+<sup>3</sup> Sous réserve de l’accord de la personne concernée ou de celle habilitée à la représenter, la recommandation est transmise aux acteurs du réseau socio-sanitaire intervenant déjà dans la situation.
+
+<sup>4</sup> De manière générale, AROSS informe la personne concernée ou celle habilitée à la représenter quant à l’usage de ses données et s’assure de son consentement.
+
+<sup>5</sup> Si un hébergement en EMS avec mission de long séjour ou en pension est recommandé par l’EO et que la personne concernée ou celle habilitée à la représenter donne son accord, celle-ci est inscrite dans l'outil de coordination partagé.
+
+<sup>6</sup> Le cas échéant, AROSS informe et explique à la personne concernée ou celle habilitée à la représenter les critères de priorisation et leur influence sur la recommandation qui lui est faite.
+
+## Orientation sur dossier
+
+###### Art. 8 Orientation sur dossier
+
+<sup>1</sup> De manière exceptionnelle et d’entente avec les partenaires, la personne concernée ou celle habilitée à la représenter, AROSS peut orienter sur dossier lors d’une demande d’hébergement en EMS avec mission de long séjour ou en pension.
+
+<sup>2</sup> AROSS contrôle que l’orientation envisagée corresponde bien aux besoins de la personne et qu'elle respecte les critères de priorisation. Dans le cas contraire, il propose des alternatives.
+
+<sup>3</sup> Si AROSS doute de l’orientation envisagée, il propose un EO.
+
+# Chapitre 3 Suivi et accompagnement
+
+###### Art. 9 Principe
+
+<sup>1</sup> AROSS peut accompagner la personne dans ses démarches en collaboration avec les acteurs du réseau socio-sanitaire intervenant déjà auprès d’elle.
+
+<sup>2</sup> Il peut assurer le suivi de la personne de manière à garantir que les orientations prises continuent de correspondre dans le temps à sa volonté et à ses besoins.
+
+# Chapitre 4 Admission en EMS et pension
+
+###### Art. 10 Obligations pour les EMS et pensions
+
+<sup>1</sup> Les EMS avec mission de long séjour et les pensions sis dans le canton respectent les critères de priorisation de l’outil de coordination partagé.
+
+<sup>2</sup> Avant toute admission pour un long séjour d’une personne domiciliée dans le canton ou hors de celui-ci, les EMS avec mission de long séjour et les pensions du canton sont tenus de s’assurer qu’un EO, au sens du présent arrêté, a eu lieu au préalable.
+
+<sup>3</sup> Les EMS situés hors-canton qui souhaitent accueillir pour un long séjour une personne en âge AVS domiciliée dans le canton de Neuchâtel sont tenus de s’assurer qu’un EO a eu lieu et que la recommandation qui en résulte valide l’hébergement de la personne. Les dispositions du Règlement sur le financement résiduel des soins en cas de maladie (RFRS), du 9 juillet 2018[^4], sont réservées.
+
+# Chapitre 5 Professionnels et institutions du réseau socio-sanitaire
+
+###### Art. 11 Obligations
+
+<sup>1</sup> Les professionnel-le-s et les institutions du réseau socio-sanitaire (au sens de l’art. 18a LASDOM) qui accompagnent une personne en âge AVS invitent la personne à contacter AROSS pour un EO le plus tôt possible.
+
+<sup>2</sup> Ils informent la personne sur les missions de AROSS de manière appropriée.
+
+<sup>3</sup> Ils contribuent à la promotion de l’EO auprès de leur patient-e-s, client-e-s ou résident-e-s et en font de même auprès de leur personnel de manière à ce que celui-ci y participe également.
+
+###### Art. 12 Coordination
+
+Les professionnel-le-s et les institutions du réseau socio-sanitaire coordonnent leurs prestations avec AROSS.
+
+###### Art. 13 Suivi de la recommandation
+
+Dans leur pratique, les professionnel-le-s et les institutions du réseau socio-sanitaire suivent, valorisent et utilisent la recommandation établie suite à l’EO et acceptée par la personne concernée ou celle habilitée à la représenter, à moins que des éléments nouveaux nécessitent qu’elle soit revue. Ils en informent alors AROSS.
+
+###### Art. 14 Accueil d'urgence
+
+Lorsqu’une personne est admise en lit d'accueil d'urgence en dehors des heures et jours ouvrables, l'institution contacte AROSS dès le jour ouvrable suivant afin qu'il procède à un EO.
+
+# Chapitre 6 Dispositions finales
+
+###### Art. 15 Abrogation
+
+Le présent arrêté abroge et remplace l’arrêté fixant les modalités de l’entretien d’orientation dans le réseau de santé (AMEORS), du 20 janvier 2020[^5].
+
+###### Art. 16 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent arrêté entre en vigueur immédiatement.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2025 No 10
+[^2]: RSN 800.4
+[^3]: RSN 800.5
+[^4]: RSN 821.107
+[^5]: FO 2020 N° 4
