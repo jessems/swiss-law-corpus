@@ -3,226 +3,148 @@ jurisdiction: "NE"
 number: "800.10"
 title: "Règlement d'application de la protection contre la fumée passive"
 lang: "fr"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/226199/fr"
+version: "2025-03-05"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/800.10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11364"
-format: "pdf"
+format: "portal-html"
 ---
 
-800.10
-2
-mars
-2009
+2 mars 2009
 
-Règlement
-d'application de la protection contre la fumée passive
+Règlement d'application de la protection contre la fumée passive[^1]
 
-Etat au
-1er septembre 2020
+Etat au 5 mars 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi de santé, du 6 février 19951);
-sur la proposition du conseiller d'Etat, chef du Département de la santé et des
-affaires sociales,
+
+vu la loi de santé, du 6 février 1995[^2];
+
+sur la proposition du conseiller d'Etat, chef du Département de la santé et des affaires sociales,
+
 arrête:
 
-CHAPITRE PREMIER
-Interdiction de fumer
-Définition
+# Chapitre premier Interdiction de fumer
 
-Article premier2) 1L’interdiction de fumer dans les lieux fermés publics ou
-accessibles au public concerne:
-- les produits du tabac et produits contenant des succédanés de tabac
-destinés à être fumés, tels que définis par la législation fédérale sur le
-tabac;
-- les cigarettes électroniques (e-cigarettes) et les produits similaires tels que
-les cigares électroniques (e-cigares) et les shishas électroniques (eshishas).
-2
+###### Article premier[^3] Définitions
 
-Les lieux fermés au sens de l'article 50a, alinéa 1 de la loi de santé (LS), du 6
-février 1995, sont des lieux couverts par un toit et entourés de murs ou de
-cloisons, permanents ou non, quel que soit le type de matériaux utilisés.
-Signalisation
+<sup>1</sup> L’interdiction de fumer au sens de l'article 50a, alinéa 1 et 1 bis de la loi de santé (LS), du 6 février 1995, concerne:
 
-Art. 2 L'interdiction de fumer doit être signalée de manière bien visible à
-l'entrée et à l'intérieur des lieux publics ou accessibles au public au sens de
-l'article 50a, alinéa 1 LS.
+- les produits du tabac et produits contenant des succédanés de tabac destinés à être fumés, tels que définis par la législation fédérale sur le tabac;
+- les cigarettes électroniques (e-cigarettes, puffs, etc.) et les produits similaires, notamment les cigares électroniques (e-cigares), les cigarillos électroniques (e-cigarillos), les shishas électroniques (e- shishas), jetables ou non, avec ou sans nicotine.
 
-Magasins de
-cigarettes
-électroniques
+<sup>2</sup> Au sens du présent règlement, on entend par:
 
-Art. 2a3) 1L’article 50a, alinéa 4, de la loi de santé (LS) s’applique par
-analogie aux magasins vendant exclusivement des cigarettes électroniques (ecigarettes ou système de tabac à chauffer) et des produits similaires tels que
-les cigares électroniques (e-cigares) et les shishas électroniques (e- shishas).
-Ces magasins disposent d’un système de ventilation qui permet l’évacuation
-efficace des fumées ou vapeurs de leurs locaux.
-2
+- a) Lieux fermés:* espaces couverts par un toit et entourés de murs ou de cloisons, qu’ils soient permanents ou non et quel que soit le matériau utilisé, et qui ne comprennent pas d’ouverture sur au moins un côté entier de manière permanente.
+- b) Entrées extérieures des structures d’accueil pré- et parascolaires et des écoles de la scolarité obligatoire:* espaces inclus dans un périmètre de cinq mètres autour des portes d’accès ou des fenêtres du rez-de-chaussée des structures concernées.
+- c) *Espaces extérieurs et ouverts liés aux structures d’accueil pré- et parascolaires et aux écoles de la scolarité obligatoire*: les cours d’écoles et les préaux, ainsi que tous les espaces extérieurs liés que les autorités communales ou les propriétaires d’établissements ont délimités comme lieux dans lesquels il est interdit de fumer.
 
-CHAPITRE 2
-Fumoirs
-Définition et
-caractéristiques
+###### Art. 2[^4] Signalisation de l’interdiction
 
-Art. 34)
+<sup>1</sup> L’interdiction de fumer doit être signalée de manière bien visible à l'entrée et à l'intérieur des espaces concernés de manière à pouvoir clairement identifier les zones soumises à l’interdiction.
 
-1
+<sup>2</sup> Pour les structures d’accueil pré- et parascolaires ainsi que pour les écoles de la scolarité obligatoire, les autorités communales et les propriétaires d’établissement prennent les mesures nécessaires.
 
-Le fumoir est un local fermé et doté d'une ventilation suffisante.
+###### Art. 2a[^5] Magasins de cigarettes électroniques
 
-FO 2009 No 9
-1) RSN 800.1
-2) Teneur selon A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1er juin 2020
-3) Introduit par A du 31 août 2020 (FO 2020 N° 36) avec effet au 1 er septembre 2020
-4) Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1 er septembre 2020
+<sup>1</sup> L’article 50a, alinéa 4, de la loi de santé (LS) s’applique par analogie aux magasins vendant exclusivement des cigarettes électroniques (e- cigarettes ou système de tabac à chauffer) et des produits similaires tels que les cigares électroniques (e-cigares) et les shishas électroniques (e- shishas).
 
-1
+<sup>2</sup> Ces magasins disposent d’un système de ventilation qui permet l’évacuation efficace des fumées ou vapeurs de leurs locaux.
 
-800.10
-2
+# Chapitre 2 Fumoirs
 
-Aucune prestation de service ne peut être effectuée dans le fumoir.
+###### Art. 3[^6] Définition et caractéristiques
 
-3
+<sup>1</sup> Le fumoir est un local fermé et doté d'une ventilation suffisante.
 
-Aucune tâche d'entretien et de maintenance ne peut être exécutée dans le
-fumoir sans que l'air ait été renouvelé, en l'absence de tout occupant, pendant
-une heure.
-4
+<sup>2</sup> Aucune prestation de service ne peut être effectuée dans le fumoir.
 
-Les mineur-e-s ne sont pas admis dans les fumoirs.
+<sup>3</sup> Aucune tâche d'entretien et de maintenance ne peut être exécutée dans le fumoir sans que l'air ait été renouvelé, en l'absence de tout occupant, pendant une heure.
 
-Critères
-techniques
+<sup>4</sup> Les mineur-e-s ne sont pas admis dans les fumoirs.
 
-Art. 45)
+###### Art. 4[^7] Critères techniques
 
-1
+<sup>1</sup> Le fumoir doit répondre aux critères suivants:
 
-Le fumoir doit répondre aux critères suivants:
+- a) il doit être équipé d'un système de ventilation adéquat et permettant un renouvellement d'air minimal de dix fois le volume de l'emplacement par heure;
+- b) il doit être maintenu en dépression continue d'au moins cinq pascals par rapport aux pièces communicantes;
+- c) sa superficie ne peut dépasser un tiers de la surface de l'établissement dédiée au service, mais au maximum 35 mètres carrés;
+- d) il doit être doté de portes à fermeture autonome, sans possibilité d'ouverture non intentionnelle;
+- e) il ne doit pas constituer un lieu de passage;
+- f) il doit être désigné comme tel par la pose d'affiches bien visibles à l'entrée;
+- g) à l'exception des articles et accessoires pour fumeurs, il est interdit d'y proposer des prestations qui ne sont pas offertes dans le reste de l'établissement;
+- h) les heures d'ouverture ne peuvent dépasser celles du reste de l'établissement.
 
-a) il doit être équipé d'un système de ventilation adéquat et permettant un
-renouvellement d'air minimal de dix fois le volume de l'emplacement par
-heure;
-b) il doit être maintenu en dépression continue d'au moins cinq pascals par
-rapport aux pièces communicantes;
-c) sa superficie ne peut dépasser un tiers de la surface de l'établissement
-dédiée au service, mais au maximum 35 mètres carrés;
-d) il doit être doté de portes à fermeture autonome, sans possibilité d'ouverture
-non intentionnelle;
-e) il ne doit pas constituer un lieu de passage;
-f) il doit être désigné comme tel par la pose d'affiches bien visibles à l'entrée;
-g) à l'exception des articles et accessoires pour fumeurs, il est interdit d'y
-proposer des prestations qui ne sont pas offertes dans le reste de
-l'établissement;
-h) les heures d'ouverture ne peuvent dépasser celles du reste de
-l'établissement.
-2
+<sup>2</sup> La législation en matière d'aménagement du territoire ainsi qu'en matière de construction demeure réservée.
 
-La législation en matière d'aménagement du territoire ainsi qu'en matière de
-construction demeure réservée.
-Attestation de
-conformité
+###### Art. 5[^8] Attestation de conformité
 
-Art. 56) 1Avant la première mise en service du fumoir, puis tous les cinq ans,
-l'exploitant de l'établissement doit apporter la preuve que l'installation du fumoir
-est conforme aux dispositions du présent règlement.
-2
+<sup>1</sup> Avant la première mise en service du fumoir, puis tous les cinq ans, l'exploitant de l'établissement doit apporter la preuve que l'installation du fumoir est conforme aux dispositions du présent règlement.
 
-Pour ce faire, il doit remettre au service de la consommation et des affaires
-vétérinaires (SCAV) une attestation de conformité délivrée par un spécialiste
-en ventilation.
-L’exploitant de l’établissement est tenu de faire procéder à l’entretien annuel
-de l’installation.
-3
+<sup>2</sup> Pour ce faire, il doit remettre au service de la consommation et des affaires vétérinaires (SCAV) une attestation de conformité délivrée par un spécialiste en ventilation.
 
-CHAPITRE 3
-Autorités compétentes
-Surveillance
+<sup>3</sup> L’exploitant de l’établissement est tenu de faire procéder à l’entretien annuel de l’installation.
 
-Art. 67) 1La surveillance de l'interdiction de fumer est exercée en particulier
-par les autorités cantonales suivantes:
-a) le service cantonal de la santé publique (SCSP), pour toutes les tâches qui
-ne sont pas attribuées expressément à un autre service;
-5)
-6)
-7)
+# CHAPITRE 2A[^9] Protection de la jeunesse
 
-2
+###### Art. 5a[^10] Principe
 
-Teneur selon A du 24 mars 2010 (FO 2010 N° 12)
-Teneur selon A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1 er juin 2020
-Teneur selon A du 24 mars 2010 (FO 2010 N° 12) et A du 18 mars 2020 (FO 2020 N° 12)
-avec effet au 1er juin 2020
+L’interdiction de fumer aux entrées extérieures des structures d’accueil pré- et parascolaires et des écoles de la scolarité obligatoire ainsi que dans les espaces extérieurs et ouverts qui leurs sont liés est applicable en tout temps, même en dehors des heures d’ouverture ou de fréquentation.
 
-800.10
-b) le service de la consommation et des affaires vétérinaires (SCAV), pour la
-surveillance des fumoirs dans les établissements publics;
-c) abrogée;
-d) l’office des relations et conditions de travail (ORCT), pour la protection des
-travailleurs et des travailleuses susceptibles d’entrer en contact avec la
-fumée passive.
-2
+# Chapitre 3 Autorités compétentes
 
-Les autorités visées à l'alinéa 1 peuvent requérir la police neuchâteloise au
-sens de l'article 18, alinéa 2 de la loi sur la police neuchâteloise (LPol), du 20
-février 20078), pour les assister dans leur mission de surveillance.
-3
+###### Art. 6[^11] Surveillance
 
-La police neuchâteloise est compétente pour constater et dénoncer au
-ministère public les infractions à l'interdiction de fumer.
-4
+<sup>1</sup> La surveillance de l’application du présent règlement est exercée en particulier par les autorités cantonales suivantes:
 
-Les conseils communaux sont chargés de surveiller l'interdiction de fumer
-dans les limites de leurs compétences.
-Collaboration
+- a) le service cantonal de la santé publique (SCSP), pour toutes les tâches qui ne sont pas attribuées expressément à un autre service;
+- b) le service de la consommation et des affaires vétérinaires (SCAV), pour la surveillance des fumoirs dans les établissements publics;
+- c) le service de l’enseignement obligatoire (SEEO), pour la surveillance des écoles publiques;
+- d) le service de protection de l’adulte et de la jeunesse (SPAJ), pour la surveillance des crèches, des structures parascolaires et des écoles privées;
+- e) l’office des relations et conditions de travail (ORCT), pour la protection des travailleurs et des travailleuses susceptibles d’entrer en contact avec la fumée passive.
 
-Art. 79) 1Les autorités de surveillance collaborent entre elles et se concertent
-pour assurer une application cohérente de la loi.
-2
+<sup>2</sup> Les autorités visées à l'alinéa 1 peuvent requérir la police neuchâteloise au sens de l'article 18, alinéa 2 de la loi sur la police neuchâteloise (LPol), du 20 février 2007[^12], pour les assister dans leur mission de surveillance.
 
-Elles se transmettent les informations nécessaires à l'accomplissement de
-leurs tâches légales et se communiquent les infractions au sens de l'article 50b
-LS qu'elles constatent.
-3
+<sup>3</sup> La police neuchâteloise et les agents de sécurité publique communaux sont compétent-e-s pour constater et dénoncer au ministère public les infractions à l'interdiction de fumer.
 
-La police neuchâteloise rédige à l'attention du SCSP un rapport annuel relatif
-à la surveillance de l'interdiction de fumer, comprenant notamment des
-informations sur le nombre de cas sanctionnés dans l'année écoulée, les
-statistiques sur les types de violation et leur répartition territoriale par
-commune.
-Droit d'inspection
+<sup>4</sup> Les conseils communaux sont chargés de surveiller l'interdiction de fumer dans les limites de leurs compétences.
 
-Art. 8 Les autorités de surveillance et la police neuchâteloise ont le droit
-d'inspecter, en tout temps et sans avertissement préalable, les lieux assujettis
-à l'interdiction de fumer ainsi que les fumoirs.
+###### Art. 7[^13] Collaboration
 
-CHAPITRE 4
-Dispositions finales
-Délai pour mise en Art. 910) Les magasins de cigarettes électroniques au sens de l’article 2a
-conformité
-bénéficient d’un délai jusqu’au 31 décembre 2020 pour mettre en place un
+<sup>1</sup> Les autorités de surveillance collaborent entre elles et se concertent pour assurer une application cohérente de la loi.
 
-système de ventilation au sens de l’article 2a, alinéa 2.
-Entrée en vigueur
-et publication
+<sup>2</sup> Elles se transmettent les informations nécessaires à l'accomplissement de leurs tâches légales et se communiquent les infractions au sens de l'article 50b LS qu'elles constatent.
 
-Art. 10
+<sup>3</sup> La police neuchâteloise rédige à l'attention du SCSP un rapport annuel relatif à la surveillance de l'interdiction de fumer, comprenant notamment des informations sur le nombre de cas sanctionnés dans l'année écoulée, les statistiques sur les types de violation et leur répartition territoriale par commune.
 
-1
+###### Art. 8[^14] Droit d'inspection
 
-Le présent règlement entre en vigueur le 1er avril 2009.
+Les autorités de surveillance et la police neuchâteloise ont le droit d'inspecter, en tout temps et sans avertissement préalable, les lieux et les espaces assujettis à l'interdiction de fumer ainsi que les fumoirs.
 
-2
+# Chapitre 4 Dispositions finales
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 9[^15] Délai pour mise en conformité
 
-8)
+Les établissementsbénéficiant d’espaces ouverts ou extérieurs soumis à l’interdiction de fumer au sens de l’article 50a, alinéa 1bis LS bénéficient d’un délai jusqu’au 31 décembre 2025 pour définir le périmètre dans lequel elle s’applique et mettre en place la signalisation adéquate.
 
-RSN 561.1
-Teneur selon A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1er juin 2020
-10) Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1 er septembre 2020
-9)
+###### Art. 10 Entrée en vigueur et publication
 
-3
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> avril 2009.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2009 No 9
+[^2]: RSN 800.1
+[^3]: Teneur selon A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1<sup>er</sup> juin 2020 et A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+[^4]: Teneur selon A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+[^5]: Introduit par A du 31 août 2020 (FO 2020 N° 36) avec effet au 1<sup>er</sup> septembre 2020
+[^6]: Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1<sup>er</sup> septembre 2020
+[^7]: Teneur selon A du 24 mars 2010 (FO 2010 N° 12)
+[^8]: Teneur selon A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1<sup>er</sup> juin 2020
+[^9]: Introduit par A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+[^10]: Introduit par A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+[^11]: Teneur selon A du 24 mars 2010 (FO 2010 N° 12), A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1<sup>er</sup> juin 2020 et A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+[^12]: RSN 561.1
+[^13]: Teneur selon A du 18 mars 2020 (FO 2020 N° 12) avec effet au 1<sup>er</sup> juin 2020
+[^14]: Teneur selon A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
+[^15]: Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1<sup>er</sup> septembre 2020 et A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
