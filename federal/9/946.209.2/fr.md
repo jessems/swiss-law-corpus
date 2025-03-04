@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-154-20220101-fr-xml-3.xml"
+version: "2025-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20250305/fr/xml/fedlex-data-admin-ch-eli-cc-2002-154-20250305-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Zimbabwe
 
-du 19 mars 2002 (État le 1<sup>er</sup> janvier 2022)
+du 19 mars 2002 (État le 5 mars 2025)
 
 Le Conseil fédéral suisse,
 
@@ -146,7 +146,7 @@ Annexe 2
 
 (art. 2, al. 1 et 2, et 4, al. 1)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et personnes morales visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et personnes morales visées par les sanctions financières[^16]
 
 [^1]: RS 946.231
 [^2]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3976).
@@ -163,3 +163,4 @@ Annexe 2
 [^13]: RS 514.511
 [^14]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^15]: RS 946.202.1.L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^16]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/141 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
