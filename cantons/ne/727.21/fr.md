@@ -3,28 +3,28 @@ jurisdiction: "NE"
 number: "727.21"
 title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le transit des convois nomades"
 lang: "fr"
-version: "2024-03-13"
-source: "https://www.lexfind.ch/tolv/239446/fr"
+version: "2025-03-05"
+source: "https://www.lexfind.ch/tolv/251395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12514"
 format: "pdf"
 ---
 
 727.21
-13
+5
 mars
-2024
+2025
 
 Arrêté
 portant sur la mise à disposition d’un site provisoire pour
 le transit des convois nomades
 
 État au
-13 mars 2024
+5 mars 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi fédérale sur le commerce itinérant, du 23 mars 20011) ;
 vu la loi sur le stationnement des communautés nomades (LSCN), du 20 février
-20181) ;
-vu la loi fédérale sur le commerce itinérant, du 23 mars 20012) ;
+20182) ;
 vu les recommandations du 31 octobre 2013 relatives au stationnement de gens
 du voyage en Suisse latine, prises par la Conférence latine des chef-fe-s des
 départements de justice et police ;
@@ -45,7 +45,7 @@ Il règle les conditions et les modalités de la mise à disposition du DP 67 pr
 Période
 d’ouverture
 
-Art. 2 1Le site provisoire est ouvert du 14 mars au 31 octobre 2024. Des
+Art. 2 1Le site provisoire est ouvert du 13 mars au 31 octobre 2025. Des
 fermetures temporaires peuvent intervenir pour des manifestations particulières.
 2
 
@@ -62,9 +62,16 @@ Dans des circonstances exceptionnelles la durée du séjour peut être prolongé
 Capacité du site
 provisoire
 
-Art. 4 La capacité maximale du site provisoire de Pré Raguel est de
-50 caravanes.
+Art. 4 La capacité maximale du site provisoire de Pré Raguel est de 50
+caravanes.
 
+FO 2025 No 10
+1) RS 943.1
+2) RSN 727.2
+
+1
+
+727.21
 Annonce
 
 Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au moins
@@ -76,20 +83,14 @@ du lundi au vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
 Les procédures d'entrée et de sortie sont effectuées en présence de la police
 neuchâteloise ou de son ou sa délégué-e, les jours ouvrables du lundi au
 vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
-FO 2024 No 11
-1) RSN 727.2
-2) RS 943.1
-
-1
-
-727.21
 Taxe journalière
 
 Art. 6 1Une taxe journalière de 20 francs par jour et par caravane est perçue à
 l’arrivée, pour la durée prévue du séjour.
-2Pour chaque jour supplémentaire, il est prélevé un montant de 20 francs par
-caravane.
+2
 
+Pour chaque jour supplémentaire, il est prélevé un montant de 20 francs par
+caravane.
 Garantie
 
 Art. 7
@@ -147,11 +148,14 @@ La mise à disposition de ces infrastructures est gérée par le canton et finan
 par le biais de la taxe journalière perçue.
 Séquestre
 
+2
+
 Art. 12 Il peut être procédé au séquestre provisoire de biens appartenant aux
 utilisateurs ou aux utilisatrices du site provisoire, si le paiement des frais de
 nettoyage et de réparation des dégâts paraît compromis ou incertain,
 conformément au code de procédure pénale.
 
+727.21
 Contraventions
 
 Art. 13 1Toute contravention aux dispositions visées par la loi, à son règlement
@@ -164,12 +168,8 @@ Les dispositions du code pénal demeurent par ailleurs réservées.
 Entrée en vigueur
 et publication
 
-2
-
 Art. 14 1Le présent arrêté entre en vigueur immédiatement et a effet jusqu’au
-31 décembre 2024.
-
-727.21
+31 décembre 2025.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
