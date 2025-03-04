@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.33"
 title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins"
 lang: "fr"
-version: "2023-11-15"
-source: "https://www.lexfind.ch/tolv/235055/fr"
+version: "2025-03-05"
+source: "https://www.lexfind.ch/tolv/251392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du Canton de Neuchâtel admis à pratiquer à charge de
 l’assurance obligatoire des soins
 
 État au
-15 novembre 2023
+5 mars 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -114,34 +114,36 @@ FO 2020 N° 22
 
 832.33
 
-Annexe à l’arrêté fixant la liste des établissements médico-sociaux (EMS) du canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins 7)
+Annexe à l'arrêté modifiant l’arrêté fixant la liste des établissements médico-sociaux (EMS) du
+canton de Neuchâtel admis à pratiquer à charge de l'assurance obligatoire des soins7)
 
-Liste de base et
-surcapacités - lits totaux
+om de l’établissement
 
 7)
 
+Nombre de
+lits d’EMS
+
 Clairval
 
-38
+42
 
 Dubied-Piaget
 
-36
+39
 
 Foyer du Bonheur
 
-13
+15
 
 Home des Bayards
 
-12
+13
 
 Marronniers
 Sugits
 Valfleuri
 Foyer de jour L'entourâge (Valfleuri)
-Places à attribuer – région Val-de-Travers
 Arc-en-Ciel
 Home du Petit-Chézard
 Home médicalisé du Val-de-Ruz (Landeyeux)
@@ -149,91 +151,74 @@ Licorne
 Lilas
 Pivert
 Foyer de jour Landeyeux
-Places à attribuer – région Val-de-Ruz
 Arbres
 Châtelard
+Escale
+Fondation La Résidence
 
 23
-58
-30
+64
+35
 
-Nombre de places
-d'accueil de jour LAMAL
-
-Nombre de places
-d'accueil de nuit
-LAMAL
-
-12
-23
-
-4
-
-12
-31
-
-2
+Nombre de
+places
+d'accueil de
+jour LAMAL
 
 Remarques
 
+25
 16
-20
-68
-23
-16
-16
-
-83
 21
+70
+23
+17
+21
+13
+83
+22
+39
+161
 
-Teneur selon A du 15 novembre 2023 (FO 2023 N° 46) avec effet immédiat
+Teneur selon A du 5 mars 2025 (FO 2025 N° 10) avec effet immédiat
 
 3
 
 832.33
 
-Escale
-Fondation La Résidence
 Foyer de La Sagne
 Fritillaires
-
-39
-160
-67
-19
-
 Gentilhommière
 Jaluse
 Martagon
 Sombaille
 Temps Présent
+Nom de l’établissement
+
+68
+22
+24
+9
+80
+118
+36
+Nombre de
+lits d’EMS
+
 Foyer de jour Á la Belle Vie (Résidence)
 Foyer de jour La Belle Escapade (Escale)
 Foyer de jour L'Esprit de Famille
-
-22
-9
-74
-121
-35
-17
-10
-10
-
 Foyer de jour Le Temps Présent
-Foyer de jour Les Fritillaires
-Places à attribuer – région des Montagnes
 Beaulieu
 Bellerive
 Bellevue
-Carpe Diem
 
-11
-0
-51
-20
+22
 36
 37
+
+Carpe Diem
+
 57
 
 Castel
@@ -247,57 +232,42 @@ Ermitage
 Fontanette
 Foyer de la Côte
 
-60
-18
-32
-111
-20
-77
-30
-20
+66
+0
+35
+114
+21
+78
+0
+21
 39
 62
 
-11 places dès le 01.01.2024
+Dès le 1.5.2025
 
-4
+Nombre de
+places
+d'accueil de
+jour LAMAL
+17
+10
+12
+13
 
-dès le 24.01.24
+Remarques
 
-1) 2)
+Dès le 15.07.2024
+
+Dès le 31.08.2024
 
 832.33
 
 Foyer de l'Armée du Salut
-Jonchères
-
-30
-12
-
-jusqu'au 24.01.24
-
-1)
-
 Lorraine
 Myosotis
 Perlaz
-Peupliers
-
-45
-23
-28
-38
-
-jusqu'au 24.01.24
-
-1)
-
 Pommiers
 Résidence des Trois-Portes
-
-10
-11
-
 Résidence En Segrin
 Résidence Le Littoral
 Saint-Joseph
@@ -305,41 +275,44 @@ Résidence La Source
 Foyer de jour Au 10b (Charmettes)
 Foyer de jour La Fontanette
 Foyer de jour L'Air DuPeyrou (Ligue pulmonaire)
-Foyer de jour Les Trois Portes
-Foyer de jour Les Cerisiers (Clos-Brochet)
-Places à attribuer – région du Littoral
 
+31
+45
+23
+28
+10
+11
 38
 60
 65
 49
 
+Nom de l’établissement
+
+Nombre de
+lits d’EMS
+
+Foyer de jour Les Trois Portes
+Foyer de jour Les Cerisiers (Clos-Brochet)
 Foyer du Parc
 Foyer Handicap
 Foyer Vert-Bois
 
+17
+12
+13
+Nombre de
+places
+d'accueil de
+jour LAMAL
+0
+20
+
+Remarques
+Fermeture le 01.04.2024
+
 32
 61
 19
-
-17
-10
-13
-8
-20
-4
-
-dès le 1er avril 2024
-
-2)
-
-4
-
-1)
-
-Date prévisionnelle ; transfert des résidents des Jonchères et des Peupliers au sein du nouvel EMS Carpe Diem
-Sous réserve de l’octroi de l’autorisation d’exploiter
-
-2)
 
 5
