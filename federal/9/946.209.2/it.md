@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-154-20220101-it-xml-3.xml"
+version: "2025-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20250305/it/xml/fedlex-data-admin-ch-eli-cc-2002-154-20250305-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti dello Zimbabwe
 
-del 19 marzo 2002 (Stato 1° gennaio 2022)
+del 19 marzo 2002 (Stato 5 marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -150,21 +150,22 @@ Allegato
 
 (art. 2 cpv. 1 e 2 e 4 cpv. 1)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito nonché persone giuridiche soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito nonché persone giuridiche soggette alle sanzioni finanziarie[^17]
 
 [^1]: RS 946.231
-[^2]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^2]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
 [^3]: RS 946.202
 [^4]: RS 514.51
 [^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
 [^7]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^8]: Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^8]: Introdotto dalla cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
 [^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^10]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^11]: Nuovo testo giusta il n. I 4 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^12]: Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
-[^13]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^10]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^11]: Nuovo testo giusta la cifra I 4 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^12]: Abrogati dalla cifra I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
+[^13]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
 [^14]: RS 514.511
 [^15]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^16]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^17]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/141 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
