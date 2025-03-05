@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/743"
 title: "Genfer Akte des Lissabonner Abkommens vom 20. Mai 2015 über Ursprungsbezeichnungen und geografische Angaben"
 lang: "de"
-version: "2023-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/743/20231219/de/xml/fedlex-data-admin-ch-eli-cc-2021-743-20231219-de-xml-2.xml"
+version: "2025-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/743/20250306/de/xml/fedlex-data-admin-ch-eli-cc-2021-743-20250306-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Genfer Akte des Lissabonner Abkommens <br>über Ursprungsbezeichnungen und geogr
 
 Abgeschlossen in Genf am 20. Mai 2015 <br>Von der Bundesversammlung genehmigt am 19. März 2021[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 31. August 2021 <br>In Kraft getreten für die Schweiz am 1. Dezember 2021
 
-(Stand am 19. Dezember 2023)
+(Stand am 6. März 2025)
 
 # Kapitel I: Einleitende und allgemeine Bestimmungen
 
@@ -390,12 +390,14 @@ Für die Zwecke dieser Akte gilt, dass in Fällen, in denen bestimmte Komponente
 
 Für die Zwecke dieser Akte gilt, dass Artikel 12 die eine ältere Verwendung betreffenden Bestimmungen dieser Akte nicht berührt, da die die Ursprungsbezeichnung oder geografische Angabe darstellende Bezeichnung oder Angabe vor der internationalen Registrierung in einer anderen Vertragspartei als der Ursprungsvertragspartei möglicherweise bereits ganz oder teilweise eine Gattungsbezeichnung darstellt, beispielsweise weil die Bezeichnung oder Angabe oder ein Teil davon mit einem Ausdruck identisch ist, der in dieser Vertragspartei im allgemeinen Sprachgebrauch als der übliche Name einer Ware oder Dienstleistung gebräuchlich ist, oder weil sie mit dem üblichen Namen einer Rebsorte in dieser Vertragspartei identisch ist.
 
-Geltungsbereich am 19. Dezember 2023
+Geltungsbereich am 6. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 26. Juni | 2019 B | 26. Februar | 2020 |
-| Afrikanische Organisation für Geistiges Eigentum (OAPI)* | 15. Dezember | 2022 B | 15. März | 2023 |
+| Afrikanische Organisation für <br> Geistiges Eigentum (OAPI)* | 15. Dezember | 2022 B | 15. März | 2023 |
+| Côte d’Ivoire* | 28. September | 2018 B | 15. März | 2023 |
+| Dschibuti* | 13. Februar | 2024 B | 13. Mai | 2024 |
 | Europäische Union (EU)* | 26. November | 2019 B | 26. Februar | 2020 |
 | Frankreich | 21. Januar | 2021 | 21. April | 2021 |
 | Ghana* | 3. November | 2021 B | 3. Februar | 2022 |
@@ -403,18 +405,21 @@ Geltungsbereich am 19. Dezember 2023
 | Kap Verde* | 6. April | 2022 B | 6. Juli | 2022 |
 | Korea (Nord-) | 8. Oktober | 2019 B | 26. Februar | 2020 |
 | Laos* | 20. November | 2020 B | 20. Februar | 2021 |
+| Moldau | 11. Juli | 2024 | 11. Oktober | 2024 |
+| Montenegro | 10. Juli | 2024 B | 10. Oktober | 2024 |
 | Oman | 30. März | 2021 B | 30. Juni | 2021 |
 | Peru | 18. Juli | 2022 | 18. Oktober | 2022 |
 | Portugal | 18. Oktober | 2023 | 18. Januar | 2024 |
 | Russland* | 11. Mai | 2023 B | 11. August | 2023 |
 | Samoa* | 2. Oktober | 2019 B | 26. Februar | 2020 |
+| São Tomé und Príncipe* | 2. August | 2023 B | 2. November | 2023 |
 | Schweiz | 31. August | 2021 B | 1. Dezember | 2021 |
 | Senegal* | 5. September | 2023 B | 5. Dezember | 2023 |
-| São Tomé und Príncipe* | 2. August | 2023 B | 2. November | 2023 |
+| Slowakei | 9. Juli | 2024 B | 9. Oktober | 2024 |
 | Tschechische Republik | 2. Juni | 2022 B | 2. September | 2022 |
 | Tunesien | 6. April | 2023 B | 6. Juli | 2023 |
 | Ungarn | 10. Juni | 2021 | 10. September | 2021 |
-| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): https://www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/registration/lisbon/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
 [^1]: AS 2021 742
 [^2]: SR 0.232.04

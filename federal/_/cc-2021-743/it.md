@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/743"
 title: "Atto di Ginevra dell’Accordo di Lisbona del 20 maggio 2015 sulle denominazioni d’origine e le indicazioni geografiche"
 lang: "it"
-version: "2023-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/743/20231219/it/xml/fedlex-data-admin-ch-eli-cc-2021-743-20231219-it-xml-2.xml"
+version: "2025-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/743/20250306/it/xml/fedlex-data-admin-ch-eli-cc-2021-743-20250306-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Atto di Ginevra dell’Accordo di Lisbona <br>sulle denominazioni d’origine e 
 
 Concluso a Ginevra il 20 maggio 2015<br>Approvato dall’Assemblea federale il 19 marzo 2021[^1]<br>Strumento di adesione depositato dalla Svizzera il 31 agosto 2021<br>Entrato in vigore per la Svizzera il 1° dicembre 2021
 
-(Stato 19 dicembre 2023)
+(Stato 6 marzo 2025)
 
 # Capitolo I: Disposizioni generali e preliminari
 
@@ -394,7 +394,7 @@ Ai fini del presente Atto, resta inteso che, qualora alcuni elementi della denom
 
 Ai fini del presente Atto, resta inteso che l’articolo 12 non reca pregiudizio all’applicazione delle disposizioni del presente Atto riguardanti l’utilizzo anteriore, alla luce del fatto che, prima della registrazione internazionale, la denominazione o indicazione che costituisce denominazione d’origine o indicazione geografica già può, in tutto o in parte, acquisire il carattere generico in una Parte contraente diversamente da quanto non avvenga nella Parte contraente d’origine, dal momento che, per esempio, la denominazione o indicazione, o parte di essa, è identica ad un termine d’uso comune come il nome comune di un prodotto o servizio in uso nella Parte contraente in questione o al nome corrente di una varietà di uva in uso nella Parte contraente in questione.
 
-Campo d’applicazione il 19 dicembre 2023
+Campo d’applicazione il 6 marzo 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -402,9 +402,13 @@ Campo d’applicazione il 19 dicembre 2023
 | Cambogia* | 9 marzo | 2018 A | 26 febbraio | 2020 |
 | Capo Verde* | 6 aprile | 2022 A | 6 luglio | 2022 |
 | Corea del Nord | 8 ottobre | 2019 A | 26 febbraio | 2020 |
+| Costa d’Avorio* | 28 settembre | 2018 A | 15 marzo | 2023 |
 | Francia | 21 gennaio | 2021 | 21 aprile | 2021 |
 | Ghana* | 3 novembre | 2021 A | 3 febbraio | 2022 |
+| Gibuti* | 13 febbraio | 2024 A | 13 maggio | 2024 |
 | Laos* | 20 novembre | 2020 A | 20 febbraio | 2021 |
+| Moldova | 11 luglio | 2024 | 11 ottobre | 2024 |
+| Montenegro | 10 luglio | 2024 A | 10 ottobre | 2024 |
 | Oman | 30 marzo | 2021 A | 30 giugno | 2021 |
 | Organizzazione africana della<br> proprietà intellettuale (OAPI)* | 15 dicembre | 2022 A | 15 marzo | 2023 |
 | Perù | 18 luglio | 2022 | 18 ottobre | 2022 |
@@ -414,11 +418,12 @@ Campo d’applicazione il 19 dicembre 2023
 | Samoa* | 2 ottobre | 2019 A | 26 febbraio | 2020 |
 | São Tomé e Príncipe* | 2 agosto | 2023 A | 2 novembre | 2023 |
 | Senegal* | 5 settembre | 2023 A | 5 dicembre | 2023 |
+| Slovacchia | 9 luglio | 2024 A | 9 ottobre | 2024 |
 | Svizzera | 31 agosto | 2021 A | 1° dicembre | 2021 |
 | Tunisia | 6 aprile | 2023 A | 6 luglio | 2023 |
 | Ungheria | 10 giugno | 2021 | 10 settembre | 2021 |
 | Unione europea (UE)* | 26 novembre | 2019 A | 26 febbraio | 2020 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): https://www.wipo.int/treaties/fr/registration/lisbon/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: RU 2021 742
 [^2]: RS 0.232.04
