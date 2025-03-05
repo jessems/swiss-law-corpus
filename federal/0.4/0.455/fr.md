@@ -4,8 +4,8 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Convention du 19 septembre 1979 relative à la conservation de la vie sauvage et du milieu naturel de l'Europe (avec annexes)"
 lang: "fr"
-version: "2023-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20230703/fr/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20230703-fr-xml-2.xml"
+version: "2025-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20250306/fr/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20250306-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 mars 1981
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 1982
 
-(État le 3 juillet 2023)
+(État le 6 mars 2025)
 
 *Préambule*
 
@@ -320,7 +320,7 @@ Fait à Berne, le 19 septembre 1979, en français et en anglais, les deux textes
 
 Champ d’application le 3 juillet 2023
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 13 janvier | 1999 | 1<sup>er</sup> mai | 1999 |
 | Allemagne | 13 décembre | 1984 | 1<sup>er</sup> avril | 1985 |
@@ -1615,7 +1615,6 @@ Annexe II
 
 - [tab] Canidae
 - [tab] *Alopex lagopus*
-- [tab] *Canis lupus*
 - [tab] *Cuon alpinus*
 - [tab] Ursidae
 - [tab] *toutes les espèces*
@@ -2477,6 +2476,8 @@ Annexe III
 
 #### Carnivora
 
+- [tab] Canidae
+- [tab] *Canis lupus*
 - [tab] Mustelidae
 - [tab] *Meles meles*
 - [tab] *Mustela erminea*

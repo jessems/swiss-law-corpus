@@ -4,8 +4,8 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Convenzione del 19 settembre 1979 per la conservazione della vita selvatica e dei suoi biotopi in Europa (con All.)"
 lang: "it"
-version: "2023-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20230703/it/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20230703-it-xml-2.xml"
+version: "2025-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20250306/it/xml/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20250306-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>per la conservazione della vita selvatica e dei suoi biotopi<br>i
 
 Conchiusa a Berna il 19 settembre 1979<br>Approvata dall’Assemblea federale l’11 dicembre 1980[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 12 marzo 1981<br>Entrata in vigore per la Svizzera il 1° giugno 1982
 
-(Stato 3 luglio 2023)
+(Stato 6 marzo 2025)
 
 *Preambolo*
 
@@ -1610,7 +1610,6 @@ Allegato II
 
 - [tab] Canidae
 - [tab] *Alopex lagopus*
-- [tab] *Canis lupus*
 - [tab] *Cuon alpinus*
 - [tab] Ursidae
 - [tab] *tutte le specie*
@@ -2470,6 +2469,8 @@ Allegato III
 
 #### Carnivora
 
+- [tab] Canidae
+- [tab] *Canis lupus*
 - [tab] Mustelidae
 - [tab] *Meles meles*
 - [tab] *Mustela erminea*
