@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/743"
 title: "Acte de Genève de l’Arrangement de Lisbonne du 20 mai 2015 sur les appellations d’origine et les indications géographiques"
 lang: "fr"
-version: "2023-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/743/20231219/fr/xml/fedlex-data-admin-ch-eli-cc-2021-743-20231219-fr-xml-2.xml"
+version: "2025-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/743/20250306/fr/xml/fedlex-data-admin-ch-eli-cc-2021-743-20250306-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Acte de Genève de l’Arrangement de Lisbonne <br>sur les appellations d’orig
 
 Conclu à Genève le 20 mai 2015<br>Approuvé par l’Assemblée fédérale le 19 mars 2021[^1]<br>Instrument d’adhésion déposé par la Suisse le 31 août 2021<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> décembre 2021
 
-(État le 19 décembre 2023)
+(État le 6 mars 2025)
 
 # Chapitre I Dispositions générales et liminaires
 
@@ -43,7 +43,7 @@ Aux fins du présent Acte, et sauf lorsqu’un sens différent est expressément
 - xv) «partie contractante d’origine», la partie contractante sur le territoire de laquelle est située l’aire géographique d’origine ou les parties contractantes sur le territoire desquelles est située l’aire géographique d’origine transfrontalière;
 - xvi) «administration compétente», une entité désignée conformément à l’art. 3;
 - xvii) «bénéficiaires», les personnes physiques ou morales habilitées, en vertu de la législation de la partie contractante d’origine, à utiliser une appellation d’origine ou une indication géographique;
-- [tab] xviii)«organisation intergouvernementale», une organisation intergouvernementale remplissant les conditions requises selon l’art. 28.1)iii) pour devenir partie au présent Acte;
+- xviii) «organisation intergouvernementale», une organisation intergouvernementale remplissant les conditions requises selon l’art. 28.1)iii) pour devenir partie au présent Acte;
 - xix) «Organisation», l’Organisation Mondiale de la Propriété Intellectuelle;
 - xx) «Directeur général», le Directeur général de l’Organisation;
 - xxi) «Bureau international», le Bureau international de l’Organisation.
@@ -390,18 +390,22 @@ Aux fins du présent Acte, il est entendu que, lorsque certains éléments de la
 
 Aux fins du présent Acte, il est entendu que l’art. 12 est sans préjudice de l’application des dispositions du présent Acte concernant l’utilisation antérieure étant donné que, avant l’enregistrement international, la dénomination ou l’indication constituant l’appellation d’origine ou l’indication géographique peut déjà, en totalité ou en partie, être générique dans une partie contractante autre que la partie contractante d’origine, par exemple parce que la dénomination ou l’indication, ou une partie de celle-ci, est identique à un terme usuel employé dans le langage courant comme nom commun d’un produit ou d’un service dans la partie contractante en question ou est identique au nom usuel d’une variété de raisin dans cette partie contractante.
 
-Champ d’application le 19 décembre 2023
+Champ d’application le 6 mars 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 26 juin | 2019 A | 26 février | 2020 |
 | Cambodge* | 9 mars | 2018 A | 26 février | 2020 |
 | Cap-Vert* | 6 avril | 2022 A | 6 juillet | 2022 |
 | Corée (Nord) | 8 octobre | 2019 A | 26 février | 2020 |
+| Côte d’Ivoire* | 28 septembre | 2018 A | 15 mars | 2023 |
+| Djibouti* | 13 février | 2024 A | 13 mai | 2024 |
 | France | 21 janvier | 2021 | 21 avril | 2021 |
 | Ghana* | 3 novembre | 2021 A | 3 février | 2022 |
 | Hongrie | 10 juin | 2021 | 10 septembre | 2021 |
 | Laos* | 20 novembre | 2020 A | 20 février | 2021 |
+| Moldova | 11 juillet | 2024 | 11 octobre | 2024 |
+| Monténégro | 10 juillet | 2024 A | 10 octobre | 2024 |
 | Oman | 30 mars | 2021 A | 30 juin | 2021 |
 | Organisation africaine de la propriété intellectuelle (OAPI)* | 15 décembre | 2022 A | 15 mars | 2023 |
 | Pérou | 18 juillet | 2022 | 18 octobre | 2022 |
@@ -411,10 +415,11 @@ Champ d’application le 19 décembre 2023
 | Samoa* | 2 octobre | 2019 A | 26 février | 2020 |
 | Sao Tomé-et-Principe* | 2 août | 2023 A | 2 novembre | 2023 |
 | Sénégal* | 5 septembre | 2023 A | 5 décembre | 2023 |
+| Slovaquie | 9 juillet | 2024 A | 9 octobre | 2024 |
 | Suisse | 31 août | 2021 A | 1<sup>er</sup> décembre | 2021 |
 | Tunisie | 6 avril | 2023 A | 6 juillet | 2023 |
 | Union européenne (UE)* | 26 novembre | 2019 A | 26 février | 2020 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.[tab] |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int/treaties/fr/registration/lisbon/ ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux,<br>3003 Berne.[tab] |  |  |  |  |
 
 [^1]: RO 2021 742
 [^2]: RS 0.232.04
