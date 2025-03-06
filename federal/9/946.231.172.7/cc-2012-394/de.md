@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2024-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20241210/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20241210-de-xml-2.xml"
+version: "2025-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250307/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250307-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 10. Dezember 2024)
+vom 8. Juni 2012 (Stand am 7. März 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -82,72 +82,11 @@ Der Bewilligungspflicht unterliegen:
 
 <sup>4</sup> Das SECO erteilt Bewilligungen nach Absatz 1 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport (VBS).
 
-###### Art. 3 Verbote betreffend Erdöl und Erdölprodukte
+###### Art. 3 und 4[^8]
 
-<sup>1</sup>
+###### Art. 4a[^9]
 
-Es ist verboten, Erdöl und Erdölprodukte nach Anhang 2:
-
-- a. einzuführen oder zu transportieren, falls sie ihren Ursprung in Syrien haben oder aus Syrien ausgeführt wurden;
-- b. zu kaufen, falls sie sich in Syrien befinden oder ihren Ursprung in Syrien haben.
-
-<sup>2</sup> Es ist verboten, im Zusammenhang mit den Tätigkeiten nach Absatz 1 direkt oder indirekt Finanzmittel oder finanzielle Unterstützung, einschliesslich Finanzderivate, sowie Versicherungen und Rückversicherungen bereitzustellen.
-
-<sup>3</sup>
-
-Die Verbote nach den Absätzen 1 und 2 gelten nicht für:
-
-- a. den Kauf von Erdöl und Erdölprodukten, die vor dem 24. September 2011 aus Syrien ausgeführt wurden;
-- b.[^8]
-  den Kauf und den Transport von Erdölprodukten zur:
-  - 1. Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten,
-  - 2. Ausübung amtlicher Tätigkeiten diplomatischer und konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^9]
-
-<sup>4</sup> Es ist verboten, syrischen Personen oder Organisationen, die an der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, Darlehen oder Kredite zu gewähren. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
-
-<sup>5</sup> Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die an der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, zu erwerben oder auszuweiten und mit ihnen Jointventures zu gründen. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
-
-<sup>6</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA zur Erfüllung humanitärer Zwecke Ausnahmen von den Verboten nach den Absätzen 1, 2, 4 und 5 bewilligen.[^10]
-
-###### Art. 4 Verbote betreffend Ausrüstung und Technologie zur Erschliessung und Förderung von Erdöl und Erdgas, zur Raffination von Erdöl und zur Verflüssigung von Erdgas
-
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung und Technologie nach Anhang 3 an syrische Personen oder Organisationen oder zur Verwendung in Syrien sind verboten.
-
-<sup>2</sup> Es ist verboten, im Zusammenhang mit Tätigkeiten nach Absatz 1 technische Hilfe oder Vermittlungsdienste zu erbringen oder Finanzmittel bereitzustellen.
-
-<sup>3</sup> Zur Erfüllung bestehender Verträge oder humanitärer Zwecke kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.[^11]
-
-###### Art. 4a[^12] Verbote betreffend Flugturbinenkraftstoffe und Kraftstoffzusätze
-
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Flugturbinenkraftstoffen und Kraftstoffzusätzen nach Anhang 10 an syrische Personen oder Organisationen oder zur Verwendung in Syrien sind verboten.
-
-<sup>2</sup> Es ist verboten, im Zusammenhang mit den Tätigkeiten nach Absatz 1 Vermittlungsdienste zu erbringen sowie direkt oder indirekt Finanzmittel oder finanzielle Unterstützung, einschliesslich Finanzderivate, sowie Versicherungen und Rückversicherungen bereitzustellen.
-
-<sup>3</sup>
-
-Die Verbote nach den Absätzen 1 und 2 gelten nicht für Erzeugnisse nach Anhang 10 Ziffern 1–8, die:
-
-- a. von nicht syrischen, in Syrien befindlichen zivilen Flugzeugen zum Weiterflug verwendet werden;
-- b. von syrischen Fluggesellschaften für Evakuierungen verwendet werden.
-
-<sup>4</sup> Zur Erfüllung humanitärer Zwecke oder für Evakuierungen kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA für Erzeugnisse nach Anhang 10 Ziffern 1–8 Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.
-
-###### Art. 5 Verbote betreffend die Stromerzeugung
-
-<sup>1</sup> Es ist verboten, syrischen Personen oder Organisationen, die am Bau neuer Kraftwerke zur Stromerzeugung beteiligt sind, Darlehen oder Kredite zu gewähren oder technische Unterstützung und Finanzmittel für den Bau neuer Kraftwerke bereitzustellen.
-
-<sup>2</sup> Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die am Bau neuer Kraftwerke zur Stromerzeugung beteiligt sind, zu erwerben oder auszuweiten und mit ihnen Jointventures zu gründen.
-
-<sup>3</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung und Technologie nach Anhang 4 zur Verwendung für den Bau von neuen Kraftwerken zur Stromerzeugung nach Syrien sind verboten.
-
-<sup>4</sup> Die Erbringung von technischer und finanzieller Hilfe sowie die Bereitstellung von Versicherungen und Rückversicherungen im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach Anhang 4 ist verboten.[^13]
-
-<sup>5</sup>
-
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen bewilligen:
-
-- a. von den Verboten nach den Absätzen 2–4 zur Erfüllung bestehender Verträge;
-- b. von den Verboten nach den Absätzen 1–4 zur Erfüllung humanitärer Zwecke.[^14]
+###### Art. 5[^10]
 
 ###### Art. 6 Verbote betreffend Ausrüstung, Technologie und Software <br>zu Überwachungszwecken
 
@@ -159,9 +98,7 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen b
 
 <sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen, sofern die betroffenen Güter und Dienstleistungen nicht zur Überwachung und zum Abhören des Internets und des Telefonverkehrs benützt werden.
 
-###### Art. 7 Verbote betreffend Banknoten und Münzen
-
-Es ist verboten, auf die syrische Landeswährung lautende neue Banknoten und Münzen, die in der Schweiz gedruckt beziehungsweise geprägt wurden, der syrischen Zentralbank zu liefern, zu verkaufen oder ihr sonst wie zukommen zu lassen und in diesem Zusammenhang finanzielle oder technische Hilfe bereitzustellen.
+###### Art. 7[^11]
 
 ###### Art. 8 Verbote betreffend Edelmetalle und Diamanten
 
@@ -173,9 +110,11 @@ Es ist verboten:
 
 ###### Art. 9 Verbote der Lieferung von Luxusgütern
 
-Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach Anhang 8 nach Syrien sind verboten.
+<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach Anhang 8 nach Syrien sind verboten.
 
-###### Art. 9a[^15] Verbote betreffend Kulturgüter
+<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für Güter, die für den persönlichen Gebrauch von aus der Schweiz ausreisenden natürlichen Personen oder von mit ihnen reisenden unmittelbaren Familienangehörigen bestimmt sind, sofern die Güter sich im Eigentum der betreffenden Personen befinden.[^12]
+
+###### Art. 9a[^13] Verbote betreffend Kulturgüter
 
 <sup>1</sup>
 
@@ -190,7 +129,7 @@ Verboten sind die Ein-, Aus- und Durchfuhr, der Verkauf, der Vertrieb, die Vermi
 
 Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
-- a.[^16] die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
+- a.[^14] die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
 - b. die Kulturgüter der rechtmässigen Eigentümerin oder dem rechtmässigen Eigentümer in Syrien auf sichere Weise zurückgegeben werden.
 
 # 3. Abschnitt: Sperrung von Vermögenswerten und Bereitstellungsverbot
@@ -199,16 +138,18 @@ Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
 <sup>1</sup> Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kontrolle der natürlichen Personen, Unternehmen oder Organisationen nach Anhang 7 befinden, sind gesperrt.
 
-<sup>2</sup> Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.[^17]
+<sup>1bis</sup> Gelder und wirtschaftliche Ressourcen, die sich am 8. Juni 2012 im Eigentum oder unter der Kontrolle der Unternehmen oder Organisationen nach Anhang 7*a* sowie ausserhalb Syriens befanden, sind gesperrt.[^15]
+
+<sup>2</sup> Es ist verboten, natürlichen Personen, Unternehmen und Organisationen nach Absatz 1 Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.[^16]
 
 <sup>2bis</sup>
 
 Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder die Bereitstellung von Geldern oder wirtschaftlichen Ressourcen erforderlich ist:
 
 - a. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten; oder
-- b. zur Ausübung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^18]
+- b. zur Ausübung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^17]
 
-<sup>2ter</sup> Das SECO kann Ausnahmen von den Verboten nach Absatz 2 bewilligen, um die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung in Syrien zu ermöglichen.[^19]
+<sup>2ter</sup> Das SECO kann Ausnahmen von den Verboten nach Absatz 2 bewilligen, um die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung in Syrien zu ermöglichen.[^18]
 
 <sup>2quater</sup>
 
@@ -218,7 +159,7 @@ Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder die 
 - b. internationale Organisationen;
 - c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
 - d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
-- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d und in Absatz 2<sup>bis</sup> genannten Organisationen, soweit sie in dieser Eigenschaft handeln.[^20]
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d und in Absatz 2<sup>bis</sup> genannten Organisationen, soweit sie in dieser Eigenschaft handeln.[^19]
 
 <sup>3</sup>
 
@@ -228,23 +169,17 @@ Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermög
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind; oder
 - d. Wahrung schweizerischer Interessen;
-- e.[^21]
+- e.[^20]
   finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7 aufgeführt sind und die in der Schweiz:
   - 1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
   - 2. in der akademischen Forschung tätig sind;
-- f.[^22] Verwendung für humanitäre Zwecke;
-- g.[^23] Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
-- h.[^24] Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
+- f.[^21] Verwendung für humanitäre Zwecke;
+- g.[^22] Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
+- h.[^23] Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
 
-<sup>4</sup>
+<sup>4</sup> ... [^24]
 
-Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Ressourcen der syrischen Zentralbank oder von gesperrten Geldern und wirtschaftlichen Ressourcen, die von der syrischen Zentralbank gehalten werden, oder die Bereitstellung von Geldern und wirtschaftlichen Ressourcen für die syrische Zentralbank ausnahmsweise bewilligen für:
-
-- a. die Versorgung von Kredit- und Finanzinstituten mit Liquidität für die Finanzierung von Handelsgeschäften;
-- b. die Bedienung von Handelskrediten;
-- c. die Erfüllung von Handelsverträgen, sofern die Zahlung nicht zu einer nach dieser Verordnung verbotenen Aktivität beiträgt.
-
-<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 2<sup>ter</sup>, 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD).[^25]
+<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 2<sup>ter</sup> und 3 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements.[^25]
 
 ###### Art. 11 Verbote betreffend die Europäische Investitionsbank
 
@@ -289,7 +224,23 @@ Syrischen Banken ist es verboten:
 - a. eine Vertretung zu eröffnen oder eine Zweigniederlassung oder Tochtergesellschaft zu gründen;
 - b. eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
 
-###### Art. 13a[^27] Ausnahmen zu humanitären Zwecken
+<sup>3</sup>
+
+Die Verbote nach den Absätzen 1 und 2 gelten nicht:
+
+- a. für Tätigkeiten, einschliesslich Hilfstätigkeiten, die zum Zweck der Unterstützung der syrischen Bevölkerung im Hinblick auf die rasche Erbringung humanitärer Hilfe oder die Unterstützung anderer Tätigkeiten zur Deckung grundlegender menschlicher Bedürfnisse, die Bereitstellung grundlegender Dienstleistungen oder andere zivile Zwecke durchgeführt werden;
+- b. für Tätigkeiten, einschliesslich Hilfstätigkeiten, die zum Zweck der Unterstützung der syrischen Bevölkerung im Hinblick auf den Wiederaufbau, die Stabilisierung, die Wiederherstellung der Wirtschaftstätigkeit, den Aufbau von Institutionen, die Bereitstellung grundlegender Dienstleistungen oder andere zivile Zwecke durchgeführt werden;
+- c.
+  für Tätigkeiten, die in Verbindung mit Folgendem durchgeführt werden:
+  - 1. Einfuhr von Rohöl oder Erdölprodukten aus Syrien, Kauf von Rohöl oder Erdölprodukten aus Syrien oder Transport von Rohöl oder Erdölprodukten aus Syrien,
+  - 2. Beteiligung am Bau oder an der Einrichtung von neuen Kraftwerken zur Stromerzeugung in Syrien,
+  - 3. Gründung eines Joint Ventures mit syrischen Personen, Organisationen oder Einrichtungen, die an der Exploration, Förderung oder Raffination von Rohöl oder dem Bau oder der Einrichtung von neuen Kraftwerken zur Stromerzeugung in Syrien beteiligt sind, Gewährung von Darlehen an diese Personen, Organisationen oder Einrichtungen oder Erwerb oder Ausweitung von Beteiligungen an diesen Personen, Organisationen oder Einrichtungen,
+  - 4. Verkauf, Durchfuhr oder Ausfuhr von Flugturbinenkraftstoffen und Kraftstoffzusätzen an Personen in Syrien oder zur Verwendung in Syrien,
+  - 5. Gewährung des Zugangs zu Schweizer Flughäfen für reine Frachtflüge, die von syrischen Luftverkehrsunternehmen durchgeführt werden,
+  - 6. Ausfuhr von auf die syrische Landeswährung lautenden neuen Banknoten und Münzen an die syrische Zentralbank, und
+  - 7. jegliche technische Hilfe, Vermittlungsdienste, Finanzmittel und finanzielle Unterstützung im Zusammenhang mit den Tätigkeiten nach den Ziffern 1–6.[^27]
+
+###### Art. 13a[^28] Ausnahmen zu humanitären Zwecken
 
 Das SECO kann zur Erfüllung humanitärer Zwecke nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Artikeln <br>12–13 bewilligen.
 
@@ -312,20 +263,14 @@ Es ist verboten, Versicherungen und Rückversicherungen abzuschliessen, zu verl�
 
 # 4. Abschnitt: Weitere Beschränkungen
 
-###### Art. 15[^28] Verbote betreffend den Luftverkehr
+###### Art. 15[^29]
 
-<sup>1</sup> Schweizer Flughäfen sind für alle von der Syrian Arab Airlines durchgeführten Flüge gesperrt.
-
-<sup>2</sup> Sie sind zudem für alle von syrischen Luftverkehrsunternehmen durchgeführten Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
-
-<sup>3</sup> Flüge zu humanitären Zwecken sind gestattet.
-
-###### Art. 16[^29] Verbot der Erfüllung bestimmter Forderungen
+###### Art. 16[^30] Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen:
 
 - a. der Regierung Syriens;
-- b. von in Anhang 7 aufgeführten Personen, Unternehmen und Organisationen;
+- b.[^31] von in den Anhängen 7 oder 7*a* aufgeführten natürlichen Personen, Unternehmen und Organisationen;
 - c. von natürlichen Personen, Unternehmen und Organisationen in Syrien;
 - d. von natürlichen Personen, Unternehmen und Organisationen, die im Auftrag oder zugunsten der syrischen Regierung oder von unter den Buchstaben b und c erwähnten Personen, Unternehmen und Organisationen handeln.
 
@@ -335,7 +280,7 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM)[^30] kann Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM)[^32] kann Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Syrien; oder
@@ -343,7 +288,7 @@ Das Staatssekretariat für Migration (SEM)[^30] kann Ausnahmen gewähren:
 
 # 5. Abschnitt: Vollzug und Strafbestimmungen
 
-###### Art. 18[^31] Kontrolle und Vollzug
+###### Art. 18[^33] Kontrolle und Vollzug
 
 <sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 2–9, 10–14 und 16.
 
@@ -353,13 +298,13 @@ Das Staatssekretariat für Migration (SEM)[^30] kann Ausnahmen gewähren:
 
 <sup>4</sup> Das Bundesamt für Kultur überwacht den Vollzug der Zwangsmassnahmen nach Artikel 9*a*.
 
-<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^32].
+<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^34].
 
 <sup>6</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
 ###### Art. 19 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^33]
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 10 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.[^35]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.
 
@@ -371,15 +316,15 @@ Das Staatssekretariat für Migration (SEM)[^30] kann Ausnahmen gewähren:
 
 <sup>3</sup> Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^34]
+# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^36]
 
-###### Art. 20a[^35] Veröffentlichung
+###### Art. 20a[^37] Veröffentlichung
 
-Der Inhalt von Anhang 7 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Der Inhalt der Anhänge 7 und 7*a* wird in der Amtlichen Sammlung des Bundesrechts (AS) und in der Systematischen Sammlung des Bundesrechts (SR) nur durch Verweis veröffentlicht.
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 2011[^36] über Massnahmen gegenüber Syrien wird aufgehoben.
+Die Verordnung vom 18. Mai 2011[^38] über Massnahmen gegenüber Syrien wird aufgehoben.
 
 ###### Art. 22 Inkrafttreten
 
@@ -391,7 +336,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^37] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^38] (GKV)[^39] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^39] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^40] (GKV)[^41] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -481,238 +426,7 @@ Anhang 1a
 |---|---|---|
 | IX.B.001 | Technologie, einschliesslich Software*,* die für die Entwicklung, Herstellung oder Verwendung der in den Teilen 1 und 2 aufgeführten Artikel unverzichtbar ist |  |
 
-Anhang 2
-
-(Art. 3 Abs. 1)
-
-# Erdöl und Erdölprodukte
-
-| Zolltarif-Nr. | Bezeichnung |
-|---|---|
-| 2709 | Erdöle oder Öle aus bituminösen Mineralien, roh |
-| 2710 | Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle; anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden; Ölabfälle |
-| 2712 | Vaselin; Paraffin, mikrokristallines Erdölwachs, «slack wax», Ozokerit, Montanwachs, Torfwachs, andere Mineralwachse und ähnliche, durch Synthese oder andere Verfahren gewonnene Erzeugnisse, auch gefärbt |
-| 2713 | Petrolkoks, Bitumen aus Erdöl und andere Rückstände aus Erdölen oder Ölen aus bituminösen Mineralien |
-| 2714 | Naturbitumen und Naturasphalt; bituminöse Schiefer und Sande; Asphaltite und Asphaltgesteine |
-| 2715.0000 | Bituminöse Mischungen auf der Grundlage von Naturasphalt oder Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphaltmastix, Verschnittbitumen) |
-
-Anhang 3
-
-(Art. 4 Abs. 1)
-
-# Ausrüstung und Technologie gemäss Artikel 4
-
-## Allgemeine Hinweise
-
-1. Der Zweck der in diesem Anhang genannten Verbote darf nicht dadurch unterlaufen werden, dass nicht verbotene Güter (einschliesslich Anlagen) mit einem oder mehreren verbotenen Bestandteilen ausgeführt werden, wenn der (die) verbotene(n) Bestandteil(e) ein Hauptelement des Ausfuhrgutes ist (sind) und leicht entfernt oder für andere Zwecke verwendet werden kann (können).
-
-Anmerkung: Bei der Beurteilung der Frage, ob der (die) verbotene(n) Bestandteil(e) ein Hauptelement bildet (bilden), müssen Menge, Wert und eingesetztes technologisches Know-how sowie andere besondere Umstände berücksichtigt werden, die den (die) verbotenen Bestandteil(e) zu einem Hauptelement machen könnten.
-
-2. Die in diesem Anhang erfassten Güter umfassen sowohl neue als auch gebrauchte Güter.
-
-3. Definitionen der Begriffe, die in «einfachen Anführungszeichen» stehen, finden sich in einer technischen Anmerkung zu dem jeweiligen Gut.
-
-## Allgemeine Technologie-Anmerkung (ATA)
-
-1. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von verbotenen Gütern «unverzichtbar» ist, unterliegt auch dann dem Verbot, wenn sie für nicht verbotene Güter einsetzbar ist.
-
-2. Nicht verboten ist «Technologie», die das unbedingt erforderliche Minimum für Aufbau, Betrieb, Wartung (Überprüfung) und Reparatur derjenigen Güter darstellt, die nicht verboten sind oder für die eine Ausfuhrgenehmigung nach dieser Verordnung erteilt wurde.
-
-3. Die Verbote hinsichtlich der Weitergabe von «Technologie» gelten weder für «allgemein zugängliche» Informationen, «wissenschaftliche Grundlagenforschung» noch für die für Patentanmeldungen erforderlichen Mindestinformationen.
-
-## 1. Exploration und Förderung von Erdöl und Erdgas
-
-### 1. A. Ausrüstung
-
-1. Geophysikalische Prospektionsausrüstung, -fahrzeuge, -wasserfahrzeuge und ‑flugzeuge, besonders konstruiert oder angepasst für die Erhebung von Daten für die Erdöl- und Erdgasexploration, sowie besonders konstruierte Bestandteile hierfür.
-
-2. Sensoren, besonders konstruiert zur Durchführung von Arbeiten in Erdgas- und Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvorgangs, sowie zugehörige Ausrüstung, besonders konstruiert zur Erhebung und Speicherung der von diesen Sensoren übermittelten Daten.
-
-3. Bohrausrüstung, ausgelegt für Gesteinsbohrungen speziell zur Exploration oder zur Förderung von Erdöl, Erdgas und anderen natürlich vorkommenden Kohlenwasserstoffen.
-
-4. Bohrköpfe, Gestänge, Schwerstangen, Zentrierungsvorrichtungen und andere Ausrüstung, besonders konstruiert zur Verwendung in und mit Bohrausrüstung für Erdöl- und Erdgasbohrlöcher.
-
-5. Ventilaufbauten, «Blowout-Preventer» und «Eruptionskreuze» und besonders konstruierte Bestandteile hierfür, die den «API- und ISO-Spezifikationen» für den Einsatz in Erdöl- und Erdgasbohrlöchern entsprechen.
-
-Technische Anmerkungen:
-
-- *a)* *Ein «Blowout-Preventer» ist ein Gerät, das in der Regel während der Bohrungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem Meeresboden), um das unkontrollierte Ausströmen von Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.*
-- *b)* *Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird, um den Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigstellung und nach dem Beginn der Erdöl- und/oder Erdgasförderung zu kontrollieren.*
-- *c)* *Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des American Petroleum Institute und/oder die ISO-Normen 10423 und 13533 für Blowout-Preventer, Bohrlochkopf- und Eruptions* *kreuz-Ausrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.*
-
-6. Bohr- und Förderinseln für Erdöl und Erdgas.
-
-7. Wasserfahrzeuge und Schuten mit eingebauter Bohr- und/oder Rohölverarbeitungsausrüstung zur Verwendung bei der Förderung von Erdöl, Erdgas und anderen natürlich vorkommenden brennbaren Stoffen.
-
-8. Flüssigkeits-/Gasabscheider nach der API-Spezifikation 12J, besonders konstruiert zur Verarbeitung des aus einem Bohrloch geförderten Erdöls oder Erdgases durch Abscheiden von Wasser und Gas aus dem flüssigen Rohöl.
-
-9. Gaskompressoren mit einem Auslegungsdruck von 40 bar (PN 40 und/oder ANSI 300) oder mehr und einer Saugkapazität grösser/gleich 300.000 Nm3/h für die Erstverarbeitung und Beförderung von Erdgas, mit Ausnahme von Gaskompressoren für Erdgastankstellen (Tankstellen für komprimiertes Erdgas/CNG), sowie besonders konstruierte Bestandteile hierfür.
-
-10. Steuerungsausrüstung für die Unterwasserproduktion und deren Bestandteile, die den *«*API- und ISO-Spezifikationen*»* für die Verwendung in Erdöl- und Erdgasbohrlöchern entsprechen.
-
-Technische Anmerkung:
-
-Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die Spezifikation 17 F des American Petroleum Institute und/oder die ISO-Norm 13268 für Steuersysteme für die Unterwasser-Produktion.
-
-11. Pumpen, in der Regel Hochleistungs- und Hochdruckpumpen (mit einer Förderleistung von mehr als 0,3 m 3 /min und/oder mit einem Druck von mehr als 40 bar), besonders konstruiert zum Einpumpen von Bohrschlämmen und/oder Zement in Erdöl- und Erdgasbohrlöcher.
-
-### 1. B. Prüf- und Inspektionsgeräte
-
-1. Ausrüstung, besonders konstruiert zur Probenentnahme, Prüfung und Analyse der Eigenschaften von Bohrschlämmen, Bohrlochzementen und anderen speziell zur Verwendung in Erdöl- und Erdgasbohrlöchern ausgelegten und/ oder formulierten Materialien.
-
-2. Ausrüstung, besonders konstruiert zur Probeentnahme, Prüfung und Analyse der Eigenschaften von Gesteinsproben, Flüssigkeits- und Gasproben und anderen Materialien, die einem Erdöl- und/oder Erdgasbohrloch während oder nach der Bohrung oder den damit verbundenen Erstverarbeitungsanlagen entnommen werden.
-
-3. Ausrüstung, besonders konstruiert zur Erhebung und Auswertung von Daten über die physikalischen und mechanischen Bedingungen eines Erdöl- und/oder Erdgasbohrlochs und zur Bestimmung der Eigenschaften der Gesteins- und Lagerstättenformation.
-
-### 1. C. Materialien
-
-1. Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie zur Schmierung und Kühlung der Bohrausrüstung im Bohrloch.
-
-2. Zemente und andere Werkstoffe nach *«*API- und ISO-Spezifikationen*»* zur Verwendung in Erdöl- und Erdgasbohrlöchern.
-
-Technische Anmerkung:
-
-Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die Spezifikation 10A des American Petroleum Institute oder die ISO-Norm 10426 für Zemente und Materialien für die Zementation von Erdöl- und Erdgasbohrlöchern.
-
-3. Korrosionshemmer, Mittel zur Emulsionsbehandlung, Entschäumer und andere Chemikalien, besonders formuliert zur Verwendung bei Ölbohrungen und bei der Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch gefördertem Rohöl
-
-### 1. D. Software
-
-1. «Software», besonders entwickelt zur Erfassung und Auswertung von Daten aus seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersuchungen zur Feststellung der Prospektivität in Bezug auf Erdöl- oder Erdgasvorkommen.
-
-2. «Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von Daten aus Bohrung und Förderung zum Zwecke der Bewertung der physischen Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
-
-3. «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und ‑verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
-
-### 1. E. Technologie
-
-1. Für die «Entwicklung», «Herstellung» und «Verwendung» der von den Nummern 1.A.01 bis 1.A.11 erfassten Ausrüstung «unverzichtbare» «Technologie».
-
-## 2. Raffination von Erdöl und Verflüssigung von Erdgas
-
-### 2. A. Ausrüstung
-
-1. Wärmetauscher wie folgt und besonders konstruierte Bestandteile hierfür:
-
-- a) Plattenwärmetauscher mit einem Verhältnis Oberfläche zu Volumen grösser als 500 m<sup>2</sup>/m<sup>3</sup>, besonders konstruiert zur Vorkühlung von Erdgas;
-- b) Spiralwärmetauscher, besonders konstruiert zur Verflüssigung oder Unterkühlung von Erdgas.
-
-2. Kryopumpen zur Beförderung von Medien bei einer Temperatur unter – 120 °C mit einer Förderkapazität von 500 m<sup>3</sup>/h sowie besonders konstruierte Bestandteile hierfür.
-
-3. *«*Coldbox*»* und *«*Coldbox*»*-Ausrüstung, nicht erfasst von Unternummer 2.A.1.
-
-Technische Anmerkung:
-
-«Coldbox-Ausrüstung» bezieht sich auf eine für Erdgasverflüssigungsanlagen besonders ausgelegte Konstruktion, die in der Prozessphase der Verflüssigung verwendet wird. Die «Coldbox» besteht aus Wärmetauschern, Rohrleitungen, sonstigen Instrumenten und thermischen Isolatoren. Die Temperatur innerhalb der «Coldbox» liegt unter –120 °C (Voraussetzung für die Kondensation von Erdgas). Funktion der «Coldbox» ist die thermische Isolierung der oben beschriebenen Ausrüstung.
-
-4. Ausrüstungen für Verschiffungsterminals für verflüssigte Gase mit einer Temperatur unter –120 °C und besonders konstruierte Bestandteile hierfür.
-
-5. Flexible und starre Leitungen mit einem Durchmesser grösser als 50 mm für die Beförderung von Medien mit einer Temperatur unter –120 °C.
-
-6. Besonders für den Transport von verflüssigtem Erdgas konstruierte Seeschiffe.
-
-7. Elektrostatische Entsalzungsanlagen, besonders konstruiert zur Entfernung von Verunreinigungen wie Salz, Feststoffen und Wasser aus Rohöl, sowie besonders konstruierte Bestandteile hierfür.
-
-8. Sämtliche Crackanlagen, einschliesslich Hydrocrackanlagen, und Kokereien, besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
-
-9. Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin, Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
-
-10. Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile hierfür.
-
-11. Raffinerien zur C5-C6-Isomerisierung und Raffinerien zur Alkylierung von leichten Olefinen zwecks Verbesserung des Oktanindex von Kohlenwasserstoffschnitten.
-
-12. Pumpen, besonders konstruiert zur Beförderung von Rohöl und Kraftstoffen mit einer Förderleistung von 50 m<sup>3</sup>/h oder mehr sowie besonders konstruierte Bestandteile hierfür.
-
-13. Rohrleitungen mit einem Aussendurchmesser von 0,2 m oder mehr aus einem der folgenden Materialien:
-
-- a) Edelstahl mit einem Chromgehalt von 23 Gew.-% oder mehr;
-- b) Edelstahl und Nickellegierungen mit einem *«*PREN*»*-Wert (*«*Pitting-Resistance-Equivalent Number*»*) über 33.
-
-Technische Anmerkung:
-
-Der «PREN»-Wert («Pitting Resistance Equivalent Number») ist ein Messwert für die Widerstandsfähigkeit von Edelstählen und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigkeit von Edelstählen und Nickellegierungen hängt hauptsächlich von deren Zusammensetzung (in erster Linie Chrom, Molybdän und Stickstoff) ab. Die Formel zur Berechnung des PREN-Werts lautet: PRE = Cr + 3,3 % Mo + 30 % N
-
-14. «Molche» und besonders konstruierte Bestandteile hierfür.
-
-Technische Anmerkung:
-
-«Molche» werden typischerweise zur internen Reinigung oder Inspektion von Rohrleitungen (Korrosionszustand oder Rissbildung) eingesetzt, wobei sie vom Flüssigkeitsstrom fortbewegt werden.
-
-15. Molchstart- und Molchempfangsvorrichtungen zum Einbringen bzw. Entnehmen von Molchen.
-
-16. Lagerbehälter für Rohöl und Kraftstoffe mit einem Fassungsvermögen von mehr als 1000 m<sup>3</sup> (1 000 000 Liter) wie folgt sowie besonders konstruierte Bestandteile hierfür:
-
-- a) Festdachtanks;
-- b) Schwimmdachtanks.
-
-17. Flexible Unterwasser-Rohrleitungen mit einem Durchmesser grösser als 50 mm, besonders konstruiert zur Beförderung von Kohlenwasserstoffen und Injektionsflüssigkeiten, Wasser oder Gas.
-
-18. Flexible Hochdruck-Rohrleitungen für Über- und Unterwasseranwendungen.
-
-19. Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders konstruierte Bestandteile hierfür.
-
-### 2. B. Prüf- und Inspektionsgeräte
-
-1. Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
-
-2. Schnittstellen-Kontrollsysteme, besonders konstruiert zur Kontrolle und Optimierung der Entsalzung.
-
-### 2. C. Materialien
-
-1. Diethylenglykol (CAS 111-46-6), Triethylenglykol (CAS 112-27-6).
-
-2. N-Methylpyrrolidon (CAS 872-50-4), Sulfolan (CAS 126-33-0).
-
-3. Zeolithe, natürlichen oder synthetischen Ursprungs, besonders ausgelegt zum flüssigen katalytischen Cracken oder zur Reinigung und/oder Dehydratisierung von Gasen einschliesslich Erdgasen.
-
-4. Katalysatoren zum Cracken und Umwandeln von Kohlenwasserstoffen wie folgt:
-
-- a) Einzelmetalle (Platin-Gruppe) auf Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Reformieren;
-- b) Metallgemische (Platin in Kombination mit anderen Edelmetallen) auf Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Reformieren;
-- c) Kobalt/Molybdän- und Nickel/Molybdän-Katalysatoren auf Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Entschwefeln;
-- d) Palladium-, Nickel-, Chrom- oder Wolfram-Katalysatoren auf Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Hydrocracking.
-
-5. Benzinzusätze, besonders formuliert zur Erhöhung der Oktanzahl von Benzin.
-
-Anmerkung:
-
-Dazu zählen Ethyl-Tert-Butylether (ETBE) (CAS 637-92-3) und Methyl-Tert-Butylether (MTBE) (CAS 1634-04-4).
-
-### 2. D. Software
-
-1. «Software», besonders entwickelt zur «Verwendung» in Erdgasverflüssigungsanlagen oder bestimmten Untereinheiten solcher Anlagen.
-
-2. «Software», besonders entwickelt zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdölraffinerien (einschliesslich deren Untereinheiten).
-
-### 2. E. Technologie
-
-1. «Technologie» zur Aufbereitung und Reinigung von Roh-Erdgas (Dehydratisierung, Gasaufbereitung, Beseitigung von Verunreinigungen).
-
-2. «Technologie» zur Verflüssigung von Erdgas, einschliesslich der zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdgasverflüssigungsanlagen unverzichtbaren «Technologie».
-
-3. «Technologie» zur Verschiffung von verflüssigtem Erdgas.
-
-4. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
-
-5. «Technologie» zur Lagerung von Rohöl und Kraftstoffen.
-
-6. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von Raffinerien «unverzichtbar» ist, wie etwa:
-
-- 6.1. «Technologie» zur Umwandlung leichter Olefine in Benzin,
-- 6.2. Technologie zum katalytischen Reformieren und zur Isomerisierung,
-- 6.3. Technologie zum katalytischen und thermischen Cracken.
-
-Anhang 4
-
-(Art. 5 Abs. 3 und 4)
-
-# Ausrüstung und Technologie zur Verwendung für den Bau oder zur Einrichtung von neuen Kraftwerken zur Stromerzeugung
-
-| Zolltarif-Nr. | Bezeichnung |
-|---|---|
-| 8406 81 | Dampfturbinen mit einer Leistung von mehr als 40 MW |
-| 8411 82 | Gasturbinen mit einer Leistung von mehr als 5000 kW |
-| ex 8501 | Alle Elektromotoren und elektrischen Generatoren mit einer Leistung von mehr als 3 MW oder 5000 kVA |
+Anhänge 2–4
 
 Anhang 5
 
@@ -780,9 +494,15 @@ Anhang 6
 
 Anhang 7
 
-(Art. 10 Abs. 1 und 17 Abs. 1)
+(Art. 10 Abs. 1 und 3 Bst. e, 16 Bst. b sowie 17 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^40]
+# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1 richten, sowie natürliche Personen mit Ein- und Durchreiseverbot<sup>[^42]</sup>
+
+Anhang 7a
+
+(Art. 10 Abs. 1<sup>bis</sup> und 16 Bst. b)
+
+# Unternehmen und Organisationen, gegen die sich die Finanzsanktionen nach Artikel 10 Absatz 1<sup>bis</sup> richten<sup>[^43]</sup>
 
 Anhang 8
 
@@ -857,23 +577,6 @@ Als Kulturgüter im Sinne von Artikel 9a gelten insbesondere:
 
 Anhang 10
 
-(Art. 4*a*)
-
-# Flugturbinenkraftstoffe und Kraftstoffzusätze
-
-| Ziff. | Zolltarifnummer | Beschreibung |
-|---|---|---|
-| 1 | 2710 12 11 2710 19 11 | Flugturbinenkraftstoff (ausser Kerosin):– leichter Flugturbinenkraftstoff (Leichtöle);– anderer Flugturbinenkraftstoff als Kerosin (mittelschwere Öle). |
-| 2 | 2710 19 11 | Flugturbinenkraftstoff auf Petroleumbasis / Kerosin (mittelschwere Öle). |
-| 3 | 2710 20 10 | Mit Biodiesel vermischter Flugturbinenkraftstoff auf Petroleumbasis (mit einem Gehalt an Erdöl oder Öl aus bituminösen Mineralien von mindestens 70 GHT). |
-| 4 | 3811 21 00 3811 29 00 3811 90 90 | Antioxidationsmittel Antioxidationsmittel, die in Kraftstoffzusätzen für Schmieröle verwendet werden:– Erdöl enthaltend;– andere Antioxidationsmittel; Antioxidationsmittel für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-| 5 | 3811 21 00 3811 29 00 3811 90 90 | Antistatika-Kraftstoffzusätze Antistatika-Kraftstoffzusätze für Schmieröle:– Erdöl enthaltend;– andere; Antistatika-Kraftstoffzusätze für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-| 6 | 3811 21 00 3811 29 00 3811 90 90 | Metallschutzmittel Metallschutzmittel für Schmieröle:– Erdöl enthaltend;– andere; Metallschutzmittel für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-| 7 | 3811 21 00 3811 29 00 3811 90 90 | Biozid-Kraftstoffzusätze Biozid-Kraftstoffzusätze für Schmieröle:– Erdöl enthaltend;– andere; Biozid-Kraftstoffzusätze für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-| 8 | <br> 3811 21 00 3811 29 00 3811 90 90 | Kraftstoffzusätze zur Thermostabilitätsverbesserung Kraftstoffzusätze zur Thermostabilitätsverbesserung für Schmieröle:– Erdöle enthaltend;– andere; Thermostabilitätsverbesserer für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-| 9 | 3811 21 00 3811 29 00 3811 90 90 | Korrosionsschutzmittel Korrosionsschutzmittel für Schmieröle:– Erdöl enthaltend;– andere; Korrosionsschutzmittel für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-| 10 | <br> <br> 3811 21 00 3811 29 00 3811 90 90 | Frostschutzmittel für Treibstoffanlagen (Fuel System Icing Inhibitors) Frostschutzmittel für Treibstoffanlagen zur Verwendung in Schmierölen:– Erdöl enthaltend;– andere; Frostschutzmittel für Treibstoffanlagen für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten. |
-
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^3]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
@@ -881,36 +584,39 @@ Anhang 10
 [^5]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
 [^6]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^7]: Eingefügt durch Ziff. I der V vom 1. Juni 2018, in Kraft seit 1. Juni 2018 um 18.00 Uhr (AS 2018 2231).
-[^8]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
-[^9]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017 (AS 2017 705).
-[^10]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^11]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^12]: Eingefügt durch Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
-[^13]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
-[^14]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^15]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^16]: Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015 (AS 2015 1219).
-[^17]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
-[^18]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019 (AS 2019 3429). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
-[^19]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
-[^20]: Eingefügt durch Ziff. I der V vom 10. März 2023, in Kraft vom 10. März 2023 um 18.00 Uhr bis zum 11. Sept. 2023, verlängert bis zum 11. März 2024 und verlängert bis zum 12. Sept. 2024 (AS 2023 118, 476; 2024 88), ab 13. Sept. 2024 unbefristet in Kraft (AS 2024 483).
-[^21]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
+[^8]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^9]: Eingefügt durch Ziff. I der V vom 11. Febr. 2015 (AS 2015 639). Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^10]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^11]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^12]: Eingefügt durch Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^13]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^14]: Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015 (AS 2015 1219).
+[^15]: Eingefügt durch Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^16]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^17]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019 (AS 2019 3429). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^18]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^19]: Eingefügt durch Ziff. I der V vom 10. März 2023, in Kraft vom 10. März 2023 um 18.00 Uhr bis zum 11. Sept. 2023, verlängert bis zum 11. März 2024 und verlängert bis zum 12. Sept. 2024 (AS 2023 118, 476; 2024 88), ab 13. Sept. 2024 unbefristet in Kraft (AS 2024 483).
+[^20]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
+[^21]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^22]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^23]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^24]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^25]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^24]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^25]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
 [^26]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^27]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^28]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
-[^29]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
-[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^31]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^33]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
-[^34]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^35]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^36]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^37]: SR 514.511
-[^38]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^39]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^40]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/757 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^27]: Eingefügt durch Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^28]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^29]: Aufgehoben durch Ziff. I der V vom 7. März 2025, mit Wirkung seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^30]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
+[^31]: Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^33]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^35]: Die Berichtigung vom 15. März 2024 betrifft nur den italienischen Text (AS 2024 107).
+[^36]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^37]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 7. März 2025 um 18.00 Uhr (AS 2025 156).
+[^38]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^39]: SR 514.511
+[^40]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^41]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^42]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/156 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^43]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/156 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
