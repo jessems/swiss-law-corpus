@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2024-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20241210/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20241210-it-xml-2.xml"
+version: "2025-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20250307/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20250307-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 10 dicembre 2024)
+dell’8 giugno 2012 (Stato 7 marzo 2025)
 
 Il Consiglio federale svizzero,
 
@@ -82,72 +82,11 @@ Sottostanno all’obbligo di autorizzazione:
 
 <sup>4</sup> La SECO rilascia le autorizzazioni di cui al capoverso 1 d’intesa con i competenti uffici del DFAE e del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS).
 
-###### Art. 3 Divieti concernenti il petrolio e i prodotti petroliferi
+###### Art. 3 e 4[^8]
 
-<sup>1</sup>
+###### Art. 4a[^9]
 
-Per quanto concerne il petrolio e i prodotti petroliferi di cui all’allegato 2, sono vietati:
-
-- a. l’importazione o il trasporto, qualora tali prodotti siano originari della Siria o siano stati esportati dalla Siria;
-- b. l’acquisto, qualora si trovino in Siria o siano originari della Siria;
-
-<sup>2</sup> È vietato mettere a disposizione direttamente o indirettamente mezzi finanziari o fornire sostegno finanziario, inclusi derivati, assicurazioni o riassicurazioni, concernenti le attività di cui al capoverso 1.
-
-<sup>3</sup>
-
-I divieti di cui ai capoversi 1 e 2 non si applicano:
-
-- a. all’acquisto di petrolio e prodotti petroliferi esportati dalla Siria prima del 24 settembre 2011;
-- b.[^8]
-  all’acquisto e al trasporto di prodotti petroliferi per:
-  - 1. svolgere attività umanitarie o di sostegno alla popolazione civile in Siria per il tramite di servizi pubblici o imprese e organizzazioni che ricevono contributi federali per svolgere attività umanitarie o di sostegno alla popolazione civile,
-  - 2. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e adempiere missioni ufficiali della Confederazione.[^9]
-
-<sup>4</sup> È vietato concedere prestiti o crediti a persone od organizzazioni siriane che partecipano alla prospezione, all’estrazione o alla raffinazione di petrolio. Il divieto non si applica ai contratti conclusi prima del 1° ottobre 2011.
-
-<sup>5</sup> È vietato acquisire o aumentare partecipazioni in persone fisiche od organizzazioni siriane che partecipano ad attività di cui al capoverso 4 e costituire joint venture con esse. Il divieto non si applica ai contratti conclusi prima del 1° ottobre 2011.
-
-<sup>6</sup> La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a scopi umanitari ai divieti di cui ai capoversi 1, 2, 4 e 5.[^10]
-
-###### Art. 4 Divieti concernenti le attrezzature e le tecnologie per lo sfruttamento e la produzione di petrolio e gas naturale, il raffinamento di petrolio e la liquefazione di gas naturale
-
-<sup>1</sup> È vietato vendere, fornire, trasferire o esportare, direttamente o indirettamente, le attrezzature o le tecnologie elencate nell’allegato 3 a qualsiasi persona, entità o organismo siriani, o per un uso in Siria.
-
-<sup>2</sup> È vietato fornire assistenza tecnica o servizi di intermediazione relativi alle attrezzature e tecnologie elencate di cui al capoverso 1.
-
-<sup>3</sup> La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 per rispettare i contratti esistenti o adempiere a scopi umanitari.[^11]
-
-###### Art. 4a[^12] Divieti concernenti carboturbi e additivi per carburanti
-
-<sup>1</sup> È vietato vendere, fornire, trasferire o esportare carboturbi e additivi per carburanti elencati nell’allegato 10 a qualsiasi persona o organismo in Siria o per un uso in Siria.
-
-<sup>2</sup> È vietato, in relazione alle attività di cui al capoverso 1, erogare servizi di intermediazione nonché fornire direttamente o indirettamente finanziamenti o assistenza finanziaria, compresi i prodotti finanziari derivati, nonché assicurazioni e riassicurazioni.
-
-<sup>3</sup>
-
-I divieti di cui ai capoversi 1 e 2 non si applicano ai prodotti di cui ai numeri 1–8 dell’allegato 10 che:
-
-- a. vengono utilizzati da aeromobili civili non siriani in Siria per il proseguimento del volo;
-- b. vengono utilizzati da compagnie aeree siriane per operazioni di evacuazione.
-
-<sup>4</sup> Per scopi umanitari o per operazioni di evacuazione la SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 per i prodotti di cui ai numeri 1 – 8 dell’allegato 10.
-
-###### Art. 5 Divieti concernenti la produzione di energia elettrica
-
-<sup>1</sup> È vietato concedere prestiti o crediti finanziari nonché fornire assistenza tecnica e finanziaria a qualsiasi persona, entità o organismo siriani che partecipa alla costruzione di nuove centrali per la produzione di energia elettrica.
-
-<sup>2</sup> È vietato acquisire o aumentare partecipazioni a imprese siriane attive nella costruzione di nuove centrali per la produzione di energia elettrica in Siria e costituire joint venture con esse.
-
-<sup>3</sup> Sono vietati l’acquisto, la fornitura, l’esportazione e il transito di attrezzature e tecnologia utilizzate, di cui all’allegato 4, per la costruzione o l’installazione di nuove centrali di produzione di energia elettrica in Siria.
-
-<sup>4</sup> È vietato fornire aiuti tecnici e finanziari, nonché mettere a disposizione assicurazioni e riassicurazioni in relazione con la vendita, la fornitura, l’esportazione e il transito di attrezzature e tecnologia di cui all’allegato 4.[^13]
-
-<sup>5</sup>
-
-La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe:
-
-- a. ai divieti di cui ai capoversi 2–4 per rispettare i contratti esistenti;
-- b. ai divieti di cui ai capoversi 1–4 per adempiere a scopi umanitari.[^14]
+###### Art. 5[^10]
 
 ###### Art. 6 Divieti concernenti le apparecchiature, la tecnologia e i software a fine di ispezione
 
@@ -159,9 +98,7 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe:
 
 <sup>4</sup> D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
 
-###### Art. 7 Divieti concernenti banconote e monete
-
-È vietato fornire, vendere o far pervenire in altro modo alla Banca centrale della Siria nuove banconote e monete siriane che sono stampate o coniate in Svizzera e, in tale contesto, fornire aiuti finanziari o assistenza tecnica.
+###### Art. 7[^11]
 
 ###### Art. 8 Divieti concernenti metalli preziosi e diamanti
 
@@ -173,9 +110,11 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe:
 
 ###### Art. 9 Divieti concernenti la fornitura di beni di lusso
 
-Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di lusso di cui all’allegato 8 verso la Siria.
+<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di lusso di cui all’allegato 8 verso la Siria.
 
-###### Art. 9a[^15] Divieti in materia di beni culturali
+<sup>2</sup> Il divieto di cui al capoverso 1 non si applica ai beni destinati all’uso personale di persone fisiche che si spostano dalla Svizzera o dei familiari diretti che le accompagnano, purché tali beni siano di loro proprietà.[^12]
+
+###### Art. 9a[^13] Divieti in materia di beni culturali
 
 <sup>1</sup>
 
@@ -190,7 +129,7 @@ Sono vietati l’importazione, l’esportazione, il transito, la vendita, la dis
 
 Il divieto di cui al capoverso 1 non si applica se si può dimostrare che:
 
-- a.[^16] i beni culturali sono stati esportati dalla Siria prima del 15 marzo 2011;
+- a.[^14] i beni culturali sono stati esportati dalla Siria prima del 15 marzo 2011;
 - b. i beni culturali vengono restituiti ai legittimi proprietari in Siria in condizioni di sicurezza.
 
 # Sezione 3: Blocco dei valori patrimoniali e divieto di metterli a disposizione
@@ -199,16 +138,18 @@ Il divieto di cui al capoverso 1 non si applica se si può dimostrare che:
 
 <sup>1</sup> Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle imprese o delle organizzazioni menzionate nell’allegato 7.
 
-<sup>2</sup> È vietato traferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostanno al blocco oppure mettere altrimenti a disposizione, direttamente o indirettamente, averi e risorse economiche.[^17]
+<sup>1bis</sup> Gli averi e le risorse economiche di proprietà o sotto il controllo delle imprese e delle organizzazioni menzionate nell’allegato 7*a* che si trovavano al di fuori della Siria in data 8 giugno 2012 sono bloccati.[^15]
+
+<sup>2</sup> È vietato traferire averi alle persone fisiche, alle imprese e alle organizzazioni di cui al capoverso 1 oppure mettere altrimenti a disposizione, direttamente o indirettamente, averi e risorse economiche.[^16]
 
 <sup>2bis</sup>
 
 Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche è necessario per:
 
 - a. svolgere attività umanitarie o di sostegno alla popolazione civile in Siria per il tramite di servizi pubblici o imprese e organizzazioni che ricevono contributi federali per svolgere attività umanitarie o di sostegno alla popolazione civile; oppure
-- b. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e adempiere missioni ufficiali della Confederazione.[^18]
+- b. svolgere attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e adempiere missioni ufficiali della Confederazione.[^17]
 
-<sup>2ter</sup> La SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per permettere lo svolgimento di attività umanitarie o di sostegno alla popolazione civile in Siria.[^19]
+<sup>2ter</sup> La SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per permettere lo svolgimento di attività umanitarie o di sostegno alla popolazione civile in Siria.[^18]
 
 <sup>2quater</sup>
 
@@ -218,7 +159,7 @@ Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi
 - b. organizzazioni internazionali;
 - c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e i membri di tali organizzazioni umanitarie;
 - d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
-- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi degli organismi di cui alle lettere a-d e al capoverso 2<sup>bis</sup> nella misura in cui agiscono in tale veste.[^20]
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi degli organismi di cui alle lettere a-d e al capoverso 2<sup>bis</sup> nella misura in cui agiscono in tale veste.[^19]
 
 <sup>3</sup>
 
@@ -228,23 +169,17 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 - b. rispettare contratti esistenti;
 - c. rispettare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale; oppure
 - d. tutelare interessi svizzeri;
-- e.[^21]
+- e.[^20]
   sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7 che, in Svizzera:
   - 1. seguono una formazione generale o professionale, oppure
   - 2. effettuano attività di ricerca universitaria;
-- f.[^22] utilizzarli a scopi umanitari;
-- g.[^23] distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
-- h.[^24] adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
+- f.[^21] utilizzarli a scopi umanitari;
+- g.[^22] distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
+- h.[^23] adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
 
-<sup>4</sup>
+<sup>4</sup> ...[^24]
 
-La SECO, eccezionalmente, può autorizzare la liberazione di risorse economiche e averi bloccati della Banca centrale della Siria o risorse economiche e averi bloccati da essa detenuti nonché la messa a disposizione di averi e risorse economiche alla Banca centrale della Siria per:
-
-- a. la fornitura di liquidità a istituti di credito e finanziari per il finanziamento di operazioni commerciali;
-- b. l’impiego di crediti commerciali;
-- c. l’adempimento di contratti commerciali, purché il pagamento non contribuisca ad una delle attività proibite dalla presente ordinanza.
-
-<sup>5</sup> La SECO autorizza le attività di cui ai capoversi 2<sup>ter</sup>, 3 e 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF).[^25]
+<sup>5</sup> La SECO autorizza le deroghe di cui ai capoversi 2<sup>ter</sup> e 3 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze.[^25]
 
 ###### Art. 11 Divieti concernenti la Banca Europea d’Investimento
 
@@ -289,7 +224,23 @@ Alle banche siriane è fatto divieto di:
 - a. aprire una rappresentanza o costituire una succursale o una filiale;
 - b. acquisire una partecipazione o un qualsiasi altro diritto di proprietà in una banca.
 
-###### Art. 13a[^27] Deroghe a scopi umanitari
+<sup>3</sup>
+
+I divieti di cui ai capoversi 1 e 2 non si applicano:
+
+- a. alle attività, comprese le attività accessorie, svolte allo scopo di assistere la popolazione siriana tramite l’inoltro tempestivo di assistenza umanitaria o il sostegno di altre attività a sostegno del soddisfacimento dei bisogni umani fondamentali, l’erogazione dei servizi di base o altri scopi civili;
+- b. alle attività, comprese le attività accessorie, svolte allo scopo di assistere la popolazione siriana tramite la ricostruzione, la stabilizzazione, il ripristino dell’attività economica, la creazione di istituzioni, l’erogazione dei servizi di base o altri scopi civili;
+- c.
+  alle attività svolte in relazione con:
+  - 1. l’importazione di petrolio greggio o di prodotti petroliferi dalla Siria, l’acquisto di petrolio greggio o di prodotti petroliferi dalla Siria o il trasporto di petrolio greggio o di prodotti petroliferi dalla Siria,
+  - 2. la partecipazione alla costruzione o all’installazione di nuove centrali per la produzione di energia elettrica in Siria,
+  - 3. la costituzione di una joint venture con persone, entità o organismi siriani attivi nella prospezione, produzione o raffinazione di petrolio greggio o nella costruzione o installazione di nuove centrali elettriche per la produzione di energia elettrica in Siria, la concessione di prestiti a tali persone, entità o organismi oppure l’acquisizione o l’aumento di una partecipazione in tali persone, entità o organismi,
+  - 4. la vendita, il trasferimento o l’esportazione di carburante per aviazione e additivi per tale carburante a persone in Siria o per un uso in Siria,
+  - 5. la fornitura di accesso agli aeroporti svizzeri per voli esclusivamente cargo effettuati da vettori siriani,
+  - 6. l’esportazione alla Banca centrale siriana di banconote e monete siriane di nuovo conio, e
+  - 7. qualsiasi forma di assistenza tecnica, servizi di intermediazione, finanziamenti e assistenza finanziaria associati alle attività di cui ai numeri 1–6.[^27]
+
+###### Art. 13a[^28] Deroghe a scopi umanitari
 
 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a scopi umanitari ai divieti di cui agli articoli 12–13.
 
@@ -312,20 +263,14 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 # Sezione 4: Ulteriori restrizioni
 
-###### Art. 15[^28] Divieti concernenti il traffico aereo
+###### Art. 15[^29]
 
-<sup>1</sup> Gli aeroporti svizzeri sono chiusi a tutti i voli effettuati dalla Syrian Arab Airlines.
-
-<sup>2</sup> Gli aeroporti sono inoltre chiusi a tutti i voli merci effettuati da imprese di trasporti siriane, ad eccezione dei voli misti passeggeri-merci.
-
-<sup>3</sup> Sono permessi i voli a scopi umanitari.
-
-###### Art. 16[^29] Divieto di soddisfare determinati crediti
+###### Art. 16[^30] Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza. Questo divieto si applica ai crediti:
 
 - a. del governo della Siria;
-- b. delle persone, imprese e organizzazioni elencate nell’allegato 7;
+- b.[^31] delle persone fisiche, imprese e organizzazioni elencate negli allegati 7 o 7*a*;
 - c. delle persone fisiche, imprese e organizzazioni in Siria;
 - d. delle persone fisiche, imprese e organizzazioni che agiscono per conto o a favore del governo siriano oppure per conto di persone, imprese e organizzazioni di cui alle lettere b e c.
 
@@ -335,7 +280,7 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
+La Segreteria di Stato della migrazione (SEM)[^32] può concedere deroghe:
 
 - a. per motivi umanitari comprovati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Siria; oppure
@@ -343,7 +288,7 @@ La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
 
 # Sezione 5: Esecuzione e disposizioni penali
 
-###### Art. 18[^31] Controllo ed esecuzione
+###### Art. 18[^33] Controllo ed esecuzione
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–9, 10–14 e 16.
 
@@ -353,13 +298,13 @@ La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
 
 <sup>4</sup> L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di cui all’articolo 9*a*.
 
-<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^32].
+<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^34].
 
 <sup>6</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
 ###### Art. 19 Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone[^33] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone[^35] e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 10 capoverso 1, sono tenute a dichiararlo senza indugio alla SECO.
 
 <sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
@@ -371,15 +316,15 @@ La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
 
 <sup>3</sup> Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 6: Pubblicazione e disposizioni finali[^34]
+# Sezione 6: Pubblicazione e disposizioni finali[^36]
 
-###### Art. 20a[^35] Pubblicazione
+###### Art. 20a[^37] Pubblicazione
 
-Il contenuto dell’allegato 7 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Il contenuto degli allegati 7 e 7*a* è pubblicato nella Raccolta ufficiale delle leggi federali (RU) e nella Raccolta sistematica del diritto federale (RS) soltanto mediante rimando.
 
 ###### Art. 21 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 2011[^36] che istituisce provvedimenti nei confronti della Siria è abrogata.
+L’ordinanza del 18 maggio 2011[^38] che istituisce provvedimenti nei confronti della Siria è abrogata.
 
 ###### Art. 22 Entrata in vigore
 
@@ -391,7 +336,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^37] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^38] sul controllo dei beni a duplice impiego (OBDI)[^39].
+- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^39] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^40] sul controllo dei beni a duplice impiego (OBDI)[^41].
 - 2.
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -481,238 +426,7 @@ Allegato 1a
 |---|---|---|
 | IX.B.001 | Tecnologie, compreso il software, necessarie per lo «sviluppo», la «produzione» o «l’utilizzo» degli articoli elencati nelle sezioni 1 e 2. |  |
 
-Allegato 2
-
-(art. 3 cpv. 1)
-
-# Petrolio e prodotti petroliferi
-
-| Voce di tariffa doganale: | Designazione delle merci |
-|---|---|
-| 2709 | Oli greggi di petrolio o di minerali bituminosi |
-| 2710 | Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi; preparazioni non nominate né comprese altrove contenenti, in peso, il 70 % o più di oli di petrolio o di minerali bituminosi e delle quali tali oli costituiscono il componente base; oli usati |
-| 2712 | Vaselina; paraffina, cera di petrolio microcristallina, «slack wax», ozocerite, cera di lignite, cera di torba, altre cere minerali e prodotti simili ottenuti per sintesi o con altri procedimenti, anche colorati |
-| 2713 | Coke di petrolio, bitume di petrolio ed altri residui degli oli di petrolio o di minerali bituminosi; |
-| 2714 | Bitumi ed asfalti, naturali; scisti e sabbie bituminosi; asfaltiti e rocce asfaltiche; |
-| 2715.0000 | Miscele bituminose a base di asfalto o di bitume naturali, di bitume di petrolio, di catrame minerale o di pece di catrame minerale (ad esempio: mastici bituminosi, «cut-backs»). |
-
-Allegato 3
-
-(art. 4 cpv. 1)
-
-# Attrezzature e tecnologie conformemente all’art. 4
-
-## Note generali
-
-1. I divieti menzionati nel presente allegato non possono essere aggirati effettuando esportazioni di beni non vietati (installazioni comprese) contenenti componenti vietati, se questi ultimi ne costituiscono l’elemento principale e se possono essere facilmente rimossi o utilizzati per altri scopi.
-
-N.B.: Per giudicare se i componenti vietati devono essere considerati l’elemento principale occorre tener conto della loro quantità, del loro valore e contenuto tecnologico nonché di altre circostanze particolari che potrebbero far individuare tali componenti come l’elemento principale dei beni in esportazione.
-
-2. I beni specificati nel presente allegato sono da intendersi sia nuovi che usati.
-
-3. Le definizioni di termini tra ’virgolette singole’ sono riportate in una nota tecnica che segue la voce pertinente.
-
-## Nota generale sulla tecnologia (NGT)
-
-1. La «tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di beni vietati rimane sottoposta a divieto anche quando utilizzabile per beni non vietati.
-
-2. I divieti non si applicano al livello minimo di «tecnologia» necessario per l’installazione, il funzionamento, la manutenzione (il controllo) e la riparazione di beni non vietati o di cui è stata autorizzata l’esportazione a norma della presente ordinanza.
-
-3. Il divieto di trasferimento di «tecnologia» non si applica alle informazioni «di pubblico dominio», alla «ricerca scientifica di base» o alle informazioni minime necessarie per le domande di brevetto.
-
-## 1. Prospezione e produzione di greggio e di gas naturale
-
-### 1. A. Attrezzature
-
-1. Attrezzature per rilievi geofisici, veicoli, navi e aerei appositamente progettati o adattati per acquisire dati ai fini della prospezione del petrolio e del gas, e componenti appositamente progettati a tal fine.
-
-2. Sensori appositamente progettati per le operazioni downhole nei pozzi di petrolio e di gas, compresi sensori usati per le misurazioni durante la perforazione e attrezzature associate, appositamente progettate per acquisire e conservare i dati rilevati da tali sensori.
-
-3. Attrezzature per la perforazione progettate per formazioni rocciose, specificamente ai fini della prospezione o della produzione di petrolio, gas naturale ed altri idrocarburi di origine naturale.
-
-4. Punte di trapano, aste di perforazione, collari di perforazione, centralizzatori e altre attrezzature appositamente progettate per essere usate in e con attrezzature di perforazione dei pozzi di petrolio e gas naturale.
-
-5. Teste di pozzo di perforazione, «blowout preventer» e «alberi di Natale o croci di produzione» e loro componenti appositamente progettati, rispondenti alle «specifiche API e ISO» per l’utilizzazione nei pozzi di petrolio e/o gas naturale.
-
-Note tecniche:
-
-- *a)* *Il blowout preventer è un dispositivo utilizzato di norma a livello del suolo (o, in caso di perforazione sottomarina, sul fondo marino) per impedire una fuga incontrollata di petrolio e/o gas dal pozzo durante la perforazione.*
-- *b)* *L’albero di Natale o croce di produzione è un dispositivo utilizzato di norma per controllare il flusso di fluidi dal pozzo dopo il completamento e quando comincia la produzione di petrolio e/o di gas naturale.*
-- *c)* *Ai fini della presente voce, le specifiche API e ISO si riferiscono alle specifiche 6A, 16A, 17D e 11IW dell’American Petroleum Institute e/o alle specifiche 10423 e 13533 dell’Organizzazione internazionale per la standardizzazione (ISO) relative ai blowout preventer, alle teste di pozzo e alle croci di produzione per l’utilizzazione nei pozzi di petrolio e/o gas naturale.*
-
-6. Piattaforme di perforazione e di produzione per greggio e gas naturale.
-
-7. Navi e chiatte con incorporate attrezzature di perforazione e/o di trattamento del petrolio usate per la produzione di petrolio, gas naturale e altri materiali infiammabili di origine naturale.
-
-8. Separatori gas-liquido rispondenti alla specifica API 12J, appositamente progettati per trattare la produzione di un pozzo di petrolio o gas naturale, per separare i liquidi petroliferi dall’acqua e il gas dai liquidi.
-
-9. Compressori di gas con compressione progettata pari o superiore a 40 bar (PN 40 e/o ANSI 300) e aventi una capacità di aspirazione volumetrica pari o superiore a 300.000 Nm3/h, per il trattamento iniziale e il trasporto di gas naturale, ad eccezione dei compressori di gas per le stazioni di rifornimento di GNC (gas naturale compresso), e i componenti appositamente progettati a tal fine.
-
-10. Attrezzature di controllo della produzione sottomarina e loro componenti rispondenti alle «specifiche API e ISO» per l’utilizzazione nei pozzi di petrolio e gas.
-
-Nota tecnica:
-
-Ai fini di questa voce le specifiche API e ISO si riferiscono alla specifica 17 F dell’American Petroleum Institute e/o alla specifica 13268 dell’Organizzazione internazionale per la standardizzazione (ISO) relative ai sistemi di controllo della produzione sottomarina.
-
-11. Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a 0,3 m3 /min e/o 40 bar), appositamente progettate per pompare fanghi di perforazione e/o cemento nei pozzi di petrolio e gas.
-
-### 1. B. Attrezzature per test ed ispezioni
-
-1. Attrezzature appositamente progettate per il campionamento, il test e l’analisi delle proprietà del fango di perforazione, dei cementi dei pozzi petroliferi e di altri materiali appositamente progettati e/o formulati per l’utilizzazione nei pozzi di petrolio e gas naturale.
-
-2. Attrezzature appositamente progettate per il prelievo, il test e l’analisi delle proprietà di campioni di roccia, di campioni liquidi e gassosi e di altri materiali estratti dai pozzi di petrolio e/o gas naturale durante o dopo la perforazione, o provenienti dagli impianti di trattamento iniziale collegati.
-
-3. Attrezzature appositamente progettate per la raccolta e l’interpretazione di informazioni sullo stato fisico e meccanico di un pozzo di petrolio e/o di gas naturale, e per determinare le proprietà locali delle formazioni rocciose e del reservoir.
-
-### 1. C. Materiali
-
-1. Fanghi di perforazione, additivi dei fanghi di perforazione e loro componenti appositamente formulati per stabilizzare i pozzi di petrolio e gas durante la perforazione, recuperare in superficie i cutting di perforazione e lubrificare e raffreddare le attrezzature di perforazione nel pozzo.
-
-2. Cementi e altri materiali rispondenti alle specifiche API e ISO per l’utilizzazione nei pozzi di petrolio e di gas naturale.
-
-Nota tecnica:
-
-Le specifiche API e ISO si riferiscono alla specifica 10A dell’American Petroleum Institute e/o alla specifica 10426 dell’Organizzazione internazionale per la standardizzazione (ISO) per quanto riguarda i cementi per pozzi petroliferi e altri materiali appositamente formulati per la cementazione dei pozzi di petrolio e gas naturale.
-
-3. Agenti inibitori della corrosione, agenti di trattamento dell’emulsione, agenti antischiuma e altri prodotti chimici appositamente formulati per essere utilizzati nella perforazione dei pozzi di petrolio e/o gas naturale e per il trattamento iniziale del petrolio prodotto.
-
-### 1. D. Software
-
-1. «Software» appositamente progettato per la raccolta e l’interpretazione di dati acquisiti con rilievi sismici, elettromagnetici, magnetici e gravimetrici allo scopo di determinare il potenziale prospettico per il petrolio o il gas naturale.
-
-2. «Software» appositamente progettato per la conservazione, l’analisi e l’interpretazione delle informazioni acquisite durante la perforazione e la produzione per valutare le caratteristiche fisiche e il comportamento dei reservoir di petrolio o di gas.
-
-3. «Software» appositamente progettato per l’«utilizzazione» di impianti di produzione e trattamento del petrolio o loro specifiche sotto-unità.
-
-### 1. E. Tecnologia
-
-1. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» e l’«utilizzazione» delle attrezzature specificate in 1.A.01 – 1.A11.
-
-## 2. Raffinazione di olio greggio e liquefazione di gas naturale
-
-### 2. A. Attrezzature
-
-1. Scambiatori di calore quali esposti in appresso e loro componenti appositamente progettati:
-
-- a) Scambiatori di calore a piastre (plate-fin) con un rapporto superficie/volume superiore a 500 m<sup>2</sup>/m<sup>3</sup>, specialmente concepiti per il preraffreddamento del gas naturale;
-- b) scambiatori di calore a serpentina (coil-wound) specialmente concepiti per la liquefazione o il sottoraffreddamento del gas naturale.
-
-2. Pompe criogeniche per il trasporto delle materie ad una temperatura inferiore ai -120 °C e con una capacità di trasporto di più di 500 m<sup>3</sup>/h, e componenti appositamente progettati a tal fine.
-
-3. «Coldbox» ed attrezzature della «coldbox» non specificate al punto 2.A.1.
-
-Nota tecnica:
-
-Il termine attrezzature della coldbox indica un sistema appositamente concepito, specifico degli impianti GNL, e include la fase della liquefazione. La coldbox comprende gli scambiatori di calore, le tubazioni, altri strumenti e gli isolanti termici. La temperatura all’interno della coldbox si aggira sui –120 °C (condizioni per la condensazione del gas naturale). La funzione della coldbox è l’isolamento termico dell’attrezzatura sopra descritta.
-
-4. Attrezzature per terminali di trasporto di gas liquefatti aventi una temperatura inferiore ai –120 °C e componenti appositamente progettati a tal fine.
-
-5. Linea di trasferimento flessibile o meno, avente un diametro superiore ai 50 mm per il trasporto di materie a una temperatura inferiore ai –120 °C.
-
-6. Navi per il trasporto marittimo appositamente progettate per il trasporto di GNL.
-
-7. Dissalatori elettrostatici appositamente progettati per rimuovere dal greggio contaminanti quali sale, solidi ed acqua, e componenti appositamente progettati a tal fine.
-
-8. Tutti gli impianti di cracking, compresi gli impianti di idrocracking, e gli impianti di coking, appositamente progettati per la conversione di gasoli da vuoto (VGO – Vacuum Gas Oils) o residuo sotto vuoto, e componenti appositamente progettati a tal fine.
-
-9. Impianti di idrotrattamento appositamente progettati per la desolforazione di benzina, tagli di gasolio e kerosene e componenti appositamente progettati a tal fine.
-
-10. Impianti di reforming catalitico appositamente progettati per la conversione di benzina desolforata in benzina ad elevato numero di ottano, e componenti appositamente progettati a tal fine.
-
-11. Unità di raffinazione per l’isomerizzazione dei tagli C5-C6, e unità di raffinazione per l’alchilazione di olefine leggere, per aumentare l’indice di ottano dei tagli idrocarburici.
-
-12. Pompe appositamente progettate per il trasporto del greggio e dei combustibili, con una capacità pari o superiore a 50 m<sup>3</sup>/h, e componenti appositamente progettati a tal fine.
-
-13. Tubi di diametro esterno di 0,2 m o più e fatti di uno dei seguenti materiali:
-
-- a) acciai inossidabili con il 23 % o più di cromo in peso;
-- b) acciai inossidabili e leghe a base di nickel con un indice «PRE (Pitting-Resistance-Equivalent Number)» superiore a 33.
-
-Nota tecnica:
-
-Il Pitting Resistance Equivalent Number (PRE) è un indice che caratterizza la resistenza degli acciai inossidabili e delle leghe di nickel alla corrosione per vaiolatura (pitting) o alla corrosione interstiziale (crevice corrosion). La resistenza al pitting degli acciai inossidabili e delle leghe di nickel è determinata fondamentalmente dalla loro composizione, in primo luogo: cromo, molibdeno, e azoto. La formula per calcolare l’indice PRE è: PRE = Cr + 3,3 % Mo + 30 % N
-
-14. «Pigs» (dispositivi per l’ispezione delle condutture) e loro componenti appositamente progettati.
-
-Nota tecnica:
-
-Il pig è un’apparecchiatura normalmente utilizzata per la pulizia o l’ispezione di una conduttura dall’interno (stato di corrosione o formazione di fessure) ed è spinto dalla pressione del prodotto nella conduttura.
-
-15. Pig launcher (cassette di lancio) e pig catcher (cassette di ricevimento) per l’introduzione e la rimozione dei pig.
-
-16. Serbatoi di stoccaggio del greggio e dei combustibili di volume superiore ai 1000 m<sup>3</sup> (1 000 000 litri), esposti in appresso, e loro componenti appositamente progettati:
-
-- a) serbatoi a tetto fisso;
-- b) serbatoi a tetto galleggiante.
-
-17. Tubi flessibili sottomarini appositamente progettati per il trasporto di idrocarburi e fluidi d’iniezione, acqua o gas, di diametro superiore ai 50 mm.
-
-18. Tubi flessibili per alta pressione utilizzati per applicazioni in superficie e sottomarine.
-
-19. Impianti di isomerizzazione appositamente progettati per la produzione di benzina ad elevato numero di ottano a partire da idrocarburi leggeri, e componenti appositamente progettati a tal fine.
-
-### 2. B. Attrezzature per test ed ispezioni
-
-1. Attrezzature appositamente progettate per testare ed analizzare le qualità (proprietà) del petrolio greggio e dei combustibili.
-
-2. Sistemi di controllo d’interfaccia appositamente progettati per controllare e ottimizzare il processo di desalinizzazione.
-
-### 2. C. Materiali
-
-1. Dietilenglicole (CAS 111-46-6) e Trietilenglicole (CAS 112-27-6).
-
-2. N-metilpirolidone (CAS 872-50-4) e Sulfolano (CAS 126-33-0).
-
-3. Zeoliti, sia naturali che di sintesi, appositamente destinate al cracking catalitico a letto fluido o alla purificazione e/o disidratazione dei gas, ivi compresi i gas naturali.
-
-4. Catalizzatori per il cracking e la conversione di idrocarburi, quali esposti in appresso:
-
-- a) metallo singolo (gruppo del platino) su tipo allumina o su zeolite, appositamente destinato al processo di reforming catalitico;
-- b) specie metalliche miste (platino in combinazione con altri metalli nobili) su tipo allumina o su zeolite, appositamente destinato al processo di reforming catalitico;
-- c) catalizzatori di nickel e cobalto drogati con molibdeno su tipo allumina o su zeolite, appositamente destinati al processo di desolforazione catalitica;
-- d) catalizzatori di palladio, nickel, cromo e tungsteno su tipo allumina o su zeolite, appositamente destinati a processo di idrocracking catalitico.
-
-5. Additivi della benzina appositamente formulati per aumentarne il numero d’ottano.
-
-Nota:
-
-Questa voce include l’etil ter-butil etere (ETBE) (CAS 637-92-3) e il metil ter-butil etere (MTBE) (CAS 1634-04-4).
-
-### 2. D. Software
-
-1. «Software» appositamente progettato per l’«utilizzazione» di GNL o loro specifiche sotto-unità.
-
-2. «Software» appositamente progettato per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti di raffinazione del petrolio (e loro sotto-unità).
-
-### 2. E. Tecnologia
-
-1. «Tecnologia» di condizionamento e purificazione del gas naturale grezzo (disidratazione, addolcimento, rimozione delle impurità).
-
-2. «Tecnologia» di liquefazione del gas naturale, compresa la «tecnologia» necessaria per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti di GNL.
-
-3. «Tecnologia» di trasporto del gas naturale liquefatto.
-
-4. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di navi appositamente progettate per il trasporto marittimo di gas naturale liquefatto.
-
-5. «Tecnologia» di stoccaggio del greggio e dei combustibili.
-
-6. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di una raffineria, ad esempio:
-
-- 6.1. «Tecnologia» per la conversione delle olefine leggere in benzina;
-- 6.2. Tecnologia di reforming catalitico e di isomerizzazione;
-- 6.3. Tecnologia di cracking catalitico e termico.
-
-Allegato 4
-
-(art. 5 cpv. 3–4)
-
-# Attrezzature e tecnologie impiegate per la costruzione di nuove centrali per la produzione di energia elettrica
-
-| Voce di tariffa: | Designazione |
-|---|---|
-| 8406 81 | Turbine a vapore di potenza superiore a 40 MW |
-| 8411 82 | Turbine a gas di potenza superiore a 5 000 kW |
-| ex 8501 | Tutti i motori e i generatori elettrici di potenza superiore a 3 MW o 5 000 kVA |
+Allegati 2 a 4
 
 Allegato 5
 
@@ -780,9 +494,15 @@ Allegato 6
 
 Allegato 7
 
-(art. 10 cpv. 1, 17 cpv. 1)
+(art. 10 cpv. 1 e 3 lett. e, 16 lett. b e 17 cpv. 1)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^40]
+# Persone fisiche, imprese e organizzazioni interessate dalle misure finanziarie di cui all’articolo 10 capoverso 1 e persone fisiche soggette al divieto di entrata e di transito<sup>[^42]</sup>
+
+Allegato 7a
+
+(art. 10 cpv. 1<sup>bis</sup> e 16 lett. b)
+
+# Imprese e organizzazioni interessate dalle sanzioni finanziarie di cui all’articolo 10 capoverso 1<sup>bis</sup><sup>[^43]</sup>
 
 Allegato 8
 
@@ -858,23 +578,6 @@ Sono considerati beni culturali ai sensi dell’articolo 9*a*:
 
 Allegato 10
 
-(art. 4*a*)
-
-# Carboturbi e additivi per carburanti
-
-| N. | Voce di tariffa doganale | Descrizione |
-|---|---|---|
-| 1 | 2710 12 11 2710 19 11 | Carboturbi (diversi dal cherosene):– carboturbi tipo benzina (oli leggeri);– diversi dal kerosene (oli semifluidi). |
-| 2 | 2710 19 11 | Carboturbi tipo kerosene (oli semifluidi). |
-| 3 | 2710 20 10 | Carboturbi tipo kerosene miscelati con biodiesel (purché contengano ancora almeno il 70 %, in peso, di oli di petrolio o di minerali bituminosi). |
-| 4 | <br> 3811 21 00 3811 29 00 3811 90 90 | Inibitori di ossidazione Inibitori di ossidazione utilizzati negli additivi per oli lubrificanti:– contenenti oli di petrolio;– altri inibitori di ossidazione; Inibitori di ossidazione per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-| 5 | 3811 21 00 3811 29 00 3811 90 90 | Additivi per dissipatori statici Additivi per dissipatori statici per oli lubrificanti:– contenenti oli di petrolio– altri; Additivi per dissipatori statici per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-| 6 | 3811 21 00 3811 29 00 3811 90 90 | Deattivatori dei metalli Deattivatori dei metalli per oli lubrificanti:– contenenti oli di petrolio;– altri; Deattivatori dei metalli per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-| 7 | 3811 21 00 3811 29 00 3811 90 90 | Additivi biocidi Additivi biocidi per oli lubrificanti:– contenenti oli di petrolio;– altri; Additivi biocidi per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-| 8 | 3811 21 00 3811 29 00 3811 90 90 | Additivi miglioratori della stabilità termica Miglioratori della stabilità termica per oli lubrificanti:– contenenti oli di petrolio;– altri; Miglioratori della stabilità termica per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-| 9 | 3811 21 00 3811 29 00 3811 90 90 | Inibitori di corrosione Inibitori di corrosione per oli lubrificanti:– contenenti oli di petrolio;– altri; Inibitori di corrosione per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-| 10 | <br><br> 3811 21 00 3811 29 00 3811 90 90 | Prodotti antigelo per sistemi di alimentazione del carburante (additivi antighiaccio) Prodotti antigelo per sistemi di alimentazione del carburante per oli lubrificanti:– contenenti oli di petrolio;– altri; Prodotti antigelo per sistemi di alimentazione del carburante per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^3]: Introdotto dalla cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
@@ -882,36 +585,39 @@ Allegato 10
 [^5]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
 [^6]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^7]: Introdotto dalla cifra I dell’O del 1° giu. 2018, in vigore il 1° giu. 2018 alle ore 18.00 (RU 2018 2231).
-[^8]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^9]: Nuovo testo giusta la cifra I dell’O del 10 mar. 2017, in vigore dal 10 mar. 2017 (RU 2017 705).
-[^10]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^11]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^12]: Introdotto dalla cifra I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
-[^13]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-[^14]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^15]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^16]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2015, in vigore dal 22 apr. 2015 (RU 2015 1219).
-[^17]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^18]: Introdotto dalla cifra I dell’O del 16 ott. 2019 (RU 2019 3429). Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^19]: Introdotto dalla cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^20]: Introdotto dalla cifra I dell’O del 10 mar. 2023, in vigore dal 10 mar. 2023 alle 18.00 all’11 set. 2023, prolungato fino all’11 mar. 2024 e fino al 12 set. 2024 (RU 2023 118, 476; 2024 88), effetto dal 13 set. 2024 la validità della mod. non è più limitata nel tempo (RU 2024 483).
-[^21]: Introdotta dalla cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
+[^8]: Abrogati dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^9]: Introdotto dalla cifra I dell’O dell’11 feb. 2015 (RU 2015 639). Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^10]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^11]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^12]: Introdotto dalla cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^13]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^14]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2015, in vigore dal 22 apr. 2015 (RU 2015 1219).
+[^15]: Introdotto dalla cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^16]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^17]: Introdotto dalla cifra I dell’O del 16 ott. 2019 (RU 2019 3429). Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
+[^18]: Introdotto dalla cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
+[^19]: Introdotto dalla cifra I dell’O del 10 mar. 2023, in vigore dal 10 mar. 2023 alle 18.00 all’11 set. 2023, prolungato fino all’11 mar. 2024 e fino al 12 set. 2024 (RU 2023 118, 476; 2024 88), effetto dal 13 set. 2024 la validità della mod. non è più limitata nel tempo (RU 2024 483).
+[^20]: Introdotta dalla cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
+[^21]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^22]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^23]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^24]: Introdotta dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^25]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
+[^24]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^25]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
 [^26]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^27]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^28]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-[^29]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
-[^30]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^31]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^33]: N. 12 della correzione del 15 mar. 2024 (RU 2024 107).
-[^34]: Nuovo testo giusta la cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^35]: Introdotto dalla cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^36]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^37]: RS 514.511
-[^38]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^39]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^40]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/757 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^27]: Introdotto dalla cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^28]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^29]: Abrogato dalla cifra I dell’O del 7 mar. 2025, con effetto il 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^30]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
+[^31]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^33]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^35]: N. 12 della correzione del 15 mar. 2024 (RU 2024 107).
+[^36]: Nuovo testo giusta la cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^37]: Introdotto dalla cifra I n. 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta la cifra I dell’O del 7 mar. 2025, in vigore dal 7 mar. 2025 alle ore 18.00 (RU 2025 156).
+[^38]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^39]: RS 514.511
+[^40]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^41]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^42]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/156 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^43]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/156 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
