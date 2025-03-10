@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2024/25"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2025/26"
 lang: "de"
-version: "2023-11-07"
-source: "https://www.lexfind.ch/tolv/232870/de"
+version: "2025-03-11"
+source: "https://www.lexfind.ch/tolv/251415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.14
 Verordnung über die Zulassung ausländischer
 Kandidatinnen und Kandidaten zum Medizinstudium
-an der Universität Freiburg im akademischen Jahr 2024/25
-vom 07.11.2023 (Fassung in Kraft getreten am 07.11.2023)
+an der Universität Freiburg im akademischen Jahr 2025/26
+vom 11.03.2025 (Fassung in Kraft getreten am 11.03.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
@@ -30,23 +30,23 @@ einzuschränken. Diese wurden durch die Empfehlung des Hochschulrats vom
 ausländischer Studienanwärterinnen und -anwärter zum Medizinstudium in
 der Schweiz angenommen.
 In ihrer Sitzung vom 12. Oktober 2006 hat die SHK den betroffenen Universitätskantonen empfohlen, die Zulassungsbeschränkung für ausländische
-Kandidatinnen und Kandidaten zum Medizinstudium in der Kantonsgesetzgebung zu verankern. Dieses Vorgehen wird beibehalten.
+Kandidatinnen und Kandidaten zum Medizinstudium in der kantonalen Gesetzgebung zu verankern. Dieses Vorgehen wird beibehalten.
 Vorbehalten bleiben die allgemeinen Zulassungsbedingungen der Universität
 Freiburg.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 9. Oktober
-2023 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 25. November 2025 dieser Verordnung zugestimmt.
 Auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten,
+
+beschliesst:
 1
 
 Universität, Zulassung der Ausländer zum Medizinstudium – V
 
 431.1.14
 
-beschliesst:
 Art. 1
 Geltungsbereich und Zweck
 1
-Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2024/25.
+Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2025/26.
 2
 In ihr wird die Zugangsbeschränkung zum Studium der Humanmedizin für
 ausländische Kandidatinnen und Kandidaten geregelt.
@@ -60,17 +60,27 @@ b) in der Schweiz oder im Fürstentum Liechtenstein niedergelassene Ausländerin
 c) Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island und Norwegen, mit einer Schweizer Aufenthaltsbewilligung EU/
 EFTA mit dem Vermerk «Erwerbstätigkeit», die eine berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium nachweisen
 können (gemäss Freizügigkeitsabkommen [FZA] vom 21. Juni 1999
-mit der EU, Anhang I, Art. 9 Ziff. 3); als berufliche Tätigkeit in engem
-Zusammenhang mit dem Medizinstudium gilt eine mindestens einjährige Erwerbstätigkeit in der Schweiz in einem der Berufe gemäss Artikel 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (MedBG);
+mit der EU 1), Anhang I, Art. 9 Ziff. 3); als berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium gilt eine mindestens einjährige Erwerbstätigkeit in der Schweiz in einem der Berufe gemäss Artikel 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären
+Medizinalberufe (MedBG) 2);
 d) Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und
 des Fürstentums Liechtenstein, mit einer Schweizer Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers der EU/
 EFTA in der Schweiz mit dem Vermerk «Familiennachzug» (gemäss
-FZA Anhang I, Art. 3 Ziff. 6);
+FZA 3) Anhang I, Art. 3 Ziff. 6);
 e) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, gemäss
-Artikel 23–26 des Schweizerischen Zivilgesetzbuches (ZGB):
+Artikel 23–26 des Schweizerischen Zivilgesetzbuches (ZGB) 4):
 1.
 die seit mindestens fünf Jahren ununterbrochen über eine Aufenthaltsbewilligung in der Schweiz mit dem Hauptaufenthaltszweck
 «Erwerbstätigkeit» verfügen;
+
+1)
+2)
+3)
+4)
+
+SR 0.142.112.681
+SR 811.11
+SR 0.142.112.681
+SR 210
 
 2
 
@@ -78,18 +88,27 @@ Universität, Zulassung der Ausländer zum Medizinstudium – V
 
 2.
 
+f)
+
+g)
+
+h)
+5)
+6)
+7)
+
 431.1.14
 
 die über einen schweizerischen oder kantonalen, gesamtschweizerisch anerkannten Maturitätsausweis (nach der Verordnung vom
-15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995
+15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen 5) und dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar 1995
 über die Anerkennung von gymnasialen Maturitätsausweisen)
 verfügen;
 3.
 die über eines der folgenden Zeugnisse verfügen: Eidgenössisches
 Berufsmaturitätszeugnis, vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes liechtensteinisches
-Berufsmaturitätszeugnis, gesamtschweizerisch anerkanntes Fachmaturitätszeugnis, die genannten Zeugnisse müssen mit dem Ausweis über die bestandene Ergänzungsprüfung (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die
+Berufsmaturitätszeugnis, gesamtschweizerisch anerkanntes Fachmaturitätszeugnis; die genannten Zeugnisse müssen mit dem Ausweis über die bestandene Ergänzungsprüfung (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die
 Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
-Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen) ergänzt werden;
+Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen 6)) ergänzt werden;
 4.
 die mit einer Schweizerin oder einem Schweizer verheiratet oder
 eine eingetragene Partnerschaft eingegangen sind;
@@ -98,34 +117,35 @@ deren Ehegattinnen bzw. Ehegatten oder deren eingetragene Partnerinnen bzw. Part
 6.
 deren Ehegattinnen bzw. Ehegatten oder deren eingetragene Partnerinnen bzw. Partner seit mindestens fünf Jahren Wohnsitz in der
 Schweiz haben und ununterbrochen über eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck «Erwerbstätigkeit» verfügen;
-f)
-Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz seit mindestens zwei Jahren gemäss Artikel 23–26 ZGB:
+Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz seit mindestens zwei Jahren gemäss Artikel 23–26 ZGB 7):
 1.
 deren Eltern in der Schweiz niedergelassen sind;
 2.
 deren Eltern seit mindestens fünf Jahren Wohnsitz in der Schweiz
 haben und ununterbrochen über eine Aufenthaltsbewilligung mit
 dem Hauptaufenthaltszweck «Erwerbstätigkeit» verfügen;
-g) Kinder, deren Eltern in der Schweiz über einen Diplomatenstatus verfügen (Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten Typ «B», «C» und «D blau»);
-h) von der Schweiz anerkannte Flüchtlinge.
-2
-Es gelten folgende Voraussetzungen:
-a) Als Stichdatum gilt jeweils der letzte Tag der von swissuniversities
-festgelegten Anmeldefrist für das Medizinstudium.
+Kinder, deren Eltern in der Schweiz über einen Diplomatenstatus verfügen (Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten Typ «B», «C» und «D blau»);
+von der Schweiz anerkannte Flüchtlinge.
+SR 413.11
+SR 413.14
+SR 210
+
 3
 
 Universität, Zulassung der Ausländer zum Medizinstudium – V
 
-b)
-
 431.1.14
 
-Ausländerinnen und Ausländer nach Absatz 1 Bst. a–h müssen die Dokumente zum Nachweis der Zugangsberechtigung spätestens am Tag
+Es gelten folgende Voraussetzungen:
+a) Als Stichdatum gilt jeweils der letzte Tag der von swissuniversities
+festgelegten Anmeldefrist für das Medizinstudium.
+b) Ausländerinnen und Ausländer nach Absatz 1 Bst. a–h müssen die Dokumente zum Nachweis der Zugangsberechtigung spätestens am Tag
 der von swissuniversities festgelegten Anmeldefrist für das Medizinstudium einreichen; der Vorbildungsausweis gemäss Absatz 1 Bst. e
 Ziff. 2–3 kann nachgereicht werden.
 3
 Die allgemeinen Zulassungsbedingungen der Universität Freiburg und eine
 allfällige Beschränkung aufgrund eines Eignungstests bleiben vorbehalten.
+2
 
 4
 
@@ -135,7 +155,7 @@ Universität, Zulassung der Ausländer zum Medizinstudium – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-07.11.2023
+11.03.2025
 
 Berührtes Element
 Erlass
@@ -144,8 +164,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-07.11.2023
-2023_094
+11.03.2025
+2025_013
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -155,10 +175,10 @@ Erlass
 Grunderlass
 
 Beschluss
-07.11.2023
+11.03.2025
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
-07.11.2023
-2023_094
+11.03.2025
+2025_013

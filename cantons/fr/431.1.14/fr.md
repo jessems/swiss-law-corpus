@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2024/25"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2025/26"
 lang: "fr"
-version: "2023-11-07"
-source: "https://www.lexfind.ch/tolv/232870/fr"
+version: "2025-03-11"
+source: "https://www.lexfind.ch/tolv/251415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.14
 Ordonnance concernant l'admission des candidats
 et candidates étrangers aux études de médecine
-à l'Université de Fribourg pour l'année académique 2024/25
-du 07.11.2023 (version entrée en vigueur le 07.11.2023)
+à l'Université de Fribourg pour l'année académique 2025/26
+du 11.03.2025 (version entrée en vigueur le 11.03.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -34,7 +34,7 @@ maintenu.
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 9 octobre 2023.
+l'Université de Fribourg, en sa séance du 25 novembre 2024.
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
@@ -48,7 +48,7 @@ Université, admission des étrangers aux études de médecine – O
 Art. 1
 Champ d'application et but
 1
-La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2024/25.
+La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2025/26.
 2
 Elle règle la limitation de l'accès des candidats et candidates étrangers aux
 études de médecine humaine.
@@ -65,29 +65,45 @@ ressortissantes de l'UE/AELE, bénéficient d'une autorisation de séjour
 en Suisse portant la mention «activité lucrative» et qui peuvent justifier
 d'une activité professionnelle en étroite relation avec les études de médecine conformément à l'article 9 ch. 3 de l'annexe I à l'accord du
 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation
-des personnes (ALCP); est considérée comme activité professionnelle
+des personnes (ALCP) 1); est considérée comme activité professionnelle
 en étroite relation avec les études de médecine une activité professionnelle d'une durée minimale de un an exercée en Suisse dans l'une des
 professions visées à l'article 2 de la loi fédérale du 23 juin 2006 sur les
-professions médicales (LMPéd);
+professions médicales (LPMéd) 2);
 d) les enfants, quelle que soit leur nationalité, de ressortissants et ressortissantes d'un Etat membre de l'Union européenne, de l'Islande, de la Norvège et de la Principauté de Liechtenstein qui, en tant que membres de
 la famille d'un ressortissant ou d'une ressortissante de l'UE/AELE, bénéficient d'une autorisation de séjour en Suisse portant la mention «regroupement familial», conformément à l'article 3 ch. 6 de l'annexe I
-ALCP;
-e) les étrangers et étrangères domiciliés en Suisse au sens des articles 23 à
-26 du code civil suisse (CC):
-1.
-qui bénéficient depuis au moins cinq ans sans interruption d'une
-autorisation de séjour en Suisse portant la mention «activité lucrative» comme motif principal du séjour;
+ALCP 3);
+
+1)
+2)
+3)
+
+RS 0.142.112.681
+RS 811.11
+RS 0.142.112.681
 
 2
 
 Université, admission des étrangers aux études de médecine – O
 
-2.
+e)
+
+f)
+
+4)
+5)
+6)
+7)
 
 431.1.14
 
+les étrangers et étrangères domiciliés en Suisse au sens des articles 23 à
+26 du code civil suisse (CC) 4):
+1.
+qui bénéficient depuis au moins cinq ans sans interruption d'une
+autorisation de séjour en Suisse portant la mention «activité lucrative» comme motif principal du séjour;
+2.
 qui sont titulaires d'un certificat de maturité suisse ou d'un certificat de maturité cantonal reconnu au niveau suisse au sens de l'ordonnance fédérale du 15 février 1995 sur la reconnaissance des
-certificats de maturité gymnasiale (ORM) et du règlement de la
+certificats de maturité gymnasiale (ORM) 5) et du règlement de la
 Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale;
 3.
 qui sont titulaires d'un certificat fédéral de maturité professionnelle, d'un certificat de maturité professionnelle de la Principauté
@@ -96,7 +112,7 @@ la recherche et à l'innovation (SEFRI) ou d'un certificat de maturité spécial
 doit être complété par une attestation de réussite de l'examen complémentaire au sens de l'ordonnance fédérale du 2 février 2011 relative à l'examen complémentaire permettant aux titulaires d'un
 certificat fédéral de maturité professionnelle ou d'un certificat de
 maturité spécialisée reconnu au niveau suisse d'être admis aux
-hautes écoles universitaires;
+hautes écoles universitaires 6);
 4.
 qui sont mariés ou en partenariat enregistré avec un ressortissant
 ou une ressortissante suisse;
@@ -108,12 +124,24 @@ dont le conjoint ou le ou la partenaire enregistré-e est domicilié-e
 en Suisse depuis au moins cinq ans et bénéficie depuis au moins
 cinq ans sans interruption d'une autorisation de séjour portant la
 mention «activité lucrative» comme motif principal du séjour;
-f)
 les étrangers et étrangères domiciliés en Suisse au sens des articles 23 à
-26 CC depuis au moins deux ans:
+26 CC 7) depuis au moins deux ans:
 1.
 dont les parents sont établis en Suisse;
+
+RS 210
+RS 413.11
+RS 413.14
+RS 210
+
+3
+
+Université, admission des étrangers aux études de médecine – O
+
 2.
+
+431.1.14
+
 dont les parents sont domiciliés en Suisse depuis au moins cinq
 ans et bénéficient depuis au moins cinq ans sans interruption d'une
 autorisation de séjour portant la mention «activité lucrative»
@@ -125,15 +153,7 @@ h) les réfugié-e-s reconnus par la Suisse.
 2
 Les conditions suivantes s'appliquent:
 a) la date limite correspond dans chaque cas au dernier jour du délai d'inscription aux études de médecine fixé par swissuniversities.
-3
-
-Université, admission des étrangers aux études de médecine – O
-
-b)
-
-431.1.14
-
-les étrangers et étrangères visés à l'alinéa 1 let. a à h doivent fournir les
+b) les étrangers et étrangères visés à l'alinéa 1 let. a à h doivent fournir les
 documents établissant leur droit d'accès aux études de médecine au plus
 tard le dernier jour du délai d'inscription aux études de médecine fixé
 par swissuniversities; le certificat de fin d'études visé à l'alinéa 1 let. e
@@ -152,7 +172,7 @@ Adoption
 
 Elément touché
 
-07.11.2023
+11.03.2025
 
 Acte
 
@@ -162,17 +182,17 @@ acte de base
 
 Entrée en
 vigueur
-07.11.2023
+11.03.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-07.11.2023
+11.03.2025
 
 Source (ROF depuis 2002)
 
-2023_094
+2025_013
 
 Tableau des modifications – Par article
 Elément touché
@@ -183,8 +203,8 @@ modification
 acte de base
 
 Adoption
-07.11.2023
+11.03.2025
 
 5
 
-2023_094
+2025_013
