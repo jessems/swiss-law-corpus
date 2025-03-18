@@ -4,8 +4,8 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Übereinkommen vom 8. Juli 1986 zum CAB International (mit Liste)"
 lang: "de"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20200630/de/xml/fedlex-data-admin-ch-eli-cc-2003-186-20200630-de-xml-2.xml"
+version: "2025-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20250319/de/xml/fedlex-data-admin-ch-eli-cc-2003-186-20250319-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 25. Oktober 2000
 
 In Kraft getreten für die Schweiz am 25. Oktober 2000
 
-(Stand am 30. Juni 2020)
+(Stand am 19. März 2025)
 
 Die Regierungen als Vertragsparteien haben
 
@@ -275,17 +275,17 @@ Die von Grossbritannien abhängigen Territorien
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Juni 2020
+Geltungsbereich am 19. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 14. Juni | 2018 B | 14. Juni | 2018 |
+| Äthiopien | 10. August | 2020 B | 10. August | 2020 |
 | Australien | 31. Juli | 1986 | 4. September | 1987 |
 | Bahamas | 18. Mai | 1989 | 18. Mai | 1989 |
 | Bangladesch | 13. Mai | 1987 | 4. September | 1987 |
 | Barbados | 28. Januar | 2013 B | 28. Januar | 2013 |
 | Botsuana | 28. Januar | 1987 | 4. September | 1987 |
-| Brunei | 17. November | 1993 | 17. November | 1993 |
 | Burundi | 28. Februar | 2001 B | 28. Februar | 2001 |
 | Chile | 5. Oktober | 1995 B | 5. Oktober | 1995 |
 | China | 21. August | 1995 B | 21. August | 1995 |
@@ -303,7 +303,7 @@ Geltungsbereich am 30. Juni 2020
 | Malaysia | 11. März | 1987 | 4. September | 1987 |
 | Marokko | 10. Januar | 2005 B | 10. Januar | 2005 |
 | Mauritius | 8. Januar | 1988 | 8. Januar | 1988 |
-| Myanmar | 28. Juni | 1993 B | 28. Juni | 1996 |
+| Myanmar | 28. Juni | 1993 B | 28. Juni | 1993 |
 | Oman | 2. Oktober | 2000 B | 2. Oktober | 2000 |
 | Pakistan | 6. Mai | 1992 B | 6. Mai | 1992 |
 | Philippinen | 16. November | 1993 B | 16. November | 1993 |
@@ -324,6 +324,5 @@ Geltungsbereich am 30. Juni 2020
 | Montserrat | 14. Mai | 1987 | 4. September | 1987 |
 | St. Helena | 3. August | 1987 | 4. September | 1987 |
 | Vietnam | 26. August | 1992 B | 26. August | 1992 |
-| Zypern | 17. Juli | 1987 | 4. September | 1987 |
 
 [^1]: AS 2003 1058

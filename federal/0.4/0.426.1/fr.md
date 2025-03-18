@@ -4,28 +4,22 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Convention du 8 juillet 1986 sur CAB International (avec liste)"
 lang: "fr"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20200630/fr/xml/fedlex-data-admin-ch-eli-cc-2003-186-20200630-fr-xml-2.xml"
+version: "2025-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20250319/fr/xml/fedlex-data-admin-ch-eli-cc-2003-186-20250319-fr-xml.xml"
 format: "akn"
 ---
 
 0.426.1
 
-RO **2003** 1059; FF **2000** 607
+<sup></sup>RO **2003** 1059; FF **2000** 607
 
 Traduction
 
 Convention<br>sur CAB International
 
-Conclue à Londres le 8 juillet 1986
+Conclue à Londres le 8 juillet 1986<br>Approuvée par l’Assemblée fédérale le 23 juin 2000[^1]<br>Instrument de ratification déposé par la Suisse le 25 octobre 2000<br>Entrée en vigueur pour la Suisse le 25 octobre 2000
 
-Approuvée par l’Assemblée fédérale le 23 juin 2000[^1]
-
-Instrument de ratification déposé par la Suisse le 25 octobre 2000
-
-Entrée en vigueur pour la Suisse le 25 octobre 2000
-
-(Etat le 30 juin 2020)
+(État le 19 mars 2025)
 
 Les Gouvernements parties au présent Accord,
 
@@ -275,9 +269,9 @@ Territoires dépendants du Royaume-Uni
 
 (Suivent les signatures)
 
-Champ d’application le 30 juin 2020
+Champ d’application le 19 mars 2025
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 14 juin | 2018 A | 14 juin | 2018 |
 | Afrique du Sud | 13 mai | 1997 A | 13 mai | 1997 |
@@ -286,18 +280,18 @@ Champ d’application le 30 juin 2020
 | Bangladesh | 13 mai | 1987 | 4 septembre | 1987 |
 | Barbade | 28 janvier | 2013 A | 28 janvier | 2013 |
 | Botswana | 28 janvier | 1987 | 4 septembre | 1987 |
-| Brunéi | 17 novembre | 1993 | 17 novembre | 1993 |
 | Burundi | 28 février | 2001 A | 28 février | 2001 |
 | Canada | 29 juillet | 1991 | 29 juillet | 1991 |
 | Chili | 5 octobre | 1995 A | 5 octobre | 1995 |
 | Chine | 21 août | 1995 A | 21 août | 1995 |
-| [tab]Hong Kong | 14 mai | 1987 | 4 septembre | 1987 |
-| Chypre | 17 juillet | 1987 | 4 septembre | 1987 |
+| Hong Kong | 14 mai | 1987 | 4 septembre | 1987 |
 | Colombie | 9 mars | 1995 A | 9 mars | 1995 |
 | Corée (Nord) | 13 mai | 2010 A | 13 mai | 2010 |
 | Côte d’Ivoire | 23 février | 2004 A | 23 février | 2004 |
+| Éthiopie | 10 août | 2020 A | 10 août | 2020 |
 | Grenade | 9 septembre | 2010 A | 9 septembre | 2010 |
 | Guyana | 18 décembre | 1986 | 4 septembre | 1987 |
+| Îles Salomon | 10 novembre | 1987 | 10 novembre | 1987 |
 | Inde | 22 juillet | 1988 | 22 juillet | 1988 |
 | Jamaïque | 4 mai | 1988 | 4 mai | 1988 |
 | Kenya | 13 novembre | 1987 | 13 novembre | 1987 |
@@ -305,20 +299,19 @@ Champ d’application le 30 juin 2020
 | Malawi | 6 mars | 1987 | 4 septembre | 1987 |
 | Maroc | 10 janvier | 2005 A | 10 janvier | 2005 |
 | Maurice | 8 janvier | 1988 | 8 janvier | 1988 |
-| Myanmar | 28 juin | 1993 A | 28 juin | 1996 |
+| Myanmar | 28 juin | 1993 A | 28 juin | 1993 |
 | Oman | 2 octobre | 2000 A | 2 octobre | 2000 |
 | Pakistan | 6 mai | 1992 A | 6 mai | 1992 |
 | Philippines | 16 novembre | 1993 A | 16 novembre | 1993 |
 | Royaume-Uni | 14 mai | 1987 | 4 septembre | 1987 |
-| [tab]Anguilla | 14 mai | 1987 | 4 septembre | 1987 |
-| [tab]Bermudes | 3 août | 1987 | 4 septembre | 1987 |
-| [tab]Îles Cayman | 1<sup>er</sup> juin | 1988 | 1<sup>er</sup> juin | 1988 |
-| [tab]Îles Falkland | 3 août | 1987 | 4 septembre | 1987 |
-| [tab]Îles Vierges britanniques | 3 août | 1987 | 4 septembre | 1987 |
-| [tab]Montserrat | 14 mai | 1987 | 4 septembre | 1987 |
-| [tab]Sainte-Hélène | 3 août | 1987 | 4 septembre | 1987 |
+| Anguilla | 14 mai | 1987 | 4 septembre | 1987 |
+| Bermudes | 3 août | 1987 | 4 septembre | 1987 |
+| Îles Cayman | 1<sup>er</sup> juin | 1988 | 1<sup>er</sup> juin | 1988 |
+| Îles Falkland | 3 août | 1987 | 4 septembre | 1987 |
+| Îles Vierges britanniques | 3 août | 1987 | 4 septembre | 1987 |
+| Montserrat | 14 mai | 1987 | 4 septembre | 1987 |
+| Sainte-Hélène | 3 août | 1987 | 4 septembre | 1987 |
 | Rwanda | 4 juillet | 2013 A | 4 juillet | 2013 |
-| Salomon, Îles | 10 novembre | 1987 | 10 novembre | 1987 |
 | Sri Lanka | 27 février | 1987 | 4 septembre | 1987 |
 | Suisse | 25 octobre | 2000 A | 25 octobre | 2000 |
 | Trinité-et-Tobago | 23 juin | 1987 | 4 septembre | 1987 |
