@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2022-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/04d52f7e-f609-47b1-85c9-3f5373c24c95/html"
+version: "2025-03-19"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6ae20ee7-2c28-4f25-a09c-95be40b68000/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -173,7 +173,7 @@ arrête
 
 ###### Art. 3[^11]
 
-<sup>1</sup> Le Département des institutions et de la sécurité perçoit les émoluments suivants :
+<sup>1</sup> Le département en charge des institutions, du territoire et du sport perçoit les émoluments suivants :
 
 - a. Décisions du Conseil d'Etat
   - 1. Autorisation d'acquérir des immeubles ou des droits réels immobiliers accordés à des personnes morales étrangères au canton ou à des fondations ayant leur siège hors du canton : Fr. 65.- à Fr. 1500.-
@@ -237,9 +237,12 @@ arrête
     - m. Travaux administratifs (selon le temps requis) ; Fr. 100.- à Fr. 350.-/H
     - n. Autres mesures relevant du droit de la surveillance (selon le temps requis) : Fr. 100.- à Fr. 350.-/H
     - o. Frais liés à des demandes de renseignements, de liste de fondations ou de copies de pièces : Fr. 50.- à Fr. 500.-
-  - 36. Formules officielles agréées en matière de droit du bail à loyer : Fr. 200.-
+  - 36. Examens et décisions administratives relatives aux formules officielles en matière de droit du bail à loyer :
+    - a. modification d'une formule officielle déjà agréée et avis de principe de l'autorité cantonale : Fr. 50.- à Fr. 200.-
+    - b. examen préalable d'un projet de formule : Fr. 160.-/heure, mais au minimum Fr.100.- et au maximum à Fr. 500.-
+    - c. agrément d'une formule officielle : Fr. 400.-
   - 37. Examen préalable des dossiers comprenant des logements destinés à la reconnaissance d'utilité publique au sens de l'article 27 de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (LPPPL)[^14] : Fr. 100.- à Fr. 500.-
-  - 38. Reconnaissance d'utilité publique des logements (art. 27 LPPPL) : Fr. 100.- à Fr. 500.-
+  - 38. Reconnaissance d'utilité publique des logements (art. 27 LPPPL), examen des demandes des propriétaires notamment à des fins d'exonérations fiscales et élaboration des préavis à l'attention des autorités fiscales : Fr. 160.-/heure, mais au minimum Fr.100.- et au maximum à Fr. 500.-.
   - 39. Décisions administratives liées au volet "préservation" de la LPPPL
     - a. Autorisation de travaux, ou de changement d'affectation en procédure simplifiée ou d'aliénation d'appartement loués (art. 5 LPPPL) : Fr. 70.- à Fr. 1800.-
     - b. Dispense d'autorisation (procédure simplifiée art. 11 LPPPL) ou avis de principe de l'autorité cantonale : Fr. 50.- à Fr. 280.-
@@ -548,10 +551,10 @@ arrête
   - a. Autorisation d'expériences sur animaux vivants (durée maximum 3 ans) : Fr. 150.- à Fr. 500.-
   - b. Autorisation exceptionnelle (en cours d'autorisation selon lettre a) : Fr. 50.- à Fr. 100.-
 - 40. Décision sur recours jugé téméraire au sens de l'article 103, alinéa 4, de la loi fédérale sur l'assurance-chômage du 25 juin 1982[^32] : Fr. 100.-
-- 41. Requête fondée sur la loi concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (LDTR), lorsque le Département de l'économie est seul à se prononcer
-  - a. autorisation : Fr. 120.- à Fr. 1800.-
-  - b. dispense d'autorisation : (art. 1, al. 2, du règlement d'application de la LDTR) : Fr. 25.- à Fr. 120.-
-- 42. Autorisation fondée sur la loi concernant l'aliénation d'appartements loués (LAAL) : Fr. 40.- à Fr. 240.-
+- 41. ...
+  - a. ...
+  - b. ...
+- 42. ...
 
 <sup>2</sup> Pour toute demande relative à l'octroi d'autorisations visant à l'engagement de main-d'oeuvre étrangère un émolument allant jusqu'au double des montants maximaux indiqués aux chiffres 11 à 23b ci-dessus peut être prélevé lorsque le service compétent se heurte à des difficultés particulières.
 
@@ -720,7 +723,7 @@ arrête
 [^27]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4k; entrée en vigueur au 01.01.2021)
 [^28]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4l; entrée en vigueur au 01.01.2021)
 [^29]: Historique: Modif. 33 du 29.10.2014 (Modification ; entrée en vigueur au 01.11.2014)
-[^30]: Historique: Modif. 4 du 10.09.2003 (Modification Al. 1 ch.25,27-39; entrée en vigueur au 01.11.2003) / Modif. 14 du 28.09.2005 (Modification Al. 1 ch.11-23,2; entrée en vigueur au 01.11.2005; Introduction Al. 1 ch.23a-23b; entrée en vigueur au 01.11.2005) / Modif. 21 du 05.07.2006 (Modification Al. 1 ch.5-7,ch.9; entrée en vigueur au 01.07.2006; Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2006) / Modif. 33 du 29.10.2014 (Modification Al. 1 ch.13-14; entrée en vigueur au 01.11.2014) / Modif. 41 du 18.05.2022 (Modification Al. 1; entrée en vigueur au 01.08.2022; Modification Al. 1, 27; entrée en vigueur au 01.08.2022; Abrogation Al. 1, 31; entrée en vigueur au 01.08.2022; Modification Al. 1, 39; entrée en vigueur au 01.08.2022; Introduction Al. 1, 39, 1-4; entrée en vigueur au 01.08.2022) / Modif. 45 du 19.03.2025 (Introduction Art. 3, Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Abrogation Al. 1, 41-42; entrée en vigueur au 19.03.2025)
+[^30]: Historique: Modif. 4 du 10.09.2003 (Modification Al. 1 ch.25,27-39; entrée en vigueur au 01.11.2003) / Modif. 14 du 28.09.2005 (Modification Al. 1 ch.11-23,2; entrée en vigueur au 01.11.2005; Introduction Al. 1 ch.23a-23b; entrée en vigueur au 01.11.2005) / Modif. 21 du 05.07.2006 (Modification Al. 1 ch.5-7,ch.9; entrée en vigueur au 01.07.2006; Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2006) / Modif. 33 du 29.10.2014 (Modification Al. 1 ch.13-14; entrée en vigueur au 01.11.2014) / Modif. 41 du 18.05.2022 (Modification Al. 1; entrée en vigueur au 01.08.2022; Modification Al. 1, 27; entrée en vigueur au 01.08.2022; Abrogation Al. 1, 31; entrée en vigueur au 01.08.2022; Modification Al. 1, 39; entrée en vigueur au 01.08.2022; Introduction Al. 1, 39, 1-4; entrée en vigueur au 01.08.2022) / Modif. 45 du 19.03.2025 (Abrogation Al. 1, 41-42; entrée en vigueur au 19.03.2025)
 [^31]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 [^32]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
 [^33]: Historique: Modif. 12 du 10.08.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.09.2005) / Modif. 17 du 30.11.2005 (Modification Al. 1 ch.1,2,8,9,10; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.19,20; entrée en vigueur au 01.01.2006) / Modif. 20 du 21.12.2005 (Modification Al. 1 ch.18; entrée en vigueur au 01.02.2006) / Modif. 28 du 16.06.2010 (Abrogation Al. 1 ch.18; entrée en vigueur au 25.06.2010) / Modif. 30 du 16.03.2011 (Introduction Al. 1 ch.21; entrée en vigueur au 01.04.2011)
