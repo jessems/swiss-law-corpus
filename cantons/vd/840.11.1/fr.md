@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.1"
 title: "RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975"
 lang: "fr"
-version: "2022-05-04"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/309a735a-489e-43d6-adbf-b0b85cb70418/html"
+version: "2025-03-19"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/840.11.1?id=dd44a717-9a4e-425e-886c-ee3366b7f915"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19647"
 format: "portal-html"
 ---
@@ -29,7 +29,7 @@ arrête
 
 ###### Art. 1 But[^2]
 
-<sup>1</sup> Le présent règlement régit les modalités d'exécution de l'aide à la pierre prévue à l'article 28 de la loi sur le logement (ci-après : la loi)[^1] .
+<sup>1</sup> Le présent règlement régit les modalités d'exécution de la loi sur le logement (ci-après : la loi).
 
 ###### Art. 2 Champ d'application
 
@@ -179,7 +179,7 @@ arrête
 <sup>2</sup> Le revenu locatif initial des immeubles de l'alinéa 1 est fixé par le service et ne peut être supérieur aux éléments ci-après :
 
 - a. l'intérêt servi aux fonds propres fixé par le service en fonction de son appréciation du marché ; il ne peut toutefois pas excéder le taux hypothécaire de référence, en vigueur au moment de la décision, majoré de 2 % lorsque ledit taux est égal ou inférieur à 2 % et de 1% lorsque ce taux est supérieur à 2 % ;
-- b. l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de référence en vigueur au moment de la décision ;
+- b. le taux d'intérêt applicable aux emprunts au moment de la décision ;
 - c. un amortissement d'au moins 1% sur le capital emprunté, sauf décision contraire de l'autorité compétente lorsque le créancier hypothécaire suspend son exigence d'amortissement ;
 - d. un forfait de 1,7 % du coût déterminant fixé par le service au moment de la décision d'octroi des aides représentant les charges courantes et d'entretien ;
 - e. le montant initial de la rente du droit de superficie, fixé selon les termes de l'acte constitutif.
@@ -193,17 +193,18 @@ arrête
 <sup>1</sup> Le revenu locatif est calculé en principe annuellement par le service en application de l'article 19 du règlement. Il peut varier en fonction des critères suivants :
 
 - a. indexation du coût déterminant de l'article 19, alinéa 2, lettre d à la variation de l'indice des prix à la consommation auquel est appliqué le taux de 1.7 % ;
-- b. la variation du taux hypothécaire de référence ;
+- b. la variation du rendement des fonds propres selon l'article 19 ;
 - c. l'exécution de travaux à plus-value autorisés par l'autorité compétente.
 - d. variation du montant de la rente du droit de superficie, que le propriétaire doit transmettre au service à la date requise.
+- e. la variation du taux d'intérêt applicable aux emprunts.
 
 <sup>2</sup> Les communes peuvent prévoir des mesures d'accompagnement consécutives à la fin des aides des pouvoirs publics pour les immeubles qui bénéficient d'une aide à la pierre linéaire. Ces mesures doivent être approuvées par le chef du département en charge du logement (ci-après : le département).
 
 ###### Art. 20a Fonds de régulation des loyers[^10]
 
-<sup>1</sup> L'autorité compétente peut décider, pour tout immeuble ayant bénéficié de l'aide à la pierre linéaire, de la création d'un fonds de régulation des loyers avec pour objectif d'atténuer les effets des variations du taux hypothécaire de référence.
+<sup>1</sup> L'autorité compétente peut décider, pour tout immeuble ayant bénéficié de l'aide à la pierre linéaire, de la création d'un fonds de régulation des loyers avec pour objectif d'atténuer les effets des variations des taux hypothécaire de référence et d'intérêt des emprunts.
 
-<sup>2</sup> Elle fixe annuellement le montant à attribuer au fonds de régulation des loyers, après consultation de la commune du lieu de situation de l'immeuble. En principe, ce montant correspond à la différence entre le loyer encaissé et le nouveau loyer calculé par le service conformément à l'art. 19 du règlement.
+<sup>2</sup> Elle fixe annuellement le montant à attribuer au fonds de régulation des loyers, après consultation de la commune du lieu de situation de l'immeuble. En principe, ce montant correspond à la différence entre le loyer encaissé et le nouveau loyer calculé par le service conformément aux articles 19 et 20 du règlement.
 
 <sup>3</sup> Le montant maximum du fonds de régulation ne peut dépasser 30 % du revenu locatif de l'immeuble.
 
@@ -233,7 +234,7 @@ arrête
 
 ###### Art. 22 Fonds de régulation des loyers[^12]
 
-<sup>1</sup> L'autorité compétente peut décider, pour tout immeuble ayant bénéficié des mesures financières dans le cadre de l'aide à la pierre dégressive, de la création d'un fonds de régulation des loyers avec pour objectif exclusif d'atténuer les hausses des loyers dues notamment à la diminution progressive des aides des pouvoirs publics et aux augmentations du taux hypothécaire.
+<sup>1</sup> L'autorité compétente peut décider, pour tout immeuble ayant bénéficié des mesures financières dans le cadre de l'aide à la pierre dégressive, de la création d'un fonds de régulation des loyers avec pour objectif exclusif d'atténuer les hausses des loyers dues notamment à la diminution progressive des aides des pouvoirs publics et aux augmentations des taux hypothécaire de référence et d'intérêt des emprunts.
 
 <sup>2</sup> Elle fixe annuellement le montant à attribuer au fonds de régulation des loyers, après consultation de la commune du lieu de situation de l'immeuble. En principe, ce montant correspond à la différence entre le loyer encaissé et le nouveau loyer calculé par le service conformément à l'article 23 du règlement.
 
@@ -250,9 +251,10 @@ arrête
 <sup>1</sup> Le revenu locatif est calculé en principe annuellement par le service en application de l'article 21 du règlement. Il peut varier en fonction des critères suivants :
 
 - a. l'indexation du coût déterminant de l'article 19, alinéa 2, lettre d à la variation de l'indice des prix à la consommation auquel est appliqué le taux de 1.7 % ;
-- b. la variation du taux hypothécaire de référence ;
+- b. la variation du rendement des fonds propres selon l'article 21 ;
 - c. l'exécution de travaux à plus-value autorisés par l'autorité compétente ;
 - d. la variation du montant de la rente du droit de superficie que le propriétaire doit transmettre au service à la date requise.
+- e. la variation du taux d'intérêt applicable aux emprunts.
 
 <sup>2</sup> La décision du service en matière d'application de la dégressivité des aides financières des pouvoirs publics est réservée.
 
@@ -268,7 +270,7 @@ arrête
 
 <sup>1</sup> Le bailleur notifie aux locataires concernés la hausse ou la baisse de loyer découlant de la décision sur la variation des loyers prévue à l'article 24 du règlement en observant un délai de 30 jours pour la fin d'un mois, quelle que soit l'échéance du bail en cours.
 
-<sup>2</sup> La notification doit mentionner la date de la décision, le motif de la hausse ou de la baisse de loyer, ainsi que le délai et l'autorité de recours.
+<sup>2</sup> La notification doit mentionner la date de la décision, le motif de la hausse ou de la baisse de loyer, ainsi que le délai et l'autorité compétente pour recevoir la réclamation.
 
 ## Chapitre IV Gestion des immeubles qui bénéficient de l'aide à la pierre
 
@@ -312,17 +314,17 @@ arrête
 
 <sup>1</sup> Les locataires des logements à loyers modérés des immeubles favorisant la mixité sociale doivent respecter les conditions d'occupation pour ce type de logement selon le règlement spécifique mentionné à l'article 2, lettre b).
 
-## Chapitre VI Recours[^16]
+## Chapitre VI Réclamation[^16]
 
-###### Art. 33 Décisions des offices communaux du logement[^17]
+###### Art. 33 Décisions communales[^17]
 
-<sup>1</sup> Les décisions des offices communaux du logement peuvent faire l'objet d'un recours par écrit à l'autorité dont ceux-ci dépendent dans les 30 jours dès leur communication.
+<sup>1</sup> Les décisions des offices communaux du logement peuvent faire l'objet d'une réclamation dans les 30 jours dès leur notification. La loi sur la procédure administrative est applicable.
 
-<sup>2</sup> La loi sur la juridiction et la procédure administratives[^18] est applicable par analogie.
+<sup>2</sup> ...
 
-###### Art. 34 Décisions du service[^19]
+###### Art. 34 Décisions du service[^18]
 
-<sup>1</sup> Les décisions du service peuvent faire l'objet d'un recours par écrit auprès du département dans les 30 jours dès leur communication.
+<sup>1</sup> Les décisions du service peuvent faire l'objet d'une réclamation dans les 30 jours dès leur notification. La loi sur la procédure administrative est applicable.
 
 # Titre III Dispositions finales
 
@@ -335,21 +337,21 @@ arrête
 <sup>1</sup> Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mars 2007.
 
 [^1]: Loi du 09.09.1975 sur le logement (BLV 840.11)
-[^2]: Historique: Modif. 7 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025; Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025)
+[^2]: Historique: Modif. 7 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025)
 [^3]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 2; entrée en vigueur au 01.07.2015)
 [^4]: Historique: Modif. 3 du 02.09.2015 (Modification Al. t,1,3; entrée en vigueur au 01.09.2015) / Modif. 4 du 06.12.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
 [^5]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1 j; entrée en vigueur au 01.07.2015)
 [^6]: Historique: Modif. 5 du 06.12.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
 [^7]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^8]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 2 a-b; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Modification Al. 1,2 c; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 2; entrée en vigueur au 04.05.2022; Modification Al. 2, a,b,d; entrée en vigueur au 04.05.2022; Introduction Al. 2, e; entrée en vigueur au 04.05.2022; Introduction Al. 3-4; entrée en vigueur au 04.05.2022) / Modif. 7 du 19.03.2025 (Modification Al. 2, b; entrée en vigueur au 19.03.2025; Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025)
-[^9]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1 b; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Introduction Al. 1 c; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 1; entrée en vigueur au 04.05.2022; Modification Al. 1, a; entrée en vigueur au 04.05.2022; Introduction Al. 1, d; entrée en vigueur au 04.05.2022) / Modif. 7 du 19.03.2025 (Modification Al. 1, b; entrée en vigueur au 19.03.2025; Introduction Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025)
-[^10]: Historique: Modif. 2 du 29.04.2015 (Introduction Art. 20a; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 1-2; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025)
+[^8]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 2 a-b; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Modification Al. 1,2 c; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 2; entrée en vigueur au 04.05.2022; Modification Al. 2, a,b,d; entrée en vigueur au 04.05.2022; Introduction Al. 2, e; entrée en vigueur au 04.05.2022; Introduction Al. 3-4; entrée en vigueur au 04.05.2022) / Modif. 7 du 19.03.2025 (Modification Al. 2, b; entrée en vigueur au 19.03.2025)
+[^9]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1 b; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Introduction Al. 1 c; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 1; entrée en vigueur au 04.05.2022; Modification Al. 1, a; entrée en vigueur au 04.05.2022; Introduction Al. 1, d; entrée en vigueur au 04.05.2022) / Modif. 7 du 19.03.2025 (Modification Al. 1, b; entrée en vigueur au 19.03.2025; Introduction Al. 1, e; entrée en vigueur au 19.03.2025)
+[^10]: Historique: Modif. 2 du 29.04.2015 (Introduction Art. 20a; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Modification Al. 1-2; entrée en vigueur au 19.03.2025)
 [^11]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 2 a-b; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Modification Al. 2 a; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 2; entrée en vigueur au 04.05.2022; Modification Al. 2, a,b,d; entrée en vigueur au 04.05.2022; Introduction Al. 2, e; entrée en vigueur au 04.05.2022; Introduction Al. 3-4; entrée en vigueur au 04.05.2022)
-[^12]: Historique: Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025)
-[^13]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 1; entrée en vigueur au 04.05.2022; Introduction Al. 1, a-d; entrée en vigueur au 04.05.2022) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 1, b; entrée en vigueur au 19.03.2025; Introduction Al. 1, e; entrée en vigueur au 19.03.2025)
-[^14]: Historique: Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 2; entrée en vigueur au 19.03.2025)
+[^12]: Historique: Modif. 7 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^13]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 6 du 04.05.2022 (Modification Al. 1; entrée en vigueur au 04.05.2022; Introduction Al. 1, a-d; entrée en vigueur au 04.05.2022) / Modif. 7 du 19.03.2025 (Modification Al. 1, b; entrée en vigueur au 19.03.2025; Introduction Al. 1, e; entrée en vigueur au 19.03.2025)
+[^14]: Historique: Modif. 7 du 19.03.2025 (Modification Al. 2; entrée en vigueur au 19.03.2025)
 [^15]: Règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics ( BLV 840.11.2), règlement du 18.03.1988 sur les conditions de l'octroi de l'aide individuelle en matière de logement ( BLV 840.11.3), règlement du 22.05.1996 complétant les dispositions fédérales relatives à l'encouragement de la construction de logements mis en location ( BLV 840.11.4), arrêté du 26.06.1996 fixant les conditions d'occupation des logements au bénéfice des abaissements complémentaires cantonaux et le taux de ces aides ( BLV 840.11.4.1), règlement du 17.01.2007 sur les prêts au logement ( BLV 840.11.5)
 [^16]: Historique: Modif. 7 du 19.03.2025 (Modification ; entrée en vigueur au 19.03.2025)
-[^17]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025; Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025; Abrogation Al. 2; entrée en vigueur au 19.03.2025)
-[^18]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^19]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^17]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025; Abrogation Al. 2; entrée en vigueur au 19.03.2025)
+[^18]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
