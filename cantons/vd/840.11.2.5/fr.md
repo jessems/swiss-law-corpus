@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.2.5"
 title: "RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés"
 lang: "fr"
-version: "2015-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/86fdf345-a164-4ced-850e-2bdc5dc01353/html"
+version: "2025-03-19"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/840.11.2.5?id=11eb8693-1ad6-4df8-b6c9-1e49019f4186"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24152"
 format: "portal-html"
 ---
@@ -50,6 +50,8 @@ arrête
 <sup>1</sup> Le service en charge du logement (ci-après : le service) est l'autorité compétente pour statuer sur les candidatures des locataires des logements à loyers modérés ou les demandes d'autorisation de sous-location. Il prend les mesures qu'impose la modification de la situation des locataires et sous-locataires.
 
 <sup>2</sup> Le service peut déléguer les compétences prévues à l'alinéa 1 aux offices communaux du logement lesquels communiquent au service copie de toutes leurs décisions prises en application de l'article 12 du règlement.
+
+<sup>2bis</sup> Les communes sans délégation de compétences qui ont édicté des règles communales spéciales approuvées par le canton en application de l'article 13 sont compétentes pour statuer sur les candidatures des locataires pour les logements avec aide à la pierre linéaire cantonale et communale. Leur décision favorable est une condition préalable à l'examen de la candidature par le service.
 
 ## Section II Conditions
 
@@ -158,7 +160,7 @@ arrête
 
 <sup>2</sup> Le bailleur doit conclure le contrat de bail avec l'un des candidats locataires qui remplissent les conditions d'occupation selon la décision de l'autorité compétente. Le bailleur donne au locataire toutes les précisions utiles concernant les modalités de l'aide octroyée par les pouvoirs publics.
 
-<sup>3</sup> Le bailleur informe les candidats locataires qui ne remplissent pas les conditions d'occupation de la décision de l'autorité compétente, avec indication des délai et voie de recours.
+<sup>3</sup> Le bailleur informe les candidats locataires qui ne remplissent pas les conditions d'occupation de la décision de l'autorité compétente.
 
 ## Section II Sous-location
 
@@ -170,7 +172,7 @@ arrête
 
 <sup>1</sup> L'autorité compétente examine la proposition de sous-location.
 
-<sup>2</sup> Elle communique la décision d'autorisation de sous-location au locataire, ainsi qu'une copie, pour information, au bailleur. La décision de refus de l'autorisation avec indication du délai et de la voie de recours est communiquée au locataire et, en copie, au bailleur.
+<sup>2</sup> Elle communique sa décision au locataire, ainsi qu'une copie, pour information, au bailleur.
 
 # Chapitre III Contrôle des conditions d'occupation
 
@@ -226,17 +228,17 @@ arrête
 
 <sup>1</sup> Les dispositions du présent chapitre sont applicables en cas de sous-location.
 
-# Chapitre IV Recours et sanctions[^29]
+# Chapitre IV Réclamation et sanctions[^29]
 
-###### Art. 26 Décisions des offices communaux du logement[^30]
+###### Art. 26 Décisions communales[^30]
 
-<sup>1</sup> Les décisions des offices communaux du logement qui agissent en vertu de l'article 3 du règlement peuvent faire l'objet d'un recours adressé à l'autorité dont ceux-ci dépendent dans les 30 jours dès leur communication. La loi sur la procédure administrative[^31] est applicable.
+<sup>1</sup> Les décisions communales en application de ce règlement peuvent faire l'objet d'une réclamation dans les 30 jours dès leur notification. La loi sur la procédure administrative est applicable.
 
 <sup>2</sup> …
 
-###### Art. 27 Décisions du service[^32]
+###### Art. 27 Décisions du service[^31]
 
-<sup>1</sup> Les décisions du service peuvent faire l'objet d'un recours auprès du département dans les 30 jours dès leur communication. La loi sur la procédure administrative[^31] est applicable.
+<sup>1</sup> Les décisions du service peuvent faire l'objet d'une réclamation dans les 30 jours dès leur notification. La loi sur la procédure administrative est applicable.
 
 ###### Art. 28 Sanctions
 
@@ -276,8 +278,8 @@ arrête
 [^18]: Historique: Modif. 2 du 12.12.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013) / Modif. 3 du 29.04.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
 [^19]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
 [^20]: Historique: Modif. 2 du 12.12.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
-[^21]: Historique: Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 3; entrée en vigueur au 19.03.2025)
-[^22]: Historique: Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 2; entrée en vigueur au 19.03.2025)
+[^21]: Historique: Modif. 4 du 19.03.2025 (Modification Al. 3; entrée en vigueur au 19.03.2025)
+[^22]: Historique: Modif. 4 du 19.03.2025 (Modification Al. 2; entrée en vigueur au 19.03.2025)
 [^23]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
 [^24]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 5; entrée en vigueur au 01.01.2013) / Modif. 3 du 29.04.2015 (Modification Al. 3; entrée en vigueur au 01.07.2015)
 [^25]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 4; entrée en vigueur au 01.01.2009) / Modif. 3 du 29.04.2015 (Modification Al. 1-5; entrée en vigueur au 01.07.2015; Introduction Al. 6; entrée en vigueur au 01.07.2015)
@@ -285,7 +287,7 @@ arrête
 [^27]: Historique: Modif. 1 du 28.01.2009 (Abrogation Art. 23; entrée en vigueur au 01.01.2009)
 [^28]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
 [^29]: Historique: Modif. 4 du 19.03.2025 (Modification ; entrée en vigueur au 19.03.2025)
-[^30]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
-[^31]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^32]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
-[^33]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^30]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^31]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^32]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^33]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
