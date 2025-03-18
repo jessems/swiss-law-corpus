@@ -4,8 +4,8 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Convenzione dell' 8 luglio 1986 sul CAB International (con Elenco)"
 lang: "it"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20200630/it/xml/fedlex-data-admin-ch-eli-cc-2003-186-20200630-it-xml-2.xml"
+version: "2025-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20250319/it/xml/fedlex-data-admin-ch-eli-cc-2003-186-20250319-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo sul CAB International
 
-Concluso a Londra l’8 luglio 1986
+Concluso a Londra l’8 luglio 1986<br>Approvato dall’Assemblea federale il 23 giugno 2000[^1]<br>Strumenti di ratificazione depositati dalla Svizzera il 25 ottobre 2000<br>Entrato in vigore per la Svizzera il 25 ottobre 2000
 
-Approvato dall’Assemblea federale il 23 giugno 2000[^1]
-
-Strumenti di ratificazione depositati dalla Svizzera il 25 ottobre 2000
-
-Entrato in vigore per la Svizzera il 25 ottobre 2000
-
-(Stato 30 giugno 2020)
+(Stato 19 marzo 2025)
 
 I Governi Parti al presente Accordo,
 
@@ -246,7 +240,7 @@ Malawi Territori dipendenti dal Regno Unito
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 giugno 2020
+Campo d’applicazione il 19 marzo 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -256,16 +250,15 @@ Campo d’applicazione il 30 giugno 2020
 | Bangladesh | 13 maggio | 1987 | 4 settembre | 1987 |
 | Barbados | 28 gennaio | 2013 A | 28 gennaio | 2013 |
 | Botswana | 28 gennaio | 1987 | 4 settembre | 1987 |
-| Brunei | 17 novembre | 1993 | 17 novembre | 1993 |
 | Burundi | 28 febbraio | 2001 A | 28 febbraio | 2001 |
 | Canada | 29 luglio | 1991 | 29 luglio | 1991 |
 | Cile | 5 ottobre | 1995 A | 5 ottobre | 1995 |
 | Cina | 21 agosto | 1995 A | 21 agosto | 1995 |
 | Hong Kong | 14 maggio | 1987 | 4 settembre | 1987 |
-| Cipro | 17 luglio | 1987 | 4 settembre | 1987 |
 | Colombia | 9 marzo | 1995 A | 9 marzo | 1995 |
 | Corea del Nord | 13 maggio | 2010 A | 13 maggio | 2010 |
 | Côte d’Ivoire | 23 febbraio | 2004 A | 23 febbraio | 2004 |
+| Etiopia | 10 agosto | 2020 A | 10 agosto | 2020 |
 | Filippine | 16 novembre | 1993 A | 16 novembre | 1993 |
 | Giamaica | 4 maggio | 1988 | 4 maggio | 1988 |
 | Grenada | 9 settembre | 2010 A | 9 settembre | 2010 |
@@ -276,7 +269,7 @@ Campo d’applicazione il 30 giugno 2020
 | Malaysia | 11 marzo | 1987 | 4 settembre | 1987 |
 | Marocco | 10 gennaio | 2005 A | 10 gennaio | 2005 |
 | Maurizio | 8 gennaio | 1988 | 8 gennaio | 1988 |
-| Myanmar | 28 giugno | 1993 A | 28 giugno | 1996 |
+| Myanmar | 28 giugno | 1993 A | 28 giugno | 1993 |
 | Oman | 2 ottobre | 2000 A | 2 ottobre | 2000 |
 | Pakistan | 6 maggio | 1992 A | 6 maggio | 1992 |
 | Regno Unito | 14 maggio | 1987 | 4 settembre | 1987 |
@@ -298,4 +291,4 @@ Campo d’applicazione il 30 giugno 2020
 | Zimbabwe | 27 novembre | 1987 | 27 novembre | 1987 |
 
 [^1]: RU 2003 1058
-[^2]: Centro internazionale per l’agricoltura e le scienze biologiche
+[^2]: Centro internazionale per l’agricoltura e le scienze biologiche.
