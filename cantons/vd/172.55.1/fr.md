@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221417/fr"
+version: "2025-03-19"
+source: "https://www.lexfind.ch/tolv/251523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2022 (Actuelle)
-Document généré le : 28.09.2022
+Entrée en vigueur dès le 19.03.2025 (Actuelle)
+Document généré le : 25.03.2025
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -604,9 +604,9 @@ Art. 3
 
 Département des institutions et de la sécurité 32
 
-1, 2, 10, 20, 26, 32, 37, 38, 39, 42
+1, 2, 10, 20, 26, 32, 37, 38, 39, 42, 45
 
-1 Le Département des institutions et de la sécurité perçoit les émoluments suivants :
+1 Le département en charge des institutions, du territoire et du sport perçoit les émoluments suivants :
 
 32
 
@@ -704,6 +704,7 @@ Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
 38 Modifié par le règlement du 03.10.2018 entré en vigueur le 01.11.2018
 39 Modifié par le règlement du 13.03.2019 entré en vigueur le 01.04.2019
 42 Modifié par le règlement du 15.06.2022 entré en vigueur le 01.07.2022
+45 Modifié par le règlement du 19.03.2025 entré en vigueur le 19.03.2025
 1
 2
 
@@ -818,6 +819,8 @@ décisions du législatif communal : selon les frais effectifs
 
 35.
 
+36.
+
 En matière de surveillance des fondations
 a.
 
@@ -893,9 +896,23 @@ o.
 Frais liés à des demandes de renseignements, de liste de fondations ou de copies de
 pièces : Fr. 50.- à Fr. 500.-
 
-36.
+Examens et décisions administratives relatives aux formules officielles en matière de droit du
+bail à loyer :
+a.
 
-Formules officielles agréées en matière de droit du bail à loyer : Fr. 200.-
+modification d'une formule officielle déjà agréée et avis de principe de l'autorité
+cantonale : Fr. 50.- à Fr. 200.-
+
+10
+
+b.
+
+examen préalable d'un projet de formule : Fr. 160.-/heure, mais au minimum Fr.100.- et
+au maximum à Fr. 500.-
+
+c.
+
+agrément d'une formule officielle : Fr. 400.-
 
 37.
 
@@ -903,11 +920,12 @@ Examen préalable des dossiers comprenant des logements destinés à la reconnai
 d'utilité publique au sens de l'article 27 de la loi du 10 mai 2016 sur la préservation et la
 promotion du parc locatif (LPPPL)[I] : Fr. 100.- à Fr. 500.-
 
-10
-
 38.
 
-Reconnaissance d'utilité publique des logements (art. 27 LPPPL) : Fr. 100.- à Fr. 500.-
+Reconnaissance d'utilité publique des logements (art. 27 LPPPL), examen des demandes des
+propriétaires notamment à des fins d'exonérations fiscales et élaboration des préavis à
+l'attention des autorités fiscales : Fr. 160.-/heure, mais au minimum Fr.100.- et au maximum à
+Fr. 500.-.
 
 39.
 
@@ -939,6 +957,9 @@ Département de la santé et de l'action sociale
 
 ...
 a.
+
+b.
+
 1.
 
 ...
@@ -955,11 +976,20 @@ a.
 
 ...
 
-b.
-
 ...
 
+Modifié par le règlement du 07.12.2005 entré en vigueur le 01.01.2006
+Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
+29 Modifié par le règlement du 26.01.2011 entré en vigueur le 01.01.2011
+40 Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+19
+22
+
+11
+
 c.
+
+2.
 
 ...
 1.
@@ -981,17 +1011,6 @@ e.
 f.
 
 ...
-
-Modifié par le règlement du 07.12.2005 entré en vigueur le 01.01.2006
-Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
-29 Modifié par le règlement du 26.01.2011 entré en vigueur le 01.01.2011
-40 Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-19
-22
-
-11
-
-2.
 
 g.
 
@@ -1074,6 +1093,10 @@ b.
 
 ...
 
+12
+
+4.
+
 c.
 
 ...
@@ -1097,10 +1120,6 @@ g.
 h.
 
 ...
-
-12
-
-4.
 
 i.
 
@@ -1186,6 +1205,8 @@ d.
 
 ...
 
+13
+
 7.
 
 ...
@@ -1209,8 +1230,6 @@ d.
 12.
 
 ...
-
-13
 
 13.
 
@@ -1283,11 +1302,17 @@ Autorisation de pratiquer la profession de la santé au sens de la LPsy 40
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
+40
+
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+
+14
+
 a.
 
-Art.4d
-
 psychologue psychothérapeute Fr. 600.-
+
+Art.4d
 
 Autorisation de pratiquer les professions de la santé au sens de la LSP 40
 
@@ -1304,12 +1329,6 @@ assistant en soins et santé communautaire Fr. 500.-
 c.
 
 droguiste Fr. 500.-
-
-40
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-
-14
 
 d.
 
@@ -1361,11 +1380,11 @@ thanatopracteur Fr. 600.1.
 
 p.
 
+Art.4e
+
 thanatopracteur à titre provisoire Fr. 300.-
 
 thérapeute de la psychomotricité Fr. 500.-
-
-Art.4e
 
 Autres autorisations 40, 43, 44
 
@@ -1385,6 +1404,14 @@ c.
 
 autorisation pour un professionnel de la santé de s'adjoindre un assistant Fr. 200.-
 
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
+44 Modifié par le règlement du 21.09.2022 entré en vigueur le 02.05.2022
+40
+43
+
+15
+
 d.
 
 autorisation pour un professionnel de la santé de se faire remplacer Fr. 100.-
@@ -1401,20 +1428,15 @@ désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 20
 g.
 
 décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins Fr.
-450.1.
+450.-
+
+h.
+
+1.
 
 ...
 
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
-44 Modifié par le règlement du 21.09.2022 entré en vigueur le 02.05.2022
-40
-43
-
-15
-
 2.
-h.
 
 ...
 
@@ -1471,29 +1493,27 @@ e.
 
 supplément de visite de contrôle Fr. 250.-/h
 
+40
+43
+
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
+
+16
+
 f.
 
 autorisation de diriger pour le responsable de l'exploitation Fr. 600.-
 
 g.
 
-décision d'admission à pratiquer à charge de l'assurance obligatoire de soins Fr. 450.-
-
-40
-43
-
-1.
+décision d'admission à pratiquer à charge de l'assurance obligatoire de soins Fr. 450.1.
 
 ...
 
 2.
 
 ...
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
-
-16
 
 Art.4h
 
@@ -1555,8 +1575,6 @@ a.
 
 b.
 
-c.
-
 acquisition, stockage et utilisation de stupéfiants et/ou de précurseur (pour 5 ans) Fr. 500.1.
 
 renouvellement Fr. 150.-
@@ -1567,19 +1585,10 @@ modification Fr. 150.-
 
 autorisation de fabrication (pour 5 ans) de Fr. 250.- à Fr. 1'000.1.
 
-renouvellement Fr. 100.-
-
-2.
-
-modification Fr. 100.-
-
-autorisation de mise sur le marché d'un médication de spécialités de comptoir (pour 5 ans) de Fr.
-100.- à Fr. 250.1.
-
 40
 43
 
-renouvellement de Fr. 50.- à Fr. 100.-
+renouvellement Fr. 100.-
 
 Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
 Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
@@ -1587,9 +1596,20 @@ Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
 17
 
 2.
+c.
+
 d.
 
 e.
+
+modification Fr. 100.-
+
+autorisation de mise sur le marché d'un médication de spécialités de comptoir (pour 5 ans) de Fr.
+100.- à Fr. 250.1.
+
+renouvellement de Fr. 50.- à Fr. 100.-
+
+2.
 
 modification Fr. 100.-
 
@@ -1663,12 +1683,15 @@ f.
 
 frais d'investigation Fr. 250.-
 
+40
+
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+
+18
+
 g.
 
 dépôt de dossiers de patients auprès du médecin cantonal
-
-40
-
 1.
 
 dossiers en ordre Fr. 1500.-
@@ -1680,10 +1703,6 @@ dossiers en désordre ou en vrac Fr. 5'000.-
 3.
 
 envoi des dossiers en courrier recommandé selon tarif postal
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-
-18
 
 h.
 
@@ -1714,7 +1733,7 @@ Art. 5
 
 Département de l'économie et du sport 33
 
-4, 14, 21, 33, 41
+4, 14, 21, 33, 41, 45
 
 1 Le Département en charge de l'économie perçoit les émoluments suivants :
 
@@ -1756,6 +1775,17 @@ b.
 
 d'une durée maximale de 3 mois : Fr. 80.-
 
+Modifié par le règlement du 29.10.2014 entré en vigueur le 01.11.2014
+Modifié par le règlement du 10.09.2003 entré en vigueur le 01.11.2003
+14 Modifié par le règlement du 28.09.2005 entré en vigueur le 01.11.2005
+21 Modifié par le règlement du 05.07.2006 entré en vigueur le 01.07.2006
+41 Modifié par le règlement du 18.05.2022 entré en vigueur le 01.08.2022
+45 Modifié par le règlement du 19.03.2025 entré en vigueur le 19.03.2025
+33
+4
+
+19
+
 c.
 
 d'une durée maximale d'une année : Fr. 240.-
@@ -1772,16 +1802,6 @@ tenue du livret de travail des chauffeurs (par chauffeur) : Fr. 40.-
 10.
 
 Pour toute autre décision ou autorisation d'exception (loi sur le travail) : Fr. 20.- à Fr. 200.-
-
-Modifié par le règlement du 29.10.2014 entré en vigueur le 01.11.2014
-Modifié par le règlement du 10.09.2003 entré en vigueur le 01.11.2003
-14 Modifié par le règlement du 28.09.2005 entré en vigueur le 01.11.2005
-21 Modifié par le règlement du 05.07.2006 entré en vigueur le 01.07.2006
-41 Modifié par le règlement du 18.05.2022 entré en vigueur le 01.08.2022
-33
-4
-
-19
 
 11.
 
@@ -1867,6 +1887,8 @@ Certificat vétérinaire TRACES : Fr. 154.- à Fr. 231.Certificat vétérinaire 
 
 Autorisation de pratiquer l'insémination artificielle dans sa propre exploitation : Fr. 100.-
 
+20
+
 29.
 
 Autorisation de transhumer : Fr. 100.-
@@ -1879,8 +1901,6 @@ animaux ou de contrôles vétérinaires officiels : Fr. 50.- à Fr. 150.-
 31.
 
 ...
-
-20
 
 32.
 
@@ -1933,8 +1953,6 @@ Expérimentation animale
 
 2.
 
-3.
-
 Autorisation de pratiquer des expériences sur animaux (art. 139ss OPAn )
 a.
 
@@ -1968,14 +1986,16 @@ b.
 
 Demande d'autorisation complémentaire : Fr. 100.- à Fr. 550.-
 
+21
+
 c.
 
 Demande de création d'animaux génétiquement modifiés : Fr. 50.- à Fr. 500.-
 
+3.
+
 Décision quant à l'admissibilité des lignées ou souches présentant un phénotype invalidant
 (art. 127 OPAn) : Fr. 50.- à Fr. 500.-
-
-21
 
 4.
 
@@ -1998,21 +2018,19 @@ l'assurance-chômage du 25 juin 1982[L] : Fr. 100.-
 
 41.
 
-Requête fondée sur la loi concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (LDTR), lorsque le
-Département de l'économie est seul à se prononcer
+...
 
 42.
 
 a.
 
-autorisation : Fr. 120.- à Fr. 1800.-
+...
 
 b.
 
-dispense d'autorisation : (art. 1, al. 2, du règlement d'application de la LDTR) : Fr. 25.- à Fr. 120.-
+...
 
-Autorisation fondée sur la loi concernant l'aliénation d'appartements loués (LAAL) : Fr. 40.- à Fr. 240.-
+...
 
 2 Pour toute demande relative à l'octroi d'autorisations visant à l'engagement de main-d'oeuvre
 
@@ -2051,14 +2069,6 @@ Transfert d'une autorisation à bien plaire : Fr. 60.- à Fr. 250.-
 
 Annulation d'une autorisation ou d'un permis non utilisé : Fr. 60.-
 
-4.
-
-Convention avec mention de précarité de construction : Fr. 200.-
-
-5.
-
-Idem, formule remise aux communes : Fr. 100.-
-
 Modifié par le règlement du 10.08.2005 entré en vigueur le 01.09.2005
 Modifié par le règlement du 30.11.2005 entré en vigueur le 01.01.2006
 20 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
@@ -2068,6 +2078,14 @@ Modifié par le règlement du 30.11.2005 entré en vigueur le 01.01.2006
 17
 
 22
+
+4.
+
+Convention avec mention de précarité de construction : Fr. 200.-
+
+5.
+
+Idem, formule remise aux communes : Fr. 100.-
 
 6.
 
@@ -2155,10 +2173,9 @@ b.
 
 Procédés temporaires : Fr. 20.- par m² pour 6 mois
 
-16.
-
 23
 
+16.
 a.
 
 examen des plans d'enquête, contrôle des installations existantes et nouvelles : minimum Fr.
@@ -2233,8 +2250,6 @@ Décision sur recours en matière de Registre foncier : Fr. 90.- à Fr. 900.-
 
 ...
 
-[M] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
 Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
 Modifié par le règlement du 05.02.2003 entré en vigueur le 01.03.2003
 7
@@ -2246,6 +2261,8 @@ Modifié par le règlement du 23.06.2004 entré en vigueur le 01.07.2004
 3
 
 24
+
+[M] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Chapitre VIII
 
