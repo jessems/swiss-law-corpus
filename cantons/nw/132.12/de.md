@@ -1,165 +1,59 @@
 ---
 jurisdiction: "NW"
 number: "132.12"
-title: "Regierungsratsbeschluss über die Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates"
+title: "Regierungsratsbeschluss über die Festlegung der Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates für die Amtsdauer 2026-2030"
 lang: "de"
-version: "2021-02-23"
-source: "https://www.lexfind.ch/tolv/229210/de"
+version: "2025-03-19"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/132.12/versions/1368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13314"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.12
-Regierungsratsbeschluss
-über die Zahl der in jeder politischen Gemeinde zu
-wählenden Mitglieder des Landrates
-vom 23. Februar 2021 (Stand 23. Februar 2021)
+
+Regierungsratsbeschluss<br>über die Festlegung der Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates für die Amtsdauer 2026-2030
+
+vom 18.03.2025 (Stand 19.03.2025)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 58 der Kantonsverfassung und Art. 53–56 des Wahlund Abstimmungsgesetzes vom 22. März 1997 (WAG)1),
+
+gestützt auf Art. 58 der Kantonsverfassung und Art. 53–56 des Wahl- und Abstimmungsgesetzes vom 22. März 1997 (WAG)[^1]
+
 beschliesst:
-Ziff. 1
-Aufgrund der kantonalen Einwohnerstatistik vom 31. Dezember 20202)
-haben in den Landrat des Kantons Nidwalden zu wählen:
-1
 
-Politische Gemeinde Einwohnerinnen und
-Einwohner
+###### Ziff. 1
 
-Landratsmitglieder
+<sup>1</sup> Aufgrund der kantonalen Einwohnerstatistik vom 31. Dezember 2024[^2] haben in den Landrat des Kantons Nidwalden für die Amtsdauer 2026-2030 zu wählen:
 
-Beckenried
+| Politische Gemeinde | Einwohnerinnen und Einwohner | Landratsmitglieder |
+|---|---|---|
+| Beckenried | 3'687 | 5 |
+| Buochs | 5'464 | 7 |
+| Dallenwil | 1'867 | 3 |
+| Emmetten | 1'650 | 2 |
+| Ennetbürgen | 5'265 | 7 |
+| Ennetmoos | 2'317 | 3 |
+| Hergiswil | 6'233 | 8 |
+| Oberdorf | 3'059 | 4 |
+| Stans | 8'330 | 11 |
+| Stansstad | 4'904 | 7 |
+| Wolfenschiessen | 2'115 | 3 |
 
-3'733
+<sup>2</sup> Diese Mandatsverteilung findet bei der Gesamterneuerungswahl des Landrates im Jahre 2026 Anwendung.
 
-5
+2025-021
 
-Buochs
+# Änderungstabelle - Nach Beschluss
 
-5'314
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.03.2025 | 19.03.2025 | Erlass | Erstfassung | 2025-021 |
 
-7
+# Änderungstabelle - Nach Artikel
 
-Dallenwil
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.03.2025 | 19.03.2025 | Erstfassung | 2025-021 |
 
-1'846
-
-3
-
-Emmetten
-
-1'552
-
-2
-
-Ennetbürgen
-
-4'811
-
-7
-
-Ennetmoos
-
-2'236
-
-3
-
-Hergiswil
-
-5'836
-
-8
-
-Oberdorf
-
-3'084
-
-4
-
-Stans
-
-8'083
-
-11
-
-Stansstad
-
-4'696
-
-7
-
-Wolfenschiessen
-
-2'117
-
-3
-
-Diese Mandatsverteilung findet bei der Gesamterneuerungswahl des
-Landrates im Jahre 2022 Anwendung.
-2
-
-1)
-2)
-
-NG 132.2
-A 2021, 230
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-132.12
-Ziff. 2
-Dieser Beschluss kann gemäss Art. 78 Abs. 2 und Art. 78a WAG binnen 3 Tagen nach erfolgter Veröffentlichung beim Verfassungsgericht
-angefochten werden.
-1
-
-2
-
-132.12
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-23.02.2021
-
-23.02.2021
-
-Erlass
-
-Erstfassung
-
-A 2021, 392
-
-3
-
-132.12
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-23.02.2021
-
-23.02.2021
-
-Erstfassung
-
-A 2021, 392
-
-4
+[^1]: NG 132.2
+[^2]: A 2025, Nr. 7 vom 18. Februar 2025
