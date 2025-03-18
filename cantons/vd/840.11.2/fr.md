@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "840.11.2"
 title: "RÈGLEMENT sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/211264/fr"
+version: "2025-03-19"
+source: "https://www.lexfind.ch/tolv/256447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18551"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2013 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 19.03.2025 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 09.12.2025
 
 RÈGLEMENT
 840.11.2
@@ -318,24 +318,20 @@ Art. 14
 
 Procédure
 
-Autorité compétente 1, 2
+Autorité compétente 1, 2, 3
 
 1 Le service est l'autorité compétente pour statuer sur les candidatures des locataires ou les demandes
 
 d'autorisation de sous-louer et prendre les mesures qu'impose la modification de la situation des
-locataires. Il peut déléguer ces compétences aux offices communaux du logement (cf. annexe).
-2 Les offices communaux du logement auxquels une délégation de compétence a été accordée
+locataires et sous-locataires. Il peut déléguer ces compétences aux offices communaux du logement.
+1bis Les communes sans délégation de compétences qui ont édicté des règles communales spéciales
 
-communiquent au service une copie des décisions prises en application des articles 11 et 23 du
-règlement.
-3 La procédure de demande pour les prestations circonstancielles prévue dans le règlement
-
-d'application de la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide
-à la formation et au logement cantonales vaudoises [E] est applicable.
-[E] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
-
-coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises (BLV 850.03.1)
+approuvées par le canton en application de l'art. 12 sont compétentes pour statuer sur les
+candidatures des locataires pour les logements avec aide à la pierre dégressive cantonale et
+communale. Leur décision favorable est une condition préalable à l'examen de la candidature par le
+service.
+2 ...
+3 ...
 
 Art. 15
 
@@ -348,11 +344,14 @@ l'intermédiaire du bailleur, une nouvelle demande à chaque changement de sous-
 2 La proposition de location ou la demande d'autorisation de sous-louer est soumise à l'autorité
 
 désignée à l'article 14 avant la signature du bail principal ou du bail de sous-location.
+
 1
 2
+3
 
 Modifié par le règlement du 17.01.2007 entré en vigueur le 01.03.2007
 Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 19.03.2025 entré en vigueur le 19.03.2025
 
 5
 
@@ -377,9 +376,9 @@ Situation déterminante
 
 Art. 18
 
-Contenu et communication de la décision
+Décision 3
 
-1 La décision est communiquée par l'autorité compétente ou par l'autorité de préavis:
+1 La décision est communiquée par l'autorité compétente :
 
 a.
 
@@ -391,8 +390,6 @@ b.
 
 sous pli recommandé, au bailleur et au candidat locataire lorsque les conditions ne sont pas réunies
 ou au bailleur, au locataire et au candidat sous-locataire lorsque la sous-location n'est pas autorisée.
-Elle précise en outre la voie, le mode et le délai de recours. La notification au candidat locataire ou au
-locataire et au candidat sous-locataire peut également intervenir par l'intermédiaire du bailleur.
 
 Art. 19
 
@@ -417,6 +414,10 @@ Obligation des locataires et des sous-locataires
 durable, au point que les conditions d'occupation définies dans le présent règlement ne sont plus
 respectées, l'autorité compétente doit en être informée dans les meilleurs délais, mais au plus tard à la
 fin du mois suivant celui au cours duquel la modification est intervenue.
+
+3
+
+Modifié par le règlement du 19.03.2025 entré en vigueur le 19.03.2025
 
 6
 
@@ -565,34 +566,29 @@ Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
 
 Chapitre IV
 
-Recours et sanctions
+Réclamation et sanctions 3
 
 Section I
 
-Recours
+Réclamation 3
 
 Art. 30
 
-Décisions des offices communaux du logement 1, 2
+Décisions communales 1, 2, 3
 
-1 Les décisions des offices communaux du logement qui agissent en vertu de l'article 14 peuvent faire
+1 Les décisions communales en application de ce règlement peuvent faire l'objet d'une réclamation
 
-l'objet d'un recours adressé, dans les 30 jours dès leur communication, à l'autorité dont ceux-ci
-dépendent. La loi sur la procédure administrative [K] est applicable.
+dans les 30 jours dès leur notification. La loi sur la procédure administrative est applicable.
 2…
-
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 31
 
-Décisions du service 1, 2
+Décisions du service 1, 2, 3
 
-1 Les décisions du service peuvent faire l'objet d'un recours auprès du département dans les 30 jours
+1 Les décisions du service peuvent faire l'objet d'une réclamation dans les 30 jours dès leur notification.
 
-dès leur communication. La loi sur la procédure administrative [K] est applicable.
+La loi sur la procédure administrative est applicable.
 2…
-
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Section II
 
@@ -610,9 +606,6 @@ Art. 33
 1
 
 1 L'autorité compétente peut demander au bailleur la résiliation du bail, lorsque le locataire :
-
-1
-2
 
 a.
 
@@ -632,11 +625,6 @@ d.
 sous-loue complètement ou partiellement son logement sans autorisation, refuse de dénoncer le bail
 de sous-location sur réquisition de l'autorité compétente.
 
-Modifié par le règlement du 17.01.2007 entré en vigueur le 01.03.2007
-Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
-
-9
-
 2 Dans tous les cas mentionnés à l'alinéa 1, l'autorité compétente peut supprimer les aides dans le délai
 
 de 3 mois dès la date fixée dans la seconde sommation adressée au locataire, sous pli recommandé,
@@ -644,6 +632,15 @@ ou dès la découverte par l'autorité compétente des déclarations erronées.
 3 La résiliation de bail prévue à l'alinéa 1 doit respecter le délai légal de congé de 3 mois pour les
 
 termes usuels cantonaux.
+3
+1
+2
+
+Modifié par le règlement du 19.03.2025 entré en vigueur le 19.03.2025
+Modifié par le règlement du 17.01.2007 entré en vigueur le 01.03.2007
+Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
+
+9
 
 Chapitre V
 
