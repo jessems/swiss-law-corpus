@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Übereinkommen vom 9. September 2002 über die Vorrechte und Immunitäten des Internationalen Strafgerichtshofs"
 lang: "de"
-version: "2020-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20200529/de/xml/fedlex-data-admin-ch-eli-cc-2012-665-20200529-de-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20250320/de/xml/fedlex-data-admin-ch-eli-cc-2012-665-20250320-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2012** 5735
 
 Abgeschlossen in New York am 9. September 2002 <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. September 2012 <br>In Kraft getreten für die Schweiz am 25. Oktober 2012
 
-(Stand am 29. Mai 2020)
+(Stand am 20. März 2025)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -396,7 +396,7 @@ Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. Mai 2020
+Geltungsbereich am 20. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -445,6 +445,7 @@ Geltungsbereich am 29. Mai 2020
 | Malta* | 21. September | 2011 B | 21. Oktober | 2011 |
 | Mexiko* | 26. September | 2007 B | 26. Oktober | 2007 |
 | Moldau* | 17. Mai | 2017 B | 16. Juni | 2017 |
+| Mongolei | 25. April | 2022 | 25. Mai | 2022 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Namibia | 29. Januar | 2004 | 22. Juli | 2004 |
 | Neuseeland* <sup>b</sup> | 14. April | 2004 | 22. Juli | 2004 |
@@ -489,12 +490,12 @@ Geltungsbereich am 29. Mai 2020
 | Insel Man | 11. Februar | 2013 | 13. März | 2013 |
 | Kaimaninseln | 11. März | 2010 | 11. März | 2010 |
 | Montserrat | 11. März | 2010 | 11. März | 2010 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 11. März | 2010 | 11. März | 2010 |
-| St. Helena und Nebengebiete (Ascension und Tristan da Cunha) | 11. März | 2010 | 11. März | 2010 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 11. März | 2010 | 11. März | 2010 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 11. März | 2010 | 11. März | 2010 |
 | Turks- und Caicosinseln | 11. März | 2010 | 11. März | 2010 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 18. August | 2005 | 17. September | 2005 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.<br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.<br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Abkommen findet keine Anwendung auf die Färöer Inseln.<sup>b</sup> Die Ratifikation findet keine Anwendung auf Tokelau solange die Regierung Neuseelands keine entsprechende Erklärung hinterlegt hat. |  |  |  |  |
 
 Erklärung
