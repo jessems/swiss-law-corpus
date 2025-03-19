@@ -4,12 +4,14 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale"
 lang: "it"
-version: "2020-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20200407/it/xml/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20200407-it-xml-3.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20250320/it/xml/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20250320-it-xml-1.xml"
 format: "akn"
 ---
 
 0.451.41
+
+<sup></sup>RU **1975**2223; FF **1974**II 541
 
 Traduzione
 
@@ -17,7 +19,7 @@ Convenzione<br>per la protezione<br>del patrimonio mondiale culturale e naturale
 
 Conchiusa a Parigi il 23 novembre 1972<br>Approvata dall’Assemblea federale il 19 giugno 1975[^1]<br>Istrumento di ratificazione depositato il 17 settembre 1975<br>Entrata in vigore per la Svizzera il 17 dicembre 1975
 
-(Stato 7 aprile 2020)
+(Stato 20 marzo 2025)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, riunita a Parigi dal 17 ottobre al 21 novembre 1972 in diciassettesima sessione,
 
@@ -328,9 +330,9 @@ Fatto a Parigi, il ventitrè novembre 1972, in due esemplari autentici firmati d
 | Il Presidente della Conferenza generale: Toru Haguiwara | Il Direttore generale: René Maheu |
 |---|---|
 
-Campo d’applicazione il 7 aprile 2020
+Campo d’applicazione il 20 marzo 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 20 marzo | 1979 | 20 giugno | 1979 |
 | Albania | 10 luglio | 1989 | 10 ottobre | 1989 |
@@ -457,6 +459,7 @@ Campo d’applicazione il 7 aprile 2020
 | Mozambico | 27 novembre | 1982 | 27 febbraio | 1983 |
 | Myanmar | 29 aprile | 1994 | 29 luglio | 1994 |
 | Namibia | 6 aprile | 2000 | 6 luglio | 2000 |
+| Nauru | 22 luglio | 2024 | 22 ottobre | 2024 |
 | Nepal | 20 giugno | 1978 | 20 settembre | 1978 |
 | Nicaragua | 17 dicembre | 1979 | 17 marzo | 1980 |
 | Niger | 23 dicembre | 1974 | 17 dicembre | 1975 |
@@ -514,6 +517,7 @@ Campo d’applicazione il 7 aprile 2020
 | Siria | 14 agosto | 1975 | 17 dicembre | 1975 |
 | Slovacchia | 31 marzo | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 5 novembre | 1992 S | 25 giugno | 1991 |
+| Somalia | 23 luglio | 2020 | 23 ottobre | 2020 |
 | Spagna | 4 maggio | 1982 | 4 agosto | 1982 |
 | Sri Lanka | 6 giugno | 1980 | 6 settembre | 1980 |
 | Stati Uniti <sup>a</sup> | 7 dicembre | 1973 | 17 dicembre | 1975 |
@@ -533,6 +537,7 @@ Campo d’applicazione il 7 aprile 2020
 | Tunisia | 10 marzo | 1975 | 17 dicembre | 1975 |
 | Turchia | 16 marzo | 1983 | 16 giugno | 1983 |
 | Turkmenistan | 30 settembre | 1994 S | 26 dicembre | 1991 |
+| Tuvalu | 18 maggio | 2023 | 18 agosto | 2023 |
 | Ucraina | 12 ottobre | 1988 | 12 gennaio | 1989 |
 | Uganda | 20 novembre | 1987 | 20 febbraio | 1988 |
 | Ungheria | 15 luglio | 1985 | 15 ottobre | 1985 |
@@ -544,10 +549,7 @@ Campo d’applicazione il 7 aprile 2020
 | Yemen | 7 ottobre | 1980 | 7 gennaio | 1981 |
 | Zambia | 4 giugno | 1984 | 4 settembre | 1984 |
 | Zimbabwe | 16 agosto | 1982 | 16 novembre | 1982 |
-| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1 della Conv. |  |  |  |  |
-| <sup>b</sup> Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>c</sup> Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): https://www.unesco.org/fr/legal-affairs/convention-concerning-protection-world-cultural-and-natural-heritage o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1 della Conv.<sup>b</sup> Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>c</sup> Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
-[^1]: RU 1975 2223; FF 1974 II 541 Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
+[^1]: Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
 [^2]: RS 0.120

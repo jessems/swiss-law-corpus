@@ -4,14 +4,14 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convention du 23 novembre 1972 pour la protection du patrimoine mondial culturel et naturel"
 lang: "fr"
-version: "2020-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20200407/fr/xml/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20200407-fr-xml-3.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20250320-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.451.41
 
-RO **1975** 2223; FF **1974** II 553
+<sup></sup>RO **1975** 2223; FF **1974** II 553
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 17 septembre 1975
 
 Entrée en vigueur pour la Suisse le 17 décembre 1975
 
-(Etat le 7 avril 2020)
+(État le 20 mars 2025)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture, réunie à Paris du 17 octobre au 21 novembre 1972, en sa dix‑septième session,
 
@@ -336,9 +336,9 @@ Fait à Paris, ce vingt‑troisième jour de novembre 1972, en deux exemplaires 
 | Le Président de la Conférence générale: Toru Haguiwara | Le Directeur général: René Maheu |
 |---|---|
 
-Champ d’application le 7 avril 2020
+Champ d’application le 20 mars 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 20 mars | 1979 | 20 juin | 1979 |
 | Afrique du Sud <sup>a</sup> | 10 juillet | 1997 | 10 octobre | 1997 |
@@ -422,6 +422,7 @@ Champ d’application le 7 avril 2020
 | Hongrie | 15 juillet | 1985 | 15 octobre | 1985 |
 | Îles Cook | 16 janvier | 2009 | 16 avril | 2009 |
 | Îles Marshall | 24 avril | 2002 | 24 juillet | 2002 |
+| Îles Salomon | 10 juin | 1992 | 10 septembre | 1992 |
 | Inde | 14 novembre | 1977 | 14 février | 1978 |
 | Indonésie | 6 juillet | 1989 | 6 octobre | 1989 |
 | Iran | 26 février | 1975 | 17 décembre | 1975 |
@@ -465,6 +466,7 @@ Champ d’application le 7 avril 2020
 | Mozambique | 27 novembre | 1982 | 27 février | 1983 |
 | Myanmar | 29 avril | 1994 | 29 juillet | 1994 |
 | Namibie | 6 avril | 2000 | 6 juillet | 2000 |
+| Nauru | 22 juillet | 2024 | 22 octobre | 2024 |
 | Népal | 20 juin | 1978 | 20 septembre | 1978 |
 | Nicaragua | 17 décembre | 1979 | 17 mars | 1980 |
 | Niger | 23 décembre | 1974 | 17 décembre | 1975 |
@@ -484,7 +486,7 @@ Champ d’application le 7 avril 2020
 | Pays-Bas | 26 août | 1992 | 26 novembre | 1992 |
 | Aruba | 22 mars | 1993 | 16 décembre | 1992 |
 | Curaçao | 26 août | 1992 | 26 novembre | 1992 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 26 août | 1992 | 26 novembre | 1992 |
+| Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 26 août | 1992 | 26 novembre | 1992 |
 | Sint Maarten | 26 août | 1992 | 26 novembre | 1992 |
 | Pérou | 24 février | 1982 | 24 mai | 1982 |
 | Philippines | 19 septembre | 1985 | 19 décembre | 1985 |
@@ -502,13 +504,13 @@ Champ d’application le 7 avril 2020
 | Gibraltar | 29 mai | 1984 | 29 août | 1984 |
 | Île de Man | 29 mai | 1984 | 29 août | 1984 |
 | Îles Cayman | 29 mai | 1984 | 29 août | 1984 |
-| Îles Falkland et dépendances (Géorgie du Sud et îles Sandwich du Sud) | 29 mai | 1984 | 29 août | 1984 |
-| Îles Pitcairn (Ducie, Oeno, Henderson et Pitcairn) | 29 mai | 1984 | 29 août | 1984 |
+| Îles Falkland et dépendances <br> (Géorgie du Sud et îles Sandwich <br> du Sud) | 29 mai | 1984 | 29 août | 1984 |
+| Îles Pitcairn (Ducie, Oeno, <br> Henderson et Pitcairn) | 29 mai | 1984 | 29 août | 1984 |
 | Îles Turques et Caïques | 29 mai | 1984 | 29 août | 1984 |
 | Îles Vierges britanniques | 29 mai | 1984 | 29 août | 1984 |
 | Jersey | 29 février | 1996 | 29 mai | 1996 |
 | Montserrat | 29 mai | 1984 | 29 août | 1984 |
-| Sainte-Hélène et dépendances (Ascension et Tristan da Cunha) | 29 mai | 1984 | 29 août | 1984 |
+| Sainte-Hélène et dépendances <br> (Ascension et Tristan da Cunha) | 29 mai | 1984 | 29 août | 1984 |
 | Russie | 12 octobre | 1988 | 12 janvier | 1989 |
 | Rwanda | 28 décembre | 2000 | 28 mars | 2001 |
 | Saint-Kitts-et-Nevis | 10 juillet | 1986 | 10 octobre | 1986 |
@@ -516,7 +518,6 @@ Champ d’application le 7 avril 2020
 | Saint-Marin | 18 octobre | 1991 | 18 janvier | 1992 |
 | Saint-Siège <sup>a</sup> | 7 octobre | 1982 A | 7 janvier | 1983 |
 | Saint-Vincent-et-les Grenadines | 3 février | 2003 | 3 mai | 2003 |
-| Salomon, Îles | 10 juin | 1992 | 10 septembre | 1992 |
 | Samoa | 28 août | 2001 A | 28 novembre | 2001 |
 | Sao Tomé-et-Principe | 25 juillet | 2006 | 25 octobre | 2006 |
 | Sénégal | 13 février | 1976 | 13 mai | 1976 |
@@ -526,6 +527,7 @@ Champ d’application le 7 avril 2020
 | Singapour | 19 juin | 2012 A | 19 septembre | 2012 |
 | Slovaquie | 31 mars | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 5 novembre | 1992 S | 25 juin | 1991 |
+| Somalie | 23 juillet | 2020 | 23 octobre | 2020 |
 | Soudan | 6 juin | 1974 | 17 décembre | 1975 |
 | Soudan du Sud* | 9 mars | 2016 | 9 juin | 2016 |
 | Sri Lanka | 6 juin | 1980 | 6 septembre | 1980 |
@@ -544,6 +546,7 @@ Champ d’application le 7 avril 2020
 | Tunisie | 10 mars | 1975 | 17 décembre | 1975 |
 | Turkménistan | 30 septembre | 1994 S | 26 décembre | 1991 |
 | Turquie | 16 mars | 1983 | 16 juin | 1983 |
+| Tuvalu | 18 mai | 2023 | 18 août | 2023 |
 | Ukraine | 12 octobre | 1988 | 12 janvier | 1989 |
 | Uruguay | 9 mars | 1989 | 9 juin | 1989 |
 | Vanuatu | 13 juin | 2002 | 13 septembre | 2002 |
@@ -552,7 +555,7 @@ Champ d’application le 7 avril 2020
 | Yémen | 7 octobre | 1980 | 7 janvier | 1981 |
 | Zambie | 4 juin | 1984 | 4 septembre | 1984 |
 | Zimbabwe | 16 août | 1982 | 16 novembre | 1982 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie ne se considère pas lié par les dispositions de l’art. 16 par. 1 de la Convention.<sup>b</sup> Du 29 août 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 9 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>c</sup> Du 30 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 11 oct. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/fr/legal-affairs/convention-concerning-protection-world-cultural-and-natural-heritage ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie ne se considère pas lié par les dispositions de l’art. 16 par. 1 de la Convention.<sup>b</sup> Du 29 août 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 9 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>c</sup> Du 30 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 11 oct. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 19 juin 1975 (RO 1975 2221)
 [^2]: RS 0.120
