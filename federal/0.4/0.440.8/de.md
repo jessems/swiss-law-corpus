@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2024-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240729/de/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240729-de-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20250320/de/xml/fedlex-data-admin-ch-eli-cc-2008-676-20250320-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2008** 4823; BBl **2007** 7297
 
 Abgeschlossen in Paris am 20. Oktober 2005 <br>Von der Bundesversammlung genehmigt am 20. März 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008 <br>In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 29. Juli 2024)
+(Stand am 20. März 2025)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen <br>für Erziehung, Wissenschaft und Kultur,
 
@@ -510,7 +510,7 @@ Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder. Sofern d
 
 Bei Uneinigkeit darüber, ob die Vergleichskommission zuständig ist, entscheidet die Kommission.
 
-Geltungsbereich am 29. Juli 2024
+Geltungsbereich am 20. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -524,7 +524,7 @@ Geltungsbereich am 29. Juli 2024
 | Äquatorialguinea | 17. Juni | 2010 | 17. September | 2010 |
 | Argentinien* | 7. Mai | 2008 | 7. August | 2008 |
 | Armenien | 27. Februar | 2007 B | 27. Mai | 2007 |
-| Aserbaidschan | 15. Februar | 2010 B | 15. Mai | 2010 |
+| Aserbaidschan* | 15. Februar | 2010 B | 15. Mai | 2010 |
 | Äthiopien | 2. September | 2008 | 2. Dezember | 2008 |
 | Australien* | 18. September | 2009 B | 18. Dezember | 2009 |
 | Bahamas | 29. Dezember | 2014 | 29. März | 2015 |
@@ -635,6 +635,8 @@ Geltungsbereich am 29. Juli 2024
 | Rumänien | 20. Juli | 2006 B | 18. März | 2007 |
 | Sambia | 11. Juli | 2023 B | 11. Oktober | 2023 |
 | Samoa | 23. Oktober | 2015 B | 23. Januar | 2016 |
+| San Marino | 10. Dezember | 2024 B | 10. März | 2025 |
+| São Tomé und Príncipe | 3. Oktober | 2024 | 3. Oktober | 2025 |
 | Saudi-Arabien | 22. April | 2024 B | 22. Juli | 2024 |
 | Schweden | 18. Dezember | 2006 | 18. März | 2007 |
 | Schweiz | 16. Juli | 2008 | 16. Oktober | 2008 |
@@ -673,7 +675,7 @@ Geltungsbereich am 29. Juli 2024
 | Vietnam* | 7. August | 2007 | 7. November | 2007 |
 | Vereinigte Arabische Emirate* | 6. Juni | 2012 B | 6. September | 2012 |
 | Zypern | 19. Dezember | 2006 | 19. März | 2007 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-and-promotion-diversity-cultural-expressions?hub=66535 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2008 4821
 [^2]: SR 0.120
