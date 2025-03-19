@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20250101-de-xml-1.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20250320/de/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20250320-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ AS **1972**1073; BBl **1969**II 1
 
 Abgeschlossen in Genf am 30. September 1957 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1969[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1972 <br>In Kraft getreten für die Schweiz am 20. Juli 1972 <br>Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970 <br>und 30. Dezember 1971
 
-(Stand am 1. Januar 2025)
+(Stand am 20. März 2025)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr zu erhöhen,
 
@@ -59,7 +59,7 @@ Die Anlagen dieses Übereinkommens sind wesentliche Bestandteile des Übereinkom
 
 <sup>2.</sup> Fahrzeuge, die beim Inkrafttreten dieses Übereinkommens auf dem Gebiet einer Vertragspartei im Verkehr gewesen oder innerhalb von zwei Monaten seit diesem Zeitpunkt in den Verkehr gekommen sind, dürfen innerhalb von drei Jahren seit dem Tage dieses Inkrafttretens gefährliche Güter im internationalen Verkehr auch dann befördern, wenn ihre Bauart und ihre Ausrüstung den Bedingungen der Anlage B für die Beförderung nicht völlig entsprechen. Sonderbestimmungen der Anlage B können diese Frist abkürzen.
 
-<sup>3.</sup> Die Vertragsparteien behalten das Recht, durch zwei- oder mehrseitige Sonderabkommen zu vereinbaren, dass bestimmte gefährliche Güter, die nach diesem Übereinkommen von der Beförderung im internationalen Verkehr ausgeschlossen sind, unter gewissen Bedingungen im internationalen Verkehr auf ihren Gebieten befördert werden dürfen oder dass gefährliche Güter, die nach diesem Übereinkommen im internationalen Verkehr nur unter besonderen Bedingungen befördert werden dürfen, zur Beförderung im internationalen Verkehr auf ihren Gebieten unter Bedingungen zugelassen werden, die leichter sind als die Bedingungen der Anlagen dieses Übereinkommens. Die nach diesem Absatz in Betracht kommenden zwei- oder mehrseitigen Sonderabkommen werden dem Generalsekretär der Vereinten Nationen mitgeteilt, der sie den Vertragsparteien bekannt gibt, die diese Abkommen nicht unterzeichnet haben.
+<sup>3.</sup> Die Vertragsparteien behalten das Recht, durch zwei- oder mehrseitige Sonderabkommen zu vereinbaren, dass bestimmte gefährliche Güter, die nach diesem Übereinkommen von der Beförderung im internationalen Verkehr ausgeschlossen sind, unter gewissen Bedingungen im internationalen Verkehr auf ihren Gebieten befördert werden dürfen oder dass gefährliche Güter, die nach diesem Übereinkommen im internationalen Verkehr nur unter besonderen Bedingungen befördert werden dürfen, zur <br>Beförderung im internationalen Verkehr auf ihren Gebieten unter Bedingungen zugelassen werden, die leichter sind als die Bedingungen der Anlagen dieses Übereinkommens. Die nach diesem Absatz in Betracht kommenden zwei- oder mehrseitigen Sonderabkommen werden dem Generalsekretär der Vereinten Nationen mitgeteilt, der sie den Vertragsparteien bekannt gibt, die diese Abkommen nicht unterzeichnet haben.
 
 ###### Art. 5
 
@@ -142,10 +142,12 @@ Jede vorgeschlagene Änderung der Anlagen gilt als angenommen, wenn nicht innerh
 
 <sup>4.</sup> Der Generalsekretär teilt so bald wie möglich allen Vertragsparteien und allen nach Artikel 6 Absatz 1 in Betracht kommenden Staaten jede Einwendung mit, die er von den Vertragsparteien gegen eine vorgeschlagene Änderung erhalten hat.
 
-<sup>5.</sup> Gilt die vorgeschlagene Änderung der Anlagen nicht als angenommen, hat aber wenigstens eine der Vertragsparteien, die den Vorschlag nicht eingereicht haben, dem Generalsekretär schriftlich ihre Zustimmung zu dem Vorschlag mitgeteilt, so beruft der Generalsekretär eine Tagung aller Vertragsparteien und aller nach Artikel 6 Absatz 1 in Betracht kommenden Staaten ein, und zwar innerhalb von drei Monaten nach Ablauf der dreimonatigen Frist, während der nach Absatz 3 Einwendungen gegen die Änderung vorzubringen sind. Der Generalsekretär kann zu dieser Tagung auch Vertreter
+<sup>5.</sup>
+
+Gilt die vorgeschlagene Änderung der Anlagen nicht als angenommen, hat aber wenigstens eine der Vertragsparteien, die den Vorschlag nicht eingereicht haben, dem Generalsekretär schriftlich ihre Zustimmung zu dem Vorschlag mitgeteilt, so beruft der Generalsekretär eine Tagung aller Vertragsparteien und aller nach Artikel 6 Absatz 1 in Betracht kommenden Staaten ein, und zwar innerhalb von drei Monaten nach Ablauf der dreimonatigen Frist, während der nach Absatz 3 Einwendungen gegen die Änderung vorzubringen sind. Der Generalsekretär kann zu dieser Tagung auch Vertreter:
 
 - a) staatlicher internationaler Organisationen, die für Beförderungsfragen zuständig sind;
-- b) nichtstaatlicher internationaler Organisationen, deren Tätigkeit unmittelbar mit der Beförderung gefährlicher Güter in den Gebieten der Vertragsparteien zusammenhängt,
+- b) nichtstaatlicher internationaler Organisationen, deren Tätigkeit unmittelbar mit der Beförderung gefährlicher Güter in den Gebieten der Vertragsparteien zusammenhängt;
 
 einladen.
 
@@ -195,9 +197,9 @@ Bei der Unterzeichnung des Europäischen Übereinkommens über die international
 
 Anlagen A und B
 
-Geltungsbereich am 22. Juli 2022
+Geltungsbereich am 20. März 2025
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 26. Januar | 2005 B | 26. Februar | 2005 |
 | Andorra | 9. März | 2009 B | 9. April | 2009 |
@@ -248,11 +250,12 @@ Geltungsbereich am 22. Juli 2022
 | Tunesien | 3. September | 2008 B | 3. Oktober | 2008 |
 | Türkei | 22. Februar | 2010 B | 22. März | 2010 |
 | Ukraine | 1. Mai | 2000 B | 1. Juni | 2000 |
-| Ungarn* | 19. Juli | 1979 B | 19. August | 1979 |
+| Uganda | 23. August | 2022 B | 23. September | 2022 |
+| Ungarn | 19. Juli | 1979 B | 19. August | 1979 |
 | Usbekistan | 24. Januar | 2020 B | 24. Februar | 2020 |
 | Vereinigtes Königreich | 29. Juni | 1968 | 29. Juli | 1968 |
 | Zypern | 19. April | 2004 B | 19. Mai | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung.
 [^2]: Berichtigung vom 23. Febr. 2022 (AS 2022 127).
