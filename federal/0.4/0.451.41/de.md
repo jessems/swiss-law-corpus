@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt"
 lang: "de"
-version: "2020-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20200407/de/xml/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20200407-de-xml-3.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20250320/de/xml/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20250320-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1975** 2223; BBl **1974** II 549
 
 Abgeschlossen in Paris am 23. November 1972 <br>Von der Bundesversammlung genehmigt am 19. Juni 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 17. September 1975 <br>In Kraft getreten für die Schweiz am 17. Dezember 1975
 
-(Stand am 7. April 2020)
+(Stand am 20. März 2025)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur, die vom 17. Oktober bis 21. November 1972 in Paris zu ihrer 17. Tagung zusammengetreten ist ‑
 
@@ -328,7 +328,7 @@ Geschehen zu Paris am dreiundzwanzigsten November 1972 in zwei authentischen Aus
 | Der Präsident der Generalkonferenz: Toru Haguiwara | Der Generaldirektor: René Maheu |
 |---|---|
 
-Geltungsbereich am 7. April 2020
+Geltungsbereich am 20. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -452,6 +452,7 @@ Geltungsbereich am 7. April 2020
 | Mosambik | 27. November | 1982 | 27. Februar | 1983 |
 | Myanmar | 29. April | 1994 | 29. Juli | 1994 |
 | Namibia | 6. April | 2000 | 6. Juli | 2000 |
+| Nauru | 22. Juli | 2024 | 22. Oktober | 2024 |
 | Nepal | 20. Juni | 1978 | 20. September | 1978 |
 | Neuseeland <sup>a</sup> | 22. November | 1984 | 22. Februar | 1985 |
 | Nicaragua | 17. Dezember | 1979 | 17. März | 1980 |
@@ -496,6 +497,7 @@ Geltungsbereich am 7. April 2020
 | Singapur | 19. Juni | 2012 B | 19. September | 2012 |
 | Slowakei | 31. März | 1993 N | 1. Januar | 1993 |
 | Slowenien | 5. November | 1992 N | 25. Juni | 1991 |
+| Somalia | 23. Juli | 2020 | 23. Oktober | 2020 |
 | Spanien | 4. Mai | 1982 | 4. August | 1982 |
 | Sri Lanka | 6. Juni | 1980 | 6. September | 1980 |
 | St. Kitts und Nevis | 10. Juli | 1986 | 10. Oktober | 1986 |
@@ -518,6 +520,7 @@ Geltungsbereich am 7. April 2020
 | Tunesien | 10. März | 1975 | 17. Dezember | 1975 |
 | Türkei | 16. März | 1983 | 16. Juni | 1983 |
 | Turkmenistan | 30. September | 1994 N | 26. Dezember | 1991 |
+| Tuvalu | 18. Mai | 2023 | 18. August | 2023 |
 | Uganda | 20. November | 1987 | 20. Februar | 1988 |
 | Ukraine | 12. Oktober | 1988 | 12. Januar | 1989 |
 | Ungarn | 15. Juli | 1985 | 15. Oktober | 1985 |
@@ -538,13 +541,13 @@ Geltungsbereich am 7. April 2020
 | Jersey <sup>d</sup> | 29. Februar | 1996 | 29. Mai | 1996 |
 | Kaimaninseln | 29. Mai | 1984 | 29. August | 1984 |
 | Montserrat | 29. Mai | 1984 | 29. August | 1984 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 29. Mai | 1984 | 29. August | 1984 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 29. Mai | 1984 | 29. August | 1984 |
 | St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 29. Mai | 1984 | 29. August | 1984 |
 | Turks- und Caicosinseln | 29. Mai | 1984 | 29. August | 1984 |
 | Vietnam | 19. Oktober | 1987 | 19. Januar | 1988 |
 | Zentralafrikanische Republik | 22. Dezember | 1980 | 22. März | 1981 |
 | Zypern | 13. August | 1975 | 17. Dezember | 1975 |
-| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/fr/legal-affairs/convention-concerning-protection-world-cultural-and-natural-heritage eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Art. 16 Abs. 1 des Übereink. nicht als gebunden. |  |  |  |  |
 | <sup>b</sup> Vom 29. Aug. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>c</sup> Vom 30. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 11. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
