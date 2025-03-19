@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2024-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240729/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240729-it-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20250320-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla protezione e la promozione<br>della diversità delle espres
 
 Conclusa a Parigi il 20 ottobre 2005<br>Approvata dall’Assemblea federale il 20 marzo 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008<br>Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 29 luglio 2024)
+(Stato 20 marzo 2025)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -507,7 +507,7 @@ La Commissione di conciliazione adotta le sue decisioni alla maggioranza dei vot
 
 Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazione, spetta alla Commissione stessa decidere in merito.
 
-Campo d’applicazione il 29 luglio 2024
+Campo d’applicazione il 20 marzo 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -520,6 +520,7 @@ Campo d’applicazione il 29 luglio 2024
 | Arabia Saudita | 22 aprile | 2024 A | 22 luglio | 2024 |
 | Argentina<sup>*</sup> | 7 maggio | 2008 | 7 agosto | 2008 |
 | Armenia | 27 febbraio | 2007 A | 27 maggio | 2007 |
+| Azerbaigian* | 15 febbraio | 2010 A | 15 maggio | 2010 |
 | Australia<sup>*</sup> | 18 settembre | 2009 A | 18 dicembre | 2009 |
 | Austria | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Azerbaigian | 15 febbraio | 2010 A | 15 maggio | 2010 |
@@ -639,6 +640,7 @@ Campo d’applicazione il 29 luglio 2024
 | Saint Lucia | 1° febbraio | 2007 | 1° maggio | 2007 |
 | Saint Vincent e Grenadine | 25 settembre | 2009 A | 25 dicembre | 2009 |
 | Samoa | 23 ottobre | 2015 A | 23 gennaio | 2016 |
+| San Marino | 10 dicembre | 2024 A | 10 marzo | 2025 |
 | Seicelle | 20 giugno | 2008 A | 20 settembre | 2008 |
 | Senegal | 7 novembre | 2006 | 18 marzo | 2007 |
 | Serbia | 2 luglio | 2009 | 2 ottobre | 2009 |
@@ -651,6 +653,7 @@ Campo d’applicazione il 29 luglio 2024
 | Sudan del Sud | 9 marzo | 2016 A | 9 giugno | 2016 |
 | Svezia | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Svizzera | 16 luglio | 2008 | 16 ottobre | 2008 |
+| São Tomé e Príncipe | 3 ottobre | 2024 | 3 ottobre | 2025 |
 | Tagikistan | 24 ottobre | 2007 | 24 gennaio | 2008 |
 | Tanzania | 18 ottobre | 2011 | 18 gennaio | 2012 |
 | Timor Est | 31 ottobre | 2016 A | 31 gennaio | 2017 |
@@ -670,7 +673,7 @@ Campo d’applicazione il 29 luglio 2024
 | Zambia | 11 luglio | 2023 A | 11 ottobre | 2023 |
 | Zimbabwe | 15 maggio | 2008 | 15 agosto | 2008 |
 | Yemen | 5 giugno | 2024 | 5 settembre | 2024 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, puo essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-and-promotion-diversity-cultural-expressions?hub=66535 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 
 [^1]: RU 2008 4821

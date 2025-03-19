@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2024-07-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20240729/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20240729-fr-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20250320-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 16 juillet 2008
 
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(État le 29 juillet 2024)
+(État le 20 mars 2025)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture,
 
@@ -514,7 +514,7 @@ La Commission de conciliation prend ses décisions à la majorité des voix de s
 
 En cas de désaccord au sujet de la compétence de la Commission de conciliation, celle-ci décide si elle est ou non compétente.
 
-Champ d’application le 29 juillet 2024
+Champ d’application le 20 mars 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -531,7 +531,7 @@ Champ d’application le 29 juillet 2024
 | Arménie | 27 février | 2007 A | 27 mai | 2007 |
 | Australie* | 18 septembre | 2009 A | 18 décembre | 2009 |
 | Autriche | 18 décembre | 2006 | 18 mars | 2007 |
-| Azerbaïdjan | 15 février | 2010 A | 15 mai | 2010 |
+| Azerbaïdjan* | 15 février | 2010 A | 15 mai | 2010 |
 | Bahamas | 29 décembre | 2014 | 29 mars | 2015 |
 | Bangladesh | 31 mai | 2007 | 31 août | 2007 |
 | Barbade | 2 octobre | 2008 A | 2 janvier | 2009 |
@@ -647,9 +647,11 @@ Champ d’application le 29 juillet 2024
 | Royaume-Uni | 7 décembre | 2008 | 7 mars | 2008 |
 | Rwanda | 16 juillet | 2012 | 16 octobre | 2012 |
 | Saint-Kitts-et-Nevis | 26 avril | 2016 | 26 juillet | 2016 |
+| Saint-Marin | 10 décembre | 2024 A | 10 mars | 2025 |
 | Saint-Vincent-et-les Grenadines | 25 septembre | 2009 A | 25 décembre | 2009 |
 | Sainte-Lucie | 1<sup>er</sup> février | 2007 | 1<sup>er</sup> mai | 2007 |
 | Samoa | 23 octobre | 2015 A | 23 janvier | 2016 |
+| Sao Tomé-et-Principe | 3 octobre | 2024 | 3 octobre | 2025 |
 | Sénégal | 7 novembre | 2006 | 18 mars | 2007 |
 | Serbie | 2 juillet | 2009 | 2 octobre | 2009 |
 | Seychelles | 20 juin | 2008 A | 20 septembre | 2008 |
@@ -677,7 +679,7 @@ Champ d’application le 29 juillet 2024
 | Yémen | 5 juin | 2024 | 5 septembre | 2024 |
 | Zambie | 11 juillet | 2023 A | 11 octobre | 2023 |
 | Zimbabwe | 15 mai | 2008 | 15 août | 2008 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-and-promotion-diversity-cultural-expressions?hub=66535 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
 
 [^1]: RO 2008 4821
 [^2]: RS 0.120
