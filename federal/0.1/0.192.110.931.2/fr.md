@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Accord du 9 septembre 2002 sur les privilèges et immunités de la Cour pénale internationale"
 lang: "fr"
-version: "2020-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20200529/fr/xml/fedlex-data-admin-ch-eli-cc-2012-665-20200529-fr-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-2012-665-20250320-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 25 septembre 2012
 
 Entré en vigueur pour la Suisse le 25 octobre 2012
 
-(Etat le 29 mai 2020)
+(État le 20 mars 2025)
 
 Les États Parties au présent Accord,
 
@@ -92,11 +92,11 @@ Les archives de la Cour, tous papiers et documents, quelle qu’en soit la forme
 
 <sup>3.</sup> Les articles ainsi importés ou achetés en franchise ne peuvent être vendus ou autrement aliénés sur le territoire d’un État Partie, à moins que ce ne soit à des conditions agréées par les autorités compétentes de cet État Partie.
 
-# rt. 9Remboursement des droits et/ou taxes
+###### Art. 9 Remboursement des droits et/ou taxes
 
-1. La Cour ne revendique, en principe, ni l’exonération des droits et taxes entrant dans le prix des biens mobiliers ou immobiliers ni les taxes perçues pour services fournis. Cependant, quand elle effectue pour son usage officiel des achats importants de biens et d’articles ou de services dont le prix inclut ou peut inclure des droits ou taxes identifiables, les États Parties prennent les dispositions administratives appropriées pour l’exonérer de ces droits et taxes ou lui rembourser le montant des droits et taxes acquittés.
+<sup>1.</sup> La Cour ne revendique, en principe, ni l’exonération des droits et taxes entrant dans le prix des biens mobiliers ou immobiliers ni les taxes perçues pour services fournis. Cependant, quand elle effectue pour son usage officiel des achats importants de biens et d’articles ou de services dont le prix inclut ou peut inclure des droits ou taxes identifiables, les États Parties prennent les dispositions administratives appropriées pour l’exonérer de ces droits et taxes ou lui rembourser le montant des droits et taxes acquittés.
 
-2. Les articles ainsi achetés en franchise ou ayant donné lieu à un remboursement ne peuvent être vendus ou autrement aliénés qu’aux conditions fixées par l’État Partie qui a accordé l’exonération ou le remboursement. Il n’est accordé aucune exonération ni aucun remboursement des redevances acquittées par la Cour pour l’utilisation de services publics.
+<sup>2.</sup> Les articles ainsi achetés en franchise ou ayant donné lieu à un remboursement ne peuvent être vendus ou autrement aliénés qu’aux conditions fixées par l’État Partie qui a accordé l’exonération ou le remboursement. Il n’est accordé aucune exonération ni aucun remboursement des redevances acquittées par la Cour pour l’utilisation de services publics.
 
 ###### Art. 10 Fonds et absence de toutes restrictions en matière de change
 
@@ -400,9 +400,9 @@ L’original du présent Accord, dont les textes anglais, arabe, chinois, espagn
 
 (Suivent les signatures)
 
-Champ d’application le 29 mai 2020
+Champ d’application le 20 mars 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 2 août | 2006 A | 1<sup>er</sup> septembre | 2006 |
 | Allemagne* | 2 septembre | 2004 | 2 octobre | 2004 |
@@ -453,6 +453,7 @@ Champ d’application le 29 mai 2020
 | Malte* | 21 septembre | 2011 A | 21 octobre | 2011 |
 | Mexique* | 26 septembre | 2007 A | 26 octobre | 2007 |
 | Moldova* | 17 mai | 2017 A | 16 juin | 2017 |
+| Mongolie | 25 avril | 2022 | 25 mai | 2022 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Namibie | 29 janvier | 2004 | 22 juillet | 2004 |
 | Norvège | 10 septembre | 2002 | 22 juillet | 2004 |
@@ -485,7 +486,7 @@ Champ d’application le 29 mai 2020
 | Îles Turques et Caïques | 11 mars | 2010 | 11 mars | 2010 |
 | Îles Vierges britanniques | 11 mars | 2010 | 11 mars | 2010 |
 | Montserrat | 11 mars | 2010 | 11 mars | 2010 |
-| Sainte-Hélène et dépendances (Ascension et Tristan da Cunha) | 11 mars | 2010 | 11 mars | 2010 |
+| Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 11 mars | 2010 | 11 mars | 2010 |
 | Saint-Marin | 12 mars | 2020 A | 11 avril | 2020 |
 | Samoa | 8 avril | 2016 A | 8 mai | 2016 |
 | Sénégal | 30 septembre | 2014 | 30 octobre | 2014 |
@@ -498,7 +499,7 @@ Champ d’application le 29 mai 2020
 | Tunisie | 29 juin | 2011 A | 29 juillet | 2011 |
 | Ukraine* | 29 janvier | 2007 A | 28 février | 2007 |
 | Uruguay | 3 novembre | 2006 | 3 décembre | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>L’accord ne s’applique pas aux îles Féroé.<sup>b</sup> La ratification ne s'appliquera aux Tokélaou que lorsque le Gouvernement néo-zélandais aura déposé une déclaration à cet effet. (C.N.363.2004) |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’accord ne s’applique pas aux îles Féroé.<sup>b</sup> La ratification ne s'appliquera aux Tokélaou que lorsque le Gouvernement néo-zélandais aura déposé une déclaration à cet effet. (C.N.363.2004) |  |  |  |  |
 
 Déclaration
 

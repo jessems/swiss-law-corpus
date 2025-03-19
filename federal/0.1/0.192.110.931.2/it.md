@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Convenzione del 9 settembre 2002 sui privilegi e le immunità della Corte penale internazionale"
 lang: "it"
-version: "2020-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20200529/it/xml/fedlex-data-admin-ch-eli-cc-2012-665-20200529-it-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2012-665-20250320-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Strumento di ratifica depositato dalla Svizzera il 25 settembre 2012
 
 Entrata in vigore per la Svizzera il 25 ottobre 2012
 
-(Stato 29 maggio 2020)
+(Stato 20 marzo 2025)
 
 Gli Stati Parte al presente Accordo,
 
@@ -400,7 +400,7 @@ L’originale del presente Accordo, i cui esemplari in lingua araba, cinese, ing
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 maggio 2020
+Campo d’applicazione il 20 marzo 2025
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -454,6 +454,7 @@ Campo d’applicazione il 29 maggio 2020
 | Malta* | 21 settembre | 2011 A | 21 ottobre | 2011 |
 | Messico* | 26 settembre | 2007 A | 26 ottobre | 2007 |
 | Moldova* | 17 maggio | 2017 A | 16 giugno | 2017 |
+| Mongolia | 25 aprile | 2022 | 25 maggio | 2022 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Namibia | 29 gennaio | 2004 | 22 luglio | 2004 |
 | Norvegia | 10 settembre | 2002 | 22 luglio | 2004 |
@@ -499,7 +500,7 @@ Campo d’applicazione il 29 maggio 2020
 | Ungheria | 22 marzo | 2006 | 21 aprile | 2006 |
 | Uruguay | 3 novembre | 2006 | 3 dicembre | 2006 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non si applica alle Isole Faeröer.<sup>b</sup>La Conv. non vale per il Tokelau. |  |  |  |  |
+| <sup>a</sup> La Conv. non si applica alle Isole Faeröer.<sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
 
 # Dichiarazione
 
