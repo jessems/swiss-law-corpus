@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes"
 lang: "de"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20200630/de/xml/fedlex-data-admin-ch-eli-cc-2002-358-20200630-de-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20250320/de/xml/fedlex-data-admin-ch-eli-cc-2002-358-20250320-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ AS **2002** 2606; BBl **1999** 5327
 
 Übereinkommen vom 9. Dezember 1948 <br>über die Verhütung und Bestrafung des Völkermordes
 
-Abgeschlossen in New York am 9. Dezember 1948
+Abgeschlossen in New York am 9. Dezember 1948<br>Von der Bundesversammlung genehmigt am 9. März 2000[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 7. September 2000<br>Für die Schweiz in Kraft getreten am 6. Dezember 2000
 
-Von der Bundesversammlung genehmigt am 9. März 2000[^1]
-
-Schweizerische Ratifikationsurkunde hinterlegt am 7. September 2000
-
-Für die Schweiz in Kraft getreten am 6. Dezember 2000
-
-(Stand am 30. Juni 2020)
+(Stand am 20. März 2025)
 
 Die Vertragsparteien,
 
@@ -154,7 +148,7 @@ Diese Konvention wird am Tage ihres Inkrafttretens von dem Generalsekretär der 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Juni 2020
+Geltungsbereich am 20. März 2025
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -275,6 +269,7 @@ Geltungsbereich am 30. Juni 2020
 | Ruanda | 16. April | 1975 B | 15. Juli | 1975 |
 | Rumänien* | 2. November | 1950 B | 31. Januar | 1951 |
 | Russland* | 3. Mai | 1954 | 1. August | 1954 |
+| Sambia | 20. April | 2022 B | 19. Juli | 2022 |
 | San Marino | 8. November | 2013 B | 6. Februar | 2014 |
 | Saudi-Arabien | 13. Juli | 1950 B | 12. Januar | 1951 |
 | Schweden** | 27. Mai | 1952 | 25. August | 1952 |
@@ -313,12 +308,7 @@ Geltungsbereich am 30. Juni 2020
 | Vereinigtes Königreich* ** | 30. Januar | 1970 B | 30. April | 1970 |
 | Vietnam* | 9. Juni | 1981 B | 7. September | 1981 |
 | Zypern** | 29. März | 1982 B | 27. Juni | 1982 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Dieses Übereink. gilt für die Überseegebiete. |  |  |  |  |
-| <sup>b</sup> Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar. |  |  |  |  |
-| <sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 17. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieses Übereink. gilt für die Überseegebiete.<sup>b</sup> Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.<sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 17. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 
 [^1]: AS 2002 2605
 [^2]: SR 0.120

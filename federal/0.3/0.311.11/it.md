@@ -4,28 +4,22 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convenzione del 9 dicembre 1948 per la prevenzione e la repressione del delitto di genocidio"
 lang: "it"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20200630/it/xml/fedlex-data-admin-ch-eli-cc-2002-358-20200630-it-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2002-358-20250320-it-xml-5.xml"
 format: "akn"
 ---
 
 0.311.11
 
-RU **2002** 2606; FF **1999** 4611
+<sup></sup>RU **2002** 2606; FF **1999** 4611
 
 Traduzione
 
 Convenzione del 9 dicembre 1948<br>per la prevenzione e la repressione del delitto di genocidio
 
-Conclusa a New York il 9 dicembre 1948
+Conclusa a New York il 9 dicembre 1948<br>Approvata dall’Assemblea federale il 9 marzo 2000[^1]<br>Ratificata con strumenti depositati il 7 settembre 2000<br>Entrata in vigore per la Svizzera il 6 dicembre 2000
 
-Approvata dall’Assemblea federale il 9 marzo 2000[^1]
-
-Ratificata con strumenti depositati il 7 settembre 2000
-
-Entrata in vigore per la Svizzera il 6 dicembre 2000
-
-(Stato 30 giugno 2020)
+(Stato 20 marzo 2025)
 
 Le Alte Parti Contraenti,
 
@@ -154,9 +148,9 @@ La presente Convenzione sarà registrata dal Segretario generale delle Nazioni U
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 giugno 2020
+Campo d’applicazione il 20 marzo 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 22 marzo | 1956 A | 20 giugno | 1956 |
 | Albania<sup>*</sup> | 12 maggio | 1955 A | 10 agosto | 1955 |
@@ -321,11 +315,9 @@ Campo d’applicazione il 30 giugno 2020
 | Venezuela<sup>*</sup> | 12 luglio | 1960 A | 10 ottobre | 1960 |
 | Vietnam<sup>*</sup> | 9 giugno | 1981 A | 7 settembre | 1981 |
 | Yemen<sup>*</sup> | 9 febbraio | 1987 A | 10 maggio | 1987 |
+| Zambia | 20 aprile | 2022 A | 19 luglio | 2022 |
 | Zimbabwe | 13 maggio | 1991 A | 11 agosto | 1991 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Applicabile ai territori d’oltremare. |  |  |  |  |
-| <sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 6 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong. |  |  |  |  |
-| <sup>c</sup>In base a una dichiarazione della Repubblica Popolare Cinese del 17 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org , oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Applicabile ai territori d’oltremare.<sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 6 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.<sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 17 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
 [^1]: RU 2002 2605
 [^2]: L’espr. «costituzionalmente responsabili» è ripresa dal testo inglese, ma non è invece contenuta nei testi francese e spagnolo, i quali, ai sensi dell’art. X della Conv., fanno egualmente fede insieme con il testo cinese, inglese e russo.

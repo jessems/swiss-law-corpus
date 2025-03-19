@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convention du 9 décembre 1948 pour la prévention et la répression du crime de génocide"
 lang: "fr"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20200630/fr/xml/fedlex-data-admin-ch-eli-cc-2002-358-20200630-fr-xml-2.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-2002-358-20250320-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 7 septembre 2000
 
 Entrée en vigueur pour la Suisse le 6 décembre 2000
 
-(Etat le 30 juin 2020)
+(État le 20 mars 2025)
 
 Les Parties contractantes
 
@@ -154,9 +154,9 @@ La présente Convention sera enregistrée par le Secrétaire général des Natio
 
 (Suivent les signatures)
 
-Champ d’application le 30 juin 2020
+Champ d’application le 20 mars 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 22 mars | 1956 A | 20 juin | 1956 |
 | Afrique du Sud | 10 décembre | 1998 A | 10 mars | 1999 |
@@ -321,8 +321,9 @@ Champ d’application le 30 juin 2020
 | Venezuela* | 12 juillet | 1960 A | 10 octobre | 1960 |
 | Vietnam* | 9 juin | 1981 A | 7 septembre | 1981 |
 | Yémen* | 9 février | 1987 A | 10 mai | 1987 |
+| Zambie | 20 avril | 2022 A | 19 juillet | 2022 |
 | Zimbabwe | 13 mai | 1991 A | 11 août | 1991 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Cette convention s’applique aux territoires d’outre-mer.<sup>b</sup>En vertu d’une déclaration de la République populaire de Chine du 6 juin 1997, la Convention est applicable à la Région administrative (RAS) de Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>c</sup>En vertu d’une déclaration de la République populaire de Chine du 17 décembre 1999, la Convention est applicable à la Région administrative (RAS) de Macao à partir du 20 décembre 1999. |  |  |  |  |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cette convention s’applique aux territoires d’outre-mer.<sup>b</sup> En vertu d’une déclaration de la République populaire de Chine du 6 juin 1997, la Convention est applicable à la Région administrative (RAS) de Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>c</sup> En vertu d’une déclaration de la République populaire de Chine du 17 décembre 1999, la Convention est applicable à la Région administrative (RAS) de Macao à partir du 20 décembre 1999. |  |  |  |  |
 
 [^1]: RO 2002 2605
 [^2]: RS 0.120
