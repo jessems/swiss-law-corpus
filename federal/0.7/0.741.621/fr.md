@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20250101-fr-xml-1.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20250320-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ Accord <br>relatif au transport international<br>des marchandises dangereuses pa
 
 Conclu à Genève le 30 septembre 1957<br>Approuvé par l’Assemblée fédérale le 4 décembre 1969[^2]<br>Instrument de ratification déposé le 20 juin 1972<br>Entré en vigueur pour la Suisse le 20 juillet 1972<br>Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
 
-(État le 1<sup>er</sup> janvier 2025)
+(État le 20 mars 2025)
 
 Les Parties contractantes,
 
@@ -133,10 +133,12 @@ Les pays membres de la Commission économique pour l’Europe et les pays admis 
 
 <sup>2.</sup> Le Secrétaire général communiquera à toutes les Parties contractantes et portera à la connaissance des autres pays visés au par. 1 de l’art. 6 toute proposition faite conformément au par. 1 du présent article.
 
-3.[^3] Tout projet d’amendement aux annexes sera réputé accepté à moins que, dans le délai de trois mois à compter de la date à laquelle le Secrétaire général l’a transmis, le tiers au moins des Parties contractantes, ou cinq d’entre elles si le tiers est supérieur à ce chiffre, n’aient notifié par écrit au Secrétaire général leur opposition à l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de trois mois, sauf dans les cas ci-après:
+<sup>3.</sup>
+
+Tout projet d’amendement aux annexes sera réputé accepté à moins que, dans le délai de trois mois à compter de la date à laquelle le Secrétaire général l’a transmis, le tiers au moins des Parties contractantes, ou cinq d’entre elles si le tiers est supérieur à ce chiffre, n’aient notifié par écrit au Secrétaire général leur opposition à l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de trois mois, sauf dans les cas ci-après:
 
 - a) au cas où des amendements analogues ont été apportés ou seront vraisemblablement apportés aux autres accords internationaux visés au par. 1 du présent article, l’amendement entrera en vigueur à l’expiration d’un délai qui sera fixé par le Secrétaire général de façon à permettre dans toute la mesure du possible l’entrée en vigueur simultanée dudit amendement et de ceux qui ont été ou seront vraisemblablement apportés à ces autres accords; le délai ne pourra, toutefois, être inférieur à un mois;
-- b) la Partie contractante qui soumet le projet d’amendement pourra spécifier dans sa proposition un délai d’une durée supérieure à trois mois pour l’entrée en vigueur de l’amendement au cas où il serait accepté.
+- b) la Partie contractante qui soumet le projet d’amendement pourra spécifier dans sa proposition un délai d’une durée supérieure à trois mois pour l’entrée en vigueur de l’amendement au cas où il serait accepté.[^3]
 
 <sup>4.</sup> Le Secrétaire général communiquera le plus tôt possible à toutes les Parties contractantes et à tous les pays visés au par. 1 de l’art. 6 toute objection reçue des Parties contractantes contre un amendement proposé.
 
@@ -191,9 +193,9 @@ Au moment de signer l’Accord européen relatif au transport international des 
 
 Annexes A et B
 
-Champ d’application le 22 juillet 2022
+Champ d’application le 20 mars 2025
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 26 janvier | 2005 A | 26 février | 2005 |
 | Allemagne* | 1<sup>er</sup> décembre | 1969 | 1<sup>er</sup> janvier | 1970 |
@@ -230,6 +232,7 @@ Champ d’application le 22 juillet 2022
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Nigéria | 18 octobre | 2018 A | 18 novembre | 2018 |
 | Norvège | 5 février | 1976 A | 5 mars | 1976 |
+| Ouganda | 23 août | 2022 A | 23 septembre | 2022 |
 | Ouzbékistan | 24 janvier | 2020 A | 24 février | 2020 |
 | Pays-Bas* <sup>a</sup> | 1<sup>er</sup> novembre | 1963 | 29 janvier | 1968 |
 | Pologne | 6 mai | 1975 A | 6 juin | 1975 |
