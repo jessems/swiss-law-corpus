@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati)"
 lang: "it"
-version: "2022-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20221229/it/xml/fedlex-data-admin-ch-eli-cc-2004-420-20221229-it-xml-6.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2004-420-20250320-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>sulla conservazione degli uccelli acquatici migratori<br>dell’Afric
 
 Concluso all’Aia il 15 agosto 1996<br>Firmato dalla Svizzera il 15 ottobre 1996[^1]<br>Entrato in vigore per la Svizzera il 1° novembre 1999
 
-(Stato 29 dicembre 2022)
+(Stato 20 marzo 2025)
 
 Le Parti contraenti
 
@@ -1788,12 +1788,13 @@ Note
 | *Uria aalge hyperborea* (Uria comune) |  |  |  |
 | – Svalbard, dalla Norvegia N alla Nuova Zemlya |  | 2 |  |
 
-Campo d’applicazione il 31 maggio 2022
+Campo d’applicazione il 20 marzo 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 giugno | 2001 A | 1° settembre | 2001 |
 | Algeria | 4 luglio | 2006 A | 1° ottobre | 2006 |
+| Arabia Saudita | 14 aprile | 2023 A | 1° luglio | 2023 |
 | Armenia | 9 aprile | 2020 A | 1° luglio | 2020 |
 | Belarus* | 15 gennaio | 2016 A | 1° aprile | 2016 |
 | Belgio | 3 marzo | 2006 | 1° giugno | 2006 |
@@ -1802,7 +1803,8 @@ Campo d’applicazione il 31 maggio 2022
 | Bulgaria* | 23 novembre | 1999 | 1° febbraio | 2000 |
 | Burkina Faso | 1° luglio | 2013 A | 1° ottobre | 2013 |
 | Burundi | 25 luglio | 2014 A | 1° ottobre | 2014 |
-| Ceca, Repubblica* | 23 giugno | 2006 A | 1° settembre | 2006 |
+| Camerun | 7 luglio | 2022 A | 1° ottobre | 2022 |
+| Ceca, Repubblica | 23 giugno | 2006 A | 1° settembre | 2006 |
 | Ciad | 1° agosto | 2011 A | 1° novembre | 2011 |
 | Cipro | 19 giugno | 2008 A | 1° settembre | 2008 |
 | Congo (Brazzaville) | 30 agosto | 1999 | 1° novembre | 1999 |
@@ -1822,6 +1824,7 @@ Campo d’applicazione il 31 maggio 2022
 | Ghana | 25 luglio | 2005 A | 1° ottobre | 2005 |
 | Gibuti | 31 dicembre | 2003 A | 1° marzo | 2004 |
 | Giordania | 12 marzo | 1997 F | 1° novembre | 1999 |
+| Grecia | 3 marzo | 2023 | 1° giugno | 2023 |
 | Guinea | 4 marzo | 1999 F | 1° novembre | 1999 |
 | Guinea equatoriale | 3 ottobre | 2002 A | 1° gennaio | 2003 |
 | Guinea-Bissau | 14 agosto | 2006 A | 1° novembre | 2006 |
@@ -1850,12 +1853,13 @@ Campo d’applicazione il 31 maggio 2022
 | Norvegia | 25 giugno | 2008 A | 1° settembre | 2008 |
 | Paesi Bassi | 15 agosto | 1996 F | 1° novembre | 1999 |
 | Portogallo | 11 dicembre | 2003 A | 1° marzo | 2004 |
-| Regno Unito | 22 febbraio | 1999 | 1° novembre | 1999 |
+| Regno Unito* | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Gibilterra | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Guernesey | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Isola di Man | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Jersey | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 22 febbraio | 1999 | 1° novembre | 1999 |
+| Repubblica Ceca | 23 giugno | 2006 A | 1° settembre | 2006 |
 | Rep. Centrafricana | 15 ottobre | 2018 A | 1° gennaio | 2019 |
 | Romania | 4 luglio | 2000 | 1° ottobre | 2000 |
 | Ruanda | 11 giugno | 2014 A | 1° settembre | 2014 |
@@ -1879,7 +1883,7 @@ Campo d’applicazione il 31 maggio 2022
 | Unione europea (UE)* | 27 luglio | 2005 | 1° ottobre | 2005 |
 | Uzbekistan | 30 gennaio | 2004 A | 1° aprile | 2004 |
 | Zimbabwe | 8 marzo | 2012 A | 1° giugno | 2012 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet del Governo Paesi Bassi: www.overheid.nl > English > Treaty Database, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Con una riserva riguardante la Groenlandia. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Depositario, ossia il Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/007342 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Con una riserva riguardante la Groenlandia. |  |  |  |  |
 
 [^1]: Senza riserva di ratifica.
 [^2]: RS 0.451.46

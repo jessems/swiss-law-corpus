@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accord du 15 août 1996 sur la conservation des oiseaux d'eaux migrateurs d'Afrique-Eurasie (avec annexes)"
 lang: "fr"
-version: "2022-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20221229/fr/xml/fedlex-data-admin-ch-eli-cc-2004-420-20221229-fr-xml-6.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-2004-420-20250320-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Signé par la Suisse le 15 octobre 1996[^1]
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 1999
 
-(État le 29 décembre 2022)
+(État le 20 mars 2025)
 
 Les Parties contractantes,
 
@@ -1790,14 +1790,15 @@ Remarques
 | *Uria aalge hyperborea* (Guillemot de Troïl) |  |  |  |
 | – Svalbard, N Norvège à Novaya Zemlya |  | 2c |  |
 
-Champ d’application le 31 mai 2022
+Champ d’application le 20 mars 2025
 
-| États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 1<sup>er</sup> janvier | 2002 | 1<sup>er</sup> avril | 2002 |
 | Albanie | 20 juin | 2001 A | 1<sup>er</sup> septembre | 2001 |
 | Algérie | 4 juillet | 2006 A | 1<sup>er</sup> octobre | 2006 |
 | Allemagne | 9 décembre | 1998 | 1<sup>er</sup> novembre | 1999 |
+| Arabie Saoudite | 14 avril | 2023 A | 1<sup>er</sup> juillet | 2023 |
 | Arménie | 9 avril | 2020 A | 1<sup>er</sup> juillet | 2020 |
 | Bélarus* | 15 janvier | 2016 A | 1<sup>er</sup> avril | 2016 |
 | Belgique | 3 mars | 2006 | 1<sup>er</sup> juin | 2006 |
@@ -1806,6 +1807,7 @@ Champ d’application le 31 mai 2022
 | Bulgarie* | 23 novembre | 1999 | 1<sup>er</sup> février | 2000 |
 | Burkina Faso | 1<sup>er</sup> juillet | 2013 A | 1<sup>er</sup> octobre | 2013 |
 | Burundi | 25 juillet | 2014 A | 1<sup>er</sup> octobre | 2014 |
+| Cameroun | 7 juillet | 2022 A | 1<sup>er</sup> octobre | 2022 |
 | Chypre | 19 juin | 2008 A | 1<sup>er</sup> septembre | 2008 |
 | Congo (Brazzaville) | 30 août | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Côte d’Ivoire | 1<sup>er</sup> mars | 2013 A | 1<sup>er</sup> juin | 2013 |
@@ -1823,6 +1825,7 @@ Champ d’application le 31 mai 2022
 | Géorgie | 28 mai | 2001 A | 1<sup>er</sup> août | 2001 |
 | Gabon | 10 septembre | 2012 A | 1<sup>er</sup> décembre | 2012 |
 | Ghana | 25 juillet | 2005 A | 1<sup>er</sup> octobre | 2005 |
+| Grèce | 3 mars | 2023 | 1<sup>er</sup> juin | 2023 |
 | Guinée | 4 mars | 1999 Si | 1<sup>er</sup> novembre | 1999 |
 | Guinée équatoriale | 3 octobre | 2002 A | 1<sup>er</sup> janvier | 2003 |
 | Guinée-Bissau | 14 août | 2006 A | 1<sup>er</sup> novembre | 2006 |
@@ -1856,9 +1859,9 @@ Champ d’application le 31 mai 2022
 | Pays-Bas | 15 août | 1996 Si | 1<sup>er</sup> novembre | 1999 |
 | Portugal | 11 décembre | 2003 A | 1<sup>er</sup> mars | 2004 |
 | République centrafricaine | 15 octobre | 2018 A | 1<sup>er</sup> janvier | 2019 |
-| République tchèque* | 23 juin | 2006 A | 1<sup>er</sup> septembre | 2006 |
+| République tchèque | 23 juin | 2006 A | 1<sup>er</sup> septembre | 2006 |
 | Roumanie | 4 juillet | 2000 | 1<sup>er</sup> octobre | 2000 |
-| Royaume-Uni | 22 février | 1999 | 1<sup>er</sup> novembre | 1999 |
+| Royaume-Uni* | 22 février | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Gibraltar | 22 février | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Guernesey | 22 février | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Île de Man | 22 février | 1999 | 1<sup>er</sup> novembre | 1999 |
@@ -1881,7 +1884,7 @@ Champ d’application le 31 mai 2022
 | Ukraine | 18 octobre | 2002 | 1<sup>er</sup> janvier | 2003 |
 | Union européenne (UE)* | 27 juillet | 2005 | 1<sup>er</sup> octobre | 2005 |
 | Zimbabwe | 8 mars | 2012 A | 1<sup>er</sup> juin | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Avec une réserve concernant le Groenland. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site internet du dépositaire, du Ministère des Affaires Étrangères du Royaume des Pays-Bas: https://treatydatabase.overheid.nl/en/Treaty/Details/007342 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Avec une réserve concernant le Groenland. |  |  |  |  |
 
 [^1]: Sans réserve de ratification.
 [^2]: RS 0.451.46
