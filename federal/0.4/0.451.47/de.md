@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen)"
 lang: "de"
-version: "2022-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20221229/de/xml/fedlex-data-admin-ch-eli-cc-2004-420-20221229-de-xml-6.xml"
+version: "2025-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20250320/de/xml/fedlex-data-admin-ch-eli-cc-2004-420-20250320-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Schweiz unterzeichnet am 15. Oktober 1996[^1]
 
 In Kraft getreten für die Schweiz am 1. November 1999
 
-(Stand am 29. Dezember 2022)
+(Stand am 20. März 2025)
 
 Die Vertragsparteien –
 
@@ -816,7 +816,7 @@ In Bezug auf die Verbreitungsgebiete von Wasservögeln ist festzuhalten, dass di
 | Zentralafrika: | Äquatorialguinea, Demokratische Republik Kongo, Gabun, Kamerun, Kongo, São Tomé und Principe, Zentralafrikanische Republik. |
 | Subsahara-Afrika: | Alle afrikanischen Staaten südlich der Sahara. |
 | Tropisches Afrika: | Subsahara-Afrika ohne Eswatini, Lesotho, Namibia und Südafrika. |
-| Westpaläarktis: | Gemäss Definition in *Handbook of the Birds of Europe, the**Middle East and North Africa* (Cramp & Simmons 1977). |
+| Westpaläarktis: | Gemäss Definition in *Handbook of the Birds of Europe, the Middle East and North Africa* (Cramp & Simmons 1977). |
 | Nordwesteuropa: | Belgien, Dänemark, Deutschland, Finnland, Frankreich, Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Vereinigtes Königreich Grossbritannien und Nordirland. |
 | Westeuropa: | Nordwesteuropa mit Portugal und Spanien. |
 | Nordosteuropa: | Nördlicher Teil der Russischen Föderation westlich des Urals. |
@@ -896,7 +896,7 @@ Bemerkungen
 | *Cygnus columbianus bewickii* (Zwergschwan) |  |  |  |
 | – Westsibirien und NO-Europa/Nordwesteuropa | 2 |  |  |
 | – Nordsibirien/Kaspisches Meer | 1c |  |  |
-| *Branta**bernicla bernicla* (Ringelgans) |  |  |  |
+| *Branta bernicla bernicla* (Ringelgans) |  |  |  |
 | – Westsibirien/Westeuropa |  | 2b |  |
 | *Branta bernicla hrota* (Hellbäuchige Ringelgans) |  |  |  |
 | – Spitzbergen/Dänemark und Grossbritannien | 2 |  |  |
@@ -907,7 +907,7 @@ Bemerkungen
 | – Russland/Deutschland und Niederlande |  |  | 1 |
 | *Branta ruficollis* (Rothalsgans) |  |  |  |
 | – Nordsibirien/Schwarzes Meer und Kaspisches Meer | 1a/1b/3a |  |  |
-| *Anser**anser anser* (Graugans) |  |  |  |
+| *Anser anser anser* (Graugans) |  |  |  |
 | – Island/Grossbritannien und Irland | 3a* |  |  |
 | – NW-Europa/Südwesteuropa |  |  | 1 |
 | – Mitteleuropa/Nordafrika |  | 1 |  |
@@ -935,7 +935,7 @@ Bemerkungen
 | *Anser erythropus* (Zwerggans) |  |  |  |
 | – NO-Europa und W-Sibirien/Schwarzes Meer und Kaspisches Meer | 1a/1b/2 |  |  |
 | – Fennoskandien | 1a/1b/1c |  |  |
-| *Clangula**hyemalis* (Eisente) |  |  |  |
+| *Clangula hyemalis* (Eisente) |  |  |  |
 | – Island und Grönland (Br) | 1b |  |  |
 | – Westsibirien/Nordeuropa (Br) | 1b |  |  |
 | *Somateria spectabilis* (Prachteiderente) |  |  |  |
@@ -1137,7 +1137,7 @@ Bemerkungen
 | – Subsahara-Afrika | (2) |  |  |
 | *Porphyrio alleni* (Bronzesultanshuhn) |  |  |  |
 | – Subsahara-Afrika |  | (2c) |  |
-| *Gallinula**chloropus chloropus* (Teichhuhn) |  |  |  |
+| *Gallinula chloropus chloropus* (Teichhuhn) |  |  |  |
 | – Europa und Nordafrika |  | 2c |  |
 | – West- und Südwestasien |  |  | 1 |
 | *Paraggallinula angulata* (Zwergteichhuhn) |  |  |  |
@@ -1204,7 +1204,7 @@ Bemerkungen
 | – Subsahara-Afrika und SW-Arabien |  | (2c/2e) |  |
 | *Ciconia microscelis* (Afrikanischer Wollhalsstorch) |  |  |  |
 | – Subsahara-Afrika |  | (1) |  |
-| *Ciconia**ciconia ciconia* (Weissstorch) |  |  |  |
+| *Ciconia ciconia ciconia* (Weissstorch) |  |  |  |
 | – Südliches Afrika | 1c |  |  |
 | – Westliches Europa und Nordwestafrika/<br>Subsahara-Afrika |  | 2b |  |
 | – Mittel- und Osteuropa/Subsahara-Afrika |  |  | 1 |
@@ -1282,7 +1282,7 @@ Bemerkungen
 | *Ardea alba alba* (Silberreiher) |  |  |  |
 | – W-, Mittel- und SO-Europa/Schwarzes Meer und Mittelmeer |  |  | 1 |
 | – Westasien/Südwestasien | (2c) |  |  |
-| *Ardea alba**melanorhynchos* (Silberreiher) |  |  |  |
+| *Ardea alba melanorhynchos* (Silberreiher) |  |  |  |
 | – Subsahara-Afrika und Madagaskar |  | 2e |  |
 | *Ardea brachyrhyncha* (Afrikamittelreiher) |  |  |  |
 | – Subsahara-Afrika |  | 1 |  |
@@ -1329,7 +1329,7 @@ Bemerkungen
 | *Sula dactylatra melanops* (Maskentölpel) |  |  |  |
 | – Westlicher Indischer Ozean | 3c |  |  |
 | Familie PHALACROCORACIDAE (Kormorane) |  |  |  |
-| *Microcarbo**coronatus* (Wahlberg-Scharbe) |  |  |  |
+| *Microcarbo coronatus* (Wahlberg-Scharbe) |  |  |  |
 | – Küste Südwestafrikas | 1c |  |  |
 | *Microcarbo pygmaeus* (Zwergscharbe) |  |  |  |
 | – Schwarzes Meer und Mittelmeer |  | 1 |  |
@@ -1348,7 +1348,7 @@ Bemerkungen
 | – Küste des südlichen Afrikas | 2 |  |  |
 | *Phalacrocorax capensis* (Kapkormoran) |  |  |  |
 | – Küste des südlichen Afrikas | 1b |  |  |
-| *Phalacrocorax**nigrogularis* (Sokotrakormoran) |  |  |  |
+| *Phalacrocorax nigrogularis* (Sokotrakormoran) |  |  |  |
 | – Arabische Küste | 1b |  |  |
 | – Golf von Aden, Sokotra, Arabisches Meer | 1b |  |  |
 | *Phalacrocorax neglectus* (Küstenscharbe) |  |  |  |
@@ -1427,11 +1427,11 @@ Bemerkungen
 | – Ostafrika | 1c |  |  |
 | *Charadrius mongolus pamirensis* <br>(Mongolenregenpfeifer) |  |  |  |
 | – W-Zentralasien/SW-Asien und Ostafrika |  |  | 1 |
-| *Charadrius**leschenaultii leschenaultii* <br>(Wüstenregenpfeifer) |  |  |  |
+| *Charadrius leschenaultii leschenaultii* <br>(Wüstenregenpfeifer) |  |  |  |
 | – Zentralasien/Ostafrika und südliches Afrika | 3e |  |  |
 | *Charadrius leschenaultii columbinus* <br>(Wüstenregenpfeifer) |  |  |  |
 | – Türkei und SW-Asien/östliches Mittelmeer und Rotes Meer | 1c |  |  |
-| *Charadrius**leschenaultii scythicus* <br>(Wüstenregenpfeifer) |  |  |  |
+| *Charadrius leschenaultii scythicus* <br>(Wüstenregenpfeifer) |  |  |  |
 | – Kaspisches Meer und SW-Asien/Arabien und NO‑Afrika |  | (1) |  |
 | *Charadrius asiaticus* (Wermutregenpfeifer) |  |  |  |
 | – SO-Europa und Westasien/Ostafrika und Süd-Zentralafrika | 3c |  |  |
@@ -1441,7 +1441,7 @@ Bemerkungen
 | – Ost-Mittelmeer und Naher Osten |  | 1 |  |
 | *Vanellus albiceps* (Langspornkiebitz/Weissscheitelkiebitz) |  |  |  |
 | – West- und Zentralafrika | 3e |  |  |
-| *Vanellus**lugubris* (Trauerkiebitz) |  |  |  |
+| *Vanellus lugubris* (Trauerkiebitz) |  |  |  |
 | – Südliches Westafrika | 2 |  |  |
 | – Zentral- und Ostafrika |  | (1) |  |
 | *Vanellus melanopterus minor* (Schwarzflügelkiebitz) |  |  |  |
@@ -1470,7 +1470,7 @@ Bemerkungen
 | – Island, Färöer und Schottland/Westafrika |  |  | 1 |
 | *Numenius phaeopus alboaxillaris* (Regenbrachvogel) |  |  |  |
 | – N Kaspisches Meer/Ostafrika | 1c |  |  |
-| *Numenius**phaeopus rogachevae* (Regenbrachvogel) |  |  |  |
+| *Numenius phaeopus rogachevae* (Regenbrachvogel) |  |  |  |
 | – Mittelsibirien (Br) | [tab]2 | [tab] | [tab] |
 | *Numenius tenuirostris* (Dünnschnabelrachvogel) |  |  |  |
 | – Mittelsibirien/Mittelmeer und SW-Asien | 1a/1b/1c |  |  |
@@ -1480,7 +1480,7 @@ Bemerkungen
 | – Südosteuropa und Südwestasien (Br) | 1c |  |  |
 | *Numenius arquata orientalis* (Grosser Brachvogel) |  |  |  |
 | – Westsibirien/SW-Asien, O-Afrika und südliches Afrika | 4 |  |  |
-| *Limosa lapponica**lapponica* (Pfuhlschnepfe) |  |  |  |
+| *Limosa lapponica lapponica* (Pfuhlschnepfe) |  |  |  |
 | – Nordeuropa/Westeuropa | 4 |  |  |
 | *Limosa lapponica taymyrensis* (Pfuhlschnepfe) |  |  |  |
 | – Westsibirien/West- und Südwestafrika | 4 |  |  |
@@ -1536,7 +1536,7 @@ Bemerkungen
 | – Westsibirien/Südwestasien (Kaspisches Meer) |  |  | (1) |
 | *Gallinago stenura* (Stiftbekassine) |  |  |  |
 | – Nordsibirien/Südasien und Ostafrika |  |  | (1) |
-| *Gallinago**media* (Doppelschnepfe) |  |  |  |
+| *Gallinago media* (Doppelschnepfe) |  |  |  |
 | – Skandinavien/wahrscheinlich Westafrika | 4 |  |  |
 | – Westsibirien und NO-Europa/Südwestafrika | 4 |  |  |
 | *Gallinago gallinago gallinago* (Bekassine) |  |  |  |
@@ -1551,7 +1551,7 @@ Bemerkungen
 | – NW-Eurasien (Br)/Arabisches Meer |  |  | (1) |
 | *Phalaropus fulicarius* (Thorswassertreter/Thorshühnchen) |  |  |  |
 | – Kanada und Grönland/afrikanische Atlantikküste |  | 2c |  |
-| *Xenus**cinereus* (Terekwasserläufer) |  |  |  |
+| *Xenus cinereus* (Terekwasserläufer) |  |  |  |
 | – NO-Europa und W-Sibirien/SW-Asien, Ostafrika und südliches Afrika |  |  | 1 |
 | *Actitis hypoleucos* (Flussuferläufer) |  |  |  |
 | – West- und Zentraleuropa/Westafrika |  | 2c |  |
@@ -1616,7 +1616,7 @@ Bemerkungen
 | – Westafrika (Br) |  | 1 |  |
 | – Schwarzes Meer und Mittelmeer (Br) |  | 2a/(2e) |  |
 | – West-, Südwest- und Südasien (Br) |  | 2c/2e |  |
-| *Larus**ridibundus* (Lachmöwe) |  |  |  |
+| *Larus ridibundus* (Lachmöwe) |  |  |  |
 | – W-Europa/W-Europa, westliches Mittelmeer, Westafrika |  | 2c |  |
 | – Osteuropa/Schwarzes Meer und östliches Mittelmeer |  |  | 1 |
 | – Westasien/SW-Asien und NO-Afrika |  |  | 1 |
@@ -1633,7 +1633,7 @@ Bemerkungen
 | – Rotes Meer, Golf, Arabien und Ostafrika | 3c |  |  |
 | *Larus leucophthalmus* (Weissaugenmöwe) |  |  |  |
 | – Rotes Meer und benachbarte Küsten | 1a |  |  |
-| *Larus**audouinii* (Korallenmöwe) |  |  |  |
+| *Larus audouinii* (Korallenmöwe) |  |  |  |
 | – Mittelmeer/Nord- und Westküste Afrikas | 1a/3a |  |  |
 | *Larus canus canus* (Sturmmöwe) |  |  |  |
 | – NW- und Mitteleuropa /Atlantikküste und Mittelmeer |  | 2c |  |
@@ -1654,13 +1654,13 @@ Bemerkungen
 | – Südwestsibirien/Südwestasien |  |  | 1 |
 | *Larus argentatus argentatus* (Silbermöwe) |  |  |  |
 | – Nord- und Nordwesteuropa |  | 2c/2e |  |
-| *Larus argentatus**argenteus* (Silbermöwe) |  |  |  |
+| *Larus argentatus argenteus* (Silbermöwe) |  |  |  |
 | – Island und Westeuropa |  | 2c/2e |  |
 | *Larus armenicus* (Gelbfuss-Silbermöwe/Armenienmöwe) |  |  |  |
 | – Armenien, Osttürkei und NW-Iran | 3a |  |  |
 | *Larus michahellis* (Mittelmeermöwe) |  |  |  |
 | – Mittelmeer, Iberien und Marokko |  |  | 1 |
-| *Larus**cachinnans* (Steppenmöwe) |  |  |  |
+| *Larus cachinnans* (Steppenmöwe) |  |  |  |
 | – Schwarzes Meer und Westasien/SW-Asien, NO‑Afrika |  |  | 1 |
 | *Larus glaucoides glaucoides* (Polarmöwe) |  |  |  |
 | – Grönland/Island und Nordwesteuropa |  |  | 1 |
@@ -1682,7 +1682,7 @@ Bemerkungen
 | – W-Mittelmeer/W-Afrika (Br) | 3b/3c |  |  |
 | – Schwarzes Meer und O-Mittelmeer (Br) | 3b/3c |  |  |
 | – Kaspisches Meer (Br) | 2 |  |  |
-| *Sternula**albifrons guineae* (Zwergseeschwalbe) |  |  |  |
+| *Sternula albifrons guineae* (Zwergseeschwalbe) |  |  |  |
 | – Westafrika (Br) | 1c |  |  |
 | *Sternula saundersi* (Orientseeschwalbe) |  |  |  |
 | – W-Südasien, Rotes Meer, Golf und Ostafrika | 2 |  |  |
@@ -1790,7 +1790,7 @@ Bemerkungen
 | *Uria aalge hyperborea* (Trottellumme) |  |  |  |
 | – Spitzbergen, von N-Norwegen <br>bis Nowaja Semlja |  | 2c |  |
 
-Geltungsbereich am 31. Mai 2022
+Geltungsbereich am 20. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1820,6 +1820,7 @@ Geltungsbereich am 31. Mai 2022
 | Gambia | 12. März | 1999 | 1. November | 1999 |
 | Georgien | 28. Mai | 2001 B | 1. August | 2001 |
 | Ghana | 25. Juli | 2005 B | 1. Oktober | 2005 |
+| Griechenland | 3. März | 2023 | 1. Juni | 2023 |
 | Guinea | 4. März | 1999 U | 1. November | 1999 |
 | Guinea-Bissau | 14. August | 2006 B | 1. November | 2006 |
 | Irland | 30. Mai | 2003 | 1. August | 2003 |
@@ -1827,6 +1828,7 @@ Geltungsbereich am 31. Mai 2022
 | Israel | 14. August | 2002 B | 1. November | 2002 |
 | Italien | 1. Juni | 2006 B | 1. September | 2006 |
 | Jordanien | 12. März | 1997 U | 1. November | 1999 |
+| Kamerun | 7. Juli | 2022 B | 1. Oktober | 2022 |
 | Kenia | 9. März | 2001 B | 1. Juni | 2001 |
 | Kongo (Brazzaville) | 30. August | 1999 | 1. November | 1999 |
 | Kroatien | 26. Juni | 2000 B | 1. September | 2000 |
@@ -1852,6 +1854,7 @@ Geltungsbereich am 31. Mai 2022
 | Portugal | 11. Dezember | 2003 B | 1. März | 2004 |
 | Ruanda | 11. Juni | 2014 B | 1. September | 2014 |
 | Rumänien | 4. Juli | 2000 | 1. Oktober | 2000 |
+| Saudi-Arabien | 14. April | 2023 B | 1. Juli | 2023 |
 | Schweden* | 5. Oktober | 1998 U | 1. November | 1999 |
 | Schweiz | 15. Oktober | 1996 U | 1. November | 1999 |
 | Senegal | 27. April | 1999 U | 1. November | 1999 |
@@ -1866,14 +1869,14 @@ Geltungsbereich am 31. Mai 2022
 | Tansania | 31. August | 1999 | 1. November | 1999 |
 | Togo | 22. März | 1999 | 1. November | 1999 |
 | Tschad | 1. August | 2011 B | 1. November | 2011 |
-| Tschechische Republik* | 23. Juni | 2006 B | 1. September | 2006 |
+| Tschechische Republik | 23. Juni | 2006 B | 1. September | 2006 |
 | Tunesien | 26. April | 2005 B | 1. Juli | 2005 |
 | Turkmenistan | 27. Oktober | 2020 B | 1. Januar | 2021 |
 | Uganda | 22. September | 2000 B | 1. Dezember | 2000 |
 | Ukraine | 18. Oktober | 2002 | 1. Januar | 2003 |
 | Ungarn* | 17. Dezember | 2002 B | 1. März | 2003 |
 | Usbekistan | 30. Januar | 2004 B | 1. April | 2004 |
-| Vereinigtes Königreich | 22. Februar | 1999 | 1. November | 1999 |
+| Vereinigtes Königreich* | 22. Februar | 1999 | 1. November | 1999 |
 | Gibraltar | 22. Februar | 1999 | 1. November | 1999 |
 | Guernsey | 22. Februar | 1999 | 1. November | 1999 |
 | Insel Man | 22. Februar | 1999 | 1. November | 1999 |
@@ -1881,7 +1884,7 @@ Geltungsbereich am 31. Mai 2022
 | St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 22. Februar | 1999 | 1. November | 1999 |
 | Zentralafrikanische Republik | 15. Oktober | 2018 B | 1. Januar | 2019 |
 | Zypern | 19. Juni | 2008 B | 1. September | 2008 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Mit einem Vorbehalt betreffend Grönland. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite des Depositars, des Ministeriums für Auswärtige Angelegenheiten des Königreichs der Niederlande: https://treatydatabase.overheid.nl/en/Treaty/Details/007342 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Mit einem Vorbehalt betreffend Grönland. |  |  |  |  |
 
 [^1]: Ohne Ratifikationsvorbehalt.
 [^2]: SR 0.451.46
