@@ -4,8 +4,8 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Übereinkommen vom 16. Dezember 1970 zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen"
 lang: "de"
-version: "2018-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20180411/de/xml/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20180411-de-xml-2.xml"
+version: "2025-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20250324/de/xml/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20250324-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ AS **1971** 1513; BBl **1971** I 302
 
 Übersetzung
 
-Übereinkommen <br>zur Bekämpfung der widerrechtlichen Inbesitznahme <br>von Luftfahrzeugen**[^1]**
+Übereinkommen <br>zur Bekämpfung der widerrechtlichen Inbesitznahme <br>von Luftfahrzeugen[^1]
 
 Abgeschlossen in Den Haag am 16. Dezember 1970 <br>Von der Bundesversammlung genehmigt am 7. Juni 1971[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1971 <br>In Kraft getreten für die Schweiz am 14. Oktober 1971
 
-(Stand am 11. April 2018)
+(Stand am 24. März 2025)
 
-# Einleitung
+*Einleitung*
 
 Die Vertragsstaaten dieses Übereinkommen
 
@@ -220,9 +220,9 @@ Geschehen zu Den Haag am 16. Dezember 1970 in drei Originalausfertigungen, jede 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. April 2018
+Geltungsbereich am 24. März 2025
 
-| Vertragsstaaten | Ratifikation <sup>a</sup> Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <sup>a</sup><br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 29. August | 1979 | 28. September | 1979 |
 | Ägypten* | 28. Februar | 1975 B | 30. März | 1975 |
@@ -253,6 +253,7 @@ Geltungsbereich am 11. April 2018
 | Brunei | 16. April | 1986 B | 16. Mai | 1986 |
 | Bulgarien | 19. Mai | 1971 | 14. Oktober | 1971 |
 | Burkina Faso | 19. Oktober | 1987 B | 18. November | 1987 |
+| Burundi | 11. Februar | 1999 B | 13. März | 1999 |
 | Chile* | 2. Februar | 1972 | 3. März | 1972 |
 | China* | 10. September | 1980 B | 10. Oktober | 1980 |
 | Hongkong* <sup>b</sup> | 3. Juni | 1997 | 1. Juli | 1997 |
@@ -269,6 +270,7 @@ Geltungsbereich am 11. April 2018
 | Ecuador | 14. Juni | 1971 | 14. Oktober | 1971 |
 | El Salvador | 17. Januar | 1973 | 16. Februar | 1973 |
 | Estland | 22. Dezember | 1993 B | 21. Januar | 1994 |
+| Eswatini | 27. Dezember | 1999 B | 26. Januar | 2000 |
 | Fidschi | 27. Juli | 1972 | 26. August | 1972 |
 | Finnland | 15. Dezember | 1971 | 14. Januar | 1972 |
 | Frankreich | 18. September | 1972 | 18. Oktober | 1972 |
@@ -332,7 +334,6 @@ Geltungsbereich am 11. April 2018
 | Marshallinseln | 31. Mai | 1989 B | 30. Juni | 1989 |
 | Mauretanien | 1. November | 1978 B | 1. Dezember | 1978 |
 | Mauritius | 25. April | 1983 B | 25. Mai | 1983 |
-| Mazedonien | 7. Januar | 1998 N | 17. November | 1991 |
 | Mexiko | 19. Juli | 1972 | 18. August | 1972 |
 | Moldau | 21. Mai | 1997 B | 20. Juni | 1997 |
 | Monaco | 3. Juni | 1983 B | 3. Juli | 1983 |
@@ -353,6 +354,7 @@ Geltungsbereich am 11. April 2018
 | Niger | 15. Oktober | 1971 | 14. November | 1971 |
 | Nigeria | 3. Juli | 1973 B | 2. August | 1973 |
 | Niue | 30. September | 2009 B | 30. Oktober | 2009 |
+| Mazedonien | 7. Januar | 1998 N | 17. November | 1991 |
 | Norwegen | 23. August | 1971 | 14. Oktober | 1971 |
 | Oman* | 2. Februar | 1977 B | 4. März | 1977 |
 | Österreich | 11. Februar | 1974 | 13. März | 1974 |
@@ -383,6 +385,7 @@ Geltungsbereich am 11. April 2018
 | Singapur | 12. April | 1978 | 12. Mai | 1978 |
 | Slowakei | 13. Dezember | 1995 | 1. Januar | 1993 |
 | Slowenien | 27. Mai | 1992 N | 25. Juni | 1991 |
+| Somalia | 11. März | 2025 B | 10. April | 2025 |
 | Spanien | 30. Oktober | 1972 | 29. November | 1972 |
 | Sri Lanka | 30. Mai | 1978 B | 29. Juni | 1978 |
 | St. Kitts und Nevis | 3. September | 2008 B | 3. Oktober | 2008 |
@@ -391,7 +394,6 @@ Geltungsbereich am 11. April 2018
 | Südafrika* | 30. Mai | 1972 | 29. Juni | 1972 |
 | Sudan | 18. Januar | 1979 B | 17. Februar | 1979 |
 | Suriname | 27. Oktober | 1978 N | 25. November | 1975 |
-| Swasiland | 27. Dezember | 1999 B | 26. Januar | 2000 |
 | Syrien* | 10. Juli | 1980 B | 9. August | 1980 |
 | Tadschikistan | 29. Februar | 1996 B | 30. März | 1996 |
 | Taiwan (Chinesisches Taipei) | 27. Juli | 1972 | 26. August | 1972 |
@@ -421,7 +423,7 @@ Geltungsbereich am 11. April 2018
 | Vietnam* | 17. September | 1979 B | 17. Oktober | 1979 |
 | Zentralafrikanische Republik | 1. Juli | 1991 B | 31. Juli | 1991 |
 | Zypern | 6. Juni | 1972 B | 6. Juli | 1972 |
-| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/publications/Pages/doc-series.aspx eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten Staaten von Amerika, des Vereinigten Königreichs und der Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder aber nur bei einer oder mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung.<sup>b</sup> Vom 21. Januar 1972 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>c</sup> Vom 19. Juli 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf den Internetseiten der Depositarregierungen, der Vereinigten Staaten von Amerika (www.state.gov/icao-hijacking) und des Vereinigten Königreichs von Grossbritannien und Nordirland (www.gov.uk/government/publications/convention-for-the-suppression-of-unlawful-seizure-of-aircraft-the-hague-16121970) eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten Staaten von Amerika, des Vereinigten Königreichs und der Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder aber nur bei einer oder mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst stattgefundene Hinterlegung.<sup>b</sup> Vom 21. Januar 1972 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>c</sup> Vom 19. Juli 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
 [^1]: «Haager Übereinkommen in der durch das Pekinger Protokoll von 2010 geänderten Fassung». Die Änd. durch das Zusatzprotokoll vom 10. Sept. 2010 (SR 0.748.710.21; AS 2018 259) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihm beigetreten sind. Siehe deshalb seinen eigenen Geltungsbereich.
 [^2]: AS 1971 1511
