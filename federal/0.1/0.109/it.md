@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2024-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20240223/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20240223-it-xml-3.xml"
+version: "2025-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20250324/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20250324-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione <br>sui diritti delle persone con disabilità
 
 Conclusa a New York il 13 dicembre 2006<br>Approvata dall’Assemblea federale il 13 dicembre 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 15 aprile 2014<br>Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 23 febbraio 2024)
+(Stato 24 marzo 2025)
 
 Gli Stati parte di questa Convenzione,
 
@@ -218,7 +218,7 @@ Gli Stati parte devono garantire che le persone con disabilità**,**su base di u
 
 <sup>1.</sup> Nessuna persona sarà sottoposta a torture, pene o trattamenti crudeli, inumani o degradanti. In particolare, nessuno sarà sottoposto senza il proprio libero consenso a sperimentazioni mediche o scientifiche.
 
-2 Gli Stati parte prenderanno ogni efficace misura legislativa, amministrativa, giudiziaria o di altra natura per impedire che persone con disabilità, su base di uguaglianza con gli altri, subiscano torture, pene o trattamenti crudeli, inumani o degradanti.
+<sup>2.</sup> Gli Stati parte prenderanno ogni efficace misura legislativa, amministrativa, giudiziaria o di altra natura per impedire che persone con disabilità, su base di uguaglianza con gli altri, subiscano torture, pene o trattamenti crudeli, inumani o degradanti.
 
 ###### Art. 16 Diritto di non essere sottoposto a sfruttamento, violenza e maltrattamenti
 
@@ -597,7 +597,7 @@ I testi in arabo, cinese, francese, inglese, russo e spagnolo della presente Con
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2024
+Campo d’applicazione il 24 marzo 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -629,6 +629,7 @@ Campo d’applicazione il 23 febbraio 2024
 | Bulgaria | 22 marzo | 2012 | 21 aprile | 2012 |
 | Burkina Faso | 23 luglio | 2009 | 22 agosto | 2009 |
 | Burundi | 22 maggio | 2014 | 21 giugno | 2014 |
+| Bhutan* | 13 marzo | 2024 | 12 aprile | 2024 |
 | Cambogia | 20 dicembre | 2012 | 19 gennaio | 2013 |
 | Camerun | 28 settembre | 2023 | 28 ottobre | 2023 |
 | Canada* | 11 marzo | 2010 | 10 aprile | 2010 |
@@ -658,6 +659,7 @@ Campo d’applicazione il 23 febbraio 2024
 | Egitto* | 14 aprile | 2008 | 14 maggio | 2008 |
 | El Salvador | 14 dicembre | 2007 | 3 maggio | 2008 |
 | Emirati Arabi Uniti | 19 marzo | 2010 | 18 aprile | 2010 |
+| Eritrea | 6 gennaio | 2025 A | 5 febbraio | 2025 |
 | Estonia* | 30 maggio | 2012 | 29 giugno | 2012 |
 | Eswatini | 24 settembre | 2012 | 24 ottobre | 2012 |
 | Etiopia | 7 luglio | 2010 | 6 agosto | 2010 |
@@ -710,7 +712,7 @@ Campo d’applicazione il 23 febbraio 2024
 | Malaysia* | 19 luglio | 2010 | 18 agosto | 2010 |
 | Maldive | 5 aprile | 2010 | 5 maggio | 2010 |
 | Mali | 7 aprile | 2008 | 7 maggio | 2008 |
-| Malta* | 10 ottobre | 2012 | 9 novembre | 2012 |
+| Malta* **[^9] | 10 ottobre | 2012 | 9 novembre | 2012 |
 | Marocco | 8 aprile | 2009 | 8 maggio | 2009 |
 | Marshall, Isole | 17 marzo | 2015 A | 16 aprile | 2015 |
 | Mauritania | 3 aprile | 2012 A | 3 maggio | 2012 |
@@ -744,7 +746,8 @@ Campo d’applicazione il 23 febbraio 2024
 | Polonia* ** | 25 settembre | 2012 | 25 ottobre | 2012 |
 | Portogallo** | 23 settembre | 2009 | 23 ottobre | 2009 |
 | Qatar | 13 maggio | 2008 | 12 giugno | 2008 |
-| Regno Unito* ** | 8 giugno | 2009 | 8 luglio | 2009 |
+| Regno Unito |  |  |  |  |
+| Bermuda* | 17 settembre | 2024 | 17 settembre | 2024 |
 | Romania** | 31 gennaio | 2011 | 2 marzo | 2011 |
 | Ruanda | 15 dicembre | 2008 A | 14 gennaio | 2009 |
 | Russia | 25 settembre | 2012 | 25 ottobre | 2012 |
@@ -793,7 +796,7 @@ Campo d’applicazione il 23 febbraio 2024
 | Yemen | 26 marzo | 2009 | 25 aprile | 2009 |
 | Zambia | 1° febbraio | 2010 | 3 marzo | 2010 |
 | Zimbabwe | 23 settembre | 2013 A | 23 ottobre | 2013 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obboezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2014 1117
 [^2]: RS 0.120
@@ -803,3 +806,4 @@ Campo d’applicazione il 23 febbraio 2024
 [^6]: RS 0.108
 [^7]: RS 0.105
 [^8]: RS 0.107
+[^9]: Questo Stato ha formulato un’obiezione riguardo a una riserva.
