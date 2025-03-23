@@ -4,28 +4,22 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Convenzione del 16 dicembre 1970 per la repressione della cattura illecita di aeromobili"
 lang: "it"
-version: "2018-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20180411/it/xml/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20180411-it-xml-2.xml"
+version: "2025-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20250324/it/xml/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20250324-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.710.2
 
-RU**197**1 1509; FF**1971** I 233
+<sup></sup>RU**197**1 1509; FF**1971** I 233
 
 Traduzione
 
 Convenzione <br>per la repressione della cattura illecita di aeromobili[^1]
 
-Conchiusa all’Aia il 16 dicembre 1970
+Conchiusa all’Aia il 16 dicembre 1970<br>Approvata dall’Assemblea federale il 7 giugno 1971[^2]<br>Ratificata dalla Svizzera con strumento depositato il 14 settembre 1971<br>Entrata in vigore per la Svizzera il 14 ottobre 1971
 
-Approvata dall’Assemblea federale il 7 giugno 1971[^2]
-
-Ratificata dalla Svizzera con strumento depositato il 14 settembre 1971
-
-Entrata in vigore per la Svizzera il 14 ottobre 1971
-
-(Stato 11 aprile 2018)
+(Stato 24 marzo 2025)
 
 **Preambolo**
 
@@ -224,9 +218,9 @@ Fatto all’Aia, il 16 dicembre 1970, in tre esemplari originali comprendente ci
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 aprile 2018
+Campo d’applicazione il 24 marzo 2025
 
-| Stati partecipanti | Ratifica<sup>a</sup> Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 29 agosto | 1979 | 28 settembre | 1979 |
 | Albania | 21 ottobre | 1997 A | 20 novembre | 1997 |
@@ -256,6 +250,7 @@ Campo d’applicazione l’11 aprile 2018
 | Brunei | 16 aprile | 1986 A | 16 maggio | 1986 |
 | Bulgaria | 19 maggio | 1971 | 14 ottobre | 1971 |
 | Burkina Faso | 19 ottobre | 1987 A | 18 novembre | 1987 |
+| Burundi | 11 febbraio | 1999 A | 13 marzo | 1999 |
 | Cambogia | 8 novembre | 1996 | 8 dicembre | 1996 |
 | Camerun | 14 aprile | 1988 A | 14 maggio | 1988 |
 | Canada | 19 giugno | 1972 | 19 luglio | 1972 |
@@ -263,9 +258,6 @@ Campo d’applicazione l’11 aprile 2018
 | Ceca, Repubblica | 14 novembre | 1994 S | 1° gennaio | 1993 |
 | Ciad | 12 luglio | 1972 | 11 agosto | 1972 |
 | Cile* | 2 febbraio | 1972 | 3 marzo | 1972 |
-
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
-|---|---|---|---|---|
 | Cina* | 10 settembre | 1980 A | 10 ottobre | 1980 |
 | Hong Kong* <sup>b</sup> | 3 giugno | 1997 | 1° luglio | 1997 |
 | Macao* <sup>c</sup> | 27 ottobre | 1999 | 20 dicembre | 1999 |
@@ -289,6 +281,7 @@ Campo d’applicazione l’11 aprile 2018
 | El Salvador | 17 gennaio | 1973 | 16 febbraio | 1973 |
 | Emirati Arabi Uniti | 14 aprile | 1981 A | 14 maggio | 1981 |
 | Estonia | 22 dicembre | 1993 A | 21 gennaio | 1994 |
+| Eswatini | 27 dicembre | 1999 A | 26 gennaio | 2000 |
 | Etiopia | 26 marzo | 1979 | 25 aprile | 1979 |
 | Figi | 27 luglio | 1972 | 26 agosto | 1972 |
 | Filippine | 26 marzo | 1973 | 25 aprile | 1973 |
@@ -335,7 +328,7 @@ Campo d’applicazione l’11 aprile 2018
 | Liechtenstein | 23 febbraio | 2001 | 25 marzo | 2001 |
 | Lituania | 4 dicembre | 1996 A | 3 gennaio | 1997 |
 | Lussemburgo | 22 novembre | 1978 | 21 dicembre | 1978 |
-| Macedonia | 7 gennaio | 1998 S | 17 novembre | 1991 |
+| Macedonia del Nord | 7 gennaio | 1998 S | 17 novembre | 1991 |
 | Madagascar | 18 novembre | 1986 A | 18 dicembre | 1986 |
 | Malawi* | 21 dicembre | 1972 A | 20 gennaio | 1973 |
 | Malaysia | 4 maggio | 1985 | 3 giugno | 1985 |
@@ -365,7 +358,7 @@ Campo d’applicazione l’11 aprile 2018
 | Paesi Bassi* | 27 agosto | 1973 | 26 settembre | 1973 |
 | Aruba | 27 agosto | 1973 | 11 luglio | 1974 |
 | Curaçao | 27 agosto | 1973 | 11 luglio | 1974 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 27 agosto | 1973 | 11 luglio | 1974 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 27 agosto | 1973 | 11 luglio | 1974 |
 | Sint Maarten | 27 agosto | 1973 | 11 luglio | 1974 |
 | Pakistan | 29 novembre | 1973 | 29 dicembre | 1973 |
 | Palau | 3 agosto | 1995 A | 2 settembre | 1995 |
@@ -398,6 +391,7 @@ Campo d’applicazione l’11 aprile 2018
 | Siria* | 10 luglio | 1980 A | 9 agosto | 1980 |
 | Slovacchia | 13 dicembre | 1995 | 1° gennaio | 1993 |
 | Slovenia | 27 maggio | 1992 S | 25 giugno | 1991 |
+| Somalia | 11 marzo | 2025 A | 10 aprile | 2025 |
 | Spagna | 30 ottobre | 1972 | 29 novembre | 1972 |
 | Sri Lanka | 30 maggio | 1978 A | 29 giugno | 1978 |
 | Stati Uniti | 14 settembre | 1971 | 14 ottobre | 1971 |
@@ -406,7 +400,6 @@ Campo d’applicazione l’11 aprile 2018
 | Suriname | 27 ottobre | 1978 S | 25 novembre | 1975 |
 | Svezia | 7 luglio | 1971 | 14 ottobre | 1971 |
 | Svizzera | 14 settembre | 1971 | 14 ottobre | 1971 |
-| Swaziland | 27 dicembre | 1999 A | 26 gennaio | 2000 |
 | Tagikistan | 29 febbraio | 1996 A | 30 marzo | 1996 |
 | Taiwan (Taipei cinese) | 27 luglio | 1972 | 26 agosto | 1972 |
 | Tanzania | 9 agosto | 1983 A | 8 settembre | 1983 |
@@ -428,10 +421,10 @@ Campo d’applicazione l’11 aprile 2018
 | Yemen | 29 settembre | 1986 A | 29 ottobre | 1986 |
 | Zambia | 3 marzo | 1987 A | 2 aprile | 1987 |
 | Zimbabwe | 6 febbraio | 1989 A | 8 marzo | 1989 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/publications/Pages/doc-series.aspx oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Gli strumenti di ratificazione o d’adesione sono depositati presso i Governi degli Stati Uniti d’America, del Regno Unito e dell’Unione Sovietica, sia simultaneamente o a date diverse, sia presso un solo o più Governi precitati. Le date nel presente elenco concernono la prima ratificazione o adesione. |  |  |  |  |
-| <sup>b</sup>Dal 21 gen. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>c</sup>Dal 19 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.Dal 21 gen. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese si possono consultare sul siti internet dei governi depositari degli Stati Uniti d'America (www.state.gov/icao-hijacking) e del Regno Unito di Gran Bretagna e Irlanda del Nord (www.gov.uk/government/publications/convention-for-the-suppression-of-unlawful-seizure-of-aircraft-the-hague-16121970) o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Gli strumenti di ratificazione o d’adesione sono depositati presso i Governi degli Stati Uniti d’America, del Regno Unito e dell’Unione Sovietica, sia simultaneamente o a date diverse, sia presso un solo o più Governi precitati. Le date nel presente elenco concernono la prima ratificazione o adesione. |  |  |  |  |
+| <sup>b</sup> Dal 21 gen. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>c</sup> Dal 19 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.Dal 21 gen. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 [^1]: «Convenzione dell’Aia emendata dal protocollo di Pechino del 2010». Le mod. del prot. add. del 10 set. 2010 (RS 0.748.710.21; RU 2018 259) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto lo specifico campo d’applicazione.
 [^2]: RU 1971 1508
