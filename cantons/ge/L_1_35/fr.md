@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2024-11-02"
-source: "https://www.lexfind.ch/tolv/247414/fr"
+version: "2025-03-24"
+source: "https://www.lexfind.ch/tolv/251579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 2 novembre 2024
+Dernières modifications au 24 mars 2025
 
 Loi générale sur les zones de
 développement
@@ -298,10 +298,9 @@ un besoin prépondérant d’intérêt général;
 Logements destinés à la vente
 b) les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de
 droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le
-nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général. Les logements
-destinés à la vente sont réservés aux personnes assujetties à l’impôt sur le revenu résidant à Genève
-depuis 4 années au moins; les logements doivent être occupés par leur propriétaire, sauf justes motifs
-agréés par le département. Sont notamment considérés comme des justes motifs :(55)
+nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements
+destinés à la vente doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département.
+Sont notamment considérés comme des justes motifs :(b)
 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce
 des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne
 permettant plus le maintien dans le logement,
@@ -313,10 +312,10 @@ admis par l’Etat;(44)
 Bâtiments commerciaux et artisanaux
 c) les bâtiments destinés aux commerces, aux autres activités du secteur tertiaire et à l’artisanat répondent,
 par leur nombre, leur situation et leur type à un besoin d’intérêt général;
+Garanties
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
-Garanties
 d) les garanties appropriées, assurant le respect des restrictions dont l’autorisation de construire est assortie,
 soient dûment fournies.
 2 Les plans techniques et financiers, notamment les normes applicables à l’état locatif ou au plan de vente et
@@ -367,7 +366,7 @@ Observations
 3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au
 département(49) et adresser à ce dernier ses observations.(45)
 Préavis communal
-4 Simultanément à l’ouverture de l’enquête publique, le département(49) transmet à la commune le projet de plan
+4 Simultanément à l’ouverture de l’enquête publique, le département (49) transmet à la commune le projet de plan
 pour qu’il soit porté à l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département (49) transmet en
 principe dans un délai de 60 jours, à la commune les observations reçues. L’autorité municipale doit
 communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence
@@ -406,7 +405,7 @@ a) application de l'alinéa 11(46);
 b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans
 l’hypothèse visée à l’alinéa 13(46), dernière phrase.
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (45)
+L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(45)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend
 la rejeter, il en saisit préalablement le Grand Conseil qui statue sur celle-ci en principe dans un délai de 90 jours
 à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier
@@ -510,7 +509,7 @@ Intitulé
 
 L générale sur les zones de
 développement
-Modifications et commentaire :
+Modifications et commentaires :
 1. n.t. : 1, 7
 2. n. : 8, 9, 10; n.t. : 5
 3. n.t. : intitulé de la loi, 1, 2, 6
@@ -703,6 +702,10 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 53. n.t. : rectification selon 7C/1, B 2 05 (3/7)
 54. n.t. : 6A
 55. n.t. : 5/1b phr. 1
+b. annulation de la loi 13036
+(ad 5/1b phr. 1)
+(Arrêt de la chambre constitutionnelle
+de la Cour de justice ACST/16/2025)
 
 11.11.2013
 
@@ -758,6 +761,7 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 24.05.2023
 21.03.2024
 30.08.2024
+24.03.2025
 
 01.01.2021
 28.11.2020
@@ -765,5 +769,6 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 24.05.2023
 01.06.2024
 02.11.2024
+24.03.2025
 
 Source SILGENEVE PUBLIC, 10
