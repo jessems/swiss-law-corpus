@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2024-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20240223/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20240223-fr-xml-3.xml"
+version: "2025-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20250324/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20250324-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(État le 23 février 2024)
+(État le 24 mars 2025)
 
 Les États Parties à la présente Convention,
 
@@ -603,7 +603,7 @@ Les textes anglais, arabe, chinois, espagnol, français et russe de la présente
 
 (Suivent les signatures)
 
-Champ d’application le 23 février 2024
+Champ d’application le le 24 mars 2025
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -629,6 +629,7 @@ Champ d’application le 23 février 2024
 | Belgique* ** | 2 juillet | 2009 | 1<sup>er</sup> août | 2009 |
 | Belize | 2 juin | 2011 | 2 juillet | 2011 |
 | Bénin | 5 juillet | 2012 | 4 août | 2012 |
+| Bhoutan* | 13 mars | 2024 | 12 avril | 2024 |
 | Bolivie | 16 novembre | 2009 | 16 décembre | 2009 |
 | Bosnie et Herzégovine | 12 mars | 2010 | 11 avril | 2010 |
 | Botswana | 12 juillet | 2021 A | 11 août | 2021 |
@@ -663,6 +664,7 @@ Champ d’application le 23 février 2024
 | El Salvador | 14 décembre | 2007 | 3 mai | 2008 |
 | Émirats arabes unis | 19 mars | 2010 | 18 avril | 2010 |
 | Équateur | 3 avril | 2008 | 3 mai | 2008 |
+| Érythrée | 6 janvier | 2025 A | 5 février | 2025 |
 | Espagne** | 3 décembre | 2007 | 3 mai | 2008 |
 | Estonie* | 30 mai | 2012 | 29 juin | 2012 |
 | Eswatini | 24 septembre | 2012 | 24 octobre | 2012 |
@@ -717,7 +719,7 @@ Champ d’application le 23 février 2024
 | Malawi | 27 août | 2009 | 26 septembre | 2009 |
 | Maldives | 5 avril | 2010 | 5 mai | 2010 |
 | Mali | 7 avril | 2008 | 7 mai | 2008 |
-| Malte* | 10 octobre | 2012 | 9 novembre | 2012 |
+| Malte* ** | 10 octobre | 2012 | 9 novembre | 2012 |
 | Maroc | 8 avril | 2009 | 8 mai | 2009 |
 | Maurice* | 8 janvier | 2010 | 7 février | 2010 |
 | Mauritanie | 3 avril | 2012 A | 3 mai | 2012 |
@@ -757,6 +759,7 @@ Champ d’application le 23 février 2024
 | République tchèque** | 28 septembre | 2009 | 28 octobre | 2009 |
 | Roumanie** | 31 janvier | 2011 | 2 mars | 2011 |
 | Royaume-Uni* ** | 8 juin | 2009 | 8 juillet | 2009 |
+| Bermudes* | 17 septembre | 2024 | 17 septembre | 2024 |
 | Russie | 25 septembre | 2012 | 25 octobre | 2012 |
 | Rwanda | 15 décembre | 2008 A | 14 janvier | 2009 |
 | Saint-Kitts-et-Nevis | 17 octobre | 2019 | 16 novembre | 2019 |
@@ -799,7 +802,7 @@ Champ d’application le 23 février 2024
 | Yémen | 26 mars | 2009 | 25 avril | 2009 |
 | Zambie | 1<sup>er</sup> février | 2010 | 3 mars | 2010 |
 | Zimbabwe | 23 septembre | 2013 A | 23 octobre | 2013 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies (ONU): https://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RO 2014 1117
 [^2]: RS 0.120

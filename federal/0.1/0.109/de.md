@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2024-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20240223/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20240223-de-xml-3.xml"
+version: "2025-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20250324/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20250324-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 23. Februar 2024)
+(Stand am 24. März 2025)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -603,7 +603,7 @@ Der arabische, der chinesische, der englische, der französische, der russische 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2024
+Geltungsbereich am 24. März 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -628,6 +628,7 @@ Geltungsbereich am 23. Februar 2024
 | Belgien* ** | 2. Juli | 2009 | 1. August | 2009 |
 | Belize | 2. Juni | 2011 | 2. Juli | 2011 |
 | Benin | 5. Juli | 2012 | 4. August | 2012 |
+| Bhutan* | 13. März | 2024 | 12. April | 2024 |
 | Bolivien | 16. November | 2009 | 16. Dezember | 2009 |
 | Bosnien und Herzegowina | 12. März | 2010 | 11. April | 2010 |
 | Botsuana | 12. Juli | 2021 B | 11. August | 2021 |
@@ -649,6 +650,7 @@ Geltungsbereich am 23. Februar 2024
 | Dschibuti | 18. Juni | 2012 B | 18. Juli | 2012 |
 | Ecuador | 3. April | 2008 | 3. Mai | 2008 |
 | El Salvador | 14. Dezember | 2007 | 3. Mai | 2008 |
+| Eritrea | 6. Januar | 2025 B | 5. Februar | 2025 |
 | Estland* | 30. Mai | 2012 | 29. Juni | 2012 |
 | Eswatini | 24. September | 2012 | 24. Oktober | 2012 |
 | Europäische Union* ** | 23. Dezember | 2010 | 22. Januar | 2011 |
@@ -710,7 +712,7 @@ Geltungsbereich am 23. Februar 2024
 | Malaysia* | 19. Juli | 2010 | 18. August | 2010 |
 | Malediven | 5. April | 2010 | 5. Mai | 2010 |
 | Mali | 7. April | 2008 | 7. Mai | 2008 |
-| Malta* | 10. Oktober | 2012 | 9. November | 2012 |
+| Malta* ** | 10. Oktober | 2012 | 9. November | 2012 |
 | Marokko | 8. April | 2009 | 8. Mai | 2009 |
 | Marshallinseln | 17. März | 2015 B | 16. April | 2015 |
 | Mauretanien | 3. April | 2012 B | 3. Mai | 2012 |
@@ -796,10 +798,11 @@ Geltungsbereich am 23. Februar 2024
 | Venezuela* | 24. September | 2013 B | 24. Oktober | 2013 |
 | Vereinigte Arabische Emirate | 19. März | 2010 | 18. April | 2010 |
 | Vereinigtes Königreich* ** | 8. Juni | 2009 | 8. Juli | 2009 |
+| Bermuda* | 17. September | 2024 | 17. September | 2024 |
 | Vietnam | 5. Februar | 2015 | 7. März | 2015 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 | 10. November | 2016 |
 | Zypern* | 27. Juni | 2011 | 27. Juli | 2011 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2014 1117
 [^2]: SR 0.120
