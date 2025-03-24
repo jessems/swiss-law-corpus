@@ -4,8 +4,8 @@ sr: "0.814.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/235"
 title: "Übereinkommen vom 25. Juni 1998 über den Zugang zu Informationen, die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in Umweltangelegenheiten (Aarhus-Konvention) (mit Anhängen)"
 lang: "de"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20140601/de/xml/fedlex-data-admin-ch-eli-cc-2014-235-20140601-de-xml-2.xml"
+version: "2025-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20250325/de/xml/fedlex-data-admin-ch-eli-cc-2014-235-20250325-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 AS **2014**1027; BBl **2012**4323
 
-Übersetzung*[^1]*
+Übersetzung
 
-Übereinkommen<br>über den Zugang zu Informationen,<br>die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in Umweltangelegenheiten
+Übereinkommen<br>über den Zugang zu Informationen, <br>die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in Umweltangelegenheiten
 
 (Aarhus-Konvention)
 
-Abgeschlossen in Aarhus am 25. Juni 1998<br>Von der Bundesversammlung genehmigt am 27. September 2013[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 3. März 2014
+Abgeschlossen in Aarhus am 25. Juni 1998<br>Von der Bundesversammlung genehmigt am 27. September 2013[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 3. März 2014
 
 In Kraft getreten für die Schweiz am 1. Juni 2014
 
-(Stand am 1. Juni 2014)
+(Stand am 25. März 2025)
 
 Präambel
 
@@ -53,7 +53,7 @@ in der Erkenntnis, dass es wünschenswert ist, Transparenz in allen Bereichen de
 
 auch in der Erkenntnis, dass sich die Öffentlichkeit der Verfahren zur Öffentlichkeitsbeteiligung an umweltbezogenen Entscheidungen bewusst sein, freien Zugang zu ihnen haben und wissen muss, wie sie genutzt werden können;
 
-ferner in der Erkenntnis der wichtigen Rolle, die einzelne Bürger, nichtstaatliche Organisationen[^3]* und der private Sektor im Umweltschutz spielen können;
+ferner in der Erkenntnis der wichtigen Rolle, die einzelne Bürger, nichtstaatliche Organisationen[^2]* und der private Sektor im Umweltschutz spielen können;
 
 in dem Wunsch, die Umwelterziehung zu fördern, um das Verständnis für die Umwelt und eine nachhaltige Entwicklung zu vertiefen und um das Bewusstsein einer breiten Öffentlichkeit für Entscheidungen, die Auswirkungen auf die Umwelt und eine nachhaltige Entwicklung haben, zu schärfen sowie deren Beteiligung an diesen Entscheidungen zu unterstützen;
 
@@ -73,7 +73,7 @@ in der Überzeugung, dass die Durchführung dieses Übereinkommens zur Stärkung
 
 im Bewusstsein der Rolle, welche die ECE hierbei spielt, und unter Hinweis unter anderem auf die ECE-Leitlinien über den Zugang zu Informationen über die Umwelt und die Öffentlichkeitsbeteiligung an Entscheidungsverfahren im Umweltbereich, die in der auf der dritten Ministerkonferenz «Umwelt für Europa» am 25. Oktober 1995 in Sofia (Bulgarien) angenommenen Ministererklärung gebilligt wurden;
 
-eingedenk der einschlägigen Bestimmungen des Übereinkommens über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen, das am 25. Februar 1991[^4] in Espoo (Finnland) beschlossen wurde, des Übereinkommens über die grenzüberschreitenden Auswirkungen von Industrieunfällen[^5] und des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen[^6], die beide am 17. März 1992 in Helsinki (Finnland) beschlossen wurden, sowie anderer regionaler Übereinkünfte;
+eingedenk der einschlägigen Bestimmungen des Übereinkommens über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen, das am 25. Februar 1991[^3] in Espoo (Finnland) beschlossen wurde, des Übereinkommens über die grenzüberschreitenden Auswirkungen von Industrieunfällen[^4] und des Übereinkommens zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen[^5], die beide am 17. März 1992 in Helsinki (Finnland) beschlossen wurden, sowie anderer regionaler Übereinkünfte;
 
 in dem Bewusstsein, dass die Annahme dieses Übereinkommens einen Beitrag zur weiteren Stärkung des Prozesses «Umwelt für Europa» und zu den Ergebnissen der im Juni 1998 in Aarhus (Dänemark) stattfindenden vierten Ministerkonferenz geleistet haben wird,
 
@@ -108,7 +108,7 @@ diese Begriffsbestimmung umfasst keine Gremien oder Einrichtungen, die in gerich
 
 <sup>4.</sup> bedeutet «Öffentlichkeit» eine oder mehrere natürliche oder juristische Personen und, in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften oder der innerstaatlichen Praxis, deren Vereinigungen, Organisationen oder Gruppen;
 
-<sup>5.</sup> bedeutet «betroffene Öffentlichkeit» die von umweltbezogenen Entscheidungsverfahren betroffene oder wahrscheinlich betroffene Öffentlichkeit oder die Öffentlichkeit mit einem Interesse daran; im Sinne dieser Begriffsbestimmung haben nichtstaatliche Organisationen[^7]*, die sich für den Umweltschutz einsetzen und alle nach innerstaatlichem Recht geltenden Voraussetzungen erfüllen, ein Interesse.
+<sup>5.</sup> bedeutet «betroffene Öffentlichkeit» die von umweltbezogenen Entscheidungsverfahren betroffene oder wahrscheinlich betroffene Öffentlichkeit oder die Öffentlichkeit mit einem Interesse daran; im Sinne dieser Begriffsbestimmung haben nichtstaatliche Organisationen[^6]*, die sich für den Umweltschutz einsetzen und alle nach innerstaatlichem Recht geltenden Voraussetzungen erfüllen, ein Interesse.
 
 ###### Art. 3 Allgemeine Bestimmungen
 
@@ -315,11 +315,11 @@ Nach diesem Absatz getroffene endgültige Entscheidungen sind für die Behörde,
 Jede Vertragspartei stellt im Rahmen ihrer innerstaatlichen Rechtsvorschriften sicher, dass Mitglieder der betroffenen Öffentlichkeit:
 
 - a) die ein ausreichendes Interesse haben; oder alternativ
-- b) eine Rechtsverletzung geltend machen, sofern das Verwaltungsprozessrecht[^8]* einer Vertragspartei dies als Voraussetzung erfordert;
+- b) eine Rechtsverletzung geltend machen, sofern das Verwaltungsprozessrecht[^7]* einer Vertragspartei dies als Voraussetzung erfordert;
 
 Zugang zu einem Überprüfungsverfahren vor einem Gericht und/oder einer anderen auf gesetzlicher Grundlage geschaffenen unabhängigen und unparteiischen Stelle haben, um die materiell-rechtliche und verfahrensrechtliche Rechtmässigkeit von Entscheidungen, Handlungen oder Unterlassungen anzufechten, für die Artikel 6 und – sofern dies nach dem jeweiligen innerstaatlichen Recht vorgesehen ist und unbeschadet des Absatzes 3 – sonstige einschlägige Bestimmungen dieses Übereinkommens gelten.
 
-Was als ausreichendes Interesse und als Rechtsverletzung gilt, bestimmt sich nach den Erfordernissen innerstaatlichen Rechts und im Einklang mit dem Ziel, der betroffenen Öffentlichkeit im Rahmen dieses Übereinkommens einen weiten Zugang zu Gerichten zu gewähren. Zu diesem Zweck gilt das Interesse jeder nichtstaatlichen Organisation[^9]*, welche die in Artikel 2 Absatz[^10]** 5 genannten Voraussetzungen erfüllt, als ausreichend im Sinne des Buchstaben a. Derartige Organisationen gelten auch als Träger von Rechten, die im Sinne des Buchstaben b verletzt werden können.
+Was als ausreichendes Interesse und als Rechtsverletzung gilt, bestimmt sich nach den Erfordernissen innerstaatlichen Rechts und im Einklang mit dem Ziel, der betroffenen Öffentlichkeit im Rahmen dieses Übereinkommens einen weiten Zugang zu Gerichten zu gewähren. Zu diesem Zweck gilt das Interesse jeder nichtstaatlichen Organisation[^8]*, welche die in Artikel 2 Absatz[^9]** 5 genannten Voraussetzungen erfüllt, als ausreichend im Sinne des Buchstaben a. Derartige Organisationen gelten auch als Träger von Rechten, die im Sinne des Buchstaben b verletzt werden können.
 
 Absatz 2 schliesst die Möglichkeit eines vorangehenden Überprüfungsverfahrens vor einer Verwaltungsbehörde nicht aus und lässt das Erfordernis der Ausschöpfung verwaltungsbehördlicher Überprüfungsverfahren vor der Einleitung gerichtlicher Überprüfungsverfahren unberührt, sofern ein derartiges Erfordernis nach innerstaatlichem Recht besteht.
 
@@ -351,7 +351,7 @@ Auf ihren Tagungen überprüfen die Vertragsparteien auf der Grundlage regelmäs
 
 <sup>4.</sup> Die Vereinten Nationen, deren Sonderorganisationen, die Internationale Atomenergie-Organisation und alle nach Artikel 17 zur Unterzeichnung dieses Übereinkommens berechtigten Staaten oder Organisationen der regionalen Wirtschaftsintegration, die nicht Vertragsparteien dieses Übereinkommens sind, sowie alle zwischenstaatlichen Organisationen, die in den Bereichen, auf die sich dieses Übereinkommen bezieht, qualifiziert sind, haben die Berechtigung, als Beobachter an den Tagungen der Vertragsparteien teilzunehmen.
 
-<sup>5.</sup> Jede nichtstaatliche Organisation[^11]*, die in den Bereichen, auf die sich dieses Übereinkommen bezieht, qualifiziert ist und die den Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa über ihren Wunsch informiert hat, bei einer Tagung der Vertragsparteien vertreten zu sein, hat die Berechtigung, als Beobachter teilzunehmen, wenn nicht mindestens ein Drittel der auf der Tagung anwesenden Vertragsparteien dagegen Einwände erhebt.
+<sup>5.</sup> Jede nichtstaatliche Organisation[^10]*, die in den Bereichen, auf die sich dieses Übereinkommen bezieht, qualifiziert ist und die den Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa über ihren Wunsch informiert hat, bei einer Tagung der Vertragsparteien vertreten zu sein, hat die Berechtigung, als Beobachter teilzunehmen, wenn nicht mindestens ein Drittel der auf der Tagung anwesenden Vertragsparteien dagegen Einwände erhebt.
 
 <sup>6.</sup> Für die Zwecke der Absätze 4 und 5 sieht die in Absatz 2 Buchstabe h genannte Geschäftsordnung praktische Vorkehrungen für das Zulassungsverfahren sowie andere einschlägige Bestimmungen vor.
 
@@ -410,7 +410,7 @@ Bei der Unterzeichnung, der Ratifikation, der Annahme oder der Genehmigung diese
 
 Dieses Übereinkommen liegt am 25. Juni 1998 in Aarhus (Dänemark) und danach bis zum 21. Dezember 1998 am Sitz der Vereinten Nationen in New York für die Mitgliedstaaten der Wirtschaftskommission für Europa, für Staaten, die nach den Nummern 8 und 11 der Entschliessung 36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 bei der Wirtschaftskommission für Europa beratenden Status haben, und für Organisationen der regionalen Wirtschaftsintegration, die aus souveränen Staaten, welche Mitglieder der Wirtschaftskommission für Europa sind, gebildet werden und denen ihre Mitgliedstaaten die Zuständigkeit für die von dem Übereinkommen erfassten Angelegenheiten, einschliesslich der Zuständigkeit, über diese Angelegenheiten Verträge zu schliessen, übertragen haben, zur Unterzeichnung auf.
 
-###### Art. 18 Depositar[^12]*
+###### Art. 18 Depositar[^11]*
 
 Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars dieses Übereinkommens wahr.
 
@@ -424,7 +424,7 @@ Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars di
 
 <sup>4.</sup> Jede in Artikel 17 genannte Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist durch alle Verpflichtungen aus dem Übereinkommen gebunden. Ist ein Mitgliedstaat oder sind mehrere Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht berechtigt, die Rechte aus dem Übereinkommen gleichzeitig auszuüben.
 
-<sup>5.</sup> In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die in Artikel 17 genannten Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Diese Organisationen teilen dem Depositar[^13]* auch jede wesentliche Änderung des Umfangs ihrer Zuständigkeiten mit.
+<sup>5.</sup> In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die in Artikel 17 genannten Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Diese Organisationen teilen dem Depositar[^12]* auch jede wesentliche Änderung des Umfangs ihrer Zuständigkeiten mit.
 
 ###### Art. 20 Inkrafttreten
 
@@ -436,7 +436,7 @@ Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars di
 
 ###### Art. 21 Rücktritt
 
-Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Tag, an dem dieses Übereinkommen für sie in Kraft getreten ist, durch eine an den Depositar[^14]** gerichtete schriftliche Notifikation von dem Übereinkommen zurück-treten. Der Rücktritt wird am 90. Tag nach dem Tag des Eingangs der Notifikation beim Depositar[^15]*** wirksam.
+Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Tag, an dem dieses Übereinkommen für sie in Kraft getreten ist, durch eine an den Depositar[^13]** gerichtete schriftliche Notifikation von dem Übereinkommen zurück-treten. Der Rücktritt wird am 90. Tag nach dem Tag des Eingangs der Notifikation beim Depositar[^14]*** wirksam.
 
 ###### Art. 22 Verbindliche Wortlaute
 
@@ -458,7 +458,7 @@ Anhang I
 - – Vergasungs- und Verflüssigungsanlagen;
 - – Wärmekraftwerke und andere Verbrennungsanlagen mit einer Feuerungswärmeleistung von mindestens 50 Megawatt (MW);
 - – Kokereien;
-- – Kernkraftwerke und andere Kernreaktoren einschliesslich der Demontage oder Stilllegung solcher Kraftwerke oder Reaktoren[^16] (mit Ausnahme von Forschungseinrichtungen zur Erzeugung und Bearbeitung von spaltbaren und brutstoffhaltigen Stoffen, deren Höchstleistung 1 kW thermische Dauerleistung nicht übersteigt);
+- – Kernkraftwerke und andere Kernreaktoren einschliesslich der Demontage oder Stilllegung solcher Kraftwerke oder Reaktoren[^15] (mit Ausnahme von Forschungseinrichtungen zur Erzeugung und Bearbeitung von spaltbaren und brutstoffhaltigen Stoffen, deren Höchstleistung 1 kW thermische Dauerleistung nicht übersteigt);
 - – Anlagen zur Wiederaufarbeitung bestrahlter Kernbrennstoffe;
 - –
   Anlagen:
@@ -533,8 +533,8 @@ Anhang I
 
 - a) Zellstoff aus Holz oder anderen Faserstoffen;
 - b) Papier und Pappe, deren Produktionskapazität 20 t pro Tag übersteigt.
-- 8. a) Bau von Eisenbahn-Fernverkehrsstrecken und Flughäfen[^17] mit einer Start- und Landebahngrundlänge von 2100 m und mehr;
-- b) Bau von Autobahnen und Schnellstrassen[^18];
+- 8. a) Bau von Eisenbahn-Fernverkehrsstrecken und Flughäfen[^16] mit einer Start- und Landebahngrundlänge von 2100 m und mehr;
+- b) Bau von Autobahnen und Schnellstrassen[^17];
 - c) Bau von neuen vier- oder mehrspurigen Strassen oder Verlegung und/oder Ausbau von bestehenden ein- oder zweispurigen Strassen zu vier- oder mehrspurigen Strassen, wenn diese neue Strasse oder dieser verlegte und/oder ausgebaute Strassenabschnitt eine durchgehende Länge von 10 km oder mehr aufweisen würde.
 - 9. a) Wasserstrassen und Häfen für die Binnenschifffahrt, die für Schiffe mit mehr als 1350 t zugänglich sind;
 - b) Seehandelshäfen, mit Binnen- und Aussenhäfen verbundene Landungsstege (mit Ausnahme von Landungsstegen für Fährschiffe) zum Laden und Löschen, die Schiffe mit mehr als 1350 t aufnehmen können.
@@ -627,14 +627,13 @@ Anhang II
 
 18. Streitigkeiten zwischen den Parteien über die Auslegung oder Vollstreckung des Schiedsspruchs können von jeder Partei dem Schiedsgericht, das den Schiedsspruch gefällt hat, oder, falls dieses Gericht nicht befasst werden kann, einem anderen Gericht, das zu diesem Zweck auf die gleiche Weise gebildet wird wie das erste, unterbreitet werden.
 
-Geltungsbereich am 2. April 2014
+Geltungsbereich am 25. März 2025
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 27. Juni | 2001 | 30. Oktober | 2001 |
 | Armenien | 1. August | 2001 | 30. Oktober | 2001 |
 | Aserbaidschan | 23. März | 2000 B | 30. Oktober | 2001 |
-| Belarus | 9. März | 2000 | 30. Oktober | 2001 |
 | Belgien | 21. Januar | 2003 | 21. April | 2003 |
 | Bosnien und Herzegowina | 1. Oktober | 2008 B | 30. Dezember | 2008 |
 | Bulgarien | 17. Dezember | 2003 | 16. März | 2004 |
@@ -646,6 +645,7 @@ Geltungsbereich am 2. April 2014
 | Frankreich* <sup>b</sup> | 8. Juli | 2002 | 6. Oktober | 2002 |
 | Georgien | 11. April | 2000 | 30. Oktober | 2001 |
 | Griechenland | 27. Januar | 2006 | 27. April | 2006 |
+| Guinea-Bissau | 4. April | 2023 B | 3. Juli | 2023 |
 | Irland | 20. Juni | 2012 | 18. September | 2012 |
 | Island | 20. Oktober | 2011 | 18. Januar | 2012 |
 | Italien | 13. Juni | 2001 | 30. Oktober | 2001 |
@@ -656,10 +656,10 @@ Geltungsbereich am 2. April 2014
 | Litauen | 28. Januar | 2002 | 28. April | 2002 |
 | Luxemburg | 25. Oktober | 2005 | 23. Januar | 2006 |
 | Malta | 23. April | 2002 | 22. Juli | 2002 |
-| Mazedonien | 22. Juli | 1999 B | 30. Oktober | 2001 |
 | Moldau | 9. August | 1999 | 30. Oktober | 2001 |
 | Montenegro | 2. November | 2009 B | 31. Januar | 2010 |
 | Niederlande* <sup>c</sup> | 29. Dezember | 2004 | 29. März | 2005 |
+| Nordmazedonien | 22. Juli | 1999 B | 30. Oktober | 2001 |
 | Norwegen* | 2. Mai | 2003 | 31. Juli | 2003 |
 | Österreich* | 17. Januar | 2005 | 17. April | 2005 |
 | Polen | 15. Februar | 2002 | 16. Mai | 2002 |
@@ -678,39 +678,34 @@ Geltungsbereich am 2. April 2014
 | Ungarn | 3. Juli | 2001 | 30. Oktober | 2001 |
 | Vereinigtes Königreich* | 23. Februar | 2005 | 24. Mai | 2005 |
 | Zypern | 19. September | 2003 | 18. Dezember | 2003 |
-
-- <sup>*</sup> Vorbehalte und Erklärungen.<br> Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-- <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.
-- <sup>b</sup> Das Übereinkommen gilt nicht für Neukaledonien, Französisch-Polynesien sowie Wallis und Futuna.
-- <sup>c</sup> Für das Königreich in Europa
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt nicht für Neukaledonien, Französisch-Polynesien sowie Wallis und Futuna.<sup>c</sup> Für das Königreich in Europa |  |  |  |  |
 
 Vorbehalte der Schweiz
 
 Vorbehalt zu Art. 4
 
-Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 4 der Aarhus-Konvention für Gesuche um Einsicht in Dokumente, die Informationen in Zusammenhang mit Kernanlagen enthalten, unter dem Vorbehalt von Artikel 23 des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^19], der den Zugang nur zu amtlichen Dokumenten gewährt, die nach dem Inkrafttreten des Öffentlichkeitsgesetzes, dem 1. Juli 2006, erstellt wurden oder der Behörde zugegangen sind.
+Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 4 der Aarhus-Konvention für Gesuche um Einsicht in Dokumente, die Informationen in Zusammenhang mit Kernanlagen enthalten, unter dem Vorbehalt von Artikel 23 des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^18], der den Zugang nur zu amtlichen Dokumenten gewährt, die nach dem Inkrafttreten des Öffentlichkeitsgesetzes, dem 1. Juli 2006, erstellt wurden oder der Behörde zugegangen sind.
 
 Vorbehalte zu Art. 6 Abs. 6 und 9 Abs. 2
 
-Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 6 Absatz 6 und Artikel 9 Absatz 2 der Aarhus-Konvention unter dem Vorbehalt von Artikel 3 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^20] (USG), der das Beschwerderecht der Umweltschutzorganisationen nach Artikel 55 des USG in Bezug auf radioaktive Stoffe und ionisierende Strahlung ausschliesst.
+Im Bereich der Kernenergie und des Strahlenschutzes steht die Anwendung von Artikel 6 Absatz 6 und Artikel 9 Absatz 2 der Aarhus-Konvention unter dem Vorbehalt von Artikel 3 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 1983[^19] (USG), der das Beschwerderecht der Umweltschutzorganisationen nach Artikel 55 des USG in Bezug auf radioaktive Stoffe und ionisierende Strahlung ausschliesst.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 des BB vom 27. Sept. 2013 (AS 2014 1021).
-[^3]: * Österreich: Nichtregierungsorganisationen
-[^4]: SR 0.814.06
-[^5]: SR 0.814.04
-[^6]: SR 0.814.20
-[^7]: * Österreich: Nichtregierungsorganisationen
-[^8]: * Österreich: Verwaltungsverfahrensrecht
-[^9]: * Österreich: Nichtregierungsorganisation
-[^10]: ** Österreich: Ziffer
-[^11]: * Österreich: Nichtregierungsorganisation
-[^12]: * Deutschland/Österreich: Verwahrer
-[^13]: *
-[^14]: ** Deutschland/Österreich: Verwahrer
-[^15]: *** Deutschland/Österreich: Verwahrer
-[^16]: Kernkraftwerke und andere Kernreaktoren gelten nicht mehr als solche, wenn der gesamte Kernbrennstoff und andere radioaktiv kontaminierte Komponenten auf Dauer vom Standort der Anlage entfernt wurden.
-[^17]: «Flughäfen» im Sinne dieses Übereink. sind Flughäfen nach der Begriffsbestimmung des Abk. von Chicago von 1944 zur Errichtung der Internationalen Zivilluftfahrt-Organisation – Abk. über die Internationale Zivilluftfahrt – (Anhang 14) (SR 0.748.0).
-[^18]: «Schnellstrassen» im Sinne dieses Übereink. sind Schnellstrassen nach der Begriffsbestimmung des Europäischen Übereink. vom 15. Nov. 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (SR 0.725.11).
-[^19]: SR 152.3
-[^20]: SR 814.01
+[^1]: Art. 1 Abs. 1 des BB vom 27. Sept. 2013 (AS 2014 1021).
+[^2]: * Österreich: Nichtregierungsorganisationen
+[^3]: SR 0.814.06
+[^4]: SR 0.814.04
+[^5]: SR 0.814.20
+[^6]: * Österreich: Nichtregierungsorganisationen
+[^7]: * Österreich: Verwaltungsverfahrensrecht
+[^8]: * Österreich: Nichtregierungsorganisation
+[^9]: ** Österreich: Ziffer
+[^10]: * Österreich: Nichtregierungsorganisation
+[^11]: * Deutschland/Österreich: Verwahrer
+[^12]: *
+[^13]: ** Deutschland/Österreich: Verwahrer
+[^14]: *** Deutschland/Österreich: Verwahrer
+[^15]: Kernkraftwerke und andere Kernreaktoren gelten nicht mehr als solche, wenn der gesamte Kernbrennstoff und andere radioaktiv kontaminierte Komponenten auf Dauer vom Standort der Anlage entfernt wurden.
+[^16]: «Flughäfen» im Sinne dieses Übereink. sind Flughäfen nach der Begriffsbestimmung des Abk. von Chicago von 1944 zur Errichtung der Internationalen Zivilluftfahrt-Organisation – Abk. über die Internationale Zivilluftfahrt – (Anhang 14) (SR 0.748.0).
+[^17]: «Schnellstrassen» im Sinne dieses Übereink. sind Schnellstrassen nach der Begriffsbestimmung des Europäischen Übereink. vom 15. Nov. 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (SR 0.725.11).
+[^18]: SR 152.3
+[^19]: SR 814.01
