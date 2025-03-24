@@ -4,30 +4,24 @@ sr: "0.814.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/235"
 title: "Convenzione del 25 giugno 1998 sull'accesso alle informazioni, la partecipazione del pubblico ai processi decisionali e l'accesso alla giustizia in materia ambientale (Convenzione di Aarhus) (con allegati)"
 lang: "it"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20140601/it/xml/fedlex-data-admin-ch-eli-cc-2014-235-20140601-it-xml-2.xml"
+version: "2025-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/235/20250325/it/xml/fedlex-data-admin-ch-eli-cc-2014-235-20250325-it-xml.xml"
 format: "akn"
 ---
 
 0.814.07
 
-RU **2014** 1027; FF **2012** 3841
+<sup></sup> RU **2014** 1027; FF **2012** 3841
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione sull’accesso alle informazioni,<br>la partecipazione del pubblico ai processi decisionali<br>e l’accesso alla giustizia in materia ambientale
 
 (Convenzione di Aarhus)
 
-Conclusa ad Aarhus il 25 giugno 1998
+Conclusa ad Aarhus il 25 giugno 1998<br>Approvata dall’Assemblea federale il 27 settembre 2013[^1]<br>Strumento di ratifica depositato dalla Svizzera il 3 marzo 2014<br>Entrata in vigore per la Svizzera il 1° giugno 2014
 
-Approvata dall’Assemblea federale il 27 settembre 2013[^2]
-
-Strumento di ratifica depositato dalla Svizzera il 3 marzo 2014
-
-Entrata in vigore per la Svizzera il 1° giugno 2014
-
-(Stato 1° giugno 2014)
+(Stato 25 marzo 2025)
 
 Preambolo
 
@@ -77,7 +71,7 @@ convinte che l’attuazione della presente convenzione contribuirà al rafforzam
 
 consapevoli del ruolo svolto al riguardo dall’UNECE e richiamando in particolare le linee guida sull’accesso alle informazioni e la partecipazione del pubblico ai processi decisionali in materia ambientale, approvate nella dichiarazione ministeriale adottata a Sofia (Bulgaria) il 25 ottobre 1995 nel corso della Terza conferenza ministeriale «Ambiente per l’Europa»;
 
-tenendo conto delle pertinenti disposizioni della convenzione sulla valutazione dell’impatto ambientale in un contesto transfrontaliero, conclusa ad Espoo (Finlandia) il 25 febbraio 1991[^3], della convenzione sugli effetti transfrontalieri degli incidenti industriali[^4] e della convenzione sulla protezione e l’utilizzazione dei corsi d’acqua transfrontalieri e dei laghi internazionali[^5], entrambe concluse a Helsinki il 17 marzo 1992, nonché di altre convenzioni regionali;
+tenendo conto delle pertinenti disposizioni della convenzione sulla valutazione dell’impatto ambientale in un contesto transfrontaliero, conclusa ad Espoo (Finlandia) il 25 febbraio 1991[^2], della convenzione sugli effetti transfrontalieri degli incidenti industriali[^3] e della convenzione sulla protezione e l’utilizzazione dei corsi d’acqua transfrontalieri e dei laghi internazionali[^4], entrambe concluse a Helsinki il 17 marzo 1992, nonché di altre convenzioni regionali;
 
 consapevoli che l’adozione della presente convenzione contribuirà all’ulteriore rafforzamento del processo «Ambiente per l’Europa» e al successo della Quarta conferenza ministeriale prevista ad Aarhus (Danimarca) nel giugno del 1998,
 
@@ -464,7 +458,7 @@ Allegato I
 - – impianti di gassificazione e liquefazione;
 - – centrali termiche e altri impianti di combustione con potenza termica di almeno 50 megawatt;
 - – cokerie;
-- – centrali nucleari e altri reattori nucleari, compresi lo smantellamento e la dismissione di tali centrali o reattori[^6] (esclusi gli impianti di ricerca per la produzione e conversione delle materie fissili e fertili la cui potenza massima non superi 1 kW di carico termico continuo);
+- – centrali nucleari e altri reattori nucleari, compresi lo smantellamento e la dismissione di tali centrali o reattori[^5] (esclusi gli impianti di ricerca per la produzione e conversione delle materie fissili e fertili la cui potenza massima non superi 1 kW di carico termico continuo);
 - – impianti di ritrattamento di combustibili nucleari irradiati;
 - –
   impianti:
@@ -539,8 +533,8 @@ Allegato I
 
 - a) la fabbricazione di pasta per carta a partire da legno o altre materie fibrose;
 - b) la fabbricazione di carta e cartone con capacità di produzione superiore a 20 tonnellate al giorno.
-- 8. a) Costruzione di tronchi ferroviari per il traffico a lunga percorrenza e di aeroporti[^7] con piste di decollo e di atterraggio lunghe almeno 2100 m;
-- b) costruzione di autostrade e vie di rapida comunicazione[^8];
+- 8. a) Costruzione di tronchi ferroviari per il traffico a lunga percorrenza e di aeroporti[^6] con piste di decollo e di atterraggio lunghe almeno 2100 m;
+- b) costruzione di autostrade e vie di rapida comunicazione[^7];
 - c) costruzione di nuove strade a quattro o più corsie oppure rettifica del tracciato e/o ampliamento di strade a una o due corsie per portarle a quattro o più corsie; le nuove strade o tratti di strada rettificati e/o ampliati devono avere una lunghezza ininterrotta di almeno 10 km.
 - 9. a) Vie navigabili interne e porti fluviali che permettono il passaggio di battelli di stazza superiore a 1350 tonnellate;
 - b) porti commerciali, moli di carico e scarico collegati con la terraferma e avamporti (escluse le banchine per le navi traghetto) in grado di accogliere navi di stazza superiore a 1350 tonnellate.
@@ -633,15 +627,14 @@ Allegato II
 
 18. Qualsiasi controversia tra le parti in merito all’interpretazione o all’esecuzione della decisione finale può essere sottoposta da una di esse al tribunale arbitrale che l’ha emessa, o se questo non può essere investito della questione, a un altro tribunale costituito a tal fine nello stesso modo del primo.
 
-Campo d’applicazione il 2 aprile 2014
+Campo d’applicazione il 25 marzo 2025
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 27 giugno | 2001 | 30 ottobre | 2001 |
 | Armenia | 1° agosto | 2001 | 30 ottobre | 2001 |
 | Austria* | 17 gennaio | 2005 | 17 aprile | 2005 |
 | Azerbaigian | 23 marzo | 2000 A | 30 ottobre | 2001 |
-| Belarus | 9 marzo | 2000 | 30 ottobre | 2001 |
 | Belgio | 21 gennaio | 2003 | 21 aprile | 2003 |
 | Bosnia ed Erzegovina | 1° ottobre | 2008 A | 30 dicembre | 2008 |
 | Bulgaria | 17 dicembre | 2003 | 16 marzo | 2004 |
@@ -655,6 +648,7 @@ Campo d’applicazione il 2 aprile 2014
 | Georgia | 11 aprile | 2000 | 30 ottobre | 2001 |
 | Germania | 15 gennaio | 2007 | 15 aprile | 2007 |
 | Grecia | 27 gennaio | 2006 | 27 aprile | 2006 |
+| Guinea-Bissau | 4 aprile | 2023 A | 3 luglio | 2023 |
 | Irlanda | 20 giugno | 2012 | 18 settembre | 2012 |
 | Islanda | 20 ottobre | 2011 | 18 gennaio | 2012 |
 | Italia | 13 giugno | 2001 | 30 ottobre | 2001 |
@@ -663,7 +657,7 @@ Campo d’applicazione il 2 aprile 2014
 | Lettonia | 14 giugno | 2002 | 12 settembre | 2002 |
 | Lituania | 28 gennaio | 2002 | 28 aprile | 2002 |
 | Lussemburgo | 25 ottobre | 2005 | 23 gennaio | 2006 |
-| Macedonia | 22 luglio | 1999 A | 30 ottobre | 2001 |
+| Macedonia del Nord | 22 luglio | 1999 A | 30 ottobre | 2001 |
 | Malta | 23 aprile | 2002 | 22 luglio | 2002 |
 | Moldova | 9 agosto | 1999 | 30 ottobre | 2001 |
 | Montenegro | 2 novembre | 2009 A | 31 gennaio | 2010 |
@@ -684,28 +678,27 @@ Campo d’applicazione il 2 aprile 2014
 | Ucraina | 18 novembre | 1999 | 30 ottobre | 2001 |
 | Ungheria | 3 luglio | 2001 | 30 ottobre | 2001 |
 | Unione europea | 17 febbraio | 2005 | 18 maggio | 2005 |
-| * | [tab]Riserve e dichiarazioni.[tab]Le riserve e dichiarazioni non sono pubblicate nella RU, a eccezione di quelle della Svizzera. I testi francese e inglese possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |
-| [tab]<sup>a</sup> | [tab]La Conv. non si applica né alle Isole Färöer né alla Groenlandia. |  |  |  |
-| [tab]<sup>b</sup> | [tab]La Conv. non si applica né alla Nuova-Caledonia, né alla Polinesia francese, né alle isole Wallis e Futuna. |  |  |  |
-| [tab]<sup>c</sup> | [tab]Per il Regno in Europa. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, a eccezione di quelle della Svizzera. I testi francese e inglese possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> La Conv. non si applica né alle Isole Färöer né alla Groenlandia. |  |  |  |  |
+| <sup>b</sup> La Conv. non si applica né alla Nuova-Caledonia, né alla Polinesia francese, né alle isole Wallis e Futuna. |  |  |  |  |
+| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve della Svizzera
 
 Riserva all’articolo 4
 
-Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, per le domande di consultazione di documenti contenenti informazioni relative a impianti nucleari, l’articolo 4 della Convenzione di Aarhus si applica con riserva dell’articolo 23 della legge del 17 dicembre 2004[^9] sulla trasparenza, che garantisce l’accesso soltanto ai documenti ufficiali stilati o ricevuti da un’autorità dopo l’entrata in vigore di tale legge, il 1° luglio 2006.
+Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, per le domande di consultazione di documenti contenenti informazioni relative a impianti nucleari, l’articolo 4 della Convenzione di Aarhus si applica con riserva dell’articolo 23 della legge del 17 dicembre 2004[^8] sulla trasparenza, che garantisce l’accesso soltanto ai documenti ufficiali stilati o ricevuti da un’autorità dopo l’entrata in vigore di tale legge, il 1° luglio 2006.
 
 Riserve agli articoli 6 paragrafo 6 e 9 paragrafo 2
 
-Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, gli articoli 6 paragrafo 6 e 9 paragrafo 2 della Convenzione di Aarhus si applicano con riserva dell’articolo 3 capoverso 2 della legge del 7 ottobre 1983[^10] sulla protezione dell’ambiente (LPAmb), che esclude il diritto di ricorrere delle organizzazioni di protezione dell’ambiente, secondo l’articolo 55 LPAmb, contro le decisioni riguardanti sostanze radioattive e radiazioni ionizzanti.
+Nell’ambito dell’energia nucleare e della protezione contro le radiazioni, gli articoli 6 paragrafo 6 e 9 paragrafo 2 della Convenzione di Aarhus si applicano con riserva dell’articolo 3 capoverso 2 della legge del 7 ottobre 1983[^9] sulla protezione dell’ambiente (LPAmb), che esclude il diritto di ricorrere delle organizzazioni di protezione dell’ambiente, secondo l’articolo 55 LPAmb, contro le decisioni riguardanti sostanze radioattive e radiazioni ionizzanti.
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 del DF del 27 set. 2013 (RU 2014 1021).
-[^3]: RS 0.814.06
-[^4]: RS 0.814.04
-[^5]: RS 0.814.20
-[^6]: Le centrali nucleari e gli altri reattori nucleari cessano di essere tali quando tutto il combustibile nucleare e gli altri elementi oggetto di contaminazione radioattiva sono stati rimossi in modo definitivo dal sito dell’impianto.
-[^7]: Ai fini della presente Conv., per «aeroporto» si intende un aeroporto conforme alla definizione della Conv. di Chicago del 1944 che istituisce l’Organizzazione per l’aviazione civile internazionale (all. 14), RS 0.748.0.
-[^8]: Ai fini della presente Conv., per «via di rapida comunicazione» si intende una strada conforme alla definizione contenuta nell’Accordo europeo sulle grandi strade di traffico internazionale del 15 nov. 1975 (RS 0.725.11).
-[^9]: RS 152.3
-[^10]: RS 814.01
+[^1]: Art. 1 cpv. 1 del DF del 27 set. 2013 (RU 2014 1021).
+[^2]: RS 0.814.06
+[^3]: RS 0.814.04
+[^4]: RS 0.814.20
+[^5]: Le centrali nucleari e gli altri reattori nucleari cessano di essere tali quando tutto il combustibile nucleare e gli altri elementi oggetto di contaminazione radioattiva sono stati rimossi in modo definitivo dal sito dell’impianto.
+[^6]: Ai fini della presente Conv., per «aeroporto» si intende un aeroporto conforme alla definizione della Conv. di Chicago del 1944 che istituisce l’Organizzazione per l’aviazione civile internazionale (all. 14), RS 0.748.0.
+[^7]: Ai fini della presente Conv., per «via di rapida comunicazione» si intende una strada conforme alla definizione contenuta nell’Accordo europeo sulle grandi strade di traffico internazionale del 15 nov. 1975 (RS 0.725.11).
+[^8]: RS 152.3
+[^9]: RS 814.01
