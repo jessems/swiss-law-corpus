@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/170"
 title: "Accord du 5 avril 2022 entre la Confédération suisse et la République fédérale d'Allemagne relatif à la coopération transfrontalière en matière policière et judiciaire (Accord entre la Suisse et l’Allemagne en matière de police)"
 lang: "fr"
-version: "2024-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240809/fr/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240809-fr-xml-2.xml"
+version: "2025-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20250326/fr/xml/fedlex-data-admin-ch-eli-cc-2024-170-20250326-fr-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Accord <br>entre la Confédération suisse et la République fédérale d’Alle
 
 Conclu le 5 avril 2022<br>Instruments de ratification échangés le 27 mars 2024<br>Entré en vigueur le 1<sup>er</sup> mai 2024
 
-(État le 9 août 2024)
+(État le 26 mars 2025)
 
 La Confédération suisse <br>et<br>la République fédérale d’Allemagne
 
@@ -848,7 +848,13 @@ Les autorités compétentes mentionnées à l’art. 52 de l’Accord sont l’O
 
 Allemagne
 
-Les autorités compétentes mentionnées à l’art. 52 de l’Accord sont l’Office fédéral de la justice et l’Office fédéral des véhicules à moteur.
+Les autorités compétentes mentionnées à l’art. 52 de l’Accord sont l’Office fédéral de la justice et l’Office fédéral des véhicules à moteur:
+
+- 1. l’Office fédéral des véhicules à moteur pour les demandes de recherche de détenteurs de véhicules reçues au sens de l’art. 46, par. 1, dans le cadre de la procédure automatisée prévue à l’art. 8, par. 1, ch. 3, 2 et 4 de l’Accord;
+- 2. les autorités policières compétentes pour les demandes de recherche de détenteurs de véhicules reçues au sens de l’art. 46, par. 1, dans le cadre de la procédure non automatisée prévue à l’art. 8, par. 1, ch. 3, 2, première phrase, et 4 et pour la recherche et l’audition de conducteurs au sens de l’art. 46, par. 2, de l’Accord;
+- 3. les autorités policières, judiciaires et administratives dans le cadre de leurs tâches respectives pour les demandes de recherche de documents officiels reçues au sens de l’art. 47, par. 3, de l’Accord;
+- 4. les autorités policières, judiciaires et administratives dans le cadre de leurs tâches respectives pour les demandes de recherche au sens de l’art. 46 et pour la transmission de documents officiels au sens de l’art. 47, par. 1, de l’Accord;
+- 5. l’Office fédéral de la justice pour les demandes d’exécution forcée en matière de circulation routière envoyées et reçues au sens des art. 48, par. 3, et 50, par. 1, de l’Accord.
 
 [^1]: Dans la Confédération suisse, la police peut prendre des dépositions de témoins uniquement sur mandat des autorités judiciaires compétentes.
 [^2]: RS 0.353.1
@@ -859,4 +865,4 @@ Les autorités compétentes mentionnées à l’art. 52 de l’Accord sont l’O
 [^7]: RS 0.631.112.136
 [^8]: RS 0.120
 [^9]: [RO 2003 1026]
-[^10]: Communication du 9 août 2024 (RO 2024 439).
+[^10]: Communication du 9 août 2024 (RO 2024 439). Mise à jour par la mod. du 26 mars 2025 (RO 2025 351).
