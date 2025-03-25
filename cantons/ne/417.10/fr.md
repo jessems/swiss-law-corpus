@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.10"
 title: "Loi sur le sport"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238668/fr"
+version: "2025-03-26"
+source: "https://www.lexfind.ch/tolv/252068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11824"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le sport (LSport)
 
 Etat au
-1er mars 2024
+26 mars 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1 lettre p de la Constitution de la République et Canton de
@@ -445,11 +445,24 @@ Art. 25 Le canton subventionne la construction et l'aménagement des
 installations des communes en matière scolaire selon les règles de la législation
 scolaire.
 
+abis)
+projets
+relevant de la
+mise en œuvre
+du concept
+cantonal du
+sport
+
+Art. 25a4)Le canton peut subventionner tout projet relevant de la mise en œuvre
+du concept cantonal des sports.
+
 b)
 
-Art. 26 1Le canton peut subventionner les installations d'importance cantonale
-ou régionale, dont l'initiative relève du canton, des communes, d'entités
-sportives ou de tiers, à l'exception de celles qui poursuivent un but lucratif.
+Art. 265) 1Le canton peut subventionner, dans le cadre de la mise en œuvre du
+concept cantonal du sport et de ses différents axes d’intervention, les
+installations d’importance cantonale ou régionale, dont l’initiative relève du
+canton, des communes, d’entités sportives ou de tiers, à l’exception de celles
+qui poursuivent un but lucratif.
 
 installations
 d'importance
@@ -458,12 +471,21 @@ régionale
 
 2
 
-Le Conseil d'Etat détermine les critères d'attribution des subventions, leur taux
-et leurs modalités de paiement.
+Abrogé.
+
 3
 
 Le canton n'assume aucun frais lié à l'entretien et à l'exploitation des
 installations à moins qu'il n'en soit propriétaire.
+Le Conseil d’Etat sollicite de manière régulière de la part du Grand Conseil les
+moyens nécessaires au financement des subventions au sens de l’alinéa 1.
+4
+
+bbis) critères
+
+Art. 26a6)Le Conseil d’Etat détermine les critères d’attribution des subventions,
+leur taux et leurs modalités de paiement.
+
 c)
 
 compétences
@@ -488,6 +510,17 @@ Mérite sportif
 
 Art. 29 1Le canton instaure un prix du mérite sportif neuchâtelois (ci-après: le
 prix) destiné à récompenser, dans plusieurs catégories sportives, une personne
+4)
+5)
+6)
+
+Introduit par D du 3 décembre 2024 (FO 2024 N° 51) avec effet au 26 mars 2025
+Teneur selon D du 3 décembre 2024 (FO 2024 N° 51) avec effet au 26 mars 2025
+Introduit par D du 3 décembre 2024 (FO 2024 N° 51) avec effet au 26 mars 2025
+
+7
+
+417.10
 ou une entité sportive qui s'est distinguée de façon méritoire par de grandes
 qualités sportives et par son engagement pour la promotion du sport dans le
 canton.
@@ -502,16 +535,9 @@ Le département fixe les conditions et modalités d'octroi du prix.
 Section 4: Part des bénéfices de la Loterie romande en faveur du sport
 Renvoi
 
-Art. 304) La répartition de la part des bénéfices d'exploitation des grandes
+Art. 307) La répartition de la part des bénéfices d'exploitation des grandes
 loteries attribuée au canton en matière de sport est régie par la loi d’introduction
 de la loi fédérale sur les jeux d’argent (LILJAr), du 26 mai 2020.
-4)
-
-Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-
-7
-
-417.10
 2
 
 Abrogé.
@@ -520,7 +546,7 @@ CHAPITRE 5
 Dispositions finales
 Abrogation
 
-Art. 31 La loi sur l'éducation physique et les sports, du 27 février 19735), est
+Art. 31 La loi sur l'éducation physique et les sports, du 27 février 19738), est
 abrogée.
 
 Modification du
@@ -545,10 +571,12 @@ présente loi. Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 20 novembre 2013.
 L'entrée en vigueur est fixée avec effet au 1er décembre 2013.
 
-5)
+7)
+8)
 
 8
 
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
 RLN V 332
 
 417.10
@@ -557,9 +585,9 @@ ANNEXE
 La loi concernant l'exécution de la loi fédérale du 8 juin 1923 sur les
 loteries et les paris professionnels (LE-LFLot), du 19 mai 1924, est
 modifiée comme suit:
-Art. 4b, al. 1 et al. 2 et al. 3 (nouveau)6)
+Art. 4b, al. 1 et al. 2 et al. 3 (nouveau)9)
 
-6)
+9)
 
 Texte inséré dans ladite L
 
