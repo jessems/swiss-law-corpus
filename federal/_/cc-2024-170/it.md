@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/170"
 title: "Accordo del 5 aprile 2022 tra la Confederazione Svizzera e la Repubblica federale di Germania sulla cooperazione transfrontaliera in materia di polizia e giudiziaria (Accordo di polizia tra Svizzera e Germania)"
 lang: "it"
-version: "2024-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20240809/it/xml/fedlex-data-admin-ch-eli-cc-2024-170-20240809-it-xml-2.xml"
+version: "2025-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/170/20250326/it/xml/fedlex-data-admin-ch-eli-cc-2024-170-20250326-it-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Accordo<br>tra la Confederazione Svizzera <br>e la Repubblica federale di German
 
 Concluso il 5 aprile 2022 <br>Strumenti di ratificazione scambiati il 27 marzo 2024 <br>Entrato in vigore il 1° maggio 2024
 
-(Stato 9 agosto 2024)
+(Stato 26 marzo 2025)
 
 La Confederazione Svizzera <br>e <br>la Repubblica federale di Germania,
 
@@ -848,7 +848,13 @@ Quali autorità competenti ai sensi dell’articolo 52 dell’Accordo sono desig
 
 Germania
 
-Quali autorità competenti ai sensi dell’articolo 52 dell’Accordo sono designati l’Ufficio federale di giustizia e l’Autorità federale dei trasporti automobilistici.
+Quali autorità competenti ai sensi dell’articolo 52 dell’Accordo sono designati l’Ufficio federale di giustizia e l’Autorità federale dei trasporti automobilistici:
+
+- 1. per le richieste concernenti la ricerca di detentori di veicoli ai sensi dell’articolo 46 paragrafo 1 dell’Accordo, pervenute mediante procedura informatizzata secondo l’articolo 8 paragrafo 1 numero 3, paragrafi 2 e 4 dell’Accordo, l’Autorità federale dei trasporti automobilistici (KBA);
+- 2. per le richieste concernenti la ricerca di detentori di veicoli ai sensi dell’articolo 46 paragrafo 1 dell’Accordo, pervenute mediante procedura non informatizzata secondo l’articolo 8 paragrafo 1 numero 3, paragrafi 2 primo periodo e 4 dell’Accordo nonché per la ricerca e l’interrogazione di conducenti di veicoli ai sensi dell’articolo 46 paragrafo 2 dell’Accordo, le autorità di polizia competenti;
+- 3. per le richieste pervenute concernenti la trasmissione di documenti ufficiali secondo l’articolo 47 paragrafo 3 dell’Accordo, le autorità di polizia, giudiziarie e amministrative competenti nell’ambito dell’adempimento dei rispettivi compiti;
+- 4. per le richieste trasmesse concernenti ricerche ai sensi dell’articolo 46 dell’Accordo nonché per la trasmissione di documenti ufficiali secondo l’articolo 47 paragrafo 1 dell’Accordo, le autorità di polizia, giudiziarie e amministrative competenti nell’ambito dell’adempimento dei rispettivi compiti;
+- 5. per le domande di assistenza in materia di esecuzione concernenti la circolazione stradale ai sensi degli articoli 48 paragrafo 3 e 50 paragrafo 1 dell’Accordo pervenute e trasmesse, l’Ufficio federale di giustizia (BfJ).
 
 [^1]: Nella Confederazione Svizzera, la polizia può interrogare i testimoni solo su incarico dell’autorità giudiziaria competente.
 [^2]: RS 0.353.1
@@ -858,4 +864,4 @@ Quali autorità competenti ai sensi dell’articolo 52 dell’Accordo sono desig
 [^6]: RS 0.631.112.136
 [^7]: RS 0.120
 [^8]: [RU 2003 1026]
-[^9]: Comunicazione del 9 ago. 2024 (RU 2024 439).
+[^9]: Comunicazioni del 9 ago. 2024 (RU 2024 439) e aggiornato dalla mod. del 26 mar. 2025 (RU 2025 351).
