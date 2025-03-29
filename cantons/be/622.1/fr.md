@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Kantonales Finanzkontrollgesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/242753/fr"
+version: "2025-03-30"
+source: "https://www.lexfind.ch/tolv/253808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 cantonale sur le Contrôle des finances (LCCF)
-du 07.03.2022 (état au 01.01.2023)
+du 07.03.2022 (état au 30.03.2025)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 106 de la Constitution cantonale (ConstC)1),
@@ -23,13 +23,11 @@ sur proposition du Conseil-exécutif,
 arrête:
 
 1 Généralités
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente loi règle le statut, l'organisation, les tâches et les compétences
 du Contrôle des finances.
-Art. 2
-Statut
+Art. 2 Statut
 1
 Le Contrôle des finances est l'organe suprême de surveillance financière du
 canton et constitue une unité administrative indépendante.
@@ -42,8 +40,7 @@ directive et soumis uniquement à la Constitution et à la loi.
 Il soutient tant le Grand Conseil que le Conseil-exécutif et la Direction administrative de la magistrature.
 
 2 Organisation
-Art. 3
-Direction
+Art. 3 Direction
 1
 Le Grand Conseil élit le chef ou la cheffe du Contrôle des finances pour une
 période de fonction de quatre ans, sur proposition du Comité Contrôle des finances (art. 34 à 37).
@@ -68,16 +65,14 @@ RSB 101.1
 En droit du personnel, il ou elle a le statut d'un directeur ou d'une directrice.
 Au surplus, les dispositions de la loi du 16 septembre 2004 sur le personnel
 (LPers)2) relatives aux rapports de travail des membres d'autorité à titre principal sont applicables par analogie.
-Art. 4
-Surveillance sur la direction
+Art. 4 Surveillance sur la direction
 1
 La Commission des finances est l'autorité qui exerce la surveillance sur le
 chef ou la cheffe du Contrôle des finances.
 2
 
 Avant d'ordonner des mesures relevant du droit de la surveillance, la Commission des finances prend contact avec le Comité Contrôle des finances.
-Art. 5
-Personnel
+Art. 5 Personnel
 1
 Le chef ou la cheffe du Contrôle des finances engage le personnel du
 Contrôle des finances selon les dispositions de la législation sur le personnel.
@@ -85,22 +80,19 @@ Contrôle des finances selon les dispositions de la législation sur le personne
 
 Les engagements et les promotions sont possibles dans les limites du budget
 voté par le Grand Conseil.
-Art. 6
-Recours à des experts ou des expertes
+Art. 6 Recours à des experts ou des expertes
 1
 Le Contrôle des finances peut faire appel à des experts ou des expertes si
 l'accomplissement de ses tâches requiert des connaissances particulières ou
 qu'il ne peut pas mener à bien ses tâches avec l'effectif ordinaire de son personnel.
-Art. 7
-Budget et plan intégré mission-financement
+Art. 7 Budget et plan intégré mission-financement
 1
 Le Contrôle des finances établit son budget annuel et son plan intégré mission-financement.
 2
 
 Le Conseil-exécutif les reprend sans modification respectivement dans le
 budget et dans le plan intégré mission-financement du canton.
-Art. 8
-Gestion financière
+Art. 8 Gestion financière
 1
 La gestion financière du Contrôle des finances est régie par la législation sur
 les finances, sauf disposition contraire de la présente loi.
@@ -135,8 +127,7 @@ francs par groupe de produits;
 avant l'autorisation du crédit supplémentaire déjà, contracter des engagements qu'il est impossible de différer sans entraîner pour le canton des
 conséquences particulièrement préjudiciables.
 
-Art. 9
-Service de révision
+Art. 9 Service de révision
 1
 La Commission des finances désigne un service de révision externe qui vérifie le compte spécial du Contrôle des finances.
 2
@@ -145,8 +136,7 @@ Le service de révision présente les résultats de sa révision dans un rapport
 adressé à la Commission des finances et au Conseil-exécutif.
 
 3 Tâches
-Art. 10
-Champ de la surveillance
+Art. 10 Champ de la surveillance
 1
 Sont soumis à la surveillance du Contrôle des finances
 a
@@ -166,20 +156,23 @@ les organisations et personnes auxquelles le canton a délégué des tâches
 publiques, conformément à l'article 14, alinéa 3;
 les organisations de droit public ou de droit privé dans lesquelles le canton détient des participations, conformément à l'article 14, alinéa 3.
 
-Art. 11
-Tâches
+Art. 11 Tâches
 1
 Le Contrôle des finances est principalement chargé de la révision de la clôture des comptes (art. 13), de la surveillance financière (art. 14) et de l'enregistrement des irrégularités (art. 40 à 43).
-2
-
-Il ne peut pas être chargé de tâches d'exécution.
 
 622.1
 
 4
 
-Art. 12
-Principes de l'accomplissement des tâches
+1a
+
+Il effectue le contrôle de l'obligation de déclarer lors des campagnes électorales et des campagnes de votation conformément aux articles 49e et 49f de la
+loi du 5 juin 2012 sur les droits politiques (LDP)3). *
+2
+
+Il ne peut pas être chargé de tâches d'exécution.
+
+Art. 12 Principes de l'accomplissement des tâches
 1
 Le Contrôle des finances
 a
@@ -193,8 +186,7 @@ coordonne son activité avec les instances compétentes pour la surveillance;
 respecte le principe de proportionnalité dans l'exercice de son activité de
 contrôle.
 
-Art. 13
-Contrôles de clôture des comptes
+Art. 13 Contrôles de clôture des comptes
 1
 Le Contrôle des finances examine les comptes annuels soumis par le
 Conseil-exécutif.
@@ -207,8 +199,7 @@ que la législation spéciale n'en dispose pas autrement.
 Le Contrôle des finances peut accepter des mandats de service de révision
 des comptes pour autant qu'un intérêt public particulier le justifie. Dans ce cas,
 il facture des honoraires conformes aux tarifs de la branche.
-Art. 14
-Surveillance financière
+Art. 14 Surveillance financière
 1
 La surveillance financière du Contrôle des finances comprend le contrôle de
 la régularité, de la légalité et de l'efficience économique de la mise en œuvre
@@ -223,33 +214,34 @@ financière, ainsi que de l'utilisation appropriée des moyens.
 Pour les organisations et personnes définies à l'article 10, alinéa 1, lettres e et
 f, elle se limite à vérifier l'accomplissement des tâches de surveillance et de
 contrôle de gestion par les services cantonaux compétents.
-Art. 15
-Mandats de contrôle extraordinaire
+
+3)
+
+RSB 141.1
+
+5
+
+622.1
+
+Art. 15 Mandats de contrôle extraordinaire
 1
 Les autorités suivantes peuvent attribuer des mandats de contrôle extraordinaire au Contrôle des finances afin que celui-ci leur apporte son soutien dans
 l'accomplissement de leur tâche de haute surveillance ou de surveillance:
 a
 b
 c
+d
+e
 
 les commissions d'enquête parlementaires,
 les commissions de surveillance du Grand Conseil,
 le Conseil-exécutif,
-
-5
-
-622.1
-
-d
-e
-
 les Directions et la Chancellerie d'Etat,
 la Direction administrative de la magistrature, les tribunaux suprêmes cantonaux et le Parquet général.
 2
 Le Contrôle des finances peut refuser des mandats de contrôle extraordinaire
 si ceux-ci compromettent l'accomplissement de ses tâches légales.
-Art. 16
-Planification des contrôles
+Art. 16 Planification des contrôles
 1
 Le Contrôle des finances établit chaque année une planification des contrôles
 sur la base des activités de révision prioritaires.
@@ -261,8 +253,7 @@ protection des données.
 
 Il communique la planification des contrôles aux commissions de surveillance
 du Grand Conseil, au Conseil-exécutif et à la Direction administrative de la magistrature.
-Art. 17
-Soutien technique spécialisé
+Art. 17 Soutien technique spécialisé
 1
 Les autorités énumérées à l'article 15, alinéa 1 peuvent au besoin demander
 l'expertise technique du Contrôle des finances.
@@ -272,8 +263,7 @@ Le Contrôle des finances peut refuser le soutien technique si celui-ci comprome
 
 4 Résultats des contrôles et rapports
 4.1 Résultats des contrôles
-Art. 18
-Prise de position préalable sur le projet de rapport de révision
+Art. 18 Prise de position préalable sur le projet de rapport de révision
 1
 Le Contrôle des finances permet au service contrôlé de se prononcer sur le
 projet du rapport de révision.
@@ -281,44 +271,38 @@ projet du rapport de révision.
 
 Il tient compte de manière appropriée de la prise de position du service
 contrôlé.
-Art. 19
-Résultats des contrôles de clôture des comptes
-1
-Le Contrôle des finances
-a
-
-communique les résultats du contrôle des comptes annuels prévu à l'article 13, alinéa 1 et transmet l'attestation d'audit à la Commission des finances, à la Commission de gestion, au Conseil-exécutif ainsi qu'aux Directions et à la Chancellerie d'Etat;
 
 622.1
 
 6
 
-b
+Art. 19 Résultats des contrôles de clôture des comptes
+1
+Le Contrôle des finances
+a
 
+communique les résultats du contrôle des comptes annuels prévu à l'article 13, alinéa 1 et transmet l'attestation d'audit à la Commission des finances, à la Commission de gestion, au Conseil-exécutif ainsi qu'aux Directions et à la Chancellerie d'Etat;
+b
 adresse un rapport à la Commission de justice et à la Direction administrative de la magistrature pour les résultats les concernant.
 2
 Il communique les résultats du contrôle des comptes annuels des établissements cantonaux prévu à l'article 13, alinéa 2 et transmet l'attestation d'audit
 auxdits établissements et à la Direction compétente.
-Art. 20
-Résultats de la surveillance financière
+Art. 20 Résultats de la surveillance financière
 1
 Le Contrôle des finances communique les résultats des contrôles menés
 dans le cadre de la surveillance financière définie à l'article 14 au service
 contrôlé ainsi qu'à la Direction concernée, à la Chancellerie d'Etat, au tribunal
 suprême concerné ou au Parquet général.
-Art. 21
-Résultats des mandats de contrôle extraordinaire
+Art. 21 Résultats des mandats de contrôle extraordinaire
 1
 Le Contrôle des finances communique les résultats des mandats de contrôle
 extraordinaire prévus à l'article 15 au mandant ou à la mandante, au service
 contrôlé, à la Direction concernée, à la Chancellerie d'Etat ou à la Direction administrative de la magistrature.
-Art. 22
-Prise de position sur les résultats du contrôle et information
+Art. 22 Prise de position sur les résultats du contrôle et information
 1
 Le service contrôlé prend position sur les résultats du Contrôle des finances
 et l'informe sur les mesures prévues et leur calendrier.
-Art. 23
-Responsabilités
+Art. 23 Responsabilités
 1
 Il incombe au service contrôlé de décider de prendre des mesures en réponse à un constat d'audit du Contrôle des finances et, le cas échéant, de définir celles-ci. Si le service contrôlé n'appartient pas à l'administration cantonale,
 le service cantonal responsable contrôle les éventuelles mesures prises.
@@ -328,23 +312,23 @@ La décision du service contrôlé de ne pas mettre en œuvre ou de ne mettre
 en œuvre que partiellement des mesures en réponse à un constat d'audit d'importance moyenne requiert l'approbation
 a
 b
-c
-d
-e
 
 du directeur ou de la directrice pour une Direction et pour les préfectures,
 du chancelier ou de la chancelière pour la Chancellerie d'Etat,
-du président ou de la présidente de la Cour suprême pour les tribunaux
-civils et pénaux,
-du président ou de la présidente du Tribunal administratif pour les autorités de justice indépendantes de l'administration,
-du procureur général ou de la procureure générale pour le Ministère public.
 
 7
 
 622.1
 
-3
+c
 
+du président ou de la présidente de la Cour suprême pour les tribunaux
+civils et pénaux,
+d
+du président ou de la présidente du Tribunal administratif pour les autorités de justice indépendantes de l'administration,
+e
+du procureur général ou de la procureure générale pour le Ministère public.
+3
 Le Contrôle des finances qualifie de constats d’audit d’importance considérable ceux portant sur des faits constituant une violation du droit grave ou répétée ou ayant des répercussions considérables sur les finances cantonales.
 4
 
@@ -352,8 +336,7 @@ Pour les constats d'audit d'importance considérable, il revient au Conseil-exé
 décider d'éventuelles mesures et de leur calendrier.
 
 4.2 Rapports
-Art. 24
-Rapports périodiques
+Art. 24 Rapports périodiques
 1
 Le Contrôle des finances remet périodiquement un rapport présentant les
 contrôles qu'il a menés et les constats d'audit d'importance considérable qu'il a
@@ -367,40 +350,37 @@ si celles-ci sont concernées.
 2
 Le rapport présente également la prise de position du Conseil-exécutif ou de
 la Direction administrative de la magistrature selon l'article 23, alinéa 4.
-Art. 25
-Rapport d'activité
+Art. 25 Rapport d'activité
 1
 Le Contrôle des finances remet chaque année au Grand Conseil et au
 Conseil-exécutif un rapport sur ses activités et sur les contrôles qu'il a menés.
-Art. 26
-Publicité
+Art. 26 Publicité
 1
 Les rapports de révision du Contrôle des finances et les documents s'y rapportant ne sont pas publics.
 2
 
 a
 b
-c
 
 Sont cependant publics
 l'attestation d'audit relative au contrôle des comptes annuels du canton;
 l'attestation d'audit relative au contrôle des comptes annuels des établissements cantonaux, pour autant que la législation spéciale n'en dispose
 pas autrement;
-le rapport d'activité du Contrôle des finances.
 
 622.1
+c
 
 8
 
-Art. 27
-Information
+le rapport d'activité du Contrôle des finances.
+
+Art. 27 Information
 1
 Dans des cas particuliers qui revêtent une importance fondamentale et un intérêt public considérable, le chef ou la cheffe du Contrôle des finances peut,
 après avoir consulté les commissions de surveillance du Grand Conseil compétentes et le Conseil-exécutif, informer directement le public.
 
 5 Procédure
-Art. 28
-Obligation de collaborer et de remettre les données
+Art. 28 Obligation de collaborer et de remettre les données
 1
 Les services contrôlés sont tenus d'assister le Contrôle des finances dans
 l'accomplissement de ses tâches et de lui remettre toutes les informations nécessaires à cette fin.
@@ -412,9 +392,7 @@ cette fin.
 
 Ils ne peuvent invoquer aucune obligation légale de garder le secret.
 
-Art. 29
-
-Différends portant sur l'obligation de collaborer et de remettre les
+Art. 29 Différends portant sur l'obligation de collaborer et de remettre les
 données
 1
 Si les services contrôlés ne satisfont pas à leur obligation de collaborer et de
@@ -423,9 +401,7 @@ remettre les données, le Contrôle des finances rend, après sommation infructu
 
 La décision est susceptible de recours devant le Tribunal administratif.
 
-Art. 30
-
-Devoir de documentation et durée de conservation ou d'enregistrement des données
+Art. 30 Devoir de documentation et durée de conservation ou d'enregistrement des données
 1
 Les consultations de fichiers de données ainsi que les buts de ces consultations doivent être consignés.
 2
@@ -437,8 +413,7 @@ la procédure de révision. Sont réservées les obligations légales de conserv
 
 622.1
 
-Art. 31
-Obligation de garder le secret
+Art. 31 Obligation de garder le secret
 1
 Dans la mesure où le Contrôle des finances a connaissance de faits soumis à
 une obligation légale de garder le secret, il y est lui-même soumis.
@@ -450,8 +425,7 @@ Contrôle des finances fait appel selon l'article 6.
 
 Quiconque a pris connaissance dans des rapports du Contrôle des finances
 de faits soumis à une obligation légale de garder le secret y est lui-même soumis.
-Art. 32
-Implication de tiers
+Art. 32 Implication de tiers
 1
 Dans le cadre de contrôles extraordinaires selon l’article 15, l’autorité mandante donne aux tiers qui n'appartiennent pas au service contrôlé et auxquels il
 est reproché un manquement à leurs devoirs ou dont les intérêts sont directement et considérablement touchés la possibilité de se prononcer sur les faits
@@ -460,8 +434,7 @@ qui les concernent.
 
 Les tiers mentionnés à l'alinéa 1 sont tenus de garantir la confidentialité de la
 procédure de révision.
-Art. 33
-Infractions
+Art. 33 Infractions
 1
 Si un contrôle donne lieu à un soupçon d'actes punissables, le Contrôle des
 finances informe la Direction compétente, la Chancellerie d'Etat ou la Direction
@@ -470,19 +443,18 @@ administrative de la magistrature.
 
 Au surplus, l'article 48 de la loi du 11 juin 2009 portant introduction du code
 de procédure civile, du code de procédure pénale et de la loi sur la procédure
-pénale applicable aux mineurs (LiCPM)3) est applicable.
+pénale applicable aux mineurs (LiCPM)4) est applicable.
 
 6 Collaboration avec d'autres autorités
 6.1 Comité Contrôle des finances
-Art. 34
-Composition
+Art. 34 Composition
 1
 Le Comité Contrôle des finances se compose
 a
 b
 c
 d
-3)
+4)
 
 du président ou de la présidente de la Commission des finances,
 du président ou de la présidente de la Commission de gestion,
@@ -505,8 +477,7 @@ des finances participent aux séances du Comité Contrôle des finances.
 
 Le Comité Contrôle des finances peut recourir aux conseils de tiers.
 
-Art. 35
-Conduite et droit de vote
+Art. 35 Conduite et droit de vote
 1
 Le président ou la présidente de la Commission des finances assure la présidence du Comité Contrôle des finances et tranche en cas d'égalité des voix.
 2
@@ -523,8 +494,7 @@ le ou la secrétaire de la Commission des finances.
 3
 Le ou la secrétaire de la Commission des finances assure le secrétariat du
 Comité Contrôle des finances.
-Art. 36
-Fonction et tâches
+Art. 36 Fonction et tâches
 1
 Le Comité Contrôle des finances permet la collaboration entre le Contrôle des
 finances, le Conseil-exécutif et le Grand Conseil.
@@ -542,8 +512,7 @@ confier des mandats pour l'évaluation périodique de la qualité;
 discuter des points forts des activités annuelles de révision;
 discuter des développements en cours.
 
-Art. 37
-Evaluation de la qualité
+Art. 37 Evaluation de la qualité
 1
 Le Comité Contrôle des finances fait évaluer la qualité du Contrôle des finances par un service externe au moins une fois tous les cinq ans.
 2
@@ -566,8 +535,7 @@ finances.
 622.1
 
 6.2 Autres autorités
-Art. 38
-Relations avec les autorités
+Art. 38 Relations avec les autorités
 1
 Le Contrôle des finances traite directement avec la Commission des finances,
 la Commission de gestion, le Conseil-exécutif, la Direction administrative de la
@@ -588,15 +556,13 @@ les éventuelles prises de position des services contrôlés pour des audits ter
 ses tâches. Dans ces cas, elle informe la Direction compétente, la Chancellerie
 d’Etat, le tribunal cantonal suprême concerné ou le Parquet général de la
 consultation d’un rapport de révision.
-Art. 39
-Documentation
+Art. 39 Documentation
 1
 La Chancellerie d'Etat remet au Contrôle des finances tous les arrêtés du
 Conseil-exécutif ayant des répercussions sur les finances cantonales.
 
 7 Enregistrement d'irrégularités
-Art. 40
-Compétence
+Art. 40 Compétence
 1
 Le Contrôle des finances enregistre les irrégularités qui lui sont signalées par
 les collaborateurs et collaboratrices du canton dans le domaine d'activité de
@@ -610,8 +576,7 @@ voie d'ordonnance que le Contrôle des finances enregistre aussi les irrégulari
 
 12
 
-Art. 41
-Irrégularités
+Art. 41 Irrégularités
 1
 Sont en particulier considérés comme des irrégularités dans le domaine d'activité des autorités et des établissements cantonaux au sens de l'article 40
 a
@@ -620,8 +585,7 @@ b
 les actes contraires aux règles du droit,
 d'autres irrégularités.
 
-Art. 42
-Procédure
+Art. 42 Procédure
 1
 Le service chargé d'enregistrer les irrégularités
 a
@@ -637,8 +601,7 @@ quand il a établi l'existence d'une irrégularité;
 détruit les documents concernant une irrégularité qui lui a été signalée au
 plus tard un an après la clôture de ses investigations s'il ne constate aucun fait étayant l'existence réelle d'une telle irrégularité.
 
-Art. 43
-Etablissement des faits et confidentialité
+Art. 43 Etablissement des faits et confidentialité
 1
 Nul ne peut faire valoir un droit à la clarification d'une irrégularité signalée.
 2
@@ -647,25 +610,24 @@ Le service d'enregistrement traite les avis de manière confidentielle. Il ne r�
 avisé sans l'accord de cette personne.
 
 8 Dispositions finales
-Art. 44
-Modification d'actes législatifs
+Art. 44 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 2.
 3.
 4.
-4)
 5)
 6)
 7)
+8)
 
-loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)4),
+loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)5),
 loi du 5 juin 2002 sur la société anonyme Bedag Informatique (loi sur la
-Bedag, LBI)5),
+Bedag, LBI)6),
 loi du 10 mars 2020 sur les fichiers centralisés de données personnelles
-(LFDP)6),
-loi du 16 septembre 2004 sur le personnel (LPers)7),
+(LFDP)7),
+loi du 16 septembre 2004 sur le personnel (LPers)8),
 RSB 152.01
 RSB 152.031.2
 RSB 152.05
@@ -675,15 +637,13 @@ RSB 153.01
 5.
 
 622.1
-loi du 13 juin 2013 sur les soins hospitaliers (LSH)8).
+loi du 13 juin 2013 sur les soins hospitaliers (LSH)9).
 
-Art. 45
-Abrogation d'un acte législatif
+Art. 45 Abrogation d'un acte législatif
 1
-La loi cantonale du 1er décembre 1999 sur le Contrôle des finances (LCCF)9)
+La loi cantonale du 1er décembre 1999 sur le Contrôle des finances (LCCF) 10)
 est abrogée.
-Art. 46
-Entrée en vigueur
+Art. 46 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
@@ -703,8 +663,8 @@ Le chancelier: Auer
 ACE n° 1042 du 19 octobre 2022:
 entrée en vigueur le 1er janvier 2023
 
-8)
 9)
+10)
 
 RSB 812.11
 RSB 622.1
@@ -716,9 +676,11 @@ RSB 622.1
 Tableau des modifications par date de décision
 Décision
 07.03.2022
+25.11.2024
 
 Entrée en vigueur
 01.01.2023
+30.03.2025
 
 Elément
 
@@ -727,10 +689,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 11 al. 1a
 
 première version
+introduit
 
 22-086
+25-034
 
 15
 
@@ -742,16 +707,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 11 al. 1a
 
 07.03.2022
+25.11.2024
 
 Entrée en vigueur
 01.01.2023
+30.03.2025
 
 Modification
 
 Référence ROB
 
 première version
+introduit
 
 22-086
+25-034
