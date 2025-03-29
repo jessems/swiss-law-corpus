@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/251716/de"
+version: "2025-03-30"
+source: "https://www.lexfind.ch/tolv/252157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.02.2024)
+vom 05.06.2012 (Stand 30.03.2025)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -476,7 +476,7 @@ Der Regierungsrat übt die Aufsicht über die Durchführung der eidgenössischen
 
 a
 
-Die Staatskanzlei
+Die Staatskanzlei *
 leitet die Durchführung der eidgenössischen und kantonalen Wahlen und
 Abstimmungen,
 
@@ -487,6 +487,8 @@ Abstimmungen,
 b
 
 überwacht die Durchführung in Zusammenarbeit mit den Regierungsstatthalterämtern,
+b1 * erfüllt zusammen mit der Finanzkontrolle die Aufgaben auf dem Gebiet
+der Transparenz bei der Finanzierung von Wahl- und Abstimmungskampagnen (Art. 49a ff.),
 c
 erfüllt die ihr von diesem Gesetz zugewiesenen Vollzugsaufgaben.
 3
@@ -528,19 +530,20 @@ Art. 37
 1
 Die nichtständigen Mitglieder der Stimmausschüsse werden für jede Wahl
 oder Abstimmung aus der Mitte der Stimmberechtigten der Gemeinde gewählt.
+
+11
+
+141.1
+
 2
 
 Alle Stimmberechtigten der Gemeinde sind verpflichtet, nach Bedarf periodisch als nichtständige Mitglieder eines Stimmausschusses zu amten.
-
-11
 3
 
 a
 b
 c
 d
-
-141.1
 
 Von der Pflicht zur Mitwirkung in einem Stimmausschuss ausgenommen sind
 hauptamtliche Richterinnen und Richter,
@@ -581,12 +584,7 @@ Art. 39
 Allgemeines
 1
 Zur Ausübung des Stimmrechts ist nur berechtigt, wer im Stimmregister eingetragen ist.
-2
 
-Jede Einwohner- und jede gemischte Gemeinde führt ein solches Register
-der Stimmberechtigten, die in der Gemeinde ihren politischen Wohnsitz haben,
-sowie der Auslandschweizerinnen und Auslandschweizer, die in der Gemeinde
-ihr Stimmrecht ausüben.
 4)
 
 BSG 170.11
@@ -595,6 +593,12 @@ BSG 170.11
 
 12
 
+2
+
+Jede Einwohner- und jede gemischte Gemeinde führt ein solches Register
+der Stimmberechtigten, die in der Gemeinde ihren politischen Wohnsitz haben,
+sowie der Auslandschweizerinnen und Auslandschweizer, die in der Gemeinde
+ihr Stimmrecht ausüben.
 3
 
 Eintragungen und Streichungen werden laufend von Amtes wegen vorgenommen.
@@ -632,16 +636,16 @@ Volksvorschlags (Gegenvorschlags von Stimmberechtigten) verabschiedet hat.
 
 Die Fristen nach Absatz 1 und 2 verlängern sich um sechs Monate, wenn sie
 zwischen zehn und drei Monaten vor der nächsten Gesamterneuerung des Nationalrates zu laufen beginnen. *
-Art. 43
-Bekanntgabe
-1
-Die Wahl- und Abstimmungstage werden im kantonalen Amtsblatt bekannt
-gegeben und den Regierungsstatthalterämtern sowie den Gemeinden mitgeteilt. *
 
 13
 
 141.1
 
+Art. 43
+Bekanntgabe
+1
+Die Wahl- und Abstimmungstage werden im kantonalen Amtsblatt bekannt
+gegeben und den Regierungsstatthalterämtern sowie den Gemeinden mitgeteilt. *
 Art. 44
 Information der Stimmberechtigten
 1
@@ -687,6 +691,11 @@ frühestens 20 Tage und spätestens 15 Tage vor dem Wahltag.
 2
 
 Bei einem zweiten Wahlgang erhalten sie die Wahlzettel spätestens zehn Tage vor dem Wahltag.
+
+141.1
+
+14
+
 3
 
 Sie erhalten das Abstimmungsmaterial (Art. 45 Bst. a bis c und f) frühestens
@@ -695,11 +704,6 @@ Sie erhalten das Abstimmungsmaterial (Art. 45 Bst. a bis c und f) frühestens
 
 Findet eine Abstimmung gleichzeitig mit einer Wahl statt, so kann der Regierungsrat die Zustellungsfristen in Abweichung von Absatz 1 und 3 festlegen,
 um einen gemeinsamen Versand von Wahl- und Abstimmungsmaterial zu ermöglichen.
-
-141.1
-
-14
-
 5
 
 Wenn besondere Verhältnisse es erfordern, kann der Regierungsrat verfügen,
@@ -744,7 +748,11 @@ die sich im Wahlkreis zur Wahl stellen.
 
 Die Regierungsstatthalterämter der einzelnen Verwaltungskreise organisieren
 den gemeinsamen Versand des Werbematerials. *
+
+15
 4
+
+141.1
 
 Bei einem zweiten Wahlgang findet kein Versand von Werbematerial statt.
 
@@ -756,13 +764,154 @@ Art. 49
 2. Finanzierung
 1
 Die Gemeinden tragen die Kosten für den Versand des Werbematerials.
-
-15
 2
+
+…*
+
+3.5a Transparenz bei der Finanzierung von Wahl- und
+Abstimmungskampagnen *
+Art. 49a *
+
+Offenlegungspflicht bei der Finanzierung von Wahl- und Abstimmungskampagnen
+1
+Natürliche und juristische Personen sowie Personengesellschaften, die als
+politische Akteurinnen und Akteure im Hinblick auf eine Wahl in den Grossen
+Rat oder den Regierungsrat oder eine kantonale Volksabstimmung eine Kampagne führen, haben deren Finanzierung offenzulegen, wenn sie mehr als
+30'000 Franken aufwenden.
+2
+
+Sie erfüllen diese Pflicht, indem sie der zuständigen Stelle der Staatskanzlei
+auf der entsprechenden digitalen Plattform folgende Informationen melden:
+a
+
+bis spätestens 45 Tage vor der Wahl oder Abstimmung
+1
+ihre budgetierten Einnahmen,
+2
+monetäre und nichtmonetäre Zuwendungen, die in den letzten zwölf
+Monaten vor der Wahl oder Abstimmung erfolgt oder zugesichert
+worden sind und den Wert von 9000 Franken pro Zuwenderin oder
+Zuwender und Kampagne überschreiten,
+b
+bis am Tag der Wahl oder Abstimmung unverzüglich
+1
+Kampagnen und Zuwendungen, die neu offenlegungspflichtig sind,
+2
+die Erhöhung von bereits offenlegungspflichtigen Zuwendungen,
+c
+bis spätestens 60 Tage nach der Wahl oder Abstimmung das Total der
+Einnahmen.
+3
+Führen mehrere Personen oder Personengesellschaften eine gemeinsame
+Kampagne, so müssen sie die budgetierten Einnahmen, die Zuwendungen und
+das Total der Einnahmen gemeinsam melden. Ihre Aufwendungen und die ihnen gewährten monetären und nichtmonetären Zuwendungen sind zusammenzurechnen.
 
 141.1
 
-…*
+16
+
+Art. 49b * Wahl der bernischen Mitglieder des Ständerates
+1
+Für die Wahl der bernischen Mitglieder des Ständerates gilt die Offenlegungspflicht gemäss Artikel 49a mit den folgenden Werten:
+a
+b
+
+Kampagnen: mehr als 50'000 Franken,
+Zuwendungen: mehr als 15'000 Franken.
+
+Art. 49c * Modalitäten der Offenlegungspflicht
+1
+Bei der Meldung der monetären und nichtmonetären Zuwendungen sind insbesondere der Wert und das Datum der Zuwendung sowie der Name, der Vorname und die Wohnsitzgemeinde oder die Firma und der Sitz der Urheberin
+oder des Urhebers der Zuwendung anzugeben.
+2
+
+Als Urheberin oder Urheber der Zuwendung gilt die natürliche oder juristische
+Person oder Personengesellschaft, welche die Zuwendung ursprünglich erbracht hat, um die politische Akteurin oder den politischen Akteur zu unterstützen.
+3
+
+Der Regierungsrat regelt die weiteren Modalitäten zur Meldung und Veröffentlichung der Informationen durch Verordnung.
+Art. 49d *
+
+Plausibilisierung und Veröffentlichung der gemeldeten Informationen
+1
+Die zuständige Stelle der Staatskanzlei
+a
+b
+
+plausibilisiert die gemeldeten Informationen,
+macht die politischen Akteurinnen und Akteure auf fehlende oder offensichtlich fehlerhafte Informationen aufmerksam.
+2
+Sie veröffentlicht die gemeldeten Informationen spätestens fünf Arbeitstage
+nach deren Eingang auf der digitalen Plattform.
+Art. 49e * Prüfung der Offenlegungspflicht
+1
+Die Finanzkontrolle
+a
+
+prüft bei den politischen Akteurinnen und Akteuren innerhalb eines Jahres
+nach der Wahl oder Abstimmung stichprobenweise die Einhaltung der Offenlegungspflicht,
+b
+prüft insbesondere die Korrektheit und Vollständigkeit der veröffentlichten
+Informationen.
+2
+Sie kann
+a
+
+Nachweise und Erklärungen zu den gemeldeten Informationen sowie zu
+den Aufwendungen der Kampagne und deren Finanzierung verlangen,
+
+17
+
+141.1
+
+b
+
+Prüfungen vor Ort durchführen.
+Die von der Prüfung betroffenen politischen Akteurinnen und Akteure haben
+die Finanzkontrolle bei ihrer Aufgabenerfüllung zu unterstützen, ihr die nötigen
+Auskünfte zu erteilen und ihr Einblick in die erforderlichen Unterlagen zu
+gewähren.
+3
+
+Art. 49f * Berichterstattung
+1
+Die Finanzkontrolle erstellt einen Bericht über die durchgeführten Prüfungen
+und die Ergebnisse der Prüfungstätigkeiten.
+2
+
+Sie gibt den politischen Akteurinnen und Akteuren Gelegenheit, sich zum Entwurf der sie betreffenden Teile des Prüfungsberichts zu äussern und eine Stellungnahme abzugeben.
+3
+
+Der Prüfungsbericht der Finanzkontrolle sowie die allfälligen Stellungnahmen
+der geprüften Akteurinnen und Akteure werden auf der digitalen Plattform veröffentlicht.
+Art. 49g * Verbot von anonymen Zuwendungen
+1
+Den politischen Akteurinnen und Akteuren ist die Annahme von anonymen
+monetären und nichtmonetären Zuwendungen von mehr als 1000 Franken verboten.
+2
+
+a
+b
+
+Wer eine verbotene anonyme Zuwendung erhält, muss
+die Herkunftsangaben gemäss Artikel 49c Absatz 1 ermitteln, oder
+die Zuwendung wenn möglich zurückerstatten; ist eine Rückerstattung
+nicht möglich oder nicht zumutbar, muss die Zuwendung der zuständigen
+Stelle der Staatskanzlei gemeldet und abgeliefert werden.
+
+Art. 49h * Austausch mit kommunalen Behörden
+1
+Die zuständige Stelle der Staatskanzlei und die Finanzkontrolle können sich
+direkt mit den kommunalen Behörden austauschen, die für die Transparenz bei
+der Finanzierung von kommunalen Wahl- und Abstimmungskampagnen zuständig sind.
+2
+
+Die Behörden gemäss Absatz 1 können einander Informationen wie namentlich Personendaten bekanntgeben, die für den Vollzug der Artikel 49a ff. oder
+des kommunalen Rechts für die Transparenz bei der Finanzierung von Wahlund Abstimmungskampagnen erforderlich sind.
+
+141.1
+
+18
 
 3.6 Abstimmungsräume und Urnen
 Art. 50
@@ -802,16 +951,17 @@ bewilligen.
 
 Der Regierungsrat kann die Verwendung von Geräten nach Absatz 3 anordnen.
 
-141.1
-
-16
-
 4 Abstimmungen
 Art. 54
 Abstimmungserläuterungen des Grossen Rates
 1
 Die Abstimmungserläuterungen (Botschaft) werden vom zuständigen Organ
 des Grossen Rates nach dem in der Grossratsgesetzgebung festgelegten Verfahren beschlossen.
+
+19
+
+141.1
+
 2
 
 Sie sind kurz und sachlich zu halten und haben auch den Auffassungen wesentlicher Minderheiten Rechnung zu tragen.
@@ -849,15 +999,19 @@ Wählbarkeitsvoraussetzungen
 1
 In den Grossen Rat, den Regierungsrat, den Ständerat ist wählbar, wer im
 Kanton stimmberechtigt ist und gültig zur Wahl vorgeschlagen wird.
-
-17
-
-141.1
-
 2
 
 Die Wählbarkeit als Regierungsstatthalterin oder Regierungsstatthalter richtet
 sich nach Artikel 2 des Gesetzes vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)5).
+
+5)
+
+BSG 152.321
+
+141.1
+
+20
+
 3
 
 Die Wählbarkeit in den Bernjurassischen Rat richtet sich nach Artikel 5 Absatz 1 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne (Sonderstatutsgesetz, SStG)6). *
@@ -887,37 +1041,34 @@ Wer seine Wahl ablehnt, erklärt dies innert acht Tagen seit dem Empfang der
 Wahlanzeige schriftlich
 a
 
-b
-
-5)
-6)
-
 dem Regierungsrat für die Wahl zum Mitglied des Grossen Rates, für die
 Wahl in den Regierungsrat, für die Wahl als bernisches Mitglied des Ständerates sowie für die Wahl zur Regierungsstatthalterin oder zum Regierungsstatthalter,
+b
 der Staatskanzlei für die Wahl in den Bernjurassischen Rat.
-
-BSG 152.321
-BSG 102.1
-
-141.1
-
-18
-
 2
-
 Wer vor Ablauf der Amtsdauer von seinem Amt zurücktreten will, erklärt den
 Rücktritt schriftlich
 a
-b
-c*
-d
+
+6)
 
 der Grossratspräsidentin oder dem Grossratspräsidenten zuhanden des
 Regierungsrates bei Mitgliedern des Grossen Rates,
+BSG 102.1
+
+21
+
+141.1
+
+b
+
 der Regierungspräsidentin oder dem Regierungspräsidenten bei Mitgliedern des Regierungsrates und bei bernischen Mitgliedern des Ständerates,
 der Direktion für Inneres und Justiz bei Regierungsstatthalterinnen und
 Regierungsstatthaltern,
 der Staatskanzlei bei Mitgliedern des Bernjurassischen Rates.
+
+c*
+d
 
 5.2 Verhältniswahlen (Proporzwahlen)
 5.2.1 Allgemeine Bestimmung
@@ -956,9 +1107,9 @@ das Ergebnis ihres Verwaltungskreises.
 
 Die Staatskanzlei ermittelt die Wahlergebnisse des gesamten Kantons.
 
-19
-
 141.1
+
+22
 
 5.2.3 Wahl des Grossen Rates
 Art. 63
@@ -1015,9 +1166,9 @@ Der Beschluss über die Verteilung der Mandate auf die einzelnen Wahlkreise
 ist mindestens fünf Monate vor dem Wahltag zu fassen und im kantonalen
 Amtsblatt zu veröffentlichen. *
 
-141.1
+23
 
-20
+141.1
 
 Art. 65
 
@@ -1065,9 +1216,9 @@ Person sowie eine Stellvertreterin oder einen Stellvertreter bezeichnen.
 Eine stimmberechtigte Person darf nicht mehr als einen Wahlvorschlag unterzeichnen. Sie kann nach der Einreichung des Wahlvorschlags ihre Unterschrift
 nicht zurückziehen.
 
-21
-
 141.1
+
+24
 
 4
 
@@ -1114,9 +1265,9 @@ Leidet ein Wahlvorschlag an einem Mangel, so wird der Vertreterin oder dem
 Vertreter der Unterzeichnerinnen und Unterzeichner eine Frist von höchstens
 drei Tagen angesetzt, innert welcher der Mangel zu beheben ist.
 
-141.1
+25
 
-22
+141.1
 
 Art. 73
 3. Ersatzvorschläge
@@ -1163,9 +1314,9 @@ Wird ein Wahlvorschlag verspätet eingereicht oder wird ein Mangel nicht innert 
 Betrifft ein Mangel nur einzelne Vorgeschlagene, so werden lediglich deren
 Namen gestrichen.
 
-23
-
 141.1
+
+26
 
 Art. 77
 7. Fehlen von Wahlvorschlägen
@@ -1204,9 +1355,9 @@ sind auch Unterlistenverbindungen zulässig. *
 Das für den Wahlkreis zuständige Regierungsstatthalteramt veröffentlicht so
 bald als möglich die Listen des Wahlkreises im kantonalen Amtsblatt. Sämtliche Listen- und Unterlistenverbindungen sind bei der Bekanntmachung der Listen zu erwähnen. *
 
-141.1
+27
 
-24
+141.1
 
 Art. 80
 Ausfüllen des Wahlzettels
@@ -1259,9 +1410,9 @@ mehr als eine Listenbezeichnung oder Ordnungsnummer, so zählen die Zusatzstimme
 
 Widersprechen sich Listenbezeichnung und Ordnungsnummer, so gilt die Listenbezeichnung.
 
-25
-
 141.1
+
+28
 
 5
 
@@ -1306,9 +1457,9 @@ Liste behandelt.
 Auf die einzelnen Listen der Gruppe werden die Sitze nach Artikel 83 und 84
 verteilt.
 
-141.1
+29
 
-26
+141.1
 
 Art. 86
 4. Ermittlung der Gewählten und der Ersatzleute
@@ -1356,9 +1507,9 @@ Bei gleichen Verhältniszahlen entscheidet das Los (Art. 92).
 Bei der Umverteilung mehrerer Sitze wird nach jedem umverteilten Sitz die
 neue Ausgangslage in Betracht gezogen.
 
-27
-
 141.1
+
+30
 
 Art. 90
 Nachrücken
@@ -1401,9 +1552,9 @@ Art. 93
 1
 Für die Wahl des Verfassungsrates gelten die Bestimmungen über die Grossratswahlen.
 
-141.1
+31
 
-28
+141.1
 
 5.2.5 Wahl des Bernjurassischen Rates
 Art. 94
@@ -1448,9 +1599,9 @@ Art. 97
 1
 Jeder Wahlvorschlag muss von mindestens 30 im Kanton wohnhaften Stimmberechtigten unterzeichnet sein.
 
-29
-
 141.1
+
+32
 
 2
 
@@ -1504,9 +1655,9 @@ Freitag) vor dem Wahltag bei der Staatskanzlei eingetroffen sein.
 
 Die vorgeschlagene Person muss den Rückzug schriftlich einreichen. *
 
-141.1
+33
 
-30
+141.1
 
 Art. 102
 4. Fehlende Wahlvorschläge
@@ -1552,9 +1703,9 @@ Wahlergebnisse
 Die Ermittlung der Gewählten sowie die Bekanntmachung und die amtliche
 Feststellung des Ergebnisses richten sich nach Artikel 23 bis 33.
 
-31
-
 141.1
+
+34
 
 Art. 107
 2. Vertretung des Berner Juras im Regierungsrat
@@ -1603,9 +1754,9 @@ der Staatskanzlei eingetroffen sein.
 
 Die kandidierende Person muss den Rückzug schriftlich einreichen. *
 
-141.1
+35
 
-32
+141.1
 
 Art. 111
 4. Wahlvorschläge für Ersatzkandidaturen *
@@ -1660,10 +1811,10 @@ Wahlvorschläge
 1
 Ein Wahlvorschlag darf nur den Namen einer einzigen wählbaren Person enthalten.
 
-33
+141.1
 2
 
-141.1
+36
 
 Im Übrigen gilt Artikel 96 Absatz 2 und 3.
 
@@ -1715,9 +1866,9 @@ Bei einem Rückzug der Kandidatur gemäss Artikel 110 kann die Mehrheit
 der Unterzeichnerinnen und Unterzeichner des betreffenden Wahlvorschlags
 (Art. 116 Abs. 1) eine Ersatzkandidatur vorschlagen. *
 
-141.1
+37
 
-34
+141.1
 
 2
 
@@ -1770,9 +1921,9 @@ stimmregisterführenden Stelle (Art. 128 Abs. 1),
 einen Hinweis darauf, dass sich insbesondere strafbar macht, wer mit einem andern Namen als seinem eigenen unterzeichnet oder auf andere
 Weise das Ergebnis der Unterschriftensammlung fälscht.
 
-35
-
 141.1
+
+38
 
 2
 
@@ -1823,9 +1974,9 @@ Die stimmregisterführende Stelle prüft, ob die Unterzeichnerinnen und Unterzei
 Angelegenheiten stimmberechtigt waren und in der Gemeinde ihren politischen
 Wohnsitz hatten.
 
-141.1
+39
 
-36
+141.1
 
 2
 
@@ -1876,9 +2027,9 @@ Ein Volksvorschlag (Gegenvorschlag von Stimmberechtigten) kann nach
 Massgabe von Artikel 63 Absatz 3 der Kantonsverfassung eingereicht werden.
 Er weist die Form des ausgearbeiteten Entwurfs auf.
 
-37
-
 141.1
+
+40
 
 2
 
@@ -1919,9 +2070,9 @@ Der Grosse Rat kann den Stimmberechtigten den Volksvorschlag (Gegenvorschlag von
 
 Er kann zur Beantwortung der Stichfrage eine Empfehlung an die Stimmberechtigten abgeben.
 
-141.1
+41
 
-38
+141.1
 
 Art. 137
 
@@ -1973,9 +2124,9 @@ Mit den folgenden Hauptfragen können die Stimmberechtigten angeben, welche Vorl
 
 Wollen Sie die Grossratsvorlage annehmen?
 
-39
-
 141.1
+
+42
 
 2.
 
@@ -2017,9 +2168,9 @@ Gegenstand
 Eine Initiative kann nach Massgabe von Artikel 58 der Kantonsverfassung
 eingereicht werden.
 
-141.1
+43
 
-40
+141.1
 
 Art. 141
 Einheit der Form und der Materie
@@ -2073,9 +2224,9 @@ Staatskanzlei prüfen, ob die vorgesehenen Unterschriftenbogen den gesetzlichen 
 Ist der Titel einer Initiative irreführend, enthält er kommerzielle oder persönliche Werbung oder gibt er zu Verwechslungen Anlass, so wird er von der
 Staatskanzlei durch Verfügung geändert.
 
-41
-
 141.1
+
+44
 
 3
 
@@ -2124,9 +2275,9 @@ Grossen Rat *
 Der Regierungsrat stellt auf Antrag der Staatskanzlei innert eines Monats
 nach Einreichung des Initiativbegehrens (Art. 147 Abs. 1) das Zustandekommen oder Nichtzustandekommen der Initiative fest.
 
-141.1
+45
 
-42
+141.1
 
 2
 
@@ -2170,9 +2321,9 @@ Veröffentlichung
 Der Beschluss des Regierungsrates über das Zustandekommen oder Nichtzustandekommen sowie der Beschluss des Grossen Rates über die Gültigkeit
 der Initiative sind im kantonalen Amtsblatt zu veröffentlichen. *
 
-43
-
 141.1
+
+46
 
 Art. 156
 
@@ -2220,9 +2371,9 @@ Anzeige
 Jede Person kann dem Regierungsrat Unregelmässigkeiten oder Mängel bei
 einer Wahl oder Abstimmung oder im Zusammenhang mit einem Volksbegehren anzeigen.
 
-141.1
+47
 
-44
+141.1
 
 2
 
@@ -2271,9 +2422,9 @@ in kantonalen Wahl- und Abstimmungssachen.
 BSG 155.21
 SR 173.110
 
-45
-
 141.1
+
+48
 
 2
 
@@ -2322,9 +2473,9 @@ wirksam werden kann.
 Die Beschwerdeinstanz trifft die nötigen Anordnungen zur Behebung von
 Mängeln, die das Beschwerdeverfahren ergeben hat.
 
-141.1
+49
 
-46
+141.1
 
 Art. 167
 Kosten
@@ -2370,11 +2521,14 @@ GRG):10)
 BSG 102.1
 Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
 
-47
-
 141.1
-
 3.
+4.
+5.
+6.
+7.
+
+50
 
 Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG):11)
 Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG):12)
@@ -2382,11 +2536,6 @@ Gemeindegesetz vom 16. März 1998 (GG):13)
 Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz
 (KESG):14)
 Staatsbeitragsgesetz vom 16. September 1992 (StBG):15)
-
-4.
-5.
-6.
-7.
 
 Art. 171
 Aufhebung von Erlassen
@@ -2411,20 +2560,19 @@ Die Lastenverschiebung zwischen dem Kanton und den Gemeinden von
 PRG wird ab dem Zeitpunkt des Inkrafttretens dieser Änderung dem Lastenausgleich gemäss Artikel 29b des Gesetzes vom 27. November 2000 über den
 Finanz- und Lastenausgleich (FILAG)16) angerechnet.
 
-A1 Anhang 1: zu Artikel 63 Absatz 1
-Art. A1-1
+T2 Übergangsbestimmung der Änderung vom 25.11.2024 *
+Art. T2-1 *
 1
-Der in Artikel 63 Absatz 1 Ziffer 5 bezeichnete Wahlkreis Mittelland-Nord besteht aus den folgenden Einwohnergemeinden:
-1
-2
-3
-4
+Der Regierungsrat erstattet dem Grossen Rat bis spätestens am 31. August
+2030 Bericht über
+a
+b
+c
 11)
 
-Allmendingen,
-Bäriswil,
-Bolligen,
-Bremgarten bei Bern,
+die Umsetzung,
+Möglichkeiten zur Optimierung,
+die Aufhebung der Gesetzgebung über die Transparenz bei der Finanzierung von Wahl- und Abstimmungskampagnen.
 
 BSG 152.321
 BSG 155.21
@@ -2438,7 +2586,22 @@ BSG 631.1
 12)
 13)
 
+51
+
 141.1
+
+A1 Anhang 1: zu Artikel 63 Absatz 1
+Art. A1-1
+1
+Der in Artikel 63 Absatz 1 Ziffer 5 bezeichnete Wahlkreis Mittelland-Nord besteht aus den folgenden Einwohnergemeinden:
+1
+Allmendingen,
+2
+Bäriswil,
+3
+Bolligen,
+4
+Bremgarten bei Bern,
 5* …
 6
 Deisswil bei Münchenbuchsee,
@@ -2472,16 +2635,19 @@ Fraubrunnen,
 32 Vechigen,
 33 Wiggiswil,
 34 Wileroltigen,
-35 Wohlen bei Bern,
-36 Worb,
-37 Zollikofen,
-38 Zuzwil (BE).
-
-48
-
-49
 
 141.1
+35
+36
+37
+38
+
+52
+
+Wohlen bei Bern,
+Worb,
+Zollikofen,
+Zuzwil (BE).
 
 A2 Anhang 2: zu Artikel 63 Absatz 1
 Art. A2-1
@@ -2525,15 +2691,15 @@ Grosshöchstetten,
 27 Münsingen,
 28 Niederhünigen,
 29 Niedermuhlern,
+
+…
+
+53
 30 * …
 31 Oberbalm,
 32 Oberdiessbach,
 33 Oberhünigen,
 34 Oberthal,
-
-…
-
-141.1
 35 Oppligen,
 36 Riggisberg,
 37 Rubigen,
@@ -2552,7 +2718,7 @@ Grosshöchstetten,
 
 Bern, 5. Juni 2012
 
-50
+141.1
 
 Thurnen
 
@@ -2570,9 +2736,9 @@ Das vom Grossen Rat am 5. Juni 2012 beschlossene Gesetz über die politischen Re
 
 BAG 13-108
 
-51
-
 141.1
+
+54
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2795,9 +2961,9 @@ geändert
 19-035
 19-035
 
-141.1
+55
 
-52
+141.1
 
 Beschluss
 19.11.2018
@@ -3039,9 +3205,9 @@ geändert
 21-094
 21-094
 
-53
-
 141.1
+
+56
 
 Beschluss
 08.03.2021
@@ -3066,8 +3232,34 @@ Inkrafttreten
 01.01.2023
 
 05.09.2023
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
 
 01.02.2024
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
 
 Element
 Art. 156 Abs. 4
@@ -3081,6 +3273,19 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 42a
 Art. 7 Abs. 3
+Art. 34 Abs. 2
+Art. 34 Abs. 2, b1
+Titel 3.5a
+Art. 49a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49e
+Art. 49f
+Art. 49g
+Art. 49h
+Titel T2
+Art. T2-1
 
 Änderung
 geändert
@@ -3105,12 +3310,38 @@ eingefügt
 22-107
 
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 24-008
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+
+57
 
 141.1
-
-54
 
 Änderungstabelle - nach Artikel
 Element
@@ -3127,6 +3358,8 @@ Art. 17 Abs. 1
 Art. 23 Abs. 3
 Art. 32 Abs. 3
 Art. 33 Abs. 3
+Art. 34 Abs. 2
+Art. 34 Abs. 2, b1
 Art. 37a
 Art. 41 Abs. 1
 Art. 42 Abs. 1
@@ -3135,6 +3368,15 @@ Art. 43 Abs. 1
 Art. 47 Abs. 2
 Art. 48 Abs. 3
 Art. 49 Abs. 2
+Titel 3.5a
+Art. 49a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49e
+Art. 49f
+Art. 49g
+Art. 49h
 Art. 54 Abs. 4
 Art. 54 Abs. 4
 Art. 56 Abs. 3
@@ -3145,17 +3387,6 @@ Art. 64 Abs. 4
 Art. 66 Abs. 5
 Art. 69
 Art. 73 Abs. 1
-Art. 79 Abs. 2
-Art. 79 Abs. 2
-Art. 79 Abs. 3
-Art. 79 Abs. 3
-Art. 94 Abs. 2
-Art. 101 Abs. 2
-Art. 102 Abs. 1
-Art. 103 Abs. 1
-Art. 109 Abs. 1
-Art. 109 Abs. 2
-Art. 109 Abs. 3
 
 Beschluss
 05.06.2012
@@ -3171,6 +3402,8 @@ Beschluss
 19.11.2018
 08.03.2021
 08.03.2021
+25.11.2024
+25.11.2024
 19.11.2018
 19.11.2018
 19.11.2018
@@ -3179,22 +3412,20 @@ Beschluss
 19.11.2018
 19.11.2018
 19.11.2018
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
 19.11.2018
 08.03.2021
 08.03.2021
 08.03.2021
 07.04.2021
-08.03.2021
-08.03.2021
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-08.03.2021
-19.11.2018
-08.03.2021
-08.03.2021
-19.11.2018
 08.03.2021
 08.03.2021
 19.11.2018
@@ -3215,6 +3446,8 @@ Inkrafttreten
 01.07.2019
 01.12.2021
 01.12.2021
+30.03.2025
+30.03.2025
 01.07.2019
 01.07.2019
 01.07.2019
@@ -3223,22 +3456,20 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
 01.07.2019
 01.12.2021
 01.12.2021
 01.12.2021
 01.07.2021
-01.12.2021
-01.12.2021
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.12.2021
-01.07.2019
-01.12.2021
-01.12.2021
-01.07.2019
 01.12.2021
 01.12.2021
 01.07.2019
@@ -3259,6 +3490,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3268,6 +3501,15 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3277,17 +3519,6 @@ geändert
 eingefügt
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 13-68
@@ -3303,6 +3534,8 @@ BAG-Fundstelle
 19-035
 21-094
 21-094
+25-034
+25-034
 19-035
 19-035
 19-035
@@ -3311,6 +3544,15 @@ BAG-Fundstelle
 19-035
 19-035
 19-035
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
 19-035
 21-094
 21-094
@@ -3321,20 +3563,20 @@ BAG-Fundstelle
 19-035
 19-035
 19-035
-19-035
-21-094
-19-035
-21-094
-21-094
-19-035
-21-094
-21-094
-19-035
-19-035
-19-035
 
-55
+141.1
 Element
+Art. 79 Abs. 2
+Art. 79 Abs. 2
+Art. 79 Abs. 3
+Art. 79 Abs. 3
+Art. 94 Abs. 2
+Art. 101 Abs. 2
+Art. 102 Abs. 1
+Art. 103 Abs. 1
+Art. 109 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 3
 Art. 110 Abs. 2
 Art. 111
 Art. 111 Abs. 1
@@ -3358,6 +3600,8 @@ Art. 155 Abs. 1
 Art. 156 Abs. 4
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 Art. A1-1 Abs. 1,
 5
 Art. A1-1 Abs. 1,
@@ -3366,24 +3610,21 @@ Art. A1-1 Abs. 1,
 11
 Art. A1-1 Abs. 1,
 25
-Art. A1-1 Abs. 1,
-29
-Art. A2-1 Abs. 1,
-43a
-Art. A2-1 Abs. 1,
-43a
-Art. A2-1 Abs. 1,
-7
-Art. A2-1 Abs. 1,
-18
-Art. A2-1 Abs. 1,
-23
-Art. A2-1 Abs. 1,
-25
 
-141.1
+58
 Beschluss
 19.11.2018
+08.03.2021
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
 19.11.2018
 19.11.2018
 19.11.2018
@@ -3406,10 +3647,23 @@ Beschluss
 08.03.2021
 19.11.2018
 19.11.2018
+25.11.2024
+25.11.2024
 20.10.2021
 
 Inkrafttreten
 01.07.2019
+01.12.2021
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.07.2019
 01.07.2019
 01.07.2019
@@ -3432,9 +3686,22 @@ Inkrafttreten
 01.12.2021
 01.07.2019
 01.07.2019
+30.03.2025
+30.03.2025
 01.01.2022
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -3456,12 +3723,25 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
 
 BAG-Fundstelle
 19-035
+21-094
+19-035
+21-094
+21-094
+19-035
+21-094
+21-094
+19-035
+19-035
+19-035
+19-035
 19-035
 19-035
 19-035
@@ -3484,6 +3764,8 @@ BAG-Fundstelle
 21-094
 19-035
 19-035
+25-034
+25-034
 21-088
 
 23.11.2022
@@ -3510,12 +3792,46 @@ aufgehoben
 
 13-68
 
+59
+Element
+Art. A1-1 Abs. 1,
+29
+Art. A2-1 Abs. 1,
+43a
+Art. A2-1 Abs. 1,
+43a
+Art. A2-1 Abs. 1,
+7
+Art. A2-1 Abs. 1,
+18
+Art. A2-1 Abs. 1,
+23
+Art. A2-1 Abs. 1,
+25
+Art. A2-1 Abs. 1,
+26
+Art. A2-1 Abs. 1,
+30
+Art. A2-1 Abs. 1,
+39
+Art. A2-1 Abs. 1,
+41
+Art. A2-1 Abs. 1,
+42a
+Art. A2-1 Abs. 1,
+43
+
+141.1
+Beschluss
 05.06.2012
 
+Inkrafttreten
 01.11.2013
 
+Änderung
 aufgehoben
 
+BAG-Fundstelle
 13-68
 
 06.11.2019
@@ -3566,32 +3882,12 @@ aufgehoben
 
 17-062
 
-141.1
-Element
-Art. A2-1 Abs. 1,
-26
-Art. A2-1 Abs. 1,
-30
-Art. A2-1 Abs. 1,
-39
-Art. A2-1 Abs. 1,
-41
-Art. A2-1 Abs. 1,
-42a
-Art. A2-1 Abs. 1,
-43
-
-56
-Beschluss
 06.11.2019
 
-Inkrafttreten
 01.01.2020
 
-Änderung
 aufgehoben
 
-BAG-Fundstelle
 19-067
 
 22.11.2017

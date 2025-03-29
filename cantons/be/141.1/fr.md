@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/251716/fr"
+version: "2025-03-30"
+source: "https://www.lexfind.ch/tolv/252157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.02.2024)
+du 05.06.2012 (état au 30.03.2025)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale1) et vu
@@ -482,31 +482,33 @@ Le Conseil-exécutif exerce la surveillance sur le déroulement des votations et
 élections cantonales et fédérales.
 2
 
-La Chancellerie d’Etat
+La Chancellerie d’État *
 
 a
 
 dirige l’organisation des votations et des élections fédérales et cantonales;
 b
 surveille l’organisation en collaboration avec les préfectures;
+b1 * accomplit, en collaboration avec le Contrôle des finances, les tâches afférentes à la transparence du financement des campagnes électorales et
+des campagnes de votation (art. 49a ss);
 c
 accomplit les tâches d’exécution qui lui sont attribuées par la présente loi.
 3
 Les préfectures
 a
 b
-c
 
 coordonnent l’organisation des votations et des élections fédérales et cantonales dans les communes;
 assurent l’information des communes dans ce domaine;
-accomplissent les tâches d’exécution qui leur sont attribuées par la présente loi.
 
 141.1
 
 10
 
-4
+c
 
+accomplissent les tâches d’exécution qui leur sont attribuées par la présente loi.
+4
 Les communes organisent les votations et élections cantonales et fédérales
 selon la présente loi.
 Art. 35
@@ -778,6 +780,152 @@ Les communes supportent les frais d’envoi des documents de propagande
 
 …*
 
+15
+
+141.1
+
+3.5a Transparence du financement des campagnes électorales et des
+campagnes de votation *
+Art. 49a *
+
+Obligation de déclarer le financement des campagnes électorales
+et des campagnes de votation
+1
+Les personnes physiques ou morales ainsi que les sociétés de personnes qui
+font campagne en tant qu'actrices ou acteurs politiques en vue d'une élection
+au Grand Conseil ou au Conseil-exécutif ou en vue d'une votation populaire
+cantonale doivent déclarer leur financement si elles engagent plus de 30'000
+francs.
+2
+
+Elles s’acquittent de cette obligation en fournissant les indications suivantes
+au service compétent de la Chancellerie d'État sur la plateforme numérique dédiée:
+a
+
+au plus tard 45 jours avant l'élection ou la votation:
+1
+leurs recettes budgétisées,
+2
+toute libéralité monétaire et non monétaire qui a été octroyée ou promise au cours des douze mois précédant l’élection ou la votation et
+dont la valeur excède 9'000 francs par auteure ou auteur de la libéralité et par campagne;
+b
+jusqu'au jour de l'élection ou de la votation:
+1
+les campagnes et toute libéralité soumises maintenant à l'obligation
+de déclaration,
+2
+toute libéralité déjà déclarée en vertu de l'obligation de déclaration et
+ayant été augmentée,
+c
+au plus tard 60 jours après l'élection ou la votation: le total des recettes.
+3
+Si plusieurs personnes ou sociétés de personnes font une campagne commune, elles doivent déclarer conjointement les recettes budgétisées, les libéralités et le total des recettes. Leurs charges ainsi que les libéralités monétaires
+et non monétaires qui leur ont été octroyées doivent être additionnées.
+Art. 49b * Élection des membres bernois du Conseil des États
+1
+Dans le cadre de l'élection des membres bernois du Conseil des États, les valeurs suivantes s'appliquent pour satisfaire à l'obligation de déclarer visée à
+l'article 49a:
+a
+b
+
+plus de 50'000 francs pour les campagnes,
+plus de 15'000 francs pour les libéralités.
+
+141.1
+
+16
+
+Art. 49c * Modalités de l’obligation de déclarer
+1
+En particulier la valeur et la date des libéralités ainsi que les nom, prénom, la
+commune de domicile ou la raison sociale et le siège de l’auteure ou de l'auteur de la libéralité doivent être précisés dans la déclaration des libéralités monétaires et non monétaires.
+2
+
+Est considérée comme auteure ou auteur de la libéralité la personne physique ou morale ou la société de personnes qui a à l’origine octroyé la libéralité
+en vue de soutenir l'actrice ou l’acteur politique.
+3
+
+Le Conseil-exécutif règle par voie d'ordonnance les autres modalités de l'obligation de déclarer et de publier les informations.
+Art. 49d *
+
+Contrôle de plausibilité et publication des informations communiquées
+1
+Le service compétent de la Chancellerie d'État
+a
+b
+
+contrôle la plausibilité des informations communiquées;
+signale aux actrices et acteurs politiques concernés les informations manquantes ou manifestement inexactes.
+2
+Il publie les informations communiquées sur la plateforme numérique au plus
+tard cinq jours ouvrés après les avoir reçues.
+Art. 49e * Contrôle de l'obligation de déclarer
+1
+Le Contrôle des finances
+a
+
+procède auprès des actrices et acteurs politiques à des contrôles par
+échantillonnage pendant l'année qui suit l'élection ou la votation afin de
+vérifier le respect de l'obligation de déclarer;
+b
+vérifie en particulier l'exactitude et l'exhaustivité des informations publiées.
+2
+Il peut
+a
+
+exiger des pièces justificatives et des explications sur les informations
+communiquées, ainsi que sur les charges de la campagne et leur financement;
+b
+procéder à des contrôles sur place.
+3
+Les actrices et acteurs politiques soumis au contrôle sont tenus d'assister le
+Contrôle des finances dans l'accomplissement de ses tâches, de lui remettre
+les informations nécessaires à cette fin et de lui donner accès aux documents
+requis.
+
+17
+
+141.1
+
+Art. 49f * Rapport
+1
+Le Contrôle des finances établit un rapport sur les contrôles effectués et sur
+les résultats de ses activités de contrôle.
+2
+
+Il donne aux actrices et acteurs politiques la possibilité de s'exprimer sur le
+contenu des volets du rapport de contrôle les concernant et de donner leur
+avis.
+3
+
+Le rapport de révision du Contrôle des finances ainsi que les éventuels avis
+des actrices et acteurs politiques contrôlés sont publiés sur la plateforme numérique.
+Art. 49g * Interdiction des libéralités anonymes
+1
+Les actrices et acteurs politiques ne peuvent pas accepter de libéralités monétaires ou non monétaires anonymes de plus de 1000 francs.
+2
+
+a
+b
+
+Celle ou celui qui reçoit une libéralité anonyme doit
+déterminer l’origine de cette libéralité, conformément à l’article 49c, alinéa
+1 ou
+la restituer si possible ; si une restitution n’est pas possible ou ne peut pas
+être raisonnablement exigée, la libéralité doit être annoncée et remise au
+service compétent de la Chancellerie d’État.
+
+Art. 49h * Échange avec les autorités communales
+1
+Le service compétent de la Chancellerie d'État et le Contrôle des finances
+peuvent échanger des informations directement avec les autorités communales
+compétentes en matière de transparence du financement des campagnes électorales et des campagnes de votation communales.
+2
+
+Les autorités visées à l'alinéa 1 peuvent se communiquer mutuellement des
+informations, notamment des données personnelles qui sont nécessaires à
+l'application des articles 49a ss ou du droit communal en matière de transparence du financement des campagnes de votation et des campagnes électorales.
+
 3.6 Locaux de vote et urnes
 Art. 50
 Local de vote
@@ -785,9 +933,9 @@ Local de vote
 Chaque circonscription politique compte au moins un local de vote équipé des
 urnes nécessaires.
 
-15
-
 141.1
+
+18
 
 Art. 51
 Heures d’ouverture
@@ -840,9 +988,9 @@ populaire font part de leurs arguments à l’organe compétent du Grand Conseil
 qui en tient compte dans le message. Les commentaires portant atteinte à
 l’honneur, manifestement contraires à la vérité ou trop longs peuvent être modifiés ou refusés.
 
-141.1
+19
 
-16
+141.1
 
 4
 
@@ -890,9 +1038,9 @@ le Conseil-exécutif lui fixe un délai pour qu’elle déclare quelle élection
 RSB 152.321
 RSB 102.1
 
-17
-
 141.1
+
+20
 
 2
 
@@ -933,9 +1081,9 @@ de celui-ci ou du Conseil des Etats;
 à la Direction de l'intérieur et de la justice s’il est préfet ou si elle est préfète;
 à la Chancellerie d’Etat s’il ou elle est membre du Conseil du Jura bernois.
 
-141.1
+21
 
-18
+141.1
 
 5.2 Elections selon le mode proportionnel
 5.2.1 Disposition générale
@@ -989,9 +1137,9 @@ cercle électoral de Bienne-Seeland: région administrative du Seeland;
 cercle électoral de la Haute-Argovie: arrondissement administratif de la
 Haute-Argovie;
 
-19
-
 141.1
+
+22
 
 4.
 
@@ -1035,9 +1183,9 @@ dixièmes.
 La répartition des mandats entre les cercles électoraux est arrêtée et publiée
 dans la feuille officielle cantonale au moins cinq mois avant le scrutin. *
 
-141.1
+23
 
-20
+141.1
 
 Art. 65
 
@@ -1092,9 +1240,9 @@ Les signataires de la liste de candidatures désignent un ou une mandataire et
 son suppléant ou sa suppléante. S’ils y renoncent, le premier ou la première signataire est considérée comme mandataire et le suivant ou la suivante comme
 son suppléant ou sa suppléante.
 
-21
-
 141.1
+
+24
 
 5
 
@@ -1142,9 +1290,9 @@ remplacement pour les candidats et candidates qui ne sont pas éligibles ou
 dont le nom a dû être biffé. Les personnes proposées à titre de remplacement
 doivent déclarer par écrit qu’elles acceptent leur candidature. *
 
-141.1
+25
 
-22
+141.1
 
 2
 
@@ -1195,9 +1343,9 @@ moins de candidats et de candidates que de mandats à pourvoir dans le cercle
 Conseil-exécutif. Toute autre personne disposant du droit de vote en matière
 cantonale est éligible aux sièges restants.
 
-23
-
 141.1
+
+26
 
 3
 
@@ -1247,9 +1395,9 @@ y porter deux fois le nom d’un candidat ou d’une candidate (cumul);
 biffer la dénomination et le numéro d’ordre de la liste électorale, ou y faire
 figurer ceux d’une autre liste.
 
-141.1
+27
 
-24
+141.1
 
 Art. 81
 
@@ -1291,9 +1439,9 @@ La somme des suffrages nominatifs et des suffrages complémentaires (suffrages d
 le nombre des sièges à pourvoir, plus un. Le nombre entier immédiatement supérieur au quotient obtenu constitue le chiffre de répartition. Chaque liste électorale a droit à autant de sièges que son nombre total de suffrages de parti
 contient de fois le chiffre de répartition.
 
-25
-
 141.1
+
+28
 
 2
 
@@ -1344,9 +1492,9 @@ Art. 87
 Lorsqu’une liste électorale obtient plus de sièges qu’elle n’a présenté de candidatures, une élection complémentaire est organisée pour pourvoir les sièges
 restants (art. 91).
 
-141.1
+29
 
-26
+141.1
 
 Art. 88
 
@@ -1393,9 +1541,9 @@ viennent-ensuite ou un ou une des autres viennent-ensuite sur la liste électora
 
 Le Conseil-exécutif proclame élu le premier ou la première des viennent-ensuite dans l’ordre de la liste électorale qui accepte le mandat.
 
-27
-
 141.1
+
+30
 
 Art. 91
 Election complémentaire
@@ -1436,9 +1584,9 @@ Art. 94
 Sous réserve des alinéas 2 à 4, les dispositions sur l’élection du Grand
 Conseil s’appliquent par analogie à l’élection du Conseil du Jura bernois à l’exception des articles 64, 70, 88 et 89.
 
-141.1
+31
 
-28
+141.1
 
 2
 
@@ -1491,9 +1639,9 @@ Les signataires de la liste de candidatures désignent un ou une mandataire et
 son suppléant ou sa suppléante. S’ils y renoncent, le premier ou la première signataire est considérée comme mandataire et le suivant ou la suivante comme
 son suppléant ou sa suppléante.
 
-29
-
 141.1
+
+32
 
 4
 
@@ -1546,10 +1694,10 @@ ensuite le nombre des candidats et candidates annoncés reste inférieur à celu
 des sièges à pourvoir, toute personne qui remplit les conditions d’éligibilité peut
 être élue. *
 
-141.1
+33
 2
 
-30
+141.1
 
 Le Conseil-exécutif fixe une nouvelle date pour le scrutin (art. 41).
 
@@ -1601,9 +1749,9 @@ Si le candidat ou la candidate du Jura bernois qui a obtenu la meilleure
 moyenne géométrique n’atteint pas la majorité absolue au premier tour, le
 siège reste vacant lors de la répartition des sièges.
 
-31
-
 141.1
+
+34
 
 Art. 108
 
@@ -1659,9 +1807,9 @@ Chancellerie d’Etat au plus tard le jeudi qui suit le premier tour. *
 Au surplus, les articles 96, 97, alinéas 2 à 4, 98, alinéa 2, 99, 100, 102, 103 et
 104 sont applicables.
 
-141.1
+35
 
-32
+141.1
 
 Art. 112
 Election complémentaire
@@ -1714,9 +1862,9 @@ Art. 117
 Les articles 98 à 101 et 104 s’appliquent au dépôt et à la mise au point des
 actes de candidature.
 
-33
-
 141.1
+
+36
 
 Art. 118
 4. Manque de candidatures
@@ -1762,9 +1910,9 @@ en cours de mandature.
 
 L’organisation de l’élection complémentaire est régie par les dispositions applicables à l’élection ordinaire des préfets et des préfètes.
 
-141.1
+37
 
-34
+141.1
 
 6 Demande de vote populaire (référendum), projet populaire
 (contre-projet citoyen) et initiative
@@ -1820,9 +1968,9 @@ commune dont le nom est indiqué sur la liste.
 
 La même demande de vote populaire ne peut être signée qu’une fois.
 
-35
-
 141.1
+
+38
 
 3
 
@@ -1865,9 +2013,9 @@ surnombre sont rayées.
 Les listes de signatures doivent être renvoyées pourvues de l’attestation à
 leurs expéditeurs au plus tard trois semaines après la date de réception.
 
-141.1
+39
 
-36
+141.1
 
 Art. 130
 Remise de la demande de vote populaire
@@ -1923,9 +2071,9 @@ Lorsqu’un projet populaire (contre-projet citoyen) est présenté dans les deu
 langues nationales, les deux textes doivent être soumis à la Chancellerie d’Etat
 avant le début de la collecte des signatures afin qu’elle en vérifie la concordance linguistique.
 
-37
-
 141.1
+
+40
 
 2
 
@@ -1975,9 +2123,9 @@ Trois questions figurent sur le bulletin:
 Acceptez-vous le projet du Grand Conseil?
 Acceptez-vous le projet populaire (contre-projet citoyen)?
 
-141.1
+41
 
-38
+141.1
 
 3.
 
@@ -2024,9 +2172,9 @@ en vigueur: le projet du Grand Conseil ou le projet populaire A (contreprojet ci
 Si le projet du Grand Conseil comme le projet populaire B (contreprojet citoyen B) sont acceptés par le peuple, lequel des deux textes doit entrer
 en vigueur: le projet du Grand Conseil ou le projet populaire B (contreprojet citoyen B)?
 
-39
-
 141.1
+
+42
 
 3.
 
@@ -2076,9 +2224,9 @@ Le comité d’initiative se compose d’au moins sept électeurs ou électrices
 
 L’initiative doit indiquer les noms et adresses des membres du comité et désigner ceux qui sont habilités à représenter le comité et notamment à retirer l’initiative (clause de retrait).
 
-141.1
+43
 
-40
+141.1
 
 Art. 143
 
@@ -2132,9 +2280,9 @@ Signature et attestation de la qualité d’électeur ou d’électrice
 Les articles 126 à 129 s’appliquent à la signature des listes et à l’attestation
 de la qualité d’électeur ou d’électrice.
 
-41
-
 141.1
+
+44
 
 2
 
@@ -2185,9 +2333,9 @@ Si l’initiative revêt la forme d’un projet rédigé de toutes pièces, le d
 l’article 150 est prolongé de neuf mois si le Grand Conseil ou la commission
 consultative décide de son propre chef d'élaborer un projet de contre-projet. *
 
-141.1
+45
 
-42
+141.1
 
 Art. 152
 Initiative conçue en termes généraux
@@ -2237,9 +2385,9 @@ Lorsque le Grand Conseil oppose un contre-projet soumis à la votation facultati
 retrait de l’initiative peut être soumis à la condition que le vote populaire ne soit
 pas demandé ou qu’une telle demande n’aboutisse pas.
 
-43
-
 141.1
+
+46
 
 2
 
@@ -2290,9 +2438,9 @@ la LPJA, sauf disposition contraire de la présente loi.
 
 RSB 155.21
 
-141.1
+47
 
-44
+141.1
 
 2
 
@@ -2343,9 +2491,9 @@ de la votation ou de l’élection (art. 32, al. 3).
 
 RS 173.110
 
-45
-
 141.1
+
+48
 
 2
 
@@ -2384,9 +2532,9 @@ Art. 168
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la présente loi.
 
-141.1
+49
 
-46
+141.1
 
 9 Dispositions pénales
 Art. 169
@@ -2447,9 +2595,9 @@ RSB 213.316
 RSB 641.1
 10)
 
-47
-
 141.1
+
+50
 
 Art. 172
 Entrée en vigueur
@@ -2464,6 +2612,20 @@ par année, résultant de l'abrogation de l’article 49, alinéa 2 LDP, est imp
 la compensation des charges à compter de l’entrée en vigueur de la présente
 modification, conformément à l’article 29b de la loi du 27 novembre 2000 sur la
 péréquation financière et la compensation des charges (LPFC)16).
+
+T2 Disposition transitoire de la modification du 25.11.2024 *
+Art. T2-1 *
+1
+D’ici au 31 août 2030 au plus tard, le Conseil-exécutif présente au Grand
+Conseil un rapport
+a
+b
+c
+
+sur la mise en œuvre,
+sur les possibilités d'amélioration,
+sur l’abrogation de la législation sur la transparence du financement des
+campagnes électorales et des campagnes de votation.
 
 A1 Annexe 1: à l'article 63, alinéa 1
 Art. A1-1
@@ -2488,6 +2650,14 @@ Ferenbalm,
 Fraubrunnen,
 10 Frauenkappelen,
 11 * …
+16)
+
+RSB 631.1
+
+51
+
+141.1
+
 12 Gurbrü,
 13 Iffwil,
 14 Ittigen,
@@ -2498,14 +2668,6 @@ Fraubrunnen,
 19 Mattstetten,
 20 Meikirch,
 21 Moosseedorf,
-16)
-
-RSB 631.1
-
-141.1
-
-48
-
 22 Mühleberg,
 23 Münchenbuchsee,
 24 Münchenwiler,
@@ -2540,6 +2702,10 @@ Biglen,
 Bowil,
 5
 Brenzikofen,
+
+…
+
+141.1
 6
 Freimettigen,
 7* …
@@ -2553,13 +2719,6 @@ Grosshöchstetten,
 13 Jaberg,
 14 Kaufdorf,
 15 Kehrsatz,
-
-…
-
-49
-
-141.1
-
 16 Kiesen,
 17 Kirchdorf (BE),
 18 * …
@@ -2590,14 +2749,24 @@ Grosshöchstetten,
 42a *
 43 * …
 44 Toffen,
-45 Wald (BE),
-46 Walkringen,
-47 Wichtrach,
-48 Zäziwil.
 
-Berne, le 5 juin 2012
+52
 
 Thurnen
+
+53
+45
+46
+47
+48
+
+141.1
+Wald (BE),
+Walkringen,
+Wichtrach,
+Zäziwil.
+
+Berne, le 5 juin 2012
 
 Au nom du Grand Conseil,
 la présidente: Rufer-Wüthrich
@@ -2605,7 +2774,7 @@ la vice-chancelière: Aeschmann
 
 141.1
 
-50
+54
 
 Tableau des modifications par date de décision
 Décision
@@ -2826,7 +2995,7 @@ introduit
 19-035
 19-035
 
-51
+55
 Décision
 
 141.1
@@ -3064,8 +3233,88 @@ modifié
 24-008
 
 141.1
+Décision
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
 
-52
+56
+Entrée en vigueur
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 34 al. 2
+Art. 34 al. 2, b1
+Titre 3.5a
+Art. 49a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49e
+Art. 49f
+Art. 49g
+Art. 49h
+Titre T2
+Art. T2-1
+
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+
+57
+
+141.1
 
 Tableau des modifications par disposition
 Elément
@@ -3085,6 +3334,8 @@ Art. 17 al. 1
 Art. 23 al. 3
 Art. 32 al. 3
 Art. 33 al. 3
+Art. 34 al. 2
+Art. 34 al. 2, b1
 Art. 37a
 Art. 41 al. 1
 Art. 42 al. 1
@@ -3093,6 +3344,15 @@ Art. 43 al. 1
 Art. 47 al. 2
 Art. 48 al. 3
 Art. 49 al. 2
+Titre 3.5a
+Art. 49a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49e
+Art. 49f
+Art. 49g
+Art. 49h
 Art. 54 al. 4
 Art. 54 al. 4
 Art. 56 al. 3
@@ -3102,17 +3362,6 @@ Art. 60 al. 1
 Art. 64 al. 4
 Art. 66 al. 5
 Art. 69
-Art. 73 al. 1
-Art. 79 al. 2
-Art. 79 al. 2
-Art. 79 al. 3
-Art. 79 al. 3
-Art. 94 al. 2
-Art. 101 al. 2
-Art. 102 al. 1
-Art. 103 al. 1
-Art. 109 al. 1
-Art. 109 al. 2
 
 05.06.2012
 19.11.2018
@@ -3127,6 +3376,8 @@ Art. 109 al. 2
 19.11.2018
 08.03.2021
 08.03.2021
+25.11.2024
+25.11.2024
 19.11.2018
 19.11.2018
 19.11.2018
@@ -3135,22 +3386,20 @@ Art. 109 al. 2
 19.11.2018
 19.11.2018
 19.11.2018
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
+25.11.2024
 19.11.2018
 08.03.2021
 08.03.2021
 08.03.2021
 07.04.2021
-08.03.2021
-08.03.2021
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-08.03.2021
-19.11.2018
-08.03.2021
-08.03.2021
-19.11.2018
 08.03.2021
 08.03.2021
 19.11.2018
@@ -3170,6 +3419,8 @@ Entrée en vigueur
 01.07.2019
 01.12.2021
 01.12.2021
+30.03.2025
+30.03.2025
 01.07.2019
 01.07.2019
 01.07.2019
@@ -3178,22 +3429,20 @@ Entrée en vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
+30.03.2025
 01.07.2019
 01.12.2021
 01.12.2021
 01.12.2021
 01.07.2021
-01.12.2021
-01.12.2021
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.12.2021
-01.07.2019
-01.12.2021
-01.12.2021
-01.07.2019
 01.12.2021
 01.12.2021
 01.07.2019
@@ -3216,6 +3465,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -3225,6 +3476,15 @@ modifié
 modifié
 abrogé
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -3233,17 +3493,6 @@ modifié
 modifié
 introduit
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 
 13-68
 19-035
@@ -3258,6 +3507,8 @@ introduit
 19-035
 21-094
 21-094
+25-034
+25-034
 19-035
 19-035
 19-035
@@ -3266,6 +3517,15 @@ introduit
 19-035
 19-035
 19-035
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
+25-034
 19-035
 21-094
 21-094
@@ -3275,93 +3535,26 @@ introduit
 21-094
 19-035
 19-035
-19-035
-19-035
-21-094
-19-035
-21-094
-21-094
-19-035
-21-094
-21-094
-19-035
-19-035
-
-53
 
 141.1
+
+58
 
 Elément
 
 Décision
 
-Modification
-
-Référence ROB
-
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-08.03.2021
-08.03.2021
-19.11.2018
-19.11.2018
-19.11.2018
-08.03.2021
-08.03.2021
-08.03.2021
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-08.03.2021
-08.03.2021
-19.11.2018
-19.11.2018
-20.10.2021
-23.11.2022
-28.11.2018
-05.06.2012
-05.06.2012
-06.11.2019
-
-Entrée en vigueur
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.12.2021
-01.12.2021
-01.07.2019
-01.07.2019
-01.07.2019
-01.12.2021
-01.12.2021
-01.12.2021
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.12.2021
-01.12.2021
-01.07.2019
-01.07.2019
-01.01.2022
-01.01.2023
-01.01.2019
-01.11.2013
-01.11.2013
-01.01.2020
-
+Art. 73 al. 1
+Art. 79 al. 2
+Art. 79 al. 2
+Art. 79 al. 3
+Art. 79 al. 3
+Art. 94 al. 2
+Art. 101 al. 2
+Art. 102 al. 1
+Art. 103 al. 1
+Art. 109 al. 1
+Art. 109 al. 2
 Art. 109 al. 3
 Art. 110 al. 2
 Art. 111
@@ -3386,6 +3579,8 @@ Art. 155 al. 1
 Art. 156 al. 4
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
 Art. A1-1 al. 1, 5
 Art. A1-1 al. 1, 7
 Art. A1-1 al. 1, 11
@@ -3393,6 +3588,205 @@ Art. A1-1 al. 1, 25
 Art. A1-1 al. 1, 29
 Art. A2-1 al. 1,
 43a
+
+19.11.2018
+19.11.2018
+08.03.2021
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+19.11.2018
+08.03.2021
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+25.11.2024
+25.11.2024
+20.10.2021
+23.11.2022
+28.11.2018
+05.06.2012
+05.06.2012
+06.11.2019
+
+Entrée en vigueur
+01.07.2019
+01.07.2019
+01.12.2021
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+01.07.2019
+01.12.2021
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+30.03.2025
+30.03.2025
+01.01.2022
+01.01.2023
+01.01.2019
+01.11.2013
+01.11.2013
+01.01.2020
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+
+19-035
+19-035
+21-094
+19-035
+21-094
+21-094
+19-035
+21-094
+21-094
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+21-094
+21-094
+19-035
+19-035
+19-035
+21-094
+21-094
+21-094
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+21-094
+21-094
+19-035
+19-035
+25-034
+25-034
+21-088
+22-107
+18-100
+13-68
+13-68
+19-067
+
+59
+
+141.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+23.11.2022
+
+Entrée en vigueur
+01.01.2023
+
 Art. A2-1 al. 1,
 43a
 Art. A2-1 al. 1, 7
@@ -3406,72 +3800,6 @@ Art. A2-1 al. 1, 41
 Art. A2-1 al. 1,
 42a
 Art. A2-1 al. 1, 43
-
-introduit
-modifié
-titre modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-21-094
-21-094
-19-035
-19-035
-19-035
-21-094
-21-094
-21-094
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-21-094
-21-094
-19-035
-19-035
-21-088
-22-107
-18-100
-13-68
-13-68
-19-067
-
-23.11.2022
-
-01.01.2023
 
 abrogé
 
@@ -3524,7 +3852,3 @@ introduit
 abrogé
 
 16-081
-
-141.1
-
-54
