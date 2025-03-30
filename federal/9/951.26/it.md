@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Legge federale del 18 dicembre 2020 concernente i crediti garantiti da una fideiussione solidale in seguito al coronavirus (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)"
 short: "LFiS-COVID-19"
 lang: "it"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230331/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230331-it-xml-2.xml"
+version: "2025-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20250331/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20250331-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente i crediti garantiti da una fideiussione <br>solida
 
 (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)
 
-del 18 dicembre 2020 (Stato 31 marzo 2023)
+del 18 dicembre 2020 (Stato 31 marzo 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -84,8 +84,8 @@ La fideiussione solidale dura al massimo otto anni:
 
 Il tasso d’interesse ammonta:
 
-- a.[^10] all’1,5 per cento annuo, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 3 OFis-COVID-19[^11];
-- b.[^12] all’2,0 per cento annuo in caso di limite sul conto corrente e all’2.0 per cento annuo in caso di anticipi con scadenza fissa, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 4 OFis-COVID-19;
+- a.[^10] allo 0,25 per cento annuo, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 3 OFis-COVID-19[^11];
+- b.[^12] allo 0,75 per cento annuo in caso di limite sul conto corrente e allo 0,75 per cento annuo in caso di anticipi con scadenza fissa, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 4 OFis-COVID-19;
 - c. al tasso fissato nel contratto di credito, per l’importo di credito non garantito da una fideiussione solidale secondo l’OFis-COVID-19.
 
 <sup>2</sup> Su proposta del Dipartimento federale delle finanze (DFF), a partire dal 2021 il Consiglio federale adegua ogni anno agli sviluppi del mercato, con effetto a decorrere dal 31 marzo, i tassi d’interesse di cui al capoverso 1 lettere a e b. Il tasso d’interesse secondo il capoverso 1 lettera a ammonta ad almeno lo 0,0 per cento e il tasso d’interesse secondo il capoverso 1 lettera b ad almeno lo 0,5 per cento. Il DFF consulta previamente le banche mutuanti.
@@ -368,19 +368,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 
 All’entrata in vigore della legge federale del 25 settembre 2020<sup>[^33]</sup> sulla protezione dei dati, il titolo prima dell’articolo 49 e l’articolo 49*a* della legge del 3 ottobre 2003[^34] sulla Banca nazionale (art. 28 n. 3) avranno il tenore seguente:
 
-Titolo prima dell’art. 49
-
-# Sezione 6: Obbligo di tutelare il segreto, trattamento di dati personali e di dati concernenti persone giuridiche nonché scambio di informazioni e responsabilità
-
-###### Art. 49a Trattamento di dati personali e di dati concernenti persone giuridiche
-
-Per adempiere i propri compiti legali, la Banca nazionale può trattare dati personali, compresi quelli degni di particolare protezione, e dati concernenti persone giuridiche.
+...[^35]
 
 ###### Art. 30 Coordinamento con il Codice delle obbligazioni
 
-All’entrata in vigore della modifica del 19 giugno 2020<sup>[^35]</sup> del Codice delle obbligazioni[^36], le disposizioni qui appresso della presente legge avranno il seguente tenore:
+All’entrata in vigore della modifica del 19 giugno 2020<sup>[^36]</sup> del Codice delle obbligazioni[^37], le disposizioni qui appresso della presente legge avranno il seguente tenore:
 
-...[^37]
+...[^38]
 
 ###### Art. 31 Referendum, entrata in vigore e durata di validità
 
@@ -399,9 +393,9 @@ All’entrata in vigore della modifica del 19 giugno 2020<sup>[^35]</sup> del Co
 [^7]: RS 221.301
 [^8]: RS 220
 [^9]: RU 2020 1077
-[^10]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore daö 31 mar. 2023 (RU 2023 169).
+[^10]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore dal 31 mar. 2025 (RU 2025 202).
 [^11]: RU 2020 1077
-[^12]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore daö 31 mar. 2023 (RU 2023 169).
+[^12]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore dal 31 mar. 2025 (RU 2025 202).
 [^13]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^14]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^15]: RS 281.1
@@ -424,6 +418,7 @@ All’entrata in vigore della modifica del 19 giugno 2020<sup>[^35]</sup> del Co
 [^32]: Le mod. possono essere consultate alla RU 2020 5831.
 [^33]: RS 235.1
 [^34]: RS 951.11
-[^35]: RU 2020 4005
-[^36]: RS 220
-[^37]: Le mod. possono essere consultate alla RU 2020 5831.
+[^35]: Le disp. di coordinazione possono essere consultate alla RU 2020 5831.
+[^36]: RU 2020 4005
+[^37]: RS 220
+[^38]: Le mod. possono essere consultate alla RU 2020 5831.
