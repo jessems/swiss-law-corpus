@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2025-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250227/it/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250227-it-xml-2.xml"
+version: "2025-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/it/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250331-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente l’imposta sul valore aggiunto
 
 (Legge sull’IVA, LIVA)
 
-del 12 giugno 2009 (Stato 27 febbraio 2025)
+del 12 giugno 2009 (Stato 31 marzo 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -356,11 +356,11 @@ Sono esclusi dall’imposta:
   - b. spettacoli di attori, musicisti, ballerini e altri artisti esecutori, prestazioni di persone che partecipano sul piano artistico a tali spettacoli, nonché prestazioni di baracconisti, compresi i giochi d’abilità che essi propongono,[^49]
   - c. visite di musei, gallerie, monumenti, luoghi storici, nonché di giardini botanici e zoologici,
   - d. prestazioni di servizi da parte di biblioteche, archivi e altri centri di documentazione, segnatamente la consultazione di testi, registrazioni di suoni e di immagini nei loro locali; sono tuttavia imponibili le forniture di beni (compresa la messa a disposizione) di simili istituzioni;
-- 14<sup>bis</sup>.[^50] le controprestazioni richieste (p. es. la tassa d’iscrizione) per prendere parte a manifestazioni culturali, comprese le prestazioni accessorie;
-- 15. le controprestazioni richieste in caso di manifestazioni sportive, compresi i diritti di partecipazione a dette manifestazioni (p. es. la tassa di iscrizione) e le prestazioni accessorie;
-- 16.[^51] le prestazioni di servizi culturali e la fornitura di opere d’arte di natura culturale da parte degli autori, come scrittori, compositori, cineasti, pittori e scultori, nonché le prestazioni di servizi degli editori e delle società di riscossione per la diffusione di queste opere; questa disposizione si applica anche alle opere di seconda mano di cui all’articolo 3 della legge del 9 ottobre 1992[^52] sul diritto d’autore che sono di natura culturale;
-- 17.[^53] le prestazioni in caso di manifestazioni come vendite di beneficenza, mercatini dell’usato e tombole effettuate da istituzioni che svolgono attività escluse dall’imposta nel settore dello sport e della cultura senza scopo lucrativo, nei settori della cura ai malati, dell’aiuto e della sicurezza sociali, dell’assistenza all’infanzia e alla gioventù, da organizzazioni di utilità pubblica di cure ai malati e di aiuto a domicilio (Spitex) e da case per anziani, case di riposo e case di cura, purché tali manifestazioni siano intese a procurare un aiuto finanziario a dette istituzioni e siano effettuate a loro esclusivo profitto; le prestazioni eseguite a loro esclusivo profitto in negozi di seconda mano da istituzioni di aiuto e sicurezza sociali;
-- 18.[^54]
+- 14<sup>bis</sup>.[^50] le controprestazioni richieste (p. es. la tassa di iscrizione) per prendere parte a manifestazioni culturali, comprese le prestazioni accessorie incluse;
+- 15.[^51] le controprestazioni richieste in caso di manifestazioni sportive, compresi i diritti di partecipazione a dette manifestazioni (p. es. la tassa di iscrizione) e le prestazioni accessorie incluse;
+- 16.[^52] le prestazioni di servizi culturali e la fornitura di opere d’arte di natura culturale da parte degli autori, come scrittori, compositori, cineasti, pittori e scultori, nonché le prestazioni di servizi degli editori e delle società di riscossione per la diffusione di queste opere; questa disposizione si applica anche alle opere di seconda mano di cui all’articolo 3 della legge del 9 ottobre 1992[^53] sul diritto d’autore che sono di natura culturale;
+- 17.[^54] le prestazioni in caso di manifestazioni come vendite di beneficenza, mercatini dell’usato e tombole effettuate da istituzioni che svolgono attività escluse dall’imposta nel settore dello sport e della cultura senza scopo lucrativo, nei settori della cura ai malati, dell’aiuto e della sicurezza sociali, dell’assistenza all’infanzia e alla gioventù, da organizzazioni di utilità pubblica di cure ai malati e di aiuto a domicilio (Spitex) e da case per anziani, case di riposo e case di cura, purché tali manifestazioni siano intese a procurare un aiuto finanziario a dette istituzioni e siano effettuate a loro esclusivo profitto; le prestazioni eseguite a loro esclusivo profitto in negozi di seconda mano da istituzioni di aiuto e sicurezza sociali;
+- 18.[^55]
   nel settore assicurativo:
   - a. le prestazioni di assicurazione e di riassicurazione,
   - b. le prestazioni delle assicurazioni sociali,
@@ -377,53 +377,53 @@ Sono esclusi dall’imposta:
   - c. le operazioni, compresa la mediazione, relative al deposito di fondi, ai conti correnti, ai pagamenti, alle girate, ai crediti pecuniari, agli assegni e ad altri effetti commerciali; è invece imponibile il ricupero di crediti su ordine del creditore (operazioni d’incasso),
   - d. le operazioni, compresa la mediazione, relative ai mezzi legali di pagamento (valute svizzere ed estere quali divise, banconote e monete); sono invece imponibili i pezzi da collezione (banconote e monete) che normalmente non vengono utilizzati come mezzo legale di pagamento,
   - e. le operazioni (operazioni in contanti e operazioni a termine), compresa la mediazione, relative a cartevalori, diritti-valore e derivati, nonché a quote di società e di altre associazioni; sono invece imponibili la custodia e la gestione di cartevalori, diritti-valore e derivati nonché di quote (depositi ecc.), compresi i collocamenti fiduciari,
-  - f.[^55] l’offerta di quote a investimenti collettivi di capitale ai sensi della legge del 23 giugno 2006[^56] sugli investimenti collettivi (LICol) e la gestione di investimenti collettivi di capitale ai sensi della LFICol da parte di persone che li gestiscono o li custodiscono, nonché da parte delle direzioni dei fondi, delle banche depositarie e dei loro mandatari; si considerano mandatari tutte le persone fisiche o giuridiche alle quali gli investimenti collettivi di capitale possono delegare compiti conformemente alla LICol o alla legge del 15 giugno 2018[^57] sugli istituti finanziari; l’offerta di quote e la gestione delle società di investimento a capitale fisso ai sensi dell’articolo 110 LICol sono disciplinate dalla lettera e,
-  - g.[^58] l’offerta di gruppi d’investimento di fondazioni d’investimento ai sensi della legge del 25 giugno 1982[^59] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e la gestione di gruppi d’investimento ai sensi della LFPP da parte di persone che li gestiscono o li custodiscono, nonché da parte delle banche depositarie e dei loro mandatari; si considerano mandatari tutte le persone fisiche o giuridiche alle quali le fondazioni d’investimento possono delegare compiti;
+  - f.[^56] l’offerta di quote a investimenti collettivi di capitale ai sensi della legge del 23 giugno 2006[^57] sugli investimenti collettivi (LICol) e la gestione di investimenti collettivi di capitale ai sensi della LFICol da parte di persone che li gestiscono o li custodiscono, nonché da parte delle direzioni dei fondi, delle banche depositarie e dei loro mandatari; si considerano mandatari tutte le persone fisiche o giuridiche alle quali gli investimenti collettivi di capitale possono delegare compiti conformemente alla LICol o alla legge del 15 giugno 2018[^58] sugli istituti finanziari; l’offerta di quote e la gestione delle società di investimento a capitale fisso ai sensi dell’articolo 110 LICol sono disciplinate dalla lettera e,
+  - g.[^59] l’offerta di gruppi d’investimento di fondazioni d’investimento ai sensi della legge del 25 giugno 1982[^60] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e la gestione di gruppi d’investimento ai sensi della LFPP da parte di persone che li gestiscono o li custodiscono, nonché da parte delle banche depositarie e dei loro mandatari; si considerano mandatari tutte le persone fisiche o giuridiche alle quali le fondazioni d’investimento possono delegare compiti;
 - 20. il trasferimento e la costituzione di diritti reali su fondi, nonché le prestazioni effettuate da comunioni di comproprietari di proprietà per piani ai propri membri, nella misura in cui tali prestazioni consistano nella messa a disposizione per l’uso della proprietà comune, nella sua manutenzione, nelle sue riparazioni e in qualsiasi altro atto di gestione, come pure nella fornitura di calore e di beni simili;
 - 21.
   la messa a disposizione per l’uso o il godimento di fondi e parti di fondi; sono invece imponibili:
   - a. la locazione d’appartamenti e camere per l’alloggio di ospiti, nonché la locazione di sale nel settore alberghiero e della ristorazione,
   - b. la locazione di aree di campeggio,
-  - c.[^60] la locazione, per il parcheggio di veicoli, di aree non destinate all’uso comune, salvo se si tratta di una prestazione accessoria a una locazione di immobili esclusa dall’imposta,
+  - c.[^61] la locazione, per il parcheggio di veicoli, di aree non destinate all’uso comune, salvo se si tratta di una prestazione accessoria a una locazione di immobili esclusa dall’imposta,
   - d. la locazione e l’affitto di attrezzature e macchine installate durevolmente e facenti parte di un impianto, non però di impianti sportivi,
   - e. la locazione di cassette di sicurezza,
   - f. la locazione di stand di esposizione e di singoli locali in edifici espositivi e congressuali;
 - 22. le forniture, al massimo al loro valore facciale, di francobolli valevoli per l’affrancatura sul territorio svizzero e di altri valori di bollo ufficiali;
-- 23.[^61] le operazioni concernenti giochi in denaro, purché il prodotto lordo dei giochi sia assoggettato alla tassa sulle case da gioco secondo l’articolo 119 della legge federale del 29 settembre 2017[^62] sui giochi in denaro (LGD) o l’utile netto realizzato sia destinato interamente a scopi d’utilità pubblica ai sensi dell’articolo 125 LGD;
+- 23.[^62] le operazioni concernenti giochi in denaro, purché il prodotto lordo dei giochi sia assoggettato alla tassa sulle case da gioco secondo l’articolo 119 della legge federale del 29 settembre 2017[^63] sui giochi in denaro (LGD) o l’utile netto realizzato sia destinato interamente a scopi d’utilità pubblica ai sensi dell’articolo 125 LGD;
 - 24. le forniture di beni mobili usati, che sono stati utilizzati unicamente per prestazioni escluse dall’imposta secondo il presente articolo;
-- 25.[^63] ...
+- 25.[^64] ...
 - 26. la vendita, da parte degli agricoltori, dei selvicoltori e degli orticoltori, di prodotti agricoli, forestali e orticoli della propria azienda, la vendita di bestiame da parte dei commercianti di bestiame e la vendita di latte alle aziende di trasformazione da parte dei centri di raccolta del latte;
 - 27. le prestazioni di organizzazioni di utilità pubblica volte a promuovere l’immagine di terzi e le prestazioni di terzi volte a promuovere l’immagine di organizzazioni di utilità pubblica;
-- 28.[^64]
+- 28.[^65]
   le prestazioni effettuate:
   - a. tra le unità organizzative della medesima collettività pubblica,
   - b. tra le società di diritto privato o pubblico alle quali partecipano esclusivamente collettività pubbliche e le collettività pubbliche partecipanti a tali società o le loro unità organizzative,
-  - c.[^65] tra gli istituti o le fondazioni i cui fondatori o responsabili sono esclusivamente collettività pubbliche e queste collettività pubbliche o le loro unità organizzative;
-- 28<sup>bis</sup>.[^66] la messa a disposizione di personale da parte di collettività pubbliche ad altre collettività pubbliche;
+  - c.[^66] tra gli istituti o le fondazioni i cui fondatori o responsabili sono esclusivamente collettività pubbliche e queste collettività pubbliche o le loro unità organizzative;
+- 28<sup>bis</sup>.[^67] la messa a disposizione di personale da parte di collettività pubbliche ad altre collettività pubbliche;
 - 29. l’esercizio di funzioni d’arbitrato;
-- 30.[^67] le prestazioni eseguite tra istituti di formazione e di ricerca che partecipano a una cooperazione in materia di istruzione e di ricerca, se effettuate nell’ambito della cooperazione, a prescindere dal fatto che la cooperazione in materia di istruzione e di ricerca si presenti quale soggetto fiscale;
-- 31.[^68] le prestazioni di viaggio rivendute da agenzie di viaggio e le prestazioni di servizi connesse di tali agenzie.
+- 30.[^68] le prestazioni eseguite tra istituti di formazione e di ricerca che partecipano a una cooperazione in materia di istruzione e di ricerca, se effettuate nell’ambito della cooperazione, a prescindere dal fatto che la cooperazione in materia di istruzione e di ricerca si presenti quale soggetto fiscale;
+- 31.[^69] le prestazioni di viaggio rivendute da agenzie di viaggio e le prestazioni di servizi connesse di tali agenzie.
 
 <sup>3</sup> Fatto salvo il capoverso 4, l’esclusione dall’imposta di una prestazione menzionata nel capoverso 2 si determina esclusivamente in funzione del contenuto della stessa, a prescindere da chi la fornisce o la riceve.
 
-<sup>4</sup> Se una prestazione menzionata nel capoverso 2 è esclusa dall’imposta a causa delle caratteristiche del suo fornitore o destinatario, l’esclusione si applica soltanto alle prestazioni fornite o ricevute da persone che presentano tali caratteristiche.[^69]
+<sup>4</sup> Se una prestazione menzionata nel capoverso 2 è esclusa dall’imposta a causa delle caratteristiche del suo fornitore o destinatario, l’esclusione si applica soltanto alle prestazioni fornite o ricevute da persone che presentano tali caratteristiche.[^70]
 
 <sup>5</sup> Il Consiglio federale definisce in dettaglio le prestazioni escluse dall’imposta; a tal proposito osserva il principio della neutralità concorrenziale.
 
-<sup>6</sup> Le unità organizzative di una collettività pubblica secondo il capoverso 2 numero 28 sono i suoi servizi, le sue società di diritto privato o pubblico, purché non vi partecipino né altre collettività pubbliche né altri terzi, nonché i suoi istituti e le sue fondazioni, purché la collettività pubblica li abbia fondati senza la partecipazione di altre collettività pubbliche o di altri terzi.[^70]
+<sup>6</sup> Le unità organizzative di una collettività pubblica secondo il capoverso 2 numero 28 sono i suoi servizi, le sue società di diritto privato o pubblico, purché non vi partecipino né altre collettività pubbliche né altri terzi, nonché i suoi istituti e le sue fondazioni, purché la collettività pubblica li abbia fondati senza la partecipazione di altre collettività pubbliche o di altri terzi.[^71]
 
-<sup>7</sup> Il Consiglio federale stabilisce quali istituti sono considerati istituti di formazione e di ricerca secondo il capoverso 2 numero 30.[^71]
+<sup>7</sup> Il Consiglio federale stabilisce quali istituti sono considerati istituti di formazione e di ricerca secondo il capoverso 2 numero 30.[^72]
 
 ###### Art. 22 Opzione per l’imposizione delle prestazioni escluse dall’imposta
 
-<sup>1</sup> Fatto salvo il capoverso 2, il contribuente può assoggettare all’imposta prestazioni che ne sono escluse (opzione), purché la indichi chiaramente o la dichiari nel rendiconto.[^72]
+<sup>1</sup> Fatto salvo il capoverso 2, il contribuente può assoggettare all’imposta prestazioni che ne sono escluse (opzione), purché la indichi chiaramente o la dichiari nel rendiconto.[^73]
 
 <sup>2</sup>
 
 L’opzione è esclusa per:
 
 - a. le prestazioni di cui all’articolo 21 capoverso 2 numeri 18, 19 e 23;
-- b.[^73] le prestazioni di cui all’articolo 21 capoverso 2 numeri 20 e 21, se il destinatario utilizza o intende utilizzare il bene esclusivamente a scopo abitativo.
+- b.[^74] le prestazioni di cui all’articolo 21 capoverso 2 numeri 20 e 21, se il destinatario utilizza o intende utilizzare il bene esclusivamente a scopo abitativo.
 
 ###### Art. 23 Prestazioni esenti dall’imposta
 
@@ -434,23 +434,23 @@ L’opzione è esclusa per:
 Sono esenti dall’imposta:
 
 - 1. la fornitura di beni trasportati o spediti direttamente all’estero, eccettuata la messa a disposizione degli stessi per l’uso o il godimento;
-- 2.[^74] la messa a disposizione di beni per l’uso o il godimento, segnatamente la loro locazione o il loro noleggio, purché il destinatario stesso della fornitura utilizzi i beni prevalentemente all’estero;
-- 3.[^75] la fornitura di beni per i quali è comprovato che sono rimasti sotto vigilanza doganale sul territorio svizzero nell’ambito del regime di transito (art. 49 LD<sup>[^76]</sup>), del regime di deposito doganale (art. 50–57 LD), del regime di ammissione temporanea (art. 58 LD) o del regime di perfezionamento attivo (art. 59 LD), purché il regime sia concluso regolarmente o con autorizzazione successiva dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC);
-- 3<sup>bis</sup>.[^77] la fornitura di beni per i quali è comprovato che sono rimasti sotto vigilanza doganale sul territorio svizzero a causa del loro immagazzinamento in un deposito franco doganale (art. 62–66 LD) e che non hanno perso questo statuto doganale con effetto retroattivo;
-- 4.[^78] il trasferimento di beni all’estero, da sé o tramite terzi, purché non sia in relazione con una fornitura;
+- 2.[^75] la messa a disposizione di beni per l’uso o il godimento, segnatamente la loro locazione o il loro noleggio, purché il destinatario stesso della fornitura utilizzi i beni prevalentemente all’estero;
+- 3.[^76] la fornitura di beni per i quali è comprovato che sono rimasti sotto vigilanza doganale sul territorio svizzero nell’ambito del regime di transito (art. 49 LD<sup>[^77]</sup>), del regime di deposito doganale (art. 50–57 LD), del regime di ammissione temporanea (art. 58 LD) o del regime di perfezionamento attivo (art. 59 LD), purché il regime sia concluso regolarmente o con autorizzazione successiva dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC);
+- 3<sup>bis</sup>.[^78] la fornitura di beni per i quali è comprovato che sono rimasti sotto vigilanza doganale sul territorio svizzero a causa del loro immagazzinamento in un deposito franco doganale (art. 62–66 LD) e che non hanno perso questo statuto doganale con effetto retroattivo;
+- 4.[^79] il trasferimento di beni all’estero, da sé o tramite terzi, purché non sia in relazione con una fornitura;
 - 5. il trasporto o la spedizione di beni in relazione a un’importazione di beni e tutte le prestazioni connesse, fino al luogo di destinazione in cui i beni devono essere trasportati al momento della nascita del debito fiscale secondo l’articolo 56; in assenza di debito fiscale, il momento determinante è stabilito in applicazione analogica dell’articolo 69 LD;
 - 6. il trasporto o la spedizione di beni in relazione a un’esportazione di beni in libera pratica doganale e tutte le prestazioni connesse;
-- 7.[^79]
+- 7.[^80]
   le prestazioni di trasporto e le attività accessorie nel settore della logistica, quali il carico, lo scarico, il trasbordo, il disbrigo di operazioni o il deposito intermedio:
   - a. per le quali il luogo della prestazione di servizi secondo l’articolo 8 capoverso 1 è sul territorio svizzero, ma la prestazione di servizi è eseguita esclusivamente all’estero, o
   - b. che sono effettuate in relazione con beni posti sotto vigilanza doganale;
 - 8. la fornitura di aeromobili a imprese che esercitano a titolo commerciale il trasporto aereo (traffico di trasporto o traffico charter), nella misura in cui le loro attività nei voli internazionali superino quelle nel traffico aereo interno; le trasformazioni, riparazioni e manutenzioni degli aeromobili acquistati da tali imprese di trasporto aereo nell’ambito di una fornitura; le forniture, riparazioni e manutenzioni degli oggetti installati in tali aeromobili o degli oggetti che servono al loro funzionamento; le forniture di beni destinate al rifornimento degli aeromobili, nonché le prestazioni di servizi effettuate per i bisogni immediati di tali aeromobili e del loro carico;
 - 9. le prestazioni di servizi effettuate espressamente in nome e per conto di terzi da mediatori, se la prestazione oggetto della mediazione è esente dall’imposta in virtù del presente articolo oppure è effettuata unicamente all’estero; se la prestazione oggetto della mediazione è effettuata sia sul territorio svizzero sia all’estero, è esente da imposta soltanto la quota di mediazione concernente le prestazioni all’estero o le prestazioni esenti dall’imposta in virtù del presente articolo;
-- 10.[^80] le prestazioni di servizi effettuate in nome proprio da agenzie di viaggio e organizzatori di manifestazioni, purché gli stessi si avvalgano di forniture di beni e prestazioni di servizi che terzi effettuano all’estero; se tali prestazioni di terzi sono effettuate sia sul territorio svizzero sia all’estero, è esente dall’imposta soltanto la quota della prestazione di servizi dell’agenzia di viaggio o dell’organizzatore concernente le prestazioni all’estero;
-- 11.[^81] la fornitura di beni secondo l’articolo 17 capoverso 1<sup>bis</sup> LD a viaggiatori in partenza per l’estero o in provenienza dall’estero;
-- 12.[^82]
+- 10.[^81] le prestazioni di servizi effettuate in nome proprio da agenzie di viaggio e organizzatori di manifestazioni, purché gli stessi si avvalgano di forniture di beni e prestazioni di servizi che terzi effettuano all’estero; se tali prestazioni di terzi sono effettuate sia sul territorio svizzero sia all’estero, è esente dall’imposta soltanto la quota della prestazione di servizi dell’agenzia di viaggio o dell’organizzatore concernente le prestazioni all’estero;
+- 11.[^82] la fornitura di beni secondo l’articolo 17 capoverso 1<sup>bis</sup> LD a viaggiatori in partenza per l’estero o in provenienza dall’estero;
+- 12.[^83]
   le operazioni con oro e leghe d’oro nelle forme seguenti:
-  - a. monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale 7118.9010, 9705.3100 e 9705.3900[^83],
+  - a. monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale 7118.9010, 9705.3100 e 9705.3900[^84],
   - b.
     oro a scopi di investimento con un titolo minimo di 995 millesimi, sotto forma di:
     - – lingotti fusi, con menzione del titolo e del marchio proveniente da un saggiatore-fonditore riconosciuto o
@@ -458,13 +458,13 @@ Sono esenti dall’imposta:
   - c. oro in forma di granuli con un titolo minimo di 995 millesimi, imballati e sigillati da un fonditore-saggiatore riconosciuto,
   - d. oro greggio o semilavorato destinato alla raffinazione o al recupero, nonché oro in forma di cascami e rottami,
   - e. leghe d’oro secondo la lettera d contenenti, in peso, il 2 per cento o più di oro o, in presenza di platino, contenenti più oro che platino;
-- 13.[^84] la fornitura di beni da parte di un venditore attraverso una piattaforma elettronica, se la persona che ha reso possibile tale fornitura è considerata fornitore della prestazione secondo l’articolo 20*a* ed è iscritta nel registro dei contribuenti.
+- 13.[^85] la fornitura di beni da parte di un venditore attraverso una piattaforma elettronica, se la persona che ha reso possibile tale fornitura è considerata fornitore della prestazione secondo l’articolo 20*a* ed è iscritta nel registro dei contribuenti.
 
 <sup>3</sup> Si ha esportazione diretta ai sensi del capoverso 2 numero 1 quando il bene oggetto della fornitura è esportato all’estero, in un deposito doganale aperto o in un deposito franco doganale senza essere stato utilizzato sul territorio svizzero. In caso di operazioni a catena l’esportazione diretta si estende a tutti i fornitori coinvolti. Prima della sua esportazione il bene oggetto della fornitura può essere lavorato o trasformato da incaricati dell’acquirente non contribuente.
 
 <sup>4</sup> Per garantire la neutralità concorrenziale, il Consiglio federale può esentare dall’imposta i trasporti transfrontalieri per via aerea, per via ferroviaria e in autobus.
 
-<sup>5</sup> Il Dipartimento federale delle finanze (DFF) disciplina le condizioni alle quali le forniture sul territorio svizzero in vista dell’esportazione nel traffico turistico sono esenti da imposta e definisce le prove necessarie a tale fine.[^85] È possibile fornire le prove in forma elettronica.[^86]
+<sup>5</sup> Il Dipartimento federale delle finanze (DFF) disciplina le condizioni alle quali le forniture sul territorio svizzero in vista dell’esportazione nel traffico turistico sono esenti da imposta e definisce le prove necessarie a tale fine.[^86] È possibile fornire le prove in forma elettronica.[^87]
 
 ## Capitolo 3: Base di calcolo e aliquote d’imposta
 
@@ -480,7 +480,7 @@ Sono esenti dall’imposta:
 
 <sup>5</sup> Se la prestazione è effettuata per il pagamento di un debito, si considera controprestazione l’importo del debito estinto.
 
-<sup>5bis</sup> Il valore della controprestazione per la fornitura facilitata da chi è considerato fornitore della prestazione secondo l’articolo 20*a* corrisponde al valore che egli ha comunicato all’acquirente del bene fornito.[^87]
+<sup>5bis</sup> Il valore della controprestazione per la fornitura facilitata da chi è considerato fornitore della prestazione secondo l’articolo 20*a* corrisponde al valore che egli ha comunicato all’acquirente del bene fornito.[^88]
 
 <sup>6</sup>
 
@@ -491,7 +491,7 @@ Non sono inclusi nella base di calcolo:
 - c. la parte della controprestazione inerente al valore del terreno in caso di alienazione di un bene immobile;
 - d. le tasse cantonali a favore dei fondi di approvvigionamento idrico, di trattamento delle acque di scarico e di smaltimento dei rifiuti incluse nel prezzo delle prestazioni di eliminazione e di erogazione, purché tali fondi versino contributi alle aziende di smaltimento dei rifiuti o alle aziende fornitrici d’acqua.
 
-###### Art. 24a[^88] Imposizione dei margini
+###### Art. 24a[^89] Imposizione dei margini
 
 <sup>1</sup> Ai fini del calcolo dell’imposta, il contribuente che ha acquistato pezzi da collezione quali oggetti d’arte, antichità e simili, può, al momento in cui li rivende, dedurre il prezzo d’acquisto dal prezzo di vendita, a condizione che non abbia dedotto l’imposta precedente sul prezzo d’acquisto (imposizione dei margini). Se il prezzo d’acquisto è superiore al prezzo di vendita, la perdita può essere computata deducendo la differenza dalla cifra d’affari imponibile.
 
@@ -505,16 +505,16 @@ Non sono inclusi nella base di calcolo:
 
 ###### Art. 25 Aliquote d’imposta
 
-<sup>1</sup> L’imposta ammonta al 8,1 per cento (aliquota normale); sono fatti salvi i capoversi 2 e 3.[^89]
+<sup>1</sup> L’imposta ammonta al 8,1 per cento (aliquota normale); sono fatti salvi i capoversi 2 e 3.[^90]
 
 <sup>2</sup>
 
-L’imposta ammonta al 2,6 per cento (aliquota ridotta):[^90]
+L’imposta ammonta al 2,6 per cento (aliquota ridotta):[^91]
 
 - a.
   sulla fornitura dei beni seguenti:
   - 1. acqua trasportata in condotte,
-  - 2.[^91] derrate alimentari secondo la legge del 20 giugno 2014[^92] sulle derrate alimentari, tranne le bevande alcoliche,
+  - 2.[^92] derrate alimentari secondo la legge del 20 giugno 2014[^93] sulle derrate alimentari, tranne le bevande alcoliche,
   - 3. bestiame, pollame, pesci,
   - 4. cereali,
   - 5. sementi, bulbi e cipolle da trapianto, piante vive, talee, innesti, fiori recisi e rami, anche in arrangiamenti, mazzi, corone e simili; purché venga allestita una fattura separata, la fornitura di questi beni è imponibile con l’aliquota ridotta anche se è stata effettuata in combinazione con una prestazione imponibile con l’aliquota normale,
@@ -522,15 +522,15 @@ L’imposta ammonta al 2,6 per cento (aliquota ridotta):[^90]
   - 7. concimi, prodotti fitosanitari, materiali di pacciamatura e altri materiali vegetali di copertura,
   - 8. medicinali,
   - 9. giornali, riviste, libri e altri stampati senza carattere pubblicitario, del genere definito dal Consiglio federale,
-  - 10.[^93] prodotti per l’igiene mestruale;
-- a<sup>bis</sup>.[^94] su giornali, riviste e libri elettronici senza carattere pubblicitario, del genere definito dal Consiglio federale;
+  - 10.[^94] prodotti per l’igiene mestruale;
+- a<sup>bis</sup>.[^95] su giornali, riviste e libri elettronici senza carattere pubblicitario, del genere definito dal Consiglio federale;
 - b. sulle prestazioni di servizi delle società di radio e televisione, tranne quelle aventi carattere commerciale;
 - c. sulle prestazioni menzionate nell’articolo 21 capoverso 2 numeri 14–16;
 - d. sulle prestazioni nel settore dell’agricoltura consistenti nella lavorazione diretta del suolo in relazione con la produzione naturale o nella lavorazione dei prodotti del suolo adibito alla produzione naturale.
 
-<sup>3</sup> Alle derrate alimentari offerte nell’ambito di prestazioni della ristorazione si applica l’aliquota normale. È considerata prestazione della ristorazione la somministrazione di derrate alimentari quando il contribuente le prepara o le serve direttamente presso il cliente oppure tiene a disposizione impianti particolari per il consumo sul posto. Se le derrate alimentari, ad eccezione delle bevande alcoliche, sono destinate a essere asportate o consegnate si applica l’aliquota ridotta, purché a tale scopo siano stati adottati provvedimenti organizzativi adeguati per la delimitazione di queste prestazioni da quelle della ristorazione; diversamente si applica l’aliquota normale. Se le derrate alimentari, ad eccezione delle bevande alcoliche, sono offerte in distributori automatici si applica l’aliquota ridotta.[^95]
+<sup>3</sup> Alle derrate alimentari offerte nell’ambito di prestazioni della ristorazione si applica l’aliquota normale. È considerata prestazione della ristorazione la somministrazione di derrate alimentari quando il contribuente le prepara o le serve direttamente presso il cliente oppure tiene a disposizione impianti particolari per il consumo sul posto. Se le derrate alimentari, ad eccezione delle bevande alcoliche, sono destinate a essere asportate o consegnate si applica l’aliquota ridotta, purché a tale scopo siano stati adottati provvedimenti organizzativi adeguati per la delimitazione di queste prestazioni da quelle della ristorazione; diversamente si applica l’aliquota normale. Se le derrate alimentari, ad eccezione delle bevande alcoliche, sono offerte in distributori automatici si applica l’aliquota ridotta.[^96]
 
-<sup>4</sup> L’imposta sulle prestazioni nel settore alberghiero ammonta al 3,8 per cento (aliquota speciale).[^96] L’aliquota speciale si applica sino al 31 dicembre 2020 oppure, qualora il termine di cui all’articolo 196 numero 14 capoverso 1 della Costituzione federale venga prorogato, sino al 31 dicembre 2027 al massimo. Si considera prestazione del settore alberghiero l’alloggio con prima colazione, anche se questa è fatturata separatamente.[^97]
+<sup>4</sup> L’imposta sulle prestazioni nel settore alberghiero ammonta al 3,8 per cento (aliquota speciale).[^97] L’aliquota speciale si applica sino al 31 dicembre 2020 oppure, qualora il termine di cui all’articolo 196 numero 14 capoverso 1 della Costituzione federale venga prorogato, sino al 31 dicembre 2027 al massimo. Si considera prestazione del settore alberghiero l’alloggio con prima colazione, anche se questa è fatturata separatamente.[^98]
 
 <sup>5</sup> Il Consiglio federale definisce in dettaglio i beni e le prestazioni di servizi menzionati nel capoverso 2; a tal proposito osserva il principio della neutralità concorrenziale.
 
@@ -544,7 +544,7 @@ L’imposta ammonta al 2,6 per cento (aliquota ridotta):[^90]
 
 La fattura deve specificare chiaramente il fornitore, il destinatario e il genere della prestazione e deve contenere di regola i seguenti elementi:
 
-- a.[^98] il nome e il luogo del fornitore della prestazione come appare nelle transazioni commerciali, l’indicazione che è iscritto nel registro dei contribuenti nonché il numero con cui è iscritto;
+- a.[^99] il nome e il luogo del fornitore della prestazione come appare nelle transazioni commerciali, l’indicazione che è iscritto nel registro dei contribuenti nonché il numero con cui è iscritto;
 - b. il nome e il luogo del destinatario della prestazione come appare nelle transazioni commerciali;
 - c. la data o il periodo della fornitura della prestazione, se non sono identici alla data della fattura;
 - d. il genere, l’oggetto e l’entità della prestazione;
@@ -555,18 +555,18 @@ La fattura deve specificare chiaramente il fornitore, il destinatario e il gener
 
 ###### Art. 27 Dichiarazione fiscale inesatta o non rettificata
 
-<sup>1</sup> Chi non è iscritto nel registro dei contribuenti o applica la procedura di notifica secondo l’articolo 38 non può menzionare l’imposta sulle fatture.[^99]
+<sup>1</sup> Chi non è iscritto nel registro dei contribuenti o applica la procedura di notifica secondo l’articolo 38 non può menzionare l’imposta sulle fatture.[^100]
 
 <sup>2</sup>
 
 Chi menziona un’imposta in una fattura senza esservi autorizzato o indica un’imposta troppo elevata per una prestazione deve l’imposta indicata, salvo che:
 
 - a. effettui una correzione della fattura secondo il capoverso 4; o
-- b.[^100] renda verosimile che per la Confederazione non ne risulta una perdita d’imposta; non vi è perdita d’imposta segnatamente se il destinatario della fattura non ha dedotto l’imposta precedente o se l’imposta precedente dedotta è stata rimborsata alla Confederazione.
+- b.[^101] renda verosimile che per la Confederazione non ne risulta una perdita d’imposta; non vi è perdita d’imposta segnatamente se il destinatario della fattura non ha dedotto l’imposta precedente o se l’imposta precedente dedotta è stata rimborsata alla Confederazione.
 
-<sup>3</sup> Le conseguenze giuridiche di cui al capoverso 2 si verificano anche in caso di accredito, sempre che il destinatario dell’accredito non si opponga per scritto a un’imposta indicata senza fondamento o a un ammontare d’imposta troppo elevato.[^101]
+<sup>3</sup> Le conseguenze giuridiche di cui al capoverso 2 si verificano anche in caso di accredito, sempre che il destinatario dell’accredito non si opponga per scritto a un’imposta indicata senza fondamento o a un ammontare d’imposta troppo elevato.[^102]
 
-<sup>4</sup> La correzione a posteriori di una fattura può aver luogo, nei limiti ammessi dal diritto commerciale, mediante un documento ricettizio che rinvia alla fattura originale annullandola.[^102]
+<sup>4</sup> La correzione a posteriori di una fattura può aver luogo, nei limiti ammessi dal diritto commerciale, mediante un documento ricettizio che rinvia alla fattura originale annullandola.[^103]
 
 ## Capitolo 5: Deduzione dell’imposta precedente
 
@@ -580,11 +580,11 @@ Fatti salvi gli articoli 29 e 33, nell’ambito della sua attività imprenditori
 - b. l’imposta sull’acquisto da lui dichiarata (art. 45–49);
 - c. l’imposta sull’importazione da lui versata o da versare, il cui credito non è subordinato a condizioni o il cui credito è subordinato a condizioni ed è scaduto, nonché l’imposta sull’importazione di beni da lui dichiarata (art. 52 e 63).
 
-<sup>2</sup> Il contribuente può dedurre a titolo di imposta precedente il 2,6 per cento dell’importo fatturatogli se ha acquistato, nell’ambito della sua attività imprenditoriale che dà diritto alla deduzione dell’imposta precedente, prodotti agricoli, silvicoli, orticoli, bestiame o latte presso agricoltori, selvicoltori, orticoltori, commercianti di bestiame e centri di raccolta del latte non assoggettati all’imposta.[^103]
+<sup>2</sup> Il contribuente può dedurre a titolo di imposta precedente il 2,6 per cento dell’importo fatturatogli se ha acquistato, nell’ambito della sua attività imprenditoriale che dà diritto alla deduzione dell’imposta precedente, prodotti agricoli, silvicoli, orticoli, bestiame o latte presso agricoltori, selvicoltori, orticoltori, commercianti di bestiame e centri di raccolta del latte non assoggettati all’imposta.[^104]
 
-<sup>3</sup> Il contribuente può dedurre l’imposta precedente secondo il capoverso 1 se comprova di averla versata.[^104]
+<sup>3</sup> Il contribuente può dedurre l’imposta precedente secondo il capoverso 1 se comprova di averla versata.[^105]
 
-###### Art. 28a[^105] Deduzione dell’imposta precedente fittizia
+###### Art. 28a[^106] Deduzione dell’imposta precedente fittizia
 
 <sup>1</sup>
 
@@ -601,15 +601,15 @@ Il contribuente può dedurre un’imposta precedente fittizia se:
 
 <sup>1</sup> Non sussiste alcun diritto alla deduzione dell’imposta precedente per prestazioni e importazione di beni utilizzati per la fornitura di prestazioni escluse dall’imposta se il contribuente non ha optato per la loro imposizione.
 
-<sup>1bis</sup> Per le prestazioni eseguite all’estero, la deduzione dell’imposta precedente è ammessa nella stessa misura in cui sarebbe possibile se le prestazioni fossero eseguite sul territorio svizzero e si fosse potuto optare per la loro imposizione secondo l’articolo 22.[^106]
+<sup>1bis</sup> Per le prestazioni eseguite all’estero, la deduzione dell’imposta precedente è ammessa nella stessa misura in cui sarebbe possibile se le prestazioni fossero eseguite sul territorio svizzero e si fosse potuto optare per la loro imposizione secondo l’articolo 22.[^107]
 
-<sup>1ter</sup> Per le prestazioni di viaggio rivendute da agenzie di viaggio e le prestazioni di servizi connesse di tali agenzie eseguite all’estero o il cui godimento avviene all’estero, la deduzione dell’imposta precedente è ammessa.[^107]
+<sup>1ter</sup> Per le prestazioni di viaggio rivendute da agenzie di viaggio e le prestazioni di servizi connesse di tali agenzie eseguite all’estero o il cui godimento avviene all’estero, la deduzione dell’imposta precedente è ammessa.[^108]
 
-<sup>2</sup> In deroga al capoverso 1, vi è diritto alla deduzione dell’imposta precedente, nell’ambito dell’attività imprenditoriale che vi dà diritto, per l’acquisto, la detenzione e l’alienazione di partecipazioni nonché per le ristrutturazioni ai sensi degli articoli 19 o 61 della legge federale del 14 dicembre 1990[^108] sull’imposta federale diretta (LIFD).
+<sup>2</sup> In deroga al capoverso 1, vi è diritto alla deduzione dell’imposta precedente, nell’ambito dell’attività imprenditoriale che vi dà diritto, per l’acquisto, la detenzione e l’alienazione di partecipazioni nonché per le ristrutturazioni ai sensi degli articoli 19 o 61 della legge federale del 14 dicembre 1990[^109] sull’imposta federale diretta (LIFD).
 
 <sup>3</sup> Sono partecipazioni le quote del capitale di altre imprese, che sono detenute a titolo d’investimento durevole e che procurano un’influenza determinante. Quote rappresentanti almeno il 10 per cento del capitale sono considerate partecipazioni.
 
-<sup>4</sup> Per la determinazione dell’imposta precedente deducibile le società holding possono basarsi sull’attività imprenditoriale delle imprese da esse detenute che dà diritto alla deduzione dell’imposta precedente.[^109]
+<sup>4</sup> Per la determinazione dell’imposta precedente deducibile le società holding possono basarsi sull’attività imprenditoriale delle imprese da esse detenute che dà diritto alla deduzione dell’imposta precedente.[^110]
 
 ###### Art. 30 Doppia utilizzazione
 
@@ -623,7 +623,7 @@ Il contribuente può dedurre un’imposta precedente fittizia se:
 
 <sup>2</sup>
 
-Vi è segnatamente consumo proprio quando il contribuente preleva durevolmente o temporaneamente dalla sua impresa beni o prestazioni di servizi, sempre che al momento dell’acquisto o del conferimento dell’insieme degli stessi o di relativi componenti abbia proceduto a una deduzione dell’imposta precedente o abbia ottenuto i beni o le prestazioni di servizi nell’ambito della procedura di notifica di cui all’articolo 38, e:[^110]
+Vi è segnatamente consumo proprio quando il contribuente preleva durevolmente o temporaneamente dalla sua impresa beni o prestazioni di servizi, sempre che al momento dell’acquisto o del conferimento dell’insieme degli stessi o di relativi componenti abbia proceduto a una deduzione dell’imposta precedente o abbia ottenuto i beni o le prestazioni di servizi nell’ambito della procedura di notifica di cui all’articolo 38, e:[^111]
 
 - a. li utilizza al di fuori della sua attività imprenditoriale, in particolare per scopi privati;
 - b. li utilizza per un’attività imprenditoriale che non dà diritto alla deduzione dell’imposta precedente secondo l’articolo 29 capoverso 1;
@@ -658,22 +658,22 @@ Vi è segnatamente consumo proprio quando il contribuente preleva durevolmente o
 
 <sup>2</sup> Il periodo fiscale corrisponde all’anno civile.
 
-<sup>3</sup> L’AFC può autorizzare il contribuente che lo richiede a considerare come periodo fiscale l’esercizio commerciale.[^111]
+<sup>3</sup> L’AFC può autorizzare il contribuente che lo richiede a considerare come periodo fiscale l’esercizio commerciale.[^112]
 
 ###### Art. 35 Periodo di rendiconto
 
-<sup>1</sup> All’interno del periodo fiscale, il periodo di rendiconto dell’imposta è il trimestre civile. In caso di allestimento del rendiconto secondo il metodo delle aliquote saldo (art. 37 cpv. 1 e 2), il periodo di rendiconto è il semestre civile.[^112]
+<sup>1</sup> All’interno del periodo fiscale, il periodo di rendiconto dell’imposta è il trimestre civile. In caso di allestimento del rendiconto secondo il metodo delle aliquote saldo (art. 37 cpv. 1 e 2), il periodo di rendiconto è il semestre civile.[^113]
 
 <sup>1bis</sup>
 
 Su richiesta del contribuente il periodo di rendiconto è:
 
 - a. in caso di regolare eccedenza dell’imposta precedente, il mese civile;
-- b. in caso di cifra d’affari non superiore a 5 005 000 franchi annui proveniente da prestazioni imponibili, l’anno civile.[^113]
+- b. in caso di cifra d’affari non superiore a 5 005 000 franchi annui proveniente da prestazioni imponibili, l’anno civile.[^114]
 
 <sup>2</sup> Su richiesta, l’AFC può autorizzare, in casi fondati, altri periodi di rendiconto e ne stabilisce le condizioni.
 
-###### Art. 35a[^114] Rendiconto annuale
+###### Art. 35a[^115] Rendiconto annuale
 
 <sup>1</sup> L’AFC può negare o revocare l’autorizzazione ad applicare il rendiconto annuale ai contribuenti che non adempiono gli obblighi di rendiconto e di pagamento o li adempiono soltanto in parte.
 
@@ -691,17 +691,17 @@ Su richiesta del contribuente il periodo di rendiconto è:
 
 <sup>2</sup> In caso di applicazione del metodo di rendiconto effettivo, il credito fiscale del corrispondente periodo di rendiconto si calcola deducendo l’imposta precedente dalla somma dell’imposta dovuta sulle prestazioni eseguite sul territorio svizzero, dell’imposta sull’acquisto (art. 45) e dell’imposta sull’importazione dichiarata secondo la procedura di riporto del pagamento (art. 63).
 
-###### Art. 37 Allestimento del rendiconto secondo i metodi delle aliquote saldo e delle aliquote forfetarie[^115]
+###### Art. 37 Allestimento del rendiconto secondo i metodi delle aliquote saldo e delle aliquote forfetarie[^116]
 
-<sup>1</sup> Il contribuente che realizza una cifra d’affari annua proveniente da prestazioni imponibili pari o inferiore a 5 024 000 franchi e che deve pagare nel medesimo periodo imposte pari o inferiori a 108 000 franchi, calcolate in base all’aliquota saldo determinante nei suoi confronti, può allestire il rendiconto secondo il metodo delle aliquote saldo.[^116]
+<sup>1</sup> Il contribuente che realizza una cifra d’affari annua proveniente da prestazioni imponibili pari o inferiore a 5 024 000 franchi e che deve pagare nel medesimo periodo imposte pari o inferiori a 108 000 franchi, calcolate in base all’aliquota saldo determinante nei suoi confronti, può allestire il rendiconto secondo il metodo delle aliquote saldo.[^117]
 
 <sup>2</sup> In caso di applicazione del metodo delle aliquote saldo, il credito fiscale è stabilito moltiplicando il totale di tutte le controprestazioni imponibili realizzate in un periodo di rendiconto, comprese le imposte, per l’aliquota saldo autorizzata dall’AFC.
 
-<sup>3</sup> Le aliquote saldo tengono conto della quota dell’imposta precedente usuale per il settore. Sono fissate dall’AFC previa consultazione delle associazioni dei settori interessati.[^117]
+<sup>3</sup> Le aliquote saldo tengono conto della quota dell’imposta precedente usuale per il settore. Sono fissate dall’AFC previa consultazione delle associazioni dei settori interessati.[^118]
 
 <sup>4</sup> Il contribuente che intende allestire il suo rendiconto applicando il metodo delle aliquote saldo deve farne richiesta all’AFC e applicare tale metodo durante almeno un periodo fiscale. Se sceglie il metodo di rendiconto effettivo, il contribuente può passare al metodo delle aliquote saldo soltanto dopo tre anni. La modifica del metodo di rendiconto può essere effettuata soltanto all’inizio di un periodo fiscale.
 
-<sup>5</sup> Le collettività pubbliche e le istituzioni affini, segnatamente le cliniche e le scuole private o le imprese di trasporto concessionarie nonché le associazioni e le fondazioni, possono applicare il metodo delle aliquote forfetarie.[^118] Il Consiglio federale disciplina i dettagli.
+<sup>5</sup> Le collettività pubbliche e le istituzioni affini, segnatamente le cliniche e le scuole private o le imprese di trasporto concessionarie nonché le associazioni e le fondazioni, possono applicare il metodo delle aliquote forfetarie.[^119] Il Consiglio federale disciplina i dettagli.
 
 ###### Art. 38 Procedura di notifica
 
@@ -709,8 +709,8 @@ Su richiesta del contribuente il periodo di rendiconto è:
 
 Se l’imposta calcolata sul prezzo di alienazione secondo l’aliquota legale supera 10 000 franchi o l’alienazione è effettuata a favore di una persona strettamente vincolata, il contribuente deve adempiere il suo obbligo di rendiconto e di pagamento dell’imposta mediante notifica:
 
-- a.[^119] in caso di ristrutturazioni conformemente agli articoli 19 o 61 LIFD[^120];
-- b.[^121] in caso di altri trasferimenti di un patrimonio o di una parte di esso a un altro contribuente nell’ambito di una costituzione, di una liquidazione, di una ristrutturazione, di un’alienazione di un’attività commerciale o di un negozio giuridico disciplinato dalla legge del 3 ottobre 2003[^122] sulla fusione.
+- a.[^120] in caso di ristrutturazioni conformemente agli articoli 19 o 61 LIFD[^121];
+- b.[^122] in caso di altri trasferimenti di un patrimonio o di una parte di esso a un altro contribuente nell’ambito di una costituzione, di una liquidazione, di una ristrutturazione, di un’alienazione di un’attività commerciale o di un negozio giuridico disciplinato dalla legge del 3 ottobre 2003[^123] sulla fusione.
 
 <sup>2</sup> Il Consiglio federale può stabilire in quali altri casi va applicata o può essere applicata la procedura di notifica.
 
@@ -749,7 +749,7 @@ In caso di rendiconto allestito secondo le controprestazioni convenute, il dirit
 
 <sup>2</sup> In caso di rendiconto allestito secondo le controprestazioni ricevute, il diritto alla deduzione dell’imposta precedente sorge al momento del pagamento. Il debito fiscale sorge con l’incasso della controprestazione.
 
-<sup>3</sup> Per l’imposta sull’acquisto, il diritto alla deduzione dell’imposta precedente sorge al momento del rendiconto di tale imposta (art. 48).[^123]
+<sup>3</sup> Per l’imposta sull’acquisto, il diritto alla deduzione dell’imposta precedente sorge al momento del rendiconto di tale imposta (art. 48).[^124]
 
 <sup>4</sup> Per l’imposta sull’importazione, il diritto alla deduzione dell’imposta precedente sorge alla fine del periodo di rendiconto in cui è stata fissata tale imposta.
 
@@ -763,11 +763,11 @@ In caso di rendiconto allestito secondo le controprestazioni convenute, il dirit
 
 <sup>1</sup> Il diritto di tassazione si prescrive in cinque anni dalla fine del periodo fiscale in cui è sorto il credito fiscale.
 
-<sup>2</sup> La prescrizione è interrotta mediante una dichiarazione scritta ricettizia volta a determinare o correggere il credito fiscale, mediante una decisione, una decisione su reclamo o una sentenza. L’annuncio di un controllo secondo l’articolo 78 capoverso 3 o l’inizio di un controllo non annunciato comporta una corrispondente interruzione della prescrizione.[^124]
+<sup>2</sup> La prescrizione è interrotta mediante una dichiarazione scritta ricettizia volta a determinare o correggere il credito fiscale, mediante una decisione, una decisione su reclamo o una sentenza. L’annuncio di un controllo secondo l’articolo 78 capoverso 3 o l’inizio di un controllo non annunciato comporta una corrispondente interruzione della prescrizione.[^125]
 
 <sup>3</sup> Se la prescrizione è interrotta dall’AFC o da un’autorità di ricorso, il termine di prescrizione decorre nuovamente. Il nuovo termine di prescrizione è di due anni.
 
-<sup>4</sup> La prescrizione è sospesa finché per il periodo fiscale interessato è in corso un procedimento penale in materia fiscale secondo la presente legge, purché lo stesso sia stato annunciato al debitore (art. 104 cpv. 4).[^125]
+<sup>4</sup> La prescrizione è sospesa finché per il periodo fiscale interessato è in corso un procedimento penale in materia fiscale secondo la presente legge, purché lo stesso sia stato annunciato al debitore (art. 104 cpv. 4).[^126]
 
 <sup>5</sup> Interruzione e sospensione hanno effetto nei confronti di tutti i debitori.
 
@@ -789,7 +789,7 @@ Il credito fiscale passa in giudicato mediante:
 
 <sup>1</sup> Il contribuente può cedere o costituire in pegno il suo credito fiscale conformemente alle norme del diritto civile.
 
-<sup>2</sup> La cessione o la costituzione in pegno del credito fiscale lascia impregiudicati i diritti dell’AFC, segnatamente le sue eccezioni e le misure a garanzia dell’imposta.[^126]
+<sup>2</sup> La cessione o la costituzione in pegno del credito fiscale lascia impregiudicati i diritti dell’AFC, segnatamente le sue eccezioni e le misure a garanzia dell’imposta.[^127]
 
 # Titolo terzo: Imposta sull’acquisto
 
@@ -799,20 +799,20 @@ Il credito fiscale passa in giudicato mediante:
 
 Soggiacciono all’imposta sull’acquisto:
 
-- a.[^127] prestazioni di servizi che, secondo l’articolo 8 capoverso 1, vengono eseguite sul territorio svizzero da imprese con sede all’estero non iscritte nel registro dei contribuenti, fatta eccezione per le prestazioni di servizi in materia d’informatica o di telecomunicazioni a destinatari non contribuenti;
+- a.[^128] prestazioni di servizi che, secondo l’articolo 8 capoverso 1, vengono eseguite sul territorio svizzero da imprese con sede all’estero non iscritte nel registro dei contribuenti, fatta eccezione per le prestazioni di servizi in materia d’informatica o di telecomunicazioni a destinatari non contribuenti;
 - b. l’importazione di supporti di dati senza valore di mercato con le prestazioni di servizi e i diritti ivi contenuti (art. 52 cpv. 2);
-- c.[^128] la fornitura di beni immobili sul territorio svizzero che non soggiace all’imposta sull’importazione ed è effettuata da imprese con sede all’estero non iscritte nel registro dei contribuenti, fatta eccezione per la messa a disposizione di tali beni per l’uso o il godimento;
-- d.[^129] la fornitura di energia elettrica in condotte, di gas mediante la rete di distribuzione del gas naturale e di teleriscaldamento da parte di imprese con sede all’estero a contribuenti in territorio svizzero;
-- e.[^130] il trasferimento, da parte di imprese con sede, domicilio o stabilimento d’impresa all’estero o sul territorio svizzero, di diritti di emissione, certificati e attestati di riduzione delle emissioni, garanzie di origine dell’elettricità e di diritti, attestati e certificati analoghi, sempre che tale trasferimento non sia escluso dall’imposta sulle prestazioni eseguite sul territorio svizzero secondo l’articolo 21 capoverso 2 numero 19 lettera e.
+- c.[^129] la fornitura di beni immobili sul territorio svizzero che non soggiace all’imposta sull’importazione ed è effettuata da imprese con sede all’estero non iscritte nel registro dei contribuenti, fatta eccezione per la messa a disposizione di tali beni per l’uso o il godimento;
+- d.[^130] la fornitura di energia elettrica in condotte, di gas mediante la rete di distribuzione del gas naturale e di teleriscaldamento da parte di imprese con sede all’estero a contribuenti in territorio svizzero;
+- e.[^131] il trasferimento, da parte di imprese con sede, domicilio o stabilimento d’impresa all’estero o sul territorio svizzero, di diritti di emissione, certificati e attestati di riduzione delle emissioni, garanzie di origine dell’elettricità e di diritti, attestati e certificati analoghi, sempre che tale trasferimento non sia escluso dall’imposta sulle prestazioni eseguite sul territorio svizzero secondo l’articolo 21 capoverso 2 numero 19 lettera e.
 
 <sup>2</sup>
 
-È assoggettato all’imposta per le prestazioni di cui al capoverso 1 il destinatario delle stesse, sempre che:[^131]
+È assoggettato all’imposta per le prestazioni di cui al capoverso 1 il destinatario delle stesse, sempre che:[^132]
 
 - a. sia assoggettato all’imposta ai sensi dell’articolo 10; o
-- b.[^132] acquisti nell’anno civile simili prestazioni per più di 10 000 franchi.
+- b.[^133] acquisti nell’anno civile simili prestazioni per più di 10 000 franchi.
 
-###### Art. 45a[^133] Prestazioni che non soggiacciono all’imposta sull’acquisto
+###### Art. 45a[^134] Prestazioni che non soggiacciono all’imposta sull’acquisto
 
 Non soggiacciono all’imposta sull’acquisto le prestazioni escluse dall’imposta sulle prestazioni eseguite sul territorio svizzero secondo l’articolo 21 o esenti dall’imposta sulle prestazioni eseguite sul territorio svizzero secondo l’articolo 23.
 
@@ -849,17 +849,17 @@ La legislazione doganale è applicabile all’imposta sull’importazione di ben
 
 ###### Art. 51 Assoggettamento
 
-<sup>1</sup> È assoggettato all’imposta chi è debitore doganale secondo l’articolo 70 capoversi 2 e 3 LD[^134].
+<sup>1</sup> È assoggettato all’imposta chi è debitore doganale secondo l’articolo 70 capoversi 2 e 3 LD[^135].
 
 <sup>2</sup>
 
 La responsabilità solidale secondo l’articolo 70 capoverso 3 LD delle persone che allestiscono a titolo professionale dichiarazioni doganali (art. 109 LD) decade se:
 
 - a. l’importatore ha diritto alla deduzione dell’imposta precedente (art. 28);
-- b.[^135] il debito fiscale è addebitato all’importatore sul conto della procedura accentrata di conteggio dell’UDSC[^136] (PCD); e
+- b.[^136] il debito fiscale è addebitato all’importatore sul conto della procedura accentrata di conteggio dell’UDSC[^137] (PCD); e
 - c. l’importatore ha conferito un mandato di rappresentanza diretta alla persona che allestisce a titolo professionale dichiarazioni doganali.
 
-<sup>3</sup> L’UDSC può esigere dalla persona che allestisce a titolo professionale dichiarazioni doganali la prova del suo potere di rappresentanza.[^137]
+<sup>3</sup> L’UDSC può esigere dalla persona che allestisce a titolo professionale dichiarazioni doganali la prova del suo potere di rappresentanza.[^138]
 
 ###### Art. 52 Oggetto dell’imposta
 
@@ -868,9 +868,9 @@ La responsabilità solidale secondo l’articolo 70 capoverso 3 LD delle persone
 Soggiacciono all’imposta:
 
 - a. l’importazione di beni, compresi le prestazioni di servizi e i diritti ivi contenuti;
-- b. l’immissione in libera pratica di beni secondo l’articolo 17 capoverso 1<sup>bis</sup> LD[^138] da parte di viaggiatori in provenienza dall’estero nel traffico aereo.[^139]
+- b. l’immissione in libera pratica di beni secondo l’articolo 17 capoverso 1<sup>bis</sup> LD[^139] da parte di viaggiatori in provenienza dall’estero nel traffico aereo.[^140]
 
-<sup>2</sup> Se al momento dell’importazione di supporti di dati non è possibile stabilirne il valore di mercato e se l’importazione non è esente da imposta secondo l’articolo 53, non è dovuta alcuna imposta sull’importazione e sono applicabili le disposizioni sull’imposta sull’acquisto (art. 45–49).[^140]
+<sup>2</sup> Se al momento dell’importazione di supporti di dati non è possibile stabilirne il valore di mercato e se l’importazione non è esente da imposta secondo l’articolo 53, non è dovuta alcuna imposta sull’importazione e sono applicabili le disposizioni sull’imposta sull’acquisto (art. 45–49).[^141]
 
 <sup>3</sup> Nel caso di una pluralità di prestazioni si applicano le disposizioni dell’articolo 19.
 
@@ -883,32 +883,32 @@ Soggiacciono all’imposta:
 - a. beni in piccole quantità, di valore minimo o il cui ammontare d’imposta è irrilevante; il DFF emana disposizioni più dettagliate;
 - b. organi umani da parte di istituzioni riconosciute a livello medico e da ospedali, nonché sangue umano intero da parte di titolari dell’apposita licenza;
 - c. opere d’arte create personalmente da pittori e scultori e importate sul territorio svizzero dagli stessi o su loro ordine, fatto salvo l’articolo 54 capoverso 1 lettera c;
-- d. beni ammessi in franchigia doganale in virtù dell’articolo 8 capoverso 2 lettere b–d, g nonché i–l LD[^141];
+- d. beni ammessi in franchigia doganale in virtù dell’articolo 8 capoverso 2 lettere b–d, g nonché i–l LD[^142];
 - e. beni secondo l’articolo 23 capoverso 2 numero 8 importati da un’impresa di trasporto aereo ai sensi dell’articolo 23 capoverso 2 numero 8 nell’ambito di una fornitura o introdotti sul territorio svizzero da una tale impresa, purché la stessa abbia acquistato i beni nell’ambito di una fornitura prima dell’importazione e li utilizzi dopo l’importazione per proprie attività imprenditoriali che danno diritto alla deduzione dell’imposta precedente (art. 28);
 - f. beni sottoposti al regime d’esportazione (art. 61 LD) e rispediti intatti al mittente sul territorio svizzero, purché non siano stati esentati dall’imposta per effetto dell’esportazione; se l’imposta è rilevante, l’esenzione avviene per via di restituzione; le disposizioni dell’articolo 59 sono applicabili per analogia;
-- g.[^142] energia elettrica in condotte, gas mediante la rete di distribuzione del gas naturale e teleriscaldamento;
+- g.[^143] energia elettrica in condotte, gas mediante la rete di distribuzione del gas naturale e teleriscaldamento;
 - h. beni dichiarati esenti da imposta in trattati internazionali;
 - i. beni importati sul territorio svizzero in ammissione temporanea secondo gli articoli 9 e 58 LD o per il perfezionamento attivo secondo gli articoli 12 e 59 LD nel regime con diritto alla restituzione, fatto salvo l’articolo 54 capoverso 1 lettera d;
-- j.[^143] beni importati temporaneamente sul territorio svizzero da una persona registrata quale contribuente sul territorio svizzero per perfezionamento a cottimo nell’ambito di un contratto d’appalto e sottoposti al regime del perfezionamento attivo con obbligo di pagamento condizionato (regime di non riscossione; art. 12 e 59 LD);
-- k.[^144] beni esportati dal territorio svizzero in ammissione temporanea secondo gli articoli 9 e 58 LD o per perfezionamento passivo a cottimo nell’ambito di un contratto d’appalto secondo gli articoli 13 e 60 LD e rispediti al mittente in territorio svizzero, fatto salvo l’articolo 54 capoverso 1 lettera e;
-- l.[^145] beni trasferiti all’estero secondo il regime d’esportazione (art. 61 LD) per perfezionamento a cottimo nell’ambito di un contratto d’appalto e rispediti al mittente in territorio svizzero, fatto salvo l’articolo 54 capoverso 1 lettera f;
-- m.[^146] oro e leghe d’oro secondo l’articolo 23 capoverso 2 numero 12.
+- j.[^144] beni importati temporaneamente sul territorio svizzero da una persona registrata quale contribuente sul territorio svizzero per perfezionamento a cottimo nell’ambito di un contratto d’appalto e sottoposti al regime del perfezionamento attivo con obbligo di pagamento condizionato (regime di non riscossione; art. 12 e 59 LD);
+- k.[^145] beni esportati dal territorio svizzero in ammissione temporanea secondo gli articoli 9 e 58 LD o per perfezionamento passivo a cottimo nell’ambito di un contratto d’appalto secondo gli articoli 13 e 60 LD e rispediti al mittente in territorio svizzero, fatto salvo l’articolo 54 capoverso 1 lettera e;
+- l.[^146] beni trasferiti all’estero secondo il regime d’esportazione (art. 61 LD) per perfezionamento a cottimo nell’ambito di un contratto d’appalto e rispediti al mittente in territorio svizzero, fatto salvo l’articolo 54 capoverso 1 lettera f;
+- m.[^147] oro e leghe d’oro secondo l’articolo 23 capoverso 2 numero 12.
 
 <sup>2</sup> Il Consiglio federale può esentare dall’imposta sull’importazione i beni che ha dichiarato esenti da dazio conformemente all’articolo 8 capoverso 2 lettera a LD.
 
-###### Art. 54 Base di calcolo[^147]
+###### Art. 54 Base di calcolo[^148]
 
 <sup>1</sup>
 
 L’imposta è calcolata:
 
 - a. sulla controprestazione, se i beni sono importati in adempimento di un contratto di vendita o di commissione;
-- b. sulla controprestazione di forniture o lavori ai sensi dell’articolo 3 lettera d numero 2 eseguiti in virtù di un contratto d’appalto con beni immessi in libera pratica secondo il diritto doganale (art. 48 LD[^148]) da una persona non registrata come contribuente sul territorio svizzero;
+- b. sulla controprestazione di forniture o lavori ai sensi dell’articolo 3 lettera d numero 2 eseguiti in virtù di un contratto d’appalto con beni immessi in libera pratica secondo il diritto doganale (art. 48 LD[^149]) da una persona non registrata come contribuente sul territorio svizzero;
 - c. sulla controprestazione di lavori commissionati da pittori e scultori ed eseguiti all’estero sulle loro opere d’arte (art. 3 lett. d n. 2), a condizione che le opere d’arte siano state importate sul territorio svizzero da loro stessi o su loro ordine;
 - d. sulla controprestazione per l’uso di beni che erano stati importati in ammissione temporanea secondo gli articoli 9 e 58 LD, purché l’imposta su tale controprestazione sia rilevante; se l’uso temporaneo è gratuito o se la controprestazione richiesta è ridotta, fa stato la controprestazione che sarebbe fatturata a un terzo indipendente;
-- e.[^149] sulla controprestazione di lavori eseguiti all’estero su beni (art. 3 lett. d n. 2) esportati in ammissione temporanea secondo gli articoli 9 e 58 LD o per perfezionamento passivo a cottimo nell’ambito di un contratto d’appalto secondo gli articoli 13 e 60 LD e rispediti al mittente in territorio svizzero;
-- f.[^150] sulla controprestazione di lavori eseguiti all’estero su beni (art. 3 lett. d n. 2) che sono stati trasferiti all’estero secondo il regime d’esportazione (art. 61 LD) per perfezionamento a cottimo nell’ambito di un contratto d’appalto e rispediti al mittente in territorio svizzero;
-- g.[^151] sul valore di mercato nei rimanenti casi; per valore di mercato s’intende tutto ciò che, allo stadio dell’importazione, un importatore dovrebbe pagare a un fornitore indipendente nel Paese di provenienza dei beni al momento della nascita del debito fiscale secondo l’articolo 56, in condizioni di libera concorrenza, per ottenere gli stessi beni.
+- e.[^150] sulla controprestazione di lavori eseguiti all’estero su beni (art. 3 lett. d n. 2) esportati in ammissione temporanea secondo gli articoli 9 e 58 LD o per perfezionamento passivo a cottimo nell’ambito di un contratto d’appalto secondo gli articoli 13 e 60 LD e rispediti al mittente in territorio svizzero;
+- f.[^151] sulla controprestazione di lavori eseguiti all’estero su beni (art. 3 lett. d n. 2) che sono stati trasferiti all’estero secondo il regime d’esportazione (art. 61 LD) per perfezionamento a cottimo nell’ambito di un contratto d’appalto e rispediti al mittente in territorio svizzero;
+- g.[^152] sul valore di mercato nei rimanenti casi; per valore di mercato s’intende tutto ciò che, allo stadio dell’importazione, un importatore dovrebbe pagare a un fornitore indipendente nel Paese di provenienza dei beni al momento della nascita del debito fiscale secondo l’articolo 56, in condizioni di libera concorrenza, per ottenere gli stessi beni.
 
 <sup>2</sup> Se il calcolo dell’imposta è stato effettuato sulla base della controprestazione, è determinante la controprestazione ai sensi dell’articolo 24 pagata o da pagare dall’importatore o da un terzo in sua vece, fatto salvo l’articolo 18 capoverso 2 lettera h. In caso di modifica successiva della controprestazione si applica per analogia l’articolo 41.
 
@@ -917,13 +917,13 @@ L’imposta è calcolata:
 Nella base di calcolo devono essere integrati, se non sono già compresi:
 
 - a. le imposte, i dazi e altre tasse dovuti fuori dal territorio svizzero e per l’importazione, tranne l’imposta sul valore aggiunto da riscuotere;
-- b.[^152] le spese di trasporto o di spedizione e di tutte le prestazioni connesse sino al luogo di destinazione in territorio svizzero, dove i beni devono essere trasportati al momento della nascita del debito fiscale secondo l’articolo 56; se questo luogo è sconosciuto, vale come luogo di destinazione quello in cui il bene viene scaricato sul territorio svizzero dopo la nascita del debito fiscale.
+- b.[^153] le spese di trasporto o di spedizione e di tutte le prestazioni connesse sino al luogo di destinazione in territorio svizzero, dove i beni devono essere trasportati al momento della nascita del debito fiscale secondo l’articolo 56; se questo luogo è sconosciuto, vale come luogo di destinazione quello in cui il bene viene scaricato sul territorio svizzero dopo la nascita del debito fiscale.
 
 <sup>4</sup> Se sussistono dubbi circa l’esattezza della dichiarazione doganale o mancano indicazioni del valore, l’UDSC può procedere alla stima della base di calcolo dell’imposta entro i limiti del suo potere d’apprezzamento.
 
 <sup>5</sup> Per la determinazione della base di calcolo dell’imposta, i prezzi o i valori in valuta estera devono essere convertiti in franchi svizzeri al corso del cambio (vendita) in borsa la vigilia della nascita del debito fiscale secondo l’articolo 56.
 
-###### Art. 55[^153] Aliquote d’imposta
+###### Art. 55[^154] Aliquote d’imposta
 
 <sup>1</sup> Fatto salvo il capoverso 2, l’imposta sull’importazione di beni ammonta al 8,1 per cento.
 
@@ -931,13 +931,13 @@ Nella base di calcolo devono essere integrati, se non sono già compresi:
 
 ###### Art. 56 Nascita, prescrizione e pagamento del debito fiscale
 
-<sup>1</sup> Il debito fiscale sorge simultaneamente all’obbligazione doganale (art. 69 LD[^154]).
+<sup>1</sup> Il debito fiscale sorge simultaneamente all’obbligazione doganale (art. 69 LD[^155]).
 
 <sup>2</sup> Il contribuente ai sensi dell’articolo 51 che paga il debito fiscale per il tramite della PCD può pagare l’imposta entro un termine di 60 giorni dall’emissione della fattura; fanno eccezione le importazioni nel traffico turistico dichiarate verbalmente per l’imposizione doganale.
 
 <sup>3</sup> Per quanto concerne la costituzione di garanzie possono essere consentite agevolazioni, purché la riscossione dell’imposta non venga pregiudicata.
 
-<sup>4</sup> Il debito fiscale si prescrive simultaneamente all’obbligazione doganale (art. 75 LD). La prescrizione è sospesa finché è in corso un procedimento penale in materia fiscale secondo la presente legge, purché lo stesso sia stato annunciato al debitore (art. 104 cpv. 4).[^155]
+<sup>4</sup> Il debito fiscale si prescrive simultaneamente all’obbligazione doganale (art. 75 LD). La prescrizione è sospesa finché è in corso un procedimento penale in materia fiscale secondo la presente legge, purché lo stesso sia stato annunciato al debitore (art. 104 cpv. 4).[^156]
 
 <sup>5</sup> Se il debito fiscale è modificato a causa di un adeguamento successivo della controprestazione, segnatamente a causa di modifiche contrattuali o di adeguamenti di prezzo operati tra imprese collegate in base a direttive riconosciute, l’imposta di cui è stato calcolato un importo insufficiente dev’essere annunciata all’UDSC entro 30 giorni da tale adeguamento. L’annuncio e la rettifica possono essere omessi se l’imposta da pagare successivamente può essere dedotta a titolo d’imposta precedente conformemente all’articolo 28.
 
@@ -961,20 +961,20 @@ L’interesse moratorio decorre:
 Non viene riscosso un interesse moratorio se:
 
 - a. il debito fiscale è stato garantito mediante depositi in contanti;
-- b. i beni immessi in libera pratica (art. 48 LD[^156]) sono dapprima stati tassati provvisoriamente (art. 39 LD) e, al momento dell’accettazione della dichiarazione doganale, l’importatore era registrato come contribuente sul territorio svizzero;
-- c.[^157]
+- b. i beni immessi in libera pratica (art. 48 LD[^157]) sono dapprima stati tassati provvisoriamente (art. 39 LD) e, al momento dell’accettazione della dichiarazione doganale, l’importatore era registrato come contribuente sul territorio svizzero;
+- c.[^158]
   i beni tassati con obbligo di pagamento condizionato (art. 49, 51 cpv. 2 lett. b, 58 e 59 LD) previa conclusione del regime doganale:
   - 1. sono riesportati, o
   - 2. sono assegnati a un altro regime doganale (art. 47 LD);
-- c<sup>bis</sup>.[^158] in caso di beni tassati con obbligo di pagamento condizionato, al momento dell’accettazione della dichiarazione doganale l’importatore era registrato come contribuente sul territorio svizzero;
-- d.[^159] ...
+- c<sup>bis</sup>.[^159] in caso di beni tassati con obbligo di pagamento condizionato, al momento dell’accettazione della dichiarazione doganale l’importatore era registrato come contribuente sul territorio svizzero;
+- d.[^160] ...
 - e. i beni devono essere dichiarati periodicamente nella procedura d’imposizione doganale (art. 42 cpv. 1 lett. c LD) o sono tassati successivamente in base a una procedura d’imposizione doganale semplificata (art. 42 cpv. 2 LD) e l’importatore al momento dell’importazione era registrato come contribuente sul territorio svizzero.
 
 ###### Art. 59 Diritto alla restituzione dell’imposta e prescrizione
 
 <sup>1</sup> Per le imposte riscosse in eccedenza o non dovute sussiste il diritto alla restituzione.
 
-<sup>2</sup> Non sono restituite le imposte riscosse in eccedenza, non dovute o non più dovute a causa dell’imposizione dei beni secondo gli articoli 34 e 51 capoverso 3 LD[^160] o a causa della loro riesportazione secondo gli articoli 49 capoverso 4, 51 capoverso 3, 58 capoverso 3 e 59 capoverso 4 LD, quando l’importatore è registrato come contribuente sul territorio svizzero e può dedurre l’imposta da versare o versata all’UDSC a titolo d’imposta precedente secondo l’articolo 28.
+<sup>2</sup> Non sono restituite le imposte riscosse in eccedenza, non dovute o non più dovute a causa dell’imposizione dei beni secondo gli articoli 34 e 51 capoverso 3 LD[^161] o a causa della loro riesportazione secondo gli articoli 49 capoverso 4, 51 capoverso 3, 58 capoverso 3 e 59 capoverso 4 LD, quando l’importatore è registrato come contribuente sul territorio svizzero e può dedurre l’imposta da versare o versata all’UDSC a titolo d’imposta precedente secondo l’articolo 28.
 
 <sup>3</sup> Tale diritto si prescrive in cinque anni dalla fine dell’anno civile in cui è sorto.
 
@@ -1002,7 +1002,7 @@ L’imposta è restituita soltanto se:
 
 <sup>3</sup> In determinati casi la restituzione può essere fatta dipendere da una regolare dichiarazione fatta nel Paese d’importazione.
 
-<sup>4</sup> Le richieste di restituzione devono essere presentate al momento della dichiarazione per il regime d’esportazione. Richieste successive di restituzione possono essere prese in considerazione se sono presentate per scritto all’UDSC entro 60 giorni dall’emissione del documento d’esportazione con il quale i beni sono stati sottoposti al regime d’esportazione (art. 61 LD[^161]).
+<sup>4</sup> Le richieste di restituzione devono essere presentate al momento della dichiarazione per il regime d’esportazione. Richieste successive di restituzione possono essere prese in considerazione se sono presentate per scritto all’UDSC entro 60 giorni dall’emissione del documento d’esportazione con il quale i beni sono stati sottoposti al regime d’esportazione (art. 61 LD[^162]).
 
 ###### Art. 61 Interesse rimuneratorio
 
@@ -1012,14 +1012,14 @@ Finché non ha luogo il pagamento è versato un interesse rimuneratorio:
 
 - a. in caso di restituzione di un’imposta riscossa in eccedenza o di un’imposta non dovuta secondo l’articolo 59, a partire dal 61° giorno dalla ricezione della richiesta scritta da parte dell’UDSC;
 - b. in caso di restituzione dell’imposta a causa di riesportazione secondo l’articolo 60, a partire dal 61° giorno dal ricevimento della richiesta da parte dell’UDSC;
-- c. in caso di regime con obbligo di pagamento condizionato (art. 49, 51, 58 e 59 LD[^162]), a partire dal 61° giorno dalla conclusione regolamentare della procedura.
+- c. in caso di regime con obbligo di pagamento condizionato (art. 49, 51, 58 e 59 LD[^163]), a partire dal 61° giorno dalla conclusione regolamentare della procedura.
 
 <sup>2</sup>
 
 Il termine di 60 giorni senza interessi decorre soltanto quando:
 
 - a. tutti i documenti necessari all’accertamento della fattispecie e alla valutazione della richiesta sono giunti all’UDSC;
-- b.[^163] il ricorso contro la decisione d’imposizione soddisfa i requisiti di cui all’articolo 52 della legge federale del 20 dicembre 1968[^164] sulla procedura amministrativa (PA);
+- b.[^164] il ricorso contro la decisione d’imposizione soddisfa i requisiti di cui all’articolo 52 della legge federale del 20 dicembre 1968[^165] sulla procedura amministrativa (PA);
 - c. le basi per il calcolo dell’imposta sulla controprestazione secondo l’articolo 54 capoverso 1 lettera d sono note all’UDSC.
 
 <sup>3</sup> Non è versato un interesse rimuneratorio in caso di condono dell’imposta secondo l’articolo 64.
@@ -1037,7 +1037,7 @@ Il termine di 60 giorni senza interessi decorre soltanto quando:
 I seguenti contribuenti possono dichiarare l’imposta dovuta sull’importazione di beni nel rendiconto d’imposta periodico che trasmettono all’AFC anziché versarla all’UDSC (procedura di riporto del pagamento):
 
 - a. gli importatori registrati presso l’AFC che allestiscono il rendiconto secondo il metodo effettivo, purché importino ed esportino regolarmente beni e da ciò risultino regolarmente importanti eccedenze di imposta precedente;
-- b. i fornitori di prestazioni secondo l’articolo 20*a* iscritti nel registro dei contribuenti, se non è stata ordinata nei loro confronti alcuna misura amministrativa di cui all’articolo 79*a*.[^165]
+- b. i fornitori di prestazioni secondo l’articolo 20*a* iscritti nel registro dei contribuenti, se non è stata ordinata nei loro confronti alcuna misura amministrativa di cui all’articolo 79*a*.[^166]
 
 <sup>2</sup> Se i beni importati con la procedura di riporto di pagamento dell’imposta sono ulteriormente lavorati o trasformati in territorio svizzero, l’AFC può autorizzare i contribuenti a fornire detti beni lavorati o trasformati ad altri contribuenti senza calcolare l’imposta.
 
@@ -1049,7 +1049,7 @@ I seguenti contribuenti possono dichiarare l’imposta dovuta sull’importazion
 
 L’imposta sull’importazione può essere condonata in tutto o in parte se:
 
-- a. beni sotto la custodia dell’UDSC o in regime di transito (art. 49 LD[^166]), di deposito doganale (art. 50–57 LD), di ammissione temporanea (art. 58 LD) o di perfezionamento attivo (art. 59 LD) sono totalmente o parzialmente distrutti per caso fortuito, per forza maggiore o con il consenso delle autorità;
+- a. beni sotto la custodia dell’UDSC o in regime di transito (art. 49 LD[^167]), di deposito doganale (art. 50–57 LD), di ammissione temporanea (art. 58 LD) o di perfezionamento attivo (art. 59 LD) sono totalmente o parzialmente distrutti per caso fortuito, per forza maggiore o con il consenso delle autorità;
 - b. beni in libera pratica doganale sono totalmente o parzialmente distrutti oppure riesportati dal territorio svizzero in virtù di una decisione dell’autorità;
 - c. date le circostanze particolari, una riscossione posticipata ai sensi dell’articolo 85 LD graverebbe in modo sproporzionato il debitore secondo l’articolo 51;
 - d. l’incaricato della dichiarazione doganale (p. es. lo spedizioniere) non può trasferire l’imposta a causa dell’insolvibilità dell’importatore e, al momento dell’accettazione della dichiarazione doganale, l’importatore era registrato come contribuente sul territorio svizzero; l’insolvibilità dell’importatore è data quando la riscossione da parte dell’incaricato appare seriamente messa in pericolo.
@@ -1063,11 +1063,11 @@ Il termine per la presentazione di una domanda è:
 - a. in caso di imposizione con debito fiscale non subordinato a condizioni, di un anno dal rilascio del documento d’importazione con il quale l’imposta sull’importazione è stata determinata;
 - b. in caso di imposizione con debito fiscale subordinato a condizioni, di un anno dalla conclusione del regime doganale scelto.
 
-# Titolo quinto: Procedura applicabile all’imposta sulle operazioni eseguite sul territorio svizzero e all’imposta sull’acquisto[^167]
+# Titolo quinto: Procedura applicabile all’imposta sulle operazioni eseguite sul territorio svizzero e all’imposta sull’acquisto[^168]
 
 ## Capitolo 1: Disposizioni procedurali generali
 
-###### Art. 65 Principi[^168]
+###### Art. 65 Principi[^169]
 
 <sup>1</sup> L’AFC è competente per la determinazione e la riscossione dell’imposta sulle prestazioni eseguite sul territorio svizzero e dell’imposta sull’acquisto.
 
@@ -1079,7 +1079,7 @@ Il termine per la presentazione di una domanda è:
 
 <sup>5</sup> L’onere amministrativo che la riscossione dell’imposta comporta per il contribuente non può eccedere quanto assolutamente necessario per l’applicazione della presente legge.
 
-###### Art. 65a[^169] Procedure elettroniche
+###### Art. 65a[^170] Procedure elettroniche
 
 <sup>1</sup> Il Consiglio federale può prescrivere lo svolgimento per via elettronica delle procedure previste dalla presente legge. Ne disciplina le modalità.
 
@@ -1091,7 +1091,7 @@ Il termine per la presentazione di una domanda è:
 
 ###### Art. 66 Annuncio di inizio e di fine dell’assoggettamento
 
-<sup>1</sup> Chi diventa contribuente ai sensi dell’articolo 10 deve annunciarsi spontaneamente per scritto all’AFC entro 30 giorni dall’inizio dell’assoggettamento. Questa gli assegna un numero non trasferibile ai sensi della legge federale del 18 giugno 2010[^170] sul numero d’identificazione delle imprese, che viene registrato.[^171]
+<sup>1</sup> Chi diventa contribuente ai sensi dell’articolo 10 deve annunciarsi spontaneamente per scritto all’AFC entro 30 giorni dall’inizio dell’assoggettamento. Questa gli assegna un numero non trasferibile ai sensi della legge federale del 18 giugno 2010[^171] sul numero d’identificazione delle imprese, che viene registrato.[^172]
 
 <sup>2</sup> Quando l’assoggettamento termina conformemente all’articolo 14 capoverso 2, il contribuente deve annunciarlo per scritto all’AFC entro 30 giorni dalla cessazione dell’attività imprenditoriale, ma al più tardi alla fine della procedura di liquidazione.
 
@@ -1099,9 +1099,9 @@ Il termine per la presentazione di una domanda è:
 
 ###### Art. 67 Rappresentanza fiscale
 
-<sup>1</sup> I contribuenti senza domicilio o sede sociale sul territorio svizzero devono designare, per l’adempimento dei loro obblighi procedurali, un rappresentante con domicilio o sede sociale in Svizzera.[^172]
+<sup>1</sup> I contribuenti senza domicilio o sede sociale sul territorio svizzero devono designare, per l’adempimento dei loro obblighi procedurali, un rappresentante con domicilio o sede sociale in Svizzera.[^173]
 
-<sup>1bis</sup> L’AFC può rinunciare a richiedere la designazione di un rappresentante secondo il capoverso 1 se l’adempimento degli obblighi procedurali da parte del contribuente e la rapida esecuzione della presente legge sono comunque garantiti; sono fatte salve le disposizioni di leggi speciali.[^173]
+<sup>1bis</sup> L’AFC può rinunciare a richiedere la designazione di un rappresentante secondo il capoverso 1 se l’adempimento degli obblighi procedurali da parte del contribuente e la rapida esecuzione della presente legge sono comunque garantiti; sono fatte salve le disposizioni di leggi speciali.[^174]
 
 <sup>2</sup> In caso di imposizione di gruppo (art. 13), il gruppo d’imposizione deve designare, per l’adempimento dei suoi obblighi procedurali, un rappresentante con domicilio o sede sociale in Svizzera.
 
@@ -1121,7 +1121,7 @@ L’AFC informa entro un congruo termine il contribuente che chiede per scritto 
 
 <sup>1</sup> Il contribuente deve tenere i suoi libri contabili e i pertinenti documenti secondo i principi del diritto commerciale. L’AFC può eccezionalmente prescrivere obblighi più estesi di quelli previsti dal diritto commerciale se ciò è indispensabile alla corretta riscossione dell’IVA.
 
-<sup>2</sup> Il contribuente deve conservare debitamente i suoi libri contabili, i giustificativi, le carte d’affari e altri documenti sino alla scadenza del termine assoluto di prescrizione del credito fiscale (art. 42 cpv. 6). È fatto salvo l’articolo 958*f* del Codice delle obbligazioni[^174].[^175]
+<sup>2</sup> Il contribuente deve conservare debitamente i suoi libri contabili, i giustificativi, le carte d’affari e altri documenti sino alla scadenza del termine assoluto di prescrizione del credito fiscale (art. 42 cpv. 6). È fatto salvo l’articolo 958*f* del Codice delle obbligazioni[^175].[^176]
 
 <sup>3</sup> I documenti commerciali necessari per il calcolo dello sgravio fiscale successivo e del consumo proprio di beni immobili devono essere conservati per 20 anni (art. 31 cpv. 3 e 32 cpv. 2).
 
@@ -1162,13 +1162,13 @@ Sono terzi tenuti a fornire informazioni coloro che:
 - b. sono responsabili solidalmente con il contribuente o, in sua vece, del pagamento dell’imposta;
 - c. ricevono o hanno fornito prestazioni;
 - d. detengono una partecipazione importante in una società sottoposta all’imposizione di gruppo;
-- e.[^176] attraverso una piattaforma elettronica mettono in contatto fornitori e destinatari di prestazioni.
+- e.[^177] attraverso una piattaforma elettronica mettono in contatto fornitori e destinatari di prestazioni.
 
 <sup>3</sup> È fatto salvo il segreto professionale tutelato dalla legge.
 
 ## Capitolo 4: Diritti e doveri delle autorità
 
-### Sezione 1: Segreto e assistenza amministrativa[^177]
+### Sezione 1: Segreto e assistenza amministrativa[^178]
 
 ###### Art. 74 Segreto
 
@@ -1181,49 +1181,49 @@ L’obbligo del segreto non è dato:
 - a. in caso di assistenza amministrativa conformemente all’articolo 75 e di obbligo di denunciare gli atti punibili;
 - b. nei confronti di organi giudiziari o amministrativi, se l’autorità incaricata dell’esecuzione della presente legge è stata autorizzata dal DFF a rilasciare informazioni;
 - c. in casi specifici, nei confronti delle autorità incaricate della procedura d’esecuzione e di fallimento o in caso di denuncia di reati in materia di esecuzione e fallimento a danno dell’AFC;
-- d.[^178] per le seguenti informazioni contenute nel registro dei contribuenti: numero con cui la persona è iscritta, indirizzo e attività economica, nonché inizio e fine dell’assoggettamento;
-- e.[^179] nel caso delle misure di cui all’articolo 79*a*.
+- d.[^179] per le seguenti informazioni contenute nel registro dei contribuenti: numero con cui la persona è iscritta, indirizzo e attività economica, nonché inizio e fine dell’assoggettamento;
+- e.[^180] nel caso delle misure di cui all’articolo 79*a*.
 
 ###### Art. 75 Assistenza amministrativa
 
 <sup>1</sup> Le autorità fiscali della Confederazione, dei Cantoni, distretti, circoli e Comuni si prestano reciproca assistenza nello svolgimento dei loro compiti; esse devono, a titolo gratuito, farsi le notificazioni opportune, comunicarsi le informazioni necessarie e concedersi la consultazione degli atti ufficiali.
 
-<sup>2</sup> Le autorità amministrative della Confederazione, gli stabilimenti e le aziende federali autonomi, nonché tutte le altre autorità dei Cantoni, distretti, circoli e Comuni non menzionate nel capoverso 1 hanno l’obbligo di fornire informazioni all’AFC se le informazioni richieste possono essere rilevanti per l’esecuzione della presente legge, per la riscossione dell’imposta secondo la presente legge e per la riscossione del canone per le imprese secondo la legge federale del 24 marzo 2006[^180] sulla radiotelevisione; tali informazioni devono essere fornite gratuitamente. Su richiesta, occorre fornire gratuitamente i documenti all’AFC.[^181]
+<sup>2</sup> Le autorità amministrative della Confederazione, gli stabilimenti e le aziende federali autonomi, nonché tutte le altre autorità dei Cantoni, distretti, circoli e Comuni non menzionate nel capoverso 1 hanno l’obbligo di fornire informazioni all’AFC se le informazioni richieste possono essere rilevanti per l’esecuzione della presente legge, per la riscossione dell’imposta secondo la presente legge e per la riscossione del canone per le imprese secondo la legge federale del 24 marzo 2006[^181] sulla radiotelevisione; tali informazioni devono essere fornite gratuitamente. Su richiesta, occorre fornire gratuitamente i documenti all’AFC.[^182]
 
 <sup>3</sup> Un’informazione può essere negata soltanto se sussistono interessi pubblici importanti oppure se l’informazione intralcerebbe in misura notevole lo svolgimento dei compiti dell’autorità sollecitata. Il segreto postale e delle telecomunicazioni deve essere tutelato.
 
-<sup>4</sup> Le controversie sull’obbligo delle autorità amministrative federali di fornire informazioni sono giudicate dal Consiglio federale. Le controversie sull’obbligo delle autorità dei Cantoni, distretti, circoli e Comuni di fornire informazioni sono giudicate dal Tribunale federale (art. 120 della LF del 17 giu. 2005[^182] sul Tribunale federale), sempre che il Governo cantonale abbia respinto la domanda d’informazioni.
+<sup>4</sup> Le controversie sull’obbligo delle autorità amministrative federali di fornire informazioni sono giudicate dal Consiglio federale. Le controversie sull’obbligo delle autorità dei Cantoni, distretti, circoli e Comuni di fornire informazioni sono giudicate dal Tribunale federale (art. 120 della LF del 17 giu. 2005[^183] sul Tribunale federale), sempre che il Governo cantonale abbia respinto la domanda d’informazioni.
 
 <sup>5</sup> Le organizzazioni alle quali sono affidati compiti di diritto pubblico hanno, nei limiti di questi compiti, lo stesso obbligo di fornire informazioni che incombe alle autorità; il capoverso 4 si applica per analogia.
 
-###### Art. 75a[^183] Assistenza amministrativa internazionale
+###### Art. 75a[^184] Assistenza amministrativa internazionale
 
 <sup>1</sup> Entro i limiti delle proprie competenze, l’AFC può concedere alle autorità estere, a loro richiesta, l’assistenza amministrativa necessaria all’esecuzione dei loro compiti, segnatamente per garantire l’applicazione conforme del diritto in materia di imposta sul valore aggiunto, nonché per prevenire, scoprire e perseguire infrazioni contro tale diritto, sempre che un trattato internazionale lo preveda.
 
-<sup>2</sup> Essa esegue l’assistenza amministrativa applicando per analogia gli articoli 115*a*–115*i* LD[^184].
+<sup>2</sup> Essa esegue l’assistenza amministrativa applicando per analogia gli articoli 115*a*–115*i* LD[^185].
 
-### Sezione 2: Protezione dei dati[^185]
+### Sezione 2: Protezione dei dati[^186]
 
-###### Art. 76[^186] Trattamento dei dati
+###### Art. 76[^187] Trattamento dei dati
 
-<sup>1</sup> Per l’adempimento dei suoi compiti legali, l’AFC è autorizzata a trattare dati personali degni di particolare protezione, compresi i dati concernenti sanzioni e procedimenti amministrativi e penali.[^187]
+<sup>1</sup> Per l’adempimento dei suoi compiti legali, l’AFC è autorizzata a trattare dati personali degni di particolare protezione, compresi i dati concernenti sanzioni e procedimenti amministrativi e penali.[^188]
 
-<sup>2</sup> ... [^188]
+<sup>2</sup> ... [^189]
 
 <sup>3</sup>
 
-Per l’adempimento dei compiti legali indicati qui appresso, l’AFC è inoltre autorizzata a effettuare profilazioni, incluse quelle a rischio elevato, ai sensi della legge federale del 25 settembre 2020[^189] sulla protezione dei dati:
+Per l’adempimento dei compiti legali indicati qui appresso, l’AFC è inoltre autorizzata a effettuare profilazioni, incluse quelle a rischio elevato, ai sensi della legge federale del 25 settembre 2020[^190] sulla protezione dei dati:
 
 - a. eseguire verifiche e controlli;
 - b. accertare l’assoggettamento fiscale;
 - c. riscuotere l’imposta sul valore aggiunto;
 - d. prevenire e perseguire reati;
 - e. eseguire analisi ed elaborare profili di rischio;
-- f. tenere statistiche.[^190]
+- f. tenere statistiche.[^191]
 
-###### Art. 76a[^191] Sistema d’informazione
+###### Art. 76a[^192] Sistema d’informazione
 
-<sup>1</sup> L’AFC gestisce un sistema d’informazione per trattare dati personali e dati personali degni di particolare protezione concernenti sanzioni e procedimenti amministrativi e penali.[^192]
+<sup>1</sup> L’AFC gestisce un sistema d’informazione per trattare dati personali e dati personali degni di particolare protezione concernenti sanzioni e procedimenti amministrativi e penali.[^193]
 
 <sup>2</sup>
 
@@ -1251,27 +1251,27 @@ Il sistema d’informazione può contenere i seguenti dati personali, compresi q
 - d. dati sulla situazione tributaria;
 - e. dati su debiti e cessioni di crediti;
 - f. dati su procedure di esecuzione, fallimento e sequestro;
-- g.[^193] ...
+- g.[^194] ...
 - h. dati sull’osservanza degli obblighi fiscali;
 - i. dati sul sospetto di infrazioni;
 - j. dati su reati, oggetti sequestrati e mezzi di prova;
 - k. dati su procedimenti amministrativi e penali nonché su procedure di assistenza amministrativa e giudiziaria.
 
-<sup>4</sup> Per l’adempimento dei suoi compiti di vigilanza l’Incaricato federale della protezione dei dati e della trasparenza ha accesso al sistema d’informazione dell’AFC.[^194]
+<sup>4</sup> Per l’adempimento dei suoi compiti di vigilanza l’Incaricato federale della protezione dei dati e della trasparenza ha accesso al sistema d’informazione dell’AFC.[^195]
 
-###### Art. 76b[^195] Comunicazione dei dati
+###### Art. 76b[^196] Comunicazione dei dati
 
-<sup>1</sup> In virtù dell’articolo 10 della legge del 28 giugno 1967[^196] sul Controllo delle finanze, per l’adempimento dei suoi compiti legali il Controllo federale delle finanze ha accesso al sistema d’informazione dell’AFC.
+<sup>1</sup> In virtù dell’articolo 10 della legge del 28 giugno 1967[^197] sul Controllo delle finanze, per l’adempimento dei suoi compiti legali il Controllo federale delle finanze ha accesso al sistema d’informazione dell’AFC.
 
-<sup>2</sup> L’AFC può comunicare o rendere accessibili mediante procedura di richiamo i dati personali tratti da una profilazione o da una profilazione a rischio elevato secondo l’articolo 76 capoverso 3 come pure i dati di cui all’articolo 76*a* capoverso 3 al personale dell’UDSC incaricato della determinazione e riscossione dell’imposta sul valore aggiunto e dell’esecuzione di procedimenti amministrativi e penali, sempre che questo sia necessario all’esecuzione dei compiti di tale personale.[^197]
+<sup>2</sup> L’AFC può comunicare o rendere accessibili mediante procedura di richiamo i dati personali tratti da una profilazione o da una profilazione a rischio elevato secondo l’articolo 76 capoverso 3 come pure i dati di cui all’articolo 76*a* capoverso 3 al personale dell’UDSC incaricato della determinazione e riscossione dell’imposta sul valore aggiunto e dell’esecuzione di procedimenti amministrativi e penali, sempre che questo sia necessario all’esecuzione dei compiti di tale personale.[^198]
 
-###### Art. 76c[^198] Conservazione dei dati e dei documenti
+###### Art. 76c[^199] Conservazione dei dati e dei documenti
 
 <sup>1</sup> I dati e i documenti utilizzati e trattati in applicazione della presente legge devono essere conservati con cura e sistematicamente, nonché protetti da eventuali effetti nocivi.
 
 <sup>2</sup> I documenti conservati in base alla presente disposizione sono equiparati agli originali.
 
-###### Art. 76d[^199] Disposizioni d’esecuzione
+###### Art. 76d[^200] Disposizioni d’esecuzione
 
 Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
@@ -1282,7 +1282,7 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 - e. la durata di conservazione dei dati; e
 - f. l’archiviazione e la distruzione dei dati.
 
-### Sezione 3: Garanzia della corretta riscossione delle imposte[^200]
+### Sezione 3: Garanzia della corretta riscossione delle imposte[^201]
 
 ###### Art. 77 Verifica
 
@@ -1296,7 +1296,7 @@ L’AFC verifica se è adempiuto l’obbligo di annunciarsi come contribuente, d
 
 <sup>3</sup> Il controllo deve essere annunciato per scritto. In casi fondati l’AFC può eccezionalmente prescindere dall’annuncio del controllo.
 
-<sup>4</sup> Il contribuente può, con domanda motivata, chiedere l’esecuzione di un controllo.[^201] Il controllo deve essere effettuato entro due anni.
+<sup>4</sup> Il contribuente può, con domanda motivata, chiedere l’esecuzione di un controllo.[^202] Il controllo deve essere effettuato entro due anni.
 
 <sup>5</sup> Il controllo deve essere concluso entro 360 giorni dal suo annuncio con un avviso di tassazione; quest’ultimo indica l’ammontare del credito fiscale del periodo controllato.
 
@@ -1306,11 +1306,11 @@ Gli accertamenti concernenti terzi, fatti in occasione di un controllo secondo i
 
 - a. la Banca nazionale svizzera;
 - b. una centrale d’emissione di obbligazioni fondiarie;
-- c. una banca o una cassa di risparmio ai sensi della legge dell’8 novembre 1934[^202] sulle banche;
-- d. un istituto finanziario ai sensi della legge del 15 giugno 2018[^203] sugli istituti finanziari;
-- e. un’infrastruttura del mercato finanziario ai sensi della legge del 19 giugno 2015[^204] sull’infrastruttura finanziaria.[^205]
+- c. una banca o una cassa di risparmio ai sensi della legge dell’8 novembre 1934[^203] sulle banche;
+- d. un istituto finanziario ai sensi della legge del 15 giugno 2018[^204] sugli istituti finanziari;
+- e. un’infrastruttura del mercato finanziario ai sensi della legge del 19 giugno 2015[^205] sull’infrastruttura finanziaria.[^206]
 
-<sup>7</sup> Il segreto professionale previsto dalla legge sulle banche, dalla legge sugli istituti finanziari e dalla legge sull’infrastruttura finanziaria deve essere tutelato.[^206]
+<sup>7</sup> Il segreto professionale previsto dalla legge sulle banche, dalla legge sugli istituti finanziari e dalla legge sull’infrastruttura finanziaria deve essere tutelato.[^207]
 
 ###### Art. 79 Tassazione d’ufficio
 
@@ -1318,7 +1318,7 @@ Gli accertamenti concernenti terzi, fatti in occasione di un controllo secondo i
 
 <sup>2</sup> La determinazione del credito fiscale ha luogo mediante un avviso di tassazione.
 
-###### Art. 79a[^207] Misure amministrative
+###### Art. 79a[^208] Misure amministrative
 
 <sup>1</sup>
 
@@ -1343,7 +1343,7 @@ Se la registrazione esatta di singoli fatti essenziali al calcolo dell’imposta
 
 ###### Art. 81 Principi
 
-<sup>1</sup> Le disposizioni della PA[^208] sono applicabili. L’articolo 2 capoverso 1 PA non si applica alla procedura in materia di imposta sul valore aggiunto.
+<sup>1</sup> Le disposizioni della PA[^209] sono applicabili. L’articolo 2 capoverso 1 PA non si applica alla procedura in materia di imposta sul valore aggiunto.
 
 <sup>2</sup> Le autorità accertano d’ufficio i fatti giuridicamente rilevanti.
 
@@ -1372,7 +1372,7 @@ D’ufficio o su richiesta del contribuente, l’AFC prende tutte le decisioni n
 
 <sup>3</sup> Se il reclamo non soddisfa questi requisiti o se le conclusioni o i motivi non sono sufficientemente chiari, l’AFC assegna al reclamante un breve termine suppletivo per rimediarvi. Essa gli assegna questo termine suppletivo con la comminatoria che, decorrendo infruttuoso, essa deciderà in base agli atti o, qualora manchino le conclusioni, i motivi, la firma oppure la procura, non entrerà nel merito del reclamo.
 
-<sup>4</sup> Se il reclamo è presentato contro una decisione già esaustivamente motivata dell’AFC, quest’ultima, su richiesta o con il consenso del reclamante, lo trasmette come ricorso al Tribunale amministrativo federale.[^209]
+<sup>4</sup> Se il reclamo è presentato contro una decisione già esaustivamente motivata dell’AFC, quest’ultima, su richiesta o con il consenso del reclamante, lo trasmette come ricorso al Tribunale amministrativo federale.[^210]
 
 <sup>5</sup> La procedura di reclamo è continuata anche in caso di ritiro del reclamo, se vi sono indizi che fanno supporre che la decisione impugnata non sia conforme alle disposizioni di legge determinanti.
 
@@ -1384,7 +1384,7 @@ D’ufficio o su richiesta del contribuente, l’AFC prende tutte le decisioni n
 
 ###### Art. 85 Revisione, interpretazione e rettifica
 
-Gli articoli 66–69 PA[^210] si applicano alla revisione, all’interpretazione e alla rettifica di avvisi di tassazione, decisioni e decisioni su reclamo dell’AFC.
+Gli articoli 66–69 PA[^211] si applicano alla revisione, all’interpretazione e alla rettifica di avvisi di tassazione, decisioni e decisioni su reclamo dell’AFC.
 
 ## Capitolo 6: Riscossione
 
@@ -1400,17 +1400,17 @@ Gli articoli 66–69 PA[^210] si applicano alla revisione, all’interpretazione
 
 <sup>5</sup> Se l’AFC ha determinato secondo il suo apprezzamento l’ammontare d’imposta provvisoriamente dovuto per il quale è stata promossa l’esecuzione, la decisione sul reclamo è impugnabile con ricorso al Tribunale amministrativo federale. Il ricorso non ha effetto sospensivo, salvo che il Tribunale lo disponga su domanda motivata. Il Tribunale amministrativo federale decide definitivamente.
 
-<sup>6</sup> L’articolo 85*a* della legge federale dell’11 aprile 1889[^211] sulla esecuzione e sul fallimento (LEF) non è applicabile.
+<sup>6</sup> L’articolo 85*a* della legge federale dell’11 aprile 1889[^212] sulla esecuzione e sul fallimento (LEF) non è applicabile.
 
-<sup>7</sup> La riscossione di un ammontare d’imposta secondo il capoverso 2 lascia impregiudicata la determinazione del credito fiscale definitivo secondo gli articoli 72, 78 e 82. Se la determinazione del credito fiscale non ha luogo a causa di inattività del contribuente, in particolare perché non corregge le lacune ai sensi dell’articolo 72 né chiede una decisione ai sensi dell’articolo 82, con la scadenza del termine di prescrizione del diritto di tassazione si considerano credito fiscale anche gli importi dell’imposta determinati dall’AFC secondo il capoverso 2.[^212]
+<sup>7</sup> La riscossione di un ammontare d’imposta secondo il capoverso 2 lascia impregiudicata la determinazione del credito fiscale definitivo secondo gli articoli 72, 78 e 82. Se la determinazione del credito fiscale non ha luogo a causa di inattività del contribuente, in particolare perché non corregge le lacune ai sensi dell’articolo 72 né chiede una decisione ai sensi dell’articolo 82, con la scadenza del termine di prescrizione del diritto di tassazione si considerano credito fiscale anche gli importi dell’imposta determinati dall’AFC secondo il capoverso 2.[^213]
 
 <sup>8</sup> Invece di pagare l’imposta, il contribuente può prestare garanzie secondo l’articolo 93 capoverso 7.
 
 <sup>9</sup> Ricevuti il pagamento o le garanzie, l’AFC ritira immediatamente l’esecuzione.
 
-<sup>10</sup> I capoversi 1–9 si applicano a prescindere dal periodo di rendiconto scelto.[^213]
+<sup>10</sup> I capoversi 1–9 si applicano a prescindere dal periodo di rendiconto scelto.[^214]
 
-###### Art. 86a[^214] Riscossione provvisoria dell’imposta in caso di rendiconto annuale
+###### Art. 86a[^215] Riscossione provvisoria dell’imposta in caso di rendiconto annuale
 
 <sup>1</sup> In caso di rendiconto annuale (art. 35*a*), l’imposta è riscossa provvisoriamente mediante acconti stabiliti e fatturati dall’AFC.
 
@@ -1435,13 +1435,13 @@ Gli acconti devono essere saldati:
 
 <sup>1</sup> In caso di pagamento tardivo, è dovuto senza diffida un interesse moratorio.
 
-<sup>1bis</sup> Nell’ambito della riscossione provvisoria dell’imposta in caso di rendiconto annuale è dovuto senza diffida un interesse moratorio se il contribuente versa gli acconti dopo lo scadere del termine o non li versa per intero.[^215]
+<sup>1bis</sup> Nell’ambito della riscossione provvisoria dell’imposta in caso di rendiconto annuale è dovuto senza diffida un interesse moratorio se il contribuente versa gli acconti dopo lo scadere del termine o non li versa per intero.[^216]
 
 <sup>2</sup> In caso di ripresa fiscale, non è dovuto un interesse moratorio qualora la stessa sia stata determinata da un errore che non avrebbe comportato perdite d’imposta per la Confederazione se fosse stato trattato correttamente.
 
 ###### Art. 88 Rimborso al contribuente
 
-<sup>1</sup> Se dal rendiconto d’imposta o dall’imputazione degli acconti al credito fiscale risulta un’eccedenza a favore del contribuente, quest’ultima gli viene versata*.*[^216]
+<sup>1</sup> Se dal rendiconto d’imposta o dall’imputazione degli acconti al credito fiscale risulta un’eccedenza a favore del contribuente, quest’ultima gli viene versata*.*[^217]
 
 <sup>2</sup>
 
@@ -1451,7 +1451,7 @@ Sono fatti salvi:
 - b. l’impiego dell’eccedenza a garanzia dell’imposta secondo l’articolo 94 capoverso 1;
 - c. l’impiego dell’eccedenza per la compensazione di crediti tra servizi federali.
 
-<sup>3</sup> Il contribuente può chiedere la restituzione di imposte pagate ma non dovute, purché il credito fiscale non sia passato in giudicato.[^217]
+<sup>3</sup> Il contribuente può chiedere la restituzione di imposte pagate ma non dovute, purché il credito fiscale non sia passato in giudicato.[^218]
 
 <sup>4</sup> Se il versamento dell’eccedenza secondo il capoverso 1 o la restituzione secondo il capoverso 3 sono effettuati oltre il 60° giorno dalla ricezione del rendiconto o della richiesta scritta di restituzione presso l’AFC, è corrisposto un interesse rimuneratorio a contare dal 61° giorno sino a quello del versamento o della restituzione.
 
@@ -1459,13 +1459,13 @@ Sono fatti salvi:
 
 <sup>1</sup> Se l’imposta, gli interessi, le spese e le multe non sono pagati, l’AFC promuove l’esecuzione e prende tutti i provvedimenti opportuni previsti dal diritto civile e dal diritto dell’esecuzione forzata.
 
-<sup>2</sup> Se il credito fiscale non è ancora passato in giudicato ed è contestato, l’AFC emana una decisione. La collocazione definitiva non si opera finché non esista una decisione passata in giudicato.[^218]
+<sup>2</sup> Se il credito fiscale non è ancora passato in giudicato ed è contestato, l’AFC emana una decisione. La collocazione definitiva non si opera finché non esista una decisione passata in giudicato.[^219]
 
 <sup>3</sup> L’opposizione del contribuente comporta l’apertura della procedura di rigetto. L’AFC è competente per l’eliminazione dell’opposizione.
 
-<sup>4</sup> ...[^219]
+<sup>4</sup> ...[^220]
 
-<sup>5</sup> L’AFC deve indicare i crediti fiscali negli inventari pubblici o insinuarli in caso di diffida pubblica ai creditori.[^220]
+<sup>5</sup> L’AFC deve indicare i crediti fiscali negli inventari pubblici o insinuarli in caso di diffida pubblica ai creditori.[^221]
 
 <sup>6</sup> Gli importi d’imposta conseguiti nell’ambito di una procedura d’esecuzione forzata costituiscono spese di realizzazione.
 
@@ -1493,15 +1493,15 @@ Sono fatti salvi:
 
 <sup>5</sup> Il diritto di esigere il pagamento si prescrive in ogni caso in dieci anni dalla fine dell’anno in cui la pretesa è passata in giudicato.
 
-<sup>6</sup> Se per un credito fiscale è rilasciato un attestato di carenza di beni, la prescrizione del diritto di esigere il pagamento è retta dalle disposizioni della LFEF[^221].
+<sup>6</sup> Se per un credito fiscale è rilasciato un attestato di carenza di beni, la prescrizione del diritto di esigere il pagamento è retta dalle disposizioni della LFEF[^222].
 
 ###### Art. 92 Condono dell’imposta
 
 <sup>1</sup>
 
-L’AFC può condonare in tutto o in parte un’imposta accertata e passata in giudicato se:[^222]
+L’AFC può condonare in tutto o in parte un’imposta accertata e passata in giudicato se:[^223]
 
-- a.[^223] il contribuente non ha fatturato e incassato l’imposta per un motivo scusabile, un trasferimento successivo della stessa non è possibile o ragionevolmente esigibile e il pagamento dell’imposta risulterebbe estremamente gravoso per lui;
+- a.[^224] il contribuente non ha fatturato e incassato l’imposta per un motivo scusabile, un trasferimento successivo della stessa non è possibile o ragionevolmente esigibile e il pagamento dell’imposta risulterebbe estremamente gravoso per lui;
 - b. il contribuente deve l’imposta unicamente perché non ha rispettato prescrizioni formali o ha commesso errori per motivi di organizzazione e risulta o egli dimostra che la Confederazione non ha subito una perdita d’imposta; o
 - c. il contribuente non ha potuto adempiere i suoi obblighi per un motivo scusabile, ma può successivamente dimostrare o rendere verosimile che la tassazione d’ufficio dell’AFC era troppo elevata; in tal caso il condono può essere accordato soltanto sino a concorrenza dell’importo tassato in eccesso.
 
@@ -1513,7 +1513,7 @@ L’AFC può condonare in tutto o in parte un’imposta accertata e passata in g
 
 <sup>5</sup> La procedura di condono dell’imposta è gratuita. Le spese possono tuttavia essere addossate in tutto o in parte al richiedente se ha presentato una domanda manifestamente infondata.
 
-<sup>6</sup> ...[^224]
+<sup>6</sup> ...[^225]
 
 ## Capitolo 7: Garanzia dell’imposta
 
@@ -1521,7 +1521,7 @@ L’AFC può condonare in tutto o in parte un’imposta accertata e passata in g
 
 <sup>1</sup>
 
-L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se non sono passati in giudicato, né scaduti, se:[^225]
+L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se non sono passati in giudicato, né scaduti, se:[^226]
 
 - a. l’esazione tempestiva sembra in pericolo;
 - b. il debitore prende disposizioni per abbandonare il suo domicilio, la sua sede sociale o il suo stabilimento d’impresa in Svizzera o per farsi cancellare dal registro svizzero di commercio;
@@ -1534,11 +1534,11 @@ L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se
 L’AFC può esigere che un membro dell’organo incaricato della gestione degli affari di una persona giuridica presti garanzie per le imposte, gli interessi e le spese che sono dovute o saranno presumibilmente dovute da tale persona giuridica, se:
 
 - a. il membro in questione apparteneva all’organo incaricato della gestione degli affari di almeno altre due persone giuridiche delle quali è stato dichiarato il fallimento in un breve arco di tempo; e
-- b. vi sono indizi che fanno supporre che il membro in questione abbia avuto un comportamento punibile in relazione a tali fallimenti.[^226]
+- b. vi sono indizi che fanno supporre che il membro in questione abbia avuto un comportamento punibile in relazione a tali fallimenti.[^227]
 
 <sup>2</sup> Se il contribuente rinuncia all’esenzione dall’assoggettamento (art. 11) o opta per l’imposizione di prestazioni escluse dall’imposta (art. 22), l’AFC può esigere che presti garanzie conformemente al capoverso 7.
 
-<sup>3</sup> La richiesta di garanzie deve indicare la causa giuridica delle stesse, l’importo da garantire e l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai sensi dell’articolo 274 LEF[^227]. Contro la richiesta di garanzie non è ammesso reclamo.
+<sup>3</sup> La richiesta di garanzie deve indicare la causa giuridica delle stesse, l’importo da garantire e l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai sensi dell’articolo 274 LEF[^228]. Contro la richiesta di garanzie non è ammesso reclamo.
 
 <sup>4</sup> La richiesta di garanzie è impugnabile con ricorso al Tribunale amministrativo federale.
 
@@ -1548,7 +1548,7 @@ L’AFC può esigere che un membro dell’organo incaricato della gestione degli
 
 <sup>7</sup> Le garanzie devono essere prestate sotto forma di depositi in contanti, fideiussioni solidali solvibili, garanzie bancarie, cartelle ipotecarie o ipoteche, polizze di assicurazione sulla vita con valore di riscatto, obbligazioni in franchi svizzeri, quotate in borsa, di debitori svizzeri o obbligazioni di cassa emesse da banche svizzere.^
 
-###### Art. 93a[^228] Garanzie in caso di esportazione nel traffico turistico
+###### Art. 93a[^229] Garanzie in caso di esportazione nel traffico turistico
 
 <sup>1</sup> Se l’acquirente utilizza una procedura elettronica per l’esportazione nel traffico turistico, all’atto dell’acquisto può essergli richiesta una garanzia pari all’ammontare della relativa imposta.
 
@@ -1558,7 +1558,7 @@ L’AFC può esigere che un membro dell’organo incaricato della gestione degli
 
 <sup>1</sup>
 
-Un’eccedenza a favore del contribuente risultante dal rendiconto d’imposta o dall’imputazione degli acconti al credito fiscale può essere:[^229]
+Un’eccedenza a favore del contribuente risultante dal rendiconto d’imposta o dall’imputazione degli acconti al credito fiscale può essere:[^230]
 
 - a. compensata con debiti di periodi precedenti;
 - b. accreditata per compensare debiti di periodi successivi, se il contribuente è in ritardo con i pagamenti o per altri motivi il credito fiscale appare verosimilmente messo in pericolo; l’importo accreditato frutta interesse, allo stesso tasso di quello rimuneratorio, a contare dal 61° giorno dopo la ricezione del rendiconto da parte dell’AFC e sino al momento della compensazione; oppure
@@ -1605,7 +1605,7 @@ Chiunque riduce il credito fiscale a scapito dello Stato:
 
 ###### Art. 97 Commisurazione della pena e sottrazione d’imposta qualificata
 
-<sup>1</sup> La multa è commisurata conformemente all’articolo 106 capoverso 3 del Codice penale (CP)[^230]; l’articolo 34 CP può essere considerato per analogia. Se il profitto fiscale ottenuto è superiore all’importo massimo della pena comminata e l’infrazione è intenzionale, la multa può essere aumentata sino al doppio del profitto fiscale.
+<sup>1</sup> La multa è commisurata conformemente all’articolo 106 capoverso 3 del Codice penale (CP)[^231]; l’articolo 34 CP può essere considerato per analogia. Se il profitto fiscale ottenuto è superiore all’importo massimo della pena comminata e l’infrazione è intenzionale, la multa può essere aumentata sino al doppio del profitto fiscale.
 
 <sup>2</sup>
 
@@ -1636,11 +1636,11 @@ Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, 
 
 ###### Art. 100 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^231] esigerebbe provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
+Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^232] esigerebbe provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
 ###### Art. 101 Concorso di infrazioni
 
-<sup>1</sup> Gli articoli 7, 9, 11, 12 capoverso 4 e 13 DPA[^232] non sono applicabili.
+<sup>1</sup> Gli articoli 7, 9, 11, 12 capoverso 4 e 13 DPA[^233] non sono applicabili.
 
 <sup>2</sup> Una condanna secondo l’articolo 98 lettera a della presente legge non esclude una condanna secondo gli articoli 96 e 97.
 
@@ -1656,24 +1656,24 @@ Se la multa applicabile non supera i 100 000 franchi e se la determinazione dell
 
 Se il contribuente denuncia spontaneamente un’infrazione alla presente legge prima che sia nota all’autorità competente, si prescinde dall’aprire un procedimento penale nei suoi confronti, a condizione che:
 
-- a.[^233] aiuti l’autorità, per quanto si possa ragionevolmente pretendere da lui, a determinare l’ammontare dell’imposta dovuta o da restituire; e
+- a.[^234] aiuti l’autorità, per quanto si possa ragionevolmente pretendere da lui, a determinare l’ammontare dell’imposta dovuta o da restituire; e
 - b. si adoperi seriamente per pagare l’imposta dovuta o da restituire.
 
 <sup>2</sup> Se un non contribuente denuncia spontaneamente un’infrazione alla presente legge da lui commessa o cui ha partecipato, si prescinde dall’aprire un procedimento penale nei suoi confronti.
 
-<sup>3</sup> L’autodenuncia di una persona giuridica dev’essere presentata dai suoi organi o rappresentanti. La loro responsabilità solidale secondo l’articolo 12 capoverso 3 DPA[^234] decade e non si procede penalmente nei loro confronti.
+<sup>3</sup> L’autodenuncia di una persona giuridica dev’essere presentata dai suoi organi o rappresentanti. La loro responsabilità solidale secondo l’articolo 12 capoverso 3 DPA[^235] decade e non si procede penalmente nei loro confronti.
 
 <sup>4</sup> Una correzione del rendiconto secondo l’articolo 72 capoverso 2 è considerata autodenuncia.
 
 ###### Art. 103 Azione penale
 
-<sup>1</sup> La DPA[^235], eccettuati gli articoli 63 capoversi 1 e 2, 69 capoverso 2, 73 capoverso 1, ultimo periodo, nonché 77 capoverso 4, è applicabile all’azione penale.
+<sup>1</sup> La DPA[^236], eccettuati gli articoli 63 capoversi 1 e 2, 69 capoverso 2, 73 capoverso 1, ultimo periodo, nonché 77 capoverso 4, è applicabile all’azione penale.
 
 <sup>2</sup> L’azione penale per le infrazioni in materia di imposta sulle prestazioni eseguite sul territorio svizzero e di imposta sull’acquisto spetta all’AFC, quella in materia di imposta sull’importazione all’UDSC.
 
 <sup>3</sup> Nelle cause penali strettamente connesse sotto il profilo materiale che sono di competenza sia dell’AFC sia dell’UDSC, l’AFC può, d’intesa con l’UDSC, decidere di riunire i procedimenti presso una delle due autorità.
 
-<sup>4</sup> Si può prescindere dal procedimento penale se la colpa e le conseguenze del fatto sono di lieve entità (art. 52 CP[^236]). In tal caso è emanato un decreto di non luogo a procedere o di abbandono.
+<sup>4</sup> Si può prescindere dal procedimento penale se la colpa e le conseguenze del fatto sono di lieve entità (art. 52 CP[^237]). In tal caso è emanato un decreto di non luogo a procedere o di abbandono.
 
 <sup>5</sup> Se l’autorità competente deve istruire o giudicare anche altre cause concernenti reati ai quali è applicabile la DPA, il capoverso 1 si applica a tutti i reati.
 
@@ -1694,13 +1694,13 @@ Se il contribuente denuncia spontaneamente un’infrazione alla presente legge p
 Il diritto di avviare un procedimento penale si prescrive:
 
 - a. in caso di violazione di obblighi procedurali, al momento del passaggio in giudicato del credito fiscale connesso con tale violazione;
-- b.[^237]
+- b.[^238]
   nell’ambito dell’imposta sulle prestazioni eseguite sul territorio svizzero e dell’imposta sull’acquisto:
   - 1. per le contravvenzioni secondo l’articolo 96 capoversi 1–3, in sei mesi dal passaggio in giudicato del corrispondente credito fiscale,
   - 2. in caso di sottrazione d’imposta secondo l’articolo 96 capoverso 4, in due anni dal passaggio in giudicato del corrispondente credito fiscale,
-  - 3. per i delitti secondo l’articolo 97 capoverso 2 e per i delitti secondo gli articoli 14–17 DPA[^238], in sette anni dalla fine del periodo fiscale interessato;
-- c.[^239] nell’ambito dell’imposta sull’importazione: per tutti i delitti e le contravvenzioni secondo gli articoli 96, 97 capoverso 2 e 99 nonché per i delitti secondo gli articoli 14−17 DPA, in sette anni;
-- d. ed e.[^240] ...
+  - 3. per i delitti secondo l’articolo 97 capoverso 2 e per i delitti secondo gli articoli 14–17 DPA[^239], in sette anni dalla fine del periodo fiscale interessato;
+- c.[^240] nell’ambito dell’imposta sull’importazione: per tutti i delitti e le contravvenzioni secondo gli articoli 96, 97 capoverso 2 e 99 nonché per i delitti secondo gli articoli 14−17 DPA, in sette anni;
+- d. ed e.[^241] ...
 
 <sup>2</sup> L’azione penale non si prescrive più se prima della scadenza del termine di prescrizione è pronunciata una decisione penale o una sentenza di primo grado.
 
@@ -1715,7 +1715,7 @@ La prescrizione dell’obbligo di pagamento o restituzione secondo l’articolo 
 
 ###### Art. 106 Riscossione e prescrizione delle multe e delle spese
 
-<sup>1</sup> Le multe e le spese stabilite nel procedimento penale fiscale sono riscosse secondo la procedura di cui agli articoli 86–90. L’articolo 36 CP[^241] è applicabile.
+<sup>1</sup> Le multe e le spese stabilite nel procedimento penale fiscale sono riscosse secondo la procedura di cui agli articoli 86–90. L’articolo 36 CP[^242] è applicabile.
 
 <sup>2</sup> La prescrizione del diritto di riscossione è retta dall’articolo 91.
 
@@ -1729,11 +1729,11 @@ La prescrizione dell’obbligo di pagamento o restituzione secondo l’articolo 
 
 Il Consiglio federale:
 
-- a. disciplina lo sgravio dall’IVA per i beneficiari di esenzioni fiscali di cui all’articolo 2 della legge del 22 giugno 2007[^242] sullo Stato ospite;
+- a. disciplina lo sgravio dall’IVA per i beneficiari di esenzioni fiscali di cui all’articolo 2 della legge del 22 giugno 2007[^243] sullo Stato ospite;
 - b. disciplina a quali condizioni l’imposta gravante prestazioni eseguite sul territorio svizzero a destinatari con domicilio o sede all’estero o gravante le loro importazioni può essere rimborsata, purché la reciprocità da parte del loro Paese di domicilio o di sede sia garantita; al riguardo devono valere di principio le stesse esigenze valide per i contribuenti sul territorio svizzero in materia di deduzione dell’imposta precedente;
-- c.[^243] disciplina il trattamento in materia di IVA delle prestazioni rese a persone che appartengono al personale e sono allo stesso tempo persone strettamente vincolate; a tale scopo tiene conto del trattamento di queste prestazioni nel quadro dell’imposta federale diretta e può prevedere eccezioni all’articolo 24 capoverso 2.
+- c.[^244] disciplina il trattamento in materia di IVA delle prestazioni rese a persone che appartengono al personale e sono allo stesso tempo persone strettamente vincolate; a tale scopo tiene conto del trattamento di queste prestazioni nel quadro dell’imposta federale diretta e può prevedere eccezioni all’articolo 24 capoverso 2.
 
-<sup>2</sup> ...[^244]
+<sup>2</sup> ...[^245]
 
 <sup>3</sup> Il Consiglio federale emana le prescrizioni di esecuzione.
 
@@ -1744,11 +1744,11 @@ Il DFF:
 - a. stabilisce i tassi d’interesse moratorio e rimuneratorio conformi al mercato e li adegua periodicamente;
 - b. definisce i casi in cui non viene riscosso un interesse moratorio;
 - c. stabilisce un importo limite entro il quale esigui tassi d’interesse moratorio e rimuneratorio non vengono riscossi o non vanno versati;
-- d.[^245] stabilisce, in caso di riscossione provvisoria dell’imposta, l’entità dell’importo esiguo da non fatturare.
+- d.[^246] stabilisce, in caso di riscossione provvisoria dell’imposta, l’entità dell’importo esiguo da non fatturare.
 
 ###### Art. 109 Organo consultivo
 
-<sup>1</sup> Il Consiglio federale può istituire un organo consultivo composto di rappresentanti dei contribuenti, dei Cantoni, degli ambienti scientifici, degli operatori fiscali e dei consumatori.[^246]
+<sup>1</sup> Il Consiglio federale può istituire un organo consultivo composto di rappresentanti dei contribuenti, dei Cantoni, degli ambienti scientifici, degli operatori fiscali e dei consumatori.[^247]
 
 <sup>2</sup> L’organo consultivo esamina le conseguenze degli adeguamenti della presente legge, delle sue disposizioni di esecuzione e delle prassi per i contribuenti e l’economia.
 
@@ -1758,11 +1758,11 @@ Il DFF:
 
 ###### Art. 110 Diritto previgente: abrogazione
 
-La legge del 2 settembre 1999[^247] sull’IVA è abrogata.
+La legge del 2 settembre 1999[^248] sull’IVA è abrogata.
 
 ###### Art. 111 Modifica del diritto vigente
 
-...[^248]
+...[^249]
 
 ## Capitolo 3: Disposizioni transitorie
 
@@ -1790,15 +1790,15 @@ La legge del 2 settembre 1999[^247] sull’IVA è abrogata.
 
 ###### Art. 115 Modifica delle aliquote d’imposta
 
-<sup>1</sup> Gli articoli 112 e 113 sono applicabili per analogia alla modifica delle aliquote d’imposta. Il Consiglio federale adegua di conseguenza gli importi massimi stabiliti nell’articolo 37 capoverso 1.[^249]
+<sup>1</sup> Gli articoli 112 e 113 sono applicabili per analogia alla modifica delle aliquote d’imposta. Il Consiglio federale adegua di conseguenza gli importi massimi stabiliti nell’articolo 37 capoverso 1.[^250]
 
 <sup>2</sup> Per il calcolo degli importi dell’imposta secondo le aliquote previgenti, ai contribuenti sono accordati termini sufficientemente lunghi a seconda del genere dei contratti di fornitura di beni e di prestazione di servizi.
 
-###### Art. 115a[^250] Disposizione transitoria della modifica del 30 settembre 2016
+###### Art. 115a[^251] Disposizione transitoria della modifica del 30 settembre 2016
 
 Su pezzi da collezione quali oggetti d’arte, antichità e simili per i quali al momento dell’entrata in vigore della modifica del 30 settembre 2016 è già stata dedotta l’imposta precedente, la deduzione dell’imposta precedente non deve essere annullata, purché la vendita dei beni in questione sia effettuata sul territorio svizzero e sia versata l’imposta sul valore aggiunto sul prezzo di vendita totale.
 
-###### Art. 115b[^251] Disposizione transitoria della modifica del 16 giugno 2023
+###### Art. 115b[^252] Disposizione transitoria della modifica del 16 giugno 2023
 
 <sup>1</sup> I contribuenti che, nell’anno dell’entrata in vigore della modifica del 16 giugno 2023, desiderano allestire il rendiconto annuale secondo l’articolo 35*a* devono farne richiesta all’AFC entro 60 giorni dall’entrata in vigore.
 
@@ -1814,13 +1814,13 @@ In caso di fornitura in territorio svizzero di beni provenienti dall’estero ch
 
 ###### Art. 116
 
-<sup>1</sup> La presente legge sottostà a referendum facoltativo.[^252]
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.[^253]
 
-<sup>2</sup> Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio 2010. Il Consiglio federale determina l’entrata in vigore degli articoli 34 capoverso 3 e 78 capoverso 4.[^253]
+<sup>2</sup> Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio 2010. Il Consiglio federale determina l’entrata in vigore degli articoli 34 capoverso 3 e 78 capoverso 4.[^254]
 
 <sup>3</sup> In caso di referendum e di accettazione della presente legge in votazione popolare, il Consiglio federale ne determina l’entrata in vigore.
 
-# Disposizione transitoria della modifica del 19 marzo 2010[^254]
+# Disposizione transitoria della modifica del 19 marzo 2010[^255]
 
 [^1]: RS 101
 [^2]: FF 2008 6033
@@ -1858,7 +1858,7 @@ In caso di fornitura in territorio svizzero di beni provenienti dall’estero ch
 [^34]: RS 313.0
 [^35]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^36]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^37]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363). Correzione della CdR dell’AF del 19 feb. 2025, pubblicata il 27 feb. 2025 (RU 2025 135).
+[^37]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363). Correzione della CdR dell’AF del 19 feb. 2025, pubblicata il 27 feb. 2025 (RU 2025 135).
 [^38]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^39]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^40]: RS 783.0
@@ -1871,208 +1871,209 @@ In caso di fornitura in territorio svizzero di beni provenienti dall’estero ch
 [^47]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^48]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^49]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^50]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^51]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^52]: RS 231.1
-[^53]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^50]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363). Correzione della CdR dell’AF del 19 mar. 2025, pubblicata il 31 mar. 2025 (RU 2025 216).
+[^51]: Correzione della CdR dell’AF del 19 mar. 2025, pubblicata il 31 mar. 2025 (RU 2025 215).
+[^52]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^53]: RS 231.1
 [^54]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^55]: Nuovo testo giusta l’all. cifra II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^56]: RS 951.31
-[^57]: RS 954.1
-[^58]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^59]: RS 831.40
-[^60]: RU 2009 7129
-[^61]: Nuovo testo giusta l’all. cifra II 4 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^62]: RS 935.51
-[^63]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^64]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161). La correzione della Commissione di redazione dell’AF del 31 ago. 2017, pubblicata il 12 set. 2017, concerne soltanto il testo francese (RU 2017 4857).
-[^65]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^66]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^55]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^56]: Nuovo testo giusta l’all. cifra II n. 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^57]: RS 951.31
+[^58]: RS 954.1
+[^59]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^60]: RS 831.40
+[^61]: RU 2009 7129
+[^62]: Nuovo testo giusta l’all. cifra II n. 4 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^63]: RS 935.51
+[^64]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^65]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161). La correzione della Commissione di redazione dell’AF del 31 ago. 2017, pubblicata il 12 set. 2017, concerne soltanto il testo francese (RU 2017 4857).
+[^66]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^67]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^68]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^69]: RU 2009 7129
-[^70]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^68]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^69]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^70]: RU 2009 7129
 [^71]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^72]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^72]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^73]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^74]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^75]: Nuovo testo giusta la cifra I 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^76]: RS 631.0
-[^77]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^78]: RU 2010 1469
-[^79]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^75]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^76]: Nuovo testo giusta la cifra I n. 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^77]: RS 631.0
+[^78]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^79]: RU 2010 1469
 [^80]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^81]: Introdotta dalla cifra I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
-[^82]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^83]: RS 632.10 all.
-[^84]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^85]: RU 2009 7129
-[^86]: Secondo per. introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^87]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^88]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^89]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^81]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^82]: Introdotta dalla cifra I n. 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
+[^83]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^84]: RS 632.10 all.
+[^85]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^86]: RU 2009 7129
+[^87]: Secondo per. introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^88]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^89]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^90]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^91]: Nuovo testo giusta l’all. n.II 3 della LF del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^92]: RS 817.0
-[^93]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^94]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^95]: Nuovo testo giusta la cifra I V della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^96]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^97]: Nuovo testo giusta la cifra I I 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 7667; FF 2017 2987 3003).
-[^98]: Nuovo testo giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^99]: RU 2009 7129
-[^100]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^91]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^92]: Nuovo testo giusta l’all. n.II 3 della LF del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^93]: RS 817.0
+[^94]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^95]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^96]: Nuovo testo giusta la cifra I V della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^97]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^98]: Nuovo testo giusta la cifra I I 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 7667; FF 2017 2987 3003).
+[^99]: Nuovo testo giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+[^100]: RU 2009 7129
 [^101]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^102]: RU 2010 1469
-[^103]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^104]: Originario cpv. 4. Cpv. 3 abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^105]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^102]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^103]: RU 2010 1469
+[^104]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^105]: Originario cpv. 4. Cpv. 3 abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^106]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^107]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^108]: RS 642.11
-[^109]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^110]: RU 2009 7129
-[^111]: Non ancora in vigore (RU 2009 5203).
-[^112]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^113]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^107]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^108]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^109]: RS 642.11
+[^110]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^111]: RU 2009 7129
+[^112]: Non ancora in vigore (RU 2009 5203).
+[^113]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^114]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^115]: RU 2009 7129
-[^116]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^117]: Nuovo testo del secondo per. giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^118]: RU 2009 7129
-[^119]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^120]: RS 642.11
-[^121]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^122]: RS 221.301
-[^123]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^124]: RU 2009 7129
+[^115]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^116]: RU 2009 7129
+[^117]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^118]: Nuovo testo del secondo per. giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^119]: RU 2009 7129
+[^120]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^121]: RS 642.11
+[^122]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^123]: RS 221.301
+[^124]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^125]: RU 2009 7129
-[^126]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^126]: RU 2009 7129
 [^127]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^128]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^129]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^130]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^131]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^129]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^130]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^131]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^132]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^133]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^134]: RS 631.0
-[^135]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^136]: Nuova espr. giusta la cifra I 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^137]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^138]: RS 631.0
-[^139]: Nuovo testo giusta la cifra I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
-[^140]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^141]: RS 631.0
-[^142]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^143]: RU 2010 1469
+[^133]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^134]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^135]: RS 631.0
+[^136]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^137]: Nuova espr. giusta la cifra I n. 18 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^138]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^139]: RS 631.0
+[^140]: Nuovo testo giusta la cifra I n. 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
+[^141]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^142]: RS 631.0
+[^143]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^144]: RU 2010 1469
 [^145]: RU 2010 1469
-[^146]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^147]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^148]: RS 631.0
-[^149]: RU 2010 1469
+[^146]: RU 2010 1469
+[^147]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^148]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^149]: RS 631.0
 [^150]: RU 2010 1469
-[^151]: La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
+[^151]: RU 2010 1469
 [^152]: La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
-[^153]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
-[^154]: RS 631.0
-[^155]: RU 2009 7129
-[^156]: RS 631.0
-[^157]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^158]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^159]: Abrogata dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^160]: RS 631.0
+[^153]: La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
+[^154]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2022 sull’aumento delle aliquote dell’imposta sul valore aggiunto per il finanziamento supplementare dell’AVS, in vigore dal 1° gen. 2024 (RU 2022 863).
+[^155]: RS 631.0
+[^156]: RU 2009 7129
+[^157]: RS 631.0
+[^158]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^159]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^160]: Abrogata dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^161]: RS 631.0
 [^162]: RS 631.0
-[^163]: RU 2009 7129
-[^164]: RS 172.021
-[^165]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^166]: RS 631.0
-[^167]: RU 2009 7129
-[^168]: Introdotta dalla cifra I 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
-[^169]: Introdotto dalla cifra I 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
-[^170]: RS 431.03
-[^171]: Nuovo testo del per. giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^172]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^173]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^174]: RS 220
-[^175]: Nuovo testo del per. giusta l’all. n. 4 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
-[^176]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^177]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^178]: Nuovo testo giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^179]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^180]: RS 784.40
-[^181]: Nuovo testo giusta l’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
-[^182]: RS 173.110
-[^183]: Introdotto dall’all. n. 3 della LF del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
-[^184]: RS 631.0
-[^185]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^186]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^187]: Nuovo testo giusta l’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^188]: Abrogato dall’all. n. 18 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^189]: RS 235.1
-[^190]: Introdotto dall’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^191]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^192]: Nuovo testo giusta l’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^193]: Abrogata dall’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^194]: Introdotto dall’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^195]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^196]: RS 614.0
-[^197]: Nuovo testo giusta l’all. 1 cifra II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^198]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^163]: RS 631.0
+[^164]: RU 2009 7129
+[^165]: RS 172.021
+[^166]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^167]: RS 631.0
+[^168]: RU 2009 7129
+[^169]: Introdotta dalla cifra I n. 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
+[^170]: Introdotto dalla cifra I n. 2 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673;FF 2020 4215).
+[^171]: RS 431.03
+[^172]: Nuovo testo del per. giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+[^173]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^174]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^175]: RS 220
+[^176]: Nuovo testo del per. giusta l’all. n. 4 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+[^177]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^178]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^179]: Nuovo testo giusta l’all. n. 2 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+[^180]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^181]: RS 784.40
+[^182]: Nuovo testo giusta l’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131; FF 2013 4237).
+[^183]: RS 173.110
+[^184]: Introdotto dall’all. n. 3 della LF del 28 set. 2012 sull’assistenza amministrativa fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 2011 5587).
+[^185]: RS 631.0
+[^186]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^187]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^188]: Nuovo testo giusta l’all. 1 cifra II n. 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^189]: Abrogato dall’all. n. 18 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^190]: RS 235.1
+[^191]: Introdotto dall’all. 1 cifra II n. 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^192]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^193]: Nuovo testo giusta l’all. 1 cifra II n. 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^194]: Abrogata dall’all. 1 cifra II n. 49 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^195]: Introdotto dall’all. 1 cifra II n. 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^196]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^197]: RS 614.0
+[^198]: Nuovo testo giusta l’all. 1 cifra II n. 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^199]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^200]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^201]: RU 2009 7129
-[^202]: RS 952.0
-[^203]: RS 954.1
-[^204]: RS 958.1
-[^205]: Nuovo testo giusta l’all. cifra II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^206]: Introdotto dall’all. cifra II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^207]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^208]: RS 172.021
-[^209]: RU 2009 7129
-[^210]: RS 172.021
-[^211]: RS 281.1
-[^212]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^213]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^201]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^202]: RU 2009 7129
+[^203]: RS 952.0
+[^204]: RS 954.1
+[^205]: RS 958.1
+[^206]: Nuovo testo giusta l’all. cifra II n. 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^207]: Introdotto dall’all. cifra II n. 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^208]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^209]: RS 172.021
+[^210]: RU 2009 7129
+[^211]: RS 172.021
+[^212]: RS 281.1
+[^213]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^214]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^215]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^216]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^217]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^216]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^217]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
 [^218]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^219]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^220]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^221]: RS 281.1
-[^222]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^223]: RU 2009 7129
-[^224]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^225]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^226]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^227]: RS 281.1
-[^228]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^229]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^230]: RS 311.0
-[^231]: RS 313.0
+[^219]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^220]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^221]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^222]: RS 281.1
+[^223]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^224]: RU 2009 7129
+[^225]: Abrogato dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^226]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^227]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^228]: RS 281.1
+[^229]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^230]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^231]: RS 311.0
 [^232]: RS 313.0
-[^233]: RU 2009 7129
-[^234]: RS 313.0
+[^233]: RS 313.0
+[^234]: RU 2009 7129
 [^235]: RS 313.0
-[^236]: RS 311.0
-[^237]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^238]: RS 313.0
-[^239]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^240]: Abrogate dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^241]: RS 311.0
-[^242]: RS 192.12
-[^243]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^244]: Abrogato dalla cifra I della LF del 16 giu. 2023, con effetto dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^245]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^246]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^247]: [RU 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 all. cifra II 5; 2005 4545 all. n. 2; 2006 2197 all. n. 52, 2673, 3243, 5379 all. cifra II 5; 2007 1411 all. n. 7, 3425 all. n. 1, 6637 all. cifra II 5]
-[^248]: Le mod. possono essere consultate alla RU 2009 5203.
-[^249]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^250]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575 5059; FF 2015 2161).
-[^251]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
-[^252]: Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009 (FF 2009 3789).
-[^253]: L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
-[^254]: RU 2011 1167; FF 2008 6761. Priva d’oggetto giusta l’art. 21 cpv. 2 n. 28 lett. c qui avanti, con effetto dal 1° gen. 2018.
+[^236]: RS 313.0
+[^237]: RS 311.0
+[^238]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^239]: RS 313.0
+[^240]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^241]: Abrogate dalla cifra I della LF del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^242]: RS 311.0
+[^243]: RS 192.12
+[^244]: Introdotta dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^245]: Abrogato dalla cifra I della LF del 16 giu. 2023, con effetto dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^246]: Introdotta dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^247]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^248]: [RU 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 all. cifra II n. 5; 2005 4545 all. n. 2; 2006 2197 all. n. 52, 2673, 3243, 5379 all. cifra II n. 5; 2007 1411 all. n. 7, 3425 all. n. 1, 6637 all. cifra II n. 5]
+[^249]: Le mod. possono essere consultate alla RU 2009 5203.
+[^250]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^251]: Introdotto dalla cifra I della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575 5059; FF 2015 2161).
+[^252]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° gen. 2025 (RU 2024 438; FF 2021 2363).
+[^253]: Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009 (FF 2009 3789).
+[^254]: L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
+[^255]: RU 2011 1167; FF 2008 6761. Priva d’oggetto giusta l’art. 21 cpv. 2 n. 28 lett. c qui avanti, con effetto dal 1° gen. 2018.
