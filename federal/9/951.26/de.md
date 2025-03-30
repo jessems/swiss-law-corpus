@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Bundesgesetz vom 18. Dezember 2020 über Kredite mit Solidarbürgschaft infolge des Coronavirus (Covid-19-Solidarbürgschaftsgesetz, Covid-19-SBüG)"
 short: "Covid-19-SBüG"
 lang: "de"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230331/de/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230331-de-xml-2.xml"
+version: "2025-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20250331/de/xml/fedlex-data-admin-ch-eli-cc-2020-982-20250331-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über Kredite mit Solidarbürgschaft infolge<br>des Coronavirus
 
 (Covid-19-Solidarbürgschaftsgesetz, Covid-19-SBüG)
 
-vom 18. Dezember 2020 (Stand am 31. März 2023)
+vom 18. Dezember 2020 (Stand am 31. März 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 103 der Bundesverfassung (BV)[^1],<br>nach Einsicht in die Botschaften des Bundesrates vom 18. September 2020[^2] und vom 18. November 2020[^3],
+gestützt auf Artikel 103 der Bundesverfassung (BV)[^1], <br>nach Einsicht in die Botschaften des Bundesrates vom 18. September 2020[^2] und vom 18. November 2020[^3],
 
 beschliesst:
 
@@ -84,8 +84,8 @@ Eine Solidarbürgschaft dauert höchstens acht Jahre:
 
 Der Zinssatz beträgt:
 
-- a.[^10] für den Kreditbetrag, besichert durch eine Solidarbürgschaft nach Artikel 3 Covid-19-SBüV[^11]: 1,5 Prozent pro Jahr;
-- b.[^12] für den Kreditbetrag, besichert durch eine Solidarbürgschaft nach Artikel 4 Covid-19-SBüV: bei Kontokorrentlimiten 2,0 Prozent pro Jahr und bei Vorschüssen mit fester Laufzeit 2,0 Prozent pro Jahr;
+- a.[^10] für den Kreditbetrag, besichert durch eine Solidarbürgschaft nach Artikel 3 Covid-19-SBüV[^11]: 0,25 Prozent pro Jahr;
+- b.[^12] für den Kreditbetrag, besichert durch eine Solidarbürgschaft nach Artikel 4 Covid-19-SBüV: bei Kontokorrentlimiten 0,75 Prozent pro Jahr und bei Vorschüssen mit fester Laufzeit 0,75 Prozent pro Jahr;
 - c. für den Kreditbetrag, der nicht durch eine Solidarbürgschaft nach der Covid-19-SBüV besichert ist: gemäss Kreditvertrag.
 
 <sup>2</sup> Der Bundesrat passt auf Antrag des Eidgenössischen Finanzdepartements (EFD) jährlich per 31. März, erstmals per 31. März 2021, die Zinssätze nach Absatz 1 Buchstaben a und b an die Marktentwicklungen an. Der Zinssatz nach Absatz 1 Buchstabe a beträgt mindestens 0,0 Prozent und derjenige nach Absatz 1 Buchstabe b mindestens 0,5 Prozent. Das EFD hört die kreditgebenden Banken im Voraus an.
@@ -368,19 +368,13 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020[^33] lauten der Gliederungstitel vor Artikel 49 und Artikel 49*a* des Nationalbankgesetzes vom 3. Oktober 2003[^34] (Art. 28 Ziff. 3) wie folgt:
 
-Gliederungstitel vor Art. 49
-
-# 6. Abschnitt: Geheimhaltungspflicht, Bearbeitung von Personendaten und von Daten juristischer Personen sowie Informationsaustausch und Verantwortlichkeit
-
-###### Art. 49a Bearbeitung von Personendaten und von Daten juristischer Personen
-
-Zur Erfüllung ihrer gesetzlichen Aufgaben kann die Nationalbank Personendaten, einschliesslich besonders schützenswerter Personendaten, und Daten juristischer Personen bearbeiten.
+…[^35]
 
 ###### Art. 30 Koordination mit dem Obligationenrecht
 
-Mit Inkrafttreten der Änderung vom 19. Juni 2020[^35] des OR[^36] lauten die nachstehenden Bestimmungen des vorliegenden Gesetzes wie folgt:
+Mit Inkrafttreten der Änderung vom 19. Juni 2020[^36] des OR[^37] lauten die nachstehenden Bestimmungen des vorliegenden Gesetzes wie folgt:
 
-…[^37]
+…[^38]
 
 ###### Art. 31 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -399,9 +393,9 @@ Mit Inkrafttreten der Änderung vom 19. Juni 2020[^35] des OR[^36] lauten die na
 [^7]: SR 221.301
 [^8]: SR 220
 [^9]: AS 2020 1077
-[^10]: Fassung gemäss Ziff. I der V vom 29. März 2023 über die Anpassung der Zinssätze, in Kraft seit 31. März 2023 (AS 2023 169).
+[^10]: Fassung gemäss Ziff. I der V vom 21. März 2025 über die Anpassung der Zinssätze, in Kraft seit 31. März 2025 (AS 2025 202).
 [^11]: AS 2020 1077
-[^12]: Fassung gemäss Ziff. I der V vom 29. März 2023 über die Anpassung der Zinssätze, in Kraft seit 31. März 2023 (AS 2023 169).
+[^12]: Fassung gemäss Ziff. I der V vom 21. März 2025 über die Anpassung der Zinssätze, in Kraft seit 31. März 2025 (AS 2025 202).
 [^13]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
 [^14]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
 [^15]: SR 281.1
@@ -424,6 +418,7 @@ Mit Inkrafttreten der Änderung vom 19. Juni 2020[^35] des OR[^36] lauten die na
 [^32]: Die Änderungen können unter AS 2020 5831 konsultiert werden.
 [^33]: SR 235.1; BBl 2020 7639
 [^34]: SR 951.11
-[^35]: AS 2020 4005
-[^36]: SR 220
-[^37]: Die Koordinationsbestimmung kann unter AS 2020 5831 konsultiert werden.
+[^35]: Die Koordinationbestimmungen können unter AS 2020 5831 konsultiert werden.
+[^36]: AS 2020 4005
+[^37]: SR 220
+[^38]: Die Koordinationsbestimmung kann unter AS 2020 5831 konsultiert werden.

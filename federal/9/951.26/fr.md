@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Loi fédérale du 18 décembre 2020 sur les crédits garantis par un cautionnement solidaire à la suite du coronavirus (Loi sur les cautionnements solidaires liés au COVID-19, LCaS-COVID-19)"
 short: "LCaS-COVID-19"
 lang: "fr"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230331/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230331-fr-xml-2.xml"
+version: "2025-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20250331/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20250331-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les crédits garantis par un cautionnement<br>solidaire à
 
 (Loi sur les cautionnements solidaires liés au COVID-19, <br>LCaS-COVID-19)
 
-du 18 décembre 2020 (État le 31 mars 2023)
+du 18 décembre 2020 (État le 31 mars 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -84,8 +84,8 @@ Un cautionnement solidaire dure au maximum huit ans:
 
 Le taux d’intérêt s’élève à:
 
-- a.[^10] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 3 OCaS-COVID-19[^11]: 1,5 % par an;
-- b.[^12] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 4 OCaS-COVID-19: en cas de limite en compte courant, 2,0 % par an et, en cas d’avance à échéance fixe, 2,0 % par an;
+- a.[^10] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 3 OCaS-COVID-19[^11]: 0,25 % par an;
+- b.[^12] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 4 OCaS-COVID-19: en cas de limite en compte courant, 0,75 % par an et, en cas d’avance à échéance fixe, 0,75 % par an;
 - c. pour les parts de crédits qui ne sont pas garanties par un cautionnement solidaire au sens de l’OCaS-COVID-19: selon le contrat de crédit.
 
 <sup>2</sup> Sur proposition du Département fédéral des finances (DFF), le Conseil fédéral adapte chaque année au 31 mars les taux d’intérêt définis à l’al. 1, let. a et b, à l’évolution du marché, la première fois le 31 mars 2021. Le taux d’intérêt défini à l’al. 1, let. a, s’élève au moins à 0,0 % et celui défini à l’al. 1, let. b, au moins à 0,5 %. Le DFF entend au préalable les banques créancières.
@@ -362,25 +362,19 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^32]
+…[^32]
 
 ###### Art. 29 Coordinations avec la loi fédérale du 25 septembre 2020 sur la protection des données
 
 À l’entrée en vigueur de la loi du 25 septembre 2020 sur la protection des données[^33], le titre précédant l’art. 49 et l’art. 49*a* de la loi du 3 octobre 2003 sur la banque nationale[^34] (art. 28, ch. 3) auront la teneur suivante:
 
-### Titre précédant l’art. 49
-
-# Section 6 Obligation de garder le secret, traitement de données personnelles et de données concernant des personnes morales, échange d’informations et responsabilité
-
-###### Art. 49a Traitements de données personnelles et de données concernant des personnes morales
-
-La Banque nationale peut traiter des données personnelles, y compris des données sensibles, ainsi que des données concernant des personnes morales pour l’accomplissement de ses tâches légales.
+…[^35]
 
 ###### Art. 30 Coordination avec le code des obligations
 
-À l’entrée en vigueur de la modification du 19 juin 2020[^35] du code des obligations[^36], les dispositions suivantes de la présente loi auront la teneur suivante:
+À l’entrée en vigueur de la modification du 19 juin 2020[^36] du code des obligations[^37], les dispositions suivantes de la présente loi auront la teneur suivante:
 
-…[^37]
+…[^38]
 
 ###### Art. 31 Référendum, entrée en vigueur et durée de validité
 
@@ -399,9 +393,9 @@ La Banque nationale peut traiter des données personnelles, y compris des donné
 [^7]: RS 221.301
 [^8]: RS 220
 [^9]: RO 2020 1077
-[^10]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2023 concernant l’adaptation des taux d’intérêt, en vigueur depuis le 31 mars 2023 (RO 2023 169).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025 concernant l’adaptation des taux d’intérêt visés par la loi sur les cautionnements solidaires liés au COVID-19, en vigueur depuis le 31 mars 2025 (RO 2025 202).
 [^11]: RO 2020 1077
-[^12]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2023 concernant l’adaptation des taux d’intérêt, en vigueur depuis le 31 mars 2023 (RO 2023 169).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025 concernant l’adaptation des taux d’intérêt visés par la loi sur les cautionnements solidaires liés au COVID-19, en vigueur depuis le 31 mars 2025 (RO 2025 202).
 [^13]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^14]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^15]: RS 281.1
@@ -424,6 +418,7 @@ La Banque nationale peut traiter des données personnelles, y compris des donné
 [^32]: Les mod. peuvent être consultés au RO 2020 5831.
 [^33]: RS 235.1; FF 2020 7397
 [^34]: RS 951.11
-[^35]: RO 2020 4005
-[^36]: RS 220
-[^37]: Les mod. peuvent être consultés au RO 2020 5831.
+[^35]: Les disp. de coordination peuvent être consultées dans le RO 2020 5831.
+[^36]: RO 2020 4005
+[^37]: RS 220
+[^38]: Les mod. peuvent être consultés au RO 2020 5831.
