@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "958a"
 title: "Verordnung über das Sammeln von Gaben und den Verkauf von Abzeichen"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/958a/versions/2867/show_as_json"
+version: "2025-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/958a/versions/4416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10828"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Sammeln von Gaben und den Verkauf von Abzeichen
 
 (Sammelverordnung)
 
-vom 23.03.1981 (Stand 01.08.2016)
+vom 23.03.1981 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -36,7 +36,8 @@ beschliesst:
 <sup>1</sup> Keiner Bewilligungspflicht unterstehen:
 
 - a. Sammlungen unter den Mitgliedern von Vereinen und andern rechtlich organisierten Personengemeinschaften sowie kirchliche Kollekten unter den Angehörigen einer Konfession,
-- b. Sammlungen in geschlossener Gesellschaft.
+- b. \* Sammlungen in geschlossener Gesellschaft,
+- c. \* Sammlungen einer natürlichen Person zur Bestreitung des Lebensunterhalts (Betteln).
 
 ###### § 3 Vorbehalte
 
@@ -62,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Die Sammelbewilligung schliesst andere notwendige Bewilligungen, insbesondere die ausserordentliche Wirtschaftsbewilligung, nicht ein.
 
-<sup>3</sup> Die Bewilligungsinstanz kann weitere Unterlagen über die Organisation und zur Person der Verantwortlichen wie Auszug aus dem Zentralstrafregister, Leumundszeugnis usw. verlangen.
+<sup>3</sup> Die Bewilligungsinstanz kann weitere Unterlagen über die Organisation und zur verantwortlichen Person wie Strafregisterauszug, Betreibungsregisterauszug usw. verlangen. \*
 
 <sup>4</sup> Die Gemeinden können eine abweichende Verfahrensregelung treffen.
 
@@ -70,7 +71,7 @@ beschliesst:
 
 <sup>1</sup> Die Sammelbewilligung ist zu verweigern, wenn:
 
-- a. eine natürliche Person für ihren Lebensunterhalt sammeln will, ohne eine Gegenleistung zu erbringen (Bettel),
+- a. \* …
 - b. die Verantwortlichen nicht Gewähr bieten für die korrekte Durchführung der Sammlung oder die bestimmungsgemässe Verwendung des Ertrages,
 - c. zu erwarten ist, dass die Unkosten der Sammlung in einem Missverhältnis zum Ertrag stehen werden,
 - d. Zweck oder Durchführung der Sammlung gegen die öffentliche Ordnung verstösst oder wegen der Sammlung eine Störung der öffentlichen Ordnung zu erwarten ist,
@@ -92,11 +93,11 @@ beschliesst:
 - b. in unanständiger oder aufdringlicher Weise gesammelt wird,
 - c. die Auflagen und Bedingungen der Bewilligung nicht eingehalten werden.
 
-<sup>2</sup> Bei einem Bewilligungsentzug kann das Sammelergebnis von der Bewilligungsinstanz eingezogen werden. Das eingezogene Sammelergebnis ist in der Regel den Spendern zurückzuerstatten. Sofern die Rückerstattung nicht mehr möglich ist oder die Kosten der Rückerstattung in keinem tragbaren Verhältnis zu den Spenden stehen würden, ist der Ertrag für gemeinnützige Zwecke zu verwenden.
+<sup>2</sup> Bei einem Bewilligungsentzug kann das Sammelergebnis von der Bewilligungsinstanz eingezogen werden. Das eingezogene Sammelergebnis ist in der Regel den Spenderinnen und Spendern zurückzuerstatten. Sofern die Rückerstattung nicht mehr möglich ist oder die Kosten der Rückerstattung in keinem tragbaren Verhältnis zu den Spenden stehen würden, ist der Ertrag für gemeinnützige Zwecke zu verwenden. \*
 
 ###### § 9 Kontrollen
 
-<sup>1</sup> Die Bewilligungsinhaber haben der Bewilligungsinstanz auf deren Ersuchen Einsicht in die Sammelakten und Aufschluss über das Sammelergebnis und dessen Verwendung zu geben.
+<sup>1</sup> Die Inhaberinnen und Inhaber der Sammelbewilligung haben der Bewilligungsinstanz auf deren Ersuchen Einsicht in die Sammelakten und Aufschluss über das Sammelergebnis und dessen Verwendung zu geben. \*
 
 ###### § 10 Gebühren
 
@@ -104,7 +105,7 @@ beschliesst:
 
 ###### § 11 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide der Bewilligungsinstanz kann beim Regierungsrat Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide der Bewilligungsinstanz kann beim Justiz- und Sicherheitsdepartement Verwaltungsbeschwerde geführt werden. \*
 
 ###### § 12 Inkrafttreten
 
@@ -117,7 +118,14 @@ G 1981 37
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 23.03.1981 | 01.07.1981 | Erstfassung | G 1981 37 |
+| § 2 Abs. 1, b. | 11.03.2025 | 01.04.2025 | geändert | G 2025-026 |
+| § 2 Abs. 1, c. | 11.03.2025 | 01.04.2025 | eingefügt | G 2025-026 |
+| § 5 Abs. 3 | 11.03.2025 | 01.04.2025 | geändert | G 2025-026 |
+| § 6 Abs. 1, a. | 11.03.2025 | 01.04.2025 | aufgehoben | G 2025-026 |
 | § 7 Abs. 2 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
+| § 8 Abs. 2 | 11.03.2025 | 01.04.2025 | geändert | G 2025-026 |
+| § 9 Abs. 1 | 11.03.2025 | 01.04.2025 | geändert | G 2025-026 |
+| § 11 Abs. 1 | 11.03.2025 | 01.04.2025 | geändert | G 2025-026 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -125,6 +133,13 @@ G 1981 37
 |---|---|---|---|---|
 | 23.03.1981 | 01.07.1981 | Erlass | Erstfassung | G 1981 37 |
 | 24.05.2016 | 01.08.2016 | § 7 Abs. 2 | geändert | G 2016 83 |
+| 11.03.2025 | 01.04.2025 | § 2 Abs. 1, b. | geändert | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § 2 Abs. 1, c. | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § 5 Abs. 3 | geändert | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § 6 Abs. 1, a. | aufgehoben | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § 8 Abs. 2 | geändert | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § 9 Abs. 1 | geändert | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § 11 Abs. 1 | geändert | G 2025-026 |
 
 [^1]: SRL Nr. 300
 [^2]: heute: Gewerbepolizeigesetz vom 23. Januar 1995, SRL Nr. 955
