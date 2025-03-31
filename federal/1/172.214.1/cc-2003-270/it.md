@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2003-270-20240101-it-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale della difesa, della
 
 (OOrg-DDPS)
 
-del 7 marzo 2003 (Stato 1° gennaio 2024)
+del 7 marzo 2003 (Stato 1° aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -72,7 +72,7 @@ La Segreteria generale esercita le funzioni di cui all’articolo 42 LOGA e assu
 - b.[^13] è incaricata della strategia;
 - b<sup>bis</sup>.[^14] avvia, pianifica, coordina e controlla gli affari del Dipartimento e segue in particolare i principali affari sovradipartimentali;
 - c. attua gli obiettivi strategici del Consiglio federale e del capodipartimento, formula le pertinenti opzioni politiche e ne coordina l’attuazione da parte degli aggruppamenti e degli uffici del DDPS;
-- [tab] c<sup>bis</sup>.[^15] ...
+- c<sup>bis</sup>.[^15] ...
 - c<sup>ter</sup>.[^16] vigila sulla cyberdifesa militare e fa rapporto al Consiglio federale;
 - d. assicura la gestione strategica delle risorse;
 - e. provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
@@ -369,15 +369,16 @@ Per perseguire tali obiettivi l’Ufficio federale dello sport assume in partico
 
 <sup>2</sup>
 
-Per perseguire tale obiettivo, l’UFCS assume in particolare le funzioni seguenti:
+Assume in particolare le funzioni seguenti:[^61]
 
 - a. coordina i lavori della Confederazione nel settore della cibersicurezza;
 - b. effettua analisi tecniche per valutare e contrastare ciberincidenti e ciberminacce, nonché per identificare ed eliminare vulnerabilità nell’ambito della protezione della Svizzera dalle ciberminacce;
 - c. riceve le segnalazioni riguardanti ciberincidenti e ciberminacce e analizza le segnalazioni in relazione alla loro rilevanza per la protezione della Svizzera contro le ciberminacce; al riguardo gestisce il Servizio nazionale di contatto per le ciberminacce;
 - d. pubblica informazioni relative a ciberincidenti, sempre che ciò sia utile per la protezione contro le ciberminacce;
 - e. avvisa le autorità, le organizzazioni e le persone interessate in caso di ciberminacce imminenti o ciberattacchi in corso;
-- f. sostiene i gestori di infrastrutture critiche nell’ambito della protezione contro le ciberminacce; gestisce a tale scopo il team nazionale di risposta alle emergenze informatiche (*Computer Emergency Response Team [CERT])*;
-- g. elabora all’attenzione del Consiglio federale la Ciberstrategia nazionale e ne coordina l’attuazione.
+- f.[^62] gestisce il team nazionale di risposta alle emergenze informatiche;
+- g. elabora all’attenzione del Consiglio federale la Ciberstrategia nazionale e ne coordina l’attuazione;
+- h.[^63] rappresenta la Svizzera in seno ad organi specialistici internazionali di cibersicurezza.
 
 # Capitolo 3: Disposizioni finali
 
@@ -387,7 +388,7 @@ Il DDPS emana un regolamento interno ai sensi dell’articolo 29 OLOGA.
 
 ###### Art. 17 Diritto previgente: abrogazione e modifica
 
-<sup>1</sup> L’ordinanza del 13 dicembre 1999[^61] sull’organizzazione del DDPS è abrogata.
+<sup>1</sup> L’ordinanza del 13 dicembre 1999[^64] sull’organizzazione del DDPS è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato.
 
@@ -401,7 +402,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^62]
+...[^65]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -463,5 +464,8 @@ Allegato
 [^58]: Abrogata dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
 [^59]: Introdotta dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 392).
 [^60]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^61]: [RU 2000 330; 2001 124 art. 12 cpv. 1; 2002 723 all. 2 n. 1, 1453; 2003 237]
-[^62]: La mod. può essere consultata alla RU 2003 1808.
+[^61]: Nuovo testo giusta l’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
+[^62]: Nuovo testo giusta l’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
+[^63]: Introdotta dall’all. n. 1 dell’O del 7 mar. 2025 sulla cibersicurezza, in vigore dal 1° apr. 2025 (RU 2025 169).
+[^64]: [RU 2000 330; 2001 124 art. 12 cpv. 1; 2002 723 all. 2 n. 1, 1453; 2003 237]
+[^65]: La mod. può essere consultata alla RU 2003 1808.
