@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20240301-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20250401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’OFCOM<br>sur les services de télécommunication et <br>les ressources d’adressage[^1]
 
-du 9 décembre 1997 (État le 1<sup>er</sup> mars 2024)
+du 9 décembre 1997 (État le 1<sup>er</sup> avril 2025)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -41,7 +41,7 @@ Annexe 1
 
 - 1. Prescriptions techniques et administratives concernant la gestion et la mise à disposition des données d’annuaire des fournisseurs du service téléphonique public (7<sup>e</sup> édition)
 - 2. Prescriptions techniques et administratives concernant la qualité du service universel (10<sup>e</sup> édition)
-- 3. Prescriptions techniques et administratives concernant l’acheminement et la localisation des appels d’urgence (17<sup>e</sup> édition)
+- 3. Prescriptions techniques et administratives concernant l’acheminement et la localisation des appels d’urgence (18<sup>e</sup> édition)
 - 4. Prescriptions techniques et administratives concernant les interfaces de réseaux et de services de télécommunication (7<sup>e</sup> édition)
 - 5. …
 - 6. Prescriptions techniques et administratives concernant les caractéristiques d’interface du service universel (8<sup>e</sup> édition)

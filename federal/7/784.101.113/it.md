@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20240301-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20250401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFCOM<br>sui servizi di telecomunicazione e gli elementi d’indirizzo[^1]
 
-del 9 dicembre 1997 (Stato 1° marzo 2024)
+del 9 dicembre 1997 (Stato 1° aprile 2025)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -41,7 +41,7 @@ Allegato 1
 
 - 1. Prescrizioni tecniche e amministrative relative alla gestione e alla messa a disposizione dei dati elenco dei fornitori del servizio telefonico pubblico (7<sup>a</sup> edizione)
 - 2. Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (10<sup>a</sup> edizione)
-- 3. Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (17<sup>a</sup> edizione)
+- 3. Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (18<sup>a</sup> edizione)
 - 4. Prescrizioni tecniche e amministrative relative alle interfacce per l’accesso alle reti e ai servizi di telecomunicazione (7<sup>a</sup> edizione)
 - 5. ...
 - 6. Prescrizioni tecniche e amministrative relative alle proprietà delle interfacce del servizio universale (8<sup>a</sup> edizione)
@@ -86,5 +86,5 @@ Allegato 2
 [^4]: RS 784.104
 [^5]: RS 784.104.2
 [^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 12 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 19).
-[^7]: Il contenuto delle prescrizioni tecniche e amministrative n. 1, 4, 7 e 11 non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione Il contenuto delle rimanenti prescrizioni è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo www.fedlex.data.admin.ch > Raccolta ufficiale > Edizioni della RU > anno > riferimento > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando
+[^7]: Il contenuto delle prescrizioni tecniche e amministrative n. 1, 4, 7 e 11 non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione Il contenuto delle rimanenti prescrizioni è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/370 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^8]: Il contenuto delle prescrizioni tecniche e amministrative n. 3, 4, 7, 10, 12 a 15 non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione Il contenuto delle prescrizioni n. 2 è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo www.fedlex.data.admin.ch > Raccolta ufficiale > Edizioni della RU > anno > riferimento > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando
