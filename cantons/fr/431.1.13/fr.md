@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2024/25"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2025/26"
 lang: "fr"
-version: "2024-03-05"
-source: "https://www.lexfind.ch/tolv/237918/fr"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
@@ -12,20 +12,24 @@ format: "pdf"
 431.1.13
 Ordonnance concernant la capacité d'accueil et le test
 d'aptitudes pour le Bachelor of Medicine (BMed)
-à l'Université de Fribourg pour l'année académique 2024/25
-du 05.03.2024 (version entrée en vigueur le 05.03.2024)
+à l'Université de Fribourg pour l'année académique 2025/26
+du 01.04.2025 (version entrée en vigueur le 01.04.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-Le 22 février 2024, la Conférence suisse des hautes écoles, après avoir
+Le 28 février 2025, la Conférence suisse des hautes écoles, après avoir
 constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich
 ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de
-médecine humaine, dentaire, vétérinaire et chiropraxie.
+médecine humaine et dentaire.
 Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la
 possibilité de poursuivre leurs études dans une autre université, étant donné
 qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
-Le Rectorat de l'Université de Fribourg, en sa séance du 5 février 2024, a préavisé favorablement le recours au test d'aptitudes dans ces conditions.
+Les changements d'universités ou de cursus sont, depuis l'année académique
+2025/26, limités aux personnes ayant obtenu un master en médecine dentaire,
+vétérinaire ou chiropratique.
+Le Rectorat de l'Université de Fribourg, en sa séance du 13 janvier 2025, a
+préavisé favorablement le recours au test d'aptitudes dans ces conditions.
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
@@ -36,8 +40,7 @@ La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine
 Art. 2
 Capacité d'accueil
 1
-Pour l'année académique 2024/25, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
-
+Pour l'année académique 2025/26, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 1
 
 431.1.13
@@ -50,7 +53,7 @@ Inscription aux études de médecine humaine
 L'inscription aux études de médecine humaine doit se faire dans les délais
 fixés, auprès de swissuniversities.
 Art. 4
-Test d'aptitudes
+Aptitudes aux études – Test d'aptitudes
 1
 Toute personne qui s'est inscrite aux études de médecine humaine doit se
 soumettre à un test qui a pour but de déterminer ses aptitudes à entreprendre
@@ -66,13 +69,13 @@ Participation aux frais
 Les candidats et candidates doivent s'acquitter d'une participation de
 300 francs aux frais liés au déroulement du test d'aptitudes.
 2
-Toute personne n'ayant pas versé ce montant jusqu'au 21 mai 2024 au plus
+Toute personne n'ayant pas versé ce montant jusqu'au 20 mai 2025 au plus
 tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 Art. 7
 Date du test d'aptitudes
 1
 Conformément à la décision de la Conférence suisse des hautes écoles, le
-test d'aptitudes pour l'année académique 2024/25 est fixé au 5 juillet 2024.
+test d'aptitudes pour l'année académique 2025/26 est fixé au 4 juillet 2025.
 Art. 8
 Irrégularités pendant le test d'aptitudes
 1
@@ -100,20 +103,14 @@ décision sujette à recours.
 4
 
 Art. 9
-Attribution des places et des lieux d'études
+Attribution des places d'études
 1
-swissuniversities attribue les places d'études sur la base des résultats du test
-d'aptitudes.
+Les candidats et candidates sont admis aux études de médecine sur la base
+d'un test d'aptitudes (art. 4).
 2
-Elle répartit les candidats et candidates ayant obtenu un résultat suffisant au
-test d'aptitudes entre les universités qui appliquent la procédure du test d'aptitudes. Lors de l'attribution, les capacités d'accueil des universités sont prises
-en compte.
+L'attribution des places d'études est effectuée par swissuniversities, conformément à son règlement du 25 octobre 2023 relatif à l'attribution des places
+d'études.
 3
-Lors de l'attribution des lieux d'études, swissuniversities tient compte, dans
-la mesure du possible, des souhaits des candidats et candidates en prenant en
-considération le domicile, le résultat du test d'aptitudes ainsi que, dans des
-cas exceptionnels, la situation personnelle du candidat ou de la candidate.
-4
 Demeurent réservées les conditions d'admission de l'Université de Fribourg.
 Art. 10
 Candidats et candidates refusés
@@ -137,6 +134,12 @@ Fribourg.
 En outre, il communique la décision d'admission aux candidats et candidates
 qui ont opté en premier choix pour une autre université et qui, à la suite d'un
 transfert, ont obtenu une place d'études à l'Université de Fribourg.
+Art. 12
+Confirmation de la place d'études
+1
+Toute personne qui est admise et qui veut faire valoir sa place d'études doit
+le confirmer au Service d'admission et d'inscription dans les dix jours à
+compter de la réception de la décision d'admission.
 
 3
 
@@ -144,13 +147,6 @@ transfert, ont obtenu une place d'études à l'Université de Fribourg.
 
 Université, Bachelor of Medicine (BMed) – O
 
-Art. 12
-Confirmation de la place d'études
-1
-Toute personne qui est admise et qui veut faire valoir sa place d'études doit
-le confirmer au Service d'admission et d'inscription dans les dix jours à
-compter de la réception de la décision d'admission.
-2
 En l'absence de cette confirmation, la décision d'admission est annulée et la
 place d'études devient disponible. Les places d'études vacantes sont alors attribuées, selon la procédure décrite à l'article 9, aux candidats et candidates
 de la même volée du test d'aptitudes qui n'ont pas encore obtenu de place
@@ -158,42 +154,20 @@ d'études.
 3
 Dix jours avant le début des cours, la procédure d'attribution est considérée
 comme terminée.
+2
+
 Art. 13
 Changement d'université, changement de voie d'études
 1
-Les étudiants et étudiantes en médecine humaine d'autres universités qui ont
-été admis aux études sur la base du test d'aptitudes peuvent être admis dès la
-deuxième année dans la voie d'études de médecine humaine, dans la mesure
-où ils satisfont aux autres conditions d'admission et où des places d'études
-sont disponibles.
-2
-Les étudiants et étudiantes qui désirent quitter la médecine dentaire pour la
-médecine humaine peuvent être admis dès la deuxième année d'études, à
-condition que les résultats obtenus au test d'aptitudes aient donné droit à l'admission en médecine humaine au moment où ils ont passé le test. De surcroît,
-les autres conditions d'admission doivent être satisfaites et des places d'études
-doivent être disponibles.
-3
 Les étudiants et étudiantes qui, après des études de master réussies en médecine dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent effectuer
 des études en médecine humaine peuvent être admis, dans la mesure où ils
 satisfont aux autres conditions d'admission et où des places d'études sont disponibles.
-4
-Les étudiants et étudiantes d'autres universités qui ont été admis aux études
-de médecine humaine sans passer le test d'aptitudes ainsi que ceux et celles
-qui sont issus d'autres branches d'études peuvent être admis aux études de
-médecine humaine, à condition qu'ils aient suivi la procédure fixée aux articles 4 et 5 de la présente ordonnance. De surcroît, les autres conditions d'admission doivent être satisfaites et des places d'études doivent être disponibles.
 Art. 14
 Dispositions réservées
 1
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg ainsi que les dispositions concernant l'admission des candidats et
 candidates étrangers aux études de médecine à l'Université de Fribourg.
-
-4
-
-431.1.13
-
-Université, Bachelor of Medicine (BMed) – O
-
 Art. 15
 Voies de droit
 1
@@ -203,7 +177,7 @@ d'un recours auprès du Rectorat.
 Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la
 Commission de recours de l'Université de Fribourg.
 
-5
+4
 
 431.1.13
 
@@ -213,7 +187,7 @@ Adoption
 
 Elément touché
 
-05.03.2024
+01.04.2025
 
 Acte
 
@@ -223,17 +197,17 @@ acte de base
 
 Entrée en
 vigueur
-05.03.2024
+01.04.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-05.03.2024
+01.04.2025
 
 Source (ROF depuis 2002)
 
-2024_022
+2025_015
 
 Tableau des modifications – Par article
 Elément touché
@@ -244,8 +218,8 @@ modification
 acte de base
 
 Adoption
-05.03.2024
+01.04.2025
 
-6
+5
 
-2024_022
+2025_015
