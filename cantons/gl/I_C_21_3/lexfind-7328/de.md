@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/243507/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. Januar 2024)
+Vom 12. August 2014 (Stand 1. April 2025)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 14
@@ -215,6 +215,16 @@ Inhalt geändert
 
 SBE 2023 45
 
+11.03.2025
+
+01.04.2025
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2025 5
+
 3
 
 I C/21/3
@@ -309,6 +319,16 @@ Anhang Anhang 1
 Inhalt geändert
 
 SBE 2023 45
+
+Anhang Anhang 1
+
+11.03.2025
+
+01.04.2025
+
+Inhalt geändert
+
+SBE 2025 5
 
 4
 
@@ -694,7 +714,6 @@ x
 x
 
 x
-x
 
 x
 
@@ -715,11 +734,7 @@ x
 x
 
 x
-x
 
-x
-
-x
 x
 
 x
@@ -741,98 +756,16 @@ x
 x
 x
 
-Automatisiert
+x
 
 x
 
-Export
+x
 
 x
 
-Historie
-
 x
 
-Einfach-Abfrage
-
-x
-
-AuslandschweizerStimmregister
-
-x
-
-Personendaten 8
-
-Personendaten 4
-
-x
-
-Personendaten 7
-
-Personendaten 3
-
-x
-
-Personendaten 6
-
-Personendaten 2
-
-x
-
-Personendaten 5
-
-Personendaten 1
-
-Verwaltungsstellen
-Volkswirtschaft und Inneres
-Arbeitslosenkasse
-Volkswirtschaft und Inneres
-Behindertenfragen
-Volkswirtschaft und Inneres
-Fachstelle Asylwesen
-Volkswirtschaft und Inneres
-Pflege und Betreuung
-Volkswirtschaft und Inneres
-Abteilung Kindes- und
-Erwachsenenschutz
-Volkswirtschaft und Inneres
-Abteilung Soziale Dienste
-Volkswirtschaft und Inneres
-Abteilung Landwirtschaft
-Sozialversicherungen Glarus
-Sicherheit und Justiz
-Justizvollzug
-Sicherheit und Justiz
-Abteilung Verwaltungspolizei
-Sicherheit und Justiz
-Betreibungs- und Konkursamt
-Sicherheit und Justiz
-Zivilstandsamt und Zivilstandsund Bürgerrechtsdienst
-Sicherheit und Justiz
-Abteilung Migration und
-Passbüro
-Sicherheit und Justiz
-Hauptabteilung Kantonspolizei
-Sicherheit und Justiz
-Strassenverkehrs- und
-Schifffahrtsamt
-Sicherheit und Justiz
-Zivilschutz
-Sicherheit und Justiz
-Hauptabteilung Staats- und
-Jugendanwaltschaft
-Sicherheit und Justiz
-Sachversicherung,
-Bereich Brandschutz und
-Feuerwehrwesen
-Gemeinde Glarus
-Einwohnerkontrolle
-Gemeinde Glarus Nord
-Einwohnerkontrolle
-Gemeinde Glarus Süd
-Einwohnerkontrolle
-
-x
 x
 
 x
@@ -936,15 +869,6 @@ x
 x
 
 x
-
-x
-
-x
-
-x
-x
-
-x
 x
 
 x
@@ -953,6 +877,125 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Automatisiert
+
+x
+
+Export
+
+x
+
+Historie
+
+x
+
+Einfach-Abfrage
+
+x
+
+AuslandschweizerStimmregister
+
+x
+
+Personendaten 8
+
+Personendaten 4
+
+x
+
+Personendaten 7
+
+Personendaten 3
+
+x
+
+Personendaten 6
+
+Personendaten 2
+
+x
+
+Personendaten 5
+
+Personendaten 1
+
+Verwaltungsstellen
+Volkswirtschaft und Inneres
+Arbeitslosenkasse
+Volkswirtschaft und Inneres
+Behindertenfragen
+Volkswirtschaft und Inneres
+Fachstelle Asylwesen
+Volkswirtschaft und Inneres
+Pflege und Betreuung
+Volkswirtschaft und Inneres
+Abteilung Kindes- und
+Erwachsenenschutz
+Volkswirtschaft und Inneres
+Fachstelle Erbschaft
+Volkswirtschaft und Inneres
+Abteilung Soziale Dienste
+Volkswirtschaft und Inneres
+Abteilung Landwirtschaft
+Volkswirtschaft und Inneres
+Grundbuchamt
+Sozialversicherungen Glarus
+Sicherheit und Justiz
+Justizvollzug
+Sicherheit und Justiz
+Abteilung Verwaltungspolizei
+Sicherheit und Justiz
+Betreibungs- und Konkursamt
+Sicherheit und Justiz
+Zivilstandsamt und Zivilstandsund Bürgerrechtsdienst
+Sicherheit und Justiz
+Abteilung Migration und
+Passbüro
+Sicherheit und Justiz
+Hauptabteilung Kantonspolizei
+Sicherheit und Justiz
+Strassenverkehrs- und
+Schifffahrtsamt
+Sicherheit und Justiz
+Zivilschutz
+Sicherheit und Justiz
+Hauptabteilung Staats- und
+Jugendanwaltschaft
+Sicherheit und Justiz
+Sachversicherung,
+Bereich Brandschutz und
+Feuerwehrwesen
+Gemeinde Glarus
+Einwohnerkontrolle
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
 x
 
 x
@@ -968,3 +1011,58 @@ x
 x
 
 Für die Personendaten 5 ist lediglich das Betreibungsamt zugriffsberechtigt.
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+Automatisiert
+
+Export
+
+Historie
+
+Einfach-Abfrage
+
+AuslandschweizerStimmregister
+
+Personendaten 8
+
+Personendaten 7
+
+Personendaten 6
+
+Personendaten 5
+
+Personendaten 4
+
+Personendaten 3
+
+Personendaten 2
+
+Personendaten 1
+
+Verwaltungsstellen
+Gemeinde Glarus Nord
+Einwohnerkontrolle
+Gemeinde Glarus Süd
+Einwohnerkontrolle
+Evangelisch-Reformierte
+Landeskirche
+x
