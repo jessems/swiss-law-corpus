@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2497/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/1
 
 Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.07.2024)
+Vom 24.01.1991 (Stand 01.04.2025)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -750,6 +750,24 @@ Vom 24.01.1991 (Stand 01.07.2024)
 
 <sup>2</sup> Er führt ein Verzeichnis über Ein- und Austritte.
 
+###### Art. 116a \* Mitgliederregister
+
+<sup>1</sup> Der kantonale Kirchenrat kann für die Landeskirche und die Kirchgemeinde ein gemeinsames Mitgliederregister einrichten und betreiben oder sich an einem solchen beteiligen.
+
+###### Art. 116b \* Datenbearbeitung
+
+<sup>1</sup> Zum Zweck der Führung des Mitgliederregisters und zur allgemeinen Erfüllung der Verwaltungsaufgaben gemäss Artikel 217 Absatz 2 und Artikel 237 der Kirchenordnung sowie Artikel 7 und Artikel 23 der Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Glarus[^2], darf das Mitgliederregister mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden.
+
+<sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1 – 7, gemäss Anhang 1 der Verordnung zum Betrieb einer kantonalen Datenplattform gestützt auf das Einführungsgesetz zum Registerharmonisierungsgesetz (EG RHG)[^3].
+
+<sup>3</sup> Die Datenbearbeitung erfolgt durch die von der Landeskirche oder den Kirchgemeinden autorisierten Personen.
+
+<sup>4</sup> Der kantonale Kirchenrat regelt den Vollzug.
+
+###### Art. 116c \* Datenschutz und Datensicherheit
+
+<sup>1</sup> Sowohl für die Landeskirche wie auch für die Kirchgemeinden gelten die datenschutz- und datensicherheitsrechtlichen Bestimmungen des Kantons Glarus, namentlich das Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG)[^4] sowie die Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG)[^5].
+
 ###### Art. 117 Handlungsfähigkeit für Ein- und Austrittserklärungen
 
 <sup>1</sup> Eintritts- und Austrittserklärungen setzen die Vollendung des 16. Altersjahres voraus.
@@ -766,7 +784,7 @@ Vom 24.01.1991 (Stand 01.07.2024)
 
 ###### Art. 118 Steuererhebung
 
-<sup>1</sup> Zur Deckung ihrer finanziellen Bedürfnisse erheben die Kirchgemeinden Steuern gemäss der Steuergesetzgebung des Kantons Glarus[^2].
+<sup>1</sup> Zur Deckung ihrer finanziellen Bedürfnisse erheben die Kirchgemeinden Steuern gemäss der Steuergesetzgebung des Kantons Glarus[^6].
 
 ###### Art. 119 Steuerpflicht
 
@@ -916,7 +934,7 @@ Vom 24.01.1991 (Stand 01.07.2024)
 
 ###### Art. 142 Ergänzende Bestimmungen
 
-<sup>1</sup> Soweit weder die Kirchenverfassung noch die Kirchenordnung Bestimmungen über die Durchführung der Kirchgemeindeversammlung enthalten, gelten die entsprechenden Bestimmungen des Gemeindegesetzes[^3] und des Gesetzes über die Wahlen und Abstimmungen. Anwendbar sind insbesondere dessen Vorschriften über die Einberufung, das Abstimmungsverfahren und den Ausstand. \*
+<sup>1</sup> Soweit weder die Kirchenverfassung noch die Kirchenordnung Bestimmungen über die Durchführung der Kirchgemeindeversammlung enthalten, gelten die entsprechenden Bestimmungen des Gemeindegesetzes[^7] und des Gesetzes über die Wahlen und Abstimmungen. Anwendbar sind insbesondere dessen Vorschriften über die Einberufung, das Abstimmungsverfahren und den Ausstand. \*
 
 ### 1.6.3. Kirchenrat
 
@@ -1983,6 +2001,9 @@ SBE IV/6 415
 | 06.06.2024 | 01.07.2024 | Art. 218b Abs. 3 | eingefügt | SBE 2024 23 |
 | 06.06.2024 | 01.07.2024 | Art. 218b Abs. 4 | eingefügt | SBE 2024 23 |
 | 06.06.2024 | 01.07.2024 | Art. 218b Abs. 5 | eingefügt | SBE 2024 23 |
+| 14.11.2024 | 01.04.2025 | Art. 116a | eingefügt | SBE 2025 3 |
+| 14.11.2024 | 01.04.2025 | Art. 116b | eingefügt | SBE 2025 3 |
+| 14.11.2024 | 01.04.2025 | Art. 116c | eingefügt | SBE 2025 3 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2054,6 +2075,9 @@ SBE IV/6 415
 | Art. 114 Abs. 5 | 12.11.2009 | 12.11.2009 | eingefügt | - |
 | Art. 115 Abs. 3 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 116 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
+| Art. 116a | 14.11.2024 | 01.04.2025 | eingefügt | SBE 2025 3 |
+| Art. 116b | 14.11.2024 | 01.04.2025 | eingefügt | SBE 2025 3 |
+| Art. 116c | 14.11.2024 | 01.04.2025 | eingefügt | SBE 2025 3 |
 | Art. 119 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 121 | 11.11.2004 | 11.11.2004 | aufgehoben | - |
 | Art. 124 Abs. 1 | 30.05.2013 | 01.01.2014 | geändert | SBE 2014 59 |
@@ -2262,5 +2286,9 @@ SBE IV/6 415
 | Art. 239 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 
 [^1]: GS IV A/1/4
-[^2]: GS VI C
-[^3]: GS II E/2
+[^2]: GS IV A/1/4
+[^3]: GS I C/21/2
+[^4]: GS I F/1
+[^5]: GS I F/2
+[^6]: GS VI C
+[^7]: GS II E/2
