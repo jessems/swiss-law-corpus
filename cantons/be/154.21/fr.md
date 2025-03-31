@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242659/fr"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/253729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.08.2024)
+du 22.02.1995 (état au 01.04.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -24,17 +24,14 @@ sur proposition de la Direction des finances,
 arrête:
 
 1 Dispositions générales
-Art. 1
-Champ d'application
+Art. 1 Champ d'application
 1
 La présente ordonnance avec les annexes I à IX régit la perception d'émoluments par l'administration cantonale.
 2
 
 Les dispositions de la législation spéciale en matière d'émoluments sont réservées ainsi que la rétribution de prestations de services que fournit l'Etat
 sans en avoir la souveraineté.
-Art. 2
-
-Prestations soumises à émolument, absence de disposition tarifaire
+Art. 2 Prestations soumises à émolument, absence de disposition tarifaire
 1
 Les prestations indiquées dans la présente ordonnance et ses annexes sont
 soumises à émolument.
@@ -47,7 +44,10 @@ sauf si elles relèvent d'une procédure administrative.
 Les prestations qui relèvent d'une procédure administrative et qui ne sont pas
 indiquées dans la présente ordonnance et ses annexes sont régies par l'article
 14.
-
+Art. 2a * Couverture des coûts
+1
+Les émoluments doivent couvrir l’ensemble des coûts occasionnés au canton
+par la prestation concernée. La législation spéciale est réservée.
 1)
 
 Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
@@ -58,20 +58,13 @@ Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (L
 
 2
 
-Art. 2a *
-Couverture des coûts
-1
-Les émoluments doivent couvrir l’ensemble des coûts occasionnés au canton
-par la prestation concernée. La législation spéciale est réservée.
 2
 
 La couverture des coûts est évaluée sur la base des éléments de coûts présentés dans le calcul des marges contributives (art. 22 LFP2)).
-Art. 3
-Ajustement périodique
+Art. 3 Ajustement périodique
 1
 Le Conseil-exécutif contrôle et ajuste régulièrement le montant des émoluments.
-Art. 4
-Système de points
+Art. 4 Système de points
 1
 Les émoluments de la présente ordonnance sont en principe fixés en nombre
 de points.
@@ -83,8 +76,7 @@ La valeur du point est de 1 franc.
 
 Pour obtenir le montant de l'émolument exprimé en francs, on multiplie le
 nombre de points par la valeur du point.
-Art. 5
-Exception au système de points
+Art. 5 Exception au système de points
 1
 Les émoluments de l'Office de la circulation routière et de la navigation sont
 fixés en francs.
@@ -93,8 +85,7 @@ fixés en francs.
 L'Office de la circulation routière et de la navigation s'engage à contrôler et à
 ajuster chaque année le montant des émoluments qu'il prélève en fonction des
 coûts et du renchérissement.
-Art. 6
-Types d'émoluments
+Art. 6 Types d'émoluments
 1
 La présente ordonnance et ses annexes prévoient trois types d'émoluments:
 a
@@ -106,32 +97,26 @@ les émoluments dont le montant reste à fixer entre une limite supérieure
 et une limite inférieure données (selon un barème cadre);
 les émoluments dont le montant est calculé en fonction du temps requis.
 
-Art. 7
-
-Principes de calcul
+Art. 7 Principes de calcul
 1 Barème cadre
 1
 Les émoluments auxquels s'applique le barème cadre sont calculés en fonction
 a
+b
+c
 2)
 
 du total des charges,
+de l'importance de l'affaire pour la personne assujettie et de l'intérêt que
+présente pour elle l'opération ainsi que
+de la situation économique de la personne assujettie.
 RSB 620.0
 
 3
 
 154.21
 
-b
-
-de l'importance de l'affaire pour la personne assujettie et de l'intérêt que
-présente pour elle l'opération ainsi que
-de la situation économique de la personne assujettie.
-
-c
-
-Art. 8
-2 Emolument fixé en fonction du temps
+Art. 8 2 Emolument fixé en fonction du temps
 1
 L'émolument fixé en fonction du temps est calculé comme suit d'après le
 temps qu'il faut à l'agent cantonal ou à l'agente cantonale pour effectuer
@@ -152,25 +137,19 @@ peut être prévu pour certaines prestations de services.
 3
 
 Les autorités qui tiennent leur propre comptabilité analytique peuvent appliquer des taux horaires dérogatoires.
-Art. 9
-
-3 Opérations exigeant un nombre considérable d'heures
+Art. 9 3 Opérations exigeant un nombre considérable d'heures
 de travail
 1
 Pour les opérations exigeant un nombre considérable d'heures de travail, un
 émolument d'un montant correspondant au plus au double de l'émolument fixe
 ou du maximum du barème cadre peut être perçu.
-Art. 9a *
-
-Réduction des émoluments pour des prestations de services de
+Art. 9a * Réduction des émoluments pour des prestations de services de
 même nature
 1
 Lorsque, dans une même phase de travail, un grand nombre de prestations
 de services de même nature est fourni à des bénéficiaires ou qu’une prestation
 de service est fournie à un grand nombre de bénéficiaires, l’émolument normalement dû pour cette prestation peut être réduit d’un quart au maximum.
-Art. 10
-
-Composition des émoluments
+Art. 10 Composition des émoluments
 1 Emolument forfaitaire
 1
 Les émoluments fixés dans l'ordonnance et ses annexes comprennent les
@@ -181,14 +160,12 @@ telles que frais de personnel, de locaux, de matériel, des appareils et des mac
 
 4
 
-Art. 11
-2 Services particuliers
+Art. 11 2 Services particuliers
 1
 Les services particuliers au sens de l'article 42, 2e alinéa de la loi sur les finances3) sont facturés en supplément. Cela concerne en particulier les avis de
 droit et les recherches confiés à des tiers et analogues, ainsi que les dépenses
 spéciales en débours, matériel et appareils.
-Art. 12
-3 Corapports
+Art. 12 3 Corapports
 1
 Les charges concernant les corapports sont comprises dans les émoluments
 forfaitaires.
@@ -203,21 +180,20 @@ des corapports dans les limites prescrites.
 
 Les opérations exigeant un nombre considérable d'heures de travail selon
 l'article 9 sont réservées.
-Art. 13
-Indigence
+Art. 13 Indigence
 1
 Si la personne assujettie prouve qu'elle se trouve dans l'indigence, les émoluments peuvent, sur requête, être remis en partie ou totalement.
 2
 
 L'autorité qui perçoit les émoluments ou la division administrative financièrement compétente qui est désignée par la Direction ou la Chancellerie d'Etat ordonne cette remise des émoluments.
-Art. 13a * Perception des intérêts moratoires
+Art. 13a *
+Perception des intérêts moratoires
 1
 Les intérêts moratoires dont le montant est inférieur à 10 points ne sont pas
 perçus.
 
 2 Emoluments concernant les procédures administratives
-Art. 14
-Absence de dispositions tarifaires
+Art. 14 Absence de dispositions tarifaires
 1
 Dans les cas où ni la présente ordonnance, ni ses annexes, ni quelque autre
 texte législatif ne contiennent de dispositions tarifaires concernant une procédure administrative, les émoluments sont calculés en fonction du temps.
@@ -230,8 +206,7 @@ Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (L
 
 154.21
 
-Art. 15
-Cas particuliers de liquidation de la procédure
+Art. 15 Cas particuliers de liquidation de la procédure
 1
 Lorsqu'une procédure administrative est liquidée parce qu'elle est devenue
 sans objet ou du fait d'une transaction ou d'un retrait de requête, le montant de
@@ -240,12 +215,10 @@ l'émolument peut être raisonnablement réduit ou totalement supprimé.
 
 En règle générale, les émoluments de l'article 11 pour services particuliers
 restent dus.
-Art. 16
-Reconsidération
+Art. 16 Reconsidération
 1
 Un émolument de 100 à 400 points est perçu pour le traitement d'une demande de reconsidération si l'absence de motifs de reconsidération est constatée.
-Art. 17
-Règlements, plans *
+Art. 17 Règlements, plans *
 1
 L’approbation de règlements et de plans des communes et des régions
 d’aménagement n’est pas soumise à émolument. *
@@ -257,14 +230,12 @@ un émolument de 400 à 4000 points. *
 3
 
 L’examen préalable d’actes législatifs communaux au sens de l’article 55, alinéa 2 de la loi du 16 mars 1998 sur les communes (LCo) 4) est facturé en fonction du temps requis. *
-Art. 18
-Etude d'impact sur l'environnement
+Art. 18 Etude d'impact sur l'environnement
 1
 L'émolument pour la participation d'autorités cantonales à des études d'impact sur l'environnement est fixé en fonction du temps requis.
 Art. 18a *
-
-Procédure directrice au sens de la loi de coordination et permis de
-construire
+Procédure directrice au sens de la loi de coordination et permis
+de construire
 1
 L’autorité directrice au sens de la loi de coordination du 21 mars 1994
 (LCoord)5) et l’autorité d’octroi du permis de construire perçoivent, en sus de
@@ -281,8 +252,7 @@ RSB 724.1
 6
 
 3 Emoluments concernant les procédures de justice administrative
-Art. 19
-Recours en général
+Art. 19 Recours en général
 1
 Un émolument forfaitaire de 200 à 4000 points est perçu pour les décisions
 sur recours dans des affaires de justice administrative.
@@ -290,9 +260,7 @@ sur recours dans des affaires de justice administrative.
 
 Un émolument forfaitaire de 100 à 1000 points est perçu pour les décisions
 sur recours concernant des décisions incidentes.
-Art. 20
-
-Cas particuliers
+Art. 20 Cas particuliers
 1 Emoluments supplémentaires
 1
 Un émolument supplémentaire de 150 à 600 points est perçu pour les audiences d'instruction et les inspections des lieux.
@@ -300,8 +268,7 @@ Un émolument supplémentaire de 150 à 600 points est perçu pour les audiences
 
 Le montant de l'émolument forfaitaire global peut être raisonnablement relevé
 lorsque plusieurs parties forment un recours commun.
-Art. 21
-2 Réduction de l'émolument
+Art. 21 2 Réduction de l'émolument
 1
 Lorsqu'un recours est irrecevable ou lorsqu'une procédure est liquidée parce
 qu'elle est devenue sans objet ou du fait d'une transaction, d'un désistement ou
@@ -315,8 +282,7 @@ En règle générale, les émoluments de l'article 11 restent dus.
 S'il est statué sur plusieurs recours en une seule décision sur recours, le
 montant de l'émolument forfaitaire perçu auprès de chacun des recourants
 peut être raisonnablement réduit.
-Art. 22
-3 Révision, interprétation et rectification
+Art. 22 3 Révision, interprétation et rectification
 1
 Un émolument de 100 à 500 points est perçu pour le traitement d'une demande de révision si l'absence de motifs de révision est constatée.
 2
@@ -324,8 +290,7 @@ Un émolument de 100 à 500 points est perçu pour le traitement d'une demande d
 La procédure d'interprétation ou de rectification ne donne pas lieu au versement d'émoluments.
 
 4. Autres émoluments
-Art. 23
-Emoluments de chancellerie
+Art. 23 Emoluments de chancellerie
 1
 Le barème suivant s’applique aux émoluments de chancellerie:
 a * pour les photocopies en noir et blanc, la page: 0,4 à 2 points;
@@ -344,9 +309,7 @@ points.
 2
 Les Directions fixent elles-mêmes la hauteur des émoluments qu’elles perçoivent pour les photocopies. Elles peuvent accorder des rabais de quantité
 dans les limites du barème-cadre. *
-Art. 24
-
-Imprimés en général
+Art. 24 Imprimés en général
 1 Textes législatifs
 1
 Les tirés à part de textes législatifs sont fournis au tarif suivant:6)
@@ -442,8 +405,7 @@ Les projets de textes soumis au référendum sont fournis à titre gratuit.
 Les Directions et la Chancellerie d'Etat peuvent, dans des cas motivés, fournir
 des textes législatifs à titre gratuit lorsque cela sert l'accomplissement de
 tâches publiques.
-Art. 25
-2 Rapports, documents d'information, annuaires
+Art. 25 2 Rapports, documents d'information, annuaires
 1
 Les rapports, documents d’information, annuaires, documents soumis à la
 consultation et autres documents analogues sont fournis au tarif suivant: *
@@ -536,12 +498,10 @@ marché.
 Les Directions et la Chancellerie d'Etat peuvent, dans des cas motivés, fournir
 des rapports, des documents d'information ou des annuaires à titre gratuit
 lorsque cela sert l'accomplissement de tâches publiques.
-Art. 26
-Adresses
+Art. 26 Adresses
 1
 Les adresses (étiquettes) sont fournies à des fins commerciales au tarif suivant: 40 points pour un nombre inférieur à 100 et 10 points pour chaque centaine supplémentaire (même incomplète).
-Art. 27
-Renseignements oraux
+Art. 27 Renseignements oraux
 1
 Les renseignements oraux qui ne concernent pas des procédures cantonales
 pendantes sont fournis à titre gratuit.
@@ -549,9 +509,7 @@ pendantes sont fournis à titre gratuit.
 
 Les renseignements qui nécessitent des travaux particulièrement importants
 seront fournis par écrit.
-Art. 28
-
-Autres renseignements
+Art. 28 Autres renseignements
 1 Principe
 1
 Les renseignements écrits, les expertises et documents analogues qui ne
@@ -568,8 +526,7 @@ percevoir des émoluments dans le cadre de ses compétences en matière d'autori
 
 10
 
-Art. 29
-2 Exceptions
+Art. 29 2 Exceptions
 1
 Il n'est pas perçu d'émoluments pour les renseignements au sens de l'article
 28 lorsqu'ils sont fournis
@@ -583,8 +540,7 @@ droit privé;
 par des particuliers qui accomplissent des tâches publiques;
 dans les cas concernant des subventions cantonales.
 
-Art. 30
-Accès aux informations *
+Art. 30 Accès aux informations *
 1
 La procédure au sens de l'article 30 de la loi du 2 novembre 1993 sur l'information et l'aide aux médias (LIAM)7) pour avoir accès à des informations est en
 principe gratuite. *
@@ -595,28 +551,25 @@ Tout travail particulier occasionné (recherches approfondies, traitement d'info
 
 …*
 
-Art. 31
-
-Protection des données
+Art. 31 Protection des données
 1 Conformément à l'article 20 de la loi sur la protection des données
 1
 La consultation du registre des fichiers est gratuite.
-Art. 32 *
-
-2 Conformément à l'article 21 de la loi sur la protection des données
+Art. 32 * 2 Conformément à l'article 21 de la loi sur la protection des données
 1
 La communication de renseignements et la consultation de données conformément à l’article 21 de la loi du 19 février 1986 sur la protection des données
 (LCPD)8) sont gratuites.
-Art. 33
-
-3 Conformément aux articles 23 s. de la loi sur la protection des
-données
+Art. 33 3 Conformément aux articles 23 s. de la loi sur la protection des données
 1
 Les décisions positives prises conformément aux articles 23 et 24 de la loi sur
 la protection des données9) sont en principe gratuites.
 2
 
 Un émolument de traitement de 30 à 200 points est exigé de la personne requérante qui a été à l'origine d'un traitement de données illicite.
+3
+
+Un émolument de traitement de 100 à 400 points est perçu pour les décisions
+de rejet.
 7)
 8)
 9)
@@ -629,12 +582,7 @@ RSB 152.04
 
 154.21
 
-3
-
-Un émolument de traitement de 100 à 400 points est perçu pour les décisions
-de rejet.
-Art. 34
-Cours et exposés
+Art. 34 Cours et exposés
 1
 Pour assister aux cours et aux exposés organisés par l'administration cantonale, les tiers versent un émolument de 125 à 400 points par demi-journée.
 2
@@ -650,8 +598,7 @@ publiques.
 4
 
 Aucun émolument n'est prélevé lorsque les manifestations intéressent exclusivement le canton.
-Art. 35
-Enquêtes menées dans l'exercice du droit de surveillance
+Art. 35 Enquêtes menées dans l'exercice du droit de surveillance
 1
 Lorsqu'une enquête menée dans l'exercice du droit de surveillance révèle des
 faits contraires à l'ordre ou à la loi, les émoluments sont en règle générale imputés à la personne, la corporation ou l'établissement qui a fait l'objet de l'enquête, en fonction des conclusions de celle-ci.
@@ -659,14 +606,12 @@ faits contraires à l'ordre ou à la loi, les émoluments sont en règle génér
 
 Les enquêtes menées dans l'exercice du droit de surveillance sont facturées
 en fonction du temps requis.
-Art. 36
-Sommations
+Art. 36 Sommations
 1
 Un émolument de 20 à 80 points peut être perçu pour les sommations. *
 
 5. Dispositions transitoires et dispositions finales
-Art. 37
-Modification de textes législatifs
+Art. 37 Modification de textes législatifs
 1
 Les textes suivants sont modifiés:
 1.
@@ -680,6 +625,7 @@ Ordonnance du 3 mars 1982 sur l'admission de travailleurs étrangers
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
 Ordonnance du 10 novembre 1993 concernant la surveillance des fondations et des institutions de prévoyance (Ordonnance sur les fondations;
 RSB 212.223.1)10):
+
 Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de prévoyance (OSFI); RSB 212.223.1
 
 154.21
@@ -862,8 +808,7 @@ publicitaires et les expositions (RSB 935.993.5):
 57. Ordonnance du 28 février 1961 portant exécution du concordat du 20
 juillet 1944 sur le commerce des armes et des munitions (RSB
 943.511.1):
-Art. 38
-Abrogation de textes législatifs
+Art. 38 Abrogation de textes législatifs
 1
 Les textes suivants sont abrogés:
 1.
@@ -923,8 +868,7 @@ Ordonnance du 7 octobre 1987 fixant les émoluments de la Direction des
 forêts pour les activités relatives à la pêche ou relevant de l'Inspection de
 la pêche (RSB 923.60)
 
-Art. 39
-Entrée en vigueur
+Art. 39 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mai 1995.
 
@@ -1290,8 +1234,8 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.01.2002
 01.01.2002
@@ -3038,10 +2982,19 @@ Annexe 05A
 Annexe 05B
 
 19.06.2024
+12.02.2025
+19.02.2025
+19.02.2025
 
 01.08.2024
+01.04.2025
+01.04.2025
+01.04.2025
 
 Annexe 07
+Annexe 02H
+Annexe 05A
+Annexe 05B
 
 introduit
 Contenu modifié
@@ -3061,9 +3014,15 @@ modifiés
 Titre et contenu
 modifiés
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 
 24-019
 24-034
+25-017
+25-018
+25-018
 
 29
 
@@ -4009,14 +3968,14 @@ Annexe 02H
 01.01.2020
 01.10.2022
 
+Annexe 02H
 Annexe 02I
-Annexe 03
 
+12.02.2025
 24.08.2022
-29.10.1997
 
+01.04.2025
 01.10.2022
-01.01.1998
 
 Modification
 
@@ -4064,8 +4023,8 @@ introduit
 introduit
 Titre et contenu
 modifiés
-introduit
 Contenu modifié
+introduit
 
 01-75
 04-77
@@ -4106,8 +4065,8 @@ Contenu modifié
 19-062
 19-062
 22-074
+25-017
 22-074
-97-103
 
 154.21
 
@@ -4138,7 +4097,9 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
+Annexe 03
 
+29.10.1997
 26.11.1997
 17.06.1998
 18.11.1998
@@ -4162,6 +4123,7 @@ Annexe 03
 23.10.2019
 
 Entrée en vigueur
+01.01.1998
 01.02.1998
 01.09.1998
 01.02.1999
@@ -4247,16 +4209,11 @@ Annexe 04A
 01.01.2019
 01.01.2020
 
-Annexe 04A
-
-23.06.2021
-
-01.01.2022
-
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4300,8 +4257,8 @@ Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
-Contenu modifié
 
+97-103
 98-2
 98-44
 99-1
@@ -4343,7 +4300,6 @@ Contenu modifié
 17-006
 18-081
 19-062
-21-060
 
 35
 
@@ -4353,6 +4309,7 @@ Elément
 
 Décision
 
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -4379,6 +4336,7 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 
+23.06.2021
 29.08.2007
 14.10.2009
 09.11.2011
@@ -4406,6 +4364,7 @@ Annexe 05A
 23.10.2019
 
 Entrée en vigueur
+01.01.2022
 01.11.2007
 01.01.2010
 01.01.2012
@@ -4462,8 +4421,7 @@ Annexe 05A
 01.01.2023
 01.06.2024
 
-Annexe 05B
-Annexe 05B
+Annexe 05A
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -4472,6 +4430,7 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 
+19.02.2025
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4479,9 +4438,8 @@ Annexe 05B
 24.10.2001
 22.01.2003
 26.02.2003
-20.10.2004
-17.05.2006
 
+01.04.2025
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4489,8 +4447,6 @@ Annexe 05B
 01.01.2002
 01.04.2003
 01.05.2003
-01.01.2005
-01.01.2007
 
 Modification
 
@@ -4520,10 +4476,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Titre et contenu
-modifiés
-Titre et contenu
-modifiés
 Contenu modifié
 Titre et contenu
 modifiés
@@ -4532,7 +4484,11 @@ modifiés
 Contenu modifié
 Titre et contenu
 modifiés
+Titre et contenu
+modifiés
 Contenu modifié
+Titre et contenu
+modifiés
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4542,6 +4498,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+21-060
 07-93
 09-119
 11-134
@@ -4573,6 +4530,7 @@ Contenu modifié
 21-127
 22-109
 24-019
+25-018
 96-10
 96-35
 97-1
@@ -4580,8 +4538,6 @@ Contenu modifié
 01-81
 03-19
 03-31
-04-84
-06-66
 
 154.21
 
@@ -4602,7 +4558,11 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
+Annexe 05B
+Annexe 05B
 
+20.10.2004
+17.05.2006
 25.10.2006
 20.08.2008
 12.08.2009
@@ -4616,6 +4576,8 @@ Annexe 05B
 24.04.2024
 
 Entrée en vigueur
+01.01.2005
+01.01.2007
 01.11.2006
 01.11.2008
 01.11.2009
@@ -4628,6 +4590,7 @@ Entrée en vigueur
 01.01.2022
 01.06.2024
 
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4654,13 +4617,11 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
-Annexe 07
-Annexe 07
-Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
 
+19.02.2025
 26.02.1997
 17.09.2003
 23.03.2005
@@ -4690,10 +4651,8 @@ Annexe 07
 09.08.1995
 09.10.1996
 18.12.1996
-08.10.1997
-25.10.2000
-27.11.2002
 
+01.04.2025
 01.05.1997
 01.01.2004
 01.06.2005
@@ -4723,9 +4682,6 @@ Annexe 07
 01.10.1995
 01.01.1997
 01.04.1997
-01.01.1998
-01.01.2001
-01.01.2003
 
 Modification
 
@@ -4741,8 +4697,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
 Titre modifié
 Contenu modifié
 Contenu modifié
@@ -4772,10 +4731,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+04-84
+06-66
 06-114
 08-94
 09-91
@@ -4787,6 +4745,7 @@ Contenu modifié
 19-076
 21-127
 24-019
+25-018
 97-28
 03-88
 05-25
@@ -4816,9 +4775,6 @@ Contenu modifié
 95-48
 96-85
 97-16
-97-76
-00-112
-03-5
 
 37
 
@@ -4841,7 +4797,13 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
 
+08.10.1997
+25.10.2000
+27.11.2002
 25.06.2003
 23.06.2004
 30.06.2004
@@ -4857,6 +4819,9 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.01.1998
+01.01.2001
+01.01.2003
 01.08.2003
 01.08.2004
 01.09.2004
@@ -4874,9 +4839,6 @@ Entrée en vigueur
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
-Annexe 08
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4929,9 +4891,6 @@ Annexe 08
 04.09.2013
 18.09.2013
 29.10.2014
-29.10.2014
-05.11.2014
-21.10.2015
 
 01.01.2022
 01.04.2024
@@ -4960,14 +4919,14 @@ Annexe 08
 01.01.2014
 01.01.2014
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5009,10 +4968,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+97-76
+00-112
+03-5
 03-68
 04-54
 04-55
@@ -5053,9 +5012,6 @@ Contenu modifié
 13-72
 13-80
 14-100
-14-101
-14-109
-15-82
 
 154.21
 
@@ -5068,6 +5024,9 @@ Décision
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -5084,6 +5043,9 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+29.10.2014
+05.11.2014
+21.10.2015
 11.11.2015
 23.10.2019
 30.10.2019
@@ -5104,6 +5066,9 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2016
 01.01.2016
 01.01.2020
 01.01.2020
@@ -5128,6 +5093,9 @@ Modification
 Référence ROB
 
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -5146,6 +5114,9 @@ Contenu modifié
 introduit
 Contenu modifié
 
+14-101
+14-109
+15-82
 15-95
 19-062
 19-065
@@ -6823,12 +6794,12 @@ temps requis
 
 154.21-A2H
 
-Annexe 2H: Emoluments de l'Office de l’environnement et de l’énergie
+Annexe 2H : Émoluments de l’Office de l’environnement et de l’énergie
 (OEE)
-(état au 01.10.2022)
+(état au 01.04.2025)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
-obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l’article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+régis par l’article 8 de la partie générale.
 
 1.1
 
@@ -6842,19 +6813,13 @@ Rapports techniques, prises de position et expertises
 
 Principe
 
-1.2.2
-
-Téléphonie mobile : procédures simplifiées (modifications mineures, application du
-facteur de correction pour les antennes adaptatives bénéficiant d’une autorisation,
-adaptations n’étant pas considérées comme des modifications d’après l’ordonnance fédérale du 23 décembre 1999 sur la protection contre le rayonnement non
-ionisant [ORNI]1)
-
-1.3
-
-Décisions concernant la protection contre les immissions
-
 1.4
 
+Téléphonie mobile : procédures simplifiées (modifications mineures ; application du
+facteur de correction pour les antennes adaptatives bénéficiant d’une autorisation ;
+adaptations n’étant pas considérées comme des modifications d’après l’ordonnance fédérale du 23 décembre 1999 sur la protection contre le rayonnement non
+ionisant [ORNI] 1)
+Décisions concernant la protection contre les immissions et les entreprises concessionnaires
 Mesures sur des installations stationnaires
 
 1.4.1
@@ -6865,30 +6830,34 @@ Exécution de la mesure
 1.4.3
 1.4.4
 
-Utilisation d'appareils de mesures, en supplément par appareil et par utilisation
-Appréciation d'une installation soumise à une obligation de mesure
+Utilisation d’appareils de mesures, en supplément par appareil et par utilisation
+Appréciation d’une installation soumise à une obligation de mesure
 Réalisation de mesures sur des groupes électrogènes de secours jusqu’à 800 kW
-Installations de combustion alimentées à huile de chauffage « extra légère » ou au
-gaz jusqu’à 1 MW
-Gestion (formulaires, évaluations) des installations de combustion d'une puissance
-calorifique ne dépassant pas un mégawatt alimentées à l'huile «extra-légère» ou
-au gaz, par contrôle de combustion
-Installations de combustion alimentées au bois ne dépassant pas 70 kW
-Gestion (formulaires, évaluations) des installations de combustion alimentées au
-bois et d'une puissance calorifique ne dépassant pas 70 kW, par contrôle de combustion
-Mesure périodique des installations de combustion alimentées manuellement au
-bois ne dépassant pas 70 kW et soumises à l’obligation de mesure
-Mesure périodique des installations de combustion alimentées automatiquement
-au bois ne dépassant pas 70 kW et soumises à l’obligation de mesure
-Mesure supplémentaire des émissions de poussières
+Installations de combustion alimentées à l’huile de chauffage « extra légère » ou
+au gaz jusqu’à une puissance calorifique de 1 MW et installations de combustion
+alimentées au bois jusqu’à une puissance calorifique de 70 kW
+Émolument administratif, par contrôle de combustion
+Sommations
+…
+…
+…
+…
+…
+…
+
+1.2.2
+
+1.3
 
 1.5
 1.5.1
+1.5.2
 1.6
 1.6.1
 1.6.2
 1.6.3
 1.6.4
+1.6.5
 
 1
 
@@ -6906,21 +6875,27 @@ selon le temps requis
 50 à 250
 350 à 750
 
-16
-
-16
-260
-240
-35
+30
+50
 
 2
 
 154.21-A2H
-1.6.5
 
-Mesure liée à une plainte
+1.7
+1.7.1
+1.7.2
 
-selon le temps requis
+Concessions pour le contrôle des installations de combustion alimentées à l’huile
+de chauffage « extra légère » ou au gaz jusqu’à une puissance calorifique de
+1 MW et des installations de combustion alimentées au bois jusqu’à une puissance
+calorifique de 70 kW
+Octroi d’une concession, par entreprise de mesure
+Émolument supplémentaire pour les entreprises de mesure annonçant plus de
+quatre personnes chargées de réaliser les mesures (par personne supplémentaire)
+
+1000
+250
 
 1
 
@@ -8180,7 +8155,7 @@ RSB 215.326.2
 
 Annexe 5A: Émoluments de la Direction de la sécurité (sans l'OCRN et la
 Police cantonale)
-(état au 01.06.2024)
+(état au 01.0604.20242025)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
@@ -8290,6 +8265,7 @@ Points
 4.1
 5.
 5.1
+
 5.1.1
 5.1.2 à 5.1.4
 5.1.5
@@ -8315,7 +8291,7 @@ Refus d'entrer en matière sur une demande de naturalisation ou radiation du
 rôle d'une procédure de naturalisation pour une demande déposée par une
 personne étrangère mineure naturalisée sans ses parents
 État civil
-Traitement d'une requête en changement de nom (art. 30, al. 1 CC1)
+Traitement d'une requête en changement de nom (art. 30, al. 1 CC 1)
 Communication de données personnelles aux autorités de la commune d'origine (art. 49a OEC2 et art. 16, al. 1 OCEC3)
 a sur demande, dans un cas particulier
 b communication systématique d'événements, par événement
@@ -8376,6 +8352,7 @@ gratuit
 154.21-A5A
 Points
 5.3
+
 5.3.1
 5.3.2 à 5.3.4
 5.3.5
@@ -8453,7 +8430,7 @@ Bloc de feuilles d'annonce, par unité, frais de port inclus
 250
 100
 
-800
+8001000
 
 100
 200
@@ -8549,8 +8526,10 @@ canton de Berne, frais inclus, hors TVA
 100
 200
 20
+
 1000
 600
+
 80
 10
 
@@ -8581,7 +8560,7 @@ canton de Berne, frais inclus, hors TVA
 
 Annexe 5B: Émoluments de l'Office de la circulation routière et de la
 navigation (OCRN)
-(état au 01.06.2024)
+(état au 01.0604.20242025)
 Les émoluments suivants sont exprimés en francs.
 CHF
 1.
@@ -8622,7 +8601,6 @@ Examens et courses de contrôle pour toutes les catégories
 1.8
 1.8.1
 1.8.2
-1.8.3
 
 1
 
@@ -8632,8 +8610,10 @@ Examens théoriques de conduite de véhicules et de bateaux
 a Examen en groupe
 b Examen individuel
 c…
-d Examen individuel conformément à l'ordonnance réglant l'admission des
-chauffeurs (OACP)1
+d Examen individuel conformément à l'ordonnance fédérale du 15 juin
+2007 réglant l'admission des conducteurs au transport de personnes et de
+marchandises par route (ordonnance réglant l'admission des chauffeurs,
+(OACP)1
 Examen d'aptitude à la conduite
 Examen d'aptitude psychologique à circuler dans le trafic, effectué par le
 personnel de l'Office de la circulation routière et de la navigation
@@ -8646,22 +8626,23 @@ course de contrôle)
 Expertises de véhicules
 Voitures automobiles légères (expertise complète, expertise partielle)
 Voitures automobiles lourdes (expertise complète, expertise partielle)
-Tracteurs, chariots à moteur, monoaxes (expertise complète, expertise
-partielle)
 
 RS 741.521
 
 80.– à 400.–
 80.– à 400.–
 80.– à 400.–
+
 100.– à 300.–
 400.– à 800.–
 selon l'émolument
 d'examen de la catégorie
 concernée
 80.– à 400.–
+
 20.– à 100.–
 30.– à 150.–
+
 60.– à 300.–
 
 150.– à 750.–
@@ -8674,6 +8655,8 @@ gratuit
 2
 
 154.21-A5B
+CHF
+1.8.3
 
 1.8.4
 1.8.5
@@ -8686,6 +8669,8 @@ gratuit
 1.8.12
 1.8.13
 
+Tracteurs, chariots à moteur, monoaxes (expertise complète, expertise
+partielle)
 a véhicules agricoles
 b véhicules industriels
 Machines de travail légères (expertise complète, expertise partielle)
@@ -8734,13 +8719,7 @@ Expertises des modifications de véhicules destinés aux personnes
 présentant un handicap physique
 1.11
 Inspections de bateaux
-Inspection de réception, inspection spéciale, inspection périodique, inspection d'office ou faisant suite à une action de rappel lancée par l'autorité
-1.11.1 fédérale compétente, le constructeur ou l'importateur, contrôle des
-données et de l'équipement, mesures, inspection de contrôle, inspection
-partielle
-a bateaux de plaisance et de sport
 
-CHF
 60.– à 300.–
 120.– à 600.–
 120.– à 600.–
@@ -8752,6 +8731,7 @@ CHF
 120.– à 600.–
 60.– à 300.–
 60.– à 300.–
+
 30.– à 150.–
 tarif selon l'émolument
 applicable à l'expertise
@@ -8771,12 +8751,15 @@ concernée
 gratuit pour un véhicule
 par personne
 
-50.– à 300.–
-
 3
 
 154.21-A5B
 CHF
+Inspection de réception, inspection spéciale, inspection périodique, inspection d'office ou faisant suite à une action de rappel lancée par l'autorité
+1.11.1 fédérale compétente, le constructeur ou l'importateur, contrôle des
+données et de l'équipement, mesures, inspection de contrôle, inspection
+partielle
+a bateaux de plaisance et de sport
 b bateaux destinés au transport professionnel de personnes et de
 marchandises
 c bateaux de construction particulière
@@ -8826,20 +8809,11 @@ Entreprise autorisée à réceptionner des véhicules neufs
 2.1.1 Cours d'instruction (par jour/personne)
 2.1.2 Autorisation (entreprise)
 2.1.3 Autorisation (personne)
-2.1.4 Contrôle périodique
+2.1.4 Contrôle ou mutationpériodique
 2.2
 Écoles de conduite, moniteurs et monitrices de conduite
-Contrôle du respect par les écoles de conduite des prescriptions relatives à
-2.2.1
-l'exercice de la profession
-2.2.2 Inspection de cours de sensibilisation
-Inspection de cours de formation pratique de base des élèves
-2.2.3
-motocyclistes
-2.2.4
 
-Inspection de leçons de conduite
-
+50.– à 300.–
 150.– à 750.–
 150.– à 750.–
 100.– à 400.–
@@ -8867,19 +8841,19 @@ correspondante
 gratuit
 
 60.– à 300.–
-120.– à 300.–
-120.– à 300.–
-120.– à 300.–
-120.– à 600.–
-120.– à 600.–
-120.– à 600.–
-300.– à 1500.– par
-inspecteur ou inspectrice
+60120.– à 300.–
+60120.– à 300.–
+60120.– à 300.–
 
 4
 
 154.21-A5B
 CHF
+2.2.1
+2.2.2
+2.2.3
+2.2.4
+
 2.2.5
 
 2.2.6
@@ -8895,10 +8869,13 @@ CHF
 3.1.3
 
 3.1.4
-3.1.5
-3.1.6
-3.1.7
 
+Contrôle du respect par les écoles de conduite des prescriptions relatives à
+l'exercice de la profession
+Inspection de cours de sensibilisation
+Inspection de cours de formation pratique de base des élèves
+motocyclistes
+Inspection de leçons de conduite
 Non-respect de l'obligation d'annonce et d'enregistrement dans le système
 informatique des cours de sensibilisation et de formation pratique de base
 (saisie, radiation et modification de cours, de dates, de participants et
@@ -8939,13 +8916,12 @@ annulation est effectuée simultanément avec l'échange d'un ancien permis
 de conduire contre un permis de conduire au format carte de crédit)
 Autorisation pour les instructeurs et instructrices d'élèves conducteurs ou
 conductrices de camions
-Établissement ou prolongation de la durée de validité d'un permis de
-conduire international ou d'un certificat international pour conduite de
-bateaux de sport et de plaisance
-Échange volontaire ou obligatoire de l'ancien permis de conduire contre un
-permis de conduire au format carte de crédit
-Annexes ou compléments faits par écrit au permis de conduire au format
-carte de crédit
+
+120.– à 600.–
+120.– à 600.–
+120.– à 600.–
+300.– à 1500.– par
+inspecteur ou inspectrice
 
 30.– à 150.–
 30.– à 150.–
@@ -8966,14 +8942,14 @@ catégorie concernée
 20.– à 100.–
 
 20.– à 100.–
-20.– à 60.–
-30.– à 150.–
-40.– à 120.–
 
 5
 
 154.21-A5B
 CHF
+3.1.5
+3.1.6
+3.1.7
 3.1.8
 3.2
 3.2.1
@@ -8997,11 +8973,14 @@ CHF
 3.2.14
 3.2.15
 3.2.16
-3.2.17
-3.2.18
-3.2.19
-3.3
 
+Établissement ou prolongation de la durée de validité d'un permis de
+conduire international ou d'un certificat international pour conduite de
+bateaux de sport et de plaisance
+Échange volontaire ou obligatoire de l'ancien permis de conduire contre un
+permis de conduire au format carte de crédit
+Annexes ou compléments faits par écrit au permis de conduire au format
+carte de crédit
 Autres permis, autorisations ou attestations ne figurant pas explicitement
 dans le présent tarif pour les détenteurs et détentrices de permis de
 conduire ou les moniteurs et monitrices de conduite
@@ -9043,14 +9022,10 @@ détentrices de cyclomoteurs, les fabricants et les importateurs de
 cyclomoteurs
 Inscription et traitement code 178 «Changement de détenteur interdit»
 ...
-Autorisation d'utiliser provisoirement un véhicule muni de plaques de
-contrôle extracantonales dans le canton de Berne
-Saisie initiale de données relatives aux bateaux dans le système
-d'information électronique
-Établissement, modification ou prolongation de la durée de validité d'une
-autorisation journalière pour bateau
-Autorisations spéciales
 
+20.– à 60.–
+30.– à 150.–
+40.– à 120.–
 30.– à 150.–
 
 20.– à 100.–
@@ -9064,10 +9039,10 @@ Autorisations spéciales
 10.– à 50.–
 200.– à 1000.–
 
-200.– à 1000.–
+100200.– à 1000.–
 100.– à 500.–
 
-200.– à 1000.–
+100200.– à 1000.–
 100.– à 500.–
 
 30.– à 150.–
@@ -9075,23 +9050,23 @@ Autorisations spéciales
 
 10.– à 50.–
 30.– à 60.–
-100.– à 500.–
-20.– à 100.–
-10.– à 50.–
 
 6
 
 154.21-A5B
 CHF
-3.3.1
-
-3.3.2
-
-3.3.3
-
-3.3.4
-
+Autorisation d'utiliser provisoirement un véhicule muni de plaques de
+contrôle extracantonales dans le canton de Berne
+Saisie initiale de données relatives aux bateaux dans le système
+3.2.18
+d'information électronique
+Établissement, modification ou prolongation de la durée de validité d'une
+3.2.19
+autorisation journalière pour bateau
+3.3
+Autorisations spéciales
 Manifestations de sport cycliste, motorisé, pédestre ou nautique, et
+3.3.1
 autorisations pour le sport nautique
 a manifestations de sport cycliste et pédestre locales et régionales et
 manifestations sportives similaires
@@ -9104,7 +9079,7 @@ g correspondance, visites ou entretiens coûteux (surtaxe)
 h traitement accéléré de demandes déposées hors délai (surtaxe)
 i grandes manifestations suscitant un intérêt public et manifestations à
 caractère national ou international
-Véhicules et transports spéciaux
+3.3.2 Véhicules et transports spéciaux
 a autorisations jusqu'à 40 tonnes de poids total, longueur jusqu'à 25
 mètres, largeur jusqu'à 3 mètres, hauteur jusqu'à 4 mètres, porte-à-faux
 avant jusqu'à 5 mètres, porte-à-faux arrière jusqu'à 7 mètres, jusqu'à trois
@@ -9127,18 +9102,15 @@ e autorisations de longue durée pour les motoneiges, les véhicules de
 damage des pistes de ski, les véhicules agricoles spéciaux, les véhicules
 pour forains
 f traitement spécial des demandes ayant été présentées trop tard
-Autorisations pour les courses de nuit ou du dimanche
+3.3.3 Autorisations pour les courses de nuit ou du dimanche
 a autorisations valables jusqu'à un mois au plus et autorisations pour les
 courses d'intérêt public
 b autorisations valables durant plusieurs mois
-Autorisations pour les véhicules réservés au trafic interne d'une entreprise,
-permettant d'emprunter la voie publique sans plaques de contrôle ni permis
-de circulation
-a autorisations valables pour une année au maximum
-b autorisations valables durant plusieurs années
-c inclusion d'autres véhicules dans des autorisations pluriannuelles en
-cours de validité, les émoluments pouvant dépasser le cadre prévu à la
-lettre b
+3.2.17
+
+100.– à 500.–
+20.– à 100.–
+10.– à 50.–
 
 100.– à 500.–
 140.– à 700.–
@@ -9163,17 +9135,16 @@ lettre b
 20.– à 100.–
 60.– à 300.–
 40.– à 100.–
+
 50.– à 250.–
 100.– à 500.–
-
-80.– à 400.–
-200.– à 1000.–
-70.– à 350.–
 
 7
 
 154.21-A5B
 CHF
+3.3.4
+
 3.3.5
 
 3.3.6
@@ -9194,12 +9165,14 @@ CHF
 3.6
 3.7
 
-3.8
-
-4.
-4.1
-4.1.1
-
+Autorisations pour les véhicules réservés au trafic interne d'une entreprise,
+permettant d'emprunter la voie publique sans plaques de contrôle ni permis
+de circulation
+a autorisations valables pour une année au maximum
+b autorisations valables durant plusieurs années
+c inclusion d'autres véhicules dans des autorisations pluriannuelles en
+cours de validité, les émoluments pouvant dépasser le cadre prévu à la
+lettre b
 Autres autorisations spéciales relevant du droit fédéral ou cantonal et
 n'étant pas spécifiquement mentionnées
 a exigeant une activité administrative minime
@@ -9213,10 +9186,11 @@ contrôle pour des véhicules à moteurs, bateaux, cyclomoteurs ou
 remorques
 a une seule plaque
 b un jeu de plaques
-Délivrance de plaques de contrôle qui ont été déposées provisoirement,
-pour des véhicules à moteur ou des remorques
-Prolongation d'une année de la durée de dépôt des plaques de contrôle
-d'un véhicule à moteur ou d'une remorque
+Délivrance deDépôt, pendant un an au plus, d'une plaques de contrôle qui
+ont été déposées provisoirement, pour desd'un véhicules à moteur ou des
+d'une remorques
+Prolongation d'une année de la durée dedu dépôt des d'une plaques de
+contrôle d'un véhicule à moteur ou d'une remorque
 Émolument pour transfert administratif d'un numéro d'immatriculation entre
 personnes détentrices d'un véhicule à moteur ou entre bateaux
 a…
@@ -9235,19 +9209,10 @@ Autorisation de conserver un signe distinctif pour bateau
 Autorisations pour des transformations techniques effectuées sur des
 véhicules ou des bateaux
 Établissement d'un duplicata d'autorisation ou de permis
-Changement ultérieur d'adresses ou modification ultérieure des données
-personnelles dans les autorisations ou permis déjà existants ou dans les
-banques de données électroniques
-(à l'exception de l'échange simultané d'un ancien permis de conduire
-contre un permis de conduire au format carte de crédit)
-Mesures administratives
-Mesures prononcées à l'encontre de conducteurs et conductrices de
-véhicules routiers et de bateaux
-Refus
-a de délivrer un permis d'élève conducteur ou conductrice
-b d'admettre un candidat ou une candidate à l'examen de conduite
-c d'échanger un permis de conduire étranger sans examen de conduite
-préalable contre un permis de conduire suisse équivalent
+
+80.– à 400.–
+200.– à 1000.–
+70.– à 350.–
 
 50.– à 250.–
 200.– à 1000.–
@@ -9264,18 +9229,22 @@ préalable contre un permis de conduire suisse équivalent
 5 à 15% du montant,
 mais au moins 50.–
 60.– à 200.–
+
 30.– à 150.–
 20.– à 100.–
-
-gratuit
-
-100.– à 500.–
-100.– à 500.–
-40.– à 500.–
 
 8
 
 154.21-A5B
+CHF
+
+3.8
+
+3.9
+4.
+4.1
+4.1.1
+
 4.1.2
 4.1.3
 
@@ -9295,14 +9264,21 @@ gratuit
 4.4
 4.4.1
 
-4.4.2
-
-4.4.3
-
-4.4.4
-5.
-5.1
-
+Changement ultérieur dModification de l'adresses ou modification ultérieure
+des données personnelles dans les autorisations ou permis déjà existants
+ou dans les banques de données électroniques
+(à l'exception de l'échange simultané d'un ancien permis de conduire
+contre un permis de conduire au format carte de crédit)
+Recherche d'adresse par l'autorité en cas de non-respect de l'obligation
+d'annonce
+Mesures administratives
+Mesures prononcées à l'encontre de conducteurs et conductrices de
+véhicules routiers et de bateaux
+Refus
+a de délivrer un permis d'élève conducteur ou conductrice
+b d'admettre un candidat ou une candidate à l'examen de conduite
+c d'échanger un permis de conduire étranger sans examen de conduite
+préalable contre un permis de conduire suisse équivalent
 Avertissement selon la LCR, l'OAC ou la LNI
 Retrait ou interdiction de faire usage du permis d'élève conducteur ou
 conductrice, du permis de conduire un véhicule à moteur ou un bateau,
@@ -9337,23 +9313,14 @@ et de bateaux, respectivement de plaques de contrôle, de signes distinctifs
 et de permis
 Retrait de permis de circulation pour des véhicules ou bateaux et/ou des
 plaques de contrôle/signes distinctifs
-a pour les cas simples
-b pour les cas complexes
-Mandat transmis à la police ou à une autre autorité de saisir des permis de
-conduire ou de circulation pour véhicules à moteur ou bateaux, des
-plaques de contrôle ou des signes distinctifs et/ou mandat de délivrer un
-envoi postal n'ayant pas été retiré malgré l'invitation à le faire ou de
-procéder à des éclaircissements particuliers
-Autres mesures prises ou décisions prononcées à l'encontre de détenteurs
-ou de détentrices de véhicules ou de bateaux, respectivement à l'encontre
-de détenteurs ou de détentrices de plaques de contrôle, signes distinctifs
-et permis
-Exclusion de la liste des personnes autorisées à recevoir un permis à court
-terme
-Divers
-Prestations relevant de l'informatique
 
-CHF
+gratuit
+
+20.– à 100.–
+
+100.– à 500.–
+100.– à 500.–
+40.– à 500.–
 80.– à 400.–
 150.– à 750.–
 
@@ -9363,6 +9330,7 @@ CHF
 100.– à 400.–
 80.– à 400.–
 100.– à 500.–
+
 100.– à 500.–
 200.– à 1000.–
 150.– à 750.–
@@ -9371,43 +9339,23 @@ CHF
 100.– à 500.–
 80.– à 400.–
 
-50.– à 250.–
-250.– à 1 250.–
-
-100.– à 500.–
-
-50.– à 250.–
-
-50.– à 250.–
-
 9
 
 154.21-A5B
-a personnel
-b matériel
 
-5.2.2
+4.4.2
 
-c frais de programmation et de production pour des prestations à caractère
-unique ou périodique
-Renseignements
-Renseignements concernant les détenteurs et détentrices, transmis par
-moyens électroniques
-…
+4.4.3
 
-5.2.3
-
-Accès aux données par procédure d'appel électronique
+4.4.4
+5.
+5.1
 
 5.2
 5.2.1
-
+5.2.2
+5.2.3
 5.2.4
-
-Renseignements concernant les détenteurs et détentrices (avec
-recherches)
-a questions simples (par cas)
-b questions complexes
 
 5.2.5
 5.3
@@ -9417,23 +9365,77 @@ b questions complexes
 
 5.6
 
+CHF
+a pour les cas simples
+50.– à 250.–
+b pour les cas complexes
+250.– à 1 250.–
+Mandat transmis à la police ou à une autre autorité de saisir des permis de
+conduire ou de circulation pour véhicules à moteur ou bateaux, des
+plaques de contrôle ou des signes distinctifs et/ou mandat de délivrer un
+100.– à 500.–
+envoi postal n'ayant pas été retiré malgré l'invitation à le faire ou de
+procéder à des éclaircissements particuliers
+Autres mesures prises ou décisions prononcées à l'encontre de détenteurs
+ou de détentrices de véhicules ou de bateaux, respectivement à l'encontre
+50.– à 250.–
+de détenteurs ou de détentrices de plaques de contrôle, signes distinctifs et
+permis
+Exclusion de la liste des personnes autorisées à recevoir un permis à court
+50.– à 250.–
+terme
+Divers
+Prestations relevant de l'informatique
+a personnel
+selon l'accord contractuel
+en fonction des frais
+b matériel
+effectifs
+c frais de programmation et de production pour des prestations à caractère
+selon l'accord contractuel
+unique ou périodique
+Renseignements
+Renseignements concernant les détenteurs et détentrices, transmis par
+0.20 à 2.– par
+moyens électroniques
+renseignement
+…
+selon convention
+Accès aux données par procédure d'appel électronique
+contractuelle
+Renseignements concernant les détenteurs et détentrices (avec
+recherches)
+a questions simples (par cas)
+10.– à 100.–
+en fonction des frais
+b questions complexes
+effectifs
 Établissement d'extraits de données issues de registres des véhicules
+50.– à 250.–
 (p. ex. pour une remise en circulation)
 Travaux particuliers concernant la perception des impôts de circulation et
 des émoluments
 a taxation semestrielle et par plaque de contrôle
+10.– à 50.–
 b traitement des paiements par acomptes et des demandes de sursis au
+100.– à 500.–
 paiement pour les détenteurs et détentrices d'un grand parc de véhicules
 c menace de recouvrement présentée par écrit
+30.– à 150.–
 Vente d'imprimés et de matériel
+selon l'accord contractuel
 Frais de port exprès, taxes pour envoi contre remboursement, frais de
+en fonction des frais
 transport
+effectifs
 Frais de déplacement (examens de conduite, expertises de véhicules,
 inspections et instructions n'ayant pas lieu dans les centres d'expertises et
 d'examens, examens de conduite pour bateaux et inspections de bateaux
 suivant le lieu, inspections des lieux, etc.
 a voyage aller-retour pour se rendre chez un client ou une cliente
-b voyage aller-retour pour se rendre chez plusieurs clients ou clientes
+2.– à 5.– par km
+
+10
 
 5.7
 5.8
@@ -9442,61 +9444,33 @@ b voyage aller-retour pour se rendre chez plusieurs clients ou clientes
 6.
 6.1
 
-c voyage aller-retour pour se rendre chez plusieurs clients ou clientes à
-des lieux et endroits d'examen donnés
+6.2
+
+154.21-A5B
+CHF
+25.– à 125.– par client ou
+b voyage aller-retour pour se rendre chez plusieurs clients ou clientes
+cliente et en fonction de
+la distance parcourue
+c voyage aller-retour pour se rendre chez plusieurs clients ou clientes à des 10.– à 50.– par client ou
+lieux et endroits d'examen donnés
+cliente
 Autres attestations, certifications, consultations et vacations ne figurant pas
+20.– à 100.–
 explicitement dans le présent tarif
 Autres décisions ne figurant pas explicitement dans le présent tarif
+50.– à 250.–
 Utilisation de balances
+10.– à 50.–
 Coûts de l'exécution par substitution, dus notamment à la mise au sec, au
+en fonction des frais
 transport, à l'entreposage et à l'élimination de bateaux ou à l'élimination
+effectifs
 d'installations se trouvant illicitement sur les places d'amarrage
 Exonération et réduction de l'émolument
 Les organisations permanentes ou temporaires d'utilité publique ou de
 bienfaisance peuvent être exonérées totalement ou partiellement des
 émoluments figurant dans la présente annexe.
-
-CHF
-selon l'accord contractuel
-en fonction des frais
-effectifs
-selon l'accord contractuel
-0.20 à 2.– par
-renseignement
-selon convention
-contractuelle
-
-10.– à 100.–
-en fonction des frais
-effectifs
-50.– à 250.–
-
-10.– à 50.–
-100.– à 500.–
-30.– à 150.–
-selon l'accord contractuel
-en fonction des frais
-effectifs
-
-2.– à 5.– par km
-25.– à 125.– par client ou
-cliente et en fonction de
-la distance parcourue
-10.– à 50.– par client ou
-cliente
-20.– à 100.–
-50.– à 250.–
-10.– à 50.–
-en fonction des frais
-effectifs
-
-10
-
-154.21-A5B
-CHF
-
-6.2
-
 Lorsque commande est passée en grand nombre pour une même
 prestation, le seuil inférieur appliqué pour la prestation peut être abaissé de
 75 pour cent au plus.
