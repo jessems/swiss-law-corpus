@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Loi du 22 juin 2007 sur l'Autorité fédérale de surveillance des marchés financiers (Loi sur la surveillance des marchés financiers, LFINMA)"
 short: "LFINMA"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-736-20240301-fr-xml-7.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-736-20250401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur l’Autorité fédérale de surveillance<br>des marchés financiers
 
 (Loi sur la surveillance des marchés financiers, LFINMA)
 
-du 22 juin 2007 (État le 1<sup>er</sup> mars 2024)
+du 22 juin 2007 (État le 1<sup>er</sup> avril 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -499,11 +499,11 @@ La FINMA peut interdire aux personnes ci-après, pour une durée limitée ou, en
 
 ###### Art. 39[^74] Autres autorités suisses
 
-<sup>1</sup> La FINMA est habilitée à communiquer à d’autres autorités suisses exerçant des tâches de surveillance ainsi qu’à la Banque nationale suisse les informations non accessibles au public dont elles ont besoin pour s’acquitter de leurs tâches.
+<sup>1</sup> La FINMA est habilitée à communiquer à d’autres autorités suisses exerçant des tâches de surveillance, à l’Office fédéral de la cybersécurité ainsi qu’à la Banque nationale suisse les informations non accessibles au public dont elles ont besoin pour s’acquitter de leurs tâches.[^75]
 
-<sup>1bis</sup> La FINMA et l’autorité de surveillance au sens de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^75] coordonnent leurs activités de surveillance. Elles s’informent dès qu’elles ont connaissance de faits importants pour l’autre autorité de surveillance.[^76]
+<sup>1bis</sup> La FINMA et l’autorité de surveillance au sens de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^76] coordonnent leurs activités de surveillance. Elles s’informent dès qu’elles ont connaissance de faits importants pour l’autre autorité de surveillance.[^77]
 
-<sup>2</sup> La FINMA peut en outre échanger avec le DFF des informations non accessibles au public concernant certains participants au marché si cela sert à maintenir la stabilité du système financier.[^77]
+<sup>2</sup> La FINMA peut en outre échanger avec le DFF des informations non accessibles au public concernant certains participants au marché si cela sert à maintenir la stabilité du système financier.[^78]
 
 ###### Art. 40 Motifs de refus
 
@@ -517,15 +517,15 @@ La FINMA peut refuser de communiquer aux autorités de poursuite pénale et à d
 
 À la demande d’une des autorités concernées, le Tribunal administratif fédéral statue sur les différends en matière de collaboration qui opposent la FINMA et les autorités de poursuite pénale ou les autres autorités suisses.
 
-###### Art. 41a[^78] Communication des jugements
+###### Art. 41a[^79] Communication des jugements
 
 <sup>1</sup> Les tribunaux civils cantonaux et le Tribunal fédéral communiquent à la FINMA, gratuitement et dans leur intégralité, les jugements qu’ils rendent sur des litiges opposant des assujettis à des créanciers, des investisseurs ou des assurés.
 
 <sup>2</sup> La FINMA transmet à l’organisme de surveillance les jugements qui concernent les assujettis de celui-ci.
 
-### Section 4 Collaboration avec les autorités étrangères[^79]
+### Section 4 Collaboration avec les autorités étrangères[^80]
 
-###### Art. 42[^80] Assistance administrative
+###### Art. 42[^81] Assistance administrative
 
 <sup>1</sup> La FINMA peut demander à des autorités étrangères de surveillance des marchés financiers de lui transmettre les informations nécessaires à l’exécution des lois sur les marchés financiers.
 
@@ -542,9 +542,9 @@ Elle ne peut transmettre aux autorités étrangères de surveillance des marché
 
 <sup>5</sup> La FINMA peut autoriser, en accord avec l’Office fédéral de la justice, la retransmission des informations à des autorités pénales à d’autres fins que celles mentionnées à l’al. 2, let. a, à condition que l’entraide judiciaire en matière pénale ne soit pas exclue.
 
-###### Art. 42a[^81] Procédure d’assistance administrative
+###### Art. 42a[^82] Procédure d’assistance administrative
 
-<sup>1</sup> Si la FINMA ne détient pas encore les informations requises, elle peut les demander au tiers détenteur. En vertu de l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^82], la personne appelée à fournir des renseignements peut refuser de répondre aux questions.
+<sup>1</sup> Si la FINMA ne détient pas encore les informations requises, elle peut les demander au tiers détenteur. En vertu de l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^83], la personne appelée à fournir des renseignements peut refuser de répondre aux questions.
 
 <sup>2</sup> S’agissant des informations relatives aux clients que la FINMA communique à l’autorité, la loi fédérale du 20 décembre 1968 sur la procédure administrative est applicable, sous réserve des al. 3 à 6.
 
@@ -556,7 +556,7 @@ Elle ne peut transmettre aux autorités étrangères de surveillance des marché
 
 <sup>6</sup> La décision de la FINMA de transmettre des informations à l’autorité étrangère de surveillance des marchés financiers peut, dans un délai de dix jours, faire l’objet d’un recours devant le Tribunal administratif fédéral. L’art. 22*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative n’est pas applicable. Dans les cas énoncés à l’al. 4, la demande en justice ne peut qu’être la constatation de la non-conformité au droit.
 
-###### Art. 42b[^83] Collaboration avec les organisations et les organes internationaux
+###### Art. 42b[^84] Collaboration avec les organisations et les organes internationaux
 
 <sup>1</sup> Pour remplir les tâches qui lui sont assignées en vertu de l’art. 6, la FINMA peut participer aux initiatives multilatérales d’organisations et d’organes internationaux donnant lieu à l’échange d’informations.
 
@@ -571,7 +571,7 @@ Lorsqu’elle participe à l’échange d’informations, la FINMA ne peut trans
 
 <sup>4</sup> La FINMA convient avec les organisations et les organes internationaux de l’utilisation exacte des informations communiquées et de leur retransmission éventuelle. L’al. 3 est réservé.
 
-###### Art. 42c[^84] Transmission d’informations par des assujettis
+###### Art. 42c[^85] Transmission d’informations par des assujettis
 
 <sup>1</sup>
 
@@ -590,14 +590,14 @@ Un assujetti peut transmettre aux autorités étrangères de surveillance des ma
 
 ###### Art. 43 Audits hors du pays d’origine
 
-<sup>1</sup> La FINMA peut, afin d’assurer l’exécution des lois sur les marchés financiers, procéder elle-même ou faire procéder par une société d’audit ou par des auditeurs à des audits directs dans des établissements d’assujettis sis à l’étranger.[^85]
+<sup>1</sup> La FINMA peut, afin d’assurer l’exécution des lois sur les marchés financiers, procéder elle-même ou faire procéder par une société d’audit ou par des auditeurs à des audits directs dans des établissements d’assujettis sis à l’étranger.[^86]
 
 <sup>2</sup>
 
 Elle peut autoriser des autorités étrangères de surveillance des marchés financiers à procéder à des audits directs aux conditions suivantes:
 
 - a. ces autorités sont responsables de la surveillance des assujettis audités au titre de la surveillance incombant au pays d’origine ou sont chargées de surveiller l’activité des assujettis audités sur leur territoire;
-- b. elles respectent les conditions de l’assistance administrative prévues à l’art. 42, al. 2.[^86]
+- b. elles respectent les conditions de l’assistance administrative prévues à l’art. 42, al. 2.[^87]
 
 <sup>3</sup>
 
@@ -607,13 +607,13 @@ Seules les informations nécessaires à la surveillance des établissements étr
 - b. recense, limite et surveille de manière appropriée les risques encourus dans le cadre de ses activités;
 - c. est dirigé par des personnes qui présentent toutes les garanties d’une activité irréprochable;
 - d. satisfait aux dispositions relatives aux fonds propres et à la répartition des risques sur une base consolidée;
-- e. remplit correctement son obligation de rendre compte aux autorités de surveillance.[^87]
+- e. remplit correctement son obligation de rendre compte aux autorités de surveillance.[^88]
 
-<sup>3bis</sup> Si une autorité étrangère de surveillance des marchés financiers, lors de contrôles directs en Suisse, souhaite avoir accès à des informations qui sont liées directement ou indirectement à des opérations de gestion de fortune, de négoce de valeurs mobilières ou de placement pour le compte de clients, la FINMA recueille elle-même ces informations et les transmet à l’autorité requérante. Il en va de même pour les informations concernant directement ou indirectement les investisseurs dans des placements collectifs de capitaux. L’art. 42*a* est applicable.[^88]
+<sup>3bis</sup> Si une autorité étrangère de surveillance des marchés financiers, lors de contrôles directs en Suisse, souhaite avoir accès à des informations qui sont liées directement ou indirectement à des opérations de gestion de fortune, de négoce de valeurs mobilières ou de placement pour le compte de clients, la FINMA recueille elle-même ces informations et les transmet à l’autorité requérante. Il en va de même pour les informations concernant directement ou indirectement les investisseurs dans des placements collectifs de capitaux. L’art. 42*a* est applicable.[^89]
 
-<sup>3ter</sup> La FINMA peut autoriser, aux fins de l’al. 3, l’autorité étrangère de surveillance des marchés financiers, qui est responsable de la surveillance consolidée des assujettis audités, à consulter un nombre limité de dossiers individuels de clients. Le choix des dossiers doit s’effectuer de manière aléatoire selon des critères fixés au préalable.[^89]
+<sup>3ter</sup> La FINMA peut autoriser, aux fins de l’al. 3, l’autorité étrangère de surveillance des marchés financiers, qui est responsable de la surveillance consolidée des assujettis audités, à consulter un nombre limité de dossiers individuels de clients. Le choix des dossiers doit s’effectuer de manière aléatoire selon des critères fixés au préalable.[^90]
 
-<sup>4</sup> La FINMA peut accompagner les autorités étrangères de surveillance des marchés financiers lors de leurs audits directs en Suisse ou les faire accompagner par une société d’audit ou par un chargé d’audit. Les assujettis concernés peuvent exiger un tel accompagnement.[^90]
+<sup>4</sup> La FINMA peut accompagner les autorités étrangères de surveillance des marchés financiers lors de leurs audits directs en Suisse ou les faire accompagner par une société d’audit ou par un chargé d’audit. Les assujettis concernés peuvent exiger un tel accompagnement.[^91]
 
 <sup>5</sup> Les établissements organisés selon le droit suisse doivent fournir aux autorités étrangères de surveillance des marchés financiers ainsi qu’à la FINMA les informations nécessaires aux audits directs et à l’assistance administrative accordée par la FINMA et leur accorder le droit de consulter leurs livres.
 
@@ -624,23 +624,23 @@ Sont considérées comme des établissements:
 - a. les filiales, succursales et représentations d’assujettis ou d’établissements étrangers, et
 - b. d’autres entreprises lorsque leur activité est intégrée dans la surveillance consolidée effectuée par une autorité de surveillance des marchés financiers.
 
-# Titre 3[^91] Surveillance des gestionnaires de fortune et des trustees[^92]
+# Titre 3[^92] Surveillance des gestionnaires de fortune et des trustees[^93]
 
 ## Chapitre 1 Dispositions générales
 
 ###### Art. 43a Organisme de surveillance
 
-<sup>1</sup> La surveillance courante des gestionnaires de fortune et des trustees visés à l’art. 17 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^93] est exercée par un ou plusieurs organismes de surveillance ayant leur siège en Suisse.[^94]
+<sup>1</sup> La surveillance courante des gestionnaires de fortune et des trustees visés à l’art. 17 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^94] est exercée par un ou plusieurs organismes de surveillance ayant leur siège en Suisse.[^95]
 
 <sup>2</sup> Avant de commencer son activité, l’organisme de surveillance doit obtenir une autorisation de la FINMA, à laquelle il est assujetti.
 
-<sup>3</sup> L’organisme de surveillance peut également surveiller les intermédiaires financiers visés à l’art. 2, al. 3, LBA[^95] en ce qui concerne le respect des obligations de la LBA, pour autant qu’il soit reconnu comme organisme d’autorégulation au sens de l’art. 24 LBA.
+<sup>3</sup> L’organisme de surveillance peut également surveiller les intermédiaires financiers visés à l’art. 2, al. 3, LBA[^96] en ce qui concerne le respect des obligations de la LBA, pour autant qu’il soit reconnu comme organisme d’autorégulation au sens de l’art. 24 LBA.
 
 <sup>4</sup> S’il opère également en tant qu’organisme d’autorégulation conformément à l’al. 3, il veille à ce que ceci soit en tout temps reconnaissable de l’extérieur.
 
 ###### Art. 43b Surveillance courante
 
-<sup>1</sup> L’organisme de surveillance examine en permanence si les gestionnaires de fortune et les trustees visés à l’art. 17 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^96] respectent les lois sur les marchés financiers auxquelles ils sont soumis.[^97]
+<sup>1</sup> L’organisme de surveillance examine en permanence si les gestionnaires de fortune et les trustees visés à l’art. 17 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^97] respectent les lois sur les marchés financiers auxquelles ils sont soumis.[^98]
 
 <sup>2</sup> Lorsqu’il découvre des infractions au droit de la surveillance ou d’autres irrégularités, l’organisme de surveillance invite l’assujetti à régulariser sa situation dans un délai approprié. Si ce délai n’est pas respecté, il en informe immédiatement la FINMA.
 
@@ -678,7 +678,7 @@ Sont considérées comme des établissements:
 
 <sup>4</sup> Les membres de la direction doivent être indépendants des assujettis à l’organisme de surveillance.
 
-<sup>5</sup> Les personnes chargées de la surveillance doivent être indépendantes des assujettis qui leur sont attribués. Les tâches d’un organisme de surveillance au sens de la présente loi et celles d’un organisme d’autorégulation au sens de la LBA[^98] peuvent être placées sous la direction des mêmes personnes et confiées aux mêmes collaborateurs.
+<sup>5</sup> Les personnes chargées de la surveillance doivent être indépendantes des assujettis qui leur sont attribués. Les tâches d’un organisme de surveillance au sens de la présente loi et celles d’un organisme d’autorégulation au sens de la LBA[^99] peuvent être placées sous la direction des mêmes personnes et confiées aux mêmes collaborateurs.
 
 ###### Art. 43f Financement et réserves
 
@@ -732,7 +732,7 @@ L’art. 23 s’applique par analogie.
 
 L’organisme de surveillance peut exécuter lui-même l’audit de ses assujettis ou le faire réaliser par une société d’audit, pour autant que celle-ci:
 
-- a. soit agréée par l’Autorité fédérale de surveillance en matière de révision comme réviseur au sens de l’art. 6 de la loi du 16 décembre 2005 sur la surveillance de la révision[^99];
+- a. soit agréée par l’Autorité fédérale de surveillance en matière de révision comme réviseur au sens de l’art. 6 de la loi du 16 décembre 2005 sur la surveillance de la révision[^100];
 - b. présente une organisation suffisante pour cet audit, et
 - c. n’exerce aucune autre activité soumise à autorisation en vertu des lois sur les marchés financiers.
 
@@ -753,37 +753,37 @@ Lors d’un audit réalisé par une société d’audit au sens de l’al. 1, le
 
 <sup>2</sup> Les assujettis et leurs sociétés d’audit renseignent sans délai l’organisme de surveillance sur tout fait important pour la surveillance.
 
-# Titre 4 Dispositions pénales[^100]
+# Titre 4 Dispositions pénales[^101]
 
-###### Art. 44 Exercice de l’activité sans autorisation, reconnaissance, agrément, enregistrement ou affiliation à un organisme d’autorégulation[^101]
+###### Art. 44 Exercice de l’activité sans autorisation, reconnaissance, agrément, enregistrement ou affiliation à un organisme d’autorégulation[^102]
 
-<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque exerce intentionnellement, sans autorisation, reconnaissance, agrément, enregistrement ou affiliation à un organisme d’autorégulation selon l’art. 24, al. 1, LBA[^102], une activité soumise à autorisation, reconnaissance, agrément ou enregistrement en vertu des lois sur les marchés financiers ou une activité qui nécessite une affiliation à un organisme d’autorégulation.[^103]
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque exerce intentionnellement, sans autorisation, reconnaissance, agrément, enregistrement ou affiliation à un organisme d’autorégulation selon l’art. 24, al. 1, LBA[^103], une activité soumise à autorisation, reconnaissance, agrément ou enregistrement en vertu des lois sur les marchés financiers ou une activité qui nécessite une affiliation à un organisme d’autorégulation.[^104]
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> …[^104]
+<sup>3</sup> …[^105]
 
 ###### Art. 45 Fausses informations
 
-<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus on d’une peine pécuniaire quiconque, intentionnellement, donne de fausses informations à la FINMA, à une société d’audit, à un organisme de surveillance, à un organisme d’autorégulation ou à une personne mandatée.[^105]
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus on d’une peine pécuniaire quiconque, intentionnellement, donne de fausses informations à la FINMA, à une société d’audit, à un organisme de surveillance, à un organisme d’autorégulation ou à une personne mandatée.[^106]
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> …[^106]
+<sup>3</sup> …[^107]
 
-###### Art. 46 Violation des obligations des personnes mandatées[^107]
+###### Art. 46 Violation des obligations des personnes mandatées[^108]
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, en tant que personne mandatée, viole gravement le droit de la surveillance, notamment:[^108]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, en tant que personne mandatée, viole gravement le droit de la surveillance, notamment:[^109]
 
-- a. [^109] en fournissant d’importantes fausses informations ou en passant sous silence des faits importants dans le rapport;
+- a. [^110] en fournissant d’importantes fausses informations ou en passant sous silence des faits importants dans le rapport;
 - b. en omettant d’adresser à la FINMA une communication prescrite par la loi, ou
 - c. en négligeant d’adresser à l’assujetti un rappel au sens de l’art. 27.
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> …[^110]
+<sup>3</sup> …[^111]
 
 ###### Art. 47 Audit des comptes annuels
 
@@ -791,27 +791,27 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-- a.[^111] ne fait pas procéder par une société d’audit agréée à l’audit des comptes annuels prescrit par les lois sur les marchés financiers ou omet de faire procéder à l’audit prescrits par les lois sur les marchés financiers ou exigé par la FINMA ou un organisme de surveillance;
+- a.[^112] ne fait pas procéder par une société d’audit agréée à l’audit des comptes annuels prescrit par les lois sur les marchés financiers ou omet de faire procéder à l’audit prescrits par les lois sur les marchés financiers ou exigé par la FINMA ou un organisme de surveillance;
 - b. ne remplit pas les obligations qui lui incombent envers la société d’audit ou la personne mandatée.
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 
-<sup>3</sup> …[^112]
+<sup>3</sup> …[^113]
 
-###### Art. 48 Non-respect des décisions[^113]
+###### Art. 48 Non-respect des décisions[^114]
 
 Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement, ne se conforme pas à une décision entrée en force que la FINMA lui a signifiée sous la menace de la peine prévue par le présent article ou à une décision des instances de recours.
 
 ###### Art. 49 Infractions commises dans une entreprise
 
-Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur le droit pénal administratif[^114]) aux conditions suivantes:
+Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur le droit pénal administratif[^115]) aux conditions suivantes:
 
 - a. l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif des mesures d’instruction hors de proportion par rapport à la peine encourue;
 - b. l’amende entrant en ligne de compte pour les infractions aux dispositions pénales de la présente loi ou de l’une des lois sur les marchés financiers ne dépasse pas 50 000 francs.
 
 ###### Art. 50 Compétence
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^115] est applicable aux infractions à la présente loi ou aux lois sur les marchés financiers à moins que la présente loi ou les lois sur les marchés financiers n’en disposent autrement. Le DFF est l’autorité de poursuite et de jugement.
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^116] est applicable aux infractions à la présente loi ou aux lois sur les marchés financiers à moins que la présente loi ou les lois sur les marchés financiers n’en disposent autrement. Le DFF est l’autorité de poursuite et de jugement.
 
 <sup>2</sup> Si le jugement par le tribunal a été demandé ou si le DFF estime que les conditions requises pour infliger une peine ou une mesure privative de liberté sont remplies, le jugement relève de la juridiction fédérale. Dans ce cas, le DFF dépose le dossier auprès du Ministère public de la Confédération, qui le transmet au Tribunal pénal fédéral. Le renvoi pour jugement tient lieu d’accusation. Les art. 73 à 83 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif sont applicables par analogie.
 
@@ -827,11 +827,11 @@ Il est loisible de renoncer à poursuivre les personnes punissables et de condam
 
 La poursuite des contraventions à la présente loi et aux lois sur les marchés financiers se prescrit par sept ans.
 
-# Titre 5 Procédure et voies de droit[^116]
+# Titre 5 Procédure et voies de droit[^117]
 
 ###### Art. 53 Procédure administrative
 
-La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^117].
+La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^118].
 
 ###### Art. 54 Voies de droit
 
@@ -839,11 +839,11 @@ La procédure est régie par la loi fédérale du 20 décembre 1968 sur la proc�
 
 <sup>2</sup> La FINMA a qualité pour recourir devant le Tribunal fédéral.
 
-# Titre 6 Dispositions finales[^118]
+# Titre 6 Dispositions finales[^119]
 
-## Chapitre 1 Exécution[^119]
+## Chapitre 1 Exécution[^120]
 
-###### Art. 55[^120] Dispositions d’exécution
+###### Art. 55[^121] Dispositions d’exécution
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Ce faisant, il tient compte des principes de réglementation fixés à l’art. 7, al. 2, et élabore en principe sa réglementation en fonction de la majorité des assujettis concernés. Des exigences plus élevées, en particulier en matière de risques pour la stabilité du système financier, sont réservées.
 
@@ -853,15 +853,15 @@ La procédure est régie par la loi fédérale du 20 décembre 1968 sur la proc�
 
 L’exécution de la présente loi et des lois sur les marchés financiers relève de la compétence de la FINMA.
 
-## Chapitre 2 Modification d’autres actes[^121]
+## Chapitre 2 Modification d’autres actes[^122]
 
 ###### Art. 57
 
 La modification du droit en vigueur est réglée en annexe.
 
-## Chapitre 3 Dispositions transitoires[^122]
+## Chapitre 3 Dispositions transitoires[^123]
 
-###### Art. 58[^123] Disposition transitoire de la modification du 15 juin 2018
+###### Art. 58[^124] Disposition transitoire de la modification du 15 juin 2018
 
 Les demandes d’autorisation au sens de l’art. 43*c*, al. 1, doivent être déposées dans les six mois suivant l’entrée en vigueur de la modification du 15 juin 2018. La FINMA statue dans les six mois suivant le dépôt de la demande.
 
@@ -886,7 +886,7 @@ La FINMA est l’employeur compétent des bénéficiaires de rentes qui rempliss
 
 <sup>2</sup> La FINMA est également l’employeur compétent des bénéficiaires d’une rente d’invalidité dont la cause a entraîné une incapacité de travail subséquente ayant débuté avant l’entrée en vigueur de la présente loi, mais dont le versement n’a commencé qu’après cette entrée en vigueur.
 
-## Chapitre 4 Référendum et entrée en vigueur[^124]
+## Chapitre 4 Référendum et entrée en vigueur[^125]
 
 ###### Art. 61
 
@@ -894,7 +894,7 @@ La FINMA est l’employeur compétent des bénéficiaires de rentes qui rempliss
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^125]:
+Date de l’entrée en vigueur[^126]:
 
 Art. 4, 7, 8, 9, al. 1, let. a à e et g à j, et 2 à 5, art. 10 à 14, 17 à 20, 21, al. 3 et 4, 53 à 55, 58, al. 2, 2<sup>e</sup> phrase et 59, al. 2 à 4; annexe ch. 4 (loi sur le Tribunal administratif fédéral), titre précédant l’art. 31 et art. 33, let. b: 1<sup>er</sup> février 2008;
 
@@ -908,7 +908,7 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^126]
+…[^127]
 
 [^1]: RS 101
 [^2]: FF 2006 2741
@@ -984,55 +984,56 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^72]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
 [^73]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^74]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^75]: RS 832.12
-[^76]: Introduit par l’annexe ch. 4 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^77]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^78]: Introduit par l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^79]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^75]: Nouvelle teneur selon le ch. II 5 de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1er avr. 2025 (RO 2024 257; 2025 168, 173; FF 2023 84).
+[^76]: RS 832.12
+[^77]: Introduit par l’annexe ch. 4 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^78]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^79]: Introduit par l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^80]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^81]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^82]: RS 172.021
-[^83]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^81]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^82]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^83]: RS 172.021
 [^84]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^85]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^85]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^86]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^87]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^88]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^88]: Nouvelle teneur selon l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^89]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^90]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^91]: Introduit par l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^92]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
-[^93]: RS 954.1
-[^94]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
-[^95]: RS 955.0
-[^96]: RS 954.1
-[^97]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
-[^98]: RS 955.0
-[^99]: RS 221.302
-[^100]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^90]: Introduit par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^91]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^92]: Introduit par l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^93]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^94]: RS 954.1
+[^95]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^96]: RS 955.0
+[^97]: RS 954.1
+[^98]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^99]: RS 955.0
+[^100]: RS 221.302
 [^101]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^102]: RS 955.0
-[^103]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^104]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^105]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^106]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^107]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^102]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^103]: RS 955.0
+[^104]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^105]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^106]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^107]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^108]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^109]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^110]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^111]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
-[^112]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^113]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^114]: RS 313.0
+[^110]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^111]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^112]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 17 déc. 2021, en vigueur depuis le 1er mars 2024 (RO 2024 53; FF 2020 6667).
+[^113]: Abrogé par l’annexe ch. 13 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^114]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^115]: RS 313.0
-[^116]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^117]: RS 172.021
-[^118]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^116]: RS 313.0
+[^117]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^118]: RS 172.021
 [^119]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^120]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^121]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^122]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^123]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
 [^124]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^125]: RO 2008 5205
-[^126]: Les mod. peuvent être consultées au RO 2008 5207.
+[^125]: Nouvelle teneur selon l’annexe ch. II 16 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^126]: RO 2008 5205
+[^127]: Les mod. peuvent être consultées au RO 2008 5207.
