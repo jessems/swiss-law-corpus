@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2003-270-20240101-de-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Departement für <br>Verteid
 
 (OV-VBS)
 
-vom 7. März 2003 (Stand am 1. Januar 2024)
+vom 7. März 2003 (Stand am 1. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -369,15 +369,16 @@ Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport insbesondere folgende
 
 <sup>2</sup>
 
-Zur Verfolgung dieses Ziels nimmt das BACS insbesondere folgende Funktionen wahr:
+Es nimmt insbesondere folgende Funktionen wahr:[^62]
 
 - a. Es koordiniert die Arbeiten des Bundes im Bereich der Cybersicherheit.
 - b. Es erstellt technische Analysen zur Bewertung und Abwehr von Cybervorfällen und Cyberbedrohungen sowie zur Identifikation und Behebung von Schwachstellen beim Schutz der Schweiz vor Cyberbedrohungen.
 - c. Es nimmt Meldungen zu Cybervorfällen und Cyberbedrohungen entgegen und analysiert diese Meldungen bezüglich ihrer Bedeutung für den Schutz der Schweiz vor Cyberbedrohungen; es betreibt dazu die nationale Anlaufstelle für Cyberbedrohungen.
 - d. Es veröffentlicht Informationen zu Cybervorfällen, soweit dies dem Schutz vor Cyberbedrohungen dient.
 - e. Es warnt betroffene Behörden, Organisationen und Personen vor unmittelbaren Cyberbedrohungen oder laufenden Cyberangriffen.
-- f. Es unterstützt die Betreiberinnen von kritischen Infrastrukturen beim Schutz vor Cyberbedrohungen; es betreibt dazu das nationale Einsatzteam für Computersicherheit (*Computer Emergency Response Team [CERT])*.
+- f.[^63] Es betreibt das nationale Einsatzteam für Computersicherheit.
 - g. Es erarbeitet zuhanden des Bundesrats die Nationale Cyberstrategie und koordiniert deren Umsetzung.
+- h.[^64] Es vertritt die Schweiz in internationalen Fachgremien zur Cybersicherheit.
 
 # 3. Kapitel: Schlussbestimmungen
 
@@ -387,7 +388,7 @@ Das VBS erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 
 ###### Art. 17 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Organisationsverordnung vom 13. Dezember 1999[^62] für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
+<sup>1</sup> Die Organisationsverordnung vom 13. Dezember 1999[^65] für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts findet sich im Anhang.
 
@@ -401,7 +402,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^63]
+…[^66]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -464,5 +465,8 @@ Anhang
 [^59]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 746).
 [^60]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 392).
 [^61]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^62]: [AS 2000 330; 2001 124 Art. 12 Abs. 3; 2002 723 Anh. 2 Ziff. 1, 1453; 2003 237]
-[^63]: Die Änderung kann unter AS 2003 1808 konsultiert werden.
+[^62]: Fassung gemäss Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
+[^63]: Fassung gemäss Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
+[^64]: Eingefügt durch Anhang Ziff. 1 der Cybersicherheitsverordnung vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 169).
+[^65]: [AS 2000 330; 2001 124 Art. 12 Abs. 3; 2002 723 Anh. 2 Ziff. 1, 1453; 2003 237]
+[^66]: Die Änderung kann unter AS 2003 1808 konsultiert werden.
