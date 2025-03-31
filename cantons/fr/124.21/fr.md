@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7982/show_as_json"
+version: "2025-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/8132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la Feuille officielle
 
-du 21.12.2010 (version entrée en vigueur le 01.01.2024)
+du 21.12.2010 (version entrée en vigueur le 01.04.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -102,6 +102,26 @@ Arrête:
 - a) être hébergées exclusivement en Suisse;
 - b) être copiées sur des supports de données appartenant à l'Etat dans un format permettant leur réutilisation et leur versement aux archives historiques.
 
+###### Art. 4f Accès aux anciennes éditions – Principes
+
+<sup>1</sup> Peuvent demander un accès aux éditions de la Feuille officielle qui ne sont plus accessibles sur internet, à condition de pouvoir en justifier le besoin régulier et fréquent:
+
+- a) les préfectures et d'autres autorités de l'Etat;
+- b) les avocats et avocates autorisés à pratiquer dans le canton de Fribourg;
+- c) les notaires au bénéfice d'une patente fribourgeoise.
+
+<sup>2</sup> L'accès est sécurisé par un nom d'utilisateur et un mot de passe et limité aux rubriques de la Feuille officielle correspondant aux besoins avérés des différentes autorités et catégories professionnelles.
+
+###### Art. 4g Accès aux anciennes éditions – Modalités
+
+<sup>1</sup> Sur proposition motivée des autorités et organisations professionnelles concernées, la Chancellerie d'Etat définit les rubriques de la Feuille officielle qui leur sont accessibles.
+
+<sup>2</sup> L'octroi de l'accès est en outre subordonné à la signature d'une convention définissant les droits et obligations des bénéficiaires, notamment en lien avec le traitement des données personnelles contenues dans les anciennes éditions.
+
+<sup>3</sup> L'accès donne lieu à un émolument annuel de 300 francs. Il est gratuit pour les préfectures et les autres autorités de l'Etat.
+
+<sup>4</sup> La Chancellerie d'Etat statue sur les demandes d'accès. Elle peut retirer l'accès s'il existe un soupçon fondé que son ou sa bénéficiaire ne respecte pas les termes de la convention.
+
 ###### Art. 5 Modification
 
 <sup>1</sup> Le règlement du 28 avril 1998 sur les marchés publics (RSF 122.91.11) est modifié comme il suit:
@@ -135,6 +155,8 @@ Arrête:
 | 12.12.2023 | Art. 4c | modifié | 01.01.2024 | 2023_123 |
 | 12.12.2023 | Art. 4d | introduit | 01.01.2024 | 2023_123 |
 | 12.12.2023 | Art. 4e | introduit | 01.01.2024 | 2023_123 |
+| 21.01.2025 | Art. 4f | introduit | 01.04.2025 | 2025_007 |
+| 21.01.2025 | Art. 4g | introduit | 01.04.2025 | 2025_007 |
 
 # Tableau des modifications – Par article
 
@@ -157,3 +179,5 @@ Arrête:
 | Art. 4c | modifié | 12.12.2023 | 01.01.2024 | 2023_123 |
 | Art. 4d | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
 | Art. 4e | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4f | introduit | 21.01.2025 | 01.04.2025 | 2025_007 |
+| Art. 4g | introduit | 21.01.2025 | 01.04.2025 | 2025_007 |
