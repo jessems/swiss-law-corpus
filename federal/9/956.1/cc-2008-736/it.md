@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Legge federale del 22 giugno 2007 concernente l'Autorità federale di vigilanza sui mercati finanziari (Legge sulla vigilanza dei mercati finanziari, LFINMA)"
 short: "LFINMA"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2008-736-20240301-it-xml-7.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2008-736-20250401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente l’Autorità federale di vigilanza<br>sui mercati
 
 (Legge sulla vigilanza dei mercati finanziari, LFINMA[^1])
 
-del 22 giugno 2007 (Stato 1° marzo 2024)
+del 22 giugno 2007 (Stato 1° aprile 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -499,11 +499,11 @@ La FINMA può vietare temporaneamente o, in caso di recidiva, durevolmente alle 
 
 ###### Art. 39[^75] Altre autorità nazionali
 
-<sup>1</sup> La FINMA è autorizzata a trasmettere ad altre autorità svizzere di vigilanza e alla Banca nazionale svizzera le informazioni non accessibili al pubblico di cui esse necessitano per adempiere i loro compiti.
+<sup>1</sup> La FINMA è autorizzata a trasmettere ad altre autorità svizzere di vigilanza, all’Ufficio federale della cibersicurezza e alla Banca nazionale svizzera le informazioni non accessibili al pubblico di cui essi necessitano per adempiere i loro compiti.[^76]
 
-<sup>1bis</sup> La FINMA e l’autorità di vigilanza secondo la legge del 26 settembre 2014[^76] sulla vigilanza sull’assicurazione malattie coordinano le loro attività di vigilanza. Si informano reciprocamente non appena abbiano notizia di eventi significativi per l’altra autorità di vigilanza.[^77]
+<sup>1bis</sup> La FINMA e l’autorità di vigilanza secondo la legge del 26 settembre 2014[^77] sulla vigilanza sull’assicurazione malattie coordinano le loro attività di vigilanza. Si informano reciprocamente non appena abbiano notizia di eventi significativi per l’altra autorità di vigilanza.[^78]
 
-<sup>2</sup> La FINMA può inoltre scambiare con il DFF informazioni non accessibili al pubblico relative a determinati partecipanti al mercato finanziario, se questo concorre a preservare la stabilità del sistema finanziario.[^78]
+<sup>2</sup> La FINMA può inoltre scambiare con il DFF informazioni non accessibili al pubblico relative a determinati partecipanti al mercato finanziario, se questo concorre a preservare la stabilità del sistema finanziario.[^79]
 
 ###### Art. 40 Motivi di rifiuto
 
@@ -517,15 +517,15 @@ La FINMA può rifiutarsi di comunicare informazioni non accessibili al pubblico 
 
 Il Tribunale amministrativo federale statuisce a richiesta di una delle autorità interessate sulle divergenze d’opinione in materia di collaborazione tra la FINMA da un canto e le autorità di perseguimento penale o altre autorità svizzere dall’altro.
 
-###### Art. 41a[^79] Notificazione delle sentenze
+###### Art. 41a[^80] Notificazione delle sentenze
 
 <sup>1</sup> I tribunali civili cantonali e il Tribunale federale notificano gratuitamente alla FINMA copia integrale delle sentenze pronunciate nelle controversie tra gli assoggettati alla vigilanza e i creditori, gli investitori o gli assicurati.
 
 <sup>2</sup> La FINMA inoltra all’organismo di vigilanza le sentenze che riguardano gli assoggettati alla vigilanza di quest’ultimo.
 
-### Sezione 4: Collaborazione con servizi esteri[^80]
+### Sezione 4: Collaborazione con servizi esteri[^81]
 
-###### Art. 42[^81] Assistenza amministrativa
+###### Art. 42[^82] Assistenza amministrativa
 
 <sup>1</sup> La FINMA può chiedere alle autorità estere di vigilanza sui mercati finanziari informazioni per l’esecuzione delle leggi sui mercati finanziari.
 
@@ -542,9 +542,9 @@ La FINMA può trasmettere alle autorità estere di vigilanza sui mercati finanzi
 
 <sup>5</sup> D’intesa con l’Ufficio federale di giustizia, la FINMA può permettere che le informazioni trasmesse siano comunicate alle autorità penali per uno scopo diverso da quello previsto nel capoverso 2 lettera a, a condizione che l’assistenza giudiziaria in materia penale non sia esclusa.
 
-###### Art. 42a[^82] Procedura di assistenza amministrativa
+###### Art. 42a[^83] Procedura di assistenza amministrativa
 
-<sup>1</sup> Se non è ancora in possesso delle informazioni da trasmettere, la FINMA può esigerle dal suo detentore. Le persone informate sui fatti possono rifiutare l’interrogatorio conformemente all’articolo 16 della legge federale del 20 dicembre 1968[^83] sulla procedura amministrativa.
+<sup>1</sup> Se non è ancora in possesso delle informazioni da trasmettere, la FINMA può esigerle dal suo detentore. Le persone informate sui fatti possono rifiutare l’interrogatorio conformemente all’articolo 16 della legge federale del 20 dicembre 1968[^84] sulla procedura amministrativa.
 
 <sup>2</sup> Se le informazioni che la FINMA deve trasmettere riguardano singoli clienti si applica la legge federale del 20 dicembre 1968 sulla procedura amministrativa, fatti salvi i capoversi 3–6.
 
@@ -556,7 +556,7 @@ La FINMA può trasmettere alle autorità estere di vigilanza sui mercati finanzi
 
 <sup>6</sup> Il cliente può impugnare entro dieci giorni al Tribunale amministrativo federale la decisione della FINMA concernente la trasmissione di informazioni a un’autorità estera di vigilanza sui mercati finanziari. L’articolo 22*a* della legge federale del 20 dicembre 1968 sulla procedura amministrativa non è applicabile. Nei casi di cui al capoverso 4 può essere chiesto unicamente l’accertamento dell’illiceità.
 
-###### Art. 42b[^84] Collaborazione con organizzazioni e organismi internazionali
+###### Art. 42b[^85] Collaborazione con organizzazioni e organismi internazionali
 
 <sup>1</sup> Per adempiere i propri compiti secondo l’articolo 6 la FINMA può partecipare a iniziative multilaterali di organizzazioni e organismi internazionali nel cui ambito sono scambiate informazioni.
 
@@ -571,7 +571,7 @@ In caso di partecipazione la FINMA può trasmettere alle organizzazioni e agli o
 
 <sup>4</sup> La FINMA concorda con le organizzazioni e gli organismi internazionali lo scopo preciso di utilizzazione delle informazioni comunicate e della loro eventuale ritrasmissione. È fatto salvo il capoverso 3.
 
-###### Art. 42c[^85] Trasmissione di informazioni da parte di assoggettati alla vigilanza
+###### Art. 42c[^86] Trasmissione di informazioni da parte di assoggettati alla vigilanza
 
 <sup>1</sup>
 
@@ -590,14 +590,14 @@ Gli assoggettati alla vigilanza possono trasmettere informazioni non accessibili
 
 ###### Art. 43 Verifiche transfrontaliere
 
-<sup>1</sup> La FINMA può, ai fini dell’esecuzione delle leggi sui mercati finanziari, effettuare personalmente verifiche dirette degli assoggettati alla vigilanza all’estero oppure farle eseguire da società di audit o da incaricati.[^86]
+<sup>1</sup> La FINMA può, ai fini dell’esecuzione delle leggi sui mercati finanziari, effettuare personalmente verifiche dirette degli assoggettati alla vigilanza all’estero oppure farle eseguire da società di audit o da incaricati.[^87]
 
 <sup>2</sup>
 
 Essa può permettere alle autorità estere di vigilanza sui mercati finanziari di effettuare verifiche dirette degli assoggettati, purché:
 
 - a. tali autorità siano responsabili, nel quadro del controllo nel Paese di origine, della vigilanza sugli assoggettati oggetto della verifica oppure siano responsabili nel loro territorio della vigilanza sull’attività degli assoggettati oggetto della verifica; e
-- b. siano adempiute le condizioni dell’assistenza amministrativa di cui all’articolo 42 capoverso 2.[^87]
+- b. siano adempiute le condizioni dell’assistenza amministrativa di cui all’articolo 42 capoverso 2.[^88]
 
 <sup>3</sup>
 
@@ -607,13 +607,13 @@ Mediante verifiche transfrontaliere dirette possono essere acquisite unicamente 
 - b. rilevi, limiti e sorvegli debitamente i rischi connessi alla sua attività;
 - c. sia diretto da persone che garantiscono un’attività irreprensibile;
 - d. rispetti su base consolidata le prescrizioni relative ai fondi propri e alla ripartizione dei rischi; e
-- e. adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.[^88]
+- e. adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.[^89]
 
-<sup>3bis</sup> Se, nell’ambito di verifiche dirette eseguite in Svizzera, le autorità estere di vigilanza sui mercati finanziari intendono accedere a informazioni legate direttamente o indirettamente alle operazioni relative all’amministrazione di beni, al commercio di valori mobiliari oppure ai depositi di singoli clienti, la FINMA rileva essa stessa le informazioni e le trasmette alle autorità richiedenti. Lo stesso vale per le informazioni che riguardano direttamente o indirettamente singoli investitori in investimenti collettivi di capitali. Si applica l’articolo 42*a*.[^89]
+<sup>3bis</sup> Se, nell’ambito di verifiche dirette eseguite in Svizzera, le autorità estere di vigilanza sui mercati finanziari intendono accedere a informazioni legate direttamente o indirettamente alle operazioni relative all’amministrazione di beni, al commercio di valori mobiliari oppure ai depositi di singoli clienti, la FINMA rileva essa stessa le informazioni e le trasmette alle autorità richiedenti. Lo stesso vale per le informazioni che riguardano direttamente o indirettamente singoli investitori in investimenti collettivi di capitali. Si applica l’articolo 42*a*.[^90]
 
-<sup>3ter</sup> La FINMA può consentire alle autorità estere di vigilanza sui mercati finanziari responsabili della vigilanza su base consolidata sugli assoggettati alla verifica di consultare un numero limitato di dossier di singoli clienti per gli scopi di cui al capoverso 3. La scelta dei dossier deve essere effettuata in maniera casuale in base a criteri predefiniti.[^90]
+<sup>3ter</sup> La FINMA può consentire alle autorità estere di vigilanza sui mercati finanziari responsabili della vigilanza su base consolidata sugli assoggettati alla verifica di consultare un numero limitato di dossier di singoli clienti per gli scopi di cui al capoverso 3. La scelta dei dossier deve essere effettuata in maniera casuale in base a criteri predefiniti.[^91]
 
-<sup>4</sup> La FINMA può accompagnare le autorità estere di vigilanza sui mercati finanziari nel corso delle loro verifiche dirette eseguite in Svizzera oppure farle accompagnare da una società di audit o da un incaricato delle verifiche. Le persone interessate sottoposte a vigilanza possono esigere tale accompagnamento.[^91]
+<sup>4</sup> La FINMA può accompagnare le autorità estere di vigilanza sui mercati finanziari nel corso delle loro verifiche dirette eseguite in Svizzera oppure farle accompagnare da una società di audit o da un incaricato delle verifiche. Le persone interessate sottoposte a vigilanza possono esigere tale accompagnamento.[^92]
 
 <sup>5</sup> Le stabili organizzazioni organizzate secondo il diritto svizzero devono fornire alle competenti autorità estere di vigilanza sui mercati finanziari nonché alla FINMA le informazioni necessarie all’esecuzione delle verifiche dirette o dell’assistenza amministrativa da parte della FINMA e devono consentire loro l’accesso alle proprie scritture contabili.
 
@@ -624,23 +624,23 @@ Sono considerate stabili organizzazioni:
 - a. le filiali, le succursali e le rappresentanze di assoggettati alla vigilanza o di istituti esteri; e
 - b. altre imprese la cui attività rientri nella vigilanza su base consolidata svolta da un’autorità di vigilanza sui mercati finanziari.
 
-# Titolo terzo:[^92] Vigilanza su gestori patrimoniali e trustee[^93]
+# Titolo terzo:[^93] Vigilanza su gestori patrimoniali e trustee[^94]
 
 ## Capitolo 1: Disposizioni generali
 
 ###### Art. 43a Organismo di vigilanza
 
-<sup>1</sup> La vigilanza continua su gestori patrimoniali e trustee secondo l’articolo 17 della legge del 15 giugno 2018[^94] sugli istituti finanziari è esercitata da uno o più organismi di vigilanza con sede in Svizzera.[^95]
+<sup>1</sup> La vigilanza continua su gestori patrimoniali e trustee secondo l’articolo 17 della legge del 15 giugno 2018[^95] sugli istituti finanziari è esercitata da uno o più organismi di vigilanza con sede in Svizzera.[^96]
 
 <sup>2</sup> Prima di iniziare la sua attività, l’organismo di vigilanza necessita di un’autorizzazione della FINMA; è assoggettato alla vigilanza di quest’ultima.
 
-<sup>3</sup> Se è riconosciuto quale organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^96] sul riciclaggio di denaro, l’organismo di vigilanza può esercitare la vigilanza anche sugli intermediari finanziari di cui all’articolo 2 capoverso 3 della legge sul riciclaggio di denaro, relativamente al rispetto degli obblighi definiti da tale legge.
+<sup>3</sup> Se è riconosciuto quale organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^97] sul riciclaggio di denaro, l’organismo di vigilanza può esercitare la vigilanza anche sugli intermediari finanziari di cui all’articolo 2 capoverso 3 della legge sul riciclaggio di denaro, relativamente al rispetto degli obblighi definiti da tale legge.
 
 <sup>4</sup> Se svolge anche l’attività di organismo di autodisciplina secondo il capoverso 3, l’organismo di vigilanza provvede affinché ciò sia riconoscibile in ogni momento ai terzi.
 
 ###### Art. 43b Vigilanza continua
 
-<sup>1</sup> L’organismo di vigilanza verifica in modo continuativo se i gestori patrimoniali e i trustee secondo l’articolo 17 della legge del 15 giugno 2018[^97] sugli istituti finanziari rispettano le leggi sui mercati finanziari loro applicabili.[^98]
+<sup>1</sup> L’organismo di vigilanza verifica in modo continuativo se i gestori patrimoniali e i trustee secondo l’articolo 17 della legge del 15 giugno 2018[^98] sugli istituti finanziari rispettano le leggi sui mercati finanziari loro applicabili.[^99]
 
 <sup>2</sup> Se constata violazioni delle disposizioni legali in materia di vigilanza o altre irregolarità, l’organismo di vigilanza impartisce all’assoggettato alla vigilanza un congruo termine per il ripristino della situazione conforme. In caso di inosservanza del termine, ne informa immediatamente la FINMA.
 
@@ -678,7 +678,7 @@ Sono considerate stabili organizzazioni:
 
 <sup>4</sup> I membri della direzione devono essere indipendenti dagli assoggettati alla vigilanza dell’organismo di vigilanza.
 
-<sup>5</sup> Le persone incaricate della vigilanza devono essere indipendenti dagli assoggettati alla stessa. I compiti dell’organismo di vigilanza secondo la presente legge e quelli dell’organismo di autodisciplina secondo la legge del 10 ottobre 1997[^99] sul riciclaggio di denaro possono essere diretti dalle stesse persone e svolti dagli stessi collaboratori.
+<sup>5</sup> Le persone incaricate della vigilanza devono essere indipendenti dagli assoggettati alla stessa. I compiti dell’organismo di vigilanza secondo la presente legge e quelli dell’organismo di autodisciplina secondo la legge del 10 ottobre 1997[^100] sul riciclaggio di denaro possono essere diretti dalle stesse persone e svolti dagli stessi collaboratori.
 
 ###### Art. 43f Finanziamento e riserve
 
@@ -732,7 +732,7 @@ L’articolo 23 si applica per analogia.
 
 L’organismo di vigilanza può effettuare le verifiche degli assoggettati alla vigilanza direttamente o per il tramite di società di audit:
 
-- a. abilitate dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 6 della legge del 16 dicembre 2005[^100] sui revisori;
+- a. abilitate dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 6 della legge del 16 dicembre 2005[^101] sui revisori;
 - b. sufficientemente organizzate per effettuare tali verifiche; e
 - c. che non esercitano nessun’altra attività sottoposta all’obbligo di autorizzazione conformemente alle leggi sui mercati finanziari.
 
@@ -753,37 +753,37 @@ Se la verifica è effettuata da una società di audit secondo il capoverso 1, gl
 
 <sup>2</sup> Gli assoggettati alla vigilanza e le società di audit che effettuano verifiche presso di loro devono inoltre notificare senza indugio all’organismo di vigilanza tutti gli eventi di grande importanza ai fini della vigilanza.
 
-# Titolo quarto: Disposizioni penali[^101]
+# Titolo quarto: Disposizioni penali[^102]
 
-###### Art. 44 Esercizio di un’attività senza autorizzazione, riconoscimento, abilitazione, registrazione o affiliazione a un organismo di autodisciplina[^102]
+###### Art. 44 Esercizio di un’attività senza autorizzazione, riconoscimento, abilitazione, registrazione o affiliazione a un organismo di autodisciplina[^103]
 
-<sup>1</sup> Chiunque, intenzionalmente, esercita senza autorizzazione, riconoscimento, abilitazione, registrazione o affiliazione a un organismo di autodisciplina ai sensi dell’articolo 24 capoverso 1 della legge del 10 ottobre 1997[^103] sul riciclaggio di denaro un’attività che è soggetta ad autorizzazione, riconoscimento, abilitazione, registrazione conformemente alle leggi sui mercati finanziari o che presuppone l’affiliazione a un organismo di autodisciplina, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^104]
+<sup>1</sup> Chiunque, intenzionalmente, esercita senza autorizzazione, riconoscimento, abilitazione, registrazione o affiliazione a un organismo di autodisciplina ai sensi dell’articolo 24 capoverso 1 della legge del 10 ottobre 1997[^104] sul riciclaggio di denaro un’attività che è soggetta ad autorizzazione, riconoscimento, abilitazione, registrazione conformemente alle leggi sui mercati finanziari o che presuppone l’affiliazione a un organismo di autodisciplina, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^105]
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-<sup>3</sup> …[^105]
+<sup>3</sup> …[^106]
 
 ###### Art. 45 Comunicazione di informazioni false
 
-<sup>1</sup> Chiunque, intenzionalmente, fornisce informazioni false alla FINMA, a una società di audit, a un organismo di vigilanza, a un organismo di autodisciplina o a una persona incaricata è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^106]
+<sup>1</sup> Chiunque, intenzionalmente, fornisce informazioni false alla FINMA, a una società di audit, a un organismo di vigilanza, a un organismo di autodisciplina o a una persona incaricata è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^107]
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-<sup>3</sup> …[^107]
+<sup>3</sup> …[^108]
 
-###### Art. 46 Violazione di obblighi da parte delle persone incaricate[^108]
+###### Art. 46 Violazione di obblighi da parte delle persone incaricate[^109]
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente, in qualità di persona incaricata viola gravemente le disposizioni legali in materia di vigilanza:[^109]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente, in qualità di persona incaricata viola gravemente le disposizioni legali in materia di vigilanza:[^110]
 
-- a.[^110] fornendo informazioni false o tacendo fatti essenziali nel rapporto;
+- a.[^111] fornendo informazioni false o tacendo fatti essenziali nel rapporto;
 - b. omettendo di fornire alla FINMA una comunicazione prescritta;
 - c. omettendo di inviare agli assoggettati alla vigilanza oggetto della verifica un’intimazione secondo l’articolo 27.
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-<sup>3</sup> …[^111]
+<sup>3</sup> …[^112]
 
 ###### Art. 47 Verifica del consuntivo annuale
 
@@ -791,27 +791,27 @@ Se la verifica è effettuata da una società di audit secondo il capoverso 1, gl
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:
 
-- a.[^112] omette di far verificare da una società di audit abilitata il consuntivo annuale prescritto dalle leggi sui mercati finanziari o di far effettuare una verifica prescritta dalle leggi sui mercati finanziari oppure ordinata dalla FINMA o da un organismo di vigilanza;
+- a.[^113] omette di far verificare da una società di audit abilitata il consuntivo annuale prescritto dalle leggi sui mercati finanziari o di far effettuare una verifica prescritta dalle leggi sui mercati finanziari oppure ordinata dalla FINMA o da un organismo di vigilanza;
 - b. non adempie gli obblighi che gli incombono nei confronti della società di audit o della persona incaricata.
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 
-<sup>3</sup> …[^113]
+<sup>3</sup> …[^114]
 
-###### Art. 48 Inosservanza di decisioni[^114]
+###### Art. 48 Inosservanza di decisioni[^115]
 
 Chiunque, intenzionalmente, non ottempera a una decisione passata in giudicato intimatagli dalla FINMA con la comminatoria della pena prevista dal presente articolo o a una decisione delle autorità di ricorso è punito con la multa sino a 100 000 franchi.
 
 ###### Art. 49 Infrazioni commesse nell’azienda
 
-Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 1974[^115] sul diritto penale amministrativo), se:
+Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa (art. 7 della LF del 22 mar. 1974[^116] sul diritto penale amministrativo), se:
 
 - a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974 sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
 - b. per le infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari è prevista una multa massima di 50 000 franchi.
 
 ###### Art. 50 Competenza
 
-<sup>1</sup> La legge federale del 22 marzo 1974[^116] sul diritto penale amministrativo è applicabile alle infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari, sempreché la presente legge o le leggi sui mercati finanziari non prevedano altrimenti. Il DFF è l’autorità di perseguimento e di giudizio.
+<sup>1</sup> La legge federale del 22 marzo 1974[^117] sul diritto penale amministrativo è applicabile alle infrazioni alle disposizioni penali della presente legge o delle leggi sui mercati finanziari, sempreché la presente legge o le leggi sui mercati finanziari non prevedano altrimenti. Il DFF è l’autorità di perseguimento e di giudizio.
 
 <sup>2</sup> Se è stato chiesto il giudizio di un tribunale o se il DFF ritiene adempite le condizioni per una pena detentiva o per una misura privativa della libertà, il giudizio del reato compete alla giurisdizione federale. In tal caso il DFF trasmette gli atti al Ministero pubblico della Confederazione all’attenzione del Tribunale penale federale. La trasmissione degli atti funge da accusa. Gli articoli 73–83 della legge federale del 22 marzo 1974 sul diritto penale amministrativo sono applicabili per analogia.
 
@@ -827,11 +827,11 @@ Si può prescindere dalla determinazione delle persone punibili e condannare in 
 
 Il perseguimento delle contravvenzioni alla presente legge e alle leggi sui mercati finanziari si prescrive in sette anni.
 
-# Titolo quinto: Procedura e tutela giurisdizionale[^117]
+# Titolo quinto: Procedura e tutela giurisdizionale[^118]
 
 ###### Art. 53 Procedura amministrativa
 
-La procedura è disciplinata dalle disposizioni della legge federale del 20 dicembre 1968[^118] sulla procedura amministrativa.
+La procedura è disciplinata dalle disposizioni della legge federale del 20 dicembre 1968[^119] sulla procedura amministrativa.
 
 ###### Art. 54 Tutela giurisdizionale
 
@@ -839,11 +839,11 @@ La procedura è disciplinata dalle disposizioni della legge federale del 20 dice
 
 <sup>2</sup> La FINMA è legittimata a interporre ricorso al Tribunale federale.
 
-# Titolo sesto: Disposizioni finali[^119]
+# Titolo sesto: Disposizioni finali[^120]
 
-## Capitolo 1: Esecuzione[^120]
+## Capitolo 1: Esecuzione[^121]
 
-###### Art. 55[^121] Disposizioni di esecuzione
+###### Art. 55[^122] Disposizioni di esecuzione
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni di esecuzione. A tal fine considera i principi di regolazione stabiliti dall’articolo 7 capoverso 2 e tiene conto della maggioranza degli assoggettati alla vigilanza interessati. Sono fatte salve esigenze più severe, in particolare in caso di rischi per la stabilità del sistema finanziario.
 
@@ -853,15 +853,15 @@ La procedura è disciplinata dalle disposizioni della legge federale del 20 dice
 
 La FINMA è competente per l’esecuzione della presente legge e delle leggi sui mercati finanziari.
 
-## Capitolo 2: Modifica di altri atti normativi[^122]
+## Capitolo 2: Modifica di altri atti normativi[^123]
 
 ###### Art. 57
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-## Capitolo 3: Disposizioni transitorie[^123]
+## Capitolo 3: Disposizioni transitorie[^124]
 
-###### Art. 58[^124] Disposizioni transitorie della modifica del 15 giugno 2018
+###### Art. 58[^125] Disposizioni transitorie della modifica del 15 giugno 2018
 
 Le domande di autorizzazione secondo l’articolo 43c capoverso 1 devono essere sottoposte alla FINMA nei primi sei mesi dopo l’entrata in vigore della modifica del 15 giugno 2018. La FINMA decide entro sei mesi dal ricevimento della domanda.
 
@@ -886,7 +886,7 @@ La FINMA è considerata il datore di lavoro competente per i beneficiari di rend
 
 <sup>2</sup> La FINMA è parimenti considerata il datore di lavoro competente se l’inizio dell’incapacità lavorativa che provoca successivamente l’invalidità precede l’entrata in vigore della presente legge e se la rendita inizia a decorrere soltanto dopo la sua entrata in vigore.
 
-## Capitolo 4: Referendum ed entrata in vigore[^125]
+## Capitolo 4: Referendum ed entrata in vigore[^126]
 
 ###### Art. 61
 
@@ -894,7 +894,7 @@ La FINMA è considerata il datore di lavoro competente per i beneficiari di rend
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^126]<br>Art. 4, 7, 8, 9 cpv. 1 lett. a–e e g–j, nonché cpv. 2–5, art. 10–14, 17–20, 21 cpv. 3 e 4, 53–55, 58 cpv. 2 secondo per., 59 cpv. 2–4, all. n. 4 (L sul Tribunale amministrativo federale), tit. prima dell’art. 31 e 33 lett. b: 1° febbraio 2008<br>Tutte le altre disposizioni: 1° gennaio 2009
+Data dell’entrata in vigore:[^127]<br>Art. 4, 7, 8, 9 cpv. 1 lett. a–e e g–j, nonché cpv. 2–5, art. 10–14, 17–20, 21 cpv. 3 e 4, 53–55, 58 cpv. 2 secondo per., 59 cpv. 2–4, all. n. 4 (L sul Tribunale amministrativo federale), tit. prima dell’art. 31 e 33 lett. b: 1° febbraio 2008<br>Tutte le altre disposizioni: 1° gennaio 2009
 
 Allegato
 
@@ -904,17 +904,17 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-...[^127]
+...[^128]
 
 [^1]: Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^2]: RS 101
 [^3]: FF 2006 2625
-[^4]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^4]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^5]: RS 211.423.4
 [^6]: RS 221.229.1
 [^7]: RS 951.31
 [^8]: RS 952.0
-[^9]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^9]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^10]: RS 954.1
 [^11]: RS 955.0
 [^12]: RS 961.01
@@ -926,25 +926,25 @@ Le leggi qui appresso sono modificate come segue:
 [^18]: Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
 [^19]: RS 951.31
 [^20]: Abrogata dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^21]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
-[^22]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^23]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^24]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
-[^25]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^26]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^21]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^22]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^23]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^24]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^25]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^26]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^27]: Nuova espr. giusta l’all. n. 4 della L del 15 giugno 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417, 2019 4631; FF 2015 7293).
 [^28]: RS 172.220.1
 [^29]: Nuovo testo giusta dall’all. n. 4 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^30]: RS 172.220.1
-[^31]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^32]: Nuovo testo giusta l’all. 1 n. II 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^33]: Nuovo testo giusta l’all. 1 n. II 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^34]: Introdotta dall’all. 1 n. II 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^35]: Nuovo testo giusta l’all. 1 n. II 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^31]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^32]: Nuovo testo giusta l’all. 1 cifra II n. 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^33]: Nuovo testo giusta l’all. 1 cifra II n. 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^34]: Introdotta dall’all. 1 cifra II n. 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^35]: Nuovo testo giusta l’all. 1 cifra II n. 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^36]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^37]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 8967).
 [^38]: Privo d’oggetto, vedi art. 75 cpv. 5 della L del 15 giu. 2018 sugli istituti finanziari (RS 954.1)
-[^39]: Introdotta dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^39]: Introdotta dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^40]: RS 952.0
 [^41]: RS 954.1
 [^42]: RS 211.423.4
@@ -953,14 +953,14 @@ Le leggi qui appresso sono modificate come segue:
 [^45]: RS 951.31
 [^46]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 8967).
 [^47]: RS 961.01
-[^48]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^48]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^49]: RS 955.0
-[^50]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^50]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^51]: RS 170.32
 [^52]: Nuovo testo giusta dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^53]: Nuovo testo giusta l’all. 1 n. II 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^53]: Nuovo testo giusta l’all. 1 cifra II n. 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^54]: RS 235.1
-[^55]: Introdotto dall’all. 1 n. II 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^55]: Introdotto dall’all. 1 cifra II n. 96 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^56]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^57]: RS 221.302
 [^58]: RS 220
@@ -972,64 +972,65 @@ Le leggi qui appresso sono modificate come segue:
 [^64]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^65]: Introdotto dall’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^66]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^67]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^68]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^69]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^70]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^67]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^68]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^69]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^70]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^71]: RS 311.0
 [^72]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 8967).
 [^73]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 8967).
 [^74]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^75]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^76]: RS 832.12
-[^77]: Introdotto dall’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^78]: Nuovo testo giusta l’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^79]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^80]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^76]: Nuovo testo giusta la II n. 5 della LF del 29 set. 2023 sulla sicurezza (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche, in vigore dal 1° apr. 2025 (FF 2023 84; RU 2024 257; 2025 168, 173).
+[^77]: RS 832.12
+[^78]: Introdotto dall’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^79]: Nuovo testo giusta l’all. n. 4 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^80]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^81]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^82]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^83]: RS 172.021
-[^84]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^82]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^83]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^84]: RS 172.021
 [^85]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^86]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^86]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^87]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^88]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^89]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^89]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^90]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^91]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^92]: Introdotto dall’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^93]: Nuovo testo giusta l’all. 1 n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
-[^94]: RS 954.1
-[^95]: Nuovo testo giusta l’all. 1 n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
-[^96]: RS 955.0
-[^97]: RS 954.1
-[^98]: Nuovo testo giusta l’all. 1 n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
-[^99]: RS 955.0
-[^100]: RS 221.302
-[^101]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^102]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^103]: RS 955.0
-[^104]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^105]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^106]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^107]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^108]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^91]: Introdotto dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^92]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^93]: Introdotto dall’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^94]: Nuovo testo giusta l’all. 1 n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^95]: RS 954.1
+[^96]: Nuovo testo giusta l’all. 1 n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^97]: RS 955.0
+[^98]: RS 954.1
+[^99]: Nuovo testo giusta l’all. 1 n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^100]: RS 955.0
+[^101]: RS 221.302
+[^102]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^103]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^104]: RS 955.0
+[^105]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^106]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^107]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^108]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^109]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^110]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^111]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^112]: Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
-[^113]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^114]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^115]: RS 313.0
+[^111]: Nuovo testo giusta l’all. n. 8 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^112]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^113]: Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^114]: Abrogato dall’all. n. 13 della LF del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^115]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^116]: RS 313.0
-[^117]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^118]: RS 172.021
-[^119]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^120]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^121]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^122]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^123]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^124]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^125]: Nuovo testo giusta l’all. n. II 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^126]: RU 2008 5205
-[^127]: Le mod. possono essere consultate alla RU 2008 5207.
+[^117]: RS 313.0
+[^118]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^119]: RS 172.021
+[^120]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^121]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^122]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^123]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^124]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^125]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^126]: Nuovo testo giusta l’all. cifra II n. 16 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^127]: RU 2008 5205
+[^128]: Le mod. possono essere consultate alla RU 2008 5207.
