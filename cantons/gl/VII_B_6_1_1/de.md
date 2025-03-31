@@ -3,48 +3,53 @@ jurisdiction: "GL"
 number: "VII B/6/1/1"
 title: "Verordnung zum Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/243118/de"
+version: "2025-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/6/1/1/versions/2547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7461"
-format: "pdf"
+format: "lexwork"
 ---
 
 VII B/6/1/1
-Verordnung zum Gesetz über die öffentlich-rechtlichen
-Verhältnisse am Walensee
-Vom 21. März 2006 (Stand 7. Mai 2006)
+
+Verordnung zum Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee
+
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und das Gesetz
-vom 5. Mai 1985 über die öffentlich-rechtlichen Verhältnisse am Walensee2),
+
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^1] und das Gesetz vom 5. Mai 1985 über die öffentlich-rechtlichen Verhältnisse am Walensee[^2],
+
 verordnet:
-Art. 1
 
-Departement Bau und Umwelt
+###### Art. 1 Departement Bau und Umwelt
 
-Das Departement Bau und Umwelt ist das zuständige Departement im Sinne des Gesetzes.
-1
+<sup>1</sup> Das Departement Bau und Umwelt ist das zuständige Departement im Sinne des Gesetzes.
 
-Art. 2
+###### Art. 2 Hauptabteilung Mobilität und Tiefbau \*
 
-Hauptabteilung Tiefbau
+<sup>1</sup> Die Hauptabteilung Mobilität und Tiefbau ist die zuständige kantonale Verwaltungsbehörde im Sinne des Gesetzes. \*
 
-Die Hauptabteilung Tiefbau ist die zuständige kantonale Verwaltungsbehörde im Sinne des Gesetzes.
-1
+###### Art. 3 Inkrafttreten
 
-Art. 3
-1
-
-1)
-2)
-
-Inkrafttreten
-
-Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
-
-GS I A/1/1
-GS VII B/6/1
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 SBE IX/7 372
 
-1
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 372 |
+| 11.03.2025 | 01.04.2025 | Art. 2 | Sachüberschrift geänd. | SBE 2025 6 |
+| 11.03.2025 | 01.04.2025 | Art. 2 Abs. 1 | geändert | SBE 2025 6 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 372 |
+| Art. 2 | 11.03.2025 | 01.04.2025 | Sachüberschrift geänd. | SBE 2025 6 |
+| Art. 2 Abs. 1 | 11.03.2025 | 01.04.2025 | geändert | SBE 2025 6 |
+
+[^1]: GS I A/1/1
+[^2]: GS VII B/6/1
