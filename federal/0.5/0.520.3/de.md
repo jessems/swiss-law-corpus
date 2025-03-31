@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Haager Abkommen vom 14. Mai 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20200429/de/xml/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20200429-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Haager Abkommen <br>für den Schutz von Kulturgut bei bewaffneten Konflikten
 
 Abgeschlossen in Den Haag am 14. Mai 1954 <br>Von der Bundesversammlung genehmigt am 15. März 1962[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962 <br>In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 29. April 2020)
+(Stand am 1. April 2025)
 
 Die Hohen Vertragsparteien –
 
@@ -296,9 +296,9 @@ Jede der Hohen Vertragsparteien kann bei der Ratifizierung oder beim Beitritt od
 
 ###### Art. 36 Zusammenhang mit früheren Abkommen
 
-1. In den Beziehungen zwischen Mächten, die durch die Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs (IV) und betreffend die Beschiessung durch Seestreitkräfte in Kriegszeiten (IX) – seien es die Abkommen vom 29. Juli 1899 oder vom 18. Oktober 1907 – gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere das genannte Seekriegsabkommen (IX) und die Ausführungsbestimmungen[^17] im Anhang zum Landkriegsabkommen (IV); das in Artikel 5 des Seekriegsabkommens (IX) beschriebene Kennzeichen wird ersetzt durch das in Artikel 16 des vorliegenden Abkommens beschriebene in allen Fällen, in denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des Kennzeichens vorsehen.
+1. In den Beziehungen zwischen Mächten, die durch die Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs (IV) und betreffend die Beschiessung durch Seestreitkräfte in Kriegszeiten (IX) – seien es die Abkommen vom 29. Juli 1899 oder vom 18. Oktober 1907[^17] – gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere das genannte Seekriegsabkommen (IX) und die Ausführungsbestimmungen[^18] im Anhang zum Landkriegsabkommen (IV); das in Artikel 5 des Seekriegsabkommens (IX) beschriebene Kennzeichen wird ersetzt durch das in Artikel 16 des vorliegenden Abkommens beschriebene in allen Fällen, in denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des Kennzeichens vorsehen.
 
-2. In den Beziehungen zwischen Mächten, die durch den Vertrag von Washington vom 15. April 1935[^18] über den Schutz künstlerischer und wissenschaftlicher Einrichtungen und geschichtlicher Denkmäler (Roerich‑Pakt) gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere den Roerich‑Pakt und ersetzt die in Artikel III des Paktes beschriebene Flagge durch das Kennzeichen gemäss Artikel 16 des vorliegenden Abkommens in allen Fällen, in denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des Kennzeichens vorsehen.
+2. In den Beziehungen zwischen Mächten, die durch den Vertrag von Washington vom 15. April 1935[^19] über den Schutz künstlerischer und wissenschaftlicher Einrichtungen und geschichtlicher Denkmäler (Roerich‑Pakt) gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere den Roerich‑Pakt und ersetzt die in Artikel III des Paktes beschriebene Flagge durch das Kennzeichen gemäss Artikel 16 des vorliegenden Abkommens in allen Fällen, in denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des Kennzeichens vorsehen.
 
 ###### Art. 37 Kündigung
 
@@ -314,7 +314,7 @@ Der Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wiss
 
 ###### Art. 39 Abänderung des Abkommens und seiner Ausführungsbestimmungen
 
-1. Jede der Hohen Vertragsparteien kann Abänderungen dieses Abkommens oder seiner Ausführungsbestimmungen[^19] vorschlagen. Abänderungsvorschläge sind dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur zu unterbreiten, der ihren Wortlaut allen Hohen Vertragsparteien mit der Bitte übermittelt, ihn innerhalb von vier Monaten wissen zu lassen,
+1. Jede der Hohen Vertragsparteien kann Abänderungen dieses Abkommens oder seiner Ausführungsbestimmungen[^20] vorschlagen. Abänderungsvorschläge sind dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur zu unterbreiten, der ihren Wortlaut allen Hohen Vertragsparteien mit der Bitte übermittelt, ihn innerhalb von vier Monaten wissen zu lassen,
 
 - a) ob sie die Einberufung einer Konferenz zur Erörterung des Abänderungsvorschlags wünschen; oder
 - b) ob sie für die Annahme des Abänderungsvorschlags ohne Abhaltung einer Konferenz eintreten; oder
@@ -334,7 +334,7 @@ Der Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wiss
 
 ###### Art. 40 Eintragung
 
-Gemäss Artikel 102 der Satzung der Vereinten Nationen[^20] wird dieses Abkommen auf Ersuchen des Generaldirektors der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur beim Sekretariat der Vereinten Nationen eingetragen.
+Gemäss Artikel 102 der Satzung der Vereinten Nationen[^21] wird dieses Abkommen auf Ersuchen des Generaldirektors der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur beim Sekretariat der Vereinten Nationen eingetragen.
 
 *Zu Urkund dessen*haben die gehörig bevollmächtigten Unterzeichneten dieses Abkommen unterschrieben.
 
@@ -342,7 +342,7 @@ Geschehen zu Den Haag, am 14. Mai 1954 in einem einzigen Exemplar, das in den Ar
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. April 2020
+Geltungsbereich am 1. April 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -377,7 +377,7 @@ Geltungsbereich am 29. April 2020
 | Dominikanische Republik | 5. Januar | 1960 B | 5. April | 1960 |
 | Dschibuti | 9. April | 2018 B | 9. Juli | 2018 |
 | Ecuador | 2. Oktober | 1956 | 2. Januar | 1957 |
-| El Salvador | 19. Juli | 2001 B | 19. Oktober | 2001 |
+| El Salvador | 19. Juli | 2001 | 19. Oktober | 2001 |
 | Eritrea | 6. August | 2004 B | 6. November | 2004 |
 | Estland | 4. April | 1995 B | 4. Juli | 1995 |
 | Finnland | 16. September | 1994 B | 16. Dezember | 1994 |
@@ -395,9 +395,10 @@ Geltungsbereich am 29. April 2020
 | Irak | 21. Dezember | 1967 | 21. März | 1968 |
 | Iran | 22. Juni | 1959 | 22. September | 1959 |
 | Irland | 17. Mai | 2018 | 17. August | 2018 |
+| Island | 5. Dezember | 2022 B | 5. März | 2023 |
 | Israel | 3. Oktober | 1957 | 3. Januar | 1958 |
 | Italien | 9. Mai | 1958 | 9. August | 1958 |
-| Japan | 10. Juli | 2007 B | 10. Oktober | 2007 |
+| Japan | 10. September | 2007 B | 10. Dezember | 2007 |
 | Jemen | 6. Februar | 1970 B | 6. Mai | 1970 |
 | Jordanien | 2. Oktober | 1957 | 2. Januar | 1958 |
 | Kambodscha | 4. April | 1962 | 4. Juli | 1962 |
@@ -420,7 +421,9 @@ Geltungsbereich am 29. April 2020
 | Madagaskar | 3. November | 1961 B | 3. Februar | 1962 |
 | Malaysia | 12. Dezember | 1960 B | 12. März | 1961 |
 | Mali | 18. Mai | 1961 B | 18. August | 1961 |
+| Malta | 15. Juli | 2024 B | 15. Oktober | 2024 |
 | Marokko | 30. August | 1968 B | 30. November | 1968 |
+| Mauretanien | 7. Juli | 2023 B | 7. Oktober | 2023 |
 | Mauritius <sup>a</sup> | 22. September | 2006 B | 22. Dezember | 2006 |
 | Mexiko | 7. Mai | 1956 | 7. August | 1956 |
 | Moldau | 9. Dezember | 1999 B | 9. März | 2000 |
@@ -471,7 +474,7 @@ Geltungsbereich am 29. April 2020
 | Tschechische Republik | 26. März | 1993 N | 1. Januar | 1993 |
 | Tunesien | 28. Januar | 1981 B | 28. April | 1981 |
 | Türkei | 15. Dezember | 1965 B | 15. März | 1966 |
-| Turkmenistan | 22. Januar | 2018 | 22. April | 2018 |
+| Turkmenistan | 22. Januar | 2018 B | 22. April | 2018 |
 | Ukraine | 6. Februar | 1957 | 6. Mai | 1957 |
 | Ungarn | 17. Mai | 1956 | 17. August | 1956 |
 | Uruguay | 24. September | 1999 | 24. Dezember | 1999 |
@@ -480,7 +483,7 @@ Geltungsbereich am 29. April 2020
 | Vereinigtes Königreich* ** | 12. September | 2017 | 12. Dezember | 2017 |
 | Vereinigte Staaten | 13. Juni | 2009 | 13. Juni | 2009 |
 | Zypern | 9. September | 1964 B | 9. Dezember | 1964 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin, Cargados Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede andere Insel im Hoheitsgebiet des Staates Mauritius.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-cultural-property-event-armed-conflict-regulations-execution-convention?hub=415 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin, Cargados Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede andere Insel im Hoheitsgebiet des Staates Mauritius.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 1962 1005
 [^2]: SR 0.515.111
@@ -498,7 +501,8 @@ Geltungsbereich am 29. April 2020
 [^14]: SR 0.520.31
 [^15]: SR 0.520.31
 [^16]: SR 0.520.31
-[^17]: SR 0.520.31
-[^18]: Die Schweiz ist diesem Vertrag nicht beigetreten.
-[^19]: SR 0.520.31
-[^20]: SR 0.120
+[^17]: SR 0.515.125
+[^18]: SR 0.520.31
+[^19]: Die Schweiz ist diesem Vertrag nicht beigetreten.
+[^20]: SR 0.520.31
+[^21]: SR 0.120

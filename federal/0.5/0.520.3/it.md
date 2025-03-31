@@ -4,28 +4,22 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convenzione dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20200429/it/xml/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20200429-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20250401-it-xml.xml"
 format: "akn"
 ---
 
 0.520.3
 
-RU**1962** 1045; FF**1961** II 1204 ediz. ted. 1197 ediz. franc.
+<sup></sup>RU**1962** 1045; FF**1961** II 1204 ediz. ted. 1197 ediz. franc.
 
 Traduzione
 
 Convenzione dell’Aia<br>per la protezione dei beni culturali<br>in caso di conflitto armato
 
-Conclusa all’Aia il 14 maggio 1954
+Conclusa all’Aia il 14 maggio 1954<br>Approvata dall’Assemblea federale il 15 marzo 1962[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962<br>Entrata in vigore per la Svizzera il 15 agosto 1962
 
-Approvata dall’Assemblea federale il 15 marzo 1962[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
-
-Entrata in vigore per la Svizzera il 15 agosto 1962
-
-(Stato 29 aprile 2020)
+(Stato 1° aprile 2025)
 
 Le Alte Parti contraenti,
 
@@ -266,9 +260,9 @@ Le Alte Parti contraenti si obbligano a prendere, secondo il loro diritto penale
 
 ###### Art. 29 Lingue
 
-<sup>1.</sup> La presente Convenzione è stesa in inglese, spagnolo, francese e russo, i quali testi fanno egualmente fede.
+1. La presente Convenzione è stesa in inglese, spagnolo, francese e russo, i quali testi fanno egualmente fede.
 
-<sup>2.</sup> L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura curerà la traduzione di tali testi nelle altre lingue ufficiali della sua Conferenza generale.
+2. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura curerà la traduzione di tali testi nelle altre lingue ufficiali della sua Conferenza generale.
 
 ###### Art. 30 Firma
 
@@ -276,9 +270,9 @@ La presente Convenzione recherà la data del 14 maggio 1954 e resterà aperta fi
 
 ###### Art. 31 Ratificazione
 
-<sup>1.</sup> La presente Convenzione sarà sottoposta alla ratificazione degli Stati firmatari, conformemente alle loro procedure costituzionali.
+1. La presente Convenzione sarà sottoposta alla ratificazione degli Stati firmatari, conformemente alle loro procedure costituzionali.
 
-<sup>2.</sup> Gli strumenti di ratificazione saranno depositati presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
+2. Gli strumenti di ratificazione saranno depositati presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 
 ###### Art. 32 Adesione
 
@@ -286,17 +280,17 @@ A contare dal giorno dell’entrata in vigore, la presente Convenzione sarà ape
 
 ###### Art. 33 Entrata in vigore
 
-<sup>1.</sup> La presente Convenzione entrerà in vigore tre mesi dopo il deposito di cinque strumenti di ratificazione.
+1. La presente Convenzione entrerà in vigore tre mesi dopo il deposito di cinque strumenti di ratificazione.
 
-<sup>2.</sup> Successivamente, essa entrerà in vigore per ogni Alta Parte contraente, tre mesi dopo il deposito del suo strumento di ratificazione o di adesione.
+2. Successivamente, essa entrerà in vigore per ogni Alta Parte contraente, tre mesi dopo il deposito del suo strumento di ratificazione o di adesione.
 
-<sup>3.</sup> Le condizioni previste negli articoli 18 e 19 daranno effetto immediato alle ratificazioni e adesioni depositate dalle Parti in conflitto, prima o dopo l’inizio delle ostilità o dell’occupazione. In questi casi, il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura farà, per la via più rapida, le comunicazioni previste nell’articolo 38.
+3. Le condizioni previste negli articoli 18 e 19 daranno effetto immediato alle ratificazioni e adesioni depositate dalle Parti in conflitto, prima o dopo l’inizio delle ostilità o dell’occupazione. In questi casi, il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura farà, per la via più rapida, le comunicazioni previste nell’articolo 38.
 
 ###### Art. 34 Applicazione effettiva
 
-<sup>1.</sup> Ciascuno Stato che sia parte nella Convenzione dalla sua entrata in vigore prenderà tutti i provvedimenti necessari affinché sia effettivamente applicata nel termine di sei mesi.
+1. Ciascuno Stato che sia parte nella Convenzione dalla sua entrata in vigore prenderà tutti i provvedimenti necessari affinché sia effettivamente applicata nel termine di sei mesi.
 
-<sup>2.</sup> Questo termine sarà di sei mesi, a contare dal giorno del deposito dello strumento di ratificazione o di adesione, per tutti gli Stati che lo depositassero dopo l’entrata in vigore della Convenzione.
+2. Questo termine sarà di sei mesi, a contare dal giorno del deposito dello strumento di ratificazione o di adesione, per tutti gli Stati che lo depositassero dopo l’entrata in vigore della Convenzione.
 
 ###### Art. 35 Estensione territoriale della Convenzione
 
@@ -304,17 +298,17 @@ Ogni Alta Parte contraente potrà, al momento della ratificazione o dell’adesi
 
 ###### Art. 36 Relazioni con le Convenzioni anteriori
 
-<sup>1.</sup> La presente Convenzione completa le Convenzioni dell’Aia del 29 luglio 1899 e del 18 ottobre 1907 concernenti le leggi e gli usi della guerra terrestre (IV)[^17], con il Regolamento annesso, e la Convenzione dell’Aia del 18 ottobre 1907 concernente il bombardamento con forze navali in tempo di guerra (IX)[^18] tra le Potenze che partecipano tanto a essa come a quelle Convenzioni, e sostituisce il contrassegno previsto nel suo articolo 16 a quello previsto nell’articolo 5 della Convenzione summenzionata (IX) nei casi in cui essa e il suo Regolamento d’esecuzione[^19] ne prevedono l’impiego.
+1. La presente Convenzione completa le Convenzioni dell’Aia del 29 luglio 1899 e del 18 ottobre 1907 concernenti le leggi e gli usi della guerra terrestre (IV), con il Regolamento annesso, e la Convenzione dell’Aia del 18 ottobre 1907 concernente il bombardamento con forze navali in tempo di guerra (IX)[^17] tra le Potenze che partecipano tanto a essa come a quelle Convenzioni, e sostituisce il contrassegno previsto nel suo articolo 16 a quello previsto nell’articolo 5 della Convenzione summenzionata (IX) nei casi in cui essa e il suo Regolamento d’esecuzione[^18] ne prevedono l’impiego.
 
-<sup>2.</sup> La presente Convenzione completa il Patto di Washington del 15 aprile 1935[^20] per la protezione di istituzioni artistiche e scientifiche e di monumenti storici (Patto Roerich) tra le Potenze che partecipano a entrambi, e sostituisce il contrassegno previsto nel suo articolo 16 al vessillo distintivo previsto nell’articolo III del Patto, nei casi in cui essa e il suo Regolamento d’esecuzione ne prevedono l’impiego.
+2. La presente Convenzione completa il Patto di Washington del 15 aprile 1935[^19] per la protezione di istituzioni artistiche e scientifiche e di monumenti storici (Patto Roerich) tra le Potenze che partecipano a entrambi, e sostituisce il contrassegno previsto nel suo articolo 16 al vessillo distintivo previsto nell’articolo III del Patto, nei casi in cui essa e il suo Regolamento d’esecuzione ne prevedono l’impiego.
 
 ###### Art. 37 Disdetta
 
-<sup>1.</sup> Ogni Alta Parte contraente può disdire la presente Convenzione in nome suo e di quello d’ogni territorio di cui assicura le relazioni internazionali.
+1. Ogni Alta Parte contraente può disdire la presente Convenzione in nome suo e di quello d’ogni territorio di cui assicura le relazioni internazionali.
 
-<sup>2.</sup> La disdetta si opera con il deposito d’uno strumento scritto presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
+2. La disdetta si opera con il deposito d’uno strumento scritto presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 
-<sup>3.</sup> Essa avrà effetto un anno dopo il ricevimento dello strumento. Tuttavia, se al termine di detto anno la Parte che recede sia implicata in un conflitto armato, la disdetta è sospesa sino alla fine delle ostilità, ma in ogni caso, fino a quando non siano terminate le operazioni di rimpatrio dei beni culturali.
+3. Essa avrà effetto un anno dopo il ricevimento dello strumento. Tuttavia, se al termine di detto anno la Parte che recede sia implicata in un conflitto armato, la disdetta è sospesa sino alla fine delle ostilità, ma in ogni caso, fino a quando non siano terminate le operazioni di rimpatrio dei beni culturali.
 
 ###### Art. 38 Notificazioni
 
@@ -322,29 +316,27 @@ Il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazio
 
 ###### Art. 39 Revisione della Convenzione e del Regolamento d’esecuzione
 
-<sup>1.</sup>
-
-Ciascuna Alta Parte contraente può proporre emendamenti della presente Convenzione e del suo Regolamento d’esecuzione[^21]. Ogni emendamento, così proposto, sarà comunicato al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, che ne trasmetterà il testo a tutte le Alte Parti contraenti chiedendo di fargli conoscere entro quattro mesi:
+1. Ciascuna Alta Parte contraente può proporre emendamenti della presente Convenzione e del suo Regolamento d’esecuzione[^20]. Ogni emendamento, così proposto, sarà comunicato al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, che ne trasmetterà il testo a tutte le Alte Parti contraenti chiedendo di fargli conoscere entro quattro mesi:
 
 - a) se desiderano sia convocata una conferenza per studiare l’emendamento proposto;
 - b) se accettano l’emendamento proposto senza la convocazione d’una conferenza;
 - c) se respingono l’emendamento proposto senza la convocazione di una conferenza.
 
-<sup>2.</sup> Il Direttore generale trasmetterà a tutte le Alte Parti contraenti le risposte ricevute in applicazione dei primo paragrafo del presente articolo.
+2. Il Direttore generale trasmetterà a tutte le Alte Parti contraenti le risposte ricevute in applicazione dei primo paragrafo del presente articolo.
 
-<sup>3.</sup> Se tutte le Alte Parti contraenti che, nel termine previsto, abbiano comunicato al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura le loro intenzioni conformemente alla lettera b del paragrafo 1 del presente articolo, lo informano che intendono approvare l’emendamento senza la convocazione di una conferenza, questa risoluzione sarà notificata dal medesimo, in conformità dell’articolo 38. L’emendamento avrà effetto per tutte le Alte Parti contraenti, 90 giorni dopo quella notificazione.
+3. Se tutte le Alte Parti contraenti che, nel termine previsto, abbiano comunicato al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura le loro intenzioni conformemente alla lettera b del paragrafo 1 del presente articolo, lo informano che intendono approvare l’emendamento senza la convocazione di una conferenza, questa risoluzione sarà notificata dal medesimo, in conformità dell’articolo 38. L’emendamento avrà effetto per tutte le Alte Parti contraenti, 90 giorni dopo quella notificazione.
 
-<sup>4.</sup> Il Direttore generale, a domanda di più di un terzo delle Alte Parti contraenti, convocherà una conferenza delle stesse per studiare l’emendamento proposto.
+4. Il Direttore generale, a domanda di più di un terzo delle Alte Parti contraenti, convocherà una conferenza delle stesse per studiare l’emendamento proposto.
 
-<sup>5.</sup> Gli emendamenti della Convenzione o del suo Regolamento d’esecuzione, trattati secondo la procedura prevista nel paragrafo precedente, entreranno in vigore soltanto dopo che siano stati approvati a unanimità dalle Alte Parti contraenti rappresentate alla Conferenza e accettati da tutte le Alte Parti contraenti.
+5. Gli emendamenti della Convenzione o del suo Regolamento d’esecuzione, trattati secondo la procedura prevista nel paragrafo precedente, entreranno in vigore soltanto dopo che siano stati approvati a unanimità dalle Alte Parti contraenti rappresentate alla Conferenza e accettati da tutte le Alte Parti contraenti.
 
-<sup>6.</sup> L’accettazione, da parte delle Alte Parti contraenti, degli emendamenti approvati dalla conferenza prevista nei paragrafi 4 e 5, sarà fatta mediante il deposito di uno strumento formale presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
+6. L’accettazione, da parte delle Alte Parti contraenti, degli emendamenti approvati dalla conferenza prevista nei paragrafi 4 e 5, sarà fatta mediante il deposito di uno strumento formale presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 
-<sup>7.</sup> Dopo l’entrata in vigore di emendamenti della presente Convenzione o del suo Regolamento d’esecuzione, solo il testo così modificato rimarrà aperto alla ratificazione o all’adesione.
+7. Dopo l’entrata in vigore di emendamenti della presente Convenzione o del suo Regolamento d’esecuzione, solo il testo così modificato rimarrà aperto alla ratificazione o all’adesione.
 
 ###### Art. 40 Registrazione
 
-La presente Convenzione sarà registrata presso il Segretariato delle Nazioni Unite, conformemente all’articolo 102 della Carta delle Nazioni Unite[^22], a richiesta del Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
+La presente Convenzione sarà registrata presso il Segretariato delle Nazioni Unite, conformemente all’articolo 102 della Carta delle Nazioni Unite[^21], a richiesta del Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 
 *In fede di che*, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 
@@ -352,9 +344,9 @@ Fatto all’Aia, il 14 maggio 1954, in un solo esemplare che sarà depositato ne
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 aprile 2020
+Campo d’applicazione il 1° aprile 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 26 ottobre | 2017 | 26 gennaio | 2018 |
 | Albania | 20 dicembre | 1960 A | 20 marzo | 1961 |
@@ -395,7 +387,7 @@ Campo d’applicazione il 29 aprile 2020
 | Dominicana, Repubblica | 5 gennaio | 1960 A | 5 aprile | 1960 |
 | Ecuador | 2 ottobre | 1956 | 2 gennaio | 1957 |
 | Egitto | 17 agosto | 1955 | 7 agosto | 1956 |
-| El Salvador | 19 luglio | 2001 A | 19 ottobre | 2001 |
+| El Salvador | 19 luglio | 2001 | 19 ottobre | 2001 |
 | Eritrea | 6 agosto | 2004 A | 6 novembre | 2004 |
 | Estonia | 4 aprile | 1995 A | 4 luglio | 1995 |
 | Etiopia | 31 agosto | 2015 A | 30 novembre | 2015 |
@@ -405,7 +397,7 @@ Campo d’applicazione il 29 aprile 2020
 | Georgia | 4 novembre | 1992 S | 21 dicembre | 1991 |
 | Germania | 11 agosto | 1967 | 11 novembre | 1967 |
 | Ghana | 25 luglio | 1960 A | 25 ottobre | 1960 |
-| Giappone | 10 luglio | 2007 A | 10 ottobre | 2007 |
+| Giappone | 10 settembre | 2007 A | 10 dicembre | 2007 |
 | Gibuti | 9 aprile | 2018 A | 9 luglio | 2018 |
 | Giordania | 2 ottobre | 1957 | 2 gennaio | 1958 |
 | Grecia | 9 febbraio | 1981 | 9 maggio | 1981 |
@@ -418,6 +410,7 @@ Campo d’applicazione il 29 aprile 2020
 | Iran | 22 giugno | 1959 | 22 settembre | 1959 |
 | Iraq | 21 dicembre | 1967 | 21 marzo | 1968 |
 | Irlanda | 17 maggio | 2018 | 17 agosto | 2018 |
+| Islanda | 5 dicembre | 2022 A | 5 marzo | 2023 |
 | Israele | 3 ottobre | 1957 | 3 gennaio | 1958 |
 | Italia | 9 maggio | 1958 | 9 agosto | 1958 |
 | Kazakstan | 14 marzo | 1997 S | 21 dicembre | 1991 |
@@ -433,7 +426,9 @@ Campo d’applicazione il 29 aprile 2020
 | Madagascar | 3 novembre | 1961 A | 3 febbraio | 1962 |
 | Malaysia | 12 dicembre | 1960 A | 12 marzo | 1961 |
 | Mali | 18 maggio | 1961 A | 18 agosto | 1961 |
+| Malta | 15 luglio | 2024 A | 15 ottobre | 2024 |
 | Marocco | 30 agosto | 1968 A | 30 novembre | 1968 |
+| Mauritania | 7 luglio | 2023 A | 7 ottobre | 2023 |
 | Maurizio <sup>a</sup> | 22 settembre | 2006 A | 22 dicembre | 2006 |
 | Messico | 7 maggio | 1956 | 7 agosto | 1956 |
 | Moldova | 9 dicembre | 1999 A | 9 marzo | 2000 |
@@ -482,7 +477,7 @@ Campo d’applicazione il 29 aprile 2020
 | Togo | 24 gennaio | 2017 A | 24 aprile | 2017 |
 | Tunisia | 28 gennaio | 1981 A | 28 aprile | 1981 |
 | Turchia | 15 dicembre | 1965 A | 15 marzo | 1966 |
-| Turkmenistan | 22 gennaio | 2018 | 22 aprile | 2018 |
+| Turkmenistan | 22 gennaio | 2018 A | 22 aprile | 2018 |
 | Ucraina | 6 febbraio | 1957 | 6 maggio | 1957 |
 | Ungheria | 17 maggio | 1956 | 17 agosto | 1956 |
 | Uruguay | 24 settembre | 1999 | 24 dicembre | 1999 |
@@ -490,9 +485,7 @@ Campo d’applicazione il 29 aprile 2020
 | Venezuela | 9 maggio | 2005 A | 9 agosto | 2005 |
 | Yemen | 6 febbraio | 1970 A | 6 maggio | 1970 |
 | Zimbabwe | 9 giugno | 1998 A | 9 settembre | 1998 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados Carajos e all’archipelo Chagos con Diego Garcia, e a ogni isola che fa parte dello Stato di Maurizio. |  |  |  |  |
-| <sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-cultural-property-event-armed-conflict-regulations-execution-convention?hub=415 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados Carajos e all’archipelo Chagos con Diego Garcia, e a ogni isola che fa parte dello Stato di Maurizio.<sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 1962 1043
 [^2]: RS 0.515.111
@@ -510,9 +503,8 @@ Campo d’applicazione il 29 aprile 2020
 [^14]: RS 0.520.31
 [^15]: RS 0.520.31
 [^16]: RS 0.520.31
-[^17]: RS 0.515.111 e 0.515.112
-[^18]: RS 0.515.125
-[^19]: RS 0.520.31
-[^20]: La Svizzera non è Stato partecipante di questo Patto.
-[^21]: RS 0.520.31
-[^22]: RS 0.120
+[^17]: RS 0.515.125
+[^18]: RS 0.520.31
+[^19]: La Svizzera non è Stato partecipante di questo Patto.
+[^20]: RS 0.520.31
+[^21]: RS 0.120
