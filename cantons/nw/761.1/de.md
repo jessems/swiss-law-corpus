@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2023-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.1/versions/1492/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.1/versions/1494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Sozialhilfe
 
 (Sozialhilfegesetz, SHG)
 
-vom 22.10.2014 (Stand 01.09.2023)
+vom 22.10.2014 (Stand 01.04.2025)
 
 Der Landrat von Nidwalden,
 
@@ -253,9 +253,9 @@ beschliesst:
 
 <sup>1</sup> Unter dem Vorbehalt der eidgenössischen Ausländer- und Asylgesetzgebung ist der Kanton während 12 Jahren seit der Einreise zuständig für die wirtschaftliche Sozialhilfe gegenüber:
 
-- 1. Asylsuchenden und Schutzbedürftigen;
+- 1. \* Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung;
 - 2. Personen mit einem Nicht-Eintretens-Entscheid;
-- 3. vorläufig aufgenommenen Personen;
+- 3. \* vorläufig aufgenommenen Personen und vorläufig aufgenommenen Flüchtlingen;
 - 4. anerkannten Flüchtlingen.
 
 <sup>2</sup> Die Politische Gemeinde ist nach Ablauf der Frist gemäss Abs. 1 zuständig.
@@ -523,6 +523,8 @@ A 2014, 1873, A 2015, 52
 | 29.03.2023 | 01.09.2023 | Art. 33 Abs. 1 | geändert | 2023-023 |
 | 29.03.2023 | 01.09.2023 | Art. 49 Abs. 2, 4. | geändert | 2023-023 |
 | 29.03.2023 | 01.09.2023 | Art. 50 Abs. 4 | geändert | 2023-023 |
+| 18.12.2024 | 01.04.2025 | Art. 28 Abs. 1, 1. | geändert | 2025-014 |
+| 18.12.2024 | 01.04.2025 | Art. 28 Abs. 1, 3. | geändert | 2025-014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -533,6 +535,8 @@ A 2014, 1873, A 2015, 52
 | Art. 8a | 29.03.2023 | 01.09.2023 | eingefügt | 2023-023 |
 | Art. 26 Abs. 2 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
 | Art. 26 Abs. 3 | 29.03.2023 | 01.09.2023 | eingefügt | 2023-023 |
+| Art. 28 Abs. 1, 1. | 18.12.2024 | 01.04.2025 | geändert | 2025-014 |
+| Art. 28 Abs. 1, 3. | 18.12.2024 | 01.04.2025 | geändert | 2025-014 |
 | Art. 30 | 29.03.2023 | 01.09.2023 | aufgehoben | 2023-023 |
 | Titel 3.3 | 29.03.2023 | 01.09.2023 | geändert | 2023-023 |
 | Art. 31 | 29.03.2023 | 01.09.2023 | Titel geändert | 2023-023 |
