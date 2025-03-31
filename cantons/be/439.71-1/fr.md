@@ -1,207 +1,102 @@
 ---
 jurisdiction: "BE"
 number: "439.71-1"
-title: "Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Literaturkommission"
+title: "Accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/242525/fr"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/253616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24050"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Accord entre les cantons de Berne, du Jura et de Neuchâtel instituant la Commission intercantonale de littérature (Accord CiLi BEJUNE)
 
-439.71-1
+du 31.03.2025 (état au 01.04.2025)
 
-Accord entre le canton de Berne et la République et Canton du Jura
-instituant la Commission intercantonale de littérature (CiLi)
-du 17.12.2008 (état au 01.07.2016)
+Le Conseil-exécutif du canton de Berne, le Gouvernement de la République et canton du Jura, le Conseil d'État de la République et canton de Neuchâtel,
 
-Le Conseil-exécutif du canton de Berne,le Gouvernement de la République et
-Canton du Jura,
-vu la Résolution no 55 de l’Assemblée interjurassienne du 20 décembre 2001
-intitulée «Promotion culturelle commune» ainsi que les conclusions du «Rapport intermédiaire du groupe de travail intercantonal ayant charge de définir les
-conditions cadres pour la mise en place et la réalisation d’une politique culturelle intercantonale » du 26 mars 2003, dit «Rapport Ruedin»,
 conviennent de ce qui suit:
-Art. 1
-Institution
-1
-Il est institué une Commission intercantonale de littérature.
-Art. 2
-But, indépendance
-1
-La Commission intercantonale de littérature a principalement pour but de promouvoir les auteurs ayant un lien étroit avec la République et Canton du Jura
-ainsi que les auteurs francophones ayant un lien étroit avec le canton de
-Berne.
-2
 
-Les autorités cantonales sont tenues de respecter la liberté et l’indépendance
-d’action culturelle de la commission.
-Art. 3
-Tâches
-1
-La Commission intercantonale de littérature a pour tâches:
-a
-b
+###### Art. 1 Objet
 
-c
+<sup>1</sup> Il est institué une Commission intercantonale de littérature des cantons de Berne, du Jura et de Neuchâtel (ci-après CiLi BEJUNE).
 
-de promouvoir, gérer et attribuer les prix de littérature intercantonaux,
-de faire des propositions à l’autorité cantonale compétente quant à l’attribution des montants d’encouragement à l’action culturelle, tout en veillant
-à ce que l’enveloppe budgétaire annuellement dévolue à cet effet ne soit
-pas dépassée,
-de préaviser les demandes d’encouragement à l’action culturelle qui lui
-sont soumises par les autorités cantonales compétentes,
+###### Art. 2 But
 
-* Tableaux des modifications à la fin du document
-09-9
+<sup>1</sup> La CiLi BEJUNE a principalement pour but de promouvoir les auteurs ayant un lien étroit avec le canton du Jura et le canton de Neuchâtel, ainsi que les auteurs francophones ayant un lien étroit avec le canton de Berne.
 
-439.71-1
-d
-e
+###### Art. 3 Indépendance
 
-2
+<sup>1</sup> Les autorités cantonales sont tenues de respecter la liberté et l’indépendance d’action culturelle de la CiLi BEJUNE.
 
-d’appuyer et de conseiller les offices de la culture de la République et
-Canton du Jura ainsi que du canton de Berne pour toutes les questions
-touchant à la promotion et à la diffusion dans le domaine de la littérature,
-de promouvoir, grâce à diverses mesures d’encouragement, dont la traduction dans les langues nationales, les auteurs jurassiens et bernois
-francophones.
+###### Art. 4 Tâches
 
-Art. 4
-Composition, secrétariat
-1
-La Commission intercantonale de littérature est composée de sept membres:
-trois sont nommés par le Gouvernement jurassien, trois par le Conseil-exécutif
-bernois et un alternativement par le Gouvernement jurassien puis par le
-Conseil-exécutif bernois. Au surplus, la commission se constitue elle-même. *
-2
+<sup>1</sup> La CiLi BEJUNE a pour tâches:
 
-Les responsables culturels de l’administration de la République et Canton du
-Jura et du canton de Berne participent ensemble ou alternativement aux
-séances avec voix consultative. Ils assurent le secrétariat de la commission.
-Art. 5
-Durée des fonctions
-1
-La période de fonction des membres de la commission est fixée à quatre ans,
-renouvelable une fois.
-Art. 6
-Collaboration et échange d'informations
-1
-La Commission intercantonale de littérature et la Commission de littérature de
-langue allemande du canton de Berne collaborent et pratiquent l’échange d’informations.
-Art. 7
-Séances
-1
-La Commission intercantonale de littérature siège en principe alternativement
-sur le territoire de la République et Canton du Jura et sur celui du canton de
-Berne.
-Art. 8
-Indemnisation
-1
-Les membres de la Commission intercantonale de littérature sont indemnisés
-conformément aux règles concernant les commissions culturelles bernoises en
-vigueur.
-Art. 9
-Aspects financiers
-1
-La République et Canton du Jura et le canton de Berne couvrent les frais d’indemnisation de leurs membres respectifs.
+- a de promouvoir, gérer et attribuer des prix de littérature intercantonaux,
+- b de faire des propositions à l’autorité cantonale compétente quant à l’attribution des montants d’encouragement aux activités culturelles, tout en veillant à ce que l’enveloppe budgétaire annuellement dévolue à cet effet ne soit pas dépassée,
+- c de préaviser les demandes d’encouragement aux activités culturelles qui lui sont soumises par les autorités cantonales compétentes,
+- d d’appuyer et de conseiller les offices et services de la culture cantonaux pour toutes les questions touchant à la promotion, à l'encouragement et à la diffusion dans le domaine de la littérature,
+- e de promouvoir, grâce à diverses mesures d’encouragement, les autrices et auteurs francophones des cantons concernés.
 
-3
+###### Art. 5 Composition et secrétariat
 
-439.71-1
+<sup>1</sup> La CiLi BEJUNE est composée de sept membres: deux sont nommés par le Gouvernement jurassien, deux par le Conseil d'Etat neuchâtelois, deux par le Conseil-exécutif bernois et un alternativement par chacun des organes exécutifs cantonaux. Au surplus, la CiLi BEJUNE se constitue elle-même et désigne en particulier son président.
 
-2
+<sup>2</sup> Les responsables culturels des offices et services cantonaux de la culture en assurent le secrétariat. Ils participent ensemble ou alternativement aux séances de la CiLi BEJUNE avec voix consultative.
 
-Les frais éventuels pour les séances de la Commission intercantonale de littérature (location, secrétariat) sont pris en charge par le canton dans lequel se
-déroule la séance.
-3
+###### Art. 6 Durée des mandats
 
-La République et Canton du Jura ainsi que le canton de Berne allouent une
-enveloppe budgétaire annuelle à la Commission intercantonale de littérature.
-Dans ce cadre, cette dernière peut faire des propositions à l’autorité cantonale
-compétente en vue de l’octroi de montants d’encouragement à l’action culturelle.
-Art. 10
-Résiliation
-1
-Le présent accord peut être résilié pour une fin d’année civile moyennant un
-préavis d’au moins six mois.
-Art. 11
-Dispositions transitoires
-1
-Le président et les membres de la Commission intercantonale de littérature
-sont nommés la première fois pour le 1er janvier 2009.
-2
+<sup>1</sup> La période de fonction des membres de la CiLi BEJUNE est fixée à quatre ans, renouvelable une fois.
 
-Le membre nommé en alternance est nommé la première fois par le Gouvernement jurassien.
-Art. 12
-Entrée en vigueur
-1
-Le présent accord entre en vigueur le 1er janvier 2009.
+###### Art. 7 Collaboration et échange d'informations
 
-Delémont, le 16 décembre 2008
-Au nom du Gouvernement de la
-République et Canton du Jura
-la présidente: Baume-Schneider
-le chancelier: Jacquod
-Berne, le 17 décembre 2008
-Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
+<sup>1</sup> La CiLi BEJUNE et la Commission de littérature de langue allemande du canton de Berne collaborent et pratiquent l'échange d'informations.
 
-439.71-1
+###### Art. 8 Séances
 
-4
+<sup>1</sup> La CiLi BEJUNE siège, en principe, alternativement dans un des trois cantons.
+
+###### Art. 9 Indemnisation et aspects financiers
+
+<sup>1</sup> Les membres de la CiLi BEJUNE sont indemnisés conformément aux règles en vigueur dans le canton qui les a nommés.
+
+<sup>2</sup> Chaque canton indemnise les membres qu’il a nommés.
+
+<sup>3</sup> Les frais éventuels pour les séances de la CiLi BEJUNE (location, secrétariat) sont pris en charge par le canton dans lequel se déroule la séance.
+
+<sup>4</sup> Les trois cantons allouent une enveloppe budgétaire annuelle à la CiLi BEJUNE.
+
+###### Art. 10 Résiliation
+
+<sup>1</sup> Le présent accord peut être résilié pour la fin d’une année civile moyennant un préavis d’au moins six mois.
+
+###### Art. 11 Dispositions transitoires
+
+<sup>1</sup> Les membres de la CiLi BEJUNE sont nommés la première fois au premier jour du mois suivant l’entrée en vigueur du présent accord.
+
+<sup>2</sup> Le membre nommé en alternance selon l'article 5, alinéa 1 est désigné la première fois par le Gouvernement jurassien, puis par le Conseil d'Etat neuchâtelois et ensuite par le Conseil-exécutif bernois.
+
+<sup>3</sup> La CiLi BEJUNE est autorisée à reprendre les activités et projets de la Commission intercantonale de littérature des cantons de Berne et du Jura selon l'accord des 16 et 17 décembre 2008 entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale de littérature.
+
+###### Art. 12 Abrogation
+
+<sup>1</sup> L'accord des 16 et 17 décembre 2008 entre le canton de Berne et la République et Canton du Jura instituant la Commission intercantonale de littérature est abrogé et remplacé par le présent accord avec effet à la date de son entrée en vigueur.
+
+###### Art. 13 Entrée en vigueur
+
+<sup>1</sup> Le présent accord entre en vigueur le premier jour du mois suivant la dernière approbation par un canton signataire.
+
+Berne, le 24 août 2022 / Delémont, le 11 mars 2025 / Neuchâtel, le 31 mars 2025 Au nom du Conseil-exécutif du canton de Berne, la présidente: Häsler le chancelier: Auer Au nom du Gouvernement de la République et Canton du Jura, le président: Courtet le chancelier: Maître Au nom du Conseil d'État de la République et Canton du Neuchâtel, la présidente: Nater la chancelière: Despland
 
 Tableau des modifications par date de décision
-Décision
-17.12.2008
-18.05.2016
 
-Entrée en vigueur
-01.01.2009
-01.07.2016
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 4 al. 1
-
-première version
-modifié
-
-09-9
-16-038
-
-5
-
-439.71-1
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 31.03.2025 | 01.04.2025 | Texte législatif | première version | 25-029 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
-
-Texte législatif
-Art. 4 al. 1
-
-17.12.2008
-18.05.2016
-
-Entrée en vigueur
-01.01.2009
-01.07.2016
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-
-09-9
-16-038
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 31.03.2025 | 01.04.2025 | première version | 25-029 |
