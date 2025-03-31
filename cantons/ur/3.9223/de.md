@@ -1,577 +1,1223 @@
 ---
 jurisdiction: "UR"
 number: "3.9223"
-title: "REGLEMENT über die Erhebung von Ordnungsbussen"
+title: "Reglement über die Erhebung von Ordnungsbussen"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/251128/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/256597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18238"
 format: "pdf"
 ---
 
 3.9223
-REGLEMENT
-über die Erhebung von Ordnungsbussen (Ordnungsbussenreglement,
-OBR)
-(vom 9. Juni 20091; Stand am 1. Juni 2012)
 
+Kanton Uri
+
+Reglement
+über die Erhebung von Ordnungsbussen
+(Ordnungsbussenreglement, OBR)
+Vom 9. Juni 2009 (Stand 1. April 2025)
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 58b des Gesetzes über die Organisation der richterlichen
-Behörden2,3
+Behörden (RB 2.3221), *
 beschliesst:
 Artikel 1
 
 Grundsatz
 
-1 Die Angehörigen der Kantonspolizei und weitere kantonale Kontrollorgane
-
-können Ordnungsbussen auf der Stelle erheben, sofern die Voraussetzungen der Artikel 58a und 58b des Gesetzes über die Organisation der
-richterlichen Behörden erfüllt sind.4
-
-2 Ordnungsbussen gegen Übertretungen der Strassenverkehrsvorschriften
-
-des Bundes richten sich nach dem Ordnungsbussengesetz 5 und nach der
-Ordnungsbussenverordnung6.
-Artikel 2
-
-Weitere berechtigte Kontrollorgane
-
-Neben den Angehörigen der Kantonspolizei können Bussen auf der Stelle
-erheben:
-a) die Wildhutorgane im Bereich der Jagd und der Fischerei;
-b) die Fischereiaufsichtsorgane im Bereich der Fischerei;
-c) die vom Regierungsrat besonders ermächtigten Personen im Rahmen
-ihrer Ermächtigung.
-
-AB vom 26. Juni 2009
-RB 2.3221
-Fassung gemäss RRB vom 10. Mai 2011, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 20. Mai 2011).
-4
-Fassung gemäss RRB vom 10. Mai 2011, in Kraft gesetzt auf den 1. Januar 2011 (AB
-vom 20. Mai 2011).
-5
-SR 741.03
-6
-SR 741.031
+Die Angehörigen der Kantonspolizei und weitere kantonale Kontrollorgane
+können Ordnungsbussen auf der Stelle erheben, sofern die Voraussetzungen der Artikel 58a und 58b des Gesetzes über die Organisation der richterlichen Behörden erfüllt sind. *
 1
+
+Ordnungsbussen gegen Übertretungen der Ordnungsbussengesetzgebung
+des Bundes richten sich nach dem Ordnungsbussengesetz (SR 314.1) und
+nach der Ordnungsbussenverordnung (SR 314.11). *
 2
-3
 
+Artikel 2 * Weitere berechtigte Kontrollorgane
+Neben den Angehörigen der Kantonspolizei können Bussen gegen Übertretungen der Ordnungsbussengesetzgebung des Kantons und des Bundes
+auf der Stelle erheben:
 1
+
+a)
+b)
+c)
+d)
+e)
+
+die Wildhutorgane im Bereich der Waldgesetzgebung, der Jagd und
+der Fischerei
+die Fischereiaufsichtsorgane im Bereich der Fischerei
+die mit den Aufsichtsaufgaben des Naturschutzes betrauten Mitarbeiterinnen und Mitarbeiter des Amts für Raumentwicklung im Bereich
+des Natur- und Heimatschutzes
+die mit den Aufsichtsaufgaben des Umweltschutzes betrauten Mitarbeiterinnen und Mitarbeiter des Amts für Umwelt im Bereich des Umweltschutzes
+die besonders ermächtigten Personen im Rahmen ihrer Ermächtigung
+1
+
+* Änderungstabellen am Schluss des Erlasses
 
 3.9223
+
+Kanton Uri
+
+Auf land- und forstwirtschaftlichen Erschliessungsstrassen ist die Sicherheitsdirektion zuständig, Personen zur Erhebung von Ordnungsbussen zu
+ermächtigen.
+2
+
 Artikel 3
 
 Bussenkatalog
 
-Die Übertretungen, die mit Ordnungsbussen geahndet werden, sind mit den
-entsprechenden Bussenbeträgen im Anhang aufgeführt. Dieser ist Bestandteil des Reglements.
-Artikel 4
+Die Übertretungen, die mit Ordnungsbussen geahndet werden, sind mit
+den entsprechenden Bussenbeträgen im Anhang aufgeführt. Dieser ist Bestandteil des Reglements.
+1
 
-Bussenformulare
+Artikel 4 * Bussenformulare
+Der Inhalt der Bussenformulare richtet sich nach dem Ordnungsbussengesetz (SR 314.1).
+1
 
-Die Bussenformulare müssen mindestens folgende Angaben enthalten:
-a) Name, Vorname, Geburtsdatum und Wohnort des Täters oder der
-Täterin;
-b) Art, Zeit und Ort der Widerhandlung sowie die einschlägige(n) Ziffer(n)
-der Bussenliste;
-c) Bussenbetrag;
-d) Hinweis, dass bei Nichtbezahlung innert dreissig Tagen das ordentliche
-Verfahren durchgeführt wird;
-e) Bedenkfrist;
-f) Datum der Abgabe des Formulars;
-g) Unterschrift des Kontrollorgans.
 Artikel 5
 
 Bezug
 
-1 Der Einzug der Busse hat unmittelbar vor Ort oder mittels Einzahlungs-
+Der Einzug der Busse hat unmittelbar vor Ort oder mittels Einzahlungsschein innert 30 Tagen zu erfolgen.
+1
 
-schein innert 30 Tagen zu erfolgen.
+2
 
-2 Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-3 Wird die Busse beim Einzug mittels Einzahlungsschein innert der
+Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
 
-Zahlungsfrist nicht bezahlt, so wird das ordentliche Verfahren eingeleitet.
+Wird die Busse beim Einzug mittels Einzahlungsschein innert der Zahlungsfrist nicht bezahlt, so wird das ordentliche Verfahren eingeleitet.
+3
+
 Artikel 6
+1
 
 Kosten
 
 Im Ordnungsbussenverfahren dürfen keine Kosten erhoben werden.
+
 Artikel 7
 
 Rechtskraft
 
-1 Mit der Bezahlung der Busse wird die ausgefällte Strafe unter Vorbehalt
-
+Mit der Bezahlung der Busse wird die ausgefällte Strafe unter Vorbehalt
 von Absatz 2 rechtskräftig.
+1
 
-2 Stellt die richterliche Behörde auf Veranlassung einer von der Tat betrof-
+Stellt die richterliche Behörde auf Veranlassung einer von der Tat betroffenen Person oder des Täters oder der Täterin fest, dass die Voraussetzungen für das Ordnungsbussenverfahren nicht erfüllt sind, so hebt sie die Ordnungsbusse auf und wendet das ordentliche Verfahren an.
+2
 
-fenen Person oder des Täters oder der Täterin fest, dass die Voraussetzungen für das Ordnungsbussenverfahren nicht erfüllt sind, so hebt sie die
-Ordnungsbusse auf und wendet das ordentliche Verfahren an.
+Bei einer nachträglichen Einleitung des ordentlichen Verfahrens wird der
+bezahlte Bussenbetrag auf die ausgefällte Strafe angerechnet oder im Falle
+der Straflosigkeit zurückerstattet.
+3
 
 2
 
 3.9223
-3 Bei einer nachträglichen Einleitung des ordentlichen Verfahrens wird der
 
-bezahlte Bussenbetrag auf die ausgefällte Strafe angerechnet oder im Falle
-der Straflosigkeit zurückerstattet.
+Kanton Uri
 Artikel 8
 
-Änderung bisherigen Rechts
-
-…
-
-7
+Änderung bisherigen Rechts1)
 
 Artikel 9
 
 Inkrafttreten
 
+1
+
 Dieses Reglement tritt am 1. Juli 2009 in Kraft.
 
-Im Namen des Regierungsrats
-Der Landammann: Isidor Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-Anhang:
-– Ordnungsbussenliste
+A1 Anhang 1: Ordnungsbussenliste
+Artikel A1-1 *
+1
 
-7
+Ruhe, Ordnung, Sicherheit, Rechtspflege:
+
+Ziff.
+
+Tatbestand
+
+Busse
+
+1.1
+
+Nachtruhestörung (Art. 5 des
+Gesetzes über die Einführung
+des Schweizer Strafgesetzbuches [EG StGB, BR 3.9211])
+
+200 Franken
+
+1.2 a)
+
+Verunreinigung oder Verunstal- 50 Franken
+ten von öffentlichem oder privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb
+von Abfallanlagen oder Sammelstellen (Art. 5a Abs. 1
+Bst. b EG StGB): Einzelne
+Kleinabfälle wie Dosen, Flaschen, Verpackungen, Essensreste, Robidogsack, Inhalt eines Aschenbechers, bis zu einer Menge von 5 Litern
+
+1.2 b)
+
+Verunreinigung oder Verunstal- 100 Franken
+ten von öffentlichem oder privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb
+von Abfallanlagen oder Sammelstellen (Art. 5a Abs. 1
+Bst. b EG StGB): Abfälle ab 5
+bis 17 Liter
+
+1)
 
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 
 3
 
 3.9223
-Anhang
-Ordnungsbussenliste
-1
 
-Ruhe, Ordnung, Sicherheit, Rechtspflege
+Kanton Uri
 
-1.1
+Ziff.
 
-Nachtruhestörung (Art. 5 des Gesetzes über die Einführung des Schweizer Strafgesetzbuches [EG StGB]8)
-Verunreinigung oder Verunstalten von öffentlichem oder
-privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen
-oder Sammelstellen (Art. 5a Abs. 1 Bst. b EG StGB)
-a)
-Einzelne Kleinabfälle wie Dosen, Flaschen, Verpackungen, Essensreste, Robidogsack, Inhalt eines Aschenbechers, bis zu einer Menge von fünf
-Litern
-b)
-Abfälle ab 5 bis 17 Liter
-c)
-Abfälle ab 17 bis 35 Liter
-d)
-Abfälle ab 35 bis 60 Liter
-e)
-Abfälle ab 60 bis 110 Liter
-Verbotenes Plakatieren (Art. 5a Abs. 1 Bst. a EG StGB)
-Verrichten der Notdurft im Siedlungsraum
-(Art. 5b EG StGB)
-Störung der Polizei bei der Dienstausübung, bei Nichtnachkommen von polizeilichen Anordnungen oder bei
-Vereitelung des Zwecks von polizeilichen Anordnungen
-(Art. 66 Abs. 1 Bst. a des Polizeigesetzes, PolG9)
-Nichtbefolgen einer polizeilichen Vorladung ohne Grund
-(Art. 66 Abs. 1 Bst. d PolG)
-Unrichtige Angaben bei einer Personenkontrolle oder
-Identitätsfeststellung oder Befragung
-(Art. 66 Abs. 1 Bst. c PolG)
-Missachtung von polizeilichen Anordnungen im Zusammenhang mit häuslicher Gewalt (Art. 66 Abs. 1
-Bst. f PolG)
-Pflichtwidrige Verweigerung der Mitwirkungspflicht bei
-polizeilichen Personenkontrollen, erkennungsdienstlichen Behandlungen, Befragungen oder Durchsuchungen (Art. 66 Abs. 1 Bst. b PolG)
+Tatbestand
 
-1.2
+1.2 c)
+
+Verunreinigung oder Verunstal- 200 Franken
+ten von öffentlichem oder privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb
+von Abfallanlagen oder Sammelstellen (Art. 5a Abs. 1
+Bst. b EG StGB): Abfälle ab 17
+bis 35 Liter
+
+1.2 d)
+
+Verunreinigung oder Verunstal- 250 Franken
+ten von öffentlichem oder privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb
+von Abfallanlagen oder Sammelstellen (Art. 5a Abs. 1
+Bst. b EG StGB): Abfälle ab 35
+bis 60 Liter
+
+1.2 e)
+
+Verunreinigung oder Verunstal- 300 Franken
+ten von öffentlichem oder privatem Eigentum durch Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb
+von Abfallanlagen oder Sammelstellen (Art. 5a Abs. 1
+Bst. b EG StGB): Abfälle ab 60
+bis 110 Liter
 
 1.3
+
+Verbotenes Plakatieren
+(Art. 5a Abs. 1 Bst. a EG
+StGB)
+
+50 Franken
+
 1.4
+
+Verrichten der Notdurft im
+Siedlungsraum (Art. 5b EG
+StGB)
+
+100 Franken
+
 1.5
 
+Störung der Polizei bei der
+100 Franken
+Dienstausübung, bei Nichtnachkommen von polizeilichen
+Anordnungen oder bei Vereitelung des Zwecks von polizeilichen Anordnungen (Art. 66
+Abs. 1 Bst. a des Polizeigesetzes [PolG, RB 3.8111])
+
 1.6
-1.7
-1.8
-1.9
 
-Busse in
-Fr.
-200.--
-
-50.--
-
-100.-200.-250.-300.-50.-100.-100.--
-
-100.-100.-100.-100.--
-
-1.1010
-
-RB 3.9211
-RB 3.8111
-Aufgehoben durch RRB vom 24. April 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 4. Mai 2012).
-8
-9
-
-10
+Pflichtwidrige Verweigerung
+100 Franken
+der Mitwirkungspflicht bei polizeilichen Personenkontrollen,
+erkennungsdienstlichen Behandlungen, Befragungen oder
+Durchsuchungen (Art. 66
+Abs. 1 Bst. b PolG)
 
 4
 
+Busse
+
 3.9223
+
+Kanton Uri
+Ziff.
+
+Tatbestand
+
+1.7
+
+Unrichtige Angaben bei einer
+100 Franken
+Personenkontrolle oder Identitätsfeststellung oder Befragung
+(Art. 66 Abs. 1 Bst. c PolG)
+
+1.8
+
+Nichtbefolgen einer polizeilichen Vorladung ohne Grund
+(Art. 66 Abs. 1 Bst. d PolG)
+
+100 Franken
+
+1.9
+
+Leistung von gewerbsmässigem Sicherheitsdienst ohne
+Bewilligung (Art. 66 Abs. 1
+Bst. e PolG)
+
+100 Franken
+
+1.10
+
+Missachtung von polizeilichen
+Anordnungen im Zusammenhang mit häuslicher
+Gewalt oder Stalking (Art. 66
+Abs. 1 Bst. f PolG)
+
+100 Franken
+
 1.11
+
+Missachtung von polizeilichen
+Anordnungen im Zusammenhang mit dem Bedrohungsmanagement (Art. 66
+Abs. 1 Bst. g PolG)
+
+100 Franken
+
+1.12
+
+Nichtnachkommen der Meldepflicht bei Hanfanbau (Art. 66
+Abs. 1 Bst. h PolG)
+
+100 Franken
+
+1.13
+
+Nichteinholen einer Bewilligung 100 Franken
+zu einem Anlass (Art. 66
+Abs. 1 Bst. i PolG)
+
+1.14
+
+Verstoss gegen die Meldepflicht des Kantonalen Registerharmonisierungsgesetzes
+(Art. 24 Abs. 1 KRG,
+RB 1.4201)
+
 2
-2.112
+
+Busse
+
+80 Franken
+
+Umwelt- und Naturschutz:
+
+Ziff.
+
+Tatbestand
+
+2.1
+
+Lagern, Zelten oder Campieren 150 Franken
+in Schutzzonen (Art. 34 Abs. 1
+Bst. a des Gesetzes über den
+Natur- und Heimatschutz,
+RB 10.5101 in Verbindung mit
+dem jeweiligen Reglement)
+
+Busse
+
 2.2
 
-2.315
-2.416
+Missachtung der Hundeleinenpflicht in Schutzzonen (Art. 34
+Abs. 1 Bst. a des Gesetzes
+über den Natur- und Heimatschutz in Verbindung mit dem
+jeweiligen Reglement)
+
+100 Franken
+
+5
+
+3.9223
+
+Kanton Uri
+
+Ziff.
+
+Tatbestand
+
+2.3
+
+Verstoss gegen das Feuerver- 100 Franken
+bot in Schutzzonen, ausserhalb bezeichneter Rastplätze
+(Art. 34 Abs. 1 Bst. a des Gesetzes über den Natur- und
+Heimatschutz in Verbindung
+mit dem jeweiligen Reglement)
+
+2.4
+
+Stören, Fangen, Verletzen
+100 Franken
+oder Töten von gefährdeten
+oder geschützten Tieren oder
+Pflanzen in den Schutzzonen
+(Art. 34 Abs. 1 Bst. a und b des
+Gesetzes über den Natur- und
+Heimatschutz in Verbindung
+mit dem jeweiligen Reglement)
+
 2.5
+
+Überfliegen von Schutzzonen
+150 Franken
+mit Fluggeräten wie Modellflugzeugen oder Drohnen (Art. 34
+Abs. 1 Bst. a des Gesetzes
+über den Natur- und Heimatschutz in Verbindung mit dem
+jeweiligen Reglement)
 
 2.6
 
+Verstoss gegen das Drohnen- 150 Franken
+flugverbot respektive das Modellflugzeugverbot in Schutzzonen (Art. 34 Abs. 1 Bst. a des
+Gesetzes über den Natur- und
+Heimatschutz in Verbindung
+mit dem jeweiligen Reglement)
+
 2.7
+
+Betreten von Schutzzonen, inklusive Badeverbot, ohne ausreichenden Grund (Art. 34
+Abs. 1 Bst. a des Gesetzes
+über den Natur- und Heimatschutz in Verbindung mit dem
+jeweiligen Reglement)
 
 2.8
 
-Verstoss gegen die Meldepflicht des Kantonalen Registerharmonisierungsgesetzes (KRG11; Art. 24 Abs. 1
-KRG)
-Umwelt- und Naturschutz
-Widerrechtliches Verbrennen von Wald-, Feld- und Gartenabfällen im Freien (Verbot der Gesundheits-, Sozialund Umweltdirektion vom 1. Dezember 200813 in Verbindung mit Art. 86 Abs. 1 Bst. b des kantonalen Umweltgesetzes [KUG]14)
+Befahren einer Schutzzone an 100 Franken
+Land oder auf dem Wasser, inklusive Schwimmkörper, mit
+Fahrverbot (Art. 34 Abs. 1
+Bst. a des Gesetzes über den
+Natur- und Heimatschutz in
+Verbindung mit dem jeweiligen
+Reglement)
 
-80.--
-
-200.--
-
-Lagern, Zelten oder Campieren in den Schutzzonen am
-Südufer des Urnersees (Art. 6 Abs. 2 Bst. i in Verbindung mit Art. 12 Abs. 1 des Reglements über den
-Schutz des Südufers des Urnersees17)
-Hunde nicht an der Leine Führen in den Schutzzonen
-am Südufer des Urnersees (Art. 6 Abs. 2 Bst. k in Verbindung mit Art. 12 Abs. 1 des Reglements über den
-Schutz des Südufers des Urnersees)
-Verstoss gegen die Schutzbestimmungen für Pflanzen
-a)
-mit totalem Pflückverbot (Art. 34 Abs. 1 Bst. b
-des Gesetzes über den Natur und Heimatschutz18
-in Verbindung mit Art. 1 und 2 der Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf19)
-b)
-mit eingeschränktem Pflückverbot (Art. 34 Abs. 1
-Bst b des Gesetzes über den Natur und Heimatschutz in Verbindung mit Art. 1 und 3 der Vollzugsbestimmungen betreffend Pflanzenschutz
-und Alpenblumenverkauf)
-Verletzung der Schonzeiten beim Pilzesammeln
-(Art. 6 in Verbindung mit Art. 2 des Reglements über
-den Schutz wildwachsender Pilze20)
-
-50.--
-
-50.-60.--
-
-40.--
-
-50.--
-
-RB 1.4201
-Aufgehoben durch RRB vom 24. April 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 4. Mai 2012).
-13
-AB vom 5. Dezember 2008
-14
-RB 40.7011
-15
-Aufgehoben durch RRB vom 24. April 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 4. Mai 2012).
-16
-Aufgehoben durch RRB vom 24. April 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 4. Mai 2012).
-17
-RB 10.5110
-18
-RB 10.5101
-19
-RB 10.5121
-20
-RB 10.5131
-11
-12
-
-5
-
-3.9223
 2.9
 
-2.10
-3
-3.1
-3.2
-3.3
-3.4
-3.5
-3.6
-3.7
-3.8
-3.9
-3.10
-3.11
-3.12
-3.13
-3.14
-
-21
-22
+Zurücklassen von Abfällen jeg- 100 Franken
+licher Art in Schutzzonen
+(Art. 34 Abs. 1 Bst. a des Gesetzes über den Natur- und
+Heimatschutz in Verbindung
+mit dem jeweiligen Reglement)
 
 6
 
-Überschreiten der Höchstmengen beim Pilzesammeln
-(Art. 6 in Verbindung mit Art. 3 des Reglements über
-den Schutz wildwachsender Pilze). Ab doppelter Menge
-Verzeigung
-Verwendung unerlaubter Hilfsmittel beim Pilzesammeln
-(Art. 6 in Verbindung mit Art. 4 Abs. 1 Bst. b des Reglements über den Schutz wildwachsender Pilze)
-Jagd
-Nichtaufsichtragen des Jagdpatents (Art. 15 der Jagdverordnung, KJSV21)
-Nichtaufsichtragen der Abschusskarte (Art. 15 KJSV)
-Nichteinhalten der erlaubten Abschusszeiten/Tageszeit
-(Art. 14 KJSV und Art. 12 der Jagdbetriebsvorschriften22)
-Abgeben von Treibschüssen (Art. 14 KJSV und Art. 17
-der Jagdbetriebsvorschriften)
-Nichtkontrollieren des Anschussplatzes von beschossenem Wild (Art. 14 KJSV und Art. 28 der Jagdbetriebsvorschriften)
-Unterlassenes Anfordern eines Schweisshundes
-(Art. 14 KJSV und Art. 28 der Jagdbetriebsvorschriften)
-Ausüben der Passjagd ausserhalb von Bauten oder von
-nicht anerkannten Bauten aus (Art. 7 Abs. 2 Bst. c KJSV
-und Art. 26 der Jagdbetriebsvorschriften)
-Abtransport von Wild an Schon-, Sonn- und Feiertagen
-ohne Bewilligung (Art. 25 KJSV und Art. 25 Abs. 1 der
-Jagdbetriebsvorschriften)
-Nichtbegleiten des Abtransports von vorweisungspflichtigem, geschütztem Wild (Art. 25 KJSV und Art. 25 Abs. 2
-der Jagdbetriebsvorschriften)
-Abtransportierenlassen von vorweisungspflichtigem,
-nicht geschütztem Wild ohne Abschusskarte (Art. 25
-KJSV und Art. 25 Abs. 3 der Jagdbetriebsvorschriften)
-Verstoss gegen die zeitliche Beschränkung zur Benützung von Motorfahrzeugen (Art. 17 Abs. 1 KJSV und
-Art. 14 der Jagdbetriebsvorschriften)
-Nichtkennzeichnen des zur Jagd benützten Motorfahrzeugs mit dem vorgeschriebenen Kleber (Art. 17 Abs. 2
-KJSV und Art. 13 der Jagdbetriebsvorschriften)
-Verbotene Benützung von Privatstrassen und Strassen
-mit Fahrverbot (Art. 17 Abs. 2 KJSV und Art. 15 der
-Jagdbetriebsvorschriften)
-Verbotene Benützung von Seilbahnen (Art. 17 KJSV
-und Art. 16 der Jagdbetriebsvorschriften)
+Busse
 
-RB 40.3111
-RB 40.3121
-
-50.--
-
-50.--
-
-30.-50.-50.-30.-100.-100.-100.-50.-50.-50.-100.-30.-100.-100.--
+100 Franken
 
 3.9223
-3.15
-3.16
-3.17
-3.18
-3.19
-3.20
 
-3.21
-3.22
-3.23
+Kanton Uri
+Ziff.
 
-3.24
+Tatbestand
 
-3.25
+Busse
 
-3.26
+2.10
 
-Unterlassenes Kennzeichnen mit einer Abschussmarke
-am Ort der Erlegung (Art. 24 KJSV und Art. 29 Abs. 1
-der Jagdbetriebsvorschriften)
-Abgabe von Abschussmarken ohne sich persönlich an
-der Jagd zu beteiligen (Art. 24 KJSV und Art. 29 Abs. 2
-der Jagdbetriebsvorschriften)
-Verstoss gegen die Vorweisungspflicht (Art. 24 KJSV
-und Art. 30. Abs. 1 der Jagdbetriebsvorschriften)
-Entfernen des Geweihs, des Gehörns oder der Milchdrüsen vor der Kontrolle (Art. 24 KJSV und Art. 30 Abs. 2
-der Jagdbetriebsvorschriften)
-Vorweisungspflichtiges Wild nicht in der Decke vorweisen (Art. 24 KJSV und Art. 30. Abs. 3 der Jagdbetriebsvorschriften)
-Hirsche, Gämsen, Murmeltiere oder Rehe nicht am Ort
-der Erlegung in die Abschusskarte eintragen (Art. 24
-KJSV und Art. 32 Abs. 1 Bst. a der Jagdbetriebsvorschriften)
-Schneehühner und Schneehasen nicht am Ort der Erlegung in die Abschusskarte eintragen (Art. 24 KJSV und
-Art. 32 Abs. 1 Bst. a der Jagdbetriebsvorschriften)
-Anderes Wild nicht spätestens vor Ende des Abschusstages in die Abschusskarte eintragen (Art. 24 KJSV und
-Art. 32 Abs. 1 Bst. b der Jagdbetriebsvorschriften)
-Unterlassene oder falsche Angaben in der Abschusskarte (Art. 24 KJSV und Art. 32 Abs. 2 der Jagdbetriebsvorschriften)
-a)
-des Geschlechts beim Hirsch-, Gäms- oder Rehwild
-b)
-der Rubrik trocken oder nass beim weiblichen
-Hirsch-, Gäms- oder Rehwild
-c)
-des Krickelmasses beim Gämswild
-d)
-des Gehörns beim Rehwild
-e)
-des Alters beim Hirsch-, Gäms- oder Rehwild
-f)
-des Erlegungsorts
-g)
-des Tages und der Zeit
-h)
-des Gewichts beim Hirsch-, Gäms- oder Rehwild
-Verwendung von anderen als spurlauten Jagdgebrauchs- oder Erdhunden für die Niederwildjagd oder als
-Vorsteh- und Apportierhunden für die Wasserwildjagd
-(Art. 23 Abs. 2 KJSV)
-Aneignung von Fallwild oder deren Trophäen, ohne es
-einem Wildhutorgan vorzuweisen (Art. 43 Abs. 2 KJSV)
-a)
-Schalenwild
-b)
-übriges Wild
-Verletzung der Wildruhezonen durch (Art. 28 KJSV)
+Verletzung der Schonzeiten
+beim Pilzesammeln (Art. 6 in
+Verbindung mit Art. 2 des Reglements über den Schutz
+wildwachsender Pilze,
+RB 10.5131)
 
-50.-150.-100.-200.-50.-100.--
+50 Franken
 
-30.-30.--
+2.11
 
-100.-100.-100.-100.-30.-30.-50.-30.-100.--
+Überschreiten der Höchstmen- 50 Franken
+gen beim Pilzesammeln (Art. 6
+in Verbindung mit Art. 3 des
+Reglements über den Schutz
+wildwachsender Pilze). Ab
+doppelter Menge Verzeigung
 
-200.-30.--
+2.12
+
+Verwendung unerlaubter Hilfsmittel beim Pilzesammeln
+(Art. 6 in Verbindung mit Art. 4
+Abs. 1 Bst. b des Reglements
+über den Schutz wildwachsender Pilze)
+
+2.13
+
+Widerrechtliches Verbrennen
+200 Franken
+von Wald-, Feld- und Gartenabfällen im Freien (Verbot der
+Gesundheits-, Sozial- und Umweltdirektion vom 1. Dezember
+2008 AB vom 5. Dezember 2008 in Verbindung mit
+Art. 86 Abs. 1 Bst. b des kantonalen Umweltgesetzes [KUG,
+RB RB 40.7011)
+
+3
+
+50 Franken
+
+Jagd:
+
+Ziff.
+
+Tatbestand
+
+Busse
+
+3.1
+
+Aktive Jagdbeteiligung ohne
+Jagdberechtigung (Art. 1a
+Abs. 1 KJSV, RB 40.3111)
+
+150 Franken
+
+3.2
+
+Ausüben der Passjagd ausser- 100 Franken
+halb von Bauten oder von nicht
+anerkannten Bauten aus (Art. 7
+Abs. 2 Bst. c KJSV und Art. 26
+Jagdbetriebsvorschriften,
+RB 40.3121)
+
+3.3
+
+Nichteinhalten der erlaubten
+Abschusszeiten/Tageszeit
+(Art. 14 KJSV und Art. 12
+Jagdbetriebsvorschriften)
+
+100 Franken
 
 7
 
 3.9223
-a)
-b)
-3.27
 
-4
-4.1
-4.2
-4.3
-4.4
+Kanton Uri
 
-4.5
+Ziff.
 
-4.6
+Tatbestand
 
-5
-5.1
-5.2
-6
+3.4
 
-Skifahren oder Snowboarden
-Skiwandern, Schneeschuhlaufen, Wandern oder
-Deltasegeln
-Einschiessen der Jagdwaffen ausserhalb der Jagdzeiten
-und ausserhalb öffentlicher Schiessanlagen auf einem
-Schiessplatz, der vom Amt für Forst und Jagd nicht bewilligt worden ist.
-Fischerei
-Einmaliges Ausüben der Patentfischerei ohne gültiges
-Patent durch Erwachsene (Art. 43 Bst. a und b der Verordnung über die Fischerei23)
-Einmaliges Ausüben der Patentfischerei ohne gültiges
-Patent durch Jugendliche (Art. 43 Bst. a und b der Verordnung über die Fischerei)
-Nichtführen der Fischfangstatistik (Art. 43 Bst. c der Verordnung über die Fischerei)24
-Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
-Verbindung mit Art. 6 Abs. 1 und 2 des Fischereireglements sowie Art. 7 Abs. 1 und 7 - 9 des Fischereireglements)25
-Fischen mit unerlaubten Fangmethoden oder Fanggeräten (Art. 43 Bst. i der Verordnung über die Fischerei in
-Verbindung mit Art. 6 Abs. 6 Bst. f, h, i und j des Fischereireglements sowie Art. 7 Abs. 2 - 6 des Fischereireglements)26
-Fischen unter Missachtung der Fangzeiten, Schonzeiten, Schongebiete oder Tagesfangbeschränkung
-(Art. 43 Bst. d, f, und l der Verordnung über die Fischerei)27
-Gesundheitswesen
-Verstoss gegen das Rauchverbot in allgemein zugänglichen Räumen (Art. 18 Abs. 1 in Verbindung mit Art. 53
-Abs. 1 Bst. e des Gesundheitsgesetzes, GG28)
-Verkauf von Tabakwaren an Personen unter 16 Jahren
-(Art. 17 Abs. 2 Bst. b in Verbindung mit Art. 53 Abs. 1
-Bst. e GG)
-Gastgewerbe
+Nichttragen von Leuchtbeklei- 50 Franken
+dung auf Treibjagden in den für
+die Jagd geöffneten Jagdbanngebieten und auf Nachsuchen
+(Art. 14 KJSV und Art. 12a
+Abs. 1 und 2 Jagdbetriebsvorschriften
 
-150.-100.-100.--
+3.5
 
-200.-50.-50.-50.--
+Abgeben von Treibschüssen
+(Art. 14 KJSV und Art. 17
+Jagdbetriebsvorschriften)
 
-100.--
+50 Franken
 
-150.--
+3.6
 
-RB 40.3211
-Fassung gemäss RRB vom 20. Oktober 2009, in Kraft gesetzt auf den 1. Januar 2010
-(AB vom 6. November 2009).
-25
-Redaktionelle Änderung (AB vom 27. November 2009)
-26
-Redaktionelle Änderung (AB vom 27. November 2009)
-27
-Eingefügt durch RRB vom 20. Oktober 2009, in Kraft gesetzt auf den 1. Januar 2010
-(AB vom 6. November 2009).
-28
-RB 30.2111
-23
-24
+Missachtung der Meldepflicht
+beim Betreten des Jagdbanngebiets (Art. 14 und Art. 16
+KJSV und Art. 22 Abs. 2 Jagdbetriebsvorschriften)
+
+150 Franken
+
+3.7
+
+Missachtung der Meldepflicht
+beim Ausüben der Hegejagd
+auf Steinwild (Art. 14 und
+Art. 18 KJSV und Art. 26a
+Jagdbetriebsvorschriften)
+
+100 Franken
+
+3.8
+
+Nichtkontrollieren des Anschussplatzes von beschossenem Wild (Art. 14 KJSV und
+Art. 28 Jagdbetriebsvorschriften)
+
+100 Franken
+
+3.9
+
+Unterlassenes Anfordern eines 100 Franken
+Schweisshundes (Art. 14 KJSV
+und Art. 28 Jagdbetriebsvorschriften)
+
+3.10
+
+Erstellung und Benützung von
+nicht erlaubten jagdlichen Einrichtungen wie z. B. Hochsitzen in und in Richtung von
+Jagdbanngebieten (Art. 16
+KJSV und Art. 22 Abs. 4 Jagdbetriebsvorschriften)
+
+3.11
+
+Verstoss gegen die zeitliche
+100 Franken
+Beschränkung zur Benützung
+von Motorfahrzeugen, inklusive
+elektroangetriebene oder elektrounterstützte Motorfahrzeuge
+(Art. 17 Abs. 1 KJSV und
+Art. 14 Jagdbetriebsvorschriften)
+
+3.12
+
+Nichtkennzeichnen des zur
+30 Franken
+Jagd benützten
+Motorfahrzeugs mit dem vorgeschriebenen Kleber (Art. 17
+Abs. 2 KJSV und Art. 13 Jagdbetriebsvorschriften)
 
 8
 
-50.-50.--
+Busse
+
+150 Franken
 
 3.9223
-6.1
 
-Verstoss gegen die Sorge für Ruhe und Ordnung (Art. 9
-Abs. 1 in Verbindung mit Art. 22 Bst. b des Gastwirtschaftsgesetzes, GWG29)
-6.2
-Nichtführen der Gästekontrolle (Art. 9 Abs. 2 in Verbindung mit Art. 22 Bst. b GWG)
-6.3
-Verstoss gegen die Pflicht, eine Auswahl an alkoholfreien Getränken preisgünstiger anzubieten als das billigste
-alkoholhaltige Getränk in der gleichen Menge (Art. 11
-Abs. 2 in Verbindung mit Art. 22 Bst. b GWG)
-6.4
-Alkoholabgabe an
-a)
-offensichtlich Betrunkene (Art. 12 Abs. 1 Bst. a in
-Verbindung mit Art. 22 Bst. c GWG)
-b)
-Alkoholabgabe an Jugendliche unter 16 Jahren
-(Art. 12 Abs. 1 Bst. b in Verbindung mit Art. 22
-Bst. c GWG)
-c)
-Alkoholabgabe an Jugendliche unter 18 Jahren,
-wenn es sich um gebrannte Wasser handelt
-(Art. 12 Abs. 1 Bst. c in Verbindung mit Art. 22
-Bst. c GWG)
-6.5
-Verstoss gegen das Verbot öffentlicher Tanzanlässe
-und Darbietungen an Feiertagen (Art. 13 in Verbindung
-mit Art. 22 Bst. b GWG)
-6.6
-Einlass von Jugendlichen unter 18 Jahren zu Dauerdarbietungen (Art. 14 Abs. 2 in Verbindung mit Art. 22
-Bst. b GWG)
-6.7
-Dulden des Aufenthalts von Jugendlichen unter 16 Jahren ohne Eltern bzw. deren Vertretern nach 24.00 Uhr in
-Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14 Abs. 2 in Verbindung mit Art. 22 Bst. b
-GWG)
-6.8
-Dulden des Aufenthalts von Jugendlichen unter 12 Jahren ohne Eltern bzw. deren Vertretern nach 20.00 Uhr in
-Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14 Abs. 3 in Verbindung mit Art. 22 Bst. b
-GWG)
-7
-Binnenschifffahrt
-7.1 – 7.2030
+Kanton Uri
+Ziff.
 
-250.-150.-100.--
+Tatbestand
 
-100.-250.-200.--
+Busse
 
-150.-100.-150.--
+3.13
 
-150.--
+Verbotene Benützung von Privatstrassen und Strassen mit
+Fahrverbot (Art. 17 Abs. 2
+KJSV und Art. 15 Jagdbetriebsvorschriften)
 
-RB 70.2111
-Aufgehoben durch RRB vom 24. April 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 4. Mai 2012).
-29
-30
+100 Franken
+
+3.14
+
+Verbotene Benützung von Seil- 100 Franken
+bahnen (Art. 17 KJSV und
+Art. 16 Jagdbetriebsvorschriften)
+
+3.15
+
+Missachtung des Abstands von 100 Franken
+200 m zu SAC-Hütten und öffentlichen Berghütten mit Übernachtungsmöglichkeit (Art. 20
+Abs. KJSV und Art. 7 Abs. 1
+Bst. c Jagdbetriebsvorschriften)
+
+3.16
+
+Einschiessen der Jagdwaffen
+100 Franken
+ausserhalb der Jagdzeiten und
+ausserhalb öffentlicher
+Schiessanlagen auf einem
+Schiessplatz, der vom Amt für
+Forst und Jagd nicht bewilligt
+worden ist (Art. 22 KJSV und
+Art. 21 Jagdbetriebsvorschriften)
+
+3.17
+
+Verwendung für die Jagd verbotener Hilfsmittel (Art. 22
+KJSV und Art. 23 Abs. 1 Jagdbetriebsvorschriften)
+
+200 Franken
+
+3.18
+
+Verwendung oder Mitführung
+für die Jagd verbotener Hilfsmittel bei Jagenden und ihren
+Begleitpersonen (Art. 22 KJSV
+und Art. 23 Abs. 2 Jagdbetriebsvorschriften)
+
+250 Franken
+
+3.19
+
+Verwendung von anderen als
+100 Franken
+spurlauten Jagdgebrauchsoder Erdhunden für die Niederwildjagd oder als Vorsteh- und
+Apportierhunden für die
+Wasserwildjagd (Art. 23 Abs. 2
+KJSV)
+
+3.20
+
+Überfliegen von Ruhezonen für 150 Franken
+Wildtiere mit Fluggeräten wie
+Modellflugzeugen, Drohnen
+oder Deltaseglern
 
 9
+
+3.9223
+
+Kanton Uri
+
+Ziff.
+
+Tatbestand
+
+3.21
+
+Unterlassenes Kennzeichnen
+50 Franken
+mit einer Abschussmarke am
+Ort der Erlegung (Art. 24 KJSV
+und Art. 29 Abs. 1 Jagdbetriebsvorschriften)
+
+3.22
+
+Abgabe von Abschussmarken,
+ohne sich persönlich an der
+Jagd zu beteiligen (Art. 24
+KJSV und Art. 29 Abs. 2 Jagdbetriebsvorschriften)
+
+3.23
+
+Verstoss gegen die Vorwei100 Franken
+sungspflicht (Art. 24 KJSV und
+Art. 30 Abs. 1 Jagdbetriebsvorschriften)
+
+3.24
+
+Entfernen des Geweihs, des
+200 Franken
+Gehörns oder der Milchdrüsen
+vor der Kontrolle (Art. 24 KJSV
+und Art. 30 Abs. 2 Jagdbetriebsvorschriften)
+
+3.25
+
+Vorweisungspflichtiges Wild
+nicht in der Decke vorweisen
+(Art. 24 KJSV und Art. 30
+Abs. 3 Jagdbetriebsvorschriften)
+
+50 Franken
+
+3.26
+
+Nichteintragen eines erlegten
+Tiers unmittelbar nach dem
+Aufbrechen oder dem Abschuss auf der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 1 Jagdbetriebsvorschriften)
+
+100 Franken
+
+3.27 a)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Geschlechts beim
+Hirsch-, Gäms- oder Rehwild
+
+100 Franken
+
+3.27 b)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): der Rubrik trocken oder
+nass beim weiblichen Hirsch-,
+Gäms- oder Rehwild
+
+100 Franken
+
+3.27 c)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Krickelmasses beim
+Gämswild
+
+100 Franken
+
+10
+
+Busse
+
+150 Franken
+
+3.9223
+
+Kanton Uri
+Ziff.
+
+Tatbestand
+
+Busse
+
+3.27 d)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Gehörns beim Rehwild
+
+100 Franken
+
+3.27 e)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Alters beim Hirsch-,
+Gäms- oder Rehwild
+
+30 Franken
+
+3.27 f)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Erlegungsorts
+
+30 Franken
+
+3.27 g)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Tages und der Zeit
+
+50 Franken
+
+3.27 h)
+
+Unterlassene oder falsche Angaben in der Abschusskarte
+(Art. 24 KJSV und Art. 32
+Abs. 2 Jagdbetriebsvorschriften): des Gewichts beim
+Hirsch-, Gäms- oder Rehwild
+
+30 Franken
+
+3.28
+
+Abtransport von Wild an
+50 Franken
+Schon-, Sonn- und Feiertagen
+ohne Bewilligung (Art. 25 KJSV
+und Art. 25 Abs. 1 Jagdbetriebsvorschriften)
+
+3.29
+
+Nichtbegleiten des Abtransports von vorweisungspflichtigem, geschütztem Wild
+(Art. 25 KJSV und Art. 25
+Abs. 2 Jagdbetriebsvorschriften)
+
+3.30
+
+Abtransportierenlassen von
+50 Franken
+vorweisungspflichtigem, nicht
+geschütztem Wild ohne Abschusskarte (Art. 25 KJSV und
+Art. 25 Abs. 3 Jagdbetriebsvorschriften)
+
+3.31
+
+Schalenwildfütterung und Einrichten von Salzlecken für
+jagdliche Zwecke ohne amtliche Anordnung (Art. 26 Abs.
+Abs. 4 KJSV)
+
+50 Franken
+
+150 Franken
+
+11
+
+3.9223
+
+Kanton Uri
+
+Ziff.
+
+Tatbestand
+
+Busse
+
+3.32
+
+Missachtung der Hundeleinenpflicht im Wald und in Waldrandgebieten (Abstand von
+50 m zum Wald) vom 1. April
+bis am 31. Juli (Art. 28 Abs. 3
+KJSV)
+
+150 Franken
+
+3.33 a)
+
+Aneignung von Fallwild oder
+deren Trophäen, ohne es einem Wildhutorgan vorzuweisen (Art. 43 Abs. 2 KJSV):
+Schalenwild
+
+200 Franken
+
+3.33 b)
+
+Aneignung von Fallwild oder
+deren Trophäen, ohne es einem Wildhutorgan vorzuweisen (Art. 43 Abs. 2 KJSV): übriges nicht geschütztes Wild
+
+30 Franken
+
+Ziff.
+
+Tatbestand
+
+Busse
+
+4.1
+
+Einmaliges Ausüben der Pa200 Franken
+tentfischerei ohne gültiges Patent durch Erwachsene (Art. 43
+Bst. a und b der Verordnung
+über die Fischerei,
+RB 40.3211)
+
+4.2
+
+Einmaliges Ausüben der Pa50 Franken
+tentfischerei ohne gültiges Patent durch Jugendliche (Art. 43
+Bst. a und b der Verordnung
+über die Fischerei)
+
+4.3
+
+Nichtführen der Fischfangsta- 50 Franken
+tistik (Art. 43 Bst. c der Verordnung über die Fischerei)
+
+4.4
+
+Fischen unter Missachtung der 150 Franken
+Schonzeiten, Fangzeiten,
+Schongebiete oder Schonmasse (Art. 43 Bst. d und f der Verordnung über die Fischerei)
+
+4.5
+
+Fischen mit unerlaubten Fang- 50 Franken
+methoden oder Fanggeräten
+(Art. 43 Bst. i der Verordnung
+über die Fischerei in Verbindung mit Art. 6 Abs. 1 und 2
+des Fischereireglements,
+RB 40.3215 sowie Art. 7 Abs. 1
+und 7 bis 9 des Fischereireglements)
+
+4
+
+12
+
+Fischerei:
+
+3.9223
+
+Kanton Uri
+Ziff.
+
+Tatbestand
+
+4.6
+
+Fischen mit unerlaubten Fang- 100 Franken
+methoden oder Fanggeräten
+(Art. 43 Bst. i der Verordnung
+über die Fischerei in Verbindung mit Art. 6 Abs. 6 Bst. f, h,
+i und j des Fischereireglements
+sowie Art. 7 Abs. 2 bis 6 des
+Fischereireglements)
+
+4.7
+
+Fischen unter Missachtung der 150 Franken
+Tagesfangbeschränkung (Art.
+43 Bst. l der Verordnung über
+die Fischerei)
+
+5
+
+Busse
+
+Gastgewerbe:
+
+Ziff.
+
+Tatbestand
+
+Busse
+
+5.1
+
+Verstoss gegen die Sorge für
+Ruhe und Ordnung (Art. 9
+Abs. 1 in Verbindung mit
+Art. 22 Bst. b des Gastwirtschaftsgesetzes [GWG,
+RB 70.2111])
+
+250 Franken
+
+5.2
+
+Nichtführen der Gästekontrolle 150 Franken
+(Art. 9 Abs. 2 in Verbindung mit
+Art. 22 Bst. b GWG)
+
+5.3
+
+Verstoss gegen die Pflicht, eine Auswahl an alkoholfreien
+Getränken preisgünstiger anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge (Art. 11 Abs. 2 in
+Verbindung mit Art. 22 Bst. b
+GWG)
+
+5.4 a)
+
+Alkoholabgabe an: offensicht- 100 Franken
+lich Betrunkene (Art. 12 Abs. 1
+Bst. a in Verbindung mit Art. 22
+Bst. c GWG)
+
+5.4 b)
+
+Alkoholabgabe an: Alkoholab- 250 Franken
+gabe an Jugendliche unter
+16 Jahren (Art. 12 Abs. 1
+Bst. b in Verbindung mit Art. 22
+Bst. c GWG)
+
+5.4 c)
+
+Alkoholabgabe an: Alkoholab- 200 Franken
+gabe an Jugendliche unter
+18 Jahren, wenn es sich um
+gebrannte Wasser handelt
+(Art. 12 Abs. 1 Bst. c in Verbindung mit Art. 22 Bst. c GWG)
+
+100 Franken
+
+13
+
+3.9223
+
+Kanton Uri
+
+Ziff.
+
+Tatbestand
+
+Busse
+
+5.5
+
+Verstoss gegen das Verbot öffentlicher Tanzanlässe und
+Darbietungen an Feiertagen
+(Art. 13 in Verbindung mit
+Art. 22 Bst. b GWG)
+
+150 Franken
+
+5.6
+
+Einlass von Jugendlichen unter 100 Franken
+18 Jahren zu Dauerdarbietungen (Art. 14 Abs. 2 in Verbindung mit Art. 22 Bst. b GWG)
+
+5.7
+
+Dulden des Aufenthalts von Ju- 150 Franken
+gendlichen unter 16 Jahren ohne Eltern bzw. deren Vertretern
+nach 24.00 Uhr in Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14
+Abs. 2 in Verbindung mit
+Art. 22 Bst. b GWG)
+
+5.8
+
+Dulden des Aufenthalts von Ju- 150 Franken
+gendlichen unter 12 Jahren ohne Eltern bzw. deren Vertretern
+nach 20.00 Uhr in Gastwirtschaften oder an gastgewerblichen Veranstaltungen (Art. 14
+Abs. 3 in Verbindung mit
+Art. 22 Bst. b GWG)
+
+14
+
+3.9223
+
+Kanton Uri
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+CRS Fundstelle
+
+09.06.2009
+
+01.07.2009
+
+Erlass
+
+Erstfassung
+
+AB 26.06.2009
+
+10.05.2011
+
+01.01.2011
+
+Ingress
+
+geändert
+
+AB 20.05.2011
+
+10.05.2011
+
+01.01.2011
+
+Artikel 1 Abs. 1
+
+geändert
+
+AB 20.05.2011
+
+18.03.2025
+
+01.04.2025
+
+Artikel 1 Abs. 2
+
+geändert
+
+AB 04.04.2025
+
+18.03.2025
+
+01.04.2025
+
+Artikel 2
+
+totalrevidiert
+
+AB 04.04.2025
+
+18.03.2025
+
+01.04.2025
+
+Artikel 4
+
+totalrevidiert
+
+AB 04.04.2025
+
+18.03.2025
+
+01.04.2025
+
+Artikel A1-1
+
+totalrevidiert
+
+AB 04.04.2025
+
+15
+
+3.9223
+
+Kanton Uri
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+CRS Fundstelle
+
+Erlass
+
+09.06.2009
+
+01.07.2009
+
+Erstfassung
+
+AB 26.06.2009
+
+Ingress
+
+10.05.2011
+
+01.01.2011
+
+geändert
+
+AB 20.05.2011
+
+Artikel 1 Abs. 1
+
+10.05.2011
+
+01.01.2011
+
+geändert
+
+AB 20.05.2011
+
+Artikel 1 Abs. 2
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+AB 04.04.2025
+
+Artikel 2
+
+18.03.2025
+
+01.04.2025
+
+totalrevidiert
+
+AB 04.04.2025
+
+Artikel 4
+
+18.03.2025
+
+01.04.2025
+
+totalrevidiert
+
+AB 04.04.2025
+
+Artikel A1-1
+
+18.03.2025
+
+01.04.2025
+
+totalrevidiert
+
+AB 04.04.2025
+
+16
