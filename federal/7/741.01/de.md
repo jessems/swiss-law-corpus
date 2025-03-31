@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 short: "SVG"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250301-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Strassenverkehrsgesetz
 
 (SVG)<sup>[^1]</sup>
 
-vom 19. Dezember 1958 (Stand am 1. März 2025)
+vom 19. Dezember 1958 (Stand am 1. April 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2314,16 +2314,31 @@ Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach dem Stand
 
 <sup>1</sup>
 
-Der Bundesrat kann mit ausländischen Staaten Verträge abschliessen über den grenzüberschreitenden Motorfahrzeugverkehr. Im Rahmen solcher Verträge kann er:
+Der Bundesrat kann völkerrechtliche Verträge in jenen Bereichen des Strassenverkehrs abschliessen, für die ihm die Bundesversammlung Regelungsbefugnisse übertragen hat. Dazu gehören namentlich:
 
-- a. auf den Umtausch des Führerausweises bei Wohnsitzwechsel über die Landesgrenzen verzichten;
-- b. Bewilligungen vorsehen für Fahrten von schweizerischen und ausländischen Fahrzeugen, welche die in Artikel 9 festgelegten Gewichte überschreiten; die Bewilligungen erteilt er nur ausnahmsweise und soweit es die Interessen der Verkehrssicherheit und des Umweltschutzes gestatten.
+- a. der Verzicht auf die Pflicht zum Umtausch von Führerausweisen bei Wohnsitzwechsel über die Landesgrenze;
+- b. die Anerkennung von Ausweisen, Nachweisen, Weiterbildungen und Bewilligungen;
+- c. die Zulassung von Fahrzeugen, insbesondere die Anerkennung und der Wechsel der Zulassung;
+- d. grenzüberschreitende Ausnahmetransporte;
+- e. der gegenseitige Austausch sowie die Bekanntgabe von Fahrzeughalter-, Fahrberechtigungs- und Motorfahrzeugdaten; Verträge mit dem Fürstentum Liechtenstein können die Beteiligung des Fürstentums am IVZ vorsehen;
+- f. die Vollstreckung von Geldstrafen oder Bussen bei Widerhandlungen gegen Strassenverkehrsvorschriften; die Verträge können vorsehen, dass nicht vollstreckbare Geldstrafen oder Bussen in Freiheitsstrafen umgewandelt werden;
+- g. der Bau und die Ausrüstung von Fahrzeugen, die Ausrüstung der Fahrzeugbenützer und die gegenseitige Anerkennung damit zusammenhängender Prüfungen.
 
-<sup>2</sup> Der Bundesrat kann völkerrechtliche Verträge über den Bau und die Ausrüstung von Fahrzeugen, die Ausrüstung der Fahrzeugbenützer und die gegenseitige Anerkennung damit zusammenhängender Prüfungen abschliessen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann Änderungen technischer Regelungen zu solchen Verträgen übernehmen, wenn das schweizerische Recht nicht angepasst werden muss. Es kann auch Änderungen der Anlagen des Übereinkommens vom 30. September 1957[^282] über die internationale Beförderung gefährlicher Güter auf der Strasse übernehmen.
+<sup>2</sup>
 
-<sup>3</sup> Der Bundesrat kann mit ausländischen Staaten Verträge über den gegenseitigen Austausch von Fahrzeughalter-, Fahrberechtigungs- und Motorfahrzeugdaten sowie die Vollstreckung von Geldstrafen oder Bussen bei Widerhandlungen gegen Strassenverkehrsvorschriften abschliessen. Die Verträge können vorsehen, dass nicht vollstreckbare Geldstrafen oder Bussen in Freiheitsstrafen umgewandelt werden.
+Er kann Änderungen der folgenden Übereinkommen genehmigen:
 
-<sup>4</sup> Der Bundesrat kann mit dem Fürstentum Liechtenstein Verträge über die Nutzung des IVZ abschliessen.
+- a. Übereinkommen vom 8. November 1968[^282] über den Strassenverkehr;
+- b. Europäisches Zusatzübereinkommen vom 1. Mai 1971[^283] zum Übereinkommen über den Strassenverkehr, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde;
+- c. Übereinkommen vom 8. November 1968[^284] über Strassenverkehrszeichen;
+- d. Europäisches Zusatzübereinkommen vom 1. Mai 1971[^285] zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde;
+- e. Übereinkommen vom 20. März 1958[^286] der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden;
+- f. Übereinkommen vom 30. September 1957[^287] über die internationale Beförderung gefährlicher Güter auf der Strasse;
+- g. Europäisches Übereinkommen vom 1. Juli 1970[^288] über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals.
+
+<sup>3</sup> Er kann Änderungen von Anhang 1 des Abkommens vom 21. Juni 1999[^289] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse genehmigen, um die Entwicklungen der entsprechenden Rechtsvorschriften der Europäischen Union zu berücksichtigen. Zudem kann er für Fahrzeuge mit alternativem Antrieb zusätzlich zu den Ausnahmen von der Gewichtsbegrenzung in Anhang 6 des Abkommens weitere Ausnahmen genehmigen, sofern diese auf das für die alternative Antriebstechnik erforderliche Mehrgewicht begrenzt sind.
+
+<sup>4</sup> Er kann die Zuständigkeit zur Änderung von Verträgen nach den Absätzen 1 und 2 an das ASTRA delegieren. Er berücksichtigt dabei die Tragweite der Änderungen.
 
 ## Schlussbestimmungen
 
@@ -2333,25 +2348,25 @@ Der Bundesrat kann mit ausländischen Staaten Verträge abschliessen über den g
 
 <sup>2</sup> Er erlässt die notwendigen Übergangsbestimmungen, namentlich für die Anpassung der bestehenden Haftpflichtversicherungsverträge an dieses Gesetz.
 
-<sup>3</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich das Bundesgesetz vom 15. März 1932[^283] über den Motorfahrzeug- und Fahrradverkehr.
+<sup>3</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich das Bundesgesetz vom 15. März 1932[^290] über den Motorfahrzeug- und Fahrradverkehr.
 
 ## Übergangsbestimmung zur Änderung vom 29. September 2017
 
-###### Art. 108[^284]
+###### Art. 108[^291]
 
 Bei Führerausweisinhabern, die sich einer vertrauensärztlichen Untersuchung nach Artikel 15*d* Absatz 2 des bisherigen Rechts unterzogen haben, darf die Heraufsetzung der Altersgrenze auf das vollendete 75. Altersjahr nicht dazu führen, dass das Zweijahresintervall der Untersuchung verkürzt wird.
 
 Datum des Inkrafttretens:
 
-Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^285] <sup><br></sup>Art. 58–75, 77–89, 96, 97, 99 Ziff. 4: 1. Januar 1960[^286] <sup><br></sup>Art. 8, 9, 93. 100, 101, 103: 1. November 1960[^287] <sup><br></sup>Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960[^288] <sup><br></sup>Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963[^289] <br>Art. 12: 1. März 1967[^290]
+Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^292] <sup><br></sup>Art. 58–75, 77–89, 96, 97, 99 Ziff. 4: 1. Januar 1960[^293] <sup><br></sup>Art. 8, 9, 93. 100, 101, 103: 1. November 1960[^294] <sup><br></sup>Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960[^295] <sup><br></sup>Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963[^296] <br>Art. 12: 1. März 1967[^297]
 
-# Schlussbestimmungen der Änderung vom 23. Juni 1995[^291]
+# Schlussbestimmungen der Änderung vom 23. Juni 1995[^298]
 
 <sup>1</sup> Der geänderte Artikel 63 Absatz 3 Buchstabe a ist auf alle Schadenereignisse anwendbar, die ab Inkrafttreten dieser Änderung eintreten. Anders lautende Bestimmungen des Versicherungsvertrages sind unwirksam.
 
 <sup>2</sup> Die Versicherungsverträge sind bis Ende des Versicherungsjahres an den geänderten Artikel 63 Absatz 3 Buchstabe a anzupassen.
 
-# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^292]
+# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^299]
 
 <sup>1</sup> Nach den Vorschriften dieser Änderung wird beurteilt, wer nach ihrem Inkrafttreten eine leichte, mittelschwere oder schwere Widerhandlung gegen die Strassenverkehrsvorschriften begeht.
 
@@ -2359,7 +2374,7 @@ Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^285] <sup><br></sup>Art. 58–75, 77
 
 <sup>3</sup> Die Bestimmungen der Artikel 16*b* Absatz 2 Buchstabe f und 16*c* Absatz 2 Buchstabe e gelten auch für Führerausweisentzüge nach dem bisherigen Artikel 16 Absatz 3 Buchstabe e.
 
-# Ursprüngliche Fassung des Art. 25 Abs. 3 Bst. e[^293]
+# Ursprüngliche Fassung des Art. 25 Abs. 3 Bst. e[^300]
 
 <sup>3</sup> Der Bundesrat stellt nach Anhören der Kantone Vorschriften auf über:
 
@@ -2645,16 +2660,23 @@ Art. 10 Abs. 3, 104–107: 1. Oktober 1959[^285] <sup><br></sup>Art. 58–75, 77
 [^278]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
 [^279]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1989 (AS 1991 71; BBl 1986 III 209). Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
 [^280]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-[^281]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^282]: SR 0.741.621
-[^283]: [BS 7 595 614; AS 1948 531; 1949 II 1491 Art. 4; 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6; 1962 1364 Art. 99 Abs. 3]
-[^284]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1509; BBl 1980 I 477). Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2807; BBl 2017 3649 3833).
-[^285]: Ziff. 4 des BRB vom 25. Aug. 1959 (AS 1959 715).
-[^286]: Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und 73 Abs. 1 dieser Verordnung.
-[^287]: Art. 29 Abs. 1 Bst. a und Art. 30 des BRB vom 21. Okt. 1960 (AS 1960 1157).
-[^288]: Art. 4 Abs. 1 des BRB vom 8. Nov. 1960 (AS 1960 1308).
-[^289]: Art. 99 Abs. 2 der V vom 13. Nov. 1962 (SR 741.11).
-[^290]: Art. 14 Abs. 1 des BRB vom 22. Nov. 1966 (AS 1966 1493).
-[^291]: AS 1995 5462; BBl 1995 I 49
-[^292]: AS 2002 2767; 2004 2849, 5053; BBl 1999 4462
-[^293]: Gilt bis zum Inkrafttreten des Artikels 16e der Ziffer I der Änderung vom 15. Juni 2012 (AS 2016 2307).
+[^281]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012 (AS 2012 6291; BBl 2010 8447). Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. April 2025 (AS 2023 453; 2024 548; BBl 2021 3026).
+[^282]: SR 0.741.10
+[^283]: SR 0.741.101
+[^284]: SR 0.741.20
+[^285]: SR 0.741.201
+[^286]: SR 0.741.411
+[^287]: SR 0.741.621
+[^288]: SR 0.822.725.22
+[^289]: SR 0.740.72
+[^290]: [BS 7 595 614; AS 1948 531; 1949 II 1491 Art. 4; 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6; 1962 1364 Art. 99 Abs. 3]
+[^291]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1509; BBl 1980 I 477). Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2807; BBl 2017 3649 3833).
+[^292]: Ziff. 4 des BRB vom 25. Aug. 1959 (AS 1959 715).
+[^293]: Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und 73 Abs. 1 dieser Verordnung.
+[^294]: Art. 29 Abs. 1 Bst. a und Art. 30 des BRB vom 21. Okt. 1960 (AS 1960 1157).
+[^295]: Art. 4 Abs. 1 des BRB vom 8. Nov. 1960 (AS 1960 1308).
+[^296]: Art. 99 Abs. 2 der V vom 13. Nov. 1962 (SR 741.11).
+[^297]: Art. 14 Abs. 1 des BRB vom 22. Nov. 1966 (AS 1966 1493).
+[^298]: AS 1995 5462; BBl 1995 I 49
+[^299]: AS 2002 2767; 2004 2849, 5053; BBl 1999 4462
+[^300]: Gilt bis zum Inkrafttreten des Artikels 16e der Ziffer I der Änderung vom 15. Juni 2012 (AS 2016 2307).
