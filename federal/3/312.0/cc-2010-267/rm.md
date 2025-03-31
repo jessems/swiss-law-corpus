@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Cudesch da procedura penala svizzer dals 5 d'october 2007 (Cudesch da procedura penala, CPP)"
 short: "CPP"
 lang: "rm"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20240701/rm/xml/fedlex-data-admin-ch-eli-cc-2010-267-20240701-rm-xml-8.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20250401/rm/xml/fedlex-data-admin-ch-eli-cc-2010-267-20250401-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Cudesch da procedura penala svizzer
 
 (Cudesch da procedura penala, CPP)
 
-dals 5 d’october 2007 (versiun dal 1. da fanadur 2024)
+dals 5 d’october 2007 (versiun dal 1. d’avrigl 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -2913,18 +2913,18 @@ Ina surveglianza dastga vegnir ordinada per persequitar ils malfatgs ch’èn en
 - d.[^160] Lescha federala dals 13 da december 1996[^161] davart il material da guerra: artitgels 33 alinea 2 e 34–35*b*;
 - e. Lescha federala dals 21 da mars 2003[^162] davart l’energia nucleara: artitgels 88 alineas 1 e 2, 89 alineas 1 e 2 e 90 alinea 1;
 - f.[^163] LN[^164]: artitgels 19 alinea 2 e 20 alinea 2;
-- g. Lescha federala dals 7 d’october 1983[^165] davart la protecziun da l’ambient: artitgel 60 alinea 1 literas g–i sco er m ed o;
-- h. Lescha dals 13 da december 1996[^166] davart la controlla da bains: artitgel 14 alinea 2;
-- i.[^167] Lescha dals 17 da zercladur 2011[^168] per promover il sport: artitgels 22 alinea 2 e 25*a* alinea 3;
-- j.[^169] Lescha da las infrastructuras da finanzas dals 19 da zercladur 2015[^170]: artitgels 154 e 155;
-- k.[^171] Lescha d’armas dals 20 da zercladur 1997[^172]: artitgel 33 alinea 3;
-- l.[^173] Lescha dals 15 da december 2000[^174] davart ils products terapeutics: artitgel 86 alineas 2 e 3;
-- m.[^175] Lescha da gieus per daners dals 29 da settember 2017[^176]: artitgel 130 alinea 2 per ils malfatgs tenor l’artitgel 130 alinea 1 litera a;
-- n.[^177] Lescha federala dals 25 da settember 2015[^178] davart il servetsch d’infurmaziun: artitgel 74 alinea 4.
+- g.[^165] Lescha federala dals 7 d’october 1983[^166] davart la protecziun da l’ambient: artitgel 60 alinea 1 literas g–i, m ed o sco er alinea 1<sup>bis</sup>;
+- h. Lescha dals 13 da december 1996[^167] davart la controlla da bains: artitgel 14 alinea 2;
+- i.[^168] Lescha dals 17 da zercladur 2011[^169] per promover il sport: artitgels 22 alinea 2 e 25*a* alinea 3;
+- j.[^170] Lescha da las infrastructuras da finanzas dals 19 da zercladur 2015[^171]: artitgels 154 e 155;
+- k.[^172] Lescha d’armas dals 20 da zercladur 1997[^173]: artitgel 33 alinea 3;
+- l.[^174] Lescha dals 15 da december 2000[^175] davart ils products terapeutics: artitgel 86 alineas 2 e 3;
+- m.[^176] Lescha da gieus per daners dals 29 da settember 2017[^177]: artitgel 130 alinea 2 per ils malfatgs tenor l’artitgel 130 alinea 1 litera a;
+- n.[^178] Lescha federala dals 25 da settember 2015[^179] davart il servetsch d’infurmaziun: artitgel 74 alinea 4.
 
-<sup>3</sup> Sch’il giudicament d’in malfatg ch’è suttamess a la giurisdicziun militara vegn surdà a la giurisdicziun civila, po la surveglianza dal traffic da posta e da telecommunicaziun er vegnir ordinada per persequitar ils malfatgs che vegnan enumerads en l’artitgel 70 alinea 2 da la Procedura penala militara dals 23 da mars 1979[^179].
+<sup>3</sup> Sch’il giudicament d’in malfatg ch’è suttamess a la giurisdicziun militara vegn surdà a la giurisdicziun civila, po la surveglianza dal traffic da posta e da telecommunicaziun er vegnir ordinada per persequitar ils malfatgs che vegnan enumerads en l’artitgel 70 alinea 2 da la Procedura penala militara dals 23 da mars 1979[^180].
 
-###### Art. 269<sup>bis</sup>[^180] Applicaziun d’apparats tecnics spezials per survegliar il traffic da telecommunicaziun
+###### Art. 269<sup>bis</sup>[^181] Applicaziun d’apparats tecnics spezials per survegliar il traffic da telecommunicaziun
 
 <sup>1</sup>
 
@@ -2936,7 +2936,7 @@ La procura publica po ordinar l’applicaziun d’apparats tecnics spezials per 
 
 <sup>2</sup> La procura publica maina ina statistica davart questas surveglianzas. Il Cussegl federal regla ils detagls.
 
-###### Art. 269<sup>ter</sup>[^181] Applicaziun da programs d’informatica spezials per survegliar il traffic da telecommunicaziun
+###### Art. 269<sup>ter</sup>[^182] Applicaziun da programs d’informatica spezials per survegliar il traffic da telecommunicaziun
 
 <sup>1</sup>
 
@@ -2957,7 +2957,7 @@ En l’ordinaziun da la surveglianza designescha la procura publica:
 
 <sup>4</sup> La procura publica maina ina statistica davart questas surveglianzas. Il Cussegl federal regla ils detagls.
 
-###### Art. 269<sup>quater</sup>[^182] Pretensiuns envers ils programs d’informatica spezials per survegliar il traffic da telecommunicaziun
+###### Art. 269<sup>quater</sup>[^183] Pretensiuns envers ils programs d’informatica spezials per survegliar il traffic da telecommunicaziun
 
 <sup>1</sup> I dastgan vegnir applitgads mo programs d’informatica spezials che protocolleschan la surveglianza en moda cumpletta e nunmidabla. Il protocol tutga tar las actas da procedura.
 
@@ -2967,15 +2967,15 @@ En l’ordinaziun da la surveglianza designescha la procura publica:
 
 ###### Art. 270 Object da la surveglianza
 
-I dastgan vegnir survegliads il traffic da posta e da telecommunicaziun da las suandantas persunas:[^183]
+I dastgan vegnir survegliads il traffic da posta e da telecommunicaziun da las suandantas persunas:[^184]
 
 - a. da la persuna inculpada;
 - b.
   da terzas persunas, sch’i sto vegnir supponì sin basa da tscherts fatgs che:
-  - 1.[^184] la persuna inculpada sa servia da l’adressa postala u dal servetsch da telecommunicaziun da la terza persuna, u
+  - 1.[^185] la persuna inculpada sa servia da l’adressa postala u dal servetsch da telecommunicaziun da la terza persuna, u
   - 2. la terza persuna prendia en consegna tschertas communicaziuns per la persuna inculpada u transmettia ad in’ulteriura persuna communicaziuns che derivan da tala.
 
-###### Art. 271[^185] Protecziun da secrets professiunals
+###### Art. 271[^186] Protecziun da secrets professiunals
 
 <sup>1</sup> Sch’ina persuna che appartegna ad ina gruppa professiunala che vegn menziunada en ils artitgels 170–173 vegn survegliada, ston infurmaziuns che na stattan betg en connex cun l’object da las investigaziuns e cun il motiv, per il qual questa persuna vegn survegliada, vegnir zavradas sut la direcziun d’ina dretgira. En quest connex na dastga l’autoritad da persecuziun penala betg survegnir enconuschientscha da secrets professiunals. Las datas zavradas ston vegnir destruidas immediatamain; ellas na dastgan betg vegnir evaluadas.
 
@@ -2992,18 +2992,18 @@ Infurmaziuns tenor l’alinea 1 na ston betg vegnir zavradas ordavant, sche:
 
 <sup>1</sup> La surveglianza dal traffic da posta e da telecommunicaziun sto vegnir approvada da la dretgira da mesiras repressivas.
 
-<sup>2</sup> Sch’i resulta da las investigaziuns che la persuna da survegliar mida en intervals svelts il servetsch da telecommunicaziun, po la dretgira da mesiras repressivas permetter excepziunalmain la surveglianza da tut ils servetschs identifitgads, sur ils quals la persuna da survegliar liquidescha sia telecommunicaziun, senza ch’i stoppia vegnir dada in’approvaziun per mintga singul cas (permissiun generala).[^186] La procura publica suttametta a la dretgira da mesiras repressivas in rapport per l’approvaziun, e quai mintga mais e suenter ch’ina surveglianza è terminada.
+<sup>2</sup> Sch’i resulta da las investigaziuns che la persuna da survegliar mida en intervals svelts il servetsch da telecommunicaziun, po la dretgira da mesiras repressivas permetter excepziunalmain la surveglianza da tut ils servetschs identifitgads, sur ils quals la persuna da survegliar liquidescha sia telecommunicaziun, senza ch’i stoppia vegnir dada in’approvaziun per mintga singul cas (permissiun generala).[^187] La procura publica suttametta a la dretgira da mesiras repressivas in rapport per l’approvaziun, e quai mintga mais e suenter ch’ina surveglianza è terminada.
 
-<sup>3</sup> Sche la surveglianza d’in servetsch en il rom d’ina permissiun generala pretenda ch’i vegnian prendidas mesiras per proteger secrets professiunals e sche questas mesiras n’èn betg cuntegnidas en la permissiun generala, sto questa surveglianza particulara vegnir suttamessa a la dretgira da mesiras repressivas per l’approvaziun.[^187]
+<sup>3</sup> Sche la surveglianza d’in servetsch en il rom d’ina permissiun generala pretenda ch’i vegnian prendidas mesiras per proteger secrets professiunals e sche questas mesiras n’èn betg cuntegnidas en la permissiun generala, sto questa surveglianza particulara vegnir suttamessa a la dretgira da mesiras repressivas per l’approvaziun.[^188]
 
-###### Art. 273[^188] Identificaziun dals utilisaders, localisaziun e caracteristicas tecnicas dal traffic
+###### Art. 273[^189] Identificaziun dals utilisaders, localisaziun e caracteristicas tecnicas dal traffic
 
 <sup>1</sup>
 
-Sch’igl exista in suspect urgent ch’in crim, in delict u in surpassament saja vegnì commess e sche las premissas tenor l’artitgel 269 alinea 1 literas b e c èn ademplidas, po la procura publica pretender:[^189]
+Sch’igl exista in suspect urgent ch’in crim, in delict u in surpassament saja vegnì commess e sche las premissas tenor l’artitgel 269 alinea 1 literas b e c èn ademplidas, po la procura publica pretender:[^190]
 
-- a. las metadatas dal traffic da telecommunicaziun tenor l’artitgel 8 litera b da la Lescha federala dals 18 da mars 2016[^190] davart la surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (LSPT) da la persuna inculpada, d’ina terza persuna tenor l’artitgel 270 litera b da questa lescha u d’ina persuna donnegiada;
-- b. las metadatas dal traffic postal tenor l’artitgel 19 alinea 1 litera b LSPT da la persuna inculpada u d’ina terza persuna tenor l’artitgel 270 litera b da questa lescha.[^191]
+- a. las metadatas dal traffic da telecommunicaziun tenor l’artitgel 8 litera b da la Lescha federala dals 18 da mars 2016[^191] davart la surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (LSPT) da la persuna inculpada, d’ina terza persuna tenor l’artitgel 270 litera b da questa lescha u d’ina persuna donnegiada;
+- b. las metadatas dal traffic postal tenor l’artitgel 19 alinea 1 litera b LSPT da la persuna inculpada u d’ina terza persuna tenor l’artitgel 270 litera b da questa lescha.[^192]
 
 <sup>2</sup> L’ordinaziun sto vegnir approvada da la dretgira da mesiras repressivas.
 
@@ -3020,14 +3020,14 @@ La procura publica inoltrescha ils suandants documents a la dretgira da mesiras 
 
 <sup>2</sup> Cun ina curta motivaziun decida la dretgira da mesiras repressivas entaifer 5 dis dapi che la surveglianza è vegnida ordinada u dapi che infurmaziuns èn vegnidas pretendidas. Ella po conceder l’approvaziun provisoricamain u cun cundiziuns u pretender ina cumplettaziun da las actas u ulteriurs scleriments.
 
-<sup>3</sup> La dretgira da mesiras repressivas communitgescha immediatamain sia decisiun a la procura publica sco er al servetsch da surveglianza dal traffic da posta e da telecommunicaziun tenor l’artitgel 3 LSPT[^192].[^193]
+<sup>3</sup> La dretgira da mesiras repressivas communitgescha immediatamain sia decisiun a la procura publica sco er al servetsch da surveglianza dal traffic da posta e da telecommunicaziun tenor l’artitgel 3 LSPT[^193].[^194]
 
 <sup>4</sup>
 
 L’approvaziun inditgescha explicitamain:
 
 - a. tge mesiras che ston vegnir prendidas per proteger secrets professiunals;
-- b. sch’igl è permess d’entrar en localitads betg publicas per introducir programs d’informatica spezials en il sistem d’elavuraziun da datas respectiv cun l’intent da survegliar il traffic da telecommunicaziun.[^194]
+- b. sch’igl è permess d’entrar en localitads betg publicas per introducir programs d’informatica spezials en il sistem d’elavuraziun da datas respectiv cun l’intent da survegliar il traffic da telecommunicaziun.[^195]
 
 <sup>5</sup> La dretgira da mesiras repressivas conceda l’approvaziun per maximalmain 3 mais. L’approvaziun po vegnir prolungada ina u pliras giadas, mintgamai maximalmain per 3 mais. Sch’ina prolungaziun è necessaria, fa la procura publica ina dumonda da prolungaziun motivada avant che la durada permessa è scadida.
 
@@ -3058,11 +3058,11 @@ La procura publica terminescha immediatamain la surveglianza, sche:
 
 <sup>1</sup> Sche la surveglianza maina a la glisch auters malfatgs che quels che vegnan enumerads en l’ordinaziun da surveglianza, dastgan las enconuschientschas vegnir duvradas cunter la persuna inculpada, sch’ina surveglianza avess dastgà vegnir ordinada per persequitar quests malfatgs.
 
-<sup>1bis</sup> Sch’i vegnan scuvrids malfatgs en il rom d’ina surveglianza tenor ils artitgels 35 e 36 LSPT[^195], dastgan questas enconuschientschas vegnir duvradas sut las premissas dals alineas 2 e 3.[^196]
+<sup>1bis</sup> Sch’i vegnan scuvrids malfatgs en il rom d’ina surveglianza tenor ils artitgels 35 e 36 LSPT[^196], dastgan questas enconuschientschas vegnir duvradas sut las premissas dals alineas 2 e 3.[^197]
 
 <sup>2</sup> Enconuschientschas da malfatgs d’ina persuna che na vegn betg suspectada en l’ordinaziun da surveglianza d’avair commess malfatgs pon vegnir duvradas, sche las premissas per survegliar questa persuna èn ademplidas.
 
-<sup>3</sup> En cas tenor ils alineas 1, 1<sup>bis</sup> e 2 ordinescha la procura publica immediatamain la surveglianza ed iniziescha la procedura d’approvaziun.[^197]
+<sup>3</sup> En cas tenor ils alineas 1, 1<sup>bis</sup> e 2 ordinescha la procura publica immediatamain la surveglianza ed iniziescha la procedura d’approvaziun.[^198]
 
 <sup>4</sup> Registraziuns che na dastgan betg vegnir duvradas sco chats casuals ston vegnir conservads en moda separada da las actas da procedura e ston vegnir destruidas suenter che la procedura è terminada.
 
@@ -3079,7 +3079,7 @@ Cun il consentiment da la dretgira da mesiras repressivas po questa communicaziu
 - a. las enconuschientschas na vegnan betg duvradas per motivs da cumprova; e
 - b. la suspensiun u la tralaschada è necessaria per proteger interess publics u privats predominants.
 
-<sup>3</sup> Persunas, da las qualas il traffic da posta u da telecommunicaziun è vegnì surveglià u las qualas han cunduvrà l’adressa postala survegliada u il servetsch da telecommunicaziun surveglià, pon far recurs tenor ils artitgels 393–397.[^198] Il termin da recurs cumenza a currer il mument che la communicaziun è vegnida retschavida.
+<sup>3</sup> Persunas, da las qualas il traffic da posta u da telecommunicaziun è vegnì surveglià u las qualas han cunduvrà l’adressa postala survegliada u il servetsch da telecommunicaziun surveglià, pon far recurs tenor ils artitgels 393–397.[^199] Il termin da recurs cumenza a currer il mument che la communicaziun è vegnida retschavida.
 
 ### 2. secziun Surveglianza cun apparats da surveglianza tecnics
 
@@ -3156,9 +3156,9 @@ La banca u l’institut sumegliant na sto furnir naginas infurmaziuns u nagins d
 
 <sup>4</sup> Persunas, da las qualas il traffic cun la banca è vegnì surveglià, pon far recurs tenor ils artitgels 393–397. Il termin da recurs cumenza a currer il mument che la communicaziun è vegnida retschavida.
 
-### 5. secziun[^199] Investigaziun secreta
+### 5. secziun[^200] Investigaziun secreta
 
-###### Art. 285a[^200] Noziun
+###### Art. 285a[^201] Noziun
 
 Ina investigaziun secreta è dada, sche appartegnents da la polizia u persunas ch’èn engaschadas temporarmain per ademplir incumbensas da la polizia nuan contacts cun persunas cun agid d’ina faussa identitad ch’è attestada tras documents (identitad fictiva) e cun agid d’in cumportament engianant, cun la finamira da stabilir ina relaziun da confidenza e d’entrar en in ambient criminal per sclerir malfatgs spezialmain grevs.
 
@@ -3176,20 +3176,20 @@ La procura publica po ordinar ina investigaziun secreta, sche:
 
 L’investigaziun secreta po vegnir applitgada per persequitar ils malfatgs ch’èn enumerads en ils suandants artitgels:
 
-- a.[^201] CP[^202]: artitgels 111–113, 122, 124, 129, 135, 138–140, 143 alinea 1, 144 alinea 3, 144<sup>bis</sup> cifra 1 alinea 2 e cifra 2 alinea 2, 146 alineas 1 e 2, 147 alineas 1 e 2, 148, 156, 160, 182–185<sup>bis</sup>, 187, 188, 189–191, 193, 193*a*, 195, 196, 197 alineas 3–5, 221 alineas 1 e 2, 223 cifra 1, 224 alinea 1, 226<sup>bis</sup>, 226<sup>ter</sup>, 227 cifra 1 alinea 1, 228 cifra 1 alinea 1, 230<sup>bis</sup>, 231, 232 cifra 1, 233 cifra 1, 234 alinea 1, 237 cifra 1, 240 alinea 1, 242, 244 alinea 2, 251 cifra 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 264–267, 271, 272 cifra 2, 273, 274 cifra 1 alinea 2, 301, 305<sup>bis</sup> cifra 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> e 322<sup>septies</sup>;
-- b.[^203] Lescha federala dals 16 da december 2005[^204] davart las persunas estras e l’integraziun: artitgels 116 alinea 3 e 118 alinea 3;
-- c. Lescha federala dals 22 da zercladur 2001[^205] tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas: artitgel 24
-- d.[^206] Lescha federala dals 13 da december 1996[^207] davart il material da guerra: artitgels 33 alinea 2 e 34–35*b*;
-- e. Lescha federala dals 21 da mars 2003[^208] davart l’energia nucleara: artitgels 88 alineas 1 e 2, 89 alineas 1 e 2 e 90 alinea 1;
-- f.[^209] LN[^210]: artitgels 19 alinea 2 e 20 alinea 2;
-- g. Lescha dals 13 da december 1996[^211] davart la controlla da bains: artitgel 14 alinea 2;
-- h.[^212] Lescha dals 17 da zercladur 2011[^213] per promover il sport: artitgels 22 alinea 2 e 25*a* alinea 3;
-- i.[^214] Lescha d’armas dals 20 da zercladur 1997[^215]: artitgel 33 alinea 3;
-- j.[^216] Lescha dals 15 da december 2000[^217] davart ils products terapeutics: artitgel 86 alineas 2 e 3;
-- k.[^218] Lescha da gieus per daners dals 29 da settember 2017[^219]: artitgel 130 alinea 2 per ils malfatgs tenor l’artitgel 130 alinea 1 litera a;
-- l.[^220] Lescha federala dals 25 da settember 2015[^221] davart il servetsch d’infurmaziun: artitgel 74 alinea 4.
+- a.[^202] CP[^203]: artitgels 111–113, 122, 124, 129, 135, 138–140, 143 alinea 1, 144 alinea 3, 144<sup>bis</sup> cifra 1 alinea 2 e cifra 2 alinea 2, 146 alineas 1 e 2, 147 alineas 1 e 2, 148, 156, 160, 182–185<sup>bis</sup>, 187, 188, 189–191, 193, 193*a*, 195, 196, 197 alineas 3–5, 221 alineas 1 e 2, 223 cifra 1, 224 alinea 1, 226<sup>bis</sup>, 226<sup>ter</sup>, 227 cifra 1 alinea 1, 228 cifra 1 alinea 1, 230<sup>bis</sup>, 231, 232 cifra 1, 233 cifra 1, 234 alinea 1, 237 cifra 1, 240 alinea 1, 242, 244 alinea 2, 251 cifra 1, 260<sup>bis</sup>–260<sup>sexies</sup>, 264–267, 271, 272 cifra 2, 273, 274 cifra 1 alinea 2, 301, 305<sup>bis</sup> cifra 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> e 322<sup>septies</sup>;
+- b.[^204] Lescha federala dals 16 da december 2005[^205] davart las persunas estras e l’integraziun: artitgels 116 alinea 3 e 118 alinea 3;
+- c. Lescha federala dals 22 da zercladur 2001[^206] tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas: artitgel 24
+- d.[^207] Lescha federala dals 13 da december 1996[^208] davart il material da guerra: artitgels 33 alinea 2 e 34–35*b*;
+- e. Lescha federala dals 21 da mars 2003[^209] davart l’energia nucleara: artitgels 88 alineas 1 e 2, 89 alineas 1 e 2 e 90 alinea 1;
+- f.[^210] LN[^211]: artitgels 19 alinea 2 e 20 alinea 2;
+- g. Lescha dals 13 da december 1996[^212] davart la controlla da bains: artitgel 14 alinea 2;
+- h.[^213] Lescha dals 17 da zercladur 2011[^214] per promover il sport: artitgels 22 alinea 2 e 25*a* alinea 3;
+- i.[^215] Lescha d’armas dals 20 da zercladur 1997[^216]: artitgel 33 alinea 3;
+- j.[^217] Lescha dals 15 da december 2000[^218] davart ils products terapeutics: artitgel 86 alineas 2 e 3;
+- k.[^219] Lescha da gieus per daners dals 29 da settember 2017[^220]: artitgel 130 alinea 2 per ils malfatgs tenor l’artitgel 130 alinea 1 litera a;
+- l.[^221] Lescha federala dals 25 da settember 2015[^222] davart il servetsch d’infurmaziun: artitgel 74 alinea 4.
 
-<sup>3</sup> Sch’il giudicament d’in malfatg ch’è suttamess a la giurisdicziun militara vegn surdà a la giurisdicziun civila, po l’investigaziun secreta er vegnir ordinada per persequitar ils malfatgs che vegnan enumerads en l’artitgel 70 alinea 2 da la Procedura penala militara dals 23 da mars 1979[^222].
+<sup>3</sup> Sch’il giudicament d’in malfatg ch’è suttamess a la giurisdicziun militara vegn surdà a la giurisdicziun civila, po l’investigaziun secreta er vegnir ordinada per persequitar ils malfatgs che vegnan enumerads en l’artitgel 70 alinea 2 da la Procedura penala militara dals 23 da mars 1979[^223].
 
 ###### Art. 287 Pretensiuns envers las persunas incaricadas
 
@@ -3206,9 +3206,9 @@ Sco investigaturs secrets pon vegnir incaricads:
 
 ###### Art. 288 Identitad fictiva e garanzia da l’anonimitad
 
-<sup>1</sup> Ad investigaturs secrets dat la polizia ina identitad fictiva.[^223]
+<sup>1</sup> Ad investigaturs secrets dat la polizia ina identitad fictiva.[^224]
 
-<sup>2</sup> La procura publica po garantir ad investigaturs secrets che lur vaira identitad na vegnia er alura betg tradida, sch’els cumparan en ina procedura giudiziala sco infurmaturs u sco perditgas.[^224]
+<sup>2</sup> La procura publica po garantir ad investigaturs secrets che lur vaira identitad na vegnia er alura betg tradida, sch’els cumparan en ina procedura giudiziala sco infurmaturs u sco perditgas.[^225]
 
 <sup>3</sup> Sche investigaturs secrets commettan in malfatg durant lur incarica, decida la dretgira da mesiras repressivas, sut tge identitad che la procedura penala vegn manada.
 
@@ -3270,12 +3270,12 @@ La persuna directiva ha en spezial las suandantas incumbensas:
 
 <sup>4</sup> Sch’in investigatur secret surpassa ils limits da l’intervenziun admissibla, sto quai vegnir resguardà commensuradamain cun fixar la dimensiun dal chasti, u igl è da desister da dar in chasti.
 
-###### Art. 294[^225] Nunchastiabladad
+###### Art. 294[^226] Nunchastiabladad
 
 Uschenavant che investigaturs secrets ageschan en il rom d’ina investigaziun secreta approvada, n’èn els betg chastiabels tenor las suandantas disposiziuns:
 
-- a. en il rom da la persecuziun da pornografia cun persunas minorennas u d’acts sexuals cun persunas minorennas: tenor l’artitgel 197 alineas 4 e 5 CP[^226], uschenavant ch’ils objects u las preschentaziuns na cuntegnan betg acts sexuals reals cun persunas minorennas;
-- b. en il rom da la persecuziun da delicts cunter la LN[^227]: tenor ils artitgels 19 e 20–22 LN.
+- a. en il rom da la persecuziun da pornografia cun persunas minorennas u d’acts sexuals cun persunas minorennas: tenor l’artitgel 197 alineas 4 e 5 CP[^227], uschenavant ch’ils objects u las preschentaziuns na cuntegnan betg acts sexuals reals cun persunas minorennas;
+- b. en il rom da la persecuziun da delicts cunter la LN[^228]: tenor ils artitgels 19 e 20–22 LN.
 
 ###### Art. 295 Daners da preschentaziun
 
@@ -3318,7 +3318,7 @@ Cun il consentiment da la dretgira da mesiras repressivas po questa communicaziu
 
 <sup>3</sup> Persunas, cunter las qualas igl è vegnida fatga ina investigaziun secreta, pon far recurs tenor ils artitgels 393–397. Il termin da recurs cumenza a currer il mument che la communicaziun è vegnida retschavida.
 
-### 5a. secziun[^228] Retschertga secreta
+### 5a. secziun[^229] Retschertga secreta
 
 ###### Art. 298a Noziun
 
@@ -3390,7 +3390,7 @@ La procedura preliminara vegn iniziada:
 
 <sup>1</sup> Mintga persuna ha il dretg da denunziar en scrit u a bucca malfatgs tar in’autoritad da persecuziun penala.
 
-<sup>1bis</sup> Il denunziant po pretender da l’autoritad da persecuziun penala ina conferma da la denunzia, sche tala è vegnida fatga a bucca per mauns d’in protocol.[^229]
+<sup>1bis</sup> Il denunziant po pretender da l’autoritad da persecuziun penala ina conferma da la denunzia, sche tala è vegnida fatga a bucca per mauns d’in protocol.[^230]
 
 <sup>2</sup> Sin dumonda dal denunziant communitgescha l’autoritad da persecuziun penala, sch’ina procedura penala è vegnida iniziada e co ch’ella vegn liquidada.
 
@@ -3410,7 +3410,7 @@ La procedura preliminara vegn iniziada:
 
 <sup>2</sup> L’autoritad cumpetenta po prender gia ordavant las mesiras da segirezza urgentas.
 
-###### Art. 303a[^230] Cauziun en cas da violaziuns da l’onur
+###### Art. 303a[^231] Cauziun en cas da violaziuns da l’onur
 
 <sup>1</sup> En cas da violaziuns da l’onur po la procura publica obligar la persuna petenta da prestar entaifer in tschert termin ina cauziun per eventuals custs e per eventualas indemnisaziuns.
 
@@ -3422,18 +3422,18 @@ La procedura preliminara vegn iniziada:
 
 <sup>2</sup> La renunzia e la retratga dal plant penal ston vegnir fatgas en la medema furma.
 
-###### Art. 305<sup>[^231]</sup> Infurmaziun da la victima ed annunzia<sup>[^232]</sup>
+###### Art. 305<sup>[^232]</sup> Infurmaziun da la victima ed annunzia<sup>[^233]</sup>
 
 <sup>1</sup> La polizia e la procura publica infurmeschan la victima – mintgamai a chaschun da l’emprima interrogaziun – en moda cumplessiva davart ses dretgs e davart sias obligaziuns en la procura penala.
 
 <sup>2</sup>
 
-Cun la medema chaschun infurmeschan ellas ultra da quai davart:<sup>[^233]</sup>
+Cun la medema chaschun infurmeschan ellas ultra da quai davart:<sup>[^234]</sup>
 
 - a. las adressas e las incumbensas dals posts da cussegliaziun per victimas;
 - b. la pussaivladad da profitar da differentas prestaziuns da l’agid a victimas;
 - c. il termin per inoltrar dumondas d’indemnisaziun e da reparaziun;
-- d.<sup>[^234]</sup> il dretg tenor l’artitgel 92*a* CP da pretender infurmaziuns davart las decisiuns ed ils fatgs concernent l’execuziun da chastis e da mesiras da la persuna sentenziada.
+- d.<sup>[^235]</sup> il dretg tenor l’artitgel 92*a* CP da pretender infurmaziuns davart las decisiuns ed ils fatgs concernent l’execuziun da chastis e da mesiras da la persuna sentenziada.
 
 <sup>3</sup> Ellas communitgeschan il num e l’adressa da la victima ad in post da cussegliaziun, sche la victima è perencletga cun quai.
 
@@ -3563,7 +3563,7 @@ La procura publica po suspender ina inquisiziun, en spezial, sche:
 
 <sup>1</sup> Uschenavant che delicts, che vegnan persequitads sin plant, èn l’object da la procedura, po la procura publica citar la persuna petenta e la persuna inculpada ad ina tractativa cun la finamira da cuntanscher in’enclegientscha. Sche la persuna petenta na cumpara betg, vala il plant penal sco retratg.
 
-<sup>2</sup> Sch’i vegn en dumonda ina liberaziun dal chasti pervia da reparaziun tenor l’artitgel 53 CP[^235], envida la procura publica la persuna donnegiada e la persuna inculpada ad ina tractativa cun l’intent da cuntanscher ina reparaziun.
+<sup>2</sup> Sch’i vegn en dumonda ina liberaziun dal chasti pervia da reparaziun tenor l’artitgel 53 CP[^236], envida la procura publica la persuna donnegiada e la persuna inculpada ad ina tractativa cun l’intent da cuntanscher ina reparaziun.
 
 <sup>3</sup> Sch’i vegn cuntanschida ina reconciliaziun, sto quella vegnir fixada en il protocol e suttascritta dals participants. Alura sistescha la procura publica la procedura.
 
@@ -3579,11 +3579,11 @@ En proceduras preliminaras voluminusas e cumplitgadas interroghescha la procura 
 
 <sup>1</sup> Sche la procura publica resguarda l’inquisiziun sco cumpletta, decretescha ella in mandat penal u annunzia la terminaziun previsa en scrit a las partidas che han in domicil enconuschent e las communitgescha, sch’ella vul far l’accusaziun u sch’ella vul sistir la procedura. Il medem mument fixescha ella in termin per las partidas per far propostas da cumprova.
 
-<sup>1bis</sup> A las persunas donnegiadas cun domicil enconuschent, che n’èn anc betg vegnidas infurmadas davart lur dretgs, communitgescha la procura publica en scrit, ch’ella veglia decretar in mandat penal, far in’accusaziun u terminar la procedura tras ina sistida; la procura publica dat ad ellas in termin per sa constituir sco accusaders privats e per preschentar propostas da cumprova.[^236]
+<sup>1bis</sup> A las persunas donnegiadas cun domicil enconuschent, che n’èn anc betg vegnidas infurmadas davart lur dretgs, communitgescha la procura publica en scrit, ch’ella veglia decretar in mandat penal, far in’accusaziun u terminar la procedura tras ina sistida; la procura publica dat ad ellas in termin per sa constituir sco accusaders privats e per preschentar propostas da cumprova.[^237]
 
 <sup>2</sup> Propostas da cumprova po ella refusar mo, sch’i vegn pretendì tras talas da registrar las cumprovas davart fatgs ch’èn irrelevants, evidents, enconuschents a l’autoritad penala u gia cumprovads en moda giuridicamain suffizienta. La decisiun vegn decretada en scrit e sto vegnir motivada curtamain. Propostas da cumprova refusadas pon vegnir inoltradas danovamain en la procedura principala.
 
-<sup>3</sup> Communicaziuns tenor ils alineas 1 ed 1<sup>bis</sup> sco er decisiuns tenor l’alinea 2 n’èn betg contestablas.[^237]
+<sup>3</sup> Communicaziuns tenor ils alineas 1 ed 1<sup>bis</sup> sco er decisiuns tenor l’alinea 2 n’èn betg contestablas.[^238]
 
 ## 4. chapitel Sistida da la procedura ed accusaziun
 
@@ -3639,7 +3639,7 @@ La procura publica communitgescha la disposiziun da sistida:
 
 <sup>2</sup> Las partidas pon contestar la disposiziun da sistida entaifer 10 dis davant l’instanza da recurs.
 
-<sup>3</sup> Cunter ina decisiun da confiscaziun che vegn decretada en il rom da la disposiziun da sistida, poi vegnir fatg protesta. La procedura da protesta sa drizza tenor las disposiziuns davart il mandat penal. In’eventuala decisiun da la dretgira vegn decretada en furma d’in conclus u d’ina disposiziun.[^238]
+<sup>3</sup> Cunter ina decisiun da confiscaziun che vegn decretada en il rom da la disposiziun da sistida, poi vegnir fatg protesta. La procedura da protesta sa drizza tenor las disposiziuns davart il mandat penal. In’eventuala decisiun da la dretgira vegn decretada en furma d’in conclus u d’ina disposiziun.[^239]
 
 ###### Art. 323 Reavertura
 
@@ -3746,7 +3746,7 @@ La direcziun da la procedura examinescha, sche:
 
 <sup>1</sup> La direcziun da la procedura fixescha, tge cumprovas che vegnan registradas en la tractativa principala. Ella infurmescha las partidas davart la cumposiziun da la dretgira e communitgescha, tge cumprovas che vegnan registradas.
 
-<sup>2</sup> A medem temp fixescha ella in termin per las partidas per preschentar e per motivar propostas da cumprova; en quest connex renda ella attentas las partidas a l’obligaziun da surpigliar custs ed indemnisaziuns, sch’ellas preschentan ed argumenteschan memia tard las propostas da cumprova. Per l’accusader privat fixescha ella il medem termin per quantifitgar e per motivar ses plant civil.[^239]
+<sup>2</sup> A medem temp fixescha ella in termin per las partidas per preschentar e per motivar propostas da cumprova; en quest connex renda ella attentas las partidas a l’obligaziun da surpigliar custs ed indemnisaziuns, sch’ellas preschentan ed argumenteschan memia tard las propostas da cumprova. Per l’accusader privat fixescha ella il medem termin per quantifitgar e per motivar ses plant civil.[^240]
 
 <sup>3</sup> Sche la direcziun da la procedura refusescha propostas da cumprova, communitgescha ella quai a las partidas cun ina curta motivaziun. La refusaziun n’è betg contestabla, propostas da cumprova refusadas pon però vegnir preschentadas da nov en la tractativa principala.
 
@@ -3888,9 +3888,9 @@ Sin dumonda da la persuna inculpada u da la procura publica ubain d’uffizi po 
 Per la decisiun è cumpetenta:
 
 - a. fin a l’avertura da la tractativa principala: la direcziun da la procedura;
-- b. suenter l’avertura da la tractativa principala: la dretgira.[^240]
+- b. suenter l’avertura da la tractativa principala: la dretgira.[^241]
 
-<sup>1ter</sup> Sche la direcziun da la procedura refusa la dumonda da divider la tractativa principala en duas parts, communitgescha ella quai a las partidas cun ina curta motivaziun. La dumonda po vegnir fatga danovamain en la tractativa principala.[^241]
+<sup>1ter</sup> Sche la direcziun da la procedura refusa la dumonda da divider la tractativa principala en duas parts, communitgescha ella quai a las partidas cun ina curta motivaziun. La dumonda po vegnir fatga danovamain en la tractativa principala.[^242]
 
 <sup>2</sup> La decisiun davart la divisiun da la tractativa principala è incontestabla.
 
@@ -3924,7 +3924,7 @@ Suenter che la tractativa da cumprova è terminada, fan e motiveschan las partid
 
 - a. procura publica;
 - b. accusader privat;
-- c. terzas persunas ch’èn pertutgadas d’ina confiscaziun pretendida (art. 69–73 CP[^242]);
+- c. terzas persunas ch’èn pertutgadas d’ina confiscaziun pretendida (art. 69–73 CP[^243]);
 - d. persuna inculpada ubain sia defensiun.
 
 <sup>2</sup> Las partidas han il dretg da far in segund pledoyer.
@@ -3975,14 +3975,14 @@ Sche la persuna inculpada ha confessà ils fatgs durant la procedura preliminara
 
 - a. ina multa;
 - b. in chasti pecuniar da maximalmain 180 taxas per di;
-- c.[^243] …
+- c.[^244] …
 - d. in chasti da detenziun da maximalmain 6 mais.
 
-<sup>2</sup> Mintgin da quests chastis po vegnir cumbinà cun ina mesira tenor ils artitgels 66 e 67*e*–73 CP<sup>[^244]</sup>.<sup>[^245]</sup>
+<sup>2</sup> Mintgin da quests chastis po vegnir cumbinà cun ina mesira tenor ils artitgels 66 e 67*e*–73 CP<sup>[^245]</sup>.<sup>[^246]</sup>
 
 <sup>3</sup> Ils chastis tenor l’alinea 1 literas b–d pon vegnir cumbinads in cun l’auter, sch’il chasti total pronunzià correspunda ad in chasti da detenziun da maximalmain 6 mais. Ina cumbinaziun cun ina multa è adina pussaivla.
 
-###### Art. 352a[^246] Interrogaziun
+###### Art. 352a[^247] Interrogaziun
 
 Sch’igl è da spetgar ch’il mandat penal haja per consequenza in chasti da detenziun ch’è d’expiar, interroghescha la procura publica la persuna inculpada.
 
@@ -3998,7 +3998,7 @@ Il mandat penal cuntegna:
 - d. ils causals penals che vegnan ademplids tras quai;
 - e. la sancziun;
 - f. la menziun – motivada curtamain – da la revocaziun d’ina sancziun u d’ina relaschada cundiziunada;
-- f<sup>bis</sup>.[^247] il termin per stizzar in eventual profil dal DNA;
+- f<sup>bis</sup>.[^248] il termin per stizzar in eventual profil dal DNA;
 - g. l’obligaziun da surpigliar custs ed indemnisaziuns;
 - h. la designaziun d’objects e da valurs da facultad sequestrads che vegnan deliberads u confiscads;
 - i. il renviament a la pussaivladad da far protesta ed a las consequenzas d’ina protesta tralaschada;
@@ -4010,7 +4010,7 @@ Il mandat penal cuntegna:
 En la procedura da mandat penal po la procura publica decider davart pretensiuns civilas, sche quellas èn renconuschidas da la persuna inculpada u sche:
 
 - a. igl è pussaivel da las giuditgar senza registrar ulteriuras cumprovas; e
-- b. la valur en dispita na surpassa betg 30 000 francs.[^248]
+- b. la valur en dispita na surpassa betg 30 000 francs.[^249]
 
 <sup>3</sup> Il mandat penal vegn communitgà immediatamain en scrit a las persunas ed a las autoritads che han il dretg da far protesta.
 
@@ -4021,11 +4021,11 @@ En la procedura da mandat penal po la procura publica decider davart pretensiuns
 Cunter il mandat penal pon far protesta en scrit tar la procura publica entaifer 10 dis:
 
 - a. la persuna inculpada;
-- a<sup>bis</sup>.[^249] l’accusader privat;
+- a<sup>bis</sup>.[^250] l’accusader privat;
 - b. ulteriuras persunas pertutgadas;
 - c. sche previs, la procura publica superiura u generala da la Confederaziun u dal chantun pertutgà mintgamai en la procedura federala u chantunala.
 
-<sup>1bis</sup> L’accusader privat na po betg contestar in mandat penal areguard la sancziun pronunziada.[^250]
+<sup>1bis</sup> L’accusader privat na po betg contestar in mandat penal areguard la sancziun pronunziada.[^251]
 
 <sup>2</sup> Las protestas ston vegnir motivadas, cun excepziun da la protesta da la persuna inculpada.
 
@@ -4164,9 +4164,9 @@ La dretgira decida libramain, sche:
 
 <sup>4</sup> Ella dat a las persunas ed a las autoritads pertutgadas la pussaivladad da s’exprimer davart la decisiun previsa e da far pretensiuns.
 
-<sup>5</sup> Per la procedura davant la dretgira (art. 363 al. 1) valan dal rest analogamain las disposiziuns davart la procedura principala d’emprima instanza; per la procedura en scrit vegn applitgà analogamain l’artitgel 390.[^251]
+<sup>5</sup> Per la procedura davant la dretgira (art. 363 al. 1) valan dal rest analogamain las disposiziuns davart la procedura principala d’emprima instanza; per la procedura en scrit vegn applitgà analogamain l’artitgel 390.[^252]
 
-###### Art. 364a[^252] Arrest da segirezza en vista ad ina decisiun independenta posteriura da la dretgira
+###### Art. 364a[^253] Arrest da segirezza en vista ad ina decisiun independenta posteriura da la dretgira
 
 <sup>1</sup>
 
@@ -4182,7 +4182,7 @@ L’autoritad ch’è responsabla per introducir la procedura per pronunziar ina
 
 <sup>3</sup> L’autoritad cumpetenta inoltrescha uschè svelt sco pussaivel las actas correspundentas e sia proposta a la dretgira ch’è cumpetenta per la decisiun independenta posteriura.
 
-###### Art. 364b[^253] Arrest da segirezza durant la procedura giudiziala
+###### Art. 364b[^254] Arrest da segirezza durant la procedura giudiziala
 
 <sup>1</sup> La direcziun da la procedura po laschar arrestar la persuna sentenziada sut las premissas da l’artitgel 364*a* alinea 1.
 
@@ -4198,7 +4198,7 @@ L’autoritad ch’è responsabla per introducir la procedura per pronunziar ina
 
 <sup>2</sup> Ella pronunzia sia sentenzia en scrit e la motivescha curtamain. Sch’ina tractativa ha gì lieu, communitgescha ella immediatamain sia decisiun a bucca.
 
-<sup>3</sup> La decisiun da la dretgira po vegnir contestada cun appellaziun.[^254]
+<sup>3</sup> La decisiun da la dretgira po vegnir contestada cun appellaziun.[^255]
 
 ## 4. chapitel Procedura contumaziala
 
@@ -4269,7 +4269,7 @@ Ina procedura contumaziala po mo avair lieu, sche:
 
 ###### Art. 372 Premissas e cumpetenza
 
-<sup>1</sup> Sch’ina cauziun preventiva tenor l’artitgel 66 CP[^255] na po betg vegnir ordinada cunter ina persuna inculpada en il rom da la procedura penala, ha lieu ina procedura independenta.
+<sup>1</sup> Sch’ina cauziun preventiva tenor l’artitgel 66 CP[^256] na po betg vegnir ordinada cunter ina persuna inculpada en il rom da la procedura penala, ha lieu ina procedura independenta.
 
 <sup>2</sup> Sche la persuna inculpada è arrestada pervia dal privel da repeter u da commetter in malfatg, na vegn betg ordinada ina cauziun preventiva.
 
@@ -4277,7 +4277,7 @@ Ina procedura contumaziala po mo avair lieu, sche:
 
 ###### Art. 373 Procedura
 
-<sup>1</sup> La procura publica interroghescha las persunas participadas e transmetta silsuenter las actas a la dretgira da mesiras repressivas. Quella ordinescha las mesiras numnadas en l’artitgel 66 CP[^256]. Cunter l’ordinaziun da l’arrest po la persuna pertutgada far recurs tar l’instanza da recurs.
+<sup>1</sup> La procura publica interroghescha las persunas participadas e transmetta silsuenter las actas a la dretgira da mesiras repressivas. Quella ordinescha las mesiras numnadas en l’artitgel 66 CP[^257]. Cunter l’ordinaziun da l’arrest po la persuna pertutgada far recurs tar l’instanza da recurs.
 
 <sup>2</sup> La persuna smanatschada ha ils medems dretgs sco l’accusader privat. En cas motivads po ella vegnir obligada da prestar ina cauziun per ils custs da la procedura e per indemnisaziuns.
 
@@ -4291,7 +4291,7 @@ Ina procedura contumaziala po mo avair lieu, sche:
 
 ###### Art. 374 Premissas e procedura
 
-<sup>1</sup> Sch’ina persuna inculpada è penalmain irresponsabla e sche l’applicaziun dals artitgels 19 alinea 4 u 263 CP[^257] na vegn betg en dumonda, pretenda la procura publica en scrit da la dretgira d’emprima instanza ch’ella prendia ina mesira tenor ils artitgels 59–61, 63, 64, 67, 67*b* u 67*e* CP, senza ch’ella mettia l’emprim ad acta la procedura pervia d’irresponsabladad penala.[^258]
+<sup>1</sup> Sch’ina persuna inculpada è penalmain irresponsabla e sche l’applicaziun dals artitgels 19 alinea 4 u 263 CP[^258] na vegn betg en dumonda, pretenda la procura publica en scrit da la dretgira d’emprima instanza ch’ella prendia ina mesira tenor ils artitgels 59–61, 63, 64, 67, 67*b* u 67*e* CP, senza ch’ella mettia l’emprim ad acta la procedura pervia d’irresponsabladad penala.[^259]
 
 <sup>2</sup>
 
@@ -4326,7 +4326,7 @@ Ina procedura da confiscaziun independenta vegn exequida, sch’i sto vegnir dec
 
 <sup>3</sup> Sche las premissas n’èn betg ademplidas, dispona ella da metter ad acta la procedura e da restituir ils objects u las valurs da facultad a la persuna autorisada.
 
-<sup>4</sup> La procedura da protesta sa drizza tenor las disposiziuns davart il mandat penal. In’eventuala decisiun da la dretgira vegn decretada en furma d’ina sentenzia.[^259] La decisiun da la dretgira po vegnir contestada cun appellaziun.[^260]
+<sup>4</sup> La procedura da protesta sa drizza tenor las disposiziuns davart il mandat penal. In’eventuala decisiun da la dretgira vegn decretada en furma d’ina sentenzia.[^260] La decisiun da la dretgira po vegnir contestada cun appellaziun.[^261]
 
 ###### Art. 378 Utilisaziun a favur da la persuna donnegiada
 
@@ -4352,9 +4352,9 @@ Cunter ina decisiun che questa lescha declera sco definitiva u incontestabla n�
 
 <sup>3</sup> Els reglan, tge autoritads che pon prender meds legals en la procedura penala per surpassaments.
 
-<sup>4</sup> …[^261]
+<sup>4</sup> …[^262]
 
-###### Art. 381a[^262] Legitimaziun da las autoritads federalas
+###### Art. 381a[^263] Legitimaziun da las autoritads federalas
 
 Las autoritads federalas pon recurrer cunter decisiuns chantunalas, sch’il dretg federal prevesa che las decisiuns vegnian communitgadas ad ellas.
 
@@ -4364,7 +4364,7 @@ Las autoritads federalas pon recurrer cunter decisiuns chantunalas, sch’il dre
 
 <sup>2</sup> L’accusader privat na po betg contestar ina decisiun areguard la sancziun pronunziada.
 
-<sup>3</sup> Suenter la mort da la persuna inculpada u sentenziada ubain da l’accusader privat pon ils confamigliars prender in med legal en il senn da l’artitgel 110 alinea 1 CP[^263] tenor l’urden da la successiun d’ierta ubain cuntinuar cun la procedura da meds legals, uschenavant che lur interess legitims èn pertutgads.
+<sup>3</sup> Suenter la mort da la persuna inculpada u sentenziada ubain da l’accusader privat pon ils confamigliars prender in med legal en il senn da l’artitgel 110 alinea 1 CP[^264] tenor l’urden da la successiun d’ierta ubain cuntinuar cun la procedura da meds legals, uschenavant che lur interess legitims èn pertutgads.
 
 ###### Art. 383 Prestaziun da cauziun
 
@@ -4411,7 +4411,7 @@ Tgi che ha prendì in med legal po retrair quel:
 
 Ils meds legals n’han nagin effect suspensiv; resalvadas restan disposiziuns divergentas da questa lescha u ordinaziuns da la direcziun da la procedura da l’instanza da recurs.
 
-###### Art. 388 Cumpetenza da la direcziun da la procedura per mesiras proceduralas e preventivas sco er per decisiuns da betg entrar en chaussa[^264]
+###### Art. 388 Cumpetenza da la direcziun da la procedura per mesiras proceduralas e preventivas sco er per decisiuns da betg entrar en chaussa[^265]
 
 <sup>1</sup>
 
@@ -4427,7 +4427,7 @@ Ella decida da betg entrar en:
 
 - a. meds legals evidentamain inadmissibels;
 - b. meds legals che na cuntegnan evidentamain betg ina motivaziun suffizienta;
-- c. meds legals querulatorics u giuridicamain abusivs.[^265]
+- c. meds legals querulatorics u giuridicamain abusivs.[^266]
 
 ###### Art. 389 Cumplettaziun da cumprovas
 
@@ -4489,7 +4489,7 @@ Il recurs è admissibel cunter:
 
 - a. las disposiziuns ed ils acts processuals da la polizia, da la procura publica e da las autoritads penalas per surpassaments;
 - b. las disposiziuns ed ils conclus sco er ils acts processuals da las dretgiras d’emprima instanza, cun excepziun da decisiuns proceduralas;
-- c.[^266] las decisiuns da la dretgira da mesiras repressivas, uschenavant ch’ellas na valan, tenor questa lescha, betg sco definitivas.
+- c.[^267] las decisiuns da la dretgira da mesiras repressivas, uschenavant ch’ellas na valan, tenor questa lescha, betg sco definitivas.
 
 <sup>2</sup>
 
@@ -4529,7 +4529,7 @@ Sch’ina dretgira colleghiala è l’instanza da recurs, giuditgescha la direcz
 
 <sup>4</sup> Sch’ella constatescha ina snegaziun da dretg u ina retardada da dretg, po ella dar directivas a l’autoritad respectiva e fixar termins per observar quellas.
 
-<sup>5</sup> L’instanza da recurs decida entaifer 6 mais.[^267]
+<sup>5</sup> L’instanza da recurs decida entaifer 6 mais.[^268]
 
 ## 3. chapitel Appellaziun
 
@@ -4537,7 +4537,7 @@ Sch’ina dretgira colleghiala è l’instanza da recurs, giuditgescha la direcz
 
 ###### Art. 398 Admissibladad e motivs d’appellaziun
 
-<sup>1</sup> L’appellaziun è admissibla cunter sentenzias da dretgiras d’emprima instanza, cun las qualas la procedura è vegnida terminada per part u dal tuttafatg, sco er cunter decisiuns posteriuras independentas da la dretgira e cunter decisiuns da confiscaziun independentas.[^268]
+<sup>1</sup> L’appellaziun è admissibla cunter sentenzias da dretgiras d’emprima instanza, cun las qualas la procedura è vegnida terminada per part u dal tuttafatg, sco er cunter decisiuns posteriuras independentas da la dretgira e cunter decisiuns da confiscaziun independentas.[^269]
 
 <sup>2</sup> La dretgira d’appellaziun po examinar en moda cumplessiva tut ils aspects contestads da la sentenzia.
 
@@ -4653,7 +4653,7 @@ La dretgira d’appellaziun po tractar l’appellaziun en ina procedura en scrit
 - b. l’aspect civil è vegnì contestà;
 - c. surpassaments èn cuntegnids en la sentenzia d’emprima instanza e l’appellaziun na pretenda betg ina sentenzia da culpabilitad pervia d’in delict u pervia d’in crim;
 - d. l’obligaziun da surpigliar custs ed indemnisaziuns sco er l’obligaziun da reparar il donn èn vegnidas contestadas;
-- e. mesiras en il senn dals artitgels 66–73 CP[^269] èn vegnidas contestadas.
+- e. mesiras en il senn dals artitgels 66–73 CP[^270] èn vegnidas contestadas.
 
 <sup>2</sup>
 
@@ -4686,7 +4686,7 @@ L’appellaziun u l’appellaziun adesiva vala sco retratga, sche la partida che
 
 <sup>1</sup> Sche la dretgira d’appellaziun entra en l’appellaziun, pronunzia ella ina nova sentenzia che remplazza la sentenzia d’emprima instanza.
 
-<sup>2</sup> La dretgira d’appellaziun decida entaifer 12 mais.[^270]
+<sup>2</sup> La dretgira d’appellaziun decida entaifer 12 mais.[^271]
 
 ###### Art. 409 Annullaziun e refusaziun
 
@@ -4710,9 +4710,9 @@ Tgi ch’è engrevgià tras ina sentenzia legalmain valaivla, tras in mandat pen
 
 <sup>2</sup>
 
-La revisiun pervia da la violaziun da la Convenziun dals 4 da november 1950[^271] per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) po vegnir pretendida, sche:
+La revisiun pervia da la violaziun da la Convenziun dals 4 da november 1950[^272] per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) po vegnir pretendida, sche:
 
-- a.[^272] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
+- a.[^273] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
@@ -4829,7 +4829,7 @@ Spesas èn particularmain:
 
 <sup>1</sup> Ils custs da procedura vegnan surpigliads da la Confederaziun u dal chantun che ha manà la procedura; disposiziuns divergentas da questa lescha restan resalvadas.
 
-<sup>2</sup> e <sup>3</sup> ...[^273]
+<sup>2 e <sup>3</sup></sup> ...[^274]
 
 ###### Art. 424 Calculaziun e taxas
 
@@ -4906,13 +4906,13 @@ Sch’ina partida che ha fatg recurs obtegna ina decisiun pli favuraivla per ell
 
 Sche la persuna inculpada vegn acquittada per part u dal tuttafatg u sche la procedura cunter ella vegn messa ad acta, ha ella il dretg:
 
-- a.[^274] d’ina indemnisaziun fixada tenor la tariffa d’advocats per ils custs impundids per ademplir adequatamain ses dretgs processuals; en connex cun la tariffa d’advocats na vegni betg differenzià tranter l’indemnisaziun concedida ed ils onuraris per la defensiun privata;
+- a.[^275] d’ina indemnisaziun fixada tenor la tariffa d’advocats per ils custs impundids per ademplir adequatamain ses dretgs processuals; en connex cun la tariffa d’advocats na vegni betg differenzià tranter l’indemnisaziun concedida ed ils onuraris per la defensiun privata;
 - b. d’ina indemnisaziun da las perditas economicas ch’èn resultadas ad ella pervia da sia participaziun necessaria a la procedura penala;
 - c. d’ina reparaziun per violaziuns spezialmain grevas da sias relaziuns persunalas, cunzunt en cas da privaziun da la libertad.
 
 <sup>2</sup> L’autoritad penala examinescha d’uffizi il dretg. Ella po envidar la persuna inculpada da quantifitgar e da cumprovar sias pretensiuns.
 
-<sup>3</sup> Sche la persuna inculpada ha incumbensà in defensur privat cun sia defensiun, ha sulettamain il defensur il dretg d’ina indemnisaziun tenor l’alinea 1 litera a, sut la resalva da la facturaziun cun ses client. Cunter la decisiun d’indemnisaziun po il defensur prender il med legal ch’è admissibel cunter la decisiun finala.[^275]
+<sup>3</sup> Sche la persuna inculpada ha incumbensà in defensur privat cun sia defensiun, ha sulettamain il defensur il dretg d’ina indemnisaziun tenor l’alinea 1 litera a, sut la resalva da la facturaziun cun ses client. Cunter la decisiun d’indemnisaziun po il defensur prender il med legal ch’è admissibel cunter la decisiun finala.[^276]
 
 ###### Art. 430 Reducziun u refusaziun da l’indemnisaziun u da la reparaziun
 
@@ -4926,7 +4926,7 @@ L’autoritad penala po reducir u refusar l’indemnisaziun u la reparaziun, sch
 
 <sup>2</sup> En la procedura da meds legals pon ultra da quai vegnir reducidas indemnisaziuns e reparaziuns, sche las premissas da l’artitgel 428 alinea 2 èn ademplidas.
 
-###### Art. 431 Indemnisaziun e reparaziun pervia da mesiras repressivas applitgadas illegalmain e pervia d’in arrest da durada excessiva[^276]
+###### Art. 431 Indemnisaziun e reparaziun pervia da mesiras repressivas applitgadas illegalmain e pervia d’in arrest da durada excessiva[^277]
 
 <sup>1</sup> Sch’i èn vegnidas applitgadas illegalmain mesiras repressivas envers la persuna inculpada, la consegna l’autoritad penala ina indemnisaziun ed ina reparaziun adequata.
 
@@ -5012,7 +5012,7 @@ Sentenzias ed autras decisiuns che mainan a fin la procedura, cunter las qualas 
 
 ###### Art. 439 Execuziun da chastis e da mesiras
 
-<sup>1</sup> La Confederaziun ed ils chantuns determineschan las autoritads ch’èn cumpetentas per l’execuziun da chastis e da mesiras sco er da la procedura correspundenta; regulaziuns spezialas en questa lescha ed en il CP[^277] restan resalvadas.
+<sup>1</sup> La Confederaziun ed ils chantuns determineschan las autoritads ch’èn cumpetentas per l’execuziun da chastis e da mesiras sco er da la procedura correspundenta; regulaziuns spezialas en questa lescha ed en il CP[^278] restan resalvadas.
 
 <sup>2</sup> L’autoritad executiva decretescha in cumond d’execuziun.
 
@@ -5028,7 +5028,7 @@ Chastis e mesiras da detenziun cun vigur legala ston vegnir exequids immediatama
 
 ###### Art. 440 Arrest da segirezza
 
-<sup>1</sup> Per segirar l’execuziun dal chasti u da la mesira po l’autoritad executiva metter la persuna sentenziada en arrest da segirezza, sch’ina da las premissas tenor l’artitgel 439 alinea 3 è ademplida.[^278]
+<sup>1</sup> Per segirar l’execuziun dal chasti u da la mesira po l’autoritad executiva metter la persuna sentenziada en arrest da segirezza, sch’ina da las premissas tenor l’artitgel 439 alinea 3 è ademplida.[^279]
 
 <sup>2</sup>
 
@@ -5037,9 +5037,9 @@ Ella suttametta il cas entaifer 5 dis dapi l’arrestaziun:
 - a. a la dretgira che ha pronunzià il chasti u la mesira che sto vegnir exequida;
 - b. en cas da mandats penals a la dretgira da mesiras repressivas al lieu da la procura publica che ha decretà il mandat penal.
 
-<sup>3</sup> La dretgira decida, sche la persuna sentenziada resta arrestada fin al cumenzament dal chasti u da la mesira.[^279]
+<sup>3</sup> La dretgira decida, sche la persuna sentenziada resta arrestada fin al cumenzament dal chasti u da la mesira.[^280]
 
-<sup>4</sup> Per dumondas da vegnir relaschà da l’arrest è cumpetenta la dretgira che ha ordinà l’arrest da segirezza.[^280]
+<sup>4</sup> Per dumondas da vegnir relaschà da l’arrest è cumpetenta la dretgira che ha ordinà l’arrest da segirezza.[^281]
 
 ###### Art. 441 Surannaziun da l’execuziun
 
@@ -5053,7 +5053,7 @@ Ella suttametta il cas entaifer 5 dis dapi l’arrestaziun:
 
 ###### Art. 442 Execuziun da decisiuns davart ils custs da procedura e davart ulteriuras prestaziuns finanzialas
 
-<sup>1</sup> Custs da procedura, chastis pecuniars, multas ed ulteriuras prestaziuns finanzialas che ston vegnir furnidas en connex cun ina procedura penala vegnan incassadas tenor las disposiziuns da la LSC[^281].
+<sup>1</sup> Custs da procedura, chastis pecuniars, multas ed ulteriuras prestaziuns finanzialas che ston vegnir furnidas en connex cun ina procedura penala vegnan incassadas tenor las disposiziuns da la LSC[^282].
 
 <sup>2</sup> Pretensiuns che resultan da custs da procedura suranneschan 10 onns suenter l’entrada en vigur da la decisiun da custs. Il tschains da retard importa 5 pertschient.
 
@@ -5063,7 +5063,7 @@ Ella suttametta il cas entaifer 5 dis dapi l’arrestaziun:
 
 ###### Art. 443 Execuziun da las sentenzias penalas davart l’aspect civil
 
-Uschenavant che la sentenzia pertutga pretensiuns civilas, vegn ella exequida tenor il dretg da procedura civila che vala al lieu da l’execuziun sco er tenor la LSC[^282].
+Uschenavant che la sentenzia pertutga pretensiuns civilas, vegn ella exequida tenor il dretg da procedura civila che vala al lieu da l’execuziun sco er tenor la LSC[^283].
 
 ###### Art. 444 Publicaziuns uffizialas
 
@@ -5147,7 +5147,7 @@ Per protestas cunter mandats penals vala l’artitgel 453 confurm al senn.
 
 Proceduras da plant penal privatas tenor il dretg chantunal vertent, ch’èn pendentas tar ina dretgira d’emprima instanza il mument da l’entrada en vigur da questa lescha, vegnan cuntinuadas tenor il dretg vertent tras la dretgira ch’è stada cumpetenta fin ussa, fin che la procedura d’emprima instanza è terminada.
 
-### 5. secziun[^283] Disposiziun transitorica da la midada dals 28 da settember 2012
+### 5. secziun[^284] Disposiziun transitorica da la midada dals 28 da settember 2012
 
 ###### Art. 456a
 
@@ -5161,7 +5161,7 @@ En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 20
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2011[^284]
+Entrada en vigur: 1. da schaner 2011[^285]
 
 Agiunta 1
 
@@ -5173,14 +5173,14 @@ I
 
 Las leschas federalas qua sutvart vegnan abolidas:
 
-- 1. Lescha federala dals 15 da zercladur 1934[^285] davart la procedura penala
-- 2. Lescha federala dals 20 da zercladur 2003[^286] davart l’investigaziun secreta
+- 1. Lescha federala dals 15 da zercladur 1934[^286] davart la procedura penala
+- 2. Lescha federala dals 20 da zercladur 2003[^287] davart l’investigaziun secreta
 
 II
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-…[^287]
+…[^288]
 
 Agiunta 2
 
@@ -5188,9 +5188,9 @@ Agiunta 2
 
 # Disposiziuns da coordinaziun
 
-## 1. Coordinaziun da l’artitgel 305 alinea 2 litera b dal Cudesch da procedura penala svizzer cun la nova Lescha federala davart l’agid a victimas da delicts[^288]
+## 1. Coordinaziun da l’artitgel 305 alinea 2 litera b dal Cudesch da procedura penala svizzer cun la nova Lescha federala davart l’agid a victimas da delicts[^289]
 
-Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007[^289] davart l’agid a victimas da delicts (nova LAVi) u sch’il Cudesch da procedura penala svizzer dals 5 d’october 2007 (CPP) entra en vigur sco emprim, vegn midà l’artitgel 305 alinea 2 litera b CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
+Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007[^290] davart l’agid a victimas da delicts (nova LAVi) u sch’il Cudesch da procedura penala svizzer dals 5 d’october 2007 (CPP) entra en vigur sco emprim, vegn midà l’artitgel 305 alinea 2 litera b CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
 
 …
 
@@ -5198,7 +5198,7 @@ Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007[^28
 
 Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco emprim, daventa obsoleta la cifra 9 da l’agiunta 1 dal CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la nova LAVi vegn midada tenor la cifra 10 da l’agiunta 1 dal CPP.
 
-## 3. Coordinaziun da la Procedura penala militara dals 23 da mars 1979<sup>[^290]</sup> (agiunta 1 cifra 12) cun la nova LAVi
+## 3. Coordinaziun da la Procedura penala militara dals 23 da mars 1979<sup>[^291]</sup> (agiunta 1 cifra 12) cun la nova LAVi
 
 Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco emprim, vegnan midads ils artitgels 84a, 104 alinea 3 e 118 alinea 2 tenor la cifra 12 da l’agiunta 1 dal CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
 
@@ -5368,129 +5368,130 @@ Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco e
 [^162]: SR 732.1
 [^163]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^164]: SR 812.121
-[^165]: SR 814.01
-[^166]: SR 946.202
-[^167]: Integrà tras l’art. 34 cifra 2 da la LF dals 17 da zer. 2011 per promover il sport (AS 2012 3953; BBl 2009 8189). Versiun tenor la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^168]: SR 415.0
-[^169]: Integrà tras la cifra II 4 da la LF dals 28 da sett. 2012 (AS 2013 1103; BBl 2011 6873). Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 da las infrastructuras da finanzas, en vigur dapi il 1. da schan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^170]: SR 958.1
-[^171]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^172]: SR 514.54
-[^173]: Integrà tras la cifra 1 da l’agiunta dal COF dals 29 da sett. 2017 (Convenziun Medicrime), en vigur dapi il 1. da schan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^174]: SR 812.21
-[^175]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^176]: SR 935.51
-[^177]: Integrà tras la cifra II 3 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 (AS 2021 360; BBl 2018 6427).
-[^178]: SR 121
-[^179]: SR 322.1
-[^180]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^165]: Versiun tenor la cifra II da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^166]: SR 814.01
+[^167]: SR 946.202
+[^168]: Integrà tras l’art. 34 cifra 2 da la LF dals 17 da zer. 2011 per promover il sport (AS 2012 3953; BBl 2009 8189). Versiun tenor la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^169]: SR 415.0
+[^170]: Integrà tras la cifra II 4 da la LF dals 28 da sett. 2012 (AS 2013 1103; BBl 2011 6873). Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 da las infrastructuras da finanzas, en vigur dapi il 1. da schan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^171]: SR 958.1
+[^172]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^173]: SR 514.54
+[^174]: Integrà tras la cifra 1 da l’agiunta dal COF dals 29 da sett. 2017 (Convenziun Medicrime), en vigur dapi il 1. da schan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^175]: SR 812.21
+[^176]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^177]: SR 935.51
+[^178]: Integrà tras la cifra II 3 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 (AS 2021 360; BBl 2018 6427).
+[^179]: SR 121
+[^180]: SR 322.1
 [^181]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
 [^182]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^183]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^183]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
 [^184]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
 [^185]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
 [^186]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
 [^187]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
 [^188]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^189]: Versiun tenor la cifra 2 da l’agiunta 2 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468, BBl 2019 6697).
-[^190]: SR 780.1
-[^191]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^192]: SR 780.1
-[^193]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^189]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^190]: Versiun tenor la cifra 2 da l’agiunta 2 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468, BBl 2019 6697).
+[^191]: SR 780.1
+[^192]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^193]: SR 780.1
 [^194]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^195]: SR 780.1
-[^196]: Integrà tras la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas (AS 2010 3267; BBl 2008 8125). Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^197]: Versiun tenor la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^198]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^199]: Oriundamain avant l’art. 286.
-[^200]: Integrà tras la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^201]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 16 da zer. 2023 davart la revisiun dal dretg penal sexual, en vigur dapi il 1. da fan. 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^202]: SR 311.0
-[^203]: Versiun tenor la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^204]: SR 142.20
-[^205]: SR 211.221.31
-[^206]: Versiun tenor la cifra II da la LF dals 16 da mars 2012, en vigur dapi il 1. da favr. 2013 (AS 2013 295; BBl 2011 5905).
-[^207]: SR 514.51
-[^208]: SR 732.1
-[^209]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^210]: SR 812.121
-[^211]: SR 946.202
-[^212]: Integrà tras l’art. 34 cifra 2 da la LF dals 17 da zer. 2011 per promover il sport (AS 2012 3953; BBl 2009 8189). Versiun tenor la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^213]: SR 415.0
-[^214]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
-[^215]: SR 514.54
-[^216]: Integrà tras la cifra 1 da l’agiunta dal COF dals 29 da sett. 2017 (Convenziun Medicrime), en vigur dapi il 1. da schan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^217]: SR 812.21
-[^218]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^219]: SR 935.51
-[^220]: Integrà tras la cifra II 3 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 (AS 2021 360; BBl 2018 6427).
-[^221]: SR 121
-[^222]: SR 322.1
-[^223]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^195]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^196]: SR 780.1
+[^197]: Integrà tras la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas (AS 2010 3267; BBl 2008 8125). Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^198]: Versiun tenor la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^199]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^200]: Oriundamain avant l’art. 286.
+[^201]: Integrà tras la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^202]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 16 da zer. 2023 davart la revisiun dal dretg penal sexual, en vigur dapi il 1. da fan. 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^203]: SR 311.0
+[^204]: Versiun tenor la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^205]: SR 142.20
+[^206]: SR 211.221.31
+[^207]: Versiun tenor la cifra II da la LF dals 16 da mars 2012, en vigur dapi il 1. da favr. 2013 (AS 2013 295; BBl 2011 5905).
+[^208]: SR 514.51
+[^209]: SR 732.1
+[^210]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^211]: SR 812.121
+[^212]: SR 946.202
+[^213]: Integrà tras l’art. 34 cifra 2 da la LF dals 17 da zer. 2011 per promover il sport (AS 2012 3953; BBl 2009 8189). Versiun tenor la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^214]: SR 415.0
+[^215]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683).
+[^216]: SR 514.54
+[^217]: Integrà tras la cifra 1 da l’agiunta dal COF dals 29 da sett. 2017 (Convenziun Medicrime), en vigur dapi il 1. da schan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^218]: SR 812.21
+[^219]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^220]: SR 935.51
+[^221]: Integrà tras la cifra II 3 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 (AS 2021 360; BBl 2018 6427).
+[^222]: SR 121
+[^223]: SR 322.1
 [^224]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^225]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^226]: SR 311.0
-[^227]: SR 812.121
-[^228]: Integrà tras la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
-[^229]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^225]: Versiun tenor la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
+[^226]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^227]: SR 311.0
+[^228]: SR 812.121
+[^229]: Integrà tras la cifra I da la LF dals 14 da dec. 2012 davart la retschertga e l’investigaziun secreta, en vigur dapi il 1. da matg 2013 (AS 2013 1051; BBl 2012 5591 5609).
 [^230]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^231]: Versiun tenor la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^232]: Versiun tenor la cifra I 3 da la LF dals 26 da sett. 2014 davart il dretg da la victima da survegnir infurmaziuns, en vigur dapi il 1. da schan. 2016 (AS 2015 1623; BBl 2014 889 913).
+[^231]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^232]: Versiun tenor la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^233]: Versiun tenor la cifra I 3 da la LF dals 26 da sett. 2014 davart il dretg da la victima da survegnir infurmaziuns, en vigur dapi il 1. da schan. 2016 (AS 2015 1623; BBl 2014 889 913).
-[^234]: Integrà tras la cifra I 3 da la LF dals 26 da sett. 2014 davart il dretg da la victima da survegnir infurmaziuns, en vigur dapi il 1. da schan. 2016 (AS 2015 1623; BBl 2014 889 913).
-[^235]: SR 311.0
-[^236]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^237]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^238]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^239]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^240]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^234]: Versiun tenor la cifra I 3 da la LF dals 26 da sett. 2014 davart il dretg da la victima da survegnir infurmaziuns, en vigur dapi il 1. da schan. 2016 (AS 2015 1623; BBl 2014 889 913).
+[^235]: Integrà tras la cifra I 3 da la LF dals 26 da sett. 2014 davart il dretg da la victima da survegnir infurmaziuns, en vigur dapi il 1. da schan. 2016 (AS 2015 1623; BBl 2014 889 913).
+[^236]: SR 311.0
+[^237]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^238]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^239]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^240]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^241]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^242]: SR 311.0
-[^243]: Abolì tras la cifra 3 da l’agiunta da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), cun effect dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^244]: SR 311.0
-[^245]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^246]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^247]: Integrà tras la cifra 2 da l’agiunta 1 da la LF dals 17 da dec. 2021, en vigur dapi il 1. d’avust 2023 (AS 2023 309; BBl 2021 44).
-[^248]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^249]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^242]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^243]: SR 311.0
+[^244]: Abolì tras la cifra 3 da l’agiunta da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), cun effect dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^245]: SR 311.0
+[^246]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^247]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^248]: Integrà tras la cifra 2 da l’agiunta 1 da la LF dals 17 da dec. 2021, en vigur dapi il 1. d’avust 2023 (AS 2023 309; BBl 2021 44).
+[^249]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^250]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^251]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^252]: Integrà tras la cifra I da la LF dals 25 da sett. 2020 (arrest da segirezza en proceduras independentas posteriuras), en vigur dapi il 1. da mars 2021 (AS 2021 75; BBl 2019 6697).
+[^252]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^253]: Integrà tras la cifra I da la LF dals 25 da sett. 2020 (arrest da segirezza en proceduras independentas posteriuras), en vigur dapi il 1. da mars 2021 (AS 2021 75; BBl 2019 6697).
-[^254]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^255]: SR 311.0
+[^254]: Integrà tras la cifra I da la LF dals 25 da sett. 2020 (arrest da segirezza en proceduras independentas posteriuras), en vigur dapi il 1. da mars 2021 (AS 2021 75; BBl 2019 6697).
+[^255]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^256]: SR 311.0
 [^257]: SR 311.0
-[^258]: Versiun tenor la cifra I 1 da l’agiunta da la LF dals 13 da dec. 2013 davart il scumond d’activitad e davart il scumond da contact e d’areal, en vigur dapi il 1. da schan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^259]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^260]: Integrà la terza frasa tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^261]: Abolì tras la cifra I da la LF dals 17 da zer. 2022, cun effect dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^262]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^263]: SR 311.0
-[^264]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^265]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^266]: Versiun tenor la cifra I 3 da la LF dals 16 da zer. 2023 davart la revisiun dal dretg penal sexual, en vigur dapi il 1. da fan. 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^267]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^268]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^269]: SR 311.0
-[^270]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^271]: SR 0.101
-[^272]: Versiun tenor la cifra 3 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 (AS 2022 289; BBl 2021 300, 889).
-[^273]: Abolì tras la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, cun effect dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^274]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^275]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^276]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^277]: SR 311.0
-[^278]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^258]: SR 311.0
+[^259]: Versiun tenor la cifra I 1 da l’agiunta da la LF dals 13 da dec. 2013 davart il scumond d’activitad e davart il scumond da contact e d’areal, en vigur dapi il 1. da schan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^260]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^261]: Integrà la terza frasa tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^262]: Abolì tras la cifra I da la LF dals 17 da zer. 2022, cun effect dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^263]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^264]: SR 311.0
+[^265]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^266]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^267]: Versiun tenor la cifra I 3 da la LF dals 16 da zer. 2023 davart la revisiun dal dretg penal sexual, en vigur dapi il 1. da fan. 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^268]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^269]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^270]: SR 311.0
+[^271]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^272]: SR 0.101
+[^273]: Versiun tenor la cifra 3 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 (AS 2022 289; BBl 2021 300, 889).
+[^274]: Abolì tras la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, cun effect dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^275]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^276]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^277]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^278]: SR 311.0
 [^279]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^280]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
-[^281]: SR 281.1
+[^280]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^281]: Integrà tras la cifra I da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
 [^282]: SR 281.1
-[^283]: Integrà tras la cifra I 2 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^284]: COCF dals 31 da mars 2010.
-[^285]: [BS 3 303; AS 1971 777 cifra III 4; 1974 1857 agiunta cifra 2; 1978 688 art. 88 cifra 4; 1979 1170; 1992 288 agiunta cifra 15, 2465 agiunta cifra 2; 1993 1993; 1997 2465 agiunta cifra 7; 2000 505 cifra I 3, 2719 cifra II 3, 2725 cifra II; 2001 118 cifra I 3, 3071 cifra II 1, 3096 agiunta cifra 2, 3308; 2003 2133 agiunta cifra 9; 2004 1633 cifra I 4; 2005 5685 agiunta cifra 19; 2006 1205 agiunta cifra 10; 2007 6087; 2008 1607 agiunta cifra 1, 4989 agiunta 1 cifra 6, 5463 agiunta cifra 3; 2009 6605 agiunta cifra II 3]
-[^286]: [AS 2004 1409; 2006 2197 agiunta cifra 29; 2007 5437 agiunta cifra II 6; 2006 5437 art. 2 cifra 2. AS 2010 1881 agiunta 1 cifra I 2]
-[^287]: Las midadas pon vegnir consultadas sut AS 2010 1881.
-[^288]: La nova LAVi è entrada en vigur il 1. da schan. 2009.
-[^289]: SR 312.5
-[^290]: SR 322.1
+[^283]: SR 281.1
+[^284]: Integrà tras la cifra I 2 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^285]: COCF dals 31 da mars 2010.
+[^286]: [BS 3 303; AS 1971 777 cifra III 4; 1974 1857 agiunta cifra 2; 1978 688 art. 88 cifra 4; 1979 1170; 1992 288 agiunta cifra 15, 2465 agiunta cifra 2; 1993 1993; 1997 2465 agiunta cifra 7; 2000 505 cifra I 3, 2719 cifra II 3, 2725 cifra II; 2001 118 cifra I 3, 3071 cifra II 1, 3096 agiunta cifra 2, 3308; 2003 2133 agiunta cifra 9; 2004 1633 cifra I 4; 2005 5685 agiunta cifra 19; 2006 1205 agiunta cifra 10; 2007 6087; 2008 1607 agiunta cifra 1, 4989 agiunta 1 cifra 6, 5463 agiunta cifra 3; 2009 6605 agiunta cifra II 3]
+[^287]: [AS 2004 1409; 2006 2197 agiunta cifra 29; 2007 5437 agiunta cifra II 6; 2006 5437 art. 2 cifra 2. AS 2010 1881 agiunta 1 cifra I 2]
+[^288]: Las midadas pon vegnir consultadas sut AS 2010 1881.
+[^289]: La nova LAVi è entrada en vigur il 1. da schan. 2009.
+[^290]: SR 312.5
+[^291]: SR 322.1
