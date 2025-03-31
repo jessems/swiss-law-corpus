@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245875/fr"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/253891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de la sécurité (FDP OD DSE)
-du 07.02.2022 (état au 01.10.2024)
+du 07.02.2022 (état au 01.04.2025)
 
 La Direction de la sécurité du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -24,8 +24,7 @@ personnelles (LFDP)1), l'article 18, alinéa 1 de l'ordonnance du 20 janvier 202
 sur la plateforme des systèmes des registres communaux (O GERES)2) et l'article 11, alinéa 1 de l'ordonnance du 20 janvier 2021 sur le système de gestion
 centrale des personnes (O GCP)3),
 arrête:
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance de Direction règle les demandes de droits d'accès,
 les droits d'accès et l'accès via des systèmes aux fichiers centralisés de données personnelles au sens de l'article 4, alinéa 1, lettre b LFDP.
@@ -33,8 +32,7 @@ les droits d'accès et l'accès via des systèmes aux fichiers centralisés de d
 
 Conformément à l'article 18 O GERES et à l'article 11 O GCP, elle fixe la réglementation de la Direction de la sécurité régissant les droits d'accès à la plateforme des systèmes des registres communaux (plateforme GERES) et au
 système de gestion centrale des personnes (GCP).
-Art. 2
-Champ d'application
+Art. 2 Champ d'application
 1
 La présente ordonnance s'applique aux unités suivantes de la Direction de la
 sécurité:
@@ -75,8 +73,7 @@ annexe 2 pour l'accès à la GCP.
 3
 Les comptes d'utilisateur des unités, fonctions et systèmes ayant un droit
 d'accès sont créés conformément aux annexes 1 et 2.
-Art. 3
-Entrée en vigueur
+Art. 3 Entrée en vigueur
 1
 La présente ordonnance de Direction entre en vigueur le 1er mars 2022.
 
@@ -95,6 +92,7 @@ Décision
 22.11.2022
 18.12.2023
 29.08.2024
+17.02.2025
 
 Entrée en vigueur
 01.03.2022
@@ -102,6 +100,7 @@ Entrée en vigueur
 01.01.2023
 01.02.2024
 01.10.2024
+01.04.2025
 
 Elément
 
@@ -114,8 +113,10 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -126,6 +127,7 @@ Contenu modifié
 22-112
 24-003
 24-041
+25-020
 
 152.053.3
 
@@ -141,12 +143,14 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 07.02.2022
 25.04.2022
 22.11.2022
 18.12.2023
 29.08.2024
+17.02.2025
 
 Entrée en vigueur
 01.03.2022
@@ -154,6 +158,7 @@ Entrée en vigueur
 01.01.2023
 01.02.2024
 01.10.2024
+01.04.2025
 
 Modification
 
@@ -164,12 +169,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 22-006
 22-039
 22-112
 24-003
 24-041
+25-020
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
@@ -210,9 +217,10 @@ Historisation (nombre d'années)
 
 Âge
 Sexe
-Confession
-Nationalité
 
+Confession
+
+Nationalité
 Statut des personnes (active, partie, décédée)
 Relation d'annonce (établissement, séjour, autre
 domicile)
@@ -253,7 +261,7 @@ Profil de base
 Annexe 1 à l'article 2, alinéa 2, lettre a
 152.053.3-A1
 
-(état au 01.10.2024)
+(état au 01.04.2025)
 
 Réglementation de la DSE des droits d'accès à la plateforme GERES
 
@@ -1191,6 +1199,12 @@ Tous
 
 Tous
 
+Tous
+
+Toutes
+
+Toutes
+
 Droit de modification
 
 Art. 14 LCPD, accès aux données personnelles
@@ -1275,8 +1289,55 @@ liées à l'établissement de documents d'identité
 3.1.3 Personnel du Service des migrations
 But: consulter des données pour accomplir les tâches
 liées au droit des migrations, y compris l'asile
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 3.1.4 …
+3.2 Demande de droits pour des systèmes: cheffes et chefs de service et suppléance
+3.2.1 Système de gestion des affaires des offices de
+l'état civil (PendenZA 2.0)
+– Développement, maintenance et assistance
+technique: Proactive Solutions SA
+– Maintenance, exploitation et assistance
+technique: Bedag Informatique SA
 
+X
 X
 
 X
@@ -1303,17 +1364,23 @@ X
 
 X
 
-X
+Max.
 
-X
+Ct.
 
-X
+Tous
 
-X
+Tous
 
-X
+Tous
 
-X
+9
+
+152.053.3-A1
+–
+
+But: synchronisation des données de GERES et
+de PendenZA 2.0
 
 Statut des personnes (active, partie, décédée)
 
@@ -1445,9 +1512,9 @@ Profil standard 2: lieu d'origine / nationalité
 
 Profil standard 1: numéro AVS
 
-9
-
 10
+
+11
 But: garantir l'intégrité des données et assurer la qualité; rechercher des adresses, effectuer des mutations à
 la suite de décès, vérifier le statut de séjour de personnes étrangères en vue de l'admission de véhicules à la
 circulation routière
@@ -1587,7 +1654,7 @@ X
 
 X
 
-11
+12
 
 152.053.3-A1
 
@@ -1661,8 +1728,8 @@ X
 X
 
 Confession
-Nationalité
 
+Nationalité
 Statut des personnes (active, partie, décédée)
 Relation d'annonce (établissement, séjour, autre
 domicile)
@@ -1719,7 +1786,7 @@ Profil standard 1: numéro AVS
 
 Profil de base
 
-12
+13
 152.053.3-A1
 
 Profils et fonctionnalités GERES
@@ -1751,8 +1818,8 @@ X
 X
 
 Confession
-Nationalité
 
+Nationalité
 Statut des personnes (active, partie, décédée)
 Relation d'annonce (établissement, séjour, autre
 domicile)
@@ -1813,7 +1880,7 @@ Profil standard 1: numéro AVS
 
 Profil de base
 
-13
+14
 152.053.3-A1
 
 Profils et fonctionnalités GERES
@@ -1911,10 +1978,10 @@ Profil standard 1: numéro AVS
 
 Profil de base
 
-14
+15
 152.053.3-A1
 
-15
+16
 
 152.053.3-A1
 
@@ -1925,6 +1992,7 @@ Date de la version
 01.01.2023
 01.02.2024
 01.10.2024
+01.04.2025
 
 Date de l'avis
 06.02.2022
@@ -1932,6 +2000,7 @@ Date de l'avis
 22.11.2022
 05.12.2023
 28.08.2024
+14.02.2025
 
 1
 
