@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20240601-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20250401-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 3 sur l’asile *<br>*relative au traitement de données personnelles
 
 (Ordonnance 3 sur l’asile, OA 3)
 
-du 11 août 1999 (État le 1<sup>er</sup> juin 2024)
+du 11 août 1999 (État le 1<sup>er</sup> avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -237,7 +237,100 @@ Dans le cadre de l’application des accords d’association à Dublin[^52], ava
 
 <sup>2</sup> La communication de listes comportant des données personnelles à des particuliers n’est pas autorisée.
 
-###### Art. 11[^56] Expert en empreintes digitales (art. 102a<sup>ter</sup> LAsi)
+###### Art. 10a[^56] Analyse de données personnelles issues de supports électroniques de données (art. 8a, al. 1 et 10, et 47, al. 3, LAsi)
+
+<sup>1</sup>
+
+Les données personnelles suivantes issues de supports électroniques de données, y compris les données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^57], peuvent être analysées:
+
+- a. indications sur l’identité et la nationalité de l’intéressé; en font notamment partie les adresses, les numéros de téléphone, les enregistrements sonores et visuels ainsi que les documents;
+- b. indications sur l’itinéraire de l’intéressé; en font notamment partie les données de navigation, les enregistrements sonores et visuels ainsi que les documents.
+
+<sup>2</sup> Les données personnelles protégées par un secret professionnel auquel l’intéressé est soumis en vertu de l’art. 321 du code pénal<sup>[^58]</sup> ne peuvent pas être analysées.
+
+###### Art. 10b[^59] Autorisation de traitement de données personnelles issues de supports électroniques de données (art. 8a, al. 10, et 47, al. 2, LAsi)
+
+<sup>1</sup>
+
+Ne peuvent traiter des données personnelles issues de supports électroniques de données que les collaborateurs du SEM qui:
+
+- a. effectuent des tâches liées à l’établissement de l’identité et de la nationalité des requérants d’asile;
+- b. sont chargés de mener la procédure d’asile;
+- c. effectuent des tâches liées au soutien des cantons lors de l’exécution des renvois dans le domaine de l’asile.
+
+<sup>2</sup> Le SEM veille à ce que les collaborateurs visés à l’al. 1 reçoivent la formation nécessaire en matière de protection des données pour accomplir leur tâche.
+
+###### Art. 10c[^60] Examen de la proportionnalité (art. 8, al. 1, let. g, et 8a, al. 4, LAsi)
+
+<sup>1</sup> Afin de garantir la proportionnalité, les informations et les déclarations fournies par l’intéressé ainsi que les documents officiels tels que les actes de naissance ou les permis de conduire qui permettent de tirer des conclusions pertinentes sur l’identité, la nationalité ou l’itinéraire emprunté doivent être pris en compte. Le SEM vérifie si d’autres mesures appropriées, en particulier celles prévues par l’art. 26, al. 2 et 3, LAsi, permettent d’obtenir les informations souhaitées.
+
+<sup>2</sup> Les mesures appropriées sont mises en œuvre si elles ne portent atteinte que dans une moindre mesure aux droits fondamentaux de l’intéressé.
+
+<sup>3</sup> Le SEM règle les modalités de la procédure par une directive.
+
+###### Art. 10d[^61] Utilisation de logiciels pour traiter les données personnelles
+
+<sup>1</sup> Pour préparer l’analyse des données personnelles, le SEM peut traiter des données personnelles issues de supports électroniques de données au moyen d’un logiciel. Le logiciel utilisé doit répondre à une norme forensique.
+
+<sup>2</sup> Si un logiciel est utilisé, le SEM prie l’intéressé de lui remettre et de déverrouiller ses supports électroniques de données pour la durée d’utilisation du logiciel. L’intéressé peut, sur demande expresse, être présent durant l’utilisation du logiciel.
+
+<sup>3</sup> Le SEM s’assure que les données personnelles ne sont pas modifiées lors de l’utilisation du logiciel.
+
+<sup>4</sup> Les supports électroniques de données sont restitués à l’intéressé dès que le logiciel n’est plus utilisé pour traiter les données personnelles.
+
+###### Art. 10e[^62] Sauvegarde temporaire des données personnelles (art. 8a, al. 5, 7 et 10, et 47, al. 2, LAsi)
+
+<sup>1</sup> Si le SEM prévoit une sauvegarde temporaire des données personnelles en vue d’une analyse ultérieure conformément à l’art. 8*a*, al. 5, LAsi, il prie l’intéressé de lui remettre et de déverrouiller ses supports électroniques de données pour la durée de la sauvegarde. L’intéressé peut, sur demande expresse, être présent pendant toute la durée de l’opération.
+
+<sup>2</sup> Les supports électroniques de données sont restitués à l’intéressé dès la fin de la sauvegarde temporaire.
+
+<sup>3</sup> Pendant leur sauvegarde temporaire et jusqu’à leur analyse, les données personnelles ne peuvent pas être traitées à d’autres fins.
+
+<sup>4</sup> Une sauvegarde temporaire ne peut être faite qu’une fois que l’examen de la proportionnalité est terminé. Les données personnelles sont analysées au plus vite après leur sauvegarde temporaire.
+
+###### Art. 10f[^63] Visualisation et analyse directes des données personnelles issues de supports électroniques de données (art. 8a, al. 7, LAsi)
+
+<sup>1</sup> Si les données personnelles issues de supports électroniques de données ne sont pas sauvegardées temporairement, notamment pour des raisons techniques, et qu’aucun logiciel n’est utilisé, elles sont visualisées et analysées directement à partir du support de données de l’intéressé, conformément à l’art. 10*a*.
+
+<sup>2</sup> Les supports électroniques de données sont restitués à l’intéressé dès la fin de l’analyse.
+
+###### Art. 10g[^64] Présence de l’intéressé et droit d’être entendu (art. 8a, al. 7 et 9, et 47, al. 3, LAsi)
+
+<sup>1</sup> L’analyse de données personnelles issues de supports électroniques de données est effectuée en présence de l’intéressé.
+
+<sup>2</sup> Elle peut être effectuée en l’absence de l’intéressé, s’il a préalablement remis une déclaration de renonciation écrite ou refusé de participer. Le SEM consigne le refus de participer et ses motifs.
+
+<sup>3</sup> Dans tous les cas, l’intéressé doit avoir la possibilité de se prononcer sur les résultats une fois l’analyse des données personnelles terminée.
+
+###### Art. 10h[^65] Information (art. 8a, al. 6, et 26, al. 3, LAsi)
+
+<sup>1</sup> Le SEM informe les personnes concernées, à leur arrivée dans un centre de la Confédération ou dans un logement situé dans un aéroport, de leurs droits et de leurs devoirs en lien avec le traitement de données personnelles issues de supports électroniques de données.
+
+<sup>2</sup>
+
+En même temps que le SEM prie l’intéressé de lui remettre ses supports électroniques de données, il l’informe en détail:
+
+- a. du but de la remise;
+- b. des données personnelles qui sont traitées;
+- c. de la possibilité que les données personnelles de tiers figurant sur son support électronique de données soient traitées conformément à l’art. 8*a*, al. 2, LAsi;
+- d. des modalités et de la durée de la sauvegarde temporaire;
+- e. de l’utilisation d’un logiciel pour traiter les données;
+- f. de l’effacement des données personnelles sauvegardées temporairement;
+- g. des catégories de personnes habilitées à traiter ses données;
+- h. de la portée de son obligation de collaborer, des conséquences d’une violation de son obligation de collaborer ainsi que des possibilités de recours prévues par la LAsi;
+- i. de l’existence du droit d’accès, du droit à la rectification et du droit à l’effacement des données ainsi que des procédures à suivre pour exercer ces droits;
+- j. de son droit d’être présent lors du traitement des données prévu aux art. 10*d*, al. 2, et 10*e*, al. 1, et lors de l’analyse prévue à l’art. 10*g* et du droit du représentant juridique d’être présent conformément à l’art. 10*i*, al. 1;
+- k. de son droit d’obtenir une décision en constatation conformément à l’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^66].
+
+<sup>3</sup> Les informations visées à l’al. 2 sont communiquées à l’intéressé par écrit et dans une langue qu’il comprend. Ce dernier confirme par écrit qu’il les a reçues.
+
+###### Art. 10i[^67] Droit du représentant juridique d’être présent et recours à des interprètes (art. 102f ss LAsi)
+
+<sup>1</sup> Le représentant juridique peut être présent lors du traitement des données personnelles. Le SEM informe le prestataire ou le représentant juridique du traitement prévu de données personnelles issues de supports électroniques de données et lui communique tous les délais.
+
+<sup>2</sup> Si nécessaire, le SEM fait appel à un interprète pendant le traitement des données personnelles.
+
+###### Art. 11[^68] Expert en empreintes digitales (art. 102a<sup>ter</sup> LAsi)
 
 <sup>1</sup> Un expert en empreintes digitales des Services AFIS ADN de l’Office fédéral de la police (fedpol) est chargé de vérifier les résultats obtenus lors de la consultation de la banque de données Eurodac.
 
@@ -254,7 +347,7 @@ Les Services AFIS ADN vérifient également les empreintes digitales:
 - a. lorsque, à la suite de l’octroi de la protection internationale à une personne par un État Dublin et du marquage consécutif des données dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur marquage, ou
 - b. lorsque, lors de l’effacement anticipé des données d’une personne dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur effacement.
 
-###### Art. 11a[^57] Droit d’accès et droit à la rectification ou à l’effacement des données Eurodac
+###### Art. 11a[^69] Droit d’accès et droit à la rectification ou à l’effacement des données Eurodac
 
 <sup>1</sup> Si une personne fait valoir son droit d’accès, son droit à la rectification ou son droit à l’effacement de données Eurodac, elle doit fournir les indications nécessaires à son identification, empreintes digitales comprises, et présenter une demande écrite au SEM.
 
@@ -270,23 +363,23 @@ Les Services AFIS ADN vérifient également les empreintes digitales:
 
 <sup>7</sup> Les indications nécessaires à l’identification de la personne visées à l’al. 1, empreintes digitales comprises, sont effacées immédiatement après le traitement de la demande.
 
-###### Art. 11b[^58] Responsabilité en lien avec l’exploitation d’Eurodac
+###### Art. 11b[^70] Responsabilité en lien avec l’exploitation d’Eurodac
 
-La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la loi du 14 mars 1958 sur la responsabilité[^59], notamment par ses art. 19*a* à 19*c*, qui s’appliquent par analogie.
+La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la loi du 14 mars 1958 sur la responsabilité[^71], notamment par ses art. 19*a* à 19*c*, qui s’appliquent par analogie.
 
-###### Art. 11c[^60] Surveillance du traitement des données Eurodac
+###### Art. 11c[^72] Surveillance du traitement des données Eurodac
 
 <sup>1</sup> Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de la protection des données; il est le point de contact national de ce dernier.
 
-<sup>2</sup> Le PFPDT est l’autorité nationale au sens des art. 29, par. 11 à 13, et 30 du règlement (UE) n° 603/2013[^61]. Il est chargé de remplir les tâches définies dans ces articles.
+<sup>2</sup> Le PFPDT est l’autorité nationale au sens des art. 29, par. 11 à 13, et 30 du règlement (UE) n° 603/2013[^73]. Il est chargé de remplir les tâches définies dans ces articles.
 
-###### Art. 12[^62] Sécurité des données
+###### Art. 12[^74] Sécurité des données
 
 La sécurité des données est régie par:
 
-- a.[^63] l’OPDo[^64];
-- b.[^65] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^66];
-- c.[^67] …
+- a.[^75] l’OPDo[^76];
+- b.[^77] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^78];
+- c.[^79] …
 
 ###### Art. 13 Archivage
 
@@ -294,9 +387,13 @@ Les données qui ne sont plus utilisées sont archivées ou détruites. Elles so
 
 ###### Art. 14 Statistiques, planification et recherche
 
-<sup>1</sup> …[^68]
+<sup>1</sup> …[^80]
 
 <sup>2</sup> Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi qu’à des organisations privées des données personnelles à des fins relevant de la recherche et de la planification. Le nom des personnes concernées ne doit pas être fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment du SEM.
+
+###### Art. 14a[^81] Conclusion de traités internationaux liés à Eurodac
+
+Le SEM est compétent pour conclure des traités internationaux en vue de la reprise d’actes d’exécution de la Commission européenne qui précisent le contenu des statistiques intersystèmes mensuelles et qui ont été édictés sur la base de l’art. 12, par. 3, du règlement (UE) 2024/1358[^82], pour autant que ces actes constituent des traités internationaux de portée mineure au sens de l’art. 7*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^83].
 
 ###### Art. 15 Entrée en vigueur
 
@@ -308,7 +405,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-…[^69]
+…[^84]
 
 Annexe 4
 
@@ -318,10 +415,10 @@ Annexe 4
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^70];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^71];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^72];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^73].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^85];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^86];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^87];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^88].
 
 Annexe 5
 
@@ -339,16 +436,9 @@ Niveaux d’accès:
 
 Unités organisationnelles:
 
-- Canton: Collaborateurs des centres cantonaux ou communaux visés à l’art. 24*d* LAsi
-
-Conseil en vue du retour art. 93*a*, al. 2, LAsi (CVR): <br>Collaborateurs externes du conseil en vue du retour
-
 - Encadrement: Collaborateurs externes du domaine Encadrement
 - Flupo: Police aéroportuaire
-
-Prestataire art. 102*f*, al. 2, LAsi (VD): <br>Collaborateurs externes du prestataire compétent en matière de voies de droit
-
-- Sécurité: Collaborateurs externes du domaine Sécurité
+- Canton: Collaborateurs des centres cantonaux ou communaux visés à l’art. 24*d* LAsi
 - SEM: Secrétariat d’État aux migrations
 - – I: Superutilisateurs
 - – II: Secrétariat
@@ -359,6 +449,11 @@ Prestataire art. 102*f*, al. 2, LAsi (VD): <br>Collaborateurs externes du presta
 - – VII: Domaine Identification
 - – VIII: Domaine Saisie et mise à jour des données
 - – IX: Domaine Analyses linguistiques
+- Sécurité: Collaborateurs externes du domaine Sécurité
+
+Prestataire art. 102*f*, al. 2, LAsi (VD): <br>Collaborateurs externes du prestataire compétent en matière de voies de droit
+
+Conseil en vue du retour art. 93*a*, al. 2, LAsi (CVR): <br>Collaborateurs externes du conseil en vue du retour
 
 ## Catalogue des données MIDES
 
@@ -651,21 +746,36 @@ Annexe 6
 [^53]: R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers, JO L 222 du 5.9.2003, p. 3; R modifié en dernier lieu par le R (UE) n° 118/2014, JO L 39 du 8.2.2014, p. 1.
 [^54]: R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
 [^55]: Abrogés par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-[^56]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
-[^57]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
-[^58]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
-[^59]: RS 170.32
-[^60]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
-[^61]: Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) n° 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des Etats membres et Europol à des fins répressives, et modifiant le règlement (UE) n° 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (refonte), version du JO L 180 du 29.6.2013, p. 1.
-[^62]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
-[^63]: Nouvelle teneur selon l’annexe 2 ch. II 6 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^64]: RS 235.11
-[^65]: Nouvelle teneur selon l’annexe 2 ch. II 4 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^66]: RS 128.1
-[^67]: Abrogée par l’annexe ch. 3 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^68]: Abrogé par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-[^69]: Les mod. peuvent être consultées au RO 1999 2351.
-[^70]: RS 0.142.392.68
-[^71]: RS 0.362.32
-[^72]: RS 0.142.393.141
-[^73]: RS 0.142.395.141
+[^56]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^57]: RS 235.1
+[^58]: RS 311.0
+[^59]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^60]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^61]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^62]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^63]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^64]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^65]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^66]: RS 172.021
+[^67]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er avr. 2025 (RO 2024 208).
+[^68]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
+[^69]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
+[^70]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
+[^71]: RS 170.32
+[^72]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
+[^73]: Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) n° 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des Etats membres et Europol à des fins répressives, et modifiant le règlement (UE) n° 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (refonte), version du JO L 180 du 29.6.2013, p. 1.
+[^74]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
+[^75]: Nouvelle teneur selon l’annexe 2 ch. II 6 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^76]: RS 235.11
+[^77]: Nouvelle teneur selon l’annexe 2 ch. II 4 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^78]: RS 128.1
+[^79]: Abrogée par l’annexe ch. 3 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^80]: Abrogé par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+[^81]: Introduit par le ch. I de l’O du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 165).
+[^82]: Règlement (UE) 2024/1358 du Parlement européen et du Conseil du 14 mai 2024 relatif à la création d’«Eurodac» pour la comparaison des données biométriques aux fins de l’application efficace des règlements (UE) 2024/1351 et (UE) 2024/1350 du Parlement européen et du Conseil et de la directive 2001/55/CE du Conseil et aux fins de l’identification des ressortissants de pays tiers et apatrides en séjour irrégulier, et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des États membres et par Europol à des fins répressives, modifiant les règlements (UE) 2018/1240 et (UE) 2019/818 du Parlement européen et du Conseil et abrogeant le règlement (UE) no 603/2013 du Parlement européen et du Conseil, version du JO L, 2024/1358, 22.5.2024.
+[^83]: RS 172.010
+[^84]: Les mod. peuvent être consultées au RO 1999 2351.
+[^85]: RS 0.142.392.68
+[^86]: RS 0.362.32
+[^87]: RS 0.142.393.141
+[^88]: RS 0.142.395.141

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20240601/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20240601-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20250401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3<br>über die Bearbeitung von Personendaten
 
 (Asylverordnung 3, AsylV 3)
 
-vom 11. August 1999 (Stand am 1. Juni 2024)
+vom 11. August 1999 (Stand am 1. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -237,7 +237,100 @@ Das SEM hat im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^52] vor de
 
 <sup>2</sup> Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-###### Art. 11[^56] Fingerabdruckspezialistinnen und -spezialisten (Art. 102a<sup>ter</sup> AsylG)
+###### Art. 10a[^56] Auswertung von Personendaten aus elektronischen Datenträgern (Art. 8a Abs. 1 und 10 und Art. 47 Abs. 3 AsylG)
+
+<sup>1</sup>
+
+Aus elektronischen Datenträgern dürfen die folgenden Personendaten, einschliesslich besonders schützenswerter Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^57] (DSG), ausgewertet werden:
+
+- a. Angaben zur Identität und Nationalität der betroffenen Person; dazu zählen insbesondere Adressen, Telefonnummern, Ton- und Bildaufnahmen sowie Urkunden;
+- b. Angaben zum Reiseweg der betroffenen Person; dazu zählen insbesondere Navigationsdaten, Ton- und Bildaufnahmen sowie Urkunden.
+
+<sup>2</sup> Personendaten, die in den Schutzbereich eines Berufsgeheimnisses nach Artikel 321 des Strafgesetzbuchs[^58] fallen, dem die betroffene Person selbst untersteht, dürfen nicht ausgewertet werden.
+
+###### Art. 10b[^59] Berechtigung zur Bearbeitung von Personendaten aus elektronischen Datenträgern (Art. 8a Abs. 10 und Art. 47 Abs. 2 AsylG)
+
+<sup>1</sup>
+
+Personendaten aus elektronischen Datenträgern dürfen nur von Mitarbeitenden des SEM bearbeitet werden, die:
+
+- a. Aufgaben im Rahmen der Abklärung der Identität und Nationalität Asylsuchender wahrnehmen;
+- b. für die Durchführung des Asylverfahrens zuständig sind;
+- c. Aufgaben im Rahmen der Unterstützung der Kantone beim Vollzug von Wegweisungen im Asylbereich wahrnehmen.
+
+<sup>2</sup> Das SEM stellt sicher, dass die Mitarbeitenden nach Absatz 1 die für ihre Tätigkeit notwendige Ausbildung im Bereich Datenschutz erhalten.
+
+###### Art. 10c[^60] Prüfung der Verhältnismässigkeit (Art. 8 Abs. 1 Bst. g und Art. 8a Abs. 4 AsylG)
+
+<sup>1</sup> Zwecks Wahrung der Verhältnismässigkeit sind Informationen und Äusserungen der betroffenen Person sowie amtliche Dokumente wie Geburtsurkunden oder Führerscheine zu berücksichtigen, welche eindeutige Rückschlüsse auf die Identität, die Nationalität oder den Reiseweg zulassen. Das SEM prüft, ob die gewünschten Informationen durch weitere geeignete Massnahmen, insbesondere Massnahmen nach Artikel 26 Absatz 2 oder Absatz 3 AsylG, beschafft werden können.
+
+<sup>2</sup> Die geeigneten Massnahmen erfolgen, soweit sie einen geringeren Eingriff in die Grundrechte der asylsuchenden Person darstellen.
+
+<sup>3</sup> Das SEM regelt die Einzelheiten des Vorgehens in einer Weisung.
+
+###### Art. 10d[^61] Einsatz von Software zur Bearbeitung der Personendaten
+
+<sup>1</sup> Das SEM kann zur Vorbereitung der Auswertung der Personendaten mittels einer Software Personendaten aus elektronischen Datenträgern bearbeiten. Die eingesetzte Software muss einem forensischen Standard entsprechen.
+
+<sup>2</sup> Wird eine Software eingesetzt, so fordert das SEM die betroffene Person auf, ihm ihre elektronischen Datenträger für die Dauer des Einsatzes dieser Software auszuhändigen und freizugeben. Die betroffene Person kann während des Einsatzes der Software auf ausdrücklichen Wunsch anwesend sein.
+
+<sup>3</sup> Das SEM stellt sicher, dass die Personendaten durch den Einsatz der Software nicht geändert werden.
+
+<sup>4</sup> Unmittelbar nach dem Einsatz der Software zur Bearbeitung der Personendaten sind die elektronischen Datenträger der betroffenen Person wieder auszuhändigen.
+
+###### Art. 10e[^62] Zwischenspeicherung der Personendaten (Art. 8a Abs. 5, 7 und 10 und Art. 47 Abs. 2 AsylG)
+
+<sup>1</sup> Sieht das SEM eine Zwischenspeicherung der Personendaten nach Artikel 8*a* Absatz 5 AsylG bis zur späteren Auswertung vor, so fordert es die betroffene Person auf, ihm ihre elektronischen Datenträger für die Dauer der Durchführung der Zwischenspeicherung auszuhändigen und freizugeben. Die betroffene Person kann auf ausdrücklichen Wunsch während des gesamten Vorgangs der Speicherung ihrer Personendaten anwesend sein.
+
+<sup>2</sup> Unmittelbar nach der Zwischenspeicherung der Personendaten sind die elektronischen Datenträger der betroffenen Person wieder auszuhändigen.
+
+<sup>3</sup> Während der Zwischenspeicherung bis zur Auswertung der Personendaten dürfen diese nicht anderweitig bearbeitet werden.
+
+<sup>4</sup> Eine Zwischenspeicherung der Personendaten kann frühestens dann erfolgen, wenn die Prüfung der Verhältnismässigkeit abgeschlossen ist. Die Auswertung erfolgt so rasch wie möglich nach der Zwischenspeicherung.
+
+###### Art. 10f [^63] Direkte Sichtung und Auswertung der Personendaten aus elektronischen Datenträgern (Art. 8a Abs. 7 AsylG)
+
+<sup>1</sup> Werden die Personendaten aus elektronischen Datenträgern insbesondere aus technischen Gründen nicht zwischengespeichert und kommt keine Software zum Einsatz, so werden die Personendaten nach Artikel 10*a* direkt aus dem Datenträger der betroffenen Person gesichtet und ausgewertet.
+
+<sup>2</sup> Unmittelbar nach der Auswertung der Personendaten sind die elektronischen Datenträger der betroffenen Person wieder auszuhändigen.
+
+###### Art. 10g[^64] Anwesenheit der betroffenen Person und rechtliches Gehör (Art. 8a Abs. 7 und 9 und Art. 47 Abs. 3 AsylG)
+
+<sup>1</sup> Jede Auswertung der Personendaten aus elektronischen Datenträgern erfolgt in Anwesenheit der betroffenen Person.
+
+<sup>2</sup> Sie darf ohne die Anwesenheit der betroffenen Person folgen, wenn diese vorher eine schriftliche Verzichtserklärung abgegeben oder eine Teilnahme verweigert hat. Das SEM dokumentiert die Verweigerung der Teilnahme und deren Gründe schriftlich.
+
+<sup>3</sup> Der betroffenen Person ist nach der Auswertung ihrer Personendaten in jedem Fall die Gelegenheit zu geben, sich zu den Ergebnissen zu äussern.
+
+###### Art. 10h[^65] Information (Art. 8a Abs. 6 und Art. 26 Abs. 3 AsylG)
+
+<sup>1</sup> Das SEM orientiert die betroffenen Personen bei ihrer Ankunft in einem Zentrum des Bundes oder einer Unterkunft am Flughafen über ihre Rechte und Pflichten im Zusammenhang mit der Bearbeitung von Personendaten aus elektronischen Datenträgern.
+
+<sup>2</sup>
+
+Zusammen mit der Aufforderung zur Aushändigung ihrer elektronischen Datenträger informiert das SEM die betroffene Person ausführlich über:
+
+- a. den Zweck der Aushändigung der elektronischen Datenträger;
+- b. die Personendaten, die bearbeitet werden;
+- c. die mögliche Bearbeitung von Personendaten Dritter auf dem elektronischen Datenträger der betroffenen Person nach Artikel 8*a* Absatz 2 AsylG;
+- d. das Verfahren und die Dauer der Zwischenspeicherung;
+- e. den Einsatz der Software zur Datenbearbeitung;
+- f. die Löschung der zwischengespeicherten Personendaten;
+- g. die Kategorien der Personen, die zur Bearbeitung der Personendaten berechtigt sind;
+- h. den Umfang der Mitwirkungspflicht, die Folgen einer Verletzung der Mitwirkungspflicht sowie die Beschwerdemöglichkeiten nach dem Asylgesetz;
+- i. das Bestehen des Auskunfts-, des Berichtigungs- und des Löschungsrechts sowie die Verfahren zur Geltendmachung dieser Rechte;
+- j. ihr Anwesenheitsrecht bei der Datenbearbeitung nach den Artikeln 10*d* Absatz 2 und 10*e* Absatz 1, bei der Auswertung nach Artikel 10*g* sowie über das Anwesenheitsrecht der Rechtsvertretung nach Artikel 10*i* Absatz 1;
+- k. das Recht eine Feststellungsverfügung nach Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^66] zu verlangen.
+
+<sup>3</sup> Die Information nach Absatz 2 erfolgt schriftlich und in einer der betroffenen Person verständlichen Sprache. Diese bestätigt den Erhalt der Informationen nach Absatz 2 schriftlich.
+
+###### Art. 10i[^67] Anwesenheitsrecht der Rechtsvertretung und Einsatz von Dolmetscherinnen und Dolmetschern (Art. 102f ff. AsylG)
+
+<sup>1</sup> Die Rechtsvertretung kann bei der Bearbeitung der Personendaten anwesend sein*.*Das SEM informiert den Leistungserbringer oder die Rechtsvertretung über die vorgesehene Bearbeitung von Personendaten aus elektronischen Datenträgern und alle Termine.
+
+<sup>2</sup> Das SEM zieht im Rahmen der Bearbeitung der Personendaten nötigenfalls eine Dolmetscherin oder einen Dolmetscher bei.
+
+###### Art. 11[^68] Fingerabdruckspezialistinnen und -spezialisten (Art. 102a<sup>ter</sup> AsylG)
 
 <sup>1</sup> Für die Überprüfung von Treffern bei Eurodac-Abfragen werden Fingerabdruckspezialinnen und -spezialisten der AFIS/DNA-Services des Bundesamtes für Polizei (fedpol) eingesetzt.
 
@@ -254,7 +347,7 @@ Die AFIS/DNA-Services müssen die Fingerabdrücke ebenfalls überprüfen, wenn:
 - a. nach der Gewährung internationalen Schutzes durch einen Dublin-Staat und die entsprechende Markierung der Daten im Eurodac das SEM informiert wird, dass es die Daten dieser Person bereits erfasst hat und die Fingerabdrücke vom Zentralsystem zur Markierung erhält; oder
 - b. bei der vorzeitigen Löschung der Daten einer Person im Eurodac das SEM informiert wird, dass es die Daten dieser Person bereits erfasst hat und die Fingerabdrücke der Zentraleinheit zur Löschung erhält.
 
-###### Art. 11a[^57] Recht auf Auskunft und Recht auf Berichtigung oder Löschung <br>von Daten im Eurodac
+###### Art. 11a[^69] Recht auf Auskunft und Recht auf Berichtigung oder Löschung <br>von Daten im Eurodac
 
 <sup>1</sup> Macht eine Person ihr Recht auf Auskunft oder ihr Recht auf Berichtigung oder Löschung von Daten im Eurodac geltend, so muss sie die zu ihrer Identifizierung erforderlichen Angaben einschliesslich der Fingerabdrücke und ein schriftliches Gesuch beim SEM einreichen.
 
@@ -270,23 +363,23 @@ Die AFIS/DNA-Services müssen die Fingerabdrücke ebenfalls überprüfen, wenn:
 
 <sup>7</sup> Die zur Identifizierung erforderlichen Angaben einschliesslich der Fingerabdrücke gemäss Absatz 1 werden nach der Bearbeitung des Gesuchs unverzüglich gelöscht.
 
-###### Art. 11b[^58] Haftung in Zusammenhang mit dem Betrieb des Eurodac
+###### Art. 11b[^70] Haftung in Zusammenhang mit dem Betrieb des Eurodac
 
-Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^59], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^71], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
 
-###### Art. 11c[^60] Aufsicht über die Bearbeitung von Daten im Eurodac
+###### Art. 11c[^72] Aufsicht über die Bearbeitung von Daten im Eurodac
 
 <sup>1</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
 
-<sup>2</sup> Der EDÖB ist die nationale Behörde nach den Artikeln 29 Absätze 11–13 und 30 der Verordnung (EU) Nr. 603/2013[^61]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
+<sup>2</sup> Der EDÖB ist die nationale Behörde nach den Artikeln 29 Absätze 11–13 und 30 der Verordnung (EU) Nr. 603/2013[^73]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
 
-###### Art. 12[^62] Datensicherheit
+###### Art. 12[^74] Datensicherheit
 
 Die Datensicherheit richtet sich nach:
 
-- a.[^63] der DSV[^64];
-- b.[^65] der Informationssicherheitsverordnung vom 8. November 2023[^66];
-- c.[^67] …
+- a.[^75] der DSV[^76];
+- b.[^77] der Informationssicherheitsverordnung vom 8. November 2023[^78];
+- c.[^79] …
 
 ###### Art. 13 Archivierung
 
@@ -294,9 +387,13 @@ Daten, die nicht mehr benötigt werden, müssen archiviert oder vernichtet werde
 
 ###### Art. 14 Statistik, Planung und Forschung
 
-<sup>1</sup> …[^68]
+<sup>1</sup> …[^80]
 
 <sup>2</sup> Das SEM kann Personendaten zu Forschungs- oder Planungszwecken Behörden, Universitäten und deren Instituten sowie privaten Organisationen bekannt geben. Die Daten müssen anonymisiert werden, soweit der Zweck des Bearbeitens es erlaubt. Die Ergebnisse sind so zu veröffentlichen, dass die betroffenen Personen nicht bestimmbar sind. Die Weiterleitung dieser Daten ist nur mit Zustimmung des SEM zulässig.
+
+###### Art. 14a[^81] Abschluss internationaler Verträge im Zusammenhang mit Eurodac
+
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission, welche den Inhalt der monatlichen systemübergreifenden Statistiken festlegen und gestützt auf Artikel 12 Absatz 3 der Verordnung (EU) 2024/1358[^82] erlassen wurden, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^83] darstellen.
 
 ###### Art. 15 Inkrafttreten
 
@@ -308,7 +405,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-…[^69]
+…[^84]
 
 Anhang 4
 
@@ -318,10 +415,10 @@ Anhang 4
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^70] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^71] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^72] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^73] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^85] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^86] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^87] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^88] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 5
 
@@ -357,10 +454,6 @@ Organisationseinheiten:
 Leistungserbringer Artikel 102*f* Absatz 2 AsylG (RS): <br>Externe Mitarbeitende des Leistungserbringers Rechtschutz
 
 Rückkehrberatung Artikel 93*a* Absatz 2 AsylG (RB):<br>Externe Mitarbeitende der Rückkehrberatung
-
-- [tab]
-- [tab]
-- [tab]
 
 ## Datenkatalog MIDES
 
@@ -653,21 +746,36 @@ Anhang 6
 [^53]: Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist, ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Verordnung (EU) Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
 [^54]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
 [^55]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-[^56]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
-[^57]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-[^58]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-[^59]: SR 170.32
-[^60]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-[^61]: Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU) Nr. 1077/2011 zur Einreichung einer Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 1.
-[^62]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
-[^63]: Fassung gemäss Anhang 2 Ziff. II 6 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^64]: SR 235.11
-[^65]: Fassung gemäss Anhang 2 Ziff. II 4 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^66]: SR 128.1
-[^67]: Aufgehoben durch Anhang Ziff. 3 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^68]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-[^69]: Die Änderung kann unter AS 1999 2351 konsultiert werden.
-[^70]: SR 0.142.392.68
-[^71]: SR 0.362.32
-[^72]: SR 0.142.393.141
-[^73]: SR 0.142.395.141
+[^56]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^57]: SR 235.1
+[^58]: SR 311.0
+[^59]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^60]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^61]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^62]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^63]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^64]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^65]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^66]: SR 172.021
+[^67]: Eingefügt durch Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. April 2025 (AS 2024 208).
+[^68]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
+[^69]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+[^70]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+[^71]: SR 170.32
+[^72]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+[^73]: Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU) Nr. 1077/2011 zur Einreichung einer Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 1.
+[^74]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
+[^75]: Fassung gemäss Anhang 2 Ziff. II 6 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^76]: SR 235.11
+[^77]: Fassung gemäss Anhang 2 Ziff. II 4 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^78]: SR 128.1
+[^79]: Aufgehoben durch Anhang Ziff. 3 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^80]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+[^81]: Eingefügt durch Ziff. I der V vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 165).
+[^82]: Verordnung (EU) 2024/1358 des Europäischen Parlaments und des Rates vom 14. Mai 2024 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten zur effektiven Anwendung der Verordnungen (EU) 2024/1351 und (EU) 2024/1350 des Europäischen Parlaments und des Rates und der Richtlinie 2001/55/EG sowie zur Feststellung der Identität illegal aufhältiger Drittstaatsangehöriger oder Staatenloser und über der Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten, zur Änderung der Verordnungen (EU) 2018/1240 und (EU) 2019/818 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L, 2024/1358, 22.5.2024.
+[^83]: SR 172.010
+[^84]: Die Änderung kann unter AS 1999 2351 konsultiert werden.
+[^85]: SR 0.142.392.68
+[^86]: SR 0.362.32
+[^87]: SR 0.142.393.141
+[^88]: SR 0.142.395.141
