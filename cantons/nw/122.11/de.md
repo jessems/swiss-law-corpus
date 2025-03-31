@@ -1,221 +1,125 @@
 ---
 jurisdiction: "NW"
 number: "122.11"
-title: "Vollzugsverordnung zum Gesetz über Niederlassung und Aufenthalt"
+title: "Verordnung zum Gesetz über Niederlassung und Aufenthalt"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/229204/de"
+version: "2025-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/122.11/versions/1352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13332"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.11
-Vollzugsverordnung
-zum Gesetz über Niederlassung und Aufenthalt
+
+Verordnung<br>zum Gesetz über Niederlassung und Aufenthalt \*
+
 (NAV)
-vom 9. Februar 2010 (Stand 1. März 2018)
+
+vom 09.02.2010 (Stand 01.04.2025)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 12
-Abs. 3, Art. 13, Art. 23 und 27 des Gesetzes vom 16. September 2009
-über Niederlassung und Aufenthalt (NAG)1),
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 6a, Art. 12 Abs. 3, Art. 13, Art. 23 und 27 des Gesetzes vom 16. September 2009 über Niederlassung und Aufenthalt (NAG)[^1], \*
+
 beschliesst:
-1 Meldeverfahren
-§ 1
 
-Umfang der Meldepflicht
+# 1 Meldeverfahren
 
-Der Katalog der im Einwohnerregister zu erfassenden Daten bestimmt
-den Umfang der Meldepflicht der Einwohnerinnen und Einwohner. Vorbehalten bleiben Meldepflichten gemäss der Spezialgesetzgebung.
-1
+###### § 1 Umfang der Meldepflicht
 
-2 Einwohnerregister
-§ 2
+<sup>1</sup> Der Katalog der im Einwohnerregister zu erfassenden Daten bestimmt den Umfang der Meldepflicht der Einwohnerinnen und Einwohner. Vorbehalten bleiben Meldepflichten gemäss der Spezialgesetzgebung. \*
 
-Katalog der Daten
+<sup>2</sup> Die betroffene Person weist die Richtigkeit ihrer Angaben insbesondere mit folgenden Belegen oder gleichwertigen Dokumenten nach: \*
 
-Die Einwohnerregister enthalten nebst den Daten gemäss Art. 6 des
-Bundesgesetzes über die Harmonisierung der Einwohnerregister und
-anderer amtlicher Personenregister (Registerharmonisierungsgesetz,
-RHG):
-1.
-Name der Mutter und des Vaters laut zivilstandsamtlichen Ausweisen;
-2.
-Erfüllung der Versicherungspflicht nach Art. 3 ff. des Bundesgesetzes über die Krankenversicherung;
-3. * Massnahmen des Kindes- und Erwachsenenschutzrechts;
-4.
-Sorgerecht für Unmündige;
-1
+- 1. Pass, Identitätskarte oder ein in der Schweiz ausgestellter Führerausweis;
+- 2. Bescheinigungen über den Zivilstand;
+- 3. Abmeldebescheinigung der Wegzugsgemeinde;
+- 4. Miet- oder Untermietvertrag.
 
-1)
+# 2 Einwohnerregister
 
-NG 122.1
+###### § 2 Katalog der Daten
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Einwohnerregister enthalten nebst den Daten gemäss Art. 6 des Registerharmonisierungsgesetz[^2]: \*
 
-1
+- 1. \* Name der Elternteile laut zivilstandsamtlichen Ausweisen;
+- 2. \* Erfüllung der Versicherungspflicht gemäss Art. 3 ff. des Bundesgesetzes über die Krankenversicherung[^3];
+- 3. \* Massnahmen des Kindes- und Erwachsenenschutzrechts;
+- 4. Sorgerecht für Unmündige;
+- 5. ergänzende Angaben zum Zivilstand, insbesondere betreffend Trennung, Scheidung und Auflösung der Ehe beziehungsweise der eingetragenen Partnerschaft;
+- 6.–7. \* …
+- 8. Sperrvermerke.
 
-122.11
-5.
-6.
-7.
-8.
+###### § 3 Nachführung
 
-ergänzende Angaben zum Zivilstand, insbesondere betreffend
-Trennung, Scheidung und Auflösung der Ehe beziehungsweise
-der eingetragenen Partnerschaft;
-Beruf und Arbeitgeberin beziehungsweise Arbeitgeber;
-Feuerwehrpflicht;
-Sperrvermerke.
+<sup>1</sup> Die Mutationen im Einwohnerregister sind nach dem Vorliegen der Daten unverzüglich, spätestens jedoch innert 14 Tagen vorzunehmen. \*
 
-§ 3
+###### § 4 Bereinigung von Amtes wegen
 
-Nachführung
+<sup>1</sup> Die Gemeinden bereinigen das Einwohnerregister von Amtes wegen, wenn:
 
-Die Mutationen im Einwohnerregister sind nach dem Vorliegen der Daten unverzüglich, spätestens jedoch binnen zehn Tagen vorzunehmen.
-1
+- 1. \* die Gültigkeit des bei der Gemeinde hinterlegten Interimsausweises einer Person vor mehr als einem Monat abgelaufen ist, die betreffende Person sich trotz Aufforderung nicht bei der Gemeinde meldet und angenommen werden muss, dass sie sich nicht mehr in der Gemeinde aufhält;
+- 2. eine Person sich mehr als drei Monate nicht mehr in der Gemeinde aufgehalten hat, sich trotz Aufforderung nicht bei der Gemeinde abmeldet und angenommen werden muss, dass der Wegzug tatsächlich erfolgt ist.
 
-§ 4
+# 3 Gebühren
 
-Bereinigung von Amtes wegen
+###### § 5 Ausweise gemäss Bundesrecht
 
-Die Gemeinden bereinigen das Einwohnerregister von Amtes wegen,
-wenn:
-1.
-die Gültigkeit des bei der Gemeinde hinterlegten Heimatausweises einer Person vor mehr als einem Monat abgelaufen ist, die
-betreffende Person sich trotz Aufforderung nicht bei der Gemeinde meldet und angenommen werden muss, dass sie sich nicht
-mehr in der Gemeinde aufhält;
-2.
-eine Person sich mehr als drei Monate nicht mehr in der Gemeinde aufgehalten hat, sich trotz Aufforderung nicht bei der Gemeinde abmeldet und angenommen werden muss, dass der Wegzug
-tatsächlich erfolgt ist.
-1
+<sup>1</sup> Die Gebühren für zivilstandsamtliche Ausweise sowie Ausweise gemäss dem Ausweisgesetz[^4] richten sich nach Bundesrecht. \*
 
-3 Gebühren
-§ 5
+###### § 6–7 \* …
 
-Ausweise gemäss Bundesrecht
+# 4 Schlussbestimmung
 
-Die Gebühren für zivilstandsamtliche Ausweise sowie Ausweise gemäss AwG richten sich nach Bundesrecht.
-1
+###### § 8 Inkrafttreten
 
-§ 6–7 *
-
-…
-
-4 Schlussbestimmung
-§ 8
-1
-
-2
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. März 2010 in Kraft.
-
-122.11
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-09.02.2010
-
-01.03.2010
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Verordnung tritt am 1. März 2010 in Kraft.
 
 A 2010, 296
 
-04.12.2012
+# Änderungstabelle - Nach Beschluss
 
-01.01.2013
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.02.2010 | 01.03.2010 | Erlass | Erstfassung | A 2010, 296 |
+| 04.12.2012 | 01.01.2013 | § 2 Abs. 1, 3. | geändert | A 2012, 1851 |
+| 12.12.2017 | 01.03.2018 | § 6 | aufgehoben | A 2018, 16 |
+| 12.12.2017 | 01.03.2018 | § 7 | aufgehoben | A 2018, 16 |
+| 11.02.2025 | 01.04.2025 | Erlasstitel | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | Ingress | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 1 Abs. 1 | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 1 Abs. 2 | eingefügt | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 2 Abs. 1 | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 2 Abs. 1, 1. | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 2 Abs. 1, 2. | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 2 Abs. 1, 6. | aufgehoben | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 2 Abs. 1, 7. | aufgehoben | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 3 Abs. 1 | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 4 Abs. 1, 1. | geändert | 2025-011 |
+| 11.02.2025 | 01.04.2025 | § 5 Abs. 1 | geändert | 2025-011 |
 
-§ 2 Abs. 1, 3.
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.02.2010 | 01.03.2010 | Erstfassung | A 2010, 296 |
+| Erlasstitel | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| Ingress | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 1 Abs. 1 | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 1 Abs. 2 | 11.02.2025 | 01.04.2025 | eingefügt | 2025-011 |
+| § 2 Abs. 1 | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 2 Abs. 1, 1. | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 2 Abs. 1, 2. | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 2 Abs. 1, 3. | 04.12.2012 | 01.01.2013 | geändert | A 2012, 1851 |
+| § 2 Abs. 1, 6. | 11.02.2025 | 01.04.2025 | aufgehoben | 2025-011 |
+| § 2 Abs. 1, 7. | 11.02.2025 | 01.04.2025 | aufgehoben | 2025-011 |
+| § 3 Abs. 1 | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 4 Abs. 1, 1. | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 5 Abs. 1 | 11.02.2025 | 01.04.2025 | geändert | 2025-011 |
+| § 6 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
+| § 7 | 12.12.2017 | 01.03.2018 | aufgehoben | A 2018, 16 |
 
-A 2012, 1851
-
-12.12.2017
-
-01.03.2018
-
-§6
-
-aufgehoben
-
-A 2018, 16
-
-12.12.2017
-
-01.03.2018
-
-§7
-
-aufgehoben
-
-A 2018, 16
-
-3
-
-122.11
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-09.02.2010
-
-01.03.2010
-
-Erstfassung
-
-A 2010, 296
-
-§ 2 Abs. 1, 3.
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-A 2012, 1851
-
-§6
-
-12.12.2017
-
-01.03.2018
-
-aufgehoben
-
-A 2018, 16
-
-§7
-
-12.12.2017
-
-01.03.2018
-
-aufgehoben
-
-A 2018, 16
-
-4
+[^1]: NG 122.1
+[^2]: SR 431.02
+[^3]: SR 832.10
+[^4]: SR 143.1
