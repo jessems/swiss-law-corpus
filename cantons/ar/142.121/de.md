@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/247332/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. November 2024)
+vom 31. Mai 2005 (Stand 1. April 2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1995,6 +1995,7 @@ Beschluss
 09.01.2024
 04.06.2024
 13.08.2024
+18.03.2025
 
 Inkrafttreten
 01.01.2016
@@ -2025,6 +2026,7 @@ Inkrafttreten
 01.02.2024
 01.11.2024
 01.10.2024
+01.04.2025
 
 Element
 Art. 45 Abs. 1, f)
@@ -2055,6 +2057,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2072,6 +2075,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2116,6 +2120,7 @@ Lf. Nr. / Abl.
 1499 / 12.01.2024
 1507 / 07.06.2024
 1510 / 23.08.2024
+1521 / 21.03.2025
 
 23
 
@@ -2979,6 +2984,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -3009,6 +3015,7 @@ Beschluss
 09.01.2024
 04.06.2024
 13.08.2024
+18.03.2025
 
 Inkrafttreten
 01.01.2016
@@ -3039,6 +3046,7 @@ Inkrafttreten
 01.02.2024
 01.11.2024
 01.10.2024
+01.04.2025
 
 Änderung
 eingefügt
@@ -3056,6 +3064,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3100,6 +3109,7 @@ Lf. Nr. / Abl.
 1499 / 12.01.2024
 1507 / 07.06.2024
 1510 / 23.08.2024
+1521 / 21.03.2025
 
 27
 
@@ -3107,7 +3117,7 @@ Anhang zur Organisationsverordnung
 
 142.121
 
-Gliederung der kantonalen Verwaltung und Aufgaben der Organisationseinheiten
++6Gliederung der kantonalen Verwaltung und Aufgaben der Organisationseinheiten
 Organisationseinheit
 
 Aufgaben
@@ -3361,7 +3371,7 @@ Unterhalt des Kantonsstrassennetzes
 
 Kantonsstrassen- und Gewässergrundstücke; Strassenbaupolizei;
 Flurgenossenschaften; Langsamverkehr; Fuss- und Wanderwege;
-Seilbahnen und Skilifte; Schifffahrt; Luftfahrt
+Seilbahnen und Skilifte; Luftfahrt
 
 5104 Abteilung Wasserbau
 
@@ -3372,6 +3382,7 @@ Hochwasserschutz; Revitalisierung der Gewässer; Wasserbaupolizei
 Geoinformation; Führung des ÖREB-Katasters; Amtliche Vermessung
 
 5201 Abteilung Raumentwicklung
+
 5202 Abteilung Wald und Naturgefahren
 
 Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
@@ -3446,6 +3457,8 @@ Arbeitslosenversicherung und öffentliche Arbeitsvermittlung
 6 Departement Inneres und Sicherheit (DIS)
 6000 Departementssekretariat (DS DIS)
 
+6100 Amt für Inneres (AfI)
+
 Rechtsdienst, Aufsicht über Gemeinden und andere Körperschaften
 des öffentlichen Rechts; Spiel- und Lotteriewesen; Datenschutz;
 Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsicht; Schuldbetreibungs- und Konkurswesen; Aufsicht berufsmässige Ehe- oder
@@ -3453,9 +3466,6 @@ Partnerschaftsvermittlung von Personen oder an Personen aus dem
 Ausland; geistiges Eigentum; unlauterer Wettbewerb; Gesetzgebung
 über das Zivilrecht und die Zivilrechtspflege; Statistik (Organisation
 und Verbindungstelle)
-
-6100 Amt für Inneres (AfI)
-
 Ausländer- und Asylrecht; Bürgerrecht und Zivilstand
 
 6101 Abteilung Bürgerrecht und Zivilstand (ABZ)
@@ -3468,7 +3478,7 @@ Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche 
 
 6200 Strassenverkehrsamt (STVA)
 
-Verkehrszulassungen
+Verkehrszulassungen Strassenverkehr und Schifffahrt
 
 6201 Abteilung Administration (STVA-Admin)
 
