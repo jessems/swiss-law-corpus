@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Legge federale del 21 giugno 2019 sugli appalti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250101-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sugli appalti pubblici
 
 (LAPub)
 
-del 21 giugno 2019 (Stato 1° gennaio 2025)
+del 21 giugno 2019 (Stato 1° aprile 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -616,6 +616,7 @@ Il committente può escludere un offerente dalla procedura di aggiudicazione, ra
 - d. sono oggetto di una procedura di fallimento o di pignoramento;
 - e. hanno violato le disposizioni sulla lotta contro la corruzione;
 - f. si oppongono ai controlli ordinati nei loro confronti;
+- f<sup>bis</sup>.[^15] non eliminano, entro il termine fissato dall’Ufficio federale della cibersicurezza secondo l’articolo 73*b* capoverso 3 della legge federale del 18 dicembre 2020[^16] sulla sicurezza delle informazioni, una vulnerabilità nell’hardware o nel software da loro prodotto;
 - g. non pagano le imposte o i contributi sociali dovuti;
 - h. non hanno eseguito in maniera corretta commesse pubbliche precedenti o hanno altrimenti dimostrato di non essere una parte contraente affidabile e degna di fiducia;
 - i. hanno partecipato ai lavori preliminari dell’appalto pubblico senza che lo svantaggio concorrenziale che ne deriva per gli altri offerenti possa essere compensato con mezzi adeguati;
@@ -631,8 +632,8 @@ In presenza di indizi sufficienti, il committente può inoltre adottare i provve
 - d. hanno violato norme professionali riconosciute oppure hanno commesso azioni o sono incorsi in omissioni che ne pregiudicano l’onore o l’integrità professionale;
 - e. sono insolventi;
 - f. non osservano le disposizioni in materia di tutela dei lavoratori, le condizioni di lavoro, le disposizioni sulla parità salariale tra donna e uomo, le disposizioni sulla confidenzialità e le disposizioni del diritto svizzero in materia ambientale o le convenzioni internazionali per la protezione dell’ambiente designate dal Consiglio federale;
-- g. hanno violato gli obblighi di annuncio e di autorizzazione secondo la LLN[^15];
-- h. violano la legge federale del 19 dicembre 1986[^16] contro la concorrenza sleale.
+- g. hanno violato gli obblighi di annuncio e di autorizzazione secondo la LLN[^17];
+- h. violano la legge federale del 19 dicembre 1986[^18] contro la concorrenza sleale.
 
 ###### Art. 45 Sanzioni
 
@@ -832,13 +833,13 @@ Sono impugnabili mediante ricorso esclusivamente le decisioni concernenti:
 
 ###### Art. 55 Diritto applicabile
 
-Sempre che la presente legge non disponga altrimenti, la procedura decisionale e la procedura di ricorso sono rette dalle disposizioni della legge federale del 20 dicembre 1968[^17] sulla procedura amministrativa (PA).
+Sempre che la presente legge non disponga altrimenti, la procedura decisionale e la procedura di ricorso sono rette dalle disposizioni della legge federale del 20 dicembre 1968[^19] sulla procedura amministrativa (PA).
 
 ###### Art. 56 Termine, motivi di ricorso e legittimazione
 
 <sup>1</sup> I ricorsi devono essere presentati, per scritto e motivati, entro 20 giorni dalla notificazione della decisione.
 
-<sup>2</sup> Le disposizioni della PA[^18] e della legge del 17 giugno 2005[^19] sul Tribunale federale relative alla sospensione dei termini non si applicano alle procedure di aggiudicazione ai sensi della presente legge.
+<sup>2</sup> Le disposizioni della PA[^20] e della legge del 17 giugno 2005[^21] sul Tribunale federale relative alla sospensione dei termini non si applicano alle procedure di aggiudicazione ai sensi della presente legge.
 
 <sup>3</sup> L’adeguatezza di una decisione non può essere esaminata nel quadro di una procedura di ricorso.
 
@@ -905,7 +906,7 @@ Le procedure di aggiudicazione avviate prima dell’entrata in vigore della pres
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2021[^20]
+Data dell’entrata in vigore: 1° gennaio 2021[^22]
 
 Allegato 1
 
@@ -947,7 +948,7 @@ Si considerano beni che rientrano nell’ambito di applicazione dei trattati int
 
 ### 1.2 Elenco dei materiali civili per la difesa e la sicurezza
 
-|  | Nomenclatura del Sistema armonizzato (SA)<sup>[^21]</sup> |
+|  | Nomenclatura del Sistema armonizzato (SA)<sup>[^23]</sup> |
 |---|---|
 | 1. Sale; zolfo; terre e pietre; gessi; calce e cementi | Cap. 25 |
 | 2. Minerali, scorie e ceneri | Cap. 26 |
@@ -1055,7 +1056,7 @@ Si considerano prestazioni di servizi che rientrano nell’ambito di applicazion
 | 15. Servizi di contabilità, revisione dei conti e tenuta dei libri contabili | 862 |
 | 16. Servizi di consulenza fiscale | 863 |
 | 17. Servizi di ricerca di mercato e di sondaggio dell’opinione pubblica | 864 |
-| 18. Servizi di consulenza gestionale e affini | 865, 866[^22] |
+| 18. Servizi di consulenza gestionale e affini | 865, 866[^24] |
 | 19. Servizi attinenti all’architettura e all’ingegneria, anche integrata; servizi attinenti all’urbanistica e alla paesaggistica; servizi affini di consulenza scientifica e tecnica; servizi di sperimentazione tecnica e analisi | 867 |
 | 20. Servizi pubblicitari | 871 |
 | 21. Servizi di pulizia degli edifici e servizi di gestione delle proprietà immobiliari | 874, 82201–82206 |
@@ -1072,7 +1073,7 @@ Allegato 4
 
 (art. 8 cpv. 4, 16 e 20 cpv. 1)
 
-# Valori soglia[^23]
+# Valori soglia[^25]
 
 ## 1 Valori soglia per gli appalti pubblici che rientrano nell’ambito di applicazione dei trattati internazionali
 
@@ -1134,14 +1135,14 @@ Allegato 6
 
 Si considerano convenzioni fondamentali dell’OIL ai sensi dell’articolo 12 capoverso 2 le seguenti convenzioni:
 
-- 1. Convenzione n. 29 del 28 giugno 1930[^24] concernente il lavoro forzato od obbligatorio;
-- 2. Convenzione n. 87 del 9 luglio 1948[^25] concernente la libertà sindacale e la protezione del diritto sindacale;
-- 3. Convenzione n. 98 del 1° luglio 1949[^26] concernente l’applicazione dei principi del diritto sindacale e di negoziazione collettiva;
-- 4. Convenzione n. 100 del 29 giugno 1951[^27] sulla parità di rimunerazione, per lavoro uguale, tra manodopera maschile e femminile;
-- 5. Convenzione n. 105 del 25 giugno 1957[^28] concernente la soppressione del lavoro forzato;
-- 6. Convenzione n. 111 del 25 giugno 1958[^29] concernente la discriminazione nell’impiego e nella professione;
-- 7. Convenzione n. 138 del 26 giugno 1973[^30] concernente l’età minima di ammissione all’impiego;
-- 8. Convenzione n. 182 del 17 giugno 1999[^31] concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l’azione immediata volta alla loro abolizione.
+- 1. Convenzione n. 29 del 28 giugno 1930[^26] concernente il lavoro forzato od obbligatorio;
+- 2. Convenzione n. 87 del 9 luglio 1948[^27] concernente la libertà sindacale e la protezione del diritto sindacale;
+- 3. Convenzione n. 98 del 1° luglio 1949[^28] concernente l’applicazione dei principi del diritto sindacale e di negoziazione collettiva;
+- 4. Convenzione n. 100 del 29 giugno 1951[^29] sulla parità di rimunerazione, per lavoro uguale, tra manodopera maschile e femminile;
+- 5. Convenzione n. 105 del 25 giugno 1957[^30] concernente la soppressione del lavoro forzato;
+- 6. Convenzione n. 111 del 25 giugno 1958[^31] concernente la discriminazione nell’impiego e nella professione;
+- 7. Convenzione n. 138 del 26 giugno 1973[^32] concernente l’età minima di ammissione all’impiego;
+- 8. Convenzione n. 182 del 17 giugno 1999[^33] concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l’azione immediata volta alla loro abolizione.
 
 Allegato 7
 
@@ -1151,13 +1152,13 @@ Allegato 7
 
 I
 
-La legge federale del 16 dicembre 1994[^32] sugli acquisti pubblici è abrogata.
+La legge federale del 16 dicembre 1994[^34] sugli acquisti pubblici è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^33]
+...[^35]
 
 [^1]: RS 101
 [^2]: FF 2017 1901
@@ -1170,25 +1171,27 @@ Le leggi federali qui appresso sono modificate come segue:
 [^9]: RS 783.0
 [^10]: RS 616.1
 [^11]: RS 822.41
-[^12]: Nuovo testo giusta il n. II 1 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 648; FF 2023 13, 437).
+[^12]: Nuovo testo giusta la cifra II n. 1 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 648; FF 2023 13, 437).
 [^13]: CPV = «Common Procurement Vocabulary» (vocabolario comune per gli appalti pubblici dell’Unione europea).
 [^14]: CPC = «Central Product Classification» (classificazione centrale dei prodotti delle Nazioni Unite).
-[^15]: RS 822.41
-[^16]: RS 241
-[^17]: RS 172.021
-[^18]: RS 172.021
-[^19]: RS 173.110
-[^20]: DCF del 12 febbraio 2020.
-[^21]: Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
-[^22]: A esclusione dei servizi di arbitrato e di conciliazione.
-[^23]: I valori soglia espressi in franchi svizzeri sono applicabili per gli anni 2024 e 2025.
-[^24]: RS 0.822.713.9
-[^25]: RS 0.822.719.7
-[^26]: RS 0.822.719.9
-[^27]: RS 0.822.720.0
-[^28]: RS 0.822.720.5
-[^29]: RS 0.822.721.1
-[^30]: RS 0.822.723.8
-[^31]: RS 0.822.728.2
-[^32]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 n. I 2, 2015 773, 2017 7563 all. n. II 1, 2019 4101 art. 1]
-[^33]: Le mod. possono essere consultate alla RU 2020 641.
+[^15]: Introdotta dalla cifra II n. 1 della LF del 29 set. 2023 sulla sicurezza (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche, in vigore dal 1° apr. 2025 (FF 2023 84; RU 2024 257; 2025 168,; 173).
+[^16]: RS 128
+[^17]: RS 822.41
+[^18]: RS 241
+[^19]: RS 172.021
+[^20]: RS 172.021
+[^21]: RS 173.110
+[^22]: DCF del 12 febbraio 2020.
+[^23]: Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
+[^24]: A esclusione dei servizi di arbitrato e di conciliazione.
+[^25]: I valori soglia espressi in franchi svizzeri sono applicabili per gli anni 2024 e 2025.
+[^26]: RS 0.822.713.9
+[^27]: RS 0.822.719.7
+[^28]: RS 0.822.719.9
+[^29]: RS 0.822.720.0
+[^30]: RS 0.822.720.5
+[^31]: RS 0.822.721.1
+[^32]: RS 0.822.723.8
+[^33]: RS 0.822.728.2
+[^34]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 cifra I n. 2, 2015 773, 2017 7563 all. cifra II n. 1, 2019 4101 art. 1]
+[^35]: Le mod. possono essere consultate alla RU 2020 641.
