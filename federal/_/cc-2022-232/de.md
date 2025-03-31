@@ -4,22 +4,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/232"
 title: "Bundesgesetz vom 18. Dezember 2020 über die Informationssicherheit beim Bund (Informationssicherheitsgesetz, ISG)"
 short: "ISG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-232-20240101-de-xml-4.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2022-232-20250401-de-xml-1.xml"
 format: "akn"
 ---
 
 128
 
-Bundesgesetz<br>über die Informationssicherheit beim Bund
+Bundesgesetz<br>über die Informationssicherheit
 
-(Informationssicherheitsgesetz, ISG)
+(Informationssicherheitsgesetz, ISG)[^1]
 
-vom 18. Dezember 2020 (Stand am 1. Januar 2024)
+vom 18. Dezember 2020 (Stand am 1. April 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 54 Absatz 1, 60 Absatz 1, 101, 102 Absatz 1 und <br>173 Absatz 1 Buchstaben a und b sowie Absatz 2 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 22. Februar 2017[^2],
+gestützt auf die Artikel 54 Absatz 1, 60 Absatz 1, 101, 102 Absatz 1 und <br>173 Absatz 1 Buchstaben a und b sowie Absatz 2 der Bundesverfassung[^2], <br>nach Einsicht in die Botschaft des Bundesrates vom 22. Februar 2017[^3],
 
 beschliesst:
 
@@ -27,7 +27,12 @@ beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Dieses Gesetz soll die sichere Bearbeitung der Informationen, für die der Bund zuständig ist, sowie den sicheren Einsatz der Informatikmittel des Bundes gewährleisten.
+<sup>1</sup>
+
+Dieses Gesetz soll:
+
+- a. die sichere Bearbeitung der Informationen, für die der Bund zuständig ist, sowie den sicheren Einsatz der Informatikmittel des Bundes gewährleisten;
+- b. die Widerstandsfähigkeit der Schweiz gegenüber Cyberbedrohungen erhöhen.[^4]
 
 <sup>2</sup>
 
@@ -59,7 +64,7 @@ Es gilt für die nachstehenden Organisationen (verpflichtete Organisationen):
 - b. die Bundesverwaltung;
 - c. die Verwaltungen der eidgenössischen Gerichte;
 - d. die Armee;
-- e. Organisationen nach Artikel 2 Absatz 4 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3] (RVOG) für ihre Verwaltungsaufgaben.
+- e. Organisationen nach Artikel 2 Absatz 4 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^5] (RVOG) für ihre Verwaltungsaufgaben.
 
 <sup>3</sup>
 
@@ -70,7 +75,7 @@ Der Bundesrat kann für Organisationen nach Artikel 2 Absätze 3 und 4 RVOG die 
 
 <sup>4</sup> Er kann die Geltung nach Absatz 3 auf Teile des Gesetzes beschränken. Er berücksichtigt dabei die Vollzugsautonomie der betreffenden Organisationen nach Massgabe ihrer Organisationserlasse.
 
-<sup>5</sup> Für Organisationen des öffentlichen und privaten Rechts, die kritische Infrastrukturen betreiben, die aber nicht unter die Absätze 1–3 fallen, gelten die Artikel 74–80. Die Spezialgesetzgebung kann weitere Teile dieses Gesetzes für anwendbar erklären.
+<sup>5</sup> Für Organisationen des öffentlichen und privaten Rechts, die kritische Infrastrukturen betreiben, die aber nicht unter die Absätze 1–3 fallen, gelten die Artikel 73*a*–79.[^6] Die Spezialgesetzgebung kann weitere Teile dieses Gesetzes für anwendbar erklären.
 
 ###### Art. 3 Geltung für die Kantone
 
@@ -85,7 +90,9 @@ Für die Kantone gelten nur die Bestimmungen:
 
 ###### Art. 4 Verhältnis zu anderen Erlassen des Bundes
 
-<sup>1</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^4] geht diesem Gesetz vor.
+<sup>1</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^7] (BGÖ) geht diesem Gesetz vor.[^8]
+
+<sup>1bis</sup> Informationen Dritter, von denen das Bundesamt für Cybersicherheit (BACS) durch die Entgegennahme und Analyse von Meldungen gemäss dem 5. Kapitel Kenntnis erhält, dürfen nicht nach dem BGÖ zugänglich gemacht werden. Nicht als Dritte gelten Behörden, Organisationen und Personen nach Artikel 2 Absatz 1 BGÖ.[^9]
 
 <sup>2</sup> Für Informationen, deren Schutz auch in anderen Bundesgesetzen geregelt ist, finden die Bestimmungen dieses Gesetzes ergänzend Anwendung.
 
@@ -99,7 +106,11 @@ In diesem Gesetz bedeuten:
   - 1. die Bearbeitung von «vertraulich» oder «geheim» klassifizierten Informationen,
   - 2. die Verwaltung, der Betrieb, die Wartung und die Überprüfung von Informatikmitteln der Sicherheitsstufe «hoher Schutz» oder «sehr hoher Schutz»,
   - 3. der Zugang zu Sicherheitszonen, insbesondere zu Schutzzone 2 oder 3 einer Anlage nach der Gesetzgebung über den Schutz militärischer Anlagen;
-- c. *kritische Infrastrukturen:* Trinkwasser- und Energieversorgung, Informations-, Kommunikations- und Transportinfrastrukturen sowie weitere Prozesse, Systeme und Einrichtungen, die essenziell für das Funktionieren der Wirtschaft beziehungsweise das Wohlergehen der Bevölkerung sind.
+- c. *kritische Infrastrukturen:* Trinkwasser- und Energieversorgung, Informations-, Kommunikations- und Transportinfrastrukturen sowie weitere Prozesse, Systeme und Einrichtungen, die essenziell für das Funktionieren der Wirtschaft beziehungsweise das Wohlergehen der Bevölkerung sind;
+- d.[^10] *Cybervorfall**:* Ereignis bei der Nutzung von Informatikmitteln, das dazu führt, dass die Vertraulichkeit, Verfügbarkeit oder Integrität von Informationen oder die Nachvollziehbarkeit ihrer Bearbeitung beeinträchtigt ist;
+- e.[^11] *Cyberangriff**:* Cybervorfall, der absichtlich ausgelöst wurde;
+- f.[^12] *Cyberbedrohung**:* Jeder Umstand oder jedes Ereignis mit dem Potenzial, einen Cybervorfall zu ermöglichen;
+- g.[^13] *Schwachstelle:* Cyberbedrohung, die auf Schwächen oder Fehler in Informatikmitteln zurückzuführen ist.
 
 # 2. Kapitel: Allgemeine Massnahmen
 
@@ -153,6 +164,36 @@ Sie legen fest:
 <sup>1</sup> Die verpflichteten Behörden und Organisationen sorgen dafür, dass Verletzungen der Informationssicherheit rasch erkannt, deren Ursachen abgeklärt und allfällige Auswirkungen minimiert werden.
 
 <sup>2</sup> Die verpflichteten Behörden sorgen dafür, dass für allfällige schwerwiegende Verletzungen der Informationssicherheit, welche die Erfüllung unverzichtbarer Aufgaben des Bundes gefährden können, Vorsorgeplanungen erstellt und entsprechende Übungen durchgeführt werden.
+
+###### Art. 10a[^14] Bearbeitung von Personendaten
+
+<sup>1</sup> Die verpflichteten Behörden und Organisationen können die zur Gewährleistung der Informationssicherheit zweckmässigen Personendaten, insbesondere in dafür vorgesehenen Informationssystemen (ISMS-Anwendungen), bearbeiten.
+
+<sup>2</sup>
+
+Sie können Personendaten nach Absatz 1 untereinander sowie mit nationalen, internationalen und ausländischen Organisationen des öffentlichen Rechts austauschen, sofern:
+
+- a. dies zur Gewährleistung der Informationssicherheit zweckmässig ist;
+- b. keine gesetzlichen oder vertraglichen Geheimhaltungspflichten verletzt werden;
+- c. die Vorgaben der Bundesgesetzgebung über den Datenschutz eingehalten werden; und
+- d. diese Organisationen gesetzliche Aufgaben im Bereich der Informationssicherheit wahrnehmen, die denjenigen der bekanntgebenden Behörde oder Organisation entsprechen.
+
+<sup>3</sup> Sie können ihre Informationssysteme, insbesondere die ISMS-Anwendungen, miteinander verknüpfen und Daten automatisch oder auf Anfrage über Schnittstellen austauschen.
+
+<sup>4</sup> Sie können zur Einreichung und Bearbeitung von Anträgen und Meldungen im Bereich der Informationssicherheit digitale Formulare betreiben und diese mit ihren ISMS-Anwendungen oder anderen Informationssystemen verknüpfen.
+
+<sup>5</sup>
+
+Sofern dies für die Bewältigung von Verletzungen der Informationssicherheit oder die Behebung von Schwachstellen erforderlich ist, können sie besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^15] (DSG) von Personen, die daran beteiligt oder davon betroffen sind respektive sein könnten:
+
+- a. bearbeiten;
+- b. untereinander sowie mit nationalen, internationalen und ausländischen Organisationen des öffentlichen Rechts austauschen, sofern die Bedingung nach Absatz 2 Buchstabe b erfüllt ist.
+
+<sup>6</sup> Sie dürfen die besonders schützenswerten Personendaten bis zwei Jahre nach der Bewältigung der Verletzungen der Informationssicherheit oder der Behebung der Schwachstellen aufbewahren, höchstens aber zehn Jahre.
+
+<sup>7</sup> Die Archivierung der Daten richtet sich nach den Vorschriften der Archivierungsgesetzgebung.
+
+<sup>8</sup> Die Bearbeitung von Personendaten durch das BACS[^16] zur Erfüllung seiner Aufgaben richtet sich nach den Artikeln 75–79.
 
 ## 2. Abschnitt: Klassifizierung von Informationen
 
@@ -244,7 +285,7 @@ Die Sicherheitsstufe «sehr hoher Schutz» gilt für Informatikmittel, wenn:
 
 <sup>1</sup> Die verpflichteten Behörden und Organisationen gewährleisten die Sicherheit der Informatikmittel, die sie für sich selbst oder im Auftrag einer anderen Behörde oder Organisation betreiben.
 
-<sup>2</sup> Die Bearbeitung von Personendaten im Rahmen der Netzwerküberwachung richtet sich sinngemäss nach den Artikeln 57*i*–57*q* RVOG[^5].
+<sup>2</sup> Die Bearbeitung von Personendaten im Rahmen der Netzwerküberwachung richtet sich sinngemäss nach den Artikeln 57*i*–57*q* RVOG[^17].
 
 ## 4. Abschnitt: Personelle Massnahmen
 
@@ -261,7 +302,7 @@ Die verpflichteten Behörden und Organisationen sorgen dafür, dass Personen, di
 
 <sup>2</sup> Sie können biometrische Verifikationsmethoden verwenden, wenn dies zur risikogerechten Identifizierung von Personen erforderlich ist. Die biometrischen Daten werden nach dem Wegfall der Zugangsberechtigung vernichtet.
 
-<sup>3</sup> Sie können zudem die AHV-Nummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung (AHV-Nummer) systematisch als Personenidentifikator verwenden.[^7]
+<sup>3</sup> Sie können zudem die AHV-Nummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^18] über die Alters- und Hinterlassenenversicherung (AHV-Nummer) systematisch als Personenidentifikator verwenden.[^19]
 
 ###### Art. 21 Restriktive Erteilung von Berechtigungen
 
@@ -293,7 +334,7 @@ Sie sind befugt:
 - c. Taschen- und Personenkontrollen durchzuführen;
 - d. unangemeldet Raumkontrollen, auch in Abwesenheit der Angestellten, durchzuführen.
 
-<sup>3</sup> Sie können in Sicherheitszonen, in denen «geheim» klassifizierte Informationen häufig bearbeitet oder Informatikmittel der Sicherheitsstufe «sehr hoher Schutz» betrieben werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1<sup>ter</sup> des Fernmeldegesetzes vom 30. April 1997[^8] (FMG) betreiben.
+<sup>3</sup> Sie können in Sicherheitszonen, in denen «geheim» klassifizierte Informationen häufig bearbeitet oder Informatikmittel der Sicherheitsstufe «sehr hoher Schutz» betrieben werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1<sup>ter</sup> des Fernmeldegesetzes vom 30. April 1997[^20] (FMG) betreiben.
 
 <sup>4</sup> Vorbehalten bleiben die besonderen Vorschriften für Sicherheitszonen gemäss völkerrechtlichen Verträgen nach Artikel 87 sowie für Schutzzonen von Anlagen nach der Gesetzgebung über den Schutz militärischer Anlagen.
 
@@ -365,7 +406,7 @@ Nicht durchgeführt wird die Personensicherheitsprüfung bei Anwärterinnen und 
 - c. Richterin oder Richter eines eidgenössischen Gerichts;
 - d. Bundesanwältin oder Bundesanwalt;
 - e. Mitglied der Aufsichtsbehörde über die Bundesanwaltschaft;
-- e<sup>bis</sup>.[^9] Leiterin oder Leiter des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten;
+- e<sup>bis</sup>.[^21] Leiterin oder Leiter des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten;
 - f. General;
 - g. kantonale Magistratsperson, die vom Volk oder vom kantonalen Parlament gewählt wird.
 
@@ -495,7 +536,7 @@ Sie kann einer anderen entscheidenden Stelle die Erklärung mitteilen, wenn die 
 
 - a. für eine andere sicherheitsempfindliche Tätigkeit nach diesem Gesetz einer Personensicherheitsprüfung untersteht;
 - b. einer Prüfung der Vertrauenswürdigkeit nach einem anderen Bundesgesetz untersteht;
-- c. als Angehörige der Armee einer Prüfung nach Artikel 113 des Militärgesetzes vom 3. Februar 1995[^10] untersteht.
+- c. als Angehörige der Armee einer Prüfung nach Artikel 113 des Militärgesetzes vom 3. Februar 1995[^22] untersteht.
 
 <sup>4</sup> Liegen der Fachstelle PSP bereits vor Abschluss der Beurteilung konkrete Anhaltspunkte vor, dass ein Sicherheitsrisiko bestehen könnte, so kann sie den Stellen nach den Absätzen 1–3 sowie der zu prüfenden Person die vorläufigen Erkenntnisse schriftlich mitteilen.
 
@@ -541,11 +582,11 @@ Die geprüfte Person hat nach Erhalt der Erklärung nach Artikel 39 Absatz 1 30 
 - b. die Berichtigung falscher Daten oder die Vernichtung nicht mehr aktueller Daten zu verlangen;
 - c. einen Bestreitungsvermerk anbringen zu lassen.
 
-<sup>2</sup> Die Einschränkung des Auskunftsrechts richtet sich nach Artikel 26 des Datenschutzgesetzes vom 25. September 2020[^11] (DSG).[^12]
+<sup>2</sup> Die Einschränkung des Auskunftsrechts richtet sich nach Artikel 26 DSG[^23].[^24]
 
-<sup>3</sup> Die Erklärung stellt einen Realakt nach Artikel 25*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^13] dar. Die geprüfte Person kann gegen eine Erklärung nach Artikel 39 Absatz 1 Buchstaben b–d innerhalb von 30 Tagen nach deren Erhalt beim Bundesverwaltungsgericht Beschwerde führen.
+<sup>3</sup> Die Erklärung stellt einen Realakt nach Artikel 25*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^25] dar. Die geprüfte Person kann gegen eine Erklärung nach Artikel 39 Absatz 1 Buchstaben b–d innerhalb von 30 Tagen nach deren Erhalt beim Bundesverwaltungsgericht Beschwerde führen.
 
-<sup>4</sup> Ist das Bundesgericht oder das Bundesverwaltungsgericht die entscheidende Stelle, so gilt Artikel 36 Absätze 2 und 4 des Bundespersonalgesetzes vom 24. März 2000[^14] sinngemäss.
+<sup>4</sup> Ist das Bundesgericht oder das Bundesverwaltungsgericht die entscheidende Stelle, so gilt Artikel 36 Absätze 2 und 4 des Bundespersonalgesetzes vom 24. März 2000[^26] sinngemäss.
 
 <sup>5</sup> Das Beschwerdeverfahren richtet sich im Übrigen nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -560,24 +601,24 @@ Die Fachstellen PSP betreiben ein Informationssystem. Dieses dient der Durchfüh
 - a. Personensicherheitsprüfungen;
 - b. Beurteilungen des Gefährdungs- oder Missbrauchspotenzials bezüglich der persönlichen Waffe;
 - c. Zuverlässigkeitskontrollen;
-- d. Prüfungen der Vertrauenswürdigkeit.[^15]
+- d. Prüfungen der Vertrauenswürdigkeit.[^27]
 
 <sup>2</sup> Jede Fachstelle PSP ist für die rechtmässige Bearbeitung der Personendaten im Informationssystem verantwortlich.
 
-<sup>3</sup> Im Informationssystem können besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c DSG[^16] bearbeitet werden, sofern dies zur Beurteilung des Sicherheitsrisikos erforderlich ist.[^17]
+<sup>3</sup> Im Informationssystem können besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c DSG[^28] bearbeitet werden, sofern dies zur Beurteilung des Sicherheitsrisikos erforderlich ist.[^29]
 
 <sup>3bis</sup>
 
 Anhand der Daten des Informationssystems darf ein Profiling, einschliesslich eines Profilings mit hohem Risiko, nach DSG durchgeführt werden, um die nachfolgenden persönlichen Aspekte einer natürlichen Person zu den Bearbeitungszwecken nach Absatz 1 zu analysieren, zu bewerten, zu beurteilen oder vorherzusagen:
 
 - a. Sicherheitsrisiko;
-- b. Gefährdungs- und Missbrauchspotenzial bezüglich der persönlichen Waffe.[^18]
+- b. Gefährdungs- und Missbrauchspotenzial bezüglich der persönlichen Waffe.[^30]
 
 <sup>4</sup>
 
 Das Informationssystem enthält folgende Daten:
 
-- a.[^19] Daten zur Identität der zu prüfenden oder geprüften Personen, einschliesslich der AHV-Nummer und der Passnummer;
+- a.[^31] Daten zur Identität der zu prüfenden oder geprüften Personen, einschliesslich der AHV-Nummer und der Passnummer;
 - b. die Daten nach den Artikeln 34 und 35;
 - c. die Beurteilung des Sicherheitsrisikos;
 - d. die Erklärung nach Artikel 39 Absatz 1;
@@ -591,10 +632,10 @@ Das Informationssystem enthält folgende Daten:
 
 Die Daten nach Absatz 4 können automatisch und systematisch durch Abfrage der folgenden Informationssysteme erhoben werden:
 
-- a.[^20] Strafregister-Informationssystem VOSTRA nach dem Strafregistergesetz vom 17. Juni 2016[^21];
-- b. nationaler Polizeiindex nach Artikel 17 des Bundesgesetzes vom 13. Juni 2008[^22] über die polizeilichen Informationssysteme des Bundes;
-- c. INDEX NDB nach Artikel 51 des Nachrichtendienstgesetzes vom 25. September 2015[^23];
-- d.[^24] die Datenbanken der Zentralstelle Waffen nach Artikel 32*a* Absatz 1 des Waffengesetzes vom 20. Juni 1997[^25].
+- a.[^32] Strafregister-Informationssystem VOSTRA nach dem Strafregistergesetz vom 17. Juni 2016[^33];
+- b. nationaler Polizeiindex nach Artikel 17 des Bundesgesetzes vom 13. Juni 2008[^34] über die polizeilichen Informationssysteme des Bundes;
+- c. INDEX NDB nach Artikel 51 des Nachrichtendienstgesetzes vom 25. September 2015[^35];
+- d.[^36] die Datenbanken der Zentralstelle Waffen nach Artikel 32*a* Absatz 1 des Waffengesetzes vom 20. Juni 1997[^37].
 
 ###### Art. 46 Zugriffsrechte und Datenbekanntgabe
 
@@ -614,7 +655,7 @@ Die folgenden Stellen haben über eine Schnittstelle Zugriff auf die nachstehend
 - a. die Fachstelle nach Artikel 51 Absatz 2 zur Durchführung des Betriebssicherheitsverfahrens nach den Artikeln 49–73 über das Informationssystem nach Artikel 70: auf die Daten nach Artikel 45 Absatz 4 Buchstaben a, d und e;
 - b.
   die Gruppe Verteidigung:
-  - 1. zur Erfüllung ihrer Aufgaben nach Artikel 13 des Bundesgesetzes vom 3. Oktober 2008[^26] über die militärischen Informationssysteme (MIG) über das Personalinformationssystem der Armee nach Artikel 12 MIG: auf die Daten nach Artikel 45 Absatz 4 Buchstaben a, d und e,
+  - 1. zur Erfüllung ihrer Aufgaben nach Artikel 13 des Bundesgesetzes vom 3. Oktober 2008[^38] über die militärischen Informationssysteme (MIG) über das Personalinformationssystem der Armee nach Artikel 12 MIG: auf die Daten nach Artikel 45 Absatz 4 Buchstaben a, d und e,
   - 2. zur Erfüllung ihrer Aufgaben nach Artikel 19 MIG über das Informationssystem Rekrutierung nach Artikel 18 MIG: auf die Daten nach Artikel 45 Absatz 4 Buchstaben a und e,
   - 3. zur Erfüllung ihrer Aufgaben nach Artikel 157 MIG über das Informationssystem Besuchsanträge nach Artikel 156 MIG: auf die Daten nach Artikel 45 Absatz 4 Buchstaben a und e,
   - 4. zur Erfüllung ihrer Aufgaben nach Artikel 163 MIG über das Informationssystem Zutrittskontrolle nach Artikel 162 MIG: auf die Daten nach Artikel 45 Absatz 4 Buchstaben a und e;
@@ -835,7 +876,7 @@ Der Betrieb hat nach Eröffnung einer Verfügung der Fachstelle BS 30 Tage Zeit,
 - c. einen Bestreitungsvermerk anbringen zu lassen;
 - d. beim Bundesverwaltungsgericht Beschwerde zu führen.
 
-<sup>2</sup> Die Einschränkung des Auskunftsrechts richtet sich nach Artikel 26 DSG[^27].[^28]
+<sup>2</sup> Die Einschränkung des Auskunftsrechts richtet sich nach Artikel 26 DSG[^39].[^40]
 
 ## 7. Abschnitt: Bearbeitung von Personendaten
 
@@ -843,7 +884,7 @@ Der Betrieb hat nach Eröffnung einer Verfügung der Fachstelle BS 30 Tage Zeit,
 
 <sup>1</sup> Die Fachstelle BS betreibt zur Durchführung und Bewirtschaftung des Betriebssicherheitsverfahrens ein Informationssystem.
 
-<sup>2</sup> Im Informationssystem können besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c DSG[^29] bearbeitet werden, sofern dies zur Durchführung des Betriebssicherheitsverfahrens erforderlich ist.[^30]
+<sup>2</sup> Im Informationssystem können besonders schützenswerte Personendaten nach Artikel 5 Buchstabe c DSG[^41] bearbeitet werden, sofern dies zur Durchführung des Betriebssicherheitsverfahrens erforderlich ist.[^42]
 
 <sup>3</sup>
 
@@ -890,88 +931,188 @@ Der Bundesrat regelt:
 - d. die Datensicherheit im Informationssystem nach Artikel 70;
 - e. die periodische Kontrolle der Bearbeitung von Personendaten durch eine externe Stelle.
 
-# 5. Kapitel: Kritische Infrastrukturen
+# 5. Kapitel: Massnahmen des Bundes zum Schutz der Schweiz vor Cyberbedrohungen[^43]
 
-###### Art. 74 Aufgaben des Bundes
+## 1. Abschnitt: Allgemeine Bestimmungen[^44]
 
-<sup>1</sup> Der Bund unterstützt die Betreiberinnen von kritischen Infrastrukturen, um zu gewährleisten, dass Netz- und Systemunterbrechungen sowie Missbräuche selten, von kurzer Dauer und beherrschbar sind und das Schadensausmass gering ist.
+###### Art. 73a[^45] Grundsatz
 
-<sup>2</sup>
-
-Die Unterstützung im Bereich der Informationssicherheit umfasst:
-
-- a. die frühzeitige Identifizierung und Bewertung von Bedrohungen, Gefahren, Schwachstellen und Sicherheitslücken;
-- b. die Erkennung von Vorfällen;
-- c. die Erhaltung und Wiederherstellung der Informationssicherheit nach einem Vorfall;
-- d. die Nachbearbeitung von Vorfällen.
-
-<sup>3</sup> Der Bund führt einen nationalen Frühwarndienst und eine Anlaufstelle für präventive und reaktive Massnahmen im Bereich der technischen Informationssicherheit.
-
-<sup>4</sup> Er sorgt dafür, dass die Betreiberinnen von kritischen Infrastrukturen mit den zuständigen Stellen des Bundes sowie gegenseitig Informationen sicher austauschen können.
-
-<sup>5</sup> Der Bundesrat bezeichnet die für diese Aufgaben zuständigen Stellen des Bundes.
-
-###### Art. 75 Bearbeitung von Personendaten
-
-<sup>1</sup> Die Stellen nach Artikel 74 Absatz 5 können zur Erfüllung ihrer Aufgaben Adressierungselemente nach Artikel 3 Buchstabe f FMG[^31] und damit zusammenhängende Personendaten bearbeiten.
+<sup>1</sup> Zum Schutz der Schweiz vor Cyberbedrohungen erstellt das BACS technische Analysen zur Bewertung und Abwehr von Cybervorfällen und Cyberbedrohungen sowie zur Identifikation und Behebung von Schwachstellen.
 
 <sup>2</sup>
 
-Sie können die Daten nach Absatz 1 auch bearbeiten, wenn diese:
+Gestützt auf die Analysen nimmt das BACS insbesondere folgende Aufgaben wahr:
 
-- a. Informationen über religiöse, weltanschauliche oder politische Ansichten enthalten; die Bearbeitung ist nur zulässig, wenn sie für die Bewertung von konkreten Bedrohungen und Gefahren im Bereich der Informationssicherheit erforderlich ist;
-- b. Informationen über administrative oder strafrechtliche Verfolgungen und Sanktionen enthalten.
+- a. Sensibilisierung und Warnung der Öffentlichkeit in Bezug auf Cyberbedrohungen;
+- b. Warnung von betroffenen Behörden, Organisationen und Personen bei unmittelbaren Cyberbedrohungen oder laufenden Cyberangriffen;
+- c. Veröffentlichung von Informationen zur Cybersicherheit sowie von Empfehlungen für präventive und reaktive Massnahmen gegen Cybervorfälle;
+- d. Entgegennahme und Bearbeitung von Meldungen zu Cybervorfällen und Cyberbedrohungen;
+- e. Unterstützung von Betreiberinnen kritischer Infrastrukturen.
 
-<sup>3</sup> Die Personendaten können bearbeitet werden, ohne dass dies für die betroffenen Personen ersichtlich ist.
+###### Art. 73b[^46] Meldungen
 
-<sup>4</sup> Liegen konkrete Hinweise auf den Missbrauch einer Identität oder auf die unberechtigte Verwendung von Adressierungselementen vor, so sind die betroffenen Personen zu informieren. Vorbehalten bleibt Artikel 20 DSG[^32].[^33]
+<sup>1</sup> Das BACS nimmt Meldungen zu Cybervorfällen und Cyberbedrohungen entgegen. Die Meldungen können anonym erfolgen.
 
-###### Art. 76 Zusammenarbeit im Inland
+<sup>2</sup> Das BACS analysiert die Meldungen bezüglich ihrer Bedeutung für den Schutz der Schweiz vor Cyberbedrohungen. Es gibt auf Antrag eine Empfehlung zum weiteren Vorgehen ab, sofern dafür keine weiteren Analysen und Abklärungen erforderlich sind.
 
-<sup>1</sup> Die Stellen nach Artikel 74 Absatz 5 können den Betreiberinnen von kritischen Infrastrukturen Personendaten nach Artikel 75 bekanntgeben, sofern dies zur Gewährleistung der Informationssicherheit zweckmässig ist.
+<sup>3</sup> Erhält das BACS Kenntnis von einer Schwachstelle, so informiert es umgehend die Herstellerin der betroffenen Hard- oder Software und setzt ihr zur Behebung der Schwachstelle eine angemessene Frist. Es weist sie darauf hin, dass eine Missachtung beschaffungsrechtlich sanktioniert werden kann (Art. 44 Abs. 1 Bst. f<sup>bis</sup> des Bundesgesetzes vom 21. Juni 2019[^47] über das öffentliche Beschaffungswesen) und dass das BACS nach Fristablauf Informationen zur Schwachstelle nach Artikel 73*c*Absatz 2 veröffentlichen kann.
 
-<sup>2</sup> Sie können den Anbieterinnen und Betreiberinnen von Informatik- und Kommunikationsdiensten Personendaten nach Artikel 75 bekanntgeben, sofern dies zur Gewährleistung der Informationssicherheit von kritischen Infrastrukturen erforderlich ist.
+###### Art. 73c[^48] Veröffentlichung von Informationen aus Meldungen
 
-<sup>3</sup> Die Betreiberinnen von kritischen Infrastrukturen sowie die Anbieterinnen und Betreiberinnen von Informatik- und Kommunikationsdiensten können den Stellen nach Artikel 74 Absatz 5 Daten, einschliesslich Personendaten, die sich auf einen bestimmten Vorfall beziehen, bekanntgeben. Die Stellen nach Artikel 74 Absatz 5 dürfen diese Daten nur mit ausdrücklicher Einwilligung der Datenlieferantinnen zu Strafverfolgungszwecken weitergeben.
+<sup>1</sup> Das BACS kann Informationen zu Cybervorfällen veröffentlichen, sofern dies dem Schutz vor Cyberbedrohungen dient. Diese Informationen dürfen nur dann Aufschluss über die betroffene natürliche oder juristische Person geben, sofern diese einwilligt und es sich um missbräuchlich verwendete Identifikationsmerkmale und Adressierungselemente handelt.
 
-###### Art. 77 Internationale Zusammenarbeit
+<sup>2</sup> Das BACS kann Informationen zu Schwachstellen unter Angabe der betroffenen Hard- oder Software veröffentlichen, sofern die Herstellerin einwilligt oder die Schwachstelle nicht innert der Frist nach Artikel 73*b* Absatz 3 behoben hat.
 
-<sup>1</sup> Die Stellen nach Artikel 74 Absatz 5 können mit ausländischen und internationalen Stellen, die für den Schutz kritischer Infrastrukturen zuständig sind, Daten nach Artikel 75 austauschen, wenn sie diese Daten für die Erfüllung von Aufgaben benötigen, die den Aufgaben nach Artikel 74 entsprechen.
+###### Art. 73d[^49] Weiterleitung von Informationen
 
-<sup>2</sup> Der Datenaustausch nach Absatz 1 ist nur dann zulässig, wenn die ausländischen und internationalen Stellen die bestimmungsgemässe Verwendung gewährleisten.
+<sup>1</sup> Das BACS kann Informationen aus Meldungen an Behörden und Organisationen weiterleiten, die im Bereich der Cybersicherheit tätig sind. Diese Informationen dürfen nur dann Personendaten umfassen, wenn die betroffene Person einwilligt.
 
-<sup>3</sup> Werden die Daten für ein rechtliches Verfahren im Ausland benötigt, so gelten die Bestimmungen über die Amts- und Rechtshilfe.
+<sup>2</sup> Ergeben sich aus der Meldung eines Cybervorfalls oder dessen Analyse Informationen, die für das frühzeitige Erkennen und Verhindern von Bedrohungen der inneren oder äusseren Sicherheit, für die Beurteilung der Bedrohungslage oder für die nachrichtendienstliche Frühwarnung zum Schutz kritischer Infrastrukturen nach Artikel 6 Absätze 1 Buchstabe a, 2 und 5 des Nachrichtendienstgesetzes vom 25. September 2015[^50] (NDG) erforderlich sind, so leitet das BACS diese Informationen an den NDB weiter.
 
-###### Art. 78 Informationssystem zur Unterstützung von kritischen Infrastrukturen
+<sup>3</sup> Erhalten Mitarbeiterinnen und Mitarbeiter des BACS im Zusammenhang mit einer Meldung oder deren Analyse Hinweise auf eine mögliche Straftat, so zeigen sie diese abweichend von Artikel 22*a* Absatz 1 des Bundespersonalgesetzes vom 24. März 2000[^51] ausschliesslich der Leiterin oder dem Leiter des BACS an. Diese oder dieser kann Anzeige bei den Strafverfolgungsbehörden erstatten, sofern dies aufgrund der Schwere der möglichen Straftat geboten scheint.
 
-<sup>1</sup> Die Stellen nach Artikel 74 Absatz 5 betreiben ein Informationssystem, um den sicheren Austausch von Informationen mit den Betreiberinnen von kritischen Infrastrukturen zu gewährleisten.
+<sup>4</sup> Strafrechtlich geschützte Geheimnisse darf das BACS nur nach den Vorgaben von Artikel 320 des Strafgesetzbuches[^52] weiterleiten.
+
+###### Art. 74[^53] Unterstützung von Betreiberinnen kritischer Infrastrukturen
+
+<sup>1</sup> Das BACS unterstützt die Betreiberinnen kritischer Infrastrukturen beim Schutz vor Cyberbedrohungen.
 
 <sup>2</sup>
 
-Das Informationssystem enthält folgende Informationen:
+Es stellt ihnen insbesondere folgende Hilfsmittel unentgeltlich und zur freiwilligen Nutzung zur Verfügung:
 
-- a. Beschreibungen und Einschätzungen von Bedrohungen und Gefahren;
-- b. Anweisungen zur technischen Erkennung und Behebung von Vorfällen;
-- c. Vorfallanalysen und Sicherheitsempfehlungen;
-- d. Analysen betreffend Schwachstellen von Informatikmitteln;
-- e. Korrespondenz.
+- a. ein Kommunikationssystem für den sicheren Informationsaustausch;
+- b. technische Informationen zu aktuellen Cyberbedrohungen sowie Empfehlungen für präventive und reaktive Massnahmen gegen Cybervorfälle;
+- c. technische Instrumente und Anleitungen zur Erkennung von Cybervorfällen, die auf den erhöhten Schutzbedarf kritischer Infrastrukturen ausgerichtet sind.
 
-<sup>3</sup> Die Informationen nach Absatz 2 können auch Personendaten nach Artikel 75 enthalten.
+<sup>3</sup> Es kann sie bei der Bewältigung von Cybervorfällen und der Behebung von Schwachstellen beraten und unterstützen, wenn die Funktionsfähigkeit der betroffenen kritischen Infrastruktur gefährdet ist und, sofern es sich um private Betreiberinnen handelt, die Beschaffung gleichwertiger Unterstützung auf dem Markt nicht rechtzeitig möglich ist.
+
+<sup>4</sup> Es kann zur Analyse eines Cybervorfalls mit dem Einverständnis der betroffenen Betreiberin auf deren Informationen und Informatikmittel zugreifen.
+
+## 2. Abschnitt:[^54] Pflicht zur Meldung von Cyberangriffen
+
+###### Art. 74a Grundsätze
+
+<sup>1</sup> Behörden und Organisationen nach Artikel 74*b*müssen dafür sorgen, dass dem BACS Cyberangriffe auf ihre Informatikmittel gemeldet werden.
+
+<sup>2</sup> Das BACS erteilt interessierten Behörden und Organisationen Auskunft darüber, ob sie der Meldepflicht unterstellt sind und erlässt auf Antrag eine entsprechende Verfügung.
+
+<sup>3</sup> Durch die Meldung eines Cyberangriffs haben die meldepflichtigen Behörden und Organisationen Anspruch auf die Unterstützung des BACS bei der Vorfallbewältigung nach Artikel 74 Absatz 3.
+
+<sup>4</sup> Die Meldepflicht dient ausschliesslich dazu, dass das BACS Angriffsmuster auf kritische Infrastrukturen frühzeitig erkennen und dadurch mögliche Betroffene warnen und ihnen geeignete Präventions- und Abwehrmassnahmen empfehlen kann.
+
+###### Art. 74b Meldepflichtige Behörden und Organisationen
+
+<sup>1</sup>
+
+Die Meldepflicht gilt für:
+
+- a. Hochschulen nach Artikel 2 Absatz 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September 2011[^55];
+- b. Bundes-, Kantons- und Gemeindebehörden sowie interkantonale, kantonale und interkommunale Organisationen, mit Ausnahme der Gruppe Verteidigung, wenn die Armee Assistenzdienst nach Artikel 67 oder Aktivdienst nach Artikel 76 des Militärgesetzes vom 3. Februar 1995[^56] leistet;
+- c. Organisationen mit öffentlich-rechtlichen Aufgaben in den Bereichen Sicherheit und Rettung, Trinkwasserversorgung, Abwasseraufbereitung und Abfallentsorgung;
+- d. Unternehmen, die in den Bereichen Energieversorgung nach Artikel 6 Absatz 1 des Energiegesetzes vom 30. September 2016[^57], Energiehandel, Energiemessung oder Energiesteuerung tätig sind, mit Ausnahme der Bewilligungsinhaber gemäss Kernenergiegesetz vom 21. März 2003[^58], sofern ein Cyberangriff auf eine Kernanlage erfolgt;
+- e. Unternehmen, die dem Bankengesetz vom 8. November 1934[^59], dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^60] oder dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^61] unterstehen;
+- f. Gesundheitseinrichtungen, die auf der kantonalen Spitalliste nach Artikel 39 Absatz 1 Buchstabe e des Bundesgesetzes vom 18. März 1994[^62] über die Krankenversicherung aufgeführt sind;
+- g. medizinische Laboratorien mit einer Bewilligung nach Artikel 16 Absatz 1 des Epidemiengesetzes vom 28. September 2012[^63];
+- h. Unternehmen, die für die Herstellung, das Inverkehrbringen und die Einfuhr von Arzneimitteln eine Bewilligung nach dem Heilmittelgesetz vom 15. Dezember 2000[^64] haben;
+- i. Organisationen, die Leistungen zur Absicherung gegen die Folgen von Krankheit, Unfall, Arbeits- und Erwerbsunfähigkeit, Alter, Invalidität und Hilflosigkeit erbringen;
+- j. die Schweizerische Radio- und Fernsehgesellschaft;
+- k. Nachrichtenagenturen von nationaler Bedeutung;
+- l. Anbieterinnen von Postdiensten, die nach Artikel 4 Absatz 1 des Postgesetzes vom 17. Dezember 2010[^65] bei der Postkommission registriert sind;
+- m. Eisenbahnunternehmen nach Artikel 5 oder 8*c* des Eisenbahngesetzes vom 20. Dezember 1957[^66] sowie Seilbahn-, Trolleybus-, Autobus- und Schifffahrtsunternehmen mit einer Konzession nach Artikel 6 des Personenbeförderungsgesetzes vom 20. März 2009[^67];
+- n. Unternehmen der Zivilluftfahrt, die über eine Bewilligung des Bundesamtes für Zivilluftfahrt verfügen, sowie die Landesflughäfen gemäss Sachplan Infrastruktur der Luftfahrt;
+- o. Unternehmen, die nach dem Seeschifffahrtsgesetz vom 23. September 1953[^68] Güter auf dem Rhein befördern, sowie Unternehmen, welche die Registrierung, Ladung oder Löschung im Hafen Basel betreiben;
+- p. Unternehmen, welche die Bevölkerung mit unentbehrlichen Gütern des täglichen Bedarfs versorgen und deren Ausfall oder Beeinträchtigung zu erheblichen Versorgungsengpässen führen würde;
+- q. Anbieterinnen von Fernmeldediensten, die beim Bundesamt für Kommunikation nach Artikel 4 Absatz 1 FMG[^69] registriert sind;
+- r. Registerbetreiberinnen und Registrare von Internet-Domains nach Artikel 28*b* FMG;
+- s. Anbieterinnen und Betreiberinnen von Diensten und Infrastrukturen, die der Ausübung der politischen Rechte dienen;
+- t. Anbieterinnen und Betreiberinnen von Cloudcomputing, Suchmaschinen, digitalen Sicherheits- und Vertrauensdiensten sowie Rechenzentren, sofern sie einen Sitz in der Schweiz haben;
+- u.
+  Herstellerinnen von Hard- oder Software, deren Produkte von kritischen Infrastrukturen genutzt werden, sofern die Hard- oder Software einen Fernwartungszugang hat oder zu einem der folgenden Zwecken eingesetzt wird:
+  - 1. Steuerung und Überwachung von betriebstechnischen Systemen und Prozessen,
+  - 2. Gewährleistung der öffentlichen Sicherheit.
+
+<sup>2</sup> Bei Behörden und Organisationen, die auch Tätigkeiten ausüben, die nicht unter Absatz 1 fallen, besteht keine Meldepflicht für Cyberangriffe, die sich ausschliesslich auf diese Tätigkeiten auswirken.
+
+<sup>3</sup> Die Meldepflicht nach Absatz 1 gilt für Cyberangriffe, die sich in der Schweiz auswirken, auch wenn sich die betroffenen Informatikmittel im Ausland befinden.
+
+###### Art. 74c Ausnahmen von der Meldepflicht
+
+Der Bundesrat nimmt Behörden und Organisationen von der Meldepflicht nach Artikel 74*b*aus, wenn durch Cyberangriffe ausgelöste Funktionsstörungen nur geringe Auswirkungen auf das Funktionieren der Wirtschaft oder das Wohlergehen der Bevölkerung haben.
+
+###### Art. 74d Zu meldende Cyberangriffe
+
+Ein Cyberangriff muss gemeldet werden, wenn er:
+
+- a. die Funktionsfähigkeit der betroffenen kritischen Infrastruktur gefährdet;
+- b. zu einer Manipulation oder zu einem Abfluss von Informationen geführt hat;
+- c. über einen längeren Zeitraum unentdeckt blieb, insbesondere wenn Anzeichen dafür bestehen, dass er zur Vorbereitung weiterer Cyberangriffe ausgeführt wurde; oder
+- d. mit Erpressung, Drohung oder Nötigung verbunden ist.
+
+###### Art. 74e Frist und Inhalt der Meldung
+
+<sup>1</sup> Die Meldung muss innert 24 Stunden nach der Entdeckung des Cyberangriffs erfolgen.
+
+<sup>2</sup> Sie muss Informationen zur meldepflichtigen Behörde oder Organisation, zur Art und Ausführung des Cyberangriffs, zu seinen Auswirkungen, zu ergriffenen Massnahmen und, soweit bekannt, zum geplanten weiteren Vorgehen enthalten.
+
+<sup>3</sup> Sind zum Zeitpunkt der Meldung nicht alle erforderlichen Informationen bekannt, so ergänzt die meldepflichtige Behörde oder Organisation die Meldung, sobald sie über neue Informationen verfügt.
+
+<sup>4</sup> Wer die Meldepflicht für eine Behörde oder Organisation zu erfüllen hat, muss im Rahmen der Meldung keine Angaben machen, die sie oder ihn strafrechtlich belasten.
+
+<sup>5</sup> Das BACS informiert die meldepflichtige Behörde oder Organisation, sobald alle Angaben zur Erfüllung der Meldepflicht vorliegen.
+
+###### Art. 74f Übermittlung der Meldung
+
+<sup>1</sup> Für die elektronische Meldung von Cyberangriffen stellt das BACS ein sicheres System zur Übermittlung der Meldung zur Verfügung.
+
+<sup>2</sup> Das System muss den meldepflichtigen Behörden und Organisationen ermöglichen, die Meldung des Cyberangriffs oder seiner Auswirkungen gesamthaft oder in Teilen an weitere Behörden zu übermitteln.
+
+<sup>3</sup> Sind zur Erfüllung einer Meldepflicht gegenüber weiteren Behörden Informationen erforderlich, die über Artikel 74*e* hinausgehen, so muss das System den meldepflichtigen Behörden und Organisationen ermöglichen, diese Informationen direkt an die betreffenden Behörden zu übermitteln, ohne dass das BACS darauf Zugriff hat.
+
+## 3. Abschnitt: Datenschutz und Informationsaustausch[^70]
+
+###### Art. 75[^71] Bearbeitung von Personendaten
+
+<sup>1</sup>
+
+Das BACS kann zur Erfüllung seiner Aufgaben Personendaten bearbeiten, einschliesslich Adressierungselemente nach Artikel 3 Buchstabe f FMG[^72] und damit zusammenhängende besonders schützenswerte Personendaten, die Informationen enthalten über:
+
+- a. religiöse, weltanschauliche oder politische Ansichten; die Bearbeitung ist nur zulässig, wenn sie für die Bewertung von konkreten Bedrohungen und Gefahren im Bereich der Cybersicherheit erforderlich ist;
+- b. administrative oder strafrechtliche Verfolgungen und Sanktionen.
+
+<sup>2</sup> Bei der Bearbeitung von Personendaten oder bei konkreten Hinweisen auf den Missbrauch einer Identität oder auf die unberechtigte Verwendung von Adressierungselementen informiert das BACS die betroffenen Personen, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist und keine überwiegenden öffentlichen Interessen entgegenstehen.
+
+###### Art. 76[^73] Zusammenarbeit im Inland
+
+<sup>1</sup> Das BACS und die Betreiberinnen kritischer Infrastrukturen können Personendaten untereinander austauschen, sofern dies zum Schutz vor Cyberbedrohungen erforderlich ist.
+
+<sup>2</sup> Das BACS und die Fernmeldedienstanbieterinnen können Adressierungselemente und damit zusammenhängende Personendaten untereinander austauschen, sofern dies zum Schutz vor Cyberbedrohungen erforderlich ist.
+
+###### Art. 76a[^74] Unterstützung für Behörden
+
+<sup>1</sup> Das BACS unterstützt den NDB mit periodischen Auswertungen zu Anzahl, Art und Ausmass von Cyberangriffen sowie, auf Anfrage, mit technischen Analysen von Cyberbedrohungen.
+
+<sup>2</sup> Es gewährt dem NDB zum Zweck des frühzeitigen Erkennens und Verhinderns von Bedrohungen der inneren oder äusseren Sicherheit, zur Beurteilung der Bedrohungslage und zur nachrichtendienstlichen Frühwarnung zum Schutz kritischer Infrastrukturen nach Artikel 6 Absätze 1 Buchstabe a, 2 und 5 NDG[^75] Zugriff auf Informationen, welche die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen betreffen.
+
+<sup>3</sup> Es gewährt den Strafverfolgungsbehörden Zugriff auf Informationen, welche die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen betreffen.
+
+<sup>4</sup> Es gewährt den kantonalen Stellen, die für die Cybersicherheit zuständig sind, Zugriff auf Informationen, die für den Schutz vor Cyberbedrohungen erforderlich sind.
+
+###### Art. 77[^76] Internationale Zusammenarbeit
+
+<sup>1</sup> Das BACS kann mit ausländischen und internationalen Stellen, die für die Cybersicherheit zuständig sind, Informationen austauschen, die Aufschluss über die Identität und die Vorgehensweise der Verursacherinnen und Verursacher von Cyberangriffen geben, wenn sie diese zur Erfüllung von Aufgaben benötigen, die denjenigen des BACS entsprechen. Umfasst der Informationsaustausch auch Personendaten, sind Artikel 16 und 17 DSG[^77] zu beachten.
+
+<sup>2</sup> Der Informationsaustausch nach Absatz 1 ist nur dann zulässig, wenn die ausländischen und internationalen Stellen die bestimmungsgemässe Verwendung gewährleisten.
+
+###### Art. 78[^78]
 
 ###### Art. 79 Datenaufbewahrung und -archivierung
 
-<sup>1</sup> Die Stellen nach Artikel 74 Absatz 5 bewahren Personendaten nur so lange auf, wie dies zur Abwehr von Gefahren oder zur Erkennung von Vorfällen zweckmässig ist, höchstens jedoch fünf Jahre.
+<sup>1</sup> Das BACS bewahrt Personendaten nur so lange auf, wie dies zur Erkennung von Cyberbedrohungen oder zur Bewältigung von Cybervorfällen zweckmässig ist, höchstens jedoch fünf Jahre ab der letzten Verwendung zu diesem Zweck. Bei besonders schützenswerten Personendaten beträgt die Frist zwei Jahre.[^79]
 
 <sup>2</sup> Die Archivierung der Daten richtet sich nach den Vorschriften der Archivierungsgesetzgebung.
 
-###### Art. 80 Bestimmungen des Bundesrats
-
-Der Bundesrat regelt:
-
-- a. die Aufgabenteilung, die Zusammenarbeit und den Austausch von Informationen zwischen den Stellen nach Artikel 74 Absatz 5 und dem NDB;
-- b. die Bekanntgabe von Informationen an Betreiberinnen von kritischen Infrastrukturen, Dritte sowie ausländische und internationale Stellen;
-- c. die Verantwortung für den Datenschutz in Zusammenhang mit dem Informationssystem nach Artikel 78 sowie die Datensicherheit;
-- d. die periodische Kontrolle der Bearbeitung von Personendaten im Informationssystem nach Artikel 78 durch eine externe Stelle.
+###### Art. 80[^80]
 
 # 6. Kapitel: Organisation und Vollzug
 
@@ -1104,7 +1245,7 @@ Die Koordination mit anderen Erlassen wird im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: <br>Artikel 87: 1. Mai 2022[^34] <br>Die übrigen Bestimmungen: 1. Januar 2024[^35]
+Datum des Inkrafttretens: <br>Artikel 87: 1. Mai 2022[^81] <br>Die übrigen Bestimmungen: 1. Januar 2024[^82]
 
 Anhang 1
 
@@ -1114,7 +1255,7 @@ Anhang 1
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^36]
+…[^83]
 
 Anhang 2
 
@@ -1122,42 +1263,89 @@ Anhang 2
 
 # Koordination anderer Erlasse
 
-…[^37]
+…[^84]
 
-[^1]: SR 101
-[^2]: BBl 2017 2953
-[^3]: SR 172.010
-[^4]: SR 152.3
+[^1]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^2]: SR 101
+[^3]: BBl 2017 2953
+[^4]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
 [^5]: SR 172.010
-[^6]: SR 831.10
-[^7]: Fassung gemäss Anhang Ziff. 40 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2024 (AS 2021 758; 2023 650; BBl 2019 7359).
-[^8]: SR 784.10
-[^9]: Eingefügt durch Ziff. I der BG vom 17. Juni 2022 (Leiterin oder Leiter des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Jan. 2024 (AS 2023 734; BBl 2022 345, 432).
-[^10]: SR 510.10
-[^11]: SR 235.1
-[^12]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^13]: SR 172.021
-[^14]: SR 172.220.1
-[^15]: Fassung gemäss Ziff. II 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 117, 650; BBl 2021 3046).
-[^16]: SR 235.1
-[^17]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^18]: Eingefügt durch Ziff. II 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 117, 650; BBl 2021 3046).
+[^6]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^7]: SR 152.3
+[^8]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^9]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 168, 173; BBl 2023 84).
+[^10]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^11]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^12]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^13]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^14]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^15]: SR 235.1
+[^16]: Ausdruck gemäss Ziff. I der V vom 7. März 2025, in Kraft seit 1. April 2025 (AS 2025 168). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^17]: SR 172.010
+[^18]: SR 831.10
 [^19]: Fassung gemäss Anhang Ziff. 40 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2024 (AS 2021 758; 2023 650; BBl 2019 7359).
-[^20]: Fassung gemäss Anhang 2 Ziff. 4, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^21]: SR 330
-[^22]: SR 361
-[^23]: SR 121
-[^24]: Eingefügt durch Ziff. II 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 117, 650; BBl 2021 3046).
-[^25]: SR 514.54
-[^26]: SR 510.91
-[^27]: SR 235.1
-[^28]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^29]: SR 235.1
-[^30]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^31]: SR 784.10
-[^32]: SR 235.1
-[^33]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^34]: BRB vom 6. April 2022
-[^35]: V vom 8. Nov. 2023 (AS 2023 650)
-[^36]: Die Änderungen können unter AS 2022 232 konsultiert werden.
-[^37]: Die Koordinationbestimmungen können unter AS 2022 232 konsultiert werden.
+[^20]: SR 784.10
+[^21]: Eingefügt durch Ziff. I der BG vom 17. Juni 2022 (Leiterin oder Leiter des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Jan. 2024 (AS 2023 734; BBl 2022 345, 432).
+[^22]: SR 510.10
+[^23]: SR 235.1
+[^24]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^25]: SR 172.021
+[^26]: SR 172.220.1
+[^27]: Fassung gemäss Ziff. II 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 117, 650; BBl 2021 3046).
+[^28]: SR 235.1
+[^29]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^30]: Eingefügt durch Ziff. II 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 117, 650; BBl 2021 3046).
+[^31]: Fassung gemäss Anhang Ziff. 40 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2024 (AS 2021 758; 2023 650; BBl 2019 7359).
+[^32]: Fassung gemäss Anhang 2 Ziff. 4, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^33]: SR 330
+[^34]: SR 361
+[^35]: SR 121
+[^36]: Eingefügt durch Ziff. II 2 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 117, 650; BBl 2021 3046).
+[^37]: SR 514.54
+[^38]: SR 510.91
+[^39]: SR 235.1
+[^40]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^41]: SR 235.1
+[^42]: Fassung gemäss Anhang 2 Ziff. 5, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^43]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^44]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^45]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^46]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^47]: SR 172.056.1
+[^48]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^49]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^50]: SR 121
+[^51]: SR 172.220.1
+[^52]: SR 311.0
+[^53]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^54]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^55]: SR 414.20
+[^56]: SR 510.10
+[^57]: SR 730.0
+[^58]: SR 732.1
+[^59]: SR 952.0
+[^60]: SR 961.01
+[^61]: SR 958.1
+[^62]: SR 832.10
+[^63]: SR 818.101
+[^64]: SR 812.21
+[^65]: SR 783.0
+[^66]: SR 742.101
+[^67]: SR 745.1
+[^68]: SR 747.30
+[^69]: SR 784.10
+[^70]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^71]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^72]: SR 784.10
+[^73]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^74]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^75]: SR 121
+[^76]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^77]: SR 235.1
+[^78]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), mit Wirkung seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^79]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^80]: Aufgehoben durch Ziff. I des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), mit Wirkung seit 1. April 2025 (AS 2024 257; 2025 173; BBl 2023 84).
+[^81]: BRB vom 6. April 2022
+[^82]: V vom 8. Nov. 2023 (AS 2023 650)
+[^83]: Die Änderungen können unter AS 2022 232 konsultiert werden.
+[^84]: Die Koordinationbestimmungen können unter AS 2022 232 konsultiert werden.
