@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.100"
 title: "Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/246608/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14507"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Einführungsgesetz zum
 Berufsbildungsgesetz
-Vom 8. Mai 2006 (Stand 1. August 2022)
+Vom 8. Mai 2006 (Stand 1. April 2025)
 Der Kantonsrat Schaffhausen,
 gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung (BBG) vom
 13. Dezember 2002,
@@ -129,7 +129,7 @@ Das Erziehungsdepartement ist zuständig für Verfügungen, welche die Gesetzgeb
 2
 
 Zur Erfüllung der Vollzugsaufgaben führt das Erziehungsdepartement eine
-Dienststelle Mittelschul- und Berufsbildung. *
+Dienststelle Berufsbildung und Berufsberatung. *
 3
 
 Art. 5
@@ -138,17 +138,24 @@ Zuständigkeitsbereiche
 
 Der Regierungsrat bestimmt durch Verordnung die Einzelheiten für den
 Vollzug und bezeichnet die Aufgabenbereiche des Regierungsrates, des
-Berufsbildungsrates, der Aufsichtskommissionen, des Erziehungsdepartements und der zuständigen Abteilungen der Dienststelle Mittelschul- und
-Berufsbildung. *
+Berufsbildungsrates, der Aufsichtskommissionen, des Erziehungsdepartements und der zuständigen Abteilungen der Dienststelle Berufsbildung und
+Berufsberatung. *
 1
 
-3 Berufsberatung
+3 Berufsberatung und Case Management Berufsbildung *
 Art. 6
 
 Berufs-, Studien- und Laufbahnberatung
 
-Die zuständige Abteilung der Dienststelle Mittelschul- und Berufsbildung
-sorgt für die sachkundige Durchführung der Berufs-, Studien- und Laufbahnberatung. *
+Die zuständige Abteilung der Dienststelle Berufsbildung und Berufsberatung sorgt für die sachkundige Durchführung der Berufs-, Studien- und Laufbahnberatung. *
+1
+
+Art. 6a *
+
+Case Management Berufsbildung
+
+Die Dienststelle Berufsbildung und Berufsberatung sorgt für ein bedarfsgerechtes Angebot im Bereich Case Management für Jugendliche und junge
+Erwachsene bis 25 Jahre, bei denen ein erfolgreicher Abschluss auf der Sekundarstufe II erheblich gefährdet ist.
 1
 
 4 Berufliche Grundausbildung
@@ -162,6 +169,12 @@ Vorbereitung auf die berufliche Grundbildung für Personen mit individuellen
 Bildungsdefiziten am Ende der obligatorischen Schulzeit.
 1
 
+3
+
+412.100
+
+Kanton Schaffhausen
+
 Er kann selbst Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
 anbieten.
 2
@@ -169,12 +182,6 @@ anbieten.
 Das Erziehungsdepartement kann den Abschluss von Lehrgängen zur Vorbereitung auf die berufliche Grundbildung mit einem kantonalen Ausweis
 zertifizieren.
 3
-
-3
-
-412.100
-
-Kanton Schaffhausen
 
 4.2 Berufliche Grundbildung
 4.2.1 Allgemeine Vorschriften
@@ -221,6 +228,12 @@ Art. 12
 schulische Bildung.
 1
 
+4
+
+Kanton Schaffhausen
+
+412.100
+
 Die Abteilung Berufsbildung sorgt unter Mitwirkung der Organisationen der
 Arbeitswelt für ein ausreichendes Angebot an überbetrieblichen Kursen und
 vergleichbaren dritten Lernorten. *
@@ -229,12 +242,6 @@ vergleichbaren dritten Lernorten. *
 Besteht keine Organisation der Arbeitswelt, so kann das Erziehungsdepartement die Durchführung der überbetrieblichen Kurse für Lernende in Zusammenarbeit mit den interessierten Organisationen und den betroffenen
 Berufsbildnern selbst übernehmen oder interkantonale Lösungen anstreben.
 3
-
-4
-
-Kanton Schaffhausen
-
-412.100
 
 Sofern nicht eine schweizerische Aufsichtskommission hierfür zuständig ist,
 genehmigt in der Regel die Abteilung Berufsbildung das Kursreglement lokaler Kurskommissionen. *
@@ -273,6 +280,12 @@ ein entsprechendes Gesuch einzureichen. Jene ist zuständig für die Erteilung d
 Berufsbildende der beruflichen Praxis unterstehen der Aufsicht der Abteilung Berufsbildung. *
 2
 
+5
+
+412.100
+
+Kanton Schaffhausen
+
 4.2.3 Beruflicher Unterricht
 Art. 16
 
@@ -281,12 +294,8 @@ Berufsfachschulen
 Der Regierungsrat sorgt mit der Führung von Berufsfachschulen für ein bedarfsgerechtes Angebot an beruflichem Unterricht.
 1
 
-5
-
-412.100
 Art. 17
 
-Kanton Schaffhausen
 Zulassung
 
 Zur Berufsfachschule zugelassen werden Lernende mit Lehrort im Kanton
@@ -332,20 +341,14 @@ Bei Bedarf sind Berufsmaturitätsschulen zu führen. Diese unterstehen der
 Trägerschaft jener Berufsfachschulen, denen sie angegliedert sind.
 1
 
-Der Regierungsrat entscheidet über die Führung von Berufsmaturitätsschulen und legt das Angebot an Fachrichtungen1) fest.
-2
-
-1)
-
 6
-
-Gemäss gültigem Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012,
-erlassen durch das Staatssekretariat für Bildung, Forschung und Innovation SBFI,
-neu «Ausrichtungen».
 
 Kanton Schaffhausen
 
 412.100
+
+Der Regierungsrat entscheidet über die Führung von Berufsmaturitätsschulen und legt das Angebot an Fachrichtungen1) fest.
+2
 
 Die kantonale Berufsmaturitätskommission erlässt ergänzende Vorschriften
 über die Organisation und den Besuch der Berufsmaturitätsschulen und ist
@@ -391,19 +394,23 @@ Für die Schulleiterinnen bzw. Schulleiter und die Lehrpersonen der kantonalen B
 der Personalverordnung, der Berufsschullehrerverordnung sowie der Lohnverordnung.
 1
 
+1)
+
+Gemäss gültigem Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012,
+erlassen durch das Staatssekretariat für Bildung, Forschung und Innovation SBFI,
+neu «Ausrichtungen».
+
+7
+
+412.100
 Art. 26
 
+Kanton Schaffhausen
 Schulärztlicher Dienst
 
 Das Erziehungsdepartement regelt die Organisation des schulärztlichen
 Dienstes.
 1
-
-7
-
-412.100
-
-Kanton Schaffhausen
 
 4.2.4 Qualifikationsverfahren
 Art. 27
@@ -444,6 +451,12 @@ Der Kanton kann eigene höhere Fachschulen führen.
 Die allgemeinen Bestimmungen für die Berufsfachschulen gelten sinngemäss.
 2
 
+8
+
+Kanton Schaffhausen
+
+412.100
+
 6 Weiterbildung
 Art. 30
 
@@ -451,12 +464,6 @@ Grundsatz
 
 Das Erziehungsdepartement unterstützt die Bemühungen der Bildungspartner für ein bedarfsgerechtes Weiterbildungsangebot.
 1
-
-8
-
-Kanton Schaffhausen
-
-412.100
 
 Es fördert die Qualitätssicherung und koordiniert insbesondere die berufsorientierte Weiterbildung.
 2
@@ -491,6 +498,12 @@ Die Leistungsvereinbarungen regeln die zu erbringenden Leistungsangebote, die da
 Mittel, die Verantwortlichkeiten sowie die Kontrolle durch das Erziehungsdepartement.
 2
 
+9
+
+412.100
+
+Kanton Schaffhausen
+
 8 Interkantonale Zusammenarbeit
 Art. 33
 
@@ -500,12 +513,8 @@ Für den Vollzug des Bundesrechts wird in all jenen Bereichen eine interkantonal
 gar erst ermöglicht.
 1
 
-9
-
-412.100
 Art. 34
 
-Kanton Schaffhausen
 Interkantonaler Schulbesuch
 
 Die Abteilung Berufsbildung kann den Besuch eines ausserkantonalen Bildungsangebots bewilligen und die Kosten dafür ganz oder teilweise übernehmen. *
@@ -539,9 +548,14 @@ Berufsbildenden.
 
 2
 
+10
+
 Die Beiträge betragen mindestens 30 Prozent der ausgewiesenen Kosten.
 
+Kanton Schaffhausen
 Art. 37
+
+412.100
 
 Überbetriebliche Kurse
 
@@ -552,12 +566,7 @@ Die Beiträge betragen einschliesslich der Bundesbeiträge mindestens 50,
 höchstens jedoch 75 Prozent der ausgewiesenen Kosten.
 2
 
-10
-
-Kanton Schaffhausen
 Art. 38
-
-412.100
 
 Qualifikationsverfahren
 
@@ -605,6 +614,21 @@ Information und Dokumentation fördern und die Anbietenden mit Beiträgen
 unterstützen.
 1
 
+11
+
+412.100
+
+Kanton Schaffhausen
+
+Art. 41bis * Abklärungs- und Unterstützungsmassnahmen Case Management Berufsbildung
+Der Kanton kann sich an der Finanzierung von Abklärungs- und Unterstützungsmassnahmen des Case Management Berufsbildung beteiligen, sofern
+diese zur Erreichung eines Abschlusses auf der Sekundarstufe II notwendig
+erscheinen.
+1
+
+Die finanzielle Unterstützung erfolgt subsidiär zu den Leistungen der Sozialversicherungen und der Sozialhilfe. Der Regierungsrat legt einen Maximalbetrag pro Person durch Verordnung fest.
+2
+
 Art. 42
 
 Interkantonale Projekte
@@ -623,11 +647,6 @@ Bedürfnisnachweis für den Vollzug dieses Gesetzes erbracht ist.
 2
 
 Die Beiträge betragen höchstens 50 Prozent der Kosten.
-11
-
-412.100
-
-Kanton Schaffhausen
 
 9.3 Schulgelder und Gebühren
 Art. 44
@@ -650,9 +669,14 @@ Lernende bzw. Studierende haben ihren Wohnort im Kanton Schaffhausen,
 wenn sie vor Beginn der betreffenden Ausbildung während mindestens zweier Jahre ununterbrochen im Kanton wohnhaft waren.
 2
 
+12
+
+Kanton Schaffhausen
 Art. 46
 
-Berufsberatung
+412.100
+
+Berufsberatung und Case Management Berufsbildung *
 
 Das Grundangebot der Berufs-, Studien- und Laufbahnberatung ist unentgeltlich für Schüler und Schülerinnen, Jugendliche und Erwachsene, die im
 Kanton wohnhaft sind.
@@ -662,6 +686,10 @@ Die Dienstleistungen der Berufs-, Studien- und Laufbahnberatung können
 durch ein erweitertes, kostenpflichtiges Angebot ergänzt werden. Die zuständige Stelle des Erziehungsdepartements kann in Härtefällen auf Gesuch
 hin die Kosten ganz oder teilweise erlassen.
 2
+
+Das Angebot des Case Management Berufsbildung ist unentgeltlich für Jugendliche und junge Erwachsene bis 25 Jahre mit Wohnsitz im Kanton oder
+mit einem Lehrvertrag mit einem im Kanton ansässigen Unternehmen. *
+3
 
 Art. 47
 1
@@ -681,12 +709,7 @@ Für nichtberufsspezifisches, allgemeines Schulmaterial wird von allen Lernenden
 Härtefällen auf Gesuch hin die Gebühr ganz oder teilweise erlassen.
 4
 
-12
-
-Kanton Schaffhausen
 Art. 48
-
-412.100
 
 Berufliche Grundbildung
 
@@ -706,6 +729,12 @@ bis Fr. 800.00 pro Semesterlektion in Rechnung gestellt.
 Für nichtberufsspezifisches, allgemeines Schulmaterial kann eine Gebühr
 von Fr. 200.00 bis Fr. 1'000.00 pro Lehrjahr erhoben werden.
 4
+
+13
+
+412.100
+
+Kanton Schaffhausen
 
 Die zuständige Stelle des Erziehungsdepartements kann in finanziellen
 Härtefällen auf Gesuch hin die Gebühren und die Schulgelder ganz oder teilweise erlassen.
@@ -739,12 +768,6 @@ sind. Studierende mit Wohnsitz im Ausland dürfen gegenüber Studierenden
 mit Wohnort in der Schweiz nicht bessergestellt werden.
 2
 
-13
-
-412.100
-
-Kanton Schaffhausen
-
 In Härtefällen kann die Schulleitung auf begründetes Gesuch hin die Studiengelder ganz oder teilweise erlassen.
 2bis
 
@@ -758,6 +781,12 @@ Art. 51
 Der Regierungsrat regelt durch Verordnung die Entschädigung für die
 kantonalen Kommissionen im Bereich der Berufsbildung.
 1
+
+14
+
+Kanton Schaffhausen
+
+412.100
 
 10 Rechtspflege
 Art. 52
@@ -790,12 +819,6 @@ und solche des Erziehungsdepartements beim Regierungsrat mit Rekurs anfechtbar. 
 Entscheide der Aufsichts- und Prüfungskommissionen können durch Rekurs an den Berufsbildungsrat weitergezogen werden, der als letzte kantonale Verwaltungsinstanz entscheidet.
 2
 
-14
-
-Kanton Schaffhausen
-
-412.100
-
 Vorbehalten bleibt die Beschwerdemöglichkeit an den Bundesrat bzw. das
 Bundesgericht gemäss Art. 61 BBG oder durch Verwaltungsgerichtsbeschwerde an das Obergericht.
 3
@@ -807,6 +830,12 @@ Strafverfolgung
 Die Untersuchung und Beurteilung von Widerhandlungen im Sinne von
 Art. 62 bis 64 BBG obliegt dem Erziehungsdepartement bzw. den jeweils zuständigen Strafverfolgungsorganen.
 1
+
+15
+
+412.100
+
+Kanton Schaffhausen
 
 11 Übergangs- und Schlussbestimmungen
 Art. 56
@@ -844,6 +873,8 @@ b)
 2)
 3)
 
+16
+
 das Einführungsgesetz zum Bundesgesetz über die Berufsbildung
 vom 19. April 1978 (Berufsbildungsgesetz) (Einführungsgesetz zum
 Berufsbildungsgesetz) vom 28. März 1983
@@ -854,26 +885,18 @@ Kaufmännischen Vereins Schaffhausen vom 15. Januar 1996
 In Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 1422).
 Amtsblatt 2006, S. 1423.
 
-15
-
 412.100
 
 Kanton Schaffhausen
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-08.05.2006
-
-01.01.2007
+08.05.2006 01.01.2007
 
 Erlass
 
@@ -881,19 +904,13 @@ Erstfassung
 
 Abl. 2006, S. 1423
 
-10.07.2007
+10.07.2007 01.01.2008
 
-01.01.2008
-
-Art. 3 Abs. 3, d)
-
-geändert
+Art. 3 Abs. 3, d) geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 4 Abs. 3
 
@@ -901,9 +918,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 5 Abs. 1
 
@@ -911,9 +926,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 6 Abs. 1
 
@@ -921,9 +934,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 8 Abs. 1
 
@@ -931,9 +942,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 12 Abs. 2
 
@@ -941,9 +950,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 12 Abs. 4
 
@@ -951,9 +958,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 15 Abs. 1
 
@@ -961,9 +966,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 15 Abs. 2
 
@@ -971,9 +974,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 17 Abs. 4
 
@@ -981,9 +982,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 27 Abs. 3
 
@@ -991,9 +990,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 34 Abs. 1
 
@@ -1001,9 +998,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 39 Abs. 3
 
@@ -1011,9 +1006,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 47 Abs. 3
 
@@ -1021,9 +1014,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 Art. 54 Abs. 1
 
@@ -1031,9 +1022,7 @@ geändert
 
 Abl. 2007, S. 1025
 
-11.04.2022
-
-01.08.2022
+11.04.2022 01.08.2022
 
 Art. 50
 
@@ -1041,7 +1030,77 @@ totalrevidiert
 
 Abl. 2022, S. 725, S. 1515
 
-16
+02.12.2024 01.04.2025
+
+Art. 4 Abs. 3
+
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Art. 5 Abs. 1
+
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Titel 3
+
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Art. 6 Abs. 1
+
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Art. 6a
+
+eingefügt
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Art. 41bis
+
+eingefügt
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Art. 46
+
+Titel geändert Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+02.12.2024 01.04.2025
+
+Art. 46 Abs. 3
+
+eingefügt
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+17
 
 412.100
 
@@ -1050,29 +1109,19 @@ Kanton Schaffhausen
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
+Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
 Erlass
 
-08.05.2006
-
-01.01.2007
+08.05.2006 01.01.2007
 
 Erstfassung
 
 Abl. 2006, S. 1423
 
-Art. 3 Abs. 3, d)
-
-10.07.2007
-
-01.01.2008
+Art. 3 Abs. 3, d) 10.07.2007 01.01.2008
 
 geändert
 
@@ -1080,9 +1129,24 @@ Abl. 2007, S. 1025
 
 Art. 4 Abs. 3
 
-10.07.2007
+10.07.2007 01.01.2008
 
-01.01.2008
+geändert
+
+Abl. 2007, S. 1025
+
+Art. 4 Abs. 3
+
+02.12.2024 01.04.2025
+
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+Art. 5 Abs. 1
+
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1090,9 +1154,25 @@ Abl. 2007, S. 1025
 
 Art. 5 Abs. 1
 
-10.07.2007
+02.12.2024 01.04.2025
 
-01.01.2008
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+Titel 3
+
+02.12.2024 01.04.2025
+
+geändert
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+Art. 6 Abs. 1
+
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1100,19 +1180,25 @@ Abl. 2007, S. 1025
 
 Art. 6 Abs. 1
 
-10.07.2007
-
-01.01.2008
+02.12.2024 01.04.2025
 
 geändert
 
-Abl. 2007, S. 1025
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+Art. 6a
+
+02.12.2024 01.04.2025
+
+eingefügt
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
 
 Art. 8 Abs. 1
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1120,9 +1206,7 @@ Abl. 2007, S. 1025
 
 Art. 12 Abs. 2
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1130,9 +1214,7 @@ Abl. 2007, S. 1025
 
 Art. 12 Abs. 4
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1140,9 +1222,7 @@ Abl. 2007, S. 1025
 
 Art. 15 Abs. 1
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1150,9 +1230,7 @@ Abl. 2007, S. 1025
 
 Art. 15 Abs. 2
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1160,9 +1238,7 @@ Abl. 2007, S. 1025
 
 Art. 17 Abs. 4
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1170,9 +1246,7 @@ Abl. 2007, S. 1025
 
 Art. 27 Abs. 3
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1180,9 +1254,7 @@ Abl. 2007, S. 1025
 
 Art. 34 Abs. 1
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1190,19 +1262,40 @@ Abl. 2007, S. 1025
 
 Art. 39 Abs. 3
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
 Abl. 2007, S. 1025
 
+Art. 41bis
+
+02.12.2024 01.04.2025
+
+eingefügt
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+Art. 46
+
+02.12.2024 01.04.2025
+
+Titel geändert Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
+Art. 46 Abs. 3
+
+02.12.2024 01.04.2025
+
+eingefügt
+
+Abl. 06.12.2024, S. 18, Abl.
+28.03.2025, S. 10
+
 Art. 47 Abs. 3
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
@@ -1210,9 +1303,7 @@ Abl. 2007, S. 1025
 
 Art. 50
 
-11.04.2022
-
-01.08.2022
+11.04.2022 01.08.2022
 
 totalrevidiert
 
@@ -1220,12 +1311,10 @@ Abl. 2022, S. 725, S. 1515
 
 Art. 54 Abs. 1
 
-10.07.2007
-
-01.01.2008
+10.07.2007 01.01.2008
 
 geändert
 
 Abl. 2007, S. 1025
 
-17
+18
