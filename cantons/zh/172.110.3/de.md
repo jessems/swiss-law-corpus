@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2022-03-01"
-source: "https://zh.odat.ch/cc/172.110.3-116.html"
+version: "2025-04-01"
+source: "https://zh.odat.ch/cc/172.110.3-128.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -382,23 +382,28 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 
 # Zuständigkeitsbereiche der Verwaltungseinheiten gemäss § 7 OV FD
 
+| Bereich |  | Zuständigkeit |
+|---|---|---|
+| Zuständigkeitsbereiche der Direktion gemäss Anhang 1 VOG RR |  |  |
+| 1. | Finanz- und Rechnungswesen | Finanzverwaltung (direktionsübergreifend und direktionsintern) |
+| Finanzcontrolling | Finanzverwaltung (direktionsübergreifend) Generalsekretariat (direktionsintern) |  |
+| 2.<sup>[^12]</sup> | Vermögensverwaltung und Tresorerie | Finanzverwaltung |
+| 3. | Steuerwesen und Steuerverwaltung | Steueramt |
+| 4. | Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen | Finanzverwaltung |
+| 5. | Versicherungswesen und Staatshaftung | Generalsekretariat |
+| 6.<sup>[^8]</sup> | Erbschaften und Zuwendungen Dritter | Generalsekretariat |
+| 7.<sup>[^13]</sup> | Salzregal | Generalsekretariat |
+| 8.<sup>[^14]</sup> | Notariatswesen | Generalsekretariat |
+| 9.<sup>[^4]</sup> | Gemeinnütziger Fonds | Generalsekretariat |
+| 10. | Zentrales Personalwesen | Personalamt |
+| 11. | Personalvorsorge | Personalamt |
+| 12. | Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
+| 13.<sup>[^12]</sup> | Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
+| – Rechnungswesen | Finanzverwaltung |  |
+| – Informatik | Amt für Informatik |  |
+
 | Bereich | Zuständigkeit |
 |---|---|
-| Zuständigkeitsbereiche der Direktion gemäss Anhang 1 1. Finanz- und Rechnungswesen | VOG RR Finanzverwaltung (direktionsübergreifend und direktionsintern) |
-| Finanzcontrolling | Finanzverwaltung (direktionsübergreifend) Generalsekretariat (direktionsintern) |
-| 2.<sup>[^12]</sup> Vermögensverwaltung und Tresorerie | Finanzverwaltung |
-| 3. Steuerwesen und Steuerverwaltung | Steueramt |
-| 4. Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen | Finanzverwaltung |
-| 5. Versicherungswesen und Staatshaftung | Generalsekretariat |
-| 6.<sup>[^8]</sup> Erbschaften und Zuwendungen Dritter | Generalsekretariat |
-| 7.<sup>[^13]</sup> Salzregal | Generalsekretariat |
-| 8. Aufsicht über den Gebührenbezug der Notariate | Generalsekretariat |
-| 9.<sup>[^4]</sup> Gemeinnütziger Fonds | Generalsekretariat |
-| 10. Zentrales Personalwesen | Personalamt |
-| 11. Personalvorsorge | Personalamt |
-| 12. Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
-| 13.<sup>[^12]</sup> Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
-| – Rechnungswesen – Informatik | Finanzverwaltung Amt für Informatik |
 | Weitere Zuständigkeitsbereiche der Direktion<sup>[^4]</sup> |  |
 | Rekurse und Aufsichtsbeschwerden | Generalsekretariat (oder andere Verwaltungseinheit gemäss besonderer Regelung der Direktionsvorsteherin oder des Direktionsvorstehers) |
 | Übernahme von Aktiven aus eingestellten Konkursen | Generalsekretariat |
@@ -419,3 +424,4 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 [^11]: LS 170.4.
 [^12]: Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
 [^13]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^14]: Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In Kraft seit 1. April 2025.
