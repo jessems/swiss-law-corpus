@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/594"
 title: "Ordonnance du DFF du 15 octobre 2024 sur la participation des prestataires de cartes de carburant à la perception de la redevance sur le trafic des poids lourds (Ordonnance du DFF sur les prestataires de cartes de carburant)"
 lang: "fr"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/594/20241201/fr/xml/fedlex-data-admin-ch-eli-cc-2024-594-20241201-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/594/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2024-594-20250401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du DFF <br>sur la participation des prestataires de cartes de carbura
 
 (Ordonnance du DFF sur les prestataires de cartes de carburant)
 
-du 15 octobre 2024 (État le 1<sup>er</sup> décembre 2024)
+du 15 octobre 2024 (État le 1<sup>er</sup> avril 2025)
 
 Le Département fédéral des finances (DFF),
 
@@ -162,8 +162,8 @@ Annexe
 
 (art. 2, al. 2)
 
-# Prescriptions techniques et opérationnelles destinées aux prestataires de cartes de carburant[^3]
+# Prescriptions techniques et opérationnelles destinées aux prestataires de cartes de carburant<sup>[^3]</sup>
 
 [^1]: RS 641.811
 [^2]: [RO 2020 473; 2021 589; 2024 454]
-[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté sous https://fedlex.data.admin.ch/eli/oc/2024/594 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
+[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/131 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

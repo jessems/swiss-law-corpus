@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/594"
 title: "Ordinanza del DFF del 15 ottobre 2024 concernente il coinvolgimento dei fornitori di carte-carburante nella riscossione della tassa sul traffico pesante (Ordinanza del DFF sui fornitori di carte-carburante)"
 lang: "it"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/594/20241201/it/xml/fedlex-data-admin-ch-eli-cc-2024-594-20241201-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/594/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2024-594-20250401-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFF <br>concernente il coinvolgimento dei fornitori di carte-carbu
 
 (Ordinanza del DFF sui fornitori di carte-carburante)
 
-del 15 ottobre 2024 (Stato 1° dicembre 2024)
+del 15 ottobre 2024 (Stato 1° aprile 2025)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -162,8 +162,8 @@ Allegato
 
 (art. 2 cpv. 2)
 
-# Prescrizioni tecniche e operative per i fornitori di carte‑carburante[^3]
+# Prescrizioni tecniche e operative per i fornitori di carte‑carburante<sup>[^3]</sup>
 
 [^1]: RS 641.811
 [^2]: [RU 2020 473; 2021 589; 2024 454 cifre I, II]
-[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/594 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^3]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/131 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
