@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7982/show_as_json"
+version: "2025-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/8132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Amtsblatt
 
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2024)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.04.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -102,6 +102,26 @@ beschliesst:
 - a) ausschliesslich in der Schweiz gehostet werden;
 - b) in einem Format, mit dem sie wiederverwendet und an das historische Archiv abgeliefert werden können, auf Datenträger, die dem Staat gehören, kopiert werden.
 
+###### Art. 4f Zugang zu alten Ausgaben - Grundsätze
+
+<sup>1</sup> Zugang zu Ausgaben des Amtsblattes, die nicht mehr über das Internet zugänglich sind, können beantragen, sofern sie einen regelmässigen und häufigen Bedarf nachweisen können:
+
+- a) die Oberämter und weitere Behörden des Staates;
+- b) Anwältinnen und Anwälte, die zur Berufsausübung im Kanton Freiburg zugelassen sind;
+- c) Notarinnen und Notare, die über ein Freiburger Patent verfügen.
+
+<sup>2</sup> Der Zugang wird mit einem Benutzernamen und einem Passwort gesichert und auf die Rubriken des Amtsblatts beschränkt, die den nachgewiesenen Bedürfnissen der verschiedenen Behörden und Berufskategorien entsprechen.
+
+###### Art. 4g Zugang zu den alten Ausgaben - Modalitäten
+
+<sup>1</sup> Auf begründeten Antrag der betreffenden Behörden und Berufsorganisationen legt die Staatskanzlei fest, welche Rubriken des Amtsblatts für sie zugänglich sind.
+
+<sup>2</sup> Die Gewährung des Zugangs ist ausserdem an die Unterzeichnung einer Vereinbarung gebunden, in der die Rechte und Pflichten der Berechtigten festgelegt werden, insbesondere im Zusammenhang mit der Bearbeitung der Personendaten, die in den alten Ausgaben enthalten sind.
+
+<sup>3</sup> Für den Zugang wird eine jährliche Gebühr von 300 Franken erhoben. Für die Oberämter und die übrigen Behörden des Staats ist er kostenlos.
+
+<sup>4</sup> Die Staatskanzlei entscheidet über die Zugangsgesuche. Sie kann den Zugang entziehen, wenn ein begründeter Verdacht besteht, dass die oder der Berechtigte die Bedingungen der Vereinbarung nicht einhält.
+
 ###### Art. 5 Änderung bisherigen Rechts
 
 <sup>1</sup> Das Reglement vom 28. April 1998 über das öffentliche Beschaffungswesen (SGF 122.91.11) wird wie folgt geändert:
@@ -135,6 +155,8 @@ beschliesst:
 | 12.12.2023 | Art. 4c | geändert | 01.01.2024 | 2023_123 |
 | 12.12.2023 | Art. 4d | eingefügt | 01.01.2024 | 2023_123 |
 | 12.12.2023 | Art. 4e | eingefügt | 01.01.2024 | 2023_123 |
+| 21.01.2025 | Art. 4f | eingefügt | 01.04.2025 | 2025_007 |
+| 21.01.2025 | Art. 4g | eingefügt | 01.04.2025 | 2025_007 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -157,3 +179,5 @@ beschliesst:
 | Art. 4c | geändert | 12.12.2023 | 01.01.2024 | 2023_123 |
 | Art. 4d | eingefügt | 12.12.2023 | 01.01.2024 | 2023_123 |
 | Art. 4e | eingefügt | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4f | eingefügt | 21.01.2025 | 01.04.2025 | 2025_007 |
+| Art. 4g | eingefügt | 21.01.2025 | 01.04.2025 | 2025_007 |
