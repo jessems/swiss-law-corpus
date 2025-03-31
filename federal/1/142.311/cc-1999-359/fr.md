@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2025-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250304/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250304-fr-xml.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 4 mars 2025)
+du 11 août 1999 (État le 1<sup>er</sup> avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -543,7 +543,7 @@ L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu ava
 
 ###### Art. 52a<sup>bis</sup>[^124] Information sur le mécanisme de traitement des plaintes de l’agence de l’Union européenne compétente en matière de surveillance des frontières extérieures Schengen (art. 102g, al. 3, LAsi)
 
-<sup>1<sup>1</sup></sup> Durant son séjour dans un centre de la Confédération ou à l’aéroport, le requérant d’asile est informé dans le cadre du conseil au sens de l’art. 102*g* LAsi de la possibilité de déposer, auprès de l’Agence européenne de garde-frontières et de garde-côtes (Agence), une plainte concernant des violations des droits fondamentaux en relation avec des interventions de cette agence.
+<sup>1</sup> Durant son séjour dans un centre de la Confédération ou à l’aéroport, le requérant d’asile est informé dans le cadre du conseil au sens de l’art. 102*g* LAsi de la possibilité de déposer, auprès de l’Agence européenne de garde-frontières et de garde-côtes (Agence), une plainte concernant des violations des droits fondamentaux en relation avec des interventions de cette agence.
 
 <sup>2</sup> Le requérant est notamment informé du mécanisme de traitement des plaintes de l’Agence visé à l’art. 111 du règlement (UE) 2019/1896[^125] et des possibles violations des droits fondamentaux inscrits dans la Charte des droits fondamentaux de l’Union européenne[^126].
 
@@ -668,37 +668,71 @@ Les personnes visées à l’art. 102*m*, al. 3, peuvent être habilitées à as
 
 Lorsqu’un requérant d’asile mineur non accompagné ne dispose ni d’un tuteur ni d’un curateur ni même d’un représentant légal, la décision de première instance doit être notifiée à l’intéressé et à la personne de confiance. Le délai de recours commence à courir le jour suivant la notification la plus tardive de ladite décision.
 
+# Chapitre 5a[^136] Conclusion de traités internationaux liés au règlement (UE) 2024/1351
+
+###### Art. 53b
+
+<sup>1</sup>
+
+Le SEM est compétent pour conclure des traités internationaux en vue de la reprise d’actes d’exécution de la Commission européenne relatifs au règlement (UE) 2024/1351[^137], pour autant que ces traités soient de portée mineure au sens de l’art. 7*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^138] et pour autant que les actes d’exécution soient édictés sur la base des dispositions suivantes du règlement (UE) 2024/1351 et qu’ils concernent les domaines suivants:
+
+- a. le formulaire type pour l’échange des informations utiles entre les États Dublin afin d’identifier les membres de la famille ou les proches d’un mineur non accompagné résidant sur le territoire d’un autre État Dublin (art. 23, par. 7);
+- b. les méthodes uniformes pour la consultation et l’échange d’informations entre les États Dublin afin de déterminer l’État Dublin responsable de l’examen de la demande d’un mineur non accompagné (art. 25, par. 7);
+- c. les méthodes uniformes pour la consultation et l’échange d’informations entre les États Dublin afin de déterminer l’État Dublin responsable de l’examen de la demande d’une personne à charge (art. 34, par. 4);
+- d. les méthodes uniformes pour l’élaboration et la présentation des demandes de prise en charge (art. 39, par. 3);
+- e. l’établissement et la révision périodique des deux listes indiquant les éléments de preuve et les indices pertinents pour déterminer la compétence en matière d’exécution de la procédure d’asile (art. 40, par. 4);
+- f. le formulaire type pour les réponses à une demande de prise en charge (art. 40, par. 8);
+- g. les méthodes uniformes pour l’élaboration et la présentation des notifications aux fins de reprise en charge (art. 41, par. 5);
+- h. le modèle de laissez-passer en vue d’un transfert dans le cadre d’une procédure Dublin (art. 46, par. 1);
+- i. les méthodes uniformes pour la consultation et l’échange d’informations entre les États Dublin en vue d’un transfert dans le cadre d’une procédure Dublin (art. 46, par. 4);
+- j. le formulaire type de transmission des données requises avant un transfert dans le cadre d’une procédure Dublin (art. 48, par. 4);
+- k. le modèle de certificat de santé commun (art. 50, par. 1);
+- l. les méthodes uniformes pour l’échange de données concernant la santé avant l’exécution d’un transfert dans le cadre d’une procédure Dublin (art. 50, par. 5);
+- m. les canaux de communication électroniques sécurisés entre les autorités responsables des procédures Dublin et entre ces autorités et l’Agence de l’Union européenne pour l’asile (art. 52, par. 4).
+
+<sup>2</sup>
+
+Il est compétent pour conclure des traités internationaux en vue de la reprise d’actes délégués de la Commission européenne relatifs au règlement (UE) 2024/1351, pour autant que ces traités soient de portée mineure au sens de l’art. 7*a* LOGA et pour autant que les actes délégués soient édictés sur la base des dispositions suivantes du règlement (UE) 2024/1351 et qu’ils concernent les domaines suivants:
+
+- a. l’identification des membres de la famille, des frères ou sœurs ou des proches des mineurs non accompagnés (art. 25, par. 6, pt. a);
+- b. les critères permettant d’établir l’existence de liens familiaux avérés en ce qui concerne des mineurs non accompagnés (art. 25, par. 6, pt. b);
+- c. les critères permettant d’évaluer la capacité d’un proche à s’occuper d’un mineur non accompagné (art. 25, par. 6, pt. c);
+- d. les éléments à prendre en considération pour évaluer un lien de dépendance (art. 34, par. 3, pt. a);
+- e. les critères permettant d’établir l’existence de liens familiaux avérés en ce qui concerne des personnes à charge (art. 34, par. 3, pt. b);
+- f. les critères permettant d’évaluer la capacité à prendre soin d’une personne à charge (art. 34, par. 3, pt. c);
+- g. les éléments à prendre en considération pour évaluer l’incapacité à se déplacer pendant un temps assez long (art. 34, par. 3, pt. d).
+
 # Chapitre 6 Dispositions finales
 
 ###### Art. 54 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée[^136].
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée[^139].
 
 ###### Art. 55 Disposition transitoire
 
 Le droit actuel s’applique jusqu’à l’entrée en vigueur de l’art. 21.
 
-###### Art. 55<sup>bis</sup>[^137] Disposition transitoire de la modification du 4 septembre 2013
+###### Art. 55<sup>bis</sup>[^140] Disposition transitoire de la modification du 4 septembre 2013
 
-Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du 12 décembre 2008[^138].
+Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du 12 décembre 2008[^141].
 
-###### Art. 55<sup>ter</sup>[^139] Disposition transitoire pour la modification du 20 septembre 2019
+###### Art. 55<sup>ter</sup>[^142] Disposition transitoire pour la modification du 20 septembre 2019
 
 En dérogation à l’art. 30, al. 1, la validité des titres N établis avant le 1<sup>er</sup> juillet 2021 est limitée à six mois au maximum.
 
-###### Art. 56 Entrée en vigueur et durée de validité[^140]
+###### Art. 56 Entrée en vigueur et durée de validité[^143]
 
 <sup>1</sup> La présente ordonnance, à l’exception de l’art. 21, entre en vigueur le 1<sup>er</sup> octobre 1999.
 
 <sup>2</sup> L’art. 21 entre en vigueur le 1<sup>er</sup> janvier 2000.
 
-<sup>3</sup> La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre 2015[^141], est prolongée jusqu’au 28 septembre 2019: art. 7*a*, al. 2 et 3, 12, al. 2, 16*b*, 16*c*, 17, 18, 19, al. 1, 21, al. 3, 23 et 55<sup>bis</sup>.[^142]
+<sup>3</sup> La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre 2015[^144], est prolongée jusqu’au 28 septembre 2019: art. 7*a*, al. 2 et 3, 12, al. 2, 16*b*, 16*c*, 17, 18, 19, al. 1, 21, al. 3, 23 et 55<sup>bis</sup>.[^145]
 
-<sup>4</sup> La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au 28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.[^143]
+<sup>4</sup> La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au 28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.[^146]
 
-# Dispositions finales de la modification du 13 décembre 1999[^144]
+# Dispositions finales de la modification du 13 décembre 1999[^147]
 
-En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud 8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération[^145] ou dans les aéroports suisses.
+En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud 8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération[^148] ou dans les aéroports suisses.
 
 Annexe 1
 
@@ -708,10 +742,10 @@ Annexe 1
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^146];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^147];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^148];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^149].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^149];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^150];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^151];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^152].
 
 Annexe 2
 
@@ -904,17 +938,20 @@ Annexe 3
 [^133]: Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^134]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^135]: Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
-[^136]: [RO 1991 1138; 1992 1618; 1995 5043; 1997 2775]
-[^137]: Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^138]: RO 2008 5421
-[^139]: Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^141]: RO 2013 3065
-[^142]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^143]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
-[^144]: RO 2000 64
-[^145]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
-[^146]: RS 0.142.392.68
-[^147]: RS 0.362.32
-[^148]: RS 0.142.393.141
-[^149]: RS 0.142.395.141
+[^136]: Introduit par le ch. I de l’O du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 164).
+[^137]: Règlement (UE) 2024/1351 du Parlement européen et du Conseil du 14 mai 2024 relatif à la gestion de l’asile et de la migration, modifiant les règlements (UE) 2021/1147 et (UE) 2021/1060 et abrogeant le règlement (UE) no 604/2013, version du JO L, 2024/1351, 22.5.2024.
+[^138]: RS 172.010
+[^139]: [RO 1991 1138; 1992 1618; 1995 5043; 1997 2775]
+[^140]: Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^141]: RO 2008 5421
+[^142]: Introduit par l’annexe ch. 3 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^144]: RO 2013 3065
+[^145]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^146]: Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015 (RO 2015 2049).
+[^147]: RO 2000 64
+[^148]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^149]: RS 0.142.392.68
+[^150]: RS 0.362.32
+[^151]: RS 0.142.393.141
+[^152]: RS 0.142.395.141
