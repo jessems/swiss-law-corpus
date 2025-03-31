@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Legge federale del 25 settembre 2020 sulla protezione dei dati (LPD)"
 short: "LPD"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2022-491-20230901-it-xml-13.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dei dati
 
 (LPD)
 
-del 25 settembre 2020 (Stato 1° settembre 2023)
+del 25 settembre 2020 (Stato 1° aprile 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -396,6 +396,8 @@ Il titolare del trattamento può limitare o differire l’informazione della per
 - b. l’informazione è impossibile o richiede un onere sproporzionato; o
 - c. l’informazione è garantita in modo equivalente con una comunicazione pubblica.
 
+<sup>5bis</sup> Con il consenso del titolare del trattamento, l’IFPDT può inoltrare la notifica all’Ufficio federale della cibersicurezza ai fini dell’analisi dell’incidente. La comunicazione può contenere dati personali, compresi dati personali degni di particolare protezione su perseguimenti o sanzioni amministrativi e penali concernenti il titolare del trattamento.[^7]
+
 <sup>6</sup> Una notifica effettuata in forza del presente articolo può essere usata nel quadro di un procedimento penale contro la persona soggetta all’obbligo di notifica soltanto con il suo consenso.
 
 # Capitolo 4: Diritti della persona interessata
@@ -535,7 +537,7 @@ La persona interessata può esigere che i dati personali inesatti siano rettific
 
 <sup>2</sup>
 
-Le azioni concernenti la protezione della personalità sono rette dagli articoli 28, 28*a* e 28*g*–28*l* del Codice civile[^7]. L’attore può in particolare chiedere che:
+Le azioni concernenti la protezione della personalità sono rette dagli articoli 28, 28*a* e 28*g*–28*l* del Codice civile[^8]. L’attore può in particolare chiedere che:
 
 - a. sia proibito un determinato trattamento di dati personali;
 - b. sia proibita una determinata comunicazione di dati personali a terzi;
@@ -610,7 +612,7 @@ In deroga al capoverso 1, gli organi federali possono, nel caso specifico, comun
 
 <sup>3</sup>
 
-Nell’ambito dell’informazione ufficiale del pubblico, gli organi federali possono inoltre comunicare dati personali d’ufficio o in virtù della legge del 17 dicembre 2004[^8] sulla trasparenza se:
+Nell’ambito dell’informazione ufficiale del pubblico, gli organi federali possono inoltre comunicare dati personali d’ufficio o in virtù della legge del 17 dicembre 2004[^9] sulla trasparenza se:
 
 - a. i dati sono in rapporto con l’adempimento di compiti pubblici; e
 - b. sussiste un interesse pubblico preponderante alla comunicazione dei dati.
@@ -641,7 +643,7 @@ L’organo federale respinge l’opposizione se:
 
 ###### Art. 38 Offerta di documenti all’Archivio federale
 
-<sup>1</sup> Conformemente alla legge federale del 26 giugno 1998[^9] sull’archiviazione, gli organi federali offrono all’Archivio federale i dati personali di cui non necessitano più in modo permanente.
+<sup>1</sup> Conformemente alla legge federale del 26 giugno 1998[^10] sull’archiviazione, gli organi federali offrono all’Archivio federale i dati personali di cui non necessitano più in modo permanente.
 
 <sup>2</sup>
 
@@ -697,11 +699,11 @@ Invece di cancellare o distruggere i dati personali, l’organo federale ne limi
 
 <sup>5</sup> La rettifica, cancellazione o distruzione di dati personali non può essere chiesta in riferimento a fondi di biblioteche, istituti d’insegnamento, musei, archivi accessibili al pubblico e altre istituzioni pubbliche della memoria collettiva. Il richiedente che rende verosimile un interesse preponderante può chiedere che l’istituzione limiti l’accesso ai dati contestati. I capoversi 3 e 4 non sono applicabili.
 
-<sup>6</sup> La procedura è retta dalla PA[^10]. Le eccezioni previste dagli articoli 2 e 3 PA non sono applicabili.
+<sup>6</sup> La procedura è retta dalla PA[^11]. Le eccezioni previste dagli articoli 2 e 3 PA non sono applicabili.
 
 ###### Art. 42 Procedura in caso di comunicazione di documenti ufficiali che contengono dati personali
 
-Se è in corso una procedura ai sensi della legge del 17 dicembre 2004[^11] sulla trasparenza concernente l’accesso a documenti ufficiali che contengono dati personali, la persona interessata può, in tale procedura, far valere i diritti che le spettano in virtù dell’articolo 41 della presente legge in riferimento ai documenti oggetto della procedura di accesso.
+Se è in corso una procedura ai sensi della legge del 17 dicembre 2004[^12] sulla trasparenza concernente l’accesso a documenti ufficiali che contengono dati personali, la persona interessata può, in tale procedura, far valere i diritti che le spettano in virtù dell’articolo 41 della presente legge in riferimento ai documenti oggetto della procedura di accesso.
 
 # Capitolo 7: Incaricato federale della protezione dei dati e della trasparenza
 
@@ -713,9 +715,9 @@ Se è in corso una procedura ai sensi della legge del 17 dicembre 2004[^11] sull
 
 <sup>2</sup> È eleggibile chiunque abbia diritto di voto in materia federale.
 
-<sup>3</sup> Il rapporto di lavoro dell’Incaricato è retto dalla legge del 24 marzo 2000[^12] sul personale federale (LPers), sempreché la presente legge non disponga altrimenti. Sino al compimento dei 65 anni l’Incaricato è assicurato presso la Cassa pensioni della Confederazione PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte. Su richiesta dell’Incaricato, la previdenza per la vecchiaia è mantenuta oltre il 65° anno di età e sino alla fine del rapporto di lavoro, ma al massimo sino alla fine dell’anno civile in cui egli compie 68 anni. In tal caso, l’IFPDT finanzia i contributi di risparmio del datore di lavoro.[^13]
+<sup>3</sup> Il rapporto di lavoro dell’Incaricato è retto dalla legge del 24 marzo 2000[^13] sul personale federale (LPers), sempreché la presente legge non disponga altrimenti. Sino al compimento dei 65 anni l’Incaricato è assicurato presso la Cassa pensioni della Confederazione PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte. Su richiesta dell’Incaricato, la previdenza per la vecchiaia è mantenuta oltre il 65° anno di età e sino alla fine del rapporto di lavoro, ma al massimo sino alla fine dell’anno civile in cui egli compie 68 anni. In tal caso, l’IFPDT finanzia i contributi di risparmio del datore di lavoro.[^14]
 
-<sup>3bis</sup> L’Assemblea federale emana mediante ordinanza le disposizioni d’esecuzione concernenti il rapporto di lavoro dell’Incaricato.[^14]
+<sup>3bis</sup> L’Assemblea federale emana mediante ordinanza le disposizioni d’esecuzione concernenti il rapporto di lavoro dell’Incaricato.[^15]
 
 <sup>4</sup> L’Incaricato esercita la sua funzione in modo indipendente, senza ricevere né sollecitare istruzioni da alcuna autorità o da terzi. È aggregato amministrativamente alla Cancelleria federale.
 
@@ -727,7 +729,7 @@ Se è in corso una procedura ai sensi della legge del 17 dicembre 2004[^11] sull
 
 <sup>1</sup> Il mandato dell’Incaricato dura quattro anni e può essere rinnovato due volte. Inizia il 1° gennaio seguente l’inizio della legislatura del Consiglio nazionale.
 
-<sup>2</sup> L’Incaricato può disdire il rapporto di lavoro per la fine di un mese con preavviso di sei mesi. In singoli casi, la Commissione giudiziaria può accordare all’Incaricato un termine di preavviso più breve se nessun interesse essenziale vi si oppone.[^15]
+<sup>2</sup> L’Incaricato può disdire il rapporto di lavoro per la fine di un mese con preavviso di sei mesi. In singoli casi, la Commissione giudiziaria può accordare all’Incaricato un termine di preavviso più breve se nessun interesse essenziale vi si oppone.[^16]
 
 <sup>3</sup>
 
@@ -736,7 +738,7 @@ L’Assemblea federale plenaria può destituire l’Incaricato prima della scade
 - a. intenzionalmente o per negligenza grave, ha violato gravemente i suoi doveri d’ufficio; o
 - b. ha durevolmente perso la capacità di esercitare il suo ufficio.
 
-###### Art. 44a[^16] Ammonimento
+###### Art. 44a[^17] Ammonimento
 
 La Commissione giudiziaria può pronunciare un ammonimento qualora accerti che l’Incaricato ha violato i suoi doveri d’ufficio.
 
@@ -752,9 +754,9 @@ L’Incaricato non può essere membro dell’Assemblea federale o del Consiglio 
 
 <sup>1</sup> L’Incaricato non può esercitare alcuna attività accessoria.
 
-<sup>2</sup> La Commissione giudiziaria può autorizzare l’Incaricato a esercitare un’attività accessoria sempreché non siano pregiudicati il pieno adempimento della funzione, nonché l’indipendenza e la reputazione dell’IFPDT.[^17] La decisione è pubblicata.
+<sup>2</sup> La Commissione giudiziaria può autorizzare l’Incaricato a esercitare un’attività accessoria sempreché non siano pregiudicati il pieno adempimento della funzione, nonché l’indipendenza e la reputazione dell’IFPDT.[^18] La decisione è pubblicata.
 
-###### Art. 47a[^18] Ricusazione
+###### Art. 47a[^19] Ricusazione
 
 Se la ricusazione dell’Incaricato è contestata, decide il presidente della corte del Tribunale amministrativo federale competente in materia di protezione dei dati.
 
@@ -770,7 +772,7 @@ Per mezzo di misure di controllo adeguate, in particolare in riferimento alla si
 
 <sup>2</sup> Può rinunciare ad aprire un’inchiesta se la violazione delle disposizioni sulla protezione dei dati è di poca importanza.
 
-<sup>3</sup> L’organo federale o il privato fornisce all’IFPDT tutte le informazioni e i documenti necessari per l’inchiesta. Il diritto di rifiutare di fornire informazioni è retto dagli articoli 16 e 17 PA[^19]; è fatto salvo l’articolo 50 capoverso 2 della presente legge.
+<sup>3</sup> L’organo federale o il privato fornisce all’IFPDT tutte le informazioni e i documenti necessari per l’inchiesta. Il diritto di rifiutare di fornire informazioni è retto dagli articoli 16 e 17 PA[^20]; è fatto salvo l’articolo 50 capoverso 2 della presente legge.
 
 <sup>4</sup> Se la persona interessata ha sporto denuncia, l’IFPDT la informa sul seguito dato alla denuncia e sull’esito di un’eventuale inchiesta.
 
@@ -813,7 +815,7 @@ L’IFPDT può segnatamente disporre che l’organo federale o il privato:
 
 ###### Art. 52 Procedura
 
-<sup>1</sup> La procedura d’inchiesta e le decisioni di cui agli articoli 50 e 51 sono rette dalla PA[^20].
+<sup>1</sup> La procedura d’inchiesta e le decisioni di cui agli articoli 50 e 51 sono rette dalla PA[^21].
 
 <sup>2</sup> È parte soltanto l’organo federale o il privato oggetto dell’inchiesta.
 
@@ -891,7 +893,7 @@ L’IFPDT ha in particolare gli altri compiti seguenti:
 - c. sensibilizzare il pubblico, soprattutto le persone vulnerabili, alla protezione dei dati;
 - d. informare, su richiesta, le persone interessate in merito all’esercizio dei loro diritti;
 - e. pronunciarsi sui progetti di atti normativi e sui provvedimenti della Confederazione implicanti il trattamento di dati;
-- f. assumere i compiti conferitigli dalla legge del 17 dicembre 2004[^21] sulla trasparenza o da altre leggi federali;
+- f. assumere i compiti conferitigli dalla legge del 17 dicembre 2004[^22] sulla trasparenza o da altre leggi federali;
 - g. elaborare strumenti di lavoro sotto forma di raccomandazioni di buona prassi per i titolari del trattamento, i responsabili del trattamento e le persone interessate; a tal fine tiene conto delle specificità di ciascun settore e della tutela delle persone vulnerabili.
 
 <sup>2</sup> L’IFPDT può fornire consulenza anche agli organi federali che secondo gli articoli 2 e 4 non sono sottoposti alla sua vigilanza. Gli organi federali possono concedergli accesso ai loro atti.
@@ -954,7 +956,7 @@ A querela di parte sono puniti con la multa fino a 250 000 franchi i privati che
 
 ###### Art. 64 Infrazioni commesse nell’azienda
 
-<sup>1</sup> Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo (DPA).
+<sup>1</sup> Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^23] sul diritto penale amministrativo (DPA).
 
 <sup>2</sup> Se la multa applicabile non supera i 50 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
@@ -993,15 +995,15 @@ La presente legge non si applica alle inchieste dell’IFPDT in corso alla sua e
 
 ###### Art. 71 Disposizione transitoria relativa ai dati concernenti persone giuridiche
 
-Per gli organi federali, le disposizioni di altri atti normativi federali che si riferiscono a dati personali continuano ad applicarsi ai dati concernenti persone giuridiche durante cinque anni dall’entrata in vigore della presente legge. Durante tale periodo gli organi federali possono in particolare comunicare dati concernenti persone giuridiche conformemente all’articolo 57*s* capoversi 1 e 2 della legge del 21 marzo 1997[^23] sull’organizzazione del Governo e dell’Amministrazione, sempreché vi siano autorizzati in virtù di una base legale.
+Per gli organi federali, le disposizioni di altri atti normativi federali che si riferiscono a dati personali continuano ad applicarsi ai dati concernenti persone giuridiche durante cinque anni dall’entrata in vigore della presente legge. Durante tale periodo gli organi federali possono in particolare comunicare dati concernenti persone giuridiche conformemente all’articolo 57*s* capoversi 1 e 2 della legge del 21 marzo 1997[^24] sull’organizzazione del Governo e dell’Amministrazione, sempreché vi siano autorizzati in virtù di una base legale.
 
 ###### Art. 72 Disposizione transitoria relativa all’elezione dell’Incaricato e alla cessazione del suo mandato
 
 <sup>1</sup> Sino al termine della legislatura in corso all’entrata in vigore della presente legge, l’elezione dell’Incaricato e la cessazione del suo mandato sono rette dal diritto anteriore.
 
-<sup>2</sup> Se in occasione della prima elezione da parte dell’Assemblea federale plenaria è eletto l’Incaricato uscente, il nuovo mandato dello stesso inizia il giorno successivo all’elezione.[^24]
+<sup>2</sup> Se in occasione della prima elezione da parte dell’Assemblea federale plenaria è eletto l’Incaricato uscente, il nuovo mandato dello stesso inizia il giorno successivo all’elezione.[^25]
 
-###### Art. 72a[^25] Disposizione transitoria relativa al rapporto di lavoro dell’Incaricato
+###### Art. 72a[^26] Disposizione transitoria relativa al rapporto di lavoro dell’Incaricato
 
 Il rapporto di lavoro dell’Incaricato costituito secondo il diritto anteriore è retto dal diritto anteriore.
 
@@ -1015,7 +1017,7 @@ Il coordinamento con altri atti normativi è disciplinato nell’allegato 2.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 2023[^26]
+Data dell’entrata in vigore: 1° settembre 2023[^27]
 
 Allegato 1
 
@@ -1027,20 +1029,20 @@ I
 
 Sono abrogate:
 
-- 1. la legge federale del 19 giugno 1992[^27] sulla protezione dei dati;
-- 2. la legge del 28 settembre 2018[^28] sulla protezione dei dati in ambito Schengen.
+- 1. la legge federale del 19 giugno 1992[^28] sulla protezione dei dati;
+- 2. la legge del 28 settembre 2018[^29] sulla protezione dei dati in ambito Schengen.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^29]
+...[^30]
 
 Allegato 2
 
 (art. 73)
 
-# Coordinamento con altri atti normativi[^30]
+# Coordinamento con altri atti normativi[^31]
 
 [^1]: RS 101
 [^2]: FF 2017 5939
@@ -1048,27 +1050,28 @@ Allegato 2
 [^4]: RS 291
 [^5]: RS 311.0
 [^6]: RS 172.021
-[^7]: RS 210
-[^8]: RS 152.3
-[^9]: RS 152.1
-[^10]: RS 172.021
-[^11]: RS 152.3
-[^12]: RS 172.220.1
-[^13]: Secondo, terzo e quarto per. introdotti dal n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^14]: Introdotto dal n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^15]: Nuovo testo giusta il n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^16]: Introdotto dal n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^17]: Nuovo testo giusta il n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^18]: Introdotto dal n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^19]: RS 172.021
+[^7]: Introdotto dalla cifra II n. 2 della LF del 29 set. 2023 sulla sicurezza (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche, in vigore dal 1° apr. 2025 (FF 2023 84; RU 2024 257; 2025 168, 173).
+[^8]: RS 210
+[^9]: RS 152.3
+[^10]: RS 152.1
+[^11]: RS 172.021
+[^12]: RS 152.3
+[^13]: RS 172.220.1
+[^14]: Secondo, terzo e quarto per. introdotti dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^15]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^16]: Nuovo testo giusta la cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^17]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^18]: Nuovo testo giusta la cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^19]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
 [^20]: RS 172.021
-[^21]: RS 152.3
-[^22]: RS 313.0
-[^23]: RS 172.010
-[^24]: Introdotto dal n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^25]: Introdotto dal n. I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
-[^26]: DCF del 31 agosto 2022.
-[^27]: [RU 1993 1945; 1997 2372 n. II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 all. n. 26, 2319 all. n. 4; 2007 4983; 2010 1739 all. 1 n. II 14, 3387 n. 3; 2013 3215 all. n. 1; 2019 625 n. II 1]
-[^28]: [RU 2019 639]
-[^29]: Le mod. sono consultabili alla RU 2022 491.
-[^30]: Le disp.di coordinazione sono consultabili alla RU 2022 491.
+[^21]: RS 172.021
+[^22]: RS 152.3
+[^23]: RS 313.0
+[^24]: RS 172.010
+[^25]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^26]: Introdotto dalla cifra I della LF del 17 giu. 2022 (Rapporto di lavoro del capo dell’Incaricato federale della protezione dei dati e della trasparenza), in vigore dal 1° set. 2023 (RU 2023 231; FF 2022 345, 432).
+[^27]: DCF del 31 agosto 2022.
+[^28]: [RU 1993 1945; 1997 2372 cifra II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 all. n. 26, 2319 all. n. 4; 2007 4983; 2010 1739 all. 1 cifra II n. 14, 3387 n. 3; 2013 3215 all. n. 1; 2019 625 cifra II n. 1]
+[^29]: [RU 2019 639]
+[^30]: Le mod. sono consultabili alla RU 2022 491.
+[^31]: Le disp.di coordinazione sono consultabili alla RU 2022 491.

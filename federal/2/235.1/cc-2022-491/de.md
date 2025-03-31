@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)"
 short: "DSG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2022-491-20230901-de-xml-13.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Datenschutz
 
 (Datenschutzgesetz, DSG)
 
-vom 25. September 2020 (Stand am 1. September 2023)
+vom 25. September 2020 (Stand am 1. April 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -396,6 +396,8 @@ Er kann die Information an die betroffene Person einschränken, aufschieben oder
 - b. die Information unmöglich ist oder einen unverhältnismässigen Aufwand erfordert; oder
 - c. die Information der betroffenen Person durch eine öffentliche Bekanntmachung in vergleichbarer Weise sichergestellt ist.
 
+<sup>5bis</sup> Der EDÖB kann die Meldung mit dem Einverständnis des Verantwortlichen zur Analyse des Vorfalls an das Bundesamt für Cybersicherheit weiterleiten. Die Mitteilung kann Personendaten enthalten, einschliesslich besonders schützenswerter Personendaten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen betreffend den Verantwortlichen.[^7]
+
 <sup>6</sup> Eine Meldung, die aufgrund dieses Artikels erfolgt, darf in einem Strafverfahren gegen die meldepflichtige Person nur mit deren Einverständnis verwendet werden.
 
 # 4. Kapitel: Rechte der betroffenen Person
@@ -535,7 +537,7 @@ Die betroffene Person kann verlangen, dass unrichtige Personendaten berichtigt w
 
 <sup>2</sup>
 
-Klagen zum Schutz der Persönlichkeit richten sich nach den Artikeln 28, 28*a*sowie 28*g*–28*l*des Zivilgesetzbuchs[^7]. Die klagende Partei kann insbesondere verlangen, dass:
+Klagen zum Schutz der Persönlichkeit richten sich nach den Artikeln 28, 28*a*sowie 28*g*–28*l*des Zivilgesetzbuchs[^8]. Die klagende Partei kann insbesondere verlangen, dass:
 
 - a. eine bestimmte Datenbearbeitung verboten wird;
 - b. eine bestimmte Bekanntgabe von Personendaten an Dritte untersagt wird;
@@ -610,7 +612,7 @@ Sie dürfen Personendaten in Abweichung von Absatz 1 im Einzelfall bekanntgeben,
 
 <sup>3</sup>
 
-Die Bundesorgane dürfen Personendaten darüber hinaus im Rahmen der behördlichen Information der Öffentlichkeit von Amtes wegen oder gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^8] bekanntgeben, wenn:
+Die Bundesorgane dürfen Personendaten darüber hinaus im Rahmen der behördlichen Information der Öffentlichkeit von Amtes wegen oder gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^9] bekanntgeben, wenn:
 
 - a. die Daten im Zusammenhang mit der Erfüllung öffentlicher Aufgaben stehen; und
 - b. an der Bekanntgabe ein überwiegendes öffentliches Interesse besteht.
@@ -641,7 +643,7 @@ Das Bundesorgan weist das Begehren ab, wenn eine der folgenden Voraussetzungen e
 
 ###### Art. 38 Angebot von Unterlagen an das Bundesarchiv
 
-<sup>1</sup> In Übereinstimmung mit dem Archivierungsgesetz vom 26. Juni 1998[^9] bieten die Bundesorgane dem Bundesarchiv alle Personendaten an, die sie nicht mehr ständig benötigen.
+<sup>1</sup> In Übereinstimmung mit dem Archivierungsgesetz vom 26. Juni 1998[^10] bieten die Bundesorgane dem Bundesarchiv alle Personendaten an, die sie nicht mehr ständig benötigen.
 
 <sup>2</sup>
 
@@ -697,11 +699,11 @@ Statt die Personendaten zu löschen oder zu vernichten, schränkt das Bundesorga
 
 <sup>5</sup> Die Berichtigung, Löschung oder Vernichtung von Personendaten kann nicht verlangt werden in Bezug auf die Bestände öffentlich zugänglicher Bibliotheken, Bildungseinrichtungen, Museen, Archive oder anderer öffentlicher Gedächtnisinstitutionen. Macht die Gesuchstellerin oder der Gesuchsteller ein überwiegendes Interesse glaubhaft, so kann sie oder er verlangen, dass die Institution den Zugang zu den umstrittenen Daten beschränkt. Die Absätze 3 und 4 sind nicht anwendbar.
 
-<sup>6</sup> Das Verfahren richtet sich nach dem VwVG[^10]. Die Ausnahmen nach den Artikeln 2 und 3 VwVG sind nicht anwendbar.
+<sup>6</sup> Das Verfahren richtet sich nach dem VwVG[^11]. Die Ausnahmen nach den Artikeln 2 und 3 VwVG sind nicht anwendbar.
 
 ###### Art. 42 Verfahren im Falle der Bekanntgabe von amtlichen Dokumenten, die Personendaten enthalten
 
-Ist ein Verfahren betreffend den Zugang zu amtlichen Dokumenten, die Personendaten enthalten, im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^11] hängig, so kann die betroffene Person in diesem Verfahren diejenigen Rechte geltend machen, die ihr nach Artikel 41 des vorliegenden Gesetzes bezogen auf diejenigen Dokumente zustehen, die Gegenstand des Zugangsverfahrens sind.
+Ist ein Verfahren betreffend den Zugang zu amtlichen Dokumenten, die Personendaten enthalten, im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^12] hängig, so kann die betroffene Person in diesem Verfahren diejenigen Rechte geltend machen, die ihr nach Artikel 41 des vorliegenden Gesetzes bezogen auf diejenigen Dokumente zustehen, die Gegenstand des Zugangsverfahrens sind.
 
 # 7. Kapitel: Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 
@@ -713,9 +715,9 @@ Ist ein Verfahren betreffend den Zugang zu amtlichen Dokumenten, die Personendat
 
 <sup>2</sup> Wählbar ist, wer in eidgenössischen Angelegenheiten stimmberechtigt ist.
 
-<sup>3</sup> Das Arbeitsverhältnis der oder des Beauftragten richtet sich, soweit dieses Gesetz nichts anderes vorsieht, nach dem Bundespersonalgesetz vom 24. März 2000[^12] (BPG). Die oder der Beauftragte ist bis zum vollendeten 65. Altersjahr bei der Pensionskasse des Bundes PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert. Wird das Arbeitsverhältnis nach dem vollendeten 65. Altersjahr fortgesetzt, so wird auf Verlangen der oder des Beauftragten die Altersvorsorge bis zur Beendigung des Arbeitsverhältnisses, höchstens aber bis zum Ende des Jahres, in dem sie oder er das 68. Altersjahr vollendet, weitergeführt. Der EDÖB finanziert die Sparbeiträge des Arbeitsgebers.[^13]
+<sup>3</sup> Das Arbeitsverhältnis der oder des Beauftragten richtet sich, soweit dieses Gesetz nichts anderes vorsieht, nach dem Bundespersonalgesetz vom 24. März 2000[^13] (BPG). Die oder der Beauftragte ist bis zum vollendeten 65. Altersjahr bei der Pensionskasse des Bundes PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert. Wird das Arbeitsverhältnis nach dem vollendeten 65. Altersjahr fortgesetzt, so wird auf Verlangen der oder des Beauftragten die Altersvorsorge bis zur Beendigung des Arbeitsverhältnisses, höchstens aber bis zum Ende des Jahres, in dem sie oder er das 68. Altersjahr vollendet, weitergeführt. Der EDÖB finanziert die Sparbeiträge des Arbeitsgebers.[^14]
 
-<sup>3bis</sup> Die Bundesversammlung erlässt die Ausführungsbestimmungen über das Arbeitsverhältnis der oder des Beauftragten in einer Verordnung.[^14]
+<sup>3bis</sup> Die Bundesversammlung erlässt die Ausführungsbestimmungen über das Arbeitsverhältnis der oder des Beauftragten in einer Verordnung.[^15]
 
 <sup>4</sup> Die oder der Beauftragte übt ihre oder seine Funktion unabhängig aus, ohne Weisungen einer Behörde oder eines Dritten einzuholen oder entgegenzunehmen. Sie oder er ist administrativ der Bundeskanzlei zugeordnet.
 
@@ -727,7 +729,7 @@ Ist ein Verfahren betreffend den Zugang zu amtlichen Dokumenten, die Personendat
 
 <sup>1</sup> Die Amtsdauer der oder des Beauftragten beträgt vier Jahre und kann zwei Mal erneuert werden. Sie beginnt am 1. Januar nach Beginn der Legislaturperiode des Nationalrates.
 
-<sup>2</sup> Die oder der Beauftragte kann das Arbeitsverhältnis auf Ende jedes Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten kündigen. Die Gerichtskommission kann der oder dem Beauftragten im Einzelfall eine kürzere Kündigungsfrist zugestehen, wenn keine wesentlichen Interessen entgegenstehen.[^15]
+<sup>2</sup> Die oder der Beauftragte kann das Arbeitsverhältnis auf Ende jedes Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten kündigen. Die Gerichtskommission kann der oder dem Beauftragten im Einzelfall eine kürzere Kündigungsfrist zugestehen, wenn keine wesentlichen Interessen entgegenstehen.[^16]
 
 <sup>3</sup>
 
@@ -736,7 +738,7 @@ Die Vereinigte Bundesversammlung kann die Beauftragte oder den Beauftragten vor 
 - a. vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat; oder
 - b. die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
-###### Art. 44a[^16] Verwarnung
+###### Art. 44a[^17] Verwarnung
 
 Die Gerichtskommission kann eine Verwarnung aussprechen, wenn sie feststellt, dass die oder der Beauftragte Amtspflichten verletzt hat.
 
@@ -752,9 +754,9 @@ Die oder der Beauftragte darf weder der Bundesversammlung noch dem Bundesrat ang
 
 <sup>1</sup> Die oder der Beauftragte darf keine Nebenbeschäftigung ausüben.
 
-<sup>2</sup> Die Gerichtskommission kann der oder dem Beauftragten gestatten, eine Nebenbeschäftigung auszuüben, wenn dadurch die Ausübung der Funktion sowie die Unabhängigkeit und das Ansehen des EDÖB nicht beeinträchtigt werden.[^17] Der Entscheid wird veröffentlicht.
+<sup>2</sup> Die Gerichtskommission kann der oder dem Beauftragten gestatten, eine Nebenbeschäftigung auszuüben, wenn dadurch die Ausübung der Funktion sowie die Unabhängigkeit und das Ansehen des EDÖB nicht beeinträchtigt werden.[^18] Der Entscheid wird veröffentlicht.
 
-###### Art. 47a[^18] Ausstand
+###### Art. 47a[^19] Ausstand
 
 Ist der Ausstand der oder des Beauftragten streitig, so entscheidet darüber die Präsidentin oder der Präsident der auf dem Gebiet des Datenschutzes zuständigen Abteilung des Bundesverwaltungsgerichts.
 
@@ -770,7 +772,7 @@ Der EDÖB stellt durch geeignete Kontrollmassnahmen, insbesondere in Bezug auf d
 
 <sup>2</sup> Er kann von der Eröffnung einer Untersuchung absehen, wenn die Verletzung der Datenschutzvorschriften von geringfügiger Bedeutung ist.
 
-<sup>3</sup> Das Bundesorgan oder die private Person erteilt dem EDÖB alle Auskünfte und stellt ihm alle Unterlagen zur Verfügung, die für die Untersuchung notwendig sind. Das Auskunftsverweigerungsrecht richtet sich nach den Artikeln 16 und 17 des VwVG[^19], sofern Artikel 50 Absatz 2 des vorliegenden Gesetzes nichts anderes bestimmt.
+<sup>3</sup> Das Bundesorgan oder die private Person erteilt dem EDÖB alle Auskünfte und stellt ihm alle Unterlagen zur Verfügung, die für die Untersuchung notwendig sind. Das Auskunftsverweigerungsrecht richtet sich nach den Artikeln 16 und 17 des VwVG[^20], sofern Artikel 50 Absatz 2 des vorliegenden Gesetzes nichts anderes bestimmt.
 
 <sup>4</sup> Hat die betroffene Person Anzeige erstattet, so informiert der EDÖB sie über die gestützt darauf unternommenen Schritte und das Ergebnis einer allfälligen Untersuchung.
 
@@ -813,7 +815,7 @@ Er kann namentlich anordnen, dass das Bundesorgan oder die private Person:
 
 ###### Art. 52 Verfahren
 
-<sup>1</sup> Das Untersuchungsverfahren sowie Verfügungen nach den Artikeln 50 und 51 richten sich nach dem VwVG[^20].
+<sup>1</sup> Das Untersuchungsverfahren sowie Verfügungen nach den Artikeln 50 und 51 richten sich nach dem VwVG[^21].
 
 <sup>2</sup> Partei ist nur das Bundesorgan oder die private Person, gegen das oder die eine Untersuchung eröffnet wurde.
 
@@ -891,7 +893,7 @@ Der EDÖB nimmt darüber hinaus insbesondere folgende Aufgaben wahr:
 - c. Er sensibilisiert die Bevölkerung, insbesondere schutzbedürftige Personen, in Bezug auf den Datenschutz.
 - d. Er erteilt betroffenen Personen auf Anfrage Auskunft darüber, wie sie ihre Rechte ausüben können.
 - e. Er nimmt Stellung zu Erlassentwürfen und Massnahmen des Bundes, die eine Datenbearbeitung zur Folge haben.
-- f. Er nimmt die ihm durch das Öffentlichkeitsgesetz vom 17. Dezember 2004[^21] oder andere Bundesgesetze übertragenen Aufgaben wahr.
+- f. Er nimmt die ihm durch das Öffentlichkeitsgesetz vom 17. Dezember 2004[^22] oder andere Bundesgesetze übertragenen Aufgaben wahr.
 - g. Er erarbeitet Arbeitsinstrumente als Empfehlungen der guten Praxis zuhanden von Verantwortlichen, Auftragsbearbeitern und betroffenen Personen; hierfür berücksichtigt er die Besonderheiten des jeweiligen Bereichs sowie den Schutz von schutzbedürftigen Personen.
 
 <sup>2</sup> Er kann auch Bundesorgane beraten, die gemäss den Artikeln 2 und 4 nicht seiner Aufsicht unterstehen. Die Bundesorgane können ihm Akteneinsicht gewähren.
@@ -954,7 +956,7 @@ Mit Busse bis zu 250 000 Franken werden private Personen bestraft, die einer Ver
 
 ###### Art. 64 Widerhandlungen in Geschäftsbetrieben
 
-<sup>1</sup> Für Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^22] über das Verwaltungsstrafrecht (VStrR) anwendbar.
+<sup>1</sup> Für Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^23] über das Verwaltungsstrafrecht (VStrR) anwendbar.
 
 <sup>2</sup> Fällt eine Busse von höchstens 50 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
@@ -993,15 +995,15 @@ Dieses Gesetz gilt nicht für Untersuchungen des EDÖB, die im Zeitpunkt seines 
 
 ###### Art. 71 Übergangsbestimmung betreffend Daten juristischer Personen
 
-Für Bundesorgane finden Vorschriften in anderen Bundeserlassen, die sich auf Personendaten beziehen, während fünf Jahren nach Inkrafttreten dieses Gesetzes weiter Anwendung auf Daten juristischer Personen. Insbesondere können Bundesorgane während fünf Jahren nach Inkrafttreten dieses Gesetzes Daten juristischer Personen nach Artikel 57*s* Absätze 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^23] weiterhin bekanntgeben, wenn sie gestützt auf eine Rechtsgrundlage zur Bekanntgabe von Personendaten ermächtigt sind.
+Für Bundesorgane finden Vorschriften in anderen Bundeserlassen, die sich auf Personendaten beziehen, während fünf Jahren nach Inkrafttreten dieses Gesetzes weiter Anwendung auf Daten juristischer Personen. Insbesondere können Bundesorgane während fünf Jahren nach Inkrafttreten dieses Gesetzes Daten juristischer Personen nach Artikel 57*s* Absätze 1 und 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^24] weiterhin bekanntgeben, wenn sie gestützt auf eine Rechtsgrundlage zur Bekanntgabe von Personendaten ermächtigt sind.
 
 ###### Art. 72 Übergangsbestimmung betreffend die Wahl und die Beendigung der Amtsdauer der oder des Beauftragten
 
 <sup>1</sup> Die Wahl der oder des Beauftragten sowie die Beendigung ihrer oder seiner Amtsdauer unterstehen bis zum Ende der Legislaturperiode, in der dieses Gesetz in Kraft tritt, dem bisherigen Recht.
 
-<sup>2</sup> Wird bei der erstmaligen Wahl der oder des Beauftragten durch die Vereinigte Bundesversammlung die bisherige Amtsinhaberin oder der bisherige Amtsinhaber gewählt, beginnt die neue Amtsdauer der oder des Beauftragten am Tag nach der Wahl.[^24]
+<sup>2</sup> Wird bei der erstmaligen Wahl der oder des Beauftragten durch die Vereinigte Bundesversammlung die bisherige Amtsinhaberin oder der bisherige Amtsinhaber gewählt, beginnt die neue Amtsdauer der oder des Beauftragten am Tag nach der Wahl.[^25]
 
-###### Art. 72a[^25] Übergangsbestimmung betreffend das Arbeitsverhältnis <br>der oder des Beauftragten
+###### Art. 72a[^26] Übergangsbestimmung betreffend das Arbeitsverhältnis <br>der oder des Beauftragten
 
 Für das Arbeitsverhältnis der oder des Beauftragten, das nach bisherigem Recht begründet worden ist, gilt das bisherige Recht.
 
@@ -1015,7 +1017,7 @@ Die Koordination mit anderen Erlassen wird im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. September 2023[^26]
+Inkrafttreten: 1. September 2023[^27]
 
 Anhang 1
 
@@ -1027,20 +1029,20 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. Juni 1992[^27] über den Datenschutz;
-- 2. Schengen-Datenschutzgesetz vom 28. September 2018[^28].
+- 1. Bundesgesetz vom 19. Juni 1992[^28] über den Datenschutz;
+- 2. Schengen-Datenschutzgesetz vom 28. September 2018[^29].
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^29]
+…[^30]
 
 Anhang 2
 
 (Art. 73)
 
-# Koordination mit anderen Erlassen[^30]
+# Koordination mit anderen Erlassen[^31]
 
 [^1]: SR 101
 [^2]: BBl 2017 6941
@@ -1048,27 +1050,28 @@ Anhang 2
 [^4]: SR 291
 [^5]: SR 311.0
 [^6]: SR 172.021
-[^7]: SR 210
-[^8]: SR 152.3
-[^9]: SR 152.1
-[^10]: SR 172.021
-[^11]: SR 152.3
-[^12]: SR 172.220.1
-[^13]: Zweiter bis vierter Satz eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^14]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^15]: Fassung Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^16]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^17]: Fassung gemäss Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^18]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^19]: SR 172.021
+[^7]: Eingefügt durch Ziff. II 2 des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 168, 173; BBl 2023 84).
+[^8]: SR 210
+[^9]: SR 152.3
+[^10]: SR 152.1
+[^11]: SR 172.021
+[^12]: SR 152.3
+[^13]: SR 172.220.1
+[^14]: Zweiter bis vierter Satz eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^15]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^16]: Fassung Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^17]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^18]: Fassung gemäss Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^19]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
 [^20]: SR 172.021
-[^21]: SR 152.3
-[^22]: SR 313.0
-[^23]: SR 172.010
-[^24]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^21]: SR 172.021
+[^22]: SR 152.3
+[^23]: SR 313.0
+[^24]: SR 172.010
 [^25]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
-[^26]: BRB vom 31. Aug. 2022
-[^27]: [AS 1993 1945; 1997 2372 Ziff. II; 1998 1546 Art. 31, 1999 2243 Art. 25; 2006 2197 Anhang Ziff. 26, 2319 Anhang Ziff. 4; 2007 4983; 2010 1739 Anhang 1 Ziff. II 14, 3387 Ziff. 3; 2013 3215 Anhang Ziff. 1; 2019 625 Ziff. II 1]
-[^28]: [AS 2019 639]
-[^29]: Die Änderungen können unter AS 2022 491 konsultiert werden.
-[^30]: Die Koordinationsbestimmungen können unter AS 2022 491 konsultiert werden.
+[^26]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022 (Arbeitsverhältnis der Leiterin oder des Leiters des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten), in Kraft seit 1. Sept. 2023 (AS 2023 231; BBl 2022 345, 432).
+[^27]: BRB vom 31. Aug. 2022
+[^28]: [AS 1993 1945; 1997 2372 Ziff. II; 1998 1546 Art. 31, 1999 2243 Art. 25; 2006 2197 Anhang Ziff. 26, 2319 Anhang Ziff. 4; 2007 4983; 2010 1739 Anhang 1 Ziff. II 14, 3387 Ziff. 3; 2013 3215 Anhang Ziff. 1; 2019 625 Ziff. II 1]
+[^29]: [AS 2019 639]
+[^30]: Die Änderungen können unter AS 2022 491 konsultiert werden.
+[^31]: Die Koordinationsbestimmungen können unter AS 2022 491 konsultiert werden.
