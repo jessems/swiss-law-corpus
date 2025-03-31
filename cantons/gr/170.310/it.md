@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247939/it"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/262399/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 dicembre 2024)
+del 24 ottobre 2006 (stato 1 aprile 2025)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -224,6 +224,66 @@ Entrata in vigore
 La presente ordinanza entra in vigore insieme alla legge sull'organizzazione del
 Governo e dell'Amministrazione9)10).
 
+A1 Allegato 1: Settori di competenza e articolazione dei
+Dipartimenti (art. 10 e 11)
+A1.1 SETTORI DI COMPETENZA DEI DIPARTIMENTI E
+DELLA CANCELLERIA DELLO STATO
+Art. A1-1
+Dipartimento dell'economia pubblica e socialità
+1
+Economia:
+a)
+Registro fondiario:
+1.
+vigilanza del registro fondiario
+2.
+diritto fondiario rurale
+3.
+acquisto di fondi da parte di persone all'estero
+b)
+Registro di commercio
+c)
+Agricoltura:
+1.
+misure agricole
+2.
+misure di promozione cantonali
+3.
+miglioramento delle strutture e sviluppo delle aree rurali
+4.
+formazione e consulenza agraria (Plantahof)
+d)
+Geoinformazione e misurazione ufficiale
+e)
+Epizoozie, protezione degli animali, derrate alimentari, prodotti chimici e tabacco
+f)
+Industria, arti e mestieri e lavoro:
+1.
+condizioni di lavoro
+2.
+assicurazione contro la disoccupazione e servizio di collocamento
+3.
+ispettorato del lavoro (protezione della salute, sicurezza sul lavoro)
+4.
+approvvigionamento economico del Paese
+5.
+indicazione dei prezzi e credito al consumo
+g)
+Turismo:
+1.
+misure di promozione
+2.
+sport sulla neve e guide di montagna
+h)
+Economia:
+1.
+misure di promozione
+2.
+sviluppo della piazza economica
+3.
+sviluppo regionale
+4.
+mantenimento imprese attive e nuovi insediamenti
 9)
 10)
 
@@ -231,6 +291,578 @@ CSC 170.300
 1° gennaio 2007
 
 5
+
+170.310
+i)
+j)
+
+Statistica e registri
+Sviluppo del territorio:
+1.
+politica cantonale d'assetto del territorio
+2.
+pianificazioni direttrici e delle utilizzazioni
+3.
+vigilanza sulla costruzione e pianificazione comunali
+4.
+costruire fuori dalle zone edificabili
+k)
+Costruzione di abitazioni e locazione
+l)
+Impianti a fune
+m) Questioni europee e commercio mondiale
+2
+Socialità:
+a)
+Assistenza sociale:
+1.
+aiuto personale
+2.
+aiuto materiale
+3.
+affiliazione
+4.
+vigilanza sugli istituti per bambini
+5.
+integrazione di adulti disabili
+6.
+questioni familiari
+7.
+aiuto alle vittime / protezione dell'infanzia
+8.
+aiuto ai tossicodipendenti
+9.
+coordinamento contro la violenza domestica
+b)
+Assicurazioni sociali:
+1.
+Cassa di compensazione AVS
+2.
+Ufficio AI
+3.
+Cassa di compensazione per gli assegni familiari
+Art. A1-2
+Dipartimento di giustizia, sicurezza e sanità
+1
+Giustizia:
+a)
+Giustizia:
+1.
+affari giudiziari
+2.
+istruzione e azione penali
+3.
+questioni costituzionali generali
+b)
+Diritto ed esecuzione penali:
+1.
+diritto penale generale
+2.
+esecuzione pene e misure
+c)
+Diritto di cittadinanza e diritto civile:
+1.
+naturalizzazioni
+2.
+stato civile
+3.
+cambiamenti del nome
+4.
+adozioni
+5.
+diritto in materia di protezione dei minori e degli adulti
+d)
+Avvocatura e notariato
+2
+Sicurezza:
+a)
+Polizia cantonale:
+1.
+compiti generali di polizia
+6
+
+170.310
+2.
+polizia stradale
+3.
+polizia criminale
+4.
+polizia di pubblica sicurezza
+b)
+Diritto degli stranieri:
+1.
+polizia degli stranieri
+2.
+integrazione
+3.
+asilo
+c)
+Passaporti e patenti
+d)
+Sorveglianza di polizia sui giochi di piccola estensione
+e)
+Verificazioni e misurazioni
+f)
+Circolazione stradale:
+1.
+imposte di circolazione
+2.
+esami di guida e collaudo di veicoli
+3.
+permessi speciali
+4.
+misure amministrative
+g)
+Navigazione
+h)
+Assicurazione fabbricati:
+1.
+Assicurazione fabbricati
+2.
+danni della natura
+i)
+Polizia del fuoco:
+1.
+prevenzione incendi
+2.
+lotta antincendio
+j)
+Militare:
+1.
+Comando di circondario
+k)
+Protezione della popolazione
+l)
+Protezione civile:
+1.
+costruzioni
+2.
+formazione
+m) Protezione dei dati
+n)
+Cooperazione cantonale per la sicurezza:
+1.
+Stato maggiore di condotta cantonale
+2.
+Stati maggiori comunali di direzione
+3
+Sanità:
+a)
+Case per anziani e di cura:
+1.
+sussidi
+2.
+pianificazione
+b)
+Sepolture
+c)
+Stupefacenti
+d)
+Promozione della salute e prevenzione
+e)
+Polizia sanitaria:
+1.
+vigilanza
+2.
+autorizzazioni
+f)
+Tutela della salute
+g)
+Medicamenti
+
+7
+
+170.310
+h)
+
+i)
+j)
+k)
+l)
+m)
+n)
+o)
+
+Assicurazione malattia:
+1.
+riduzione dei premi
+2.
+obbligo di assicurazione
+3.
+tariffe
+4.
+autorizzazione dei fornitori di prestazioni e vigilanza sugli stessi
+Cliniche psichiatriche:
+1.
+sussidi
+2.
+pianificazione
+Cliniche di riabilitazione:
+1.
+sussidi
+2.
+pianificazione
+Servizio di salvataggio
+Servizio medico scolastico
+Servizio dentario scolastico
+Ospedali:
+1.
+sussidi
+2.
+pianificazione
+Spitex
+
+Art. A1-3
+Dipartimento dell'educazione, cultura e protezione dell'ambiente
+1
+Educazione:
+a)
+Scuola popolare e istruzione scolastica speciale
+b)
+Scuole medie e formazione terziaria
+c)
+Formazione professionale e orientamento professionale
+d)
+Sport e promozione dello sport
+2
+Cultura:
+a)
+Cultura e promozione delle lingue
+b)
+Archeologia e Servizio monumenti
+c)
+Archivio di Stato e Biblioteca cantonale
+d)
+Musei cantonali
+3
+Protezione dell'ambiente:
+a)
+Natura e paesaggio
+b)
+Acque e acque di scarico
+c)
+Rifiuti, estrazione di inerti e suolo
+d)
+Aria, rumore, radiazioni e clima
+e)
+Prevenzione degli incidenti rilevanti e servizio avarie
+Art. A1-4
+Dipartimento delle finanze e dei comuni
+1
+Finanze:
+a)
+Politica finanziaria
+b)
+Controllo delle finanze
+c)
+Amministrazione delle finanze:
+1.
+finanze e contabilità
+8
+
+170.310
+2.
+tesoreria
+3.
+vigilanza sulle fondazioni
+4.
+assicurazioni
+5.
+servizio specializzato UICM
+6.
+public corporate governance
+d)
+Personale
+e)
+Cassa pensioni
+f)
+Imposte:
+1.
+esecuzione della legge cantonale sulle imposte
+2.
+esecuzione dell'imposta federale diretta
+3.
+legislazione (imposte generali)
+4.
+imposte comunali
+5.
+gratuito patrocinio (presa di posizione prima della concessione, nonché
+obbligo di rimborso in procedure amministrative, civili e penali)
+g)
+Informatica
+h)
+Valutazioni immobiliari
+i)
+Amministrazione digitale
+2
+Comuni:
+a)
+Vigilanza sui comuni
+b)
+Riforma dei comuni
+c)
+Perequazione finanziaria per i comuni
+Art. A1-5
+Dipartimento infrastrutture, energia e mobilità
+1
+Costruzioni:
+a)
+Costruzione e manutenzione strade:
+1.
+progettazione
+2.
+manutenzione delle strade
+3.
+direzione generale dei lavori
+4.
+acquisto terreni e amministrazione
+b)
+Opere idrauliche (protezione contro le piene)
+c)
+Edilizia:
+1.
+progetti di costruzione
+2.
+gestione di immobili
+2
+Acqua ed energia:
+a)
+Sfruttamento della forza idrica
+b)
+Sfruttamento dell'energia e consulenza energetica11)
+c)
+Approvvigionamento energetico
+3
+Trasporti:
+a)
+Politica coordinata dei trasporti
+b)
+Trasporti pubblici:
+1.
+ferrovie
+2.
+autobus
+11)
+
+Nuova denominazione «Efficienza energetica», cfr. DG n. 630 del 22 maggio 2007
+
+9
+
+170.310
+c)
+Traffico non motorizzato
+d)
+Traffico aereo
+4
+Foreste e pericoli naturali:
+a)
+Gestione forestale multifunzionale:
+1.
+bosco di protezione
+2.
+spazio vitale
+3.
+sfruttamento del legno
+4.
+pianificazione e allacciamenti
+b)
+Gestione dei pericoli naturali
+c)
+Conservazione del bosco
+d)
+Organizzazione forestale e istruzione
+5
+Caccia, pesca, protezione degli spazi vitali e delle specie:
+a)
+Vigilanza sulla caccia
+b)
+Pianificazione della caccia
+c)
+Cura della selvaggina
+d)
+Vigilanza sulla pesca
+e)
+Gestione della pesca
+f)
+Attività di pesca
+g)
+Protezione degli spazi vitali e delle specie
+Art. A1-6
+Cancelleria dello Stato
+1
+Cancelleria dello Stato:
+a)
+Servizi generali di stato maggiore per il Governo
+b)
+Sostegno al Governo nella direzione
+c)
+Servizio d'informazione per il Governo
+d)
+Coordinamento delle relazioni esterne
+e)
+Diritti politici
+f)
+Servizio traduzioni per il Governo e l'Amministrazione cantonale
+g)
+Legislazione formale
+h)
+Protezione dei dati (organo di sorveglianza)
+i)
+Servizi centrali (servizio postale, servizio stampati e materiale, legalizzazioni)
+j)
+Servizio protocollare per incontri del Governo
+
+A1.2 ARTICOLAZIONE DEI DIPARTIMENTI E DELLA
+CANCELLERIA DELLO STATO
+Art. A1-7
+Dipartimento dell'economia pubblica e socialità
+1
+Il Dipartimento dell'economia pubblica e socialità si articola come segue:
+a)
+Segretariato del Dipartimento
+b)
+Ispettorato del registro fondiario e registro di commercio
+c)
+Plantahof
+d)
+Ufficio per l'agricoltura e la geoinformazione
+10
+
+170.310
+e)
+Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+f)
+Ufficio per l'industria, arti e mestieri e lavoro
+g)
+Ufficio dell'economia e del turismo
+h)
+Ufficio per lo sviluppo del territorio
+i)
+Ufficio del servizio sociale
+2
+Al Dipartimento dell'economia pubblica e socialità è attribuito:
+a)
+Istituto delle assicurazioni sociali
+Art. A1-8
+Dipartimento di giustizia, sicurezza e sanità
+1
+Il Dipartimento di giustizia, sicurezza e sanità si articola come segue:
+a)
+Segretariato del Dipartimento
+b)
+Ufficio per l'esecuzione giudiziaria
+c)
+Polizia cantonale
+d)
+Ufficio della migrazione e del diritto civile
+e)
+Ufficio della circolazione
+f)
+Ufficio del militare e della protezione civile
+g)
+Ufficio dell'igiene pubblica
+h)
+Procura pubblica
+i)
+Autorità di protezione dei minori e degli adulti
+2
+Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
+a)
+Servizi psichiatrici dei Grigioni
+b)
+Assicurazione fabbricati
+Art. A1-9
+Dipartimento dell'educazione, cultura e protezione dell'ambiente
+1
+Il Dipartimento dell'educazione, cultura e protezione dell'ambiente si articola come
+segue:
+a)
+Segretariato del Dipartimento (incl. Ufficio di coordinamento per le pari opportunità)
+b)
+Ufficio per la scuola popolare e lo sport
+c)
+Ufficio della formazione medio-superiore
+d)
+Ufficio della formazione professionale
+e)
+Ufficio della cultura
+f)
+Ufficio per la natura e l'ambiente
+2
+Al Dipartimento dell'educazione, cultura e protezione dell'ambiente sono attribuiti:
+a)
+Centro di formazione in campo sanitario e sociale
+b)
+Alta scuola pedagogica
+c)
+Scuola universitaria professionale dei Grigioni
+Art. A1-10
+Dipartimento delle finanze e dei comuni
+1
+Il Dipartimento delle finanze e dei comuni si articola come segue:
+a)
+Segretariato del Dipartimento (incl. unità di gestione Amministrazione digitale)
+11
+
+170.310
+b)
+Ufficio per le valutazioni immobiliari
+c)
+Amministrazione delle finanze
+d)
+Ufficio del personale
+e)
+Amministrazione delle imposte
+f)
+Ufficio d'informatica
+g)
+Ufficio per i comuni
+h)
+Controllo delle finanze (attribuito dal punto di vista amministrativo)
+2
+Al Dipartimento delle finanze e dei comuni sono attribuiti:
+a)
+Cassa pensioni dei Grigioni
+b)
+Banca Cantonale Grigione
+Art. A1-11
+Dipartimento infrastrutture, energia e mobilità
+1
+Il Dipartimento infrastrutture, energia e mobilità si articola come segue:
+a)
+Segretariato del Dipartimento
+b)
+Ufficio edile
+c)
+Ufficio dell'energia e dei trasporti
+d)
+Ufficio tecnico
+e)
+Ufficio foreste e pericoli naturali
+f)
+Ufficio per la caccia e la pesca
+2
+Al Dipartimento infrastrutture, energia e mobilità è attribuito:
+a)
+Centro di formazione forestale Maienfeld
+Art. A1-12
+Cancelleria dello Stato
+1
+La Cancelleria dello Stato si articola come segue:
+a)
+Sostegno alla direzione
+b)
+Servizi generali
+c)
+Segreteria Direzione della Cancelleria
+d)
+Segreteria del Gran Consiglio
+2
+Alla Cancelleria dello Stato è attribuito:
+a)
+Servizio di vigilanza sulla protezione dei dati
+
+12
 
 170.310
 
@@ -254,8 +886,7 @@ Decisione
 05.03.2024
 05.03.2024
 26.11.2024
-
-6
+18.02.2025
 
 Entrata in vigore
 01.01.2007
@@ -276,6 +907,7 @@ Entrata in vigore
 01.04.2024
 01.04.2024
 01.12.2024
+01.04.2025
 
 Elemento
 atto normativo
@@ -295,6 +927,7 @@ Art. 15 cpv. 2, a)
 Art. 15 cpv. 2, b)
 Art. 16 cpv. 1
 Art. 16a
+Allegato 1
 Allegato 1
 
 Cambiamento
@@ -316,6 +949,7 @@ introduzione
 modifica
 introduzione
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2015-021
@@ -335,6 +969,9 @@ Rimando AGS
 2024-008
 2024-008
 2024-047
+2025-022
+
+13
 
 170.310
 
@@ -358,6 +995,9 @@ Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
+Allegato 1
+
+14
 
 Decisione
 24.10.2006
@@ -378,6 +1018,7 @@ Decisione
 20.01.2020
 21.12.2021
 26.11.2024
+18.02.2025
 
 Entrata in vigore
 01.01.2007
@@ -398,6 +1039,7 @@ Entrata in vigore
 01.04.2020
 01.01.2022
 01.12.2024
+01.04.2025
 
 Cambiamento
 prima versione
@@ -411,6 +1053,7 @@ introduzione
 introduzione
 modifica
 introduzione
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -437,461 +1080,4 @@ Rimando AGS
 2020-001
 2021-048
 2024-047
-
-7
-
-170.310-A1
-
-Allegato 1: Settori di competenza e articolazione dei
-Dipartimenti (art. 10 e 11)
-(Stato 1° dicembre 2024)
-
-1. Settori di competenza dei Dipartimenti e della Cancelleria
-dello Stato
-
-1.1.
-
-DIPARTIMENTO DELL'ECONOMIA PUBBLICA E
-SOCIALITÀ
-
-1.1.1. Economia pubblica
-a) Registro fondiario
-– vigilanza del registro fondiario
-– diritto fondiario rurale
-– acquisto di fondi da parte di persone all'estero
-b) Registro di commercio
-c) Agricoltura
-– misure agricole
-– misure di promozione cantonali
-– miglioramento delle strutture e sviluppo delle aree rurali
-– sicurezza delle derrate alimentari e salute degli animali
-– formazione e consulenza agraria (Plantahof)
-d) Geoinformazione e misurazione ufficiale
-e) Industria, arti e mestieri e lavoro
-– condizioni di lavoro
-– assicurazione contro la disoccupazione e servizio di collocamento
-– ispettorato del lavoro (protezione della salute, sicurezza sul lavoro)
-– approvvigionamento economico del Paese
-– indicazione dei prezzi e credito al consumo
-f) Turismo
-– misure di promozione
-– sport sulla neve e guide di montagna
-g) Economia
-– misure di promozione
-– sviluppo della piazza economica
-1
-
-170.310-A1
-– sviluppo regionale
-– mantenimento imprese attive e nuovi insediamenti
-h) Statistica e registri
-i) Sviluppo del territorio
-– politica cantonale d'assetto del territorio
-– pianificazioni direttrici e delle utilizzazioni
-– vigilanza sulla costruzione e pianificazione comunali
-– costruire fuori dalle zone edificabili
-j) Costruzione di abitazioni e locazione
-k) Impianti a fune
-l) Questioni europee
-m) Commercio mondiale
-
-1.1.2. Socialità
-a) Assistenza sociale
-– aiuto personale
-– aiuto materiale
-– affiliazione
-– vigilanza sugli istituti per bambini
-– integrazione di adulti disabili
-– questioni familiari
-– aiuto alle vittime/protezione dell'infanzia
-– aiuto ai tossicodipendenti
-– coordinamento contro la violenza domestica
-b) Assicurazioni sociali
-– Cassa di compensazione AVS
-– Ufficio AI
-– Cassa di compensazione per gli assegni familiari
-
-1.2.
-
-DIPARTIMENTO DI GIUSTIZIA, SICUREZZA E SANITÀ
-
-1.2.1. Giustizia
-a) Giustizia
-– affari giudiziari
-– istruzione e azione penali
-– questioni costituzionali generali
-b) Diritto ed esecuzione penali
-– diritto penale generale
-– esecuzione pene e misure
-c) Diritto di cittadinanza e diritto civile
-– naturalizzazioni
-– stato civile
-– cambiamenti del nome
-2
-
-170.310-A1
-– adozioni
-– diritto in materia di protezione dei minori e degli adulti
-d) Avvocatura e notariato
-
-1.2.2. Sicurezza
-a) Polizia cantonale
-– compiti generali di polizia
-– polizia stradale
-– polizia criminale
-– polizia di pubblica sicurezza
-b) Diritto degli stranieri
-– polizia degli stranieri
-– integrazione
-– asilo
-c) Passaporti e patenti
-d) Sorveglianza di polizia sui giochi di piccola estensione
-e) Verificazioni e misurazioni
-f) Circolazione stradale
-– imposte di circolazione
-– esami di guida e collaudo di veicoli
-– permessi speciali
-– misure amministrative
-g) Navigazione
-h) Assicurazione fabbricati
-– Assicurazione fabbricati
-– danni della natura
-i) Polizia del fuoco
-– prevenzione incendi
-– lotta antincendio
-j) Militare
-– Comando di circondario
-k) Protezione della popolazione
-l) Protezione civile
-– costruzioni
-– formazione
-m) Protezione dei dati
-n) Cooperazione cantonale per la sicurezza
-– Stato maggiore di condotta cantonale
-– Stati maggiori comunali di direzione
-
-1.2.3. Sanità
-a) Case per anziani e di cura
-– sussidi
-– pianificazione
-
-3
-
-170.310-A1
-b)
-c)
-d)
-e)
-
-Sepolture
-Stupefacenti
-Promozione della salute e prevenzione
-Polizia sanitaria
-– vigilanza
-– autorizzazioni
-f) Tutela della salute
-g) Medicamenti
-h) Assicurazione malattia
-– riduzione dei premi
-– obbligo di assicurazione
-– tariffe
-– autorizzazione dei fornitori di prestazioni e vigilanza sugli stessi
-i) Cliniche psichiatriche
-– sussidi
-– pianificazione
-j) Cliniche di riabilitazione
-– sussidi
-– pianificazione
-k) Servizio di salvataggio
-l) Servizio medico scolastico
-m) Servizio dentario scolastico
-n) Ospedali
-– sussidi
-– pianificazione
-o) Spitex
-
-13.
-
-DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E
-PROTEZIONE DELL'AMBIENTE
-
-1.3.1. Educazione
-a)
-b)
-c)
-d)
-
-Scuola popolare e istruzione scolastica speciale
-Scuole medie e formazione terziaria
-Formazione professionale e orientamento professionale
-Sport e promozione dello sport
-
-1.3.2. Cultura
-a)
-b)
-c)
-d)
-
-4
-
-Cultura e promozione delle lingue
-Archeologia e Servizio monumenti
-Archivio di Stato e Biblioteca cantonale
-Musei cantonali
-
-170.310-A1
-1.3.3. Protezione dell'ambiente
-a)
-b)
-c)
-d)
-e)
-
-Natura e paesaggio
-Acque e acque di scarico
-Rifiuti, estrazione di inerti e suolo
-Aria, rumore, radiazioni e clima
-Prevenzione degli incidenti rilevanti e servizio avarie
-
-1.4.
-
-DIPARTIMENTO DELLE FINANZE E DEI COMUNI
-
-1.4.1. Finanze
-a) Politica finanziaria
-b) Controllo delle finanze
-c) Amministrazione delle finanze
-– finanze e contabilità
-– tesoreria
-– vigilanza sulle fondazioni
-– assicurazioni
-– servizio specializzato UICM
-– public corporate governance
-d) Personale
-e) Cassa pensioni
-f) Imposte
-– esecuzione della legge cantonale sulle imposte
-– esecuzione dell'imposta federale diretta
-– legislazione (imposte generali)
-– imposte comunali
-– gratuito patrocinio (presa di posizione prima della concessione, nonché obbligo di rimborso in procedure amministrative, civili e penali)
-g) Informatica
-h) Valutazioni immobiliari
-i) Amministrazione digitale
-
-1.4.2. Comuni
-a) Vigilanza sui comuni
-b) Riforma dei comuni
-c) Perequazione finanziaria per i comuni
-
-5
-
-170.310-A1
-1.5.
-
-DIPARTIMENTO INFRASTRUTTURE, ENERGIA E
-MOBILITÀ
-
-1.5.1. Costruzioni
-a) Costruzione e manutenzione strade
-– progettazione
-– manutenzione delle strade
-– direzione generale dei lavori
-– acquisto terreni e amministrazione
-b) Opere idrauliche (protezione contro le piene)
-c) Edilizia
-– progetti di costruzione
-– gestione di immobili
-
-1.5.2. Acqua ed energia
-a) Sfruttamento della forza idrica
-b) Sfruttamento dell'energia e consulenza energetica 1))
-c) Approvvigionamento energetico
-
-1.5.3. Trasporti
-a) Politica coordinata dei trasporti
-b) Trasporti pubblici
-– ferrovie
-– autobus
-c) Traffico non motorizzato
-d) Traffico aereo
-
-1.5.4. Foreste e pericoli naturali
-a) Gestione forestale multifunzionale
-– bosco di protezione
-– spazio vitale
-– sfruttamento del legno
-– pianificazione e allacciamenti
-b) Gestione dei pericoli naturali
-c) Conservazione del bosco
-d) Organizzazione forestale e istruzione
-
-1.5.5. Caccia, pesca, protezione degli spazi vitali e delle specie
-a) Vigilanza sulla caccia
-b) Pianificazione della caccia
-1)
-
-6
-
-Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 maggio 2007
-
-170.310-A1
-c)
-d)
-e)
-f)
-g)
-
-Cura della selvaggina
-Vigilanza sulla pesca
-Gestione della pesca
-Attività di pesca
-Protezione degli spazi vitali e delle specie
-
-1.6.
-
-CANCELLERIA DELLO STATO
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-Servizi generali di stato maggiore per il Governo
-Sostegno al Governo nella direzione
-Servizio d'informazione per il Governo
-Coordinamento delle relazioni esterne
-Diritti politici
-Servizio traduzioni per il Governo e l'Amministrazione cantonale
-Legislazione formale
-Protezione dei dati (organo di sorveglianza)
-Servizi centrali (servizio postale, servizio stampati e materiale, legalizzazioni)
-Servizio protocollare per incontri del Governo
-
-2.
-
-Articolazione dei Dipartimenti e della Cancelleria dello
-Stato
-
-2.1.
-
-DIPARTIMENTO DELL'ECONOMIA PUBBLICA E
-SOCIALITÀ
-
-Il Dipartimento dell'economia pubblica e socialità si articola come segue:
-a) Segretariato del Dipartimento
-b) Ispettorato del registro fondiario e registro di commercio
-c) Plantahof
-d) Ufficio per l'agricoltura e la geoinformazione
-e) Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-f) Ufficio per l'industria, arti e mestieri e lavoro
-g) Ufficio dell'economia e del turismo
-h) Ufficio per lo sviluppo del territorio
-i) Ufficio del servizio sociale
-Al Dipartimento dell'economia pubblica e socialità è attribuito:
-– Istituto delle assicurazioni sociali
-7
-
-170.310-A1
-2.2.
-
-DIPARTIMENTO DI GIUSTIZIA, SICUREZZA E SANITÀ
-
-Il Dipartimento di giustizia, sicurezza e sanità si articola come segue:
-a) Segretariato del Dipartimento
-b) Ufficio per l'esecuzione giudiziaria
-c) Polizia cantonale
-d) Ufficio della migrazione e del diritto civile
-e) Ufficio della circolazione
-f) Ufficio del militare e della protezione civile
-g) Ufficio dell'igiene pubblica
-h) Procura pubblica
-i) Autorità di protezione dei minori e degli adulti
-Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
-a) Servizi psichiatrici dei Grigioni
-b) Assicurazione fabbricati
-
-2.3.
-
-DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E
-PROTEZIONE DELL'AMBIENTE
-
-Il Dipartimento dell'educazione, cultura e protezione dell'ambiente si articola come
-segue:
-a) Segretariato del Dipartimento (incl. Ufficio di coordinamento per le pari opportunità)
-b) Ufficio per la scuola popolare e lo sport
-c) Ufficio della formazione medio-superiore
-d) Ufficio della formazione professionale
-e) Ufficio della cultura
-f) Ufficio per la natura e l'ambiente
-Al Dipartimento dell'educazione, cultura e protezione dell'ambiente sono attribuiti:
-a) Centro di formazione in campo sanitario e sociale
-b) Alta scuola pedagogica
-c) Scuola universitaria professionale dei Grigioni
-
-8
-
-170.310-A1
-2.4.
-
-DIPARTIMENTO DELLE FINANZE E DEI COMUNI
-
-Il Dipartimento delle finanze e dei comuni si articola come segue:
-a) Segretariato del Dipartimento (incl. unità di gestione Amministrazione digitale)
-b) Ufficio per le valutazioni immobiliari
-c) Amministrazione delle finanze
-d) Ufficio del personale
-e) Amministrazione delle imposte
-f) Ufficio d'informatica
-g) Ufficio per i comuni
-h) Controllo delle finanze (attribuito dal punto di vista amministrativo)
-Al Dipartimento delle finanze e dei comuni sono attribuiti:
-a) Cassa pensioni dei Grigioni1
-b) Banca Cantonale Grigione2
-
-2.5.
-
-DIPARTIMENTO INFRASTRUTTURE, ENERGIA E
-MOBILITÀ
-
-Il Dipartimento delle infrastrutture, dell'energia e della mobilità si articola come segue:
-a) Segretariato del Dipartimento
-b) Ufficio edile
-c) Ufficio dell'energia e dei trasporti
-d) Ufficio tecnico
-e) Ufficio foreste e pericoli naturali
-f) Ufficio per la caccia e la pesca
-Al Dipartimento delle infrastrutture, dell'energia e della mobilità è attribuito:
-– Centro di formazione forestale Maienfeld
-
-1
-
-2
-
-Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
-(CSC 180.100)
-Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
-(CSC 180.100)
-
-9
-
-170.310-A1
-2.6.
-
-CANCELLERIA DELLO STATO
-
-La Cancelleria dello Stato si articola come segue:
-a) Sostegno alla direzione
-b) Servizi generali
-c) Segreteria Direzione della Cancelleria
-d) Segreteria del Gran Consiglio
-Alla Cancelleria dello Stato è attribuito:
-– Servizio di vigilanza sulla protezione dei dati
-
-10
+2025-022
