@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Ordinanza del DFI del 14 ottobre 2019 sull'attuazione della compensazione dei rischi nell'assicurazione malattie (OCoR-DFI)"
 short: "OCoR-DFI"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-618-20240401-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2019-618-20250401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sull’attuazione della compensazione dei rischi nell’ass
 
 (OCoR-DFI)
 
-del 14 ottobre 2019 (Stato 1° aprile 2024)
+del 14 ottobre 2019 (Stato 1° aprile 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -78,5 +78,5 @@ Allegato
 # Elenco dei PCG<sup>[^3]</sup>
 
 [^1]: RS 832.112.1
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 22 gen. 2021, in vigore dal 15 mar. 2021 (RU 2021 62).
-[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/117 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI del 22 gen. 2021, in vigore dal 15 mar. 2021 (RU 2021 62).
+[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/146 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
