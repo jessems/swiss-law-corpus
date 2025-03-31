@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.100"
 title: "Gesetz betreffend das Halten von Hunden"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.100/versions/4913/show_as_json"
+version: "2025-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.100/versions/6528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend das Halten von Hunden
 
 (Hundegesetz)
 
-Vom 14. Dezember 2006 (Stand 1. Juli 2020)
+Vom 14. Dezember 2006 (Stand 1. April 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -38,6 +38,12 @@ beschliesst:
 <sup>3</sup> Hundehalterinnen und Hundehalter sind zur Beseitigung des Kots ihrer Hunde auf öffentlichem Grund und Boden sowie auf landwirtschaftlich genutzten Bodenflächen verpflichtet.
 
 <sup>4</sup> Hundehalterinnen und Hundehalter müssen für ihren Hund eine Haftpflichtversicherung abschliessen. Die Versicherung für einen potentiell gefährlichen Hund muss die mit der Haltung eines solchen Hundes verbundenen besonderen Risiken sowohl betreffend die Halterin oder den Halter als auch derjenigen Person, die den Hund tatsächlich beaufsichtigt, ausdrücklich abdecken.
+
+###### § 2a \* Hundehalterausbildung
+
+<sup>1</sup> Wer erstmals einen Hund hält, muss innerhalb eines Jahres nach dessen Erwerb eine praktische Ausbildung nachweisen.
+
+<sup>2</sup> Der Regierungsrat regelt Art und Umfang der praktischen Ausbildung sowie deren Ausnahmen.
 
 ###### § 3 Kennzeichnungs- und Registrierungspflicht
 
@@ -229,12 +235,14 @@ KB 20.12.2006
 |---|---|---|---|---|
 | 14.12.2006 | 01.02.2007 | Erlass | Erstfassung | KB 20.12.2006 |
 | 13.02.2019 | 01.07.2020 | § 21 Abs. 1 | geändert | KB 16.02.2019 |
+| 05.06.2024 | 01.04.2025 | § 2a | eingefügt | KB 08.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.2006 | 01.02.2007 | Erstfassung | KB 20.12.2006 |
+| § 2a | 05.06.2024 | 01.04.2025 | eingefügt | KB 08.06.2024 |
 | § 21 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: Wirksam seit 1. 2. 2007.
