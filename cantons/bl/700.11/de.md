@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249067/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/252289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 1
 
 Verordnung
-zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. Januar 2025)
+zum Polizeigesetz * (Polizeiverordnung, PolV)
+Vom 9. Februar 1999 (Stand 1. April 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841), *
+17. Mai 19841) und auf das Polizeigesetz vom 28.11.19962), *
 beschliesst:
 
 1 Organisation der Polizei Basel-Landschaft
@@ -51,8 +51,8 @@ f. * Leutnant,
 g. * Adjutant,
 h. * Feldweibel mit besonderen Aufgaben,
 i. * Feldweibel,
-j. * Wachtmeister mit besonderen Aufgaben,
 1) SGS 100
+2) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -62,11 +62,12 @@ GS 33.0605
 
 700.11
 
+j. * Wachtmeister mit besonderen Aufgaben,
 k. * Wachtmeister,
 l. * Korporal,
 m. * Gefreiter,
-n. * Polizist,
-o. * Aspirant.
+n. * Polizistin/Polizist,
+o. * Aspirantin/Aspirant.
 2
 …*
 3
@@ -81,35 +82,36 @@ IT-Ermittlerinnen und IT-Ermittler
 IT-Ermittlerinnen und Ermittler verfügen zur Erfüllung ihrer Aufgaben über folgende polizeilichen Befugnisse:
 a.
 Sicherstellung von Sachen, Daten und Vermögenswerten, einschliesslich
-des Stellens von Editionsaufforderungen (§ 32 ff. PolG2) und Art. 263 ff.
-StPO3));
+des Stellens von Editionsaufforderungen (§ 32 ff. PolG3) und Art. 263 ff.
+StPO4));
 b.
-Durchsuchen von Räumlichkeiten, Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30 ff. PolG4) und Art. 241 ff. StPO5));
+Durchsuchen von Räumlichkeiten, Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30 ff. PolG5) und Art. 241 ff. StPO6));
 c.
 Durchführen von Befragungen und Einvernahmen, einschliesslich des
-Ausstellens entsprechender Vorladungen (§ 22 und § 25 PolG6),
-Art. 142 ff., 201, 206 und 312 StPO7));
+Ausstellens entsprechender Vorladungen (§ 22 und § 25 PolG7),
+Art. 142 ff., 201, 206 und 312 StPO8));
 d.
-verdeckte Fahndung im Internet (§ 37a ff. PolG8) und Art. 298a ff. StPO9));
+verdeckte Fahndung im Internet (§ 37a ff. PolG9) und Art. 298a ff.
+StPO10));
 e.
-Einholen amtlicher Auskünfte (Art. 43 ff. und 195 StPO10));
+Einholen amtlicher Auskünfte (Art. 43 ff. und 195 StPO11));
 f.
-Vornahme von Augenscheinen (Art. 193 StPO11)).
+Vornahme von Augenscheinen (Art. 193 StPO12)).
 2
-IT-Ermittlerinnen und IT-Ermittler, welche gemäss § 12 PolG12) in den Polizeidienst aufgenommen wurden, verfügen gemäss § 9 Abs. 2 PolG13) über alle polizeilichen Befugnisse.
+IT-Ermittlerinnen und IT-Ermittler, welche gemäss § 12 PolG13) in den Polizeidienst aufgenommen wurden, verfügen gemäss § 9 Abs. 2 PolG14) über alle polizeilichen Befugnisse.
 
-2) SGS 700
-3) SR 312.0
-4) SGS 700
-5) SR 312.0
-6) SGS 700
-7) SR 312.0
-8) SGS 700
-9) SR 312.0
+3) SGS 700
+4) SR 312.0
+5) SGS 700
+6) SR 312.0
+7) SGS 700
+8) SR 312.0
+9) SGS 700
 10) SR 312.0
 11) SR 312.0
-12) SGS 700
+12) SR 312.0
 13) SGS 700
+14) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -126,52 +128,52 @@ Ermittlerinnen und Ermittler für Wirtschaftskriminalität verfügen zur Erfüll
 ihrer Aufgaben über folgende polizeiliche Befugnisse:
 a.
 Sicherstellung von Sachen, Daten und Vermögenswerten, einschliesslich
-des Stellens von Editionsaufforderungen (§ 32 ff. PolG14) und Art. 263 ff.
-StPO15));
+des Stellens von Editionsaufforderungen (§ 32 ff. PolG15) und Art. 263 ff.
+StPO16));
 b.
-Durchsuchen von Räumlichkeiten, Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30 ff. PolG16) und Art. 241 ff. StPO17));
+Durchsuchen von Räumlichkeiten, Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30 ff. PolG17) und Art. 241 ff. StPO18));
 c.
 Durchführen von Befragungen und Einvernahmen, einschliesslich des
-Ausstellens entsprechender Vorladungen (§ 22 und § 25 PolG18),
-Art. 142 ff., 201, 206 und 312 StPO19));
+Ausstellens entsprechender Vorladungen (§ 22 und § 25 PolG19),
+Art. 142 ff., 201, 206 und 312 StPO20));
 d.
-Einholen amtlicher Auskünfte (Art. 43 ff. und 195 StPO20));
+Einholen amtlicher Auskünfte (Art. 43 ff. und 195 StPO21));
 e.
-Vornahme von Augenscheinen (Art. 193 StPO21)).
+Vornahme von Augenscheinen (Art. 193 StPO22)).
 2
 Ermittlerinnen und Ermittler für Wirtschaftskriminalität, welche gemäss § 12
-PolG22) in den Polizeidienst aufgenommen wurden, verfügen gemäss
-§ 9 Abs. 2 PolG23) über alle polizeilichen Befugnisse.
+PolG23) in den Polizeidienst aufgenommen wurden, verfügen gemäss
+§ 9 Abs. 2 PolG24) über alle polizeilichen Befugnisse.
 § 5quater * IT-Forensikerinnen und IT-Forensiker
 1
 IT-Forensikerinnen und IT-Forensiker verfügen zur Erfüllung ihrer Aufgaben
 über folgende polizeilichen Befugnisse:
 a.
 Sicherstellung von Sachen, Daten und Vermögenswerten, einschliesslich
-des Stellens von Editionsaufforderungen (§ 32 ff. PolG24) und Art. 263 ff.
-StPO25));
+des Stellens von Editionsaufforderungen (§ 32 ff. PolG25) und Art. 263 ff.
+StPO26));
 b.
-Durchsuchen von Räumlichkeiten, Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30 ff. PolG26) und Art. 241 ff. StPO27)).
+Durchsuchen von Räumlichkeiten, Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30 ff. PolG27) und Art. 241 ff. StPO28)).
 2
-IT-Forensikerinnen und IT-Forensiker, welche gemäss § 12 PolG28) in den Polizeidienst aufgenommen wurden, verfügen gemäss § 9 Abs. 2 PolG29) über alle
+IT-Forensikerinnen und IT-Forensiker, welche gemäss § 12 PolG29) in den Polizeidienst aufgenommen wurden, verfügen gemäss § 9 Abs. 2 PolG30) über alle
 polizeilichen Befugnisse.
 
-14) SGS 700
-15) SR 312.0
-16) SGS 700
-17) SR 312.0
-18) SGS 700
-19) SR 312.0
+15) SGS 700
+16) SR 312.0
+17) SGS 700
+18) SR 312.0
+19) SGS 700
 20) SR 312.0
 21) SR 312.0
-22) SGS 700
+22) SR 312.0
 23) SGS 700
 24) SGS 700
-25) SR 312.0
-26) SGS 700
-27) SR 312.0
-28) SGS 700
+25) SGS 700
+26) SR 312.0
+27) SGS 700
+28) SR 312.0
 29) SGS 700
+30) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -187,21 +189,21 @@ Expertinnen und Experten für Schwerverkehr
 Expertinnen und Experten für Schwerverkehr verfügen zur Erfüllung ihrer Aufgaben über folgende polizeilichen Befugnisse:
 a.
 Durchführen von Befragungen und Einvernahmen, einschliesslich des
-Ausstellens entsprechender Vorladungen (§ 22 und § 25 PolG30),
-Art. 142 ff., 201, 206 und 312 StPO31));
+Ausstellens entsprechender Vorladungen (§ 22 und § 25 PolG31),
+Art. 142 ff., 201, 206 und 312 StPO32));
 b.
 Durchsuchen von Fahrzeugen, Aufzeichnungen und Gegenständen (§ 30
-PolG32) und Art. 241 ff. StPO33));
+PolG33) und Art. 241 ff. StPO34));
 c.
-Sicherstellung von Fahrzeugen (Art. 54 Abs. 1 SVG34)).
+Sicherstellung von Fahrzeugen (Art. 54 Abs. 1 SVG35)).
 2
-Expertinnen und Experten für Schwerverkehr, welche gemäss § 12 PolG 35) in
-den Polizeidienst aufgenommen wurden, verfügen gemäss § 9 Abs. 2 PolG 36)
+Expertinnen und Experten für Schwerverkehr, welche gemäss § 12 PolG 36) in
+den Polizeidienst aufgenommen wurden, verfügen gemäss § 9 Abs. 2 PolG 37)
 über alle polizeilichen Befugnisse.
 § 5a *
-Sicherheitsassistenten und Sicherheitsassistentinnen
+Sicherheitsassistentinnen und Sicherheitsassistenten *
 1
-Sicherheitsassistenten und Sicherheitsassistentinnen erfüllen insbesondere
+Sicherheitsassistentinnen und Sicherheitsassistenten erfüllen insbesondere
 folgende Aufgaben: *
 a. * Betreuung, Überwachung, Durchsuchung, Begleitung, Transport und Vorführung von angehaltenen, festgenommenen und inhaftierten Personen;
 b. * Durchsetzung sitzungspolizeilicher Massnahmen bei Verhandlungen vor
@@ -214,13 +216,13 @@ g. * Ahndung von Übertretungen der Strassenverkehrsvorschriften im Ordnungsbuss
 h. * Mitwirkung im polizeilichen Ordnungsdienst;
 i. * Zustellung von Urkunden im Auftrag von Behörden;
 j. * Wahrnehmung gemeindepolizeilicher Aufgaben, gestützt auf Leistungsvereinbarungen mit Gemeinden.
-30) SGS 700
-31) SR 312.0
-32) SGS 700
-33) SR 312.0
-34) SR 741.01
-35) SGS 700
+31) SGS 700
+32) SR 312.0
+33) SGS 700
+34) SR 312.0
+35) SR 741.01
 36) SGS 700
+37) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -241,14 +243,14 @@ d. * …
 § 5b *
 Ordnungsbussen
 1
-Die Dienststellenleitung kann alle Mitarbeitenden nach § 9 Polizeigesetz37) für
+Die Dienststellenleitung kann alle Mitarbeitenden nach § 9 Polizeigesetz38) für
 die Ahndung von Übertretungen im Ordnungsbussenverfahren einsetzen.
 2
 Die eingesetzten Mitarbeitenden müssen über Kenntnisse des Ordnungsbussenverfahrens verfügen und anerkannte Kontrollgeräte verwenden.
 § 5c *
 ViCLAS-Konkordat
 1
-Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinierenden gemäss Art. 5 Abs. 3 des ViCLAS-Konkordats38).
+Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinierenden gemäss Art. 5 Abs. 3 des ViCLAS-Konkordats39).
 § 6*
 
 …
@@ -257,7 +259,7 @@ Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinier
 § 6a *
 Kompetenzübertragungen und Ausbildungsnachweise
 1
-Gesuche um Übertragung des Ordnungsbussenwesens (§§ 7 ff. Polizeigesetz39)) oder zur Führung einer Gemeindepolizei (§§ 7f ff. Polizeigesetz40)) sind
+Gesuche um Übertragung des Ordnungsbussenwesens (§§ 7 ff. Polizeigesetz40)) oder zur Führung einer Gemeindepolizei (§§ 7f ff. Polizeigesetz41)) sind
 bei der Sicherheitsdirektion einzureichen.
 2
 Die Verantwortung für das Vorhandensein der gesetzlich geforderten Ausbildungen liegt bei der Gemeinde.
@@ -271,10 +273,10 @@ Nachweis Kenntnis des Ordnungsbussenverfahrens
 Der Nachweis von Kenntnissen des Ordnungsbussenverfahrens kann erbracht werden durch:
 a.
 einen erfolgreichen Besuch des Ordnungsbussenkurses der Polizei Basel-Landschaft;
-37) SGS 700
-38) SGS 700.14
-39) SGS 700
+38) SGS 700
+39) SGS 700.14
 40) SGS 700
+41) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -297,7 +299,7 @@ andere, gleichwertige Ausbildungsnachweise.
 Die Polizei Basel-Landschaft bietet für Private und Gemeindeangestellte Ordnungsbussenkurse an.
 3
 Die Gebühr für die Ordnungsbussenkurse richtet sich nach der Verordnung
-über die Gebühren der Polizei Basel-Landschaft41).
+über die Gebühren der Polizei Basel-Landschaft42).
 § 6c *
 Gemeinden mit übertragener Kompetenz
 1
@@ -340,7 +342,7 @@ Kompetenzen im ganzen Verbundgebiet ausgeübt werden. *
 
 …
 
-41) SGS 145.35
+42) SGS 145.35
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -358,14 +360,14 @@ GS 33.0605
 
 …
 
-4 Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
+4 Rechte und Pflichten der Mitarbeitenden *
 § 13
 Dienstpflicht
 1
-Die über polizeiliche Befugnisse verfügenden Mitarbeiter und Mitarbeiterinnen
-der Polizei Basel-Landschaft erfüllen ihren Dienst nach bestem Wissen und
-Gewissen. Sie prüfen jeweils, ob sie verpflichtet sind, tätig zu werden, oder ob
-es in ihrem pflichtgemässen Ermessen liegt, einzuschreiten und welche Massnahmen zu ergreifen sind.
+Die über polizeiliche Befugnisse verfügenden Mitarbeitenden der Polizei Basel-Landschaft erfüllen ihren Dienst nach bestem Wissen und Gewissen. Sie
+prüfen jeweils, ob sie verpflichtet sind, tätig zu werden, oder ob es in ihrem
+pflichtgemässen Ermessen liegt, einzuschreiten und welche Massnahmen zu
+ergreifen sind. *
 2
 Sie haben aus eigenem Entschluss oder auf Anordnung auch dann tätig zu
 werden, wenn damit Gefahren für ihre Person verbunden sind, es sei denn,
@@ -374,60 +376,57 @@ dass das Ausmass der Gefahren in keinem angemessenen Verhältnis steht.
 Den Hilfeleistungen und der Gefahrenabwehr ist grundsätzlich Vorrang vor
 der Strafverfolgung zu geben, insbesondere wenn das Leben oder die Gesundheit von Menschen oder hochwertige Sachgüter bedroht sind.
 4
-Die über polizeiliche Befugnisse verfügenden Mitarbeiter und Mitarbeiterinnen
-müssen während ihrer Dienst- und Pikettzeit jederzeit erreichbar und innerhalb
-nützlicher Frist einsatzbereit sein.
+Die über polizeiliche Befugnisse verfügenden Mitarbeitenden müssen während ihrer Dienst- und Pikettzeit jederzeit erreichbar und innerhalb nützlicher
+Frist einsatzbereit sein. *
 5
 Schriftliche Anzeigen, Rapporte und Berichte sind ohne Verzug zu erstellen
 und an die zuständigen Amtsstellen zu leiten.
 § 14
 Pflichten ausser Dienst
 1
-Die Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft vermeiden
-auch ausser Dienst jedes Verhalten, das dem Ansehen der Polizei Basel-Landschaft schadet.
+Die Mitarbeitenden der Polizei Basel-Landschaft vermeiden auch ausser
+Dienst jedes Verhalten, das dem Ansehen der Polizei Basel-Landschaft schadet. *
 2
-Die über polizeiliche Befugnisse verfügenden Mitarbeiter und Mitarbeiterinnen
-nehmen auch ausserhalb des Dienstes, sofern es ihnen zumutbar ist, polizeiliche Handlungen vor, namentlich:
+Die über polizeiliche Befugnisse verfügenden Mitarbeitenden nehmen auch
+ausserhalb des Dienstes, sofern es ihnen zumutbar ist, polizeiliche Handlungen vor, namentlich: *
 a.
 zur unmittelbaren Verhinderung und Verfolgung von schweren Straftaten;
 b.
 wenn eine erhebliche Störung der öffentlichen Sicherheit und Ordnung
 unmittelbar bevorsteht;
-c.
-zur Beseitigung einer erheblichen Störung der öffentlichen Sicherheit und
-Ordnung, falls im Dienst befindliche Mitarbeiter und Mitarbeiterinnen nicht
-innert nützlicher Frist verfügbar sind;
+c. * zur Beseitigung einer erheblichen Störung der öffentlichen Sicherheit und
+Ordnung, falls im Dienst befindliche Mitarbeitende nicht innert nützlicher
+Frist verfügbar sind;
 d.
 wenn für Leib und Leben einer Person eine unmittelbare Gefahr besteht;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
-8
-
 700.11
 
-e.
+8
+e. *
 
-zur Unterstützung im Dienst befindlicher Mitarbeiter und Mitarbeiterinnen,
-die Hilfe benötigen.
+zur Unterstützung im Dienst befindlicher Mitarbeitender, die Hilfe benötigen.
 
 § 15
 Wohnsitz
 1
-Mitarbeiter und Mitarbeiterinnen, die Pikettdienst leisten, haben ihren Wohnsitz so zu wählen, dass sie ihren Dienstort innert kurzer Zeit erreichen können.
+Mitarbeitende, die Pikettdienst leisten, haben ihren Wohnsitz so zu wählen,
+dass sie ihren Dienstort innert kurzer Zeit erreichen können. *
 2
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
 § 16
 Körperliche Leistungsfähigkeit
 1
-Die Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft sind verantwortlich dafür, ihren dienstlichen Aufgaben physisch gewachsen zu sein.
+Die Mitarbeitenden der Polizei Basel-Landschaft sind verantwortlich dafür, ihren dienstlichen Aufgaben physisch gewachsen zu sein. *
 2
 …*
 § 17
 Grad-/Namensschild
 1
-Die uniformierten Mitarbeiter und Mitarbeiterinnen tragen bei Amtshandlungen ein Grad-/Namensschild, ausgenommen bei Sondereinsätzen und in heiklen Situationen.
+Die uniformierten Mitarbeitenden tragen bei Amtshandlungen ein Grad-/Namensschild, ausgenommen bei Sondereinsätzen und in heiklen Situationen. *
 2
 …*
 § 17a * Uniformierung bei der Bussenerhebung auf der Strasse
@@ -437,9 +436,7 @@ Dienstuniform erhoben werden. *
 § 18
 Schusswaffengebrauch
 1
-Nach jedem Schusswaffengebrauch muss der verantwortliche Mitarbeiter
-oder die verantwortliche Mitarbeiterin die Leitung der Dienststelle unverzüglich
-schriftlich informieren.
+Nach jedem Schusswaffengebrauch muss die oder der verantwortliche Mitarbeitende die Leitung der Dienststelle unverzüglich schriftlich informieren. *
 2
 …*
 § 19 *
@@ -454,6 +451,12 @@ schriftlich informieren.
 
 …
 
+§ 22
+Rückerstattung der Grundausbildungskosten *
+1
+Wird das Arbeitsverhältnis während der Grundausbildung oder innert 2 Jahren seit deren Abschluss aufgelöst, entstehen folgende Rückzahlungsverpflichtungen: *
+a. * während der 2-jährigen Grundausbildung werden pro absolviertem Monat
+CHF 1'000.– in Rechnung gestellt;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -462,13 +465,9 @@ GS 33.0605
 
 700.11
 
-§ 22
-Rückerstattung der Grundausbildungskosten *
-1
-Wird das Arbeitsverhältnis während der Grundausbildung oder innert 2 Jahren seit deren Abschluss aufgelöst, entstehen folgende Rückzahlungsverpflichtungen: *
-a. * während der 2-jährigen Grundausbildung werden pro absolviertem Monat
-CHF 1'000.– in Rechnung gestellt;
-b. * im 1. und 2. Dienstjahr nach Berufsabschluss reduziert sich der Rückforderungsbetrag um monatlich CHF 1'000.–.
+b. *
+
+im 1. und 2. Dienstjahr nach Berufsabschluss reduziert sich der Rückforderungsbetrag um monatlich CHF 1'000.–.
 c. * …
 2
 Die Anstellungsbehörde kann bei speziellen Umständen der Arbeitsvertragsauflösung, insbesondere bei gesundheitlichen Gründen, den Rückzahlungsbetrag reduzieren oder darauf verzichten. *
@@ -487,10 +486,10 @@ Polizeihundeführer-Verbandes (SPV) und der Schweizerischen Kynologischen
 Gesellschaft (SKG) erfolgt. *
 § 24
 
-Entschädigung an Diensthundeführer und Diensthundeführerinnen
+Entschädigung an Diensthundeführerinnen und Diensthundeführer *
 1
-Die Entschädigung an Diensthundeführer und Diensthundeführerinnen der
-Polizei Basel-Landschaft beträgt inkl. Teuerungszulage pro Hund und Monat:
+Die Entschädigung an Diensthundeführerinnen und Diensthundeführer der
+Polizei Basel-Landschaft beträgt inkl. Teuerungszulage pro Hund und Monat: *
 a.
 für Schutz- und Drogenspürhunde sowie Hunde für Spezialaufgaben
 CHF 300.–;
@@ -498,16 +497,23 @@ b.
 für Junghunde
 CHF 200.–.
 2
-Die Entschädigung wird nur vollumfänglich ausgerichtet, wenn die Diensthundeführer und Diensthundeführerinnen regelmässig die Diensthundetrainings
+Die Entschädigung wird nur vollumfänglich ausgerichtet, wenn die Diensthundeführerinnen und Diensthundeführer regelmässig die Diensthundetrainings
 besuchen und die Hunde, ausgenommen Junghunde im 1. Lebensjahr, die
 jährlich durchgeführt schweizerische Polizeihundeprüfung bestanden haben
-und einsatzfähig sind.
+und einsatzfähig sind. *
 3
 …*
 4
 Das Pensionsgeld für Diensthunde, die alters-, unfall- oder krankheitsbedingt
 nicht mehr eingesetzt werden können, beträgt pro Hund und Monat
 CHF 150.–. *
+§ 25
+Übernahme von Tierarzt- und Versicherungskosten
+1
+Der Kanton übernimmt die tierärztlichen Kosten für Vorsorgeuntersuchungen,
+Unfall- und Krankheitskosten sowie die vorgeschriebenen Impfungen der
+Diensthunde.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -516,18 +522,13 @@ GS 33.0605
 
 10
 
-§ 25
-Übernahme von Tierarzt- und Versicherungskosten
-1
-Der Kanton übernimmt die tierärztlichen Kosten für Vorsorgeuntersuchungen,
-Unfall- und Krankheitskosten sowie die vorgeschriebenen Impfungen der
-Diensthunde.
-2
 Für Diensthunde, die alters-, unfall- oder krankheitsbedingt nicht mehr eingesetzt werden können, übernimmt der Kanton die tierärztlichen Kosten zu 50 %,
 maximal jedoch CHF 500.– pro Jahr.
 3
 Der Kanton übernimmt die Prämien der Haftpflichtversicherung für die Diensthunde, mit Ausnahme für solche, die alters-, unfall- oder krankheitsbedingt
 nicht mehr eingesetzt werden können.
+2
+
 § 26 *
 
 …
@@ -542,17 +543,27 @@ Leistungsfähigkeit und zur Kameradschaft innerhalb der Polizei Basel-Landschaft
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
 
 7 Datenschutz
-§ 28
-Aufbewahrungsdauer von Personendaten
+§ 28 *
+Aufbewahrungsdauer von Personendaten, Grundsatz
 1
-Die Polizei Basel-Landschaft bearbeitet zur Erfüllung ihrer gesetzlichen Aufgaben Personendaten, die entweder konventionell aufbewahrt oder in elektronischen Datenbearbeitungssystemen gespeichert werden. *
+Daten werden nur solange aufbewahrt, wie die Polizei Basel-Landschaft diese zur Erfüllung ihrer Aufgaben, insbesondere zu Sicherungs- oder Beweiszwecken, benötigt.
 2
-Unabhängig von der Form des Datenträgers werden die Personendaten so
-lange bei der Polizei Basel-Landschaft aufbewahrt, als sie zur Aufgabenerfüllung und anschliessend zu Sicherungs- und Beweiszwecken benötigt werden. *
+Die Aufbewahrungsdauer von Personendaten beträgt grundsätzlich 10 Jahre.
 3
-Die Höchstaufbewahrungsdauer zu Sicherungs- und Beweiszwecken darf
-10 Jahre nicht überschreiten, sofern diese Verordnung oder andere Erlasse
-abweichende Aufbewahrungszeiten nicht ausdrücklich vorschreiben.
+Eine andere Aufbewahrungsdauer kann vorgesehen werden.
+§ 29 *
+Aufbewahrungsdauer von Personendaten mit Deliktbezug
+1
+Personendaten, die mit einem Delikt in Beziehung stehen, bleiben bis zum
+Ablauf der Verfolgungsverjährung gemäss Art. 97 und 109 des Schweizerischen Strafgesetzbuchs43) gespeichert.
+§ 29a *
+
+Aufbewahrungsdauer von Personendaten der Einsatzleitzentrale
+1
+Die von der Polizei Basel-Landschaft aufgezeichneten Anrufe der Einsatzleitzentrale werden 365 Tage aufbewahrt.
+2
+Die Leitung der Einsatzleitzentrale entscheidet über die Herausgabe der aufgezeichneten Daten.
+43) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -561,79 +572,42 @@ GS 33.0605
 700.11
 
 11
-§ 29
 
-Aufbewahrungsdauer von Personendaten in elektronischen Datenbearbeitungssystemen *
-1
-Unabhängig von der Form des Datenträgers bleiben Personendaten, die mit
-einem Delikt in Beziehung stehen, bis zum Ablauf der Verfolgungsverjährung
-gemäss Art. 97 und 109 des Schweizerischen Strafgesetzbuchs 42) in den elektronischen Datenbearbeitungssystemen gespeichert. *
-2
-Ist eine Person mit mehreren Delikten erfasst, bleiben die Einträge zu allen
-Delikten so lange in den elektronischen Datenbearbeitungssystemen gespeichert, bis die Laufzeiten für alle Einträge, gerechnet ab dem jeweiligen Begehungsdatum, abgelaufen sind. *
-a. * …
-b. * …
-c. * …
-d. * …
+Die Aufzeichnung und die Herausgabe der Gesprächsaufzeichnungen werden protokolliert.
 3
-…*
-4
-…*
+
+§ 29b *
+
+Aufbewahrungsdauer von Personendaten bei erkennungsdienstlichen Massnahmen
+1
+Die Aufbewahrungsdauer für erkennungsdienstliche Massnahmen gemäss §
+23 Abs. 1 PolG44) beträgt 365 Tage.
 § 30 *
 
 …
 
 § 31
-Waffen und Sprengstoffe
+
+Aufbewahrungsdauer von Personendaten im Zusammenhang
+mit Waffen und Sprengstoffen *
 1
 Die Aufbewahrungsdauer der gemäss den Bestimmungen über Waffen und
 Munition erhobenen Personendaten läuft bis zum Tod der eingetragenen Person. *
 2
 Personendaten im Zusammenhang mit Erwerbsbewilligungen für Sprengstoffe und pyrotechnische Gegenstände werden 10 Jahre aufbewahrt. *
-§ 32
-Personendaten Aspirantinnen und Aspiranten *
-1
-Personendaten betreffend Rekrutierung von Aspirantinnen und Aspiranten
-werden im Einverständnis mit der betreffenden Person während 3 Jahren aufbewahrt. *
-2
+§ 32 *
+
 …*
+
 § 33
-Ungeklärte Todesfälle
+
+Aufbewahrungsdauer von Personendaten bei ungeklärten Todes- und Vermisstenfällen *
 1
-Personendaten im Zusammenhang mit ungeklärten Todesfällen und Suiziden
-werden 5 Jahre bei der Polizei Basel-Landschaft aufbewahrt.
+Personendaten im Zusammenhang mit ungeklärten Todes- und Vermisstenfällen werden 50 Jahre bei der Polizei Basel-Landschaft aufbewahrt. *
+§ 34 *
 
-42) SR 311.0
+…
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-12
-
-§ 34
-Löschung von Personendaten
-1
-Alle personenbezogenen Eintragungen zu einem Fall werden unter Vorbehalt
-der gesetzlichen Archivierungsbestimmungen bei der Polizei Basel-Landschaft
-zusammen mit dem Fall gelöscht, wenn die spezifische Laufzeit abgelaufen
-ist. *
-a. * …
-b. * …
-c. * …
-d. * …
-2
-…*
-3
-Sollte zwischen dem Ablauf der Laufzeit und der tatsächlichen Löschung eine
-neue Eintragung erfolgen, bleiben alle Personendaten so lange bei der Polizei
-Basel-Landschaft aufbewahrt, bis die Laufzeiten für alle Eintragungen, gerechnet ab dem jeweiligen Begehungsdatum, abgelaufen sind.
-4
-Zu löschende Daten sind nicht bloss logisch, sondern physisch zu löschen.
-5
-Das gleiche gilt sinngemäss für die konventionell aufbewahrten Personendaten.
 § 35 *
 
 …
@@ -647,53 +621,29 @@ Das gleiche gilt sinngemäss für die konventionell aufbewahrten Personendaten.
 
 …*
 
+44) SGS 700
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+12
 9 Schlussbestimmungen
 § 38 *
 
 …
 
-§ 39
-Aufhebung bisherigen Rechts
-1
-Folgende Bestimmungen werden aufgehoben:
-a.
-Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 199443),
-b.
-Dienstreglement der Polizei Basel-Landschaft vom 1. November 199444),
+§ 39 *
 
-43) GS 31.556, SGS 145.31
-44) GS 31.779, SGS 145.32
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-13
-
-700.11
-
-c.
-
-Verordnung über Zuständigkeitsbereiche der Kantons- und der Ortspolizei vom 13. November 197845),
-Regierungsratsverordnung über die Übertragung von Aufgaben der
-Kantonspolizei an die Gemeinden vom 19. Dezember 197846),
-Regierungsratsverordnung über die Entschädigung der Polizeihundeführer vom 20. Oktober 198147),
-§ 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr vom 4. April 196848).
-
-d.
-e.
-f.
+…
 
 § 40
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. März 1999 in Kraft.
-10 Anhänge I und II *
-
-45) GS 26.848, SGS 711.1
-46) GS 26.890, SGS 711.11
-47) GS 27.774, SGS 158.51
-48) GS 23.665, SGS 481.1
+10 … *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -701,10 +651,10 @@ GS 33.0605
 
 700.11
 
-14
+13
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -733,16 +683,6 @@ GS 33.0605
 geändert
 
 GS 33.1453, Berichti-
-
-19.12.2006
-
-01.01.2007
-
-§ 29 Abs. 2
-
-geändert
-
-GS 35.1119
 
 07.12.2010
 
@@ -1084,25 +1024,6 @@ aufgehoben
 
 GS 2014.107
 
-gung
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-15
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 28.10.2014
 
 01.01.2015
@@ -1112,6 +1033,25 @@ Publiziert mit
 aufgehoben
 
 GS 2014.107
+
+gung
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+14
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 28.10.2014
 
@@ -1513,23 +1453,6 @@ aufgehoben
 
 GS 2014.107
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-16
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 28.10.2014
 
 01.01.2015
@@ -1539,6 +1462,23 @@ Publiziert mit
 aufgehoben
 
 GS 2014.107
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+15
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 28.10.2014
 
@@ -1675,116 +1615,6 @@ GS 2014.107
 01.01.2015
 
 § 26
-
-aufgehoben
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 28 Abs. 1
-
-geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 28 Abs. 2
-
-geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29
-
-Titel geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 1
-
-geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 2
-
-geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 2, Bst. a.
-
-aufgehoben
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 2, Bst. b.
-
-aufgehoben
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 2, Bst. c.
-
-aufgehoben
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 2, Bst. d.
-
-aufgehoben
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 3
-
-aufgehoben
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 29 Abs. 4
 
 aufgehoben
 
@@ -1940,23 +1770,6 @@ Titel geändert
 
 GS 2014.107
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-17
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 28.10.2014
 
 01.01.2015
@@ -2077,6 +1890,23 @@ aufgehoben
 
 GS 2016.029
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+16
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 05.07.2016
 
 01.08.2016
@@ -2091,7 +1921,7 @@ GS 2016.029
 
 01.12.2016
 
-§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Ver-
+§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhen-
 
 geändert
 
@@ -2109,26 +1939,28 @@ geändert
 
 GS 2020.020
 
-kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+den Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a
+Polizeigesetz)"
 13.03.2018
 
 01.04.2018
 
-§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+(§ 7 Bst. a Polizeigesetz)"
 
 13.08.2019
 
 01.09.2019
 
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+(§ 7 Bst. a Polizeigesetz)"
 
 10.03.2020
 
 01.04.2020
 
-§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a
+Polizeigesetz)"
 
 15.03.2022
 
@@ -2300,23 +2132,6 @@ eingefügt
 
 GS 2024.058
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-18
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 26.11.2024
 
 01.01.2025
@@ -2347,18 +2162,345 @@ eingefügt
 
 GS 2024.058
 
+17.12.2024
+
+01.04.2025
+
+Erlasstitel
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+Ingress
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 5 Abs. 1, Bst. n.
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 5 Abs. 1, Bst. o.
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 5a
+
+Titel geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 5a Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+Titel 4
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 13 Abs. 4
+
+geändert
+
+GS 2024.075
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
 700.11
 
-19
+17
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+17.12.2024
+
+01.04.2025
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 14 Abs. 2, Bst. c.
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 14 Abs. 2, Bst. e.
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 24
+
+Titel geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 24 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 24 Abs. 2
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 28
+
+totalrevidiert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 29
+
+totalrevidiert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 29a
+
+eingefügt
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 29b
+
+eingefügt
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 31
+
+Titel geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 32
+
+aufgehoben
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 33
+
+Titel geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 33 Abs. 1
+
+geändert
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 34
+
+aufgehoben
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+§ 39
+
+aufgehoben
+
+GS 2024.075
+
+17.12.2024
+
+01.04.2025
+
+Titel 10
+
+aufgehoben
+
+GS 2024.075
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+18
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -2376,6 +2518,16 @@ Erstfassung
 
 GS 33.0605
 
+Erlasstitel
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
 Ingress
 
 04.06.2013
@@ -2385,6 +2537,16 @@ Ingress
 geändert
 
 GS 38.138
+
+Ingress
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
 
 §1
 
@@ -2606,6 +2768,16 @@ eingefügt
 
 GS 2014.107
 
+§ 5 Abs. 1, Bst. n.
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
 § 5 Abs. 1, Bst. o.
 
 28.10.2014
@@ -2615,6 +2787,16 @@ GS 2014.107
 eingefügt
 
 GS 2014.107
+
+§ 5 Abs. 1, Bst. o.
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
 
 § 5 Abs. 2
 
@@ -2706,6 +2888,23 @@ eingefügt
 
 GS 2024.058
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+19
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 5a
 
 07.12.2010
@@ -2716,6 +2915,16 @@ eingefügt
 
 GS 37.289
 
+§ 5a
+
+17.12.2024
+
+01.04.2025
+
+Titel geändert
+
+GS 2024.075
+
 § 5a Abs. 1
 
 28.10.2014
@@ -2725,6 +2934,16 @@ GS 37.289
 geändert
 
 GS 2014.107
+
+§ 5a Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
 
 § 5a Abs. 1, Bst. a.
 
@@ -2745,23 +2964,6 @@ GS 2014.107
 eingefügt
 
 GS 2014.107
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 5a Abs. 1, Bst. c.
 
@@ -3053,7 +3255,7 @@ aufgehoben
 
 GS 2022.036
 
-§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhen-
 
 10.03.2020
 
@@ -3071,6 +3273,30 @@ geändert
 
 GS 2016.056
 
+den Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a
+Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a
+Polizeigesetz)"
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+20
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ru-
+
 13.08.2019
 
 01.09.2019
@@ -3087,6 +3313,8 @@ geändert
 
 GS 2018.011
 
+§ 6c Abs. 5
+
 15.03.2022
 
 01.04.2022
@@ -3094,30 +3322,6 @@ GS 2018.011
 eingefügt
 
 GS 2022.036
-
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 5
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 6d
 
@@ -3279,6 +3483,96 @@ aufgehoben
 
 GS 2014.107
 
+Titel 4
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 13 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 13 Abs. 4
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 14 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 14 Abs. 2
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 14 Abs. 2, Bst. c.
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 14 Abs. 2, Bst. e.
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 15 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 16 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
 § 16 Abs. 2
 
 28.10.2014
@@ -3288,6 +3582,16 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
+
+§ 17 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
 
 § 17 Abs. 2
 
@@ -3318,6 +3622,16 @@ GS 2014.107
 geändert
 
 GS 2022.036
+
+§ 18 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
 
 § 18 Abs. 2
 
@@ -3358,6 +3672,28 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
+
+henden Verkehrs im Ordnungsbussenverfahren
+(§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+(§ 7 Bst. a Polizeigesetz)"
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+21
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 21 Abs. 2
 
@@ -3499,6 +3835,36 @@ geändert
 
 GS 2014.107
 
+§ 24
+
+17.12.2024
+
+01.04.2025
+
+Titel geändert
+
+GS 2024.075
+
+§ 24 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 24 Abs. 2
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
 § 24 Abs. 3
 
 28.10.2014
@@ -3517,24 +3883,7 @@ GS 2014.107
 
 geändert
 
-GS 33.1453, Berichtigung
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-22
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 33.1453, Berichti-
 
 § 26
 
@@ -3546,125 +3895,45 @@ aufgehoben
 
 GS 2014.107
 
-§ 28 Abs. 1
+§ 28
 
-28.10.2014
+17.12.2024
 
-01.01.2015
+01.04.2025
 
-geändert
+totalrevidiert
 
-GS 2014.107
-
-§ 28 Abs. 2
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
+GS 2024.075
 
 § 29
 
-28.10.2014
+17.12.2024
 
-01.01.2015
+01.04.2025
 
-Titel geändert
+totalrevidiert
 
-GS 2014.107
+GS 2024.075
 
-§ 29 Abs. 1
+§ 29a
 
-28.10.2014
+17.12.2024
 
-01.01.2015
+01.04.2025
 
-geändert
+eingefügt
 
-GS 2014.107
+GS 2024.075
 
-§ 29 Abs. 2
+§ 29b
 
-19.12.2006
+17.12.2024
 
-01.01.2007
+01.04.2025
 
-geändert
+eingefügt
 
-GS 35.1119
-
-§ 29 Abs. 2
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
-
-§ 29 Abs. 2, Bst. a.
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
-
-§ 29 Abs. 2, Bst. b.
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
-
-§ 29 Abs. 2, Bst. c.
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
-
-§ 29 Abs. 2, Bst. d.
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
-
-§ 29 Abs. 3
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
-
-§ 29 Abs. 4
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
+GS 2024.075
 
 § 30
 
@@ -3675,6 +3944,16 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
+
+§ 31
+
+17.12.2024
+
+01.04.2025
+
+Titel geändert
+
+GS 2024.075
 
 § 31 Abs. 1
 
@@ -3706,6 +3985,16 @@ Titel geändert
 
 GS 2014.107
 
+§ 32
+
+17.12.2024
+
+01.04.2025
+
+aufgehoben
+
+GS 2024.075
+
 § 32 Abs. 1
 
 28.10.2014
@@ -3725,6 +4014,36 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
+
+§ 33
+
+17.12.2024
+
+01.04.2025
+
+Titel geändert
+
+GS 2024.075
+
+§ 33 Abs. 1
+
+17.12.2024
+
+01.04.2025
+
+geändert
+
+GS 2024.075
+
+§ 34
+
+17.12.2024
+
+01.04.2025
+
+aufgehoben
+
+GS 2024.075
 
 § 34 Abs. 1
 
@@ -3775,6 +4094,25 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
+
+gung
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+22
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 34 Abs. 2
 
@@ -3936,6 +4274,16 @@ geändert
 
 wg. GS 38.12
 
+§ 39
+
+17.12.2024
+
+01.04.2025
+
+aufgehoben
+
+GS 2024.075
+
 Titel 10
 
 04.06.2013
@@ -3946,22 +4294,15 @@ aufgehoben
 
 GS 38.138
 
-* Änderungstabellen am Schluss des Erlasses
+Titel 10
 
-GS 33.0605
+17.12.2024
 
-700.11
+01.04.2025
 
-23
-Element
+aufgehoben
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 2024.075
 
 Anhang 1
 
