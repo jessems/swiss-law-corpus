@@ -3,252 +3,102 @@ jurisdiction: "AI"
 number: "923.012"
 title: "Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/4559/de"
+version: "2025-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/923.012/versions/2356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1280"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 923.012
 
-Standeskommissionsbeschluss über den
-Fähigkeitsausweis zur Ausübung der
-Fischerei
-vom 21. November 2006 (Stand 1. Januar 2020)
+Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei
+
+vom 21.11.2006 (Stand 01.04.2025)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 2 Abs. 1 lit. e der Fischereiverordnung vom 28. Oktober
-1996 (FischV),
+
+gestützt auf Art. 2 Abs. 1 lit. e der Fischereiverordnung vom 28. Oktober 1996 (FischV),
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. … \*
 
-Grundsatz
+###### Art. 1 Kantonaler Fähigkeitsausweis \*
 
-Der Fähigkeitsausweis zur Ausübung der Fischerei berechtigt zum Erwerb
-eines Fischereipatents gemäss den Bestimmungen der Fischereiverordnung.
-1
+<sup>1</sup> Als kantonaler Fähigkeitsweis des Kantons Appenzell I.Rh. für die Erteilung von Fischereipatenten gilt der Sachkunde Nachweis (SaNa) des Netzwerks Anglerausbildung. \*
 
-Voraussetzungen für den Erwerb des Fähigkeitsausweises sind die Teilnahme an der kantonalen Ausbildung und deren erfolgreiche Absolvierung.
-2
+<sup>2</sup> … \*
 
-Art. 2
+###### Art. 2 \* …
 
-Allgemeine Verfahrensvorschriften
+# II. … \*
 
-Soweit dieser Beschluss oder übergeordnetes Recht keine besonderen
-Vorschriften enthalten, findet das Verwaltungsverfahrensgesetz des Kantons
-Appenzell I.Rh. (VerwVG) vom 30. April 2000 sinngemäss Anwendung.
-1
+###### Art. 3 \* …
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 4 \* …
 
-923.012
+# III. … \*
 
-Kanton Appenzell Innerrhoden
+###### Art. 5 \* …
 
-II. Fischereiprüfungskommission
-Art. 3
+###### Art. 6 \* …
 
-Mitglieder
+# IV. … \*
 
-Die Fischereiprüfungskommission besteht aus drei Mitgliedern. Der Fischereiverwalter1) gehört ihr von Amtes wegen an. Er führt den Vorsitz.
-1
+###### Art. 7 \* …
 
-Art. 4
+###### Art. 8 \* …
 
-Zuständigkeit
+# V. … \*
 
-Die Fischereiprüfungskommission ist für die kantonale Ausbildung zuständig. Ihr obliegt insbesondere:
-1
+###### Art. 9 \* …
 
-a)
-b)
-c)
-d)
+###### Art. 10 \* …
 
-die Festlegung und Organisation des Ausbildungsprogramms;
-die Vorbereitung und Durchführung der Prüfung;
-die Anordnung von Nachprüfungen;
-die Ausstellung des Fähigkeitsausweises.
+cGS -
 
-Die Fischereiprüfungskommission kann öffentlich-rechtliche Körperschaften oder fachlich ausgewiesene Private mit der Durchführung des Ausbildungsprogramms beauftragen.
-2
+# Änderungstabelle – Nach Beschluss
 
-III. Ausbildung
-Art. 5
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 21.11.2006 | 01.01.2007 | Erlass | Erstfassung | - |
+| 17.09.2019 | 01.01.2020 | Titel V. | aufgehoben | 2019-25 |
+| 17.09.2019 | 01.01.2020 | Art. 9 | aufgehoben | 2019-25 |
+| 18.03.2025 | 01.04.2025 | Titel I. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 1 | Titel geändert | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 1 Abs. 1 | geändert | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 1 Abs. 2 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 2 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Titel II. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 3 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 4 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Titel III. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 5 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 6 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Titel IV. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 7 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 8 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 10 | aufgehoben | 2025-13 |
 
-Ausbildungsprogramm
+# Änderungstabelle – Nach Artikel
 
-Das Ausbildungsprogramm soll die Teilnehmenden zu einer gesetzeskonformen und tierschutzgerechten Ausübung der Fischerei befähigen.
-1
-
-Es besteht aus einem theoretischen und einem praktischen Teil und dauert
-mindestens zwei Halbtage.
-2
-
-Art. 6
-
-Anmeldung
-
-Die Teilnehmenden des Ausbildungsprogramms müssen zum Zeitpunkt
-der Anmeldung das 11. Lebensjahr vollendet haben.
-1
-
-2
-
-Die Anmeldefrist wird im amtlichen Publikationsorgan veröffentlicht.
-
-1)
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-2
-
-Kanton Appenzell Innerrhoden
-
-923.012
-
-IV. Prüfung
-Art. 7
-
-Zulassung und Termin
-
-Die Ausbildung wird mit einer mündlichen Prüfung abgeschlossen. Zur Prüfung wird zugelassen, wer das Ausbildungsprogramm erfolgreich absolviert
-hat.
-1
-
-Neben dem ordentlichen Prüfungstermin setzt die Fischereiprüfungskommission einen Termin für eine Nachprüfung. Die Nachprüfung soll nach Möglichkeit innert vier Wochen nach der ordentlichen Prüfung stattfinden.
-2
-
-Über die Zulassung zur Prüfung entscheidet die Fischereiprüfungskommission.
-3
-
-Art. 8
-
-Fähigkeitsausweis
-
-1
-
-Wer die Prüfung erfolgreich absolviert hat, erhält den Fähigkeitsausweis.
-
-2
-
-Wer die Prüfung nicht besteht, kann diese beliebig oft wiederholen.
-
-Wegen ungebührlichen Verhaltens kann die Fischereiprüfungskommission
-die Ausstellung des Fähigkeitsausweises verweigern oder nachträglich den
-Fähigkeitsausweis aberkennen.
-3
-
-V. … *
-Art. 9 *
-
-…
-
-Art. 10
-
-Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission am
-1. Januar 2007 in Kraft.
-1
-
-3
-
-923.012
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-21.11.2006
-
-01.01.2007
-
-Erlass
-
-Erstfassung
-
--
-
-17.09.2019
-
-01.01.2020
-
-Titel V.
-
-aufgehoben
-
-2019-25
-
-17.09.2019
-
-01.01.2020
-
-Art. 9
-
-aufgehoben
-
-2019-25
-
-4
-
-923.012
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-21.11.2006
-
-01.01.2007
-
-Erstfassung
-
--
-
-Titel V.
-
-17.09.2019
-
-01.01.2020
-
-aufgehoben
-
-2019-25
-
-Art. 9
-
-17.09.2019
-
-01.01.2020
-
-aufgehoben
-
-2019-25
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 21.11.2006 | 01.01.2007 | Erstfassung | - |
+| Titel I. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 1 | 18.03.2025 | 01.04.2025 | Titel geändert | 2025-13 |
+| Art. 1 Abs. 1 | 18.03.2025 | 01.04.2025 | geändert | 2025-13 |
+| Art. 1 Abs. 2 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 2 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel II. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 3 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 4 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel III. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 5 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 6 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel IV. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 7 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 8 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel V. | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-25 |
+| Art. 9 | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-25 |
+| Art. 10 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
