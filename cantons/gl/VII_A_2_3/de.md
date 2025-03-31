@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/243474/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7600"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII A/2/3
 Verordnung zum Einführungsgesetz zum
 Geoinformationsgesetz
 (Kantonale Geoinformationsverordnung, kGeoIV)
-Vom 21. August 2012 (Stand 1. Januar 2021)
+Vom 21. August 2012 (Stand 1. April 2025)
 
 Der Regierungsrat,
 gestützt auf das Einführungsgesetz zum Geoinformationsgesetz (EG
@@ -1198,6 +1198,26 @@ Inhalt geändert
 
 SBE 2020 30
 
+11.03.2025
+
+01.04.2025
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2025 6
+
+11.03.2025
+
+01.04.2025
+
+Anhang 2
+
+Inhalt geändert
+
+SBE 2025 6
+
 13
 
 VII A/2/3
@@ -1636,6 +1656,16 @@ Inhalt geändert
 
 SBE 2020 30
 
+Anhang 1
+
+11.03.2025
+
+01.04.2025
+
+Inhalt geändert
+
+SBE 2025 6
+
 Anhang 2
 
 14.05.2013
@@ -1665,6 +1695,16 @@ Anhang 2
 Inhalt geändert
 
 SBE 2020 30
+
+Anhang 2
+
+11.03.2025
+
+01.04.2025
+
+Inhalt geändert
+
+SBE 2025 6
 
 Anhang 3
 
@@ -1784,7 +1824,7 @@ GS VII A/2/5 Art. 5
 
 Grundbuchamt
 nein
-Hauptabt. Tiefbau
+Hauptabt. Mobilität und Tiefbau
 teilweise
 FS Denkmalpflege und Ortsbildschutz teilweise
 
@@ -1977,7 +2017,7 @@ X
 X
 X
 
-Hauptabt. Tiefbau
+Hauptabt. Mobilität und Tiefbau
 
 teilweise
 
@@ -2358,6 +2398,7 @@ X
 X
 
 187 Pärke von nationaler Bedeutung
+
 188 Kantonales Inventar der Kulturgüter
 von regionaler und lokaler Bedeutung
 189 Kantonales Inventar der Trockenwiesen und -weiden
@@ -2597,7 +2638,9 @@ Dep. Hochbau und Liegenschaften
 Dep. Wald und Landwirtschaft
 Dep. Hochbau und Liegenschaften
 
-2 Gemäss Ziffer 1, Spalte «Kommunale Zuständigkeit»  «ja», «teilweise»
+2 Gemäss Ziffer 1, Spalte «Kommunale Zuständigkeit»
+
+«ja», «teilweise»
 
 VII A/2/3 – Anhang 2
 Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons
@@ -2696,7 +2739,7 @@ glarnerSach
 FS Bevölkerungsschutz
 Abt. Umweltschutz und Energie
 Departementssekretariat DVI
-Hauptabt. Tiefbau
+Hauptabt. Mobilität und Tiefbau
 
 ja
 nein
@@ -2732,7 +2775,7 @@ A
 
 X
 
-Hauptabt. Tiefbau
+Hauptabt. Mobilität und Tiefbau
 glarnerSach
 FS Schutzbauten
 
@@ -2804,6 +2847,7 @@ X
 X
 
 X
+
 X
 
 GS VII C/11/1, Art. 19
@@ -2858,7 +2902,9 @@ Objekte von lokaler Bedeutung
 29-GL Strassenverzeichnis; Strassennetz Gemeindestrassen
 33-GL Landwirtschaftliche Güterwege
 
-1 Gemäss Ziffer 1, Spalte «Kommunale Zuständigkeit»  «ja», «teilweise»
+1 Gemäss Ziffer 1, Spalte «Kommunale Zuständigkeit»
+
+«ja», «teilweise»
 
 Zuständige Verwaltungsbehörde Gemeinde
 Glarus Nord
