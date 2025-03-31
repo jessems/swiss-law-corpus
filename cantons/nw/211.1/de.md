@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1098/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches \*
 
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
 
-vom 24.04.1988 (Stand 01.01.2023)
+vom 24.04.1988 (Stand 01.04.2025)
 
 Die Landsgemeinde,
 
@@ -746,7 +746,7 @@ beschliesst:
 
 <sup>1</sup> Für Pflanzungen im Wald beträgt der Grenzabstand mindestens einen Meter.
 
-<sup>2</sup> Wird Wald neu angelegt, muss der Grenzabstand mindestens betragen:
+<sup>2</sup> Wird Wald neu angelegt, muss der Abstand mindestens betragen: \*
 
 - 1. gegenüber Bauzonen, Baulinien und Gebäuden: 30 m;
 - 2. gegenüber Kulturland: 5 m;
@@ -1202,6 +1202,7 @@ A 1988, 875
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 5. | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 6. | geändert | A 2020, 327, 2029 |
 | 26.10.2022 | 01.01.2023 | Art. 18 Abs. 2 | eingefügt | 2023-002 |
+| 27.11.2024 | 01.04.2025 | Art. 89 Abs. 2 | geändert | 2025-016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1361,6 +1362,7 @@ A 1988, 875
 | Art. 85 | 28.04.1996 | 28.04.1996 | totalrevidiert | A 1996, 569 |
 | Art. 85 Abs. 1 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
 | Art. 86 | 28.04.1996 | 28.04.1996 | aufgehoben | A 1996, 569 |
+| Art. 89 Abs. 2 | 27.11.2024 | 01.04.2025 | geändert | 2025-016 |
 | Art. 94 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | Art. 95 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | Art. 117 Abs. 1, 2a. | 24.11.1999 | 01.03.2000 | eingefügt | A 1999 1751, A 2000, 178 |
