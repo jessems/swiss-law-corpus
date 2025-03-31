@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/385"
 title: "Ordonnance du DETEC du 25 août 2000 sur le personnel préposé à l'entretien des aéronefs (OPEA)"
 short: "OPEA"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/385/20080801/fr/xml/fedlex-data-admin-ch-eli-cc-2000-385-20080801-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/385/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2000-385-20250401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DETEC <br>sur le personnel préposé à l’entretien des aéronef
 
 (OPEA)
 
-du 25 août 2000 (Etat le 1<sup>er</sup> août 2008)
+du 25 août 2000 (État le 1<sup>er</sup> avril 2025)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie <br>et de la communication,
 
@@ -32,31 +32,31 @@ arrête:
 
 <sup>2</sup>
 
-Elle s’applique à moins que la version contraignante pour la Suisse de l’un des règlements CE suivants ne soit applicable conformément au ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien conclu le 21 juin 1999[^4]:
+Elle s’applique à moins que la version contraignante pour la Suisse[^4] de l’un des règlements UE suivants ne soit applicable conformément au ch. 3 de l’annexe de l’accord entre la Confédération suisse et la Communauté européenne sur le transport aérien[^5] conclu le 21 juin 1999:
 
-- a. règlement (CE) n° 1592/2002;
-- b. règlement (CE) n° 2042/2003.
+- a. règlement (UE) n<sup>o</sup> 2018/1139[^6];
+- b. règlement (UE) n<sup>o</sup> 1321/2014[^7].[^8]
 
 <sup>3</sup>
 
 Elle s’applique aux personnes qui sont titulaires d’une licence ou d’une autorisation personnelle suisses les habilitant à exercer les activités prévues à l’art. 1, pour autant qu’elles les exercent:
 
 - a. en Suisse ou à l’aéroport de Bâle-Mulhouse;
-- b. à l’étranger, dans la mesure où aucune prescription étrangère plus stricte n’est applicable.
+- b.[^9] à l’étranger, à condition que cela soit admis sous l’empire du droit étranger et qu’aucune prescription plus stricte qu’en Suisse n’y soit applicable.
 
-###### Art. 2[^5]
+###### Art. 2[^10]
 
-###### Art. 3[^6]
+###### Art. 3[^11]
 
 Au sens de la présente ordonnance, on entend par:
 
-- a. *Personnel de certification*: personnel d’entretien habilité par l’Office fédéral de l’aviation civile (OFAC) à délivrer des certificats de remise en service;
-- b. *Eléments d’aéronef*: moteurs, hélices, pièces, assemblages, éléments, et équipements d’aéronef, y compris ceux de secours; pour les hélicoptères, les charges extérieures largables servant exclusivement au transport de matériel ne sont pas considérées comme des éléments d’aéronef;
+- a.[^12] *Personnel**de certification*: personnel d’entretien possédant la licence adéquate ou habilité par l’Office fédéral de l’aviation civile (OFAC) à délivrer des certificats de remise en service;
+- b. *É**léments d**’**aéronef*: moteurs, hélices, pièces, assemblages, éléments, et équipements d’aéronef, y compris ceux de secours; pour les hélicoptères, les charges extérieures largables servant exclusivement au transport de matériel ne sont pas considérées comme des éléments d’aéronef;
 - c. *Autorisation personnelle:* document délivré par l’OFAC et dont le titulaire n’est habilité à attester des travaux d’entretien que pour certains éléments d’aéronef ou certaines activités;
-- d. *Travaux d’entretien*: les travaux de contrôle, de révision, de modification, d’échange ainsi que de réparation exécutés sur les aéronefs et les éléments d’aéronef;
-- e. *Travaux d’entretien complexe et travaux d’entretien non co**m**plexes*: travaux d’entretien au sens des directives de l’OFAC (communications techniques, art. 29);
+- d.[^13] *Travaux d’entretien*: les travaux de contrôle, de révision, de modification, d’échange ainsi que de réparation exécutés sur les aéronefs et les éléments d’aéronef, à l’exception de la visite prévol conformément au manuel de vol;
+- e. *Travaux d**’**entretien complexe et travaux d**’**entretien non complexes*: travaux d’entretien au sens des directives de l’OFAC (communications techniques, art. 29);
 - f. *Certificat de remise en service*: document attestant que les travaux d’entretien entrepris sur un aéronef ou un élément d’aéronef ont été exécutés et achevés conformément aux données d’entretien déterminantes;
-- g. *Données d’entretien*: toute information nécessaire pour qu’un aéronef ou un élément d’aéronef soit maintenu dans un état tel que sa navigabilité soit assurée.
+- g. *Données d**’**entretien*: toute information nécessaire pour qu’un aéronef ou un élément d’aéronef soit maintenu dans un état tel que sa navigabilité soit assurée.
 
 # Chapitre 2 Dispositions générales concernant les licences et les autorisations personnelles
 
@@ -64,15 +64,15 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 4 Principe
 
-<sup>1</sup> Quiconque veut, en vertu de la présente ordonnance, exécuter, contrôler et attester des travaux d’entretien ou appliquer de façon indépendante des procédés particuliers doit être titulaire d’une licence, établie ou reconnue par l’OFAC[^7], ou d’une autorisation personnelle établie par celui-ci.
+<sup>1</sup> Quiconque veut, en vertu de la présente ordonnance, exécuter, contrôler et attester des travaux d’entretien ou appliquer de façon indépendante des procédés particuliers doit être titulaire d’une licence, établie ou reconnue par l’OFAC[^14], ou d’une autorisation personnelle établie par celui-ci.
 
-<sup>2</sup> Les personnes non titulaires d’une licence ou d’une autorisation personnelle ne sont autorisées à effectuer des travaux d’entretien que si elles se trouvent sous la surveillance directe d’une personne titulaire d’une licence suisse, d’une autorisation personnelle ou d’une licence délivrée conformément à l’annexe III du règlement (CE) n° 2042/2003[^8].[^9]
+<sup>2</sup> Les personnes non titulaires d’une licence ou d’une autorisation personnelle ne sont autorisées à effectuer des travaux d’entretien que si elles se trouvent sous la surveillance directe d’une personne titulaire d’une licence suisse, d’une autorisation personnelle ou d’une licence délivrée conformément à l’annexe III (Partie 66) du règlement (UE) n<sup>o</sup> 1321/2014[^15].[^16]
 
-<sup>3</sup> Les art. 33 et 34 de l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)[^10] sont réservés.[^11]
+<sup>3</sup> Les art. 33 et 34 de l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)[^17] sont réservés.[^18]
 
 ###### Art. 5 Licences étrangères
 
-<sup>1</sup> Quiconque souhaite exercer durablement une activité pour laquelle une licence est obligatoire sollicite de l’OFAC une reconnaissance écrite de son autorisation étrangère. Cette reconnaissance est établie pour une durée de deux ans au plus, pour autant que l’Etat tiers en question accorde la réciprocité.[^12]
+<sup>1</sup> Quiconque souhaite exercer durablement une activité pour laquelle une licence est obligatoire sollicite de l’OFAC une reconnaissance écrite de son autorisation étrangère. Cette reconnaissance est établie pour une durée de deux ans au plus, pour autant que l’État tiers en question accorde la réciprocité.[^19]
 
 <sup>2</sup> Dans des cas dûment motivés, l’OFAC peut exceptionnellement autoriser des personnes titulaires d’une licence ou d’une autorisation étrangère à exercer temporairement une activité pour laquelle une licence est obligatoire, pour autant que ces personnes disposent des connaissances et de l’expérience requises.
 
@@ -80,13 +80,13 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>1</sup>
 
-L’OFAC délivre les licences de personnel d’entretien suivantes:[^13]
+L’OFAC délivre les licences de personnel d’entretien suivantes:[^20]
 
 - a. licence de mécanicien d’aéronefs;
-- b.[^14] ...
+- b.[^21] licence de technicien en avionique;
 - c. licence de spécialiste.
 
-<sup>2</sup> A la place de la licence de spécialiste, l’OFAC peut délivrer une autorisation personnelle lorsque le domaine d’activité du requérant ne s’étend qu’à certains éléments d’aéronef ou à des activités limitées.
+<sup>2</sup> À la place de la licence de spécialiste, l’OFAC peut délivrer une autorisation personnelle lorsque le domaine d’activité du requérant ne s’étend qu’à certains éléments d’aéronef ou à des activités limitées.
 
 <sup>3</sup> Les licences et autorisations peuvent être assorties de conditions ou de restrictions.
 
@@ -104,7 +104,7 @@ L’OFAC peut refuser de délivrer une licence ou une autorisation personnelle s
 
 ###### Art. 9 Formation préalable
 
-<sup>1</sup> Comme base pour l’obtention d’une licence ou d’une autorisation personnelle suisses, l’OFAC peut reconnaître intégralement ou partiellement des licences et habilitations étrangères ou des examens passés à l’étranger, pour autant qu’ils correspondent au moins aux exigences de la présente ordonnance.[^15]
+<sup>1</sup> Comme base pour l’obtention d’une licence ou d’une autorisation personnelle suisses, l’OFAC peut reconnaître intégralement ou partiellement des licences et habilitations étrangères ou des examens passés à l’étranger, pour autant qu’ils correspondent au moins aux exigences de la présente ordonnance.[^22]
 
 <sup>2</sup>
 
@@ -138,11 +138,11 @@ L’inscription à l’examen sera adressée à l’OFAC ou à un établissement
 
 <sup>1</sup> L’expert établit un procès-verbal sur le déroulement de l’examen. Il le fait parvenir à l’OFAC dans les cinq jours.
 
-<sup>2</sup> Les examens non réussis peuvent être répétés deux fois. La deuxième et la troisième séances d’examen se limitent aux branches dans lesquelles le candidat a répondu correctement à moins de 75 % des questions lors de la première séance d’examen.[^16]
+<sup>2</sup> Les examens non réussis peuvent être répétés deux fois. La deuxième et la troisième séances d’examen se limitent aux branches dans lesquelles le candidat a répondu correctement à moins de 75 % des questions lors de la première séance d’examen.[^23]
 
 <sup>3</sup> L’OFAC fixe le délai à l’issue duquel le candidat peut se représenter à l’examen. Ce délai est en principe de trois mois au moins.
 
-###### Art. 14[^17] Directives
+###### Art. 14[^24] Directives
 
 L’OFAC édicte, sous la forme d’un règlement d’examen, des directives sur l’organisation des examens de capacité (communications techniques, art. 29).
 
@@ -162,7 +162,7 @@ Le titulaire d’une licence ou d’une autorisation personnelle ne peut exercer
 
 <sup>1</sup> La licence et l’autorisation personnelle sont valables cinq ans.
 
-<sup>2</sup> Sur demande, elles sont prolongées de cinq ans si leur titulaire peut prouver qu’au cours des deux dernières années, il a exercé l’activité correspondante durant six mois au moins.[^18]
+<sup>2</sup> Sur demande, elles sont prolongées de cinq ans si leur titulaire peut prouver qu’au cours des deux dernières années, il a exercé l’activité correspondante durant six mois au moins.[^25]
 
 <sup>3</sup> L’OFAC décide dans le cas d’espèce du renouvellement des licences ou des autorisations personnelles dont le titulaire ne peut pas prouver qu’il a exercé l’activité pratique prescrite pour le renouvellement.
 
@@ -182,57 +182,39 @@ En vertu de l’art. 92 LA, l’OFAC peut prononcer le retrait temporaire ou dé
 
 <sup>1</sup> L’OFAC détermine les procédés particuliers pour lesquels une licence de spécialiste (art. 26) ou une autorisation personnelle reconnue par lui est nécessaire. Il peut fixer certaines conditions pour l’octroi de la licence ou de l’autorisation.
 
-<sup>2</sup> L’OFAC édicte des directives sur les procédés particuliers (communications techniques, art. 29).[^19]
+<sup>2</sup> L’OFAC édicte des directives sur les procédés particuliers (communications techniques, art. 29).[^26]
 
 # Chapitre 3 Dispositions particulières concernant les licences et les autorisations personnelles
 
-## Section 1 Licence de mécanicien d’aéronefs
+## Section 1[^27] Licence de mécanicien d’aéronefs et licence de technicien en avionique
 
 ###### Art. 20 Conditions d’octroi
 
-<sup>1</sup>
+<sup>1</sup> Quiconque sollicite une licence de mécanicien d’aéronefs doit remplir les exigences de l’art. 8 et être titulaire d’une licence de personnel de certification de la catégorie B1, B3, L ou C conformément à l’annexe III (Partie 66) du règlement (UE) n<sup>o</sup> 1321/2014[^28].
 
-La personne qui sollicite une licence de mécanicien d’aéronefs doit remplir les exigences des art. 8 et 9 et:
+<sup>2</sup> Quiconque sollicite une licence de technicien en avionique doit remplir les exigences de l’art. 8 et être titulaire d’une licence de personnel de certification de la catégorie B2 ou B2L conformément à l’annexe III (Partie 66) du règlement (UE) n<sup>o</sup> 1321/2014.
 
-- a. être âgée de 21 ans au moins;
-- b. établir qu’elle a accompli un apprentissage ou reçu une formation équivalente dans un domaine utile à l’activité de mécanicien d’aéronefs;
-- c. pouvoir prouver qu’elle a exercé pendant trois ans une activité dans l’entretien des aéronefs, dont deux dans le domaine sollicité, ou qu’elle a participé à un cours reconnu par l’office et exercé pendant deux ans une activité d’entretien des aéronefs dans le domaine sollicité; dans les deux cas, la dernière activité pratique ne doit pas remonter à plus de douze mois;
-- d. avoir réussi l’examen de capacité;
-- e.[^20] disposer des connaissances en langues étrangères nécessaires pour comprendre les données d’entretien;
+###### Art. 21 Inscription du type nationale et examen de capacité
 
-<sup>2</sup> L’OFAC décide dans le cas d’espèce si l’activité au sein d’une entreprise de construction ou sur des avions militaires peut être imputée sur l’activité pratique exigée.
+Les mécaniciens d’aéronefs et les techniciens en avionique ne peuvent exécuter et attester des travaux d’entretien sur des avions à réaction, des avions à turbopropulseur ou des hélicoptères que si le type adéquat est inscrit dans la licence. L’inscription est octroyée:
 
-###### Art. 21 Examen de capacité
-
-L’examen de capacité comprend un examen théorique et un examen pratique portant sur:
-
-- a. les prescriptions du droit aérien relatives à l’entretien des aéronefs;
-- b. la connaissance des matériaux et des normes;
-- c. les connaissances générales relatives aux aéronefs;
-- d.[^21] la connaissance des éléments et systèmes d’aéronef dans les domaines d’activité sollicités par le requérant;
-- e. l’utilisation des données[^22] d’entretien;
-- f. les procédures de travail et de contrôle, y compris la connaissance des travaux administratifs nécessaires;
-- g. la connaissance de la langue anglaise, pour autant qu’elle soit nécessaire à la compréhension des données d’entretien.
+- a. s’ils ont complété une formation sur le type considéré auprès du constructeur, ou
+- b. s’ils ont été reçus à un examen de capacité de l’OFAC sur les connaissances techniques concernant le type considéré.
 
 ###### Art. 22 Droits du titulaire
 
-<sup>1</sup>
+<sup>1</sup> Le titulaire d’une licence de mécanicien d’aéronefs ou de technicien en avionique est habilité, pour le domaine d’activité inscrit dans sa licence, à exécuter, à contrôler et à attester des travaux d’entretien sur des aéronefs et des éléments d’aéronef. Les restrictions découlant de l’art. 32, al. 2, ONAE[^29] et des annexes de l’ONAE relatives aux sous-catégories d’aéronefs de la catégorie spéciale sont applicables.
 
-Le titulaire d’une licence de mécanicien d’aéronefs est habilité:
+<sup>2</sup>
 
-- a. à exécuter, contrôler et attester de manière autonome des travaux d’entretien non complexes sur les aéronefs inscrits dans sa licence;
-- b. à exécuter, contrôler et attester des travaux d’entretien complexes sous la surveillance d’un organisme de maintenance habilité à cet effet.[^23]
-
-<sup>2</sup> L’OFAC peut autoriser au cas par cas le titulaire d’une licence de mécanicien d’aéronefs à exécuter et à attester de manière autonome certains travaux d’entretien complexes sur les aéronefs inscrits dans sa licence.[^24]
-
-<sup>3</sup>
-
-Sous réserve d’exigences complémentaires de l’organe compétent de l’aérodrome, le titulaire d’une licence de mécanicien d’aéronefs est en outre habilité:
+Le titulaire d’une licence de mécanicien d’aéronefs ou de technicien en avionique est en outre habilité:
 
 - a. à circuler au sol avec un aéronef pour autant qu’il ait été initié à cette opération et aux procédures de l’aérodrome;
 - b. à entrer en contact radiotéléphonique avec les organes des services de la circulation aérienne, pour autant qu’il ait été initié à la procédure utilisée pour les communications radiotéléphoniques et qu’il connaisse les expressions conventionnelles pour la circulation au sol.
 
-## Section 2[^25] ...
+<sup>3</sup> Les exigences complémentaires de l’organe compétent de l’aérodrome sont réservées.
+
+## Section 2[^30] …
 
 ###### Art. 23 à 25
 
@@ -248,7 +230,7 @@ La personne qui sollicite une licence de spécialiste ou une autorisation person
 - b. établir qu’elle a accompli un apprentissage ou reçu une formation équivalente dans un domaine utile au domaine d’activité qu’elle sollicite;
 - c. prouver qu’elle a exercé pendant deux ans son activité spécialisée dans le cadre de l’entretien des aéronefs ou des éléments d’aéronef, dont une année au moins dans le domaine d’activité sollicité; la dernière activité pratique ne doit pas remonter à plus de douze mois;
 - d. avoir réussi l’examen de capacité ou produire une autorisation personnelle délivrée par une organisation spécialisée reconnue par l’OFAC;
-- e.[^26] disposer des connaissances en langues étrangères nécessaires pour comprendre les données d’entretien.
+- e.[^31] disposer des connaissances en langues étrangères nécessaires pour comprendre les données d’entretien.
 
 <sup>2</sup> Dans le cas d’espèce, l’OFAC peut renoncer partiellement à certaines des conditions énumérées à l’al. 1, let. c, pour autant que le requérant fournisse la preuve d’une formation pratique jugée équivalente.
 
@@ -259,41 +241,47 @@ L’examen de capacité comprend un examen théorique et un examen pratique port
 - a. les prescriptions du droit aérien relatives à l’entretien des aéronefs et des éléments d’aéronef;
 - b. l’utilisation des données d’entretien;
 - c. les exigences de navigabilité pour le domaine concerné;
-- d.[^27] la connaissance des matériaux et des normes ainsi que des éléments et systèmes d’aéronef intéressant le domaine concerné;
+- d.[^32] la connaissance des matériaux et des normes ainsi que des éléments et systèmes d’aéronef intéressant le domaine concerné;
 - e. les procédures de travail et de contrôle, y compris la connaissance des travaux administratifs nécessaires;
 - f. la connaissance de la langue anglaise, pour autant qu’elle soit nécessaire à la compréhension des données d’entretien.
 
 ###### Art. 28 Droits du titulaire
 
-<sup>1</sup> Le titulaire d’une licence de spécialiste ou d’une autorisation personnelle est habilité, pour les domaines d’activité inscrits dans sa licence ou son autorisation, à exécuter, à contrôler ou à attester des travaux d’entretien sur des aéronefs et des éléments d’aéronef.[^28]
+<sup>1</sup> Le titulaire d’une licence de spécialiste ou d’une autorisation personnelle est habilité, pour les domaines d’activité inscrits dans sa licence ou son autorisation, à exécuter, à contrôler et à attester des travaux d’entretien sur des aéronefs et des éléments d’aéronef. Les restrictions découlant de l’art. 32, al. 2, ONAE[^33] et des annexes de l’ONAE relatives aux sous-catégories d’aéronefs de la catégorie spéciale sont applicables.[^34]
 
 <sup>2</sup> L’art. 22, al. 3, est applicable par analogie à la circulation des aéronefs au sol.
 
 # Chapitre 4 Communications techniques
 
-###### Art. 29[^29]
+###### Art. 29[^35]
 
 <sup>1</sup> L’OFAC peut édicter sous forme de communications techniques des directives et des communications complémentaires sur le personnel d’entretien.
 
 <sup>2</sup> Il publie les communications techniques
 
-<sup>3</sup> Une copie des communications techniques peut être obtenue auprès de l’OFAC contre paiement.[^30]
+<sup>3</sup> Une copie des communications techniques peut être obtenue auprès de l’OFAC contre paiement.[^36]
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du 8 juillet 1985 sur le personnel d’entretien d’aéronefs[^31] est abrogée.
+L’ordonnance du 8 juillet 1985 sur le personnel d’entretien d’aéronefs[^37] est abrogée.
 
 ###### Art. 31 Dispositions transitoires
 
 <sup>1</sup> Après l’entrée en vigueur de la présente ordonnance, les licences actuellement en cours de validité pour le personnel préposé à l’entretien des aéronefs seront renouvelées selon les dispositions de l’art. 17.
 
-<sup>2</sup> L’extension d’une licence nationale à une licence établie selon le règlement <br>JAR-66 est régie par l’OJAR-66[^32].
+<sup>2</sup> L’extension d’une licence nationale à une licence établie selon le règlement <br>JAR-66 est régie par l’OJAR-66[^38].
 
-###### Art. 31a[^33] Dispositions transitoires de la modification du 14 juillet 2008
+###### Art. 31a[^39] Dispositions transitoires de la modification du 14 juillet 2008
 
 <sup>1</sup> Les licences de contrôleur d’aéronefs délivrées sous l’ancien droit conservent leur validité au-delà de l’entrée en vigueur de la modification du 14 juillet 2008 de la présente ordonnance.
+
+<sup>2</sup> L’OFAC peut renouveler les licences dès lors que les conditions visées à l’art. 17 sont réunies.
+
+###### Art. 31b[^40] Dispositions transitoires de la modification du 26 février 2025
+
+<sup>1</sup> Les licences de personnel d’entretien d’aéronefs délivrées conformément au droit en vigueur conservent leur validité après l’entrée en vigueur de la modification du 26 février 2025 de la présente ordonnance.
 
 <sup>2</sup> L’OFAC peut renouveler les licences dès lors que les conditions visées à l’art. 17 sont réunies.
 
@@ -306,33 +294,40 @@ Annexe
 [^1]: RS 748.0
 [^2]: RS 748.01
 [^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^4]: RS 0.748.127.192.68. La version contraignante pour la Suisse est mentionnée dans l’annexe de cet accord et peut être consultée ou obtenue auprès de l’OFAC. Adresse: Office fédéral de l’aviation civile, 3003 Berne (www.bazl.admin.ch).
-[^5]: Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008 (RO 2008 3611).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^7]: Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Conformément au ch. 3 de l’annexe de l’Ac. sur le transport aérien (RS 0.748.127.192.68).
-[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^10]: RS 748.215.1
+[^4]: La version contraignante pour la Suisse est mentionnée dans l’annexe de cet accord et peut être consultée ou obtenue auprès de l’OFAC. Adresse: Office fédéral de l’aviation civile, 3003 Berne (www.ofac.admin.ch).
+[^5]: RS 0.748.127.192.68
+[^6]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil.
+[^7]: Règlement (UE) no 1321/2014 de la Commission du 26 novembre 2014 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches.
+[^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^10]: Abrogé par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008 (RO 2008 3611).
 [^11]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^14]: Abrogée par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008 (RO 2008 3611).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^14]: Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien (RS 0.748.127.192.68).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^17]: RS 748.215.1
 [^18]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
 [^19]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^20]: Introduite par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^22]: Nouvelle expression selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611). Il a été tenu compte de cette modification dans tout le présent texte.
+[^20]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
 [^23]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
 [^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^25]: Abrogée par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008 (RO 2008 3611).
-[^26]: Introduite par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^27]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^28]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
-[^30]: Adresse: Office fédéral de l’aviation fédérale, 3003 Berne (ww.bazl.admin.ch).
-[^31]: [RO 1985 1548, 1993 2311, 1995 123 4892 art. 9]
-[^32]: [RO 2000 2407]
-[^33]: Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^28]: Conformément au ch. 3 de l’annexe de l’accord sur le transport aérien (RS 0.748.127.192.68).
+[^29]: RS 748.215.1
+[^30]: Abrogée par le ch. I de l’O du DETEC du 14 juil. 2008, avec effet au 1er août 2008 (RO 2008 3611).
+[^31]: Introduite par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^33]: RS 748.215.1
+[^34]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^36]: Adresse: Office fédéral de l’aviation fédérale, 3003 Berne (www.ofac.admin.ch).
+[^37]: [RO 1985 1548, 1993 2311, 1995 123 4892 art. 9]
+[^38]: [RO 2000 2407]
+[^39]: Introduit par le ch. I de l’O du DETEC du 14 juil. 2008, en vigueur depuis le 1er août 2008 (RO 2008 3611).
+[^40]: Introduit par le ch. I de l’O du DETEC du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 175).
