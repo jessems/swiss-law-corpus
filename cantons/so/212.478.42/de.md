@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.478.42"
 title: "Verordnung über die Katasterschätzung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.478.42/versions/5044/show_as_json"
+version: "2025-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.478.42/versions/5532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15565"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Katasterschätzung
 
-Vom 01.09.1953 (Stand 01.01.2021)
+Vom 01.09.1953 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -82,9 +82,9 @@ beschliesst:
 
 ###### § 7 1. Organe und Bestellung
 
-<sup>1</sup> Der Regierungsrat wählt auf die ordentliche Amtsdauer folgende Schätzungsorgane:
+<sup>1</sup> Als Schätzungsorgane amten:\*
 
-- a) die Schätzungskommissionen;
+- a)\* die Schätzer und Schätzerinnen der Solothurnischen Gebäudeversicherung;
 - b) landwirtschaftliche Schätzungskommission sowie ihren Präsidenten und Vizepräsidenten;
 - c) Rekursschätzungskommissionen.
 
@@ -96,9 +96,9 @@ beschliesst:
 
 ###### § 8 II. Schätzungskommissionen
 
-<sup>1</sup> Als Schätzungskommissionen für jede Amtei werden die nach dem Gesetz über die Gebäudeversicherung und die Feuerpolizei vom 7. September 1947[^6] bestellten dreigliedrigen Schätzungskommissionen bezeichnet.
+<sup>1</sup> Als Schätzer und Schätzerinnen der Solothurnischen Gebäudeversicherung amten die gemäss dem Gebäudeversicherungsgesetz (GVG) vom 20. März 2024 für die Schätzungsregionen bestellten Schätzer und Schätzerinnen[^6].\*
 
-<sup>2</sup> Sie haben innerhalb ihres Kreises alle Neubauten sowie alle wertvermehrenden oder wertvermindernden Veränderungen an schon geschätzten Gebäuden ein- oder abzuschätzen.
+<sup>2</sup> Sie haben innerhalb ihrer Schätzungsregion alle Neubauten sowie alle wertvermehrenden oder wertvermindernden Veränderungen an schon geschätzten Gebäuden ein- oder abzuschätzen.\*
 
 <sup>3</sup> Sie haben alle im Sinne von § 2 Absatz 1 notwendig werdenden neuen Bodenschätzungen vorzunehmen.
 
@@ -122,7 +122,7 @@ beschliesst:
 
 <sup>2</sup> Sie wählt zu diesem Zwecke in jeder Gemeinde mindestens 3 nach Grösse und Bewirtschaftungsart typische Landwirtschaftsbetriebe aus und schätzt sie nach § 20 dieser Verordnung.
 
-<sup>3</sup> Sie besorgt im Einvernehmen mit der zuständigen Schätzungskommission überdies die Zoneneinteilung nach § 19.
+<sup>3</sup> Sie besorgt im Einvernehmen mit den für die Schätzungsregion zuständigen Schätzern und Schätzerinnen der Solothurnischen Gebäudeversicherung überdies die Zoneneinteilung nach § 19.\*
 
 <sup>4</sup> Sie ermittelt aufgrund des von ihr erhobenen Gemeindemittels für jede Flur der Ertrags- und Mittelwertzone die Mittelwerte je Quadratmeter und besorgt anschliessend die Detailschätzungen in diesen Zonen.
 
@@ -191,7 +191,7 @@ beschliesst:
 
 <sup>2</sup> Die Ertragswertzone umfasst die rein landwirtschaftlich genutzten Grundstücke, die Verkehrswertzone das andern Zwecken dienende Land, die Mittelwertzone das landwirtschaftlichen Zwecken dienende Land innerhalb des Baugebietes und das nicht landwirtschaftlichen Zwecken dienende Land in denjenigen Gemeinden, in denen eine Verkehrswertzone nicht ausgeschieden wird.
 
-<sup>3</sup> Die Einteilung erfolgt durch die landwirtschaftliche Schätzungskommission im Einvernehmen mit der zuständigen Schätzungskommission.
+<sup>3</sup> Die Einteilung erfolgt durch die landwirtschaftliche Schätzungskommission im Einvernehmen mit den für die Schätzungsregion zuständigen Schätzern oder Schätzerinnen der Solothurnischen Gebäudeversicherung.\*
 
 <sup>4</sup> Die neuen Zonengrenzen werden in den Katasterschätzungsplänen nachgetragen und sind für die Schätzungsorgane verbindlich.
 
@@ -356,6 +356,12 @@ GS 79, 125
 | 22.09.1992 | 01.01.1993 | § 5 Abs. 5 | aufgehoben | - |
 | 27.10.2020 | 01.01.2021 | § 28 Abs. 2 | aufgehoben | GS 2020, 65 |
 | 27.10.2020 | 01.01.2021 | § 28 Abs. 4 | geändert | GS 2020, 65 |
+| 27.01.2025 | 01.04.2025 | § 7 Abs. 1 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 7 Abs. 1, a) | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 8 Abs. 1 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 8 Abs. 2 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 10 Abs. 3 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 19 Abs. 3 | geändert | GS 2025, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -363,6 +369,12 @@ GS 79, 125
 |---|---|---|---|---|
 | Erlass | 01.09.1953 | 11.09.1953 | Erstfassung | GS 79, 125 |
 | § 5 Abs. 5 | 22.09.1992 | 01.01.1993 | aufgehoben | - |
+| § 7 Abs. 1 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
+| § 7 Abs. 1, a) | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
+| § 8 Abs. 1 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
+| § 8 Abs. 2 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
+| § 10 Abs. 3 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
+| § 19 Abs. 3 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
 | § 23 Abs. 1 | 25.11.1955 | 23.11.1955 | geändert | - |
 | § 28 Abs. 2 | 27.10.2020 | 01.01.2021 | aufgehoben | GS 2020, 65 |
 | § 28 Abs. 4 | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
@@ -372,7 +384,7 @@ GS 79, 125
 [^3]: Im ganzen Erlass Fassung vom 13. Mai 1986; GS 90, 443.
 [^4]: Die Disziplinarbestimmungen sind aufgehoben durch das Verantwortlichkeitsgesetz vom 26. Juni 1966; vgl. BGS 124.21.
 [^5]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^6]: Aufgehoben. Es gilt das Gebäudeversicherungsgesetz vom 24. September 1972; vgl. BGS 618.111.
+[^6]: BGS 618.111.
 [^7]: Aufgehoben durch das Gebäudeversicherungsgesetz vom 24. September 1972; GS 85, 945.
 [^8]: Fassung nach § 32 VRG.
 [^9]: Fassung in Angleichung an § 7 DelG vom 5. April 1981; GS 88, 683.
