@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Ordonnance du DFI du 14 octobre 2019 sur la mise en œuvre de la compensation des risques dans l'assurance-maladie (OCoR-DFI)"
 short: "OCoR-DFI"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-618-20240401-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-618-20250401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur la mise en œuvre de la compensation des risques <br>da
 
 (OCoR-DFI)
 
-du 14 octobre 2019 (État le 1<sup>er</sup> avril 2024)
+du 14 octobre 2019 (État le 1<sup>er</sup> avril 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -79,4 +79,4 @@ Annexe
 
 [^1]: RS 832.112.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 22 janv. 2021, en vigueur depuis le 15 mars 2021 (RO 2021 62).
-[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/117 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/146 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

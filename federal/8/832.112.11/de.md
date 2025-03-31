@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Verordnung des EDI vom 14. Oktober 2019 über die Umsetzung des Risikoausgleichs in der Krankenversicherung (VORA-EDI)"
 short: "VORA-EDI"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2019-618-20240401-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2019-618-20250401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Umsetzung des Risikoausgleichs <br>in der Kranke
 
 (VORA-EDI)
 
-vom 14. Oktober 2019 (Stand am 1. April 2024)
+vom 14. Oktober 2019 (Stand am 1. April 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -79,4 +79,4 @@ Anhang
 
 [^1]: SR 832.112.1
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 22. Jan. 2021, in Kraft seit 15. März 2021 (AS 2021 62).
-[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/117 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2025/146 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
