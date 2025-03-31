@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/518"
 title: "Verordnung des EJPD vom 13. August 2015 über die dem Zustimmungsverfahren unterliegenden ausländerrechtlichen Bewilligungen und Vorentscheide"
 short: "ZV-EJPD"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2015-518-20230201-de-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2015-518-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die dem Zustimmungsverfahren unterliegenden auslän
 
 (Verordnung des EJPD über das ausländerrechtliche Zustimmungsverfahren, ZV-EJPD)[^1]
 
-vom 13. August 2015 (Stand am 1. Februar 2023)
+vom 13. August 2015 (Stand am 1. April 2025)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -31,7 +31,7 @@ Dem Staatssekretariat für Migration (SEM) sind zur Zustimmung zu unterbreiten:
 - a.
   Vorentscheide der kantonalen Arbeitsmarktbehörden in Bezug auf Staatsangehörige von Nichtmitgliedstaaten der Europäischen Union (EU), der Europäischen Freihandelsassoziation (EFTA) oder des Vereinigten Königreichs betreffend:
   - 1. die Ausübung einer selbstständigen Erwerbstätigkeit, wenn die Voraussetzungen nach Artikel 19 AIG erfüllt sind,
-  - 2. die Erwerbstätigkeit von Ausländerinnen und Ausländern mit Schweizer Hochschulabschluss, wenn diese von hohem wissenschaftlichem oder wirtschaftlichem Interesse ist (Art. 21 Abs. 3 AIG),
+  - 2.[^6] ...
   - 3. die Erwerbstätigkeit von anerkannten Personen aus Wissenschaft, Kultur und Sport (Art. 23 Abs. 3 Bst. b AIG),
   - 4. die Erwerbstätigkeit von Personen mit besonderen beruflichen Kenntnissen oder Fähigkeiten, sofern für deren Zulassung ein Bedarf ausgewiesen ist (Art. 23 Abs. 3 Bst. c AIG),
   - 5. die Erwerbstätigkeit von Besatzungsmitgliedern auf Binnenschiffen von Schweizer Unternehmen, sofern für deren Zulassung ein Bedarf ausgewiesen ist (Art. 23 Abs. 3 Bst. c AIG),
@@ -49,31 +49,31 @@ Dem SEM ist die Erteilung folgender Bewilligungen an Staatsangehörige von Nicht
 - b. Aufenthaltsbewilligungen für eine medizinische Behandlung, falls bei Einreichung des Gesuches absehbar ist, dass der Aufenthalt ein Jahr oder länger dauern wird (Art. 29 AIG);
 - c. Aufenthaltsbewilligungen für Rentnerinnen und Rentner (Art. 28 AIG);
 - d. Aufenthaltsbewilligungen für Pflegekinder zur Adoption (Art. 48 AIG);
-- e.[^6] ...
+- e.[^7] ...
 
 ###### Art. 3 Erteilung von Kurzaufenthalts-, Aufenthalts- und Niederlassungsbewilligungen in speziellen Fällen
 
 Dem SEM ist zur Zustimmung zu unterbreiten:
 
 - a. die Erteilung einer Aufenthaltsbewilligung an Ausländerinnen und Ausländer ohne gültigen heimatlichen Pass;
-- b.[^7] die Erteilung einer Aufenthaltsbewilligung an Ausländerinnen und Ausländer, die erheblich oder wiederholt gegen die öffentliche Sicherheit und Ordnung in der Schweiz oder im Ausland verstossen oder diese gefährden oder die innere oder die äussere Sicherheit gefährden;
+- b.[^8] die Erteilung einer Aufenthaltsbewilligung an Ausländerinnen und Ausländer, die erheblich oder wiederholt gegen die öffentliche Sicherheit und Ordnung in der Schweiz oder im Ausland verstossen oder diese gefährden oder die innere oder die äussere Sicherheit gefährden;
 - c. die Erteilung einer Aufenthalts- oder Niederlassungsbewilligung nach rechtskräftigem Widerruf des Schweizer Bürgerrechts;
-- d.[^8] die vorzeitige Erteilung der Niederlassungsbewilligung nach Artikel 34 Absatz 3 AIG, sofern sie nicht Professorinnen und Professoren betrifft;
-- e.[^9] ...
-- f.[^10] die Erteilung einer Aufenthaltsbewilligung gestützt auf Artikel 8 der Konvention vom 4. November 1950[^11] zum Schutze der Menschenrechte und Grundfreiheiten;
-- g.[^12] ….
+- d.[^9] die vorzeitige Erteilung der Niederlassungsbewilligung nach Artikel 34 Absatz 3 AIG, sofern sie nicht Professorinnen und Professoren betrifft;
+- e.[^10] ...
+- f.[^11] die Erteilung einer Aufenthaltsbewilligung gestützt auf Artikel 8 der Konvention vom 4. November 1950[^12] zum Schutze der Menschenrechte und Grundfreiheiten;
+- g.[^13] ….
 
 ###### Art. 4 Verlängerung von Aufenthaltsbewilligungen in speziellen Fällen
 
 Dem SEM ist zur Zustimmung zu unterbreiten:
 
 - a. die Verlängerung der Aufenthaltsbewilligung, wenn die betroffene Ausländerin oder der betroffene Ausländer den heimatlichen Pass nicht mehr verlängern kann;
-- b.[^13] die Verlängerung der Aufenthaltsbewilligung von vorübergehend zugelassenen Staatsangehörigen von Nichtmitgliedstaaten der EU oder der EFTA wie Schülerinnen und Schülern, Studierenden, Doktorandinnen und Doktoranden, Postdoktorandinnen und ‑doktoranden, akademischen Gästen, Personen im Forschungs- oder Weiterbildungsurlaub und Bundesstipendiatinnen und ‑stipendiaten, wenn der Aufenthalt im Rahmen einer Aus- oder Weiterbildung voraussichtlich länger als acht Jahre dauert (Art. 23 Abs. 3 VZAE);
-- c.[^14] die Verlängerung der Aufenthaltsbewilligung von Ausländerinnen und Ausländern, die erheblich oder wiederholt gegen die öffentliche Sicherheit und Ordnung in der Schweiz oder im Ausland verstossen oder diese gefährden oder die innere oder die äussere Sicherheit gefährden;
-- d.[^15] die Verlängerung der Aufenthaltsbewilligung nach der Auflösung der ehelichen Gemeinschaft oder nach dem Tod des schweizerischen oder ausländischen Ehegatten (Art. 50 AIG; Art. 77 VZAE);
-- e.[^16] die Verlängerung der Aufenthaltsbewilligung von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA und ihrer Familienangehörigen, die ein Recht auf Verbleib in der Schweiz haben (Anhang I Art. 4 des Abk. vom 21. Juni 1999[^17] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit [FZA]);
-- f.[^18] die Verlängerung der Aufenthaltsbewilligung von Kindern von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA, die in der Schweiz eine Erwerbstätigkeit ausgeübt haben, oder von deren Ehegatten, um hier eine Ausbildung zu beenden (Anhang I Art. 3 Abs. 6 FZA), sowie die Verlängerung der Aufenthaltsbewilligung des Elternteils, der die elterliche Sorge tatsächlich wahrnimmt;
-- g.[^19] die Verlängerung der Aufenthaltsbewilligung von Staatsangehörigen eines Nichtmitgliedstaats der EU oder der EFTA, wenn diese in einem Haushalt leben, der während der letzten drei Jahre vor Ablauf der Bewilligung Sozialhilfe in Höhe von 50 000 Franken oder mehr bei einem Einpersonenhaushalt beziehungsweise 80 000 Franken oder mehr bei einem Mehrpersonenhaushalt bezogen hat.
+- b.[^14] die Verlängerung der Aufenthaltsbewilligung von vorübergehend zugelassenen Staatsangehörigen von Nichtmitgliedstaaten der EU oder der EFTA wie Schülerinnen und Schülern, Studierenden, Doktorandinnen und Doktoranden, Postdoktorandinnen und ‑doktoranden, akademischen Gästen, Personen im Forschungs- oder Weiterbildungsurlaub und Bundesstipendiatinnen und ‑stipendiaten, wenn der Aufenthalt im Rahmen einer Aus- oder Weiterbildung voraussichtlich länger als acht Jahre dauert (Art. 23 Abs. 3 VZAE);
+- c.[^15] die Verlängerung der Aufenthaltsbewilligung von Ausländerinnen und Ausländern, die erheblich oder wiederholt gegen die öffentliche Sicherheit und Ordnung in der Schweiz oder im Ausland verstossen oder diese gefährden oder die innere oder die äussere Sicherheit gefährden;
+- d.[^16] die Verlängerung der Aufenthaltsbewilligung nach der Auflösung der ehelichen Gemeinschaft oder nach dem Tod des schweizerischen oder ausländischen Ehegatten (Art. 50 AIG);
+- e.[^17] die Verlängerung der Aufenthaltsbewilligung von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA und ihrer Familienangehörigen, die ein Recht auf Verbleib in der Schweiz haben (Anhang I Art. 4 des Abk. vom 21. Juni 1999[^18] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit [FZA]);
+- f.[^19] die Verlängerung der Aufenthaltsbewilligung von Kindern von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA, die in der Schweiz eine Erwerbstätigkeit ausgeübt haben, oder von deren Ehegatten, um hier eine Ausbildung zu beenden (Anhang I Art. 3 Abs. 6 FZA), sowie die Verlängerung der Aufenthaltsbewilligung des Elternteils, der die elterliche Sorge tatsächlich wahrnimmt;
+- g.[^20] ...
 
 ###### Art. 5 Abweichungen von den Zulassungsvoraussetzungen (Art. 30 Abs. 2 AIG)
 
@@ -95,13 +95,13 @@ Dem SEM sind zur Zustimmung zu unterbreiten:
 
 Dem SEM ist die Erteilung folgender Bewilligungen im Hinblick auf einen Familiennachzug von Staatsangehörigen von Nichtmitgliedstaaten der EU oder der EFTA zur Zustimmung zu unterbreiten:
 
-- a.[^20] Aufenthalts- oder Niederlassungsbewilligungen nach Ablauf der Frist für den Familiennachzug nach Artikel 47 AIG und Artikel 73 VZAE;
+- a.[^21] Aufenthalts- oder Niederlassungsbewilligungen nach Ablauf der Frist für den Familiennachzug nach Artikel 47 AIG und Artikel 73 VZAE;
 - b. Aufenthaltsbewilligungen für die Nachkommen von Schweizerinnen und Schweizern oder von deren Ehegatten, die älter als 18 Jahre sind (Art. 42 Abs. 2 AIG);
 - c. Aufenthaltsbewilligungen für die Familienangehörigen von Schweizerinnen und Schweizern sowie von deren Ehegatten in aufsteigender Linie (Art. 42 Abs. 2 AIG);
-- d.[^21] Aufenthaltsbewilligungen für über 21-jährige Nachkommen von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von deren Ehegatten (Anhang I Art. 3 Abs. 1 und 2 Bst. a FZA[^22]);
-- e.[^23] ...
+- d.[^22] Aufenthaltsbewilligungen für über 21-jährige Nachkommen von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von deren Ehegatten (Anhang I Art. 3 Abs. 1 und 2 Bst. a FZA[^23]);
+- e.[^24] ...
 - f. Aufenthaltsbewilligungen für Familienangehörige in aufsteigender Linie von Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA sowie von deren Ehegatten (Art. 3 Abs. 1 und 2 Bst. b von Anhang I FZA);
-- g.[^24] Aufenthaltsbewilligungen für die Eltern von minderjährigen Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA, wenn sie die elterliche Sorge tatsächlich wahrnehmen und über ausreichende finanzielle Mittel verfügen (Anhang I Art. 24 Abs. 1 FZA; umgekehrter Familiennachzug).
+- g.[^25] Aufenthaltsbewilligungen für die Eltern von minderjährigen Staatsangehörigen eines Mitgliedstaats der EU oder der EFTA, wenn sie die elterliche Sorge tatsächlich wahrnehmen und über ausreichende finanzielle Mittel verfügen (Anhang I Art. 24 Abs. 1 FZA; umgekehrter Familiennachzug).
 
 ###### Art. 7 Inkrafttreten
 
@@ -112,22 +112,23 @@ Diese Verordnung tritt am 1. September 2015 in Kraft.
 [^3]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^4]: SR 142.201
 [^5]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
-[^6]: Aufgehoben durch Ziff. I der V des EJPD vom 2. Nov. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 661).
-[^7]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
-[^8]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
-[^9]: Aufgehoben durch Ziff. I der V des EJPD vom 2. Nov. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 661).
-[^10]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
-[^11]: SR 0.101
-[^12]: Eingefügt durch Ziff. I der V des EJPD vom 28. Okt. 2020 (AS 2020 4743). Aufgehoben durch Ziff. I der V des EJPD vom 6. April 2022, mit Wirkung seit 1. Mai 2022 (AS 2022 238).
-[^13]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
-[^14]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^6]: Aufgehoben durch Ziff. I der V des EJPD vom 13. Febr. 2025, mit Wirkung seit 1. April 2025 (AS 2025 123).
+[^7]: Aufgehoben durch Ziff. I der V des EJPD vom 2. Nov. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 661).
+[^8]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^9]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
+[^10]: Aufgehoben durch Ziff. I der V des EJPD vom 2. Nov. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 661).
+[^11]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^12]: SR 0.101
+[^13]: Eingefügt durch Ziff. I der V des EJPD vom 28. Okt. 2020 (AS 2020 4743). Aufgehoben durch Ziff. I der V des EJPD vom 6. April 2022, mit Wirkung seit 1. Mai 2022 (AS 2022 238).
+[^14]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
 [^15]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
-[^16]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
-[^17]: SR 0.142.112.681
-[^18]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
-[^19]: Eingefügt durch Ziff. I der V des EJPD vom 28. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4743).
-[^20]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
-[^21]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
-[^22]: SR 0.142.112.681
-[^23]: Aufgehoben durch Ziff. I der V des EJPD vom 2. Nov. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 661).
-[^24]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^16]: Fassung gemäss Ziff. I der V des EJPD vom 13. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 123).
+[^17]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^18]: SR 0.142.112.681
+[^19]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^20]: Eingefügt durch Ziff. I der V des EJPD vom 28. Okt. 2020 (AS 2020 4743). Aufgehoben durch Ziff. I der V des EJPD vom 13. Febr. 2025, mit Wirkung seit 1. April 2025 (AS 2025 123).
+[^21]: Fassung gemäss Ziff. I der V des EJPD vom 2. Nov. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 661).
+[^22]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
+[^23]: SR 0.142.112.681
+[^24]: Aufgehoben durch Ziff. I der V des EJPD vom 2. Nov. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 661).
+[^25]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
