@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20240101-fr-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20250401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie nucléaire
 
 (LENu)
 
-du 21 mars 2003 (État le 1<sup>er</sup> janvier 2024)
+du 21 mars 2003 (État le 1<sup>er</sup> avril 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -655,7 +655,7 @@ Le requérant dispose du droit d’expropriation pour:
 
 <sup>2</sup> La demande d’autorisation doit être publiée dans les organes officiels des cantons et des communes concernés ainsi que dans la Feuille fédérale, et mise à l’enquête pendant 30 jours.
 
-<sup>3</sup> ...[^22]
+<sup>3</sup> …[^22]
 
 ###### Art. 54[^23]
 
@@ -681,7 +681,7 @@ Lorsqu’il accorde l’autorisation, le département statue également sur les 
 
 <sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^30].[^31]
 
-<sup>2</sup> ...[^32]
+<sup>2</sup> …[^32]
 
 <sup>3</sup> Le président de la commission d’estimation peut autoriser l’envoi en possession anticipé lorsque la décision d’autorisation est exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est applicable.
 
@@ -693,7 +693,7 @@ Lorsqu’il accorde l’autorisation, le département statue également sur les 
 
 <sup>3</sup> La personne qui subit une atteinte au droit de propriété doit adresser ses prétentions en dédommagement par écrit au détenteur du dépôt dans les cinq ans qui suivent la mention définitive au registre foncier (art. 40, al. 3). Si les prétentions sont entièrement ou partiellement contestées, la procédure est régie par la LEx[^33].[^34]
 
-<sup>4</sup> ...[^35]
+<sup>4</sup> …[^35]
 
 <sup>5</sup> Le dédommagement porte un intérêt à compter du moment où l’atteinte au droit de propriété prend effet.
 
@@ -1121,7 +1121,9 @@ Au surplus, la confiscation au sens des art. 97 et 98 est régie par les art. 69
 
 ###### Art. 102 Entraide administrative en Suisse
 
-Les services fédéraux compétents ainsi que les organes de police des cantons et des communes peuvent se transmettre et faire connaître aux autorités de surveillance les informations nécessaires à l’exécution de la présente loi.
+<sup>1</sup> Les services fédéraux compétents ainsi que les organes de police des cantons et des communes peuvent se transmettre et faire connaître aux autorités de surveillance les informations nécessaires à l’exécution de la présente loi.
+
+<sup>2</sup> Si l’IFSN reçoit un signalement concernant une cyberattaque lancée contre une installation nucléaire, elle transmet ce signalement à l’Office fédéral de la cybersécurité si les conditions visées à l’art. 74*d* de la loi du 18 décembre 2020 sur la sécurité de l’information[^76] sont remplies.[^77]
 
 ###### Art. 103 Entraide administrative avec des autorités étrangères
 
@@ -1167,13 +1169,13 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1</sup> Les installations nucléaires en service qui sont soumises à l’autorisation générale en vertu de la présente loi peuvent continuer d’être exploitées sans cette autorisation aussi longtemps qu’aucune modification exigeant la modification de l’autorisation générale prévue à l’art. 65, al. 1, n’y est apportée.
 
-<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^76]
+<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^78]
 
 <sup>2</sup> Les propriétaires des centrales nucléaires en service doivent prouver dans les dix ans que l’évacuation de leurs déchets radioactifs est assurée si le Conseil fédéral ne considère pas que cette preuve a déjà été apportée. Il peut prolonger le délai de cinq ans dans des cas fondés.
 
 <sup>3</sup> L’autorisation d’exploiter une centrale nucléaire existante peut être transférée à un nouvel exploitant sans autorisation générale. Les art. 13, al. 2, 31, al. 3, et 66, al. 2, sont applicables par analogie.
 
-<sup>4</sup> …[^77]
+<sup>4</sup> …[^79]
 
 ###### Art. 107 Référendum et entrée en vigueur
 
@@ -1183,7 +1185,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^78] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^79]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^80] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^81]
 
 Annexe
 
@@ -1195,14 +1197,14 @@ I
 
 Sont abrogés:
 
-- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^80];
-- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^81].
+- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^82];
+- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^83].
 
 II
 
 Les actes législatifs ci-après sont modifiés comme suit:
 
-…[^82]
+…[^84]
 
 [^1]: RS 101
 [^2]: FF 2001 2529
@@ -1279,10 +1281,12 @@ Les actes législatifs ci-après sont modifiés comme suit:
 [^73]: RS 313.0
 [^74]: RS 814.50
 [^75]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^76]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^77]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^78]: O du 10 déc. 2004 (RO 2004 5391).
-[^79]: ACF du 10 nov. 2004.
-[^80]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
-[^81]: [RO 1979 816, 2001 283]
-[^82]: Les mod. peuvent être consultées au RO 2004 4719.
+[^76]: RS 128
+[^77]: Introduit par le ch. II 3 de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1er avr. 2025 (RO 2024 257; 2025 168, 173; FF 2023 84).
+[^78]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^79]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^80]: O du 10 déc. 2004 (RO 2004 5391).
+[^81]: ACF du 10 nov. 2004.
+[^82]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
+[^83]: [RO 1979 816, 2001 283]
+[^84]: Les mod. peuvent être consultées au RO 2004 4719.

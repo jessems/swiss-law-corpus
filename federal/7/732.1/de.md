@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2004-723-20240101-de-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2004-723-20250401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Kernenergiegesetz
 
 (KEG)
 
-vom 21. März 2003 (Stand am 1. Januar 2024)
+vom 21. März 2003 (Stand am 1. April 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1121,7 +1121,9 @@ Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 69�
 
 ###### Art. 102 Amtshilfe in der Schweiz
 
-Die zuständigen Bundesstellen sowie die Polizeiorgane der Kantone und Gemeinden können einander und den Aufsichtsbehörden Daten bekannt geben, soweit dies für den Vollzug dieses Gesetzes notwendig ist.
+<sup>1</sup> Die zuständigen Bundesstellen sowie die Polizeiorgane der Kantone und Gemeinden können einander und den Aufsichtsbehörden Daten bekannt geben, soweit dies für den Vollzug dieses Gesetzes notwendig ist.
+
+<sup>2</sup> Erhält das ENSI eine Meldung zu einem Cyberangriff auf eine Kernanlage, so leitet es diese Meldung dem Bundesamt für Cybersicherheit weiter, sofern der Cyberangriff die Voraussetzungen von Artikel 74*d*des Informationssicherheitsgesetzes vom 18. Dezember 2020[^76] erfüllt.[^77]
 
 ###### Art. 103 Amtshilfe mit ausländischen Behörden
 
@@ -1167,13 +1169,13 @@ Aufhebung und Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>1</sup> In Betrieb stehende, nach diesem Gesetz rahmenbewilligungspflichtige Kernanlagen dürfen ohne entsprechende Bewilligung weiter betrieben werden, so lange keine Änderungen vorgenommen werden, die nach Artikel 65 Absatz 1 eine Änderung der Rahmenbewilligung erfordern.
 
-<sup>1bis</sup> Rahmenbewilligungen für Änderungen bestehender Kernkraftwerke dürfen nicht erteilt werden.[^76]
+<sup>1bis</sup> Rahmenbewilligungen für Änderungen bestehender Kernkraftwerke dürfen nicht erteilt werden.[^78]
 
 <sup>2</sup> Die Eigentümer der bestehenden Kernkraftwerke müssen innert zehn Jahren den Nachweis für die Entsorgung der anfallenden radioaktiven Abfälle erbringen, soweit der Bundesrat den Nachweis nicht bereits als erfüllt beurteilt hat. Der Bundesrat kann die Frist in begründeten Fällen um fünf Jahre verlängern.
 
 <sup>3</sup> Die Betriebsbewilligung für ein bestehendes Kernkraftwerk kann ohne Rahmenbewilligung auf einen neuen Inhaber übertragen werden. Die Artikel 13 Absatz 2, 31 Absatz 3 und 66 Absatz 2 sind sinngemäss anwendbar.
 
-<sup>4</sup> …[^77]
+<sup>4</sup> …[^79]
 
 ###### Art. 107 Referendum und Inkrafttreten
 
@@ -1183,7 +1185,7 @@ Aufhebung und Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 2005[^78] <br>mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 2005[^79].
+Datum des Inkrafttretens: 1. Februar 2005[^80] <br>mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 2005[^81].
 
 Anhang
 
@@ -1195,14 +1197,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Atomgesetz vom 23. Dezember 1959[^80]
-- 2. Bundesbeschluss zum Atomgesetz vom 6. Oktober 1978[^81]
+- 1. Atomgesetz vom 23. Dezember 1959[^82]
+- 2. Bundesbeschluss zum Atomgesetz vom 6. Oktober 1978[^83]
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^82]
+…[^84]
 
 [^1]: SR 101
 [^2]: BBl 2001 2665
@@ -1279,10 +1281,12 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^73]: SR 313.0
 [^74]: SR 814.50
 [^75]: Fassung gemäss Anhang Ziff. II 10 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^76]: Eingefügt durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^77]: Aufgehoben durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^78]: V vom 10. Nov. 2004 (AS 2004 5391).
-[^79]: BRB vom 10. Nov. 2004
-[^80]: [AS 1960 541; 1983 1886 Art. 36 Ziff. 2; 1987 544; 1993 901 Anhang Ziff. 9; 1994 1933 Art. 48 Ziff. 1; 1995 4954; 2002 3673 Art. 17 Ziff. 3; 2004 3503 Anhang Ziff. 4]
-[^81]: [AS 1979 816; 2001 283]
-[^82]: Die Änderungen können unter AS 2004 4719 konsultiert werden
+[^76]: SR 128
+[^77]: Eingefügt durch Ziff. II 3 des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 168, 173; BBl 2023 84).
+[^78]: Eingefügt durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^79]: Aufgehoben durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^80]: V vom 10. Nov. 2004 (AS 2004 5391).
+[^81]: BRB vom 10. Nov. 2004
+[^82]: [AS 1960 541; 1983 1886 Art. 36 Ziff. 2; 1987 544; 1993 901 Anhang Ziff. 9; 1994 1933 Art. 48 Ziff. 1; 1995 4954; 2002 3673 Art. 17 Ziff. 3; 2004 3503 Anhang Ziff. 4]
+[^83]: [AS 1979 816; 2001 283]
+[^84]: Die Änderungen können unter AS 2004 4719 konsultiert werden
