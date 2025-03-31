@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Federal Act of 16 December 2005 on Foreign Nationals (FNA)"
 short: "FNA"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250101-en-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250401/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250401-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Foreign Nationals and Integration
 
 (Foreign Nationals and Integration Act, FNIA)<sup>[^1]</sup>
 
-of 16 December 2005 (Status as of 1 January 2025)
+of 16 December 2005 (Status as of 1 April 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -40,7 +40,7 @@ This Act regulates the entry and exit, residence and family reunification of for
 
 <sup>3</sup> For citizens of member states of the European Free Trade Association (EFTA), their family members, and employees posted to Switzerland by employers resident or with their registered office in these states, this Act applies only to the extent that the Agreement amending the Convention establishing the European Free Trade Association from 21 June 2001[^5] does not contain any different provisions or that this Act provides for more advantageous provisions.
 
-<sup>4</sup> The provisions on the visa procedure and on entry and exit apply only insofar as there are no provisions to the contrary in the Schengen Association Agreements.[^6]
+<sup>4</sup> The provisions on thFe visa procedure and on entry and exit apply only insofar as there are no provisions to the contrary in the Schengen Association Agreements.[^6]
 
 <sup>5</sup> The Schengen Association Agreements are listed in Annex 1 No. 1.[^7]
 
@@ -1203,7 +1203,7 @@ If the court of first instance has issued an expulsion order or return decision 
   detaining the person concerned if:
   - 1.[^202] there are grounds for doing so in terms of Article 75 paragraph 1 letters a, b, c, f, g, h or i,
   - 2.[^203] ...
-  - 3.[^204] specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation to cooperate in accordance with Article 90 of this Act and Article 8 paragraph 1 letter a or paragraph 4 AsylA[^205],
+  - 3.[^204] specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation to cooperate in accordance with Article 90 of this Act and Article 8 paragraph 1 letter a or Article 47 paragraph 1 AsylA[^205],
   - 4. their previous conduct leads to the conclusion that they will refuse to comply with official instructions,
   - 5.[^206] the return decision is issued in a federal centre and enforcement of the removal is imminent.
   - 6.[^207] ...
@@ -2406,7 +2406,7 @@ is liable on conviction to a custodial sentence not exceeding one year or to a m
 
 Any person who:
 
-- a. in Switzerland or abroad, facilitates the unlawful entry or departure or the unlawful period of stay in Switzerland of a foreign national or assists a foreign national to prepare for the same;
+- in Switzerland or abroad, facilitates the unlawful entry or departure or the unlawful period of stay in Switzerland of a foreign national or assists a foreign national to prepare for the same;
 - a<sup>bis</sup>.[^454] from within Switzerland facilitates the unlawful entry or departure or the unlawful period of stay in a Schengen State of a foreign national or assists a foreign national to prepare for the same;
 - b. finds employment for a foreign national in Switzerland without the required permit;
 - c.[^455] facilitates the entry of a foreign national who has left Switzerland or the international transit zone of the airports into the sovereign territory of another state in violation of the entry provisions applicable there or assists that foreign national in preparing for such entry.
@@ -2903,7 +2903,7 @@ The following federal acts are amended as follows:
 [^201]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^202]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^203]: Repealed by Annex No 1 of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^204]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^204]: Amended by No II of the FA of 1 Oct. 2021, in force since 1 April 2025 (AS 2024 189; BBl 2020 9287; 2021 137).
 [^205]: SR 142.31
 [^206]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 [^207]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675).

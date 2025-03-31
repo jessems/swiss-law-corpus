@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI)"
 short: "LEI"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250101-fr-xml-11.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250401-fr-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les étrangers et l’intégration<sup>[^1]</sup>
 
 (LEI)[^2]
 
-du 16 décembre 2005 (État le 1<sup>er</sup> janvier 2025)
+du 16 décembre 2005 (État le 1<sup>er</sup> avril 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -763,7 +763,7 @@ Ont droit à des documents de voyage:
 
 <sup>4</sup> …[^103]
 
-<sup>5</sup> et <sup>6</sup> …[^104]
+<sup>5 et <sup>6</sup></sup> …[^104]
 
 ###### Art. 59a[^105] Puce électronique
 
@@ -1204,7 +1204,7 @@ Après notification d’une décision de première instance de renvoi ou d’exp
   mettre en détention la personne concernée:[^207]
   - 1.[^208] pour les motifs cités à l’art. 75, al. 1, let. a, b, c, f, g, h ou i,
   - 2.[^209] …
-  - 3.[^210] si des éléments concrets font craindre que la personne concernée entend se soustraire au renvoi ou à l’expulsion, en particulier parce qu’elle ne se soumet pas à son obligation de collaborer en vertu de l’art. 90 de la présente loi ou de l’art. 8, al. 1, let. a, ou al. 4, LAsi[^211],
+  - 3.[^210] si des éléments concrets font craindre que la personne concernée entende se soustraire au renvoi ou à l’expulsion, en particulier parce qu’elle ne se soumet pas à son obligation de collaborer en vertu de l’art. 90 de la présente loi ou de l’art. 8, al. 1, let. a, ou art. 47, al. 1, LAsi[^211],
   - 4. si son comportement permet de conclure qu’elle se refuse à obtempérer aux instructions des autorités,
   - 5.[^212] si la décision de renvoi est notifiée dans un centre de la Confédération et que l’exécution du renvoi est imminente.
   - 6.[^213] …
@@ -1449,7 +1449,7 @@ L’admission provisoire visée aux al. 2 et 4 n’est pas ordonnée dans les ca
 
 <sup>2</sup> L’art. 27 LAsi[^269] s’applique par analogie à la répartition des étrangers admis à titre provisoire.
 
-<sup>3</sup> et <sup>4</sup> …[^270]
+<sup>3 et <sup>4</sup></sup> …[^270]
 
 <sup>5</sup> L’étranger admis à titre provisoire peut choisir librement son lieu de résidence sur le territoire du canton où il séjourne ou du canton auquel il a été attribué. Les autorités cantonales peuvent assigner un lieu de résidence ou un logement sur le territoire cantonal à l’étranger admis à titre provisoire qui n’a pas été reconnu comme réfugié et qui touche des prestations d’aide sociale.[^271]
 
@@ -1457,7 +1457,7 @@ L’admission provisoire visée aux al. 2 et 4 n’est pas ordonnée dans les ca
 
 <sup>7</sup> …[^273]
 
-<sup>7bis</sup> et <sup>7ter</sup> …[^274]
+<sup>7bis et <sup>7ter</sup></sup> …[^274]
 
 <sup>8</sup> …[^275]
 
@@ -2907,7 +2907,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^207]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la Directive CE sur le retour (Directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925; FF 2009 8043).
 [^208]: Nouvelle teneur selon le ch. I 2 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
 [^209]: Abrogé par l’annexe ch. 1 de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-[^210]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
+[^210]: Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er avr. 2025 (RO 2024 189; FF 2020 8979; 2021 137).
 [^211]: RS 142.31
 [^212]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 25 sept. 2015, en vigueur depuis le 1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 [^213]: Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la Directive CE sur le retour (Directive 2008/115/CE; RO 2010 5925; FF 2009 8043). Abrogé par l’annexe ch. I 1 de l’AF du 26 sept. 2014 (reprise du R [UE] no 604/2013 établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande de protection internationale), avec effet au 1er juil. 2015 (RO 2015 1841; FF 2014 2587).
