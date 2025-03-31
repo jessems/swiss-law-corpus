@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Lescha federala dals 16 da december 2005 davart las persunas estras (LEst)"
 short: "LEst"
 lang: "rm"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250101-rm-xml-1.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250401/rm/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250401-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart las persunas estras e l’integraziun
 
 (LEI)<sup>[^1]</sup>
 
-dals 16 da december 2005 (versiun dal 1. da schaner 2025)
+dals 16 da december 2005 (versiun dal 1. d’avrigl 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -765,7 +765,7 @@ Il dretg da documents da viadi han persunas estras senza documents da legitimazi
 
 <sup>4</sup> ...[^98]
 
-<sup>5</sup> e <sup>6</sup> ...[^99]
+<sup>5 e <sup>6</sup></sup> ...[^99]
 
 ###### Art. 59a[^100] Chip da datas
 
@@ -1206,7 +1206,7 @@ Sch’ina decisiun da spedida u d’expulsiun d’emprima instanza tenor questa 
   arrestar la persuna pertutgada, sche:
   - 1.[^202] i èn avant maun motivs tenor l’artitgel 75 alinea 1 litera a, b, c, f, g, h u i,
   - 2.[^203] ...
-  - 3.[^204] indizis concrets laschan temair ch’ella veglia mitschar da l’expulsiun, cunzunt perquai ch’ella n’ademplescha betg l’obligaziun da cooperar tenor l’artitgel 90 da questa lescha sco er tenor l’artitgel 8 alinea 1 litera a u alinea 4 LAsil[^205],
+  - 3.[^204] indizis concrets laschan temair ch’ella veglia mitschar da l’expulsiun, cunzunt perquai ch’ella n’ademplescha betg l’obligaziun da cooperar tenor l’artitgel 90 da questa lescha sco er tenor l’artitgel 8 alinea 1 litera a u l’artitgel 47 alinea 1 LAsil[^205],
   - 4. ses cumportament d’enfin ussa lascha concluder ch’ella s’opponia ad ordinaziuns uffizialas,
   - 5.[^206] la decisiun da spedida è vegnida averta en in center da la Confederaziun e l’execuziun da la spedida è previsibla.
   - 6.[^207] ...
@@ -1451,7 +1451,7 @@ L’admissiun provisorica tenor ils alineas 2 e 4 na vegn betg disponida, sche l
 
 <sup>2</sup> Per reparter las persunas ch’èn admessas provisoricamain è applitgabel l’artitgel 27 LAsil[^263] tenor il senn.
 
-<sup>3</sup> e <sup>4</sup> …[^264]
+<sup>3 e <sup>4</sup></sup> …[^264]
 
 <sup>5</sup> Las persunas ch’èn admessas provisoricamain pon tscherner libramain lur lieu da domicil en il territori dal chantun d’enfin ussa u dal chantun assegnà. Las autoritads chantunalas pon attribuir in lieu da domicil u in alloschi entaifer il chantun a las persunas admessas provisoricamain che n’èn betg vegnidas renconuschidas sco fugitivs e che retiran agid social.[^265]
 
@@ -1459,7 +1459,7 @@ L’admissiun provisorica tenor ils alineas 2 e 4 na vegn betg disponida, sche l
 
 <sup>7</sup> …[^267]
 
-<sup>7bis</sup> e <sup>7ter</sup> …[^268]
+<sup>7bis e <sup>7ter</sup></sup> …[^268]
 
 <sup>8</sup> …[^269]
 
@@ -2903,7 +2903,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^201]: Versiun tenor la cifra I 2 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^202]: Versiun tenor la cifra I 2 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^203]: Abolì tras la cifra 1 da l’agiunta da la LF dals 14 da dec. 2012, cun effect dapi il 1. da favr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^204]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. da mars 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^204]: Versiun tenor la cifra II da la LF dal 1. d’oct. 2021, en vigur dapi il 1. d’avr. 2025 (AS 2024 189; BBl 2020 9287; 2021 137).
 [^205]: SR 142.31
 [^206]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. da mars 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 [^207]: Integrà tras l’art. 2 cifra I dal COF dals 18 da zer. 2010 concernent la surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE) (AS 2010 5925; BBl 2009 8881). Abolì tras la cifra I 1 da l’agiunta dal COF dals 26 da sett. 2014 (surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun internaziunala), cun effect dapi il 1. da fan. 2015 (AS 2015 1841; BBl 2014 2675).

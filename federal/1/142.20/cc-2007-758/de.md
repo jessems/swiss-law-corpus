@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 short: "AIG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250101-de-xml-11.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20250401-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Ausländerinnen und Ausländer <br>und über die Integ
 
 (Ausländer- und Integrationsgesetz, AIG)<sup>[^1]</sup>
 
-vom 16. Dezember 2005 (Stand am 1. Januar 2025)
+vom 16. Dezember 2005 (Stand am 1. April 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -763,7 +763,7 @@ Anspruch auf Reisedokumente haben Ausländerinnen und Ausländer, die:
 
 <sup>4</sup> …[^98]
 
-<sup>5</sup> und<sup>6</sup> …[^99]
+<sup>5 und<sup>6</sup></sup> …[^99]
 
 ###### Art. 59a[^100] Datenchip
 
@@ -1204,7 +1204,7 @@ Wurde ein erstinstanzlicher Weg- oder Ausweisungsentscheid eröffnet oder eine e
   in Haft nehmen, wenn:
   - 1.[^202] Gründe nach Artikel 75 Absatz 1 Buchstabe a, b, c, f, g, h oder i vorliegen,
   - 2.[^203] …
-  - 3.[^204] konkrete Anzeichen befürchten lassen, dass sie sich der Ausschaffung entziehen will, insbesondere weil sie der Mitwirkungspflicht nach Artikel 90 dieses Gesetzes sowie Artikel 8 Absatz 1 Buchstabe a oder Absatz 4 AsylG[^205] nicht nachkommt,
+  - 3.[^204] konkrete Anzeichen befürchten lassen, dass sie sich der Ausschaffung entziehen will, insbesondere, weil sie der Mitwirkungspflicht nach Artikel 90 diese Gesetzes sowie Artikel 8 Absatz 1 Buchstabe a oder Artikel 47 Absatz 1 AsylG[^205] nicht nachkommt,
   - 4. ihr bisheriges Verhalten darauf schliessen lässt, dass sie sich behördlichen Anordnungen widersetzt,
   - 5.[^206] der Wegweisungsentscheid in einem Zentrum des Bundes eröffnet wird und der Vollzug der Wegweisung absehbar ist.
   - 6.[^207] …
@@ -1449,7 +1449,7 @@ Die vorläufige Aufnahme nach den Absätzen 2 und 4 wird nicht verfügt, wenn di
 
 <sup>2</sup> Für die Verteilung der vorläufig aufgenommenen Personen ist Artikel 27 AsylG[^263] sinngemäss anwendbar.
 
-<sup>3</sup> und <sup>4</sup> …[^264]
+<sup>3 und <sup>4</sup></sup> …[^264]
 
 <sup>5</sup> Die vorläufig aufgenommenen Personen können ihren Wohnort im Gebiet des bisherigen oder des zugewiesenen Kantons frei wählen. Die kantonalen Behörden können vorläufig aufgenommene Personen, die nicht als Flüchtlinge anerkannt wurden und Sozialhilfe beziehen, innerhalb des Kantons einem Wohnort oder einer Unterkunft zuweisen.[^265]
 
@@ -1457,7 +1457,7 @@ Die vorläufige Aufnahme nach den Absätzen 2 und 4 wird nicht verfügt, wenn di
 
 <sup>7</sup> …[^267]
 
-<sup>7bis</sup> und <sup>7ter</sup> …[^268]
+<sup>7bis und <sup>7ter</sup></sup> …[^268]
 
 <sup>8</sup> …[^269]
 
@@ -2901,7 +2901,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^201]: Fassung gemäss Ziff. I 2 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^202]: Fassung gemäss Ziff. I 2 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^203]: Aufgehoben durch Anhang Ziff. 1 des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^204]: Fassung gemäss Anhang Ziff. 1 des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^204]: Fassung gemäss Ziff. II des BG vom 1. Okt. 2021, in Kraft seit 1. April 2025 (AS 2024 189; BBl 2020 9287; 2021 137).
 [^205]: SR 142.31
 [^206]: Fassung gemäss Anhang Ziff. 1 des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 [^207]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG) (AS 2010 5925; BBl 2009 8881). Aufgehoben durch Anhang Ziff. I 1 des BB vom 26. Sept. 2014 (Übernahme der V[EU] Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), mit Wirkung seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
