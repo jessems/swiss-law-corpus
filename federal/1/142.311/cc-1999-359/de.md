@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2025-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250304/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250304-de-xml.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 4. März 2025)
+vom 11. August 1999 (Stand am 1. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -668,37 +668,71 @@ Personen nach Artikel 102*m* Absatz 3 können zur amtlichen Verbeiständung insb
 
 Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen Vormund, eine Beistandschaft oder Rechtsvertretung, so ist die erstinstanzliche Verfügung der minderjährigen Person sowie der Vertrauensperson zu eröffnen. Die Beschwerdefrist beginnt an dem auf die spätere Eröffnung dieser Verfügung folgenden Tag zu laufen.
 
+# 5a. Kapitel:[^139] Abschluss internationaler Verträge im Zusammenhang mit der Verordnung (EU) 2024/1351
+
+###### Art. 53b
+
+<sup>1</sup>
+
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EU) 2024/1351[^140], sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^141] (RVOG) darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Bestimmungen der Verordnung (EU) 2024/1351 erlassen wurden und Folgendes regeln oder festlegen:
+
+- a. das Standardformblatt für den Austausch relevanter Informationen zwischen den Dublin-Staaten zur Ermittlung von im Hoheitsgebiet eines anderen Dublin-Staates lebenden Familienangehörigen oder Verwandten einer oder eines unbegleiteten Minderjährigen (Art. 23 Abs. 7);
+- b. einheitliche Methoden für Konsultationen und den Informationsaustausch zwischen den Dublin-Staaten zur Bestimmung des zuständigen Dublin-Staats bei unbegleiteten Minderjährigen (Art. 25 Abs. 7);
+- c. einheitliche Methoden für Konsultationen und den Informationsaustausch zwischen den Dublin-Staaten zur Bestimmung des zuständigen Dublin-Staats bei abhängigen Personen (Art. 34 Abs. 4);
+- d. einheitliche Methoden für die Erstellung und Übermittlung von Aufnahmegesuchen (Art. 39 Abs. 3);
+- e. die Erstellung und regelmässige Überprüfung der beiden Verzeichnisse, in denen die sachdienlichen Beweismittel beziehungsweise Indizien zur Festlegung der Zuständigkeit für die Durchführung des Asylverfahrens aufgeführt sind (Art. 40 Abs. 4);
+- f. das Standardformblatt für Antworten auf ein Aufnahmegesuch (Art. 40 Abs. 8);
+- g. einheitliche Methoden für die Erstellung und Übermittlung von Wiederaufnahmemitteilungen (Art. 41 Abs. 5);
+- h. das Muster des Laissez-passer zum Zweck einer Überstellung im Rahmen eines Dublin-Verfahrens (Art. 46 Abs. 1);
+- i. einheitliche Methoden für Konsultationen und den Informationsaustausch zwischen den Dublin-Staaten zum Zweck einer Überstellung im Rahmen eines Dublin-Verfahrens (Art. 46 Abs. 4);
+- j. das Standardformblatt für die Übermittlung der erforderlichen Daten vor einer Überstellung im Rahmen eines Dublin-Verfahrens (Art. 48 Abs. 4);
+- k. das Muster für die gemeinsamen Gesundheitsbescheinigungen (Art. 50 Abs. 1);
+- l. einheitliche Methoden für den Informationsaustausch von Gesundheitsdaten vor der Durchführung einer Überstellung im Rahmen eines Dublin-Verfahrens (Art. 50 Abs. 5);
+- m. gesicherte elektronische Kommunikationskanäle für den Informationsaustausch zwischen den jeweiligen für die Dublin-Verfahren zuständigen Behörden sowie zwischen diesen und der Asylagentur der Europäischen Union (Art. 52 Abs. 4).
+
+<sup>2</sup>
+
+Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission zur Verordnung (EU) 2024/1351, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und sofern die delegierten Rechtsakte gestützt auf die nachfolgend genannten Bestimmungen der Verordnung (EU) 2024/1351 erlassen wurden und Folgendes regeln oder festlegen:
+
+- a. die Ermittlung von Familienangehörigen, Geschwistern oder Verwandten unbegleiteter Minderjähriger (Art. 25 Abs. 6 Bst. a);
+- b. die Kriterien für die Feststellung des Bestehens einer nachgewiesenen familiären Bindung bei unbegleiteten Minderjährigen (Art. 25 Abs. 6 Bst. b);
+- c. die Kriterien zur Bewertung der Fähigkeit eines Verwandten, für eine unbegleitete Minderjährige oder einen unbegleiteten Minderjährigen zu sorgen (Art. 25 Abs. 6 Bst. c);
+- d. die Gesichtspunkte, die bei der Beurteilung eines Abhängigkeitsverhältnisses zu berücksichtigen sind (Art. 34 Abs. 3 Bst. a);
+- e. die Kriterien für die Feststellung des Bestehens einer nachgewiesenen familiären Bindung bei abhängigen Personen (Art. 34 Abs. 3 Bst. b);
+- f. die Kriterien zur Beurteilung der Fähigkeit, für eine abhängige Person zu sorgen (Art. 34 Abs. 3 Bst. c);
+- g. die Gesichtspunkte, die bei der Beurteilung einer längerfristigen Reiseunfähigkeit zu berücksichtigen sind (Art. 34 Abs. 3 Bst. d).
+
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 54 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 1 vom 22. Mai 1991[^139] wird aufgehoben.
+Die Asylverordnung 1 vom 22. Mai 1991[^142] wird aufgehoben.
 
 ###### Art. 55 Übergangsbestimmung
 
 Bis zum Inkrafttreten von Artikel 21 gilt betreffend dieser Bestimmung das bisherige Recht.
 
-###### Art. 55<sup>bis</sup>[^140] Übergangsbestimmung zur Änderung vom 4. September 2013
+###### Art. 55<sup>bis</sup>[^143] Übergangsbestimmung zur Änderung vom 4. September 2013
 
-Für alle Asylgesuche, die vor dem 29. September 2012 bei einer schweizerischen Vertretung im Ausland eingereicht wurden gilt, Artikel 10 in der Fassung vom 12. Dezember 2008[^141].
+Für alle Asylgesuche, die vor dem 29. September 2012 bei einer schweizerischen Vertretung im Ausland eingereicht wurden gilt, Artikel 10 in der Fassung vom 12. Dezember 2008[^144].
 
-###### Art. 55<sup>ter</sup>[^142] Übergangsbestimmung zur Änderung vom 20. September 2019
+###### Art. 55<sup>ter</sup>[^145] Übergangsbestimmung zur Änderung vom 20. September 2019
 
 Ausweise N, die bis zum 30. Juni 2021 ausgestellt werden, haben abweichend von Artikel 30 Absatz 1 eine Gültigkeitsdauer von höchstens sechs Monaten.
 
-###### Art. 56 Inkrafttreten und Geltungsdauer[^143]
+###### Art. 56 Inkrafttreten und Geltungsdauer[^146]
 
 <sup>1</sup> Diese Verordnung tritt mit Ausnahme von Artikel 21 am 1. Oktober 1999 in Kraft.
 
 <sup>2</sup> Artikel 21 tritt am 1. Januar 2000 in Kraft.
 
-<sup>3</sup> Die Geltungsdauer der folgenden, bisher bis zum 28. September 2015[^144] befristeten Artikel wird bis zum 28. September 2019 verlängert: die Artikel 7*a* Absätze 2 und 3, 12 Absatz 2, 16*b*, 16*c*, 17, 18, 19 Absatz 1, 21 Absatz 3, 23 und 55<sup>bis</sup>.[^145]
+<sup>3</sup> Die Geltungsdauer der folgenden, bisher bis zum 28. September 2015[^147] befristeten Artikel wird bis zum 28. September 2019 verlängert: die Artikel 7*a* Absätze 2 und 3, 12 Absatz 2, 16*b*, 16*c*, 17, 18, 19 Absatz 1, 21 Absatz 3, 23 und 55<sup>bis</sup>.[^148]
 
-<sup>4</sup> Die bisher bis zum 28. September 2015 gültige Aufhebung der Artikel 9, 10 und 21 Absatz 2 wird bis zum 28. September 2019 verlängert.[^146]
+<sup>4</sup> Die bisher bis zum 28. September 2015 gültige Aufhebung der Artikel 9, 10 und 21 Absatz 2 wird bis zum 28. September 2019 verlängert.[^149]
 
-# Schlussbestimmung zur Änderung vom 13. Dezember 1999[^147]
+# Schlussbestimmung zur Änderung vom 13. Dezember 1999[^150]
 
-Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt 8,6 Prozent der in den Zentren des Bundes[^148] oder in schweizerischen Flughäfen registrierten Asylsuchenden zugeteilt.
+Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt 8,6 Prozent der in den Zentren des Bundes[^151] oder in schweizerischen Flughäfen registrierten Asylsuchenden zugeteilt.
 
 Anhang 1
 
@@ -708,10 +742,10 @@ Anhang 1
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^149] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^150] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^151] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^152] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^152] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^153] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^154] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^155] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 2
 
@@ -907,17 +941,20 @@ Anhang 3
 [^136]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^137]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^138]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
-[^139]: [AS 1991 1138; 1992 1618; 1995 5043; 1997 2775]
-[^140]: Eingefügt durch Ziff. I der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^141]: AS 2008 5421
-[^142]: Eingefügt durch Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
-[^143]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
-[^144]: AS 2013 3065
-[^145]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
-[^146]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
-[^147]: AS 2000 64
-[^148]: Ausdruck gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^149]: SR 0.142.392.68
-[^150]: SR 0.362.32
-[^151]: SR 0.142.393.141
-[^152]: SR 0.142.395.141
+[^139]: Eingefügt durch Ziff. I der V vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 164).
+[^140]: Verordnung (EU) 2024/1351 des Europäischen Parlaments und des Rates vom 14. Mai 2024 über Asyl- und Migrationsmanagement, zur Änderung der Verordnungen (EU) 2021/1147 und (EU) 2021/1060 und zur Aufhebung der Verordnung (EU) Nr. 604/2013, Fassung gemäss ABl. L, 2024/1351, 22.5.2024.
+[^141]: SR 172.010
+[^142]: [AS 1991 1138; 1992 1618; 1995 5043; 1997 2775]
+[^143]: Eingefügt durch Ziff. I der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^144]: AS 2008 5421
+[^145]: Eingefügt durch Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
+[^146]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
+[^147]: AS 2013 3065
+[^148]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
+[^149]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2049).
+[^150]: AS 2000 64
+[^151]: Ausdruck gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^152]: SR 0.142.392.68
+[^153]: SR 0.362.32
+[^154]: SR 0.142.393.141
+[^155]: SR 0.142.395.141
