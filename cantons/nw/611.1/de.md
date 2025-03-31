@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1324/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht[^1]
 
 (Planungs- und Baugesetz, PBG)
 
-vom 21.05.2014 (Stand 01.01.2025)
+vom 21.05.2014 (Stand 01.04.2025)
 
 Der Landrat von Nidwalden,
 
@@ -1882,7 +1882,7 @@ beschliesst:
 
 <sup>4</sup> Nach Ablauf der Frist darf die Baubewilligungsbehörde Baubewilligungen nur auf Grundstücken erteilen, bei denen die Nutzungsplanung rechtskräftig ist. Ausgenommen sind Baugesuche, für welche das bisherige Recht anwendbar ist. \*
 
-<sup>5</sup> Art. 18 ist für Baugesuche, die vor dem 1. Januar 2025 bei der Baubewilligungsbehörde eingereicht wurden, nicht anwendbar, wenn die öffentliche Auflage des Zonenplans sowie des Bau- und Zonenreglements die Anpassung an dieses Gesetz betrifft. \*
+<sup>5</sup> Art. 18 ist für Baugesuche, die vor dem gemeindeweisen Inkrafttreten bei der Baubewilligungsbehörde eingereicht wurden, nicht anwendbar, wenn die öffentliche Auflage des Zonenplans sowie des Bau- und Zonenreglements die Anpassung an dieses Gesetz betrifft. Dies gilt auch für Baugesuche, die vor dem Inkrafttreten der Änderung vom 18. Dezember 2024 bei der Baubewilligungsbehörde eingereicht und bereits öffentlich aufgelegt wurden. \*
 
 ###### Art. 177a \* ►5. bestehende Sondernutzungspläne◄
 
@@ -2175,6 +2175,7 @@ A 2014, 874, 2227, 2228
 | 29.05.2024 | 01.09.2024 | Art. 122a Abs. 2, 2. | eingefügt | 2024-023 |
 | 29.05.2024 | 01.09.2024 | Art. 177d | eingefügt | 2024-023 |
 | 29.05.2024 | 01.09.2024 | Art. 177e | eingefügt | 2024-023 |
+| 18.12.2024 | 01.04.2025 | Art. 177 Abs. 5 | geändert | 2025-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2286,6 +2287,7 @@ A 2014, 874, 2227, 2228
 | Art. 177 Abs. 3 | 28.09.2022 | 01.01.2023 | geändert | 2022-030 |
 | Art. 177 Abs. 4 | 28.09.2022 | 01.01.2023 | eingefügt | 2022-030 |
 | Art. 177 Abs. 5 | 28.09.2022 | 01.01.2023 | eingefügt | 2022-030 |
+| Art. 177 Abs. 5 | 18.12.2024 | 01.04.2025 | geändert | 2025-018 |
 | Art. 177a | 13.06.2018 | 01.10.2018 | eingefügt | A 2018, 1109, 1623 |
 | Art. 177b | 13.06.2018 | 01.10.2018 | eingefügt | A 2018, 1109, 1623 |
 | Art. 177c | 13.06.2018 | 01.10.2018 | totalrevidiert | A 2018, 1109, 1623 |
