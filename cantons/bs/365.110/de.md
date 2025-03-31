@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.110"
 title: "Verordnung betreffend das Halten von Hunden"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.110/versions/4946/show_as_json"
+version: "2025-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.110/versions/6529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3623"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend das Halten von Hunden
 
 (Hundeverordnung)
 
-Vom 10. Juli 2007 (Stand 1. Juli 2020)
+Vom 10. Juli 2007 (Stand 1. April 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -93,9 +93,41 @@ beschliesst:
 
 – Hündinnen während ihrer Läufigkeit.
 
+# I<sup>bis</sup> Hundehalterausbildung \*
+
+###### § 5a \* Art und Umfang
+
+<sup>1</sup> Das Veterinäramt entscheidet über die Anerkennung von Hundehalterausbildungen. Diese müssen folgende Mindestvoraussetzungen erfüllen:
+
+- a) Die Ausbilderinnen und Ausbilder sind vom Verband Kynologie Ausbildungen Schweiz (VKAS) als Ausbilderinnen und Ausbilder für das Nationale Hundehalter Brevet (NHB) anerkannt.
+- b) Die Halterinnen und Halter erlangen Kenntnisse betreffend die Haltung von Hunden und den Umgang mit ihnen und die praktische Fähigkeit, ihren Hund in Alltagssituationen sicher und kontrolliert zu führen.
+- c) Das Mindestalter der Hunde zu Beginn der Ausbildung beträgt vier Monate.
+- d) Die Mindestdauer der Ausbildung beträgt acht Lektionen.
+- e) Die Halterinnen und Halter erhalten nach dem Besuch der Ausbildung eine Bescheinigung über ihre Teilnahme.
+
+<sup>2</sup> Das Veterinäramt erlässt fachliche Ausführungsvorschriften zum Inhalt der Hundehalterausbildungen. Es publiziert diese sowie eine Liste mit den anerkannten Ausbildungen auf seiner Website.
+
+<sup>3</sup> Das Veterinäramt hat die Qualität der Hundehalterausbildungen regelmässig zu überprüfen; es kann hierfür Kontrollen durchführen und von den Ausbilderinnen und Ausbildern die erforderlichen Unterlagen einverlangen. Es kann Hundehalterausbildungen die Anerkennung entziehen, wenn die Mindestvoraussetzungen nicht oder nicht mehr erfüllt sind.
+
+<sup>4</sup> Das Veterinäramt kann Dritte mit der Anerkennung und Überprüfung der Hundehalterausbildungen beauftragen.
+
+###### § 5b \* Bescheinigung
+
+<sup>1</sup> Die Halterinnen und Halter haben dem Veterinäramt innerhalb eines Jahres nach Erwerb des Hundes eine Bescheinigung über ihre Teilnahme an einer anerkannten Hundehalterausbildung einzureichen.
+
+###### § 5c \* Ausnahmen
+
+<sup>1</sup> Die Ausbildungspflicht gilt nicht für Halterinnen und Halter von:
+
+- a) Diensthunden der Armee, der Polizei oder des Grenzwachtkorps;
+- b) Blindenführhunden und Behindertenhunden;
+- c) Rettungshunden.
+
+<sup>2</sup> Das Veterinäramt kann Halterinnen und Halter bestimmter Hunde in Härtefällen auf begründetes Gesuch hin von der Ausbildungspflicht befreien.
+
 # II. Kennzeichnung und Registrierung der Hunde
 
-###### § 6 Kennzeichnung mit Mikrochip und Registrierungsmarke
+###### § 6 Kennzeichnung mit Mikrochip \*
 
 <sup>1</sup> Alle im Kanton gehaltenen Hunde müssen mit einem Mikrochip gekennzeichnet sein; dieser muss den Bestimmungen der eidg. Tierseuchenverordnung entsprechen und einen individuellen Zahlencode enthalten.
 
@@ -115,9 +147,9 @@ beschliesst:
 - h) Name der kennzeichnenden Tierärztin oder des kennzeichnenden Tierarztes;
 - i) Datum der Kennzeichnung.
 
-<sup>5</sup> Alle im Kanton Basel-Stadt gehaltenen Hunde, die älter als 3 Monate sind, müssen mit einer vom Veterinäramt abgegebenen und am Halsband des Hundes deutlich sichtbar angebrachten Registrierungsmarke gekennzeichnet sein. Diese Marke wird bei der Registrierung des Hundes unentgeltlich abgegeben und gilt solange, als der Hund im Kanton angemeldet ist.
+<sup>5</sup> … \*
 
-<sup>6</sup> Für eine verlorene oder nicht mehr lesbare Registrierungsmarke ist möglichst rasch, spätestens aber innert 10 Tagen seit Feststellen des Umstandes, beim Veterinäramt eine neue zu lösen. Diese ist gebührenpflichtig.
+<sup>6</sup> … \*
 
 ###### § 7 Registrierungsstelle
 
@@ -336,6 +368,13 @@ KB 18.07.2007
 | 05.05.2020 | 01.07.2020 | § 1 Abs. 4 | aufgehoben | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 13 Abs. 2 | geändert | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 31 | aufgehoben | KB 09.05.2020 |
+| 14.01.2025 | 01.04.2025 | Titel I<sup>bis</sup> | eingefügt | KB 18.01.2025 |
+| 14.01.2025 | 01.04.2025 | § 5a | eingefügt | KB 18.01.2025 |
+| 14.01.2025 | 01.04.2025 | § 5b | eingefügt | KB 18.01.2025 |
+| 14.01.2025 | 01.04.2025 | § 5c | eingefügt | KB 18.01.2025 |
+| 14.01.2025 | 01.04.2025 | § 6 | Titel geändert | KB 18.01.2025 |
+| 14.01.2025 | 01.04.2025 | § 6 Abs. 5 | aufgehoben | KB 18.01.2025 |
+| 14.01.2025 | 01.04.2025 | § 6 Abs. 6 | aufgehoben | KB 18.01.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -345,6 +384,13 @@ KB 18.07.2007
 | § 1 Abs. 3 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 | § 1 Abs. 4 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 | § 4 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
+| Titel I<sup>bis</sup> | 14.01.2025 | 01.04.2025 | eingefügt | KB 18.01.2025 |
+| § 5a | 14.01.2025 | 01.04.2025 | eingefügt | KB 18.01.2025 |
+| § 5b | 14.01.2025 | 01.04.2025 | eingefügt | KB 18.01.2025 |
+| § 5c | 14.01.2025 | 01.04.2025 | eingefügt | KB 18.01.2025 |
+| § 6 | 14.01.2025 | 01.04.2025 | Titel geändert | KB 18.01.2025 |
+| § 6 Abs. 5 | 14.01.2025 | 01.04.2025 | aufgehoben | KB 18.01.2025 |
+| § 6 Abs. 6 | 14.01.2025 | 01.04.2025 | aufgehoben | KB 18.01.2025 |
 | § 13 Abs. 2 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 13 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 25 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
