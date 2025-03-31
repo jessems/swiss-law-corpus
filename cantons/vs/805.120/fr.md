@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251267/fr"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les structures de soins de jour
 ou de nuit
-du 18.12.2024 (état 01.01.2025)
+du 18.12.2024 (état 01.04.2025)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -62,7 +62,7 @@ les prestations de soins s’élèvent, par jour, à:
 1
 
 a)
-b)
+b) *
 c) *
 d) *
 e) *
@@ -90,17 +90,17 @@ plus de 220 minutes de soins requis:
 Art. 3
 
 Fr. 17,00
-Fr. 33,00
-Fr. 52,50
-Fr. 72,50
-Fr. 95,00
-Fr. 113,00
-Fr. 133,50
-Fr. 154,00
-Fr. 176,00
-Fr. 197,00
-Fr. 216,50
-Fr. 250,50
+Fr. 33,50
+Fr. 53,00
+Fr. 73,50
+Fr. 96,00
+Fr. 114,50
+Fr. 135,00
+Fr. 155,50
+Fr. 177,50
+Fr. 199,00
+Fr. 219,00
+Fr. 253,00
 
 Contributions résiduelles 2025
 
@@ -109,7 +109,7 @@ des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 1
 
 a)
-b)
+b) *
 c) *
 d) *
 e) *
@@ -137,17 +137,17 @@ de 201 à 220 minutes de soins requis:
 plus de 220 minutes de soins requis:
 
 Fr. 7,40
-Fr. 13,80
-Fr. 23,70
-Fr. 34,10
-Fr. 47,00
-Fr. 55,40
-Fr. 66,30
-Fr. 77,20
-Fr. 89,60
-Fr. 101,00
-Fr. 110,90
-Fr. 135,30
+Fr. 14,30
+Fr. 24,20
+Fr. 35,10
+Fr. 48,00
+Fr. 56,90
+Fr. 67,80
+Fr. 78,70
+Fr. 91,10
+Fr. 103,00
+Fr. 113,40
+Fr. 137,80
 
 805.120
 Art. 4
@@ -185,6 +185,28 @@ Adoption
 26.02.2025
 26.02.2025
 26.02.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
+16.04.2025
 
 4
 
@@ -210,6 +232,28 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
 
 Elément
 Acte législatif
@@ -233,9 +277,53 @@ Art. 3 al. 1, i)
 Art. 3 al. 1, j)
 Art. 3 al. 1, k)
 Art. 3 al. 1, l)
+Art. 2 al. 1, b)
+Art. 2 al. 1, c)
+Art. 2 al. 1, d)
+Art. 2 al. 1, e)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 2 al. 1, j)
+Art. 2 al. 1, k)
+Art. 2 al. 1, l)
+Art. 3 al. 1, b)
+Art. 3 al. 1, c)
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 3 al. 1, f)
+Art. 3 al. 1, g)
+Art. 3 al. 1, h)
+Art. 3 al. 1, i)
+Art. 3 al. 1, j)
+Art. 3 al. 1, k)
+Art. 3 al. 1, l)
 
 Modification
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -279,78 +367,166 @@ RO/AGS 2025-025
 RO/AGS 2025-025
 RO/AGS 2025-025
 RO/AGS 2025-025
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
+RO/AGS 2025-042
 
 805.120
 
 Tableau des modifications par disposition
 Elément
 Acte législatif
+Art. 2 al. 1, b)
+Art. 2 al. 1, c)
 Art. 2 al. 1, c)
 Art. 2 al. 1, d)
+Art. 2 al. 1, d)
+Art. 2 al. 1, e)
 Art. 2 al. 1, e)
 Art. 2 al. 1, f)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
 Art. 2 al. 1, g)
 Art. 2 al. 1, h)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
 Art. 2 al. 1, i)
 Art. 2 al. 1, j)
+Art. 2 al. 1, j)
+Art. 2 al. 1, k)
 Art. 2 al. 1, k)
 Art. 2 al. 1, l)
+Art. 2 al. 1, l)
+Art. 3 al. 1, b)
+Art. 3 al. 1, c)
 Art. 3 al. 1, c)
 Art. 3 al. 1, d)
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
 Art. 3 al. 1, e)
 Art. 3 al. 1, f)
+Art. 3 al. 1, f)
+Art. 3 al. 1, g)
 Art. 3 al. 1, g)
 Art. 3 al. 1, h)
+Art. 3 al. 1, h)
+Art. 3 al. 1, i)
 Art. 3 al. 1, i)
 Art. 3 al. 1, j)
+Art. 3 al. 1, j)
 Art. 3 al. 1, k)
+Art. 3 al. 1, k)
+Art. 3 al. 1, l)
 Art. 3 al. 1, l)
 
 Adoption
 18.12.2024
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 26.02.2025
+16.04.2025
 
 Entrée en vigueur
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 01.01.2025
+01.04.2025
 
 Modification
 première version
@@ -374,28 +550,72 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Source publication
 RO/AGS 2024-145
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 RO/AGS 2025-025
+RO/AGS 2025-042
 
 5
