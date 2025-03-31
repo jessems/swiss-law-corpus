@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3467/show_as_json"
+version: "2025-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les structures de soins de jour ou de nuit
 
-du 18.12.2024 (état 01.01.2025)
+du 18.12.2024 (état 01.04.2025)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -43,7 +43,7 @@ arrête:
 <sup>1</sup> Pour les structures de soins de jour ou de nuit, les coûts facturables pour les prestations de soins s’élèvent, par jour, à:
 
 - a) jusqu’à 20 minutes de soins requis:
-- b) de 21 à 40 minutes de soins requis:
+- b) \* de 21 à 40 minutes de soins requis:
 - c) \* de 41 à 60 minutes de soins requis:
 - d) \* de 61 à 80 minutes de soins requis:
 - e) \* de 81 à 100 minutes de soins requis:
@@ -60,7 +60,7 @@ arrête:
 <sup>1</sup> Pour les structures de soins de jour ou de nuit, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 
 - a) jusqu’à 20 minutes de soins requis:
-- b) de 21 à 40 minutes de soins requis:
+- b) \* de 21 à 40 minutes de soins requis:
 - c) \* de 41 à 60 minutes de soins requis:
 - d) \* de 61 à 80 minutes de soins requis:
 - e) \* de 81 à 100 minutes de soins requis:
@@ -103,29 +103,73 @@ RCV RO/AGS 2024-145
 | 26.02.2025 | 01.01.2025 | Art. 3 al. 1, j) | modifié | RO/AGS 2025-025 |
 | 26.02.2025 | 01.01.2025 | Art. 3 al. 1, k) | modifié | RO/AGS 2025-025 |
 | 26.02.2025 | 01.01.2025 | Art. 3 al. 1, l) | modifié | RO/AGS 2025-025 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, b) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, c) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, d) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, e) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, f) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, g) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, h) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, i) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, j) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, k) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 2 al. 1, l) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, b) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, c) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, d) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, e) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, f) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, g) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, h) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, i) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, j) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, k) | modifié | RO/AGS 2025-042 |
+| 16.04.2025 | 01.04.2025 | Art. 3 al. 1, l) | modifié | RO/AGS 2025-042 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.12.2024 | 01.01.2025 | première version | RO/AGS 2024-145 |
+| Art. 2 al. 1, b) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, c) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, c) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, d) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, d) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, e) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, e) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, f) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, f) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, g) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, g) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, h) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, h) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, i) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, i) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, j) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, j) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, k) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, k) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 2 al. 1, l) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 2 al. 1, l) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
+| Art. 3 al. 1, b) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, c) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, c) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, d) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, d) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, e) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, e) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, f) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, f) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, g) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, g) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, h) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, h) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, i) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, i) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, j) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, j) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, k) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, k) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
 | Art. 3 al. 1, l) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-025 |
+| Art. 3 al. 1, l) | 16.04.2025 | 01.04.2025 | modifié | RO/AGS 2025-042 |
