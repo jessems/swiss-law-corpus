@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2025-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250304/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250304-it-xml.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20250401-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 4 marzo 2025)
+dell’11 agosto 1999 (Stato 1° aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -668,37 +668,71 @@ Le persone di cui all’articolo 102*m* capoverso 3 possono essere ammesse a for
 
 Se il richiedente l’asilo minorenne non accompagnato non dispone di un tutore, un curatore o un rappresentante legale, la decisione di primo grado va notificata al minorenne nonché alla persona di fiducia. Il termine di ricorso inizia a decorrere il giorno seguente all’ultima notifica di tale decisione.
 
+# Capitolo 5a:[^141] Conclusione di trattati internazionali legati al regolamento (UE) 2024/1351
+
+###### Art. 53b
+
+<sup>1</sup>
+
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2024/1351[^142], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^143] sull’organizzazione del Governo e dell’Amministrazione (LOGA), e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2024/1351 e riguardino gli ambiti seguenti:
+
+- a. il formulario uniforme per lo scambio di informazioni pertinenti tra Stati Dublino per l’identificazione dei familiari o parenti di un minore non accompagnato che soggiornano nel territorio di un altro Stato Dublino (art. 23 par. 7);
+- b. metodi uniformi per la consultazione e lo scambio di informazioni tra gli Stati Dublino per la determinazione dello Stato Dublino competente nel caso di minori non accompagnati (art. 25 par. 7);
+- c. metodi uniformi per la consultazione e lo scambio di informazioni tra gli Stati Dublino per la determinazione dello Stato Dublino competente nel caso di persone a carico (art. 34 par. 4);
+- d. metodi uniformi per la preparazione e la presentazione delle richieste di presa in carico (art. 39 par. 3);
+- e. la preparazione e il riesame periodico dei due elenchi nei quali figurano gli elementi di prova e le prove circostanziali per stabilire la competenza per l’esecuzione della procedura d’asilo (art. 40 par. 4);
+- f. un modulo uniforme per le risposte alle richieste di presa in carico (art. 40 par. 8);
+- g. metodi uniformi per la preparazione e la presentazione delle notifiche di ripresa in carico (art. 41 par. 5);
+- h. un modello del lasciapassare per il trasferimento nel quadro di una procedura Dublino (art. 46 par. 1);
+- i. metodi uniformi per la consultazione e lo scambio di informazioni tra gli Stati Dublino in vista del trasferimento nel quadro di una procedura Dublino (art. 46 par. 4);
+- j. un modulo uniforme per il trasferimento dei dati richiesti prima del trasferimento nel quadro di una procedura Dublino (art. 48 par. 4);
+- k. un modello del certificato sanitario comune (art. 50 par. 1);
+- l. metodi uniformi per lo scambio di informazioni relative ai dati sanitari prima del trasferimento nel quadro di una procedura Dublino (art. 50 par. 5);
+- m. linee di comunicazione elettronica sicure per lo scambio di informazioni tra le diverse autorità competenti per la procedura Dublino e tra dette autorità e l’Agenzia per l’asilo dell’Unione europea (art. 52 par. 4).
+
+<sup>2</sup>
+
+Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi al regolamento (UE) 2024/1351, sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e sempreché gli atti delegati siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2024/1351 e riguardino gli ambiti seguenti:
+
+- a. l’identificazione di familiari, fratelli o sorelle o parenti dei minori non accompagnati (art. 25 par. 6 lett. a);
+- b. i criteri per accertare l’esistenza di legami familiari comprovati nel caso di minori non accompagnati (art. 25 par. 6 lett. b);
+- c. i criteri per valutare la capacità di un parente di occuparsi di un minore non accompagnato (art. 25 par. 6 lett. c);
+- d. gli elementi di cui tenere conto per valutare il legame di dipendenza (art. 34 par. 3 lett. a);
+- e. i criteri per accertare l’esistenza di legami familiari comprovati nel caso di persone a carico (art. 34 par. 3 lett. b);
+- f. i criteri per valutare la capacità dell’interessato di occuparsi della persona a carico (art. 34 par. 3 lett. c);
+- g. gli elementi di cui tener conto per valutare l’impossibilità per l’interessato di viaggiare per un periodo di tempo significativo (art. 34 par. 3 lett. d).
+
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 54 Abrogazione del diritto previgente
 
-È abrogata l’ordinanza 1 del 22 maggio 1991[^141] sull’asilo.
+È abrogata l’ordinanza 1 del 22 maggio 1991[^144] sull’asilo.
 
 ###### Art. 55 Disposizione transitoria
 
 Fino all’entrata in vigore dell’articolo 21 è applicabile per questa disposizione il diritto vigente.
 
-###### Art. 55<sup>bis</sup>[^142] Disposizione transitoria della modifica del 4 settembre 2013
+###### Art. 55<sup>bis</sup>[^145] Disposizione transitoria della modifica del 4 settembre 2013
 
-A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero prima del 29 settembre 2012 si applica l’articolo 10 nel tenore del 12 dicembre 2008[^143].
+A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero prima del 29 settembre 2012 si applica l’articolo 10 nel tenore del 12 dicembre 2008[^146].
 
-###### Art. 55<sup>ter</sup>[^144] Disposizione transitoria della modifica del 20 settembre 2019
+###### Art. 55<sup>ter</sup>[^147] Disposizione transitoria della modifica del 20 settembre 2019
 
 In deroga all’articolo 30 capoverso 1, le carte di soggiorno N rilasciate entro il 30 giugno 2021 hanno una durata di validità massima di sei mesi.
 
-###### Art. 56[^145] Entrata in vigore e durata di validità[^146]
+###### Art. 56[^148] Entrata in vigore e durata di validità[^149]
 
 <sup>1</sup> La presente ordinanza entra in vigore, eccettuato l’articolo 21, il 1° ottobre 1999.
 
 <sup>2</sup> L’articolo 21 entra in vigore il 1° gennaio 2000.
 
-<sup>3</sup> La durata di validità dei seguenti articoli, limitata al 28 settembre 2015[^147] secondo il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 7*a* capoversi 2 e 3, 12 capoverso 2, 16*b*, 16*c*, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55<sup>bis</sup>. [^148]
+<sup>3</sup> La durata di validità dei seguenti articoli, limitata al 28 settembre 2015[^150] secondo il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 7*a* capoversi 2 e 3, 12 capoverso 2, 16*b*, 16*c*, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55<sup>bis</sup>. [^151]
 
-<sup>4</sup> L’abrogazione degli articoli 9, 10 e 21 capoverso 2, valida sino al 28 settembre 2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. [^149]
+<sup>4</sup> L’abrogazione degli articoli 9, 10 e 21 capoverso 2, valida sino al 28 settembre 2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. [^152]
 
-# Disposizione finale della modifica del 13 dicembre 1999[^150]
+# Disposizione finale della modifica del 13 dicembre 1999[^153]
 
-Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri della Confederazione[^151] o negli aeroporti svizzeri sono assegnati rispettivamente al Cantone di Ginevra e al Cantone di Vaud.
+Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri della Confederazione[^154] o negli aeroporti svizzeri sono assegnati rispettivamente al Cantone di Ginevra e al Cantone di Vaud.
 
 Allegato 1
 
@@ -708,10 +742,10 @@ Allegato 1
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^152] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^153] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^154] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^155] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^155] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^156] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^157] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^158] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 Allegato 2
 
@@ -799,7 +833,7 @@ Allegato 3
 [^30]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^31]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^32]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^33]: Introdotto dalla cifra I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^33]: Introdotto dalla cifra I n. 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
 [^34]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
 [^35]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
 [^36]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
@@ -907,18 +941,21 @@ Allegato 3
 [^138]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^139]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^140]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^141]: [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-[^142]: Introdotto dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^143]: RU 2008 5421
-[^144]: Introdotto dall’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^145]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^146]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^147]: RU 2013 3065
-[^148]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^149]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^150]: RU 2000 64
-[^151]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^152]: RS 0.142.392.68
-[^153]: RS 0.362.32
-[^154]: RS 0.142.393.141
-[^155]: RS 0.142.395.141
+[^141]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 164).
+[^142]: Regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio, del 14 mag. 2024, sulla gestione dell’asilo e della migrazione, che modifica i regolamenti (UE) 2021/1147 e (UE) 2021/1060 e che abroga il regolamento (UE) n. 604/2013, versione della GU L, 2024/1351, 22.5.2024.
+[^143]: RS 172.010
+[^144]: [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+[^145]: Introdotto dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^146]: RU 2008 5421
+[^147]: Introdotto dall’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^148]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^149]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^150]: RU 2013 3065
+[^151]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^152]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^153]: RU 2000 64
+[^154]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^155]: RS 0.142.392.68
+[^156]: RS 0.362.32
+[^157]: RS 0.142.393.141
+[^158]: RS 0.142.395.141
