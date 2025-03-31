@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Nuclear Energy Act of 21 March 2003 (NEA)"
 short: "NEA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2004-723-20240101-en-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20250401/en/xml/fedlex-data-admin-ch-eli-cc-2004-723-20250401-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Nuclear Energy Act
 
 (NEA)
 
-of 21 March 2003 (Status as of 1 January 2024)
+of 21 March 2003 (Status as of 1 April 2025)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -1133,7 +1133,9 @@ Seizure of goods and assets under Articles 697 and 98 above shall also be subjec
 
 ###### Art. 102 Administrative assistance in Switzerland
 
-The relevant federal authorities and cantonal and communal police may exchange data among themselves and with the supervisory authorities, insofar as this is necessary for the enforcement of this Act.
+<sup>1</sup> The relevant federal authorities and cantonal and communal police may exchange data among themselves and with the supervisory authorities, insofar as this is necessary for the enforcement of this Act.
+
+<sup>2</sup> If ENSI receives a report of a cyberattack on a nuclear installation, it shall forward the report to the National Cyber Security Centre, provided the cyberattack meets the requirements set out in Article 74*d* of the Information Security Act of 18 December 2020[^76].[^77]
 
 ###### Art. 103 International administrative assistance
 
@@ -1179,13 +1181,13 @@ The repeal and amendment of current legislation is regulated in the Annex.
 
 <sup>1</sup> Nuclear installations that require a general licence in accordance with the provisions of this Act, and which are already in operation, may continue to be operated without the corresponding licence as long as no changes are made that require an amendment of the general licence in accordance with Article 65 paragraph 1.
 
-<sup>1bis</sup> The granting of general licences for modifications to existing nuclear power plants is prohibited.[^76]
+<sup>1bis</sup> The granting of general licences for modifications to existing nuclear power plants is prohibited.[^78]
 
 <sup>2</sup> Owners of existing nuclear power plants are required to demonstrate within a period of ten years that arrangements for the management of radioactive waste arising from these plants is assured, if the Federal Council does not already deem this assurance to have been provided. The Federal Council may extend this deadline by five years in justified circumstances.
 
 <sup>3</sup> An operating licence for an existing nuclear power plant may be transferred to a new owner without a general licence. Article 13 paragraph 2, Article 31 paragraph 3 and Article 66 paragraph 2 apply analogously.
 
-<sup>4</sup> …[^77]
+<sup>4</sup> …[^79]
 
 ###### Art. 107 Referendum and commencement
 
@@ -1195,7 +1197,7 @@ The repeal and amendment of current legislation is regulated in the Annex.
 
 <sup>3</sup> The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 February 2005[^78]<br>with the exception of Number II/6 of the Annex: 1 January 2005[^79].
+Commencement date: 1 February 2005[^80]<br>with the exception of Number II/6 of the Annex: 1 January 2005[^81].
 
 Annex
 
@@ -1207,14 +1209,14 @@ I
 
 The following shall be repealed:
 
-- 1. Atomic Energy Act of 23 December 1959[^80]
-- 2. Federal Decree of 6 October 1978[^81] on the Atomic Energy Act
+- 1. Atomic Energy Act of 23 December 1959[^82]
+- 2. Federal Decree of 6 October 1978[^83] on the Atomic Energy Act
 
 II
 
 The following Acts shall be amended as indicated:
 
-...[^82]
+...[^84]
 
 [^1]: SR 101
 [^2]: BBl 2001 2665
@@ -1291,10 +1293,12 @@ The following Acts shall be amended as indicated:
 [^73]: SR 313.0
 [^74]: SR 814.50
 [^75]: Amended by Annex No II 10 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^76]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^77]: Repealed by Annex No II 7 of the Energy Act of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^78]: O of 10 Nov. 2004 (AS 2004 5391).
-[^79]: FCD of 10 Nov. 2004.
-[^80]: [AS 1960 541, 1983 1886 Art. 36 No 2, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4]
-[^81]: [AS 1979 816, 2001 283]
-[^82]: The amendments may be consulted under AS 2004 4719.
+[^76]: SR 128
+[^77]: Inserted by No II 3 of the FA of 29 Sept. 2023 (Introduction of a Reporting Obligation for Cyberattacks on Critical Infrastructure), in force since 1 April 2025 (AS 2024 257; 2025 168, 173; BBl 2023 84).
+[^78]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^79]: Repealed by Annex No II 7 of the Energy Act of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^80]: O of 10 Nov. 2004 (AS 2004 5391).
+[^81]: FCD of 10 Nov. 2004.
+[^82]: [AS 1960 541, 1983 1886 Art. 36 No 2, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4]
+[^83]: [AS 1979 816, 2001 283]
+[^84]: The amendments may be consulted under AS 2004 4719.
