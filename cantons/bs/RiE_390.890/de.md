@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 390.890"
 title: "Reglement über die Bestattungen in der Gemeinde Riehen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/240918/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4973"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 390.890
 
 Reglement über die Bestattungen in der Gemeinde Riehen
 (Bestattungsreglement)
-Vom 6. Juli 2021 (Stand 1. August 2021)
+Vom 6. Juli 2021 (Stand 1. April 2025)
 Der Gemeinderat Riehen,
 gestützt auf §§ 8 und 33 des Bestattungsgesetzes (BestG) vom 11. März 2020 1) und § 24 Abs. 3
 lit. e der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 2),
@@ -59,17 +59,8 @@ im Kanton Basel-Stadt sind, haben einen Anspruch nach Abs. 1 für ihre totgebore
 Art. 9 der Zivilstandsverordnung (ZStV) vom 28. April 2004 oder für ihre fehlgeborenen Kinder ge mäss Art. 9a ZStV, wenn die Fehlgeburt von ihnen beim Zivilstandsamt gemeldet wurde und dieses
 eine entsprechende Bestätigung ausgestellt hat.
 3
-Der Umfang der unentgeltlichen Leistungen richtet sich sinngemäss nach § 5 des Bestattungsgesetzes
-und dem Leistungskatalog im Gebührentarif gemäss Anhang 1.
-1
-
-§ 4
-
-Entgeltliche Bestattungen
-
-Bürgerinnen und Bürger von Riehen, welche im Zeitpunkt ihres Todes ihren Wohnsitz ausserhalb des
-Kantons und Angehörige mit Wohnsitz in Riehen haben, können auf Gesuch und gegen eine Gebühr
-auf dem Gottesacker Riehen bestattet werden.
+Der Umfang der unentgeltlichen Leistungen ergibt sich aus § 5 des Bestattungsgesetzes, den Grabarten gemäss § 6 Abs. 1 dieses Reglements und dem Leistungskatalog im Gebührentarif gemäss Anhang
+1. *
 1
 
 1)
@@ -82,11 +73,19 @@ RiE 111.100
 
 Bestattungsreglement
 
+§ 4
+
 RiE 390.890
 
+Entgeltliche Bestattungen
+
+Bürgerinnen und Bürger von Riehen, welche im Zeitpunkt ihres Todes ihren Wohnsitz ausserhalb des
+Kantons und Angehörige mit Wohnsitz in Riehen haben, können auf Gesuch im Umfang von
+§ 5 Abs. 1 und § 6 Abs. 2 sowie gegen eine Gebühr gemäss Anhang 1 auf dem Gottesacker Riehen bestattet werden. *
+2
 Dies gilt auch für alle übrigen Personen, wenn nachgewiesen wird, dass nahe Verwandte in Riehen
 wohnen oder eine enge Beziehung der verstorbenen Person zu Riehen bestand.
-2
+1
 
 § 5
 1
@@ -108,40 +107,72 @@ Die Beisetzung von Urnen und der offenen Asche ausserhalb des Gottesackers Riehe
 § 6
 1
 
-Es bestehen folgende Grabarten:
+Grabarten
+
+Es bestehen folgende Grabarten für die unentgeltliche Bestattung: *
 a)
 Reihengräber für Sargbeisetzung;
 b)
 Reihengräber für Urnenbeisetzung;
 c)
 Gemeinschaftsgrab für Aschenbeisetzungen;
-d)
-Familiengräber für Urnen- und Sargbeisetzungen.
+d) *
+Urnennischenwand für Urnenbeisetzung;
+e) *
+Kinderreihengrab für Urnen- oder Sargbeisetzung.
+
+Für die entgeltlichen Bestattungen stehen neben den Grabarten gemäss Abs. 1 auch Familiengräber
+für Urnen- und Sargbeisetzungen zur Verfügung. *
+2
 
 § 7
 1
-
-Grabarten
 
 Art, Grösse und Belegung
 
 Die Art, die Grösse und der Umfang der Belegungen der Grabarten werden in Anhang 2 geregelt.
 
 III. Ruhezeit, Grabaufhebung, Grabräumung
+1. Reihen- und Familiengräber *
 § 8
 
-Ruhezeit
+Ruhezeit der Reihengräber *
 
-Die gewährleistete Ruhezeit der Reihengräber beträgt 20 Jahre.
-Nach Ablauf der Ruhezeit können Reihengräber gemäss § 10 abgeräumt und erneut verwendet werden.
+Die gewährleistete Ruhezeit der Reihengräber beträgt 20 Jahre. Die Ruhezeit kann nicht verlängert
+werden. *
+2
+Die maximale Ruhezeit eines Urnenreihengrabfelds beginnt mit der Beisetzung der ersten Urne im
+letzten Urnenreihengrab, diejenige eines Grabfelds für Sargbeisetzungen mit der Beisetzung des letzten Sargs. *
 3
+In einem bereits belegten Urnenreihengrab kann maximal eine zusätzliche Urne beigesetzt werden,
+wenn die Ruhezeit mindestens zehn Jahre dauert und die Angehörigen ihre Zustimmung zur Beschränkung der Ruhezeit der zusätzlichen Urne unterschriftlich bestätigen. *
+4
+Durch die zusätzliche Urnenbeisetzung wird die Ruhezeit des bereits belegten Urnenreihengrabs
+nicht verlängert. *
+5
+Nach Ablauf der maximalen Ruhezeit können Reihengrabfelder gemäss § 10 abgeräumt und erneut
+verwendet werden. *
+1
+
+2
+
+Bestattungsreglement
+
+§ 8a *
+
+RiE 390.890
+
+Ruhezeit der Familiengräber
+
 Familiengräber werden auf eine Dauer von 40 Jahren abgegeben. Eine angemessene Verlängerung
 des Nutzungsrechts gegen Gebühr erfolgt, wenn die Ruhezeit von 20 Jahren ab der letzten Bestattung
-im Familiengrab noch nicht abgelaufen ist. Nach Ablauf der letzten Ruhezeit kann das Benützungsrecht auf Antrag der Angehörigen und gegen Gebühr um 10 Jahre verlängert werden.
-4
+im Familiengrab noch nicht abgelaufen ist.
+2
+Nach Ablauf der letzten Ruhezeit kann das Benützungsrecht auf Antrag der Angehörigen und gegen
+Gebühr um 10 Jahre verlängert werden.
+3
 Wurde ein Familiengrab vor 1973 auf Friedhofdauer erworben, bleiben vorbestandene Rechte vorbehalten.
 1
-2
 
 § 9
 
@@ -164,18 +195,11 @@ Wird ein Reihengrabfeld ganz oder teilweise nach Ablauf der Ruhezeit oder aus an
 Nach Ablauf der gesetzten Frist werden die Grabfelder geräumt. Beigesetzte Leichen und Urnen aus
 sich auflösendem Material verbleiben nach Ablauf der Ruhezeit in der Regel am Ort; andere Urnen
 können ausgegraben werden.
-1
-
-2
-
-Bestattungsreglement
-
-RiE 390.890
-
+3
 Über Gegenstände, welche von den Angehörigen nicht abgeholt werden, wird frei verfügt. Nicht abgeholte Asche wird auf dem abgeräumten Grabfeld beigesetzt.
 4
 Ein Familiengrab auf Friedhofdauer kann nach Ablauf der Ruhezeit zurückgegeben werden. In diesem Fall erfolgt keine Rückvergütung der bezahlten Gebühren. Es wird kostenlos geräumt.
-3
+1
 
 § 11
 
@@ -212,12 +236,56 @@ Die Aufbewahrung der Urne oder die nachträgliche Beisetzung der Urne oder der o
 richten sich nach § 14 des Bestattungsgesetzes.
 1
 
-IV. Gebühren, Grabmäler, Grabzeichen
+3
+
+Bestattungsreglement
+
+RiE 390.890
+
+2. Urnennischenwand *
+§ 13a *
+
+Ruhezeit in der Urnennischenwand
+
+Die gewährleistete Ruhezeit einer Urnennische beträgt 20 Jahre. Die Ruhezeit kann nicht verlängert
+werden.
+2
+Die maximale Ruhezeit einer Vorder- bzw. Rückseite einer Urnennischenwand beginnt mit der Beisetzung der ersten Urne in der letzten Urnennische der Vorder- bzw. Rückseite einer Urnennischenwand.
+3
+Auf Wunsch der Hinterbliebenen kann ein Urnennischengrab vorzeitig aufgehoben und die Urne entnommen werden. Die Übergabe der Urne erfolgt gemäss § 13.
+4
+Der Gemeinderat kann bei Raummangel die Ruhezeit auch für Urnennischenwände gemäss § 9 abkürzen.
+1
+
+§ 13b *
+
+Zusätzliche Urnenbeisetzung
+
+In einem bereits belegten Urnennischengrab kann maximal eine zusätzliche Urne beigesetzt werden,
+wenn die Ruhezeit mindestens zehn Jahre dauert und die Angehörigen ihre Zustimmung zur Beschränkung der Ruhezeit der zusätzlichen Urne unterschriftlich bestätigen.
+2
+Durch die zusätzliche Urnenbeisetzung wird die Ruheizeit der bereits belegten Urnennische nicht
+verlängert.
+1
+
+§ 13c *
+
+Räumung der Urnennischenwand
+
+Nach Ablauf der Ruhezeit der letzten Urnennische in einer Vorder- bzw. Rückseite einer Urnennis chenwand, kann die entsprechende Seite geräumt und erneut verwendet werden.
+2
+Die Räumung der Urnennischenwand wird spätestens drei Monate vorher publiziert.
+3
+Nach Ablauf der gesetzten Frist werden die beigesetzten Urnen entfernt und den Hinterbliebenen gemäss § 13 übergeben.
+1
+
+IV. Gebühren, Grabmäler, Grabzeichen und Urnennischen *
 § 14
 
-Gebühren für Bestattungen und Grabbesorgungen
+Gebühren *
 
-Die Gebühren für die Bestattungen und Grabbesorgungen auf dem Gottesacker Riehen sind in Anhang 1 festgelegt.
+Die Gebühren für die entgeltliche Grabbelegung und Bestattung sowie für die Grabzeichen und den
+Grabunterhalt auf dem Gottesacker Riehen sind in Anhang 1 festgelegt. *
 1
 
 § 15
@@ -252,7 +320,7 @@ b)
 liegende Grabmäler.
 1
 
-3
+4
 
 Bestattungsreglement
 
@@ -289,6 +357,24 @@ Fundierung und Unterhalt
 Die Grabmäler sind fachgerecht zu fundieren.
 Die Angehörigen sind für den fachgerechten Unterhalt des Grabmals zuständig.
 
+§ 18a *
+
+Urnennischen
+
+Es dürfen nur die im Anhang 4 aufgeführten Urnen für eine Bestattung in der Urnennischenwand verwendet werden.
+2
+Die Urnennischen werden nach der Beisetzung der Urne mit einer Abdeckplatte geschlossen. Die
+Abdeckplatten müssen die Bedingungen gemäss Anhang 4 erfüllen.
+3
+Die definitive Beschriftung der Abdeckplatte ist Sache der Angehörigen gemäss den Vorgaben von
+Anhang 4.
+4
+Das Schliessen der Urnennische erfolgt durch die zuständigen Mitarbeitenden des Gottesackers Riehen.
+5
+Es dürfen weder Konstruktionen für das Anbringen von Blumen, Kerzen usw. an den Abdeckplatten
+oder Urnenwänden angebracht, noch individuelle Bepflanzungen vorgenommen werden.
+1
+
 V. Grabbepflanzung, Grabschmuck
 § 19
 
@@ -296,6 +382,9 @@ Grabbepflanzung und Grabunterhalt
 
 Das Anpflanzen der Gräber und ihr gärtnerischer Unterhalt ist Sache der Angehörigen. Sie können
 diese Arbeiten selber vornehmen, private Unternehmen oder die Gemeindegärtnerei damit beauftragen.
+2
+Dauergrabschmuck aus Metall, Glas oder Kunststoff ist nicht zulässig. Er kann von der Leitung des
+Gottesacker Riehen entfernt werden. *
 1
 
 § 20
@@ -307,10 +396,17 @@ seitlichen Einfassungsplatten zur Verfügung.
 2
 Pflanzen dürfen auf Reihengräbern die Höhe von 110 cm bzw. auf Familiengräbern die Höhe von
 150 cm nicht überschreiten. In der Breite dürfen sie die Begrenzung der Grabfläche nicht überschreiten.
-3
-Die Leitung des Gottesackers Riehen ist befugt, Pflanzen, welche den Vorschriften nicht entsprechen
-oder über die Grabfläche hinauswachsen, entschädigungslos zu entfernen oder zurückzuschneiden.
 1
+
+5
+
+Bestattungsreglement
+
+RiE 390.890
+
+Die Leitung des Gottesackers Riehen ist befugt, verdorbenen Grabschmuck und Pflanzen, welche den
+Vorschriften nicht entsprechen oder über die Grabfläche hinauswachsen, entschädigungslos zu entfernen oder zurückzuschneiden. *
+3
 
 VI. Vollzug
 § 21
@@ -331,13 +427,7 @@ ihre Anordnungen nicht befolgt werden.
 Bei wiederholten Verstössen gegen die Bestimmungen dieses Reglements durch einen Gewerbebetrieb kann die Leitung Gemeindegärtnerei die betreffende Mitarbeiterin oder den betreffenden Mitar beiter zeitweise von der gewerblichen Tätigkeit auf dem Gottesacker Riehen ausschliessen.
 3
 
-4
-
-Bestattungsreglement
-
 § 22
-
-RiE 390.890
 
 Haftung
 
@@ -349,7 +439,7 @@ Schlussbestimmung
 Dieses Reglement ist zu publizieren; es tritt am 1. August 2021 in Kraft. Auf den gleichen Zeitpunkt
 wird das Reglement über die Bestattungen vom 15. April 1997 aufgehoben.
 
-5
+6
 
 RiE 390.890
 
@@ -376,7 +466,277 @@ Erstfassung
 
 KB 10.07.2021
 
-6
+18.03.2025
+
+01.04.2025
+
+§ 3 Abs. 3
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 4 Abs. 1
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 6 Abs. 1
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 6 Abs. 1, lit. d)
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 6 Abs. 1, lit. e)
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 6 Abs. 2
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+Titel 1.
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§8
+
+Titel geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 8 Abs. 1
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 8 Abs. 2
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 8 Abs. 3
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 8 Abs. 4
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 8 Abs. 5
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 8a
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+Titel 2.
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 13a
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 13b
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 13c
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+Titel IV.
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 14
+
+Titel geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 14 Abs. 1
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 18a
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 19 Abs. 2
+
+eingefügt
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+§ 20 Abs. 3
+
+geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+Anhang 01
+
+Name und Inhalt geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+Anhang 02
+
+Inhalt geändert
+
+KB 22.03.2025
+
+18.03.2025
+
+01.04.2025
+
+Anhang 04
+
+eingefügt
+
+KB 22.03.2025
+
+7
 
 RiE 390.890
 
@@ -403,31 +763,313 @@ Erstfassung
 
 KB 10.07.2021
 
-7
+§ 3 Abs. 3
 
-Reglement über die Bestattungen
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 4 Abs. 1
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 6 Abs. 1
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 6 Abs. 1, lit. d)
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 6 Abs. 1, lit. e)
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 6 Abs. 2
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+Titel 1.
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§8
+
+18.03.2025
+
+01.04.2025
+
+Titel geändert
+
+KB 22.03.2025
+
+§ 8 Abs. 1
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 8 Abs. 2
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 8 Abs. 3
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 8 Abs. 4
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 8 Abs. 5
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 8a
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+Titel 2.
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 13a
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 13b
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 13c
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+Titel IV.
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 14
+
+18.03.2025
+
+01.04.2025
+
+Titel geändert
+
+KB 22.03.2025
+
+§ 14 Abs. 1
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+§ 18a
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 19 Abs. 2
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+§ 20 Abs. 3
+
+18.03.2025
+
+01.04.2025
+
+geändert
+
+KB 22.03.2025
+
+Anhang 01
+
+18.03.2025
+
+01.04.2025
+
+Name und Inhalt geändert
+
+KB 22.03.2025
+
+Anhang 02
+
+18.03.2025
+
+01.04.2025
+
+Inhalt geändert
+
+KB 22.03.2025
+
+Anhang 04
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+KB 22.03.2025
+
+8
+
+Bestattungsreglement
 
 Anhang 1 RiE 390.890
 
-Anhang 1: Gebührentarif für Bestattungen auf dem Gottesacker Riehen 1)
+Anhang 1: Gebührentarif für Bestattungen auf dem Gottesacker Riehen 1) 2)
 Reihengräber
 Erdbestattungsreihengrab *)
 
 CHF
 
-1‘900.00
+1’900.00
 
 Kinderreihengrab *)
 
 CHF
 
-1‘110.00
+1’110.00
 
 Urnenreihengrab *)
 
 CHF
 
-1‘110.00
+1’110.00
+
+Urnennische, Belegung *)
+
+CHF
+
+1’100.00
+
+Abdeckplatte
+
+CHF
+
+195.00
 
 CHF
 
@@ -445,6 +1087,8 @@ CHF
 
 35.00
 
+Urnennischen
+
 Gemeinschaftsgrab
 Aschenbeisetzung im Gemeinschaftsgrab *)
 Einmeisseln des Namens auf der Abdeckplatte (fakultativ)
@@ -459,55 +1103,92 @@ Verlängerung pro Jahr:
 2,5 % der folgenden Preise
 
 Unausgemauerte Familiengräber inkl. Grabsteinfundament
-- Kategorie 1 2)
+- Kategorie 1 3)
 
 CHF
 
-7‘260.00
+7’260.00
 
 - Kategorie 2
 
 CHF
 
-10‘025.00
+10’025.00
 
 - Kategorie 3
 
 CHF
 
-12‘875.00
+12’875.00
 
 - Kategorie 1
 
 CHF
 
-10‘130.00
+10’130.00
 
 - Kategorie 2
 
 CHF
 
-11‘820.00
+11’820.00
 
 - Kategorie 3
 
 CHF
 
-18‘675.00
+18’675.00
 
 - Kategorie 1
 
 CHF
 
-5‘645.00
+5’645.00
 
 - Kategorie 2
 
 CHF
 
-7‘810.00
+7’810.00
 
-Aufbahrung der verstorbenen Person in einem gekühlten Aufbahrungsraum *) pro Tag
+Ausgemauerte Familiengräber
+
+Urnenfamiliengrab
+
+1)
+
+Die mit *) bezeichneten Leistungen der Gemeinde Riehen werden im Rahmen der «unentgeltlichen Bestattung» gemäss Bestattungsreglement unentgeltlich erbracht.
+2)
+Fassung vom 18. März 2025, in Kraft seit dem 1. April 2025 (KB 22.03.2025)
+3)
+Die Kategorien sind im Anhang 2 festgelegt.
+
+1
+
+Bestattungsreglement
+
+Anhang 1 RiE 390.890
+
+Inschrift Gemeinschaftsgrab
+Name, pro Buchstabe
+
+CHF
+
+35.00
+
+Inschrift / Verzierung der Abdeckplatte Urnennische im Auftrag der Hinterbliebenen
+Name, pro Buchstabe
+
+CHF
+
+35.00
+
+CHF
+
+130.00
+
+Aufbahrung der verstorbenen Person in einem gekühlten
+Aufbahrungsraum *) pro Tag
 
 CHF
 
@@ -525,25 +1206,6 @@ CHF
 
 205.00
 
-Ausgemauerte Familiengräber
-
-Urnenfamiliengrab
-
-Abdankungen, Beisetzungen, Bestattungen
-
-1) Die mit *) bezeichneten Leistungen der Gemeinde Riehen werden im Rahmen der «unentgeltlichen Bestattung» gemäss § 3 Bestattungsreglement
-2)
-
-unentgeltlich erbracht.
-Die Kategorien sind im Anhang 2 festgelegt.
-
-1
-
-Anhang 1 RiE 390.890
-
-Reglement über die Bestattungen
-
-Grabarbeiten für die Erdbestattung der Leiche
 - Reihengrab *)
 
 CHF
@@ -554,11 +1216,19 @@ CHF
 
 CHF
 
-1‘215.00
+1’215.00
+
+Grabarbeiten für die Beisetzung einer Urne *)
 
 CHF
 
 165.00
+
+Vor- und Nachbereitung für Beisetzung in der Urnennischenwand
+
+CHF
+
+210.00
 
 - Absenkung in Abwesenheit der Trauergemeinde *)
 
@@ -588,7 +1258,15 @@ CHF
 
 90.00
 
-Grabarbeiten für die Beisetzung einer Urne *)
+Verzierung gemäss Angebot Steinmetzfirma
+
+Urnenentnahme
+Urnenentnahme aus Urnennische
+
+Abdankungen, Beisetzungen, Bestattungen alle Grabarten
+
+Grabarbeiten für die Erdbestattung der Leiche
+
 Überführung des Sarges vom Friedhofgebäude bis zum Grab und
 
 Beisetzung der Urne
@@ -622,8 +1300,15 @@ CHF
 
 Grabbesorgungen
 
+2
+
+Anhang 1 RiE 390.890
+
+Bestattungsreglement
+
 Saisonanpflanzungen
-Die Saisonanpflanzungen umfassen eine Frühlings-, Sommer- und Herbstbepflanzung sowie das Abdecken der Wechselflorafläche mit Tannästen im Winter.
+Die Saisonanpflanzungen umfassen eine Frühlings-, Sommer- und Herbstbepflanzung sowie das
+Abdecken der Wechselflorafläche mit Tannästen im Winter.
 Erdbestattungsreihengrab
 
 CHF
@@ -696,14 +1381,10 @@ Familiengrab ausgemauert
 
 Urnenfamiliengrab
 
-2
-
-Anhang 1 RiE 390.890
-
-Reglement über die Bestattungen
-
-Unterhalt
-Der Unterhalt umfasst das Jäten, Düngen und Auslauben der ganzen Grabfläche, den Rück- und Formschnitt der Bepflanzung, den Pflanzenschutz nach IP-Richtlinien sowie das Abräumen verblühter Gestecke und Pflanzenschalen.
+Unterhalt Reihen- und Familiengräber
+Der Unterhalt umfasst das Jäten, Düngen und Auslauben der ganzen Grabfläche, den Rück- und
+Formschnitt der Bepflanzung, den Pflanzenschutz nach IP-Richtlinien sowie das Abräumen
+verblühter Gestecke und Pflanzenschalen.
 Erdbestattungsreihengrab
 
 CHF
@@ -770,26 +1451,42 @@ CHF
 
 165.00
 
+CHF
+
+2’000.00
+
 Familiengrab unausgemauert
 
 Familiengrab ausgemauert
 
 Urnenfamiliengrab
 
-Weitere Leistungen
-Die Gemeindegärtnerei kann weitere Aufträge übernehmen. Diese werden nach dem effektiven Aufwand in Rechnung gestellt.
+Urnennischenwand
+Unterhaltskosten Urnennische (Ruhezeit)
 
 3
 
+Bestattungsreglement
+
+Anhang 1 RiE 390.890
+
+Weitere Leistungen
+Die Gemeindegärtnerei kann weitere Aufträge übernehmen. Diese werden nach dem effektiven
+Aufwand in Rechnung gestellt.
+
+4
+
 Anhang 2 RiE 390.890
 
-Reglement über die Bestattungen
+Bestattungsreglement
 
-Anhang 2: Grabbelegungen
-Maximale Belegung
+Anhang 2: Grabbelegungen 1)
+
 Grab
 
 Kategorie
+
+Maximale Belegung
 Erdbestattung
 
 Urnenbeisetzung
@@ -798,7 +1495,7 @@ Urnenreihengrab
 
 -
 
-3
+2
 
 Kinderreihengrab
 
@@ -811,6 +1508,12 @@ Erdbestattungsreihengrab
 1
 
 3
+
+Urnennischenwand
+
+-
+
+2
 
 Kategorie 1
 
@@ -865,6 +1568,8 @@ Familiengrab unausgemauert
 Familiengrab ausgemauert
 
 Urnenfamiliengrab
+
+1) Fassung vom 18. März 2025, in Kraft seit 1. April 2025 (KB 22.03.2025)
 
 1
 
@@ -1009,3 +1714,42 @@ C. Fundierung der Grabmäler
 2. Stehende Grabmäler müssen mindestens 10 cm in die Erde reichen.
 
 2
+
+Bestattungsreglement
+
+Anhang 4 RiE 390.890
+
+Anhang 4: Urnennischenwand, Material und Gestaltung 1)
+
+1. Zulässige Materialien für die Urnen sind:
+a) Ton;
+b) Stein;
+c) Metall;
+d) Keramik.
+2. Für die Urnen sind folgende Materialien nicht zugelassen:
+a) Holz;
+b) Zellulose;
+c) Filz.
+3.
+
+Bei Urnennischen dürfen ausschliesslich die bereits vorgefertigten Abdeckplatten der Gemeinde Riehen verwendet werden. Die Gemeindeverwaltung stellt sie den Hinterbliebenen
+gegen Verrechnung zur Verfügung.
+
+4. Für die Abdeckplatten gelten folgende Vorgaben:
+a) Abmessung von 39 cm x 39 cm;
+b) Stärke von 3 cm;
+c) Material: «Nero assoluto Granit» mit geflammter und gebürsteter Oberfläche einzuhalten.
+5. Die Beschriftung und Verzierung sind Sache der Hinterbliebenen. Auf Wunsch der Hinterbliebenen kann die Gemeinde die Arbeiten für die Beschriftung und Verzierung gegen Verrechnung in Auftrag geben. Es gelten folgende Vorgaben für die Inschrift und die Verzierung:
+a) Schrift: Kapitale Blockschrift gemäss Vorgaben der Gemeinde Riehen;
+b) Schrifthöhe: 14 mm;
+c) Zeilen: max. 6 Zeilen (2x Vornamen, Nachname(-n), Jahreszahlen), neben dem Namen
+und dem Geburts- und Sterbedatum sind keine weiteren Zeilen erlaubt;
+d) Gravierte Schriften: Farblos;
+e) Verzierungen: Farblos, im Bereich in der Ecke unten rechts zugelassen, mit Abmessung
+max. 100 x 100 mm;
+f) Schriftzug und Verzierungen dürfen sich nicht konkurrenzieren, der Schriftzug hat im
+Verhältnis zur Verzierung Vorrang.
+
+1) Fassung vom 18. März 2025, in Kraft seit dem 1. April 2025 (KB 22.03.2025)
+
+1
