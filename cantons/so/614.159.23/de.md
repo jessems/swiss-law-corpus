@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.23"
 title: "Steuerverordnung Nr. 23: Einheitsbezug"
 lang: "de"
-version: "2022-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.23/versions/5266/show_as_json"
+version: "2025-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.23/versions/5533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34063"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 23: Einheitsbezug
 
-Vom 23.08.2022 (Stand 01.09.2022)
+Vom 23.08.2022 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -43,7 +43,7 @@ beschliesst:
 - d) Personalsteuer der Kirchgemeinden (§ 2 Abs. 3 StG);
 - e) Gewinn- und Kapitalsteuern der Einwohnergemeinden (§ 2 Abs. 1 StG).
 
-<sup>2</sup> Die Feuerwehrersatzabgabe nach § 78 Absatz 1 des Gesetzes über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe (Gebäudeversicherungsgesetz) vom 24. September 1972[^3] kann ebenfalls dem Einheitsbezug unterliegen.
+<sup>2</sup> Die Feuerwehrersatzabgabe nach § 88 Absatz 1 des Gesetzes über die Gebäudeversicherung, den Brandschutz und die Elementarschadenprävention, die Feuerwehr und den Elementarschadenfonds (Gebäudeversicherungsgesetz, GVG) vom 20. März 2024[^3] kann ebenfalls dem Einheitsbezug unterliegen.\*
 
 <sup>3</sup> Alle übrigen Steuerarten und Kausalabgaben sind nicht Gegenstand des Einheitsbezugs.
 
@@ -137,7 +137,7 @@ beschliesst:
 
 <sup>2</sup> Der Vorbezug der Feuerwehrersatzabgabe erfolgt gleichzeitig mit den Staatssteuern durch das Kantonale Steueramt.
 
-<sup>3</sup> Die Feuerwehrersatzabgabe wird nach Vorliegen der rechtskräftigen Staatssteuerveranlagung nach den Grundsätzen von §§ 76 bis 78 des Gebäudeversicherungsgesetzes[^12] definitiv in Rechnung gestellt und bezogen.
+<sup>3</sup> Die Feuerwehrersatzabgabe wird nach Vorliegen der rechtskräftigen Staatssteuerveranlagung nach den Grundsätzen von §§ 80 bis 83 sowie 88 und 89 des Gebäudeversicherungsgesetzes[^12] definitiv in Rechnung gestellt und bezogen.\*
 
 <sup>4</sup> Massgeblich sind ferner das Feuerwehrreglement der Gemeinde sowie die von der Gemeindeversammlung oder vom Gemeindeparlament festgelegte Höhe der Feuerwehrersatzabgabe.
 
@@ -222,12 +222,16 @@ GS 2022, 26
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.08.2022 | 01.09.2022 | Erlass | Erstfassung | GS 2022, 26 |
+| 27.01.2025 | 01.04.2025 | § 2 Abs. 2 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 14 Abs. 3 | geändert | GS 2025, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.08.2022 | 01.09.2022 | Erstfassung | GS 2022, 26 |
+| § 2 Abs. 2 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
+| § 14 Abs. 3 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
 
 [^1]: BGS 614.11.
 [^2]: BGS 614.11.
