@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/4/1"
 title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/1/versions/1989/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/1/versions/2550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7427"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII B/1/4/1
 
 Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung \*
 
-Vom 21.03.2006 (Stand 01.01.2018)
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -33,9 +33,9 @@ verordnet:
 
 <sup>2</sup> Sie führt die kantonale Umweltschutzfachstelle und die kantonale Gewässerschutzfachstelle.
 
-###### Art. 3 Hauptabteilung Tiefbau
+###### Art. 3 Hauptabteilung Mobilität und Tiefbau \*
 
-<sup>1</sup> Die Hauptabteilung Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der Verordnung zum kantonalen Umweltschutzgesetz.
+<sup>1</sup> Die Hauptabteilung Mobilität und Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der Verordnung zum kantonalen Umweltschutzgesetz. \*
 
 ###### Art. 4 Arbeitsinspektorat
 
@@ -91,6 +91,8 @@ SBE IX/7 383
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3 | geändert | SBE 2017 35 |
 | 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3, e. | aufgehoben | SBE 2017 35 |
+| 11.03.2025 | 01.04.2025 | Art. 3 | Sachüberschrift geänd. | SBE 2025 6 |
+| 11.03.2025 | 01.04.2025 | Art. 3 Abs. 1 | geändert | SBE 2025 6 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -98,6 +100,8 @@ SBE IX/7 383
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 383 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 3 | 11.03.2025 | 01.04.2025 | Sachüberschrift geänd. | SBE 2025 6 |
+| Art. 3 Abs. 1 | 11.03.2025 | 01.04.2025 | geändert | SBE 2025 6 |
 | Art. 7 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 35 |
 | Art. 7 Abs. 3, e. | 19.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 35 |
 
