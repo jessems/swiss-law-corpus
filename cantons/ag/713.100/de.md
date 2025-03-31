@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3464/show_as_json"
+version: "2025-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.07.2024)
+Vom 19.01.1993 (Stand 01.04.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -720,6 +720,10 @@ beschliesst:
 ###### § 61 Vereinfachtes Verfahren
 
 <sup>1</sup> Der Gemeinderat kann Bauvorhaben von geringer Bedeutung ohne Auflage, Veröffentlichung und Profilierung bewilligen. Den direkten Anstössern ist Gelegenheit zu geben, innert 30 Tagen Einwendungen zu erheben, wenn sie nicht im Voraus schriftlich dem Bauvorhaben zugestimmt haben. \*
+
+###### § 61a \* Meldeverfahren
+
+<sup>1</sup> Bauten und Anlagen, die dem Gemeinderat zu melden sind, dürfen ausgeführt werden, wenn die Behörde innert 30 Tagen nach Eingang der Meldung keine Einwände erhebt.
 
 ###### § 62 Vorentscheid
 
@@ -1994,6 +1998,7 @@ Bd. 14 S. 309
 | 15.06.2021 | 01.01.2022 | § 99 Abs. 3 | aufgehoben | 2021/18-04 |
 | 15.06.2021 | 01.01.2022 | § 99 Abs. 4 | geändert | 2021/18-04 |
 | 19.09.2023 | 01.07.2024 | § 23 Abs. 3 | eingefügt | 2024/04-01 |
+| 23.04.2024 | 01.04.2025 | § 61a | eingefügt | 2024/10-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -2129,6 +2134,7 @@ Bd. 14 S. 309
 | § 58 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 60 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 61 Abs. 1 | 17.01.2012 | 01.09.2012 | geändert | 2012/5-03 |
+| § 61a | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
 | § 63 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 63 Abs. 1, lit. c) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 63 Abs. 1, lit. f) | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 304 |
