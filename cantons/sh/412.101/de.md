@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.101"
 title: "Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2023-04-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/412.101/versions/1819/show_as_json"
+version: "2025-04-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/412.101/versions/1977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14148"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
-Vom 28.11.2006 (Stand 01.04.2023)
+Vom 28.11.2006 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -101,7 +101,7 @@ beschliesst:
 - p) Überprüfung der Einhaltung der Leistungsvereinbarungen
 - q) \* Entscheid über Art und Umfang von Nachteilsausgleichsmassnahmen
 
-# 3 Berufsberatung
+# 3 Berufsberatung und Case Management Berufsbildung \*
 
 ###### § 6 Berufs-, Studien- und Laufbahnberatung
 
@@ -114,6 +114,12 @@ beschliesst:
 <sup>2</sup> Die Angebote der Berufs-, Studien- und Laufbahnberatung werden in einem Leistungskatalog festgelegt. Dieser bedarf der Genehmigung durch das Erziehungsdepartement.
 
 <sup>3</sup> Die Dienststelle Berufsbildung und Berufsberatung regelt die Zusammenarbeit der Berufs-, Studien- und Laufbahnberatung mit weiteren Amtsstellen. \*
+
+###### § 6a \* Case Management Berufsbildung
+
+<sup>1</sup> Jugendliche und junge Erwachsene haben Anspruch auf eine angemessene, individuelle Betreuung durch das Case Management Berufsbildung, sofern sie die gesetzlichen Vorgaben erfüllen.
+
+<sup>2</sup> Das Case Management Berufsbildung stellt sicher, dass die individuelle Betreuung der Jugendlichen durch die beteiligten Akteurinnen und Akteure über institutionelle und professionelle Grenzen hinweg für die Dauer der Berufswahl, der beruflichen Grundbildung respektive Ausbildung und des Übertritts in das Erwerbsleben optimal koordiniert wird. Dazu arbeiten alle an den Übergängen zwischen der obligatorischen Schule, der Berufsbildung und dem Arbeitsmarkt beteiligten Institutionen eng zusammen.
 
 # 4 Berufliche Grundausbildung
 
@@ -151,11 +157,7 @@ beschliesst:
 
 <sup>5</sup> Über Art und Umfang der Nachteilsausgleichsmassnahmen entscheidet die Abteilung Berufsbildung. Sie legt das Verfahren fest.
 
-###### § 8b \* Case Management Berufsbildung
-
-<sup>1</sup> Jugendliche und junge Erwachsene, deren komplexe Gesamtsituation und Mehrfachproblematik einen erfolgreichen Abschluss auf der Sekundarstufe II erheblich gefährden, haben Anspruch auf eine angemessene, individuelle Betreuung durch das Case Management Berufsbildung.
-
-<sup>2</sup> Das Case Management Berufsbildung stellt sicher, dass die individuelle Betreuung der Jugendlichen durch die beteiligten Akteure über institutionelle und professionelle Grenzen hinweg für die Dauer der Berufswahl, der beruflichen Grundbildung und des Übertritts in das Erwerbsleben optimal koordiniert wird. Dazu arbeiten alle an den Übergängen zwischen der obligatorischen Schule, der Berufsbildung und dem Arbeitsmarkt beteiligten Institutionen eng zusammen.
+###### § 8b \* …
 
 ## 4.2 Vorbereitung auf die berufliche Grundbildung
 
@@ -663,6 +665,20 @@ beschliesst:
 
 <sup>1</sup> Über die finanzielle Unterstützung von weiteren Bildungsbestrebungen entscheidet die in der Sache zuständige Instanz. Bei Zweifeln über die Zuständigkeit entscheidet das Erziehungsdepartement.
 
+###### § 66a \* Abklärungs- und Unterstützungsmassnahmen Case Management Berufsbildung
+
+<sup>1</sup> Die Leitung Case Management Berufsbildung entscheidet über die Vergabe von Aufträgen für Abklärungs- und Unterstützungsmassnahmen.
+
+<sup>2</sup> Eine finanzielle Unterstützung erfolgt erst, nachdem die Case Managerin bzw. der Case Manager
+
+- a) die persönliche Situation der betroffenen Person abgeklärt hat,
+- b) eine Einschätzung der individuellen Problem- und Ressourcenlage gemacht hat und
+- c) einen Ziel- und Handlungsplan erarbeitet hat.
+
+<sup>3</sup> Der Maximalbetrag für Abklärungs- und Unterstützungsmassnahmen pro unterstützte Person beträgt im Regelfall Fr. 10'000.00 über die gesamte Falldauer hinweg. In Ausnahmesituationen kann die Leitung der Dienststelle Berufsbildung und Berufsberatung zusätzlich maximal Fr. 5'000.00 pro unterstützte Person gewähren.
+
+<sup>4</sup> Die Leitung der Dienststelle Berufsbildung und Berufsberatung stellt sicher, dass die Qualität und Wirksamkeit von Abklärungs- und Unterstützungsmassnahmen geprüft werden.
+
 ###### § 67 Interkantonale Projekte
 
 <sup>1</sup> Der Regierungsrat entscheidet über die Leistung von Beiträgen an Organisationen und Projekte zur Förderung der interkantonalen Koordination.
@@ -839,6 +855,10 @@ Abl. 2006, S.1619
 | 15.06.2021 | 01.08.2021 | § 7 Abs. 1 | geändert | Abl. 2021, S. 1106 |
 | 15.06.2021 | 01.08.2021 | § 29 Abs. 1, c) | geändert | Abl. 2021, S. 1106 |
 | 17.01.2023 | 01.04.2023 | § 40 Abs. 1 | geändert | Abl. 2023, S. 94 |
+| 24.03.2025 | 01.04.2025 | Titel 3 | geändert | 2025-03 |
+| 24.03.2025 | 01.04.2025 | § 6a | eingefügt | 2025-03 |
+| 24.03.2025 | 01.04.2025 | § 8b | aufgehoben | 2025-03 |
+| 24.03.2025 | 01.04.2025 | § 66a | eingefügt | 2025-03 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -855,13 +875,16 @@ Abl. 2006, S.1619
 | § 5 Abs. 4 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | § 5 Abs. 4, k) | 17.12.2019 | 01.02.2020 | geändert | Abl. 2019, S. 2181 |
 | § 5 Abs. 4, q) | 17.12.2019 | 01.02.2020 | eingefügt | Abl. 2019, S. 2181 |
+| Titel 3 | 24.03.2025 | 01.04.2025 | geändert | 2025-03 |
 | § 6 Abs. 3 | 15.06.2021 | 01.08.2021 | geändert | Abl. 2021, S. 1106 |
+| § 6a | 24.03.2025 | 01.04.2025 | eingefügt | 2025-03 |
 | § 7 | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2247 |
 | § 7 Abs. 1 | 15.06.2021 | 01.08.2021 | geändert | Abl. 2021, S. 1106 |
 | § 8 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | § 8 Abs. 2 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | § 8a | 17.12.2019 | 01.02.2020 | eingefügt | Abl. 2019, S. 2181 |
 | § 8b | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2247 |
+| § 8b | 24.03.2025 | 01.04.2025 | aufgehoben | 2025-03 |
 | § 10 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | § 11 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | § 12 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
@@ -934,6 +957,7 @@ Abl. 2006, S.1619
 | § 61 Abs. 4 | 17.12.2019 | 01.02.2020 | geändert | Abl. 2019, S. 2181 |
 | § 62 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | § 65 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
+| § 66a | 24.03.2025 | 01.04.2025 | eingefügt | 2025-03 |
 | § 69 | 17.12.2019 | 01.02.2020 | aufgehoben | Abl. 2019, S. 2181 |
 | § 70 Abs. 2, a) | 17.12.2019 | 01.02.2020 | aufgehoben | Abl. 2019, S. 2181 |
 | § 73 Abs. 1 | 17.12.2019 | 01.02.2020 | geändert | Abl. 2019, S. 2181 |
