@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.130"
 title: "Verordnung über den elektronischen Rechtsverkehr"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245188/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34628"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über den elektronischen Rechtsverkehr
 (VERV)
-Vom 5. März 2024 (Stand 1. April 2024)
+Vom 5. März 2024 (Stand 1. April 2025)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und auf Art. 6e Abs. 3,
 Art. 17 Abs. 4 und Art. 23a Abs. 3 des Gesetzes über die Verwaltungsrechtspflege2)
@@ -230,38 +230,48 @@ die oder der Verfahrensbeteiligte erklärt dies ausdrücklich.
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.03.2024
+18.03.2025
 
 6
 
 Inkrafttreten
 01.04.2024
+01.04.2025
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 AGS Fundstelle
 2024-008
+2025-027
 
 370.130
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Anhang 1
 
 Beschluss
 05.03.2024
+18.03.2025
 
 Inkrafttreten
 01.04.2024
+01.04.2025
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 AGS Fundstelle
 2024-008
+2025-027
 
 7
 
@@ -269,12 +279,14 @@ AGS Fundstelle
 
 Anhang 1: Anerkannte Übermittlungssysteme
 (Art. 3 Abs. 3)
-(Stand 1. April 2024)
+(Stand 1. April 2025)
 
 1. Übermittlungssysteme gemäss Art. 3 Abs. 1
 Departement/Dienststelle Bezeichnung
 DIEM/AEV
 Gebäudeprogramm
+
+DIEM/AJF
 
 DJSG/AFM
 
@@ -284,13 +296,17 @@ EKUD/AFB
 
 EKUD/ANU
 
-EKUD/DDEKUD
+EKUD/ANU
 
 Zweckbeschreibung
 Elektronische Plattform zur
 Einreichung von Gesuchen
 zur Förderung von Energieeffizienzmassnahmen im
 Gebäudebereich
+Web-Anwendung für
+Elektronische Abwicklung
+von Hegegesuchen und Hedie Hegeabrechnung
+geabrechnungen
 Online-Schalter für
 Digitale Einreichung von
 Gesuche um Ausländer- Gesuchen durch KMUausweise
@@ -308,10 +324,20 @@ Altlasten im Rahmen von
 Baubewilligungsverfahren
 im Hinblick auf die korrekte
 Entsorgung
-Webbasierte Gesuchseingabe
+Online-Plattform für AusTUBO
+nahmebewilligungen vom
+SchleppschlauchObligatorium
+
+1
+
+370.130-A1
+EKUD/DDEKUD
+
+2
+
 Stipendienportal
+
+Webbasierte Gesuchseingabe
 für die Prüfung der Möglichkeit zur Ausrichtung von
 Stipendien an Personen in
 nachobligatorischer Ausbildung
-
-1

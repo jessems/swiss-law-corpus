@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.130"
 title: "Verordnung über den elektronischen Rechtsverkehr"
 lang: "it"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245188/it"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251569/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34628"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sullo scambio di atti giuridici per via elettronica
 (OAGE)
-del 5 marzo 2024 (stato 1 aprile 2024)
+del 5 marzo 2024 (stato 1 aprile 2025)
 
 emanata dal Governo il 5 marzo 2024
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 6e cpv. 3, l'art. 17 cpv. 4 e
@@ -240,38 +240,48 @@ Il consenso secondo il capoverso 1 non vale per l'ulteriore svolgimento della pr
 Tabella modifiche - Secondo decisione
 Decisione
 05.03.2024
+18.03.2025
 
 6
 
 Entrata in vigore
 01.04.2024
+01.04.2025
 
 Elemento
 atto normativo
+Allegato 1
 
 Cambiamento
 prima versione
+contenuto modificato
 
 Rimando AGS
 2024-008
+2025-027
 
 370.130
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Allegato 1
 
 Decisione
 05.03.2024
+18.03.2025
 
 Entrata in vigore
 01.04.2024
+01.04.2025
 
 Cambiamento
 prima versione
+contenuto modificato
 
 Rimando AGS
 2024-008
+2025-027
 
 7
 
@@ -279,21 +289,15 @@ Rimando AGS
 
 Allegato 1: Sistemi di trasmissione riconosciuti (art. 3
 cpv. 3)
-(stato 1° aprile 2024)
+(stato 1° aprile 2025)
 
 1. Sistemi di trasmissione conformemente all'art. 3 cpv. 1
 Dipartimento/Servizio
-DIEM/UenTr
+DIEM/UEnTr
 
-Designazione
-Programma Edifici
+DIEM/UCP
 
 DGSS/UMDC
-
-Sportello online per
-domande di carte di
-soggiorno
-Optimy
 
 DGSS/UMDC
 
@@ -301,7 +305,10 @@ DECA/UCFP
 
 DECA/UNA
 
-DECA/SDDECA
+DECA/UNA
+
+Designazione
+Programma Edifici
 
 Descrizione dello scopo
 Piattaforma elettronica per
@@ -310,27 +317,44 @@ promozione di misure volte a
 incrementare l'efficienza
 energetica nel settore degli
 edifici
+Applicazione web per il Evasione elettronica di riconteggio relativo alla
+chieste di cura della selvaggina e di conteggi relativi
+cura della selvaggina
+alla cura della selvaggina
+Sportello online per
 Inoltro digitale di domande
+domande di carte di
 da parte di PMI
-
+soggiorno
 Inoltri online di progetti al
+Optimy
 Servizio specializzato per
 l'integrazione
-Servizi per aziende formatriPortale relativo alla
-formazione professiona- ci e privati in relazione alla
-formazione professionale
+Portale relativo alla
+Servizi per aziende formatriformazione professiona- ci e privati in relazione alla
 le
-DESRE (dichiarazione Rilevamento e notifica elettronici di sostanze inquinanti
-elettronica di smaltidi origine edile, suolo conmento per rifiuti edili)
+formazione professionale
+DESRE (dichiarazione Rilevamento e notifica eletelettronica di smaltitronici di sostanze inquinanti
+di origine edile, suolo conmento per rifiuti edili)
 taminato e siti contaminati
 nel quadro di procedure per
 il rilascio della licenza edilizia in vista del corretto smaltimento
+Piattaforma online per autoTUBO
+rizzazioni di deroga dall'obbligo di impiego di un tubo
+1
+
+370.130-A1
+
+DECA/SDDECA
+
+2
+
 Portale delle borse di
+studio
+
+flessibile a strascico
 Inoltro basato sul web di
 domande per la verifica della
-studio
 possibilità di versare borse di
 studio a persone che frequentano una formazione
 postobbligatoria
-
-1
