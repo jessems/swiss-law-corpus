@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Lescha federala dals 7 d'october 1983 davart la protecziun da l'ambient (Lescha davart la protecziun da l'ambient, LPAmb)"
 short: "LPAmb"
 lang: "rm"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20250101-rm-xml-5.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20250401/rm/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20250401-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la protecziun da l’ambient
 
 (Lescha davart la protecziun da l’ambient, LPAmb)
 
-dals 7 d’october 1983 (versiun dal 1. da schaner 2025)
+dals 7 d’october 1983 (versiun dal 1. d’avrigl 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -617,7 +617,7 @@ Ils chantuns procuran ch’ils custs per la dismessa dals ruments chasans – us
 
 <sup>5</sup> L’import dals products suttamess a la taxa tenor l’alinea 1 è exclus da la decleraziun simplifitgada da rauba tenor la legislaziun da duana.[^59]
 
-###### Art. 32a<sup>ter</sup>[^60]
+###### Art. 32a<sup>ter</sup><sup></sup>[^60]
 
 ###### Art. 32a<sup>quater</sup>[^61] Garanzia dal pajament da las taxas previsas da la lescha
 
@@ -694,7 +694,19 @@ Sch’in possessur d’in bain immobigliar allontanescha d’in lieu contaminà 
 
 ###### Art. 32c Obligaziun da sanaziun
 
-<sup>1</sup> Ils chantuns procuran che deponias ed auters lieus contaminads cun ruments (lieus contaminads) vegnian sanads, sch’els chaschunan influenzas nuschaivlas u mulestusas u sch’igl exista in privel concret che talas influenzas sa sviluppian. Il Cussegl federal po decretar prescripziuns davart il basegn da sanaziun sco er davart las finamiras e davart l’urgenza da sanaziuns.
+<sup>1</sup>
+
+Ils chantuns procuran ch’ils suandants lieus vegnian sanads, sch’els chaschunan influenzas nuschaivlas u mulestusas u sch’igl exista in privel concret che talas influenzas sa sviluppian:
+
+- a. deponias ed auters lieus contaminads cun ruments (lieus contaminads);
+- b. plazzas da giugar publicas per uffants e surfatschas verdas publicas, sche lur terrens èn contaminads cun substanzas privlusas per l’ambient e sche uffants pitschens giogan regularmain là.[^69]
+
+<sup>1bis</sup>
+
+Ils chantuns pon conceder prestaziuns finanzialas per sanar plazzas da giugar privatas per uffants e curtins dasper chasa privats, sche:
+
+- a. ils terrens da quests lieus èn contaminads cun substanzas privlusas per l’ambient ed uffants pitschens giogan regularmain là; e
+- b. quests lieus chaschunan influenzas nuschaivlas u mulestusas u igl exista in privel concret che talas influenzas sa sviluppian.[^70]
 
 <sup>2</sup> Ils chantuns fan in cataster dals lieus contaminads, il qual è accessibel a la publicitad.
 
@@ -705,6 +717,8 @@ Els pon analisar, survegliar e sanar sezs lieus contaminads u incumbensar terzs 
 - a. quai è necessari per dustar ina influenza che smanatscha directamain;
 - b. il responsabel n’è betg en cas da procurar che las mesiras vegnian realisadas; u
 - c. il responsabel resta inactiv, malgrà ch’el è vegnì admonì e malgrà ch’in termin è vegnì fixà.
+
+<sup>4</sup> Per ils lieus tenor l’alinea 1 po il Cussegl federal decretar prescripziuns davart il basegn da sanaziun sco er davart las finamiras e davart l’urgenza da sanaziuns.[^71]
 
 ###### Art. 32d Surpigliada dals custs
 
@@ -718,7 +732,7 @@ Els pon analisar, survegliar e sanar sezs lieus contaminads u incumbensar terzs 
 
 <sup>5</sup> Sch’ina analisa d’in lieu inscrit en il cataster (art. 32*c* al. 2) u previs per l’inscripziun mussa ch’el n’è betg contaminà, porta la communitad responsabla ils custs da las mesiras necessarias da l’analisa.
 
-###### Art. 32d<sup>bis</sup>[^69] Garanzia da la cuvrida dals custs
+###### Art. 32d<sup>bis</sup>[^72] Garanzia da la cuvrida dals custs
 
 <sup>1</sup> L’autoritad po pretender dal chaschunader da garantir che sia part probabla dals custs da l’analisa, da la surveglianza e da la sanaziun saja cuvrida en ina furma adequata, sch’i sto vegnir fatg quint che influenzas nuschaivlas u mulestusas resultian d’in lieu contaminà.
 
@@ -743,7 +757,7 @@ Il Cussegl federal po prescriver:
 - a. al possessur d’ina deponia da pajar a la Confederaziun ina taxa sin il deposit da ruments;
 - b. a quel ch’exportescha ruments per il deposit da pajar a la Confederaziun ina taxa sin l’export da ruments.
 
-<sup>1bis</sup> Per deponias, sin las qualas vegnan depositads exclusivamain ruments betg smerdads, po vegnir prescritta ina taxa mo, sche quai è necessari per promover il recicladi da tals ruments.[^70]
+<sup>1bis</sup> Per deponias, sin las qualas vegnan depositads exclusivamain ruments betg smerdads, po vegnir prescritta ina taxa mo, sche quai è necessari per promover il recicladi da tals ruments.[^73]
 
 <sup>2</sup>
 
@@ -756,50 +770,108 @@ Il Cussegl federal fixescha las tariffas da la taxa e resguarda en quest connex 
 - b.
   per ruments depositads a l’exteriur:
   - 1. en cas da deponias sutterranas: 30 fr./t,
-  - 2. en cas d’autras deponias: uschè bler sco ch’ella importass per depositar ils ruments sin ina deponia en Svizra.[^71]
+  - 2. en cas d’autras deponias: uschè bler sco ch’ella importass per depositar ils ruments sin ina deponia en Svizra.[^74]
 
-<sup>2bis</sup> El po adattar la tariffa da la taxa tenor l’alinea 2 a l’index naziunal dals pretschs da consum.[^72]
+<sup>2bis</sup> El po adattar la tariffa da la taxa tenor l’alinea 2 a l’index naziunal dals pretschs da consum.[^75]
 
-<sup>3</sup>
+<sup>3–6</sup> …[^76]
 
-La Confederaziun dovra il retgav da las taxas mo per indemnisar ils custs da las suandantas mesiras:
+###### Art. 32e<sup>bis</sup>[^77] Indemnisaziuns da la Confederaziun
 
-- a. far ils catasters dals lieus contaminads, sche lur possessurs han survegnì la pussaivladad fin il 1. da november 2007 da prender posiziun davart l’inscripziun en il cataster;
-- b.
-  analisar, survegliar e sanar lieus contaminads, sin ils quals n’èn vegnids depositads pli nagins ruments dapi il 1. da favrer 2001, sche:[^73]
-  - 1. il chaschunader na po betg vegnir eruì u è insolvent, u
-  - 2. i èn vegnids depositads essenzialmain ruments chasans en quest lieu;
-- c.[^74]
-  analisar, survegliar e sanar lieus contaminads d’implants da tir che na servan betg en emprima lingia ad in intent commerzial, sche:
-  - 1. i n’èn vegnids depositads pli nagins ruments dapi ils 31 da december 2012 en lieus en zonas da protecziun da l’aua sutterrana,
-  - 2.[^75] i n’èn vegnids depositads suenter ils 31 da december 2020 en ils ulteriurs lieus pli nagins ruments u mo ils ruments da maximalmain in tir istoric u tir champester per onn, che vegniva realisà gia avant ils 31 da december 2020 regularmain a la medema plazza;
-- c<sup>bis</sup>.[^76] prender mesiras da protecziun adequatas sco tschiffaballas per tirs istorics e tirs champesters che han lieu maximalmain ina giada per onn e che vegnivan realisads gia avant ils 31 da december 2020 regularmain a la medema plazza;
-- d. analisar lieus che sa demussan da betg esser contaminads (art. 32*d* al. 5).
+<sup>1</sup> La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da las analisas da lieus ch’èn sa mussads sco betg contaminads (art. 32*d* al. 5), sche las analisas èn terminadas fin ils 31 da december 2045.
+
+<sup>2</sup>
+
+La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da las analisas da lieus contaminads, en ils quals nagins ruments n’èn pli vegnids depositads suenter ils 31 da schaner 2001, sch’il giudicament dal basegn da surveglianza e da sanaziun è terminà fin ils 31 da december 2032 e sche:
+
+- a. il chaschunader na po betg vegnir eruì u è insolvent; exceptads èn ils lieus tenor ils alineas 6–8; u
+- b. i èn vegnids depositads principalmain ruments chasans en quest lieu.
+
+<sup>3</sup> La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da las analisas da lieus ch’èn vegnids contaminads tras in stabiliment per arder ruments, en ils quals nagins ruments n’èn pli vegnids depositads suenter il 1. da settember 2007, sch’il giudicament dal basegn da surveglianza e da sanaziun è terminà fin ils 31 da december 2032.
 
 <sup>4</sup>
 
-Las indemnisaziuns vegnan pajadas mo, sche las mesiras prendidas èn ecologicas ed economicas e correspundan al stadi da la tecnica. Ellas vegnan pajadas als chantuns a norma da la lavur e dals custs ed importan:
+La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da la surveglianza e da la sanaziun da lieus contaminads, en ils quals nagins ruments n’èn pli vegnids depositads suenter ils 31 da schaner 2001, sche las mesiras da surveglianza e las mesiras architectonicas da sanaziun èn terminadas fin ils 31 da december 2045 e sche:
 
-- a. per indemnisaziuns tenor l’alinea 3 litera a pauschalmain 500 francs per lieu;
-- b.[^77]
-  per indemnisaziuns tenor l’alinea 3 litera b:
-  - 1. 40 pertschient dals custs imputabels, sch’i n’èn vegnids depositads pli nagins ruments sin quella deponia dapi il 1. da favrer 1996,
-  - 2. 30 pertschient dals custs imputabels, sch’i èn vegnids depositads ruments sin quella deponia er suenter il 1. da favrer 1996, dentant maximalmain fin ils 31 da schaner 2001;
-- c.[^78]
-  per indemnisaziuns tenor l’alinea 3 litera c:
-  - 1. en cas dad implants da tir da 300 m pauschalmain 8000 francs per schiba,
-  - 2. en cas dals auters implants da tir 40 pertschient dals custs imputabels;
-- d.[^79] per indemnisaziuns tenor l’alinea 3 litera d 40 pertschient dals custs imputabels.[^80]
+- a. il chaschunader na po betg vegnir eruì u è insolvent; exceptads èn ils lieus tenor ils alineas 6 e 7; u
+- b. i èn vegnids depositads principalmain ruments chasans en quest lieu.
 
-<sup>5</sup> Il Cussegl federal decretescha prescripziuns davart la procedura da l’incassament da las taxas e da las indemnisaziuns sco er davart ils custs imputabels.
+<sup>5</sup> La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da la surveglianza e da la sanaziun da lieus ch’èn vegnids contaminads tras in stabiliment per arder ruments, en ils quals nagins ruments n’èn pli vegnids depositads suenter il 1. da settember 2007, sche las mesiras da surveglianza e las mesiras architectonicas da sanaziun èn terminadas fin ils 31 da december 2045.
 
-<sup>6</sup> Per finanziar l’analisa, la surveglianza e la sanaziun da lieus contaminads, po il dretg chantunal prevair atgnas taxas.
+<sup>6</sup>
 
-## 5. chapitel[^81] Contaminaziuns e grevezzas dal terren
+La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da las analisas, da la surveglianza e da la sanaziun dals suandants lieus ch’èn situads en la vischinanza d’implants da tir, che na servan en emprima lingia betg ad in intent commerzial e che n’èn betg suttamess a l’alinea 7, sche las mesiras èn terminadas fin ils 31 da december 2045:
+
+- a. lieus en zonas da protecziun da l’aua sutterrana, en ils quals nagins ruments n’èn pli vegnids depositads suenter ils 31 da december 2012;
+- b. ulteriurs lieus, en ils quals nagins ruments n’èn pli vegnids depositads suenter ils 31 da december 2020.
+
+<sup>7</sup>
+
+La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da las analisas, da la surveglianza e da la sanaziun da lieus ch’èn situads en la vischinanza d’implants da tir istoric e da tir champester, sco er ils custs da mesiras da protecziun adequatas, sco tschiffaballas, sche:
+
+- a. las mesiras èn terminadas fin ils 31 da december 2045; e
+- b. i èn vegnids depositads là mo ils ruments da maximalmain in tir istoric u in tir champester per onn, che vegniva realisà regularmain gia avant ils 31 da december 2020 en il medem lieu.
+
+<sup>8</sup> La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs d’analisas e da sanaziuns terminadas fin ils 31 da december 2060 pertutgant plazzas da giugar publicas per uffants e surfatschas verdas publicas che vegnan sanadas tenor l’artitgel 32*c* alinea 1 litera b, uschenavant ch’i n’exista nagin dretg d’indemnisaziun tenor ils alineas 1–7.
+
+<sup>9</sup> La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da sanaziuns terminadas fin ils 31 da december 2060 pertutgant plazzas da giugar privatas per uffants e curtins dasper chasa privats che vegnan sanads tenor l’artitgel 32*c* alinea 1<sup>bis</sup>, uschenavant ch’i n’exista nagin dretg d’indemnisaziun tenor ils alineas 1–7.
+
+<sup>10</sup>
+
+La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da las analisas da lieus contaminads tras stgimas da stizzar fieu che cuntegnan cumposiziuns alchilicas per- e polifluoradas (PFAS), premess che naginas stgimas che cuntegnan PFAS na sajan arrivadas en quests lieus entaifer ils 2 onns suenter l’entrada en vigur da la midada dals 27 da settember 2024, sche:
+
+- a. il giudicament dal basegn da surveglianza e da sanaziun è terminà fin ils 31 da december 2035; e
+- b. ils corps da pumpiers che han chaschunà la contaminaziun vegnan purtads da corporaziuns publicas u èn vegnids clamads per sustegnair u per remplazzar tals corps da pumpiers.
+
+<sup>11</sup>
+
+La Confederaziun utilisescha il retgav da las taxas tenor l’artitgel 32*e* per indemnisar ils custs da la surveglianza e da la sanaziun da lieus contaminads tras stgimas da stizzar fieu che cuntegnan PFAS, premess che naginas stgimas che cuntegnan PFAS na sajan arrivadas en quests lieus entaifer ils 2 onns suenter l’entrada en vigur da la midada dals 27 da settember 2024, sche:
+
+- a. las mesiras da surveglianza e las mesiras architectonicas da sanaziun èn terminadas fin ils 31 da december 2045; e
+- b. ils corps da pumpiers che han chaschunà la contaminaziun vegnan purtads da corporaziuns publicas u èn vegnids clamads per sustegnair u per remplazzar tals corps da pumpiers.
+
+<sup>12</sup>
+
+La Confederaziun utilisescha il retgav da las taxas per pajar a las autoritads chantunalas cumpetentas indemnisaziuns per la lavur ch’ellas han stuì impunder:
+
+- a. per giuditgar il basegn da surveglianza e da sanaziun dals lieus contaminads che basegnan in’analisa tenor ils alineas 2 e 4, sch’il giudicament è terminà fin ils 31 da december 2032;
+- b. per giuditgar las mesiras da sanaziun per ils lieus che basegnan ina sanaziun tenor ils alineas 6 e 7, sche las mesiras architectonicas da sanaziun èn terminadas fin ils 31 da december 2045; e
+- c. per giuditgar las mesiras da sanaziun per tut ils ulteriurs lieus che basegnan ina sanaziun, cun excepziun dals lieus tenor ils alineas 8 e 9, sche las mesiras architectonicas da sanaziun èn terminadas fin ils 31 da december 2045.
+
+###### Art. 32e<sup>ter</sup>[^78] Autezza da las indemnisaziuns ed incassament da la taxa
+
+<sup>1</sup>
+
+Las indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> vegnan pajadas mo, sche las mesiras prendidas èn ecologicas ed economicas e correspundan al stadi da la tecnica. Ellas vegnan pajadas als chantuns a norma da la lavur e dals custs ed importan:
+
+- a. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alinea 1: 40 pertschient dals custs imputabels;
+- b.
+  per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alineas 2 e 4 litera b:
+  - 1. 40 pertschient dals custs imputabels per lieus, en ils quals nagins ruments n’èn pli vegnids depositads suenter ils 31 da schaner 1996,
+  - 2. 30 pertschient dals custs imputabels per lieus, en ils quals ruments èn vegnids depositads suenter ils 31 da schaner 1996, dentant maximalmain fin ils 31 da schaner 2001;
+- c. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alineas 3 e 5: 40 pertschient dals custs imputabels;
+- d.
+  per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alinea 4 litera a:
+  - 1. 60 pertschient dals custs imputabels per lieus, en ils quals nagins ruments n’èn pli vegnids depositads suenter ils 31 da schaner 1996,
+  - 2. 30 pertschient dals custs imputabels per lieus, en ils quals ruments èn vegnids depositads suenter ils 31 da schaner 1996, dentant maximalmain fin ils 31 da schaner 2001;
+- e. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alineas 6 e 7: 40 pertschient dals custs imputabels;
+- f. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alinea 8: 60 pertschient dals custs imputabels;
+- g. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alinea 9: 40 pertschient dals custs imputabels;
+- h. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alinea 10: 40 pertschient dals custs imputabels;
+- i. per indemnisaziuns tenor l’artitgel 32*e*<sup>bis</sup> alinea 11: 40 pertschient dals custs imputabels;
+- j. per indemnisaziuns tenor l’alinea 32*e*<sup>bis</sup> alinea 12 litera a: pauschalmain 3000 francs per lieu;
+- k. per indemnisaziuns tenor l’alinea 32*e*<sup>bis</sup> alinea 12 litera b: pauschalmain 5000 francs per lieu;
+- l. per indemnisaziuns tenor l’alinea 32*e*<sup>bis</sup> alinea 12 litera c: pauschalmain 10 000 francs per lieu.
+
+<sup>2</sup> Il Cussegl federal decretescha prescripziuns davart las proceduras da l’incassament da las taxas e da las indemnisaziuns sco er davart ils custs imputabels.
+
+<sup>3</sup> Per finanziar l’analisa, la surveglianza e la sanaziun da lieus contaminads, po il dretg chantunal prevair atgnas taxas.
+
+## 5. chapitel[^79] Contaminaziuns e grevezzas dal terren
 
 ###### Art. 33 Mesiras cunter contaminaziuns e grevezzas dal terren
 
-<sup>1</sup> Per mantegnair la fritgaivladad dal terren a lunga vista vegnan regladas mesiras cunter contaminaziuns chemicas e biologicas dal terren en las prescripziuns executivas tar la Lescha dals 24 da schaner 1991[^82] davart la protecziun da las auas, tar la protecziun cunter catastrofas, tar il mantegniment da l’aria pura, tar l’applicaziun da substanzas e d’organissems sco er tar ils ruments e tar las taxas directivas.[^83]
+<sup>1</sup> Per mantegnair la fritgaivladad dal terren a lunga vista vegnan regladas mesiras cunter contaminaziuns chemicas e biologicas dal terren en las prescripziuns executivas tar la Lescha dals 24 da schaner 1991[^80] davart la protecziun da las auas, tar la protecziun cunter catastrofas, tar il mantegniment da l’aria pura, tar l’applicaziun da substanzas e d’organissems sco er tar ils ruments e tar las taxas directivas.[^81]
 
 <sup>2</sup> Il terren dastga vegnir engrevgià fisicalmain mo uschè ferm che sia fritgaivladad na vegn betg donnegiada duraivlamain; quai na vala betg per l’utilisaziun architectonica dal terren. Il Cussegl federal po decretar prescripziuns u recumandaziuns davart mesiras cunter grevezzas fisicalas dal terren sco l’erosiun u la densificaziun.
 
@@ -809,7 +881,7 @@ Las indemnisaziuns vegnan pajadas mo, sche las mesiras prendidas èn ecologicas 
 
 <sup>2</sup> Sche la contaminaziun e la grevezza dal terren pericliteschan umans, animals u plantas, restrenschan ils chantuns l’utilisaziun dal terren en la dimensiun necessaria.
 
-<sup>3</sup> Sch’igl e previs d’utilisar il terren per intents orticulturals, agriculs u forestals[^84] e sch’ina cultivaziun usitada al lieu n’è betg pussaivla senza periclitar umans, animals u plantas, ordineschan ils chantuns mesiras, cun las qualas la contaminaziun e la grevezza dal terren vegnan reducidas almain uschè fitg, ch’ina cultivaziun senza privel è pussaivla.
+<sup>3</sup> Sch’igl e previs d’utilisar il terren per intents orticulturals, agriculs u forestals[^82] e sch’ina cultivaziun usitada al lieu n’è betg pussaivla senza periclitar umans, animals u plantas, ordineschan ils chantuns mesiras, cun las qualas la contaminaziun e la grevezza dal terren vegnan reducidas almain uschè fitg, ch’ina cultivaziun senza privel è pussaivla.
 
 ###### Art. 35 Valurs directivas e valurs da sanaziun per contaminaziuns e per grevezzas dal terren
 
@@ -819,7 +891,7 @@ Las indemnisaziuns vegnan pajadas mo, sche las mesiras prendidas èn ecologicas 
 
 <sup>3</sup> Las valurs da sanaziun inditgeschan il grad da la contaminaziun e da la grevezza, sur il qual tschertas utilisaziuns n’èn – tenor il stadi da la scienza u da l’experientscha – betg pussaivlas senza periclitar umans, animals u plantas.
 
-## 6. chapitel[^85] Taxas directivas
+## 6. chapitel[^83] Taxas directivas
 
 ###### Art. 35a Cumposiziuns organicas svapurantas
 
@@ -854,65 +926,25 @@ Il Cussegl federal fixescha la tariffa da la taxa en vista a las finamiras dal m
 
 <sup>9</sup> Il retgav da la taxa, inclusiv ils tschains, vegn repartì en moda eguala sin la populaziun suenter la deducziun dals custs d’execuziun. Il Cussegl federal regla las premissas e la procedura da la repartiziun. El po incumbensar ils chantuns, corporaziuns da dretg public u persunas privatas cun la repartiziun.
 
-###### Art. 35b Cuntegn da zulper da l’ieli da stgaudar «extra lev»
+###### Art. 35b[^84]
 
-<sup>1</sup> Tgi che importescha, producescha u extira en Svizra ieli da stgaudar «extra lev» cun in cuntegn da zulper da passa 0,1 pertschient (% massa), paja ina taxa directiva a la Confederaziun.[^86]
-
-<sup>2</sup> Liberà da la taxa è l’ieli da stgaudar «extra lev» cun in cuntegn da zulper da passa 0,1 pertschient (% massa) che vegn transportà tras la Svizra u exportà.
-
-<sup>3</sup> La tariffa da la taxa importa maximalmain 20 francs per tonna d’ieli da stgaudar «extra lev» cun in cuntegn da zulper da passa 0,1 pertschient (% massa), plus la chareschia a partir da l’entrada en vigur da questa disposiziun.
-
-<sup>4</sup>
-
-Il Cussegl federal fixescha la tariffa da la taxa en vista a las finamiras dal mantegniment da l’aria pura e resguarda en quest connex particularmain:
-
-- a. la contaminaziun da l’ambient cun dioxid sulfuric;
-- b. ils custs supplementars per producir ieli da stgaudar «extra lev» cun in cuntegn da zulper da passa 0,1 pertschient;
-- c. ils basegns dal provediment dal pajais.
-
-<sup>5</sup> Il retgav da la taxa, inclusiv ils tschains, vegn repartì en moda eguala sin la populaziun suenter la deducziun dals custs d’execuziun. Il Cussegl federal regla las premissas e la procedura da la repartiziun. El po incumbensar ils chantuns, corporaziuns da dretg public u persunas privatas cun la repartiziun.
-
-###### Art. 35b<sup>bis</sup>[^87] Cuntegn da zulper dal benzin e da l’ieli da diesel
-
-<sup>1</sup> Tgi che importescha, producescha u extira en Svizra benzin u ieli da diesel cun in cuntegn da zulper da passa 0,001 pertschient (% massa), paja ina taxa directiva a la Confederaziun.
-
-<sup>2</sup> Liberads da la taxa èn il benzin e l’ieli da diesel cun in cuntegn da zulper da passa 0,001 pertschient (% massa) che vegnan transportads tras la Svizra u exportads.
-
-<sup>3</sup> La tariffa da la taxa importa maximalmain 5 raps per liter, plus la chareschia a partir da l’entrada en vigur da questa disposiziun.
-
-<sup>4</sup> Il Cussegl federal po fixar differentas tariffas da taxa per il benzin e per l’ieli da diesel.
-
-<sup>5</sup>
-
-El fixescha las tariffas da taxa en vista a las finamiras dal mantegniment da l’aria pura e resguarda en quest connex particularmain:
-
-- a. la contaminaziun da l’ambient tras aria contaminada;
-- b. las pretensiuns envers la protecziun dal clima;
-- c. ils custs supplementars per producir e per distribuir benzin ed ieli da diesel cun in cuntegn da zulper da passa 0,001 pertschient (% massa);
-- d. ils basegns dal provediment dal pajais.
-
-<sup>6</sup> Il retgav da la taxa, inclusiv ils tschains, vegn repartì en moda eguala sin la populaziun suenter la deducziun dals custs d’execuziun. Il Cussegl federal regla las premissas e la procedura da la repartiziun. El po incumbensar ils chantuns, corporaziuns da dretg public u persunas privatas cun la repartiziun.
+###### Art. 35b<sup>bis</sup> [^85]
 
 ###### Art. 35c Obligaziun da pajar la taxa e procedura
 
-<sup>1</sup>
-
-L’obligaziun da pajar la taxa han:
-
-- a. en cas da cumposiziuns organicas svapurantas: las persunas ch’èn obligadas da pajar la taxa d’import tenor la Lescha da duana dal 1. d’october 1925[^88] (LD) sco er ils fabricants ed ils producents en Svizra;
-- b.[^89] en cas d’ieli da stgaudar «extra lev» sco er da benzin e d’ieli da diesel: las persunas ch’èn obligadas da pajar la taxa tenor la Lescha federala dals 21 da zercladur 1996[^90] davart la taglia sin il petroli (LTPet).[^91]
+<sup>1</sup> Las taxas sin cumposiziuns organicas svapurantas ston vegnir pajadas da las persunas ch’èn obligadas da pajar la taxa d’import tenor la Lescha da duana dals 18 da mars 2005[^86] sco er dals fabricants e dals producents en Svizra.[^87]
 
 <sup>2</sup> Sch’i po vegnir cumprovà pir suenter l’incassament da la taxa che las premissas per ina liberaziun da la taxa èn ademplidas, vegn restituida la taxa. Il Cussegl federal po fixar las pretensiuns envers la cumprova ed excluder ina restituziun, sche quella chaschunass custs sproporziunads.
 
-<sup>3</sup> Il Cussegl federal regla la procedura per incassar e per restituir las taxas sin cumposiziuns organicas svapurantas. Sche l’import u l’export è pertutgà, valan las disposiziuns da procedura correspundentas da la legislaziun da duana.[^92]
+<sup>3</sup> Il Cussegl federal regla la procedura per incassar e per restituir las taxas sin cumposiziuns organicas svapurantas. Sche l’import u l’export è pertutgà, valan las disposiziuns da procedura correspundentas da la legislaziun da duana.[^88]
 
-<sup>3bis</sup> Sche l’import u l’export ubain la producziun u l’extracziun d’ieli da stgaudar «extra lev», da benzin u d’ieli da diesel en Svizra èn pertutgads, valan las disposiziuns da procedura correspundentas da la LTPet per incassar e per restituir la taxa.[^93]
+<sup>3bis</sup> …[^89]
 
 <sup>4</sup> Tgi che producescha en Svizra substanzas u organissems ch’èn suttamess a la taxa, sto declerar tals.
 
-## 7. chapitel<sup>[^94]</sup> Reducziun da la grevezza da l’ambient chaschunada tras materias primas e tras products[^95]
+## 7. chapitel<sup>[^90]</sup> Reducziun da la grevezza da l’ambient chaschunada tras materias primas e tras products[^91]
 
-### 1. secziun<sup>[^96]</sup> Carburants e combustibels biogens[^97]
+### 1. secziun<sup>[^92]</sup> Carburants e combustibels biogens[^93]
 
 ###### Art. 35d
 
@@ -933,7 +965,7 @@ Il Cussegl federal po prevair, che las pretensiuns da quest artitgel na sajan be
 
 <sup>6</sup> Il Cussegl federal po prevair ulteriuras excepziuns, sche quai è necessari pervia da las cundiziuns dal martgà.
 
-### 2. secziun<sup>[^98]</sup> Cultivaziun, explotaziun e producziun da lain e da products da lain sco er d’ulteriuras materias primas e d’ulteriurs products[^99]
+### 2. secziun<sup>[^94]</sup> Cultivaziun, explotaziun e producziun da lain e da products da lain sco er d’ulteriuras materias primas e d’ulteriurs products[^95]
 
 ###### Art. 35e Pretensiuns per metter en circulaziun
 
@@ -971,7 +1003,7 @@ Il Cussegl federal regla:
 
 <sup>2</sup> Las autoritads svizras pon communitgar datas persunalas, inclusiv datas persunalas spezialmain sensiblas davart sancziuns administrativas u penalas, ad autoritads estras ed ad instituziuns internaziunalas, sche quai è necessari per exequir las disposiziuns da l’Uniun europeica per metter en circulaziun lain e products da lain.
 
-### 3. secziun[^100] Concepziun da products e d’emballadis cun schanegiar las resursas
+### 3. secziun[^96] Concepziun da products e d’emballadis cun schanegiar las resursas
 
 ###### Art. 35i
 
@@ -986,7 +1018,7 @@ A norma da la grevezza che products ed emballadis chaschunan per l’ambient, po
 
 <sup>2</sup> En connex cun l’execuziun da l’alinea 1 tegna il Cussegl federal quint da las regulaziuns dals partenaris commerzials ils pli impurtants da la Svizra.
 
-### 4. secziun[^101] Construir cun schanegiar las resursas
+### 4. secziun[^97] Construir cun schanegiar las resursas
 
 ###### Art. 35j
 
@@ -1011,7 +1043,7 @@ En il rom d’ina consideraziun cumplessiva da la persistenza, che sa basa sin l
 
 Cun resalva da l’artitgel 41 è l’execuziun da questa lescha chaussa dals chantuns.
 
-###### Art. 37[^102] Prescripziuns executivas dals chantuns
+###### Art. 37[^98] Prescripziuns executivas dals chantuns
 
 Las prescripziuns executivas dals chantuns concernent la protecziun cunter catastrofas (art. 10), l’examinaziun ecologica (art. 10*a*–10*d*), la sanaziun (art. 16–18), la protecziun cunter la canera d’edifizis (art. 20 e 21) sco er ils ruments (art. 30–32, 32*a*<sup>bis</sup>–32*e*) ston vegnir approvadas da la Confederaziun per esser valaivlas.
 
@@ -1034,22 +1066,22 @@ Las prescripziuns executivas dals chantuns concernent la protecziun cunter catas
 En quest connex po el declerar sco applitgablas prescripziuns e normas tecnicas armonisadas sin plaun internaziunal ed:
 
 - a. autorisar l’uffizi federal cumpetent da declerar sco applitgablas midadas subordinadas da questas prescripziuns e normas;
-- b. prevair che las prescripziuns e las normas decleradas sco applitgablas sajan l’object d’ina publicaziun speziala e renunziar a lur translaziun en las linguas uffizialas.[^103]
+- b. prevair che las prescripziuns e las normas decleradas sco applitgablas sajan l’object d’ina publicaziun speziala e renunziar a lur translaziun en las linguas uffizialas.[^99]
 
 <sup>2</sup>
 
-El po concluder cunvegnas internaziunalas davart:[^104]
+El po concluder cunvegnas internaziunalas davart:[^100]
 
 - a. prescripziuns tecnicas;
-- a<sup>bis</sup>.[^105] substanzas privlusas per l’ambient (art. 26–29);
-- b.[^106] l’evitaziun e la dismessa da ruments;
+- a<sup>bis</sup>.[^101] substanzas privlusas per l’ambient (art. 26–29);
+- b.[^102] l’evitaziun e la dismessa da ruments;
 - c. la collavuraziun en regiuns da cunfin cun crear cumissiuns internaziunalas che han ina funcziun consultativa;
 - d. collecziuns da datas e retschertgas;
 - e. la perscrutaziun e la scolaziun.
 
-<sup>3</sup> ...[^107]
+<sup>3</sup> ...[^103]
 
-###### Art. 40[^108] Metter en circulaziun stabiliments producids en seria
+###### Art. 40[^104] Metter en circulaziun stabiliments producids en seria
 
 <sup>1</sup> Il Cussegl federal po suttametter il metter en circulaziun stabiliments producids en seria ad ina valitaziun da la confurmitad, ad ina marcaziun, ad in’annunzia u ad in’admissiun a norma da la contaminaziun da l’ambient chaschunada da tals.
 
@@ -1057,15 +1089,15 @@ El po concluder cunvegnas internaziunalas davart:[^104]
 
 ###### Art. 41 Cumpetenzas executivas da la Confederaziun
 
-<sup>1</sup> La Confederaziun exequescha ils artitgels 12 alinea 1 litera e (prescripziuns concernent combustibels e carburants), 26 (autocontrolla), 27 (infurmaziun dals cumpraders), 29 (prescripziuns concernent substanzas), 29*a*–29*h* (applicaziun d’organissems), 30*b* alinea 3 (cassa da cumpensaziun dal pegn), 30*f* e 30*g* (import ed export da ruments), 31*a* alinea 2 e 31*c* alinea 3 (mesiras da la Confederaziun concernent la dismessa da ruments), 32*a*<sup>bis</sup>–32*a*<sup>septies</sup> (taxa da dismessa anticipada e contribuziuns da recicladi), 32*e* alineas 1–4 (taxa per finanziar sanaziuns), 35*a*–35*c* (taxas directivas), 35*d* (pretensiuns envers combustibels e carburants), 35*e*–35*h* (lain e products da lain sco er ulteriuras materias primas ed ulteriurs products), 35*i* (concepziun da products e d’emballadis cun schanegiar las resursas), 39 (prescripziuns executivas e cunvegnas internaziunalas), 40 (metter en circulaziun stabiliments producids en seria) e 46 alinea 3 (indicaziuns davart substanzas ed organissems); ella po engaschar ils chantuns per tschertas incumbensas parzialas.[^109]
+<sup>1</sup> La Confederaziun exequescha ils artitgels 12 alinea 1 litera e (prescripziuns concernent combustibels e carburants), 26 (autocontrolla), 27 (infurmaziun dals cumpraders), 29 (prescripziuns concernent substanzas), 29*a*–29*h* (applicaziun d’organissems), 30*b* alinea 3 (cassa da cumpensaziun dal pegn), 30*f* e 30*g* (import ed export da ruments), 31*a* alinea 2 e 31*c* alinea 3 (mesiras da la Confederaziun concernent la dismessa da ruments), 32*a*<sup>bis</sup>–32*a*<sup>septies</sup> (taxa da dismessa anticipada e contribuziuns da recicladi), 32*e* alineas 1–4 (taxa per finanziar sanaziuns), 35*a*–35*c* (taxas directivas), 35*d* (pretensiuns envers combustibels e carburants), 35*e*–35*h* (lain e products da lain sco er ulteriuras materias primas ed ulteriurs products), 35*i* (concepziun da products e d’emballadis cun schanegiar las resursas), 39 (prescripziuns executivas e cunvegnas internaziunalas), 40 (metter en circulaziun stabiliments producids en seria) e 46 alinea 3 (indicaziuns davart substanzas ed organissems); ella po engaschar ils chantuns per tschertas incumbensas parzialas.[^105]
 
-<sup>2</sup> L’autoritad federala che exequescha in’autra lescha federala u in contract internaziunal è cumpetenta – ademplind questa incumbensa – er per exequir la Lescha davart la protecziun da l’ambient. Avant che prender ina decisiun consultescha ella ils chantuns pertutgads. L’uffizi federal ed ils ulteriurs servetschs federals pertutgads coopereschan a l’execuziun tenor ils artitgels 62*a* e 62*b* da la Lescha federala dals 21 da mars 1997[^110] davart l’organisaziun da la regenza e da l’administraziun.[^111]
+<sup>2</sup> L’autoritad federala che exequescha in’autra lescha federala u in contract internaziunal è cumpetenta – ademplind questa incumbensa – er per exequir la Lescha davart la protecziun da l’ambient. Avant che prender ina decisiun consultescha ella ils chantuns pertutgads. L’uffizi federal ed ils ulteriurs servetschs federals pertutgads coopereschan a l’execuziun tenor ils artitgels 62*a* e 62*b* da la Lescha federala dals 21 da mars 1997[^106] davart l’organisaziun da la regenza e da l’administraziun.[^107]
 
-<sup>3</sup> Sche la procedura tenor l’alinea 2 n’è betg adattada per tschertas incumbensas, regla il Cussegl federal l’execuziun tras ils servetschs federals pertutgads.[^112]
+<sup>3</sup> Sche la procedura tenor l’alinea 2 n’è betg adattada per tschertas incumbensas, regla il Cussegl federal l’execuziun tras ils servetschs federals pertutgads.[^108]
 
-<sup>4</sup> Las autoritads executivas da la Confederaziun resguardan las mesiras ch’ils chantuns han prendì a favur da la protecziun da l’ambient.[^113]
+<sup>4</sup> Las autoritads executivas da la Confederaziun resguardan las mesiras ch’ils chantuns han prendì a favur da la protecziun da l’ambient.[^109]
 
-### 2a. secziun[^114] Collavuraziun cun l’economia
+### 2a. secziun[^110] Collavuraziun cun l’economia
 
 ###### Art. 41a
 
@@ -1075,7 +1107,7 @@ El po concluder cunvegnas internaziunalas davart:[^104]
 
 <sup>3</sup> Avant che decretar prescripziuns executivas examineschan els las mesiras voluntaras da l’economia. Sche pussaivel e necessari surpiglian els dal tuttafatg u per part cunvegnas da branscha en il dretg d’execuziun.
 
-<sup>4</sup> Cun decretar las prescripziuns executivas tegnan els quint da las mesiras voluntaras che las interpresas han gia prendì, sche questas mesiras han almain il medem effect areguard la protecziun da l’ambient sco il dretg executiv.[^115]
+<sup>4</sup> Cun decretar las prescripziuns executivas tegnan els quint da las mesiras voluntaras che las interpresas han gia prendì, sche questas mesiras han almain il medem effect areguard la protecziun da l’ambient sco il dretg executiv.[^111]
 
 ### 3. secziun Disposiziuns spezialas davart l’execuziun
 
@@ -1083,13 +1115,13 @@ El po concluder cunvegnas internaziunalas davart:[^104]
 
 <sup>1</sup> Per giuditgar dumondas pertutgant la protecziun da l’ambient installeschan ils chantuns in post spezialisà u designeschan per quest intent uffizis adattads ch’existan gia.
 
-<sup>2</sup> L’uffizi federal è il post spezialisà da la Confederaziun.[^116]
+<sup>2</sup> L’uffizi federal è il post spezialisà da la Confederaziun.[^112]
 
-###### Art. 43 Excorporaziun d’incumbensas executivas[^117]
+###### Art. 43 Excorporaziun d’incumbensas executivas[^113]
 
 Las autoritads executivas pon delegar incumbensas executivas, en spezial la controlla e la surveglianza, a corporaziuns da dretg public u a persunas privatas.
 
-###### Art. 43a[^118] Segns ecologics e manaschament da l’ambient
+###### Art. 43a[^114] Segns ecologics e manaschament da l’ambient
 
 <sup>1</sup>
 
@@ -1106,9 +1138,9 @@ Il Cussegl federal po decretar prescripziuns davart l’introducziun:
 
 <sup>2</sup> Il Cussegl federal coordinescha las retschertgas e las collecziuns da datas federalas e chantunalas.
 
-<sup>3</sup> El decida, tge indicaziuns retschertgadas davart substanzas e davart organissems sin fundament da la legislaziun davart la tecnica genetica, davart victualias, davart medicaments, davart chemicalias, davart l’agricultura, davart epidemias e davart epidemias d’animals, che ston vegnir messas a disposiziun a l’uffizi federal.[^119]
+<sup>3</sup> El decida, tge indicaziuns retschertgadas davart substanzas e davart organissems sin fundament da la legislaziun davart la tecnica genetica, davart victualias, davart medicaments, davart chemicalias, davart l’agricultura, davart epidemias e davart epidemias d’animals, che ston vegnir messas a disposiziun a l’uffizi federal.[^115]
 
-###### Art. 44a[^120] Plans da mesiras en cas da contaminaziuns da l’aria
+###### Art. 44a[^116] Plans da mesiras en cas da contaminaziuns da l’aria
 
 <sup>1</sup> Sch’igl è cler u sch’i sto vegnir fatg quint che influenzas nuschaivlas u mulestusas da contaminaziuns da l’aria vegnan chaschunadas da pliras funtaunas, fa l’autoritad cumpetenta in plan da las mesiras che gidan a reducir u ad eliminar questas influenzas entaifer in termin fixà (plan da mesiras).
 
@@ -1116,7 +1148,7 @@ Il Cussegl federal po decretar prescripziuns davart l’introducziun:
 
 <sup>3</sup> Sch’in plan prevesa mesiras che pertutgan la cumpetenza da la Confederaziun, fan ils chantuns las dumondas correspundentas al Cussegl federal.
 
-###### Art. 45[^121] Controllas periodicas
+###### Art. 45[^117] Controllas periodicas
 
 Il Cussegl federal po prescriver la controlla regulara da stabiliments sco stgaudaments dad ieli, stabiliments per dismetter ruments u maschinas da construcziun.
 
@@ -1124,17 +1156,17 @@ Il Cussegl federal po prescriver la controlla regulara da stabiliments sco stgau
 
 <sup>1</sup> Mintgin è obligà da dar a las autoritads las infurmaziuns ch’èn necessarias per l’execuziun e, sche necessari, da far u da tolerar scleriments.
 
-<sup>2</sup> Il Cussegl federal u ils chantuns pon ordinar ch’i vegnian manads registers cun indicaziuns davart contaminaziuns da l’aria, davart canera e davart vibraziuns, davart ruments e davart lur dismessa sco er davart il tip, la quantitad ed il giudicament da substanzas e d’organissems, e che quests registers vegnian tegnids en salv e consegnads a las autoritads sin giavisch.[^122]
+<sup>2</sup> Il Cussegl federal u ils chantuns pon ordinar ch’i vegnian manads registers cun indicaziuns davart contaminaziuns da l’aria, davart canera e davart vibraziuns, davart ruments e davart lur dismessa sco er davart il tip, la quantitad ed il giudicament da substanzas e d’organissems, e che quests registers vegnian tegnids en salv e consegnads a las autoritads sin giavisch.[^118]
 
-<sup>3</sup> Il Cussegl federal po ordinar ch’i vegnian fatgas indicaziuns davart substanzas e davart organissems che pon periclitar l’ambient u che duain vegnir mess en circulaziun per l’emprima giada.[^123]
+<sup>3</sup> Il Cussegl federal po ordinar ch’i vegnian fatgas indicaziuns davart substanzas e davart organissems che pon periclitar l’ambient u che duain vegnir mess en circulaziun per l’emprima giada.[^119]
 
-###### Art. 47 Secret d’uffizi[^124]
+###### Art. 47 Secret d’uffizi[^120]
 
-<sup>1 e <sup>2</sup></sup> ...[^125]
+<sup>1 e <sup>2</sup></sup> ...[^121]
 
 <sup>3</sup> Tut las persunas ch’èn incumbensadas cun l’execuziun da questa lescha sco er ils experts ed ils commembers da cumissiuns e da gremis spezialisads suttastattan al secret d’uffizi.
 
-<sup>4</sup> Infurmaziuns confidenzialas che vegnan eruidas cun exequir questa lescha dastgan vegnir surdadas ad autoritads estras ed ad organisaziuns internaziunalas mo, sch’in cunvegna internaziunala, conclus d’organisaziuns internaziunalas u ina lescha federala prescrivan quai.[^126] Il Cussegl federal regla las cumpetenzas e la procedura.[^127]
+<sup>4</sup> Infurmaziuns confidenzialas che vegnan eruidas cun exequir questa lescha dastgan vegnir surdadas ad autoritads estras ed ad organisaziuns internaziunalas mo, sch’in cunvegna internaziunala, conclus d’organisaziuns internaziunalas u ina lescha federala prescrivan quai.[^122] Il Cussegl federal regla las cumpetenzas e la procedura.[^123]
 
 ###### Art. 48 Taxas
 
@@ -1142,7 +1174,7 @@ Il Cussegl federal po prescriver la controlla regulara da stabiliments sco stgau
 
 <sup>2</sup> Per la Confederaziun vegnan las tariffas fixadas dal Cussegl federal, per ils chantuns da l’autoritad ch’è cumpetenta tenor il dretg chantunal.
 
-###### Art. 48a[^128] Projects da pilot
+###### Art. 48a[^124] Projects da pilot
 
 Per realisar projects da pilot innovativs po il Cussegl federal decretar disposiziuns che divergeschan da questa lescha, uschenavant che questas disposiziuns èn limitadas areguard il temp, il lieu e la materia e servan a rimnar experientschas per sviluppar vinavant questa lescha e sia execuziun.
 
@@ -1150,13 +1182,15 @@ Per realisar projects da pilot innovativs po il Cussegl federal decretar disposi
 
 ###### Art. 49 Scolaziun e perscrutaziun
 
-<sup>1</sup> La Confederaziun po promover la scolaziun e la furmaziun supplementara da persunas spezialisadas ch’exequeschan activitads en connex cun la protecziun da l’ambient.[^129]
+<sup>1</sup> La Confederaziun po promover la scolaziun e la furmaziun supplementara da persunas spezialisadas ch’exequeschan activitads en connex cun la protecziun da l’ambient.[^125]
 
-<sup>2</sup> Ella po dar incaricas per lavurs da perscrutaziun e per evaluaziuns da las decisiuns tecnologicas u sustegnair talas.[^130]
+<sup>1bis</sup> Per garantir ina purschida da curs d’auta qualitad po ella conceder contribuziuns ad organisaziuns privatas che porschan curs da scolaziun e da perfecziunament davart l’utilisaziun da products fitosanitars, ils quals cuntegnan substanzas tenor l’artitgel 29. L’autezza da las contribuziuns sa drizza tenor l’interess da la Confederaziun envers in adempliment da las incumbensas sco er tenor las pussaivladads finanzialas da l’organisaziun favurisada; las contribuziuns importan maximalmain 50 pertschient dals custs da curs imputabels. Ils agids finanzials pon er vegnir pajads en furma da pauschalas, che sa basan sin ina stimaziun dals custs d’ina prestaziun furnida en moda effizienta.[^126]
 
-<sup>3</sup> Ella po promover il svilup, la certificaziun e la verificaziun sco er l’introducziun commerziala da stabiliments e da proceduras che permettan da reducir – en l’interess public – la grevezza da l’ambient. Ils agids finanzials na dastgan per regla betg surpassar 50 pertschient dals custs. Els ston vegnir restituids a norma dals retgavs realisads, sch’ils resultats dal svilup vegnan duvrads per intents commerzials. Mintga 5 onns giuditgescha il Cussegl federal en moda generala l’effect da la promoziun e suttametta a las Chombras federalas in rapport dals resultats.[^131]
+<sup>2</sup> Ella po dar incaricas per lavurs da perscrutaziun e per evaluaziuns da las decisiuns tecnologicas u sustegnair talas.[^127]
 
-###### Art. 49a[^132] Infurmaziun, cussegliaziun e plattafurmas
+<sup>3</sup> Ella po promover il svilup, la certificaziun e la verificaziun sco er l’introducziun commerziala da stabiliments e da proceduras che permettan da reducir – en l’interess public – la grevezza da l’ambient. Ils agids finanzials na dastgan per regla betg surpassar 50 pertschient dals custs. Els ston vegnir restituids a norma dals retgavs realisads, sch’ils resultats dal svilup vegnan duvrads per intents commerzials. Mintga 5 onns giuditgescha il Cussegl federal en moda generala l’effect da la promoziun e suttametta a las Chombras federalas in rapport dals resultats.[^128]
+
+###### Art. 49a[^129] Infurmaziun, cussegliaziun e plattafurmas
 
 <sup>1</sup>
 
@@ -1167,13 +1201,13 @@ La Confederaziun po pajar agids finanzials per:
 
 <sup>2</sup> Ils agids finanzials na dastgan betg surpassar 50 pertschient dals custs.
 
-###### Art. 50[^133] Contribuziuns per mesiras per la protecziun da l’ambient per lung da vias
+###### Art. 50[^130] Contribuziuns per mesiras per la protecziun da l’ambient per lung da vias
 
 <sup>1</sup>
 
 En il rom da l’utilisaziun dal retgav net da la taglia sin ielis minerals e da la taxa per l’utilisaziun da las vias naziunalas sa participescha la Confederaziun als custs:
 
-- a. per mesiras per la protecziun da l’ambient per lung da vias naziunalas e da vias principalas che ston vegnir renovadas cun l’agid finanzial federal a norma da las disposiziuns da la Lescha federala dals 22 da mars 1985[^134] davart l’utilisaziun da la taglia liada sin l’ieli mineral (LUMin); tar las vias principalas èn questas contribuziuns ina part integrala da las contribuziuns globalas tenor la LUMin;
+- a. per mesiras per la protecziun da l’ambient per lung da vias naziunalas e da vias principalas che ston vegnir renovadas cun l’agid finanzial federal a norma da las disposiziuns da la Lescha federala dals 22 da mars 1985[^131] davart l’utilisaziun da la taglia liada sin l’ieli mineral (LUMin); tar las vias principalas èn questas contribuziuns ina part integrala da las contribuziuns globalas tenor la LUMin;
 - b. per mesiras da protecziun cunter la canera en cas da sanaziuns en il sectur da l’ulteriura rait da vias sin basa da cunvegnas da program cun ils chantuns; l’autezza da las contribuziuns sa drizza tenor l’efficacitad da las mesiras.
 
 <sup>2</sup> Ils chantuns preschentan a la Confederaziun in rapport davart l’utilisaziun da las contribuziuns per las mesiras per la protecziun da l’ambient per lung da las vias principalas che ston vegnir renovadas cun l’agid finanzial federal, e per lung da las ulteriuras vias.
@@ -1182,9 +1216,9 @@ En il rom da l’utilisaziun dal retgav net da la taglia sin ielis minerals e da
 
 La Confederaziun po conceder contribuziuns als custs per construir e per equipar las installaziuns da mesiraziun, da controlla e da surveglianza ch’èn necessarias per exequir questa lescha, uschenavant che questas installaziuns servan a plirs chantuns.
 
-###### Art. 52[^135]
+###### Art. 52[^132]
 
-###### Art. 53[^136] Collavuraziun internaziunala per la protecziun da l’ambient
+###### Art. 53[^133] Collavuraziun internaziunala per la protecziun da l’ambient
 
 <sup>1</sup>
 
@@ -1195,21 +1229,34 @@ La Confederaziun po conceder contribuziuns:
 - c. per finanziar secretariats da cunvegnas d’ambient internaziunalas che han lur sedia permanenta en Svizra;
 - d. a fonds per sustegnair pajais en svilup ed en transiziun a realisar cunvegnas d’ambient internaziunalas.
 
-<sup>2</sup> Contribuziuns tenor l’alinea 1 litera d vegnan concedidas sco credits generals mintgamai per plirs onns.
+<sup>2</sup> Las contribuziuns tenor l’alinea 1 litera d vegnan concedidas sco credits d’impegn mintgamai per plirs onns.[^134]
 
 <sup>3</sup> Il Cussegl federal surveglia l’utilisaziun efficazia dals meds finanzials deliberads tenor questa lescha e preschenta a l’Assamblea federala in rapport en chaussa.
 
 ## 3. chapitel Procedura
 
-### 1. secziun Giurisdicziun[^137]
+### 1. secziun[^135] Communicaziun electronica en proceduras administrativas
 
-###### Art. 54[^138] ...[^139]
+###### Art. 53a
+
+<sup>1</sup>
+
+Il Cussegl federal po prevair che las partidas stoppian liquidar sin via electronica il barat da documents cun l’autoritad executiva federala, sch’ellas:
+
+- a. fan pretensiuns en proceduras tenor questa lescha; u
+- b. ston ademplir in’obligaziun d’annunzia sin basa da prescripziuns davart la protecziun da l’ambient.
+
+<sup>2</sup> Sch’igl è prescrit tras lescha, ch’ina dumonda inoltrada sin via electronica stoppia vegnir suttascritta, po il Cussegl federal renconuscher – empè da la signatura electronica qualifitgada – in’autra furma per laschar confermar las indicaziuns tras la partida.
+
+### 1a. secziun Giurisdicziun[^136]
+
+###### Art. 54[^137] ...[^138]
 
 La procedura da recurs sa drizza tenor las disposiziuns generalas da la giurisdicziun federala.
 
-### 2. secziun Recurs da las associaziuns cunter disposiziuns davart stabiliments[^140]
+### 2. secziun Recurs da las associaziuns cunter disposiziuns davart stabiliments[^139]
 
-###### Art. 55[^141] Organisaziuns cun dretg da far recurs
+###### Art. 55[^140] Organisaziuns cun dretg da far recurs
 
 <sup>1</sup>
 
@@ -1226,15 +1273,15 @@ Las organisaziuns per la protecziun da l’ambient han il dretg da far recurs cu
 
 <sup>5</sup> Per lur territori d’activitad local pon las organisaziuns autorisar lur sutorganisaziuns chantunalas ed interchantunalas, ch’èn giuridicamain autonomas, da far protesta en general e da far recurs en il cas singul.
 
-###### Art. 55a[^142] Communicaziun da la disposiziun
+###### Art. 55a[^141] Communicaziun da la disposiziun
 
 <sup>1</sup> L’autoritad communitgescha a las organisaziuns sia disposiziun tenor l’artitgel 55 alinea 1 cun ina communicaziun en scrit u cun ina publicaziun en il Fegl uffizial federal u en l’organ da publicaziun chantunal.
 
 <sup>2</sup> Sch’il dretg federal u il dretg chantunal prevesa ina procedura da protesta, ston er vegnir publitgadas las dumondas tenor l’alinea 1.
 
-###### Art. 55b[^143] Perdita da la legitimaziun da far recurs
+###### Art. 55b[^142] Perdita da la legitimaziun da far recurs
 
-<sup>1</sup> Organisaziuns che n’han betg fatg recurs pon sa participar a l’ulteriur andament da la procedura mo pli sco partida, sche la disposiziun vegn midada uschia ch’ella chaschuna in dischavantatg per talas. Per expropriaziuns vala la Lescha federala dals 20 da zercladur 1930[^144] davart l’expropriaziun.
+<sup>1</sup> Organisaziuns che n’han betg fatg recurs pon sa participar a l’ulteriur andament da la procedura mo pli sco partida, sche la disposiziun vegn midada uschia ch’ella chaschuna in dischavantatg per talas. Per expropriaziuns vala la Lescha federala dals 20 da zercladur 1930[^143] davart l’expropriaziun.
 
 <sup>2</sup> Sch’ina organisaziun n’è betg sa participada ad ina procedura da protesta tenor il dretg federal u tenor il dretg chantunal, na po ella betg pli far recurs.
 
@@ -1242,9 +1289,9 @@ Las organisaziuns per la protecziun da l’ambient han il dretg da far recurs cu
 
 <sup>4</sup> Ils alineas 2 e 3 valan er per protestas e per recurs tenor il dretg chantunal cunter plans d’utilisaziun.
 
-###### Art. 55c[^145] Cunvegnas tranter ils petents e las organisaziuns
+###### Art. 55c[^144] Cunvegnas tranter ils petents e las organisaziuns
 
-<sup>1</sup> Sch’ils petents e las organisaziuns fan cunvegnas davart obligaziuns che concernan fatgs dal dretg public, valan quellas exclusivamain sco pretensiuns cuminaivlas a l’autoritad. Quella resguarda il resultat en sia disposiziun u en sia decisiun. Ella renunzia a quai, sch’il resultat cuntegna mancanzas tenor l’artitgel 49 da la Lescha federala dals 20 da december 1968[^146] davart la procedura administrativa.
+<sup>1</sup> Sch’ils petents e las organisaziuns fan cunvegnas davart obligaziuns che concernan fatgs dal dretg public, valan quellas exclusivamain sco pretensiuns cuminaivlas a l’autoritad. Quella resguarda il resultat en sia disposiziun u en sia decisiun. Ella renunzia a quai, sch’il resultat cuntegna mancanzas tenor l’artitgel 49 da la Lescha federala dals 20 da december 1968[^145] davart la procedura administrativa.
 
 <sup>2</sup>
 
@@ -1256,15 +1303,15 @@ Las cunvegnas tranter ils petents e las organisaziuns concernent prestaziuns fin
 
 <sup>3</sup> L’autoritad da recurs n’entra betg en in recurs, sche quel è abusiv u sche l’organisaziun ha pretendì prestaziuns inadmissiblas en il senn da l’alinea 2.
 
-###### Art. 55d[^147] Cumenzament anticipà da las lavurs da construcziun
+###### Art. 55d[^146] Cumenzament anticipà da las lavurs da construcziun
 
 Cun las lavurs da construcziun poi vegnir cumenzà avant che la procedura è terminada, uschenavant ch’il resultat da la procedura na po betg influenzar las lavurs.
 
-###### Art. 55e[^148] Custs da procedura
+###### Art. 55e[^147] Custs da procedura
 
 Sche l’organisaziun perda la procedura, la vegnan adossads ils custs da la procedura da recurs davant las autoritads federalas.
 
-### 3. secziun[^149] Recurs da las associaziuns cunter permissiuns d’organissems
+### 3. secziun[^148] Recurs da las associaziuns cunter permissiuns d’organissems
 
 ###### Art. 55f
 
@@ -1279,15 +1326,15 @@ Cunter permissiuns per metter en circulaziun organissems patogens, che duain veg
 
 <sup>3</sup> Ils artitgels 55*a* e 55*b* alineas 1 e 2 èn applitgabels.
 
-### 4. secziun Recurs da las autoritads e da las vischnancas, expropriaziun, custs da mesiras da segirezza e da reparaziun[^150]
+### 4. secziun Recurs da las autoritads e da las vischnancas, expropriaziun, custs da mesiras da segirezza e da reparaziun[^149]
 
 ###### Art. 56 Recurs da las autoritads
 
-<sup>1</sup> L’uffizi federal è autorisà da far valair ils meds legals dal dretg federal e chantunal cunter disposiziuns da las autoritads chantunalas applitgond questa lescha e sias disposiziuns executivas.[^151]
+<sup>1</sup> L’uffizi federal è autorisà da far valair ils meds legals dal dretg federal e chantunal cunter disposiziuns da las autoritads chantunalas applitgond questa lescha e sias disposiziuns executivas.[^150]
 
 <sup>2</sup> Ils chantuns han il medem dretg en cas da dispitas che pertutgan influenzas che provegnan da chantuns vischins.
 
-<sup>3</sup> ...[^152]
+<sup>3</sup> ...[^151]
 
 ###### Art. 57 Recurs da las vischnancas
 
@@ -1295,15 +1342,34 @@ Las vischnancas han il dretg da far diever dals meds legals tenor il dretg feder
 
 ###### Art. 58 Expropriaziun
 
-<sup>1</sup> Sche l’execuziun da questa lescha pretenda quai, pon la Confederaziun ed ils chantuns far valair il dretg d’expropriaziun necessari u surdar quest dretg a terzs.[^153]
+<sup>1</sup> Sche l’execuziun da questa lescha pretenda quai, pon la Confederaziun ed ils chantuns far valair il dretg d’expropriaziun necessari u surdar quest dretg a terzs.[^152]
 
-<sup>2</sup> En lur prescripziuns executivas pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^154] davart l’expropriaziun saja applitgabla. Els prevesan che la regenza chantunala decidia davart protestas ch’èn anc dispitaivlas.[^155]
+<sup>2</sup> En lur prescripziuns executivas pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^153] davart l’expropriaziun saja applitgabla. Els prevesan che la regenza chantunala decidia davart protestas ch’èn anc dispitaivlas.[^154]
 
-<sup>3</sup> Per ovras ch’èn situadas sin il territori da plirs chantuns vala il dretg federal d’expropriaziun.[^156] Il Departament federal per ambient, traffic, energia e communicaziun decida davart l’expropriaziun.
+<sup>3</sup> Per ovras ch’èn situadas sin il territori da plirs chantuns vala il dretg federal d’expropriaziun.[^155] Il Departament federal per ambient, traffic, energia e communicaziun decida davart l’expropriaziun.
 
-###### Art. 59[^157] Custs per mesiras da segirezza e da reparaziun
+###### Art. 58a[^156] Custs per mesiras da segirezza e da reparaziun
 
 Ils custs da las mesiras che las autoritads prendan per prevegnir ad ina influenza che smanatscha directamain sco er per constatar e per reparar tala vegnan adossads al chaschunader.
+
+### 5. secziun[^157] Sistems d’infurmaziun e da documentaziun
+
+###### Art. 59
+
+<sup>1</sup> L’uffizi federal po manar sistems d’infurmaziun e da documentaziun per la realisaziun electronica da proceduras tenor questa lescha.
+
+<sup>2</sup> Per la realisaziun electronica da proceduras ston l’autenticitad e l’integritad da las datas transmessas esser garantidas.
+
+<sup>3</sup>
+
+L’uffizi federal po render accessibels ils sistems d’infurmaziun e da documentaziun als suandants posts ed a las suandantas persunas:
+
+- a. a l’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC);
+- b. als posts chantunals cumpetents per l’execuziun;
+- c. a las persunas ch’èn suttamessas a l’obligaziun da permissiun u d’annunzia;
+- d. ad ulteriuras persunas ed ad ulteriurs posts designads dal Cussegl federal, sche quai è necessari per ademplir incumbensas ed obligaziuns tenor questa lescha.
+
+<sup>4</sup> Las persunas ed ils posts numnads en l’alinea 3 pon consultar ed elavurar datas persunalas dals sistems d’infurmaziun e da documentaziun, sche quai è necessari per ademplir lur incumbensas ed obligaziuns tenor questa lescha. La consultaziun e l’elavuraziun da datas persunalas spezialmain sensiblas davart persecuziuns u sancziuns administrativas e penalas èn resalvadas a las persunas ed als posts tenor l’alinea 3 literas a, b e d.
 
 # 4. titel[^158] Responsabladad
 
@@ -1392,43 +1458,51 @@ Il dretg da regress surannescha tenor l’artitgel 59*c*. Il termin da 3 onns cu
 
 # 5. titel[^171] Disposiziuns penalas
 
-###### Art. 60 Delicts
+###### Art. 60 Crims e delicts[^172]
 
 <sup>1</sup>
 
-Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià, tgi che fa intenziunadamain il suandant:[^172]
+Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià, tgi che fa intenziunadamain il suandant:[^173]
 
 - a. tralascha las mesiras da segirezza disponidas per impedir catastrofas u cuntrafa al scumond da tschertas proceduras da producziun u da tschertas furmas da deposit (art. 10);
 - b. metta en circulaziun per tschertas utilisaziuns substanzas, da las qualas el sa u sto savair ch’ellas pon periclitar l’ambient u indirectamain l’uman (art. 26);
 - c. metta en circulaziun substanzas senza infurmar il cumprader davart las caracteristicas che pon avair ina influenza per l’ambient (art. 27 al. 1 lit. a) u senza instruir il cumprader, co che las substanzas vegnan applitgadas tenor las prescripziuns (art. 27 al. 1 lit. b);
 - d. applitgescha – cuntrariamain a las instrucziuns – substanzas da maniera ch’ellas, lur derivats u lur ruments pon periclitar l’ambient u indirectamain l’uman (art. 28);
-- e.[^173] violescha prescripziuns davart substanzas u davart organissems (art. 29, 29*b* al. 2, 29*f*, 30*a* lit. b e 34 al. 1);
-- f.[^174] applitgescha organissems da maniera ch’ils princips da l’artitgel 29*a* alinea 1 vegnan violads;
-- g.[^175] applitgescha organissems patogens senza prender tut las mesiras ch’èn necessarias per isolar quests organissems (art. 29*b* al. 1);
-- h.[^176] emetta senza permissiun organissems patogens en l’ambient per experiments u metta en circulaziun senza permissiun organissems patogens per utilisaziuns en l’ambient (art. 29*c* al. 1 e 29*d* al. 3 e 4);
-- i.[^177] metta en circulaziun organissems, dals quals el sa u sto savair ch’ils princips tenor l’artitgel 29*a* alinea 1 vegnan violads tar tschertas utilisaziuns (art. 29*d* al. 1);
-- j.[^178] metta en circulaziun organissems senza infurmar u instruir correspundentamain il cumprader (art. 29*e* al. 1);
-- k.[^179] applitgescha organissems cuntrariamain a las instrucziuns (art. 29*e* al. 2);
-- l.[^180] ...
+- e.[^174] violescha prescripziuns davart substanzas u davart organissems (art. 29, 29*b* al. 2, 29*f*, 30*a* lit. b e 34 al. 1);
+- f.[^175] applitgescha organissems da maniera ch’ils princips da l’artitgel 29*a* alinea 1 vegnan violads;
+- g.[^176] applitgescha organissems patogens senza prender tut las mesiras ch’èn necessarias per isolar quests organissems (art. 29*b* al. 1);
+- h.[^177] emetta senza permissiun organissems patogens en l’ambient per experiments u metta en circulaziun senza permissiun organissems patogens per utilisaziuns en l’ambient (art. 29*c* al. 1 e 29*d* al. 3 e 4);
+- i.[^178] metta en circulaziun organissems, dals quals el sa u sto savair ch’ils princips tenor l’artitgel 29*a* alinea 1 vegnan violads tar tschertas utilisaziuns (art. 29*d* al. 1);
+- j.[^179] metta en circulaziun organissems senza infurmar u instruir correspundentamain il cumprader (art. 29*e* al. 1);
+- k.[^180] applitgescha organissems cuntrariamain a las instrucziuns (art. 29*e* al. 2);
+- l.[^181] ...
 - m. installescha u maina ina deponia senza permissiun (art. 30*e* al. 2);
 - n. na segna betg ruments spezials per la surdada (art. 30*f* al. 2 lit. a) u surdat ruments spezials ad ina interpresa che na posseda nagina permissiun (art. 30*f* al. 2 lit. b);
-- o. prenda en consegna, importescha u exportescha ruments spezials senza permissiun (art. 30*f* al. 2 lit. c e d);
+- o.[^182] prenda en consegna senza permissiun ruments spezials u dispona senza permissiun l’import u l’export da ruments spezials (art. 30*f* al. 2 lit. c e d);
 - p. violescha prescripziuns davart il traffic cun ruments spezials (art. 30*f* al. 1);
-- q.[^181] violescha prescripziuns davart ils ruments (art. 30*a* lit. b);
-- r.[^182] violescha prescripziuns per metter en circulaziun per l’emprima giada lain e products da lain sco er materias primas e products ch’il Cussegl federal ha designà tenor l’artitgel 35*e* alinea 3 (art. 35*e* e 35*f* al. 1 e 2 lit. a);
-- s.[^183] violescha prescripziuns davart la concepziun da products e d’emballadis cun schanegiar las resursas (art. 35*i* al. 1);
-- t.[^184] metta en circulaziun combustibels u carburants che n’adempleschan betg las pretensiuns ecologicas tenor l’artitgel 35*d* alinea 1 u 4, ubain fa indicaziuns faussas u incumplettas en chaussa;
-- u.[^185] cuntrafa al scumond tenor l’artitgel 35*d* alinea 2.
+- q.[^183] violescha prescripziuns davart ils ruments (art. 30*a* lit. b);
+- r.[^184] violescha prescripziuns per metter en circulaziun per l’emprima giada lain e products da lain sco er materias primas e products ch’il Cussegl federal ha designà tenor l’artitgel 35*e* alinea 3 (art. 35*e* e 35*f* al. 1 e 2 lit. a);
+- s.[^185] violescha prescripziuns davart la concepziun da products e d’emballadis cun schanegiar las resursas (art. 35*i* al. 1);
+- t.[^186] metta en circulaziun combustibels u carburants che n’adempleschan betg las pretensiuns ecologicas tenor l’artitgel 35*d* alinea 1 u 4, ubain fa indicaziuns faussas u incumplettas en chaussa;
+- u.[^187] cuntrafa al scumond tenor l’artitgel 35*d* alinea 2.
 
-<sup>2</sup> Sch’il delinquent agescha per negligientscha, vegn el chastià cun in chasti pecuniar da fin a 180 taxas per di.[^186]
+<sup>1bis</sup>
 
-<sup>3</sup> Las cuntravenziuns tenor l’alinea 1 literas t ed u vegnan persequitadas e giuditgadas dal UDSC.[^187]
+En cas da circumstanzas engrevgiantas è il chastì in chasti da detenziun da fin 5 onns u in chasti pecuniar. Circumstanzas engrevgiantas èn avant maun, sche la cuntravenziun:
+
+- a. periclitescha gravantamain l’uman u l’ambient;
+- b. vegn commessa da professiun; u
+- c. vegn commessa dal delinquent sco commember d’ina banda, ch’è s’unida per exequir cuntinuadamain cuntravenziuns cunter questa lescha.[^188]
+
+<sup>2</sup> Sch’il delinquent agescha per negligientscha, vegn el chastià cun in chasti pecuniar da fin a 180 taxas per di.[^189]
+
+<sup>3</sup> Las cuntravenziuns tenor l’alinea 1 literas t ed u vegnan persequitadas e giuditgadas dal UDSC.[^190]
 
 ###### Art. 61 Surpassaments
 
 <sup>1</sup>
 
-Cun ina multa da fin 20 000 francs vegn chastià, tgi che fa intenziunadamain il suandant:[^188]
+Cun ina multa da fin 20 000 francs vegn chastià, tgi che fa intenziunadamain il suandant:[^191]
 
 - a. violescha limitaziuns d’emissiuns decretadas sin basa da questa lescha (art. 12 e 34 al. 1);
 - b. n’observa betg disposiziuns da sanaziun (art. 16 e 32*c* al. 1);
@@ -1437,22 +1511,22 @@ Cun ina multa da fin 20 000 francs vegn chastià, tgi che fa intenziunadamain il
 - e. applitgescha substanzas, a las qualas n’èn agiuntadas naginas infurmaziuns u instrucziuns, da maniera ch’ellas, lur derivats u lur ruments pon periclitar l’ambient u indirectamain l’uman (art. 28);
 - f. arda illegalmain ruments ordaifer stabiliments (art. 30*c* al. 2);
 - g. depositescha ruments ordaifer deponias permessas (art. 30*e* al. 1);
-- h. violescha obligaziuns d’annunzia en connex cun ruments (art. 30*f* al. 4, 30*g* al. 2, 32*b* al. 2 e 3);
-- i.[^189] violescha prescripziuns davart ruments (art. 30*a* lit. a e c, 30*b*, 30*c* al. 3, 30*d*, 30*h* al. 1, 31*b* al. 3, 32*a*<sup>bis</sup>, 32*b* al. 4 e 32*e* al. 1–4);
-- j.[^190] violescha prescripziuns davart il construir cun schanegiar las resursas (art. 35*j* al. 1);
+- h.[^192] violescha obligaziuns d’annunzia en connex cun ruments (art. 32*b* al. 2 e 3);
+- i.[^193] violescha prescripziuns davart ruments (art. 30*a* lit. a e c, 30*b*, 30*c* al. 3, 30*d*, 30*h* al. 1, 31*b* al. 3, 32*a*<sup>bis</sup>, 32*b* al. 4 e 32*e* al. 1–2<sup>bis</sup>);
+- j.[^194] violescha prescripziuns davart il construir cun schanegiar las resursas (art. 35*j* al. 1);
 - k. violescha prescripziuns davart il traffic cun auters ruments (art. 30*g* al. 1);
 - l. na garantescha betg la cuvrida dals custs per la terminaziun, per il manaschi posteriur e per la sanaziun d’ina deponia (art. 32*b* al. 1);
 - m. violescha prescripziuns davart grevezzas fisicalas e davart l’utilisaziun dal terren (art. 33 al. 2 e 34 al. 1 e 2) sco er davart mesiras per reducir la contaminaziun u la grevezza dal terren (art. 34 al. 3);
-- m<sup>bis</sup>.[^191] violescha prescripziuns davart la repersequitabladad da lain e da products da lain sco er da materias primas e da products ch’il Cussegl federal ha designà tenor l’artitgel 35*e* alinea 3, per ils quals è vegnida introducida in’obligaziun da documentaziun (art. 35*g* al. 1);
-- n. violescha prescripziuns davart il metter en circulaziun stabiliments[^192] producids en seria (art. 40);
+- m<sup>bis</sup>.[^195] violescha prescripziuns davart la repersequitabladad da lain e da products da lain sco er da materias primas e da products ch’il Cussegl federal ha designà tenor l’artitgel 35*e* alinea 3, per ils quals è vegnida introducida in’obligaziun da documentaziun (art. 35*g* al. 1);
+- n. violescha prescripziuns davart il metter en circulaziun stabiliments[^196] producids en seria (art. 40);
 - o. refusa da dar a l’autoritad cumpetenta las infurmaziuns dumandadas u fa indicaziuns faussas (art. 46);
-- p.[^193] violescha prescripziuns davart la cuvrida da la responsabladad (art. 59*b*).
+- p.[^197] violescha prescripziuns davart la cuvrida da la responsabladad (art. 59*b*).
 
 <sup>2</sup> Il delinquent vegn chastià cun ina multa, sch’el agescha per negligientscha.
 
 <sup>3</sup> L’emprova e la cumplicitad èn chastiablas.
 
-###### Art. 61a[^194] Omissiun da taxas directivas
+###### Art. 61a[^198] Omissiun da taxas directivas
 
 <sup>1</sup> Cun ina multa che po esser fin tschintg giadas pli gronda che la valur da l’avantatg fiscal illegal, vegn chastià, tgi che procura intenziunadamain in avantatg fiscal illegal a sasez u ad in’autra persuna en connex cun la taxa tenor l’artitgel 35*a*, en spezial tgi che ometta la taxa u obtegna illegalmain ina liberaziun, ina indemnisaziun u ina restituziun da la taxa.
 
@@ -1464,7 +1538,7 @@ Cun ina multa da fin 20 000 francs vegn chastià, tgi che fa intenziunadamain il
 
 <sup>5</sup> L’autoritad da persecuziun e da giudicament è il UDSC.
 
-###### Art. 61b[^195] Periclitaziun da taxas directivas
+###### Art. 61b[^199] Periclitaziun da taxas directivas
 
 <sup>1</sup>
 
@@ -1485,13 +1559,31 @@ Cun ina multa da fin 30 000 francs vegn chastià, tgi che fa intenziunadamain il
 
 ###### Art. 62 Applicaziun dal dretg penal administrativ
 
-<sup>1</sup> Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^196] davart il dretg penal administrativ valan per acts chastiabels tenor questa lescha.
+<sup>1</sup> Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^200] davart il dretg penal administrativ valan per acts chastiabels tenor questa lescha.
 
-<sup>2</sup> Per cuntravenziuns tenor ils artitgels 61*a* e 61*b* valan plinavant las ulteriuras disposiziuns da la Lescha federala davart il dretg penal administrativ.[^197]
+<sup>2</sup> Per cuntravenziuns tenor ils artitgels 61*a* e 61*b* valan plinavant las ulteriuras disposiziuns da la Lescha federala davart il dretg penal administrativ.[^201]
 
-# 6. titel[^198] Disposiziuns finalas
+###### Art. 62a[^202] Agid uffizial
 
-###### Art. 63[^199]
+<sup>1</sup>
+
+Las suandantas autoritads sustegnan ina l’autra e dattan ina a l’autra las infurmaziuns ch’ellas dovran per impedir e per persequitar cuntravenziuns sco er per exequir mesiras tenor la legislaziun davart l’ambient, la protecziun da la natira e da la patria, la protecziun da la cuntrada, la protecziun da las auas, la reducziun da las emissiuns da gas cun effect da serra, la conservaziun dal guaud, la chatscha, la pestga, la tecnica genetica u il traffic cun spezias d’animals e da plantas protegidas:
+
+- a. l’uffizi federal;
+- b. il UDSC;
+- c. l’Uffizi federal da segirezza alimentara e fatgs veterinars;
+- d. l’Uffizi federal da polizia;
+- e. la Procura publica federala;
+- f. las autoritads penalas ed administrativas chantunalas;
+- g. ulteriuras autoritads penalas u administrativas federalas designadas dal Cussegl federal, sche quai è necessari per ademplir incumbensas ed obligaziuns tenor questa legislaziun.
+
+<sup>2</sup> Las infurmaziuns transmessas pon cuntegnair er datas persunalas spezialmain sensiblas davart persecuziuns u sancziuns administrativas e penalas, sche quai è necessari per l’adempliment da las incumbensas ed obligaziuns legalas da las autoritads respectivas.
+
+<sup>3</sup> Disposiziuns pli severas da la Confederaziun e dals chantuns restan resalvadas.
+
+# 6. titel[^203] Disposiziuns finalas
+
+###### Art. 63[^204]
 
 ###### Art. 64 Adattaziun d’ordinaziuns federalas
 
@@ -1501,15 +1593,15 @@ Sche prescripziuns davart l’ambient ch’èn vegnidas decretadas sin basa d’
 
 <sup>1</sup> Uscheditg ch’il Cussegl federal na fa betg explicitamain diever da sia cumpetenza da decretar ordinaziuns, pon ils chantuns decretar atgnas prescripziuns en il rom da questa lescha, suenter avair consultà il Departament federal per ambient, traffic, energia e communicaziun.
 
-<sup>2</sup> Ils chantuns na dastgan fixar naginas novas limitas d’immissiuns, limitas d’alarm u valurs da planisaziun e decretar naginas novas disposiziuns davart valitaziuns da confurmitad da stabiliments producids en seria u davart l’applicaziun da substanzas e d’organissems.[^200] Prescripziuns chantunalas existentas restan valaivlas, fin che prescripziuns correspundentas dal Cussegl federal entran en vigur.
+<sup>2</sup> Ils chantuns na dastgan fixar naginas novas limitas d’immissiuns, limitas d’alarm u valurs da planisaziun e decretar naginas novas disposiziuns davart valitaziuns da confurmitad da stabiliments producids en seria u davart l’applicaziun da substanzas e d’organissems.[^205] Prescripziuns chantunalas existentas restan valaivlas, fin che prescripziuns correspundentas dal Cussegl federal entran en vigur.
 
-###### Art. 65a[^201] Disposiziun transitorica da la midada dals 26 da settember 2014
+###### Art. 65a[^206] Disposiziun transitorica da la midada dals 27 da settember 2024
 
-Dumondas d’indemnisar ils custs da mesiras tenor l’artitgel 32*e* alinea 4 litera b cifra 2 vegnan giuditgadas – en divergenza da l’artitgel 36 da la Lescha da subvenziuns dals 5 d’october 1990[^202] – tenor il dretg che vala il mument da l’inoltraziun da las dumondas, sch’igl è vegnì cumenzà cun las mesiras avant l’entrada en vigur da la midada dals 26 da settember 2014. Las dumondas ston vegnir inoltradas fin il pli tard 2 onns suenter l’entrada en vigur da questa midada.
+Dumondas d’indemnisar ils custs da mesiras tenor l’artitgel 32*e*<sup>bis</sup> alineas 3, 4 litera a, 5 e 12 vegnan giuditgadas – en divergenza da l’artitgel 36 da la Lescha da subvenziuns dals 5 d’october 1990[^207] – tenor il dretg che vala il mument da l’inoltraziun da las dumondas, sche las mesiras èn vegnidas cumenzadas u èn gia terminadas avant l’entrada en vigur da la midada dals 27 da settember 2024. Las dumondas ston vegnir inoltradas a l’uffizi federal il pli tard 2 onns suenter l’entrada en vigur da questa midada.
 
 ###### Art. 66 Midada da leschas federalas
 
-...[^203]
+...[^208]
 
 ###### Art. 67 Referendum ed entrada en vigur
 
@@ -1517,7 +1609,7 @@ Dumondas d’indemnisar ils custs da mesiras tenor l’artitgel 32*e* alinea 4 l
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 1985[^204]
+Data da l’entrada en vigur: 1. da schaner 1985[^209]
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
@@ -1587,95 +1679,95 @@ Data da l’entrada en vigur: 1. da schaner 1985[^204]
 [^66]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
 [^67]: Integrà tras la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da nov. 2006 (AS 2006 2677; BBl 2003 5008, 5043).
 [^68]: Versiun tenor la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da nov. 2006 (AS 2006 2677; BBl 2003 5008, 5043).
-[^69]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da nov. 2013, al. 3 e 4 en vigur dapi il 1. da fan. 2014 (AS 2013 3241; BBl 2012 9391, 9403).
-[^70]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^71]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^72]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^73]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^74]: Versiun tenor la cifra I da la LF dals 20 da mars 2009 (indemnisaziun per la sanaziun d’implants da tir), en vigur dapi il 1. d’oct. 2009 (AS 2009 4739; BBl 2008 9213, 9223).
-[^75]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da mars 2020 (AS 2020 513; BBl 2019 3257, 3269).
-[^76]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da mars 2020 (AS 2020 513; BBl 2019 3257, 3269).
-[^77]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^78]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^79]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^80]: Versiun tenor la cifra I da la LF dals 20 da mars 2009 (indemnisaziun per la sanaziun d’implants da tir), en vigur dapi il 1. d’oct. 2009 (AS 2009 4739; BBl 2008 9213, 9223).
-[^81]: Oriundamain: 4. chap. Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^82]: SR 814.20
-[^83]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^84]: Expressiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435). Questa midada è vegnida resguardada en l’entir decret.
-[^85]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^86]: Versiun tenor la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli, en vigur dapi il 1. da schan. 1997 (AS 1996 3371; BBl 1995 III 137).
-[^87]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^88]: [BS 6 465; AS 1956 587; 1959 1343 art. 11 cifra III; 1973 644; 1974 1857 agiunta cifra 7; 1980 1793 cifra I 1; 1992 1670 cifra III; 1994 1634 cifra I 3; 1995 1816; 1996 3371 agiunta 2 cifra 2; 1997 2465 agiunta cifra 13; 2000 1300 art. 92, 1891 cifra VI 6; 2002 248 cifra I 1 art. 41; 2004 4763 agiunta cifra II 1; 2006 2197 agiunta cifra 50. AS 2007 1411 art. 131 al. 1]. Guardar oz: art. 70 da la Lescha da duana dals 18 da mars 2005 (SR 631.0).
-[^89]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^90]: SR 641.61
-[^91]: Versiun tenor la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli, en vigur dapi il 1. da schan. 1997 (AS 1996 3371; BBl 1995 III 137).
-[^92]: Versiun tenor la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli, en vigur dapi il 1. da schan. 1997 (AS 1996 3371; BBl 1995 III 137).
-[^93]: Integrà tras la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli (AS 1996 3371; BBl 1995 III 137). Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^94]: Integrà tras l’agiunta da la LF dals 21 da mars 2014, en vigur dapi il 1. d’avust 2016 (AS 2016 2661; BBl 2013 5737, 5783).
+[^69]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^70]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^71]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^72]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da nov. 2013, al. 3 e 4 en vigur dapi il 1. da fan. 2014 (AS 2013 3241; BBl 2012 9391, 9403).
+[^73]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^74]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^75]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^76]: Abolì tras la cifra I da la LF dals 27 da sett. 2024, cun effect dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^77]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^78]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^79]: Oriundamain: 4. chap. Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^80]: SR 814.20
+[^81]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^82]: Expressiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435). Questa midada è vegnida resguardada en l’entir decret.
+[^83]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^84]: Abolì tras la cifra I da la LF dals 27 da sett. 2024, cun effect il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^85]: Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4215; BBl 2002 6464). Abolì tras la cifra I da la LF dals 27 da sett. 2024, cun effect dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^86]: SR 631.0
+[^87]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^88]: Versiun tenor la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli, en vigur dapi il 1. da schan. 1997 (AS 1996 3371; BBl 1995 III 137).
+[^89]: Integrà tras la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli (AS 1996 3371; BBl 1995 III 137). Abolì tras la cifra I da la LF dals 27 da sett. 2024, cun effect dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^90]: Integrà tras l’agiunta da la LF dals 21 da mars 2014, en vigur dapi il 1. d’avust 2016 (AS 2016 2661; BBl 2013 5737, 5783).
+[^91]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^92]: Integrà tras la cifra II da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254). Versiun tenor la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 376, BBl 2022 2651).
+[^93]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^94]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
 [^95]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^96]: Integrà tras las cifras I 3 e II da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254). Versiun tenor la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 376, BBl 2022 2651).
-[^97]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^98]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
-[^99]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^100]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^101]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^102]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; 2012 2389; BBl 2005 5351, 5391).
-[^103]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. da schan. 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
-[^104]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
-[^105]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
-[^106]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^107]: Abolì tras l’art. 12 cifra 2 da la Lescha da consultaziun dals 18 da mars 2005, cun effect dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
-[^108]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 6 d’oct. 1995 davart las barrieras tecnicas per il commerzi, en vigur dapi il 1. da fan. 1996 (AS 1996 1725; BBl 1995 II 521).
-[^109]: Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^110]: SR 172.010
-[^111]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^112]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^113]: Oriundamain: al. 3.
+[^96]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^97]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^98]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; 2012 2389; BBl 2005 5351, 5391).
+[^99]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. da schan. 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
+[^100]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
+[^101]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
+[^102]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^103]: Abolì tras l’art. 12 cifra 2 da la Lescha da consultaziun dals 18 da mars 2005, cun effect dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
+[^104]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 6 d’oct. 1995 davart las barrieras tecnicas per il commerzi, en vigur dapi il 1. da fan. 1996 (AS 1996 1725; BBl 1995 II 521).
+[^105]: Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^106]: SR 172.010
+[^107]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^108]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^109]: Oriundamain: al. 3.
+[^110]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^111]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^112]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^113]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^114]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^115]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^116]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^115]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^116]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^117]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^118]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^119]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^120]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^121]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^122]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^123]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^124]: Versiun tenor l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
-[^125]: Abolì tras l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), cun effect dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
-[^126]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
-[^127]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^128]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^129]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^130]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^131]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^132]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^133]: Versiun tenor la cifra II 22 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^134]: SR 725.116.2
-[^135]: Abolì tras la cifra I 10 da la LF dals 19 da mars 2021 davart facilitaziuns administrativas e mesiras da distgargia da las finanzas federalas, cun effect dapi il 1. da schan. 2022 (AS 2021 654; BBl 2020 6985).
-[^136]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4061, 4062; BBl 2002 7911).
-[^137]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^138]: Versiun tenor la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^139]: Abolì tras la cifra I da la LF dals 20 da dec. 2006, cun effect dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^140]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^141]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391). La disposiziun davart l’activitad economica en l’al. 1 lit. b entra en vigur il 1. da fan. 2010 (guardar cifra III al. 3 da la midada menziunada).
+[^118]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^119]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^120]: Versiun tenor l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
+[^121]: Abolì tras l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), cun effect dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
+[^122]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
+[^123]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^124]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^125]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^126]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^127]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^128]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^129]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^130]: Versiun tenor la cifra II 22 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^131]: SR 725.116.2
+[^132]: Abolì tras la cifra I 10 da la LF dals 19 da mars 2021 davart facilitaziuns administrativas e mesiras da distgargia da las finanzas federalas, cun effect dapi il 1. da schan. 2022 (AS 2021 654; BBl 2020 6985).
+[^133]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4061, 4062; BBl 2002 7911).
+[^134]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^135]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^136]: Oriundamain: 1. secziun. Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^137]: Versiun tenor la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^138]: Abolì tras la cifra I da la LF dals 20 da dec. 2006, cun effect dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^139]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^140]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391). La disposiziun davart l’activitad economica en l’al. 1 lit. b entra en vigur il 1. da fan. 2010 (guardar cifra III al. 3 da la midada menziunada).
+[^141]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^142]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^143]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^144]: SR 711
-[^145]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^146]: SR 172.021
+[^143]: SR 711
+[^144]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^145]: SR 172.021
+[^146]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^147]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^148]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^149]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^150]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^151]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^152]: Abolì tras la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
-[^153]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^154]: SR 711
-[^155]: Versiun tenor la cifra 17 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^156]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^157]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^150]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^151]: Abolì tras la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^152]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^153]: SR 711
+[^154]: Versiun tenor la cifra 17 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^155]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^156]: Oriundamain: art. 59. Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^157]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
 [^158]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^159]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^160]: Versiun da la segunda frasa tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -1690,36 +1782,41 @@ Data da l’entrada en vigur: 1. da schaner 1985[^204]
 [^169]: SR 220
 [^170]: Integrà tras la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^171]: Oriundamain: 4. tit.
-[^172]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
-[^173]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^172]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^173]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
 [^174]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^175]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^176]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^177]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^178]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^179]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^180]: Abolì tras la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, cun effect dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^181]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
-[^182]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
-[^183]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^184]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^185]: Integrà tras la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^186]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
-[^187]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^188]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
-[^189]: Versiun tenor la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^190]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^191]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
-[^192]: Pli baud: examinaziuns dals tips e designaziuns.
-[^193]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
-[^194]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 376, BBl 2022 2651).
-[^195]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 376; BBl 2022 2651).
-[^196]: SR 313.0
-[^197]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 376, BBl 2022 2651).
-[^198]: Oriundamain: 5. tit.
-[^199]: Abolì tras la cifra II 32 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^200]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^201]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
-[^202]: SR 616.1
-[^203]: Las midadas pon vegnir consultadas en la AS 1984 1122.
-[^204]: COCF dals 12 da sett. 1984.
+[^180]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^181]: Abolì tras la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, cun effect dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^182]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^183]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
+[^184]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
+[^185]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^186]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^187]: Integrà tras la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^188]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^189]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
+[^190]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra III da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^191]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
+[^192]: Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^193]: Versiun tenor la cifra III da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^194]: Integrà tras la cifra I da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^195]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
+[^196]: Pli baud: examinaziuns dals tips e designaziuns.
+[^197]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
+[^198]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^199]: Integrà tras la cifra 4 da l’agiunta da la LF dals 15 da mars 2024 (AS 2024 376; BBl 2022 2651). Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^200]: SR 313.0
+[^201]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra 4 da l’agiunta da la LF dals 15 da mars 2024, en vigur dapi il 1. da schan. 2025 (AS 2024 376, BBl 2022 2651).
+[^202]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^203]: Oriundamain: 5. tit.
+[^204]: Abolì tras la cifra II 32 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^205]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^206]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (AS 2015 865; BBl 2014 3673, 3685). Versiun tenor la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. d’avr. 2025 (AS 2025 178; BBl 2023 239).
+[^207]: SR 616.1
+[^208]: Las midadas pon vegnir consultadas en la AS 1984 1122.
+[^209]: COCF dals 12 da sett. 1984.
