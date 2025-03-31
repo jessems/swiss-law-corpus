@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "122.1"
 title: "Gesetz über Niederlassung und Aufenthalt"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/122.1/versions/626/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/122.1/versions/1351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13335"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über Niederlassung und Aufenthalt
 
 (NAG)
 
-vom 16.09.2009 (Stand 01.01.2016)
+vom 16.09.2009 (Stand 01.04.2025)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 24 der Bundesverfassung[^1], des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)[^2] sowie des Bundesgesetzes vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG)[^3],
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung von Art. 24 der Bundesverfassung[^1], des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)[^2] sowie des Bundesgesetzes vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG)[^3], \*
 
 beschliesst:
 
@@ -41,24 +41,23 @@ beschliesst:
 
 # 2 Meldeverfahren
 
-###### Art. 4 Meldepflicht 1. Umfang
+###### Art. 4 Meldepflicht 1. meldepflichtiger Sachverhalt \*
 
 <sup>1</sup> Wer umzieht hat sich am vorherigen Wohnsitzort abzumelden und bei der neuen Wohnsitzgemeinde anzumelden.
 
 <sup>2</sup> Meldepflichtig ist auch der Umzug innerhalb einer Gemeinde oder eines Gebäudes.
 
-<sup>3</sup> Ändern sich die angegebenen Daten oder kommen neue hinzu, hat die betroffene Person dies der zuständigen Instanz zu melden.
+<sup>3</sup> Ändern sich die angegebenen Daten oder kommen neue hinzu, hat die betroffene Person diese der Gemeinde zu melden. \*
 
 ###### Art. 5 2. Frist
 
-<sup>1</sup> Die Meldepflicht ist binnen 14 Tagen seit dem Eintritt des meldepflichtigen Sachverhaltes zu erfüllen.
+<sup>1</sup> Die Meldung hat unaufgefordert innert 14 Tagen seit dem Eintritt des meldepflichtigen Sachverhalts zu erfolgen. \*
 
-###### Art. 6 3. zuständige Instanz
+###### Art. 6 \* …
 
-<sup>1</sup> Für die Entgegennahme der Meldungen ist zuständig:
+###### Art. 6a \* 3. Umfang
 
-- 1. für Schweizerbürgerinnen und Schweizerbürger die betreffende Gemeinde;
-- 2. für Ausländerinnen und Ausländer das zuständige kantonale Amt.
+<sup>1</sup> Der Regierungsrat legt in einer Verordnung die mit der Meldung einzureichenden Dokumente fest.
 
 ###### Art. 7 4. Ausnahmen
 
@@ -69,13 +68,13 @@ beschliesst:
 
 ###### Art. 8 5. Meldepflicht bei Kollektivhaushalten
 
-<sup>1</sup> Die Leiterinnen und Leiter von Kollektivhaushalten gemäss Art. 2 lit. a Registerharmonisierungsverordnung (RHV)[^7] haben der Gemeinde auf den Stichtag 31. Dezember die Bewohnerinnen und Bewohner unentgeltlich zu melden.
+<sup>1</sup> Die Kollektivhaushalte gemäss Art. 2 lit. a Registerharmonisierungsverordnung[^7] haben Ein- beziehungsweise Austritt von Bewohnerinnen und Bewohnern innert 14 Tagen unaufgefordert und unentgeltlich der Gemeinde zu melden. \*
 
-<sup>2</sup> Die Meldung hat bis zum 15. Januar des Folgejahres zu erfolgen.
+<sup>2</sup> … \*
 
 ###### Art. 9 Auskunftspflicht Dritter
 
-<sup>1</sup> Wird die Meldepflicht nicht eingehalten, sind gegenüber der zuständigen Instanz zur Auskunft verpflichtet:
+<sup>1</sup> Wird die Meldepflicht nicht eingehalten, sind gegenüber der Gemeinde zur Auskunft verpflichtet: \*
 
 - 1. Arbeitgeberinnen und Arbeitgeber über ihre Mitarbeitenden;
 - 2. Vermieterinnen und Vermieter sowie Liegenschaftsverwaltungen über ihre aktuellen, neuen und früheren Mieterinnen und Mieter;
@@ -84,19 +83,19 @@ beschliesst:
 
 <sup>2</sup> Alle Anbietenden von leitungsgebundenen Dienstleistungen sind verpflichtet, über jene Daten ihrer Kundinnen und Kunden Auskunft zu geben, die zur Bestimmung und Nachführung der Wohnungsidentifikation erforderlich sind.
 
-<sup>3</sup> Die Auskünfte sind unentgeltlich zu erteilen.
+<sup>3</sup> Die Auskünfte sind unentgeltlich zu erteilen. Die Gemeinde kann bei Bedarf eine Frist von 14 Tagen ansetzen. \*
 
-###### Art. 10 Meldung von Amtes wegen
+###### Art. 10 Information von Amtes wegen \*
 
-<sup>1</sup> Erhält eine kantonale oder kommunale Behörde oder ein Amt Kenntnis von einem meldepflichtigen Sachverhalt, meldet sie dies der gemäss Art. 6 zuständigen Instanz.
+<sup>1</sup> Erhält eine kantonale oder kommunale Behörde oder ein Amt Kenntnis von einem meldepflichtigen Sachverhalt, sind die betreffenden Gemeinden zu informieren. \*
 
-<sup>2</sup> Diese fordert die betroffene Person unter Ansetzung einer angemessenen Frist zur Erfüllung ihrer Meldepflicht auf.
+<sup>2</sup> Diese fordern die betroffene Person nach Ablauf der gesetzlichen Meldefrist zur Erfüllung ihrer Meldepflicht auf. Sie setzen eine angemessene Nachfrist an. \*
 
 ###### Art. 11 Wahrheitspflicht
 
 <sup>1</sup> Die Melde- und Auskunftspflichtigen haben wahrheitsgetreu Auskunft über die für die Führung des Einwohnerregisters erforderlichen Daten zu erteilen und ihre Angaben auf Verlangen zu dokumentieren.
 
-<sup>2</sup> Die zuständige Instanz kann die Meldepflichtigen bei der Anmeldung zur Person befragen.
+<sup>2</sup> Die Gemeinde kann die Meldepflichtigen bei der Anmeldung zur Person befragen. \*
 
 # 3 Einwohnerregister
 
@@ -120,45 +119,35 @@ beschliesst:
 
 <sup>2</sup> Er wird durch das kantonale Zivilstandsamt ausgestellt.
 
-###### Art. 15 2. Heimatausweis
+###### Art. 15 2. Interimsausweis \*
 
-<sup>1</sup> Mit dem Heimatausweis bestätigt die Gemeinde, dass die betreffende Person bei ihr den zivilrechtlichen Wohnsitz begründet hat.
+<sup>1</sup> Mit dem Interimsausweis bestätigt die Gemeinde, dass die betreffende Person bei ihr den melderechtlichen Wohnsitz begründet hat. \*
 
-<sup>2</sup> Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, hat Anspruch auf einen Heimatausweis.
+<sup>2</sup> Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, hat Anspruch auf einen Interimsausweis. \*
 
-<sup>3</sup> Die Gültigkeit des Heimatausweises ist entsprechend dem Aufenthaltsgrund zu befristen; eine Verlängerung ist möglich.
+<sup>3</sup> Die Gültigkeit des Interimsausweis ist entsprechend dem Aufenthaltsgrund zu befristen; eine Verlängerung ist möglich. \*
 
 ###### Art. 16 3. Niederlassungsausweis
 
-<sup>1</sup> Der Niederlassungsausweis bestätigt, dass sich die betreffende Person in der Gemeinde niedergelassen hat und den Heimatschein hinterlegt hat.
+<sup>1</sup> Der Niederlassungsausweis bestätigt, dass sich die betreffende Person in der Gemeinde niedergelassen hat. \*
 
 ###### Art. 17 4. Aufenthaltsausweis
 
-<sup>1</sup> Der Aufenthaltsausweis bestätigt, dass die betreffende Person sich in der Gemeinde aufhält und bei ihr den Heimatausweis hinterlegt hat.
+<sup>1</sup> Der Aufenthaltsausweis bestätigt, dass die betreffende Person sich in der Gemeinde aufhält und bei ihr den Interimsausweis hinterlegt hat. \*
 
 <sup>2</sup> Die Gültigkeit des Aufenthaltsausweises ist zu befristen.
 
-###### Art. 18 5. Ausweise gemäss Ausweisgesetz a) Behörden gemäss AwG
+###### Art. 18 5. Ausweise gemäss Ausweisgesetz \*
 
 <sup>1</sup> Pass und Identitätskarte sind die Ausweise gemäss AwG[^10] zum Nachweis der Schweizer Staatsangehörigkeit und der eigenen Identität.
 
 <sup>2</sup> Ausstellende Behörde für die Ausweise gemäss AwG[^11] ist das kantonale Amt.
 
-###### Art. 19 b) Verlustmeldungen
+###### Art. 19–20 \* …
 
-<sup>1</sup> Der Verlust von Ausweisen ist der Kantonspolizei zu melden.
+###### Art. 21 Hinterlegung des Interimsausweises \*
 
-###### Art. 20 Hinterlegung 1. Heimatschein
-
-<sup>1</sup> Niedergelassene haben den Heimatschein zu hinterlegen.
-
-<sup>2</sup> Unmündige, die bei den Eltern oder einem Elternteil leben und das gleiche Bürgerrecht sowie den gleichen Familiennamen haben, müssen keinen Heimatschein hinterlegen.
-
-<sup>3</sup> Die Gemeinde bestätigt die Hinterlegung im Niederlassungsausweis.
-
-###### Art. 21 2. Heimatausweis
-
-<sup>1</sup> Aufenthalterinnen und Aufenthalter haben den Heimatausweis zu hinterlegen.
+<sup>1</sup> Aufenthalterinnen und Aufenthalter haben den Interimsausweis zu hinterlegen. \*
 
 <sup>2</sup> Die Gemeinde bestätigt die Hinterlegung im Aufenthaltsausweis.
 
@@ -166,9 +155,7 @@ beschliesst:
 
 <sup>1</sup> Wer aus einer Gemeinde wegzieht, hat Anspruch auf die Rückgabe der hinterlegten Schriften.
 
-<sup>2</sup> Der Niederlassungsausweis oder der Aufenthaltsausweis ist der Gemeinde zurückzugeben.
-
-<sup>3</sup> Vorbehalten bleiben sichernde Anordnungen anderer Behörden.
+<sup>2–3</sup> … \*
 
 # 5 Gebühren
 
@@ -178,7 +165,7 @@ beschliesst:
 
 <sup>2</sup> Die Erhebung der Gebühren für Ausweise gemäss AwG[^12] richtet sich nach Bundesrecht.
 
-<sup>3</sup> Im Übrigen regelt der Regierungsrat die Gebühren in der Vollzugsverordnung.
+<sup>3</sup> Im Übrigen regelt der Regierungsrat die Gebühren in einer Verordnung. \*
 
 # 6 Rechtsschutz
 
@@ -188,11 +175,11 @@ beschliesst:
 
 ###### Art. 26 Strafbestimmung
 
-<sup>1</sup> Mit Busse bestraft wird, wer die Melde- oder Auskunftspflicht verletzt oder trotz Aufforderung der Pflicht zur Hinterlegung der Schriften oder zur Rückgabe des Niederlassungs- oder des Aufenthaltsausweises nicht nachkommt.
+<sup>1</sup> Mit Busse bestraft wird, wer die Melde- oder Auskunftspflicht verletzt oder trotz Aufforderung der Pflicht zur Hinterlegung des Interimsausweises nicht nachkommt. \*
 
 ###### Art. 27 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung. \*
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
@@ -218,14 +205,74 @@ A 2009, 1669, A 2010, 71
 | 16.09.2009 | 01.03.2010 | Erlass | Erstfassung | A 2009, 1669, A 2010, 71 |
 | 27.05.2015 | 01.01.2016 | Art. 24 | aufgehoben | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 25 | aufgehoben | A 2015, 881, 1338 |
+| 27.11.2024 | 01.04.2025 | Ingress | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 4 | Titel geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 4 Abs. 3 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 5 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 6 | aufgehoben | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 6a | eingefügt | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 8 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 8 Abs. 2 | aufgehoben | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 9 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 9 Abs. 3 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 10 | Titel geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 10 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 10 Abs. 2 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 11 Abs. 2 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 15 | Titel geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 15 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 15 Abs. 2 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 15 Abs. 3 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 16 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 17 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 18 | Titel geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 19 | aufgehoben | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 20 | aufgehoben | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 21 | Titel geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 21 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 22 Abs. 2 | aufgehoben | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 22 Abs. 3 | aufgehoben | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 23 Abs. 3 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 26 Abs. 1 | geändert | 2025-010 |
+| 27.11.2024 | 01.04.2025 | Art. 27 Abs. 1 | geändert | 2025-010 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.09.2009 | 01.03.2010 | Erstfassung | A 2009, 1669, A 2010, 71 |
+| Ingress | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 4 | 27.11.2024 | 01.04.2025 | Titel geändert | 2025-010 |
+| Art. 4 Abs. 3 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 5 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 6 | 27.11.2024 | 01.04.2025 | aufgehoben | 2025-010 |
+| Art. 6a | 27.11.2024 | 01.04.2025 | eingefügt | 2025-010 |
+| Art. 8 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 8 Abs. 2 | 27.11.2024 | 01.04.2025 | aufgehoben | 2025-010 |
+| Art. 9 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 9 Abs. 3 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 10 | 27.11.2024 | 01.04.2025 | Titel geändert | 2025-010 |
+| Art. 10 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 10 Abs. 2 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 11 Abs. 2 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 15 | 27.11.2024 | 01.04.2025 | Titel geändert | 2025-010 |
+| Art. 15 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 15 Abs. 2 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 15 Abs. 3 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 16 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 17 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 18 | 27.11.2024 | 01.04.2025 | Titel geändert | 2025-010 |
+| Art. 19 | 27.11.2024 | 01.04.2025 | aufgehoben | 2025-010 |
+| Art. 20 | 27.11.2024 | 01.04.2025 | aufgehoben | 2025-010 |
+| Art. 21 | 27.11.2024 | 01.04.2025 | Titel geändert | 2025-010 |
+| Art. 21 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 22 Abs. 2 | 27.11.2024 | 01.04.2025 | aufgehoben | 2025-010 |
+| Art. 22 Abs. 3 | 27.11.2024 | 01.04.2025 | aufgehoben | 2025-010 |
+| Art. 23 Abs. 3 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
 | Art. 24 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 | Art. 25 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 26 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
+| Art. 27 Abs. 1 | 27.11.2024 | 01.04.2025 | geändert | 2025-010 |
 
 [^1]: SR 101
 [^2]: SR 431.02
