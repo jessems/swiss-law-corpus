@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2023-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/5383/show_as_json"
+version: "2025-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/5530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.07.2023)
+Vom 25.06.2007 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -35,11 +35,21 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung gilt mit Ausnahme von § 15 nicht für die Pensionskasse Kanton Solothurn.
 
+###### § 1<sup>ter</sup>\* Geltungsbereich Solothurnische Gebäudeversicherung
+
+<sup>1</sup> Soweit diese Verordnung für die Solothurnische Gebäudeversicherung besondere Bestimmungen enthält, gehen diese den für die selbständigen Anstalten geltenden Regelungen vor.
+
 ###### § 2 Einreihung und Einstufung in Verwaltung, Anstalten und kantonalen Schulen
 
 <sup>1</sup> Für die Einreihung in Verwaltung, selbständigen Anstalten und kantonalen Schulen sowie für die Einstufung ist das Personalamt zuständig, soweit die Lohnklassen 1-23 betroffen sind; das Personalamt handelt auf Vorschlag der Dienststelle. Bei Differenzen entscheidet der Regierungsrat.
 
 <sup>2</sup> Für die Einreihung und die Einstufung ab der Lohnklasse 24 ist der Regierungsrat zuständig.
+
+###### § 2<sup>bis</sup>\* Einreihung und Einstufung bei der Solothurnischen Gebäudeversicherung
+
+<sup>1</sup> Für die Einreihung bei der Solothurnischen Gebäudeversicherung ist das Personalamt zuständig, es handelt auf Vorschlag der Solothurnischen Gebäudeversicherung. Bei Differenzen entscheidet der Regierungsrat.
+
+<sup>2</sup> Für die Einstufung ist die Solothurnische Gebäudeversicherung zuständig.
 
 ###### § 3 Einreihung und Einstufung an den Gerichten
 
@@ -79,11 +89,12 @@ beschliesst:
 
 - a) das Personalamt für:
   -  die vom Kantonsrat zu wählenden Beamten oder Beamtinnen sowie die Angestellten der kantonalen Verwaltung und der unselbständigen Anstalten;
-  -  den Geschäftsleiter oder die Geschäftsleiterin der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn sowie für den Direktor oder die Direktorin der Solothurnischen Gebäudeversicherung und der Kantonalen Pensionskasse Solothurn;
+  -  den Geschäftsleiter oder die Geschäftsleiterin der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn sowie für den Direktor oder die Direktorin der Kantonalen Pensionskasse Solothurn;
   -  den Direktor oder die Direktorin der land- und hauswirtschaftlichen Schule Wallierhof;
   -  die Angehörigen des Polizeikorps;
   -  die Lehrpersonen an den kantonalen Schulen;
 - b) die Gerichtsverwaltungskommission für die Arbeitnehmenden der Gerichte;
+- b<sup>bis</sup>)\* der Verwaltungsrat der Solothurnischen Gebäudeversicherung für den Vorsitzenden oder die Vorsitzende der Geschäftsleitung der Solothurnischen Gebäudeversicherung;
 - c) die Solothurner Spitäler AG für die Arbeitnehmenden der Spitäler;
 - d) die Ausgleichskasse des Kantons Solothurn, die Invalidenversicherungs-Stelle des Kantons Solothurn, die Solothurnische Gebäudeversicherung und die Kantonale Pensionskasse Solothurn für die ihnen unterstellten Arbeitnehmenden;
 - e) die haus- und landwirtschaftliche Schule Wallierhof für die Landwirtschaftslehrpersonen, die Hausangestellten und das Personal des Gutsbetriebes;
@@ -133,6 +144,8 @@ beschliesst:
 
 <sup>4</sup> Die Solothurner Spitäler AG stellt die Arbeitnehmenden der Spitäler an.
 
+<sup>4<sup>bis</sup></sup> Die Solothurnische Gebäudeversicherung stellt die Arbeitnehmenden der Solothurnischen Gebäudeversicherung an.\*
+
 <sup>5</sup> Die land- und hauswirtschaftliche Schule Wallierhof stellt die Hausangestellten und das Personal des Gutsbetriebes an.
 
 <sup>6</sup> Für die Lehrpersonen der Volksschule gilt die Spezialgesetzgebung.\*
@@ -157,7 +170,7 @@ beschliesst:
 
 <sup>1</sup> Das Finanzdepartement nimmt namens des Kantons zu vermögensrechtlichen Ansprüchen aus Beamten- oder Anstellungsrecht Stellung. Es vertritt den Kanton vor Gericht.
 
-<sup>2</sup> Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.
+<sup>2</sup> Die Solothurner Spitäler AG und die Solothurnische Gebäudeversicherung nehmen selbst Stellung und treten selbst vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.\*
 
 <sup>3</sup> Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschullehrpersonen Stellung und treten selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.\*
 
@@ -165,7 +178,7 @@ beschliesst:
 
 <sup>1</sup> Zur Gewährleistung der einheitlichen Anwendung der personalrechtlichen Bestimmungen hat das Personalamt gegenüber den dezentralen Anstellungsbehörden und den Ämtern ein Aufsichts- und Weisungsrecht.
 
-<sup>2</sup> Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass von Weisungen an.\*
+<sup>2</sup> Das Personalamt hört die Solothurner Spitäler AG und die Solothurnische Gebäudeversicherung vor dem Erlass von Weisungen an.\*
 
 ## 3.2. Verwaltung und kantonale Anstalten
 
@@ -259,6 +272,33 @@ beschliesst:
 
 <sup>2</sup> Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass solcher Weisungen an.
 
+## 3.4. Solothurnische Gebäudeversicherung\*
+
+###### § 25<sup>bis</sup>\* Vollzug des Personalrechts
+
+<sup>1</sup> Der Solothurnischen Gebäudeversicherung stehen beim Vollzug des Personalrechts alle Befugnisse zu, welche die Personalgesetzgebung der Anstellungsbehörde zuweist. Sie hat insbesondere folgende Kompetenzen:
+
+- a) Festsetzung des Anfangslohns (§ 131 GAV[^5].);
+- b) Einstufung in eine Einstiegsklasse (§ 132 GAV);
+- c) Verweigerung des Erfahrungszuschlags (§ 133 Abs. 2 GAV);
+- d) Feststellung des Anspruchs auf bezahlten Urlaub als Treueprämie (§ 168 GAV);
+- e) Feststellung und Kürzung des Anspruchs auf ein Dienstaltersgeschenk (§ 171 GAV);
+- f) Abschluss von Rückzahlungsvereinbarungen (§ 197 GAV);
+- g) Anstellung von Praktikanten (§ 325 GAV);
+- h) Beendigung des Anstellungsverhältnisses im gegenseitigen Einvernehmen (§ 47 Abs. 1 GAV);
+- i) die fristlose Auflösung des Anstellungsverhältnisses aus wichtigen Gründen (§ 28 Abs. 4 Bst. b) StPG;[^6].);
+- j) die Verlängerung des Anstellungsverhältnisses nach Ablauf des ordentlichen Rücktrittsalters (§ 49 Abs. 2 GAV);
+- k) den Entscheid über die Höhe des Leistungsbonus bei Differenzen zwischen Vorgesetzten und Arbeitnehmenden (§ 139 Abs. 4 GAV);
+- l) den Entscheid über einen zusätzlichen Lohnnachgenuss (§ 49 Abs. 2 StPG);
+- m) den Entscheid über den Rechtsbeistand (§ 207 Abs. 3 GAV);
+- n) die ausnahmsweise Erhöhung des Grundlohnes um höchstens 20 Prozent (§ 240 Bst. b GAV);
+- o) die Ermächtigung zur Aussage vor Gericht (§ 39 Abs. 4 StPG);
+- p) den Entscheid über die Bewilligung von unbezahltem Urlaub (§ 122 Abs. 3 GAV);
+- q) Entgegennahme der Meldungen von öffentlichen Ämtern und Nebenbeschäftigungen sowie Entscheid über die Zulassung (§§ 63 und 65 GAV);
+- r) Erlass von Weisungen über Inhalt und Form der Stellenbeschreibung sowie über das Stelleninserat.
+
+<sup>2</sup> Die Solothurnische Gebäudeversicherung regelt die internen Zuständigkeiten in einem Reglement.
+
 # 4. Vermögensrechtliche Bestimmungen
 
 ###### § 26 Verpflegung in staatlichen Anstalten und Betrieben
@@ -335,7 +375,7 @@ beschliesst:
 
 ###### § 34 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über den Vollzug des Personalrechts durch die Solothurner Spitäler AG vom 20. Dez. 2005[^5] ist aufgehoben.
+<sup>1</sup> Die Verordnung über den Vollzug des Personalrechts durch die Solothurner Spitäler AG vom 20. Dez. 2005[^7] ist aufgehoben.
 
 ###### § 35 Inkrafttreten
 
@@ -376,6 +416,15 @@ GS 102, 133
 | 19.12.2017 | 01.03.2018 | § 1<sup>bis</sup> | eingefügt | GS 2017, 58 |
 | 02.05.2023 | 01.07.2023 | § 7 Abs. 1 | geändert | GS 2023, 12 |
 | 02.05.2023 | 01.07.2023 | § 9 Abs. 1 | geändert | GS 2023, 12 |
+| 27.01.2025 | 01.04.2025 | § 1<sup>ter</sup> | eingefügt | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 2<sup>bis</sup> | eingefügt | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 8 Abs. 1, a), 2. | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 8 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 13 Abs. 4<sup>bis</sup> | eingefügt | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 16 Abs. 2 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 16 <sup>bis</sup> Abs. 2 | geändert | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | Titel 3.4. | eingefügt | GS 2025, 1 |
+| 27.01.2025 | 01.04.2025 | § 25<sup>bis</sup> | eingefügt | GS 2025, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -383,19 +432,26 @@ GS 102, 133
 |---|---|---|---|---|
 | Erlass | 25.06.2007 | 01.09.2007 | Erstfassung | GS 102, 133 |
 | § 1<sup>bis</sup> | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 58 |
+| § 1<sup>ter</sup> | 27.01.2025 | 01.04.2025 | eingefügt | GS 2025, 1 |
+| § 2<sup>bis</sup> | 27.01.2025 | 01.04.2025 | eingefügt | GS 2025, 1 |
 | § 5 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
 | § 5 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 5 Abs. 2 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 5 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 7 Abs. 1 | 02.05.2023 | 01.07.2023 | geändert | GS 2023, 12 |
+| § 8 Abs. 1, a), 2. | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
 | § 8 Abs. 1, a), 5. | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
+| § 8 Abs. 1, b<sup>bis</sup>) | 27.01.2025 | 01.04.2025 | eingefügt | GS 2025, 1 |
 | § 8 Abs. 1, f) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 9 Abs. 1 | 02.05.2023 | 01.07.2023 | geändert | GS 2023, 12 |
+| § 13 Abs. 4<sup>bis</sup> | 27.01.2025 | 01.04.2025 | eingefügt | GS 2025, 1 |
 | § 13 Abs. 6 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13 Abs. 7 | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
+| § 16 Abs. 2 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
 | § 16 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 16 <sup>bis</sup> | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
 | § 16 <sup>bis</sup> Abs. 2 | 05.07.2016 | 01.10.2016 | eingefügt | GS 2016, 23 |
+| § 16 <sup>bis</sup> Abs. 2 | 27.01.2025 | 01.04.2025 | geändert | GS 2025, 1 |
 | § 17 Abs. 1, b<sup>bis</sup>) | 28.05.2013 | 01.06.2013 | eingefügt | GS 2013, 18 |
 | § 19 Abs. 2, k) | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
 | § 19 Abs. 2, o) | 05.07.2016 | 01.10.2016 | eingefügt | GS 2016, 23 |
@@ -404,9 +460,13 @@ GS 102, 133
 | § 21 Abs. 1 | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
 | § 21 Abs. 2 | 05.07.2016 | 01.10.2016 | eingefügt | GS 2016, 23 |
 | § 25 Abs. 1 | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
+| Titel 3.4. | 27.01.2025 | 01.04.2025 | eingefügt | GS 2025, 1 |
+| § 25<sup>bis</sup> | 27.01.2025 | 01.04.2025 | eingefügt | GS 2025, 1 |
 
 [^1]: BGS 126.1.
 [^2]: BGS 126.3.
 [^3]: BGS 121.11.
 [^4]: BGS 124.11.
-[^5]: GS 100, 310 (BGS 817.113).
+[^5]: BGS 126.3.
+[^6]: BGS 126.1.
+[^7]: GS 100, 310 (BGS 817.113).
