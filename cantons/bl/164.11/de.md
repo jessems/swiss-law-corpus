@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "164.11"
 title: "Verordnung zum Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 lang: "de"
-version: "2024-03-14"
-source: "https://www.lexfind.ch/tolv/248888/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/252957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die elektronische Geschäftsabwicklung
 und Kommunikation (E-Government-Verordnung, Vo EGovG)
-Vom 14. Dezember 2021 (Stand 14. März 2024)
+Vom 14. Dezember 2021 (Stand 1. April 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die elektronische Geschäftsabwicklung
@@ -266,8 +266,8 @@ GS 2021.116
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -576,6 +576,26 @@ Anhang 3
 eingefügt
 
 GS 2024.013
+
+17.12.2024
+
+01.04.2025
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2024.080
+
+17.12.2024
+
+01.04.2025
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2024.080
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -585,10 +605,10 @@ GS 2021.116
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -886,6 +906,16 @@ eingefügt
 
 GS 2024.013
 
+Anhang 2
+
+17.12.2024
+
+01.04.2025
+
+Inhalt geändert
+
+GS 2024.080
+
 Anhang 3
 
 12.03.2024
@@ -895,6 +925,16 @@ Anhang 3
 eingefügt
 
 GS 2024.013
+
+Anhang 3
+
+17.12.2024
+
+01.04.2025
+
+Inhalt geändert
+
+GS 2024.080
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -938,11 +978,11 @@ Behördengänge
 
 1/1
 
-164.11-Anhang 2, Stand 14.03.2024
+164.11-Anhang 2, Stand 01.04.2025
 
 Anhang 2: Anerkannte elektronische Identitäten gemäss
 § 11 Abs. 2 E-Government-Gesetz
-(Stand 14. März 2024)
+(Stand 1. April 2025)
 
 Name
 
@@ -961,14 +1001,24 @@ GovG i. V. m. § 11
 im BL-Konto
 Abs. 2 E-GovG
 
+AGOV
+
+Schweizerische
+Eidgenossenschaft
+
+Identifikation und §§ 13 und 14 Vo EAuthentisierung
+GovG i. V. m. § 11
+im BL-Konto
+Abs. 2 E-GovG
+
 1/1
 
 1
 
-164.11-Anhang 3, Stand 14.03.2024
+164.11-Anhang 3, Stand 01.04.2025
 
 Anhang 3: Daten im BL-Konto gemäss § 15 Vo E-GovG
-(Stand 14. März 2024)
+(Stand 1. April 2025)
 
 Kategorie
 
@@ -985,10 +1035,11 @@ Beschrieb
 
 Daten, die von der Anbieterin
 bzw. vom Anbieter der elektronischen Identität dem Kanton automatisch übermittelt werden,
-wenn sich die Benutzerin zbw.
+wenn sich die Benutzerin bzw.
 der Benutzer im BL-Konto anmeldet.
 
 Mobile Telefonnummer
+Wohnadresse
 Verknüpfte elektronische
 Identität
 Vertrauensstufe der elektronischen Identität
@@ -1008,14 +1059,16 @@ aktiv/inaktiv)
 Mitteilungen und Dokumente aus Leistungsbezug
 bzw. Behördengang
 Persönliche Mitteilungen
-Stellvertretungsregelungen
 
 Protokolldaten im Zusammenhang mit dem Bezug von Leistungen
 
 2
+
+164.11-Anhang 3, Stand 01.04.2025
+Stellvertretungsregelungen
+
 Zugangsdaten
 
-164.11-Anhang 3, Stand 14.03.2024
 Zusätzliche Identifikations- Pro angeschlossene Leistung
 merkmale, die BL-Konto
 bzw. Behördengang; Bsp.
