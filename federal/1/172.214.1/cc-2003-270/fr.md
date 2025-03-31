@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-270-20240101-fr-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-270-20250401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de la défense, de 
 
 (Org-DDPS)
 
-du 7 mars 2003 (État le 1<sup>er</sup> janvier 2024)
+du 7 mars 2003 (État le 1<sup>er</sup> avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -361,7 +361,7 @@ Dans ce cadre, il assume notamment les tâches suivantes:
 - n. il accorde ses mesures avec celles des cantons, des communes et des organisations sportives et collabore avec eux;
 - o.[^61] il collabore dans des organisations et au sein d’enceintes internationales de son domaine de compétences.
 
-# Section 9[^62] Office fédéral de la cybersécurité
+## Section 9[^62] Office fédéral de la cybersécurité
 
 ###### Art. 15a
 
@@ -369,15 +369,16 @@ Dans ce cadre, il assume notamment les tâches suivantes:
 
 <sup>2</sup>
 
-Pour atteindre cet objectif, il assume notamment les tâches suivantes:
+Il assume notamment les tâches suivantes:[^63]
 
 - a. il coordonne les travaux de la Confédération dans le domaine de la cybersécurité;
 - b. il réalise des analyses techniques pour évaluer et contrer les cyberincidents et les cybermenaces, ainsi que pour identifier et éliminer les vulnérabilités dans le cadre de la protection de la Suisse contre les cybermenaces;
 - c. il reçoit les annonces de cyberincidents et de cybermenaces et analyse leur importance pour la protection de la Suisse contre les cybermenaces; il gère à cet effet le guichet national en matière des cybermenaces;
 - d. il publie des informations relatives aux cyberincidents dès lors que cela est utile à la protection contre les cybermenaces;
 - e. il alerte les autorités, les organisations et les personnes concernées en cas de cybermenace immédiate ou de cyberattaque en cours;
-- f. il aide les exploitants d’infrastructures critiques à se protéger contre les cybermenaces; il gère à cet effet l’équipe d’intervention en cas d’urgence informatique (*Computer Emergency Response Team [CERT])*;
-- g. il élabore la cyberstratégie nationale à l’intention du Conseil fédéral et coordonne sa mise en œuvre.
+- f.[^64] il gère l’équipe nationale d’intervention en cas d’urgence informatique;
+- g. il élabore la cyberstratégie nationale à l’intention du Conseil fédéral et coordonne sa mise en œuvre;
+- h.[^65] il représente la Suisse dans les organes internationaux de cybersécurité.
 
 # Chapitre 3 Dispositions finales
 
@@ -387,7 +388,7 @@ Le DDPS édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 
 ###### Art. 17 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports[^63] est abrogée.
+<sup>1</sup> L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports[^66] est abrogée.
 
 <sup>2</sup> La modification du droit actuel figure dans l’annexe.
 
@@ -401,7 +402,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^64]
+…[^67]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -427,7 +428,7 @@ Annexe
 [^22]: Abrogé par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1785).
 [^24]: Abrogées par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
-[^25]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 16 août 2017 sur la surveillance des activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
+[^25]: Introduite par l’annexe ch. 3 de l’O du 16 août 2017 sur la surveillance des activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
 [^26]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6549).
 [^27]: Introduite par le ch. I de l’O du 15 nov. 2017 (RO 2017 6549). Abrogée par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
 [^28]: Introduite par le ch. II de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
@@ -465,5 +466,8 @@ Annexe
 [^60]: Abrogée par le ch. I de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
 [^61]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 392).
 [^62]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^63]: [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 app. 2 ch. 1 1453, 2003 237]
-[^64]: La mod. peut être consultée au RO 2003 1808.
+[^63]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
+[^64]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
+[^65]: Introduite par l’annexe ch. 1 de l’O du 7 mars 2025 sur la cybersécurité, en vigueur depuis le 1er avr. 2025 (RO 2025 169).
+[^66]: [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 app. 2 ch. 1 1453, 2003 237]
+[^67]: La mod. peut être consultée au RO 2003 1808.
