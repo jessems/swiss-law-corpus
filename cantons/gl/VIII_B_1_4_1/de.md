@@ -3,262 +3,112 @@ jurisdiction: "GL"
 number: "VIII B/1/4/1"
 title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/243280/de"
+version: "2025-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/1/versions/2550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7427"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII B/1/4/1
-Verordnung über den Vollzug der Umweltschutz- und
-der Gewässerschutzgesetzgebung *
-Vom 21. März 2006 (Stand 1. Januar 2018)
+
+Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung \*
+
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), das Einführungsgesetz vom 7. Mai 1989 zum Bundesgesetz über den Umweltschutz
-(kantonales Umweltschutzgesetz)2), das Einführungsgesetz vom 7. Mai 1995
-zum Bundesgesetz über den Schutz der Gewässer (Einführungsgesetz zum
-Gewässerschutzgesetz)3), die Verordnung vom 26. Juni 1991 zum kantonalen
-Umweltschutzgesetz4) und die Verordnung vom 20. Dezember 1995 zum Einführungsgesetz zum Gewässerschutzgesetz (kantonale Gewässerschutzverordnung)5),
+
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^1], das Einführungsgesetz vom 7. Mai 1989 zum Bundesgesetz über den Umweltschutz (kantonales Umweltschutzgesetz)[^2], das Einführungsgesetz vom 7. Mai 1995 zum Bundesgesetz über den Schutz der Gewässer (Einführungsgesetz zum Gewässerschutzgesetz)[^3], die Verordnung vom 26. Juni 1991 zum kantonalen Umweltschutzgesetz[^4] und die Verordnung vom 20. Dezember 1995 zum Einführungsgesetz zum Gewässerschutzgesetz (kantonale Gewässerschutzverordnung)[^5],
+
 verordnet:
-Art. 1
 
-Departement Bau und Umwelt
+###### Art. 1 Departement Bau und Umwelt
 
-Das Departement Bau und Umwelt ist das zuständige Departement im Sinne des kantonalen Umweltschutzgesetzes, des Einführungsgesetzes zum
-Gewässerschutzgesetz, der Verordnung zum kantonalen Umweltschutzgesetz und der kantonalen Gewässerschutzverordnung.
-2
-Es ist zudem zuständige Behörde nach der Bundesgesetzgebung über den
-Umwelt- und den Gewässerschutz und für alle Fragen zuständig, soweit in
-den kantonalen Erlassen über den Umwelt- und den Gewässerschutz keine
-andere Behörde bezeichnet ist.
-1
+<sup>1</sup> Das Departement Bau und Umwelt ist das zuständige Departement im Sinne des kantonalen Umweltschutzgesetzes, des Einführungsgesetzes zum Gewässerschutzgesetz, der Verordnung zum kantonalen Umweltschutzgesetz und der kantonalen Gewässerschutzverordnung.
 
-Art. 2
+<sup>2</sup> Es ist zudem zuständige Behörde nach der Bundesgesetzgebung über den Umwelt- und den Gewässerschutz und für alle Fragen zuständig, soweit in den kantonalen Erlassen über den Umwelt- und den Gewässerschutz keine andere Behörde bezeichnet ist.
 
-Abteilung Umweltschutz und Energie; Umweltschutz- und
-Gewässerschutzfachstelle
+###### Art. 2 Abteilung Umweltschutz und Energie; Umweltschutz- und Gewässerschutzfachstelle
 
-Die Abteilung Umweltschutz und Energie nimmt alle Aufgaben wahr, die in
-den Erlassen gemäss Artikel 1 Absatz 1 der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich etwas anderes
-vorgesehen ist.
-2
-Sie führt die kantonale Umweltschutzfachstelle und die kantonale Gewässerschutzfachstelle.
-1
+<sup>1</sup> Die Abteilung Umweltschutz und Energie nimmt alle Aufgaben wahr, die in den Erlassen gemäss Artikel 1 Absatz 1 der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich etwas anderes vorgesehen ist.
 
-1)
-2)
-3)
-4)
-5)
+<sup>2</sup> Sie führt die kantonale Umweltschutzfachstelle und die kantonale Gewässerschutzfachstelle.
 
-GS I A/1/1
-GS VIII B/1/3
-GS VIII B/21/1
-GS VIII B/1/4
-GS VIII B/21/4
+###### Art. 3 Hauptabteilung Mobilität und Tiefbau \*
 
-SBE IX/7 383
+<sup>1</sup> Die Hauptabteilung Mobilität und Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der Verordnung zum kantonalen Umweltschutzgesetz. \*
 
-1
+###### Art. 4 Arbeitsinspektorat
 
-VIII B/1/4/1
-Art. 3
+<sup>1</sup> Das Arbeitsinspektorat ist die zuständige kantonale Behörde im Sinne von Artikel 19a Absatz 2 des kantonalen Umweltschutzgesetzes.
 
-Hauptabteilung Tiefbau
+###### Art. 5 Zuständigkeiten beim Strahlenschutz
 
-Die Hauptabteilung Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den
-Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im
-Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der
-Verordnung zum kantonalen Umweltschutzgesetz.
-1
+<sup>1</sup> Dem Departement Finanzen und Gesundheit obliegt der Vollzug der Artikel 102 und 109 der Strahlenschutzverordnung, die Lebensmittel betreffen. Das Departement für Bau und Umwelt vollzieht die Artikel 110 – 118 dieser Verordnung, die Radon betreffen.
 
-Art. 4
+###### Art. 6 Düngerberatung
 
-Arbeitsinspektorat
+<sup>1</sup> Die Düngerberatung gemäss Artikel 8 Absatz 3 des Einführungsgesetzes zum Gewässerschutzgesetz wird im Rahmen der landwirtschaftlichen Beratung gemäss dem kantonalen Landwirtschaftsgesetz[^6] und der Verordnung über die landwirtschaftliche Ausbildung und Beratung[^7] gewährleistet.
 
-Das Arbeitsinspektorat ist die zuständige kantonale Behörde im Sinne von
-Artikel 19a Absatz 2 des kantonalen Umweltschutzgesetzes.
-1
+###### Art. 7 Zuständigkeiten im Chemikalienrecht
 
-Art. 5
+<sup>1</sup> Im Bereich besonders gefährlicher Stoffe, Zubereitungen und Gegenstände gelten die nachfolgenden Zuständigkeiten.
 
-Zuständigkeiten beim Strahlenschutz
+<sup>2</sup> Die Abteilung Umweltschutz und Energie vollzieht folgende Erlasse des Bundes:
 
-Dem Departement Finanzen und Gesundheit obliegt der Vollzug der Artikel 102 und 109 der Strahlenschutzverordnung, die Lebensmittel betreffen.
-Das Departement für Bau und Umwelt vollzieht die Artikel 110 – 118 dieser
-Verordnung, die Radon betreffen.
-1
+- a. die Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen;
+- b. die Verordnung über die Fachbewilligung für die allgemeine Schädlingsbekämpfung;
+- c. die Verordnung über die Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln;
+- d. die Verordnung über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im Gartenbau;
+- e. die Verordnung über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in speziellen Bereichen;
+- f. die Verordnung über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der Waldwirtschaft;
+- g. die Verordnung über die Fachbewilligung für die Verwendung von Holzschutzmitteln und
+- h. die Verordnung über die Fachbewilligung für den Umgang mit Kältemitteln.
 
-Art. 6
+<sup>3</sup> Der Kantonschemiker oder die Kantonschemikerin vollzieht folgende Erlasse des Bundes: \*
 
-Düngerberatung
+- a. die Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen;
+- b. die Verordnung über das Inverkehrbringen von und den Umgang mit Biozidprodukten;
+- c. die Verordnung über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern;
+- d. die Verordnung über die Chemikalien-Ansprechperson;
+- e. \* …
+- f. die Verordnung über die erforderliche Sachkenntnis zur Abgabe besonders gefährlicher Stoffe und Zubereitungen;
+- g. die Verordnung über das Inverkehrbringen von Dünger (mit Fachunterstützung der Abteilung Umweltschutz und Energie) und
+- h. die Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (mit Fachunterstützung der Abteilung Umweltschutz und Energie).
 
-Die Düngerberatung gemäss Artikel 8 Absatz 3 des Einführungsgesetzes
-zum Gewässerschutzgesetz wird im Rahmen der landwirtschaftlichen Beratung gemäss dem kantonalen Landwirtschaftsgesetz6) und der Verordnung
-über die landwirtschaftliche Ausbildung und Beratung7) gewährleistet.
-1
+###### Art. 8 Inkrafttreten
 
-Art. 7
-
-Zuständigkeiten im Chemikalienrecht
-
-Im Bereich besonders gefährlicher Stoffe, Zubereitungen und Gegenstände
-gelten die nachfolgenden Zuständigkeiten.
-2
-Die Abteilung Umweltschutz und Energie vollzieht folgende Erlasse des
-Bundes:
-a.
-die Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen;
-b.
-die Verordnung über die Fachbewilligung für die allgemeine
-Schädlingsbekämpfung;
-c.
-die Verordnung über die Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln;
-d.
-die Verordnung über die Fachbewilligung für die Verwendung von
-Pflanzenschutzmitteln in der Landwirtschaft und im Gartenbau;
-e.
-die Verordnung über die Fachbewilligung für die Verwendung von
-Pflanzenschutzmitteln in speziellen Bereichen;
-1
-
-6)
-7)
-
-2
-
-GS IX D/1/1
-GS IX D/5/1
-
-VIII B/1/4/1
-die Verordnung über die Fachbewilligung für die Verwendung von
-Pflanzenschutzmitteln in der Waldwirtschaft;
-g.
-die Verordnung über die Fachbewilligung für die Verwendung von
-Holzschutzmitteln und
-h.
-die Verordnung über die Fachbewilligung für den Umgang mit Kältemitteln.
-3
-Der Kantonschemiker oder die Kantonschemikerin vollzieht folgende Erlasse des Bundes: *
-a.
-die Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen;
-b.
-die Verordnung über das Inverkehrbringen von und den Umgang
-mit Biozidprodukten;
-c.
-die Verordnung über die Fachbewilligung für die Desinfektion des
-Badewassers in Gemeinschaftsbädern;
-d.
-die Verordnung über die Chemikalien-Ansprechperson;
-e. *
-…
-f.
-die Verordnung über die erforderliche Sachkenntnis zur Abgabe
-besonders gefährlicher Stoffe und Zubereitungen;
-g.
-die Verordnung über das Inverkehrbringen von Dünger (mit Fachunterstützung der Abteilung Umweltschutz und Energie) und
-h.
-die Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (mit Fachunterstützung der Abteilung Umweltschutz und Energie).
-f.
-
-Art. 8
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 Genehmigung Bundeskanzlei: 3. Nov. 2006 Art. 1, 2 Abs. 1, 3
 
-3
+SBE IX/7 383
 
-VIII B/1/4/1
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 383 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3 | geändert | SBE 2017 35 |
+| 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3, e. | aufgehoben | SBE 2017 35 |
+| 11.03.2025 | 01.04.2025 | Art. 3 | Sachüberschrift geänd. | SBE 2025 6 |
+| 11.03.2025 | 01.04.2025 | Art. 3 Abs. 1 | geändert | SBE 2025 6 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 383 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 3 | 11.03.2025 | 01.04.2025 | Sachüberschrift geänd. | SBE 2025 6 |
+| Art. 3 Abs. 1 | 11.03.2025 | 01.04.2025 | geändert | SBE 2025 6 |
+| Art. 7 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 35 |
+| Art. 7 Abs. 3, e. | 19.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 35 |
 
-Änderung
-
-SBE Fundstelle
-
-22.04.2014
-
-01.09.2014
-
-Erlasstitel
-
-geändert
-
-SBE 2014 25
-
-19.12.2017
-
-01.01.2018
-
-Art. 7 Abs. 3
-
-geändert
-
-SBE 2017 35
-
-19.12.2017
-
-01.01.2018
-
-Art. 7 Abs. 3, e.
-
-aufgehoben
-
-SBE 2017 35
-
-4
-
-VIII B/1/4/1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Erlasstitel
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 25
-
-Art. 7 Abs. 3
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 35
-
-Art. 7 Abs. 3, e.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-SBE 2017 35
-
-5
+[^1]: GS I A/1/1
+[^2]: GS VIII B/1/3
+[^3]: GS VIII B/21/1
+[^4]: GS VIII B/1/4
+[^5]: GS VIII B/21/4
+[^6]: GS IX D/1/1
+[^7]: GS IX D/5/1
