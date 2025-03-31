@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/5"
 title: "Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/5/versions/1793/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/5/versions/2546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7144"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz
 
 (VO EG ZGB und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland)
 
-Vom 02.07.2015 (Stand 01.07.2015)
+Vom 02.07.2015 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -39,11 +39,11 @@ verordnet:
 
 <sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Namensänderungen gemäss Artikel 15b Absatz 1 EG ZGB und für die Einreichung von Eheungültigkeitsklagen sowie der Klagen auf Ungültigkeit eingetragener Partnerschaften gemäss Artikel 15b Absatz 3 EG ZGB ist der Zivilstands- und Bürgerrechtsdienst.
 
-###### Art. 3 Departement Bau und Umwelt und Hauptabteilung Tiefbau
+###### Art. 3 Departement Bau und Umwelt und Hauptabteilung Mobilität und Tiefbau \*
 
 <sup>1</sup> Zuständiges Departement im Bereich der Wuhrpflicht und der Offenhaltung der Wasserläufe gemäss den Artikeln 189 ff. EG ZGB ist das Departement Bau und Umwelt. Es nimmt sämtliche Aufgaben wahr, die in diesem Bereich dem zuständigen Departement zugewiesen sind. Insbesondere ist es Beschwerdeinstanz gegen die Korporationsentscheide gemäss Artikel 204 EG ZGB.
 
-<sup>2</sup> Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Tiefbau. Sie nimmt sämtliche Aufgaben wahr, die im Bereich Wuhrpflicht und der Offenhaltung der Wasserläufe der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind.
+<sup>2</sup> Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Mobilität und Tiefbau. Sie nimmt sämtliche Aufgaben wahr, die im Bereich Wuhrpflicht und der Offenhaltung der Wasserläufe der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind. \*
 
 # 2. Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 
@@ -60,12 +60,16 @@ SBE 2015 29
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.07.2015 | 01.07.2015 | Erlass | Erstfassung | SBE 2015 29 |
+| 11.03.2025 | 01.04.2025 | Art. 3 | Sachüberschrift geänd. | SBE 2025 6 |
+| 11.03.2025 | 01.04.2025 | Art. 3 Abs. 2 | geändert | SBE 2025 6 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.07.2015 | 01.07.2015 | Erstfassung | SBE 2015 29 |
+| Art. 3 | 11.03.2025 | 01.04.2025 | Sachüberschrift geänd. | SBE 2025 6 |
+| Art. 3 Abs. 2 | 11.03.2025 | 01.04.2025 | geändert | SBE 2025 6 |
 
 [^1]: GS I A/1/1
 [^2]: GS III B/1/1
