@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "773.200"
 title: "Energiegesetz des Kantons Aargau"
 lang: "de"
-version: "2024-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/773.200/versions/3591/show_as_json"
+version: "2025-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/773.200/versions/3682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1577"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz des Kantons Aargau
 
 (EnergieG)
 
-Vom 17.01.2012 (Stand 01.09.2024)
+Vom 17.01.2012 (Stand 01.04.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -77,6 +77,12 @@ beschliesst:
 
 # 2. Energieeffizienz von Bauten und Anlagen
 
+###### § 3a \* Grundsatz
+
+<sup>1</sup> Bauten und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen und auszuführen, dass die Energie, insbesondere auch die Elektrizität, sparsam und rationell genutzt wird. Soweit möglich, sind Abwärme und erneuerbare Energien zu nutzen.
+
+<sup>2</sup> Wird nachfolgend nichts anderes bestimmt, sind gebäudetechnische Anlagen anzupassen, wenn sie erneuert oder umgebaut werden.
+
 ###### § 4 Bauten und Anlagen
 
 <sup>1</sup> Neue Bauten und Anlagen, die beheizt, belüftet, gekühlt oder befeuchtet werden, sind so zu erstellen, dass der Energiebedarf gering ist, die Lufthygiene für die Benutzerinnen und Benutzer gewährleistet ist und eine Beschädigung der Bausubstanz durch ungünstiges Raumklima verhindert wird.
@@ -94,29 +100,88 @@ beschliesst:
 - e) Beleuchtung,
 - f) weitere Anlagen der Haustechnik.
 
+###### § 4a \* Anforderungen an die Deckung des Wärmebedarfs von Neubauten
+
+<sup>1</sup> Neubauten und Erweiterungen bestehender Gebäude (Aufstockungen, Anbauten usw.) müssen so gebaut und ausgerüstet werden, dass ihr Bedarf für Heizung, Warmwasser, Lüftung und Klimatisierung auf ein Minimum reduziert wird.
+
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung Art und Umfang der Anforderungen an den Energieeinsatz. Er berücksichtigt dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Verschattung oder Quartiersituationen.
+
+###### § 4b \* Elektro-Wassererwärmer
+
+<sup>1</sup> Der Ersatz eines Elektro-Wassererwärmers ist meldepflichtig.
+
+<sup>2</sup> Die Erwärmung des Brauchwarmwassers darf bei einem Neueinbau oder Ersatz des Wassererwärmers von Wohnbauten und von Wohnnutzungen in Nichtwohnbauten nicht ausschliesslich direkt elektrisch erfolgen.
+
+<sup>3</sup> Der Regierungsrat kann durch Verordnung Befreiungen vorsehen.
+
 ###### § 5 Gebäudeenergieausweis
 
 <sup>1</sup> Für die Angabe des Energieverbrauchs von Gebäuden besteht im Kanton der Gebäudeenergieausweis der Kantone (GEAK®). Für die Gebäudeeigentümerinnen und -eigentümer ist die Erstellung freiwillig.
 
 ###### § 6 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
-<sup>1</sup> Neue Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung und Warmwasser pro Nutzeinheit auszurüsten. Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder Warmwassersystems entsprechend auszurüsten.
+<sup>1</sup> Neue Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Verbrauchs für Warmwasser auszurüsten. \*
+
+<sup>1<sup>bis</sup></sup> Neue Bauten, die Wärme von einer zentralen Wärmeversorgung für eine Gebäudegruppe beziehen, sind mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten. \*
+
+<sup>1<sup>ter</sup></sup> Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs beim erneuerten System auszurüsten. \*
 
 <sup>2</sup> Bestehende Gruppen von Bauten mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs für die Heizung pro Baute auszurüsten, wenn an einer oder mehreren Bauten die Gebäudehülle wesentlich saniert wird.
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung Ausnahmen regeln für Gebäude mit einem Energiestandard über den gesetzlichen Mindestanforderungen oder wenn die Umsetzung unverhältnismässig ist.
 
-###### § 7 Heizungsanlagen
+###### § 7 Grundsätzliche Anforderungen an Wärmeerzeuger \*
 
-<sup>1</sup> Neue Heizungsanlagen mit fossilen Brennstoffen sind zulässig, wenn der Nachweis erbracht wird, dass keine energieeffizientere Heizungsanlage mit geringerem CO₂-Ausstoss zur Verfügung steht, die für die geplante Anwendung genügt und wirtschaftlich tragbar ist. Bestehende Heizungsanlagen dürfen durch eine gleichartige Heizungsanlage ersetzt werden.
+<sup>1</sup> Neue Wärmeerzeuger mit fossilen Brennstoffen sind zulässig, wenn der Nachweis erbracht wird, dass keine energieeffizienteren Wärmeerzeuger oder Wärmezulieferungen verfügbar sind, die einen geringeren CO<sub>2</sub>-Ausstoss aufweisen, für die geplante Anwendung genügen und wirtschaftlich tragbar sind. \*
 
 <sup>2</sup> Neue ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung sind nicht zulässig. Davon ausgenommen sind insbesondere Anwendungen für Komfort- und Notheizungen in begrenztem Umfang sowie Heizungen für Gebäude, die nicht regelmässig oder nur speziell genutzt werden oder einen tiefen Heizenergiebedarf aufweisen.
 
-<sup>3</sup> Der Ersatz einer ortsfesten elektrischen Widerstandsheizung mit Wasserverteilsystem durch eine gleichartige Heizungsanlage ist nicht zulässig. Als Ausnahmen gelten insbesondere Anwendungen gemäss Absatz 2 oder wenn ein Ersatz durch eine andere Heizungsanlage wirtschaftlich nicht tragbar ist oder für die Anwendung nicht genügt.
+<sup>3</sup> Der Ersatz einer ortsfesten elektrischen Widerstandsheizung mit Wasserverteilsystem durch einen gleichartigen Wärmeerzeuger ist nicht zulässig. Als Ausnahmen gelten insbesondere Anwendungen gemäss Absatz 2 oder wenn ein Ersatz durch einen anderen Wärmeerzeuger wirtschaftlich nicht tragbar ist oder für die Anwendung nicht genügt. \*
 
-<sup>4</sup> Es dürfen nur Heizungsanlagen eingebaut werden, die dem Stand der Technik entsprechen.
+<sup>3<sup>bis</sup></sup> Eine ortsfeste elektrische Widerstandsheizung darf nicht als Zusatzheizung eingesetzt werden. \*
+
+<sup>4</sup> Es dürfen nur Wärmeerzeuger eingebaut werden, die dem Stand der Technik entsprechen. \*
 
 <sup>5</sup> Der Regierungsrat regelt durch Verordnung die Ausnahmen, wenn die wirtschaftliche Tragbarkeit nicht gegeben ist, sowie die Anforderungen an die Nachweise.
+
+###### § 7a \* Erneuerbare Wärme bei Ersatz des Wärmeerzeugers
+
+<sup>1</sup> Der Ersatz des Wärmeerzeugers ist meldepflichtig.
+
+<sup>2</sup> Beim Ersatz des Wärmeerzeugers sind bestehende Bauten mit Wohnnutzung so auszurüsten, dass der Anteil an nichterneuerbarer Energie 90 % des massgebenden Bedarfs nicht überschreitet.
+
+<sup>3</sup> Diese Anforderungen werden mit der Umsetzung einer der Standardlösungen oder mit einer Bescheinigung erfüllt, wie sie nachfolgend oder in der Verordnung des Regierungsrats festgelegt sind. Für die Festlegung der Standardlösungen gilt ein massgebender Energiebedarf für Heizung und Warmwasser von 100 kWh pro Quadratmeter Energiebezugsfläche (EBF) und Jahr.
+
+<sup>4</sup> Eine der möglichen Standardlösungen ist die Verwendung von erneuerbaren gasförmigen oder flüssigen Brennstoffen, wenn
+
+- a) im Meldeverfahren und bei Nachkontrollen der Nachweis erbracht wird, dass während einer angenommenen Lebensdauer der Anlage von 20 Jahren ein Mindestanteil erneuerbarer Energie bezogen wird. Der Regierungsrat legt den erforderlichen Mindestanteil nach vorheriger Befragung der Branche durch das zuständige Departement fest. Die Energielieferanten stellen die Überprüfbarkeit der Zertifikate für die im Standardprodukt enthaltenen Anteile erneuerbarer Brennstoffe sicher und geben dem Departement auf Verlangen Einsicht, oder
+- b) im Meldeverfahren Zertifikate über erneuerbare Energie abgegeben werden, die den Nachweis gemäss Absatz 2 für eine angenommene Lebensdauer der Anlage von 20 Jahren periodengerecht erbringen.
+
+<sup>5</sup> Die Anwendung der Standardlösung gemäss Absatz 4 setzt überdies voraus, dass
+
+- a) der Einsatz dieser Brennstoffe unter Berücksichtigung der nationalen Gewichtungsfaktoren soweit anrechenbar ist, als er im Treibhausgasinventar der Schweiz im laufenden oder in den beiden Vorjahren eine Emissionsminderung bewirkt,
+- b) die Zertifizierung durch anerkannte Stellen vorgenommen wird,
+- c) die Bilanzierung von einer anerkannten, zentralen Stelle vorgenommen wird, deren Daten soweit nötig öffentlich über Internet einsehbar sind.
+
+<sup>6</sup> Die Standardlösungen SL1, SL7 bis SL9 und SL11 sind innert drei Jahren ab Erteilung der Bewilligung umzusetzen. Bereits getätigte Massnahmen werden berücksichtigt.
+
+<sup>7</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+###### § 7b \* Härtefälle
+
+<sup>1</sup> Die Behörde kann von der Verpflichtung gemäss § 7a Abs. 2 befreien, wenn eine finanzielle Härte vorliegt; bei ausserordentlichen Verhältnissen kann sie ausserdem eine Ersatzlösung zulassen.
+
+<sup>2</sup> Eine finanzielle Härte liegt vor, wenn für die Umsetzung von § 7a Abs. 2 eigene Mittel fehlen.
+
+<sup>3</sup> Wer ausserordentliche Verhältnisse geltend macht, muss nachweisen, dass eine Umsetzung in allen zulässigen Varianten technisch nicht möglich, wirtschaftlich nicht zumutbar oder nach den Gesamtumständen unverhältnismässig ist.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten und die Befreiung in Bagatellfällen durch Verordnung.
+
+###### § 7c \* Pflicht zur Erstellung eines GEAK Plus
+
+<sup>1</sup> Eigentümerinnen und Eigentümer bestehender Bauten mit zentralen ortsfesten elektrischen Widerstandsheizungen oder solchen, die dezentral sind und kein Wasserverteilsystem aufweisen, lassen innerhalb von 5 Jahren nach Inkrafttreten dieser Bestimmung[^3] einen GEAK Plus erarbeiten, der namentlich aufzeigt, wie sich die Heizungen ersetzen lassen.
+
+<sup>2</sup> Bauten, für die ein GEAK Plus nicht erstellt werden kann, sowie Bauten gemäss § 7 Abs. 2 sind von dieser Verpflichtung befreit.
 
 ###### § 8 Heizungen im Freien
 
@@ -150,6 +215,10 @@ beschliesst:
 
 <sup>3</sup> Werden bei vom Kanton subventionierten Bauten und Anlagen zweckmässige Massnahmen getroffen, die über die Anforderungen dieses Gesetzes hinausgehen, dürfen die damit zusammenhängenden Mehrkosten nicht zu Subventionskürzungen führen.
 
+###### § 11a \* Pilotprojekte
+
+<sup>1</sup> Der Regierungsrat ist befugt, in einem begrenzten Perimeter Abweichungen von den §§ 4–11 zuzulassen, um unter Beachtung der Versorgungssicherheit neue Lösungen zu testen, die den CO<sub>2</sub>-Ausstoss ebenso oder stärker reduzieren.
+
 # 3. Energieeffizienz in der Mobilität
 
 ###### § 12 Energieeffiziente Massnahmen
@@ -181,7 +250,7 @@ beschliesst:
 - a) die Energie zu technisch und wirtschaftlich tragbaren Bedingungen angeboten wird und
 - b) das Gebiet in der kommunalen Energieplanung entsprechend ausgeschieden ist.
 
-Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^3] bleibt gewährleistet.
+Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^4] bleibt gewährleistet.
 
 <sup>4</sup> Bei der Gebietsausscheidung gemäss Absatz 3 sind die bestehenden Leitungsinfrastrukturen zu berücksichtigen.
 
@@ -309,7 +378,7 @@ Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwi
 
 <sup>2</sup> Der Grosse Rat beschliesst die Errichtung eigener kantonaler Anlagen oder Unternehmen und regelt deren Organisation und Betrieb. Er entscheidet über die Beteiligungen des Kantons an Unternehmen der Energieversorgung und genehmigt die entsprechenden Vereinbarungen. Vorbehalten bleibt das Referendum gemäss Kantonsverfassung.
 
-<sup>3</sup> Der Regierungsrat ist ermächtigt, Änderungen des Vertrags über die Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK)[^4] endgültig zuzustimmen, wenn diese folgende Gegenstände betreffen:
+<sup>3</sup> Der Regierungsrat ist ermächtigt, Änderungen des Vertrags über die Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK)[^5] endgültig zuzustimmen, wenn diese folgende Gegenstände betreffen:
 
 - a) Änderungen der Vertragsparteien und der Beteiligungsverhältnisse,
 - b) Zusammensetzung des Verwaltungsrats,
@@ -343,9 +412,17 @@ Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwi
 
 <sup>2</sup> Zuständigkeit und Verfahren in den Gemeinden richten sich nach den Vorschriften der Baugesetzgebung.
 
+###### § 31a \* Zuständigkeit des Departements
+
+<sup>1</sup> Das zuständige Departement kann mit Stichproben in Unterstützung des behördlichen Vollzugs durch den Gemeinderat die Einhaltung der Vorschriften überprüfen.
+
 ###### § 32 Zuständigkeit des Regierungsrats
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen durch Verordnung.
+
+<sup>2</sup> Er bestimmt, welche Energieerzeugungsanlagen auf einer vom Kanton bestimmten Plattform einzutragen sind. Die Daten dürfen vom Kanton für statistische Zwecke und von der Gemeinde für ihre Vollzugsaufgaben verwendet werden. \*
+
+<sup>3</sup> Er regelt die Einzelheiten durch Verordnung. \*
 
 ###### § 33 Erfolgskontrolle
 
@@ -363,6 +440,10 @@ Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwi
 
 <sup>1</sup> Bei ausserordentlichen Verhältnissen, insbesondere bei unzumutbarer Härte, kann die zuständige Behörde Ausnahmen von den Vorschriften dieses Gesetzes oder seinen Ausführungsbestimmungen zulassen.
 
+<sup>2</sup> Die Ausnahmebewilligung kann mit Bedingungen und Auflagen verknüpft und befristet werden. \*
+
+<sup>3</sup> Das Gesuch um Erteilung einer Ausnahmebewilligung hat den Kriterien der zuständigen Behörde zu entsprechen. Von den Gesuchstellenden kann namentlich die Einreichung spezieller Nachweise (Denkmalpflege, Bauphysik usw.) verlangt werden. \*
+
 # 11. Übergangs- und Schlussbestimmungen
 
 ###### § 35 \* …
@@ -371,7 +452,8 @@ Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwi
 
 <sup>1</sup> Mit Busse bis Fr. 50'000.– wird bestraft, wer
 
-- a) Vorschriften über Energiebedarf und Raumlufthygiene von Bauten und Anlagen verletzt (§ 4),
+- a) \* Vorschriften über Energiebedarf und Raumlufthygiene von Bauten und Anlagen verletzt (§§ 4 und 4a),
+- a<sup>bis</sup>) \* die Meldepflichten und die weiteren Pflichten gemäss den §§ 4b, 7a, 7c und 32 Abs. 2 verletzt,
 - b) Vorschriften über die Erfassung des Wärmeverbrauchs verletzt (§ 6),
 - c) Vorschriften über die Zulässigkeit von Heizungen und Elektrizitätserzeugungsanlagen verletzt (§§ 7–9 sowie 17),
 - d) Verpflichtungen der Grossverbraucher betreffend Energieverbrauch verletzt (§ 10),
@@ -413,6 +495,8 @@ Die Besitzstandsgarantie gemäss § 68 lit. a und b des Gesetzes über Raumentwi
 
 <sup>1</sup> Solange der Kanton über die Mehrheit der Aktienstimmen der AEW Energie AG verfügt und die Netzgebietszuweisung gemäss § 23 Abs. 1 und die Erteilung der Leistungsaufträge gemäss § 25 nicht rechtskräftig erfolgt sind, wird ein Leistungsauftrag für die AEW Energie AG durch Dekret festgelegt.
 
+<sup>2</sup> Baugesuche, die im Zeitpunkt des Inkrafttretens der Änderung vom 23. April 2024 hängig sind, werden nach bisherigem Recht beurteilt. \*
+
 ###### § 40 Publikation und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -442,16 +526,63 @@ i.V. Ommerli
 | 17.01.2012 | 01.09.2012 | Erlass | Erstfassung | 2012/5-03 |
 | 08.09.2020 | 01.09.2024 | § 30 Abs. 3 | eingefügt | 2024/07-01 |
 | 19.09.2023 | 01.07.2024 | § 35 | aufgehoben | 2024/04-01 |
+| 23.04.2024 | 01.04.2025 | § 3a | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 4a | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 4b | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 6 Abs. 1 | geändert | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 6 Abs. 1<sup>bis</sup> | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 6 Abs. 1<sup>ter</sup> | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7 | Titel geändert | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7 Abs. 1 | geändert | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7 Abs. 3 | geändert | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7 Abs. 3<sup>bis</sup> | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7 Abs. 4 | geändert | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7a | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7b | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 7c | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 11a | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 31a | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 32 Abs. 2 | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 32 Abs. 3 | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 34 Abs. 2 | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 34 Abs. 3 | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 36 Abs. 1, lit. a) | geändert | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 36 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | 2024/10-03 |
+| 23.04.2024 | 01.04.2025 | § 39 Abs. 2 | eingefügt | 2024/10-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.01.2012 | 01.09.2012 | Erstfassung | 2012/5-03 |
+| § 3a | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 4a | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 4b | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 6 Abs. 1 | 23.04.2024 | 01.04.2025 | geändert | 2024/10-03 |
+| § 6 Abs. 1<sup>bis</sup> | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 6 Abs. 1<sup>ter</sup> | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 7 | 23.04.2024 | 01.04.2025 | Titel geändert | 2024/10-03 |
+| § 7 Abs. 1 | 23.04.2024 | 01.04.2025 | geändert | 2024/10-03 |
+| § 7 Abs. 3 | 23.04.2024 | 01.04.2025 | geändert | 2024/10-03 |
+| § 7 Abs. 3<sup>bis</sup> | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 7 Abs. 4 | 23.04.2024 | 01.04.2025 | geändert | 2024/10-03 |
+| § 7a | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 7b | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 7c | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 11a | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
 | § 30 Abs. 3 | 08.09.2020 | 01.09.2024 | eingefügt | 2024/07-01 |
+| § 31a | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 32 Abs. 2 | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 32 Abs. 3 | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 34 Abs. 2 | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 34 Abs. 3 | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
 | § 35 | 19.09.2023 | 01.07.2024 | aufgehoben | 2024/04-01 |
+| § 36 Abs. 1, lit. a) | 23.04.2024 | 01.04.2025 | geändert | 2024/10-03 |
+| § 36 Abs. 1, lit. a<sup>bis</sup>) | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
+| § 39 Abs. 2 | 23.04.2024 | 01.04.2025 | eingefügt | 2024/10-03 |
 
 [^1]: SR 730.0
 [^2]: SR 734.7
-[^3]: SAR 713.100
-[^4]: Seit 1. Januar 2010 Axpo AG mit Sitz in Baden
+[^3]: Inkrafttreten: 1. April 2025
+[^4]: SAR 713.100
+[^5]: Seit 1. Januar 2010 Axpo AG mit Sitz in Baden
