@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245875/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/253891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,15 +16,14 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Sicherheitsdirektion für die zentralen
 Personendatensammlungen (PDS DV SID)
-vom 07.02.2022 (Stand 01.10.2024)
+vom 07.02.2022 (Stand 01.04.2025)
 
 Die Sicherheitsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme- Plattform (GERES V)2) und Artikel 11 Absatz 1 der Verordnung vom
 20. Januar 2021 über die Zentrale Personenverwaltung (ZPV V)3),
 beschliesst:
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Direktionsverordnung regelt die Antrags- und Zugriffsrechte sowie den
 Zugriff über Systeme auf zentrale Personendatensammlungen nach Artikel 4
@@ -33,8 +32,7 @@ Absatz 1 Buchstabe b PDSG.
 
 Sie beinhaltet die Berechtigungsregeln der Sicherheitsdirektion für die
 Gemeinderegistersysteme-Plattform (GERES-Plattform) und die Zentrale Personenverwaltung (ZPV) nach Artikel 18 GERES V und Artikel 11 ZPV V.
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Diese Verordnung gilt für die folgenden Einheiten der Sicherheitsdirektion:
 a
@@ -75,8 +73,7 @@ ZPV im Anhang 2.
 3
 Die Benutzerkonten der berechtigten Einheiten, Funktionen und Systeme
 werden anhand der Anhänge 1 und 2 erstellt.
-Art. 3
-Inkrafttreten
+Art. 3 Inkrafttreten
 1
 Diese Direktionsverordnung tritt am 1. März 2022 in Kraft.
 
@@ -95,6 +92,7 @@ Beschluss
 22.11.2022
 18.12.2023
 29.08.2024
+17.02.2025
 
 Inkrafttreten
 01.03.2022
@@ -102,9 +100,11 @@ Inkrafttreten
 01.01.2023
 01.02.2024
 01.10.2024
+01.04.2025
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -116,6 +116,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-006
@@ -123,6 +124,7 @@ BAG-Fundstelle
 22-112
 24-003
 24-041
+25-020
 
 152.053.3
 
@@ -135,6 +137,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 07.02.2022
@@ -142,6 +145,7 @@ Beschluss
 22.11.2022
 18.12.2023
 29.08.2024
+17.02.2025
 
 Inkrafttreten
 01.03.2022
@@ -149,9 +153,11 @@ Inkrafttreten
 01.01.2023
 01.02.2024
 01.10.2024
+01.04.2025
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -163,60 +169,43 @@ BAG-Fundstelle
 22-112
 24-003
 24-041
-
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V1
-
-1.1.1 Alle Mitarbeiterinnen und Mitarbeiter mit Polizeistatus sowie die Mitarbeiterinnen und Mitarbeiter ohne
-Polizeistatus in den Regionalpolizeien, in der Kriminalabteilung, im Fachbereich Waffen, Sprengstoff und Gewerbe sowie im psychologischen Dienst
+25-020
 
 1
+Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 
-2
+152.053.3-A1
 
-BSG 152.051
-BSG 152.04
-X
-X
-X
-X
-X
-X
-X
-
-1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und deren Stellvertretung
-
-X
-X
-X
-
-Standardprofil 12: Ausweis- und Schriftensperre
-
-X
-X
+(Stand 01.04.2025)
 
 Historisierung
+
 Datenraum
 
 Alter
+
 Geschlecht
+
 Konfession
+
 Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
+
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
+
 Art. 14 KDSG2, gesperrte Personen einsehen
 
 Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
 
 Standardprofil 11: Haushalt
 
 Standardprofil 10: Konfession
 
 Standardprofil 9: Eltern-/Kindbeziehungen
-
-1 Kantonspolizei (KAPO)
 
 Standardprofil 8: KS-Massnahmen
 
@@ -232,26 +221,66 @@ Standardprofil 3: Zivilstandsangaben
 
 Standardprofil 2: Heimatort/Staatsangehörigkeit
 
-Standardprofil 1: AHV - Nummer
-
 Basisprofil
 
-1
-Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
-152.053.3-A1
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V1
 
-(Stand 01.10.2024)
+Standardprofil 1: AHV - Nummer
 
 Berechtigungsregeln der SID für die GERES-Plattform
 
 Max
+
 Kt.
+
 Alle
+
 Alle
+
 Alle
+
 Alle
+
 Alle
+
 Alle
+
+X
+
+1 Kantonspolizei (KAPO)
+1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleiterinnen und Abteilungsleiter sowie deren Stellvertretung
+1.1.1 Alle Mitarbeiterinnen und Mitarbeiter mit Polizeistatus sowie die Mitarbeiterinnen und Mitarbeiter ohne
+Polizeistatus in den Regionalpolizeien, in der Kriminalabteilung, im Fachbereich Waffen, Sprengstoff und Gewerbe sowie im psychologischen Dienst
+
+1
+2
+
+BSG 152.051
+BSG 152.04
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 X
 
 2
@@ -1062,8 +1091,6 @@ Aktiv
 
 Alle
 
-Historisierung
-
 Datenraum
 
 Alter
@@ -1080,6 +1107,8 @@ Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
 Art. 14 KDSG, gesperrte Personen einsehen
+
+X
 
 Max
 
@@ -1102,6 +1131,22 @@ X
 X
 
 X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
 
 Max
 
@@ -1137,7 +1182,7 @@ Alle
 
 Mutationsrecht
 
-X
+Historisierung
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
@@ -1186,7 +1231,68 @@ Bereich der Ausweiserstellung
 (MIDI)
 Zweck: Dateneinsicht zur Erfüllung von Aufgaben im
 Bereich des Migrationsrechts inkl. Asyl
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
 3.1.4 …
+3.2 Systeme Antragsrecht: Abteilungsleiterinnen und Abteilungsleiter sowie deren Stellvertretung
+3.2.1 Pendenzenverwaltung der Zivilstandsämter (PendenZA 2.0)
+- Entwicklung, Wartung und Support: Proactive Solutions SA
+- Wartung, Betrieb und Support: Bedag Informatik AG
+
+X
+X
+
+X
+
+X
 
 X
 
@@ -1208,36 +1314,10 @@ X
 
 X
 
-X
+8
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-Konfession
+152.053.3-A1
+- Zweck: Datenabgleich zwischen GERES und PendenZA 2.0
 
 Staatsangehörigkeit
 
@@ -1245,6 +1325,8 @@ Personenstatus (aktiv, weggezogen, verstorben)
 
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
+
+Alle
 
 Alle
 
@@ -1327,25 +1409,25 @@ X
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
-Geschlecht
-
-Alle
-
-Alter
+Konfession
 
 Kt.
 
-Datenraum
+Alter
 
 5 J.
 
-Historisierung
+Datenraum
 
 X
 
-Mutationsrecht
+Historisierung
 
 Alle
+
+Mutationsrecht
+
+Geschlecht
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
@@ -1392,11 +1474,9 @@ Standardprofil 2: Heimatort / Staatsangehörigkeit
 
 Standardprofil 1: AHV - Nummer
 
-8
-
 9
 
-152.053.3-A1
+10
 Sachbearbeiterinnen und Sachbearbeiter in der Disposition und Fahrzeugzulassung
 Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
 Adressabklärungen, Todesfallmutationen, Verifizierung
@@ -1431,6 +1511,8 @@ und Mitarbeiter Systementwicklung, Controlling und
 Qualitätskontrolle, IKS
 ICT-SVSA: Service-Owner und Servicemanager/innen
 Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
+
+152.053.3-A1
 
 X
 
@@ -1502,7 +1584,7 @@ Alle
 
 Alle
 
-10
+11
 
 152.053.3-A1
 
@@ -1620,7 +1702,7 @@ Standardprofil 1: AHV - Nummer
 
 Basisprofil
 
-11
+12
 152.053.3-A1
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
@@ -1651,7 +1733,9 @@ X
 X
 
 Alter
+
 Geschlecht
+
 Konfession
 Staatsangehörigkeit
 
@@ -1673,6 +1757,7 @@ Art. 14 KDSG, gesperrte Personen einsehen
 Datenraum
 
 Mutationsrecht
+
 Historisierung
 
 X
@@ -1707,7 +1792,7 @@ Standardprofil 1: AHV - Nummer
 
 Basisprofil
 
-12
+13
 152.053.3-A1
 
 Personenstatus (aktiv, weggezogen, verstorben)
@@ -1819,9 +1904,9 @@ Standardprofil 2: Heimatort / Staatsangehörigkeit
 
 Standardprofil 1: AHV - Nummer
 
-13
-
 14
+
+15
 
 152.053.3-A1
 
@@ -1832,6 +1917,7 @@ Datum Version
 01.01.2023
 01.02.2024
 01.10.2024
+01.04.2025
 
 Datum Stellungnahme
 06.02.2022
@@ -1839,6 +1925,7 @@ Datum Stellungnahme
 22.11.2022
 05.12.2023
 28.08.2024
+14.02.2025
 
 1
 
