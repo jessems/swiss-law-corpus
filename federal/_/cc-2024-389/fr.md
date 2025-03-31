@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/389"
 title: "Ordonnance de l’OFDF du 16 juillet 2024 sur les prescriptions techniques et opérationnelles destinées aux prestataires du SET et du NETS en lien avec la redevance sur le trafic des poids lourds liée aux prestations (Ordonnance de l’OFDF sur les prestataires du SET et du NETS)"
 lang: "fr"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/389/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2024-389-20240901-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/389/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2024-389-20250401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFDF <br>sur les prescriptions techniques et opérationnelles 
 
 (Ordonnance de l’OFDF sur les prestataires du SET et du NETS)
 
-du 16 juillet 2024 (État le 1<sup>er</sup> septembre 2024)
+du 16 juillet 2024 (État le 1<sup>er</sup> avril 2025)
 
 L’Office fédéral de la douane et de la sécurité des frontières (OFDF),
 
@@ -46,7 +46,7 @@ Annexe 1
 
 (art. 1, al. 1)
 
-# Prescriptions techniques et opérationnelles destinées aux prestataires du SET<sup>[^3]</sup>
+# Prescriptions techniques et opérationnelles destinées aux prestataires agréés du SET<sup>[^3]</sup>
 
 Annexe 2
 
@@ -56,5 +56,5 @@ Annexe 2
 
 [^1]: RS 641.81
 [^2]: RS 641.811.423
-[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté sous https://fedlex.data.admin.ch/eli/oc/2024/389 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
+[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/132 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
 [^4]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté sous https://fedlex.data.admin.ch/eli/oc/2024/389 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/389"
 title: "Ordinanza dell’UDSC del 16 luglio 2024 concernente le prescrizioni tecniche e operative per fornitori del SET e del NETS in relazione con la riscossione della tassa sul traffico pesante commisurata alle prestazioni (Ordinanza dell’UDSC sui fornitori del SET e del NETS)"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/389/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2024-389-20240901-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/389/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2024-389-20250401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UDSC <br>concernente le prescrizioni tecniche e operative per f
 
 (Ordinanza dell’UDSC sui fornitori del SET e del NETS)
 
-del 16 luglio 2024 (Stato 1° settembre 2024)
+del 16 luglio 2024 (Stato 1° aprile 2025)
 
 L’Ufficio federale della dogana e della sicurezza dei confini (UDSC),
 
@@ -56,5 +56,5 @@ Allegato 2
 
 [^1]: RS 641.81
 [^2]: RS 641.811.423
-[^3]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/389 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^3]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/132 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^4]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/389 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
