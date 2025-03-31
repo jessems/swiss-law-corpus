@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.100"
 title: "Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/412.100/versions/803/show_as_json"
+version: "2025-04-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/412.100/versions/1982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14507"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz zum Berufsbildungsgesetz
 
-Vom 08.05.2006 (Stand 01.08.2022)
+Vom 08.05.2006 (Stand 01.04.2025)
 
 Der Kantonsrat Schaffhausen,
 
@@ -71,17 +71,21 @@ beschliesst:
 
 <sup>2</sup> Das Erziehungsdepartement ist zuständig für Verfügungen, welche die Gesetzgebung dem Entscheid der Kantone überlässt und für die nicht ausdrücklich eine andere Behörde zuständig ist.
 
-<sup>3</sup> Zur Erfüllung der Vollzugsaufgaben führt das Erziehungsdepartement eine Dienststelle Mittelschul- und Berufsbildung. \*
+<sup>3</sup> Zur Erfüllung der Vollzugsaufgaben führt das Erziehungsdepartement eine Dienststelle Berufsbildung und Berufsberatung. \*
 
 ###### Art. 5 Zuständigkeitsbereiche
 
-<sup>1</sup> Der Regierungsrat bestimmt durch Verordnung die Einzelheiten für den Vollzug und bezeichnet die Aufgabenbereiche des Regierungsrates, des Berufsbildungsrates, der Aufsichtskommissionen, des Erziehungsdepartements und der zuständigen Abteilungen der Dienststelle Mittelschul- und Berufsbildung. \*
+<sup>1</sup> Der Regierungsrat bestimmt durch Verordnung die Einzelheiten für den Vollzug und bezeichnet die Aufgabenbereiche des Regierungsrates, des Berufsbildungsrates, der Aufsichtskommissionen, des Erziehungsdepartements und der zuständigen Abteilungen der Dienststelle Berufsbildung und Berufsberatung. \*
 
-# 3 Berufsberatung
+# 3 Berufsberatung und Case Management Berufsbildung \*
 
 ###### Art. 6 Berufs-, Studien- und Laufbahnberatung
 
-<sup>1</sup> Die zuständige Abteilung der Dienststelle Mittelschul- und Berufsbildung sorgt für die sachkundige Durchführung der Berufs-, Studien- und Laufbahnberatung. \*
+<sup>1</sup> Die zuständige Abteilung der Dienststelle Berufsbildung und Berufsberatung sorgt für die sachkundige Durchführung der Berufs-, Studien- und Laufbahnberatung. \*
+
+###### Art. 6a \* Case Management Berufsbildung
+
+<sup>1</sup> Die Dienststelle Berufsbildung und Berufsberatung sorgt für ein bedarfsgerechtes Angebot im Bereich Case Management für Jugendliche und junge Erwachsene bis 25 Jahre, bei denen ein erfolgreicher Abschluss auf der Sekundarstufe II erheblich gefährdet ist.
 
 # 4 Berufliche Grundausbildung
 
@@ -311,6 +315,12 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Lehrstellenförderung, Massnahmen zur Bildungs- und Qualitätsentwicklung und die Information und Dokumentation fördern und die Anbietenden mit Beiträgen unterstützen.
 
+###### Art. 41<sup>bis</sup> \* Abklärungs- und Unterstützungsmassnahmen Case Management Berufsbildung
+
+<sup>1</sup> Der Kanton kann sich an der Finanzierung von Abklärungs- und Unterstützungsmassnahmen des Case Management Berufsbildung beteiligen, sofern diese zur Erreichung eines Abschlusses auf der Sekundarstufe II notwendig erscheinen.
+
+<sup>2</sup> Die finanzielle Unterstützung erfolgt subsidiär zu den Leistungen der Sozialversicherungen und der Sozialhilfe. Der Regierungsrat legt einen Maximalbetrag pro Person durch Verordnung fest.
+
 ###### Art. 42 Interkantonale Projekte
 
 <sup>1</sup> Der Kanton kann Beiträge an Organisationen und Projekte für die interkantonale Koordination leisten.
@@ -333,11 +343,13 @@ beschliesst:
 
 <sup>2</sup> Lernende bzw. Studierende haben ihren Wohnort im Kanton Schaffhausen, wenn sie vor Beginn der betreffenden Ausbildung während mindestens zweier Jahre ununterbrochen im Kanton wohnhaft waren.
 
-###### Art. 46 Berufsberatung
+###### Art. 46 Berufsberatung und Case Management Berufsbildung \*
 
 <sup>1</sup> Das Grundangebot der Berufs-, Studien- und Laufbahnberatung ist unentgeltlich für Schüler und Schülerinnen, Jugendliche und Erwachsene, die im Kanton wohnhaft sind.
 
 <sup>2</sup> Die Dienstleistungen der Berufs-, Studien- und Laufbahnberatung können durch ein erweitertes, kostenpflichtiges Angebot ergänzt werden. Die zuständige Stelle des Erziehungsdepartements kann in Härtefällen auf Gesuch hin die Kosten ganz oder teilweise erlassen.
+
+<sup>3</sup> Das Angebot des Case Management Berufsbildung ist unentgeltlich für Jugendliche und junge Erwachsene bis 25 Jahre mit Wohnsitz im Kanton oder mit einem Lehrvertrag mit einem im Kanton ansässigen Unternehmen. \*
 
 ###### Art. 47 Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
 
@@ -449,6 +461,14 @@ Abl. 2006, S. 1423
 | 10.07.2007 | 01.01.2008 | Art. 47 Abs. 3 | geändert | Abl. 2007, S. 1025 |
 | 10.07.2007 | 01.01.2008 | Art. 54 Abs. 1 | geändert | Abl. 2007, S. 1025 |
 | 11.04.2022 | 01.08.2022 | Art. 50 | totalrevidiert | Abl. 2022, S. 725, S. 1515 |
+| 02.12.2024 | 01.04.2025 | Art. 4 Abs. 3 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Art. 5 Abs. 1 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Titel 3 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Art. 6 Abs. 1 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Art. 6a | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Art. 41<sup>bis</sup> | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Art. 46 | Titel geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 02.12.2024 | 01.04.2025 | Art. 46 Abs. 3 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -457,8 +477,13 @@ Abl. 2006, S. 1423
 | Erlass | 08.05.2006 | 01.01.2007 | Erstfassung | Abl. 2006, S. 1423 |
 | Art. 3 Abs. 3, d) | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 4 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
+| Art. 4 Abs. 3 | 02.12.2024 | 01.04.2025 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | Art. 5 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
+| Art. 5 Abs. 1 | 02.12.2024 | 01.04.2025 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| Titel 3 | 02.12.2024 | 01.04.2025 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | Art. 6 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
+| Art. 6 Abs. 1 | 02.12.2024 | 01.04.2025 | geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| Art. 6a | 02.12.2024 | 01.04.2025 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | Art. 8 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 12 Abs. 2 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 12 Abs. 4 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
@@ -468,6 +493,9 @@ Abl. 2006, S. 1423
 | Art. 27 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 34 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 39 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
+| Art. 41<sup>bis</sup> | 02.12.2024 | 01.04.2025 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| Art. 46 | 02.12.2024 | 01.04.2025 | Titel geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| Art. 46 Abs. 3 | 02.12.2024 | 01.04.2025 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | Art. 47 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 50 | 11.04.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 725, S. 1515 |
 | Art. 54 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
