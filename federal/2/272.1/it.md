@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti civili e penali nonché di procedure d'esecuzione e fallimento (OCE-PCPE)"
 short: "OCE-PCPE"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2010-413-20191201-it-xml-6.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2010-413-20250401-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla comunicazione per via elettronica <br>nell’ambito di proced
 
 (OCE-PCPE)[^1]
 
-del 18 giugno 2010 (Stato 1° dicembre 2019)
+del 18 giugno 2010 (Stato 1° aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -164,7 +164,7 @@ L’autorità verifica la firma elettronica in merito:
 
 ###### Art. 13a
 
-<sup>1</sup> I Cantoni, con l’autorizzazione del DFGP, possono impiegare sistemi di comunicazione alternativi in aggiunta alle piattaforme di trasmissione riconosciute.
+<sup>1</sup> Le autorità federali e i Cantoni, con l’autorizzazione del DFGP, possono impiegare sistemi di comunicazione alternativi in aggiunta alle piattaforme di trasmissione riconosciute.[^21]
 
 <sup>2</sup> A questi sistemi di comunicazione e all’autorizzazione del DFGP si applicano, fatti salvi i seguenti capoversi, le disposizioni delle sezioni 1–4 sulle piattaforme di trasmissione e sul loro riconoscimento.
 
@@ -174,7 +174,7 @@ L’autorizzazione è concessa se:
 
 - a. la fase pilota del sistema serve a collaudare soluzioni tecniche;
 - b. le condizioni di cui all’articolo 2 lettere a–e sono adempiute;
-- c. la comunicazione si svolge mediante le pagine Internet del Cantone; e
+- c.[^22] la comunicazione si svolge mediante le pagine Internet della Confederazione o del Cantone interessato; e
 - d. il campo d’applicazione del sistema è definito.
 
 <sup>4</sup> Il campo d’applicazione del sistema è reso pubblico nella lista degli indirizzi delle autorità in aggiunta alle indicazioni di cui all’articolo 5.
@@ -187,7 +187,7 @@ L’autorizzazione è concessa se:
 
 ###### Art. 14
 
-<sup>1</sup> Il DFGP definisce le direttive tecniche e organizzative e il formato dei dati in base ai quali le persone fisiche e le persone giuridiche di diritto pubblico o privato scambiano con gli uffici di esecuzione e fallimento, come membri di una rete interna in un gruppo di utenti chiuso, i dati sull’esecuzione e sul fallimento.[^21]
+<sup>1</sup> Il DFGP definisce le direttive tecniche e organizzative e il formato dei dati in base ai quali le persone fisiche e le persone giuridiche di diritto pubblico o privato scambiano con gli uffici di esecuzione e fallimento, come membri di una rete interna in un gruppo di utenti chiuso, i dati sull’esecuzione e sul fallimento.[^23]
 
 <sup>2</sup> Definisce la piattaforma di trasmissione e la firma elettronica, basata su un certificato di un prestatore riconosciuto, da utilizzare.
 
@@ -195,42 +195,44 @@ L’autorizzazione è concessa se:
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 15[^22] Disposizione transitoria
+###### Art. 15[^24] Disposizione transitoria
 
 <sup>1</sup> Il DFGP può, su richiesta, riconoscere provvisoriamente una piattaforma di trasmissione se da un esame sommario della domanda di riconoscimento risulta che le condizioni dell’articolo 2 sono probabilmente adempite.
 
-<sup>2</sup> I riconoscimenti provvisori secondo il capoverso 1 nonché quelli secondo il diritto anteriore sono validi fino alla decisione definitiva, ma al massimo fino al 31 dicembre 2016.[^23]
+<sup>2</sup> I riconoscimenti provvisori secondo il capoverso 1 nonché quelli secondo il diritto anteriore sono validi fino alla decisione definitiva, ma al massimo fino al 31 dicembre 2016.[^25]
 
-###### Art. 15a[^24] Disposizioni transitorie della modifica del 23 novembre 2016
+###### Art. 15a[^26] Disposizioni transitorie della modifica del 23 novembre 2016
 
-Per le ricevute secondo l’articolo 2 lettera b, fino al 31 dicembre 2018 è sufficiente apporre una firma elettronica avanzata (art. 2 lett. b FiEle[^25]) basata su un certificato rilasciato da un prestatore riconosciuto.
+Per le ricevute secondo l’articolo 2 lettera b, fino al 31 dicembre 2018 è sufficiente apporre una firma elettronica avanzata (art. 2 lett. b FiEle[^27]) basata su un certificato rilasciato da un prestatore riconosciuto.
 
 ###### Art. 16 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^1]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
 [^2]: RS 272
 [^3]: RS 281.1
 [^4]: RS 312.0
-[^5]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^6]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^5]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^6]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^7]: RS 943.03
-[^8]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^9]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
-[^10]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^8]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^9]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^10]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
 [^11]: RS 172.041.1
-[^12]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
-[^13]: Abrogato dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, con effetto dal 1° gen. 2017 (RU 2016 4667).
-[^14]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^15]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^16]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^12]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^13]: Abrogato dall’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, con effetto dal 1° gen. 2017 (RU 2016 4667).
+[^14]: Introdotto dall’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^15]: Introdotto dall’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^16]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
 [^17]: RS 943.03
-[^18]: Nuovo testo giusta l’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^19]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^20]: Introdotta dal n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
-[^21]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
-[^22]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
-[^23]: Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5565).
-[^24]: Introdotto dall’all. n. II 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^25]: RS 943.03
+[^18]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^19]: Introdotto dall’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^20]: Introdotta dalla cifra I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^21]: Nuovo testo giusta la cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 153).
+[^22]: Nuovo testo giusta la cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 153).
+[^23]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3451).
+[^24]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1535).
+[^25]: Nuovo testo giusta la cifra I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5565).
+[^26]: Introdotto dall’all. cifra II n. 6 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^27]: RS 943.03

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite (OCEl-PCPP)"
 short: "OCEl-PCPP"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20191201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-413-20191201-fr-xml-6.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-413-20250401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la communication électronique dans le cadre de procédures ci
 
 (OCEl-PCPP)[^1]
 
-du 18 juin 2010 (État le 1<sup>er</sup> décembre 2019)
+du 18 juin 2010 (État le 1<sup>er</sup> avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -164,7 +164,7 @@ L’autorité vérifie la signature électronique quant à:
 
 ###### Art. 13a
 
-<sup>1</sup> Les cantons peuvent, avec l’autorisation du DFJP, recourir également à des systèmes de communication autres que les plateformes reconnues de messagerie sécurisée.
+<sup>1</sup> Les autorités fédérales et les cantons peuvent, avec l’autorisation du DFJP, recourir également à des systèmes de communication autres que les plateformes reconnues de messagerie sécurisée.[^21]
 
 <sup>2</sup> Les dispositions des sections 1 à 4 sur les plateformes de messagerie sécurisée et leur reconnaissance s’appliquent à ces systèmes de communication et à l’autorisation du DFJP, sous réserve des alinéas qui suivent.
 
@@ -174,7 +174,7 @@ L’autorisation est délivrée lorsque les conditions suivantes sont réunies:
 
 - a. le système pilote sert à tester des solutions techniques;
 - b. les conditions fixées à l’art. 2, let. a à e, sont remplies;
-- c. les données sont transmises par le biais des pages internet du canton;
+- c.[^22] les données sont transmises par le biais des pages Internet de la Confédération ou du canton concerné;
 - d. le champ d’application du système est défini.
 
 <sup>4</sup> Le champ d’application du système est publié dans le répertoire des adresses des autorités en plus des indications figurant à l’art. 5.
@@ -187,7 +187,7 @@ L’autorisation est délivrée lorsque les conditions suivantes sont réunies:
 
 ###### Art. 14
 
-<sup>1</sup> Le DFJP fixe les spécifications techniques, les modalités d’organisation et le format des données applicables à l’échange de documents en matière de poursuite et de faillite entre les personnes physiques et morales de droit public ou de droit privé, d’une part, et les offices des poursuites et des faillites, d’autre part, au sein d’un réseau d’utilisateurs défini dont ils sont membres.[^21]
+<sup>1</sup> Le DFJP fixe les spécifications techniques, les modalités d’organisation et le format des données applicables à l’échange de documents en matière de poursuite et de faillite entre les personnes physiques et morales de droit public ou de droit privé, d’une part, et les offices des poursuites et des faillites, d’autre part, au sein d’un réseau d’utilisateurs défini dont ils sont membres.[^23]
 
 <sup>2</sup> Il détermine la plateforme et la signature électronique basée sur un certificat émanant d’un fournisseur reconnu qui doivent être utilisées.
 
@@ -195,15 +195,15 @@ L’autorisation est délivrée lorsque les conditions suivantes sont réunies:
 
 # Section 6 Dispositions finales
 
-###### Art. 15[^22] Disposition transitoire
+###### Art. 15[^24] Disposition transitoire
 
 <sup>1</sup> Sur demande, le DFJP peut reconnaître provisoirement une plateforme si, après un examen sommaire, il ressort de la demande qu’elle remplit probablement les conditions énoncées à l’art. 2.
 
-<sup>2</sup> Les reconnaissances provisoires au sens de l’al. 1 et de l’ancien droit sont valables jusqu’à la décision définitive, mais jusqu’au 31 décembre 2016 au plus tard.[^23]
+<sup>2</sup> Les reconnaissances provisoires au sens de l’al. 1 et de l’ancien droit sont valables jusqu’à la décision définitive, mais jusqu’au 31 décembre 2016 au plus tard.[^25]
 
-###### Art. 15a[^24] Disposition transitoire relative à la modification du 23 novembre 2016
+###### Art. 15a[^26] Disposition transitoire relative à la modification du 23 novembre 2016
 
-Pour les quittances au sens de l’art. 2, let. b, l’apposition d’une signature électronique avancée (art. 2, let. b, SCSE[^25]), basée sur un certificat émanant d’un fournisseur reconnu, est suffisante jusqu’au 31 décembre 2018.
+Pour les quittances au sens de l’art. 2, let. b, l’apposition d’une signature électronique avancée (art. 2, let. b, SCSE[^27]), basée sur un certificat émanant d’un fournisseur reconnu, est suffisante jusqu’au 31 décembre 2018.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -229,8 +229,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2011.
 [^18]: Nouvelle teneur selon l’annexe ch. II 6 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^19]: Introduit par l’annexe ch. II 6 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^20]: Introduite par le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3451).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3451).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1535).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5565).
-[^24]: Introduit par l’annexe ch. II 6 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^25]: RS 943.03
+[^21]: Nouvelle teneur selon le ch. I de l’O du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 153).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 26 fév. 2025, en vigueur depuis le 1er avr. 2025 (RO 2025 153).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3451).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1535).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5565).
+[^26]: Introduit par l’annexe ch. II 6 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^27]: RS 943.03
