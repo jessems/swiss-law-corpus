@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convention de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20200429/fr/xml/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20200429-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20250401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Convention de La Haye<br>pour la protection des biens culturels en cas de conflit armé
 
-Conclue à La Haye le 14 mai 1954
+Conclue à La Haye le 14 mai 1954<br>Approuvée par l’Assemblée fédérale le 15 mars 1962[^1]<br>Instrument d’adhésion déposé par la Suisse le 15 mai 1962<br>Entrée en vigueur pour la Suisse le 15 août 1962
 
-Approuvée par l’Assemblée fédérale le 15 mars 1962[^1]
-
-Instrument d’adhésion déposé par la Suisse le 15 mai 1962
-
-Entrée en vigueur pour la Suisse le 15 août 1962
-
-(Etat le 29 avril 2020)
+(État le 1<sup>er</sup> avril 2025)
 
 Les Hautes Parties contractantes,
 
@@ -350,9 +344,13 @@ Fait à La Haye, le 14 mai 1954, en un seul exemplaire qui sera déposé dans le
 
 (Suivent les signatures)
 
-Champ d’application le 29 avril 2020
+Champ d’application le 1
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+er
+
+avril 2025
+
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 26 octobre | 2017 | 26 janvier | 2018 |
 | Afrique du Sud | 18 décembre | 2003 A | 18 mars | 2004 |
@@ -392,7 +390,7 @@ Champ d’application le 29 avril 2020
 | Danemark | 26 mars | 2003 | 26 juin | 2003 |
 | Djibouti | 9 avril | 2018 A | 9 juillet | 2018 |
 | Égypte | 17 août | 1955 | 7 août | 1956 |
-| El Salvador | 19 juillet | 2001 A | 19 octobre | 2001 |
+| El Salvador | 19 juillet | 2001 | 19 octobre | 2001 |
 | Équateur | 2 octobre | 1956 | 2 janvier | 1957 |
 | Érythrée | 6 août | 2004 A | 6 novembre | 2004 |
 | Espagne | 7 juillet | 1960 | 7 octobre | 1960 |
@@ -415,9 +413,10 @@ Champ d’application le 29 avril 2020
 | Iran | 22 juin | 1959 | 22 septembre | 1959 |
 | Iraq | 21 décembre | 1967 | 21 mars | 1968 |
 | Irlande | 17 mai | 2018 | 17 août | 2018 |
+| Islande | 5 décembre | 2022 A | 5 mars | 2023 |
 | Israël | 3 octobre | 1957 | 3 janvier | 1958 |
 | Italie | 9 mai | 1958 | 9 août | 1958 |
-| Japon | 10 juillet | 2007 A | 10 octobre | 2007 |
+| Japon | 10 septembre | 2007 A | 10 décembre | 2007 |
 | Jordanie | 2 octobre | 1957 | 2 janvier | 1958 |
 | Kazakhstan | 14 mars | 1997 S | 21 décembre | 1991 |
 | Kirghizistan | 3 juillet | 1995 A | 3 octobre | 1995 |
@@ -432,8 +431,10 @@ Champ d’application le 29 avril 2020
 | Madagascar | 3 novembre | 1961 A | 3 février | 1962 |
 | Malaisie | 12 décembre | 1960 A | 12 mars | 1961 |
 | Mali | 18 mai | 1961 A | 18 août | 1961 |
+| Malte | 15 juillet | 2024 A | 15 octobre | 2024 |
 | Maroc | 30 août | 1968 A | 30 novembre | 1968 |
 | Maurice <sup>a</sup> | 22 septembre | 2006 A | 22 décembre | 2006 |
+| Mauritanie | 7 juillet | 2023 A | 7 octobre | 2023 |
 | Mexique | 7 mai | 1956 | 7 août | 1956 |
 | Moldova | 9 décembre | 1999 A | 9 mars | 2000 |
 | Monaco | 10 décembre | 1957 | 10 mars | 1958 |
@@ -481,14 +482,14 @@ Champ d’application le 29 avril 2020
 | Togo | 24 janvier | 2017 A | 24 avril | 2017 |
 | Thaïlande | 2 mai | 1958 A | 2 août | 1958 |
 | Tunisie | 28 janvier | 1981 A | 28 avril | 1981 |
-| Turkménistan | 22 janvier | 2018 | 22 avril | 2018 |
+| Turkménistan | 22 janvier | 2018 A | 22 avril | 2018 |
 | Turquie | 15 décembre | 1965 A | 15 mars | 1966 |
 | Ukraine | 6 février | 1957 | 6 mai | 1957 |
 | Uruguay | 24 septembre | 1999 | 24 décembre | 1999 |
 | Venezuela | 9 mai | 2005 A | 9 août | 2005 |
 | Yémen | 6 février | 1970 A | 6 mai | 1970 |
 | Zimbabwe | 9 juin | 1998 A | 9 septembre | 1998 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention s’applique à l’Île Maurice, Rodrigues, Agalega, Tromelin, Cargados Carjos et l’Archipel de Chagos y compris Diego Garcia et toute autre île faisant partie de l’État de Maurice.<sup>b</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-cultural-property-event-armed-conflict-regulations-execution-convention?hub=415 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention s’applique à l’Île Maurice, Rodrigues, Agalega, Tromelin, Cargados Carjos et l’Archipel de Chagos y compris Diego Garcia et toute autre île faisant partie de l’État de Maurice.<sup>b</sup> La Convention ne s’applique pas au Tokélaou. |  |  |  |  |
 
 [^1]: RO 1962 1039
 [^2]: RS 0.515.111
