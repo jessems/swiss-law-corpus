@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern und die Hospize für Palliative Care"
 lang: "de"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/3466/show_as_json"
+version: "2025-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/3483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern und die Hospize für Palliative Care
 
-vom 18.12.2024 (Stand 01.01.2025)
+vom 18.12.2024 (Stand 01.04.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -47,7 +47,7 @@ beschliesst:
 <sup>1</sup> Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
-- b) bei einem Pflegebedarf von 21 bis 40 Minuten:
+- b) \* bei einem Pflegebedarf von 21 bis 40 Minuten:
 - c) \* bei einem Pflegebedarf von 41 bis 60 Minuten:
 - d) \* bei einem Pflegebedarf von 61 bis 80 Minuten:
 - e) \* bei einem Pflegebedarf von 81 bis 100 Minuten:
@@ -69,56 +69,56 @@ beschliesst:
 | BESA 1 | von Fr. 100'000 bis Fr. 199'999 | 1,15 | 0,50 |
 | BESA 1 | von Fr. 200'000 bis Fr. 499'999 | 0,00 | 0,00 |
 | BESA 1 | ≥ Fr. 500'000 | 0,00 | 0,00 |
-| BESA 2 | < Fr. 100'000 | 9,65 | 4,15 |
-| BESA 2 | von Fr. 100'000 bis Fr. 199'999 | 5,65 | 2,40 |
-| BESA 2 | von Fr. 200'000 bis Fr. 499'999 | 1,60 | 0,70 |
+| BESA 2 | < Fr. 100'000 | 10,00 \* | 4,30 \* |
+| BESA 2 | von Fr. 100'000 bis Fr. 199'999 | 6,00 \* | 2,55 \* |
+| BESA 2 | von Fr. 200'000 bis Fr. 499'999 | 1,95 \* | 0,85 \* |
 | BESA 2 | ≥ Fr. 500'000 | 0,00 | 0,00 |
-| BESA 3 | < Fr. 100'000 | 16,60 \* | 7,10 \* |
-| BESA 3 | von Fr. 100'000 bis Fr. 199'999 | 12,55 \* | 5,40 \* |
-| BESA 3 | von Fr. 200'000 bis Fr. 499'999 | 8,55 \* | 3,65 \* |
-| BESA 3 | ≥ Fr. 500'000 | 0,50 \* | 0,20 \* |
-| BESA 4 | < Fr. 100'000 | 23,85 \* | 10,25 \* |
-| BESA 4 | von Fr. 100'000 bis Fr. 199'999 | 19,85 \* | 8,50 \* |
-| BESA 4 | von Fr. 200'000 bis Fr. 499'999 | 15,80 \* | 6,80 \* |
-| BESA 4 | ≥ Fr. 500'000 | 7,75 \* | 3,35 \* |
-| BESA 5 | < Fr. 100'000 | 32,90 \* | 14,10 \* |
-| BESA 5 | von Fr. 100'000 bis Fr. 199'999 | 28,90 \* | 12,35 \* |
-| BESA 5 | von Fr. 200'000 bis Fr. 499'999 | 24,85 \* | 10,65 \* |
-| BESA 5 | ≥ Fr. 500'000 | 16,80 \* | 7,20 \* |
-| BESA 6 | < Fr. 100'000 | 38,80 \* | 16,60 \* |
-| BESA 6 | von Fr. 100'000 bis Fr. 199'999 | 34,75 \* | 14,90 \* |
-| BESA 6 | von Fr. 200'000 bis Fr. 499'999 | 30,75 \* | 13,15 \* |
-| BESA 6 | ≥ Fr. 500'000 | 22,70 \* | 9,70 \* |
-| BESA 7 | < Fr. 100'000 | 46,40 \* | 19,90 \* |
-| BESA 7 | von Fr. 100'000 bis Fr. 199'999 | 42,40 \* | 18,15 \* |
-| BESA 7 | von Fr. 200'000 bis Fr. 499'999 | 38,35 \* | 16,45 \* |
-| BESA 7 | ≥ Fr. 500'000 | 30,30 \* | 13,00 \* |
-| BESA 8 | < Fr. 100'000 | 54,05 \* | 23,15 \* |
-| BESA 8 | von Fr. 100'000 bis Fr. 199'999 | 50,00 \* | 21,45 \* |
-| BESA 8 | von Fr. 200'000 bis Fr. 499'999 | 46,00 \* | 19,70 \* |
-| BESA 8 | ≥ Fr. 500'000 | 37,95 \* | 16,25 \* |
-| BESA 9 | < Fr. 100'000 | 62,70 \* | 26,90 \* |
-| BESA 9 | von Fr. 100'000 bis Fr. 199'999 | 58,70 \* | 25,15 \* |
-| BESA 9 | von Fr. 200'000 bis Fr. 499'999 | 54,65 \* | 23,45 \* |
-| BESA 9 | ≥ Fr. 500'000 | 46,60 \* | 20,00 \* |
-| BESA 10 | < Fr. 100'000 | 70,70 \* | 30,30 \* |
-| BESA 10 | von Fr. 100'000 bis Fr. 199'999 | 66,70 \* | 28,55 \* |
-| BESA 10 | von Fr. 200'000 bis Fr. 499'999 | 62,65 \* | 26,85 \* |
-| BESA 10 | ≥ Fr. 500'000 | 54,60 \* | 23,40 \* |
-| BESA 11 | < Fr. 100'000 | 77,65 \* | 33,25 \* |
-| BESA 11 | von Fr. 100'000 bis Fr. 199'999 | 73,60 \* | 31,55 \* |
-| BESA 11 | von Fr. 200'000 bis Fr. 499'999 | 69,60 \* | 29,80 \* |
-| BESA 11 | ≥ Fr. 500'000 | 61,55 \* | 26,35 \* |
-| BESA 12 | < Fr. 100'000 | 94,70 \* | 40,60 \* |
-| BESA 12 | von Fr. 100'000 bis Fr. 199'999 | 90,70 \* | 38,85 \* |
-| BESA 12 | von Fr. 200'000 bis Fr. 499'999 | 86,65 \* | 37,15 \* |
-| BESA 12 | ≥ Fr. 500'000 | 78,60 \* | 33,70 \* |
+| BESA 3 | < Fr. 100'000 | 16,95 \* | 7,25 \* |
+| BESA 3 | von Fr. 100'000 bis Fr. 199'999 | 12,90 \* | 5,55 \* |
+| BESA 3 | von Fr. 200'000 bis Fr. 499'999 | 8,90 \* | 3,80 \* |
+| BESA 3 | ≥ Fr. 500'000 | 0,85 \* | 0,35 \* |
+| BESA 4 | < Fr. 100'000 | 24,55 \* | 10,55 \* |
+| BESA 4 | von Fr. 100'000 bis Fr. 199'999 | 20,55 \* | 8,80 \* |
+| BESA 4 | von Fr. 200'000 bis Fr. 499'999 | 16,50 \* | 7,10 \* |
+| BESA 4 | ≥ Fr. 500'000 | 8,45 \* | 3,65 \* |
+| BESA 5 | < Fr. 100'000 | 33,60 \* | 14,40 \* |
+| BESA 5 | von Fr. 100'000 bis Fr. 199'999 | 29,60 \* | 12,65 \* |
+| BESA 5 | von Fr. 200'000 bis Fr. 499'999 | 25,55 \* | 10,95 \* |
+| BESA 5 | ≥ Fr. 500'000 | 17,50 \* | 7,50 \* |
+| BESA 6 | < Fr. 100'000 | 39,85 \* | 17,05 \* |
+| BESA 6 | von Fr. 100'000 bis Fr. 199'999 | 35,80 \* | 15,35 \* |
+| BESA 6 | von Fr. 200'000 bis Fr. 499'999 | 31,80 \* | 13,60 \* |
+| BESA 6 | ≥ Fr. 500'000 | 23,75 \* | 10,15 \* |
+| BESA 7 | < Fr. 100'000 | 47,45 \* | 20,35 \* |
+| BESA 7 | von Fr. 100'000 bis Fr. 199'999 | 43,45 \* | 18,60 \* |
+| BESA 7 | von Fr. 200'000 bis Fr. 499'999 | 39,40 \* | 16,90 \* |
+| BESA 7 | ≥ Fr. 500'000 | 31,35 \* | 13,45 \* |
+| BESA 8 | < Fr. 100'000 | 55,10 \* | 23,60 \* |
+| BESA 8 | von Fr. 100'000 bis Fr. 199'999 | 51,05 \* | 21,90 \* |
+| BESA 8 | von Fr. 200'000 bis Fr. 499'999 | 47,05 \* | 20,15 \* |
+| BESA 8 | ≥ Fr. 500'000 | 39,00 \* | 16,70 \* |
+| BESA 9 | < Fr. 100'000 | 63,75 \* | 27,35 \* |
+| BESA 9 | von Fr. 100'000 bis Fr. 199'999 | 59,75 \* | 25,60 \* |
+| BESA 9 | von Fr. 200'000 bis Fr. 499'999 | 55,70 \* | 23,90 \* |
+| BESA 9 | ≥ Fr. 500'000 | 47,65 \* | 20,45 \* |
+| BESA 10 | < Fr. 100'000 | 72,10 \* | 30,90 \* |
+| BESA 10 | von Fr. 100'000 bis Fr. 199'999 | 68,10 \* | 29,15 \* |
+| BESA 10 | von Fr. 200'000 bis Fr. 499'999 | 64,05 \* | 27,45 \* |
+| BESA 10 | ≥ Fr. 500'000 | 56,00 \* | 24,00 \* |
+| BESA 11 | < Fr. 100'000 | 79,40 \* | 34,00 \* |
+| BESA 11 | von Fr. 100'000 bis Fr. 199'999 | 75,35 \* | 32,30 \* |
+| BESA 11 | von Fr. 200'000 bis Fr. 499'999 | 71,35 \* | 30,55 \* |
+| BESA 11 | ≥ Fr. 500'000 | 63,30 \* | 27,10 \* |
+| BESA 12 | < Fr. 100'000 | 96,45 \* | 41,35 \* |
+| BESA 12 | von Fr. 100'000 bis Fr. 199'999 | 92,45 \* | 39,60, \* |
+| BESA 12 | von Fr. 200'000 bis Fr. 499'999 | 88,40 \* | 37,90 \* |
+| BESA 12 | ≥ Fr. 500'000 | 80,35 \* | 34,45 \* |
 
 <sup>2</sup> Diese Tarife werden nicht für Personen mit Behinderung in Alters- und Pflegeheimen angewendet.
 
 ###### Art. 4 Tagespauschale 2025 für Hospize für Palliative Care
 
-<sup>1</sup> Für die Hospize für Palliative Care beläuft sich die Tagespauschale auf 690 Franken pro Pflegetag. Dieser Betrag beinhaltet auch die Restfinanzierung der Pflege gemäss KVG sowie die spezifische Subventionierung der Pflegeheimen. \*
+<sup>1</sup> Für die Hospize für Palliative Care beläuft sich die Tagespauschale auf 695 Franken pro Pflegetag. Dieser Betrag beinhaltet auch die Restfinanzierung der Pflege gemäss KVG sowie die spezifische Subventionierung der Pflegeheimen. \*
 
 ###### Art. 5 Schlussbestimmungen
 
@@ -222,100 +222,296 @@ CSW RO/AGS 2024-144
 | 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-024 |
 | 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-024 |
 | 26.02.2025 | 01.01.2025 | Art. 4 Abs. 1 | geändert | RO/AGS 2025-024 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | geändert | RO/AGS 2025-043 |
+| 16.04.2025 | 01.04.2025 | Art. 4 Abs. 1 | geändert | RO/AGS 2025-043 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.12.2024 | 01.01.2025 | Erstfassung | RO/AGS 2024-144 |
+| Art. 2 Abs. 1, b) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, c) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, c) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, d) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, d) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, e) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, e) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, f) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, f) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, g) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, g) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, h) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, h) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, i) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, i) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, j) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, j) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, k) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, k) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 2 Abs. 1, l) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 2 Abs. 1, l) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
+| Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
+| Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
+| Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
+| Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
+| Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
+| Art. 3 Abs. 1, Tabelle, "BESA 2" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 3" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 4" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 5" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 6" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 7" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 8" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 9" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 10" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 11" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Kanton (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 3 Abs. 1, Tabelle, "BESA 12" / "Anteil Gemeinde (Fr.)" | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
 | Art. 4 Abs. 1 | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-024 |
+| Art. 4 Abs. 1 | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-043 |
