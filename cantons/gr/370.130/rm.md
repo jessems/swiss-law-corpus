@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.130"
 title: "Verordnung über den elektronischen Rechtsverkehr"
 lang: "rm"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245188/rm"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251569/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34628"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la correspundenza giuridica electronica
 (OCGE)
-dals 05-03-2024 (versiun dals 01-04-2024)
+dals 05-03-2024 (versiun dals 01-04-2025)
 
 Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala1) sco er sin l'art. 6e al. 3,
 l'art. 17 al. 4 e l'art. 23a al. 3 da la Lescha davart la giurisdicziun administrativa2)
@@ -270,38 +270,48 @@ nun che la persuna participada a la procedura decleria quai explicitamain.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 05-03-2024
+18-03-2025
 
 6
 
 Entrada en vigur
 01-04-2024
+01-04-2025
 
 Element
 relasch
+Agiunta 1
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 
 Publicaziun en la CUL
 2024-008
+2025-027
 
 370.130
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Agiunta 1
 
 Conclus
 05-03-2024
+18-03-2025
 
 Entrada en vigur
 01-04-2024
+01-04-2025
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 
 Publicaziun en la CUL
 2024-008
+2025-027
 
 7
 
@@ -309,56 +319,70 @@ Publicaziun en la CUL
 
 Agiunta 1: Sistems da transmissiun renconuschids
 (art. 3 al. 3)
-(Versiun dal 1. d'avrigl 2024)
+(Versiun dal 1. d'avrigl 2025)
 
 1. Sistems da transmissiun tenor l'art. 3 al. 1
 Departament /
 post da servetsch
 DIEM / UEnTr
 
-Designaziun
-
-Descripziun da l'intent
-
-Program d'edifizis
+DIEM / UCP
 
 DGSS / UMDC
 
-Spurtegl online per
-dumondas en connex
-cun legitimaziuns da
-persunas estras
-Optimy
+DGSS / UMDC
+DECA / UCFP
+
+DECA / UNA
+
+DECA / UNA
+
+Designaziun
+
+Descripziun da l'intent
 
 Plattafurma electronica per inoltrar
 dumondas per promover mesiras da
 l'effizienza energetica en il sectur
 dals edifizis
+Applicaziun web per il Liquidaziun electronica da dumondas da tgira e da rendaquints da la
+rendaquint da la tgira
+tgira
+Spurtegl online per
 Inoltraziun digitala da dumondas
-tras interpresas pitschnas e mesaunas
-
-Inscripziuns online da projects al
+dumandar legitimaziuns tras interpresas pitschnas e mesaunas
+da persunas estras
+Inoltraziuns online da projects al
+Optimy
 Post spezialisà per l'integraziun
-Portal da la furmaziun Servetschs per manaschis d'emprenDECA / UCFP
-dissadi e per persunas privatas en
+Portal da la furmaziun Servetschs per manaschis d'emprendissadi e per persunas privatas en
 professiunala
 connex cun la furmaziun professiunala
-eEBA (decleranza
-Endataziun ed annunzia electronica
-DECA / UNA
-electronica da dismessa da substanzas da construcziun
-per ruments da
-nuschaivlas, da terren contaminà
+eEBA (decleranza elec- Endataziun ed annunzia electronica
+tronica da dismessa per da substanzas da construcziun
+ruments da construcnuschaivlas, da terren contaminà
 e da deponias veglias en il rom da
-construcziun)
+ziun)
 proceduras per la permissiun da
 construcziun en vista a la dismessa
 correcta
-Inoltraziun online da dumondas per
+Plattafurma online per dumandar
+TUBO
+permissiuns da divergiar da l'obligatori d'utilisar uders fins
+Program d'edifizis
+
+1
+
+370.130-A1
+Departament /
+Designaziun
+post da servetsch
 DECA / SD DECA Portal da stipendis
+
+2
+
+Descripziun da l'intent
+Inoltraziun online da dumondas per
 examinar la pussaivladad da pajar
 stipendis a persunas en ina scolaziun
 postobligatorica
-DGSS / UMDC
-
-1
