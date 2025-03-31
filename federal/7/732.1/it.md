@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Legge federale del 21 marzo 2003 sull'energia nucleare (LENu)"
 short: "LENu"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2004-723-20240101-it-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2004-723-20250401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’energia nucleare
 
 (LENu)
 
-del 21 marzo 2003 (Stato 1° gennaio 2024)
+del 21 marzo 2003 (Stato 1° aprile 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1131,7 +1131,9 @@ Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli a
 
 ###### Art. 102 Assistenza amministrativa in Svizzera
 
-I servizi federali competenti, nonché gli organi di polizia dei Cantoni e dei Comuni possono comunicarsi dati vicendevolmente e comunicarne alle autorità di vigilanza per quanto necessario all’esecuzione della presente legge.
+<sup>1</sup> I servizi federali competenti, nonché gli organi di polizia dei Cantoni e dei Comuni possono comunicarsi dati vicendevolmente e comunicarne alle autorità di vigilanza per quanto necessario all’esecuzione della presente legge.
+
+<sup>2</sup> L’Ispettorato federale della sicurezza nucleare inoltra all’Ufficio federale della cibersicurezza le notifiche riguardanti un ciberattacco effettuato contro un impianto nucleare e adempienti le condizioni di cui all’articolo 74*d* della legge del 18 dicembre 2020[^75] sulla sicurezza delle informazioni.[^76]
 
 ###### Art. 103 Assistenza amministrativa ad autorità estere
 
@@ -1177,13 +1179,13 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>1</sup> Gli impianti nucleari in esercizio che secondo la presente legge necessitano di un’autorizzazione di massima possono essere mantenuti in esercizio senza la corrispondente autorizzazione fintantoché non siano apportate modifiche che a norma dell’articolo 65 capoverso 1 richiedono una modifica dell’autorizzazione di massima.
 
-<sup>1bis</sup> Non sono rilasciate autorizzazioni di massima per la modifica di centrali nucleari esistenti.[^75]
+<sup>1bis</sup> Non sono rilasciate autorizzazioni di massima per la modifica di centrali nucleari esistenti.[^77]
 
 <sup>2</sup> I proprietari delle centrali nucleari esistenti forniscono entro dieci anni la prova dello smaltimento delle scorie radioattive prodotte, sempreché il Consiglio federale non l’abbia già considerata adempiuta. In casi motivati, il Consiglio federale può prorogare di cinque anni il termine.
 
 <sup>3</sup> La licenza d’esercizio per una centrale nucleare esistente può essere trasferita senza autorizzazione di massima a un nuovo esercente. Si applicano per analogia gli articoli 13 capoverso 2, 31 capoverso 3 e 66 capoverso 2.
 
-<sup>4</sup> …[^76]
+<sup>4</sup> …[^78]
 
 ###### Art. 107 Referendum e entrata in vigore
 
@@ -1193,7 +1195,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>3</sup> Il Consiglio federale determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 2005[^77] <br>n. II/6 dell’all.: 1° gennaio 2005[^78]
+Data dell’entrata in vigore: 1° febbraio 2005[^79] <br>n. II/6 dell’all.: 1° gennaio 2005[^80]
 
 Allegato
 
@@ -1205,14 +1207,14 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. legge federale del 23 dicembre 1959[^79] sull’uso pacifico dell’energia nucleare;
-- 2. decreto federale del 6 ottobre 1978[^80] concernente la legge sull’energia nucleare.
+- 1. legge federale del 23 dicembre 1959[^81] sull’uso pacifico dell’energia nucleare;
+- 2. decreto federale del 6 ottobre 1978[^82] concernente la legge sull’energia nucleare.
 
 II
 
 Le seguenti leggi federali sono modificate come segue:
 
-...[^81]
+...[^83]
 
 [^1]: RS 101
 [^2]: FF 2001 2349
@@ -1221,11 +1223,11 @@ Le seguenti leggi federali sono modificate come segue:
 [^5]: Introdotto dall’all. 1 n. 14 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
 [^6]: RS 946.231
 [^7]: RS 732.44
-[^8]: Nuovo testo giusta l’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^9]: Nuovo testo giusta l’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^10]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^8]: Nuovo testo giusta l’all. cifra II n. 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^9]: Nuovo testo giusta l’all. cifra II n. 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^10]: Introdotto dall’all. cifra II n. 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 [^11]: RS 732.44
-[^12]: Nuovo testo giusta l’all. 1 n. II 57 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Nuovo testo giusta l’all. 1 cifra II n. 57 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^13]: RS 814.50
 [^14]: RS 172.010
 [^15]: RS 172.021
@@ -1254,44 +1256,46 @@ Le seguenti leggi federali sono modificate come segue:
 [^38]: RS 732.2
 [^39]: Nuovo testo giusta l’art. 25 n. 2 della LF del 22 giu. 2007 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
 [^40]: Nuovo testo giusta l’art. 25 n. 2 della LF del 22 giu. 2007 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2008 (RU 2007 5635; FF 2006 8115).
-[^41]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019 (Aumento del numero di membri della Commissione per la sicurezza degli impianti nucleari), in vigore dal 1° gen. 2020 (RU 2019 4211).
-[^42]: Nuovo testo giusta il n. I 26 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^43]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^41]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019 (Aumento del numero di membri della Commissione per la sicurezza degli impianti nucleari), in vigore dal 1° gen. 2020 (RU 2019 4211).
+[^42]: Nuovo testo giusta la cifra I n. 26 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^43]: Introdotto dall’all. cifra II n. 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 [^44]: Abrogato dall’all. n. 70 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^45]: RS 220
 [^46]: RS 711
 [^47]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^48]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^49]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^50]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^48]: Nuovo testo della comminatoria giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^49]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^50]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^51]: Nuovo testo giusta l’all. n. 13 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^52]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^53]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^54]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^55]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^56]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^57]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^58]: Introdotto dal n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^59]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^60]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^61]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^62]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^63]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^52]: Nuovo testo della comminatoria giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^53]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^54]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^55]: Nuovo testo della comminatoria giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^56]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^57]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^58]: Introdotto dalla cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^59]: Nuovo testo della comminatoria giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^60]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^61]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^62]: Nuovo testo della comminatoria giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^63]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^64]: RS 313.0
-[^65]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^65]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^66]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
 [^67]: RS 312.4
 [^68]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
 [^69]: RS 312.4
-[^70]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^70]: Nuovo testo giusta la cifra I n. 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^71]: RS 311.0
 [^72]: RS 313.0
 [^73]: RS 814.50
-[^74]: Nuovo testo giusta l’all. n. II 10 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^75]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^76]: Abrogato dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, con effetto dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^77]: O del 10 dic. 2004 (RU 2004 5321).
-[^78]: DCF del 10 nov. 2004.
-[^79]: [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
-[^80]: [RU 1979 816, 2001 283]
-[^81]: Le mod. possono essere consultate alla RU 2004 4719.
+[^74]: Nuovo testo giusta l’all. cifra II n. 10 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^75]: RS 128
+[^76]: Introdotto dalla cifra II n. 3 della LF del 29 set. 2023 sulla sicurezza (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche, in vigore dal 1° apr. 2025 (FF 2023 84; RU 2024 257; 2025 168,; 173).
+[^77]: Introdotto dall’all. cifra II n. 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^78]: Abrogato dall’all. cifra II n. 7 della LF del 30 set. 2016 sull’energia, con effetto dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^79]: O del 10 dic. 2004 (RU 2004 5321).
+[^80]: DCF del 10 nov. 2004.
+[^81]: [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. cifra I n. 1].
+[^82]: [RU 1979 816, 2001 283]
+[^83]: Le mod. possono essere consultate alla RU 2004 4719.
