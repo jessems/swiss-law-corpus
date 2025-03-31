@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249294/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das öffentliche Baurecht 1)
 (Planungs- und Baugesetz, PBG)
-vom 21. Mai 2014 (Stand 1. Januar 2025)
+vom 21. Mai 2014 (Stand 1. April 2025)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 21, 22, 60 der Kantonsverfassung, in Ausführung des
@@ -3795,8 +3795,11 @@ Nach Ablauf der Frist darf die Baubewilligungsbehörde Baubewilligungen nur auf 
 rechtskräftig ist. Ausgenommen sind Baugesuche, für welche das bisherige Recht anwendbar ist. *
 4
 
-Art. 18 ist für Baugesuche, die vor dem 1. Januar 2025 bei der Baubewilligungsbehörde eingereicht wurden, nicht anwendbar, wenn die öffentliche Auflage des Zonenplans sowie des Bau- und Zonenreglements
-die Anpassung an dieses Gesetz betrifft. *
+Art. 18 ist für Baugesuche, die vor dem gemeindeweisen Inkrafttreten
+bei der Baubewilligungsbehörde eingereicht wurden, nicht anwendbar,
+wenn die öffentliche Auflage des Zonenplans sowie des Bau- und Zonenreglements die Anpassung an dieses Gesetz betrifft. Dies gilt auch
+für Baugesuche, die vor dem Inkrafttreten der Änderung vom 18. Dezember 2024 bei der Baubewilligungsbehörde eingereicht und bereits
+öffentlich aufgelegt wurden. *
 5
 
 Art. 177a * ►5. bestehende Sondernutzungspläne◄
@@ -3832,13 +3835,13 @@ im Bau- und Zonenreglement eine Frist von längstens zehn
 Jahren zur Überführung in einen Bebauungsplan beziehungsweise in eine Zone, die diesem Gesetz entspricht, festgesetzt wird.
 1
 
+65
+
+611.1
 Baugesuche in diesen Sondernutzungszonen werden nach bisherigem
 Recht beurteilt.
 2
 
-65
-
-611.1
 Art. 177c * ►7. Bauzonen im Seegebiet◄
 Gebiete, die im Zeitpunkt des gemeindeweisen Inkrafttretens gemäss
 Art. 207 Abs. 2 PBG45) im Zonenplan einer Bauzone zugewiesen sind
@@ -3874,10 +3877,6 @@ Gewässer den Gewässerraumabstand ganz oder teilweise für nicht
 mehr anwendbar erklären. Der Regierungsrat entscheidet im Genehmigungsentscheid sinngemäss nach Art. 177d Abs. 3.
 2
 
-Die Ausnahmebestimmungen sind auch auf Verfahren anwendbar, die
-beim Inkrafttreten der Änderung vom 29. Mai 2024 bereits hängig sind.
-3
-
 NG 611.1
 SR 841.20
 47)
@@ -3888,6 +3887,10 @@ SR 814.201
 66
 
 611.1
+Die Ausnahmebestimmungen sind auch auf Verfahren anwendbar, die
+beim Inkrafttreten der Änderung vom 29. Mai 2024 bereits hängig sind.
+3
+
 Art. 178
 
 Aufhebung bisherigen Rechts
@@ -3935,14 +3938,6 @@ Das Gesetz vom 26. März 1997 über die politischen Rechte im Kanton
 (Wahl- und Abstimmungsgesetz, WAG)53) wird wie folgt geändert: …
 1
 
-Art. 183
-
-5. Gemeindegesetz
-
-Das Gesetz vom 28. April 1974 über die Organisation und Verwaltung
-der Gemeinden (Gemeindegesetz, GemG)54) wird wie folgt geändert: …
-1
-
 A 1988, 909
 A 1996, 1395, 1930
 50)
@@ -3953,14 +3948,20 @@ NG 121.11
 NG 132.1
 53)
 NG 132.2
-54)
-NG 171.1
 48)
 49)
 
 67
 
 611.1
+Art. 183
+
+5. Gemeindegesetz
+
+Das Gesetz vom 28. April 1974 über die Organisation und Verwaltung
+der Gemeinden (Gemeindegesetz, GemG)54) wird wie folgt geändert: …
+1
+
 Art. 184
 
 6. Einführungsgesetz zum Zivilgesetzbuch
@@ -4009,14 +4010,9 @@ Die Vollzugsverordnung vom 24. Oktober 1975 zum Gesetz über die
 Enteignung60) wird wie folgt geändert: …
 1
 
-Art. 190
-
-12. Denkmalschutzgesetz
-
-Das Gesetz vom 4. Februar 2004 über den Schutz der Kulturdenkmäler (Denkmalschutzgesetz)61) wird wie folgt geändert: …
-1
-
+NG 171.1
 NG 211.1
+56)
 NG 211.15
 57)
 NG 211.4
@@ -4026,14 +4022,19 @@ NG 265.1
 NG 266.1
 60)
 NG 266.11
-61)
-NG 322.2
+54)
 55)
-56)
 
 68
 
 611.1
+Art. 190
+
+12. Denkmalschutzgesetz
+
+Das Gesetz vom 4. Februar 2004 über den Schutz der Kulturdenkmäler (Denkmalschutzgesetz)61) wird wie folgt geändert: …
+1
+
 Art. 191
 
 13. Naturschutzgesetz
@@ -4084,14 +4085,9 @@ Bau und Unterhalt der Strassen (Strassenverordnung) 67) wird wie folgt
 geändert: …
 1
 
-Art. 197
-
-19. Wasserrechtsgesetz
-
-Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)68) wird wie folgt geändert: …
-1
-
+NG 322.2
 NG 331.1
+63)
 NG 421.1
 64)
 NG 613.11
@@ -4101,14 +4097,19 @@ NG 614.1
 NG 622.1
 67)
 NG 622.11
-68)
-NG 631.1
+61)
 62)
-63)
 
 69
 
 611.1
+Art. 197
+
+19. Wasserrechtsgesetz
+
+Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)68) wird wie folgt geändert: …
+1
+
 Art. 198
 
 20. Wasserrechtsverordnung
@@ -4158,16 +4159,9 @@ Das Gesetz vom 29. April 1979 über die Gewinnung mineralischer
 Rohstoffe (Bergregalgesetz)74) wird wie folgt geändert: …
 1
 
-Art. 204
-
-26. Bergregalverordnung
-
-Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die
-Gewinnung mineralischer Rohstoffe (Bergregalverordnung)75) wird wie
-folgt geändert: …
-1
-
+NG 631.1
 NG 631.11
+70)
 NG 641.1
 71)
 NG 722.1
@@ -4177,14 +4171,21 @@ NG 761.12
 NG 831.1
 74)
 NG 852.1
-75)
-NG 852.11
+68)
 69)
-70)
 
 70
 
 611.1
+Art. 204
+
+26. Bergregalverordnung
+
+Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die
+Gewinnung mineralischer Rohstoffe (Bergregalverordnung)75) wird wie
+folgt geändert: …
+1
+
 Art. 205
 
 27. Gastgewerbeverordnung
@@ -4219,12 +4220,14 @@ Der Regierungsrat legt den Zeitpunkt des Inkrafttretens für Art. 150
 und 151 sowie die Art. 179–206 fest; er kann bei Bedarf weitere Bestimmungen vorzeitig in Kraft setzen und die entsprechenden Bestimmungen des bisherigen Rechts aufheben.
 4
 
+NG 852.11
 NG 854.11
+77)
 NG 863.1
 78)
 NG 331.1
+75)
 76)
-77)
 
 71
 
@@ -5420,6 +5423,16 @@ eingefügt
 
 2024-023
 
+18.12.2024
+
+01.04.2025
+
+Art. 177 Abs. 5
+
+geändert
+
+2025-018
+
 75
 
 611.1
@@ -6521,6 +6534,16 @@ eingefügt
 
 2022-030
 
+Art. 177 Abs. 5
+
+18.12.2024
+
+01.04.2025
+
+geändert
+
+2025-018
+
 Art. 177a
 
 13.06.2018
@@ -6561,16 +6584,6 @@ eingefügt
 
 2024-023
 
-Art. 177e
-
-29.05.2024
-
-01.09.2024
-
-eingefügt
-
-2024-023
-
 78
 
 611.1
@@ -6583,6 +6596,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 177e
+
+29.05.2024
+
+01.09.2024
+
+eingefügt
+
+2024-023
 
 Art. 207 Abs. 2
 
