@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214460/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Direktion sicher,
 b. legt die Legislaturziele und die ordentliche Aufgaben- und Finanzplanung der Direktion fest,
 c. genehmigt Planungen und Anträge der Verwaltungseinheiten,
 
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 1
 
@@ -127,7 +127,7 @@ VOG RR4 dem Personalamt statt dem Generalsekretariat zugewiesen.
 4 Die Direktionsassistentin oder der Direktionsassistent und die oder
 der Compliancebeauftragte sind dem Generalsekretariat organisatorisch angegliedert.
 
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 3
 
@@ -208,7 +208,7 @@ entscheidet erstinstanzlich namens der Direktion.
 a. als erste
 Instanz
 
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 5
 
@@ -290,7 +290,7 @@ j. interne Verrechnungen.
 jenigen Person unterzeichnet, die für den Entscheid oder die Ausgabenbewilligung zuständig ist.
 2 Im Übrigen ist die sachverantwortliche Person zur Unterzeichnung von Schriftstücken berechtigt, soweit diese Verordnung und das
 anwendbare Organisationsreglement nichts anderes vorsehen.
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 7
 
@@ -370,7 +370,7 @@ a. grundlegende Planungen und Zielfestlegungen,
 b. Projekte von besonderer politischer Bedeutung, mit erheblichen
 organisatorischen, personellen oder finanziellen Auswirkungen
 oder mit erheblichem Aufwand.
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 9
 
@@ -458,7 +458,7 @@ oder den Direktionsvorsteher oder in ihrem oder seinem Auftrag.
 Verbänden und
 der BVK
 
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 11
 
@@ -525,7 +525,9 @@ Kraft seit 1. März 2022.
 Kraft seit 1. März 2022.
 13 Aufgehoben durch Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03).
 In Kraft seit 1. März 2022.
-1. 4. 22 - 116
+14 Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In
+Kraft seit 1. April 2025.
+1. 4. 25 - 128
 
 13
 
@@ -587,9 +589,11 @@ Generalsekretariat
 
 8.
 
-Generalsekretariat
+14
 
-Aufsicht über den Gebührenbezug der Notariate
+Notariatswesen
+
+Generalsekretariat
 
 9.12 Gemeinnütziger Fonds
 
@@ -659,6 +663,6 @@ Compliance
 
 Compliancebeauftragte/r
 
-1. 4. 22 - 116
+1. 4. 25 - 128
 
 15
