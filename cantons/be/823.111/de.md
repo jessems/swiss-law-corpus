@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.111"
 title: "Verordnung zur Reinhaltung der Luft"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/242371/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/253490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20040"
 format: "pdf"
 ---
@@ -15,131 +15,85 @@ format: "pdf"
 
 Verordnung
 zur Reinhaltung der Luft (Lufthygieneverordnung, LHV)
-vom 25.06.2008 (Stand 01.01.2021)
+vom 22.11.2023 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur
-Reinhaltung der Luft (Lufthygienegesetz, LHG1)),
-auf Antrag der Volkswirtschaftsdirektion,
+gestützt auf Artikel 7 Absatz 1 Buchstabe d des Gesetzes vom 16. November
+1989 zur Reinhaltung der Luft (Lufthygienegesetz, LHG)1),
+auf Antrag der Wirtschafts-, Energie- und Umweltdirektion,
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung regelt den Vollzug der eidgenössischen Vorschriften zur
-Luftreinhaltung sowie des LHG.
-2
-
-Der Vollzug der Luftreinhaltung bei Feuerungsanlagen mit einer Feuerungswärmeleistung bis zu einem Megawatt, die mit Heizöl «Extra-leicht» oder Gas
-betrieben werden, wird in der Verordnung vom 14. April 2004 über die Kontrolle
-der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas (VKF2)) geregelt.
-Art. 2
-Zuständigkeit
+Reinhaltung der Luft sowie des LHG.
+Art. 2 Übertragung von Aufgaben an Private
 1
-Das Amt für Umwelt und Energie (AUE) ist die zuständige Stelle der
-Wirtschafts-, Energie- und Umweltdirektion (Art. 9 LHG). *
-2
-
-Es überwacht den Stand sowie die Entwicklung der Luftverunreinigung und
-orientiert die Öffentlichkeit.
-Art. 3
-Übertragung von Aufgaben an Private
-1
-Das AUE kann mit einer Leistungsvereinbarung Aufgaben an Unternehmen
-oder Organisationen übertragen, sofern diese über die notwendigen fachlichen,
-instrumentellen und personellen Voraussetzungen verfügen. *
+Die zuständige Stelle kann mit einer Leistungsvereinbarung Aufgaben an Unternehmen oder Organisationen übertragen, sofern diese über die notwendigen
+fachlichen, instrumentellen und personellen Voraussetzungen verfügen.
 2
 
 Die Leistungsvereinbarung regelt, ob und in welchem Umfang der Kanton
 Beiträge an die übertragenen Aufgaben leistet.
+Art. 3 Massnahmenpläne
+1
+Die zuständige Stelle bereitet die Massnahmenpläne vor und führt das Konsultationsverfahren durch.
+2
+
+Das Verfahren für den Erlass von Richtplänen ist sinngemäss anwendbar.
+
+3
+
+Die zuständige Stelle führt ein Controlling über die Zielerreichung.
+
 1)
 
 BSG 823.1
-BSG 823.215.1
 * Änderungstabellen am Schluss des Erlasses
-08-80
-2)
+23-081
 
 823.111
 
 2
 
-Art. 4 *
-Messungen
-1
-Messungen sind aufgrund der Messempfehlungen des Bundesamtes für Umwelt (BAFU) durchzuführen (Emissions-Messempfehlungen für stationäre Anlagen, Version 2013).
-2
-
-Für die Emissionsmessungen bei den Gasrückführungssystemen an Benzintankstellen ist die Empfehlung Nr. 22 (Version 2012) der Schweizerischen Gesellschaft der Lufthygiene-Fachleute (Cercl‘ Air) verbindlich.
-Art. 5
-Massnahmenpläne
-1
-Das AUE bereitet die Massnahmenpläne vor und führt das Konsultationsverfahren durch. *
-2
-
-Das Verfahren zum Erlass und zur Genehmigung der Richtpläne ist sinngemäss anwendbar.
-3
-
-Das AUE führt ein Controlling über die Zielerreichung. *
-
 2 Finanzhilfen
-Art. 6
-Durchsetzen der Massnahmenpläne
+Art. 4 Durchsetzen der Massnahmenpläne
 1
 Finanzhilfen für das Durchsetzen der Massnahmenpläne stützen sich auf Artikel 17 Absatz 2 Buchstabe a LHG.
 2
 
 Ihr Umfang richtet sich nach der Bedeutung des Vorhabens für die Erreichung
 der Ziele der Massnahmenpläne.
-3
-
-Für kleinere Vorhaben können sie in der Form einer Pauschale bis höchstens
-10'000 Franken ausgerichtet werden.
-Art. 7
-Aus- und Weiterbildung
+Art. 5 Aus- und Weiterbildung
 1
 Finanzhilfen für die Aus- und Weiterbildung können an Berufsorganisationen
 für Kurse und Veranstaltungen ausgerichtet werden, soweit sich diese nach
 Abzug angemessener Teilnahmebeiträge nicht kostendeckend durchführen
 lassen.
-Art. 8
-Forschungsprojekte
+Art. 6 Forschungsprojekte
 1
 Finanzhilfen für Forschungsprojekte können ausgerichtet werden, wenn diese
-entweder Untersuchungen im Kanton Bern zum Gegenstand haben oder wichtige Erkenntnisse für den Vollzug der Massnahmenpläne liefern.
+entweder Untersuchungen im Kanton zum Gegenstand haben oder wichtige
+Erkenntnisse für den Vollzug der Massnahmenpläne liefern.
+Art. 7 Ausserordentliche Aktionen
+1
+Finanzhilfen für ausserordentliche Aktionen zur Reinhaltung der Luft können
+ausgerichtet werden, wenn es sich um Aktionen von Behörden, Branchenverbänden oder Nonprofit-Organisationen handelt, welche die Bevölkerung für die
+Reinhaltung der Luft sensibilisieren oder ein umweltgerechtes Verhalten fördern.
+Art. 8 Rechtsanspruch
+1
+Es besteht kein Rechtsanspruch auf Finanzhilfen.
 
 3
 
 823.111
 
-Art. 9
-Ausserordentliche Aktionen
-1
-Ausserordentliche Aktionen zur Reinhaltung der Luft sind Aktionen von Behörden, Branchenverbänden oder Nonprofit-Organisationen, die die Bevölkerung für die Luftreinhaltung sensibilisieren oder ein umweltgerechtes Verhalten
-fördern.
-Art. 10
-Rechtsanspruch
-1
-Es besteht kein Rechtsanspruch auf Finanzhilfen.
-Art. 11
-Verfahren
-1
-Gesuche um Finanzhilfe sind mindestens drei Monate vor dem Beginn des
-Projekts beim AUE einzureichen. *
-2
-
-Dem Gesuch sind insbesondere ein Projektbeschrieb und der Finanzierungsnachweis beizulegen.
-3
-
-Nach Abschluss des Projekts ist über dessen Umsetzung und über die Verwendung der Finanzhilfe Bericht zu erstatten.
-
 3 Feste Brennstoffe
-Art. 12
-Kontrolle zur Einhaltung der Brennstoffvorschriften
+Art. 9 Kontrolle zur Einhaltung der Brennstoffvorschriften
 1
-Die konzessionierten Kaminfegerinnen und Kaminfeger kontrollieren anlässlich der brandschutztechnischen Kontrolle alle Feuerungsanlagen für feste
-Brennstoffe, indem sie *
+Die Kaminfegerinnen und Kaminfeger gemäss Artikel 10 Absatz 2 des Feuerschutz- und Feuerwehrgesetzes vom 20. Januar 1994 (FFG) 2) kontrollieren anlässlich der sicherheitstechnischen Wartung alle nichtmesspflichtigen
+Feuerungsanlagen für feste Brennstoffe, indem sie
 a
 
 den Feuerraum und die Asche auf Rückstände kontrollieren, die auf die
@@ -147,269 +101,353 @@ Verbrennung unzulässiger Brennstoffe hinweisen,
 b
 die Brennstoffvorräte kontrollieren.
 2
-Zusatzanlagen wie Cheminées oder Schwedenöfen, die nur gelegentlich in
-Betrieb sind und deshalb nur in Absprache mit den Benutzerinnen und Benutzern gereinigt werden, sind mindestens einmal in vier Jahren zu kontrollieren.
-Art. 13
-Beanstandungen
+Einzelraumfeuerungen, die nur gelegentlich in Betrieb sind und deshalb nur in
+Absprache mit den Anlagebenutzerinnen und Anlagebenutzern gereinigt werden, sind mindestens einmal in vier Jahren zu kontrollieren.
+3
+
+Die Kaminfegerinnen und Kaminfeger orientieren bei Beanstandungen die
+Anlagebenutzerinnen und Anlagebenutzer über die Vorschriften.
+Art. 10 Meldung
 1
-Die konzessionierten Kaminfegerinnen und Kaminfeger orientieren bei Beanstandungen die Anlagebetreiberin oder den Anlagenbetreiber über die Vorschriften. *
+Die Kaminfegerinnen und Kaminfeger entnehmen bei Verdacht auf Verbrennung von unzulässigen Brennstoffen eine Ascheprobe und übermitteln diese
+der zuständigen Stelle.
 2
 
-Muss die Anlage bei der nächsten Kontrolle wieder beanstandet werden, orientieren sie die Gemeinden mit einem Kontrollformular und entnehmen eine
-Aschenprobe. *
+Sie melden der zuständigen Stelle jährlich die Anzahl der durchgeführten
+Kontrollen.
+
+4 Tankstellen
+Art. 11
+1
+Für Emissionsmessungen und ihre Beurteilung gelten folgende Empfehlungen als verbindlich:
+a
+b
+
+2)
+3)
+
+4)
+
+Emissionsmessung bei stationären Anlagen, Emissions-Messeempfehlungen (Stand 2020)3) des Bundesamtes für Umwelt (BAFU),
+Empfehlung Nr. 22 über den Vollzug bei Gasrückführungssystemen an
+Benzintankstellen (Version 2012)4) der Schweizerischen Gesellschaft der
+Lufthygiene-Fachleute.
+
+BSG 871.11
+https://www.bafu.admin.ch/bafu/de/home/themen/luft/publikationen-studien/publikationen/
+emissionsmessung-bei-stationaeren-anlagen.html
+https://cerclair.ch/assets/pdf/22_2012_D_Tankstellen.pdf
 
 823.111
 
 4
 
-Art. 14
-Abklärungen und Massnahmen
+5 Feuerungsanlagen
+Art. 12 Anforderung an die amtliche Messung
 1
-Bei Hinweisen aus der Bevölkerung oder Orientierung über Beanstandungen
-gemäss Artikel 13 treffen die Gemeinden die erforderlichen Abklärungen.
+Amtliche Messungen im Rahmen von Kontrollen gestützt auf die eidgenössische Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)5) sind durch
+konzessionierte oder gemäss Artikel 13a LRV zugelassene Messunternehmen
+durchzuführen.
 2
 
-Dazu können sie die konzessionierten Kaminfegerinnen und Kaminfeger beiziehen. *
-3
+Sie sind im elektronischen System der zuständigen Stelle zu erfassen.
 
-Liegt ein falsches Verhalten vor, erlassen die Gemeinden eine kostenpflichtige Ermahnung oder erstatten Strafanzeige und treffen die weiteren erforderlichen Massnahmen.
-4
-
-Sie orientieren das AUE über die getroffenen Massnahmen. *
-
-Art. 15
-Gebühren
+Art. 13 Kontrollheft
 1
-Die Gebühren der konzessionierten Kaminfegerinnen und Kaminfeger betragen für *
-a
-b
-c
-
-Kontrollen je Haushalt: CHF 10
-Beanstandungen (inkl. Kontrolle): CHF 10 bis 30
-Meldung an die Gemeinde (inkl. Aschenprobe und Kontrolle): CHF 60
+Für jede Feuerungsanlage ist ein Kontrollheft zu führen, in das sämtliche Reinigungs- und Revisionsarbeiten, Messergebnisse und Kontrollen eingetragen
+werden.
 2
-Soweit die Gemeinden keine eigene Regelung getroffen haben, betragen ihre
-Gebühren für
-a
-b
 
-Ermahnungen: CHF 50
-Strafanzeigen: CHF 100
-3
-Zusätzlich zu den Gebühren gemäss Absatz 2 sind die Aufwendungen für Abklärungen gemäss Artikel 14 Absatz 2 und für Expertisen in Rechnung zu stellen. *
+Das Kontrollheft kann kostenfrei bei der zuständigen Stelle bezogen werden.
 
-4 Mindesthöhe von Kaminen
-Art. 16 *
-
-…
-
-5 Schlussbestimmungen
-Art. 17
-Änderung eines Erlasses
+Art. 14 Pflichten der Anlagebesitzerinnen und Anlagebesitzer
 1
-Die Verordnung vom 14. April 2004 über die Kontrolle der Feuerungsanlagen
-mit Heizöl «Extra leicht» und Gas (VKF3)) wird wie folgt geändert:
+Besitzerinnen und Besitzer der nachfolgenden Feuerungsanlagen lassen innerhalb des Kontrollintervalls gemäss LRV eine amtliche Messung ihrer Anlage
+durch ein konzessioniertes Messunternehmen durchführen:
+a
 
-3)
+Feuerungsanlagen mit Heizöl «Extra leicht» und Gas mit einer Feuerungswärmeleistung bis zu einem Megawatt,
+b
+Holzfeuerungen bis 70 Kilowatt Feuerungswärmeleistung.
+2
+Kommen sie ihren Pflichten gemäss Absatz 1 nicht nach, so werden sie
+kostenpflichtig gemahnt.
+3
 
-BSG 823.215.1
+Sie haben die Anwesenheit von Amtspersonen und Dritten an Kontroll- und
+Stichprobenmessungen sowie an amtlichen Messungen gemäss Artikel 21 Absatz 2 Buchstabe c und d zu dulden.
+Art. 15 Empfehlungen und Vollzugshilfen
+1
+Für Emissionsmessungen von Anlagen gemäss Artikel 14 Absatz 1 und ihre
+Beurteilung gilt die Emissionsmessung bei Feuerungen für Öl, Gas und Holz,
+Messeempfehlungen Feuerungen (Stand 2018)6) des BAFU als verbindlich.
+
+5)
+6)
+
+SR 814.318.142.1
+https://www.bafu.admin.ch/bafu/de/home/themen/luft/publikationen-studien/publikationen/
+emissionsmessung-bei-feuerungen-fuer-oel-gas-und-holz.html
 
 5
 
 823.111
 
-Art. 18
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 23. Mai 1990 über den Vollzug des Gesetzes zur Reinhaltung der Luft (LHV) (BSG 823.111) wird aufgehoben.
-Art. 19
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. September 2008 in Kraft.
+2
 
-Bern, 25. Juni 2008
+Für Emissionsmessungen nachfolgender Anlagen und ihre Beurteilung gilt die
+Messempfehlung gemäss Artikel 11 Absatz 1 Buchstabe a als verbindlich:
+a
+b
 
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
+Feuerungsanlagen mit Heizöl «Extra leicht» und Gas mit einer Feuerungswärmeleistung ab einem Megawatt,
+Holzfeuerungen ab 70 Kilowatt Feuerungswärmeleistung.
+
+6 Sanierungen
+Art. 16 Kontrollpflicht bei laufender Sanierungsfrist
+1
+Stationäre Anlagen sind auch während einer laufenden Sanierungsfrist periodisch zu kontrollieren.
+2
+
+Werden gegenüber der letzten Kontrolle erheblich höhere Grenzwertüberschreitungen festgestellt, wird die Sanierungsfrist von Amtes wegen verkürzt.
+3
+
+Werden gegenüber der letzten Kontrolle erheblich tiefere Grenzwertüberschreitungen festgestellt, so kann die Sanierungsfrist auf Antrag der Anlagebesitzerin oder des Anlagebesitzers verlängert werden.
+
+7 Konzession für Messungen
+Art. 17 Anforderungen an konzessionierte Messunternehmen
+1
+Die konzessionierten Unternehmen bieten Gewähr für ordnungsgemäss
+durchgeführte amtliche Messungen, indem sie namentlich
+a
+
+die Messungen nach den gesetzlichen Bestimmungen und den Weisungen der zuständigen Stelle durchführen,
+b
+für amtliche Messungen nur qualifizierte Messpersonen gemäss Artikel 18
+einsetzen,
+c
+ihre Messpersonen laufend fortbilden,
+d
+ihre Meldepflichten gemäss Absatz 3 erfüllen.
+2
+Sie verfügen über eine verantwortliche Messperson für die beantragten Kategorien gemäss Artikel 19 Absatz 2.
+3
+
+a
+b
+c
+
+Sie melden der zuständigen Stelle
+neue Messpersonen vor dem ersten Messeinsatz unter Vorlage der Ausbildungsnachweise,
+den Weggang von bestehenden Messpersonen,
+periodisch alle für das Messunternehmen tätigen Messpersonen.
 
 823.111
 
 6
 
-Änderungstabelle - nach Beschluss
-Beschluss
-25.06.2008
-18.06.2014
-18.06.2014
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
+Art. 18 Anforderungen an die Messpersonen
+1
+Messpersonen müssen die Ausbildungsmodule gemäss Anhang 1 abgeschlossen haben.
+2
 
-Inkrafttreten
-01.09.2008
-01.01.2015
-01.01.2015
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+Die verantwortliche Messperson trägt die fachliche Verantwortung für die amtliche Messung.
+Art. 19 Gesuch
+1
+Ein Konzessionsgesuch ist mit folgender Angabe und folgenden Unterlagen
+an die zuständige Stelle zu richten:
+a
+b
+c
+d
 
-Element
-Erlass
-Art. 4
-Art. 16
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 3
-Art. 11 Abs. 1
-Art. 12 Abs. 1
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 4
-Art. 15 Abs. 1
-Art. 15 Abs. 3
+der Bezeichnung mindestens einer verantwortlichen Messperson,
+den notwendigen Ausbildungsnachweisen gemäss Artikel 18,
+einem aktuellen Handelsregisterauszug,
+dem Nachweis über eine Berufs- oder Betriebshaftpflichtversicherung mit
+einer Deckungssumme von mindestens fünf Millionen Franken.
+2
+Die Konzession kann für die folgenden Kategorien beantragt werden:
+a
+b
+c
 
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Feuerungsanlagen mit Heizöl «Extra leicht» und Gas mit einer Feuerungswärmeleistung bis zu einem Megawatt,
+Holzfeuerungen bis 70 Kilowatt Feuerungswärmeleistung oder
+Feuerungsanlagen gemäss Buchstabe a und b.
 
-BAG-Fundstelle
-08-80
-14-65
-14-65
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
+Art. 20 Dauer und Entzug der Konzession
+1
+Die Konzession wird unbefristet erteilt.
+2
+
+a
+b
+
+Die zuständige Stelle kann die Konzession entziehen, wenn
+die Voraussetzungen gemäss Artikel 17 Absatz 2 nicht mehr gegeben
+sind oder
+die Anforderungen gemäss Artikel 17 Absatz 1 wiederholt nicht eingehalten werden.
+
+Art. 21 Aufsicht
+1
+Die zuständige Stelle beaufsichtigt die konzessionierten Messunternehmen.
+2
+
+a
+b
+c
+
+Sie kann
+von den konzessionierten Unternehmen geeignete Unterlagen zur Überprüfung der Konzessionsanforderungen einverlangen,
+bei den konzessionierten Unternehmen Auskünfte einholen,
+Kontroll- und Stichprobenmessungen durchführen oder durchführen lassen,
 
 7
 
 823.111
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 4
-Art. 5 Abs. 1
-Art. 5 Abs. 3
-Art. 11 Abs. 1
-Art. 12 Abs. 1
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 4
-Art. 15 Abs. 1
-Art. 15 Abs. 3
-Art. 16
+d
 
+an den amtlichen Messungen der konzessionierten Unternehmen teilnehmen.
+3
+Sie führt Listen aller konzessionierten Messunternehmen und deren Messpersonen. Die Liste der konzessionierten Messunternehmen ist öffentlich.
+
+8 Vollzug
+Art. 22
+1
+Das Amt für Umwelt und Energie ist die zuständige Stelle für den Vollzug dieser Verordnung.
+
+9 Schlussbestimmungen
+Art. 23 Aufhebung von Erlassen
+1
+Folgende Erlasse werden aufgehoben:
+1.
+2.
+
+Verordnung vom 25. Juni 2008 zur Reinhaltung der Luft (Lufthygieneverordnung, LHV)7),
+Verordnung vom 14. April 2004 über die Kontrolle der Feuerungsanlagen
+mit Heizöl «Extra leicht» und Gas (VKF)8).
+
+Art. 24 Inkrafttreten
+1
+Diese Verordnung tritt am 1. April 2025 in Kraft.
+2
+
+Die Artikel 1 bis 16 sowie der Artikel 23 sind ab dem 1. August 2025 anwendbar.
+
+A1 Anhang 1 zu Artikel 18 Absatz 1
+Art. A1-1
+Ausbildungsmodule
+1
+Die Ausbildungsmodule entsprechen der Prüfungsordnung vom 12. September 2012 über die Berufsprüfung für Feuerungskontrolleurinnen und
+Feuerungskontrolleure9) der Trägerschaft gemäss Ziffer 1.2 dieser Prüfungsordnung.
+2
+
+7)
+8)
+9)
+
+BSG 823.111
+BSG 823.215.1
+https://www.kaminfeger.ch/files/dokumente/downloads/po-feuerungskontrolleur-2012.pdf
+
+823.111
+
+8
+
+Person
+
+Kategorie
+
+Ausbildungsmodule
+
+Verantwortliche Messperson
+
+Feuerungsanlagen mit Heizöl
+«Extra leicht» und Gas mit einer Feuerungswärmeleistung
+bis zu einem Megawatt
+
+AT1, MT1, MT2, BV1, AB1,
+AB2, LZ1, LZ2 und die modulübergreifende Abschlussprüfung
+
+Verantwortliche Messperson
+
+Holzfeuerungen bis 70 Kilowatt AT1, MT1, MT2, BV1, AB1,
+Feuerungswärmeleistung
+AB2, LZ1, LZ2, AT3, MT3, AB3
+und die modulübergreifende
+Abschlussprüfung
+
+Weitere Messpersonen
+
+Feuerungsanlagen mit Heizöl
+«Extra leicht» und Gas mit einer Feuerungswärmeleistung
+bis zu einem Megawatt
+
+Weitere Messpersonen
+
+Holzfeuerungen bis 70 Kilowatt AT3, MT3 und VK1
+Feuerungswärmeleistung
+
+Konzessionierte Kaminfegerinnen und Kaminfeger gemäss
+Artikel 10 Absatz 2 des Feuerschutz- und Feuerwehrgesetz
+vom 20. Januar 1994 (FFG)10)
+
+Nichtmesspflichtige
+Feuerungsanlagen mit festen
+Brennstoffen
+
+Bern, 22. November 2023
+
+10)
+
+BSG 871.11
+
+AT1, MT1 und MT2
+
+VK1
+
+Im Namen des Regierungsrates
+Der Präsident: Müller
+Der Staatsschreiber: Auer
+
+9
+
+823.111
+
+Änderungstabelle - nach Beschluss
 Beschluss
-25.06.2008
-18.11.2020
-18.11.2020
-18.06.2014
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.06.2014
+22.11.2023
 
 Inkrafttreten
-01.09.2008
-01.01.2021
-01.01.2021
-01.01.2015
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2015
+01.04.2025
+
+Element
+Erlass
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
-08-80
-20-122
-20-122
-14-65
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-20-122
-14-65
+23-081
+
+823.111
+
+10
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+22.11.2023
+
+Inkrafttreten
+01.04.2025
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+23-081
