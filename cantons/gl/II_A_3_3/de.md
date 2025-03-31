@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250437/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Februar 2025)
+Vom 21. März 2006 (Stand 1. April 2025)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -774,8 +774,8 @@ c.
 Verwaltung und Einrichtung der Kantonsliegenschaften,
 d.
 Strassenbau und -unterhalt,
-e.
-Signalisation National- und Kantonsstrassen,
+e. *
+Signalisation Kantonsstrassen,
 f.
 Fuss- und Wanderwege,
 f1. *
@@ -3141,6 +3141,16 @@ eingefügt
 
 SBE 2024 46
 
+11.03.2025
+
+01.04.2025
+
+Art. A1-4 Abs. 1, e.
+
+geändert
+
+SBE 2025 6
+
 26
 
 II A/3/3
@@ -3569,6 +3579,16 @@ eingefügt
 
 SBE 2022 15
 
+Art. A1-4 Abs. 1, e.
+
+11.03.2025
+
+01.04.2025
+
+geändert
+
+SBE 2025 6
+
 Art. A1-4 Abs. 1, f1.
 
 27.08.2024
@@ -3939,16 +3959,6 @@ aufgehoben
 
 SBE 2023 01
 
-Art. A2-3 Abs. 1, b., 0.3.
-
-18.06.2019
-
-01.08.2019
-
-geändert
-
-SBE 2019 27
-
 28
 
 II A/3/3
@@ -3961,6 +3971,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-3 Abs. 1, b., 0.3.
+
+18.06.2019
+
+01.08.2019
+
+geändert
+
+SBE 2019 27
 
 Art. A2-3 Abs. 1, b., 0.3.
 
@@ -4362,16 +4382,6 @@ geändert
 
 SBE 2022 11
 
-Art. A2-5 Abs. 1, b., 0.2.
-
-23.05.2023
-
-01.07.2023
-
-geändert
-
-SBE 2023 16
-
 29
 
 II A/3/3
@@ -4384,6 +4394,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-5 Abs. 1, b., 0.2.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
 
 Art. A2-5 Abs. 1, b., 1.1.
 
@@ -4785,16 +4805,6 @@ aufgehoben
 
 SBE 2022 45
 
-Art. A2-6 Abs. 1, d., 1.2.
-
-06.09.2022
-
-01.01.2023
-
-aufgehoben
-
-SBE 2022 45
-
 30
 
 II A/3/3
@@ -4807,6 +4817,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-6 Abs. 1, d., 1.2.
+
+06.09.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 45
 
 Art. A2-6 Abs. 1, d., 1.3.
 
