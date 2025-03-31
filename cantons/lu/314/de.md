@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237036/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 314
 Kantonale Ordnungsbussenverordnung
 (KOBV)
-vom 26. November 2019 (Stand 1. Januar 2023)
+vom 26. November 2019 (Stand 1. April 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 5 des Übertretungsstrafgesetzes vom 14. September 19761,
@@ -121,8 +121,8 @@ Nr. 314
 3
 
 Anhang 1 Ordnungsbussenliste für
-Widerhandlungen gegen § 8
-Übertretungsstrafgesetz
+Widerhandlungen gegen die §§ 8 und 26a
+Übertretungsstrafgesetz *
 § A1-1
 1
 
@@ -175,34 +175,64 @@ Ziffer
 
 Übertretung
 
+Busse in Fr.
+
 10f
 
-Wegwerfen, Ablagern oder 220
+Wegwerfen, Ablagern oder
 Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 35 Liter
-Wegwerfen, Ablagern oder 300
+Wegwerfen, Ablagern oder
 Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 60 bis 110 Liter
-Verrichten der Notdurft in- 80
-nerhalb von bewohntem
+Verrichten der Notdurft innerhalb von bewohntem
 Gebiet
+Betteln in aufdringlicher,
+einschüchternder oder aggressiver Art und Weise
+Betteln von Haus zu Haus
+Betteln an Orten mit hohem
+Personenaufkommen und
+beschränkten Platzverhältnissen wie Ein- und Ausgängen oder Haltestellen
+des öffentlichen Verkehrs
+nach missachteter Wegweisung
+Betteln an sensiblen Örtlichkeiten wie Geld- und
+Zahlungsautomaten, Schulanlagen, Spielplätzen,
+Friedhöfen oder Unterführungen nach missachteter
+Wegweisung
+
+220
 
 10g
 
 11
+12a *
+12b *
+12c *
 
-Busse in Fr.
+12d *
+
+300
+
+80
+100
+100
+50
+
+50
 
 Anhang 2 Ordnungsbussenliste für
 Widerhandlungen gegen Naturschutzrecht
 § A2-1
 1
 
-4
-
 Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
+
+Nr. 314
+
+5
+
 Ziffer
 
 Übertretung
@@ -218,21 +248,6 @@ Teichen und der Ron zu
 betreten (§ 6 Abs. 1 Verordnung zum Schutze des
 Wauwilermooses vom
 10. Juli 19704)
-
-SRL Nr. 714b
-
-Busse in Fr.
-
-Nr. 314
-
-5
-
-Ziffer
-
-Übertretung
-
-21
-
 Pflücken, Ausgraben, Aus- 100
 reissen, Wegführen, Anbieten, Verkaufen, Kaufen
 oder Vernichten von nicht
@@ -241,12 +256,18 @@ mehr als fünf Stück wildwachsenden, in ihrem Bestande bedrohten Pflanzen
 Pflanzenschutz vom
 26. November 20195)
 
+21
+
 Busse in Fr.
 
 Anhang 3 Ordnungsbussenliste für
 Widerhandlungen gegen Fischereirecht
 § A3-1
 1
+
+4
+5
+6
 
 Es besteht folgender Übertretungstatbestand mit Ordnungsbusse:
 Ziffer
@@ -263,16 +284,7 @@ Fischen (§ 20 Abs. 2 Fischereigesetz vom 30. Juni
 
 50
 
-Anhang 4 Ordnungsbussenliste für
-Widerhandlungen gegen Jagdrecht
-§ A4-1
-1
-
-5
-6
-
-Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
-
+SRL Nr. 714b
 SRL Nr. 715
 SRL Nr. 720
 
@@ -280,6 +292,12 @@ SRL Nr. 720
 
 Nr. 314
 
+Anhang 4 Ordnungsbussenliste für
+Widerhandlungen gegen Jagdrecht
+§ A4-1
+1
+
+Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
 Ziffer
 
 Übertretung
@@ -305,10 +323,6 @@ Jagdverordnung [KJSV]
 vom 23. Januar 20188)
 Missachtung der Kennzeichnung von Fallen (§ 18
 Abs. 4 KJSV)
-Missachtung der Hundeleinenpflicht vom 1. April bis
-31. Juli im Wald und näher
-als 50 m zum Waldrand
-(§ 27 Abs. 1 KJSV)
 
 300
 
@@ -319,7 +333,6 @@ als 50 m zum Waldrand
 41
 
 42
-43
 
 7
 8
@@ -334,11 +347,24 @@ SRL Nr. 725a
 150
 
 200
-100
 
 Nr. 314
 
 7
+
+Ziffer
+
+Übertretung
+
+43
+
+Missachtung der Hundelei- 100
+nenpflicht vom 1. April bis
+31. Juli im Wald und näher
+als 50 m zum Waldrand
+(§ 27 Abs. 1 KJSV)
+
+Busse in Fr.
 
 Anhang 5 Ordnungsbussenliste für
 Widerhandlungen gegen Hundehaltungsrecht
@@ -370,13 +396,8 @@ Parkanlagen, in öffentlichen Verkehrsmitteln und
 auf verkehrsreichen
 Strassen (§ 3 Absatz 1 Verordnung über das Halten
 von Hunden) *
-Missachtung des Leinen150
-zwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten
-von Hunden) *
 
 51a
-
-51b
 
 9
 
@@ -388,12 +409,38 @@ Busse in Fr.
 
 Nr. 314
 
+Ziffer
+
+Übertretung
+
+Busse in Fr.
+
+51b
+
+Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten
+von Hunden) *
+
+150
+
+Nr. 314
+
+9
+
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 § 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 4
+Titel Anhang 1
+§ A1-1 Abs. 1, Tabelle,
+"12a"
+§ A1-1 Abs. 1, Tabelle,
+"12b"
+§ A1-1 Abs. 1, Tabelle,
+"12c"
+§ A1-1 Abs. 1, Tabelle,
+"12d"
 § A5-1 Abs. 1, Tabelle,
 "50" / "Übertretung"
 § A5-1 Abs. 1, Tabelle,
@@ -406,14 +453,16 @@ Beschlussdatum
 17.08.2020
 17.08.2020
 17.08.2020
-15.11.2022
+11.03.2025
+11.03.2025
 
 Inkrafttreten
 01.01.2020
 01.09.2020
 01.09.2020
 01.09.2020
-01.01.2023
+01.04.2025
+01.04.2025
 
 Änderung
 Erstfassung
@@ -421,13 +470,39 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 Fundstelle G
 G 2019-061
 G 2020-068
 G 2020-068
 G 2020-068
-G 2022-068
+G 2025-026
+G 2025-026
+
+11.03.2025
+
+01.04.2025
+
+eingefügt
+
+G 2025-026
+
+11.03.2025
+
+01.04.2025
+
+eingefügt
+
+G 2025-026
+
+11.03.2025
+
+01.04.2025
+
+eingefügt
+
+G 2025-026
 
 15.11.2022
 
@@ -444,10 +519,18 @@ G 2022-068
 geändert
 
 G 2022-068
+
+15.11.2022
+
+01.01.2023
+
+geändert
+
+G 2022-068
+
+10
 
 Nr. 314
-
-9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -472,6 +555,24 @@ Inkrafttreten
 
 01.01.2023
 
+11.03.2025
+11.03.2025
+
+01.04.2025
+01.04.2025
+
+11.03.2025
+
+01.04.2025
+
+11.03.2025
+
+01.04.2025
+
+11.03.2025
+
+01.04.2025
+
 Element
 Erlass
 § 4 Abs. 2
@@ -483,6 +584,15 @@ Erlass
 "51a" / "Übertretung"
 § A5-1 Abs. 1, Tabelle,
 "51b" / "Übertretung"
+Titel Anhang 1
+§ A1-1 Abs. 1, Tabelle,
+"12a"
+§ A1-1 Abs. 1, Tabelle,
+"12b"
+§ A1-1 Abs. 1, Tabelle,
+"12c"
+§ A1-1 Abs. 1, Tabelle,
+"12d"
 
 Änderung
 Erstfassung
@@ -505,3 +615,21 @@ G 2022-068
 geändert
 
 G 2022-068
+
+geändert
+eingefügt
+
+G 2025-026
+G 2025-026
+
+eingefügt
+
+G 2025-026
+
+eingefügt
+
+G 2025-026
+
+eingefügt
+
+G 2025-026
