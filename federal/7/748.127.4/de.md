@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/206"
 title: "Verordnung des UVEK vom 19. März 2004 über Luftfahrzeug-Instandhaltungsbetriebe (VLIb)"
 short: "VLIb"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/206/20080801/de/xml/fedlex-data-admin-ch-eli-cc-2004-206-20080801-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/206/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2004-206-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung des UVEK <br>über Luftfahrzeug-Instandhaltungsbetriebe
 
-(VLIb)**[^1]**
+(VLIb)[^1]
 
-vom 19. März 2004 (Stand am 1. August 2008)
+vom 19. März 2004 (Stand am 1. April 2025)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation,
 
@@ -32,35 +32,37 @@ verordnet:
 
 <sup>2</sup>
 
-Sie gilt nur, soweit nicht gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999[^6] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen) eine der folgenden EG-Verordnungen in der für die Schweiz jeweils verbindlichen Fassung anwendbar ist:
+Sie gilt nur, soweit nicht gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999[^6] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen) eine der folgenden EU‑Verordnungen in der für die Schweiz jeweils verbindlichen Fassung[^7] anwendbar ist:
 
-- a. Verordnung (EG) Nr. 1592/2002;
-- b. Verordnung (EG) Nr. 2042/2003.
+- a. Verordnung (EU) 2018/1139[^8];
+- b. Verordnung (EU) Nr. 1321/2014[^9].[^10]
 
 <sup>3</sup> Sie gilt für Unternehmen, die in der Schweiz Instandhaltungsarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen durchführen oder bescheinigen, und für schweizerische Unternehmen dieser Art auf dem Flughafen Basel-Mülhausen.
 
 <sup>4</sup>
 
-Soweit nicht strengere ausländische Vorschriften anwendbar sind, gilt die Verordnung sinngemäss auch für schweizerische Unternehmen, die Instandhaltungsarbeiten durchführen oder bescheinigen:
+Soweit nicht ausländische Vorschriften anwendbar sind, gilt die Verordnung sinngemäss auch für schweizerische Unternehmen, die Instandhaltungsarbeiten durchführen oder bescheinigen:[^11]
 
 - a. in der Schweiz an ausländischen Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen;
-- b. im Ausland an schweizerischen Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen;
+- b.[^12] …
 - c. im Ausland an ausländischen Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen.
 
 <sup>5</sup> Zwischenstaatliche Vereinbarungen über die Instandhaltung von Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen bleiben vorbehalten.
 
-###### Art. 2[^7]
+###### Art. 2[^13]
 
-###### Art. 3 Begriffe
+###### Art. 3[^14] Begriffe
 
 In dieser Verordnung bedeuten:
 
-- a. *Instandhaltungs**b**e**trieb*[^8]*:* ein für die Durchführung von Luftfahrzeug-Instandhaltungsarbeiten[^9] zugelassenes Unternehmen;
-- b. *Verantwortlicher Geschäftsführer:* im Luftfahrzeug- Instandhaltungsbetrieb mit umfassender Weisungsbefugnis versehene Person, die auch über die Mittel verfügen kann, um alle zur Durchführung der vorgesehenen Instandhaltungsarbeiten notwendigen Anschaffungen finanzieren und die Instandhaltungsarbeiten nach den behördlich geforderten Normen durchführen zu können;
-- c.[^10] *freigabeberechtigte Person:*Person, die vom Bundesamt für Zivilluftfahrt (BAZL) nach der Verordnung vom 25. August 2000[^11] über das Luftfahrzeug-Instandhaltungspersonal (VLIp) oder nach dem Anhang III der Verordnung (EG) Nr. 2042/2003[^12] ermächtigt worden ist, Freigabebescheinigungen auszustellen;
-- d. *Instandhaltungsbetriebshandbuch*[^13]*:*zusammengestellte Unterlagen, in denen der Instandhaltungsbetrieb seine Organisation, Verfahren und die Durchführung, Überwachung und Bescheinigung von Instandhaltungsarbeiten regelt;
-- e. *Instandhaltungsaufzeichnungen*[^14]*:*Unterlagen wie Technische Akten, Arbeitsberichte, Freigabebescheinigungen[^15], Prüfberichte oder Prüfnachweise;
-- f.[^16] *Instandhaltungsarbeiten*: Kontroll-, Überholungs‑, Änderungs-, Austausch- und Reparaturarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen.
+- a. *Instandhaltungsbetrieb:* ein für die Durchführung von Luftfahrzeug-Instandhaltungsarbeiten zugelassenes Unternehmen;
+- b. *verantwortliche Geschäftsführerin oder verantwortlicher Geschäftsführer:* im Luftfahrzeug- Instandhaltungsbetrieb mit umfassender Weisungsbefugnis versehene Person, die auch über die Mittel verfügen kann, um alle zur Durchführung der vorgesehenen Instandhaltungsarbeiten notwendigen Anschaffungen finanzieren und die Instandhaltungsarbeiten nach den behördlich geforderten Normen durchführen zu können;
+- c. *freigabeberechtigte Person:* Person, die vom Bundesamt für Zivilluftfahrt (BAZL) nach der Verordnung vom 25. August 2000[^15] über das Luftfahrzeug-Instandhaltungspersonal (VLIp) oder nach dem Anhang III (Teil 66) der Verordnung (EU) Nr. 1321/2014[^16] ermächtigt worden ist, Freigabebescheinigungen auszustellen;
+- d. *Instandhaltungsbetriebshandbuch:* zusammengestellte Unterlagen, in denen der Instandhaltungsbetrieb seine Organisation, Verfahren und die Durchführung, Überwachung und Bescheinigung von Instandhaltungsarbeiten regelt;
+- e. *Instandhaltungsaufzeichnungen:* Unterlagen wie Technische Akten, Arbeitsberichte, Freigabebescheinigungen, Prüfberichte oder Prüfnachweise;
+- f. *Instandhaltungsarbeiten*: Kontroll-, Überholungs‑, Änderungs-, Austausch- und Reparaturarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen mit Ausnahme von Vorflugkontrollen gemäss Flughandbuch;
+- g. *menschliche Faktoren:* Prinzipien, die für den Flugzeugbau, die Zulassung, die Schulung, den Betrieb und die Instandhaltung in der Luftfahrt gelten und die auf eine sichere Wechselbeziehung zwischen menschlichen und anderen Systembestandteilen bei angemessener Berücksichtigung der menschlichen Leistung abzielen;
+- h. *menschliches Leistungsvermögen:* menschliche Fähigkeiten und Grenzen, die Einfluss auf die Sicherheit und die Effizienz von Vorgängen in der Luftfahrt haben.
 
 # 2. Abschnitt: Instandhaltungsbetriebsausweis[^17]
 
@@ -84,9 +86,11 @@ Das BAZL kann auf begründetes Gesuch hin einen Instandhaltungsbetrieb von der E
 
 # 3. Abschnitt: Voraussetzungen für die Erteilung eines Instandhaltungsbetriebsausweises
 
-###### Art. 8 Gesuch
+###### Art. 8[^19] Gesuch und nationaler Anhang
 
-Das Gesuch um Erteilung eines Instandhaltungsbetriebsausweises ist dem BAZL auf den dafür vorgesehenen Formularen zusammen mit den vollständigen Unterlagen spätestens drei Monate vor der geplanten Betriebsaufnahme einzureichen.
+<sup>1</sup> Das Gesuch um Erteilung eines Instandhaltungsbetriebsausweises ist dem BAZL zusammen mit den vollständigen Unterlagen nach Artikel 9 spätestens zwei Monate vor der Betriebsprüfung einzureichen. Im Gesuch ist anzugeben, für welche Tätigkeitsgebiete der Ausweis beantragt wird. Die Unterlagen sind in einer Amtssprache oder in Englisch zu verfassen.
+
+<sup>2</sup> Schweizerische Betriebe, die bereits im Besitz einer Genehmigung als Instandhaltungsbetrieb nach Anhang II (Teil 145) bzw. Anhang Vd (Teil CAO) der Verordnung (EU) Nr. 1321/2014[^20] sind, müssen anstatt der Nachweise und Unterlagen nach Artikel 9 einen nationalen Anhang zum genehmigten Instandhaltungsbetriebshandbuch einreichen. Darin sind die Unterschiede zwischen der Instandhaltung an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen, die nach der VLL[^21] zugelassen sind, und solchen, die vom Geltungsbereich der Verordnung (EU) 2018/1139 erfasst sind, zu beschreiben. Das BAZL kann in Form einer Technischen Mitteilung nach Artikel 25 Richtlinien erlassen.
 
 ###### Art. 9 Inhalt des Gesuches
 
@@ -94,7 +98,7 @@ Der Gesuchsteller hat nachzuweisen, dass:
 
 - a. das Unternehmen in der Schweiz im Handelsregister eingetragen ist oder nicht unter die Handelsregisterpflicht fällt;
 - b. ein Instandhaltungsbetriebshandbuch vorliegt (Art. 10);
-- c. geeignete Räumlichkeiten und Anlagen vorhanden sind, die dem Instandhaltungspersonal[^19] ein fachgerechtes Arbeiten ermöglichen (Art. 11);
+- c. geeignete Räumlichkeiten und Anlagen vorhanden sind, die dem Instandhaltungspersonal[^22] ein fachgerechtes Arbeiten ermöglichen (Art. 11);
 - d. betriebseigenes Personal zur Verfügung steht (Art. 12);
 - e. er über die erforderlichen Ausrüstungen, Werkzeuge und das erforderliche Material verfügt (Art. 13);
 - f. die zur Ausführung der Instandhaltungsarbeiten erforderlichen Instandhaltungsunterlagen vorhanden und nachgeführt sind (Art. 14).
@@ -105,67 +109,66 @@ Der Gesuchsteller hat nachzuweisen, dass:
 
 <sup>2</sup> Das Instandhaltungsbetriebshandbuch muss die Angaben und Verfahren nach Anhang 1 enthalten. Das BAZL kann den Anhang 1 ändern. Für die Form und den Aufbau des Instandhaltungsbetriebshandbuches erlässt das BAZL Richtlinien.
 
-<sup>3</sup> ... [^20]
+<sup>3</sup> …[^23]
 
 <sup>4</sup> Das Instandhaltungsbetriebshandbuch oder massgebliche Teile davon müssen den Personen, die im Instandhaltungsbetriebshandbuch aufgeführt sind, zugänglich sein. Der Instandhaltungsbetrieb hat dafür zu sorgen, dass das Instandhaltungsbetriebshandbuch stets nachgeführt ist.
 
-<sup>5</sup> Das BAZL kann Änderungen vorschreiben, die es zur Sicherstellung einer ordnungsgemässen Luftfahrzeuginstandhaltung[^21] als notwendig erachtet. Das Instandhaltungsbetriebshandbuch wird entsprechend geändert.
+<sup>5</sup> Das BAZL kann Änderungen vorschreiben, die es zur Sicherstellung einer ordnungsgemässen Luftfahrzeuginstandhaltung[^24] als notwendig erachtet. Das Instandhaltungsbetriebshandbuch wird entsprechend geändert.
 
 <sup>6</sup> Änderungen des Instandhaltungsbetriebshandbuches nach Anhang 1 sind vom BAZL genehmigen zu lassen.
 
-###### Art. 11 Räumlichkeiten
+###### Art. 11[^25] Räumlichkeiten und Zutrittsberechtigung
 
-<sup>1</sup> Der Instandhaltungsbetrieb muss für alle vorgesehenen Arbeiten über geeignete Räumlichkeiten und Anlagen verfügen. Diese müssen insbesondere die für die auszuführenden Arbeiten erforderlichen Arbeitsbedingungen sowie Schutz vor Witterungseinflüssen und Arbeitsplatzverunreinigungen bieten.
+<sup>1</sup> Der Instandhaltungsbetrieb muss für alle vorgesehenen Arbeiten über geeignete Räumlichkeiten und Anlagen verfügen. Diese müssen insbesondere die für die auszuführenden Arbeiten erforderlichen Arbeitsbedingungen sowie Schutz vor Witterungseinflüssen, Lärm und Arbeitsplatzverunreinigungen bieten.
 
 <sup>2</sup> Für die Planung und die Leitung der vorgesehenen Arbeiten sowie für die Verwaltung von Instandhaltungsaufzeichnungen müssen geeignete Büroräumlichkeiten zur Verfügung stehen.
 
 <sup>3</sup> Die Arbeitsplatzgestaltung hat auf die Besonderheiten der durchzuführenden Arbeiten Rücksicht zu nehmen.
 
-<sup>4</sup> Triebwerke, Propeller, Luftfahrzeugteile, Ausrüstungen sowie Werkzeuge, Material und Prüfgeräte sind in geeigneten Räumen zu lagern.[^22] Verwendbare Teile sind von nicht verwendbaren getrennt aufzubewahren. Durch die Lagerung dürfen die Teile weder beschädigt noch sonst in ihrer Qualität beeinträchtigt werden.
+<sup>4</sup> Triebwerke, Propeller, Luftfahrzeugteile, Ausrüstungen sowie Werkzeuge, Material und Prüfgeräte sind unter Berücksichtigung der Herstellerangaben in geeigneten Räumen zu lagern. Verwendbare Teile sind von nicht verwendbaren getrennt aufzubewahren. Durch die Lagerung dürfen die Teile weder beschädigt noch sonst in ihrer Qualität beeinträchtigt werden.
 
-###### Art. 12 Personal
+<sup>5</sup> Die Zutrittsberechtigung zu den Lager- und Werkzeugeinrichtungen ist auf befugtes Personal zu beschränken.
 
-<sup>1</sup>
+###### Art. 12[^26] Personal
 
-Dem BAZL sind zur Genehmigung zu melden:
+<sup>1</sup> Der Instandhaltungsbetrieb muss eine verantwortliche Geschäftsführerin oder einen verantwortlichen Geschäftsführer ernennen.
 
-- a. ein vom Gesuchsteller als geeignet erachteter verantwortlicher Geschäftsführer;
-- b. die dem verantwortlichen Geschäftsführer unterstellten leitenden Personen.
-
-<sup>2</sup> Diese Personen sind nach Massgabe des Instandhaltungsbetriebshandbuches für die Einhaltung der Vorschriften dieser Verordnung verantwortlich.
+<sup>2</sup> Die ihm unterstellten leitenden Personen sind dem BAZL zur Genehmigung zu melden. Sie sind nach Massgabe des Instandhaltungsbetriebshandbuches und wo anwendbar des nationalen Anhanges für die Einhaltung der Vorschriften dieser Verordnung verantwortlich.
 
 <sup>3</sup> Der Instandhaltungsbetrieb muss genügend Personal beschäftigen, um die vorgesehenen oder vertraglich zugesicherten Arbeiten planen, durchführen, überwachen und überprüfen zu können. Bei über die Planung hinausreichendem Arbeitsaufwand kann der Betrieb vorübergehend zusätzliches Personal einsetzen, welches jedoch keine Freigabebescheinigungen ausstellen darf; Absatz 7 bleibt vorbehalten.
 
-<sup>4</sup> Ein angemessener Anteil des betriebseigenen Instandhaltungspersonals muss gemäss der VLIp[^23] oder gemäss Anhang III der Verordnung (EG) Nr. 2042/2003[^24] berechtigt sein, Freigabebescheinigungen auszustellen. Das BAZL kann die Anzahl der freigabeberechtigten Personen unter Berücksichtigung der vorgesehenen Instandhaltungsarbeiten im Einzelfall festlegen.[^25]
+<sup>4</sup> Ein angemessener Anteil des betriebseigenen Instandhaltungspersonals muss gemäss der VLIp[^27], gemäss Anhang III (Teil 66) der Verordnung (EU) Nr. 1321/2014[^28] oder aufgrund einer Ermächtigung nach den Anhängen der VLL[^29] für die Unterkategorien der Sonderkategorie berechtigt sein, Freigabebescheinigungen auszustellen. Das BAZL kann die Anzahl der freigabeberechtigten Personen unter Berücksichtigung der vorgesehenen Instandhaltungsarbeiten im Einzelfall festlegen.
 
 <sup>5</sup>
 
 Instandhaltungsbetriebe, die Instandhaltungsarbeiten an Luftfahrzeugen, ausgenommen an Segelflugzeugen, Ballonen sowie Segelflugzeugen mit Klapptriebwerk, durchführen und bescheinigen, müssen über mindestens eine Person verfügen, die:
 
-- a. geeignete Lizenzträgerin nach Anhang III der Verordnung (EG) Nr. 2042/2003 oder nach Artikel 20 VLIp ist;
+- a. geeignete Lizenzträgerin nach Anhang III (Teil 66) der Verordnung (EU) Nr. 1321/2014 oder nach Artikel 20 VLIp ist;
 - b. mindestens drei Jahre Trägerin der Lizenz ist;
 - c. die entsprechenden Tätigkeiten in den letzten zwei Jahren ausgeübt hat;
-- d. vollzeitlich beschäftigt ist;
+- d. beim Instandhaltungsbetrieb fest angestellt ist;
 - e.
   über Kenntnisse verfügt über:
-  - 1. die Anwendung der Instandhaltungsunterlagen[^26] für die Durchführung von komplexen Instandhaltungsarbeiten,
+  - 1. die Anwendung der Instandhaltungsunterlagen für die Durchführung von komplexen Instandhaltungsarbeiten,
   - 2. Verfahren, mit denen bei komplexen Instandhaltungsarbeiten die Einhaltung der Lufttüchtigkeitsanforderungen geprüft werden,
-  - 3. administrative Arbeiten, insbesondere das Erstellen oder Auswerten von Kontrollflugrapporten, das Führen von technischen Akten sowie das Abfassen von Arbeits- und Wägungsberichten.[^27]
+  - 3. administrative Arbeiten, insbesondere das Erstellen oder Auswerten von Kontrollflugrapporten, das Führen von technischen Akten sowie das Abfassen von Arbeits- und Wägungsberichten.
 
 <sup>6</sup>
 
 Der Instandhaltungsbetrieb muss:
 
-- a. Aufzeichnungen über die freigabeberechtigten[^28] Personen führen, welche Einzelheiten zum Umfang der Berechtigungen enthalten;
+- a. Aufzeichnungen über die freigabeberechtigten Personen führen, welche Einzelheiten zum Umfang der Berechtigungen enthalten;
 - b. eine Kopie der Aufzeichnungen über die freigabeberechtigten Personen während zweier Jahre nach Beendigung des Arbeitsverhältnisses oder Aufgabe der entsprechenden Tätigkeit aufbewahren.
 
-<sup>7</sup> Er kann für fachspezifische Instandhaltungsarbeiten externe Fachspezialisten nach Artikel 6 VLIp beiziehen.
+<sup>7</sup> Er kann für fachspezifische Instandhaltungsarbeiten externe Fachspezialistinnen oder Fachspezialisten nach Artikel 6 VLIp beiziehen.
 
-###### Art. 13 Werkzeuge, Material und Prüfgeräte[^29]
+<sup>8</sup> Der Instandhaltungsbetrieb muss dafür sorgen, dass die in Absatz 1 und 2 genannten Personen und das Instandhaltungspersonal alle zwei Jahre Schulungen zu den Themen «Menschliche Faktoren» und «Menschliches Leistungsvermögen» absolvieren.
 
-<sup>1</sup> Der Instandhaltungsbetrieb muss zum Zeitpunkt der Ausführung der Instandhaltungsarbeiten über die notwendigen Werkzeuge, das erforderliche Material und die erforderlichen Prüfgeräte verfügen.[^30]
+###### Art. 13[^30] Werkzeuge, Material sowie Prüf- und Messmittel
 
-<sup>2</sup> Prüfgeräte sind regelmässig nach den vom BAZL anerkannten Normen zu kontrollieren oder zu eichen. Über die Kontrollen und die dabei verwendeten Normen hat der Instandhaltungsbetrieb Aufzeichnungen zu führen.
+<sup>1</sup> Der Instandhaltungsbetrieb muss zum Zeitpunkt der Ausführung der Instandhaltungsarbeiten über die notwendigen Werkzeuge, das erforderliche Material und die erforderlichen Prüf- und Messmittel verfügen.
+
+<sup>2</sup> Prüf- und Messmittel sind regelmässig nach Herstellerangaben, oder falls nicht vorhanden, nach den vom BAZL anerkannten Normen zu kontrollieren oder zu kalibrieren. Über die Kontrollen und die dabei verwendeten Normen hat der Instandhaltungsbetrieb Aufzeichnungen zu führen. Die Aufzeichnungen müssen auf die Serial- oder Inventarnummer des Prüf- oder Messmittels referenzieren.
 
 ###### Art. 14 Instandhaltungsunterlagen
 
@@ -191,15 +194,15 @@ Der Instandhaltungsbetrieb muss:
 
 <sup>6</sup> Nimmt der Gesuchsteller die erforderlichen Massnahmen nicht fristgerecht vor, so gilt die Betriebsprüfung als nicht bestanden.
 
-###### Art. 16 Instandhaltungsbetriebsausweis
+###### Art. 16[^32] Instandhaltungsbetriebsausweis
 
-<sup>1</sup> Sind alle Voraussetzungen erfüllt, erteilt das BAZL dem Gesuchsteller den Instandhaltungsbetriebsausweis, auf dem in Übereinstimmung mit dem Instandhaltungsbetriebshandbuch das oder die zulässigen Tätigkeitsgebiete eingetragen sind.
+<sup>1</sup> Sind alle Voraussetzungen erfüllt, erteilt das BAZL dem Gesuchsteller den Instandhaltungsbetriebsausweis, auf dem in Übereinstimmung mit dem Instandhaltungsbetriebshandbuch das zulässige Tätigkeitsgebiet oder die zulässigen Tätigkeitsgebiete eingetragen sind.
 
-<sup>2</sup> Der Instandhaltungsbetriebsausweis ist unbeschränkt gültig. In besonderen Fällen kann das BAZL eine Gültigkeitsdauer festlegen.[^32]
+<sup>2</sup> Bei Betrieben, die bereits im Besitz einer Genehmigung als Instandhaltungsbetrieb nach Anhang II (Teil 145) bzw. Anhang Vd (Teil CAO) der Verordnung (EU) Nr. 1321/2014[^33] sind, gilt der nationale Anhang gemäss Artikel 8 Absatz 2 als Instandhaltungsbetriebsausweis. Für welche Tätigkeitsgebiete der Ausweis gilt, wird in diesen Fällen im nationalen Anhang festgelegt. Das BAZL kann in den Technischen Mitteilungen nach Artikel 25 Richtlinien erlassen.
 
-<sup>3</sup> Das BAZL führt in jedem Betrieb mindestens alle 24 Monate eine Betriebsprüfung im Sinne von Artikel 15 durch, um die Einhaltung der Vorschriften zu überprüfen.[^33]
+<sup>3</sup> Der Instandhaltungsbetriebsausweis ist unbeschränkt gültig. In besonderen Fällen kann das BAZL eine Gültigkeitsdauer festlegen.
 
-<sup>4</sup> ... [^34]
+<sup>4</sup> Das BAZL führt in Betrieben gemäss Absatz 1 mindestens alle 24 Monate eine Betriebsprüfung nach Artikel 15 durch, um die Einhaltung der Vorschriften zu überprüfen. Bei Betrieben gemäss Absatz 2 richtet sich das Intervall nach den Vorgaben der Verordnung (EU) Nr. 1321/2014.
 
 ###### Art. 17 Erweiterung des Instandhaltungsbetriebsausweises
 
@@ -209,11 +212,13 @@ Der Instandhaltungsbetrieb muss:
 
 ###### Art. 18 Änderungen im Instandhaltungsbetrieb
 
-<sup>1</sup> Grundlegende Änderungen wie die Änderung der Firmenbezeichnung, Betriebsverlegungen, die Eröffnung oder Schliessung von Zweigniederlassungen, der Wechsel des verantwortlichen Geschäftsführers oder der leitenden Personen sowie Änderungen bezüglich Betriebsstätten, Verfahren, Tätigkeitsgebiete und freigabeberechtigte Personen sind dem BAZL unverzüglich zu melden und bedürfen seiner Genehmigung.
+<sup>1</sup> Grundlegende Änderungen wie die Änderung der Firmenbezeichnung, Betriebsverlegungen, die Eröffnung oder Schliessung von Zweigniederlassungen, der Wechsel der verantwortlichen Geschäftsführerin oder des verantwortlichen Geschäftsführers oder der leitenden Personen sowie Änderungen bezüglich Betriebsstätten, Verfahren, Tätigkeitsgebiete und freigabeberechtigte Personen sind dem BAZL unverzüglich zu melden und bedürfen seiner Genehmigung.[^34]
 
 <sup>2</sup> Sind die Voraussetzungen zur Aufrechterhaltung des Instandhaltungsbetriebsausweises wegen einer der in Absatz 1 genannten Tatsachen kurzfristig nicht erfüllt, kann das BAZL Bedingungen oder Auflagen festlegen, unter denen der Instandhaltungsbetrieb seine Tätigkeit dennoch fortsetzen kann. Gegebenenfalls passt es den Instandhaltungsbetriebsausweis den neuen Verhältnissen an.
 
-###### Art. 19 Entzug oder Einschränkung
+###### Art. 19[^35] Entzug, Einschränkung oder Erlöschen
+
+<sup>1</sup>
 
 Das BAZL kann in Anwendung von Artikel 92 LFG den befristeten oder dauernden Entzug eines Instandhaltungsbetriebsausweises verfügen oder das Tätigkeitsgebiet eines Instandhaltungsbetriebes einschränken, wenn es feststellt, dass:
 
@@ -222,25 +227,42 @@ Das BAZL kann in Anwendung von Artikel 92 LFG den befristeten oder dauernden Ent
 - c. ihm der Zugang zum Instandhaltungsbetrieb verwehrt wird oder ihm die zur Überprüfung der Befolgung dieser Vorschriften notwendigen Unterlagen vorenthalten werden;
 - d. der Instandhaltungsbetrieb die ihm auferlegten Gebühren nicht bezahlt.
 
+<sup>2</sup> Der Wegfall der Genehmigung als Instandhaltungsbetrieb nach Anhang II (Teil 145) bzw. Anhang Vd (Teil CAO) der Verordnung (EU) Nr. 1321/2014[^36] hat automatisch das Erlöschen des nationalen Anhanges gemäss Artikel 8 Absatz 2 zur Folge.
+
 # 5. Abschnitt: Rechte des Instandhaltungsbetriebes
 
-###### Art. 20
+###### Art. 20[^37]
 
 <sup>1</sup>
 
-Der Instandhaltungsbetrieb ist im Rahmen des im Instandhaltungsbetriebsausweis und im Instandhaltungsbetriebshandbuch geregelten Tätigkeitsbereiches berechtigt, Instandhaltungsarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen nach den Artikeln 24–40 VLL[^35] an folgenden Orten durchzuführen und zu bescheinigen:[^36]
+Der Instandhaltungsbetrieb ist im Rahmen des im Instandhaltungsbetriebsausweis und im Instandhaltungsbetriebshandbuch oder wo anwendbar im nationalen Anhang geregelten Tätigkeitsbereiches berechtigt, Instandhaltungsarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen nach den Artikeln 24–40 VLL[^38] an folgenden Orten durchzuführen und zu bescheinigen:
 
-- a. an den im Instandhaltungsbetriebsausweis genannten Betriebsstandorten;
+- a. an den im Instandhaltungsbetriebsausweis oder wo anwendbar im nationalen Anhang genannten Betriebsstandorten;
 - b. im Einzelfall an jedem beliebigen Ort, sofern das betreffende Luftfahrzeug nicht einsatzfähig ist;
-- c.[^37] an jedem beliebigen Ort, sofern es sich um gelegentliche und nicht komplexe Instandhaltungsarbeiten handelt und deren Durchführung im Instandhaltungsbetriebshandbuch vorgesehen ist.
+- c. an jedem beliebigen Ort, sofern es sich um gelegentliche und nicht komplexe Instandhaltungsarbeiten handelt und deren Durchführung im Instandhaltungsbetriebshandbuch oder wo anwendbar im nationalen Anhang vorgesehen ist.
 
 <sup>2</sup> Der Instandhaltungsbetrieb kann Instandhaltungsarbeiten an Unternehmen übertragen, die im Unterauftrag Instandhaltungsarbeiten durchführen, sofern er in der Lage ist, die Konformität zu gewährleisten und die Ausführung vorschriftsgemäss zu bescheinigen.
+
+<sup>3</sup>
+
+Der Instandhaltungsbetrieb darf im Rahmen der Instandhaltung an einem bestimmten Luftfahrzeug einzelne Luftfahrzeugteile oder Ausrüstungen in Übereinstimmung mit der Originalzeichnung oder den genehmigten Konstruktionsdaten anfertigen und verwenden, sofern er:
+
+- a. über die entsprechenden Berechtigungen und Kompetenzen für das betroffene Luftfahrzeug verfügt;
+- b. im Instandhaltungsbetriebshandbuch oder wo anwendbar im nationalen Anhang die Anfertigungsprozesse und die Nachweisführung beschreibt.
+
+<sup>4</sup> Die Einzelanfertigungen gemäss Absatz 3 dürfen nur für das Luftfahrzeug verwendet werden, an welchem die Instandhaltungsarbeiten durchgeführt werden.
+
+<sup>5</sup> Das BAZL erlässt in den Technischen Mitteilungen nach Artikel 25 Richtlinien zur Anfertigung von Luftfahrzugteilen und Ausrüstungen.
 
 # 6. Abschnitt: Pflichten des Instandhaltungsbetriebes
 
 ###### Art. 21 Betriebsverfahren
 
-Der Instandhaltungsbetrieb muss vom BAZL als geeignet erachtete Betriebsverfahren festlegen, um die fachgerechte Durchführung und den Abschluss der Instandhaltungsarbeiten nach den Artikeln 23–40 VLL[^38] und die Einhaltung der Bestimmungen dieser Verordnung zu gewährleisten.
+Der Instandhaltungsbetrieb muss vom BAZL als geeignet erachtete Betriebsverfahren festlegen, um die fachgerechte Durchführung und den Abschluss der Instandhaltungsarbeiten nach den Artikeln 23–40 VLL[^39] und die Einhaltung der Bestimmungen dieser Verordnung zu gewährleisten.
+
+###### Art. 21<sup>bis</sup>[^40] Qualitätssicherungssystem und innerbetriebliche Prüfungen
+
+Für Instandhaltungsbetriebe gelten die Vorgaben von CAO.A.100 des Anhanges Vd (Teil CAO) der Verordnung (EU) Nr. 1321/2014[^41] zu den Qualitätssicherungssystemen und den innerbetrieblichen Prüfungen sinngemäss.
 
 ###### Art. 22 Aufzeichnung der Instandhaltungsarbeiten
 
@@ -249,31 +271,25 @@ Der Instandhaltungsbetrieb muss vom BAZL als geeignet erachtete Betriebsverfahre
 Der Instandhaltungsbetrieb muss:
 
 - a. die Einzelheiten der durchgeführten Arbeiten aufzeichnen;
-- b. eine Kopie der Instandhaltungsaufzeichnungen während zweier Jahre seit der Ausstellung der Freigabebescheinigung aufbewahren.
+- b.[^42] eine Kopie der Instandhaltungsaufzeichnungen während dreier Jahre seit der Ausstellung der Freigabebescheinigung aufbewahren.
 
 <sup>2</sup> Das BAZL kann für die Aufzeichnung bestimmter Instandhaltungsarbeiten eine längere Aufbewahrungsdauer vorschreiben.
 
 ###### Art. 23 Form und Inhalt der Freigabebescheinigung
 
-<sup>1</sup> Die Freigabebescheinigung muss allgemeine Angaben über die durchgeführten Arbeiten sowie die Referenz der angewendeten Instandhaltungsunterlagen, das Datum und den Ort des Abschlusses der Instandhaltungsarbeiten, den Namen und die Ausweisnummer des Instandhaltungsbetriebes und der freigabeberechtigten Person sowie deren Unterschrift enthalten.
+<sup>1</sup> Die Freigabebescheinigung muss allgemeine Angaben über die durchgeführten Arbeiten sowie die Referenz der angewendeten Instandhaltungsunterlagen inklusive Revisionsstand, das Datum und den Ort des Abschlusses der Instandhaltungsarbeiten, den Namen und die Ausweisnummer des Instandhaltungsbetriebes und der freigabeberechtigten Person sowie deren Unterschrift enthalten.[^43]
 
 <sup>2</sup> Das BAZL kann Richtlinien über die Form der Freigabebescheinigung erlassen.
 
-###### Art. 24 Meldepflicht
+###### Art. 24[^44]
 
-<sup>1</sup> Der Instandhaltungsbetrieb hat spätestens innerhalb von 72 Stunden alle an einem Luftfahrzeug, einem Triebwerk, einem Propeller, einem Luftfahrzeugteil oder einer Ausrüstung festgestellten technischen Störungen, Mängel oder anormalen Beanspruchungen, die eine Gefährdung der Sicherheit darstellen, dem BAZL und dem Luftfahrzeughalter oder der Luftfahrzeughalterin zu melden.[^39]
-
-<sup>2</sup> Die Meldung hat auf einem vom BAZL anerkannten Formular zu erfolgen und muss alle bekannten sachdienlichen Informationen enthalten.
-
-<sup>3</sup> Das BAZL regelt das Nähere über die Meldepflicht in einer Richtlinie.
-
-###### Art. 25[^40] Technische Mitteilungen
+###### Art. 25[^45] Technische Mitteilungen
 
 <sup>1</sup> Das BAZL erlässt Richtlinien und Mitteilungen über die Instandhaltungsbetriebe sowie über die Unterscheidung von komplexen und nicht komplexen Instandhaltungsarbeiten als Technische Mitteilungen.
 
 <sup>2</sup> Es veröffentlicht die Technischen Mitteilungen.
 
-<sup>3</sup> Eine Kopie der Technischen Mitteilungen kann beim BAZL gegen Entgelt bezogen werden[^41].
+<sup>3</sup> Eine Kopie der Technischen Mitteilungen kann beim BAZL gegen Entgelt bezogen werden[^46].
 
 # 7. Abschnitt: Schlussbestimmungen
 
@@ -283,11 +299,11 @@ Die Änderungen bisherigen Rechts werden im Anhang 2 geregelt.
 
 ###### Art. 27 Übergangsbestimmungen
 
-<sup>1</sup> Gesuche um Erteilung eines Instandhaltungsbetriebsausweises nach VJAR-145[^42], die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden grundsätzlich nach den Bestimmungen von VJAR-145 weiterbehandelt. Solche hängigen Gesuche, deren beantragte Tätigkeitsbereiche in den Geltungsbereich dieser Verordnung fallen, werden auf Gesuch hin, nach den Bestimmungen dieser Verordnung weiterbehandelt.
+<sup>1</sup> Gesuche um Erteilung eines Instandhaltungsbetriebsausweises nach VJAR-145[^47], die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden grundsätzlich nach den Bestimmungen von VJAR-145 weiterbehandelt. Solche hängigen Gesuche, deren beantragte Tätigkeitsbereiche in den Geltungsbereich dieser Verordnung fallen, werden auf Gesuch hin, nach den Bestimmungen dieser Verordnung weiterbehandelt.
 
 <sup>2</sup> Betriebe, die einen Instandhaltungsbetriebsausweis nach VJAR-145 besitzen und an Luftfahrzeugen Instandhaltungsarbeiten durchführen oder bescheinigen, für welche zwingend ein Instandhaltungsbetriebsausweis nach dieser Verordnung verlangt wird, müssen bis am 1. April 2005 im Besitz eines Instandhaltungsbetriebsausweises nach dieser Verordnung sein. Bis zum Ablauf dieser Frist bleiben die Bestimmungen von VJAR-145 anwendbar.
 
-###### Art. 27a[^43] Übergangsbestimmung zur Änderung vom 14. Juli 2008
+###### Art. 27a[^48] Übergangsbestimmung zur Änderung vom 14. Juli 2008
 
 Personen, die nach Artikel 12 Absatz 5 in der Fassung vor der Änderung vom 14. Juli 2008 dieser Verordnung berechtigt sind, erfüllen weiterhin die Voraussetzungen von Artikel 12 Absatz 5.
 
@@ -303,9 +319,9 @@ Anhang 1
 
 Der Instandhaltungsbetrieb hat dem BAZL ein Instandhaltungsbetriebshandbuch vorzulegen, das Angaben über folgende Tätigkeiten und Verfahren enthält:
 
-A. Allgemeine Angaben über den Betrieb und das Personal;
+A. Allgemeine Angaben über den Betrieb und das Personal:
 
-- 1. eine vom verantwortlichen Geschäftsführer unterzeichnete Erklärung, in der er zusichert, dass das Instandhaltungsbetriebshandbuch und alle dazugehörenden Anhänge in Übereinstimmung mit dieser Verordnung stehen und deren Bestimmungen eingehalten werden (Verpflichtungserklärung);
+- 1. eine von der verantwortlichen Geschäftsführerin oder vom verantwortlichen Geschäftsführer unterzeichnete Erklärung, in der er zusichert, dass das Instandhaltungsbetriebshandbuch und alle dazugehörenden Anhänge in Übereinstimmung mit dieser Verordnung stehen und deren Bestimmungen eingehalten werden (Verpflichtungserklärung);
 - 2. Tätigkeitsgebiete des Instandhaltungsbetriebes;
 - 3. allgemeine Angaben über die Betriebsräumlichkeiten;
 - 4. Sauberkeitsstandards von Instandhaltungsräumlichkeiten;
@@ -315,12 +331,13 @@ A. Allgemeine Angaben über den Betrieb und das Personal;
 - 8. ein Organigramm, das die Gliederung der Zuständigkeiten der leitenden Personen darstellt;
 - 9. Anforderungen an freigabeberechtigtes Personal;
 - 10. Verwaltung der Aufzeichnungen über das freigabeberechtigte Personal;
-- 11. eine Liste der freigabeberechtigten Personen (ausgenommen sind Fachspezialisten nach Art. 12 Abs. 7);
-- 12. Verfahren für den zeitlich begrenzten Einsatz von Fachspezialisten nach Artikel 6 VLIp[^44] (freigabeberechtigtes temporäres Personal);
+- 11. eine Liste der freigabeberechtigten Personen (ausgenommen sind Fachspezialistinnen und -spezialisten nach Art. 12 Abs. 7);
+- 12. Verfahren für den zeitlich begrenzten Einsatz von Fachspezialistinnen und ‑spezialisten nach Artikel 6 VLIp[^49] (freigabeberechtigtes temporäres Personal);
 - 13. Anforderungen an Personal für spezialisierte Arbeiten, wie NDT, Schweissen etc;
 - 14. Überwachung der fachlichen Fähigkeiten des Instandhaltungspersonals;
+- 15. Training Menschliche Faktoren und menschliches Leistungsvermögen.
 
-B. Beschreibung der Logistik;
+B. Beschreibung der Logistik:
 
 - 1. Verfahren zur Auswahl von Lieferanten;
 - 2. Wareneingangskontrollverfahren für Luftfahrzeugteile und sonstiges Material von Lieferanten;
@@ -331,7 +348,7 @@ B. Beschreibung der Logistik;
 - 7. Verfahren für Unterauftragnehmer;
 - 8. Verfahren über den Versand von defekten Teilen an Lieferanten und Unterauftragnehmer;
 
-C. Beschreibung der Instandhaltungs- und Änderungsverfahren;
+C. Beschreibung der Instandhaltungs- und Änderungsverfahren:
 
 - 1. Verfahren für Reparaturarbeiten;
 - 2. Verfahren über die Verwendung von Werkzeugen und Ausrüstungen durch das Personal;
@@ -356,50 +373,55 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^45]
+…[^50]
 
 [^1]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
 [^2]: SR 748.0
 [^3]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
 [^4]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
 [^5]: SR 748.215.1
-[^6]: SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch ).
-[^7]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
-[^8]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^9]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^10]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^11]: SR 748.127.2
-[^12]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-[^13]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^14]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^15]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^16]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^6]: SR 0.748.127.192.68
+[^7]: Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+[^8]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates.
+[^9]: Verordnung (EU) Nr. 1321/2014 der Kommission vom 26. November 2014 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen.
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^11]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^12]: Aufgehoben durch Ziff. I der V des UVEK vom 26. Febr. 2025, mit Wirkung seit 1. April 2025 (AS 2025 176).
+[^13]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
+[^14]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^15]: SR 748.127.2
+[^16]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
 [^17]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^18]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^19]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^20]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
-[^21]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^22]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^23]: SR 748.127.2
-[^24]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
-[^25]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^26]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^27]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^28]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^29]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^30]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^19]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^20]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^21]: SR 748.215.1
+[^22]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^23]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
+[^24]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^25]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^26]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^27]: SR 748.127.2
+[^28]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^29]: SR 748.215.1
+[^30]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
 [^31]: SR 748.215.1
-[^32]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^33]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^34]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
-[^35]: SR 748.215.1
-[^36]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^37]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^32]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^33]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^34]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^35]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^36]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^37]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
 [^38]: SR 748.215.1
-[^39]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^40]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^41]: Bezugsadresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
-[^42]: [AS 1995 4892, 2000 2407 Art. 7 Ziff. 1, 2004 1661 Anhang 2 Ziff. 2. AS 2008 3617 Ziff. II]
-[^43]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
-[^44]: SR 748.127.2
-[^45]: Die Änderungen können unter AS 2004 1661 konsultiert werden.
+[^39]: SR 748.215.1
+[^40]: Eingefügt durch Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^41]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^42]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^43]: Fassung gemäss Ziff. I der V des UVEK vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 176).
+[^44]: Aufgehoben durch Ziff. I der V des UVEK vom 26. Febr. 2025, mit Wirkung seit 1. April 2025 (AS 2025 176).
+[^45]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^46]: Bezugsadresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+[^47]: [AS 1995 4892; 2000 2407 Art. 7 Ziff. 1; 2004 1661 Anhang 2 Ziff. 2. AS 2008 3617 Ziff. II]
+[^48]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^49]: SR 748.127.2
+[^50]: Die Änderungen können unter AS 2004 1661 konsultiert werden.
