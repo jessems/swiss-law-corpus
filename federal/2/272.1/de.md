@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV)"
 short: "VeÜ-ZSSV"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20191201/de/xml/fedlex-data-admin-ch-eli-cc-2010-413-20191201-de-xml-6.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2010-413-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die elektronische Übermittlung <br>im Rahmen von Zivil- un
 
 (VeÜ-ZSSV)[^1]
 
-vom 18. Juni 2010 (Stand am 1. Dezember 2019)
+vom 18. Juni 2010 (Stand am 1. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -164,7 +164,7 @@ Die Behörde überprüft die elektronische Signatur bezüglich:
 
 ###### Art. 13a
 
-<sup>1</sup> Die Kantone können mit Bewilligung des EJPD zusätzlich zu den anerkannten Zustellplattformen alternative Übermittlungssysteme einsetzen.
+<sup>1</sup> Die Bundesbehörden und die Kantone können mit Bewilligung des EJPD zusätzlich zu den anerkannten Zustellplattformen alternative Übermittlungssysteme einsetzen.[^21]
 
 <sup>2</sup> Für diese Übermittlungssysteme und die Bewilligung des EJPD gelten unter Vorbehalt der nachstehenden Absätze die Bestimmungen der Abschnitte 1–4 über die Zustellplattformen und deren Anerkennung.
 
@@ -174,7 +174,7 @@ Die Bewilligung wird erteilt, wenn:
 
 - a. das System im Pilotbetrieb der Erprobung technischer Lösungen dient;
 - b. die Voraussetzungen nach Artikel 2 Buchstaben a–e erfüllt sind;
-- c. die Übermittlung über Internetseiten des Kantons abgewickelt wird; und
+- c.[^22] die Übermittlung über Internetseiten des Bundes oder des betreffenden Kantons abgewickelt wird; und
 - d. der Anwendungsbereich des Systems definiert ist.
 
 <sup>4</sup> Der Anwendungsbereich des Systems wird im Verzeichnis der Behördenadressen zusätzlich zu den Angaben nach Artikel 5 veröffentlicht.
@@ -187,7 +187,7 @@ Die Bewilligung wird erteilt, wenn:
 
 ###### Art. 14
 
-<sup>1</sup> Das EJPD regelt die technischen und organisatorischen Vorgaben und das Datenformat, nach denen natürliche Personen sowie juristische Personen des privaten und des öffentlichen Rechts mit Betreibungs- und Konkursämtern in einer geschlossenen Benutzergruppe Betreibungs- und Konkursdaten austauschen.[^21]
+<sup>1</sup> Das EJPD regelt die technischen und organisatorischen Vorgaben und das Datenformat, nach denen natürliche Personen sowie juristische Personen des privaten und des öffentlichen Rechts mit Betreibungs- und Konkursämtern in einer geschlossenen Benutzergruppe Betreibungs- und Konkursdaten austauschen.[^23]
 
 <sup>2</sup> Es bestimmt die zu verwendende Zustellplattform und die zu verwendende elektronische Signatur, die auf einem Zertifikat einer anerkannten Anbieterin basiert.
 
@@ -195,15 +195,15 @@ Die Bewilligung wird erteilt, wenn:
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 15[^22] Übergangsbestimmung
+###### Art. 15[^24] Übergangsbestimmung
 
 <sup>1</sup> Das EJPD kann auf Verlangen eine Zustellplattform vorläufig anerkennen, wenn aus dem Anerkennungsgesuch nach summarischer Prüfung ersichtlich ist, dass die Voraussetzungen nach Artikel 2 wahrscheinlich erfüllt sind.
 
-<sup>2</sup> Vorläufige Anerkennungen nach Absatz 1 sowie solche nach bisherigem Recht gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2016.[^23]
+<sup>2</sup> Vorläufige Anerkennungen nach Absatz 1 sowie solche nach bisherigem Recht gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2016.[^25]
 
-###### Art. 15a[^24] Übergangsbestimmung zur Änderung vom 23. November 2016
+###### Art. 15a[^26] Übergangsbestimmung zur Änderung vom 23. November 2016
 
-Für Quittungen nach Artikel 2 Buchstabe b genügt bis 31. Dezember 2018 das Anbringen einer fortgeschrittenen elektronischen Signatur (Art. 2 Bst. b ZertES[^25]), die auf einem Zertifikat einer anerkannten Anbieterin basiert.
+Für Quittungen nach Artikel 2 Buchstabe b genügt bis 31. Dezember 2018 das Anbringen einer fortgeschrittenen elektronischen Signatur (Art. 2 Bst. b ZertES[^27]), die auf einem Zertifikat einer anerkannten Anbieterin basiert.
 
 ###### Art. 16 Inkrafttreten
 
@@ -229,8 +229,10 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 [^18]: Fassung gemäss Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
 [^19]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
 [^20]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
-[^21]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
-[^22]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1535).
-[^23]: Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5565).
-[^24]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^25]: SR 943.03
+[^21]: Fassung gemäss Ziff. I der V vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 153).
+[^22]: Fassung gemäss Ziff. I der V vom 26. Febr. 2025, in Kraft seit 1. April 2025 (AS 2025 153).
+[^23]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3451).
+[^24]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1535).
+[^25]: Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5565).
+[^26]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^27]: SR 943.03
