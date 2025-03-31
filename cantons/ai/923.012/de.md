@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "923.012"
 title: "Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/923.012/versions/1720/show_as_json"
+version: "2025-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/923.012/versions/2356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei
 
-vom 21.11.2006 (Stand 01.01.2020)
+vom 21.11.2006 (Stand 01.04.2025)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -21,74 +21,39 @@ gestützt auf Art. 2 Abs. 1 lit. e der Fischereiverordnung vom 28. Oktober 1996 
 
 beschliesst:
 
-# I. Allgemeine Bestimmungen
+# I. … \*
 
-###### Art. 1 Grundsatz
+###### Art. 1 Kantonaler Fähigkeitsausweis \*
 
-<sup>1</sup> Der Fähigkeitsausweis zur Ausübung der Fischerei berechtigt zum Erwerb eines Fischereipatents gemäss den Bestimmungen der Fischereiverordnung.
+<sup>1</sup> Als kantonaler Fähigkeitsweis des Kantons Appenzell I.Rh. für die Erteilung von Fischereipatenten gilt der Sachkunde Nachweis (SaNa) des Netzwerks Anglerausbildung. \*
 
-<sup>2</sup> Voraussetzungen für den Erwerb des Fähigkeitsausweises sind die Teilnahme an der kantonalen Ausbildung und deren erfolgreiche Absolvierung.
+<sup>2</sup> … \*
 
-###### Art. 2 Allgemeine Verfahrensvorschriften
+###### Art. 2 \* …
 
-<sup>1</sup> Soweit dieser Beschluss oder übergeordnetes Recht keine besonderen Vorschriften enthalten, findet das Verwaltungsverfahrensgesetz des Kantons Appenzell I.Rh. (VerwVG) vom 30. April 2000 sinngemäss Anwendung.
+# II. … \*
 
-# II. Fischereiprüfungskommission
+###### Art. 3 \* …
 
-###### Art. 3 Mitglieder
+###### Art. 4 \* …
 
-<sup>1</sup> Die Fischereiprüfungskommission besteht aus drei Mitgliedern. Der Fischereiverwalter[^1] gehört ihr von Amtes wegen an. Er führt den Vorsitz.
+# III. … \*
 
-###### Art. 4 Zuständigkeit
+###### Art. 5 \* …
 
-<sup>1</sup> Die Fischereiprüfungskommission ist für die kantonale Ausbildung zuständig. Ihr obliegt insbesondere:
+###### Art. 6 \* …
 
-- a) die Festlegung und Organisation des Ausbildungsprogramms;
-- b) die Vorbereitung und Durchführung der Prüfung;
-- c) die Anordnung von Nachprüfungen;
-- d) die Ausstellung des Fähigkeitsausweises.
+# IV. … \*
 
-<sup>2</sup> Die Fischereiprüfungskommission kann öffentlich-rechtliche Körperschaften oder fachlich ausgewiesene Private mit der Durchführung des Ausbildungsprogramms beauftragen.
+###### Art. 7 \* …
 
-# III. Ausbildung
-
-###### Art. 5 Ausbildungsprogramm
-
-<sup>1</sup> Das Ausbildungsprogramm soll die Teilnehmenden zu einer gesetzeskonformen und tierschutzgerechten Ausübung der Fischerei befähigen.
-
-<sup>2</sup> Es besteht aus einem theoretischen und einem praktischen Teil und dauert mindestens zwei Halbtage.
-
-###### Art. 6 Anmeldung
-
-<sup>1</sup> Die Teilnehmenden des Ausbildungsprogramms müssen zum Zeitpunkt der Anmeldung das 11. Lebensjahr vollendet haben.
-
-<sup>2</sup> Die Anmeldefrist wird im amtlichen Publikationsorgan veröffentlicht.
-
-# IV. Prüfung
-
-###### Art. 7 Zulassung und Termin
-
-<sup>1</sup> Die Ausbildung wird mit einer mündlichen Prüfung abgeschlossen. Zur Prüfung wird zugelassen, wer das Ausbildungsprogramm erfolgreich absolviert hat.
-
-<sup>2</sup> Neben dem ordentlichen Prüfungstermin setzt die Fischereiprüfungskommission einen Termin für eine Nachprüfung. Die Nachprüfung soll nach Möglichkeit innert vier Wochen nach der ordentlichen Prüfung stattfinden.
-
-<sup>3</sup> Über die Zulassung zur Prüfung entscheidet die Fischereiprüfungskommission.
-
-###### Art. 8 Fähigkeitsausweis
-
-<sup>1</sup> Wer die Prüfung erfolgreich absolviert hat, erhält den Fähigkeitsausweis.
-
-<sup>2</sup> Wer die Prüfung nicht besteht, kann diese beliebig oft wiederholen.
-
-<sup>3</sup> Wegen ungebührlichen Verhaltens kann die Fischereiprüfungskommission die Ausstellung des Fähigkeitsausweises verweigern oder nachträglich den Fähigkeitsausweis aberkennen.
+###### Art. 8 \* …
 
 # V. … \*
 
 ###### Art. 9 \* …
 
-###### Art. 10 Inkrafttreten
-
-<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar 2007 in Kraft.
+###### Art. 10 \* …
 
 cGS -
 
@@ -99,13 +64,41 @@ cGS -
 | 21.11.2006 | 01.01.2007 | Erlass | Erstfassung | - |
 | 17.09.2019 | 01.01.2020 | Titel V. | aufgehoben | 2019-25 |
 | 17.09.2019 | 01.01.2020 | Art. 9 | aufgehoben | 2019-25 |
+| 18.03.2025 | 01.04.2025 | Titel I. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 1 | Titel geändert | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 1 Abs. 1 | geändert | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 1 Abs. 2 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 2 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Titel II. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 3 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 4 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Titel III. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 5 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 6 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Titel IV. | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 7 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 8 | aufgehoben | 2025-13 |
+| 18.03.2025 | 01.04.2025 | Art. 10 | aufgehoben | 2025-13 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2006 | 01.01.2007 | Erstfassung | - |
+| Titel I. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 1 | 18.03.2025 | 01.04.2025 | Titel geändert | 2025-13 |
+| Art. 1 Abs. 1 | 18.03.2025 | 01.04.2025 | geändert | 2025-13 |
+| Art. 1 Abs. 2 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 2 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel II. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 3 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 4 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel III. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 5 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 6 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Titel IV. | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 7 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
+| Art. 8 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
 | Titel V. | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-25 |
 | Art. 9 | 17.09.2019 | 01.01.2020 | aufgehoben | 2019-25 |
-
-[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+| Art. 10 | 18.03.2025 | 01.04.2025 | aufgehoben | 2025-13 |
