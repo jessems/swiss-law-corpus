@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/9/1"
 title: "Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/9/1/versions/1555/show_as_json"
+version: "2025-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/9/1/versions/2549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7490"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII C/11/9/1
 
 Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege \*
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.04.2025)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 ###### Art. 2 \* Fachstelle
 
-<sup>1</sup> Die Aufgabe der Fachstelle wird von der Hauptabteilung Tiefbau wahrgenommen.
+<sup>1</sup> Die Aufgabe der Fachstelle wird von der Hauptabteilung Mobilität und Tiefbau wahrgenommen. \*
 
 ###### Art. 3 Übertragung von Aufgaben
 
@@ -54,6 +54,7 @@ SBE IX/7 375
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 375 |
 | 24.03.2009 | 24.03.2009 | Art. 2 | totalrevidiert | SBE XI/2 133 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 11.03.2025 | 01.04.2025 | Art. 2 Abs. 1 | geändert | SBE 2025 6 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -62,6 +63,7 @@ SBE IX/7 375
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 375 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 2 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 133 |
+| Art. 2 Abs. 1 | 11.03.2025 | 01.04.2025 | geändert | SBE 2025 6 |
 
 [^1]: GS I A/1/1
 [^2]: GS VII C/11/9
