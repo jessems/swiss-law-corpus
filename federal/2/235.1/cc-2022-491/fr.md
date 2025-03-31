@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 title: "Loi fédérale du 25 septembre 2020 sur la protection des données (LPD)"
 short: "LPD"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-491-20230901-fr-xml-13.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-491-20250401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur la protection des données
 
 (LPD)
 
-du 25 septembre 2020 (État le 1<sup>er</sup> septembre 2023)
+du 25 septembre 2020 (État le 1<sup>er</sup> avril 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -396,6 +396,8 @@ Il peut restreindre l’information de la personne concernée, la différer ou y
 - b. l’information est impossible à fournir ou exige des efforts disproportionnés;
 - c. l’information de la personne concernée peut être garantie de manière équivalente par une communication publique.
 
+<sup>5bis</sup> Le PFPDT peut, avec l’accord du responsable du traitement, transmettre l’annonce à l’Office fédéral de la cybersécurité pour que celui-ci analyse l’incident. La communication peut contenir des données personnelles, y compris des données sensibles relatives à des poursuites ou à des sanctions pénales ou administratives visant le responsable du traitement.[^7]
+
 <sup>6</sup> Une annonce fondée sur le présent article ne peut être utilisée dans le cadre d’une procédure pénale contre la personne tenue d’annoncer qu’avec son consentement.
 
 # Chapitre 4 Droits de la personne concernée
@@ -449,7 +451,7 @@ Il est au surplus possible de refuser, de restreindre ou de différer la communi
   - 1. si un intérêt public prépondérant, en particulier la sûreté intérieure ou extérieure de la Suisse, l’exige, ou
   - 2. si la communication des informations est susceptible de compromettre une enquête, une instruction ou une procédure judiciaire ou administrative.
 
-<sup>3</sup> Les entreprises appartenant au même groupe ne sont pas considérées comme des tiers au sens de l’al. 2, let. a, ch. 2[^7].
+<sup>3</sup> Les entreprises appartenant au même groupe ne sont pas considérées comme des tiers au sens de l’al. 2, let. a, ch. 2[^8].
 
 <sup>4</sup> Le responsable du traitement indique le motif pour lequel il refuse, restreint ou diffère la communication des informations.
 
@@ -535,7 +537,7 @@ La personne concernée peut exiger que des données personnelles inexactes soien
 
 <sup>2</sup>
 
-Les actions concernant la protection de la personnalité sont régies par les art. 28, 28*a* et 28*g* à 28*l* du code civil[^8]. Le demandeur peut requérir en particulier:
+Les actions concernant la protection de la personnalité sont régies par les art. 28, 28*a* et 28*g* à 28*l* du code civil[^9]. Le demandeur peut requérir en particulier:
 
 - a. l’interdiction d’un traitement déterminé de données personnelles;
 - b. l’interdiction d’une communication déterminée de données personnelles à des tiers;
@@ -610,7 +612,7 @@ En dérogation à l’al. 1, ils peuvent, dans un cas d’espèce, communiquer d
 
 <sup>3</sup>
 
-Les organes fédéraux peuvent en outre communiquer des données personnelles, d’office, dans le cadre de l’information officielle du public, ou en vertu de la loi du 17 décembre 2004 sur la transparence[^9], si les conditions suivantes sont réunies:
+Les organes fédéraux peuvent en outre communiquer des données personnelles, d’office, dans le cadre de l’information officielle du public, ou en vertu de la loi du 17 décembre 2004 sur la transparence[^10], si les conditions suivantes sont réunies:
 
 - a. les données sont en rapport avec l’accomplissement de tâches publiques;
 - b. la communication répond à un intérêt public prépondérant.
@@ -641,7 +643,7 @@ L’organe fédéral rejette l’opposition si l’une des conditions suivantes 
 
 ###### Art. 38 Proposition des documents aux Archives fédérales
 
-<sup>1</sup> Conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^10], les organes fédéraux proposent aux Archives fédérales de reprendre toutes les données personnelles dont ils n’ont plus besoin en permanence.
+<sup>1</sup> Conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^11], les organes fédéraux proposent aux Archives fédérales de reprendre toutes les données personnelles dont ils n’ont plus besoin en permanence.
 
 <sup>2</sup>
 
@@ -697,11 +699,11 @@ Au lieu d’effacer ou de détruire les données personnelles, l’organe fédé
 
 <sup>5</sup> La rectification, l’effacement ou la destruction de données personnelles ne peut pas être exigée pour les fonds gérés par des institutions ouvertes au public telles que les bibliothèques, les établissements d’enseignement, les musées, les archives et les autres institutions patrimoniales publiques. Si le demandeur rend vraisemblable qu’il dispose d’un intérêt prépondérant, il peut exiger que l’institution limite l’accès aux données litigieuses. Les al. 3 et 4 ne s’appliquent pas.
 
-<sup>6</sup> La procédure est régie par la PA[^11]. Les exceptions prévues aux art. 2 et 3 PA ne sont pas applicables.
+<sup>6</sup> La procédure est régie par la PA[^12]. Les exceptions prévues aux art. 2 et 3 PA ne sont pas applicables.
 
 ###### Art. 42 Procédure en cas de communication de documents officiels contenant des données personnelles
 
-Tant que l’accès à des documents officiels contenant des données personnelles fait l’objet d’une procédure au sens de la loi du 17 décembre 2004 sur la transparence[^12], la personne concernée peut, dans le cadre de cette procédure, faire valoir les droits que lui confère l’art. 41 de la présente loi concernant les documents qui sont l’objet de la procédure d’accès.
+Tant que l’accès à des documents officiels contenant des données personnelles fait l’objet d’une procédure au sens de la loi du 17 décembre 2004 sur la transparence[^13], la personne concernée peut, dans le cadre de cette procédure, faire valoir les droits que lui confère l’art. 41 de la présente loi concernant les documents qui sont l’objet de la procédure d’accès.
 
 # Chapitre 7 Préposé fédéral à la protection des données personnelles et à la transparence
 
@@ -713,9 +715,9 @@ Tant que l’accès à des documents officiels contenant des données personnell
 
 <sup>2</sup> Quiconque a le droit de vote en matière fédérale est éligible.
 
-<sup>3</sup> Pour autant que la présente loi n’en dispose pas autrement, les rapports de travail du préposé sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^13]. Le préposé est assuré jusqu’à l’âge de 65 ans révolus auprès de la caisse de pensions PUBLICA contre les conséquences économiques de la vieillesse, de l’invalidité et du décès. Sur demande du préposé, la prévoyance vieillesse est maintenue au-delà de l’âge de 65 ans jusqu’à la cessation des rapports de travail mais, au plus tard, jusqu’à la fin de l’année au cours de laquelle le préposé atteint l’âge de 68 ans. Dans ce cas, le PFPDT finance les cotisations d’épargne de l’employeur.[^14]
+<sup>3</sup> Pour autant que la présente loi n’en dispose pas autrement, les rapports de travail du préposé sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^14]. Le préposé est assuré jusqu’à l’âge de 65 ans révolus auprès de la caisse de pensions PUBLICA contre les conséquences économiques de la vieillesse, de l’invalidité et du décès. Sur demande du préposé, la prévoyance vieillesse est maintenue au-delà de l’âge de 65 ans jusqu’à la cessation des rapports de travail mais, au plus tard, jusqu’à la fin de l’année au cours de laquelle le préposé atteint l’âge de 68 ans. Dans ce cas, le PFPDT finance les cotisations d’épargne de l’employeur.[^15]
 
-<sup>3bis</sup> L’Assemblée fédérale édicte par voie d’ordonnance les dispositions d’exécution relatives aux rapports de travail du préposé.[^15]
+<sup>3bis</sup> L’Assemblée fédérale édicte par voie d’ordonnance les dispositions d’exécution relatives aux rapports de travail du préposé.[^16]
 
 <sup>4</sup> Le préposé exerce ses fonctions de manière indépendante et sans recevoir ni solliciter d’instructions de la part d’une autorité ou d’un tiers. Il est rattaché administrativement à la Chancellerie fédérale.
 
@@ -727,7 +729,7 @@ Tant que l’accès à des documents officiels contenant des données personnell
 
 <sup>1</sup> La période de fonction du préposé est de quatre ans et peut être renouvelée deux fois. Elle débute le 1<sup>er</sup> janvier suivant le début de la législature du Conseil national.
 
-<sup>2</sup> Le préposé peut résilier ses rapports de travail pour la fin de chaque mois moyennant un délai de congé de six mois. La Commission judiciaire peut, dans des cas particuliers, accorder au préposé un délai de congé plus court lorsqu’aucun intérêt essentiel ne s’y oppose.[^16]
+<sup>2</sup> Le préposé peut résilier ses rapports de travail pour la fin de chaque mois moyennant un délai de congé de six mois. La Commission judiciaire peut, dans des cas particuliers, accorder au préposé un délai de congé plus court lorsqu’aucun intérêt essentiel ne s’y oppose.[^17]
 
 <sup>3</sup>
 
@@ -736,7 +738,7 @@ L’Assemblée fédérale (Chambres réunies) peut révoquer le préposé avant 
 - a. s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou par négligence grave;
 - b. s’il a durablement perdu la capacité d’exercer sa fonction.
 
-###### Art. 44a[^17] Avertissement
+###### Art. 44a[^18] Avertissement
 
 La Commission judiciaire peut adresser un avertissement au préposé si elle constate qu’il a violé ses devoirs de fonction.
 
@@ -752,9 +754,9 @@ Le préposé ne peut pas être membre de l’Assemblée fédérale ou du Conseil
 
 <sup>1</sup> Le préposé ne peut exercer aucune activité accessoire.
 
-<sup>2</sup> La Commission judiciaire peut autoriser le préposé à exercer une activité accessoire, pour autant que l’exercice de la fonction ainsi que l’indépendance et la réputation du PFPDT n’en soient pas affectés.[^18] Sa décision est publiée.
+<sup>2</sup> La Commission judiciaire peut autoriser le préposé à exercer une activité accessoire, pour autant que l’exercice de la fonction ainsi que l’indépendance et la réputation du PFPDT n’en soient pas affectés.[^19] Sa décision est publiée.
 
-###### Art. 47a[^19] Récusation
+###### Art. 47a[^20] Récusation
 
 Si la récusation du préposé est contestée, le président de la cour du Tribunal administratif fédéral compétente en matière de protection des données statue.
 
@@ -770,7 +772,7 @@ Le PFPDT s’assure, par des mesures de contrôle appropriées portant notamment
 
 <sup>2</sup> Il peut renoncer à ouvrir une enquête lorsque la violation des prescriptions de protection des données est de peu d’importance.
 
-<sup>3</sup> L’organe fédéral ou la personne privée fournit au PFPDT tous les renseignements et les documents qui lui sont nécessaires pour l’enquête. Le droit de refuser de fournir des renseignements est régi par les art. 16 et 17 PA[^20], pour autant que l’art. 50, al. 2, de la présente loi n’en dispose pas autrement.
+<sup>3</sup> L’organe fédéral ou la personne privée fournit au PFPDT tous les renseignements et les documents qui lui sont nécessaires pour l’enquête. Le droit de refuser de fournir des renseignements est régi par les art. 16 et 17 PA[^21], pour autant que l’art. 50, al. 2, de la présente loi n’en dispose pas autrement.
 
 <sup>4</sup> Si la personne concernée est l’auteur de la dénonciation, le PFPDT l’informe des suites données à celle-ci et du résultat d’une éventuelle enquête.
 
@@ -813,7 +815,7 @@ Il peut notamment ordonner à l’organe fédéral ou à la personne privée:
 
 ###### Art. 52 Procédure
 
-<sup>1</sup> La procédure d’enquête et les décisions relatives aux mesures visées aux art. 50 et 51 sont régies par la PA[^21].
+<sup>1</sup> La procédure d’enquête et les décisions relatives aux mesures visées aux art. 50 et 51 sont régies par la PA[^22].
 
 <sup>2</sup> Seuls l’organe fédéral ou la personne privée contre lesquels une enquête a été ouverte ont qualité de partie.
 
@@ -891,7 +893,7 @@ Le PFPDT a notamment les autres tâches suivantes:
 - c. sensibiliser le public, en particulier les personnes vulnérables, à la protection des données personnelles;
 - d. fournir sur demande à la personne concernée des informations sur l’exercice de ses droits;
 - e. se prononcer sur les projets d’actes législatifs fédéraux et de mesures fédérales impliquant des traitements de données;
-- f. assumer les tâches qui lui sont conférées par la loi du 17 décembre 2004 sur la transparence[^22] ou par d’autres lois fédérales;
+- f. assumer les tâches qui lui sont conférées par la loi du 17 décembre 2004 sur la transparence[^23] ou par d’autres lois fédérales;
 - g. élaborer des outils valant recommandations de bonne pratique à l’attention des responsables du traitement, des sous-traitants et des personnes concernées; ce faisant, il tient compte des particularités des différents secteurs, ainsi que du besoin de protection des personnes vulnérables.
 
 <sup>2</sup> Il peut conseiller les organes fédéraux, même s’ils ne sont pas soumis à sa surveillance en vertu des art. 2 et 4. Les organes fédéraux peuvent lui donner accès à leurs dossiers.
@@ -954,7 +956,7 @@ Sont punies d’une amende de 250 000 francs au plus les personnes privées qui,
 
 ###### Art. 64 Infractions commises dans une entreprise
 
-<sup>1</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^23] sont applicables aux infractions commises dans une entreprise.
+<sup>1</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^24] sont applicables aux infractions commises dans une entreprise.
 
 <sup>2</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 50 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 DPA des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende à leur place.
 
@@ -993,15 +995,15 @@ La présente loi ne s’applique ni aux enquêtes du PFPDT pendantes au moment d
 
 ###### Art. 71 Disposition transitoire concernant les données concernant des personnes morales
 
-Pour les organes fédéraux, les dispositions d’autres actes de droit fédéral qui font référence à des données personnelles continuent de s’appliquer au traitement des données concernant des personnes morales pendant les cinq ans suivant l’entrée en vigueur de la présente loi. Pendant ce délai, les organes fédéraux peuvent en particulier continuer à communiquer des données concernant des personnes morales selon l’art. 57*s*, al. 1 et 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^24] s’il existe une base légale permettant de communiquer des données personnelles.
+Pour les organes fédéraux, les dispositions d’autres actes de droit fédéral qui font référence à des données personnelles continuent de s’appliquer au traitement des données concernant des personnes morales pendant les cinq ans suivant l’entrée en vigueur de la présente loi. Pendant ce délai, les organes fédéraux peuvent en particulier continuer à communiquer des données concernant des personnes morales selon l’art. 57*s*, al. 1 et 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^25] s’il existe une base légale permettant de communiquer des données personnelles.
 
 ###### Art. 72 Disposition transitoire relative à l’élection et à la fin des rapports de travail du préposé
 
 <sup>1</sup> L’ancien droit s’applique à l’élection et à la fin des rapports de travail du préposé jusqu’à la fin de la législature au cours de laquelle la présente loi entre en vigueur.
 
-<sup>2</sup> Si, lors de la première élection du préposé par l’Assemblée fédérale (Chambres réunies), l’ancien titulaire du poste est élu, le nouveau mandat du préposé commence le jour suivant l’élection.[^25]
+<sup>2</sup> Si, lors de la première élection du préposé par l’Assemblée fédérale (Chambres réunies), l’ancien titulaire du poste est élu, le nouveau mandat du préposé commence le jour suivant l’élection.[^26]
 
-###### Art. 72a[^26] Disposition transitoire concernant les rapports de travail du préposé
+###### Art. 72a[^27] Disposition transitoire concernant les rapports de travail du préposé
 
 Les rapports de travail du préposé établis en vertu de l’ancien droit sont régis par celui-ci.
 
@@ -1015,7 +1017,7 @@ La coordination avec d’autres actes est réglée dans l’annexe 2.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2023[^27]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2023[^28]
 
 Annexe 1
 
@@ -1027,20 +1029,20 @@ I
 
 Sont abrogés:
 
-- 1. la loi fédérale du 19 juin 1992 sur la protection des données[^28];
-- 2. la loi du 28 septembre 2018 sur la protection des données Schengen[^29].
+- 1. la loi fédérale du 19 juin 1992 sur la protection des données[^29];
+- 2. la loi du 28 septembre 2018 sur la protection des données Schengen[^30].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^30]
+…[^31]
 
 Annexe 2
 
 (art. 73)
 
-# Coordination avec d’autres actes[^31]
+# Coordination avec d’autres actes[^32]
 
 [^1]: RS 101
 [^2]: FF 2017 6565
@@ -1048,28 +1050,29 @@ Annexe 2
 [^4]: RS 291
 [^5]: RS 311.0
 [^6]: RS 172.021
-[^7]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^8]: RS 210
-[^9]: RS 152.3
-[^10]: RS 152.1
-[^11]: RS 172.021
-[^12]: RS 152.3
-[^13]: RS 172.220.1
-[^14]: 2e à 4e phrases introduites par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^15]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^17]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^19]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^20]: RS 172.021
+[^7]: Introduit par le ch. II 2 de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1er avr. 2025 (RO 2024 257; 2025 168, 173; FF 2023 84).
+[^8]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^9]: RS 210
+[^10]: RS 152.3
+[^11]: RS 152.1
+[^12]: RS 172.021
+[^13]: RS 152.3
+[^14]: RS 172.220.1
+[^15]: 2e à 4e phrases introduites par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^16]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^18]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^20]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
 [^21]: RS 172.021
-[^22]: RS 152.3
-[^23]: RS 313.0
-[^24]: RS 172.010
-[^25]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^22]: RS 172.021
+[^23]: RS 152.3
+[^24]: RS 313.0
+[^25]: RS 172.010
 [^26]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
-[^27]: ACF du 31 août 2022
-[^28]: [RO 1993 1945; 1997 2372 ch. II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 annexe ch. 26, 2319 annexe ch. 4; 2007 4983; 2010 1739 annexe 1 ch. II 14, 3387 ch. 3; 2013 3215 annexe ch. 1; 2019 625 ch. II 1]
-[^29]: [RO 2019 639]
-[^30]: Les mod. peuvent être consultées au RO 2022 491.
-[^31]: Les disp. de coordination peuvent être consultées au RO 2022 491.
+[^27]: Introduit par le ch. I de la LF du 17 juin 2022 (Rapports de travail du chef du Préposé fédéral à la protection des données et à la transparence), en vigueur depuis le 1er sept. 2023 (RO 2023 231; FF 2022 345, 432).
+[^28]: ACF du 31 août 2022
+[^29]: [RO 1993 1945; 1997 2372 ch. II; 1998 1546 art. 31, 1586; 1999 2243 art. 25; 2006 2197 annexe ch. 26, 2319 annexe ch. 4; 2007 4983; 2010 1739 annexe 1 ch. II 14, 3387 ch. 3; 2013 3215 annexe ch. 1; 2019 625 ch. II 1]
+[^30]: [RO 2019 639]
+[^31]: Les mod. peuvent être consultées au RO 2022 491.
+[^32]: Les disp. de coordination peuvent être consultées au RO 2022 491.
