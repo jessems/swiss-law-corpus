@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/314/versions/3991/show_as_json"
+version: "2025-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/314/versions/4415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Ordnungsbussenverordnung
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.01.2023)
+vom 26.11.2019 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -70,7 +70,7 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei führt eine Statistik, aus der die Anzahl sämtlicher nach eidgenössischem und nach kantonalem Recht erhobenen Ordnungsbussen für die einzelnen Übertretungstatbestände festgestellt werden kann.
 
-# Anhang 1 Ordnungsbussenliste für Widerhandlungen gegen § 8 Übertretungsstrafgesetz
+# Anhang 1 Ordnungsbussenliste für Widerhandlungen gegen die §§ 8 und 26a Übertretungsstrafgesetz \*
 
 ###### § A1-1
 
@@ -86,6 +86,10 @@ beschliesst:
 | 10f | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 35 Liter | 220 |
 | 10g | Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen oder Sammelstellen: Abfälle ab 60 bis 110 Liter | 300 |
 | 11 | Verrichten der Notdurft innerhalb von bewohntem Gebiet | 80 |
+| 12a \* | Betteln in aufdringlicher, einschüchternder oder aggressiver Art und Weise | 100 |
+| 12b \* | Betteln von Haus zu Haus | 100 |
+| 12c \* | Betteln an Orten mit hohem Personenaufkommen und beschränkten Platzverhältnissen wie Ein- und Ausgängen oder Haltestellen des öffentlichen Verkehrs nach missachteter Wegweisung | 50 |
+| 12d \* | Betteln an sensiblen Örtlichkeiten wie Geld- und Zahlungsautomaten, Schulanlagen, Spielplätzen, Friedhöfen oder Unterführungen nach missachteter Wegweisung | 50 |
 
 # Anhang 2 Ordnungsbussenliste für Widerhandlungen gegen Naturschutzrecht
 
@@ -145,6 +149,11 @@ G 2019-061
 | § 4 Abs. 2 | 17.08.2020 | 01.09.2020 | geändert | G 2020-068 |
 | § 4 Abs. 3 | 17.08.2020 | 01.09.2020 | eingefügt | G 2020-068 |
 | § 4 Abs. 4 | 17.08.2020 | 01.09.2020 | eingefügt | G 2020-068 |
+| Titel Anhang 1 | 11.03.2025 | 01.04.2025 | geändert | G 2025-026 |
+| § A1-1 Abs. 1, Tabelle, "12a" | 11.03.2025 | 01.04.2025 | eingefügt | G 2025-026 |
+| § A1-1 Abs. 1, Tabelle, "12b" | 11.03.2025 | 01.04.2025 | eingefügt | G 2025-026 |
+| § A1-1 Abs. 1, Tabelle, "12c" | 11.03.2025 | 01.04.2025 | eingefügt | G 2025-026 |
+| § A1-1 Abs. 1, Tabelle, "12d" | 11.03.2025 | 01.04.2025 | eingefügt | G 2025-026 |
 | § A5-1 Abs. 1, Tabelle, "50" / "Übertretung" | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
 | § A5-1 Abs. 1, Tabelle, "51a" / "Übertretung" | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
 | § A5-1 Abs. 1, Tabelle, "51b" / "Übertretung" | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
@@ -160,6 +169,11 @@ G 2019-061
 | 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "50" / "Übertretung" | geändert | G 2022-068 |
 | 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "51a" / "Übertretung" | geändert | G 2022-068 |
 | 15.11.2022 | 01.01.2023 | § A5-1 Abs. 1, Tabelle, "51b" / "Übertretung" | geändert | G 2022-068 |
+| 11.03.2025 | 01.04.2025 | Titel Anhang 1 | geändert | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12a" | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12b" | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12c" | eingefügt | G 2025-026 |
+| 11.03.2025 | 01.04.2025 | § A1-1 Abs. 1, Tabelle, "12d" | eingefügt | G 2025-026 |
 
 [^1]: SRL Nr. 300
 [^2]: SR 314.11
