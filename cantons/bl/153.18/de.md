@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248555/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/252551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Mandaten an unselbständig
 Erwerbende
-Vom 12. März 2013 (Stand 1. Januar 2024)
+Vom 12. März 2013 (Stand 1. April 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -441,26 +441,28 @@ Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.–.
 …
 
 § 32
-Trainingsprogramm gegen häusliche Gewalt
+
+Lernprogramm gegen häusliche Gewalt und sexualisierte
+Gewalt *
 1
-Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit
-CHF 310.– pro Kurs vergütet. *
+Die Durchführung eines Kurses wird wie folgt vergütet: *
+a. * Gruppenkurse mit CHF 310.–;
+b. * Einzelkurse mit CHF 232.50.
 2
 Die Vorbereitung von Kursen, Intervisionen und Supervisionen wird mit
 CHF 62.– pro Stunde vergütet. *
 3
 Einzel- und Paargespräche werden mit CHF 93.– pro Stunde vergütet. *
-§ 32a *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
 
-9
-
 153.18
+
+9
+§ 32a *
+
+…
 
 3 Schlussbestimmungen
 § 33
@@ -499,8 +501,8 @@ GS 38.0081
 
 10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -790,6 +792,46 @@ geändert
 
 GS 2023.104
 
+18.02.2025
+
+01.04.2025
+
+§ 32
+
+Titel geändert
+
+GS 2025.009
+
+18.02.2025
+
+01.04.2025
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2025.009
+
+18.02.2025
+
+01.04.2025
+
+§ 32 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2025.009
+
+18.02.2025
+
+01.04.2025
+
+§ 32 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2025.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
@@ -798,10 +840,10 @@ GS 38.0081
 
 11
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1039,6 +1081,16 @@ aufgehoben
 
 GS 2023.104
 
+§ 32
+
+18.02.2025
+
+01.04.2025
+
+Titel geändert
+
+GS 2025.009
+
 § 32 Abs. 1
 
 19.12.2023
@@ -1048,6 +1100,36 @@ GS 2023.104
 geändert
 
 GS 2023.104
+
+§ 32 Abs. 1
+
+18.02.2025
+
+01.04.2025
+
+geändert
+
+GS 2025.009
+
+§ 32 Abs. 1, Bst. a.
+
+18.02.2025
+
+01.04.2025
+
+eingefügt
+
+GS 2025.009
+
+§ 32 Abs. 1, Bst. b.
+
+18.02.2025
+
+01.04.2025
+
+eingefügt
+
+GS 2025.009
 
 § 32 Abs. 2
 
