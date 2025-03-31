@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)"
 short: "OETV"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20250301-fr-xml.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20250401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les exigences techniques requises pour les véhicules r
 
 (OETV)
 
-du 19 juin 1995 (État le 1<sup>er</sup> mars 2025)
+du 19 juin 1995 (État le 1<sup>er</sup> avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -142,16 +142,7 @@ En cas de montage, sur un véhicule déjà en circulation, d’une unité de pro
 - a. lors de l’examen de la sécurité électrique du montage des composants et lors de celui de la compatibilité électromagnétique (art. 80, al. 3), les organes d’expertise reconnus (art. 17 ORT[^62]) peuvent s’écarter de la procédure visée dans les règlements CEE-ONU déterminants si le niveau de protection lors de l’examen est équivalent;
 - b. l’examen de la sécurité électrique du montage des composants peut être effectué conformément aux exigences du règlement CEE-ONU n<sup>o</sup> 100 dans la teneur de la série d’amendements 01, en dérogation à l’art. 3*a*, al. 1, pour autant que l’examen de la résistance des batteries montées soit effectué par analogie selon l’annexe 5 du règlement CEE-ONU n<sup>o</sup> 115 dans sa teneur initiale, complément 5, en dérogation à l’art. 3*a*, al. 1, en se référant, pour les valeurs de décélération absorbables sans dommage, au ch. 17.4.6 du règlement CEE-ONU n<sup>o</sup> 67 dans la teneur de la série d’amendements 01, complément 10, en dérogation à l’art. 3*a*, al. 1.[^63]
 
-###### Art. 5 Déclaration du DETEC donnant force obligatoire à des prescriptions internationales
-
-<sup>1</sup>
-
-Le DETEC est habilité à:
-
-- a.[^64] tenir à jour les modifications de détails techniques apportées aux prescriptions internationales énumérées à l’annexe 2;
-- b. déclarer que de nouvelles prescriptions internationales sur la construction et l’équipement, relatives à des détails techniques de moindre importance, ont force obligatoire en Suisse.
-
-<sup>2</sup> Les autorités intéressées sont consultées. En cas de divergences entre des autorités de la Confédération, il appartient au Conseil fédéral de trancher.
+###### Art. 5[^64]
 
 ## Titre deuxième Classification des véhicules
 
@@ -5778,7 +5769,7 @@ Annexe 13
 [^61]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 30).
 [^62]: RS 741.511
 [^63]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er avr. 2024 (RO 2024 30).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1825).
+[^64]: Abrogé par l’art. 5 ch. 1 de l’O du 20 sept. 2024 sur les compétences déléguées au DETEC et à l’OFROU d’amender des traités internationaux en matière de droit de la circulation routière, avec effet au 1er avr. 2025 (RO 2024 549).
 [^65]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998 (RO 1998 2352).
 [^66]: Nouveau terme selon le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er avr. 2003 (RO 2002 3216). Il a été tenu compte de cette mod. dans tout le texte.
 [^67]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5133).
