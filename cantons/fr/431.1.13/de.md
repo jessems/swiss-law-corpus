@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2024/25"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2025/26"
 lang: "de"
-version: "2024-03-05"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.13/versions/7986/show_as_json"
+version: "2025-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.13/versions/8168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "lexwork"
 ---
 
 431.1.13
 
-Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2024/25
+Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2025/26
 
-vom 05.03.2024 (Fassung in Kraft getreten am 05.03.2024)
+vom 01.04.2025 (Fassung in Kraft getreten am 01.04.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -21,11 +21,13 @@ gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
 
 in Erwägung:
 
-Am 22. Februar 2024 hat die Schweizerische Hochschulkonferenz aufgrund der Feststellung, dass die Aufnahmekapazitäten erneut bei Weitem überschritten wurden und Umteilungen an andere Universitäten nicht ausreichten, ihre Empfehlung an die Universitätskantone Basel-Stadt, Basel-Land, Bern, Freiburg, Tessin und Zürich und an den ETH-Rat erneuert, einen Eignungstest für das Studium der Humanmedizin, Zahnmedizin, Veterinärmedizin und Chiropraktik durchzuführen.
+Am 28. Februar 2025 hat die Schweizerische Hochschulkonferenz aufgrund der Feststellung, dass die Aufnahmekapazitäten erneut bei Weitem überschritten wurden und Umteilungen an andere Universitäten nicht ausreichten, ihre Empfehlung an die Universitätskantone Basel-Stadt, Basel-Land, Bern, Freiburg, Tessin und Zürich und an den ETH-Rat erneuert, einen Eignungstest für das Studium der Human- und Zahnmedizin durchzuführen.
 
 Die Durchführung des Eignungstests in Freiburg gewährleistet den Studierenden, dass sie ihr Studium an einer anderen Universität fortsetzen können, weil bekannterweise ein Grossteil der Studierenden das Studium an einer der deutschsprachigen Universitäten fortsetzt, die den Eignungstest eingeführt haben.
 
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 5. Februar 2024 zur Durchführung eines Eignungstests unter diesen Umständen positiv Stellung genommen.
+Seit dem akademischen Jahr 2025/26 ist ein Wechsel der Universität oder des Studiengangs nur noch für Personen möglich, die einen Master in Zahnmedizin, Tiermedizin oder Chiropraktik erworben haben.
+
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 13. Januar 2025 zur Durchführung eines Eignungstests unter diesen Umständen positiv Stellung genommen.
 
 Auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten,
 
@@ -33,17 +35,17 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> In dieser Verordnung werden die Zulassungsbeschränkungen zum *Bachelor of Medicine* (BMed) mit dem Verfahren eines Eignungstests geregelt.
+<sup>1</sup> In dieser Verordnung werden die Zulassungsbeschränkungen zum Bachelor of Medicine (BMed) mit dem Verfahren eines Eignungstests geregelt.
 
 ###### Art. 2 Aufnahmekapazität
 
-<sup>1</sup> Für das akademische Jahr 2024/25 wurde die Aufnahmekapazität für das erste Studienjahr der Humanmedizin auf 125 Plätze festgesetzt.
+<sup>1</sup> Für das akademische Jahr 2025/26 wurde die Aufnahmekapazität für das erste Studienjahr der Humanmedizin auf 125 Plätze festgesetzt.
 
 ###### Art. 3 Anmeldung zum Humanmedizinstudium
 
 <sup>1</sup> Die Anmeldung zum Humanmedizinstudium muss innerhalb der festgelegten Anmeldefrist bei swissuniversities erfolgen.
 
-###### Art. 4 Eignungstest
+###### Art. 4 Eignung zum Studium – Eignungstest
 
 <sup>1</sup> Wer sich zum Studium der Humanmedizin angemeldet hat, muss sich einem Test unterziehen, welcher der Abklärung der Eignung für ein solches Studium dient.
 
@@ -55,37 +57,35 @@ beschliesst:
 
 <sup>1</sup> Studienanwärterinnen und ‑anwärter müssen sich mit 300 Franken an den Kosten der Durchführung des Eignungstests beteiligen.
 
-<sup>2</sup> Wer diesen Betrag nicht bis spätestens 21. Mai 2024 bei swissuniversities einbezahlt, wird nicht zum Eignungstest zugelassen. Die Anmeldung gilt als zurückgezogen.
+<sup>2</sup> Wer diesen Betrag nicht bis spätestens 20. Mai 2025 bei swissuniversities einbezahlt, wird nicht zum Eignungstest zugelassen. Die Anmeldung gilt als zurückgezogen.
 
 ###### Art. 7 Datum des Eignungstests
 
-<sup>1</sup> Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der Eignungstest für das akademische Jahr 2024/25 am 5. Juli 2024 durchgeführt.
+<sup>1</sup> Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der Eignungstest für das akademische Jahr 2025/26 am 4. Juli 2025 durchgeführt.
 
 ###### Art. 8 Unregelmässigkeiten während des Eignungstests
 
 <sup>1</sup> Wer den ordnungsgemässen Testverlauf stört, kann von der Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen werden. Als Testergebnis zählt das bis zum Ausschluss erzielte Resultat.
 
-<sup>2</sup> Wer das Testergebnis durch Unredlichkeit zu beeinflussen versucht, kann von der Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen werden. Unredlichkeiten sind insbesondere das Verwenden unerlaubter Hilfsmittel und das Bearbeiten eines Testabschnitts ausserhalb der dafür zugestandenen Zeit.
+<sup>2</sup> Wer das Testergebnis durch Unredlichkeit zu beeinflussen versucht, kann von der Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen werden. Unredlichkeiten sind insbesondere das Verwenden unerlaubter Hilfsmittel und das Bearbeiten eines Testabschnittes ausserhalb der dafür zugestandenen Zeit.
 
 <sup>3</sup> Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit von der weiteren Teilnahme am Test ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, so gilt ein Testergebnis von null Punkten.
 
 <sup>4</sup> Diese Regelung gilt unabhängig vom jeweiligen Testort für alle Studienanwärterinnen und ‑anwärter, die als Studienort erster Wahl die Universität Freiburg angegeben haben. Studienanwärterinnen und ‑anwärter, die mit der getroffenen Massnahme nicht einverstanden sind, können vom Rektorat der Universität einen Entscheid verlangen, gegen den Beschwerde eingereicht werden kann.
 
-###### Art. 9 Zuteilung der Studienplätze und ‑orte
+###### Art. 9 Zuteilung der Studienplätze
 
-<sup>1</sup> swissuniversities teilt die Studienplätze gestützt auf die Testergebnisse zu.
+<sup>1</sup> Die Studienanwärterinnen und -anwärter werden aufgrund eines Eignungstests zum Medizinstudium zugelassen (Art. 4).
 
-<sup>2</sup> swissuniversities verteilt die Studienanwärterinnen und ‑anwärter mit einem ausreichenden Testergebnis auf die Universitäten, die am Verfahren des Eignungstests beteiligt sind. Die Aufnahmekapazitäten werden bei der Verteilung berücksichtigt.
+<sup>2</sup> Die Zuteilung der Studienplätze erfolgt durch swissuniversities gemäss ihrer Regelung der Studienplatzvergabe vom 25. Oktober 2023.
 
-<sup>3</sup> Bei der Zuteilung der Studienorte entspricht swissuniversities nach Möglichkeit den Wünschen der Studienanwärterinnen und ‑anwärter. swissuniversities berücksichtigt dabei den Wohnsitz, das Testergebnis sowie in Ausnahmefällen die persönlichen Verhältnisse der Studienanwärterinnen und ‑anwärter.
-
-<sup>4</sup> Die Zulassungsbedingungen der Universität Freiburg bleiben vorbehalten.
+<sup>3</sup> Die Zulassungsbedingungen der Universität Freiburg bleiben vorbehalten.
 
 ###### Art. 10 Abgewiesene Studienanwärterinnen und ‑anwärter
 
 <sup>1</sup> Studienanwärterinnen und ‑anwärter, die aufgrund ihres Testergebnisses keinen Studienplatz erhalten haben, können sich erneut für das Medizinstudium anmelden und den Test wiederholen. Nur das zuletzt erzielte Testergebnis zählt.
 
-<sup>2</sup> Wer sich innerhalb eines Jahres nach Absolvierung des Eignungstests erneut für das Medizinstudium anmeldet, kann auf eine Wiederholung des Eignungstests verzichten. Das im Vorjahr erzielte Testergebnis wird so umgerechnet, dass es der Skala des Tests des laufenden Jahres entspricht. Massgebend ist der auf diese Weise berechnete Wert.
+<sup>2</sup> Wer sich innerhalb eines Jahres nach Absolvierung des Eignungstests erneut für das Medizinstudium anmeldet, kann auf eine Wiederholung des Eignungstests verzichten. Das im Vorjahr erzielte Testergebnis wird so umgerechnet, dass es der Skala des Tests des laufenden Jahres entspricht. Massgebend ist das auf diese Weise berechnete Ergebnis.
 
 ###### Art. 11 Zulassungsentscheid
 
@@ -103,13 +103,7 @@ beschliesst:
 
 ###### Art. 13 Universitätswechsel, Studiengangwechsel
 
-<sup>1</sup> Studierende der Humanmedizin von anderen Universitäten, die aufgrund des Eignungstests zum Studium zugelassen wurden, können ab dem zweiten Studienjahr zum Studiengang der Humanmedizin zugelassen werden, sofern sie die übrigen Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden sind.
-
-<sup>2</sup> Studierende, die von Zahnmedizin zu Humanmedizin wechseln möchten, können ab dem zweiten Studienjahr zugelassen werden, wenn ihr Testergebnis zum Zeitpunkt des Ablegens des Tests zur Zulassung in Humanmedizin berechtigt hätte. Zusätzlich müssen sie die übrigen Zulassungsvoraussetzungen erfüllen, und es müssen freie Studienplätze vorhanden sein.
-
-<sup>3</sup> Studierende, die nach einem erfolgreich abgeschlossenen Masterstudium in Zahn-, Veterinärmedizin oder Chiropraktik (MMed) ein Studium in Humanmedizin absolvieren möchten, können zugelassen werden, sofern sie die übrigen Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden sind.
-
-<sup>4</sup> Studierende der Humanmedizin von anderen Universitäten, die ohne Absolvierung des Eignungstests zum Studium zugelassen wurden, und Studierende anderer Studienrichtungen können zum Studium der Humanmedizin zugelassen werden, sofern sie das Verfahren gemäss den Artikeln 4 und 5 dieser Verordnung durchlaufen haben, die übrigen Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden sind.
+<sup>1</sup> Studierende, die nach einem erfolgreich abgeschlossenen Masterstudium in Zahn-, Veterinärmedizin oder Chiropraktik (MMed) ein Studium in Humanmedizin absolvieren möchten, können zugelassen werden, sofern sie die übrigen Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden sind.
 
 ###### Art. 14 Vorbehaltene Bestimmungen
 
@@ -121,16 +115,16 @@ beschliesst:
 
 <sup>2</sup> Gegen Entscheide des Rektorats kann bei der Rekurskommission der Universität Freiburg Beschwerde erhoben werden.
 
-2024_022
+2025_015
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 05.03.2024 | Erlass | Grunderlass | 05.03.2024 | 2024_022 |
+| 01.04.2025 | Erlass | Grunderlass | 01.04.2025 | 2025_015 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 05.03.2024 | 05.03.2024 | 2024_022 |
+| Erlass | Grunderlass | 01.04.2025 | 01.04.2025 | 2025_015 |
