@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.35"
 title: "Fahrplanverfahrensverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/740.35-069.html"
+version: "2025-04-01"
+source: "https://zh.odat.ch/cc/740.35-128.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,7 +37,7 @@ Diese Verordnung bezweckt
 
 ###### § 3 Fahrplanperiode
 
-<sup>1</sup> Die Fahrplanperiode wird durch den Bund bestimmt.
+<sup>1</sup> Der Verkehrsverbund legt die Fahrplanperiode fest. Sie umfasst in der Regel zwei Jahre.[^4]
 
 <sup>2</sup> Nach dem ersten Fahrplanjahr kann der Verkehrsverbund notwendige Fahrplananpassungen vornehmen.
 
@@ -104,7 +104,7 @@ Der Verkehrsverbund setzt die Fristen und organisatorischen Einzelheiten für da
 
 <sup>2</sup> Vertreterinnen oder Vertreter weiterer Transportunternehmen, von regionalen Planungsverbänden und von anderen vom öffentlichen Verkehr besonders abhängigen Institutionen können zu den Sitzungen eingeladen werden. Das Präsidium entscheidet über den Beizug weiterer Teilnehmerinnen oder Teilnehmer.
 
-###### § 10a[^4] Rekurs
+###### § 10a[^5] Rekurs
 
 Anordnungen der regionalen Verkehrskonferenzen können beim Bezirksrat jenes Bezirks angefochten werden, in dessen Gebiet die Gemeinde liegt, welche die Präsidentin oder den Präsidenten stellt.
 
@@ -162,7 +162,7 @@ Der Verbundfahrplan tritt zusammen mit den Fahrplänen der übrigen schweizerisc
 
 # V. Fahrplanverfahren für den Fernverkehr
 
-###### § 20[^5] Vertretung des Kantons
+###### § 20[^6] Vertretung des Kantons
 
 Im Fahrplanverfahren für den Fernverkehr vertritt der Verkehrsverbund den Kanton.
 
@@ -170,7 +170,7 @@ Im Fahrplanverfahren für den Fernverkehr vertritt der Verkehrsverbund den Kanto
 
 Für Änderungsbegehren sind die Fristen des Bundes massgebend.
 
-###### § 22[^5] Kantonale Fahrplankonferenz
+###### § 22[^6] Kantonale Fahrplankonferenz
 
 <sup>1</sup> Zur Bereinigung der Änderungsbegehren gemäss § 21 bildet der Verkehrsverbund eine kantonale Fahrplankonferenz.
 
@@ -187,5 +187,6 @@ Für Änderungsbegehren sind die Fristen des Bundes massgebend.
 [^1]: Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 295; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
 [^2]: OS 54, 376.
 [^3]: LS 740.1.
-[^4]: Eingefügt durch RRB vom 19. Mai 2010 (OS 65, 295; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
-[^5]: Fassung gemäss RRB vom 5. Mai 1999 (OS 55, 232). In Kraft seit 1. Juni 1999.
+[^4]: Fassung gemäss RRB vom 15. Januar 2025 (OS 80, 71; ABl 2025-01-31). In Kraft seit 1. April 2025.
+[^5]: Eingefügt durch RRB vom 19. Mai 2010 (OS 65, 295; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
+[^6]: Fassung gemäss RRB vom 5. Mai 1999 (OS 55, 232). In Kraft seit 1. Juni 1999.
