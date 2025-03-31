@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "837.22"
 title: "Verordnung über die Übertragung von Aufgaben der kantonalen Amtsstelle an die Regionalen Arbeitsvermittlungszentren und die Logistik-Stelle für arbeitsmarktliche Massnahmen"
 lang: "de"
-version: "2014-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/837.22/versions/4247/show_as_json"
+version: "2025-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/837.22/versions/4250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3465"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Übertragung von Aufgaben der kantonalen Amtsstelle an die Regionalen Arbeitsvermittlungszentren und die Logistik-Stelle für arbeitsmarktliche Massnahmen
 
-Vom 13.01.2004 (Stand 01.09.2014)
+Vom 13.01.2004 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], Art. 85b Abs. 1 und Art. 85c des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982[^2], sowie das Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung vom 25. März 1999[^3], \*
 
 beschliesst:
 
@@ -47,9 +47,9 @@ beschliesst:
 - c. Entscheide und Stellungnahmen zu Beitragsgesuchen für kollektive Bildungs- und Beschäftigungsmassnahmen zuhanden der Ausgleichsstelle;
 - d. Durchführung periodischer Berichterstattung an die Ausgleichsstelle über Entscheide im Bereich der arbeitsmarktlichen Massnahmen.
 - e. \* Einstellung in der Anspruchsberechtigung arbeitsloser Personen, wenn diese eine arbeitsmarktliche Massnahme ohne entschuldbaren Grund nicht antreten, abbrechen oder deren Durchführung oder Zweck durch ihr Verhalten beeinträchtigen oder verunmöglichen;
-- f. \* Einstellung in der Anspruchsberechtigung arbeitsloser Personen, wenn diese im Rahmen der Unterstützung zur Förderung einer selbständigen Erwerbstätigkeit Taggelder bezogen haben und nach Abschluss der Planungsphase aus eigenem Verschulden keine selbständige Erwerbstätigkeit aufnehmen;
+- f. \* …
 - g. \* Einstellung in der Anspruchsberechtigung arbeitsloser Personen bei unwahren oder unvollständigen Angaben oder Verletzung der Auskunfts- und Meldepflicht betreffend den Vollzug von arbeitsmarktlichen Massnahmen;
-- h. \* Entscheide über Beitragsgesuche für spezielle Massnahmen und für individuelle Bildungsmassnahmen.
+- h. \* Entscheide über Beitragsgesuche für spezielle Massnahmen und für individuelle Bildungsmassnahmen. Ausgenommen davon ist die Unterstützung zur Förderung der selbständigen Erwerbstätigkeit gemäss Art. 71a ff. AVIG[^4].
 
 <sup>2</sup> Der LAM-Stelle werden sämtliche Kompetenzen übertragen, die mit der ordnungsgemässen Erfüllung der Aufgaben gemäss Abs. 1 in einem sachlichen Zusammenhang stehen.
 
@@ -70,17 +70,26 @@ GS 35.0005
 | 26.08.2014 | 01.09.2014 | § 3 Abs. 1, Bst. f. | eingefügt | GS 2014.088 |
 | 26.08.2014 | 01.09.2014 | § 3 Abs. 1, Bst. g. | eingefügt | GS 2014.088 |
 | 26.08.2014 | 01.09.2014 | § 3 Abs. 1, Bst. h. | eingefügt | GS 2014.088 |
+| 25.03.2025 | 01.04.2025 | Ingress | geändert | GS 2025.011 |
+| 25.03.2025 | 01.04.2025 | § 3 Abs. 1, Bst. f. | aufgehoben | GS 2025.011 |
+| 25.03.2025 | 01.04.2025 | § 3 Abs. 1, Bst. h. | geändert | GS 2025.011 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 13.01.2004 | 01.02.2004 | Erstfassung | GS 35.0005 |
+| Ingress | 25.03.2025 | 01.04.2025 | geändert | GS 2025.011 |
 | § 2 Abs. 1, Bst. b. | 26.08.2014 | 01.09.2014 | aufgehoben | GS 2014.088 |
 | § 2 Abs. 1, Bst. d. | 26.08.2014 | 01.09.2014 | geändert | GS 2014.088 |
 | § 3 Abs. 1, Bst. e. | 26.08.2014 | 01.09.2014 | eingefügt | GS 2014.088 |
 | § 3 Abs. 1, Bst. f. | 26.08.2014 | 01.09.2014 | eingefügt | GS 2014.088 |
+| § 3 Abs. 1, Bst. f. | 25.03.2025 | 01.04.2025 | aufgehoben | GS 2025.011 |
 | § 3 Abs. 1, Bst. g. | 26.08.2014 | 01.09.2014 | eingefügt | GS 2014.088 |
 | § 3 Abs. 1, Bst. h. | 26.08.2014 | 01.09.2014 | eingefügt | GS 2014.088 |
+| § 3 Abs. 1, Bst. h. | 25.03.2025 | 01.04.2025 | geändert | GS 2025.011 |
 
 [^1]: SGS 100
+[^2]: SR 837.0
+[^3]: SGS 837
+[^4]: SR 837.0
