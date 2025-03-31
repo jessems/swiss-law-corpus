@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20240101-de-xml-5.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Präferenz-Zollansätze <br>zugunsten der Entwicklungsl
 
 (Zollpräferenzenverordnung)
 
-vom 16. März 2007 (Stand am 1. Januar 2024)
+vom 16. März 2007 (Stand am 1. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -103,6 +103,8 @@ Anhang 1
 
 # Liste der Entwicklungsländer und ‑gebiete
 
+Legende
+
 Spalte A: ISO-Ländercode
 
 Spalte B: Ländername
@@ -185,7 +187,6 @@ Spalte E: Aussetzungen von Zollpräferenzen
 | LK | Sri Lanka |  |  |  |
 | LR | Liberia | X |  |  |
 | LY | Libyen |  |  |  |
-| MD | Moldau |  |  |  |
 | MG | Madagaskar | X |  |  |
 | MH | Marshallinseln |  |  |  |
 | ML | Mali | X |  |  |

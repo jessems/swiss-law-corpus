@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20240101-fr-xml-5.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20250401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>fixant les droits de douane préférentiels<br>en faveur des pays 
 
 (Ordonnance sur les préférences tarifaires)
 
-du 16 mars 2007 (État le 1<sup>er</sup> janvier 2024)
+du 16 mars 2007 (État le 1<sup>er</sup> avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -81,7 +81,7 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>1</sup> Le DEFR peut prendre, pour trois mois au plus, les mesures prévues à l’art. 2, al. 2, de la loi du 9 octobre 1981 sur les préférences tarifaires, en ce qui concerne les produits agricoles des chapitres 1, 2, 4 à 8, 10 à 12 et 15 à 17 du tarif des douanes. Ce faisant, il met en balance les besoins de l’agriculture suisse et les intérêts de la politique économique extérieure.
 
-<sup>2</sup> Pour déterminer si les intérêts de l’agriculture sont lésés, l’Office fédéral de l’agriculture et le Secrétariat d’Etat à l’économie fixent des critères communs. Figurent au nombre de ces critères une hausse inhabituelle des quantités importées, une augmentation de l’offre domestique et une stagnation de la demande indigène qui conduisent ou risquent de conduire à un effondrement des prix des producteurs indigènes.
+<sup>2</sup> Pour déterminer si les intérêts de l’agriculture sont lésés, l’Office fédéral de l’agriculture et le Secrétariat d’État à l’économie fixent des critères communs. Figurent au nombre de ces critères une hausse inhabituelle des quantités importées, une augmentation de l’offre domestique et une stagnation de la demande indigène qui conduisent ou risquent de conduire à un effondrement des prix des producteurs indigènes.
 
 <sup>3</sup> Si les préférences tarifaires sont suspendues en vertu de l’al. 1, les taux mentionnés à l’annexe 2 sont applicables, pendant la durée de la suspension, dans les lignes tarifaires concernées, à tous les pays auxquels des préférences particulières sont octroyées aux termes de l’art. 6.
 
@@ -175,7 +175,6 @@ Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 
 | LK | Sri Lanka |  |  |  |
 | LR | Libéria | X |  |  |
 | LY | Libye |  |  |  |
-| MD | Moldova |  |  |  |
 | MG | Madagascar | X |  |  |
 | MH | Iles Marshall |  |  |  |
 | ML | Mali | X |  |  |
@@ -199,7 +198,7 @@ Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 
 | PW | Palaos |  |  |  |
 | PY | Paraguay |  |  |  |
 | RW | Rwanda | X |  |  |
-| SB | Iles Salomon | X |  |  |
+| SB | Îles Salomon | X |  |  |
 | SC | Seychelles |  |  |  |
 | SD | Soudan | X | X |  |
 | SH | Sainte-Hélène |  |  |  |

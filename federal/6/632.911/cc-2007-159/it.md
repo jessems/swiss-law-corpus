@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20240101-it-xml-5.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20250401-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° gennaio 2024)
+del 16 marzo 2007 (Stato 1° aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -175,7 +175,6 @@ Colonna E: Sospensioni delle preferenze tariffali (art. 5 cpv. 4; art. 2 cpv. 1 
 | LK | Sri Lanka |  |  |  |
 | LR | Liberia | X |  |  |
 | LY | Libia |  |  |  |
-| MD | Moldova |  |  |  |
 | MG | Madagascar | X |  |  |
 | MH | Isole Marshall |  |  |  |
 | ML | Mali | X |  |  |
@@ -792,16 +791,16 @@ Voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio
 [^1]: RS 632.91
 [^2]: RS 632.10
 [^3]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^4]: Introdotto dall’all. 2 n. 1 dell’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Abrogato dall’all. 2 n. II 6 dell’O del 15 feb. 2023 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2024 (RU 2023 86).
-[^5]: Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7053).
-[^6]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
+[^4]: Introdotto dall’all. 2 n. 1 dell’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Abrogato dall’all. 2 cifra II n. 6 dell’O del 15 feb. 2023 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2024 (RU 2023 86).
+[^5]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7053).
+[^6]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
 [^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^8]: Nuove voci di tariffa giusta l’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 [^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^10]: RS 0.632.11
 [^11]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^12]: RS 946.201
-[^13]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
+[^13]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 cifra III n. 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 cifra II n. 9 5751]
 [^14]: Abrogato dall’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
 [^15]: RS 632.10, allegato
 [^16]: elemento mobile
