@@ -3,880 +3,353 @@ jurisdiction: "AR"
 number: "761.32"
 title: "Gebührentarif zum EG SVG"
 lang: "de"
-version: "2017-06-20"
-source: "https://www.lexfind.ch/tolv/244362/de"
+version: "2025-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.32/versions/1563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1965"
-format: "pdf"
+format: "lexwork"
 ---
 
 761.32
 
-Gebührentarif
-zum EG SVG
-vom 12. April 2016 (Stand 20. Juni 2017)
+Gebührentarif<br>zum EG SVG
+
+vom 12.04.2016 (Stand 01.04.2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden
-gestützt auf Art. 7 Abs. 2 des Einführungsgesetzes vom 24. April 1983 zum
-Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr1),
+
+gestützt auf Art. 7 Abs. 2 des Einführungsgesetzes vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr[^1],
+
 verordnet:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Für Prüfungen, Verfügungen, Bewilligungen und andere amtliche Verrichtungen auf dem Gebiete des Strassenverkehrs werden Gebühren nach den nachfolgenden Bestimmungen erhoben.
 
-Für Prüfungen, Verfügungen, Bewilligungen und andere amtliche Verrichtungen auf dem Gebiete des Strassenverkehrs werden Gebühren nach den
-nachfolgenden Bestimmungen erhoben.
+# (1.) 1. Abschnitt: Fahrzeugprüfungen
 
-1. Abschnitt: Fahrzeugprüfungen
-Art. 2
+###### Art. 2 Transportmotorfahrzeuge
 
-(1.)
+<sup>1</sup> Für die Prüfung von Transportmotorfahrzeugen werden folgende Gebühren erhoben:
 
-Transportmotorfahrzeuge
+- a) Personenwagen
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- b) Kleinbus
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- c) Gesellschaftswagen
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- d) Lieferwagen
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- e) Lieferwagen nicht karossiert
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- f) Lastwagen
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- g) Gewerblicher Motorkarren leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- h) Gewerblicher Motorkarren schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- i) Gewerblicher Traktor leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- j) Gewerblicher Traktor schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- k) Sattelschlepper leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- l) Sattelschlepper schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- m) Sattelmotorfahrzeug leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- n) Sattelmotorfahrzeug schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- o) Gelenkmotorwagen
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- p) Übrige Motorwagen leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- q) Übrige Motorwagen schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- r) Leicht-, Klein- und dreirädrige Motorfahrzeuge
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
 
-1
+###### Art. 3 Arbeitsmotorwagen und gewerbliche Motoreinachser mit Anhänger
 
-Für die Prüfung von Transportmotorfahrzeugen werden folgende Gebühren
-erhoben:
-a)
-
-b)
-
-c)
-
-Personenwagen
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Kleinbus
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Gesellschaftswagen
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-
-Fr. 60.Fr. 60.Fr. 90.Fr. 60.Fr. 180.Fr. 150.-
-
-1)
-
-EG SVG (bGS 761.11)
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. / Abl. 1303 / 2016, S. 492
-
-1
-
-761.32
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
-
-j)
-
-k)
-
-l)
-
-m)
-
-n)
-
-2
-
-Ausserrhodische Gesetzessammlung
-
-Lieferwagen
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Lieferwagen nicht karossiert
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Lastwagen
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Gewerblicher Motorkarren leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Gewerblicher Motorkarren schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Gewerblicher Traktor leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Gewerblicher Traktor schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Sattelschlepper leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Sattelschlepper schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Sattelmotorfahrzeug leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Sattelmotorfahrzeug schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-
-Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 180.Fr. 150.Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 180.Fr. 180.Fr. 210.Fr. 180.Fr. 300.Fr. 240.-
-
-Ausserrhodische Gesetzessammlung
-
-o)
-
-p)
-
-q)
-
-r)
-
-Art. 3
-1
-
-Gelenkmotorwagen
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Übrige Motorwagen leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Übrige Motorwagen schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Leicht-, Klein- und dreirädrige Motorfahrzeuge
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-
-761.32
-
-Fr. 300.Fr. 240.Fr. 90.Fr. 90.Fr. 180.Fr. 150.Fr. 60.Fr. 60.-
-
-Arbeitsmotorwagen und gewerbliche Motoreinachser mit
-Anhänger
-
-Für die Prüfung von Arbeitsmotorwagen und gewerblichen
+<sup>1</sup> Für die Prüfung von Arbeitsmotorwagen und gewerblichen
 
 Motoreinachsern mit Anhängern werden folgende Gebühren erhoben:
-a)
 
-b)
-
-c)
-
-d)
-
-e)
-
-Arbeitskarren leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Arbeitskarren schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Arbeitsmaschine leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Arbeitsmaschine schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Gewerbliche Motoreinachser mit Anhänger
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-
-Fr. 60.Fr. 60.Fr. 120.Fr. 90.Fr. 90.Fr. 90.Fr. 180.Fr. 150.Fr. 60.Fr. 60.-
-
-3
-
-761.32
-Art. 4
-
-Ausserrhodische Gesetzessammlung
-
-Motorräder und Motorfahrräder
-
-1
-
-Für die Prüfung von Motorrädern und Motorfahrrädern werden folgende
-Gebühren erhoben:
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-Art. 5
-1
-
-Fr. 60.Fr. 50.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 60.Fr. 50.Fr. 60.Fr. 60.-
-
-Anhänger
-
-Für die Prüfung von Anhängern werden folgende Gebühren erhoben:
-
-a)
-
-b)
-
-c)
-
-d)
-
-4
-
-Motorräder
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Motorräder mit Seitenwagen
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Dreirädrige Motorräder
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Kleinmotorräder
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Motorfahrräder
-1.
-Erste Inverkehrssetzung
-2.
-Nach Polizeirapport
-
-Anhänger bis 3500 kg
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Anhänger über 3500 kg
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Sattelanhänger
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Anhänger an Motorrad
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-
-Fr. 60.Fr. 60.Fr. 120.Fr. 90.Fr. 180.Fr. 90.Fr. 60.Fr. 60.-
-
-Ausserrhodische Gesetzessammlung
-
-Art. 6
-
-761.32
-
-Anhängervorrichtung
-
-1
-
-Für die technische oder administrative Prüfung von Anhängervorrichtungen
-werden Gebühren in der Höhe von Fr. 30.- erhoben.
-Art. 7
-
-Landwirtschaftliche Motorfahrzeuge
-
-1
-
-Für die Prüfung von landwirtschaftlichen Motorfahrzeugen werden folgende
-Gebühren erhoben:
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-Art. 8
-1
-
-Motorkarren leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Motorkarren schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Traktoren leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Traktoren schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Arbeitskarren leicht
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Arbeitskarren schwer
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-Motoreinachser mit Anhänger
-1.
-Erste Inverkehrssetzung
-2.
-Periodische Nachprüfung
-
-Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 60.Fr. 60.-
-
-Zuschläge
-
-Zu den Gebühren werden folgende Zuschläge erhoben:
-
-a)
-
-Für Ausnahmefahrzeuge
-1.
-Erste Inverkehrssetzung
-
-Fr. 50.5
-
-761.32
-
-b)
-c)
-
-Ausserrhodische Gesetzessammlung
-
-2.
-Periodische Nachprüfung
-Fr. 50.Für nicht typengeprüfte Fahrzeuge bei der ersten Inverkehrssetzung
-50 bis 100%
-Für Behindertenfahrzeuge, Abklärung und Überprüfung der Anpassung an die Behinderung
-kostenlos
-
-Art. 9
-
-Spezielle Prüfungen
-
-1
-
-Für die Lärm-, Rauch-, Abgasmessung wird eine Gebühr zwischen Fr. 30.und Fr. 300.- erhoben.
-2
-
-Für Prüfungen von technischen Änderungen wird eine Gebühr zwischen
-Fr. 15.- und Fr. 300.- erhoben.
-3
-
-Für die Prüfung aller nicht aufgeführten Fahrzeuge werden Gebühren nach
-Aufwand in der Höhe von Fr. 120.- pro Stunde erhoben.
-
-2. Abschnitt Führerprüfungen
-Art. 10
-
-(2.)
-
-Führerprüfungen
-
-1
-
-Für die Abnahme der Führerprüfungen werden folgende Gebühren erhoben:
-a)
-
-b)
-
-2
-
-Theoretische Führerprüfungen
-1.
-Basis-Theorie, Mofa Theorie
-2.
-Zusatztheorie
-3.
-CZV-Theorie
-4.
-Einzelprüfung
-Praktische Führerprüfungen
-1.
-Kategorien A1, A
-2.
-Kategorien B, B1, BE, C1, C1E, DE, D1, D1E, F
-3.
-Kategorie CE
-4.
-Kategorien C, D
-5.
-Berufsmässiger Personentransport (Code 121, 122)
-
-Fr. 30.Fr. 45.Fr. 45.Fr. 120.Fr. 80.Fr. 120.Fr. 170.Fr. 220.Fr. 170.-
-
-Nach einem Ausweisentzug wird die Gebühr der Führerprüfung der entsprechenden Kategorie erneut erhoben.
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-761.32
-
-3
-
-Für die Kontrollfahrt wird die Gebühr der praktischen Führerprüfung der
-entsprechenden Kategorie erhoben.
-4
-
-Bei besonderen Prüfungen wird eine Gebühr nach Aufwand von Fr. 120.pro Stunde erhoben.
-
-3. Abschnitt: Weitere Gebühren
-Art. 11
-1
-
-(3.)
-
-Weitere Gebühren
-
-Die Gebühren gemäss Art. 2 bis Art. 12 werden auch erhoben bei:
-
-a)
-b)
-
-Nachprüfungen von Führern und Fahrzeugen infolge ungenügenden
-Prüfungsbefundes bis zu 100% der Gebühren
-Nichterscheinen oder Abmeldung später als 5 Arbeitstage vor der
-Führer- oder Fahrzeugprüfung
-
-Art. 12
-
-Ausweise und Kontrollschilder
-
-1
-
-Für die Ausstellung oder Änderung von Ausweisen und Kontrollschilder
-werden folgende Gebühren erhoben:
-a)
-
-2)
-
-Fahrzeugausweise
-1.
-Fahrzeugausweis / Fahrzeugausweis umschreiben
-Fr. 50.2.
-Ersatzfahrzeugausweis
-Fr. 60.3.
-Tagesausweis
-Fr. 50.4.
-Kollektivfahrzeugausweis (Händler)
-Fr. 50.5.
-Motorfahrrad-Fahrzeugausweis (Mofa)
-Fr. 50.6.
-Duplikat Fahrzeugausweis
-Fr. 60.7.
-Änderung von Daten, Namensänderung, Adressänderung Fr.
-30.8.
-Versicherungswechsel
-Fr. 30.9.
-Fahrzeugausweis befristet (Art. 16 ff. der Verkehrsversicherungsverordnung2))
-Fr. 60.10.
-Verlängerung befristeter Ausweis
-Fr. 50.11.
-Eintrag und Löschung Code 178 (Leasingfahrzeuge) Fr. 50.-
-
-SR 741.31
-
-7
-
-761.32
-b)
-
-c)
-
-d) *
-
-Lernfahrausweis
-1.
-Lernfahrausweis (inkl. Prüfung des Gesuches)
-Fr. 60.2.
-Verlängerung der Gültigkeitsdauer
-Fr. 40.3.
-Umschrieb von einem anderen Kanton
-Fr. 30.4.
-Änderung von Daten, Namenänderung, Adressänderung Fr.
-30.5.
-Duplikat
-Fr. 70.6.
-Duplikat von Zulassungsbewilligung für Theorieprüfungen Fr.
-20.7.
-Duplikat Anmeldekarte zur praktischen Führerprüfung Fr. 20.Führerausweis
-1.
-Erstmalige Ausstellung im Kreditkartenformat
-Fr. 60.2.
-Duplikat
-Fr. 70.3.
-Jede weitere Ausstellung im Kreditkartenformat
-Fr. 40.4.
-Internationaler Führerausweis
-Fr. 40.Kontrollschilder
-1. *
-Abgabe Einzelschild
-Fr. 30.2. *
-Abgabe Schilderpaar
-Fr. 45.3. *
-Übertragung auf neuen Halter
-Fr. 150.4. *
-Sammelübertragung mehrerer Kontrollschilder
-Fr. 180.-
-
-Art. 13
-1
-
-Bewilligungen
-
-Für jede Bewilligung werden folgende Gebühren erhoben:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-8
-
-Ausserrhodische Gesetzessammlung
-
-Führer- oder Fahrzeugprüfungen ausserkantonal
-Fr. 35.Provisorische Fahrberechtigung (2-Phasenausbildung pro Tag) Fr.
-20.Besondere Einrichtung, besondere Verwendung
-Fr. 50.Ausbildungsbewilligung für Lastwagenchauffeusen und -chauffeure
-Fr. 70.Verlängerung der Ausbildungsbewilligung für Lastwagenchauffeusen
-und -chauffeure
-Fr. 50.Bestellung Ausweis 95
-Fr. 35.Garage-Selbstabnahme
-Fr. 200.Nachkontrolle bei Selbstabnehmern
-Fr. 120.-
-
-Ausserrhodische Gesetzessammlung
-
-i)
-j)
-k)
-
-l)
-
-Abklärung Kollektivfahrzeugausweise (Händlerschilder)
-Fr. 200.Periodische Nachkontrolle bei Inhabern von Kollektivfahrzeugausweisen (Händlerschilder)
-Fr. 150.Werkinterner Verkehr:
-1.
-Prüfung des Gesuches
-Fr. 180.2.
-Jährliche Erneuerung
-Fr. 60.Sonderbewilligungen (vgl. verwaltungsinterner Tarif)
-1.
-Einzelbewilligungen
-Fr. 50.- bis Fr. 300.2.
-Jahresbewilligungen
-Fr. 150.- bis Fr. 1 200.-
-
-Art. 14
-1
-
-761.32
-
-Amtliche Verrichtungen
-
-Für amtliche Verrichtungen werden folgende Gebühren erhoben:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-j)
-k)
-
-Deponierung von Kontrollschildern
-Fr. 20.Wiederausgabe von deponierten Kontrollschildern (WIK)
-Fr. 20.Verlängerung der Hinterlegungsdauer von Kontrollschildern Fr. 50.Ausschreibungen im Ripol
-Fr. 50.Verweigerung von Ausweisen oder Bewilligungen Fr. 40.- bis Fr. 100.Bestätigung "Bewilligte Änderung"
-Fr. 40.Bestätigung für Italienischen Zoll (Zulassung)
-Fr. 100.Bestätigung über bestandene Führerprüfungen
-Fr. 35.Verfügung über den Entzug von Fahrzeugausweisen und Kontrollschildern infolge Nichtbezahlens von Steuern oder Gebühren, fehlendem Versicherungsschutz oder Nichtvorführens von Fahrzeugen Fr.
-150.Verfügung / Auftrag über den Einzug von Ausweisen und Schildern
-Fr. 150.Mahnung bei Nichterfüllen von Auflagen im Führerausweis
-Fr. 50.-
-
-2
-
-Bei irrtümlicher oder unberechtigter Meldung über das Aufhören der Haftpflichtversicherung werden die entsprechenden Gebühren der Versicherungsgesellschaft belastet.
-3
-
-Für besondere Amtshandlungen, Abklärungen, Nachforschungen und Bestätigungen, die noch nicht beschrieben wurden (z.B. technische Daten,
-Zahlungsverkehr etc.), wird ein Betrag von Fr. 60.- pro angebrochene halbe
-Stunde verrechnet.
-
-9
-
-761.32
-Art. 15
-1
-
-Ausserrhodische Gesetzessammlung
-
-Inkrafttreten
-
-Die Änderung tritt am 1. Juni 2016 in Kraft.
-
-Art. 16
-1
-
-Aufhebung des bisherigen Rechts
-
-Der Gebührentarif zum EG SVG vom 28. November 1995 mit den Änderungen wird aufgehoben.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-761.32
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.05.2016
-17.05.2016
-
-Inkrafttreten
-01.06.2016
-01.06.2016
-
-17.05.2016
-
-01.06.2016
-
-20.06.2017
-20.06.2017
-
-20.06.2017
-20.06.2017
-
-20.06.2017
-
-20.06.2017
-
-20.06.2017
-
-20.06.2017
-
-20.06.2017
-
-20.06.2017
-
-Element
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 1, d),
-1.
-Art. 12 Abs. 1, d),
-2.
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 1, d),
-1.
-Art. 12 Abs. 1, d),
-2.
-Art. 12 Abs. 1, d),
-3.
-Art. 12 Abs. 1, d),
-4.
-
-Änderung
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1306 / 2016, S. 653
-1306 / 2016, S. 653
-
-eingefügt
-
-1306 / 2016, S. 653
-
-geändert
-geändert
-
-1338 / 2017, S. 788
-1338 / 2017, S. 788
-
-geändert
-
-1338 / 2017, S. 788
-
-eingefügt
-
-1338 / 2017, S. 788
-
-eingefügt
-
-1338 / 2017, S. 788
-
-11
-
-761.32
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 1, d),
-1.
-Art. 12 Abs. 1, d),
-1.
-Art. 12 Abs. 1, d),
-2.
-Art. 12 Abs. 1, d),
-2.
-Art. 12 Abs. 1, d),
-3.
-Art. 12 Abs. 1, d),
-4.
-
-12
-
-Beschluss
-17.05.2016
-20.06.2017
-17.05.2016
-
-Inkrafttreten
-01.06.2016
-20.06.2017
-01.06.2016
-
-Änderung
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1306 / 2016, S. 653
-1338 / 2017, S. 788
-1306 / 2016, S. 653
-
-20.06.2017
-
-20.06.2017
-
-geändert
-
-1338 / 2017, S. 788
-
-17.05.2016
-
-01.06.2016
-
-eingefügt
-
-1306 / 2016, S. 653
-
-20.06.2017
-
-20.06.2017
-
-geändert
-
-1338 / 2017, S. 788
-
-20.06.2017
-
-20.06.2017
-
-eingefügt
-
-1338 / 2017, S. 788
-
-20.06.2017
-
-20.06.2017
-
-eingefügt
-
-1338 / 2017, S. 788
+- a) Arbeitskarren leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- b) Arbeitskarren schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- c) Arbeitsmaschine leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- d) Arbeitsmaschine schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- e) Gewerbliche Motoreinachser mit Anhänger
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+
+###### Art. 4 Motorräder und Motorfahrräder
+
+<sup>1</sup> Für die Prüfung von Motorrädern und Motorfahrrädern werden folgende Gebühren erhoben:
+
+- a) Motorräder
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- b) Motorräder mit Seitenwagen
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- c) Dreirädrige Motorräder
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- d) Kleinmotorräder
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- e) Motorfahrräder
+  -  Erste Inverkehrssetzung
+  -  Nach Polizeirapport
+
+###### Art. 5 Anhänger
+
+<sup>1</sup> Für die Prüfung von Anhängern werden folgende Gebühren erhoben:
+
+- a) Anhänger bis 3500 kg
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- b) Anhänger über 3500 kg
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- c) Sattelanhänger
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- d) Anhänger an Motorrad
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+
+###### Art. 6 Anhängervorrichtung
+
+<sup>1</sup> Für die technische oder administrative Prüfung von Anhängervorrichtungen werden Gebühren in der Höhe von Fr. 30.- erhoben.
+
+###### Art. 7 Landwirtschaftliche Motorfahrzeuge
+
+<sup>1</sup> Für die Prüfung von landwirtschaftlichen Motorfahrzeugen werden folgende Gebühren erhoben:
+
+- a) Motorkarren leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- b) Motorkarren schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- c) Traktoren leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- d) Traktoren schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- e) Arbeitskarren leicht
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- f) Arbeitskarren schwer
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- g) Motoreinachser mit Anhänger
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+
+###### Art. 8 Zuschläge
+
+<sup>1</sup> Zu den Gebühren werden folgende Zuschläge erhoben:
+
+- a) Für Ausnahmefahrzeuge
+  -  Erste Inverkehrssetzung
+  -  Periodische Nachprüfung
+- b) Für nicht typengeprüfte Fahrzeuge bei der ersten Inverkehrssetzung
+- c) Für Behindertenfahrzeuge, Abklärung und Überprüfung der Anpassung an die Behinderung
+
+###### Art. 9 Spezielle Prüfungen
+
+<sup>1</sup> Für die Lärm-, Rauch-, Abgasmessung wird eine Gebühr zwischen Fr. 30.- und Fr. 300.- erhoben.
+
+<sup>2</sup> Für Prüfungen von technischen Änderungen wird eine Gebühr zwischen Fr. 15.- und Fr. 300.- erhoben.
+
+<sup>3</sup> Für die Prüfung aller nicht aufgeführten Fahrzeuge werden Gebühren nach Aufwand in der Höhe von Fr. 120.- pro Stunde erhoben.
+
+# (2.) 2. Abschnitt Führerprüfungen
+
+###### Art. 10 Führerprüfungen
+
+<sup>1</sup> Für die Abnahme der Führerprüfungen werden folgende Gebühren erhoben:
+
+- a) Theoretische Führerprüfungen
+  -  Basis-Theorie, Mofa Theorie
+  -  Zusatztheorie
+  -  CZV-Theorie
+  -  Einzelprüfung
+  -  CZV E-Prüfung, je Teilprüfung
+- b) Praktische Führerprüfungen
+  -  Kategorien A1, A
+  -  Kategorien B, B1, BE, C1, C1E, DE, D1, D1E, F
+  -  Kategorie CE
+  -  Kategorien C, D
+  -  Berufsmässiger Personentransport (Code 121, 122)
+
+<sup>2</sup> Nach einem Ausweisentzug wird die Gebühr der Führerprüfung der entsprechenden Kategorie erneut erhoben.
+
+<sup>3</sup> Für die Kontrollfahrt wird die Gebühr der praktischen Führerprüfung der entsprechenden Kategorie erhoben.
+
+<sup>4</sup> Bei besonderen Prüfungen wird eine Gebühr nach Aufwand von Fr. 120.- pro Stunde erhoben.
+
+# (3.) 3. Abschnitt: Weitere Gebühren
+
+###### Art. 11 Weitere Gebühren
+
+<sup>1</sup> Die Gebühren gemäss Art. 2 bis Art. 10 werden auch erhoben bei: \*
+
+- a) Nachprüfungen von Führern und Fahrzeugen infolge ungenügenden Prüfungsbefundes bis zu 100% der Gebühren
+- b) Nichterscheinen oder Abmeldung später als 5 Arbeitstage vor der Führer- oder Fahrzeugprüfung
+
+###### Art. 12 Ausweise und Kontrollschilder
+
+<sup>1</sup> Für die Ausstellung oder Änderung von Ausweisen und Kontrollschilder werden folgende Gebühren erhoben:
+
+- a) Fahrzeugausweise
+  -  Fahrzeugausweis / Fahrzeugausweis umschreiben
+  -  Ersatzfahrzeugausweis
+  -  Tagesausweis
+  -  Kollektivfahrzeugausweis (Händler)
+  -  Motorfahrrad-Fahrzeugausweis (Mofa)
+  -  Duplikat Fahrzeugausweis
+  -  Änderung von Daten, Namensänderung, Adressänderung
+  -  Versicherungswechsel
+  -  Fahrzeugausweis befristet (Art. 16 ff. der Verkehrsversicherungsverordnung[^2])
+  -  Verlängerung befristeter Ausweis
+  -  Eintrag und Löschung Code 178 (Leasingfahrzeuge)
+- b) Lernfahrausweis
+  -  Lernfahrausweis (inkl. Prüfung des Gesuches)
+  -  Verlängerung der Gültigkeitsdauer
+  -  Umschrieb von einem anderen Kanton
+  -  Änderung von Daten, Namenänderung, Adressänderung
+  -  Duplikat
+  -  Duplikat von Zulassungsbewilligung für Theorieprüfungen
+  -  Duplikat Anmeldekarte zur praktischen Führerprüfung
+- c) Führerausweis
+  -  Erstmalige Ausstellung im Kreditkartenformat
+  -  Duplikat
+  -  Jede weitere Ausstellung im Kreditkartenformat
+  -  Internationaler Führerausweis
+- d) \* Kontrollschilder
+  -  Abgabe Einzelschild
+  -  Abgabe Schilderpaar
+  -  Übertragung auf neuen Halter
+  -  Sammelübertragung mehrerer Kontrollschilder
+
+<sup>2</sup> Die Übertragungsgebühren nach Abs. 1 lit. d Ziff. 3 und 4 entfallen, wenn die Kontrollschilder nach dem Tod der Halterin oder des Halters auf den überlebenden Ehegatten oder den eingetragenen Partner übertragen werden. \*
+
+###### Art. 13 Bewilligungen
+
+<sup>1</sup> Für jede Bewilligung werden folgende Gebühren erhoben:
+
+- a) Führer- oder Fahrzeugprüfungen ausserkantonal
+- b) Provisorische Fahrberechtigung (2-Phasenausbildung pro Tag)
+- c) Besondere Einrichtung, besondere Verwendung
+- d) Ausbildungsbewilligung für Lastwagenchauffeusen und -chauffeure
+- e) Verlängerung der Ausbildungsbewilligung für Lastwagenchauffeusen und -chauffeure
+- f) Bestellung Ausweis 95
+- g) Garage-Selbstabnahme
+- h) Nachkontrolle bei Selbstabnehmern
+- i) Abklärung Kollektivfahrzeugausweise (Händlerschilder)
+- j) Periodische Nachkontrolle bei Inhabern von Kollektivfahrzeugausweisen (Händlerschilder)
+- k) Werkinterner Verkehr:
+  -  Prüfung des Gesuches
+  -  Jährliche Erneuerung
+- l) Sonderbewilligungen (vgl. verwaltungsinterner Tarif)
+  -  Einzelbewilligungen
+  -  Jahresbewilligungen
+
+###### Art. 14 Amtliche Verrichtungen
+
+<sup>1</sup> Für amtliche Verrichtungen werden folgende Gebühren erhoben:
+
+- a) Deponierung von Kontrollschildern
+- b) Wiederausgabe von deponierten Kontrollschildern (WIK)
+- c) Verlängerung der Hinterlegungsdauer von Kontrollschildern
+- d) Ausschreibungen im Ripol
+- e) Verweigerung von Ausweisen oder Bewilligungen
+- f) Bestätigung "Bewilligte Änderung"
+- g) Bestätigung für Italienischen Zoll (Zulassung)
+- h) Bestätigung über bestandene Führerprüfungen
+- i) Verfügung über den Entzug von Fahrzeugausweisen und Kontrollschildern infolge Nichtbezahlens von Steuern oder Gebühren, fehlendem Versicherungsschutz oder Nichtvorführens von Fahrzeugen
+- j) Verfügung / Auftrag über den Einzug von Ausweisen und Schildern
+- k) Mahnung bei Nichterfüllen von Auflagen im Führerausweis
+
+<sup>2</sup> Bei irrtümlicher oder unberechtigter Meldung über das Aufhören der Haftpflichtversicherung werden die entsprechenden Gebühren der Versicherungsgesellschaft belastet.
+
+<sup>3</sup> Für besondere Amtshandlungen, Abklärungen, Nachforschungen und Bestätigungen, die noch nicht beschrieben wurden (z.B. technische Daten, Zahlungsverkehr etc.), wird ein Betrag von Fr. 60.- pro angebrochene halbe Stunde verrechnet.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Die Änderung tritt am 1. Juni 2016 in Kraft.
+
+###### Art. 16 Aufhebung des bisherigen Rechts
+
+<sup>1</sup> Der Gebührentarif zum EG SVG vom 28. November 1995 mit den Änderungen wird aufgehoben.
+
+Lf. Nr. / Abl. 1303 / 2016, S. 492
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 12.04.2016 | 01.06.2016 | Erlass | Erstfassung | 1303 / 2016, S. 492 |
+| 17.05.2016 | 01.06.2016 | Art. 12 Abs. 1, d) | geändert | 1306 / 2016, S. 653 |
+| 17.05.2016 | 01.06.2016 | Art. 12 Abs. 1, d), 1. | geändert | 1306 / 2016, S. 653 |
+| 17.05.2016 | 01.06.2016 | Art. 12 Abs. 1, d), 2. | eingefügt | 1306 / 2016, S. 653 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d) | geändert | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 1. | geändert | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 2. | geändert | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 3. | eingefügt | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 4. | eingefügt | 1338 / 2017, S. 788 |
+| 18.03.2025 | 01.04.2025 | Art. 10 Abs. 1, a), 5. | eingefügt | 1520 / 21.03.2025 |
+| 18.03.2025 | 01.04.2025 | Art. 10 Abs. 1, b), 1. | geändert | 1520 / 21.03.2025 |
+| 18.03.2025 | 01.04.2025 | Art. 11 Abs. 1 | geändert | 1520 / 21.03.2025 |
+| 18.03.2025 | 01.04.2025 | Art. 12 Abs. 2 | eingefügt | 1520 / 21.03.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 12.04.2016 | 01.06.2016 | Erstfassung | 1303 / 2016, S. 492 |
+| Art. 10 Abs. 1, a), 5. | 18.03.2025 | 01.04.2025 | eingefügt | 1520 / 21.03.2025 |
+| Art. 10 Abs. 1, b), 1. | 18.03.2025 | 01.04.2025 | geändert | 1520 / 21.03.2025 |
+| Art. 11 Abs. 1 | 18.03.2025 | 01.04.2025 | geändert | 1520 / 21.03.2025 |
+| Art. 12 Abs. 1, d) | 17.05.2016 | 01.06.2016 | geändert | 1306 / 2016, S. 653 |
+| Art. 12 Abs. 1, d) | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 1, d), 1. | 17.05.2016 | 01.06.2016 | geändert | 1306 / 2016, S. 653 |
+| Art. 12 Abs. 1, d), 1. | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 1, d), 2. | 17.05.2016 | 01.06.2016 | eingefügt | 1306 / 2016, S. 653 |
+| Art. 12 Abs. 1, d), 2. | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 1, d), 3. | 20.06.2017 | 20.06.2017 | eingefügt | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 1, d), 4. | 20.06.2017 | 20.06.2017 | eingefügt | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 2 | 18.03.2025 | 01.04.2025 | eingefügt | 1520 / 21.03.2025 |
+
+[^1]: EG SVG (bGS 761.11)
+[^2]: SR 741.31
