@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20240601/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20240601-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20250401-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 3 sull’asilo<br>relativa al trattamento di dati personali
 
 (Ordinanza 3 sull’asilo, OAsi 3)
 
-dell’11 agosto 1999 (Stato 1° giugno 2024)
+dell’11 agosto 1999 (Stato 1° aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -237,7 +237,100 @@ Nel quadro dell’applicazione degli Accordi d’associazione alla normativa di 
 
 <sup>2</sup> La consegna di liste con dati personali a privati è vietata.
 
-###### Art. 11[^57] Esperto in dattiloscopia (art. 102a<sup>ter</sup> LAsi)
+###### Art. 10a[^57] Valutazione di dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv. 1 e 10 e art. 47 cpv. 3 LAsi)
+
+<sup>1</sup>
+
+Possono essere valutati i seguenti dati personali ottenuti grazie a supporti elettronici di dati, compresi i dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^58] sulla protezione dei dati (LPD):
+
+- a. dati riguardanti l’identità e la cittadinanza; ne fanno parte, nello specifico, indirizzi, numeri telefonici, registrazioni di suoni e immagini nonché documenti;
+- b. dati riguardanti l’itinerario di viaggio; ne fanno parte, nello specifico, dati di navigazione e registrazioni di suoni e immagini nonché documenti.
+
+<sup>2</sup> Non possono essere valutati i dati personali rientranti nella sfera di protezione di un segreto professionale secondo l’articolo 321 del Codice penale[^59] cui la persona stessa è vincolata.
+
+###### Art. 10b[^60] Autorizzazione per il trattamento di dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv. 10 e art. 47 cpv. 2 LAsi)
+
+<sup>1</sup>
+
+I dati personali ottenuti grazie a supporti elettronici di dati possono essere trattati esclusivamente da collaboratori della SEM:
+
+- a. che svolgono compiti legati all’accertamento dell’identità e della cittadinanza dei richiedenti l’asilo;
+- b. competenti per l’esecuzione della procedura d’asilo;
+- c. che svolgono compiti legati al sostegno dei Cantoni nell’esecuzione degli allontanamenti nel settore dell’asilo.
+
+<sup>2</sup> La SEM provvede affinché i collaboratori di cui al capoverso 1 beneficino della formazione inerente alla protezione dei dati necessaria per l’esercizio della loro attività.
+
+###### Art. 10c[^61] Esame della proporzionalità (art. 8 cpv. 1 lett. g e art. 8a cpv. 4 LAsi)
+
+<sup>1</sup> Allo scopo di garantire la proporzionalità di una valutazione di dati occorre tenere conto delle informazioni e dichiarazioni fornite dall’interessato e dei documenti ufficiali quali atti di nascita o patenti di guida che permettono di trarre conclusioni inequivocabili sull’identità, la nazionalità o l’itinerario di viaggio. La SEM esamina se le informazioni desiderate possono essere acquisite tramite altre misure idonee, nello specifico quelle previste dall’articolo 26 capoverso 2 o 3 LAsi.
+
+<sup>2</sup> Le misure idonee vengono applicate qualora rappresentino un’ingerenza minore nei diritti fondamentali del richiedente l’asilo.
+
+<sup>3</sup> La SEM disciplina i dettagli procedurali a livello d’istruzione.
+
+###### Art. 10d[^62] Impiego di software per trattare i dati personali
+
+<sup>1</sup> Per preparare la valutazione dei dati personali, la SEM può trattare i dati personali ottenuti grazie a supporti elettronici avvalendosi di un software. Il software utilizzato dev’essere conforme a uno standard forense.
+
+<sup>2</sup> Se è impiegato un software, la SEM invita l’interessato a consegnarle i propri supporti elettronici di dati e a sbloccarli per la durata dell’impiego del software. Se ne esprime il desiderio esplicito, l’interessato può presenziare all’impiego del software.
+
+<sup>3</sup> La SEM garantisce che l’impiego del software non modifichi i dati personali.
+
+<sup>4</sup> I supporti elettronici di dati vanno restituiti all’interessato non appena l’impiego del software per il trattamento dei dati personali è terminato.
+
+###### Art. 10e[^63] Registrazione temporanea dei dati personali (art. 8a cpv. 5, 7 e 10 e art. 47 cpv. 2 LAsi)
+
+<sup>1</sup> Se prevede una registrazione temporanea dei dati personali secondo l’articolo 8*a* capoverso 5 LAsi fino all’ulteriore valutazione, la SEM invita l’interessato a consegnarle i propri supporti elettronici di dati e a sbloccarli per la durata del processo di registrazione temporanea. Se ne esprime il desiderio esplicito, l’interessato può presenziare all’intero processo di registrazione dei suoi dati personali.
+
+<sup>2</sup> I supporti elettronici di dati vanno restituiti all’interessato non appena il processo di registrazione temporanea è terminato.
+
+<sup>3</sup> Durante la registrazione temporanea e fino alla valutazione, i dati personali non possono essere trattati per altri scopi.
+
+<sup>4</sup> I dati possono essere registrati in via temporanea al più presto dopo l’esame della proporzionalità. La valutazione è eseguita il più celermente possibile dopo la registrazione temporanea.
+
+###### Art. 10f[^64] Consultazione e valutazione dirette dei dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv 7 LAsi)
+
+<sup>1</sup> Se i dati personali ottenuti grazie a supporti elettronici di dati non vengono registrati temporaneamente, in particolare per motivi tecnici, e se non è utilizzato nessun software, i dati personali di cui all’articolo 10*a* sono consultati e valutati basandosi direttamente sul supporto di dati dell’interessato.
+
+<sup>2</sup> Immediatamente dopo la valutazione dei dati personali, i supporti elettronici di dati vanno restituiti all’interessato.
+
+###### Art. 10g[^65] Presenza dell’interessato e diritto di essere sentito (art. 8a cpv. 7 e 9 e art. 47 cpv. 3 LAsi)
+
+<sup>1</sup> Qualsiasi valutazione dei dati personali ottenuti da supporti elettronici di dati si svolge in presenza dell’interessato.
+
+<sup>2</sup> Può essere svolta in assenza dell’interessato se questi ha presentato una previa dichiarazione scritta di rinuncia o si è rifiutato di partecipare. La SEM documenta per scritto il rifiuto di partecipare e i motivi addotti.
+
+<sup>3</sup> Dopo la valutazione dei suoi dati personali, l’interessato deve avere in ogni caso la possibilità di esprimersi sui risultati.
+
+###### Art. 10h[^66] Informazione (art. 8a cpv. 6 e art. 26 cpv. 3 LAsi)
+
+<sup>1</sup> All’arrivo in un centro della Confederazione o in un alloggio presso un aeroporto, la SEM informa l’interessato sui suoi diritti e sui suoi obblighi per quanto riguarda il trattamento dei dati personali ottenuti grazie a supporti elettronici di dati.
+
+<sup>2</sup>
+
+Nel momento in cui è invitato a consegnare i suoi supporti elettronici di dati, la SEM informa l’interessato nel dettaglio per quanto riguarda:
+
+- a. lo scopo della consegna dei supporti elettronici di dati;
+- b. i dati personali che vengono trattati;
+- c. il possibile trattamento dei dati personali di terzi figuranti sul supporto elettronico di dati dell’interessato, conformemente all’articolo 8*a* capoverso 2 LAsi;
+- d. la procedura e la durata della registrazione temporanea;
+- e. l’impiego del software per il trattamento dei dati;
+- f. la cancellazione dei dati personali registrati temporaneamente;
+- g. le categorie di persone autorizzate a trattare i dati;
+- h. la portata dell’obbligo di collaborare, le conseguenze dell’eventuale violazione di tale obbligo nonché le possibilità di ricorso secondo la legge sull’asilo;
+- i. il sussistere del diritto di essere informati, del diritto di rettifica e del diritto alla cancellazione dei dati nonché le procedure per far valere questi diritti;
+- j. il suo diritto di presenza durante il trattamento dei dati secondo gli articoli 10*d* capoverso 2 e 10*e* capoverso 1, durante la valutazione secondo l’articolo 10*g* e il diritto di presenza della rappresentanza legale secondo l’articolo 10*i* capoverso 1;
+- k. il diritto di esigere una decisione d’accertamento secondo l’articolo 25*a* della legge federale del 20 dicembre 1968[^67] sulla procedura amministrativa.
+
+<sup>3</sup> L’informazione di cui al capoverso 2 avviene per scritto e in una lingua che l’interessato comprende. Quest’ultimo conferma per scritto di aver ottenuto le informazioni di cui al capoverso 2.
+
+###### Art. 10i[^68] Diritto di presenza della rappresentanza legale e ricorso a interpreti (art. 102f segg. LAsi)
+
+<sup>1</sup> La rappresentanza legale può presenziare al trattamento dei dati personali. La SEM informa il prestatore di servizi o la rappresentanza legale in merito al previsto trattamento dei supporti elettronici di dati e a tutti gli appuntamenti.
+
+<sup>2</sup> Nell’ambito del trattamento dei dati personali la SEM si avvale, all’occorrenza, di un interprete.
+
+###### Art. 11[^69] Esperto in dattiloscopia (art. 102a<sup>ter</sup> LAsi)
 
 <sup>1</sup> La verifica dei risultati delle consultazioni Eurodac è affidata a un esperto in dattiloscopia dei Servizi AFIS DNA dell’Ufficio federale di polizia (fedpol).
 
@@ -254,7 +347,7 @@ I Servizi AFIS DNA devono parimenti esaminare le impronte digitali, se:
 - a. dopo la concessione della protezione internazionale a una persona da parte di uno Stato Dublino e dopo il corrispondente contrassegno dei dati in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per apposizione del contrassegno; oppure
 - b. al momento della cancellazione anticipata dei dati di una persona in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per cancellazione.
 
-###### Art. 11a[^58] Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
+###### Art. 11a[^70] Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
 
 <sup>1</sup> Chiunque fa valere il proprio diritto d’accesso, il proprio diritto di rettifica o il proprio diritto di cancellazione dei dati Eurodac deve fornire tutte le indicazioni necessarie alla propria identificazione, comprese le impronte digitali, e presentare una domanda scritta alla SEM.
 
@@ -270,23 +363,23 @@ I Servizi AFIS DNA devono parimenti esaminare le impronte digitali, se:
 
 <sup>7</sup> Le indicazioni necessarie per l’identificazione di cui al capoverso 1, comprese le impronte digitali, sono cancellate senza indugio dopo il trattamento della domanda.
 
-###### Art. 11b[^59] Responsabilità in relazione con la gestione di Eurodac
+###### Art. 11b[^71] Responsabilità in relazione con la gestione di Eurodac
 
-La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^60] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
+La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^72] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
 
-###### Art. 11c[^61] Vigilanza sul trattamento dei dati Eurodac
+###### Art. 11c[^73] Vigilanza sul trattamento dei dati Eurodac
 
 <sup>1</sup> Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della protezione dei dati; per quest’ultimo funge da referente nazionale.
 
-<sup>2</sup> L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del regolamento (UE) 603/2013[^62]. Gli incombono i compiti definiti in tali articoli.
+<sup>2</sup> L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del regolamento (UE) 603/2013[^74]. Gli incombono i compiti definiti in tali articoli.
 
-###### Art. 12[^63] Sicurezza dei dati
+###### Art. 12[^75] Sicurezza dei dati
 
 La sicurezza dei dati è retta:
 
-- a.[^64] dall’OPDa[^65];
-- b.[^66] dall’ordinanza dell’8 novembre 2023[^67]<sup></sup>sulla sicurezza delle informazioni;
-- c.[^68] *...*
+- a.[^76] dall’OPDa[^77];
+- b.[^78] dall’ordinanza dell’8 novembre 2023[^79]<sup></sup>sulla sicurezza delle informazioni;
+- c.[^80] *...*
 
 ###### Art. 13 Archiviazione
 
@@ -294,9 +387,13 @@ I dati che non sono più necessari vanno archiviati o distrutti. L’archiviazio
 
 ###### Art. 14 Statistica, pianificazione e ricerca
 
-<sup>1</sup> …[^69]
+<sup>1</sup> …[^81]
 
 <sup>2</sup> A scopo di ricerca o di pianificazione, la SEM può comunicare dati personali ad autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono essere anonimizzati nella misura in cui lo scopo del trattamento lo consenta. I risultati vanno pubblicati in modo tale che le persone interessate non possano essere determinate. L’ulteriore trasmissione di tali dati è lecita unicamente con il consenso della SEM.
+
+###### Art. 14a[^82] Conclusione di trattati internazionali legati all’Eurodac
+
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea che stabiliscono il contenuto delle statistiche mensili intersistemiche e sono stati emanati in virtù dell’articolo 12 paragrafo 3 del regolamento (UE) 2024/1358[^83], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^84] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 15 Entrata in vigore
 
@@ -308,7 +405,7 @@ Allegato 3
 
 # Modifica del diritto vigente
 
-…[^70]
+…[^85]
 
 Allegato 4
 
@@ -318,10 +415,10 @@ Allegato 4
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^71] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^72] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^73] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^74] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^86] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^87] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^88] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^89] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 Allegato 5
 
@@ -357,8 +454,6 @@ Unità organizzative:
 Fornitori di prestazioni articolo 102*f* capoverso 2 LAsi (TG): <br>Collaboratori esterni del fornitore di prestazioni di tutela giurisdizionale
 
 Consulenza per il ritorno articolo 93*a* capoverso 2 LAsi (CR): <br>Collaboratori esterni della consulenza per il ritorno
-
-- [tab]
 
 ## Catalogo dei dati MIDES
 
@@ -597,76 +692,91 @@ Allegato 6
 | N. SIMIC |
 
 [^1]: RS 142.31
-[^2]: Nuovo testo giusta il n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^3]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+[^2]: Nuovo testo giusta la cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^3]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
 [^4]: LF del 20 giu. 2003 sul sistema d’informazione per il settore degli stranieri e dell’asilo (RS 142.51).
 [^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^6]: RS 142.513
-[^7]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^8]: Abrogata dal n. I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
-[^9]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^10]: Abrogata dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
-[^11]: Nuova espr. giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2889).
-[^12]: La mod. giusta il n. I 6 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
+[^7]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^8]: Abrogata dalla cifra I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
+[^9]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^10]: Abrogata dalla cifra I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
+[^11]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2889).
+[^12]: La mod. giusta la cifra I n. 6 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
 [^13]: RS 142.281
-[^14]: Introdotta dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-[^15]: Introdotta dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^16]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^18]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^19]: Nuovo testo giusta l’all. 2 n. II 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^21]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^22]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
-[^23]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^14]: Introdotta dalla cifra I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+[^15]: Introdotta dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^16]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^19]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^21]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^22]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
+[^23]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
 [^24]: RS 142.312
 [^25]: RS 142.205
-[^26]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^27]: Nuovo testo giusta il n. I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^28]: Introdotto dal n. I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^29]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^30]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^31]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
-[^32]: Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
-[^33]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-[^34]: Nuovo testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^35]: Introdotto dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^36]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^37]: Introdotto dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^38]: Introdotta dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^39]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^40]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^41]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 72).
-[^42]: Introdotto dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^43]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^44]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^26]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^27]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^28]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^29]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^30]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^31]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
+[^32]: Introdotto dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+[^33]: Introdotto dalla cifra I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+[^34]: Nuovo testo giusta la cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^35]: Introdotto dalla cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^36]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^37]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^38]: Introdotta dalla cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^39]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^40]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^41]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 72).
+[^42]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^43]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^44]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
 [^45]: RS 0.142.30
-[^46]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^46]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
 [^47]: RS 142.513
-[^48]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^48]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
 [^49]: RS 142.51
-[^50]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta l’all. 2 n. II 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^50]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^51]: RS 235.11
-[^52]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^52]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^53]: Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
 [^54]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014, GU L 39 dell’8.2.2014, pag. 1.
 [^55]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
 [^56]: Abrogati dall’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-[^57]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^58]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^59]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^60]: RS 170.32
-[^61]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^62]: Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento (UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 1.
-[^63]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^64]: Nuovo testo giusta l’all. 2 n. II 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^65]: RS 235.11
-[^66]: Nuovo testo giusta l’all. 2 n. II 4 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^67]: RS 128.1
-[^68]: Abrogata dall’all. n. 3 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^69]: Abrogato dell’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-[^70]: Le mod. possono essere consultate alla RU 1999 2351.
-[^71]: RS 0.142.392.68
-[^72]: RS 0.362.32
-[^73]: RS 0.142.393.141
-[^74]: RS 0.142.395.141
+[^57]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^58]: RS 235.1
+[^59]: RS 311.0
+[^60]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^61]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^62]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^63]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^64]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^65]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^66]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^67]: RS 172.021
+[^68]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^69]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^70]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+[^71]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+[^72]: RS 170.32
+[^73]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+[^74]: Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento (UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 1.
+[^75]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^76]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^77]: RS 235.11
+[^78]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^79]: RS 128.1
+[^80]: Abrogata dall’all. n. 3 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^81]: Abrogato dell’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+[^82]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 165).
+[^83]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 o del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, versione della GU L, 2024/1358, 22.5.2024.
+[^84]: RS 172.010
+[^85]: Le mod. possono essere consultate alla RU 1999 2351.
+[^86]: RS 0.142.392.68
+[^87]: RS 0.362.32
+[^88]: RS 0.142.393.141
+[^89]: RS 0.142.395.141
