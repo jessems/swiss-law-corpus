@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/3843/show_as_json"
+version: "2025-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/4246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütung von Mandaten an unselbständig Erwerbende
 
-Vom 12.03.2013 (Stand 01.01.2024)
+Vom 12.03.2013 (Stand 01.04.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -258,9 +258,12 @@ beschliesst:
 
 ###### § 31 \* …
 
-###### § 32 Trainingsprogramm gegen häusliche Gewalt
+###### § 32 Lernprogramm gegen häusliche Gewalt und sexualisierte Gewalt \*
 
-<sup>1</sup> Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit CHF 310.– pro Kurs vergütet. \*
+<sup>1</sup> Die Durchführung eines Kurses wird wie folgt vergütet: \*
+
+- a. \* Gruppenkurse mit CHF 310.–;
+- b. \* Einzelkurse mit CHF 232.50.
 
 <sup>2</sup> Die Vorbereitung von Kursen, Intervisionen und Supervisionen wird mit CHF 62.– pro Stunde vergütet. \*
 
@@ -320,6 +323,10 @@ GS 38.0081
 | 19.12.2023 | 01.01.2024 | § 32 Abs. 1 | geändert | GS 2023.104 |
 | 19.12.2023 | 01.01.2024 | § 32 Abs. 2 | geändert | GS 2023.104 |
 | 19.12.2023 | 01.01.2024 | § 32 Abs. 3 | geändert | GS 2023.104 |
+| 18.02.2025 | 01.04.2025 | § 32 | Titel geändert | GS 2025.009 |
+| 18.02.2025 | 01.04.2025 | § 32 Abs. 1 | geändert | GS 2025.009 |
+| 18.02.2025 | 01.04.2025 | § 32 Abs. 1, Bst. a. | eingefügt | GS 2025.009 |
+| 18.02.2025 | 01.04.2025 | § 32 Abs. 1, Bst. b. | eingefügt | GS 2025.009 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -348,7 +355,11 @@ GS 38.0081
 | § 30 Abs. 1, Bst. j., 2. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. k., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 31 | 19.12.2023 | 01.01.2024 | aufgehoben | GS 2023.104 |
+| § 32 | 18.02.2025 | 01.04.2025 | Titel geändert | GS 2025.009 |
 | § 32 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | GS 2023.104 |
+| § 32 Abs. 1 | 18.02.2025 | 01.04.2025 | geändert | GS 2025.009 |
+| § 32 Abs. 1, Bst. a. | 18.02.2025 | 01.04.2025 | eingefügt | GS 2025.009 |
+| § 32 Abs. 1, Bst. b. | 18.02.2025 | 01.04.2025 | eingefügt | GS 2025.009 |
 | § 32 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | GS 2023.104 |
 | § 32 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | GS 2023.104 |
 | § 32a | 03.12.2013 | 01.01.2014 | eingefügt | wg. GS 38.318 |
