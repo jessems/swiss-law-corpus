@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238880/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Januar 2024)
+vom 24. September 2002 (Stand 1. April 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -78,6 +78,42 @@ Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling
 
 Die Personalorganisationen sind gemäss § 61 des Personalgesetzes in das Personalcontrolling einzubeziehen.
 
+§ 2a *
+
+Pilotversuche
+Der Regierungsrat kann einem Departement auf Gesuch hin Pilotversuche ermöglichen, um Entscheidungsgrundlagen für die Weiterentwicklung der Arbeitsbedingungen
+in der kantonalen Verwaltung und in den kantonalen Bildungsinstitutionen zu schaffen.
+Das gesuchstellende Departement hat dazu eine Stellungnahme der Dienststelle Personal
+einzuholen.
+1
+
+2
+
+Der Regierungsrat regelt den Zweck des jeweiligen Pilotversuchs, den Kreis, die Rechte und die Pflichten der Teilnehmerinnen und Teilnehmer sowie die Abweichungen vom
+Personalrecht, wobei die gesetzlichen Ansprüche der Angestellten nicht eingeschränkt
+werden dürfen.
+3
+
+Er kann die Teilnahme eines bestimmten Kreises von Angestellten an einem Pilotversuch für obligatorisch erklären. Dabei müssen die folgenden beiden Voraussetzungen erfüllt sein:
+a.
+Ein Versuch auf Basis einer freiwilligen Teilnahme ist nicht geeignet.
+b.
+Von den Ansprüchen der Angestellten aus dem öffentlich-rechtlichen Arbeitsverhältnis wird nicht abgewichen.
+4
+Die Dauer des Pilotversuchs beträgt in der Regel ein Jahr. Ausnahmsweise kann die
+Dauer auf höchstens drei Jahre erhöht werden, wenn dies für eine aussagekräftige Auswertung der Ergebnisse des Pilotversuchs und die Umsetzung erforderlich ist.
+
+3
+
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde in den §§ 2, 11, 21, 27, 52, 53, 55–61c, 65, 70 und 77 die Bezeichnung
+«Personalamt» durch «Dienststelle Personal» ersetzt.
+
+Nr. 52
+
+3
+
 2 Arbeitsverhältnis
 2.1 Begründung der Anstellung
 § 3
@@ -103,30 +139,20 @@ c.
 der Arbeitsraum durch die Angestellte oder den Angestellten zur Verfügung gestellt werden muss,
 d.
 ein besonderer Arbeitsplatz gemäss § 62 des Personalgesetzes besetzt wird,
+e. * die Besoldung ganz oder teilweise aus Drittmitteln finanziert wird,
+f. * das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam getragen wird oder
+g. * Angestellte das 65. Altersjahr erfüllt haben.
+2
+Wird im Vertrag vom Personalgesetz im Rahmen von § 8 Absatz 2 des Personalgesetzes abgewichen, sind die zwingenden Vorschriften des Obligationenrechts einzuhalten.
 1
 
 3
 
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurde in den §§ 2, 11, 21, 27, 52, 53, 55–61c, 65, 70 und 77 die Bezeichnung
-«Personalamt» durch «Dienststelle Personal» ersetzt.
+Der Vertrag bedarf zu seiner Gültigkeit der Schriftform.
+
+4
 
 Nr. 52
-
-3
-
-e. *
-f. *
-
-die Besoldung ganz oder teilweise aus Drittmitteln finanziert wird,
-das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam getragen wird oder
-g. * Angestellte das 65. Altersjahr erfüllt haben.
-2
-Wird im Vertrag vom Personalgesetz im Rahmen von § 8 Absatz 2 des Personalgesetzes abgewichen, sind die zwingenden Vorschriften des Obligationenrechts einzuhalten.
-3
-
-Der Vertrag bedarf zu seiner Gültigkeit der Schriftform.
 
 2.2 Dienstverhältnisse für besondere Funktionen
 § 5*
@@ -165,14 +191,6 @@ der sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts
 hinaus verlängert, wird ein befristetes Arbeitsverhältnis gemäss Personalgesetz begründet. Es besteht kein Anspruch auf Dienstaltersgeschenke.
 1
 
-4
-
-SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-4
-
-Nr. 52
-
 § 7
 
 Praktikantinnen und Praktikanten
@@ -182,6 +200,14 @@ beträgt sechs Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankh
 und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Die Beendigungsfristen des Arbeitsverhältnisses richten sich nach den
 Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke. *
 1
+
+4
+
+SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 52
+
+5
 
 § 8
 
@@ -222,10 +248,6 @@ Assistentinnen und Assistenten an den Hochschulen werden befristet in einem beid
 einer Funktionsänderung für maximal fünf Jahre verlängert werden.
 1
 
-Nr. 52
-
-5
-
 § 9a *
 
 Befristete Anstellungen an Schulen der Tertiär- und Quartärstufe
@@ -238,6 +260,10 @@ Tertiär- und Quartärstufe ist § 9 Absatz 2 des Personalgesetzes nicht anwendb
 Rechtsnatur der Anstellung
 Die Dienstverhältnisse für besondere Funktionen sind öffentlich-rechtlicher Natur. Soweit keine besonderen Vorschriften bestehen, sind die Bestimmungen des Personalgesetzes und seiner Verordnungen sinngemäss anwendbar.
 1
+
+6
+
+Nr. 52
 
 3 Arbeitszeit
 § 11
@@ -283,10 +309,6 @@ Die zuständige Behörde bestimmt die Arbeitszeitmodelle ihrer Angestellten. Sie
 nach den Vorgaben der Dienststelle Personal ein Arbeitszeitreglement.
 1
 
-6
-
-Nr. 52
-
 § 11b * Gleitzeit und Jahresarbeitszeit
 1
 
@@ -305,9 +327,14 @@ a.
 aus betrieblichen Gründen an feste Arbeitszeiten gebunden ist und der Dienstbetrieb nicht anders sichergestellt werden kann,
 b.
 aus betrieblichen Gründen an Schichtarbeit oder Dienstpläne gebunden ist,
-c.
-aufgrund ihres Leistungsauftrags darauf angewiesen ist.
 1
+
+Nr. 52
+c.
+
+7
+
+aufgrund ihres Leistungsauftrags darauf angewiesen ist.
 
 § 11d * Vertrauensarbeitszeit
 1
@@ -345,14 +372,6 @@ leisten. Vorbehalten bleibt § 11c. *
 Die Angestellten, die ihre Arbeitszeit frei wählen, haben keinen Anspruch auf eine
 Vergütung gemäss § 18 der Besoldungsverordnung für das Staatspersonal.
 
-5
-
-SRL Nr. 73
-
-Nr. 52
-
-7
-
 § 14
 
 Arbeitszeitsaldo
@@ -368,6 +387,14 @@ vergütet werden. In begründeten Fällen kann die zuständige Behörde Ausnahme
 
 Der negative Arbeitszeitsaldo darf am Ende einer Periode 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten
 Urlaub bewilligen. *
+
+5
+
+SRL Nr. 73
+
+8
+
+Nr. 52
 
 § 15
 
@@ -408,10 +435,6 @@ unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
 Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inkl. Kompensationstagen), wird pro Tag maximal die Soll-Arbeitszeit angerechnet. *
 
-8
-
-Nr. 52
-
 § 17
 
 Überstunden
@@ -424,6 +447,11 @@ Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in
 
 Überstunden sind durch Freizeit im gleichen Ausmass zuzüglich eines Zuschlags von
 15 Minuten pro Überstunde auszugleichen, sobald dies betrieblich möglich ist.
+
+Nr. 52
+
+9
+
 3
 
 Ist ein Ausgleich durch Freizeit innerhalb eines Jahres aus betrieblichen Gründen nicht
@@ -473,9 +501,9 @@ dazu. *
 
 Die Organisation und die Kontrolle der Arbeitszeiterfassung werden von der zuständigen Behörde festgelegt. *
 
-Nr. 52
+10
 
-9
+Nr. 52
 
 4 Arbeitsverhinderung
 4.1 Arbeitsverhinderung wegen Arbeitsunfähigkeit
@@ -530,9 +558,9 @@ verlangen oder die vom Gemeinwesen bezeichnete Vertrauensärztin oder den Vertra
 
 Die Kosten für die Untersuchung werden vom Gemeinwesen getragen.
 
-10
-
 Nr. 52
+
+11
 
 § 23
 
@@ -586,9 +614,9 @@ Die zuständige Behörde kann die Frist nach Ablauf von 730 Tagen verlängern, w
 vertrauensärztlich festgestellt wird, dass die volle Arbeitsfähigkeit in der bisherigen
 Funktion in absehbarer Zeit wiedererlangt wird.
 
-Nr. 52
+12
 
-11
+Nr. 52
 
 § 26
 
@@ -642,9 +670,9 @@ i.
 Rapporte, Kurse und Übungen im Rahmen der Gesamtverteidigung.
 1
 
-12
-
 Nr. 52
+
+13
 
 § 30
 
@@ -707,9 +735,9 @@ einen Teil ihres Erwerbseinkommens, haben sie einen anteilsmässigen Anspruch au
 Erwerbsersatz.
 1
 
-Nr. 52
+14
 
-13
+Nr. 52
 
 2
 
@@ -771,9 +799,9 @@ Die Angestellten müssen ihre Ferien im laufenden Kalenderjahr beziehen.
 
 Ein Ferienbezug muss in der Regel mindestens eine Woche dauern. In der Regel können höchstens fünf Ferientage tage- oder halbtageweise bezogen werden.
 
-14
-
 Nr. 52
+
+15
 
 3
 
@@ -833,9 +861,9 @@ Bei besoldetem Urlaub bleibt der Besoldungsanspruch der Angestellten während de
 Urlaubs bestehen. Er wird für Angestellte mit unregelmässiger Teilzeitarbeit aufgrund
 der durchschnittlichen Besoldung während der letzten zwölf Monate berechnet.
 
-Nr. 52
+16
 
-15
+Nr. 52
 
 3
 
@@ -874,7 +902,8 @@ pro Ereignis, maximal 10 Arbeitstage pro Kalenderjahr
 f.
 Mitarbeit in Personalorganisationen: bei offiziellen Anlässen und Sitzungen Teilnahme
 3
-Der Anspruch gemäss Absatz 1 berechnet sich nach dem jeweiligen Beschäftigungsgrad.
+Der besoldete Urlaub gemäss Absatz 2 ist unabhängig vom Beschäftigungsgrad zu
+gewähren. *
 1
 
 § 42
@@ -902,9 +931,9 @@ Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der ode
 Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der
 Regel höchstens für zwölf Wochen ausgerichtet. *
 
-16
-
 Nr. 52
+
+17
 
 3
 
@@ -958,7 +987,10 @@ Arbeitsunfähigkeit, so sind die §§ 20 ff. anzuwenden.
 SR 834.1
 SR 834.1
 
+18
+
 Nr. 52
+
 5
 
 Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
@@ -970,8 +1002,6 @@ Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
 7
 
 …*
-
-17
 
 8
 
@@ -1026,9 +1056,9 @@ auf einen besoldeten Adoptionsurlaub von zehn Arbeitstagen. *
 
 SR 834.1
 
-18
-
 Nr. 52
+
+19
 
 2
 
@@ -1074,9 +1104,9 @@ zugesprochenen Entschädigung gemäss Erwerbsersatzgesetz10 § 33 dieser Verordn
 SR 834.1
 SR 834.1
 
-Nr. 52
+20
 
-19
+Nr. 52
 
 8 Nebenbeschäftigung
 § 47
@@ -1136,9 +1166,9 @@ pro Kalenderjahr, welcher in der Regel teilweise oder ganz besoldet ist.
 
 Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
 
-20
-
 Nr. 52
+
+21
 
 3
 
@@ -1174,9 +1204,9 @@ Für die Entbindung von der Geheimhaltungspflicht nach Beendigung des Arbeitsver
 
 SRL Nr. 30
 
-Nr. 52
+22
 
-21
+Nr. 52
 
 10 Schutz der Persönlichkeit
 § 51
@@ -1219,9 +1249,9 @@ Departementssekretär oder der Departementssekretärin des Bildungs- und Kulturd
 
 SR 822.11
 
-22
-
 Nr. 52
+
+23
 
 3
 
@@ -1278,9 +1308,9 @@ i.
 die Organisation und Durchführung der beruflichen Aus- und Weiterbildung,
 1
 
-Nr. 52
+24
 
-23
+Nr. 52
 
 j.
 die Unterstützung und Begleitung der Beurteilungs- und Fördergespräche,
@@ -1335,18 +1365,15 @@ Wahl, einschliesslich Festlegung der wesentlichen Bestandteile des Arbeitsverhä
 b.
 Beendigung eines Arbeitsverhältnisses durch Entscheid sowie Umgestaltung eines
 Arbeitsverhältnisses, sofern diese nicht in beidseitigem Einvernehmen erfolgen,
-c.
-Verpflichtung zu einem bestimmten Wohnsitz,
+c. * mobil-flexibles Arbeiten im Ausland,
 d.
 besoldeter Urlaub ohne Rechtsanspruch von mehr als zehn Arbeitstagen,
-e.
-Lohnfestlegung infolge einer Funktionsänderung,
-f.
-unbesoldeter Urlaub von mehr als 30 Kalendertagen.
-
-24
+e. * Lohnfestlegung infolge einer Funktionsänderung.
+f. * …
 
 Nr. 52
+
+25
 
 2
 
@@ -1357,10 +1384,15 @@ Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abwei
 Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlichrechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
 
 § 60
-1
 
 Lehrverhältnisse
-Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
+Die Zuständigkeit für den Abschluss der Lehrverträge mit den Auszubildenden richtet
+sich nach § 66 des Personalgesetzes. *
+1
+
+2
+
+Die Fachstelle Berufsbildung der Dienststelle Personal unterstützt die ausbildenden Organisationseinheiten. *
 
 § 61
 1
@@ -1408,18 +1440,21 @@ i.
 Beizug von Dritten,
 j.
 Archivierung.
-3
-Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen
-sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht
-einhält oder die Geschäftstätigkeit einstellt.
+
 13
 
 SRL Nr. 39
 
-Nr. 52
-4
+26
 
-25
+Nr. 52
+
+3
+
+Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen
+sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht
+einhält oder die Geschäftstätigkeit einstellt.
+4
 
 Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
@@ -1466,20 +1501,20 @@ Allfällige Stellungnahmen werden der Beurteilung beigefügt.
 In der Regel vereinbart die vorgesetzte Person mit den Angestellten gestützt auf die
 Beurteilung die Jahresziele für das folgende Jahr.
 
+14
+
+SRL Nr. 38
+
+Nr. 52
+
+27
+
 § 63
 
 Weiterleitung und Verwendung der Beurteilung
 Die vorgesetzte Person teilt der zuständigen Behörde den Beurteilungswert mit. Die
 zuständige Behörde kann Einsicht in die Unterlagen der Beurteilung nehmen.
 1
-
-14
-
-SRL Nr. 38
-
-26
-
-Nr. 52
 
 2
 
@@ -1528,9 +1563,9 @@ Wahl, die Beendigung und die Umgestaltung der Arbeitsverhältnisse der Angestell
 der Funktionsgruppe Ia zuständig. *
 1
 
-Nr. 52
+28
 
-27
+Nr. 52
 
 2
 
@@ -1579,9 +1614,9 @@ angerufen werden.
 SRL Nr. 36
 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-28
-
 Nr. 52
+
+29
 
 § 69
 
@@ -1650,14 +1685,13 @@ den Ort und die Zeit der Verhandlung,
 b.
 die Zusammensetzung der Schlichtungsstelle,
 
-Nr. 52
+30
 c.
 d.
 e.
 f.
 
-29
-
+Nr. 52
 die Anwesenheit der Parteien und ihrer Vertretungen,
 die Begehren der Parteien,
 das Ergebnis der Schlichtungsverhandlung,
@@ -1704,9 +1738,9 @@ a.
 § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
 1
 
-30
-
 Nr. 52
+
+31
 
 abis. * § 11a Arbeitszeitmodelle,
 ater. * § 11b Gleitzeit und Jahresarbeitszeit,
@@ -1766,9 +1800,9 @@ Volksschulen darf diese angeordnete Anwesenheit 10 Prozent der Soll-Arbeitszeit 
 werden. Die Schulleitung gibt die vorgegebenen Arbeitszeiten mit Anwesenheitspflicht
 frühzeitig bekannt. *
 
-Nr. 52
+32
 
-31
+Nr. 52
 
 3
 
@@ -1826,9 +1860,9 @@ Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienstst
 
 SRL Nr. 74
 
-32
-
 Nr. 52
+
+33
 
 4
 
@@ -1890,9 +1924,9 @@ Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrpers
 
 SRL Nr. 74
 
-Nr. 52
+34
 
-33
+Nr. 52
 
 2
 
@@ -1942,9 +1976,9 @@ Arbeitsverhältnis vom 5. Mai 200019.
 
 SRL Nr. 854a
 
-34
-
 Nr. 52
+
+35
 
 17 Schlussbestimmungen
 § 85
@@ -1999,15 +2033,16 @@ am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bilde
 86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden
 Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
 
-Nr. 52
+36
 
-35
+Nr. 52
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Ingress
 Ingress
+§ 2a
 § 4 Abs. 1, e.
 § 4 Abs. 1, f.
 § 4 Abs. 1, g.
@@ -2064,12 +2099,12 @@ Ingress
 § 34 Abs. 1, Tabelle, "ab
 60" / "Ferienanspruch:"
 § 38 Abs. 1
-§ 38 Abs. 2
 
 Beschlussdatum
 24.09.2002
 22.11.2011
 23.08.2021
+18.03.2025
 05.07.2016
 05.07.2016
 05.07.2016
@@ -2123,6 +2158,7 @@ Inkrafttreten
 01.01.2003
 01.01.2012
 01.09.2021
+01.04.2025
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2176,6 +2212,7 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2229,6 +2266,7 @@ Fundstelle G
 G 2002 342
 G 2011 316
 G 2021-055
+G 2025-027
 G 2016 118
 G 2016 118
 G 2016 118
@@ -2303,24 +2341,22 @@ geändert
 G 2017-010
 
 18.09.2018
-18.09.2018
 
-01.01.2019
 01.01.2019
 
 geändert
-geändert
 
 G 2018-054
-G 2018-054
 
-36
+Nr. 52
 Element
+§ 38 Abs. 2
 § 41 Abs. 1, a.
 § 41 Abs. 1, a.
 § 41 Abs. 2, a.
 § 41 Abs. 2, a.
 § 41 Abs. 2, e.
+§ 41 Abs. 3
 § 42 Abs. 2
 § 43 Abs. 2
 § 43 Abs. 5
@@ -2354,6 +2390,11 @@ Titel 9
 § 53 Abs. 2bis
 § 53 Abs. 3
 § 53 Abs. 4
+§ 59 Abs. 1, c.
+§ 59 Abs. 1, e.
+§ 59 Abs. 1, f.
+§ 60 Abs. 1
+§ 60 Abs. 2
 § 61 Abs. 1
 § 61a
 § 61b
@@ -2374,21 +2415,16 @@ Titel 16.1
 § 75 Abs. 1
 § 75 Abs. 1, a.
 § 75 Abs. 1, b.
-§ 75 Abs. 1, c.
-§ 75 Abs. 2
-§ 75 Abs. 2, abis.
-§ 75 Abs. 2, ater.
-§ 75 Abs. 2, b.
-§ 75 Abs. 2, bbis.
-§ 75 Abs. 2, i.
 
-Nr. 52
+37
 Beschlussdatum
+18.09.2018
 01.12.2006
 12.04.2022
 01.12.2006
 12.04.2022
 24.11.2020
+18.03.2025
 07.04.2020
 07.04.2020
 07.04.2020
@@ -2422,6 +2458,11 @@ Beschlussdatum
 13.12.2022
 13.12.2022
 13.12.2022
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
 10.06.2008
 18.05.2004
 18.05.2004
@@ -2442,20 +2483,15 @@ Beschlussdatum
 15.01.2019
 15.01.2019
 15.01.2019
-15.01.2019
-15.01.2019
-18.09.2018
-18.09.2018
-18.09.2018
-18.09.2018
-18.09.2018
 
 Inkrafttreten
+01.01.2019
 01.01.2007
 01.07.2022
 01.01.2007
 01.07.2022
 01.01.2021
+01.04.2025
 01.07.2020
 01.07.2020
 01.07.2020
@@ -2489,6 +2525,11 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
 01.08.2008
 01.07.2004
 01.07.2004
@@ -2509,15 +2550,10 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2556,6 +2592,11 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -2576,20 +2617,15 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
 
 Fundstelle G
+G 2018-054
 G 2006 377
 G 2022-024
 G 2006 377
 G 2022-024
 G 2020-093
+G 2025-027
 G 2020-031
 G 2020-031
 G 2020-031
@@ -2623,6 +2659,11 @@ G 2022-083
 G 2022-083
 G 2022-083
 G 2022-083
+G 2025-027
+G 2025-027
+G 2025-027
+G 2025-027
+G 2025-027
 G 2008 225
 G 2004 318
 G 2004 318
@@ -2643,19 +2684,19 @@ G 2006 91
 G 2019-003
 G 2019-003
 G 2019-003
-G 2019-003
-G 2019-003
-G 2018-054
-G 2018-054
-G 2018-054
-G 2018-054
-G 2018-054
+
+38
 
 Nr. 52
 
-37
-
 Element
+§ 75 Abs. 1, c.
+§ 75 Abs. 2
+§ 75 Abs. 2, abis.
+§ 75 Abs. 2, ater.
+§ 75 Abs. 2, b.
+§ 75 Abs. 2, bbis.
+§ 75 Abs. 2, i.
 § 75 Abs. 3
 § 76
 § 77 Abs. 2
@@ -2688,6 +2729,13 @@ Anhang 1
 
 Beschlussdatum
 15.01.2019
+15.01.2019
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+15.01.2019
 10.06.2008
 05.03.2013
 17.06.2005
@@ -2719,6 +2767,13 @@ Beschlussdatum
 
 Inkrafttreten
 01.08.2019
+01.08.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.08.2019
 01.08.2008
 01.04.2013
 01.08.2006
@@ -2749,6 +2804,13 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2829,6 +2891,13 @@ Inhalt geändert
 
 Fundstelle G
 G 2019-003
+G 2019-003
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2019-003
 G 2008 225
 G 2013 57
 G 2005 148
@@ -2869,9 +2938,9 @@ G 2020-017
 G 2020-077
 G 2022-020
 
-38
-
 Nr. 52
+
+39
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2983,8 +3052,8 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.01.2017
 01.08.2016
+01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -3184,9 +3253,9 @@ G 2017-010
 G 2017-010
 G 2017-010
 
-Nr. 52
+40
 
-39
+Nr. 52
 
 Beschlussdatum
 17.01.2017
@@ -3523,9 +3592,9 @@ G 2020-011
 G 2020-011
 G 2020-011
 
-40
-
 Nr. 52
+
+41
 
 Beschlussdatum
 10.03.2020
@@ -3593,6 +3662,13 @@ Inhalt geändert
 12.03.2024
 12.03.2024
 12.03.2024
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
 
 01.01.2021
 01.01.2022
@@ -3628,6 +3704,13 @@ Inhalt geändert
 01.01.2024
 01.01.2024
 01.01.2024
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
+01.04.2025
 
 § 83a Abs. 2
 Anhang 2
@@ -3663,6 +3746,13 @@ Anhang 1
 § 44 Abs. 1ter
 § 45 Abs. 1
 § 45b
+§ 2a
+§ 41 Abs. 3
+§ 59 Abs. 1, c.
+§ 59 Abs. 1, e.
+§ 59 Abs. 1, f.
+§ 60 Abs. 1
+§ 60 Abs. 2
 
 geändert
 Inhalt geändert
@@ -3696,6 +3786,13 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 
@@ -3740,6 +3837,13 @@ G 2022-083
 G 2024-006
 G 2024-006
 G 2024-006
+G 2025-027
+G 2025-027
+G 2025-027
+G 2025-027
+G 2025-027
+G 2025-027
+G 2025-027
 
 Nr. 52-A1
 
