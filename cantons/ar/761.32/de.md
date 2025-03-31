@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.32"
 title: "Gebührentarif zum EG SVG"
 lang: "de"
-version: "2017-06-20"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.32/versions/1186/show_as_json"
+version: "2025-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.32/versions/1563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif<br>zum EG SVG
 
-vom 12.04.2016 (Stand 20.06.2017)
+vom 12.04.2016 (Stand 01.04.2025)
 
 Der Regierungsrat von Appenzell Ausserrhoden
 
@@ -204,6 +204,7 @@ Motoreinachsern mit Anhängern werden folgende Gebühren erhoben:
   -  Zusatztheorie
   -  CZV-Theorie
   -  Einzelprüfung
+  -  CZV E-Prüfung, je Teilprüfung
 - b) Praktische Führerprüfungen
   -  Kategorien A1, A
   -  Kategorien B, B1, BE, C1, C1E, DE, D1, D1E, F
@@ -221,7 +222,7 @@ Motoreinachsern mit Anhängern werden folgende Gebühren erhoben:
 
 ###### Art. 11 Weitere Gebühren
 
-<sup>1</sup> Die Gebühren gemäss Art. 2 bis Art. 12 werden auch erhoben bei:
+<sup>1</sup> Die Gebühren gemäss Art. 2 bis Art. 10 werden auch erhoben bei: \*
 
 - a) Nachprüfungen von Führern und Fahrzeugen infolge ungenügenden Prüfungsbefundes bis zu 100% der Gebühren
 - b) Nichterscheinen oder Abmeldung später als 5 Arbeitstage vor der Führer- oder Fahrzeugprüfung
@@ -260,6 +261,8 @@ Motoreinachsern mit Anhängern werden folgende Gebühren erhoben:
   -  Abgabe Schilderpaar
   -  Übertragung auf neuen Halter
   -  Sammelübertragung mehrerer Kontrollschilder
+
+<sup>2</sup> Die Übertragungsgebühren nach Abs. 1 lit. d Ziff. 3 und 4 entfallen, wenn die Kontrollschilder nach dem Tod der Halterin oder des Halters auf den überlebenden Ehegatten oder den eingetragenen Partner übertragen werden. \*
 
 ###### Art. 13 Bewilligungen
 
@@ -325,12 +328,19 @@ Lf. Nr. / Abl. 1303 / 2016, S. 492
 | 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 2. | geändert | 1338 / 2017, S. 788 |
 | 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 3. | eingefügt | 1338 / 2017, S. 788 |
 | 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 4. | eingefügt | 1338 / 2017, S. 788 |
+| 18.03.2025 | 01.04.2025 | Art. 10 Abs. 1, a), 5. | eingefügt | 1520 / 21.03.2025 |
+| 18.03.2025 | 01.04.2025 | Art. 10 Abs. 1, b), 1. | geändert | 1520 / 21.03.2025 |
+| 18.03.2025 | 01.04.2025 | Art. 11 Abs. 1 | geändert | 1520 / 21.03.2025 |
+| 18.03.2025 | 01.04.2025 | Art. 12 Abs. 2 | eingefügt | 1520 / 21.03.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 12.04.2016 | 01.06.2016 | Erstfassung | 1303 / 2016, S. 492 |
+| Art. 10 Abs. 1, a), 5. | 18.03.2025 | 01.04.2025 | eingefügt | 1520 / 21.03.2025 |
+| Art. 10 Abs. 1, b), 1. | 18.03.2025 | 01.04.2025 | geändert | 1520 / 21.03.2025 |
+| Art. 11 Abs. 1 | 18.03.2025 | 01.04.2025 | geändert | 1520 / 21.03.2025 |
 | Art. 12 Abs. 1, d) | 17.05.2016 | 01.06.2016 | geändert | 1306 / 2016, S. 653 |
 | Art. 12 Abs. 1, d) | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
 | Art. 12 Abs. 1, d), 1. | 17.05.2016 | 01.06.2016 | geändert | 1306 / 2016, S. 653 |
@@ -339,6 +349,7 @@ Lf. Nr. / Abl. 1303 / 2016, S. 492
 | Art. 12 Abs. 1, d), 2. | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
 | Art. 12 Abs. 1, d), 3. | 20.06.2017 | 20.06.2017 | eingefügt | 1338 / 2017, S. 788 |
 | Art. 12 Abs. 1, d), 4. | 20.06.2017 | 20.06.2017 | eingefügt | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 2 | 18.03.2025 | 01.04.2025 | eingefügt | 1520 / 21.03.2025 |
 
 [^1]: EG SVG (bGS 761.11)
 [^2]: SR 741.31
