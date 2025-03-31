@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/594"
 title: "Verordnung des EFD vom 15. Oktober 2024 über den Einbezug von Tankkarten-Anbietern in die Erhebung der Schwerverkehrsabgabe (Tankkarten-Anbieter-Verordnung EFD)"
 lang: "de"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/594/20241201/de/xml/fedlex-data-admin-ch-eli-cc-2024-594-20241201-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/594/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2024-594-20250401-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EFD <br>über den Einbezug von Tankkarten-Anbietern in die Erhebu
 
 (Tankkarten-Anbieter-Verordnung EFD)
 
-vom 15. Oktober 2024 (Stand am 1. Dezember 2024)
+vom 15. Oktober 2024 (Stand am 1. April 2025)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -162,8 +162,8 @@ Anhang
 
 (Art. 2 Abs. 2)
 
-# Technische und betriebliche Vorgaben für Tankkarten-Anbieter[^3]
+# Technische und betriebliche Vorgaben für Tankkarten-Anbieter<sup>[^3]</sup>
 
 [^1]: SR 641.811
 [^2]: [AS 2020 473; 2021 589; 2024 454]
-[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/594 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2025/131 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
