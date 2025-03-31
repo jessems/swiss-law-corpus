@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)"
 short: "VTS"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20250301-de-xml.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20250401-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die technischen Anforderungen <br>an Strassenfahrzeuge
 
 (VTS)
 
-vom 19. Juni 1995 (Stand am 1. März 2025)
+vom 19. Juni 1995 (Stand am 1. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -142,16 +142,7 @@ Wird bei einem bereits in Verkehr stehenden Fahrzeug eine elektrische Antriebsei
 - a. bei der Prüfung der elektrischen Sicherheit des Einbaus der Komponenten und bei der Prüfung der elektromagnetischen Verträglichkeit (Art. 80 Abs. 3) durch die anerkannten Prüfstellen (Art. 17 TGV[^61]) von den in den massgebenden UNECE-Reglementen vorgeschriebenen Prüfverfahren abgewichen werden, wenn bei der Prüfung auf ein gleichwertiges Schutzniveau abgestellt wird;
 - b. die Prüfung der elektrischen Sicherheit des Einbaus der Komponenten nach den Anforderungen des UNECE-Reglements Nr. 100, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 01, erfolgen, sofern die Prüfung der Festigkeit des Einbaus der Batterien sinngemäss nach Anhang 5 des UNECE-Reglements Nr. 115, abweichend von Artikel 3*a* Absatz 1 in der ursprünglichen Fassung, Ergänzung 5, erfolgt, wobei für die ohne Schaden zu absorbierenden Verzögerungswerte auf Ziffer 17.4.6 des UNECE-Reglements Nr. 67, abweichend von Artikel 3*a* Absatz 1 in der Fassung der Änderungsserie 01, Ergänzung 10, abgestellt wird.[^62]
 
-###### Art. 5 Verbindlicherklärung internationaler Vorschriften durch das UVEK
-
-<sup>1</sup>
-
-Das UVEK wird ermächtigt:
-
-- a.[^63] Änderungen technischer Einzelheiten der in Anhang 2 aufgeführten internationalen Vorschriften nachzuführen;
-- b. neue internationale Bau- und Ausrüstungsvorschriften, die technische Einzelheiten von untergeordneter Bedeutung betreffen, in der Schweiz verbindlich zu erklären.
-
-<sup>2</sup> Die mitinteressierten Behörden sind anzuhören. Bei Meinungsverschiedenheiten zwischen Bundesbehörden entscheidet der Bundesrat.
+###### Art. 5[^63]
 
 ## 2. Titel: Fahrzeugeinteilung
 
@@ -677,7 +668,7 @@ Es gelten folgende Prüfungsintervalle:
   - 4. Fahrzeuge zum Transport gefährlicher Güter, für die gemäss SDR[^169] eine jährliche Nachprüfung erforderlich ist,
   - 5.[^170] führerlose Fahrzeuge;
 - a<sup>bis</sup>.[^171]
-  erstmals zwei Jahre nach der ersten Inve,kehrsetzung, anschliessend nach zwei Jahren, dann jährlich:
+  erstmals zwei Jahre nach der ersten Inverkehrsetzung, anschliessend nach zwei Jahren, dann jährlich:
   - 1. Lastwagen mit einer Höchstgeschwindigkeit von mehr als 45 km/h,
   - 2. Sattelschlepper mit einem Gesamtgewicht über 3,50 t und einer Höchstgeschwindigkeit von mehr als 45 km/h,
   - 3. Sachentransportanhänger mit einem Gesamtgewicht über 3,50 t und einer zugelassenen Höchstgeschwindigkeit von mehr als 45 km/h;
@@ -5763,7 +5754,7 @@ Anhang 13
 [^60]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
 [^61]: SR 741.511
 [^62]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 30).
-[^63]: Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1825).
+[^63]: Aufgehoben durch Art. 5 Ziff. 1 der V vom 20. Sept. 2024 über die Kompetenzen des UVEK und des ASTRA im Zusammenhang mit der Änderung von völkerrechtlichen Verträgen im Strassenverkehrsrecht, mit Wirkung seit 1. April 2025 (AS 2024 549).
 [^64]: Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998 (AS 1998 2352).
 [^65]: Ausdruck gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3216). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^66]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
