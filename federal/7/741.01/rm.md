@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Lescha davart il traffic sin via dals 19 da december 1958 (LTV)"
 short: "LTV"
 lang: "rm"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250301/rm/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250301-rm-xml.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250401/rm/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250401-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha <br>davart il traffic sin via
 
 (LTV)<sup>[^1]</sup>
 
-dals 19 da december 1958 (versiun dal 1. da mars 2025)
+dals 19 da december 1958 (versiun dal 1. d’avrigl 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -456,7 +456,7 @@ Suenter ina cuntravenziun greva vegn retratg il permiss per emprender a manischa
 
 ### Privaziun dal permiss da manischar suenter ina cuntravenziun a l’exteriur
 
-###### Art. 16c<sup>bis</sup>[^77]
+###### Art. 16c<sup>bis</sup> [^77]
 
 <sup>1</sup>
 
@@ -2316,16 +2316,31 @@ Il scolar d’autoscola è responsabel, sch’el avess pudì evitar ina cuntrave
 
 <sup>1</sup>
 
-Il Cussegl federal po concluder contracts cun stadis esters davart il traffic internaziunal da vehichels a motor. En il rom da tals contracts po el:
+Il Cussegl federal po concluder contracts internaziunals en quels secturs dal traffic sin via, per ils quals l’Assamblea federala l’ha delegà cumpetenzas da regulaziun. Latiers tutgan en spezial:
 
-- a. desister da barattar il permiss da manischar en cas d’ina midada da domicil suror ils cunfins naziunals;
-- b. prevair permissiuns per viadis da vehichels svizzers ed esters che surpassan ils pais fixads en l’artitgel 9; las permissiuns conceda el mo excepziunalmain ed uschenavant ch’ils interess da la segirezza dal traffic u da la protecziun da l’ambient permettan quai.
+- a. la renunzia a l’obligaziun da barattar permiss da manischar, en cas ch’i vegn midà domicil sur ils cunfins naziunals ora;
+- b. la renconuschientscha da permiss, da cumprovas, da furmaziuns supplementaras e da permissiuns;
+- c. l’admissiun da vehichels, en spezial la renconuschientscha e la midada da l’admissiun;
+- d. transports excepziunals transcunfinals;
+- e. il barat vicendaivel sco er la communicaziun da datas davart possessurs da vehichels, davart autorisaziuns da manischar e davart vehichels a motor; ils contracts cun il Principadi da Liechtenstein pon prevair, ch’il Principadi sa participeschia al SIAC;
+- f. l’execuziun da chastis pecuniars u da multas en cas da cuntravenziuns cunter las prescripziuns davart il traffic sin via; ils contracts pon prevair, che chastis pecuniars betg executabels u multas betg executablas vegnian transfurmads en chastis da detenziun;
+- g. la construcziun e l’equipament da vehichels, l’equipament dals utilisaders dals vehichels e la renconuschientscha vicendaivla da las controllas respectivas.
 
-<sup>2</sup> Il Cussegl federal po concluder contracts internaziunals davart la construcziun e l’equipament da vehichels, davart l’equipament dals utilisaders dals vehichels e davart la renconuschientscha vicendaivla dals examens che stattan en connex cun quai. Il Departament federal per ambient, traffic, energia e communicaziun po surpigliar midadas da las regulaziuns tecnicas da tals contracts, sch’il dretg svizzer na sto betg vegnir adattà. El po er surpigliar midadas da las annexas a la Convenziun dals 30 da settember 1957[^282] davart il transport internaziunal da martganzia privlusa sin via.
+<sup>2</sup>
 
-<sup>3</sup> Il Cussegl federal po far contracts cun stadis esters davart il barat vicendaivel da datas dals possessurs dal vehichel, d’autorisaziuns da manischar e da vehichels a motor sco er davart l’execuziun da chastis pecuniars u da multas en cas da cuntravenziuns cunter las prescripziuns concernent il traffic sin via. Ils contracts pon prevair che chastis pecuniars u multas che n’èn betg executabels vegnian transfurmads en chastis da detenziun.
+El po approvar midadas da las suandantas convenziuns:
 
-<sup>4</sup> Il Cussegl federal po concluder contracts cun il Principadi da Liechtenstein davart l’utilisaziun dal SIAC.
+- a. Convenziun dals 8 da november 1968[^282] davart il traffic sin via;
+- b. Cunvegna europeica dal 1. da matg 1971[^283] concernent la cumplettaziun da la Convenziun davart il traffic sin via, exponida per suttascriver a Vienna ils 8 da november 1968;
+- c. Convenziun dals 8 da november 1968[^284] davart la signalisaziun da las vias;
+- d. Cunvegna europeica dal 1. da matg 1971[^285] concernent la cumplettaziun da la Convenziun davart la signalisaziun da las vias, exponida per suttascriver a Vienna ils 8 da november 1968;
+- e. Convenziun dals 20 da mars 1958[^286] da las Naziuns Unidas davart la surpigliada da regulaziuns tecnicas armonisadas per vehichels a rodas, per objects d’equipament e per tocs che pon vegnir installads u utilisads en vehichels a rodas, sco er las cundiziuns per renconuscher vicendaivlamain approvaziuns concedidas tenor questas regulaziuns;
+- f. Convenziun dals 30 da settember 1957[^287] davart il transport internaziunal da martganzia privlusa sin via;
+- g. Convenziun europeica dal 1. da fanadur 1970[^288] davart la lavur dals manischunzs da vehichels engaschads en il traffic sin via internaziunal.
+
+<sup>3</sup> El po approvar midadas da l’agiunta 1 da la Cunvegna dals 21 da zercladur 1999[^289] tranter la Confederaziun svizra e la Communitad europeica davart il traffic da martganzia e da persunas sin binaris e vias, per resguardar ils svilups da las prescripziuns giuridicas respectivas da l’Uniun europeica. Per vehichels cun motors alternativs po el plinavant approvar ulteriuras excepziuns da la limitaziun dal pais che quellas ch’èn previsas en l’agiunta 6 da la cunvegna, sche talas sa restrenschan al pais supplementar ch’è necessari per la tecnica dals motors alternativs.
+
+<sup>4</sup> El po delegar al UVIAS la cumpetenza per midar contracts tenor ils alineas 1 e 2. En quest connex resguarda el la relevanza da las midadas.
 
 ## Disposiziuns finalas
 
@@ -2335,25 +2350,25 @@ Il Cussegl federal po concluder contracts cun stadis esters davart il traffic in
 
 <sup>2</sup> El decretescha las disposiziuns transitoricas necessarias, particularmain per l’adattaziun a questa lescha dals contracts existents d’assicuranza da responsabladad.
 
-<sup>3</sup> Tut las disposiziuns ch’èn cuntrarias a questa lescha èn abolidas, particularmain la Lescha federala dals 15 da mars 1932[^283] davart la circulaziun da vehichels a motor e da velos.
+<sup>3</sup> Tut las disposiziuns ch’èn cuntrarias a questa lescha èn abolidas, particularmain la Lescha federala dals 15 da mars 1932[^290] davart la circulaziun da vehichels a motor e da velos.
 
 ## Disposiziun transitorica da la midada dals 29 da settember 2017
 
-###### Art. 108[^284]
+###### Art. 108[^291]
 
 Per ils titulars d’in permiss da manischar ch’èn sa suttamess ad ina visita dal medi da confidenza tenor l’artitgel 15*d* alinea 2 dal dretg vertent, na dastga l’auzament da la limita da vegliadetgna sin il 75avel onn da vegliadetgna cumplenì betg chaschunar ina reducziun da l’interval da 2 onns tranter las visitas.
 
 Data da l’entrada en vigur:
 
-Art. 10 al. 3, 104–107: 1. d’october 1959[^285] <br>Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960[^286] <sup><br></sup>Art. 8, 9, 93, 100, 101, 103: 1. da november 1960[^287] <sup><br></sup>Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960[^288] <sup><br></sup>Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963[^289] <br>Art. 12: 1. da mars 1967[^290]
+Art. 10 al. 3, 104–107: 1. d’october 1959[^292] <br>Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960[^293] <sup><br></sup>Art. 8, 9, 93, 100, 101, 103: 1. da november 1960[^294] <sup><br></sup>Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960[^295] <sup><br></sup>Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963[^296] <br>Art. 12: 1. da mars 1967[^297]
 
-# Disposiziuns finalas da la midada dals 23 da zercladur 1995[^291]
+# Disposiziuns finalas da la midada dals 23 da zercladur 1995[^298]
 
 <sup>1</sup> L’artitgel midà 63 alinea 3 litera a è applitgabel per tut ils cas da donn che capitan a partir da l’entrada en vigur da questa midada. Disposiziuns divergentas dal contract d’assicuranza n’han nagin effect.
 
 <sup>2</sup> Ils contracts d’assicuranza ston vegnir adattads fin la fin da l’onn d’assicuranza a l’artitgel 63 alinea 3 litera a midà.
 
-# Disposiziuns finalas da la midada dals 14 da december 2001[^292]
+# Disposiziuns finalas da la midada dals 14 da december 2001[^299]
 
 <sup>1</sup> Tenor las prescripziuns da questa midada vegni giuditgà – suenter sia entrada en vigur – tgi che commetta ina cuntravenziun leva, mesauna u greva cunter las prescripziuns concernent il traffic sin via.
 
@@ -2361,7 +2376,7 @@ Art. 10 al. 3, 104–107: 1. d’october 1959[^285] <br>Art. 58–75, 77–89, 9
 
 <sup>3</sup> Las disposiziuns dals artitgels 16b alinea 2 litera f e 16c alinea 2 litera e valan er per retratgas dal permiss da manischar tenor l’artitgel 16 alinea 3 litera e vertent.
 
-# Versiun originala da l’art. 25 al. 3 lit. e[^293]
+# Versiun originala da l’art. 25 al. 3 lit. e[^300]
 
 <sup>3</sup> Il Cussegl federal fixescha las prescripziuns suenter avair tadlà ils chantuns davart:
 
@@ -2647,16 +2662,23 @@ Art. 10 al. 3, 104–107: 1. d’october 1959[^285] <br>Art. 58–75, 77–89, 9
 [^278]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 [^279]: Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì tras la cifra I da la LF dals 15 da zer. 2012, cun effect dapi il 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
 [^280]: Integrà tras la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-[^281]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
-[^282]: SR 0.741.621
-[^283]: [BS 7 595, 614; AS 1948 531; 1949 II 1491 art. 4; 1960 1157 art. 28 al. 1 cifra 1, 1308 art. 4 al. 6; 1962 1364 art. 99 al. 3]
-[^284]: Integrà tras la cifra I da la LF dals 20 da zer. 1980 (AS 1980 1509; BBl 1980 I 477). Versiun tenor la cifra I da la LF dals 29 da sett. 2017, en vigur dapi il 1. da schan. 2019 (AS 2018 2807; BBl 2017 3649 3833).
-[^285]: Cifra 4 dal COCF dals 25 d’avust 1959 (AS 1959 715).
-[^286]: Art. 61 al. 1 da l’O dals 20 da nov. 1959 (SR 741.31). Guardar dentant ils art. 71 al. 1 e 73 al. 1 da questa O.
-[^287]: Art. 29 al. 1 lit. a ed art. 30 dal COCF dals 21 d’oct. 1960 (AS 1960 1157).
-[^288]: Art. 4 al. 1 dal COCF dals 8 da nov. 1960 (AS 1960 1308).
-[^289]: Art. 99 al. 2 da l’O dals 13 da nov. 1962 (SR 741.11).
-[^290]: Art. 14 al. 1 dal COCF dals 22 da nov. 1966 (AS 1966 1493).
-[^291]: AS 1995 5462; BBl 1995 I 49
-[^292]: AS 2002 2767; 2004 2849, 5053; BBl 1999 4462
-[^293]: Vala fin a l’entrada en vigur da l’artitgel 16e da la cifra I da la midada dals 15 da zer. 2012 (AS 2016 2307).
+[^281]: Integrà tras la cifra I da la LF dals 15 da zer. 2012 (AS 2012 6291; BBl 2010 8447). Versiun tenor la cifra I da la LF dals 17 da mars 2023, en vigur dapi il 1. d’avr. 2025 (AS 2023 453; 2024 548; BBl 2021 3026).
+[^282]: SR 0.741.10
+[^283]: SR 0.741.101
+[^284]: SR 0.741.20
+[^285]: SR 0.741.201
+[^286]: SR 0.741.411
+[^287]: SR 0.741.621
+[^288]: SR 0.822.725.22
+[^289]: SR 0.740.72
+[^290]: [BS 7 595, 614; AS 1948 531; 1949 II 1491 art. 4; 1960 1157 art. 28 al. 1 cifra 1, 1308 art. 4 al. 6; 1962 1364 art. 99 al. 3]
+[^291]: Integrà tras la cifra I da la LF dals 20 da zer. 1980 (AS 1980 1509; BBl 1980 I 477). Versiun tenor la cifra I da la LF dals 29 da sett. 2017, en vigur dapi il 1. da schan. 2019 (AS 2018 2807; BBl 2017 3649 3833).
+[^292]: Cifra 4 dal COCF dals 25 d’avust 1959 (AS 1959 715).
+[^293]: Art. 61 al. 1 da l’O dals 20 da nov. 1959 (SR 741.31). Guardar dentant ils art. 71 al. 1 e 73 al. 1 da questa O.
+[^294]: Art. 29 al. 1 lit. a ed art. 30 dal COCF dals 21 d’oct. 1960 (AS 1960 1157).
+[^295]: Art. 4 al. 1 dal COCF dals 8 da nov. 1960 (AS 1960 1308).
+[^296]: Art. 99 al. 2 da l’O dals 13 da nov. 1962 (SR 741.11).
+[^297]: Art. 14 al. 1 dal COCF dals 22 da nov. 1966 (AS 1966 1493).
+[^298]: AS 1995 5462; BBl 1995 I 49
+[^299]: AS 2002 2767; 2004 2849, 5053; BBl 1999 4462
+[^300]: Vala fin a l’entrada en vigur da l’artitgel 16e da la cifra I da la midada dals 15 da zer. 2012 (AS 2016 2307).

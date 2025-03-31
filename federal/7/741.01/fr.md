@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)"
 short: "LCR"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250301-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250401-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la circulation routière
 
 (LCR)
 
-du 19 décembre 1958 (État le 1<sup>er</sup> mars 2025)
+du 19 décembre 1958 (État le 1<sup>er</sup> avril 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2312,16 +2312,31 @@ Lorsque, pour l’acte commis, la loi ne prévoit que l’amende, le juge pourra
 
 <sup>1</sup>
 
-Le Conseil fédéral peut conclure avec des États étrangers des traités relatifs à la circulation automobile internationale. Dans le cadre de ceux-ci, il peut:
+Le Conseil fédéral peut conclure des traités internationaux dans les domaines de la circulation routière pour lesquels l’Assemblée fédérale lui a délégué des compétences législatives. Sont notamment concernés:
 
-- a. abroger l’obligation d’échanger le permis de conduire en cas de changement de domicile hors des frontières nationales;
-- b. prévoir des autorisations pour des courses effectuées par des véhicules suisses ou étrangers dont le poids dépasse les limites fixées à l’art. 9; il ne délivre les autorisations qu’à titre exceptionnel et si la sécurité routière et la protection de l’environnement le permettent.
+- a. la dispense de l’obligation d’échange des permis de conduire en cas de changement transfrontalier de domicile;
+- b. la reconnaissance de permis, d’attestations, de formations complémentaires et d’autorisations;
+- c. l’immatriculation de véhicules, en particulier la reconnaissance et le changement de l’immatriculation;
+- d. les transports exceptionnels transfrontaliers;
+- e. l’échange et la communication de données relatives aux détenteurs de véhicules, aux autorisations de conduire et aux véhicules automobiles; les traités conclus avec la Principauté de Liechtenstein peuvent prévoir la participation de cette dernière au SIAC;
+- f. l’exécution de peines pécuniaires ou d’amendes en cas d’infractions aux règles de la circulation routière; les traités peuvent prévoir que les peines pécuniaires ou les amendes non recouvrables soient converties en peines privatives de liberté;
+- g. la construction et l’équipement de véhicules, l’équipement des usagers des véhicules et la reconnaissance mutuelle des expertises qui s’y rapportent.
 
-<sup>2</sup> Le Conseil fédéral peut conclure des traités internationaux portant sur la construction et l’équipement de véhicules, l’équipement des usagers de véhicules ainsi que sur la reconnaissance réciproque des expertises qui s’y rapportent. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut adhérer aux amendements des réglementations techniques relatives aux accords de ce genre, lorsque ces amendements n’exigent pas une adaptation du droit suisse. Il peut aussi reprendre des modifications des annexes de l’Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route[^290].
+<sup>2</sup>
 
-<sup>3</sup> Le Conseil fédéral peut conclure avec d’autres États des traités sur l’échange de données relatives aux détenteurs de véhicules, aux véhicules à moteur et aux autorisations de conduire ainsi que sur l’exécution de peines pécuniaires ou d’amendes en cas d’infractions aux règles de la circulation routière. Les traités peuvent prévoir que les peines pécuniaires ou les amendes non recouvrables soient converties en peines privatives de liberté.
+Il peut autoriser des amendements aux textes suivants:
 
-<sup>4</sup> Le Conseil fédéral peut convenir avec la Principauté du Liechtenstein de l’utilisation du SIAC.
+- a. Convention du 8 novembre 1968 sur la circulation routière[^290];
+- b. Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968[^291];
+- c. Convention du 8 novembre 1968 sur la signalisation routière[^292];
+- d. Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968[^293];
+- e. Accord du 20 mars 1958 concernant l’adoption de Règlements techniques harmonisés de l’ONU applicables aux véhicules à roues et aux équipements et pièces susceptibles d’être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces Règlements[^294];
+- f. Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route[^295];
+- g. Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route[^296].
+
+<sup>3</sup> Il peut autoriser des amendements à l’annexe 1 de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route[^297] afin de tenir compte de l’évolution de la législation européenne. En outre, il peut prévoir, pour les véhicules à propulsion alternative, d’autres exemptions à la limite de poids que celles prévues à l’annexe 6 de l’accord, pour autant que celles-ci ne dépassent pas le poids supplémentaire requis par le système de propulsion alternative.
+
+<sup>4</sup> Il peut déléguer à l’OFROU la compétence d’amender les traités visés aux al. 1 et 2. Il tient compte à cet égard de la portée des amendements.
 
 ## Dispositions finales
 
@@ -2331,35 +2346,35 @@ Le Conseil fédéral peut conclure avec des États étrangers des traités relat
 
 <sup>2</sup> Il arrête les dispositions transitoires nécessaires, notamment pour l’adaptation de la présente loi des contrats d’assurance-responsabilité civile conclus sous l’empire de l’ancien droit.
 
-<sup>3</sup> Sont abrogées toutes les dispositions contraires à la présente loi, notamment la loi fédérale du 15 mars 1932[^291] sur la circulation des véhicules automobiles et des cycles.
+<sup>3</sup> Sont abrogées toutes les dispositions contraires à la présente loi, notamment la loi fédérale du 15 mars 1932[^298] sur la circulation des véhicules automobiles et des cycles.
 
 ## Disposition transitoire relative à la modification du 29 septembre 2017
 
-###### Art. 108[^292]
+###### Art. 108[^299]
 
 Pour les titulaires d’un permis de conduire qui se sont soumis à l’examen d’un médecin-conseil conformément à l’art. 15*d*, al. 2, de l’ancien droit, le relèvement de la limite d’âge à 75 ans révolus ne doit pas donner lieu à un raccourcissement de l’intervalle de deux ans entre chaque contrôle.
 
 Dates de l’entrée en vigueur:
 
-Art. 10, al. 3, 104 à 107: 1<sup>er</sup> octobre 1959[^293]
+Art. 10, al. 3, 104 à 107: 1<sup>er</sup> octobre 1959[^300]
 
-Art. 58 à 75, 77 à 89, 96, 97 et 99, ch. 4: 1<sup>er</sup> janvier 1960[^294]
+Art. 58 à 75, 77 à 89, 96, 97 et 99, ch. 4: 1<sup>er</sup> janvier 1960[^301]
 
-Art. 8, 9, 93, 100, 101 et 103: 1<sup>er</sup> novembre 1960[^295]
+Art. 8, 9, 93, 100, 101 et 103: 1<sup>er</sup> novembre 1960[^302]
 
-Art. 10, al. 1, 2 et 4, 95 et 99, ch. 3: 1<sup>er</sup> décembre 1960[^296]
+Art. 10, al. 1, 2 et 4, 95 et 99, ch. 3: 1<sup>er</sup> décembre 1960[^303]
 
-Art. 12: 1<sup>er</sup> mars 1967[^297]
+Art. 12: 1<sup>er</sup> mars 1967[^304]
 
-Tous les autres articles: 1<sup>er</sup> janvier 1963[^298]
+Tous les autres articles: 1<sup>er</sup> janvier 1963[^305]
 
-# Disposition finale de la modification du 23 juin 1995[^299]
+# Disposition finale de la modification du 23 juin 1995[^306]
 
 <sup>1</sup> Le nouvel art. 63, al. 3, let. a, s’applique à tous les dommages intervenus après l’entrée en vigueur de la présente modification. Toute disposition contraire du contrat d’assurance est sans effet.
 
 <sup>2</sup> Les contrats d’assurance devront être adaptés au nouvel art. 63, al. 3, let. a, avant la fin de l’année d’assurance.
 
-# Disposition finale de la modification du 14 décembre 2001[^300]
+# Disposition finale de la modification du 14 décembre 2001[^307]
 
 <sup>1</sup> La présente modification s’applique à la personne qui aura commis une infraction légère, moyenne ou grave aux dispositions sur la circulation routière après son entrée en vigueur.
 
@@ -2367,7 +2382,7 @@ Tous les autres articles: 1<sup>er</sup> janvier 1963[^298]
 
 <sup>3</sup> Les art. 16*b*, al. 2, let. f, et 16*c*, al. 2, let. e, s’appliquent aussi aux retraits du permis de conduire régis par l’ancien art. 16, al. 3, let. e.
 
-# Teneur originale de l’art. 25 al. 3, let. e[^301]
+# Teneur originale de l’art. 25 al. 3, let. e[^308]
 
 <sup>3</sup> Après avoir consulté les cantons, le Conseil fédéral édicte des prescriptions sur:
 
@@ -2661,16 +2676,23 @@ Tous les autres articles: 1<sup>er</sup> janvier 1963[^298]
 [^286]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1257 1268 art. 1; FF 1973 II 1141).
 [^287]: Introduit par le ch. I de la LF du 6 oct. 1989, en vigueur depuis le 1er fév. 1991 (RO 1991 71; FF 1986 III 197). Abrogé par le ch. I de la LF du 15 juin 2012, avec effet au 1er janv. 2013 (RO 2012 6291; FF 2010 7703).
 [^288]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avr. 1994 (RO 1993 3330, 1994 815; FF 1993 I 757).
-[^289]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6291; FF 2010 7703).
-[^290]: RS 0.741.621
-[^291]: [RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6, 1962 1409 art. 99 al. 3]
-[^292]: Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1509; FF 1980 I 1477). Nouvelle teneur selon le ch. I de la LF du 29 sept. 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 2807; FF 2017 3449 3617).
-[^293]: Ch. 4 de l’ACF du 25 août 1959 (RO 1959 746)
-[^294]: Art. 61 al. 1 de l’O du 20 nov. 1959 (RS 741.31). Voir toutefois les art. 71 al. 1 et 73 al. 1 de cette O.
-[^295]: Art. 29 al. 1 let. a et art. 30 de l’ACF du 21 oct. 1960 (RO 1960 1209)
-[^296]: Art. 4 al. 1 de l’ACF du 8 nov. 1960 (RO 1960 1365)
-[^297]: Art. 14 al. 1 de l’ACF du 22 nov. 1966 (RO 1966 1543)
-[^298]: Art. 99 al. 2 de l’O du 13 nov. 1962 (RS 741.11)
-[^299]: RO 1995 5462; FF 1995 I 49
-[^300]: RO 2002 2767, 2004 2849 5053; FF 1999 4106
-[^301]: Reste applicable jusqu’à l’entrée en vigueur de l’art. 16e du ch. I de la mod. du 15 juin 2012 (RO 2016 2307).
+[^289]: Introduit par le ch. I de la LF du 15 juin 2012 (RO 2012 6291; FF 2010 7703). Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er avr. 2025 (RO 2023 453; 2024 548; FF 2021 3026).
+[^290]: RS 0.741.10
+[^291]: RS 0.741.101
+[^292]: RS 0.741.20
+[^293]: RS 0.741.201
+[^294]: RS 0.741.411
+[^295]: RS 0.741.621
+[^296]: RS 0.822.725.22
+[^297]: RS 0.740.72
+[^298]: [RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6, 1962 1409 art. 99 al. 3]
+[^299]: Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1509; FF 1980 I 1477). Nouvelle teneur selon le ch. I de la LF du 29 sept. 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 2807; FF 2017 3449 3617).
+[^300]: Ch. 4 de l’ACF du 25 août 1959 (RO 1959 746)
+[^301]: Art. 61 al. 1 de l’O du 20 nov. 1959 (RS 741.31). Voir toutefois les art. 71 al. 1 et 73 al. 1 de cette O.
+[^302]: Art. 29 al. 1 let. a et art. 30 de l’ACF du 21 oct. 1960 (RO 1960 1209)
+[^303]: Art. 4 al. 1 de l’ACF du 8 nov. 1960 (RO 1960 1365)
+[^304]: Art. 14 al. 1 de l’ACF du 22 nov. 1966 (RO 1966 1543)
+[^305]: Art. 99 al. 2 de l’O du 13 nov. 1962 (RS 741.11)
+[^306]: RO 1995 5462; FF 1995 I 49
+[^307]: RO 2002 2767, 2004 2849 5053; FF 1999 4106
+[^308]: Reste applicable jusqu’à l’entrée en vigueur de l’art. 16e du ch. I de la mod. du 15 juin 2012 (RO 2016 2307).

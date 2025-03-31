@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250301-it-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20250401-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla circolazione stradale
 
 (LCStr)
 
-del 19 dicembre 1958 (Stato 1° marzo 2025)
+del 19 dicembre 1958 (Stato 1° aprile 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2308,16 +2308,31 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 <sup>1</sup>
 
-Il Consiglio federale può concludere con gli Stati esteri trattati concer-nenti il traffico transfrontaliero di veicoli a motore. Nell’ambito di questi trattati può:
+Il Consiglio federale può concludere trattati internazionali negli ambiti della circolazione stradale per i quali l’Assemblea federale gli ha delegato competenze normative. Vi rientrano in particolare:
 
-- a. rinunciare allo scambio delle licenze di condurre in caso di cambiamento di domicilio oltre i confini nazionali;
-- b. prevedere permessi per i viaggi di veicoli svizzeri o esteri con pesi superiori a quelli stabiliti nell’articolo 9 della presente legge; esso rilascia i permessi soltanto in via eccezionale e nella misura in cui lo consentano gli interessi della sicurezza della circolazione e della protezione dell’ambiente.
+- a. la rinuncia all’obbligo di conversione di licenze di condurre in caso di cambiamento di domicilio oltre i confini nazionali;
+- b. il riconoscimento di licenze, attestati, corsi di perfezionamento e autorizzazioni;
+- c. l’immatricolazione di veicoli, in particolare il riconoscimento e il cambio di immatricolazione;
+- d. i trasporti eccezionali transfrontalieri;
+- e. lo scambio reciproco e la comunicazione di dati relativi a detentori di veicoli, autorizzazioni a condurre e veicoli a motore; i trattati con il Principato del Liechtenstein possono prevedere la partecipazione di tale Stato al SIAC;
+- f. l’esecuzione di pene pecuniarie o multe in caso di infrazioni alle prescrizioni sulla circolazione stradale; i trattati possono prevedere che le pene pecuniarie o le multe non eseguibili siano trasformate in pene detentive;
+- g. la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degli utenti dei veicoli e il riconoscimento reciproco delle relative perizie.
 
-<sup>2</sup> Il Consiglio federale può concludere trattati internazionali concernenti la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degli utenti dei veicoli e il riconoscimento reciproco delle relative perizie. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni può aderire agli emendamenti dei regolamenti tecnici relativi a questi trattati ove non sia necessario adattare il diritto svizzero. Può anche riprendere le modifiche degli allegati dell’Accordo del 30 settembre 1957[^286] relativo al trasporto internazionale su strada delle merci pericolose.
+<sup>2</sup>
 
-<sup>3</sup> Il Consiglio federale può stipulare con Stati esteri trattati concernenti lo scambio reciproco di dati relativi a detentori di veicoli, autorizzazioni a condurre e veicoli a motore, nonché l’esecuzione di pene pecuniarie o di multe in caso di infrazioni alle prescrizioni sulla circolazione stradale. I trattati possono prevedere che le pene pecuniarie o le multe non eseguibili siano trasformate in pene detentive.
+Il Consiglio federale può approvare emendamenti dei seguenti trattati:
 
-<sup>4</sup> Il Consiglio federale può concludere con il Principato del Liechtenstein trattati sull’utilizzo del SIAC.
+- a. Convenzione dell’8 novembre 1968[^286] sulla circolazione stradale;
+- b. Accordo europeo del 1° maggio 1971[^287] completante la Convenzione sulla circolazione stradale aperta alla firma a Vienna l’8 novembre 1968;
+- c. Convenzione dell’8 novembre 1968[^288] sulla segnaletica stradale;
+- d. Accordo europeo del 1° maggio 1971[^289] completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968;
+- e. Accordo del 20 marzo 1958[^290] concernente l’adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite;
+- f. Accordo del 30 settembre 1957[^291] relativo al trasporto internazionale su strada delle merci pericolose;
+- g. Accordo europeo del 1° luglio 1970[^292] relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada.
+
+<sup>3</sup> Può approvare emendamenti dell’allegato 1 dell’Accordo del 21 giugno 1999[^293] fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia, per tenere conto dell’evoluzione delle pertinenti disposizioni legali dell’Unione europea. Può inoltre approvare ulteriori deroghe per i veicoli a propulsione alternativa, oltre a quelle concernenti il limite di peso di cui all’allegato 6 di tale Accordo, purché siano limitate al peso aggiuntivo necessario per il sistema di propulsione alternativa.
+
+<sup>4</sup> Può delegare all’USTRA la competenza di emendare trattati di cui ai capoversi 1 e 2. A tale scopo tiene conto dell’entità delle modifiche.
 
 ## Disposizioni finali
 
@@ -2327,23 +2342,23 @@ Il Consiglio federale può concludere con gli Stati esteri trattati concer-nenti
 
 <sup>2</sup> Esso emana le disposizioni transitorie necessarie, in particolare per adeguare alla presente legge i contratti di assicurazione per la respon-sabilità civile esistenti.
 
-<sup>3</sup> Sono abrogate tutte le disposizioni contrarie alla presente legge, in particolare la legge federale del 15 marzo 1932[^287] sulla circolazione degli autoveicoli e dei velocipedi.
+<sup>3</sup> Sono abrogate tutte le disposizioni contrarie alla presente legge, in particolare la legge federale del 15 marzo 1932[^294] sulla circolazione degli autoveicoli e dei velocipedi.
 
 ## Disposizione transitoria della modifica del 29 settembre 2017
 
-###### Art. 108[^288]
+###### Art. 108[^295]
 
 Per i titolari di una licenza di condurre che si sono sottoposti a una visita di controllo di un medico di fiducia secondo l’articolo 15*d* capoverso 2 del diritto anteriore l’innalzamento del limite di età a 75 anni compiuti non comporta una riduzione dell’intervallo di due anni fra le visite.
 
-Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^289] <br>art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960[^290] <br>art. 8, 9, 93, 100, 101, 103: 1° novembre 1960[^291] <br>art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960[^292] <br>le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963[^293] <br>art. 12: 1° marzo 1967[^294]
+Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^296] <br>art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960[^297] <br>art. 8, 9, 93, 100, 101, 103: 1° novembre 1960[^298] <br>art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960[^299] <br>le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963[^300] <br>art. 12: 1° marzo 1967[^301]
 
-# Disposizione finale della modifica del 23 giugno 1995[^295]
+# Disposizione finale della modifica del 23 giugno 1995[^302]
 
 <sup>1</sup> L’articolo 63 capoverso 3 lettera a modificato è applicabile a tutti i sinistri che si verificano dopo l’entrata in vigore della presente modificazione. Sono inefficaci le disposizioni del contratto d’assicurazione aventi tenore diverso.
 
 <sup>2</sup> I contratti di assicurazione devono essere adeguati all’articolo 63 capoverso 3 lettera a modificato, entro la fine dell’anno di assicurazione.
 
-# Disposizioni finali della modifica del 14 dicembre 2001[^296]
+# Disposizioni finali della modifica del 14 dicembre 2001[^303]
 
 <sup>1</sup> Le disposizioni della presente modifica si applicano al conducente che dopo l’entrata in vigore della stessa commette un’infrazione lieve, mediograve o grave delle prescrizioni sulla circolazione stradale.
 
@@ -2351,7 +2366,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 
 <sup>3</sup> Le disposizioni degli articoli 16*b* capoverso 2 lettera f e 16*c* capoverso 2 lettera e si applicano anche alle revoche di licenze di condurre secondo il previgente articolo 16 capoverso 3 lettera e.
 
-# Versione originaria dell’art. 25 cpv. 3 lett. e[^297]
+# Versione originaria dell’art. 25 cpv. 3 lett. e[^304]
 
 <sup>3</sup> Il Consiglio federale, consultati i Cantoni, emana prescrizioni circa:
 
@@ -2448,7 +2463,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^89]: Nuovo testo giusta la cifra I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003, seconda parte del per. 3 in vigore il 1° feb. 2005 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
 [^90]: Nuovo testo giusta l’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
 [^91]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-[^92]: Nuovo testo giusta il cifra II n. 12 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^92]: Nuovo testo giusta la cifra II n. 12 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^93]: Abrogata dalla cifra I della LF del 1° ott. 2010, con effetto dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
 [^94]: Nuova espr. giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
 [^95]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° lug. 2016 (RU 2012 6291, 2015 2581, 2016 2307; FF 2010 7455). Vedi il testo originale dell’art. 25 cpv. 3 lett. e ancora applicabile, alla fine del presente testo.
@@ -2466,20 +2481,20 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^107]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
 [^108]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
 [^109]: Nuovo testo giusta la cifra I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
-[^110]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977 (RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
+[^110]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977 (RU 1975 1257, 1976 2810 cifra II cpv. 2; FF 1973 II 1053).
 [^111]: Nuovo testo giusta la cifra I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003 (RU 2002 2767; FF 1999 3837).
 [^112]: Abrogato dalla cifra I della LF del 14 dic. 2001, con effetto dal 1° gen. 2003 (RU 2002 2767; FF 1999 3837).
-[^113]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° gen. 1997 (RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
+[^113]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° gen. 1997 (RU 1975 1257, 1976 2810 cifra II cpv. 2; FF 1973 II 1053).
 [^114]: Nuovo testo giusta la cifra I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963 (RU 1962 1417; FF 1961 767).
 [^115]: Nuovo testo giusta la cifra I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963 (RU 1962 1417; FF 1961 767).
 [^116]: Nuovo testo giusta la cifra I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
 [^117]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
 [^118]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
 [^119]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
-[^120]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977 (RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
-[^121]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° gen. 1997 (RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
+[^120]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977 (RU 1975 1257, 1976 2810 cifra II cpv. 2; FF 1973 II 1053).
+[^121]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° gen. 1997 (RU 1975 1257, 1976 2810 cifra II cpv. 2; FF 1973 II 1053).
 [^122]: Nuovo testo giusta la cifra I della LF del 23 giu. 1961, in vigore dal 1° gen. 1963 (RU 1962 1417; FF 1961 767).
-[^123]: Introdotto dall’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico (RU 2000 2864; FF 1999 5092). Nuovo testo giusta il cifra II n. 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^123]: Introdotto dall’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico (RU 2000 2864; FF 1999 5092). Nuovo testo giusta la cifra II 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^124]: [RU 2000 2864. RU 2009 5949 art. 10]. Vedi ora la L del 19 dic. 2008 sul trasferimento del traffico merci (RS 740.1).
 [^125]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^126]: Nuovo testo giusta la cifra I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005 (RU 2002 2767, 2004 2849; FF 1999 3837).
@@ -2489,7 +2504,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^130]: Introdotta dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
 [^131]: Abrogato dall’all. 1 cifra II n. 21 del codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^132]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
-[^133]: Introdotto dalla cifra II 12 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
+[^133]: Introdotto dalla cifra II n. 12 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
 [^134]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^135]: Introdotto dalla cifra I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
 [^136]: Nuovo testo giusta la cifra I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
@@ -2497,14 +2512,14 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^138]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^139]: Introdotto dalla cifra I della LF del 21 mar. 1980, in vigore dal 1° lug. 1981 (RU 1981 505; FF 1979 I 209).
 [^140]: Originario art. 57bis. Introdotto dalla cifra I della LF del 16 mar. 1967, in vigore dal 1° set. 1967 (RU 1967 1147; FF 1966 II 261).
-[^141]: Nuovo testo giusta il cifra II n. 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+[^141]: Nuovo testo giusta la cifra II n. 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 [^142]: Introdotto dalla cifra I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dalla cifra I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^143]: Introdotto dalla cifra I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003 (RU 2002 2767; FF 1999 3837).
 [^144]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^145]: Nuovo testo giusta il cifra II n. 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^145]: Nuovo testo giusta la cifra II n. 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^146]: [RU 2000 2864. RU 2009 5949 art. 10]. Vedi ora la L del 19 dic. 2008 sul trasferimento del traffico merci (RS 740.1).
 [^147]: Introdotto dalla cifra II n. 18 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^148]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
+[^148]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1257 1857 cifra III; FF 1973 II 1053).
 [^149]: RS 220
 [^150]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
 [^151]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
@@ -2550,7 +2565,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^191]: Nuovo testo del per. 2 giusta la cifra I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
 [^192]: Nuovo testo giusta la cifra I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
 [^193]: Abrogato dall’all. n. 7 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676; FF 1976 III 155).
-[^194]: Abrogato dalla cifra I della LF del 4 ott. 2002, con effetto dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
+[^194]: Abrogato cifra I della LF del 4 ott. 2002, con effetto dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^195]: Introdotto dalla cifra I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^196]: Introdotto dalla cifra I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^197]: Introdotto dalla cifra I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
@@ -2641,16 +2656,23 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^282]: Introdotto dalla cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^283]: Introdotto dalla cifra I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dalla cifra I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^284]: Introdotto dalla cifra I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330, 1994 815; FF 1993 I 609).
-[^285]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^286]: RS 0.741.621
-[^287]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6; 1962 art. 99 cpv. 3]
-[^288]: Introdotto dalla cifra I della LF del 20 giu. 1980 (RU 1980 1509; FF 1980 I 469). Nuovo testo giusta la cifra I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2807; FF 2017 3163 3311).
-[^289]: N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
-[^290]: Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e 73 cpv. 1 di questa O.
-[^291]: Art. 29 cpv. 1 lett. a, art. 30 del DCF del 21 ott. 1960 (RU 1960 1205).
-[^292]: Art. 4 cpv. 1 del DCF dell’8 nov. 1960 (RU 1960 1365).
-[^293]: Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
-[^294]: Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
-[^295]: RU 1995 5462; FF 1995 I 29
-[^296]: RU 2002 2767, 2004 2849 5053; FF 1999 3837
-[^297]: Resta applicabile fino all’entrata in vigore dell’art. 16e della cifra I della mod. del 15 giu. 2012 (RU 2016 2307).
+[^285]: Introdotto dalla cifra I della LF del 15 giu. 2012 (RU 2012 6291; FF 2010 7455). Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° apr. 2025 (RU 2023 453, 2024 548; FF 2021 3026).
+[^286]: RS 0.741.10
+[^287]: RS 0.741.101
+[^288]: RS 0.741.20
+[^289]: RS 0.741.201
+[^290]: RS 0.741.411
+[^291]: RS 0.741.621
+[^292]: RS 0.822.725.22
+[^293]: RS 0.740.72
+[^294]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6; 1962 art. 99 cpv. 3]
+[^295]: Introdotto dalla cifra I della LF del 20 giu. 1980 (RU 1980 1509; FF 1980 I 469). Nuovo testo giusta la cifra I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2807; FF 2017 3163 3311).
+[^296]: N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
+[^297]: Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e 73 cpv. 1 di questa O.
+[^298]: Art. 29 cpv. 1 lett. a, art. 30 del DCF del 21 ott. 1960 (RU 1960 1205).
+[^299]: Art. 4 cpv. 1 del DCF dell’8 nov. 1960 (RU 1960 1365).
+[^300]: Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
+[^301]: Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
+[^302]: RU 1995 5462; FF 1995 I 29
+[^303]: RU 2002 2767, 2004 2849 5053; FF 1999 3837
+[^304]: Resta applicabile fino all’entrata in vigore dell’art. 16e della cifra I della mod. del 15 giu. 2012 (RU 2016 2307).
