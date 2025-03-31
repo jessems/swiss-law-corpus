@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordinanza del 31 agosto 2022 sulla protezione dei dati (OPDa)"
 short: "OPDa"
 lang: "it"
-version: "2024-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240915/it/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240915-it-xml-3.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2022-568-20250401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dei dati
 
 (OPDa)
 
-del 31 agosto 2022 (Stato 15 settembre 2024)
+del 31 agosto 2022 (Stato 1° aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -488,9 +488,9 @@ L’IFPDT elabora un regolamento sul trattamento per tutti i trattamenti automat
 
 ###### Art. 41[^3] Cooperazione con l’Ufficio federale della cibersicurezza
 
-<sup>1</sup> Con il consenso del titolare del trattamento soggetto all’obbligo di notifica, l’IFPDT può inoltrare la notifica di una violazione della sicurezza dei dati per un esame dell’evento all’Ufficio federale della cibersicurezza (UFCS). La comunicazione può contenere dati personali.
+<sup>1</sup> ...[^4]
 
-<sup>2</sup> L’IFPDT invita l’UFCS a prendere posizione prima di ordinare a un organo federale di adottare i provvedimenti di cui all’articolo 8 LPD.
+<sup>2</sup> L’IFPDT invita l’Ufficio federale della cibersicurezza a prendere posizione prima di ordinare a un organo federale di adottare i provvedimenti di cui all’articolo 8 LPD.
 
 ###### Art. 42 Registro delle attività di trattamento degli organi federali
 
@@ -512,7 +512,7 @@ Se gli è presentato un codice di condotta, l’IFPDT comunica nel suo parere se
 
 <sup>4</sup> Se la persona soggetta a emolumento può utilizzare la prestazione dell’IFPDT a scopi commerciali, possono essere riscossi supplementi fino al 100 per cento dell’emolumento di cui al capoverso 2.
 
-<sup>5</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^4] sugli emolumenti.
+<sup>5</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^5] sugli emolumenti.
 
 # Capitolo 7: Disposizioni finali
 
@@ -522,7 +522,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinati nell’a
 
 ###### Art. 46 Disposizioni transitorie
 
-<sup>1</sup> Ai trattamenti di dati che non rientrano nel campo d’applicazione della direttiva (UE) 2016/680[^5], l’articolo 4 capoverso 2 si applica entro tre anni dall’entrata in vigore della presente ordinanza o al più tardi alla fine del ciclo di vita del sistema. Fino ad allora tali trattamenti sottostanno all’articolo 4 capoverso 1.
+<sup>1</sup> Ai trattamenti di dati che non rientrano nel campo d’applicazione della direttiva (UE) 2016/680[^6], l’articolo 4 capoverso 2 si applica entro tre anni dall’entrata in vigore della presente ordinanza o al più tardi alla fine del ciclo di vita del sistema. Fino ad allora tali trattamenti sottostanno all’articolo 4 capoverso 1.
 
 <sup>2</sup> L’articolo 8 capoverso 5 non si applica alle valutazioni eseguite prima dell’entrata in vigore della presente ordinanza.
 
@@ -545,7 +545,7 @@ Allegato 1
 | 4 | Austria* |  |
 | 5 | Belgio* |  |
 | 6 | Bulgaria*** |  |
-| 7 | Canada*** | Un adeguato livello di protezione dei dati è garantito se si applica la legge federale canadese «Loi sur la protection des renseignements personnels et les documents électroniques», del 13 aprile 2000[^6] nella sfera privata o una legge sostanzialmente simile di una provincia canadese. La legge federale si applica ai dati personali raccolti, trattati o comunicati nell’ambito di attività commerciali, a prescindere dal fatto che si tratti di organizzazioni quali associazioni, società di persone, singole persone o organizzazioni sindacali oppure di imprese disciplinate dal diritto federale quali installazioni, opere, imprese o attività imprenditoriali che ricadono sotto la competenza legislativa del Parlamento canadese. Le province Québec, British Columbia e Alberta hanno emanato una legge sostanzialmente simile alla legge federale; le province Ontario, New Brunswick, Terranova, Labrador e Nuova Scozia hanno emanato una legge sostanzialmente simile alla legge federale nell’ambito dei dati sanitari. In tutte le province canadesi la legge federale si applica ai dati personali ottenuti, trattati o comunicati alle imprese disciplinate dal diritto federale, compresi i dati sugli impiegati di queste imprese. La legge federale si applica anche ai dati personali trasmessi in un’altra provincia o in un altro Paese nell’ambito di attività commerciali. |
+| 7 | Canada*** | Un adeguato livello di protezione dei dati è garantito se si applica la legge federale canadese «Loi sur la protection des renseignements personnels et les documents électroniques», del 13 aprile 2000[^7] nella sfera privata o una legge sostanzialmente simile di una provincia canadese. La legge federale si applica ai dati personali raccolti, trattati o comunicati nell’ambito di attività commerciali, a prescindere dal fatto che si tratti di organizzazioni quali associazioni, società di persone, singole persone o organizzazioni sindacali oppure di imprese disciplinate dal diritto federale quali installazioni, opere, imprese o attività imprenditoriali che ricadono sotto la competenza legislativa del Parlamento canadese. Le province Québec, British Columbia e Alberta hanno emanato una legge sostanzialmente simile alla legge federale; le province Ontario, New Brunswick, Terranova, Labrador e Nuova Scozia hanno emanato una legge sostanzialmente simile alla legge federale nell’ambito dei dati sanitari. In tutte le province canadesi la legge federale si applica ai dati personali ottenuti, trattati o comunicati alle imprese disciplinate dal diritto federale, compresi i dati sugli impiegati di queste imprese. La legge federale si applica anche ai dati personali trasmessi in un’altra provincia o in un altro Paese nell’ambito di attività commerciali. |
 | 8 | Cipro*** |  |
 | 9 | Croazia*** |  |
 | 10 | Danimarca* |  |
@@ -582,9 +582,9 @@ Allegato 1
 | 41 | Slovenia* |  |
 | 42 | Svezia* |  |
 | 43 | Uruguay*** |  |
-| 44 | Stati Uniti*** | Per i dati personali trattati dalle organizzazioni certificate secondo i principi del quadro per la protezione dei dati tra la Svizzera e gli Stati Uniti[^7] è garantito un adeguato livello di protezione in virtù delle garanzie previste dal decreto presidenziale 14086 del 7 ottobre 2022[^8], dal regolamento del procuratore generale degli Stati Uniti del 7 ottobre 2022[^9] sul Tribunale del riesame in materia di protezione dei dati, dalla direttiva 126 della comunità dell’intelligence (procedure di attuazione del meccanismo di ricorso in materia di intelligence secondo il decreto presidenziale 14086) emanata il 6 dicembre 2022[^10] dalla direzione dell’intelligence nazionale, nonché in virtù della designazione della Svizzera il 7 giugno 2024[^11] come Stato che beneficia del meccanismo di ricorso a due livelli, compreso l’accesso al Tribunale del riesame in materia di protezione dei dati. |
+| 44 | Stati Uniti*** | Per i dati personali trattati dalle organizzazioni certificate secondo i principi del quadro per la protezione dei dati tra la Svizzera e gli Stati Uniti[^8] è garantito un adeguato livello di protezione in virtù delle garanzie previste dal decreto presidenziale 14086 del 7 ottobre 2022[^9], dal regolamento del procuratore generale degli Stati Uniti del 7 ottobre 2022[^10] sul Tribunale del riesame in materia di protezione dei dati, dalla direttiva 126 della comunità dell’intelligence (procedure di attuazione del meccanismo di ricorso in materia di intelligence secondo il decreto presidenziale 14086) emanata il 6 dicembre 2022[^11] dalla direzione dell’intelligence nazionale, nonché in virtù della designazione della Svizzera il 7 giugno 2024[^12] come Stato che beneficia del meccanismo di ricorso a due livelli, compreso l’accesso al Tribunale del riesame in materia di protezione dei dati. |
 
-- * La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali secondo la direttiva (UE) 2016/680[^12].
+- * La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali secondo la direttiva (UE) 2016/680[^13].
 - ** La valutazione dell’adeguatezza della protezione dei dati include la comunicazione di dati personali in base a una decisione di esecuzione della Commissione europea che constata l’adeguatezza della protezione dei dati secondo la direttiva (UE) 2016/680.
 - *** La valutazione dell’adeguatezza della protezione dei dati non include la comunicazione di dati personali nel quadro della cooperazione prevista dalla direttiva (UE) 2016/680.
 
@@ -596,25 +596,26 @@ Allegato 2
 
 I
 
-L’ordinanza del 14 giugno 1993[^13] relativa alla legge federale sulla protezione dei dati (OLPD) è abrogata.
+L’ordinanza del 14 giugno 1993[^14] relativa alla legge federale sulla protezione dei dati (OLPD) è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^14]
+...[^15]
 
 [^1]: RS 235.1
 [^2]: RS 152.3
-[^3]: Nuovo testo giusta il n. II 7 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^4]: RS 172.041.1
-[^5]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
-[^6]: Il testo della legge federale canadese è reperibile al seguente indirizzo: https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html
-[^7]: I principi sono reperibili al seguente indirizzo: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3.
-[^8]: Il decreto presidenziale 14086 è reperibile al seguente indirizzo: www.state.gov/executive-order-14086-policy-and-procedures/.
-[^9]: Il regolamento è reperibile al seguente indirizzo: www.federalregister.gov/ documents/2022/10/14/2022-22234/data-protection-review-court.
-[^10]: La direttiva è reperibile al seguente indirizzo: www.dni.gov/files/documents/ICD/ ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
-[^11]: La designazione è reperibile al seguente indirizzo: www.justice.gov/opcl/media/1355326/dl?inline.
-[^12]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
-[^13]: [RU 1993 1962; 2000 1227 all. n. II 7; 2006 2331 all. 2 n. 3, 4705 n. II 24, 2007 4993, 2008 189, 2010 3399; 2012 5521]
-[^14]: Le mod. possono essere consultate alla RU 2022 568.
+[^3]: Nuovo testo giusta la cifra II n. 7 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^4]: Abrogato dall’all. n. 2 dell’O del 7 mar. 2025 sulla cibersicurezza, con effetto dal 1° apr. 2025 (RU 2025 169).
+[^5]: RS 172.041.1
+[^6]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
+[^7]: Il testo della legge federale canadese è reperibile al seguente indirizzo: https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html
+[^8]: I principi sono reperibili al seguente indirizzo: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3.
+[^9]: Il decreto presidenziale 14086 è reperibile al seguente indirizzo: www.state.gov/executive-order-14086-policy-and-procedures/.
+[^10]: Il regolamento è reperibile al seguente indirizzo: www.federalregister.gov/ documents/2022/10/14/2022-22234/data-protection-review-court.
+[^11]: La direttiva è reperibile al seguente indirizzo: www.dni.gov/files/documents/ICD/ ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
+[^12]: La designazione è reperibile al seguente indirizzo: www.justice.gov/opcl/media/1355326/dl?inline.
+[^13]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio GU L 119/89 del 4.5.2016, pag. 89.
+[^14]: [RU 1993 1962; 2000 1227 all. cifra II n. 7; 2006 2331 all. 2 n. 3, 4705 cifra II n. 24, 2007 4993, 2008 189, 2010 3399; 2012 5521]
+[^15]: Le mod. possono essere consultate alla RU 2022 568.
