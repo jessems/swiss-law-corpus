@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Bundesgesetz vom 21. Juni 2019 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250101-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das öffentliche Beschaffungswesen
 
 (BöB)
 
-vom 21. Juni 2019 (Stand am 1. Januar 2025)
+vom 21. Juni 2019 (Stand am 1. April 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -616,6 +616,7 @@ Die Auftraggeberin kann eine Anbieterin von einem Vergabeverfahren ausschliessen
 - d. Sie befinden sich in einem Pfändungs- oder Konkursverfahren.
 - e. Sie haben Bestimmungen über die Bekämpfung der Korruption verletzt.
 - f. Sie widersetzen sich angeordneten Kontrollen.
+- f<sup>bis</sup>.[^15] Sie beheben eine Schwachstelle in der von ihnen hergestellten Hard- oder Software nicht innert der Frist, die das Bundesamt für Cybersicherheit nach Artikel 73*b* Absatz 3 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^16] gesetzt hat.
 - g. Sie bezahlen fällige Steuern oder Sozialabgaben nicht.
 - h. Sie haben frühere öffentliche Aufträge mangelhaft erfüllt oder liessen in anderer Weise erkennen, keine verlässlichen und vertrauenswürdigen Vertragspartnerinnen zu sein.
 - i. Sie waren an der Vorbereitung der Beschaffung beteiligt, und der dadurch entstehende Wettbewerbsnachteil der anderen Anbieterinnen kann nicht mit geeigneten Mitteln ausgeglichen werden.
@@ -631,8 +632,8 @@ Die Auftraggeberin kann überdies Massnahmen nach Absatz 1 treffen, wenn hinreic
 - d. Sie haben gegen anerkannte Berufsregeln verstossen oder Handlungen oder Unterlassungen begangen, die ihre berufliche Ehre oder Integrität beeinträchtigen.
 - e. Sie sind insolvent.
 - f. Sie missachten die Arbeitsschutzbestimmungen, die Arbeitsbedingungen, die Bestimmungen über die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit, die Bestimmungen über die Vertraulichkeit und die Bestimmungen des schweizerischen Umweltrechts oder die vom Bundesrat bezeichneten internationalen Übereinkommen zum Schutz der Umwelt.
-- g. Sie haben Melde- oder Bewilligungspflichten nach dem BGSA[^15] verletzt.
-- h. Sie verstossen gegen das Bundesgesetz vom 19. Dezember 1986[^16] gegen den unlauteren Wettbewerb.
+- g. Sie haben Melde- oder Bewilligungspflichten nach dem BGSA[^17] verletzt.
+- h. Sie verstossen gegen das Bundesgesetz vom 19. Dezember 1986[^18] gegen den unlauteren Wettbewerb.
 
 ###### Art. 45 Sanktionen
 
@@ -832,13 +833,13 @@ Durch Beschwerde anfechtbar sind ausschliesslich die folgenden Verfügungen:
 
 ###### Art. 55 Anwendbares Recht
 
-Das Verfügungs- und das Beschwerdeverfahren richten sich nach den Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^17] (VwVG), soweit das vorliegende Gesetz nichts anderes bestimmt.
+Das Verfügungs- und das Beschwerdeverfahren richten sich nach den Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^19] (VwVG), soweit das vorliegende Gesetz nichts anderes bestimmt.
 
 ###### Art. 56 Beschwerdefrist, Beschwerdegründe und Legitimation
 
 <sup>1</sup> Beschwerden müssen schriftlich und begründet innert 20 Tagen seit Eröffnung der Verfügung eingereicht werden.
 
-<sup>2</sup> Die Bestimmungen des VwVG[^18] und des Bundesgerichtsgesetzes vom 17. Juni 2005[^19] über den Fristenstillstand finden keine Anwendung auf die Vergabeverfahren nach dem vorliegenden Gesetz.
+<sup>2</sup> Die Bestimmungen des VwVG[^20] und des Bundesgerichtsgesetzes vom 17. Juni 2005[^21] über den Fristenstillstand finden keine Anwendung auf die Vergabeverfahren nach dem vorliegenden Gesetz.
 
 <sup>3</sup> Die Angemessenheit einer Verfügung kann im Rahmen eines Beschwerdeverfahrens nicht überprüft werden.
 
@@ -905,7 +906,7 @@ Vergabeverfahren, die vor Inkrafttreten dieses Gesetzes eingeleitet wurden, werd
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2021[^20]
+Datum des Inkrafttretens: 1. Januar 2021[^22]
 
 Anhang 1
 
@@ -947,7 +948,7 @@ Als Waren im Staatsvertragsbereich gelten:
 
 ### 1.2 Liste des zivilen Materials für Verteidigung und Sicherheit
 
-|  | Nomenklatur des Harmonisierten Systems (HS)[^21] |
+|  | Nomenklatur des Harmonisierten Systems (HS)[^23] |
 |---|---|
 | 1. Salz; Schwefel; Erden und Steine; Gips; Kalk und Zement | Kapitel 25 |
 | 2. Erze, Schlacken und Aschen | Kapitel 26 |
@@ -1055,7 +1056,7 @@ Als Dienstleistungen im Staatsvertragsbereich gelten die nachfolgend aufgeführt
 | 15. Buchführung, -haltung und -prüfung | 862 |
 | 16. Steuerberatung | 863 |
 | 17. Markt- und Meinungsforschung | 864 |
-| 18. Unternehmungsberatung und verbundene Dienstleistungen | 865, 866[^22] |
+| 18. Unternehmungsberatung und verbundene Dienstleistungen | 865, 866[^24] |
 | 19. Architektur, technische Beratung und Planung; integrierte technische Leistungen; Stadt- und Landschaftsplanung; zugehörige wissenschaftliche und technische Beratung; technische Versuche und Analysen | 867 |
 | 20. Werbung | 871 |
 | 21. Gebäudereinigung und Hausverwaltung | 874, 82201–82206 |
@@ -1072,7 +1073,7 @@ Anhang 4
 
 (Art. 8 Abs. 4, 16 und 20 Abs. 1)
 
-# Schwellenwerte[^23]
+# Schwellenwerte[^25]
 
 ## 1 Schwellenwerte für Beschaffungen im Staatsvertragsbereich
 
@@ -1134,14 +1135,14 @@ Anhang 6
 
 Als Kernübereinkommen der ILO im Sinne von Artikel 12 Absatz 2 gelten die folgenden Übereinkommen:
 
-- 1. Übereinkommen Nr. 29 vom 28. Juni 1930[^24] über Zwangs- oder Pflichtarbeit;
-- 2. Übereinkommen Nr. 87 vom 9. Juli 1948[^25] über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes;
-- 3. Übereinkommen Nr. 98 vom 1. Juli 1949[^26] über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen;
-- 4. Übereinkommen Nr. 100 vom 29. Juni 1951[^27] über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit;
-- 5. Übereinkommen Nr. 105 vom 25. Juni 1957[^28] über die Abschaffung der Zwangsarbeit;
-- 6. Übereinkommen Nr. 111 vom 25. Juni 1958[^29] über die Diskriminierung in Beschäftigung und Beruf;
-- 7. Übereinkommen Nr. 138 vom 26. Juni 1973[^30] über das Mindestalter für die Zulassung zur Beschäftigung;
-- 8. Übereinkommen Nr. 182 vom 17. Juni 1999[^31] über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit.
+- 1. Übereinkommen Nr. 29 vom 28. Juni 1930[^26] über Zwangs- oder Pflichtarbeit;
+- 2. Übereinkommen Nr. 87 vom 9. Juli 1948[^27] über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes;
+- 3. Übereinkommen Nr. 98 vom 1. Juli 1949[^28] über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen;
+- 4. Übereinkommen Nr. 100 vom 29. Juni 1951[^29] über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit;
+- 5. Übereinkommen Nr. 105 vom 25. Juni 1957[^30] über die Abschaffung der Zwangsarbeit;
+- 6. Übereinkommen Nr. 111 vom 25. Juni 1958[^31] über die Diskriminierung in Beschäftigung und Beruf;
+- 7. Übereinkommen Nr. 138 vom 26. Juni 1973[^32] über das Mindestalter für die Zulassung zur Beschäftigung;
+- 8. Übereinkommen Nr. 182 vom 17. Juni 1999[^33] über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit.
 
 Anhang 7
 
@@ -1151,13 +1152,13 @@ Anhang 7
 
 I
 
-Das Bundesgesetz vom 16. Dezember 1994[^32] über das öffentliche Beschaffungswesen wird aufgehoben.
+Das Bundesgesetz vom 16. Dezember 1994[^34] über das öffentliche Beschaffungswesen wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^33]
+…[^35]
 
 [^1]: SR 101
 [^2]: BBl 2017 2175
@@ -1173,22 +1174,24 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^12]: Fassung gemäss Ziff. II 1 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
 [^13]: CPV = «Common Procurement Vocabulary» (Gemeinsames Vokabular für öffentliche Aufträge der Europäischen Union)
 [^14]: CPC = «Central Product Classification» (Zentrale Gütersystematik der Vereinten Nationen)
-[^15]: SR 822.41
-[^16]: SR 241
-[^17]: SR 172.021
-[^18]: SR 172.021
-[^19]: SR 173.110
-[^20]: BRB vom 12. Febr. 2020
-[^21]: Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11)
-[^22]: Ohne Schiedsgerichts- und Schlichtungsleistungen.
-[^23]: Die Schwellenwerte in Schweizerfranken gelten für die Jahre 2024 und 2025.
-[^24]: SR 0.822.713.9
-[^25]: SR 0.822.719.7
-[^26]: SR 0.822.719.9
-[^27]: SR 0.822.720.0
-[^28]: SR 0.822.720.5
-[^29]: SR 0.822.721.1
-[^30]: SR 0.822.723.8
-[^31]: SR 0.822.728.2
-[^32]: [AS 1996 508; 1997 2465 Anhang Ziff. 3; 2006 2197 Anhang Ziff. 11; 2007 5635 Art. 25 Ziff. 1; 2011 5659 Anhang Ziff. 1, 6515 Art. 26 Ziff. 1; 2012 3655 Ziff. I 2; 2015 773; 2017 7563 Anhang Ziff. II 1; 2019 4101 Art. 1]
-[^33]: Die Änderungen können unter AS 2020 641 konsultiert werden.
+[^15]: Eingefügt durch Ziff. II 1 des BG vom 29. Sept. 2023 (Einführung einer Meldepflicht für Cyberangriffe auf kritische Infrastrukturen), in Kraft seit 1. April 2025 (AS 2024 257; 2025 168, 173; BBl 2023 84).
+[^16]: SR 128
+[^17]: SR 822.41
+[^18]: SR 241
+[^19]: SR 172.021
+[^20]: SR 172.021
+[^21]: SR 173.110
+[^22]: BRB vom 12. Febr. 2020
+[^23]: Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11)
+[^24]: Ohne Schiedsgerichts- und Schlichtungsleistungen.
+[^25]: Die Schwellenwerte in Schweizerfranken gelten für die Jahre 2024 und 2025.
+[^26]: SR 0.822.713.9
+[^27]: SR 0.822.719.7
+[^28]: SR 0.822.719.9
+[^29]: SR 0.822.720.0
+[^30]: SR 0.822.720.5
+[^31]: SR 0.822.721.1
+[^32]: SR 0.822.723.8
+[^33]: SR 0.822.728.2
+[^34]: [AS 1996 508; 1997 2465 Anhang Ziff. 3; 2006 2197 Anhang Ziff. 11; 2007 5635 Art. 25 Ziff. 1; 2011 5659 Anhang Ziff. 1, 6515 Art. 26 Ziff. 1; 2012 3655 Ziff. I 2; 2015 773; 2017 7563 Anhang Ziff. II 1; 2019 4101 Art. 1]
+[^35]: Die Änderungen können unter AS 2020 641 konsultiert werden.
