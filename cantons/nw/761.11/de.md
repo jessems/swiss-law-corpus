@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250375/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Gesetz über die Sozialhilfe
 (Sozialhilfeverordnung, SHV)
-vom 16. Dezember 2014 (Stand 1. Januar 2025)
+vom 16. Dezember 2014 (Stand 1. April 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57
@@ -84,9 +84,7 @@ anderer Kantone sowie mit dem Bund beziehungsweise mit ausländischen Staaten;
 die Koordination der fördernden Sozialhilfe;
 3.
 die Sozialplanung;
-4.
-die Gewährung von wirtschaftlicher Sozialhilfe gegenüber Personen gemäss Art. 28 Abs. 1 SHG5); vorbehalten bleibt § 5 Abs. 1
-der Vollzugsverordnung zum Einführungsgesetz zum Ausländerrecht (Ausländerverordnung)6);
+4. * …
 5.
 die Anordnung von Rückerstattung von wirtschaftlicher Sozialhilfe, die vom Kanton gewährt wurde.
 2
@@ -101,22 +99,23 @@ ist.
 
 Es hat insbesondere folgende Aufgaben:
 1.
-die Koordination sämtlicher Bestrebungen der privaten und öffentlichen Sozialhilfe gemäss Art. 8 Abs. 2 SHG7);
+die Koordination sämtlicher Bestrebungen der privaten und öffentlichen Sozialhilfe gemäss Art. 8 Abs. 2 SHG5);
 2.
 die Durchführung von Präventionsveranstaltungen, die Förderung
 der Prävention sowie die Leistung organisatorischer Hilfe bei Präventionsvorhaben;
 3.
 die Abklärung und Antragstellung zu Gesuchen auf Gewährung
-von fördernder Sozialhilfe gemäss Art. 10 Ziff. 2 SHG8);
+von fördernder Sozialhilfe gemäss Art. 10 Ziff. 2 SHG6);
+4.
+die Leistung von persönlicher Sozialhilfe durch Beratung und
+Betreuung;
+5.
+die Vermittlung von hilfebedürftigen und hilfeempfangenden Personen an Institutionen der Sozialhilfe;
 2
 
 NG 761.1
 NG 761.1
 6)
-NG 122.21
-7)
-NG 761.1
-8)
 NG 761.1
 4)
 5)
@@ -124,13 +123,8 @@ NG 761.1
 2
 
 761.11
-4.
-
-die Leistung von persönlicher Sozialhilfe durch Beratung und
-Betreuung;
-5.
-die Vermittlung von hilfebedürftigen und hilfeempfangenden Personen an Institutionen der Sozialhilfe;
 6.
+
 die Budgetberatung, die freiwillige Einkommensverwaltung und
 die Beratung bezüglich einer Schuldensanierung;
 7. * die Durchführung der Inkassohilfe;
@@ -144,7 +138,15 @@ die vom Kanton gewährt wurde;
 11. * die Abklärungen im Zusammenhang mit Adoptionsverfahren im
 Auftrag der Justizbehörden sowie die Auskunftserteilung bei der
 Herkunftssuche; und
-12. * die Erteilung der Bewilligungen gemäss Art. 13 Abs. 1 lit. b PAVO9), einschliesslich der Aufsicht.
+12. * die Erteilung der Bewilligungen gemäss Art. 13 Abs. 1 lit. b PAVO7), einschliesslich der Aufsicht.
+§ 4a *
+
+Amt für Asyl und Flüchtlinge
+
+Die Zuständigkeit für bestimmte ausländische Personen richtet sich
+nach der Ausländerverordnung8).
+1
+
 § 5
 
 Kantonale Sozialkommission
@@ -169,9 +171,11 @@ die Abteilungsleiterinnen und Abteilungsleiter der zuständigen Direktion; und
 weitere bei bestimmten Geschäften durch den Vorsitz beigezogene Fachpersonen.
 2
 
-9)
+7)
+8)
 
 SR 221.222.338
+NG 122.21
 
 3
 
@@ -192,7 +196,7 @@ Die kantonale Sozialkommission ist jährlich zu mindestens zwei Sitzungen einzub
 1
 
 Das Verfahren richtet sich sinngemäss nach den Bestimmungen der
-Landratsgesetzgebung10).
+Landratsgesetzgebung9).
 2
 
 § 6a *
@@ -228,7 +232,7 @@ Bedarf
 Der notwendige Lebensunterhalt im Sinne eines sozialen Existenzminimums umfasst insbesondere Ernährung, Unterkunft, Kleidung, Körperpflege, Hausrat, Hausrat- und Privathaftpflichtversicherungen sowie medizinische Grundversorgung.
 1
 
-10)
+9)
 
 4
 
@@ -245,7 +249,7 @@ oder nicht in ausreichendem Masse besondere Mittel zur Verfügung stehen, kann e
 Bemessung
 
 Die Bemessung der wirtschaftlichen Sozialhilfe:
-1. * orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)11) in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und
+1. * orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)10) in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und
 per 1. Januar 2023;
 2.
 richtet sich nach den in Anhang 1 aufgeführten Abweichungen
@@ -265,28 +269,13 @@ Interkantonale Verhältnisse
 
 Ansprüche der Politischen Gemeinde gegenüber einem andern Kanton
 oder dem Ausland sind im Rahmen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz,
-ZUG)12) über die Direktion beim zahlungspflichtigen Gemeinwesen geltend zu machen.
+ZUG)11) über die Direktion beim zahlungspflichtigen Gemeinwesen geltend zu machen.
 1
 
-§ 10
+§ 10 *
 
-Wirtschaftliche Sozialhilfe für bestimmte ausländische
-Personen
+…
 
-Die Direktion hat die Sozialbehörde der Wohnsitzgemeinde über die
-Gewährung oder Aufhebung der Leistung von wirtschaftlicher Sozialhilfe
-für anerkannte Flüchtlinge zu informieren.
-1
-
-11)
-12)
-
-www.skos.ch
-SR 851.1
-
-5
-
-761.11
 2.2 Alimentenhilfe *
 § 11
 
@@ -296,6 +285,15 @@ Die unterhaltsberechtigte Person beziehungsweise deren gesetzliche
 Vertretung hat den Anspruch auf Inkassohilfe und Alimentenbevorschussung geltend zu machen. *
 1
 
+10)
+11)
+
+www.skos.ch
+SR 851.1
+
+5
+
+761.11
 Die Geltendmachung hat durch die Unterzeichnung einer Inkassovollmacht mit Abtretungserklärung zu erfolgen; die Abtretungserklärung ermächtigt das kantonale Sozialamt, die rückständigen und laufenden Unterhaltsbeiträge einzukassieren und die eingehenden Zahlungen für laufende Unterhaltsbeiträge mit den bevorschussten laufenden Unterhaltsbeiträgen zu verrechnen.
 2
 
@@ -304,7 +302,7 @@ Die Geltendmachung hat durch die Unterzeichnung einer Inkassovollmacht mit Abtre
 Inkassohilfe
 1. anerkannte Unterhaltstitel *
 
-Als anerkannte Unterhaltstitel für die Inkassohilfe gelten die Unterhaltstitel gemäss Art. 4 der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV)13). *
+Als anerkannte Unterhaltstitel für die Inkassohilfe gelten die Unterhaltstitel gemäss Art. 4 der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV)12). *
 2
 …*
 1
@@ -331,20 +329,11 @@ Alimentenbevorschussung
 1. anerkannte Unterhaltstitel *
 
 Als anerkannte Unterhaltstitel für die Alimentenbevorschussung gelten
-die Unterhaltstitel gemäss Art. 4 InkHV14). *
+die Unterhaltstitel gemäss Art. 4 InkHV13). *
 2
 …*
 1
 
-13)
-14)
-
-6
-
-SR 211.214.32
-SR 211.214.32
-
-761.11
 § 15
 
 2. Umfang
@@ -352,7 +341,16 @@ SR 211.214.32
 Der bevorschusste Betrag entspricht dem im Unterhaltstitel anerkannten und nicht geleisteten Betrag, höchstens jedoch der Differenz zwischen den anrechenbaren Ausgaben und den anrechenbaren Einnahmen. *
 1
 
-Der bevorschusste Betrag darf die einfache maximale Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)15)2 nicht übersteigen.
+12)
+13)
+
+6
+
+SR 211.214.32
+SR 211.214.32
+
+761.11
+Der bevorschusste Betrag darf die einfache maximale Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)14)2 nicht übersteigen.
 2
 
 § 16
@@ -361,7 +359,7 @@ Der bevorschusste Betrag darf die einfache maximale Waisenrente gemäss dem Bund
 a) allgemein
 
 Die Festlegung der anrechenbaren Ausgaben und Einnahmen richtet
-sich grundsätzlich nach Art. 10 und 11 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)16); vorbehalten bleiben abweichende Regelungen in § 17
+sich grundsätzlich nach Art. 10 und 11 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)15); vorbehalten bleiben abweichende Regelungen in § 17
 und § 18.
 1
 
@@ -378,38 +376,40 @@ ein Jahr.
 b) anrechenbare Ausgaben
 
 Bei den anrechenbaren Ausgaben gelten folgende Abweichungen zu
-Art. 10 ELG17); als Ausgaben sind anrechenbar:
+Art. 10 ELG16); als Ausgaben sind anrechenbar:
 1. * für Mieterinnen und Mieter der Nettomietzins und die Mietnebenkosten gemäss Mietvertrag bis zum höheren Höchstbetrag gemäss Art. 10 Abs. 1 lit. b ELG oder gemäss der wirtschaftlichen
 Sozialhilfe;
-1
-
-SR 831.10
-SR 831.30
-17)
-SR 831.30
-15)
-16)
-
-7
-
-761.11
-2. *
-
-3. *
-4. *
-5. *
-
-für Wohneigentümerinnen und Wohneigentümer in Abweichung
+2. * für Wohneigentümerinnen und Wohneigentümer in Abweichung
 von Art. 10 Abs. 1 lit. b und Art. 10 Abs. 3 lit. b ELG:
 a) * der Eigenmietwert gemäss Art. 24 des Gesetzes über die
 Steuern des Kantons und der Gemeinden (Steuergesetz,
-StG)18) sowie die Pauschale für Nebenkosten gemäss der
+StG)17) sowie die Pauschale für Nebenkosten gemäss der
 Verordnung über die Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELV)19); es sei
+Hinterlassenen- und Invalidenversicherung (ELV)18); es sei
 denn, die Ansätze der wirtschaftlichen Sozialhilfe sind höher; und
 b)
 die Hypothekarzinsen sowie die Gebäudeunterhaltskosten,
 höchstens jedoch bis zur Höhe des Bruttoertrags der Liegenschaft;
+1
+
+SR 831.10
+SR 831.30
+16)
+SR 831.30
+17)
+NG 521.1
+18)
+SR 831.301
+14)
+15)
+
+7
+
+761.11
+3. *
+4. *
+5. *
+
 die Kosten für Krankenversicherungsprämien, Selbstbehalte und
 Franchise. Die Berechnung wird nach den Grundsätzen der
 wirtschaftlichen Sozialhilfe vorgenommen;
@@ -430,40 +430,36 @@ gestützt auf die Ausgaben und Einnahmen der Inhaberin beziehungsweise des Inhab
 c) anrechenbare Einnahmen
 
 Bei den anrechenbaren Einnahmen gelten folgende Abweichungen zu
-Art. 11 ELG20); als Einnahmen sind anrechenbar:
+Art. 11 ELG19); als Einnahmen sind anrechenbar:
 1.
 die tatsächlich geleistete oder angerechnete Entschädigung für
 die Haushaltführung gemäss Abs. 2;
 2.
-die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB21);
+die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB20);
 3.
 die Hilflosenentschädigungen der Sozialversicherungen;
 4.
 die Stipendien und anderen Ausbildungsbeihilfen;
-1
-
-NG 521.1
-SR 831.301
-20)
-SR 831.30
-21)
-SR 210
-18)
-19)
-
-8
-
-761.11
 5.
-6.
-
 die Prämienverbilligung für die Krankenversicherung;
-für Inhaberinnen und Inhaber von Wohneigentum der Eigenmietwert gemäss Art. 24 StG22).
+6.
+für Inhaberinnen und Inhaber von Wohneigentum der Eigenmietwert gemäss Art. 24 StG21).
+1
 
 Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende Person leben, haben die von ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die Haushaltführung, abzugelten; die Abgeltung richtet sich
 nach den Höchstansätzen gemäss SKOS-Richtlinien für die Haushaltsführung und nach dem Grad der Erwerbstätigkeit. *
 2
 
+SR 831.30
+SR 210
+21)
+NG 521.1
+19)
+20)
+
+8
+
+761.11
 § 19
 
 4. mehrere Schuldnerinnen oder Schuldner
@@ -484,33 +480,26 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
 A1 Anhang 1: Abweichungen von den Skos-Richtlinien (§ 8 SHV)
 § A1-1
-Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG23) bis auf das
-bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel F.2 der SKOS-Richtlinien24)). *
+Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG22) bis auf das
+bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel F.2 der SKOS-Richtlinien23)). *
 1
 
-NG 521.1
-NG 761.1
-24)
-www.skos.ch
-22)
-23)
-
-9
-
-761.11
 A2 Anhang 2: Verbindliche Richtlinien der kantonalen
 Sozialkommission (§ 8 SHV)
 § A1-2
 Die Mietzinsrichtlinien gemäss Kapitel C.4 der "Richtlinien des Kantons
-Nidwalden zur Bemessung und Ausrichtung von wirtschaftlicher Sozialhilfe" vom 14. November 2024 der kantonalen Sozialkommission 25) sind
+Nidwalden zur Bemessung und Ausrichtung von wirtschaftlicher Sozialhilfe" vom 14. November 2024 der kantonalen Sozialkommission 24) sind
 verbindlich. *
 1
 
-25)
-
+NG 761.1
+www.skos.ch
+24)
 Die Richtlinien sind bei der Gesundheits- und Sozialdirektion einsehbar.
+22)
+23)
 
-10
+9
 
 761.11
 
@@ -875,7 +864,7 @@ geändert
 
 2023-030
 
-11
+10
 
 761.11
 Beschluss
@@ -908,7 +897,37 @@ geändert
 
 2025-005
 
-12
+18.03.2025
+
+01.04.2025
+
+§ 3 Abs. 2, 4.
+
+aufgehoben
+
+2025-015
+
+18.03.2025
+
+01.04.2025
+
+§ 4a
+
+eingefügt
+
+2025-015
+
+18.03.2025
+
+01.04.2025
+
+§ 10
+
+aufgehoben
+
+2025-015
+
+11
 
 761.11
 
@@ -932,6 +951,16 @@ Erlass
 Erstfassung
 
 A 2014, 2355
+
+§ 3 Abs. 2, 4.
+
+18.03.2025
+
+01.04.2025
+
+aufgehoben
+
+2025-015
 
 § 4 Abs. 2, 7.
 
@@ -982,6 +1011,16 @@ geändert
 eingefügt
 
 2023-030
+
+§ 4a
+
+18.03.2025
+
+01.04.2025
+
+eingefügt
+
+2025-015
 
 § 6a
 
@@ -1052,6 +1091,16 @@ A 2021, 2305
 geändert
 
 2023-003
+
+§ 10
+
+18.03.2025
+
+01.04.2025
+
+aufgehoben
+
+2025-015
 
 Titel 2.2
 
@@ -1243,6 +1292,19 @@ geändert
 
 2023-030
 
+12
+
+761.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 17 Abs. 1, 4.
 
 22.08.2023
@@ -1273,19 +1335,6 @@ geändert
 
 2023-030
 
-13
-
-761.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § A1-1 Abs. 1
 
 21.01.2025
@@ -1306,4 +1355,4 @@ geändert
 
 2025-005
 
-14
+13
