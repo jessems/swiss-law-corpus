@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Loi fédérale du 21 juin 2019 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250101-fr-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les marchés publics
 
 (LMP)
 
-du 21 juin 2019 (État le 1<sup>er</sup> janvier 2025)
+du 21 juin 2019 (État le 1<sup>er</sup> avril 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -616,6 +616,7 @@ L’adjudicateur peut exclure un soumissionnaire de la procédure d’adjudicati
 - d. fait l’objet d’une procédure de saisie ou de faillite;
 - e. a enfreint les dispositions relatives à la lutte contre la corruption;
 - f. refuse de se soumettre aux contrôles qui ont été ordonnés;
+- f<sup>bis</sup>.[^15] n’élimine pas une vulnérabilité du matériel informatique ou du logiciel qu’il a fabriqué dans le délai fixé par l’Office fédéral de la cybersécurité conformément à l’art. 73*b*, al. 3, de la loi du 18 décembre 2020 sur la sécurité de l’information[^16];
 - g. ne paie pas les impôts ou les cotisations sociales exigibles;
 - h. n’a pas exécuté correctement des marchés publics antérieurs ou s’est révélé d’une autre manière ne pas être un partenaire fiable;
 - i. a participé à la préparation du marché, sans que le désavantage concurrentiel qui en découle pour les autres soumissionnaires puisse être compensé par des moyens appropriés;
@@ -631,8 +632,8 @@ L’adjudicateur peut également prendre les mesures mentionnées à l’al. 1 l
 - d. a enfreint les règles professionnelles reconnues ou porté atteinte à son honneur ou à son intégrité professionnels par ses agissements ou omissions;
 - e. est insolvable;
 - f. ne respecte pas les dispositions relatives à la protection des travailleurs, les conditions de travail, les dispositions relatives à l’égalité de traitement salarial entre femmes et hommes, les dispositions relatives à la confidentialité, les dispositions du droit suisse en matière d’environnement ou les conventions internationales relatives à la protection de l’environnement déterminées par le Conseil fédéral;
-- g. a violé les obligations en matière d’annonce et d’autorisation mentionnées dans la LTN[^15];
-- h. viole la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^16].
+- g. a violé les obligations en matière d’annonce et d’autorisation mentionnées dans la LTN[^17];
+- h. viole la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^18].
 
 ###### Art. 45 Sanctions
 
@@ -832,13 +833,13 @@ Seules les décisions suivantes sont sujettes à recours:
 
 ###### Art. 55 Droit applicable
 
-Sauf disposition contraire de la présente loi, les procédures de décision et de recours sont régies par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^17].
+Sauf disposition contraire de la présente loi, les procédures de décision et de recours sont régies par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^19].
 
 ###### Art. 56 Délai et motifs de recours, qualité pour recourir
 
 <sup>1</sup> Les recours, dûment motivés, doivent être déposés par écrit dans un délai de 20 jours à compter de la notification de la décision.
 
-<sup>2</sup> Les dispositions de la PA[^18] et de la loi du 17 juin 2005 sur le Tribunal fédéral[^19] relatives à la suspension des délais ne s’appliquent pas aux procédures d’adjudication prévues par la présente loi.
+<sup>2</sup> Les dispositions de la PA[^20] et de la loi du 17 juin 2005 sur le Tribunal fédéral[^21] relatives à la suspension des délais ne s’appliquent pas aux procédures d’adjudication prévues par la présente loi.
 
 <sup>3</sup> L’opportunité d’une décision ne peut être examinée dans le cadre d’une procédure de recours.
 
@@ -905,7 +906,7 @@ Les procédures d’adjudication qui ont été lancées avant l’entrée en vig
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2021[^20]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2021[^22]
 
 Annexe 1
 
@@ -947,7 +948,7 @@ Sont considérées comme des marchandises soumises aux accords internationaux:
 
 ### 1.2 Liste du matériel civil pour la défense et la sécurité
 
-|  | Nomenclature du Système harmonisé (SH)[^21] |
+|  | Nomenclature du Système harmonisé (SH)[^23] |
 |---|---|
 | 1. Sel; soufre; terres et pierres; plâtres; chaux et ciments | chap. 25 |
 | 2. Minerais, scories et cendres | chap. 26 |
@@ -1053,7 +1054,7 @@ Sont considérés comme des services soumis aux accords internationaux les servi
 | 15. Services comptables, d’audit et de tenue de livres | 862 |
 | 16. Services de conseil fiscal | 863 |
 | 17. Services d’études de marché et de sondages | 864 |
-| 18. Services de conseil en gestion et services connexes | 865, 866[^22] |
+| 18. Services de conseil en gestion et services connexes | 865, 866[^24] |
 | 19. Services d’architecture; services d’ingénierie et services intégrés d’ingénierie; services d’aménagement urbain et d’architecture paysagère; services connexes de consultations scientifiques et techniques; services d’essais et d’analyses techniques | 867 |
 | 20. Services de publicité | 871 |
 | 21. Services de nettoyage de bâtiments et services de gestion de propriétés | 874, 82201–82206 |
@@ -1070,7 +1071,7 @@ Annexe 4
 
 (art. 8, al. 4, 16 et 20, al. 1)
 
-# Valeurs seuils[^23]
+# Valeurs seuils[^25]
 
 ## 1 Valeurs seuils applicables aux marchés soumis aux accords internationaux
 
@@ -1132,14 +1133,14 @@ Annexe 6
 
 Par conventions fondamentales de l’OIT au sens de l’art. 12, al. 2, on entend les conventions suivantes:
 
-- 1. Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire[^24];
-- 2. Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical[^25];
-- 3. Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l’application des principes du droit d’organisation et de négociation collective[^26];
-- 4. Convention n<sup>o</sup> 100 du 29 juin 1951 concernant l’égalité de rémunération entre la main-d’œuvre masculine et la main-d’œuvre féminine pour un travail de valeur égale[^27];
-- 5. Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l’abolition du travail forcé[^28];
-- 6. Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d’emploi et de profession[^29];
-- 7. Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l’âge minimum d’admission à l’emploi[^30];
-- 8. Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l’interdiction des pires formes de travail des enfants et l’action immédiate en vue de leur élimination[^31].
+- 1. Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire[^26];
+- 2. Convention n<sup>o</sup> 87 du 9 juillet 1948 concernant la liberté syndicale et la protection du droit syndical[^27];
+- 3. Convention n<sup>o</sup> 98 du 1<sup>er</sup> juillet 1949 concernant l’application des principes du droit d’organisation et de négociation collective[^28];
+- 4. Convention n<sup>o</sup> 100 du 29 juin 1951 concernant l’égalité de rémunération entre la main-d’œuvre masculine et la main-d’œuvre féminine pour un travail de valeur égale[^29];
+- 5. Convention n<sup>o</sup> 105 du 25 juin 1957 concernant l’abolition du travail forcé[^30];
+- 6. Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d’emploi et de profession[^31];
+- 7. Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l’âge minimum d’admission à l’emploi[^32];
+- 8. Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l’interdiction des pires formes de travail des enfants et l’action immédiate en vue de leur élimination[^33].
 
 Annexe 7
 
@@ -1149,13 +1150,13 @@ Annexe 7
 
 I
 
-La loi fédérale du 16 décembre 1994 sur les marchés publics[^32] est abrogée.
+La loi fédérale du 16 décembre 1994 sur les marchés publics[^34] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^33]
+…[^35]
 
 [^1]: RS 101
 [^2]: FF 2017 2013
@@ -1171,22 +1172,24 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^12]: Nouvelle teneur selon le ch. II 1 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^13]: CPV = «Common Procurement Vocabulary» (Vocabulaire commun pour les marchés publics de l’Union européenne)
 [^14]: CPC = «Central Product Classification» (Classification centrale des produits des Nations Unies)
-[^15]: RS 822.41
-[^16]: RS 241
-[^17]: RS 172.021
-[^18]: RS 172.021
-[^19]: RS 173.110
-[^20]: ACF du 12 fév. 2020
-[^21]: Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11)
-[^22]: À l’exclusion des services d’arbitrage et de conciliation.
-[^23]: Les valeurs seuils en francs suisses sont valables pour les années 2024 et 2025.
-[^24]: RS 0.822.713.9
-[^25]: RS 0.822.719.7
-[^26]: RS 0.822.719.9
-[^27]: RS 0.822.720.0
-[^28]: RS 0.822.720.5
-[^29]: RS 0.822.721.1
-[^30]: RS 0.822.723.8
-[^31]: RS 0.822.728.2
-[^32]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1]
-[^33]: Les mod. peuvent être consultées au RO 2020 641.
+[^15]: Introduite par le ch. II 1 de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1er avr. 2025 (RO 2024 257; 2025 168, 173; FF 2023 84).
+[^16]: RS 128
+[^17]: RS 822.41
+[^18]: RS 241
+[^19]: RS 172.021
+[^20]: RS 172.021
+[^21]: RS 173.110
+[^22]: ACF du 12 fév. 2020
+[^23]: Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11)
+[^24]: À l’exclusion des services d’arbitrage et de conciliation.
+[^25]: Les valeurs seuils en francs suisses sont valables pour les années 2024 et 2025.
+[^26]: RS 0.822.713.9
+[^27]: RS 0.822.719.7
+[^28]: RS 0.822.719.9
+[^29]: RS 0.822.720.0
+[^30]: RS 0.822.720.5
+[^31]: RS 0.822.721.1
+[^32]: RS 0.822.723.8
+[^33]: RS 0.822.728.2
+[^34]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1]
+[^35]: Les mod. peuvent être consultées au RO 2020 641.
