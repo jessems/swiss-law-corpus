@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/389"
 title: "Verordnung des BAZG vom 16. Juli 2024 über die technischen und betrieblichen Vorgaben für EETS- und NETS-Anbieter im Zusammenhang mit der Erhebung der leistungsabhängigen Schwerverkehrsabgabe (EETS- und NETS-Anbieter-Verordnung BAZG)"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/389/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2024-389-20240901-de-xml-2.xml"
+version: "2025-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/389/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2024-389-20250401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BAZG <br>über die technischen und betrieblichen Vorgaben für EE
 
 (EETS- und NETS-Anbieter-Verordnung BAZG)
 
-vom 16. Juli 2024 (Stand am 1. September 2024)
+vom 16. Juli 2024 (Stand am 1. April 2025)
 
 Das Bundesamt für Zoll und Grenzsicherheit (BAZG),
 
@@ -56,5 +56,5 @@ Anhang 2
 
 [^1]: SR 641.81
 [^2]: SR 641.811.423
-[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/389 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^3]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2025/132 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^4]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/389 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
