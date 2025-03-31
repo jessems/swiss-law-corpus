@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/229251/de"
+version: "2025-04-01"
+source: "https://www.lexfind.ch/tolv/251556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches *
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
-vom 24. April 1988 (Stand 1. Januar 2023)
+vom 24. April 1988 (Stand 1. April 2025)
 
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 52
 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -253,7 +254,7 @@ Art. 12 *
 
 Zentralschweizer BVG- und Stiftungsaufsicht
 
-Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) 5) ist zuständig für:
+Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)5) ist zuständig für:
 1.
 die Beaufsichtigung von Stiftungen, die ihrer Bestimmung nach
 dem Kanton oder mehreren Gemeinden angehören (Art. 84
@@ -451,7 +452,7 @@ Anwendbares Recht
 1. Korporationen
 
 Korporationsbürgerrecht, Stimm- und Wahlrecht, Mitanteil und Nutzung von Korporationsgütern sowie Organisation und Verwaltung der
-Korporationen richten sich nach der Korporationsgesetzgebung 7).
+Korporationen richten sich nach der Korporationsgesetzgebung7).
 1
 
 Art. 21
@@ -1115,7 +1116,7 @@ Art. 51
 
 Gebühren
 
-Die Gebühren richten sich nach der Gebührengesetzgebung 26).
+Die Gebühren richten sich nach der Gebührengesetzgebung26).
 
 Für die Errichtung eines Depots in der jeweiligen Wohnsitzgemeinde
 wird eine einmalige Gebühr erhoben.
@@ -1186,7 +1187,7 @@ Art. 50 ist nicht anwendbar.
 
 3
 
-Die Gebühren richten sich nach der Gebührengesetzgebung 27).
+Die Gebühren richten sich nach der Gebührengesetzgebung27).
 
 Art. 68 *
 
@@ -1407,7 +1408,7 @@ Landrat in einer Verordnung.
 2
 
 Bauten und feste Einrichtungen gemäss Art. 83c bedürfen zusätzlich
-einer Bewilligung nach der Planungs- und Baugesetzgebung 30). *
+einer Bewilligung nach der Planungs- und Baugesetzgebung30). *
 3
 
 Art. 83e *
@@ -1523,7 +1524,7 @@ Für Pflanzungen im Wald beträgt der Grenzabstand mindestens einen
 Meter.
 1
 
-Wird Wald neu angelegt, muss der Grenzabstand mindestens betragen:
+Wird Wald neu angelegt, muss der Abstand mindestens betragen: *
 1.
 gegenüber Bauzonen, Baulinien und Gebäuden: 30 m;
 2.
@@ -1575,13 +1576,13 @@ Bei der Zuteilung der Einfriedungsstrecke ist nicht nur die Länge der
 Strecke, sondern auch der mit dem einen oder andern Streckenteil verbundene Aufwand zu berücksichtigen.
 2
 
-26
-
-211.1
 Ist die Einfriedung nur für einen Anstösser nötig, hat dieser sie allein
 zu erstellen und zu unterhalten.
 3
 
+26
+
+211.1
 Art. 93
 
 2. entlang von öffentlichen Strassen
@@ -1744,8 +1745,7 @@ Hat der Eigentümer von abgelegenen Liegenschaften oder Wäldern
 keinen genügenden Weg von seinem Grundstück auf eine öffentliche
 Strasse, kann er beanspruchen, dass ihm die Nachbarn zwecks einer
 besseren Bewirtschaftung und zur Hebung der Ertragsfähigkeit gegen
-volle Entschädigung das Recht einräumen, eine Luftseilanlage oder
-eine Luftseilbahn zu errichten und zu betreiben.
+volle Entschädigung das Recht einräumen, eine Luftseilanlage oder eine Luftseilbahn zu errichten und zu betreiben.
 1
 
 29
@@ -2085,7 +2085,7 @@ Art. 130
 Flurgenossenschaften
 
 Die Bestimmungen über Flurgenossenschaften gemäss Art. 99–112
-des Gesetzes vom 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch) 36)
+des Gesetzes vom 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)36)
 bleiben in Kraft.
 1
 
@@ -2137,6 +2137,7 @@ A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende
 36
 
 211.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -3880,9 +3881,20 @@ eingefügt
 
 2023-002
 
+27.11.2024
+
+01.04.2025
+
+Art. 89 Abs. 2
+
+geändert
+
+2025-016
+
 41
 
 211.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -5485,6 +5497,16 @@ Art. 86
 aufgehoben
 
 A 1996, 569
+
+Art. 89 Abs. 2
+
+27.11.2024
+
+01.04.2025
+
+geändert
+
+2025-016
 
 Art. 94
 
