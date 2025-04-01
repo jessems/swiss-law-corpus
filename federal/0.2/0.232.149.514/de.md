@@ -4,8 +4,8 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Vertrag vom 22. Dezember 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Schutz der Erfindungspatente (Patentschutzvertrag) (mit Anlagen)"
 lang: "de"
-version: "2024-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20240904/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20240904-de-xml-3.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20250402/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20250402-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Vertrag zwischen der Schweizerischen <br>Eidgenossenschaft und dem Fürstentum L
 
 Abgeschlossen am 22. Dezember 1978 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1979[^1] <br>Ratifikationsurkunden ausgetauscht am 24. Januar 1980 <br>In Kraft getreten am 1. April 1980
 
-(Stand am 4. September 2024)
+(Stand am 2. April 2025)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
