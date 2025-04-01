@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Übereinkommen vom 23. September 1971 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2018-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20180412/de/xml/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20180412-de-xml-2.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20250402/de/xml/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20250402-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1978** 462; BBl **1976** III 1259
 
 Abgeschlossen in Montreal am 23. September 1971 <br>Von der Bundesversammlung genehmigt am 14. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunden hinterlegt am 17. Januar 1978 <br>In Kraft getreten für die Schweiz am 16. Februar 1978
 
-(Stand am 12. April 2018)
+(Stand am 2. April 2025)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -184,7 +184,7 @@ Geschehen zu Montreal am 23. September 1971 in drei Urschriften, jede in vier ve
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 12. April 2018
+Geltungsbereich am 2. April 2025
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -234,6 +234,7 @@ Geltungsbereich am 12. April 2018
 | Ecuador | 12. Januar | 1977 B | 11. Februar | 1977 |
 | El Salvador | 25. September | 1979 B | 25. Oktober | 1979 |
 | Estland | 22. Dezember | 1993 B | 21. Januar | 1994 |
+| Eswatini | 27. Dezember | 1999 B | 26. Januar | 2000 |
 | Fidschi | 5. März | 1973 | 4. April | 1973 |
 | Finnland | 13. Juli | 1973 B | 12. August | 1973 |
 | Frankreich* | 30. Juni | 1976 B | 30. Juli | 1976 |
@@ -297,7 +298,6 @@ Geltungsbereich am 12. April 2018
 | Marshallinseln | 31. Mai | 1989 B | 30. Juni | 1989 |
 | Mauretanien | 1. November | 1978 B | 1. Dezember | 1978 |
 | Mauritius | 25. April | 1983 B | 25. Mai | 1983 |
-| Mazedonien | 4. Januar | 1995 N | 8. September | 1991 |
 | Mexiko | 12. September | 1974 | 12. Oktober | 1974 |
 | Mikronesien | 19. März | 2003 B | 18. April | 2003 |
 | Moldau | 21. Mai | 1997 B | 20. Juni | 1997 |
@@ -319,6 +319,7 @@ Geltungsbereich am 12. April 2018
 | Niger | 1. September | 1972 | 26. Januar | 1973 |
 | Nigeria | 3. Juli | 1973 B | 2. August | 1973 |
 | Niue | 30. September | 2009 B | 30. Oktober | 2009 |
+| Nordmazedonien | 4. Januar | 1995 N | 8. September | 1991 |
 | Norwegen | 1. August | 1973 B | 31. August | 1973 |
 | Oman* | 2. Februar | 1977 B | 4. März | 1977 |
 | Österreich | 11. Februar | 1974 | 13. März | 1974 |
@@ -350,6 +351,7 @@ Geltungsbereich am 12. April 2018
 | Singapur | 12. April | 1978 | 12. Mai | 1978 |
 | Slowakei | 6. März | 1995 N | 1. Januar | 1993 |
 | Slowenien | 20. August | 1992 N | 25. Juni | 1991 |
+| Somalia | 11. März | 2025 B | 10. April | 2025 |
 | Spanien | 30. Oktober | 1972 | 26. Januar | 1973 |
 | Sri Lanka | 30. Mai | 1978 B | 29. Juni | 1978 |
 | St. Kitts und Nevis | 10. September | 2008 B | 10. Oktober | 2008 |
@@ -358,7 +360,6 @@ Geltungsbereich am 12. April 2018
 | Südafrika* | 30. Mai | 1972 | 26. Januar | 1973 |
 | Sudan | 18. Januar | 1979 B | 17. Februar | 1979 |
 | Suriname | 27. Oktober | 1978 N | 25. November | 1975 |
-| Swasiland | 27. Dezember | 1999 B | 26. Januar | 2000 |
 | Syrien* | 10. Juli | 1980 B | 9. August | 1980 |
 | Tadschikistan | 29. Februar | 1996 B | 30. März | 1996 |
 | Tansania | 9. August | 1983 B | 8. September | 1983 |
@@ -372,7 +373,7 @@ Geltungsbereich am 12. April 2018
 | Türkei | 23. Dezember | 1975 | 22. Januar | 1976 |
 | Turkmenistan | 25. Mai | 1999 B | 24. Juni | 1999 |
 | Uganda | 19. Juli | 1982 B | 18. August | 1982 |
-| Ukraine* | 26. Februar | 1973 | 28. März | 1973 |
+| Ukraine | 26. Februar | 1973 | 28. März | 1973 |
 | Ungarn | 27. Dezember | 1972 | 26. Januar | 1973 |
 | Uruguay | 12. Januar | 1977 B | 11. Februar | 1977 |
 | Usbekistan | 7. Februar | 1994 B | 9. März | 1994 |
@@ -384,9 +385,7 @@ Geltungsbereich am 12. April 2018
 | Vietnam* | 17. September | 1979 B | 17. Oktober | 1979 |
 | Zentralafrikanische Republik | 1. Juli | 1991 B | 31. Juli | 1991 |
 | Zypern | 27. Juli | 1973 | 26. August | 1973 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation (www.icao.int/publications/pages/doc-series.aspx) eingesehen oder bei der <br>Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf den Internetseiten der Depositarregierungen, der Vereinigten Staaten von Amerika (www.state.gov/icao-sabotage) und des Vereinigten Königreichs von Grossbritannien und Nordirland (www.gov.uk/government/publications/convention-for-the-suppression-of-unlawful-acts-against-the-safety-of-civil-aviation-montreal-2391971) eingesehen oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1978 461
 [^2]: Eingefügt durch Art. II 1 des Prot. vom 24. Febr. 1988, in Kraft getreten für die Schweiz in ihrem Verhältnis mit den Vertragsstaaten des Prot. am 8. Nov. 1990 (AS 1990 1935; BBl 1989 III 425).

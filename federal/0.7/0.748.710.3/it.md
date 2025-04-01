@@ -4,12 +4,14 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convenzione del 23 settembre 1971 per la repressione di atti illeciti contro la sicurezza dell'aviazione civile"
 lang: "it"
-version: "2018-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20180412/it/xml/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20180412-it-xml-2.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20250402/it/xml/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20250402-it-xml.xml"
 format: "akn"
 ---
 
 0.748.710.3
+
+<sup></sup>RU **1978** 462; FF **1976** III 462
 
 Traduzione
 
@@ -17,7 +19,7 @@ Convenzione<br>per la repressione di atti illeciti<br>contro la sicurezza dell�
 
 Conclusa a Montreal il 23 settembre 1971<br>Approvata dall’Assemblea federale il 14 giugno 1977[^1]<br>Ratificata dalla Svizzera con strumento depositato il 17 gennaio 1978<br>Entrata in vigore per la Svizzera il 16 febbraio 1978
 
-(Stato 12 aprile 2018)
+(Stato 2 aprile 2025)
 
 Gli Stati partecipi della presente convenzione,
 
@@ -33,12 +35,12 @@ hanno convenuto quanto segue:
 
 <sup>1.</sup>
 
-Commette un’infrazione penale ogni persona che illecitamente e intenzional-<br>mente:
+Commette un’infrazione penale ogni persona che illecitamente e intenzionalmente:
 
-- a) compie un atto di violenza contro una persona che si trova a bordo di un <br> aeromobile in volo, se l’atto è tale da compromettere la sicurezza dell’aeromobile stesso;
+- a) compie un atto di violenza contro una persona che si trova a bordo di un aeromobile in volo, se l’atto è tale da compromettere la sicurezza dell’aeromobile stesso;
 - b) distrugge un aeromobile in servizio oppure causa a tale aeromobile danni che lo rendono inatto al volo o tali da comprometterne la sicurezza di volo;
 - c) mette o fa mettere su un aeromobile in servizio, con qualsiasi mezzo, un dispositivo o sostanze atte a distruggerlo o a causargli danni che lo rendono inatto al volo o tali da comprometterne la sicurezza di volo;
-- d) distrugge o danneggia installazioni o servizi di navigazione aerea o ne <br> perturba il funzionamento, se uno di questi atti è tale da compromettere la sicurezza di aeromobili in volo;
+- d) distrugge o danneggia installazioni o servizi di navigazione aerea o ne perturba il funzionamento, se uno di questi atti è tale da compromettere la sicurezza di aeromobili in volo;
 - e) da scientemente indicazioni errate e compromette di conseguenza la sicurezza di un aeromobile in volo.
 
 1<sup>bis</sup>. Commette un’infrazione penale chiunque, illecitamente ed intenzionalmente, per mezzo di qualunque dispositivo, sostanza o arma:
@@ -46,21 +48,21 @@ Commette un’infrazione penale ogni persona che illecitamente e intenzional-<br
 - a) compie nei confronti di una persona, in un aeroporto adibito all’aviazione civile internazionale, un atto di violenza che causa o è di natura tale da causare ferite gravi o la morte; oppure
 - b) distrugge o danneggia gravemente le attrezzature di un aeroporto adibito all’aviazione civile internazionale o di aeromezzi che non sono in servizio e che si trovano nell’aeroporto, oppure interrompe i servizi dell’aeroporto,
 
-se tale atto pregiudica o è di natura tale da pregiudicare la sicurezza in tale aero-<br>porto.[^2]
+se tale atto pregiudica o è di natura tale da pregiudicare la sicurezza in tale aeroporto.[^2]
 
 <sup>2.</sup>
 
 Commette parimenti un’infrazione penale ogni persona che:
 
 - a) tenta di commettere una delle infrazioni enumerate al capoverso 1 o al capoverso 1<sup>bis</sup>[^3] del presente articolo;
-- b) è il complice della persona che commette o tenta di commettere una di <br> queste infrazioni.
+- b) è il complice della persona che commette o tenta di commettere una di queste infrazioni.
 
 ###### Art. 2
 
 In virtù della presente convenzione:
 
 - a) un aeromobile è considerato in volo dal momento in cui, terminato l’imbarco, tutte le sue porte esterne sono state chiuse fino al momento in cui una di queste porte viene aperta per lo sbarco; in caso di atterraggio forzato, si considera che il volo continua finché l’autorità competente non assuma la responsabilità per l’aeromobile nonché per le persone ed i beni a bordo;
-- b) un aeromobile è considerato in servizio dal momento in cui il personale a terra o l’equipaggio comincia a prepararlo in vista di un volo determinato <br> fino allo spirare di un termine di ventiquattro ore dopo ogni atterraggio; il periodo di servizio comprende in ogni caso la totalità del tempo durante il quale l’aeromobile è in volo giusta la lettera a) del presente articolo.
+- b) un aeromobile è considerato in servizio dal momento in cui il personale a terra o l’equipaggio comincia a prepararlo in vista di un volo determinato fino allo spirare di un termine di ventiquattro ore dopo ogni atterraggio; il periodo di servizio comprende in ogni caso la totalità del tempo durante il quale l’aeromobile è in volo giusta la lettera a) del presente articolo.
 
 ###### Art. 3
 
@@ -93,7 +95,7 @@ Ogni Stato contraente adotta le misure necessarie per stabilire la propria compe
 
 - a) se l’infrazione è commessa sul territorio di questo Stato;
 - b) se l’infrazione è commessa contro un aeromobile o a bordo di un aeromobile immatricolato in questo Stato;
-- c) se l’aeromobile a bordo del quale l’infrazione è commessa atterra sul suo <br> territorio mentre l’autore presunto dell’infrazione si trova ancora a bordo;
+- c) se l’aeromobile a bordo del quale l’infrazione è commessa atterra sul suo territorio mentre l’autore presunto dell’infrazione si trova ancora a bordo;
 - d) se l’infrazione è commessa contro un aeromobile o a bordo di un aeromobile dato in noleggio, senza equipaggio, a una persona che ha la sede principale dell’azienda o, in mancanza della stessa, che risiede permanentemente nello Stato suddetto.
 
 <sup>2.</sup> Ogni Stato contraente adotta parimenti le misure necessarie per stabilire la propria competenza giurisdizionale nel caso delle infrazioni previste nell’articolo 1 capoverso 1 lettere a), b) e c) e nell’articolo 1 capoverso 2, in quanto quest’ultimo capoverso riguardi le infrazioni suddette, se l’autore presunto di una di esse si trova sul suo territorio e se detto Stato non concede l’estradizione, giusta l’articolo 8, a favore di uno degli Stati contemplati al capoverso 1 del presente articolo.
@@ -148,7 +150,7 @@ Ogni Stato contraente che ha motivo di credere che sarà commessa una delle infr
 
 ###### Art. 13
 
-Ogni Stato contraente comunica con la massima tempestività al Consiglio <br>dell’Organizzazione dell’Aviazione civile internazionale, conformemente alle disposizioni della propria legislazione nazionale, tutte le informazioni utili in suo possesso concernenti:
+Ogni Stato contraente comunica con la massima tempestività al Consiglio dell’Organizzazione dell’Aviazione civile internazionale, conformemente alle disposizioni della propria legislazione nazionale, tutte le informazioni utili in suo possesso concernenti:
 
 - a) le circostanze dell’infrazione;
 - b) le misure adottate giusta l’articolo 10 capoverso 2;
@@ -174,7 +176,7 @@ Ogni Stato contraente comunica con la massima tempestività al Consiglio <br>del
 
 <sup>5.</sup> I governi depositari informeranno tempestivamente tutti gli Stati che firmeranno la presente convenzione o vi aderiranno sulla data di ogni firma, sulla data di deposito di ogni istrumento di ratifica o d’adesione, sulla data d’entrata in vigore della presente convenzione nonché su tutte le altre comunicazioni.
 
-<sup>6.</sup> Dopo la sua entrata in vigore la presente convenzione sarà registrata dai governi depositari giusta le disposizioni dell’articolo 102 della Carta delle Nazioni Unite[^5] e dell’articolo 83 della convenzione relativa all’aviazione civile internazionale <br>(Chicago 1944).[^6]
+<sup>6.</sup> Dopo la sua entrata in vigore la presente convenzione sarà registrata dai governi depositari giusta le disposizioni dell’articolo 102 della Carta delle Nazioni Unite[^5] e dell’articolo 83 della convenzione relativa all’aviazione civile internazionale (Chicago 1944).[^6]
 
 ###### Art. 16
 
@@ -192,9 +194,9 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 12 aprile 2018
+Campo d’applicazione il 2 aprile 2025
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan<sup>*</sup> | 26 settembre | 1984 A | 26 ottobre | 1984 |
 | Albania | 21 ottobre | 1997 A | 20 novembre | 1997 |
@@ -255,6 +257,7 @@ Campo d’applicazione il 12 aprile 2018
 | El Salvador | 25 settembre | 1979 A | 25 ottobre | 1979 |
 | Emirati Arabi Uniti | 14 aprile | 1981 A | 14 maggio | 1981 |
 | Estonia | 22 dicembre | 1993 A | 21 gennaio | 1994 |
+| Eswatini | 27 dicembre | 1999 A | 26 gennaio | 2000 |
 | Etiopia<sup>*</sup> | 26 marzo | 1979 | 25 aprile | 1979 |
 | Figi | 5 marzo | 1973 | 4 aprile | 1973 |
 | Filippine | 26 marzo | 1973 | 25 aprile | 1973 |
@@ -301,7 +304,7 @@ Campo d’applicazione il 12 aprile 2018
 | Liechtenstein | 23 febbraio | 2001 A | 25 marzo | 2001 |
 | Lituania | 4 dicembre | 1996 A | 3 gennaio | 1997 |
 | Lussemburgo | 18 maggio | 1982 | 17 giugno | 1982 |
-| Macedonia | 4 gennaio | 1995 S | 8 settembre | 1991 |
+| Macedonia del Nord | 4 gennaio | 1995 S | 8 settembre | 1991 |
 | Madagascar | 18 novembre | 1986 A | 18 dicembre | 1986 |
 | Malawi<sup>*</sup> | 21 dicembre | 1972 A | 26 gennaio | 1973 |
 | Malaysia | 4 maggio | 1985 A | 3 giugno | 1985 |
@@ -332,7 +335,7 @@ Campo d’applicazione il 12 aprile 2018
 | Paesi Bassi<sup>*</sup> | 27 agosto | 1973 | 26 settembre | 1973 |
 | Aruba |  |  | 11 luglio | 1974 |
 | Curaçao |  |  | 11 luglio | 1974 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) |  |  | 11 luglio | 1974 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) |  |  | 11 luglio | 1974 |
 | Sint Maarten |  |  | 11 luglio | 1974 |
 | Pakistan | 16 gennaio | 1974 A | 15 febbraio | 1974 |
 | Palau | 3 agosto | 1995 A | 2 settembre | 1995 |
@@ -363,6 +366,7 @@ Campo d’applicazione il 12 aprile 2018
 | Siria<sup>*</sup> | 10 luglio | 1980 A | 9 agosto | 1980 |
 | Slovacchia | 6 marzo | 1995 S | 1° gennaio | 1993 |
 | Slovenia | 20 agosto | 1992 S | 25 giugno | 1991 |
+| Somalia | 11 marzo | 2025 A | 10 aprile | 2025 |
 | Spagna | 30 ottobre | 1972 | 26 gennaio | 1973 |
 | Sri Lanka | 30 maggio | 1978 A | 29 giugno | 1978 |
 | Stati Uniti | 1° novembre | 1972 | 26 gennaio | 1973 |
@@ -371,7 +375,6 @@ Campo d’applicazione il 12 aprile 2018
 | Suriname | 27 ottobre | 1978 S | 25 novembre | 1975 |
 | Svezia | 10 luglio | 1973 A | 9 agosto | 1973 |
 | Svizzera | 17 gennaio | 1978 | 16 febbraio | 1978 |
-| Swaziland | 27 dicembre | 1999 A | 26 gennaio | 2000 |
 | Tagikistan | 29 febbraio | 1996 A | 30 marzo | 1996 |
 | Tanzania | 9 agosto | 1983 A | 8 settembre | 1983 |
 | Thailandia | 16 maggio | 1978 A | 15 giugno | 1978 |
@@ -381,7 +384,7 @@ Campo d’applicazione il 12 aprile 2018
 | Tunisia<sup>*</sup> | 16 novembre | 1981 A | 16 dicembre | 1981 |
 | Turchia | 23 dicembre | 1975 | 22 gennaio | 1976 |
 | Turkmenistan | 25 maggio | 1999 A | 24 giugno | 1999 |
-| Ucraina<sup>*</sup> | 26 febbraio | 1973 | 28 marzo | 1973 |
+| Ucraina | 26 febbraio | 1973 | 28 marzo | 1973 |
 | Uganda | 19 luglio | 1982 A | 18 agosto | 1982 |
 | Ungheria | 27 dicembre | 1972 | 26 gennaio | 1973 |
 | Uruguay | 12 gennaio | 1977 A | 11 febbraio | 1977 |
@@ -392,13 +395,11 @@ Campo d’applicazione il 12 aprile 2018
 | Yemen | 29 settembre | 1986 | 29 ottobre | 1986 |
 | Zambia | 3 marzo | 1987 A | 2 aprile | 1987 |
 | Zimbabwe | 6 febbraio | 1989 A | 8 marzo | 1989 |
-| * Riserve e dichiarazioni.** Obiezioni.Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/publications/Pages/doc-series.aspx oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-
-- [tab]
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese si possono consultare sul siti internet dei governi depositari degli Stati Uniti d'America (https://www.state.gov/icao-sabotage) e del Regno Unito di Gran Bretagna e Irlanda del Nord (https://www.gov.uk/government/publications/convention-for-the-suppression-of-unlawful-acts-against-the-safety-of-civil-aviation-montreal-2391971) o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1978 461
-[^2]: Introdotto dall’art. II cpv. 1 del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
-[^3]: Parole introdotte dall’art. II cpv. 2 del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
-[^4]: Introdotto dall’art. III del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’ 8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
+[^2]: Introdotto dall’art. II cpv. 1 del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
+[^3]: Parole introdotte dall’art. II cpv. 2 del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
+[^4]: Introdotto dall’art. III del Prot. del 24 feb. 1988, in vigore per la Svizzera dall’8 nov. 1990 nelle sue relazione con gli stati parte al Prot. (RU 1990 1935; FF 1989 III 375).
 [^5]: RS 0.120
 [^6]: RS 0.748.0
