@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati)"
 lang: "it"
-version: "2024-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20240904/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20240904-it-xml-3.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20250402/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20250402-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di unione doganale <br>conchiuso tra la Confederazione Svizzera <br>e i
 
 Conchiuso il 29 marzo 1923<br>Approvato dall’Assemblea federale il 21 dicembre 1923[^1]<br>Istrumenti di ratificazione scambiati il 28 dicembre 1923<br>Entrato in vigore il 1° gennaio 1924
 
-(Stato 4 settembre 2024)
+(Stato 2 aprile 2025)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza il Principe regnante di Liechtenstein,
 
@@ -321,7 +321,7 @@ Fatto in doppio esemplare a Berna, addì ventinove marzo millenovecentoventitrè
 
 Protocollo finale
 
-I. ...[^25]
+I.[^25] ...
 
 II. Le Parti contraenti convengono inoltre che, con riserva dell’esecuzione delle prescrizioni della legislazione federale applicabile nel Principato di Liechtenstein in conformità del Trattato che precede, sarà di massima permesso l’alpeggio del bestiame del Liechtenstein nel Vorarlberg in applicazione dell’articolo 75, capoverso 3, del regolamento per l’esecuzione della legge federale sulle misure per combattere le epizoozie del 30 agosto 1920[^26].
 
@@ -346,7 +346,7 @@ Allegati
 [^2]: Introdotto dall’art. 1 dell’Acc. del 26 nov. 1990, approvato dall’AF il 21 giu. 1991, in vigore dal 28 ago. 1991 (RU 1991 2212 2211; FF 1991 I 473).
 [^3]: Par. introdotto dall’art. 1 dell’Acc. del 2 nov. 1994, approvato dall’AF il 12 dic. 1994 e in vigore dal 1° mag. 1995 (RU 1995 3825 3813; FF 1994 V 601).
 [^4]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
-[^5]: Fine stralciata dall’art. 1 dell’Acc. del 2 nov. 1994, approvato dall’AF il 12 dic. 1994 (RU 1995 3825 3813; FF 1994 V 601).
+[^5]: Fine per. stralciato dall’art. 1 dell’Acc. del 2 nov. 1994, approvato dall’AF il 12 dic. 1994 (RU 1995 3825 3813; FF 1994 V 601).
 [^6]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
 [^7]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
 [^8]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
@@ -357,7 +357,7 @@ Allegati
 [^13]: Ora: ai sensi dell’art. 78 sgg. LTF (RS 173.110).
 [^14]: Ora: ai sensi dell’art. 83 DPA (RS 313.0).
 [^15]: [RU I 88, 28 127 art. 227 cpv. 2. CS 3 286 art. 342 cpv. 2 n. 1]. Ora: conformemente al DPA (RS 313.0).
-[^16]: [RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749, 50 583 art. 16 lett. c e in fine, disp. fin. mod. del 20 giu. 1947, 769 art. 342 cpv. 2 n. 4. CS 3 499 art. 169]. Ora: ai sensi dell’art. 78 sgg. LTF (RS 173.110).
+[^16]: [RU 28 127, 393; 37 802; 43 453 art. 80 cpv. 2; 44 749; 50 583 art. 16 lett. c e in fine, disp. fin. mod. del 20 giu. 1947, 769 art. 342 cpv. 2 n. 4. CS 3 499 art. 169]. Ora: ai sensi dell’art. 78 sgg. LTF (RS 173.110).
 [^17]: Vedi anche l’Acc. quadro del 3 dic. 2008 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla cooperazione in materia di rilascio del visto, di entrata e di soggiorno nonché sulla cooperazione di polizia nell’area di confine (RS 0.360.514.2).
 [^18]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
 [^19]: Nuovo testo giusta l’art. 1 dell’Acc. del 24 set. 1964, in vigore dal 1° gen. 1962 (RU 1964 871).
