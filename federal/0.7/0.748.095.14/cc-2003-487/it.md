@@ -4,24 +4,26 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Scambio di note del 27 gennaio 2003 tra la Svizzera e il Liechtenstein relativo alla collaborazione tra le autorità svizzere e liechtensteinensi in materia di aviazione civile (con allegati)"
 lang: "it"
-version: "2024-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20240904/it/xml/fedlex-data-admin-ch-eli-cc-2003-487-20240904-it-xml-2.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20250402/it/xml/fedlex-data-admin-ch-eli-cc-2003-487-20250402-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.095.14
 
+<sup></sup>RU **2003**3431
+
 Scambio di note del 27 gennaio 2003<br>tra la Svizzera e il Liechtenstein relativo<br>alla collaborazione tra le autorità svizzere e <br>liechtensteinensi in materia di aviazione civile
 
 Entrato in vigore il 27 gennaio 2003
 
-(Stato 4 settembre 2024)
+(Stato 2 aprile 2025)
 
 Traduzione
 
 | Ambasciata del<br>Principato del Liechtenstein | Berna, 27 gennaio 2003 |
 |---|---|
-|  | Dipartimento federale degli affari esteri Berna |
+|  | Dipartimento federale<br>degli affari esteri Berna |
 
 L’Ambasciata del Principato del Liechtenstein esprime al Dipartimento federale degli affari esteri la sua massima considerazione e ha l’onore di confermare la ricevuta della sua nota del 27 gennaio 2003, del tenore seguente:
 
@@ -43,7 +45,7 @@ I compiti riservati a un’autorità federale in virtù del diritto svizzero app
 - 4.[^4] la regolamentazione e la vigilanza dei servizi di sicurezza aerea, inclusi l’organizzazione dello spazio aereo, la denominazione dei fornitori del servizio, l’allestimento di carte aeronautiche, la preparazione di dati aeronautici, nonché la gestione delle frequenze di navigazione aerea conformemente alla legislazione nazionale e internazionale vigente in Svizzera;
 - 5.[^5] la definizione di misure amministrative concernenti la polizia aerea e il controllo di polizia aerea dell’aviazione liechtensteinense in connessione con gli organi di polizia aerea locali;
 - 6. la denuncia alle autorità liechtensteinensi ai fini del perseguimento delle infrazioni alle norme di polizia aerea; per quanto concerne la procedura vigono i disposti degli articoli 27–32 del Trattato di unione doganale del 29 marzo 1923 tra la Svizzera e il Liechtenstein;
-- 1. l’inchiesta amministrativa e l’interpretazione tecnica degli infortuni e inconvenienti aerei.
+- l’inchiesta amministrativa e l’interpretazione tecnica degli infortuni e inconvenienti aerei.
 
 II
 
@@ -76,9 +78,9 @@ L’Ambasciata del Principato del Liechtenstein coglie questa occasione per rinn
 
 Allegati
 
-| Allegato I | – Elenco degli atti normativi federali applicabili al Principato del Liechtenstein |
+| **Allegato I** | – Elenco degli atti normativi federali applicabili al Principato del Liechtenstein |
 |---|---|
-| Allegato II | – Elenco dei trattati internazionali applicabili al Principato del Liechtenstein |
+| **Allegato II** | – Elenco dei trattati internazionali applicabili al Principato del Liechtenstein |
 
 [^1]: RU 2003 3431 FF 1992 IV 1
 [^2]: [RU 1973 973; 1998 2532; 2001 2895]

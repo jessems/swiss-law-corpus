@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Notenaustausch vom 27. Januar 2003 zwischen der Schweiz und Liechtenstein betreffend die Zusammenarbeit der schweizerischen und der liechtensteinischen Behörden im Bereich der Zivilluftfahrt (mit Anlagen)"
 lang: "de"
-version: "2024-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20240904/de/xml/fedlex-data-admin-ch-eli-cc-2003-487-20240904-de-xml-2.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20250402/de/xml/fedlex-data-admin-ch-eli-cc-2003-487-20250402-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,13 @@ Notenaustausch vom 27. Januar 2003<br>zwischen der Schweiz und Liechtenstein bet
 
 In Kraft getreten am 27. Januar 2003
 
-(Stand am 4. September 2024)
+(Stand am 2. April 2025)
 
 Originaltext
 
 | Botschaft <br>des Fürstentums Liechtenstein | Bern, den 27. Januar 2003 |
 |---|---|
-|  | Eidgenössisches Departement |
-|  | für auswärtige Angelegenheiten |
-|  | Bern |
+|  | Eidgenössisches Departement<br>für auswärtige Angelegenheiten Bern |
 
 Die Botschaft des Fürstentums Liechtenstein entbietet dem Eidgenössischen Departement für auswärtige Angelegenheiten seine Hochachtung und beehrt sich, dem Departement den Empfang seiner Note vom 27. Januar 2003 zu bestätigen, welche wie folgt lautet:
 
@@ -47,7 +45,7 @@ Die gemäss anwendbarem schweizerischen Recht einer eidgenössischen Behörde vo
 - 4.[^4] der Regelung der Flugsicherungsdienste und der Aufsicht über diese, einschliesslich der Gestaltung des Luftraumes, der Bezeichnung der Dienstleister, der Erstellung von Karten für die Luftfahrt, der Bereitstellung von Luftfahrtdaten sowie der Verwaltung von Flugfunkfrequenzen auf der Grundlage des in der Schweiz geltenden nationalen und internationalen Rechts;
 - 5.[^5] der Anordnung administrativer, flugpolizeilicher Massnahmen und der flugpolizeilichen Überwachung des liechtensteinischen Flugwesens in Verbindung mit den örtlichen Organen der Flugpolizei;
 - 6. der Anzeige strafrechtlich zu verfolgender Verstösse gegen Vorschriften der Flugpolizei an die liechtensteinischen Strafbehörden, wobei für das Verfahren die Bestimmungen in den Artikeln 27–32 des schweizerisch-liechtensteinischen Zollanschlussvertrags vom 29. März 1923 zu beachten sind;
-- 1. der administrativen Untersuchung und der technischen Auswertung von Flugunfällen und Störungen.
+- der administrativen Untersuchung und der technischen Auswertung von Flugunfällen und Störungen.
 
 II
 
