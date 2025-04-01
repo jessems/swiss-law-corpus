@@ -4,22 +4,24 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convention du 23 septembre 1971 pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile"
 lang: "fr"
-version: "2018-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20180412/fr/xml/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20180412-fr-xml-2.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20250402/fr/xml/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20250402-fr-xml.xml"
 format: "akn"
 ---
 
 0.748.710.3
 
-[^1]ro Texte original
+<sup></sup>RO **1978** 462; FF **1976** III 1292
+
+Texte original
 
 Convention <br>pour la répression d’actes illicites<br>dirigés contre la sécurité de l’aviation civile
 
-Conclue à Montréal le 23 septembre 1971<br>Approuvée par l’Assemblée fédérale le 14 juin 1977[^2]<br>Instruments de ratification déposés par la Suisse le 17 janvier 1978<br>Entrée en vigueur pour la Suisse le 16 février 1978
+Conclue à Montréal le 23 septembre 1971<br>Approuvée par l’Assemblée fédérale le 14 juin 1977[^1]<br>Instruments de ratification déposés par la Suisse le 17 janvier 1978<br>Entrée en vigueur pour la Suisse le 16 février 1978
 
-(Etat le 12 avril 2018)
+(État le 2 avril 2025)
 
-Les Etats parties à la présente convention,
+Les États parties à la présente convention,
 
 considérant que les actes illicites dirigés contre la sécurité de l’aviation civile compromettent la sécurité des personnes et des biens, gênent sérieusement l’exploitation des services aériens et minent la confiance des peuples du monde dans la sécurité de l’aviation civile,
 
@@ -41,9 +43,9 @@ Commet une infraction pénale toute personne qui illicitement et intentionnellem
 - d) détruit ou endommage des installations ou services de navigation aérienne ou en perturbe le fonctionnement, si l’un de ces actes est de nature à compromettre la sécurité d’aéronefs en vol;
 - e) communique une information qu’elle sait être fausse et, de ce fait, compromet la sécurité d’un aéronef en vol.
 
-1<sup>bis</sup>.[^3] Commet une infraction pénale toute personne qui, illicitement et intentionnellement, à l’aide d’un dispositif, d’une substance ou d’une arme:
+1<sup>bis</sup>.[^2] Commet une infraction pénale toute personne qui, illicitement et intentionnellement, à l’aide d’un dispositif, d’une substance ou d’une arme:
 
-- a) accomplit à l’encontre d’une personne, dans un aéroport servant à l’aviation civile internationale, un acte de violence qui cause ou est de nature à causer des blessures graves ou la mort; ou
+- a) accomplit à l’encontre d’une personne, dans un aéroport servant à l’aviation civile internationale, un acte de violence qui cause ou est de nature à causer des blessures graves ou la mort, ou
 - b) détruit ou endommage gravement les installations d’un aéroport servant à l’aviation civile internationale ou des aéronefs qui ne sont pas en service et qui se trouvent dans l’aéroport ou interrompt les services de l’aéroport,
 
 si cet acte compromet ou est de nature à compromettre la sécurité dans cet aéroport.
@@ -52,7 +54,7 @@ si cet acte compromet ou est de nature à compromettre la sécurité dans cet a�
 
 Commet également une infraction pénale toute personne qui:
 
-- a) tente de commettre l’une des infractions énumérées au paragraphe 1 ou au paragraphe 1<sup>bis</sup> [^4] du présent article;
+- a) tente de commettre l’une des infractions énumérées au paragraphe 1 ou au paragraphe 1<sup>bis</sup> [^3] du présent article;
 - b) est le complice de la personne qui commet ou tente de commettre l’une de ces infractions.
 
 ###### Art. 2
@@ -64,7 +66,7 @@ Aux fins de la présente convention:
 
 ###### Art. 3
 
-Tout Etat contractant s’engage à réprimer de peines sévères les infractions énumérées à l’article 1.
+Tout État contractant s’engage à réprimer de peines sévères les infractions énumérées à l’article 1.
 
 ###### Art. 4
 
@@ -74,12 +76,12 @@ Tout Etat contractant s’engage à réprimer de peines sévères les infraction
 
 Dans les cas visés aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1 , la présente convention, qu’il s’agisse d’un aéronef en vol international ou d’un aéronef en vol intérieur, ne s’applique que:
 
-- a) si le lieu réel ou prévu du décollage ou de l’atterrissage de l’aéronef est situé hors du territoire de l’Etat d’immatriculation de cet aéronef; ou
-- b) si l’infraction est commise sur le territoire d’un Etat autre que l’Etat d’immatriculation de l’aéronef.
+- a) si le lieu réel ou prévu du décollage ou de l’atterrissage de l’aéronef est situé hors du territoire de l’État d’immatriculation de cet aéronef, ou
+- b) si l’infraction est commise sur le territoire d’un État autre que l’État d’immatriculation de l’aéronef.
 
-<sup>3.</sup> Nonobstant les dispositions du paragraphe 2 du présent article, dans les cas visés aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1, la présente convention s’applique également si l’auteur ou l’auteur présumé de l’infraction est découvert sur le territoire d’un Etat autre que l’Etat d’immatriculation de l’aéronef.
+<sup>3.</sup> Nonobstant les dispositions du paragraphe 2 du présent article, dans les cas visés aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1, la présente convention s’applique également si l’auteur ou l’auteur présumé de l’infraction est découvert sur le territoire d’un État autre que l’État d’immatriculation de l’aéronef.
 
-<sup>4.</sup> En ce qui concerne les Etats visés à l’article 9 et dans les cas prévus aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1, la présente convention ne s’applique pas si les lieux mentionnés à l’alinéa a) du paragraphe 2 du présent article sont situés sur le territoire d’un seul des Etats visés à l’article 9, à moins que l’infraction soit commise ou que l’auteur ou l’auteur présumé de l’infraction soit découvert sur le territoire d’un autre Etat.
+<sup>4.</sup> En ce qui concerne les États visés à l’article 9 et dans les cas prévus aux alinéas a), b), c) et e) du paragraphe 1 de l’article 1, la présente convention ne s’applique pas si les lieux mentionnés à l’alinéa a) du paragraphe 2 du présent article sont situés sur le territoire d’un seul des États visés à l’article 9, à moins que l’infraction soit commise ou que l’auteur ou l’auteur présumé de l’infraction soit découvert sur le territoire d’un autre État.
 
 <sup>5.</sup> Dans les cas visés à l’alinéa d) du paragraphe 1 de l’article 1, la présente convention ne s’applique que si les installations et services de navigation aérienne sont utilisés pour la navigation aérienne internationale.
 
@@ -89,66 +91,66 @@ Dans les cas visés aux alinéas a), b), c) et e) du paragraphe 1 de l’article
 
 <sup>1.</sup>
 
-Tout Etat contractant prend les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions dans les cas suivants:
+Tout État contractant prend les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions dans les cas suivants:
 
-- a) si l’infraction est commise sur le territoire de cet Etat;
-- b) si l’infraction est commise à l’encontre ou à bord d’un aéronef immatriculé dans cet Etat;
+- a) si l’infraction est commise sur le territoire de cet État;
+- b) si l’infraction est commise à l’encontre ou à bord d’un aéronef immatriculé dans cet État;
 - c) si l’aéronef à bord duquel l’infraction est commise atterrit sur son territoire avec l’auteur présumé de l’infraction se trouvant encore à bord;
-- d) si l’infraction est commise à l’encontre ou à bord d’un aéronef donné en location sans équipage à une personne qui a le siège principal de son exploitation ou, à défaut, sa résidence permanente dans ledit Etat.
+- d) si l’infraction est commise à l’encontre ou à bord d’un aéronef donné en location sans équipage à une personne qui a le siège principal de son exploitation ou, à défaut, sa résidence permanente dans ledit État.
 
-<sup>2.</sup> Tout Etat contractant prend également les mesures nécessaires pour établir sa compétence aux fins de connaître des infraction prévues aux alinéas a), b) et c) du paragraphe 1 de l’article 1 , ainsi qu’au paragraphe 2 du même article, pour autant que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se trouve sur sont territoire et où ledit Etat ne l’extrade pas conformément à l’article 8 vers l’un des Etats visés au paragraphe 1 du présent article.
+<sup>2.</sup> Tout État contractant prend également les mesures nécessaires pour établir sa compétence aux fins de connaître des infraction prévues aux alinéas a), b) et c) du paragraphe 1 de l’article 1 , ainsi qu’au paragraphe 2 du même article, pour autant que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se trouve sur sont territoire et où ledit État ne l’extrade pas conformément à l’article 8 vers l’un des États visés au paragraphe 1 du présent article.
 
-2<sup>bis</sup>.[^5] Tout Etat contractant prend également les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions prévues au paragraphe 1<sup>bis</sup> de l’article 1 et au paragraphe 2 du même article, pour autant que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se trouve sur son territoire et où ledit Etat ne l’extrade pas conformément à l’article 8 vers l’Etat visé à l’alinéa a) du paragraphe 1 du présent article.
+2<sup>bis</sup>.[^4] Tout État contractant prend également les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions prévues au paragraphe 1<sup>bis</sup> de l’article 1 et au paragraphe 2 du même article, pour autant que ce dernier paragraphe concerne lesdites infractions, dans le cas où l’auteur présumé de l’une d’elles se trouve sur son territoire et où ledit État ne l’extrade pas conformément à l’article 8 vers l’État visé à l’alinéa a) du paragraphe 1 du présent article.
 
 <sup>3.</sup> La présente convention n’écarte aucune compétence pénale exercée conformément aux lois nationales.
 
 ###### Art. 6
 
-<sup>1.</sup> S’il estime que les circonstances le justifient, tout Etat contractant sur le territoire duquel se trouve l’auteur ou l’auteur présumé de l’infraction assure la détention de cette personne ou prend toutes autres mesures nécessaires pour assurer sa présence. Cette détention et ces mesures doivent être conformes à la législation dudit Etat; elles ne peuvent être maintenues que pendant le délai nécessaire à l’engagement de poursuites pénales ou d’une procédure d’extradition.
+<sup>1.</sup> S’il estime que les circonstances le justifient, tout État contractant sur le territoire duquel se trouve l’auteur ou l’auteur présumé de l’infraction assure la détention de cette personne ou prend toutes autres mesures nécessaires pour assurer sa présence. Cette détention et ces mesures doivent être conformes à la législation dudit État; elles ne peuvent être maintenues que pendant le délai nécessaire à l’engagement de poursuites pénales ou d’une procédure d’extradition.
 
-<sup>2.</sup> Ledit Etat procède immédiatement à une enquête préliminaire en vue d’établir les faits.
+<sup>2.</sup> Ledit État procède immédiatement à une enquête préliminaire en vue d’établir les faits.
 
-<sup>3.</sup> Toute personne détenue en application du paragraphe 1 du présent article peut communiquer immédiatement avec le plus proche représentant qualifié de l’Etat dont elle a la nationalité; toutes facilités lui sont accordées à cette fin.
+<sup>3.</sup> Toute personne détenue en application du paragraphe 1 du présent article peut communiquer immédiatement avec le plus proche représentant qualifié de l’État dont elle a la nationalité; toutes facilités lui sont accordées à cette fin.
 
-<sup>4.</sup> Lorsqu’un Etat a mis une personne en détention conformément aux dispositions du présent article, il avise immédiatement de cette détention, ainsi que des circonstances qui la justifient, les Etats mentionnés au paragraphe 1 de l’article 5, l’Etat dont la personne détenue a la nationalité et, s’il le juge opportun, tous autres Etats intéressés. L’Etat qui procède à l’enquête préliminaire visée au paragraphe 2 du présent article en communique rapidement les conclusions auxdits Etats et leur indique s’il entend exercer sa compétence.
+<sup>4.</sup> Lorsqu’un État a mis une personne en détention conformément aux dispositions du présent article, il avise immédiatement de cette détention, ainsi que des circonstances qui la justifient, les États mentionnés au paragraphe 1 de l’article 5, l’État dont la personne détenue a la nationalité et, s’il le juge opportun, tous autres États intéressés. L’État qui procède à l’enquête préliminaire visée au paragraphe 2 du présent article en communique rapidement les conclusions auxdits États et leur indique s’il entend exercer sa compétence.
 
 ###### Art. 7
 
-L’Etat contractant sur le territoire duquel l’auteur présumé de l’une des infractions est découvert, s’il n’extrade pas ce dernier, soumet l’affaire, sans aucune exception et que l’infraction ait ou non été commise sur son territoire, à ses autorités compétentes pour l’exercice de l’action pénale. Ces autorités prennent leur décision dans les mêmes conditions que pour toute infraction de droit commun de caractère grave conformément aux lois de cet Etat.
+L’État contractant sur le territoire duquel l’auteur présumé de l’une des infractions est découvert, s’il n’extrade pas ce dernier, soumet l’affaire, sans aucune exception et que l’infraction ait ou non été commise sur son territoire, à ses autorités compétentes pour l’exercice de l’action pénale. Ces autorités prennent leur décision dans les mêmes conditions que pour toute infraction de droit commun de caractère grave conformément aux lois de cet État.
 
 ###### Art. 8
 
-<sup>1.</sup> Les infractions sont de plein droit comprises comme cas d’extradition dans tout traité d’extradition conclu entre Etats contractants. Les Etats contractants s’engagent à comprendre les infractions comme cas d’extradition dans tout traité d’extradition à conclure entre eux.
+<sup>1.</sup> Les infractions sont de plein droit comprises comme cas d’extradition dans tout traité d’extradition conclu entre États contractants. Les États contractants s’engagent à comprendre les infractions comme cas d’extradition dans tout traité d’extradition à conclure entre eux.
 
-<sup>2.</sup> Si un Etat contractant qui subordonne l’extradition à l’existence d’un traité est saisi d’une demande d’extradition par un autre Etat contractant avec lequel il n’est pas lié par un traité d’extradition, il a la latitude de considérer la présente convention comme constituant la base juridique de l’extradition en ce qui concerne les infractions. L’extradition est subordonnée aux autres conditions prévues par le droit de l’Etat requis.
+<sup>2.</sup> Si un État contractant qui subordonne l’extradition à l’existence d’un traité est saisi d’une demande d’extradition par un autre État contractant avec lequel il n’est pas lié par un traité d’extradition, il a la latitude de considérer la présente convention comme constituant la base juridique de l’extradition en ce qui concerne les infractions. L’extradition est subordonnée aux autres conditions prévues par le droit de l’État requis.
 
-<sup>3.</sup> Les Etats contractants qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissent les infractions comme cas d’extradition entre eux dans les conditions prévues par le droit de l’Etat requis.
+<sup>3.</sup> Les États contractants qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissent les infractions comme cas d’extradition entre eux dans les conditions prévues par le droit de l’État requis.
 
-<sup>4.</sup> Entre Etats contractants, les infractions sont considérées aux fins d’extradition comme ayant été commises tant au lieu de leur perpétration que sur le territoire des Etats tenus d’établir leur compétence en vertu des alinéas b), c) et d) du paragraphe 1 de l’article 5.
+<sup>4.</sup> Entre États contractants, les infractions sont considérées aux fins d’extradition comme ayant été commises tant au lieu de leur perpétration que sur le territoire des États tenus d’établir leur compétence en vertu des alinéas b), c) et d) du paragraphe 1 de l’article 5.
 
 ###### Art. 9
 
-Les Etats contractants qui constituent pour le transport aérien des organisations d’exploitation en commun ou des organismes internationaux d’exploitation qui exploitent des aéronefs faisant l’objet d’une immatriculation commune ou internationale désignent, pour chaque aéronef, suivant les modalités appropriées, l’Etat qui exerce la compétence et aura les attributions de l’Etat d’immatriculation aux fins de la présente convention. Ils aviseront de cette désignation l’Organisation de l’aviation civile internationale, qui en informera tous les Etats Parties à la présente convention.
+Les États contractants qui constituent pour le transport aérien des organisations d’exploitation en commun ou des organismes internationaux d’exploitation qui exploitent des aéronefs faisant l’objet d’une immatriculation commune ou internationale désignent, pour chaque aéronef, suivant les modalités appropriées, l’État qui exerce la compétence et aura les attributions de l’État d’immatriculation aux fins de la présente convention. Ils aviseront de cette désignation l’Organisation de l’aviation civile internationale, qui en informera tous les États Parties à la présente convention.
 
 ###### Art. 10
 
-<sup>1.</sup> Les Etats contractants s’engagent, conformément au droit international et national, à s’efforcer de prendre les mesures raisonnables en vue de prévenir les infractions visées à l’article 1.
+<sup>1.</sup> Les États contractants s’engagent, conformément au droit international et national, à s’efforcer de prendre les mesures raisonnables en vue de prévenir les infractions visées à l’article 1.
 
-<sup>2.</sup> Lorsque le vol d’un aéronef a été retardé ou interrompu du fait de la perpétration de l’une des infractions prévues à l’article 1, tout Etat contractant sur le territoire duquel se trouvent l’aéronef, les passagers ou l’équipage facilite aux passagers et à l’équipage la poursuite de leur voyage aussitôt que possible. Il restitue dans retard l’aéronef et sa cargaison à ceux qui ont le droit de les détenir.
+<sup>2.</sup> Lorsque le vol d’un aéronef a été retardé ou interrompu du fait de la perpétration de l’une des infractions prévues à l’article 1, tout État contractant sur le territoire duquel se trouvent l’aéronef, les passagers ou l’équipage facilite aux passagers et à l’équipage la poursuite de leur voyage aussitôt que possible. Il restitue dans retard l’aéronef et sa cargaison à ceux qui ont le droit de les détenir.
 
 ###### Art. 11
 
-<sup>1.</sup> Les Etats contractants s’accordent l’entraide judiciaire la plus large possible dans toute procédure pénale relative aux infractions. Dans tous les cas, la loi applicable pour l’exécution d’une demande d’entraide est celle de l’Etat requis.
+<sup>1.</sup> Les États contractants s’accordent l’entraide judiciaire la plus large possible dans toute procédure pénale relative aux infractions. Dans tous les cas, la loi applicable pour l’exécution d’une demande d’entraide est celle de l’État requis.
 
 <sup>2.</sup> Toutefois, les dispositions du paragraphe 1 du présent article n’affectent pas les obligations découlant des dispositions de tout autre traité de caractère bilatéral ou multilatéral qui régit ou régira, en tout ou en partie, le domaine de l’entraide judiciaire en matière pénale.
 
 ###### Art. 12
 
-Tout Etat contractant qui a lieu de croire que l’une des infractions prévues à l’article 1 sera commise fournit, en conformité avec les dispositions de sa législation nationale, tous renseignements utiles en sa possession aux Etats qui à son avis seraient les Etats visés au paragraphe 1 de l’article 5.
+Tout État contractant qui a lieu de croire que l’une des infractions prévues à l’article 1 sera commise fournit, en conformité avec les dispositions de sa législation nationale, tous renseignements utiles en sa possession aux États qui à son avis seraient les États visés au paragraphe 1 de l’article 5.
 
 ###### Art. 13
 
-Tout Etat contractant communique aussi rapidement que possible au Conseil de l’Organisation de l’aviation civile internationale, en conformité avec les dispositions de sa législation nationale, tous renseignements utiles en sa possession relatifs:
+Tout État contractant communique aussi rapidement que possible au Conseil de l’Organisation de l’aviation civile internationale, en conformité avec les dispositions de sa législation nationale, tous renseignements utiles en sa possession relatifs:
 
 - a) aux circonstances de l’infraction;
 - b) aux mesures prises en application du paragraphe 2 de l’article 10;
@@ -156,29 +158,29 @@ Tout Etat contractant communique aussi rapidement que possible au Conseil de l�
 
 ###### Art. 14
 
-<sup>1.</sup> Tout différend entre les Etats contractants concernant l’interprétation ou l’application de la présente convention qui ne peut pas être réglé par voie de négociation est soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les Parties ne parviennent pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale de Justice, en déposant une requête conformément au Statut de la Cour.
+<sup>1.</sup> Tout différend entre les États contractants concernant l’interprétation ou l’application de la présente convention qui ne peut pas être réglé par voie de négociation est soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les Parties ne parviennent pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale de Justice, en déposant une requête conformément au Statut de la Cour.
 
-<sup>2.</sup> Chaque Etat pourra, au moment où il signera ou ratifiera la présente convention ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du paragraphe précédent. Les autres Etats contractants ne seront pas liés par lesdites dispositions envers tout Etat contractant qui aura formulé une telle réserve.
+<sup>2.</sup> Chaque État pourra, au moment où il signera ou ratifiera la présente convention ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du paragraphe précédent. Les autres États contractants ne seront pas liés par lesdites dispositions envers tout État contractant qui aura formulé une telle réserve.
 
-<sup>3.</sup> Tout Etat contractant qui aura formulé une réserve conformément aux dispositions du paragraphe précédent pourra à tout moment lever cette réserve par une notification adressée aux gouvernements dépositaires.
+<sup>3.</sup> Tout État contractant qui aura formulé une réserve conformément aux dispositions du paragraphe précédent pourra à tout moment lever cette réserve par une notification adressée aux gouvernements dépositaires.
 
 ###### Art. 15
 
-<sup>1.</sup> La présente convention sera ouverte le 23 septembre 1971 à Montréal à la signature des Etats participant à la Conférence internationale de droit aérien tenue à Montréal du 8 au 23 septembre 1971 (ci-après dénommée «la Conférence de Montréal»). Après le 10 octobre 1971, elle sera ouverte à la signature de tous les Etats à Washington, à Londres et à Moscou. Tout Etat qui n’aura pas signé la convention avant qu’elle soit entrée en vigueur conformément au paragraphe 3 du présent article pourra y adhérer à tout moment.
+<sup>1.</sup> La présente convention sera ouverte le 23 septembre 1971 à Montréal à la signature des États participant à la Conférence internationale de droit aérien tenue à Montréal du 8 au 23 septembre 1971 (ci-après dénommée «la Conférence de Montréal»). Après le 10 octobre 1971, elle sera ouverte à la signature de tous les États à Washington, à Londres et à Moscou. Tout État qui n’aura pas signé la convention avant qu’elle soit entrée en vigueur conformément au paragraphe 3 du présent article pourra y adhérer à tout moment.
 
-<sup>2.</sup> La présente convention est soumise à la ratification des Etats signataires. Les instruments de ratification ainsi que les instruments d’adhésion seront déposés auprès des gouvernements des Etats-Unis d’Amérique, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques, qui sont désignés par les présentes comme gouvernements dépositaires.
+<sup>2.</sup> La présente convention est soumise à la ratification des États signataires. Les instruments de ratification ainsi que les instruments d’adhésion seront déposés auprès des gouvernements des États-Unis d’Amérique, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques, qui sont désignés par les présentes comme gouvernements dépositaires.
 
-<sup>3.</sup> La présente convention entrera en vigueur trente jours après la date du dépôt des instruments de ratification de dix Etats signataires qui ont participé à la Conférence de Montréal.
+<sup>3.</sup> La présente convention entrera en vigueur trente jours après la date du dépôt des instruments de ratification de dix États signataires qui ont participé à la Conférence de Montréal.
 
-<sup>4.</sup> Pour les autres Etats, la présente convention entrera en vigueur à la date de son entrée en vigueur conformément au paragraphe 3 du présent article ou trente jours après la date du dépôt de leurs instruments de ratification ou d’adhésion, si cette seconde date est postérieure à la première.
+<sup>4.</sup> Pour les autres États, la présente convention entrera en vigueur à la date de son entrée en vigueur conformément au paragraphe 3 du présent article ou trente jours après la date du dépôt de leurs instruments de ratification ou d’adhésion, si cette seconde date est postérieure à la première.
 
-<sup>5.</sup> Les gouvernements dépositaires informeront rapidement tous les Etats qui signeront la présente convention ou y adhéreront de la date de chaque signature, de la date du dépôt de chaque instrument de ratification ou d’adhésion, de la date d’entrée en vigueur de la présente convention ainsi que de toutes autres communications.
+<sup>5.</sup> Les gouvernements dépositaires informeront rapidement tous les États qui signeront la présente convention ou y adhéreront de la date de chaque signature, de la date du dépôt de chaque instrument de ratification ou d’adhésion, de la date d’entrée en vigueur de la présente convention ainsi que de toutes autres communications.
 
-<sup>6.</sup> Dès son entrée en vigueur, la présente convention sera enregistrée par les gouvernements dépositaires conformément aux dispositions de l’article 102 de la Charte des Nations Unies[^6] et conformément aux dispositions de l’article 83 de la Convention relative à l’aviation civile internationale (Chicago, 1944)[^7].
+<sup>6.</sup> Dès son entrée en vigueur, la présente convention sera enregistrée par les gouvernements dépositaires conformément aux dispositions de l’article 102 de la Charte des Nations Unies[^5] et conformément aux dispositions de l’article 83 de la Convention relative à l’aviation civile internationale (Chicago, 1944)[^6].
 
 ###### Art. 16
 
-<sup>1.</sup> Tout Etat contractant peut dénoncer la présente convention par voie de notification écrite adressée aux gouvernements dépositaires.
+<sup>1.</sup> Tout État contractant peut dénoncer la présente convention par voie de notification écrite adressée aux gouvernements dépositaires.
 
 <sup>2.</sup> La dénonciation prendra effet six mois après la date à laquelle la notification aura été reçue par les gouvernements dépositaires.
 
@@ -188,9 +190,9 @@ Fait à Montréal, le vingt-troisième jour du mois de septembre de l’an mil n
 
 (Suivent les signatures)
 
-Champ d’application le 12 avril 2018
+Champ d’application le 2 avril 2025
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan* | 26 septembre | 1984 A | 26 octobre | 1984 |
 | Afrique du Sud* | 30 mai | 1972 | 26 janvier | 1973 |
@@ -241,19 +243,20 @@ Champ d’application le 12 avril 2018
 | Côte d’Ivoire | 9 janvier | 1973 A | 8 février | 1973 |
 | Croatie | 12 juin | 1993 S | 8 octobre | 1991 |
 | Cuba* | 31 octobre | 2001 A | 30 novembre | 2001 |
-| Danemark* | 17 janvier | 1973 | 16 février | 1973 |
+| Danemark | 17 janvier | 1973 | 16 février | 1973 |
 | Groenland | 7 mai | 1980 | 1<sup>er</sup> juin | 1980 |
-| Iles Féroé | 20 septembre | 1994 | 1<sup>er</sup> octobre | 1994 |
+| Îles Féroé | 20 septembre | 1994 | 1<sup>er</sup> octobre | 1994 |
 | Djibouti | 24 novembre | 1992 A | 24 décembre | 1992 |
 | Dominique | 26 juillet | 2005 A | 25 août | 2005 |
-| Egypte* | 20 mai | 1975 | 19 juin | 1975 |
+| Égypte* | 20 mai | 1975 | 19 juin | 1975 |
 | El Salvador | 25 septembre | 1979 A | 25 octobre | 1979 |
-| Emirats arabes unis | 14 avril | 1981 A | 14 mai | 1981 |
-| Equateur | 12 janvier | 1977 A | 11 février | 1977 |
+| Émirats arabes unis | 14 avril | 1981 A | 14 mai | 1981 |
+| Équateur | 12 janvier | 1977 A | 11 février | 1977 |
 | Espagne | 30 octobre | 1972 | 26 janvier | 1973 |
 | Estonie | 22 décembre | 1993 A | 21 janvier | 1994 |
-| Etats-Unis | 1<sup>er</sup> novembre | 1972 | 26 janvier | 1973 |
-| Ethiopie* | 26 mars | 1979 | 25 avril | 1979 |
+| Eswatini | 27 décembre | 1999 A | 26 janvier | 2000 |
+| États-Unis | 1<sup>er</sup> novembre | 1972 | 26 janvier | 1973 |
+| Éthiopie* | 26 mars | 1979 | 25 avril | 1979 |
 | Fidji | 5 mars | 1973 | 4 avril | 1973 |
 | Finlande | 13 juillet | 1973 A | 12 août | 1973 |
 | France* | 30 juin | 1976 A | 30 juillet | 1976 |
@@ -271,9 +274,9 @@ Champ d’application le 12 avril 2018
 | Haïti | 9 mai | 1984 | 8 juin | 1984 |
 | Honduras* | 13 avril | 1987 A | 13 mai | 1987 |
 | Hongrie | 27 décembre | 1972 | 26 janvier | 1973 |
-| Iles Cook | 14 avril | 2005 A | 14 mai | 2005 |
-| Iles Marshall | 31 mai | 1989 A | 30 juin | 1989 |
-| Iles Salomon | 6 mai | 1982 S | 7 juillet | 1978 |
+| Îles Cook | 14 avril | 2005 A | 14 mai | 2005 |
+| Îles Marshall | 31 mai | 1989 A | 30 juin | 1989 |
+| Îles Salomon | 6 mai | 1982 S | 7 juillet | 1978 |
 | Inde* | 12 novembre | 1982 | 12 décembre | 1982 |
 | Indonésie* | 27 août | 1976 A | 26 septembre | 1976 |
 | Iran | 10 juillet | 1973 A | 9 août | 1973 |
@@ -298,7 +301,7 @@ Champ d’application le 12 avril 2018
 | Liechtenstein | 23 février | 2001 A | 25 mars | 2001 |
 | Lituanie | 4 décembre | 1996 A | 3 janvier | 1997 |
 | Luxembourg | 18 mai | 1982 | 17 juin | 1982 |
-| Macédoine | 4 janvier | 1995 S | 8 septembre | 1991 |
+| Macédoine du Nord | 4 janvier | 1995 S | 8 septembre | 1991 |
 | Madagascar | 18 novembre | 1986 A | 18 décembre | 1986 |
 | Malaisie | 4 mai | 1985 A | 3 juin | 1985 |
 | Malawi* | 21 décembre | 1972 A | 26 janvier | 1973 |
@@ -363,12 +366,12 @@ Champ d’application le 12 avril 2018
 | Singapour | 12 avril | 1978 | 12 mai | 1978 |
 | Slovaquie | 6 mars | 1995 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 20 août | 1992 S | 25 juin | 1991 |
+| Somalie | 11 mars | 2025 A | 10 avril | 2025 |
 | Soudan | 18 janvier | 1979 A | 17 février | 1979 |
 | Sri Lanka | 30 mai | 1978 A | 29 juin | 1978 |
 | Suède | 10 juillet | 1973 A | 9 août | 1973 |
 | Suisse | 17 janvier | 1978 | 16 février | 1978 |
 | Suriname | 27 octobre | 1978 S | 25 novembre | 1975 |
-| Swaziland | 27 décembre | 1999 A | 26 janvier | 2000 |
 | Syrie* | 10 juillet | 1980 A | 9 août | 1980 |
 | Tadjikistan | 29 février | 1996 A | 30 mars | 1996 |
 | Tanzanie | 9 août | 1983 A | 8 septembre | 1983 |
@@ -380,24 +383,19 @@ Champ d’application le 12 avril 2018
 | Tunisie* | 16 novembre | 1981 A | 16 décembre | 1981 |
 | Turkménistan | 25 mai | 1999 A | 24 juin | 1999 |
 | Turquie | 23 décembre | 1975 | 22 janvier | 1976 |
-| Ukraine* | 26 février | 1973 | 28 mars | 1973 |
+| Ukraine | 26 février | 1973 | 28 mars | 1973 |
 | Uruguay | 12 janvier | 1977 A | 11 février | 1977 |
 | Vanuatu | 6 novembre | 1989 A | 6 décembre | 1989 |
 | Venezuela* | 21 novembre | 1983 | 21 décembre | 1983 |
 | Vietnam* | 17 septembre | 1979 A | 17 octobre | 1979 |
-| Yémen | 29 septembre | 1986 A | 29 octobre | 1986 |
+| Yémen | 29 septembre | 1986 | 29 octobre | 1986 |
 | Zambie | 3 mars | 1987 A | 2 avril | 1987 |
 | Zimbabwe | 6 février | 1989 A | 8 mars | 1989 |
-| * Réserves et déclarations. |  |  |  |  |
-| ** Objections. |  |  |  |  |
-| Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile <br>internationale (OACI): www.icao.int/publications/Pages/FR/series-doc.aspx ou obtenus à <br>la Direction du droit international public (DDIP), Section des traités internationaux, <br>3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse des sites Internet des gouvernements dépositaires des États-Unis d’Amérique (https://www.state.gov/icao-sabotage) et du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (https://www.gov.uk/government/publications/convention-for-the-suppression-of-unlawful-acts-against-the-safety-of-civil-aviation-montreal-2391971) ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-- [tab]
-
-[^1]: RO 1978 462; FF 1976 III 1292
-[^2]: RO 1978 461
-[^3]: Introduit par l’art. II 1 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le 8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935; FF 1989 III 418).
-[^4]: Mots introduits par l’art. II 2 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le 8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935; FF 1989 III 418).
-[^5]: Introduit par l’art. III du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le 8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935; FF 1989 III 418)
-[^6]: RS 0.120
-[^7]: RS 0.748.0
+[^1]: RO 1978 461
+[^2]: Introduit par l’art. II 1 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le 8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935; FF 1989 III 418).
+[^3]: Mots introduits par l’art. II 2 du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le 8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935; FF 1989 III 418).
+[^4]: Introduit par l’art. III du Prot. du 24 fév. 1988, en vigueur pour la Suisse depuis le 8 nov. 1990 dans ses relations avec les Etats parties audit protocole (RO 1990 1935; FF 1989 III 418)
+[^5]: RS 0.120
+[^6]: RS 0.748.0
