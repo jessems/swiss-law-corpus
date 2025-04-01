@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (avec protocole final et annexes)"
 lang: "fr"
-version: "2024-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20240904/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20240904-fr-xml-3.xml"
+version: "2025-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20250402/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20250402-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instruments de ratification échangés le 28 décembre 1923
 
 Entré en vigueur le 1<sup>er</sup> janvier 1924
 
-(État le 4 septembre 2024)
+(État le 2 avril 2025)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
