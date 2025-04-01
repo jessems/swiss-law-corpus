@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.121"
 title: "Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank"
 lang: "de"
-version: "2023-08-23"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/3359/show_as_json"
+version: "2025-04-02"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/3924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/96"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank
 
-Vom 03.04.2008 (Stand 23.08.2023)
+Vom 03.04.2008 (Stand 02.04.2025)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -52,13 +52,17 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - g) das Ausführen von oder Beteiligen an Forfaitierungs-, Leasing-, Factoring und Syndikatsgeschäften,
 - h) Treuhandgeschäfte.
 
-###### § 4 Effektenhandel
+###### § 4 Effekten- und Devisenhandel \*
 
-<sup>1</sup> Die Bank betreibt für eigene und für Rechnung ihrer Kunden das Geschäft mit Effekten.
+<sup>1</sup> Die Bank betreibt für eigene und für Rechnung ihrer Kunden das Geschäft mit Effekten und Devisen. \*
 
 <sup>2</sup> Sie handelt alle Arten von Effekten, namentlich Wertpapiere wie Aktien, Obligationen etc., Wertrechte, Warenkontrakte und Derivate; darin eingeschlossen sind Fonds, Edelmetalle und «Over the counter»-Geschäfte (OTC).
 
+<sup>2<sup>bis</sup></sup> Sie führt Devisengeschäfte durch, insbesondere durch Kassageschäfte, Termingeschäfte, Swaps und Optionen. \*
+
 <sup>3</sup> Sie führt ferner die Emission, Übernahme, Platzierung und Vermittlung von Effekten durch und handelt mit solchen in allen üblichen Formen.
+
+<sup>4</sup> Die Bank kann für den bilateralen Handel von Devisengeschäften ein organisiertes Handelssystem gemäss Art. 42 lit. c des Bundesgesetzes über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG) vom 19.Juni 2015[^2] betreiben. \*
 
 ###### § 5 Märkte
 
@@ -89,10 +93,11 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - g) \* Wahl und Abberufung der aufsichtsrechtlichen Prüfgesellschaft und des Leiters der Internen Revision,
 - h) \* Behandlung der Berichte der aufsichtsrechtlichen beziehungsweise der vom Regierungsrat eingesetzten Prüfgesellschaft und der Internen Revision,
 - i) Erlass eines Reglements für die Interne Revision,
-- k) \* Erlass eines Vergütungsreglements für die Geschäftsleitung[^2], eines Personalreglements sowie eines Bonusreglements,
-- l) Festlegung der Entschädigung der Mitglieder des Bankrats und der Ausschüsse[^3],
+- k) \* Erlass eines Vergütungsreglements für die Geschäftsleitung[^3], eines Personalreglements sowie eines Bonusreglements,
+- l) Festlegung der Entschädigung der Mitglieder des Bankrats und der Ausschüsse[^4],
 - m) Erlass eines Reportingreglements,
-- n) \* Genehmigung des Reglements der Geschäftsleitung über die Compliance,
+- n) \* Erlass eines Reglements über die Compliance; dieses sieht eine Regelung vor, welche internen Hinweisgebern von Unregelmässigkeiten, Korruption oder Gesetzesverletzungen den direkten Weg zur oder zum Vorsitzenden des Prüfungs- und Risikoausschusses ermöglicht,
+- n<sup>bis</sup>) \* Erlass weiterer Reglemente,
 - o) \* Entscheid über den Erwerb oder die Veräusserung von Bankinstituten sowie von Beteiligungen, welche den Wert von Fr. 500'000.– übersteigen; Antrag an den Regierungsrat bei Käufen und bei Verkäufen von Beteiligungen ab einem Gesamtvolumen von Fr. 20 Mio.,
 - p) Entscheid über Erwerb, Veräusserung, Tausch und Belastung von Liegenschaften zur Ausübung der Banktätigkeit.
 
@@ -154,7 +159,7 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - i) Festsetzung der Zinssätze und der Geschäftsbedingungen,
 - k) Anschaffungen im Rahmen der bewilligten Budgets beziehungsweise Überschreitungskompetenz beim Sachaufwand von 3 % p.a. (ohne Emissionsaufwand),
 - l) Entscheid über den Erwerb oder die Veräusserung von Beteiligungen bis zum Wert von Fr. 500'000.– sowie bei Strukturänderungen bestehender Beteiligungen aufgrund eines im Beteiligungsgrundvertrag vereinbarten Schlüssels,
-- m) \* Erlass des Reglements über die Compliance; dieses sieht eine Regelung vor, welche internen Hinweisgebern von Unregelmässigkeiten, Korruption oder Gesetzesverletzungen den direkten Weg zur oder zum Vorsitzenden des Prüfungs- und Risikoausschusses ermöglicht.
+- m) \* …
 
 ###### § 13 Direktionspräsidium
 
@@ -206,9 +211,7 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 # 3. Schlussbestimmungen
 
-###### § 20
-
-<sup>1</sup> Dieses Reglement tritt mit der Genehmigung durch den Regierungsrat in Kraft und wird öffentlich zugänglich gemacht. \*
+###### § 20 \* …
 
 Aarau, 3. April 2008
 
@@ -248,12 +251,24 @@ Aargauische Kantonalbank
 | 23.08.2023 | 23.08.2023 | § 9 Abs. 2<sup>bis</sup> | eingefügt | 2023/10-06 |
 | 23.08.2023 | 23.08.2023 | § 9 Abs. 3 | geändert | 2023/10-06 |
 | 23.08.2023 | 23.08.2023 | § 14 Abs. 3 | eingefügt | 2023/10-06 |
+| 23.01.2025 | 02.04.2025 | § 4 | Titel geändert | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 4 Abs. 1 | geändert | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 4 Abs. 4 | eingefügt | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 8 Abs. 1, lit. n) | geändert | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 8 Abs. 1, lit. n<sup>bis</sup>) | eingefügt | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 12 Abs. 2, lit. m) | aufgehoben | 2026/01-01 |
+| 23.01.2025 | 02.04.2025 | § 20 | aufgehoben | 2026/01-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.04.2008 | 27.08.2008 | Erstfassung | 2008 S. 314 |
+| § 4 | 23.01.2025 | 02.04.2025 | Titel geändert | 2026/01-01 |
+| § 4 Abs. 1 | 23.01.2025 | 02.04.2025 | geändert | 2026/01-01 |
+| § 4 Abs. 2<sup>bis</sup> | 23.01.2025 | 02.04.2025 | eingefügt | 2026/01-01 |
+| § 4 Abs. 4 | 23.01.2025 | 02.04.2025 | eingefügt | 2026/01-01 |
 | § 8 Abs. 1, lit. c) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. e) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
@@ -262,6 +277,8 @@ Aargauische Kantonalbank
 | § 8 Abs. 1, lit. h) | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 8 Abs. 1, lit. k) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1, lit. n) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. n) | 23.01.2025 | 02.04.2025 | geändert | 2026/01-01 |
+| § 8 Abs. 1, lit. n<sup>bis</sup>) | 23.01.2025 | 02.04.2025 | eingefügt | 2026/01-01 |
 | § 8 Abs. 1, lit. o) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 8 Abs. 1<sup>bis</sup> | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
 | § 8 Abs. 3 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
@@ -276,10 +293,13 @@ Aargauische Kantonalbank
 | § 12 Abs. 2, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 | § 12 Abs. 2, lit. h) | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
 | § 12 Abs. 2, lit. m) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 12 Abs. 2, lit. m) | 23.01.2025 | 02.04.2025 | aufgehoben | 2026/01-01 |
 | § 14 Abs. 3 | 23.08.2023 | 23.08.2023 | eingefügt | 2023/10-06 |
 | § 19 Abs. 4 | 23.03.2020 | 01.04.2020 | geändert | 2020/3-01 |
+| § 20 | 23.01.2025 | 02.04.2025 | aufgehoben | 2026/01-01 |
 | § 20 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 
 [^1]: SAR 681.100
-[^2]: Genehmigung durch Regierungsrat gemäss § 14 lit. b AKBG
+[^2]: SR 958.1
 [^3]: Genehmigung durch Regierungsrat gemäss § 14 lit. b AKBG
+[^4]: Genehmigung durch Regierungsrat gemäss § 14 lit. b AKBG
