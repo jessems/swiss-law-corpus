@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2025-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20250221/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20250221-de-xml.xml"
+version: "2025-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20250403/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20250403-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 21. Februar 2025)
+vom 18. November 2015 (Stand am 3. April 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -132,7 +132,7 @@ Anhang 1
 | 31. Durchführungsverordnung (EU) 2020/2235 | Durchführungsverordnung (EU) 2020/2235 der Kommission vom 16. Dezember 2020 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen, der Muster für amtliche Bescheinigungen und der Muster für Veterinär-/amtliche Bescheinigungen für den Eingang in die Union von Sendungen bestimmter Kategorien von Tieren und Waren und für deren Verbringungen innerhalb der Union, hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen sowie zur Aufhebung der Verordnung (EG) Nr. 599/2004, der Durchführungsverordnungen (EU) Nr. 636/2014 und (EU) 2019/628, der Richtlinie 98/68/EG und der Entscheidungen 2000/572/EG, 2003/779/EG und 2007/240/EG, ABl. L 442 vom 30.12.2020, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2024/2020, ABl. L, 2024/2020, 29.7.2024. |
 | 32. Durchführungsverordnung (EU) 2020/2236 | Durchführungsverordnung (EU) 2020/2236 der Kommission vom 16. Dezember 2020 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen für den Eingang in die Union von Sendungen von Wassertieren und von bestimmten Erzeugnissen tierischen Ursprungs aus Wassertieren und für deren Verbringungen innerhalb der Union sowie hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen und zur Aufhebung der Verordnung (EG) Nr. 1251/2008, ABl. L 442 vom 30.12.2020, S. 410; zuletzt geändert durch Durchführungsverordnung (EU) 2023/516, ABl. L 71 vom 9.3.2023, S. 27. |
 | 33. Durchführungsverordnung (EU) 2021/403 | Durchführungsverordnung (EU) 2021/403 der Kommission vom 24. März 2021 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen, der Muster für amtliche Bescheinigungen und der Muster für Veterinär-/amtliche Bescheinigungen für den Eingang in die Union von Sendungen bestimmter Kategorien von Landtieren und ihres Zuchtmaterials und für deren Verbringungen zwischen Mitgliedstaaten, hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen sowie zur Aufhebung des Beschlusses 2010/470/EU, ABl. L 113 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2024/1044, ABl. L, 2024/1044, 26.4.2024. |
-| 34. Durchführungsverordnung (EU) 2021/404 | Durchführungsverordnung (EU) 2021/404 der Kommission vom 24. März 2021 zur Festlegung der Listen von Drittländern, Gebieten und Zonen derselben, aus denen der Eingang in die Union von Tieren, Zuchtmaterial und Erzeugnissen tierischen Ursprungs gemäss der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates zulässig ist, ABl. L 114 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2025/320, ABl. L, 2025/320, 12.2.2025. |
+| 34. Durchführungsverordnung (EU) 2021/404 | Durchführungsverordnung (EU) 2021/404 der Kommission vom 24. März 2021 zur Festlegung der Listen von Drittländern, Gebieten und Zonen derselben, aus denen der Eingang in die Union von Tieren, Zuchtmaterial und Erzeugnissen tierischen Ursprungs gemäss der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates zulässig ist, ABl. L 114 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2025/499, ABl. L, 2025/499, 13.3.2025. |
 | 35. Durchführungsverordnung (EU) 2021/405 | Durchführungsverordnung (EU) 2021/405 der Kommission vom 24. März 2021 zur Festlegung der Listen der Drittländer oder Drittlandsgebiete, aus denen gemäss der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates der Eingang bestimmter für den menschlichen Verzehr bestimmter Tiere und Waren in die Union zulässig ist, ABl. L 114 vom 31.3.2021, S. 118; zuletzt geändert durch Durchführungsverordnung (EU) 2024/334, ABl. L, 2024/334, 22.1.2024. |
 | 36. Durchführungsverordnung (EU) 2021/1938 | Durchführungsverordnung (EU) 2021/1938 der Kommission vom 9. November 2021 zur Festlegung des Musterausweises für die Verbringung von Heimvögeln zu anderen als Handelszwecken aus einem Gebiet oder Drittland in einen Mitgliedstaat und zur Aufhebung der Entscheidung 2007/25/EG, Fassung gemäss ABl. L 396 vom 10.11.2021, S. 47. |
 | 37. Durchführungsverordnung (EU) 2022/478 | Durchführungsverordnung (EU) 2022/478 der Kommission vom 24. März 2022 über die Beibehaltung von Schutzmassnahmen in Bezug auf die Einfuhr von zum menschlichen Verzehr bestimmten Muscheln aus der Türkei, ABl. L 98 vom 25.3.2022, S. 54; geändert durch Durchführungsverordnung (EU) 2024/360, ABl. L, 2024/360, 25.1.2024. |
