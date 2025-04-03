@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/643"
 title: "Verordnung der FINMA vom 31. Oktober 2024 über die Aufsichtsprüfung (Aufsichtsprüfverordnung FINMA)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/643/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-643-20250101-de-xml-4.xml"
+version: "2025-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/643/20250404/de/xml/fedlex-data-admin-ch-eli-cc-2024-643-20250404-de-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung der FINMA<br>über die Aufsichtsprüfung
 
 (Aufsichtsprüfverordnung FINMA)
 
-vom 31. Oktober 2024 (Stand am 1. Januar 2025)
+vom 31. Oktober 2024 (Stand am 4. April 2025)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 

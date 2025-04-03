@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/643"
 title: "Ordinanza della FINMA del 31 ottobre 2024 sull’audit prudenziale (Ordinanza FINMA sull’audit prudenziale)"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/643/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-643-20250101-it-xml-4.xml"
+version: "2025-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/643/20250404/it/xml/fedlex-data-admin-ch-eli-cc-2024-643-20250404-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza della FINMA <br>sull’audit prudenziale
 
 (Ordinanza FINMA sull’audit prudenziale)
 
-del 31 ottobre 2024 (Stato 1° gennaio 2025)
+del 31 ottobre 2024 (Stato 4 aprile 2025)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -626,14 +626,14 @@ Il rischio di controllo è classificato di grado elevato se risponde ad almeno u
 
 Il rischio di controllo è classificato di grado medio se risponde ai seguenti criteri:
 
-- – sulla base delle attività di verifica sotto forma di una valutazione critica svolta negli ultimi tre anni, la società di audit ha constatato che sussistono misure di controllo per la riduzione di rischi;
+- – sulla base delle attività di verifica svolte negli ultimi tre anni sotto forma di una valutazione critica, la società di audit ha constatato che sussistono misure di controllo per la riduzione di rischi;
 - – non sussistono indizi da cui si evince che le attuali misure di controllo per la riduzione dei rischi non sono efficaci né indizi da cui si evince che le misure di controllo per la riduzione dei rischi sono state modificate in modo sostanziale dall’ultimo audit prudenziale.
 
 ## 3. Rischio di controllo basso
 
 Il rischio di controllo è classificato di grado basso se risponde ai seguenti criteri:
 
-- – sulla base delle attività di verifica sotto forma di una valutazione critica svolta negli ultimi tre anni, la società di audit ha constatato che sussistono misure di controllo per la riduzione dei rischi e tali misure sono efficaci; e
+- – sulla base delle attività di verifica svolte negli ultimi tre anni sotto forma di audit, la società di audit ha constatato che sussistono misure di controllo per la riduzione dei rischi e tali misure sono efficaci; e
 - – le misure di controllo per la riduzione dei rischi non sono state modificate in modo sostanziale dall’ultimo audit prudenziale.
 
 Allegato 3
