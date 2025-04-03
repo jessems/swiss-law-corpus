@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/643"
 title: "Ordonnance de la FINMA du 31 octobre 2024 sur l’audit prudentiel (Ordonnance FINMA sur l’audit prudentiel)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/643/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-643-20250101-fr-xml-4.xml"
+version: "2025-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/643/20250404/fr/xml/fedlex-data-admin-ch-eli-cc-2024-643-20250404-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de la FINMA<br>sur l’audit prudentiel
 
 (Ordonnance FINMA sur l’audit prudentiel)
 
-du 31 octobre 2024 (État le 1<sup>er</sup> janvier 2025)
+du 31 octobre 2024 (État le 4 avril 2025)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
