@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-de-xml-8.xml"
+version: "2025-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250407/de/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250407-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz von Design
 
 (Designverordnung, DesV)
 
-vom 8. März 2002 (Stand am 1. Januar 2022)
+vom 8. März 2002 (Stand am 7. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -172,7 +172,7 @@ Die Eintragungsgebühr besteht aus:
 
 - a. der Grundgebühr;
 - b. gegebenenfalls der Veröffentlichungsgebühr;
-- [tab] c.−d.[^21] …
+- c.−d.[^21] …
 
 <sup>3</sup> …[^22]
 
@@ -359,7 +359,7 @@ Das IGE löscht auf Antrag das zu Gunsten einer Drittperson eingetragene Recht, 
 
 <sup>1</sup> …[^45]
 
-<sup>2<sup>−</sup><sup>3</sup></sup> …[^46]
+<sup>2</sup> und <sup>3</sup> …[^46]
 
 ###### Art. 33[^47]
 
@@ -489,7 +489,7 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 [^25]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
 [^26]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
 [^27]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
-[^28]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^28]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833). Die Berichtigung vom 7. April 2025 betrifft nur den französischen Text (AS 2025 230).
 [^29]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
 [^30]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
 [^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
