@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes)"
 short: "ODes"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-it-xml-8.xml"
+version: "2025-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250407/it/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250407-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione del design
 
 (Ordinanza sul design, ODes)
 
-dell’8 marzo 2002 (Stato 1° gennaio 2022)
+dell’8 marzo 2002 (Stato 7 aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -172,7 +172,7 @@ La tassa di registrazione si compone:
 
 - a. della tassa di base;
 - b. eventualmente della tassa per la pubblicazione;
-- [tab] c. e d.[^23] ...
+- c. e d.[^23] ...
 
 <sup>3</sup> ...[^24]
 
@@ -458,68 +458,70 @@ Allegato
 
 # Modifica del diritto vigente
 
+Le ordinanze qui appresso sono modificate come segue:
+
 ...[^63]
 
 [^1]: RS 232.12
 [^2]: RS 172.010.31
-[^3]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^4]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^3]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^4]: Nuova espr. giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuova espr. giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^9]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^10]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^11]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^12]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
-[^13]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^14]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^15]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
-[^16]: Introdotta dal n. I dell’O dell’11 mag. 2011 (RU 2011 2245). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^17]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^18]: RS 0.232.01/.04
-[^19]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^20]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^21]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^22]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^23]: Abrogate dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^24]: Abrogata dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^25]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^26]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^27]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^28]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^30]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^31]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^32]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^33]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^34]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^35]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^36]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^37]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^38]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^39]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^40]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^41]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^42]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^43]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
-[^44]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^45]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^46]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^47]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^48]: Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^49]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^50]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^51]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
-[^52]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^53]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^54]: Introdotto dal n. I 4 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^55]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^56]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^57]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^58]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^59]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^8]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^9]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^10]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^11]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^12]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
+[^13]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^14]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
+[^16]: Introdotta dalla cifra I dell’O dell’11 mag. 2011 (RU 2011 2245). Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^17]: Introdotta dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^18]: RS 0.232.01,0.232.02,0.232.03,0.232.04
+[^19]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^20]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^21]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^22]: Nuova espr. giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^23]: Abrogate dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^24]: Abrogata dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^25]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^26]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^27]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^28]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^29]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^30]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). La correzione del 7 apr. 2025 concerne soltanto il testo francese (RU 2025 230).
+[^31]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^32]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^33]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^34]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^35]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^36]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^37]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^38]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^39]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^40]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^41]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^42]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^43]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
+[^44]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^45]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^46]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^47]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^48]: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^49]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^50]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^51]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
+[^52]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^53]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^54]: Introdotto dalla cifra I n. 4 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^55]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^56]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^57]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^58]: Introdotto dalla cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^59]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
 [^60]: RS 631.035
 [^61]: [CS 2 885; RU 1956 874; 1962 481; 1968 619; 1972 2277; 1977 1994; 1995 1789,5161; 1996 1340]
-[^62]: Introdotto n. I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dal n. I dell’O del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
+[^62]: Introdotto lla cifra I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dalla cifra I dell’O del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
 [^63]: Le mod. possono essere consultate alla RU 2002 1122.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinance of 8 March 2002 on the Protection of Designs (Designs Ordinance, DesO)"
 short: "DesO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-en-xml-8.xml"
+version: "2025-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250407/en/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250407-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Protection of Designs
 
 (Designs Ordinance, DesO)
 
-of 8 March 2002 (Status as of 1 January 2022)
+of 8 March 2002 (Status as of 7 April 2025)
 
 The Swiss Federal Council,
 
@@ -493,7 +493,7 @@ The legislation below is amended as follows:
 [^25]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
 [^26]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
 [^27]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
-[^28]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^28]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833). The correction of 7 April 2025 concerns the French text only (AS 2025 230).
 [^29]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^30]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^31]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).

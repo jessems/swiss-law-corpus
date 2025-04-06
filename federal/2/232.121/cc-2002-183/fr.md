@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-fr-xml-8.xml"
+version: "2025-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250407/fr/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250407-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des designs
 
 (Ordonnance sur les designs, ODes)
 
-du 8 mars 2002 (État le 1<sup>er</sup> janvier 2022)
+du 8 mars 2002 (État le 7 avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -206,7 +206,7 @@ Avant l’échéance de la période de protection, l’IPI peut rappeler la date
 
 <sup>2</sup> Dans le cas d’un dépôt multiple (art. 20 LDes), il est possible de limiter la prolongation de la protection à certains designs. Il convient alors d’indiquer précisément pour quels designs cette prolongation est requise.
 
-<sup>3</sup> La taxe de prolongation doit être payée dans les délais fixés à l’al. 1. À défaut, une surtaxe est perçue.[^31]
+<sup>3</sup> La taxe de prolongation doit être payée dans les délais fixés à l’al. 1. Si elle est payée après l’expiration de la période de protection, une surtaxe est perçue.[^31]
 
 <sup>4</sup> La prolongation prend effet dès la fin de la période de protection.
 
@@ -492,7 +492,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^28]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833). Erratum du 7 avr. 2025 (RO 2025 230).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^33]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
