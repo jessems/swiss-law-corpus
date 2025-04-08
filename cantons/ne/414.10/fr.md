@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.10"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250215/fr"
+version: "2025-04-09"
+source: "https://www.lexfind.ch/tolv/252064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11135"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la formation professionnelle (LFP)
 
 Etat au
-1er janvier 2025
+9 avril 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -1268,9 +1268,8 @@ formations des prestataires qu’il détermine, lorsque cette mesure apparaît
 proportionnée et de nature à maintenir ou insérer la personne bénéficiaire dans
 la vie professionnelle.
 L’Etat participe au coût de la formation modulaire pour les personnes déjà au
-bénéfice d’un premier titre. Cette prise en charge n’intervient alors, en principe,
-qu’à raison d’une moitié du coût et peut être soumise à des conditions plus
-restrictives.
+bénéfice d’un premier titre à raison de 90% du coût. La personne bénéficiaire
+prend en charge le coût résiduel, mais au maximum 1'000 francs.
 2
 
 3
@@ -1313,15 +1312,14 @@ titre de formation
 professionnelle
 initiale
 
-Art. 64a 10)1L’Etat prend en charge le coût de la formation continue qui mène à
+Art. 64a10) 1L’Etat prend en charge le coût de la formation continue qui mène à
 l’obtention d’un premier titre de formation professionnelle initiale, y compris le
 financement des compétences de base, pour les formations des prestataires
 qu’il détermine, lorsque cette mesure apparaît proportionnée et de nature à
 maintenir ou insérer la personne bénéficiaire dans la vie professionnelle.
 L’Etat participe au coût de la formation continue pour les personnes déjà au
-bénéfice d’un premier titre. Cette prise en charge n’intervient alors en principe
-qu’à raison d’une moitié du coût et peut être soumise à des conditions plus
-restrictives.
+bénéfice d’un premier titre à raison de 90% du coût. La personne bénéficiaire
+prend en charge le coût résiduel, mais maximum 1'000 francs.
 2
 
 3
@@ -1344,10 +1342,11 @@ prestations attribués aux établissements reconnus de la formation
 professionnelle et de la formation continue.
 
 9)
-10)
 
-Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
-Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
+Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022 et modifié par L
+du 18 février 2025 (FO 2025 N° 10) avec effet au 9 avril 2025
+10) Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022 et modifié par L
+du 18 février 2025 (FO 2025 N° 10) avec effet au 9 avril 2025
 
 17
 
@@ -1520,13 +1519,13 @@ sera adaptée progressivement conformément à la loi et aux ordonnances
 fédérales.
 13)
 
-Teneur selon L du 26 mars 2024 (RSN 414.111; FO 2024 N° 16) avec effet au 1er janvier 2025
+Teneur selon L du 26 mars 2024 (RSN 414.111; FO 2024 N° 16) avec effet au 1 er janvier 2025
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°5)
 avec effet au 1er janvier 2011
 15) RSN 152.130
 16) RLN VIII 30
 17) RLN VIII 258
-18) Abrogé par L du 26 mars 2024 (RSN 414.111; FO 2024 N° 16) avec effet au 1er janvier 2025
+18) Abrogé par L du 26 mars 2024 (RSN 414.111; FO 2024 N° 16) avec effet au 1 er janvier 2025
 14)
 
 19
