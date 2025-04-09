@@ -4,8 +4,8 @@ sr: "0.832.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/43/540_560_558"
 title: "Convention internationale n<sup>o</sup> 18 du 10 juin 1925 concernant la réparation des maladies professionnelles"
 lang: "fr"
-version: "2013-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20130731/fr/xml/fedlex-data-admin-ch-eli-cc-43-540_560_558-20130731-fr-xml-2.xml"
+version: "2025-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20250410/fr/xml/fedlex-data-admin-ch-eli-cc-43-540_560_558-20250410-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,27 +13,27 @@ format: "akn"
 
 <sup></sup>RO **43** 560 et RS **14** 66; FF **1926** I 851
 
-Texte original*[^1]*
+Texte original
 
 Convention internationale n<sup>o</sup> 18<br>concernant la réparation des maladies professionnelles
 
-Adoptée à Genève le 10 juin 1925[^2]<br>Approuvée par l’Assemblée fédérale le 9 juin 1927[^3]<br>Ratification déposée par la Suisse le 16 novembre 1927<br>Entrée en vigueur pour la Suisse le 16 novembre 1927
+Adoptée à Genève le 10 juin 1925[^1]<br>Approuvée par l’Assemblée fédérale le 9 juin 1927[^2]<br>Ratification déposée par la Suisse le 16 novembre 1927<br>Entrée en vigueur pour la Suisse le 16 novembre 1927
 
-(Etat le 31 juillet 2013)
+(État le 10 avril 2025)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-Convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 19 mai 1925, en sa septième session,
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 19 mai 1925, en sa septième session,
 
-Après avoir décidé d’adopter diverses propositions relatives à la réparation des maladies professionnelles, question comprise dans le premier point de l’ordre du jour de la session, et
+après avoir décidé d’adopter diverses propositions relatives à la réparation des maladies professionnelles, question comprise dans le premier point de l’ordre du jour de la session, et
 
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
-Adopte, ce dixième jour de juin mil neuf cent vingt-cinq, la convention ci-après, qui sera dénommée Convention sur les maladies professionnelles, 1925, à ratifier par les membres de l’Organisation internationale du Travail conformément aux dispositions de la Constitution de l’Organisation internationale du Travail:
+adopte, ce dixième jour de juin mil neuf cent vingt-cinq, la convention ci-après, qui sera dénommée Convention sur les maladies professionnelles, 1925, à ratifier par les membres de l’Organisation internationale du Travail conformément aux dispositions de la Constitution de l’Organisation internationale du Travail:
 
 ###### Art. 1
 
-<sup>1.</sup> Tout membre de l’Organisation internationale du Travail ratifiant la présente convention s’engage à assurer aux victimes de maladies professionnelles ou à leurs ayants droit une réparation basée sur les principes généraux de sa législation nationale concernant la réparation des accidents du travail[^4].
+<sup>1.</sup> Tout membre de l’Organisation internationale du Travail ratifiant la présente convention s’engage à assurer aux victimes de maladies professionnelles ou à leurs ayants droit une réparation basée sur les principes généraux de sa législation nationale concernant la réparation des accidents du travail[^3].
 
 <sup>2.</sup> Le taux de cette réparation ne sera pas inférieur à celui qui prévoit la législation nationale pour les dommages résultant d’accidents du travail. Sous réserve de cette disposition, chaque membre sera libre, en déterminant dans sa législation nationale les conditions réglant le paiement de la réparation des maladies dont il s’agit, et en appliquant à ces maladies sa législation relative à la réparation des accidents du travail, d’adopter les modifications et adaptations qui lui sembleraient expédientes.
 
@@ -77,7 +77,7 @@ Tout membre de l’Organisation internationale du Travail qui ratifie la présen
 
 Tout membre ayant ratifié la présente convention peut la dénoncer, à l’expiration d’une période de cinq années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après avoir été enregistrée au Bureau international du Travail.
 
-###### Art. 9[^5]
+###### Art. 9[^4]
 
 Chaque fois qu’il le jugera nécessaire le Conseil d’administration du Bureau international du Travail totale présentera à la Conférence générale un rapport sur l’application de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la Conférence la question de sa revision totale ou partielle.
 
@@ -87,9 +87,9 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 
 (Suivent les signatures)
 
-Champ d’application le 31 juillet 2013
+Champ d’application le 10 avril 2025
 
-| Etats parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 19 octobre | 1962 S | 19 octobre | 1962 |
 | Allemagne | 18 septembre | 1928 | 18 septembre | 1928 |
@@ -97,7 +97,7 @@ Champ d’application le 31 juillet 2013
 | Argentine | 24 septembre | 1956 | 24 septembre | 1956 |
 | Arménie | 18 mai | 2006 | 18 mai | 2006 |
 | Australie | 22 avril | 1959 | 22 avril | 1959 |
-| Ile Norfolk <sup>a</sup> | 8 février | 1996 | 8 février | 1996 |
+| Île Norfolk <sup>a</sup> | 8 février | 1996 | 8 février | 1996 |
 | Autriche | 29 septembre | 1928 | 29 septembre | 1928 |
 | Bangladesh | 22 juin | 1972 S | 22 juin | 1972 |
 | Belgique | 3 octobre | 1927 | 3 octobre | 1927 |
@@ -111,13 +111,11 @@ Champ d’application le 31 juillet 2013
 | Colombie | 20 juin | 1933 | 20 juin | 1933 |
 | Comores | 23 octobre | 1978 S | 23 octobre | 1978 |
 | Congo (Kinshasa) | 20 septembre | 1960 S | 20 septembre | 1960 |
-| Côte d'Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
+| Côte d’Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Cuba | 6 août | 1928 | 6 août | 1928 |
-| Danemark | 18 juin | 1934 | 18 juin | 1934 |
-| Iles Féroé | 18 juin | 1934 | 18 juin | 1934 |
 | Djibouti | 3 août | 1978 S | 3 août | 1978 |
-| Egypte | 10 mai | 1960 | 10 mai | 1960 |
+| Égypte | 10 mai | 1960 | 10 mai | 1960 |
 | Espagne | 29 septembre | 1932 | 29 septembre | 1932 |
 | Finlande | 17 septembre | 1927 | 17 septembre | 1927 |
 | France<sup>*</sup> | 13 août | 1931 | 13 août | 1931 |
@@ -136,13 +134,13 @@ Champ d’application le 31 juillet 2013
 | Japon | 8 octobre | 1928 | 8 octobre | 1928 |
 | Lettonie | 29 novembre | 1929 | 29 novembre | 1929 |
 | Luxembourg | 16 avril | 1928 | 16 avril | 1928 |
-| Macédoine | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macédoine du Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Mali | 22 septembre | 1960 S | 22 septembre | 1960 |
 | Maroc | 20 septembre | 1956 | 20 septembre | 1956 |
 | Mauritanie | 20 juin | 1961 S | 20 juin | 1961 |
 | Monténégro | 3 juin | 2006 | 3 juin | 2006 |
 | Mozambique | 6 juin | 1977 | 6 juin | 1977 |
-| Myanmar | 30 septembre | 1927 S | 30 septembre | 1927 |
+| Myanmar | 30 septembre | 1927 | 30 septembre | 1927 |
 | Nauru | 5 septembre | 1968 S | 5 septembre | 1968 |
 | Nicaragua | 12 avril | 1934 | 12 avril | 1934 |
 | Niger | 27 février | 1961 S | 27 février | 1961 |
@@ -163,13 +161,9 @@ Champ d’application le 31 juillet 2013
 | Syrie | 10 mai | 1960 S | 10 mai | 1960 |
 | Tunisie | 12 janvier | 1959 | 12 janvier | 1959 |
 | Zambie | 22 février | 1965 | 22 février | 1965 |
-| <sup>a</sup> | La convention est applicable à l’île Norfolk et à Macao, à l’exception des modifications du 9 oct. 1946 et du 26 juin 1961. |  |  |  |
-| <sup>b</sup> | Du 4 octobre 1999 au 19 décembre 1999, la Convention était applicable à Macao sur la base d'une déclaration d'extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999. |  |  |  |
+| <sup>a</sup> La convention est applicable à l’île Norfolk et à Macao, à l’exception des modifications du 9 oct. 1946 et du 26 juin 1961.<sup>b</sup> Du 4 octobre 1999 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999. |  |  |  |  |
 
-- [tab]
-
-[^1]: Le texte anglais fait également foi.
-[^2]: La convention fut adoptée dans la septième session de la Conférence internationale du Travail et signée par le président de cette session et le Directeur général du Bureau international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir déposé son instrument de ratification (art. 4). Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution de l’Organisation internationale du Travail, certaines modifications de la présente convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie qui étaient confiées précédemment au secrétaire général de la Société des Nations. On a tenu compte dans le présent texte de ces modifications apportées par la convention du 9 oct. 1946 (RS 0.822.719.0).
-[^3]: Ch. I let. a de l’AF du 9 juin 1927 (RS 14 65).
-[^4]: Voir l’art. 9 de la LAA (RS 832.20) et l’O du DFI du 26 déc. 1960 (RS 832.321.11).
-[^5]: Nouvelle teneur selon l’art. 1 de la Conv. no 116 du 26 juin 1961, approuvée par l’Ass. féd. le 2 oct. 1962 (RO 1962 1404 1403; FF 1962 I 1412).
+[^1]: La convention fut adoptée dans la septième session de la Conférence internationale du Travail et signée par le président de cette session et le Directeur général du Bureau international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir déposé son instrument de ratification (art. 4). Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution de l’Organisation internationale du Travail, certaines modifications de la présente convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie qui étaient confiées précédemment au secrétaire général de la Société des Nations. On a tenu compte dans le présent texte de ces modifications apportées par la convention du 9 oct. 1946 (RS 0.822.719.0).
+[^2]: Ch. I let. a de l’AF du 9 juin 1927 (RS 14 65).
+[^3]: Voir l’art. 9 de la LAA (RS 832.20) et l’O du DFI du 26 déc. 1960 (RS 832.321.11).
+[^4]: Nouvelle teneur selon l’art. 1 de la Conv. no 116 du 26 juin 1961, approuvée par l’Ass. féd. le 2 oct. 1962 (RO 1962 1404, 1403; FF 1962 I 1412).
