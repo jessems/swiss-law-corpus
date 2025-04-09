@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2023-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20230607/it/xml/fedlex-data-admin-ch-eli-cc-2006-864-20230607-it-xml-2.xml"
+version: "2025-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20250410/it/xml/fedlex-data-admin-ch-eli-cc-2006-864-20250410-it-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Concluso a New York il 15 novembre 2000<br>Approvato dall’Assemblea federale i
 
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006<br>Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 7 giugno 2023)
+(Stato 10 aprile 2025)
 
 *Preambolo*
 
@@ -250,7 +250,7 @@ Su richiesta di un altro Stato Parte, uno Stato Parte, in conformità con il pro
 
 (Seguono le firme)
 
-Campo d’applicazione il 7 giugno 2023
+Campo d’applicazione il 10 aprile 2025
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -353,7 +353,7 @@ Campo d’applicazione il 7 giugno 2023
 | Liberia | 22 settembre | 2004 A | 22 ottobre | 2004 |
 | Libia | 24 settembre | 2004 | 24 ottobre | 2004 |
 | Liechtenstein | 20 febbraio | 2008 | 21 marzo | 2008 |
-| Lituania<sup>*</sup> | 23 giugno | 2003 | 25 dicembre | 2003 |
+| Lituania | 23 giugno | 2003 | 25 dicembre | 2003 |
 | Lussemburgo | 20 aprile | 2009 | 20 maggio | 2009 |
 | Macedonia del Nord | 12 gennaio | 2005 | 11 febbraio | 2005 |
 | Madagascar | 15 settembre | 2005 | 15 ottobre | 2005 |
@@ -384,6 +384,7 @@ Campo d’applicazione il 7 giugno 2023
 | Oman | 13 maggio | 2005 A | 12 giugno | 2005 |
 | Paesi Bassi <sup>c</sup> | 27 luglio | 2005 | 26 agosto | 2005 |
 | Aruba | 18 gennaio | 2007 | 18 gennaio | 2007 |
+| Curaçao | 16 novembre | 2023 | 16 novembre | 2023 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Pakistan<sup>*</sup> | 4 novembre | 2022 A | 4 dicembre | 2022 |
 | Palau | 27 maggio | 2019 A | 26 giugno | 2019 |
@@ -412,11 +413,13 @@ Campo d’applicazione il 7 giugno 2023
 | Siria<sup>*</sup> | 8 aprile | 2009 | 8 maggio | 2009 |
 | Slovacchia | 21 settembre | 2004 | 21 ottobre | 2004 |
 | Slovenia | 21 maggio | 2004 | 20 giugno | 2004 |
+| Somalia* | 25 marzo | 2025 A | 24 aprile | 2025 |
 | Spagna | 1° marzo | 2002 | 25 dicembre | 2003 |
 | Sri Lanka<sup>*</sup> | 15 giugno | 2015 | 15 luglio | 2015 |
 | Stati Uniti<sup>*</sup> | 3 novembre | 2005 | 3 dicembre | 2005 |
 | Sudafrica<sup>*</sup> | 20 febbraio | 2004 | 21 marzo | 2004 |
 | Sudan | 2 dicembre | 2014 A | 1° gennaio | 2015 |
+| Sudan del Sud | 9 aprile | 2025 A | 9 maggio | 2025 |
 | Suriname | 25 maggio | 2007 A | 24 giugno | 2007 |
 | Svezia | 1° luglio | 2004 | 31 luglio | 2004 |
 | Svizzera | 27 ottobre | 2006 | 26 novembre | 2006 |
@@ -430,6 +433,7 @@ Campo d’applicazione il 7 giugno 2023
 | Turchia | 25 marzo | 2003 | 25 dicembre | 2003 |
 | Turkmenistan | 28 marzo | 2005 A | 27 aprile | 2005 |
 | Ucraina<sup>*</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
+| Uganda | 27 marzo | 2024 | 26 aprile | 2024 |
 | Ungheria | 22 dicembre | 2006 | 21 gennaio | 2007 |
 | Unione Europea<sup>*</sup> | 6 settembre | 2006 | 6 ottobre | 2006 |
 | Uruguay | 4 marzo | 2005 | 3 aprile | 2005 |
@@ -438,7 +442,7 @@ Campo d’applicazione il 7 giugno 2023
 | Vietnam<sup>*</sup> | 8 giugno | 2012 A | 8 luglio | 2012 |
 | Zambia | 24 aprile | 2005 A | 24 maggio | 2005 |
 | Zimbabwe<sup>*</sup> | 13 dicembre | 2013 A | 12 gennaio | 2014 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese e inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. <sup>a</sup> Il Prot. non vale per la Groenlandia né per le Isole Faeröer. <sup>b</sup> Il Prot. non vale per Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna <sup>a</sup> Il Prot. non vale per la Groenlandia né per le Isole Faeröer. <sup>b</sup> Il Prot. non vale per Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Art.1 cpv. 1 lett. b del DF del 23 giu. 2006 (RU 2006 5859).
 [^2]: RS 0.311.54
