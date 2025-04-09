@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2023-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20230607/de/xml/fedlex-data-admin-ch-eli-cc-2006-864-20230607-de-xml-2.xml"
+version: "2025-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20250410/de/xml/fedlex-data-admin-ch-eli-cc-2006-864-20250410-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 7. Juni 2023)
+(Stand am 10. April 2025)
 
 *Präambel*
 
@@ -254,9 +254,9 @@ Auf Ersuchen eines anderen Vertragsstaats überprüft ein Vertragsstaat in Über
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. Juni 2023
+Geltungsbereich am 10. April 2025
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 15. August | 2014 B | 14. September | 2014 |
 | Ägypten | 5. März | 2004 | 4. April | 2004 |
@@ -352,7 +352,7 @@ Geltungsbereich am 7. Juni 2023
 | Liberia | 22. September | 2004 B | 22. Oktober | 2004 |
 | Libyen | 24. September | 2004 | 24. Oktober | 2004 |
 | Liechtenstein | 20. Februar | 2008 | 21. März | 2008 |
-| Litauen* | 23. Juni | 2003 | 25. Dezember | 2003 |
+| Litauen | 23. Juni | 2003 | 25. Dezember | 2003 |
 | Luxemburg | 20. April | 2009 | 20. Mai | 2009 |
 | Madagaskar | 15. September | 2005 | 15. Oktober | 2005 |
 | Malawi* | 17. März | 2005 B | 16. April | 2005 |
@@ -378,7 +378,8 @@ Geltungsbereich am 7. Juni 2023
 | Nicaragua | 12. Oktober | 2004 B | 11. November | 2004 |
 | Niederlande <sup>c</sup> | 27. Juli | 2005 | 26. August | 2005 |
 | Aruba | 18. Januar | 2007 | 18. Januar | 2007 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
+| Curaçao | 16. November | 2023 | 16. November | 2023 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger | 30. September | 2004 | 30. Oktober | 2004 |
 | Nigeria | 28. Juni | 2001 | 25. Dezember | 2003 |
 | Nordmazedonien | 12. Januar | 2005 | 11. Februar | 2005 |
@@ -407,22 +408,24 @@ Geltungsbereich am 7. Juni 2023
 | Serbien | 6. September | 2001 | 25. Dezember | 2003 |
 | Seychellen | 22. Juni | 2004 | 22. Juli | 2004 |
 | Sierra Leone | 12. August | 2014 | 11. September | 2014 |
-| Simbabwe<sup>*</sup> | 13. Dezember | 2013 B | 12. Januar | 2014 |
-| Singapur<sup>*</sup> | 28. September | 2015 B | 28. Oktober | 2015 |
+| Simbabwe* | 13. Dezember | 2013 B | 12. Januar | 2014 |
+| Singapur* | 28. September | 2015 B | 28. Oktober | 2015 |
 | Slowakei | 21. September | 2004 | 21. Oktober | 2004 |
 | Slowenien | 21. Mai | 2004 | 20. Juni | 2004 |
+| Somalia* | 25. März | 2025 B | 24. April | 2025 |
 | Spanien | 1. März | 2002 | 25. Dezember | 2003 |
-| Sri Lanka<sup>*</sup> | 15. Juni | 2015 | 15. Juli | 2015 |
+| Sri Lanka* | 15. Juni | 2015 | 15. Juli | 2015 |
 | St. Kitts und Nevis | 21. Mai | 2004 B | 20. Juni | 2004 |
 | St. Lucia | 16. Juli | 2013 B | 15. August | 2013 |
 | St. Vincent und die Grenadinen | 29. Oktober | 2010 | 28. November | 2010 |
 | Südafrika* | 20. Februar | 2004 | 21. März | 2004 |
 | Sudan | 2. Dezember | 2014 B | 1. Januar | 2015 |
+| Südsudan | 9. April | 2025 B | 9. Mai | 2025 |
 | Suriname | 25. Mai | 2007 B | 24. Juni | 2007 |
 | Syrien* | 8. April | 2009 | 8. Mai | 2009 |
 | Tadschikistan | 8. Juli | 2002 B | 25. Dezember | 2003 |
 | Tansania | 24. Mai | 2006 | 23. Juni | 2006 |
-| Thailand<sup>*</sup> | 17. Oktober | 2013 | 16. November | 2013 |
+| Thailand* | 17. Oktober | 2013 | 16. November | 2013 |
 | Timor-Leste | 9. November | 2009 B | 9. Dezember | 2009 |
 | Togo | 8. Mai | 2009 | 7. Juni | 2009 |
 | Trinidad und Tobago | 6. November | 2007 | 6. Dezember | 2007 |
@@ -431,6 +434,7 @@ Geltungsbereich am 7. Juni 2023
 | Tunesien* | 14. Juli | 2003 | 25. Dezember | 2003 |
 | Türkei | 25. März | 2003 | 25. Dezember | 2003 |
 | Turkmenistan | 28. März | 2005 B | 27. April | 2005 |
+| Uganda | 27. März | 2024 | 26. April | 2024 |
 | Ukraine* | 21. Mai | 2004 | 20. Juni | 2004 |
 | Ungarn | 22. Dezember | 2006 | 21. Januar | 2007 |
 | Uruguay | 4. März | 2005 | 3. April | 2005 |
@@ -442,7 +446,7 @@ Geltungsbereich am 7. Juni 2023
 | Vietnam* | 8. Juni | 2012 B | 8. Juli | 2012 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 25. Dezember | 2003 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und für Grönland.<sup>b</sup> Das Protokoll gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und für Grönland.<sup>b</sup> Das Protokoll gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 23. Juni 2006 (AS 2006 5859)
 [^2]: SR 0.311.54
