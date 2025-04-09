@@ -4,22 +4,22 @@ sr: "0.832.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/43/540_560_558"
 title: "Convenzione internazionale n. 18 del 10 giugno 1925 concernente la riparazione dei danni delle malattie professionali"
 lang: "it"
-version: "2013-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20130731/it/xml/fedlex-data-admin-ch-eli-cc-43-540_560_558-20130731-it-xml-2.xml"
+version: "2025-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20250410/it/xml/fedlex-data-admin-ch-eli-cc-43-540_560_558-20250410-it-xml-2.xml"
 format: "akn"
 ---
 
-[^1]AS
-
 0.832.21
 
-Traduzione*[^2]*
+<sup></sup>CS **14** 68; FF **1926** I 795 ediz. ted. **1926** I 851 ediz. franc.
+
+Traduzione
 
 Convenzione internazionale n. 18<br>concernente la riparazione dei danni delle malattie<br>professionali
 
-Adottata a Ginevra il 10 giugno 1925[^3]<br>Approvata dall’Assemblea federale il 9 giugno 1927[^4]<br>Ratificazione depositata dalla Svizzera il 16 novembre 1927<br>Entrata in vigore per la Svizzera il 16 novembre 1927
+Adottata a Ginevra il 10 giugno 1925[^1]<br>Approvata dall’Assemblea federale il 9 giugno 1927[^2]<br>Ratificazione depositata dalla Svizzera il 16 novembre 1927<br>Entrata in vigore per la Svizzera il 16 novembre 1927
 
-(Stato 31 luglio 2013)
+(Stato 10 aprile 2025)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -33,7 +33,7 @@ adotta, in data d’oggi, dieci giugno millenovecentoventicinque, la Convenzione
 
 ###### Art. 1
 
-<sup>1.</sup> Ciascun Membro dell’Organizzazione internazionale del Lavoro che ratifichi la presente Convenzione si impegna ad assicurare alle vittime di malattie professionali o ai loro aventi diritto un’indennità fondata sui principî generali della sua legislazione nazionale concernente la riparazione dei danni degli infortuni del lavoro.[^5]
+<sup>1.</sup> Ciascun Membro dell’Organizzazione internazionale del Lavoro che ratifichi la presente Convenzione si impegna ad assicurare alle vittime di malattie professionali o ai loro aventi diritto un’indennità fondata sui principî generali della sua legislazione nazionale concernente la riparazione dei danni degli infortuni del lavoro.[^3]
 
 <sup>2.</sup> I saggi delle indennità non saranno inferiori a quelli previsti dalla legislazione nazionale per i danni cagionati da infortuni del lavoro. Salva restando questa disposizione, ciascun Membro sarà libero, nel determinare nella sua legislazione nazionale le condizioni che regolano il pagamento dell’indennità per le malattie di cui si tratta, e nell’applicare a queste malattie la sua legislazione relativa alla riparazione dei danni degli infortuni del lavoro, di adottare le modificazioni e gli adattamenti che gli sembrassero opportuni.
 
@@ -77,7 +77,7 @@ Ogni Membro dell’Organizzazione internazionale del Lavoro che ratifichi la pre
 
 Ogni Membro che abbia ratificato la presente Convenzione può denunziarla, allo spirare d’un periodo di cinque anni dalla data in cui sarà stata messa primamente in vigore, con un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro e da lui registrato. La denunzia non avrà effetto se non un anno dopo che sarà stata registrata all’Ufficio internazionale del Lavoro.
 
-###### Art. 9[^6]
+###### Art. 9[^4]
 
 Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’applicazione della presente convenzione ed esamina se occorre porre all’ordine del giorno della conferenza la questione della sua revisione totale o parziale.
 
@@ -87,7 +87,7 @@ I testi francese e inglese della presente Convenzione faranno egualmente stato.
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 luglio 2013
+Campo d’applicazione il 10 aprile 2025
 
 | Stati partecipanti | Ratifica<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -96,7 +96,7 @@ Campo d’applicazione il 31 luglio 2013
 | Argentina | 24 settembre | 1956 | 24 settembre | 1956 |
 | Armenia | 18 maggio | 2006 | 18 maggio | 2006 |
 | Australia | 22 aprile | 1959 | 22 aprile | 1959 |
-| Isola di Norfolk<sup>a</sup> | 8 febbraio | 1996 | 8 febbraio | 1996 |
+| Isola di Norfolk <sup>a</sup> | 8 febbraio | 1996 | 8 febbraio | 1996 |
 | Austria | 29 settembre | 1928 | 29 settembre | 1928 |
 | Bangladesh | 22 giugno | 1972 S | 22 giugno | 1972 |
 | Belgio | 3 ottobre | 1927 | 3 ottobre | 1927 |
@@ -107,15 +107,13 @@ Campo d’applicazione il 31 luglio 2013
 | Burundi | 11 marzo | 1963 S | 11 marzo | 1963 |
 | Ceca, Repubblica | 1° gennaio | 1993 S | 1° gennaio | 1993 |
 | Cina |  |  |  |  |
-| Macao<sup>a</sup> <sup>b</sup> | 20 dicembre | 1999 | 20 dicembre | 1999 |
+| Macao <sup>a</sup> <sup>b</sup> | 20 dicembre | 1999 | 20 dicembre | 1999 |
 | Colombia | 20 giugno | 1933 | 20 giugno | 1933 |
 | Comore | 23 ottobre | 1978 S | 23 ottobre | 1978 |
 | Congo (Kinshasa) | 20 settembre | 1960 S | 20 settembre | 1960 |
-| Côte d'Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
+| Côte d’Ivoire | 21 novembre | 1960 S | 21 novembre | 1960 |
 | Croazia | 8 ottobre | 1991 S | 8 ottobre | 1991 |
 | Cuba | 6 agosto | 1928 | 6 agosto | 1928 |
-| Danimarca | 18 giugno | 1934 | 18 giugno | 1934 |
-| Isole Faeröer | 18 giugno | 1934 | 18 giugno | 1934 |
 | Egitto | 10 maggio | 1960 | 10 maggio | 1960 |
 | Finlandia | 17 settembre | 1927 | 17 settembre | 1927 |
 | Francia | 13 agosto | 1931 | 13 agosto | 1931 |
@@ -136,7 +134,7 @@ Campo d’applicazione il 31 luglio 2013
 | Italia | 22 gennaio | 1934 | 22 gennaio | 1934 |
 | Lettonia | 29 novembre | 1929 | 29 novembre | 1929 |
 | Lussemburgo | 16 aprile | 1928 | 16 aprile | 1928 |
-| Macedonia | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macedonia del Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Mali | 22 settembre | 1960 S | 22 settembre | 1960 |
 | Marocco | 20 settembre | 1956 | 20 settembre | 1956 |
 | Mauritania | 20 giugno | 1961 S | 20 giugno | 1961 |
@@ -163,12 +161,9 @@ Campo d’applicazione il 31 luglio 2013
 | Svizzera | 16 novembre | 1927 | 16 novembre | 1927 |
 | Tunisia | 12 gennaio | 1959 | 12 gennaio | 1959 |
 | Zambia | 22 febbraio | 1965 | 22 febbraio | 1965 |
-| <sup>a</sup> | La Conv. è applicabile all’isola di Norfolk ed a Macao, ad eccezione delle modifiche del<br>9 ott. 1946 e del 26 giu. 1961. |  |  |  |
-| <sup>b</sup> | Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della<br>dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal <br>20 dic. 1999. |  |  |  |
+| <sup>a</sup> La Conv. è applicabile all’isola di Norfolk ed a Macao, ad eccezione delle modifiche del<br>9 ott. 1946 e del 26 giu. 1961.<sup>b</sup> Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della <br>dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
-[^1]: CS 14 68; FF 1926 I 795 ediz. ted. 1926 I 851 ediz. franc.
-[^2]: Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione franc. della presente Raccolta.
-[^3]: La Conv. è stata adottata nella settima sessione della Conferenza generale dell’Organizzazione internazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conv. solo con il deposito del rispettivo strumento di ratificazione (art. 4). In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presente testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. 9 ott. 1946 (RS 0.822.719.0).
-[^4]: N. I lett. a del DF del 9 giu. 1927 (CS 14 67).
-[^5]: Vedi l’art. 9 della LAINF (RS 832.20) e l’O del DFI del 26 dic. 1960 (RS 832.321.11).
-[^6]: Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvata dall’As. fed. il 2 ott. 1962 (RU 1962 1413 1411; FF 1962 947).
+[^1]: La Conv. è stata adottata nella settima sessione della Conferenza generale dell’Organizzazione internazionale del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono divenuti parte di questa Conv. solo con il deposito del rispettivo strumento di ratificazione (art. 4). In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presente testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. 9 ott. 1946 (RS 0.822.719.0).
+[^2]: N. I lett. a del DF del 9 giu. 1927 (CS 14 67).
+[^3]: Vedi l’art. 9 della LAINF (RS 832.20) e l’O del DFI del 26 dic. 1960 (RS 832.321.11).
+[^4]: Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvata dall’As. fed. il 2 ott. 1962 (RU 1962 1413 1411; FF 1962 947).
