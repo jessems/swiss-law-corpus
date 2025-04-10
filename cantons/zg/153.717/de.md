@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt"
 lang: "de"
-version: "2019-04-13"
-source: "https://www.lexfind.ch/tolv/243289/de"
+version: "2025-04-11"
+source: "https://www.lexfind.ch/tolv/251725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "pdf"
 ---
@@ -17,15 +17,16 @@ Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern in
 sozialen und gesellschaftlichen Bereichen an das Kantonale
 Sozialamt *
-Vom 27. Juni 2011 (Stand 13. April 2019)
+Vom 27. Juni 2011 (Stand 11. April 2025)
 
 Die Direktion des Innern des Kantons Zug,
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
-Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 19981),
+gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der
+Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
 § 4 Abs. 1 Ziff. 10 der Delegationsverordnung (DelV) vom 28. November
-20172), § 12 Abs. 1 Bst. c der Finanzhaushaltverordnung (FHV) vom 21.
-November 20173) sowie §§ 5 Abs. 2 und 20 Abs. 1 und 2 des Gesetzes über
-soziale Einrichtungen (SEG) vom 26. August 20104), *
+20172), § 12 Abs. 1 Bst. c der Finanzhaushaltverordnung (FHV) vom
+21. November 20173) sowie § 4 Abs. 2 Bst. a, b und h des Gesetzes über
+Leistungen für Menschen mit Behinderung und Betreuungsbedarf (LBBG)
+vom 6. Juli 20234), *
 verfügt:
 Ziff. 1
 1
@@ -35,7 +36,6 @@ Ziff. 2
 1
 Bei längerer Abwesenheit der Leiterin oder des Leiters des kantonalen
 Sozialamtes obliegt die Gewährung einer befristeten individuellen Kostenübernahmegarantie gemäss Ziffer 1 der Stellvertreterin oder dem Stellvertreter der Leiterin oder des Leiters des kantonalen Sozialamtes. *
-
 1)
 2)
 3)
@@ -63,15 +63,25 @@ c) * das Gesuch im Einzelfall den Betrag von Fr. 3'000.- nicht übersteigt
 und
 d) * der Betrag von insgesamt jährlich Fr. 200'000.- für alle Beiträge im
 Bereich Jugendförderung nicht überschritten wird.
-Ziff. 4 *
+Ziff. 3a *
 1
-Diese Verfügung tritt am 1. August 2011 in Kraft.
+Das Recht zur Stellungnahme zur Umsetzung der anwendbaren internationalen und bundesrechtlichen Gesetzgebung in Bezug auf die Rechte von
+Menschen mit Behinderung gemäss § 4 Abs. 2 Bst. b LBBG6) wird an die
+Abteilung Behinderung und Betreuungsleistungen des Kantonalen Sozialamts übertragen. Sie kann fachlich unabhängig von einer allfälligen Stellungnahme der Direktion des Innern Stellung nehmen.
+2
+Die Direktion des Innern unterbreitet der Abteilung Behinderung und
+Betreuungsleistungen Geschäfte mit Bezug zu Behindertenrechten zur Stellungnahme. Namentlich werden ihr Einladungen zu kantonsinternen Mitberichten und Stellungnahmen gegenüber Bund und Dritten zur Stellungnahme zugestellt.
+Ziff. 4 *
 
 5)
+6)
 
 2
 
 BGS 153.3
+BGS 861.5
+
+…
 
 153.717
 
@@ -93,6 +103,9 @@ Beschluss
 14.12.2018
 14.12.2018
 05.04.2019
+08.04.2025
+08.04.2025
+08.04.2025
 
 Inkrafttreten
 01.08.2011
@@ -111,6 +124,9 @@ Inkrafttreten
 05.01.2019
 05.01.2019
 13.04.2019
+11.04.2025
+11.04.2025
+11.04.2025
 
 Element
 Erlass
@@ -129,6 +145,9 @@ Ziff. 3 Abs. 1
 Ingress
 Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1
+Ingress
+Ziff. 3a
+Ziff. 4
 
 Änderung
 Erstfassung
@@ -147,6 +166,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 31, 215
@@ -165,6 +187,9 @@ GS 2017/076
 GS 2019/003
 GS 2019/003
 GS 2019/025
+GS 2025/013
+GS 2025/013
+GS 2025/013
 
 3
 
@@ -177,6 +202,7 @@ Erlasstitel
 Ingress
 Ingress
 Ingress
+Ingress
 Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1
@@ -187,6 +213,8 @@ Ziff. 3 Abs. 1, a)
 Ziff. 3 Abs. 1, b)
 Ziff. 3 Abs. 1, c)
 Ziff. 3 Abs. 1, d)
+Ziff. 3a
+Ziff. 4
 Ziff. 4
 
 4
@@ -197,6 +225,7 @@ Beschluss
 06.06.2014
 28.11.2017
 14.12.2018
+08.04.2025
 07.07.2016
 14.12.2018
 05.04.2019
@@ -207,7 +236,9 @@ Beschluss
 06.06.2014
 06.06.2014
 06.06.2014
+08.04.2025
 06.06.2014
+08.04.2025
 
 Inkrafttreten
 01.08.2011
@@ -215,6 +246,7 @@ Inkrafttreten
 06.06.2014
 01.01.2018
 05.01.2019
+11.04.2025
 16.07.2016
 05.01.2019
 13.04.2019
@@ -225,7 +257,9 @@ Inkrafttreten
 06.06.2014
 06.06.2014
 06.06.2014
+11.04.2025
 06.06.2014
+11.04.2025
 
 Änderung
 Erstfassung
@@ -239,11 +273,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 31, 215
@@ -251,6 +288,7 @@ GS 2014/038
 GS 2014/038
 GS 2017/076
 GS 2019/003
+GS 2025/013
 GS 2016/025
 GS 2019/003
 GS 2019/025
@@ -261,4 +299,6 @@ GS 2014/038
 GS 2014/038
 GS 2014/038
 GS 2014/038
+GS 2025/013
 GS 2014/038
+GS 2025/013
