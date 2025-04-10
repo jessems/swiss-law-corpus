@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt"
 lang: "de"
-version: "2019-04-13"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/1967/show_as_json"
+version: "2025-04-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/2687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt \*
 
-Vom 27. Juni 2011 (Stand 13. April 2019)
+Vom 27. Juni 2011 (Stand 11. April 2025)
 
 Die Direktion des Innern des Kantons Zug,
 
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^1], § 4 Abs. 1 Ziff. 10 der Delegationsverordnung (DelV) vom 28. November 2017[^2], § 12 Abs. 1 Bst. c der Finanzhaushaltverordnung (FHV) vom 21. November 2017[^3] sowie §§ 5 Abs. 2 und 20 Abs. 1 und 2 des Gesetzes über soziale Einrichtungen (SEG) vom 26. August 2010[^4], \*
+gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^1], § 4 Abs. 1 Ziff. 10 der Delegationsverordnung (DelV) vom 28. November 2017[^2], § 12 Abs. 1 Bst. c der Finanzhaushaltverordnung (FHV) vom 21. November 2017[^3] sowie § 4 Abs. 2 Bst. a, b und h des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf (LBBG) vom 6. Juli 2023[^4], \*
 
 verfügt:
 
@@ -38,9 +38,13 @@ verfügt:
 - c) \* das Gesuch im Einzelfall den Betrag von Fr. 3'000.- nicht übersteigt und
 - d) \* der Betrag von insgesamt jährlich Fr. 200'000.- für alle Beiträge im Bereich Jugendförderung nicht überschritten wird.
 
-###### Ziff. 4 \*
+###### Ziff. 3a \*
 
-<sup>1</sup> Diese Verfügung tritt am 1. August 2011 in Kraft.
+<sup>1</sup> Das Recht zur Stellungnahme zur Umsetzung der anwendbaren internationalen und bundesrechtlichen Gesetzgebung in Bezug auf die Rechte von Menschen mit Behinderung gemäss § 4 Abs. 2 Bst. b LBBG[^6] wird an die Abteilung Behinderung und Betreuungsleistungen des Kantonalen Sozialamts übertragen. Sie kann fachlich unabhängig von einer allfälligen Stellungnahme der Direktion des Innern Stellung nehmen.
+
+<sup>2</sup> Die Direktion des Innern unterbreitet der Abteilung Behinderung und Betreuungsleistungen Geschäfte mit Bezug zu Behindertenrechten zur Stellungnahme. Namentlich werden ihr Einladungen zu kantonsinternen Mitberichten und Stellungnahmen gegenüber Bund und Dritten zur Stellungnahme zugestellt.
+
+###### Ziff. 4 \* …
 
 GS 31, 215
 
@@ -64,6 +68,9 @@ GS 31, 215
 | 14.12.2018 | 05.01.2019 | Ingress | geändert | GS 2019/003 |
 | 14.12.2018 | 05.01.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/003 |
 | 05.04.2019 | 13.04.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/025 |
+| 08.04.2025 | 11.04.2025 | Ingress | geändert | GS 2025/013 |
+| 08.04.2025 | 11.04.2025 | Ziff. 3a | eingefügt | GS 2025/013 |
+| 08.04.2025 | 11.04.2025 | Ziff. 4 | aufgehoben | GS 2025/013 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -74,6 +81,7 @@ GS 31, 215
 | Ingress | 06.06.2014 | 06.06.2014 | geändert | GS 2014/038 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 | Ingress | 14.12.2018 | 05.01.2019 | geändert | GS 2019/003 |
+| Ingress | 08.04.2025 | 11.04.2025 | geändert | GS 2025/013 |
 | Ziff. 1 Abs. 1 | 07.07.2016 | 16.07.2016 | geändert | GS 2016/025 |
 | Ziff. 1 Abs. 1 | 14.12.2018 | 05.01.2019 | geändert | GS 2019/003 |
 | Ziff. 1 Abs. 1 | 05.04.2019 | 13.04.2019 | geändert | GS 2019/025 |
@@ -84,10 +92,13 @@ GS 31, 215
 | Ziff. 3 Abs. 1, b) | 06.06.2014 | 06.06.2014 | eingefügt | GS 2014/038 |
 | Ziff. 3 Abs. 1, c) | 06.06.2014 | 06.06.2014 | eingefügt | GS 2014/038 |
 | Ziff. 3 Abs. 1, d) | 06.06.2014 | 06.06.2014 | eingefügt | GS 2014/038 |
+| Ziff. 3a | 08.04.2025 | 11.04.2025 | eingefügt | GS 2025/013 |
 | Ziff. 4 | 06.06.2014 | 06.06.2014 | eingefügt | GS 2014/038 |
+| Ziff. 4 | 08.04.2025 | 11.04.2025 | aufgehoben | GS 2025/013 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
 [^3]: BGS 611.11
 [^4]: BGS 861.5
 [^5]: BGS 153.3
+[^6]: BGS 861.5
