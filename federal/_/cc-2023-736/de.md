@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/736"
 title: "Verordnung vom 8. November 2023 über die Personensicherheitsprüfungen (VPSP)"
 short: "VPSP"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-736-20240101-de-xml-16.xml"
+version: "2025-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20250415/de/xml/fedlex-data-admin-ch-eli-cc-2023-736-20250415-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Personensicherheitsprüfungen
 
 (VPSP)
 
-vom 8. November 2023 (Stand am 1. Januar 2024)
+vom 8. November 2023 (Stand am 15. April 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -122,20 +122,22 @@ Die Departemente und die Bundeskanzlei prüfen die Aktualität der Funktionenlis
 
 # 3. Abschnitt: Prüfungen ohne Funktionenlisten
 
-###### Art. 7 Ausserordentliche Prüfung (Art. 29 Abs. 3 ISG)
+###### Art. 7[^14] Ausserordentliche Prüfung (Art. 29 Abs. 3 ISG)
 
-Das VBS entscheidet über ausserordentliche Prüfungen nach Artikel 29 Absatz 3 ISG. Es konsultiert vorgängig die Fachstelle des Bundes für Informationssicherheit.
+Das VBS entscheidet auf Antrag des zuständigen Departements oder der Bundeskanzlei über ausserordentliche Prüfungen nach Artikel 29 Absatz 3 ISG. Es konsultiert vorgängig die Fachstelle des Bundes für Informationssicherheit.
 
 ###### Art. 8 Prüfungen bei kantonalen Angestellten und Dritten (Art. 29 Abs. 1 Bst. b und c sowie 3 ISG und 24 Abs. 1 KEG)
 
 <sup>1</sup> Das VBS entscheidet auf Antrag des Kantons, ob eine Funktion von kantonalen Angestellten die Ausübung einer sicherheitsempfindlichen Tätigkeit beinhaltet. Es konsultiert vorgängig die Fachstelle des Bundes für Informationssicherheit. Vorbehalten bleibt Artikel 10 Absatz 2 Buchstabe e.
 
+<sup>1bis</sup> Die Fachstelle des Bundes für Informationssicherheit führt eine Liste der kantonalen Funktionen nach Absatz 1.[^15]
+
 <sup>2</sup>
 
-Bevor bei Dritten eine Personensicherheitsprüfung durchgeführt wird, prüfen folgende Stellen, ob eine sicherheitsempfindliche Tätigkeit vorliegt:
+Bevor bei Dritten eine Personensicherheitsprüfung durchgeführt wird, prüfen folgende Stellen, ob die zu prüfende Person für die Ausübung einer sicherheitsempfindlichen Tätigkeit vorgesehen ist:[^16]
 
 - a. im Rahmen des Betriebssicherheitsverfahrens: die Fachstelle für Betriebssicherheit;
-- b. in allen anderen Fällen: die Informationssicherheitsbeauftragte oder der Informationssicherheitsbeauftragte des jeweiligen Departements beziehungsweise der Bundeskanzlei.
+- b.[^17] in allen anderen Fällen: die oder der Informationssicherheitsbeauftragte der Bedarfsstelle nach Artikel 2 Buchstabe c der Verordnung vom 1. Mai 2024[^18] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung.
 
 ###### Art. 9 Ausserordentliche Zuverlässigkeitskontrolle des ENSI
 
@@ -155,7 +157,7 @@ Einer Grundsicherheitsprüfung sind folgende sicherheitsempfindliche Tätigkeite
 
 - a. die Bearbeitung als «vertraulich» klassifizierter Informationen;
 - b. die Verwaltung, der Betrieb, die Wartung oder die Überprüfung von Informatikmitteln der Sicherheitsstufe «hoher Schutz»;
-- c. der Zugang zu einer Sicherheitszone 1 nach Artikel 35 Absatz 1 Buchstabe a ISV[^14] oder einer Schutzzone 2 nach Artikel 3 Absatz 2 Buchstabe b der Anlageschutzverordnung vom 2. Mai 1990[^15];
+- c. der Zugang zu einer Sicherheitszone 1 nach Artikel 35 Absatz 1 Buchstabe a ISV[^19] oder einer Schutzzone 2 nach Artikel 3 Absatz 2 Buchstabe b der Anlageschutzverordnung vom 2. Mai 1990[^20];
 - d. Tätigkeiten, die aufgrund eines völkerrechtlichen Vertrags einer Prüfung auf dieser Prüfstufe unterzogen werden müssen.
 
 <sup>2</sup>
@@ -168,10 +170,10 @@ Einer erweiterten Personensicherheitsprüfung sind folgende sicherheitsempfindli
 - d.
   sicherheitsempfindliche Tätigkeiten von Angestellten des Bundes und externen Mitarbeitenden:
   - 1. beim Nachrichtendienst des Bundes (NDB),
-  - 2. beim militärischen Nachrichtendienst (MND),
+  - 2.[^21] beim militärischen Nachrichtendienst (MND) und beim Dienst für präventiven Schutz der Armee (DPSA),
   - 3. beim Dienst Cyber und elektromagnetische Aktionen (CEA),
   - 4. bei der unabhängigen Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten (AB-ND);
-- e. sicherheitsempfindliche Tätigkeiten von Mitarbeitenden der kantonalen Vollzugsbehörden nach Artikel 9 Absatz 1 des Nachrichtendienstgesetzes vom 25. September 2015[^16] (NDG);
+- e. sicherheitsempfindliche Tätigkeiten von Mitarbeitenden der kantonalen Vollzugsbehörden nach Artikel 9 Absatz 1 des Nachrichtendienstgesetzes vom 25. September 2015[^22] (NDG);
 - f. Tätigkeiten, die aufgrund eines völkerrechtlichen Vertrags einer Prüfung auf dieser Prüfstufe unterzogen werden müssen.
 
 ###### Art. 11 Prüfung der Vertrauenswürdigkeit nach dem BPG
@@ -188,7 +190,7 @@ Einer Grundsicherheitsprüfung sind folgende Tätigkeiten nach Artikel 20*b* BPG
 
 Einer erweiterten Personensicherheitsprüfung sind folgende Tätigkeiten nach Artikel 20*b* BPG zugeordnet:
 
-- a. Tätigkeiten im Rahmen von Arbeitsverhältnissen, für deren Begründung, Änderung und Beendigung nach Artikel 2 Absatz 1 der Bundespersonalverordnung vom 3. Juli 2001[^17] (BPV) der Bundesrat zuständig ist;
+- a. Tätigkeiten im Rahmen von Arbeitsverhältnissen, für deren Begründung, Änderung und Beendigung nach Artikel 2 Absatz 1 der Bundespersonalverordnung vom 3. Juli 2001[^23] (BPV) der Bundesrat zuständig ist;
 - b. Tätigkeiten im Rahmen von Arbeitsverhältnissen, für deren Begründung, Änderung und Beendigung nach Artikel 2 Absatz 1<sup>bis</sup> BPV die Departementsvorsteherin oder der Departementsvorsteher zuständig ist;
 - c. Tätigkeiten von Leiterinnen und Leitern von dezentralen Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe e BPG;
 - d. Tätigkeiten nach Artikel 20*b* Absatz 1 Buchstabe b BPG, bei deren ungetreuen Ausführung ein Schaden von über fünfhundert Millionen Schweizer Franken entstehen kann;
@@ -232,7 +234,7 @@ Einer Beurteilung des Gefährdungs- oder Missbrauchspotenzials nach Artikel 113 
 Einer Grundsicherheitsprüfung sind die Zuverlässigkeitskontrollen nach Artikel 24 Absatz 1 KEG von folgenden Personen zugeordnet:
 
 - a. Personen, die Zugang zu als «vertraulich» klassifizierten Informationen über Kernanlagen und Kernmaterialien haben;
-- b. Personen, die Tätigkeiten ausüben, welche bei ungetreuer Ausübung die Einhaltung der grundlegenden Schutzziele nach Artikel 1 Buchstabe d der Verordnung des UVEK vom 17. Juni 2009[^18] über die Gefährdungsannahmen und die Bewertung des Schutzes gegen Störfälle in Kernanlagen erheblich beinträchtigen können;
+- b. Personen, die Tätigkeiten ausüben, welche bei ungetreuer Ausübung die Einhaltung der grundlegenden Schutzziele nach Artikel 1 Buchstabe d der Verordnung des UVEK vom 17. Juni 2009[^24] über die Gefährdungsannahmen und die Bewertung des Schutzes gegen Störfälle in Kernanlagen erheblich beinträchtigen können;
 - c. Personen, die im Sicherungsbereich von Kernanlagen tätig sind, insbesondere das Wachpersonal.
 
 <sup>2</sup> Einer erweiterten Personensicherheitsprüfung sind die Zuverlässigkeitskontrollen von Personen zugeordnet, die Zugang zu als «geheim» klassifizierten Informationen über Kernanlagen und Kernmaterialien haben.
@@ -253,16 +255,11 @@ Einer Grundsicherheitsprüfung sind die Zuverlässigkeitskontrollen nach Artikel
 
 <sup>3</sup> Wird gestützt auf Artikel 53 Absatz 2 ISG auf die Durchführung des Betriebssicherheitsverfahrens verzichtet, so ist die Auftraggeberin die einleitende und entscheidende Stelle.
 
-<sup>4</sup>
-
-Für Zuverlässigkeitskontrollen nach Artikel 24 Absatz 1 KEG gelten folgende Zuständigkeiten:
-
-- a. einleitende Stellen: die Projektanten einer neuen Kernanlage, die Inhaber von Rahmen-, Bau- oder Betriebsbewilligungen oder die Adressaten von Stilllegungsverfügungen für Kernanlagen;
-- b. entscheidende Stelle: das ENSI.
+<sup>4</sup> Für Zuverlässigkeitskontrollen nach Artikel 24 Absatz 1 KEG sind die Projektanten einer neuen Kernanlage, die Inhaber von Rahmen-, Bau- oder Betriebsbewilligungen oder die Adressaten von Stilllegungsverfügungen für Kernanlagen die einleitende und entscheidende Stelle. Das ENSI erlässt Richtlinien über die Beurteilung des Sicherheitsrisikos durch die entscheidenden Stellen.[^25]
 
 <sup>5</sup> Für Prüfungen der Vertrauenswürdigkeit nach Artikel 20*a* StromVG ist die nationale Netzgesellschaft einleitende und entscheidende Stelle.
 
-<sup>6</sup> Die verpflichteten Behörden und die Kantone teilen den Fachstellen PSP mit, welche Stellen in ihrem Zuständigkeitsbereich einleitende und entscheidende Stellen sind.
+<sup>6</sup> Die verpflichteten Behörden und die Kantone teilen den Fachstellen PSP mit, welche Stellen in ihrem Zuständigkeitsbereich einleitende und entscheidende Stellen sind. Bezeichnet ein Kanton keine einleitende Stelle, so ist die für die sicherheitsempfindliche Tätigkeit verantwortliche Verwaltungseinheit des Bundes für die Einleitung der Prüfung zuständig.[^26]
 
 <sup>7</sup> Die einleitende Stelle ist für den Nachweis der Einwilligung zur Durchführung der Prüfungen zuständig, sofern das Informationssystem nach Artikel 45 ISG diesen nicht erbringt.
 
@@ -275,18 +272,20 @@ Die Fachstellen PSP sind:
 - a. die Fachstelle PSP der Bundeskanzlei (Fachstelle PSP BK);
 - b. die Fachstelle PSP des VBS (Fachstelle PSP VBS).
 
-<sup>2</sup> Die Fachstelle PSP VBS ist Teil des Staatssekretariats für Sicherheitspolitik im VBS.
+<sup>2</sup> Die Fachstelle PSP VBS ist Teil des Staatssekretariats für Sicherheitspolitik (SEPOS).[^27]
 
 <sup>3</sup>
 
-Die Fachstelle PSP BK ist zuständig für die Prüfung von Personen, die eine der folgenden Funktionen ausüben:
+Die Fachstelle PSP BK ist zuständig für die Prüfung der folgenden Personen:
 
-- a. Funktionen nach Artikel 2 Absatz 1 BPV[^19], mit Ausnahme von Funktionen innerhalb der Bundeskanzlei;
-- b. Funktionen nach Artikel 2 Absatz 1<sup>bis</sup> BPV;
-- c. Funktionen innerhalb der Fachstelle PSP VBS;
-- d. Funktionen innerhalb des VBS, die Führungsaufgaben gegenüber der Fachstelle PSP VBS beinhalten.
+- a. Personen, die vom Bundesrat gewählt oder ernannt werden oder deren Wahl vom Bundesrat genehmigt oder bestätigt wird, mit Ausnahme von Funktionen innerhalb der Bundeskanzlei;
+- b. Stellvertreterinnen und Stellvertreter der Staatssekretärinnen und Staatssekretäre, der Amtsdirektorinnen und Amtsdirektoren sowie der Generalsekretärinnen und Generalsekretäre;
+- c. Personen, die von der obersten Leitung der anderen verpflichteten Behörden gewählt oder ernannt werden und ihr direkt unterstellt sind;
+- d. Angestellten des SEPOS.[^28]
 
 <sup>4</sup> Die Fachstelle PSP VBS ist zuständig für alle übrigen Prüfungen.
+
+<sup>5</sup> Liegen bei der Prüfung einer bestimmten Person Gründe zur Annahme vor, dass ein Interessenkonflikt bestehen könnte, der durch den Ausstand nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^29] nicht zufriedenstellend gelöst werden kann, so entscheiden die Fachstellen PSP im gegenseitigen Einvernehmen über die Zuständigkeit.[^30]
 
 ###### Art. 17 Überprüfung der Voraussetzungen für die Prüfung (Art. 31 Abs. 2 ISG)
 
@@ -320,16 +319,16 @@ Die zu prüfenden Person muss insbesondere:
 
 <sup>2</sup>
 
-Eine Befragung nach Artikel 34 Absatz 2 Buchstaben d ISG wird durchgeführt, bei:
+Eine Befragung nach Artikel 34 Absatz 2 Buchstabe d ISG wird bei folgenden Personen durchgeführt:[^31]
 
-- a. Personen, die in einem Arbeitsverhältnis nach Artikel 2 Absatz 1 BPV[^20] stehen;
-- b. Personen, die in einem Arbeitsverhältnis nach Artikel 2 Absatz 1<sup>bis</sup> BPV stehen;
+- a.[^32] Personen, die vom Bundesrat gewählt oder ernannt werden oder deren Wahl vom Bundesrat genehmigt oder bestätigt wird;
+- b.[^33] Stellvertreterinnen und Stellvertretern der Staatssekretärinnen und Staatssekretäre, der Amtsdirektorinnen und Amtsdirektoren sowie der Generalsekretärinnen und Generalsekretäre;
 - c.
   Personen, die bei einer der folgenden Stellen eine Funktion ausüben oder dafür vorgesehen sind:
   - 1. NDB,
-  - 2. kantonale Vollzugsbehörde nach Artikel 9 NDG[^21],
-  - 3. MND,
-  - 4. CEA,
+  - 2. kantonale Vollzugsbehörde nach Artikel 9 NDG[^34],
+  - 3.[^35] MND und DPSA,
+  - 4.[^36] …
   - 5. AB-ND,
   - 6. fedpol,
   - 7. Fachstellen PSP;
@@ -414,7 +413,7 @@ Die Fachstellen PSP teilen vorläufige Erkenntnisse mit, wenn Anzeichen für ein
 
 <sup>1</sup>
 
-Liegt für eine Person eine gültige Erklärung aufgrund einer früheren Prüfung vor, so kann die entscheidende Stelle auf eine neue Beurteilung verzichten, wenn:
+Liegt für eine Person eine gültige Sicherheitserklärung aufgrund einer früheren Prüfung nach Artikel 1 Absatz 1 vor, so kann die entscheidende Stelle oder, wenn der Bundesrat die entscheidende Stelle ist, das antragstellende Departement auf eine neue Beurteilung verzichten, wenn:[^37]
 
 - a. der früheren Beurteilung dieselben Risikofaktoren zugrunde lagen wie der neuen Prüfung; und
 - b. kein Grund für eine ausserordentliche Wiederholung besteht.
@@ -430,10 +429,17 @@ Sicherheitsrisiken, die bei einer Beurteilung auf einer höheren Prüfstufe fest
 
 <sup>1</sup>
 
-Die ordentliche Wiederholung einer Prüfung ist einzuleiten:
+Wurde eine Sicherheitserklärung nach Artikel 39 Absatz 1 Buchstabe a ISG ausgestellt, so ist die ordentliche Wiederholung der Prüfung innerhalb der folgenden Fristen einzuleiten:
 
-- a. wenn bei der vorangegangenen Prüfung eine Sicherheitserklärung nach Artikel 39 Absatz 1 Buchstabe a ISG ausgestellt worden ist: innerhalb von drei Monaten vor Ablauf der Maximalfrist nach Artikel 43 Absatz 1 ISG;
-- b. wenn bei der vorangegangenen Prüfung eine Erklärung nach Artikel 39 Absatz 1 Buchstaben b–d ISG ausgestellt worden ist: innerhalb von drei Monaten nach Ablauf der Mindestfrist nach Artikel 43 Absatz 1 ISG.
+- a. bei einer Grundsicherheitsprüfung: innerhalb von drei Monaten vor Ablauf der Maximalfrist von 10 Jahren;
+- b. bei einer erweiterten Personensicherheitsprüfung: innerhalb von drei Monaten vor Ablauf der Maximalfrist von 5 Jahren.[^38]
+
+<sup>1bis</sup>
+
+Wurde eine Erklärung nach Artikel 39 Absatz 1 Buchstaben b–d ISG ausgestellt, so ist die ordentliche Wiederholung der Prüfung innerhalb der folgenden Fristen einzuleiten:
+
+- a. bei einer Grundsicherheitsprüfung: innerhalb von drei Monaten nach Ablauf der Mindestfrist von 5 Jahren;
+- b. bei einer erweiterten Personensicherheitsprüfung: innerhalb von drei Monaten nach Ablauf der Mindestfrist von 3 Jahren.[^39]
 
 <sup>2</sup> Vorbehalten bleiben Fristen aufgrund eines völkerrechtlichen Vertrags.
 
@@ -487,7 +493,7 @@ Das VBS und die Bundeskanzlei sorgen dafür, dass eine unabhängige Stelle minde
 
 ###### Art. 33 Elektronischer Geschäftsverkehr (Art. 48 Bst. a ISG)
 
-<sup>1</sup> Der Geschäftsverkehr zwischen der zu prüfenden Person, den Behörden, Drittpersonen und Gerichtsinstanzen erfolgt elektronisch.
+<sup>1</sup> Der Geschäftsverkehr zwischen der zu prüfenden Person, den Behörden, Drittpersonen und Gerichtsinstanzen erfolgt, soweit möglich, elektronisch.[^40]
 
 <sup>2</sup> Personen, die nicht beim Bund angestellt sind, können verlangen, dass der Geschäftsverkehr mit ihnen in Papierform erfolgt.
 
@@ -501,7 +507,7 @@ Das VBS und die Bundeskanzlei sorgen dafür, dass eine unabhängige Stelle minde
 
 <sup>3</sup> Für die PSP nach dem ISG und die Prüfungen der Vertrauenswürdigkeit nach Artikel 20*b*BPG werden keine Gebühren erhoben.
 
-<sup>4</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^22] (AllgGebV ).
+<sup>4</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^41] (AllgGebV ).
 
 ###### Art. 35 Leistungen der Fachstellen PSP zugunsten der Kantone (Art. 86 Abs. 4 ISG)
 
@@ -521,7 +527,7 @@ Die Leistungsvereinbarung nach Absatz 1 Buchstabe c regelt insbesondere:
 - b. die einleitenden und entscheidenden Stellen beim Kanton;
 - c. die Finanzierung der Leistungen, einschliesslich die Modalitäten.
 
-<sup>3</sup> Die Höhe der Gebühren bemisst sich nach dem Zeitaufwand. Es gilt ein Stundenansatz von 100–400 Franken. Dieser richtet sich namentlich nach der Dringlichkeit des Geschäfts und der Funktionsstufe des ausführenden Personals. Im Übrigen gilt die AllgGebV[^23].
+<sup>3</sup> Die Höhe der Gebühren bemisst sich nach dem Zeitaufwand. Es gilt ein Stundenansatz von 100–400 Franken. Dieser richtet sich namentlich nach der Dringlichkeit des Geschäfts und der Funktionsstufe des ausführenden Personals. Im Übrigen gilt die AllgGebV[^42].
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -1008,21 +1014,21 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 4. März 2011[^24] über die Personensicherheitsprüfungen;
-- 2. die Verordnung der Bundeskanzlei vom 30. November 2011[^25] über die Personensicherheitsprüfungen;
-- 3. die Verordnung des WBF vom 2. November 2011[^26] über die Personensicherheitsprüfungen;
-- 4. die Verordnung des VBS vom 12. März 2012[^27] über die Personensicherheitsprüfungen;
-- 5. die Verordnung des EDA vom 14. August 2012[^28] über die Personensicherheitsprüfungen;
-- 6. die Verordnung des UVEK vom 15. Februar 2013[^29] über die Personensicherheitsprüfungen;
-- 7. die Verordnung des EJPD vom 26. Juni 2013[^30] über die Personensicherheitsprüfungen;
-- 8. die Verordnung des EDI vom 12. August 2013[^31] über die Personensicherheitsprüfungen;
-- 9. die Verordnung vom 9. Juni 2006[^32]<sup></sup>über die Personensicherheitsprüfungen im Bereich Kernanlagen.
+- 1. die Verordnung vom 4. März 2011[^43] über die Personensicherheitsprüfungen;
+- 2. die Verordnung der Bundeskanzlei vom 30. November 2011[^44] über die Personensicherheitsprüfungen;
+- 3. die Verordnung des WBF vom 2. November 2011[^45] über die Personensicherheitsprüfungen;
+- 4. die Verordnung des VBS vom 12. März 2012[^46] über die Personensicherheitsprüfungen;
+- 5. die Verordnung des EDA vom 14. August 2012[^47] über die Personensicherheitsprüfungen;
+- 6. die Verordnung des UVEK vom 15. Februar 2013[^48] über die Personensicherheitsprüfungen;
+- 7. die Verordnung des EJPD vom 26. Juni 2013[^49] über die Personensicherheitsprüfungen;
+- 8. die Verordnung des EDI vom 12. August 2013[^50] über die Personensicherheitsprüfungen;
+- 9. die Verordnung vom 9. Juni 2006[^51]<sup></sup>über die Personensicherheitsprüfungen im Bereich Kernanlagen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^33]
+…[^52]
 
 [^1]: SR 128
 [^2]: SR 142.20
@@ -1037,23 +1043,42 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: SR 128.1
 [^12]: SR 172.010
 [^13]: SR 170.512
-[^14]: SR 128.1
-[^15]: SR 510.518.1
-[^16]: SR 121
-[^17]: SR 172.220.111.3
-[^18]: SR 732.112.2
-[^19]: SR 172.220.111.3
-[^20]: SR 172.220.111.3
-[^21]: SR 121
-[^22]: SR 172.041.1
-[^23]: SR 172.041.1
-[^24]: [AS 2011 1031, 5903 Ziff. III 1; 2012 1153, 3631 Ziff. I 1, 3765, 5527 Art. 15 Ziff. 1, 6669 Art. 25 Ziff. 1; 2013 3041 Ziff. I 1; 2014 4567 Ziff. II; 2016 1785 Anhang Ziff. 1; 2017 4151 Anhang 4 Ziff. II 1, 4231 Anhang Ziff. 1; 2020 5893 Anhang Ziff. 1; 2021 589; 2022 568 Anhang 2 Ziff. II 1, 689 Anhang 10 Ziff. II 1; 2023 133 Anhang Ziff. 1]
-[^25]: [AS 2011 6077; 2022 118]
-[^26]: [AS 2011 4999; 2013 1335]
-[^27]: [AS 2012 1161, 1597]
-[^28]: [AS 2012 4241]
-[^29]: [AS 2013 765]
-[^30]: [AS 2013 2633]
-[^31]: [AS 2013 2675]
-[^32]: [AS 2006 2481; 2008 5747 Anhang Ziff. 16; 2011 1031 Anhang 3 Ziff. 6]
-[^33]: Die Änderungen können unter AS 2023 736 konsultiert werden.
+[^14]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^15]: Eingefügt durch Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^16]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^17]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^18]: SR 172.056.15
+[^19]: SR 128.1
+[^20]: SR 510.518.1
+[^21]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^22]: SR 121
+[^23]: SR 172.220.111.3
+[^24]: SR 732.112.2
+[^25]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^26]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^27]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^28]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^29]: SR 172.021
+[^30]: Eingefügt durch Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^31]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^32]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^33]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^34]: SR 121
+[^35]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^36]: Aufgehoben durch Ziff. I der V vom 14. März 2025, mit Wirkung seit 15. April 2025 (AS 2025 195).
+[^37]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^38]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^39]: Eingefügt durch Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^40]: Fassung gemäss Ziff. I der V vom 14. März 2025, in Kraft seit 15. April 2025 (AS 2025 195).
+[^41]: SR 172.041.1
+[^42]: SR 172.041.1
+[^43]: [AS 2011 1031, 5903 Ziff. III 1; 2012 1153, 3631 Ziff. I 1, 3765, 5527 Art. 15 Ziff. 1, 6669 Art. 25 Ziff. 1; 2013 3041 Ziff. I 1; 2014 4567 Ziff. II; 2016 1785 Anhang Ziff. 1; 2017 4151 Anhang 4 Ziff. II 1, 4231 Anhang Ziff. 1; 2020 5893 Anhang Ziff. 1; 2021 589; 2022 568 Anhang 2 Ziff. II 1, 689 Anhang 10 Ziff. II 1; 2023 133 Anhang Ziff. 1]
+[^44]: [AS 2011 6077; 2022 118]
+[^45]: [AS 2011 4999; 2013 1335]
+[^46]: [AS 2012 1161, 1597]
+[^47]: [AS 2012 4241]
+[^48]: [AS 2013 765]
+[^49]: [AS 2013 2633]
+[^50]: [AS 2013 2675]
+[^51]: [AS 2006 2481; 2008 5747 Anhang Ziff. 16; 2011 1031 Anhang 3 Ziff. 6]
+[^52]: Die Änderungen können unter AS 2023 736 konsultiert werden.
