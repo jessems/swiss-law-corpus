@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "901.62"
 title: "Directives concernant l’octroi de contributions financières visant à favoriser la création, l’extension, l’implantation d’entreprises industrielles ou de services ainsi qu’à promouvoir l'innovation et la commercialisation des produits et services de l’économie jurassienne"
 lang: "fr"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230236/fr"
+version: "2025-04-15"
+source: "https://www.lexfind.ch/tolv/251788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9693"
 format: "pdf"
 ---
@@ -181,7 +181,10 @@ Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien
 elle se trouve dans le Journal officiel 2020, n° 38, p. 792-794. Nouvelle teneur de
 l'annexe selon le ch. I des directives du 21 mars 2023, en vigueur depuis le 1er mai
 2023; cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien,
-mais elle se trouve dans le Journal officiel 2023, n° 14, p. 297-298
+mais elle se trouve dans le Journal officiel 2023, n° 14, p. 297-298. Nouvelle teneur de
+l'annexe selon le ch. I des directives du 18 mars 2025, en vigueur depuis le 15 avril
+2025; cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien,
+mais elle se trouve dans le Journal officiel 2025, n° 12, p. 298.
 Nouvelle teneur du titre selon le ch. I des directives du 22 septembre 2020, en vigueur
 depuis le 1er octobre 2020
 Nouvelle teneur selon le ch. I des directives du 22 septembre 2020, en vigueur depuis le
