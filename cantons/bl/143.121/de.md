@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/260113/de"
+version: "2025-04-15"
+source: "https://www.lexfind.ch/tolv/260277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4180"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Volkswirtschafts- und
 Gesundheitsdirektion
-Vom 24. Januar 2018 (Stand 1. Januar 2025)
+Vom 24. Januar 2018 (Stand 15. April 2025)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung (Vo FHG) vom
 14. November 20171),
@@ -427,6 +427,26 @@ Inhalt geändert
 
 GS 2024.082
 
+02.04.2025
+
+15.04.2025
+
+Anhang Ig
+
+Inhalt geändert
+
+2026.022
+
+02.04.2025
+
+15.04.2025
+
+Anhang Ih
+
+Inhalt geändert
+
+2026.022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.015
@@ -715,6 +735,26 @@ Anhang I
 Inhalt geändert
 
 GS 2024.082
+
+Anhang Ig
+
+02.04.2025
+
+15.04.2025
+
+Inhalt geändert
+
+2026.022
+
+Anhang Ih
+
+02.04.2025
+
+15.04.2025
+
+Inhalt geändert
+
+2026.022
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1173,7 +1213,7 @@ massgebend, da der Beitrag Bund durchlaufend ist (Beschluss durch Bund) und IK u
 1
 2
 
-Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.01.2025
+ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 24.01.2018, Stand: 15.04.2025
 Ausgabenkompetenz
 
 Erstunterschrift
@@ -1202,220 +1242,14 @@ Mitarbeiter
 
 ≤ CHF 20‘000
 
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen: Lebensmittelsicherheit und Umweltanalytik
-Der Kantonschemiker, die Kantonschemikerin kann zusammen mit der Stellvertretung alle Dokumente unterschreiben.
-Dokumentenart
-
-Unterschrift
-
-1. Unterschrift
-
-2. Unterschrift
-
-Strafanzeige
-
-doppel
-
-Res L
-
-KC
-
-Einspracheentscheid
-
-doppel
-
-KC
-
-Visum: L FB LmA, L Insp
-
-Untersuchungsbericht
-
-doppel
-
-L FB LmA / ResL / LMI / TWI
-
-L FB LmA / ResL / LMI / TWI
-
-Inspektionsbericht (im ALV)
-
-doppel
-
-LMI / TWI / LMK
-
-L Insp
-
-Inspektionsbericht (vor Ort)
-
-einfach
-
-LMI / LMK
-
----
-
-Mitteilung
-
-einfach
-
-L FB LmA / ResL / TWI
-
----
-
-Prüfbericht
-
-einfach
-
-Visum: Prüfleiter
-
----
-
-Verträge
-
-doppel
-
-KC
-
-KC-Stv / L FB LmA / ResL /
-LMI
-
-Zertifikate
-
-einfach
-
-KC / KC-Stv / LMI
-
----
-
-Weitere Korrespondenz
-
-einfach
-
-Fachl. Zuständigkeit
-
----
-
-Abkürzung Funktionen:
-KC = Kantonschemiker/in
-L Insp = Leiter/in Inspektorat
-
-Stv = Stellvertreter/in
-LMI = Lebensmittelinspektor/in
-
-ResL = Ressortleiter/in
-LMK = Lebensmittelkontrolleur/in
-
-L FB LmA = Leiter/in Lm-Analytik
-TWI = Trinkwasserinspektor/in
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen: Veterinärwesen
-Die Kantonstierärztin, der Kantonstierarzt kann zusammen mit der Stellvertretung alle untenstehenden Dokumente unterschreiben.
-Dokumentenart
-
-Unterschrift
-
-1. Unterschrift
-
-2. Unterschrift
-
-Strafanzeige
-
-doppel
-
-Res L
-
-KT
-
-Stellungnahmen im Beschwerdeverfahren, Stellungnahmen an Stawa
-
-doppel
-
-KT
-
-Visum: Res L
-
-Kontrollbericht (im ALV)
-
-doppel
-
-SB, Res L
-
-KT, Res L
-
-Kontrollberichte (vor Ort)
-
-einfach
-
-SB
-
----
-
-Rechtliches Gehör
-
-doppel
-
-SB
-
-ResL, KT
-
-Verfügungen inkl. Bewilligungen
-
-doppel
-
-SB
-
-ResL, KT
-
-Fleischkontrollentscheide (STU/FU)
-
-einfach
-
-ATA
-
----
-
-Entscheid Notschlachtbeiträge
-
-doppel
-
-ATA
-
-ResL, KT
-
-Verträge
-
-doppel
-
-AL, KT
-
-KT, ResL
-
-Zertifikate (inkl. TRACES)
-
-einfach
-
-KT / KT-Stv / ATA
-
----
-
-Abkürzung Funktionen:
-AL = Amtsleiter/in
-SB = Sachbearbeiter/in
-Stv = Stellvertreter/in
-
-KT = Kantonstierarzt/Kantonstierärztin
-ATA = Amtlicher Tierarzt/Tierärztin
-
-ResL = Ressortleiter/in
-Stawa = Staatsanwaltschaft
-
 Amt für Gesundheit
-Anhang I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019, Stand: 01.03.2019
+ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 24.01.2018, Stand: 15.04.2025
 
 CHF 20‘000 < einmalige Ausgaben
 CHF 20‘000 < wiederkehrende Ausgaben
 Ausgaben für Beratungsdienstleistungen
 
 1
-2
 
 ≤ CHF 300‘000 bzw.
 ≤ CHF 100‘000
@@ -1425,15 +1259,10 @@ Erstunterschrift 1
 
 Zweitunterschrift1
 
-Eineindeutiger Nummernkreis
-(Ziffern pro Jahr fortlaufend) 2
-
 Dienststellenleiter/in
 
-Fachlich zuständige Mitarbeiterin /
-Fachlich zuständiger Mitarbeiter
+Fachlich zuständige
+Mitarbeiterin / Fachlich
+zuständiger Mitarbeiter
 
--
-
-Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die Stellvertreter/in
-Die jeweiligen Erstunterzeichnenden sind verantwortlich für die korrekte „Buchhaltung“ der Verfügungsnummern und Ablage der Verfügungen
+Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die Stellvertreter/in.
