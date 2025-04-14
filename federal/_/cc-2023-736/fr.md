@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/736"
 title: "Ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-736-20240101-fr-xml-16.xml"
+version: "2025-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20250415/fr/xml/fedlex-data-admin-ch-eli-cc-2023-736-20250415-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les contrôles de sécurité relatifs aux personnes
 
 (OCSP)
 
-du 8 novembre 2023 (État le 1<sup>er</sup> janvier 2024)
+du 8 novembre 2023 (État le 15 avril 2025)
 
 Le Conseil fédéral suisse,
 
@@ -122,20 +122,22 @@ Les départements et la Chancellerie fédérale contrôlent l’actualité des l
 
 # Section 3 Contrôles sans listes des fonctions
 
-###### Art. 7 Contrôle extraordinaire (art. 29, al. 3, LSI)
+###### Art. 7[^14] Contrôle extraordinaire (art. 29, al. 3, LSI)
 
-Le DDPS décide des contrôles extraordinaires visés à l’art. 29, al. 3, LSI. Il consulte au préalable le service spécialisé de la Confédération pour la sécurité de l’information.
+Le DDPS décide à la demande du département compétent ou de la Chancellerie fédérale des contrôles extraordinaires visés à l’art. 29, al. 3, LSI. Il consulte au préalable le service spécialisé de la Confédération pour la sécurité de l’information.
 
 ###### Art. 8 Contrôles du personnel cantonal et des tiers (art. 29, al. 1, let. b et c, et 3, LSI et 24, al. 1, LENu)
 
 <sup>1</sup> Le DDPS décide à la demande du canton si une fonction du personnel cantonal comprend l’exercice d’une activité sensible. Il consulte au préalable le service spécialisé de la Confédération pour la sécurité de l’information. L’art. 10, al. 2, let. e, est réservé.
 
+<sup>1bis</sup> Le service spécialisé de la Confédération pour la sécurité de l’information tient une liste des fonctions cantonales selon l’al. 1.[^15]
+
 <sup>2</sup>
 
-Avant de soumettre un tiers à un contrôle de sécurité relatif aux personnes, les services suivants vérifient l’existence d’une activité sensible:
+Avant de soumettre un tiers à un contrôle de sécurité relatif aux personnes, les services suivants vérifient s’il exercera une activité sensible:[^16]
 
 - a. dans le cadre de la procédure de sécurité relative aux entreprises: le service spécialisé chargé de mener la procédure de sécurité relative aux entreprises;
-- b. dans tous les autres cas: le préposé à la sécurité de l’information du département concerné ou de la Chancellerie fédérale.
+- b.[^17] dans tous les autres cas: le préposé à la sécurité de l’information du service demandeur au sens de l’art. 2, let. c, de l’ordonnance du 1<sup>er</sup> mai 2024 sur l’organisation des marchés publics de l’administration fédérale[^18].
 
 ###### Art. 9 Contrôle de fiabilité extraordinaire de l’IFSN
 
@@ -155,7 +157,7 @@ Les activités sensibles visées dans la LSI suivantes requièrent un contrôle 
 
 - a. le traitement des informations classifiées «confidentiel»;
 - b. l’administration, l’exploitation, la maintenance et le contrôle de moyens informatiques relevant de la catégorie de sécurité «protection élevée»;
-- c. l’accès à une zone de sécurité 1 visée à l’art. 35, al. 1, let. a, OSI[^14] ou à une zone de protection 2 visée à l’art. 3, al. 2, let. b, de l’ordonnance du 2 mai 1990 sur la protection des ouvrages[^15];
+- c. l’accès à une zone de sécurité 1 visée à l’art. 35, al. 1, let. a, OSI[^19] ou à une zone de protection 2 visée à l’art. 3, al. 2, let. b, de l’ordonnance du 2 mai 1990 sur la protection des ouvrages[^20];
 - d. les activités soumises à un contrôle correspondant à ce degré de contrôle en vertu d’un traité international.
 
 <sup>2</sup>
@@ -168,10 +170,10 @@ Les activités sensibles visées dans la LSI suivantes requièrent un contrôle 
 - d.
   les activités sensibles des employés de la Confédération et des collaborateurs externes:
   - 1. du Service de renseignement de la Confédération (SRC),
-  - 2. du Renseignement militaire (RM),
+  - 2.[^21] du Renseignement militaire (RM) et du Service de protection préventive de l’armée (SPPA),
   - 3. du service Actions dans le cyberespace et dans l’espace électromagnétique (ACEM),
   - 4. de l’autorité de surveillance indépendante des activités de renseignement (AS-Rens);
-- e. les activités sensibles des collaborateurs des autorités d’exécution cantonales visées à l’art. 9, al. 1, de loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^16];
+- e. les activités sensibles des collaborateurs des autorités d’exécution cantonales visées à l’art. 9, al. 1, de loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^22];
 - f. les activités soumises à un contrôle correspondant à ce degré de contrôle en vertu d’un traité international.
 
 ###### Art. 11 Contrôle de loyauté visés dans la LPers
@@ -188,7 +190,7 @@ Les activités visées à l’art. 20*b* LPers suivantes requièrent un contrôl
 
 Les activités visées à l’art. 20*b* LPers suivantes requièrent un contrôle de sécurité élargi:
 
-- a. les activités exercées dans le cadre de rapports de travail dont la conclusion, la modification et la résiliation relèvent de la compétence du Conseil fédéral en vertu de l’art. 2, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^17];
+- a. les activités exercées dans le cadre de rapports de travail dont la conclusion, la modification et la résiliation relèvent de la compétence du Conseil fédéral en vertu de l’art. 2, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^23];
 - b. les activités exercées dans le cadre de rapports de travail dont la conclusion, la modification et la résiliation relèvent de la compétence du chef de département en vertu de l’art. 2, al. 1<sup>bis</sup>, OPers;
 - c. les activités des responsables des unités administratives décentralisées visées à l’art. 2, al. 1, let. e, LPers;
 - d. les activités visées à l’art. 20*b*, al. 1, let. b, LPers dont l’exécution déloyale est susceptible de provoquer un préjudice supérieur à 500 millions de francs suisses;
@@ -232,7 +234,7 @@ Font l’objet d’une évaluation du potentiel d’abus ou de dangerosité vis�
 Les contrôles de fiabilité visés à l’art. 24, al. 1, LENu des personnes suivantes requièrent un contrôle de sécurité de base:
 
 - a. les personnes qui ont accès à des informations classifiées «confidentiel» relatives à des installations ou à des matières nucléaires;
-- b. les personnes exerçant des activités dont l’exécution déloyale est susceptible de compromettre considérablement le respect des objectifs fondamentaux de protection visés à l’art. 1, let. d, de l’ordonnance du DETEC du 17 juin 2009 sur les hypothèses de risque et sur l’évaluation de la protection contre les défaillances dans les installations nucléaires[^18];
+- b. les personnes exerçant des activités dont l’exécution déloyale est susceptible de compromettre considérablement le respect des objectifs fondamentaux de protection visés à l’art. 1, let. d, de l’ordonnance du DETEC du 17 juin 2009 sur les hypothèses de risque et sur l’évaluation de la protection contre les défaillances dans les installations nucléaires[^24];
 - c. les personnes exerçant une activité dans le domaine de la sûreté des installations nucléaires, en particulier le personnel de surveillance.
 
 <sup>2</sup> Les contrôles de fiabilité des personnes qui ont accès à des informations classifiées «secret» relatives à des installations ou à des matières nucléaires requièrent un contrôle de sécurité élargi.
@@ -253,16 +255,11 @@ Les contrôles de fiabilité visés à l’art. 24, al. 1, LENu des personnes su
 
 <sup>3</sup> En cas de décision de renoncer à la procédure de sécurité en vertu de l’art. 53, al. 2, LSI, l’adjudicateur est le service qui demande le contrôle et l’instance décisionnelle.
 
-<sup>4</sup>
-
-Pour les contrôles de fiabilité visés à l’art. 24, al. 1, LENu, les services compétents sont les suivants:
-
-- a. services qui demandent le contrôle: les responsables de projet d’une nouvelle installation nucléaire, les titulaires d’une autorisation générale, d’une autorisation de construire ou d’une autorisation d’exploiter une installation nucléaire ou les destinataires d’une décision de désaffectation;
-- b. instance décisionnelle: l’IFSN.
+<sup>4</sup> Pour les contrôles de fiabilité visés à l’art. 24, al. 1, LENu, les responsables de projet d’une nouvelle installation nucléaire, les titulaires d’une autorisation générale, d’une autorisation de construire ou d’une autorisation d’exploiter une installation nucléaire ou les destinataires d’une décision de désaffectation sont les services qui demandent le contrôle et les instances décisionnelles. L’IFSN émet des directives concernant l’évaluation du risque pour la sécurité par les instances décisionnelles.[^25]
 
 <sup>5</sup> La société nationale du réseau de transport est le service qui demande le contrôle et l’instance décisionnelle en ce qui concerne les contrôles de loyauté visés à l’art. 20*a* LApEl.
 
-<sup>6</sup> Les autorités soumises à la LSI et les cantons informent les services spécialisés CSP des services qui demandent le contrôle et des instances décisionnelles dans leur domaine de compétence.
+<sup>6</sup> Les autorités soumises à la LSI et les cantons informent les services spécialisés CSP des services qui demandent le contrôle et des instances décisionnelles dans leur domaine de compétence. Si un canton ne désigne pas de service qui demande le contrôle, c’est l’unité administrative de la Confédération responsable de l’activité sensible qui est chargée de demander le contrôle.[^26]
 
 <sup>7</sup> Le service qui demande le contrôle est chargé d’apporter la preuve du consentement donné aux contrôles pour autant que le système d’information visé à l’art. 45 LSI ne la fournisse pas.
 
@@ -275,18 +272,20 @@ Les services spécialisés CSP sont:
 - a. le service spécialisé CSP de la Chancellerie fédérale (Service spécialisé CSP ChF);
 - b. le service spécialisé CSP du DDPS (Service spécialisé CSP DDPS).
 
-<sup>2</sup> Le Service spécialisé CSP DDPS fait partie du Secrétariat d’État à la politique de sécurité du DDPS.
+<sup>2</sup> Le Service spécialisé CSP DDPS fait partie du Secrétariat d’État à la politique de sécurité (SEPOS).[^27]
 
 <sup>3</sup>
 
-Le Service spécialisé CSP ChF est chargé de contrôler les personnes exerçant les fonctions suivantes:
+Le Service spécialisé CSP ChF est chargé de contrôler les personnes suivantes:
 
-- a. les fonctions visées à l’art. 2, al. 1, OPers[^19], à l’exception des fonctions au sein de la Chancellerie fédérale;
-- b. les fonctions visées à l’art. 2, al. 1<sup>bis</sup>, OPers;
-- c. les fonctions au sein du Service spécialisé CSP DDPS;
-- d. les fonctions du DDPS impliquant des tâches de conduite concernant le Service spécialisé CSP DDPS.
+- a. les personnes élues ou nommées par le Conseil fédéral ou dont l’élection est approuvée ou confirmée par le Conseil fédéral, à l’exception des fonctions au sein de la Chancellerie fédérale;
+- b. les suppléants des secrétaires d’État, des directeurs d’office et des secrétaires généraux;
+- c. les personnes élues ou nommées par la direction supérieure des autres autorités soumises à la LSI et qui lui sont directement subordonnées;
+- d. les employés du SEPOS.[^28]
 
 <sup>4</sup> Le Service spécialisé CSP DDPS est chargé de tous les autres contrôles.
+
+<sup>5</sup> S’il y a des raisons de supposer un conflit d’intérêts potentiel dans le cadre du contrôle d’une personne particulière, sans qu’il soit possible de le résoudre de manière satisfaisante par la récusation prévue à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^29], les services spécialisés CSP décident d’un commun accord de la compétence.[^30]
 
 ###### Art. 17 Contrôle des conditions du contrôle (art. 31, al. 2, LSI)
 
@@ -320,16 +319,16 @@ La personne soumise au contrôle doit notamment:
 
 <sup>2</sup>
 
-Une audition visée à l’art. 34, al. 2, let. d, LSI est menée auprès:
+Une audition visée à l’art. 34, al. 2, let. d, LSI est menée auprès des personnes suivantes:[^31]
 
-- a. des personnes ayant des rapports de travail visés à l’art. 2, al. 1, OPers[^20];
-- b. des personnes ayant des rapports de travail visés à l’art. 2, al. 1<sup>bis</sup>, OPers;
+- a.[^32] les personnes élues ou nommées par le Conseil fédéral ou dont l’élection est approuvée ou confirmée par le Conseil fédéral;
+- b.[^33] les suppléants des secrétaires d’État, des directeurs d’office et des secrétaires généraux;
 - c.
   des personnes exerçant une fonction dans l’un des services suivants ou dont il est prévu qu’elles exercent une telle fonction:
   - 1. le SRC,
-  - 2. les autorités d’exécution cantonales visées à l’art. 9 LRens[^21],
-  - 3. le RM,
-  - 4. l’ACEM,
+  - 2. les autorités d’exécution cantonales visées à l’art. 9 LRens[^34],
+  - 3.[^35] le RM et le SPPA,
+  - 4.[^36] …
   - 5. l’AS-Rens,
   - 6. fedpol,
   - 7. les services spécialisés CSP;
@@ -414,7 +413,7 @@ Les services spécialisés CSP communiquent leurs constatations intermédiaires 
 
 <sup>1</sup>
 
-Si une personne est l’objet d’une déclaration valable reposant sur un contrôle antérieur, l’instance décisionnelle peut ne pas procéder à une nouvelle évaluation:
+Si une personne est l’objet d’une déclaration de sécurité valable reposant sur un contrôle antérieur selon l’art. 1, al. 1, l’instance décisionnelle ou, si le Conseil fédéral est l’instance décisionnelle, le département qui dépose la proposition peut ne pas procéder à une nouvelle évaluation:[^37]
 
 - a. si l’évaluation antérieure est fondée sur les mêmes facteurs de risque que le nouveau contrôle, et
 - b. s’il n’y a aucune raison de procéder à une répétition extraordinaire du contrôle.
@@ -430,10 +429,17 @@ Les risques pour la sécurité constatés lors d’une évaluation correspondant
 
 <sup>1</sup>
 
-Le contrôle est l’objet d’une répétition ordinaire:
+Si une déclaration de sécurité a été rendue conformément à l’art. 39, al. 1, let. a, LSI, le contrôle doit faire l’objet d’une répétition ordinaire dans les délais suivants:
 
-- a. dans les trois mois qui précèdent l’expiration du délai maximal fixé à l’art. 43, al. 1, LSI si une déclaration de sécurité visée à l’art. 39, al. 1, let. a, LSI a été rendue lors du contrôle précédent;
-- b. dans les trois mois qui suivent l’expiration du délai minimal fixé à l’art. 43, al. 1, LSI si une déclaration ou une constatation visée à l’art. 39, al. 1, let. b à d, LSI a été rendue lors du contrôle précédent.
+- a. pour les contrôles de sécurité de base: dans les trois mois qui précèdent l’expiration du délai maximal de dix ans;
+- b. pour les contrôles de sécurité élargi: dans les trois mois qui précèdent l’expiration du délai maximal de cinq ans.[^38]
+
+<sup>1bis</sup>
+
+Si une déclaration ou une constatation visée à l’art. 39, al. 1, let. b à d, LSI a été rendue, le contrôle doit faire l’objet d’une répétition ordinaire dans les délais suivants:
+
+- a. pour les contrôles de sécurité de base: dans les trois mois qui suivent l’expiration du délai minimal de cinq ans;
+- b. pour les contrôles de sécurité élargi: dans les trois mois qui suivent l’expiration du délai minimal de trois ans.[^39]
 
 <sup>2</sup> Les délais fixés dans un traité international sont réservés.
 
@@ -487,7 +493,7 @@ Le DDPS et la Chancellerie fédérale veillent à ce qu’un organe indépendant
 
 ###### Art. 33 Communication électronique (art. 48, let. a, LSI)
 
-<sup>1</sup> La communication entre la personne soumise au contrôle, les autorités, les tiers et les instances judiciaires s’effectue par voie électronique.
+<sup>1</sup> Dans la mesure du possible, la communication entre la personne soumise au contrôle, les autorités, les tiers et les instances judiciaires s’effectue par voie électronique.[^40]
 
 <sup>2</sup> Les personnes qui ne sont pas des employés de la Confédération peuvent demander que la communication avec elles s’effectue en format papier.
 
@@ -501,7 +507,7 @@ Le DDPS et la Chancellerie fédérale veillent à ce qu’un organe indépendant
 
 <sup>3</sup> Aucun émolument n’est perçu pour les contrôles de sécurité relatifs aux personnes visés dans la LSI ni pour les contrôles de loyauté visés à l’art. 20*b*LPers.
 
-<sup>4</sup> Pour le reste, l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^22] s’applique.
+<sup>4</sup> Pour le reste, l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^41] s’applique.
 
 ###### Art. 35 Prestations des services spécialisés CSP en faveur des cantons (art. 86, al. 4, LSI)
 
@@ -521,7 +527,7 @@ La convention de prestations visée à l’al. 1, let. c, règle notamment:
 - b. les services qui demandent le contrôle et les instances décisionnelles du canton;
 - c. le financement des prestations, y compris ses modalités.
 
-<sup>3</sup> Le montant des émoluments est calculé en fonction du temps consacré. Le tarif horaire est de 100 à 400 francs. Il dépend de l’urgence du mandat et de la fonction occupée par le personnel qui conduit le contrôle. Pour le reste, l’OGEmol[^23] s’applique.
+<sup>3</sup> Le montant des émoluments est calculé en fonction du temps consacré. Le tarif horaire est de 100 à 400 francs. Il dépend de l’urgence du mandat et de la fonction occupée par le personnel qui conduit le contrôle. Pour le reste, l’OGEmol[^42] s’applique.
 
 # Section 9 Dispositions finales
 
@@ -1010,21 +1016,21 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes[^24];
-- 2. l’ordonnance de la Chancellerie fédérale du 30 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^25];
-- 3. l’ordonnance du DEFR du 2 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^26];
-- 4. l’ordonnance du DDPS du 12 mars 2012 concernant les contrôles de sécurité relatifs aux personnes[^27];
-- 5. l’ordonnance du DFAE du 14 août 2012 sur les contrôles de sécurité relatifs aux personnes[^28];
-- 6. l’ordonnance du DETEC du 15 février 2013 sur les contrôles de sécurité relatifs aux personnes[^29];
-- 7. l’ordonnance du DFJP du 26 juin 2013 sur les contrôles de sécurité relatifs aux personnes[^30];
-- 8. l’ordonnance du DFI du 12 août 2013 sur les contrôles de sécurité relatifs aux personnes[^31];
-- 9. l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires[^32].
+- 1. l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes[^43];
+- 2. l’ordonnance de la Chancellerie fédérale du 30 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^44];
+- 3. l’ordonnance du DEFR du 2 novembre 2011 sur les contrôles de sécurité relatifs aux personnes[^45];
+- 4. l’ordonnance du DDPS du 12 mars 2012 concernant les contrôles de sécurité relatifs aux personnes[^46];
+- 5. l’ordonnance du DFAE du 14 août 2012 sur les contrôles de sécurité relatifs aux personnes[^47];
+- 6. l’ordonnance du DETEC du 15 février 2013 sur les contrôles de sécurité relatifs aux personnes[^48];
+- 7. l’ordonnance du DFJP du 26 juin 2013 sur les contrôles de sécurité relatifs aux personnes[^49];
+- 8. l’ordonnance du DFI du 12 août 2013 sur les contrôles de sécurité relatifs aux personnes[^50];
+- 9. l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires[^51].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^33]
+…[^52]
 
 [^1]: RS 128
 [^2]: RS 142.20
@@ -1039,23 +1045,42 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^11]: RS 128.1
 [^12]: RS 172.010
 [^13]: RS 170.512
-[^14]: RS 128.1
-[^15]: RS 510.518.1
-[^16]: RS 121
-[^17]: RS 172.220.111.3
-[^18]: RS 732.112.2
-[^19]: RS 172.220.111.3
-[^20]: RS 172.220.111.3
-[^21]: RS 121
-[^22]: RS 172.041.1
-[^23]: RS 172.041.1
-[^24]: [RO 2011 1031, 5903 ch. III 1; 2012 1153, 3631 ch. I 1, 3765, 5527 art. 15 ch. 1, 6669 art. 25 ch. 1; 2013 3041 ch. I 1; 2014 4567 ch. II; 2016 1785 annexe ch. 1; 2017 4151 annexe 4 ch. II 1, 4231 annexe ch. 1; 2020 5893 annexe ch. 1; 2021 589; 2022 568 annexe 2 ch. II 1, 698 annexe 10 ch. II 1; 2023 133 annexe ch. 1]
-[^25]: [RO 2011 6077; 2022 118]
-[^26]: [RO 2011 4999; 2013 1335]
-[^27]: [RO 2012 1161, 1597]
-[^28]: [RO 2012 4241]
-[^29]: [RO 2013 765]
-[^30]: [RO 2013 2633]
-[^31]: [RO 2013 2675]
-[^32]: [RO 2006 2481; 2008 5747 annexe ch. 16; 2011 1031 annexe 3 ch. 6]
-[^33]: Les mod. peuvent être consultées au RO 2023 736.
+[^14]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^15]: Introduit par le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^18]: RS 172.056.15
+[^19]: RS 128.1
+[^20]: RS 510.518.1
+[^21]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^22]: RS 121
+[^23]: RS 172.220.111.3
+[^24]: RS 732.112.2
+[^25]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^29]: RS 172.021
+[^30]: Introduit par le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^34]: RS 121
+[^35]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^36]: Abrogé par le ch. I de l’O du 14 mars 2025, avec effet au 15 avr. 2025 (RO 2025 195).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^39]: Introduit par le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2025, en vigueur depuis le 15 avr. 2025 (RO 2025 195).
+[^41]: RS 172.041.1
+[^42]: RS 172.041.1
+[^43]: [RO 2011 1031, 5903 ch. III 1; 2012 1153, 3631 ch. I 1, 3765, 5527 art. 15 ch. 1, 6669 art. 25 ch. 1; 2013 3041 ch. I 1; 2014 4567 ch. II; 2016 1785 annexe ch. 1; 2017 4151 annexe 4 ch. II 1, 4231 annexe ch. 1; 2020 5893 annexe ch. 1; 2021 589; 2022 568 annexe 2 ch. II 1, 698 annexe 10 ch. II 1; 2023 133 annexe ch. 1]
+[^44]: [RO 2011 6077; 2022 118]
+[^45]: [RO 2011 4999; 2013 1335]
+[^46]: [RO 2012 1161, 1597]
+[^47]: [RO 2012 4241]
+[^48]: [RO 2013 765]
+[^49]: [RO 2013 2633]
+[^50]: [RO 2013 2675]
+[^51]: [RO 2006 2481; 2008 5747 annexe ch. 16; 2011 1031 annexe 3 ch. 6]
+[^52]: Les mod. peuvent être consultées au RO 2023 736.
