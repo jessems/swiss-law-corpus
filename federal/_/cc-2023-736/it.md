@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/736"
 title: "Ordinanza dell’8 novembre 2023 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2023-736-20240101-it-xml-16.xml"
+version: "2025-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/736/20250415/it/xml/fedlex-data-admin-ch-eli-cc-2023-736-20250415-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui controlli di sicurezza relativi alle persone
 
 (OCSP)
 
-dell’8 novembre 2023 (Stato 1° gennaio 2024)
+dell’8 novembre 2023 (Stato 15 aprile 2025)
 
 Il Consiglio federale svizzero,
 
@@ -70,7 +70,7 @@ La presente ordinanza si applica:
 
 <sup>3</sup>
 
-Sono fatte salve le disposizioni esecutive proprie delle autorità assoggettate secondo l’articolo 84 capoverso 1 LSIn concernenti:
+Sono fatte salve le disposizioni esecutive emanate secondo l’articolo 84 capoverso 1 LSIn dalle autorità assoggettate e concernenti:[^12]
 
 - a. le funzioni che richiedono l’esercizio di un’attività sensibile sotto il profilo della sicurezza;
 - b. l’attribuzione di attività sensibili sotto il profilo della sicurezza ai livelli di controllo;
@@ -82,7 +82,7 @@ Sono fatte salve le disposizioni esecutive proprie delle autorità assoggettate 
 
 <sup>1</sup>
 
-Per l’Amministrazione federale e le organizzazioni di cui all’articolo 2 capoverso 4 LOGA[^12] valgono i seguenti elenchi delle funzioni:
+Per l’Amministrazione federale e le organizzazioni di cui all’articolo 2 capoverso 4 LOGA[^13] valgono i seguenti elenchi delle funzioni:
 
 - a. per i controlli di sicurezza relativi alle persone secondo la LSIn: l’elenco delle funzioni di cui all’allegato 1;
 - b. per le verifiche dell’affidabilità secondo la LAsi: l’elenco delle funzioni di cui all’allegato 2;
@@ -105,7 +105,7 @@ Su richiesta dei dipartimenti o della Cancelleria federale, il Dipartimento fede
 
 ###### Art. 5 Pubblicazione, conservazione e comunicazione
 
-<sup>1</sup> Gli allegati 1, 4 e 6 non sono pubblicati nella Raccolta ufficiale conformemente all’articolo 6 della legge del 18 giugno 2004[^13] sulle pubblicazioni ufficiali.
+<sup>1</sup> Gli allegati 1, 4 e 6 non sono pubblicati nella Raccolta ufficiale conformemente all’articolo 6 della legge del 18 giugno 2004[^14] sulle pubblicazioni ufficiali.
 
 <sup>2</sup> Il DDPS conserva gli elenchi delle funzioni di cui agli allegati 1, 4 e 6 e li comunica ai servizi e alle persone che svolgono compiti secondo la presente ordinanza.
 
@@ -122,20 +122,22 @@ I dipartimenti e la Cancelleria federale verificano l’aggiornamento degli elen
 
 # Sezione 3: Controlli senza elenchi delle funzioni
 
-###### Art. 7 Controllo straordinario <br>(art. 29 cpv. 3 LSIn)
+###### Art. 7[^15] Controllo straordinario (art. 29 cpv. 3 LSIn)
 
-Il DDPS decide in merito a controlli straordinari ai sensi dell’articolo 29 capoverso 3 LSIn. Consulta preliminarmente il Servizio specializzato della Confederazione per la sicurezza delle informazioni.
+Su richiesta del dipartimento competente o della Cancelleria federale, il DDPS decide in merito a controlli straordinari ai sensi dell’articolo 29 capoverso 3 LSIn. Consulta preliminarmente il Servizio specializzato della Confederazione per la sicurezza delle informazioni.
 
 ###### Art. 8 Controlli presso gli impiegati cantonali e terzi (art. 29 cpv. 1 lett. b e c nonché 3 LSIn e art. 24 cpv. 1 LENu)
 
 <sup>1</sup> Il DDPS decide su domanda del Cantone se una funzione degli impiegati cantonali comporta l’esercizio di un’attività sensibile sotto il profilo della sicurezza. Consulta preliminarmente il Servizio specializzato della Confederazione per la sicurezza delle informazioni. È fatto salvo l’articolo 10 capoverso 2 lettera e.
 
+<sup>1bis</sup> Il Servizio specializzato della Confederazione per la sicurezza delle informazioni tiene un elenco delle funzioni cantonali di cui al capoverso 1.[^16]
+
 <sup>2</sup>
 
-Prima che terzi vengano sottoposti a un controllo di sicurezza relativo alle persone, i seguenti organi verificano se viene esercitata un’attività sensibile sotto il profilo della sicurezza:
+Prima che terzi vengano sottoposti a un controllo di sicurezza relativo alle persone, i seguenti organi verificano se la persona da controllare è destinata a esercitare un’attività sensibile sotto il profilo della sicurezza:[^17]
 
 - a. nel quadro della procedura di sicurezza relativa alle aziende: il servizio specializzato per la sicurezza aziendale;
-- b. in tutti gli altri casi: l’incaricato della sicurezza delle informazioni del relativo dipartimento o della Cancelleria federale.
+- b.[^18] in tutti gli altri casi: l’incaricato della sicurezza delle informazioni del servizio richiedente di cui all’articolo 2 lettera c dell’ordinanza del 1° maggio 2024[^19] concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale.
 
 ###### Art. 9 Controllo di affidabilità straordinario da parte dell’IFSN
 
@@ -155,7 +157,7 @@ Sono attribuite al livello di controllo di sicurezza di base le seguenti attivit
 
 - a. il trattamento di informazioni classificate «confidenziale»;
 - b. l’amministrazione, l’esercizio, la manutenzione e la verifica di mezzi informatici del livello di sicurezza «protezione elevata»;
-- c. l’accesso a una zona di sicurezza 1 secondo l’articolo 35 capoverso 1 lettera a OSIn[^14] o a una zona di sicurezza 2 secondo l’articolo 3 capoverso 2 lettera b dell’ordinanza del 2 maggio 1990[^15] concernente la protezione delle opere militari;
+- c. l’accesso a una zona di sicurezza 1 secondo l’articolo 35 capoverso 1 lettera a OSIn[^20] o a una zona di sicurezza 2 secondo l’articolo 3 capoverso 2 lettera b dell’ordinanza del 2 maggio 1990[^21] concernente la protezione delle opere militari;
 - d. le attività che devono essere sottoposte a un controllo di questo livello di controllo in virtù di un trattato internazionale.
 
 <sup>2</sup>
@@ -168,10 +170,10 @@ Sono attribuite al livello di controllo di sicurezza ampliato le seguenti attivi
 - d.
   attività sensibili sotto il profilo della sicurezza esercitate da impiegati della Confederazione e da collaboratori esterni:
   - 1. presso il Servizio delle attività informative della Confederazione (SIC),
-  - 2. presso il Servizio informazioni militare (SIM),
+  - 2.[^22] presso il Servizio informazioni militare (SIM) e il Servizio di protezione preventiva dell’esercito (SPPEs),
   - 3. presso il servizio Azioni ciber ed elettromagnetiche (ACE),
   - 4. presso l’Autorità di vigilanza indipendente sulle attività informative (AVI-AIn);
-- e. attività sensibili sotto il profilo della sicurezza di collaboratori delle autorità d’esecuzione cantonali secondo l’articolo 9 capoverso 1 della legge federale del 25 settembre 2015[^16] sulle attività informative (LAIn);
+- e. attività sensibili sotto il profilo della sicurezza di collaboratori delle autorità d’esecuzione cantonali secondo l’articolo 9 capoverso 1 della legge federale del 25 settembre 2015[^23] sulle attività informative (LAIn);
 - f. le attività che devono essere sottoposte a un controllo di questo livello di controllo in virtù di un trattato internazionale.
 
 ###### Art. 11 Verifica dell’affidabilità secondo la LPers
@@ -188,7 +190,7 @@ Sono attribuite a un controllo di sicurezza di base le seguenti attività second
 
 Sono attribuite a un controllo di sicurezza ampliato le seguenti attività secondo l’articolo 20*b* LPers:
 
-- a. attività nel quadro di rapporti di lavoro per le quali, secondo l’articolo 2 capoverso 1 dell’ordinanza del 3 luglio 2001[^17] sul personale federale (OPers), il Consiglio federale è competente per costituire, modificare e risolvere il rapporto di lavoro;
+- a. attività nel quadro di rapporti di lavoro per le quali, secondo l’articolo 2 capoverso 1 dell’ordinanza del 3 luglio 2001[^24] sul personale federale (OPers), il Consiglio federale è competente per costituire, modificare e risolvere il rapporto di lavoro;
 - b. attività nel quadro di rapporti di lavoro per le quali, secondo l’articolo 2 capoverso 1<sup>bis</sup> OPers, il capo di Dipartimento è competente per costituire, modificare e risolvere il rapporto di lavoro;
 - c. attività dei responsabili di unità organizzative decentralizzate secondo l’articolo 2 capoverso 1 lettera e LPers;
 - d. attività secondo l’articolo 20*b* capoverso 1 lettera b LPers dalla cui esecuzione infedele può derivare un danno di oltre 500 milioni di franchi;
@@ -232,7 +234,7 @@ Su richiesta del Comando Istruzione, sono sottoposti a una valutazione del poten
 Sono attribuiti a un controllo di sicurezza di base i controlli di affidabilità secondo l’articolo 24 capoverso 1 LENu delle seguenti persone:
 
 - a. persone che hanno accesso a informazioni classificate «confidenziale» in materia di impianti nucleari e di materiale nucleare;
-- b. persone che svolgono attività che, nel caso di esercizio infedele, possono seriamente compromettere il rispetto dei fondamentali obiettivi di protezione di cui all’articolo 1 lettera d dell’ordinanza del DATEC del 17 giugno 2009[^18] sull’ipotesi di pericolo e la valutazione della protezione contro gli incidenti negli impianti nucleari;
+- b. persone che svolgono attività che, nel caso di esercizio infedele, possono seriamente compromettere il rispetto dei fondamentali obiettivi di protezione di cui all’articolo 1 lettera d dell’ordinanza del DATEC del 17 giugno 2009[^25] sull’ipotesi di pericolo e la valutazione della protezione contro gli incidenti negli impianti nucleari;
 - c. persone che operano nel settore della sicurezza esterna di impianti nucleari, in particolare il personale di guardia.
 
 <sup>2</sup> Sono attribuiti a un controllo di sicurezza ampliato i controlli di affidabilità di persone che hanno accesso a informazioni classificate «segreto» in materia di impianti nucleari e di materiale nucleare.
@@ -253,16 +255,11 @@ Sono attribuiti a un controllo di sicurezza di base i controlli di affidabilità
 
 <sup>3</sup> Se sulla base dell’articolo 53 capoverso 2 LSIn si rinuncia alla procedura di sicurezza relativa alle aziende, il mandante è il servizio promotore e decisore.
 
-<sup>4</sup>
-
-Per i controlli di affidabilità secondo l’articolo 24 capoverso 1 LENu valgono le seguenti competenze:
-
-- a. servizi promotori: i progettisti di un nuovo impianto nucleare, i titolari di un’autorizzazione quadro o di una licenza di costruzione o d’esercizio oppure i destinatari di una decisione di disattivazione per impianti nucleari;
-- b. servizio decisore: l’IFSN.
+<sup>4</sup> Per i controlli di affidabilità secondo l’articolo 24 capoverso 1 LENu i progettisti di un nuovo impianto nucleare, i titolari di un’autorizzazione quadro o di una licenza di costruzione o d’esercizio oppure i destinatari di una decisione di disattivazione per impianti nucleari sono il servizio promotore e decisore. L’IFSN emana direttive per la valutazione del rischio per la sicurezza da parte dei servizi decisori.[^26]
 
 <sup>5</sup> Per verifiche dell’affidabilità secondo l’articolo 20*a* LAEl la società nazionale di rete è il servizio promotore e decisore.
 
-<sup>6</sup> Le autorità assoggettate e i Cantoni comunicano ai servizi specializzati CSP quali servizi nel loro ambito di competenza sono i servizi promotori e decisori.
+<sup>6</sup> Le autorità assoggettate e i Cantoni comunicano ai servizi specializzati CSP quali servizi nel loro ambito di competenza sono i servizi promotori e i servizi decisori. Se un Cantone non designa alcun servizio promotore, l’unità amministrativa della Confederazione responsabile dell’attività sensibile sotto il profilo della sicurezza è responsabile dell’avvio del controllo.[^27]
 
 <sup>7</sup> Il servizio promotore è tenuto a fornire la prova del consenso all’esecuzione dei controlli se il sistema d’informazione di cui all’articolo 45 LSIn non fornisce tale prova.
 
@@ -275,18 +272,20 @@ I servizi specializzati CSP sono:
 - a. il Servizio specializzato CSP della Cancelleria federale (Servizio specializzato CSP CaF);
 - b. il Servizio specializzato CSP del DDPS (Servizio specializzato CSP DDPS).
 
-<sup>2</sup> Il Servizio specializzato CSP DDPS fa parte della Segreteria di Stato della politica di sicurezza nel DDPS.
+<sup>2</sup> Il Servizio specializzato CSP DDPS fa parte della Segreteria di Stato della politica di sicurezza (SEPOS). [^28]
 
 <sup>3</sup>
 
-Il Servizio specializzato CSP CaF è responsabile del controllo di persone che esercitano una delle seguenti funzioni:
+Il Servizio specializzato CSP CaF è competente del controllo delle seguenti persone:
 
-- a. funzioni di cui all’articolo 2 capoverso 1 OPers[^19], ad eccezione di funzioni all’interno della Cancelleria federale;
-- b. funzioni di cui all’articolo 2 capoverso 1<sup>bis</sup> OPers;
-- c. funzioni all’interno del Servizio specializzato CSP DDPS;
-- d. funzioni all’interno del DDPS che comprendono compiti di condotta nei confronti del Servizio specializzato CSP DDPS.
+- a. persone elette o nominate dal Consiglio federale o la cui elezione è approvata o confermata dal Consiglio federale, ad eccezione delle funzioni all’interno della Cancelleria federale;
+- b. supplenti dei segretari di Stato, dei direttori degli uffici come pure dei segretari generali;
+- c. persone elette o nominate dalla direzione suprema delle altre autorità assoggettate e che le sono direttamente subordinate;
+- d. impiegati della SEPOS.[^29]
 
-<sup>4</sup> Il Servizio specializzato CSP DDPS è responsabile di tutti gli altri controlli.
+<sup>4</sup> Il Servizio specializzato CSP DDPS è competente di tutti gli altri controlli.[^30]
+
+<sup>5</sup> Se in occasione del controllo di una determinata persona vi sono motivi per supporre che possa esistere un conflitto di interessi che non può essere risolto in modo soddisfacente attraverso la ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^31] sulla procedura amministrativa, i servizi specializzati CSP decidono di comune accordo in merito all’attribuzione della competenza.[^32]
 
 ###### Art. 17 Verifica delle condizioni per il controllo (art. 31 cpv. 2 LSIn)
 
@@ -320,16 +319,16 @@ La persona da controllare deve in particolare:
 
 <sup>2</sup>
 
-Un’audizione secondo l’articolo 34 capoverso 2 lettera d LSIn è effettuata presso:
+Un’audizione secondo l’articolo 34 capoverso 2 lettera d LSIn è effettuata presso le seguenti persone:[^33]
 
-- a. le persone con un rapporto di lavoro secondo l’articolo 2 capoverso 1 OPers[^20];
-- b. le persone con un rapporto di lavoro secondo l’articolo 2 capoverso 1<sup>bis</sup> OPers;
+- a.[^34] persone elette o nominate dal Consiglio federale o la cui elezione è approvata o confermata dal Consiglio federale;
+- b.[^35] supplenti dei segretari di Stato, dei direttori degli uffici come pure dei segretari generali;
 - c.
   le persone che esercitano o che sono destinate a esercitare una funzione presso uno dei seguenti organi:
   - 1. SIC,
-  - 2. autorità d’esecuzione cantonale secondo l’articolo 9 LAIn[^21],
-  - 3. SIM,
-  - 4. ACE,
+  - 2. autorità d’esecuzione cantonale secondo l’articolo 9 LAIn[^36],
+  - 3.[^37] SIM e SPPEs,
+  - 4.[^38] *...*
   - 5. AVI-AIn,
   - 6. fedpol,
   - 7. servizi specializzati CSP;
@@ -414,7 +413,7 @@ I servizi specializzati CSP comunicano le constatazioni provvisorie se esistono 
 
 <sup>1</sup>
 
-Se una persona è già in possesso di una dichiarazione valida rilasciata in occasione di un controllo precedente, il servizio decisore può rinunciare a una nuova valutazione se:
+Se una persona è già in possesso di una dichiarazione di sicurezza valida rilasciata in occasione di un controllo precedente secondo l’articolo 1 capoverso 1, il servizio decisore oppure, se il Consiglio federale è il servizio decisore, il dipartimento richiedente può rinunciare a una nuova valutazione se:[^39]
 
 - a. alla base del controllo precedente vi erano gli stessi fattori di rischio del nuovo controllo; e
 - b. non esiste alcun motivo per una ripetizione straordinaria.
@@ -430,10 +429,17 @@ I rischi per la sicurezza constatati in occasione di una valutazione di un livel
 
 <sup>1</sup>
 
-Occorre avviare la ripetizione ordinaria del controllo:
+Se è stata rilasciata una dichiarazione di sicurezza secondo l’articolo 39 capoverso 1 lettera a LSIn, occorre avviare la ripetizione ordinaria del controllo entro i termini seguenti:
 
-- a. se in occasione del controllo precedente è stata rilasciata una dichiarazione di sicurezza secondo l’articolo 39 capoverso 1 lettera a LSIn: entro tre mesi prima della scadenza del termine massimo di cui all’articolo 43 capoverso 1 LSIn;
-- b. se in occasione del controllo precedente è stata rilasciata una dichiarazione secondo l’articolo 39 capoverso 1 lettere b–d LSIn: entro tre mesi dopo la scadenza del termine minimo di cui all’articolo 43 capoverso 1 LSIn.
+- a. nel caso di un controllo di sicurezza di base: entro tre mesi prima della scadenza del termine massimo di 10 anni;
+- b. nel caso di un controllo di sicurezza ampliato: entro tre mesi prima della scadenza del termine massimo di 5 anni.[^40]
+
+<sup>1bis</sup>
+
+Se è stata rilasciata una dichiarazione secondo l’articolo 39 capoverso 1 lettere b–d LSIn, occorre avviare la ripetizione ordinaria del controllo entro i termini seguenti:
+
+- a. nel caso di un controllo di sicurezza di base: entro tre mesi dopo la scadenza del termine minimo di 5 anni;
+- b. nel caso di un controllo di sicurezza ampliato: entro tre mesi dopo la scadenza del termine minimo di 3 anni.[^41]
 
 <sup>2</sup> Sono fatte salve altre scadenze in virtù di un trattato internazionale.
 
@@ -487,7 +493,7 @@ Il DDPS e la Cancelleria federale provvedono affinché un servizio indipendente 
 
 ###### Art. 33 Gestione elettronica degli affari (art. 48 lett. a LSIn)
 
-<sup>1</sup> Le relazioni d’affari tra la persona da controllare, le autorità, i terzi e gli organi giudiziari avvengono per via elettronica.
+<sup>1</sup> Le relazioni d’affari tra la persona da controllare, le autorità, i terzi e gli organi giudiziari avvengono, per quanto possibile, per via elettronica.[^42]
 
 <sup>2</sup> Le persone che non sono impiegate presso la Confederazione possono chiedere che le relazioni d’affari con loro avvengano in forma cartacea.
 
@@ -501,7 +507,7 @@ Il DDPS e la Cancelleria federale provvedono affinché un servizio indipendente 
 
 <sup>3</sup> Per i CSP ai sensi della LSIn e per le verifiche dell’affidabilità secondo l’articolo 20*b*LPers non sono riscossi emolumenti.
 
-<sup>4</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^22] sugli emolumenti (OgeEm).
+<sup>4</sup> Per il resto si applica l’ordinanza generale dell’8 settembre 2004[^43] sugli emolumenti (OgeEm).
 
 ###### Art. 35 Prestazioni dei servizi specializzati CSP a favore dei Cantoni (art. 86 cpv. 4 LSIn)
 
@@ -521,7 +527,7 @@ L’accordo sulle prestazioni di cui al capoverso 1 lettera c disciplina in part
 - b. i servizi promotori e decisori presso il Cantone;
 - c. il finanziamento delle prestazioni, comprese le modalità.
 
-<sup>3</sup> L’ammontare degli emolumenti è calcolato in funzione del tempo impiegato. Si applica una tariffa oraria di 100–400 franchi. La tariffa dipende in particolare dall’urgenza dell’affare e dal livello di funzione del personale che esegue il lavoro. Per il resto si applica l’OgeEm[^23].
+<sup>3</sup> L’ammontare degli emolumenti è calcolato in funzione del tempo impiegato. Si applica una tariffa oraria di 100–400 franchi. La tariffa dipende in particolare dall’urgenza dell’affare e dal livello di funzione del personale che esegue il lavoro. Per il resto si applica l’OgeEm[^44].
 
 # Sezione 9: Disposizioni finali
 
@@ -1008,52 +1014,73 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 4 marzo 2011[^24] sui controlli di sicurezza relativi alle persone;
-- 2. l’ordinanza della Cancelleria federale del 30 novembre 2011[^25] sui controlli di sicurezza relativi alle persone;
-- 3. l’ordinanza del DEFR del 2 novembre 2011[^26] sui controlli di sicurezza relativi alle persone;
-- 4. l’ordinanza del DDPS del 12 marzo 2012[^27] sui controlli di sicurezza relativi alle persone;
-- 5. l’ordinanza del DFAE del 14 agosto 2012[^28] sui controlli di sicurezza relativi alle persone;
-- 6. l’ordinanza del DATEC del 15 febbraio 2013[^29] sui controlli di sicurezza relativi alle persone;
-- 7. l’ordinanza del DFGP del 26 giugno 2013[^30] sui controlli di sicurezza relativi alle persone;
-- 8. l’ordinanza del DFI del 12 agosto 2013[^31] sui controlli di sicurezza relativi alle persone;
-- 9. l’ordinanza del 9 giugno 2006[^32]<sup></sup>sui controlli di sicurezza relativi alle persone nell’ambito degli impianti nucleari.
+- 1. l’ordinanza del 4 marzo 2011[^45] sui controlli di sicurezza relativi alle persone;
+- 2. l’ordinanza della Cancelleria federale del 30 novembre 2011[^46] sui controlli di sicurezza relativi alle persone;
+- 3. l’ordinanza del DEFR del 2 novembre 2011[^47] sui controlli di sicurezza relativi alle persone;
+- 4. l’ordinanza del DDPS del 12 marzo 2012[^48] sui controlli di sicurezza relativi alle persone;
+- 5. l’ordinanza del DFAE del 14 agosto 2012[^49] sui controlli di sicurezza relativi alle persone;
+- 6. l’ordinanza del DATEC del 15 febbraio 2013[^50] sui controlli di sicurezza relativi alle persone;
+- 7. l’ordinanza del DFGP del 26 giugno 2013[^51] sui controlli di sicurezza relativi alle persone;
+- 8. l’ordinanza del DFI del 12 agosto 2013[^52] sui controlli di sicurezza relativi alle persone;
+- 9. l’ordinanza del 9 giugno 2006[^53]<sup></sup>sui controlli di sicurezza relativi alle persone nell’ambito degli impianti nucleari.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^33]
+...[^54]
 
 [^1]: RS 128
 [^2]: RS 142.20
 [^3]: RS 142.31
 [^4]: RS 143.1
 [^5]: RS 172.220.1
-[^6]: RS 510.10
+[^6]: RS 510.10F
 [^7]: RS 732.1
 [^8]: RS 734.7
 [^9]: RS 172.010.1
 [^10]: RS 172.010
 [^11]: RS 128.1
-[^12]: SR 172.010
-[^13]: RS 170.512
-[^14]: RS 128.1
-[^15]: RS 510.518.1
-[^16]: RS 121
-[^17]: RS 172.220.111.3
-[^18]: RS 732.112.2
-[^19]: RS 172.220.111.3
-[^20]: RS 172.220.111.3
-[^21]: RS 121
-[^22]: RS 172.041.1
-[^23]: RS 172.041.1
-[^24]: [RU 2011 1031, 5903 n. III 1; 2012 1153, 3631 n. I 1, 3765, 5527 art. 15 n. 1, 6669 art. 25 n. 1; 2013 3041 n. I 1; 2014 4567 n. II; 2016 1785 all. n. 1; 2017 4151 all. 4 n. II 1, 4231 all. n. 1; 2020 5893 all. n. 1; 2021 589; 2022 568 all. 2 n. II 1, 698 all. 10 n. II 1; 2023 133 all. n. 1]
-[^25]: [RU 2011 6077; 2022 118]
-[^26]: [RU 2011 4999; 2013 1335]
-[^27]: [RU 2012 1161, 1597]
-[^28]: [RU 2012 4241]
-[^29]: [RU 2013 765]
-[^30]: [RU 2013 2633]
-[^31]: [RU 2013 2675]
-[^32]: [RU 2006 2481; 2008 5747 all. n. 16; 2011 1031 all. 3 n. 6]]
-[^33]: Le mod. possono essere consultate alla RU 2023 736.
+[^12]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^13]: SR 172.010
+[^14]: RS 170.512
+[^15]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^16]: Introdotto dalla cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^17]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^18]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^19]: RS 172.056.15
+[^20]: RS 128.1
+[^21]: RS 510.518.1
+[^22]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^23]: RS 121
+[^24]: RS 172.220.111.3
+[^25]: RS 732.112.2
+[^26]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^27]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^28]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^29]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^30]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^31]: RS 172.021
+[^32]: Introdotto dalla cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^33]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^34]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^35]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^36]: RS 121
+[^37]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^38]: Abrogata dalla cifra I dell’O del 14 mar. 2025, con effetto dal 15 apr. 2025 (RU 2025 195).
+[^39]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^40]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^41]: Introdotto dalla cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^42]: Nuovo testo giusta la cifra I dell’O del 14 mar. 2025, in vigore dal 15 apr. 2025 (RU 2025 195).
+[^43]: RS 172.041.1
+[^44]: RS 172.041.1
+[^45]: [RU 2011 1031, 5903 cifra III 1; 2012 1153, 3631 cifra I 1, 3765, 5527 art. 15 n. 1, 6669 art. 25 n. 1; 2013 3041 cifra I 1; 2014 4567 cifra II; 2016 1785 all. n. 1; 2017 4151 all. 4 cifra II 1, 4231 all. n. 1; 2020 5893 all. n. 1; 2021 589; 2022 568 all. 2 cifra II 1, 698 all. 10 cifra II 1; 2023 133 all. n. 1]
+[^46]: [RU 2011 6077; 2022 118]
+[^47]: [RU 2011 4999; 2013 1335]
+[^48]: [RU 2012 1161, 1597]
+[^49]: [RU 2012 4241]
+[^50]: [RU 2013 765]
+[^51]: [RU 2013 2633]
+[^52]: [RU 2013 2675]
+[^53]: [RU 2006 2481; 2008 5747 all. n. 16; 2011 1031 all. 3 n. 6]]
+[^54]: Le mod. possono essere consultate alla RU 2023 736.
