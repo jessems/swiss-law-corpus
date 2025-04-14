@@ -4,8 +4,8 @@ sr: "0.831.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/333"
 title: "Accordo del 19 dicembre 2006 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo all'assunzione dei compiti del fondo di garanzia del Liechtenstein (con all.)"
 lang: "it"
-version: "2008-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/333/20080424/it/xml/fedlex-data-admin-ch-eli-cc-2007-333-20080424-it-xml-2.xml"
+version: "2025-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/333/20250415/it/xml/fedlex-data-admin-ch-eli-cc-2007-333-20250415-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **2007** 2395, FF **2007** 2215
 
-*Traduzione*[^1]
+*Traduzione*
 
 Accordo <br>tra il Consiglio federale svizzero e il Governo <br>del Principato del Liechtenstein relativo all’assunzione <br>dei compiti del fondo di garanzia del Liechtenstein
 
-Concluso il 19 dicembre 2006<br>Approvato dall’Assemblea federale il 21 dicembre 2007[^2]<br>Applicato provvisoriamente dal 1° gennaio 2007<br>Entrato in vigore il 24 aprile 2008[^3]
+Concluso il 19 dicembre 2006<br>Approvato dall’Assemblea federale il 21 dicembre 2007[^1]<br>Applicato provvisoriamente dal 1° gennaio 2007<br>Entrato in vigore il 24 aprile 2008[^2]
 
-(Stato 24 aprile 2008)
+(Stato 15 aprile 2025)
 
 Il Consiglio federale svizzero<br>e<br>il Governo del Principato del Liechtenstein,
 
 memori della lunga tradizione di amicizia tra la Svizzera e il Principato del Liechtenstein,
 
-memori delle strette relazioni convenzionali nell’ambito della sicurezza sociale, in particolare mediante la Convenzione dell’8 marzo 1989[^4] di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale) e il relativo Accordo amministrativo del 16 marzo 1990[^5], il Primo Accordo aggiuntivo del 9 febbraio 1996[^6] e il Secondo Accordo aggiuntivo del 29 novembre 2000[^7], nonché la Convenzione del 9 dicembre 1977[^8] tra la Confederazione Svizzera, la Repubblica federale di Germania, il Principato del Liechtenstein e la Repubblica d’Austria sulla sicurezza sociale,
+memori delle strette relazioni convenzionali nell’ambito della sicurezza sociale, in particolare mediante la Convenzione dell’8 marzo 1989[^3] di sicurezza sociale tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale) e il relativo Accordo amministrativo del 16 marzo 1990[^4], il Primo Accordo aggiuntivo del 9 febbraio 1996[^5] e il Secondo Accordo aggiuntivo del 29 novembre 2000[^6], nonché la Convenzione del 9 dicembre 1977[^7] tra la Confederazione Svizzera, la Repubblica federale di Germania, il Principato del Liechtenstein e la Repubblica d’Austria sulla sicurezza sociale,
 
 considerata l’attuale equivalenza delle disposizioni legali sulla previdenza professionale in generale e sulla costituzione e i compiti di un fondo di garanzia in Svizzera e nel Principato del Liechtenstein in particolare,
 
@@ -53,7 +53,7 @@ La fondazione Fondo di garanzia LPP:
 - b) garantisce le prestazioni regolamentari più estese degli istituti di previdenza con sede nel Liechtenstein divenuti insolvibili, in quanto queste prestazioni si fondino su relazioni previdenziali per le quali è applicabile l’articolo 11 BPVG;
 - c) funge da Ufficio centrale del 2° pilastro per il coordinamento, la trasmissione e la conservazione dei dati relativi a conti o polizze di libero passaggio che non sono ancora stati fatti valere.
 
-<sup>(2)</sup> La garanzia di cui al capoverso 1 lettera b copre al massimo le prestazioni calcolate sulla base del salario determinante secondo l’articolo 6 capoverso 2 BPVG, con un limite superiore pari a una volta e mezza l’importo limite superiore secondo l’articolo 6 capoverso 3 secondo periodo BPVG. La garanzia non copre tuttavia in alcun caso prestazioni superiori a quelle previste dall’articolo 56 capoverso 2 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)[^9].
+<sup>(2)</sup> La garanzia di cui al capoverso 1 lettera b copre al massimo le prestazioni calcolate sulla base del salario determinante secondo l’articolo 6 capoverso 2 BPVG, con un limite superiore pari a una volta e mezza l’importo limite superiore secondo l’articolo 6 capoverso 3 secondo periodo BPVG. La garanzia non copre tuttavia in alcun caso prestazioni superiori a quelle previste dall’articolo 56 capoverso 2 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)[^8].
 
 <sup>(3)</sup> Nell’adempimento dei propri compiti, la fondazione Fondo di garanzia LPP parifica gli istituti di previdenza del Liechtenstein nonché i datori di lavoro e gli assicurati ad essi affiliati agli istituti di previdenza svizzeri. La fondazione Fondo di garanzia LPP svolge tali compiti in conformità al diritto svizzero.
 
@@ -114,25 +114,14 @@ Fatto a Berna, il 19 dicembre 2006, in due esemplari originali in lingua tedesca
 
 Allegato
 
-# Accordo tra il Consiglio federale svizzero e il Governo <br>del Principato del Liechtenstein relativo all’assunzione <br>dei compiti del fondo di garanzia del Liechtenstein
+| Allegato | – Elenco del diritto svizzero applicabile nel Principato del Liechtenstein |
+|---|---|
 
-| n. RS | Legge/ordinanza | RU |
-|---|---|---|
-| 173.110 | Legge sul Tribunale federale (LTF) | *2006* 1205 |
-| 173.32 | Legge sul Tribunale amministrativo federale (LTAF) | *2006* 2197 |
-| 173.72 | Ordinanza sull’entrata in vigore della legge sul Tribunale federale e della legge sul Tribunale <br>amministrativo federale nonché sull’entrata in vigore integrale della legge federale sulle sedi del Tribunale penale federale e del Tribunale<br>amministrativo federale | *2006* 1069 |
-| 831.40 | Legge federale sulla previdenza professionale <br>per la vecchiaia, i superstiti e l’invalidità (LPP) Sono applicabili: art. 8 cpv. 1, art. 41 cpv. 3–8, <br>art. 52 cpv. 1 e 2, art. 56 cpv. 1 lett. b, c, f, <br>cpv. 2–6, art. 56*a*, art. 57, art. 59, art. 65*d* cpv. 1, art. 73 cpv. 1 lett. d e cpv. 2, art. 76 commi 1 e 2, <br>5 e 6, art. 77 | *1983* 797<br>*1996* 3067 3070<br>*1998* 1573<br>*1999* 1384 1387<br>*2004* 1677 1700 4635 4638 |
-| 831.42 | Legge federale sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (Legge sul libero passaggio, LFLP) Sono applicabili gli art. 24*a*–24*f* | *1999* 1384 1387 |
-| 831.425 | Ordinanza sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità (Ordinanza sul libero passaggio, OLP) Sono applicabili gli art. 19*a*–19*f* | *1999* 1773 |
-| 831.432.1 | Ordinanza sul Fondo di garanzia LPP (OFG) Sono applicabili: art. 1–14, art. 16, art. 18–20, <br>art. 24–26*a* | *1998* 1662<br>*1999* 1773<br>*2004* 4279 4653 |
-| 831.441.1 | Ordinanza sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP 2) È applicabile l’art. 5 | *2006* 4159 |
-
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RU 2008 3207
-[^3]: RU 2008 3209
-[^4]: RS 0.831.109.514.1
-[^5]: RS 0.831.109.514.12
-[^6]: RS 0.831.109.514.11
-[^7]: RS 0.831.109.514.13
-[^8]: RS 0.831.109.136.2
-[^9]: RS 831.40
+[^1]: RU 2008 3207
+[^2]: RU 2008 3209
+[^3]: RS 0.831.109.514.1
+[^4]: RS 0.831.109.514.12
+[^5]: RS 0.831.109.514.11
+[^6]: RS 0.831.109.514.13
+[^7]: RS 0.831.109.136.2
+[^8]: RS 831.40
