@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.120"
 title: "Reglement zur Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2023-05-08"
-source: "https://www.lexfind.ch/tolv/260114/de"
+version: "2025-04-15"
+source: "https://www.lexfind.ch/tolv/260278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4213"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement zur Dienstordnung der Volkswirtschafts- und
 Gesundheitsdirektion (RDO VGD)
-Vom 1. März 2019 (Stand 8. Mai 2023)
+Vom 1. März 2019 (Stand 15. April 2025)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 3 Abs. 4, § 4 Abs. 3, § 6 Abs. 3, § 7 Abs. 3 und § 8 Abs. 4 der
 Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion vom 26. Juni 20181),
@@ -527,6 +527,26 @@ eingefügt
 
 GS 2023.030
 
+02.04.2025
+
+15.04.2025
+
+Anhang Ig
+
+Inhalt geändert
+
+2026.022
+
+02.04.2025
+
+15.04.2025
+
+Anhang Ih
+
+Inhalt geändert
+
+2026.022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.021
@@ -775,6 +795,26 @@ Anhang I
 Inhalt geändert
 
 GS 2021.016
+
+Anhang Ig
+
+02.04.2025
+
+15.04.2025
+
+Inhalt geändert
+
+2026.022
+
+Anhang Ih
+
+02.04.2025
+
+15.04.2025
+
+Inhalt geändert
+
+2026.022
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1367,276 +1407,221 @@ Entscheide mit Rechtsmittel werden als Verfügung nur auf Verlangen des Empfäng
 
 3
 
-
-Erstellt:
-04.09.2018 Bd
+ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019, Stand: 15.04.2025
+Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen: Lebensmittelsicherheit und Umweltanalytik
+Der Kantonschemiker, die Kantonschemikerin kann zusammen mit der Stellvertretung alle Dokumente unterschreiben.
+Dokumentenart
 
-T-10-V01
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
-Freigabe:
-06.09.2018 Bd
-
-QS-Manager:
-
-25.03.26
-
-Seite:
-1 von 4
-
-Anhang I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019, Stand: 01.05.2020
-Lebensmittelsicherheit & Umweltanalytik
+Unterschrift
 
 1. Unterschrift
 
 2. Unterschrift
 
-Inspektoren / Kontrolleurinnen / Kontrolleure
-Inspektoren / Kontrolleurinnen / Kontrolleure
-Inspektoren
+Strafanzeige
 
-Inspektoren
+doppel
+
+Res L
+
 KC
 
-Inspektoren / Kontrolleurinnen / Kontrolleure
-Inspektoren
-Inspektoren
-Inspektoren / Kontrolleurinnen / Kontrolleure
+Einspracheentscheid
 
-Inspektoren
-KC
-Inspektoren
+doppel
 
-Leiter/in Mikrobiologie
-Leiter/in Mikrobiologie
-Leiter/in Mikrobiologie
-Leiter/in Mikrobiologie
-
-Inspektoren (Kontrolleure)
 KC
 
-Leiter/in Chemie
-Leiter/in Chemie
-Leiter/in Chemie
-Leiter/in Chemie
+Visum: L FB LmA, L Insp
 
-KC (LMI)
-KC (LMI)
-KC
+Untersuchungsbericht
 
-Leiter/in UAN
+doppel
 
--
+L FB LmA / ResL / LMI / TWI
 
-Grundsätzlich gilt, dass „schwerwiegende“ Fälle (siehe Vorlage Übersicht schwer.dot) und Strafanzeigen vor dem Versand der Amtsleitung vorzulegen (Ausnahmen: Berichte vor Ort, dringende Fälle in Abwesenheit der Amtsleitung) sind.
-Die Funktionen, die in Klammern genannt werden, unterzeichnen nur in Abwesenheit der erstgenannten Funktion.
-Die Kantonschemikerin/ der Kantonschemiker und die stellvertretende Kantonschemikerin / der stellvertretende Kantonschemiker können alle
-Berichte unterschreiben.
-Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Trink- , Badewasser:
-Untersuchungsberichte, Inspektionsberichte vor Ort
-Verfügungen
-Strafanzeigen
-Lebensmittelinspektionen:
-Inspektionsberichte mit Massnahmen vor Ort
-Verfügungen
-Strafanzeigen
-Deklarationen
-Mikrobiologie:
-Befund in Ordnung
-Befund nicht in Ordnung, Kostenverfügung
-Befund nicht in Ordnung, Verfügung
-Strafanzeigen
-Chemie:
-Befund in Ordnung
-Befund nicht in Ordnung, Kostenverfügung
-Befund nicht in Ordnung, Verfügung
-Strafanzeigen
-Umweltanalytik:
-Prüfberichte
+L FB LmA / ResL / LMI / TWI
 
-
+Inspektionsbericht (im ALV)
 
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
+doppel
 
-Erstellt:
-04.09.2018 Bd
+LMI / TWI / LMK
 
-Freigabe:
-06.09.2018 Bd
+L Insp
 
-Weitere Dokumente
-Zertifikate vom Betrieb nachgefragt
+Inspektionsbericht (vor Ort)
+
+einfach
+
+LMI / LMK
+
+---
+
+Mitteilung
+
+einfach
+
+L FB LmA / ResL / TWI
+
+---
+
+Prüfbericht
+
+einfach
+
+Visum: Prüfleiter
+
+---
+
 Verträge
-Ausgabenbefugnis
+
+doppel
+
+KC
+
+KC-Stv / L FB LmA / ResL /
+LMI
+
+Zertifikate
+
+einfach
+
+KC / KC-Stv / LMI
+
+---
+
 Weitere Korrespondenz
 
+einfach
+
+Fachl. Zuständigkeit
+
+---
+
+Abkürzung Funktionen:
 KC = Kantonschemiker/in
+L Insp = Leiter/in Inspektorat
 
-Stv. = Stellvertreter
-
-QS-Manager:
-
-T-10-V01
-25.03.26
-
-Seite:
-2 von 4
-
-KC (KC-Stv, LMI)
-KC
-KC-Stv (Abt. leiter, Ressortleiter)
-Geregelt gemäss Finanzkompetenz für Ausgaben
-Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung
+Stv = Stellvertreter/in
 LMI = Lebensmittelinspektor/in
 
-
+ResL = Ressortleiter/in
+LMK = Lebensmittelkontrolleur/in
 
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
+L FB LmA = Leiter/in Lm-Analytik
+TWI = Trinkwasserinspektor/in
 
-Erstellt:
-04.09.2018 Bd
+Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen: Veterinärwesen
+Die Kantonstierärztin, der Kantonstierarzt kann zusammen mit der Stellvertretung alle untenstehenden Dokumente unterschreiben.
+Dokumentenart
 
-Freigabe:
-06.09.2018 Bd
-
-Veterinärwesen
-
-QS-Manager:
+Unterschrift
 
 1. Unterschrift
 
-Kontrollberichte Korrespondenz postalisch (inkl. Ermahnungen in Kombination mit Kontrollberichten)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
-Fleischkontrollentscheide (STU/FU)
-Fleischkontrollentscheide nach Einsprache
-Entscheid Notschlachtungsbeiträge
-Exportzeugnis (Traces)
-Bienenwesen
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Zeugnisse
-Tierschutz/Primärproduktion
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Kontrollberichte Korrespondenz (inkl. Ermahnungen)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
-
-25.03.26
-
-Seite:
-3 von 4
-
 2. Unterschrift
 
-Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Allgemein
-Interne Weisungen Vet Wesen
-Beantwortung von Anfragen
-Verfügungen von Massnahmen
-Korrespondenz mit Stawa, Gerichten, anderen Behörden (inkl. Strafanzeigen, Stellungnahmen)
-Bewilligungen
-Tiergesundheit
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
+Strafanzeige
 
-T-10-V01
+doppel
+
+Res L
 
 KT
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
 
-KT-Stv.
-KT
-KT
+Stellungnahmen im Beschwerdeverfahren, Stellungnahmen an Stawa
 
-Sachbearbeiter/in
-
-Vorgesetzte/r
-
-Sachbearbeiter/in (Gegenzeichnung Kontrollierte/r)
-Sachbearbeiter/in
-
--
-
-Sachbearbeiter/in
-Sachbearbeiter/in
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-
-Vorgesetzte/r
-Vorgesetzte/r
-Vorgesetzte/r
-Vorgesetzte/r
--
-
-Bieneninspektor
-Bieneninspektor
-
--
-
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-
-Vorgesetzte/r
-Vorgesetzte/r
-Vorgesetzte/r
-
-Vorgesetzte/r
-
-
-
-Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
-
-Erstellt:
-04.09.2018 Bd
-
-Freigabe:
-06.09.2018 Bd
-
-Medizinalwesen
-Apothekenbewilligungen
-Praxisinhaberbewilligungen
-Assistentenbewilligungen
-Weitere Dokumente
-Veterinary Certificates (Pharma Exportzertifikate)
-Vereinbarungen/Verträge
-Ausgabenbefugnis
-Weitere Korrespondenz
-KT = Kantonstierärztin/Kantonstierarzt
-
-Sachbearbeiter/in
-Sachbearbeiter/in
-Sachbearbeiter/in
-
-QS-Manager:
-
-T-10-V01
-25.03.26
-
-Seite:
-4 von 4
+doppel
 
 KT
-KT
-KT
 
-KT
-KT
-Amtsleiter/in
-Geregelt gemäss Finanzkompetenz für Ausgaben
-Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung
+Visum: Res L
 
-Stv. = Stellvertreter
+Kontrollbericht (im ALV)
+
+doppel
+
+SB, Res L
+
+KT, Res L
+
+Kontrollberichte (vor Ort)
+
+einfach
+
+SB
+
+---
+
+Rechtliches Gehör
+
+doppel
+
+SB
+
+ResL, KT
+
+Verfügungen inkl. Bewilligungen
+
+doppel
+
+SB
+
+ResL, KT
+
+Fleischkontrollentscheide (STU/FU)
+
+einfach
+
+ATA
+
+---
+
+Entscheid Notschlachtbeiträge
+
+doppel
+
+ATA
+
+ResL, KT
+
+Verträge
+
+doppel
+
+AL, KT
+
+KT, ResL
+
+Zertifikate (inkl. TRACES)
+
+einfach
+
+KT / KT-Stv / ATA
+
+---
+
+Abkürzung Funktionen:
+AL = Amtsleiter/in
+SB = Sachbearbeiter/in
+Stv = Stellvertreter/in
+
+KT = Kantonstierarzt/Kantonstierärztin
+ATA = Amtlicher Tierarzt/Tierärztin
+
+ResL = Ressortleiter/in
+Stawa = Staatsanwaltschaft
 
 Amt für Gesundheit
-Anhang I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019, Stand: 01.03.2019
-Erstunterschrift 1
+ANHANG I zum Reglement zur Dienstordnung der VGD (RDO VGD, SGS 143.120) vom 01.03.2019, Stand: 15.04.2025
+Erstunterschrift1
+
+Zweitunterschrift1
+
+Nummernkreis (Ziffern pro
+Jahr fortlaufend) 1
+
 Im Fachbereich Medizinische Dienste (ärztlich)
 
 Kantonsärztin /
@@ -1678,22 +1663,61 @@ Kantonsarzt
 DZiffer(n)JahrJahr
 (z.B.: D20419)
 
+In folgenden Bereichen delegieren die Dienststellenleiterinnen und Dienststellenleiter die Unterschriftenberechtigung gemäss § 4 Abs. 3 des Reglements zur
+Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion (SGS 143.120) an die Leitung des Dienstleistungszentrums Bewilligungen:
+Erstunterschrift 2
+Im Fachbereich Medizinische Dienste (kantonsärztlich):
+- Sämtliche Bewilligungsarten und Dienstleistungsmeldungen für Ärztinnen
+und Ärzte sowie für Chiropraktorinnen und Chiropraktoren
+- Sämtliche Bewilligungsarten und Dienstleistungsmeldungen gemäss Bundesgesetz über die Gesundheitsberufe (GesBG; SR 811.21), das Bundesgesetz über die Psychologieberufe (PsyG; SR 935.81) und das Gesundheitsgesetz des Kantons Basel-Landschaft (GesG; SGS 901)
+- Betriebsbewilligungen für ambulante ärztliche Einrichtungen und Organisationen der Gesundheitsberufe
+1
+2
+
+Leitung Dienstleistungszentrum Bewilligungen
+
+Zweitunterschrift
+-
+
+Keine Verfügungsnummern
+
+Die jeweiligen Erstunterzeichnenden sind verantwortlich für die korrekte „Buchhaltung“ der Verfügungsnummern und Ablage der Verfügungen.
+Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt die zuständige Abteilungsleitung des jeweiligen Fachbereichs.
+
+- Betriebsbewilligungen für Alters- und Pflegeheime sowie Organisationen
+der Krankenpflege und Hilfe zu Hause (Spitex)
+- Zulassung zur Abrechnung zulasten der obligatorischen Krankenpflegeversicherung (OKP) gemäss den Bestimmungen des Bundesgesetzes
+über die Krankenversicherung (KVG; SR 832.10) und die Verordnung
+über die Krankenversicherung (KVV; SR 832.102)
+Im Fachbereich Medizinische Dienste (zahnärztlich)
+- Sämtliche Bewilligungsarten und Dienstleistungsmeldungen für Zahnärztinnen und Zahnärzte
+- Betriebsbewilligungen für zahnärztliche Einrichtungen
+Im Fachbereich Heilmittel
+- Berufsausübungsbewilligungen für Apothekerinnen und Apotheker
+- Berufsausübungsbewilligungen für Drogistinnen und Drogisten
+- Zulassung zur Abrechnung zulasten der obligatorischen Krankenpflegeversicherung (OKP) für Apothekerinnen und Apotheker
+- Bewilligungen zur Selbstdispensation von Ärztinnen und Ärzten
+
+Verträge
+
+Leitung Dienstleistungszentrum Bewilligungen
+
+-
+
+Keine Verfügungsnummern
+
+Leitung Dienstleistungszentrum Bewilligungen
+
+-
+
+Keine Verfügungsnummern
+
 Erstunterschrift1
 
 Zweitunterschrift1
 
 Dienststellenleiter/in
 
-Fachlich zuständige
-Mitarbeiterin / Fachlich
-zuständiger Mitarbeiter
-
-Verträge
-
-1
-
-Zweitunterschrift1
-
-Bei Abwesenheit der /des Benannten von > 3 aufeinanderfolgenden Tagen unterschreibt der / die Stellvertreter/in
+Fachlich zuständige Mitarbeiterin / Fachlich zuständiger Mitarbeiter
 
 -
