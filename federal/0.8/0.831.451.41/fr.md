@@ -4,8 +4,8 @@ sr: "0.831.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/333"
 title: "Accord du 19 décembre 2006 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant la prise en charge des tâches du fonds de garantie liechtensteinois (avec annexe)"
 lang: "fr"
-version: "2008-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/333/20080424/fr/xml/fedlex-data-admin-ch-eli-cc-2007-333-20080424-fr-xml-2.xml"
+version: "2025-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/333/20250415/fr/xml/fedlex-data-admin-ch-eli-cc-2007-333-20250415-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RO **2007**2395; FF **2007** 2277
 
-*Traduction*[^1]
+*Traduction*
 
 Accord <br>entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant la prise en charge des tâches du fonds de garantie liechtensteinois
 
-Conclu le 19 décembre 2006<br>Approuvé par l’Assemblée fédérale le 21 décembre 2007[^2]<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2007<br>Entré en vigueur le 24 avril 2008[^3]
+Conclu le 19 décembre 2006<br>Approuvé par l’Assemblée fédérale le 21 décembre 2007[^1]<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2007<br>Entré en vigueur le 24 avril 2008[^2]
 
-(Etat le 24 avril 2008)
+(État le 15 avril 2025)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la Principauté de Liechtenstein,
 
 considérant la longue relation d’amitié liant la Suisse et la Principauté de Liechtenstein,
 
-considérant les liens étroits qu’entretiennent les deux Etats dans le domaine de la sécurité sociale, par le biais notamment de la convention de sécurité sociale du 8 mars 1989[^4] entre la Confédération suisse et la Principauté de Liechtenstein (avec protocole final) et l’arrangement administratif y relatif du 16 mars 1990[^5], la première convention complémentaire du 9 février 1996[^6], la deuxième convention complémentaire du 29 novembre 2000[^7] ainsi que la convention du 9 décembre 1977[^8] concernant la sécurité sociale entre la République fédérale d’Allemagne, la Principauté de Liechtenstein, la République d’Autriche et la Confédération Suisse,
+considérant les liens étroits qu’entretiennent les deux Etats dans le domaine de la sécurité sociale, par le biais notamment de la convention de sécurité sociale du 8 mars 1989[^3] entre la Confédération suisse et la Principauté de Liechtenstein (avec protocole final) et l’arrangement administratif y relatif du 16 mars 1990[^4], la première convention complémentaire du 9 février 1996[^5], la deuxième convention complémentaire du 29 novembre 2000[^6] ainsi que la convention du 9 décembre 1977[^7] concernant la sécurité sociale entre la République fédérale d’Allemagne, la Principauté de Liechtenstein, la République d’Autriche et la Confédération Suisse,
 
 eu égard à la similitude des dispositions légales suisses et liechtensteinoises sur la prévoyance professionnelle en général ainsi que sur la création et les tâches d’un fonds de garantie en Suisse et au Liechtenstein en particulier,
 
@@ -53,7 +53,7 @@ Le fonds de garantie assume les tâches suivantes:
 - b) il garantit les prestations réglementaires qui vont au-delà des prestations légales et qui sont dues par des institutions de prévoyance devenues insolvables et ayant leur siège au Liechtenstein, pour autant que ces prestations reposent sur des rapports de prévoyance auxquels l’art. 11 BPVG est applicable;
 - c) il fait office de Centrale du 2<sup>e</sup> pilier pour la coordination, la transmission et le stockage d’informations relatives aux comptes ou polices de libre passage qui n’ont pas encore fait l’objet d’une demande.
 
-<sup>(2)</sup> La garantie visée à l’al. 1, let. b, couvre au plus les prestations calculées sur la base d’un salaire déterminant au sens de l’art. 6, al. 2, BPVG, avec un maximum d’une fois et demie le montant-limite supérieur prévu à l’art. 6, al. 3, 2<sup>e</sup> phrase, BPVG. La garantie ne s’étend toutefois en aucun cas à des prestations dépassant la limite supérieure fixée à l’art. 56, al. 2, de la loi fédérale sur prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^9].
+<sup>(2)</sup> La garantie visée à l’al. 1, let. b, couvre au plus les prestations calculées sur la base d’un salaire déterminant au sens de l’art. 6, al. 2, BPVG, avec un maximum d’une fois et demie le montant-limite supérieur prévu à l’art. 6, al. 3, 2<sup>e</sup> phrase, BPVG. La garantie ne s’étend toutefois en aucun cas à des prestations dépassant la limite supérieure fixée à l’art. 56, al. 2, de la loi fédérale sur prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^8].
 
 <sup>(3)</sup> Dans l’exercice des tâches qu’il prend en charge, le fonds de garantie traite les institutions de prévoyance liechtensteinoises ainsi que les employeurs qui leur sont affiliés et les assurés de la même manière que les institutions de prévoyance suisses. Le fonds de garantie exerce ces tâches conformément au droit suisse.
 
@@ -114,25 +114,14 @@ Fait à Berne, le 19 décembre 2006, en deux exemplaires originaux en langue all
 
 Annexe
 
-# Accord entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant la prise en charge des obligations du fonds de garantie liechtensteinois
+| Annexe | – Liste du droit suisse applicable dans la Principauté de Liechtenstein |
+|---|---|
 
-| RS Nr. | Loi/ordonnance | RO |
-|---|---|---|
-| 173.110 | Loi sur le Tribunal fédéral (LTF) | *2006* 1205 |
-| 173.32 | Loi sur le Tribunal administratif fédéral (LTAF) | *2006* 2197 |
-| 173.72 | Ordonnance sur l’entrée en vigueur de la loi sur <br>le Tribunal fédéral et de la loi sur le Tribunal <br>administratif fédéral et sur l’entrée en vigueur intégrale de la loi fédérale sur le siège du Tribunal pénal fédéral et celui du Tribunal administratif fédéral | *2006* 1069 |
-| 831.40 | Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) Applicables: art. 8, al. 1, art. 41, al. 3 à 8, art. 52, <br>al. 1 et 2, art. 56, al. 1, let. b, c et f, al. 2 à 6, <br>art. 56*a*, art. 57, art. 59, art. 65*d*, al. 1, art. 73, al. 1, let. d et al. 2, art. 76, par. 1, 2, 5 et 6, art. 77 | *1983* 797<br>*1996* 3067 3070<br>*1998* 1573<br>*1999* 1384 1387<br>*2004* 1677 1700 4635 4638 |
-| 831.42 | Loi fédérale sur le libre passage dans la<br>prévoyance vieillesse, survivants et invalidité <br>(loi sur le libre passage, LFLP) Applicables: art. 24*a*à 24*f* | *1999* 1384 1387 |
-| 831.425 | Ordonnance sur le libre passage dans la<br>prévoyance vieillesse, survivants et invalidité <br>(ordonnance sur le libre passage, OLP) Applicables: art. 19*a* à 19*f* | *1999* 1773 |
-| 831.432.1 | Ordonnance sur le «fonds de garantie LPP» <br>(OFG) Applicables: art. 1 à 14, art. 16, art. 18 à 20, <br>art. 24 à 26*a* | *1998* 1662<br>*1999* 1773<br>*2004* 4279 4653 |
-| 831.441.1 | Ordonnance sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2) Applicable: art. 5 | *2006* 4159 |
-
-[^1]: Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: RO 2008 3207
-[^3]: RO 2008 3209
-[^4]: RS 0.831.109.514.1
-[^5]: RS 0.831.109.514.12
-[^6]: RS 0.831.109.514.11
-[^7]: RS 0.831.109.514.13
-[^8]: RS 0.831.109.136.2
-[^9]: RS 831.40
+[^1]: RO 2008 3207
+[^2]: RO 2008 3209
+[^3]: RS 0.831.109.514.1
+[^4]: RS 0.831.109.514.12
+[^5]: RS 0.831.109.514.11
+[^6]: RS 0.831.109.514.13
+[^7]: RS 0.831.109.136.2
+[^8]: RS 831.40

@@ -4,8 +4,8 @@ sr: "0.831.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/333"
 title: "Vereinbarung vom 19. Dezember 2006 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein betreffend die Wahrnehmung der Aufgaben des liechtensteinischen Sicherheitsfonds (mit Anlage)"
 lang: "de"
-version: "2008-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/333/20080424/de/xml/fedlex-data-admin-ch-eli-cc-2007-333-20080424-de-xml-2.xml"
+version: "2025-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/333/20250415/de/xml/fedlex-data-admin-ch-eli-cc-2007-333-20250415-de-xml.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,11 @@ AS **2007**2395; BBl **2007** 2425
 
 Vereinbarung<br>zwischen dem Schweizerischen Bundesrat und der Regierung <br>des Fürstentums Liechtenstein betreffend die Wahrnehmung <br>der Aufgaben des liechtensteinischen Sicherheitsfonds
 
-Abgeschlossen am 19. Dezember 2006<br>Provisorisch angewendet ab 1. Januar 2007<br>Von der Bundesversammlung genehmigt am 21. Dezember 2007[^1]<br>In Kraft getreten am 24. April 2008[^2]
+Abgeschlossen am 19. Dezember 2006 <br>Provisorisch angewendet ab 1. Januar 2007 <br>Von der Bundesversammlung genehmigt am 21. Dezember 2007[^1] <br>In Kraft getreten am 24. April 2008[^2]
 
-(Stand am 24. April 2008)
+(Stand am 15. April 2025)
 
-Der Schweizerische Bundesrat<br>und <br>die Regierung des Fürstentums Liechtenstein,
+Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
 eingedenk der althergebrachten Freundschaft zwischen der Schweiz und dem Fürstentum Liechtenstein,
 
@@ -114,18 +114,7 @@ Geschehen zu Bern, am 19. Dezember 2006, in zwei Urschriften in deutscher Sprach
 
 Anlage
 
-# Vereinbarung zwischen dem Schweizerischen Bundesrat <br>und der Regierung des Fürstentums Liechtenstein betreffend <br>die Wahrnehmung der Aufgaben des liechtensteinischen <br>Sicherheitsfonds
-
-| SR Nr. | Erlass | AS |
-|---|---|---|
-| 173.110 | Bundesgesetz über das Bundesgericht (BGG) | *2006* 1205 |
-| 173.32 | Bundesgesetz über das Bundesverwaltungsgericht (VGG) | *2006* 2197 |
-| 173.72 | Verordnung über die Inkraftsetzung des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes sowie über die vollständige Inkraftsetzung des Bundesgesetzes über den Sitz des Bundesstrafgerichts und des Bundesverwaltungsgerichts | *2006* 1069 |
-| 831.40 | Bundesgesetz über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG) anwendbar sind Art. 8 Abs. 1, Art. 41 Abs. 3–8,<br>Art. 52 Abs. 1 und 2, Art. 56 Abs. 1 Bst. b, c, f, <br>Abs. 2–6, Art. 56*a*, Art. 57, Art. 59, Art. 65*d* <br>Abs. 1, Art. 73 Abs. 1 Bst. d und Abs. 2, <br>Art. 76 Lemma 1 und 2 sowie 5 und 6, Art. 77 | *1983* 797<br>*1996* 3067 3070<br>*1998* 1573<br>*1999* 1384 1387<br>*2004* 1677 1700<br>4635 4638 |
-| 831.42 | Bundesgesetz über die Freizügigkeit in der<br>beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz, FZG) anwendbar sind Art. 24*a*–24*f* | *1999* 1384 1387 |
-| 831.425 | Verordnung über die Freizügigkeit in der<br>beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV) anwendbar sind Art. 19*a*–19*f* | *1999* 1773 |
-| 831.432.1 | Verordnung über den Sicherheitsfonds BVG anwendbar sind Art. 1–14, Art. 16, Art. 18–20, <br>Art. 24–26*a* | *1998* 1662<br>*1999* 1773<br>*2004* 4279 4653 |
-| 831.441.1 | Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) anwendbar ist Art. 5 | *2006* 4159 |
+# Liste des im Fürstentum Liechtenstein anwendbaren schweizerischen Rechts
 
 [^1]: AS 2008 3207
 [^2]: AS 2008 3209
