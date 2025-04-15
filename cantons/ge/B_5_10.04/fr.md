@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2025-02-28"
-source: "https://www.lexfind.ch/tolv/251235/fr"
+version: "2025-04-16"
+source: "https://www.lexfind.ch/tolv/251789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 février 2025
+Dernières modifications au 16 avril 2025
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -72,8 +72,8 @@ du 4 juin 1998,
 et, pour les disciplines enseignées dans les 2 degrés du secondaire :
 2° les dispositions concernant l'obtention du diplôme combiné (secondaire I et écoles de maturité) du
 règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et
-enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs
-cantonaux de l'instruction publique;(46)
+enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence des directrices et
+directeurs cantonaux de l'instruction publique;(66)
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
@@ -89,8 +89,8 @@ d'enseignement requis par :
 1° le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité,
 du 4 juin 1998, et
 2° le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et
-enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs
-cantonaux de l'instruction publique;
+enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence des directrices et
+directeurs cantonaux de l'instruction publique;(66)
 e) par des maîtresses et maîtres de métier titulaires d'un titre professionnel reconnu et d'un diplôme ou
 certificat pédagogique conforme à la législation fédérale sur la formation professionnelle;
 f) par des maîtresses et maîtres de formation professionnelle, titulaires d'un titre professionnel reconnu et
@@ -106,7 +106,7 @@ jeunesse(51) (ci-après : département) est l'autorité compétente pour la cat�
 responsabilité.
 2 La direction générale concernée est l'autorité compétente pour les autres catégories de personnel sous sa
 responsabilité. L'engagement et l'augmentation du taux d'activité peuvent être soumis à l'accord de la secrétaire
-générale ou du secrétaire général par la conseillère ou le conseiller d'Etat chargé du département. (43)
+générale ou du secrétaire général par la conseillère ou le conseiller d'Etat chargé du département.(43)
 3 Demeurent réservées :
 a) les compétences spécifiques prévues par le règlement;
 b) la décision de retrait du droit d'enseigner pour une durée limitée, conformément à l'article 12B de l'accord
@@ -151,23 +151,26 @@ Art. 7(32) Durée du travail et horaire réglementaire – Principes généraux
 par semaine.
 2 Cette durée normale de travail comprend, d'une part, un temps de travail avec les élèves et, d'autre part, un
 temps de travail hors présence des élèves.
-3 L'enseignement s'étend sur 38,5 semaines, pendant lesquelles, hors des activités décrites dans le cahier des
+3 L'organisation du travail et les exigences professionnelles sont fixées par le cahier des charges et par voie de
+directive.(66)
+4 L'enseignement s'étend sur 38,5 semaines, pendant lesquelles, hors des activités décrites dans le cahier des
 charges, les maîtresses et maîtres organisent librement leur travail. Demeurent réservées, les dispositions
-prévues à l'article 25, alinéa 3.
-4 Une fiche d'engagement annuel précise, pour l'année scolaire concernée, le taux d'activité de la maîtresse ou
+prévues à l'article 25, alinéa 3.(66)
+5 Une fiche d'engagement annuel précise, pour l'année scolaire concernée, le taux d'activité de la maîtresse ou
 du maître, l'affectation et, le cas échéant, les périodes d'enseignement, les disciplines enseignées et les
-dégrèvements.
+dégrèvements.(66)
 Art. 7A(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 primaire
-1 Le temps de travail en présence des élèves est de 24 heures hebdomadaires pleines, pour un temps plein,
-durant les 38,5 semaines d'enseignement. Les heures de présence pour les postes à temps partiel sont
-proportionnelles à celles des postes à temps complet. Les temps d'accueil, les périodes d'enseignement et la
-surveillance des récréations sont compris dans ces 24 heures hebdomadaires.
-2 Le personnel enseignant ayant statut de fonctionnaire dans l'enseignement primaire peut bénéficier, dès l'âge
-de 57 ans, d'une décharge correspondant à une demi-journée de travail tous les 15 jours.(43)
-3 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître.
-4 Les modalités de cette décharge sont fixées d'entente avec la direction de l'enseignement primaire, en tenant
-compte des nécessités de l'enseignement.
+1 Le nombre de périodes d'enseignement hebdomadaire est de 28, pour un temps plein. Les périodes
+d'enseignement pour les postes à temps partiel sont proportionnelles à celles des postes à temps complet. (66)
+2 La durée d'une période d'enseignement correspond à 45 minutes en principe, en fonction des années de
+scolarité, de la durée variable des temps d'accueil et de la durée des récréations, dans le respect des
+1 800 heures de travail annuelles prévues à l'article 7, alinéa 1.(66)
+3 Le personnel enseignant ayant statut de fonctionnaire dans l'enseignement primaire peut bénéficier, dès l'âge
+de 57 ans, d'une décharge correspondant à une demi-journée de travail tous les 15 jours.(66)
+4 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître. (66)
+5 Les modalités de cette décharge sont fixées d'entente avec la direction de l'enseignement primaire, en tenant
+compte des nécessités de l'enseignement.(66)
 Art. 7B(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 secondaire I et II
 1 La charge de travail est fixée selon le système des postes lorsque la charge d'enseignement s'élève à 10
@@ -193,15 +196,14 @@ c) de 14 périodes pour le poste à 63% du temps plein;
 d) de 11 périodes pour le poste à 50% du temps plein.(45)
 6 La moyenne de carrière, calculée dès le premier engagement d'un poste et jusqu'à l'âge légal de la retraite,
 correspond aux moyennes suivantes pour les maîtresses et maîtres dès l'âge de 60 ans :
-a) de 21 périodes pour le poste complet;
-b) de 16,5 périodes pour le poste à 80% du temps plein;
-c) de 13,5 périodes pour le poste à 63% du temps plein;
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+a) de 21 périodes pour le poste complet;
+b) de 16,5 périodes pour le poste à 80% du temps plein;
+c) de 13,5 périodes pour le poste à 63% du temps plein;
 d) de 10,5 périodes pour le poste à 50% du temps plein.(45)
 7 Les postes sont calculés aux 100es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée
-
 comme suit :
 a) la fourchette d'un poste à temps partiel peut être dépassée d'une demi-période au maximum; au-delà de
 cette limite, le taux d'activité est augmenté;
@@ -210,19 +212,17 @@ est résorbé l'année suivante, sauf exception au-dessous de la moyenne du post
 8 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à
 temps complet est de 34 périodes. La gestion du poste s'effectue comme celle de maîtresse ou maître
 d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34. (45)
-9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue aux alinéas 5 et 6,
-est égale à zéro au minimum tous les 5 ans et au moment du départ à la retraite planifié. Dans tous les cas, la
-réserve individuelle de carrière ne peut être supérieure à 4 périodes.(45)
+9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière, prévue aux alinéas 5 et 6
+ne doit pas être supérieure à 4 périodes. Dans tous les cas, la réserve individuelle de carrière doit tendre vers
+zéro au moment du départ à la retraite planifié.(66)
 10 La durée d'une période d'enseignement correspond à 45 minutes. (45)
 Art. 7C(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 spécialisé
-1 Pour les classes spécialisées, le temps de travail en présence des élèves est de 24 heures hebdomadaires
-pleines, pour un temps plein, durant les 38,5 semaines d'enseignement. Les heures de présence pour les
-postes à temps partiel sont proportionnelles à celles des postes à temps complet. Les temps d'accueil, les
-périodes d'enseignement et la surveillance des récréations sont compris dans ces 24 heures hebdomadaires.
-2 Etant donné les spécificités de l'enseignement spécialisé dans les centres médico-pédagogiques, la durée de
-travail est définie en référence à l'alinéa 1 par une directive négociée entre les organisations représentatives
-du personnel et le département.
+1 Le nombre de périodes d'enseignement hebdomadaire est de 28, pour un temps plein. Les périodes
+d'enseignement pour les postes à temps partiel sont proportionnelles à celles des postes à temps complet.(66)
+2 La durée d'une période d'enseignement correspond à 45 minutes en principe, en fonction des années de
+scolarité, de la durée variable des temps d'accueil et de la durée des récréations, dans le respect des
+1 800 heures de travail annuelles prévues à l'article 7, alinéa 1.(66)
 3 Le personnel enseignant ayant statut de fonctionnaire peut bénéficier, dès l'âge de 57 ans, d'une décharge
 correspondant à une demi-journée de travail tous les 15 jours.(43)
 4 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître.
@@ -239,7 +239,7 @@ charges.
 heures l’horaire hebdomadaire réglementaire dans le cadre d’un poste complet.
 4 Les dérogations à ce principe doivent être soumises au département avec un exposé des motifs établi par la
 direction de l’école.
-5 La rétribution des heures supplémentaires est fixée par directive du département. (20)
+5 La rétribution des heures supplémentaires est fixée par directive du département.(20)
 Art. 10
 Incompatibilités
 1 Les membres du corps enseignant à charge complète ne peuvent exercer aucune activité rémunérée sans
@@ -248,19 +248,18 @@ autorisation.(11)
 l’intéressé ou qu'elle peut porter préjudice à l'accomplissement des devoirs de service ou de fonction. (11)
 3 Lorsqu'un membre du corps enseignant exerce également une autre activité au service de l'Etat, ou d'une
 institution qui en dépend, il en est tenu compte dans la fixation du traitement, après entente entre les
-départements, les institutions intéressées et la maîtresse ou le maître. (11)
+départements, les institutions intéressées et la maîtresse ou le maître.(11)
 4 Lorsqu’un membre du corps enseignant effectue des travaux pour le compte d’un tiers en utilisant des moyens
 mis à sa disposition par le département, il rembourse à l’Etat les frais entraînés pour l’école par ces travaux.
 Art. 11
 Personnel enseignant à temps partiel
 Les membres du corps enseignant occupés à temps partiel ne peuvent exercer une activité incompatible avec
 leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de service.
-Art. 12(35) Exercice d’un mandat électif
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+Art. 12(35) Exercice d’un mandat électif
 1 Les membres du corps enseignant ne peuvent exercer un mandat électif incompatible avec leur fonction ou
-
 qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail.
 L'absence doit être compensée. L'autorisation fixe les modalités de la compensation qui peut être de nature
@@ -317,7 +316,7 @@ Inventions
 ou un maître a réalisés ou auxquels il a participé en exécution d’un mandat prévu par son cahier des charges,
 appartiennent à l’Etat.
 2 Si l'invention a une réelle importance économique pour l'Etat, son auteur a droit à une récompense spéciale
-équitable fixée par la conseillère ou le conseiller d'Etat chargé du département.(11)
+équitable fixée par la conseillère ou le conseiller d'Etat chargé du département. (11)
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
@@ -353,7 +352,7 @@ l’exigent. Dans ce cas, elle ne peut être utilisée au désavantage du membre
 contenu essentiel se rapportant à l’affaire lui a été communiqué par écrit et qu’un délai suffisant lui a été fixé
 pour faire part de son point de vue.
 4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués. Demeurent réservés les délais de
-prescription plus courts en matière disciplinaire selon l'article 143, alinéa 7, de la loi sur l'instruction publique.(42)
+prescription plus courts en matière disciplinaire selon l'article 143, alinéa 7, de la loi sur l'instruction publique. (42)
 Art. 18
 Information syndicale
 1 Les affiches, tracts, ainsi que les convocations à des assemblées syndicales doivent être signés par les
@@ -420,9 +419,9 @@ peuvent être effectués.
 fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant un accès à la liste des
 appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés
 par le chef du département ou son secrétaire général. Ces mesures respectent, dans toute la mesure du
-possible, la sphère privée des membres du personnel concernés. (19)
+possible, la sphère privée des membres du personnel concernés.(19)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les
-membres du personnel et les mesures de contrôle y relatives.(19)
+membres du personnel et les mesures de contrôle y relatives. (19)
 Art. 22
 Absences
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en
@@ -438,7 +437,7 @@ Art. 24
 Obligation de garder le secret
 1 Les membres du corps enseignant sont soumis au secret de fonction pour toutes les informations dont ils ont
 eu connaissance dans l'exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès
-aux documents et la protection des données personnelles(21), du 5 octobre 2001, ne leur permet pas de les
+aux documents et la protection des données personnelles (21), du 5 octobre 2001, ne leur permet pas de les
 communiquer à autrui. L'obligation de garder le secret subsiste après la cessation des rapports de service.
 2 Les membres du corps enseignant qui sont cités à comparaître dans un procès civil, pénal ou administratif
 pour être entendus comme témoins sur les constatations qu’ils ont pu faire en raison de leurs fonctions ou au
@@ -834,7 +833,7 @@ les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un
 responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit
-lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
+lorsque l'entretien a pour objet une infraction aux devoirs du personnel.(25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
@@ -1225,7 +1224,7 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l’indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée,
-le fait qu’il prend fin à son échéance, sous réserve de l’article 76; (43)
+le fait qu’il prend fin à son échéance, sous réserve de l’article 76;(43)
 f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend
@@ -1441,7 +1440,7 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l'indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, d’un an après l'obtention du titre professionnel requis,
-acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance;(43)
+acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance; (43)
 f) la charge de l'enseignement et la répartition des périodes hebdomadaires; (37)
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de
 l'obtention du titre requis, notamment de tout arrêt, suspension, élimination ou échec définitif de la
@@ -1494,7 +1493,7 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 Art. 92A(7) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.(30)
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV
 
@@ -1681,7 +1680,7 @@ b) prononcée par la conseillère ou le conseiller d'Etat chargé du départemen
 Art. 110(20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.(30)
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV
 
@@ -1739,19 +1738,18 @@ Source SILGENEVE PUBLIC, 26
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 
-Art. 113(27) Suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé
-1 Est suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé la maîtresse ou
-le maître détenteur d'une maîtrise universitaire, ou d'un titre jugé équivalent, mais non des titres requis, qui est
-engagé, en principe, pour une année scolaire ou une durée inférieure dûment précisée et qui suit une formation
-pédagogique.(43)
-2 Les suppléantes et les suppléants dans l'enseignement primaire ou dans l'enseignement spécialisé ne sont
-engagés que dans la mesure où il y a pénurie de fonctionnaires et de chargées et chargés d'enseignement.
+Art. 113(66) Suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé
+1 Est suppléante ou suppléant dans l’enseignement primaire ou dans l'enseignement spécialisé la maîtresse ou
+le maître qui poursuit régulièrement ses études en vue de l'obtention d'un titre requis ou équivalent.
+2 Les suppléantes et les suppléants dans l’enseignement primaire ou dans l'enseignement spécialisé ne sont
+engagés que dans la mesure où il y a pénurie de fonctionnaires et de chargées et chargés d’enseignement.
 3 Pour être engagés, les suppléantes et les suppléants dans l’enseignement primaire ou dans l’enseignement
-spécialisé doivent :
-a) être titulaires d'une maîtrise universitaire;
-b) être au bénéfice d'une expérience professionnelle dans l'enseignement public primaire ou spécialisé;
-c) être au bénéfice des niveaux de langues requis pour l'enseignement primaire.(48)
-4 Tant que la formation pédagogique complémentaire n'est pas acquise, l'activité s'exerce à temps partiel. (48)
+spécialisé doivent, alternativement :
+a) être en cours de formation en vue de l'obtention d'un titre requis;
+b) si elles et ils suivent une formation DAS en pédagogie (titre équivalent) :
+1° être titulaires d'une maîtrise universitaire, et
+2° être au bénéfice d'une expérience professionnelle dans l'enseignement public primaire ou spécialisé.
+4 Tant que la formation pédagogique n'est pas acquise, l'activité s'exerce à temps partiel.
 Art. 114(27) Autorité d’engagement
 1 L'engagement d'une suppléante ou d'un suppléant est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions
@@ -1797,6 +1795,7 @@ Chapitre III
 Responsabilité disciplinaire et sanctions
 
 Art. 120(20) Responsabilité disciplinaire pour faute
+
 Source SILGENEVE PUBLIC, 27
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
@@ -1846,7 +1845,7 @@ Art. 125(20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation
 des heures par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui
-abandonne son poste en cours d’année sans raison valable.(48)
+abandonne son poste en cours d’année sans raison valable. (48)
 Art. 126(20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque
 la suppléante ou le suppléant n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir ses
@@ -1871,7 +1870,7 @@ Art. 127(20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 121, lettre b, 124, alinéa
 3, et 126 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre
 administrative de la Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
@@ -1897,7 +1896,7 @@ Définition, engagement
 Art. 128(20) Suppléante ou suppléant dans l'enseignement secondaire
 1 Est suppléante ou suppléant dans l’enseignement secondaire la maîtresse ou le maître détenteur du titre d'une
 haute école exigé pour l'enseignement secondaire, engagé pour une durée dûment précisée inférieure à une
-année scolaire ou engagé pour une durée égale à une année scolaire.(37)
+année scolaire ou engagé pour une durée égale à une année scolaire. (37)
 2 Les suppléantes et les suppléants ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires,
 de chargées et chargés d’enseignement et de maîtresses et maîtres stagiaires en responsabilité.
 3 Ils sont encadrés par la direction de l'établissement scolaire. (37)
@@ -1923,7 +1922,7 @@ l’engagement;(43)
 f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le renouvellement ne peut avoir lieu que si l'engagement d'une ou d'un fonctionnaire, d'une chargée ou d'un
-chargé d'enseignement, ou d'une maîtresse ou d'un maître stagiaire ne se révèle pas possible.(37)
+chargé d'enseignement, ou d'une maîtresse ou d'un maître stagiaire ne se révèle pas possible. (37)
 4 L'engagement éventuel dans une autre catégorie de personnel enseignant n’implique pas nécessairement un
 nombre de périodes hebdomadaires identique d’une année scolaire à l’autre. (43)
 Source SILGENEVE PUBLIC, 29
@@ -2006,7 +2005,7 @@ la fin d'un mois lors du premier contrat de suppléance, de 3 mois à l'avance p
 ultérieurement.(48)
 3 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation
 des heures par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui
-abandonne son poste en cours d’année sans raison valable.(48)
+abandonne son poste en cours d’année sans raison valable. (48)
 Art. 140(20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque
 la suppléante ou le suppléant n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir ses
@@ -2151,7 +2150,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 atteint l’âge de 65 ans. L’autorité d’engagement peut, sur demande préalable de la remplaçante ou du
 remplaçant, l’autoriser à terminer l’année scolaire.
 Art. 152(27) Autorité d’engagement
-1 L’engagement d’une remplaçante ou d’un remplaçant est du ressort de la direction générale concernée. (43)
+1 L’engagement d’une remplaçante ou d’un remplaçant est du ressort de la direction générale concernée.(43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions
 d’engagement (titres et taux d’activité).
 Art. 153(20) Nature de l’engagement
@@ -2310,11 +2309,11 @@ Modifications du 24 février 2016
 du présent règlement dans sa teneur en vigueur au 31 décembre 2015, s’agissant des règles concernant le
 non-renouvellement et la résiliation des rapports de service, et ce jusqu’à la fin de l’année scolaire 2015-2016.(43)
 4 Les dispositions du présent règlement concernant les collaborateurs nommés s’appliquent aux collaborateurs
-stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du 17 septembre 2015.(43)
+stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du 17 septembre 2015. (43)
 Modifications du 14 août 2024 – Prolongation de l'âge de la retraite
 5 Dans l'année suivant l’entrée en vigueur de la modification du 14 août 2024 et en dérogation à l'article 19A,
 alinéa 1, le Conseil d'Etat peut examiner les demandes des membres du personnel enseignant déposées dans
-un délai inférieur à 1 année avant la fin de l'année scolaire au cours de laquelle est atteint l'âge de 65 ans. (63)
+un délai inférieur à 1 année avant la fin de l'année scolaire au cours de laquelle est atteint l'âge de 65 ans.(63)
 
 RSG
 
@@ -2651,6 +2650,10 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 (1A/c, 102/1)
 65. n.t. : rectification selon 7C/1, B 2 05 (5/2,
 5/3)
+66. n. : (d. : 7/3-4 >> 7/4-5) 7/3,
+(d. : 7A/2-4 >> 7A/3-5) 7A/2;
+n.t. : 1A/a 2°, 1A/d 2°, 7A/1, 7B/9, 7C/1,
+7C/2, 113
 
 27.07.2016
 
@@ -2711,5 +2714,9 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 28.02.2025
 
 28.02.2025
+
+09.04.2025
+
+16.04.2025
 
 Source SILGENEVE PUBLIC, 38
