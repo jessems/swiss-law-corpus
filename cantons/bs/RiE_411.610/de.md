@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2024-08-22"
-source: "https://www.lexfind.ch/tolv/245348/de"
+version: "2025-04-17"
+source: "https://www.lexfind.ch/tolv/251809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ Schulreglement
 
 Reglement für die Schulen der Gemeinden Bettingen und Riehen
 (Schulreglement)
-Vom 16. Juni 2009 (Stand 22. August 2024)
+Vom 16. Juni 2009 (Stand 17. April 2025)
 Der Gemeinderat Riehen
-erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen vom 25.
-März 2009 1) folgendes Reglement:
+erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulord nung) vom 25. März 2009 1) folgendes Reglement:
 
 I. Organisation der Gemeindeschulen
 1. Zuständige Verwaltungsabteilung *
@@ -388,15 +387,35 @@ stunden- oder tageweise möglich.
 (III.)2. Besondere personalrechtliche Regelungen für die Lehrpersonen
 § 21
 
-Dauer des Arbeitsverhältnisses
+Befristete Arbeitsverhältnisse *
 
-Die Dauer des Arbeitsverhältnisses richtet sich nach § 7 der Personalordnung.
-Lehrpersonen werden in der Regel während den ersten zwei Jahren mit einem befristeten Arbeitsver trag von jeweils einem Jahr angestellt.
-3
-Lehrpersonen, welche den Studiengang für erfahrene Berufspersonen an der Fachhochschule Nordwestschweiz absolviert haben, werden nach Abschluss ihrer Ausbildung mindestens ein Jahr befristet
-in den Gemeindeschulen angestellt, auch wenn sie während ihrer Ausbildung bereits in den Gemeindeschulen unterrichtet haben. *
+Abweichend von § 19a der Schulordnung 4) werden für folgende Arbeitsverhältnisse befristete
+Arbeitsverträge abgeschlossen: *
+a) *
+für den befristeten Einsatz von Stellvertretungen, sofern der Einsatz länger als zwei Monate dauert;
+b) *
+für die Anstellung von Lehrpersonen, deren Ausbildung unvollständig ist und denen nicht
+die Anstellungsfähigkeit nach § 93 Abs. 2 des Schulgesetzes vom 4. April 1929 5) zuerkannt wurde.
 1
+
+Eine befristete Anstellung darf maximal ein Jahr dauern. Liegen gewichtige betriebliche oder persönliche Gründe vor, kann das befristete Arbeitsverhältnis maximal zweimal um höchstens ein Jahr verlängert werden. *
+3
+…*
 2
+
+3)
+4)
+5)
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+SG RiE 411.600
+SG 410.100
+
+5
+
+RiE 411.610
+
+Schulreglement
 
 § 21a *
 
@@ -407,16 +426,6 @@ nach dem kantonalen Recht. *
 2
 Die Abteilungsleitung erlässt Weisungen betreffend die Lektionenzuteilung sowie die Mehrleistungen. *
 1
-
-3)
-
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-
-5
-
-RiE 411.610
-
-Schulreglement
 
 § 22
 
@@ -492,6 +501,12 @@ der Genehmigung durch die zuständige Verwaltungsabteilung.
 1
 2
 
+6
+
+RiE 411.610
+
+Schulreglement
+
 § 27
 
 Ausserordentliche Entlastung
@@ -503,23 +518,9 @@ In Ausnahmefällen ist eine längere ausserordentliche Entlastung möglich, wenn
 pädagogische Aus- oder Weiterbildung absolviert, welche mehr als ein Jahr dauert.
 1
 
-6
+§ 28 *
 
-RiE 411.610
-
-Schulreglement
-
-§ 28
-
-Kündigungsfrist
-
-Die Kündigungsfrist für unbefristet angestellte Lehrpersonen beträgt in der Regel vier Monate.
-Im Anstellungsvertrag kann eine abweichende Kündigungsfrist von minimal einem bis maximal
-sechs Monaten vereinbart werden.
-3
-Die Kündigung ist jeweils auf Ende eines Schulsemesters möglich.
-1
-2
+…
 
 § 28a *
 
@@ -579,8 +580,6 @@ Die Höhe des Sitzungsgeldes richtet sich nach den kantonalen Richtlinien.
 Nebenämter und Mentorate, insbesondere für die Verwaltung von Material, die Betreuung der
 schulinternen Bibliotheken, die Pensenlegungen und für die Einsätze bei Aufnahmeprüfungen, werden
 mit einer Pauschalen entschädigt. Die Verwaltungsleiterin oder der Verwaltungsleiter legt diese in Absprache mit der Abteilungsleitung und der Leitung des Fachbereichs Personal in einer Weisung fest. *
-4
-Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 45 Minuten mit ei ner Unterrichtlektion entschädigt. *
 1
 
 7
@@ -588,6 +587,9 @@ Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 
 RiE 411.610
 
 Schulreglement
+
+Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 45 Minuten mit ei ner Unterrichtlektion entschädigt. *
+4
 
 § 33
 
@@ -609,12 +611,12 @@ Psychomotorik *
 § 34a *
 1
 
-Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 26 und 28 sinngemäss.
+Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 23a, 25a und 26 sinngemäss. *
 
 § 34b *
 1
 
-Dauer des Arbeitsverhältnisses und Kündigungsfrist
+Anstellungsbedingungen *
 
 Entschädigung für Stellvertretung, Aushilfe, Teilnahme in Arbeitsgruppen und für Arbeitseinsätze in Schulen mit Tagesstrukturen
 
@@ -842,7 +844,8 @@ Lehrpersonen, welche vor dem 1. August 2009 unbefristet beim Kanton Basel-Stadt 
 Gemeinden Bettingen und Riehen angestellt waren, erhalten bei einer Anstellung ab dem 1. August
 2009 in Abweichung von § 21 einen unbefristeten Arbeitsvertrag.
 2
-Davon ausgenommen sind Arbeitsverhältnisse, welche mit einem Funktionswechsel bei den Gemeindeschulen verbunden sind. Für diese gilt § 21.
+Davon ausgenommen sind Arbeitsverhältnisse, welche mit einem Funktionswechsel bei den
+Gemeindeschulen verbunden sind. Für diese gilt § 21.
 1
 
 (VI.)2. Schulharmonisierung *
@@ -1045,15 +1048,15 @@ VII. Schlussbestimmungen
 Änderung bisherigen Rechts
 
 Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni
-2002 4) wird wie folgt geändert: 5)
+2002 6) wird wie folgt geändert: 7)
 2
-Das Personalreglement vom 16. Juli 2002 6) wird wie folgt geändert: 7)
+Das Personalreglement vom 16. Juli 2002 8) wird wie folgt geändert: 9)
 1
 
-4)
-5)
 6)
 7)
+8)
+9)
 
 RiE 412.210.
 § 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
@@ -2732,6 +2735,96 @@ eingefügt
 
 KB 17.08.2024
 
+08.04.2025
+
+17.04.2025
+
+§ 21
+
+Titel geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 1
+
+geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 1, lit. a)
+
+eingefügt
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 1, lit. b)
+
+eingefügt
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 2
+
+geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 3
+
+aufgehoben
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 28
+
+aufgehoben
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 34a
+
+Titel geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 34a Abs. 1
+
+geändert
+
+KB 12.04.2025
+
 bis
 
 18
@@ -3496,6 +3589,56 @@ totalrevidiert
 
 -
 
+§ 21
+
+08.04.2025
+
+17.04.2025
+
+Titel geändert
+
+KB 12.04.2025
+
+§ 21 Abs. 1
+
+08.04.2025
+
+17.04.2025
+
+geändert
+
+KB 12.04.2025
+
+§ 21 Abs. 1, lit. a)
+
+08.04.2025
+
+17.04.2025
+
+eingefügt
+
+KB 12.04.2025
+
+§ 21 Abs. 1, lit. b)
+
+08.04.2025
+
+17.04.2025
+
+eingefügt
+
+KB 12.04.2025
+
+§ 21 Abs. 2
+
+08.04.2025
+
+17.04.2025
+
+geändert
+
+KB 12.04.2025
+
 § 21 Abs. 3
 
 07.07.2015
@@ -3505,6 +3648,16 @@ totalrevidiert
 eingefügt
 
 KB 25.07.2015
+
+§ 21 Abs. 3
+
+08.04.2025
+
+17.04.2025
+
+aufgehoben
+
+KB 12.04.2025
 
 § 21a
 
@@ -3676,6 +3829,21 @@ eingefügt
 
 -
 
+20
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 25a Abs. 1
 
 02.07.2019
@@ -3695,6 +3863,16 @@ KB 06.07.2019
 geändert
 
 KB 06.07.2019
+
+§ 28
+
+08.04.2025
+
+17.04.2025
+
+aufgehoben
+
+KB 12.04.2025
 
 § 28a
 
@@ -3736,21 +3914,6 @@ Titel geändert
 
 KB 23.07.2016
 
-20
-
-RiE 411.610
-
-Schulreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 29 Abs. 1
 
 12.07.2016
@@ -3761,7 +3924,7 @@ geändert
 
 KB 23.07.2016
 
-§ 29 Abs. 1bis
+§ 29 Abs. 1
 
 12.07.2016
 
@@ -3901,6 +4064,26 @@ eingefügt
 
 -
 
+§ 34a
+
+08.04.2025
+
+17.04.2025
+
+Titel geändert
+
+KB 12.04.2025
+
+§ 34a Abs. 1
+
+08.04.2025
+
+17.04.2025
+
+geändert
+
+KB 12.04.2025
+
 § 34b
 
 10.07.2012
@@ -3932,6 +4115,8 @@ geändert
 KB 17.08.2024
 
 § 36 Abs. 1
+
+bis
 
 13.08.2024
 
@@ -4051,7 +4236,7 @@ eingefügt
 
 -
 
-§ 42 Abs. 2bis
+bis
 
 18.06.2013
 
@@ -4161,6 +4346,25 @@ eingefügt
 
 -
 
+§ 42 Abs. 2
+
+bis
+
+21
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 55b
 
 10.07.2012
@@ -4250,23 +4454,6 @@ Titel (VI.)4.
 eingefügt
 
 KB 25.07.2015
-
-bis
-
-21
-
-RiE 411.610
-
-Schulreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 55i
 
