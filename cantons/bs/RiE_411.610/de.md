@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2024-08-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.610/versions/6379/show_as_json"
+version: "2025-04-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.610/versions/6581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulreglement)
 
-Vom 16. Juni 2009 (Stand 22. August 2024)
+Vom 16. Juni 2009 (Stand 17. April 2025)
 
 Der Gemeinderat Riehen
 
-erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen vom 25. März 2009[^1] folgendes Reglement:
+erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulordnung) vom 25. März 2009[^1] folgendes Reglement:
 
 # I. Organisation der Gemeindeschulen
 
@@ -231,13 +231,16 @@ erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und 
 
 ## (III.)2. Besondere personalrechtliche Regelungen für die Lehrpersonen
 
-###### § 21 Dauer des Arbeitsverhältnisses
+###### § 21 Befristete Arbeitsverhältnisse \*
 
-<sup>1</sup> Die Dauer des Arbeitsverhältnisses richtet sich nach § 7 der Personalordnung.
+<sup>1</sup> Abweichend von § 19a der Schulordnung[^4] werden für folgende Arbeitsverhältnisse befristete Arbeitsverträge abgeschlossen: \*
 
-<sup>2</sup> Lehrpersonen werden in der Regel während den ersten zwei Jahren mit einem befristeten Arbeitsvertrag von jeweils einem Jahr angestellt.
+- a) \* für den befristeten Einsatz von Stellvertretungen, sofern der Einsatz länger als zwei Monate dauert;
+- b) \* für die Anstellung von Lehrpersonen, deren Ausbildung unvollständig ist und denen nicht die Anstellungsfähigkeit nach § 93 Abs. 2 des Schulgesetzes vom 4. April 1929[^5] zuerkannt wurde.
 
-<sup>3</sup> Lehrpersonen, welche den Studiengang für erfahrene Berufspersonen an der Fachhochschule Nordwestschweiz absolviert haben, werden nach Abschluss ihrer Ausbildung mindestens ein Jahr befristet in den Gemeindeschulen angestellt, auch wenn sie während ihrer Ausbildung bereits in den Gemeindeschulen unterrichtet haben. \*
+<sup>2</sup> Eine befristete Anstellung darf maximal ein Jahr dauern. Liegen gewichtige betriebliche oder persönliche Gründe vor, kann das befristete Arbeitsverhältnis maximal zweimal um höchstens ein Jahr verlängert werden. \*
+
+<sup>3</sup> … \*
 
 ###### § 21a \* Lektionenzuteilung und Mehrleistungen
 
@@ -296,13 +299,7 @@ erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und 
 
 <sup>2</sup> In Ausnahmefällen ist eine längere ausserordentliche Entlastung möglich, wenn die Lehrperson eine pädagogische Aus- oder Weiterbildung absolviert, welche mehr als ein Jahr dauert.
 
-###### § 28 Kündigungsfrist
-
-<sup>1</sup> Die Kündigungsfrist für unbefristet angestellte Lehrpersonen beträgt in der Regel vier Monate.
-
-<sup>2</sup> Im Anstellungsvertrag kann eine abweichende Kündigungsfrist von minimal einem bis maximal sechs Monaten vereinbart werden.
-
-<sup>3</sup> Die Kündigung ist jeweils auf Ende eines Schulsemesters möglich.
+###### § 28 \* …
 
 ###### § 28a \* …
 
@@ -350,9 +347,9 @@ erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und 
 
 ## (III.)4. Besondere personal- und lohnrechtliche Regelungen für Fachpersonen Logopädie und Psychomotorik \*
 
-###### § 34a \* Dauer des Arbeitsverhältnisses und Kündigungsfrist
+###### § 34a \* Anstellungsbedingungen \*
 
-<sup>1</sup> Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 26 und 28 sinngemäss.
+<sup>1</sup> Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 23a, 25a und 26 sinngemäss. \*
 
 ###### § 34b \* Entschädigung für Stellvertretung, Aushilfe, Teilnahme in Arbeitsgruppen und für Arbeitseinsätze in Schulen mit Tagesstrukturen
 
@@ -603,9 +600,9 @@ erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und 
 
 ###### § 56 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni 2002[^4] wird wie folgt geändert:[^5]
+<sup>1</sup> Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni 2002[^6] wird wie folgt geändert:[^7]
 
-<sup>2</sup> Das Personalreglement vom 16. Juli 2002[^6] wird wie folgt geändert:[^7]
+<sup>2</sup> Das Personalreglement vom 16. Juli 2002[^8] wird wie folgt geändert:[^9]
 
 ###### § 57 Wirksamkeit
 
@@ -778,6 +775,15 @@ KB 24.06.2009
 | 13.08.2024 | 22.08.2024 | § 36 Abs. 3 | geändert | KB 17.08.2024 |
 | 13.08.2024 | 22.08.2024 | § 36 Abs. 3, lit. a) | eingefügt | KB 17.08.2024 |
 | 13.08.2024 | 22.08.2024 | § 36 Abs. 3, lit. b) | eingefügt | KB 17.08.2024 |
+| 08.04.2025 | 17.04.2025 | § 21 | Titel geändert | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 21 Abs. 1 | geändert | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 21 Abs. 1, lit. a) | eingefügt | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 21 Abs. 1, lit. b) | eingefügt | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 21 Abs. 2 | geändert | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 21 Abs. 3 | aufgehoben | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 28 | aufgehoben | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 34a | Titel geändert | KB 12.04.2025 |
+| 08.04.2025 | 17.04.2025 | § 34a Abs. 1 | geändert | KB 12.04.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -856,7 +862,13 @@ KB 24.06.2009
 | § 19 | 10.07.2012 | 19.07.2012 | Titel geändert | - |
 | § 19 Abs. 1 | 05.09.2017 | 18.09.2017 | geändert | KB 13.09.2017 |
 | § 20 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
+| § 21 | 08.04.2025 | 17.04.2025 | Titel geändert | KB 12.04.2025 |
+| § 21 Abs. 1 | 08.04.2025 | 17.04.2025 | geändert | KB 12.04.2025 |
+| § 21 Abs. 1, lit. a) | 08.04.2025 | 17.04.2025 | eingefügt | KB 12.04.2025 |
+| § 21 Abs. 1, lit. b) | 08.04.2025 | 17.04.2025 | eingefügt | KB 12.04.2025 |
+| § 21 Abs. 2 | 08.04.2025 | 17.04.2025 | geändert | KB 12.04.2025 |
 | § 21 Abs. 3 | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
+| § 21 Abs. 3 | 08.04.2025 | 17.04.2025 | aufgehoben | KB 12.04.2025 |
 | § 21a | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 21a Abs. 1 | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 21a Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
@@ -876,6 +888,7 @@ KB 24.06.2009
 | § 25a | 18.06.2013 | 27.06.2013 | eingefügt | - |
 | § 25a Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
 | § 26 Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
+| § 28 | 08.04.2025 | 17.04.2025 | aufgehoben | KB 12.04.2025 |
 | § 28a | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
 | § 28a Abs. 1 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
 | Titel (III.)3. | 11.12.2018 | 01.01.2019 | geändert | KB 15.12.2018 |
@@ -895,6 +908,8 @@ KB 24.06.2009
 | § 32 Abs. 4 | 06.07.2021 | 01.08.2021 | eingefügt | KB 10.07.2021 |
 | Titel (III.)4. | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 34a | 10.07.2012 | 19.07.2012 | eingefügt | - |
+| § 34a | 08.04.2025 | 17.04.2025 | Titel geändert | KB 12.04.2025 |
+| § 34a Abs. 1 | 08.04.2025 | 17.04.2025 | geändert | KB 12.04.2025 |
 | § 34b | 10.07.2012 | 19.07.2012 | eingefügt | - |
 | § 35 | 18.06.2013 | 27.06.2013 | totalrevidiert | - |
 | § 35 Abs. 1 | 13.08.2024 | 22.08.2024 | geändert | KB 17.08.2024 |
@@ -946,7 +961,9 @@ KB 24.06.2009
 [^1]: RiE 411.600.
 [^2]: Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. 11. 2007 (SG 419.700).
 [^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^4]: RiE 412.210.
-[^5]: § 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-[^6]: RiE 162.100.
-[^7]: § 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
+[^4]: SG RiE 411.600
+[^5]: SG 410.100
+[^6]: RiE 412.210.
+[^7]: § 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+[^8]: RiE 162.100.
+[^9]: § 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
